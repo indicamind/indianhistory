@@ -189,7 +189,7 @@ Yang meresapi semua ini dinyatakan tidak dapat dihancurkan. Tidak seorang pun da
 
 ### Makna
 
-Tubuh-tubuh milik diri yang kekal, tak dapat dihancurkan, dan tak terukur ini dikatakan memiliki akhir. Karena itu bertempurlah, keturunan Bharata.
+Tubuh-tubuh milik diri yang bersemayam dalam tubuh, yang kekal, tak dapat dihancurkan, dan tak terukur ini dikatakan memiliki akhir. Karena itu bertempurlah, keturunan Bharata.
 
 ### Penjelasan
 
@@ -653,7 +653,7 @@ Namun orang terdisiplin yang bergerak di antara objek-objek indra, dengan indra 
 
 ### Penjelasan
 
-Gambaran ini kini mencakup gerakan di antara objek, bukan hanya penarikan diri. Perubahan yang menentukan ialah bahwa ketertarikan dan penolakan tidak lagi mengatur pertemuan itu. Indra bekerja dalam arah terdisiplin, memungkinkan keadaan *prasāda*: kejernihan, ketenangan, atau kedamaian. Ini melengkapi gambaran kura-kura dalam 2.58. Bab ini menggambarkan kemampuan yang dibutuhkan kehidupan yang kadang harus menarik perhatian dan kadang terlibat dengan apa yang dihadirkan dunia.
+Gambaran ini kini mencakup gerakan di antara objek, bukan hanya penarikan diri. Perubahan yang menentukan ialah bahwa ketertarikan dan penolakan tidak lagi mengatur pertemuan itu. Indra bekerja dalam arah terdisiplin, memungkinkan keadaan *prasāda*: kejernihan, ketenangan, atau kedamaian. Ini melengkapi gambaran kura-kura dalam 2.58. Bab ini menggambarkan kemampuan yang dibutuhkan kehidupan yang kadang harus menarik kembali perhatian dan kadang terlibat dengan apa yang dihadirkan dunia.
 
 ## 2.65
 

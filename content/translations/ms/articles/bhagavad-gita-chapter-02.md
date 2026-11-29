@@ -653,7 +653,7 @@ Tetapi orang berdisiplin yang bergerak antara objek pancaindera, dengan pancaind
 
 ### Huraian
 
-Gambaran kini merangkumi pergerakan antara objek dan bukan penarikan diri sahaja. Perubahan yang menentukan ialah tarikan dan penolakan tidak lagi mentadbir pertemuan itu. Pancaindera berfungsi dalam orientasi berdisiplin, membolehkan keadaan *prasāda*: kejernihan, ketenangan atau kedamaian. Ini melengkapkan gambaran kura-kura dalam 2.58. Bab ini menghuraikan keupayaan yang diperlukan bagi kehidupan yang kadangkala mesti menarik perhatian dan kadangkala berhubung dengan apa yang dibentangkan oleh dunia.
+Gambaran kini merangkumi pergerakan antara objek dan bukan penarikan diri sahaja. Perubahan yang menentukan ialah tarikan dan penolakan tidak lagi mentadbir pertemuan itu. Pancaindera berfungsi dalam orientasi berdisiplin, membolehkan keadaan *prasāda*: kejernihan, ketenangan atau kedamaian. Ini melengkapkan gambaran kura-kura dalam 2.58. Bab ini menghuraikan keupayaan yang diperlukan bagi kehidupan yang kadangkala mesti menarik balik perhatian dan kadangkala berhubung dengan apa yang dibentangkan oleh dunia.
 
 ## 2.65
 

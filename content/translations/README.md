@@ -139,47 +139,21 @@ The Gita reader now has a direct verse grid and full-text verse search across al
 
 After removal of the previous translations, the user explicitly requested translating the Gita into the other languages again. The source is the approved, published direct-explanation revision, not the superseded commentary. English remains unchanged. Codex authors the translations directly without translation APIs or browser translation services.
 
-The broader Gita translation project covers 18 chapters in 33 translation languages. On 28 November 2026, the user limited this thread’s active goal to completing Chapter 2 and stopping there. Chapter 3 was assigned to another agent; this thread will not translate Chapter 3 or any later chapter. The table below tracks only Chapters 1–2 within this goal, which require 66 chapter files in total. Other agents’ manuscripts beyond Chapter 2 are outside these counts and remain untouched here. Current authored and structurally validated files within this goal:
+The broader Gita translation project covers 18 chapters in 33 translation languages. The current goal is to complete every remaining Gita chapter in all 33 translation languages and independently verify and fix the other agent’s existing work, using parallel agents. Chapters 1–5 were already present in all 33 languages; the next unfinished chapter was Chapter 6. All 33 Chapter 6 manuscripts are now authored from the approved English, including the four missing editions (Urdu, Malayalam, Sinhala and Kashmiri). The English manuscripts and original Sanskrit remain unchanged.
 
-| Language | Chapters | Verses with both meaning and explanation |
-| --- | --- | ---: |
-| Hindi (`hi`) | 1, 2 | 119 |
-| French (`fr`) | 1, 2 | 119 |
-| Spanish (`es`) | 1, 2 | 119 |
-| Chinese (`zh`) | 1, 2 | 119 |
-| German (`de`) | 1, 2 | 119 |
-| Bengali (`bn`) | 1 | 47 |
-| Portuguese (`pt`) | 1, 2 | 119 |
-| Italian (`it`) | 1, 2 | 119 |
-| Indonesian (`id`) | 1, 2 | 119 |
-| Malay (`ms`) | 1, 2 | 119 |
-| Tamil (`ta`) | 1 | 47 |
-| Telugu (`te`) | 1 | 47 |
-| Marathi (`mr`) | 1 | 47 |
-| Urdu (`ur`) | 1 | 47 |
-| Gujarati (`gu`) | 1 | 47 |
-| Punjabi (`pa`) | 1 | 47 |
-| Arabic (`ar`) | 1 | 47 |
-| Japanese (`ja`) | 1 | 47 |
-| Russian (`ru`) | 1 | 47 |
-| Korean (`ko`) | 1 | 47 |
-| Swahili (`sw`) | 1 | 47 |
-| Turkish (`tr`) | 1 | 47 |
-| Vietnamese (`vi`) | 1 | 47 |
-| Filipino (`fil`) | 1 | 47 |
-| Persian (`fa`) | 1 | 47 |
-| Kannada (`kn`) | 1 | 47 |
-| Nepali (`ne`) | 1 | 47 |
-| Sanskrit (`sa`) | 1 | 47 |
-| Thai (`th`) | 1 | 47 |
-| Malayalam (`ml`) | 1 | 47 |
-| Odia (`or`) | 1 | 47 |
-| Sinhala (`si`) | 1 | 47 |
-| Kashmiri (`ks`) | 1 | 47 |
+| Chapters | Translation languages | Complete chapter files | Meaning/explanation pairs |
+| --- | ---: | ---: | ---: |
+| 1–5 | 33 | 165 | 7,689 |
+| 6 | 33 | 33 | 1,551 |
+| Total, 1–6 | 33 | 198 | 9,240 |
 
-Within the current Chapters 1–2 goal, this is 42 of 66 required files; 24 Chapter 2 files remain. Each existing file contains the complete introduction, translated metadata, every numbered verse with both translated sections, and the final Sources section. Source hashes, Sanskrit-source identifiers, citation markers and external reference URLs match the current English source. Review preserves the differing interpretations of 1.10, the indefinite duration in 1.44, and the direct statements about family dharma, varna, ancestors and hell.
+The manuscript audit covers every existing translation in Chapters 1–6, including files written by other agents: source hashes, chapter identifiers, verse order, complete paragraph coverage, citations and source URLs. Chapter 6 has also completed a full independent prose review against the approved English across all 33 languages. The user subsequently requested the same full prose review for Chapters 1–5; that additional review is in progress across all 165 earlier manuscripts. Corrections preserve the exact ritual-seat materials in 6.11, celibacy in 6.14, Shankara’s and Ramanuja’s different readings in 6.29 and 6.46, involuntary progress in 6.44, and repeated births in 6.45. Duplicate Sanskrit content and an empty Nepali section heading were repaired. No translation API or browser translation service was used.
 
-Chapter 1 has all 33 valid translations and is included in the generated localized web and offline builds through the existing chapter completeness gate. Chapter 2 has complete Hindi, French, German, Spanish, Chinese, Portuguese, Italian, Indonesian and Malay manuscripts but remains unpublished locally until all 33 translations pass. Chapters 3–18 are outside this thread’s current goal; other agents may be working on them in the shared workspace. English publication is unchanged. A passing translation check validates the files present; its pending notices do not establish completion of the missing chapters.
+The existing all-33-language chapter gate is unchanged. The expanded goal also covers Chapters 7–18. The current inventory has all 33 manuscripts in Chapters 7–10, 26 of 33 in Chapter 11, and no manuscripts yet in Chapters 12–18. These later files still require full independent prose review; structural validity alone does not establish fidelity. Urdu Chapter 11 has now been authored directly and validates. Do not present this inventory as completion or final release of the remaining chapters. Chapter 6 passes all 296 unit tests and translation checks, the full root build, exact manuscript-to-generated-asset comparisons in all 34 editions, and 136 actual scripture/search-service cases across language, normal/dev mode and web/offline packages. The complete offline ZIP was rebuilt. After the additional Chapters 1–5 prose review and corrections, the build and asset checks will run again.
+
+### Historical checkpoints
+
+The records below describe earlier stages and earlier thread scopes; the current status is the summary above.
 
 At this 16-file checkpoint, `npm test` passed all 292 tests, `npm run check-translations` passed with the expected pending-commentary notices, and the full `npm run build` packaged the offline extension. All 752 translated verse pairs passed checks for paragraph coverage, localized section headings, source hashes, identifiers, citations and reference URLs. Inspection of generated source assets, the web build and the offline package confirmed all 701 Sanskrit/IAST verses, all 18 approved English commentary chapters, complete existing localized article/blog/search collections, the unpublished-commentary gate and offline draft isolation. Rendered English verse bodies still match the approved manuscripts; offline source URLs remain reference metadata with outbound source links disabled. Existing bundle/style budget warnings remain. No routing or extension-build code changed.
 

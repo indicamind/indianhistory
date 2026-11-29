@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Tinanong ni Arjuna kung bakit siya itinutulak ni Krishna sa kakila-kilabot na pagkilos kung mas mataas ang pag-unawa kaysa sa pagkilos. Ipinaliwanag ni Krishna ang hindi maiiwasang pagkilos, ang sakripisyo at ang mga diyos, ang halimbawang itinatakda ng mga pinuno, at ang pagtupad sa sariling tungkulin. Nagtatapos ang kabanata sa pagtukoy sa pagnanasa at galit bilang mga kaaway na nagpapalabo sa kaalaman at kailangang daigin.
 
-Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling Ingles ng tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–2]
+Ang bawat **Kahulugan** ay naglalahad sa Filipino ng tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–2]
 
 ## 3.1
 
@@ -194,7 +194,7 @@ Ang gayong tao ay walang pansariling layuning makakamit sa pamamagitan ng pagkil
 
 ### Paliwanag
 
-Walang mapapala ang taong nasisiyahan sa sarili sa pamamagitan ng pagsasagawa o pagkukulang sa pagkilos. Walang ibang nilalang ang kailangan upang makamit ang isang layunin para sa taong iyon. Inilalarawan nito ang kawalan ng anumang hindi pa natutupad na pakay na magpapaging kailangan sa pagkilos para sa pansariling pagkakamit.
+Walang mapapala ang taong nasisiyahan sa sarili sa pamamagitan ng pagsasagawa o hindi pagsasagawa ng pagkilos. Walang ibang nilalang ang kailangan upang makamit ang isang layunin para sa taong iyon. Inilalarawan nito ang kawalan ng anumang hindi pa natutupad na pakay na magpapaging kailangan sa pagkilos para sa pansariling pagkakamit.
 
 ## 3.19
 
@@ -364,7 +364,7 @@ Ang sariling dharma, kahit hindi ganap na natupad, ay mas mabuti kaysa sa dharma
 
 ### Paliwanag
 
-Ang *Svadharma* ay ang sariling itinakdang tungkulin. Inilalagay ni Krishna ang hindi ganap na pagtupad nito nang mas mataas kaysa matagumpay na pagtupad sa tungkulin ng iba, at sinasabing mas mabuti pa ang kamatayan sa sariling tungkulin. Para kay Arjuna, tumutukoy ito sa kaniyang tungkulin bilang Kshatriya na lumaban. Idinedeklarang mapanganib ang tungkulin ng iba.
+Ang *Svadharma* ay ang tungkuling itinakda para sa sarili. Inilalagay ni Krishna ang hindi ganap na pagtupad nito nang mas mataas kaysa matagumpay na pagtupad sa tungkulin ng iba, at sinasabing mas mabuti pa ang kamatayan sa sariling tungkulin. Para kay Arjuna, tumutukoy ito sa kaniyang tungkulin bilang Kshatriya na lumaban. Idinedeklarang mapanganib ang tungkulin ng iba.
 
 ## 3.36
 
@@ -420,11 +420,11 @@ Ang mga pandama, isip at pag-unawa ang mga tahanan ng pagnanasa. Kumikilos sa pa
 
 ### Kahulugan
 
-Kaya, pinakamagaling sa mga Bharata, pamahalaan muna ang mga pandama at daigin ang mapaminsalang puwersang ito, na sumisira sa kaalaman at naisakatuparang pag-unawa.
+Kaya, pinakamagaling sa mga Bharata, pamahalaan muna ang mga pandama at daigin ang mapaminsalang puwersang ito, na sumisira sa kaalaman at pag-unawang tuwirang naranasan.
 
 ### Paliwanag
 
-Iniuutos ni Krishna kay Arjuna na pigilin muna ang mga pandama at pagkatapos ay wasakin ang pagnanasa. Tinatawag itong makasalanan at mapanira kapwa sa *jñāna*, kaalaman, at sa *vijñāna*, naisakatuparang pag-unawa. Pinangalanan ang mga pandama sa mga tahanan nito sa 3.40 at siyang panimulang punto ng iniutos na pagpigil.
+Iniuutos ni Krishna kay Arjuna na pigilin muna ang mga pandama at pagkatapos ay wasakin ang pagnanasa. Tinatawag itong makasalanan at mapanira kapwa sa *jñāna*, kaalaman, at sa *vijñāna*, pag-unawang tuwirang naranasan. Pinangalanan ang mga pandama sa mga tahanan nito sa 3.40 at siyang panimulang punto ng iniutos na pagpigil.
 
 ## 3.42
 

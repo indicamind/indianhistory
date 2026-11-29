@@ -13,7 +13,7 @@ textSourceHash: be91a622f3603e49e937763a545a66c30e327139597c525b33c0ffd7692f5296
 sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 ---
 
-Arjuna demande si le renoncement ou le yoga de l’action est préférable. Krishna fait l’éloge des deux, mais déclare le karma-yoga supérieur, puis explique le renoncement, la non-agissement du soi et la libération à l’égard des fruits de l’action. Le chapitre décrit la vision égale, l’abandon du plaisir pris aux jouissances sensorielles et la libération en Brahman. Il s’achève sur Krishna s’identifiant comme celui qui jouit du sacrifice et de l’austérité, Seigneur de tous les mondes et ami de tous les êtres.
+Arjuna demande si le renoncement ou le yoga de l’action est préférable. Krishna fait l’éloge des deux, mais déclare le karma-yoga supérieur, puis explique le renoncement, le non-agissement du soi et la libération à l’égard des fruits de l’action. Le chapitre décrit la vision égale, l’abandon du plaisir pris aux jouissances sensorielles et la libération en Brahman. Il s’achève sur Krishna s’identifiant comme celui qui jouit du sacrifice et de l’austérité, Seigneur de tous les mondes et ami de tous les êtres.
 
 Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles diffèrent. [1–2]
 
@@ -105,7 +105,7 @@ Même en parlant, en relâchant, en prenant, en ouvrant et en fermant les yeux, 
 
 ### Explication
 
-Parler, excréter, saisir et ouvrir ou fermer les yeux complètent la liste commencée en 5.8. Le connaisseur comprend ces fonctions comme l’opération des sens parmi leurs objets. L’affirmation porte sur la non-agissement du soi durant l’activité corporelle continue.
+Parler, excréter, saisir et ouvrir ou fermer les yeux complètent la liste commencée en 5.8. Le connaisseur comprend ces fonctions comme l’opération des sens parmi leurs objets. L’affirmation porte sur le non-agissement du soi durant l’activité corporelle continue.
 
 ## 5.10
 
@@ -151,11 +151,11 @@ La cité aux neuf portes est le corps : deux yeux, deux oreilles, deux narines, 
 
 ### Sens
 
-Le seigneur ne crée ni l’agissement ni les actions du monde, ni l’union de l’action avec son fruit. C’est plutôt la nature conditionnée de chacun qui opère.
+Le seigneur ne crée ni la qualité d’agent ni les actions du monde, ni l’union de l’action avec son fruit. C’est plutôt la nature conditionnée de chacun qui opère.
 
 ### Explication
 
-*Prabhu* signifie seigneur ou souverain. Le verset nie que ce seigneur crée l’agissement, les actions ou le lien entre les actions et leurs fruits. *Svabhāva*, la nature, est ce qui opère. Cette distinction attribue la production de l’action à la nature plutôt qu’au soi souverain.
+*Prabhu* signifie seigneur ou souverain. Le verset nie que ce seigneur crée la qualité d’agent, les actions ou le lien entre les actions et leurs fruits. *Svabhāva*, la nature, est ce qui opère. Cette distinction attribue la production de l’action à la nature plutôt qu’au soi souverain.
 
 ## 5.15
 

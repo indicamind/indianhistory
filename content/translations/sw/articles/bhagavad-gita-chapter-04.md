@@ -35,7 +35,7 @@ Ilipokelewa kwa mfuatano kwa njia hii, wahenga wa kifalme waliijua yoga hii. Kat
 
 ### Maelezo
 
-*Rājarṣis*, watawala ambao pia ni wahenga, wanaunganisha uelewa na uwajibikaji kwa jamii. Upokezaji unategemea zaidi ya kuendelea kuwepo kwa maneno fulani: fundisho lazima liendelee kujulikana na kutekelezwa. Kupotea kwake kunafafanua ni kwa nini mafundisho mapya yanahitajika. Kwa hiyo maelezo ya Krishna yanafanya mwendelezo na kukatika kuwa sehemu ya historia ya uelewa wa kiroho ndani ya mazungumzo hayo.
+*Rājarṣis*, watawala ambao pia ni wahenga, wanaunganisha uelewa na uwajibikaji kwa jamii. Upokezaji unategemea zaidi ya kuendelea kuwepo kwa maneno fulani: fundisho lazima liendelee kujulikana na kutekelezwa. Kupotea kwake kunafafanua ni kwa nini kufundishwa upya kunahitajika. Kwa hiyo maelezo ya Krishna yanafanya mwendelezo na kukatika kuwa sehemu ya historia ya uelewa wa kiroho ndani ya mazungumzo hayo.
 
 ## 4.3
 
@@ -61,7 +61,7 @@ Arjuna anauliza swali la moja kwa moja kuhusu mpangilio wa nyakati ambao Krishna
 
 ### Maana
 
-Bwana alisema: Vizazi vyangu vingi na vyako vimepita, Arjuna. Navijua vyote; wewe huvijui, mchomaji wa maadui.
+Bwana alisema: Kuzaliwa kwangu na kwako kumetokea mara nyingi hapo zamani, Arjuna. Ninajua kuzaliwa huko kote; wewe hujui, mchomaji wa maadui.
 
 ### Maelezo
 
@@ -141,11 +141,11 @@ Watu wanaotaka mafanikio katika tendo huiabudu miungu kwa sababu tendo huleta ma
 
 ### Maana
 
-Mpangilio wa varna nne uliumbwa nami kulingana na mgawanyo wa sifa na matendo. Ingawa ni muumba wake, nijue kama asiyetenda asiyebadilika.
+Mpangilio wa varna nne uliumbwa nami kulingana na mgawanyo wa sifa na matendo. Ingawa ni muumba wake, nijue kama asiye mtendaji na asiyebadilika.
 
 ### Maelezo
 
-Aya inahusisha mpangilio wa kijamii wa makundi manne na Krishna na kutaja *guṇa* na *karma*, sifa na matendo, kama misingi yake ya kutofautisha. Sura ya 18 baadaye inaeleza makundi hayo manne na wajibu wao. Hapa kauli hiyo pia inatumikia hoja kuhusu utendaji: Krishna anadai jukumu la uumbaji huku akibaki habadiliki na hafungwi na tendo. Mpangilio wa kijamii na swali la kutotenda kwa kiungu vinakutana katika sentensi moja.
+Aya inahusisha mpangilio wa kijamii wa makundi manne na Krishna na kutaja *guṇa* na *karma*, sifa na matendo, kama misingi yake ya kutofautisha. Sura ya 18 baadaye inaeleza makundi hayo manne na wajibu wao. Hapa kauli hiyo pia inatumikia hoja kuhusu kuwa mtendaji: Krishna anadai jukumu la uumbaji huku akibaki habadiliki na hafungwi na tendo. Mpangilio wa kijamii na swali la kutokuwa mtendaji kwa kiungu vinakutana katika sentensi moja.
 
 ## 4.14
 
@@ -195,7 +195,7 @@ Anayeona kutotenda katika tendo na tendo katika kutotenda ni mwenye hekima miong
 
 ### Maelezo
 
-Mtu mwenye hekima anaona kutotenda ndani ya tendo na tendo ndani ya kutotenda. Tofauti hiyo inahusu tabia halisi ya utendaji badala ya uwepo au kutokuwepo tu kwa mwendo wa mwili. Aya zinazofuata zinamweleza mjuzi anayeendelea kutenda akiwa huru na tamaa, kushikamana na athari zinazofunga za tendo.
+Mtu mwenye hekima anaona kutotenda ndani ya tendo na tendo ndani ya kutotenda. Tofauti hiyo inahusu hali halisi ya kuwa mtendaji badala ya uwepo au kutokuwepo tu kwa mwendo wa mwili. Aya zinazofuata zinamweleza mjuzi anayeendelea kutenda akiwa huru na tamaa, kushikamana na athari zinazofunga za tendo.
 
 ## 4.19
 
@@ -205,7 +205,7 @@ Wale ambao shughuli zao zote ziko huru na nia zinazoendeshwa na tamaa, na ambao 
 
 ### Maelezo
 
-Shughuli za wenye hekima ziko huru na tamaa na nia zilizoundwa kuzizunguka. Maarifa yanachoma matendo yao kama moto unavyochoma kuni, yakiharibu uwezo wake wa kufunga. Haya ndiyo masharti ambayo kwwayo Krishna anamtambua mtu ambaye wenye busara humwita mwenye hekima.
+Shughuli za wenye hekima ziko huru na tamaa na nia zilizoundwa kuzizunguka. Maarifa yanachoma matendo yao kama moto unavyochoma kuni, yakiharibu uwezo wake wa kufunga. Haya ndiyo masharti ambayo kwayo Krishna anamtambua mtu ambaye wenye busara humwita mwenye hekima.
 
 ## 4.20
 
@@ -215,7 +215,7 @@ Akiwa ameacha kushikamana na matunda ya tendo, akiridhika daima na asiyetegemea 
 
 ### Maelezo
 
-Mtu huyo ameachilia kushikamana na matunda ya tendo, anaridhika daima na hategemei chochote. Krishna anasema kwamba hata akiwa amejishughulisha kikamilifu katika tendo, mtu huyu hafanyi lolote kabisa. Aya inasema kutotenda sambamba na shughuli ya nje inayoendelea, ikiendeleza tofauti kati ya tendo na kutotenda iliyoanzishwa katika 4.18.
+Mtu huyo ameachilia kushikamana na matunda ya tendo, anaridhika daima na hategemei chochote. Krishna anasema kwamba hata akiwa amejishughulisha kikamilifu katika tendo, mtu huyu hafanyi lolote kabisa. Aya inasema kutokuwa mtendaji sambamba na shughuli ya nje inayoendelea, ikiendeleza tofauti kati ya tendo na kutotenda iliyoanzishwa katika 4.18.
 
 ## 4.21
 

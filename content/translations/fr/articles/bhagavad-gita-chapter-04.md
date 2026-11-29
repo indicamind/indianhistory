@@ -145,7 +145,7 @@ L’ordre quadruple des varnas a été créé par moi selon les divisions des qu
 
 ### Explication
 
-Le verset attribue à Krishna l’ordre social quadruple et désigne *guṇa* et *karma*, les qualités et les actions, comme ses principes de différenciation. Le chapitre 18 expose plus loin les quatre groupes et leurs devoirs. Ici, l’énoncé sert aussi l’argument sur l’agence : Krishna revendique un rôle créateur tout en demeurant immuable et non lié par l’action. L’ordonnancement social et la question du non-agir divin se rencontrent en une seule phrase.
+Le verset attribue à Krishna l’ordre social quadruple et désigne *guṇa* et *karma*, les qualités et les actions, comme ses principes de différenciation. Le chapitre 18 expose plus loin les quatre groupes et leurs devoirs. Ici, l’énoncé sert aussi l’argument sur l’agentivité : Krishna revendique un rôle créateur tout en demeurant immuable et non lié par l’action. L’ordonnancement social et la question de la non-agentivité divine se rencontrent en une seule phrase.
 
 ## 4.14
 
@@ -195,7 +195,7 @@ Celui qui voit l’inaction dans l’action et l’action dans l’inaction est 
 
 ### Explication
 
-La personne sage voit l’inaction au sein de l’action et l’action au sein de l’inaction. La distinction concerne le véritable caractère de l’agence plutôt que la simple présence ou absence de mouvement corporel. Les versets suivants décrivent le connaissant qui continue d’agir tout en étant libre du désir, de l’attachement et des effets contraignants de l’action.
+La personne sage voit l’inaction au sein de l’action et l’action au sein de l’inaction. La distinction concerne le véritable caractère de l’agentivité plutôt que la simple présence ou absence de mouvement corporel. Les versets suivants décrivent le connaissant qui continue d’agir tout en étant libre du désir, de l’attachement et des effets contraignants de l’action.
 
 ## 4.19
 
@@ -215,7 +215,7 @@ Ayant abandonné l’attachement aux fruits de l’action, toujours satisfait et
 
 ### Explication
 
-La personne a renoncé à l’attachement aux fruits de l’action, est toujours satisfaite et ne dépend de rien. Krishna dit que, même pleinement engagée dans l’action, cette personne ne fait rien du tout. Le verset énonce le non-agir aux côtés d’une activité extérieure continue, prolongeant la distinction entre action et inaction introduite en 4.18.
+La personne a renoncé à l’attachement aux fruits de l’action, est toujours satisfaite et ne dépend de rien. Krishna dit que, même pleinement engagée dans l’action, cette personne ne fait rien du tout. Le verset énonce la non-agentivité aux côtés d’une activité extérieure continue, prolongeant la distinction entre action et inaction introduite en 4.18.
 
 ## 4.21
 
@@ -231,7 +231,7 @@ La personne a renoncé à l’attente et aux possessions et a placé l’esprit 
 
 ### Sens
 
-Satisfait de ce qui vient de soi-même, au-delà des expériences opposées et libre d’envie, égal d’âme dans le succès et dans l’échec, on n’est pas lié bien qu’agissant.
+Satisfait de ce qui vient spontanément, au-delà des expériences opposées et libre d’envie, égal d’âme dans le succès et dans l’échec, on n’est pas lié bien qu’agissant.
 
 ### Explication
 

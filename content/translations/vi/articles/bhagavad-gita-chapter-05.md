@@ -13,7 +13,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna hỏi sự từ bỏ hay yoga hành động cái nào tốt hơn. Krishna ca ngợi cả hai nhưng gọi karma-yoga là ưu việt hơn, rồi giải thích sự từ bỏ, trạng thái không phải tác nhân và sự tự do khỏi quả của hành động. Chương này mô tả cái nhìn bình đẳng, việc từ bỏ niềm vui thích trong các khoái lạc giác quan, và sự giải thoát trong Brahman. Chương kết thúc khi Krishna tự nhận mình là Đấng thụ hưởng lễ tế và khổ hạnh, Chúa tể của mọi thế giới và người bạn của muôn loài.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
 
 ## 5.1
 
@@ -153,7 +153,7 @@ Thành phố chín cổng là thân thể: hai mắt, hai tai, hai lỗ mũi, mi
 
 ### Giải thích
 
-*Prabhu* nghĩa là chúa tể hoặc đấng tối cao. Câu thơ phủ nhận rằng đấng chủ tể này tạo ra quyền làm tác nhân, các hành động hay sự kết nối giữa hành động và quả của chúng. *Svabhāva*, bản tính, mới là thứ vận hành. Sự phân biệt này quy việc tạo sinh hành động cho bản tính chứ không cho tự ngã tối cao.
+*Prabhu* nghĩa là chúa tể hoặc người làm chủ. Câu thơ phủ nhận rằng đấng chủ tể này tạo ra quyền làm tác nhân, các hành động hay sự kết nối giữa hành động và quả của chúng. *Svabhāva*, bản tính, mới là thứ vận hành. Sự phân biệt này quy việc tạo sinh hành động cho bản tính chứ không cho tự ngã chủ tể.
 
 ## 5.15
 

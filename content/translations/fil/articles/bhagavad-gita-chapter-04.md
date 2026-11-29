@@ -201,7 +201,7 @@ Nakikita ng taong marunong ang di-pagkilos sa loob ng pagkilos at ang pagkilos s
 
 ### Kahulugan
 
-Yaong mga lahat ng gawain ay malaya sa mga layuning itinutulak ng pagnanasa, at yaong mga kilos ay sinunog ng apoy ng karunungan, ay tinatawag na marunong ng mga mapanuri.
+Ang mga taong ang lahat ng gawain ay malaya sa mga layuning itinutulak ng pagnanasa, at ang mga kilos ay sinunog ng apoy ng karunungan, ay tinatawag na marunong ng mga mapanuri.
 
 ### Paliwanag
 
@@ -251,7 +251,7 @@ Ang wika ng *yajña*, na ipinakilala sa Kabanata 3, ay nakikipagtagpo ngayon sa 
 
 ### Kahulugan
 
-Ang kasangkapan ng pag-aalay ay Brahman; ang alay ay Brahman; iniaalay ito ng Brahman sa apoy ng Brahman. Brahman ang hantungan ng isang ang atensiyon ay nakasalalay sa pagkilos bilang Brahman.
+Ang kasangkapan ng pag-aalay ay Brahman; ang alay ay Brahman; iniaalay ito ng Brahman sa apoy ng Brahman. Brahman ang hantungan ng taong nakatuon ang pansin sa pagkilos bilang Brahman.
 
 ### Paliwanag
 
@@ -261,7 +261,7 @@ Ipinakikilala ang bawat sangkap ng pag-aalay bilang Brahman: ang kasangkapan ng 
 
 ### Kahulugan
 
-May ilang yogi na dumadalo sa pag-aalay na inihahandog sa mga diyos; ang iba ay nag-aalay ng pag-aalay mismo sa pamamagitan ng pag-aalay sa apoy ng Brahman.
+May ilang yogi na nakatuon sa pag-aalay na inihahandog sa mga diyos; ang iba ay nag-aalay ng pag-aalay mismo sa pamamagitan ng pag-aalay sa apoy ng Brahman.
 
 ### Paliwanag
 
@@ -285,7 +285,7 @@ Ang iba ay nag-aalay ng lahat ng gawain ng mga pandama at ng mga hininga ng buha
 
 ### Paliwanag
 
-Lahat ng gawain ng mga pandama at mga hininga ng buhay ay iniaalay sa apoy ng yogikong pagpipigil sa sarili. Pinagliliyab ng karunungan ang apoy na ito. Sinasaklaw ng pag-aalay ang mga pandama at mahalagang gawain nang magkasama, sa halip na iisang pandama o iisang bagay lamang.
+Lahat ng gawain ng mga pandama at mga hininga ng buhay ay iniaalay sa apoy ng yogikong pagpipigil sa sarili. Pinagliliyab ng karunungan ang apoy na ito. Sinasaklaw ng pag-aalay ang mga gawain ng pandama at ng puwersa ng buhay nang magkasama, sa halip na iisang pandama o iisang bagay lamang.
 
 ## 4.28
 

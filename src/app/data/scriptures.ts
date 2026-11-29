@@ -3,6 +3,8 @@ export const scriptureBooks = [{
   slug: 'bhagavad-gita',
   name: 'Bhagavad Gita',
   shortDescription: 'Krishna and Arjuna’s dialogue on action, knowledge, devotion and liberation.',
+  shareImage: 'assets/media/images/bhagavad-gita-krishna-arjuna.jpg',
+  imageAlt: 'Krishna teaching Arjuna on their chariot at Kurukshetra.',
   originalTitle: 'श्रीमद्भगवद्गीता',
   /** Display names for the English interface; source titles remain Sanskrit. */
   englishChapterTitles: [

@@ -183,11 +183,11 @@ Yudhishthira anapuliza Anantavijaya, Nakula anapuliza Sughosha, na Sahadeva anap
 
 ### Maana
 
-Mpiga mishale hodari, mfalme wa Kashi, Shikhandi shujaa mkuu wa gari la vita, Dhrishtadyumna, Virata na Satyaki asiyeshindwa pia walipuliza baragumu zao.
+Mpiga mishale hodari, mfalme wa Kashi, Shikhandi shujaa mkuu wa gari la vita, Dhrishtadyumna, Virata na Satyaki ambaye hajashindwa pia walipuliza baragumu zao.
 
 ### Maelezo
 
-Mfalme wa Kashi, Shikhandi, Dhrishtadyumna, Virata na Satyaki wanajiunga katika upulizaji wa baragumu. Maelezo yanasifu ujuzi na nguvu zao: mfalme wa Kashi ni mpiga mishale hodari, Shikhandi ni shujaa mkuu anayepigana kutoka kwenye gari la vita, na Satyaki hashindwi. Orodha inaendelea katika aya inayofuata.
+Mfalme wa Kashi, Shikhandi, Dhrishtadyumna, Virata na Satyaki wanajiunga katika upulizaji wa baragumu. Maelezo yanasifu ujuzi na nguvu zao: mfalme wa Kashi ni mpiga mishale hodari, Shikhandi ni shujaa mkuu anayepigana kutoka kwenye gari la vita, na Satyaki hajashindwa. Orodha inaendelea katika aya inayofuata.
 
 ## 1.18
 

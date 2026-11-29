@@ -1,7 +1,7 @@
 # Social link previews
 
 `npm run build` runs `scripts/generate-share-pages.js` after Angular compiles.
-Each published article and blog gets an HTML shell at its route's `index.html`,
+Each published article, blog and scripture reader page gets an HTML shell at its route's `index.html`,
 containing its title, excerpt, canonical URL, Open Graph tags and X/Twitter card
 tags. Crawlers can read them without running Angular. The normal Angular app
 still loads for readers. This generates metadata, not server-rendered article
@@ -28,9 +28,34 @@ The default public site is `https://www.indiahistory.info/`. Set `SITE_URL` to a
 HTTPS base URL (including a path prefix if needed) for a different deployment.
 The Angular `--base-href` option is still passed to Angular as before.
 
+## Scripture reader previews
+
+The Bhagavad Gita overview and all 18 chapter routes use the existing Krishna–Arjuna
+illustration as their share image. The shared catalogue in
+`src/app/data/scriptures.ts` supplies `shareImage`, `imageAlt`, the book name and
+description. The image is converted to the same 1200 × 630 JPEG format as article
+images and reused across chapters and languages.
+
+Book names, descriptions, image alt text and chapter labels use the released
+edition's site translations. Chapter titles and descriptions use published
+commentary only when that chapter is released in the selected language. Pending
+translations use the localized book description and chapter label; English
+commentary and review drafts do not supply localized preview copy.
+
+Examples:
+
+```text
+/scriptures/bhagavad-gita
+/scriptures/bhagavad-gita/1
+/hi/scriptures/bhagavad-gita/1
+```
+
+These routes contain Open Graph and large-image X/Twitter card tags in their
+initial HTML, including when the reader link contains a verse fragment.
+
 ## Languages and drafts
 
-Every published article and blog gets an HTML preview in English and all 15
+Every published article, blog and scripture reader page gets an HTML preview in English and all 33
 translation languages. English keeps its existing URL; other languages use a
 prefix, for example:
 
@@ -46,7 +71,7 @@ and Open Graph locales are included. Images are shared across languages, without
 creating another JPEG per translation. The generator fails if a published entry
 is missing in a requested language.
 
-Angular recognizes the language prefix before loading content. Article/blog
+Angular recognizes the language prefix before loading content. Article, blog and scripture
 links and language switching use these paths automatically. Non-content pages
 such as search, books and the home page keep their existing `?lang=` convention.
 

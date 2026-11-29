@@ -39,11 +39,11 @@ Pinagsabihan ni Krishna si Arjuna sa pagkahulog sa ganitong panlulumo sa isang m
 
 ### Kahulugan
 
-Huwag kang magpadaig sa kawalang-lakas na ito, Partha; hindi ito bagay sa iyo. Itakwil ang mababaw na kahinaang ito ng puso at tumindig ka, tagapagsunog ng mga kaaway.
+Huwag kang magpadaig sa kawalan ng pagkalalaking ito, Partha; hindi ito bagay sa iyo. Itakwil ang mababaw na kahinaang ito ng puso at tumindig ka, tagapagsunog ng mga kaaway.
 
 ### Paliwanag
 
-Sinabihan ni Krishna si Arjuna na huwag magpadaig sa *klaibya*, kawalan ng pagkalalaki o kawalang-kakayahan, at sinabing hindi ito bagay sa kaniya. Inutusan niya itong itakwil ang kahinaan ng puso at tumindig. Ang tawag na “tagapagsunog ng mga kaaway” ay nagpapaalala ng galing ni Arjuna bilang mandirigma habang pinagsasabihan ang kaniyang kasalukuyang panlulupaypay.
+Sinabihan ni Krishna si Arjuna na huwag magpadaig sa *klaibya*, kawalan ng pagkalalaki o kawalang-kakayahang seksuwal, at sinabing hindi ito bagay sa kaniya. Inutusan niya itong itakwil ang kahinaan ng puso at tumindig. Ang tawag na “tagapagsunog ng mga kaaway” ay nagpapaalala ng galing ni Arjuna bilang mandirigma habang pinagsasabihan ang kaniyang kasalukuyang panlulupaypay.
 
 ## 2.4
 
@@ -129,7 +129,7 @@ Sinabi ni Krishna na nagdadalamhati si Arjuna para sa mga hindi dapat pagdalamha
 
 ### Kahulugan
 
-Walang kailanmang panahon na ako ay hindi umiral, o ikaw, o ang mga pinunong ito; ni sinuman sa atin ay hindi titigil sa pag-iral pagkatapos nito.
+Walang kailanmang panahon na ako ay hindi umiral, o ikaw, o ang mga pinunong ito; wala rin ni isa sa atin ang titigil sa pag-iral pagkatapos nito.
 
 ### Paliwanag
 
@@ -139,11 +139,11 @@ Kasama sa pahayag ng pagpapatuloy sina Krishna, Arjuna at ang mga pinuno sa magk
 
 ### Kahulugan
 
-Kung paanong ang sariling nakakatawan ay dumaraan sa pagkabata, kabataan at katandaan sa katawang ito, gayundin ito pumupunta sa isa pang katawan. Hindi nalilito ang isang matatag na tao sa pagdaang iyon.
+Kung paanong ang sariling nasa katawan ay dumaraan sa pagkabata, kabataan at katandaan sa katawang ito, gayundin ito pumupunta sa isa pang katawan. Hindi nalilito ang isang matatag na tao sa pagdaang iyon.
 
 ### Paliwanag
 
-Nananatili ang sariling nakakatawan sa pagkabata, kabataan at katandaan ng katawan, at gayundin ay lumilipat sa isa pang katawan. Inilalagay ni Krishna ang muling pagsilang kasabay ng mga pagbabago ng kalagayan ng katawan sa loob ng iisang buhay. Hindi nalilito ang taong may pagkilala sa mga pagbabagong ito sapagkat nagpapatuloy sa pamamagitan ng mga ito ang sariling nakakatawan.
+Nananatili ang sariling nasa katawan sa pagkabata, kabataan at katandaan ng katawan, at gayundin ay lumilipat sa isa pang katawan. Inilalagay ni Krishna ang muling pagsilang kasabay ng mga pagbabago ng kalagayan ng katawan sa loob ng iisang buhay. Hindi nalilito ang taong may pagkilala sa mga pagbabagong ito sapagkat nagpapatuloy sa pamamagitan ng mga ito ang sariling nasa katawan.
 
 ## 2.14
 
@@ -183,17 +183,17 @@ Kilalanin bilang hindi masisira ang siyang pumupuno sa lahat ng ito. Walang sinu
 
 ### Paliwanag
 
-Ang pumupuno sa lahat ng ito ay ipinapahayag na hindi masisira. Walang sinumang makapagdudulot ng pagkasira sa hindi napaparam na katotohanang iyon. Ipinagpapatuloy ng pahayag ang pagtatangi sa 2.16 at nagbibigay ng batayan para sa paghahambing ng walang hanggang sariling nakakatawan at ng mga katawang may katapusan sa 2.18.
+Ang pumupuno sa lahat ng ito ay ipinapahayag na hindi masisira. Walang sinumang makapagdudulot ng pagkasira sa hindi napaparam na katotohanang iyon. Ipinagpapatuloy ng pahayag ang pagtatangi sa 2.16 at nagbibigay ng batayan para sa paghahambing ng walang hanggang sariling nasa katawan at ng mga katawang may katapusan sa 2.18.
 
 ## 2.18
 
 ### Kahulugan
 
-Ang mga katawang ito ng walang hanggan, hindi masisira at hindi masukat na sariling nakakatawan ay sinasabing may katapusan. Kaya lumaban ka, inapo ni Bharata.
+Ang mga katawang ito ng walang hanggan, hindi masisira at hindi masukat na sariling nasa katawan ay sinasabing may katapusan. Kaya lumaban ka, inapo ni Bharata.
 
 ### Paliwanag
 
-Sinabi ni Krishna na napaparam ang mga katawan, samantalang ang sariling nakakatawan ay walang hanggan, hindi masisira at lampas sa pagsukat. Pagkatapos ay inutusan niya si Arjuna na lumaban. Direktang iniuugnay ng pangangatwiran ang pagiging hindi napaparam ng sarili sa larangan ng labanan: hindi sinisira ng kamatayan ng mga katawan sa harap ni Arjuna ang sarili.
+Sinabi ni Krishna na napaparam ang mga katawan, samantalang ang sariling nasa katawan ay walang hanggan, hindi masisira at lampas sa pagsukat. Pagkatapos ay inutusan niya si Arjuna na lumaban. Direktang iniuugnay ng pangangatwiran ang pagiging hindi napaparam ng sarili sa larangan ng labanan: hindi sinisira ng kamatayan ng mga katawan sa harap ni Arjuna ang sarili.
 
 ## 2.19
 
@@ -229,11 +229,11 @@ Nagtatanong si Krishna kung paanong ang isang taong nakaaalam na ang sarili ay h
 
 ### Kahulugan
 
-Kung paanong itinatapon ng isang tao ang mga lumang damit at nagsusuot ng iba pang bago, gayundin itinatapon ng sariling nakakatawan ang mga lumang katawan at pumapasok sa iba pang bago.
+Kung paanong itinatapon ng isang tao ang mga lumang damit at nagsusuot ng iba pang bago, gayundin itinatapon ng sariling nasa katawan ang mga lumang katawan at pumapasok sa iba pang bago.
 
 ### Paliwanag
 
-Inihahambing ang pagpapalit ng katawan ng sarili sa pagtatapon ng isang tao ng mga lumang damit at pagsusuot ng mga bago. Nananatili ang nagsusuot habang nagpapalit ang mga kasuotan; gayundin, iniiwan ng sariling nakakatawan ang isang lumang katawan at kumukuha ng iba. Isinasaad ng pagtutulad ang pagpapatuloy ng sarili sa pamamagitan ng kamatayan at muling pagsilang.
+Inihahambing ang pagpapalit ng katawan ng sarili sa pagtatapon ng isang tao ng mga lumang damit at pagsusuot ng mga bago. Nananatili ang nagsusuot habang nagpapalit ang mga kasuotan; gayundin, iniiwan ng sariling nasa katawan ang isang lumang katawan at kumukuha ng iba. Isinasaad ng pagtutulad ang pagpapatuloy ng sarili sa pamamagitan ng kamatayan at muling pagsilang.
 
 ## 2.23
 
@@ -289,11 +289,11 @@ Para sa isang ipinanganak, tiyak ang kamatayan; para sa isang namatay, tiyak ang
 
 ### Kahulugan
 
-Ang mga nilalang ay hindi nakikita sa kanilang simula, nakikita sa kanilang gitna, at hindi na muling nakikita sa kanilang wakas, inapo ni Bharata. Anong dahilan ng panaghoy ang narito?
+Ang mga nilalang ay hindi nakikita sa kanilang simula, nakikita sa kanilang gitna, at muling hindi nakikita sa kanilang wakas, inapo ni Bharata. Anong dahilan ng panaghoy ang narito?
 
 ### Paliwanag
 
-Hindi nakikita ang mga nilalang bago ang kanilang paglitaw, nakikita sa panahong nasa pagitan, at hindi na muling nakikita kapag nagtapos ang panahong iyon. Nagtatanong si Krishna kung anong sanhi ng panaghoy ang naroon sa pagkakasunod-sunod na ito. Inilalahad ang nakikitang pag-iral ng katawan bilang gitnang yugto sa pagitan ng dalawang hindi nakikitang kalagayan.
+Hindi nakikita ang mga nilalang bago ang kanilang paglitaw, nakikita sa panahong nasa pagitan, at muling hindi nakikita kapag nagtapos ang panahong iyon. Nagtatanong si Krishna kung anong sanhi ng panaghoy ang naroon sa pagkakasunod-sunod na ito. Inilalahad ang nakikitang pag-iral ng katawan bilang gitnang yugto sa pagitan ng dalawang hindi nakikitang kalagayan.
 
 ## 2.29
 
@@ -303,17 +303,17 @@ Nakikita ng isang tao ang sarili bilang kamangha-mangha; nagsasalita ang isa tun
 
 ### Paliwanag
 
-Nakikita, inilalarawan at naririnig ang sarili bilang isang kamangha-mangha. Gayunman ang pakikinig tungkol dito ay hindi awtomatikong nagdadala ng pag-unawa. Pinag-iiba ni Krishna ang pambihirang katangian ng sarili mula sa iba’t ibang paraan ng pagharap ng mga tao sa pagtuturo nito. Tinatapos ng kasunod na taludtod ang pangangatwiran sa pamamagitan ng muling pagpapahayag na hindi mapapatay ang sariling nakakatawan.
+Nakikita, inilalarawan at naririnig ang sarili bilang isang kamangha-mangha. Gayunman ang pakikinig tungkol dito ay hindi awtomatikong nagdadala ng pag-unawa. Pinag-iiba ni Krishna ang pambihirang katangian ng sarili mula sa iba’t ibang paraan ng pagharap ng mga tao sa pagtuturo nito. Tinatapos ng kasunod na taludtod ang pangangatwiran sa pamamagitan ng muling pagpapahayag na hindi mapapatay ang sariling nasa katawan.
 
 ## 2.30
 
 ### Kahulugan
 
-Ang sariling nakakatawan sa katawan ng bawat isa ay laging lampas sa pagkapapatay, inapo ni Bharata. Kaya hindi ka dapat magdalamhati para sa sinumang nilalang.
+Ang sariling nasa katawan sa katawan ng bawat isa ay laging lampas sa pagkapapatay, inapo ni Bharata. Kaya hindi ka dapat magdalamhati para sa sinumang nilalang.
 
 ### Paliwanag
 
-Sinabi ni Krishna na ang sariling nakakatawan sa bawat katawan ay hindi kailanman mapapatay. Kasama sa pahayag ang mga sarili ng lahat ng mandirigmang nasa harap ni Arjuna. Kaya sinabihan niya si Arjuna na huwag magdalamhati para sa sinumang nilalang. Tinatapos nito ang paglalahad tungkol sa sarili bago lumipat ang talakayan sa kaniyang tungkulin bilang isang kshatriya.
+Sinabi ni Krishna na ang sariling nasa katawan sa bawat katawan ay hindi kailanman mapapatay. Kasama sa pahayag ang mga sarili ng lahat ng mandirigmang nasa harap ni Arjuna. Kaya sinabihan niya si Arjuna na huwag magdalamhati para sa sinumang nilalang. Tinatapos nito ang paglalahad tungkol sa sarili bago lumipat ang talakayan sa kaniyang tungkulin bilang isang kshatriya.
 
 ## 2.31
 
@@ -513,7 +513,7 @@ Ang nakaugnay sa pag-unawa ay iniiwan dito ang kapwa mabuti at masamang bunga ng
 
 ### Paliwanag
 
-Tinutukoy ang “kahusayan” ng naunang paglalahad tungkol sa pag-unawa, pagkakapit at kalayaan mula sa pagkaalipin. Ito ang kakayahang makibahagi sa pagkilos nang hindi naaaliw o natatali sa pag-angkin ng mga resulta nito. Kasama sa pagtukoy sa mabuti at masamang resulta ang merito pati na rin ang maling gawain, sapagkat kahit ang kanais-nais na gantimpala ng karma ay maaaring magpatuloy ng siklo ng pagsilang. Binibigyan ng taludtod ang pagkilos ng puwang sa loob ng paglaya sa pamamagitan ng pagpapaliwanag kung paano mababago ang kaugnayan nito sa kumikilos.
+Tinutukoy ang “kahusayan” ng naunang paglalahad tungkol sa pag-unawa, pagkakapit at kalayaan mula sa pagkaalipin. Ito ang kakayahang makibahagi sa pagkilos nang hindi natatali sa pag-angkin ng mga resulta nito. Kasama sa pagtukoy sa mabuti at masamang resulta ang merito pati na rin ang maling gawain, sapagkat kahit ang kanais-nais na gantimpala ng karma ay maaaring magpatuloy ng siklo ng pagsilang. Binibigyan ng taludtod ang pagkilos ng puwang sa loob ng paglaya sa pamamagitan ng pagpapaliwanag kung paano mababago ang kaugnayan nito sa kumikilos.
 
 ## 2.51
 
@@ -583,7 +583,7 @@ Ang taong hindi kumakapit saanman, at hindi nagbubunyi ni namumuhi sa pagtatagpo
 
 ### Paliwanag
 
-Ang taong may matatag na karunungan ay walang kinakapitan at hindi tinatanggap nang labis ang mabuti ni kinamumuhian ang masama. Nagpapatuloy ang mga pagtatagpo sa mabuti at masamang kapalaran, ngunit hindi na ito nagbubunga ng pagdiriwang at pagkasuklam. Inilalapat nito ang pagkapantay ng 2.56 sa mga nararanasan ng isang tao.
+Ang taong may matatag na karunungan ay walang kinakapitan at hindi masayang tinatanggap ang mabuti ni kinamumuhian ang masama. Nagpapatuloy ang mga pagtatagpo sa mabuti at masamang kapalaran, ngunit hindi na ito nagbubunga ng pagdiriwang at pagkasuklam. Inilalapat nito ang pagkapantay ng 2.56 sa mga nararanasan ng isang tao.
 
 ## 2.58
 
@@ -599,7 +599,7 @@ Nagbibigay ang pagong ng larawan ng kakayahang umatras. Hindi kailangang laging 
 
 ### Kahulugan
 
-Lumalayo ang mga bagay ng pandama mula sa isang nakakatawang tao na nagpipigil, bagaman nananatili ang lasa para sa mga ito. Maging ang lasang iyon ay tumitigil kapag nakita ang mas mataas na katotohanan.
+Lumalayo ang mga bagay ng pandama mula sa isang taong may katawan na nagpipigil, bagaman nananatili ang lasa para sa mga ito. Maging ang lasang iyon ay tumitigil kapag nakita ang mas mataas na katotohanan.
 
 ### Paliwanag
 
@@ -679,7 +679,7 @@ Kung walang pagkatipon ng sarili, walang pag-unawa ni tuloy-tuloy na pagninilay;
 
 ### Kahulugan
 
-Kapag sumusunod ang isip sa gumagalang mga pandama, tinatangay nito ang karunungan ng tao gaya ng pagtangay ng hangin sa isang bangka sa ibabaw ng tubig.
+Kapag sumusunod ang isip sa pagala-galang mga pandama, tinatangay nito ang karunungan ng tao gaya ng pagtangay ng hangin sa isang bangka sa ibabaw ng tubig.
 
 ### Paliwanag
 
@@ -719,11 +719,11 @@ Nananatiling puno at hindi natitinag ang karagatan habang pumapasok dito ang mga
 
 ### Kahulugan
 
-Ang taong tumatalikod sa lahat ng pagnanasa, gumagalaw nang walang pag-asam, at malaya sa pagkamakamit at pag-angkin na nakatuon sa sarili ay nakaaabot sa kapayapaan.
+Ang taong tumatalikod sa lahat ng pagnanasa, gumagalaw nang walang pag-asam, at malaya sa pagiging mapag-angkin at pag-angkin na nakatuon sa sarili ay nakaaabot sa kapayapaan.
 
 ### Paliwanag
 
-Inilalarawan ni Krishna ang isang tumatalikod sa lahat ng pagnanasa at gumagalaw nang walang paghahangad, pagkamakamit o pagkamakasarili. Tinatanggihan ng “walang akin” ang pag-angkin ng pagmamay-ari; tinatanggihan ng “walang ako” ang makasariling pagkakakilanlan. Naaabot ng gayong tao ang kapayapaan. Kinukumpleto ng mga katangiang ito ang larawang nagsimula sa 2.55 sa kasiyahan sa sarili.
+Inilalarawan ni Krishna ang isang tumatalikod sa lahat ng pagnanasa at gumagalaw nang walang paghahangad, pagiging mapag-angkin o pagkamakasarili. Tinatanggihan ng “walang akin” ang pag-angkin ng pagmamay-ari; tinatanggihan ng “walang ako” ang makasariling pagkakakilanlan. Naaabot ng gayong tao ang kapayapaan. Kinukumpleto ng mga katangiang ito ang larawang nagsimula sa 2.55 sa kasiyahan sa sarili.
 
 ## 2.72
 

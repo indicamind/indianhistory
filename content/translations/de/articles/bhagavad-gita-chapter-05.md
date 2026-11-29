@@ -261,7 +261,7 @@ Der Yogin findet Glück, Freude und Licht im Inneren. Indem er zu Brahman wird, 
 
 ### Bedeutung
 
-Die Seher, deren Makel geschwunden sind, deren gespaltene Zweifel zerschnitten sind, deren Selbst beherrscht ist und die sich am Wohl aller Wesen erfreuen, erlangen die Befreiung in Brahman.
+Die Seher, deren Makel abgenommen haben, deren gespaltene Zweifel zerschnitten sind, deren Selbst beherrscht ist und die sich am Wohl aller Wesen erfreuen, erlangen die Befreiung in Brahman.
 
 ### Erklärung
 

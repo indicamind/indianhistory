@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Chương 2: hiểu về tự ngã và học cách hành động'
-excerpt: 'Phần chuyển nghĩa gốc và giải thích chi tiết theo bối cảnh cho toàn bộ 72 câu trong chương thứ hai của Gita.'
+excerpt: 'Phần chuyển nghĩa được biên soạn mới và giải thích chi tiết theo bối cảnh cho toàn bộ 72 câu trong chương thứ hai của Gita.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -39,11 +39,11 @@ Krishna quở trách Arjuna vì đã rơi vào sự chán nản này vào thời
 
 ### Nghĩa
 
-Đừng khuất phục trước sự hèn yếu này, Partha; nó không xứng với ngươi. Hãy gạt bỏ sự yếu đuối tầm thường của con tim này và đứng lên, kẻ thiêu rụi quân thù.
+Đừng khuất phục trước sự thiếu nam tính này, Partha; nó không xứng với ngươi. Hãy gạt bỏ sự yếu đuối tầm thường của con tim này và đứng lên, kẻ thiêu rụi quân thù.
 
 ### Giải thích
 
-Krishna bảo Arjuna đừng khuất phục trước *klaibya*, sự thiếu nam tính hay bất lực, và nói rằng điều đó không xứng với ông. Ngài ra lệnh cho ông từ bỏ sự yếu đuối của con tim và đứng lên. Cách gọi “kẻ thiêu rụi quân thù” gợi lại bản lĩnh chiến binh của Arjuna trong khi quở trách sự suy sụp hiện tại của ông.
+Krishna bảo Arjuna đừng khuất phục trước *klaibya*, sự thiếu nam tính hay bất lực về sinh lý, và nói rằng điều đó không xứng với ông. Ngài ra lệnh cho ông từ bỏ sự yếu đuối của con tim và đứng lên. Cách gọi “kẻ thiêu rụi quân thù” gợi lại bản lĩnh chiến binh của Arjuna trong khi quở trách sự suy sụp hiện tại của ông.
 
 ## 2.4
 
@@ -119,11 +119,11 @@ Krishna nói với Arjuna đang sầu muộn trong khi họ vẫn ở giữa hai
 
 ### Nghĩa
 
-Đấng Chí Tôn nói: Ngươi đau buồn cho những kẻ không đáng đau buồn, mà lại nói những lời thông thái. Bậc trí giả không đau buồn cho những người đã lìa đời, cũng không đau buồn cho những người còn sống.
+Đấng Chí Tôn nói: Ngươi đau buồn cho những người mà ngươi không nên đau buồn vì họ, mà lại nói những lời thông thái. Bậc trí giả không đau buồn cho những người đã lìa đời, cũng không đau buồn cho những người còn sống.
 
 ### Giải thích
 
-Krishna nói rằng Arjuna đau buồn cho những người không đáng bị đau buồn trong khi nói những lời nghe có vẻ khôn ngoan. Ngài khẳng định bậc hiểu biết không khóc thương cho người sống lẫn người chết. Phần giải thích tiếp theo phân biệt tự ngã vĩnh cửu với thân xác chịu cái chết.
+Krishna nói rằng Arjuna đau buồn cho những người mà ông không nên đau buồn vì họ trong khi nói những lời nghe có vẻ khôn ngoan. Ngài khẳng định bậc hiểu biết không khóc thương cho người sống lẫn người chết. Phần giải thích tiếp theo phân biệt tự ngã vĩnh cửu với thân xác chịu cái chết.
 
 ## 2.12
 
@@ -209,7 +209,7 @@ Cả người nghĩ tự ngã giết và người nghĩ nó bị giết đều b
 
 ### Nghĩa
 
-Tự ngã không bao giờ sinh và không bao giờ chết. Đã từng tồn tại, nó không về sau mà ngừng tồn tại. Vô sinh, vĩnh cửu, bền vững và thái cổ, nó không bị giết khi thân xác bị giết.
+Tự ngã không bao giờ sinh và không bao giờ chết. Đã tồn tại, nó không ngừng tồn tại về sau. Vô sinh, vĩnh cửu, bền vững và thái cổ, nó không bị giết khi thân xác bị giết.
 
 ### Giải thích
 

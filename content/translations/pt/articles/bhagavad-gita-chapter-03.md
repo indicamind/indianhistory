@@ -35,7 +35,7 @@ Tuas palavras aparentemente misturadas parecem confundir minha compreensão. Diz
 
 ### Explicação
 
-A repetição do sentido de “parecer” deixa espaço para uma distinção que Arjuna ainda não apreendeu. Ele pede um rumo claro porque instruções concorrentes o deixam incapaz de agir. Sua palavra *śreyas* diz respeito ao que é ultimamente benéfico, dando continuidade à pergunta que levantou em 2.7. A resposta de Krishna deve, portanto, explicar como conhecimento e ação se relacionam, além de indicar uma escolha imediata.
+A repetição do sentido de “parecer” deixa espaço para uma distinção que Arjuna ainda não apreendeu. Ele pede um rumo claro porque instruções concorrentes o deixam incapaz de agir. Sua palavra *śreyas* diz respeito ao que é benéfico em última instância, dando continuidade à pergunta que levantou em 2.7. A resposta de Krishna deve, portanto, explicar como conhecimento e ação se relacionam, além de indicar uma escolha imediata.
 
 ## 3.3
 
@@ -101,11 +101,11 @@ Realiza a ação que te cabe fazer. A ação é melhor do que a inação; mesmo 
 
 ### Significado
 
-Exceto pela ação empreendida para o sacrifício, este mundo está ligado pela ação. Portanto, filho de Kunti, realiza a ação com esse propósito, livre de apego.
+Exceto pela ação empreendida para o sacrifício, este mundo está atado pela ação. Portanto, filho de Kunti, realiza a ação com esse propósito, livre de apego.
 
 ### Explicação
 
-*Yajña* significa sacrifício. A ação liga o mundo a menos que seja realizada para o sacrifício, de modo que Krishna ordena a Arjuna que aja com esse propósito sem apego. Os versos seguintes descrevem oferendas aos deuses e os benefícios que eles fornecem em retorno.
+*Yajña* significa sacrifício. A ação ata o mundo a menos que seja realizada para o sacrifício, de modo que Krishna ordena a Arjuna que aja com esse propósito sem apego. Os versos seguintes descrevem oferendas aos deuses e os benefícios que eles fornecem em retorno.
 
 ## 3.10
 

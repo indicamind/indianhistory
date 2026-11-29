@@ -145,7 +145,7 @@ El orden cuádruple de los varnas fue creado por mí según las divisiones de cu
 
 ### Explicación
 
-El verso atribuye a Krishna el orden social cuádruple y señala *guṇa* y *karma*, cualidades y acciones, como sus principios diferenciadores. El capítulo 18 expone más adelante los cuatro grupos y sus deberes. Aquí la afirmación sirve también al argumento sobre la agencia: Krishna reivindica un papel creador mientras permanece inmutable y libre de atadura por la acción. El ordenamiento social y la cuestión del no hacer divino coinciden en una sola frase.
+El verso atribuye a Krishna el orden social cuádruple y señala *guṇa* y *karma*, cualidades y acciones, como sus principios diferenciadores. El capítulo 18 expone más adelante los cuatro grupos y sus deberes. Aquí la afirmación sirve también al argumento sobre la agencia: Krishna reivindica un papel creador mientras permanece inmutable y libre de atadura por la acción. El ordenamiento social y la cuestión de la no agencia divina coinciden en una sola frase.
 
 ## 4.14
 

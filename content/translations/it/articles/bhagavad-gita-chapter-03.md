@@ -35,7 +35,7 @@ Le tue parole apparentemente mescolate sembrano confondere la mia comprensione. 
 
 ### Spiegazione
 
-La ripetizione del senso di «sembrare» lascia spazio a una distinzione che Arjuna non ha ancora afferrato. Chiede un orientamento chiaro perché istruzioni concorrenti lo lasciano incapace di agire. La sua parola *śreyas* riguarda ciò che è ultimamente benefico, proseguendo la domanda sollevata in 2.7. La risposta di Krishna deve dunque spiegare come conoscenza e azione si relazionino, oltre a indicare una scelta immediata.
+La ripetizione del senso di «sembrare» lascia spazio a una distinzione che Arjuna non ha ancora afferrato. Chiede un orientamento chiaro perché istruzioni concorrenti lo lasciano incapace di agire. La sua parola *śreyas* riguarda ciò che è benefico in ultima istanza, proseguendo la domanda sollevata in 2.7. La risposta di Krishna deve dunque spiegare come conoscenza e azione si relazionino, oltre a indicare una scelta immediata.
 
 ## 3.3
 
@@ -91,7 +91,7 @@ Krishna pone chi controlla i sensi e compie l’azione senza attaccamento al di 
 
 ### Significato
 
-Compì l’azione che spetta a te fare. L’azione è migliore dell’inazione; persino sostenere la tua vita corporea non riuscirebbe mediante l’inazione.
+Compi l’azione che spetta a te fare. L’azione è migliore dell’inazione; persino sostenere la tua vita corporea non riuscirebbe mediante l’inazione.
 
 ### Spiegazione
 

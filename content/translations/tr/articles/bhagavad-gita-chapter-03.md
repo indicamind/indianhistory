@@ -280,11 +280,11 @@ Bilge kişiye, eyleme bağlı kalmayı sürdüren insanları sarsmaması söylen
 
 ### Anlam
 
-Tüm eylemler doğanın nitelikleri tarafından gerçekleştirilir. Kavrayışı benlik tarafından karıştırılmış bir kişi şöyle düşünür: Yapan yalnızca benim.
+Tüm eylemler doğanın nitelikleri tarafından gerçekleştirilir. Kavrayışı ego tarafından karıştırılmış bir kişi şöyle düşünür: Yapan yalnızca benim.
 
 ### Açıklama
 
-Doğanın *guṇas*’ı tüm eylemleri gerçekleştirir. “Ben” duygusu olan *ahaṃkāra* tarafından yanıltılan kişi, o eylemleri öze yükler ve “Yapan benim” diye düşünür. Krishna eylemi doğaya yerleştirir ve benliğin faillik iddiasını bir yanılgı olarak belirler.
+Doğanın *guṇas*’ı tüm eylemleri gerçekleştirir. “Ben” duygusu olan *ahaṃkāra* tarafından yanıltılan kişi, o eylemleri öze yükler ve “Yapan benim” diye düşünür. Krishna eylemi doğaya yerleştirir ve egonun faillik iddiasını bir yanılgı olarak belirler.
 
 ## 3.28
 
@@ -394,7 +394,7 @@ Dumanın ateşi örtmesi, tozun aynayı örtmesi ve bir zarın cenini sarması g
 
 ### Açıklama
 
-İmgeler yalnızca yokluğu değil, örtülmüş bir yetiyi gösterir. Ateş dumanla, aynanın yansıtıcı yüzeyi tozla ve cenin de çevresindeki zarla gizlenebilir. Bir sonraki dizeyle birlikte okunduğunda örtülen şey bilgidir. Örnekler, kavrayışı gizleyen koşullara dikkat çekerek arınmayı ve disiplinli uygulamayı bir engeli kaldırmanın yolları olarak anlaşılır kılar.
+İmgeler bir yetinin yokluğunu değil, üzerinin örtülmesini gösterir. Ateş dumanla, aynanın yansıtıcı yüzeyi tozla ve cenin de çevresindeki zarla gizlenebilir. Bir sonraki dizeyle birlikte okunduğunda örtülen şey bilgidir. Örnekler, kavrayışı gizleyen koşullara dikkat çekerek arınmayı ve disiplinli uygulamayı bir engeli kaldırmanın yolları olarak anlaşılır kılar.
 
 ## 3.39
 

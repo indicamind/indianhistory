@@ -140,11 +140,11 @@ Eylemde başarı isteyen insanlar tanrılara tapınır çünkü eylem insan dün
 
 ### Anlam
 
-Dörtlü varna düzeni, niteliklerin ve eylemlerin ayrımlarına göre tarafımdan yaratıldı. Yaratıcısı olsam da beni değişmeyen eylemsiz olarak bil.
+Dörtlü varna düzeni, niteliklerin ve eylemlerin ayrımlarına göre tarafımdan yaratıldı. Yaratıcısı olsam da beni değişmeyen, eyleyen olmayan olarak bil.
 
 ### Açıklama
 
-Dize dörtlü toplumsal düzeni Krishna’ya bağlar ve *guṇa* ile *karma*yı, yani nitelikleri ve eylemleri onun ayırt edici ilkeleri olarak adlandırır. Bölüm 18 daha sonra dört grubu ve görevlerini ortaya koyar. Burada ifade aynı zamanda eyleyicilik konusundaki akıl yürütmeye de hizmet eder: Krishna değişmeden ve eylemle bağlanmadan kalırken yaratıcı bir rol üstlenir. Toplumsal düzenleme ile tanrısal eylemsizlik sorusu tek bir tümcede buluşur.
+Dize dörtlü toplumsal düzeni Krishna’ya bağlar ve *guṇa* ile *karma*yı, yani nitelikleri ve eylemleri onun ayırt edici ilkeleri olarak adlandırır. Bölüm 18 daha sonra dört grubu ve görevlerini ortaya koyar. Burada ifade aynı zamanda eyleyicilik konusundaki akıl yürütmeye de hizmet eder: Krishna değişmeden ve eylemle bağlanmadan kalırken yaratıcı bir rol üstlenir. Toplumsal düzenleme ile tanrısal eyleyen-olmama sorusu tek bir tümcede buluşur.
 
 ## 4.14
 
@@ -214,7 +214,7 @@ Eylemin meyvelerine bağlılığı terk etmiş, her zaman hoşnut ve doyum için
 
 ### Açıklama
 
-Kişi eylemin meyvelerine bağlılığı bırakmıştır, her zaman hoşnuttur ve hiçbir şeye dayanmaz. Krishna, bu kişinin eylemle bütünüyle meşgulken bile hiçbir şey yapmadığını söyler. Dize, süregelen dışsal etkinliğin yanında eylemsizliği ortaya koyarak 4.18’de sunulan eylem ve eylemsizlik ayrımını genişletir.
+Kişi eylemin meyvelerine bağlılığı bırakmıştır, her zaman hoşnuttur ve hiçbir şeye dayanmaz. Krishna, bu kişinin eylemle bütünüyle meşgulken bile hiçbir şey yapmadığını söyler. Dize, süregelen dışsal etkinliğin yanında eyleyen olmamayı ortaya koyarak 4.18’de sunulan eylem ve eylemsizlik ayrımını genişletir.
 
 ## 4.21
 
@@ -264,17 +264,17 @@ Kimi yogiler tanrılara sunulan kurbana yönelir; diğerleri ise kurbanın kendi
 
 ### Açıklama
 
-Kimi yogiler tanrılara kurban sunar. Diğerleri ise 4.24’teki kurban öğelerinin Brahman ile özdeşleştirilmesini sürdürerek kurbanı Brahman’ın ateşine sunar. Krishna; törensel sunuları, ölçülülüğü, çalışmayı ve yaşam soluklarının denetimini içeren bir kurban biçimleri dizelgesi başlatır.
+Kimi yogiler tanrılara kurban sunar. Diğerleri ise 4.24’teki kurban öğelerinin Brahman ile özdeşleştirilmesini sürdürerek kurbanı Brahman’ın ateşine sunar. Krishna; törensel sunuları, öz denetimi, öğrenimi ve yaşam soluklarının denetimini içeren bir kurban biçimleri dizelgesi başlatır.
 
 ## 4.26
 
 ### Anlam
 
-Kimileri işitmeden başlayarak duyuları ölçülülük ateşlerine sunar; diğerleri sesten başlayarak nesneleri duyuların ateşlerine sunar.
+Kimileri işitmeden başlayarak duyuları öz denetim ateşlerine sunar; diğerleri sesten başlayarak nesneleri duyuların ateşlerine sunar.
 
 ### Açıklama
 
-Bir kurbanda duyuların kendileri ölçülülük ateşlerine sunulur. Bir diğerinde ses ve öteki duyu nesneleri duyuların ateşlerine sunulur. Dize, duyusal etkinliğin dizginlenmesini ve nesnelerin duyularca alınmasını betimlemek için kurban yapısını kullanır.
+Bir kurbanda duyuların kendileri öz denetim ateşlerine sunulur. Bir diğerinde ses ve öteki duyu nesneleri duyuların ateşlerine sunulur. Dize, duyusal etkinliğin dizginlenmesini ve nesnelerin duyularca alınmasını betimlemek için kurban yapısını kullanır.
 
 ## 4.27
 
@@ -290,11 +290,11 @@ Duyuların ve yaşam soluklarının tüm etkinlikleri yogik öz denetim ateşine
 
 ### Anlam
 
-Diğerleri maddi varlıkları, çileciliği ya da yogayı sunar; yine başkaları, sarsılmaz adaklarla çabalayarak çalışmayı ve bilgiyi sunar.
+Diğerleri maddi varlıkları, çileciliği ya da yogayı sunar; yine başkaları, sarsılmaz adaklarla çabalayarak öğrenimi ve bilgiyi sunar.
 
 ### Açıklama
 
-Burada adlandırılan kurbanlar maddi varlıklar, çilecilik, yoga, kutsal çalışma ve bilgiden oluşur. Uygulayıcılar, çabalayan ve sarsılmaz adaklar gözeten çilecilerdir. Bu biçimler, Krishna’nın arındırıcı etkisini 4.30’da belirttiği kurbanlar dizelgesine aittir.
+Burada adlandırılan kurbanlar maddi varlıklar, çilecilik, yoga, kutsal metinlerin incelenmesi ve bilgiden oluşur. Uygulayıcılar, çabalayan ve sarsılmaz adaklar gözeten çilecilerdir. Bu biçimler, Krishna’nın arındırıcı etkisini 4.30’da belirttiği kurbanlar dizelgesine aittir.
 
 ## 4.29
 
@@ -350,11 +350,11 @@ Krishna, bilgi kurbanını açıkça maddi varlıklarla yapılan kurbanın üzer
 
 ### Anlam
 
-Bunu eğilip selamlama, araştırıcı sorular ve hizmet yoluyla öğren. Bilen ve hakikati görmüş olanlar sana o bilgiyi öğretecektir.
+Bunu yere kapanma, araştırıcı sorular ve hizmet yoluyla öğren. Bilen ve hakikati görmüş olanlar sana o bilgiyi öğretecektir.
 
 ### Açıklama
 
-Arjuna hakikati bilenlere eğilip selamlama, sorular ve hizmetle yaklaşmalıdır. Bu öğretmenler hakikati gördükleri için bilgiyi aktaracaktır. Öğretmene boyun eğme ve sorgulama, öğrenmenin gerekli araçları arasında birlikte yer alır.
+Arjuna hakikati bilenlere yere kapanma, sorular ve hizmetle yaklaşmalıdır. Bu öğretmenler hakikati gördükleri için bilgiyi aktaracaktır. Öğretmene boyun eğme ve sorgulama, öğrenmenin gerekli araçları arasında birlikte yer alır.
 
 ## 4.35
 

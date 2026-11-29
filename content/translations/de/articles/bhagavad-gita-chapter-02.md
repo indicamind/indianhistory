@@ -499,7 +499,7 @@ Arjuna wird aufgefordert, im Yoga gegründet zu handeln und die Anhaftung loszul
 
 ### Bedeutung
 
-Um seiner Früchte willen verfolgtes Handeln steht weit unter dem Yoga des Verstehens, Dhananjaya. Suche Zuflucht im Verstehen; die Ergebnisse zu ihrem Beweggrund machen, sind bedauernswert.
+Um seiner Früchte willen verfolgtes Handeln steht weit unter dem Yoga des Verstehens, Dhananjaya. Suche Zuflucht im Verstehen; jene, die Ergebnisse zu ihrem Beweggrund machen, sind bedauernswert.
 
 ### Erklärung
 

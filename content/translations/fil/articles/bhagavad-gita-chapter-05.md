@@ -125,7 +125,7 @@ Kumikilos ang mga yogin sa pamamagitan ng katawan, isip, pag-unawa at mga pandam
 
 ### Paliwanag
 
-Kabilang ang lahat ng iba’t ibang kasangkapan ng pagkilos. Nagbibigay ang pagdalisay ng iisang direksiyon sa paggamit ng mga ito, kaya ni ang gawaing pangkatawan ni ang pagsisikap ng isip ay wala sa labas ng pagsasanay. Muling tinukoy ni Krishna ang pagbitiw sa pagkapit bilang mahalaga. Ipinag-iiba rin ng taludtod ang layunin ng espirituwal na paghahanda sa paghahangad ng pansariling gantimpala, na tumutulong ipaliwanag kung bakit inirekomenda kay Arjuna ang disiplinadong pagkilos.
+Kabilang ang lahat ng iba’t ibang kasangkapan ng pagkilos. Nagbibigay ang pagdalisay ng iisang direksiyon sa paggamit ng mga ito, kaya kapwa kabilang sa pagsasanay ang gawaing pangkatawan at ang pagsisikap ng isip. Muling tinukoy ni Krishna ang pagbitiw sa pagkapit bilang mahalaga. Ipinag-iiba rin ng taludtod ang layunin ng espirituwal na paghahanda sa paghahangad ng pansariling gantimpala, na tumutulong ipaliwanag kung bakit inirekomenda kay Arjuna ang disiplinadong pagkilos.
 
 ## 5.12
 
@@ -195,7 +195,7 @@ Tinitingnan ng marurunong nang may pantay na pagtingin ang isang marunong at map
 
 ### Paliwanag
 
-Mula sa isang marunong at mapagpakumbabang Brahmin, umaabot ang mga halimbawa sa mga hayop at sa nagluluto ng aso, *śvapāka*. Ang nagluluto ng aso ay nasa mababa at maruming katayuan sa panlipunang antas na ipinapalagay ng listahan. Pantay ang pagtingin ng marurunong sa kabila ng mga pagkakaibang ito sapagkat, gaya ng sinasabi sa 5.19, ang Brahman ay pantay at walang kapintasan.
+Mula sa isang marunong at mapagpakumbabang Brahmin, umaabot ang mga halimbawa sa mga hayop at sa nagluluto ng aso, *śvapāka*. Ang nagluluto ng aso ay nasa mababa at hindi dalisay na katayuan sa panlipunang antas na ipinapalagay ng listahan. Pantay ang pagtingin ng marurunong sa kabila ng mga pagkakaibang ito sapagkat, gaya ng sinasabi sa 5.19, ang Brahman ay pantay at walang kapintasan.
 
 ## 5.19
 
@@ -285,7 +285,7 @@ Pinananatili ng nagsasanay sa labas ang panlabas na mga pagdampi, itinutuon ang 
 
 ### Paliwanag
 
-Inihihiwalay ng nagsasanay ang panlabas na mga pagdampi ng pandama, ipinapako ang tingin sa pagitan ng mga kilay at pinapantay ang *prāṇa* at *apāna*, ang mga mahahalagang galaw sa loob ng mga butas ng ilong. Ito ang disiplina ng katawan at pandama ng pantas na inilalarawan sa buong pangungusap ng 5.28.
+Inihihiwalay ng nagsasanay ang panlabas na mga pagdampi ng pandama, ipinapako ang tingin sa pagitan ng mga kilay at pinapantay ang *prāṇa* at *apāna*, ang mga galaw ng puwersa ng buhay sa loob ng mga butas ng ilong. Ito ang disiplina ng katawan at pandama ng pantas na inilalarawan sa buong pangungusap ng 5.28.
 
 ## 5.28
 
@@ -305,7 +305,7 @@ Sa pagkilala sa akin bilang tagatanggap at tagatamasa ng mga alay at pagpapakasa
 
 ### Paliwanag
 
-Nagtapos ang kabanata sa personal na pagpapakilala kay Krishna sa loob ng sagradong kaayusang inilarawan nito. Siya ang pinatutunguhan ng mga handog, ang Panginoon ng mga daigdig at ang kaibigan ng mga nilalang. Pinagsasama ng mga tungkuling ito ang pagsamba, kosmikong kapangyarihan at pangangalaga. Kaya pinag-iisa ng huling pangako ng kapayapaan ang kaalaman at pagtalikod sa isang ugnayan kay Krishna, na naghahanda sa debosyonal na oryentasyon sa loob ng turo ng pagninilay sa susunod na kabanata.
+Nagtapos ang kabanata sa personal na pagpapakilala kay Krishna sa loob ng sagradong kaayusang inilarawan nito. Siya ang pinatutunguhan ng mga handog, ang Panginoon ng mga daigdig at ang kaibigan ng mga nilalang. Pinagsasama ng mga tungkuling ito ang pagsamba, kosmikong soberanya at pangangalaga. Kaya pinag-iisa ng huling pangako ng kapayapaan ang kaalaman at pagtalikod sa isang ugnayan kay Krishna, na naghahanda sa debosyonal na oryentasyon sa loob ng turo ng pagninilay sa susunod na kabanata.
 
 ## Mga sanggunian
 

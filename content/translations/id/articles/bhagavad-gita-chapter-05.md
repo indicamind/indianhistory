@@ -13,7 +13,7 @@ textSourceHash: be91a622f3603e49e937763a545a66c30e327139597c525b33c0ffd7692f5296
 sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 ---
 
-Arjuna bertanya apakah pelepasan atau yoga tindakan yang lebih baik. Krishna memuji keduanya tetapi menyebut karma-yoga lebih unggul, lalu menjelaskan pelepasan, ketiadaan rasa sebagai pelaku, dan kebebasan dari buah tindakan. Bab ini menguraikan pandangan yang setara, penolakan atas kesenangan dalam kenikmatan indrawi, dan pembebasan di dalam Brahman. Bab ini berakhir dengan Krishna menyatakan dirinya sebagai penikmat kurban dan pertapaan, Tuhan seluruh dunia, dan sahabat semua makhluk.
+Arjuna bertanya apakah pelepasan atau yoga tindakan yang lebih baik. Krishna memuji keduanya tetapi menyebut karma-yoga lebih unggul, lalu menjelaskan pelepasan, keadaan bukan sebagai pelaku, dan kebebasan dari buah tindakan. Bab ini menguraikan pandangan yang setara, penolakan atas kesenangan dalam kenikmatan indrawi, dan pembebasan di dalam Brahman. Bab ini berakhir dengan Krishna menyatakan dirinya sebagai penikmat kurban dan pertapaan, Tuhan seluruh dunia, dan sahabat semua makhluk.
 
 Setiap **Makna** menyajikan terjemahan teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
 
@@ -105,7 +105,7 @@ Bahkan ketika berbicara, melepaskan, mengambil, membuka dan menutup mata, sang p
 
 ### Penjelasan
 
-Berbicara, mengeluarkan, menggenggam, serta membuka atau menutup mata melengkapi daftar yang dimulai pada 5.8. Sang pengetahui memahami fungsi-fungsi ini sebagai bekerjanya indra-indra di antara objek-objeknya. Pernyataan ini menyangkut ketiadaan rasa sebagai pelaku pada diri selama aktivitas tubuh terus berlangsung.
+Berbicara, buang air, menggenggam, serta membuka atau menutup mata melengkapi daftar yang dimulai pada 5.8. Sang pengetahui memahami fungsi-fungsi ini sebagai bekerjanya indra-indra di antara objek-objeknya. Pernyataan ini menyangkut keadaan bukan sebagai pelaku pada diri selama aktivitas tubuh terus berlangsung.
 
 ## 5.10
 
@@ -151,7 +151,7 @@ Kota bersembilan gerbang adalah tubuh: dua mata, dua telinga, dua lubang hidung,
 
 ### Makna
 
-Sang tuan tidak menciptakan keagenan maupun tindakan-tindakan dunia, tidak pula penyatuan tindakan dengan buahnya. Sebaliknya, kodrat bawaan seseoranglah yang bekerja.
+Sang tuan tidak menciptakan keagenan maupun tindakan-tindakan dunia, tidak pula penyatuan tindakan dengan buahnya. Sebaliknya, kodrat seseorang yang terkondisilah yang bekerja.
 
 ### Penjelasan
 
@@ -195,7 +195,7 @@ Orang bijak memandang dengan pandangan yang setara seorang brahmana yang terpela
 
 ### Penjelasan
 
-Contoh-contohnya berurutan dari seorang Brahmana yang terpelajar dan rendah hati hingga hewan-hewan dan pemakan atau pemasak anjing, *śvapāka*. Pemasak anjing menempati kedudukan yang rendah dan tidak suci dalam hierarki sosial yang diandaikan oleh daftar tersebut. Orang bijak memandang secara setara melampaui perbedaan-perbedaan ini karena, sebagaimana dinyatakan dalam 5.19, Brahman adalah setara dan tanpa cacat.
+Contoh-contohnya berurutan dari seorang Brahmana yang terpelajar dan rendah hati hingga hewan-hewan dan pemasak anjing, *śvapāka*. Pemasak anjing menempati kedudukan yang rendah dan tidak suci dalam hierarki sosial yang diandaikan oleh daftar tersebut. Orang bijak memandang secara setara melampaui perbedaan-perbedaan ini karena, sebagaimana dinyatakan dalam 5.19, Brahman adalah setara dan tanpa cacat.
 
 ## 5.19
 

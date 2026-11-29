@@ -14,7 +14,7 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna trình bày về sự truyền thừa cổ xưa của yoga và việc Ngài lặp đi lặp lại sự hiển lộ để bảo vệ người thiện, tiêu diệt kẻ làm điều sai trái và thiết lập dharma. Ngài giải thích hành động và không hành động, nhiều hình thức hiến tế khác nhau, cùng tri thức thiêu rụi karma. Arjuna được chỉ dẫn phải nhận tri thức từ những người đã thấy chân lý và chặt đứt mối nghi ngờ của mình.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 4.1
 
@@ -140,11 +140,11 @@ Những người muốn thành công trong hành động thờ phụng chư th�
 
 ### Nghĩa
 
-Trật tự varna bốn phần đã được Ta tạo ra theo sự phân chia của các phẩm tính và hành động. Dù là đấng tạo ra nó, hãy biết Ta là đấng không hành động bất biến.
+Trật tự varna bốn phần đã được Ta tạo ra theo sự phân chia của các phẩm tính và hành động. Dù là đấng tạo ra nó, hãy biết Ta là đấng bất biến, không phải là chủ thể hành động.
 
 ### Giải thích
 
-Câu thơ quy trật tự xã hội bốn phần cho Krishna và nêu *guṇa* cùng *karma*, tức phẩm tính và hành động, làm các nguyên tắc phân biệt của nó. Chương 18 về sau trình bày bốn nhóm và bổn phận của họ. Ở đây lời khẳng định cũng phục vụ cho lập luận về tác nhân hành động: Krishna nhận vai trò sáng tạo trong khi vẫn bất biến và không bị hành động trói buộc. Trật tự xã hội và vấn đề tính không hành động thiêng liêng gặp nhau trong cùng một câu.
+Câu thơ quy trật tự xã hội bốn phần cho Krishna và nêu *guṇa* cùng *karma*, tức phẩm tính và hành động, làm các nguyên tắc phân biệt của nó. Chương 18 về sau trình bày bốn nhóm và bổn phận của họ. Ở đây lời khẳng định cũng phục vụ cho lập luận về tác nhân hành động: Krishna nhận vai trò sáng tạo trong khi vẫn bất biến và không bị hành động trói buộc. Trật tự xã hội và vấn đề về việc thần linh không phải là chủ thể hành động gặp nhau trong cùng một câu.
 
 ## 4.14
 
@@ -214,17 +214,17 @@ Mọi việc khởi sự của bậc trí đều thoát khỏi các ham muốn v
 
 ### Giải thích
 
-Người ấy đã buông bỏ sự bám chấp vào hoa trái của hành động, luôn mãn nguyện và không nương tựa vào điều gì. Krishna nói rằng ngay cả khi đang dấn thân trọn vẹn vào hành động, người này hoàn toàn chẳng làm gì cả. Câu thơ nêu tính không hành động song hành với hoạt động bên ngoài tiếp diễn, mở rộng sự phân biệt giữa hành động và không hành động được giới thiệu ở 4.18.
+Người ấy đã buông bỏ sự bám chấp vào hoa trái của hành động, luôn mãn nguyện và không nương tựa vào điều gì. Krishna nói rằng ngay cả khi đang dấn thân trọn vẹn vào hành động, người này hoàn toàn chẳng làm gì cả. Câu thơ nêu trạng thái không phải là chủ thể hành động song hành với hoạt động bên ngoài tiếp diễn, mở rộng sự phân biệt giữa hành động và không hành động được giới thiệu ở 4.18.
 
 ## 4.21
 
 ### Nghĩa
 
-Thoát khỏi kỳ vọng, với tâm trí và bản ngã được chế ngự và mọi tính chiếm hữu đã buông bỏ, người ấy không mắc lỗi nào khi chỉ làm điều duy trì sự sống thân xác.
+Thoát khỏi kỳ vọng, với tâm trí và tự ngã được chế ngự và mọi tính chiếm hữu đã buông bỏ, người ấy không mắc lỗi nào khi chỉ làm điều duy trì sự sống thân xác.
 
 ### Giải thích
 
-Người ấy đã buông bỏ kỳ vọng cùng tài sản chiếm hữu và đưa tâm trí cùng bản ngã vào sự kiểm soát. Hoạt động chỉ tiếp tục để duy trì thân xác. Krishna tuyên bố rằng người này không mắc tội lỗi gì qua hành động như vậy, tiếp tục trình bày về hành động không trói buộc.
+Người ấy đã buông bỏ kỳ vọng cùng tài sản chiếm hữu và đưa tâm trí cùng tự ngã vào sự kiểm soát. Hoạt động chỉ tiếp tục để duy trì thân xác. Krishna tuyên bố rằng người này không mắc tội lỗi gì qua hành động như vậy, tiếp tục trình bày về hành động không trói buộc.
 
 ## 4.22
 

@@ -42,6 +42,166 @@ describe('Build-time social previews', () => {
     fs.writeFileSync(path.join(output, 'assets/generated/blogs.json'), JSON.stringify(blogs));
   }
 
+  async function scriptureContent() {
+    const generated = path.join(output, 'assets/generated');
+    const writeJson = (file, value) => {
+      const destination = path.join(generated, file);
+      fs.mkdirSync(path.dirname(destination), { recursive: true });
+      fs.writeFileSync(destination, JSON.stringify(value));
+    };
+    const catalogue = [{
+      slug: 'bhagavad-gita', name: 'Bhagavad Gita',
+      shortDescription: 'Krishna and Arjuna on action & liberation.',
+      shareImage: 'assets/media/images/bhagavad-gita-krishna-arjuna.jpg',
+      imageAlt: 'Krishna teaching Arjuna on their chariot at Kurukshetra.',
+      englishChapterTitles: ['Arjuna’s Despair', 'The Yoga of Knowledge'],
+    }];
+    const catalogueFile = path.join(root, 'src/app/data/scriptures.ts');
+    fs.mkdirSync(path.dirname(catalogueFile), { recursive: true });
+    fs.writeFileSync(catalogueFile, `export const scriptureBooks = ${JSON.stringify(catalogue)} as const;`);
+    const imageFile = path.join(output, catalogue[0].shareImage);
+    fs.mkdirSync(path.dirname(imageFile), { recursive: true });
+    await sharp(path.join(output, 'assets/media/photo.png')).jpeg().toFile(imageFile);
+    const book = {
+      slug: 'bhagavad-gita', originalTitle: 'श्रीमद्भगवद्गीता',
+      commentaryChapters: [1], englishCommentaryChapters: [1, 2],
+      chapters: [
+        { book: 'bhagavad-gita', number: 1, title: 'अर्जुनविषादयोगः', verseCount: 47 },
+        { book: 'bhagavad-gita', number: 2, title: 'सांख्ययोगः', verseCount: 72 },
+      ],
+    };
+    writeJson('articles.json', []);
+    writeJson('blogs.json', []);
+    writeJson('scriptures.json', [book]);
+    writeJson('scripture-commentary/bhagavad-gita/1.json', { title: 'Gita 1: choice & duty', excerpt: 'Approved English chapter one.' });
+    writeJson('scripture-commentary/bhagavad-gita/2.json', { title: 'English-only chapter two', excerpt: 'English commentary awaiting every translation.' });
+    const editions = {
+      hi: {
+        'India History': 'भारत का इतिहास', 'Bhagavad Gita': 'भगवद्गीता',
+        [catalogue[0].shortDescription]: 'कृष्ण और अर्जुन का कर्म तथा मुक्ति पर संवाद।',
+        [catalogue[0].imageAlt]: 'कुरुक्षेत्र में रथ पर अर्जुन को उपदेश देते कृष्ण।',
+        'Chapter {number}': 'अध्याय {number}',
+        title: 'गीता १: निर्णय और कर्तव्य', excerpt: 'पहले अध्याय का स्वीकृत हिंदी परिचय।',
+      },
+      ar: {
+        'India History': 'تاريخ الهند', 'Bhagavad Gita': 'بهاغافاد غيتا',
+        [catalogue[0].shortDescription]: 'حوار كريشنا وأرجونا حول العمل والتحرر.',
+        [catalogue[0].imageAlt]: 'كريشنا يعلّم أرجونا على عربتهما في كوروكشيترا.',
+        'Chapter {number}': 'الفصل {number}',
+        title: 'غيتا ١: الاختيار والواجب', excerpt: 'مقدمة عربية معتمدة للفصل الأول.',
+      },
+    };
+    for (const [language, { title, excerpt, ...site }] of Object.entries(editions)) {
+      writeJson(`${language}/site.json`, site);
+      writeJson(`${language}/articles.json`, []);
+      writeJson(`${language}/blogs.json`, []);
+      writeJson(`${language}/search-index.json`, []);
+      writeJson(`${language}/scripture-commentary/bhagavad-gita/1.json`, { title, excerpt });
+    }
+    return { book, catalogue: catalogue[0], editions, writeJson };
+  }
+
+  it('writes scripture book and chapter image previews into static heads and reuses one compatible JPEG', async () => {
+    await scriptureContent();
+    const result = await generateSharePages({ root, output, languages: ['en'], siteUrl: 'https://example.test/history/' });
+    const routes = ['scriptures/bhagavad-gita', 'scriptures/bhagavad-gita/1', 'scriptures/bhagavad-gita/2'];
+    const images = [];
+    for (const route of routes) {
+      const html = fs.readFileSync(path.join(output, route, 'index.html'), 'utf8');
+      const head = html.split('</head>')[0];
+      const image = head.match(/property="og:image" content="([^"]+)"/)[1];
+      images.push(image);
+      expect(image.startsWith('https://example.test/history/assets/share/')).toBeTruthy();
+      expect(image.endsWith('.jpg')).toBeTruthy();
+      expect(head).toContain(`rel="canonical" href="https://example.test/history/${route}"`);
+      expect(head).toContain(`property="og:url" content="https://example.test/history/${route}"`);
+      expect(head).toContain(`name="twitter:image" content="${image}"`);
+      expect(head).toContain('name="twitter:card" content="summary_large_image"');
+      expect(head).toContain('property="og:image:type" content="image/jpeg"');
+      expect(head).toContain('property="og:image:width" content="1200"');
+      expect(head).toContain('property="og:image:height" content="630"');
+      expect(head).toContain('property="og:image:alt" content="Krishna teaching Arjuna on their chariot at Kurukshetra."');
+      expect(html).toContain('<base href="/">');
+      expect(html).toContain('<script src="main.js"></script>');
+    }
+    expect(new Set(images).size).toBe(1);
+    const file = images[0].replace('https://example.test/history/', '');
+    const metadata = await sharp(path.join(output, file)).metadata();
+    expect(metadata.format).toBe('jpeg');
+    expect(metadata.width).toBe(1200);
+    expect(metadata.height).toBe(630);
+    expect(result.images).toBe(2); // Site mark plus the shared scripture illustration.
+    const book = fs.readFileSync(path.join(output, routes[0], 'index.html'), 'utf8');
+    const chapter = fs.readFileSync(path.join(output, routes[1], 'index.html'), 'utf8');
+    expect(book).toContain('property="og:title" content="Bhagavad Gita"');
+    expect(book).toContain('property="og:description" content="Krishna and Arjuna on action &amp; liberation."');
+    expect(chapter).toContain('property="og:title" content="Gita 1: choice &amp; duty"');
+    expect(chapter).toContain('name="twitter:description" content="Approved English chapter one."');
+  });
+
+  it('localizes scripture book and chapter metadata, image alt, canonical URLs and alternates', async () => {
+    const { catalogue, editions, writeJson } = await scriptureContent();
+    writeJson('ko/site.json', { 'India History': '인도 역사' });
+    await generateSharePages({ root, output, siteUrl: 'https://example.test/' });
+    const english = fs.readFileSync(path.join(output, 'scriptures/bhagavad-gita/index.html'), 'utf8');
+    const sharedImage = english.match(/property="og:image" content="([^"]+)"/)[1];
+    for (const [language, site] of Object.entries(editions)) {
+      const bookRoute = `${language}/scriptures/bhagavad-gita`;
+      const book = fs.readFileSync(path.join(output, bookRoute, 'index.html'), 'utf8');
+      const chapter = fs.readFileSync(path.join(output, bookRoute, '1/index.html'), 'utf8');
+      expect(book).toContain(`lang="${language}" dir="${language === 'ar' ? 'rtl' : 'ltr'}"`);
+      expect(book).toContain(`property="og:title" content="${site['Bhagavad Gita']}"`);
+      expect(book).toContain(`property="og:description" content="${site[catalogue.shortDescription]}"`);
+      expect(book).toContain(`rel="canonical" href="https://example.test/${bookRoute}"`);
+      expect(chapter).toContain(`property="og:title" content="${site.title}"`);
+      expect(chapter).toContain(`property="og:description" content="${site.excerpt}"`);
+      expect(chapter).toContain(`property="og:url" content="https://example.test/${bookRoute}/1"`);
+      expect(chapter).toContain(`rel="canonical" href="https://example.test/${bookRoute}/1"`);
+      expect(chapter).toContain(`name="twitter:title" content="${site.title}"`);
+      expect(chapter).toContain(`name="twitter:description" content="${site.excerpt}"`);
+      for (const html of [book, chapter]) {
+        expect(html).toContain(`property="og:locale" content="${language === 'ar' ? 'ar_AR' : 'hi_IN'}"`);
+        expect(html).toContain(`property="og:site_name" content="${site['India History']}"`);
+        expect(html).toContain(`property="og:image" content="${sharedImage}"`);
+        expect(html).toContain(`property="og:image:alt" content="${site[catalogue.imageAlt]}"`);
+        expect(html).toContain(`name="twitter:image:alt" content="${site[catalogue.imageAlt]}"`);
+        expect(html).not.toContain('hreflang="ko"');
+      }
+      expect(chapter).toContain('hreflang="en" href="https://example.test/scriptures/bhagavad-gita/1"');
+      expect(chapter).toContain('hreflang="hi" href="https://example.test/hi/scriptures/bhagavad-gita/1"');
+      expect(chapter).toContain('hreflang="ar" href="https://example.test/ar/scriptures/bhagavad-gita/1"');
+    }
+    expect(fs.existsSync(path.join(output, 'ko/scriptures/bhagavad-gita/index.html'))).toBeFalsy();
+  });
+
+  it('keeps English-only commentary and draft or preview prose out of localized scripture previews', async () => {
+    const { book, catalogue, editions, writeJson } = await scriptureContent();
+    // A stray localized file must not bypass the all-translation chapter gate.
+    writeJson('hi/scripture-commentary/bhagavad-gita/2.json', { title: 'Unreleased Hindi title', excerpt: 'Unreleased Hindi description' });
+    await generateSharePages({ root, output, languages: ['en', 'hi'], siteUrl: 'https://example.test/' });
+    const route = path.join(output, 'hi/scriptures/bhagavad-gita/2/index.html');
+    const hindi = fs.readFileSync(route, 'utf8');
+    expect(hindi).toContain('property="og:title" content="भगवद्गीता · अध्याय 2"');
+    expect(hindi).toContain(`property="og:description" content="${editions.hi[catalogue.shortDescription]}"`);
+    expect(hindi).not.toContain('English-only chapter two');
+    expect(hindi).not.toContain('English commentary awaiting every translation.');
+    expect(hindi).not.toContain('Unreleased Hindi');
+    const english = fs.readFileSync(path.join(output, 'scriptures/bhagavad-gita/2/index.html'), 'utf8');
+    expect(english).toContain('property="og:title" content="English-only chapter two"');
+
+    writeJson('scriptures.json', [{ ...book, commentaryChapters: [1, 2] }]);
+    writeJson('scripture-commentary/bhagavad-gita/2.json', { title: 'Private English draft', excerpt: 'Private English excerpt', draft: true });
+    writeJson('hi/scripture-commentary/bhagavad-gita/2.json', { title: 'Private Hindi preview', excerpt: 'Private Hindi excerpt', preview: true });
+    await generateSharePages({ root, output, languages: ['en', 'hi'], siteUrl: 'https://example.test/' });
+    const gatedHindi = fs.readFileSync(route, 'utf8');
+    const gatedEnglish = fs.readFileSync(path.join(output, 'scriptures/bhagavad-gita/2/index.html'), 'utf8');
+    expect(gatedHindi).toContain('property="og:title" content="भगवद्गीता · अध्याय 2"');
+    expect(gatedHindi).not.toContain('Private Hindi');
+    expect(gatedEnglish).not.toContain('Private English');
+    expect(gatedEnglish).toContain('property="og:description" content="Krishna and Arjuna on action &amp; liberation."');
+    expect((gatedHindi.match(/property="og:title"/g) || []).length).toBe(1);
+  });
+
   it('writes crawler-readable metadata, compatible images and canonical aliases without JavaScript', async () => {
     content();
     const result = await generateSharePages({ root, output, languages: ['en'], siteUrl: 'https://example.test/' });

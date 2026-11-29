@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna bertanya mengapa Krishna mendesaknya melakukan tindakan yang mengerikan jika pemahaman lebih tinggi daripada tindakan. Krishna menjelaskan keniscayaan tindakan, kurban dan para dewa, teladan yang ditetapkan para pemimpin, serta pelaksanaan kewajiban diri sendiri. Bab ini berakhir dengan mengidentifikasi hasrat dan kemarahan sebagai musuh yang mengaburkan pengetahuan dan harus ditaklukkan.
 
-Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
+Setiap **Makna** menyajikan teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
 
 ## 3.1
 
@@ -400,7 +400,7 @@ Gambaran-gambaran ini menunjukkan kemampuan yang terselubung, bukan sekadar keti
 
 ### Makna
 
-Pengetahuan ditutupi oleh musuh abadi orang yang berdaya pembeda ini: hasrat, yang sulit dipuaskan dan menyala seperti api, putra Kunti.
+Pengetahuan ditutupi oleh musuh tetap orang yang berdaya pembeda ini: hasrat, yang sulit dipuaskan dan menyala seperti api, putra Kunti.
 
 ### Penjelasan
 
@@ -420,11 +420,11 @@ Indra, pikiran, dan pemahaman adalah tempat tinggal hasrat. Bekerja melalui keti
 
 ### Makna
 
-Oleh karena itu, yang terbaik di antara para Bharata, kendalikanlah indra terlebih dahulu dan taklukkan kekuatan yang merusak ini, yang menghancurkan pengetahuan dan pemahaman yang terwujud.
+Oleh karena itu, yang terbaik di antara para Bharata, kendalikanlah indra terlebih dahulu dan taklukkan kekuatan yang merusak ini, yang menghancurkan pengetahuan dan pemahaman yang dihayati secara langsung.
 
 ### Penjelasan
 
-Krishna memerintahkan Arjuna agar terlebih dahulu menahan indra lalu menghancurkan hasrat. Hasrat disebut penuh dosa dan merusak baik *jñāna*, pengetahuan, maupun *vijñāna*, pemahaman yang terwujud. Indra telah disebut sebagai salah satu tempat tinggalnya pada 3.40 dan menjadi titik awal penahanan yang diperintahkan.
+Krishna memerintahkan Arjuna agar terlebih dahulu menahan indra lalu menghancurkan hasrat. Hasrat disebut penuh dosa dan merusak baik *jñāna*, pengetahuan, maupun *vijñāna*, pemahaman yang dihayati secara langsung. Indra telah disebut sebagai salah satu tempat tinggalnya pada 3.40 dan menjadi titik awal penahanan yang diperintahkan.
 
 ## 3.42
 

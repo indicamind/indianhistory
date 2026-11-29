@@ -183,11 +183,11 @@ Yudhishthira Anantavijaya’yı, Nakula Sughosha’yı, Sahadeva da Manipushpaka
 
 ### Anlam
 
-Büyük okçu Kashi kralı, savaş arabasında dövüşen büyük savaşçı Shikhandi, Dhrishtadyumna, Virata ve yenilmez Satyaki de deniz kabuğu borularını üfledi.
+Büyük okçu Kashi kralı, savaş arabasında dövüşen büyük savaşçı Shikhandi, Dhrishtadyumna, Virata ve yenilmemiş Satyaki de deniz kabuğu borularını üfledi.
 
 ### Açıklama
 
-Kashi kralı, Shikhandi, Dhrishtadyumna, Virata ve Satyaki de boruların sesine katılır. Nitelemeler, becerilerini ve güçlerini över: Kashi kralı büyük bir okçu, Shikhandi savaş arabasında dövüşen büyük bir savaşçı, Satyaki ise yenilmezdir. Liste sonraki dizede devam eder.
+Kashi kralı, Shikhandi, Dhrishtadyumna, Virata ve Satyaki de boruların sesine katılır. Nitelemeler, becerilerini ve güçlerini över: Kashi kralı büyük bir okçu, Shikhandi savaş arabasında dövüşen büyük bir savaşçı, Satyaki ise yenilmemiştir. Liste sonraki dizede devam eder.
 
 ## 1.18
 

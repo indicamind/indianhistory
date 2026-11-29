@@ -230,11 +230,11 @@ Mwenendo huwasilisha kipimo hata wakati hakuna fundisho rasmi linalotolewa. Chag
 
 ### Maana
 
-Partha, hakuna lolote ambalo lazima nilitimize katika walimwengu watatu, hakuna lisilofikiwa ambalo nahitaji kulifikia; hata hivyo naendelea katika tendo.
+Partha, hakuna lolote ambalo lazima nilitimize katika malimwengu matatu, hakuna lisilofikiwa ambalo nahitaji kulifikia; hata hivyo naendelea katika tendo.
 
 ### Maelezo
 
-Krishna anatangaza kwamba hakosi chochote katika walimwengu wowote kati ya watatu na hana wajibu wa kutimiza kwa ajili ya mafanikio yake mwenyewe. Hata hivyo, anatenda. Shughuli yake inatoa mfano wa kimungu wa tendo linalofanywa bila lengo la kibinafsi ambalo bado linapaswa kupatikana.
+Krishna anatangaza kwamba hakosi chochote katika lolote kati ya malimwengu matatu na hana wajibu wa kutimiza kwa ajili ya mafanikio yake mwenyewe. Hata hivyo, anatenda. Shughuli yake inatoa mfano wa kimungu wa tendo linalofanywa bila lengo la kibinafsi ambalo bado linapaswa kupatikana.
 
 ## 3.23
 
@@ -250,11 +250,11 @@ Fundisho kuhusu mwenendo wa mfano sasa linafikia mfano wake wa kimungu. Krishna 
 
 ### Maana
 
-Kama singetenda, walimwengu hawa wangeanguka katika uharibifu. Ningesababisha machafuko na kuwaletea madhara viumbe hawa.
+Kama singetenda, malimwengu haya yangeanguka katika uharibifu. Ningesababisha machafuko na kuwaletea madhara viumbe hawa.
 
 ### Maelezo
 
-Krishna anasema walimwengu wangeangamia ikiwa angesitisha kutenda. Angekuwa chanzo cha *saṅkara*, machafuko au mchanganyiko, na angewaharibu viumbe hawa. Istilahi hii inarudia kuporomoka kwa mpangilio wa kijamii na kifamilia alikokuwa akiogopa Arjuna katika Sura ya 1. Krishna anahusisha kuhifadhiwa kwa walimwengu na tendo lake endelevu.
+Krishna anasema malimwengu yangeangamia ikiwa angesitisha kutenda. Angekuwa chanzo cha *saṅkara*, machafuko au mchanganyiko, na angewaharibu viumbe hawa. Istilahi hii inarudia kuporomoka kwa mpangilio wa kijamii na kifamilia alikokuwa akiogopa Arjuna katika Sura ya 1. Krishna anahusisha kuhifadhiwa kwa malimwengu na tendo lake endelevu.
 
 ## 3.25
 
@@ -440,11 +440,11 @@ Aya inapanga nguvu kutoka hisia kupitia akili na ufahamu hadi nafsi iliyo juu ya
 
 ### Maana
 
-Hivyo ukiijua nafsi kuwa juu ya ufahamu, thibitisha nafsi kupitia nafsi, ewe mwenye mikono yenye nguvu, na umshinde adui mgumu anayechukua umbo la tamaa.
+Hivyo ukiijua nafsi kuwa juu ya ufahamu, imarisha nafsi kupitia nafsi, ewe mwenye mikono yenye nguvu, na umshinde adui mgumu anayechukua umbo la tamaa.
 
 ### Maelezo
 
-Akijua nafsi kuwa juu ya ufahamu, Arjuna anapaswa kuthibitisha nafsi kupitia nafsi na kuua tamaa, adui mgumu. Neno *ātman* linalorudiwa linarejelea nafsi ambayo lazima ithibitishwe na pia kile ambacho kwayo inathibitishwa. Sura inaisha na amri ya kushinda tamaa kupitia maarifa na kujitawala.
+Akijua nafsi kuwa juu ya ufahamu, Arjuna anapaswa kuimarisha nafsi kupitia nafsi na kuua tamaa, adui mgumu. Neno *ātman* linalorudiwa linarejelea nafsi ambayo lazima iimarishwe na pia kile ambacho kwayo inaimarishwa. Sura inaisha na amri ya kushinda tamaa kupitia maarifa na kujitawala.
 
 ## Vyanzo
 

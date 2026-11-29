@@ -145,7 +145,7 @@ A ordem quádrupla dos varnas foi criada por mim segundo as divisões de qualida
 
 ### Explicação
 
-O verso atribui a ordem social quádrupla a Krishna e nomeia *guṇa* e *karma*, qualidades e ações, como seus princípios diferenciadores. O capítulo 18 expõe mais adiante os quatro grupos e seus deveres. Aqui a afirmação serve também ao argumento sobre a agência: Krishna reivindica um papel criador enquanto permanece imutável e não atado pela ação. A ordenação social e a questão do não fazer divino se encontram em uma única frase.
+O verso atribui a ordem social quádrupla a Krishna e nomeia *guṇa* e *karma*, qualidades e ações, como seus princípios diferenciadores. O capítulo 18 expõe mais adiante os quatro grupos e seus deveres. Aqui a afirmação serve também ao argumento sobre a agência: Krishna reivindica um papel criador enquanto permanece imutável e não atado pela ação. A ordenação social e a questão da não autoria divina se encontram em uma única frase.
 
 ## 4.14
 
@@ -211,7 +211,7 @@ Os empreendimentos do sábio são livres de desejos e das intenções formadas e
 
 ### Significado
 
-Tendo abandonado o apego aos frutos da ação, sempre contente e não dependendo de nenhum apoio externo para realização, nada se faz em absoluto mesmo quando plenamente engajado na ação.
+Tendo abandonado o apego aos frutos da ação, sempre contente e não dependendo de nenhum apoio externo para realização, a pessoa nada faz em absoluto, mesmo plenamente engajada na ação.
 
 ### Explicação
 
@@ -411,11 +411,11 @@ Fé, dedicação e controle dos sentidos são as condições para obter o conhec
 
 ### Significado
 
-A pessoa ignorante que carece de fé e está cheia de dúvida perece. Para uma pessoa assim duvidosa não há nem este mundo nem o próximo, nem felicidade.
+A pessoa ignorante que carece de fé e está cheia de dúvida perece. Para uma pessoa assim cheia de dúvidas não há nem este mundo nem o próximo, nem felicidade.
 
 ### Explicação
 
-A pessoa ignorante, sem fé e duvidosa perece. Krishna nega a essa pessoa a felicidade, este mundo e o próximo. A advertência contrasta com a promessa de conhecimento e paz feita à pessoa confiante em 4.39.
+A pessoa ignorante, sem fé e cheia de dúvidas perece. Krishna nega a essa pessoa a felicidade, este mundo e o próximo. A advertência contrasta com a promessa de conhecimento e paz feita à pessoa confiante em 4.39.
 
 ## 4.41
 

@@ -44,6 +44,19 @@ function firstImage(html = '') {
   return { src: attribute('src'), alt: attribute('alt') };
 }
 
+function scriptureCatalogue(root) {
+  const ts = require('typescript');
+  const vm = require('vm');
+  const file = path.join(root, 'src/app/data/scriptures.ts');
+  const compiled = ts.transpileModule(fs.readFileSync(file, 'utf8'), {
+    compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 },
+    fileName: file,
+  });
+  const context = { exports: {} };
+  vm.runInNewContext(compiled.outputText, context, { filename: file });
+  return context.exports.scriptureBooks;
+}
+
 function renderHtml(template, page) {
   const clean = template.replace(/<!-- share-metadata:start -->[\s\S]*?<!-- share-metadata:end -->\s*/g, '');
   const tags = [];
@@ -118,7 +131,7 @@ async function generateSharePages(options = {}) {
     if (!src) return { ...defaultImage, alt: entry.title || SITE_NAME };
     const url = new URL(src.startsWith('/') && !src.startsWith('//') ? src.slice(1) : src, site);
     if (url.protocol !== 'https:') throw new Error(`Share image must use HTTPS: ${src}`);
-    const alt = (entry.shareImage && entry.shareImage !== first.src ? entry.title : first.alt) || entry.title;
+    const alt = entry.imageAlt || (entry.shareImage && entry.shareImage !== first.src ? entry.title : first.alt) || entry.title;
     // External HTTPS overrides are used as supplied; no build-time network call.
     if (url.origin !== site.origin) return { url: url.href, alt };
     if (!url.pathname.startsWith(site.pathname)) throw new Error(`Share image is outside SITE_URL: ${src}`);
@@ -187,11 +200,57 @@ async function generateSharePages(options = {}) {
       }
     }
   }
+  // Social crawlers read the initial HTML rather than running the scripture reader.
+  // Use the shared catalogue for discovery metadata and only published commentary
+  // for chapter-specific copy, preserving the reader's per-language release gate.
+  let scripturePages = 0;
+  if (fs.existsSync(path.join(generated, 'scriptures.json'))) {
+    const catalogue = scriptureCatalogue(root);
+    for (const book of readJson('scriptures.json')) {
+      if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(book.slug)) throw new Error(`Invalid scripture slug: ${book.slug}`);
+      const metadata = catalogue.find(entry => entry.slug === book.slug);
+      if (!metadata) throw new Error(`Missing scripture catalogue entry: ${book.slug}`);
+      for (const language of languages) {
+        const copy = language === 'en' ? {} : readJson(language + '/site.json');
+        const translate = value => copy[value] || value;
+        const name = translate(metadata.name);
+        const description = translate(metadata.shortDescription);
+        const siteName = translate(SITE_NAME);
+        const image = await imageFor({
+          title: name, shareImage: metadata.shareImage, imageAlt: translate(metadata.imageAlt || metadata.name),
+        });
+        const writeScripturePage = (canonical, title, excerpt) => {
+          const route = routeFor(language, canonical);
+          writePage(route, renderHtml(template, {
+            title, description: excerpt, type: 'website', language, siteName, image,
+            url: absolute(route),
+            alternates: languages.map(code => ({ language: code, url: absolute(routeFor(code, canonical)) })),
+          }));
+          scripturePages++;
+        };
+        writeScripturePage(`scriptures/${book.slug}`, name, description);
+        const available = language === 'en'
+          ? (book.englishCommentaryChapters ?? book.commentaryChapters) : book.commentaryChapters;
+        for (const chapter of book.chapters) {
+          if (!Number.isSafeInteger(chapter.number) || chapter.number < 1) throw new Error(`Invalid scripture chapter: ${chapter.number}`);
+          let commentary;
+          if (available.includes(chapter.number)) {
+            const prefix = language === 'en' ? '' : language + '/';
+            const candidate = readJson(`${prefix}scripture-commentary/${book.slug}/${chapter.number}.json`);
+            if (!candidate.draft && !candidate.preview) commentary = candidate;
+          }
+          const chapterLabel = translate('Chapter {number}').replace('{number}', new Intl.NumberFormat(language).format(chapter.number));
+          writeScripturePage(`scriptures/${book.slug}/${chapter.number}`,
+            commentary?.title || `${name} · ${chapterLabel}`, commentary?.excerpt || description);
+        }
+      }
+    }
+  }
   fs.writeFileSync(path.join(output, 'index.html'), renderHtml(template, {
     title: SITE_NAME, description: SITE_NAME, type: 'website', url: site.href,
     image: { ...defaultImage, alt: SITE_NAME },
   }));
-  return { entries: entries.length, languages: languages.length, pages: pages.length, images: imageCache.size + 1 };
+  return { entries: entries.length, languages: languages.length, pages: pages.length, images: imageCache.size + 1, scripturePages };
 }
 
 module.exports = { escapeHtml, firstImage, renderHtml, generateSharePages };

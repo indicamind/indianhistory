@@ -402,7 +402,7 @@ Arjuna berkata bahwa keserakahan telah membutakan pihak lawan terhadap kesalahan
 
 ### Makna
 
-Mengapa kita tidak tahu untuk menjauhi dosa ini, Janardana, ketika kita melihat dengan jelas kerusakan yang disebabkan oleh penghancuran keluarga?
+Bagaimana mungkin kita tidak tahu untuk menjauhi dosa ini, Janardana, ketika kita melihat dengan jelas kerusakan yang disebabkan oleh penghancuran keluarga?
 
 ### Penjelasan
 

@@ -75,7 +75,7 @@ Obwohl ungeboren, von unvergänglichem Wesen und Herr der Geschöpfe, manifestie
 
 ### Erklärung
 
-Der Vers stellt göttliche Freiheit neben die Manifestation in der Welt. *Ātma-māyā* benennt Krishnas eigene Kraft bei diesem Akt. Traditionelle Deutungen beschreiben ihre Natur unterschiedlich: Shankara betont die Manifestation als ein durch göttliche *māyā* verkörpertes Erscheinen, während Ramanuja die frei gewählte Manifestation des Herrn ohne Verlust göttlicher Eigenschaften hervorhebt. Beide unterscheiden dieses Erscheinen von einer gewöhnlichen Geburt unter dem Druck des Karma. [3]
+Der Vers stellt göttliche Freiheit neben die Manifestation in der Welt. *Ātma-māyā* benennt Krishnas eigene Kraft bei diesem Akt. Traditionelle Deutungen beschreiben ihre Natur unterschiedlich: Shankara betont die Manifestation als ein durch göttliche *māyā* bewirktes Erscheinen als verkörpert, während Ramanuja die frei gewählte Manifestation des Herrn ohne Verlust göttlicher Eigenschaften hervorhebt. Beide unterscheiden dieses Erscheinen von einer gewöhnlichen Geburt unter dem Druck des Karma. [3]
 
 ## 4.7
 
@@ -141,11 +141,11 @@ Menschen, die Erfolg im Handeln wollen, verehren die Götter, weil Handeln in de
 
 ### Bedeutung
 
-Die vierfache Varna-Ordnung wurde von mir gemäß den Einteilungen der Eigenschaften und Handlungen geschaffen. Obwohl ihr Schöpfer, erkenne mich als den unwandelbaren Nicht-Handelnden.
+Die vierfache Varna-Ordnung wurde von mir gemäß den Einteilungen der Eigenschaften und Handlungen geschaffen. Obwohl ihr Schöpfer, erkenne mich als den unwandelbaren Nicht-Täter.
 
 ### Erklärung
 
-Der Vers schreibt die vierfache gesellschaftliche Ordnung Krishna zu und nennt *guṇa* und *karma*, Eigenschaften und Handlungen, als ihre unterscheidenden Prinzipien. Kapitel 18 legt später die vier Gruppen und ihre Pflichten dar. Hier dient die Aussage zugleich dem Argument über Urheberschaft: Krishna beansprucht eine schöpferische Rolle, während er unwandelbar und vom Handeln ungebunden bleibt. Gesellschaftliche Ordnung und die Frage göttlichen Nicht-Handelns treffen in einem einzigen Satz zusammen.
+Der Vers schreibt die vierfache gesellschaftliche Ordnung Krishna zu und nennt *guṇa* und *karma*, Eigenschaften und Handlungen, als ihre unterscheidenden Prinzipien. Kapitel 18 legt später die vier Gruppen und ihre Pflichten dar. Hier dient die Aussage zugleich dem Argument über Urheberschaft: Krishna beansprucht eine schöpferische Rolle, während er unwandelbar und vom Handeln ungebunden bleibt. Gesellschaftliche Ordnung und die Frage göttlicher Nicht-Täterschaft treffen in einem einzigen Satz zusammen.
 
 ## 4.14
 
@@ -215,7 +215,7 @@ Wer die Anhaftung an die Früchte des Handelns aufgegeben hat, stets zufrieden i
 
 ### Erklärung
 
-Der Mensch hat die Anhaftung an die Früchte des Handelns aufgegeben, ist stets zufrieden und hängt von nichts ab. Krishna sagt, dass dieser Mensch, selbst wenn er völlig im Handeln begriffen ist, überhaupt nichts tut. Der Vers stellt Nicht-Handeln neben fortbestehende äußere Tätigkeit und führt die in 4.18 begonnene Unterscheidung zwischen Handeln und Nichthandeln weiter.
+Der Mensch hat die Anhaftung an die Früchte des Handelns aufgegeben, ist stets zufrieden und hängt von nichts ab. Krishna sagt, dass dieser Mensch, selbst wenn er völlig im Handeln begriffen ist, überhaupt nichts tut. Der Vers stellt Nicht-Täterschaft neben fortbestehende äußere Tätigkeit und führt die in 4.18 begonnene Unterscheidung zwischen Handeln und Nichthandeln weiter.
 
 ## 4.21
 

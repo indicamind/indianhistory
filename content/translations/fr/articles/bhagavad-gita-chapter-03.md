@@ -55,7 +55,7 @@ On n’atteint pas la libération de l’action simplement en laissant les actio
 
 ### Explication
 
-*Naiṣkarmya* est la libération de l’action et de ses effets liants. Laisser ses devoirs inaccomplis ne la produit pas, et embrasser le renoncement ne produit pas par soi-même la perfection. Krishna rejette l’hypothèse selon laquelle cesser l’activité extérieure suffirait pour la délivrance.
+*Naiṣkarmya* est la libération de l’action et de ses effets liants. Laisser ses devoirs inaccomplis ne la produit pas, et embrasser le renoncement ne produit pas à lui seul la perfection. Krishna rejette l’hypothèse selon laquelle cesser l’activité extérieure suffirait pour la délivrance.
 
 ## 3.5
 

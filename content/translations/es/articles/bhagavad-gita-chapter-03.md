@@ -35,7 +35,7 @@ Tus palabras aparentemente mezcladas parecen confundir mi entendimiento. Dime un
 
 ### Explicación
 
-La repetición del sentido de «parecer» deja lugar a una distinción que Arjuna aún no ha comprendido. Pide un rumbo claro porque las instrucciones contrapuestas le impiden actuar. Su palabra *śreyas* se refiere a lo que es últimamente beneficioso, continuando la pregunta que planteó en 2.7. Por ello, la respuesta de Krishna debe explicar cómo se relacionan el conocimiento y la acción, además de señalar una elección inmediata.
+La repetición del sentido de «parecer» deja lugar a una distinción que Arjuna aún no ha comprendido. Pide un rumbo claro porque las instrucciones contrapuestas le impiden actuar. Su palabra *śreyas* se refiere a lo que es beneficioso en último término, continuando la pregunta que planteó en 2.7. Por ello, la respuesta de Krishna debe explicar cómo se relacionan el conocimiento y la acción, además de señalar una elección inmediata.
 
 ## 3.3
 
@@ -175,7 +175,7 @@ Quien no sigue el ciclo así puesto en marcha, sino que vive de manera errónea 
 
 ### Explicación
 
-El ciclo es el orden sacrificial descrito en 3.10–15. Krishna llama pecadora, entregada al goce sensual y vana a la persona que no lo sigue. El rechazo a participar en el sacrificio se condena junto con una vida orientada hacia los placeres de los sentidos.
+El ciclo es el orden sacrificial descrito en 3.10–15. Krishna llama pecadora y entregada al goce sensual a la persona que no lo sigue, y dice que vive en vano. El rechazo a participar en el sacrificio se condena junto con una vida orientada hacia los placeres de los sentidos.
 
 ## 3.17
 

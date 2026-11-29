@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna bertanya mengapa Krishna menggesanya melakukan tindakan yang mengerikan jika pemahaman lebih tinggi daripada tindakan. Krishna menjelaskan kemestian tindakan, korban dan para dewa, teladan yang ditetapkan oleh para pemimpin, serta pelaksanaan kewajipan diri sendiri. Bab ini berakhir dengan mengenal pasti nafsu keinginan dan kemarahan sebagai musuh yang mengaburkan pengetahuan dan mesti ditewaskan.
 
-Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
+Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
 
 ## 3.1
 
@@ -420,11 +420,11 @@ Deria, fikiran dan pemahaman ialah tempat kediaman nafsu keinginan. Beroperasi m
 
 ### Makna
 
-Oleh itu, yang terbaik antara para Bharata, kawallah deria terlebih dahulu dan tewaskanlah kuasa yang memudaratkan ini, yang memusnahkan pengetahuan dan pemahaman yang terwujud.
+Oleh itu, yang terbaik antara para Bharata, kawallah deria terlebih dahulu dan tewaskanlah kuasa yang memudaratkan ini, yang memusnahkan pengetahuan dan pemahaman yang dihayati secara langsung.
 
 ### Huraian
 
-Krishna memerintahkan Arjuna supaya terlebih dahulu menahan deria dan kemudian memusnahkan nafsu keinginan. Ia digelar berdosa dan pemusnah bagi kedua-dua *jñāna*, pengetahuan, dan *vijñāna*, pemahaman yang terwujud. Deria dinamakan antara tempat kediamannya dalam 3.40 dan merupakan titik permulaan penahanan yang diperintahkan.
+Krishna memerintahkan Arjuna supaya terlebih dahulu menahan deria dan kemudian memusnahkan nafsu keinginan. Ia digelar berdosa dan pemusnah bagi kedua-dua *jñāna*, pengetahuan, dan *vijñāna*, pemahaman yang dihayati secara langsung. Deria dinamakan antara tempat kediamannya dalam 3.40 dan merupakan titik permulaan penahanan yang diperintahkan.
 
 ## 3.42
 

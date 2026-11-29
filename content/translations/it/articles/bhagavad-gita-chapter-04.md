@@ -145,7 +145,7 @@ Il quadruplice ordine dei varna è stato creato da me secondo le divisioni delle
 
 ### Spiegazione
 
-Il verso attribuisce a Krishna il quadruplice ordine sociale e indica *guṇa* e *karma*, qualità e azioni, come i suoi principi differenzianti. Il capitolo 18 espone più avanti i quattro gruppi e i loro doveri. Qui l’affermazione serve anche l’argomento sull’agire: Krishna rivendica un ruolo creatore pur restando immutabile e non vincolato dall’azione. Ordinamento sociale e questione del non-agire divino s’incontrano in una sola frase.
+Il verso attribuisce a Krishna il quadruplice ordine sociale e indica *guṇa* e *karma*, qualità e azioni, come i suoi principi differenzianti. Il capitolo 18 espone più avanti i quattro gruppi e i loro doveri. Qui l’affermazione serve anche l’argomento sull’essere agente: Krishna rivendica un ruolo creatore pur restando immutabile e non vincolato dall’azione. Ordinamento sociale e questione del non essere agente di Krishna s’incontrano in una sola frase.
 
 ## 4.14
 
@@ -195,7 +195,7 @@ Chi vede inazione nell’azione e azione nell’inazione è saggio tra gli uomin
 
 ### Spiegazione
 
-La persona saggia vede inazione dentro l’azione e azione dentro l’inazione. La distinzione riguarda il vero carattere dell’agire anziché la mera presenza o assenza di movimento corporeo. I versi seguenti descrivono il conoscente che continua ad agire pur essendo libero dal desiderio, dall’attaccamento e dagli effetti vincolanti dell’azione.
+La persona saggia vede inazione dentro l’azione e azione dentro l’inazione. La distinzione riguarda il vero carattere dell’essere agente anziché la mera presenza o assenza di movimento corporeo. I versi seguenti descrivono il conoscente che continua ad agire pur essendo libero dal desiderio, dall’attaccamento e dagli effetti vincolanti dell’azione.
 
 ## 4.19
 
@@ -215,7 +215,7 @@ Avendo abbandonato l’attaccamento ai frutti dell’azione, sempre appagato e n
 
 ### Spiegazione
 
-La persona ha rinunciato all’attaccamento ai frutti dell’azione, è sempre appagata e non dipende da nulla. Krishna dice che, pur essendo pienamente impegnata nell’azione, questa persona non fa nulla affatto. Il verso afferma il non-agire accanto a una continua attività esteriore, estendendo la distinzione tra azione e inazione introdotta in 4.18.
+La persona ha rinunciato all’attaccamento ai frutti dell’azione, è sempre appagata e non dipende da nulla. Krishna dice che, pur essendo pienamente impegnata nell’azione, questa persona non fa nulla affatto. Il verso afferma il non essere agente accanto a una continua attività esteriore, estendendo la distinzione tra azione e inazione introdotta in 4.18.
 
 ## 4.21
 

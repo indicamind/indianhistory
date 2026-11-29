@@ -39,11 +39,11 @@ Krishna, Arjuna’yı kritik bir anda bu yılgınlığa düştüğü için azarl
 
 ### Anlam
 
-Bu erkeksizliğe boyun eğme, Partha; bu sana yakışmaz. Yürekteki bu bayağı zayıflığı at ve ayağa kalk, düşmanları yakan.
+Bu erkeklikten yoksunluğa boyun eğme, Partha; bu sana yakışmaz. Yürekteki bu bayağı zayıflığı at ve ayağa kalk, düşmanları yakan.
 
 ### Açıklama
 
-Krishna, Arjuna’ya *klaibya*ya, yani erkeksizliğe ya da güçsüzlüğe boyun eğmemesini söyler ve bunun ona yakışmadığını belirtir. Yürek zayıflığını bırakıp ayağa kalkmasını buyurur. “Düşmanları yakan” hitabı, bir savaşçı olarak Arjuna’nın gücünü hatırlatırken şimdiki çöküşünü azarlar.
+Krishna, Arjuna’ya *klaibya*ya, yani erkeklikten yoksunluğa ya da iktidarsızlığa boyun eğmemesini söyler ve bunun ona yakışmadığını belirtir. Yürek zayıflığını bırakıp ayağa kalkmasını buyurur. “Düşmanları yakan” hitabı, bir savaşçı olarak Arjuna’nın gücünü hatırlatırken şimdiki çöküşünü azarlar.
 
 ## 2.4
 
@@ -579,11 +579,11 @@ Sağlam bilgelikli bilge acıyla sarsılmaz ve hazlara özlem duymaz. Bağlılı
 
 ### Anlam
 
-Hiçbir yere tutunmayan, uygun ve uygunsuz koşullarla karşılaştığında ne coşan ne de nefret eden kişinin bilgeliği sağlamca yerleşmiştir.
+Hiçbir yere tutunmayan, olumlu ve olumsuz koşullarla karşılaştığında ne coşan ne de nefret eden kişinin bilgeliği sağlamca yerleşmiştir.
 
 ### Açıklama
 
-Yerleşik bilgelikli kişi hiçbir şeye bağlı değildir; uygun olanı hoş karşılamaz ve uygunsuz olandan nefret etmez. İyi ve kötü talihle karşılaşmalar sürer, ancak bunlar artık sevinç ve tiksinti doğurmaz. Bu, 2.56’daki eşitliği kişinin karşılaştığı şeylere uygular.
+Yerleşik bilgelikli kişi hiçbir şeye bağlı değildir; olumlu olanı hoş karşılamaz ve olumsuz olandan nefret etmez. İyi ve kötü talihle karşılaşmalar sürer, ancak bunlar artık sevinç ve tiksinti doğurmaz. Bu, 2.56’daki eşitliği kişinin karşılaştığı şeylere uygular.
 
 ## 2.58
 

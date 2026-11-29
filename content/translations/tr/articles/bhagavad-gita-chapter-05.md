@@ -41,7 +41,7 @@ Krishna her iki yönelimin de kurtarıcı amacını kabul ederken Arjuna’ya ke
 
 ### Anlam
 
-Ne nefret eden ne de arzulayan kişiyi sürekli feragat etmiş biri olarak tanı. Karşıt çekimlerden özgür olan o kişi, güçlü kollu olan, esaretten kolayca kurtulur.
+Ne nefret eden ne de arzulayan kişiyi sürekli feragat etmiş biri olarak tanı. Karşıt çekimlerden özgür olan o kişi, ey güçlü kollu, esaretten kolayca kurtulur.
 
 ### Açıklama
 
@@ -71,7 +71,7 @@ Krishna bu yakınlaşmayı, ulaşılan hâl veya varış yeri anlamına gelen *s
 
 ### Anlam
 
-Yoga olmadan feragate ulaşmak zordur, güçlü kollu olan. Yogaya bağlanmış olan derin düşüncedeki kişi çok geçmeden Brahman’a ulaşır.
+Yoga olmadan feragate ulaşmak zordur, ey güçlü kollu. Yogaya bağlanmış olan derin düşüncedeki kişi çok geçmeden Brahman’a ulaşır.
 
 ### Açıklama
 

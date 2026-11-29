@@ -13,7 +13,7 @@ textSourceHash: be91a622f3603e49e937763a545a66c30e327139597c525b33c0ffd7692f5296
 sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 ---
 
-Arjuna anauliza kama kujinyima au yoga ya matendo ni bora zaidi. Krishna anaisifu yote miwili lakini anaiita karma-yoga kuwa bora zaidi, kisha anaeleza kujinyima, kutokuwa mtendaji na uhuru kutokana na matunda ya matendo. Sura hii inaeleza mtazamo sawa, kuachana na furaha katika anasa za hisi, na ukombozi ndani ya Brahman. Inahitimisha Krishna akijitambulisha kama mfurahiaji wa dhabihu na kujinyima kwa juhudi, Bwana wa ulimwengu wote na rafiki wa viumbe vyote.
+Arjuna anauliza kama kujinyima au yoga ya matendo ni bora zaidi. Krishna anaisifu yote miwili lakini anaiita karma-yoga kuwa bora zaidi, kisha anaeleza kujinyima, kutokuwa mtendaji na uhuru kutokana na matunda ya matendo. Sura hii inaeleza mtazamo sawa, kuachana na furaha katika anasa za hisi, na ukombozi ndani ya Brahman. Inahitimisha Krishna akijitambulisha kama mfurahiaji wa dhabihu na kujinyima kwa juhudi, Bwana wa malimwengu yote na rafiki wa viumbe vyote.
 
 Kila sehemu ya **Maana** inawasilisha kwa Kiswahili maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]
 
@@ -115,7 +115,7 @@ Yeyote anayeweka matendo ndani ya Brahman na kutenda baada ya kuacha kushikamana
 
 ### Maelezo
 
-Taswira ya yungiyungi inaonyesha kugusana bila kushikamana. Jani linabaki katika mazingira yake ya maji, ilhali maji hayashikamani nalo kwa njia ya kawaida. Vivyo hivyo, mtekelezaji anatenda huku akitoa shughuli kwa Brahman na kuacha umiliki. Sitiari hii inatoa umbo linaloonekana kwa hoja ya sura hii kwamba uhuru wa kiroho unaweza kuishiwa kupitia uhusiano uliobadilishwa na matendo.
+Taswira ya yungiyungi inaonyesha kugusana bila kushikamana. Jani linabaki katika mazingira yake ya maji, ilhali maji hayashikamani nalo kwa njia ya kawaida. Vivyo hivyo, mtekelezaji anatenda huku akitoa shughuli kwa Brahman na kuacha umiliki. Sitiari hii inatoa umbo linaloonekana kwa hoja ya sura hii kwamba mtu anaweza kuishi katika uhuru wa kiroho kupitia uhusiano uliobadilika na matendo.
 
 ## 5.11
 
@@ -151,11 +151,11 @@ Mji wenye milango tisa ni mwili: macho mawili, masikio mawili, matundu mawili ya
 
 ### Maana
 
-Bwana haumbi utendaji wala matendo ya ulimwengu, wala kuunganishwa kwa tendo na tunda lake. Badala yake, asili ya mtu iliyozoeleka ndiyo inayofanya kazi.
+Bwana haumbi uwezo wa kuwa mtendaji wala matendo ya ulimwengu, wala kuunganishwa kwa tendo na tunda lake. Badala yake, asili ya mtu iliyofungamana na hali ndiyo inayofanya kazi.
 
 ### Maelezo
 
-*Prabhu* maana yake ni bwana au mtawala. Aya hii inakanusha kwamba bwana huyo huumba utendaji, matendo au uhusiano kati ya matendo na matunda yake. *Svabhāva*, asili, ndiyo inayofanya kazi. Utofautishaji huu unahusisha uzalishaji wa matendo na asili badala ya nafsi iliyo huru.
+*Prabhu* maana yake ni bwana au mtawala. Aya hii inakanusha kwamba bwana huyo huumba uwezo wa kuwa mtendaji, matendo au uhusiano kati ya matendo na matunda yake. *Svabhāva*, asili, ndiyo inayofanya kazi. Utofautishaji huu unahusisha uzalishaji wa matendo na asili badala ya nafsi yenye mamlaka.
 
 ## 5.15
 
@@ -215,7 +215,7 @@ Anayemjua Brahman na kusimama imara katika Brahman hapaswi kufurahia kupita kias
 
 ### Maelezo
 
-Mtazamo sawa wa aya zilizotangulia sasa unajitokeza katika mwitikio wa mtu kwa matukio. Uzoefu unaopendeza na usiopendeza bado hutokea, huku uelewa ukibaki thabiti yanapofika. Hii inarudi kwenye maelezo ya hekima thabiti katika Sura ya 2. Kusimama imara katika Brahman kunadhihirishwa katika namna ya kukabiliana na hali zinazobadilika, kukipa fundisho la kimetafizikia uhusiano wa moja kwa moja na maisha yanayoishiwa.
+Mtazamo sawa wa aya zilizotangulia sasa unajitokeza katika mwitikio wa mtu kwa matukio. Uzoefu unaopendeza na usiopendeza bado hutokea, huku uelewa ukibaki thabiti yanapofika. Hii inarudi kwenye maelezo ya hekima thabiti katika Sura ya 2. Kusimama imara katika Brahman kunadhihirishwa katika namna ya kukabiliana na hali zinazobadilika, kukipa fundisho la kimetafizikia uhusiano wa moja kwa moja na uzoefu wa maisha.
 
 ## 5.21
 
@@ -301,14 +301,14 @@ Mwenye hekima hudhibiti hisi, akili na uelewa, hutafuta ukombozi na ametupilia m
 
 ### Maana
 
-Kwa kunijua mimi kama mpokeaji na mfurahiaji wa dhabihu na kujinyima kwa juhudi, Bwana mkuu wa ulimwengu wote na rafiki wa viumbe vyote, mtu hufikia amani.
+Kwa kunijua mimi kama mpokeaji na mfurahiaji wa dhabihu na kujinyima kwa juhudi, Bwana mkuu wa malimwengu yote na rafiki wa viumbe vyote, mtu hufikia amani.
 
 ### Maelezo
 
-Sura inahitimisha kwa kumtambulisha Krishna kibinafsi ndani ya mpangilio mtakatifu ilioueleza. Yeye ndiye ambaye matoleo yanaelekezwa kwake, Bwana wa ulimwengu na rafiki wa viumbe. Majukumu haya yanaleta pamoja ibada, enzi kuu ya ulimwengu na uangalizi. Ahadi ya mwisho ya amani hivyo inaunganisha maarifa na kujinyima na uhusiano na Krishna, ikiandaa mwelekeo wa ibada ndani ya fundisho la kutafakari la sura inayofuata.
+Sura inahitimisha kwa kumtambulisha Krishna kibinafsi ndani ya mpangilio mtakatifu ilioueleza. Yeye ndiye ambaye matoleo yanaelekezwa kwake, Bwana wa malimwengu na rafiki wa viumbe. Majukumu haya yanaleta pamoja ibada, enzi kuu ya ulimwengu na uangalizi. Ahadi ya mwisho ya amani hivyo inaunganisha maarifa na kujinyima na uhusiano na Krishna, ikiandaa mwelekeo wa ibada ndani ya fundisho la kutafakari la sura inayofuata.
 
 ## Vyanzo
 
-1. **Bhagavad Gita, Sura ya 5, chanzo cha Kisanskriti.** Maandishi ya Devanagari yanayoonyeshwa na IAST iliyozalishwa yanafuata unakili wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliofungwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unakili ya ndani yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi wa juu haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Sura ya 5, chanzo cha Kisanskriti.** Maandishi ya Devanagari yanayoonyeshwa na IAST iliyozalishwa yanafuata unakili wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliofungwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unakili ya ndani yaliyorekodiwa na kisomaji hiki. Tafsiri na ufafanuzi wa kisasa kutoka chanzo cha awali haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya V.** Ulinganisho ulio katika milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia kulingana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).

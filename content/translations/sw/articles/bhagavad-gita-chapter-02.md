@@ -43,7 +43,7 @@ Usisalimu amri kwa udhaifu huu usiokuwa wa kiume, Partha; haukufai. Tupa mbali u
 
 ### Maelezo
 
-Krishna anamwambia Arjuna asikubali *klaibya*, ukosefu wa ujasiri au unyonge, na anasema haumfai. Anamwamuru kuacha udhaifu wa moyo na kusimama. Jina la heshima “mteketezaji wa maadui” linakumbusha uhodari wa Arjuna kama mpiganaji huku likikemea kuvunjika kwake kwa sasa.
+Krishna anamwambia Arjuna asikubali *klaibya*, ukosefu wa uanaume au kutokuwa na nguvu za kiume, na anasema haumfai. Anamwamuru kuacha udhaifu wa moyo na kusimama. Jina la heshima “mteketezaji wa maadui” linakumbusha uhodari wa Arjuna kama mpiganaji huku likikemea kuvunjika kwake kwa sasa.
 
 ## 2.4
 
@@ -179,11 +179,11 @@ Krishna anatofautisha *sat*, kilicho halisi au kilichopo, na *asat*, kisicho hal
 
 ### Maana
 
-Jua kama kisichoharibika kile ambacho yote haya yameenezwa nacho. Hakuna mtu anayeweza kusababisha uharibifu wa uhalisia huo usioangamia.
+Jua kama kisichoharibika kile ambacho yote haya yamepenywa nacho. Hakuna mtu anayeweza kusababisha uharibifu wa uhalisia huo usioangamia.
 
 ### Maelezo
 
-Kile kinachoeneza yote haya kinatangazwa kuwa hakiwezi kuharibiwa. Hakuna yeyote anayeweza kusababisha uharibifu wa uhalisia huo usioangamia. Kauli hii inaendeleza tofauti ya 2.16 na kuweka msingi wa ulinganisho kati ya nafsi ya milele iliyo mwilini na miili inayofikia mwisho katika 2.18.
+Kile kinachopenya yote haya kinatangazwa kuwa hakiwezi kuharibiwa. Hakuna yeyote anayeweza kusababisha uharibifu wa uhalisia huo usioangamia. Kauli hii inaendeleza tofauti ya 2.16 na kuweka msingi wa ulinganisho kati ya nafsi ya milele iliyo mwilini na miili inayofikia mwisho katika 2.18.
 
 ## 2.18
 
@@ -249,17 +249,17 @@ Silaha haziwezi kuikata nafsi, moto hauwezi kuichoma, maji hayawezi kuilowesha n
 
 ### Maana
 
-Nafsi haiwezi kukatwa, kuchomwa, kuloweshwa au kukaushwa. Ni ya milele, inaeneza kila mahali, imara, isiyohamishika na ya kudumu daima.
+Nafsi haiwezi kukatwa, kuchomwa, kuloweshwa au kukaushwa. Ni ya milele, imeenea kila mahali, imara, isiyohamishika na ya kudumu daima.
 
 ### Maelezo
 
-Krishna anarudia kinga ya nafsi dhidi ya kukatwa, kuchomwa, kuloweshwa na kukaushwa, kisha anaiita ya milele, inayoeneza kila mahali, imara, isiyotikisika na ya kudumu daima. Maelezo haya yanatofautisha nafsi na miili inayobadilika na kuangamia. Kudumu kwake ndiko msingi wa agizo lake kwamba Arjuna asiiombolezee.
+Krishna anarudia kinga ya nafsi dhidi ya kukatwa, kuchomwa, kuloweshwa na kukaushwa, kisha anaiita ya milele, iliyoenea kila mahali, imara, isiyotikisika na ya kudumu daima. Maelezo haya yanatofautisha nafsi na miili inayobadilika na kuangamia. Kudumu kwake ndiko msingi wa agizo lake kwamba Arjuna asiiombolezee.
 
 ## 2.25
 
 ### Maana
 
-Nafsi inasemekana kuwa isiyoonekana wazi, iliyo nje ya fikra za kawaida na isiyobadilika. Kwa kuijua hivi, hupaswi kuomboleza.
+Nafsi inasemekana kuwa isiyodhihirika, iliyo nje ya fikra za kawaida na isiyobadilika. Kwa kuijua hivi, hupaswi kuomboleza.
 
 ### Maelezo
 
@@ -299,7 +299,7 @@ Viumbe havionekani kabla ya kutokea kwao, vinaonekana katika kipindi cha katikat
 
 ### Maana
 
-Mtu mmoja anaiona nafsi kama ajabu; mwingine anaisema kama ajabu; mwingine anaisikia kama ajabu. Mtu anaweza kuisikia na bado asiiijue kweli.
+Mtu mmoja anaiona nafsi kama ajabu; mwingine anaisema kama ajabu; mwingine anaisikia kama ajabu. Mtu anaweza kuisikia na bado asiijue kweli.
 
 ### Maelezo
 
@@ -737,7 +737,7 @@ Krishna anaiita hii hali iliyojengwa juu ya Brahman. Akiwa ameifikia, mtu hadang
 
 ## Vyanzo
 
-1. **Bhagavad Gita, Sura ya 2, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na unukuzi wake wa IAST uliotolewa vinafuata nakala ya Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliorekebishwa kwa toleo `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya ndani ya unukuzi yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi wa juu hazijaingizwa. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Sura ya 2, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na unukuzi wake wa IAST uliotolewa vinafuata nakala ya Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliorekebishwa kwa toleo `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya ndani ya unukuzi yaliyorekodiwa na kisomaji hiki. Tafsiri na ufafanuzi wa kisasa kutoka chanzo cha awali haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya II.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 

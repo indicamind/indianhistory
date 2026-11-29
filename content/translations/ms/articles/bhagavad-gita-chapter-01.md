@@ -336,17 +336,17 @@ Aku tidak menginginkan kemenangan, Krishna, tidak juga kekuasaan raja atau keser
 
 ### Huraian
 
-Arjuna menolak ganjaran lazim kemenangan: kekuasaan raja, kenikmatan dan keseronokan. Dia bertanya apakah gunanya kerajaan, kenikmatannya atau bahkan kehidupan. Ayat-ayat berikutnya menjelaskan alasannya: saudara-mara yang menjadi sebab ganjaran itu diinginkan sendiri berada dalam pertempuran.
+Arjuna menolak ganjaran lazim kemenangan: kekuasaan raja, kenikmatan dan keseronokan. Dia bertanya apakah gunanya kerajaan, kenikmatannya atau bahkan kehidupan. Ayat-ayat berikutnya menjelaskan alasannya: saudara-mara yang demi mereka ganjaran itu diinginkan sendiri berada dalam pertempuran.
 
 ## 1.33
 
 ### Makna
 
-Mereka yang menjadi sebab kita menginginkan kerajaan, kenikmatan dan keseronokan berada di sini dalam pertempuran, setelah mempertaruhkan nyawa serta harta benda mereka.
+Orang-orang yang demi mereka kita menginginkan kerajaan, kenikmatan dan keseronokan berada di sini dalam pertempuran, setelah mempertaruhkan nyawa serta harta benda mereka.
 
 ### Huraian
 
-Arjuna berkata bahawa orang-orang yang menjadi sebab dia dan saudara-saudaranya menginginkan kekuasaan raja serta kenikmatan telah mempertaruhkan nyawa dan harta benda. Kemenangan memerlukan mereka bertempur melawan orang-orang yang sama itu. Ini menjawab pertanyaan dalam 1.32 dengan menghubungkan nilai kerajaan dengan saudara-mara yang hadir di medan perang.
+Arjuna berkata bahawa orang-orang yang demi mereka dia dan saudara-saudaranya menginginkan kekuasaan raja serta kenikmatan telah mempertaruhkan nyawa dan harta benda. Kemenangan memerlukan mereka bertempur melawan orang-orang yang sama itu. Ini menjawab pertanyaan dalam 1.32 dengan menghubungkan nilai kerajaan dengan saudara-mara yang hadir di medan perang.
 
 ## 1.34
 
@@ -402,7 +402,7 @@ Arjuna berkata bahawa ketamakan telah membutakan pihak lawan terhadap kesalahan 
 
 ### Makna
 
-Mengapakah kita tidak tahu untuk menjauhi dosa ini, Janardana, sedangkan kita melihat dengan jelas kemudaratan yang disebabkan oleh kemusnahan keluarga?
+Bagaimanakah mungkin kita tidak tahu untuk menjauhi dosa ini, Janardana, sedangkan kita melihat dengan jelas kemudaratan yang disebabkan oleh kemusnahan keluarga?
 
 ### Huraian
 

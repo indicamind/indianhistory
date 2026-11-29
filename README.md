@@ -60,7 +60,7 @@ see [article reactions](docs/article-reactions.md) for storage, local previews,
 retrieval, and deployment details.
 
 It also generates page-specific social preview HTML and JPEG images for every
-published article and blog. See [social preview setup](docs/social-previews.md)
+published article, blog and Gita reader page. See [social preview setup](docs/social-previews.md)
 for image overrides, local testing, language limitations, and the required
 Amplify rewrite configuration.
 

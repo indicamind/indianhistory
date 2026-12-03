@@ -382,11 +382,11 @@ Sinabi ni Arjuna na ang kagalakan at debosyon ng daigdig ay nararapat na tugon s
 
 ### Kahulugan
 
-Bakit hindi sila yuyuko sa iyo, dakilang sarili, na higit pang dakila kaysa kay Brahma at sa unang tagapaglikha? Walang-hanggang Panginoon ng mga diyos, tahanan ng sansinukob, ikaw ang di-nasisira, pag-iral at di-pag-iral, at kung ano ang lampas sa mga ito.
+Bakit hindi sila yuyuko sa iyo, dakilang sarili, na higit pang dakila kaysa kay Brahma at siyang unang tagapaglikha? Walang-hanggang Panginoon ng mga diyos, tahanan ng sansinukob, ikaw ang di-nasisira, pag-iral at di-pag-iral, at kung ano ang lampas sa mga ito.
 
 ### Paliwanag
 
-Sinabi ni Arjuna na higit na dakila si Krishna kaysa kay Brahma at sa unang tagapaglikha, kaya may dahilan ang lahat ng nilalang na yumuko sa harap niya. Tinawag niya siyang walang hangganan, Panginoon ng mga diyos at tahanan ng sansinukob. Tinukoy si Krishna bilang ang di-nasisira, bilang *sat* at *asat*—pag-iral at di-pag-iral—at bilang kung ano ang nasa kabila ng pareho. Pinaninindigan ng papuri ang kaniyang pagiging una sa tagapaglikha at ang paglampas niya sa magkatambal na terminong ito.
+Sinabi ni Arjuna na higit na dakila si Krishna kaysa kay Brahma at siya ang unang tagapaglikha, kaya may dahilan ang lahat ng nilalang na yumuko sa harap niya. Tinawag niya siyang walang hangganan, Panginoon ng mga diyos at tahanan ng sansinukob. Tinukoy si Krishna bilang ang di-nasisira, bilang *sat* at *asat*—pag-iral at di-pag-iral—at bilang kung ano ang nasa kabila ng pareho. Pinaninindigan ng papuri ang kaniyang pagiging una sa tagapaglikha at ang paglampas niya sa magkatambal na terminong ito.
 
 ## 11.38
 

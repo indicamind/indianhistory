@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 7: pagkilala sa pinagmulan ng mundo'
 excerpt: >-
-  Orihinal na mga kahulugan at paliwanag ayon sa konteksto para sa lahat ng 30
+  Orihinal na mga paglalahad ng kahulugan at paliwanag ayon sa konteksto para sa lahat ng 30
   taludtod tungkol sa kaalaman, kalikasan, at debosyon.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
@@ -55,7 +55,7 @@ Lupa, tubig, apoy, hangin, kalawakan, isip, pagkaunawa at ang kamalayan ng “ak
 
 ### Paliwanag
 
-Nahahati sa walong aspekto ang prakṛti, ang kalikasan ni Krishna. Lima rito ang mga dakilang elemento: lupa, tubig, apoy, hangin at kalawakan. Ang tatlo pang iba ay ang isip, ang mapanuring pagkaunawa at ang ego, ang kamalayan ng “ako.” Kaya nabibilang ang gawaing pangkaisipan at pagkilala sa sarili sa iisang kalikasan kasama ng daigdig ng mga elemento. Tinatawag ito ni Krishna na kaniyang mas mababang kalikasan sa susunod na taludtod.
+Nahahati sa walong aspekto ang prakṛti, ang kalikasan ni Krishna. Lima rito ang mga dakilang elemento: lupa, tubig, apoy, hangin at kalawakan. Ang tatlo pang iba ay ang isip, ang mapanuring pagkaunawa at ang ego, ang kamalayan ng “ako.” Kaya nabibilang ang gawaing pangkaisipan at pagkilala sa sarili bilang “ako” sa iisang kalikasan kasama ng daigdig ng mga elemento. Tinatawag ito ni Krishna na kaniyang mas mababang kalikasan sa susunod na taludtod.
 
 ## 7.5
 
@@ -85,7 +85,7 @@ Walang anumang bagay na mas mataas pa kaysa sa akin, Dhananjaya. Nakatuhog sa ak
 
 ### Paliwanag
 
-Ginagawang nakikita ng larawan ng sinulid ang pagsandig sa pamamagitan ng isang pamilyar na bagay. Nananatiling marami ang mga hiyas, ngunit nangangailangan ng tagapagtaguyod na tumatagos sa mga ito ang pagkakaayos nila bilang kuwintas. Ipinakikilala ni Krishna ang sarili bilang ang nagtataguyod na realidad na iyon at inaangkin din na walang nakahihigit sa kaniya. Kaya pinagsasama ng paghahambing ang banal na pananatili sa loob ng mundo at ang kataasan: nakasalalay sa kaniya ang mundo kahit na hindi agad napapansin ang tagapagtaguyod kaysa sa mga bagay na pinagbubuklod nito.
+Ginagawang nakikita ng larawan ng sinulid ang pagsandig sa pamamagitan ng isang pamilyar na bagay. Nananatiling marami ang mga hiyas, ngunit nangangailangan ng tagapagtaguyod na tumatagos sa mga ito ang pagkakaayos nila bilang kuwintas. Ipinakikilala ni Krishna ang sarili bilang ang nagtataguyod na realidad na iyon at inaangkin din na walang nakahihigit sa kaniya. Kaya pinagsasama ng paghahambing ang banal na pananatili sa loob ng mundo at ang kataasan: nakasalalay sa kaniya ang mundo kahit mas madaling mapansin ang mga bagay na pinagbubuklod nito kaysa sa mismong tagapagtaguyod.
 
 ## 7.8
 
@@ -101,7 +101,7 @@ Ipinakikilala ni Krishna ang sarili sa mga katangiang matatagpuan sa buong mundo
 
 ### Kahulugan
 
-Ako ang dalisay na bango sa lupa at ang kinang sa apoy. Ako ang buhay sa lahat ng nilalang at ang pagpapakasakit sa mga nagsasagawa nito.
+Ako ang dalisay na bango sa lupa at ang kinang sa apoy. Ako ang buhay sa lahat ng nilalang at ang asetikong disiplina sa mga nagsasagawa nito.
 
 ### Paliwanag
 
@@ -151,7 +151,7 @@ Ibinubunga ng sattva, rajas at tamas ang mga kalagayang nanlilinlang sa buong mu
 
 ### Kahulugan
 
-Mahirap tawirin ang banal kong māyā na ito, na gawa sa mga guṇa. Ang mga sumisilong sa akin lamang ang nakakatawid sa kabila ng māyā na ito.
+Mahirap tawirin ang banal kong māyā na ito, na gawa sa mga guṇa. Ang mga sumisilong sa akin lamang ay nakakatawid sa kabila ng māyā na ito.
 
 ### Paliwanag
 
@@ -265,7 +265,7 @@ Hindi ako nahahayag sa lahat, dahil natatakpan ng yoga-māyā. Hindi ako kinikil
 
 ### Paliwanag
 
-Hindi awtomatiko ang pagkilala dahil lamang sa naroroon si Krishna. Inilalarawan ng yoga-māyā ang kapangyarihang maaaring magpanatiling nakatago sa kaniyang presensya mula sa karaniwang pagkaunawa. Sinasagot ng mga terminong “hindi ipinanganak” at “hindi nasisira” ang maling paglalahad ng pagkahayag sa naunang taludtod. Pinagsasama ng talata ang pagbubunyag at pagtatago: nagsasalita si Krishna upang makilala ang sarili, habang ipinaliliwanag kung bakit hindi pantay na malinaw sa bawat nagmamasid ang iisang realidad.
+Hindi awtomatiko ang pagkilala dahil lamang sa naroroon si Krishna. Inilalarawan ng yoga-māyā ang kapangyarihang maaaring magpanatiling nakatago sa kaniyang presensya mula sa karaniwang pagkaunawa. Sinasagot ng mga terminong “hindi ipinanganak” at “hindi nasisira” ang maling paglalahad ng pagkahayag sa naunang taludtod. Pinagsasama ng talata ang pagbubunyag at pagtatago: nagsasalita si Krishna upang ipakilala ang kaniyang sarili, habang ipinaliliwanag kung bakit hindi pantay na malinaw sa bawat nagmamasid ang iisang realidad.
 
 ## 7.26
 

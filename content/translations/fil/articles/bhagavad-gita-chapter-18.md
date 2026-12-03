@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 18: pagtalikod, biyaya at pasya ni Arjuna'
 excerpt: >-
-  Orihinal na kahulugan at detalyadong paliwanag ayon sa konteksto ng lahat ng
+  Orihinal na paglalahad ng kahulugan at detalyadong paliwanag ayon sa konteksto ng lahat ng
   78 taludtod sa pangwakas na kabanata ng Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 18
@@ -13,7 +13,7 @@ textSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e
 sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 ---
 
-Pinag-iiba ni Krishna ang pagtalikod mula sa pagbibitiw, ipinapaliwanag ang mga sanhi ng kilos, at inuuri ang kaalaman, kilos at ang gumaganap ayon sa mga guna. Inilalahad niya ang mga tungkulin ng apat na varna at ang pagkakamit ng Brahman, pagkatapos ay iniuutos ang debosyon at pagkupkop sa kaniya. Ipinapahayag ni Arjuna na susunod siya. Nagtatapos si Sanjaya sa pagpapatunay ng kapalaran at tagumpay kung saan naroroon sina Krishna at Arjuna na may dalang busog.
+Pinag-iiba ni Krishna ang pagtalikod mula sa pagbibitiw, ipinapaliwanag ang mga sanhi ng kilos, at inuuri ang kaalaman, kilos at ang gumaganap ayon sa mga guna. Inilalahad niya ang mga tungkulin ng apat na varna at ang pagkakamit ng Brahman, pagkatapos ay iniuutos ang debosyon at pagpapakupkop sa kaniya. Ipinapahayag ni Arjuna na susunod siya. Nagtatapos si Sanjaya sa pagpapatunay ng mabuting kapalaran at tagumpay kung saan naroroon sina Krishna at Arjuna na may dalang busog.
 
 Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
 
@@ -41,11 +41,11 @@ Nagbibigay si Krishna ng dalawang kahulugan. Ang *Saṃnyāsa* ay ang pag-iiwan 
 
 ### Kahulugan
 
-Sinasabi ng ilang mapag-isip na tao na dapat iwan ang kilos sapagkat may taglay itong mga pagkukulang. Sinasabi naman ng iba na hindi dapat iwan ang paghahandog, pagbibigay at pagtitimpi.
+Sinasabi ng ilang mapag-isip na tao na dapat iwan ang kilos sapagkat may taglay itong mga pagkukulang. Sinasabi naman ng iba na hindi dapat iwan ang paghahandog, pagbibigay at asetikong disiplina.
 
 ### Paliwanag
 
-Iniuulat ni Krishna ang dalawang pananaw tungkol sa pag-iiwan ng kilos. Itinuturing ng ilan na may kapintasan ang kilos kaya dapat itong iwan; sinasabi ng iba na dapat magpatuloy ang paghahandog, pagbibigay at pagtitimpi. Sumusunod ang kaniyang sariling pasya sa 18.4–6, kung saan pinananatili niya ang mga gawaing ito at itinatakda ang pagbibitiw sa pagkapit at sa mga bunga nito.
+Iniuulat ni Krishna ang dalawang pananaw tungkol sa pag-iiwan ng kilos. Itinuturing ng ilan na may kapintasan ang kilos kaya dapat itong iwan; sinasabi ng iba na dapat magpatuloy ang paghahandog, pagbibigay at asetikong disiplina. Sumusunod ang kaniyang sariling pasya sa 18.4–6, kung saan pinananatili niya ang mga gawaing ito at itinatakda ang pagbibitiw sa pagkapit at sa mga bunga nito.
 
 ## 18.4
 
@@ -61,11 +61,11 @@ Hinihiling ni Krishna kay Arjuna na pakinggan ang kaniyang matatag na pasya tung
 
 ### Kahulugan
 
-Hindi dapat iwan ang paghahandog, pagbibigay at pagtitimpi; dapat itong isagawa. Nakapagpapadalisay ang paghahandog, pagbibigay at pagtitimpi para sa mga nakakaunawa.
+Hindi dapat iwan ang paghahandog, pagbibigay at asetikong disiplina; dapat itong isagawa. Nakapagpapadalisay ang paghahandog, pagbibigay at asetikong disiplina para sa mga nakakaunawa.
 
 ### Paliwanag
 
-Dapat isagawa ang paghahandog, pagbibigay at pagtitimpi, hindi iwan. Ibinibigay ni Krishna ang nakapagpapadalisay na bisa ng mga ito bilang dahilan. Sinasagot nito ang hindi pagkakasundong iniulat sa 18.3 sa pamamagitan ng pagpapatibay sa tatlong gawaing ito bago tukuyin sa 18.6 ang pagbibitiw na dapat sumama sa mga ito.
+Dapat isagawa ang paghahandog, pagbibigay at asetikong disiplina, hindi iwan. Ibinibigay ni Krishna ang nakapagpapadalisay na bisa ng mga ito bilang dahilan. Sinasagot nito ang hindi pagkakasundong iniulat sa 18.3 sa pamamagitan ng pagpapatibay sa tatlong gawaing ito bago tukuyin sa 18.6 ang pagbibitiw na dapat sumama sa mga ito.
 
 ## 18.6
 
@@ -75,7 +75,7 @@ Maging ang mga kilos na ito ay dapat isagawa habang binibitiwan ang pagkapit at 
 
 ### Paliwanag
 
-Maging ang paghahandog, pagbibigay at pagtitimpi ay dapat isagawa nang walang pagkapit at walang pag-angkin sa kanilang mga bunga. Ipinapahayag ito ni Krishna bilang kaniyang matatag na pasya. Ang pagpapatuloy ng mga ito at ang pagbibitiw sa pagkapit ay magkasamang itinatakda.
+Maging ang paghahandog, pagbibigay at asetikong disiplina ay dapat isagawa nang walang pagkapit at walang pag-angkin sa kanilang mga bunga. Ipinapahayag ito ni Krishna bilang kaniyang matatag na pasya. Ang pagpapatuloy ng mga ito at ang pagbibitiw sa pagkapit ay magkasamang itinatakda.
 
 ## 18.7
 
@@ -141,7 +141,7 @@ May tatlong uri ng bunga ang kilos: hindi ninanais, ninanais at magkahalo. Sinas
 
 ### Kahulugan
 
-Matuto mula sa akin, makapangyarihang-bisig, ng limang sanhing ito na ipinahayag sa pangwakas na pagsusuri ng Sankhya para sa pagkakamit ng bawat kilos.
+Matuto mula sa akin, makapangyarihang-bisig, ng limang sanhing ito na ipinahayag sa pangwakas na pagsusuri ng Sankhya para sa pagsasakatuparan ng bawat kilos.
 
 ### Paliwanag
 
@@ -175,17 +175,17 @@ Yamang ganito ito, ang taong nakakakita sa nakabukod na sarili lamang bilang gum
 
 ### Paliwanag
 
-Pagkatapos pangalanan ang limang sanhi, tinatanggihan ni Krishna ang pananaw na ang nakabukod na sarili lamang ang gumaganap. Iniuugnay niya ang pananaw na iyon sa hindi nalinang na pagkaunawa at sinasabing hindi tunay na nakakakita ang gayong tao. Ang pagkakamali ay ang pag-aatas ng kilos sa sarili lamang.
+Pagkatapos pangalanan ang limang sanhi, tinatanggihan ni Krishna ang pananaw na ang nakabukod na sarili lamang ang gumaganap. Iniuugnay niya ang pananaw na iyon sa hindi nalinang na pagkaunawa at sinasabing hindi tunay na nakakakita ang gayong tao. Ang pagkakamali ay ang pagpapalagay na ang sarili lamang ang sanhi ng kilos.
 
 ## 18.17
 
 ### Kahulugan
 
-Ang taong ang disposisyon ay malaya sa maka-egong pag-angkin at ang pagkaunawa ay walang bahid, bagaman pinapatay ang mga taong ito, ay hindi pumapatay ni nagagapos.
+Ang taong ang disposisyon ay malaya sa maka-egong pag-angkin at ang pagkaunawa ay walang bahid, bagaman pinapatay niya ang mga taong ito, ay hindi pumapatay ni nagagapos.
 
 ### Paliwanag
 
-Sinasabi ni Krishna na ang isang taong walang maka-egong pag-angkin at may walang-bahid na pagkaunawa ay hindi pumapatay ni nagagapos, kahit habang pinapatay ang mga taong ito. Ipinapaliwanag ito ni Shankara sa pamamagitan ng sukdulang kawalan ng pagganap ng Sarili; ipinapaliwanag ni Ramanuja ang indibidwal na pagganap bilang nakasalalay sa nananahang Panginoon. Tumutukoy ang pahayag kapwa sa pagpatay at sa kawalan ng pagkagapos sa karma. [3]
+Sinasabi ni Krishna na ang isang taong walang maka-egong pag-angkin at may walang-bahid na pagkaunawa ay hindi pumapatay ni nagagapos, kahit habang pinapatay niya ang mga taong ito. Ipinapaliwanag ito ni Shankara sa pamamagitan ng hindi pagiging tagagawa ng Sarili sa sukdulang antas; ipinapaliwanag ni Ramanuja ang pagiging tagagawa ng indibidwal bilang nakasalalay sa nananahang Panginoon. Tumutukoy ang pahayag kapwa sa pagpatay at sa kawalan ng pagkagapos sa karma. [3]
 
 ## 18.18
 
@@ -215,7 +215,7 @@ Kilalanin bilang sattvic ang kaalaman na sa pamamagitan nito ay nakikita ng isa 
 
 ### Paliwanag
 
-Nakikita ng sattvic na kaalaman ang iisang hindi nasisirang realidad sa lahat ng nilalang, hindi nahahati sa gitna ng kanilang mga pagkakahati. Binabasa ito ni Shankara bilang ang iisang hindi nahahating Sarili; binabasa ito ni Ramanuja bilang ang karaniwang hindi nasisirang kalikasan ng mga indibidwal na sarili. Parehong tinatalakay ng dalawang paliwanag ang pananaw ng pagkakaisa sa taludtod, habang nagkakaiba tungkol sa pagkakakilanlan ng mga sarili. [3]
+Nakikita ng sattvic na kaalaman ang iisang hindi nasisirang realidad sa lahat ng nilalang, hindi nahahati sa gitna ng kanilang mga pagkakahati. Binabasa ito ni Shankara bilang ang iisang hindi nahahating Sarili; binabasa ito ni Ramanuja bilang ang hindi nasisirang kalikasang taglay ng lahat ng indibidwal na sarili. Parehong tinatalakay ng dalawang paliwanag ang pananaw ng pagkakaisa sa taludtod, habang nagkakaiba tungkol sa pagkakakilanlan ng mga sarili. [3]
 
 ## 18.21
 
@@ -291,11 +291,11 @@ Ang rajasic na gumaganap ay nakakapit, naghahangad ng bunga, sakim, mapaminsala 
 
 ### Kahulugan
 
-Ang gumaganap na hindi buo ang loob, hindi nalinang, matigas ang ulo, mapanlinlang, mapanira, tamad, nanlulumo at walang katapusang nagpapaliban ay tinatawag na tamasic.
+Ang gumaganap na hindi nakatuon ang isip, hindi nalinang, matigas ang ulo, mapanlinlang, mapanira, tamad, nanlulumo at walang katapusang nagpapaliban ay tinatawag na tamasic.
 
 ### Paliwanag
 
-Ang tamasic na gumaganap ay hindi buo ang loob, hindi nalinang, matigas ang ulo, mapanlinlang, mapanira, tamad, nanlulumo at mahilig sa walang katapusang pagpapaliban. Inililista ni Krishna ang mga ito bilang katangian ng gumagawa. Tinatapos nito ang tatluhang pag-uuri ng mga gumaganap na sinimulan sa 18.26.
+Ang tamasic na gumaganap ay hindi nakatuon ang isip, hindi nalinang, matigas ang ulo, mapanlinlang, mapanira, tamad, nanlulumo at mahilig sa walang katapusang pagpapaliban. Inililista ni Krishna ang mga ito bilang katangian ng gumagawa. Tinatapos nito ang tatluhang pag-uuri ng mga gumaganap na sinimulan sa 18.26.
 
 ## 18.29
 
@@ -431,11 +431,11 @@ Pinapangalanan ni Krishna ang mga brahmin, kshatriya, vaishya at shudra at sinas
 
 ### Kahulugan
 
-Kapanatagan, pagpipigil sa mga pandama, pagtitimpi, kadalisayan, pagtitiis, katapatan, kaalaman, natupad na pagkaunawa at tiwala sa banal na aral ang gawain ng brahmin na sumisibol mula sa kalikasan.
+Kapanatagan, pagpipigil sa mga pandama, asetikong disiplina, kadalisayan, pagtitiis, katapatan, kaalaman, pagkaunawang mula sa tuwirang karanasan at tiwala sa banal na aral ang gawain ng brahmin na sumisibol mula sa kalikasan.
 
 ### Paliwanag
 
-Binubuo ang gawain ng brahmin ng kapanatagan, pagpigil sa mga pandama, pagtitimpi, kadalisayan, pagtitiis, katapatan, kaalaman, natupad na pagkaunawa at pananampalataya sa banal na aral. Inilalarawan ni Krishna ang mga ito bilang sumisibol mula sa kalikasan ng brahmin. Pinag-iiba ng *Jñāna* at *vijñāna* ang kaalaman mula sa natupad na pagkaunawa; pinapangalanan ng *āstikya* ang pagpapatibay sa banal na aral.
+Binubuo ang gawain ng brahmin ng kapanatagan, pagpigil sa mga pandama, asetikong disiplina, kadalisayan, pagtitiis, katapatan, kaalaman, pagkaunawang mula sa tuwirang karanasan at pananampalataya sa banal na aral. Inilalarawan ni Krishna ang mga ito bilang sumisibol mula sa kalikasan ng brahmin. Pinag-iiba ng *Jñāna* at *vijñāna* ang kaalaman mula sa pagkaunawang mula sa tuwirang karanasan; pinapangalanan ng *āstikya* ang pagpapatibay sa banal na aral.
 
 ## 18.43
 
@@ -481,11 +481,11 @@ Nakakamit ng isa ang kaganapan sa pamamagitan ng pagsamba, gamit ang sariling ga
 
 ### Kahulugan
 
-Ang sariling dharma, bagaman hindi ganap na naisagawa, ay mas mabuti kaysa sa dharma ng iba na mahusay na naisagawa. Sa paggawa ng gawaing itinakda ng sariling kalikasan, hindi nakakagawa ng pagkakamali ang isa.
+Ang sariling dharma, bagaman may kapintasan ang pagkakagawa, ay mas mabuti kaysa sa dharma ng iba na mahusay na naisagawa. Sa paggawa ng gawaing itinakda ng sariling kalikasan, hindi nagkakasala ang isa.
 
 ### Paliwanag
 
-Inilalagay ni Krishna ang sariling dharma, kahit hindi ganap na naisagawa, nang higit sa dharma ng ibang tao na mahusay na naisagawa. Idinaragdag niya na ang gawaing itinakda ng sariling kalikasan ay hindi nagdudulot ng kasalanan. Sa pagkakasunod-sunod na ito, tinukoy ang kani-kaniyang tungkulin sa 18.41–44 at ginawang anyo ng pagsamba sa 18.46.
+Inilalagay ni Krishna ang sariling dharma, kahit may kapintasan ang pagkakagawa, nang higit sa dharma ng ibang tao na mahusay na naisagawa. Idinaragdag niya na ang gawaing itinakda ng sariling kalikasan ay hindi nagdudulot ng kasalanan. Sa pagkakasunod-sunod na ito, tinukoy ang kani-kaniyang tungkulin sa 18.41–44 at ginawang anyo ng pagsamba sa 18.46.
 
 ## 18.48
 
@@ -495,7 +495,7 @@ Hindi dapat iwan ang gawaing ipinanganak kasama ng sariling kalikasan, anak ni K
 
 ### Paliwanag
 
-Sinasabihan si Arjuna na huwag iwan ang gawaing ipinanganak kasama ng kaniyang kalikasan, kahit may mga pagkukulang ito. Inihahambing ni Krishna ang mga pagkukulang na tumatakip sa bawat gawain sa usok na tumatakip sa apoy. Hindi kaya ibinibigay ang pagkakaroon ng gayong mga pagkukulang bilang dahilan upang iwan ang sariling gawain.
+Sinasabihan si Arjuna na huwag iwan ang gawaing ipinanganak kasama ng kaniyang kalikasan, kahit may mga pagkukulang ito. Inihahambing ni Krishna ang mga pagkukulang na tumatakip sa bawat gawain sa usok na tumatakip sa apoy. Kaya hindi ibinibigay ang pagkakaroon ng gayong mga pagkukulang bilang dahilan upang iwan ang sariling gawain.
 
 ## 18.49
 
@@ -551,7 +551,7 @@ Binibitiwan ng nagsasanay ang pagkamakasarili, mapang-aping kapangyarihan, kayab
 
 ### Kahulugan
 
-Nakakatatag sa Brahman, taglay ang malinaw at payapang sarili, hindi nagdadalamhati ni naghahangad ang isa. Pantay sa lahat ng nilalang, nakakamit ng isa ang sukdulang debosyon sa akin.
+Nakatatag sa Brahman, taglay ang malinaw at payapang sarili, hindi nagdadalamhati ni naghahangad ang isa. Pantay sa lahat ng nilalang, nakakamit ng isa ang sukdulang debosyon sa akin.
 
 ### Paliwanag
 
@@ -571,11 +571,11 @@ Sa pamamagitan ng debosyon, nakikilala ng isa si Krishna sa katotohanan—kapwa 
 
 ### Kahulugan
 
-Kahit habang laging isinasagawa ang lahat ng kilos, ang kumukupkop sa akin ay nakakamit ang walang-hanggan at hindi nasisirang kalagayan sa pamamagitan ng aking biyaya.
+Kahit habang laging isinasagawa ang lahat ng kilos, ang nagpapakupkop sa akin ay nakakamit ang walang-hanggan at hindi nasisirang kalagayan sa pamamagitan ng aking biyaya.
 
 ### Paliwanag
 
-Sinasabi ni Krishna na maging ang isang taong nagpapatuloy sa pagsasagawa ng lahat ng kilos ay nakakamit ang walang-hanggan at hindi nasisirang kalagayan sa pamamagitan ng pagkupkop sa kaniya. Dumarating ang pagkakamit sa pamamagitan ng kaniyang biyaya. Inilalagay nito ang pagkupkop at biyaya sa sentro ng pangako habang malinaw na pinananatili ang pagsasagawa ng kilos.
+Sinasabi ni Krishna na maging ang isang taong nagpapatuloy sa pagsasagawa ng lahat ng kilos ay nakakamit ang walang-hanggan at hindi nasisirang kalagayan sa pamamagitan ng pagpapakupkop sa kaniya. Dumarating ang pagkakamit sa pamamagitan ng kaniyang biyaya. Inilalagay nito ang pagpapakupkop at biyaya sa sentro ng pangako habang malinaw na pinananatili ang pagsasagawa ng kilos.
 
 ## 18.57
 
@@ -625,17 +625,17 @@ Nananahan ang Panginoon sa puso ng lahat ng nilalang, Arjuna, na pinaiikot ang l
 
 ### Paliwanag
 
-Nananahan ang Panginoon sa puso ng bawat nilalang at pinaiikot ang mga nilalang sa pamamagitan ng kaniyang maya na tila nakasakay sa isang mekanismo. Inilalarawan ng larawan ang makalangit na pamamahala sa mga nilalang na may katawan. Sumusunod ito sa salaysay ng pagkapilit kay Arjuna ng kaniyang sariling kalikasan at nauuna sa utos na kumupkop sa Panginoong iyon.
+Nananahan ang Panginoon sa puso ng bawat nilalang at pinaiikot ang mga nilalang sa pamamagitan ng kaniyang maya na tila nakasakay sa isang mekanismo. Inilalarawan ng larawan ang makalangit na pamamahala sa mga nilalang na may katawan. Sumusunod ito sa salaysay ng pagkapilit kay Arjuna ng kaniyang sariling kalikasan at nauuna sa utos na magpakupkop sa Panginoong iyon.
 
 ## 18.62
 
 ### Kahulugan
 
-Kumupkop sa kaniya lamang nang buong pagkatao mo, inapo ni Bharata. Sa pamamagitan ng kaniyang biyaya, makakamit mo ang pinakamataas na kapayapaan at ang namamalaging kalagayan.
+Magpakupkop sa kaniya lamang nang buong pagkatao mo, inapo ni Bharata. Sa pamamagitan ng kaniyang biyaya, makakamit mo ang pinakamataas na kapayapaan at ang namamalaging kalagayan.
 
 ### Paliwanag
 
-Sinasabihan si Arjuna na kumupkop sa nananahang Panginoon nang buong pagkatao niya. Sa pamamagitan ng biyaya ng Panginoon makakamit niya ang sukdulang kapayapaan at ang namamalaging kalagayan. Sumusunod ang tagubilin sa 18.61, kung saan inilalarawan ang Panginoon bilang nananahan sa lahat ng puso at gumagabay sa mga nilalang sa pamamagitan ng kaniyang maya.
+Sinasabihan si Arjuna na magpakupkop sa nananahang Panginoon nang buong pagkatao niya. Sa pamamagitan ng biyaya ng Panginoon makakamit niya ang sukdulang kapayapaan at ang namamalaging kalagayan. Sumusunod ang tagubilin sa 18.61, kung saan inilalarawan ang Panginoon bilang nananahan sa lahat ng puso at gumagabay sa mga nilalang sa pamamagitan ng kaniyang maya.
 
 ## 18.63
 
@@ -655,7 +655,7 @@ Pakinggan muli ang aking kataas-taasang salita, ang pinakanakatago sa lahat. Sap
 
 ### Paliwanag
 
-Hinihiling ni Krishna kay Arjuna na pakinggan muli ang kaniyang kataas-taasang at pinakalihim na salita. Ibinibigay niya ang dahilan sa pagsasabi nito: labis na mahal sa kaniya si Arjuna, at ang aral ay para sa ikabubuti niya. Taglay ng kasunod na dalawang taludtod ang mga pangwakas na utos ng debosyon at pagkupkop.
+Hinihiling ni Krishna kay Arjuna na pakinggan muli ang kaniyang kataas-taasang at pinakalihim na salita. Ibinibigay niya ang dahilan sa pagsasabi nito: labis na mahal sa kaniya si Arjuna, at ang aral ay para sa ikabubuti niya. Taglay ng kasunod na dalawang taludtod ang mga pangwakas na utos ng debosyon at pagpapakupkop.
 
 ## 18.65
 
@@ -671,21 +671,21 @@ Iniuutos ni Krishna kay Arjuna na panatilihin ang kaniyang isip sa kaniya, magin
 
 ### Kahulugan
 
-Binibitiwan ang lahat ng dharma, kumupkop sa akin lamang. Palalayain kita mula sa lahat ng pagkakamali; huwag kang magdalamhati.
+Binibitiwan ang lahat ng dharma, magpakupkop sa akin lamang. Palalayain kita mula sa lahat ng kasalanan; huwag kang magdalamhati.
 
 ### Paliwanag
 
-Iniuutos ni Krishna ang pagbibitiw sa lahat ng dharma at ang pagkupkop sa kaniya lamang, na nangangako ng paglaya mula sa lahat ng kasalanan. Binabasa ni Shankara ang pagbibitiw sa pamamagitan ng pag-iiwan ng mga kilos at pagkatatag sa kaalaman ng sarili. Ipinapaliwanag ni Ramanuja ang pagsuko ng pagganap at mga bunga habang isinasagawa ang inialay na mga tungkulin, at gayundin ang pag-iiwan ng mabibigat na ritwal ng pagbabayad-sala sa pagtitiwala sa Panginoon. Nagtatapos si Krishna, “Huwag kang magdalamhati.” [3]
+Iniuutos ni Krishna ang pagbibitiw sa lahat ng dharma at ang pagpapakupkop sa kaniya lamang, na nangangako ng paglaya mula sa lahat ng kasalanan. Binabasa ni Shankara ang pagbibitiw sa pamamagitan ng pag-iiwan ng mga kilos at pagkatatag sa kaalaman ng sarili. Ipinapaliwanag ni Ramanuja ang pagsuko ng pagiging tagagawa at ng mga bunga habang isinasagawa ang inialay na mga tungkulin, at gayundin ang pag-iiwan ng mabibigat na ritwal ng pagbabayad-sala sa pagtitiwala sa Panginoon. Nagtatapos si Krishna, “Huwag kang magdalamhati.” [3]
 
 ## 18.67
 
 ### Kahulugan
 
-Hindi kailanman dapat ibigay ang aral na ito sa isang walang pagtitimpi o debosyon, sa isang ayaw makinig, o sa isang naghahanap ng mali sa akin.
+Hindi kailanman dapat ibigay ang aral na ito sa isang walang asetikong disiplina o debosyon, sa isang ayaw makinig, o sa isang naghahanap ng mali sa akin.
 
 ### Paliwanag
 
-Ipinagbabawal ni Krishna ang pagbibigay ng aral na ito sa apat na uri ng tao: ang mga walang pagtitimpi, ang mga walang debosyon, ang mga ayaw makinig, at ang mga naghahanap ng mali sa kaniya. Tumutukoy ang pagbabawal sa kung sino ang maaaring tumanggap ng aral. Inilalarawan ng mga kasunod na taludtod ang mga gantimpala ng pagpapaliwanag, pag-aaral at pakikinig dito.
+Ipinagbabawal ni Krishna ang pagbibigay ng aral na ito sa apat na uri ng tao: ang mga walang asetikong disiplina, ang mga walang debosyon, ang mga ayaw makinig, at ang mga naghahanap ng mali sa kaniya. Tumutukoy ang pagbabawal sa kung sino ang maaaring tumanggap ng aral. Inilalarawan ng mga kasunod na taludtod ang mga gantimpala ng pagpapaliwanag, pag-aaral at pakikinig dito.
 
 ## 18.68
 
@@ -791,11 +791,11 @@ Paulit-ulit ding naaalala ni Sanjaya ang lubhang kamangha-manghang anyo ni Hari.
 
 ### Kahulugan
 
-Kung saan naroroon si Krishna, ang Panginoon ng yoga, at kung saan naroroon si Partha, ang may dala ng busog, doon naroroon ang kapalaran, tagumpay, pag-unlad at matatag na matuwid na patakaran. Ito ang aking paninindigan.
+Kung saan naroroon si Krishna, ang Panginoon ng yoga, at kung saan naroroon si Partha, ang may dala ng busog, doon naroroon ang mabuting kapalaran, tagumpay, pag-unlad at matatag na matuwid na patakaran. Ito ang aking paninindigan.
 
 ### Paliwanag
 
-Ipinapahayag ni Sanjaya na kung saan naroroon sina Krishna, Panginoon ng yoga, at Arjuna, may dala ng busog, doon naroroon ang kapalaran, tagumpay, pag-unlad at matatag na matuwid na patakaran. Inilalahad niya ito bilang kaniyang paninindigan. Nagtatapos ang Gita sa kaniyang pasya na nag-uugnay sa presensya ni Krishna at sa armadong pagkilos ni Arjuna sa mga bungang ito.
+Ipinapahayag ni Sanjaya na kung saan naroroon sina Krishna, Panginoon ng yoga, at Arjuna, may dala ng busog, doon naroroon ang mabuting kapalaran, tagumpay, pag-unlad at matatag na matuwid na patakaran. Inilalahad niya ito bilang kaniyang paninindigan. Nagtatapos ang Gita sa kaniyang pasya na nag-uugnay sa presensya ni Krishna at sa armadong pagkilos ni Arjuna sa mga bungang ito.
 
 ## Mga sanggunian
 
@@ -803,4 +803,4 @@ Ipinapahayag ni Sanjaya na kung saan naroroon sina Krishna, Panginoon ng yoga, a
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tomo VIII (1882), Kabanata XVIII.** Paghahambing na nasa pampublikong dominyo para sa pagkakasunod-sunod at terminolohiya ng kabanata. Orihinal na sulatin ang mga kahulugan at paliwanag dito batay sa ipinapakitang Sanskrit, sa halip na muling paglikha ng salin ni Telang. [Kabanata XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
 
-3. **Orihinal na mga komentaryong Sanskrit sa Kabanata 18.** Nagbibigay sina Shankara at Ramanuja ng magkaibang pagbasa sa pagganap, sa pagkakaisang natatalos sa pamamagitan ng kaalaman, at sa pagbibitiw sa 18.66. Tinutukoy ng mga paghahambing na paliwanag ang mga pagkakaibang iyon sa halip na ituring ang mga ito bilang iisang doktrina. [Mga komentaryo sa Kabanata 18](https://www.bhagavadgita.eu/en/?cat=7); [limang sanhi, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [pagganap, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [kaalaman, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [pagkupkop, 18.66](https://www.bhagavadgita.eu/en/?p=5529).
+3. **Orihinal na mga komentaryong Sanskrit sa Kabanata 18.** Nagbibigay sina Shankara at Ramanuja ng magkaibang pagbasa sa pagiging tagagawa, sa pagkakaisang natatalos sa pamamagitan ng kaalaman, at sa pagbibitiw sa 18.66. Tinutukoy ng mga paghahambing na paliwanag ang mga pagkakaibang iyon sa halip na ituring ang mga ito bilang iisang doktrina. [Mga komentaryo sa Kabanata 18](https://www.bhagavadgita.eu/en/?cat=7); [limang sanhi, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [pagiging tagagawa, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [kaalaman, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [pagpapakupkop, 18.66](https://www.bhagavadgita.eu/en/?p=5529).

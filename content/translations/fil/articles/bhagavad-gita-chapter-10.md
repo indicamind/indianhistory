@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 10: pagkilala sa banal na kaningningan sa mundo'
 excerpt: >-
-  Orihinal na mga kahulugan at paliwanag ayon sa konteksto para sa lahat ng 42
+  Orihinal na mga paglalahad ng kahulugan at paliwanag ayon sa konteksto para sa lahat ng 42
   taludtod tungkol sa mga banal na pagpapamalas at gawi ng pagkilala.
 scriptureChapterFor: bhagavad-gita
 chapter: 10
@@ -35,7 +35,7 @@ Hindi nalalaman ng mga pulutong ng mga diyos at ng mga dakilang pantas ang aking
 
 ### Paliwanag
 
-Maging ang mga nilalang na iniuugnay sa pambihirang kaalaman ay nakapaloob sa pag-asang inilalarawan ni Krishna. Ang kawalan nila ng kakayahang malaman ang kaniyang pinagmulan ay nagmumula sa kaniyang pagiging nauna bilang kanilang bukal. Lumalampas ang pahayag sa mga hangganan ng tao, na nagbibigay ng teolohikong bigat sa darating na talaan ng mga diyos at pantas. Makikilala ang mga pagpapamalas ni Krishna sa gitna nila habang nananatiling nauna ang kaniyang realidad sa pag-iral at mga kakayahan ng sinumang partikular na kasapi.
+Maging ang mga nilalang na iniuugnay sa pambihirang kaalaman ay nakapaloob sa pagiging nakasalalay na inilalarawan ni Krishna. Ang kawalan nila ng kakayahang malaman ang kaniyang pinagmulan ay nagmumula sa kaniyang pagiging nauna bilang kanilang bukal. Lumalampas ang pahayag sa mga hangganan ng tao, na nagbibigay ng teolohikong bigat sa darating na talaan ng mga diyos at pantas. Makikilala ang mga pagpapamalas ni Krishna sa gitna nila habang nananatiling nauna ang kaniyang realidad sa pag-iral at mga kakayahan ng sinumang partikular na kasapi.
 
 ## 10.3
 
@@ -61,21 +61,21 @@ Nagpapatuloy ang talaang ito sa susunod na taludtod. Lumilitaw ang pagkaunawa, k
 
 ### Kahulugan
 
-Hindi pananakit, pagkakapantay-pantay, kasiyahan ng loob, pagpapakasakit, pagbibigay, karangalan at kahihiyan: ang magkakaibang kalagayang ito ng mga nilalang ay nagmumula sa akin lamang.
+Hindi pananakit, pagkakapantay-pantay, kasiyahan ng loob, asetikong disiplina, pagbibigay, karangalan at kahihiyan: ang magkakaibang kalagayang ito ng mga nilalang ay nagmumula sa akin lamang.
 
 ### Paliwanag
 
-Binubuo ng hindi pananakit, pagkakapantay-pantay, kasiyahan ng loob, pagpapakasakit, pagbibigay, karangalan at kahihiyan ang talaan. Sinasabi ni Krishna na lahat ng magkakaibang kalagayang ito ng mga nilalang ay nagmumula sa kaniya lamang. Saklaw ng pahayag ang kapwa mga kabutihan at magkasalungat na karanasan gaya ng karangalan at kahihiyan, na nagpapatuloy sa mga pares ng ligaya at sakit, takot at kawalan ng takot sa naunang taludtod.
+Binubuo ng hindi pananakit, pagkakapantay-pantay, kasiyahan ng loob, asetikong disiplina, pagbibigay, karangalan at kahihiyan ang talaan. Sinasabi ni Krishna na lahat ng magkakaibang kalagayang ito ng mga nilalang ay nagmumula sa kaniya lamang. Saklaw ng pahayag ang kapwa mga kabutihan at magkasalungat na karanasan gaya ng karangalan at kahihiyan, na nagpapatuloy sa mga pares ng ligaya at sakit, takot at kawalan ng takot sa naunang taludtod.
 
 ## 10.6
 
 ### Kahulugan
 
-Ang pitong dakilang pantas, ang apat na sinauna, at ang mga Manu, na ang mga inapo ay ang mga taong ito ng mundo, ay isinilang mula sa aking isip, na pinagkalooban ng aking pagka-ako.
+Ang pitong dakilang pantas, ang apat na sinauna, at ang mga Manu, na ang mga inapo ay ang mga taong ito ng mundo, ay isinilang mula sa aking isip, na pinagkalooban ng aking pag-iral.
 
 ### Paliwanag
 
-Inilalarawan ang pinagmulan ng mundo sa pamamagitan ng mga lipi ng ninuno at pantas. May mga tradisyonal na pagkakaiba sa pagpapakahulugan sa pagpapangkat sa Sanskrit: maaaring iugnay ang “apat na sinauna” sa mga Manu o maunawaan bilang karagdagang pangkat ng mga sinaunang pantas. Ang pinagkakaisahang punto ay ang pag-asa ng mga ninunong ito sa isip at kapangyarihan ni Krishna. Inihaharap ng taludtod ang sagradong talaangkanan bilang isa pang paraan ng pagninilay sa banal na pinagmulan ng buhay na mundo. [3]
+Inilalarawan ang pinagmulan ng mundo sa pamamagitan ng mga lipi ng ninuno at pantas. May mga tradisyonal na pagkakaiba sa pagpapakahulugan sa pagpapangkat sa Sanskrit: maaaring iugnay ang “apat na sinauna” sa mga Manu o maunawaan bilang karagdagang pangkat ng mga sinaunang pantas. Ang pinagkakaisahang punto ay ang pagiging nakasalalay ng mga ninunong ito sa isip at kapangyarihan ni Krishna. Inihaharap ng taludtod ang sagradong talaangkanan bilang isa pang paraan ng pagninilay sa banal na pinagmulan ng buhay na mundo. [3]
 
 ## 10.7
 
@@ -101,7 +101,7 @@ Direktang binabanggit ang ugnayan ng kaalaman at pagsamba. Kinikilala ng matatal
 
 ### Kahulugan
 
-Habang nakatuon sa akin ang kanilang mga isip at nakalaan sa akin ang kanilang mga buhay, nagliliwanag sa isa’t isa at patuloy na nagsasalita tungkol sa akin, nakasusumpong sila ng kasiyahan at kagalakan.
+Habang nakatuon sa akin ang kanilang mga isip at nakalaan sa akin ang kanilang mga buhay, nagtuturo sa isa’t isa at patuloy na nagsasalita tungkol sa akin, nakasusumpong sila ng kasiyahan at kagalakan.
 
 ### Paliwanag
 
@@ -111,7 +111,7 @@ Itinutuon ng mga deboto ang kanilang mga isip at buhay kay Krishna. Tinuturuan n
 
 ### Kahulugan
 
-Sa mga patuloy na nakatalaga at sumasamba sa akin nang may pagmamahal, ibinibigay ko ang yoga ng pagkaunawa na sa pamamagitan nito ay lumalapit sila sa akin.
+Sa mga patuloy na nakatalaga at sumasamba sa akin nang may pagmamahal, ibinibigay ko ang yoga ng pagkaunawa na sa pamamagitan nito ay nakararating sila sa akin.
 
 ### Paliwanag
 
@@ -191,11 +191,11 @@ Nagtatanong si Arjuna kung paano makikilala si Krishna sa pamamagitan ng patuloy
 
 ### Kahulugan
 
-Sabihin mong muli sa akin nang detalyado ang tungkol sa iyong yoga at pagpapamalas, Janardana, sapagkat hindi ako nauubusan ng kabusugan sa pakikinig sa iyong mga salitang tulad ng nektar.
+Sabihin mong muli sa akin nang detalyado ang tungkol sa iyong yoga at pagpapamalas, Janardana, sapagkat hindi ako nabubusog sa pakikinig sa iyong mga salitang tulad ng nektar.
 
 ### Paliwanag
 
-Nagbibigay ang kasabikan ni Arjuna ng tagpuang pampandama sa kaniyang kahilingan para sa kaalaman. Inilalarawan ng imahe ng nektar ang nagpapatibay na kagalakan sa pakikinig, habang pinananatiling aktibo ng hangarin sa detalye ang pagsisiyasat. Nagsimula ang kabanata sa pagkilala ni Krishna sa kagalakang ito, at pinatitibay ito ngayon ni Arjuna sa sarili niyang pananalita. Ginagawa ng palitan ang pagkaunawa, pagtitiwala at kasiyahan sa aral bilang magkakatulong na bahagi ng lumalagong ugnayan ng debosyon.
+Nagbibigay ang kasabikan ni Arjuna ng tagpuang emosyonal sa kaniyang kahilingan para sa kaalaman. Inilalarawan ng imahe ng nektar ang nagpapatibay na kagalakan sa pakikinig, habang pinananatiling aktibo ng hangarin sa detalye ang pagsisiyasat. Nagsimula ang kabanata sa pagkilala ni Krishna sa kagalakang ito, at pinatitibay ito ngayon ni Arjuna sa sarili niyang pananalita. Ginagawa ng palitan ang pagkaunawa, pagtitiwala at kasiyahan sa aral bilang magkakatulong na bahagi ng lumalagong ugnayan ng debosyon.
 
 ## 10.19
 
@@ -235,7 +235,7 @@ Sa gitna ng mga Veda ako ay ang Sama Veda; sa gitna ng mga diyos, si Vasava, Ind
 
 ### Paliwanag
 
-Pinagtabi-tabi ang sagradong awit, banal na kapangyarihan, pagtutugma ng mga pandama at buhay na kamalayan. Nagbibigay ang Sama Veda ng ritwal at musikal na anyo sa sagradong pagbigkas, habang tinitipon ng isip ang gawain ng mga pandama tungo sa karanasan. Tinutukoy naman ng kamalayan ang isang laganap na katangian ng mga buhay na nilalang. Pinalalawak ng pagkakasunod-sunod ang larangan ng pagkilala, na nagpapakitang kumikilos ang aral sa pamamagitan kapwa ng mga lubos na kinikilalang pigura at ng mga tungkuling naroroon sa karaniwang buhay na may katawan.
+Pinagtabi-tabi ang sagradong awit, banal na paghahari, pagtutugma ng mga pandama at buhay na kamalayan. Nagbibigay ang Sama Veda ng ritwal at musikal na anyo sa sagradong pagbigkas, habang tinitipon ng isip ang gawain ng mga pandama tungo sa karanasan. Tinutukoy naman ng kamalayan ang isang laganap na katangian ng mga buhay na nilalang. Pinalalawak ng pagkakasunod-sunod ang larangan ng pagkilala, na nagpapakitang kumikilos ang aral sa pamamagitan kapwa ng mga lubos na kinikilalang pigura at ng mga tungkuling naroroon sa karaniwang buhay na may katawan.
 
 ## 10.23
 
@@ -291,11 +291,11 @@ Si Ucchaihshravas ang kabayong isinilang nang haluin ng mga diyos at asura ang k
 
 ### Kahulugan
 
-Sa gitna ng mga sandata ako ay ang kulog; sa gitna ng mga baka, ang bakang tagatupad ng hiling. Ako si Kandarpa, ang kapangyarihan ng paglikha ng supling, at sa gitna ng mga ahas ako ay si Vasuki.
+Sa gitna ng mga sandata ako ay ang kidlat; sa gitna ng mga baka, ang bakang tagatupad ng hiling. Ako si Kandarpa, ang kapangyarihan ng paglikha ng supling, at sa gitna ng mga ahas ako ay si Vasuki.
 
 ### Paliwanag
 
-Nagbibigay ang lakas, kasaganaan, paglikha ng supling at pagkahari ng ahas ng magkakaibang anyo ng kapangyarihan. Taglay ng kulog ang lakas pandigma, ipinahahayag ng bakang tagatupad ng hiling ang nagpapatibay na kasaganaan, at pinangangalanan ng Kandarpa ang pagnanasa sa aspeto nitong nagbubunga. Ipinapaalala ng huling halimbawang ito ang may pasubaling pagkilala sa pagnanasa sa taludtod 7.11. Gumagana ang taludtod sa pamamagitan ng mga panrelihiyon at mitolohikong kaugnayan ng mga halimbawa nito, na inilalagay ang kanilang katangi-tanging kakayahan sa loob ng salaysay ni Krishna tungkol sa banal na pagpapamalas.
+Nagbibigay ang lakas, kasaganaan, paglikha ng supling at pagkahari ng ahas ng magkakaibang anyo ng kapangyarihan. Taglay ng kidlat ang lakas pandigma, ipinahahayag ng bakang tagatupad ng hiling ang nagpapatibay na kasaganaan, at pinangangalanan ng Kandarpa ang pagnanasa sa aspeto nitong nagbubunga. Ipinapaalala ng huling halimbawang ito ang may pasubaling pagkilala sa pagnanasa sa taludtod 7.11. Gumagana ang taludtod sa pamamagitan ng mga panrelihiyon at mitolohikong kaugnayan ng mga halimbawa nito, na inilalagay ang kanilang katangi-tanging kakayahan sa loob ng salaysay ni Krishna tungkol sa banal na pagpapamalas.
 
 ## 10.29
 
@@ -375,7 +375,7 @@ Sa gitna ng mga manlilinlang ako ay ang pagsusugal; ako ang ningning ng mga mani
 
 ### Paliwanag
 
-Kinikilala ni Krishna ang kaniyang sarili bilang pagsusugal sa gitna ng mga manlilinlang. Pagkatapos ay pinangalanan niya ang ningning ng mga maningning, tagumpay, tiyak na pagsisikap at ang sattva ng mga nagtataglay nito. Taglay ng sattva rito ang mga kahulugan ng kabutihan, lakas o sigla. Direktang binabanggit ang pagsusugal at panlilinlang sa gitna ng mga pagpapamalas, kasama ng matagumpay at malalakas na kakayahang pantao.
+Kinikilala ni Krishna ang kaniyang sarili bilang pagsusugal sa gitna ng mga manlilinlang. Pagkatapos ay pinangalanan niya ang ningning ng mga maningning, tagumpay, matatag na pagsisikap at ang sattva ng mga nagtataglay nito. Taglay ng sattva rito ang mga kahulugan ng kabutihan, lakas o sigla. Direktang binabanggit ang pagsusugal at panlilinlang sa gitna ng mga pagpapamalas, kasama ng matagumpay at malalakas na kakayahang pantao.
 
 ## 10.37
 
@@ -401,11 +401,11 @@ Ang tungkod, daṇḍa, ay kasangkapan ng parusa o disiplina. Kinikilala ni Kris
 
 ### Kahulugan
 
-Anuman ang binhi ng lahat ng nilalang, ako iyon, Arjuna. Walang gumagalaw o hindi gumagalaw na nilalang ang umiiral na maaaring mawalan ng pag-iral kung wala ako.
+Anuman ang binhi ng lahat ng nilalang, ako iyon, Arjuna. Walang gumagalaw o hindi gumagalaw na nilalang ang maaaring umiral nang wala ako.
 
 ### Paliwanag
 
-Tinatawag ni Krishna ang sarili na binhi ng lahat ng nilalang at sinasabing walang gumagalaw o hindi gumagalaw na nilalang ang makaiiral kung wala siya. Lumalaganap ang pahayag sa buong mundo matapos ang mga partikular na pagpapamalas na katatapos lamang ilista. Pinangangalanan siya ng binhi bilang kanilang pinagmulan, habang isinasaad ng “kung wala ako” ang kanilang patuloy na pag-asa. Saklaw ng ugnayang ito ang bawat nilalang, lampas sa mga natatanging halimbawang isa-isang pinangalanan.
+Tinatawag ni Krishna ang sarili na binhi ng lahat ng nilalang at sinasabing walang gumagalaw o hindi gumagalaw na nilalang ang makaiiral kung wala siya. Lumalaganap ang pahayag sa buong mundo matapos ang mga partikular na pagpapamalas na katatapos lamang ilista. Pinangangalanan siya ng binhi bilang kanilang pinagmulan, habang isinasaad ng “kung wala ako” ang kanilang patuloy na pagiging nakasalalay. Saklaw ng ugnayang ito ang bawat nilalang, lampas sa mga natatanging halimbawang isa-isang pinangalanan.
 
 ## 10.40
 
@@ -425,7 +425,7 @@ Anumang nilalang na may natatanging kaningningan, kagandahan o lakas, unawain mo
 
 ### Paliwanag
 
-Nagiging mas malawak na tuntunin ng pagninilay ang pagpili ng mga halimbawa. Maaaring ituon ng kaningningan, kasaganaan at masiglang kapangyarihan ang pansin tungo sa ningning na pinagmumulan ng mga ito. Binibigyan ng aṃśa, “bahagi,” ang ugnayan ng wika ng pakikibahagi nang hindi ginagawang lubos na sukatan ni Krishna ang alinmang iisang halimbawa. Pinananatili rin ng pahayag na nakikita ang tunay na pagkakaiba-iba ng kakayahan sa mundo: makapaglilingkod ang kanilang katanyagan sa pagkilala habang nananatiling pangunahin ang kanilang pag-asa.
+Nagiging mas malawak na tuntunin ng pagninilay ang pagpili ng mga halimbawa. Maaaring ituon ng kaningningan, kasaganaan at masiglang kapangyarihan ang pansin tungo sa ningning na pinagmumulan ng mga ito. Binibigyan ng aṃśa, “bahagi,” ang ugnayan ng wika ng pakikibahagi nang hindi ginagawang lubos na sukatan ni Krishna ang alinmang iisang halimbawa. Pinananatili rin ng pahayag na nakikita ang tunay na pagkakaiba-iba ng kakayahan sa mundo: makapaglilingkod ang kanilang katanyagan sa pagkilala habang nananatiling pangunahin ang kanilang pagiging nakasalalay.
 
 ## 10.42
 
@@ -435,7 +435,7 @@ O ano pa ang pangangailangan mong malaman ang lahat ng ito nang detalyado, Arjun
 
 ### Paliwanag
 
-Tinitipon ng pagtatapos ang talaan sa iisang sumasaklaw sa lahat na pahayag. Lumalampas ang nagtataguyod na presensiya ni Krishna sa kabuuan ng mga halimbawa, at maging ang mundo sa kabuuan ay inilalarawan sa pamamagitan lamang ng isang bahagi ng kaniyang kapangyarihan. Ibinabaling ng tanong ang pansin mula sa pag-iipon ng mga pangalan patungo sa pagkaunawa sa pag-asang iyon. Inihahanda rin nito ang susunod na kahilingan ni Arjuna: matapos marinig ang sumasaklaw sa lahat na pahayag, hihilingin niyang makita ang banal na anyo kung saan pinagbubuklod ang mundo.
+Tinitipon ng pagtatapos ang talaan sa iisang sumasaklaw sa lahat na pahayag. Lumalampas ang nagtataguyod na presensiya ni Krishna sa kabuuan ng mga halimbawa, at maging ang mundo sa kabuuan ay inilalarawan sa pamamagitan lamang ng isang bahagi ng kaniyang kapangyarihan. Ibinabaling ng tanong ang pansin mula sa pag-iipon ng mga pangalan patungo sa pagkaunawa sa pagiging nakasalalay na iyon. Inihahanda rin nito ang susunod na kahilingan ni Arjuna: matapos marinig ang sumasaklaw sa lahat na pahayag, hihilingin niyang makita ang banal na anyo kung saan pinagbubuklod ang mundo.
 
 ## Mga sanggunian
 

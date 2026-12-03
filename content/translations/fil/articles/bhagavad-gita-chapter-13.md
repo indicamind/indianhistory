@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 13: ang larangan at ang nakakikilala rito'
 excerpt: >-
-  Orihinal na kahulugan at paliwanag ayon sa konteksto ng bawat taludtod
+  Orihinal na paglalahad ng kahulugan at paliwanag ayon sa konteksto ng bawat taludtod
   tungkol sa pagkakaroon ng katawan, kaalaman, kalikasan at ang nakaaalam.
 scriptureChapterFor: bhagavad-gita
 chapter: 13
@@ -13,7 +13,7 @@ textSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571
 sourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3
 ---
 
-Nagtanong si Arjuna tungkol sa kalikasan, sa espiritu, sa larangan, sa nakakikilala sa larangan, sa kaalaman at sa dapat malaman. Tinukoy ni Krishna ang katawan bilang larangan, ipinaliwanag ang mga sangkap nito at ang mga katangiang tinatawag na kaalaman, at inilarawan si Brahman, ang kalikasan, ang nakararanas at ang paglaya. Pinag-iba ng kabanata ang mga gawain ng kalikasan mula sa sariling hindi kumikilos ni nadudungisan.
+Nagtanong si Arjuna tungkol sa kalikasan, sa persona, sa larangan, sa nakakikilala sa larangan, sa kaalaman at sa dapat malaman. Tinukoy ni Krishna ang katawan bilang larangan, ipinaliwanag ang mga sangkap nito at ang mga katangiang tinatawag na kaalaman, at inilarawan ang Brahman, ang kalikasan, ang nakararanas at ang paglaya. Pinag-iba ng kabanata ang mga gawain ng kalikasan mula sa sariling hindi kumikilos ni nadudungisan.
 
 Ibinibigay ng kasangkapang ito sa pagbabasa ang bilang na **13.1** sa pambungad na tanong ni Arjuna, kaya may 35 taludtod ang kabanatang ito. Ang mga edisyong nag-aalis o hindi nagbibigay ng bilang sa tanong na iyon ay nagsisimula sa tugon ni Krishna sa 13.1; kaya mas mababa ng isa ang kanilang mga kasunod na sanggunian sa taludtod kaysa sa ginagamit dito.
 
@@ -37,7 +37,7 @@ Sinabi ng Panginoon: Anak ni Kunti, ang katawang ito ay tinatawag na larangan. T
 
 ### Paliwanag
 
-Ang katawan ang larangan, at ang may-malay na sarili na nakakikilala sa katawan ang nakakikilala rito. Ang mga damdamin, kilos at pagbabago ng katawan ay kabilang sa nalalaman. Ang pagkakaiba sa pagitan ng dalawa ang nagbibigay ng mga pangunahing termino ng kabanata: *kshetra*, ang larangan, at *kshetrajna*, ang nakakikilala sa larangan. Ipaliliwanag ni Krishna ang kanilang kalikasan at ugnayan.
+Ang katawan ang larangan, at ang may-malay na sarili na nakakikilala sa katawan ang nakakikilala rito. Ang mga pandamang nararanasan, kilos at pagbabago ng katawan ay kabilang sa nalalaman. Ang pagkakaiba sa pagitan ng dalawa ang nagbibigay ng mga pangunahing termino ng kabanata: *kshetra*, ang larangan, at *kshetrajna*, ang nakakikilala sa larangan. Ipaliliwanag ni Krishna ang kanilang kalikasan at ugnayan.
 
 ## 13.3
 
@@ -63,31 +63,31 @@ Ipinahahayag ni Krishna kung ano ang kaniyang ipaliliwanag: ang kalikasan ng lar
 
 ### Kahulugan
 
-Inawit ito ng mga pantas sa maraming paraan, nang hiwa-hiwalay sa iba’t ibang banal na himno, at sa mga pahayag na matibay ang pangangatwiran tungkol kay Brahman.
+Inawit ito ng mga pantas sa maraming paraan, nang hiwa-hiwalay sa iba’t ibang banal na himno, at sa mga pahayag na matibay ang pangangatwiran tungkol sa Brahman.
 
 ### Paliwanag
 
-Sinasabi ni Krishna na itinuro ng mga pantas ang larangan at ang nakakikilala rito sa pamamagitan ng mga banal na himno at mga pahayag na may pangangatwiran tungkol kay Brahman. Ang pariralang *brahma-sutra-pada* ay maaaring tumukoy sa mga pormulasyon tungkol kay Brahman; ang pagtukoy rito bilang ang Brahma Sutras ay isa pang katanungang pang-interpretasyon. Tinatawag ng taludtod kapwa ang minanang banal na turo at ang pangangatwiran bilang suporta sa sumusunod na paglalahad.
+Sinasabi ni Krishna na itinuro ng mga pantas ang larangan at ang nakakikilala rito sa pamamagitan ng mga banal na himno at mga pahayag na may pangangatwiran tungkol sa Brahman. Ang pariralang *brahma-sutra-pada* ay maaaring tumukoy sa mga pormulasyon tungkol sa Brahman; ang pagtukoy rito bilang ang Brahma Sutras ay isa pang katanungang pang-interpretasyon. Tinatawag ng taludtod kapwa ang minanang banal na turo at ang pangangatwiran bilang suporta sa sumusunod na paglalahad.
 
 ## 13.6
 
 ### Kahulugan
 
-Ang mga dakilang elemento, ego, pag-unawa at ang hindi nakikita; ang sampung pandama at ang isang isip; at ang limang bagay ng mga pandama—
+Ang mga dakilang elemento, ego, pag-unawa at ang di-nahahayag; ang sampung pandama at ang isang isip; at ang limang bagay ng mga pandama—
 
 ### Paliwanag
 
-Kabilang sa larangan ang limang dakilang elemento, ego, pag-unawa, hindi nakikitang kalikasan, sampung pandama, isip at limang bagay ng pandama. Binubuo ang sampung pandama ng limang kakayahan ng pagdama at limang kakayahan ng pagkilos. Ang isip, ego at pag-unawa ay isinama sa mga sangkap ng kalikasan kasama ng mga pisikal na elemento. Kabilang ang mga ito sa larangang nalalaman, sa halip na bumuo sa nakakikilala.
+Kabilang sa larangan ang limang dakilang elemento, ego, pag-unawa, di-nahahayag na kalikasan, sampung pandama, isip at limang bagay ng pandama. Binubuo ang sampung pandama ng limang kakayahan ng pagdama at limang kakayahan ng pagkilos. Ang isip, ego at pag-unawa ay isinama sa mga sangkap ng kalikasan kasama ng mga pisikal na elemento. Kabilang ang mga ito sa larangang nalalaman, sa halip na bumuo sa nakakikilala.
 
 ## 13.7
 
 ### Kahulugan
 
-Pagnanasa at pagtanggi, kasiyahan at sakit, ang kabuuan ng katawan, ang kamalayan sa loob nito at ang nagpapanatiling katatagan: ito ang larangan, na maikling inilarawan kasama ng mga pagbabago nito.
+Pagnanasa at pagkasuklam, kasiyahan at sakit, ang kabuuan ng katawan, ang kamalayan sa loob nito at ang nagpapanatiling katatagan: ito ang larangan, na maikling inilarawan kasama ng mga pagbabago nito.
 
 ### Paliwanag
 
-Ang pagnanasa, pagtanggi, kasiyahan at sakit ay mga pagbabago ng larangan. Ang kabuuan ng katawan, ang may-malay na paggana nito at ang katatagang nagpapanatili rito ay kabilang din sa paglalarawang ito. Kaya isinasama ni Krishna ang pisikal at pangkaisipang buhay sa larangan. Ibinubukod ang nagbabagong mga kalagayang ito mula sa nakakikilala na ang kalikasan ay ipinaliliwanag ng kabanata.
+Ang pagnanasa, pagkasuklam, kasiyahan at sakit ay mga pagbabago ng larangan. Ang kabuuan ng katawan, ang may-malay na paggana nito at ang katatagang nagpapanatili rito ay kabilang din sa paglalarawang ito. Kaya isinasama ni Krishna ang pisikal at pangkaisipang buhay sa larangan. Ibinubukod ang nagbabagong mga kalagayang ito mula sa nakakikilala na ang kalikasan ay ipinaliliwanag ng kabanata.
 
 ## 13.8
 
@@ -117,7 +117,7 @@ Kawalan ng pagkakapit, kalayaan mula sa mapag-angking pagkapit sa mga anak, asaw
 
 ### Paliwanag
 
-Ang hinihinging paghiwalay ay sumasaklaw sa mga anak, asawa, tahanan at mga katulad na pagkakapit. Ang *anabhishvanga* ay tumutukoy sa kalayaan mula sa matinding pagkapit sa mga ito. Hinihingi rin ni Krishna ang pantay na isip kapag nangyayari ang alinman sa ninanais o hindi ninanais na mga pangyayari. Magkasamang inilalarawan ng mga katangiang ito ang kalayaan mula sa mga ugnayang pampamilya at mga pagbabago ng kapalaran na kung hindi man ay nagtatali sa tao sa buhay na may katawan.
+Ang hinihinging kawalan ng pagkakapit ay sumasaklaw sa mga anak, asawa, tahanan at mga katulad na pagkakapit. Ang *anabhishvanga* ay tumutukoy sa kalayaan mula sa matinding pagkapit sa mga ito. Hinihingi rin ni Krishna ang pantay na isip kapag nangyayari ang alinman sa ninanais o hindi ninanais na mga pangyayari. Magkasamang inilalarawan ng mga katangiang ito ang kalayaan mula sa mga pagkakapit sa pamilya at mga pagbabago ng kapalaran na kung hindi man ay nagtatali sa tao sa buhay na may katawan.
 
 ## 13.11
 
@@ -143,11 +143,11 @@ Nagtatapos ang talaan sa katatagan sa kaalaman ng sarili at pagkilala sa layunin
 
 ### Kahulugan
 
-Ilalahad ko ang dapat malaman, na sa pagkaalam nito ay naaabot ng isa ang kawalang-kamatayan: ang walang-simulang kataas-taasang Brahman, na tinutukoy na hindi pag-iral ni hindi pagkawala.
+Ilalahad ko ang dapat malaman, na sa pagkaalam nito ay naaabot ng isa ang kawalang-kamatayan: ang walang-simulang kataas-taasang Brahman, na tinutukoy na hindi pag-iral at hindi rin di-pag-iral.
 
 ### Paliwanag
 
-Sinasabing nagdadala ng kawalang-kamatayan ang kaalaman tungkol kay Brahman. Walang simula si Brahman at inilalarawan na hindi *sat* ni *asat*, hindi pag-iral ni hindi pagkawala. Hindi siya kayang bigyang-kahulugan ng mga terminong iyon gaya ng pagbibigay-kahulugan sa mga bagay na nagbabago. Ang pariralang *anadimat param* ay tumatanggap din ng magkaibang pagbasang panggramatika, kung tinatawag ng bahagi na kataas-taasan si Brahman o inilalarawan ang ugnayan nito kay Krishna.
+Sinasabing nagdadala ng kawalang-kamatayan ang kaalaman tungkol sa Brahman. Walang simula ang Brahman at inilalarawan na hindi *sat* ni *asat*, hindi pag-iral at hindi rin di-pag-iral. Hindi ito kayang bigyang-kahulugan ng mga terminong iyon gaya ng pagbibigay-kahulugan sa mga bagay na nagbabago. Ang pariralang *anadimat param* ay tumatanggap din ng magkaibang pagbasang panggramatika, kung tinatawag ng bahagi na kataas-taasan ang Brahman o inilalarawan ang ugnayan nito kay Krishna.
 
 ## 13.14
 
@@ -157,7 +157,7 @@ May mga kamay at paa sa lahat ng dako, may mga mata, ulo at bibig sa lahat ng da
 
 ### Paliwanag
 
-Ang katotohanang inilalarawan ay may mga kamay, paa, mata, ulo, bibig at tainga sa lahat ng dako at sumasaklaw sa buong mundo. Walang iisang katawan ang nagtatakda ng presensiya nito. Ang maraming sangkap ng katawan na sa pamamagitan nito kumikilos at nakadarama ang mga nilalang ay kabilang sa pandaigdigang paglalarawang ito kay Brahman, na nagpapatuloy sa pahayag na si Krishna ang nakakikilala sa bawat larangan.
+Ang katotohanang inilalarawan ay may mga kamay, paa, mata, ulo, bibig at tainga sa lahat ng dako at sumasaklaw sa buong mundo. Walang iisang katawan ang nagtatakda ng presensiya nito. Ang maraming sangkap ng katawan na sa pamamagitan nito kumikilos at nakadarama ang mga nilalang ay kabilang sa pangkalahatang paglalarawang ito sa Brahman, na nagpapatuloy sa pahayag na si Krishna ang nakakikilala sa bawat larangan.
 
 ## 13.15
 
@@ -167,7 +167,7 @@ Lumilitaw ito sa pamamagitan ng mga gawain ng bawat pandama, ngunit malaya sa la
 
 ### Paliwanag
 
-Nagpapakita si Brahman sa pamamagitan ng mga gawain ng bawat pandama habang siya mismo ay walang mga pandama. Pinananatili niya ang lahat ng nilalang nang walang pagkakapit at nararanasan ang mga katangian habang nananatiling malaya mula sa mga ito. Pinag-iiba ng magkatambal na pahayag na ito ang sumusuportang may-malay na katotohanan mula sa mga sangkap ng katawan at mga katangiang dinaraanan upang matagpuan ito. Ang presensiya nito sa kalikasan ay hindi nagpapailalim dito sa mga hangganan ng kalikasan.
+Nagpapakita ang Brahman sa pamamagitan ng mga gawain ng bawat pandama habang ito mismo ay walang mga pandama. Pinananatili nito ang lahat ng nilalang nang walang pagkakapit at nararanasan ang mga katangian habang nananatiling malaya mula sa mga ito. Pinag-iiba ng magkatambal na pahayag na ito ang sumusuportang may-malay na katotohanan mula sa mga sangkap ng katawan at mga katangiang dinaraanan upang matagpuan ito. Ang presensiya nito sa kalikasan ay hindi nagpapailalim dito sa mga hangganan ng kalikasan.
 
 ## 13.16
 
@@ -187,7 +187,7 @@ Hindi nahahati, nananatili ito sa mga nilalang na tila nahahati. Dapat itong kil
 
 ### Paliwanag
 
-Nananatiling hindi nahahati si Brahman bagaman lumilitaw na nahahati sa magkakaibang nilalang. Pinananatili niya sila, sinisipsip sa pagkawasak at iniluluwal kapag muling lumilitaw. Ipinauukol ng taludtod sa iisang katotohanan ang pagpapanatili, pagkawasak at muling paglikha ng mundo. Ang mga paghahati ay kabilang sa mga nilalang na kinaroroonan ng hindi nahahating katotohanang iyon.
+Nananatiling hindi nahahati ang Brahman bagaman lumilitaw na nahahati sa magkakaibang nilalang. Pinananatili nito ang mga nilalang, sinisipsip sila sa pagkalusaw at iniluluwal sila kapag muling lumilitaw. Ipinauukol ng taludtod sa iisang katotohanan ang pagpapanatili, pagkawasak at muling paglikha ng mundo. Ang mga paghahati ay kabilang sa mga nilalang na kinaroroonan ng hindi nahahating katotohanang iyon.
 
 ## 13.18
 
@@ -317,17 +317,17 @@ Sinumang nakakikita na ang lahat ng kilos ay isinasagawa ng kalikasan lamang, at
 
 ### Paliwanag
 
-Ang lahat ng kilos ay isinasagawa ng kalikasan; hindi tagagawa ang sarili. Tinatawag ni Krishna na tunay na pagtingin ang pagkilala sa dalawang katotohanang ito. Ang gawain ng katawan, mga tungkulin ng pandama at mga proseso ng isip ay kabilang sa kalikasan. Hindi isinasagawa ang mga ito ng may-malay na sarili na nakakikilala sa mga ito. Ipinaliliwanag ng pagkakaibang ito sa pagitan ng gawain ng kalikasan at kawalan ng pagkilos ng sarili kung paano pinalalaya ng kaalaman ang sarili mula sa pagkakatali.
+Ang lahat ng kilos ay isinasagawa ng kalikasan; hindi tagagawa ang sarili. Tinatawag ni Krishna na tunay na pagtingin ang pagkilala sa dalawang katotohanang ito. Ang gawain ng katawan, mga tungkulin ng pandama at mga proseso ng isip ay kabilang sa kalikasan. Hindi isinasagawa ang mga ito ng may-malay na sarili na nakakikilala sa mga ito. Ipinaliliwanag ng pagkakaibang ito sa pagitan ng gawain ng kalikasan at hindi pagiging tagagawa ng sarili kung paano pinalalaya ng kaalaman ang sarili mula sa pagkakatali.
 
 ## 13.31
 
 ### Kahulugan
 
-Kapag nakikita ng isa ang hiwalay na pag-iral ng mga nilalang na nakasalalay sa iisa, at ang kanilang paglawak mula roon lamang, kung gayon ay naaabot ng isa si Brahman.
+Kapag nakikita ng isa ang hiwalay na pag-iral ng mga nilalang na nakasalalay sa iisa, at ang kanilang paglawak mula roon lamang, kung gayon ay naaabot ng isa ang Brahman.
 
 ### Paliwanag
 
-Nakikita ng nakaaalam ang hiwa-hiwalay na nilalang bilang nakasalalay sa iisang katotohanan at lumalawak mula rito. Sinasabing pag-abot kay Brahman ang pagkakita sa pagkakaisang ito at sa paglitaw nito. Inuulit ng taludtod ang paglalahad ng hindi nahahating katotohanang naroroon sa gitna ng nahahating mga nilalang, na ngayo’y nagsasaad ng mapagpalayang bunga ng pagkaalam sa kanilang iisang pinagbabatayan.
+Nakikita ng nakaaalam ang hiwa-hiwalay na nilalang bilang nakasalalay sa iisang katotohanan at lumalawak mula rito. Sinasabing pag-abot sa Brahman ang pagkakita sa pagkakaisang ito at sa paglitaw nito. Inuulit ng taludtod ang paglalahad ng hindi nahahating katotohanang naroroon sa gitna ng nahahating mga nilalang, na ngayo’y nagsasaad ng mapagpalayang bunga ng pagkaalam sa kanilang iisang pinagbabatayan.
 
 ## 13.32
 
@@ -367,7 +367,7 @@ Ang mga nakaaalam, sa pamamagitan ng mata ng kaalaman, ng pagkakaiba sa pagitan 
 
 ### Paliwanag
 
-Ang mga nakakikilala sa larangan mula sa nakakikilala rito at nakauunawa ng paglaya mula sa kalikasan ay nakaaabot sa kataas-taasan. Ang “mata ng kaalaman” ay ang pagkilalang itinuturo sa buong kabanata. Ang layon nito ay kapwa ang pagkakaiba ng katawan at sarili at ang paglaya mula sa pagsasanib sa kalikasan na nagbubunga ng pagkakapit at paulit-ulit na pagsilang.
+Ang mga nakauunawa sa pagkakaiba ng larangan at ng nakakikilala rito at nakauunawa ng paglaya mula sa kalikasan ay nakaaabot sa kataas-taasan. Ang “mata ng kaalaman” ay ang pagkilalang itinuturo sa buong kabanata. Ang layon nito ay kapwa ang pagkakaiba ng katawan at sarili at ang paglaya mula sa pagsasanib sa kalikasan na nagbubunga ng pagkakapit at paulit-ulit na pagsilang.
 
 ## Mga sanggunian
 

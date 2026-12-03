@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 5: pagtalikod sa loob ng pagkilos'
 excerpt: >-
-  Orihinal na kahulugan at paliwanag ayon sa konteksto para sa lahat ng 29 taludtod
+  Orihinal na paglalahad ng kahulugan at paliwanag ayon sa konteksto para sa lahat ng 29 taludtod
   tungkol sa pagtalikod, pantay na pagtingin at panloob na kalayaan.
 scriptureChapterFor: bhagavad-gita
 chapter: 5
@@ -13,7 +13,7 @@ textSourceHash: be91a622f3603e49e937763a545a66c30e327139597c525b33c0ffd7692f5296
 sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 ---
 
-Itinanong ni Arjuna kung mas mabuti ang pagtalikod o ang yoga ng pagkilos. Pinuri ni Krishna ang pareho ngunit tinawag na mas nakahihigit ang karma-yoga, pagkatapos ay ipinaliwanag ang pagtalikod, ang kawalan ng pagiging tagagawa at ang kalayaan mula sa mga bunga ng pagkilos. Inilarawan ng kabanata ang pantay na pagtingin, ang pag-iwan sa pagkahumaling sa mga kalugurang pandama, at ang paglaya sa Brahman. Nagtapos ito sa pagpapakilala ni Krishna sa kaniyang sarili bilang tagatamasa ng mga alay at pagpapakasakit, Panginoon ng lahat ng daigdig at kaibigan ng lahat ng nilalang.
+Itinanong ni Arjuna kung mas mabuti ang pagtalikod o ang yoga ng pagkilos. Pinuri ni Krishna ang pareho ngunit tinawag na mas nakahihigit ang karma-yoga, pagkatapos ay ipinaliwanag ang pagtalikod, ang kawalan ng pagiging tagagawa at ang kalayaan mula sa mga bunga ng pagkilos. Inilarawan ng kabanata ang pantay na pagtingin, ang pag-iwan sa pagkahumaling sa mga kalugurang pandama, at ang paglaya sa Brahman. Nagtapos ito sa pagpapakilala ni Krishna sa kaniyang sarili bilang tagatamasa ng mga alay at asetikong disiplina, Panginoon ng lahat ng daigdig at kaibigan ng lahat ng nilalang.
 
 Ang bawat **Kahulugan** ay naglalahad sa Filipino ng tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–2]
 
@@ -111,7 +111,7 @@ Kinukumpleto ng pagsasalita, pagdumi at pag-ihi, paghawak, at pagbubukas o pagpi
 
 ### Kahulugan
 
-Ang taong naglalagay ng mga gawa sa Brahman at kumikilos matapos bitiwan ang pagkapit ay hindi nababahiran ng pagkakamali, tulad ng dahon ng lotus na hindi nababasa ng tubig.
+Ang taong naglalagay ng mga gawa sa Brahman at kumikilos matapos bitiwan ang pagkapit ay hindi nababahiran ng kasalanan, tulad ng dahon ng lotus na hindi nababasa ng tubig.
 
 ### Paliwanag
 
@@ -131,7 +131,7 @@ Kabilang ang lahat ng iba’t ibang kasangkapan ng pagkilos. Nagbibigay ang pagd
 
 ### Kahulugan
 
-Binibitiwan ng disiplinadong tao ang bunga ng pagkilos at nakakamit ang panatag na kapayapaan. Ang taong walang disiplina, na tinutulak ng pagnanasa at nakakapit sa bunga, ay nagiging gapos.
+Binibitiwan ng disiplinadong tao ang bunga ng pagkilos at nakakamit ang panatag na kapayapaan. Ang taong walang disiplina, na tinutulak ng pagnanasa at nakakapit sa bunga, ay nagagapos.
 
 ### Paliwanag
 
@@ -151,7 +151,7 @@ Ang lungsod ng siyam na tarangkahan ay ang katawan: dalawang mata, dalawang tain
 
 ### Kahulugan
 
-Hindi nililikha ng panginoon ang pagiging tagagawa ni ang mga gawa ng daigdig, ni ang pagsasanib ng gawa at ng bunga nito. Sa halip, ang nakasanayang kalikasan ng tao ang kumikilos.
+Hindi nililikha ng panginoon ang pagiging tagagawa ni ang mga gawa ng daigdig, ni ang pagsasanib ng gawa at ng bunga nito. Sa halip, ang kalikasang nahubog ng mga kalagayan ang kumikilos.
 
 ### Paliwanag
 
@@ -165,7 +165,7 @@ Hindi inaako ng lumalaganap sa lahat ang kasalanan ninuman ni ang kanilang mabut
 
 ### Paliwanag
 
-Hindi kinukuha ng lumalaganap sa lahat ang kasalanan ni ang kabutihan ng sinumang tao. Tinatakpan ng kamangmangan ang kaalaman, at nalilinlang ng takip na ito ang mga nilalang. Ipinahahayag ng taludtod ang kawalan ng pag-angkin sa mabuti at masamang gawa, at tinutukoy ang kamangmangan bilang sanhi ng pagkalito ng mga nilalang.
+Hindi kinukuha ng lumalaganap sa lahat ang kasalanan ni ang merito ng sinumang tao. Tinatakpan ng kamangmangan ang kaalaman, at nalilinlang ng takip na ito ang mga nilalang. Ipinahahayag ng taludtod ang kawalan ng pag-angkin sa mabuti at masamang gawa, at tinutukoy ang kamangmangan bilang sanhi ng pagkalito ng mga nilalang.
 
 ## 5.16
 
@@ -225,7 +225,7 @@ Hindi nakakapit sa panlabas na mga pagdampi, nakatatagpuan ng tao ang kaligayaha
 
 ### Paliwanag
 
-Nakatatagpo ng kaligayahan sa sarili ang taong nakahiwalay sa panlabas na mga pagdampi. Nagdudulot ng hindi nasisirang kaligayahan ang pakikiisa sa Brahman sa pamamagitan ng yoga. Ipinag-iiba ni Krishna ang walang-maliw na kaligayahang ito sa mga kalugurang nakasalalay sa pagdampi ng mga pandama at mga bagay.
+Nakatatagpo ng kaligayahan sa sarili ang taong hindi nakakapit sa panlabas na mga pagdampi. Nagdudulot ng hindi nasisirang kaligayahan ang pakikiisa sa Brahman sa pamamagitan ng yoga. Ipinag-iiba ni Krishna ang walang-maliw na kaligayahang ito sa mga kalugurang nakasalalay sa pagdampi ng mga pandama at mga bagay.
 
 ## 5.22
 
@@ -301,7 +301,7 @@ Pinipigil ng pantas ang mga pandama, isip at pag-unawa, naghahanap ng paglaya at
 
 ### Kahulugan
 
-Sa pagkilala sa akin bilang tagatanggap at tagatamasa ng mga alay at pagpapakasakit, ang dakilang Panginoon ng lahat ng daigdig at kaibigan ng lahat ng nilalang, nakararating sa kapayapaan ang isang tao.
+Sa pagkilala sa akin bilang tagatanggap at tagatamasa ng mga alay at asetikong disiplina, ang dakilang Panginoon ng lahat ng daigdig at kaibigan ng lahat ng nilalang, nakararating sa kapayapaan ang isang tao.
 
 ### Paliwanag
 

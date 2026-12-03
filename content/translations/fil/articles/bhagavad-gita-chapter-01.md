@@ -15,7 +15,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Tinanong ni Dhritarashtra si Sanjaya kung ano ang nangyari nang magtipon ang mga hukbo sa Kurukshetra. Inilarawan ni Sanjaya ang kanilang mga pinuno, hanay at tambuling kabibe. Hiniling ni Arjuna kay Krishna na ipuwesto ang kaniyang karwahe sa pagitan ng dalawang hukbo, nakita ang kaniyang mga kamag-anak at guro, at tumangging labanan sila. Binanggit sa kaniyang pananalita ang kasalanan ng pagpatay sa mga kapamilya at ang mga bunga nito sa mga tungkulin ng pamilya, mga lipi ng varna at mga ninuno. Nagtapos ang kabanata sa pagbaba ni Arjuna ng kaniyang pana dahil sa matinding dalamhati.
 
-Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling Ingles ng tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
+Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
 
 ## 1.1
 
@@ -183,11 +183,11 @@ Hinipan ni Yudhishthira ang Anantavijaya, ni Nakula ang Sughosha, at ni Sahadeva
 
 ### Kahulugan
 
-Humipan din sa kanilang mga tambuling kabibe ang hari ng Kashi na magaling na mamamana, si Shikhandi na dakilang mandirigma sa karwahe, sina Dhrishtadyumna, Virata at ang hindi magaping si Satyaki.
+Humipan din sa kanilang mga tambuling kabibe ang hari ng Kashi na magaling na mamamana, si Shikhandi na dakilang mandirigma sa karwahe, sina Dhrishtadyumna, Virata at ang hindi pa natatalong si Satyaki.
 
 ### Paliwanag
 
-Nakihipan ng mga tambuli ang hari ng Kashi, sina Shikhandi, Dhrishtadyumna, Virata at Satyaki. Pinuri ng mga paglalarawan ang kanilang husay at lakas: magaling na mamamana ang hari ng Kashi, dakilang mandirigma sa karwahe si Shikhandi, at hindi magapi si Satyaki. Nagpatuloy ang talaan sa susunod na taludtod.
+Nakihipan ng mga tambuli ang hari ng Kashi, sina Shikhandi, Dhrishtadyumna, Virata at Satyaki. Pinuri ng mga paglalarawan ang kanilang husay at lakas: magaling na mamamana ang hari ng Kashi, dakilang mandirigma sa karwahe si Shikhandi, at hindi pa natatalo si Satyaki. Nagpatuloy ang talaan sa susunod na taludtod.
 
 ## 1.18
 
@@ -363,11 +363,11 @@ Tinukoy ni Arjuna ang mga kamag-anak at gurong ang presensiya ay nagpapabagabag 
 
 ### Kahulugan
 
-Madhusudana, ayaw kong patayin ang mga taong ito, kahit patayin nila ako — hindi kahit kapalit ng kapangyarihan sa tatlong daigdig, at lalo nang hindi para sa lupang ito.
+Madhusudana, ayaw kong patayin ang mga taong ito, kahit patayin nila ako — hindi kahit kapalit ng paghahari sa tatlong daigdig, at lalo nang hindi para sa lupang ito.
 
 ### Paliwanag
 
-Sinabi ni Arjuna na hindi niya papatayin ang mga kamag-anak at gurong ito, kahit patayin nila siya. Tinanggihan niya maging ang kapangyarihan sa tatlong daigdig bilang gantimpala sa paggawa nito, kaya tinatanggihan din niya ang mas maliit na gantimpala ng pamamahala sa lupa. Ipinapahayag ng paghahambing ang lawak ng kaniyang pagtanggi.
+Sinabi ni Arjuna na hindi niya papatayin ang mga kamag-anak at gurong ito, kahit patayin nila siya. Tinanggihan niya maging ang paghahari sa tatlong daigdig bilang gantimpala sa paggawa nito, kaya tinatanggihan din niya ang mas maliit na gantimpala ng pamamahala sa lupa. Ipinapahayag ng paghahambing ang lawak ng kaniyang pagtanggi.
 
 ## 1.36
 

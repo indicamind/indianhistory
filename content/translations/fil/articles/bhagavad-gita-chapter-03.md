@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 3: kung bakit hindi basta maiiwanan ang pagkilos'
 excerpt: >-
-  Orihinal na kahulugan at paliwanag ayon sa konteksto ng lahat ng 43 taludtod tungkol sa pagkilos, pag-aalay, pananagutan at pagnanasa.
+  Orihinal na paglalahad ng kahulugan at paliwanag ayon sa konteksto ng lahat ng 43 taludtod tungkol sa pagkilos, pag-aalay, pananagutan at pagnanasa.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -20,11 +20,11 @@ Ang bawat **Kahulugan** ay naglalahad sa Filipino ng tekstong Sanskrit. Ang bawa
 
 ### Kahulugan
 
-Sinabi ni Arjuna: Janardana, kung itinuturing mong mas mataas ang pag-unawa kaysa sa pagkilos, bakit mo ako itinuturo sa kakila-kilabot na pagkilos na ito, Keshava?
+Sinabi ni Arjuna: Janardana, kung itinuturing mong mas mataas ang pag-unawa kaysa sa pagkilos, bakit mo ako inaakay patungo sa kakila-kilabot na pagkilos na ito, Keshava?
 
 ### Paliwanag
 
-Itinanong ni Arjuna kung bakit siya inuutusan ni Krishna na lumaban matapos purihin ang pag-unawa nang higit sa pagkilos. Ang kakila-kilabot na pagkilos ay ang labanan laban sa kaniyang mga kamag-anak at guro. Inakala niyang ang pagpuri sa kaalaman ay nangangahulugang dapat niyang talikuran ang pagkilos, kaya nagtanong siya kung bakit siya itinuturo ni Krishna patungo sa digmaan.
+Itinanong ni Arjuna kung bakit siya inuutusan ni Krishna na lumaban matapos purihin ang pag-unawa nang higit sa pagkilos. Ang kakila-kilabot na pagkilos ay ang labanan laban sa kaniyang mga kamag-anak at guro. Inakala niyang ang pagpuri sa kaalaman ay nangangahulugang dapat niyang talikuran ang pagkilos, kaya nagtanong siya kung bakit siya inaakay ni Krishna patungo sa digmaan.
 
 ## 3.2
 
@@ -120,7 +120,7 @@ Nilikha ni *Prajāpati*, ang Panginoon ng mga nilalang, ang mga nilalang kasama 
 
 ### Kahulugan
 
-Pangangalagaan ninyo ang mga diyos sa pamamagitan nito, at hayaang pangalagaan kayo ng mga diyos na iyon. Sa pagpapalakas sa isa’t isa, matatamo ninyo ang pinakamataas na kabutihan.
+Pangalagaan ninyo ang mga diyos sa pamamagitan nito, at hayaang pangalagaan kayo ng mga diyos na iyon. Sa pagpapalakas sa isa’t isa, matatamo ninyo ang pinakamataas na kabutihan.
 
 ### Paliwanag
 
@@ -140,7 +140,7 @@ Nagbibigay ang mga diyos ng mga ninanais na kasiyahan matapos silang palakasin s
 
 ### Kahulugan
 
-Ang mabubuting tao na kumakain ng natitira pagkatapos ng sakripisyo ay pinalalaya mula sa mga pagkakamali. Ang mga nagluluto para sa kanilang sarili lamang ay kumakain ng maling gawa.
+Ang mabubuting tao na kumakain ng natitira pagkatapos ng sakripisyo ay pinalalaya mula sa mga kapintasan. Ang mga nagluluto para sa kanilang sarili lamang ay kumakain ng maling gawa.
 
 ### Paliwanag
 
@@ -184,7 +184,7 @@ Ngunit para sa taong nagagalak sa sarili, nasisiyahan sa sarili at kontento sa s
 
 ### Paliwanag
 
-Kinikilala ni Krishna ang isang kalagayang lampas sa pagkilos na udyok ng hindi pa natutugunang pansariling pangangailangan. Inuulit ng taludtod ang kasiyahan sa sarili upang idiin ang kaganapan nito. Nagbibigay ito ng paghahambing sa pag-asa sa kasiyahan at gantimpala sa naunang bahagi. Ibinabangon din nito ang kasunod na tanong: paano pa maaaring kumilos para sa kapakanan at katatagan ng iba ang isang taong walang pansariling pangangailangan?
+Kinikilala ni Krishna ang isang kalagayang lampas sa pagkilos na udyok ng hindi pa natutugunang pansariling pangangailangan. Inuulit ng taludtod ang kasiyahan sa sarili upang idiin ang kaganapan nito. Nagbibigay ito ng paghahambing sa pagsandig sa kasiyahan at gantimpala sa naunang bahagi. Ibinabangon din nito ang kasunod na tanong: paano pa maaaring kumilos para sa kapakanan at katatagan ng iba ang isang taong walang pansariling pangangailangan?
 
 ## 3.18
 
@@ -230,7 +230,7 @@ Nagpapahayag ng pamantayan ang asal kahit walang pormal na pagtuturong ibinibiga
 
 ### Kahulugan
 
-Partha, wala akong anumang dapat tapusin sa tatlong mundo, walang hindi pa nakakamit na kailangan kong makamit; gayunman ay nagpapatuloy ako sa pagkilos.
+Partha, wala akong anumang dapat isakatuparan sa tatlong mundo, walang hindi pa nakakamit na kailangan kong makamit; gayunman ay nagpapatuloy ako sa pagkilos.
 
 ### Paliwanag
 
@@ -284,7 +284,7 @@ Lahat ng pagkilos ay isinasagawa ng mga katangian ng kalikasan. Ang taong nalili
 
 ### Paliwanag
 
-Ang mga *guṇa* ng kalikasan ang nagsasagawa ng lahat ng pagkilos. Ang taong nalinlang ng *ahaṃkāra*, ang damdaming “ako,” ay iniuugnay ang mga pagkilos na iyon sa sarili at nag-iisip na “Ako ang gumagawa.” Inilalagay ni Krishna ang pagkilos sa kalikasan at tinutukoy ang pag-angkin ng ego sa pagiging tagagawa bilang isang pagkakamali.
+Ang mga *guṇa* ng kalikasan ang nagsasagawa ng lahat ng pagkilos. Ang taong nalinlang ng *ahaṃkāra*, ang kamalayan ng “ako,” ay iniuugnay ang mga pagkilos na iyon sa sarili at nag-iisip na “Ako ang gumagawa.” Inilalagay ni Krishna ang pagkilos sa kalikasan at tinutukoy ang pag-angkin ng ego sa pagiging tagagawa bilang isang pagkakamali.
 
 ## 3.28
 
@@ -360,11 +360,11 @@ Ang pagkaakit at pagkasuklam ay nakaukol sa mga pandama sa kanilang pakikipag-ug
 
 ### Kahulugan
 
-Ang sariling dharma, kahit hindi ganap na natupad, ay mas mabuti kaysa sa dharma ng iba na mahusay na naisagawa. Mas mabuti ang kamatayan sa sariling dharma; nagdadala ng panganib ang dharma ng iba.
+Ang sariling dharma, kahit may kapintasan ang pagkakatupad, ay mas mabuti kaysa sa dharma ng iba na mahusay na naisagawa. Mas mabuti ang kamatayan sa sariling dharma; nagdadala ng panganib ang dharma ng iba.
 
 ### Paliwanag
 
-Ang *Svadharma* ay ang tungkuling itinakda para sa sarili. Inilalagay ni Krishna ang hindi ganap na pagtupad nito nang mas mataas kaysa matagumpay na pagtupad sa tungkulin ng iba, at sinasabing mas mabuti pa ang kamatayan sa sariling tungkulin. Para kay Arjuna, tumutukoy ito sa kaniyang tungkulin bilang Kshatriya na lumaban. Idinedeklarang mapanganib ang tungkulin ng iba.
+Ang *Svadharma* ay ang tungkuling itinakda para sa sarili. Inilalagay ni Krishna ang pagtupad dito nang may kapintasan nang mas mataas kaysa matagumpay na pagtupad sa tungkulin ng iba, at sinasabing mas mabuti pa ang kamatayan sa sariling tungkulin. Para kay Arjuna, tumutukoy ito sa kaniyang tungkulin bilang Kshatriya na lumaban. Idinedeklarang mapanganib ang tungkulin ng iba.
 
 ## 3.36
 
@@ -390,11 +390,11 @@ Iniuugnay ni Krishna ang pagnanasa at galit bilang magkakaugnay na pagpapahayag 
 
 ### Kahulugan
 
-Kung paanong tinatakpan ng usok ang apoy, tinatakpan ng alikabok ang salamin at binabalot ng lamad ang binhi sa sinapupunan, gayon tinatakpan ito ng pagnanasang iyon.
+Kung paanong tinatakpan ng usok ang apoy, tinatakpan ng alikabok ang salamin at binabalot ng lamad ang embriyo sa sinapupunan, gayon tinatakpan ito ng pagnanasang iyon.
 
 ### Paliwanag
 
-Ipinakikita ng mga larawan ang isang kakayahang natatakpan sa halip na sadyang wala. Maaaring maikubli ng usok ang apoy, ng alikabok ang sumasalaming ibabaw ng salamin, at ng nakabalot na lamad ang binhi sa sinapupunan. Kung babasahin kasama ang kasunod na taludtod, ang natatakpan ay kaalaman. Nag-aanyaya ng pansin ang mga halimbawa sa mga kalagayang nagtatago sa pag-unawa, na ginagawang makatuwiran ang pagdadalisay at disiplinadong pagsasanay bilang mga paraan ng pag-aalis ng sagabal.
+Ipinakikita ng mga larawan ang isang kakayahang natatakpan sa halip na sadyang wala. Maaaring maikubli ng usok ang apoy, ng alikabok ang sumasalaming ibabaw ng salamin, at ng nakabalot na lamad ang embriyo sa sinapupunan. Kung babasahin kasama ang kasunod na taludtod, ang natatakpan ay kaalaman. Nag-aanyaya ng pansin ang mga halimbawa sa mga kalagayang nagtatago sa pag-unawa, na ginagawang makatuwiran ang pagdadalisay at disiplinadong pagsasanay bilang mga paraan ng pag-aalis ng sagabal.
 
 ## 3.39
 
@@ -444,7 +444,7 @@ Sa gayon, sa pagkilala sa sarili bilang lampas sa pag-unawa, patatagin ang saril
 
 ### Paliwanag
 
-Sa pagkilalang lampas sa pag-unawa ang sarili, dapat patatagin ni Arjuna ang sarili sa pamamagitan ng sarili at patayin ang pagnanasa, ang mahirap na kaaway. Ang inuulit na *ātman* ay tumutukoy kapwa sa sariling kailangang patatagin at sa pinagbabatayan ng pagpapatatag nito. Nagtatapos ang kabanata sa utos na daigin ang pagnanasa sa pamamagitan ng kaalaman at pamamahala sa sarili.
+Sa pagkilalang lampas sa pag-unawa ang sarili, dapat patatagin ni Arjuna ang sarili sa pamamagitan ng sarili at patayin ang pagnanasa, ang mahirap na kaaway. Ang inuulit na *ātman* ay tumutukoy kapwa sa sariling kailangang patatagin at sa sariling ginagamit upang patatagin ito. Nagtatapos ang kabanata sa utos na daigin ang pagnanasa sa pamamagitan ng kaalaman at pamamahala sa sarili.
 
 ## Mga sanggunian
 

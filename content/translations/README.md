@@ -139,6 +139,20 @@ The Gita reader now has a direct verse grid and full-text verse search across al
 
 After removal of the previous translations, the user explicitly requested translating the Gita into the other languages again. The source is the approved, published direct-explanation revision, not the superseded commentary. English remains unchanged. Codex authors the translations directly without translation APIs or browser translation services.
 
+The inventory now contains every chapter in all 33 translation languages: 594 manuscripts and 23,133 verse meaning/explanation pairs. English and the original Sanskrit are unchanged. The active request is a complete semantic review across all 18 chapters and all 33 languages, with corrections wherever a translation changes the approved English intent or meaning.
+
+The current structural audit checks all 594 files for source hashes, Sanskrit-source identifiers, verse order, localized section headings, paragraph coverage, citation markers and exact reference URLs. Two mixed-script headings were corrected: Malayalam 7.28 and Japanese 13.25. These integrity checks do not prove semantic fidelity.
+
+A fresh full prose comparison has covered all 18 chapters in Filipino and Hindi: 36 manuscripts and 1,402 verse meaning/explanation pairs, including metadata, introductions, every Meaning and Explanation and all Sources. Corrections include reversed refuge direction, mistaken negation in 10.39, “embodied” rendered as “funny,” non-agency confused with inactivity, austerity confused with repentance, and lost qualifiers or commentator distinctions. Hindi corrections also restore the direction of hate in 9.29, nature’s dependence on Krishna without exhausting his being in 7.12, celibacy, faculties and sense functions, perseverance, danger versus fear, continued duration versus final outcome, and the differences between traditional interpretations. The other 31 language editions remain within the active review scope. No translation API or browser translation service is used.
+
+The [fidelity review record](../../docs/gita-translation-fidelity-review.json) binds each completed prose comparison to SHA-256 fingerprints of the approved English and corrected manuscript. It records findings, pending coverage and validation separately. A passing build or completeness gate must not be reported as completion of the full meaning-and-intent review. The existing all-33-language chapter gate is unchanged.
+
+### Historical checkpoints
+
+The records below describe earlier stages and earlier thread scopes; the current status is the summary above.
+
+The following summary records the earlier Chapters 1–6 checkpoint and its then-active scope; it is historical, not the current inventory.
+
 The broader Gita translation project covers 18 chapters in 33 translation languages. The current goal is to complete every remaining Gita chapter in all 33 translation languages and independently verify and fix the other agent’s existing work, using parallel agents. Chapters 1–5 were already present in all 33 languages; the next unfinished chapter was Chapter 6. All 33 Chapter 6 manuscripts are now authored from the approved English, including the four missing editions (Urdu, Malayalam, Sinhala and Kashmiri). The English manuscripts and original Sanskrit remain unchanged.
 
 | Chapters | Translation languages | Complete chapter files | Meaning/explanation pairs |
@@ -150,10 +164,6 @@ The broader Gita translation project covers 18 chapters in 33 translation langua
 The manuscript audit covers every existing translation in Chapters 1–6, including files written by other agents: source hashes, chapter identifiers, verse order, complete paragraph coverage, citations and source URLs. Chapter 6 has also completed a full independent prose review against the approved English across all 33 languages. The user subsequently requested the same full prose review for Chapters 1–5; that additional review is in progress across all 165 earlier manuscripts. Corrections preserve the exact ritual-seat materials in 6.11, celibacy in 6.14, Shankara’s and Ramanuja’s different readings in 6.29 and 6.46, involuntary progress in 6.44, and repeated births in 6.45. Duplicate Sanskrit content and an empty Nepali section heading were repaired. No translation API or browser translation service was used.
 
 The existing all-33-language chapter gate is unchanged. The expanded goal also covers Chapters 7–18. The current inventory has all 33 manuscripts in Chapters 7–10, 26 of 33 in Chapter 11, and no manuscripts yet in Chapters 12–18. These later files still require full independent prose review; structural validity alone does not establish fidelity. Urdu Chapter 11 has now been authored directly and validates. Do not present this inventory as completion or final release of the remaining chapters. Chapter 6 passes all 296 unit tests and translation checks, the full root build, exact manuscript-to-generated-asset comparisons in all 34 editions, and 136 actual scripture/search-service cases across language, normal/dev mode and web/offline packages. The complete offline ZIP was rebuilt. After the additional Chapters 1–5 prose review and corrections, the build and asset checks will run again.
-
-### Historical checkpoints
-
-The records below describe earlier stages and earlier thread scopes; the current status is the summary above.
 
 At this 16-file checkpoint, `npm test` passed all 292 tests, `npm run check-translations` passed with the expected pending-commentary notices, and the full `npm run build` packaged the offline extension. All 752 translated verse pairs passed checks for paragraph coverage, localized section headings, source hashes, identifiers, citations and reference URLs. Inspection of generated source assets, the web build and the offline package confirmed all 701 Sanskrit/IAST verses, all 18 approved English commentary chapters, complete existing localized article/blog/search collections, the unpublished-commentary gate and offline draft isolation. Rendered English verse bodies still match the approved manuscripts; offline source URLs remain reference metadata with outbound source links disabled. Existing bundle/style budget warnings remain. No routing or extension-build code changed.
 

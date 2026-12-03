@@ -21,21 +21,21 @@ Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong San
 
 ### Kahulugan
 
-Sinabi ng Panginoon: Kawalan ng takot, kadalisayan ng panloob na disposisyon, katatagan sa yoga ng kaalaman, pagkabukas-palad, pagpipigil, pag-aalay, banal na pag-aaral, pagtitika at pagiging matapat—
+Sinabi ng Panginoon: Kawalan ng takot, kadalisayan ng panloob na disposisyon, katatagan sa yoga ng kaalaman, pagkabukas-palad, pagpipigil, pag-aalay, banal na pag-aaral, asetikong disiplina at pagiging matapat—
 
 ### Paliwanag
 
-Ang mga unang katangian ng makadiyos na kaloob ay kawalan ng takot, kadalisayan ng panloob na disposisyon at katatagan sa kaalaman at yoga. Pagkatapos ay pinapangalanan ni Krishna ang pagbibigay, pagpipigil sa mga pandama, pag-aalay, banal na pag-aaral, pagtitika at pagiging matapat. Ito ang mga katangian ng mga ipinanganak na may makadiyos na kaloob, na ang bunga ay paglaya. Nagpapatuloy ang talaan sa susunod na dalawang taludtod.
+Ang mga unang katangian ng makadiyos na kaloob ay kawalan ng takot, kadalisayan ng panloob na disposisyon at katatagan sa kaalaman at yoga. Pagkatapos ay pinapangalanan ni Krishna ang pagbibigay, pagpipigil sa mga pandama, pag-aalay, banal na pag-aaral, asetikong disiplina at pagiging matapat. Ito ang mga katangian ng mga ipinanganak na may makadiyos na kaloob, na ang bunga ay paglaya. Nagpapatuloy ang talaan sa susunod na dalawang taludtod.
 
 ## 16.2
 
 ### Kahulugan
 
-Kawalan ng pananakit, pagiging makatotohanan, kawalan ng galit, pagbitiw, kapayapaan, kawalan ng mapanirang paghahanap ng mali, habag sa mga nilalang, kawalan ng kasakiman, kahinahunan, pagkakaroon ng hiya at kawalan ng balisang pagkababaw—
+Kawalan ng pananakit, pagsasabi ng totoo, kawalan ng galit, pagbitiw, kapayapaan, kawalan ng mapanirang paghahanap ng mali, habag sa mga nilalang, kawalan ng kasakiman, kahinahunan, pagkakaroon ng hiya at kawalan ng balisang pagkababaw—
 
 ### Paliwanag
 
-Kabilang sa mga makadiyos na katangian ang kawalan ng pananakit, pagiging makatotohanan, kawalan ng galit, pagbitiw at kapayapaan. Ipinagdaragdag ni Krishna ang kawalan ng mapanirang paghahanap ng mali, habag sa mga nilalang, kawalan ng kasakiman, kahinahunan, hiya at kawalan ng balisang pagkababaw. Ang hiya rito ay ang pagpipigil laban sa kahiya-hiyang pag-uugali. Inilalarawan ng talaan ang kapwa mga disposisyon at pag-uugali na kabilang sa makadiyos na kaloob.
+Kabilang sa mga makadiyos na katangian ang kawalan ng pananakit, pagsasabi ng totoo, kawalan ng galit, pagbitiw at kapayapaan. Ipinagdaragdag ni Krishna ang kawalan ng mapanirang paghahanap ng mali, habag sa mga nilalang, kawalan ng kasakiman, kahinahunan, hiya at kawalan ng balisang pagkababaw. Ang hiya rito ay ang pagpipigil laban sa kahiya-hiyang pag-uugali. Inilalarawan ng talaan ang kapwa mga disposisyon at pag-uugali na kabilang sa makadiyos na kaloob.
 
 ## 16.3
 
@@ -85,7 +85,7 @@ Hindi nauunawaan ng mga taong asuric kung ano ang dapat gawin at kung ano ang da
 
 ### Paliwanag
 
-Hindi alam ng mga taong asuric ang *pravritti* at *nivritti*, kung anong pag-uugali ang dapat isagawa at kung ano ang dapat iwasan. Ipinagkakait din sa kanila ni Krishna ang kadalisayan, wastong pag-uugali at pagiging makatotohanan. Kaya ang kanilang kawalan ng pagkilala ay nakaugnay sa mga pagkabigo sa pagtupad at pagkatao. Nagtatapos ang kabanata sa pagpapahayag na ang banal na kasulatan ang awtoridad sa pagpapasya kung ano ang dapat at hindi dapat gawin.
+Hindi alam ng mga taong asuric ang *pravritti* at *nivritti*, kung anong pag-uugali ang dapat isagawa at kung ano ang dapat iwasan. Sinasabi rin ni Krishna na wala silang kadalisayan, wastong pag-uugali at pagsasabi ng totoo. Kaya ang kanilang kawalan ng pagkilala ay nakaugnay sa mga pagkabigo sa pagtupad at pagkatao. Nagtatapos ang kabanata sa pagpapahayag na ang banal na kasulatan ang awtoridad sa pagpapasya kung ano ang dapat at hindi dapat gawin.
 
 ## 16.8
 
@@ -125,7 +125,7 @@ Sa pagbibigay ng kanilang sarili sa di-masukat na pagkabalisa na nagtatagal hang
 
 ### Paliwanag
 
-Ang kanilang mga pagkabalisa ay di-masukat at nagtatagal hanggang kamatayan. Itinuturing nila ang pagtamasa ng mga pagnanasa bilang pinakamataas na layunin at naniniwalang wala nang hihigit pa rito. Kaya pinupuno ng paghabol sa pagtamasa ang buong takbo ng kanilang buhay. Inilalarawan ng kasunod na taludtod ang mga inaasahan, galit at di-makatarungang pag-iipon na kasama ng paghabol na ito.
+Ang kanilang mga pagkabalisa ay di-masukat at nagtatagal hanggang kamatayan. Itinuturing nila ang pagtamasa ng mga pagnanasa bilang pinakamataas na layunin at naniniwalang wala nang lampas dito. Kaya pinupuno ng paghabol sa pagtamasa ang buong takbo ng kanilang buhay. Inilalarawan ng kasunod na taludtod ang mga inaasahan, galit at di-makatarungang pag-iipon na kasama ng paghabol na ito.
 
 ## 16.12
 
@@ -245,7 +245,7 @@ Ang sinumang nagtatabi ng tagubilin ng banal na kasulatan at kumikilos ayon sa m
 
 ### Paliwanag
 
-Ang taong nagtatakwil sa patnubay ng banal na kasulatan at kumikilos ayon sa pagnanasa ay hindi nakakamit ang kaganapan, kaligayahan o ang pinakamataas na layunin. Magkasalungat dito ang banal na kasulatan at pagnanasa bilang mga gabay sa pagkilos. Ipinagkakait ni Krishna ang lahat ng tatlong nais na bunga sa pag-uugaling nagtatabi sa una at sumusunod sa huli. Ginagawang malinaw ng kasunod na taludtod ang awtoridad ng banal na kasulatan.
+Ang taong nagtatakwil sa patnubay ng banal na kasulatan at kumikilos ayon sa pagnanasa ay hindi nakakamit ang kaganapan, kaligayahan o ang pinakamataas na layunin. Magkasalungat dito ang banal na kasulatan at pagnanasa bilang mga gabay sa pagkilos. Sinasabi ni Krishna na hindi magbubunga ng alinman sa tatlong ninanais na ito ang pag-uugaling nagtatabi sa una at sumusunod sa huli. Ginagawang malinaw ng kasunod na taludtod ang awtoridad ng banal na kasulatan.
 
 ## 16.24
 

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 4: karunungang nagbabago sa pagkilos'
 excerpt: >-
-  Orihinal na kahulugan at paliwanag ayon sa konteksto ng lahat ng 42 taludtod
+  Orihinal na paglalahad ng kahulugan at paliwanag ayon sa konteksto ng lahat ng 42 taludtod
   tungkol sa banal na pagpapakita, pag-aalay at nagpapalayang karunungan.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
@@ -35,7 +35,7 @@ Tinanggap nang sunod-sunod sa ganitong paraan, nalaman ng mga maharlikang pantas
 
 ### Paliwanag
 
-Ang mga *rājarṣis*, mga pinunong pantas din, ay nag-uugnay ng pag-unawa sa pananagutan para sa isang pamayanan. Ang pagpasa ay nakasalalay sa higit pa sa patuloy na pag-iral ng isang kalipunan ng mga salita: dapat manatiling kilala at isinasagawa ang turo. Ang pagkawala nito ay nagpapaliwanag kung bakit kailangan ang panibagong pagtuturo. Kaya ginagawang bahagi ng salaysay ni Krishna ang pagpapatuloy at pagkaantala sa kasaysayan ng espirituwal na pag-unawa sa loob ng diyalogo.
+Ang mga *rājarṣis*, mga pinunong pantas din, ay nag-uugnay ng pag-unawa sa pananagutan para sa isang pamayanan. Ang pagpasa ay nakasalalay sa higit pa sa patuloy na pag-iral ng isang kalipunan ng mga salita: dapat manatiling kilala at isinasagawa ang turo. Ang pagkawala nito ay nagpapaliwanag kung bakit kailangan ang panibagong pagtuturo. Kaya ginagawang bahagi ng salaysay ni Krishna ang pagpapatuloy at pagkaputol sa kasaysayan ng espirituwal na pag-unawa sa loob ng diyalogo.
 
 ## 4.3
 
@@ -55,7 +55,7 @@ Sinabi ni Arjuna: Mas huli ang iyong pagsilang, samantalang mas maaga ang pagsil
 
 ### Paliwanag
 
-Nagtatanong si Arjuna ng isang tuwirang tanong tungkol sa kronolohiyang inilahad pa lamang ni Krishna. Ang kaniyang karanasan kay Krishna bilang kapanahon ay hindi madaling umaayon sa pag-angking nagturo sa isang sinaunang tauhan. Nagbibigay ang tanong ng layunin sa susunod na bahagi: kailangang ipaliwanag ni Krishna ang pagkakaiba ng kaniyang nakikitang buhay-tao at ng banal na pagkakakilanlang malapit na niyang ihayag nang mas ganap.
+Nagtatanong si Arjuna ng isang tuwirang tanong tungkol sa kronolohiyang inilahad pa lamang ni Krishna. Ang kaniyang karanasan kay Krishna bilang kapanahon ay hindi madaling umaayon sa pag-angking nagturo sa isang sinaunang tauhan. Nagbibigay ang tanong ng layunin sa susunod na bahagi: kailangang ipaliwanag ni Krishna ang pagkakaiba ng kaniyang buhay na tila pantao at ng banal na pagkakakilanlang malapit na niyang ihayag nang mas ganap.
 
 ## 4.5
 
@@ -75,7 +75,7 @@ Bagaman hindi ipinanganak, may walang-pagkasirang pagkatao at Panginoon ng mga n
 
 ### Paliwanag
 
-Inilalagay ng taludtod ang banal na kalayaan sa tabi ng pagpapakita sa mundo. Tinutukoy ng *Ātma-māyā* ang sariling kapangyarihan ni Krishna sa gawaing ito. Magkakaiba ang paglalarawan ng mga tradisyonal na pagbasa sa kalikasan nito: binibigyang-diin ni Shankara ang pagpapakita bilang paglitaw na may katawan sa pamamagitan ng banal na māyā, samantalang binibigyang-diin ni Ramanuja ang malayang piniling pagpapakita ng Panginoon nang hindi nawawala ang mga banal na katangian. Kapwa nila ibinubukod ang paglitaw na ito mula sa karaniwang pagsilang sa ilalim ng bigat ng karma. [3]
+Inilalagay ng taludtod ang banal na kalayaan sa tabi ng pagpapakita sa mundo. Tinutukoy ng *Ātma-māyā* ang sariling kapangyarihan ni Krishna sa gawaing ito. Magkakaiba ang paglalarawan ng mga tradisyonal na pagbasa sa kalikasan nito: binibigyang-diin ni Shankara ang pagpapakitang tila may katawan sa pamamagitan ng banal na māyā, samantalang binibigyang-diin ni Ramanuja ang malayang piniling pagpapakita ng Panginoon nang hindi nawawala ang mga banal na katangian. Kapwa nila ibinubukod ang paglitaw na ito mula sa karaniwang pagsilang sa ilalim ng bigat ng karma. [3]
 
 ## 4.7
 
@@ -141,11 +141,11 @@ Sumasamba sa mga diyos ang mga taong nagnanais ng tagumpay sa pagkilos dahil mab
 
 ### Kahulugan
 
-Ang apat na bahaging kaayusan ng varna ay nilikha ko ayon sa pagkakabahagi ng mga katangian at kilos. Bagaman lumikha nito, kilalanin mo ako bilang ang di-nagbabagong hindi gumagawa.
+Ang apat na bahaging kaayusan ng varna ay nilikha ko ayon sa pagkakabahagi ng mga katangian at kilos. Bagaman lumikha nito, kilalanin mo ako bilang ang di-nagbabagong hindi tagagawa.
 
 ### Paliwanag
 
-Ikinakabit ng taludtod ang apat na bahaging kaayusang panlipunan kay Krishna at pinangangalanan ang *guṇa* at *karma*, mga katangian at kilos, bilang mga prinsipyo ng pagkakaiba nito. Inilalahad sa Kabanata 18 sa dakong huli ang apat na pangkat at ang kanilang mga tungkulin. Dito ay nagsisilbi rin ang pahayag sa pangangatwiran tungkol sa pagiging ahente: inaangkin ni Krishna ang papel ng paglikha habang nananatiling hindi nagbabago at hindi nakatali sa pagkilos. Nagtatagpo sa iisang pangungusap ang kaayusang panlipunan at ang usapin ng banal na di-paggawa.
+Ikinakabit ng taludtod ang apat na bahaging kaayusang panlipunan kay Krishna at pinangangalanan ang *guṇa* at *karma*, mga katangian at kilos, bilang mga prinsipyo ng pagkakaiba nito. Inilalahad sa Kabanata 18 sa dakong huli ang apat na pangkat at ang kanilang mga tungkulin. Dito ay nagsisilbi rin ang pahayag sa pangangatwiran tungkol sa pagiging tagagawa: inaangkin ni Krishna ang papel ng paglikha habang nananatiling hindi nagbabago at hindi nakatali sa pagkilos. Nagtatagpo sa iisang pangungusap ang kaayusang panlipunan at ang usapin ng banal na hindi pagiging tagagawa.
 
 ## 4.14
 
@@ -171,7 +171,7 @@ Nabatid ng mga naunang naghahanap ng paglaya ang kalayaang ito mula sa pagkaalip
 
 ### Kahulugan
 
-Maging ang mga mapanuri ay nalilito kung ano ang pagkilos at kung ano ang di-pagkilos. Ipinaliliwanag ko sa iyo ang pagkilos; sa pagkaalam nito, mapalalaya ka mula sa nakapipinsala.
+Maging ang mga mapanuri ay nalilito kung ano ang pagkilos at kung ano ang di-pagkilos. Ipaliliwanag ko sa iyo ang pagkilos; sa pagkaalam nito, mapalalaya ka mula sa nakapipinsala.
 
 ### Paliwanag
 
@@ -195,7 +195,7 @@ Ang nakakikita ng di-pagkilos sa pagkilos at ng pagkilos sa di-pagkilos ay marun
 
 ### Paliwanag
 
-Nakikita ng taong marunong ang di-pagkilos sa loob ng pagkilos at ang pagkilos sa loob ng di-pagkilos. Nauukol ang pagkakaiba sa tunay na katangian ng pagiging ahente sa halip na sa pagkakaroon o kawalan lamang ng galaw ng katawan. Inilalarawan ng mga sumusunod na taludtod ang nakaaalam na patuloy na kumikilos habang malaya sa pagnanasa, pagkakabit at mga nagtataling bunga ng pagkilos.
+Nakikita ng taong marunong ang di-pagkilos sa loob ng pagkilos at ang pagkilos sa loob ng di-pagkilos. Nauukol ang pagkakaiba sa tunay na katangian ng pagiging tagagawa sa halip na sa pagkakaroon o kawalan lamang ng galaw ng katawan. Inilalarawan ng mga sumusunod na taludtod ang nakaaalam na patuloy na kumikilos habang malaya sa pagnanasa, pagkakabit at mga nagtataling bunga ng pagkilos.
 
 ## 4.19
 
@@ -215,7 +215,7 @@ Matapos talikuran ang pagkakabit sa mga bunga ng pagkilos, laging kontento at hi
 
 ### Paliwanag
 
-Binitiwan na ng tao ang pagkakabit sa mga bunga ng pagkilos, laging kontento at hindi umaasa sa anuman. Sinabi ni Krishna na bagaman ganap na abala sa pagkilos, wala talagang ginagawa ang taong ito. Isinasaad ng taludtod ang di-paggawa kasabay ng nagpapatuloy na panlabas na gawain, na nagpapalawak sa pagkakaibang ipinakilala sa 4.18 sa pagitan ng pagkilos at di-pagkilos.
+Binitiwan na ng tao ang pagkakabit sa mga bunga ng pagkilos, laging kontento at hindi umaasa sa anuman. Sinabi ni Krishna na bagaman ganap na abala sa pagkilos, wala talagang ginagawa ang taong ito. Isinasaad ng taludtod ang hindi pagiging tagagawa kasabay ng nagpapatuloy na panlabas na gawain, na nagpapalawak sa pagkakaibang ipinakilala sa 4.18 sa pagitan ng pagkilos at di-pagkilos.
 
 ## 4.21
 
@@ -291,11 +291,11 @@ Lahat ng gawain ng mga pandama at mga hininga ng buhay ay iniaalay sa apoy ng yo
 
 ### Kahulugan
 
-Ang iba ay nag-aalay ng materyal na ari-arian, pagpapakasakit o yoga; ang iba pa, na nagsisikap nang may matitibay na panata, ay nag-aalay ng pag-aaral at karunungan.
+Ang iba ay nag-aalay ng materyal na ari-arian, asetikong disiplina o yoga; ang iba pa, na nagsisikap nang may matitibay na panata, ay nag-aalay ng pag-aaral at karunungan.
 
 ### Paliwanag
 
-Ang mga pag-aalay na pinangangalanan dito ay binubuo ng materyal na ari-arian, pagpapakasakit, yoga, banal na pag-aaral at karunungan. Ang mga nagsasagawa nito ay mga asetiko na nagsisikap at tumutupad sa matitibay na panata. Kabilang ang mga anyong ito sa talaan ng mga pag-aalay na ang nagpapadalisay na bisa ay isinasaad ni Krishna sa 4.30.
+Ang mga pag-aalay na pinangangalanan dito ay binubuo ng materyal na ari-arian, asetikong disiplina, yoga, banal na pag-aaral at karunungan. Ang mga nagsasagawa nito ay mga asetiko na nagsisikap at tumutupad sa matitibay na panata. Kabilang ang mga anyong ito sa talaan ng mga pag-aalay na ang nagpapadalisay na bisa ay isinasaad ni Krishna sa 4.30.
 
 ## 4.29
 
@@ -341,7 +341,7 @@ Inilalahad sa Veda ang maraming pag-aalay at lahat ay lumilitaw mula sa pagkilos
 
 ### Kahulugan
 
-Mas mataas ang pag-aalay ng karunungan kaysa sa pag-aalay na binubuo ng mga materyal na bagay, manununog ng mga kaaway. Bawat pagkilos, nang walang pagbubukod, ay nakatutuklas ng kaganapan nito sa karunungan, Partha.
+Mas mataas ang pag-aalay ng karunungan kaysa sa pag-aalay na binubuo ng mga materyal na bagay, manununog ng mga kaaway. Bawat pagkilos, nang walang pagbubukod, ay nakaaabot sa kaganapan nito sa karunungan, Partha.
 
 ### Paliwanag
 
@@ -361,7 +361,7 @@ Dapat lumapit si Arjuna sa mga nakaaalam ng katotohanan nang may pagpapatirapa, 
 
 ### Kahulugan
 
-Sa pagkaalam nito, hindi ka na muling mahuhulog sa gayong kalituhan, Pandava. Sa pamamagitan nito makikita mo ang lahat ng nilalang nang walang pagbubukod sa sarili, at pagkatapos ay sa akin.
+Sa pagkaalam nito, hindi ka na muling mahuhulog sa gayong kalituhan, Pandava. Sa pamamagitan nito makikita mo sa sarili ang lahat ng nilalang nang walang pagbubukod, at pagkatapos ay sa akin.
 
 ### Paliwanag
 
@@ -391,11 +391,11 @@ Bumabalik ang larawan ng apoy mula sa 4.19 na hayagang ipinakikita ang nagbabago
 
 ### Kahulugan
 
-Walang tagapagdalisay sa mundong ito na maihahambing sa karunungan. Ang isang pinasakdal sa pamamagitan ng yoga ay nakatatagpo nito sa loob ng sarili sa takdang panahon.
+Walang tagapagdalisay sa mundong ito na maihahambing sa karunungan. Ang isang pinasakdal sa pamamagitan ng yoga ay nakatatagpo nito sa loob ng sarili sa paglipas ng panahon.
 
 ### Paliwanag
 
-Ipinahahayag ni Krishna ang karunungan bilang pinakadakilang tagapagdalisay sa mundo. Natatagpuan ng taong pinasakdal sa pamamagitan ng yoga ang karunungang ito sa sarili sa takdang panahon. Inihahanda ng yoga ang nagsasagawa, at ang karunungang natamo sa loob ng sarili ay nagpapadalisay.
+Ipinahahayag ni Krishna ang karunungan bilang pinakadakilang tagapagdalisay sa mundo. Natatagpuan ng taong pinasakdal sa pamamagitan ng yoga ang karunungang ito sa sarili sa paglipas ng panahon. Inihahanda ng yoga ang nagsasagawa, at ang karunungang natamo sa loob ng sarili ay nagpapadalisay.
 
 ## 4.39
 
@@ -405,7 +405,7 @@ Ang taong may tiwala, tapat sa layunin at namamahala sa mga pandama, ay nagtatam
 
 ### Paliwanag
 
-Ang pananampalataya, katapatan at pagkontrol sa mga pandama ang mga kalagayan upang makamit ang karunungan. Kapag natamo na ang karunungan, mabilis na sumusunod ang kataas-taasang kapayapaan. Iniuugnay ni Krishna ang ipinangakong kapayapaan sa mga disiplinang ito at sa karunungang ginagawa nilang posible.
+Ang pananampalataya, pagtatalaga sa layunin at pagkontrol sa mga pandama ang mga kalagayan upang makamit ang karunungan. Kapag natamo na ang karunungan, mabilis na sumusunod ang kataas-taasang kapayapaan. Iniuugnay ni Krishna ang ipinangakong kapayapaan sa mga disiplinang ito at sa karunungang ginagawa nilang posible.
 
 ## 4.40
 

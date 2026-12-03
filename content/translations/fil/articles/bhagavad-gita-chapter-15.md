@@ -41,7 +41,7 @@ Pinapalusog ng tatlong katangian ang mga sanga, at mga bagong usbong ng mga ito 
 
 ### Kahulugan
 
-Hindi nauunawaan dito sa ganitong paraan ang anyo nito, ni ang wakas nito, ang simula nito o ang matibay na saligan nito. Matapos maputol ang malalim na nakaugat na ashvatthang ito gamit ang matibay na sandata ng kawalan ng pagkakabit—
+Hindi nauunawaan dito sa ganitong paraan ang anyo nito, ni ang wakas nito, ang simula nito o ang matibay na saligan nito. Matapos putulin ang malalim na nakaugat na ashvatthang ito gamit ang matibay na sandata ng kawalan ng pagkakabit—
 
 ### Paliwanag
 
@@ -51,11 +51,11 @@ Hindi kayang unawain dito ang buong anyo, simula, wakas at saligan ng puno. Gayu
 
 ### Kahulugan
 
-Dapat hanapin pagkatapos ang kalagayang iyon kung saan hindi na bumabalik ang mga nakararating, sa pamamagitan ng pagkupkop sa unang persona na pinagmulan ng sinaunang pagdaloy na ito.
+Dapat hanapin pagkatapos ang kalagayang iyon kung saan hindi na bumabalik ang mga nakararating, sa pamamagitan ng pagpapakupkop sa primordiyal na persona na pinagmulan ng sinaunang pagdaloy na ito.
 
 ### Paliwanag
 
-Matapos putulin ang puno, dapat hanapin ng naghahanap ang kalagayang wala nang pagbabalik. Kumukupkop ang naghahanap sa unang persona na pinagmulan ng sinaunang takbo ng makasanlibutang pag-iral. Kaya sinusundan ang pagkalas mula sa puno ng pagkupkop sa pinagmulan nito. Wawakasan ng pagkamit sa pinagmulang iyon ang pagbabalik sa paulit-ulit na pagsilang.
+Matapos putulin ang puno, dapat hanapin ng naghahanap ang kalagayang wala nang pagbabalik. Nagpapakupkop ang naghahanap sa primordiyal na persona na pinagmulan ng sinaunang takbo ng makasanlibutang pag-iral. Kaya sinusundan ang pagkalas mula sa puno ng pagpapakupkop sa pinagmulan nito. Wawakasan ng pagkamit sa pinagmulang iyon ang pagbabalik sa paulit-ulit na pagsilang.
 
 ## 15.5
 
@@ -91,21 +91,21 @@ Mahigpit na iniuugnay ng salitang *amsha*, “bahagi,” ang buhay na sarili kay
 
 ### Kahulugan
 
-Kapag nagtatamo ng katawan ang panginoon ng katawan at kapag umaalis ito, dinadala nito ang mga ito, gaya ng pagdadala ng hangin sa mga bango mula sa kanilang mga pinagpapahingahan.
+Kapag nagtatamo ng katawan ang panginoon ng katawan at kapag umaalis ito, dinadala nito ang mga ito, gaya ng pagdadala ng hangin sa mga amoy mula sa kanilang mga pinagpapahingahan.
 
 ### Paliwanag
 
-Dinadala ng buhay na sarili ang mga pandama at isip kapag pumapasok ito sa isang katawan at kapag umaalis dito. Inihahambing ito ni Krishna sa hangin na nagdadala ng mga bango palayo sa kanilang mga pinagmulan. Dumaraan ang iisang sarili sa pagitan ng mga katawan habang pinananatili ang mga kakayahang ito. Ipinaliliwanag ng paghahambing ang pagpapatuloy ng nakakatawang tagaranas sa gitna ng kamatayan at muling pagsilang.
+Dinadala ng buhay na sarili ang mga pandama at isip kapag pumapasok ito sa isang katawan at kapag umaalis dito. Inihahambing ito ni Krishna sa hangin na nagdadala ng mga amoy palayo sa kanilang mga pinagmulan. Dumaraan ang iisang sarili sa pagitan ng mga katawan habang pinananatili ang mga kakayahang ito. Ipinaliliwanag ng paghahambing ang pagpapatuloy ng tagaranas na may katawan sa gitna ng kamatayan at muling pagsilang.
 
 ## 15.9
 
 ### Kahulugan
 
-Sa pagtayo nito sa pandinig, paningin, pandama, panlasa at pang-amoy, at gayundin sa isip, nararanasan ng buhay na sariling ito ang mga bagay ng pandama.
+Sa paggamit ng pandinig, paningin, pandama sa paghipo, panlasa at pang-amoy, at gayundin ng isip, nararanasan ng buhay na sariling ito ang mga bagay ng pandama.
 
 ### Paliwanag
 
-Nararanasan ng buhay na sarili ang mga bagay sa pamamagitan ng pandinig, paningin, pandama, panlasa at pang-amoy, na nagsisilbi ring kasangkapan nito ang isip. Ito ang mga kakayahang hinihila nito mula sa kalikasan at dinadala sa pagitan ng mga katawan. Ipinaliliwanag ng kanilang mga tungkulin ang nakakatawang pagtamasa at pagdama, habang ang sarili ang tagaranas na gumagamit sa mga ito.
+Nararanasan ng buhay na sarili ang mga bagay sa pamamagitan ng pandinig, paningin, pandama sa paghipo, panlasa at pang-amoy, na nagsisilbi ring kasangkapan nito ang isip. Ito ang mga kakayahang hinihila nito mula sa kalikasan at dinadala sa pagitan ng mga katawan. Ipinaliliwanag ng kanilang mga tungkulin ang pagtamasa at pagdama habang may katawan, habang ang sarili ang tagaranas na gumagamit sa mga ito.
 
 ## 15.10
 
@@ -115,7 +115,7 @@ Hindi ito nakikita ng mga nalinlang habang umaalis, nananatili o nakakaranas na 
 
 ### Paliwanag
 
-Nabibigo ang mga nalinlang na makita ang sarili kapag umaalis ito sa isang katawan, nananatili rito o nakakaranas ng mga bagay sa pamamagitan ng mga katangian. Nakikita ito ng mga nagtataglay ng mata ng kaalaman sa mga kalagayang ito. Tumutukoy ang pagkakaiba sa kaalaman tungkol sa buhay na sarili at sa mga gawain nito, kabilang ang pag-alis nito sa kamatayan at ang kaugnayan nito sa nakakatawang karanasan.
+Nabibigo ang mga nalinlang na makita ang sarili kapag umaalis ito sa isang katawan, nananatili rito o nakakaranas ng mga bagay sa pamamagitan ng mga katangian. Nakikita ito ng mga nagtataglay ng mata ng kaalaman sa mga kalagayang ito. Tumutukoy ang pagkakaiba sa kaalaman tungkol sa buhay na sarili at sa mga gawain nito, kabilang ang pag-alis nito sa kamatayan at ang kaugnayan nito sa karanasan habang may katawan.
 
 ## 15.11
 
@@ -125,7 +125,7 @@ Nakikita ito ng mga nagsisikap na yogi na nakatatag sa loob ng kanilang sarili. 
 
 ### Paliwanag
 
-Nakikita ng mga nagsisikap na yogi ang sarili na nakatatag sa loob ng kanilang sarili. Hindi ito nakikita ng mga hindi handa ang sarili at kulang ang pang-unawa, kahit kapag nagsisikap sila. Kaya dapat samahan ang pagsisikap ng paghahanda at pagkilatis na kailangan para sa kaalaman sa sarili. Ibinubukod ni Krishna ang natamong pagkaunawa ng yogi mula sa bigong pagsisikap na walang gayong paghahanda.
+Nakikita ng mga nagsisikap na yogi ang sarili na nakatatag sa loob ng kanilang sarili. Hindi ito nakikita ng mga hindi handa ang sarili at kulang ang pang-unawa, kahit kapag nagsisikap sila. Kaya dapat samahan ang pagsisikap ng paghahanda at pagkilatis na kailangan para sa kaalaman sa sarili. Ibinubukod ni Krishna ang pagkakitang nakamit ng yogi mula sa bigong pagsisikap na walang gayong paghahanda.
 
 ## 15.12
 
@@ -135,7 +135,7 @@ Kilalanin na akin ang ningning sa araw na nagbibigay-liwanag sa buong daigdig, a
 
 ### Paliwanag
 
-Ningning ni Krishna ang liwanag sa araw, buwan at apoy. Ipinapahayag nito na nagmumula sa kaniya ang pagliliwanag sa daigdig. Sumusunod ito sa paglalahad tungkol sa buhay na sarili at nagsisimula ng isang serye na kumikilala kay Krishna bilang mga kapangyarihang nagpapanatili sa nakakatawang pag-iral: liwanag, ang pagtataguyod ng lupa, ang pagpapalusog sa mga halaman at ang pagtunaw ng pagkain.
+Ningning ni Krishna ang liwanag sa araw, buwan at apoy. Ipinapahayag nito na nagmumula sa kaniya ang pagliliwanag sa daigdig. Sumusunod ito sa paglalahad tungkol sa buhay na sarili at nagsisimula ng isang serye na kumikilala kay Krishna bilang mga kapangyarihang nagpapanatili sa pag-iral nang may katawan: liwanag, ang pagtataguyod ng lupa, ang pagpapalusog sa mga halaman at ang pagtunaw ng pagkain.
 
 ## 15.13
 
@@ -145,7 +145,7 @@ Sa pagpasok sa lupa, pinananatili ko ang mga nilalang sa pamamagitan ng aking ka
 
 ### Paliwanag
 
-Pumapasok si Krishna sa lupa at pinananatili ang mga nilalang sa pamamagitan ng kaniyang kapangyarihan. Bilang Soma, na nauunawaan dito bilang buwan, pinapalusog niya ang lahat ng halaman sa pamamagitan ng kanilang dagta. Ipinapaliwanag ng taludtod na kapwa ang pagtataguyod sa lupa at ang pagpapalusog sa mga halaman ay bunga ng banal na pagkilos. Kabilang ang mga ito sa mga anyo kung saan ipinapahayag ni Krishna ang kaniyang presensiya sa loob ng daigdig. [5]
+Pumapasok si Krishna sa lupa at pinananatili ang mga nilalang sa pamamagitan ng kaniyang kapangyarihan. Bilang Soma, na nauunawaan dito bilang buwan, pinapalusog niya ang lahat ng halaman sa pamamagitan ng kanilang dagta. Ipinapaliwanag ng taludtod na kapwa ang pagtataguyod ng lupa sa mga nilalang at ang pagpapalusog sa mga halaman ay bunga ng banal na pagkilos. Kabilang ang mga ito sa mga anyo kung saan ipinapahayag ni Krishna ang kaniyang presensiya sa loob ng daigdig. [5]
 
 ## 15.14
 
@@ -175,7 +175,7 @@ May dalawang personang ito sa daigdig, ang nasisira at ang hindi nasisira. Ang l
 
 ### Paliwanag
 
-Pinagsasama ng pagbubukod ang nagbabagong pag-iral at isang namamalaging prinsipyo sa dalawang termino, *kshara* at *akshara*. Pinagtatalunan ang eksaktong pagkakakilanlan ng mga ito. Binabasa ni Shankara ang ikalawa rito sa pamamagitan ng hindi nakikitang kapangyarihang sanhi, samantalang nauunawaan ni Ramanuja ang pagkakaiba sa pamamagitan ng nakagapos at pinalayang mga sarili; binibigyang-diin ng ibang komentarista ang nagbabagong mga katawan at ang namamalaging tagaranas. Ipinapakilala ng susunod na taludtod ang kataas-taasang persona, kaya nagsisilbing batayan ang pares na ito para sa isang higit pang pagbubukod. [4]
+Pinagsasama ng pagbubukod ang nagbabagong pag-iral at isang namamalaging prinsipyo sa dalawang termino, *kshara* at *akshara*. Pinagtatalunan ang eksaktong pagkakakilanlan ng mga ito. Binabasa ni Shankara ang ikalawa rito sa pamamagitan ng di-nahahayag na kapangyarihang sanhi, samantalang nauunawaan ni Ramanuja ang pagkakaiba sa pamamagitan ng nakagapos at pinalayang mga sarili; binibigyang-diin ng ibang komentarista ang nagbabagong mga katawan at ang namamalaging tagaranas. Ipinapakilala ng susunod na taludtod ang kataas-taasang persona, kaya nagsisilbing batayan ang pares na ito para sa isang higit pang pagbubukod. [4]
 
 ## 15.17
 

@@ -14,19 +14,19 @@ textSourceHash: ca7621bcd1196190e08586bcfcd3b02cb299d4f902d1c07eb4d303d6849922f2
 sourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1
 ---
 
-Tinanong ni Arjuna kung ang mga deboto ni Krishna o ang mga sumasamba sa di-nasisira at di-nakikitang realidad ang pinakaganap sa yoga. Ibinigay ni Krishna ang kaniyang hatol, inilarawan ang hirap ng landas ng di-nakikita, at inilahad ang sunod-sunod na pagsasanay ng pagtutuon ng isip, paulit-ulit na pagsasanay, inialay na gawa at pagbitaw sa mga bunga nito. Pagkatapos ay itinala niya ang mga katangian ng mga debotong mahal sa kaniya.
+Tinanong ni Arjuna kung ang mga deboto ni Krishna o ang mga sumasamba sa di-nasisira at di-nahahayag na realidad ang pinakaganap sa yoga. Ibinigay ni Krishna ang kaniyang hatol, inilarawan ang hirap ng landas ng di-nahahayag, at inilahad ang sunod-sunod na pagsasanay ng pagtutuon ng isip, paulit-ulit na pagsasanay, inialay na gawa at pagbitaw sa mga bunga nito. Pagkatapos ay itinala niya ang mga katangian ng mga debotong mahal sa kaniya.
 
-Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling Ingles ng tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
+Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
 
 ## 12.1
 
 ### Kahulugan
 
-Sinabi ni Arjuna: Ang mga debotong iyon na nananatiling palaging nakaugnay sa iyo at sumasamba sa iyo, at ang mga sumasamba sa di-nasisira at di-nakikitang realidad: sino sa kanila ang mga pinakaganap na nakakakilala ng yoga?
+Sinabi ni Arjuna: Ang mga debotong iyon na nananatiling palaging nakaugnay sa iyo at sumasamba sa iyo, at ang mga sumasamba sa di-nasisira at di-nahahayag na realidad: sino sa kanila ang mga pinakaganap na nakakakilala ng yoga?
 
 ### Paliwanag
 
-Tinanong ni Arjuna kung aling mga sumasamba ang pinakamahusay na nakakakilala ng yoga: ang mga palaging nakatuon kay Krishna o ang mga sumasamba sa di-nasisira at di-nakikita. Kasunod ang tanong ng pangitain sa Kabanata 11 at ng utos na maging deboto kay Krishna. Iba-iba ang paliwanag ng mga tradisyonal na komentarista sa pagkakakilanlan ng di-nakikitang layon, gaya ng nakatala sa 12.3.
+Tinanong ni Arjuna kung aling mga sumasamba ang pinakamahusay na nakakakilala ng yoga: ang mga palaging nakatuon kay Krishna o ang mga sumasamba sa di-nasisira at di-nahahayag. Kasunod ang tanong ng pangitain sa Kabanata 11 at ng utos na maging deboto kay Krishna. Iba-iba ang paliwanag ng mga tradisyonal na komentarista sa pagkakakilanlan ng di-nahahayag na layon, gaya ng nakatala sa 12.3.
 
 ## 12.2
 
@@ -42,11 +42,11 @@ Tinukoy ni Krishna ang mga nagtutuon ng kanilang isip sa kaniya, sumasamba sa ka
 
 ### Kahulugan
 
-Ang mga sumasamba sa di-nasisira, di-mailarawan, di-nakikita, laganap sa lahat, di-maarok ng isip, di-nagbabago, di-natitinag at pirmihang realidad—
+Ang mga sumasamba sa di-nasisira, di-mailarawan, di-nahahayag, laganap sa lahat, di-maarok ng isip, di-nagbabago, di-natitinag at pirmihang realidad—
 
 ### Paliwanag
 
-Inilalarawan ang sinasambang layon bilang di-nasisira, di-mailarawan, di-nakikita, laganap sa lahat, di-maarok ng isip, di-nagbabago, di-natitinag at pirmihan. Tinukoy ito ni Shankara bilang ang di-nakikitang Brahman; binabasa naman ni Ramanuja ang bahaging ito bilang pagninilay sa sariling hiwalay sa materya. Nagpapatuloy ang pangungusap sa 12.4 sa pamamagitan ng disiplina at naaabot ng mga nagsasanay. [3]
+Inilalarawan ang sinasambang layon bilang di-nasisira, di-mailarawan, di-nahahayag, laganap sa lahat, di-maarok ng isip, di-nagbabago, di-natitinag at pirmihan. Tinukoy ito ni Shankara bilang ang di-nahahayag na Brahman; binabasa naman ni Ramanuja ang bahaging ito bilang pagninilay sa sariling hiwalay sa materya. Nagpapatuloy ang pangungusap sa 12.4 sa pamamagitan ng disiplina at naaabot ng mga nagsasanay. [3]
 
 ## 12.4
 
@@ -62,11 +62,11 @@ Ang mga sumasamba sa di-nasisira ay nagpipigil sa lahat ng kanilang mga pandama,
 
 ### Kahulugan
 
-Mas malaki ang hirap para sa mga ang isip ay nakakapit sa di-nakikita. Ang di-nakikitang layunin ay naaabot nang may kahirapan ng mga taong may katawan.
+Mas malaki ang hirap para sa mga ang isip ay nakakapit sa di-nahahayag. Ang di-nahahayag na layunin ay naaabot nang may kahirapan ng mga taong may katawan.
 
 ### Paliwanag
 
-Sinabi ni Krishna na ang landas ng di-nakikita ay may mas malaking hirap para sa mga taong may katawan. Dalawang beses binanggit ang hirap: nakakapit ang kanilang isip sa di-nakikita, at mahirap maabot ang layuning iyon para sa mga may katawan. Ipinaliliwanag ng taludtod ang kaibahan nito sa mga debotong pinuring pinakaganap na nakaugnay sa 12.2.
+Sinabi ni Krishna na ang landas ng di-nahahayag ay may mas malaking hirap para sa mga taong may katawan. Dalawang beses binanggit ang hirap: nakakapit ang kanilang isip sa di-nahahayag, at mahirap maabot ang layuning iyon para sa mga may katawan. Ipinaliliwanag ng taludtod ang kaibahan nito sa mga debotong pinuring pinakaganap na nakaugnay sa 12.2.
 
 ## 12.6
 
@@ -86,7 +86,7 @@ Inilarawan ni Krishna ang mga debotong isinusuko ang lahat ng kanilang gawa sa k
 
 ### Paliwanag
 
-Para sa mga debotong inilarawan sa 12.6, ipinangako ni Krishna na maging tagapagligtas mula sa karagatan ng pag-iral na nakatali sa kamatayan. Nakalubog ang kanilang isip sa kaniya, at sinabi niyang agad niya silang inililigtas. Kinakatawan ng karagatan ang siklo ng pagsilang at kamatayan kung saan sila pinalalaya ng pagliligtas na ito.
+Para sa mga debotong inilarawan sa 12.6, ipinangako ni Krishna na maging tagapagligtas mula sa karagatan ng pag-iral na nakatali sa kamatayan. Nakalubog ang kanilang isip sa kaniya, at sinabi niyang hindi magtatagal bago niya sila iligtas. Kinakatawan ng karagatan ang siklo ng pagsilang at kamatayan kung saan sila pinalalaya ng pagliligtas na ito.
 
 ## 12.8
 
@@ -182,11 +182,11 @@ Tinawag ni Krishna na mahal ang debotong walang inaasahan, dalisay, may kakayaha
 
 ### Kahulugan
 
-Ang taong deboto na hindi nagbubunyi nang labis ni namumuhi, hindi nagdadalamhati ni naghahangad, at bumibitaw sa mabuti at masama, ay mahal sa akin.
+Ang taong deboto na hindi nagbubunyi ni namumuhi, hindi nagdadalamhati ni naghahangad, at bumibitaw sa mabuti at masama, ay mahal sa akin.
 
 ### Paliwanag
 
-Hindi labis na nagagalak ni namumuhi ang deboto, hindi nagdadalamhati ni nagnanasa, at bumibitaw sa mabuti at masama. Sinabi ni Krishna na ang taong may mga katangiang ito at debosyon ay mahal sa kaniya.
+Hindi nagagalak ni namumuhi ang deboto, hindi nagdadalamhati ni nagnanasa, at bumibitaw sa mabuti at masama. Sinabi ni Krishna na ang taong may mga katangiang ito at debosyon ay mahal sa kaniya.
 
 ## 12.18
 
@@ -202,7 +202,7 @@ Pantay ang deboto sa kaaway at kaibigan, karangalan at kawalang-dangal, lamig at
 
 ### Kahulugan
 
-—na magkatulad sa sisi at papuri, nagpipigil sa pananalita, kontento sa anumang dumating, walang pirmihang tirahan, matatag sa pagkaunawa at deboto: ang taong iyon ay mahal sa akin.
+—na pantay ang pagtingin sa sisi at papuri, nagpipigil sa pananalita, kontento sa anumang dumating, walang pirmihang tirahan, matatag sa pagkaunawa at deboto: ang taong iyon ay mahal sa akin.
 
 ### Paliwanag
 
@@ -224,4 +224,4 @@ Tinawag ni Krishna na lubhang mahal sa kaniya ang mga sumusunod sa dharmang ito,
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tomo VIII (1882), Kabanata XII.** Paghahambing na nasa pampublikong dominyo para sa pagkakasunod-sunod at talasalitaan ng kabanata. Ang mga kahulugan at paliwanag dito ay orihinal na sulat batay sa ipinapakitang Sanskrit, sa halip na muling paglikha ng salin ni Telang. [Kabanata XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 
-3. **Shankara at Ramanuja, mga orihinal na komentaryong Sanskrit sa Kabanata 12.** Ang kanilang magkasalungat na pagtukoy sa di-nakikita sa 12.1–4 ang nagbibigay-batayan sa talang pampagpapakahulugan sa 12.3; binabasa sa kanilang tuwirang pagkakasunod-sunod ang mga praktikal na paghahambing ng kabanata. Hindi muling inilalathala ang makabagong mga salin sa site ng pananaliksik. [Mga orihinal na komentaryo at teksto ng kabanata](https://www.bhagavadgita.eu/en/?cat=13); [Mga komentaryong Sanskrit sa 12.12](https://www.bhagavadgita.eu/en/?p=4718).
+3. **Shankara at Ramanuja, mga orihinal na komentaryong Sanskrit sa Kabanata 12.** Ang kanilang magkasalungat na pagtukoy sa di-nahahayag sa 12.1–4 ang nagbibigay-batayan sa talang pampagpapakahulugan sa 12.3; binabasa sa kanilang tuwirang pagkakasunod-sunod ang mga praktikal na paghahambing ng kabanata. Hindi muling inilalathala ang makabagong mga salin sa site ng pananaliksik. [Mga orihinal na komentaryo at teksto ng kabanata](https://www.bhagavadgita.eu/en/?cat=13); [Mga komentaryong Sanskrit sa 12.12](https://www.bhagavadgita.eu/en/?p=4718).

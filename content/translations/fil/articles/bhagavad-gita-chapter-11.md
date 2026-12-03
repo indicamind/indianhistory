@@ -16,7 +16,7 @@ sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 
 Hiniling ni Arjuna na makita ang anyong sansinukob ni Krishna at tinanggap ang banal na matang kailangan upang mamasdan ito. Nakita niya ang mga diyos, mga daigdig at mga mandirigmang pumapasok sa mga bibig nitong lumalamon. Ipinahayag ni Krishna ang kaniyang sarili bilang Panahon, tagapuksa ng mga daigdig, at sinabi kay Arjuna na tumindig at patayin ang mga mandirigmang napatay na niya. Pinuri ni Arjuna si Krishna, humingi ng tawad at humiling ng mas banayad na anyo. Nagtatapos ang kabanata sa kahingian ng walang-hating debosyon.
 
-Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling Ingles ng tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–2]
+Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–2]
 
 ## 11.1
 
@@ -26,7 +26,7 @@ Sinabi ni Arjuna: Sa pamamagitan ng kataas-taasang panloob na aral na sinabi mo 
 
 ### Paliwanag
 
-Sinabi ni Arjuna na inalis ng kataas-taasang lihim na aral tungkol sa sarili ang kaniyang kahibangan. Ipinagkaloob niya ang turo dahil sa kabutihan ni Krishna sa kaniya. Tinutukoy ng *Adhyātma* ang paksa nito bilang ang sarili at ang pinakamalalim nitong realidad. Ipinakikilala ng pagkilalang ito ang kaniyang kahilingang makita ang banal na anyo: ang siyang nagpawi ng kaniyang kalituhan sa pamamagitan ng turo ay hinihilingan ngayong ipakita ang kaniyang makapangyarihang anyo.
+Sinabi ni Arjuna na inalis ng kataas-taasang lihim na aral tungkol sa sarili ang kaniyang kahibangan. Iniuugnay niya ang pagtuturong ito sa kabutihan ni Krishna sa kaniya. Tinutukoy ng *Adhyātma* ang paksa nito bilang ang sarili at ang pinakamalalim nitong realidad. Ipinakikilala ng pagkilalang ito ang kaniyang kahilingang makita ang banal na anyo: ang siyang nagpawi ng kaniyang kalituhan sa pamamagitan ng turo ay hinihilingan ngayong ipakita ang kaniyang makapangyarihang anyo.
 
 ## 11.2
 
@@ -46,7 +46,7 @@ Kataas-taasang Panginoon, ganoon nga ito gaya ng ipinahayag mo tungkol sa iyong 
 
 ### Paliwanag
 
-Pinatotohanan ni Arjuna na si Krishna ay gaya ng ipinahayag niya tungkol sa kaniyang sarili, saka hiniling na makita ang kaniyang makapangyarihang anyo. Inilalarawan ng *Aiśvara* ang banal na pagkapanginoon at ang kapangyarihan nito. Narinig na ni Arjuna ang pagiging pinagmulan, paglaganap at mga pagpapakita ni Krishna; nais niya ngayong gawing nakikita ang kadakilaang iyon. Tinawag niya siya bilang pinakamataas na Persona habang hinihiling ang anyong kung saan makikita ang kaniyang kapangyarihan.
+Pinatotohanan ni Arjuna na si Krishna ay gaya ng ipinahayag niya tungkol sa kaniyang sarili, saka hiniling na makita ang kaniyang makapangyarihang anyo. Inilalarawan ng *Aiśvara* ang banal na pagkapanginoon at ang kapangyarihan nito. Narinig na ni Arjuna ang pagiging pinagmulan ni Krishna, ang kaniyang presensiya sa lahat at ang kaniyang mga pagpapakita; nais niya ngayong gawing nakikita ang kadakilaang iyon. Tinawag niya siya bilang pinakamataas na Persona habang hinihiling ang anyong kung saan makikita ang kaniyang kapangyarihan.
 
 ## 11.4
 
@@ -106,7 +106,7 @@ Sinabi ni Sanjaya: Matapos magsalita nang ganito, hari, ipinakita ni Hari, ang d
 
 ### Paliwanag
 
-Kinakausap ni Sanjaya si Dhritarashtra, ang haring pinagsasalaysayan niya ng usapan sa larangan ng digmaan. Iniulat niya na ipinakita ni Hari, si Krishna, kay Arjuna ang kataas-taasang makapangyarihang anyo. Tinutukoy ng paglalarawan bilang dakilang panginoon ng yoga ang kapangyarihang ipinakikita ni Krishna. Ang naunang pangako ng banal na paningin ay sinusundan na ngayon ng mismong pagbubunyag, na ang mga katangian ay inilalarawan ni Sanjaya sa mga susunod na taludtod.
+Kinakausap ni Sanjaya si Dhritarashtra, ang haring pinagsasalaysayan niya ng usapan sa larangan ng digmaan. Iniulat niya na ipinakita ni Hari, si Krishna, kay Arjuna ang kataas-taasang makapangyarihang anyo. Tinutukoy ng paglalarawan bilang dakilang panginoon ng yoga ang kapangyarihang ginagamit ni Krishna upang ibunyag ito. Ang naunang pangako ng banal na paningin ay sinusundan na ngayon ng mismong pagbubunyag, na ang mga katangian ay inilalarawan ni Sanjaya sa mga susunod na taludtod.
 
 ## 11.10
 
@@ -176,7 +176,7 @@ Nakikita kita na may di-mabilang na braso, tiyan, bibig at mata, walang hanggana
 
 ### Paliwanag
 
-Nakakaharap ng wika ng maraming bahagi ng katawan ang kabiguang makahanap ng anumang hangganan o gitna. Nailalarawan ni Arjuna ang mga katangian, ngunit hindi siya makapagtatag ng simula, gitna o wakas na magpapadali sa anyo bilang isang karaniwang bagay. Pinangangalanan ng “anyong sansinukob,” *viśvarūpa*, ang komprehensibong pagbubunyag na ito. Ipinahahatid ng paulit-ulit niyang “nakikita ko” ang pagiging kagyat, samantalang ipinakikita ng kaniyang kawalang-kakayahang makahanap ng mga hangganan kung gaano kalubhang nilalampasan ng paningin ang mga kondisyon ng pamilyar na pagtingin.
+Nakakaharap ng wika ng maraming bahagi ng katawan ang kabiguang makahanap ng anumang hangganan o gitna. Nailalarawan ni Arjuna ang mga katangian, ngunit hindi siya makapagtatag ng simula, gitna o wakas na magpapadali sa anyo bilang isang karaniwang bagay. Pinangangalanan ng “anyong sansinukob,” *viśvarūpa*, ang komprehensibong pagbubunyag na ito. Ipinahahatid ng paulit-ulit niyang “nakikita ko” ang tuwirang pagdanas, samantalang ipinakikita ng kaniyang kawalang-kakayahang makahanap ng mga hangganan kung gaano kalubhang nilalampasan ng paningin ang mga kondisyon ng pamilyar na pagtingin.
 
 ## 11.17
 
@@ -276,7 +276,7 @@ Ang lahat ng anak na ito ni Dhritarashtra, kasama ang mga hukbo ng mga hari, sin
 
 ### Paliwanag
 
-Nagiging kagyat na larangan ng digmaan ang kosmikong tagpo. Pinangalanan ni Arjuna ang mga kalabang nakatali sa kaniya sa pamamagitan ng pagiging magkamag-anak, dangal at pagtuturo, kabilang si Bhishma at ang kaniyang gurong si Drona. Tinutukoy ng anak ng kutsero si Karna, samantalang nililinaw ng “sarili nating panig” na hindi limitado sa kaaway ang pagkapuksa. Dumadaloy nang direkta ang pangungusap patungo sa susunod na taludtod. Sila ang mga taong ang pagkamatay ay bumabagabag kay Arjuna sa Kabanata 1, na nakikita na ngayon sa loob ng mismong anyong sansinukob.
+Nagiging larangan ng digmaang nasa harap mismo ni Arjuna ang kosmikong tagpo. Pinangalanan ni Arjuna ang mga kalabang nakatali sa kaniya sa pamamagitan ng pagiging magkamag-anak, dangal at pagtuturo, kabilang si Bhishma at ang kaniyang gurong si Drona. Tinutukoy ng anak ng kutsero si Karna, samantalang nililinaw ng “sarili nating panig” na hindi limitado sa kaaway ang pagkapuksa. Dumadaloy nang direkta ang pangungusap patungo sa susunod na taludtod. Sila ang mga taong ang pagkamatay ay bumabagabag kay Arjuna sa Kabanata 1, na nakikita na ngayon sa loob ng mismong anyong sansinukob.
 
 ## 11.27
 
@@ -322,7 +322,7 @@ Nilalamon ng mga nagliliyab na bibig ni Krishna ang lahat ng daigdig, dinidilaan
 
 ### Kahulugan
 
-Sabihin mo sa akin kung sino ka sa kakila-kilabot na anyong ito. Pagpupugay sa iyo, pinakamataas na Diyos; magbigay-biyaya ka. Nais kitang makilala, ang sinauna, sapagkat hindi ko nauunawaan ang iyong ginagawa.
+Sabihin mo sa akin kung sino ka sa kakila-kilabot na anyong ito. Pagpupugay sa iyo, pinakamataas na Diyos; magbigay-biyaya ka. Nais kitang makilala, ang primordiyal, sapagkat hindi ko nauunawaan ang iyong ginagawa.
 
 ### Paliwanag
 
@@ -392,21 +392,21 @@ Sinabi ni Arjuna na higit na dakila si Krishna kaysa kay Brahma at sa unang taga
 
 ### Kahulugan
 
-Ikaw ang sinaunang Diyos, ang matandang Persona. Ikaw ang pinakamataas na pahingahan ng sansinukob na ito. Ikaw ang nakaaalam at ang dapat malaman, at ang kataas-taasang tahanan. Sa pamamagitan mo nalalaganapan ang sansinukob, walang hangganan sa anyo.
+Ikaw ang primordiyal na Diyos, ang sinaunang Persona. Ikaw ang pinakamataas na pahingahan ng sansinukob na ito. Ikaw ang nakaaalam at ang dapat malaman, at ang kataas-taasang tahanan. Sa pamamagitan mo nalalaganapan ang sansinukob, walang hangganan sa anyo.
 
 ### Paliwanag
 
-Tinawag ni Arjuna si Krishna na sinaunang Diyos at matandang Persona, ang pinakamataas na pahingahan at kataas-taasang tahanan ng sansinukob. Tinukoy niya siya bilang kapwa ang nakaaalam at ang dapat malaman. Nalalaganapan ang sansinukob ng kaniyang walang-hanggang anyo. Pinag-uugnay ng mga pangalang ito ang pinagmulan, kaalaman, suhay at patutunguhan sa salaysay ni Arjuna tungkol sa Diyos na kaniyang niyuyukuan.
+Tinawag ni Arjuna si Krishna na primordiyal na Diyos at sinaunang Persona, ang pinakamataas na pahingahan at kataas-taasang tahanan ng sansinukob. Tinukoy niya siya bilang kapwa ang nakaaalam at ang dapat malaman. Nalalaganapan ang sansinukob ng kaniyang walang-hanggang anyo. Pinag-uugnay ng mga pangalang ito ang pinagmulan, kaalaman, suhay at patutunguhan sa salaysay ni Arjuna tungkol sa Diyos na kaniyang niyuyukuan.
 
 ## 11.39
 
 ### Kahulugan
 
-Ikaw si Vayu, Yama, Agni, Varuna, ang buwan, si Prajapati at ang dakilang ninuno. Pagpupugay, pagpupugay sa iyo nang isang libong ulit; muli at muli, pagpupugay sa iyo.
+Ikaw si Vayu, Yama, Agni, Varuna, ang buwan, si Prajapati at ang lolo sa tuhod. Pagpupugay, pagpupugay sa iyo nang isang libong ulit; muli at muli, pagpupugay sa iyo.
 
 ### Paliwanag
 
-Iniugnay ni Arjuna si Krishna kina Vayu, Yama, Agni, Varuna, ang buwan at Prajapati. Inilalagay rin siya ng dakilang ninuno bago ang mga ninunong pinagmulan ng daigdig. Sinusundan ang mga banal na pagkakakilanlang ito ng paulit-ulit na pagpupugay, na iniaalay nang isang libong ulit at muli at muli. Ipinagpapatuloy ng maraming pangalan at pagbati ang kaniyang pagkilala sa anyong sansinukob bilang sumasaklaw sa mga diyos at sa kanilang mga kapangyarihan.
+Iniugnay ni Arjuna si Krishna kina Vayu, Yama, Agni, Varuna, ang buwan at Prajapati. Ang pagtawag sa kaniya na lolo sa tuhod ay naglalagay rin sa kaniya bago ang mga ninunong pinagmulan ng daigdig. Sinusundan ang mga banal na pagkakakilanlang ito ng paulit-ulit na pagpupugay, na iniaalay nang isang libong ulit at muli at muli. Ipinagpapatuloy ng maraming pangalan at pagbati ang kaniyang pagkilala sa anyong sansinukob bilang sumasaklaw sa mga diyos at sa kanilang mga kapangyarihan.
 
 ## 11.40
 
@@ -476,27 +476,27 @@ Nais kitang makita nang ganoon din, nakakorona, may hawak na maso at disko. Kuni
 
 ### Paliwanag
 
-Hiniling ni Arjuna kay Krishna na kunin ang anyong may apat na braso na may suot na korona, maso at disko. Tinawag niya ang anyong sansinukob na may isang libong braso habang hinihiling ang partikular na hitsurang ito. Ipinagtatambis kaya ang maraming braso ng nakatatakot na pagbubunyag sa apat na brasong nais niyang makita. Sinusundan ng kaniyang kahilingan ang pag-amin na pinuno siya ng pangitaing sansinukob ng kapwa kagalakan at takot.
+Hiniling ni Arjuna kay Krishna na kunin ang anyong may apat na braso na may suot na korona at may hawak na maso at disko. Tinawag niya ang anyong sansinukob na may isang libong braso habang hinihiling ang partikular na hitsurang ito. Ipinagtatambis kaya ang maraming braso ng nakatatakot na pagbubunyag sa apat na brasong nais niyang makita. Sinusundan ng kaniyang kahilingan ang pag-amin na pinuno siya ng pangitaing sansinukob ng kapwa kagalakan at takot.
 
 ## 11.47
 
 ### Kahulugan
 
-Sinabi ng pinagpalang Panginoon: Dahil sa pagkagiliw sa iyo, Arjuna, ipinakita ko sa iyo sa pamamagitan ng sarili kong yoga ang kataas-taasang anyong ito, maningning, sansinukob, walang hangganan at sinauna, na walang sinumang iba bukod sa iyo ang nakakita noon.
+Sinabi ng pinagpalang Panginoon: Dahil sa pagkagiliw sa iyo, Arjuna, ipinakita ko sa iyo sa pamamagitan ng sarili kong yoga ang kataas-taasang anyong ito, maningning, sansinukob, walang hangganan at primordiyal, na walang sinumang iba bukod sa iyo ang nakakita noon.
 
 ### Paliwanag
 
-Sinabi ni Krishna na ipinakita niya ang kataas-taasang anyo dahil sa pagkagiliw kay Arjuna at sa pamamagitan ng sarili niyang yoga. Tinawag niya itong maningning, sansinukob, walang hangganan at sinauna. Walang sinumang iba bukod kay Arjuna ang nakakita nito noon. Ipinagkakaloob ng taludtod ang pagbubunyag sa kapangyarihan at biyaya ni Krishna at isinasaad ang pambihirang kalagayan ng tumanggap nito.
+Sinabi ni Krishna na ipinakita niya ang kataas-taasang anyo dahil sa pagkagiliw kay Arjuna at sa pamamagitan ng sarili niyang yoga. Tinawag niya itong maningning, sansinukob, walang hangganan at primordiyal. Walang sinumang iba bukod kay Arjuna ang nakakita nito noon. Iniuugnay ng taludtod ang pagbubunyag sa kapangyarihan at biyaya ni Krishna at isinasaad ang pambihirang kalagayan ng tumanggap nito.
 
 ## 11.48
 
 ### Kahulugan
 
-Hindi sa pamamagitan ng pag-aaral ng Veda at pag-aalay, ni sa pamamagitan ng mga kaloob, ritwal o matinding pagtitimpi, ako ay makikita sa anyong ito sa daigdig ng tao ng sinumang iba bukod sa iyo, bayani ng mga Kuru.
+Hindi sa pamamagitan ng pag-aaral ng Veda at pag-aalay, ni sa pamamagitan ng mga kaloob, ritwal o matinding asetikong disiplina, ako ay makikita sa anyong ito sa daigdig ng tao ng sinumang iba bukod sa iyo, bayani ng mga Kuru.
 
 ### Paliwanag
 
-Hindi makalilikha ang kaalaman sa Veda, pag-aalay, mga kaloob, ritwal at matinding pagtitimpi ng pagkakita sa anyong ito na natanggap ni Arjuna. Sinabi ni Krishna na walang sinumang iba sa daigdig ng tao ang makakikita sa kaniya sa ganitong paraan sa pamamagitan ng mga gawaing iyon. Ipinagpapatuloy ng pahayag ang kaniyang deklarasyon na ibinigay kay Arjuna ang pangitain sa pamamagitan ng pagkagiliw at sarili niyang yoga.
+Hindi makalilikha ang kaalaman sa Veda, pag-aalay, mga kaloob, ritwal at matinding asetikong disiplina ng pagkakita sa anyong ito na natanggap ni Arjuna. Sinabi ni Krishna na walang sinumang iba sa daigdig ng tao ang makakikita sa kaniya sa ganitong paraan sa pamamagitan ng mga gawaing iyon. Ipinagpapatuloy ng pahayag ang kaniyang deklarasyon na ibinigay kay Arjuna ang pangitain sa pamamagitan ng pagkagiliw at sarili niyang yoga.
 
 ## 11.49
 
@@ -542,11 +542,11 @@ Sinabi ni Krishna na ang anyong nakita ni Arjuna ay napakahirap masdan at maging
 
 ### Kahulugan
 
-Hindi sa pamamagitan ng mga Veda, ni sa pamamagitan ng pagtitimpi, mga kaloob o pag-aalay, ako ay makikita sa ganitong paraan gaya ng pagkakita mo sa akin.
+Hindi sa pamamagitan ng mga Veda, ni sa pamamagitan ng asetikong disiplina, mga kaloob o pag-aalay, ako ay makikita sa ganitong paraan gaya ng pagkakita mo sa akin.
 
 ### Paliwanag
 
-Inulit ni Krishna na hindi nagbibigay-daan ang mga Veda, pagtitimpi, mga kaloob at pag-aalay sa isang tao upang makita siya gaya ng pagkakita sa kaniya ni Arjuna. Ibinukod ang parehong mga gawain bilang mga paraan sa 11.48. Dito ay agad na humahantong ang pagbubukod sa pahayag na nagbibigay-daan ang walang-hating debosyon sa tunay na kaalaman, pagkakita at pagpasok sa kaniya.
+Inulit ni Krishna na hindi nagbibigay-daan ang mga Veda, asetikong disiplina, mga kaloob at pag-aalay sa isang tao upang makita siya gaya ng pagkakita sa kaniya ni Arjuna. Ibinukod ang parehong mga gawain bilang mga paraan sa 11.48. Dito ay agad na humahantong ang pagbubukod sa pahayag na nagbibigay-daan ang walang-hating debosyon sa tunay na kaalaman, pagkakita at pagpasok sa kaniya.
 
 ## 11.54
 
@@ -556,17 +556,17 @@ Ngunit sa pamamagitan ng walang-hating debosyon, Arjuna, sa ganitong paraan ako 
 
 ### Paliwanag
 
-Ipinahayag ni Krishna na nagbibigay-daan ang walang-hating debosyon upang siya ay makilala, makita sa katotohanan at mapasok. Nangangahulugan ang *Ananyā bhakti* ng debosyong nakatuon sa kaniya nang walang ibang layon. Kabilang lahat sa pangako ang tatlong gawa ng pagkilala, pagkakita at pagpasok. Kasunod ito ng pagbubukod ng pag-aaral ng Veda, pagtitimpi, mga kaloob at pag-aalay bilang mga paraan ng pagtatamo ng pagkakitang natanggap ni Arjuna.
+Ipinahayag ni Krishna na nagbibigay-daan ang walang-hating debosyon upang siya ay makilala, makita sa katotohanan at mapasok. Nangangahulugan ang *Ananyā bhakti* ng debosyong nakatuon sa kaniya nang walang ibang layon. Kabilang lahat sa pangako ang tatlong gawa ng pagkilala, pagkakita at pagpasok. Kasunod ito ng pagbubukod ng pag-aaral ng Veda, asetikong disiplina, mga kaloob at pag-aalay bilang mga paraan ng pagtatamo ng pagkakitang natanggap ni Arjuna.
 
 ## 11.55
 
 ### Kahulugan
 
-Ang sinumang kumikilos para sa akin, itinuturing ako bilang pinakamataas na hantungan, deboto sa akin, malaya sa pagkakabit at walang dalang poot sa alinmang nilalang—ang taong iyon ay lumalapit sa akin, Pandava.
+Ang sinumang kumikilos para sa akin, itinuturing ako bilang pinakamataas na hantungan, deboto sa akin, malaya sa pagkakabit at walang dalang poot sa alinmang nilalang—ang taong iyon ay nakararating sa akin, Pandava.
 
 ### Paliwanag
 
-Tinukoy ni Krishna ang limang kondisyon ng taong lumalapit sa kaniya: pagkilos para sa kaniya, pagturing sa kaniya bilang pinakamataas na layunin, pagiging deboto niya, pagtalikod sa pagkakabit at kawalan ng poot sa alinmang nilalang. Tinukoy lahat ang pagkilos, layunin, debosyon at kalooban. Nakakabit ang pangako ng paglapit kay Krishna sa pagsasama-samang ito ng paglilingkod sa kaniya, nag-iisang layon, kawalan ng pagkakabit at kawalan ng poot.
+Tinukoy ni Krishna ang limang kondisyon ng taong nakararating sa kaniya: pagkilos para sa kaniya, pagturing sa kaniya bilang pinakamataas na layunin, pagiging deboto niya, pagtalikod sa pagkakabit at kawalan ng poot sa alinmang nilalang. Tinukoy lahat ang pagkilos, layunin, debosyon at kalooban. Nakakabit ang pangako ng pagdating kay Krishna sa pagsasama-samang ito ng paglilingkod sa kaniya, nag-iisang layon, kawalan ng pagkakabit at kawalan ng poot.
 
 ## Mga sanggunian
 

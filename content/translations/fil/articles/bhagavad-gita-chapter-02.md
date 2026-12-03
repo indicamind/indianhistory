@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Kabanata 2: pag-unawa sa sarili at pagkatutong kumilos'
-excerpt: 'Isang orihinal na kahulugan at detalyadong paliwanag ayon sa konteksto ng lahat ng 72 taludtod sa ikalawang kabanata ng Gita.'
+excerpt: 'Isang orihinal na paglalahad ng kahulugan at detalyadong paliwanag ayon sa konteksto ng lahat ng 72 taludtod sa ikalawang kabanata ng Gita.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Pinagsabihan ni Krishna ang pagtanggi ni Arjuna na lumaban at itinuro na walang hanggan ang sarili samantalang ang mga katawan ay napaparam. Pagkatapos ay umapela siya sa tungkulin ni Arjuna bilang isang kshatriya at sinabihan siyang lumaban nang walang pagkakapit sa pakinabang, pagkawala, tagumpay o pagkatalo. Ipinapaliwanag ng kabanata ang pagkilos nang walang pagnanasa sa mga bunga nito at nagtatapos sa mga katangian ng isang taong matatag ang karunungan.
 
-Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling Ingles ng tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
+Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
 
 ## 2.1
 
@@ -159,7 +159,7 @@ Ang pakikipag-ugnayan sa pagitan ng mga pandama at ng mga bagay nito ay nagbubun
 
 ### Kahulugan
 
-Ang matatag na taong hindi nayayanig ng mga karanasang ito, na nananatiling pantay sa sakit at kasiyahan, ay karapat-dapat sa kawalang-kamatayan, pinuno ng mga tao.
+Ang matatag na taong hindi nayayanig ng mga karanasang ito, na nananatiling pantay sa sakit at kasiyahan, ay karapat-dapat sa kawalang-kamatayan, pinakamahusay sa mga tao.
 
 ### Paliwanag
 
@@ -213,7 +213,7 @@ Ang sarili ay hindi kailanman ipinapanganak at hindi kailanman namamatay. Nang u
 
 ### Paliwanag
 
-Maraming paglalarawan ang nagpapatibay sa iisang punto mula sa iba’t ibang direksiyon. Ang pagsilang at kamatayan ay kabilang sa isang pagkakasunod-sunod ng mga pagbabago; inilalarawan ni Krishna ang sarili bilang nakatayo sa labas ng pagkakasunod-sunod na iyon. Hindi ginagawang pambihirang matandang bagay na pangkatawan ng “sinauna” ang sarili: tinutukoy ng mga kasamang “hindi ipinanganak” at “walang hanggan” ang nilalayong kahulugan. Bumabalik ang huling linya sa agarang takot na dulot ng labanan, pinag-iiba ang pagkasira ng katawan mula sa pagkasira ng nagpapatuloy nitong simuno.
+Maraming paglalarawan ang nagpapatibay sa iisang punto mula sa iba’t ibang direksiyon. Ang pagsilang at kamatayan ay kabilang sa isang pagkakasunod-sunod ng mga pagbabago; inilalarawan ni Krishna ang sarili bilang nakatayo sa labas ng pagkakasunod-sunod na iyon. Hindi ginagawang pambihirang matandang bagay na pangkatawan ng “sinauna” ang sarili: tinutukoy ng mga kasamang “hindi ipinanganak” at “walang hanggan” ang nilalayong kahulugan. Bumabalik ang huling linya sa agarang takot na dulot ng labanan, pinag-iiba ang pagkasira ng katawan mula sa pagkasira ng sariling nagpapatuloy.
 
 ## 2.21
 
@@ -259,11 +259,11 @@ Inuulit ni Krishna ang pagiging ligtas ng sarili sa paghiwa, pagsunog, pagbasa a
 
 ### Kahulugan
 
-Ang sarili ay sinasabing hindi nakikita, lampas sa karaniwang pag-iisip at hindi nagbabago. Sa pagkilala rito sa ganitong paraan, hindi ka dapat magdalamhati.
+Ang sarili ay sinasabing di-nahahayag, lampas sa karaniwang pag-iisip at hindi nagbabago. Sa pagkilala rito sa ganitong paraan, hindi ka dapat magdalamhati.
 
 ### Paliwanag
 
-Inilalarawan ang sarili bilang hindi nakikita, hindi maarok ng isip at hindi nagbabago. Hindi ito mahahawakan bilang isang nakikita at nagbabagong bagay. Sinabi ni Krishna na ang pagkilala sa sarili sa ganitong paraan ay nag-aalis ng dahilan upang magdalamhati para rito. Ipinagpapatuloy ng konklusyon ang pangangatwiran na iniiwan ng kamatayan ng katawan ang sarili nang hindi nasisira.
+Inilalarawan ang sarili bilang di-nahahayag, hindi maarok ng isip at hindi nagbabago. Hindi ito mahahawakan bilang isang nakikita at nagbabagong bagay. Sinabi ni Krishna na ang pagkilala sa sarili sa ganitong paraan ay nag-aalis ng dahilan upang magdalamhati para rito. Ipinagpapatuloy ng konklusyon ang pangangatwiran na iniiwan ng kamatayan ng katawan ang sarili nang hindi nasisira.
 
 ## 2.26
 
@@ -289,11 +289,11 @@ Para sa isang ipinanganak, tiyak ang kamatayan; para sa isang namatay, tiyak ang
 
 ### Kahulugan
 
-Ang mga nilalang ay hindi nakikita sa kanilang simula, nakikita sa kanilang gitna, at muling hindi nakikita sa kanilang wakas, inapo ni Bharata. Anong dahilan ng panaghoy ang narito?
+Ang mga nilalang ay di-nahahayag sa kanilang simula, hayag sa kanilang gitna, at muling di-nahahayag sa kanilang wakas, inapo ni Bharata. Anong dahilan ng panaghoy ang narito?
 
 ### Paliwanag
 
-Hindi nakikita ang mga nilalang bago ang kanilang paglitaw, nakikita sa panahong nasa pagitan, at muling hindi nakikita kapag nagtapos ang panahong iyon. Nagtatanong si Krishna kung anong sanhi ng panaghoy ang naroon sa pagkakasunod-sunod na ito. Inilalahad ang nakikitang pag-iral ng katawan bilang gitnang yugto sa pagitan ng dalawang hindi nakikitang kalagayan.
+Di-nahahayag ang mga nilalang bago ang kanilang paglitaw, hayag sa panahong nasa pagitan, at muling di-nahahayag kapag nagtapos ang panahong iyon. Nagtatanong si Krishna kung anong sanhi ng panaghoy ang naroon sa pagkakasunod-sunod na ito. Inilalahad ang nakikitang pag-iral ng katawan bilang gitnang yugto sa pagitan ng dalawang di-nahahayag na kalagayan.
 
 ## 2.29
 
@@ -319,11 +319,11 @@ Sinabi ni Krishna na ang sariling nasa katawan sa bawat katawan ay hindi kailanm
 
 ### Kahulugan
 
-Kung isasaalang-alang din ang iyong sariling dharma, hindi ka dapat mag-alinlangan. Para sa isang kshatriya, walang nakahihigit pa kaysa sa isang makatuwirang labanan.
+Kung isasaalang-alang din ang iyong sariling dharma, hindi ka dapat mag-alinlangan. Para sa isang kshatriya, walang nakahihigit pa kaysa sa isang matuwid na labanan.
 
 ### Paliwanag
 
-Umapela ngayon si Krishna sa *svadharma* ni Arjuna, ang kaniyang sariling tungkulin bilang isang kshatriya. Sinabi niyang walang nakahihigit para sa isang kshatriya kaysa sa isang makatuwirang labanan at sinabihan siyang huwag mag-alinlangan. Idinadagdag ng pangangatwiran ang tungkulin ng mandirigma sa naunang pagtuturo na hindi sinisira ng kamatayan ng katawan ang sarili.
+Umapela ngayon si Krishna sa *svadharma* ni Arjuna, ang kaniyang sariling tungkulin bilang isang kshatriya. Sinabi niyang walang nakahihigit para sa isang kshatriya kaysa sa isang matuwid na labanan at sinabihan siyang huwag mag-alinlangan. Idinadagdag ng pangangatwiran ang tungkulin ng mandirigma sa naunang pagtuturo na hindi sinisira ng kamatayan ng katawan ang sarili.
 
 ## 2.32
 
@@ -333,17 +333,17 @@ Mapapalad ang mga kshatriya na nakatatagpo ng ganitong uri ng labanang dumaratin
 
 ### Paliwanag
 
-Inihahambing ang makatuwirang labanan sa isang bukas na tarangkahan ng langit. Tinatawag ni Krishna na mapapalad ang mga kshatriyang nakatatagpo ng gayong labanan nang hindi ito hinahanap. Direktang pinangalanan ang langit bilang gantimpalang kaugnay ng pagkakataong ito upang tuparin ang tungkulin ng mandirigma na inilarawan sa 2.31.
+Inihahambing ang matuwid na labanan sa isang bukas na tarangkahan ng langit. Tinatawag ni Krishna na mapapalad ang mga kshatriyang nakatatagpo ng gayong labanan nang hindi ito hinahanap. Direktang pinangalanan ang langit bilang gantimpalang kaugnay ng pagkakataong ito upang tuparin ang tungkulin ng mandirigma na inilarawan sa 2.31.
 
 ## 2.33
 
 ### Kahulugan
 
-Ngunit kung hindi mo isasagawa ang makatuwirang labanang ito, tatalikdan mo ang iyong sariling dharma at karangalan, at magkakamit ka ng pagkakasala.
+Ngunit kung hindi mo isasagawa ang matuwid na labanang ito, tatalikdan mo ang iyong sariling dharma at karangalan, at magkakamit ka ng pagkakasala.
 
 ### Paliwanag
 
-Sinabi ni Krishna na ang pagtanggi sa makatuwirang labanang ito ay mangangahulugan ng pagtalikod sa sariling tungkulin at karangalan ni Arjuna at magdadala ng kasalanan sa kaniya. Ikinatuwiran dati ni Arjuna na magiging makasalanan ang pakikipaglaban sa kaniyang mga kamag-anak. Inihahayag ngayon ni Krishna ang kabaligtarang konklusyon: sa mga kalagayang ito, ang hindi pakikipaglaban mismo ang magdudulot ng kasalanan.
+Sinabi ni Krishna na ang pagtanggi sa matuwid na labanang ito ay mangangahulugan ng pagtalikod sa sariling tungkulin at karangalan ni Arjuna at magdadala ng kasalanan sa kaniya. Ikinatuwiran dati ni Arjuna na magiging makasalanan ang pakikipaglaban sa kaniyang mga kamag-anak. Inihahayag ngayon ni Krishna ang kabaligtarang konklusyon: sa mga kalagayang ito, ang hindi pakikipaglaban mismo ang magdudulot ng kasalanan.
 
 ## 2.34
 
@@ -473,7 +473,7 @@ Para sa brahmin na nakauunawa, ang lahat ng Veda ay may pakinabang na tulad ng i
 
 ### Paliwanag
 
-Ang isang balon ay tumutugon sa mga partikular na pangangailangan, ngunit kapag sagana ang tubig sa bawat panig, natutupad ang gamit nito sa loob ng kasaganaang iyon. Inihahambing ito ni Krishna sa pakinabang ng lahat ng Veda para sa brahmin na may pag-unawa. Inilalagay ng paghahambing ang masaklaw na kaalaman nang higit sa pag-asa sa hiwa-hiwalay na pakinabang na inilarawan sa mga naunang pangako sa ritwal.
+Ang isang balon ay tumutugon sa mga partikular na pangangailangan, ngunit kapag sagana ang tubig sa bawat panig, natutupad ang gamit nito sa loob ng kasaganaang iyon. Inihahambing ito ni Krishna sa pakinabang ng lahat ng Veda para sa brahmin na may pag-unawa. Inilalagay ng paghahambing ang masaklaw na kaalaman nang higit sa pagsandig sa hiwa-hiwalay na pakinabang na inilarawan sa mga naunang pangako sa ritwal.
 
 ## 2.47
 
@@ -489,7 +489,7 @@ Itinatakda ni Krishna kay Arjuna ang pagkilos bilang kaniyang saklaw, habang ipi
 
 ### Kahulugan
 
-Nakaugat sa yoga, isagawa ang iyong mga pagkilos habang binibitawan ang pagkakapit, Dhananjaya. Manatiling pantay sa tagumpay at pagkatalo: ang pagkapantay na ito ay tinatawag na yoga.
+Nakaugat sa yoga, isagawa ang iyong mga pagkilos habang binibitawan ang pagkakapit, Dhananjaya. Manatiling pantay sa tagumpay at kabiguan: ang pagkapantay na ito ay tinatawag na yoga.
 
 ### Paliwanag
 
@@ -499,11 +499,11 @@ Sinabihan si Arjuna na kumilos habang nakaugat sa yoga at bitawan ang pagkakapit
 
 ### Kahulugan
 
-Ang pagkilos na hinahangad para sa mga bunga nito ay mas mababa nang malayo kaysa sa yoga ng pag-unawa, Dhananjaya. Maghanap ng kanlungan sa pag-unawa; ang mga ginagawang motibo ang mga resulta ay kahabag-habag.
+Ang pagkilos na hinahangad para sa mga bunga nito ay mas mababa nang malayo kaysa sa yoga ng pag-unawa, Dhananjaya. Maghanap ng kanlungan sa pag-unawa; ang mga taong ginagawang motibo ang mga resulta ay kahabag-habag.
 
 ### Paliwanag
 
-Tinatawag ni Krishna ang pagkilos na hinahangad para sa mga bunga nito na mas mababa kaysa buddhi-yoga at sinabihan si Arjuna na maghanap ng kanlungan sa pag-unawa. Inilalarawan na kahabag-habag ang mga ginagawang motibo ang mga resulta. Ipinagpapatuloy ng paghahambing ang pagkakaiba sa pagitan ng pagkilos na naghahanap ng bunga at ng pantay na pag-unawang tinukoy sa 2.48.
+Tinatawag ni Krishna ang pagkilos na hinahangad para sa mga bunga nito na mas mababa kaysa buddhi-yoga at sinabihan si Arjuna na maghanap ng kanlungan sa pag-unawa. Inilalarawan na kahabag-habag ang mga taong ginagawang motibo ang mga resulta. Ipinagpapatuloy ng paghahambing ang pagkakaiba sa pagitan ng pagkilos na naghahanap ng bunga at ng pantay na pag-unawang tinukoy sa 2.48.
 
 ## 2.50
 
@@ -619,7 +619,7 @@ Nagbabala si Krishna na maaaring pilit na matangay ng magulong mga pandama kahit
 
 ### Kahulugan
 
-Matapos pigilin ang lahat ng mga ito, dapat manatiling natitipon ang isang tao, na ginagawa akong pinakamataas na layunin. Matatag na nakapirmi ang karunungan sa isa na nasa ilalim ng kontrol ang mga pandama.
+Matapos pigilin ang lahat ng mga ito, dapat manatiling nakatuon ang isip ng isang tao, na ginagawa akong pinakamataas na layunin. Matatag na nakapirmi ang karunungan sa isa na nasa ilalim ng kontrol ang mga pandama.
 
 ### Paliwanag
 
@@ -639,7 +639,7 @@ Sinusundan ni Krishna ang isang pagkakasunod-sunod na nagsisimula sa paulit-ulit
 
 ### Kahulugan
 
-Mula sa galit ay dumarating ang pagkalito; mula sa pagkalito, ang kaguluhan ng alaala; mula sa magulong alaala, ang pagkasira ng pag-unawa. Kapag nasira ang pag-unawa, nawawala ang tao.
+Mula sa galit ay dumarating ang pagkalito; mula sa pagkalito, ang kaguluhan ng alaala; mula sa magulong alaala, ang pagkasira ng pag-unawa. Kapag nasira ang pag-unawa, napapahamak ang tao.
 
 ### Paliwanag
 
@@ -659,21 +659,21 @@ Kasama na ngayon sa larawan ang paggalaw sa gitna ng mga bagay sa halip na pag-a
 
 ### Kahulugan
 
-Sa katahimikang iyon, nagaganap ang pagwawakas ng lahat ng pagdurusa ng taong ito, sapagkat ang pag-unawa ng isang may malinaw na isip ay agad na nagiging matatag na nakapirmi.
+Sa katahimikang iyon, nagaganap ang pagwawakas ng lahat ng pagdurusa ng taong ito, sapagkat di magtatagal ay nagiging matatag ang pag-unawa ng isang may malinaw na isip.
 
 ### Paliwanag
 
-Sinabi ni Krishna na ang kapanatagan ay nagdadala ng pagkapuksa ng lahat ng pagdurusa. Sa isang payapang isip, agad na nagiging matatag na nakapirmi ang pag-unawa. Isinasaad ng taludtod ang bunga ng disiplinadong paggalaw sa gitna ng mga bagay ng pandama na inilarawan sa 2.64: ang kalayaan mula sa pagkahalina at pagkasuklam ay humahantong sa kapanatagan at katatagan ng pag-unawa.
+Sinabi ni Krishna na ang kapanatagan ay nagdadala ng pagkapuksa ng lahat ng pagdurusa. Sa isang payapang isip, di magtatagal ay nagiging matatag ang pag-unawa. Isinasaad ng taludtod ang bunga ng disiplinadong paggalaw sa gitna ng mga bagay ng pandama na inilarawan sa 2.64: ang kalayaan mula sa pagkahalina at pagkasuklam ay humahantong sa kapanatagan at katatagan ng pag-unawa.
 
 ## 2.66
 
 ### Kahulugan
 
-Para sa isang hindi natitipon, walang matatag na pag-unawa, at walang tuloy-tuloy na pagninilay. Kung walang pagninilay, walang kapayapaan; kung walang kapayapaan, saan magmumula ang kaligayahan?
+Para sa isang taong hindi nakatuon ang isip, walang matatag na pag-unawa, at walang tuloy-tuloy na pagninilay. Kung walang pagninilay, walang kapayapaan; kung walang kapayapaan, saan magmumula ang kaligayahan?
 
 ### Paliwanag
 
-Kung walang pagkatipon ng sarili, walang pag-unawa ni tuloy-tuloy na pagninilay; kung walang pagninilay, walang kapayapaan. Nagtanong pagkatapos si Krishna kung paano magkakaroon ng kaligayahan para sa isang taong walang kapayapaan. Nagbibigay ang taludtod ng isang pagkakasunod-sunod ng pag-asa na nag-uugnay sa disiplinadong konsentrasyon, pag-unawa, pagninilay, kapayapaan at kaligayahan.
+Kung hindi nakatuon ang isip, walang pag-unawa ni tuloy-tuloy na pagninilay; kung walang pagninilay, walang kapayapaan. Nagtanong pagkatapos si Krishna kung paano magkakaroon ng kaligayahan para sa isang taong walang kapayapaan. Nagbibigay ang taludtod ng isang pagkakasunod-sunod ng pagdepende na nag-uugnay sa disiplinadong konsentrasyon, pag-unawa, pagninilay, kapayapaan at kaligayahan.
 
 ## 2.67
 
@@ -703,7 +703,7 @@ Ang gabi para sa lahat ng nilalang ay oras ng pagkagising para sa taong nagpipig
 
 ### Paliwanag
 
-Ang gabi para sa lahat ng nilalang ay oras ng pagkagising para sa pantas na may pagpipigil sa sarili. Ang bumubusog sa pagkagising ng ibang nilalang ay gabi para sa pantas na nakakakita. Pinag-iiba ng binaligtad na mga larawan ang kaalaman ng pantas sa sarili mula sa karaniwang pagkaabala sa mga bagay ng pandama.
+Ang gabi para sa lahat ng nilalang ay oras ng pagkagising para sa pantas na may pagpipigil sa sarili. Ang pinagkakaabalahan habang gising ang ibang nilalang ay gabi para sa pantas na nakakakita. Pinag-iiba ng binaligtad na mga larawan ang kaalaman ng pantas sa sarili mula sa karaniwang pagkaabala sa mga bagay ng pandama.
 
 ## 2.70
 
@@ -719,11 +719,11 @@ Nananatiling puno at hindi natitinag ang karagatan habang pumapasok dito ang mga
 
 ### Kahulugan
 
-Ang taong tumatalikod sa lahat ng pagnanasa, gumagalaw nang walang pag-asam, at malaya sa pagiging mapag-angkin at pag-angkin na nakatuon sa sarili ay nakaaabot sa kapayapaan.
+Ang taong tumatalikod sa lahat ng pagnanasa, gumagalaw nang walang pag-asam, at malaya sa pagiging mapag-angkin at pag-angking nakasentro sa ego ay nakaaabot sa kapayapaan.
 
 ### Paliwanag
 
-Inilalarawan ni Krishna ang isang tumatalikod sa lahat ng pagnanasa at gumagalaw nang walang paghahangad, pagiging mapag-angkin o pagkamakasarili. Tinatanggihan ng “walang akin” ang pag-angkin ng pagmamay-ari; tinatanggihan ng “walang ako” ang makasariling pagkakakilanlan. Naaabot ng gayong tao ang kapayapaan. Kinukumpleto ng mga katangiang ito ang larawang nagsimula sa 2.55 sa kasiyahan sa sarili.
+Inilalarawan ni Krishna ang isang tumatalikod sa lahat ng pagnanasa at gumagalaw nang walang paghahangad, pagiging mapag-angkin o pagkamakasarili. Tinatanggihan ng “walang akin” ang pag-angkin ng pagmamay-ari; tinatanggihan ng “walang ako” ang pag-aangkin ng pagkakakilanlang “ako”. Naaabot ng gayong tao ang kapayapaan. Kinukumpleto ng mga katangiang ito ang larawang nagsimula sa 2.55 sa kasiyahan sa sarili.
 
 ## 2.72
 

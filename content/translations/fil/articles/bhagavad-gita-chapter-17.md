@@ -2,7 +2,7 @@
 title: 'Bhagavad Gita, Kabanata 17: pananampalataya, disiplina at pagbibigay'
 excerpt: >-
   Orihinal na paglalahad ng kahulugan at paliwanag ayon sa konteksto ng bawat taludtod
-  tungkol sa pananampalataya, pagkain, sakripisyo, pagtitika, pagbibigay at Om Tat Sat.
+  tungkol sa pananampalataya, pagkain, sakripisyo, asetikong disiplina, pagbibigay at Om Tat Sat.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
 tags:
@@ -13,7 +13,7 @@ textSourceHash: ee82a9c19928f0666982ac3ea580e0c5be6852efb7e1b0e0eebc762377cae716
 sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 ---
 
-Nagtatanong si Arjuna tungkol sa pananampalataya ng mga sumasamba nang hindi sumusunod sa mga tuntunin ng kasulatan. Inilalarawan ni Krishna ang tatlong uri ng pananampalataya at inuuri ang pagsamba, pagkain, sakripisyo, pagtitika at pagbibigay ayon sa sattva, rajas at tamas. Nagtatapos ang kabanata sa Om Tat Sat at sa pahayag na ang sakripisyo, kaloob at pagtitika na ginawa nang walang pananampalataya ay asat at walang bunga rito o sa kabilang buhay.
+Nagtatanong si Arjuna tungkol sa pananampalataya ng mga sumasamba nang hindi sumusunod sa mga tuntunin ng kasulatan. Inilalarawan ni Krishna ang tatlong uri ng pananampalataya at inuuri ang pagsamba, pagkain, sakripisyo, asetikong disiplina at pagbibigay ayon sa sattva, rajas at tamas. Nagtatapos ang kabanata sa Om Tat Sat at sa pahayag na ang sakripisyo, kaloob at asetikong disiplina na ginawa nang walang pananampalataya ay asat at walang bunga rito o sa kabilang buhay.
 
 Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–3]
 
@@ -35,13 +35,13 @@ Sinabi ng Panginoon: Ang pananampalataya ng mga nilalang na may katawan ay tatlo
 
 ### Paliwanag
 
-Nahahati ang pananampalataya sa mga anyong sattvic, rajasic at tamasic. Nagmumula ito sa *svabhava*, ang sariling kalikasan ng nilalang na may katawan. Kaya inilalapat ni Krishna sa mismong pananampalataya ang parehong tatlong katangiang namamahala sa kalikasan at sa pag-uugali ng may katawan. Tinutukoy ng mga kasunod na taludtod ang iba’t iba nilang pinag-aalayan ng pagsamba at ang mga bunga nito sa pagkain, sakripisyo, pagtitika at pagbibigay.
+Nahahati ang pananampalataya sa mga anyong sattvic, rajasic at tamasic. Nagmumula ito sa *svabhava*, ang sariling kalikasan ng nilalang na may katawan. Kaya inilalapat ni Krishna sa mismong pananampalataya ang parehong tatlong katangiang namamahala sa kalikasan at sa pag-uugali ng may katawan. Tinutukoy ng mga kasunod na taludtod ang iba’t iba nilang pinag-aalayan ng pagsamba at ang mga bunga nito sa pagkain, sakripisyo, asetikong disiplina at pagbibigay.
 
 ## 17.3
 
 ### Kahulugan
 
-Ang pananampalataya ng bawat isa ay naaayon sa kaniyang panloob na kalikasan, inapo ni Bharata. Ang tao ay hinuhubog ng pananampalataya: kung ano ang kaniyang pananampalataya, iyon siya.
+Ang pananampalataya ng bawat isa ay naaayon sa kaniyang panloob na kalikasan, inapo ni Bharata. Ang tao ay binubuo ng pananampalataya: kung ano ang kaniyang pananampalataya, iyon siya.
 
 ### Paliwanag
 
@@ -61,11 +61,11 @@ Sumasamba sa mga diyos ang mga taong sattvic. Sumasamba sa mga yaksha at rakshas
 
 ### Kahulugan
 
-Yaong mga taong nagsasagawa ng nakakikilabot na mga pagtitika na hindi itinakda ng kasulatan, na may kasamang pagkukunwari at kapalaluan, at itinutulak ng lakas ng pagnanasa at pagkakakabit—
+Yaong mga taong nagsasagawa ng nakakikilabot na mga asetikong disiplina na hindi itinakda ng kasulatan, na may kasamang pagkukunwari at kapalaluan, at itinutulak ng lakas ng pagnanasa at pagkakakabit—
 
 ### Paliwanag
 
-Ang mga kinokondenang pagtitika ay mga nakakikilabot na gawaing hindi itinakda ng kasulatan. Ang mga nagsasagawa nito ay itinutulak ng pagkukunwari, kapalaluan, pagnanasa at pagkakakabit. Tinutukoy ni Krishna ang kanilang mga motibo bago ilarawan ang mga epekto nito sa katawan sa kasunod na taludtod. Ibinubukod ang mga gawaing ito mula sa mga pagtitika ng katawan, pananalita at isip na itatakda kasunod bilang wastong disiplina.
+Ang mga kinokondenang asetikong disiplina ay mga nakakikilabot na gawaing hindi itinakda ng kasulatan. Ang mga nagsasagawa nito ay itinutulak ng pagkukunwari, kapalaluan, pagnanasa at pagkakakabit. Tinutukoy ni Krishna ang kanilang mga motibo bago ilarawan ang mga epekto nito sa katawan sa kasunod na taludtod. Ibinubukod ang mga gawaing ito mula sa mga asetikong disiplina ng katawan, pananalita at isip na itatakda kasunod bilang wastong disiplina.
 
 ## 17.6
 
@@ -75,17 +75,17 @@ Na walang-isip na pinahihirapan ang kalipunan ng mga elemento sa loob ng katawan
 
 ### Paliwanag
 
-Pinahihirapan ng gayong mga nagsasagawa ang kalipunan ng mga elemento ng katawan at si Krishna mismo na nananahan sa loob nito. Tinatawag niya silang walang-isip at nagtataglay ng asuric na pasiya. Ang pagkondena ay tumutukoy kapwa sa hindi awtorisadong pagtitika at sa pinsalang dulot nito sa katawan at sa nananahang Panginoon. Kasunod ito ng paglalahad ng pagkukunwari, kapalaluan at pagnanasa na nagtutulak sa kanilang mga gawain.
+Pinahihirapan ng gayong mga nagsasagawa ang kalipunan ng mga elemento ng katawan at si Krishna mismo na nananahan sa loob nito. Tinatawag niya silang walang-isip at nagtataglay ng asuric na pasiya. Ang pagkondena ay tumutukoy kapwa sa hindi awtorisadong asetikong disiplina at sa pinsalang dulot nito sa katawan at sa nananahang Panginoon. Kasunod ito ng paglalahad ng pagkukunwari, kapalaluan at pagnanasa na nagtutulak sa kanilang mga gawain.
 
 ## 17.7
 
 ### Kahulugan
 
-Maging ang pagkaing pinipili ng bawat tao ay tatlong uri, gayundin ang sakripisyo, pagtitika at pagbibigay. Pakinggan mo ang mga pagkakaiba sa mga ito.
+Maging ang pagkaing pinipili ng bawat tao ay tatlong uri, gayundin ang sakripisyo, asetikong disiplina at pagbibigay. Pakinggan mo ang mga pagkakaiba sa mga ito.
 
 ### Paliwanag
 
-Ang pinipiling pagkain, sakripisyo, pagtitika at pagbibigay ay may tig-tatlong anyo na tumutugon sa sattva, rajas at tamas. Ipinapahayag ni Krishna na pag-iibahin niya ang mga ito. Unang tinatalakay ang pagkain, na sinusundan ng tatlong gawaing panrelihiyon. Inuuri ang bawat isa ayon sa mga katangian nito at, kung saan tinukoy, sa motibo at paraan ng pagsasagawa.
+Ang pinipiling pagkain, sakripisyo, asetikong disiplina at pagbibigay ay may tig-tatlong anyo na tumutugon sa sattva, rajas at tamas. Ipinapahayag ni Krishna na pag-iibahin niya ang mga ito. Unang tinatalakay ang pagkain, na sinusundan ng tatlong gawaing panrelihiyon. Inuuri ang bawat isa ayon sa mga katangian nito at, kung saan tinukoy, sa motibo at paraan ng pagsasagawa.
 
 ## 17.8
 
@@ -111,11 +111,11 @@ Pinipili ng mga taong rajasic ang mga pagkaing labis na mapait, maasim, maalat, 
 
 ### Kahulugan
 
-Ang pagkaing matagal nang nakatayo, nawalan ng lasa, nabulok o naging panis, kasama ng tira ng iba at pagkaing marumi sa ritwal, ay mahal sa mga may kalikasang tamasic.
+Ang pagkaing matagal nang naiwan, nawalan ng lasa, nabulok o naging panis, kasama ng tira ng iba at pagkaing marumi sa ritwal, ay mahal sa mga may kalikasang tamasic.
 
 ### Paliwanag
 
-Pinipili ng mga taong tamasic ang pagkaing matagal nang nakatayo, nawalan ng lasa, nabulok o naging panis, gayundin ang mga tira at pagkaing marumi sa ritwal. Tumutukoy ang *ucchishta* sa mga tira ng isang kainan, at ang *amedhya* sa anumang marumi o hindi karapat-dapat sa sakripisyo. Isinasama ni Krishna kapwa ang sirang pagkain at ang mga maruming kategoryang ito sa pag-uuring tamasic.
+Pinipili ng mga taong tamasic ang pagkaing matagal nang naiwan, nawalan ng lasa, nabulok o naging panis, gayundin ang mga tira at pagkaing marumi sa ritwal. Tumutukoy ang *ucchishta* sa mga tira ng isang kainan, at ang *amedhya* sa anumang marumi o hindi karapat-dapat sa sakripisyo. Isinasama ni Krishna kapwa ang sirang pagkain at ang mga maruming kategoryang ito sa pag-uuring tamasic.
 
 ## 17.11
 
@@ -125,7 +125,7 @@ Ang sakripisyong iniaalay ayon sa itinakdang tuntunin, ng mga hindi umaasa ng ga
 
 ### Paliwanag
 
-Sumusunod sa itinakdang tuntunin ang sakripisyong sattvic at iniaalay nang walang pag-asa ng gantimpala. Itinutuon ng nag-aalay ang isip sa tungkuling dapat isagawa ang sakripisyo. Kapwa kailangan ang wastong pagtupad at ang kalayaan mula sa pagnanasa sa bunga nito. Inilalapat ni Krishna ang parehong pagsasama sa mga kasunod na pag-uuri ng pagtitika at pagbibigay.
+Sumusunod sa itinakdang tuntunin ang sakripisyong sattvic at iniaalay nang walang pag-asa ng gantimpala. Itinutuon ng nag-aalay ang isip sa tungkuling dapat isagawa ang sakripisyo. Kapwa kailangan ang wastong pagtupad at ang kalayaan mula sa pagnanasa sa bunga nito. Inilalapat ni Krishna ang parehong pagsasama sa mga kasunod na pag-uuri ng asetikong disiplina at pagbibigay.
 
 ## 17.12
 
@@ -151,67 +151,67 @@ Ang sakripisyong tamasic ay kulang sa itinakdang pamamaraan, pamamahagi ng pagka
 
 ### Kahulugan
 
-Pagpaparangal sa mga diyos, sa mga ipinanganak nang dalawang ulit, sa mga guro at sa mga pantas; kadalisayan, katapatan, brahmacharya at hindi pananakit—ang mga ito ay tinatawag na pagtitika ng katawan.
+Pagpaparangal sa mga diyos, sa mga ipinanganak nang dalawang ulit, sa mga guro at sa mga pantas; kadalisayan, katapatan, brahmacharya at hindi pananakit—ang mga ito ay tinatawag na asetikong disiplina ng katawan.
 
 ### Paliwanag
 
-Kabilang sa pagtitika ng katawan ang pagpaparangal sa mga diyos, sa mga ipinanganak nang dalawang ulit, sa mga guro at sa mga pantas. Tumutukoy ang “ipinanganak nang dalawang ulit” sa mga uring Brahmin, Kshatriya at Vaishya na may karapatan sa Vedikong pagtanggap. Kinukumpleto ng kadalisayan, katapatan, *brahmacharya* o pagpipigil sa sekswalidad, at hindi pananakit ang talaan. Kaya binibigyang-kahulugan ni Krishna ang disiplina ng katawan sa pamamagitan ng pagsamba, paggalang, kalinisan at pagpipigil, bago lumipat sa mga disiplina ng pananalita at isip.
+Kabilang sa asetikong disiplina ng katawan ang pagpaparangal sa mga diyos, sa mga ipinanganak nang dalawang ulit, sa mga guro at sa mga pantas. Tumutukoy ang “ipinanganak nang dalawang ulit” sa mga uring Brahmin, Kshatriya at Vaishya na may karapatan sa ritwal ng pagsisimulang Vediko. Kinukumpleto ng kadalisayan, katapatan, *brahmacharya* o pag-iwas sa pakikipagtalik, at hindi pananakit ang talaan. Kaya binibigyang-kahulugan ni Krishna ang disiplina ng katawan sa pamamagitan ng pagsamba, paggalang, kalinisan at pagpipigil, bago lumipat sa mga disiplina ng pananalita at isip.
 
 ## 17.15
 
 ### Kahulugan
 
-Ang pananalitang hindi nagdudulot ng pagkabagabag, na totoo, kaaya-aya at kapaki-pakinabang, kasama ng palagiang pagbigkas at pag-aaral ng mga sagradong teksto, ay tinatawag na pagtitika ng pananalita.
+Ang pananalitang hindi nagdudulot ng pagkabagabag, na totoo, kaaya-aya at kapaki-pakinabang, kasama ng palagiang pagbigkas at pag-aaral ng mga sagradong teksto, ay tinatawag na asetikong disiplina ng pananalita.
 
 ### Paliwanag
 
-Hinihingi ng pagtitika ng pananalita ang mga salitang hindi nagpapabagabag at totoo, kaaya-aya at kapaki-pakinabang. Kasama rin ang palagiang pagbigkas at pag-aaral ng mga sagradong teksto. Namamahala ang mga kahingiang ito kapwa sa karaniwang pagsasalita at sa panrelihiyong paggamit ng pananalita. Magkasamang binabanggit ni Krishna ang mga ito bilang katumbas sa salita ng mga pagtitika ng katawan na nakatala sa naunang taludtod.
+Hinihingi ng asetikong disiplina ng pananalita ang mga salitang hindi nagpapabagabag at totoo, kaaya-aya at kapaki-pakinabang. Kasama rin ang palagiang pagbigkas at pag-aaral ng mga sagradong teksto. Namamahala ang mga kahingiang ito kapwa sa karaniwang pagsasalita at sa panrelihiyong paggamit ng pananalita. Magkasamang binabanggit ni Krishna ang mga ito bilang katumbas sa salita ng mga asetikong disiplina ng katawan na nakatala sa naunang taludtod.
 
 ## 17.16
 
 ### Kahulugan
 
-Kapanatagan ng isip, kahinahunan, katahimikan, pagpipigil sa sarili at kadalisayan ng layunin—ang mga ito ay tinatawag na pagtitika ng isip.
+Kapanatagan ng isip, kahinahunan, katahimikan, pagpipigil sa sarili at kadalisayan ng layunin—ang mga ito ay tinatawag na asetikong disiplina ng isip.
 
 ### Paliwanag
 
-Binubuo ang pagtitika ng isip ng kapanatagan, kahinahunan, katahimikan, pagpipigil sa sarili at kadalisayan ng layunin. Iniuugnay ng pagsasama ng katahimikan dito ang pagiging mahinahon at pagpipigil sa pag-iisip pati na ang hindi pagsasalita. Kinukumpleto ng mga katangiang ito ang tatlong-bahaging paglalahad ng pagtitika sa pamamagitan ng katawan, pananalita at isip. Inuuri ng kasunod na taludtod ang pagsasagawa nito ayon sa pananampalataya at pagnanasa sa mga bunga.
+Binubuo ang asetikong disiplina ng isip ng kapanatagan, kahinahunan, katahimikan, pagpipigil sa sarili at kadalisayan ng layunin. Iniuugnay ng pagsasama ng katahimikan dito ang pagiging mahinahon at pagpipigil sa pag-iisip pati na ang hindi pagsasalita. Kinukumpleto ng mga katangiang ito ang tatlong-bahaging paglalahad ng asetikong disiplina sa pamamagitan ng katawan, pananalita at isip. Inuuri ng kasunod na taludtod ang pagsasagawa nito ayon sa pananampalataya at pagnanasa sa mga bunga.
 
 ## 17.17
 
 ### Kahulugan
 
-Ang tatlong-bahaging pagtitikang ito, na isinasagawa nang may malalim na pananampalataya ng mga disiplinadong tao na hindi naghahangad ng mga gantimpala nito, ay tinatawag na sattvic.
+Ang tatlong-bahaging asetikong disiplinang ito, na isinasagawa nang may malalim na pananampalataya ng mga disiplinadong tao na hindi naghahangad ng mga gantimpala nito, ay tinatawag na sattvic.
 
 ### Paliwanag
 
-Ang tatlong pagtitika ng katawan, pananalita at isip ay sattvic kapag isinasagawa ng mga disiplinadong tao nang may malalim na pananampalataya at walang pag-asa ng gantimpala. Ang kanilang panloob na motibo ang nagtatakda ng pag-uuring ito kasama ng mga disiplina mismo. Kahalintulad ng paglalahad ang sakripisyong sattvic: wastong isinasagawa ang gawain, habang binibitiwan ang pagnanasa sa mga bunga nito.
+Ang tatlong asetikong disiplina ng katawan, pananalita at isip ay sattvic kapag isinasagawa ng mga disiplinadong tao nang may malalim na pananampalataya at walang pag-asa ng gantimpala. Ang kanilang panloob na motibo ang nagtatakda ng pag-uuring ito kasama ng mga disiplina mismo. Kahalintulad ng paglalahad ang sakripisyong sattvic: wastong isinasagawa ang gawain, habang binibitiwan ang pagnanasa sa mga bunga nito.
 
 ## 17.18
 
 ### Kahulugan
 
-Ang pagtitikang isinasagawa para sa pagkilala, karangalan at pagpipitagan, at nang may pagkukunwari, ay ipinahahayag dito na rajasic: ito ay mabuway at pansamantala.
+Ang asetikong disiplinang isinasagawa para sa pagkilala, karangalan at pagpipitagan, at nang may pagkukunwari, ay ipinahahayag dito na rajasic: ito ay mabuway at pansamantala.
 
 ### Paliwanag
 
-Ang pagtitikang isinasagawa upang makamit ang pagkilala, karangalan o pagpipitagan, o ginagawa nang may pagkukunwari, ay rajasic. Tinatawag ito ni Krishna na mabuway at pansamantala. Ang nilalayong gantimpala ay ang paghanga ng iba, taliwas sa kawalan ng paghahangad ng gantimpala sa pagtitikang sattvic. Nakabatay ang pag-uuri sa mga motibong ito at sa pagpapakitang-tao kung saan isinasagawa ang pagtitika.
+Ang asetikong disiplinang isinasagawa upang makamit ang pagkilala, karangalan o pagpipitagan, o ginagawa nang may pagkukunwari, ay rajasic. Tinatawag ito ni Krishna na mabuway at pansamantala. Ang nilalayong gantimpala ay ang paghanga ng iba, taliwas sa kawalan ng paghahangad ng gantimpala sa asetikong disiplinang sattvic. Nakabatay ang pag-uuri sa mga motibong ito at sa pagpapakitang-tao kung saan isinasagawa ang asetikong disiplina.
 
 ## 17.19
 
 ### Kahulugan
 
-Ang pagtitikang isinasagawa nang may nalinlang na katigasan ng ulo, sa pamamagitan ng pagpapahirap sa sarili o may layuning wasakin ang iba, ay tinatawag na tamasic.
+Ang asetikong disiplinang isinasagawa nang may nalinlang na katigasan ng ulo, sa pamamagitan ng pagpapahirap sa sarili o may layuning wasakin ang iba, ay tinatawag na tamasic.
 
 ### Paliwanag
 
-Isinasagawa ang pagtitikang tamasic sa pamamagitan ng nalinlang na katigasan ng ulo, pagpapahirap sa sarili o layuning wasakin ang iba. Kinokondena ni Krishna kapwa ang pagdurusang ipinapataw sa sarili at ang pagtitikang nakatuon sa pagkawasak ng kaaway. Ipinag-iiba ng mga layuning ito ito mula sa mga itinakdang disiplina ng katawan, pananalita at isip. Ipinaaalala rin nito ang mga nakakikilabot at hindi awtorisadong gawaing kinondena sa simula ng kabanata.
+Isinasagawa ang asetikong disiplinang tamasic sa pamamagitan ng nalinlang na katigasan ng ulo, pagpapahirap sa sarili o layuning wasakin ang iba. Kinokondena ni Krishna kapwa ang pagdurusang ipinapataw sa sarili at ang asetikong disiplinang nakatuon sa pagkawasak ng kaaway. Ipinag-iiba ng mga layuning ito ito mula sa mga itinakdang disiplina ng katawan, pananalita at isip. Ipinaaalala rin nito ang mga nakakikilabot at hindi awtorisadong gawaing kinondena sa simula ng kabanata.
 
 ## 17.20
 
 ### Kahulugan
 
-Ang kaloob na ibinigay nang may kaisipang “dapat itong ibigay,” sa isang taong hindi inaasahan ng anumang kapalit, sa tamang lugar at panahon at sa karapat-dapat na tatanggap, ay itinuturing na sattvic.
+Ang kaloob na ibinigay nang may kaisipang “dapat itong ibigay,” sa isang taong hindi inaasahang magbigay ng anumang kapalit, sa tamang lugar at panahon at sa karapat-dapat na tatanggap, ay itinuturing na sattvic.
 
 ### Paliwanag
 
@@ -221,11 +221,11 @@ Ibinibigay ang kaloob na sattvic dahil dapat itong ibigay, nang walang pag-asa n
 
 ### Kahulugan
 
-Ngunit ang kaloob na ibinigay para sa kabayaran, nang nakatuon sa isang gantimpala, o nang may pag-aatubili, ay itinuturing na rajasic.
+Ngunit ang kaloob na ibinigay para sa kabayaran, nang nakatuon sa isang gantimpala, o nang labag sa kalooban, ay itinuturing na rajasic.
 
 ### Paliwanag
 
-Ibinibigay ang kaloob na rajasic para sa kabayaran, para sa inaasahang gantimpala, o nang may pag-aatubili. Kaya pinananatili ng nagbibigay ang pag-angkin sa kung ano ang ibubunga ng kaloob o nagdaramdam sa pagbibigay nito. Ipinag-iiba ng mga motibong ito ang pagbibigay na rajasic mula sa naunang kaloob na ginawa lamang dahil kinakailangan ang pagbibigay, nang walang pag-asa ng kapalit.
+Ibinibigay ang kaloob na rajasic para sa kabayaran, para sa inaasahang gantimpala, o nang labag sa kalooban. Kaya pinananatili ng nagbibigay ang pag-angkin sa kung ano ang ibubunga ng kaloob o nagdaramdam sa pagbibigay nito. Ipinag-iiba ng mga motibong ito ang pagbibigay na rajasic mula sa naunang kaloob na ginawa lamang dahil kinakailangan ang pagbibigay, nang walang pag-asa ng kapalit.
 
 ## 17.22
 
@@ -245,57 +245,57 @@ Ang Om Tat Sat ay naaalala bilang tatlong-bahaging katawagan ng Brahman. Sa pama
 
 ### Paliwanag
 
-Ang Om Tat Sat ang tatlong-bahaging katawagan ng Brahman. Sinasabi ni Krishna na ang mga brahmin, Veda at sakripisyo ay itinatag sa pamamagitan nito noong sinaunang panahon. Kaya iniuugnay ang katawagan sa pinagmulan at awtoridad ng gawaing Vediko. Pinag-iiba ng mga kasunod na taludtod ang paggamit ng bawat pahayag sa sakripisyo, pagtitika at pagbibigay. [3]
+Ang Om Tat Sat ang tatlong-bahaging katawagan ng Brahman. Sinasabi ni Krishna na ang mga brahmin, Veda at sakripisyo ay itinatag sa pamamagitan nito noong sinaunang panahon. Kaya iniuugnay ang katawagan sa pinagmulan at awtoridad ng gawaing Vediko. Pinag-iiba ng mga kasunod na taludtod ang paggamit ng bawat pahayag sa sakripisyo, asetikong disiplina at pagbibigay. [3]
 
 ## 17.24
 
 ### Kahulugan
 
-Samakatuwid, ang mga itinakdang gawain ng sakripisyo, pagbibigay at pagtitika sa mga nagsasalita tungkol sa Brahman ay laging nagsisimula sa pagbigkas ng “Om.”
+Samakatuwid, ang mga itinakdang gawain ng sakripisyo, pagbibigay at asetikong disiplina sa mga nagsasalita tungkol sa Brahman ay laging nagsisimula sa pagbigkas ng “Om.”
 
 ### Paliwanag
 
-Sinisimulan ng mga nagsasalita tungkol sa Brahman ang mga itinakdang gawain ng sakripisyo, pagbibigay at pagtitika sa pagbigkas ng “Om.” Ipinaliliwanag ni Krishna ang paggamit na ito sa pamamagitan ng naunang pahayag na ang Om Tat Sat ang tatlong-bahaging katawagan ng Brahman. Tinatandaan ng Om ang pagsisimula ng mga gawaing isinasagawa ayon sa itinakdang tuntuning panrelihiyon.
+Sinisimulan ng mga nagsasalita tungkol sa Brahman ang mga itinakdang gawain ng sakripisyo, pagbibigay at asetikong disiplina sa pagbigkas ng “Om.” Ipinaliliwanag ni Krishna ang paggamit na ito sa pamamagitan ng naunang pahayag na ang Om Tat Sat ang tatlong-bahaging katawagan ng Brahman. Nagsisilbing tanda ang Om ng pagsisimula ng mga gawaing isinasagawa ayon sa itinakdang tuntuning panrelihiyon.
 
 ## 17.25
 
 ### Kahulugan
 
-Sa pagbigkas ng “Tat,” at nang hindi naghahangad ng gantimpala, isinasagawa ng mga naghahanap ng paglaya ang mga sakripisyo, pagtitika at kaloob na may iba’t ibang uri.
+Sa pagbigkas ng “Tat,” at nang hindi naghahangad ng gantimpala, isinasagawa ng mga naghahanap ng paglaya ang mga sakripisyo, asetikong disiplina at kaloob na may iba’t ibang uri.
 
 ### Paliwanag
 
-Binibigkas ng mga naghahanap ng paglaya ang “Tat,” na nangangahulugang “Iyon,” habang nagsasagawa ng mga sakripisyo, pagtitika at kaloob nang hindi naghahangad ng mga bunga nito. Itinuturo ng pahayag ang mga gawain sa Brahman sa halip na sa gantimpalang hinahangad ng gumagawa. Iniuugnay nito ang sagradong katawagan sa pagbitiw sa mga bunga na paulit-ulit na hinihingi para sa sattvic na gawaing panrelihiyon.
+Binibigkas ng mga naghahanap ng paglaya ang “Tat,” na nangangahulugang “Iyon,” habang nagsasagawa ng mga sakripisyo, asetikong disiplina at kaloob nang hindi naghahangad ng mga bunga nito. Itinuturo ng pahayag ang mga gawain sa Brahman sa halip na sa gantimpalang hinahangad ng gumagawa. Iniuugnay nito ang sagradong katawagan sa pagbitiw sa mga bunga na paulit-ulit na hinihingi para sa sattvic na gawaing panrelihiyon.
 
 ## 17.26
 
 ### Kahulugan
 
-Ginagamit ang “Sat” sa diwa ng pagiging totoo at kabutihan. Ang salitang “Sat” ay inilalapat din sa isang kapuri-puring gawain, Partha.
+Ginagamit ang “Sat” sa diwa ng pag-iral at kabutihan. Ang salitang “Sat” ay inilalapat din sa isang kapuri-puring gawain, Partha.
 
 ### Paliwanag
 
-Ginagamit ang “Sat” para sa pag-iral o katotohanan, para sa kabutihan at para sa kapuri-puring gawain. Ipinaliliwanag ni Krishna ang salita sa pamamagitan ng magkakaugnay na diwang ito. Ito ang ikatlong pahayag sa katawagang Om Tat Sat, at umaabot din ang paggamit nito sa katangian ng gawaing panrelihiyon. Inilalapat ito ng kasunod na taludtod sa katatagan sa sakripisyo, pagtitika at pagbibigay.
+Ginagamit ang “Sat” para sa pag-iral o katotohanan, para sa kabutihan at para sa kapuri-puring gawain. Ipinaliliwanag ni Krishna ang salita sa pamamagitan ng magkakaugnay na diwang ito. Ito ang ikatlong pahayag sa katawagang Om Tat Sat, at umaabot din ang paggamit nito sa katangian ng gawaing panrelihiyon. Inilalapat ito ng kasunod na taludtod sa katatagan sa sakripisyo, asetikong disiplina at pagbibigay.
 
 ## 17.27
 
 ### Kahulugan
 
-Ang katatagan sa sakripisyo, pagtitika at pagbibigay ay tinatawag ding “Sat,” at ang gawaing isinasagawa para sa layuning iyon ay tinatawag ding “Sat.”
+Ang katatagan sa sakripisyo, asetikong disiplina at pagbibigay ay tinatawag ding “Sat,” at ang gawaing isinasagawa para sa layuning iyon ay tinatawag ding “Sat.”
 
 ### Paliwanag
 
-Tinatawag na Sat ang pananatiling matatag sa sakripisyo, pagtitika at pagbibigay. Binibigyan din ng gayong pangalan ang mga gawaing nakatuon sa layunin nito. Kaya inilalapat ang termino kapwa sa pagpapanatili ng mga gawaing ito at sa mga kilos na naglilingkod sa mga ito. Pinalalawak ni Krishna ang naunang mga diwa ng pag-iral, kabutihan at kapuri-puring asal tungo sa patuloy na pagsasagawa ng tatlong disiplinang panrelihiyon.
+Tinatawag na Sat ang pananatiling matatag sa sakripisyo, asetikong disiplina at pagbibigay. Binibigyan din ng gayong pangalan ang mga gawaing nakatuon sa layunin nito. Kaya inilalapat ang termino kapwa sa pagpapanatili ng mga gawaing ito at sa mga kilos na naglilingkod sa mga ito. Pinalalawak ni Krishna ang naunang mga diwa ng pag-iral, kabutihan at kapuri-puring asal tungo sa patuloy na pagsasagawa ng tatlong disiplinang panrelihiyon.
 
 ## 17.28
 
 ### Kahulugan
 
-Anumang iniaalay, ibinibigay, isinasagawa bilang pagtitika o ginagawa sa iba pang paraan nang walang pananampalataya ay tinatawag na “asat,” Partha. Wala itong halaga sa kabilang buhay o rito.
+Anumang iniaalay, ibinibigay, isinasagawa bilang asetikong disiplina o ginagawa sa iba pang paraan nang walang pananampalataya ay tinatawag na “asat,” Partha. Wala itong halaga sa kabilang buhay o rito.
 
 ### Paliwanag
 
-Tinatawag na asat ang mga alay, kaloob, pagtitika at iba pang gawaing isinasagawa nang walang pananampalataya. Ipinagkakait ni Krishna sa mga ito ang halaga kapwa pagkatapos ng kamatayan at sa buhay na ito. Kaya ang pananampalataya ay kahingian para sa bisa ng mga gawaing ito, kasama ng mga pagtupad at motibong nauna nang pinag-iba. Nagtatapos ang kabanata sa pagpapahayag kung ano ang kinahahantungan ng gawaing panrelihiyon kapag wala ang pananampalatayang iyon.
+Tinatawag na asat ang mga alay, kaloob, asetikong disiplina at iba pang gawaing isinasagawa nang walang pananampalataya. Sinasabi ni Krishna na walang halaga ang mga ito kapwa pagkatapos ng kamatayan at sa buhay na ito. Kaya ang pananampalataya ay kahingian para sa bisa ng mga gawaing ito, kasama ng mga pagtupad at motibong nauna nang pinag-iba. Nagtatapos ang kabanata sa pagpapahayag kung ano ang kinahahantungan ng gawaing panrelihiyon kapag wala ang pananampalatayang iyon.
 
 ## Mga sanggunian
 

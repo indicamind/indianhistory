@@ -31,7 +31,7 @@ Muli nangangako si Krishna ng pinakamataas na kaalaman, na sa pamamagitan nito a
 
 ### Kahulugan
 
-Sa pagkupkop sa kaalamang ito at pagkamit ng pagkakahawig sa aking kalikasan, hindi sila isinisilang sa paglikha at hindi nagdadalamhati sa pagkalusaw.
+Sa pagpapakupkop sa kaalamang ito at pagkamit ng pagkakahawig sa aking kalikasan, hindi sila isinisilang sa paglikha at hindi nagdadalamhati sa pagkalusaw.
 
 ### Paliwanag
 
@@ -211,7 +211,7 @@ Nalalaman ng nakakakita na ang mga katangian ang gumagawa ng mga kilos at ang sa
 
 ### Kahulugan
 
-Sa paglampas sa tatlong katangiang ito na nagbibigay-daan sa katawan, pinalalaya ang sariling may katawan mula sa mga pagdurusa ng pagsilang, kamatayan at katandaan, at naaabot ang kawalang-kamatayan.
+Sa paglampas sa tatlong katangiang ito na pinagmumulan ng katawan, pinalalaya ang sariling may katawan mula sa mga pagdurusa ng pagsilang, kamatayan at katandaan, at naaabot ang kawalang-kamatayan.
 
 ### Paliwanag
 
@@ -251,7 +251,7 @@ Nananatili ang tao na parang walang kinikilingang saksi, hindi nayayanig ng mga 
 
 ### Kahulugan
 
-Ang pantay sa ligaya at sakit, matatag sa sarili, itinuturing ang kimpal ng lupa, bato at ginto nang magkatulad; matatag sa kaaya-aya at di-kaaya-aya, at pantay sa sisi at pansariling papuri—
+Ang pantay sa ligaya at sakit, matatag sa sarili, itinuturing ang kimpal ng lupa, bato at ginto nang magkatulad; matatag sa kaaya-aya at di-kaaya-aya, at pantay sa sisi at papuri sa kaniya—
 
 ### Paliwanag
 
@@ -275,7 +275,7 @@ Sinumang naglilingkod sa akin nang may matatag na debosyon sa pamamagitan ng bha
 
 ### Paliwanag
 
-Ang walang-pag-aalinlangang paglilingkod kay Krishna sa pamamagitan ng debosyon ay nagdadala sa nagsasagawa lampas sa tatlong katangian at ginagawa siyang karapat-dapat sa kalagayan ng Brahman. Ibinibigay ito ni Krishna bilang paraan ng paglampas. Kailangang walang paglihis ang debosyon; ang ipinangakong bunga nito ay ang parehong kalayaan mula sa mga katangian at mortal na pag-iral na inilarawan sa mga naunang taludtod.
+Ang hindi natitinag na paglilingkod kay Krishna sa pamamagitan ng debosyon ay nagdadala sa nagsasagawa lampas sa tatlong katangian at ginagawa siyang karapat-dapat sa kalagayan ng Brahman. Ibinibigay ito ni Krishna bilang paraan ng paglampas. Kailangang walang paglihis ang debosyon; ang ipinangakong bunga nito ay ang parehong kalayaan mula sa mga katangian at mortal na pag-iral na inilarawan sa mga naunang taludtod.
 
 ## 14.27
 
@@ -285,7 +285,7 @@ Sapagkat ako ang saligan ng walang-kamatayan at hindi nasisirang Brahman, ng wal
 
 ### Paliwanag
 
-Ipinapaliwanag ni Krishna kung bakit nakapagdadala lampas sa mga katangian ang debosyon sa kaniya sa pamamagitan ng pagpapakilala sa sarili bilang saligan ng Brahman, kawalang-kamatayan, namamalaging dharma at ganap na kaligayahan. Iniugnay ni Shankara ang saligang ito sa panloob na Sarili na kinikilala bilang kataas-taasang Sarili sa pamamagitan ng kaalaman. Binibigyang-diin ni Ramanuja ang Panginoon bilang batayan ng pinalayang kalagayan at kaligayahan nito, na naaabot sa pamamagitan ng matatag na debosyon at pagkupkop. Parehong ipinapaliwanag ng dalawang pagbasang ito ang pangako ng naunang taludtod sa loob ng kani-kanilang paliwanag sa paglaya. [3]
+Ipinapaliwanag ni Krishna kung bakit nakapagdadala lampas sa mga katangian ang debosyon sa kaniya sa pamamagitan ng pagpapakilala sa sarili bilang saligan ng Brahman, kawalang-kamatayan, namamalaging dharma at ganap na kaligayahan. Iniugnay ni Shankara ang saligang ito sa panloob na Sarili na kinikilala bilang kataas-taasang Sarili sa pamamagitan ng kaalaman. Binibigyang-diin ni Ramanuja ang Panginoon bilang batayan ng pinalayang kalagayan at kaligayahan nito, na naaabot sa pamamagitan ng matatag na debosyon at pagpapakupkop. Parehong ipinapaliwanag ng dalawang pagbasang ito ang pangako ng naunang taludtod sa loob ng kani-kanilang paliwanag sa paglaya. [3]
 
 ## Mga sanggunian
 

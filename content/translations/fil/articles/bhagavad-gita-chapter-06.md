@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 6: pagsasanay sa isip'
 excerpt: >-
-  Orihinal na kahulugan at paliwanag ayon sa konteksto ng lahat ng 47 taludtod tungkol sa pagninilay, katatagan, pantay na pagtingin at debosyon.
+  Orihinal na paglalahad ng kahulugan at paliwanag ayon sa konteksto ng lahat ng 47 taludtod tungkol sa pagninilay, katatagan, pantay na pagtingin at debosyon.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -14,17 +14,17 @@ sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 
 Inilalarawan ni Krishna ang pagbitiw at yoga, pagpipigil sa sarili, paghahanda para sa pagninilay, postura, pagiging katamtaman, at paulit-ulit na pagtuon sa sarili. Nagtanong si Arjuna kung paano mapipigil ang balisang isip at kung ano ang nangyayari sa isang nagsasanay na hindi pa ganap ang yoga. Sumagot si Krishna sa pamamagitan ng paulit-ulit na pagsasanay, kawalan ng pagkahumaling at muling pagsilang sa mabubuting sambahayan, at nagwakas sa pagtawag sa tapat na yogin na deboto sa kaniya bilang ang pinakaganap na nakipag-isa.
 
-Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–4]
+Ang bawat **Kahulugan** ay naglalahad sa Filipino ng saling mula sa tekstong Sanskrit. Ang bawat **Paliwanag** ay sumusunod sa mga pahayag, termino at pangangatwiran ng taludtod. Ibinubukod ang mga tradisyonal na interpretasyong iniuugnay sa mga pinangalanang komentarista kapag nagkakaiba ang mga ito. [1–4]
 
 ## 6.1
 
 ### Kahulugan
 
-Sinabi ng Panginoon: Ang taong gumagawa ng kilos na nararapat gawin nang hindi umaasa sa mga bunga nito ay isang nagbitiw sa mundo at isang yogin; hindi nagiging gayon ang isa sa pamamagitan lamang ng pag-iwan sa sagradong apoy o pagtigil sa gawain.
+Sinabi ng Panginoon: Ang taong gumagawa ng kilos na nararapat gawin nang hindi umaasa sa mga bunga nito ay isang tumatalikod at isang yogin; hindi nagiging gayon ang isa sa pamamagitan lamang ng pag-iwan sa sagradong apoy o pagtigil sa gawain.
 
 ### Paliwanag
 
-Tumutukoy ang sagradong apoy sa mga ritwal na pananagutang kaakibat ng buhay ng isang may-asawang pinuno ng sambahayan. Maaaring magpahiwatig ng panlabas na pagbabago sa kalagayang panrelihiyon ang pag-iwan dito, ngunit ginawang sentro ni Krishna sa paghahambing na ito ang kalayaan mula sa pag-asa sa mga bunga. Ipinagpapatuloy ng taludtod ang salaysay ng Kabanata 5 tungkol sa panloob na pagbitiw tungo sa talakayan ng pagninilay. Naitatatag ang katangian ng pagsasanay sa pamamagitan ng kung ano ang binibitiwan ng tao sa pagnanasa at pagkakakilanlan.
+Tumutukoy ang sagradong apoy sa mga ritwal na pananagutang kaakibat ng buhay ng isang taong may sariling sambahayan. Maaaring magpahiwatig ng panlabas na pagbabago sa kalagayang panrelihiyon ang pag-iwan dito, ngunit ginawang sentro ni Krishna sa paghahambing na ito ang kawalan ng pagsandig sa mga bunga. Ipinagpapatuloy ng taludtod ang salaysay ng Kabanata 5 tungkol sa panloob na pagbitiw tungo sa talakayan ng pagninilay. Naitatatag ang katangian ng pagsasanay sa pamamagitan ng kung ano ang binibitiwan ng tao sa pagnanasa at pagkakakilanlan.
 
 ## 6.2
 
@@ -110,7 +110,7 @@ Nagbibigay si Krishna ng natatanging pagkilala sa taong pantay ang pagkaunawa sa
 
 ### Kahulugan
 
-Dapat patuloy na magsanay ang isang yogin ng pagpipigil sa sarili sa isang liblib na lugar, nag-iisa, na may isip at sariling pinamamahalaan, malaya sa pag-asam at pag-iipon ng ari-arian.
+Dapat patuloy na magsanay ang isang yogin ng pagpipigil sa sarili sa isang liblib na lugar, nag-iisa, na may isip at sariling pinamamahalaan, malaya sa pag-asam at mapag-angking pag-iipon ng ari-arian.
 
 ### Paliwanag
 
@@ -220,7 +220,7 @@ Nagiging tahimik ang isip sa pamamagitan ng yogic na pagpipigil. Nakikita ng nag
 
 ### Kahulugan
 
-Doon nakikilala ng isa ang sukdulang kaligayahan, na nauunawaan ng pag-iisip at lampas sa mga pandama; matatag dito, hindi lumilihis ang isa mula sa katotohanan.
+Doon nakikilala ng isa ang sukdulang kaligayahan, na naaabot ng pagkaunawa at lampas sa mga pandama; matatag dito, hindi lumilihis ang isa mula sa katotohanan.
 
 ### Paliwanag
 
@@ -304,13 +304,13 @@ Ang sariling nakipag-isa sa yoga, na tumitingin saanman nang may pantay na pagti
 
 ### Paliwanag
 
-Nagiging unibersal na ngayon ang saklaw ng mapagnilay na paningin. Nagkakaiba ang mga tradisyonal na interpretasyon tungkol sa metapisika nito: binabasa ni Shankara ang bahaging ito sa pamamagitan ng pagiging iisa ng sarili at Brahman, samantalang binibigyang-diin ni Ramanuja ang esensiyal na pagkakatulad ng mga sarili bukod sa kanilang mga pagkakaibang may katawan. Ang kagyat na pagkilos ay patungo sa pantay na pagtingin sa lahat ng nilalang, na nagpapalawak sa pagkakapantay-pantay na inilarawan sa Kabanata 5. [3]
+Nagiging unibersal na ngayon ang saklaw ng mapagnilay na paningin. Nagkakaiba ang mga tradisyonal na interpretasyon tungkol sa metapisika nito: binabasa ni Shankara ang bahaging ito sa pamamagitan ng pagiging iisa ng sarili at Brahman, samantalang binibigyang-diin ni Ramanuja ang esensiyal na pagkakatulad ng mga sarili bukod sa kanilang mga pagkakaibang may katawan. Ang tuwirang tinutungo ng paglalahad ay ang pantay na pagtingin sa lahat ng nilalang, na nagpapalawak sa pagkakapantay-pantay na inilarawan sa Kabanata 5. [3]
 
 ## 6.30
 
 ### Kahulugan
 
-Ang nakakakita sa akin saanman at nakakakita sa lahat ng bagay sa akin ay hindi kailanman nawawalan ng paningin sa akin, at hindi ako kailanman nawawalan ng paningin sa taong iyon.
+Ang nakakakita sa akin saanman at nakakakita sa lahat ng bagay sa akin ay hindi kailanman nawawala sa paningin niya ako, at hindi kailanman nawawala sa paningin ko ang taong iyon.
 
 ### Paliwanag
 
@@ -454,13 +454,13 @@ Sa pamamagitan ng naunang pagsasanay na iyon, dinadala pasulong ang tao kahit wa
 
 ### Paliwanag
 
-Hinihila ng pagsasanay mula sa naunang buhay ang tao pasulong, kahit hindi sinasadya. Dagdag pa ni Krishna na maging ang naghahanap na nais makilala ang yoga ay lumalampas sa *śabda-brahman*, ang Vedikong salita at ang itinakdang saklaw ng ritwal nito. Kaya dinadala ng naunang pagsasanay ang naghahanap nang lampas sa karaniwang pagkakamit ng ritwal.
+Hinihila ng pagsasanay mula sa naunang buhay ang tao pasulong, kahit hindi niya ito kusang pinipili. Dagdag pa ni Krishna na maging ang naghahanap na nais makilala ang yoga ay lumalampas sa *śabda-brahman*, ang Vedikong salita at ang itinakdang saklaw ng ritwal nito. Kaya dinadala ng naunang pagsasanay ang naghahanap nang lampas sa karaniwang pagkakamit ng ritwal.
 
 ## 6.45
 
 ### Kahulugan
 
-Ngunit ang yogin na nagsisikap nang taimtim, dinalisay mula sa mga pagkakamali at dinala sa kaganapan ng pagkahinog sa pamamagitan ng maraming pagsilang, ay nakararating sa pinakamataas na hantungan.
+Ngunit ang yogin na nagsisikap nang taimtim, dinalisay mula sa mga kapintasan at dinala sa kaganapan ng pagkahinog sa pamamagitan ng maraming pagsilang, ay nakararating sa pinakamataas na hantungan.
 
 ### Paliwanag
 
@@ -470,7 +470,7 @@ Ang yogin na nagsisikap, dinalisay mula sa mga kasalanan at nakamit ang pagkahin
 
 ### Kahulugan
 
-Ang yogin ay mas mataas kaysa sa mga nagsasagawa ng asketikong pagtitiis, itinuturing na mas mataas kaysa sa mga nagtataglay ng kaalaman, at mas mataas kaysa sa mga nagsasagawa ng ritwal na kilos. Kaya maging isang yogin, Arjuna.
+Ang yogin ay mas mataas kaysa sa mga nagsasagawa ng asetikong disiplina, itinuturing na mas mataas kaysa sa mga nagtataglay ng kaalaman, at mas mataas kaysa sa mga nagsasagawa ng ritwal na kilos. Kaya maging isang yogin, Arjuna.
 
 ### Paliwanag
 
@@ -488,10 +488,10 @@ Nagwawakas ang kabanata sa pagbibigay sa pinakamataas na paglalarawan nito ng is
 
 ## Mga sanggunian
 
-1. **Bhagavad Gita, Kabanata 6, sangguniang Sanskrit.** Ang ipinapakitang Devanagari at ang nilikhang IAST nito ay sumusunod sa transkripsiyon ng klasikong Sanskrit sa koleksiyong `gita/gita`, na nakatakda sa rebisyong `c6fce39595445768876ddbb8d1268a9c935e1d2b`, kasama ang mga lokal na pagwawasto sa transkripsiyon na itinala ng mambabasang ito. Hindi kinukuha ang makabagong mga salin at komentaryo mula sa pinagmulan. [Nakatakdang sangguniang Sanskrit](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Kabanata 6, sangguniang Sanskrit.** Ang ipinapakitang Devanagari at ang nilikhang IAST nito ay sumusunod sa transkripsiyon ng klasikong Sanskrit sa koleksiyong `gita/gita`, na nakatakda sa rebisyong `c6fce39595445768876ddbb8d1268a9c935e1d2b`, kasama ang mga lokal na pagwawasto sa transkripsiyon na itinala ng kasangkapang ito sa pagbabasa. Hindi kinukuha ang makabagong mga salin at komentaryo mula sa pinagmulan. [Nakatakdang sangguniang Sanskrit](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tomo VIII (1882), Kabanata VI.** Paghahambing sa pampublikong dominyo para sa pagkakasunod-sunod at terminolohiya ng kabanata. Ang mga kahulugan at paliwanag dito ay orihinal na sulatin batay sa ipinapakitang Sanskrit, sa halip na muling paglikha ng salin ni Telang. [Kabanata VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
 3. **Shankara at Ramanuja, mga komentaryong Sanskrit sa Bhagavad Gita 6.29.** Tumutukoy ang paghahambing sa hindi dalawahang pagbasa ng sarili at Brahman at sa pagbasang nakasentro sa esensiyal na pagkakatulad ng mga sarili sa kabila ng mga pagkakaibang may katawan. [Mga tradisyonal na komentaryo sa 6.29](https://www.bhagavadgita.eu/en/?p=3487).
 
-4. **Mga tradisyonal na komentaryong Sanskrit sa Bhagavad Gita 6.46.** Ipinaliliwanag nina Shankara, Ramanuja at iba pang mga komentarista ang mga anyo ng kaalaman, asketikong pagtitiis at kilos na inihahambing sa yoga sa taludtod na ito. [Mga komentaryo sa 6.46](https://www.bhagavadgita.eu/en/?p=3522).
+4. **Mga tradisyonal na komentaryong Sanskrit sa Bhagavad Gita 6.46.** Ipinaliliwanag nina Shankara, Ramanuja at iba pang mga komentarista ang mga anyo ng kaalaman, asetikong disiplina at kilos na inihahambing sa yoga sa taludtod na ito. [Mga komentaryo sa 6.46](https://www.bhagavadgita.eu/en/?p=3522).

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 8: pag-alaala at ang hindi nasisira'
 excerpt: >-
-  Mga orihinal na kahulugan at paliwanag para sa lahat ng 28 taludtod tungkol sa
+  Mga orihinal na paglalahad ng kahulugan at paliwanag para sa lahat ng 28 taludtod tungkol sa
   sarili, kamatayan, mga siklo ng sansinukob at ang pinakamataas na hantungan.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
@@ -31,7 +31,7 @@ Itinatanong ni Arjuna ang mga kahulugan ng mga terminong ipinakilala sa dulo ng 
 
 ### Kahulugan
 
-Sino ang panginoon ng pag-aalay dito sa katawang ito, at paano siya naroroon, Madhusudana? Paano ka makikilala sa pagpanaw ng mga may disiplinadong sarili?
+Sino ang panginoon ng pag-aalay dito sa katawang ito, at paano siya naroroon, Madhusudana? Paano ka makikilala ng mga taong disiplinado ang sarili sa oras ng kanilang pagpanaw?
 
 ### Paliwanag
 
@@ -125,7 +125,7 @@ Maikli kong ipaliliwanag ang hindi nasisirang hantungang iyon na ipinahahayag ng
 
 ### Paliwanag
 
-Ipinahahayag ni Krishna ang hindi nasisirang hantungang ipinagbubunyi ng mga nakakikilala sa Veda at pinapasok ng mga masisigasig na asetiko na malaya sa pagkakakapit. Ito rin ang hantungang dahilan kung bakit nagsasagawa ang mga tao ng *brahmacarya*, selibasiya at disiplinadong banal na pamumuhay. Pinag-uugnay ng iisang hantungan ang mga paglalarawang ito ng pagkatuto at pagsasanay. Tinutukoy ng mga sumusunod na taludtod ang pagpigil sa mga pandama, pagtuon, pagdirekta ng hininga ng buhay at pagbigkas ng Om.
+Ipinahahayag ni Krishna ang hindi nasisirang hantungang ipinahahayag ng mga nakakikilala sa Veda at pinapasok ng mga masisigasig na asetiko na malaya sa pagkakakapit. Ito rin ang hantungang dahilan kung bakit nagsasagawa ang mga tao ng *brahmacarya*, pag-iwas sa pakikipagtalik at disiplinadong banal na pamumuhay. Pinag-uugnay ng iisang hantungan ang mga paglalarawang ito ng pagkatuto at pagsasanay. Tinutukoy ng mga sumusunod na taludtod ang pagpigil sa mga pandama, pagtuon, pagdirekta ng hininga ng buhay at pagbigkas ng Om.
 
 ## 8.12
 
@@ -141,7 +141,7 @@ Isinasara ng nagsasanay ang mga tarangkahan ng pandama, ikinukulong ang isip sa 
 
 ### Kahulugan
 
-Habang binibigkas ang Om, ang nag-iisang pantig na siyang Brahman, at naaalala ako, sinumang pumapanaw habang nililisan ang katawan ay nakaaabot sa pinakamataas na hantungan.
+Habang binibigkas ang Om, na may iisang pantig at siyang Brahman, at naaalala ako, sinumang pumapanaw habang nililisan ang katawan ay nakaaabot sa pinakamataas na hantungan.
 
 ### Paliwanag
 
@@ -291,11 +291,11 @@ Pinapawi ng kaalaman sa dalawang landas ang pagkalinlang ng yogin tungkol sa pag
 
 ### Kahulugan
 
-Sa pagkaalam nito, nilalampasan ng yogin ang lahat ng mabubuting bungang ipinangako sa pamamagitan ng mga Veda, pag-aalay, pagpapakasakit at pagbibigay, at naaabot ang kataas-taasang, sinaunang kalagayan.
+Sa pagkaalam nito, nilalampasan ng yogin ang lahat ng mabubuting bungang ipinangako sa pamamagitan ng mga Veda, pag-aalay, asetikong disiplina at pagbibigay, at naaabot ang kataas-taasang, primordiyal na kalagayan.
 
 ### Paliwanag
 
-Nagtatapos ang kabanata sa paglalagay ng hantungan nito lampas sa mga partikular na gantimpala ng mga iginagalang na gawaing panrelihiyon. Maaaring magbunga ng kabutihan ang pag-aaral ng Veda, pag-aalay, pagpapakasakit at pagbibigay, ngunit ibinubukod ang mga bungang iyon mula sa pinakamataas na kalagayan. Tinatapos ng taludtod ang galaw na sinimulan ng mga pagpapakahulugan ni Arjuna: ang pag-unawa kay Krishna, sa gawa at sa hindi nasisira ay nilalayon upang baguhin ang hantungan ng naghahanap, sa halip na palakihin lamang ang baon ng mga kapakinabangang hinahanap sa loob ng paulit-ulit na pag-iral.
+Nagtatapos ang kabanata sa paglalagay ng hantungan nito lampas sa mga partikular na gantimpala ng mga iginagalang na gawaing panrelihiyon. Maaaring magbunga ng kabutihan ang pag-aaral ng Veda, pag-aalay, asetikong disiplina at pagbibigay, ngunit ibinubukod ang mga bungang iyon mula sa pinakamataas na kalagayan. Tinatapos ng taludtod ang galaw na sinimulan ng mga pagpapakahulugan ni Arjuna: ang pag-unawa kay Krishna, sa gawa at sa hindi nasisira ay nilalayon upang baguhin ang hantungan ng naghahanap, sa halip na palakihin lamang ang baon ng mga kapakinabangang hinahanap sa loob ng paulit-ulit na pag-iral.
 
 ## Mga sanggunian
 

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Kabanata 9: ang turo sa kaibuturan ng debosyon'
 excerpt: >-
-  Orihinal na mga kahulugan at paliwanag para sa lahat ng 34 taludtod tungkol sa
+  Orihinal na mga paglalahad ng kahulugan at paliwanag para sa lahat ng 34 taludtod tungkol sa
   banal na presensya, pag-aalay, kanlungan at saklaw ng debosyon.
 scriptureChapterFor: bhagavad-gita
 chapter: 9
@@ -21,21 +21,21 @@ Ang bawat **Kahulugan** ay naglalahad ng Sanskrit sa Filipino. Ang bawat **Paliw
 
 ### Kahulugan
 
-Sinabi ni Krishna: Sa iyo, na malaya sa hinanakit, ipapaliwanag ko ang pinakalihim na kaalamang ito kasama ng natupad na pag-unawa. Sa pagkaalam nito, mapapalaya ka mula sa nakakapinsala.
+Sinabi ni Krishna: Sa iyo, na malaya sa hinanakit, ipapaliwanag ko ang pinakalihim na kaalamang ito kasama ng pag-unawang mula sa tuwirang karanasan. Sa pagkaalam nito, mapapalaya ka mula sa nakakapinsala.
 
 ### Paliwanag
 
-Tinawag ni Krishna si Arjuna na *anasūyu*, isang taong walang mapanirang paghahanap ng mali. Sa kaniya niya ituturo ang pinakalihim na kaalaman kasama ng natupad na pag-unawa nito. Ang pagkaalam nito ay nagdudulot ng kalayaan mula sa *aśubha*, kasamaan o yaong nakakapinsala. Ipinahayag ng pangako ang bunga ng turo bago inilarawan ni Krishna ang kataasan, kadalisayan at di-nasisirang katangian nito sa susunod na taludtod.
+Tinawag ni Krishna si Arjuna na *anasūyu*, isang taong walang mapanirang paghahanap ng mali. Sa kaniya niya ituturo ang pinakalihim na kaalaman kasama ng pag-unawang mula sa tuwirang karanasan nito. Ang pagkaalam nito ay nagdudulot ng kalayaan mula sa *aśubha*, kasamaan o yaong nakakapinsala. Ipinahayag ng pangako ang bunga ng turo bago inilarawan ni Krishna ang kataasan, kadalisayan at di-nasisirang katangian nito sa susunod na taludtod.
 
 ## 9.2
 
 ### Kahulugan
 
-Ito ay maharlikang kaalaman, isang maharlikang lihim, ang pinakamataas na tagapagpadalisay: tuwirang maisasakatuparan, naaayon sa dharma, napakadaling isagawa at hindi nasisira.
+Ito ay maharlikang kaalaman, isang maharlikang lihim, ang pinakamataas na tagapagpadalisay: tuwirang matatanto, naaayon sa dharma, napakadaling isagawa at hindi nasisira.
 
 ### Paliwanag
 
-Pinupuri ng sunod-sunod na paglalarawan ang kapwa katayuan ng turo at ang pagiging madaling abutin nito. Ang “maharlika” ay nagpapahayag ng pangingibabaw sa mga uri ng kaalaman at lihim. Ang tuwirang pagsasakatuparan at kadalian ng pagsasagawa ay nagbabadya ng mga karaniwang alay at pang-araw-araw na gawain na inilalarawan sa dakong huli ng kabanata. Ang di-nasisirang katangian nito ay sumasagot din sa paghahambing sa mga may-hangganang gantimpala: ang turo ay tungkol sa ugnayan kay Krishna na ang kaganapan ay inilalahad bilang pangmatagalan.
+Pinupuri ng sunod-sunod na paglalarawan ang kapwa katayuan ng turo at ang pagiging madaling abutin nito. Ang “maharlika” ay nagpapahayag ng pangingibabaw sa mga uri ng kaalaman at lihim. Ang tuwirang pagkatanto at kadalian ng pagsasagawa ay nagbabadya ng mga karaniwang alay at pang-araw-araw na gawain na inilalarawan sa dakong huli ng kabanata. Ang di-nasisirang katangian nito ay sumasagot din sa paghahambing sa mga may-hangganang gantimpala: ang turo ay tungkol sa ugnayan kay Krishna na ang kaganapan ay inilalahad bilang pangmatagalan.
 
 ## 9.3
 
@@ -91,11 +91,11 @@ Ipinagpapatuloy ng kabanata ang kosmikong pag-uulit na inilarawan sa Kabanata 8,
 
 ### Kahulugan
 
-Sa pamumuno sa sarili kong kalikasan, ipinapadala kong muli nang paulit-ulit ang buong karamihang ito ng mga nilalang, na walang lakas sa ilalim ng kapangyarihan ng kalikasan.
+Sa pamumuno sa sarili kong kalikasan, ipinapadala kong muli nang paulit-ulit ang buong karamihang ito ng mga nilalang, na walang sariling kapangyarihan sa ilalim ng kapangyarihan ng kalikasan.
 
 ### Paliwanag
 
-Pinamumunuan ni Krishna ang sarili niyang *prakṛti* at paulit-ulit na ipinapadala ang buong karamihan ng mga nilalang. Ang mga nilalang na iyon ay *avaśa*, walang lakas, sa ilalim ng kapangyarihan ng kalikasan. Pinag-iiba ng taludtod ang Panginoong namumuno sa kalikasan mula sa mga nilalang na napapailalim dito. Ang paulit-ulit nilang pagpapakita ay kaniyang gawa, na isinasagawa sa pamamagitan ng kalikasang tinatawag niyang kaniya.
+Pinamumunuan ni Krishna ang sarili niyang *prakṛti* at paulit-ulit na ipinapadala ang buong karamihan ng mga nilalang. Ang mga nilalang na iyon ay *avaśa*, walang sariling kapangyarihan, sa ilalim ng kapangyarihan ng kalikasan. Pinag-iiba ng taludtod ang Panginoong namumuno sa kalikasan mula sa mga nilalang na napapailalim dito. Ang paulit-ulit nilang pagpapakita ay kaniyang gawa, na isinasagawa sa pamamagitan ng kalikasang tinatawag niyang kaniya.
 
 ## 9.9
 
@@ -185,7 +185,7 @@ Ako ang ama, ina, tagapagtustos at lolo ng daigdig na ito; ako ang dapat malaman
 
 ### Paliwanag
 
-Itinutumbas ni Krishna ang kaniyang sarili sa ama, ina, tagapagtustos at lolo ng daigdig, na nagbibigay ng kapwa tuwiran at pinagmulang bukal ng buhay. Siya rin ang pakay ng kaalaman, ang tagapagpadalisay at ang banal na Om. Kasama sa iisang pahayag ang mga Vedang Rig, Sama at Yajur. Ang pinagmulan, suporta, pagpapadalisay at kapahayagang Vediko ay pawang itinutumbas sa kaniya.
+Itinutumbas ni Krishna ang kaniyang sarili sa ama, ina, tagapagtustos at lolo ng daigdig, na nagbibigay ng kapwa tuwirang pinagmumulan at mga ninunong pinagmulan ng buhay. Siya rin ang pakay ng kaalaman, ang tagapagpadalisay at ang banal na Om. Kasama sa iisang pahayag ang mga Vedang Rig, Sama at Yajur. Ang pinagmulan, suporta, pagpapadalisay at kapahayagang Vediko ay pawang itinutumbas sa kaniya.
 
 ## 9.18
 
@@ -235,7 +235,7 @@ Yaong mga nagninilay sa akin lamang at sumasamba sa akin, na laging matatag sa k
 
 ### Paliwanag
 
-Ang *yoga-kṣema* ay nangangahulugang pagkakamit at pangangalaga: ang pagkuha ng kulang at pag-iingat sa nakamit na. Sinabi ni Krishna na siya mismo ang nagdadala ng pangangalagang ito para sa mga patuloy na nagninilay at sumasamba sa kaniya lamang. Ibinigay ang pangako sa mga bukod-tanging nakatalaga. Sumusunod ito sa salaysay ng mga makalangit na gantimpalang nauubos at nangangailangan ng pagbalik sa mortal na pag-iral.
+Ang *yoga-kṣema* ay nangangahulugang pagkakamit at pangangalaga: ang pagkuha ng kulang at pag-iingat sa nakamit na. Sinabi ni Krishna na siya mismo ang nagdadala ng pangangalagang ito para sa mga patuloy na nagninilay at sumasamba sa kaniya lamang. Ibinigay ang pangako sa mga nakatalaga sa kaniya lamang. Sumusunod ito sa salaysay ng mga makalangit na gantimpalang nauubos at nangangailangan ng pagbalik sa mortal na pag-iral.
 
 ## 9.23
 
@@ -275,17 +275,17 @@ Sinumang mag-alay sa akin ng isang dahon, isang bulaklak, isang bunga o tubig na
 
 ### Paliwanag
 
-Tinatanggap ni Krishna ang isang dahon, bulaklak, bunga o tubig kapag inialay ito nang may debosyon ng isang taong disiplinado at tapat. Lumilitaw ang *bhakti* sa paglalarawan ng kapwa gawa at nagbibigay nito. Ang *aśnāmi* ay literal na nangangahulugang “kinakain ko” o “nakikibahagi ako,” na naglalarawan sa pagtanggap niya sa alay. Payak ang mga pinangalanang bagay, samantalang ang debosyon at kalagayan ng nagbibigay ang nagpapatibay sa paghahandog ng mga ito.
+Tinatanggap ni Krishna ang isang dahon, bulaklak, bunga o tubig kapag inialay ito nang may debosyon ng isang taong disiplinado at tapat. Lumilitaw ang *bhakti* sa paglalarawan ng kapwa gawa at nagbibigay nito. Ang *aśnāmi* ay literal na nangangahulugang “kinakain ko” o “nakikibahagi ako,” na naglalarawan sa pagtanggap niya sa alay. Payak ang mga pinangalanang bagay, samantalang ang debosyon at kalagayan ng nagbibigay ang mga kondisyon sa paghahandog ng mga ito.
 
 ## 9.27
 
 ### Kahulugan
 
-Anuman ang gawin mo, anuman ang kainin mo, anuman ang ialay mo sa sakripisyo, anuman ang ibigay mo at anumang pagtitika ang isagawa mo, anak ni Kunti, gawin mo ito bilang alay sa akin.
+Anuman ang gawin mo, anuman ang kainin mo, anuman ang ialay mo sa sakripisyo, anuman ang ibigay mo at anumang asetikong disiplina ang isagawa mo, anak ni Kunti, gawin mo ito bilang alay sa akin.
 
 ### Paliwanag
 
-Bawat gawa ay dapat gawing alay kay Krishna. Sinasaklaw ng tagubilin ang pagkain at karaniwang gawain gayundin ang sakripisyo, pagbibigay at pagtitika. Pinalalawak ng paulit-ulit na “anuman” ang pagtatalaga sa lahat ng gawang ito. Si Krishna ang tatanggap ng mga ito, at inilalahad ng susunod na taludtod ang bunga: paglaya mula sa nakagagapos na mabuti at di-mabuting bunga ng gawa.
+Bawat gawa ay dapat gawing alay kay Krishna. Sinasaklaw ng tagubilin ang pagkain at karaniwang gawain gayundin ang sakripisyo, pagbibigay at asetikong disiplina. Pinalalawak ng paulit-ulit na “anuman” ang pagtatalaga sa lahat ng gawang ito. Si Krishna ang tatanggap ng mga ito, at inilalahad ng susunod na taludtod ang bunga: paglaya mula sa nakagagapos na mabuti at di-mabuting bunga ng gawa.
 
 ## 9.28
 
@@ -301,11 +301,11 @@ Ang pag-aalay ng bawat gawa kay Krishna ay nagpapalaya kay Arjuna mula sa mga ga
 
 ### Kahulugan
 
-Pantay ako sa lahat ng nilalang; walang kinamumuhian o natatanging minamahal sa akin. Gayunman, yaong mga sumasamba sa akin nang may debosyon ay nasa akin, at ako rin ay nasa kanila.
+Pantay ako sa lahat ng nilalang; wala akong kinamumuhian o natatanging minamahal. Gayunman, yaong mga sumasamba sa akin nang may debosyon ay nasa akin, at ako rin ay nasa kanila.
 
 ### Paliwanag
 
-Ipinahahayag ni Krishna na pantay siya sa lahat ng nilalang, na walang kinamumuhian o minamahal sa kaniya. Pagkatapos ay sinabi niyang yaong mga sumasamba sa kaniya nang may debosyon ay nananahan sa kaniya at nananahan siya sa kanila. Magkasamang nakatayo ang dalawang pahayag: pagkapantay sa mga nilalang at magkatuwang na pananahanan kasama ng mga deboto. Inilalarawan ng huli ang natatanging ugnayang naitatatag sa pamamagitan ng kanilang pagsamba.
+Ipinahahayag ni Krishna na pantay siya sa lahat ng nilalang, na wala siyang kinamumuhian o minamahal. Pagkatapos ay sinabi niyang yaong mga sumasamba sa kaniya nang may debosyon ay nananahan sa kaniya at nananahan siya sa kanila. Magkasamang nakatayo ang dalawang pahayag: pagkapantay sa mga nilalang at magkatuwang na pananahanan kasama ng mga deboto. Inilalarawan ng huli ang natatanging ugnayang naitatatag sa pamamagitan ng kanilang pagsamba.
 
 ## 9.30
 
@@ -315,17 +315,17 @@ Kahit ang isang taong may napakasamang asal ay sumamba sa akin nang may di-nahah
 
 ### Paliwanag
 
-Maging ang isang taong may napakasamang asal ay dapat ituring na mabuti kung ang taong iyon ay sumasamba kay Krishna nang may di-nahahating debosyon. Ang ibinigay na dahilan ay na naituon nang tama ang pasya. Inilalagay ni Krishna ang mapagpasyang bigat na ito sa bukod-tanging pagsamba sa kaniya. Idinaragdag ng susunod na taludtod na ang gayong deboto ay agad na nagiging matuwid at nakakamit ang pangmatagalang kapayapaan.
+Maging ang isang taong may napakasamang asal ay dapat ituring na mabuti kung ang taong iyon ay sumasamba kay Krishna nang may di-nahahating debosyon. Ang ibinigay na dahilan ay na naituon nang tama ang pasya. Inilalagay ni Krishna ang mapagpasyang bigat na ito sa pagsamba sa kaniya lamang. Idinaragdag ng susunod na taludtod na di magtatagal, ang gayong deboto ay nagiging matuwid at nakakamit ang pangmatagalang kapayapaan.
 
 ## 9.31
 
 ### Kahulugan
 
-Ang taong iyon ay agad na nagiging matatag sa dharma at nakaaabot sa nagtatagal na kapayapaan. Ipahayag mo nang may pananalig, anak ni Kunti: hindi napapahamak ang aking deboto.
+Di magtatagal, ang taong iyon ay nagiging matatag sa dharma at nakaaabot sa nagtatagal na kapayapaan. Ipahayag mo nang may pananalig, anak ni Kunti: hindi napapahamak ang aking deboto.
 
 ### Paliwanag
 
-Ang debotong katatapos lamang ilarawan ay agad na nagiging matuwid at nakaaabot sa nagtatagal na kapayapaan. Pagkatapos ay iniutos ni Krishna kay Arjuna na ipahayag na hindi napapahamak ang kaniyang deboto. Pinagsasama ng dalawang taludtod ang hatol na ang isang bukod-tanging nakatalagang nagkakasala ay dapat ituring na mabuti at ang pangako ng kasunod na katuwiran, kapayapaan at pag-iingat. Ibinigay ang katiyakan bilang salita ni Krishna sa kaniyang deboto.
+Di magtatagal, ang debotong katatapos lamang ilarawan ay nagiging matuwid at nakaaabot sa nagtatagal na kapayapaan. Pagkatapos ay iniutos ni Krishna kay Arjuna na ipahayag na hindi napapahamak ang kaniyang deboto. Pinagsasama ng dalawang taludtod ang hatol na ang isang nagkakasalang nakatalaga lamang kay Krishna ay dapat ituring na mabuti at ang pangako ng kasunod na katuwiran, kapayapaan at pag-iingat. Ibinigay ang katiyakan bilang salita ni Krishna sa kaniyang deboto.
 
 ## 9.32
 

@@ -91,7 +91,7 @@
     },
     "manuscriptsChecked": 594,
     "versePairsChecked": 23133,
-    "inventorySha256": "f3f989fb4cc25c50bcd5e03942ea9edaa785596cf6287c69361e2910b59c575b",
+    "inventorySha256": "c79cb7c15166e3c96b4ce8911e436dfbab0f6d52938ce55fb879e500c379d227",
     "problems": []
   },
   "reviewed": [
@@ -2895,7 +2895,7 @@
       "editions": 34,
       "chapters": 18,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 108,
+      "reviewedFingerprintMatches": 115,
       "provesSemanticFidelity": false
     },
     "unitTests": {
@@ -2941,7 +2941,8 @@
         "corrected Tamil search terms at 5.14, 9.33, 17.4, 17.28 and 18.66",
         "corrected 11.37 first-creator title search in Hindi, Bengali, Filipino, Tamil, Telugu and Marathi",
         "corrected Telugu search terms at 3.35, 5.14, 8.11, 9.3, 9.5, 9.33, 12.9, 15.8, 16.23, 17.20, 17.28, 18.62 and 18.69",
-        "corrected Marathi search terms at 2.7, 5.14, 8.11, 8.17, 9.1, 9.5, 10.12, 10.17, 12.9, 13.31, 14.23, 15.8, 16.23, 17.14, 17.28, 18.16, 18.37, 18.49, 18.62 and 18.69"
+        "corrected Marathi search terms at 2.7, 5.14, 8.11, 8.17, 9.1, 9.5, 10.12, 10.17, 12.9, 13.31, 14.23, 15.8, 16.23, 17.14, 17.28, 18.16, 18.37, 18.49, 18.62 and 18.69",
+        "corrected Urdu search terms at 2.20, 4.27, 5.14, 6.46, 7.12 and 7.30"
       ],
       "method": "actual scripture and scripture-search services using local built assets; no installed-browser claim",
       "provesSemanticFidelity": false
@@ -2953,7 +2954,7 @@
     "reviewedVersePairs": 4516,
     "remainingVersePairs": 18617
   },
-  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
+  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 115-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu and Marathi, plus Urdu Chapters 1–7. The remaining 479 manuscripts in 27 language editions remain pending, starting with Urdu Chapter 8.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

@@ -91,7 +91,7 @@
     },
     "manuscriptsChecked": 594,
     "versePairsChecked": 23133,
-    "inventorySha256": "0e5ea2fa254e45b0be764e5c83f782cd935f933d7410fb342def6f83e270390e",
+    "inventorySha256": "f3f989fb4cc25c50bcd5e03942ea9edaa785596cf6287c69361e2910b59c575b",
     "problems": []
   },
   "reviewed": [
@@ -1680,6 +1680,168 @@
       ]
     },
     {
+      "language": "mr",
+      "chapter": 12,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+      "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+      "translationFile": "content/translations/mr/articles/bhagavad-gita-chapter-12.md",
+      "translationSha256": "2d7f5b0536b1387d7248164ea683526fc2d307c515786e67bc2ee4fbb3672526",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, introduction, all 20 complete Meaning/Explanation pairs and all Sources against approved English. Preserved both commentators’ differing identification of the unmanifest, all-goal negations, the conditional practice sequence, surrender and self-restraint, both interpretations of the 12.12 hierarchy, every devotee quality and mutual directions of distress, and all dear/exceedingly-dear degrees.",
+        "Corrected: repeated practice explicitly in introduction and 12.9, contrast rather than contradiction (12.5), death-bound rather than death-like existence (12.7), seeking/striving rather than merely wishing (12.9), highest priority without equating action itself with the highest goal (12.10), elation rather than ordinary joy and resentment (12.15), demands, capability, impartiality and all undertakings (12.16), exultation (12.17), silence rather than peacefulness (12.19), and life-giving in Meaning while retaining nectar-like in Explanation (12.20). English, Sanskrit, named differences and exact citations/URLs preserved."
+      ]
+    },
+    {
+      "language": "mr",
+      "chapter": 13,
+      "versePairs": 35,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+      "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+      "translationFile": "content/translations/mr/articles/bhagavad-gita-chapter-13.md",
+      "translationSha256": "276be5afb46882d9d3c1bf5d6bbe0047047c03e09df76fec9d5356a9a0b450aa",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, full introduction including the numbering note, every one of the 35 Meaning/Explanation pairs and all Sources against approved English. Preserved 13.1 local opening question and the one-lower external numbering, Shankara/Ramanuja differences at 13.3 and 13.23, alternative anadimat param readings, distinct field/knower roles, supreme-state eligibility rather than automatic attainment, birth causes, non-agency, unstained self, and space/sun comparisons.",
+        "Restored mental faculties rather than dispositions (13.4/34), sacred hymns rather than metres (13.5), bodily aggregate and sustaining resolve (13.7), patience rather than forgiveness, knowledge of reality rather than merely philosophy and its preparatory role (13.12), the scope of alternative grammatical readings, acting/perceiving rather than acquiring acts, manifestation, absorption rather than only destruction (13.17), state rather than emotional bhava, effects rather than activities (13.21), explicit discriminating knowledge, they too beyond death, conscious principle rather than theory, the one reality rather than a single location (13.31), and liberation from nature’s bond. English, Sanskrit, all numbers, names, identifiers and exact citations/URLs unchanged."
+      ]
+    },
+    {
+      "language": "mr",
+      "chapter": 14,
+      "versePairs": 27,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+      "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+      "translationFile": "content/translations/mr/articles/bhagavad-gita-chapter-14.md",
+      "translationSha256": "c07d4b6f67a38722db61702bf43bd1d782423bb6a73aa0c87ccd243dd2a5c73f",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, introduction, all 27 complete Meaning/Explanation pairs and full Sources against approved English. Preserved likeness rather than identity at 14.2, seed/womb roles, binding through sattvic happiness and knowledge as well as rajas/tamas, every death/rebirth result and ranked destination, gunas as sole agents, non-hatred/non-longing, Brahman-state eligibility rather than immediate attainment, and both commentators’ foundation-of-Brahman readings.",
+        "Clarified passion as intense desire rather than Marathi anger, delusion rather than enchantment, knowing the highest reality rather than an incomplete highest-knowing phrase, Krishna’s state, aversion, impartiality, being unshaken by rather than steady because of the gunas (14.23), personal praise received rather than self-praise, all self-driven undertakings rather than only selfish commencements (14.25), and unwavering devotion without shifting to a sexual or exclusively devoted sense (14.26/27). English, Sanskrit, names, qualifiers and exact reference URLs retained."
+      ]
+    },
+    {
+      "language": "mr",
+      "chapter": 15,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+      "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+      "translationFile": "content/translations/mr/articles/bhagavad-gita-chapter-15.md",
+      "translationSha256": "2d294a77c87fb5c7472344ac9a01f8e2eed25cb8b9d02d779b757f31616996ea",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, introduction, all 20 Meaning/Explanation pairs and all five Sources directly against approved English. Preserved the inverted tree, cutting then seeking refuge, non-return, the living self as eternal portion with both commentators’ interpretations, the mind as sixth sense and transfer between bodies, divine nourishment/digestion with four food categories, memory/knowledge and loss, all different kshara/akshara readings and Krishna above both.",
+        "Restored enduring rather than necessarily eternal tree/principle/experiencer, undeluded rather than merely wise (15.5), clarified the mind-as-sixth construction, scent sources rather than the wind’s source (15.8), sensory faculties rather than taste/odour objects and experience rather than only enjoyment (15.9), failure to perceive without adding inability, unprepared rather than immature selves (15.11), plant sap ownership (15.13), loss rather than mere absence, distinction without implying conflict, and the supreme person sustaining worlds with a complete grammatical object (15.17). English, Sanskrit, qualifiers and exact reference URLs preserved."
+      ]
+    },
+    {
+      "language": "mr",
+      "chapter": 16,
+      "versePairs": 24,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+      "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+      "translationFile": "content/translations/mr/articles/bhagavad-gita-chapter-16.md",
+      "translationSha256": "8f31a8f964c8421d32a1eeb7f5bb36327e94875d20b872d9116007cfd918aa78",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, introduction, all 24 full Meaning/Explanation pairs and complete Sources against approved English. Preserved both dispositions and every quality, the asuric godless-world account as their claim, direct sexual-union causation, all quoted wealth/killing/sacrifice boasts, hell, Krishna’s repeated punishment, ever-lower rebirth, the three gates and scriptural authority. Retained the explicit destroy-the-self statement at 16.21 while correcting lost-in-self at 16.9 rather than imposing metaphysical consistency.",
+        "Restored generosity, restless frivolity, resolve rather than courage (16.3), endowment rather than splendour, explicit sexual union, lost selves rather than literally destroyed souls and harmful people in the 16.9 Meaning, false convictions rather than stubborn demands, pride/intoxication without replacing them with madness, bewilderment, proper observance rather than a scientific-sounding shastriya term, resentment rather than envy, and the 16.23 denial of all desired outcomes without adding active divine withholding. Corrected the final ought-to-act construction. English, Sanskrit, all literal claims, numerical quantities, identifiers and source URLs unchanged."
+      ]
+    },
+    {
+      "language": "mr",
+      "chapter": 17,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+      "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+      "translationFile": "content/translations/mr/articles/bhagavad-gita-chapter-17.md",
+      "translationSha256": "d2373c5b84fb51d10d8839c6066e447b6e8eb69d189e8a202c992aa109cdf248",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, introduction, all 28 full Meaning/Explanation pairs and every source note against approved English. Preserved three faith types and inward disposition, all worship objects, bodily harm including Krishna, each food/sacrifice/austerity/gift classification and its qualifiers, Brahmin/Kshatriya/Vaishya initiation eligibility, no-return-expectation giver/recipient roles, both Om Tat Sat origin and usage, and the explicit no-worth-here-or-hereafter conclusion without reversing its negation.",
+        "Restored discipline in the title, objects of worship without restricting them to deities, departed spirits rather than corpses, bodily elements rather than an ambiguous host of ghosts (17.6), nourishing/sustaining rather than oily food (17.8), pain/distress rather than grief (17.9), stale food and ritual impurity (17.10), sexual continence rather than general sense-restraint (17.14), serenity rather than cheerfulness, deep rather than highest faith (17.17), recognition/honour/reverence, resentment rather than mere regret in grudging giving (17.21), and established rather than created in 17.23. English, Sanskrit, citation markers, metadata identifiers and exact source URLs retained."
+      ]
+    },
+    {
+      "language": "mr",
+      "chapter": 18,
+      "versePairs": 78,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+      "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+      "translationFile": "content/translations/mr/articles/bhagavad-gita-chapter-18.md",
+      "translationSha256": "9d970ee64629be3262839c7133d43fb888e7c25314f3c96282d70c16faa8f9f2",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, introduction, all 78 complete Meaning/Explanation pairs and every source note against approved English. Preserved separate renunciation/relinquishment definitions, all five causes, both three-component action groupings, every guna classification, the literal killing-without-bondage claim and Shankara/Ramanuja readings of agency, their differing self-identity and all-dharmas readings, all four varnas and their assigned duties, eligibility versus establishment in Brahman, devotion/knowledge/entry sequence, grace, nature-compelled battle alongside deliberate choice, all four transmission restrictions, Arjuna’s explicit reversal and Sanjaya’s final conviction.",
+        "Restored considered judgement rather than good opinion; clarity; conclusive analysis; divine factor and efforts; five-component causation rather than five kinds; isolated rather than pure self and uncultivated rather than impure understanding (18.16); egoistic claiming; the three-component impulse/constitution; each of three forms; identity rather than an imposed unity question; sound reasoning; attraction rather than anger; injuriousness rather than violence alone; boasting, malice, elation and perseverance; danger/security rather than fear/fearlessness; and self-understanding’s clarity.",
+        "Restored continuing rather than eternal tamasic delusion, patience, realised knowledge without an added theory-only qualification, cattle tending rather than cow protection or all livestock, imperfect performance rather than an intrinsically qualityless dharma, all undertakings, freedom from action rather than an actionless state, culmination, perseverance, domineering power and possessiveness, established/clear/serene self, sustained attention, abiding state, unambiguous Krishna/Arjuna recipients in 18.65, no service dearer rather than none equally dear (18.69), fortune and steadfast right policy. English, Sanskrit, all numerical quantities, factual qualifiers, named readings and exact URLs preserved."
+      ]
+    },
+    {
       "language": "ta",
       "chapter": 1,
       "versePairs": 47,
@@ -2532,12 +2694,12 @@
     }
   ],
   "nextReview": {
-    "language": "mr",
-    "chapter": 12,
+    "language": "ur",
+    "chapter": 1,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "12.1 through final verse",
+      "1.1 through final verse",
       "Sources"
     ]
   },
@@ -2570,7 +2732,7 @@
       "editions": 34,
       "chapters": 18,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 101,
+      "reviewedFingerprintMatches": 108,
       "provesSemanticFidelity": false
     },
     "unitTests": {
@@ -2616,19 +2778,19 @@
         "corrected Tamil search terms at 5.14, 9.33, 17.4, 17.28 and 18.66",
         "corrected 11.37 first-creator title search in Hindi, Bengali, Filipino, Tamil, Telugu and Marathi",
         "corrected Telugu search terms at 3.35, 5.14, 8.11, 9.3, 9.5, 9.33, 12.9, 15.8, 16.23, 17.20, 17.28, 18.62 and 18.69",
-        "corrected Marathi search terms at 2.7, 5.14, 8.11, 8.17, 9.1, 9.5, 10.12 and 10.17"
+        "corrected Marathi search terms at 2.7, 5.14, 8.11, 8.17, 9.1, 9.5, 10.12, 10.17, 12.9, 13.31, 14.23, 15.8, 16.23, 17.14, 17.28, 18.16, 18.37, 18.49, 18.62 and 18.69"
       ],
       "method": "actual scripture and scripture-search services using local built assets; no installed-browser claim",
       "provesSemanticFidelity": false
     }
   },
   "completion": {
-    "reviewedManuscripts": 101,
-    "remainingManuscripts": 493,
-    "reviewedVersePairs": 3974,
-    "remainingVersePairs": 19159
+    "reviewedManuscripts": 108,
+    "remainingManuscripts": 486,
+    "reviewedVersePairs": 4206,
+    "remainingVersePairs": 18927
   },
-  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 101-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil and Telugu, plus Marathi Chapters 1–11. Marathi Chapters 12–18 and the other 27 languages remain pending.",
+  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 108-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu and Marathi. The other 27 languages remain pending, starting with Urdu Chapter 1.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

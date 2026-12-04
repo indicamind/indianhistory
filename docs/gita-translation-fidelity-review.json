@@ -1107,6 +1107,144 @@
       ]
     },
     {
+      "language": "gu",
+      "chapter": 6,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+      "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+      "translationFile": "content/translations/gu/articles/bhagavad-gita-chapter-06.md",
+      "translationSha256": "3d5802a0ffe8a8a2e34722121cf32f9838dfcd7e9626592e53d1b07b3aa92db2",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, complete introduction, all 47 complete Meaning/Explanation pairs and all four Sources directly against approved English. Revalidated both original fingerprints from the queued introduction/6.1–12 reading before relying on it. Preserved self/self friend-enemy roles, every equality class, solitude, seat layers and height, exact posture/gaze, eating/sleeping extremes and moderation, the lamp’s continued light, all return-the-mind/any-object qualifiers, established in Meaning versus becoming Brahman in Explanation at 6.27, reciprocal sight of Krishna, both rebirth households with relative rarity, accumulated understanding across death and the highest-devotee ranking.",
+        "Restored repeated rather than merely continuous concentration in the introduction, explicit devotion to Krishna, dependence on fruits rather than hope of fruits, sacred fire, intention rather than desire in the sankalpa gloss, faculties rather than unspecified powers, possessions rather than merely hoarding, clean rather than sacred place, both mind and senses in the faculty summary, explicit sexual continence, clarified rather than purified understanding, essential likeness rather than potentially equality in the Ramanuja account, insufficient perseverance rather than effort alone, bewilderment rather than fascination, worlds rather than people, involuntary rather than effortless progress, and explicitly scriptural learning in Shankara’s 6.46 reading. English, original Sanskrit, names, dates, identifiers, citations and exact URLs retained, including the source’s chatper-vi URL spelling."
+      ]
+    },
+    {
+      "language": "gu",
+      "chapter": 7,
+      "versePairs": 30,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+      "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+      "translationFile": "content/translations/gu/articles/bhagavad-gita-chapter-07.md",
+      "translationSha256": "11edcf86a2fde8e6efb49ceb1f0e282b59ae261b71d49290022a0a3efa26e32f",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, full introduction, all 30 complete Meaning/Explanation pairs and all Sources directly against approved English. Preserved both perhaps/rarity qualifiers, every lower/higher-nature constituent and self-identification, living principle and creation/dissolution roles, gem/thread support, dharma-qualified desire, the four devotees and knower ranking, differing unity/distinction interpretations, Krishna as giver of other-deity faith/results, finite rewards and distinct destinations, all-time/all-beings knowledge and every Chapter 8 technical term.",
+        "Restored knowledge about Krishna rather than his own knowledge, the approved-English source note, cosmic dissolution rather than destruction alone, manly rather than merely purposeful vigour, pure rather than sacred fragrance, and 7.12 sourcehood and non-exhaustive dependence without suggesting Krishna has an origin containing the conditions. Clarified delusion rather than fascination, contrast rather than contradiction, refuge in him alone without adding only-those-cross, the seeker’s object, enduring rather than necessarily permanent distinction, aversion rather than hatred, full reality of the self and all three domains, and knowing Krishna rather than Krishna’s own knowledge at 7.30. English, original Sanskrit, source hashes, names, citations and exact URLs retained."
+      ]
+    },
+    {
+      "language": "gu",
+      "chapter": 8,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+      "translationFile": "content/translations/gu/articles/bhagavad-gita-chapter-08.md",
+      "translationSha256": "3ba7f9628a055bf7a05bfde2a67b166c8fb08229ad7af413df5a3db6315d7803",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, complete introduction, all 28 full Meaning/Explanation pairs and all Sources directly against approved English. Preserved every technical definition, remembrance at death linked to lifelong habitual contemplation, simultaneous remembering/fighting, complete/exclusive concentration, precise vital-breath placements, differing mad-bhava relations, Brahma versus Brahman, a thousand complete four-age cycles for both day and night, the two unmanifest realities, helpless repeated manifestation, devotion, every bright/dark-course component, return versus non-return and the full hierarchy beyond meritorious religious rewards.",
+        "Restored the approved-English source note, sending forth rather than only producing, embodied becoming, inward faculties, the mind rather than possibly the person as the subject of going nowhere else, ancient rather than necessarily eternal seer, clear eyebrow wording, explicit sexual continence, a single syllable rather than letter, worlds rather than people and return rather than generic repetition at 8.16, graded cosmic range, contrast rather than contradiction, enduring paths without imposing eternity, and delusion rather than fascination. English, original Sanskrit, source hashes, names, numbers, citations and exact URLs retained."
+      ]
+    },
+    {
+      "language": "gu",
+      "chapter": 9,
+      "versePairs": 34,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+      "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+      "translationFile": "content/translations/gu/articles/bhagavad-gita-chapter-09.md",
+      "translationSha256": "768e4b045fb59917b45cb45275c213286bcd3329c1ad1c112ff5288e0958f919",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read title, excerpt, tags, entire introduction, all 34 complete Meaning/Explanation pairs and complete Sources directly against approved English. Preserved the paired 9.4–5 assertions without harmonising them, sourcehood and non-binding action, all forms of worship and their different destinations, every sacrifice constituent, conditional acceptance of simple offerings, every-act dedication, impartiality and reciprocal indwelling, exclusive worship by a wrongdoer, ensuing righteousness and preservation, the complete ranked 9.32–33 social list and the distinct Shankara/Shridhara groupings, and all four final commands.",
+        "Corrected preceding-versus-following references in 9.13, 9.16 and 9.33; restored greater assurance of reaching the same highest destination rather than quantitatively attaining more at 9.33. Distinguished disciplined sincerity from purity at 9.26, enduring fulfilment/peace from necessarily eternal duration, immediate ancestry from temporal immediacy, and immortality from ambiguous nectar wording. Made healing/sacrificial plant, revealed Vedic knowledge, Krishna as the sacrifice recipient, the self joined to renunciation yoga, and specially dear explicit. Removed a so-called-nature implication and retained ongoing natural becoming. English, original Sanskrit, metadata identifiers, source hashes, citations and all exact source links unchanged."
+      ]
+    },
+    {
+      "language": "gu",
+      "chapter": 10,
+      "versePairs": 42,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+      "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+      "translationFile": "content/translations/gu/articles/bhagavad-gita-chapter-10.md",
+      "translationSha256": "82910fe55fd7c85b3cd93abd21ca09f45f9075c860814c2ff86b19e37f149287",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, the full introduction, all 42 complete Meaning/Explanation pairs and every Source against approved English. Preserved all named figures, each class/member relationship, complete paired lists of virtues and opposed conditions, ancient-four/Manu grouping alternatives and both attributed commentators, Krishna's own self-knowledge, partial selective description versus inexhaustibility, divine buddhi-yoga, every being's dependence, gambling/deception and punishment without softening, coordinate compounds, feminine personifications, and single-portion support of the entire world.",
+        "Restored worlds rather than people, patience rather than forgiveness in 10.4, and the interpretively open four ancient ones rather than prescribing sages in 10.6 Meaning. Restored highest purifier as an action, cosmic rather than global scope, differentiated rather than discriminatory examples, precise lunar-mansion terminology, Om as one syllable and recitation rather than remembrance, procreation as Kandarpa's generative function and the qualified nature of 7.11 recognition, restraining others rather than personal self-restraint, inspired poets and authority's disciplinary rod. English and original Sanskrit unchanged; exact names, identifiers, numbers, source hashes, citations and URLs retained."
+      ]
+    },
+    {
+      "language": "gu",
+      "chapter": 11,
+      "versePairs": 55,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+      "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+      "translationFile": "content/translations/gu/articles/bhagavad-gita-chapter-11.md",
+      "translationSha256": "4f6879f10eda0490c1c6c10f6c56342411a4c012806123d6dd22c07cf154cd95",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read title, excerpt, tags, the full introduction, all 55 complete Meaning/Explanation pairs and all Sources against approved English. Preserved the granted divine eye, all named divine hosts and bodily parts, conditional thousand-sun likeness, multiplicity within unity, every location, the terror and both battlefield sides, broken heads, river and moth comparisons, world-devouring Time, warriors already killed by Krishna and Arjuna's explicit killing command, all apologies and three forgiving relationships, four-armed versus gentle human sequence without harmonising, excluded ritual means, all three acts enabled by devotion, and all five final conditions.",
+        "Confirmed 11.37 Meaning already identifies Krishna as the first creator; corrected Explanation's separate-first-creator comparison to Krishna himself as first creator and greater than Brahma. Restored worlds rather than people throughout cosmic passages; corrected the excerpt's mistaken implication that Arjuna returns in a gentler form and made Krishna the agent of the already-accomplished killing. Restored sourcehood, lord Brahma, unfailing rather than merely imperishable guardianship, heat-drinking ancestors, trembling, steadiness and composure, heads crushed into pieces, ancient rather than necessarily eternal Person, the direction of the outside-viewpoint impossibility, resting rather than only sleeping, prostration and worshipful Lord, Vedic study and present possibility of knowing/seeing/entering Krishna. English, original Sanskrit, exact IDs, names, numbers, source hashes, citations and source URLs retained."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -3227,11 +3365,11 @@
   ],
   "nextReview": {
     "language": "gu",
-    "chapter": 6,
+    "chapter": 12,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "6.1 through final verse",
+      "12.1 through final verse",
       "Sources"
     ]
   },
@@ -3319,12 +3457,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 131,
-    "remainingManuscripts": 463,
-    "reviewedVersePairs": 5140,
-    "remainingVersePairs": 17993
+    "reviewedManuscripts": 137,
+    "remainingManuscripts": 457,
+    "reviewedVersePairs": 5376,
+    "remainingVersePairs": 17757
   },
-  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 131-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi and Urdu, plus Gujarati Chapters 1–5. The remaining 463 manuscripts in 26 language editions remain pending, starting with Gujarati Chapter 6.",
+  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -3336,10 +3474,10 @@
         "ta",
         "te",
         "mr",
-        "ur"
+        "ur",
+        "gu"
       ],
       "remainingLanguages": [
-        "gu",
         "kn",
         "ml",
         "pa",

@@ -91,7 +91,7 @@
     },
     "manuscriptsChecked": 594,
     "versePairsChecked": 23133,
-    "inventorySha256": "a500a40a78baf636e13170752cf22c9e6aaab9e2d8305f8423a6e1cd39d38021",
+    "inventorySha256": "2a67ab579accd52cdda17948fb81c1b4a6a282c25f95d6e508006d43dd826d3d",
     "problems": []
   },
   "reviewed": [
@@ -4117,7 +4117,7 @@
       "editions": 34,
       "chapters": 18,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 162,
+      "reviewedFingerprintMatches": 168,
       "provesSemanticFidelity": false
     },
     "unitTests": {
@@ -4166,7 +4166,8 @@
         "corrected Marathi search terms at 2.7, 5.14, 8.11, 8.17, 9.1, 9.5, 10.12, 10.17, 12.9, 13.31, 14.23, 15.8, 16.23, 17.14, 17.28, 18.16, 18.37, 18.49, 18.62 and 18.69",
         "corrected Urdu search terms at 2.20, 4.27, 5.14, 6.46, 7.12, 7.30, 8.11, 9.6, 9.8, 10.2, 11.54, 12.20, 13.20, 14.25, 15.19, 16.9, 17.8, 17.13, 18.37, 18.49, 18.54 and 18.69",
         "corrected Gujarati search terms at 1.44, 2.7, 2.10, 2.47, 2.50, 3.10, 3.22, 3.35, 4.21, 4.24, 4.33, 5.7, 5.11, 5.14, 5.24, 5.25, 5.27, 5.29, 6.14, 6.21, 6.37, 6.41, 6.44, 6.46, 7.12, 7.29, 8.13, 8.16, 9.13, 9.26, 9.33, 10.4, 10.6, 10.25, 10.29, 11.23, 11.40, 11.54, 12.9, 12.20, 13.3, 13.7, 13.34, 14.2, 14.14, 14.25, 15.9, 15.19, 16.3, 16.10, 16.19, 17.8, 17.14, 17.15, 17.28, 18.30, 18.37, 18.39, 18.44, 18.49, 18.62, 18.69 and 18.78",
-        "corrected Kannada search terms at 1.17, 1.42, 1.44, 2.7, 2.16, 2.32, 2.34, 2.45, 2.49, 2.50, 2.65, 2.66, 3.10, 3.24, 3.35, 3.38, 4.13, 4.21, 4.24, 4.27, 4.33, 5.7, 5.14, 5.18, 5.21, 5.24, 6.14, 6.27, 6.35, 6.41, 7.1, 7.12, 7.18, 7.30, 8.8, 8.11, 8.13, 8.16, 8.26, 9.3, 9.24, 9.33, 10.6, 10.12, 10.17, 10.28, 10.38, 11.17, 11.24, 11.54, 11.55, 12.2, 12.8, 12.9, 13.7, 13.22, 13.29, 14.6, 14.7, 14.23, 15.1, 15.7, 15.9, 15.19, 16.2, 16.3, 16.23, 17.8, 17.14, 17.20, 17.28, 18.16, 18.26, 18.30, 18.37, 18.44, 18.49, 18.54, 18.61, 18.62, 18.69 and 18.78"
+        "corrected Kannada search terms at 1.17, 1.42, 1.44, 2.7, 2.16, 2.32, 2.34, 2.45, 2.49, 2.50, 2.65, 2.66, 3.10, 3.24, 3.35, 3.38, 4.13, 4.21, 4.24, 4.27, 4.33, 5.7, 5.14, 5.18, 5.21, 5.24, 6.14, 6.27, 6.35, 6.41, 7.1, 7.12, 7.18, 7.30, 8.8, 8.11, 8.13, 8.16, 8.26, 9.3, 9.24, 9.33, 10.6, 10.12, 10.17, 10.28, 10.38, 11.17, 11.24, 11.54, 11.55, 12.2, 12.8, 12.9, 13.7, 13.22, 13.29, 14.6, 14.7, 14.23, 15.1, 15.7, 15.9, 15.19, 16.2, 16.3, 16.23, 17.8, 17.14, 17.20, 17.28, 18.16, 18.26, 18.30, 18.37, 18.44, 18.49, 18.54, 18.61, 18.62, 18.69 and 18.78",
+        "corrected Malayalam search terms at 1.25, 1.44, 2.7, 2.16, 2.32, 2.38, 2.45, 2.50, 2.55, 2.65, 2.66, 3.13, 3.27, 3.31, 3.35, 3.38, 4.13, 4.21, 4.24, 4.27, 5.14, 5.21, 5.24, 6.14, 6.19, 6.29, 6.31, 6.41 and 6.46"
       ],
       "method": "actual scripture and scripture-search services using local built assets; no installed-browser claim",
       "provesSemanticFidelity": false
@@ -4178,7 +4179,7 @@
     "reviewedVersePairs": 6589,
     "remainingVersePairs": 16544
   },
-  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
+  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 168-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati and Kannada, plus Malayalam Chapters 1–6. The remaining 426 manuscripts in 24 language editions remain pending, starting with Malayalam Chapter 7.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

@@ -2286,7 +2286,7 @@
       "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
       "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
       "translationFile": "content/translations/ml/articles/bhagavad-gita-chapter-02.md",
-      "translationSha256": "00d86aa34fd758d69211f10b083a4bee6cd5003ed2f7b1cb5b524187d92128eb",
+      "translationSha256": "ff5ee5399b507c0775205c682b2d95a3886509502bbf524623f4c18447029ce6",
       "reviewedParts": [
         "title",
         "excerpt",
@@ -2298,7 +2298,8 @@
       ],
       "findings": [
         "Read metadata and full introduction plus the first 36 full Meaning/Explanation pairs in the preceding queued comparison, whose exact English and target full-file SHA256 fingerprints matched at the start of this turn; then read full 2.37–72 and all three complete Sources directly against approved English. Preserved unmanliness/impotence, materially motivated teachers, exact temporal negations and both Shankara/Ramanuja readings, the self/body and birth/death arguments, every explicit fighting command and both rewards, kshatriya duty, sin for refusal, lasting dishonour, all fruit/inaction instructions and ritual critiques, merit as well as wrongdoing, sense withdrawal together with disciplined engagement, all desire/anger/memory/understanding links and Brahman liberation.",
-        "Restored the English-source note, explicit faintheartedness, steady rather than brave, enduring-being qualifier, contrast rather than contradiction, unborn/enduring and worn-out-clothes distinctions, unsought rather than undesired battle, honour, engagement rather than only readiness, clarity/acquisition/preservation/self-establishment, appropriation of results, possessions, the subject of desire-abandonment as the described person rather than Krishna, higher reality, confused memory rather than loss in Meaning, tranquillity and clear mind rather than ambiguous grace/cheerfulness, sustained contemplation rather than imagination and possessive/egoistic claims. English, original Sanskrit, names, identifiers, citations and exact source URLs retained."
+        "Restored the English-source note, explicit faintheartedness, steady rather than brave, enduring-being qualifier, contrast rather than contradiction, unborn/enduring and worn-out-clothes distinctions, unsought rather than undesired battle, honour, engagement rather than only readiness, clarity/acquisition/preservation/self-establishment, appropriation of results, possessions, the subject of desire-abandonment as the described person rather than Krishna, higher reality, confused memory rather than loss in Meaning, tranquillity and clear mind rather than ambiguous grace/cheerfulness, sustained contemplation rather than imagination and possessive/egoistic claims. English, original Sanskrit, names, identifiers, citations and exact source URLs retained.",
+        "Corrected the Malayalam inflected forms mananavumilla, mananamillathavanu, mananamo and mananamillathe when replacing imagination with contemplation; the verse and explanatory dependence chain retain the same approved-English meaning."
       ]
     },
     {
@@ -2368,6 +2369,29 @@
       "findings": [
         "Read metadata, full introduction, all 29 full Meaning/Explanation pairs and both complete Sources directly against approved English. Preserved karma-yoga’s stated superiority with common fulfilment, real continued activity and non-doership, the self as self of all beings already correct at 5.7, all bodily functions and senses themselves, all nine body gates, the lord’s three denied creations, nature’s activity, all knowledge/no-return qualifications, the exact Brahmin/cow/elephant/dog/dog-cooker list and social ranking, and all equanimity/rebirth assertions.",
         "Preserved established in Brahman in 5.24 Meaning versus becoming Brahman in Explanation already correct, all diminished faults and welfare conditions, striving renunciants, eyebrow gaze and both nostril breaths, always-liberated conditions and Krishna as recipient/enjoyer/Lord/friend. Restored continual renunciation, grammatical inward purity, bodily grasping, possessiveness, conditioned nature, good action distinct from merit, contrast, the cycle of becoming, enduring happiness distinct from imperishable in Explanation and detachment from external contacts rather than absence of contacts. English, original Sanskrit, names, identifiers, citations and exact source URLs retained."
+      ]
+    },
+    {
+      "language": "ml",
+      "chapter": 6,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+      "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+      "translationFile": "content/translations/ml/articles/bhagavad-gita-chapter-06.md",
+      "translationSha256": "20e17bbec8ef0a91336975ad6e628d6af6e18ed7686fc4486a2b3619d631cd83",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Read metadata, complete introduction, all 47 full Meaning/Explanation pairs and all four complete Sources directly against approved English. Preserved both self roles and faculties, action/stillness sequence, realised understanding, all nine equality classes, solitude/possessions versus possessive accumulation, exact seat layers and height, body/head/neck alignment and nose-tip gaze, moderation in every activity, all mind departures and objects, the lamp’s continuing illumination, established versus becoming Brahman already correct at 6.27, mutual sight already correct, Shankara identity versus Ramanuja essential likeness, both rebirth alternatives and rarity, insufficient perseverance already correct, worlds rather than people already correct, involuntary earlier practice already correct, many births and both commentator readings of knowledge at 6.46.",
+        "Restore explicit Krishna-directed devotion and abode, a clean rather than ambiguous pure place, explicit sexual continence, flickering flame rather than physical movement of the lamp, essential likeness in both verse and Source note, long ages rather than merely long time in Meaning, sacred-text learning rather than ambiguous science study and transcription distinct from transliteration in Sources. English, original Sanskrit, names, identifiers, citations and exact URLs retained, including chatper-vi."
       ]
     },
     {
@@ -4056,11 +4080,11 @@
   ],
   "nextReview": {
     "language": "ml",
-    "chapter": 6,
+    "chapter": 7,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "6.1 through final verse",
+      "7.1 through final verse",
       "Sources"
     ]
   },
@@ -4149,10 +4173,10 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 167,
-    "remainingManuscripts": 427,
-    "reviewedVersePairs": 6542,
-    "remainingVersePairs": 16591
+    "reviewedManuscripts": 168,
+    "remainingManuscripts": 426,
+    "reviewedVersePairs": 6589,
+    "remainingVersePairs": 16544
   },
   "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
   "pendingReviewFocus": [

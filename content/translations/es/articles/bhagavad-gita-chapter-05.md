@@ -15,7 +15,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna pregunta si es mejor la renuncia o el yoga de la acción. Krishna elogia ambos, pero declara superior el karma-yoga y luego explica la renuncia, la no agencia y la liberación respecto a los frutos de la acción. El capítulo describe la visión ecuánime, el abandono del deleite en los placeres sensoriales y la liberación en Brahman. Concluye con Krishna identificándose como el disfrutador del sacrificio y la austeridad, Señor de todos los mundos y amigo de todos los seres.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales con nombre propio se distinguen cuando difieren. [1–2]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–2]
 
 ## 5.1
 
@@ -45,7 +45,7 @@ Reconoce como renunciante continuo a la persona que ni odia ni anhela. Libre de 
 
 ### Explicación
 
-La renuncia se identifica ahora mediante la relación de la persona con la atracción y la aversión. La descripción hace posible reconocer el desapego dentro de una vida activa. Una persona ya no tiene que organizar su conducta en torno a asegurar lo agradable y excluir lo desagradable. Esta libertad respecto a los impulsos opuestos proporciona la base interior para afirmar que la acción disciplinada puede conducir hacia el mismo bien supremo.
+La renuncia se identifica ahora mediante la relación de la persona con la atracción y la aversión. La descripción hace posible reconocer la renuncia dentro de una vida activa. Una persona ya no tiene que organizar su conducta en torno a asegurar lo agradable y excluir lo desagradable. Esta libertad respecto a los impulsos opuestos proporciona la base interior para afirmar que la acción disciplinada puede conducir hacia el mismo bien supremo.
 
 ## 5.4
 
@@ -81,11 +81,11 @@ La renuncia es difícil de alcanzar sin el yoga. El contemplativo establecido en
 
 ### Significado
 
-Quien está unido al yoga, purificado interiormente, dueño de sí y señor de los sentidos, cuyo yo es el yo de todos los seres, permanece sin mancha aun mientras actúa.
+Quien está unido al yoga, purificado interiormente, dueño de sí y señor de los sentidos, cuyo sí mismo es el sí mismo de todos los seres, permanece sin mancha aun mientras actúa.
 
 ### Explicación
 
-El yogui está purificado, es dueño de sí y señor de los sentidos. El verso describe además el yo de esta persona como el yo de todos los seres. Incluso mientras actúa, tal persona no queda manchada por la acción. Estas cualidades establecen la condición en la que la acción continúa sin atar a quien la realiza.
+El yogui está purificado, es dueño de sí y señor de los sentidos. El verso describe además el sí mismo de esta persona como el sí mismo de todos los seres. Incluso mientras actúa, tal persona no queda manchada por la acción. Estas cualidades establecen la condición en la que la acción continúa sin atar a quien la realiza.
 
 ## 5.8
 
@@ -95,7 +95,7 @@ Un conocedor disciplinado de la realidad debe comprender: «No hago nada en abso
 
 ### Explicación
 
-El conocedor comprende «no hago nada en absoluto» mientras continúan las actividades corporales enumeradas. Ver, oír, comer, caminar, dormir y respirar no convierten al yo en su agente. La frase continúa en 5.9 con la explicación de que los sentidos operan entre sus objetos.
+El conocedor comprende «no hago nada en absoluto» mientras continúan las actividades corporales enumeradas. Ver, oír, comer, caminar, dormir y respirar no convierten al sí mismo en su agente. La frase continúa en 5.9 con la explicación de que los sentidos operan entre sus objetos.
 
 ## 5.9
 
@@ -105,7 +105,7 @@ Incluso mientras habla, suelta, toma, abre y cierra los ojos, el conocedor compr
 
 ### Explicación
 
-Hablar, excretar, asir y abrir o cerrar los ojos completan la lista iniciada en 5.8. El conocedor comprende estas funciones como la operación de los sentidos entre sus objetos. La afirmación concierne a la no agencia del yo durante la actividad corporal continua.
+Hablar, excretar, asir y abrir o cerrar los ojos completan la lista iniciada en 5.8. El conocedor comprende estas funciones como la operación de los sentidos entre sus objetos. La afirmación concierne a la no agencia del sí mismo durante la actividad corporal continua.
 
 ## 5.10
 
@@ -121,7 +121,7 @@ La imagen del loto muestra el contacto sin adherencia. La hoja permanece en su e
 
 ### Significado
 
-Los yoguis actúan mediante el cuerpo, la mente, el entendimiento y los sentidos mismos, abandonando el apego, para la purificación del yo.
+Los yoguis actúan mediante el cuerpo, la mente, el entendimiento y los sentidos mismos, abandonando el apego, para la purificación del sí mismo.
 
 ### Explicación
 
@@ -145,7 +145,7 @@ Renunciando mentalmente a todas las acciones, el ser encarnado dueño de sí hab
 
 ### Explicación
 
-La ciudad de nueve puertas es el cuerpo: dos ojos, dos oídos, dos fosas nasales, la boca y los dos orificios inferiores. El yo encarnado dueño de sí habita allí felizmente tras renunciar mentalmente a todas las acciones. Ni actúa ni hace actuar.
+La ciudad de nueve puertas es el cuerpo: dos ojos, dos oídos, dos fosas nasales, la boca y los dos orificios inferiores. El sí mismo encarnado dueño de sí habita allí felizmente tras renunciar mentalmente a todas las acciones. Ni actúa ni hace actuar.
 
 ## 5.14
 
@@ -155,7 +155,7 @@ El señor no crea ni la agencia ni las acciones del mundo, ni la unión de la ac
 
 ### Explicación
 
-*Prabhu* significa señor o soberano. El verso niega que este señor cree la agencia, las acciones o la conexión entre las acciones y sus frutos. *Svabhāva*, la naturaleza, es lo que opera. Esta distinción atribuye la producción de la acción a la naturaleza más que al yo soberano.
+*Prabhu* significa señor o soberano. El verso niega que este señor cree la agencia, las acciones o la conexión entre las acciones y sus frutos. *Svabhāva*, la naturaleza, es lo que opera. Esta distinción atribuye la producción de la acción a la naturaleza y no al sí mismo soberano.
 
 ## 5.15
 
@@ -171,17 +171,17 @@ El omnipenetrante no toma ni el pecado ni el mérito de ninguna persona. La igno
 
 ### Significado
 
-Pero para aquellos cuya ignorancia del yo ha sido destruida por el conocimiento, ese conocimiento ilumina lo supremo como lo hace el sol.
+Pero para aquellos cuya ignorancia del sí mismo ha sido destruida por el conocimiento, ese conocimiento ilumina lo supremo como lo hace el sol.
 
 ### Explicación
 
-Cuando el conocimiento destruye la ignorancia acerca del yo, revela lo supremo como la luz del sol ilumina lo que estaba oculto. El conocimiento es el agente de esta iluminación. El contraste se establece con 5.15, donde la ignorancia cubre el conocimiento y engaña a los seres.
+Cuando el conocimiento destruye la ignorancia acerca del sí mismo, revela lo supremo como la luz del sol ilumina lo que estaba oculto. El conocimiento es el agente de esta iluminación. El contraste se establece con 5.15, donde la ignorancia cubre el conocimiento y engaña a los seres.
 
 ## 5.17
 
 ### Significado
 
-Con el entendimiento dirigido a eso, el yo establecido en eso, firmes en eso y tomándolo como su refugio supremo, alcanzan el estado de no retorno, limpiadas sus faltas por el conocimiento.
+Con el entendimiento dirigido a eso, el sí mismo establecido en eso, firmes en eso y tomándolo como su refugio supremo, alcanzan el estado de no retorno, limpiadas sus faltas por el conocimiento.
 
 ### Explicación
 
@@ -221,11 +221,11 @@ La visión ecuánime de los versos anteriores aparece ahora en la respuesta de l
 
 ### Significado
 
-Desapegada de los contactos externos, una persona encuentra la felicidad en el yo. Con el yo unido a Brahman mediante el yoga, esa persona experimenta una felicidad duradera.
+Desapegada de los contactos externos, una persona encuentra la felicidad en el sí mismo. Con el sí mismo unido a Brahman mediante el yoga, esa persona experimenta una felicidad duradera.
 
 ### Explicación
 
-La persona desprendida de los contactos externos encuentra la felicidad en el yo. La unión con Brahman mediante el yoga trae una felicidad imperecedera. Krishna contrasta esta felicidad duradera con los placeres dependientes del contacto entre los sentidos y los objetos.
+La persona desprendida de los contactos externos encuentra la felicidad en el sí mismo. La unión con Brahman mediante el yoga trae una felicidad imperecedera. Krishna contrasta esta felicidad duradera con los placeres dependientes del contacto entre los sentidos y los objetos.
 
 ## 5.22
 
@@ -261,21 +261,21 @@ El yogui encuentra la felicidad, el deleite y la luz en su interior. Al llegar a
 
 ### Significado
 
-Los videntes cuyas faltas han disminuido, cuyas dudas divididas han sido cortadas, cuyos yoes están gobernados y que se deleitan en el bienestar de todos los seres alcanzan la liberación en Brahman.
+Los videntes cuyas faltas han disminuido, cuyas dudas divididas han sido cortadas, que se gobiernan a sí mismos y que se deleitan en el bienestar de todos los seres alcanzan la liberación en Brahman.
 
 ### Explicación
 
-La preocupación por el bien de todos los seres pertenece directamente a esta descripción del vidente. La purificación, la claridad y el gobierno de sí se desarrollan junto con esa preocupación. El verso da así a la visión ecuánime una dimensión ética activa: la comprensión más amplia del yo va acompañada del deleite en el bienestar de los demás. Continúa la preocupación por sostener el mundo introducida mediante *loka-saṃgraha* en el capítulo 3.
+La preocupación por el bien de todos los seres pertenece directamente a esta descripción del vidente. La purificación, la claridad y el gobierno de sí se desarrollan junto con esa preocupación. El verso da así a la visión ecuánime una dimensión ética activa: la comprensión más amplia del sí mismo va acompañada del deleite en el bienestar de los demás. Continúa la preocupación por sostener el mundo introducida mediante *loka-saṃgraha* en el capítulo 3.
 
 ## 5.26
 
 ### Significado
 
-Para los renunciantes esforzados que están libres del deseo y de la ira, cuya mente está gobernada y que conocen el yo, la liberación en Brahman está cerca por todas partes.
+Para los renunciantes esforzados que están libres del deseo y de la ira, cuya mente está gobernada y que conocen el sí mismo, la liberación en Brahman está cerca por todas partes.
 
 ### Explicación
 
-La liberación en Brahman está cerca para los renunciantes aquí descritos. Han desechado el deseo y la ira, han controlado la mente y han conocido el yo. Krishna asocia su liberación con estas formas de contención y conocimiento.
+La liberación en Brahman está cerca para los renunciantes aquí descritos. Han desechado el deseo y la ira, han controlado la mente y han conocido el sí mismo. Krishna asocia su liberación con estas formas de contención y conocimiento.
 
 ## 5.27
 
@@ -291,7 +291,7 @@ El practicante excluye los contactos sensoriales externos, fija la mirada entre 
 
 ### Significado
 
-El sabio que gobierna los sentidos, la mente y el entendimiento, que está atento a la liberación y libre del deseo, el miedo y la ira, es siempre libre.
+El sabio que gobierna los sentidos, la mente y el entendimiento, que tiene la liberación como meta y libre del deseo, el miedo y la ira, es siempre libre.
 
 ### Explicación
 

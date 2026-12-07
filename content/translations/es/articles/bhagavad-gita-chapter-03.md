@@ -15,7 +15,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna pregunta por qué Krishna lo impulsa a una acción terrible si la comprensión es superior a la acción. Krishna explica la inevitabilidad de la acción, el sacrificio y los dioses, el ejemplo que dan los líderes y el cumplimiento del propio deber. El capítulo termina identificando el deseo y la ira como enemigos que oscurecen el conocimiento y deben ser vencidos.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–2]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–2]
 
 ## 3.1
 
@@ -415,17 +415,17 @@ Se dice que los sentidos, la mente y el entendimiento son sus moradas. A través
 
 ### Explicación
 
-Los sentidos, la mente y el entendimiento son las moradas del deseo. Operando a través de ellos, el deseo cubre el conocimiento y engaña al yo encarnado. Krishna identifica las facultades mediante las cuales actúa este enemigo antes de ordenar la contención de los sentidos en 3.41.
+Los sentidos, la mente y el entendimiento son las moradas del deseo. Operando a través de ellos, el deseo cubre el conocimiento y engaña al sí mismo encarnado. Krishna identifica las facultades mediante las cuales actúa este enemigo antes de ordenar la contención de los sentidos en 3.41.
 
 ## 3.41
 
 ### Significado
 
-Por lo tanto, mejor de los Bharatas, gobierna primero los sentidos y vence esta fuerza dañina, que destruye el conocimiento y la comprensión realizada.
+Por lo tanto, mejor de los Bharatas, gobierna primero los sentidos y vence esta fuerza dañina, que destruye el conocimiento y la comprensión por experiencia directa.
 
 ### Explicación
 
-Krishna ordena a Arjuna reprimir primero los sentidos y luego destruir el deseo. Se le llama pecaminoso y destructor tanto de *jñāna*, conocimiento, como de *vijñāna*, comprensión realizada. Los sentidos fueron nombrados entre sus moradas en 3.40 y son el punto de partida de la contención ordenada.
+Krishna ordena a Arjuna reprimir primero los sentidos y luego destruir el deseo. Se le llama pecaminoso y destructor tanto de *jñāna*, conocimiento, como de *vijñāna*, comprensión por experiencia directa. Los sentidos fueron nombrados entre sus moradas en 3.40 y son el punto de partida de la contención ordenada.
 
 ## 3.42
 
@@ -441,14 +441,14 @@ El verso ordena las facultades desde los sentidos, pasando por la mente y el ent
 
 ### Significado
 
-Conociendo así el sí mismo como más allá del entendimiento, afirma el sí mismo mediante el sí mismo, oh de poderosos brazos, y vence al difícil enemigo que toma la forma del deseo.
+Conociendo así el sí mismo como más allá del entendimiento, afianza el sí mismo mediante el sí mismo, oh de poderosos brazos, y vence al difícil enemigo que toma la forma del deseo.
 
 ### Explicación
 
-Sabiendo que el sí mismo está más allá del entendimiento, Arjuna debe afirmar el sí mismo mediante el sí mismo y dar muerte al deseo, el enemigo difícil. La repetición de *ātman* se refiere tanto al sí mismo que debe afirmarse como a aquello mediante lo cual se afirma. El capítulo termina con una orden de vencer el deseo mediante el conocimiento y el dominio de sí.
+Sabiendo que el sí mismo está más allá del entendimiento, Arjuna debe afianzar el sí mismo mediante el sí mismo y dar muerte al deseo, el enemigo difícil. La repetición de *ātman* se refiere tanto al sí mismo que debe afianzarse como a aquello mediante lo cual se afirma. El capítulo termina con una orden de vencer el deseo mediante el conocimiento y el dominio de sí.
 
 ## Fuentes
 
 1. **Bhagavad Gita, capítulo 3, fuente sánscrita.** El devanagari mostrado y su IAST generado siguen la transcripción del sánscrito clásico de la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan traducciones ni comentarios modernos de la fuente original. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo III.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y explicaciones anteriores son redacción original basada en el sánscrito mostrado, más que una reproducción de la traducción de Telang. [Capítulo III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo III.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y explicaciones anteriores son redacción original basada en el sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

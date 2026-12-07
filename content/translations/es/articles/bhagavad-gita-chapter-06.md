@@ -35,7 +35,7 @@ Lo que la gente llama renuncia, sabe que eso es yoga, Pandava; nadie se conviert
 
 ### Explicación
 
-*Saṅkalpa* es intención o propósito, aquí asociado a los resultados deseados. Krishna identifica la renuncia con el yoga y afirma que quien no ha renunciado a tales intenciones no puede llegar a ser un yogin. El desapego es una condición necesaria del yoga.
+*Saṅkalpa* es intención o propósito, aquí asociado a los resultados deseados. Krishna identifica la renuncia con el yoga y afirma que quien no ha renunciado a tales intenciones no puede llegar a ser un yogin. La renuncia a esas intenciones es una condición necesaria del yoga.
 
 ## 6.3
 
@@ -91,11 +91,11 @@ Las experiencias emparejadas abarcan las condiciones corporales, el goce y el su
 
 ### Significado
 
-El yogin satisfecho por el conocimiento y la comprensión realizada, firme y dueño de los sentidos, es llamado disciplinado, pues ve con igual consideración un terrón de tierra, una piedra y el oro.
+El yogin satisfecho por el conocimiento y la comprensión por experiencia directa, firme y dueño de los sentidos, es llamado disciplinado, pues ve con igual consideración un terrón de tierra, una piedra y el oro.
 
 ### Explicación
 
-El conocimiento y la comprensión realizada satisfacen a este yogin. La firmeza y el dominio de los sentidos van acompañados de una consideración igual hacia la tierra, la piedra y el oro. Sus distintos valores materiales no perturban la ecuanimidad de la persona establecida en el yoga.
+El conocimiento y la comprensión por experiencia directa satisfacen a este yogin. La firmeza y el dominio de los sentidos van acompañados de una consideración igual hacia la tierra, la piedra y el oro. Sus distintos valores materiales no perturban la ecuanimidad de la persona establecida en el yoga.
 
 ## 6.9
 
@@ -115,7 +115,7 @@ El yogin debe practicar continuamente la autodisciplina en un lugar apartado, a 
 
 ### Explicación
 
-El yogin ha de practicar continuamente en reclusión y a solas. El control de la mente y del ser, la ausencia de expectativas y la libertad respecto a las posesiones se prescriben junto con la soledad. Estas son las condiciones para la meditación detallada en los versos siguientes.
+El yogin ha de practicar continuamente en un lugar apartado y a solas. El control de la mente y del ser, la ausencia de expectativas y la libertad respecto a las posesiones se prescriben junto con la soledad. Estas son las condiciones para la meditación detallada en los versos siguientes.
 
 ## 6.11
 
@@ -131,11 +131,11 @@ El asiento debe ser firme, estar en un lugar limpio y no ser ni demasiado alto n
 
 ### Significado
 
-Sentado allí, haciendo la mente unipuntual y gobernando las actividades de la mente y los sentidos, uno debe practicar el yoga para la purificación interior.
+Sentado allí, concentrando la mente en un solo punto y gobernando las actividades de la mente y los sentidos, uno debe practicar el yoga para la purificación interior.
 
 ### Explicación
 
-Sobre el asiento preparado, el yogin hace la mente unipuntual y refrena las actividades de la mente y los sentidos. El propósito declarado es la purificación del ser. Las instrucciones atañen tanto al recogimiento de la atención como al control de las facultades durante el yoga.
+Sobre el asiento preparado, el yogin concentra la mente en un solo punto y refrena las actividades de la mente y los sentidos. El propósito declarado es la purificación del ser. Las instrucciones atañen tanto al recogimiento de la atención como al control de las facultades durante el yoga.
 
 ## 6.13
 
@@ -205,7 +205,7 @@ Una lámpara colocada en un lugar sin viento no parpadea: esta es la comparació
 
 ### Explicación
 
-La llama permanece luminosa y firme cuando las corrientes que la perturban se han aquietado. La imagen describe la cualidad de la atención asociada a la contemplación disciplinada. Su fuerza reside en la estabilidad más que en la extinción: sigue habiendo luz, pero su movimiento ya no impide una iluminación firme. Los versos siguientes desarrollan lo que se revela cuando esa atención recogida queda establecida.
+La llama permanece luminosa y firme cuando las corrientes que la perturban se han aquietado. La imagen describe la cualidad de la atención asociada a la contemplación disciplinada. Su fuerza reside en la estabilidad y no en la extinción: sigue habiendo luz, pero su movimiento ya no impide una iluminación firme. Los versos siguientes desarrollan lo que se revela cuando esa atención recogida queda establecida.
 
 ## 6.20
 
@@ -475,7 +475,7 @@ El yogin es superior a los practicantes de austeridad, es considerado superior a
 
 ### Explicación
 
-Krishna elogia el yoga comparándolo con varias disciplinas reconocidas. Los comentaristas especifican el conocimiento comparado: Shankara identifica aquí el saber escritural, mientras que Ramanuja describe un conocimiento distinto del conocimiento del ser. La comparación pone así el acento en la comprensión realizada desarrollada en el capítulo. Su propósito es alentar a Arjuna hacia la práctica cuya preparación y cumplimiento acaban de explicarse. [4]
+Krishna elogia el yoga comparándolo con varias disciplinas reconocidas. Los comentaristas especifican el conocimiento comparado: Shankara identifica aquí el saber escritural, mientras que Ramanuja describe un conocimiento distinto del conocimiento del ser. La comparación pone así el acento en la comprensión por experiencia directa desarrollada en el capítulo. Su propósito es alentar a Arjuna hacia la práctica cuya preparación y cumplimiento acaban de explicarse. [4]
 
 ## 6.47
 

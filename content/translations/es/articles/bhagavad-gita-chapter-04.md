@@ -15,13 +15,13 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna describe la antigua transmisión del yoga y sus propias manifestaciones repetidas para proteger a los buenos, destruir a los malhechores y establecer el dharma. Explica la acción y la no acción, diversas formas de sacrificio y el conocimiento que consume el karma. Se instruye a Arjuna para que obtenga el conocimiento de quienes han visto la verdad y corte de raíz su duda.
 
-Cada **Significado** presenta en español el sentido del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
 
 ## 4.1
 
 ### Significado
 
-El Señor dijo: Enseñé este yoga imperecedero a Vivasvan; Vivasvan lo enseñó a Manu, y Manu se lo transmitió a Ikshvaku.
+El Señor dijo: Enseñé este yoga perdurable a Vivasvan; Vivasvan lo enseñó a Manu, y Manu se lo transmitió a Ikshvaku.
 
 ### Explicación
 
@@ -31,7 +31,7 @@ Krishna dice que enseñó este yoga imperecedero a Vivasvan, el dios del sol. Vi
 
 ### Significado
 
-Recibido así por sucesión, los sabios reales conocían este yoga. Con el largo transcurso del tiempo, ese yoga se perdió aquí, abrasador de enemigos.
+Los sabios reales conocían este yoga, recibido así por sucesión. Con el largo transcurso del tiempo, ese yoga se perdió aquí, abrasador de enemigos.
 
 ### Explicación
 
@@ -121,11 +121,11 @@ La enseñanza une comprensión, purificación y devoción. El apego, el miedo y 
 
 ### Significado
 
-De cualquier modo en que las personas se acercan a mí, así les correspondo. Por todos los caminos, Partha, las personas siguen mi senda.
+De cualquier modo en que las personas se acercan a mí, así les correspondo. De todas las maneras, Partha, las personas siguen mi senda.
 
 ### Explicación
 
-Krishna responde a las personas según la manera en que se acercan a él. Declara también que, por todos los caminos, las personas siguen su senda. Distintos modos de acercamiento reciben resultados correspondientes; el verso siguiente identifica el éxito rápido en la acción como uno de esos fines.
+Krishna responde a las personas según la manera en que se acercan a él. Declara también que las personas siguen su senda de todas las maneras. Distintos modos de acercamiento reciben resultados correspondientes; el verso siguiente identifica el éxito rápido en la acción como uno de esos fines.
 
 ## 4.12
 
@@ -135,7 +135,7 @@ Quienes desean éxito en sus acciones rinden culto aquí a los dioses, pues el �
 
 ### Explicación
 
-Quienes buscan el éxito en la acción rinden culto a los dioses porque la acción produce resultados rápidos en el mundo humano. Krishna reconoce la eficacia de este culto e identifica su objetivo como el éxito, en contraste con la liberación tratada en los versos circundantes.
+Quienes buscan el éxito en la acción rinden culto a los dioses porque la acción produce éxito rápidamente en el mundo humano. Krishna reconoce la eficacia de este culto e identifica su objetivo como el éxito, en contraste con la liberación tratada en los versos circundantes.
 
 ## 4.13
 
@@ -221,11 +221,11 @@ La persona ha renunciado al apego a los frutos de la acción, está siempre sati
 
 ### Significado
 
-Libre de expectativas, con la mente y el yo gobernados y toda posesividad abandonada, uno no incurre en falta mientras hace solo lo que sostiene la vida del cuerpo.
+Libre de expectativas, con la mente y el sí mismo gobernados y toda posesividad abandonada, uno no incurre en falta mientras hace solo lo que sostiene la vida del cuerpo.
 
 ### Explicación
 
-La persona ha abandonado las expectativas y las posesiones y ha sometido la mente y el yo a control. La actividad continúa únicamente para el mantenimiento del cuerpo. Krishna declara que esta persona no incurre en pecado mediante tal acción, continuando la exposición de la acción que no ata.
+La persona ha abandonado las expectativas y las posesiones y ha sometido la mente y el sí mismo a control. La actividad continúa únicamente para el mantenimiento del cuerpo. Krishna declara que esta persona no incurre en pecado mediante tal acción, continuando la exposición de la acción que no ata.
 
 ## 4.22
 
@@ -361,11 +361,11 @@ Arjuna debe acercarse a quienes conocen la verdad con postración, preguntas y s
 
 ### Significado
 
-Conociendo esto, no volverás a caer en tal confusión, Pandava. Por medio de ello verás a todos los seres sin excepción en el yo, y luego en mí.
+Conociendo esto, no volverás a caer en tal confusión, Pandava. Por medio de ello verás a todos los seres sin excepción en el sí mismo, y luego en mí.
 
 ### Explicación
 
-El conocimiento recibido de los maestros disipa el engaño que aflige a Arjuna. Por medio de él verá a todos los seres en el yo y luego en Krishna. Krishna promete una visión de la relación entre los seres, el yo y él mismo, junto con la liberación de una nueva confusión.
+El conocimiento recibido de los maestros disipa el engaño que aflige a Arjuna. Por medio de él verá a todos los seres en el sí mismo y luego en Krishna. Krishna promete una visión de la relación entre los seres, el sí mismo y él mismo, junto con la liberación de una nueva confusión.
 
 ## 4.36
 
@@ -391,11 +391,11 @@ La imagen del fuego regresa desde 4.19 con su fuerza transformadora hecha explí
 
 ### Significado
 
-No hay en este mundo purificador comparable al conocimiento. Quien se ha perfeccionado mediante el yoga llega a encontrarlo dentro del yo con el tiempo.
+No hay en este mundo purificador comparable al conocimiento. Quien se ha perfeccionado mediante el yoga llega a encontrarlo dentro del sí mismo con el tiempo.
 
 ### Explicación
 
-Krishna declara el conocimiento el mayor purificador del mundo. Una persona perfeccionada mediante el yoga encuentra este conocimiento en el yo a su debido tiempo. El yoga prepara al practicante, y el conocimiento alcanzado dentro del yo purifica.
+Krishna declara el conocimiento el mayor purificador del mundo. Una persona perfeccionada mediante el yoga encuentra este conocimiento en el sí mismo a su debido tiempo. El yoga prepara al practicante, y el conocimiento alcanzado dentro del sí mismo purifica.
 
 ## 4.39
 

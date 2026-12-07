@@ -267,7 +267,7 @@ Frente a Bhishma, Drona y los demás gobernantes, Krishna dijo: Partha, mira a e
 
 ### Explicación
 
-Krishna se detiene frente a Bhishma, Drona y los demás gobernantes, y luego dice a Arjuna que mire a los Kurus reunidos. El nombre «Kurus» identifica el linaje compartido de los parientes enfrentados. Bhishma y Drona, el mayor de la familia de Arjuna y su maestro, están directamente ante él mientras contempla los ejércitos.
+Krishna se detiene frente a Bhishma, Drona y los demás gobernantes, y luego dice a Arjuna que mire a los Kurus reunidos. El nombre «Kurus» identifica el linaje compartido de los parientes enfrentados. Bhishma y Drona, respectivamente un anciano de la familia de Arjuna y su maestro, están directamente ante él mientras contempla los ejércitos.
 
 ## 1.26
 

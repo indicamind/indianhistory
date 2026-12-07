@@ -379,7 +379,7 @@ Krishna dice que los enemigos de Arjuna lo insultarán y menospreciarán su capa
 
 ### Significado
 
-Si mueres, alcanzarás el cielo; si vences, disfrutarás de la tierra. Por tanto, levántate, hijo de Kunti, decidido a combatir.
+Si te matan, alcanzarás el cielo; si vences, disfrutarás de la tierra. Por tanto, levántate, hijo de Kunti, decidido a combatir.
 
 ### Explicación
 

@@ -91,7 +91,7 @@
     },
     "manuscriptsChecked": 594,
     "versePairsChecked": 23133,
-    "inventorySha256": "202e2501a479bbd5d13dd383411909edd84655303d0463fac44adc158cc9cd54",
+    "inventorySha256": "aaca205236aefe1a2dce92e1d8dc0141c1ee4849682d13440645bdc96640ceec",
     "problems": []
   },
   "reviewed": [
@@ -5827,7 +5827,7 @@
       "editions": 34,
       "chapters": 18,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 237,
+      "reviewedFingerprintMatches": 240,
       "provesSemanticFidelity": false
     },
     "unitTests": {
@@ -5881,7 +5881,7 @@
         "corrected Punjabi search terms at 1.31, 1.42, 1.44, 2.7, 2.15, 2.24, 2.34, 2.47, 2.50, 2.65, 2.66, 2.71, 3.8, 3.17, 3.22, 3.30, 3.41, 4.13, 4.21, 4.24, 4.27, 4.33, 5.7, 5.11, 5.14, 5.24, 5.27, 5.29, 6.1, 6.8, 6.9, 6.14, 6.19, 6.29, 6.30, 6.39, 6.46, 7.1, 7.3, 7.12, 7.18, 7.24, 7.30, 8.8, 8.9, 8.11, 8.13, 8.17, 8.26, 9.1, 9.8, 9.13, 9.18, 9.29, 9.33, 10.3, 10.4, 10.6, 10.9, 10.12, 10.17, 10.24, 10.25, 10.28, 10.29, 11.22, 11.24, 11.38, 11.48, 11.51, 11.54, 12.2, 12.6, 12.10, 12.13, 12.15, 12.16, 13.4, 13.7, 13.11, 13.12, 13.16, 13.21, 13.22, 13.28, 13.29, 14.6, 14.7, 14.14, 14.19, 14.25, 14.27, 15.1, 15.7, 15.16, 15.19, 16.2, 16.3, 16.4, 16.18, 16.19, 17.8, 17.10, 17.14, 17.16, 17.21, 17.26, 17.28, 18.10, 18.14, 18.16, 18.20, 18.28, 18.30, 18.33, 18.42, 18.44, 18.47, 18.49, 18.53, 18.61, 18.62, 18.69, 18.71, 18.72, 18.78",
         "corrected Sanskrit search terms at 1.17, 1.42, 1.44, 2.7, 2.12, 2.29, 2.34, 2.47, 2.50, 2.54, 2.59, 2.65, 2.66, 2.67, 3.3, 3.10, 3.17, 3.29, 3.31, 3.35, 3.41, 4.1, 4.18, 4.21, 4.24, 4.27, 5.5, 5.10, 5.11, 5.14, 5.19, 5.21, 5.24, 5.27, 5.29, 6.7, 6.8, 6.10, 6.14, 6.19, 6.25, 6.35, 6.38, 6.39, 6.46, 7.3, 7.12, 7.17, 7.18, 7.27, 7.29, 7.30, 8.2, 8.5, 8.11, 8.19, 8.23, 8.26, 9.1, 9.2, 9.8, 9.13, 9.16, 9.19, 9.21, 9.26, 9.29, 9.31, 9.33, 9.34, 10.4, 10.6, 10.9, 10.11, 10.12, 10.24, 10.25, 10.28, 10.34, 10.36, 11.18, 11.24, 11.51, 11.54, 12.2, 12.3, 12.9, 12.10, 12.12, 12.19, 12.20, 13.6, 13.7, 13.8, 13.9, 13.11, 13.12, 13.16, 13.17, 13.21, 13.22, 13.28, 13.29, 14.3, 14.6, 14.7, 14.12, 14.14, 14.19, 14.20, 14.21, 14.25, 14.27, 15.1, 15.8, 15.9, 15.13, 15.14, 15.15, 15.19, 16.4, 16.8, 16.10, 16.11, 16.21, 16.24, 17.2, 17.7, 17.8, 17.10, 17.11, 17.12, 17.14, 17.15, 17.16, 17.19, 17.20, 17.26, 17.28, 18.6, 18.10, 18.14, 18.16, 18.20, 18.22, 18.23, 18.24, 18.28, 18.32, 18.34, 18.37, 18.42, 18.50, 18.53, 18.57, 18.60, 18.62, 18.70, 18.71, 18.78",
         "corrected Spanish search terms at 1.25, 2.37, 3.40, 3.41, 3.43, 4.1, 4.2, 4.11, 4.12, 4.21, 4.35, 4.38, 5.3, 5.7, 5.8, 5.14, 5.16, 5.21, 5.25, 5.26, 5.28, 6.2, 6.8, 6.10, 6.12, 6.19, 6.46, 7.2, 7.11, 7.13, 7.14, 7.20, 7.22, 7.23, 7.24, 7.25, 8.3, 8.4, 8.6, 8.10, 8.13, 8.15, 8.20, 8.22, 8.23, 8.28, 9.1, 9.2, 9.9, 9.10, 9.11, 9.12, 9.26, 9.33, 9.34, 10.2, 10.5, 10.28, 10.30, 10.33, 11.19, 11.21, 11.32, 11.33, 11.36, 11.37, 11.46, 11.47, 11.50, 11.54, 12.3, 12.6, 12.10, 12.16, 13.1, 13.6, 13.8, 13.16, 13.20, 13.23, 13.27, 13.29, 14.6, 14.25, 15.7, 15.8, 15.9, 15.11, 15.15, 15.16, 16.1, 16.2, 16.4, 16.7, 16.8, 16.12, 16.13, 16.15, 16.19, 16.22, 17.1, 17.5, 17.7, 17.12, 17.19, 17.21, 17.22, 17.25, 17.28, 18.1, 18.2, 18.3, 18.4, 18.7, 18.8, 18.17, 18.20, 18.22, 18.42, 18.44, 18.52, 18.53, 18.57, 18.62, 18.65, 18.66, 18.69",
-        "reviewed French search terms at 1.25, 2.12, 2.47, 3.10, 3.11, 3.41"
+        "reviewed French search terms at 1.25, 2.12, 2.47, 3.10, 3.11, 3.41, 4.1, 4.2, 4.15, 4.23, 4.27, 4.37, 4.42, 5.23, 5.25, 6.8, 6.12, 6.35, 6.46"
       ],
       "method": "actual scripture and scripture-search services using local built assets; no installed-browser claim",
       "provesSemanticFidelity": false
@@ -5890,7 +5890,7 @@
       "refreshedSnapshots": 2,
       "viewCountDeltas": {},
       "viewCountOnlyGeneratedAssets": 0,
-      "correctedCommentaryFiles": 2,
+      "correctedCommentaryFiles": 3,
       "metadataOnlySharePages": 0,
       "unrelatedChanges": 0
     }
@@ -5901,7 +5901,7 @@
     "reviewedVersePairs": 9393,
     "remainingVersePairs": 13740
   },
-  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
+  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 240-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit and Spanish, plus French Chapters 1–6. The remaining 354 manuscripts in 20 language editions remain pending, starting with French Chapter 7.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

@@ -13,7 +13,7 @@ textSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571
 sourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3
 ---
 
-Arjuna pregunta acerca de la naturaleza, la persona, el campo, el conocedor del campo, el conocimiento y lo que ha de conocerse. Krishna identifica el cuerpo como el campo, explica sus constituyentes y las cualidades llamadas conocimiento, y describe a Brahman, la naturaleza, el experimentador y la liberación. El capítulo distingue las actividades de la naturaleza del sí mismo, que ni actúa ni se mancha.
+Arjuna pregunta acerca de la naturaleza, la persona, el campo, el conocedor del campo, el conocimiento y lo que ha de conocerse. Krishna identifica el cuerpo como el campo, explica sus constituyentes y las cualidades llamadas conocimiento, y describe a Brahman, la naturaleza, el sujeto de la experiencia y la liberación. El capítulo distingue las actividades de la naturaleza del sí mismo, que ni actúa ni se mancha.
 
 Este lector numera la pregunta inicial de Arjuna como **13.1**, lo que hace de este un capítulo de 35 versos. Las ediciones que omiten esa pregunta o la dejan sin numerar comienzan la respuesta de Krishna en 13.1; sus referencias posteriores de versos son, por tanto, una unidad menores que las utilizadas aquí.
 
@@ -27,7 +27,7 @@ Arjuna dijo: Keshava, deseo comprender la naturaleza y el espíritu, el campo y 
 
 ### Explicación
 
-La pregunta reúne tres pares sin dar por sentado que sus miembros sean idénticos. Naturaleza y espíritu atañen a las condiciones de la experiencia y al experimentador; campo y conocedor hacen esa relación más fácil de examinar; conocimiento y su objeto preguntan cómo se vuelve posible la comprensión. Arjuna pide distinciones que puedan guiar hacia la liberación. En esta edición su pregunta constituye el verso inicial, de modo que la primera respuesta de Krishna sigue en 13.2.
+La pregunta reúne tres pares sin dar por sentado que sus miembros sean idénticos. Naturaleza y espíritu atañen a las condiciones de la experiencia y al sujeto de la experiencia; campo y conocedor hacen esa relación más fácil de examinar; conocimiento y su objeto preguntan cómo se vuelve posible la comprensión. Arjuna pide distinciones que puedan guiar hacia la liberación. En esta edición su pregunta constituye el verso inicial, de modo que la primera respuesta de Krishna sigue en 13.2.
 
 ## 13.2
 
@@ -73,7 +73,7 @@ Krishna dice que los sabios han enseñado el campo y su conocedor mediante himno
 
 ### Significado
 
-Los grandes elementos, el ego, el entendimiento y lo inmanifestado; los diez sentidos y la única mente; y los cinco objetos de los sentidos—
+Los grandes elementos, el ego, el entendimiento y lo inmanifestado; los diez sentidos y una mente; y los cinco objetos de los sentidos—
 
 ### Explicación
 
@@ -93,7 +93,7 @@ El deseo, la aversión, el placer y el dolor son modificaciones del campo. El ag
 
 ### Significado
 
-Humildad, ausencia de pretensión, no violencia, paciencia, rectitud, asistencia a un maestro, pureza, firmeza y dominio de sí—
+Humildad, ausencia de fingimiento, no violencia, paciencia, rectitud, servicio a un maestro, pureza, firmeza y dominio de sí—
 
 ### Explicación
 
@@ -173,7 +173,7 @@ Brahman se manifiesta a través de las funciones de cada sentido sin poseer él 
 
 ### Significado
 
-Está fuera y dentro de todos los seres, móviles e inmóviles. Por su sutileza es difícil de conocer; está muy lejos y también muy cerca.
+Está fuera y dentro de todos los seres; es móvil e inmóvil. Por su sutileza es difícil de conocer; está lejos y también muy cerca.
 
 ### Explicación
 
@@ -217,7 +217,7 @@ Sabe que la naturaleza y el espíritu no tienen comienzo; sabe también que los 
 
 ### Explicación
 
-Tanto la naturaleza como el espíritu, *prakriti* y *purusha*, son declarados sin comienzo. La naturaleza es la fuente de las modificaciones y de las cualidades que determinan la experiencia encarnada. El espíritu es el experimentador consciente distinguido de esas modificaciones. Su conjunción da cuenta de la existencia encarnada, y los versos siguientes explican sus respectivos papeles en la acción, la experiencia y el renacimiento.
+Tanto la naturaleza como el espíritu, *prakriti* y *purusha*, son declarados sin comienzo. La naturaleza es la fuente de las modificaciones y de las cualidades que determinan la experiencia encarnada. El espíritu es el sujeto consciente de la experiencia distinguido de esas modificaciones. Su conjunción da cuenta de la existencia encarnada, y los versos siguientes explican sus respectivos papeles en la acción, la experiencia y el renacimiento.
 
 ## 13.21
 
@@ -227,7 +227,7 @@ Se dice que la naturaleza es la causa en la producción de los efectos y los ins
 
 ### Explicación
 
-La naturaleza produce los efectos y los instrumentos de la vida encarnada, incluidos el cuerpo y sus facultades. El espíritu es el experimentador del placer y el dolor. Krishna asigna estos papeles distintos a la naturaleza y al espíritu: una aporta las condiciones y operaciones, mientras que el otro experimenta lo que ocurre a través de ellas. El verso siguiente explica cómo esta experiencia se convierte en atadura.
+La naturaleza produce los efectos y los instrumentos de la vida encarnada, incluidos el cuerpo y sus facultades. El espíritu es el sujeto de la experiencia del placer y el dolor. Krishna asigna estos papeles distintos a la naturaleza y al espíritu: una aporta las condiciones y operaciones, mientras que el otro experimenta lo que ocurre a través de ellas. El verso siguiente explica cómo esta experiencia se convierte en atadura.
 
 ## 13.22
 
@@ -243,11 +243,11 @@ El espíritu experimenta las cualidades de la naturaleza por su presencia en la 
 
 ### Significado
 
-El espíritu supremo en este cuerpo también es llamado el testigo, el que permite, el sustentador, el experimentador, el gran Señor y el Sí mismo supremo.
+El espíritu supremo en este cuerpo también es llamado el testigo, el que permite, el sustentador, el sujeto de la experiencia, el gran Señor y el Sí mismo supremo.
 
 ### Explicación
 
-El puruṣa presente en el cuerpo es llamado testigo, permisivo, sustentador, experimentador, gran Señor y Sí mismo supremo. Shankara explica estos títulos mediante el Sí mismo supremo. Ramanuja los aplica al sí mismo individual, superior a su cuerpo, sentidos y mente y gobernante de ellos. Sus lecturas difieren acerca de a quién identifican esos títulos. [3]
+El puruṣa presente en el cuerpo es llamado testigo, quien permite, sustentador, sujeto de la experiencia, gran Señor y Sí mismo supremo. Shankara explica estos títulos mediante el Sí mismo supremo. Ramanuja los aplica al sí mismo individual, superior a su cuerpo, sentidos y mente y gobernante de ellos. Sus lecturas difieren acerca de a quién identifican esos títulos. [3]
 
 ## 13.24
 
@@ -283,7 +283,7 @@ Quienes no pueden conocer el sí mismo mediante los enfoques precedentes pueden 
 
 ### Significado
 
-Cualquier ser que llega a existir, móvil o inmóvil, sabe que surge de la conjunción del campo y el conocedor del campo, el mejor de los Bharatas.
+Sabe, oh mejor de los Bharatas, que cualquier ser que llega a existir, móvil o inmóvil, surge de la conjunción del campo y el conocedor del campo.
 
 ### Explicación
 
@@ -307,7 +307,7 @@ Viendo al Señor igualmente establecido en todas partes, no se daña al sí mism
 
 ### Explicación
 
-Viendo al Señor igualmente presente en todas partes, el conocedor ya no daña al sí mismo por medio del sí mismo y alcanza la meta más alta. El daño propio atañe a la ignorancia por la cual el sí mismo se identifica con los cuerpos perecederos y queda atado a la existencia mortal. La visión igualitaria del Señor imperecedero elimina ese error y conduce a la liberación.
+Viendo al Señor igualmente presente en todas partes, el conocedor ya no daña al sí mismo por medio del sí mismo y alcanza la meta más alta. El daño propio atañe a la ignorancia por la cual el sí mismo se identifica con los cuerpos perecederos y queda atado a la existencia mortal. La visión ecuánime del Señor imperecedero elimina ese error y conduce a la liberación.
 
 ## 13.30
 
@@ -373,6 +373,6 @@ Quienes disciernen el campo de su conocedor y comprenden la liberación respecto
 
 1. **El Bhagavad Gita, capítulo 13, texto sánscrito.** El devanagari mostrado y su IAST generado siguen la transcripción del sánscrito clásico de la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan traducciones ni comentarios modernos de origen. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo XIII.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y las explicaciones aquí presentados son de nueva redacción basada en el sánscrito mostrado, más que una reproducción de la traducción de Telang. [Capítulo XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo XIII.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y las explicaciones aquí presentados son de nueva redacción basada en el sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
 
 3. **Comentarios sánscritos tradicionales sobre el campo y su conocedor.** Shankara y Ramanuja explican de modo diferente la relación entre el conocer individual y el Señor. Este capítulo mantiene la pregunta local en 13.1; el proyecto numera la respuesta inicial de Krishna como 13.1, una unidad menos que este lector. [Texto sánscrito y comentarios del capítulo 13](https://www.bhagavadgita.eu/en/?cat=12).

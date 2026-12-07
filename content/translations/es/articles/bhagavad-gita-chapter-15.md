@@ -2,7 +2,7 @@
 title: 'Bhagavad Gita, capítulo 15: el árbol y la persona suprema'
 excerpt: >-
   Un significado original y una explicación contextual de cada verso sobre el
-  árbol de la existencia mundana, el ser vivo y la persona suprema.
+  árbol de la existencia mundana, el sí mismo viviente y la persona suprema.
 scriptureChapterFor: bhagavad-gita
 chapter: 15
 tags:
@@ -13,9 +13,9 @@ textSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9
 sourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026
 ---
 
-Krishna describe la existencia mundana como un árbol ashvattha invertido y ordena cortarlo con el arma del desapego. Explica la relación del ser vivo con él, su tránsito entre cuerpos y su presencia en el sol, la tierra, el alimento y la memoria. El capítulo concluye distinguiendo lo perecedero, lo imperecedero y la Persona suprema.
+Krishna describe la existencia mundana como un árbol ashvattha invertido y ordena cortarlo con el arma del desapego. Explica la relación del sí mismo viviente con él, su tránsito entre cuerpos y su presencia en el sol, la tierra, el alimento y la memoria. El capítulo concluye distinguiendo lo perecedero, lo imperecedero y la Persona suprema.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–5]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–5]
 
 ## 15.1
 
@@ -81,31 +81,31 @@ La morada suprema de Krishna no es iluminada ni por el sol, ni por la luna ni po
 
 ### Significado
 
-Una porción eterna de mí mismo se convierte en el ser vivo en el mundo de los seres y atrae hacia sí los sentidos, con la mente como sexto, que pertenecen a la naturaleza.
+Una porción eterna de mí mismo se convierte en el sí mismo viviente en el mundo de los seres y atrae hacia sí los sentidos, con la mente como sexto, que pertenecen a la naturaleza.
 
 ### Explicación
 
-La palabra *amsha*, «porción», vincula estrechamente al ser vivo con Krishna, al tiempo que plantea la cuestión de cómo debe entenderse esa relación. Shankara explica la división aparente mediante condiciones limitantes, pues el Ser supremo carece de partes; Ramanuja lee al ser vivo como un constituyente real y dependiente de la realidad del Señor. El verso describe luego la implicación encarnada mediante la reunión de las capacidades sensoriales y la mente procedentes de la naturaleza. [3]
+La palabra *amsha*, «porción», vincula estrechamente al sí mismo viviente con Krishna, al tiempo que plantea la cuestión de cómo debe entenderse esa relación. Shankara explica la división aparente mediante condiciones limitantes, pues el Ser supremo carece de partes; Ramanuja lee al sí mismo viviente como un constituyente real y dependiente de la realidad del Señor. El verso describe luego la implicación encarnada mediante la reunión de las capacidades sensoriales y la mente procedentes de la naturaleza. [3]
 
 ## 15.8
 
 ### Significado
 
-Cuando el señor del cuerpo adquiere un cuerpo y cuando parte, lleva estas consigo, como el viento transporta los aromas desde sus lugares de reposo.
+Cuando el señor del cuerpo adquiere un cuerpo y cuando parte, lleva consigo esas facultades, como el viento transporta los aromas desde sus lugares de reposo.
 
 ### Explicación
 
-El ser vivo lleva consigo los sentidos y la mente cuando entra en un cuerpo y cuando lo abandona. Krishna compara esto con el viento que transporta los aromas lejos de sus fuentes. El mismo ser pasa entre cuerpos conservando estas capacidades. La comparación explica la continuidad del experimentador encarnado a través de la muerte y el renacimiento.
+El sí mismo viviente lleva consigo los sentidos y la mente cuando entra en un cuerpo y cuando lo abandona. Krishna compara esto con el viento que transporta los aromas lejos de sus fuentes. El mismo ser pasa entre cuerpos conservando estas capacidades. La comparación explica la continuidad del sujeto encarnado de la experiencia a través de la muerte y el renacimiento.
 
 ## 15.9
 
 ### Significado
 
-Tomando asiento en el oído, la vista, el tacto, el gusto y el olfato, y también en la mente, este ser vivo experimenta los objetos de los sentidos.
+Estableciéndose en el oído, la vista, el tacto, el gusto y el olfato, y también en la mente, este sí mismo viviente experimenta los objetos de los sentidos.
 
 ### Explicación
 
-El ser vivo experimenta los objetos mediante el oído, la vista, el tacto, el gusto y el olfato, sirviendo también la mente como su instrumento. Estas son las capacidades que atrae de la naturaleza y transporta entre cuerpos. Sus funciones explican el disfrute y la percepción encarnados, mientras que el ser es el experimentador que las utiliza.
+El sí mismo viviente experimenta los objetos mediante el oído, la vista, el tacto, el gusto y el olfato, sirviendo también la mente como su instrumento. Estas son las capacidades que atrae de la naturaleza y transporta entre cuerpos. Sus funciones explican el disfrute y la percepción encarnados, mientras que el sí mismo es el sujeto de la experiencia que las utiliza.
 
 ## 15.10
 
@@ -115,7 +115,7 @@ Los engañados no lo perciben cuando parte, permanece o experimenta en asociaci�
 
 ### Explicación
 
-Los engañados no logran percibir al ser cuando abandona un cuerpo, permanece en él o experimenta objetos a través de las cualidades. Quienes poseen el ojo del conocimiento lo perciben en esos estados. La distinción concierne al conocimiento del ser vivo y sus actividades, incluida su partida en la muerte y su asociación con la experiencia encarnada.
+Los engañados no logran percibir al ser cuando abandona un cuerpo, permanece en él o experimenta objetos a través de las cualidades. Quienes poseen el ojo del conocimiento lo perciben en esos estados. La distinción concierne al conocimiento del sí mismo viviente y sus actividades, incluida su partida en la muerte y su asociación con la experiencia encarnada.
 
 ## 15.11
 
@@ -125,7 +125,7 @@ Los yoguis esforzados lo perciben establecido dentro de sí mismos. Aquellos cuy
 
 ### Explicación
 
-Los yoguis esforzados ven al ser establecido dentro de sí mismos. Aquellos cuyos seres no están preparados y cuya comprensión es deficiente no lo ven, incluso cuando se esfuerzan. El esfuerzo debe ir acompañado, por tanto, de la preparación y el discernimiento necesarios para el conocimiento del ser. Krishna distingue la percepción realizada del yogui del esfuerzo infructuoso sin esa preparación.
+Los yoguis esforzados ven al ser establecido dentro de sí mismos. Aquellos cuyos seres no están preparados y cuya comprensión es deficiente no lo ven, incluso cuando se esfuerzan. El esfuerzo debe ir acompañado, por tanto, de la preparación y el discernimiento necesarios para el conocimiento del ser. Krishna distingue la percepción efectivamente alcanzada por el yogui del esfuerzo infructuoso sin esa preparación.
 
 ## 15.12
 
@@ -135,7 +135,7 @@ Sabe que el resplandor en el sol que ilumina el mundo entero, y el resplandor en
 
 ### Explicación
 
-La luz en el sol, la luna y el fuego es el resplandor de Krishna. La afirmación atribuye a él la iluminación del mundo. Sigue a la exposición sobre el ser vivo e inicia una serie que identifica a Krishna con los poderes que sostienen la existencia encarnada: la luz, el sostén de la tierra, la nutrición de las plantas y la digestión del alimento.
+La luz en el sol, la luna y el fuego es el resplandor de Krishna. La afirmación atribuye a él la iluminación del mundo. Sigue a la exposición sobre el sí mismo viviente e inicia una serie que identifica a Krishna con los poderes que sostienen la existencia encarnada: la luz, el sostén de la tierra, la nutrición de las plantas y la digestión del alimento.
 
 ## 15.13
 
@@ -161,21 +161,21 @@ Krishna se convierte en el fuego digestivo dentro de los cuerpos vivos y digiere
 
 ### Significado
 
-Estoy asentado en el corazón de todos. De mí proceden la memoria, el conocimiento y su desaparición. Solo yo he de ser conocido a través de todos los Vedas; soy el hacedor del Vedanta y el conocedor de los Vedas.
+Estoy asentado en el corazón de todos. De mí proceden la memoria, el conocimiento y la desaparición de ambos. Solo yo he de ser conocido a través de todos los Vedas; soy el hacedor del Vedanta y el conocedor de los Vedas.
 
 ### Explicación
 
-Krishna habita en el corazón de todos y es la fuente de la memoria, el conocimiento y su pérdida. También se declara a sí mismo el objeto que ha de conocerse mediante cada Veda, el hacedor del Vedanta y el conocedor de los Vedas. El verso le atribuye tanto la facultad de conocer como la meta del conocimiento sagrado.
+Krishna habita en el corazón de todos y es la fuente de la memoria, el conocimiento y la pérdida de ambos. También se declara a sí mismo el objeto que ha de conocerse mediante cada Veda, el hacedor del Vedanta y el conocedor de los Vedas. El verso le atribuye tanto la facultad de conocer como la meta del conocimiento sagrado.
 
 ## 15.16
 
 ### Significado
 
-Hay estas dos personas en el mundo: lo perecedero y lo imperecedero. Todos los seres son lo perecedero; aquel que permanece inmutable es llamado lo imperecedero.
+Hay estas dos personas en el mundo: lo perecedero y lo imperecedero. Todos los seres son lo perecedero; aquel que permanece sin cambios es llamado lo imperecedero.
 
 ### Explicación
 
-La distinción reúne la existencia cambiante y un principio perdurable en dos términos, *kshara* y *akshara*. Su identificación precisa es objeto de debate. Shankara interpreta el segundo aquí mediante el poder causal inmanifiesto, mientras que Ramanuja entiende el contraste mediante los seres atados y los liberados; otros comentaristas subrayan los cuerpos cambiantes y el experimentador perdurable. El verso siguiente introduce a la persona suprema, de modo que este par sirve de base para una distinción ulterior. [4]
+La distinción reúne la existencia cambiante y un principio perdurable en dos términos, *kshara* y *akshara*. Su identificación precisa es objeto de debate. Shankara interpreta el segundo aquí mediante el poder causal inmanifiesto, mientras que Ramanuja entiende el contraste mediante los sí mismos atados y los liberados; otros comentaristas subrayan los cuerpos cambiantes y el sujeto perdurable de la experiencia. El verso siguiente introduce a la persona suprema, de modo que este par sirve de base para una distinción ulterior. [4]
 
 ## 15.17
 
@@ -205,7 +205,7 @@ Quien me conoce de este modo, libre de engaño, como la persona suprema, conoce 
 
 ### Explicación
 
-De la persona no engañada que conoce a Krishna como la persona suprema se dice que conoce el todo y lo adora con todo su ser. El conocimiento de la supremacía de Krishna conduce directamente a la devoción completa. Este es el resultado de comprender su relación con el mundo perecedero, el principio imperecedero y el ser vivo.
+De la persona no engañada que conoce a Krishna como la persona suprema se dice que conoce el todo y lo adora con todo su ser. El conocimiento de la supremacía de Krishna conduce directamente a la devoción completa. Este es el resultado de comprender su relación con el mundo perecedero, el principio imperecedero y el sí mismo viviente.
 
 ## 15.20
 
@@ -215,7 +215,7 @@ Así he enseñado esta enseñanza sumamente secreta, oh ser sin pecado. Comprend
 
 ### Explicación
 
-Krishna llama a esto la enseñanza sumamente secreta. Comprenderla hace sabia a una persona y cumple lo que ha de cumplirse. La enseñanza incluye el árbol de la existencia mundana, la liberación mediante el desapego, la relación del ser vivo con Krishna y su supremacía sobre lo perecedero y lo imperecedero. El conocimiento de la persona suprema completa la instrucción del capítulo.
+Krishna llama a esto la enseñanza sumamente secreta. Comprenderla hace sabia a una persona y cumple lo que ha de cumplirse. La enseñanza incluye el árbol de la existencia mundana, la liberación mediante el desapego, la relación del sí mismo viviente con Krishna y su supremacía sobre lo perecedero y lo imperecedero. El conocimiento de la persona suprema completa la instrucción del capítulo.
 
 ## Fuentes
 
@@ -223,7 +223,7 @@ Krishna llama a esto la enseñanza sumamente secreta. Comprenderla hace sabia a 
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo XV.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y las explicaciones anteriores son redacción original basada en el sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
 
-3. **Shankara y Ramanuja sobre 15.7.** Sus comentarios sánscritos originales explican la palabra *amsha* y la relación entre el ser vivo y lo divino de maneras distintas. [Texto sánscrito y comentarios sobre 15.7](https://www.bhagavadgita.eu/en/?p=5062).
+3. **Shankara y Ramanuja sobre 15.7.** Sus comentarios sánscritos originales explican la palabra *amsha* y la relación entre el sí mismo viviente y lo divino de maneras distintas. [Texto sánscrito y comentarios sobre 15.7](https://www.bhagavadgita.eu/en/?p=5062).
 
 4. **Comentarios sánscritos tradicionales sobre 15.16.** Las identificaciones de lo perecedero y lo imperecedero difieren entre los comentarios; la comparación en la explicación distingue esas lecturas. [Texto sánscrito y comentarios sobre 15.16](https://www.bhagavadgita.eu/en/?p=5080).
 

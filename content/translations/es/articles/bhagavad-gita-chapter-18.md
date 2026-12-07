@@ -13,25 +13,25 @@ textSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e
 sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 ---
 
-Krishna distingue la renuncia del abandono de los frutos, explica las causas de la acción y clasifica el conocimiento, la acción y al agente según las gunas. Expone los deberes de los cuatro varnas y la consecución de Brahman, y luego ordena la devoción y el refugio en él. Arjuna declara que obedecerá. Sanjaya concluye afirmando la fortuna y la victoria allí donde están presentes Krishna y Arjuna, portador del arco.
+Krishna distingue la renuncia del abandono, explica las causas de la acción y clasifica el conocimiento, la acción y al agente según las gunas. Expone los deberes de los cuatro varnas y la consecución de Brahman, y luego ordena la devoción y el refugio en él. Arjuna declara que obedecerá. Sanjaya concluye afirmando la fortuna y la victoria allí donde están presentes Krishna y Arjuna, portador del arco.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
 
 ## 18.1
 
 ### Significado
 
-Arjuna dijo: Hrishikesha de poderosos brazos, destructor de Keshi, deseo conocer la verdad de la renuncia y del abandono de los frutos, cada uno por separado.
+Arjuna dijo: Hrishikesha de poderosos brazos, destructor de Keshi, deseo conocer la verdad de la renuncia y del abandono, cada uno por separado.
 
 ### Explicación
 
-Arjuna pide a Krishna que distinga *saṃnyāsa*, la renuncia, de *tyāga*, el abandono de los frutos. Quiere que el significado de cada uno se exponga por separado. La pregunta retoma una cuestión central del diálogo: qué es lo que debe abandonarse cuando se busca la liberación mediante el conocimiento, la acción y la devoción.
+Arjuna pide a Krishna que distinga *saṃnyāsa*, la renuncia, de *tyāga*, el abandono. Quiere que el significado de cada uno se exponga por separado. La pregunta retoma una cuestión central del diálogo: qué es lo que debe abandonarse cuando se busca la liberación mediante el conocimiento, la acción y la devoción.
 
 ## 18.2
 
 ### Significado
 
-El Señor dijo: Los sabios entienden la renuncia como dejar de lado las acciones emprendidas para obtener resultados deseados. Los discernidores describen el abandono como renunciar a los frutos de todas las acciones.
+El Señor bienaventurado dijo: Los sabios entienden la renuncia como dejar de lado las acciones emprendidas para obtener resultados deseados. Los discernidores describen el abandono como renunciar a los frutos de todas las acciones.
 
 ### Explicación
 
@@ -41,17 +41,17 @@ Krishna ofrece dos definiciones. *Saṃnyāsa* es el abandono de las acciones em
 
 ### Significado
 
-Algunas personas reflexivas dicen que la acción debe abandonarse porque conlleva faltas. Otras dicen que el sacrificio, la dadivosidad y la austeridad no deben abandonarse.
+Algunas personas reflexivas dicen que la acción debe abandonarse porque conlleva faltas. Otras dicen que el sacrificio, la donación y la austeridad no deben abandonarse.
 
 ### Explicación
 
-Krishna recoge dos opiniones sobre el abandono de la acción. Unos consideran que la acción es defectuosa y, por tanto, debe abandonarse; otros dicen que el sacrificio, la dadivosidad y la austeridad deben continuar. Su propio juicio sigue en 18.4–6, donde mantiene estas prácticas y prescribe el abandono del apego y de sus frutos.
+Krishna recoge dos opiniones sobre el abandono de la acción. Unos consideran que la acción es defectuosa y, por tanto, debe abandonarse; otros dicen que el sacrificio, la donación y la austeridad deben continuar. Su propio juicio sigue en 18.4–6, donde mantiene estas prácticas y prescribe el abandono del apego y de sus frutos.
 
 ## 18.4
 
 ### Significado
 
-Escucha mi juicio firme sobre el abandono, el primero de los bharatas. El abandono, tigre entre los hombres, ha sido descrito como triple.
+Escucha mi juicio firme sobre el abandono, oh principal entre los bharatas. El abandono, tigre entre los hombres, ha sido descrito como triple.
 
 ### Explicación
 
@@ -61,11 +61,11 @@ Krishna pide a Arjuna que escuche su juicio firme acerca del abandono. Anuncia q
 
 ### Significado
 
-El sacrificio, la dadivosidad y la austeridad no deben abandonarse; deben practicarse. El sacrificio, la dadivosidad y la austeridad purifican a quienes comprenden.
+El sacrificio, la donación y la austeridad no deben abandonarse; deben practicarse. El sacrificio, la donación y la austeridad purifican a quienes comprenden.
 
 ### Explicación
 
-El sacrificio, la dadivosidad y la austeridad deben realizarse, no abandonarse. Krishna da como razón su efecto purificador. Esto responde al desacuerdo mencionado en 18.3 afirmando estas tres prácticas antes de precisar en 18.6 el abandono que debe acompañarlas.
+El sacrificio, la donación y la austeridad deben realizarse, no abandonarse. Krishna da como razón su efecto purificador. Esto responde al desacuerdo mencionado en 18.3 afirmando estas tres prácticas antes de precisar en 18.6 el abandono que debe acompañarlas.
 
 ## 18.6
 
@@ -75,7 +75,7 @@ Incluso estas acciones deben realizarse renunciando al apego y a sus frutos. Est
 
 ### Explicación
 
-Incluso el sacrificio, la dadivosidad y la austeridad deben realizarse sin apego y sin reclamar sus frutos. Krishna presenta esto como su juicio firme. Su continuidad y el abandono del apego quedan así prescritos conjuntamente.
+Incluso el sacrificio, la donación y la austeridad deben realizarse sin apego y sin reclamar sus frutos. Krishna presenta esto como su juicio firme. Su continuidad y el abandono del apego quedan así prescritos conjuntamente.
 
 ## 18.7
 
@@ -85,7 +85,7 @@ La renuncia a la acción prescrita no es apropiada. Abandonarla por engaño se d
 
 ### Explicación
 
-Dejar la acción prescrita por engaño se llama abandono tamásico. Krishna dice que abandonar tal acción no es apropiado. La descripción identifica tanto lo que se deja de lado —el deber prescrito— como el motivo engañoso que hace tamásico su abandono.
+Dejar la acción prescrita por engaño se llama abandono tamásico. Krishna dice que abandonar tal acción no es apropiado. La descripción identifica tanto lo que se deja de lado —el deber prescrito— como el motivo nacido de la confusión que hace tamásico su abandono.
 
 ## 18.8
 
@@ -95,7 +95,7 @@ Cuando alguien abandona una acción simplemente porque es penosa, por temor a la
 
 ### Explicación
 
-El abandono es rajásico cuando una persona deja una acción porque es penosa o acarrea penalidad corporal. Krishna dice que esto no produce el fruto del abandono. El temor al sufrimiento, más que la libertad frente al apego, motiva la negativa a realizar la acción.
+El abandono es rajásico cuando una persona deja una acción porque es penosa o acarrea penalidad corporal. Krishna dice que esto no produce el fruto del abandono. El temor al sufrimiento, y no la libertad frente al apego, motiva la negativa a realizar la acción.
 
 ## 18.9
 
@@ -181,11 +181,11 @@ Tras nombrar las cinco causas, Krishna rechaza la opinión de que el ser aislado
 
 ### Significado
 
-Aquel cuya disposición está libre de apropiación egoica y cuya comprensión no está manchada, aunque mate a esta gente, ni mata ni queda atado.
+Aquel cuya disposición está libre de pretensión egoica de autoría y cuya comprensión no está manchada, aunque mate a esta gente, ni mata ni queda atado.
 
 ### Explicación
 
-Krishna dice que quien carece de apropiación egoica y tiene una comprensión sin mancha ni mata ni queda atado, aun matando a estas personas. Shankara lo explica por la no-agencia última del Ser; Ramanuja explica la agencia individual como dependiente del Señor que mora en el interior. La afirmación se refiere tanto a matar como a la ausencia de atadura kármica. [3]
+Krishna dice que quien carece de pretensión egoica de autoría y tiene una comprensión sin mancha ni mata ni queda atado, aun matando a estas personas. Shankara lo explica por la no-agencia última del Ser; Ramanuja explica la agencia individual como dependiente del Señor que mora en el interior. La afirmación se refiere tanto a matar como a la ausencia de atadura kármica. [3]
 
 ## 18.18
 
@@ -215,7 +215,7 @@ Conoce como sátvico el conocimiento por el cual se ve una única realidad imper
 
 ### Explicación
 
-El conocimiento sátvico ve una realidad imperecedera en todos los seres, indivisa en medio de sus divisiones. Shankara lo interpreta como el único Ser indiviso; Ramanuja lo interpreta como la naturaleza común imperecedera de los seres individuales. Ambas explicaciones abordan la visión de unidad del verso, difiriendo en cuanto a la identidad de los seres. [3]
+El conocimiento sátvico ve una realidad imperecedera en todos los seres, indivisa en medio de sus divisiones. Shankara lo interpreta como el único Ser indiviso; Ramanuja lo interpreta como la naturaleza común imperecedera de los sí mismos individuales. Ambas explicaciones abordan la visión de unidad del verso, difiriendo en cuanto a la identidad de los sí mismos. [3]
 
 ## 18.21
 
@@ -235,7 +235,7 @@ El conocimiento que se aferra a una sola cosa limitada como si fuera el todo, si
 
 ### Explicación
 
-El conocimiento tamásico se fija en una sola cosa limitada como si fuese el todo. Krishna lo describe como carente de razón sólida, incapaz de captar la realidad y estrecho de alcance. Esto completa los tres tipos de conocimiento, pasando de la realidad indivisa, por las realidades separadas, hasta la fijación en un fragmento.
+El conocimiento tamásico se fija en una sola cosa limitada como si fuese el todo. Krishna dice que carece de razón sólida, no capta la realidad y tiene un alcance limitado. Esto completa los tres tipos de conocimiento, pasando de la realidad indivisa, por las realidades separadas, hasta la fijación en un fragmento.
 
 ## 18.23
 
@@ -371,7 +371,7 @@ La perseverancia tamásica mantiene a una persona sin discernimiento aferrada al
 
 ### Significado
 
-Ahora escucha de mí acerca de las tres clases de felicidad, el primero de los bharatas: aquella en la que uno llega a deleitarse mediante la práctica y alcanza el fin del sufrimiento—
+Ahora escucha de mí acerca de las tres clases de felicidad, oh principal entre los bharatas: aquella en la que uno llega a deleitarse mediante la práctica y alcanza el fin del sufrimiento—
 
 ### Explicación
 
@@ -431,11 +431,11 @@ Krishna nombra a brahmanes, kshatriyas, vaishyas y shudras y dice que sus debere
 
 ### Significado
 
-Calma, dominio de los sentidos, austeridad, pureza, paciencia, rectitud, conocimiento, comprensión realizada y confianza en la enseñanza sagrada son la labor del brahmán que surge de la naturaleza.
+Calma, dominio de los sentidos, austeridad, pureza, paciencia, rectitud, conocimiento, comprensión por experiencia directa y confianza en la enseñanza sagrada son la labor del brahmán que surge de la naturaleza.
 
 ### Explicación
 
-La labor del brahmán comprende calma, control de los sentidos, austeridad, pureza, paciencia, rectitud, conocimiento, comprensión realizada y fe en la enseñanza sagrada. Krishna describe estas cualidades como surgidas de la naturaleza del brahmán. *Jñāna* y *vijñāna* distinguen el conocimiento de la comprensión realizada; *āstikya* nombra la afirmación de la enseñanza sagrada.
+La labor del brahmán comprende calma, control de los sentidos, austeridad, pureza, paciencia, rectitud, conocimiento, comprensión por experiencia directa y fe en la enseñanza sagrada. Krishna describe estas cualidades como surgidas de la naturaleza del brahmán. *Jñāna* y *vijñāna* distinguen el conocimiento de la comprensión por experiencia directa; *āstikya* nombra la afirmación de la enseñanza sagrada.
 
 ## 18.43
 
@@ -451,11 +451,11 @@ La labor del kshatriya incluye valor, vigor, perseverancia, capacidad, negativa 
 
 ### Significado
 
-La agricultura, el cuidado del ganado y el comercio son la labor del vaishya que surge de la naturaleza. El trabajo consistente en servicio es asimismo la labor del shudra que surge de la naturaleza.
+La agricultura, el cuidado del ganado bovino y el comercio son la labor del vaishya que surge de la naturaleza. El trabajo consistente en servicio es asimismo la labor del shudra que surge de la naturaleza.
 
 ### Explicación
 
-Krishna asigna la agricultura, el cuidado del ganado y el comercio al vaishya, y el trabajo consistente en servicio al shudra. Ambos se describen como surgidos de sus respectivas naturalezas. Esto completa la exposición de la labor de los cuatro varnas iniciada en 18.41.
+Krishna asigna la agricultura, el cuidado del ganado bovino y el comercio al vaishya, y el trabajo consistente en servicio al shudra. Ambos se describen como surgidos de sus respectivas naturalezas. Esto completa la exposición de la labor de los cuatro varnas iniciada en 18.41.
 
 ## 18.45
 
@@ -531,7 +531,7 @@ El practicante posee una comprensión purificada, gobierna el ser mediante la pe
 
 ### Significado
 
-—frecuentando la soledad, comiendo con sobriedad, gobernando el habla, el cuerpo y la mente, siempre atento al yoga de la meditación y asumiendo con firmeza el desapasionamiento—
+—frecuentando la soledad, comiendo con sobriedad, gobernando el habla, el cuerpo y la mente, siempre dedicado al yoga de la meditación y asumiendo con firmeza el desapasionamiento—
 
 ### Explicación
 
@@ -541,11 +541,11 @@ El practicante vive en soledad, come con sobriedad, refrena el habla, el cuerpo 
 
 ### Significado
 
-—soltando el egoísmo, el poder dominante, la arrogancia, el deseo, la ira y la posesividad, libre de «mío» y en paz, uno se vuelve apto para establecerse en Brahman.
+—soltando el egoísmo, el poder avasallador, la arrogancia, el deseo, la ira y la posesividad, libre de «mío» y en paz, uno se vuelve apto para establecerse en Brahman.
 
 ### Explicación
 
-El practicante abandona el egoísmo, el poder dominante, la arrogancia, el deseo, la ira y la posesividad. Libre de la pretensión de «mío» y en paz, tal persona se vuelve apta para establecerse en Brahman. Esto completa la frase de 18.51–53.
+El practicante abandona el egoísmo, el poder avasallador, la arrogancia, el deseo, la ira y la posesividad. Libre de la pretensión de «mío» y en paz, tal persona se vuelve apta para establecerse en Brahman. Esto completa la frase de 18.51–53.
 
 ## 18.54
 
@@ -585,7 +585,7 @@ Encomendándome mentalmente todas las acciones, tomándome como el fin supremo y
 
 ### Explicación
 
-Se instruye a Arjuna a entregar mentalmente todas las acciones a Krishna, hacer de Krishna su fin supremo, apoyarse en el buddhi-yoga y mantener su mente constantemente en él. La dedicación de la acción, la comprensión disciplinada y la atención sostenida se dan juntas. La seguridad y la advertencia que siguen conciernen a esta instrucción.
+Se instruye a Arjuna a entregar mentalmente todas las acciones a Krishna, hacer de Krishna su fin supremo, apoyarse en el buddhi-yoga y mantener su mente constantemente en él. La dedicación de la acción, la comprensión disciplinada y la atención sostenida se dan juntas. La promesa y la advertencia que siguen conciernen a esta instrucción.
 
 ## 18.58
 
@@ -631,7 +631,7 @@ El Señor mora en el corazón de cada ser y hace girar a los seres mediante su m
 
 ### Significado
 
-Refúgiate solo en él con todo tu ser, descendiente de Bharata. Por su gracia, alcanzarás la paz suprema y el estado perdurable.
+Refúgiate únicamente en él con todo tu ser, descendiente de Bharata. Por su gracia, alcanzarás la paz suprema y el estado perdurable.
 
 ### Explicación
 
@@ -661,21 +661,21 @@ Krishna pide a Arjuna que escuche una vez más su palabra suprema y más secreta
 
 ### Significado
 
-Mantén tu mente en mí, hazte mi devoto, adórame e inclínate ante mí. Vendrás solo a mí: te lo prometo en verdad, pues me eres querido.
+Mantén tu mente en mí, hazte mi devoto, adórame e inclínate ante mí. Vendrás únicamente a mí: te lo prometo en verdad, pues me eres querido.
 
 ### Explicación
 
-Krishna ordena a Arjuna mantener su mente en él, hacerse su devoto, adorarlo e inclinarse ante él. Promete que Arjuna vendrá solo a él, declarando verdadera la promesa porque Arjuna le es querido. La instrucción repite los mandatos devocionales dados en 9.34.
+Krishna ordena a Arjuna mantener su mente en él, hacerse su devoto, adorarlo e inclinarse ante él. Promete que Arjuna vendrá únicamente a él, declarando verdadera la promesa porque Arjuna le es querido. La instrucción repite los mandatos devocionales dados en 9.34.
 
 ## 18.66
 
 ### Significado
 
-Abandonando todos los dharmas, refúgiate solo en mí. Yo te liberaré de toda falta; no te aflijas.
+Abandonando todos los dharmas, refúgiate únicamente en mí. Yo te liberaré de toda falta; no te aflijas.
 
 ### Explicación
 
-Krishna ordena el abandono de todos los dharmas y el refugio solo en él, prometiendo la liberación de todos los pecados. Shankara interpreta el abandono mediante la dejación de las acciones y el establecimiento en el conocimiento del ser. Ramanuja explica la entrega de la agencia y los frutos mientras se realizan los deberes dedicados, y también el abandono de los onerosos ritos expiatorios confiando en el Señor. Krishna concluye: «No te aflijas». [3]
+Krishna ordena el abandono de todos los dharmas y el refugio únicamente en él, prometiendo la liberación de todos los pecados. Shankara interpreta el abandono mediante la dejación de las acciones y el establecimiento en el conocimiento del ser. Ramanuja explica la entrega de la agencia y los frutos mientras se realizan los deberes dedicados, y también el abandono de los onerosos ritos expiatorios confiando en el Señor. Krishna concluye: «No te aflijas». [3]
 
 ## 18.67
 
@@ -701,11 +701,11 @@ Quien explica este secreto supremo entre los devotos de Krishna, con devoción s
 
 ### Significado
 
-Nadie entre los seres humanos me presta un servicio más querido que esa persona, y nadie en la tierra me será más querido.
+Nadie entre los seres humanos me presta un servicio más querido que el que me presta esa persona, y nadie en la tierra me será más querido.
 
 ### Explicación
 
-Krishna dice que ninguna persona le presta un servicio más querido que el maestro descrito en 18.68, y que nadie en la tierra le será más querido. El acto elogiado es explicar este secreto supremo entre sus devotos con devoción.
+Krishna dice que ninguna persona le presta un servicio más querido que el que le presta el maestro descrito en 18.68, y que nadie en la tierra le será más querido. El acto elogiado es explicar este secreto supremo entre sus devotos con devoción.
 
 ## 18.70
 

@@ -15,7 +15,7 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna distingue las cualidades divinas de las asúricas, afirmando que las divinas conducen a la liberación y las asúricas a la atadura. Describe las creencias, los deseos y las acciones de las personas asúricas, su caída en el infierno y sus nacimientos repetidos en vientres asúricos. El capítulo termina nombrando el deseo, la ira y la codicia como puertas del infierno y estableciendo las escrituras como autoridad para lo que debe y no debe hacerse.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–2]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–2]
 
 ## 16.1
 
@@ -25,17 +25,17 @@ El Señor dijo: La intrepidez, la pureza de la disposición interior, la firmeza
 
 ### Explicación
 
-Las primeras cualidades de la dote divina son la intrepidez, la pureza de la disposición interior y la firmeza en el conocimiento y el yoga. Krishna nombra luego la dadivosidad, el dominio de los sentidos, el sacrificio, el estudio sagrado, la austeridad y la rectitud. Estas son las cualidades de quienes nacen con la dote divina, cuyo resultado es la liberación. La lista continúa a lo largo de los dos versos siguientes.
+Las primeras cualidades de la dote divina son la intrepidez, la pureza de la disposición interior y la firmeza en el conocimiento y el yoga. Krishna nombra luego el dar, el dominio de los sentidos, el sacrificio, el estudio sagrado, la austeridad y la rectitud. Estas son las cualidades de quienes nacen con la dote divina, cuyo resultado es la liberación. La lista continúa a lo largo de los dos versos siguientes.
 
 ## 16.2
 
 ### Significado
 
-La no violencia, la veracidad, la ausencia de ira, la renuncia, la paz, la ausencia de maledicencia maliciosa, la compasión hacia los seres, la falta de codicia, la suavidad, el sentido de la vergüenza y la ausencia de ligereza inquieta—
+La no violencia, la veracidad, la ausencia de ira, la renuncia, la paz, la ausencia de búsqueda maliciosa de faltas, la compasión hacia los seres, la falta de codicia, la suavidad, el sentido de la vergüenza y la ausencia de ligereza inquieta—
 
 ### Explicación
 
-Las cualidades divinas incluyen la no violencia, la veracidad, la ausencia de ira, la renuncia y la paz. Krishna añade la ausencia de maledicencia maliciosa, la compasión hacia los seres, la ausencia de codicia, la suavidad, la vergüenza y la ausencia de ligereza inquieta. La vergüenza aquí es la contención frente a la conducta deshonrosa. La lista describe tanto las disposiciones como la conducta pertenecientes a la dote divina.
+Las cualidades divinas incluyen la no violencia, la veracidad, la ausencia de ira, la renuncia y la paz. Krishna añade la ausencia de búsqueda maliciosa de faltas, la compasión hacia los seres, la ausencia de codicia, la suavidad, la vergüenza y la ausencia de ligereza inquieta. La vergüenza aquí es la contención frente a la conducta deshonrosa. La lista describe tanto las disposiciones como la conducta pertenecientes a la dote divina.
 
 ## 16.3
 
@@ -51,11 +51,11 @@ El vigor, el perdón, la determinación, la pureza, la ausencia de hostilidad y 
 
 ### Significado
 
-La pretensión, la arrogancia, la presunción, la ira, la aspereza y la ignorancia pertenecen a quien ha nacido con una dote asúrica, Partha.
+El fingimiento, la arrogancia, la presunción, la ira, la aspereza y la ignorancia pertenecen a quien ha nacido con una dote asúrica, Partha.
 
 ### Explicación
 
-La pretensión, la arrogancia, la presunción, la ira, la aspereza y la ignorancia son las cualidades de quienes nacen con la dote asúrica. La pretensión es la falsa exhibición de virtud o posición religiosa; la arrogancia y la presunción exaltan el propio yo. Estas cualidades contrastan con la sinceridad, la humildad, la suavidad y el conocimiento requeridos de la disposición divina. Krishna desarrolla el carácter asúrico en los versos que siguen.
+El fingimiento, la arrogancia, la presunción, la ira, la aspereza y la ignorancia son las cualidades de quienes nacen con la dote asúrica. El fingimiento es la falsa exhibición de virtud o posición religiosa; la arrogancia y la presunción exaltan el propio yo. Estas cualidades contrastan con la sinceridad, la humildad, la suavidad y el conocimiento requeridos de la disposición divina. Krishna desarrolla el carácter asúrico en los versos que siguen.
 
 ## 16.5
 
@@ -85,7 +85,7 @@ Las personas asúricas no comprenden qué debe emprenderse y qué debe evitarse.
 
 ### Explicación
 
-Las personas asúricas no conocen *pravritti* y *nivritti*, qué conducta debe emprenderse y qué debe evitarse. Krishna también les niega la pureza, la conducta adecuada y la veracidad. Su falta de discernimiento se une, por tanto, a fallos de observancia y de carácter. El capítulo termina declarando las escrituras como la autoridad para decidir qué debe y qué no debe hacerse.
+Las personas asúricas no conocen *pravritti* y *nivritti*, qué conducta debe emprenderse y qué debe evitarse. Krishna también afirma que carecen de pureza, conducta adecuada y veracidad. Su falta de discernimiento se une, por tanto, a fallos de observancia y de carácter. El capítulo termina declarando las escrituras como la autoridad para decidir qué debe y qué no debe hacerse.
 
 ## 16.8
 
@@ -95,7 +95,7 @@ Dicen que el mundo carece de verdad, de fundamento y de un Señor, surgiendo de 
 
 ### Explicación
 
-Las personas asúricas dicen que el mundo carece de verdad, de fundamento y de un Señor. Atribuyen su origen a la unión sexual del hombre y la mujer y nombran al deseo como su causa. Krishna presenta este relato de un mundo sin dios como parte de la perspectiva asúrica, antes de describir la conducta dañina de quienes la sostienen.
+Las personas asúricas dicen que el mundo carece de verdad, de fundamento y de un Señor. Atribuyen su origen a la unión sexual entre macho y hembra y nombran al deseo como su causa. Krishna presenta este relato de un mundo sin dios como parte de la perspectiva asúrica, antes de describir la conducta dañina de quienes la sostienen.
 
 ## 16.9
 
@@ -111,11 +111,11 @@ Quienes sostienen la opinión precedente son llamados perdidos en sí mismos y d
 
 ### Significado
 
-Aferrándose al deseo insaciable, llenos de pretensión, orgullo y embriaguez, adoptan convicciones falsas por engaño y proceden con compromisos impuros.
+Aferrándose al deseo insaciable, llenos de fingimiento, orgullo y embriaguez, adoptan convicciones falsas por engaño y proceden con compromisos impuros.
 
 ### Explicación
 
-Las personas asúricas se aferran al deseo que no puede satisfacerse. La pretensión, el orgullo y la embriaguez lo acompañan. El engaño las lleva a asirse a convicciones falsas y a seguir compromisos impuros. Krishna describe tanto sus apetitos como las creencias y observancias mediante las cuales los llevan a cabo, continuando el relato de su falta de verdad y conducta adecuada.
+Las personas asúricas se aferran al deseo que no puede satisfacerse. El fingimiento, el orgullo y la embriaguez lo acompañan. El engaño las lleva a asirse a convicciones falsas y a seguir compromisos impuros. Krishna describe tanto sus apetitos como las creencias y observancias mediante las cuales los llevan a cabo, continuando el relato de su falta de verdad y conducta adecuada.
 
 ## 16.11
 
@@ -135,17 +135,17 @@ Atados por cientos de cuerdas de expectativa, entregados al deseo y a la ira, bu
 
 ### Explicación
 
-Cientos de expectativas los atan como cuerdas. Dedicados al deseo y a la ira, acumulan riqueza por medios injustos para poder satisfacer sus deseos. Krishna nombra explícitamente tanto los medios ilícitos como el propósito de la adquisición. Los versos siguientes citan sus jactancias sobre la riqueza, la conquista, el poder y la exhibición religiosa.
+Cientos de expectativas los atan como cuerdas. Dedicados al deseo y a la ira, acumulan riqueza por medios injustos para poder satisfacer sus deseos. Krishna nombra explícitamente tanto los medios injustos como el propósito de la adquisición. Los versos siguientes citan sus jactancias sobre la riqueza, la conquista, el poder y la exhibición religiosa.
 
 ## 16.13
 
 ### Significado
 
-«Hoy gané esto; obtendré aquel deseo. Esta riqueza es mía, y más volverá a ser mía.»
+«Hoy gané esto; cumpliré aquel deseo. Esta riqueza es mía, y más volverá a ser mía.»
 
 ### Explicación
 
-El discurso citado expresa posesión y adquisición planeada: esto se ha ganado, otro deseo se obtendrá y la riqueza presente crecerá. Krishna ofrece las propias afirmaciones de la persona asúrica en primera persona. Estas jactancias ilustran las muchas expectativas y la búsqueda de riqueza para el disfrute descritas en el verso anterior.
+El discurso citado expresa posesión y adquisición planeada: esto se ha ganado, se cumplirá otro deseo y la riqueza presente crecerá. Krishna ofrece las propias afirmaciones de la persona asúrica en primera persona. Estas jactancias ilustran las muchas expectativas y la búsqueda de riqueza para el disfrute descritas en el verso anterior.
 
 ## 16.14
 
@@ -165,7 +165,7 @@ El hablante se jacta de haber matado a un enemigo y pretende matar a otros. Lueg
 
 ### Explicación
 
-La riqueza y el nacimiento noble se convierten en motivos para afirmar que nadie es igual al hablante. También se jacta de que sacrificará, dará y se regocijará. Krishna llama a esto ignorancia y engaño. El sacrificio y la dadivosidad se incluyen en la jactancia porque también pueden usarse para proclamar riqueza y superioridad.
+La riqueza y el nacimiento noble se convierten en motivos para afirmar que nadie es igual al hablante. También se jacta de que sacrificará, dará y se regocijará. Krishna llama a esto ignorancia y engaño. El sacrificio y el dar se incluyen en la jactancia porque también pueden usarse para proclamar riqueza y superioridad.
 
 ## 16.16
 
@@ -181,11 +181,11 @@ Confundidos por muchos pensamientos, atrapados en el engaño y apegados al disfr
 
 ### Significado
 
-Autoglorificándose, rígidos y embriagados por la riqueza y el honor, realizan sacrificios solo de nombre, con pretensión y sin observancia adecuada.
+Autoglorificándose, rígidos y embriagados por la riqueza y el honor, realizan sacrificios solo de nombre, con fingimiento y sin observancia adecuada.
 
 ### Explicación
 
-Las personas asúricas se glorifican a sí mismas, permanecen obstinadas y están embriagadas por la riqueza y el honor. Sus sacrificios son sacrificios solo de nombre, realizados para exhibición y sin las observancias prescritas. Krishna distingue la pretensión de sacrificar de la ejecución adecuada. Sus actos religiosos están gobernados por el mismo orgullo y la misma pretensión descritos entre sus otras cualidades.
+Las personas asúricas se glorifican a sí mismas, permanecen obstinadas y están embriagadas por la riqueza y el honor. Sus sacrificios son sacrificios solo de nombre, realizados para exhibición y sin las observancias prescritas. Krishna distingue la pretensión de sacrificar de la ejecución adecuada. Sus actos religiosos están gobernados por el mismo orgullo y el mismo fingimiento descritos entre sus otras cualidades.
 
 ## 16.18
 
@@ -201,11 +201,11 @@ Apoyándose en el egoísmo, la fuerza, la arrogancia, el deseo y la ira, odian a
 
 ### Significado
 
-A esas personas odiosas, crueles e infaustas, las más bajas entre los seres humanos, las arrojo continuamente dentro del ciclo de la existencia en vientres asúricos.
+A esas personas llenas de odio, crueles e infaustas, las más bajas entre los seres humanos, las arrojo continuamente dentro del ciclo de la existencia en vientres asúricos.
 
 ### Explicación
 
-Krishna declara que arroja repetidamente a estas personas odiosas, crueles e infaustas en vientres asúricos dentro del samsara. Las llama las más bajas entre los seres humanos. El verso atribuye explícitamente a él su castigo y sus nacimientos repetidos. Su crueldad y su odio conducen a una encarnación continuada entre seres de la misma clase asúrica.
+Krishna declara que arroja repetidamente a estas personas llenas de odio, crueles e infaustas en vientres asúricos dentro del samsara. Las llama las más bajas entre los seres humanos. El verso atribuye explícitamente a él su castigo y sus nacimientos repetidos. Su crueldad y su odio conducen a una encarnación continuada entre seres de la misma clase asúrica.
 
 ## 16.20
 
@@ -231,7 +231,7 @@ El deseo, la ira y la codicia son las tres puertas del infierno, y Krishna las l
 
 ### Significado
 
-Liberado de estas tres puertas de la oscuridad, hijo de Kunti, una persona actúa para el bien del ser y alcanza así la meta suprema.
+Liberada de estas tres puertas de la oscuridad, hijo de Kunti, una persona actúa para el bien del ser y alcanza así la meta suprema.
 
 ### Explicación
 

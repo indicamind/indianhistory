@@ -1,8 +1,8 @@
 ---
-title: 'Bhagavad Gita, capítulo 17: fe, disciplina y entrega'
+title: 'Bhagavad Gita, capítulo 17: fe, disciplina y donación'
 excerpt: >-
   Un significado original y una explicación contextual de cada verso sobre la
-  fe, la alimentación, el sacrificio, la austeridad, la entrega y Om Tat Sat.
+  fe, la alimentación, el sacrificio, la austeridad, la donación y Om Tat Sat.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
 tags:
@@ -13,9 +13,9 @@ textSourceHash: ee82a9c19928f0666982ac3ea580e0c5be6852efb7e1b0e0eebc762377cae716
 sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 ---
 
-Arjuna pregunta por la fe de quienes rinden culto sin seguir las reglas de las escrituras. Krishna describe tres clases de fe y clasifica el culto, la alimentación, el sacrificio, la austeridad y la entrega según sattva, rajas y tamas. El capítulo concluye con Om Tat Sat y con la declaración de que el sacrificio, las dádivas y las austeridades realizados sin fe son asat y no dan fruto ni aquí ni en el más allá.
+Arjuna pregunta por la fe de quienes rinden culto sin seguir las reglas de las escrituras. Krishna describe tres clases de fe y clasifica el culto, la alimentación, el sacrificio, la austeridad y la donación según sattva, rajas y tamas. El capítulo concluye con Om Tat Sat y con la declaración de que el sacrificio, las dádivas y las austeridades realizados sin fe son asat y no dan fruto ni aquí ni en el más allá.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
 
 ## 17.1
 
@@ -25,7 +25,7 @@ Arjuna dijo: Krishna, quienes dejan de lado las indicaciones de las escrituras p
 
 ### Explicación
 
-Arjuna pregunta por los adoradores que tienen fe pero desatienden las indicaciones de las escrituras. Quiere saber si su entrega pertenece a sattva, rajas o tamas. La pregunta sigue a la declaración de Krishna de que la escritura es la autoridad para la conducta. Pregunta cómo las tres cualidades clasifican la práctica religiosa cuando hay fe pero falta la observancia prescrita.
+Arjuna pregunta por los adoradores que tienen fe pero desatienden las indicaciones de las escrituras. Quiere saber si su compromiso pertenece a sattva, rajas o tamas. La pregunta sigue a la declaración de Krishna de que la escritura es la autoridad para la conducta. Pregunta cómo las tres cualidades clasifican la práctica religiosa cuando hay fe pero falta la observancia prescrita.
 
 ## 17.2
 
@@ -35,7 +35,7 @@ El Señor dijo: La fe de los seres encarnados es triple y surge de su propia dis
 
 ### Explicación
 
-La fe se divide en formas sáttvica, rajásica y tamásica. Surge de *svabhava*, la propia disposición de la persona encarnada. Krishna aplica así a la fe misma las tres cualidades que rigen la naturaleza y la conducta encarnada. Los versos siguientes identifican sus distintos objetos de culto y sus efectos sobre la alimentación, el sacrificio, la austeridad y la entrega.
+La fe se divide en formas sáttvica, rajásica y tamásica. Surge de *svabhava*, la propia disposición de la persona encarnada. Krishna aplica así a la fe misma las tres cualidades que rigen la naturaleza y la conducta encarnada. Los versos siguientes identifican sus distintos objetos de culto y sus efectos sobre la alimentación, el sacrificio, la austeridad y la donación.
 
 ## 17.3
 
@@ -61,11 +61,11 @@ Las personas sáttvicas rinden culto a los dioses. Las personas rajásicas rinde
 
 ### Significado
 
-Aquellas personas que practican austeridades terribles no prescritas por las escrituras, unidas a la pretensión y al ego, e impulsadas por la fuerza del deseo y del apego—
+Aquellas personas que practican austeridades terribles no prescritas por las escrituras, unidas al fingimiento y al ego, e impulsadas por la fuerza del deseo y del apego—
 
 ### Explicación
 
-Las austeridades condenadas son prácticas terribles no prescritas por las escrituras. Quienes las realizan están impulsados por la pretensión, el ego, el deseo y el apego. Krishna identifica sus motivos antes de describir sus efectos corporales en el verso siguiente. Estas prácticas se distinguen de las austeridades corporales, verbales y mentales definidas posteriormente como disciplina adecuada.
+Las austeridades condenadas son prácticas terribles no prescritas por las escrituras. Quienes las realizan están impulsados por el fingimiento, el ego, el deseo y el apego. Krishna identifica sus motivos antes de describir sus efectos corporales en el verso siguiente. Estas prácticas se distinguen de las austeridades corporales, verbales y mentales definidas posteriormente como disciplina adecuada.
 
 ## 17.6
 
@@ -75,17 +75,17 @@ Atormentando insensatamente el conjunto de elementos dentro del cuerpo, y tambi�
 
 ### Explicación
 
-Tales practicantes atormentan el conjunto de elementos del cuerpo y al propio Krishna que habita en él. Los llama insensatos y poseedores de una resolución asúrica. La condena concierne tanto a la austeridad no autorizada como al daño infligido al cuerpo y al Señor que mora en su interior. Sigue a la exposición de la pretensión, el ego y el deseo que motivan sus prácticas.
+Tales practicantes atormentan el conjunto de elementos del cuerpo y al propio Krishna que habita en él. Los llama insensatos y poseedores de una resolución asúrica. La condena concierne tanto a la austeridad no autorizada como al daño infligido al cuerpo y al Señor que mora en su interior. Sigue a la exposición del fingimiento, el ego y el deseo que motivan sus prácticas.
 
 ## 17.7
 
 ### Significado
 
-Incluso el alimento que cada persona prefiere es de tres clases, al igual que el sacrificio, la austeridad y la entrega. Escucha las distinciones entre ellos.
+Incluso el alimento que cada persona prefiere es de tres clases, al igual que el sacrificio, la austeridad y la donación. Escucha las distinciones entre ellos.
 
 ### Explicación
 
-El alimento preferido, el sacrificio, la austeridad y la entrega tienen cada uno tres formas correspondientes a sattva, rajas y tamas. Krishna anuncia que los distinguirá. Se considera primero el alimento, seguido de las tres prácticas religiosas. Cada uno se clasifica según sus cualidades y, cuando se especifica, según su motivo y modo de realización.
+El alimento preferido, el sacrificio, la austeridad y la donación tienen cada uno tres formas correspondientes a sattva, rajas y tamas. Krishna anuncia que los distinguirá. Se considera primero el alimento, seguido de las tres prácticas religiosas. Cada uno se clasifica según sus cualidades y, cuando se especifica, según su motivo y modo de realización.
 
 ## 17.8
 
@@ -125,17 +125,17 @@ Un sacrificio ofrecido conforme a la regla prescrita, por quienes no esperan rec
 
 ### Explicación
 
-Un sacrificio sáttvico sigue la regla prescrita y se ofrece sin expectativa de recompensa. El sacrificante fija la mente en la obligación de que el sacrificio debe realizarse. Se requieren tanto la observancia adecuada como la libertad respecto del deseo por su fruto. Krishna aplica la misma combinación a las clasificaciones siguientes de austeridad y entrega.
+Un sacrificio sáttvico sigue la regla prescrita y se ofrece sin expectativa de recompensa. El sacrificante fija la mente en la obligación de que el sacrificio debe realizarse. Se requieren tanto la observancia adecuada como la libertad respecto del deseo por su fruto. Krishna aplica la misma combinación a las clasificaciones siguientes de austeridad y donación.
 
 ## 17.12
 
 ### Significado
 
-Pero un sacrificio ofrecido con la mirada puesta en su recompensa, o por ostentación, es rajásico. Sabe esto, el mejor de los Bharatas.
+Pero un sacrificio ofrecido con la mirada puesta en su recompensa, o por ostentación, es rajásico. Sabe esto, oh mejor de los Bharatas.
 
 ### Explicación
 
-Un sacrificio realizado por su recompensa o por ostentación es rajásico. El sacrificante busca un resultado o una ocasión para proclamar su condición religiosa. Krishna distingue este motivo de la determinación sáttvica de sacrificar porque el acto debe hacerse. El deseo por su fruto y la pretensión determinan la clasificación rajásica.
+Un sacrificio realizado por su recompensa o por ostentación es rajásico. El sacrificante busca un resultado o una ocasión para proclamar su condición religiosa. Krishna distingue este motivo de la determinación sáttvica de sacrificar porque el acto debe hacerse. El deseo por su fruto y el fingimiento determinan la clasificación rajásica.
 
 ## 17.13
 
@@ -191,21 +191,21 @@ Las tres austeridades del cuerpo, del habla y de la mente son sáttvicas cuando 
 
 ### Significado
 
-La austeridad practicada para obtener reconocimiento, honor y reverencia, y con pretensión, se declara aquí rajásica: es inestable y pasajera.
+La austeridad practicada para obtener reconocimiento, honor y reverencia, y con fingimiento, se declara aquí rajásica: es inestable y pasajera.
 
 ### Explicación
 
-La austeridad practicada para obtener reconocimiento, honor o reverencia, o realizada con pretensión, es rajásica. Krishna la llama inestable y pasajera. La recompensa pretendida es la estima de los demás, en contraste con la ausencia de búsqueda de recompensa en la austeridad sáttvica. La clasificación descansa en estos motivos y en la ostentación mediante la cual se realiza la austeridad.
+La austeridad practicada para obtener reconocimiento, honor o reverencia, o realizada con fingimiento, es rajásica. Krishna la llama inestable y pasajera. La recompensa pretendida es la estima de los demás, en contraste con la ausencia de búsqueda de recompensa en la austeridad sáttvica. La clasificación descansa en estos motivos y en la ostentación mediante la cual se realiza la austeridad.
 
 ## 17.19
 
 ### Significado
 
-La austeridad emprendida con obstinación ilusoria, mediante el tormento de uno mismo o con el propósito de destruir a otro, se llama tamásica.
+La austeridad emprendida con obstinación nacida de la confusión, mediante el tormento de uno mismo o con el propósito de destruir a otro, se llama tamásica.
 
 ### Explicación
 
-La austeridad tamásica se realiza mediante obstinación ilusoria, tormento de uno mismo o la intención de destruir a otro. Krishna condena tanto el sufrimiento autoinfligido como la austeridad dirigida a la destrucción de un enemigo. Estos propósitos la distinguen de las disciplinas corporales, verbales y mentales prescritas. También recuerdan las prácticas terribles y no autorizadas condenadas al comienzo del capítulo.
+La austeridad tamásica se realiza mediante obstinación nacida de la confusión, tormento de uno mismo o la intención de destruir a otro. Krishna condena tanto el sufrimiento autoinfligido como la austeridad dirigida a la destrucción de un enemigo. Estos propósitos la distinguen de las disciplinas corporales, verbales y mentales prescritas. También recuerdan las prácticas terribles y no autorizadas condenadas al comienzo del capítulo.
 
 ## 17.20
 
@@ -225,7 +225,7 @@ Pero una dádiva dada en aras de retribución, con la mirada puesta en una recom
 
 ### Explicación
 
-Una dádiva rajásica se hace para obtener retribución, por una recompensa esperada o de mala gana. El dador conserva así un derecho sobre lo que la dádiva ha de producir o se resiente al desprenderse de ella. Estos motivos distinguen el dar rajásico de la dádiva precedente hecha únicamente porque dar es obligatorio, sin expectativa de retorno.
+Una dádiva rajásica se hace para obtener retribución, por una recompensa esperada o de mala gana. El dador mantiene así una pretensión sobre lo que la dádiva ha de producir o se resiente al desprenderse de ella. Estos motivos distinguen el dar rajásico de la dádiva precedente hecha únicamente porque dar es obligatorio, sin expectativa de retorno.
 
 ## 17.22
 
@@ -235,7 +235,7 @@ Una dádiva dada en un lugar y un tiempo impropios, a receptores inadecuados, si
 
 ### Explicación
 
-Una dádiva es tamásica cuando se hace en un lugar o tiempo impropios, a receptores ineptos, sin respeto y con desprecio. La idoneidad del receptor y de la ocasión son requisitos de la clasificación, al igual que el modo de dar. Krishna incluye la falta de respeto y el desprecio junto con estas fallas al distinguir las dádivas tamásicas de las sáttvicas y rajásicas.
+Una dádiva es tamásica cuando se hace en un lugar o tiempo impropios, a receptores inadecuados, sin respeto y con desprecio. La idoneidad del receptor y de la ocasión son requisitos de la clasificación, al igual que el modo de dar. Krishna incluye la falta de respeto y el desprecio junto con estas fallas al distinguir las dádivas tamásicas de las sáttvicas y rajásicas.
 
 ## 17.23
 
@@ -245,17 +245,17 @@ Om Tat Sat es recordado como la triple designación de Brahman. Por ella fueron 
 
 ### Explicación
 
-Om Tat Sat es la triple designación de Brahman. Krishna dice que los brahmanes, los Vedas y los sacrificios fueron establecidos mediante ella en tiempos antiguos. La designación está conectada por ello con el origen y la autoridad de la práctica védica. Los versos siguientes distinguen el uso de cada expresión en el sacrificio, la austeridad y la entrega. [3]
+Om Tat Sat es la triple designación de Brahman. Krishna dice que los brahmanes, los Vedas y los sacrificios fueron establecidos mediante ella en tiempos antiguos. La designación está conectada por ello con el origen y la autoridad de la práctica védica. Los versos siguientes distinguen el uso de cada expresión en el sacrificio, la austeridad y la donación. [3]
 
 ## 17.24
 
 ### Significado
 
-Por tanto, las actividades prescritas de sacrificio, entrega y austeridad entre quienes hablan de Brahman siempre comienzan con la pronunciación de «Om».
+Por tanto, las actividades prescritas de sacrificio, donación y austeridad entre quienes hablan de Brahman siempre comienzan con la pronunciación de «Om».
 
 ### Explicación
 
-Quienes hablan de Brahman comienzan los actos prescritos de sacrificio, entrega y austeridad con la pronunciación de «Om». Krishna explica este uso mediante la declaración precedente de que Om Tat Sat es la triple designación de Brahman. Om marca el comienzo de los actos realizados conforme a la regla religiosa prescrita.
+Quienes hablan de Brahman comienzan los actos prescritos de sacrificio, donación y austeridad con la pronunciación de «Om». Krishna explica este uso mediante la declaración precedente de que Om Tat Sat es la triple designación de Brahman. Om marca el comienzo de los actos realizados conforme a la regla religiosa prescrita.
 
 ## 17.25
 
@@ -265,7 +265,7 @@ Con la pronunciación de «Tat», y sin aspirar a una recompensa, quienes buscan
 
 ### Explicación
 
-Los buscadores de la liberación pronuncian «Tat», que significa «Eso», mientras realizan sacrificios, austeridades y dádivas sin aspirar a sus frutos. La expresión remite los actos a Brahman más que a la recompensa buscada por quien los ejecuta. Esto conecta la designación sagrada con la renuncia a los resultados requerida repetidamente para la práctica religiosa sáttvica.
+Los buscadores de la liberación pronuncian «Tat», que significa «Eso», mientras realizan sacrificios, austeridades y dádivas sin aspirar a sus frutos. La expresión remite los actos a Brahman y no a la recompensa buscada por quien los ejecuta. Esto conecta la designación sagrada con la renuncia a los resultados requerida repetidamente para la práctica religiosa sáttvica.
 
 ## 17.26
 
@@ -275,17 +275,17 @@ Los buscadores de la liberación pronuncian «Tat», que significa «Eso», mien
 
 ### Explicación
 
-«Sat» se emplea para el ser o la realidad, para la bondad y para la acción encomiable. Krishna explica la palabra mediante estos sentidos relacionados. Es la tercera expresión en la designación Om Tat Sat, y su uso se extiende también al carácter de la acción religiosa. El verso siguiente la aplica a la firmeza en el sacrificio, la austeridad y la entrega.
+«Sat» se emplea para el ser o la realidad, para la bondad y para la acción encomiable. Krishna explica la palabra mediante estos sentidos relacionados. Es la tercera expresión en la designación Om Tat Sat, y su uso se extiende también al carácter de la acción religiosa. El verso siguiente la aplica a la firmeza en el sacrificio, la austeridad y la donación.
 
 ## 17.27
 
 ### Significado
 
-La firmeza en el sacrificio, la austeridad y la entrega se llama también «Sat», y la acción emprendida con ese propósito se denomina igualmente «Sat».
+La firmeza en el sacrificio, la austeridad y la donación se llama también «Sat», y la acción emprendida con ese propósito se denomina igualmente «Sat».
 
 ### Explicación
 
-La constancia en el sacrificio, la austeridad y la entrega se llama Sat. Los actos dirigidos a su propósito reciben también ese nombre. El término se aplica así tanto a sostener estas prácticas como a las acciones que las sirven. Krishna extiende los sentidos precedentes de ser, bondad y conducta encomiable a la realización continuada de las tres disciplinas religiosas.
+La constancia en el sacrificio, la austeridad y la donación se llama Sat. Los actos dirigidos a su propósito reciben también ese nombre. El término se aplica así tanto a sostener estas prácticas como a las acciones que las sirven. Krishna extiende los sentidos precedentes de ser, bondad y conducta encomiable a la realización continuada de las tres disciplinas religiosas.
 
 ## 17.28
 
@@ -295,7 +295,7 @@ Todo lo que se ofrece, se da, se practica como austeridad o se hace de otro modo
 
 ### Explicación
 
-Las ofrendas, dádivas, austeridades y otros actos realizados sin fe se llaman asat. Krishna les niega valor tanto después de la muerte como en esta vida. La fe es por tanto un requisito para la eficacia de estos actos, junto con las observancias y los motivos ya distinguidos. El capítulo termina declarando en qué se convierte la ejecución religiosa cuando falta esa fe.
+Las ofrendas, dádivas, austeridades y otros actos realizados sin fe se llaman asat. Krishna les niega valor tanto después de la muerte como en esta vida. La fe es por tanto un requisito para la eficacia de estos actos, junto con las observancias y los motivos ya distinguidos. El capítulo termina declarando qué sucede con la práctica religiosa cuando falta esa fe.
 
 ## Fuentes
 

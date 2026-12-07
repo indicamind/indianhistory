@@ -46,7 +46,7 @@ Quienes adoran la realidad imperecedera, indescriptible, no manifestada, omnipre
 
 ### Explicación
 
-El objeto adorado se describe como imperecedero, indescriptible, no manifestado, omnipresente, inconcebible, inmutable, inmóvil y constante. Shankara identifica esto con el Brahman no manifestado; Ramanuja lee el pasaje como la contemplación del yo distinto de la materia. La oración continúa en 12.4 con la disciplina de los practicantes y su logro. [3]
+El objeto adorado se describe como imperecedero, indescriptible, no manifestado, omnipresente, inconcebible, inmutable, inmóvil y constante. Shankara identifica esto con el Brahman no manifestado; Ramanuja lee el pasaje como la contemplación del sí mismo distinto de la materia. La oración continúa en 12.4 con la disciplina de los practicantes y su logro. [3]
 
 ## 12.4
 
@@ -72,7 +72,7 @@ Krishna dice que el camino de lo no manifestado implica una dificultad mayor par
 
 ### Significado
 
-Pero quienes entregan todas las acciones en mí, me toman como su meta suprema, meditan en mí y me adoran mediante un yoga indiviso—
+Pero quienes me entregan todas las acciones, me toman como su meta suprema, meditan en mí y me adoran mediante un yoga indiviso—
 
 ### Explicación
 
@@ -112,11 +112,11 @@ Si Arjuna no puede mantener su mente fija de manera constante en Krishna, ha de 
 
 ### Significado
 
-Si ni siquiera eres capaz de practicar de este modo, haz de la acción para mí tu más alta ocupación. Realizando acciones por mi causa, alcanzarás la plenitud.
+Si ni siquiera eres capaz de practicar de este modo, haz de la acción para mí tu máxima prioridad. Realizando acciones para mí, alcanzarás la plenitud.
 
 ### Explicación
 
-Si la práctica repetida supera la capacidad de Arjuna, Krishna le dice que se consagre a obrar por causa de Krishna. Afirma que tal acción traerá la plenitud. La secuencia avanza desde la concentración firme hacia la práctica repetida y luego hacia la acción dedicada, ofreciendo otro medio de logro.
+Si la práctica repetida supera la capacidad de Arjuna, Krishna le dice que se consagre a realizar trabajo para Krishna. Afirma que tal acción traerá la plenitud. La secuencia avanza desde la concentración firme hacia la práctica repetida y luego hacia la acción dedicada, ofreciendo otro medio de logro.
 
 ## 12.11
 
@@ -172,7 +172,7 @@ El devoto ni perturba al mundo ni es perturbado por él. Tal persona está libre
 
 ### Significado
 
-El devoto que está libre de exigencias, es puro, capaz, imparcial e imperturbable, y que renuncia a toda empresa, me es querido.
+El devoto que está libre de exigencias, es puro, capaz, imparcial y sin aflicción, y que renuncia a toda empresa, me es querido.
 
 ### Explicación
 
@@ -220,7 +220,7 @@ Krishna llama sumamente queridos a quienes siguen este dharma, descrito como sem
 
 ## Fuentes
 
-1. **El Bhagavad Gita, capítulo 12, texto sánscrito.** El devanagari mostrado y su IAST generado siguen la transcripción del sánscrito clásico de la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan traducciones modernas ni comentarios de origen externo. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **El Bhagavad Gita, capítulo 12, texto sánscrito.** El devanagari mostrado y su IAST generado siguen la transcripción del sánscrito clásico de la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan las traducciones ni los comentarios modernos de la colección de origen. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo XII.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y las explicaciones aquí presentados son de nueva redacción a partir del sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 

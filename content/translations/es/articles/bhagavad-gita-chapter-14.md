@@ -15,7 +15,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna describe cómo sattva, rajas y tamas surgen de la naturaleza y atan al ser encarnado imperecedero. Distingue sus efectos en la conducta, el conocimiento y el renacimiento, y luego explica la liberación respecto de las gunas. Arjuna pregunta cómo reconocer a quien ha ido más allá de ellas. Krishna responde con las cualidades de esa persona y con la devoción inquebrantable hacia él.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
 
 ## 14.1
 
@@ -75,7 +75,7 @@ Entre ellas, sattva, por su pureza, ilumina y está libre de perturbación. Ata 
 
 ### Explicación
 
-Sattva es puro, luminoso y libre de perturbación. Ata mediante el apego a la felicidad y al conocimiento. Incluso estas condiciones deseables mantienen al ser encarnado atado a la naturaleza cuando se aferra a ellas. Por ello, sattva queda incluido entre las cualidades que deben trascenderse, aunque su claridad difiere de la pasión de rajas y de la ignorancia de tamas.
+Sattva es puro, iluminador y libre de perturbación. Ata mediante el apego a la felicidad y al conocimiento. Incluso estas condiciones deseables mantienen al ser encarnado atado a la naturaleza cuando se aferra a ellas. Por ello, sattva queda incluido entre las cualidades que deben trascenderse, aunque su claridad difiere de la pasión de rajas y de la ignorancia de tamas.
 
 ## 14.7
 
@@ -261,7 +261,7 @@ La persona está establecida en el ser y permanece igual en el placer y el dolor
 
 ### Significado
 
-De quien es igual en el honor y el deshonor, igual hacia el bando del amigo y el del enemigo, y ha abandonado todas las empresas impulsadas por el yo, se dice que ha ido más allá de las cualidades.
+De quien es igual en el honor y el deshonor, igual hacia el bando del amigo y el del enemigo, y ha abandonado todas las empresas impulsadas por la propia voluntad, se dice que ha ido más allá de las cualidades.
 
 ### Explicación
 

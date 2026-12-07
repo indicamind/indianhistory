@@ -15,7 +15,7 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna distingue les qualités divines des qualités asuriques, en affirmant que les qualités divines mènent à la libération et les asuriques à l’asservissement. Il décrit les croyances, les désirs et les actes des personnes asuriques, leur chute en enfer et leurs naissances répétées dans des matrices asuriques. Le chapitre s’achève en nommant le désir, la colère et la cupidité comme les portes de l’enfer et en faisant des Écritures l’autorité pour déterminer ce qui doit et ne doit pas être fait.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–2]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–2]
 
 ## 16.1
 
@@ -31,11 +31,11 @@ Les premières qualités de la dotation divine sont l’absence de crainte, la p
 
 ### Sens
 
-La non-violence, la véracité, l’absence de colère, le renoncement, la paix, l’absence de dénigrement malveillant, la compassion envers les êtres, l’absence de cupidité, la douceur, le sens de la pudeur et l’absence d’agitation frivole—
+La non-nuisance, la véracité, l’absence de colère, le renoncement, la paix, l’absence de dénigrement malveillant, la compassion envers les êtres, l’absence de cupidité, la douceur, le sens de la honte et l’absence d’agitation frivole—
 
 ### Explication
 
-Les qualités divines comprennent la non-violence, la véracité, l’absence de colère, le renoncement et la paix. Krishna y ajoute l’absence de dénigrement malveillant, la compassion envers les êtres, l’absence de cupidité, la douceur, la pudeur et l’absence d’agitation frivole. La pudeur désigne ici la retenue face à une conduite déshonorante. La liste décrit à la fois les dispositions et la conduite propres à la dotation divine.
+Les qualités divines comprennent la non-nuisance, la véracité, l’absence de colère, le renoncement et la paix. Krishna y ajoute l’absence de dénigrement malveillant, la compassion envers les êtres, l’absence de cupidité, la douceur, la honte et l’absence d’agitation frivole. La honte désigne ici la retenue face à une conduite déshonorante. La liste décrit à la fois les dispositions et la conduite propres à la dotation divine.
 
 ## 16.3
 
@@ -51,11 +51,11 @@ La vigueur, le pardon, la résolution, la pureté, l’absence d’hostilité et
 
 ### Sens
 
-L’ostentation, l’arrogance, la vanité, la colère, la dureté et l’ignorance appartiennent à celui qui est né avec une dotation asurique, Partha.
+Les faux-semblants, l’arrogance, la vanité, la colère, la dureté et l’ignorance appartiennent à celui qui est né avec une dotation asurique, Partha.
 
 ### Explication
 
-L’ostentation, l’arrogance, la vanité, la colère, la dureté et l’ignorance sont les qualités de ceux qui sont nés avec la dotation asurique. L’ostentation est le faux étalage de vertu ou de statut religieux ; l’arrogance et la vanité exaltent le moi. Ces qualités s’opposent à la sincérité, à l’humilité, à la douceur et à la connaissance requises par la disposition divine. Krishna développe le caractère asurique dans les versets suivants.
+Les faux-semblants, l’arrogance, la vanité, la colère, la dureté et l’ignorance sont les qualités de ceux qui sont nés avec la dotation asurique. Les faux-semblants consistent en un faux étalage de vertu ou de statut religieux ; l’arrogance et la vanité exaltent le moi. Ces qualités s’opposent à la sincérité, à l’humilité, à la douceur et à la connaissance requises par la disposition divine. Krishna développe le caractère asurique dans les versets suivants.
 
 ## 16.5
 
@@ -111,11 +111,11 @@ Ceux qui s’attachent à la vue précédente sont dits perdus en eux-mêmes et 
 
 ### Sens
 
-S’accrochant au désir insatiable, remplis d’ostentation, d’orgueil et d’ivresse, ils adoptent de fausses convictions par égarement et poursuivent des engagements impurs.
+S’accrochant au désir insatiable, remplis de faux-semblants, d’orgueil et d’ivresse, ils adoptent de fausses convictions par égarement et poursuivent des engagements impurs.
 
 ### Explication
 
-Les personnes asuriques s’accrochent à un désir qui ne peut être satisfait. L’ostentation, l’orgueil et l’ivresse l’accompagnent. L’égarement les conduit à adopter de fausses convictions et à poursuivre des engagements impurs. Krishna décrit à la fois leurs appétits et les croyances et observances par lesquelles elles les mettent en œuvre, poursuivant le récit de leur manque de vérité et de conduite droite.
+Les personnes asuriques s’accrochent à un désir qui ne peut être satisfait. Les faux-semblants, l’orgueil et l’ivresse l’accompagnent. L’égarement les conduit à adopter de fausses convictions et à poursuivre des engagements impurs. Krishna décrit à la fois leurs appétits et les croyances et observances par lesquelles elles les mettent en œuvre, poursuivant le récit de leur manque de vérité et de conduite droite.
 
 ## 16.11
 
@@ -141,7 +141,7 @@ Des centaines d’attentes les lient comme des cordes. Vouées au désir et à l
 
 ### Sens
 
-« Aujourd’hui j’ai obtenu ceci ; j’obtiendrai tel souhait. Cette richesse est mienne, et davantage encore sera à moi. »
+« Aujourd’hui j’ai obtenu ceci ; je satisferai tel souhait. Cette richesse est mienne, et davantage encore sera à moi. »
 
 ### Explication
 
@@ -181,17 +181,17 @@ Troublées par de nombreuses pensées, prises dans l’égarement et attachées 
 
 ### Sens
 
-Glorifiant leur propre personne, obstinées et enivrées de richesse et d’honneur, elles accomplissent des sacrifices de nom seulement, avec ostentation et sans observance régulière.
+Glorifiant leur propre personne, obstinées et enivrées de richesse et d’honneur, elles accomplissent des sacrifices de nom seulement, avec de faux-semblants et sans observance correcte.
 
 ### Explication
 
-Les personnes asuriques se glorifient elles-mêmes, demeurent obstinées et sont enivrées de richesse et d’honneur. Leurs sacrifices ne sont des sacrifices que de nom, accomplis pour l’apparat et sans les observances prescrites. Krishna distingue la prétention au sacrifice de son accomplissement régulier. Leurs actes religieux sont gouvernés par le même orgueil et la même ostentation que leurs autres qualités.
+Les personnes asuriques se glorifient elles-mêmes, demeurent obstinées et sont enivrées de richesse et d’honneur. Leurs sacrifices ne sont des sacrifices que de nom, accomplis pour l’apparat et sans les observances prescrites. Krishna distingue la prétention au sacrifice de son accomplissement correct. Leurs actes religieux sont gouvernés par le même orgueil et les mêmes faux-semblants que leurs autres qualités.
 
 ## 16.18
 
 ### Sens
 
-S’appuyant sur l’égoïsme, la force, l’arrogance, le désir et la colère, ces personnes haineuses me haïssent dans leurs propres corps et dans les corps des autres.
+S’appuyant sur l’égoïsme, la force, l’arrogance, le désir et la colère, ces personnes pleines de rancœur me haïssent dans leurs propres corps et dans les corps des autres.
 
 ### Explication
 
@@ -255,7 +255,7 @@ Que les Écritures soient donc ton autorité pour déterminer ce qui doit et ne 
 
 ### Explication
 
-Les Écritures sont l’autorité pour déterminer ce qui doit et ne doit pas être fait. Krishna ordonne à Arjuna de connaître l’action prescrite par les Écritures et de l’accomplir. Le chapitre se clôt ainsi sur une règle directe pour la conduite, répondant à l’incapacité asurique à distinguer l’action de la retenue. La question suivante d’Arjuna porte sur le culte accompli avec foi mais sans suivre les prescriptions des Écritures.
+Les Écritures sont l’autorité pour déterminer ce qui doit et ne doit pas être fait. Krishna ordonne à Arjuna de connaître l’action prescrite par les Écritures et de l’accomplir. Le chapitre se clôt ainsi sur une règle directe pour la conduite, répondant au fait que les personnes asuriques ne distinguent pas l’action de la retenue. La question suivante d’Arjuna porte sur le culte accompli avec foi mais sans suivre les prescriptions des Écritures.
 
 ## Sources
 

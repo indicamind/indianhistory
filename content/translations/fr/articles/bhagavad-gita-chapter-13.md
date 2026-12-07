@@ -13,7 +13,7 @@ textSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571
 sourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3
 ---
 
-Arjuna interroge Krishna sur la nature, la personne, le champ, le connaisseur du champ, la connaissance et ce qui doit être connu. Krishna identifie le corps comme le champ, expose ses constituants et les qualités appelées connaissance, puis décrit Brahman, la nature, l’expérimentateur et la libération. Le chapitre distingue les activités de la nature du soi qui n’agit ni n’est souillé.
+Arjuna interroge Krishna sur la nature, la personne, le champ, le connaisseur du champ, la connaissance et ce qui doit être connu. Krishna identifie le corps comme le champ, expose ses constituants et les qualités appelées connaissance, puis décrit Brahman, la nature, le sujet de l’expérience et la libération. Le chapitre distingue les activités de la nature du soi qui n’agit ni n’est souillé.
 
 Ce lecteur numérote la question initiale d’Arjuna comme **13.1**, ce qui fait de ce chapitre un ensemble de 35 versets. Les éditions qui omettent cette question ou la laissent sans numéro commencent la réponse de Krishna en 13.1 ; leurs références de versets ultérieurs sont donc inférieures d’une unité à celles utilisées ici.
 
@@ -27,7 +27,7 @@ Arjuna dit : Keshava, je souhaite comprendre la nature et l’esprit, le champ e
 
 ### Explication
 
-La question réunit trois paires sans supposer que leurs membres soient identiques. La nature et l’esprit concernent les conditions de l’expérience et l’expérimentateur ; le champ et le connaisseur rendent cette relation plus aisée à examiner ; la connaissance et son objet demandent comment la compréhension devient possible. Arjuna cherche des distinctions capables de guider vers la libération. Dans cette édition, sa question fournit le verset d’ouverture, de sorte que la première réponse de Krishna suit en 13.2.
+La question réunit trois paires sans supposer que leurs membres soient identiques. La nature et l’esprit concernent les conditions de l’expérience et le sujet de l’expérience ; le champ et le connaisseur rendent cette relation plus aisée à examiner ; la connaissance et son objet demandent comment la compréhension devient possible. Arjuna cherche des distinctions capables de guider vers la libération. Dans cette édition, sa question fournit le verset d’ouverture, de sorte que la première réponse de Krishna suit en 13.2.
 
 ## 13.2
 
@@ -67,13 +67,13 @@ Les sages ont chanté cela de bien des manières, séparément dans divers hymne
 
 ### Explication
 
-Krishna dit que les sages ont enseigné le champ et son connaisseur à travers des hymnes sacrés et des énoncés raisonnés concernant Brahman. L’expression *brahma-sutra-pada* peut désigner des formulations sur Brahman ; son identification avec les Brahma Sutras relève d’une question d’interprétation ultérieure. Le verset invoque à la fois l’enseignement sacré hérité et l’argumentation à l’appui de l’exposé qui suit.
+Krishna dit que les sages ont enseigné le champ et son connaisseur à travers des hymnes sacrés et des énoncés raisonnés concernant Brahman. L’expression *brahma-sutra-pada* peut désigner des formulations sur Brahman ; son identification avec les Brahma Sutras constitue une autre question d’interprétation. Le verset invoque à la fois l’enseignement sacré hérité et l’argumentation à l’appui de l’exposé qui suit.
 
 ## 13.6
 
 ### Sens
 
-Les grands éléments, l’ego, l’entendement et le non-manifesté ; les dix sens et l’unique mental ; et les cinq objets des sens—
+Les grands éléments, l’ego, l’entendement et le non-manifesté ; les dix sens et un mental ; et les cinq objets des sens—
 
 ### Explication
 
@@ -93,11 +93,11 @@ Le désir, l’aversion, le plaisir et la douleur sont des modifications du cham
 
 ### Sens
 
-Humilité, absence de prétention, non-violence, patience, droiture, service auprès d’un maître, pureté, fermeté et maîtrise de soi—
+Humilité, absence de faux-semblants, non-nuisance, patience, droiture, service auprès d’un maître, pureté, fermeté et maîtrise de soi—
 
 ### Explication
 
-Krishna commence la liste qu’il appellera connaissance par l’humilité, la sincérité, la non-violence, la patience et la droiture. Le service d’un maître, la pureté, la fermeté et la maîtrise de soi complètent l’énumération de ce verset. Ce sont des disciplines requises pour la connaissance du soi. Le passage traite la conduite et la retenue du chercheur comme faisant partie de la préparation à cette connaissance.
+Krishna commence la liste qu’il appellera connaissance par l’humilité, la sincérité, la non-nuisance, la patience et la droiture. Le service d’un maître, la pureté, la fermeté et la maîtrise de soi complètent l’énumération de ce verset. Ce sont des disciplines requises pour la connaissance du soi. Le passage traite la conduite et la retenue du chercheur comme faisant partie de la préparation à cette connaissance.
 
 ## 13.9
 
@@ -117,7 +117,7 @@ Non-attachement, absence d’attachement possessif aux enfants, au conjoint, au 
 
 ### Explication
 
-Le détachement requis s’étend aux enfants, au conjoint, au foyer et aux attaches semblables. *Anabhishvanga* désigne l’absence d’un cramponnement intense à leur égard. Krishna exige aussi un esprit égal lorsque surviennent des événements désirés ou non désirés. Ensemble, ces qualités décrivent la liberté vis-à-vis des attaches familiales et des revers de fortune qui lient autrement la personne à la vie incarnée.
+Le détachement requis s’étend aux enfants, au conjoint, au foyer et aux attaches semblables. *Anabhishvanga* désigne l’absence d’un cramponnement intense à leur égard. Krishna exige aussi un esprit égal lorsque surviennent des événements désirés ou non désirés. Ensemble, ces qualités décrivent la liberté vis-à-vis des attaches familiales et des changements de fortune qui lient autrement la personne à la vie incarnée.
 
 ## 13.11
 
@@ -173,7 +173,7 @@ Brahman se manifeste à travers les fonctions de chaque sens tout en ne posséda
 
 ### Sens
 
-Il est à l’extérieur et à l’intérieur de tous les êtres, mobiles et immobiles. En raison de sa subtilité, il est difficile à connaître ; il est très loin et aussi très proche.
+Il est à l’extérieur et à l’intérieur de tous les êtres ; il est mobile et immobile. En raison de sa subtilité, il est difficile à connaître ; il est loin et aussi très proche.
 
 ### Explication
 
@@ -217,7 +217,7 @@ Sache que la nature et l’esprit sont sans commencement ; sache aussi que les c
 
 ### Explication
 
-La nature et l’esprit, *prakriti* et *purusha*, sont tous deux déclarés sans commencement. La nature est la source des modifications et des qualités qui déterminent l’expérience incarnée. L’esprit est l’expérimentateur conscient distingué de ces modifications. Leur conjonction rend compte de l’existence incarnée, et les versets suivants expliquent leurs rôles respectifs dans l’action, l’expérience et la renaissance.
+La nature et l’esprit, *prakriti* et *purusha*, sont tous deux déclarés sans commencement. La nature est la source des modifications et des qualités qui déterminent l’expérience incarnée. L’esprit est le sujet conscient de l’expérience distingué de ces modifications. Leur conjonction rend compte de l’existence incarnée, et les versets suivants expliquent leurs rôles respectifs dans l’action, l’expérience et la renaissance.
 
 ## 13.21
 
@@ -227,7 +227,7 @@ La nature est dite être la cause dans la production des effets et des instrumen
 
 ### Explication
 
-La nature produit les effets et les instruments de la vie incarnée, y compris le corps et ses facultés. L’esprit est l’expérimentateur du plaisir et de la douleur. Krishna attribue ces rôles différents à la nature et à l’esprit : l’une fournit les conditions et les opérations, tandis que l’autre éprouve ce qui se produit à travers elles. Le verset suivant explique comment cette expérience devient servitude.
+La nature produit les effets et les instruments de la vie incarnée, y compris le corps et ses facultés. L’esprit est le sujet de l’expérience du plaisir et de la douleur. Krishna attribue ces rôles différents à la nature et à l’esprit : l’une fournit les conditions et les opérations, tandis que l’autre éprouve ce qui se produit à travers elles. Le verset suivant explique comment cette expérience devient servitude.
 
 ## 13.22
 
@@ -243,11 +243,11 @@ L’esprit éprouve les qualités de la nature par sa présence dans la nature. 
 
 ### Sens
 
-L’esprit suprême dans ce corps est aussi appelé le témoin, celui qui permet, le soutien, l’expérimentateur, le grand Seigneur et le Soi suprême.
+L’esprit suprême dans ce corps est aussi appelé le témoin, celui qui permet, le soutien, le sujet de l’expérience, le grand Seigneur et le Soi suprême.
 
 ### Explication
 
-Le puruṣa présent dans le corps est appelé témoin, celui qui permet, soutien, expérimentateur, grand Seigneur et Soi suprême. Shankara explique ces titres par le Soi suprême. Ramanuja les applique au soi individuel, supérieur à son corps, ses sens et son mental et les gouvernant. Leurs lectures divergent quant à savoir qui ces titres identifient. [3]
+Le puruṣa présent dans le corps est appelé témoin, celui qui permet, soutien, sujet de l’expérience, grand Seigneur et Soi suprême. Shankara explique ces titres par le Soi suprême. Ramanuja les applique au soi individuel, supérieur à son corps, ses sens et son mental et les gouvernant. Leurs lectures divergent quant à savoir qui ces titres identifient. [3]
 
 ## 13.24
 

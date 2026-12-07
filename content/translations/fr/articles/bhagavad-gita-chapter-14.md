@@ -15,7 +15,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna décrit comment sattva, rajas et tamas naissent de la nature et lient le soi incarné impérissable. Il distingue leurs effets dans la conduite, la connaissance et la renaissance, puis explique la libération à l’égard des gunas. Arjuna demande comment reconnaître celui qui est passé au-delà d’elles. Krishna répond par les qualités de cette personne et par la dévotion inébranlable envers lui.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
 
 ## 14.1
 
@@ -75,7 +75,7 @@ Parmi elles, sattva, en raison de sa pureté, illumine et est exempt de trouble.
 
 ### Explication
 
-Sattva est pur, lumineux et exempt de trouble. Il lie par l’attachement au bonheur et à la connaissance. Même ces états désirables maintiennent le soi incarné attaché à la nature lorsqu’il s’y cramponne. Sattva est donc inclus parmi les qualités à transcender, bien que sa clarté diffère de la passion de rajas et de l’ignorance de tamas.
+Sattva est pur, il illumine et il est exempt de trouble. Il lie par l’attachement au bonheur et à la connaissance. Même ces états désirables maintiennent le soi incarné attaché à la nature lorsqu’il s’y cramponne. Sattva est donc inclus parmi les qualités à transcender, bien que sa clarté diffère de la passion de rajas et de l’ignorance de tamas.
 
 ## 14.7
 
@@ -261,7 +261,7 @@ La personne est établie dans le soi et demeure égale dans le plaisir et la dou
 
 ### Sens
 
-Celui qui est égal dans l’honneur et le déshonneur, égal envers le camp de l’ami et celui de l’ennemi, et qui a renoncé à toutes les entreprises mues par soi-même est dit avoir passé au-delà des qualités.
+Celui qui est égal dans l’honneur et le déshonneur, égal envers le camp de l’ami et celui de l’ennemi, et qui a renoncé à toutes les entreprises qu’il engage de sa propre initiative est dit avoir passé au-delà des qualités.
 
 ### Explication
 

@@ -15,7 +15,7 @@ sourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026
 
 Krishna décrit l’existence mondaine comme un arbre ashvattha inversé et ordonne de le couper avec l’arme du détachement. Il explique la relation du soi vivant avec lui, son passage d’un corps à l’autre et sa présence dans le soleil, la terre, la nourriture et la mémoire. Le chapitre s’achève en distinguant le périssable, l’impérissable et la Personne suprême.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–5]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–5]
 
 ## 15.1
 
@@ -95,7 +95,7 @@ Lorsque le maître du corps acquiert un corps et lorsqu’il s’en va, il empor
 
 ### Explication
 
-Le soi vivant emporte les sens et le mental lorsqu’il entre dans un corps et lorsqu’il le quitte. Krishna compare cela au vent qui emporte les parfums loin de leurs sources. Le même soi passe d’un corps à l’autre tout en conservant ces facultés. La comparaison explique la continuité de l’expérimentateur incarné à travers la mort et la renaissance.
+Le soi vivant emporte les sens et le mental lorsqu’il entre dans un corps et lorsqu’il le quitte. Krishna compare cela au vent qui emporte les parfums loin de leurs sources. Le même soi passe d’un corps à l’autre tout en conservant ces facultés. La comparaison explique la continuité du sujet incarné de l’expérience à travers la mort et la renaissance.
 
 ## 15.9
 
@@ -105,7 +105,7 @@ Prenant appui sur l’ouïe, la vue, le toucher, le goût et l’odorat, ainsi q
 
 ### Explication
 
-Le soi vivant fait l’expérience des objets par l’ouïe, la vue, le toucher, le goût et l’odorat, le mental lui servant aussi d’instrument. Ce sont les facultés qu’il tire de la nature et qu’il transporte d’un corps à l’autre. Leurs fonctions rendent compte de la jouissance et de la perception incarnées, tandis que le soi est l’expérimentateur qui en use.
+Le soi vivant fait l’expérience des objets par l’ouïe, la vue, le toucher, le goût et l’odorat, le mental lui servant aussi d’instrument. Ce sont les facultés qu’il tire de la nature et qu’il transporte d’un corps à l’autre. Leurs fonctions rendent compte de la jouissance et de la perception incarnées, tandis que le soi est le sujet de l’expérience qui en use.
 
 ## 15.10
 
@@ -125,7 +125,7 @@ Les yogis qui s’efforcent le perçoivent établi en eux-mêmes. Ceux dont le s
 
 ### Explication
 
-Les yogis qui s’efforcent voient le soi établi en eux-mêmes. Ceux dont le soi n’est pas préparé et dont la compréhension est déficiente ne le voient pas, même lorsqu’ils s’efforcent. L’effort doit donc s’accompagner de la préparation et du discernement requis pour la connaissance de soi. Krishna distingue la perception réalisée du yogi de l’effort infructueux sans cette préparation.
+Les yogis qui s’efforcent voient le soi établi en eux-mêmes. Ceux dont le soi n’est pas préparé et dont la compréhension est déficiente ne le voient pas, même lorsqu’ils s’efforcent. L’effort doit donc s’accompagner de la préparation et du discernement requis pour la connaissance de soi. Krishna distingue la perception effective du yogi de l’effort infructueux sans cette préparation.
 
 ## 15.12
 
@@ -175,7 +175,7 @@ Il y a ces deux personnes dans le monde, le périssable et l’impérissable. To
 
 ### Explication
 
-La distinction rassemble l’existence changeante et un principe durable sous deux termes, *kshara* et *akshara*. Leur identification précise est débattue. Shankara lit le second ici à travers la puissance causale non manifestée, tandis que Ramanuja comprend le contraste à travers les soi liés et libérés ; d’autres commentateurs soulignent les corps changeants et l’expérimentateur durable. Le verset suivant introduit la personne suprême, de sorte que cette paire sert de base à une distinction ultérieure. [4]
+La distinction rassemble l’existence changeante et un principe durable sous deux termes, *kshara* et *akshara*. Leur identification précise est débattue. Shankara lit le second ici à travers la puissance causale non manifestée, tandis que Ramanuja comprend le contraste à travers les soi liés et libérés ; d’autres commentateurs soulignent les corps changeants et le sujet durable de l’expérience. Le verset suivant introduit la personne suprême, de sorte que cette paire sert de base à une distinction ultérieure. [4]
 
 ## 15.17
 

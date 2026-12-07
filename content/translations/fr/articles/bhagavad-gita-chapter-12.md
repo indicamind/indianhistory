@@ -82,11 +82,11 @@ Krishna décrit les dévots qui lui abandonnent toutes leurs actions, le tiennen
 
 ### Sens
 
-—pour eux, dont l’attention est placée en moi, je deviens bientôt le libérateur de l’océan de l’existence mortelle, Partha.
+—pour eux, dont l’attention est placée en moi, je deviens bientôt celui qui les délivre de l’océan de l’existence mortelle, Partha.
 
 ### Explication
 
-Pour les dévots décrits en 12.6, Krishna promet de devenir le libérateur de l’océan de l’existence soumise à la mort. Leur esprit est absorbé en lui, et il dit qu’il les délivre promptement. L’océan représente le cycle des naissances et des morts dont cette délivrance les affranchit.
+Pour les dévots décrits en 12.6, Krishna promet de devenir celui qui les délivre de l’océan de l’existence soumise à la mort. Leur esprit est absorbé en lui, et il dit qu’il les délivre promptement. L’océan représente le cycle des naissances et des morts dont cette délivrance les affranchit.
 
 ## 12.8
 
@@ -112,7 +112,7 @@ Si Arjuna ne peut garder son esprit fixé de façon stable sur Krishna, il doit 
 
 ### Sens
 
-Si tu es incapable même de pratiquer ainsi, fais de l’action pour moi ton souci le plus élevé. En accomplissant des actions pour moi, tu atteindras l’accomplissement.
+Si tu es incapable même de pratiquer ainsi, fais de l’action pour moi ta priorité suprême. En accomplissant des actions pour moi, tu atteindras l’accomplissement.
 
 ### Explication
 
@@ -176,7 +176,7 @@ Le dévot qui est libre d’exigences, pur, capable, impartial et sans trouble, 
 
 ### Explication
 
-Krishna dit cher le dévot qui est sans attente intéressée, pur, capable, impartial, libre de détresse et qui a renoncé à toutes les entreprises. Chaque qualité est énoncée comme faisant partie de la même description. Le renoncement aux entreprises figure aux côtés de la pureté, de la capacité et de l’absence d’exigences personnelles.
+Krishna dit cher le dévot qui est sans attente, pur, capable, impartial, libre de détresse et qui a renoncé à toutes les entreprises. Chaque qualité est énoncée comme faisant partie de la même description. Le renoncement aux entreprises figure aux côtés de la pureté, de la capacité et de l’absence d’exigences personnelles.
 
 ## 12.17
 
@@ -220,7 +220,7 @@ Krishna dit extrêmement chers ceux qui suivent ce dharma, décrit comme semblab
 
 ## Sources
 
-1. **La Bhagavad-Gîtâ, chapitre 12, texte sanskrit.** Le devanagari affiché et sa translittération IAST générée suivent la transcription du sanskrit classique dans la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription consignées par ce lecteur. Les traductions modernes et les commentaires d’amont ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **La Bhagavad-Gîtâ, chapitre 12, texte sanskrit.** Le devanagari affiché et sa translittération IAST générée suivent la transcription du sanskrit classique dans la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription consignées par ce lecteur. Les traductions et commentaires modernes de la collection d’origine ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), chapitre XII.** Comparaison du domaine public pour la séquence et la terminologie du chapitre. Les sens et les explications ci-dessus sont une rédaction originale fondée sur le sanskrit affiché, et non une reproduction de la traduction de Telang. [Chapitre XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 

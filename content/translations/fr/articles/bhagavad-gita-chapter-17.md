@@ -15,7 +15,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna interroge Krishna sur la foi de ceux qui rendent un culte sans suivre les règles scripturaires. Krishna décrit trois sortes de foi et classe le culte, la nourriture, le sacrifice, l’austérité et le don selon sattva, rajas et tamas. Le chapitre s’achève sur Om Tat Sat et sur la déclaration que le sacrifice, les dons et les austérités accomplis sans foi sont asat et ne portent aucun fruit ici-bas ni dans l’au-delà.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
 
 ## 17.1
 
@@ -45,7 +45,7 @@ La foi de chacun s’accorde avec sa disposition intérieure, descendant de Bhar
 
 ### Explication
 
-La foi d’une personne s’accorde avec sa constitution intérieure. Ici, *sattva* désigne la disposition intérieure, plutôt que la seule qualité sattvique parmi les trois. Krishna dit qu’une personne est faite de foi et l’identifie à la foi qu’elle professe. Le verset fait de la foi l’expression de la nature dominante de la personne.
+La foi d’une personne s’accorde avec sa constitution intérieure. Ici, *sattva* désigne la disposition intérieure, plutôt que la seule qualité sattvique parmi les trois. Krishna dit qu’une personne est faite de foi et l’identifie à la foi qu’elle possède. Le verset fait de la foi l’expression de la nature dominante de la personne.
 
 ## 17.4
 
@@ -61,11 +61,11 @@ Les personnes sattviques adorent les dieux. Les personnes rajasiques adorent les
 
 ### Sens
 
-Ceux qui pratiquent de terribles austérités non prescrites par les Écritures, mêlées d’ostentation et d’ego, et poussés par la force du désir et de l’attachement —
+Ceux qui pratiquent de terribles austérités non prescrites par les Écritures, empreints de faux-semblants et d’ego, et poussés par la force du désir et de l’attachement —
 
 ### Explication
 
-Les austérités condamnées sont des pratiques terribles non prescrites par les Écritures. Ceux qui les accomplissent sont poussés par l’ostentation, l’ego, le désir et l’attachement. Krishna identifie leurs mobiles avant de décrire leurs effets corporels dans le verset suivant. Ces pratiques sont distinguées des austérités corporelles, verbales et mentales définies ensuite comme la discipline appropriée.
+Les austérités condamnées sont des pratiques terribles non prescrites par les Écritures. Ceux qui les accomplissent sont poussés par les faux-semblants, l’ego, le désir et l’attachement. Krishna identifie leurs mobiles avant de décrire leurs effets corporels dans le verset suivant. Ces pratiques sont distinguées des austérités corporelles, verbales et mentales définies ensuite comme la discipline appropriée.
 
 ## 17.6
 
@@ -75,7 +75,7 @@ Tourmentant insensément l’assemblage des éléments dans le corps, et moi aus
 
 ### Explication
 
-De tels pratiquants tourmentent l’assemblage des éléments du corps et Krishna lui-même qui y demeure. Il les qualifie d’insensés et de possédés par une résolution asurique. La condamnation porte à la fois sur l’austérité non autorisée et sur le dommage causé au corps et au Seigneur qui y réside. Elle fait suite à l’exposé de l’ostentation, de l’ego et du désir qui motivent leurs pratiques.
+De tels pratiquants tourmentent l’assemblage des éléments du corps et Krishna lui-même qui y demeure. Il les qualifie d’insensés et de possédés par une résolution asurique. La condamnation porte à la fois sur l’austérité non autorisée et sur le dommage causé au corps et au Seigneur qui y réside. Elle fait suite à l’exposé des faux-semblants, de l’ego et du désir qui motivent leurs pratiques.
 
 ## 17.7
 
@@ -91,11 +91,11 @@ La nourriture préférée, le sacrifice, l’austérité et le don ont chacun tr
 
 ### Sens
 
-Les aliments qui accroissent la vie, la vitalité, la force, la santé, le bonheur et la satisfaction, et qui sont juteux, nourrissants, fortifiants et agréables, sont chers à ceux de disposition sattvique.
+Les aliments qui accroissent la vie, la vitalité, la force, la santé, le bonheur et la satisfaction, et qui sont juteux, nourrissants, propres à soutenir l’organisme et agréables, sont chers à ceux de disposition sattvique.
 
 ### Explication
 
-Les personnes sattviques préfèrent les aliments qui accroissent la vie, la vitalité, la force, la santé, le bonheur et la satisfaction. Ces aliments sont juteux, nourrissants, fortifiants et agréables. Krishna donne à la fois leurs qualités et leurs effets. Leur caractère nourrissant et fortifiant correspond à la pureté et au bien-être associés à sattva dans l’exposé des trois qualités.
+Les personnes sattviques préfèrent les aliments qui accroissent la vie, la vitalité, la force, la santé, le bonheur et la satisfaction. Ces aliments sont juteux, nourrissants, propres à soutenir l’organisme et agréables. Krishna donne à la fois leurs qualités et leurs effets. Leur caractère nourrissant et fortifiant correspond à la pureté et au bien-être associés à sattva dans l’exposé des trois qualités.
 
 ## 17.9
 
@@ -111,11 +111,11 @@ Les personnes rajasiques préfèrent les aliments excessivement amers, acides, s
 
 ### Sens
 
-La nourriture qui a reposé trop longtemps, perdu sa saveur, qui est devenue putride ou rance, ainsi que les restes d’un autre et la nourriture rituellement impure, est chère à ceux de disposition tamasique.
+La nourriture qui a reposé trop longtemps, perdu sa saveur, qui est devenue putride ou rassise, ainsi que les restes d’un autre et la nourriture rituellement impure, est chère à ceux de disposition tamasique.
 
 ### Explication
 
-Les personnes tamasiques préfèrent la nourriture qui a reposé trop longtemps, perdu sa saveur, qui est devenue putride ou rance, ainsi que les restes et la nourriture rituellement impure. *Ucchishta* désigne les restes d’un repas, et *amedhya* ce qui est impur ou impropre au sacrifice. Krishna inclut à la fois la nourriture altérée et ces catégories impures dans la classification tamasique.
+Les personnes tamasiques préfèrent la nourriture qui a reposé trop longtemps, perdu sa saveur, qui est devenue putride ou rassise, ainsi que les restes et la nourriture rituellement impure. *Ucchishta* désigne les restes d’un repas, et *amedhya* ce qui est impur ou impropre au sacrifice. Krishna inclut à la fois la nourriture altérée et ces catégories impures dans la classification tamasique.
 
 ## 17.11
 
@@ -135,7 +135,7 @@ Mais un sacrifice offert en vue de sa récompense, ou par ostentation, est rajas
 
 ### Explication
 
-Un sacrifice accompli pour sa récompense ou par ostentation est rajasique. Le sacrifiant recherche un résultat ou une occasion de proclamer son statut religieux. Krishna distingue ce mobile de la détermination sattvique de sacrifier parce que l’acte doit être fait. Le désir de son fruit et l’ostentation déterminent la classification rajasique.
+Un sacrifice accompli pour sa récompense ou par ostentation est rajasique. Le sacrifiant recherche un résultat ou une occasion de proclamer son statut religieux. Krishna distingue ce mobile de la détermination sattvique de sacrifier parce que l’acte doit être fait. Le désir de son fruit et les faux-semblants déterminent la classification rajasique.
 
 ## 17.13
 
@@ -191,11 +191,11 @@ Les trois austérités du corps, de la parole et de l’esprit sont sattviques l
 
 ### Sens
 
-L’austérité pratiquée pour la reconnaissance, l’honneur et la révérence, et avec ostentation, est déclarée ici rajasique : elle est instable et impermanente.
+L’austérité pratiquée pour la reconnaissance, l’honneur et la révérence, et avec de faux-semblants, est déclarée ici rajasique : elle est instable et impermanente.
 
 ### Explication
 
-L’austérité pratiquée pour obtenir reconnaissance, honneur ou révérence, ou accomplie avec ostentation, est rajasique. Krishna la dit instable et impermanente. La récompense visée est l’estime d’autrui, par contraste avec l’absence de recherche de récompense dans l’austérité sattvique. La classification repose sur ces mobiles et sur l’étalage par lequel l’austérité est accomplie.
+L’austérité pratiquée pour obtenir reconnaissance, honneur ou révérence, ou accomplie avec de faux-semblants, est rajasique. Krishna la dit instable et impermanente. La récompense visée est l’estime d’autrui, par contraste avec l’absence de recherche de récompense dans l’austérité sattvique. La classification repose sur ces mobiles et sur l’étalage par lequel l’austérité est accomplie.
 
 ## 17.19
 
@@ -215,23 +215,23 @@ Un don fait avec la pensée « il doit être fait », à quelqu’un dont on n�
 
 ### Explication
 
-Un don sattvique est fait parce qu’il doit être fait, sans attente de remboursement. Il doit également être effectué au lieu et au moment appropriés et à un destinataire digne. Le terme *patra* désigne un destinataire apte ou qualifié. Krishna exige l’occasion et le destinataire appropriés ainsi que l’absence d’attente de retour.
+Un don sattvique est fait parce qu’il doit être fait, sans attente de contrepartie. Il doit également être effectué au lieu et au moment appropriés et à un destinataire digne. Le terme *patra* désigne un destinataire apte ou qualifié. Krishna exige l’occasion et le destinataire appropriés ainsi que l’absence d’attente de retour.
 
 ## 17.21
 
 ### Sens
 
-Mais un don fait en vue d’un remboursement, avec une récompense en vue, ou à contrecœur, est tenu pour rajasique.
+Mais un don fait en vue d’une contrepartie, avec une récompense en vue, ou à contrecœur, est tenu pour rajasique.
 
 ### Explication
 
-Un don rajasique est fait pour un remboursement, pour une récompense attendue, ou à contrecœur. Le donateur conserve donc une prétention sur ce que le don doit produire ou regrette de s’en séparer. Ces mobiles distinguent le don rajasique du don précédent fait uniquement parce que donner est requis, sans attente de retour.
+Un don rajasique est fait pour une contrepartie, pour une récompense attendue, ou à contrecœur. Le donateur conserve donc une prétention sur ce que le don doit produire ou regrette de s’en séparer. Ces mobiles distinguent le don rajasique du don précédent fait uniquement parce que donner est requis, sans attente de retour.
 
 ## 17.22
 
 ### Sens
 
-Un don fait en un lieu et un moment inappropriés, à des destinataires indignes, sans respect et avec mépris, est déclaré tamasique.
+Un don fait en un lieu et un moment inappropriés, à des destinataires qui ne conviennent pas, sans respect et avec mépris, est déclaré tamasique.
 
 ### Explication
 

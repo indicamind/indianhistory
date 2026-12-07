@@ -13,7 +13,7 @@ sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 
 Krishna distingue le renoncement de l’abandon, expose les causes de l’action et classe la connaissance, l’action et l’agent selon les gunas. Il énonce les devoirs des quatre varnas ainsi que l’accession à Brahman, puis prescrit la dévotion et le refuge en lui. Arjuna déclare qu’il obéira. Sanjaya conclut en affirmant que la fortune et la victoire accompagnent la présence de Krishna et d’Arjuna portant l’arc.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
 
 ## 18.1
 
@@ -29,7 +29,7 @@ Arjuna demande à Krishna de distinguer *saṃnyāsa*, le renoncement, de *tyāg
 
 ### Sens
 
-Le Seigneur dit : Les savants entendent par renoncement le fait de délaisser les actions entreprises pour des résultats désirés. Les sages décrivent l’abandon comme le fait de renoncer aux fruits de toutes les actions.
+Le Seigneur bienheureux dit : Les savants entendent par renoncement le fait de délaisser les actions entreprises pour des résultats désirés. Les sages décrivent l’abandon comme le fait de renoncer aux fruits de toutes les actions.
 
 ### Explication
 
@@ -179,11 +179,11 @@ Après avoir nommé les cinq causes, Krishna rejette la vue selon laquelle le so
 
 ### Sens
 
-Celui dont la disposition est exempte de prétention égoïste et dont l’entendement est sans tache, même s’il tue ces hommes, ne tue pas et n’est pas lié.
+Celui dont la disposition est exempte de revendication égocentrique et dont l’entendement est sans tache, même s’il tue ces hommes, ne tue pas et n’est pas lié.
 
 ### Explication
 
-Krishna dit que celui qui est exempt de prétention égoïste et possède un entendement sans tache ne tue pas et n’est pas lié, même en tuant ces hommes. Shankara explique cela par la non-agentivité ultime du soi ; Ramanuja explique l’agentivité individuelle comme dépendante du Seigneur résidant à l’intérieur. L’affirmation porte à la fois sur le fait de tuer et sur l’absence de lien karmique. [3]
+Krishna dit que celui qui est exempt de revendication égocentrique et possède un entendement sans tache ne tue pas et n’est pas lié, même en tuant ces hommes. Shankara explique cela par la non-agentivité ultime du soi ; Ramanuja explique l’agentivité individuelle comme dépendante du Seigneur résidant à l’intérieur. L’affirmation porte à la fois sur le fait de tuer et sur l’absence de lien karmique. [3]
 
 ## 18.18
 
@@ -233,7 +233,7 @@ La connaissance qui s’attache à une chose limitée comme si elle était le to
 
 ### Explication
 
-La connaissance tamasique s’attache à une chose limitée comme si elle constituait le tout. Krishna la décrit comme dépourvue de raison fondée, incapable de saisir la réalité et étroite de portée. Cela achève les trois sortes de connaissance, passant de la réalité indivise aux réalités séparées puis à la fixation sur un fragment.
+La connaissance tamasique s’attache à une chose limitée comme si elle constituait le tout. Krishna dit qu’elle est dépourvue de raison fondée, qu’elle ne saisit pas la réalité et que sa portée est étroite. Cela achève les trois sortes de connaissance, passant de la réalité indivise aux réalités séparées puis à la fixation sur un fragment.
 
 ## 18.23
 
@@ -249,11 +249,11 @@ L’action sattvique est le devoir prescrit accompli sans attachement, attirance
 
 ### Sens
 
-L’action accomplie avec beaucoup d’effort par quelqu’un qui recherche des objets désirés, ou qui agit avec affirmation égoïste de soi, est dite rajasique.
+L’action accomplie avec beaucoup d’effort par quelqu’un qui recherche des objets désirés, ou qui agit avec affirmation égocentrique de soi, est dite rajasique.
 
 ### Explication
 
-L’action rajasique est accomplie en vue d’objets désirés ou par affirmation égoïste de soi et comporte un grand effort. Son exécution laborieuse est liée à la convoitise ou à l’affirmation du « moi » par l’agent. Ces traits la distinguent de l’action prescrite et détachée de 18.23.
+L’action rajasique est accomplie en vue d’objets désirés ou par affirmation égocentrique de soi et comporte un grand effort. Son exécution laborieuse est liée à la convoitise ou à l’affirmation du « moi » par l’agent. Ces traits la distinguent de l’action prescrite et détachée de 18.23.
 
 ## 18.25
 
@@ -269,11 +269,11 @@ L’action tamasique est entreprise dans l’égarement, sans considérer ses co
 
 ### Sens
 
-Un agent libre d’attachement et de vantardise égoïste, doué de persévérance et d’enthousiasme, et inchangé par le succès ou l’échec, est dit sattvique.
+Un agent libre d’attachement et de vantardise égocentrique, doué de persévérance et d’enthousiasme, et inchangé par le succès ou l’échec, est dit sattvique.
 
 ### Explication
 
-Un agent sattvique est libre d’attachement et de vantardise égoïste, persévère avec enthousiasme et demeure inchangé par le succès ou l’échec. Ces qualités décrivent l’exécutant, à la suite de la classification de l’action en 18.23–25. Le détachement et l’équanimité sont énoncés aux côtés de la persévérance et de l’énergie.
+Un agent sattvique est libre d’attachement et de vantardise égocentrique, persévère avec enthousiasme et demeure inchangé par le succès ou l’échec. Ces qualités décrivent l’exécutant, à la suite de la classification de l’action en 18.23–25. Le détachement et l’équanimité sont énoncés aux côtés de la persévérance et de l’énergie.
 
 ## 18.27
 
@@ -399,11 +399,11 @@ Le bonheur rajasique naît du contact des sens avec leurs objets. Il est agréab
 
 ### Sens
 
-Le bonheur qui égare le soi tant au commencement que dans sa durée, issu du sommeil, de l’indolence et de l’insouciance, est dit tamasique.
+Le bonheur qui égare le soi tant au commencement que dans sa durée, issu du sommeil, de l’indolence et de la négligence, est dit tamasique.
 
 ### Explication
 
-Le bonheur tamasique égare le soi dès le commencement et tout au long de sa durée. Il provient du sommeil, de l’indolence et de l’insouciance. Krishna achève la classification en distinguant cet égarement durable des commencements et issues changeants des bonheurs sattvique et rajasique.
+Le bonheur tamasique égare le soi dès le commencement et tout au long de sa durée. Il provient du sommeil, de l’indolence et de la négligence. Krishna achève la classification en distinguant cet égarement durable des commencements et issues changeants des bonheurs sattvique et rajasique.
 
 ## 18.40
 
@@ -419,7 +419,7 @@ Aucun être sur terre ni parmi les dieux au ciel n’est libre des trois gunas n
 
 ### Sens
 
-Les devoirs des brahmanes, des kshatriyas, des vaishyas et des shûdras sont répartis selon les gunas issus de leur propre nature, fléau des ennemis.
+Les devoirs des brahmanes, des kshatriyas, des vaishyas et des shûdras sont répartis selon les gunas issus de leur propre nature, toi qui brûles tes ennemis.
 
 ### Explication
 
@@ -429,11 +429,11 @@ Krishna nomme les brahmanes, les kshatriyas, les vaishyas et les shûdras et dé
 
 ### Sens
 
-Le calme, la maîtrise des sens, l’austérité, la pureté, la patience, la droiture, la connaissance, la compréhension réalisée et la foi en l’enseignement sacré sont l’œuvre du brahmane issue de sa nature.
+Le calme, la maîtrise des sens, l’austérité, la pureté, la patience, la droiture, la connaissance, la compréhension issue de l’expérience directe et la foi en l’enseignement sacré sont l’œuvre du brahmane issue de sa nature.
 
 ### Explication
 
-L’œuvre du brahmane comprend le calme, le contrôle des sens, l’austérité, la pureté, la patience, la droiture, la connaissance, la compréhension réalisée et la foi en l’enseignement sacré. Krishna les décrit comme issus de la nature du brahmane. *Jñāna* et *vijñāna* distinguent la connaissance de la compréhension réalisée ; *āstikya* désigne l’affirmation de l’enseignement sacré.
+L’œuvre du brahmane comprend le calme, le contrôle des sens, l’austérité, la pureté, la patience, la droiture, la connaissance, la compréhension issue de l’expérience directe et la foi en l’enseignement sacré. Krishna les décrit comme issus de la nature du brahmane. *Jñāna* et *vijñāna* distinguent la connaissance de la compréhension issue de l’expérience directe ; *āstikya* désigne l’affirmation de l’enseignement sacré.
 
 ## 18.43
 
@@ -449,17 +449,17 @@ L’œuvre du kshatriya comprend le courage, la vigueur, la persévérance, l’
 
 ### Sens
 
-L’agriculture, l’élevage du bétail et le commerce sont l’œuvre du vaishya issue de sa nature. Le travail consistant en service est de même l’œuvre du shûdra issue de sa nature.
+L’agriculture, les soins apportés aux bovins et le commerce sont l’œuvre du vaishya issue de sa nature. Le travail consistant en service est de même l’œuvre du shûdra issue de sa nature.
 
 ### Explication
 
-Krishna assigne l’agriculture, l’élevage du bétail et le commerce au vaishya, et le travail consistant en service au shûdra. Tous deux sont décrits comme issus de leurs natures respectives. Cela achève l’exposé de l’œuvre des quatre varnas introduit en 18.41.
+Krishna assigne l’agriculture, les soins apportés aux bovins et le commerce au vaishya, et le travail consistant en service au shûdra. Tous deux sont décrits comme issus de leurs natures respectives. Cela achève l’exposé de l’œuvre des quatre varnas introduit en 18.41.
 
 ## 18.45
 
 ### Sens
 
-Voué à son œuvre propre respective, un homme atteint l’accomplissement. Écoute comment celui qui s’attache à son œuvre propre parvient à l’accomplissement.
+Voué à son œuvre propre respective, un homme atteint l’accomplissement. Écoute comment celui qui se consacre à son œuvre propre parvient à l’accomplissement.
 
 ### Explication
 
@@ -589,11 +589,11 @@ Arjuna reçoit l’instruction de remettre mentalement toutes les actions à Kri
 
 ### Sens
 
-Ton attention en moi, tu traverseras toutes les difficultés par ma grâce. Mais si, par égoïsme, tu refuses d’écouter, tu périras.
+Ton attention en moi, tu traverseras toutes les difficultés par ma grâce. Mais si, par égoïsme, tu refuses d’écouter, tu seras perdu.
 
 ### Explication
 
-Krishna promet qu’avec l’esprit fixé sur lui, Arjuna traversera toutes les difficultés par sa grâce. Il avertit aussi que le refus d’écouter par égoïsme entraînera la perte. Le verset énonce les deux issues : la délivrance par la dévotion et la grâce, et la destruction par le refus égoïste.
+Krishna promet qu’avec l’esprit fixé sur lui, Arjuna traversera toutes les difficultés par sa grâce. Il avertit aussi que le refus d’écouter par égoïsme entraînera la perte. Le verset énonce les deux issues : la délivrance par la dévotion et la grâce, et la destruction par le refus égocentrique.
 
 ## 18.59
 
@@ -603,7 +603,7 @@ Si, t’appuyant sur l’égoïsme, tu penses : « Je ne combattrai pas », cett
 
 ### Explication
 
-Krishna qualifie de vaine la résolution égoïste « Je ne combattrai pas ». La nature d’Arjuna le poussera à agir. Le refus énoncé en 2.9 reçoit ainsi une réponse directe : Krishna dit que la propre nature d’Arjuna surmontera cette décision.
+Krishna qualifie de vaine la résolution égocentrique « Je ne combattrai pas ». La nature d’Arjuna le poussera à agir. Le refus énoncé en 2.9 reçoit ainsi une réponse directe : Krishna dit que la propre nature d’Arjuna surmontera cette décision.
 
 ## 18.60
 
@@ -619,7 +619,7 @@ Arjuna est lié par l’œuvre issue de sa propre nature. Krishna dit qu’il ac
 
 ### Sens
 
-Le Seigneur réside dans le cœur de tous les êtres, Arjuna, faisant tourner tous les êtres par sa mâyâ, comme montés sur un mécanisme.
+Le Seigneur réside dans le cœur de tous les êtres, Arjuna, faisant tourner tous les êtres par sa mâyâ, montés sur un mécanisme.
 
 ### Explication
 
@@ -633,7 +633,7 @@ Prends refuge en lui seul de tout ton être, descendant de Bharata. Par sa grâc
 
 ### Explication
 
-Il est dit à Arjuna de prendre refuge dans le Seigneur résidant à l’intérieur de tout son être. Par la grâce du Seigneur, il atteindra la paix suprême et l’état durable. L’instruction suit 18.61, où le Seigneur est décrit comme résidant dans tous les cœurs et dirigeant les êtres par sa mâyâ.
+Il est dit à Arjuna de prendre refuge de tout son être dans le Seigneur qui demeure en lui. Par la grâce du Seigneur, il atteindra la paix suprême et l’état durable. L’instruction suit 18.61, où le Seigneur est décrit comme résidant dans tous les cœurs et dirigeant les êtres par sa mâyâ.
 
 ## 18.63
 
@@ -699,11 +699,11 @@ Celui qui explique ce secret suprême parmi les dévots de Krishna, avec une dé
 
 ### Sens
 
-Nul parmi les êtres humains ne me rend un service plus cher que cette personne, et nul sur terre ne me sera plus cher.
+Nul parmi les êtres humains ne me rend un service plus cher que celui de cette personne, et nul sur terre ne me sera plus cher.
 
 ### Explication
 
-Krishna dit que personne ne lui rend un service plus cher que l’enseignant décrit en 18.68, et que personne sur terre ne lui sera plus cher. L’acte loué est d’expliquer ce secret suprême parmi ses dévots avec dévotion.
+Krishna dit que personne ne lui rend un service plus cher que celui de l’enseignant décrit en 18.68, et que personne sur terre ne lui sera plus cher. L’acte loué est d’expliquer ce secret suprême parmi ses dévots avec dévotion.
 
 ## 18.70
 

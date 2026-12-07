@@ -1406,6 +1406,75 @@
       ]
     },
     {
+      "language": "fr",
+      "chapter": 1,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+      "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-01.md",
+      "translationSha256": "7ee0edfbdaf1c9dd5e702215c591fde4de5bed28f932bfa3ccf51fa0d192b651",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared the full metadata, introduction, all 47 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Clarify Bhishma as an elder of Arjuna’s family, without asserting that he is the eldest, and Drona as his teacher.",
+        "Preserved every commander, conch and epithet; both armies; both Shridhara/Baladeva readings of 1.10; undefeated Satyaki; all speaker transitions and addressees; every kinship category and physical symptom; adverse signs; relatives as beneficiaries of kingship; the three-worlds comparison; aggressors also identified as relatives whose killing brings sin; the rhetorical argument of 1.39; inherited family and social-group duties; women’s corruption and intermixture of varna lineages; ancestors deprived of rice-ball and water offerings; literal hell and its INDEFINITE duration in this edition; greed attributed to Arjuna’s own side; armed killers and the unarmed, unresisting victim; and the final refusal expressed by dropping bow and arrows. Original English and Sanskrit/IAST, source hashes, identifiers, citations, URLs and all provenance remain unchanged."
+      ]
+    },
+    {
+      "language": "fr",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "ad693382f0f993d68b9c032f353ce87e3ac21568d2c53fcb6f8aa2b280274d08",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata and introduction, all 72 complete Meaning/Explanation pairs, and all three complete Sources directly with approved English. No semantic correction was needed.",
+        "Preserved the explicit rebuke, unmanliness/impotence and command to fight; teachers seeking material gain; uncertainty between victory and defeat; disciple/refuge relation; as-if smiling; every eternal-self/perishable-body claim; both Shankara and Ramanuja readings of the plural selves in 2.12; kill/cause-to-kill distinction; alternative recurring-birth hypothesis; righteous and unsought battle, heaven, sin and dishonour; all four action/fruit/motive/inaction instructions; the Veda/well comparison; both good and bad karmic results; tortoise withdrawal and disciplined engagement; Krishna as highest aim; every step of the attention/attachment/desire/anger/memory/understanding sequence; sustained contemplation; reversed night/wakefulness and ocean similes; possessiveness versus egoistic identification; and liberation in Brahman even at death. Original English and Sanskrit/IAST, source hashes, identifiers, citations, URLs and all provenance remain unchanged."
+      ]
+    },
+    {
+      "language": "fr",
+      "chapter": 3,
+      "versePairs": 43,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-03.md",
+      "translationSha256": "a21117538de10bd355d39161a38ac5fad6e07c8c604727881f0848b0ffe09211",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata and introduction, all 43 complete Meaning/Explanation pairs and both complete Sources directly with approved English. Identify English-source provenance explicitly, clarify obtaining the desired things rather than obtaining desires themselves, render divine provision as what the gods provide, and clarify realised understanding as understanding from direct experience rather than merely an accomplished understanding.",
+        "Preserved apparent confusion and the ultimate-benefit question, the twofold commitment, obligatory action and no escape through outward inactivity, false conduct, sacrifice specifically for the gods and their reciprocal gifts, thief and sin claims, the literal food/rain/sacrifice/action chain, both senses of Brahman, Janaka and holding the world together, Krishna’s tireless divine example, social/family intermixture and creatures destroyed, all action attributed to nature’s gunas, knowledge and non-doership alongside action, surrender to Krishna and explicit battle command, faithful acceptance versus ruined dissenters, own nature alongside resistance to attraction/aversion, imperfect own dharma and death preferred to another’s dharma, desire and anger born of rajas, all three covering similes including the embryo, the complete senses/mind/understanding/self hierarchy and the concluding command to kill desire. Original English and Sanskrit/IAST, source hashes, identifiers, citations, URLs and source provenance remain unchanged."
+      ]
+    },
+    {
       "language": "gu",
       "chapter": 1,
       "versePairs": 47,
@@ -5652,11 +5721,11 @@
   ],
   "nextReview": {
     "language": "fr",
-    "chapter": 1,
+    "chapter": 4,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "1.1 through final verse",
+      "4.1 through final verse",
       "Sources"
     ]
   },
@@ -5757,12 +5826,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 234,
-    "remainingManuscripts": 360,
-    "reviewedVersePairs": 9113,
-    "remainingVersePairs": 14020
+    "reviewedManuscripts": 237,
+    "remainingManuscripts": 357,
+    "reviewedVersePairs": 9275,
+    "remainingVersePairs": 13858
   },
-  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 234-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit and Spanish. The remaining 360 manuscripts in 20 language editions remain pending, starting with French Chapter 1.",
+  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

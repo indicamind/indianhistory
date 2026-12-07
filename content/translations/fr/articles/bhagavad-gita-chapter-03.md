@@ -15,7 +15,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna demande pourquoi Krishna le pousse vers une action terrible si la compréhension est supérieure à l’action. Krishna explique le caractère inévitable de l’action, le sacrifice et les dieux, l’exemple donné par les chefs et l’accomplissement de son propre devoir. Le chapitre s’achève en identifiant le désir et la colère comme des ennemis qui obscurcissent la connaissance et doivent être vaincus.
 
-Chaque **Sens** restitue le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles divergent. [1–2]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles divergent. [1–2]
 
 ## 3.1
 
@@ -115,7 +115,7 @@ Au commencement, le Seigneur des créatures créa les êtres avec le sacrifice e
 
 ### Explication
 
-*Prajāpati*, le Seigneur des créatures, crée les êtres en même temps que le sacrifice. Il institue le sacrifice comme le moyen par lequel ils doivent prospérer et obtenir leurs désirs. La comparaison avec une source d’abondance qui exauce les vœux présente le sacrifice comme faisant partie de l’ordre de la création divinement établi.
+*Prajāpati*, le Seigneur des créatures, crée les êtres en même temps que le sacrifice. Il institue le sacrifice comme le moyen par lequel ils doivent prospérer et obtenir ce qu’ils désirent. La comparaison avec une source d’abondance qui exauce les vœux présente le sacrifice comme faisant partie de l’ordre de la création divinement établi.
 
 ## 3.11
 
@@ -125,7 +125,7 @@ Nourrissez les dieux par ceci, et que ces dieux vous nourrissent. En vous nourri
 
 ### Explication
 
-Les êtres humains doivent nourrir les dieux par le sacrifice, et les dieux doivent nourrir les êtres humains en retour. Krishna dit que cette nourriture mutuelle mène au bien suprême. La relation existe spécifiquement entre adorateurs et dieux, soutenue par les offrandes sacrificielles et la provision divine.
+Les êtres humains doivent nourrir les dieux par le sacrifice, et les dieux doivent nourrir les êtres humains en retour. Krishna dit que cette nourriture mutuelle mène au bien suprême. La relation existe spécifiquement entre adorateurs et dieux, soutenue par les offrandes sacrificielles et par ce que les dieux leur fournissent.
 
 ## 3.12
 
@@ -421,11 +421,11 @@ Les sens, l’esprit et la compréhension sont les demeures du désir. Opérant 
 
 ### Sens
 
-C’est pourquoi, meilleur des Bharatas, gouverne d’abord les sens et terrasse cette force nuisible, qui détruit la connaissance et la compréhension réalisée.
+C’est pourquoi, meilleur des Bharatas, gouverne d’abord les sens et terrasse cette force nuisible, qui détruit la connaissance et la compréhension issue de l’expérience directe.
 
 ### Explication
 
-Krishna ordonne à Arjuna de retenir d’abord les sens, puis de détruire le désir. Il est qualifié de pécheur et de destructeur à la fois de *jñāna*, connaissance, et de *vijñāna*, compréhension réalisée. Les sens ont été nommés parmi ses demeures en 3.40 et sont le point de départ de la retenue ordonnée.
+Krishna ordonne à Arjuna de retenir d’abord les sens, puis de détruire le désir. Il est qualifié de pécheur et de destructeur à la fois de *jñāna*, connaissance, et de *vijñāna*, compréhension issue de l’expérience directe. Les sens ont été nommés parmi ses demeures en 3.40 et sont le point de départ de la retenue ordonnée.
 
 ## 3.42
 

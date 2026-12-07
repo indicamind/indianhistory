@@ -267,7 +267,7 @@ Devant Bhishma, Drona et les autres souverains, Krishna dit : Partha, regarde ce
 
 ### Explication
 
-Krishna s’arrête devant Bhishma, Drona et les autres souverains, puis dit à Arjuna de regarder les Kurus rassemblés. Le nom « Kurus » désigne la lignée commune des parents qui s’opposent. Bhishma et Drona, l’aîné de la famille d’Arjuna et son maître, sont directement devant lui lorsqu’il observe les armées.
+Krishna s’arrête devant Bhishma, Drona et les autres souverains, puis dit à Arjuna de regarder les Kurus rassemblés. Le nom « Kurus » désigne la lignée commune des parents qui s’opposent. Bhishma et Drona, respectivement un aîné de la famille d’Arjuna et son maître, sont directement devant lui lorsqu’il observe les armées.
 
 ## 1.26
 

@@ -1544,6 +1544,122 @@
       ]
     },
     {
+      "language": "fr",
+      "chapter": 7,
+      "versePairs": 30,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+      "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-07.md",
+      "translationSha256": "cc5d175f32a74c93d97a6d95fc4d7ff0872db0509fdd44942dba41897dc8fa98",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata and introduction, all 30 complete Meaning/Explanation pairs and both complete Sources directly with approved English. Clarify English-source provenance, unambiguous doubtless knowledge, experiential understanding, failure to seek rather than an added volitional refusal in 7.15, exceedingly dear without asserting infinitude, the scorcher-of-enemies epithet and the exclusion of modern upstream commentary rather than a claim about all external commentary.",
+        "Preserved both perhaps qualifiers, all eight lower-nature aspects including mental faculties and ego, the higher living principle and living selves, creation AND dissolution, gem/thread support and divine supremacy, every divine quality including manly vigour, desire qualified by dharma, non-exhaustive dependence of the gunas on Krishna, exclusive refuge, all three descriptions of non-refuge, the four ranked devotees and reciprocal dearness, the knower’s integrated self and all traditional unity/distinction interpretations, many births, faith made steady and benefits ordained by Krishna alone, finite other-deity rewards versus attainment of him, unmanifest/manifest and unborn/imperishable distinctions, all three times, embodied delusion and meritorious escape, all three knowledge domains at death and the exact Chapter 8 reference. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "fr",
+      "chapter": 8,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-08.md",
+      "translationSha256": "c1ed3b3a151efc369b7f4eb8e05137acf1b460580d5d18b473a369b65b42af77",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared the full metadata and introduction, all 28 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Clarify English-source provenance; mark best of embodied beings as the vocative addressed to Arjuna rather than an apposition identifying Krishna; attach going nowhere else explicitly to the mind; and render the ascetic brahmacarya/celibacy requirement as sexual continence rather than merely unmarried status.",
+        "Preserved every Brahman/self/action/being/divine/sacrifice definition, Krishna as sacrifice’s lord in the body, exclusive remembrance at death and absence of doubt, habitual contemplation determining the next state, simultaneous remembrance AND battle, ancient rather than eternal seer, unwavering mind and vital breath between the brows, all sensory gateways and heart/head locations, Om as ONE syllable and Brahman, daily constancy and highest aim, no rebirth, Brahma creator versus imperishable Brahman, both thousand-yuga durations and complete four-age cycles, all repeated manifestations and helpless dissolution, both unmanifest realities, undivided devotion, both time/course meanings and every fire/smoke/day/night/fortnight/north/south attribute, lunar return versus Brahman non-return, enduring paths, continual yoga and the goal above Veda/sacrifice/austerity/gift rewards. Original English and Sanskrit/IAST, source hashes, identifiers, citations, URLs and all provenance remain unchanged."
+      ]
+    },
+    {
+      "language": "fr",
+      "chapter": 9,
+      "versePairs": 34,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+      "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-09.md",
+      "translationSha256": "60e1f984377e31e5181a203e8e8fac9af95d5bcf41df671dc7672c18ad5da681",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared the full metadata and introduction, all 34 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Identify English-source provenance in the introduction and original-commentary note; clarify resentful fault-finding, experiential understanding and direct realisability; retain the as-though qualification of uninvolvement; distinguish failure to recognise from inability; render the 9.33 comparison as greater assurance of the same attainment; make Krishna the recipient of sacrifice rather than its beneficiary or a motive for self-sacrifice; and clarify the upstream-commentary exclusion.",
+        "Preserved royal pre-eminence and highest purifier, lack of faith as the cause of failure, all three divine-presence assertions including the apparent 9.4/9.5 tension and both creation/sustaining roles, every cosmic cycle and beings under nature’s sway, divine oversight and non-bondage, all three fruitless domains, undivided worship, knowledge-sacrifice’s unity/distinction/manifoldness readings, every ritual constituent and three Vedas, all source/support/dissolution titles, immortality/death and being/nonbeing, soma/heaven/finite merit/return, exclusive acquisition and preservation promise, improper other-deity worship with Krishna as ultimate sacrifice-recipient, all four destinations, devotion and disciplined sincerity of the giver, ordinary offerings and all activities, both favourable and unfavourable karmic bonds, equal regard with mutual divine indwelling, even very bad conduct with undivided devotion and ensuing righteousness, both Shankara/Shridhara readings of sinful birth and the complete ranked social list without softening, impermanent unhappy world, and all four final commands and the 18.65 reference. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "fr",
+      "chapter": 10,
+      "versePairs": 42,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+      "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-10.md",
+      "translationSha256": "a5df6b8ddec2baecdb62d5ecdc43e0534aa126600f37e8482bfb93fc2a9057a5",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 42 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Clarify the world’s people rather than nations, Kandarpa’s specifically procreative power, reckoners rather than merely measurers, the scorcher-of-enemies epithet and original English rather than independently original French prose. The introduction already identifies the English source correctly.",
+        "Preserved Krishna’s concern for Arjuna’s welfare, the gods/sages’ origin and knowledge limits, all paired qualities including birth/death and fear/fearlessness, both traditional groupings of the four ancient ones and Manus, unwavering yoga and no doubt, Krishna-directed minds/lives/loving worship and compassionate knowledge-lamp, every highest/eternal/unborn divine title, all exclusive self-knowledge and requests for particular forms, inexhaustible extent and a selective catalogue, every named god/sage/ancestor/animal/tree/mountain/river/weapon/month/metre and associated class, household priests, one-syllable Om and recitation, kingship and the political hierarchy, undefined traditional makara identity, self-knowledge and reasoned truth-seeking debate, coordinate compound and all-facing sustainer, feminine powers and their personifications, explicit gambling/deception, the literal rod of punishment and sound policy, moving AND unmoving beings, every portion/radiance qualification, non-exhaustive cosmic dependence and the single-portion conclusion. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "fr",
+      "chapter": 11,
+      "versePairs": 55,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+      "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+      "translationFile": "content/translations/fr/articles/bhagavad-gita-chapter-11.md",
+      "translationSha256": "367f088d740d7a593f6a1ca4027131222c27a039729eb806a043e70e6397708b",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 55 complete Meaning/Explanation pairs and both complete Sources directly with approved English. Restore heating rather than setting the universe ablaze at 11.19; perfected beings and sages in addition to ordinary human witnesses; ocean as the exclusive destination; entry into flame/mouths with destruction as destination rather than intention; literal killing without an added criminal judgement; either hand rather than both hands together; the explicit strike-down command; growing devotion without attaching it to the praise as its object; and the knowing/sight/entry promise with the correct scorcher-of-enemies address. Clarify modern upstream commentary’s exclusion; English provenance was already explicit.",
+        "At 11.37, make first creator explicitly Krishna’s own title in both Meaning and Explanation, coordinated with greater than Brahma. It is not a second being whom Krishna surpasses. Preserve the approved English wording and original Sanskrit/IAST unchanged.",
+        "Preserved imperishable greatness and the conditional capacity to receive the vision, divine eye granted by Krishna, all hundred/thousand/countless/infinite qualifications, every named divine group and heat-drinking ancestors, the conditional thousand-suns likeness, moving AND unmoving beings, every bodily feature and absence of limits, ritual dress/garlands/perfumes/weapons, Arjuna’s wonder AND fear, steadiness and composure, both battlefield sides including his own warriors, crushed heads, every mouth/fire/river/moth image, Time as the literal destroyer of worlds, all commands to kill and prosper with Krishna’s already-completed killing and Arjuna as instrument, all divine titles and repeated homage, affection/carelessness and every private/public occasion of disrespect, all three forgiveness comparisons, the distinct universal/four-armed/gentle-human forms and their order, favour and exceptional sight, every excluded practice in both 11.48 and 11.53, undivided devotion and all five final conditions. Original English and scripture Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
       "language": "gu",
       "chapter": 1,
       "versePairs": 47,
@@ -5790,11 +5906,11 @@
   ],
   "nextReview": {
     "language": "fr",
-    "chapter": 7,
+    "chapter": 12,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "7.1 through final verse",
+      "12.1 through final verse",
       "Sources"
     ]
   },
@@ -5896,12 +6012,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 240,
-    "remainingManuscripts": 354,
-    "reviewedVersePairs": 9393,
-    "remainingVersePairs": 13740
+    "reviewedManuscripts": 245,
+    "remainingManuscripts": 349,
+    "reviewedVersePairs": 9582,
+    "remainingVersePairs": 13551
   },
-  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 240-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit and Spanish, plus French Chapters 1–6. The remaining 354 manuscripts in 20 language editions remain pending, starting with French Chapter 7.",
+  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -5918,11 +6034,11 @@
         "kn",
         "ml",
         "pa",
-        "sa"
+        "sa",
+        "es",
+        "fr"
       ],
       "remainingLanguages": [
-        "es",
-        "fr",
         "ar",
         "zh",
         "pt",

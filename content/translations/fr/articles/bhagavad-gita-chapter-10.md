@@ -71,7 +71,7 @@ La non-nuisance, l’égalité, le contentement, l’austérité, le don, l’ho
 
 ### Sens
 
-Les sept grands sages, les quatre anciens et les Manus, dont descendent ces peuples du monde, sont nés de mon esprit, dotés de mon être.
+Les sept grands sages, les quatre anciens et les Manus, dont descendent ces habitants du monde, sont nés de mon esprit, dotés de mon être.
 
 ### Explication
 
@@ -291,11 +291,11 @@ Ucchaihshravas est le cheval né lorsque les dieux et les asuras barattèrent l�
 
 ### Sens
 
-Parmi les armes je suis la foudre ; parmi les vaches, la vache qui exauce les vœux. Je suis Kandarpa, le pouvoir de génération, et parmi les serpents je suis Vasuki.
+Parmi les armes je suis la foudre ; parmi les vaches, la vache qui exauce les vœux. Je suis Kandarpa, la puissance de procréation, et parmi les serpents je suis Vasuki.
 
 ### Explication
 
-La force, l’abondance, la génération et la souveraineté serpentine fournissent des formes distinctes de puissance. La foudre porte la force martiale, la vache qui exauce les vœux exprime l’abondance nourricière, et Kandarpa nomme le désir sous son aspect génératif. Ce dernier exemple rappelle la reconnaissance nuancée du désir au verset 7.11. Le verset opère à travers les associations religieuses et mythiques de ses exemples, plaçant leurs capacités caractéristiques dans le récit de Krishna sur la manifestation divine.
+La force, l’abondance, la procréation et la souveraineté serpentine fournissent des formes distinctes de puissance. La foudre porte la force martiale, la vache qui exauce les vœux exprime l’abondance nourricière, et Kandarpa nomme le désir sous son aspect procréateur. Ce dernier exemple rappelle la reconnaissance nuancée du désir au verset 7.11. Le verset opère à travers les associations religieuses et mythiques de ses exemples, plaçant leurs capacités caractéristiques dans le récit de Krishna sur la manifestation divine.
 
 ## 10.29
 
@@ -311,11 +311,11 @@ Krishna nomme Ananta parmi les nagas et Varuna parmi les êtres des eaux. Aryama
 
 ### Sens
 
-Parmi les daityas je suis Prahlada ; parmi ceux qui mesurent, je suis le temps. Parmi les animaux je suis le lion, et parmi les oiseaux, le fils de Vinata.
+Parmi les daityas je suis Prahlada ; parmi ceux qui calculent, je suis le temps. Parmi les animaux je suis le lion, et parmi les oiseaux, le fils de Vinata.
 
 ### Explication
 
-Prahlada est nommé parmi les daityas, le temps parmi ceux qui mesurent, le lion parmi les animaux et Garuda, le fils de Vinata, parmi les oiseaux. Prahlada est un dévot né dans la lignée des daityas. Les quatre identifications comprennent une personne vénérée, la mesure qui régit le calcul et l’animal et l’oiseau principaux nommés dans leurs classes. Krishna revendique chacun comme sa manifestation.
+Prahlada est nommé parmi les daityas, le temps parmi ceux qui calculent, le lion parmi les animaux et Garuda, le fils de Vinata, parmi les oiseaux. Prahlada est un dévot né dans la lignée des daityas. Les quatre identifications comprennent une personne vénérée, la mesure qui régit le calcul et l’animal et l’oiseau principaux nommés dans leurs classes. Krishna revendique chacun comme sa manifestation.
 
 ## 10.31
 
@@ -411,7 +411,7 @@ Krishna s’appelle lui-même la semence de tous les êtres et dit qu’aucun ê
 
 ### Sens
 
-Il n’y a pas de fin à mes manifestations divines, tourmenteur des ennemis. Ce récit de leur étendue n’a été donné qu’à titre d’indication.
+Il n’y a pas de fin à mes manifestations divines, toi qui brûles tes ennemis. Ce récit de leur étendue n’a été donné qu’à titre d’indication.
 
 ### Explication
 
@@ -443,4 +443,4 @@ La conclusion rassemble le catalogue en une affirmation globale. La présence so
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), chapitre X.** Comparaison du domaine public pour la séquence et la terminologie du chapitre. Les sens et les explications ici sont une rédaction originale fondée sur le sanskrit affiché, plutôt qu’une reproduction de la traduction de Telang. [Chapitre X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Commentaires sanskrits traditionnels sur Bhagavad-Gîtâ 10.6.** Shankara et Vishvanatha illustrent différents regroupements des « quatre anciens » et des Manus. Leurs lectures classiques sont signalées dans l’explication ; la prose est originale. [Commentaires sanskrits originaux](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Commentaires sanskrits traditionnels sur Bhagavad-Gîtâ 10.6.** Shankara et Vishvanatha illustrent différents regroupements des « quatre anciens » et des Manus. Leurs lectures classiques sont signalées dans l’explication ; la prose anglaise, traduite ici en français, est originale. [Commentaires sanskrits originaux](https://www.bhagavadgita.eu/en/?p=4284).

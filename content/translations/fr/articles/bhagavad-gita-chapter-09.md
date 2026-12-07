@@ -15,27 +15,27 @@ sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 
 Krishna qualifie cet enseignement de savoir royal et de secret royal. Il décrit sa relation avec le monde, la création, le sacrifice et les dieux, et distingue les destinations atteintes par différentes formes de culte. Il promet à ceux qui prennent refuge en lui de l’atteindre et ordonne à Arjuna de tourner vers lui son esprit, sa dévotion, son adoration et sa révérence.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
 
 ## 9.1
 
 ### Sens
 
-Krishna dit : À toi qui es libre de ressentiment, je vais exposer ce savoir le plus secret ainsi que sa compréhension réalisée. En le connaissant, tu seras libéré de ce qui est nuisible.
+Krishna dit : À toi qui es libre de ressentiment, je vais exposer ce savoir le plus secret ainsi que sa compréhension issue de l’expérience directe. En le connaissant, tu seras libéré de ce qui est nuisible.
 
 ### Explication
 
-Krishna s’adresse à Arjuna en tant qu’*anasūyu*, celui qui est exempt de critique malveillante. C’est à lui qu’il enseignera le savoir le plus secret accompagné de sa compréhension réalisée. Le connaître apporte la libération d’*aśubha*, le mal ou ce qui est nuisible. La promesse énonce le résultat de l’enseignement avant que Krishna n’en décrive la suprématie, la pureté et le caractère impérissable au verset suivant.
+Krishna s’adresse à Arjuna en tant qu’*anasūyu*, celui qui ne cherche pas de fautes par ressentiment. C’est à lui qu’il enseignera le savoir le plus secret accompagné de sa compréhension issue de l’expérience directe. Le connaître apporte la libération d’*aśubha*, le mal ou ce qui est nuisible. La promesse énonce le résultat de l’enseignement avant que Krishna n’en décrive la suprématie, la pureté et le caractère impérissable au verset suivant.
 
 ## 9.2
 
 ### Sens
 
-C’est un savoir royal, un secret royal, le purificateur suprême : directement réalisable, conforme au dharma, très facile à pratiquer et impérissable.
+C’est un savoir royal, un secret royal, le purificateur suprême : accessible à l’expérience directe, conforme au dharma, très facile à pratiquer et impérissable.
 
 ### Explication
 
-Cette série de qualificatifs loue à la fois la grandeur de l’enseignement et son accessibilité. « Royal » exprime la prééminence parmi les genres de savoirs et de secrets. La possibilité d’une réalisation directe et la facilité de pratique annoncent les offrandes ordinaires et les activités quotidiennes décrites plus loin dans le chapitre. Son caractère impérissable répond aussi au contraste avec les récompenses finies : l’enseignement porte sur une relation avec Krishna dont l’accomplissement est présenté comme durable.
+Cette série de qualificatifs loue à la fois la grandeur de l’enseignement et son accessibilité. « Royal » exprime la prééminence parmi les genres de savoirs et de secrets. La possibilité d’en faire directement l’expérience et la facilité de pratique annoncent les offrandes ordinaires et les activités quotidiennes décrites plus loin dans le chapitre. Son caractère impérissable répond aussi au contraste avec les récompenses finies : l’enseignement porte sur une relation avec Krishna dont l’accomplissement est présenté comme durable.
 
 ## 9.3
 
@@ -101,11 +101,11 @@ Krishna prend le commandement de sa propre *prakṛti* et émet à plusieurs rep
 
 ### Sens
 
-Ces actions ne me lient pas, Dhananjaya. Je demeure comme non impliqué, détaché de ces actions.
+Ces actions ne me lient pas, Dhananjaya. Je demeure comme si je n’étais pas impliqué, détaché de ces actions.
 
 ### Explication
 
-La création du monde est appelée action, mais Krishna dit qu’elle ne produit pour lui aucun attachement contraignant. L’expression « comme non impliqué » importe : le verset vient d’affirmer son rôle de source active et décrit maintenant sa liberté en son sein. Cet exemple divin développe la doctrine de la Gîtâ sur l’agir sans servitude. Une activité étendue et une liberté intérieure peuvent être envisagées ensemble lorsqu’on examine la relation d’attachement.
+La création du monde est appelée action, mais Krishna dit qu’elle ne produit pour lui aucun attachement contraignant. L’expression « comme si je n’étais pas impliqué » importe : le verset vient d’affirmer son rôle de source active et décrit maintenant sa liberté en son sein. Cet exemple divin développe la doctrine de la Gîtâ sur l’agir sans servitude. Une activité étendue et une liberté intérieure peuvent être envisagées ensemble lorsqu’on examine la relation d’attachement.
 
 ## 9.10
 
@@ -121,7 +121,7 @@ Le récit attribue à *prakṛti* un rôle productif tout en plaçant son foncti
 
 ### Sens
 
-Les égarés me méprisent lorsque je revêts un corps humain, incapables de reconnaître ma nature supérieure de grand Seigneur des êtres.
+Les égarés me méprisent lorsque je revêts un corps humain, sans reconnaître ma nature supérieure de grand Seigneur des êtres.
 
 ### Explication
 
@@ -135,7 +135,7 @@ Leurs espoirs, leurs actions et leur savoir sont stériles ; privés d’une com
 
 ### Explication
 
-Les espoirs, les actions et le savoir de ceux qui méprisent Krishna sont tous qualifiés de *mogha*, stériles. Leur compréhension est perdue et ils ont adopté la nature trompeuse des rakshasas et des asuras. Telles sont les conséquences que Krishna attribue à leur incapacité à le reconnaître. Le verset suivant les oppose aux grandes âmes qui prennent refuge dans la nature divine et l’adorent.
+Les espoirs, les actions et le savoir de ceux qui méprisent Krishna sont tous qualifiés de *mogha*, stériles. Leur compréhension est perdue et ils ont adopté la nature trompeuse des rakshasas et des asuras. Telles sont les conséquences que Krishna attribue au fait qu’ils ne le reconnaissent pas. Le verset suivant les oppose aux grandes âmes qui prennent refuge dans la nature divine et l’adorent.
 
 ## 9.13
 
@@ -341,26 +341,26 @@ Car, Partha, même ceux de naissance pécheresse, les femmes, les Vaishyas et le
 
 ### Sens
 
-Combien plus, alors, les brahmanes méritoires et les sages royaux dévots ! Étant venu dans ce monde impermanent et malheureux, adore-moi.
+À plus forte raison, alors, les brahmanes méritoires et les sages royaux dévots ! Étant venu dans ce monde impermanent et malheureux, adore-moi.
 
 ### Explication
 
-La comparaison accorde aux brahmanes méritoires et aux sages royaux dévots un rang supérieur à celui des groupes nommés au verset précédent : si ces groupes peuvent atteindre la destination suprême, combien plus ceux-ci. Krishna ordonne ensuite à Arjuna de l’adorer. La raison donnée est la condition du monde dans lequel Arjuna est entré — impermanent et malheureux. L’adoration est l’instruction directe qui suit la comparaison graduée.
+La comparaison accorde aux brahmanes méritoires et aux sages royaux dévots un rang supérieur à celui des groupes nommés au verset précédent : si ces groupes peuvent atteindre la destination suprême, à plus forte raison ceux-ci. Krishna ordonne ensuite à Arjuna de l’adorer. La raison donnée est la condition du monde dans lequel Arjuna est entré — impermanent et malheureux. L’adoration est l’instruction directe qui suit la comparaison graduée.
 
 ## 9.34
 
 ### Sens
 
-Fixe ton esprit sur moi, deviens mon dévot, sacrifie pour moi et incline-toi devant moi. T’unissant ainsi à moi et me prenant pour ta fin suprême, tu viendras à moi.
+Fixe ton esprit sur moi, deviens mon dévot, offre-moi des sacrifices et incline-toi devant moi. T’unissant ainsi à moi et me prenant pour ta fin suprême, tu viendras à moi.
 
 ### Explication
 
-Krishna ordonne à Arjuna de diriger son esprit vers lui, de devenir son dévot, de sacrifier pour lui et de s’incliner devant lui. Le soi étant ainsi uni à Krishna et Krishna pris pour but suprême, Arjuna viendra à lui. L’esprit, l’adoration et l’hommage corporel ont le même objet. La promesse conclut le chapitre et sera répétée en 18.65.
+Krishna ordonne à Arjuna de diriger son esprit vers lui, de devenir son dévot, de lui offrir des sacrifices et de s’incliner devant lui. Le soi étant ainsi uni à Krishna et Krishna pris pour but suprême, Arjuna viendra à lui. L’esprit, l’adoration et l’hommage corporel ont le même objet. La promesse conclut le chapitre et sera répétée en 18.65.
 
 ## Sources
 
-1. **La Bhagavad-Gîtâ, chapitre 9, source sanskrite.** Le devanagari affiché et son IAST généré suivent la transcription du sanskrit classique de la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription consignées par ce lecteur. Les traductions modernes et les commentaires d’origine ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **La Bhagavad-Gîtâ, chapitre 9, source sanskrite.** Le devanagari affiché et son IAST généré suivent la transcription du sanskrit classique de la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription consignées par ce lecteur. Les traductions et commentaires modernes de la collection d’origine ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), chapitre IX.** Comparaison du domaine public pour la séquence et la terminologie du chapitre. Les sens et les explications présentés ici sont une rédaction originale fondée sur le sanskrit affiché, plutôt qu’une reproduction de la traduction de Telang. [Chapitre IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara et Shridhara, commentaires sanskrits sur Bhagavad-Gîtâ 9.32.** Leurs explications de *pāpa-yoni* et des groupes sociaux nommés sont comparées dans la note sur ce verset. Les commentaires sanskrits classiques sont consultés directement ; l’explication en français est rédigée à nouveaux frais. [Commentaires originaux](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara et Shridhara, commentaires sanskrits sur Bhagavad-Gîtâ 9.32.** Leurs explications de *pāpa-yoni* et des groupes sociaux nommés sont comparées dans la note sur ce verset. Les commentaires sanskrits classiques sont consultés directement ; l’explication anglaise, traduite ici en français, est une rédaction nouvelle. [Commentaires originaux](https://www.bhagavadgita.eu/en/?p=4005).

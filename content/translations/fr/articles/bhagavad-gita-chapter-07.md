@@ -15,13 +15,13 @@ sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 
 Krishna explique ses natures inférieure et supérieure et s’identifie comme la source et le soutien du monde. Il décrit la manière dont les gunas et maya obscurcissent la connaissance de lui, distingue ceux qui le refusent de ceux qui le cherchent et traite du culte d’autres dieux. Le chapitre s’achève sur la connaissance de Brahman, de l’action et de Krishna au moment de la mort.
 
-Chaque **Sens** restitue le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles divergent. [1–2]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles divergent. [1–2]
 
 ## 7.1
 
 ### Sens
 
-Krishna dit : L’esprit attaché à moi, pratiquant le yoga et prenant refuge en moi, écoute comment tu me connaîtras pleinement et sans doute, Partha.
+Krishna dit : L’esprit attaché à moi, pratiquant le yoga et prenant refuge en moi, écoute comment tu me connaîtras pleinement et sans aucun doute, Partha.
 
 ### Explication
 
@@ -31,11 +31,11 @@ Krishna demande à Arjuna d’attacher son esprit à lui, de prendre refuge en l
 
 ### Sens
 
-Je vais t’exposer cette connaissance ainsi que la compréhension réalisée, de manière complète. En la connaissant, rien d’autre ne reste ici à connaître.
+Je vais t’exposer cette connaissance ainsi que la compréhension issue de l’expérience directe, de manière complète. En la connaissant, rien d’autre ne reste ici à connaître.
 
 ### Explication
 
-*Jñāna* et *vijñāna* unissent la connaissance à sa compréhension réalisée ou pleinement discernée. Krishna promet d’enseigner les deux de manière complète. La déclaration selon laquelle rien d’autre ne reste à connaître confère à cette connaissance la place la plus haute : connaître Krishna inclut comprendre la source du monde et des êtres qui s’y trouvent. L’exposé suivant de ses deux natures commence à expliquer la portée de cette affirmation.
+*Jñāna* et *vijñāna* unissent la connaissance à sa compréhension issue de l’expérience directe ou pleinement discernée. Krishna promet d’enseigner les deux de manière complète. La déclaration selon laquelle rien d’autre ne reste à connaître confère à cette connaissance la place la plus haute : connaître Krishna inclut comprendre la source du monde et des êtres qui s’y trouvent. L’exposé suivant de ses deux natures commence à expliquer la portée de cette affirmation.
 
 ## 7.3
 
@@ -165,7 +165,7 @@ Ceux qui agissent mal, les égarés, les derniers des hommes, dont la connaissan
 
 ### Explication
 
-Krishna désigne ceux qui ne prennent pas refuge en lui comme des malfaiteurs, des personnes égarées et les plus bas parmi les êtres humains. Leur connaissance a été emportée par *māyā*, et ils ont adopté une nature asourique. Ces descriptions expliquent leur refus de le chercher. Le chapitre 16 exposera plus en détail la disposition asourique et ses conséquences.
+Krishna désigne ceux qui ne prennent pas refuge en lui comme des malfaiteurs, des personnes égarées et les plus bas parmi les êtres humains. Leur connaissance a été emportée par *māyā*, et ils ont adopté une nature asourique. Ces descriptions expliquent pourquoi ils ne le cherchent pas. Le chapitre 16 exposera plus en détail la disposition asourique et ses conséquences.
 
 ## 7.16
 
@@ -181,7 +181,7 @@ Krishna distingue quatre sortes d’adorateurs droits selon ce qu’ils cherchen
 
 ### Sens
 
-Parmi eux le connaissant excelle, toujours uni à moi et dévoué à moi seul. Je suis infiniment cher à ce connaissant, et ce connaissant m’est cher.
+Parmi eux le connaissant excelle, toujours uni à moi et dévoué à moi seul. Je suis extrêmement cher à ce connaissant, et ce connaissant m’est cher.
 
 ### Explication
 
@@ -281,7 +281,7 @@ Krishna revendique la connaissance de tout être à travers le passé, le prése
 
 ### Sens
 
-Par l’égarement des contraires, né du désir et de l’aversion, tous les êtres entrent dans la confusion dès leur venue à l’existence, descendant de Bharata, tourmenteur des ennemis.
+Par l’égarement des contraires, né du désir et de l’aversion, tous les êtres entrent dans la confusion dès leur venue à l’existence, descendant de Bharata, toi qui brûles tes ennemis.
 
 ### Explication
 
@@ -319,6 +319,6 @@ La connaissance de Krishna inclut *adhibhūta*, *adhidaiva* et *adhiyajña* : le
 
 ## Sources
 
-1. **Bhagavad-Gîtâ, chapitre 7, source sanskrite.** Le devanagari affiché et son IAST généré suivent la transcription du sanskrit classique de la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription consignées par ce lecteur. Les traductions modernes et les commentaires d’origine externe ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad-Gîtâ, chapitre 7, source sanskrite.** Le devanagari affiché et son IAST généré suivent la transcription du sanskrit classique de la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription consignées par ce lecteur. Les traductions et commentaires modernes de la collection d’origine ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), chapitre VII.** Comparaison du domaine public pour la séquence et la terminologie du chapitre. Les sens et les explications ci-dessus sont une rédaction originale fondée sur le sanskrit affiché, plutôt qu’une reproduction de la traduction de Telang. [Chapitre VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

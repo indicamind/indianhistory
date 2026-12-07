@@ -201,7 +201,7 @@ Arjuna identifie Krishna comme l’impérissable, la réalité suprême à conna
 
 ### Sens
 
-Je te vois sans commencement, sans milieu ni fin, d’une puissance infinie et aux bras innombrables, avec la lune et le soleil pour yeux, ton visage tel un feu ardent, embrasant cet univers de ton éclat.
+Je te vois sans commencement, sans milieu ni fin, d’une puissance infinie et aux bras innombrables, avec la lune et le soleil pour yeux, ton visage tel un feu ardent, échauffant cet univers par ton éclat.
 
 ### Explication
 
@@ -225,7 +225,7 @@ Ces troupes de dieux entrent en toi. Certains, effrayés, te louent les mains jo
 
 ### Explication
 
-Différents êtres répondent par l’entrée, la crainte, la prière et la louange. Le cri *svasti* invoque le bien-être, donnant à la scène cosmique une voix cérémonielle alors même que l’angoisse s’y répand. Les êtres accomplis, *siddhas*, se tiennent aux côtés des grands sages plutôt que de simples observateurs humains ordinaires. Leurs réactions montrent que le trouble d’Arjuna participe d’un effet plus large de la vision : les troupes divines elles-mêmes accueillent la forme universelle avec un mélange de révérence et d’appréhension.
+Différents êtres répondent par l’entrée, la crainte, la prière et la louange. Le cri *svasti* invoque le bien-être, donnant à la scène cosmique une voix cérémonielle alors même que l’angoisse s’y répand. Les êtres accomplis, *siddhas*, se tiennent aux côtés des grands sages ; la scène ne se limite donc pas à des observateurs humains ordinaires. Leurs réactions montrent que le trouble d’Arjuna participe d’un effet plus large de la vision : les troupes divines elles-mêmes accueillent la forme universelle avec un mélange de révérence et d’appréhension.
 
 ## 11.22
 
@@ -291,7 +291,7 @@ Les guerriers nommés en 11.26 se précipitent dans les bouches aux crocs de Kri
 
 ### Sens
 
-Comme les nombreux courants des rivières se précipitent vers l’océan seul, ainsi ces héros du monde humain entrent dans tes bouches flamboyantes.
+Comme les nombreux courants des rivières se précipitent uniquement vers l’océan, ainsi ces héros du monde humain entrent dans tes bouches flamboyantes.
 
 ### Explication
 
@@ -301,7 +301,7 @@ Le mouvement des guerriers vers les bouches de Krishna est comparé aux rivière
 
 ### Sens
 
-Comme les papillons de nuit se hâtent vers une flamme ardente pour leur destruction, ainsi ces gens se hâtent vers tes bouches pour leur destruction.
+Comme les papillons de nuit se précipitent dans une flamme ardente vers leur destruction, ainsi ces gens se précipitent dans tes bouches vers leur destruction.
 
 ### Explication
 
@@ -335,7 +335,7 @@ Le Seigneur bienheureux dit : Je suis le Temps, devenu puissant, destructeur des
 
 ### Explication
 
-Krishna s’identifie comme Kāla, le Temps, devenu puissant et destructeur des mondes. Il dit que son entreprise présente est leur destruction. Tous les guerriers dans les rangs opposés cesseront d’exister même sans l’action d’Arjuna. Cela répond à la question sur le dessein de la forme terrible et précède l’ordre donné à Arjuna de se lever et de prendre part au meurtre déjà accompli par Krishna.
+Krishna s’identifie comme Kāla, le Temps, devenu puissant et destructeur des mondes. Il dit que son entreprise présente est leur destruction. Tous les guerriers dans les rangs opposés cesseront d’exister même sans l’action d’Arjuna. Cela répond à la question sur le dessein de la forme terrible et précède l’ordre donné à Arjuna de se lever et de prendre part à la mise à mort déjà accomplie par Krishna.
 
 ## 11.33
 
@@ -345,17 +345,17 @@ Lève-toi donc, acquiers du renom, défais tes ennemis et jouis d’un royaume f
 
 ### Explication
 
-Krishna ordonne à Arjuna de se lever, d’acquérir du renom, de défaire ses ennemis et de jouir d’un royaume prospère. Il dit qu’il a déjà abattu les adversaires et qu’Arjuna ne doit être que son instrument. Savyasachin loue l’habileté d’Arjuna à manier l’arc des deux mains. Ce guerrier habile reçoit maintenant l’ordre d’accomplir la victoire dont Krishna déclare les victimes déjà tuées.
+Krishna ordonne à Arjuna de se lever, d’acquérir du renom, de défaire ses ennemis et de jouir d’un royaume prospère. Il dit qu’il a déjà abattu les adversaires et qu’Arjuna ne doit être que son instrument. Savyasachin loue l’habileté d’Arjuna à manier l’arc de l’une ou l’autre main. Ce guerrier habile reçoit maintenant l’ordre d’accomplir la victoire dont Krishna déclare les victimes déjà tuées.
 
 ## 11.34
 
 ### Sens
 
-Frappe Drona, Bhishma, Jayadratha, Karna et les autres héros guerriers que j’ai déjà tués. Ne tremble pas. Combats : tu vaincras tes ennemis dans la bataille.
+Abats Drona, Bhishma, Jayadratha, Karna et les autres héros guerriers que j’ai déjà tués. Ne tremble pas. Combats : tu vaincras tes ennemis dans la bataille.
 
 ### Explication
 
-Krishna nomme Drona, Bhishma, Jayadratha et Karna parmi les guerriers qu’Arjuna doit abattre. Drona est son maître et Bhishma son aîné vénéré. Krishna répète qu’il les a déjà tués. Il ordonne à Arjuna de surmonter son tremblement et de combattre, promettant la victoire sur ses ennemis dans la bataille. Les noms précisent le meurtre exigé de lui.
+Krishna nomme Drona, Bhishma, Jayadratha et Karna parmi les guerriers qu’Arjuna doit abattre. Drona est son maître et Bhishma son aîné vénéré. Krishna répète qu’il les a déjà tués. Il ordonne à Arjuna de surmonter son tremblement et de combattre, promettant la victoire sur ses ennemis dans la bataille. Les noms précisent la mise à mort exigée de lui.
 
 ## 11.35
 
@@ -371,7 +371,7 @@ Arjuna tremble après avoir entendu la déclaration et l’ordre de Krishna. Il 
 
 ### Sens
 
-Arjuna dit : Il est juste, Hrishikesha, que le monde se réjouisse de ta louange et s’y attache avec dévotion, que les Rakshasas terrifiés fuient dans toutes les directions et que toutes les troupes d’êtres accomplis s’inclinent devant toi.
+Arjuna dit : Il est juste, Hrishikesha, que le monde se réjouisse de ta louange et grandisse en dévotion, que les Rakshasas terrifiés fuient dans toutes les directions et que toutes les troupes d’êtres accomplis s’inclinent devant toi.
 
 ### Explication
 
@@ -381,11 +381,11 @@ Arjuna dit que la joie et la dévotion du monde sont des réponses justes à la 
 
 ### Sens
 
-Pourquoi ne s’inclineraient-ils pas devant toi, grand soi, plus grand même que Brahma et le premier créateur ? Seigneur infini des dieux, demeure de l’univers, tu es l’impérissable, l’être et le non-être, et ce qui est au-delà d’eux.
+Pourquoi ne s’inclineraient-ils pas devant toi, grand soi, toi qui es plus grand même que Brahma et qui es le premier créateur ? Seigneur infini des dieux, demeure de l’univers, tu es l’impérissable, l’être et le non-être, et ce qui est au-delà d’eux.
 
 ### Explication
 
-Arjuna dit que Krishna est plus grand que Brahma et le premier créateur, de sorte que tous les êtres ont raison de s’incliner devant lui. Il l’appelle infini, Seigneur des dieux et demeure de l’univers. Krishna est identifié comme l’impérissable, comme *sat* et *asat* — l’être et le non-être — et comme ce qui se tient au-delà des deux. La louange affirme sa priorité sur le créateur et sa transcendance par rapport à ces termes appariés.
+Arjuna dit que Krishna est plus grand que Brahma et est lui-même le premier créateur, de sorte que tous les êtres ont raison de s’incliner devant lui. Il l’appelle infini, Seigneur des dieux et demeure de l’univers. Krishna est identifié comme l’impérissable, comme *sat* et *asat* — l’être et le non-être — et comme ce qui se tient au-delà des deux. La louange affirme sa priorité sur le créateur et sa transcendance par rapport à ces termes appariés.
 
 ## 11.38
 
@@ -551,7 +551,7 @@ Krishna répète que les Védas, les austérités, les dons et le sacrifice ne p
 
 ### Sens
 
-Mais par la dévotion sans partage, Arjuna, je peux de cette manière être connu, vu en vérité et pénétré, ô fléau des ennemis.
+Mais par la dévotion sans partage, Arjuna, on peut de cette manière me connaître, me voir en vérité et entrer en moi, toi qui brûles tes ennemis.
 
 ### Explication
 
@@ -569,6 +569,6 @@ Krishna nomme cinq conditions de la personne qui vient à lui : agir pour lui, l
 
 ## Sources
 
-1. **Bhagavad-Gîtâ, chapitre 11, source sanskrite.** Le devanagari affiché et sa translittération IAST générée suivent la transcription du sanskrit classique de la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription enregistrées par ce lecteur. Les traductions modernes et commentaires d’origine externe ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad-Gîtâ, chapitre 11, source sanskrite.** Le devanagari affiché et sa translittération IAST générée suivent la transcription du sanskrit classique de la collection `gita/gita`, fixée à la révision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, avec les corrections locales de transcription enregistrées par ce lecteur. Les traductions et commentaires modernes de la collection d’origine ne sont pas importés. [Source sanskrite à la révision fixée](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json) ; [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), chapitre XI.** Comparaison du domaine public pour la séquence et la terminologie du chapitre. Les sens et explications présentés ici sont une rédaction originale fondée sur le sanskrit affiché, plutôt qu’une reproduction de la traduction de Telang. [Chapitre XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

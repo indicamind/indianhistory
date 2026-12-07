@@ -15,7 +15,7 @@ sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 
 Arjuna interroge Krishna sur Brahman, le soi, l’action et le divin, ainsi que sur la manière dont Krishna est connu au moment de la mort. Krishna enseigne le souvenir de lui à l’instant final, décrit les états atteints après la mort et expose le cycle cosmique des jours et des nuits de Brahma. Le chapitre distingue le retour à une nouvelle naissance de l’obtention du but impérissable.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles divergent. [1–3]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles divergent. [1–3]
 
 ## 8.1
 
@@ -51,7 +51,7 @@ Trois définitions sont données dans une suite resserrée. Brahman nomme la ré
 
 ### Sens
 
-Le domaine des êtres est l’existence périssable ; le domaine divin est la Personne. Moi-même je suis le seigneur du sacrifice ici dans le corps, le meilleur des êtres incarnés.
+Le domaine des êtres est l’existence périssable ; le domaine divin est la Personne. Moi-même je suis le seigneur du sacrifice ici dans le corps, ô meilleur des êtres incarnés.
 
 ### Explication
 
@@ -91,7 +91,7 @@ Krishna ordonne à Arjuna à la fois de se souvenir de lui continuellement et de
 
 ### Sens
 
-Par un esprit uni au yoga de la pratique répétée, n’allant nulle part ailleurs, la personne qui contemple continuellement la Personne divine suprême atteint cette Personne, Partha.
+Par un esprit uni au yoga de la pratique répétée et qui ne va nulle part ailleurs, la personne qui contemple continuellement la Personne divine suprême atteint cette Personne, Partha.
 
 ### Explication
 
@@ -125,7 +125,7 @@ J’expliquerai brièvement ce but impérissable que proclament les connaisseurs
 
 ### Explication
 
-Krishna annonce le but impérissable proclamé par les connaisseurs des Védas et atteint par les ascètes assidus libres d’attachement. C’est aussi le but pour lequel on pratique le *brahmacarya*, le célibat et la vie sacrée disciplinée. La destination commune réunit ces descriptions d’étude et de pratique. Les versets suivants précisent la maîtrise des sens, la concentration, la direction du souffle vital et la prononciation d’Om.
+Krishna annonce le but impérissable proclamé par les connaisseurs des Védas et atteint par les ascètes assidus libres d’attachement. C’est aussi le but pour lequel on pratique le *brahmacarya*, la continence sexuelle et la vie sacrée disciplinée. La destination commune réunit ces descriptions d’étude et de pratique. Les versets suivants précisent la maîtrise des sens, la concentration, la direction du souffle vital et la prononciation d’Om.
 
 ## 8.12
 

@@ -201,7 +201,7 @@ Arjuna identifica a Krishna como lo imperecedero, la realidad suprema que ha de 
 
 ### Significado
 
-Te veo sin principio, medio ni fin, de poder infinito y con innumerables brazos, con la luna y el sol por ojos, tu rostro un fuego ardiente, abrasando este universo con tu resplandor.
+Te veo sin principio, medio ni fin, de poder infinito y con innumerables brazos, con la luna y el sol por ojos, tu rostro un fuego ardiente, calentando este universo con tu resplandor.
 
 ### Explicación
 
@@ -225,7 +225,7 @@ Estas huestes de dioses están entrando en ti. Algunos, atemorizados, te alaban 
 
 ### Explicación
 
-Distintos seres responden mediante la entrada, el temor, la plegaria y la alabanza. El grito *svasti* invoca el bienestar, dando a la escena cósmica una voz ceremonial aun cuando la inquietud se extiende por ella. Los seres perfeccionados, *siddhas*, se encuentran junto a los grandes sabios, no solo observadores humanos ordinarios. Sus reacciones muestran que la turbación de Arjuna forma parte del efecto más amplio de la visión: las propias huestes divinas reciben la forma universal con una mezcla de reverencia y aprensión.
+Distintos seres responden mediante la entrada, el temor, la plegaria y la alabanza. El grito *svasti* invoca el bienestar, dando a la escena cósmica una voz ceremonial aun cuando la inquietud se extiende por ella. Junto a los grandes sabios se encuentran seres perfeccionados, *siddhas*, de modo que los observadores no son únicamente humanos ordinarios. Sus reacciones muestran que la turbación de Arjuna forma parte del efecto más amplio de la visión: las propias huestes divinas reciben la forma universal con una mezcla de reverencia y aprensión.
 
 ## 11.22
 
@@ -331,11 +331,11 @@ La pregunta de Arjuna concierne a la identidad a través de la acción: ¿qué e
 
 ### Significado
 
-El Señor bienaventurado dijo: Yo soy el Tiempo, crecido poderoso, destructor de mundos, ocupado aquí en llevar los mundos a su fin. Incluso sin ti, todos estos guerreros que están en las filas opuestas dejarán de existir.
+El Señor bienaventurado dijo: Yo soy el Tiempo, que se ha vuelto poderoso, destructor de mundos, ocupado aquí en llevar los mundos a su fin. Incluso sin ti, todos estos guerreros que están en las filas opuestas dejarán de existir.
 
 ### Explicación
 
-Krishna se identifica como Kāla, el Tiempo, crecido poderoso y destructor de mundos. Dice que su empresa presente es la destrucción de estos. Todos los guerreros en las filas opuestas dejarán de existir incluso sin la acción de Arjuna. Esto responde a la pregunta sobre el propósito de la forma terrible y precede a la orden de que Arjuna se levante y tome parte en la matanza ya consumada por Krishna.
+Krishna se identifica como Kāla, el Tiempo, que se ha vuelto poderoso y destruye mundos. Dice que su empresa presente es la destrucción de estos. Todos los guerreros en las filas opuestas dejarán de existir incluso sin la acción de Arjuna. Esto responde a la pregunta sobre el propósito de la forma terrible y precede a la orden de que Arjuna se levante y tome parte en la matanza ya consumada por Krishna.
 
 ## 11.33
 
@@ -345,7 +345,7 @@ Por tanto levántate, gana renombre, derrota a tus enemigos y disfruta de un rei
 
 ### Explicación
 
-Krishna ordena a Arjuna levantarse, ganar renombre, derrotar a sus enemigos y disfrutar de un reino próspero. Dice que él ya ha abatido a los adversarios y que Arjuna ha de ser meramente su instrumento. Savyasachin alaba la destreza de Arjuna para manejar el arco con ambas manos. Ese hábil guerrero recibe ahora la orden de consumar la victoria cuyas víctimas Krishna declara ya muertas.
+Krishna ordena a Arjuna levantarse, ganar renombre, derrotar a sus enemigos y disfrutar de un reino próspero. Dice que él ya ha abatido a los adversarios y que Arjuna ha de ser meramente su instrumento. Savyasachin alaba la destreza de Arjuna para manejar el arco con cualquiera de las dos manos. Ese hábil guerrero recibe ahora la orden de consumar la victoria cuyas víctimas Krishna declara ya muertas.
 
 ## 11.34
 
@@ -371,21 +371,21 @@ Arjuna tiembla tras oír la declaración y la orden de Krishna. Se inclina repet
 
 ### Significado
 
-Arjuna dijo: Es justo, Hrishikesha, que el mundo se deleite en tu alabanza y se vuelva devoto, que los Rakshasas aterrorizados huyan en toda dirección y que todas las huestes de seres perfeccionados se inclinen ante ti.
+Arjuna dijo: Es apropiado, Hrishikesha, que el mundo se deleite en tu alabanza y se vuelva devoto, que los Rakshasas aterrorizados huyan en toda dirección y que todas las huestes de seres perfeccionados se inclinen ante ti.
 
 ### Explicación
 
-Arjuna dice que el deleite y la devoción del mundo son respuestas justas a la alabanza de Krishna. Los Rakshasas huyen de él aterrorizados, mientras las huestes de seres perfeccionados se inclinan. Estas respuestas se presentan juntas como adecuadas a su grandeza. Hrishikesha, el nombre empleado en el saludo, describe a Krishna como Señor de los sentidos. Arjuna continúa declarando por qué todos los seres deben inclinarse ante él.
+Arjuna dice que el deleite y la devoción del mundo son respuestas apropiadas a la alabanza de Krishna. Los Rakshasas huyen de él aterrorizados, mientras las huestes de seres perfeccionados se inclinan. Estas respuestas se presentan juntas como adecuadas a su grandeza. Hrishikesha, el nombre empleado en el saludo, describe a Krishna como Señor de los sentidos. Arjuna continúa declarando por qué todos los seres deben inclinarse ante él.
 
 ## 11.37
 
 ### Significado
 
-¿Por qué no habrían de inclinarse ante ti, gran sí mismo, más grande incluso que Brahma y el primer creador? Señor infinito de los dioses, morada del universo, tú eres lo imperecedero, el ser y el no ser, y lo que está más allá de ambos.
+¿Por qué no habrían de inclinarse ante ti, gran sí mismo, que superas incluso a Brahma y eres tú mismo el primer creador? Señor infinito de los dioses, morada del universo, tú eres lo imperecedero, el ser y el no ser, y lo que está más allá de ambos.
 
 ### Explicación
 
-Arjuna dice que Krishna es más grande que Brahma y el primer creador, de modo que todos los seres tienen razón para inclinarse ante él. Lo llama infinito, Señor de los dioses y morada del universo. Krishna es identificado como lo imperecedero, como *sat* y *asat* —el ser y el no ser— y como lo que yace más allá de ambos. La alabanza afirma su prioridad respecto al creador y su trascendencia respecto a estos términos emparejados.
+Arjuna dice que Krishna es más grande que Brahma y es él mismo el primer creador, de modo que todos los seres tienen razón para inclinarse ante él. Lo llama infinito, Señor de los dioses y morada del universo. Krishna es identificado como lo imperecedero, como *sat* y *asat* —el ser y el no ser— y como lo que yace más allá de ambos. La alabanza afirma su prioridad respecto al creador y su trascendencia respecto a estos términos emparejados.
 
 ## 11.38
 
@@ -471,7 +471,7 @@ Arjuna declara a la vez alegría por la visión sin precedentes y temor que estr
 
 ### Significado
 
-Deseo verte tal como antes, coronado, sosteniendo la maza y el disco. Toma esa misma forma de cuatro brazos, oh tú de mil brazos, forma universal.
+Deseo verte así, coronado, sosteniendo la maza y el disco. Toma esa misma forma de cuatro brazos, oh tú de mil brazos, forma universal.
 
 ### Explicación
 
@@ -481,11 +481,11 @@ Arjuna pide a Krishna que tome la forma de cuatro brazos portando corona, maza y
 
 ### Significado
 
-El Señor bienaventurado dijo: Por favor hacia ti, Arjuna, te he mostrado mediante mi propio yoga esta forma suprema, radiante, universal, infinita y primordial, que nadie más que tú ha visto antes.
+El Señor bienaventurado dijo: Por benevolencia hacia ti, Arjuna, te he mostrado mediante mi propio yoga esta forma suprema, radiante, universal, infinita y primordial, que nadie más que tú ha visto antes.
 
 ### Explicación
 
-Krishna dice que ha mostrado la forma suprema por favor hacia Arjuna y mediante su propio yoga. La llama radiante, universal, infinita y primordial. Nadie más que Arjuna la ha visto antes. El verso atribuye la revelación al poder y la gracia de Krishna y establece la posición excepcional de quien la recibe.
+Krishna dice que ha mostrado la forma suprema por benevolencia hacia Arjuna y mediante su propio yoga. La llama radiante, universal, infinita y primordial. Nadie más que Arjuna la ha visto antes. El verso atribuye la revelación al poder y la gracia de Krishna y establece la posición excepcional de quien la recibe.
 
 ## 11.48
 
@@ -495,7 +495,7 @@ Ni mediante el estudio védico y el sacrificio, ni mediante dádivas, ritos o au
 
 ### Explicación
 
-El saber védico, el sacrificio, las dádivas, los ritos y las austeridades severas no pueden producir la visión de esta forma que Arjuna ha recibido. Krishna dice que nadie más en el mundo humano puede verlo de este modo mediante esas prácticas. La afirmación continúa su declaración de que la visión ha sido dada a Arjuna por favor y por su propio yoga.
+El saber védico, el sacrificio, las dádivas, los ritos y las austeridades severas no pueden producir la visión de esta forma que Arjuna ha recibido. Krishna dice que nadie más en el mundo humano puede verlo de este modo mediante esas prácticas. La afirmación continúa su declaración de que la visión ha sido dada a Arjuna por benevolencia y por su propio yoga.
 
 ## 11.49
 
@@ -511,7 +511,7 @@ Krishna aborda ahora la aflicción causada por la revelación. Reconoce su cará
 
 ### Significado
 
-Sanjaya dijo: Habiendo hablado así a Arjuna, Vasudeva mostró de nuevo su propia forma. Volviéndose una vez más de forma apacible, el gran sí mismo consoló al asustado Arjuna.
+Sanjaya dijo: Habiendo hablado así a Arjuna, Vasudeva mostró de nuevo su propia forma. Adoptando una vez más una forma apacible, el gran sí mismo consoló al asustado Arjuna.
 
 ### Explicación
 
@@ -551,7 +551,7 @@ Krishna repite que los Vedas, las austeridades, las dádivas y el sacrificio no 
 
 ### Significado
 
-Pero mediante la devoción indivisa, Arjuna, puedo de este modo ser conocido, visto en verdad y penetrado, oh abrasador de enemigos.
+Pero mediante la devoción indivisa, Arjuna, puedo de este modo ser conocido y visto en verdad, y se puede entrar en mí, oh abrasador de enemigos.
 
 ### Explicación
 
@@ -569,6 +569,6 @@ Krishna nombra cinco condiciones de la persona que viene a él: actuar para él,
 
 ## Fuentes
 
-1. **Bhagavad Gita, capítulo 11, fuente sánscrita.** El devanagari mostrado y su transliteración IAST generada siguen la transcripción del sánscrito clásico en la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan traducciones modernas ni comentarios de origen externo. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capítulo 11, fuente sánscrita.** El devanagari mostrado y su transliteración IAST generada siguen la transcripción del sánscrito clásico en la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan las traducciones ni los comentarios modernos de la colección de origen. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo XI.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y las explicaciones aquí presentados son una redacción original basada en el sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

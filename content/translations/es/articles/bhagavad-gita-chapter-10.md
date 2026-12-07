@@ -35,7 +35,7 @@ Las huestes de los dioses y los grandes sabios no conocen mi origen, pues yo soy
 
 ### Explicación
 
-Incluso los seres asociados con un conocimiento excepcional se sitúan dentro de la dependencia que Krishna describe. Su incapacidad para conocer su origen se deriva de la prioridad de él como su fuente. La afirmación se extiende más allá de las limitaciones humanas, dando fuerza teológica al catálogo venidero de figuras divinas y sabios. Las manifestaciones de Krishna pueden reconocerse entre ellos mientras su realidad permanece anterior a la existencia y las capacidades de cualquier miembro particular.
+Incluso los seres asociados con un conocimiento excepcional se sitúan dentro de la dependencia que Krishna describe. Su incapacidad para conocer el origen de Krishna se deriva de la prioridad de este como fuente de ellos. La afirmación se extiende más allá de las limitaciones humanas, dando fuerza teológica al catálogo venidero de figuras divinas y sabios. Las manifestaciones de Krishna pueden reconocerse entre ellos mientras su realidad permanece anterior a la existencia y las capacidades de cualquier miembro particular.
 
 ## 10.3
 
@@ -61,11 +61,11 @@ Esta lista continúa en el verso siguiente. La comprensión, el conocimiento y l
 
 ### Significado
 
-No dañar, igualdad, contentamiento, austeridad, generosidad, honor y deshonor: estas variadas condiciones de los seres surgen solo de mí.
+No dañar, igualdad, contentamiento, austeridad, dar, honor y deshonor: estas variadas condiciones de los seres surgen solo de mí.
 
 ### Explicación
 
-El no dañar, la igualdad, el contentamiento, la austeridad, la generosidad, el honor y el deshonor completan la lista. Krishna dice que todas estas variadas condiciones de los seres surgen solo de él. La declaración abarca tanto virtudes como experiencias opuestas tales como el honor y el deshonor, continuando los pares de placer y dolor, temor y ausencia de temor del verso anterior.
+El no dañar, la igualdad, el contentamiento, la austeridad, el dar, el honor y el deshonor completan la lista. Krishna dice que todas estas variadas condiciones de los seres surgen solo de él. La declaración abarca tanto virtudes como experiencias opuestas tales como el honor y el deshonor, continuando los pares de placer y dolor, temor y ausencia de temor del verso anterior.
 
 ## 10.6
 
@@ -291,11 +291,11 @@ Ucchaihshravas es el caballo nacido cuando los dioses y los asuras batieron el o
 
 ### Significado
 
-Entre las armas soy el rayo; entre las vacas, la vaca que cumple los deseos. Soy Kandarpa, el poder de generación, y entre las serpientes soy Vasuki.
+Entre las armas soy el rayo; entre las vacas, la vaca que cumple los deseos. Soy Kandarpa, el poder de procreación, y entre las serpientes soy Vasuki.
 
 ### Explicación
 
-La fuerza, la abundancia, la generación y la soberanía serpentina proporcionan formas distintas de poder. El rayo conlleva fuerza marcial, la vaca que cumple los deseos expresa abundancia sustentadora y Kandarpa nombra el deseo en su aspecto generativo. Este último ejemplo recuerda el reconocimiento matizado del deseo en el verso 7.11. El verso trabaja a través de las asociaciones religiosas y míticas de sus ejemplos, situando sus capacidades características dentro del relato de Krishna sobre la manifestación divina.
+La fuerza, la abundancia, la procreación y la soberanía serpentina proporcionan formas distintas de poder. El rayo conlleva fuerza marcial, la vaca que cumple los deseos expresa abundancia sustentadora y Kandarpa nombra el deseo en su aspecto procreador. Este último ejemplo recuerda el reconocimiento matizado del deseo en el verso 7.11. El verso trabaja a través de las asociaciones religiosas y míticas de sus ejemplos, situando sus capacidades características dentro del relato de Krishna sobre la manifestación divina.
 
 ## 10.29
 
@@ -311,11 +311,11 @@ Krishna nombra a Ananta entre los nagas y a Varuna entre los seres de las aguas.
 
 ### Significado
 
-Entre los daityas soy Prahlada; entre quienes miden el tiempo, soy el tiempo. Entre los animales soy el león, y entre las aves, el hijo de Vinata.
+Entre los daityas soy Prahlada; entre quienes calculan, soy el tiempo. Entre los animales soy el león, y entre las aves, el hijo de Vinata.
 
 ### Explicación
 
-Prahlada es nombrado entre los daityas, el tiempo entre quienes miden, el león entre los animales y Garuda, el hijo de Vinata, entre las aves. Prahlada es un devoto nacido dentro del linaje de los daityas. Las cuatro identificaciones incluyen a una persona venerada, la medida que rige el cómputo y el animal y el ave principales nombrados en sus clases. Krishna reivindica cada uno como su manifestación.
+Prahlada es nombrado entre los daityas, el tiempo entre quienes calculan, el león entre los animales y Garuda, el hijo de Vinata, entre las aves. Prahlada es un devoto nacido dentro del linaje de los daityas. Las cuatro identificaciones incluyen a una persona venerada, la medida que rige el cómputo y el animal y el ave principales nombrados en sus clases. Krishna reivindica cada uno como su manifestación.
 
 ## 10.31
 
@@ -345,7 +345,7 @@ Entre las letras soy el sonido A; entre los compuestos, el compuesto coordinado.
 
 ### Explicación
 
-El lenguaje se convierte en un campo de contemplación a través de su sonido elemental y sus formas de combinación. El compuesto coordinado, dvandva, une términos preservando su posición emparejada o agrupada. El verso pasa luego de la estructura lingüística al tiempo inagotable y al sostén de todos los rostros. El alcance es deliberado: tanto la articulación del habla como las condiciones abarcadoras de la existencia pueden dirigir el pensamiento hacia la presencia sustentadora que Krishna describe.
+El lenguaje se convierte en un campo de contemplación a través de su sonido elemental y sus formas de combinación. El compuesto coordinado, dvandva, une términos preservando su posición emparejada o agrupada. El verso pasa luego de la estructura lingüística al tiempo inagotable y al sustentador cuyos rostros están por todas partes. El alcance es deliberado: tanto la articulación del habla como las condiciones abarcadoras de la existencia pueden dirigir el pensamiento hacia la presencia sustentadora que Krishna describe.
 
 ## 10.34
 
@@ -443,4 +443,4 @@ La conclusión reúne el catálogo en una afirmación integral. La presencia sus
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo X.** Comparación de dominio público para la secuencia y terminología del capítulo. Los significados y explicaciones aquí son redacción original basada en el sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Comentarios sánscritos tradicionales sobre Bhagavad Gita 10.6.** Shankara y Vishvanatha ilustran diferentes agrupaciones de «los cuatro antiguos» y los Manus. Sus lecturas clásicas se señalan en la explicación; la prosa es original. [Comentarios sánscritos originales](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Comentarios sánscritos tradicionales sobre Bhagavad Gita 10.6.** Shankara y Vishvanatha ilustran diferentes agrupaciones de «los cuatro antiguos» y los Manus. Sus lecturas clásicas se señalan en la explicación; la prosa inglesa aquí traducida es original. [Comentarios sánscritos originales](https://www.bhagavadgita.eu/en/?p=4284).

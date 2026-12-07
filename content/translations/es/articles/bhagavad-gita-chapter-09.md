@@ -15,27 +15,27 @@ sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 
 Krishna llama a esta enseñanza conocimiento regio y secreto regio. Describe su relación con el mundo, la creación, el sacrificio y los dioses, y distingue los destinos alcanzados mediante distintas formas de culto. Promete que quienes se refugian en él lo alcanzarán y ordena a Arjuna dirigir hacia él su mente, su devoción, su adoración y su reverencia.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–3]
 
 ## 9.1
 
 ### Significado
 
-Krishna dijo: A ti, que estás libre de resentimiento, te explicaré este conocimiento sumamente secreto junto con su comprensión realizada. Al conocerlo, quedarás liberado de lo perjudicial.
+Krishna dijo: A ti, que estás libre de resentimiento, te explicaré este conocimiento sumamente secreto junto con su comprensión por experiencia directa. Al conocerlo, quedarás liberado de lo perjudicial.
 
 ### Explicación
 
-Krishna se dirige a Arjuna como *anasūyu*, alguien libre de reproches nacidos del resentimiento. A él le enseñará el conocimiento sumamente secreto junto con su comprensión realizada. Conocerlo trae liberación de *aśubha*, el mal o lo que es perjudicial. La promesa anuncia el fruto de la enseñanza antes de que Krishna describa su supremacía, pureza y carácter imperecedero en el verso siguiente.
+Krishna se dirige a Arjuna como *anasūyu*, alguien que no busca faltas con resentimiento. A él le enseñará el conocimiento sumamente secreto junto con su comprensión por experiencia directa. Conocerlo trae liberación de *aśubha*, el mal o lo que es perjudicial. La promesa anuncia el fruto de la enseñanza antes de que Krishna describa su supremacía, pureza y carácter imperecedero en el verso siguiente.
 
 ## 9.2
 
 ### Significado
 
-Este es conocimiento regio, un secreto regio, el purificador supremo: directamente realizable, conforme al dharma, muy fácil de practicar e imperecedero.
+Este es conocimiento regio, un secreto regio, el purificador supremo: accesible a la experiencia directa, conforme al dharma, muy fácil de practicar e imperecedero.
 
 ### Explicación
 
-La serie de descripciones exalta tanto la estatura de la enseñanza como su accesibilidad. «Regio» transmite preeminencia entre las clases de conocimiento y de secretos. La realizabilidad directa y la facilidad de práctica anticipan las ofrendas sencillas y las actividades cotidianas descritas más adelante en el capítulo. Su carácter imperecedero responde también al contraste con las recompensas finitas: la enseñanza trata de una relación con Krishna cuyo cumplimiento se presenta como perdurable.
+La serie de descripciones exalta tanto la estatura de la enseñanza como su accesibilidad. «Regio» transmite preeminencia entre las clases de conocimiento y de secretos. La posibilidad de experimentarlo directamente y la facilidad de práctica anticipan las ofrendas sencillas y las actividades cotidianas descritas más adelante en el capítulo. Su carácter imperecedero responde también al contraste con las recompensas finitas: la enseñanza trata de una relación con Krishna cuyo cumplimiento se presenta como perdurable.
 
 ## 9.3
 
@@ -101,11 +101,11 @@ Krishna toma el mando de su propia *prakṛti* y emite repetidamente a toda la m
 
 ### Significado
 
-Estas acciones no me atan, Dhananjaya. Permanezco como ajeno a ellas, desapegado de esas acciones.
+Estas acciones no me atan, Dhananjaya. Permanezco como si estuviera ajeno a ellas, desapegado de esas acciones.
 
 ### Explicación
 
-La creación del mundo es llamada acción, pero Krishna dice que no produce atadura alguna para él. La expresión «como ajeno» importa: el verso acaba de afirmar su condición de fuente activa y ahora describe su libertad dentro de ella. Este ejemplo divino desarrolla la doctrina del Gita sobre actuar sin atadura. La actividad extensa y la libertad interior pueden considerarse juntas cuando se examina la relación del apego.
+La creación del mundo es llamada acción, pero Krishna dice que no produce atadura alguna para él. La expresión «como si estuviera ajeno» importa: el verso acaba de afirmar su condición de fuente activa y ahora describe su libertad dentro de ella. Este ejemplo divino desarrolla la doctrina del Gita sobre actuar sin atadura. La actividad extensa y la libertad interior pueden considerarse juntas cuando se examina la relación del apego.
 
 ## 9.10
 
@@ -115,13 +115,13 @@ Bajo mi supervisión, la naturaleza da origen a lo móvil y a lo inmóvil. Por e
 
 ### Explicación
 
-El relato asigna a *prakṛti* un papel productivo mientras sitúa su funcionamiento bajo la vigilancia de Krishna. Los seres móviles e inmóviles expresan en conjunto la amplitud del mundo manifestado. El verbo de girar transmite un proceso continuo más que un acto único y concluido. El cuadro teológico conecta así el devenir natural con la soberanía divina, preservando la distinción entre los procesos del mundo y aquel bajo cuya supervisión se despliegan.
+El relato asigna a *prakṛti* un papel productivo mientras sitúa su funcionamiento bajo la vigilancia de Krishna. Los seres móviles e inmóviles expresan en conjunto la amplitud del mundo manifestado. El verbo de girar transmite un proceso continuo y no un acto único y concluido. El cuadro teológico conecta así el devenir natural con la soberanía divina, preservando la distinción entre los procesos del mundo y aquel bajo cuya supervisión se despliegan.
 
 ## 9.11
 
 ### Significado
 
-Los obcecados me desprecian cuando adopto un cuerpo humano, incapaces de reconocer mi naturaleza superior como el gran Señor de los seres.
+Los obcecados me desprecian cuando adopto un cuerpo humano, sin reconocer mi naturaleza superior como el gran Señor de los seres.
 
 ### Explicación
 
@@ -135,7 +135,7 @@ Sus esperanzas, acciones y conocimiento son infructuosos; sin comprensión clara
 
 ### Explicación
 
-Las esperanzas, las acciones y el conocimiento de quienes desprecian a Krishna son llamados *mogha*, infructuosos. Su comprensión está perdida y han adoptado la naturaleza engañosa de los rakshasas y asuras. Estas son las consecuencias que Krishna asigna a su incapacidad de reconocerlo. El verso siguiente los contrasta con las grandes almas que se refugian en la naturaleza divina y lo adoran.
+Las esperanzas, las acciones y el conocimiento de quienes desprecian a Krishna son llamados *mogha*, infructuosos. Su comprensión está perdida y han adoptado la naturaleza engañosa de los rakshasas y asuras. Estas son las consecuencias que Krishna asigna al hecho de que no lo reconocen. El verso siguiente los contrasta con las grandes almas que se refugian en la naturaleza divina y lo adoran.
 
 ## 9.13
 
@@ -275,7 +275,7 @@ Quien me ofrece una hoja, una flor, un fruto o agua con devoción: yo acepto esa
 
 ### Explicación
 
-Krishna acepta una hoja, una flor, un fruto o agua cuando se ofrecen con devoción por una persona disciplinada y sincera. *Bhakti* aparece en la descripción tanto del acto como de quien lo ofrece. *Aśnāmi* significa literalmente «como» o «participo de», describiendo su recepción de la ofrenda. Los materiales nombrados son sencillos, mientras que la devoción y la disposición de quien los presenta califican la entrega.
+Krishna acepta una hoja, una flor, un fruto o agua cuando se ofrecen con devoción por una persona disciplinada y sincera. *Bhakti* aparece en la descripción tanto del acto como de quien lo ofrece. *Aśnāmi* significa literalmente «yo como» o «yo participo de», describiendo su recepción de la ofrenda. Los materiales nombrados son sencillos, mientras que la devoción y la disposición de quien los presenta califican la entrega.
 
 ## 9.27
 
@@ -341,17 +341,17 @@ Pues, Partha, incluso quienes son de nacimiento pecaminoso, mujeres, vaishyas y 
 
 ### Significado
 
-¡Cuánto más, entonces, los brahmanes meritorios y los sabios regios devotos! Habiendo venido a este mundo impermanente y desdichado, adórame.
+¡Con cuánta más razón, entonces, los brahmanes meritorios y los sabios regios devotos! Habiendo venido a este mundo impermanente y desdichado, adórame.
 
 ### Explicación
 
-La comparación otorga a los brahmanes meritorios y a los sabios regios devotos una condición superior a la de los grupos nombrados en el verso anterior: si esos grupos pueden alcanzar el destino supremo, cuánto más estos. Krishna ordena entonces a Arjuna que lo adore. La razón dada es la condición del mundo al que Arjuna ha venido: impermanente y desdichado. La adoración es la instrucción directa que sigue a la comparación graduada.
+La comparación otorga a los brahmanes meritorios y a los sabios regios devotos una condición superior a la de los grupos nombrados en el verso anterior: si esos grupos pueden alcanzar el destino supremo, con cuánta más razón pueden alcanzarlo estos. Krishna ordena entonces a Arjuna que lo adore. La razón dada es la condición del mundo al que Arjuna ha venido: impermanente y desdichado. La adoración es la instrucción directa que sigue a la comparación graduada.
 
 ## 9.34
 
 ### Significado
 
-Fija tu mente en mí, hazte mi devoto, sacrifícate por mí e inclínate ante mí. Uniéndote a mí de este modo y tomándome como tu fin supremo, vendrás a mí.
+Fija tu mente en mí, hazte mi devoto, ofréceme sacrificios e inclínate ante mí. Uniéndote a mí de este modo y tomándome como tu fin supremo, vendrás a mí.
 
 ### Explicación
 
@@ -363,4 +363,4 @@ Krishna ordena a Arjuna dirigir su mente hacia él, hacerse su devoto, ofrecerle
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo IX.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y las explicaciones aquí presentados son redacción original basada en el sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara y Shridhara, comentarios sánscritos sobre Bhagavad Gita 9.32.** Sus explicaciones sobre *pāpa-yoni* y los grupos sociales nombrados se comparan en la nota de ese verso. Los comentarios sánscritos clásicos se consultan directamente; la explicación aquí ofrecida es de nueva redacción. [Comentarios originales](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara y Shridhara, comentarios sánscritos sobre Bhagavad Gita 9.32.** Sus explicaciones sobre *pāpa-yoni* y los grupos sociales nombrados se comparan en la nota de ese verso. Los comentarios sánscritos clásicos se consultan directamente; la explicación inglesa aquí traducida es de nueva redacción. [Comentarios originales](https://www.bhagavadgita.eu/en/?p=4005).

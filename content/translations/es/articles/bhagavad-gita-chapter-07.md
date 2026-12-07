@@ -15,7 +15,7 @@ sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 
 Krishna explica sus naturalezas inferior y superior y se identifica como la fuente y el sostén del mundo. Describe cómo los gunas y maya oscurecen el conocimiento de él, distingue entre quienes lo rechazan y quienes lo buscan, y trata la adoración de otros dioses. El capítulo concluye con el conocimiento de Brahman, la acción y Krishna en el momento de la muerte.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a escuelas o comentaristas se distinguen cuando difieren. [1–2]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a comentaristas concretos se distinguen cuando difieren. [1–2]
 
 ## 7.1
 
@@ -31,11 +31,11 @@ Krishna pide a Arjuna que apegue su mente a él, se refugie en él y practique e
 
 ### Significado
 
-Te explicaré por completo este conocimiento junto con la comprensión realizada. Al conocerlo, nada más queda aquí por conocer.
+Te explicaré por completo este conocimiento junto con la comprensión por experiencia directa. Al conocerlo, nada más queda aquí por conocer.
 
 ### Explicación
 
-*Jñāna* y *vijñāna* unen el conocimiento con su comprensión realizada o plenamente discernida. Krishna promete enseñar ambos por completo. La declaración de que nada más queda por conocer otorga a este conocimiento el lugar más alto: conocer a Krishna incluye comprender la fuente del mundo y de los seres que hay en él. El relato siguiente sobre sus dos naturalezas comienza a explicar el alcance de esa afirmación.
+*Jñāna* y *vijñāna* unen el conocimiento con su comprensión por experiencia directa o plenamente discernida. Krishna promete enseñar ambos por completo. La declaración de que nada más queda por conocer otorga a este conocimiento el lugar más alto: conocer a Krishna incluye comprender la fuente del mundo y de los seres que hay en él. El relato siguiente sobre sus dos naturalezas comienza a explicar el alcance de esa afirmación.
 
 ## 7.3
 
@@ -121,7 +121,7 @@ Krishna se llama a sí mismo la semilla eterna de todo ser. La semilla expresa e
 
 ### Significado
 
-Soy la fuerza de los fuertes, libre de deseo y de apego. En los seres soy el deseo que no entra en conflicto con el dharma, el mejor de los Bharatas.
+Soy la fuerza de los fuertes, libre de deseo y de apego. En los seres soy el deseo que no entra en conflicto con el dharma, oh mejor de los Bharatas.
 
 ### Explicación
 
@@ -145,7 +145,7 @@ Engañado por estas tres condiciones hechas de los *guṇas*, todo este mundo no
 
 ### Explicación
 
-*Sattva*, *rajas* y *tamas* producen las condiciones que engañan al mundo entero. Los seres no reconocen a Krishna porque están ilusionados por esas tres cualidades. Él se describe como más allá de ellas e imperecedero. El contraste se establece entre las condiciones cambiantes de su naturaleza y el Señor del que surgen, a quien el mundo no conoce.
+*Sattva*, *rajas* y *tamas* producen las condiciones que engañan al mundo entero. Los seres no reconocen a Krishna porque están engañados por esas tres cualidades. Él se describe como más allá de ellas e imperecedero. El contraste se establece entre las condiciones cambiantes de su naturaleza y el Señor del que surgen, a quien el mundo no conoce.
 
 ## 7.14
 
@@ -155,7 +155,7 @@ Esta divina *māyā* mía, hecha de los *guṇas*, es difícil de cruzar. Quiene
 
 ### Explicación
 
-La divina *māyā* de Krishna está compuesta por los tres *guṇas* y es difícil de atravesar. Señala el refugio exclusivo en sí mismo como el medio para cruzarla. El posesivo «mía» convierte a *māyā* en su poder, mientras que «solo en mí» precisa el refugio mediante el cual los seres pasan más allá de ella. Los versos siguientes distinguen a quienes rechazan ese refugio de los devotos que lo buscan.
+La divina *māyā* de Krishna está compuesta por los tres *guṇas* y es difícil de atravesar. Señala el refugio exclusivo en sí mismo como el medio para cruzarla. El posesivo «mía» señala que *māyā* es su poder, mientras que «solo en mí» precisa el refugio mediante el cual los seres pasan más allá de ella. Los versos siguientes distinguen a quienes rechazan ese refugio de los devotos que lo buscan.
 
 ## 7.15
 
@@ -171,7 +171,7 @@ Krishna nombra a quienes no se refugian en él como malhechores, personas engañ
 
 ### Significado
 
-Cuatro clases de personas que obran bien me adoran, Arjuna: el afligido, el buscador de conocimiento, el buscador de beneficio material y el conocedor, el mejor de los Bharatas.
+Cuatro clases de personas que obran bien me adoran, Arjuna: el afligido, el buscador de conocimiento, el buscador de beneficio material y el conocedor, oh mejor de los Bharatas.
 
 ### Explicación
 
@@ -215,7 +215,7 @@ Aquellos cuyo entendimiento es arrastrado por deseos particulares se vuelven hac
 
 ### Explicación
 
-Los deseos arrastran el entendimiento de quienes se vuelven hacia otras deidades. Dirigidos por su propia naturaleza, emprenden las observancias asociadas a esos dioses. Krishna vincula así la elección de la deidad y del rito con el objeto particular deseado. Los versos siguientes explican que él afirma su fe y concede sus resultados, aunque juzga finitos esos resultados.
+Los deseos arrastran el entendimiento de quienes se vuelven hacia otras deidades. Dirigidos por su propia naturaleza, emprenden las observancias asociadas a esos dioses. Krishna vincula así la elección de la deidad y del rito con el objeto particular deseado. Los versos siguientes explican que él afianza su fe y concede sus resultados, aunque juzga finitos esos resultados.
 
 ## 7.21
 
@@ -235,7 +235,7 @@ Dotada de esa fe, la persona emprende la adoración de esa forma y obtiene de el
 
 ### Explicación
 
-Con la fe afirmada, el devoto adora la forma elegida y recibe los objetos deseados. Krishna dice que esos beneficios son dispuestos únicamente por él. Tanto la fe del devoto como el resultado de la adoración dependen así de él. La persona se acerca a otra deidad, pero Krishna se identifica como el dador último de aquello que la adoración de esa deidad obtiene.
+Con la fe afianzada, el devoto adora la forma elegida y recibe los objetos deseados. Krishna dice que esos beneficios son dispuestos únicamente por él. Tanto la fe del devoto como el resultado de la adoración dependen así de él. La persona se acerca a otra deidad, pero Krishna se identifica como el dador último de aquello que la adoración de esa deidad obtiene.
 
 ## 7.23
 
@@ -245,13 +245,13 @@ Pero el fruto de esas personas de escaso entendimiento es finito. Los adoradores
 
 ### Explicación
 
-Krishna llama a estos adoradores personas de escaso entendimiento y finitas sus recompensas. Su destino corresponde a su adoración: quienes adoran a los dioses llegan a esos dioses, mientras que los devotos de Krishna llegan a él. Esto sigue a su afirmación de que solo él dispone los beneficios obtenidos mediante otras deidades. El pasaje distingue sus resultados limitados del alcance de Krishna mismo.
+Krishna llama a estos adoradores personas de escaso entendimiento y finitas sus recompensas. Su destino corresponde a su adoración: quienes adoran a los dioses llegan a esos dioses, mientras que los devotos de Krishna llegan a él. Esto sigue a su afirmación de que solo él dispone los beneficios obtenidos mediante otras deidades. El pasaje distingue sus resultados limitados de alcanzar a Krishna mismo.
 
 ## 7.24
 
 ### Significado
 
-Quienes carecen de discernimiento piensan que yo, lo no manifestado, he llegado a manifestarme, sin conocer mi naturaleza superior, imperecedera e insuperable.
+Quienes carecen de discernimiento piensan que yo, no manifestado, he llegado a manifestarme, sin conocer mi naturaleza superior, imperecedera e insuperable.
 
 ### Explicación
 
@@ -261,7 +261,7 @@ Krishna dice que quienes carecen de discernimiento consideran que lo no manifest
 
 ### Significado
 
-No me revelo a todos, pues estoy velado por *yoga-māyā*. Este mundo engañado no me reconoce como no nacido e imperecedero.
+No estoy revelado a todos, pues estoy velado por *yoga-māyā*. Este mundo engañado no me reconoce como no nacido e imperecedero.
 
 ### Explicación
 
@@ -319,6 +319,6 @@ El conocimiento de Krishna incluye *adhibhūta*, *adhidaiva* y *adhiyajña*: los
 
 ## Fuentes
 
-1. **Bhagavad Gita, capítulo 7, fuente sánscrita.** El devanagari mostrado y su IAST generado siguen la transcripción del sánscrito clásico de la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan traducciones modernas ni comentarios de origen externo. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capítulo 7, fuente sánscrita.** El devanagari mostrado y su IAST generado siguen la transcripción del sánscrito clásico de la colección `gita/gita`, fijada en la revisión `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con las correcciones locales de transcripción registradas por este lector. No se importan las traducciones ni los comentarios modernos de la colección de origen. [Fuente sánscrita en la revisión fijada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volumen VIII (1882), capítulo VII.** Comparación de dominio público para la secuencia y la terminología del capítulo. Los significados y las explicaciones aquí presentados son de redacción original basada en el sánscrito mostrado, y no una reproducción de la traducción de Telang. [Capítulo VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

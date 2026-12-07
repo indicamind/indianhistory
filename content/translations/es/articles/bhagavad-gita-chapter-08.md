@@ -15,7 +15,7 @@ sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 
 Arjuna pregunta sobre Brahman, el ser, la acción y lo divino, y cómo se conoce a Krishna en el momento de la muerte. Krishna enseña a recordarlo en el instante final, describe los estados alcanzados tras la muerte y expone el ciclo cósmico de los días y las noches de Brahma. El capítulo distingue el retorno a un nuevo nacimiento de la consecución de la meta imperecedera.
 
-Cada **Significado** vierte el sánscrito al español. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a autores concretos se distinguen cuando difieren. [1–3]
+Cada **Significado** presenta en español la traducción inglesa del sánscrito. Cada **Explicación** sigue las afirmaciones, los términos y la argumentación del verso. Las interpretaciones tradicionales atribuidas a autores concretos se distinguen cuando difieren. [1–3]
 
 ## 8.1
 
@@ -41,7 +41,7 @@ La segunda pregunta devuelve los términos a la práctica encarnada. Arjuna quie
 
 ### Significado
 
-Krishna dijo: Brahman es lo imperecedero supremo. La propia naturaleza esencial se llama *adhyātma*. El acto saliente que trae a la existencia las condiciones de los seres vivos se llama *karma*.
+Krishna dijo: Brahman es lo imperecedero supremo. La propia naturaleza esencial se llama *adhyātma*. El acto de emisión que trae a la existencia las condiciones de los seres vivos se llama *karma*.
 
 ### Explicación
 
@@ -51,7 +51,7 @@ Se ofrecen tres definiciones en una secuencia compacta. Brahman nombra la realid
 
 ### Significado
 
-El dominio de los seres es la existencia perecedera; el dominio divino es la Persona. Yo mismo soy el señor del sacrificio aquí en el cuerpo, el mejor de los seres encarnados.
+El dominio de los seres es la existencia perecedera; el dominio divino es la Persona. Yo mismo soy el señor del sacrificio aquí en el cuerpo, oh mejor de los seres encarnados.
 
 ### Explicación
 
@@ -75,7 +75,7 @@ Cualquier estado que una persona recuerde al dejar el cuerpo al final, ese mismo
 
 ### Explicación
 
-El estado recordado en la muerte determina el estado alcanzado tras la partida. Krishna explica esto mediante la morada continua de la persona en ese estado durante la vida. Recordar en la muerte queda así vinculado con la contemplación habitual. Esta regla da la razón de su siguiente mandato: Arjuna debe recordar a Krishna en todo momento, dirigiendo la mente y el entendimiento hacia el destino que ha de alcanzar.
+El estado recordado en la muerte determina el estado alcanzado tras la partida. Krishna explica esto mediante la contemplación continua de ese estado durante la vida de la persona. Recordar en la muerte queda así vinculado con la contemplación habitual. Esta regla da la razón de su siguiente mandato: Arjuna debe recordar a Krishna en todo momento, dirigiendo la mente y el entendimiento hacia el destino que ha de alcanzar.
 
 ## 8.7
 
@@ -111,7 +111,7 @@ La Persona suprema es el vidente antiguo y gobernante, más sutil que la cosa m�
 
 ### Significado
 
-En la partida, con una mente inquebrantable, unido a la devoción y al poder del yoga, colocando adecuadamente el aliento vital entre las cejas, esa persona alcanza a la Persona divina suprema.
+En la partida, con una mente inquebrantable, unida a la devoción y al poder del yoga, colocando adecuadamente el aliento vital entre las cejas, esa persona alcanza a la Persona divina suprema.
 
 ### Explicación
 
@@ -145,7 +145,7 @@ Pronunciando Om, la sílaba única que es Brahman, y recordándome, quien parte 
 
 ### Explicación
 
-El sonido y el recuerdo se reúnen. Om se identifica con Brahman, mientras que la orientación interior permanece dirigida hacia Krishna. La recitación tiene por tanto un lugar dentro de un acto integrado de recogimiento y dedicación. El verso reúne las definiciones del comienzo del capítulo en una práctica concentrada: la realidad imperecedera, la presencia divina en la vida encarnada y la dirección final del buscador se presentan como inseparables.
+El sonido y el recuerdo se reúnen. Om se identifica con Brahman, mientras que la orientación interior permanece dirigida hacia Krishna. La recitación tiene por tanto un lugar dentro de un acto integrado de recuerdo y dedicación. El verso reúne las definiciones del comienzo del capítulo en una práctica concentrada: la realidad imperecedera, la presencia divina en la vida encarnada y la dirección final del buscador se presentan como vinculadas entre sí.
 
 ## 8.14
 
@@ -161,7 +161,7 @@ El énfasis pasa de la exigente concentración de la partida a la accesibilidad 
 
 ### Significado
 
-Habiéndome alcanzado, las grandes almas que han logrado la plenitud suprema no vuelven a nacer en esta morada impermanente de sufrimiento.
+Habiéndome alcanzado, las grandes almas que han logrado la plenitud suprema no experimentan el renacimiento, esa morada impermanente de sufrimiento.
 
 ### Explicación
 
@@ -215,7 +215,7 @@ Más allá de ese inmanifiesto hay otra realidad, eterna e inmanifiesta, que no 
 
 ### Explicación
 
-El contraste gira en torno a dos usos de «inmanifiesto». Una condición puede carecer de diferenciación visible y aun así pertenecer al ciclo de surgimiento y disolución. La realidad aquí introducida se distingue por perdurar cuando los seres de todo ese ciclo pasan. La distinción evita confundir la meta suprema con una ausencia temporal de formas. Su permanencia da sustancia a la promesa anterior de quedar libre del retorno.
+El contraste gira en torno a dos usos de «inmanifiesto». Una condición puede carecer de diferenciación visible y aun así pertenecer al ciclo de surgimiento y disolución. La realidad aquí introducida se distingue por perdurar cuando perecen los seres de todo ese ciclo. La distinción evita confundir la meta suprema con una ausencia temporal de formas. Su permanencia da sustancia a la promesa anterior de quedar libre del retorno.
 
 ## 8.21
 
@@ -231,7 +231,7 @@ Los términos anteriores se reúnen en torno a la meta. Inmanifiesta, imperecede
 
 ### Significado
 
-Esa Persona suprema se alcanza mediante una devoción indivisa, Partha: aquel dentro del cual moran los seres y por quien todo esto está impregnado.
+Esa Persona suprema se alcanza mediante una devoción indivisa, Partha: aquella dentro de la cual moran los seres y por quien todo esto está impregnado.
 
 ### Explicación
 
@@ -241,7 +241,7 @@ La descripción combina una presencia que todo lo abarca con un enfoque explíci
 
 ### Significado
 
-Explicaré el tiempo o curso de partida por el cual los yoguis van al no retorno, y aquel por el cual regresan, el mejor de los Bharatas.
+Explicaré el tiempo o curso de partida por el cual los yoguis van al no retorno, y aquel por el cual regresan, oh mejor de los Bharatas.
 
 ### Explicación
 
@@ -295,7 +295,7 @@ Sabiendo esto, el yogui va más allá de todos los frutos meritorios prometidos 
 
 ### Explicación
 
-El capítulo se cierra situando su meta más allá de las recompensas particulares de prácticas religiosas respetadas. El estudio védico, el sacrificio, la austeridad y la generosidad pueden dar resultados meritorios, pero esos resultados se distinguen del estado supremo. El verso completa el movimiento iniciado con las definiciones de Arjuna: comprender a Krishna, la acción y lo imperecedero está destinado a cambiar el destino del buscador, en lugar de limitarse a ampliar el acopio de beneficios buscados dentro de la existencia recurrente.
+El capítulo se cierra situando su meta más allá de las recompensas particulares de prácticas religiosas respetadas. El estudio védico, el sacrificio, la austeridad y las donaciones pueden dar resultados meritorios, pero esos resultados se distinguen del estado supremo. El verso completa el movimiento iniciado con las definiciones de Arjuna: comprender a Krishna, la acción y lo imperecedero está destinado a cambiar el destino del buscador, en lugar de limitarse a ampliar el acopio de beneficios buscados dentro de la existencia recurrente.
 
 ## Fuentes
 

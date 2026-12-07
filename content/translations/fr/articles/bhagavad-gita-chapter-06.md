@@ -91,11 +91,11 @@ Les expériences appariées comprennent les conditions corporelles, la jouissanc
 
 ### Sens
 
-Un yogin satisfait par la connaissance et la compréhension réalisée, ferme et maître des sens, est dit discipliné, voyant d’un regard égal une motte de terre, une pierre et de l’or.
+Un yogin satisfait par la connaissance et la compréhension issue de l’expérience directe, ferme et maître des sens, est dit discipliné, voyant d’un regard égal une motte de terre, une pierre et de l’or.
 
 ### Explication
 
-La connaissance et la compréhension réalisée satisfont ce yogin. La fermeté et la maîtrise des sens s’accompagnent d’un regard égal pour la terre, la pierre et l’or. Leurs valeurs matérielles différentes ne troublent pas l’équanimité de la personne établie dans le yoga.
+La connaissance et la compréhension issue de l’expérience directe satisfont ce yogin. La fermeté et la maîtrise des sens s’accompagnent d’un regard égal pour la terre, la pierre et l’or. Leurs valeurs matérielles différentes ne troublent pas l’équanimité de la personne établie dans le yoga.
 
 ## 6.9
 
@@ -131,11 +131,11 @@ Le siège doit être ferme, dans un lieu propre, et ni trop haut ni trop bas. Du
 
 ### Sens
 
-Assis là, rendant l’esprit unidirectionnel et gouvernant les activités de l’esprit et des sens, on doit pratiquer le yoga pour la purification intérieure.
+Assis là, concentrant l’esprit en un seul point et gouvernant les activités de l’esprit et des sens, on doit pratiquer le yoga pour la purification intérieure.
 
 ### Explication
 
-Sur le siège préparé, le yogin rend l’esprit unidirectionnel et maîtrise les activités de l’esprit et des sens. Le but déclaré est la purification du soi. Les instructions concernent à la fois le recueillement de l’attention et le contrôle des facultés pendant le yoga.
+Sur le siège préparé, le yogin concentre l’esprit en un seul point et maîtrise les activités de l’esprit et des sens. Le but déclaré est la purification du soi. Les instructions concernent à la fois le recueillement de l’attention et le contrôle des facultés pendant le yoga.
 
 ## 6.13
 
@@ -361,7 +361,7 @@ Les descriptions accumulées donnent du poids à la difficulté d’Arjuna. L’
 
 ### Sens
 
-Le Seigneur dit : Sans doute, ô toi aux bras puissants, l’esprit est agité et difficile à gouverner. Mais il est soumis à la discipline par la pratique répétée et le détachement, fils de Kunti.
+Le Seigneur dit : Sans aucun doute, ô toi aux bras puissants, l’esprit est agité et difficile à gouverner. Mais il est soumis à la discipline par la pratique répétée et le détachement, fils de Kunti.
 
 ### Explication
 
@@ -475,7 +475,7 @@ Le yogin est supérieur aux pratiquants de l’austérité, il est tenu pour sup
 
 ### Explication
 
-Krishna loue le yoga par comparaison avec plusieurs disciplines reconnues. Les commentateurs précisent la connaissance comparée : Shankara identifie ici le savoir scripturaire, tandis que Ramanuja décrit une connaissance autre que la connaissance du soi. La comparaison porte donc l’accent sur la compréhension réalisée développée dans le chapitre. Son but est d’encourager Arjuna vers la pratique dont la préparation et l’accomplissement viennent d’être expliqués. [4]
+Krishna loue le yoga par comparaison avec plusieurs disciplines reconnues. Les commentateurs précisent la connaissance comparée : Shankara identifie ici le savoir scripturaire, tandis que Ramanuja décrit une connaissance autre que la connaissance du soi. La comparaison porte donc l’accent sur la compréhension issue de l’expérience directe développée dans le chapitre. Son but est d’encourager Arjuna vers la pratique dont la préparation et l’accomplissement viennent d’être expliqués. [4]
 
 ## 6.47
 

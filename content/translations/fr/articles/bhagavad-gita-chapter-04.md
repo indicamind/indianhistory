@@ -15,13 +15,13 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna décrit l’ancienne transmission du yoga et ses propres manifestations répétées pour protéger les bons, détruire les malfaiteurs et établir le dharma. Il explique l’action et la non-action, plusieurs formes de sacrifice et la connaissance qui consume le karma. Arjuna reçoit l’instruction d’obtenir la connaissance auprès de ceux qui ont vu la vérité et de trancher son doute.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles attribuées à des commentateurs nommés sont distinguées lorsqu’elles divergent. [1–3]
 
 ## 4.1
 
 ### Sens
 
-Le Seigneur dit : J’ai enseigné ce yoga impérissable à Vivasvan ; Vivasvan l’a enseigné à Manu, et Manu l’a transmis à Ikshvaku.
+Le Seigneur dit : J’ai enseigné ce yoga durable à Vivasvan ; Vivasvan l’a enseigné à Manu, et Manu l’a transmis à Ikshvaku.
 
 ### Explication
 
@@ -31,7 +31,7 @@ Krishna dit qu’il a enseigné ce yoga impérissable à Vivasvan, le dieu du so
 
 ### Sens
 
-Reçu ainsi par succession, les sages royaux connaissaient ce yoga. Au fil d’un long cours du temps, ce yoga s’est perdu ici, brûleur d’ennemis.
+Les sages royaux connaissaient ce yoga, reçu ainsi par succession. Au fil d’un long cours du temps, ce yoga s’est perdu ici, brûleur d’ennemis.
 
 ### Explication
 
@@ -165,7 +165,7 @@ Sachant cela, les anciens chercheurs de libération ont aussi accompli l’actio
 
 ### Explication
 
-Les anciens chercheurs de libération connaissaient cette liberté à l’égard de l’attache et ont néanmoins accompli l’action. Krishna ordonne à Arjuna d’agir comme eux. Leur exemple appuie l’accomplissement continu de l’action par celui qui cherche la libération.
+Les anciens chercheurs de libération connaissaient cette liberté à l’égard des liens de l’action et ont néanmoins accompli l’action. Krishna ordonne à Arjuna d’agir comme eux. Leur exemple appuie l’accomplissement continu de l’action par celui qui cherche la libération.
 
 ## 4.16
 
@@ -241,7 +241,7 @@ Plusieurs sources familières d’agitation sont réunies : l’acquisition, les
 
 ### Sens
 
-Pour celui dont l’attachement a disparu, qui est libre, dont l’esprit est établi dans la connaissance et qui agit comme une offrande, l’action se dissout entièrement.
+Pour celui dont l’attachement a disparu, qui est libre, dont l’esprit est établi dans la connaissance et qui accomplit ses actes comme une offrande, l’action se dissout entièrement.
 
 ### Explication
 
@@ -281,11 +281,11 @@ Les sens eux-mêmes sont offerts dans les feux de la retenue dans un premier sac
 
 ### Sens
 
-D’autres offrent toutes les activités des sens et les souffles vitaux dans le feu de la maîtrise de soi par le yoga, allumé par la connaissance.
+D’autres offrent toutes les activités des sens et des souffles vitaux dans le feu de la maîtrise de soi par le yoga, allumé par la connaissance.
 
 ### Explication
 
-Toutes les activités des sens et les souffles vitaux sont offerts dans le feu de la maîtrise de soi yogique. La connaissance allume ce feu. Le sacrifice englobe ensemble les opérations sensorielles et vitales, plutôt qu’un seul sens ou un seul objet.
+Toutes les activités des sens et des souffles vitaux sont offertes dans le feu de la maîtrise de soi yogique. La connaissance allume ce feu. Le sacrifice englobe ensemble les opérations sensorielles et vitales, plutôt qu’un seul sens ou un seul objet.
 
 ## 4.28
 
@@ -385,7 +385,7 @@ Comme un feu ardent réduit le combustible en cendres, Arjuna, ainsi le feu de l
 
 ### Explication
 
-L’image du feu revient de 4.19 avec sa force transformatrice rendue explicite. Le combustible cesse d’opérer comme combustible une fois consumé ; de même, la connaissance détruit l’efficacité contraignante attribuée à l’action dans l’argumentation. Le verset porte sur la réalisation développée tout au long du chapitre, y compris l’abandon de la possession égoïque. Son langage explique pourquoi Krishna accorde à la connaissance une place si centrale parmi les nombreuses formes de sacrifice.
+L’image du feu revient de 4.19 avec sa force transformatrice rendue explicite. Le combustible cesse d’opérer comme combustible une fois consumé ; de même, la connaissance détruit l’efficacité contraignante attribuée à l’action dans l’argumentation. Le verset porte sur la compréhension issue de l’expérience directe développée tout au long du chapitre, y compris l’abandon de la revendication égoïque de propriété. Son langage explique pourquoi Krishna accorde à la connaissance une place si centrale parmi les nombreuses formes de sacrifice.
 
 ## 4.38
 
@@ -435,7 +435,7 @@ Tranche donc, avec l’épée de la connaissance, ce doute dans ton cœur qui es
 
 ### Explication
 
-Krishna ordonne à Arjuna de trancher le doute né de l’ignorance avec l’épée de la connaissance. Il doit ensuite prendre appui dans le yoga et se lever. L’ordre ramène l’enseignement sur la connaissance et l’action sans attache à la situation d’Arjuna sur le champ de bataille.
+Krishna ordonne à Arjuna de trancher le doute né de l’ignorance avec l’épée de la connaissance. Il doit ensuite prendre appui dans le yoga et se lever. L’ordre ramène l’enseignement sur la connaissance et l’action affranchie de ses liens à la situation d’Arjuna sur le champ de bataille.
 
 ## Sources
 

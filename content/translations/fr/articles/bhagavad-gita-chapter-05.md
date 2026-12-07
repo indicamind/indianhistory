@@ -15,7 +15,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna demande si le renoncement ou le yoga de l’action est préférable. Krishna fait l’éloge des deux, mais déclare le karma-yoga supérieur, puis explique le renoncement, le non-agissement du soi et la libération à l’égard des fruits de l’action. Le chapitre décrit la vision égale, l’abandon du plaisir pris aux jouissances sensorielles et la libération en Brahman. Il s’achève sur Krishna s’identifiant comme celui qui jouit du sacrifice et de l’austérité, Seigneur de tous les mondes et ami de tous les êtres.
 
-Chaque **Sens** rend le sanskrit en français. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles diffèrent. [1–2]
+Chaque **Sens** présente en français la traduction anglaise du sanskrit. Chaque **Explication** suit les affirmations, les termes et l’argumentation du verset. Les interprétations traditionnelles nommées sont distinguées lorsqu’elles diffèrent. [1–2]
 
 ## 5.1
 
@@ -245,7 +245,7 @@ Celui qui peut résister, ici et avant de quitter le corps, à l’élan né du 
 
 ### Explication
 
-La force du désir et de la colère doit être supportée ici, avant que le corps ne soit quitté à la mort. La personne qui soutient cette force est appelée yogin et personne heureuse. Krishna situe la maîtrise requise au sein de la présente vie incarnée.
+La force du désir et de la colère doit être supportée ici, avant que le corps ne soit quitté à la mort. La personne qui endure cette force est appelée yogin et personne heureuse. Krishna situe la maîtrise requise au sein de la présente vie incarnée.
 
 ## 5.24
 
@@ -261,7 +261,7 @@ Le yogin trouve bonheur, plaisir et lumière au-dedans. Devenant Brahman, cette 
 
 ### Sens
 
-Les voyants dont les fautes ont diminué, dont les doutes partagés sont tranchés, dont le soi est gouverné et qui se réjouissent du bien de tous les êtres atteignent la libération en Brahman.
+Les voyants dont les fautes ont diminué, dont les doutes qui divisent l’esprit sont tranchés, dont le soi est gouverné et qui se réjouissent du bien de tous les êtres atteignent la libération en Brahman.
 
 ### Explication
 

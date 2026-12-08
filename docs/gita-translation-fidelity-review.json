@@ -96,6 +96,75 @@
   },
   "reviewed": [
     {
+      "language": "ar",
+      "chapter": 1,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+      "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-01.md",
+      "translationSha256": "7c5700d44b2a2c37ec5ab60325553a6015f8422160941de368206cde950de5a4",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata and introduction, all 47 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Restore UNDEFEATED rather than CANNOT BE DEFEATED in both parts of 1.17, and failure to see rather than an added incapacity in 1.38. English-source provenance and Bhishma as an elder rather than the eldest are already explicit and correct.",
+        "Preserved every commander/conch/epithet, both Shridhara/Baladeva readings of 1.10 and both complete explanatory paragraphs, all royal/addressee/speaker transitions, both armies and every relationship including maternal uncles and in-laws, all physical symptoms and adverse signs, relatives as the BENEFICIARIES of wanted kingship, sovereignty of three worlds versus earth, aggressors whose killing Arjuna nonetheless calls sinful, both rhetorical questions, inherited family duties and social/varna lineages, women’s corruption as Arjuna’s stated claim, rice-ball AND water offerings and ancestors’ fall, threatened literal hell with INDEFINITE duration, greed attributed to Arjuna’s own side, armed killers versus unarmed/unresisting victim, and final refusal expressed through dropping bow and arrows. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "ffd6785d0110f6d9ac7569c094b48c1e024c8d522af8439d0ffa57e057ca4126",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 72 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Restore the Explanation’s explicit worthy-of-WORSHIP judgement rather than only veneration while retaining reverence in Meaning; hearing ABOUT the self rather than hearing it; contentment IN the self THROUGH the self; collectedness explicitly as gathering the mind rather than being assembled; possessiveness as a disposition rather than possessions; and ego-centred self-identification without a narrower selfishness implication. English-source provenance is already explicit and correct.",
+        "Preserved unmanliness/impotence and all direct rebukes, teachers seeking material gain and blood-stained pleasures, both victory/defeat possibilities, faintheartedness and decisive disciple/refuge request, as-if smiling, all eternal/imperishable/enduring/ancient and perishable-body distinctions, both Shankara/Ramanuja readings of 2.12, no self-killing or being-killed and causing another’s killing, the alternative continual-birth supposition, every rebirth/manifest/unmanifest claim, righteous UNSOUGHT battle, lasting rather than eternal dishonour, heaven/sin/honour arguments, both killed/victorious outcomes, all four action/fruit/motive/inaction commands, Vedic reward criticism and the well comparison, BOTH good and bad karmic results, appropriation as bondage’s cause, every contemplation/restraint/contentment qualification, tortoise and ocean similes, senses overpowering even discerning effort, Krishna as highest aim, all steps of attachment/desire/anger/memory/understanding destruction, tranquillity and clarity rather than cheerfulness, sustained contemplation rather than feeling, changing engagement alongside withdrawal, and liberation in Brahman even at death. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 3,
+      "versePairs": 43,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-03.md",
+      "translationSha256": "920af1420d89c76d4d9cf18c2bbe2e2ffdb698b711d29f21347edef7d95d3d07",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 43 complete Meaning/Explanation pairs and both complete Sources directly with approved English. Clarify English-source provenance; obtaining the desired things rather than desires themselves; completeness of satisfaction rather than an ambiguous feminine referent; attainment rather than potentially only understanding; possessiveness as a disposition; moral wrongdoing rather than a mere mistake; grammatical agreement of consuming/harmful with desire and anger; realised understanding through direct experience; the comparative higher in the faculty hierarchy; and upstream collection rather than a higher-authority source.",
+        "Preserved the dreadful action as war against relatives/teachers, apparent mixture and apparent confusion, shreyas and decisive guidance, twofold sustained commitment, no escape through outward renunciation/inactivity, bodily and mental processes through nature, false-conduct condemnation, prescribed duty and bodily subsistence, sacrifice specifically to the gods and reciprocal divine provision, thief and eating-sin statements, the literal food/rain/sacrifice/action chain, both Brahman senses and imperishable source, the self-satisfied person’s lack of private purpose, Janaka and world cohesion, leaders’ exemplary conduct, Krishna’s tireless action despite lacking nothing and world destruction otherwise, social/family intermixture, action by nature’s gunas with the ego’s agency claim denied, complete versus partial knowledge, surrender to Krishna with the fight command, faith and fault-finding acceptance/rejection outcomes, own nature alongside resisting attraction/aversion, imperfect own dharma and death versus dangerous other dharma, unwilling/as-if-forced conduct, desire/anger from rajas, every covering metaphor including the embryo, knowledge’s constant enemy and all dwelling faculties, the full senses/mind/understanding/self hierarchy, steadying through the self and the final kill-desire command. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
       "language": "bn",
       "chapter": 1,
       "versePairs": 47,
@@ -6067,11 +6136,11 @@
   ],
   "nextReview": {
     "language": "ar",
-    "chapter": 1,
+    "chapter": 4,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "1.1 through final verse",
+      "4.1 through final verse",
       "Sources"
     ]
   },
@@ -6173,12 +6242,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 252,
-    "remainingManuscripts": 342,
-    "reviewedVersePairs": 9814,
-    "remainingVersePairs": 13319
+    "reviewedManuscripts": 255,
+    "remainingManuscripts": 339,
+    "reviewedVersePairs": 9976,
+    "remainingVersePairs": 13157
   },
-  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 252-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit, Spanish and French. The remaining 342 manuscripts in 19 language editions remain pending, starting with Arabic Chapter 1.",
+  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

@@ -267,7 +267,7 @@ Diante de Bhishma, Drona e dos outros governantes, Krishna disse: Partha, veja e
 
 ### Explicação
 
-Krishna para diante de Bhishma, Drona e dos outros governantes e então diz a Arjuna que olhe os Kurus reunidos. O nome “Kurus” identifica a linhagem compartilhada dos parentes que se enfrentam. Bhishma e Drona, o parente mais velho de Arjuna e seu mestre, estão diretamente diante dele enquanto observa os exércitos.
+Krishna para diante de Bhishma, Drona e dos outros governantes e então diz a Arjuna que olhe os Kurus reunidos. O nome “Kurus” identifica a linhagem compartilhada dos parentes que se enfrentam. Bhishma e Drona, um parente mais velho de Arjuna e seu mestre, estão diretamente diante dele enquanto observa os exércitos.
 
 ## 1.26
 
@@ -397,7 +397,7 @@ Mesmo que essas pessoas, com a mente dominada pela cobiça, não vejam o mal de 
 
 ### Explicação
 
-Arjuna diz que a cobiça cegou o lado adversário para o mal de destruir uma família e trair amigos. Sua frase continua no verso seguinte. Distingue a incapacidade deles de ver esses pecados da consciência que seu próprio lado tem do que a destruição da família acarretaria.
+Arjuna diz que a cobiça cegou o lado adversário para o mal de destruir uma família e trair amigos. Sua frase continua no verso seguinte. Distingue o fato de eles não verem esses pecados da consciência que seu próprio lado tem do que a destruição da família acarretaria.
 
 ## 1.39
 

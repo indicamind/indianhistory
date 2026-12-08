@@ -15,7 +15,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna pergunta por que Krishna o impele a uma ação terrível se a compreensão é superior à ação. Krishna explica a inevitabilidade da ação, o sacrifício e os deuses, o exemplo dado pelos líderes e o cumprimento do próprio dever. O capítulo termina identificando o desejo e a ira como inimigos que obscurecem o conhecimento e devem ser vencidos.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. As interpretações tradicionais nomeadas são distinguidas quando divergem. [1–2]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. As interpretações tradicionais nomeadas são distinguidas quando divergem. [1–2]
 
 ## 3.1
 

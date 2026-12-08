@@ -203,7 +203,7 @@ Aquele que pensa que este eu mata e aquele que pensa que ele é morto, ambos nã
 
 ### Explicação
 
-Tanto a pessoa que pensa que o eu mata quanto a que pensa que ele é morto são descritas como incapazes de compreendê-lo. Krishna afirma que o eu nem mata nem é morto. Matar e ser morto são aqui negados do eu imperecível, cuja distinção em relação ao corpo foi afirmada em 2.18.
+Tanto a pessoa que pensa que o eu mata quanto a que pensa que ele é morto são descritas como pessoas que não o compreendem. Krishna afirma que o eu nem mata nem é morto. Matar e ser morto são aqui negados do eu imperecível, cuja distinção em relação ao corpo foi afirmada em 2.18.
 
 ## 2.20
 

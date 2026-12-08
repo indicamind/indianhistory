@@ -15,7 +15,7 @@ sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 
 Arjuna pergunta sobre Brahman, o eu, a ação e o divino, e sobre como Krishna é conhecido na morte. Krishna ensina a lembrança dele no momento final, descreve os estados alcançados após a morte e expõe o ciclo cósmico dos dias e noites de Brahma. O capítulo distingue o retorno ao renascimento da obtenção da meta imperecível.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. Interpretações tradicionais atribuídas a autores nomeados são distinguidas quando divergem. [1–3]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. Interpretações tradicionais atribuídas a autores nomeados são distinguidas quando divergem. [1–3]
 
 ## 8.1
 
@@ -51,7 +51,7 @@ Três definições são fornecidas numa sequência compacta. Brahman nomeia a re
 
 ### Significado
 
-O domínio dos seres é a existência perecível; o domínio divino é a Pessoa. Eu mesmo sou o senhor do sacrifício aqui no corpo, o melhor dos seres encarnados.
+O domínio dos seres é a existência perecível; o domínio divino é a Pessoa. Eu mesmo sou o senhor do sacrifício aqui no corpo, ó melhor dos seres encarnados.
 
 ### Explicação
 
@@ -75,7 +75,7 @@ Qualquer estado de que uma pessoa se lembre ao deixar o corpo no fim, esse mesmo
 
 ### Explicação
 
-O estado lembrado na morte determina o estado alcançado após a partida. Krishna explica isso pela permanência contínua da pessoa nesse estado durante a vida. Lembrar na morte fica assim ligado à contemplação habitual. Essa regra dá a razão de sua ordem seguinte: Arjuna deve lembrar-se de Krishna em todos os momentos, dirigindo a mente e o entendimento para o destino que há de alcançar.
+O estado lembrado na morte determina o estado alcançado após a partida. Krishna explica isso pela contemplação contínua desse estado pela pessoa durante a vida. Lembrar na morte fica assim ligado à contemplação habitual. Essa regra dá a razão de sua ordem seguinte: Arjuna deve lembrar-se de Krishna em todos os momentos, dirigindo a mente e o entendimento para o destino que há de alcançar.
 
 ## 8.7
 
@@ -145,7 +145,7 @@ Pronunciando Om, a sílaba única que é Brahman, e lembrando-se de mim, quem pa
 
 ### Explicação
 
-Som e lembrança são reunidos. Om é identificado a Brahman, enquanto a orientação interior permanece dirigida a Krishna. A recitação tem, portanto, um lugar dentro de um ato integrado de recolhimento e dedicação. O verso reúne as definições do início do capítulo numa prática concentrada: a realidade imperecível, a presença divina na vida encarnada e a direção final do buscador são apresentadas como pertencentes umas às outras.
+Som e lembrança são reunidos. Om é identificado a Brahman, enquanto a orientação interior permanece dirigida a Krishna. A recitação tem, portanto, um lugar dentro de um ato integrado de lembrança e dedicação. O verso reúne as definições do início do capítulo numa prática concentrada: a realidade imperecível, a presença divina na vida encarnada e a direção final do buscador são apresentadas como interligadas.
 
 ## 8.14
 
@@ -241,7 +241,7 @@ A descrição combina uma presença abrangente com uma abordagem explicitamente 
 
 ### Significado
 
-Explicarei o tempo ou curso de partida pelo qual os yogins vão ao não retorno, e aquele pelo qual retornam, o melhor dos Bharatas.
+Explicarei o tempo ou curso de partida pelo qual os yogins vão ao não retorno, e aquele pelo qual retornam, ó melhor dos Bharatas.
 
 ### Explicação
 

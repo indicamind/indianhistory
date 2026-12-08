@@ -15,7 +15,7 @@ sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 
 Krishna chama este ensinamento de conhecimento régio e segredo régio. Ele descreve sua relação com o mundo, a criação, o sacrifício e os deuses, e distingue os destinos alcançados por diferentes formas de culto. Ele promete que aqueles que se refugiam nele o alcançarão e ordena a Arjuna que dirija sua mente, sua devoção, sua adoração e sua reverência para ele.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas nomeados são distinguidas quando divergem. [1–3]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas nomeados são distinguidas quando divergem. [1–3]
 
 ## 9.1
 
@@ -235,7 +235,7 @@ Aqueles que contemplam somente a mim e me adoram, sempre firmes em sua dedicaç�
 
 ### Explicação
 
-*Yoga-kṣema* significa aquisição e preservação: obter o que falta e manter o que foi obtido. Krishna diz que ele próprio carrega esse cuidado para aqueles que continuamente o contemplam e o adoram somente a ele. A promessa é feita aos exclusivamente devotos. Ela segue o relato das recompensas celestiales que se esgotam e exigem o retorno à existência mortal.
+*Yoga-kṣema* significa aquisição e preservação: obter o que falta e manter o que foi obtido. Krishna diz que ele próprio carrega esse cuidado para aqueles que continuamente o contemplam e o adoram somente a ele. A promessa é feita aos exclusivamente devotos. Ela segue o relato das recompensas celestiais que se esgotam e exigem o retorno à existência mortal.
 
 ## 9.23
 
@@ -275,7 +275,7 @@ Quem me oferece uma folha, uma flor, um fruto ou água com devoção: eu aceito 
 
 ### Explicação
 
-Krishna aceita uma folha, uma flor, um fruto ou água quando oferecidos com devoção por uma pessoa disciplinada e sincera. *Bhakti* ocorre na descrição tanto do ato quanto de quem o oferece. *Aśnāmi* significa literalmente “eu como” ou “eu partilho”, descrevendo sua recepção da oferenda. Os materiais nomeados são simples, enquanto a devoção e a condição de quem dá qualificam sua apresentação.
+Krishna aceita uma folha, uma flor, um fruto ou água quando oferecidos com devoção por uma pessoa disciplinada e sincera. *Bhakti* ocorre na descrição tanto do ato quanto de quem o oferece. *Aśnāmi* significa literalmente “eu como” ou “eu consumo”, descrevendo sua recepção da oferenda. Os materiais nomeados são simples, enquanto a devoção e a condição de quem dá qualificam sua apresentação.
 
 ## 9.27
 
@@ -363,4 +363,4 @@ Krishna ordena a Arjuna que dirija sua mente para ele, torne-se seu devoto, sacr
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capítulo IX.** Comparação em domínio público para a sequência e a terminologia do capítulo. Os significados e as explicações aqui apresentados são redação original baseada no sânscrito exibido, e não uma reprodução da tradução de Telang. [Capítulo IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara e Shridhara, comentários sânscritos sobre Bhagavad Gita 9.32.** Suas explicações de *pāpa-yoni* e dos grupos sociais nomeados são comparadas na nota sobre esse verso. Os comentários sânscritos clássicos são consultados diretamente; a explicação em português aqui apresentada foi escrita de novo. [Comentários originais](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara e Shridhara, comentários sânscritos sobre Bhagavad Gita 9.32.** Suas explicações de *pāpa-yoni* e dos grupos sociais nomeados são comparadas na nota sobre esse verso. Os comentários sânscritos clássicos são consultados diretamente; a explicação inglesa aqui traduzida é uma redação nova. [Comentários originais](https://www.bhagavadgita.eu/en/?p=4005).

@@ -121,7 +121,7 @@ Buddhi-yoga, introduzido antes como uma disciplina da compreensão, é agora des
 
 ### Significado
 
-Por compaixão por eles, habitando dentro de seu próprio ser, destruo a escuridão nascida da ignorância com a lâmpada resplandecente do conhecimento.
+Por compaixão por eles, habitando no próprio ser deles, destruo a escuridão nascida da ignorância com a lâmpada resplandecente do conhecimento.
 
 ### Explicação
 
@@ -291,11 +291,11 @@ Ucchaihshravas é o cavalo nascido quando os deuses e os asuras bateram o oceano
 
 ### Significado
 
-Entre as armas sou o raio; entre as vacas, a vaca que realiza os desejos. Sou Kandarpa, o poder de geração, e entre as serpentes sou Vasuki.
+Entre as armas sou o raio; entre as vacas, a vaca que realiza os desejos. Sou Kandarpa, o poder de procriação, e entre as serpentes sou Vasuki.
 
 ### Explicação
 
-Força, abundância, geração e soberania serpentina fornecem formas distintas de poder. O raio carrega força marcial, a vaca que realiza desejos expressa fartura sustentadora e Kandarpa nomeia o desejo em seu aspecto gerador. Este último exemplo lembra o reconhecimento qualificado do desejo no verso 7.11. O verso opera por meio das associações religiosas e míticas de seus exemplos, situando suas capacidades características no relato de Krishna sobre a manifestação divina.
+Força, abundância, procriação e soberania serpentina fornecem formas distintas de poder. O raio carrega força marcial, a vaca que realiza desejos expressa fartura sustentadora e Kandarpa nomeia o desejo em seu aspecto procriador. Este último exemplo lembra o reconhecimento qualificado do desejo no verso 7.11. O verso opera por meio das associações religiosas e míticas de seus exemplos, situando suas capacidades características no relato de Krishna sobre a manifestação divina.
 
 ## 10.29
 
@@ -439,8 +439,8 @@ A conclusão reúne o catálogo em uma afirmação abrangente. A presença suste
 
 ## Fontes
 
-1. **Bhagavad Gita, capítulo 10, fonte sânscrita.** O devanágari exibido e seu IAST gerado seguem a transcrição do sânscrito clássico na coleção `gita/gita`, fixada na revisão `c6fce39595445768876ddbb8d1268a9c935e1d2b`, com as correções locais de transcrição registradas por este leitor. Traduções e comentários modernos originais não são importados. [Fonte sânscrita fixada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capítulo 10, fonte sânscrita.** O devanágari exibido e seu IAST gerado seguem a transcrição do sânscrito clássico na coleção `gita/gita`, fixada na revisão `c6fce39595445768876ddbb8d1268a9c935e1d2b`, com as correções locais de transcrição registradas por este leitor. Traduções e comentários modernos da fonte original não são importados. [Fonte sânscrita fixada](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
 2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capítulo X.** Comparação em domínio público para a sequência e a terminologia do capítulo. Os significados e as explicações aqui são redação original baseada no sânscrito exibido, e não uma reprodução da tradução de Telang. [Capítulo X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Comentários sânscritos tradicionais sobre Bhagavad Gita 10.6.** Shankara e Vishvanatha ilustram diferentes agrupamentos dos “quatro antigos” e dos Manus. Suas leituras clássicas são anotadas na explicação; a prosa é original. [Comentários sânscritos originais](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Comentários sânscritos tradicionais sobre Bhagavad Gita 10.6.** Shankara e Vishvanatha ilustram diferentes agrupamentos dos “quatro antigos” e dos Manus. Suas leituras clássicas são anotadas na explicação; a prosa inglesa é original. [Comentários sânscritos originais](https://www.bhagavadgita.eu/en/?p=4284).

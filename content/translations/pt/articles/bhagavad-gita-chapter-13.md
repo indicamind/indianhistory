@@ -13,7 +13,7 @@ textSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571
 sourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3
 ---
 
-Arjuna pergunta sobre a natureza, a pessoa, o campo, o conhecedor do campo, o conhecimento e o que deve ser conhecido. Krishna identifica o corpo como o campo, explica seus constituintes e as qualidades chamadas conhecimento, e descreve Brahman, a natureza, o experimentador e a liberação. O capítulo distingue as atividades da natureza do eu que nem age nem é manchado.
+Arjuna pergunta sobre a natureza, a pessoa, o campo, o conhecedor do campo, o conhecimento e o que deve ser conhecido. Krishna identifica o corpo como o campo, explica seus constituintes e as qualidades chamadas conhecimento, e descreve Brahman, a natureza, o sujeito da experiência e a liberação. O capítulo distingue as atividades da natureza do eu que nem age nem é manchado.
 
 Este leitor numera a pergunta inicial de Arjuna como **13.1**, tornando este um capítulo de 35 versos. Edições que omitem essa pergunta ou a deixam sem numeração começam a resposta de Krishna em 13.1; suas referências posteriores de versos são, portanto, uma unidade menores do que as usadas aqui.
 
@@ -27,7 +27,7 @@ Arjuna disse: Keshava, desejo compreender a natureza e o espírito, o campo e o 
 
 ### Explicação
 
-A pergunta reúne três pares sem presumir que seus membros sejam idênticos. Natureza e espírito dizem respeito às condições da experiência e ao experimentador; campo e conhecedor tornam essa relação mais fácil de examinar; conhecimento e seu objeto perguntam como a compreensão se torna possível. Arjuna pede distinções que possam orientar para a liberação. Nesta edição sua pergunta fornece o verso inicial, de modo que a primeira resposta de Krishna segue como 13.2.
+A pergunta reúne três pares sem presumir que seus membros sejam idênticos. Natureza e espírito dizem respeito às condições da experiência e ao sujeito da experiência; campo e conhecedor tornam essa relação mais fácil de examinar; conhecimento e seu objeto perguntam como a compreensão se torna possível. Arjuna pede distinções que possam orientar para a liberação. Nesta edição sua pergunta fornece o verso inicial, de modo que a primeira resposta de Krishna segue como 13.2.
 
 ## 13.2
 
@@ -73,7 +73,7 @@ Krishna diz que os sábios ensinaram o campo e seu conhecedor por meio de hinos 
 
 ### Significado
 
-Os grandes elementos, o ego, o entendimento e o não manifesto; os dez sentidos e a única mente; e os cinco objetos dos sentidos—
+Os grandes elementos, o ego, o entendimento e o não manifesto; os dez sentidos e uma mente; e os cinco objetos dos sentidos—
 
 ### Explicação
 
@@ -93,11 +93,11 @@ Desejo, aversão, prazer e dor são modificações do campo. O agregado corporal
 
 ### Significado
 
-Humildade, ausência de pretensão, não violência, paciência, retidão, assistência a um mestre, pureza, firmeza e autocontrole—
+Humildade, ausência de fingimento, não violência, paciência, franqueza, assistência a um mestre, pureza, firmeza e autocontrole—
 
 ### Explicação
 
-Krishna começa a lista que chamará de conhecimento com humildade, sinceridade, não violência, paciência e retidão. Serviço a um mestre, pureza, firmeza e autocontrole completam a lista deste verso. Essas são disciplinas exigidas para o conhecimento do eu. A passagem trata a conduta e a contenção do buscador como parte da preparação para esse conhecimento.
+Krishna começa a lista que chamará de conhecimento com humildade, sinceridade, não violência, paciência e franqueza. Serviço a um mestre, pureza, firmeza e autocontrole completam a lista deste verso. Essas são disciplinas exigidas para o conhecimento do eu. A passagem trata a conduta e a contenção do buscador como parte da preparação para esse conhecimento.
 
 ## 13.9
 
@@ -143,7 +143,7 @@ A lista termina com constância no conhecimento do eu e discernimento do propós
 
 ### Significado
 
-Descreverei o que deve ser conhecido, conhecendo o qual se alcança a imortalidade: o Brahman supremo e sem começo, do qual se diz não ser nem ser nem não ser.
+Descreverei o que deve ser conhecido, conhecendo o qual se alcança a imortalidade: o Brahman supremo e sem começo, descrito como nem ser nem não ser.
 
 ### Explicação
 
@@ -173,7 +173,7 @@ Brahman manifesta-se por meio das funções de cada sentido embora não possua s
 
 ### Significado
 
-Está fora e dentro de todos os seres, móveis e imóveis. Por causa de sua sutileza é difícil de conhecer; está muito longe e também muito perto.
+Está fora e dentro de todos os seres; é móvel e imóvel. Por causa de sua sutileza é difícil de conhecer; está muito longe e também muito perto.
 
 ### Explicação
 
@@ -217,7 +217,7 @@ Sabe que natureza e espírito não têm começo; sabe também que mudanças e qu
 
 ### Explicação
 
-Natureza e espírito, *prakriti* e *purusha*, são ambos declarados sem começo. A natureza é a fonte das modificações e das qualidades que determinam a experiência encarnada. O espírito é o experimentador consciente distinguido dessas modificações. Sua conjunção explica a existência encarnada, e os versos seguintes explicam seus respectivos papéis na ação, na experiência e no renascimento.
+Natureza e espírito, *prakriti* e *purusha*, são ambos declarados sem começo. A natureza é a fonte das modificações e das qualidades que determinam a experiência encarnada. O espírito é o sujeito consciente da experiência distinguido dessas modificações. Sua conjunção explica a existência encarnada, e os versos seguintes explicam seus respectivos papéis na ação, na experiência e no renascimento.
 
 ## 13.21
 
@@ -227,7 +227,7 @@ Diz-se que a natureza é a causa na produção de efeitos e instrumentos; diz-se
 
 ### Explicação
 
-A natureza produz os efeitos e instrumentos da vida encarnada, incluindo o corpo e suas faculdades. O espírito é o experimentador do prazer e da dor. Krishna atribui esses papéis distintos à natureza e ao espírito: uma fornece as condições e operações, enquanto o outro experimenta o que ocorre por meio delas. O verso seguinte explica como essa experiência se torna cativeiro.
+A natureza produz os efeitos e instrumentos da vida encarnada, incluindo o corpo e suas faculdades. O espírito é o sujeito da experiência do prazer e da dor. Krishna atribui esses papéis distintos à natureza e ao espírito: uma fornece as condições e operações, enquanto o outro experimenta o que ocorre por meio delas. O verso seguinte explica como essa experiência se torna cativeiro.
 
 ## 13.22
 
@@ -243,11 +243,11 @@ O espírito experimenta as qualidades da natureza por sua presença na natureza.
 
 ### Significado
 
-O espírito supremo neste corpo também é chamado de testemunha, aquele que permite, o sustentador, o experimentador, o grande Senhor e o Eu supremo.
+O espírito supremo neste corpo também é chamado de testemunha, aquele que permite, o sustentador, o sujeito da experiência, o grande Senhor e o Eu supremo.
 
 ### Explicação
 
-O puruṣa presente no corpo é chamado de testemunha, permitidor, sustentador, experimentador, grande Senhor e Eu supremo. Shankara explica esses títulos por meio do Eu supremo. Ramanuja os aplica ao eu individual, superior ao seu corpo, sentidos e mente e governando-os. Suas leituras divergem sobre quem os títulos identificam. [3]
+O puruṣa presente no corpo é chamado de testemunha, permitidor, sustentador, sujeito da experiência, grande Senhor e Eu supremo. Shankara explica esses títulos por meio do Eu supremo. Ramanuja os aplica ao eu individual, superior ao seu corpo, sentidos e mente e governando-os. Suas leituras divergem sobre quem os títulos identificam. [3]
 
 ## 13.24
 

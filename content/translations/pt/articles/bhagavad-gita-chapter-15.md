@@ -13,15 +13,15 @@ textSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9
 sourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026
 ---
 
-Krishna descreve a existência mundana como uma árvore ashvattha invertida e ordena que ela seja cortada com a arma do desapego. Ele explica a relação do eu vivente consigo, seu movimento entre corpos e sua presença no sol, na terra, no alimento e na memória. O capítulo conclui distinguindo o perecível, o imperecível e a Pessoa suprema.
+Krishna descreve a existência mundana como uma árvore ashvattha invertida e ordena que ela seja cortada com a arma do desapego. Ele explica a relação do eu vivente com Krishna, o movimento desse eu entre corpos e a presença de Krishna no sol, na terra, no alimento e na memória. O capítulo conclui distinguindo o perecível, o imperecível e a Pessoa suprema.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–5]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–5]
 
 ## 15.1
 
 ### Significado
 
-O Senhor disse: Fala-se de uma árvore ashvattha imperecível com raízes acima e ramos abaixo, cujas folhas são os hinos védicos. Quem conhece essa árvore conhece os Vedas.
+O Senhor disse: Fala-se de uma árvore ashvattha duradoura com raízes acima e ramos abaixo, cujas folhas são os hinos védicos. Quem conhece essa árvore conhece os Vedas.
 
 ### Explicação
 
@@ -95,7 +95,7 @@ Quando o senhor do corpo adquire um corpo e quando dele parte, leva estes consig
 
 ### Explicação
 
-O eu vivente carrega os sentidos e a mente quando entra em um corpo e quando o deixa. Krishna compara isso ao vento que carrega aromas para longe de suas fontes. O mesmo eu passa entre corpos enquanto conserva essas capacidades. A comparação explica a continuidade do experimentador encarnado através da morte e do renascimento.
+O eu vivente carrega os sentidos e a mente quando entra em um corpo e quando o deixa. Krishna compara isso ao vento que carrega aromas para longe de suas fontes. O mesmo eu passa entre corpos enquanto conserva essas capacidades. A comparação explica a continuidade do sujeito da experiência encarnado através da morte e do renascimento.
 
 ## 15.9
 
@@ -105,7 +105,7 @@ Estabelecendo-se na audição, na visão, no tato, no paladar e no olfato, e tam
 
 ### Explicação
 
-O eu vivente experimenta objetos por meio da audição, da visão, do tato, do paladar e do olfato, servindo também a mente como seu instrumento. Essas são as capacidades que ele extrai da natureza e transporta entre corpos. Suas funções explicam o prazer e a percepção encarnados, enquanto o eu é o experimentador que os utiliza.
+O eu vivente experimenta objetos por meio da audição, da visão, do tato, do paladar e do olfato, servindo também a mente como seu instrumento. Essas são as capacidades que ele extrai da natureza e transporta entre corpos. Suas funções explicam o prazer e a percepção encarnados, enquanto o eu é o sujeito da experiência que os utiliza.
 
 ## 15.10
 
@@ -161,11 +161,11 @@ Krishna torna-se o fogo digestivo dentro dos corpos viventes e digere o alimento
 
 ### Significado
 
-Estou assentado no coração de todos. De mim vêm a memória, o conhecimento e o seu desaparecimento. Somente eu devo ser conhecido por meio de todos os Vedas; sou o autor do Vedanta e o conhecedor dos Vedas.
+Estou assentado no coração de todos. De mim vêm a memória, o conhecimento e o desaparecimento de ambos. Somente eu devo ser conhecido por meio de todos os Vedas; sou o autor do Vedanta e o conhecedor dos Vedas.
 
 ### Explicação
 
-Krishna habita no coração de todos e é a fonte da memória, do conhecimento e de sua perda. Ele também se declara o objeto a ser conhecido por meio de todo Veda, o autor do Vedanta e o conhecedor dos Vedas. O verso atribui a ele tanto a faculdade de conhecer quanto a meta do conhecimento sagrado.
+Krishna habita no coração de todos e é a fonte da memória, do conhecimento e da perda de ambos. Ele também se declara o objeto a ser conhecido por meio de todo Veda, o autor do Vedanta e o conhecedor dos Vedas. O verso atribui a ele tanto a faculdade de conhecer quanto a meta do conhecimento sagrado.
 
 ## 15.16
 
@@ -175,7 +175,7 @@ Há estas duas pessoas no mundo, a perecível e a imperecível. Todos os seres s
 
 ### Explicação
 
-A distinção reúne a existência mutável e um princípio duradouro em dois termos, *kshara* e *akshara*. Sua identificação precisa é debatida. Shankara lê o segundo aqui por meio do poder causal não manifesto, enquanto Ramanuja entende o contraste por meio dos eus ligados e libertados; outros comentaristas enfatizam os corpos mutáveis e o experimentador duradouro. O verso seguinte introduz a pessoa suprema, de modo que esse par serve de base para uma distinção ulterior. [4]
+A distinção reúne a existência mutável e um princípio duradouro em dois termos, *kshara* e *akshara*. Sua identificação precisa é debatida. Shankara lê o segundo aqui por meio do poder causal não manifesto, enquanto Ramanuja entende o contraste por meio dos eus ligados e libertados; outros comentaristas enfatizam os corpos mutáveis e o sujeito da experiência duradouro. O verso seguinte introduz a pessoa suprema, de modo que esse par serve de base para uma distinção ulterior. [4]
 
 ## 15.17
 

@@ -112,7 +112,7 @@ Se Arjuna não consegue manter a mente firmemente fixa em Krishna, deve buscá-l
 
 ### Significado
 
-Se és incapaz até mesmo de praticar desse modo, faz da ação para mim a tua mais alta ocupação. Realizando ações por minha causa, alcançarás a plenitude.
+Se és incapaz até mesmo de praticar desse modo, faz da ação para mim a tua prioridade suprema. Realizando ações por minha causa, alcançarás a plenitude.
 
 ### Explicação
 

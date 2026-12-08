@@ -13,25 +13,25 @@ textSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e
 sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 ---
 
-Krishna distingue a renúncia do abandono dos frutos, explica as causas da ação e classifica o conhecimento, a ação e o agente segundo as gunas. Ele expõe os deveres dos quatro varnas e a consecução de Brahman, e depois ordena a devoção e o refúgio nele. Arjuna declara que obedecerá. Sanjaya encerra afirmando fortuna e vitória onde estão presentes Krishna e Arjuna, o portador do arco.
+Krishna distingue a renúncia do abandono, explica as causas da ação e classifica o conhecimento, a ação e o agente segundo as gunas. Ele expõe os deveres dos quatro varnas e a consecução de Brahman, e depois ordena a devoção e o refúgio nele. Arjuna declara que obedecerá. Sanjaya encerra afirmando fortuna e vitória onde estão presentes Krishna e Arjuna, o portador do arco.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
 
 ## 18.1
 
 ### Significado
 
-Arjuna disse: Hrishikesha de braços poderosos, destruidor de Keshi, desejo conhecer a verdade da renúncia e do abandono dos frutos, cada um distintamente.
+Arjuna disse: Hrishikesha de braços poderosos, destruidor de Keshi, desejo conhecer a verdade da renúncia e do abandono, cada um distintamente.
 
 ### Explicação
 
-Arjuna pede a Krishna que distinga *saṃnyāsa*, renúncia, de *tyāga*, abandono dos frutos. Ele quer o significado de cada um declarado separadamente. A pergunta retorna a uma questão central do diálogo: o que deve ser abandonado quando se busca a libertação por meio do conhecimento, da ação e da devoção.
+Arjuna pede a Krishna que distinga *saṃnyāsa*, renúncia, de *tyāga*, abandono. Ele quer o significado de cada um declarado separadamente. A pergunta retorna a uma questão central do diálogo: o que deve ser abandonado quando se busca a libertação por meio do conhecimento, da ação e da devoção.
 
 ## 18.2
 
 ### Significado
 
-O Senhor disse: Os sábios entendem a renúncia como o abandono das ações empreendidas para obter resultados desejados. Os perspicazes descrevem o abandono dos frutos como a renúncia aos frutos de todas as ações.
+O Senhor bem-aventurado disse: Os sábios entendem a renúncia como o abandono das ações empreendidas para obter resultados desejados. Os perspicazes descrevem o abandono como a renúncia aos frutos de todas as ações.
 
 ### Explicação
 
@@ -51,7 +51,7 @@ Krishna relata duas posições sobre o abandono da ação. Alguns consideram a a
 
 ### Significado
 
-Ouve meu julgamento assentado sobre o abandono, primeiro dos Bharatas. O abandono, tigre entre os homens, foi descrito como tríplice.
+Ouve meu julgamento assentado sobre o abandono, ó principal dos Bharatas. O abandono, tigre entre os homens, foi descrito como tríplice.
 
 ### Explicação
 
@@ -71,7 +71,7 @@ O sacrifício, a doação e a austeridade devem ser praticados, não abandonados
 
 ### Significado
 
-Mesmo essas ações devem ser praticadas abandonando o apego e seus frutos. Este é meu julgamento firme e ponderado, Partha.
+Mesmo essas ações devem ser praticadas abandonando o apego e os frutos dessas ações. Este é meu julgamento firme e ponderado, Partha.
 
 ### Explicação
 
@@ -181,11 +181,11 @@ Depois de nomear cinco causas, Krishna rejeita a visão de que apenas o eu isola
 
 ### Significado
 
-Aquele cuja disposição está livre da reivindicação egoísta e cujo entendimento é imaculado, mesmo matando estas pessoas, nem mata nem fica atado.
+Aquele cuja disposição está livre da reivindicação egocêntrica e cujo entendimento é imaculado, mesmo matando estas pessoas, nem mata nem fica atado.
 
 ### Explicação
 
-Krishna diz que alguém sem reivindicação egoísta e com entendimento imaculado nem mata nem fica atado, mesmo ao matar estas pessoas. Shankara explica isso pela não agência última do eu; Ramanuja explica a agência individual como dependente do Senhor que habita interiormente. A afirmação diz respeito tanto ao ato de matar quanto à ausência de vínculo cármico. [3]
+Krishna diz que alguém sem reivindicação egocêntrica e com entendimento imaculado nem mata nem fica atado, mesmo ao matar estas pessoas. Shankara explica isso pela não agência última do eu; Ramanuja explica a agência individual como dependente do Senhor que habita interiormente. A afirmação diz respeito tanto ao ato de matar quanto à ausência de vínculo cármico. [3]
 
 ## 18.18
 
@@ -235,7 +235,7 @@ O conhecimento que se apega a uma coisa limitada como se fosse o todo, sem razã
 
 ### Explicação
 
-O conhecimento tamásico se fixa em uma única coisa limitada como se ela fosse o todo. Krishna o descreve como desprovido de razão sólida, incapaz de apreender a realidade e restrito em seu alcance. Isso completa os três tipos de conhecimento, passando da realidade indivisa, pelas realidades separadas, até a fixação em um fragmento.
+O conhecimento tamásico se fixa em uma única coisa limitada como se ela fosse o todo. Krishna o descreve como desprovido de razão sólida, sem apreensão da realidade e restrito em seu alcance. Isso completa os três tipos de conhecimento, passando da realidade indivisa, pelas realidades separadas, até a fixação em um fragmento.
 
 ## 18.23
 
@@ -251,11 +251,11 @@ A ação sátvica é o dever prescrito realizado sem apego, atração, aversão 
 
 ### Significado
 
-A ação realizada com muito esforço por alguém que busca objetos desejados, ou que age com autoafirmação egoísta, é chamada de rajásica.
+A ação realizada com muito esforço por alguém que busca objetos desejados, ou que age com autoafirmação egocêntrica, é chamada de rajásica.
 
 ### Explicação
 
-A ação rajásica é realizada por objetos desejados ou por autoafirmação egoísta e envolve grande esforço. Sua execução extenuante está ligada à cobiça ou à afirmação do “eu” pelo agente. Essas características a distinguem da ação prescrita e desapegada de 18.23.
+A ação rajásica é realizada por objetos desejados ou por autoafirmação egocêntrica e envolve grande esforço. Sua execução extenuante está ligada à cobiça ou à afirmação do “eu” pelo agente. Essas características a distinguem da ação prescrita e desapegada de 18.23.
 
 ## 18.25
 
@@ -271,11 +271,11 @@ A ação tamásica é empreendida na ilusão, sem considerar suas consequências
 
 ### Significado
 
-Um agente livre de apego e de jactância egoísta, dotado de perseverança e entusiasmo, e inalterado pelo sucesso ou pelo fracasso é chamado de sátvico.
+Um agente livre de apego e de jactância egocêntrica, dotado de perseverança e entusiasmo, e inalterado pelo sucesso ou pelo fracasso é chamado de sátvico.
 
 ### Explicação
 
-Um agente sátvico está livre de apego e de jactância egoísta, persevera com entusiasmo e permanece inalterado pelo sucesso ou pelo fracasso. Essas qualidades descrevem o executor, seguindo a classificação da ação em 18.23–25. Desapego e equanimidade são afirmados ao lado de perseverança e energia.
+Um agente sátvico está livre de apego e de jactância egocêntrica, persevera com entusiasmo e permanece inalterado pelo sucesso ou pelo fracasso. Essas qualidades descrevem o executor, seguindo a classificação da ação em 18.23–25. Desapego e equanimidade são afirmados ao lado de perseverança e energia.
 
 ## 18.27
 
@@ -291,11 +291,11 @@ Um agente rajásico é apegado, busca o fruto, é ganancioso, nocivo e impuro, e
 
 ### Significado
 
-Um agente desatento, inculto, obstinado, enganador, malicioso, preguiçoso, abatido e que adia interminavelmente é chamado de tamásico.
+Um agente disperso, inculto, obstinado, enganador, malicioso, preguiçoso, abatido e que adia interminavelmente é chamado de tamásico.
 
 ### Explicação
 
-O agente tamásico é desatento, inculto, obstinado, enganador, malicioso, preguiçoso, abatido e inclinado a adiamentos intermináveis. Krishna enumera essas características como marcas do executor. Isso completa a classificação tríplice dos agentes iniciada em 18.26.
+O agente tamásico é disperso, inculto, obstinado, enganador, malicioso, preguiçoso, abatido e inclinado a adiamentos intermináveis. Krishna enumera essas características como marcas do executor. Isso completa a classificação tríplice dos agentes iniciada em 18.26.
 
 ## 18.29
 
@@ -371,7 +371,7 @@ A perseverança tamásica mantém uma pessoa sem discernimento presa ao sono, ao
 
 ### Significado
 
-Agora ouve de mim sobre os três tipos de felicidade, primeiro dos Bharatas: aquela em que alguém passa a se deleitar pela prática e alcança o fim do sofrimento —
+Agora ouve de mim sobre os três tipos de felicidade, ó principal dos Bharatas: aquela em que alguém passa a se deleitar pela prática e alcança o fim do sofrimento —
 
 ### Explicação
 
@@ -401,11 +401,11 @@ A felicidade rajásica surge do contato dos sentidos com seus objetos. Ela é ag
 
 ### Significado
 
-A felicidade que ilude o eu tanto no início quanto em sua continuação, surgindo do sono, da indolência e da desatenção, é chamada de tamásica.
+A felicidade que ilude o eu tanto no início quanto em sua continuação, surgindo do sono, da indolência e da negligência, é chamada de tamásica.
 
 ### Explicação
 
-A felicidade tamásica ilude o eu desde o início e ao longo de sua continuação. Ela surge do sono, da indolência e da desatenção. Krishna completa a classificação distinguindo essa ilusão duradoura dos inícios e resultados mutáveis das felicidades sátvica e rajásica.
+A felicidade tamásica ilude o eu desde o início e ao longo de sua continuação. Ela surge do sono, da indolência e da negligência. Krishna completa a classificação distinguindo essa ilusão duradoura dos inícios e resultados mutáveis das felicidades sátvica e rajásica.
 
 ## 18.40
 
@@ -431,11 +431,11 @@ Krishna nomeia brâmanes, xátrias, vaixás e shudras e diz que seus deveres sã
 
 ### Significado
 
-Calma, controle dos sentidos, austeridade, pureza, paciência, retidão, conhecimento, entendimento realizado e confiança no ensinamento sagrado são o trabalho do brâmane nascido da natureza.
+Calma, controle dos sentidos, austeridade, pureza, paciência, franqueza, conhecimento, entendimento realizado e confiança no ensinamento sagrado são o trabalho do brâmane nascido da natureza.
 
 ### Explicação
 
-O trabalho do brâmane compreende calma, controle dos sentidos, austeridade, pureza, paciência, retidão, conhecimento, entendimento realizado e fé no ensinamento sagrado. Krishna descreve essas qualidades como nascidas da natureza do brâmane. *Jñāna* e *vijñāna* distinguem o conhecimento do entendimento realizado; *āstikya* nomeia a afirmação do ensinamento sagrado.
+O trabalho do brâmane compreende calma, controle dos sentidos, austeridade, pureza, paciência, franqueza, conhecimento, entendimento realizado e fé no ensinamento sagrado. Krishna descreve essas qualidades como nascidas da natureza do brâmane. *Jñāna* e *vijñāna* distinguem o conhecimento do entendimento realizado; *āstikya* nomeia a afirmação do ensinamento sagrado.
 
 ## 18.43
 
@@ -451,11 +451,11 @@ O trabalho do xátria inclui coragem, vigor, perseverança, capacidade, recusa e
 
 ### Significado
 
-Agricultura, criação de gado e comércio são o trabalho do vaixá nascido da natureza. O trabalho que consiste em serviço é igualmente o trabalho do shudra nascido da natureza.
+Agricultura, cuidado do gado bovino e comércio são o trabalho do vaixá nascido da natureza. O trabalho que consiste em serviço é igualmente o trabalho do shudra nascido da natureza.
 
 ### Explicação
 
-Krishna atribui a agricultura, o cuidado do gado e o comércio ao vaixá, e o trabalho que consiste em serviço ao shudra. Ambos são descritos como nascidos de suas respectivas naturezas. Isso completa a exposição do trabalho dos quatro varnas introduzida em 18.41.
+Krishna atribui a agricultura, o cuidado do gado bovino e o comércio ao vaixá, e o trabalho que consiste em serviço ao shudra. Ambos são descritos como nascidos de suas respectivas naturezas. Isso completa a exposição do trabalho dos quatro varnas introduzida em 18.41.
 
 ## 18.45
 
@@ -481,7 +481,7 @@ Alcança-se a realização adorando, por meio do próprio trabalho, o ser do qua
 
 ### Significado
 
-O próprio dharma, embora realizado imperfeitamente, é melhor que o de outrem bem realizado. Fazendo o trabalho determinado pela própria natureza, não se incorre em erro.
+O próprio dharma, embora realizado imperfeitamente, é melhor que o de outrem bem realizado. Fazendo o trabalho determinado pela própria natureza, não se incorre em falta.
 
 ### Explicação
 
@@ -531,11 +531,11 @@ O praticante tem o entendimento purificado, governa a si mesmo pela perseveranç
 
 ### Significado
 
-— frequentando a solidão, comendo moderadamente, governando a fala, o corpo e a mente, sempre atento ao yoga da meditação e assumindo firmemente o desapego —
+— frequentando a solidão, comendo pouco, governando a fala, o corpo e a mente, sempre atento ao yoga da meditação e assumindo firmemente o desapego —
 
 ### Explicação
 
-O praticante vive na solidão, come moderadamente, contém a fala, o corpo e a mente, permanece dedicado à meditação e assume o desapego. Essas são as condições de vida e prática acrescentadas à descrição iniciada em 18.51. Elas continuam a exposição de como se tornar apto para o estabelecimento em Brahman.
+O praticante vive na solidão, come pouco, contém a fala, o corpo e a mente, permanece dedicado à meditação e assume o desapego. Essas são as condições de vida e prática acrescentadas à descrição iniciada em 18.51. Elas continuam a exposição de como se tornar apto para o estabelecimento em Brahman.
 
 ## 18.53
 
@@ -561,7 +561,7 @@ Aquele que está estabelecido em Brahman é sereno, não se entristece nem desej
 
 ### Significado
 
-Pela devoção, conhece-me verdadeiramente — quem eu sou e quão grande eu sou. Então, conhecendo-me em verdade, entra em mim em seguida.
+Pela devoção, a pessoa me conhece verdadeiramente — quem eu sou e quão grande eu sou. Então, conhecendo-me em verdade, entra em mim em seguida.
 
 ### Explicação
 
@@ -595,7 +595,7 @@ Com tua atenção em mim, atravessarás todas as dificuldades pela minha graça.
 
 ### Explicação
 
-Krishna promete que, com a mente fixa nele, Arjuna atravessará todas as dificuldades pela sua graça. Também adverte que a recusa em ouvir por egoísmo trará ruína. O verso declara ambos os desfechos: libertação pela devoção e graça, e destruição pela recusa egoísta.
+Krishna promete que, com a mente fixa nele, Arjuna atravessará todas as dificuldades pela sua graça. Também adverte que a recusa em ouvir por egoísmo trará ruína. O verso declara ambos os desfechos: libertação pela devoção e graça, e destruição pela recusa egocêntrica.
 
 ## 18.59
 
@@ -605,7 +605,7 @@ Se, apoiando-te no egoísmo, pensas: “Não lutarei”, essa tua resolução é
 
 ### Explicação
 
-Krishna chama de vã a resolução egoísta “Não lutarei”. A natureza de Arjuna o impelirá a agir. A recusa declarada em 2.9 é assim respondida diretamente: Krishna diz que a própria natureza de Arjuna superará essa decisão.
+Krishna chama de vã a resolução egocêntrica “Não lutarei”. A natureza de Arjuna o impelirá a agir. A recusa declarada em 2.9 é assim respondida diretamente: Krishna diz que a própria natureza de Arjuna superará essa decisão.
 
 ## 18.60
 
@@ -631,11 +631,11 @@ O Senhor habita no coração de cada ser e faz os seres girarem por meio de sua 
 
 ### Significado
 
-Toma refúgio somente nele com todo o teu ser, descendente de Bharata. Pela graça dele, alcançarás a paz suprema e o estado permanente.
+Toma refúgio somente nele com todo o teu ser, descendente de Bharata. Pela graça dele, alcançarás a paz suprema e o estado duradouro.
 
 ### Explicação
 
-Arjuna é instruído a tomar refúgio no Senhor que habita interiormente com todo o seu ser. Pela graça do Senhor, alcançará a paz suprema e o estado permanente. A instrução segue 18.61, onde o Senhor é descrito como habitando em todos os corações e dirigindo os seres por meio de sua maya.
+Arjuna é instruído a tomar refúgio no Senhor que habita interiormente com todo o seu ser. Pela graça do Senhor, alcançará a paz suprema e o estado duradouro. A instrução segue 18.61, onde o Senhor é descrito como habitando em todos os corações e dirigindo os seres por meio de sua maya.
 
 ## 18.63
 
@@ -671,7 +671,7 @@ Krishna ordena a Arjuna que mantenha a mente nele, torne-se seu devoto, adore-o 
 
 ### Significado
 
-Abandonando todos os dharmas, toma refúgio somente em mim. Eu te libertarei de todo mal; não te entristeças.
+Abandonando todos os dharmas, toma refúgio somente em mim. Eu te libertarei de todos os pecados; não te entristeças.
 
 ### Explicação
 
@@ -681,7 +681,7 @@ Krishna ordena o abandono de todos os dharmas e o refúgio somente nele, promete
 
 ### Significado
 
-Este ensinamento jamais deve ser dado a quem não tem austeridade nem devoção, a quem não quer ouvir, ou a quem encontra defeito em mim.
+Este ensinamento jamais deve ser dado a quem não tem austeridade, a quem não tem devoção, a quem não quer ouvir, ou a quem encontra defeito em mim.
 
 ### Explicação
 
@@ -701,11 +701,11 @@ Quem explica este segredo supremo entre os devotos de Krishna, com devoção sup
 
 ### Significado
 
-Ninguém entre os seres humanos me presta serviço mais caro do que essa pessoa, e ninguém na terra me será mais caro.
+Ninguém entre os seres humanos me presta um serviço que me seja mais querido do que o que essa pessoa me presta, e ninguém na terra me será mais caro.
 
 ### Explicação
 
-Krishna diz que nenhuma pessoa lhe presta serviço mais caro do que o mestre descrito em 18.68, e que ninguém na terra lhe será mais caro. O ato louvado é explicar este segredo supremo entre seus devotos com devoção.
+Krishna diz que nenhuma pessoa lhe presta um serviço mais querido do que o prestado pelo mestre descrito em 18.68, e que ninguém na terra lhe será mais caro. O ato louvado é explicar este segredo supremo entre seus devotos com devoção.
 
 ## 18.70
 

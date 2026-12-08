@@ -15,7 +15,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna descreve como sattva, rajas e tamas surgem da natureza e prendem o eu encarnado imperecível. Ele distingue seus efeitos na conduta, no conhecimento e no renascimento, e depois explica a libertação em relação às gunas. Arjuna pergunta como reconhecer alguém que foi além delas. Krishna responde com as qualidades dessa pessoa e com a devoção inabalável a ele.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
 
 ## 14.1
 
@@ -261,7 +261,7 @@ A pessoa está estabelecida no eu e permanece igual no prazer e na dor. Terra, p
 
 ### Significado
 
-Aquele que é igual na honra e na desonra, igual para com os lados do amigo e do inimigo, e renunciou a todos os empreendimentos movidos pelo eu é dito ter ido além das qualidades.
+Aquele que é igual na honra e na desonra, igual para com os lados do amigo e do inimigo, e renunciou a todos os empreendimentos de iniciativa própria é dito ter ido além das qualidades.
 
 ### Explicação
 

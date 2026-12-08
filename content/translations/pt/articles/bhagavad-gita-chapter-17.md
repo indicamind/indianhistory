@@ -15,7 +15,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna pergunta sobre a fé daqueles que adoram sem seguir as regras das escrituras. Krishna descreve três tipos de fé e classifica a adoração, os alimentos, o sacrifício, a austeridade e a doação segundo sattva, rajas e tamas. O capítulo conclui com Om Tat Sat e com a declaração de que o sacrifício, as dádivas e as austeridades realizados sem fé são asat e não produzem fruto algum nem aqui nem no além.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
 
 ## 17.1
 
@@ -61,11 +61,11 @@ As pessoas sáttvicas adoram os deuses. As rajásicas adoram yakshas e rakshasas
 
 ### Significado
 
-Aquelas pessoas que praticam austeridades terríveis não prescritas pelas escrituras, unidas à pretensão e ao ego, e impelidas pela força do desejo e do apego—
+Aquelas pessoas que praticam austeridades terríveis não prescritas pelas escrituras, unidas ao fingimento e ao ego, e impelidas pela força do desejo e do apego—
 
 ### Explicação
 
-As austeridades condenadas são práticas terríveis não prescritas pelas escrituras. Aqueles que as realizam são movidos pela pretensão, pelo ego, pelo desejo e pelo apego. Krishna identifica seus motivos antes de descrever seus efeitos corporais no verso seguinte. Essas práticas distinguem-se das austeridades corporais, verbais e mentais definidas em seguida como disciplina apropriada.
+As austeridades condenadas são práticas terríveis não prescritas pelas escrituras. Aqueles que as realizam são movidos pelo fingimento, pelo ego, pelo desejo e pelo apego. Krishna identifica seus motivos antes de descrever seus efeitos corporais no verso seguinte. Essas práticas distinguem-se das austeridades corporais, verbais e mentais definidas em seguida como disciplina apropriada.
 
 ## 17.6
 
@@ -75,7 +75,7 @@ Atormentando insensatamente o conjunto dos elementos dentro do corpo, e também 
 
 ### Explicação
 
-Tais praticantes atormentam o conjunto dos elementos do corpo e o próprio Krishna que nele habita. Ele os chama de insensatos e possuidores de uma determinação asúrica. A condenação diz respeito tanto à austeridade não autorizada quanto ao dano causado ao corpo e ao Senhor que nele habita. Ela segue-se ao relato da pretensão, do ego e do desejo que motivam suas práticas.
+Tais praticantes atormentam o conjunto dos elementos do corpo e o próprio Krishna que nele habita. Ele os chama de insensatos e possuidores de uma determinação asúrica. A condenação diz respeito tanto à austeridade não autorizada quanto ao dano causado ao corpo e ao Senhor que nele habita. Ela segue-se ao relato do fingimento, do ego e do desejo que motivam suas práticas.
 
 ## 17.7
 
@@ -135,7 +135,7 @@ Mas um sacrifício oferecido tendo em vista sua recompensa, ou por motivo de ost
 
 ### Explicação
 
-Um sacrifício realizado por sua recompensa ou por ostentação é rajásico. O sacrificador busca um resultado ou uma oportunidade para proclamar posição religiosa. Krishna distingue esse motivo da determinação sáttvica de sacrificar porque o ato deve ser feito. O desejo por seu fruto e a pretensão determinam a classificação rajásica.
+Um sacrifício realizado por sua recompensa ou por ostentação é rajásico. O sacrificador busca um resultado ou uma oportunidade para proclamar posição religiosa. Krishna distingue esse motivo da determinação sáttvica de sacrificar porque o ato deve ser feito. O desejo por seu fruto e o fingimento determinam a classificação rajásica.
 
 ## 17.13
 
@@ -151,11 +151,11 @@ Um sacrifício tamásico carece do procedimento prescrito, da distribuição de 
 
 ### Significado
 
-Honrar os deuses, os nascidos duas vezes, os mestres e os sábios; pureza, retidão, brahmacharya e não-violência — essas são chamadas austeridade do corpo.
+Honrar os deuses, os nascidos duas vezes, os mestres e os sábios; pureza, franqueza, brahmacharya e não-violência — essas são chamadas austeridade do corpo.
 
 ### Explicação
 
-A austeridade corporal inclui honrar os deuses, os nascidos duas vezes, os mestres e os sábios. “Nascidos duas vezes” designa as classes Brâmane, Kshatriya e Vaishya habilitadas à iniciação védica. Pureza, retidão, *brahmacharya* ou continência sexual, e não-violência completam a lista. Krishna define assim a disciplina corporal por meio da adoração, do respeito, da limpeza e do autocontrole, antes de passar às disciplinas da fala e da mente.
+A austeridade corporal inclui honrar os deuses, os nascidos duas vezes, os mestres e os sábios. “Nascidos duas vezes” designa as classes Brâmane, Kshatriya e Vaishya habilitadas à iniciação védica. Pureza, franqueza, *brahmacharya* ou continência sexual, e não-violência completam a lista. Krishna define assim a disciplina corporal por meio da adoração, do respeito, da limpeza e do autocontrole, antes de passar às disciplinas da fala e da mente.
 
 ## 17.15
 
@@ -191,11 +191,11 @@ As três austeridades do corpo, da fala e da mente são sáttvicas quando pessoa
 
 ### Significado
 
-A austeridade praticada para obter reconhecimento, honra e reverência, e com pretensão, é declarada aqui como rajásica: ela é instável e impermanente.
+A austeridade praticada para obter reconhecimento, honra e reverência, e com fingimento, é declarada aqui como rajásica: ela é instável e impermanente.
 
 ### Explicação
 
-A austeridade praticada para obter reconhecimento, honra ou reverência, ou realizada com pretensão, é rajásica. Krishna a chama de instável e impermanente. A recompensa pretendida é a estima dos outros, em contraste com a ausência de busca por recompensa na austeridade sáttvica. A classificação baseia-se nesses motivos e na ostentação por meio da qual a austeridade é realizada.
+A austeridade praticada para obter reconhecimento, honra ou reverência, ou realizada com fingimento, é rajásica. Krishna a chama de instável e impermanente. A recompensa pretendida é a estima dos outros, em contraste com a ausência de busca por recompensa na austeridade sáttvica. A classificação baseia-se nesses motivos e na ostentação por meio da qual a austeridade é realizada.
 
 ## 17.19
 
@@ -211,11 +211,11 @@ A austeridade tamásica é realizada com obstinação iludida, tormento de si me
 
 ### Significado
 
-Uma dádiva dada com o pensamento “ela deve ser dada”, a alguém de quem não se espera retribuição, no lugar e no tempo apropriados e a um recipiente digno, é considerada sáttvica.
+Uma dádiva dada com o pensamento “ela deve ser dada”, a alguém de quem não se espera retribuição, no lugar e no tempo apropriados e a um destinatário digno, é considerada sáttvica.
 
 ### Explicação
 
-Uma dádiva sáttvica é dada porque deve ser dada, sem expectativa de retribuição. Ela também deve ser feita no lugar e no tempo apropriados e a um recipiente digno. O termo *patra* designa um recipiente adequado ou qualificado. Krishna exige a ocasião e o recipiente apropriados, bem como a liberdade da expectativa de retorno.
+Uma dádiva sáttvica é dada porque deve ser dada, sem expectativa de retribuição. Ela também deve ser feita no lugar e no tempo apropriados e a um destinatário digno. O termo *patra* designa um destinatário adequado ou qualificado. Krishna exige a ocasião e o destinatário apropriados, bem como a liberdade da expectativa de retorno.
 
 ## 17.21
 
@@ -231,11 +231,11 @@ Uma dádiva rajásica é feita visando retribuição, por uma recompensa esperad
 
 ### Significado
 
-Uma dádiva dada em lugar e tempo impróprios, a recipientes inadequados, sem respeito e com desprezo, é declarada tamásica.
+Uma dádiva dada em lugar e tempo impróprios, a destinatários inadequados, sem respeito e com desprezo, é declarada tamásica.
 
 ### Explicação
 
-Uma dádiva é tamásica quando feita em lugar ou tempo impróprios, a recipientes inaptos, sem respeito e com desprezo. A aptidão do recipiente e da ocasião são exigências da classificação, assim como a maneira de dar. Krishna inclui o desrespeito e o desprezo juntamente com essas falhas ao distinguir as dádivas tamásicas das sáttvicas e rajásicas.
+Uma dádiva é tamásica quando feita em lugar ou tempo impróprios, a destinatários inaptos, sem respeito e com desprezo. A aptidão do destinatário e da ocasião são exigências da classificação, assim como a maneira de dar. Krishna inclui o desrespeito e o desprezo juntamente com essas falhas ao distinguir as dádivas tamásicas das sáttvicas e rajásicas.
 
 ## 17.23
 

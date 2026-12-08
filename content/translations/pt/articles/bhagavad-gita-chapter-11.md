@@ -35,7 +35,7 @@ Pois ouvi de ti em detalhe sobre o surgir e o desaparecer dos seres, ó tu de ol
 
 ### Explicação
 
-Os dois assuntos pertencem um ao outro: os seres surgem e desaparecem, enquanto a grandeza divina da qual dependem é descrita como imperecível. Os capítulos 7–10 explicaram essa relação por meio da natureza, dos ciclos cósmicos e de manifestações particulares. Arjuna recorda essa preparação em vez de pedir um espetáculo desconexo. O tratamento afetuoso “de olhos de lótus” também preserva a relação pessoal da qual emerge seu pedido de uma visão universal.
+Os dois assuntos estão interligados: os seres surgem e desaparecem, enquanto a grandeza divina da qual dependem é descrita como imperecível. Os capítulos 7–10 explicaram essa relação por meio da natureza, dos ciclos cósmicos e de manifestações particulares. Arjuna recorda essa preparação em vez de pedir um espetáculo desconexo. O tratamento afetuoso “de olhos de lótus” também preserva a relação pessoal da qual emerge seu pedido de uma visão universal.
 
 ## 11.3
 
@@ -225,7 +225,7 @@ Estas hostes de deuses estão entrando em ti. Alguns, temerosos, louvam-te com a
 
 ### Explicação
 
-Diferentes seres respondem por meio da entrada, do temor, da prece e do louvor. O clamor *svasti* invoca bem-estar, dando à cena cósmica uma voz cerimonial mesmo quando a ansiedade se espalha por ela. Seres aperfeiçoados, *siddhas*, postam-se ao lado dos grandes sábios, não apenas observadores humanos ordinários. Suas reações mostram que a dificuldade de Arjuna faz parte do efeito mais amplo da visão: as próprias hostes divinas encontram a forma universal com uma mistura de reverência e apreensão.
+Diferentes seres respondem por meio da entrada, do temor, da prece e do louvor. O clamor *svasti* invoca bem-estar, dando à cena cósmica uma voz cerimonial mesmo quando a ansiedade se espalha por ela. Seres aperfeiçoados, *siddhas*, postam-se ao lado dos grandes sábios; os observadores não são apenas seres humanos ordinários. Suas reações mostram que a dificuldade de Arjuna faz parte do efeito mais amplo da visão: as próprias hostes divinas encontram a forma universal com uma mistura de reverência e apreensão.
 
 ## 11.22
 
@@ -331,11 +331,11 @@ A pergunta de Arjuna diz respeito à identidade por meio da ação: o que está 
 
 ### Significado
 
-O Senhor bem-aventurado disse: Eu sou o Tempo, crescido poderoso, destruidor dos mundos, empenhado aqui em levar os mundos ao fim. Mesmo sem ti, todos estes guerreiros postados nas fileiras opostas deixarão de existir.
+O Senhor bem-aventurado disse: Eu sou o Tempo, que se tornou poderoso, destruidor dos mundos, empenhado aqui em levar os mundos ao fim. Mesmo sem ti, todos estes guerreiros postados nas fileiras opostas deixarão de existir.
 
 ### Explicação
 
-Krishna identifica-se como Kāla, o Tempo, crescido poderoso e destruidor de mundos. Diz que seu empreendimento presente é a destruição deles. Todos os guerreiros nas fileiras opostas deixarão de existir mesmo sem a ação de Arjuna. Isso responde à pergunta sobre o propósito da forma terrível e precede a ordem de que Arjuna se levante e tome parte na matança já realizada por Krishna.
+Krishna identifica-se como Kāla, o Tempo, que se tornou poderoso e é destruidor de mundos. Diz que seu empreendimento presente é a destruição deles. Todos os guerreiros nas fileiras opostas deixarão de existir mesmo sem a ação de Arjuna. Isso responde à pergunta sobre o propósito da forma terrível e precede a ordem de que Arjuna se levante e tome parte na matança já realizada por Krishna.
 
 ## 11.33
 
@@ -371,21 +371,21 @@ Arjuna treme depois de ouvir a declaração e a ordem de Krishna. Inclina-se rep
 
 ### Significado
 
-Arjuna disse: É justo, Hrishikesha, que o mundo se deleite em teu louvor e se torne devoto, que Rakshasas aterrorizados fujam em toda direção e que todas as hostes de seres aperfeiçoados se inclinem diante de ti.
+Arjuna disse: É apropriado, Hrishikesha, que o mundo se deleite em teu louvor e se torne devoto, que Rakshasas aterrorizados fujam em toda direção e que todas as hostes de seres aperfeiçoados se inclinem diante de ti.
 
 ### Explicação
 
-Arjuna diz que o deleite e a devoção do mundo são respostas justas ao louvor de Krishna. Rakshasas fogem dele em terror, enquanto as hostes de seres aperfeiçoados se inclinam. Essas respostas são apresentadas juntas como adequadas à sua grandeza. Hrishikesha, o nome usado no tratamento, descreve Krishna como Senhor dos sentidos. Arjuna continua declarando por que todos os seres devem inclinar-se diante dele.
+Arjuna diz que o deleite e a devoção do mundo são respostas apropriadas ao louvor de Krishna. Rakshasas fogem dele em terror, enquanto as hostes de seres aperfeiçoados se inclinam. Essas respostas são apresentadas juntas como adequadas à sua grandeza. Hrishikesha, o nome usado no tratamento, descreve Krishna como Senhor dos sentidos. Arjuna continua declarando por que todos os seres devem inclinar-se diante dele.
 
 ## 11.37
 
 ### Significado
 
-Por que não se inclinariam diante de ti, grande si mesmo, maior até que Brahma e o primeiro criador? Infinito Senhor dos deuses, morada do universo, tu és o imperecível, ser e não-ser, e o que está além deles.
+Por que não se inclinariam diante de ti, grande si mesmo, que és maior até que Brahma e és o primeiro criador? Infinito Senhor dos deuses, morada do universo, tu és o imperecível, ser e não-ser, e o que está além deles.
 
 ### Explicação
 
-Arjuna diz que Krishna é maior que Brahma e o primeiro criador, de modo que todos os seres têm razão para inclinar-se diante dele. Chama-o infinito, Senhor dos deuses e morada do universo. Krishna é identificado como o imperecível, como *sat* e *asat* — ser e não-ser — e como o que jaz além de ambos. O louvor afirma sua prioridade em relação ao criador e sua transcendência em relação a esses termos emparelhados.
+Arjuna diz que Krishna é maior que Brahma e é ele próprio o primeiro criador, de modo que todos os seres têm razão para inclinar-se diante dele. Chama-o infinito, Senhor dos deuses e morada do universo. Krishna é identificado como o imperecível, como *sat* e *asat* — ser e não-ser — e como o que jaz além de ambos. O louvor afirma sua prioridade em relação ao criador e sua transcendência em relação a esses termos emparelhados.
 
 ## 11.38
 
@@ -481,11 +481,11 @@ Arjuna pede a Krishna que tome a forma de quatro braços portando coroa, maça e
 
 ### Significado
 
-O Senhor bem-aventurado disse: Por favor para contigo, Arjuna, mostrei-te por meio do meu próprio yoga esta forma suprema, radiante, universal, infinita e primordial, que ninguém além de ti viu antes.
+O Senhor bem-aventurado disse: Por benevolência para contigo, Arjuna, mostrei-te por meio do meu próprio yoga esta forma suprema, radiante, universal, infinita e primordial, que ninguém além de ti viu antes.
 
 ### Explicação
 
-Krishna diz que mostrou a forma suprema por favor para com Arjuna e por meio de seu próprio yoga. Nomeia-a radiante, universal, infinita e primordial. Ninguém além de Arjuna a viu antes. O verso atribui a revelação ao poder e à graça de Krishna e estabelece a posição excepcional de seu destinatário.
+Krishna diz que mostrou a forma suprema por benevolência para com Arjuna e por meio de seu próprio yoga. Nomeia-a radiante, universal, infinita e primordial. Ninguém além de Arjuna a viu antes. O verso atribui a revelação ao poder e à graça de Krishna e estabelece a posição excepcional de seu destinatário.
 
 ## 11.48
 
@@ -495,13 +495,13 @@ Nem pelo estudo védico e pelo sacrifício, nem por dádivas, ritos ou austerida
 
 ### Explicação
 
-O saber védico, o sacrifício, as dádivas, os ritos e as austeridades severas não podem produzir a visão desta forma que Arjuna recebeu. Krishna diz que ninguém mais no mundo humano pode vê-lo dessa maneira por meio dessas práticas. A afirmação continua sua declaração de que a visão foi dada a Arjuna por favor e por seu próprio yoga.
+O saber védico, o sacrifício, as dádivas, os ritos e as austeridades severas não podem produzir a visão desta forma que Arjuna recebeu. Krishna diz que ninguém mais no mundo humano pode vê-lo dessa maneira por meio dessas práticas. A afirmação continua sua declaração de que a visão foi dada a Arjuna por benevolência e por seu próprio yoga.
 
 ## 11.49
 
 ### Significado
 
-Não fiques aflito nem perturbado ao ver esta minha forma terrível. Livre de temor e com o coração alegre, contempla novamente aquela mesma forma minha.
+Não fiques aflito nem confuso ao ver esta minha forma terrível. Livre de temor e com o coração alegre, contempla novamente aquela mesma forma minha.
 
 ### Explicação
 

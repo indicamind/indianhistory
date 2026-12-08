@@ -15,27 +15,27 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna distingue as qualidades divinas das asúricas, dizendo que as divinas conduzem à libertação e as asúricas ao cativeiro. Ele descreve as crenças, os desejos e as ações das pessoas asúricas, sua queda no inferno e seus nascimentos repetidos em ventres asúricos. O capítulo termina nomeando o desejo, a ira e a ganância como portas do inferno e tornando a escritura a autoridade para o que deve e não deve ser feito.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–2]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–2]
 
 ## 16.1
 
 ### Significado
 
-O Senhor disse: Destemor, pureza da disposição interior, firmeza no yoga do conhecimento, generosidade, autocontrole, sacrifício, estudo sagrado, austeridade e retidão—
+O Senhor disse: Destemor, pureza da disposição interior, firmeza no yoga do conhecimento, generosidade, autocontrole, sacrifício, estudo sagrado, austeridade e franqueza—
 
 ### Explicação
 
-As primeiras qualidades da dotação divina são o destemor, a pureza da disposição interior e a firmeza no conhecimento e no yoga. Krishna nomeia então a dádiva, o controle dos sentidos, o sacrifício, o estudo sagrado, a austeridade e a retidão. Essas são as qualidades dos que nascem com a dotação divina, cujo resultado é a libertação. A lista continua nos dois versos seguintes.
+As primeiras qualidades da dotação divina são o destemor, a pureza da disposição interior e a firmeza no conhecimento e no yoga. Krishna nomeia então a dádiva, o controle dos sentidos, o sacrifício, o estudo sagrado, a austeridade e a franqueza. Essas são as qualidades dos que nascem com a dotação divina, cujo resultado é a libertação. A lista continua nos dois versos seguintes.
 
 ## 16.2
 
 ### Significado
 
-Não violência, veracidade, ausência de ira, renúncia, paz, ausência de maledicência maliciosa, compaixão pelos seres, ausência de ganância, mansidão, pudor e ausência de frivolidade inquieta—
+Não violência, veracidade, ausência de ira, renúncia, paz, ausência de busca maliciosa de faltas, compaixão pelos seres, ausência de ganância, mansidão, pudor e ausência de frivolidade inquieta—
 
 ### Explicação
 
-As qualidades divinas incluem a não violência, a veracidade, a ausência de ira, a renúncia e a paz. Krishna acrescenta a ausência de maledicência maliciosa, a compaixão pelos seres, a ausência de ganância, a mansidão, o pudor e a ausência de frivolidade inquieta. O pudor aqui é o freio contra uma conduta desonrosa. A lista descreve tanto as disposições quanto a conduta pertencentes à dotação divina.
+As qualidades divinas incluem a não violência, a veracidade, a ausência de ira, a renúncia e a paz. Krishna acrescenta a ausência de busca maliciosa de faltas, a compaixão pelos seres, a ausência de ganância, a mansidão, o pudor e a ausência de frivolidade inquieta. O pudor aqui é o freio contra uma conduta desonrosa. A lista descreve tanto as disposições quanto a conduta pertencentes à dotação divina.
 
 ## 16.3
 
@@ -141,11 +141,11 @@ Centenas de expectativas os prendem como laços. Dedicados ao desejo e à ira, a
 
 ### Significado
 
-“Hoje ganhei isto; obterei aquele desejo. Esta riqueza é minha, e mais será minha novamente.”
+“Hoje ganhei isto; realizarei aquele desejo. Esta riqueza é minha, e mais será minha novamente.”
 
 ### Explicação
 
-A fala citada expressa posse e aquisição planejada: isto foi ganho, outro desejo será obtido e a riqueza presente crescerá. Krishna apresenta as próprias afirmações da pessoa asúrica na primeira pessoa. Essas jactâncias ilustram as muitas expectativas e a busca de riqueza para o gozo descritas no verso anterior.
+A fala citada expressa posse e aquisição planejada: isto foi ganho, outro desejo será satisfeito e a riqueza presente crescerá. Krishna apresenta as próprias afirmações da pessoa asúrica na primeira pessoa. Essas jactâncias ilustram as muitas expectativas e a busca de riqueza para o gozo descritas no verso anterior.
 
 ## 16.14
 
@@ -211,11 +211,11 @@ Krishna declara que lança repetidamente essas pessoas cheias de ódio, cruéis 
 
 ### Significado
 
-Entrando em nascimentos asúricos, iludidos nascimento após nascimento, não conseguem alcançar-me, filho de Kunti, e depois vão para uma condição ainda mais baixa.
+Entrando em nascimentos asúricos, iludidos nascimento após nascimento, não me alcançam, filho de Kunti, e depois vão para uma condição ainda mais baixa.
 
 ### Explicação
 
-Tendo entrado em ventres asúricos, permanecem iludidos nascimento após nascimento. Não conseguem alcançar Krishna e descem a uma condição ainda mais baixa. O verso continua o castigo anunciado no anterior: o nascimento asúrico repetido não põe fim à ilusão deles, mas é seguido por maior degradação e fracasso contínuo em alcançar o Senhor.
+Tendo entrado em ventres asúricos, permanecem iludidos nascimento após nascimento. Não alcançam Krishna e descem a uma condição ainda mais baixa. O verso continua o castigo anunciado no anterior: o nascimento asúrico repetido não põe fim à ilusão deles, mas é seguido por maior degradação e fracasso contínuo em alcançar o Senhor.
 
 ## 16.21
 
@@ -255,7 +255,7 @@ Portanto, que a escritura seja tua autoridade para determinar o que deve e o que
 
 ### Explicação
 
-A escritura é a autoridade para determinar o que deve e o que não deve ser feito. Krishna instrui Arjuna a conhecer a ação prescrita pela escritura e realizá-la. O capítulo encerra-se, portanto, com uma regra direta para a conduta, respondendo à incapacidade asúrica de distinguir a ação da contenção. A próxima pergunta de Arjuna diz respeito à adoração realizada com fé, mas sem seguir as diretrizes das escrituras.
+A escritura é a autoridade para determinar o que deve e o que não deve ser feito. Krishna instrui Arjuna a conhecer a ação prescrita pela escritura e realizá-la. O capítulo encerra-se, portanto, com uma regra direta para a conduta, respondendo à falha asúrica em distinguir a ação da contenção. A próxima pergunta de Arjuna diz respeito à adoração realizada com fé, mas sem seguir as diretrizes das escrituras.
 
 ## Fontes
 

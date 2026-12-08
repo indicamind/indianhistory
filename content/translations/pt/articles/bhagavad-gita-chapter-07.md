@@ -15,7 +15,7 @@ sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 
 Krishna explica suas naturezas inferior e superior e se identifica como a fonte e o sustentáculo do mundo. Descreve como os gunas e maya obscurecem o conhecimento dele, distingue os que o recusam daqueles que o buscam e trata da adoração a outros deuses. O capítulo termina com o conhecimento de Brahman, da ação e de Krishna na hora da morte.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** acompanha as afirmações, os termos e o argumento do verso. Interpretações tradicionais nomeadas são distinguidas quando divergem. [1–2]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** acompanha as afirmações, os termos e o argumento do verso. Interpretações tradicionais nomeadas são distinguidas quando divergem. [1–2]
 
 ## 7.1
 
@@ -285,7 +285,7 @@ Pela ilusão dos opostos, nascida do desejo e da aversão, todos os seres entram
 
 ### Explicação
 
-O desejo e a aversão produzem a ilusão dos opostos. Por essa ilusão, todos os seres caem em confusão quando vêm à existência. Prazer e dor, e o que é desejado e rejeitado, dividem sua experiência. Krishna situa essa ilusão no início da vida encarnada; o próximo verso descreve aqueles cuja ação meritória e ausência de erro lhes permitem escapar dela.
+O desejo e a aversão produzem a ilusão dos opostos. Por essa ilusão, todos os seres caem em confusão quando vêm à existência. Prazer e dor, e o que é desejado e aquilo de que não se gosta, dividem sua experiência. Krishna situa essa ilusão no início da vida encarnada; o próximo verso descreve aqueles cuja ação meritória e libertação das más ações lhes permitem escapar dela.
 
 ## 7.28
 

@@ -15,7 +15,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna pergunta se é melhor a renúncia ou o yoga da ação. Krishna elogia ambos, mas chama o karma-yoga de superior e, em seguida, explica a renúncia, a não autoria e a libertação em relação aos frutos da ação. O capítulo descreve a visão igualitária, o abandono do deleite nos prazeres sensoriais e a libertação em Brahman. Termina com Krishna identificando-se como o desfrutador do sacrifício e da austeridade, Senhor de todos os mundos e amigo de todos os seres.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais nomeadas são distinguidas quando divergem. [1–2]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** segue as afirmações, os termos e a argumentação do verso. As interpretações tradicionais nomeadas são distinguidas quando divergem. [1–2]
 
 ## 5.1
 
@@ -245,7 +245,7 @@ Quem consegue suportar, aqui e antes de deixar o corpo, o ímpeto que surge do d
 
 ### Explicação
 
-A força do desejo e da raiva deve ser suportada aqui, antes que o corpo seja deixado na morte. A pessoa que sustenta essa força é chamada de yogin e de pessoa feliz. Krishna situa o domínio exigido dentro da presente vida encarnada.
+A força do desejo e da raiva deve ser suportada aqui, antes que o corpo seja deixado na morte. A pessoa que suporta essa força é chamada de yogin e de pessoa feliz. Krishna situa o domínio exigido dentro da presente vida encarnada.
 
 ## 5.24
 
@@ -261,7 +261,7 @@ O yogin encontra felicidade, deleite e luz no interior. Tornando-se Brahman, ess
 
 ### Significado
 
-Os videntes cujas faltas diminuíram, cujas dúvidas divididas foram cortadas, cujos eus são governados e que se deleitam no bem-estar de todos os seres alcançam a libertação em Brahman.
+Os videntes cujas faltas diminuíram, cujas dúvidas que dividem a mente foram cortadas, cujos eus são governados e que se deleitam no bem-estar de todos os seres alcançam a libertação em Brahman.
 
 ### Explicação
 

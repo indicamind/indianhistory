@@ -101,7 +101,7 @@ O conhecimento e a compreensão realizada satisfazem esse yogin. A firmeza e o d
 
 ### Significado
 
-Aquele cuja compreensão é igual para com benfeitores, amigos, inimigos, indiferentes, mediadores, pessoas detestadas, parentes, bons e malfeitores distingue-se especialmente.
+Aquele cuja compreensão é igual para com pessoas que desejam o bem, amigos, inimigos, indiferentes, mediadores, pessoas de quem não se gosta, parentes, bons e malfeitores distingue-se especialmente.
 
 ### Explicação
 
@@ -131,11 +131,11 @@ O assento deve ser firme, em um lugar limpo e nem alto demais nem baixo demais. 
 
 ### Significado
 
-Sentado ali, tornando a mente unidirecionada e governando as atividades da mente e dos sentidos, deve-se praticar o yoga para a purificação interior.
+Sentado ali, concentrando a mente em um só ponto e governando as atividades da mente e dos sentidos, deve-se praticar o yoga para a purificação interior.
 
 ### Explicação
 
-Sobre o assento preparado, o yogin torna a mente unidirecionada e contém as atividades da mente e dos sentidos. O propósito declarado é a purificação do si mesmo. As instruções dizem respeito tanto ao recolhimento da atenção quanto ao controle das faculdades durante o yoga.
+Sobre o assento preparado, o yogin concentra a mente em um só ponto e contém as atividades da mente e dos sentidos. O propósito declarado é a purificação do si mesmo. As instruções dizem respeito tanto ao recolhimento da atenção quanto ao controle das faculdades durante o yoga.
 
 ## 6.13
 
@@ -205,7 +205,7 @@ Uma lâmpada colocada em um lugar sem vento não tremula: esta é a comparação
 
 ### Explicação
 
-A chama permanece luminosa e firme quando as correntes que a perturbam se aquietaram. A imagem descreve a qualidade da atenção associada à contemplação disciplinada. Sua força reside na estabilidade mais do que na extinção: ainda há luz, mas seu movimento não impede mais uma iluminação firme. Os versos seguintes elaboram o que se revela quando essa atenção recolhida se torna estabelecida.
+A chama permanece luminosa e firme quando as correntes que a perturbam se aquietaram. A imagem descreve a qualidade da atenção associada à contemplação disciplinada. Sua força reside na estabilidade e não na extinção: ainda há luz, mas seu movimento não impede mais uma iluminação firme. Os versos seguintes elaboram o que se revela quando essa atenção recolhida se torna estabelecida.
 
 ## 6.20
 

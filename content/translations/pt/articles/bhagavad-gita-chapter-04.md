@@ -15,13 +15,13 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna descreve a antiga transmissão do yoga e suas próprias manifestações repetidas para proteger os bons, destruir os malfeitores e estabelecer o dharma. Ele explica a ação e a não ação, diversas formas de sacrifício e o conhecimento que consome o karma. Arjuna é instruído a obter o conhecimento daqueles que viram a verdade e a cortar pela raiz sua dúvida.
 
-Cada **Significado** verte o sânscrito para o português. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
+Cada **Significado** apresenta em português a tradução inglesa do sânscrito. Cada **Explicação** acompanha as afirmações, os termos e a argumentação do verso. As interpretações tradicionais atribuídas a comentaristas identificados são distinguidas quando divergem. [1–3]
 
 ## 4.1
 
 ### Significado
 
-O Senhor disse: Ensinei este yoga imperecível a Vivasvan; Vivasvan o ensinou a Manu, e Manu o transmitiu a Ikshvaku.
+O Senhor disse: Ensinei este yoga duradouro a Vivasvan; Vivasvan o ensinou a Manu, e Manu o transmitiu a Ikshvaku.
 
 ### Explicação
 
@@ -31,7 +31,7 @@ Krishna diz que ensinou este yoga imperecível a Vivasvan, o deus do sol. Vivasv
 
 ### Significado
 
-Recebido assim por sucessão, os sábios reais conheciam este yoga. Ao longo de um vasto curso de tempo, esse yoga se perdeu aqui, abrasador de inimigos.
+Este yoga, recebido assim por sucessão, era conhecido pelos sábios reais. Ao longo de um vasto curso de tempo, esse yoga se perdeu aqui, abrasador de inimigos.
 
 ### Explicação
 
@@ -121,11 +121,11 @@ O ensinamento une compreensão, purificação e devoção. Apego, medo e ira sã
 
 ### Significado
 
-De qualquer modo que as pessoas se aproximem de mim, correspondo a elas de acordo. Por todos os caminhos, Partha, as pessoas seguem minha senda.
+De qualquer modo que as pessoas se aproximem de mim, correspondo a elas de acordo. De todas as maneiras, Partha, as pessoas seguem minha senda.
 
 ### Explicação
 
-Krishna responde às pessoas segundo a maneira como se aproximam dele. Ele também declara que as pessoas seguem sua senda por todos os caminhos. Diferentes modos de aproximação recebem resultados correspondentes; o verso seguinte identifica o sucesso rápido na ação como um desses fins.
+Krishna responde às pessoas segundo a maneira como se aproximam dele. Ele também declara que as pessoas seguem sua senda de todas as maneiras. Diferentes modos de aproximação recebem resultados correspondentes; o verso seguinte identifica o sucesso rápido na ação como um desses fins.
 
 ## 4.12
 
@@ -281,11 +281,11 @@ Os próprios sentidos são oferecidos nos fogos da contenção em um sacrifício
 
 ### Significado
 
-Outros oferecem todas as atividades dos sentidos e os sopros vitais no fogo do autocontrole pelo yoga, aceso pelo conhecimento.
+Outros oferecem todas as atividades dos sentidos e dos sopros vitais no fogo do autocontrole pelo yoga, aceso pelo conhecimento.
 
 ### Explicação
 
-Todas as atividades dos sentidos e os sopros vitais são oferecidos no fogo do autocontrole yóguico. O conhecimento acende esse fogo. O sacrifício abrange as operações sensoriais e vitais em conjunto, e não apenas um sentido ou um objeto isolado.
+Todas as atividades dos sentidos e dos sopros vitais são oferecidos no fogo do autocontrole yóguico. O conhecimento acende esse fogo. O sacrifício abrange as operações sensoriais e vitais em conjunto, e não apenas um sentido ou um objeto isolado.
 
 ## 4.28
 

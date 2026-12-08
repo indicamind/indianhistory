@@ -333,7 +333,7 @@
       "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
       "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
       "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-11.md",
-      "translationSha256": "2b4ccc791689d615ba67533fe2ce88ca28145f8327ad87efa274fe35cba47478",
+      "translationSha256": "eee1d17b27a3e86b32d2a543bc64e32a1bbc074a3ef1329009de7dac0d61389d",
       "reviewedParts": [
         "title",
         "excerpt",
@@ -345,7 +345,176 @@
       ],
       "findings": [
         "Compared full metadata and introduction, all 55 complete Meaning/Explanation pairs and both complete Sources directly with approved English and the recorded 11.37 clarification. Restore the observers as not limited to ordinary humans rather than replacing humans with perfected beings, Time grown mighty in power rather than only importance, bow skill with EITHER hand rather than merely both hands, the explicit killing force of strike down, fitting rather than only true, first creator as Krishna’s OWN title coordinated with greater than Brahma rather than a second comparison object, and Krishna pervading the universe rather than the universe flowing by him. English-source provenance is already explicit and correct.",
-        "Preserved the complete universal/four-armed/gentle-human form sequence without conflation, the divine eye and stated inability of ordinary sight, hundreds/thousands and ALL named divine hosts, the ENTIRE moving/unmoving world gathered in ONE place, divine garments/perfumes/weapons and infinite all-facing form, the CONDITIONAL possible likeness of a thousand suns, multiplicity alongside unity, joined hands/bowing and fear, Brahma’s lotus seat and divine serpents, all body parts and unfound beginning/middle/end, mace/discus/crown and blazing fire/sun radiance, supreme resting place and eternal dharma/Person, HEATING at 11.19, all three worlds trembling, heat-drinking ancestors and every celestial class, loss of steadiness/peace/direction/refuge, warriors on BOTH battlefield sides including all named opponents and Arjuna’s own chief warriors, crushed heads, ocean ALONE and destruction repeated in BOTH halves of the moth comparison, devouring ALL worlds, Time/world-destruction and warriors ceasing even WITHOUT Arjuna, slaughter ALREADY accomplished by Krishna with Arjuna as mere instrument, the teacher/revered-elder identities and literal killing commands, fear/faltering voice, delight/devotion/Rakshasa flight/perfected-being homage, all imperishable/being/nonbeing/beyond-both and primal/ancient/knower/known/abode claims, great-grandfather and a thousand repeated salutations, pervasion leading to everything without resolving fear, carelessness OR affection and every joking/play/rest/sitting/eating occasion alone OR with others, complete prostration and all THREE father/friend/beloved forgiveness similes, delight AND terror, four arms versus a thousand, divine favour rather than polite-request wording, all negatives excluding Vedic learning/sacrifice/gifts/rites/austerities, changed gentle APPEARANCE and recovered composure, and ALL three knowledge/sight/entry promises through undivided devotion followed by all FIVE final devotion/action/aim/nonattachment/nonenmity conditions. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+        "Preserved the complete universal/four-armed/gentle-human form sequence without conflation, the divine eye and stated inability of ordinary sight, hundreds/thousands and ALL named divine hosts, the ENTIRE moving/unmoving world gathered in ONE place, divine garments/perfumes/weapons and infinite all-facing form, the CONDITIONAL possible likeness of a thousand suns, multiplicity alongside unity, joined hands/bowing and fear, Brahma’s lotus seat and divine serpents, all body parts and unfound beginning/middle/end, mace/discus/crown and blazing fire/sun radiance, supreme resting place and eternal dharma/Person, HEATING at 11.19, all three worlds trembling, heat-drinking ancestors and every celestial class, loss of steadiness/peace/direction/refuge, warriors on BOTH battlefield sides including all named opponents and Arjuna’s own chief warriors, crushed heads, ocean ALONE and destruction repeated in BOTH halves of the moth comparison, devouring ALL worlds, Time/world-destruction and warriors ceasing even WITHOUT Arjuna, slaughter ALREADY accomplished by Krishna with Arjuna as mere instrument, the teacher/revered-elder identities and literal killing commands, fear/faltering voice, delight/devotion/Rakshasa flight/perfected-being homage, all imperishable/being/nonbeing/beyond-both and primal/ancient/knower/known/abode claims, great-grandfather and a thousand repeated salutations, pervasion leading to everything without resolving fear, carelessness OR affection and every joking/play/rest/sitting/eating occasion alone OR with others, complete prostration and all THREE father/friend/beloved forgiveness similes, delight AND terror, four arms versus a thousand, divine favour rather than polite-request wording, all negatives excluding Vedic learning/sacrifice/gifts/rites/austerities, changed gentle APPEARANCE and recovered composure, and ALL three knowledge/sight/entry promises through undivided devotion followed by all FIVE final devotion/action/aim/nonattachment/nonenmity conditions. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged.",
+        "Focused follow-up from the complete Chapter 17 comparison: rechecked the full English/Arabic contexts at 11.48, 11.53 and 11.54 and replaced the animal-offering term with the broader sacrificial-rite term. The English says sacrifice without limiting it to slaughter. Preserved every exclusion of Vedic learning/sacrifice/gifts/rites/severe austerities and every undivided-devotion knowledge/sight/entry promise. All other text remains exactly as fully compared before."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 12,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+      "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-12.md",
+      "translationSha256": "a6bf089dcc0ea5e496b0895c6fe8c620fb545c7aad4efb93738bb060e9150416",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 20 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Restore explicit imperishability rather than merely remaining/enduring, possessiveness as a disposition rather than ownership, the unqualified neither-exulting/nor-rejoicing clauses without adding pride as a condition, and restraint of speech in Meaning while preserving literal silence in Explanation. English-source provenance is already explicit and correct.",
+        "Preserved Krishna-devotee versus imperishable-unmanifest comparison and the explicit highest-faith/continual-worship judgement, ALL eight unmanifest predicates, BOTH Shankara’s unmanifest Brahman and Ramanuja’s self distinct from matter, the full senses/equal-understanding/welfare-of-ALL-beings conditions and attainment of Krishna ALONE, the embodied-path difficulty, surrender of ALL actions with Krishna as highest aim and undivided worship, Krishna as the deliverer from mortal/death-bound existence, mind AND understanding in Krishna ALONE with explicit no-doubt assurance, all successive ability-dependent practices including repeated mind direction and Krishna-directed action as the HIGHEST concern, self-restraint and fruits of ALL actions, the exact knowledge/meditation/fruit-relinquishment ranking and BOTH traditional accounts without smoothing them, immediate peace, every nonhatred/friendliness/compassion/egoism/equality/forgiveness/contentment/resolve condition, BOTH directions of non-disturbance, distinct resentment/intolerance clauses in Meaning/Explanation, freedom from demands/expectation with purity/capacity/impartiality/untroubledness and ALL undertakings relinquished, all enemy/friend/honour/dishonour/cold/heat/pleasure/pain/blame/praise pairs, no fixed abode, steady understanding and devotion, and the final life-giving/nectar-like dharma lived WITH FAITH and Krishna as highest aim with exceptional dearness. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 13,
+      "versePairs": 35,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+      "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-13.md",
+      "translationSha256": "22a46b8fd82d047e1aa87404f9c108045961b14659e8d340f102520294c391d5",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 35 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Restore English-source provenance; the experiencer explicitly as the subject who lives conscious experience rather than a tester/experimenter; moving AND unmoving as predicates of the knowable itself rather than merely of beings; absorber rather than only annihilator; devotion rather than discipleship; association rather than mere approach; imperishability rather than merely remaining/enduring; and upstream as the original collection rather than a higher source.",
+        "Preserved the 35-verse numbering with Arjuna’s opening question at 13.1 and the exact one-lower external convention, all THREE opening pairs, body as field versus its conscious knower, Krishna as knower in EVERY field and BOTH Shankara/Ramanuja individual/divine-knower interpretations, the knower’s powers, sacred hymns AND reasoned argument with Brahma-Sutra identification left as a further question, five elements/ego/understanding/unmanifest/TEN senses/ONE mind/FIVE objects with five perceptive and five active faculties, bodily aggregate and awareness with SUSTAINING resolve, ALL humility/sincerity/non-injury/patience/straightforwardness/teacher-service/purity/steadiness/restraint disciplines, dispassion and relinquishing the I claim, repeated birth/death/old-age/illness consideration, children/spouse/home and BOTH desired/undesired changes of fortune, limited delight in the Meaning of social gatherings, exclusive undivided Krishna-directed devotion, the WHOLE knowledge list versus ignorance, beginningless supreme Brahman and both grammatical readings of anadimat param, neither being nor nonbeing, every hand/foot/eye/head/mouth/ear and encompassing presence, sense-functions WITHOUT senses and qualities experienced WITHOUT possessing them, unattached support, far AND near and subtlety, undivided AS THOUGH divided with support/absorption/renewed creation, light/knowledge/known/goal in EVERY heart, suitability rather than guaranteed completed attainment at 13.19, beginninglessness of BOTH nature and spirit, nature producing effects AND instruments while spirit experiences pleasure/pain, attachment causing births in favourable/unfavourable wombs with good/evil wording retained in Explanation, ALL witness/permitter/sustainer/experiencer/great-Lord/supreme-Self titles and BOTH Shankara/Ramanuja identifications, no further birth regardless of manner of life, all meditation/discriminating-knowledge/action approaches and self THROUGH self, the EXPLICIT inability in the Explanation of 13.26, hearing and devoted worship also carrying beyond death, every moving/unmoving being arising from field/knower conjunction, undying Lord within dying bodies, non-injury to self THROUGH self, ALL action by nature ALONE alongside self non-agency, beings resting/expanding in the ONE, neither action nor stain, subtle space and ONE sun illuminating the ENTIRE field, and final knowledge of BOTH distinction and release from nature. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 14,
+      "versePairs": 27,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+      "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-14.md",
+      "translationSha256": "11ceef6d22bcb158b3409320baf2e53d46b6a873e6c449f69138bb0f2395dfd4",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 27 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Restore freedom through transcending the qualities rather than freedom FROM transcending them in the excerpt, rebirth rather than resurrection, explicit English-source provenance, and self-initiated undertakings rather than attributing their driving agency to the metaphysical self.",
+        "Preserved the highest-knowledge claim and likeness to Krishna’s nature, no birth at creation/no distress at dissolution, great Brahman as womb and Krishna placing the SEED with universal seed-giving fatherhood, all THREE qualities binding the imperishable embodied self, ACTIVE sattvic illumination and attachment to BOTH happiness and knowledge, rajas arising WITH craving/attachment, tamas born of ignorance and binding through ALL heedlessness/laziness/sleep, each quality’s object of attachment, alternating predominance and every cognitive/active/obscuring sign, all death-time destinations and pure worlds versus action-attached or deluded rebirths, the distinct pure/suffering/ignorance fruits and all upward/middle/downward rankings, nature’s qualities as agents versus self beyond them, release from birth/death/old-age suffering, all THREE signs/conduct/means questions, neither hating arisen qualities NOR longing after their cessation, impartial unshaken witnessing, earth/stone/gold and ALL pleasant/unpleasant/blame/praise/honour/dishonour/friend/enemy pairs, desire-driven initiatives in Explanation, UNWAVERING Krishna-directed service and suitability for the Brahman state, BOTH immortal AND imperishable Brahman with eternal dharma/complete happiness, and BOTH Shankara’s inner/supreme-Self account and Ramanuja’s liberated-state/devotion/refuge account. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 15,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+      "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-15.md",
+      "translationSha256": "2bcd7fa31fe68db053dba7f7ddc0a47d0de1f8351719e3931cf8d1c978f8ceba",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 20 complete Meaning/Explanation pairs and all five complete Sources directly with approved English. Restore explicit English-source provenance, the malformed mixed Arabic/Devanagari spelling of amsha, deluded rather than imagined persons, the embodied/enduring experiencer rather than an experimenter, failure rather than inability to perceive the self, Krishna himself rather than merely his power as the subject identified with sustaining powers, and the explicit becoming-Soma/fire constructions.",
+        "Preserved the enduring inverted ashvattha tree with Vedic-hymn leaves and root above/branches below, ALL guna nourishment/sense-object shoots/downward karmic roots, inability to grasp its full form/beginning/end/foundation, strong nonattachment weapon and actual CUTTING, primal-person refuge and ancient movement with no return, every pride/delusion/attachment/desire/pleasure-pain qualification, imperishable abode lit by NEITHER sun NOR moon NOR fire, eternal portion becoming the LIVING SELF, five senses with mind SIXTH and their belonging to NATURE, BOTH Shankara’s apparent division/partless Self and Ramanuja’s real dependent constituent, self carrying faculties between bodies like wind carrying scents FROM their sources, all hearing/sight/touch/taste/smell/mind functions, departure/remain/experience and eye of knowledge, striving yogins versus unprepared deficient-understanding practitioners despite effort, realised perception as achieved perception, all sun/moon/fire light belonging to Krishna, entering earth and sustaining beings, Soma as moon with nourishing SAP and ALL plants, prana/apana as vital breaths and all FOUR food-consumption modes, memory AND knowledge AND BOTH disappearing, exclusive object of ALL Vedas/maker of Vedanta/knower of Vedas, unchanged versus changing without turning unchanged into unchangeable, all Shankara/Ramanuja/other commentator distinctions at 15.16, highest Person distinct from BOTH perishable/imperishable and sustaining THREE worlds, Krishna above BOTH categories, knowing the WHOLE and worship with the WHOLE being, and the final secret-knowledge/fulfilled-duty claim. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 16,
+      "versePairs": 24,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+      "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-16.md",
+      "translationSha256": "2f7a070d9cd0ddb0d26ab7613b9d17a7d8ca72631dd49fc55b0010458f60b28c",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 24 complete Meaning/Explanation pairs and both complete Sources directly with approved English. Restore explicit English-source provenance, fearlessness rather than merely courage despite fear, active non-injury, ritual offering rather than an ambiguous self-sacrifice reading, fulfilment rather than acquisition of a new wish, giving without narrowing it to alms, and proper observance rather than only upright commitment.",
+        "Preserved the COMPLETE divine and asuric lists, inner purity and steadfast yoga of knowledge, all sacred study/austerity/generosity/restraint/straightforwardness conditions, malicious fault-finding and shame as restraint against dishonourable conduct, vigorous resolve/forgiveness/nonhostility and excessive pride, pretence as FALSE virtue or religious display, liberation versus bondage and Krishna’s assurance to Arjuna, divine/asuric creation classes, Krishna’s denial of purity/conduct/truthfulness, the asuric no-truth/no-foundation/no-Lord view with MUTUAL SEXUAL union of male/female and desire as cause, lost selves and LIMITED understanding with violent world-destruction, INSATIABLE desire and false convictions/impure observances, anxiety UNTIL DEATH and enjoyment as highest end, HUNDREDS of expectation cords and explicit UNJUST wealth acquisition, every first-person boast of possession/wealth/killings/lordship/enjoyment/success/power/happiness/noble birth/religious display, actual impure HELL and sacrifices IN NAME ALONE with pretence, hatred toward Krishna in BOTH own and others’ bodies, resentment/cruelty grounds for punishment, Krishna HIMSELF repeatedly CASTING them into asuric wombs, LOWEST human status and further descent birth AFTER birth without attaining him, all THREE desire/anger/greed gates DESTROYING SELF with the command to abandon them, beneficial conduct and highest goal after release, denial of ALL THREE perfection/happiness/highest-goal outcomes to desire-guided conduct, and scripture as direct authority for BOTH should/should-not action with Arjuna commanded to know AND perform it. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 17,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+      "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-17.md",
+      "translationSha256": "5bf737955ec7816928b242c563fce2cb413ef0cbbf895e4a1e2d5f80b86acc92",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, all 28 complete Meaning/Explanation pairs and all three complete Sources directly with approved English. Restore explicit English-source provenance; austerity rather than conflating tapas with renunciation; sacrifice as the broad sacrificial rite rather than narrowing it to slaughtered animal offerings; the people as those joined to pretence/ego and driven by desire/attachment; sustaining food rather than only strengthening food; explicit sexual abstinence; and mental serenity rather than only clarity.",
+        "Preserved the faith-WITHOUT-prescribed-observance question, ALL three faith classes from own disposition, faith as the person’s inward constitution and its identification with the person, gods/yakshas/rakshasas/DEPARTED spirits/hosts of beings as the ranked worship objects, dreadful unauthorised austerities and their direct injury to BOTH the body’s elements and Krishna IN the body, asuric resolve and senselessness, all THREE food classes with ALL life/vitality/strength/health/happiness/satisfaction effects, juicy/nourishing/sustaining/pleasing food properties, EVERY excessively bitter/sour/salty/hot/pungent/dry/burning quality and pain/distress/illness result, stale/putrid/tasteless/too-old food with ANOTHER’S leftovers and explicitly RITUAL impurity, both rite-prescription AND no-reward-seeking with the obligatory ought-to-perform thought, reward OR display motives and impermanence, the full tamasic omissions of procedure/food distribution/mantras/gifts TO OFFICIANTS/faith, ALL gods/twice-born/teachers/wise recipients of honour and the complete Brahmin/Kshatriya/Vaishya Vedic-initiation entitlement, bodily/speech/mental austerity with regular recitation AND sacred study, purity of intention and silence tied to thought-restraint, DEEP FAITH plus discipline and no reward motive, deluded obstinacy and explicit self-torment OR destruction of ANOTHER, every gift’s giving-as-duty/no-repayment/proper-place/time/WORTHY-recipient condition, repayment versus reward versus grudging motive and the giver’s retained CLAIM rather than an asserted right, improper place OR time in Explanation versus AND in Meaning, unfit recipients plus disrespect AND contempt, ancient establishment of Brahmins/Vedas/sacrifices through Om Tat Sat, Om opening prescribed acts, Tat referring acts to BRAHMAN rather than reward, Sat as being/goodness/COMMENDABLE conduct and steadfast practice, and ASAT without faith with NO VALUE both HERE AND HEREAFTER. Original English and Sanskrit/IAST, source hashes, identifiers, citations and URLs remain unchanged."
+      ]
+    },
+    {
+      "language": "ar",
+      "chapter": 18,
+      "versePairs": 78,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+      "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+      "translationFile": "content/translations/ar/articles/bhagavad-gita-chapter-18.md",
+      "translationSha256": "259460f21ac61955b1bf25d89632e958441738539f594c58d498b92e00888a04",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata and introduction, ALL 78 complete Meaning/Explanation pairs and ALL THREE complete Sources directly with approved English. Restore English-source provenance, actions undertaken rather than merely presented, deluded rather than imagined motive, cultivated understanding rather than etiquette, inner disposition rather than momentary mood, ego-centred claiming/assertion/boasting/refusal/resolution rather than narrower selfishness motives, sound reason rather than conclusive proof, failure rather than inability to grasp reality, direct experiential understanding, tending BOVINE cattle rather than merely grazing generic livestock, light eating rather than merely moderation, the literal mechanism in Meaning versus the preserved AS-THOUGH in Explanation with actual REVOLVING versus generic management, ALL FOUR independent transmission exclusions and the Arabic verb for prohibition, and SERVICE-to-SERVICE rather than service-to-person comparisons. The complete read ranges and retained distinctions follow.",
+        "Metadata/introduction and ALL complete Meaning/Explanation pairs 18.1–20 read directly. Preserve renunciation/relinquishment definitions, both initial views, THREE guna modes and both addressees, continued sacrifice/giving/austerity with attachment/fruit relinquishment, prescribed duty and delusion/fear-of-hardship versus attachment-freedom motives, agreeable/disagreeable action, impossibility of abandoning ALL bodily action, wanted/unwanted/mixed posthumous karmic fruits and NEVER for renouncers, ALL five bodily/agent/instrument/effort-including-vital-breath/divine causes with BOTH presiding-power/Lord-governance accounts, all right/wrong body/speech/mind acts, rejected attribution to ISOLATED self ALONE, explicit killing while neither killing nor becoming bound with BOTH Shankara/Ramanuja readings, knowledge/object/knower impulse versus instrument/action/agent constitution, all THREE guna classifications, and BOTH one-undivided-Self versus common-imperishable-nature-of-individual-selves readings at 18.20. Correct English-source provenance, undertaken versus merely presented actions, deluded rather than imagined motive, cultivated understanding rather than merely etiquette, and inner disposition/ego-centred claiming rather than momentary mood/selfish claiming.",
+        "ALL complete Meaning/Explanation pairs 18.21–30 read directly. Preserve rajasic MANY separate realities versus sattvic unity and tamasic ONE FRAGMENT treated AS THOUGH the whole, all prescribed-duty/no-attachment/no-attraction/no-aversion/no-fruit conditions, rajasic desired objects OR egoic I assertion WITH great exertion, tamasic delusion with disregard of ALL consequences/loss/injury/capacity, sattvic doer with BOTH perseverance and enthusiasm unchanged by success/failure, rajasic attached/result-seeking/greedy/injurious/impure doer with elation/sorrow, ALL eight tamasic-agent traits including uncollectedness and PERSON-level uncultivatedness (not changed), the separate understanding/perseverance classifications, and ALL engagement/withdrawal/should/should-not/danger/security/bondage/liberation distinctions. Correct sound reason rather than conclusive proof, failure rather than inability to grasp reality, inner disposition rather than mood, and ego-centred assertion/boasting rather than adding a narrower selfishness motive.",
+        "ALL complete Meaning/Explanation pairs 18.31–40 read directly; no semantic correction needed. Preserve inaccurate rajasic discernment versus tamasic DIRECT reversal of dharma/adharma and all things; unwavering yoga sustaining ALL mind/vital-breath/sense activities; PERSON holding dharma/pleasure/material-gain with attachment to fruit; ALL sleep/fear/grief/despondency/conceit traits; happiness through practice ending suffering; BOTH poison-to-nectar and nectar-to-poison sequences; clarity of understanding OF SELF; tamasic delusion BOTH at beginning AND throughout continuation from sleep/indolence/heedlessness; and the unqualified NO earth-being OR heavenly god free from THREE nature-born gunas statement.",
+        "ALL complete Meaning/Explanation pairs 18.41–50 read directly. Preserve all FOUR named varnas and their duties determined by own nature’s gunas; every brahmin calm/sense-restraint/austerity/purity/patience/straightforwardness/knowledge/realised-understanding/sacred-faith condition; all kshatriya COURAGE/vigour/perseverance/capacity/NO RETREAT/generosity/governance duties without converting courage to fearlessness; all vaishya agriculture/CATTLE TENDING/trade and shudra SERVICE; devotion to RESPECTIVE OWN work as fulfilment and WORSHIP of the source/PERVADER of all beings; own dharma even IMPERFECTLY PERFORMED above another’s well performed; nature-determined work incurs NO SIN; do NOT abandon own-nature-born work despite faults and EVERY undertaking’s smoke/fire-covered fault; all unattached-understanding/self-mastery/no-craving conditions for highest freedom-from-action fulfilment through renunciation; and the brief Brahman-attainment/knowledge-culmination promise. Correct realised understanding as direct experiential understanding and bovine CARE rather than merely grazing generic livestock.",
+        "ALL complete Meaning/Explanation pairs 18.51–60 read directly. Preserve purified understanding/perseverance/governed self/sense-object renunciation/attraction-aversion relinquishment; solitude, LIGHT EATING, ALL speech/body/mind restraint, CONSTANT meditation and firm dispassion; ALL egoism/DOMINEERING power/arrogance/desire/anger/POSSESSIVENESS relinquishment and free-from-MINE/AT PEACE conditions with SUITABILITY rather than already achieved Brahman; clear AND serene Brahman-state with neither grief nor craving, equal view of ALL and supreme devotion TO KRISHNA; devotion then true knowledge of BOTH who/how great then ENTRY; continued ALL actions with refuge/grace and ETERNAL AND IMPERISHABLE state; mental surrender of ALL work, highest aim, buddhi-yoga and constant attention; BOTH promise of crossing ALL difficulties and ruin if refusing to listen; futile I-WILL-NOT-FIGHT decision overcome by OWN NATURE and action EVEN UNWILLINGLY. Correct light eating rather than merely moderation, and ego-centred refusal/resolution rather than adding a narrower selfishness motive.",
+        "ALL complete Meaning/Explanation pairs 18.61–70 read directly. Preserve Lord in ALL hearts causing ALL beings to REVOLVE through HIS maya, mounted on a mechanism LITERALLY in Meaning and AS THOUGH in Explanation, governance/directing wording at 18.62, EXCLUSIVE whole-being refuge and HIGHEST peace/ABIDING state through grace, COMPLETE reflection THEN ACT AS YOU CHOOSE without cancelling the preceding compulsion statement, dearness as reason for supreme secret, ALL mind/devotion/worship/bowing commands with CERTAIN exclusive arrival, ALL DHARMAS relinquished and ALL SIN release with BOTH Shankara action-abandonment/knowledge and Ramanuja surrendered AGENCY/FRUITS while PERFORMING DUTIES plus burdensome expiatory rites abandoned, ALL FOUR teaching-exclusion classes, supreme-devotion TEACHING AMONG DEVOTEES and CERTAIN arrival, service-to-SERVICE rather than service-to-person comparison plus the separate no-person-dearer promise, and study as KNOWLEDGE-SACRIFICE worship. Correct revolving versus generic management, literal versus added simile in Meaning, the four independently excluded recipient classes, the Arabic prohibit verb, and the service comparison.",
+        "ALL complete Meaning/Explanation pairs 18.71–78 and ALL THREE COMPLETE Sources read directly; no semantic correction needed in this final range. Preserve trust/faith AND absence of hostile fault-finding as hearing qualifications, freedom and blessed merit-world attainment, single-pointed attention and delusion destroyed, Arjuna’s recovered remembrance THROUGH KRISHNA’S GRACE with firm doubt-free I WILL DO WHAT YOU SAY reversing his refusal, Sanjaya reporting to Dhritarashtra with hair standing on end, VYASA’S grace enabling DIRECT hearing from Krishna HIMSELF as LORD OF YOGA, repeated remembrance and REPEATED joy in BOTH dialogue and universal form, and final fortune/VICTORY/flourishing/STEADFAST RIGHT POLICY with Krishna present AND bow-bearing Arjuna’s ARMED ACTION as Sanjaya’s conviction. All Sources retain Sanskrit-revision/license/citation URLs, the public-domain comparison rather than copied translation, and distinct Shankara/Ramanuja agency/unity/refuge readings without conflation.",
+        "Original English and Sanskrit/IAST, source hashes, metadata identifiers, citations and URLs remain unchanged."
       ]
     },
     {
@@ -6319,12 +6488,12 @@
     }
   ],
   "nextReview": {
-    "language": "ar",
-    "chapter": 12,
+    "language": "zh",
+    "chapter": 1,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "12.1 through final verse",
+      "1.1 through final verse",
       "Sources"
     ]
   },
@@ -6427,12 +6596,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 263,
-    "remainingManuscripts": 331,
-    "reviewedVersePairs": 10283,
-    "remainingVersePairs": 12850
+    "reviewedManuscripts": 270,
+    "remainingManuscripts": 324,
+    "reviewedVersePairs": 10515,
+    "remainingVersePairs": 12618
   },
-  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 263-manuscript checkpoint. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit, Spanish and French, and Arabic Chapters 1–11. The remaining 331 manuscripts in 19 language editions remain pending, starting with Arabic Chapter 12.",
+  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

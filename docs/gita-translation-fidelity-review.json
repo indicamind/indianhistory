@@ -4350,6 +4350,57 @@
       ]
     },
     {
+      "language": "or",
+      "chapter": 1,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+      "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+      "translationFile": "content/translations/or/articles/bhagavad-gita-chapter-01.md",
+      "translationSha256": "e6def53c5caa0cb16ced35a8cdbae551281cafac684c3e3a6df0136bb6a50e86",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata, introduction, ALL 47 complete Meaning/Explanation pairs and ALL THREE complete Sources directly against approved English. Restore actual FAILURE TO SEE rather than incapacity in 1.38 Explanation, explicit RICE-BALL offerings rather than only ritual pinda in BOTH 1.42 parts, ENDURING rather than permanent duties in 1.43 Explanation, and THREATENED PUNISHMENT rather than apprehension about punishment in 1.44 Explanation. English-source provenance is already explicit. No other semantic correction required.",
+        "Preserved MY SONS versus PANDU SONS with SHARED KURU lineage/DHARMA FIELD, all named warrior/teacher/student/kinship identities, DRONA pupil DRUPADA’S SON leading OPPOSING force, brave/vigorous qualifications and younger generation, TWICEBORN religious BRAHMIN INITIATION, readiness to GIVE LIVES FOR DURYODHANA with ALL weapons/skills, BOTH Shridhara INSUFFICIENT and Baladeva UNLIMITED/IMMEASURABLE 1.10 readings with Meaning explicitly FIRST, all assigned APPROACHES and shared BHISHMA PROTECTION, lionroar conch pleasing DURYODHANA, specific KETTLEDRUMS NAGARA and collective response, WHITE HORSES/DIVINE CONCHES and EVERY CONCH NAME AND OWNER including ALL FIVE BROTHERS, UNDEFEATED SATYAKI rather than invincible, Sanjaya KING DHRITARASHTRA address versus ARJUNA TO KRISHNA transition, monkey-banner BOW RAISED AS CLASH BEGINS rather than before it, BOTH ARMIES and shared family.",
+        "Preserved fathers’ GENERATION with PANDU ALREADY DEAD, all grandfathers/TEACHERS/MATERNAL UNCLES/BROTHERS/SONS/GRANDSONS/FRIENDS/FATHERSINLAW/WELLWISHERS/MARITAL RELATIVES across BOTH SIDES, DEEP COMPASSION AND SORROW and ALL failing limbs/dry mouth/trembling/hair standing/bow SLIPPING/SKIN BURNING/unsteady standing/MIND SEEMS TO REEL symptoms, adverse signs and NO GOOD FROM KILLING OWN PEOPLE, rejection of VICTORY/KINGSHIP/ENJOYMENTS/EVEN LIFE, rewards desired FOR RELATIVES now risking BOTH LIVES AND POSSESSIONS, EVEN IF THEY KILL HIM no killing them EVEN FOR THREE-WORLD SOVEREIGNTY much less EARTH. Aggressors YET killing them called SINFUL BY ARJUNA, no happiness after KILLING OWN RELATIVES, greed-blinded THEM versus consequence-aware WE and why-not-turn-from-SIN argument.",
+        "Preserved LONGSTANDING inherited duties/RITES/TRADITIONS not eternal and ADHARMA overtaking WHOLE FAMILY, explicit WOMEN’S CORRUPTION leading VARNA INTERMIXTURE and DISTINCT LINEAGE CONTINUATION without sanitisation, HELL for BOTH family DESTROYERS AND FAMILY, ANCESTORS FALLING because RICE-BALL AND WATER OFFERINGS CEASE with BOTH DEAD AND LIVING affected, SOCIAL-GROUP AND FAMILY duties UPROOTED, traditional HEARSAY and INDEFINITE ANIYATAM hell duration with punishment THREAT, accusation of GREED applied now to WE INCLUDING ARJUNA, ARMED Dhritarashtra sons killing UNARMED UNRESISTING Arjuna as BETTER outcome, final SITTING and dropping BOTH BOW AND ARROWS. ALL THREE full Sources preserve pinned revision/UNLICENSE/local TRANSCRIPTION AND UNICODE ORDER corrections/IAST GENERATED FROM DISPLAYED DEVANAGARI not other edition/no imported modern upstream TRANSLATIONS-WORD MEANINGS-COMMENTARY, Telang year/volume/chapter/public-domain comparison and NEWLY WRITTEN NOT reproduced prose, BOTH named 1.10 traditions and modern research analysis ONLY FOR COMPARISON. Approved English, Sanskrit/IAST, source hashes, identifiers and exact citations/URLs unchanged."
+      ]
+    },
+    {
+      "language": "or",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/or/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "e176c206a46c752b0edfa9f2699c134a4e8facc10b6019df48c11b55879ebcb6",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata, introduction, ALL 72 complete Meaning/Explanation pairs and ALL THREE complete Sources directly against approved English. Correct UNRIVALLED rather than unobstructed kingdom at 2.8; preserve ENDURING versus ETERNAL wording at 2.12/14/20 and conscious SUBJECT rather than basis at 2.20; restore MAY hear yet not know at 2.29 and LASTING not everlasting dishonour at 2.34; special RITES rather than only sacrifice rites at 2.43; correct the mixed-script Arjuna name at 2.45; MOTIVE rather than purpose at 2.47/49; appropriation CAUSING BONDAGE at 2.50; POSSESSIONS at 2.54; SERENITY/CLEAR MIND rather than cheerfulness at 2.64/65; reverse the mistaken subject-object relation of waking preoccupations at 2.69; and explicit I-CENTRED CLAIMING/IDENTIFICATION at 2.71. English-source provenance already explicit.",
+        "Preserved compassion/DISTRESS/TEARFUL EYES, ALL noble-unworthy/HEAVEN OBSTACLE/DISHONOUR rebukes, explicit UNMANLINESS OR IMPOTENCE with weak heart/STAND UP/scorcher address, REVERED WORSHIP-WORTHY elder/teacher and ARROWS, begging better than KILLING teachers EVEN MATERIAL-GAIN SEEKERS with BLOOD-STAINED pleasures, BOTH WIN/LOSE distress and unwillingness TO LIVE after killing, faintheartedness overpowering nature/DHARMA confusion and decisive DISCIPLE/REFUGE request, prosperous UNRIVALLED kingdom AND GOD-LORDSHIP unable to remove grief, I WILL NOT FIGHT then SILENCE, AS IF SMILING qualifier, wise grieving NEITHER LIVING NOR DEAD, ALL Krishna/Arjuna/BOTH-SIDE rulers’ continuing existence with BOTH Shankara BODY-PLURALITY/ONE SELF and Ramanuja REAL LORD/INDIVIDUAL-SELF distinction.",
+        "Preserved embodied continuity THROUGH childhood/YOUTH/OLDAGE AND NEW BODY, ALL transient cold/HEAT/pleasure/PAIN contacts with ENDURE command, equanimous person FIT FOR IMMORTALITY rather than automatic immortality, real/unreal enduring distinction, ALL-PERVADING INDESTRUCTIBLE REALITY NO ONE CAN destroy, BODIES END with eternal/IMMEASURABLE self and THEREFORE FIGHT, both killing/BEING KILLED errors ACTUAL NONUNDERSTANDING, UNBORN/ETERNAL/ENDURING/ANCIENT distinctions and ancient not bodily old object, neither KILLING NOR CAUSING KILLING, worn CLOTHES/new BODIES with SAME subject across death/rebirth, ALL weapon CUTTING/FIRE BURNING/WATER WETTING/WIND DRYING negations and stable/IMMOVABLE/EVERLASTING predicates, UNMANIFEST/INCONCEIVABLE/UNCHANGING, ALTERNATIVE continual BIRTH AND DEATH and reciprocal inevitability, manifested MIDDLE BETWEEN TWO UNMANIFEST conditions, ALL seeing/SPEAKING/HEARING wonder with hearing NOT NECESSARILY understanding, NEVER-KILLED SELF IN EVERY BODY and NO GRIEF FOR ANY BEING.",
+        "Preserved specific OWN KSHATRIYA DHARMA with NOTHING HIGHER THAN RIGHTEOUS BATTLE, UNSOUGHT not unwanted battle OPEN HEAVEN DOOR, REFUSAL causing SIN reversing Arjuna’s argument, lasting dishonour WORSE THAN DEATH and enemy FEAR/ABILITY contempt, BOTH killed-to-HEAVEN/win-to-EARTH and DETERMINED FIGHT, ALL pleasure-pain/GAIN-LOSS/victory-DEFEAT pairs with battle NO SIN, SANKHYA SELF understanding and YOGA action discipline, no BEGINNING LOST/NO CONTRARY SETBACK and EVEN LITTLE protects GREAT FEAR, ONE-AIM versus endless branches, ALL flowery VEDIC claims/HEAVEN/ENJOYMENT/POWER/REBIRTH rewards blocking CONCENTRATION, ALL THREE GUNAS/GO BEYOND/OPPOSITES/CLEARNESS/acquisition-PRESERVATION/SELF instructions, knowing BRAHMIN/well among ALL-SIDES WATER, ALL FOUR action/FRUIT/MOTIVE/INACTION instructions, EVENNESS called YOGA, BOTH GOOD AND BAD KARMIC RESULTS relinquished with EVEN DESIRABLE rewards perpetuating BIRTH, yoga SKILL as action free from RESULT-APPROPRIATION bondage.",
+        "Preserved heard AND STILL-TO-HEAR teachings and delusion THICKET, concentration becoming STEADY, ALL SPEAK/SIT/MOVE questions, ALL MIND-BORN desires with contentment IN SELF THROUGH SELF, painful/PLEASANT steadiness free of ATTACHMENT/FEAR/ANGER and no EXULTATION OR HATRED, tortoise ALL-SENSE withdrawal WITH well-governed ENGAGEMENT, TASTE remaining despite abstinence until HIGHER reality seen, EVEN STRIVING DISCERNING mind FORCIBLY dragged by senses, KRISHNA HIMSELF HIGHEST AIM and DEVOTION ALREADY PRESENT, complete attention/ATTACHMENT/DESIRE/ANGER/DELUSION/MEMORY/UNDERSTANDING/PERISHING causal chain, sense ENGAGEMENT free of attraction-aversion yielding CLARITY/CALM/SERENITY and ALL suffering ended/SOON SETTLED understanding, collectedness/CONTEMPLATION/PEACE/HAPPINESS dependencies, WIND/BOAT and restraint EVERY SIDE, BOTH reversed NIGHT/WAKEFULNESS images, ocean receiving ALL DESIRES UNDISTURBED versus FULFILMENT SEEKER no peace, ALL DESIRES/CRAVING/POSSESSIVENESS/I CLAIM relinquished with WITHOUT MINE/without I distinction, Brahman-GROUNDED state free of DELUSION and liberation EVEN AT DEATH. All THREE Sources preserve pinned revision/local corrections/generated IAST/no modern upstream prose, Telang year/volume/chapter/public-domain comparison ORIGINAL not reproduced, both named 2.12 traditions and grammar ONLY for SPECIFIC SANSKRIT FORMS; approved English, Sanskrit/IAST, source hashes, identifiers and exact citations/URLs unchanged."
+      ]
+    },
+    {
       "language": "pa",
       "chapter": 1,
       "versePairs": 47,
@@ -7418,11 +7469,11 @@
   ],
   "nextReview": {
     "language": "or",
-    "chapter": 1,
+    "chapter": 3,
     "completedRanges": [],
     "remainingRanges": [
       "metadata and introduction",
-      "1.1 through final verse",
+      "3.1 through final verse",
       "Sources"
     ]
   },
@@ -7554,12 +7605,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 306,
-    "remainingManuscripts": 288,
-    "reviewedVersePairs": 11917,
-    "remainingVersePairs": 11216
+    "reviewedManuscripts": 308,
+    "remainingManuscripts": 286,
+    "reviewedVersePairs": 12036,
+    "remainingVersePairs": 11097
   },
-  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 306-manuscript checkpoint. All 18 Portuguese chapters are fully compared. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit, Spanish, French, Arabic, Chinese and Portuguese. The remaining 288 manuscripts in 16 language editions remain pending, starting with Odia Chapter 1. The previously committed and browser-verified chapter-heading layout remains unchanged.",
+  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

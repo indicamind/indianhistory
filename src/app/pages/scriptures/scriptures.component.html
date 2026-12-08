@@ -36,7 +36,6 @@
     <div id="reading-controls" aria-hidden="true"></div>
     <app-scripture-controls [book]="book()!" [chapter]="chapter()!" [activeVerse]="activeVerse()" (chapterChange)="selectChapter($event)" (verseChange)="selectVerse($event)" />
     <div class="reader-layout">
-      <aside class="chapter-sidebar"><h2>{{ locale.translate('Chapters') }}</h2><nav [attr.aria-label]="locale.translate('Chapter navigation')">@for (item of book()!.chapters; track item.number) {<a [routerLink]="['/scriptures',book()!.slug,item.number]" [fragment]="chapterFragment(item.number)" [queryParams]="{lang:locale.language}" queryParamsHandling="merge" [attr.aria-current]="item.number===chapter()!.number?'page':null" [attr.aria-label]="locale.format('Chapter {number}',{number:item.number})" [title]="locale.language==='en' ? (item.displayTitle || item.title) : item.transliteration">{{ item.number }}</a>}</nav><p class="sidebar-title notranslate" [attr.lang]="chapter()!.displayTitleLanguage || 'sa'" dir="ltr" translate="no">{{ chapter()!.displayTitle || chapter()!.title }}</p></aside>
       <div class="reader-content">
         @if (book()!.slug === 'bhagavad-gita') {
           <app-associated-books class="scripture-recommendation chapter-book-recommendation" [books]="chapterBooks()" headingId="gita-chapter-book-title" />

@@ -1,7 +1,7 @@
 {
   "objective": "Verify intent and meaning against the approved English in all 18 Gita chapters and all 33 translations; correct departures without rewriting the English or Sanskrit.",
   "status": "in_progress",
-  "reviewDate": "2026-12-08",
+  "reviewDate": "2026-12-09",
   "scope": {
     "chapters": 18,
     "languages": [
@@ -91,7 +91,7 @@
     },
     "manuscriptsChecked": 594,
     "versePairsChecked": 23133,
-    "inventorySha256": "6785646349bc16fbc3c0cf85e63a078f15c43d55ad11a55369919b995d3a4d9d",
+    "inventorySha256": "af876e64082657f75da18133c0f409e60268dca81deb6257778ee615e27dccdf",
     "problems": []
   },
   "reviewed": [
@@ -7557,7 +7557,7 @@
       "editions": 34,
       "chapters": 18,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 308,
+      "reviewedFingerprintMatches": 310,
       "provesSemanticFidelity": false
     },
     "unitTests": {
@@ -7615,15 +7615,24 @@
         "corrected Chinese search terms at 1.13, 1.20, 2.8, 2.29, 3.1, 3.2, 3.23, 3.27, 3.35, 3.39, 4.1, 4.3, 4.27, 4.29, 4.34, 5.7, 5.13, 5.17, 5.25, 5.28, 6.9, 6.16, 6.30, 6.44, 6.14, 6.29, 6.46, 7.9, 7.13, 7.14, 7.18, 7.21, 7.22, 7.23, 7.25, 7.26, 7.27, 8.11, 8.19, 9.1, 9.3, 9.4, 9.6, 9.11, 9.13, 9.16, 9.20, 9.22, 9.31, 9.33, 10.9, 10.18, 10.24, 10.28, 10.41, 10.42, 11.7, 11.10, 11.12, 11.17, 11.19, 11.23, 11.28, 11.29, 11.35, 11.37, 11.45, 11.46, 11.51, 11.54, 12.7, 12.15, 12.16, 12.17, 13.1, 13.6, 13.9, 13.16, 13.21, 14.25, 15.10, 15.11, 15.16, 15.19, 16.3, 16.4, 16.6, 16.13, 16.20, 17.8, 17.9, 17.13, 17.14, 17.20, 18.2, 18.14, 18.17, 18.24, 18.29, 18.30, 18.33, 18.43, 18.49, 18.52, 18.53, 18.55, 18.61, 18.64, 18.69, 18.70, 18.73, 18.77",
         "reviewed Portuguese search terms at 1.25, 1.38, 2.19, 2.32, 2.55, 3.13, 3.35, 3.43, 4.1, 4.2, 4.11, 4.27, 5.23, 5.25, 6.9, 6.12, 6.19, 7.27, 8.4, 8.6, 8.13, 8.23, 9.22, 9.26, 10.11, 10.28, 11.2, 11.21, 11.32, 11.36, 11.37, 11.47, 11.48, 11.49, 12.10, 13.1, 13.6, 13.8, 13.13, 13.16, 13.20, 13.21, 13.23, 14.25, 15.1, 15.8, 15.9, 15.15, 15.16, 16.1, 16.2, 16.13, 16.20, 16.24, 17.5, 17.6, 17.12, 17.14, 17.18, 17.20, 17.22, 18.2, 18.4, 18.6, 18.17, 18.22, 18.24, 18.26, 18.28, 18.36, 18.39, 18.42, 18.44, 18.47, 18.52, 18.55, 18.58, 18.59, 18.62, 18.66, 18.67, 18.69",
         "corrected 11.37 first-creator title search in Hindi, Bengali, Filipino, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit, Spanish, French, Arabic, Chinese and Portuguese",
-        "reviewed Odia search terms at 1.38, 1.42, 1.43, 1.44, 2.8, 2.12, 2.14, 2.20, 2.29, 2.34, 2.43, 2.45, 2.47, 2.49, 2.50, 2.54, 2.64, 2.65, 2.69, 2.71"
+        "reviewed Odia search terms at 1.38, 1.42, 1.43, 1.44, 2.8, 2.12, 2.14, 2.20, 2.29, 2.34, 2.43, 2.45, 2.47, 2.49, 2.50, 2.54, 2.64, 2.65, 2.69, 2.71, 3.9, 3.10, 3.17, 3.21, 3.35, 3.36, 3.38, 4.1, 4.5, 4.6, 4.11, 4.20, 4.21, 4.22, 4.30"
       ],
       "method": "actual scripture and scripture-search services using local built assets; no installed-browser claim",
       "provesSemanticFidelity": false
     },
     "buildDiffAudit": {
       "refreshedSnapshots": 2,
-      "viewCountDeltas": {},
-      "viewCountOnlyGeneratedAssets": 0,
+      "viewCountDeltas": {
+        "ashoka-major-pillar-edict-2": {
+          "before": 9,
+          "after": 11
+        },
+        "ashoka-major-rock-edict-13": {
+          "before": 16,
+          "after": 17
+        }
+      },
+      "viewCountOnlyGeneratedAssets": 102,
       "correctedCommentaryFiles": 2,
       "metadataOnlySharePages": 0,
       "unrelatedChanges": 0,
@@ -7662,7 +7671,7 @@
     "reviewedVersePairs": 12121,
     "remainingVersePairs": 11012
   },
-  "validationStatus": "New correction batch awaits integrity checks, complete build and generated-asset verification; validation results below describe the previous completed batch.",
+  "validationStatus": "Passed integrity, translation completeness, all 299 unit tests, full website/offline build, generated-asset and ZIP inspection, and actual scripture/search service checks for the 310-manuscript checkpoint. Odia Chapters 1–4 are fully compared. All 18 Portuguese chapters remain fully compared. Complete semantic reviews cover all 18 chapters in Filipino, Hindi, Bengali, Tamil, Telugu, Marathi, Urdu, Gujarati, Kannada, Malayalam, Punjabi, Sanskrit, Spanish, French, Arabic, Chinese and Portuguese. The remaining 284 manuscripts in 16 language editions remain pending, starting with Odia Chapter 5. The previously committed and browser-verified chapter-heading layout remains unchanged.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

@@ -4606,6 +4606,58 @@
       ]
     },
     {
+      "language": "or",
+      "chapter": 11,
+      "versePairs": 55,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+      "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+      "translationFile": "content/translations/or/articles/bhagavad-gita-chapter-11.md",
+      "translationSha256": "ad1f34ca876c5f5eb230f7d295aabad73671a20a0753ab9262a6252e4cb86572",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata and introduction, all 55 full Meaning/Explanation pairs and BOTH complete Sources directly with approved English. Restore worlds versus people, inward teaching, divine hosts WITHIN forms, immediacy, unfailing guardian, perfected beings versus invented priests, heat-drinkers, trembling, steadiness, frightening mouths, direction toward destruction, undertaking, Krishna FIRST CREATOR title, ANCIENT Person, informality, prostration agency, explicit exclusions, difficult-to-behold wording and devotee ENTRY INTO KRISHNA. English-source provenance is already explicit.",
+        "Fully compared metadata/introduction and 11.1–8; retain imperishability, beings arising/dissolving contrasted with divine greatness, 7–10 preparation, affectionate lotus-eyed relation, affirmed sovereign form and conditional capacity with divine judgement, hundreds/thousands and ALL named hosts including TWO Ashvins, unprecedented disclosure including earthly beings/battlefield, moving/unmoving whole in ONE PLACE WITHIN HIS BODY and any requested sight, ordinary eye incapacity versus divine grant providing BOTH vision and capacity. ",
+        "Compared 11.9–20 completely: Sanjaya addresses Dhritarashtra, Hari/Krishna to Partha and power of yoga, all mouths/eyes/sights/ornaments/raised weapons and terrible anticipation, all garlands/garments/perfume/radiance/infinity/ALL directions, thousand suns SIMULTANEOUS with CONDITIONAL POSSIBLE resemblance, whole world MANY DIVISIONS within ONE PLACE/body with diversity/unity both, hair standing/bowed HEAD/joined HANDS and speaker names, lotus-seated Brahma/sages/divine serpents distinct from Krishna, countless arms/BELLIES/mouths/eyes and NO end/middle/beginning/boundary/centre, crown/mace/discus/fire/sun/difficult sight/immeasurability, imperishable highest knowable/resting place/eternal dharma/eternal Person attributed as Arjuna understanding, sun/moon EYES/fire FACE/heating universe, heaven-earth SPACE AND ALL directions BY HIM ALONE/THREE WORLDS tremble with terror and forthcoming fear/praise.",
+        "Compared 11.21–32 fully. Preserve gods ENTERING, SOME fearful praise with joined hands, SVASTI well-being and abundant hymns, every named group including TWO Ashvins/ancestors receiving offerings and ASURAS, worlds AND Arjuna trembling, all bodily mouths/eyes/arms/THIGHS/FEET/BELLIES/FANGS, colours/sky/gaping mouths/shining eyes and inner SELF shaken, steadiness AND peace lost/VISHNU address, literal fires at END OF TIME/disorientation/no refuge/plea grace/abode universe, ALL named Dhritarashtra sons/KINGS/BHISHMA/DRONA/CHARIOTEER SON KARNA/OWN-SIDE WARRIORS with kinship/honour/teacher context and Chapter1 deaths, rushing fanged mouths/TEETH/HEADS CRUSHED TO PIECES, BOTH ocean/rivers convergence and moth/fire DEATH images/haste and repeated destruction, ALL WORLDS consumed/licked ON EVERY SIDE and fierce radiance filling/scorching universe, primal identity/purpose question despite imperishable recognition with homage/grace, TIME GROWN MIGHTY undertaking WORLD DESTRUCTION and ALL OPPOSING warriors cease EVEN WITHOUT ARJUNA, preparing command to join killing ALREADY ACCOMPLISHED BY KRISHNA. ",
+        "Completed 11.33–55 and BOTH full Sources. Preserve ALL rise/renown/defeat/enjoy prosperous KINGDOM commands; opponents ALREADY KILLED BY KRISHNA and Arjuna MERELY INSTRUMENT, Savyasachin EITHER-HAND bow skill; each Drona/Bhishma/Jayadratha/Karna name and teacher/revered elder relation, explicit REQUIRED KILLING and fight/conquer promise; crowned Arjuna trembling/repeated bow/joined hands/faltering FEARFUL voice; world delight/devotion, Rakshasa terrified flight, all perfected hosts bow and Hrishikesha senses-lord. Correct 11.37 FIRST CREATOR as KRISHNA TITLE while Brahma is the comparison, retaining infinite/Lord gods/universe abode/imperishable/BEING AND NONBEING AND BEYOND BOTH and prior-to-creator claim. Preserve PRIMAL GOD but ANCIENT Person in 11.38, knower AND knowable/resting place/abode/pervasion, ALL Vayu/Yama/Agni/Varuna/moon/Prajapati/great-grandfather names and THOUSANDFOLD repeated homage, FRONT/BACK/EVERY SIDE/infinite strength/immeasurable might/pervades EVERYTHING therefore IS EVERYTHING without resolving fear; rash FRIEND naming from CARELESSNESS OR AFFECTION with not-denied affection, every recreation/rest/sitting/eating and alone/OTHERS circumstance, all requested pardon/unfailing/immeasurable titles, father ALL moving/unmoving/venerable GREATEST TEACHER/none equal therefore none greater in THREE WORLDS, BODY PROSTRATION and THREE father-son/friend-friend/beloved-beloved comparisons.",
+        "Preserve SIMULTANEOUS delight at NEVER-SEEN and fear/request prior gentler form, explicitly FOUR arms versus THOUSAND and all crown/mace/discus, Krishna OWN YOGA/FAVOUR and RADIANT/UNIVERSAL/INFINITE/PRIMAL form NEVER SEEN BY ANY OTHER, exclusion of Vedic STUDY/SACRIFICE/GIFTS/RITES/SEVERE AUSTERITY in HUMAN WORLD for anyone else, reassurance without erasing terrible form, Vasudeva own-form return/comfort and Arjuna gentle HUMAN form/recovered composure/normal state with 11.46 reference, difficulty EVEN GODS CONSTANTLY LONGING within the stated form-return sequence rather than imposing another interpretation, repeated means exclusion in 11.53, ALL THREE knowing/seeing IN TRUTH/ENTERING KRISHNA through UNDIVIDED DEVOTION without other object, ALL FIVE 11.55 conditions ACTS FOR HIM/HIGHEST AIM/HIS DEVOTEE/NO ATTACHMENT/NO HOSTILITY TO ANY BEING and combined service/purpose/devotion/disposition. Both Sources retain pinned revision/local transcription corrections/generated IAST/no imported upstream modern translations or commentary, Telang1882VIII XI public-domain comparison/ORIGINAL writing not reproduction, exact citations/URLs. English, Sanskrit/IAST and metadata identifiers/hashes unchanged."
+      ]
+    },
+    {
+      "language": "or",
+      "chapter": 12,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+      "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+      "translationFile": "content/translations/or/articles/bhagavad-gita-chapter-12.md",
+      "translationSha256": "9e4985c16518f50de3727ffd99dc114e83431b54fe391c8321c6aaaee3831553",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata, both introduction paragraphs, all 20 full Meaning/Explanation pairs in ranges 12.1–10 and 12.11–20, and all THREE complete Sources directly with approved English. English-source provenance already explicit. Restore repeated rather than continual practice in the alternative ladder and ranking; Krishna rather than reflexive practitioner self as worship/attention object in 12.2; remove invented not-unique contrast in 12.3; highest concern rather than prescribed duty in 12.10; possessiveness rather than affection in 12.13; firm resolve, resentment versus Explanation intolerance, personal demands versus all aspirations, undertakings rather than beginnings, and no expectation versus hopelessness.",
+        "Preserve Arjuna comparison of CONSTANTLY JOINED Krishna devotees versus IMPERISHABLE UNMANIFEST worshippers, most accomplished knowers and Krishna DEFINITE JUDGEMENT placing own devotees FIRST with HIGHEST TRUST and constant application; ALL EIGHT unmanifest qualities imperishable/indescribable/unmanifest/all-pervading/inconceivable/unchanging/unmoving/constant with DISTINCT Shankara UNMANIFEST BRAHMAN versus Ramanuja SELF DISTINCT MATTER, ALL senses fully restrained/EVERYWHERE even understanding/DELIGHT WELFARE ALL BEINGS and THEY TOO REACH HIM ALONE, GREATER DIFFICULTY stated TWICE for embodied people. Preserve ALL actions SURRENDERED IN HIM, HIM HIGHEST AIM, meditation and UNDIVIDED YOGA with no dividing aim, attention IN HIM and KRISHNA HIMSELF DELIVERER SOON from literal DEATH-BOUND BIRTH-DEATH OCEAN; BOTH mind AND understanding placed IN HIM ALONE and certain AFTERWARD dwelling NO DOUBT.",
+        "Preserve inability to hold steady attention as CONDITION for repeated ABHYASA return SEEKING ATTAIN HIM, inability EVEN TO PRACTISE as CONDITION for DEDICATED ACTION FOR KRISHNA with fulfilment result, inability EVEN THAT leading refuge HIS YOGA/SELF GOVERNANCE/FRUITS OF ALL ACTIONS relinquished. Preserve explicit ranking KNOWLEDGE ABOVE REPEATED PRACTICE/MEDITATION ABOVE KNOWLEDGE/FRUIT RENUNCIATION ABOVE MEDITATION/PEACE IMMEDIATELY, BOTH Shankara praise for person unable to sustain earlier disciplines versus Ramanuja detached ACTION AS PREPARATION FOR YET-UNMASTERED KNOWLEDGE AND MEDITATION, not collapsing philosophical differences.",
+        "Preserve hates NO BEING/FRIENDLY/COMPASSIONATE/NO POSSESSIVENESS OR EGOISM/equal SUFFERING AND HAPPINESS/FORGIVING, ALWAYS content/YOGA DISCIPLINED/SELF GOVERNED/FIRM RESOLVE/MIND AND UNDERSTANDING OFFERED and DEAR TO KRISHNA refrain, BOTH world UNDISTRESSED THROUGH HIM AND HE UNDISTRESSED BY WORLD plus elation/RESENTMENT in Meaning versus INTOLERANCE in Explanation/fear/agitation and both causal directions; no demands/pure/CAPABLE/IMPARTIAL/untroubled/ALL UNDERTAKINGS RENOUNCED, neither exults/HATES/GRIEVES/LONGS and BOTH GOOD AND BAD relinquished, all ENEMY-FRIEND/HONOUR-DISHONOUR/COLD-HEAT/HAPPINESS-SUFFERING pairs/no attachment; BLAME-PRAISE/equal/speech restraint/silence/WHATEVER COMES content/NO FIXED ABODE/steady understanding/DEVOTED. Preserve final FAITHFUL living of TAUGHT LIFE-GIVING DHARMA, HIS HIGHEST AIM and EXCEEDINGLY DEAR, nectar-like Explanation and every condition. ALL THREE Sources preserve pinned revision/local corrections/generated IAST/upstream modern exclusion/Telang1882VIII XII/public-domain comparison/ORIGINAL prose not reproduction, Shankara/Ramanuja contrasted unmanifest accounts/immediate sequence/practical comparisons/research-site modern translations NOT reproduced and all exact citations/URLs. English, Sanskrit/IAST and metadata identifiers/hashes unchanged."
+      ]
+    },
+    {
       "language": "pa",
       "chapter": 1,
       "versePairs": 47,
@@ -7674,13 +7726,11 @@
   ],
   "nextReview": {
     "language": "or",
-    "chapter": 11,
-    "completedRanges": [
-      "metadata and introduction",
-      "11.1–11.32 complete Meaning and Explanation"
-    ],
+    "chapter": 13,
+    "completedRanges": [],
     "remainingRanges": [
-      "11.33–11.55",
+      "metadata and introduction",
+      "13.1 through final verse",
       "complete Sources"
     ]
   },
@@ -7796,12 +7846,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 316,
-    "remainingManuscripts": 278,
-    "reviewedVersePairs": 12331,
-    "remainingVersePairs": 10802
+    "reviewedManuscripts": 318,
+    "remainingManuscripts": 276,
+    "reviewedVersePairs": 12406,
+    "remainingVersePairs": 10727
   },
-  "validationStatus": "Odia Chapters 1–10 and all 18 chapters in the 17 completed editions have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 316-manuscript checkpoint. The remaining 278 manuscripts across 16 editions remain in scope, starting with Odia Chapter 11. Structural and runtime checks do not prove semantic fidelity.",
+  "validationStatus": "New Odia Chapters 11–12 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 316-manuscript verified checkpoint.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -7823,10 +7873,10 @@
         "fr",
         "ar",
         "zh",
-        "pt"
+        "pt",
+        "or"
       ],
       "remainingLanguages": [
-        "or",
         "si",
         "ja",
         "ne",

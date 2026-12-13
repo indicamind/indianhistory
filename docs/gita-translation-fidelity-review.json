@@ -6442,6 +6442,55 @@
       ]
     },
     {
+      "language": "si",
+      "chapter": 13,
+      "versePairs": 35,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+      "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+      "translationFile": "content/translations/si/articles/bhagavad-gita-chapter-13.md",
+      "translationSha256": "a4ecfa0943931626da125706358cfe7c18f1576cec621163443e224c049b7cac",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete title/excerpt/tags, ALL THREE intro paragraphs, ALL35 Meaning/Explanation pairs, ALL THREE Sources directly English. Distinct nature/person field/knower knowledge/knowable, body constituents Brahman experiencer liberation nature acts/SELF neitheractsnorstained retained. Explicit numbering note13.1 Arjuna question yields35verses, othereditions OMIT OR UNNUMBER then Krishna13.1 laterrefsONELOWER preserved. English-source provenance queued.",
+        "13.1–12: THREEPAIRS noassumedIDENTITY (notjustequality), experiencer versusconditions fieldhelpsinquiry knowledgeobject and liberationguide;2bodyFIELD consciousSELFKNOWER bodily sensations/actions/changes WHATISKNOWN notlaterknowablegoal corrected;3KRISHNAKNOWER EVERYBODY TRUEKNOWLEDGE, SHANKARA ONE SELF manyknow ers apparent bodilylimitations versus RAMANUJA distinctindividualselves LORDKNOWS/GOVERNSALL bothretained;4allfieldnature changesorigins knowerIDENTITY POWERS explicit;5sagesVARIOUS sacredhymns firmlyREASONED Brahman statements, brahmasutrapada MAYdenote formulations identificationBrahmaSutras FURTHER interpretivequestion;6ALL FIVE elements ego understanding unmanifest TEN senses ONEMIND FIVE objects fiveperceptual/fiveaction capacities, mentalfacultiesFIELD notKNOWER;7desire aversion pleasurepain bodilyaggregate AWARENESS SUSTAININGRESOLVE (notintention/courage/retention) allchangingfield;8ALL NINE humility NOpretence noninjury PATIENCE straightforward teacherattendance purity steadiness selfrestraint;9senseobjectsDISPASSION egoless repeated BIRTHDEATHOLDAGEILLNESS sufferingLIMITATION;10NOattachment possessivechildrenSPOUSEhome evenmind BOTHdesired/undesired familyfortune bondage;11UNSWERVING exclusive devotion seclusion LITTLEdelight crowdedgatherings notabsoluteNOne;12selfknowledgeCONSTANCY knowledgeREALITYPURPOSE allcalledknowledge contraryIGNORANCE preparationselfrealisationliberation.",
+        "13.13–25: knowableBEGINNINGLESS SUPREMEBRAHMAN knowingIMMORTALITY NEITHER beingnorNONBEING Sanskrit sat/asat explained changingobjectsnotdefineit; ANADIMAT PARAM differingGRAMMATICALreadings SUPREME versusRELATIONKRISHNA explicitly retained.14ALLhandsfeet eyesheads mouths ears EVERYWHERE encompassesWHOLEWORLD bodycannotconfine Brahman Krishnaeveryfield.15BOTH sensesfunctions manifest YETnosenses supportsALL UNATTACHED qualitiesEXPERIENCES YETFREE notsubjectnature.16IT outsideinsideALLbeings movingANDunmoving both applyIT, subtle difficultordinaryperception FAR AND VERYNEAR.17UNDIVIDED appearsdivided sustainsABSORBSatdissolution producesrenewal, dispersalerrorcorrected.18LIGHTevenlights BEYONDDARK knowledge/KNOWN/goalTHROUGHknowledge HEARTSEVERYONE all3.19briefsummary FIELD knowledge KNOWABLE devoteeunderstands FIT ATTAINHISSTATE notautomaticattainment.20BOTHnature/spiritBEGINNINGLESS changesQUALITIES FROMNATURE experiencerdistinguished conjunctionembodiedlife;21NATUREeffects/instruments SELFexperiencepleasurepain differingroles retained.22naturequality attachment causes FAVOURABLE/UNFAVOURABLE WOMBS, E GOOD/EVIL WOMBS explicit, literalREBIRTH successiveembodiment differingconditions.23ALLSIXwitness permitter sustainer experiencer greatLORD SUPREMESELF, ShankaraSUPREMESELF versusRamanuja INDIVIDUALSELF superiorgovernsbody/senses/mind preserved.24knowingnature/spiritWITHqualities NOREBIRTH WHATEVERLIVINGMANNER knowledgeSUFFICIENT notaddedmoralcondition.25THREE approaches meditation SELFbySELF discriminatingKNOWLEDGE karmaACTION, distinctions realisation preserved.",
+        "13.26–35: OTHERSh earingteachingfromothers thenWORSHIP devotionwhatHEARD THEYTOO beyondDEATH alternativesalongside3means;27ALLbeings MOVING/STATIONARY fieldknowerCONJUNCTION;28undyingLORD equallyALL DYINGbeings whoseformslivesDIFFER, truevision;29LORDequaleverywhere SELFnotINJURESELF highestGOAL ignoranceidentifieswithperishingbody bondage released;30ALLACTIONS BYNATUREALONE SELFNONAGENT bodily sensory MENTAL allnature, consciousknower DOESNOTDO;31separatebeings RESTONE EXPANDTHATALONE seeBrahman attainment, noerasingdiversity;32BEGINNINGLESS NOGUNAS IMPERISHABLE SUPREMESELF INBODY neitherACTSnorSTAINED;33SPACEpervadeseverywhere SUBTLETY unstained selfBODY unaffected bodilychangesconsequences;34ONESUN WHOLEWORLD ONEKNOWER WHOLEFIELD body senses mentalknown CONSCIOUSpresence notilluminatedworlditself;35EYE KNOWLEDGE BOTHdistinction body/self ANDrelease natureCONJUNCTION causesATTACHMENTREPEATEDBIRTH supreme. ALLSources exactURLs/pinnedSanskrit hash/Unlicense/localcorrections/modernupstreamnotimported/Telang1882VIII XIII originalEnglishnotreproduction, contrastingShankaraRamanuja knowingLord and SOURCEPROJECTNUMBERS openingKrishna13.1 ONELOWER thanreader retained."
+      ]
+    },
+    {
+      "language": "si",
+      "chapter": 14,
+      "versePairs": 27,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+      "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+      "translationFile": "content/translations/si/articles/bhagavad-gita-chapter-14.md",
+      "translationSha256": "e363e6073a082f69bce4a96a19502c029c4a178d61f23b4bb4c908df36b5ad2b",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared full metadata, both introductions, ALL27 full Meaning/Explanation pairs and ALL THREE full Sources directly English. Title THREE NATURESTRANDS/gunas, excerpt EVERYverse qualities/freedomBEYOND, intro allthree NATUREBORN IMPERISHABLEselfBOUNDS effectsCONDUCT KNOWLEDGE REBIRTH and release Arjuna asks signs answer qualities UNWAVERINGDEVOTION retained; English-source provenance queued.",
+        "14.1–14: AGAIN HIGHEST knowledge BESTFORMS ALLsages SUPREMEPERFECTION FROMHERE;2REFUGE knowledge LIKENESS(notidentity) KrishnaNATURE NOBIRTHCREATION NODISTRESSDISSOLUTION literalcosmiccycle;3GREAT BRAHMAN GENERATIVENATURE WOMB KrishnaSEED ALLbeings conjunction;4ALLFORMS ALLWOMBS commonwomb KrishnaSEEDGIVINGFATHER distinctionsbirthforms intact;5ALLTHREEgun as NATUREBORN BIND IMPERISHABLE EMBODIEDSELF BODY and imperishabilityALONE NOTfreedom;6SATTVA PURE ILLUMINATES FREEdisorder BIND ATTACHMENT BOTHHAPPINESS KNOWLEDGE evenDESIRABLEnotliberation;7RAJAS PASSION ARISING WITHCRAVINGATTACHMENT (not added FROMcause) BIND ACTION attachment activitydesiredFRUITS;8TAMAS IGNORANCEBORN DELUDESALL EMBODIED heedlessness LAZINESS SLEEP concealsknowledge NEGLECT;9three DIFFERENTBONDS happiness/action/heedlessness knowledgeCOVERING allretained;10ALTERNATINGPREDOMINANCE ALLTHREEPAIRS eachovercomestwo knowledge desire activityignorance effect;11ALLBODYGATES senses knowledgeILLUMINATION sattvaINCREASE;12ALLGREED OUTWARDACTIVITY UNDERTAKINGWORKS RESTLESSNESS CRAVING rajasINCREASE;13ALLlackILLUMINATION INACTIVITY HEEDLESSNESS DELUSION tamasINCREASE;14CONDITION ATDEATH sattvaPUREWORLDS KNOWHIGHEST favorableBUT chapterultimateBEYONDallthree birthdeath.",
+        "14.15–27: dyingRAJAS bornACTIONATTACHED, dyingTAMAS DELUDEDBIRTHS/BEINGS literalREBIRTH notpsychologicalmetaphor;16GOODACTION PURE SATTVICFRUIT RAJAS SUFFERING TAMAS IGNORANCE favorableFRUITstillWITHINthree liberationrequiresBEYOND;17KNOWLEDGE SATTVA GREED RAJAS HEEDLESSNESSDELUSIONIGNORANCE TAMAS all3;18UPWARD SATTVA MIDDLE RAJAS LOWESTTAMAS DOWNWARD rankedDESTINATIONS retained;19NOAGENT OTHERGUNAS knowBEYOND attainHISSTATE natureagency SELFnonagent precedingchapter;20BODYPRODUCING gunas passedbeyond FREE sufferingBIRTHDEATHOLDAGE IMMORTALITY;21ALLTHREEQUESTIONS signs/conduct/HOWcross sameasCh2settledwisdom;22ALLilluminationACTIVITYDELUSION NOHATEARISING NOLONGINGCEASING evenTAMAS;23IMPARTIALobserver UNSHAKEN firmGUNASOPERATE NATURE movement, no longer IDENTIFYSELFwiththem (notchangebeing);24SELFESTABLISHED EQUALpleasurepain EARTHSTONEGOLD pleasant/unpleasant blame/PERSONALPRAISE allpairs intact;25honourdishonour FRIENDENEMY SIDES SELFDRIVENALLundertakings notjustSELFISH, Edesire-driveninitiatives fruitbondage retained;26WHOEVERSERVES KRISHNA UNDEVIATING BHAKTIYOGA crossesGUNAS FITFORBRAHMANSTATE notautomaticfullattainment;27KRISHNAFOUNDATION IMMORTAL IMPERISHABLEBRAHMAN EVERLASTINGDHARMA COMPLETEHAPPINESS, EENDURING ratherstable;SHANKARA INNERSELF recognisedSUPREMESELF KNOWLEDGE versus RAMANUJA LORD BASISLIBERATEDSTATE HAPPINESS UNWAVERINGDEVOTION REFUGE bothpreserved. ALL Sources exactURLs citations pinnedSanskrit hash/Unlicense/localcorrections/no modernupstreamimport/Telang1882VIII XIV originalEnglishnotreproduction/DIFFERENT originalSanskrit14.27KrishnafoundationBrahmanLIBERATION kept."
+      ]
+    },
+    {
       "language": "ta",
       "chapter": 1,
       "versePairs": 47,
@@ -8178,13 +8227,14 @@
   ],
   "nextReview": {
     "language": "si",
-    "chapter": 13,
+    "chapter": 15,
     "completedRanges": [
-      "metadata and introduction including verse-numbering note",
-      "13.1–13.35 complete Meaning and Explanation",
-      "complete Sources"
+      "metadata and introduction",
+      "15.1–15.11 complete Meaning and Explanation"
     ],
     "remainingRanges": [
+      "15.12 through final verse",
+      "complete Sources",
       "apply queued corrections",
       "commit and verify correction batch"
     ]
@@ -8307,12 +8357,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 336,
-    "remainingManuscripts": 258,
-    "reviewedVersePairs": 13107,
-    "remainingVersePairs": 10026
+    "reviewedManuscripts": 338,
+    "remainingManuscripts": 256,
+    "reviewedVersePairs": 13169,
+    "remainingVersePairs": 9964
   },
-  "validationStatus": "Sinhala Chapters 1–12 and all 18 chapters in each of the 18 completed editions have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 336-manuscript checkpoint. The remaining 258 manuscripts across 15 editions remain in scope, starting with Sinhala Chapter 13. Structural and runtime checks do not prove semantic fidelity.",
+  "validationStatus": "New Sinhala Chapters 13–14 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 336-manuscript verified checkpoint.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

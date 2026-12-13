@@ -4658,6 +4658,58 @@
       ]
     },
     {
+      "language": "or",
+      "chapter": 13,
+      "versePairs": 35,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+      "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+      "translationFile": "content/translations/or/articles/bhagavad-gita-chapter-13.md",
+      "translationSha256": "1ce0cd3328d10b7449a684366cef9990011c637a7a6fa8652e0e3cf0a6c0f59f",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared full metadata, ALL THREE introduction paragraphs, all 35 full Meaning/Explanation pairs in ranges 13.1–10, 13.11–22 and 13.23–35, and ALL THREE complete Sources with approved English. Restore English-source provenance, knows versus future knowing, ALSO Krishna rather than Krishna ALONE, mental faculties, further interpretive question, bodily aggregate not many bodies, sustaining resolve, patience, Odia characters, spouse, possessive clinging, LITTLE delight, devotional object, absorber/source of coming forth, attained state, effects/instruments, sustainer, discriminating knowledge, self-through-self and freedom specifically from NATURES gunas.",
+        "Preserve local Arjuna question numbered13.1/35 VERSES, other editions OMIT OR UNNUMBER question with Krishna reply13.1 and later references ONE LOWER, all nature/person/field/knower/knowledge/knowable pairs without assumed IDENTITY and liberation purpose, body as FIELD and CONSCIOUS SELF KNOWER/sensations-actions-changes known, Krishna ALSO KNOWER EVERY FIELD with DISTINCT Shankara ONE SELF APPEARING THROUGH BODILY LIMITS versus Ramanuja INDIVIDUAL SELVES DISTINCT LORD KNOWING/GOVERNING ALL. Preserve field nature/modifications/origins and KNOWER identity/POWERS, sages MANY WAYS/separate HYMNS/firm REASONING with brahma-sutra-pada formulations and OPEN further identification question, all FIVE GREAT ELEMENTS/EGO/UNDERSTANDING/UNMANIFEST/TEN SENSES/FIVE PERCEPTION PLUS FIVE ACTION/ONE MIND/FIVE OBJECTS, ALL mental faculties IN KNOWN NATURE rather than KNOWER.",
+        "Preserve desire/aversion/pleasure/pain/BODILY AGGREGATE/AWARENESS IN IT/SUSTAINING RESOLVE as FIELD AND MODIFICATIONS with physical/mental life distinguished KNOWER; ALL humility/no pretence/noninjury/patience/straightness/TEACHER SERVICE/purity/steadiness/SELF RESTRAINT as required knowledge preparation, dispassion toward SENSE OBJECTS/NO I CLAIM/repeated suffering-LIMITATION of BIRTH/DEATH/OLD AGE/ILLNESS, children/SPOUSE/HOME/LIKE and possessive cling/family attachment/desired-UNDESIRED events EVEN MIND, unwavering UNDIVIDED devotion to Krishna/no other object/secluded places/LITTLE DELIGHT CROWDED SOCIAL GATHERINGS and Explanation withdrawal, constant SELF KNOWLEDGE/purpose of REALITY KNOWLEDGE/ENTIRE LIST FROM13.8 KNOWLEDGE/OTHERWISE IGNORANCE with PREPARATION AND SUSTAINED REALISATION/LIBERATION.",
+        "Preserve BEGINNINGLESS SUPREME BRAHMAN whose knowledge IMMORTALITY, NEITHER SAT NOR ASAT/BEING-NONBEING not definable as changing objects and BOTH anadimat param grammatical readings SUPREME versus RELATION KRISHNA. All hands/feet/eyes/HEADS/MOUTHS/EARS EVERYWHERE/world-encompassing/no single body, ALL SENSE FUNCTIONS yet NO SENSES/UNATTACHED SUSTAINS ALL/FREE GUNAS YET EXPERIENCES GUNAS and nature presence NOT SUBJECT LIMITS, INSIDE AND OUTSIDE ALL BEINGS/MOVING-UNMOVING/SUBTLETY DIFFICULT/far AND VERY NEAR and explained WHY, UNDIVIDED AS THOUGH DIVIDED/SUSTAINER/ABSORBER/SOURCE and Explanation MAINTENANCE/DESTRUCTION/RENEWED CREATION, LIGHT OF LIGHTS/BEYOND DARKNESS/KNOWLEDGE/KNOWABLE/KNOWLEDGE-REACHED GOAL/EVERY HEART, devotee UNDERSTANDS then FIT TO ATTAIN HIS STATE not automatic attainment.",
+        "Preserve BOTH NATURE AND SPIRIT BEGINNINGLESS, MODIFICATIONS/GUNAS FROM NATURE, nature PRODUCES EFFECTS/INSTRUMENTS including BODY/FACULTIES versus SPIRIT EXPERIENCES PLEASURE-PAIN, nature-situated experiencer and ATTACHMENT to GUNAS causing favourable-UNFAVOURABLE WOMBS with Explanation GOOD-EVIL WOMBS/rebirth/conscious self repeated embodiments differing by attachment. ALL witness/PERMITTER/SUSTAINER/EXPERIENCER/GREAT LORD/SUPREME SELF titles with DISTINCT Shankara SUPREME SELF versus Ramanuja INDIVIDUAL SELF SUPERIOR/GOVERNING BODY/SENSES/MIND, KNOWING SUFFICIENT NO REBIRTH WHATEVER MANNER OF LIVING, THREE MEDITATION THROUGH SELF/SELF WITHIN SELF/DISCRIMINATING SELF-NATURE KNOWLEDGE/ACTION YOGA approaches plus OTHERS HEAR FROM OTHERS/WORSHIP/DEVOTED TO HEARD/TOO BEYOND DEATH, ALL MOVING AND UNMOVING BEINGS from FIELD-KNOWER CONJUNCTION.",
+        "Preserve EQUAL SUPREME LORD ALL BEINGS/UNDYING WITHIN DYING not identical bodily forms, EQUAL SIGHT removes SELF INJURY THROUGH SELF caused PERISHABLE BODY IDENTIFICATION and BONDAGE/HIGHEST GOAL, ALL ACTION BY NATURE ALONE/SELF NONAGENT and actual BODY/SENSE/MENTAL PROCESSES continue, SEPARATE BEINGS REST IN ONE and EXPAND FROM THAT ALONE/ATTAIN BRAHMAN, BEGINNINGLESS AND FREE NATURE GUNAS causes IMPERISHABILITY/IN BODY NEITHER ACTS NOR STAINED, SPACE SUBTLETY unstained/SELF THROUGHOUT BODY unaffected by bodily changes/consequences and ONE SUN ENTIRE WORLD/ONE KNOWER WHOLE FIELD illumination distinction, EYE OF KNOWLEDGE BOTH FIELD-KNOWER DIFFERENCE AND RELEASE NATURE CONJUNCTION causing ATTACHMENT/REBIRTH to SUPREME. ALL Sources preserve pinned revision/local corrections/generated IAST/upstream modern exclusions/Telang1882VIII XIII/public-domain comparison/ORIGINAL not reproduced text/Shankara-Ramanuja distinctions/LOCAL13.1 vs source-project reply13.1 LOWER numbering/all exact citations/URLs. English, original Sanskrit/IAST and metadata identifiers/hashes remain unchanged."
+      ]
+    },
+    {
+      "language": "or",
+      "chapter": 14,
+      "versePairs": 27,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+      "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+      "translationFile": "content/translations/or/articles/bhagavad-gita-chapter-14.md",
+      "translationSha256": "b4a3981db41c7fba74ce16b626970383021ecce1e6bf0e636e17a435bd787328",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata and BOTH introduction paragraphs, all 27 full Meaning/Explanation pairs in ranges 14.1–13 and 14.14–27, and ALL THREE complete Sources directly against approved English. English-source provenance already explicit. Restore devotion object Krishna, likeness not equality, embodied forms, illuminating not merely shining, rajas arising WITH not FROM craving/attachment, pure WORLDS of knowers OF HIGHEST, attained state, misidentification rather than literal self merging, self-driven undertakings rather than selfish beginnings, and enduring Explanation versus everlasting Meaning.",
+        "Preserve HIGHEST/BEST knowledge AGAIN/ALL sages perfection FROM HERE and liberation defined no birth CREATION/no distress DISSOLUTION, knowledge refuge and SADHARMYA LIKENESS DIVINE NATURE freeing recurring cosmic cycles, GREAT BRAHMAN AS KRISHNAS WOMB/SEED PLACEMENT/NATURE GENERATIVE/ALL BEINGS CONJUNCTION, EVERY FORM IN ALL WOMBS with NATURE WOMB and KRISHNA SEED-GIVING FATHER without reducing to metaphor; all THREE GUNAS BORN NATURE and IMPERISHABLE EMBODIED SELF bound IN BODY, imperishability alone NOT freedom. SATTVA PURE/ILLUMINATING/FREE DISORDER yet BOTH HAPPINESS AND KNOWLEDGE ATTACHMENT BIND/EVEN DESIRABLE GUNAS MUST TRANSCEND, RAJAS PASSION/arising WITH CRAVING AND ATTACHMENT/BINDS ACTION ATTACHMENT/seeks activity and FRUIT/greed undertakings unrest, TAMAS BORN IGNORANCE/DELUDES ALL EMBODIED/HEEDLESSNESS LAZINESS SLEEP and KNOWLEDGE COVERING/NEGLECT.",
+        "Preserve every sattva-HAPPINESS/rajas-ACTION/tamas-KNOWLEDGE COVERING HEEDLESSNESS bond, ALL SIX alternating dominance relations and gunic strength affecting knowledge/desire/activity/ignorance, ALL BODY GATES light/knowledge with gates SENSES and clarity SIGN, greed/OUTWARD ACTIVITY/WORK UNDERTAKINGS/restlessness/craving with distinct acquisition/object/quiet mechanisms, tamas NO ILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION. SATTVA AT DEATH pure WORLDS of knowers highest as favourable result still BELOW release ALL GUNAS; RAJAS DEATH rebirth AMONG ACTION-ATTACHED/TAMAS DEATH DELUDED BIRTHS, good ACTION PURE SATTVIC FRUIT versus RAJAS SUFFERING/TAMAS IGNORANCE and liberation BEYOND, knowledge/greed/heedlessness-delusion-ignorance ORIGINS, UPWARD/MIDDLE/DOWNWARD destination ranking with LOWEST TAMASIC OPERATION explicit.",
+        "Preserve no agent APART GUNAS and KNOW BEYOND GUNAS leading KRISHNA STATE, nature-action/self-nonagent link Chapter13, BODY PRODUCING THREE qualities and beyond frees BIRTH/DEATH/OLD AGE SUFFERING to IMMORTALITY, ALL THREE Arjuna questions SIGNS/CONDUCT/HOW TRANSCEND with Chapter2 resemblance. NONE of illumination/activity/DELUSION hated WHEN ARISE and none LONGED WHEN CEASE with BOTH conditions/ALL THREE, IMPARTIAL WITNESS UNMOVED/FIRM GUNAS THEMSELVES OPERATING/no SELF MISIDENTIFICATION, equal PLEASURE-PAIN/SELF-ESTABLISHED/EARTH LUMP-STONE-GOLD/pleasant-UNPLEASANT/blame-PERSONAL PRAISE/value distinctions no disturbance, HONOUR-DISHONOUR/FRIEND AND ENEMY SIDES/ALL SELF-DRIVEN UNDERTAKINGS gone and Explanation DESIRE-DRIVEN FRUIT BINDING INITIATIVES, UNWAVERING SERVICE TO KRISHNA through BHAKTI YOGA transcends gunas/makes FIT BRAHMAN STATE not automatic attainment, KRISHNA FOUNDATION IMMORTAL IMPERISHABLE BRAHMAN/EVERLASTING DHARMA/COMPLETE HAPPINESS with Explanation ENDURING dharma, DISTINCT Shankara INNER SELF KNOWN SUPREME THROUGH KNOWLEDGE versus Ramanuja LORD BASIS LIBERATED STATE/HAPPINESS THROUGH UNWAVERING DEVOTION AND REFUGE. ALL Sources retain pinned revision/local corrections/generated IAST/upstream modern exclusions/Telang1882VIII XIV/public-domain comparison/ORIGINAL prose not reproduced, original Sanskrit Shankara/Ramanuja different foundation/liberation accounts, exact citations/URLs. English, Sanskrit/IAST and metadata identifiers/hashes unchanged."
+      ]
+    },
+    {
       "language": "pa",
       "chapter": 1,
       "versePairs": 47,
@@ -7726,15 +7778,12 @@
   ],
   "nextReview": {
     "language": "or",
-    "chapter": 13,
-    "completedRanges": [
-      "metadata and introduction",
-      "13.1–13.35 complete Meaning and Explanation",
-      "complete Sources"
-    ],
+    "chapter": 15,
+    "completedRanges": [],
     "remainingRanges": [
-      "apply queued corrections",
-      "commit and verify correction batch"
+      "metadata and introduction",
+      "15.1 through final verse",
+      "complete Sources"
     ]
   },
   "validation": {
@@ -7849,12 +7898,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 318,
-    "remainingManuscripts": 276,
-    "reviewedVersePairs": 12406,
-    "remainingVersePairs": 10727
+    "reviewedManuscripts": 320,
+    "remainingManuscripts": 274,
+    "reviewedVersePairs": 12468,
+    "remainingVersePairs": 10665
   },
-  "validationStatus": "Odia Chapters 1–12 and all 18 chapters in the 17 completed editions have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 318-manuscript checkpoint. The remaining 276 manuscripts across 16 editions remain in scope, starting with Odia Chapter 13. Structural and runtime checks do not prove semantic fidelity.",
+  "validationStatus": "New Odia Chapters 13–14 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 318-manuscript verified checkpoint.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

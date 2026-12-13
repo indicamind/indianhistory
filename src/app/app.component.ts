@@ -110,7 +110,7 @@ export class AppComponent implements AfterViewInit {
     const path = contentPath(rawPath)?.path ?? rawPath;
     this.isPersonalityPage.set(/^\/personality\/[^/]+$/.test(path));
     this.isScripturePage.set(/^\/scriptures(?:\/|$)/.test(path));
-    this.isBookLibrary.set(path === '/books');
+    this.isBookLibrary.set(path === '/books' || path === '/book-reviews' || /^\/book-reviews\/[^/]+$/.test(path));
     if (this.isScripturePage()) {
       this.highlightedBook.set(null);
       this.storyBookIsbns.set([]);

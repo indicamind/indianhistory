@@ -659,5 +659,7 @@
   "Started": "Begonnen",
   "Not started": "Nicht begonnen",
   "Completed": "Abgeschlossen",
-  "No scriptures match this filter.": "Keine Schriften entsprechen diesem Filter."
+  "No scriptures match this filter.": "Keine Schriften entsprechen diesem Filter.",
+  "Read deep summary": "Ausführliche Zusammenfassung lesen",
+  "{count} min read": "{count} Min. Lesezeit"
 }

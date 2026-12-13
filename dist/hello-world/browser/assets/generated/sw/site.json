@@ -593,5 +593,12 @@
   "Brahmasphutasiddhanta": "Brāhmasphuṭasiddhānta",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "Maandishi ya Brahmagupta ya mwaka 628 BK kuhusu unajimu wa kihisabati, hesabu, aljebra, na jiometri ya tufe.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "Nakala ya Kisanskrit kutoka toleo la Benares la 1902 la Sudhākara Dvivedin (sura 24).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "Brahmagupta kwenye jukwaa la uchunguzi akiwa na tufe la astronomia, gnomon, na michoro ya nyota."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "Brahmagupta kwenye jukwaa la uchunguzi akiwa na tufe la astronomia, gnomon, na michoro ya nyota.",
+  "Reading status": "Hali ya usomaji",
+  "Started": "Imeoshwa",
+  "Not started": "Haijaanza",
+  "Completed": "Imekamilika",
+  "No scriptures match this filter.": "Hakuna maandiko yanayolingana na kichujio hiki.",
+  "Read deep summary": "Soma muhtasari wa kina",
+  "{count} min read": "Dakika {count} za kusoma"
 }

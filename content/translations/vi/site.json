@@ -598,5 +598,7 @@
   "Started": "Đang đọc",
   "Not started": "Chưa bắt đầu",
   "Completed": "Đã hoàn thành",
-  "No scriptures match this filter.": "Không có kinh điển nào khớp với bộ lọc này."
+  "No scriptures match this filter.": "Không có kinh điển nào khớp với bộ lọc này.",
+  "Read deep summary": "Đọc tóm tắt chi tiết",
+  "{count} min read": "{count} phút đọc"
 }

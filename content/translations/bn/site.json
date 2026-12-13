@@ -651,5 +651,7 @@
   "Started": "শুরু হয়েছে",
   "Not started": "শুরু হয়নি",
   "Completed": "সম্পূর্ণ",
-  "No scriptures match this filter.": "এই ফিল্টারে কোনো শাস্ত্র নেই।"
+  "No scriptures match this filter.": "এই ফিল্টারে কোনো শাস্ত্র নেই।",
+  "Read deep summary": "বিস্তারিত সারসংক্ষেপ পড়ুন",
+  "{count} min read": "{count} মিনিটের পাঠ"
 }

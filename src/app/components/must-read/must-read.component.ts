@@ -1,20 +1,24 @@
 import { AfterViewInit, Component, ElementRef, OnDestroy, ViewChild, computed, inject, input, signal } from '@angular/core';
+import { RouterLink } from '@angular/router';
 import { booksForMode, recommendedBooks } from '../../data/recommended-books';
 import { WebpPipe } from '../../pipes/webp.pipe';
 import { WebpFallbackDirective } from '../../directives/webp-fallback.directive';
 import { filterBooks } from '../../utils/book-catalogue';
 import { LocaleService } from '../../i18n/locale.service';
 import { DevModeService } from '../../services/dev-mode.service';
+import { BookReviewSummary, BookReviewsService } from '../../services/book-reviews.service';
 
 @Component({
   selector: 'app-must-read',
-  imports: [WebpPipe, WebpFallbackDirective],
+  imports: [RouterLink, WebpPipe, WebpFallbackDirective],
   templateUrl: './must-read.component.html',
   styleUrl: './must-read.component.css',
 })
 export class MustReadComponent implements AfterViewInit, OnDestroy {
   readonly locale = inject(LocaleService);
   readonly devMode = inject(DevModeService);
+  private readonly bookReviews = inject(BookReviewsService);
+  readonly reviewIndex = signal<Record<string, BookReviewSummary>>({});
   readonly presentation = input<'full' | 'bottom'>('full');
   readonly excludeIsbns = input<string[]>(recommendedBooks[0] ? [recommendedBooks[0].isbn10] : []);
   readonly query = signal('');
@@ -37,6 +41,7 @@ export class MustReadComponent implements AfterViewInit, OnDestroy {
   private observer?: IntersectionObserver;
 
   ngAfterViewInit(): void {
+    void this.bookReviews.getIndex().then((index) => this.reviewIndex.set(index)).catch(() => undefined);
     if (typeof IntersectionObserver === 'undefined' || !this.loadMoreSentinel) return;
     this.observer = new IntersectionObserver(entries => {
       if (entries.some(entry => entry.isIntersecting)) this.loadMore();
@@ -58,6 +63,10 @@ export class MustReadComponent implements AfterViewInit, OnDestroy {
     this.linkFilter.set('all');
     this.category.set('all');
     this.visibleCount.set(24);
+  }
+
+  reviewFor(isbn10: string): BookReviewSummary | undefined {
+    return this.reviewIndex()[isbn10];
   }
 
   loadMore(): void {

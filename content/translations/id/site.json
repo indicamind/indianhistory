@@ -651,5 +651,7 @@
   "Started": "Sedang dibaca",
   "Not started": "Belum dimulai",
   "Completed": "Selesai",
-  "No scriptures match this filter.": "Tidak ada kitab suci yang cocok dengan filter ini."
+  "No scriptures match this filter.": "Tidak ada kitab suci yang cocok dengan filter ini.",
+  "Read deep summary": "Baca ringkasan mendalam",
+  "{count} min read": "{count} mnt baca"
 }

@@ -598,5 +598,7 @@
   "Started": "읽는 중",
   "Not started": "시작 전",
   "Completed": "완료",
-  "No scriptures match this filter.": "이 필터와 일치하는 경전이 없습니다."
+  "No scriptures match this filter.": "이 필터와 일치하는 경전이 없습니다.",
+  "Read deep summary": "상세 요약 읽기",
+  "{count} min read": "읽기 약 {count}분"
 }

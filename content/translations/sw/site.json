@@ -598,5 +598,7 @@
   "Started": "Imeoshwa",
   "Not started": "Haijaanza",
   "Completed": "Imekamilika",
-  "No scriptures match this filter.": "Hakuna maandiko yanayolingana na kichujio hiki."
+  "No scriptures match this filter.": "Hakuna maandiko yanayolingana na kichujio hiki.",
+  "Read deep summary": "Soma muhtasari wa kina",
+  "{count} min read": "Dakika {count} za kusoma"
 }

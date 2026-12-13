@@ -651,5 +651,7 @@
   "Started": "தொடங்கியது",
   "Not started": "தொடங்காதது",
   "Completed": "முடிந்தது",
-  "No scriptures match this filter.": "இந்த வடிகட்டிக்குப் பொருந்தும் நூல்கள் இல்லை."
+  "No scriptures match this filter.": "இந்த வடிகட்டிக்குப் பொருந்தும் நூல்கள் இல்லை.",
+  "Read deep summary": "விரிவான சுருக்கத்தைப் படிக்கவும்",
+  "{count} min read": "{count} நிமிட வாசிப்பு"
 }

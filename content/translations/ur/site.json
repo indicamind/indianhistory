@@ -651,5 +651,7 @@
   "Started": "شروع شدہ",
   "Not started": "شروع نہیں ہوا",
   "Completed": "مکمل",
-  "No scriptures match this filter.": "اس فلٹر سے کوئی متن مطابقت نہیں رکھتا۔"
+  "No scriptures match this filter.": "اس فلٹر سے کوئی متن مطابقت نہیں رکھتا۔",
+  "Read deep summary": "تفصیلی خلاصہ پڑھیں",
+  "{count} min read": "{count} منٹ کا مطالعہ"
 }

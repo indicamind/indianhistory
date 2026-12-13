@@ -646,5 +646,12 @@
   "Brahmasphutasiddhanta": "ବ୍ରାହ୍ମସ୍ଫୁଟସିଦ୍ଧାନ୍ତ",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "ଗାଣିତିକ ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ, ପାଟୀଗଣିତ, ବୀଜଗଣିତ ଓ ଗୋଳଜ୍ୟାମିତି ଉପରେ ବ୍ରହ୍ମଗୁପ୍ତଙ୍କ ୬୨୮ ଖ୍ରୀଷ୍ଟାବ୍ଦର ଗ୍ରନ୍ଥ।",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "ସୁଧାକର ଦ୍ୱିବେଦୀଙ୍କ ୧୯୦୨ ବାରାଣସୀ ସଂସ୍କରଣରୁ ସଂସ୍କୃତ ପାଠ (୨୪ ଅଧ୍ୟାୟ)।",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "ବେଧଶାଳା ଛାତ ଉପରେ ଗୋଳଯନ୍ତ୍ର, ଶଙ୍କୁ ଏବଂ ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ ଚିତ୍ର ସହିତ ବ୍ରହ୍ମଗୁପ୍ତ।"
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "ବେଧଶାଳା ଛାତ ଉପରେ ଗୋଳଯନ୍ତ୍ର, ଶଙ୍କୁ ଏବଂ ଜ୍ୟୋତିର୍ବିଜ୍ଞାନ ଚିତ୍ର ସହିତ ବ୍ରହ୍ମଗୁପ୍ତ।",
+  "Reading status": "ପଠନ ସ୍ଥିତି",
+  "Started": "ଆରମ୍ଭ ହୋଇଛି",
+  "Not started": "ଆରମ୍ଭ ହୋଇନାହିଁ",
+  "Completed": "ସମ୍ପୂର୍ଣ୍ଣ",
+  "No scriptures match this filter.": "ଏହି ଫିଲ୍ଟର ସହିତ କୌଣସି ଶାସ୍ତ୍ର ମେଳ ଖାଉନାହିଁ।",
+  "Read deep summary": "ବିସ୍ତୃତ ସାରାଂଶ ପଢ଼ନ୍ତୁ",
+  "{count} min read": "{count} ମିନିଟ୍ ପଠନ"
 }

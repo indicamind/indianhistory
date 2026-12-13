@@ -598,5 +598,7 @@
   "Started": "Iniziati",
   "Not started": "Non iniziati",
   "Completed": "Completati",
-  "No scriptures match this filter.": "Nessun testo corrisponde a questo filtro."
+  "No scriptures match this filter.": "Nessun testo corrisponde a questo filtro.",
+  "Read deep summary": "Leggi il riassunto completo",
+  "{count} min read": "{count} min di lettura"
 }

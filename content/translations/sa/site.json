@@ -653,5 +653,7 @@
   "Started": "आरब्धम्",
   "Not started": "अनारब्धम्",
   "Completed": "समाप्तम्",
-  "No scriptures match this filter.": "अस्मिन् विभागे कोऽपि ग्रन्थः नास्ति।"
+  "No scriptures match this filter.": "अस्मिन् विभागे कोऽपि ग्रन्थः नास्ति।",
+  "Read deep summary": "विस्तृतं सारांशं पठत",
+  "{count} min read": "{count} निमेषाणां पठनम्"
 }

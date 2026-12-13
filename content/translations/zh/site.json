@@ -651,5 +651,7 @@
   "Started": "已开始",
   "Not started": "未开始",
   "Completed": "已完成",
-  "No scriptures match this filter.": "没有符合此筛选条件的经典。"
+  "No scriptures match this filter.": "没有符合此筛选条件的经典。",
+  "Read deep summary": "阅读深度书摘",
+  "{count} min read": "阅读约 {count} 分钟"
 }

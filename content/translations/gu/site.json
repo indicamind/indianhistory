@@ -651,5 +651,7 @@
   "Started": "શરૂ કરેલ",
   "Not started": "શરૂ ન કરેલ",
   "Completed": "પૂર્ણ",
-  "No scriptures match this filter.": "આ ફિલ્ટર સાથે કોઈ શાસ્ત્ર મેળ ખાતું નથી."
+  "No scriptures match this filter.": "આ ફિલ્ટર સાથે કોઈ શાસ્ત્ર મેળ ખાતું નથી.",
+  "Read deep summary": "વિગતવાર સારાંશ વાંચો",
+  "{count} min read": "{count} મિનિટનું વાંચન"
 }

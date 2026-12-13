@@ -651,5 +651,7 @@
   "Started": "ਸ਼ੁਰੂ ਕੀਤਾ",
   "Not started": "ਸ਼ੁਰੂ ਨਹੀਂ ਕੀਤਾ",
   "Completed": "ਮੁਕੰਮਲ",
-  "No scriptures match this filter.": "ਇਸ ਫ਼ਿਲਟਰ ਨਾਲ ਕੋਈ ਸ਼ਾਸਤਰ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।"
+  "No scriptures match this filter.": "ਇਸ ਫ਼ਿਲਟਰ ਨਾਲ ਕੋਈ ਸ਼ਾਸਤਰ ਮੇਲ ਨਹੀਂ ਖਾਂਦਾ।",
+  "Read deep summary": "ਵਿਸਤ੍ਰਿਤ ਸਾਰ ਪੜ੍ਹੋ",
+  "{count} min read": "{count} ਮਿੰਟ ਦਾ ਪਾਠ"
 }

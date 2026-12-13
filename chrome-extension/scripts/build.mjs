@@ -52,7 +52,7 @@ const locales = {
   en: 'en', hi: 'hi', bn: 'bn', ta: 'ta', te: 'te', mr: 'mr', ur: 'ur', gu: 'gu',
   kn: 'kn', ml: 'ml', es: 'es', fr: 'fr', ar: 'ar', zh_CN: 'zh', zh_TW: 'zh',
   pt_BR: 'pt', pt_PT: 'pt', ja: 'ja', id: 'id', th: 'th', de: 'de', fa: 'fa',
-  ru: 'ru', ko: 'ko', vi: 'vi', tr: 'tr', it: 'it', ms: 'ms', sw: 'sw', fil: 'fil',
+  ru: 'ru', ko: 'ko', vi: 'vi', tr: 'tr', it: 'it', ms: 'ms', sw: 'sw', fil: 'fil', he: 'he',
 };
 for (const [locale, language] of Object.entries(locales)) {
   const directory = path.join(output, '_locales', locale);

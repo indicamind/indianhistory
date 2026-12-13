@@ -2,6 +2,7 @@ import { Injector, runInInjectionContext, signal } from '@angular/core';
 import { MustReadComponent } from './must-read.component';
 import { LocaleService } from '../../i18n/locale.service';
 import { DevModeService } from '../../services/dev-mode.service';
+import { BookReviewsService } from '../../services/book-reviews.service';
 import { recommendedBooks } from '../../data/recommended-books';
 
 describe('MustReadComponent', () => {
@@ -20,6 +21,7 @@ describe('MustReadComponent', () => {
       providers: [
         { provide: LocaleService, useValue: mockLocale },
         { provide: DevModeService, useValue: { isDevMode } },
+        { provide: BookReviewsService, useValue: { getIndex: async () => ({}) } },
       ],
     });
 

@@ -1,10 +1,10 @@
 import { LANGUAGES, languageFromUrl } from './languages';
 
 describe('Languages and i18n Helpers', () => {
-  it('should define all 34 configured languages', () => {
-    expect(LANGUAGES.length).toBe(34);
+  it('should define all 35 configured languages', () => {
+    expect(LANGUAGES.length).toBe(35);
     const codes = LANGUAGES.map(l => l.code);
-    const expected = ['en', 'hi', 'bn', 'ta', 'te', 'mr', 'ur', 'gu', 'kn', 'ml', 'pa', 'sa', 'es', 'fr', 'ar', 'zh', 'pt', 'or', 'si', 'ja', 'ne', 'id', 'th', 'de', 'fa', 'ru', 'ks', 'ko', 'vi', 'tr', 'it', 'ms', 'sw', 'fil'];
+    const expected = ['en', 'hi', 'bn', 'ta', 'te', 'mr', 'ur', 'gu', 'kn', 'ml', 'pa', 'sa', 'es', 'fr', 'ar', 'zh', 'pt', 'or', 'si', 'ja', 'ne', 'id', 'th', 'de', 'fa', 'ru', 'ks', 'ko', 'vi', 'tr', 'it', 'ms', 'sw', 'fil', 'he'];
     for (const code of expected) {
       expect(codes).toContain(code);
     }
@@ -22,6 +22,9 @@ describe('Languages and i18n Helpers', () => {
 
     const kashmiri = LANGUAGES.find(l => l.code === 'ks');
     expect(kashmiri?.direction).toBe('rtl');
+
+    const hebrew = LANGUAGES.find(l => l.code === 'he');
+    expect(hebrew?.direction).toBe('rtl');
 
     const english = LANGUAGES.find(l => l.code === 'en');
     expect(english?.direction).toBe('ltr');

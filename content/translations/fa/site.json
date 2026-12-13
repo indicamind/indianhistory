@@ -659,5 +659,7 @@
   "Started": "آغازشده",
   "Not started": "آغازنشده",
   "Completed": "تکمیل‌شده",
-  "No scriptures match this filter.": "هیچ متنی با این فیلتر مطابقت ندارد."
+  "No scriptures match this filter.": "هیچ متنی با این فیلتر مطابقت ندارد.",
+  "Read deep summary": "خواندن خلاصهٔ تفصیلی",
+  "{count} min read": "{count} دقیقه مطالعه"
 }

@@ -646,5 +646,12 @@
   "Brahmasphutasiddhanta": "ブラーフマスプタシッダーンタ",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "数理天文学、算術、代数学、球面幾何学に関するブラフマグプタの西暦628年の論書。",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "スダーカラ・ドヴィヴェーディンによる1902年ベナレス版のサンスクリット語本文（全24章）。",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "天文台のテラスで渾天儀や日時計（シャンク）、天体図を傍らに置くブラフマグプタ。"
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "天文台のテラスで渾天儀や日時計（シャンク）、天体図を傍らに置くブラフマグプタ。",
+  "Reading status": "読書状況",
+  "Started": "読書中",
+  "Not started": "未開始",
+  "Completed": "読了",
+  "No scriptures match this filter.": "この条件に一致する聖典はありません。",
+  "Read deep summary": "詳しい要約を読む",
+  "{count} min read": "読了目安 {count}分"
 }

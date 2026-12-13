@@ -4,7 +4,8 @@ export function contentPath(pathname: string): { path: string; language?: Langua
   const parts = pathname.split('/').filter(Boolean);
   const language = LANGUAGES.find(entry => entry.code === parts[0])?.code;
   const route = language ? parts.slice(1) : parts;
-  const valid = (['article', 'blogs', 'post', 'worldhistory'].includes(route[0]) && route.length === 2)
+  const valid = (['article', 'blogs', 'post', 'worldhistory', 'book-reviews'].includes(route[0]) && route.length === 2)
+    || (route[0] === 'book-reviews' && route.length === 1)
     || (route[0] === 'scriptures' && (route.length === 1 || route.length === 2 || (route.length === 3 && /^[1-9]\d*$/.test(route[2]))))
     || (route[0] === 'worldhistory' && route.length === 3);
   return valid && route.slice(1).every(slug => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug))
@@ -31,9 +32,9 @@ export function localizedContentUrl(value: string, language: LanguageCode): stri
 }
 
 export function localizeContentLinks(html: string, language: LanguageCode, dev = false, basePath = '/', offline = false): string {
-  const links = offline ? /href="(\/(?!\/)[^"\s]*)"/g : /href="(\/(?:article|blogs|worldhistory|post|scriptures)\/[^"\s]+)"/g;
+  const links = offline ? /href="(\/(?!\/)[^"\s]*)"/g : /href="(\/(?:article|blogs|worldhistory|post|scriptures|book-reviews)\/[^"\s]+)"/g;
   return html.replace(links, (match, href: string) => {
-    if (offline && !/^\/(?:article|blogs|worldhistory|post|period|polity|theme|personality|search|books|scriptures)(?:[/?#]|$)/.test(href)) return match;
+    if (offline && !/^\/(?:article|blogs|worldhistory|post|period|polity|theme|personality|search|books|book-reviews|scriptures)(?:[/?#]|$)/.test(href)) return match;
     const url = new URL(localizedContentUrl(href.replace(/&amp;/g, '&'), language), 'https://history.invalid');
     if (offline && !contentPath(url.pathname)) url.searchParams.set('lang', language);
     url.pathname = basePath.replace(/\/$/, '') + url.pathname;

@@ -10,6 +10,7 @@ const { articleBookInsertionOffsets } = require('./article-book-placement');
 const { writeProfiles, writeProfileDrafts } = require('./build-personality-profiles');
 const { writeThemeStories } = require('./build-theme-stories');
 const { writeScriptures } = require('./build-scriptures');
+const { writeBookReviews } = require('./build-book-reviews');
 const viewCounts = validateSnapshot(JSON.parse(fs.readFileSync(SNAPSHOT_FILE, 'utf8'))).counts;
 const reactions = validateReactions(JSON.parse(fs.readFileSync(REACTIONS_FILE, 'utf8'))).reactions;
 
@@ -262,6 +263,7 @@ function build() {
 
   writeLocalizedContent(articles, blogs);
   writeScriptures(ROOT, OUT_DIR);
+  writeBookReviews(ROOT, OUT_DIR);
 
   copyMedia();
 

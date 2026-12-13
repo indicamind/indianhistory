@@ -646,5 +646,12 @@
   "Brahmasphutasiddhanta": "婆罗摩修正体系",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "婆罗摩笈多公元628年关于数理天文学、算术、代数与球面几何的著作。",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "梵文文本取自苏达卡拉·德维维丁1902年贝拿勒斯版（共24章）。",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "观测台露台上的婆罗摩笈多，身旁摆着浑仪、日晷圭表与天文星图。"
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "观测台露台上的婆罗摩笈多，身旁摆着浑仪、日晷圭表与天文星图。",
+  "Reading status": "阅读状态",
+  "Started": "已开始",
+  "Not started": "未开始",
+  "Completed": "已完成",
+  "No scriptures match this filter.": "没有符合此筛选条件的经典。",
+  "Read deep summary": "阅读深度书摘",
+  "{count} min read": "阅读约 {count} 分钟"
 }

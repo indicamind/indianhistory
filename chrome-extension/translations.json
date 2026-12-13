@@ -134,5 +134,9 @@
   "fil": {
     "extensionName": "Kasaysayan ng India",
     "extensionDescription": "I-click ang icon sa toolbar upang basahin ang Kasaysayan ng India offline. Kasama ang lahat ng nilalaman."
+  },
+  "he": {
+    "extensionName": "היסטוריה של הודו",
+    "extensionDescription": "לחצו על סמל סרגל הכלים כדי לקרוא את ההיסטוריה של הודו במצב לא מקוון. כל התוכן כלול."
   }
 }

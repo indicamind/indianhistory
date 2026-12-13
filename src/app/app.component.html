@@ -12,7 +12,7 @@
       @if (showPersonalities()) { <a [routerLink]="['/']" fragment="personalities" (click)="closeMenu()">{{ locale.navigation.personalities }}</a> }
       @if (showWorldHistory()) { <a [routerLink]="['/']" fragment="world-history" (click)="closeMenu()">{{ locale.navigation.worldHistory }}</a> }
       @if (showBlogs()) { <a routerLink="/blogs" routerLinkActive="active" (click)="closeMenu()">{{ locale.navigation.blogs }}</a> }
-      <a routerLink="/books" routerLinkActive="active" (click)="closeMenu()">{{ locale.navigation.books }}</a>
+      <a routerLink="/book-reviews" routerLinkActive="active" (click)="closeMenu()">{{ locale.navigation.books }}</a>
       <a routerLink="/scriptures" routerLinkActive="active" (click)="closeMenu()">{{ locale.translate('Scriptures') }}</a>
       <a routerLink="/search" routerLinkActive="active" class="search-text" (click)="closeMenu()">{{ locale.navigation.search }}</a>
     </nav>

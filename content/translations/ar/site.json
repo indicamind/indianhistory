@@ -651,5 +651,7 @@
   "Started": "بدأت",
   "Not started": "لم تبدأ",
   "Completed": "مكتملة",
-  "No scriptures match this filter.": "لا توجد نصوص مطابقة لهذا المرشّح."
+  "No scriptures match this filter.": "لا توجد نصوص مطابقة لهذا المرشّح.",
+  "Read deep summary": "اقرأ الملخص المفصل",
+  "{count} min read": "{count} دقيقة قراءة"
 }

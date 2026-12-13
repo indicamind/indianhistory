@@ -598,5 +598,7 @@
   "Started": "Başlandı",
   "Not started": "Başlanmadı",
   "Completed": "Tamamlandı",
-  "No scriptures match this filter.": "Bu filtreyle eşleşen metin yok."
+  "No scriptures match this filter.": "Bu filtreyle eşleşen metin yok.",
+  "Read deep summary": "Ayrıntılı özeti oku",
+  "{count} min read": "{count} dk okuma"
 }

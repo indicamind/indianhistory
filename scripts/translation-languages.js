@@ -1,4 +1,4 @@
-const LANGUAGES = ['hi', 'bn', 'ta', 'te', 'mr', 'ur', 'gu', 'kn', 'ml', 'pa', 'sa', 'es', 'fr', 'ar', 'zh', 'pt', 'or', 'si', 'ja', 'ne', 'id', 'th', 'de', 'fa', 'ru', 'ks', 'ko', 'vi', 'tr', 'it', 'ms', 'sw', 'fil'];
+const LANGUAGES = ['hi', 'bn', 'ta', 'te', 'mr', 'ur', 'gu', 'kn', 'ml', 'pa', 'sa', 'es', 'fr', 'ar', 'zh', 'pt', 'or', 'si', 'ja', 'ne', 'id', 'th', 'de', 'fa', 'ru', 'ks', 'ko', 'vi', 'tr', 'it', 'ms', 'sw', 'fil', 'he'];
 
 // These editions can be selected with a complete interface while their
 // remaining published content is clearly presented as English previews.

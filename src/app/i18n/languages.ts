@@ -33,6 +33,7 @@ export const LANGUAGES = [
   { code: 'ms', name: 'Bahasa Melayu', direction: 'ltr' },
   { code: 'sw', name: 'Kiswahili', direction: 'ltr' },
   { code: 'fil', name: 'Filipino', direction: 'ltr' },
+  { code: 'he', name: 'עברית', direction: 'rtl' },
 ] as const;
 
 export type LanguageCode = (typeof LANGUAGES)[number]['code'];

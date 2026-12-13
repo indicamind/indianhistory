@@ -651,5 +651,7 @@
   "Started": "ಪ್ರಾರಂಭಿಸಲಾಗಿದೆ",
   "Not started": "ಪ್ರಾರಂಭಿಸಿಲ್ಲ",
   "Completed": "ಪೂರ್ಣಗೊಂಡಿದೆ",
-  "No scriptures match this filter.": "ಈ ಫಿಲ್ಟರ್‌ಗೆ ಯಾವುದೇ ಗ್ರಂಥಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ."
+  "No scriptures match this filter.": "ಈ ಫಿಲ್ಟರ್‌ಗೆ ಯಾವುದೇ ಗ್ರಂಥಗಳು ಹೊಂದಿಕೆಯಾಗುತ್ತಿಲ್ಲ.",
+  "Read deep summary": "ವಿವರವಾದ ಸಾರಾಂಶ ಓದಿ",
+  "{count} min read": "{count} ನಿಮಿಷದ ಓದು"
 }

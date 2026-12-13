@@ -92,7 +92,7 @@ function renderHtml(template, page) {
   if (page.updatedAt) meta('property', 'article:modified_time', new Date(page.updatedAt).toISOString());
   const title = page.type === 'article' ? `${page.title} | ${page.siteName || SITE_NAME}` : page.title;
   return clean.replace(/<title>[\s\S]*?<\/title>/i, `<title>${escapeHtml(title)}</title>`)
-    .replace(/<html\b([^>]*)>/i, (_, attributes) => `<html${attributes.replace(/\s(?:lang|dir)="[^"]*"/gi, '')} lang="${page.language || 'en'}" dir="${['ar', 'ur', 'fa', 'ks'].includes(page.language) ? 'rtl' : 'ltr'}">`)
+    .replace(/<html\b([^>]*)>/i, (_, attributes) => `<html${attributes.replace(/\s(?:lang|dir)="[^"]*"/gi, '')} lang="${page.language || 'en'}" dir="${['ar', 'ur', 'fa', 'ks', 'he'].includes(page.language) ? 'rtl' : 'ltr'}">`)
     .replace('</head>', `${START}\n${tags.join('\n')}\n${END}\n</head>`);
 }
 

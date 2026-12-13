@@ -58,6 +58,7 @@ export class LocaleService {
       ms: () => import('@angular/common/locales/ms'),
       sw: () => import('@angular/common/locales/sw'),
       fil: () => import('@angular/common/locales/fil'),
+      he: () => import('@angular/common/locales/he'),
     };
     registerLocaleData((await localeData[this.language]()).default);
     try {

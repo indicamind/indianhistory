@@ -651,5 +651,7 @@
   "Started": "ආරම්භ කළ",
   "Not started": "ආරම්භ නොකළ",
   "Completed": "සම්පූර්ණ කළ",
-  "No scriptures match this filter.": "මෙම පෙරහනට ගැළපෙන ග්‍රන්ථ නොමැත."
+  "No scriptures match this filter.": "මෙම පෙරහනට ගැළපෙන ග්‍රන්ථ නොමැත.",
+  "Read deep summary": "සවිස්තර සාරාංශය කියවන්න",
+  "{count} min read": "මිනිත්තු {count}ක කියවීමක්"
 }

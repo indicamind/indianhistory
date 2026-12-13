@@ -28,6 +28,8 @@ export const routes: Routes = [
   { path: 'blogs', component: BlogsComponent },
   { path: 'blogs/:slug', component: BlogDetailComponent },
   { path: 'books', component: MustReadComponent },
+  { path: 'book-reviews', component: MustReadComponent },
+  { path: 'book-reviews/:isbn', loadComponent: () => import('./pages/book-review-detail/book-review-detail.component').then(m => m.BookReviewDetailComponent) },
   { path: 'search', component: SearchComponent },
   { path: 'scriptures', loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'scriptures/:slug', loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },

@@ -651,5 +651,7 @@
   "Started": "ആരംഭിച്ചവ",
   "Not started": "ആരംഭിക്കാത്തവ",
   "Completed": "പൂർത്തിയായവ",
-  "No scriptures match this filter.": "ഈ ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്ന ഗ്രന്ഥങ്ങളില്ല."
+  "No scriptures match this filter.": "ഈ ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്ന ഗ്രന്ഥങ്ങളില്ല.",
+  "Read deep summary": "വിശദമായ സംഗ്രഹം വായിക്കുക",
+  "{count} min read": "{count} മിനിറ്റ് വായന"
 }

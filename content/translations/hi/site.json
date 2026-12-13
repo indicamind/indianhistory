@@ -651,5 +651,7 @@
   "Started": "शुरू किया गया",
   "Not started": "शुरू नहीं किया",
   "Completed": "पूर्ण",
-  "No scriptures match this filter.": "इस फ़िल्टर से कोई शास्त्र मेल नहीं खाता।"
+  "No scriptures match this filter.": "इस फ़िल्टर से कोई शास्त्र मेल नहीं खाता।",
+  "Read deep summary": "विस्तृत सारांश पढ़ें",
+  "{count} min read": "{count} मिनट का पठन"
 }

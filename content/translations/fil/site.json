@@ -598,5 +598,7 @@
   "Started": "Sinimulan",
   "Not started": "Hindi pa nasisimulan",
   "Completed": "Nakumpleto",
-  "No scriptures match this filter.": "Walang kasulatan ang tumutugma sa filter na ito."
+  "No scriptures match this filter.": "Walang kasulatan ang tumutugma sa filter na ito.",
+  "Read deep summary": "Basahin ang malalim na buod",
+  "{count} min read": "{count} minutong pagbasa"
 }

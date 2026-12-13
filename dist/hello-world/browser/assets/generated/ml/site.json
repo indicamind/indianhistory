@@ -646,5 +646,12 @@
   "Brahmasphutasiddhanta": "ബ്രാഹ്മസ്ഫുടസിദ്ധാന്തം",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "ഗണിതശാസ്ത്ര ജ്യോതിശാസ്ത്രം, അങ്കഗണിതം, ബീജഗണിതം, ഗോളജ്യാമിതി എന്നിവയെക്കുറിച്ച് എ.ഡി. 628-ൽ ബ്രഹ്മഗുപ്തൻ രചിച്ച കൃതി.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "സുധാകര ദ്വിവേദിയുടെ 1902-ലെ ബനാറസ് പതിപ്പിൽ നിന്നുള്ള സംസ്കൃത പാഠം (24 അധ്യായങ്ങൾ).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "നിരീക്ഷണാലയത്തിന്റെ മുകളിൽ ഗോളയന്ത്രം, ശങ്കു, ജ്യോതിശാസ്ത്ര ചിത്രങ്ങൾ എന്നിവയോടൊപ്പം ബ്രഹ്മഗുപ്തൻ."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "നിരീക്ഷണാലയത്തിന്റെ മുകളിൽ ഗോളയന്ത്രം, ശങ്കു, ജ്യോതിശാസ്ത്ര ചിത്രങ്ങൾ എന്നിവയോടൊപ്പം ബ്രഹ്മഗുപ്തൻ.",
+  "Reading status": "വായനാ നില",
+  "Started": "ആരംഭിച്ചവ",
+  "Not started": "ആരംഭിക്കാത്തവ",
+  "Completed": "പൂർത്തിയായവ",
+  "No scriptures match this filter.": "ഈ ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്ന ഗ്രന്ഥങ്ങളില്ല.",
+  "Read deep summary": "വിശദമായ സംഗ്രഹം വായിക്കുക",
+  "{count} min read": "{count} മിനിറ്റ് വായന"
 }

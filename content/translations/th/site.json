@@ -659,5 +659,7 @@
   "Started": "เริ่มอ่านแล้ว",
   "Not started": "ยังไม่ได้เริ่ม",
   "Completed": "อ่านจบแล้ว",
-  "No scriptures match this filter.": "ไม่มีคัมภีร์ที่ตรงกับตัวกรองนี้"
+  "No scriptures match this filter.": "ไม่มีคัมภีร์ที่ตรงกับตัวกรองนี้",
+  "Read deep summary": "อ่านสรุปฉบับเต็ม",
+  "{count} min read": "ใช้เวลาอ่าน {count} นาที"
 }

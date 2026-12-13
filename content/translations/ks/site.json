@@ -651,5 +651,7 @@
   "Started": "شروٗع کٔرمٕژ",
   "Not started": "شروٗع نہٕ کٔرمٕژ",
   "Completed": "مُکمل",
-  "No scriptures match this filter.": "أمہِ فلٹرس سٟتؠ چھُ نہٕ کانٛہہ شاستر رَلان۔"
+  "No scriptures match this filter.": "أمہِ فلٹرس سٟتؠ چھُ نہٕ کانٛہہ شاستر رَلان۔",
+  "Read deep summary": "تَفصیلی خلاصہٕ پرِو",
+  "{count} min read": "{count} مِنَٹُک پَرُن"
 }

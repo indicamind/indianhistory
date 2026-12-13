@@ -207,3 +207,90 @@
   color: var(--muted);
   font-size: 0.9rem;
 }
+
+.book-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+  margin-top: 0.75rem;
+}
+
+.book-actions .book-link {
+  margin-top: 0;
+}
+
+.review-article-entry {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.review-article-entry:last-of-type {
+  border-bottom: none;
+}
+
+.review-article-icon {
+  display: block;
+  width: 5.5rem;
+  margin-top: 0.1rem;
+}
+
+.review-article-icon img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4.4;
+  object-fit: contain;
+  border-radius: 0.3rem;
+}
+
+.review-article-body {
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  .review-article-entry {
+    grid-template-columns: 4rem minmax(0, 1fr);
+    gap: 0.9rem;
+    padding: 0.9rem 0;
+  }
+
+  .review-article-icon {
+    width: 4rem;
+  }
+}
+
+.review-article-meta {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.review-article-entry h3 {
+  margin: 0.3rem 0 0.6rem;
+  font: 600 1.4rem/1.2 var(--font-display);
+}
+
+.review-article-title {
+  color: inherit;
+  text-decoration: none;
+}
+
+.review-article-title:hover {
+  color: var(--accent);
+}
+
+.review-article-snippet {
+  margin: 0 0 0.8rem;
+  color: var(--muted);
+  line-height: 1.55;
+  max-width: 48rem;
+}
+
+.review-article-entry .read-more {
+  font-weight: 600;
+}

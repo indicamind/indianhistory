@@ -651,5 +651,7 @@
   "Started": "読書中",
   "Not started": "未開始",
   "Completed": "読了",
-  "No scriptures match this filter.": "この条件に一致する聖典はありません。"
+  "No scriptures match this filter.": "この条件に一致する聖典はありません。",
+  "Read deep summary": "詳しい要約を読む",
+  "{count} min read": "読了目安 {count}分"
 }

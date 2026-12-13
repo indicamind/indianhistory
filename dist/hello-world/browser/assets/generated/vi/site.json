@@ -593,5 +593,12 @@
   "Brahmasphutasiddhanta": "Brāhmasphuṭasiddhānta",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "Chuyên luận năm 628 SCN của Brahmagupta về thiên văn học toán học, số học, đại số và hình học cầu.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "Văn bản tiếng Phạn từ ấn bản Benares năm 1902 của Sudhākara Dvivedin (24 chương).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "Brahmagupta trên sân thượng đài quan sát cùng hỗn thiên nghi, đồng hồ mặt trời và các đồ hình thiên văn."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "Brahmagupta trên sân thượng đài quan sát cùng hỗn thiên nghi, đồng hồ mặt trời và các đồ hình thiên văn.",
+  "Reading status": "Trạng thái đọc",
+  "Started": "Đang đọc",
+  "Not started": "Chưa bắt đầu",
+  "Completed": "Đã hoàn thành",
+  "No scriptures match this filter.": "Không có kinh điển nào khớp với bộ lọc này.",
+  "Read deep summary": "Đọc tóm tắt chi tiết",
+  "{count} min read": "{count} phút đọc"
 }

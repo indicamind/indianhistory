@@ -31,6 +31,7 @@ const DYNAMIC_COPY = [
   'Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).',
   'Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.',
   'Reading status', 'Started', 'Not started', 'Completed', 'No scriptures match this filter.',
+  'Read deep summary', '{count} min read',
   'Saving…', 'Vote removed.',
   "Article feedback", "Blog feedback", "Thumbs up", "Thumbs down", "Thanks for your feedback.", "Could not save your vote. Please try again.",
   'Explore kingdoms', 'Explore dynasties', 'Explore subthemes', 'Dynasty', 'Dynasties', 'Explore sub-periods & topics', '{count} articles across these kingdoms', '{count} articles across these dynasties',

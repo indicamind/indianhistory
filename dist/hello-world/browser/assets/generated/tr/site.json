@@ -593,5 +593,12 @@
   "Brahmasphutasiddhanta": "Brāhmasphuṭasiddhānta",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "Brahmagupta’nın MS 628 tarihli matematiksel astronomi, aritmetik, cebir ve küresel geometri üzerine eseri.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "Sudhākara Dvivedin’in 1902 Benares basımından Sanskritçe metin (24 bölüm).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "Brahmagupta bir gözlemevi terasında halkalı küre, gnomon ve astronomi çizimleriyle."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "Brahmagupta bir gözlemevi terasında halkalı küre, gnomon ve astronomi çizimleriyle.",
+  "Reading status": "Okuma durumu",
+  "Started": "Başlandı",
+  "Not started": "Başlanmadı",
+  "Completed": "Tamamlandı",
+  "No scriptures match this filter.": "Bu filtreyle eşleşen metin yok.",
+  "Read deep summary": "Ayrıntılı özeti oku",
+  "{count} min read": "{count} dk okuma"
 }

@@ -651,5 +651,7 @@
   "Started": "Начатые",
   "Not started": "Не начатые",
   "Completed": "Завершённые",
-  "No scriptures match this filter.": "Нет текстов, соответствующих этому фильтру."
+  "No scriptures match this filter.": "Нет текстов, соответствующих этому фильтру.",
+  "Read deep summary": "Читать подробный обзор",
+  "{count} min read": "{count} мин чтения"
 }

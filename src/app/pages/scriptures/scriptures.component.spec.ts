@@ -194,4 +194,11 @@ describe('Scripture verse navigation',()=>{
     component.setMatches({query:'arjuna',hits:[{chapter:2,id:'2.30'}] as any});
     expect(component.showBookAfterVerse(30)).toBeFalsy();
   });
+  it('computes overall book reading progress from saved chapter and verse',()=>{
+    const{component,saved}=setup();
+    const book={slug:'bhagavad-gita',verseCount:100,chapters:[{number:1,verseCount:40},{number:2,verseCount:60}]} as any;
+    expect(component.savedProgress(book)).toBeUndefined();
+    saved.set('ih_scripture_progress:bhagavad-gita',JSON.stringify({chapter:2,verse:10}));
+    expect(component.savedProgress(book)).toEqual({chapter:2,verse:10,completedVerses:50,totalVerses:100,percent:50});
+  });
 });

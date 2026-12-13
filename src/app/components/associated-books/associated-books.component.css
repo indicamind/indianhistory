@@ -7,21 +7,21 @@
 }
 
 .article-books {
-  margin-top: 2rem;
-  padding-top: 1.25rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
   border-top: 1px solid var(--border);
 }
 
 .article-books h2 {
-  margin: 0 0 1rem;
+  margin: 0 0 0.55rem;
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: 1.08rem;
 }
 
 .article-book-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0.85rem;
+  gap: 0.65rem;
 }
 
 .article-book-list.single-book {
@@ -30,10 +30,10 @@
 
 .article-book-card {
   display: grid;
-  grid-template-columns: 4rem minmax(0, 1fr);
-  gap: 0.85rem;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  gap: 0.65rem;
   align-items: center;
-  padding: 0.85rem;
+  padding: 0.5rem 0.75rem;
   border: 1px solid var(--border);
   border-radius: 0.5rem;
   background: var(--surface);
@@ -54,11 +54,38 @@
 
 .article-book-copy {
   min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.6rem;
+  row-gap: 0.15rem;
+}
+
+.article-book-card .book-meta {
+  width: 100%;
+  margin: 0;
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.article-book-card .book-author {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+  line-height: 1.35;
+}
+
+.article-book-card .affiliate-status {
+  width: 100%;
+  margin: 0;
+  font-size: 0.75rem;
 }
 
 .article-book-card .read-more {
   display: inline-block;
-  margin-top: 0.45rem;
+  margin: 0;
+  font-size: 0.86rem;
   font-weight: 600;
   color: var(--accent);
   text-decoration: underline;
@@ -66,10 +93,11 @@
 }
 
 .article-book-card h3 {
-  margin: 0.2rem 0;
+  width: 100%;
+  margin: 0.05rem 0;
   font-family: var(--font-display);
-  font-size: 1rem;
-  line-height: 1.2;
+  font-size: 0.98rem;
+  line-height: 1.25;
 }
 
 .article-book-card:hover h3 {

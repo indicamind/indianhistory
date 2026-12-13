@@ -9,6 +9,7 @@ export interface ScriptureVerse { id: string; number: number; sanskrit: string; 
 export interface ScriptureChapterSummary { book: string; number: number; title: string; displayTitle?: string; displayTitleLanguage?: 'en'|'sa'; transliteration: string; verseCount: number; }
 export interface ScriptureBook {
   slug: string; name: string; shortDescription: string; originalTitle: string;
+  shareImage?: string; imageAlt?: string;
   editionNote: string; verseCount: number; chapters: ScriptureChapterSummary[]; commentaryChapters: number[]; englishCommentaryChapters?: number[];
   sources: {label: string; author: string; url: string; license: string; licenseUrl: string}[];
 }
@@ -33,7 +34,7 @@ export class ScripturesService {
     this.index ??= firstValueFrom(this.http.get<ScriptureBook[]>(this.locale.generatedAssetsBase+'scriptures.json'))
       .then(books => books.flatMap(book => {
         const metadata = scriptureBooks.find(item => item.slug===book.slug);
-        return metadata ? [{...book,name:this.locale.translate(metadata.name),shortDescription:this.locale.translate(metadata.shortDescription),editionNote:this.locale.translate(book.editionNote),chapters:book.chapters.map(chapter=>{
+        return metadata ? [{...book,name:this.locale.translate(metadata.name),shortDescription:this.locale.translate(metadata.shortDescription),shareImage:metadata.shareImage,imageAlt:metadata.imageAlt,editionNote:this.locale.translate(book.editionNote),chapters:book.chapters.map(chapter=>{
           const english=this.locale.language==='en' ? metadata.englishChapterTitles[chapter.number-1] : undefined;
           return {...chapter,displayTitle:english||chapter.title,displayTitleLanguage:english?'en' as const:'sa' as const};
         })}] : [];

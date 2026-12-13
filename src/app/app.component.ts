@@ -1,5 +1,5 @@
 import { ViewportScroller } from '@angular/common';
-import { Component, AfterViewInit, computed, inject, signal } from '@angular/core';
+import { Component, AfterViewInit, DestroyRef, computed, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { NavigationEnd, NavigationStart, Router, RouterLink, RouterLinkActive, RouterOutlet } from '@angular/router';
 import { MustReadComponent } from './components/must-read/must-read.component';
@@ -22,6 +22,7 @@ import { contentPath } from './i18n/content-urls';
 })
 export class AppComponent implements AfterViewInit {
   private readonly viewportScroller = inject(ViewportScroller);
+  private readonly destroyRef = inject(DestroyRef);
   private readonly router = inject(Router);
   private readonly articles = inject(ArticleService);
   private readonly bookRecommendations = inject(BookRecommendationsService);
@@ -84,7 +85,16 @@ export class AppComponent implements AfterViewInit {
     // (Timeline / Empires / Kingdoms links) scrolls the target just below the header
     // instead of hiding the section title behind it.
     this.viewportScroller.setOffset(() => [0, this.headerOffset()]);
-    document.documentElement.style.setProperty('--header-height', `${this.headerOffset()}px`);
+    const updateHeaderHeight = () => {
+      document.documentElement.style.setProperty('--header-height', `${this.headerOffset()}px`);
+    };
+    updateHeaderHeight();
+    const header = document.querySelector('.site-header');
+    if (header && typeof ResizeObserver !== 'undefined') {
+      const observer = new ResizeObserver(updateHeaderHeight);
+      observer.observe(header);
+      this.destroyRef.onDestroy(() => observer.disconnect());
+    }
   }
 
   private headerOffset(): number {

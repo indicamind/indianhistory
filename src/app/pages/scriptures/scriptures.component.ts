@@ -196,6 +196,14 @@ export class ScripturesComponent {
     });
   }
   anchor(id: string): string { return 'verse-'+id.replace('.','-'); }
+  savedProgress(book: ScriptureBook): { chapter: number; verse: number; completedVerses: number; totalVerses: number; percent: number } | undefined {
+    const saved = this.progress.read(book);
+    if (!saved) return undefined;
+    const prior = book.chapters.filter(c => c.number < saved.chapter).reduce((sum, c) => sum + c.verseCount, 0);
+    const completedVerses = prior + saved.verse;
+    const totalVerses = book.verseCount || 1;
+    return { ...saved, completedVerses, totalVerses, percent: Math.round((completedVerses / totalVerses) * 100) };
+  }
   explanation(id: string) { return this.commentary()?.verses.find(v=>v.id===id); }
   showBookAfterVerse(verseNumber: number): boolean {
     return this.book()?.slug==='bhagavad-gita' && !this.searchQuery() && verseNumber%GITA_BOOK_VERSE_INTERVAL===0;

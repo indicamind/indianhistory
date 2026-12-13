@@ -6,18 +6,34 @@
   <app-associated-books class="scripture-recommendation" [books]="gitaBooks" headingId="library-gita-book-title" />
   <div class="library-grid">@for (item of books(); track item.slug) {
     <a class="scripture-book" [routerLink]="['/scriptures',item.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
-      <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
-      <div><p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:item.chapters.length}) }}</p><h2>{{ item.name }}</h2><p>{{ item.shortDescription }}</p><span class="read-link">{{ locale.translate('Start reading') }} →</span></div>
+      @if (item.shareImage) {
+        <div class="book-cover book-cover-image">
+          <picture>
+            <source [srcset]="item.shareImage.replace('.jpg', '.webp')" type="image/webp">
+            <img [src]="item.shareImage" width="1200" height="675" [alt]="locale.translate(item.imageAlt || item.name)">
+          </picture>
+        </div>
+      } @else {
+        <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
+      }
+      <div><p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:item.chapters.length}) }}</p><h2>{{ item.name }}</h2><p>{{ item.shortDescription }}</p>
+        @if (savedProgress(item); as pos) {
+          <div class="book-progress">
+            <span>{{ locale.format('Chapter {number}',{number:pos.chapter}) }} · {{ locale.translate('Verse') }} <bdi>{{ pos.verse.toLocaleString(locale.language) }}</bdi> ({{ pos.percent }}%)</span>
+            <progress [value]="pos.completedVerses" [max]="pos.totalVerses" [attr.aria-label]="locale.format('Chapter {number}',{number:pos.chapter}) + ' · ' + locale.translate('Verse') + ' ' + pos.verse"></progress>
+          </div>
+        }
+        <span class="read-link">{{ locale.translate('Start reading') }} →</span></div>
     </a>
   }</div>
 }
 @else {
   <a class="back-link" routerLink="/scriptures" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Indian Scriptures') }}</a>
-  @if (book()!.slug === 'bhagavad-gita') {
+  @if (book()!.shareImage) {
       <figure class="gita-illustration">
         <picture>
-          <source srcset="assets/media/images/bhagavad-gita-krishna-arjuna.webp" type="image/webp">
-          <img src="assets/media/images/bhagavad-gita-krishna-arjuna.jpg" width="1200" height="675" [alt]="locale.translate('Krishna teaching Arjuna on their chariot at Kurukshetra.')" fetchpriority="high">
+          <source [srcset]="book()!.shareImage!.replace('.jpg', '.webp')" type="image/webp">
+          <img [src]="book()!.shareImage!" width="1200" height="675" [alt]="locale.translate(book()!.imageAlt || book()!.name)" fetchpriority="high">
         </picture>
         <figcaption>{{ locale.translate('AI-generated illustration · OpenAI') }}</figcaption>
       </figure>

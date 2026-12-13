@@ -8032,11 +8032,14 @@
   "nextReview": {
     "language": "si",
     "chapter": 7,
-    "completedRanges": [],
-    "remainingRanges": [
+    "completedRanges": [
       "metadata and introduction",
-      "7.1 through final verse",
+      "7.1–7.30 complete Meaning and Explanation",
       "complete Sources"
+    ],
+    "remainingRanges": [
+      "apply queued corrections",
+      "commit and verify correction batch"
     ]
   },
   "validation": {
@@ -8048,8 +8051,10 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "dcdb7ba73a5852455340e9957fb48bc776c8a429",
-      "method": "isolated git archive of the recorded sourceCommit, frozen for this fidelity batch; later independent application/content commits and worktree changes excluded",
+      "sourceCommit": "f497917fdc035e5b7644707b43d2ab84185ee6f8",
+      "applicationBaseCommit": "dcdb7ba73a5852455340e9957fb48bc776c8a429",
+      "applicationSourceFilesMatched": 168,
+      "method": "isolated application snapshot at applicationBaseCommit with explicitly selected committed fidelity files from sourceCommit; independent application/content changes excluded",
       "includes": [
         "required Firestore snapshots",
         "website production build",
@@ -8066,7 +8071,7 @@
       "commentaryAssetsPerPackage": 612,
       "packages": 3,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 328,
+      "reviewedFingerprintMatches": 330,
       "articleBlogSearchEditions": 34,
       "problems": [],
       "provesSemanticFidelity": false
@@ -8102,7 +8107,7 @@
       "languageModePackageConfigurations": 136,
       "chapterCases": 2448,
       "verseLookups": 95336,
-      "searchCases": 3564,
+      "searchCases": 3604,
       "passed": true,
       "method": "actual ScripturesService and ScriptureSearchService with committed production code and local web/offline assets",
       "checks": [
@@ -8112,7 +8117,7 @@
         "exact first-verse lookup and navigation for each chapter",
         "localized first-verse Meaning search for every chapter",
         "225 Odia correction search checks in Chapters 5–18",
-        "54 Sinhala correction search checks in Chapters 2–4",
+        "64 Sinhala correction search checks in Chapters 2–6",
         "English drafts only in English online dev mode; no translated English fallback"
       ],
       "provesSemanticFidelity": false
@@ -8120,8 +8125,8 @@
     "buildDiffAudit": {
       "method": "build performed in isolated committed checkout; copy only the two verified Sinhala chapter commentary assets",
       "copiedCommentaryFiles": [
-        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/3.json",
-        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/4.json"
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/5.json",
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/6.json"
       ],
       "independentApplicationCommitsExcluded": true,
       "uncommittedReaderLayoutChangesExcluded": true,
@@ -8151,7 +8156,7 @@
         "src/app/pages/scriptures/scriptures.component.html": "56facac9c73c7eef9bf4cd35e7efaf3a04783e0c127c1e5e6fd01eac7bd676d7",
         "src/app/pages/scriptures/scriptures.component.css": "24b0cd3a2bb23be051da06c7a719597d2f3a77fc37640dee7e91788f7693afc4"
       },
-      "scope": "Historical layout verification; source fingerprints match the isolated fidelity snapshot at the recorded build sourceCommit. Later independent application commits and worktree changes are outside this validation."
+      "scope": "Historical layout verification; source fingerprints match the isolated application snapshot at the recorded applicationBaseCommit. Later independent application commits and worktree changes are outside this validation."
     }
   },
   "completion": {
@@ -8160,7 +8165,7 @@
     "reviewedVersePairs": 12898,
     "remainingVersePairs": 10235
   },
-  "validationStatus": "New Sinhala Chapters 5–6 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 328-manuscript verified checkpoint.",
+  "validationStatus": "Sinhala Chapters 1–6 and all 18 chapters in each of the 18 completed editions have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 330-manuscript checkpoint. The remaining 264 manuscripts across 15 editions remain in scope, starting with Sinhala Chapter 7. Structural and runtime checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

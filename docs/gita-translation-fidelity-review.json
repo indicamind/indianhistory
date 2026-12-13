@@ -7675,11 +7675,13 @@
   "nextReview": {
     "language": "or",
     "chapter": 11,
-    "completedRanges": [],
-    "remainingRanges": [
+    "completedRanges": [
       "metadata and introduction",
-      "11.1 through final verse",
-      "Sources"
+      "11.1–11.32 complete Meaning and Explanation"
+    ],
+    "remainingRanges": [
+      "11.33–11.55",
+      "complete Sources"
     ]
   },
   "validation": {
@@ -7691,7 +7693,7 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "606b14bca5a02372b9ad1ce4710c7dda89878ab5",
+      "sourceCommit": "f12faaa03ab8ffdf9bfa52c1687a043614cdd368",
       "method": "isolated git archive of the committed fidelity checkpoint; unrelated uncommitted application work excluded",
       "includes": [
         "required Firestore snapshots",
@@ -7709,7 +7711,7 @@
       "commentaryAssetsPerPackage": 612,
       "packages": 3,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 314,
+      "reviewedFingerprintMatches": 316,
       "articleBlogSearchEditions": 34,
       "problems": [],
       "provesSemanticFidelity": false
@@ -7745,7 +7747,7 @@
       "languageModePackageConfigurations": 136,
       "chapterCases": 2448,
       "verseLookups": 95336,
-      "searchCases": 2572,
+      "searchCases": 2692,
       "passed": true,
       "method": "actual ScripturesService and ScriptureSearchService with committed production code and local web/offline assets",
       "checks": [
@@ -7754,18 +7756,16 @@
         "every Sanskrit verse and commentary identifier in order",
         "exact first-verse lookup and navigation for each chapter",
         "localized first-verse Meaning search for every chapter",
-        "31 corrected Odia verse search phrases in Chapters 5–8",
+        "61 corrected Odia verse search phrases in Chapters 5–10",
         "English drafts only in English online dev mode; no translated English fallback"
       ],
       "provesSemanticFidelity": false
     },
     "buildDiffAudit": {
-      "method": "build performed in isolated committed checkout; copy only the four verified Odia chapter commentary assets into the working checkout",
+      "method": "build performed in isolated committed checkout; copy only the two verified Odia chapter commentary assets into the working checkout",
       "copiedCommentaryFiles": [
-        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/5.json",
-        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/6.json",
-        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/7.json",
-        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/8.json"
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/9.json",
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/10.json"
       ],
       "otherWorkspaceChangesIncluded": false,
       "snapshotAndFontChurnIncluded": false
@@ -7801,7 +7801,7 @@
     "reviewedVersePairs": 12331,
     "remainingVersePairs": 10802
   },
-  "validationStatus": "New Odia Chapters 9–10 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 314-manuscript verified checkpoint.",
+  "validationStatus": "Odia Chapters 1–10 and all 18 chapters in the 17 completed editions have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 316-manuscript checkpoint. The remaining 278 manuscripts across 16 editions remain in scope, starting with Odia Chapter 11. Structural and runtime checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

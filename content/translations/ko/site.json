@@ -593,5 +593,10 @@
   "Brahmasphutasiddhanta": "브라마스푸타시단타",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "수리천문학, 산술, 대수학, 구면기하학을 다룬 브라마굽타의 서기 628년 논서.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "수다카라 드비베딘의 1902년 베나레스 판본 산스크리트어 원문(총 24장).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "관측대 테라스에서 혼천의, 해시계(샹쿠), 천문 도표와 함께 있는 브라마굽타."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "관측대 테라스에서 혼천의, 해시계(샹쿠), 천문 도표와 함께 있는 브라마굽타.",
+  "Reading status": "읽기 상태",
+  "Started": "읽는 중",
+  "Not started": "시작 전",
+  "Completed": "완료",
+  "No scriptures match this filter.": "이 필터와 일치하는 경전이 없습니다."
 }

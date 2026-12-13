@@ -646,5 +646,10 @@
   "Brahmasphutasiddhanta": "பிராம்மஸ்புடசித்தாந்தம்",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "கணித வானியல், எண்கணிதம், இயற்கணிதம் மற்றும் கோள வடிவியல் பற்றிய பிரம்மகுப்தரின் கி.பி. 628 ஆம் ஆண்டு நூல்.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "சுதாகர துவிவேதியின் 1902 காசி பதிப்பிலிருந்து சமஸ்கிருத மூலம் (24 அத்தியாயங்கள்).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "வானாய்வக மொட்டை மாடியில் கோளயந்திரம், சங்கு மற்றும் வானியல் வரைபடங்களுடன் பிரம்மகுப்தர்."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "வானாய்வக மொட்டை மாடியில் கோளயந்திரம், சங்கு மற்றும் வானியல் வரைபடங்களுடன் பிரம்மகுப்தர்.",
+  "Reading status": "வாசிப்பு நிலை",
+  "Started": "தொடங்கியது",
+  "Not started": "தொடங்காதது",
+  "Completed": "முடிந்தது",
+  "No scriptures match this filter.": "இந்த வடிகட்டிக்குப் பொருந்தும் நூல்கள் இல்லை."
 }

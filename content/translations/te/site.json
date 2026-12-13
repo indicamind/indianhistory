@@ -646,5 +646,10 @@
   "Brahmasphutasiddhanta": "బ్రాహ్మస్ఫుటసిద్ధాంతం",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "గణిత ఖగోళ శాస్త్రం, అంకగణితం, బీజగణితం, గోళ జ్యామితిపై క్రీ.శ. 628లో బ్రహ్మగుప్తుడు రచించిన గ్రంథం.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "సుధాకర ద్వివేది 1902 కాశీ ముద్రణ నుండి సంస్కృత పాఠ్యం (24 అధ్యాయాలు).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "వేధశాలపై గోళయంత్రం, శంకువు మరియు ఖగోళ చిత్రాలతో బ్రహ్మగుప్తుడు."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "వేధశాలపై గోళయంత్రం, శంకువు మరియు ఖగోళ చిత్రాలతో బ్రహ్మగుప్తుడు.",
+  "Reading status": "పఠన స్థితి",
+  "Started": "ప్రారంభించినవి",
+  "Not started": "ప్రారంభించనివి",
+  "Completed": "పూర్తయినవి",
+  "No scriptures match this filter.": "ఈ ఫిల్టర్‌కు సరిపోయే గ్రంథాలు లేవు."
 }

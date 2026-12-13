@@ -654,5 +654,10 @@
   "Brahmasphutasiddhanta": "براهماسپهوتاسیدهانتا",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "رسالهٔ برهمگوپته در سال ۶۲۸ میلادی دربارهٔ نجوم ریاضی، حساب، جبر و هندسهٔ کروی.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "متن سانسکریت از چاپ ۱۹۰۲ بنارس به کوشش سودهاکارا دویودین (۲۴ فصل).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "برهمگوپته بر بام رصدخانه همراه با ذات‌الحلق، شاخص آفتابی و نمودارهای نجومی."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "برهمگوپته بر بام رصدخانه همراه با ذات‌الحلق، شاخص آفتابی و نمودارهای نجومی.",
+  "Reading status": "وضعیت مطالعه",
+  "Started": "آغازشده",
+  "Not started": "آغازنشده",
+  "Completed": "تکمیل‌شده",
+  "No scriptures match this filter.": "هیچ متنی با این فیلتر مطابقت ندارد."
 }

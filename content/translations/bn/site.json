@@ -646,5 +646,10 @@
   "Brahmasphutasiddhanta": "ব্রাহ্মস্ফুটসিদ্ধান্ত",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "গাণিতিক জ্যোতির্বিজ্ঞান, পাটিগণিত, বীজগণিত ও গোলকজ্যামিতি বিষয়ক ব্রহ্মগুপ্তের ৬২৮ খ্রিস্টাব্দের গ্রন্থ।",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "সুধাকর দ্বিবেদীর ১৯০২ সালের বারাণসী সংস্করণ থেকে সংস্কৃত পাঠ (২৪টি অধ্যায়)।",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "মানমন্দিরের ছাদে গোলযন্ত্র, শঙ্কু ও জ্যোতির্বৈজ্ঞানিক নকশাসহ ব্রহ্মগুপ্ত।"
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "মানমন্দিরের ছাদে গোলযন্ত্র, শঙ্কু ও জ্যোতির্বৈজ্ঞানিক নকশাসহ ব্রহ্মগুপ্ত।",
+  "Reading status": "পঠন অবস্থা",
+  "Started": "শুরু হয়েছে",
+  "Not started": "শুরু হয়নি",
+  "Completed": "সম্পূর্ণ",
+  "No scriptures match this filter.": "এই ফিল্টারে কোনো শাস্ত্র নেই।"
 }

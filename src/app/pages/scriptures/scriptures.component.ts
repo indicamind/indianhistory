@@ -26,6 +26,12 @@ export class ScripturesComponent {
   private readonly destroy=inject(DestroyRef);
   readonly textDirection=this.document.documentElement.dir || 'ltr';
   readonly books=signal<ScriptureBook[]>([]);
+  readonly progressFilter=signal<'all'|'started'|'not-started'|'completed'>('all');
+  readonly filteredBooks=computed(()=>{
+    const filter=this.progressFilter();
+    const list=this.books();
+    return filter==='all' ? list : list.filter(b=>this.readingStatus(b)===filter);
+  });
   readonly book=signal<ScriptureBook|null>(null);
   readonly chapter=signal<ScriptureChapter|null>(null);
   readonly chapterBooks=computed(()=>gitaBooksForSlot((this.chapter()?.number??1)-1));
@@ -203,6 +209,15 @@ export class ScripturesComponent {
     const completedVerses = prior + saved.verse;
     const totalVerses = book.verseCount || 1;
     return { ...saved, completedVerses, totalVerses, percent: Math.round((completedVerses / totalVerses) * 100) };
+  }
+  readingStatus(book: ScriptureBook): 'started' | 'not-started' | 'completed' {
+    const pos = this.savedProgress(book);
+    if (!pos) return 'not-started';
+    return pos.completedVerses >= pos.totalVerses ? 'completed' : 'started';
+  }
+  progressCount(filter: 'all' | 'started' | 'not-started' | 'completed'): number {
+    const list = this.books();
+    return filter === 'all' ? list.length : list.filter(b => this.readingStatus(b) === filter).length;
   }
   explanation(id: string) { return this.commentary()?.verses.find(v=>v.id===id); }
   showBookAfterVerse(verseNumber: number): boolean {

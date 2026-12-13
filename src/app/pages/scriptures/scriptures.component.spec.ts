@@ -201,4 +201,26 @@ describe('Scripture verse navigation',()=>{
     saved.set('ih_scripture_progress:bhagavad-gita',JSON.stringify({chapter:2,verse:10}));
     expect(component.savedProgress(book)).toEqual({chapter:2,verse:10,completedVerses:50,totalVerses:100,percent:50});
   });
+  it('filters scriptures by not-started, started, and completed reading status',()=>{
+    const{component,saved}=setup();
+    const gita={slug:'bhagavad-gita',verseCount:100,chapters:[{number:1,verseCount:40},{number:2,verseCount:60}]} as any;
+    const bss={slug:'brahmasphutasiddhanta',verseCount:50,chapters:[{number:1,verseCount:50}]} as any;
+    const third={slug:'third',verseCount:20,chapters:[{number:1,verseCount:20}]} as any;
+    saved.set('ih_scripture_progress:bhagavad-gita',JSON.stringify({chapter:1,verse:5}));
+    saved.set('ih_scripture_progress:third',JSON.stringify({chapter:1,verse:20}));
+    component.books.set([gita,bss,third]);
+    expect(component.readingStatus(gita)).toBe('started');
+    expect(component.readingStatus(bss)).toBe('not-started');
+    expect(component.readingStatus(third)).toBe('completed');
+    expect(component.progressCount('all')).toBe(3);
+    expect(component.progressCount('started')).toBe(1);
+    expect(component.progressCount('not-started')).toBe(1);
+    expect(component.progressCount('completed')).toBe(1);
+    component.progressFilter.set('started');
+    expect(component.filteredBooks().map(b=>b.slug)).toEqual(['bhagavad-gita']);
+    component.progressFilter.set('not-started');
+    expect(component.filteredBooks().map(b=>b.slug)).toEqual(['brahmasphutasiddhanta']);
+    component.progressFilter.set('completed');
+    expect(component.filteredBooks().map(b=>b.slug)).toEqual(['third']);
+  });
 });

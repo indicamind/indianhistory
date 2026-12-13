@@ -4,7 +4,16 @@
 @else if (!book()) {
   <header class="library-hero"><p class="eyebrow">{{ locale.translate('Read the texts') }}</p><h1>{{ locale.translate('Indian Scriptures') }}</h1><p>{{ locale.translate('Scriptures, philosophy and other Indian classics, read on this website.') }}</p></header>
   <app-associated-books class="scripture-recommendation" [books]="gitaBooks" headingId="library-gita-book-title" />
-  <div class="library-grid">@for (item of books(); track item.slug) {
+  <nav class="progress-filters" [attr.aria-label]="locale.translate('Reading status')">
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='all'" [attr.aria-pressed]="progressFilter()==='all'" (click)="progressFilter.set('all')">{{ locale.translate('All') }} ({{ progressCount('all') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='started'" [attr.aria-pressed]="progressFilter()==='started'" (click)="progressFilter.set('started')">{{ locale.translate('Started') }} ({{ progressCount('started') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='not-started'" [attr.aria-pressed]="progressFilter()==='not-started'" (click)="progressFilter.set('not-started')">{{ locale.translate('Not started') }} ({{ progressCount('not-started') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='completed'" [attr.aria-pressed]="progressFilter()==='completed'" (click)="progressFilter.set('completed')">{{ locale.translate('Completed') }} ({{ progressCount('completed') }})</button>
+  </nav>
+  @if (!filteredBooks().length) {
+    <p class="preparation-note">{{ locale.translate('No scriptures match this filter.') }}</p>
+  }
+  <div class="library-grid">@for (item of filteredBooks(); track item.slug) {
     <a class="scripture-book" [routerLink]="['/scriptures',item.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
       @if (item.shareImage) {
         <div class="book-cover book-cover-image">

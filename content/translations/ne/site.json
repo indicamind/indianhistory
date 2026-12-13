@@ -646,5 +646,10 @@
   "Brahmasphutasiddhanta": "ब्राह्मस्फुटसिद्धान्त",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "गणितीय खगोलशास्त्र, अङ्कगणित, बीजगणित र गोलज्यामितिमा आधारित ब्रह्मगुप्तको सन् ६२८ को ग्रन्थ।",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "सुधाकर द्विवेदीको सन् १९०२ को काशी संस्करणबाट संस्कृत पाठ (२४ अध्याय)।",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "वेधशालाको छतमा गोलयन्त्र, शङ्कु र खगोलीय चित्रहरूसहित ब्रह्मगुप्त।"
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "वेधशालाको छतमा गोलयन्त्र, शङ्कु र खगोलीय चित्रहरूसहित ब्रह्मगुप्त।",
+  "Reading status": "पठन स्थिति",
+  "Started": "सुरु गरिएको",
+  "Not started": "सुरु नगरिएको",
+  "Completed": "पूरा भएको",
+  "No scriptures match this filter.": "यो फिल्टरसँग मिल्ने कुनै शास्त्र छैन।"
 }

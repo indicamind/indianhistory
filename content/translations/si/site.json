@@ -646,5 +646,10 @@
   "Brahmasphutasiddhanta": "බ්‍රාහ්මස්ඵුටසිද්ධාන්ත",
   "Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.": "ගණිතමය තාරකා විද්‍යාව, අංක ගණිතය, වීජ ගණිතය සහ ගෝලීය ජ්‍යාමිතිය පිළිබඳ ක්‍රි.ව. 628 දී බ්‍රහ්මගුප්ත විසින් රචිත ග්‍රන්ථය.",
   "Sanskrit text from Sudhākara Dvivedin’s 1902 Benares edition (24 chapters).": "සුධාකර ද්විවේදීගේ 1902 බරණැස් සංස්කරණයෙන් ලබාගත් සංස්කෘත පෙළ (පරිච්ඡේද 24).",
-  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "නිරීක්ෂණාගාර මළුවක ගෝල යන්ත්‍රයක්, ශංකුවක් සහ තාරකා විද්‍යා රූප සටහන් සමඟ බ්‍රහ්මගුප්ත."
+  "Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.": "නිරීක්ෂණාගාර මළුවක ගෝල යන්ත්‍රයක්, ශංකුවක් සහ තාරකා විද්‍යා රූප සටහන් සමඟ බ්‍රහ්මගුප්ත.",
+  "Reading status": "කියවීමේ තත්ත්වය",
+  "Started": "ආරම්භ කළ",
+  "Not started": "ආරම්භ නොකළ",
+  "Completed": "සම්පූර්ණ කළ",
+  "No scriptures match this filter.": "මෙම පෙරහනට ගැළපෙන ග්‍රන්ථ නොමැත."
 }

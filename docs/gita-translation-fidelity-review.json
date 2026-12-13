@@ -3092,6 +3092,57 @@
       ]
     },
     {
+      "language": "ja",
+      "chapter": 1,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+      "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-01.md",
+      "translationSha256": "bf3821ef3a12720a2f1f25b739562a5346f155b637962b7e38ae7ebbc629a0ae",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Restored the queue after temporary workspace removal. Complete direct prose comparison was performed in the preceding goal turn, with matching committed source fingerprints confirmed again now. All metadata, both introductions, all47 full Meaning/Explanation pairs and all3 Sources read. No substantive verse-text corrections found. English-source provenance clarified in the introduction and Telang source.",
+        "Preserved all named armies, commanders, kin relationships and conch owners, twice-born Brahmin religious initiation, Shridhara insufficiency versus Baladeva immeasurability in1.10 and Meaning following first reading, common Kuru lineage, fathers of father’s generation with Pandu already dead, both-army relatives, all bodily symptoms, Arjuna’s refusal even if killed and even for three worlds, aggressors also kin whose killing incurs sin, inherited family/social duties, women corrupted and intermixture of varnas, literal hell for destroyers and family and ancestors falling without RICEBALL AND WATER offerings, indefinite not eternal duration with aniyatam reading, greed attributed to own side, armed killers/unarmed unresisting Arjuna and dropped bow AND arrows. All source hashes, Unlicense, Unicode corrections, direct Devanagari-generated transliteration, no upstream modern translations/word meanings/commentary, Telang1882VIII I original-writing comparison and Sanskrit1.10 commentaries with modern analysis ONLY for comparison retained; exact URLs unchanged."
+      ]
+    },
+    {
+      "language": "ja",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "4eedc4a146f581b50878c0d1f9c1ad1d4d63bf6e5a04c4ba9eb521397a90b63d",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata, both introductions and ALL complete2.1–52 Meaning/Explanation pairs directly English. Source fingerprints taken before corrections. Title selfunderstanding/learningACT and excerpt ALL72 detailedcontext retained. Englishsource explanations provenance queued. Partial manuscript does not count complete;53–72 and Sources unread.",
+        "1–13: compassion distress tears; noble-unworthy/heaven-obstacle/dishonour THREE condemnations; literal UNMANLINESS/IMPOTENCE klaibya and pettyheartweakness STAND enemy-scorcher not softened; revered Bhishma/Drona arrows elderteacher; begging preferable gurus killed pleasures bloodstained teacher gain EVEN THOUGH M versus EVENIF E distinction corrected; victory/defeat bothtrouble and no wishlive afterkinslay; fainthearted notmerecowardice natureoverwhelmed dharmaconfusion DECISIVEGOOD DISCIPLE REFUGEYOU; prosperousunrivalled earthkingdom ORGODLORDSHIP cannotrelievesense-dryinggrief; I WILLNOTFIGHT silent namespeakerroles; ASIFSMILING qualifier; wise grieveNEITHER livingNORdead; NEVERpastnonexistence I/YOU/RULERS NONECEASEFUTURE both-armyrulers Shankara oneSELF bodilyplurality versusRamanuja REAL LORD/individualselfdistinction; childhood/youth/oldage sameBODY thenANOTHERBODY literalrebirth steadypersonunbewildered.",
+        "14–26: senseOBJECTS coldheat pleasurepain come/go impermanent ENDURE enduringSELFcontrast; steadyEQUALpainpleasure FITIMMORTALITY notautomatic; unreal NOENDURINGBEING real NEVERCEASE sat/asat seer distinction; ALLPERVADINGINDESTRUCTIBLE NONECANdestroy; BODIESEND ETERNALINDESTRUCTIBLEIMMEASURABLE embodiedSELF THEREFORE FIGHT; thinkerKILLS andISKILLED BOTHFAILUNDERSTAND NEITHERselfkillsnoriskilled; NEVERBORN NEVERDIES notlatercease UNBORN ETERNAL ENDURING ANCIENT bodykilledselfnot, ancientnotoldobject; knowerimperishable eternalunbornunchanging HOWKILL ORCAUSEKILL nonagent/notdestroyed; oldNEWCLOTHES oldNEWBODIES sameWEARER SELF deathrebirth; allWEAPONSCUT FIREBURN WATERWET WINDDRY immunity MdoNOT Ecannot variants; allPERVADES STABLE UNMOVING EVERLASTING; UNMANIFEST BEYONDORDINARYTHOUGHT UNCHANGING knowingnoreasongrieve; EVENIF continuallyborn/dies ALTERNATIVESUPPOSITION STILLNOGRIEVE notauthoradoption.",
+        "27–39: BORNDEATHCERTAIN DIEDBIRTHCERTAIN unavoidablecycle; UNMANIFESTBEGIN/END MANIFESTMIDDLE all3stages; wonderSEES SPEAKS HEARS thenMAYHEAR andnotTRULYKNOW possibilityrestored Enotnecessarilyalreadycorrect; EVERYBODYSELF ALWAYSUNKILLABLE ALLWARRIORS n oANYBEINGgrief; ownDHARMAALS O KSHATRIYA noHIGHER RIGHTEOUSBATTLE; UNSOUGHT notunwantedbattle fortunateOPENHEAVENGATE; FAILFIGHT ABANDONDUTYHONOUR INCURSIN oppositeArjuna; LASTINGdishonourLONGTIME noteternal esteemedWORSEDEATH; MAHARATHAS thinkFEARRETREAT formerlyregardnowlight contrastreasons/judgment; ENEMYinsultsability painful; KILLEDHEAVEN VICTORYEARTH BOTH reasonsSTANDDETERMINEDFIGHT; allPLEASUREPAIN GAINLOSS VICTORYDEFEAT ALIKE thenBATTLE NO SIN actingthisway equanimityaction link; SANKHYA priorUNDERSTANDINGSELF NOWYOGA joinedUNDERSTANDING castACTIONBONDAGE.",
+        "40–52: NOLOSTBEGINNING NOCONTRARYSETBACK EVENLITTLEDHARMA GREATFEARprotect buddhi-yoga; RESOLUTEUNDERSTANDING ONEAIM irresoluteMANYBRANCH ENDLESS desire ritualrewardpromises cause; VEDAFLOWERYPRONOUNCEMENTS delight NOTHINGBEYOND them lackdiscernment, desireHEAVEN specialRITES yieldREBIRTH asACTIONFRUIT enjoyPOWER; enjoyPOWER attachment mindCARRIEDAWAY obstructsRESOLUTEconcentration; VEDASTHREEGUNAS GO BEYOND OPPOSITESFREE STEADFASTCLARITY (steadfastrestored bothparts), NOANXIETYACQUIREPRESERVE possessions SELFESTABLISHED; learnedBRAHMIN ALLVEDAS WELL WATERALLSIDES metaphor comprehensiveknowledge beforeseparatebenefits;2.47ALLFOUR ACTIONALONE NEVERFRUITS FRUITNOTMOTIVE NOATTACHINACTION, relinquishmentNOreasonSTOP;48ESTABLISHEDYOGA ACTNOATTACH SUCCESSFAILUREEVEN equalitycalledYOGA;49FRUITACTION FARLOWER thanBUDDHIYOGA REFUGEUNDERSTANDING FRUITMOTIVES PITIABLE literalranking;50BOTH GOODBAD KARMICRESULTS notdeeds leftbehind YOGASKILLACTIONS appropriationresults causebondage, meritANDwrongdoing evendesirableresultscancontinueBIRTH;51wiseJOINEDunderstanding FRUITSrenounced FREEBIRTHBONDAGE STATEBEYONDAFFLICTION repeatedembodiment release;52UNDERSTANDINGCROSS tangledDELUSIONTHICKET DISPASSIONATE towardHEARD ANDYETHEAR, contextritualpromises competingdirections sightaim clarity settledinsight allretained.",
+        "Compared ALL complete2.53–65 pairs directly English.53HEARINGBEWILDERED understanding UNMOVINGSTEADY CONCENTRATION THENYOGA stableaim countersscatteredpromises thenconductquestion;54ARJUNA SETTLEDWISDOMCONCENTRATION speechSITTINGMOVING fullquestion answerbeyondpostures DESIRE EMOTION SENSES POSSESSIONS;55ALLMINDDESIRES giveup SELFCONTENT THROUGHSELF settledwisdom;56NO SUFFERINGSHAKE NOCRAVEPLEASURE FREEATTACHMENT FEAR ANGER steadySAGE;57NOCLINGANYWHERE FAVORABLE/UNFAVORABLE neitherEXULTS NORHATES eventsCONTINUE noemotionaversion;58TORTOISE withdrawALLSENSES FROMOBJECTS EVERYside capacityavailablenotalwayswithdraw, partialindependenceimmediatestimulation BOTHwithdrawal ANDgovernedENGAGEMENT retained;59ABSTINENCE OBJECTSRECEDE YETTASTEREMAINS EVENtasteceases WHENHIGHERREALITYSEEN outwardcontact/inwardATTRACTION rasa notfoodonly;60EVENSTRIVINGDISCERNING mindFORCEFULLYCARRIED turbulentSENSES understandingEFFORT ALONEnocontrol;61RESTRAINALL COLLECTED KRISHNAHIGHESTAIM sensesCONTROL WISDOMFIRM positiveDEVOTION orientation andlaterchapters notgenericnonpersonalmeditation;62DWELL SENSEOBJECTS ATTACHMENT DESIRE ANGER causalchain repeatedattention imaginedfulfilment demandsGET/KEEP obstacle;63ANGER BEWILDER MEMORYCONFUSION RUINUNDERSTANDING PERSONLOST fullchainbothM/E no omission;64DISCIPLINEDengagement senseSELFgoverned NOATTRACTIONAVERSION TRANQUILLITY prasadaCLARITY CALMSERENITY complementswithdrawaltortoise notjoyfulness;65SERENITY ENDALLSUFFERING CLEARMIND UNDERSTANDING SOON(notimmediate) FIRM steadiness. All fullterms andqualifiers retained.",
+        "Compared ALL complete2.66–72 pairs and ALL THREE fullSources directly English, completing ALL72pairs metadata/intros/Sources.66UNCOLLECTED NOSETTLEDUNDERSTANDING NO SUSTAINEDCONTEMPLATION NOcontemplationNOPEACE NOPEACE NOHAPPINESS dependenceall5 retained;67MIND FOLLOWS wanderingSENSES stealsWISDOM WIND WATERBOAT directionguidance changingworld UNDERSTANDINGgovernance notpassivity;68EVERYSIDESENSESrestrained FROMOBJECTS wisdomFIRM allattentiondirections returns2.54 MIGHTYARMED bodilystrength/attentionsteadycorrespondence;69NIGHTALLBEINGS WAKESELFRESTRAINED OTHERBEINGSWAKE SAGENIGHT reversedSELFKNOWLEDGE versusnormalobjects no factualday-nightclaimadded;70OCEAN FILLED FIRM watersENTER ALLDESIRESENTER personPEACE whileLONGSFORDESIRES NOPEACE, notbanontheirpresence;71ALLDESIRES abandoned NOCRAVE NO POSSESSIVENESS NOEGOCLAIM peace, Eegoismdistinctselfishness corrected MINECLAIM notnopossessions and ICLAIM notexistentialabsence explicit, selfidentificationdenied notinventednewdoctrine;72STATE GROUNDEDBRAHMAN notBrahma attainNOMOREDELUSION REMAINEVENDEATH liberationBRAHMAN allconditions. Sources allpinnedSanskrit/IAST revision/localcorrections/modernupstreamnotimported/Unlicense/Telang1882VIII II originalEnglishnotreproduction clarified/SHANKARARAMANUJA DIFFERENTPLURAL2.12 andGRAMMAR CONSULTONLYSPECIFICFORMS allURLs citations unchanged."
+      ]
+    },
+    {
       "language": "kn",
       "chapter": 1,
       "versePairs": 47,
@@ -8327,15 +8378,12 @@
   ],
   "nextReview": {
     "language": "ja",
-    "chapter": 1,
-    "completedRanges": [
-      "metadata and introduction",
-      "1.1–1.47 complete Meaning and Explanation",
-      "complete Sources"
-    ],
+    "chapter": 3,
+    "completedRanges": [],
     "remainingRanges": [
-      "apply queued provenance clarifications",
-      "commit and verify correction batch"
+      "metadata and introduction",
+      "3.1 through final verse",
+      "complete Sources"
     ]
   },
   "validation": {
@@ -8456,12 +8504,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 342,
-    "remainingManuscripts": 252,
-    "reviewedVersePairs": 13319,
-    "remainingVersePairs": 9814
+    "reviewedManuscripts": 344,
+    "remainingManuscripts": 250,
+    "reviewedVersePairs": 13438,
+    "remainingVersePairs": 9695
   },
-  "validationStatus": "All 18 chapters in each of 19 completed editions, including Sinhala, have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 342-manuscript checkpoint. The remaining 252 manuscripts across 14 editions remain in scope, starting with Japanese Chapter 1. Structural and runtime checks do not prove semantic fidelity.",
+  "validationStatus": "New Japanese Chapters 1–2 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 342-manuscript verified checkpoint.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

@@ -3142,6 +3142,34 @@
       ]
     },
     {
+      "language": "he",
+      "chapter": 17,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+      "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-17.md",
+      "translationSha256": "9d3454fb6cb862b005e643a148c984feff6015efda37906d25dd31a27c2c4386",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "both introductions",
+        "all28 complete Meaning/Explanation pairs",
+        "all3 complete Sources"
+      ],
+      "findings": [
+        "Authored fresh from approved English and separately compared complete metadata, both introductions, all28 complete Meaning/Explanation pairs and all3 complete Sources. Refined the full rakshasa name, passionate rather than narrowly sensual quality, specified ritual components rather than merely detailed components, repayment versus anticipated reward, and idiomatic descriptions of giving gifts. English and Sanskrit unchanged.",
+        "17.1 preserves worship WITH FAITH despite scriptural directions set aside, all three proposed qualities and the preceding chapter authority.17.2 faith of embodied beings originates in their OWN DISPOSITION, with all three kinds and effects on four categories.17.3 sattva here means INNER DISPOSITION rather than only the sattvic quality, person formed of faith and prevailing nature.17.4 retains ranked gods/yakshas AND rakshasas/departed spirits AND hosts of beings.17.5–6 dreadful NONSCRIPTURAL austerity, pretence/EGO/desire AND attachment, torment of bodily ELEMENTS AND KRISHNA HIMSELF indwelling, senseless ASURIC RESOLVE, and distinction from proper bodily/verbal/mental austerity remain explicit.",
+        "17.7 retains EACH food/sacrifice/austerity/giving threefold and where-specified motives and performance.17.8 all six life/VITALITY/strength/health/HAPPINESS/satisfaction benefits and four juicy/nourishing/sustaining/pleasing qualities retained.17.9 excessive qualification applies to all seven bitter/sour/salty/HOT/PUNGENT/dry/burning qualities, with pain/DISTRESS/illness and rajas as desire/restless activity.17.10 food TOO LONG standing, tasteless/PUTRID/STALE, ANOTHER PERSON leftovers and RITUAL impurity; ucchishta meal leavings and amedhya impure OR unsuitable for sacrifice are distinct.",
+        "17.11 prescribed rule AND no reward expectation AND OUGHT-TO-BE-OFFERED intention jointly required;17.12 reward OR display motive, religious standing and result-claim contrasts retained.17.13 all FIVE absent requirements: prescribed procedure/food distribution/mantras/officiant gifts/FAITH; dakshina belongs to OFFICIANTS and sacred recitation is explicitly absent.17.14 honours gods/TWICE-BORN/teachers/wise with all THREE Brahmin/Kshatriya/Vaishya classes ENTITLED to Vedic initiation; purity/straightforwardness/BRAHMACHARYA explicitly sexual continence/noninjury. No sanitising ranked eligibility or celibate discipline.",
+        "17.15 speech NONAGITATING/TRUTHFUL/PLEASING/BENEFICIAL plus REGULAR sacred RECITATION AND STUDY, ordinary AND religious speech.17.16 mental SERENITY/gentleness/SILENCE/self-restraint/INTENTION purity, silence restrains THOUGHT and also means absence of speech.17.17 disciplined practitioners, DEEP FAITH, all THREE bodily/speech/mind austerities and NO FRUIT SEEKING.17.18 recognition/HONOUR/REVERENCE, pretence AND in Meaning versus OR in Explanation, BOTH unstable AND impermanent.17.19 DELUDED OBSTINACY, self-torment OR DESTROYING ANOTHER, enemy destruction literal and earlier unauthorised practices recalled.",
+        "17.20 OUGHT-TO-GIVE, no RECIPROCAL RETURN, proper PLACE AND TIME and WORTHY recipient; patra fitting/qualified.17.21 return sought OR expected reward OR grudging giving, retained claim and resentment both explicit.17.22 improper place AND time Meaning versus OR Explanation, unsuitable recipients, disrespect AND CONTEMPT; donor manner matters.17.23 OM TAT SAT remembered THREEFOLD BRAHMAN designation establishes BRAHMINS/VEDAS/SACRIFICES in ANCIENT times, Vedic origin/authority and citation3 intact.",
+        "17.24 prescribed sacrifice/giving/austerity ALWAYS start OM among those SPEAKING OF BRAHMAN;17.25 liberation seekers utter TAT meaning THAT, VARIOUS kinds of all three acts, WITHOUT FRUIT AIM, directed to BRAHMAN not performer reward.17.26 SAT includes BEING or REALITY, GOODNESS and commendable ACTION, not mere moral good alone.17.27 STEADFASTNESS in all THREE practices AND acts serving their PURPOSE both called SAT.17.28 ALL offered/given/austerity/otherwise-done acts WITHOUT FAITH called ASAT with NO WORTH HEREAFTER OR HERE; death AND this life and efficacy requirement retained.",
+        "All3 complete Sources retain fixed revision, local transcription corrections, Devanagari/IAST, no modern upstream translations/commentary, Unlicense, Telang1882 volumeVIII chapterXVII public-domain comparison and provenance as Hebrew translation of original English writing. Source3 includes opening OM, THREEFOLD designation and relationship to Vedic practices checked against Sanskrit and commentary. All4 source links, citation ranges1–3 and3, metadata identifiers, Sanskrit-source hash and verse IDs/order unchanged."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -8964,16 +8992,13 @@
   ],
   "nextReview": {
     "language": "he",
-    "chapter": 17,
-    "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-17.md",
-    "progressFile": "docs/gita-fidelity-drafts/he/chapter-17-review-progress.json",
-    "completedRanges": [
-      "fresh full draft: metadata, both introductions, all28 complete Meaning/Explanation pairs and all3 Sources"
-    ],
+    "chapter": 18,
+    "completedRanges": [],
     "remainingRanges": [
-      "separate full semantic comparison",
-      "assemble final sourceHash and manuscript",
-      "commit source, then verify"
+      "author complete metadata and both introductions",
+      "author and compare all78 complete Meaning/Explanation pairs",
+      "translate and compare complete Sources",
+      "commit source then verify"
     ],
     "countedAsReviewed": false
   },
@@ -9826,12 +9851,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 364,
-    "remainingManuscripts": 248,
-    "reviewedVersePairs": 14194,
-    "remainingVersePairs": 9640
+    "reviewedManuscripts": 365,
+    "remainingManuscripts": 247,
+    "reviewedVersePairs": 14222,
+    "remainingVersePairs": 9612
   },
-  "validationStatus": "Hebrew Chapters15–16 committed first at5d313f3018, then verified:305 tests, translation checks, production website build,610-manuscript structural audit,562 published Gita payloads,3504 actual web scripture searches including2380 complete Hebrew paragraph searches, all701 original Sanskrit/IAST verses unchanged, and full local HTTP payload equality. All364 semantic comparison fingerprints match, covering14194/23834 verse pairs;248 manuscripts and9640 pairs remain. Hebrew1–16 authored and verified for the current website;17 has a complete fresh draft awaiting separate full comparison,18 requires fresh authorship. Independent application commit bbd6da0c5e removed the Chrome extension; historical offline results do not establish current offline verification. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Hebrew Chapter17 freshly authored and separately compared in full, including all28 complete Meaning/Explanation pairs, metadata, both introductions and all3 Sources. Source review now365/612 manuscripts and14222/23834 verse pairs;247 manuscripts and9612 pairs remain. Chapter17 awaits checks after source commit. The recorded validation below describes the prior364-manuscript checkpoint (Chapters15–16), not this pending Chapter17 batch. Hebrew18 remains missing. English and Sanskrit unchanged; automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -9966,10 +9991,10 @@
       13,
       14,
       15,
-      16
+      16,
+      17
     ],
     "remainingChapters": [
-      17,
       18
     ],
     "wholeEditionComplete": false,

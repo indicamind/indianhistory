@@ -10,9 +10,11 @@ import { ScriptureControlsComponent } from '../../components/scripture-controls/
 import { ScriptureSearchComponent } from '../../components/scripture-search/scripture-search.component';
 import { ScriptureVerseHit } from '../../services/scripture-search.service';
 import { AssociatedBooksComponent } from '../../components/associated-books/associated-books.component';
+import { WebpPipe } from '../../pipes/webp.pipe';
+import { WebpFallbackDirective } from '../../directives/webp-fallback.directive';
 import { RecommendedBook } from '../../models/book.model';
-import { GITA_BOOK_VERSE_INTERVAL, gitaBooks, gitaBooksForSlot } from '../../data/scripture-books';
-@Component({selector:'app-scriptures',imports:[RouterLink,ScriptureControlsComponent,ScriptureSearchComponent,AssociatedBooksComponent],templateUrl:'./scriptures.component.html',styleUrl:'./scriptures.component.css'})
+import { SCRIPTURE_BOOK_VERSE_INTERVAL, gitaBooks, gitaBooksForSlot, scriptureBookPool } from '../../data/scripture-books';
+@Component({selector:'app-scriptures',imports:[RouterLink,ScriptureControlsComponent,ScriptureSearchComponent,AssociatedBooksComponent,WebpPipe,WebpFallbackDirective],templateUrl:'./scriptures.component.html',styleUrl:'./scriptures.component.css'})
 export class ScripturesComponent {
   readonly gitaBooks=gitaBooks;
   readonly locale=inject(LocaleService);
@@ -43,6 +45,7 @@ export class ScripturesComponent {
   readonly failed=signal(false);
   readonly notFound=signal(false);
   readonly activeVerse=signal(1);
+  readonly activeBookVerse=signal<number|null>(null);
   readonly search=viewChild(ScriptureSearchComponent);
   readonly searchQuery=signal('');
   private readonly verseFilter=signal<Set<string>|null>(null);
@@ -53,6 +56,9 @@ export class ScripturesComponent {
   private swipe: {id:number;x:number;y:number;time:number;verse:number}|null=null;
   private focusAnchor: string|null=null;
   private initialLoad=true;
+  private readonly randomBookSeed=Math.floor(Math.random()*1_000_000);
+  private readonly verseBookCache=new Map<string,RecommendedBook[]>();
+  private readonly shuffledPools=new Map<string,RecommendedBook[]>();
   private restoring=false;
   private restoringHistory=false;
   constructor() {
@@ -131,15 +137,49 @@ export class ScripturesComponent {
     return nextChapter?{chapter:nextChapter.number,verse:direction>0?1:nextChapter.verseCount}:undefined;
   }
   navigateAdjacent(number: number,direction: number): void {
+    const activeBook=this.activeBookVerse();
+    if(direction>0 && activeBook!==number && this.showBookAfterVerse(number)){
+      this.focusBookStop(number);
+      return;
+    }
+    if(direction<0 && activeBook===number){
+      this.activeBookVerse.set(null);
+      this.navigateVerse(number);
+      return;
+    }
+    if(direction<0 && activeBook===null){
+      const prev=this.adjacentVerse(number,-1);
+      if(prev!==undefined && this.showBookAfterVerse(prev)){
+        this.focusBookStop(prev);
+        return;
+      }
+    }
+    this.activeBookVerse.set(null);
     const next=this.adjacentDestination(number,direction);if(!next)return;
     if(next.chapter===this.chapter()?.number)this.navigateVerse(next.verse);
     else if(this.book())void this.router.navigate(['/scriptures',this.book()!.slug,next.chapter],{
       fragment:this.anchor(`${next.chapter}.${next.verse}`),queryParamsHandling:'preserve',replaceUrl:true,
     });
   }
+  bookAnchor(verseNumber: number): string {
+    return `scripture-book-${verseNumber}`;
+  }
+  private focusBookStop(verseNumber: number): void {
+    this.activeBookVerse.set(verseNumber);
+    this.activeVerse.set(verseNumber);
+    const id=this.bookAnchor(verseNumber);
+    setTimeout(()=>{
+      const el=this.document.getElementById(id);
+      if(el){
+        el.focus({preventScroll:true});
+        el.scrollIntoView({behavior:'instant',block:'start'});
+      }
+    },0);
+  }
   navigateVerse(number: number): void {
     const verse=this.chapter()?.verses.find(v=>v.number===number);
     if(!verse)return;
+    this.activeBookVerse.set(null);
     const anchor=this.anchor(verse.id);
     this.activeVerse.set(number);
     this.rememberVerse(number);
@@ -154,12 +194,13 @@ export class ScripturesComponent {
       || !['ArrowLeft','ArrowRight'].includes(event.key))return;
     const target=event.target as HTMLElement|null;
     if(target?.closest('input,textarea,select,[contenteditable]:not([contenteditable="false"]),[role="textbox"],[role="slider"],[role="combobox"]'))return;
-    if(target?.closest('a,button,summary,[role="button"]') && !target.closest('.verse'))return;
+    if(target?.closest('a,button,summary,[role="button"]') && !target.closest('.verse,.scripture-book-stop'))return;
     if(this.document.querySelector('dialog[open],[aria-modal="true"],[role="menu"]'))return;
     const direction=event.key==='ArrowRight'?1:-1;
-    if(!this.adjacentDestination(this.activeVerse(),direction))return;
+    const current=this.activeBookVerse()??this.activeVerse();
+    if(this.activeBookVerse()===null && !this.adjacentDestination(current,direction) && !(direction>0 && this.showBookAfterVerse(current)))return;
     event.preventDefault();
-    this.navigateAdjacent(this.activeVerse(),direction);
+    this.navigateAdjacent(current,direction);
   }
   startSwipe(event: PointerEvent,verse: number): void {
     this.swipe=null;
@@ -220,11 +261,44 @@ export class ScripturesComponent {
     return filter === 'all' ? list.length : list.filter(b => this.readingStatus(b) === filter).length;
   }
   explanation(id: string) { return this.commentary()?.verses.find(v=>v.id===id); }
+  private cumulativeVerseNumber(verseNumber: number): number {
+    const book = this.book();
+    const chapterNum = this.chapter()?.number ?? 1;
+    const prior = book?.chapters
+      ? book.chapters.filter(c => c.number < chapterNum).reduce((sum, c) => sum + c.verseCount, 0)
+      : 0;
+    return prior + verseNumber;
+  }
   showBookAfterVerse(verseNumber: number): boolean {
-    return this.book()?.slug==='bhagavad-gita' && !this.searchQuery() && verseNumber%GITA_BOOK_VERSE_INTERVAL===0;
+    const slug = this.book()?.slug;
+    return !!slug && !this.searchQuery() && scriptureBookPool(slug).length > 0 && this.cumulativeVerseNumber(verseNumber)%SCRIPTURE_BOOK_VERSE_INTERVAL===0;
+  }
+  private shuffledPoolFor(slug: string): RecommendedBook[] {
+    const existing = this.shuffledPools.get(slug);
+    if (existing) return existing;
+    const copy = [...scriptureBookPool(slug)];
+    let seed = this.randomBookSeed || 1;
+    for (let i = copy.length - 1; i > 0; i--) {
+      seed = (seed * 1664525 + 1013904223) >>> 0;
+      const j = seed % (i + 1);
+      [copy[i], copy[j]] = [copy[j], copy[i]];
+    }
+    this.shuffledPools.set(slug, copy);
+    return copy;
   }
   booksAfterVerse(verseNumber: number): RecommendedBook[] {
-    return gitaBooksForSlot((this.chapter()?.number??1)-1+Math.floor(verseNumber/GITA_BOOK_VERSE_INTERVAL));
+    const slug = this.book()?.slug;
+    if (!slug) return [];
+    const chapterNum = this.chapter()?.number ?? 1;
+    const key = `${slug}:${chapterNum}:${verseNumber}`;
+    const cached = this.verseBookCache.get(key);
+    if (cached) return cached;
+    const pool = this.shuffledPoolFor(slug);
+    if (!pool.length) return [];
+    const slot = Math.max(0, Math.floor(this.cumulativeVerseNumber(verseNumber) / SCRIPTURE_BOOK_VERSE_INTERVAL) - 1);
+    const selected = [pool[slot % pool.length]];
+    this.verseBookCache.set(key, selected);
+    return selected;
   }
   private lastSaved: string|null=null;
   private rememberVerse(number: number): void {

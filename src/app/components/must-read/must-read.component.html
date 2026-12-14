@@ -7,34 +7,7 @@
   @if (devMode.isDevMode()) {
     <p>{{ locale.format('{count} books · {pending} awaiting affiliate links. Red cards use regular Amazon.in links.', { count: catalogueBooks().length, pending: pendingCount() }) }}</p>
   }
-  @if (presentation() === 'full') {
-  <div class="book-controls">
-    <label>Search books
-      <input type="search" placeholder="Title, author, topic, ISBN or ASIN" [value]="query()" (input)="updateFilter('query', $any($event.target).value)" />
-    </label>
-    <label>Topic
-      <select [value]="category()" (change)="updateFilter('category', $any($event.target).value)">
-        <option value="all">All topics</option>
-        @for (topic of categories(); track topic) { <option [value]="topic">{{ locale.translate(topic) }}</option> }
-      </select>
-    </label>
-    @if (devMode.isDevMode()) {
-      <label>Link status
-        <select [value]="linkFilter()" (change)="updateFilter('linkFilter', $any($event.target).value)">
-          <option value="all">All books</option>
-          <option value="pending">Affiliate link pending</option>
-          <option value="affiliate">Affiliate link added</option>
-        </select>
-      </label>
-    }
-  </div>
-  }
-  @if (presentation() === 'full') {
-  <div class="book-results-head">
-    <p id="book-results" tabindex="-1" role="status">{{ locale.format('Showing {visible} of {total} books', { visible: visibleBooks().length, total: filteredBooks().length }) }}</p>
-    <button type="button" class="book-control-button" (click)="resetFilters()">Reset filters</button>
-  </div>
-  } @else {
+  @if (presentation() !== 'full') {
     <p class="catalogue-count" role="status">{{ locale.format('Showing {visible} of {total} books after the recommendations above', { visible: visibleBooks().length, total: filteredBooks().length }) }}</p>
   }
   <div class="book-list">

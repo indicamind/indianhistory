@@ -73,16 +73,36 @@
         <p class="swipe-hint">↔ {{ locale.translate('Swipe left or right to change verse') }}</p>
         @if (!visibleVerses().length && searchQuery()) {<p class="preparation-note">{{ locale.translate('No matching verses in this chapter.') }}</p>}
         @for (verse of visibleVerses(); track verse.id) {
-          <article class="verse" [class.current-verse]="activeVerse()===verse.number" [id]="anchor(verse.id)" tabindex="-1" [attr.aria-labelledby]="anchor(verse.id)+'-heading'" (pointerdown)="startSwipe($event,verse.number)" (pointerup)="endSwipe($event)" (pointercancel)="cancelSwipe()">
-            @if (activeVerse()===verse.number) {<div class="verse-rail rail-left" dir="ltr"><button type="button" class="verse-arrow previous-verse" aria-keyshortcuts="ArrowLeft" (click)="navigateAdjacent(verse.number,-1)" [disabled]="!adjacentDestination(verse.number,-1)" [attr.aria-label]="locale.translate('Previous verse')" [title]="locale.translate('Previous verse')"><span aria-hidden="true">‹</span></button></div>}
-            <div class="verse-body" [attr.dir]="textDirection"><header><h3 class="verse-reference" [id]="anchor(verse.id)+'-heading'"><a [routerLink]="['/scriptures',book()!.slug,chapter()!.number]" [fragment]="anchor(verse.id)" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">{{ locale.translate('Verse') }} <bdi>{{ verse.id }}</bdi></a></h3><span class="verse-ornament" aria-hidden="true">॥</span></header>
-            @if (explanation(verse.id); as text) {<section class="verse-meaning"><h4>{{ locale.translate('Meaning') }}</h4><div [innerHTML]="text.meaningHtml"></div></section><section class="verse-explanation"><h4>{{ locale.translate('Explanation') }}</h4><div [innerHTML]="text.explanationHtml"></div></section>}
-            <p class="sanskrit notranslate" lang="sa" dir="ltr" translate="no">{{ verse.sanskrit }}</p>
-            <details class="transliteration" open><summary>{{ locale.translate('Roman transliteration (IAST)') }}</summary><p class="roman notranslate" lang="sa-Latn" dir="ltr" translate="no">{{ verse.transliteration }}</p></details>
-            </div>@if (activeVerse()===verse.number) {<div class="verse-rail rail-right" dir="ltr"><button type="button" class="verse-arrow next-verse" aria-keyshortcuts="ArrowRight" (click)="navigateAdjacent(verse.number,1)" [disabled]="!adjacentDestination(verse.number,1)" [attr.aria-label]="locale.translate('Next verse')" [title]="locale.translate('Next verse')"><span aria-hidden="true">›</span></button></div>}
-          </article>
+            <article class="verse" [class.current-verse]="activeVerse()===verse.number && activeBookVerse()===null" [id]="anchor(verse.id)" tabindex="-1" [attr.aria-labelledby]="anchor(verse.id)+'-heading'" (pointerdown)="startSwipe($event,verse.number)" (pointerup)="endSwipe($event)" (pointercancel)="cancelSwipe()">
+              @if (activeVerse()===verse.number && activeBookVerse()===null) {<div class="verse-rail rail-left" dir="ltr"><button type="button" class="verse-arrow previous-verse" aria-keyshortcuts="ArrowLeft" (click)="navigateAdjacent(verse.number,-1)" [disabled]="!adjacentDestination(verse.number,-1)" [attr.aria-label]="locale.translate('Previous verse')" [title]="locale.translate('Previous verse')"><span aria-hidden="true">‹</span></button></div>}
+              <div class="verse-body" [attr.dir]="textDirection"><header><h3 class="verse-reference" [id]="anchor(verse.id)+'-heading'"><a [routerLink]="['/scriptures',book()!.slug,chapter()!.number]" [fragment]="anchor(verse.id)" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">{{ locale.translate('Verse') }} <bdi>{{ verse.id }}</bdi></a></h3><span class="verse-ornament" aria-hidden="true">॥</span></header>
+              @if (explanation(verse.id); as text) {<section class="verse-meaning"><h4>{{ locale.translate('Meaning') }}</h4><div [innerHTML]="text.meaningHtml"></div></section><section class="verse-explanation"><h4>{{ locale.translate('Explanation') }}</h4><div [innerHTML]="text.explanationHtml"></div></section>}
+              <p class="sanskrit notranslate" lang="sa" dir="ltr" translate="no">{{ verse.sanskrit }}</p>
+              <details class="transliteration" open><summary>{{ locale.translate('Roman transliteration (IAST)') }}</summary><p class="roman notranslate" lang="sa-Latn" dir="ltr" translate="no">{{ verse.transliteration }}</p></details>
+              </div>@if (activeVerse()===verse.number && activeBookVerse()===null) {<div class="verse-rail rail-right" dir="ltr"><button type="button" class="verse-arrow next-verse" aria-keyshortcuts="ArrowRight" (click)="navigateAdjacent(verse.number,1)" [disabled]="!adjacentDestination(verse.number,1) && !showBookAfterVerse(verse.number)" [attr.aria-label]="locale.translate('Next verse')" [title]="locale.translate('Next verse')"><span aria-hidden="true">›</span></button></div>}
+            </article>
           @if (showBookAfterVerse(verse.number)) {
-            <app-associated-books class="scripture-recommendation inline-article-books" [books]="booksAfterVerse(verse.number)" [headingId]="'gita-chapter-book-title-' + verse.number" />
+            @if (booksAfterVerse(verse.number)[0]; as bookItem) {
+              <div class="scripture-book-stop" [class.current-book-stop]="activeBookVerse()===verse.number" [id]="bookAnchor(verse.number)" tabindex="-1">
+                @if (activeBookVerse()===verse.number) {<div class="verse-rail rail-left" dir="ltr"><button type="button" class="verse-arrow previous-verse" aria-keyshortcuts="ArrowLeft" (click)="navigateAdjacent(verse.number,-1)" [attr.aria-label]="locale.translate('Previous verse')" [title]="locale.translate('Previous verse')"><span aria-hidden="true">‹</span></button></div>}
+                <a class="scripture-book-stop-body" [href]="bookItem.affiliateUrl || bookItem.amazonUrl" target="_blank" [attr.rel]="bookItem.affiliateUrl ? 'sponsored noopener' : 'noopener'">
+                  <div class="scripture-book-stop-cover">
+                    <picture>
+                      <source [srcset]="bookItem.imageUrl | webp" type="image/webp" />
+                      <img appWebpFallback [src]="bookItem.imageUrl" [alt]="locale.bookCoverAlt(bookItem.title, bookItem.imageAlt)" loading="lazy" decoding="async" width="220" height="323" translate="no" />
+                    </picture>
+                  </div>
+                  <div class="scripture-book-stop-copy">
+                    <p class="eyebrow">{{ locale.translate('Read in Amazon') }}</p>
+                    <h3 translate="no" class="notranslate">{{ bookItem.title }}</h3>
+                    <p class="scripture-book-stop-author">{{ locale.translate('by') }} <span translate="no" class="notranslate">{{ bookItem.author }}</span></p>
+                    @if (bookItem.description) {<p class="scripture-book-stop-desc notranslate" translate="no">{{ bookItem.description }}</p>}
+                    <span class="btn btn-primary scripture-book-stop-cta">{{ locale.translate('Read in Amazon') }} →</span>
+                  </div>
+                </a>
+                @if (activeBookVerse()===verse.number) {<div class="verse-rail rail-right" dir="ltr"><button type="button" class="verse-arrow next-verse" aria-keyshortcuts="ArrowRight" (click)="navigateAdjacent(verse.number,1)" [disabled]="!adjacentDestination(verse.number,1)" [attr.aria-label]="locale.translate('Next verse')" [title]="locale.translate('Next verse')"><span aria-hidden="true">›</span></button></div>}
+              </div>
+            }
           }
         }
         <nav class="chapter-pager" [attr.aria-label]="locale.translate('Chapter navigation')">

@@ -178,21 +178,36 @@ describe('Scripture verse navigation',()=>{
     component.navigateAdjacent(1,-1);expect(navigations[1].fragment).toBe('verse-1-3');
     expect(component.searchQuery()).toBe('arjuna');
   });
-  it('rotates Gita affiliate links across chapters and every 30 verses while reading',()=>{
+  it('shows a random scripture-associated affiliate book every 25 verses',()=>{
     const{component}=setup();
     component.book.set({slug:'bhagavad-gita',chapters:[{number:1,verseCount:47},{number:2,verseCount:72}]} as any);
     expect(component.chapterBooks()[0].affiliateUrl).toBe(gitaAffiliateUrls[0]);
-    expect(component.showBookAfterVerse(29)).toBeFalsy();
-    expect(component.showBookAfterVerse(30)).toBeTruthy();
-    expect(component.booksAfterVerse(30)[0].affiliateUrl).toBe(gitaAffiliateUrls[1]);
-    expect(component.booksAfterVerse(60)[0].affiliateUrl).toBe(gitaAffiliateUrls[2]);
-    component.chapter.set({...component.chapter()!,number:6});
-    expect(component.chapterBooks()[0].affiliateUrl).toBe(gitaAffiliateUrls[0]);
+    expect(component.showBookAfterVerse(24)).toBeFalsy();
+    expect(component.showBookAfterVerse(25)).toBeTruthy();
+    expect(gitaAffiliateUrls).toContain(component.booksAfterVerse(25)[0].affiliateUrl as any);
     component.chapter.set({...component.chapter()!,number:2});
     expect(component.chapterBooks()[0].affiliateUrl).toBe(gitaAffiliateUrls[1]);
-    expect(component.booksAfterVerse(30)[0].affiliateUrl).toBe(gitaAffiliateUrls[2]);
-    component.setMatches({query:'arjuna',hits:[{chapter:2,id:'2.30'}] as any});
-    expect(component.showBookAfterVerse(30)).toBeFalsy();
+    expect(component.showBookAfterVerse(3)).toBeTruthy();
+    expect(gitaAffiliateUrls).toContain(component.booksAfterVerse(3)[0].affiliateUrl as any);
+    expect(component.booksAfterVerse(3)[0].isbn10).not.toBe(component.booksAfterVerse(28)[0].isbn10);
+    component.book.set({slug:'brahmasphutasiddhanta',chapters:[{number:1,verseCount:63}]} as any);
+    component.chapter.set({book:'brahmasphutasiddhanta',number:1,title:'अध्याय',transliteration:'adhyāya',verses:[]});
+    expect(component.showBookAfterVerse(25)).toBeFalsy();
+    expect(component.booksAfterVerse(25)).toEqual([]);
+    component.book.set({slug:'bhagavad-gita',chapters:[{number:1,verseCount:47},{number:2,verseCount:72}]} as any);
+    component.setMatches({query:'arjuna',hits:[{chapter:2,id:'2.25'}] as any});
+    expect(component.showBookAfterVerse(25)).toBeFalsy();
+  });
+  it('lands on the book stop when pressing next from a 25th verse and advances on the next press',()=>{
+    const{component}=setup();
+    component.book.set({slug:'bhagavad-gita',chapters:[{number:1,verseCount:47}]} as any);
+    component.chapter.set({book:'bhagavad-gita',number:1,title:'अध्याय',transliteration:'adhyāya',verses:[25,26].map(number=>({id:`1.${number}`,number,sanskrit:'धर्म',transliteration:'dharma'}))});
+    component.activeVerse.set(25);
+    component.navigateAdjacent(25,1);
+    expect(component.activeBookVerse()).toBe(25);
+    component.navigateAdjacent(25,1);
+    expect(component.activeBookVerse()).toBeNull();
+    expect(component.activeVerse()).toBe(26);
   });
   it('computes overall book reading progress from saved chapter and verse',()=>{
     const{component,saved}=setup();

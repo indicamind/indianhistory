@@ -2979,6 +2979,63 @@
       ]
     },
     {
+      "language": "he",
+      "chapter": 11,
+      "versePairs": 55,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+      "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-11.md",
+      "translationSha256": "e9572a420198dedfa2778a4613d014532eb6efa792f9aca0cba2f97f01e22083",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Direct full comparison of both parts11.1–20 and metadata/intros. Preserved conditionalcapacityrequest11.4, explicitcannotown-eye11.8, hundredsANDthousands forms, everydivinegroupwithTWOAshvins, ALLworldmoves/unmovingONEPLACE, SanjayaaddressingKINGnotHariaskingking11.9, exactweaponsandbodyparts, THOUSANDsunsconditionalPOSSIBLElikeness11.12, dividedworldretainedWITHINONEbody, namesDhananjayaPandavaBrahmaLOTUS, neitherend/middle/beginning, MACEDISCUSCROWN, imperishablevsUNFAILINGguardianETERNALdharmaETERNALPerson11.18, moonSUNeyes burninguniverse infinitepower, THREEworldstremble KRISHNAALONEallspace11.20. Firstcreator11.37 subsequently completed and clarified as Krishna own title.",
+        "Completed fresh authorship and direct full comparison of both parts11.21–55 and both Sources; full chapter55 pairs compared. Corrected HUGEeyes not CLOSEDeyes11.24, pluralendtimefires11.25, charioteerfather not vehicle11.26, falteringvoice not a speech-disability claim11.35, 11.37 KRISHNAHIMSELF firstcreator distinctfromBRAHMAwhomHesurpasses in BOTHparts, clearpervasiondirection11.38, BEARWITH aspatiencenotphysicalcarrying11.44, composureascollectedmind11.51.",
+        "Preserved all divinegroupnames includingHEATDRINKERancestors offerings TWOAshvins, allbodypartlistsespeciallyTHIGHSFEETBELLIESFANGS, WORLDSANDARJUNAtremble, disorientationNOrefuge, ALLDhritarashtrasons KINGS Bhishma DronaCHARRIOTEERSONKARNA ANDOWNsidewarriorchiefs, crushedHEADSTEETH, riversOCEANALONE convergence versusMOTHSDESTRUCTION repeated, consumptionALLworlds VishnuADDRESS.",
+        "Preserved TIMEGROWNMIGHTY WORLDdestroyer opposingranksALLdieEVENWITHOUTARJUNA, commandsRISEFAMEDEFEATENJOYPROSPEROUSKINGDOM alreadySLAINBYKRISHNA ArjunaONLYINSTRUMENT, SavyasachinEITHERHANDbow; namedDrona BhishmaJayadrathaKarna STRIKEDOWNKILL withteacherELDERnotsuperlativeeldest andpromisedBATTLEVICTORY, repeatedBOWINGhandsfearBROKENvoice, fittingdevotionRakshasafleeperf ectedbow.",
+        "11.37 firstcreator ownTITLE clear noextraentityincomparison. InfiniteLORDgods universeABODE IMPERISHABLE BOTHsat/asat ANDbeyondBOTH,11.38primalGOD ANCIENTPERSON knowerANDknown pervadesuniverseinfiniteFORM,11.39allnamedVAYUYAMAAGNIVARUNAMOONPRAJAPATIGREATGRANDFATHER THOUSANDsalutationsREPEATED,11.40frontBEHINDALLsidesinfiniteSTRENGTHimmeasurableMIGHT pervasionTHEREFOREidentity whilefearUNRESOLVED.",
+        "Preserved rashFRIENDKRISHNAYADAVA CARELESSNESSORaffection withoutdenyingaffection, disrespectJESTplayRESTsitEAT ALONEOROTHERS ALLforgiveness unfailingimmeasurable, fatherALLmovingunmoving GREATESTvenerableteacher NOEQUAL thereforeNONEGREATER THREEworlds, BODYPROSTRATIONworshipfulLORD ALLTHREEfatherSON friendFRIEND belovedBELOVED forgivenessrelations.",
+        "Preserved DELIGHTANDfear earlierFORMrequest CROWNMACEDISCUS FOURarms distinctTHOUSANDarms, favourOWNyoga supremeRADIANTUNIVERSALINFINITEPRIMAL NOONEOTHERTHANARJUNASEEN, excludesALLVEDIClearningSACRIFICEGIFTSRITESSEVEREausterities HUMANworldexception, nofearbewildermentGLADHEART reassuranceSAMEKrishna, VasudevaownGENTLEformcomfortfear THENHUMANnormalstate11.51 retainsseqwithoutforcedharmonisation,11.52formverydifficultEVENGODScontinualdesire,11.53all4meansnegated,11.54UNDivideddevotion KNOWSEEINTRUTHENTER all3,11.55allFIVEconditions actsFORME highestME devoteeME nonattachment hostilityNOBEING comesME.",
+        "BothcompleteSources exactpinnedrevisionIASTlocalcorrections/no modernupstream/Unlicense/Telang1882VIII XI originalEnglishprovenance; allURLs citationsmetadata andverseorder intact. EnglishandSanskrit unchanged."
+      ]
+    },
+    {
+      "language": "he",
+      "chapter": 12,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+      "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-12.md",
+      "translationSha256": "fbcd7fcd60c1174aded14e6e139c3e747736e8990b91f372df6cd8086f23cf7f",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Authored fresh directly from approved English, then compared complete metadata, both introductions, all20 full Meaning/Explanation pairs and all3 complete Sources. Corrected ongoing conduct12.4, surrender OF ALL actions TO Krishna without an added cessation of action12.6, highest concern as priority12.10, disciplines rather than meanings12.12, ego-centredness rather than narrow selfishness12.13, impartiality rather than only absence of bribery12.16, desire without added covetousness12.17, and natural life-giving phrasing12.20.",
+        "Preserved comparative MOSTaccomplished KNOWERSYoga versus mostfullyJOINED, Krishna explicitJUDGEMENT highestTRUSTM/FAITHE continualAPPLICATION, ALL8 unmanifestpredicates imperishableINDESCRIBABLEunmanifestALLpervadingINCONCEIVABLEunchangingUNMOVINGconstant. ShankaraunmanifestBRAHMAN versusRamanujaSELFDISTINCTMATTER, fullyrestrainedALLsenses EVENunderstandingEVERYWHERE ALLbeingsWELFARE THEYT O OMEALONE allconditions12.3–4.",
+        "Preserved GREATERdifficultyEMBODIED statedTWICE12.5, allactionssurrenderHIM HIGHESTaim MEDITATE WORSHIPundivided nootheraim, SOONdelivereroceanMORTALdeathboundBIRTHDEATH, MINDANDUNDERSTANDING MEALONE thereaf terdwellMEALONE NODOUBT, conditionalINCAPACITY eachdescendingpracticeSTEADYconcentration REPEATEDPRACTICE ACTSFORME governingSELF refugemyYOGA surrenderfruitsofALLactions, notEnglishinactionharmonisation.",
+        "12.12 literal ranking KNOWLEDGEoverREPEATEDpractice MEDITATIONoverknowledge FRUITRENUNCIATIONovermeditation IMMEDIATEpeace notmerelysoon. ShankarapraiseforpersonUNABLEsustainpriorpractice vsRamanujadetachedactionPREPARATIONknowledge/meditationNOTYETMASTERED; bothreadingsretainedno smoothingrank.",
+        "12.13–14 noHATREDANYbeing FRIENDLYCOMPASSION possessivenessNOTpossessions egoism equalSUFFERINGHAPPINESS FORGIVING ALWAYScontent yogadiscipline SELFCONTROL FIRMRESOLVE MINDANDUNDERSTANDINGofferedKRISHNA dearnessTOHIM.12.15worldnotdistressedBYHIM HE notdistressedBYWORLD bothdirections M elationRESENTMENTfearagitation E elationINTOLERANCEfearagitation preservesdifferentwording.",
+        "12.16 noDEMANDSM/EXPECTATIONE PURECAPABLEIMPARTIALUNTROUBLED renounceALLUNDERTAKINGS noaddedselfishqualifier.12.17neitherEXULT/HATE norGRIEVE/LONG relinquishGOODANDBAD devotiondearness.12.18ALLenemyFRIEND honourDISHONOUR COLDHEAT happinessSUFFERING freeattachment;12.19 blamePRAISE restrainedSPEECHM SILENCEE noFIXEDABODE nothomelessnessinsecurity STEADYunderstandingWHATEVERcomes devotion.12.20 FAITH LIVEthisDHARMA LIFE GIVINGM NECTARLIKEE AS TAUGHT HIGHESTKRISHNA EXCEEDINGLYdear.",
+        "All3Sources exactrevisionIASTlocalcorrections/no modernupstream/Unlicense/Telang1882VIII XII originalEnglishprovenance, ShankaraRamanuja12.1–4and12.12 directSanskritcomparisonnotmoderntranslationcopied. ALLURLs citationmarkers metadataidentifiers order intact; English and Sanskritunchanged."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -8801,26 +8858,14 @@
   ],
   "nextReview": {
     "language": "he",
-    "chapter": 11,
-    "draftFile": ".gita-fidelity-work/he-chapter-11.md",
-    "progressFile": ".gita-fidelity-work/he-11-progress.json",
-    "completedRanges": [
-      "title",
-      "excerpt",
-      "tags",
-      "both introductions",
-      "complete Meaning/Explanation pairs 11.1–11.20"
-    ],
+    "chapter": 13,
+    "completedRanges": [],
     "remainingRanges": [
-      "author complete Meaning/Explanation pairs 11.21–11.55",
-      "translate complete Sources",
-      "compare newly authored11.21–11.55 and complete Sources; finish whole-chapter comparison",
-      "preserve 11.37 first creator as Krishna own title, not a further comparison object",
-      "assemble sourceHash and final manuscript",
-      "commit source and review record",
-      "verify build and generated/runtime/offline assets"
-    ],
-    "countedAsReviewed": false
+      "author complete metadata and both introductions",
+      "author and compare all35 complete Meaning and Explanation pairs",
+      "translate and compare complete Sources",
+      "commit complete manuscript, then verify"
+    ]
   },
   "validation": {
     "translationCheck": {
@@ -9511,12 +9556,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 358,
-    "remainingManuscripts": 254,
-    "reviewedVersePairs": 14013,
-    "remainingVersePairs": 9821
+    "reviewedManuscripts": 360,
+    "remainingManuscripts": 252,
+    "reviewedVersePairs": 14088,
+    "remainingVersePairs": 9746
   },
-  "validationStatus": "Hebrew Chapters 9–10 committed first and verified with current application: 304 unit tests, translation checks, full website/offline build, 604-manuscript structural audit, all 358 published commentary payloads, 4744 searches and byte-exact 4732-file ZIP. Local reader 4301 serves both full new payloads. Complete semantic comparisons cover 358/612 manuscripts and 14013/23834 verse pairs; 254 manuscripts/9821 pairs remain. Hebrew 1–10 authored and verified; Chapters 11–18 incomplete. Chapter 11 has a partial fresh draft and full paragraph comparison through11.20, awaiting11.21–55 and Sources; not counted. English and original Sanskrit unchanged. Structural/build/runtime checks do not prove semantic fidelity.",
+  "validationStatus": "Fresh Hebrew Chapters 11–12 fully authored and compared, including all 75 complete Meaning/Explanation pairs, metadata, introductions and Sources; await checks after source commit. Semantic coverage 360/612 manuscripts and 14088/23834 verse pairs; 252 manuscripts/9746 pairs remain. Hebrew 1–10 verified; Chapters 11–12 await verification; 13–18 require fresh authorship. Other validation results describe the previous 358-manuscript checkpoint. English and original Sanskrit unchanged; automated checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -9645,11 +9690,11 @@
       7,
       8,
       9,
-      10
+      10,
+      11,
+      12
     ],
     "remainingChapters": [
-      11,
-      12,
       13,
       14,
       15,

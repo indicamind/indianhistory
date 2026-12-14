@@ -2,6 +2,7 @@
 export const scriptureBooks = [{
   slug: 'bhagavad-gita',
   name: 'Bhagavad Gita',
+  categories: ['Religious / Spiritual'],
   shortDescription: 'Krishna and Arjuna’s dialogue on action, knowledge, devotion and liberation.',
   shareImage: 'assets/media/images/bhagavad-gita-krishna-arjuna.jpg',
   imageAlt: 'Krishna teaching Arjuna on their chariot at Kurukshetra.',
@@ -30,6 +31,7 @@ export const scriptureBooks = [{
 }, {
   slug: 'brahmasphutasiddhanta',
   name: 'Brahmasphutasiddhanta',
+  categories: ['Mathematics', 'Astronomy'],
   shortDescription: 'Brahmagupta’s 628 CE treatise on mathematical astronomy, arithmetic, algebra, and spherical geometry.',
   shareImage: 'assets/media/images/brahmasphutasiddhanta-brahmagupta.jpg',
   imageAlt: 'Brahmagupta on an observatory terrace with an armillary sphere, gnomon, and astronomical diagrams.',
@@ -60,5 +62,20 @@ export const scriptureBooks = [{
     'Astronomical Instruments',
     'Measure of Time and Space',
     'Summary and Technical Terms',
+  ],
+}, {
+  slug: 'aryabhattiyam',
+  name: 'Aryabhattiyam',
+  categories: ['Mathematics', 'Astronomy'],
+  shortDescription: 'Aryabhata’s 499 CE treatise on mathematics, astronomical constants, time-reckoning, and the celestial sphere.',
+  shareImage: 'assets/media/images/aryabhattiyam-aryabhata.jpg',
+  imageAlt: 'Aryabhata on a dawn observatory terrace in Kusumapura with an armillary sphere, gnomon, and palm-leaf geometric diagrams.',
+  originalTitle: 'आर्यभटीयम्',
+  /** Display names for the English interface; source titles remain Sanskrit. */
+  englishChapterTitles: [
+    'Astronomical Constants and Sine Table',
+    'Mathematics: Arithmetic, Geometry, and Algebra',
+    'Reckoning of Time and Planetary Models',
+    'The Celestial Sphere and Eclipses',
   ],
 }] as const;

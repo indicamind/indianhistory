@@ -21,12 +21,14 @@ describe('Scripture text and commentary release',()=>{
   expect(toIAST('मेऽच्युत')).toBe('me’cyuta');
  });
  it('preserves the complete chosen edition and derives every transliteration from its displayed text',()=>{
-  const book=readBooks(repo)[0];expect(book.chapters.length).toBe(18);expect(book.chapters.reduce((n,c)=>n+c.verses.length,0)).toBe(701);expect(book.chapters[12].verses.length).toBe(35);
+  const books=readBooks(repo);
+  const book=books.find(b=>b.slug==='bhagavad-gita');expect(book.chapters.length).toBe(18);expect(book.chapters.reduce((n,c)=>n+c.verses.length,0)).toBe(701);expect(book.chapters[12].verses.length).toBe(35);
+  const aryabhattiyam=books.find(b=>b.slug==='aryabhattiyam');expect(aryabhattiyam.chapters.length).toBe(4);expect(aryabhattiyam.chapters.reduce((n,c)=>n+c.verses.length,0)).toBe(121);
   for(const chapter of book.chapters)for(const verse of chapter.verses)expect(verse.transliteration).toBe(toIAST(verse.sanskrit));
   expect(book.chapters[0].verses[20].sanskrit.indexOf('अर्जुन उवाच')).toBeGreaterThan(book.chapters[0].verses[20].sanskrit.indexOf('हृषीकेशं'));
  });
  it('retains the Sanskrit words restored during the complete chapter review',()=>{
-  const chapters=readBooks(repo)[0].chapters;
+  const chapters=readBooks(repo).find(b=>b.slug==='bhagavad-gita').chapters;
   const verse=(chapter,number)=>chapters[chapter-1].verses[number-1];
   expect(verse(4,29).sanskrit).toContain('प्राणं प्राणे');
   expect(verse(15,4).sanskrit).toContain('परिमार्गितव्यं');

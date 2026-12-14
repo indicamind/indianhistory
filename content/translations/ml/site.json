@@ -653,5 +653,13 @@
   "Completed": "പൂർത്തിയായവ",
   "No scriptures match this filter.": "ഈ ഫിൽട്ടറുമായി പൊരുത്തപ്പെടുന്ന ഗ്രന്ഥങ്ങളില്ല.",
   "Read deep summary": "വിശദമായ സംഗ്രഹം വായിക്കുക",
-  "{count} min read": "{count} മിനിറ്റ് വായന"
+  "{count} min read": "{count} മിനിറ്റ് വായന",
+  "Aryabhattiyam": "ആര്യഭടീയം",
+  "Aryabhata’s 499 CE treatise on mathematics, astronomical constants, time-reckoning, and the celestial sphere.": "ഗണിതം, ജ്യോതിശാസ്ത്ര സ്ഥിരാങ്കങ്ങൾ, കാലഗണന, ഖഗോളം എന്നിവയെക്കുറിച്ച് എ.ഡി. 499-ൽ ആര്യഭടൻ രചിച്ച ഗ്രന്ഥം.",
+  "Sanskrit text from Sanskrit Wikisource (4 padas, 121 verses).": "സംസ്കൃത വിക്കിസോഴ്‌സിൽ നിന്നുള്ള സംസ്കൃത പാഠം (4 പാദങ്ങൾ, 121 ശ്ലോകങ്ങൾ).",
+  "Aryabhata on a dawn observatory terrace in Kusumapura with an armillary sphere, gnomon, and palm-leaf geometric diagrams.": "കുസുമപുരത്തിലെ പുലർകാല വാനനിരീക്ഷണ തളത്തിൽ ഗോളയന്ത്രം, ശങ്കു, താളിയോലയിലെ ജ്യാമിതീയ ചിത്രങ്ങൾ എന്നിവയോടൊപ്പം ആര്യഭടൻ.",
+  "Categories": "വിഭാഗങ്ങൾ",
+  "Religious / Spiritual": "മതപരമായ / ആത്മീയ",
+  "Mathematics": "ഗണിതം",
+  "Astronomy": "ജ്യോതിശാസ്ത്രം"
 }

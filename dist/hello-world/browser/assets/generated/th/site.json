@@ -661,5 +661,13 @@
   "Completed": "อ่านจบแล้ว",
   "No scriptures match this filter.": "ไม่มีคัมภีร์ที่ตรงกับตัวกรองนี้",
   "Read deep summary": "อ่านสรุปฉบับเต็ม",
-  "{count} min read": "ใช้เวลาอ่าน {count} นาที"
+  "{count} min read": "ใช้เวลาอ่าน {count} นาที",
+  "Aryabhattiyam": "อารยภฏียม์",
+  "Aryabhata’s 499 CE treatise on mathematics, astronomical constants, time-reckoning, and the celestial sphere.": "คัมภีร์ของอารยภฏะใน ค.ศ. 499 ว่าด้วยคณิตศาสตร์ ค่าคงที่ทางดาราศาสตร์ การคำนวณเวลา และทรงกลมท้องฟ้า",
+  "Sanskrit text from Sanskrit Wikisource (4 padas, 121 verses).": "ตัวบทภาษาสันสกฤตจากวิกิซอร์ซภาษาสันสกฤต (4 ปาทะ, 121 โศลก)",
+  "Aryabhata on a dawn observatory terrace in Kusumapura with an armillary sphere, gnomon, and palm-leaf geometric diagrams.": "อารยภฏะบนระเบียงหอดูดาวในยามรุ่งสาง ณ เมืองกุสุมาปุระ พร้อมลูกโลกจำลองทรงกลม หลักนาฬิกาแดด และแผนภาพเรขาคณิตบนใบลาน",
+  "Categories": "หมวดหมู่",
+  "Religious / Spiritual": "ศาสนา / จิตวิญญาณ",
+  "Mathematics": "คณิตศาสตร์",
+  "Astronomy": "ดาราศาสตร์"
 }

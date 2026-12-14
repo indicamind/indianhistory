@@ -653,5 +653,13 @@
   "Completed": "முடிந்தது",
   "No scriptures match this filter.": "இந்த வடிகட்டிக்குப் பொருந்தும் நூல்கள் இல்லை.",
   "Read deep summary": "விரிவான சுருக்கத்தைப் படிக்கவும்",
-  "{count} min read": "{count} நிமிட வாசிப்பு"
+  "{count} min read": "{count} நிமிட வாசிப்பு",
+  "Aryabhattiyam": "ஆர்யபட்டீயம்",
+  "Aryabhata’s 499 CE treatise on mathematics, astronomical constants, time-reckoning, and the celestial sphere.": "கணிதம், வானியல் மாறிலிகள், காலக்கணக்கீடு மற்றும் வான்கோளம் குறித்த ஆர்யபட்டரின் கி.பி. 499 நூல்.",
+  "Sanskrit text from Sanskrit Wikisource (4 padas, 121 verses).": "சமஸ்கிருத விக்கிமூலத்திலிருந்து சமஸ்கிருதப் பாடம் (4 பாதங்கள், 121 செய்யுள்கள்).",
+  "Aryabhata on a dawn observatory terrace in Kusumapura with an armillary sphere, gnomon, and palm-leaf geometric diagrams.": "குசுமபுரத்தில் அதிகாலை வானாய்வுத் தளத்தில் கோளக் கருவி, நிழல் குச்சி மற்றும் ஓலைச்சுவடி வடிவியல் வரைபடங்களுடன் ஆர்யபட்டர்.",
+  "Categories": "பிரிவுகள்",
+  "Religious / Spiritual": "சமயம் / ஆன்மீகம்",
+  "Mathematics": "கணிதம்",
+  "Astronomy": "வானியல்"
 }

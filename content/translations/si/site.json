@@ -653,5 +653,13 @@
   "Completed": "සම්පූර්ණ කළ",
   "No scriptures match this filter.": "මෙම පෙරහනට ගැළපෙන ග්‍රන්ථ නොමැත.",
   "Read deep summary": "සවිස්තර සාරාංශය කියවන්න",
-  "{count} min read": "මිනිත්තු {count}ක කියවීමක්"
+  "{count} min read": "මිනිත්තු {count}ක කියවීමක්",
+  "Aryabhattiyam": "ආර්යභටීයම්",
+  "Aryabhata’s 499 CE treatise on mathematics, astronomical constants, time-reckoning, and the celestial sphere.": "ගණිතය, තාරකා විද්‍යාත්මක නියතයන්, කාල ගණනය සහ ආකාශ ගෝලය පිළිබඳ ක්‍රි.ව. 499 ආර්යභටගේ ග්‍රන්ථය.",
+  "Sanskrit text from Sanskrit Wikisource (4 padas, 121 verses).": "සංස්කෘත විකිසෝර්ස් වෙතින් සංස්කෘත පාඨය (පාද 4, ශ්ලෝක 121).",
+  "Aryabhata on a dawn observatory terrace in Kusumapura with an armillary sphere, gnomon, and palm-leaf geometric diagrams.": "කුසුමපුරයේ අලුයම නිරීක්ෂණාගාර මළුවේ ගෝල යන්ත්‍රයක්, ශංකුවක් සහ තල්පත් ජ්‍යාමිතික රූප සටහන් සමඟ ආර්යභට.",
+  "Categories": "ප්‍රවර්ග",
+  "Religious / Spiritual": "ආගමික / අධ්‍යාත්මික",
+  "Mathematics": "ගණිතය",
+  "Astronomy": "තාරකා විද්‍යාව"
 }

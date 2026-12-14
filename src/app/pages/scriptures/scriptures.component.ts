@@ -32,10 +32,28 @@ export class ScripturesComponent {
   readonly textDirection=this.document.documentElement.dir || 'ltr';
   readonly books=signal<ScriptureBook[]>([]);
   readonly progressFilter=signal<'all'|'started'|'not-started'|'completed'>('all');
+  readonly categoryFilter=signal<string>('all');
+  readonly availableCategories=computed(()=>{
+    const order=['Religious / Spiritual','Mathematics','Astronomy'];
+    const found=[...new Set(this.books().flatMap(b=>b.categories??[]))];
+    return [...order.filter(c=>found.includes(c)),...found.filter(c=>!order.includes(c))];
+  });
   readonly filteredBooks=computed(()=>{
     const filter=this.progressFilter();
-    const list=this.books();
-    return filter==='all' ? list : list.filter(b=>this.readingStatus(b)===filter);
+    const cat=this.categoryFilter();
+    return this.books().filter(b=>{
+      if(filter!=='all' && this.readingStatus(b)!==filter)return false;
+      if(cat!=='all' && !(b.categories??[]).includes(cat))return false;
+      return true;
+    });
+  });
+  readonly groupedBooks=computed(()=>{
+    const cat=this.categoryFilter();
+    const filtered=this.filteredBooks();
+    const categories=cat==='all' ? this.availableCategories() : [cat];
+    return categories
+      .map(category=>({category,books:filtered.filter(b=>(b.categories??[]).includes(category))}))
+      .filter(group=>group.books.length>0);
   });
   readonly book=signal<ScriptureBook|null>(null);
   readonly chapter=signal<ScriptureChapter|null>(null);
@@ -261,8 +279,17 @@ export class ScripturesComponent {
     return pos.completedVerses >= pos.totalVerses ? 'completed' : 'started';
   }
   progressCount(filter: 'all' | 'started' | 'not-started' | 'completed'): number {
-    const list = this.books();
+    const cat = this.categoryFilter();
+    const list = cat === 'all' ? this.books() : this.books().filter(b => (b.categories ?? []).includes(cat));
     return filter === 'all' ? list.length : list.filter(b => this.readingStatus(b) === filter).length;
+  }
+  categoryCount(category: string): number {
+    const filter = this.progressFilter();
+    const list = filter === 'all' ? this.books() : this.books().filter(b => this.readingStatus(b) === filter);
+    return category === 'all' ? list.length : list.filter(b => (b.categories ?? []).includes(category)).length;
+  }
+  categoryLabels(book: ScriptureBook): string {
+    return (book.categories ?? []).map(c => this.locale.translate(c)).join(' · ');
   }
   explanation(id: string) { return this.commentary()?.verses.find(v=>v.id===id); }
   private cumulativeVerseNumber(verseNumber: number): number {

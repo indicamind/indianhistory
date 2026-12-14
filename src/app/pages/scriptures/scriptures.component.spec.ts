@@ -249,4 +249,23 @@ describe('Scripture verse navigation',()=>{
     await Promise.resolve();
     expect(recordedSlugs).toEqual(['brahmasphutasiddhanta']);
   });
+  it('filters scriptures by category and combines with reading status',()=>{
+    const{component}=setup();
+    const gita={slug:'bhagavad-gita',categories:['Religious / Spiritual'],verseCount:701,chapters:[{number:1,verseCount:47}]} as any;
+    const bss={slug:'brahmasphutasiddhanta',categories:['Mathematics','Astronomy'],verseCount:50,chapters:[{number:1,verseCount:50}]} as any;
+    const ary={slug:'aryabhattiyam',categories:['Mathematics','Astronomy'],verseCount:121,chapters:[{number:1,verseCount:13}]} as any;
+    component.books.set([gita,bss,ary]);
+    expect(component.availableCategories()).toEqual(['Religious / Spiritual','Mathematics','Astronomy']);
+    expect(component.categoryCount('Mathematics')).toBe(2);
+    expect(component.groupedBooks().map(g=>[g.category,g.books.map(b=>b.slug)])).toEqual([
+      ['Religious / Spiritual',['bhagavad-gita']],
+      ['Mathematics',['brahmasphutasiddhanta','aryabhattiyam']],
+      ['Astronomy',['brahmasphutasiddhanta','aryabhattiyam']],
+    ]);
+    component.categoryFilter.set('Mathematics');
+    expect(component.filteredBooks().map(b=>b.slug)).toEqual(['brahmasphutasiddhanta','aryabhattiyam']);
+    expect(component.groupedBooks().map(g=>g.category)).toEqual(['Mathematics']);
+    component.categoryFilter.set('Religious / Spiritual');
+    expect(component.filteredBooks().map(b=>b.slug)).toEqual(['bhagavad-gita']);
+  });
 });

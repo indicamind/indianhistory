@@ -1,0 +1,151 @@
+{
+  "language": "ja",
+  "chapter": 11,
+  "versePairs": 55,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-11.md",
+  "translationSha256BeforeCorrections": "351a7e2d6f96a72e3228719859252b2b4853edbaa45ff2d47dcebf90439cddc6",
+  "completeProseCompared": false,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "complete Meaning/Explanation pairs11.1–11.20",
+    "both complete Sources"
+  ],
+  "remaining": [
+    "complete Meaning/Explanation pairs11.21–11.55, especially first-creator coordination11.37",
+    "integrate remaining corrections only after whole chapter comparison",
+    "apply corrections to unchanged SHA-bound source",
+    "record full chapter fingerprints, commit source then verify"
+  ],
+  "candidateCorrections": [
+    [
+      "第11章：宇宙相の顕現",
+      "第11章：宇宙相を見ること"
+    ],
+    [
+      "穏やかな対面へと戻る",
+      "より穏やかな対面へと戻る"
+    ],
+    [
+      "その貪り食う口へと吸い込まれていく",
+      "その貪り食う口へと入っていく"
+    ],
+    [
+      "無礼を詫びて、より穏やかな姿を願う",
+      "赦しを求め、より穏やかな姿を願う"
+    ],
+    [
+      "各**解説**は、詩節が述べる内容、用語、論旨に沿っている。",
+      "各**解説**は、詩節が述べる内容、用語、論旨に沿った英語の解説を日本語に訳す。"
+    ],
+    [
+      "自己についての至高の秘儀の教え",
+      "自己についての至高の秘密の教え"
+    ],
+    [
+      "生きとし生けるものの生起と消滅",
+      "諸存在の生起と消滅"
+    ],
+    [
+      "生きものたちは生じては消え去り",
+      "諸存在は生じては消え去り"
+    ],
+    [
+      "宇宙的な幻視への願い",
+      "宇宙的な姿を見たいという願い"
+    ],
+    [
+      "幻視を受け取るアルジュナの能力",
+      "その姿を見るアルジュナの能力"
+    ],
+    [
+      "この無数の姿から始まり",
+      "この数多くの姿から始まり"
+    ],
+    [
+      "この幻視は既知の神聖な諸存在を前例のない全体へと集約し",
+      "この光景は既知の神聖なカテゴリーを前例のない全体へと集約し"
+    ],
+    [
+      "私の身体の内にひとつに集められた",
+      "私の身体の内で一か所に集められた"
+    ],
+    [
+      "生ある被造物",
+      "生ある存在"
+    ],
+    [
+      "すべてを「ひとつに」集めること",
+      "すべてを「一か所に」集めること"
+    ],
+    [
+      "神的な武器を振り上げていた",
+      "神的な武器を掲げていた"
+    ],
+    [
+      "振り上げられた武器",
+      "掲げられた武器"
+    ],
+    [
+      "口と目が増殖し",
+      "口と目が数を増し"
+    ],
+    [
+      "この比較は幻視の計り知れない輝きを伝え",
+      "この比較は見られた姿のきわめて強い輝きを伝え"
+    ],
+    [
+      "その仮定的な言い回しはその明るささえもひとつの近似にすぎないものとして提示する。",
+      "その仮定的な言い回しは、その明るささえも似ているかもしれないものとして提示する。"
+    ],
+    [
+      "パーンダヴァは多様な仕方で分かたれた全世界が、ひとつに集められているのを見た。",
+      "パーンダヴァはそのとき、多様な仕方で分かたれた全世界が、一か所に集められているのを見た。"
+    ],
+    [
+      "したがってこの幻視は、多様性とすべてを包み込む統一性の双方を含んでいる。",
+      "したがってこの光景は、多様性とすべてを包み込む統一性の双方を含んでいる。"
+    ],
+    [
+      "驚異に満たされ、全身の毛を逆立てて、その神に頭を垂れ",
+      "驚異に満たされ、全身の毛が逆立ち、その神に頭を垂れ"
+    ],
+    [
+      "さまざまな生きものの群れ",
+      "諸存在のさまざまな群れ"
+    ],
+    [
+      "神的な世界とその生きものたち",
+      "神的な世界とそこにいる諸存在"
+    ],
+    [
+      "その輝きは全世界を灼熱させている。",
+      "その輝きは全宇宙を灼熱させている。"
+    ],
+    [
+      "三界は彼の並外れて恐ろしい姿を見て震え上がっている。",
+      "三界は彼の驚異的で恐ろしい姿を見て震え上がっている。"
+    ],
+    [
+      "あるいは立ち止まって讃美する",
+      "あるいは立って讃美する"
+    ],
+    [
+      "ここでの意味と解説は、テラングの翻訳の再現ではなく、表示されるサンスクリット本文に基づく独自の執筆である。",
+      "ここでの意味と解説は、テラングの翻訳の再現ではなく、表示されるサンスクリット本文に基づいて独自に書かれた英語の文章を日本語に訳したものである。"
+    ]
+  ],
+  "findings": [
+    "Partial comparison only: metadata, complete introduction, full Meaning/Explanation pairs11.1–20 and both complete Sources read directly against English. Thirty-five verse pairs remain; no full chapter counted and no source edits applied. Candidate refinements preserve vision as seeing rather than hallucination, gentler comparative, entering rather than added suction, asking forgiveness rather than only apologising, inward secret rather than added mystery rite, one PLACE rather than ontological merging, hundreds/thousands rather than added innumerability11.5, raised rather than brandished weapons, multiplication rather than biological proliferation, conditional POSSIBLE thousand-sun likeness not merely a stated approximation, Arjuna involuntary hair standing, universe rather than potentially earth-only world, and wondrous AND terrible rather than intensifying only terrible.",
+    "Confirmed kindness/self-teaching/delusion gone; perishing beings versus IMPERISHABLE greatness, lotus-eyed personal address; sovereign form and Lordship; CONDITIONAL Arjuna capacity decided byKrishna and divine eye gifted. EVERY divine group including TWO Ashvins, known sacred CATEGORIES, ALL moving/unmoving world and WHATEVER ELSE desired, explicit inability of OWN EYE to see contrasted with giftedDIVINE EYE, Sanjaya directly addressesKING Dhritarashtra not Krishna, Hari/Krishna showsArjuna sovereign form. All plural mouths/EYES/divine ornaments/weapons, garlands/GARMENTS/PERFUMES, INFINITE andALL FACING remain.",
+    "11.12 THOUSAND SUNS/SIMULTANEOUS/SKY/IF/MIGHT resemblance preserved;11.13 ENTIRE WORLD stillDIVIDED IN MANY WAYS inONE BODY andONE PLACE, multiplicity AND encompassingunitynotcollapse. Dhananjaya=Arjuna, BODY HAIR/HEAD BOW/HANDS JOINED andastonishment; ALL gods/beingshosts/BRAHMA ON LOTUS/ALL sages/DIVINE SERPENTS. COUNTLESS ARMS/BELLIES/MOUTHS/EYES, noEND/MIDDLE/BEGINNING, explicitE inabilityfindlimitsretained, CROWN/MACE/DISCUS/fire AND SUN/IMMEASURABLE/difficulttoLOOK. IMPERISHABLE supremeREALITY/restingplace andUNFAILING guardian ofETERNAL DHARMA/ETERNAL PERSON, allArjuna claims. INFINITE POWER/INNUMERABLE ARMS/MOON AND SUN EYES/BLAZING FIRE FACE heatsUNIVERSE, HIM ALONE fillsHEAVEN–EARTH ALL DIRECTIONS, THREE WORLDS tremble anddivinehostsenters OR standspraising inFEAR AND ASTONISHMENT.",
+    "Both complete Sources retain fixedrevision/localcorrections/Devanagari/generatedIAST/no modernupstreamtranslations/commentary/Unlicense, Telang1882 volumeVIII chapterXI/publicdomaincomparison not reproduction andcandidate correction of originalENGLISH translatedtoJAPANESE provenance. All3 URLs and1–2citation marker remainunchanged. English andSanskrit unchanged; rest ofchapter must stillbe compared before any source edits/count."
+  ]
+}

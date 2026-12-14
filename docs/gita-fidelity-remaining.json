@@ -1,8 +1,8 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "4bbecb5676ca0caaa947f2c33fe3a425c6115190",
+  "inspectedCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "c3ee9efa7b7b1c97e68753ab13394431b7750274b268d803f1260cccf4d0c1b1",
+  "ledgerSha256": "9e643e0382c4a0a48edb37e5fcbb92815e12343d4696fdd7f7f8e2a483bba194",
   "counts": {
     "expectedManuscripts": 612,
     "reviewedManuscripts": 365,
@@ -27,7 +27,19 @@
   "missing": [
     "content/translations/he/articles/bhagavad-gita-chapter-18.md"
   ],
-  "pendingDrafts": [],
+  "pendingDrafts": [
+    {
+      "chapter": 18,
+      "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-18-part-01.md",
+      "draftSha256": "383021a47bc066fbb582db90f294a73364c961301eb981b8b47b5328947f3878",
+      "progressFile": "docs/gita-fidelity-drafts/he/chapter-18-review-progress.json",
+      "fullDraft": false,
+      "versePairs": 20,
+      "separatelyCompared": false,
+      "countedAsReviewed": false,
+      "nextAction": "author remaining verses and complete Sources, then compare entire chapter"
+    }
+  ],
   "lostQueues": [
     {
       "language": "ja",

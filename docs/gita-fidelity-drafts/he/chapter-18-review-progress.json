@@ -1,0 +1,25 @@
+{
+  "language": "he",
+  "chapter": 18,
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-18-part-01.md",
+  "fullDraft": false,
+  "fullRead": false,
+  "authoredVersePairs": 20,
+  "comparedVersePairs": 0,
+  "countedAsReviewed": false,
+  "completedRanges": [
+    "title",
+    "excerpt",
+    "tags",
+    "both introductions",
+    "fresh draft of complete Meaning/Explanation pairs18.1–18.20"
+  ],
+  "remaining": [
+    "author complete Meaning/Explanation pairs18.21–18.78",
+    "translate complete Sources",
+    "separate full prose comparison of entire chapter",
+    "assemble final sourceHash and manuscript",
+    "commit source then verify"
+  ]
+}

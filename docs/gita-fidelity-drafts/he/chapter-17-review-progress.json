@@ -8,10 +8,7 @@
   "authoredVersePairs": 28,
   "comparedVersePairs": 28,
   "countedAsReviewed": true,
-  "remaining": [
-    "commit source and review record",
-    "verify production build, generated assets and reader"
-  ],
+  "remaining": [],
   "reviewedParts": [
     "title",
     "excerpt",
@@ -64,5 +61,7 @@
     "17.24 prescribed sacrifice/giving/austerity ALWAYS start OM among those SPEAKING OF BRAHMAN;17.25 liberation seekers utter TAT meaning THAT, VARIOUS kinds of all three acts, WITHOUT FRUIT AIM, directed to BRAHMAN not performer reward.17.26 SAT includes BEING or REALITY, GOODNESS and commendable ACTION, not mere moral good alone.17.27 STEADFASTNESS in all THREE practices AND acts serving their PURPOSE both called SAT.17.28 ALL offered/given/austerity/otherwise-done acts WITHOUT FAITH called ASAT with NO WORTH HEREAFTER OR HERE; death AND this life and efficacy requirement retained.",
     "All3 complete Sources retain fixed revision, local transcription corrections, Devanagari/IAST, no modern upstream translations/commentary, Unlicense, Telang1882 volumeVIII chapterXVII public-domain comparison and provenance as Hebrew translation of original English writing. Source3 includes opening OM, THREEFOLD designation and relationship to Vedic practices checked against Sanskrit and commentary. All4 source links, citation ranges1–3 and3, metadata identifiers, Sanskrit-source hash and verse IDs/order unchanged."
   ],
-  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-17.md"
+  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-17.md",
+  "verifiedSourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
+  "verification": "Current website build, all305 tests, translation checks, manuscript/generated asset equality, actual scripture/search services and full local HTTP payload equality passed. Historical offline verification is not renewed."
 }

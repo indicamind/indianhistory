@@ -92,15 +92,14 @@
       "expectedVersePairs": 23834
     },
     "requiredManuscripts": 612,
-    "manuscriptsChecked": 610,
-    "versePairsChecked": 23728,
+    "manuscriptsChecked": 611,
+    "versePairsChecked": 23756,
     "missingManuscripts": [
-      "content/translations/he/articles/bhagavad-gita-chapter-17.md",
       "content/translations/he/articles/bhagavad-gita-chapter-18.md"
     ],
     "problems": [],
     "complete": false,
-    "method": "translationProblems and compileCommentary against all610 existing Gita translations, approved English and original Sanskrit. Hebrew17–18 missing as final manuscripts; Chapter17 has an uncounted complete draft."
+    "method": "translationProblems and compileCommentary against all611 existing Gita translations, approved English and original Sanskrit. Hebrew18 remains missing as a final manuscript; its partial draft is outside publication inputs."
   },
   "reviewed": [
     {
@@ -8993,11 +8992,17 @@
   "nextReview": {
     "language": "he",
     "chapter": 18,
-    "completedRanges": [],
+    "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-18-part-01.md",
+    "progressFile": "docs/gita-fidelity-drafts/he/chapter-18-review-progress.json",
+    "completedRanges": [
+      "fresh draft of metadata and both introductions",
+      "fresh draft of complete Meaning/Explanation pairs18.1–18.20"
+    ],
     "remainingRanges": [
-      "author complete metadata and both introductions",
-      "author and compare all78 complete Meaning/Explanation pairs",
-      "translate and compare complete Sources",
+      "author complete Meaning/Explanation pairs18.21–18.78",
+      "translate complete Sources",
+      "separate full semantic comparison of entire chapter",
+      "assemble final sourceHash and manuscript",
       "commit source then verify"
     ],
     "countedAsReviewed": false
@@ -9011,7 +9016,7 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "5d313f301831a1e4f14bd46d1ade5b334f01c389",
+      "sourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
       "method": "Isolated complete committed-source archive; no working input overlays. Current application intentionally excludes the Chrome extension after independent commit bbd6da0c5e.",
       "applicationSourceFilesMatched": 174,
       "applicationSourceSha256": {
@@ -9204,29 +9209,25 @@
       "result": "passed",
       "tests": 305,
       "failures": 0,
-      "sourceCommit": "5d313f301831a1e4f14bd46d1ade5b334f01c389"
+      "sourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5"
     },
     "generatedAssetComparison": {
-      "sourceCommit": "5d313f301831a1e4f14bd46d1ade5b334f01c389",
-      "manuscriptsChecked": 610,
-      "versePairsChecked": 23728,
+      "sourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
+      "manuscriptsChecked": 611,
+      "versePairsChecked": 23756,
       "missing": [
-        {
-          "language": "he",
-          "chapter": 17
-        },
         {
           "language": "he",
           "chapter": 18
         }
       ],
       "originalVerses": 701,
-      "published": 562,
-      "reviewedFingerprints": 364,
+      "published": 596,
+      "reviewedFingerprints": 365,
       "applicationFiles": 174,
       "editions": 35,
       "packages": 2,
-      "indexSha256": "25d4a99eb091ff7a943f74d158e89f658e3f519b2f2fcb0841288187791db08c",
+      "indexSha256": "956a825fac7a626f6588946e9c0769ffd0c3b2c3507b69e429db77cb7a20b958",
       "passed": true,
       "provesSemanticFidelity": false
     },
@@ -9236,13 +9237,13 @@
       "chapterCases": 1260,
       "verseIdentifiers": 49070,
       "verseLookups": 1260,
-      "searches": 3504,
-      "hebrewFullBlockSearches": 2380,
-      "available": 1124,
-      "withheld": 136,
+      "searches": 3684,
+      "hebrewFullBlockSearches": 2492,
+      "available": 1192,
+      "withheld": 68,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual TypeScript scripture/search services, production web assets in all35 editions and normal/dev modes; all595 published Hebrew verse pairs searched by complete Meaning and Explanation. Offline assets are not included."
+      "method": "Actual TypeScript scripture/search services and production web assets in all35 editions and normal/dev modes; all623 published Hebrew verse pairs searched by complete Meaning and Explanation. Offline assets are excluded."
     },
     "offlineZip": {
       "result": "not run",
@@ -9255,9 +9256,9 @@
       "originalSanskritChanged": false
     },
     "buildDiffAudit": {
-      "method": "Compared all existing published Gita payloads with the verified source snapshot before copying only new Chapters15–16 and the shared index. Other scripture metadata matched apart from fetched view counts. All174 application fingerprints matched.",
-      "copiedCommentaryFiles": 68,
-      "copiedGeneratedFiles": 69,
+      "method": "Matched existing Gita payloads and all174 application fingerprints against the verified committed snapshot. Copied only new Chapter17 payloads and shared index; other scripture metadata matched apart from fetched view counts.",
+      "copiedCommentaryFiles": 34,
+      "copiedGeneratedFiles": 35,
       "publishedPayloadSha256": {
         "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/1.json": "5256a0c5d169882286c5803ec0b6ff8e6df21f86d60b1d7b8163ad16f7dbc7b7",
         "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/1.json": "50d6ff409170d404bd2305d1ab1e404c783bfa25e8cb18db3ba6864421bb3055",
@@ -9820,10 +9821,44 @@
         "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/16.json": "9169b40615b5ac8e41b27d2cfca376164aa32cc22d87aadcbd020e57e620178b",
         "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/16.json": "eb7e1c385ad41317dd93e2138df6483d71c7cff2d38f543c525fae9f1f1b6a97",
         "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/17.json": "0ad0e086e535646ed54e531ae809483983f4ef118a64b1464b27c67165c83894",
+        "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/17.json": "5267b6f4d8f54d1a7403743c6af4844930d57a1f82822c6113572d2a7c763f83",
+        "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/17.json": "1d423254acb03ca109307370c778103235673b220161959e7509fa906a2ef70f",
+        "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/17.json": "84281673117c1f87d2acd5e276322825a8f11e3baa04c305111f7c401615cb76",
+        "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/17.json": "d17799ba832116261b8ceb6f4d7e2da5dccdd0acd7daacaa232cdf680d95a6fb",
+        "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/17.json": "33ea1cc5c5866ac7aeed426c6a86bcf95e24232d4b056336450bb92f25b7bb3b",
+        "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/17.json": "fd6db81db09073640fb5e508b1e777d419ddcb5fb6673ae50067f4f34fd3de2b",
+        "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/17.json": "f6f251d2a007e8a53762491b9826f919087bafbd04d14538ce8f92e29d7f71d9",
+        "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/17.json": "b8ab86565efcaf8be866cadd34ebcea6b433417bd4b9d1b85adfbf1df5ce1773",
+        "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/17.json": "83243f90202ba211e3f6d9c5831bf6e4b198be5c881d70c50f6c56ea3c655c16",
+        "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/17.json": "6b72665197de3d95a0a7104cb325ec55539702313555532e8a2cec34a0c9c805",
+        "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/17.json": "599820b90a7fd630b1c05d509ba457197e46a00530bc2019e0e93d7ba33eb47b",
+        "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/17.json": "a06a72b486e502aecf38d6548a56bb6fd2e50565d284bd8935ed6b34f18e6b96",
+        "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/17.json": "c371228f927a26fadd130124d10d4b09e6610bb2a4d7ba9f3d25f690ed118ac6",
+        "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/17.json": "4dfffd5212f890279f83ef8b3b50d1493e3cc8a543f2e9cc4716b1e2f8402159",
+        "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/17.json": "0590f759010178a63e0ba37f5f1166003e108a3cc1e2f13eabe82db384ee580c",
+        "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/17.json": "d0ff8aa9840702313e766ef232bfa4cac6f57c9918cc887f66069de3491ecf9a",
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/17.json": "14cac8300180ea0fa78bc928a635702d65f0a9f6bef3bf0f560306b510f85f25",
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/17.json": "6dfd8ec49acb87d30dab89e1baa3c22b199556dd794d58bd2c207c6cdedce6bb",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/17.json": "ca55325e3f8b9338c0d52ae378ca67a30d162d8a2b0e6e760167e201c037018b",
+        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/17.json": "61c02e3833e294c8a9837377df5df52f6c3b5a69dd35cfc70dc90e6871115cc8",
+        "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/17.json": "035de50eaeefee708c228d47ff4bc125de9b45f7cb4644ebe18d80fd753dfc14",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/17.json": "66c089c247187ba44adeb3ba75b2506d6fe85cf0be7771052f6fda64cc746022",
+        "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/17.json": "7a88fcdd45b3eb30b700720952ee2a8f5dd17b485a93180af5a693dca48facd9",
+        "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/17.json": "d45f2e3530b5da5b03db43bdd7076b924e43190c7947dd6b85425dfc58b6c7b2",
+        "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/17.json": "b97d819797fd8630889fe2630d93aa80b695e81211f383a66b442984bdc607b6",
+        "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/17.json": "b67243312b5cac8e69c23c6c5363ecb5cbe3e27100cc80ed2ab445745eeea55a",
+        "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/17.json": "9737cb5881d838690c7413b359b8804a005263b1a95e253e89868ba342150893",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/17.json": "bc03f6a997317a58643ed6b6030f445af120bf9ad1b497b9c77151d930a4b1e4",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/17.json": "e8ca94a13a6eb033f9a8c2aac953dd145c4c63555102abde671315ef2b3f8ed0",
+        "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/17.json": "fd9b54000a33d349cce9a257fa041628cbe0bb89a5e3519412c8ab8e156e1c15",
+        "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/17.json": "a3a8d0019dbd21a64b707c9847b052113309859de4421fb7ec3caf7a6acb3a53",
+        "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/17.json": "5dde3d28d332b9c042afef2b8e480dcf88ad8ac90fe0bc50c847ef9cde4a05f4",
+        "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/17.json": "cecda4ec0db2463055cb6fc321327c018d51eb8d5a9cfee88d582d27a566733a",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/17.json": "6655af4970773411d9fd6df6fae96bd6fa890f3374f19a5e7b5948ea4f6d6836",
         "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/18.json": "7fb803a7c19fd6683de3900e38a4c03f696af2b64a64de448f42473c9860caac"
       },
-      "generatedWorkingScriptureIndexSha256": "25d4a99eb091ff7a943f74d158e89f658e3f519b2f2fcb0841288187791db08c",
-      "verifiedAssetSourceCommit": "5d313f301831a1e4f14bd46d1ade5b334f01c389",
+      "generatedWorkingScriptureIndexSha256": "956a825fac7a626f6588946e9c0769ffd0c3b2c3507b69e429db77cb7a20b958",
+      "verifiedAssetSourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
       "rootPublishedPayloadsMatchVerifiedSnapshot": true
     },
     "localServer": {
@@ -9831,15 +9866,9 @@
       "url": "http://127.0.0.1:4301",
       "results": [
         {
-          "chapter": 15,
+          "chapter": 17,
           "status": 200,
-          "versePairs": 20,
-          "completePayloadMatched": true
-        },
-        {
-          "chapter": 16,
-          "status": 200,
-          "versePairs": 24,
+          "versePairs": 28,
           "completePayloadMatched": true
         }
       ],
@@ -9856,7 +9885,7 @@
     "reviewedVersePairs": 14222,
     "remainingVersePairs": 9612
   },
-  "validationStatus": "Hebrew Chapter17 freshly authored and separately compared in full, including all28 complete Meaning/Explanation pairs, metadata, both introductions and all3 Sources. Source review now365/612 manuscripts and14222/23834 verse pairs;247 manuscripts and9612 pairs remain. Chapter17 awaits checks after source commit. The recorded validation below describes the prior364-manuscript checkpoint (Chapters15–16), not this pending Chapter17 batch. Hebrew18 remains missing. English and Sanskrit unchanged; automated checks do not establish semantic fidelity.",
+  "validationStatus": "Hebrew Chapter17 committed first at3dbc19932d, then verified:305 tests, translation checks, production website build,611-manuscript structural audit,596 published Gita payloads,3684 actual web scripture searches including2492 complete Hebrew paragraph searches, all701 original Sanskrit/IAST verses unchanged, and complete local HTTP payload equality. All365 semantic comparison fingerprints match, covering14222/23834 verse pairs;247 manuscripts and9612 pairs remain. Hebrew1–17 authored and verified for the current website. Hebrew18 has a partial fresh draft of introductions and verses1–20; it is not reviewed or counted. Independent application commit bbd6da0c5e removed the Chrome extension, so historical offline evidence is not renewed for the current application. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

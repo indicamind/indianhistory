@@ -2708,6 +2708,34 @@
       ]
     },
     {
+      "language": "he",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "fresh complete translation and full prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "d0b0a1e6750ec95cf5837e1a9da76c35260010fa11062b903bd84a8c680cf93a",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Authored directly from approved English and compared the complete metadata, both introductions, all72 full Meaning/Explanation pairs and all THREE Sources. No existing Hebrew manuscript, translation API or browser translation was used. English authorship and the Sanskrit rendering through English are explicit. Title understanding SELF/learning ACT, excerpt all72 detailed contextual pairs, intro literal rebuke/FIGHT selfETERNAL/BODYPERISH KSHATRIYADUTY gainloss victorydefeat unattached ACTIONFRUITS andsteadywisdom all retained.",
+        "2.1–12: Sanjaya narrates Arjuna COMPASSION DISTRESS TEARS, KRISHNAMADHUSUDANA rebukes crisis CONFUSION unworthyNOBLE AWAYHEAVEN DISHONOUR. Klaibya UNMANLINESS/IMPOTENCE andpettyheartWEAKNESS STAND literal, distinctfaintheartedness2.7. Bhishma/Drona revered elder/teacher bothopposing army;2.5 Meaning factual EVEN THOUGH seekmaterialgain versus Explanation EVEN IF preserved, BEGGINGBETTER killteachers BLOODSTAINPLEASURES. Victory/defeat unclear sonsDhritarashtra KILLED NOTWISHLIVE; dharmaCONFUSED disciple IREFUGEYOU instruct decisiveBEST; evenPROSPEROUSUNRIVALLEDKINGDOM andLORDGODS nogriefremoval. ARJUNA I WILL NOT FIGHT thenSILENT, speaker epithets correct. KRISHNA ASIFSMILING qualifier. WisegrieveNEITHER LIVING NORDEAD.2.12 NEVERALL3 I/YOU/RULERSnonexistent NORANYceasehereafter; BOTHSHANKARA plural distinctBODIES SELFUNITY andRAMANUJA realLORD/INDIVIDUALSELVES distinction, enduring wording notautomaticallyeternal, cited3.",
+        "2.13–30: embodiedSELF allCHILDHOODYOUTHOLDAGE thenOTHERBODY literalREBIRTH STEADYPERSON notcertainperson. SenseCONTACTS COLDHEATPLEASUREPAIN comeGO impermanent ENDURE; STEADY EVEN fitIMMORTALITY conditional. REAL doesNOTcease UNREAL noENDURINGexistence sat/asat distinction. ALLPERVADING INDESTRUCTIBLE NOONEdestroy; BODIESEND SELFETERNALINDESTRUCTIBLEIMMEASURABLE THEREFORE FIGHT. NEITHERKILLS NORISKILLED bothmistakenagencyjudgements, grammatical double negation removed. M2.21 imperishable versus Eunchanging sourcevariant; knowingSELF howKILLorCAUSEKILL. CLOTHINGBODIES analogy wearercontinues. ALL4weaponsCUT FIREBURN WATERWET WINDDRY denied, eternalallpervadingstableIMMOVABLEeverlasting versus EUNMOVING kept. UNMANIFEST beyondORDINARYTHOUGHT M/inconceivable E unchanging knowNOTGRIEVE. EVENIF alternative continualBORN/DIE notassertedtruth; CERTAINdeathFORBORN BIRTHFORDEAD literal no selectiveomission; BEINGSUNMANIFEST before/after visiblemiddle. WONDER seeing/speaking/hearing and POSSIBLE stillnotKNOW notuniversalclaim; ALLBODIES embodiedSELF NEVERKILLED noGRIEVEANYBEING.",
+        "2.31–38: OWNsvadharma KSHATRIYA noHIGHER righteousBATTLE, rankedwarriorduty notgenericethicalwork. HAPPY kshatriyas UNSOUGHT notunwanted BATTLE OPENHEAVENGATE. REFUSE righteousbattle abandonOWNDHARMAHONOUR incurSIN, directoppositionArjunafamilyargument. LASTINGdishonour notETERNAL, worseDEATH honouredman. GREATCHARIOTWARRIORS fearwithdrawal judgment distinctrealreasons, esteemless; ENEMIESINSULT ability painful. IFKILLED HEAVEN IFVICTORY EARTH BOTHincentives STAND DETERMINEDFIGHT. ALLPLEASUREPAIN GAINLOSS VICTORYDEFEAT EVEN THENBATTLE NOSIN withcondition.",
+        "2.39–57: SANKHYA selfunderstanding versusYOGAactiondiscipline JOINUNDERSTANDING CASTOFF ACTIONBONDAGE. NoBEGINNINGLOST NOcontrarySETBACK LITTLEdharma GREATFEARprotect. ONEAIM RESOLUTE versusendlessBRANCHES IRRESOLUTE. VEDICFLOWERYWORDS claimNOTHINGBEYOND, DESIREHEAVEN specialRITES fruitREBIRTH ENJOYMENTPOWER; theseATTACHMENTS impedeconcentration. VEDASTHREEGUNAS BEYONDTHREE noOPPOSITES steadfastCLARITY noacquisitionPRESERVATIONanxiety SELFESTABLISHED. UnderstandingBRAHMIN ALLVEDAS WELLwhenWATEREVERYSIDE comprehensiveknowledgegreaterthanritualbenefits.2.47 ALL4 actionSPHERE NEVERFRUITS noFRUITMOTIVE NOINACTIONATTACH notcessationinnameofrenunciation. YOGAACT UNATTACHED EVENsuccessfailure; FRUITACTION FARINFERIOR understandingYOGA REFUGEUNDERSTANDING fruitMOTIVEPITIABLE.2.50 BOTHGOODBAD KARMICRESULTS notdeedsabandoned, appropriationRESULTS bindingcause andMERITcancontinueBIRTH, YOGASKILLACTIONS. WiseFRUITRENOUNCE birthBONDRELEASE beyondAFFLICTION. DelusionTHICKET hearing/heardSTILLTOHEAR dispassion frompromisesaimclear; steadyCONCENTRATION attainedYOGA. Arjuna recognisablesigns HOWSPEAKSITS MOVES; allMENTALDESIRESgiveup SELFCONTENT THROUGHSELF, wisdomsteady NOSUFFERINGSHAKE NOPLEASURECRAVE NOATTACHMENTFEARANGER, favourableunfavourablemeet NOEXULT/HATE allconditions.",
+        "2.58–72: TORTOISE ALLSIDES SENSES WITHDRAW supportsattentionDEGREEindependence noall-world-withdrawalrule, BOTHrestraint ANDdisciplinedENGAGEMENT. ABSTENTION CONTACTSrecede TASTEREMAINS HIGHERSEEN tasteCEASES, E CANremoveobject qualifier. EVENSTRIVINGDISCERNING SENSES CAN FORCE mindaway. RESTRAINALL COLLECTED KRISHNA HIGHEST AIM distinctgenericself. ALLCAUSALSEQUENCE dwellOBJECT→ATTACH→DESIRE→ANGER→DELUSION→MEMORYCONFUSION/LOSS→UNDERSTANDINGRUIN→PERSONLOST/PERISH preserved withEobstaclefrustration. DISCIPLINED actualmovesamongOBJECTS SELFCONTROLLED SENSES noATTRACTIONAVERSION TRANQUILLITY/CLARITY/SERENITY notcheerfulness. ALLSUFFERING ends CLEARmind UNDERSTANDING SOON notimmediately. Uncollected NOunderstanding NO sustainedCONTEMPLATION NOcontemplation NOPEACE NOPEACE HOWHAPPINESS. MINDfollowsWANDERSENSES stealsWISDOM WINDWATERBOAT preservinggovernanceworldengagement. ALLSIDES restrain, mightyARMEDphysicalstrength correspondence. NIGHTALLBEINGS sageWAKE andOTHERWAKEsageNIGHT opposites metaphorexplicitselfknowledge. OCEAN fillingFIRM ALLDESIRESENTERnotabsence PEACE versusDESIREFULFILMENTSEEKER N OPEACE. ALLDESIRESabandon NOCRAVE NO POSSESSIVENESS NOEGOCLAIM, E MINEOWNERSHIP versus IEGOSELFIDENTIFICATION notmereSEL FISHNESS. BRAHMAN notBrahma stateATTAIN NOLONGERDELUDED REMAINEVENDEATH LIBERATIONINBRAHMAN allconditions.",
+        "AllSources exactpinnedSanskritrevision/Devanagari-generatedIAST/localtranscriptioncorrections/no modernupstreamtranslationscommentary/Unlicense; TELANG1882VIII II publicdomain sequence/terms comparison originalEnglishwritingnotreproduction; SHANKARARAMANUJA2.12 differentpluralreadings andgrammar consultedONLYspecificSanskritforms. AllURLs, citationmarkers, Sanskrit terms andnumericidentifiers preserved."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -8530,19 +8558,14 @@
   ],
   "nextReview": {
     "language": "he",
-    "chapter": 2,
-    "completedRanges": [
-      "metadata and both introductions drafted and compared",
-      "2.1–2.21 complete Meaning and Explanation drafted and compared"
-    ],
+    "chapter": 3,
+    "completedRanges": [],
     "remainingRanges": [
-      "2.22–2.72 full Meaning and Explanation",
-      "complete Sources",
-      "final full-file editorial comparison and sourceHash",
-      "commit complete Hebrew manuscript, then verify"
-    ],
-    "draftFile": ".codex-tmp/he-chapter-02.md",
-    "progressFile": ".codex-tmp/he-2-authoring-progress.json"
+      "author complete metadata and both introductions",
+      "author and compare all43 complete Meaning and Explanation pairs",
+      "translate and compare complete Sources",
+      "commit complete manuscript, then verify"
+    ]
   },
   "validation": {
     "translationCheck": {
@@ -8878,35 +8901,11 @@
     },
     "hebrewBatch": {
       "chapters": [
-        1
+        2
       ],
-      "result": "passed",
-      "sourceCommit": "7f7632fe852fb1562521c81efb1423d8d216ba28",
-      "authoredDirectlyFromApprovedEnglish": true,
-      "versePairs": 47,
-      "completeMeaningExplanationParagraphs": 94,
-      "sourceHashAndSanskritHashMatched": true,
-      "referenceLinksAndCitationsPreserved": true,
-      "wholeHebrewEditionComplete": false,
-      "remainingChapters": [
-        2,
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
-      ]
+      "result": "awaiting checks after source commit",
+      "versePairs": 72,
+      "scope": "fresh complete Hebrew Chapter 2; preceding full checks cover Hebrew Chapter 1 and all then-existing595 manuscripts"
     },
     "previous33LanguageCheckpoint": {
       "commit": "3f3bc0b1d8eb4b99660ccd53c46ef54ae8d6d64e",
@@ -8937,12 +8936,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 349,
-    "remainingManuscripts": 263,
-    "reviewedVersePairs": 13646,
-    "remainingVersePairs": 10188
+    "reviewedManuscripts": 350,
+    "remainingManuscripts": 262,
+    "reviewedVersePairs": 13718,
+    "remainingVersePairs": 10116
   },
-  "validationStatus": "The expanded goal covers all 18 chapters in 34 translations, including Hebrew authored fresh from approved English: 612 required manuscripts and 23,834 verse pairs. Complete prose comparison covers 349 manuscripts and 13,646 verse pairs, with 263 manuscripts and 10,188 pairs remaining across 15 unfinished editions. Fresh Hebrew Chapter 1 passed current-application integrity checks, 302 unit tests, the full production/offline build, all-package asset and ZIP comparisons and 584 localized search checks. All 349 reviewed source fingerprints match. Of 612 required translations, 595 currently exist and 17 Hebrew Chapters 2–18 are still missing; structural completeness is explicitly false. The current isolated build opens Chapter 1 through the existing shared gate and withholds localized Chapters 2–18 with no English fallback. Hebrew Chapter 2 has a partial draft through 2.21 and is not counted. Japanese Chapters 7–8 comparison queues also remain uncounted until corrections. Structural and runtime success do not prove semantic fidelity.",
+  "validationStatus": "Fresh Hebrew Chapter 2 has been fully authored and compared, bringing review coverage to 350 of 612 manuscripts and 13,718 verse pairs. Its checks await the source commit. The last verified checkpoint covers 349 reviewed manuscripts, including Hebrew Chapter 1; the validation results below describe that checkpoint. Hebrew Chapters 3–18 still require fresh authorship. The active goal remains all 18 chapters in all 34 translations; English and Sanskrit are unchanged. Structural and runtime checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -9058,10 +9057,10 @@
   ],
   "hebrewEdition": {
     "authoredChapters": [
-      1
+      1,
+      2
     ],
     "remainingChapters": [
-      2,
       3,
       4,
       5,

@@ -3193,6 +3193,57 @@
       ]
     },
     {
+      "language": "ja",
+      "chapter": 5,
+      "versePairs": 29,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+      "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-05.md",
+      "translationSha256": "5f4dc51d0b6fcd2422360a751705238b4499a743c3f6e74a9d49d0e563ecf17b",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared metadata, both introductions, ALL29 complete Meaning/Explanation pairs and BOTH full Sources directly approved English. Title renunciation WITHINaction and all29verses/renunciation/equalvision/inwardfreedom excerpt intact. Intro ACTIONYOGASUPERIOR yetBOTHpraise, nonagency fruitfreedom sensorypleasuredelightabandonment Brahmanliberation Krishna enjoyerSACRIFICEAUSTERITY LORDALLWORLDS FRIENDALLBEINGS all retained. English-source provenance and named Unlicense clarified.",
+        "5.1–10: Arjuna DECISIVELY WHICH TWO BETTER practicaldecision, knowledge burnsaction/YOGARISE;2BOTHHIGHESTGOOD ACTIONDISCIPLINESUPERIOR conditionspractice renunciationrequiresdiscipline;3NEITHERHATE NORCRAVE continualrenunciant freeopposingpulls READYrelease notmereoutercessation;4IMMATURE SEPARATE WISE NOT FIRMLYESTABLISHEDEITHER BOTHFRUITS actualpractice required;5SAMESTATE knowledge/yoga JOINEDGOAL sees truly no assumption identicalpractice;6DIFFICULTRENUNCIATION WITHOUTYOGA BEFORELONG BRAHMAN notimmediately;7PURIFIED SELFCONTROL MASTERALLSENSES SELFALLBEINGS unstainedEVENACTING allconditions;8ALL8seeinghearingtouchingsmellingeatingwalkingSLEEPINGbreathing continued yetI DO NOTHING disciplinedKNOWER;9speakingreleasingtakingeyesmoving SENSESOBJECTS SELFNONDOERSHIP, release concretised excretion matchesExplanation;10ACTIONPLACEDBRAHMAN ATTACHMENTRENOUNCED NOwrongstain LOTUSWATER CONTACTWITHOUTCLING POSSESSIVENESS notmerelyacquisition corrected.",
+        "5.11–20: ALLBODYMINDUNDERSTANDINGSENSES usedACTS SELFPURIFICATION unattached notprivatereward;12DISCIPLINED FRUITRENOUNCE SETTLEDPEACE versusUNDISCIPLINED DESIREDRIVEN FRUITATTACH BOUND;13ALLACTIONS MENTALLYRENOUNCED SELFCONTROL EMBODIED HAPPY notmerelycalm 9GATECITY corrected bothM/E; ALL9twoeyes/twoears/twonostrils/mouth/twoloweropenings literal NEITHERACT NORCAUSEACTION;14LORD createsNEITHERAGENCY NORWORLD ACTION NORFRUITCONNECTION natureCONDITIONEDoperates prabhusovereignSELF notnewdivineagency;15ALLPERVADING takesNOANYONES SINORGOOD MERIT IGNORANCE COVERSKNOWLEDGE beingsDELUDED good/evilnonappropriation;16SELFIGNORANCE DESTROYEDKNOWLEDGE KNOWLEDGEREVEALSSUPREME SUN asAGENT notblindnewlight;17ALL4understanding/self/steadfastness/HIGHESTREFUGE THAT plusknowledgepurifiedfaults NORETURN literalREPEATEDBIRTH;18ALLlearnedHUMBLEBRAHMIN COW ELEPHANT DOG DOGCOOKER equallyseen, DOGCOOKERLOWIMPURE SOCIALRANK explicitlyretained notsanitised;19EMBODIED HERE ALREADYBECOMINGCYCLE conquered BECAUSE BRAHMAN EQUALFAULTLESS notgenericethicalsubstitution;20KNOWANDestablishedBRAHMAN SHOULDNOEXULTPLEASANT NORunpleasantSHAKEN CLEARSTEADY understanding Chapter2connection.",
+        "5.21–29: EXTERNALCONTACTUNATTACHED SELFHAPPINESS BRAHMANYOGA ENDURING happiness corrected notautomaticallyeternal M versus E IMPERISHABLE retainedEnglishvariant;22CONTACTPLEASURE SUFFERINGSOURCE BECAUSEBEGINEND DISCERNING NODELIGHT directrejection;23CANWITHSTAND desireANGERsurge HEREBEFOREDEATH DISCIPLINEDHAPPY masterywithinembodiedlife;24ALLTHREEINWARD happiness/delight/LIGHT BRAHMANestablished M BECOMINGBRAHMAN E sourcevariant intact LIBERATIONBRAHMAN;25SEERSFAULTSDIMINISHED NOTNECESSARILYELIMINATED DIVIDEDDOUBTSCUT SELFCONTROL ALLBEINGSWELFAREDELIGHT togetherknowledgeethics Chapter3worldholding;26STRIVINGRENUNCIANTS NOdesireANGER GOVERNEDMIND SELFKNOW ALLSIDESNEAR liberation allconditions;27EXTERNALCONTACTOUT GAZEBROWS PRANAAPANA BOTH NOSTRILSMOVEMENTS equalbalance physicalpractice;28ALLSENSESMINDUNDERSTANDING restrained INTENTLIBERATION DESIREFEARANGERFREE ALWAYSFREE completes27;29KNOWKRISHNA RECEIVERANDENJOYER SACRIFICEANDAUSTERITY GREATLORD ALLWORLDS FRIENDALLBEINGS PEACE personaldevotionalorientation intact. BothSources completepinhash/URL/Unlicense/localSanskritcorrections/generatedIAST/no modernupstreamimport/Telang1882VIII V chaptersequence/terms originalENGLISHnotreproduction allretained."
+      ]
+    },
+    {
+      "language": "ja",
+      "chapter": 6,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+      "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-06.md",
+      "translationSha256": "8214c34b9bf6940a224c00bdc7c6c716efda6631594eefd7c8d02651291370e2",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Compared metadata, both introductions, ALL47 complete Meaning/Explanation pairs and ALL FOUR fullSources directly approved English. TrainingMIND title, all47meditationsteadinessequalvisiondevotion excerpt, intro renunciation/selfcontrol/posture/moderation/repeatedSELFconcentration RESTLESSMIND andINCOMPLETEPRACTICE queries practiceDISPASSION REBIRTHFAVOURABLEHOUSEHOLDS highestDEVOTEE all preserved. Meaning already identifies English Sanskrit rendering; Explanation and original English source provenance clarified with named Unlicense.",
+        "6.1–12: ONLYperformOUGHTACTION withoutFRUITDEPENDENCE renunciantYOGIN notmereSACREDFIREABANDON/inactivity; HOUSEHOLDER RITUAL responsibility retained;2RENUNCIATION=YOGA necessaryREL INQUISHDESIRESHAPEDINTENT noexceptions;3SAMEPERSON aspirantACTIONMEANS establishedSTILLNESSMEANS purification/withdrawal/contemplation corrected socialwithdrawalconnotation;4NEITHERSENSEOBJECTNORACT attachment ALLDESIREINTENT renounced;5SELFRAISETHROUGHSELF NOTSINK SELFALONEBOTHFRIENDENEMY atman faculties CAN refer both;6MASTEREDSELF FRIEND UNMASTERED likeENEMY E masteryofself clarified role notselfsovereignty;7PEACEFUL SELFMASTER HIGHESTSELF STEADY ALLcoldheat pleasurepain HONOURDISHONOUR physicalfeltSOCIAL equal;8KNOWLEDGE ANDREALISEDUNDERSTANDING satisfied SENSEMASTER STEADY EARTHSTONEGOLD equal materialvalue notdenied;9ALL9wellwishersfriendsenemiesindifferentmediatorsdislikedRELATIVESgoodWRONGDOERS equalunderstanding distinguished;10CONTINUAL SECLUDED ALONE MINDSELFgovern EXPECTATIONNONE POSSESSIVEACCUMULATIONNONE corrected attachmentqualification Efreedompossessions retainedsourcevariant;11CLEAN FIRM HEIGHTNEITHERHIGHLOW clothSKINkusha exactlayers order;12ONEPOINT MIND&SENSEACTIVITYCONTROL SELFPURIFICATION bothattention/facultycontrol.",
+        "6.13–24: UPRIGHTSTEADY BODYHEADNECK motionless GAZENOSETIP NOlookingabout, bodilyinstruction notconfusedwith5.27brows;14PEACE FEARFREE CELIBATEVOW firm brahmacarya explicitSEXUALABSTINENCE MINDKRISHNA HIGHESTGOAL matpara devotionalnotgenericconcentration;15CONTINUALpracticeCONTROL mind PEACE LIBERATIONCULMINATION RESTSKRISHNA allconditions;16NOovereating NOcompletefasting NOoversleep NOalwaysawake extremes CANimpede notautomaticfailure;17ALLFOOD RECREATION ACTIONEFFORT SLEEP WAKE measured YOGADESTROYS suffering;18THOROUGHcontrolledmind SELFALONE ALLdesiredOBJECTLONGINGFREE;19WINDLESSLAMP NOFLICKER STABILITY NOTEXTINCTION realattention/illumination;20quietYOGARESTRAINED mind SELFTHROUGHSELF CONTENTSELF repeatedbothatman;21ULTIMATE happiness BEYONDSENSES UNDERSTANDING-grasped ESTABLISHED NEVERDEPARTTRUTH;22NOOTHERGAIN GREATER EVEN GREATSUFFERING NOSHAKE;23YOGA SEPARATIONFROMASSOCIATIONSUFFERING viyoga DETERMINATION UNDISCOURAGED MIND;24COMPLETELY ALLDESIRES FROMMENTALPROJECTION noexception ALLSENSEGROUP MINDCONTROL ALLSIDES.",
+        "6.25–36: GRADUALSTILL understandingRESOLVEfirm MINDSELF NOOTHERTHOUGHT progressiveOUTWARDCESSATION;26EVERYdeparture WHEREVERwandering restlessmind RESTRAIN RETURN SELFALONEcontrol;27ALLpeacefulmind PASSIONquiet SINFREED BRAHMANestablished highestHAPPINESS E BECOMEBRAHMAN sourcevariant;28CONTINUAL PURIFIED faultsgone READILY LIMITLESS BRAHMANCONTACT happiness brahmasamsparsha;29BOTHSELF ALLBEINGS ALLBEINGSSELF ESHANKARA IDENTITYSELF/BRAHMAN versusRAMANUJA ESSENTIALSIMILARITY SELVES BEYONDEMBODIEDDIFFERENCES preserved distinct notmerged;30SEE ME EVERYWHERE andALLINME BOTHNEVERLOSESIGHT reciprocal relationship Krishna personallyspeaks wordingclarified;31WORSHIP MEALLBEINGS UNITYESTABLISHED ABIDEME HOWEVERLIVEACT, conditions doNOTdrop;32BYSELFcomparison EVERYWHERE happinessSUFFERING EQUAL REGARD HIGHESTYOGIN Eregard versuspracticaltreatment clarified;33ARJUNAhowlastingEVENNESSYOGA sinceRESTLESSMIND lastingqualifier notperpetual corrected;34ALLrestlessturbulentpowerfulobstinate MIND ASDIFFICULT WIND restrain practicalobjection notrefusal;35WITHOUTDOUBTDIFFICULT repeatedPRACTICE DISPASSION complementaryreturncapacity vsexternalpull reduction;36WITHOUTSELFRESTRAINTDIFFICULT notimpossible SELFCONTROLANDSTRIVE APPROPRIATEMEANS canattain.",
+        "6.37–47: TRUST butINSUFFICIENTPERSEVERANCE notpatiencealone corrected MINDLEAVESBEFOREPERFECTION fateafterincomplete;38QUESTION BOTHFALLEN WORLD/VEDICFRUIT andYOGA ends TORN CLOUD PERISH NOFIRMSUPPORT BEWILDERBRAHMAN literaldestruction fearnotasserted;39COMPLETE doubtREMOVE ONLYKRISHNACAN allthisworldOTHERWORLDS FUTUREBIRTH;40DENIES BOTHHERE/HEREAFTER destruction NOGOODDOER EVILDESTINY assurance;41MERITORIOUSWORLDS FIRST LONGAGES THEN PUREPROSPEROUSHOUSEHOLD REBIRTH actualHEAVENREWARDnotmetaphorical;42ORWISEYOGINFAMILY EVENRARER sourcehierarchyhouseholds notsanitised;43PREVIOUSBODYunderstandingREGAIN RESTRIVE crossesDEATHANDEMBODIMENT;44PASTPRACTICE carryEVENWITHOUTFULLCONTROL EINVOLUNTARY andEVENSEEKYOGAKNOW surpassSACREDWORD/VEDICRITUALsphere exact;45EARNESTSTRIVING PURIFIEDFAULTS/SINS MATUREMANYBIRTH highestDESTINATION allconditions;46YOGINHIGHER AUSTERITY KNOWLEDGEPOSSESSORS RITUALACTORS THEREFOREBECOME hierarchyexplicit, E SHANKARASCRIPTURALLEARNING vsRAMANUJAKNOWLEDGEOTHERTHANSELF retainednotgenericallknowledge;47AMONGALLYOGINS highestKRISHNAWORSHIP TRUST andINWARDSELFABSORBEDME mostdeeplyJOINED allfaith+devotionconditions, recalls6.14 6.30–31 andopensCh7. All4Sources pinSanskrit hash/IAST/localcorrection/no modernupstream/Unlicense/Telang1882VIII VI sourceURLliteralchatper-vi retained, named6.29distinctions/6.46Sanskritcommentaries withALLURLs citations unchanged."
+      ]
+    },
+    {
       "language": "kn",
       "chapter": 1,
       "versePairs": 47,
@@ -8428,15 +8479,12 @@
   ],
   "nextReview": {
     "language": "ja",
-    "chapter": 5,
-    "completedRanges": [
-      "metadata and introduction",
-      "5.1–5.29 complete Meaning and Explanation",
-      "complete Sources"
-    ],
+    "chapter": 7,
+    "completedRanges": [],
     "remainingRanges": [
-      "apply queued corrections alongside fully compared Japanese Chapter 6",
-      "commit and verify correction batch"
+      "metadata and introduction",
+      "7.1 through final verse",
+      "complete Sources"
     ]
   },
   "validation": {
@@ -8615,12 +8663,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 346,
-    "remainingManuscripts": 248,
-    "reviewedVersePairs": 13523,
-    "remainingVersePairs": 9610
+    "reviewedManuscripts": 348,
+    "remainingManuscripts": 246,
+    "reviewedVersePairs": 13599,
+    "remainingVersePairs": 9534
   },
-  "validationStatus": "All 18 chapters in each of 19 completed editions, plus Japanese Chapters 1–4, have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 346-manuscript checkpoint. The remaining 248 manuscripts across 14 editions remain in scope, starting with Japanese Chapter 5. The isolated application snapshot excludes independent application/content changes. Independent mainline commit bc711af67 added Hebrew without Gita manuscripts; the current shared gate therefore publishes English commentary and withholds translated chapters, and this checkpoint preserves that gate without restoring withdrawn assets. Structural and runtime checks do not prove semantic fidelity.",
+  "validationStatus": "New Japanese Chapters 5–6 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 346-manuscript verified checkpoint.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

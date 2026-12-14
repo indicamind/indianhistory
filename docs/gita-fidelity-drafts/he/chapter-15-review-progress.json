@@ -1,0 +1,59 @@
+{
+  "language": "he",
+  "chapter": 15,
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-15.md",
+  "fullDraft": true,
+  "fullRead": true,
+  "authoredVersePairs": 20,
+  "comparedVersePairs": 20,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "both introductions",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "corrections": [
+    [
+      "חלוקה הנראית לעין",
+      "חלוקה לכאורה"
+    ],
+    [
+      "מי שחווה ומתמיד",
+      "מי שחווה ומוסיף להתקיים"
+    ],
+    [
+      "במגע",
+      "במישוש"
+    ],
+    [
+      "ראייה, מגע, טעם",
+      "ראייה, מישוש, טעם"
+    ],
+    [
+      "הבלתי כלה",
+      "הבלתי מתכלה"
+    ],
+    [
+      "הכלה",
+      "המתכלה"
+    ]
+  ],
+  "countedAsReviewed": false,
+  "remaining": [
+    "assemble sourceHash and final manuscript",
+    "commit source and review record",
+    "verify build and generated/runtime/offline assets"
+  ],
+  "findings": [
+    "Authored fresh from approved English and compared complete metadata, both introductions, all20 full Meaning/Explanation pairs and all5 Sources. Clarified apparent not visible-real division15.7, enduringexperiencer ascontinuingexistencenotperseverance15.16, touchassensorycapacity15.9, and natural unambiguous Hebrew terms forperishable/imperishable.",
+    "Preserved ENDURINGnotindestructibleworldTREE ROOTSABOVE BRANCHESBELOW VEDICHYMNLEAVES WHOknowTREEknowVEDAS, branchesBOTHaboveBELOW THREEqualitiesNOURISH SENSEOBJECTSNEWSHOOTS furtherrootsBELOWhumanworld ACTIONBONDAGE, formNOTgraspedMeaning versusCANNOTgraspExplanation ALLformEND BEGINNINGFIRMFOUNDATION, DEEPROOTS STRONGWEAPONNONATTACHMENTCUT THEN seekNORETURNSTATE REFUGEPRIMALPERSON sourceANCIENTworldcourse correctsequence.",
+    "Allqualifications prideDELUSIONFREE attachmentFAULTconquered CONSTANTSELF desiresturnedAWAY pleasurePAINOPPOSITESFREE UNDELUDEDattainIMPERISHABLEstate; NOSUN NO MOON NOFIRE supremeABODE reachedNORETURN; eternalPORTIONMYSELF livingSELF drawsNATURESENSESMINDSIXTH withShankaraAPPARENTdivisionCONDITIONLIMITS supremeSELF PARTLESS vsRamanujaREALDEPENDENTCONSTITUENT ofLORD noharmonisation.",
+    "15.8 bodyLORDACQUIRESBODY ANDDEPARTScarriesTHESEsensesMIND scentsfromRESTINGPLACESMeaning/SOURCESExplanation sameSELFthroughDEATHREBIRTH.15.9ALL5 hearingSIGHTTOUCHTASTESMELL MINDadditionalinstrument livingSELFexperiences notexperiencedperson.15.10 deludedFAILperceive notaddedINABILITY departingREMAININGEXPERIENCINGgunas knowledgeEYEsees.15.11 EFFORTYOGISperceiveSELFwithin versusUNPREPAREDSELVES LACKINGunderstanding EVENIFSTRIVE nofalseabsenceeffort.",
+    "15.12radianceSUN WHOLEworld MOONFIRE ALLHIS,15.13ENTEREARTH POWERsupportBEINGS becomingSOMA fullNOURISHINGSAP ALLPLANTS EtheirSAP SomaMOONattributionSource5.15.14UNIVERSALFIRElivingBODIES pranaANDapana VITALBREATHS FOURFOODtypes chewingDRINKINGLICKINGSUCKING exampleswithvariationSources, notmerelyairmovement.15.15 EVERYHEART sourceMEMORY KNOWLEDGE ANDTHEIRLOSS IALONE knownALLVEDAS makerVEDANTA knowerVEDAS.",
+    "15.16 TWOPERSONSperishableALLBEINGS andimperishableUNCHANGING disputedidentifications ShankaraUNMANIFESTCAUSALPOWER RamanujaBOUNDvsLIBERATEDselves OTHERcommentatorschangingBODIESenduringEXPERIENCER.15.17 HIGHESTPERSONANOTHERdistinctBOTH calledSUPREMESELF imperishableLORD ENTERSANDsustainsTHREEworlds.15.18 ITRANSCENDperishable HIGHEREVENimperishable titlePURUSHOTTAMA WORLDANDVEDA recognised.15.19 UNDELUDED knowingHIMinthisway KNOWWHOLE notunqualifiedknowingallfacts worshipWHOLEBEING notjustmind.15.20 MOSTSECRET sinless/Bharataaddresses understandingwise ACCOMPLISHEDWHATSHOULDACCOMPLISHED.",
+    "All5fullSources exactrevisionIASTlocalcorrections noimportupstreammodern/Unlicense/Telang1882VIII XV originalEnglishprovenance; ShankaraRamanujaamsha15.7traditionalreadings, pluraldistinctinterpretations15.16, SomaMOONfoodFOURMODES somecategoryVARIATION15.13–14, ALLURLs citationsmetadata andverseorder preserved; English and Sanskritunchanged."
+  ]
+}

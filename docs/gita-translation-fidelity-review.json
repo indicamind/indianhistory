@@ -2824,6 +2824,85 @@
       ]
     },
     {
+      "language": "he",
+      "chapter": 6,
+      "versePairs": 47,
+      "coverage": "fresh complete translation and full prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+      "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-06.md",
+      "translationSha256": "3fde24a24d49737963e177a7f53af5be77b4fc5ebc9b671f6dd95ee3a318ba1d",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Fresh direct translation from approved English; complete manuscript and full comparison.",
+        "6.1 renunciant/yogin actionwithoutfruitdependence, notmerelyabandonfire/stopactivity; sacredfirehouseholderduties retained.",
+        "6.2 desire-shaped intentions necessaryrenunciation;6.3 sameperson aspirantactionmeans/establishedstillnessmeans nottwounrelatedpeople.",
+        "ALLselfthroughselffriend/enemy/mastery references6.5–6, SUPREMESELF amidcoldheat pleasuresuffering HONOURDISHONOUR6.7.",
+        "Knowledge/realisedunderstanding6.8, equallump-earth/stone/gold despiteactualdifferentvalues.",
+        "Allnine classes6.9 includingenemieswrongdoersrelativesmediators preserveequalunderstanding distinction.",
+        "6.10 solitudeALONECONTINUAL mentalSELFcontrol, Mpossessiveaccumulation/Epossessions different; cleanplace clothSKINkushagrass exactlayers6.11.",
+        "6.12 mindONEPOINT andALLmind/senseactivitycontrol selfpurification;6.13 GAZENOSETIP notbrows5.27.",
+        "6.14 explicitCELIBATEdiscipline allpeace/fearfree/controlledmind/KrishnaTHOUGHT&HIGHESTAIM devotionalconditions;6.15 peaceculminationLIBERATION groundedKRISHNA.",
+        "All47 complete Meaning/Explanation pairs plusmetadata,intros andall4Sources compared directlyEnglish.",
+        "6.16 all overeating/completefasting/oversleep/continualwakefulness extremes andCANimpede qualifier; measuredfoodrecreationeffortsleepwake, yogaDESTROYSSUFFERING.",
+        "6.18 selfALONE desireallobjectslongingfree; windlessLAMP staysLIT stable notextinguished; selfTHROUGHselfcontentment6.20; beyondSENSES happinessUNDERSTANDING truthsteadiness evengreatsuffering.",
+        "YogaSEPARATIONFROMASSOCIATIONSUFFERING viyoga; firmresolveUNDEJECTEDmind; ALLmentalprojectiondesires without exception wholeGROUPSENSES controlALLSIDES.",
+        "Gradual6.25 notimmediate, understandingheldfirmRESOLVE, selfmind NOOTHERTHOUGHT; EVERYminddeparture returnwhateverobject6.26.",
+        "Passionquiet/stainfree/Brahmanestablished M6.27 versus ra jasquiet/SINfree/BECOMEBRAHMAN E; continuallypurified readilyLIMITLESShappinessBRAHMANCONTACT6.28.",
+        "6.29 bothselfinALLBEINGS andALLBEINGSSELF; SHANKARAidentitySELF/BRAHMAN versus RAMANUJAESSENTIALSIMILARITYSEL VES apartembodieddifferences preserved;6.30 reciprocal NEVERLOSESIGHT ME/HIM both.",
+        "6.31 worshipKRISHNAALLBEINGS UNITYESTABLISHED abidingME HOWEVERliveact allconditions;6.32 BYSELFcomparison equalREGARD happinessSUFFERING highestyogin notidenticalpracticaltreatment.",
+        "6.33 lastingfirmness noteternal;6.34 allrestlessturbulentpowerfulobstinateMIND asdifficultWIND;6.35 repeatedpractice anddispassion complementary, E looseningattachment notabsoluteinstantelimination;6.36 DIFFICULTnotimpossible noSELFCONTROL, CONTROL+STRIVE+RIGHTMEANS CANattain.",
+        "6.37 TRUST butINSUFFICIENTPERSEVERANCE notpatience, FALLBEFOREperfection;6.38 QUESTION perishTORNCLOUD bothWORLD/VEDICFRUIT andYOGAattainmentlost fearnotassertedresult;6.39 completeDOUBT ONLYKRISHNAcanresolve.",
+        "6.40 NOdestructionHERE/HEREAFTER NOGOODDOER EVILDESTINY;6.41 meritoriousWORLDS longAGES firstTHENpureprosperousHOUSEHOLD REBIRTH literalheavenreward;6.42 ORWISEYOGINFAMILY EVENRARER actualhierarchy notsoftened.",
+        "6.43 PREVIOUSBODY understandingregained acrossDEATH/EMBODIMENT resumesstriving;6.44 PASTpractice evenWITHOUTFULLCONTROL M/involuntarily E, EVENSEEKER yogaKNOW surpassesSACREDWORD/VEDICRITUALsphere.",
+        "6.45 EARNESTSTRIVING purifiedFAULTS/SINS maturityMANYBIRTH highestDESTINATION;6.46 higherthanAUSTERITY/KNOWLEDGEPOSSESSORS/RITUALACTORS literalranking, SHANKARASCRIPTURALLEARNING versus RAMANUJAKNOWLEDGEOTHERTHANSELF distinctqualifications.",
+        "6.47 amongALLYOGINS KRISHNAWORSHIP TRUST andINWARDSELFABSORBEDME mostdeeplyjoined, allfaithdevotionconditions; links6.14 6.30–31 andnextCh7.",
+        "AllfourSources exactURLs/pin/IAST/localcorrections/Unlicense/no upstreammodernimport/Telang1882VIII VI originalEnglishauthorshipnotreproduction, literalsourceURLchatper-vi retained; traditional6.29 differences and6.46 Sanskritaccounts intact."
+      ]
+    },
+    {
+      "language": "he",
+      "chapter": 7,
+      "versePairs": 30,
+      "coverage": "fresh complete translation and full prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+      "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-07.md",
+      "translationSha256": "16ed4fefd9af7c330f8abe580ad1cabf89890f0e56692fef855aa6152465a4e4",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Authored fresh directly from approved English; full metadata, both introductions, all30 Meaning/Explanation pairs and both Sources compared. No translation API or browser service. English and Sanskrit remain unchanged.",
+        "Title knowing worldsource, all30 knowledge/nature/devotion excerpt, intro both lower/highernatures source/support, gunas/maya obscure knowledge, refusal/seeking, othergods and deathknowledge retained. English authorship and translation provenance explicit.",
+        "7.1 all mindattachedKRISHNA, yoga andREFUGEinHIM conditions, completeDOUBTLESS knowledge.7.2 knowledge withrealisedunderstanding and alternative fullydiscriminated gloss, ALLtaught andNOTHINGFURTHERknown.7.3 BOTH PERHAPS qualifiers and EVENstriveANDattain fewknow inTRUTH, no fixednumericratio.",
+        "7.4 ALL8 earthwaterfireairspacemindunderstanding I-ego, mental/selfidentification sameelementalnature.7.5 lower8fold versusHIGHERlivingprinciple jivabhuta sustainsWORLD bothKRISHNAS, living selves andconstituentsunionbeings.7.6 allBEINGSfromboth, WORLDORIGINANDDISSOLUTION cosmicprabhava/pralaya.",
+        "7.7 NOTHINGWHATSOEVERHIGHER Krishna, gemsthreadmultiplicitydependence supportlessobviousanddivinesupremacy.7.8 ALLtastewater MOONSUN radiance OMALLVEDAS SOUNDSPACE humanVIGOUR withhumanORmanlyvigour glossnotjustmentalwillpower.7.9 PUREFRAGRANCE earth, fireBRILLIANCE heat/splendour, ALLBEINGSLIFE andAUSTERITYascetics.7.10 ETERNALSEED allbeings, intelligenceintelligent SPLENDOURsplendid, perishingproducts versuseternalsource.",
+        "7.11 strengthFREEdesireattachment anddesireNOTCONFLICTDHARMA separatequalifications.7.12 ALL3gunaconditionsfromMEALONE IAMNOTINTHEM THEYINME asymmetry, dependenceDOESNOTEXHAUSTKRISHNA bothpresence/transcendence.7.13 WHOLEWORLDdeluded andDOESNOTknow notaddedinability, beyondgunasIMPERISHABLE.7.14 MYDIVINEMAYA GUNAMADE DIFFICULTcross REFUGEMEALONE, exclusivityretained.",
+        "7.15 wrongdoers/deluded/LOWESTHUMANS knowledgeTAKENMAYA ASURICadopt NOREFUGE directunsoftenedcondemnations, Ch16reference.7.16 ALL4GOODWORSHIPPERS distressed/knowledgeseeker/materialbenefitseeker/knower distinctions.7.17 KNOWEREXCELS ALWAYSunited EXCLUSIVEdevotion, BOTHreciprocaldearness, seeksKRISHNAHIMSELF notjustgifts.",
+        "7.18 allNOBLE butKNOWERMYVERYSELF INTEGRATEDSELF ABIDEMEALONE UNSURPASSEDGOAL, unityandenduringdistinction BOTHvariousaccounts preserved. Hebrew nobleidiom describesvirtue withoutaddinghereditaryaristocraticrank, integratedselfdoesnotpreselectoneselfmetaphysics.7.19 MANYBIRTHSEND knowledgeREFUGE VASUDEVAALL VERYRARE literalrebirth.",
+        "7.20 PARTICULARdesirescarryUNDERSTANDING OTHERDEITIES OWN NATURE observances includeRITUAL notmoralpreceptsonly.7.21 WHATEVERFORM faithworshipdesired KRISHNA steadiesFAITH evenOTHERGODS.7.22 desiredTHINGS fromchosenform butMEALONEordains, bothfaithANDresults ultimategiver, explicitworshipOFdeity notBYdeity.7.23 SMALLUNDERSTANDING limitedfinitefruit notFINALreward, OTHERGODSreachOTHERGODS MYDEVOTEESME hierarchicalresultsdistinct.",
+        "7.24 NODISCERNMENT UNMANIFEST becomeMANIFEST misconceptionHIGHERNATURE notknown IMPERISHABLE UNSURPASSED, E enduringbeing wordingnotstrengthened, variedtraditionalform/embodiment accounts.7.25 NOTREVEALEDEVERYONE yogamaya veil UNBORNIMPERISHABLE, CANremainhidden ordinaryunderstanding, presentNOTautomaticrecognition, unequaldisclosure.",
+        "7.26 ALLBEINGS pastpresentfuture KrishnaKNOWS NOBODYKNOWSME asymmetricknowledge.7.27 ALLBEINGS comingintoexistence DELUSIONOPPOSITES fromDESIREAVERSION pleasurepain desired/disliked, beginningembodiedlife.7.28 MERITORIOUSACTION WRONGDOINGENDED FREEOPPOSITES FIRMRESOLVE M/FIRMVOWS E allconditions andcounterpart7.15.",
+        "7.29 seekOLDAGEDEATHFREE REFUGEKRISHNA KNOWBRAHMAN WHOLESELFREALITY ACTIONENTIRETY adhyatma/karma termsscopefull;7.30 allTHREE beingsDIVINEPOWERS SACRIFICE domains integratedMIND KNOWHIMEVENDEATH allnamesadhibhuta/adhidaiva/adhiyajna, nextCh8questions/definitions intact.",
+        "BothSources exactpinnedSanskritrevision/IAST/localcorrections/no upstreammoderntranslationscommentary/Unlicense/Telang1882VIII VII originalEnglishnotreproduction. EveryURL,citationmarker,metadataidentifier andverseorder preserved."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -8646,19 +8725,14 @@
   ],
   "nextReview": {
     "language": "he",
-    "chapter": 6,
-    "completedRanges": [
-      "complete metadata and both introductions",
-      "6.1–6.15 complete Meaning and Explanation"
-    ],
+    "chapter": 8,
+    "completedRanges": [],
     "remainingRanges": [
-      "6.16–6.47 complete Meaning and Explanation",
-      "all four complete Sources",
-      "final full-file comparison and sourceHash",
+      "author complete metadata and both introductions",
+      "author and compare all28 complete Meaning and Explanation pairs",
+      "translate and compare complete Sources",
       "commit complete manuscript, then verify"
-    ],
-    "draftFile": ".gita-fidelity-work/he-chapter-06.md",
-    "progressFile": ".gita-fidelity-work/he-6-progress.json"
+    ]
   },
   "validation": {
     "translationCheck": {
@@ -9634,35 +9708,13 @@
     },
     "hebrewBatch": {
       "chapters": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "result": "passed",
-      "sourceCommit": "b696eb0a23349b8c3e905afe8c3cf1fcbaa01c42",
-      "authoredDirectlyFromApprovedEnglish": true,
-      "versePairs": 233,
-      "completeMeaningExplanationParagraphs": 466,
-      "sourceHashAndSanskritHashMatched": true,
-      "referenceLinksAndCitationsPreserved": true,
-      "wholeHebrewEditionComplete": false,
-      "remainingChapters": [
         6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
-      ]
+        7
+      ],
+      "result": "awaiting checks after source commit",
+      "versePairs": 77,
+      "previousVerifiedCheckpoint": "836858345efc859f558437b6a13d371443309ee4",
+      "scope": "fresh Hebrew Chapters6–7; other validation results describe the previous353-manuscript checkpoint"
     },
     "previous33LanguageCheckpoint": {
       "commit": "3f3bc0b1d8eb4b99660ccd53c46ef54ae8d6d64e",
@@ -9731,12 +9783,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 353,
-    "remainingManuscripts": 259,
-    "reviewedVersePairs": 13832,
-    "remainingVersePairs": 10002
+    "reviewedManuscripts": 355,
+    "remainingManuscripts": 257,
+    "reviewedVersePairs": 13909,
+    "remainingVersePairs": 9925
   },
-  "validationStatus": "The active goal covers all 18 chapters in 34 translations, including Hebrew authored fresh from approved English: 612 manuscripts and 23,834 verse pairs required. Complete prose comparison covers 353 manuscripts and 13,832 verse pairs; 259 manuscripts and 10,002 pairs remain across 15 unfinished editions. Hebrew Chapters 1–5 passed integrity checks, all 303 current application tests, the complete website/offline build, package and ZIP comparisons and 2,616 localized search checks. All 353 reviewed source fingerprints and all 188 published Gita payloads match. This verification includes the previously independent a1fd2fdc4 UI changes. Of 612 required manuscripts, 599 exist and 13 Hebrew chapters are missing; localized Chapters 6–18 remain gated without English fallback. The verified Chapters 4–5 assets and shared index were copied to the local reader and website; the complete root offline bundle was refreshed. Local server4301 serves both new Hebrew chapters exactly. Hebrew Chapter 6 is drafted through6.15 and is not counted. Unapplied Japanese Chapters7–8 queues remain uncounted. Structural and runtime success do not prove semantic fidelity.",
+  "validationStatus": "Fresh Hebrew Chapters 6–7 are fully authored and compared, covering all 77 complete Meaning/Explanation pairs, metadata, introductions and Sources. Review coverage is now 355 of 612 manuscripts and 13,909 verse pairs; 257 manuscripts and 9,925 pairs remain. This batch awaits verification after its source commit. Other build/runtime results below describe the previous verified 353-manuscript checkpoint. Hebrew Chapters 8–18 still require fresh authorship. English and original Sanskrit remain unchanged. The goal remains all 18 chapters in all 34 translations; structural/runtime checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -9856,11 +9908,11 @@
       2,
       3,
       4,
-      5
+      5,
+      6,
+      7
     ],
     "remainingChapters": [
-      6,
-      7,
       8,
       9,
       10,

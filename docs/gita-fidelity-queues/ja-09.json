@@ -8,8 +8,8 @@
   "translationSha256BeforeCorrections": "9a4383bc1c49632450cea1612db8d29ef23cb43b429ff59314aa1a3f610de437",
   "translationSha256AfterCorrections": "5023ec6a117ecac15169206da72220dfd9075c3c6a61917edafadf3ace358960",
   "completeProseCompared": true,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -171,5 +171,6 @@
     "9.23–34 preserve EVEN FAITHFUL OTHERDEITY sacrificegoesHIM ALONE yetNOT PROPERMANNER becauseHIM TRUE ENJOYER AND LORD OF ALL SACRIFICES notknown, FALL AWAY/cyavantiFALL OR DEPARTURE, FOUR god/ANCESTOR/SPIRIT/KRISHNA worship destinationsdifferent. ANYONE LEAF/FLOWER/FRUIT/WATER withDEVOTION, giverDISCIPLINED AND SINCERE, Bhakti BOTH actANDgiver andASHNAMI literal I EAT OR PARTAKE. WHATEVER DO/EAT/SACRIFICE/GIVE/AUSTERITY allofferedHIM, BINDING FAVOURABLE AND UNFAVOURABLE ACTION FRUITS bothincluded, RENUNCIATION YOGA WHILE ACTIVITY CONTINUES andLIBERATED COMESHIM. EQUAL ALL NONE hatefulORdear, MeaningSPECIALLY DEAR vsExplanationDEAR distinction retained, mutualDEVOTEE indwelling BOTH declarationsstand. EVEN VERY BAD CONDUCT onewithUNDIVIDED/exclusive devotionregardedGOOD becauseRIGHTLY DIRECTED RESOLVE, SOON DHARMIC/ENDURING PEACE/DECLARECONFIDENTLY MYDEVOTEE DOESNOTPERISH, righteousnessnotjustice.",
     "9.32 preserves literal SINFUL BIRTH/women/VAISHYAS/SHUDRAS highestattainmentthroughREFUGE. Shankara IDENTIFIES allthree assinfulbirthgroups versusShridhara LOW BIRTH SEPARATELY thenVAISHYA AGRICULTURE andWOMEN/SHUDRAS EXCLUDED VEDIC STUDY, groupingDISTINCTION retainedwithoutsanitisation.9.33 literalHOWMUCHMORE MERITORIOUS BRAHMINS AND DEVOTED ROYAL SAGES higherstandingthanpriorgroups; worldIMPERMANENT AND UNHAPPY thencommandWORSHIP.9.34 ALL FOUR mind/devotee/SACRIFICE/BOW commands, SELF JOINED andHIGHEST AIM conditionthenCOMETO HIM, SAME objectmind/worship/BODILY HOMAGE, future18.65repeat. No softeningliteralhierarchyorcommands.",
     "All3 complete Sources retain fixedrevision/localcorrections/Devanagari/generatedIAST/no modernupstream translationsorcommentary/Unlicense, Telang1882 volumeVIII chapterIX publicdomaincomparison not reproduction andoriginalENGLISH translatedtoJAPANESEprovenance. Source3 namesShankara/Shridhara/papayoni/socialgroups/CLASSICAL SANSKRIT consultedDIRECTLY andEnglishnewlywritten, notclaimJapaneseauthorship. All4 URLs,1–3and3citationmarkers, sourceHash/Sanskrit-sourcehash, metadataIDs andverseorder unchanged."
-  ]
+  ],
+  "nextAction": "Commit source batch, then verify current production build, manuscript/generated assets and scripture/search services."
 }

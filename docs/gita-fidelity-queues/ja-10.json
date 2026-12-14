@@ -1,0 +1,184 @@
+{
+  "language": "ja",
+  "chapter": 10,
+  "versePairs": 42,
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-10.md",
+  "translationSha256BeforeCorrections": "a4c4f7786d079ae7d19957b61aade9416891131c3b14e5a78e4bccb62cc95c10",
+  "translationSha256AfterCorrections": "400e395108642fcdd8c0cfdd11a30433ec10201f9c11b32dd6a80b4726f97991",
+  "completeProseCompared": true,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all42 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "corrections": [
+    [
+      "神的な顕現と認識の実践に関する全42詩節の、新たに書かれた意味と文脈に即した解説。",
+      "神的な顕現と認識の実践を扱う全42詩節の意味と文脈に即した解説を、独自に書かれた英語から日本語に訳したもの。"
+    ],
+    [
+      "クリシュナは神々、聖仙、動物、統治者、自然現象、言葉、そして王権や処罰や賭博を含む人間の諸性質の中から例を挙げる。",
+      "クリシュナは神々、聖仙、動物、統治者、自然現象、言葉、人間の諸性質の中から例を挙げる。王権、処罰、賭博も含まれる。"
+    ],
+    [
+      "自分自身のただ一部によって",
+      "自分自身の一つの部分によって"
+    ],
+    [
+      "各**解説**は、詩節が述べる内容、用語、論旨に沿っている。",
+      "各**解説**は、詩節が述べる内容、用語、論旨に沿った英語の解説を日本語に訳す。"
+    ],
+    [
+      "彼が自らの被造物であると主張する神々や聖仙たち",
+      "彼が自らその起源であると主張する神々や聖仙たち"
+    ],
+    [
+      "誠実さ",
+      "正直さ"
+    ],
+    [
+      "生きとし生けるもののこれら",
+      "諸存在のこれら"
+    ],
+    [
+      "七人の大聖仙と四人の太古の者たち、そしてこの世界の民をその子孫とするマヌたちは",
+      "この世界の民を子孫とする、七人の大聖仙、四人の太古の者たち、そしてマヌたちは"
+    ],
+    [
+      "包括的な神的事実",
+      "包括的な神的な実在"
+    ],
+    [
+      "生きとし生けるものの源、生きとし生けるものの主",
+      "諸存在の源、諸存在の主"
+    ],
+    [
+      "彼は、自分を想起すべき諸形態をクリシュナに挙げてほしいと望む。",
+      "彼は、どのような姿においてクリシュナを想起すべきか、その姿をクリシュナ自身に挙げてほしいと望む。"
+    ],
+    [
+      "聞くことに、私は飽きることがない",
+      "いくら聞いても、私は満ち足りることがない"
+    ],
+    [
+      "耳を傾けることによる持続的な喜び",
+      "耳を傾けることがもたらす、聞き手を支える喜び"
+    ],
+    [
+      "あらゆる生きものの心の内に住む自己",
+      "あらゆる存在の心の内に住む自己"
+    ],
+    [
+      "あらゆる生きもののうちに存在する自己",
+      "あらゆる存在のうちに存在する自己"
+    ],
+    [
+      "あらゆる生きもののうちの自己",
+      "あらゆる存在のうちの自己"
+    ],
+    [
+      "祭官たちのなかでは",
+      "家付きの祭官たちのなかでは"
+    ],
+    [
+      "祭官の長として",
+      "家付きの祭官の長として"
+    ],
+    [
+      "パルタよ",
+      "パールタよ"
+    ],
+    [
+      "祭祀のなかで私は唱える祭祀",
+      "祭祀のなかで私は念誦の祭祀"
+    ],
+    [
+      "ジャパ・ヤジュニャは唱名・念誦を",
+      "ジャパ・ヤジュニャは念誦を"
+    ],
+    [
+      "永続する壮大さ",
+      "長く続く壮大さ"
+    ],
+    [
+      "見者の知、天上の技芸",
+      "見者としてのあり方、天上の技芸"
+    ],
+    [
+      "ピッパル樹として親しまれており",
+      "ピッパル樹として知られており"
+    ],
+    [
+      "これら比類なき動物たち",
+      "これら際立った動物たち"
+    ],
+    [
+      "数え測るもののなか",
+      "数え測る者たちのなか"
+    ],
+    [
+      "獣のなか",
+      "動物のなか"
+    ],
+    [
+      "第一とされる獣と鳥",
+      "第一とされる動物と鳥"
+    ],
+    [
+      "巨大な水棲生物",
+      "大きな水棲生物"
+    ],
+    [
+      "万物の創造のなかで",
+      "創造のなかで"
+    ],
+    [
+      "寛容",
+      "赦し"
+    ],
+    [
+      "これらの性質は女性名詞の名を持ち",
+      "これらの性質は女性形の名を持ち"
+    ],
+    [
+      "優れた方策",
+      "堅実な方策"
+    ],
+    [
+      "あらゆる生きものの種子",
+      "あらゆる存在の種子"
+    ],
+    [
+      "敵を焼き尽くす者",
+      "敵を焦がす者"
+    ],
+    [
+      "関与の言葉でこの関係を表す",
+      "一部を分かち持つという言葉でこの関係を表す"
+    ],
+    [
+      "ここでの意味と解説は表示されたサンスクリットに基づく新たに書かれた文章であり",
+      "ここでの意味と解説は、表示されたサンスクリットに基づいて独自に書かれた英語の文章の日本語訳であり"
+    ],
+    [
+      "本文の散文は新たに書かれたものである",
+      "ここに訳した英語の散文は独自に書かれたものである"
+    ]
+  ],
+  "findings": [
+    "Compared complete metadata and introduction, all42 complete Meaning/Explanation pairs and all3 complete Sources directly with approved English. Clarified English-source provenance; kingship, punishment and gambling as catalogue examples rather than all being human qualities; one portion, not merely some part; sourcehood without an added claim that gods are created objects; truthfulness rather than sincerity; descendants belonging to the whole ancestor list, not only Manus; divine reality rather than fact; Krishna, not Arjuna, as the one to remember; no satiation rather than mere absence of boredom; sustaining rather than merely continuing delight; household priests, not all priests; recitation not necessarily chanting names; enduring not asserted eternal grandeur; known rather than cherished tree identity; exceptional not incomparable animals; agents who reckon, not things reckoned; animals not only beasts; a large not necessarily giant makara; forgiveness not merely tolerance; sound not necessarily excellent policy; and sharing a portion rather than mere involvement. Unqualified beings remain distinct from the explicitly living beings in10.22. English and Sanskrit/IAST unchanged.",
+    "10.1–11 retain renewed highest word, delight in listening and Krishna motive Arjuna welfare; gods AND great sages not knowing origin, with the explicit inability in the English Explanation preserved, and Krishna origin in every way. Unborn, beginningless, great Lord of worlds and release from ALL wrongdoing remain. Every quality in10.4–5 is retained, including patience, truthfulness, pleasure/pain, becoming/passing away, fear/fearlessness, equality, honour/dishonour, ALL from HIM ALONE. Seven sages, four ancient ones and Manus, mind-born/endowed with his being and two alternative traditional groupings remain distinct. True manifestation/yoga knowledge, unwavering yoga and NO DOUBT; source of EVERYTHING; devoted disposition; minds AND lives dedicated; mutual teaching/continuous speech/contentment/delight; loving devotees given buddhi-yoga by Krishna; compassion, dwelling WITHIN and destruction of ignorance by shining knowledge lamp all retained.",
+    "10.12–24 retain every supreme Brahman/abode/purifier/eternal divine Person/primal deity/unborn/pervading title, all sages Narada/Asita/Devala/Vyasa and Krishna own testimony. All words TRUE, neither GODS NOR DANAVAS know manifestation, external inference explicitly cannot fully know his nature, YOU ALONE self-knowledge THROUGH YOURSELF with all five addresses retained. FULL manifestation request versus SELECTIVE chief examples because NO END; continuous contemplation, requested forms, nectar-like words and no satiation; ALL-heart self, beginning/MIDDLE/end. Every class and identity remains: Adityas/Vishnu, lights/radiant sun, Maruts/Marichi, lunar mansions OR stars/moon; Vedas/Sama, gods/Vasava-Indra, senses/MIND, living beings/CONSCIOUSNESS; Rudras/Shankara-SHIVA, yakshas AND rakshasas/KUBERA, Vasus/FIRE, peaked mountains/MERU; HOUSEHOLD priests/BRIHASPATI chief, army commanders/SKANDA, water bodies/OCEAN.",
+    "10.25–34 retain great sages/BHRIGU, utterances/single OM, sacrifices/RECITATION, immovables/HIMALAYA; ALL trees/ASHVATTHA-PIPAL and distinct Chapter15 context, divine sages/NARADA, gandharvas/CHITRARATHA, perfected beings/KAPILA. Horse UCCHAIHSHRAVAS born WITH immortality nectar when gods AND asuras CHURNED OCEAN; lordly elephant AIRAVATA same account; human KING highest political standing. Weapons/thunderbolt, cows/WISH-FULFILLING COW, KANDARPA generative desire qualified7.11, serpents/VASUKI; nagas/ANANTA, water beings/VARUNA, ancestors/ARYAMAN, restrainers/YAMA. Daityas/PRAHLADA with devotee lineage, reckoners/TIME, animals/LION, birds/VINATA SON GARUDA; purifiers/WIND, weapon bearers/RAMA, aquatic creatures/MAKARA with traditional identifications left open, streams/JAHNAVI-GANGA linked JAHNU. Creations beginning/END/MIDDLE, disciplines/SELF KNOWLEDGE, debaters/REASONED truth-seeking discussion; letters/A, compounds/COORDINATE dvandva preserving units, INEXHAUSTIBLE time and ALL-FACING sustainer. Death takes EVERYTHING and beings YET TO ARISE, all seven FEMININE powers fame/prosperity/speech/MEMORY/intelligence/STEADFASTNESS/FORGIVENESS with feminine names and divine personifications.",
+    "10.35–42 retain Sama chants/BRIHAT SAMAN, metres/GAYATRI, months/MARGASHIRSHA, seasons/FLOWER-BEARING SPRING literal. GAMBLING AMONG DECEIVERS remains direct and unsoftened; brilliance, VICTORY, RESOLVE, sattva GOODNESS/STRENGTH/VIGOUR alternatives retained. Vrishnis/VASUDEVA-KRISHNA, Pandavas/DHANANJAYA-ARJUNA, sages/VYASA, inspired poets/USHANAS include BOTH speaker and listener. Discipliners/ROD OF AUTHORITY with PUNISHMENT OR DISCIPLINE, victory seekers/SOUND POLICY, secrets/SILENCE, knowers/KNOWLEDGE retained. ALL beings SEED; NO MOVING OR UNMOVING being can exist WITHOUT HIM, explicit incapacity remains as source states it. NO END to manifestations, ONLY INDICATION not exhaustive list; distinctive splendour/BEAUTY/FORCE in Meaning and splendour/PROSPERITY/vigorous power Explanation retained. AMSHA portion-language without making any example exhaustive, real differences of capacity kept. Final rhetorical detail-question, WHOLE WORLD sustained with SINGLE PORTION, I REMAIN; sustaining presence exceeds example sum and only a portion of POWER, next Chapter11 divine form vision requested.",
+    "All3 complete Sources retain fixed revision/local transcription corrections/Devanagari/generated IAST/no modern upstream translations or commentary/Unlicense, Telang1882 volumeVIII ChapterX public-domain comparison rather than reproduction, and explicit original English translated into Japanese provenance. Shankara AND Vishvanatha10.6 provide DIFFERENT groupings of four ancient ones and Manus, classical readings distinguished and original English prose preserved as source. All4 URLs, exact1–3 and3 citation markers, sourceHash, Sanskrit-source hash, metadata identifiers and verse order unchanged. Corrections applied after full comparison; source comparison fingerprints recorded; source commit and verification remain."
+  ],
+  "nextAction": "Commit source batch, then verify current production build, manuscript/generated assets and scripture/search services."
+}

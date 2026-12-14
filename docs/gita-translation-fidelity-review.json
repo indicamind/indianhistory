@@ -8480,11 +8480,15 @@
   "nextReview": {
     "language": "ja",
     "chapter": 7,
-    "completedRanges": [],
-    "remainingRanges": [
+    "completedRanges": [
       "metadata and introduction",
-      "7.1 through final verse",
+      "7.1–7.30 complete Meaning and Explanation",
       "complete Sources"
+    ],
+    "remainingRanges": [
+      "apply queued corrections",
+      "compare Japanese Chapter 8",
+      "commit and verify correction batch"
     ]
   },
   "validation": {
@@ -8496,7 +8500,7 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "b91709e6fe6a6eaaac3e3e9dcd2e4acb8fd1766e",
+      "sourceCommit": "8959c9c006975fef4856d302e050919e6587dadf",
       "applicationBaseCommit": "dcdb7ba73a5852455340e9957fb48bc776c8a429",
       "applicationSourceFilesMatched": 168,
       "manuscriptFilesSelected": 594,
@@ -8517,7 +8521,7 @@
       "commentaryAssetsPerPackage": 612,
       "packages": 3,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 346,
+      "reviewedFingerprintMatches": 348,
       "articleBlogSearchEditions": 34,
       "problems": [],
       "provesSemanticFidelity": false
@@ -8554,10 +8558,10 @@
       "chapterCases": 2448,
       "verseIdentifiersChecked": 95336,
       "verseLookups": 2448,
-      "searchCases": 4912,
-      "correctionBlockSearches": 2308,
-      "correctionFragmentSearches": 156,
-      "correctionBlocks": 577,
+      "searchCases": 5016,
+      "correctionBlockSearches": 2360,
+      "correctionFragmentSearches": 208,
+      "correctionBlocks": 590,
       "passed": true,
       "method": "actual ScripturesService and ScriptureSearchService from isolated committed application snapshot; all chapter payloads and verse IDs, first-verse links/search, full changed Odia/Sinhala/Japanese verse blocks and every new Japanese correction fragment in all four mode/package combinations",
       "checks": [
@@ -8566,8 +8570,8 @@
         "95,336 Sanskrit/commentary verse identifier comparisons in order",
         "2,448 exact first-verse searches and link/navigation checks",
         "2,448 localized first-verse Meaning searches",
-        "2,308 searches of complete changed Odia/Sinhala/Japanese Meaning/Explanation blocks from authoritative committed diffs",
-        "156 searches of reviewed Japanese Chapters 2–4 correction fragments",
+        "2,360 searches of complete changed Odia/Sinhala/Japanese Meaning/Explanation blocks from authoritative committed diffs",
+        "208 searches of reviewed Japanese Chapters 2–6 correction fragments",
         "draft selection follows current English online dev gate; no translated fallback"
       ],
       "provesSemanticFidelity": false
@@ -8576,16 +8580,16 @@
       "method": "build performed in isolated committed application snapshot; verified Japanese assets remain in the snapshot because the independently changed mainline completeness gate withholds all translated Gita commentary",
       "copiedCommentaryFiles": [],
       "verifiedIsolatedCommentaryFiles": [
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/3.json",
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/4.json"
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/5.json",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/6.json"
       ],
       "verifiedIsolatedCommentarySha256": {
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/3.json": "cd4393af252143346a06f6ee8e1b60228cbcbe74ec54471bb5ed4cfdf7f38165",
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/4.json": "f0a75044e0a36a8457fc6278282e52e727ce261c555e9401922dde8336d9b63c"
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/5.json": "7ec5c14711afdead63143c57c8f6d8678b68b10c93fb01102686600286a9fe50",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/6.json": "149cc736b820e1990342b595b6ccd007072c1dedc163dedad1bc0b153eadbd51"
       },
       "publicationGatePreserved": true,
       "publicationGateState": {
-        "mainlineCommit": "b91709e6fe6a6eaaac3e3e9dcd2e4acb8fd1766e",
+        "mainlineCommit": "8959c9c006975fef4856d302e050919e6587dadf",
         "independentLanguageAdditionCommit": "bc711af67",
         "addedLanguage": "he",
         "addedLanguageGitaManuscripts": 0,
@@ -8647,7 +8651,7 @@
       "applicationBaseCommit": "dcdb7ba73a5852455340e9957fb48bc776c8a429",
       "applicationSourceFilesMatched": 168,
       "committedManuscriptFilesSelected": 594,
-      "reviewedFingerprintMatches": 346,
+      "reviewedFingerprintMatches": 348,
       "independentFilesExcluded": 6187,
       "correctionSearchRecovery": {
         "baseline": "8d280859b",
@@ -8656,7 +8660,7 @@
           "si",
           "ja"
         ],
-        "completeChangedMeaningExplanationBlocks": 577,
+        "completeChangedMeaningExplanationBlocks": 590,
         "method": "all complete changed Meaning/Explanation blocks in the committed Odia and Sinhala editions and all reviewed Japanese chapters; compare manuscripts against the original fidelity baseline; source/package equality is separately required"
       },
       "semanticReviewReplacedByAutomation": false
@@ -8668,7 +8672,7 @@
     "reviewedVersePairs": 13599,
     "remainingVersePairs": 9534
   },
-  "validationStatus": "New Japanese Chapters 5–6 correction batch awaits fresh checks and complete website/offline build. Validation results describe the previous 346-manuscript verified checkpoint.",
+  "validationStatus": "All 18 chapters in each of 19 completed editions, plus Japanese Chapters 1–6, have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 348-manuscript checkpoint. The remaining 246 manuscripts across 14 editions remain in scope, starting with Japanese Chapter 7. The isolated application snapshot excludes independent application/content changes. Independent mainline commit bc711af67 added Hebrew without Gita manuscripts; the current shared gate therefore publishes English commentary and withholds translated chapters, and this checkpoint preserves that gate without restoring withdrawn assets. Structural and runtime checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

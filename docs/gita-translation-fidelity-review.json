@@ -85,15 +85,37 @@
         "it",
         "ms",
         "sw",
-        "fil"
+        "fil",
+        "he"
       ],
-      "expectedManuscripts": 594,
-      "expectedVersePairs": 23133
+      "expectedManuscripts": 612,
+      "expectedVersePairs": 23834
     },
-    "manuscriptsChecked": 594,
-    "versePairsChecked": 23133,
+    "requiredManuscripts": 612,
+    "manuscriptsChecked": 595,
+    "versePairsChecked": 23180,
+    "missingManuscripts": [
+      "content/translations/he/articles/bhagavad-gita-chapter-02.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-03.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-04.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-05.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-06.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-07.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-08.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-09.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-10.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-11.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-12.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-13.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-14.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-15.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-16.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-17.md",
+      "content/translations/he/articles/bhagavad-gita-chapter-18.md"
+    ],
     "problems": [],
-    "method": "translationProblems and compileCommentary against all current approved English chapters and original Sanskrit chapter records; performed in isolated committed application snapshot"
+    "complete": false,
+    "method": "translationProblems and compileCommentary on all595 existing translation manuscripts; all17 absent manuscripts are Hebrew Chapters2–18; all current approved English chapters and original Sanskrit checked in complete current-application archive. Missing chapters are not treated as completed."
   },
   "reviewed": [
     {
@@ -8509,55 +8531,151 @@
   "nextReview": {
     "language": "he",
     "chapter": 2,
-    "completedRanges": [],
+    "completedRanges": [
+      "metadata and both introductions drafted and compared",
+      "2.1–2.21 complete Meaning and Explanation drafted and compared"
+    ],
     "remainingRanges": [
-      "author full Hebrew metadata and introduction from approved English",
-      "author and compare all 72 complete Meaning and Explanation pairs",
-      "translate and compare complete Sources",
-      "commit and verify correction batch"
-    ]
+      "2.22–2.72 full Meaning and Explanation",
+      "complete Sources",
+      "final full-file editorial comparison and sourceHash",
+      "commit complete Hebrew manuscript, then verify"
+    ],
+    "draftFile": ".codex-tmp/he-chapter-02.md",
+    "progressFile": ".codex-tmp/he-2-authoring-progress.json"
   },
   "validation": {
     "translationCheck": {
       "command": "npm run check-translations",
       "result": "passed",
-      "scope": "all 33 in-scope translation languages; completeness only; 0 English previews"
+      "scope": "all34 configured translation languages,0 English article/blog previews; missing scripture translations are explicitly reported and remain gated; this does not mean the Hebrew Gita edition is complete"
     },
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "8959c9c006975fef4856d302e050919e6587dadf",
-      "applicationBaseCommit": "dcdb7ba73a5852455340e9957fb48bc776c8a429",
-      "applicationSourceFilesMatched": 168,
-      "manuscriptFilesSelected": 594,
-      "method": "isolated git archive at applicationBaseCommit, refreshed with all 594 committed in-scope Gita translation manuscripts and fidelity documentation from sourceCommit; independent application and non-Gita content changes excluded",
+      "sourceCommit": "7f7632fe852fb1562521c81efb1423d8d216ba28",
+      "method": "complete isolated git archive of the current application and committed content, including Hebrew configuration and fresh Chapter 1; excludes all uncommitted workspace changes",
+      "translationLanguageCount": 34,
+      "coversExpandedHebrewScope": true,
       "includes": [
         "required Firestore snapshots",
-        "website production build",
-        "all-language offline extension",
+        "current website production build",
+        "offline extension in35 editions including English",
         "offline ZIP"
       ],
-      "warnings": "Existing bundle and component stylesheet budget warnings remain.",
-      "translationLanguageCount": 33,
-      "coversExpandedHebrewScope": false
+      "warnings": "Existing bundle and stylesheet budget warnings remain."
     },
     "generatedAssetComparison": {
-      "command": "node .codex-tmp/gita-checkpoint-assets.cjs",
+      "command": "node .codex-tmp/hebrew-checkpoint-assets.cjs",
       "result": "passed",
-      "manuscriptsChecked": 594,
-      "versePairsChecked": 23133,
-      "commentaryAssetsPerPackage": 612,
+      "manuscriptsChecked": 595,
+      "versePairsChecked": 23180,
+      "requiredManuscripts": 612,
+      "missingManuscripts": [
+        {
+          "language": "he",
+          "chapter": 2
+        },
+        {
+          "language": "he",
+          "chapter": 3
+        },
+        {
+          "language": "he",
+          "chapter": 4
+        },
+        {
+          "language": "he",
+          "chapter": 5
+        },
+        {
+          "language": "he",
+          "chapter": 6
+        },
+        {
+          "language": "he",
+          "chapter": 7
+        },
+        {
+          "language": "he",
+          "chapter": 8
+        },
+        {
+          "language": "he",
+          "chapter": 9
+        },
+        {
+          "language": "he",
+          "chapter": 10
+        },
+        {
+          "language": "he",
+          "chapter": 11
+        },
+        {
+          "language": "he",
+          "chapter": 12
+        },
+        {
+          "language": "he",
+          "chapter": 13
+        },
+        {
+          "language": "he",
+          "chapter": 14
+        },
+        {
+          "language": "he",
+          "chapter": 15
+        },
+        {
+          "language": "he",
+          "chapter": 16
+        },
+        {
+          "language": "he",
+          "chapter": 17
+        },
+        {
+          "language": "he",
+          "chapter": 18
+        }
+      ],
+      "localizedCommentaryChapters": [
+        1
+      ],
+      "englishCommentaryChapters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "commentaryAssetsPerPackage": 52,
       "packages": 3,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 348,
-      "articleBlogSearchEditions": 34,
+      "reviewedFingerprintMatches": 349,
+      "articleBlogSearchEditions": 35,
       "problems": [],
       "provesSemanticFidelity": false
     },
     "unitTests": {
       "command": "npm test",
       "result": "passed",
-      "tests": 299,
+      "tests": 302,
       "failures": 0
     },
     "sourcePreservation": {
@@ -8567,10 +8685,10 @@
       "originalSanskritChanged": false
     },
     "offlineZip": {
-      "command": "python3 .codex-tmp/gita-checkpoint-zip.py",
+      "command": "python3 .codex-tmp/hebrew-checkpoint-zip.py",
       "result": "passed",
-      "filesCompared": 4839,
-      "commentaryEditions": 612,
+      "filesCompared": 4418,
+      "commentaryEditions": 52,
       "draftsExcluded": true,
       "outboundSourceNavigationDisabled": true,
       "toolbarEntryAndNormalNewTabPreserved": true
@@ -8580,49 +8698,113 @@
       "result": "passed"
     },
     "runtimeServices": {
-      "command": "node .codex-tmp/gita-checkpoint-services.cjs",
+      "command": "node .codex-tmp/hebrew-checkpoint-services.cjs",
       "result": "passed",
-      "languageModePackageConfigurations": 136,
-      "chapterCases": 2448,
-      "verseIdentifiersChecked": 95336,
-      "verseLookups": 2448,
-      "searchCases": 5016,
-      "correctionBlockSearches": 2360,
-      "correctionFragmentSearches": 208,
-      "correctionBlocks": 590,
+      "languageModePackageConfigurations": 140,
+      "chapterCases": 2520,
+      "verseIdentifiersChecked": 98140,
+      "verseLookups": 2520,
+      "searchCases": 584,
+      "commentaryChapterCases": 208,
+      "withheldChapterCases": 2312,
+      "hebrewFullBlockSearches": 376,
       "passed": true,
-      "method": "actual ScripturesService and ScriptureSearchService from isolated committed application snapshot; all chapter payloads and verse IDs, first-verse links/search, full changed Odia/Sinhala/Japanese verse blocks and every new Japanese correction fragment in all four mode/package combinations",
+      "method": "actual current committed ScripturesService and ScriptureSearchService; English plus all34 translations in normal/dev and website/offline modes; full47 Hebrew Meaning and Explanation paragraphs searched in all4 combinations; missing Hebrew Chapters2–18 keep every localized counterpart withheld with no English fallback",
       "checks": [
-        "all 34 in-scope languages in normal/dev modes and web/offline packages",
-        "all 18 full chapter payloads exactly match localized generated assets in every configuration",
-        "95,336 Sanskrit/commentary verse identifier comparisons in order",
-        "2,448 exact first-verse searches and link/navigation checks",
-        "2,448 localized first-verse Meaning searches",
-        "2,360 searches of complete changed Odia/Sinhala/Japanese Meaning/Explanation blocks from authoritative committed diffs",
-        "208 searches of reviewed Japanese Chapters 2–6 correction fragments",
-        "draft selection follows current English online dev gate; no translated fallback"
+        "all35 editions in normal/dev modes and web/offline packages",
+        "all18 Sanskrit chapters and ordered verse identifiers in every configuration",
+        "all English chapter payloads and Chapter1 in all34 translations match generated assets",
+        "every unavailable localized Chapters2–18 payload remains absent, with no English commentary fallback",
+        "all47 Hebrew Meaning and Explanation blocks searched separately in all4 mode/package configurations",
+        "first-verse reference searches and navigation in all2520 chapter cases"
       ],
       "provesSemanticFidelity": false
     },
     "buildDiffAudit": {
-      "method": "build performed in isolated committed application snapshot; verified Japanese assets remain in the snapshot because the independently changed mainline completeness gate withholds all translated Gita commentary",
+      "method": "Complete isolated git archive of current committed application; all595 existing Gita manuscripts checked. Generated artifacts remain in the isolated snapshot; no unrelated workspace changes or generated files copied into the mainline.",
+      "verificationDirectory": ".codex-tmp/hebrew-checkpoint",
       "copiedCommentaryFiles": [],
       "verifiedIsolatedCommentaryFiles": [
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/5.json",
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/6.json"
+        "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/1.json"
       ],
       "verifiedIsolatedCommentarySha256": {
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/5.json": "7ec5c14711afdead63143c57c8f6d8678b68b10c93fb01102686600286a9fe50",
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/6.json": "149cc736b820e1990342b595b6ccd007072c1dedc163dedad1bc0b153eadbd51"
+        "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/1.json": "5256a0c5d169882286c5803ec0b6ff8e6df21f86d60b1d7b8163ad16f7dbc7b7",
+        "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/1.json": "50d6ff409170d404bd2305d1ab1e404c783bfa25e8cb18db3ba6864421bb3055",
+        "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/1.json": "745e917832c77c16a014d5671ef3c8a48f2e9e8431c549ba2646c7c710b82efd",
+        "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/1.json": "77666d49108b68fafb7eb3daa19e86c32425f8a5cc810d50fe5b3e0e79ae3cf2",
+        "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/1.json": "52630ca673f87983c74d0bc6280fd4ab920c4f3d5c2fc21fa74ef3b7bfaabc7c",
+        "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/1.json": "fa6631eb57f84177075c9e059886bb83b23b7af2c38fd70f12b014662d0146bc",
+        "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/1.json": "11d244fa711b3edd1bbc6131bf2653ac778016fb1cfaaee548a7f28226c63707",
+        "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/1.json": "985caa7ba9b13c7fe9f5ecadaefc58f92411b05f34e0a50af15267ef344f7079",
+        "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/1.json": "b2112183e5ae350b8fc0e4066d9a41339c2487ee14311ff2b2e8f96576ec370e",
+        "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/1.json": "a5f4b61f73a3ab700c3d372a3580bc7e9cdde770e7beb171ee1ead70fe984a32",
+        "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/1.json": "7653a461868bf215fdd3d4de874969cf4e053073a9527af07952d05ea1171915",
+        "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/1.json": "a43092d71ab3063c29242070623c5975d2fa643e022d9d6d5eea10d26515fd40",
+        "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/1.json": "32d152cb3c5a5fa8f732293892465c5858c4b3e1d48ee57badcd535ceba64dce",
+        "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/1.json": "80410d8d9d94569c4ccbb078a95ac3981e288323251ff071c4213b4330d7912f",
+        "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/1.json": "1bafd9773383e8830a2c8de587b85e12a2df007ca2664ed55e7afc6a232408f2",
+        "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/1.json": "e1d5141cd2732f2fa40e16b765f8f7bfc8488736af3e42dc5df99c67f576fed4",
+        "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/1.json": "93df53f67f0a72eba1e54bcec7b0821d56ee1635a4b9ac61b407a0e702fd902c",
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/1.json": "09627efc85f4ebd68cf5ff4b1e4f3906db492f7fd5817fd5ba526fbd53fd1089",
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/1.json": "f0f4be02920ded9bc8df25f7cb527089293ef3b9f344d8a93f8c8aad4efc2e1b",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/1.json": "27ddae6a3684131bbc38497316bd962a44a153a83fef036d29756068957de3d0",
+        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/1.json": "04cd5fa3058cbec64396343e33302e59206646ee80957308a8090a82c56473ce",
+        "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/1.json": "bf9c79b08cb67d07af355a7430905926380bbe25d4ca24dde59cdb7e3c099763",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/1.json": "5e3b153721fda5cdc7a0955af76763092fbbc722db0ac678081c20e68dea3e54",
+        "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/1.json": "3e4e2cd8cc4e816ad5caca4e5d26cdee26e1208684ca69c1d5b2ce9261ae4c22",
+        "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/1.json": "e5d2e57b4e268d860f2faf2acd33e994b967f8fb1418ba355217dbefa6212a28",
+        "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/1.json": "e4acb21ac3ea670943c691acfc63cee4e62a65fa21d4538ccdaab977f7fb8be5",
+        "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/1.json": "3c4634669f86fc51401bca91ac1a0d17507ef278b7741b8fdd02db499fa6e631",
+        "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/1.json": "2a47a5657df0d827b1871b320e86f8add82890cd7de508c5eee70af8f9033e93",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/1.json": "52a25161f1988ee462a3250b79b026293e5f47c5d082bfce0e2194e2fe7b23b0",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/1.json": "455f3d065496c583e6407978688997d98a468862e50c2b44af6626859ddc5025",
+        "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/1.json": "fe8e360cc48153a8c8ba3ba7b9af7706cacaf4f780ef98e31d634d2eeefc8e3d",
+        "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/1.json": "c84a7ad96c0d7284788385b05408f07d18785abcfc0d54e5c04fa20cef0cefda",
+        "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/1.json": "a08e4e12089ee203b114debbed2f3d17acd63cf3acbae998475fc943d28d2569",
+        "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/1.json": "740985b0f86bd0669f8bbda58f875dcdbaa10d901327d4c4f75a372462aa6db9",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/1.json": "1e06c76d60b26847f80b007d0140e0fb9e29e3dab124b008610d1013e26f4ee3"
       },
       "publicationGatePreserved": true,
       "publicationGateState": {
-        "mainlineCommit": "8959c9c006975fef4856d302e050919e6587dadf",
-        "independentLanguageAdditionCommit": "bc711af67",
-        "addedLanguage": "he",
-        "addedLanguageGitaManuscripts": 0,
-        "localizedCommentaryChapters": [],
-        "englishCommentaryChapters": [
+        "mainlineCommittedLocalizedChapters": [],
+        "isolatedVerifiedLocalizedChapters": [
+          1
+        ],
+        "isolatedEnglishCommentaryChapters": [
           1,
           2,
           3,
@@ -8642,12 +8824,30 @@
           17,
           18
         ],
-        "withheldLocalizedAssetsRestored": false
+        "hebrewManuscripts": 1,
+        "missingHebrewChapters": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18
+        ],
+        "unavailableLocalizedChaptersRemainWithheld": true,
+        "mainlineGeneratedAssetsRestored": false
       },
-      "independentApplicationCommitsExcluded": true,
-      "uncommittedReaderLayoutChangesExcluded": true,
-      "otherWorkspaceChangesIncluded": false,
-      "snapshotAndFontChurnIncluded": false
+      "otherWorkspaceChangesIncluded": false
     },
     "readerLayout": {
       "result": "passed",
@@ -8672,9 +8872,51 @@
         "src/app/pages/scriptures/scriptures.component.html": "56facac9c73c7eef9bf4cd35e7efaf3a04783e0c127c1e5e6fd01eac7bd676d7",
         "src/app/pages/scriptures/scriptures.component.css": "24b0cd3a2bb23be051da06c7a719597d2f3a77fc37640dee7e91788f7693afc4"
       },
-      "scope": "Historical layout verification; source fingerprints match the isolated application snapshot at the recorded applicationBaseCommit. Later independent application commits and worktree changes are outside this validation."
+      "scope": "Historical layout verification; source fingerprints match the isolated application snapshot at the recorded applicationBaseCommit. Later independent application commits and worktree changes are outside this validation.",
+      "historical": true,
+      "appliesToCurrentApplicationSnapshot": false
     },
-    "verificationWorkspaceRestoration": {
+    "hebrewBatch": {
+      "chapters": [
+        1
+      ],
+      "result": "passed",
+      "sourceCommit": "7f7632fe852fb1562521c81efb1423d8d216ba28",
+      "authoredDirectlyFromApprovedEnglish": true,
+      "versePairs": 47,
+      "completeMeaningExplanationParagraphs": 94,
+      "sourceHashAndSanskritHashMatched": true,
+      "referenceLinksAndCitationsPreserved": true,
+      "wholeHebrewEditionComplete": false,
+      "remainingChapters": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
+    },
+    "previous33LanguageCheckpoint": {
+      "commit": "3f3bc0b1d8eb4b99660ccd53c46ef54ae8d6d64e",
+      "reviewedManuscripts": 348,
+      "reviewedVersePairs": 13599,
+      "translationLanguageCount": 33,
+      "result": "passed",
+      "applicationBaseCommit": "dcdb7ba73a5852455340e9957fb48bc776c8a429"
+    },
+    "historicalVerificationWorkspaceRestoration": {
       "reason": "Temporary verification directory disappeared during concurrent repository work; committed source reviews remained intact.",
       "applicationBaseCommit": "dcdb7ba73a5852455340e9957fb48bc776c8a429",
       "applicationSourceFilesMatched": 168,
@@ -8692,13 +8934,6 @@
         "method": "all complete changed Meaning/Explanation blocks in the committed Odia and Sinhala editions and all reviewed Japanese chapters; compare manuscripts against the original fidelity baseline; source/package equality is separately required"
       },
       "semanticReviewReplacedByAutomation": false
-    },
-    "hebrewBatch": {
-      "chapters": [
-        1
-      ],
-      "result": "awaiting checks after source commit",
-      "scope": "fresh Hebrew Chapter 1; previous full build and runtime checks cover the original 33 translations only"
     }
   },
   "completion": {
@@ -8707,7 +8942,7 @@
     "reviewedVersePairs": 13646,
     "remainingVersePairs": 10188
   },
-  "validationStatus": "Scope expanded at the user's request to include all 18 fresh Hebrew translations: 612 manuscripts and 23,834 verse pairs across 34 languages. Source comparison covers 349 manuscripts and 13,646 pairs, including fresh Hebrew Chapter 1. The Hebrew batch awaits checks after its source commit. The preceding 348-manuscript checkpoint passed all recorded checks in the original 33-translation application snapshot; those checks do not cover the new Hebrew scope. Seventeen Hebrew chapters still require authorship. Japanese Chapters 7–8 have full comparison queues but are not counted until corrections are applied. Structural/runtime checks do not prove semantic fidelity.",
+  "validationStatus": "The expanded goal covers all 18 chapters in 34 translations, including Hebrew authored fresh from approved English: 612 required manuscripts and 23,834 verse pairs. Complete prose comparison covers 349 manuscripts and 13,646 verse pairs, with 263 manuscripts and 10,188 pairs remaining across 15 unfinished editions. Fresh Hebrew Chapter 1 passed current-application integrity checks, 302 unit tests, the full production/offline build, all-package asset and ZIP comparisons and 584 localized search checks. All 349 reviewed source fingerprints match. Of 612 required translations, 595 currently exist and 17 Hebrew Chapters 2–18 are still missing; structural completeness is explicitly false. The current isolated build opens Chapter 1 through the existing shared gate and withholds localized Chapters 2–18 with no English fallback. Hebrew Chapter 2 has a partial draft through 2.21 and is not counted. Japanese Chapters 7–8 comparison queues also remain uncounted until corrections. Structural and runtime success do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

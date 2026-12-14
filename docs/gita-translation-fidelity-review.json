@@ -2735,6 +2735,32 @@
       ]
     },
     {
+      "language": "he",
+      "chapter": 3,
+      "versePairs": 43,
+      "coverage": "fresh complete translation and full prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-03.md",
+      "translationSha256": "fc538a4c48e22708272a5159338850ba56528bee1ffd909be61d8de2769c2111",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Authored Hebrew fresh directly from approved English, then compared complete metadata, both introductions, ALL43 complete Meaning/Explanation pairs and BOTH full Sources. No translation API/browser service or existing Hebrew manuscript. Title actionCANNOTSIMPLYABANDON, excerpt all43 actionofferingRESPONSIBILITYdesire, intro Arjuna understandinghigherWHYBATTLE, actioninevitability GODS/sacrifice LEADERexample OWNDUTY DESIREANGER ENEMIES knowledgeobscure mustovercome intact. English rendering and explanation source provenance explicit.",
+        "3.1–13: Janardana/Keshava Krishnaaddress, Arjuna IFUNDERSTANDINGSUPERIOR WHY dreadfulWAR againstRELATIVES/TEACHERS, assumesknowledgepraise=renounceaction.3.2 BOTH APPARENTLYMIXED andSEEMCONFUSE qualifiers, COMPETING notassertedCONTRADICTORY instructions; decisiveONECOURSE shreyasultimatebenefit2.7.3TWOSETTLEDCOMMITMENTS nishtha enduringpractice knowledgeDISCERNING/actionYOGINS notsameimmediatepracticeeveryone;4NOFREEDOM merelyNOTBEGIN NORPERFECTION merelyRENUNCIATION nai shkarmya andbindingeffects notoutercessationsufficient;5NOONEEVENMOMENTNOACT natureGUNAS born compel WITHOUTFULLINDEPENDENCE allmovementPERCEPTIONBREATH mentalactivity notmerelywork;6ORGANSRESTRAIN MENTALSENSEOBJECTRECALL FALSECONDUCT/HYPOCRISY division condemned;7MENTALSENSECONTROL ACTIVEORGANS UNATTACHED SUPERIOR, notexternalrestraintonly;8OWNPRESCRIBED/OBLIGATORY ACTIONBETTERINACTION BODYMAINTENANCE itselfrequiresact;9EXCEPTSACRIFICE ACTIONBINDSWORLD DOFORSACRIFICE unattached;10PRAJAPATICREATESBEINGSWITHSACRIFICE FUTUREFLOURISH promise notimperative, desiredTHINGS yielded;11HUMANFEEDGODS GODSFEEDHUMAN reciprocal HIGHESTGOOD explicitrelationshipbetweenWORSHIPPERSANDGODS notgenericmutualaid;12GODSGIFTS NORETURN OFFERING THIEF oweddivinegivers notmerelyungrateful;13GOOD EATREMAINS RELEASEFAULTS/SINS cookSELFALONE EATSIN purificationdirect.",
+        "3.14–26: beingsARISE/LIVEFOOD FOODRAIN RAINSACRIFICE SACRIFICEACTION allcausalclaims literal notmodernised.15ACTIONBRAHMAN IMPERISHABLEsource ALLPERVADINGBRAHMAN continuallysacrifice; BRAHMANCANsacredutterance/REVELATION ORSUPREMEREALITY commonlyVEDA specificallysequence qualified.16NONFOLLOWCYCLE WRONG SENSEDELIGHTONLY LIVEINVAIN sinfulnonparticipationcon demned.17SELFDELIGHT SELFSATISFIED SELFALONECONTENT NOTHINGMUSTDO notnothingcanbedo ne;18ACTOROMIT NOPERSONALGAIN NOOTHERBEING neededPRIVATEPURPOSE fulfilledstate;19ALWAYSDO OUGHT UNATTACHED HIGHESTATTAINMENT;20JANAKA/ROYALSAGES actionITSELFPERFECTION worldholdingINVIEW AIM notalreadyachieved, lokasangraha prescribedDUTIES othersorder;21LEADERexample WORLDSTANDARDFOLLOW evenNOFORMALTEACHING public imitationeffortHONOUR;22KRISHNANOTHINGMUSTDO THREEWORLDS nothingUNATTAINEDNEED YETACT;23IFEVERNO TIRELESSACTION everyoneIMITATES responsibilityvisibleTEACHER notpersonalneed=noaction;24IFNOACT WORLDSRUIN MdisorderHARM versus EINTERMIXTUREDESTROYCREATURES exactvariants, Chapter1socialfamilybreakdown echo;25IGNORANT ATTACHEDACT WISE UNATTACHEDACT wishingworldholdTOGETHER bothcontinuedaction;26WISE NOTUNSETTLE ACTIONATTACHED encourageTHEIRACTIONS throughOWNDISCIPLINE preservationcommitment.",
+        "3.27–35: ALLACTION NATUREGUNAS EGOdeceived IALONEDOER exclusiveM versusE IAMDOER retained, aha mkara senseI agencyclaimMISTAKE notmereSELFISHNESS.28KNOWER distinctionsGUNASANDACTIONS GUNASOPERATEUPONGUNAS SENSESOBJECTS naturefield noSELFactionattachment;29WHOLEKNOWER NOTDISTURB PARTKNOWERS attachedgun aactions repeats26.30ALLACTIONS SURRENDERKRISHNA MINDSELF NOEXPECTATION POSSESSIVENESS AGITATIONFEVER FIGHT literal conditions allpreserved.31CONTINUALLY FOLLOW TEACHING TRUST andNORESENTFULFAULTFINDING liberationACTIONBONDS tiedpracticeacceptanceincludingSURRENDERTOHIM.32FAULTFINDERS NOTFOLLOW DELUDEDALLKNOWLEDGE LACKDISCERNMENT RUIN unsoftenedcondemnation.33EVENKNOWER followsOWNNATURE allbeingsnature WHATFORCEFULSUPPRESSION yet34commandsresistBOTHATTRACTIONAVERSION allsensesobjects relations, presenceNOTsubmission ENEMIESOBSTACLES.35OWNIMPERFECTDHARMA ABOVEOTHERWELLDONE DEATHOWNBETTER OTHERDANGEROUS notmerefrightening, explicitArjunaKSHATRIYAFIGHT.",
+        "3.36–43: WHYWRONGDOING EVENUNWILLING ASIFCOMPELLEDFORCE qualifier retained INTENTIONPERFORMANCEgap;37DESIREANDANGER RAJASPASSIONBORN CONSUMING DEEPLYHARMFUL ENEMY inside, frustrationCANanger notautomaticallfrustration.38ALLSMOKEFIRE DUSTMIRROR EMBRYOM EMBRANE coveredNOTABSENTcapacity KNOWLEDGEnext, no wombsubstitution.39CONST ANTENEMY DESIREDIFFICULTSATISFY FIREburn knowledgeCOVERS, feedingFIRECAN increasefuel qualifier notalways.40ALLSENSESMINDUNDERSTANDING desireDWELLINGS coversKNOWLEDGE embodiedDELUSION.41FIRSTSENSECONTROL overcomeM DESTROYDESIRE E sinfulharmful destroyBOTHjnanaknowledge/vijnanaREALISEDUNDERSTANDING translatedexperiential notmereinformation.42SENSES<MIND<UNDERSTANDING<SELF exacthierarchy.43SELFBEYONDUNDERSTANDING STEADYSELF THROUGHSELF BOTHatmanreferents normativeCOMMAND notprediction, MOVERCOME E KILLDESIRE sourcevariant preserved. BOTHfullSources originalEnglishauthorship/TelangNOTreproduction1882VIII III/pinnedSanskrit hash/Unlicense/IASTfromDevanagari/localcorrections/no importedmodernupstreamcommentary allURLs andcitationmarkers intact."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -8557,18 +8583,14 @@
   ],
   "nextReview": {
     "language": "he",
-    "chapter": 3,
-    "completedRanges": [
-      "complete metadata and both introductions",
-      "all43 complete Meaning and Explanation pairs",
-      "both complete Sources"
-    ],
+    "chapter": 4,
+    "completedRanges": [],
     "remainingRanges": [
-      "assemble full manuscript with sourceHash",
-      "commit full manuscript, then verify"
-    ],
-    "draftFile": ".codex-tmp/he-chapter-03.md",
-    "progressFile": ".codex-tmp/he-3-authoring-progress.json"
+      "author complete metadata and both introductions",
+      "author and compare all42 complete Meaning and Explanation pairs",
+      "translate and compare complete Sources",
+      "commit complete manuscript, then verify"
+    ]
   },
   "validation": {
     "translationCheck": {
@@ -8972,35 +8994,11 @@
     },
     "hebrewBatch": {
       "chapters": [
-        1,
-        2
+        3
       ],
-      "result": "passed",
-      "sourceCommit": "b34ca6d66529626b408c0e0cb96ffe1c89651569",
-      "authoredDirectlyFromApprovedEnglish": true,
-      "versePairs": 119,
-      "completeMeaningExplanationParagraphs": 238,
-      "sourceHashAndSanskritHashMatched": true,
-      "referenceLinksAndCitationsPreserved": true,
-      "wholeHebrewEditionComplete": false,
-      "remainingChapters": [
-        3,
-        4,
-        5,
-        6,
-        7,
-        8,
-        9,
-        10,
-        11,
-        12,
-        13,
-        14,
-        15,
-        16,
-        17,
-        18
-      ]
+      "result": "awaiting checks after source commit",
+      "versePairs": 43,
+      "scope": "fresh complete Hebrew Chapter 3; preceding full checks cover Hebrew Chapters1–2 and all596 then-existing Gita manuscripts"
     },
     "previous33LanguageCheckpoint": {
       "commit": "3f3bc0b1d8eb4b99660ccd53c46ef54ae8d6d64e",
@@ -9031,12 +9029,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 350,
-    "remainingManuscripts": 262,
-    "reviewedVersePairs": 13718,
-    "remainingVersePairs": 10116
+    "reviewedManuscripts": 351,
+    "remainingManuscripts": 261,
+    "reviewedVersePairs": 13761,
+    "remainingVersePairs": 10073
   },
-  "validationStatus": "The expanded goal covers all 18 chapters in 34 translations, including Hebrew authored fresh from approved English: 612 required manuscripts and 23,834 verse pairs. Complete prose comparison covers 350 manuscripts and 13,718 verse pairs, with 262 manuscripts and 10,116 pairs remaining across 15 unfinished editions. Hebrew Chapters 1–2 passed integrity checks, 302 unit tests, the full production/offline build, all-package asset and ZIP comparisons and 1,296 localized search checks. All 350 reviewed source fingerprints match. Of 612 required translations, 596 exist and 16 Hebrew manuscripts are still missing; structural completeness is false. The isolated build opens Chapters 1–2 through the existing shared gate; remaining localized chapters stay withheld with no English fallback. Unapplied Japanese Chapters 7–8 comparison queues and unpublished Hebrew drafts are not counted. Structural and runtime success do not prove semantic fidelity.",
+  "validationStatus": "Fresh Hebrew Chapter 3 is fully authored and compared, bringing review coverage to 351 of 612 manuscripts and 13,761 verse pairs. Its verification awaits the source commit. The validation results below describe the previous verified 350-manuscript checkpoint, including Hebrew Chapters 1–2. Hebrew Chapters 4–18 still require fresh authorship. English and Sanskrit are unchanged; the goal remains all 18 chapters in all 34 translations. Structural and runtime checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -9153,10 +9151,10 @@
   "hebrewEdition": {
     "authoredChapters": [
       1,
-      2
+      2,
+      3
     ],
     "remainingChapters": [
-      3,
       4,
       5,
       6,

@@ -9136,7 +9136,18 @@
           "capturedInputSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
           "verifiedOptimizedOutputSha256": "a72f73233114073a0c80c161604b2da77b00f9a44a526fbf59360639043c2289"
         }
-      }
+      },
+      "laterConcurrentEditsExcluded": {
+        "src/app/pages/scriptures/scriptures.component.css": {
+          "verifiedInputSha256": "24760e2b7bc285d515991e1e8ce42e100f614dc4b618f1dee752ce883878aa6b",
+          "observedLaterWorkingSha256": "c97caec285b0159ee76fe38672c6ffe028081dccdee0232f7b04e3b588a44689"
+        },
+        "src/app/pages/scriptures/scriptures.component.ts": {
+          "verifiedInputSha256": "2695a2acb3fe959b2e2404e48f960f45f2f4fb431e2536944d5a94706eebd350",
+          "observedLaterWorkingSha256": "1719f5e3c5644649333d2830459100f1b97482c684e6ba2e32bf9eb4cff719c5"
+        }
+      },
+      "laterConcurrentEditsScope": "Library card grid/layout and category ordering changed after captured build. These later independent working edits are outside this verification snapshot and are not committed by the Gita task. Gita manuscript content, generated payloads, ScripturesService and ScriptureSearchService remain verified against the captured inputs."
     },
     "unitTests": {
       "command": "npm test",
@@ -9891,7 +9902,7 @@
     "reviewedVersePairs": 14088,
     "remainingVersePairs": 9746
   },
-  "validationStatus": "Hebrew Chapters11–12 committed first and verified against SHA-captured current application inputs: 305 unit tests, translation checks, full website/offline build,606-manuscript audit, all426 published Gita commentary payloads,5616 searches and byte-exact4806-file ZIP. Local reader4301 serves both complete new payloads. Semantic comparisons cover360/612 manuscripts and14088/23834 verse pairs;252 manuscripts/9746 pairs remain. Hebrew1–12 authored and verified;13–18 incomplete. Hebrew13 partial draft and full paragraph comparison through13.10, still incomplete and uncounted. Concurrent application/scripture changes are preserved and not committed by this task. English and original Sanskrit unchanged. Automated checks do not prove semantic fidelity.",
+  "validationStatus": "Hebrew Chapters11–12 committed first and verified against SHA-captured current application inputs: 305 unit tests, translation checks, full website/offline build,606-manuscript audit, all426 published Gita commentary payloads,5616 searches and byte-exact4806-file ZIP. Local reader4301 serves both complete new payloads. Semantic comparisons cover360/612 manuscripts and14088/23834 verse pairs;252 manuscripts/9746 pairs remain. Hebrew1–12 authored and verified;13–18 incomplete. Hebrew13 partial draft and full paragraph comparison through13.10, still incomplete and uncounted. Concurrent application/scripture changes are preserved and not committed by this task. English and original Sanskrit unchanged. Automated checks do not prove semantic fidelity. Later concurrent library card layout/category-ordering edits are excluded from this captured build; they do not change the reviewed Gita manuscripts or payloads.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

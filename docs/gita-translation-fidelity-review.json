@@ -92,14 +92,12 @@
       "expectedVersePairs": 23834
     },
     "requiredManuscripts": 612,
-    "manuscriptsChecked": 611,
-    "versePairsChecked": 23756,
-    "missingManuscripts": [
-      "content/translations/he/articles/bhagavad-gita-chapter-18.md"
-    ],
+    "manuscriptsChecked": 612,
+    "versePairsChecked": 23834,
+    "missingManuscripts": [],
     "problems": [],
-    "complete": false,
-    "method": "translationProblems and compileCommentary against all611 existing Gita translations, approved English and original Sanskrit. Hebrew18 remains missing as a final manuscript; its partial draft is outside publication inputs."
+    "complete": true,
+    "method": "translationProblems and compileCommentary against all612 Gita translations, approved English and original Sanskrit. Complete structural coverage does not establish semantic fidelity of the246 outstanding manuscripts."
   },
   "reviewed": [
     {
@@ -9022,11 +9020,14 @@
   "nextReview": {
     "language": "ja",
     "chapter": 7,
-    "completedRanges": [],
+    "queueFile": "docs/gita-fidelity-queues/ja-07.json",
+    "completedRanges": [
+      "fresh full comparison of metadata, introduction, all30 complete Meaning/Explanation pairs and both complete Sources",
+      "29 precise correction operations reconstructed and bound to English/current translation/expected corrected translation fingerprints"
+    ],
     "remainingRanges": [
-      "re-read complete approved English and Japanese Chapter7",
-      "reconstruct lost corrections from direct comparison",
-      "apply corrections and bind full comparison fingerprints",
+      "apply queued corrections to unchanged source",
+      "record corrected full-comparison fingerprints",
       "commit source then verify"
     ],
     "countedAsReviewed": false
@@ -9040,8 +9041,8 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
-      "method": "Isolated complete committed-source archive; no working input overlays. Current application intentionally excludes the Chrome extension after independent commit bbd6da0c5e.",
+      "sourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
+      "method": "Isolated committed-source archive plus three SHA-bound copies of concurrent CSS and metadata inputs. The CSS was subsequently committed independently at03b428b92b and matches all174 captured application fingerprints. Normal metadata fetching remained part of the build. No claim is made that the initial archive had zero working input overlays.",
       "applicationSourceFilesMatched": 174,
       "applicationSourceSha256": {
         "angular.json": "704628bc088c296d420e2e0b0f6d85d7195c6399f074bab24f9bed6976abc365",
@@ -9167,7 +9168,7 @@
         "src/app/pages/period-detail/period-detail.component.html": "7bb901809685c00d552ac3db0d366c154894b7fcae163aa23a4d2df15a3e2c2a",
         "src/app/pages/period-detail/period-detail.component.spec.ts": "fe83e4b59cf18ece1e5b72b6950b88ebc4244b0629dfe5fdc09003023942e495",
         "src/app/pages/period-detail/period-detail.component.ts": "b94e5d1c74c29a98d9cb797fb42b0eaaf25cd78e7e2d950bdd53aa3823acaa2f",
-        "src/app/pages/scriptures/scriptures.component.css": "c97caec285b0159ee76fe38672c6ffe028081dccdee0232f7b04e3b588a44689",
+        "src/app/pages/scriptures/scriptures.component.css": "937c424730c64a92c4879937aee38c3c4767ed7037ecb8d03395f6aeccdbeaca",
         "src/app/pages/scriptures/scriptures.component.html": "c7a04e63b2f317a3ba2db354fef141ea923e2df50daa0e1796314913fe9c61e1",
         "src/app/pages/scriptures/scriptures.component.spec.ts": "941d66f825f2303808698c83b44bd01db2a2b9c545472b4636ed9a02d5e99a2d",
         "src/app/pages/scriptures/scriptures.component.ts": "1719f5e3c5644649333d2830459100f1b97482c684e6ba2e32bf9eb4cff719c5",
@@ -9219,39 +9220,51 @@
         "tsconfig.app.json": "bf05bd4746bfaf10d13952f5c1fd868b603edc3b3543121825d7431fcb09a241",
         "tsconfig.json": "f88ab782788a0ee32d04c10e89e276c00deb9228b5d21a9e4086932c56e9b5c1"
       },
-      "workingInputSha256": {},
-      "noUncommittedInputOverlays": true,
+      "workingInputSha256": {
+        "content/data/article-reactions.json": "35e85ad22ffd0a3952bc0320e2b2c09aed5b7c1e168e0588988e5de128275b9e",
+        "content/data/page-views.json": "10f6002f26a2785aaf451e5ae84e000b6386e941564f2ab95686215617417b7a",
+        "src/app/pages/scriptures/scriptures.component.css": "937c424730c64a92c4879937aee38c3c4767ed7037ecb8d03395f6aeccdbeaca"
+      },
+      "noUncommittedInputOverlays": false,
       "includes": [
         "production website",
         "content and search assets",
         "share preview routes"
       ],
-      "warnings": "Existing Angular bundle and stylesheet budget warnings."
+      "warnings": "Existing Angular bundle/style budget warnings, including the independent scripture-card stylesheet.",
+      "applicationCommitMatchingCapturedFiles": "03b428b92b",
+      "attempts": [
+        {
+          "result": "failed",
+          "reason": "Google Fonts DNS lookup ENOTFOUND fonts.googleapis.com; no generated or runtime verification accepted from this attempt."
+        },
+        {
+          "result": "passed",
+          "command": "npm run build",
+          "method": "Same source snapshot, normal lifecycle retry after the confirmed terminal failure."
+        }
+      ]
     },
     "unitTests": {
       "command": "npm test",
       "result": "passed",
       "tests": 305,
       "failures": 0,
-      "sourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5"
+      "sourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
+      "workingInputsBoundByBuildManifest": true
     },
     "generatedAssetComparison": {
-      "sourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
-      "manuscriptsChecked": 611,
-      "versePairsChecked": 23756,
-      "missing": [
-        {
-          "language": "he",
-          "chapter": 18
-        }
-      ],
+      "sourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
+      "manuscriptsChecked": 612,
+      "versePairsChecked": 23834,
+      "missing": [],
       "originalVerses": 701,
-      "published": 596,
-      "reviewedFingerprints": 365,
+      "published": 630,
+      "reviewedFingerprints": 366,
       "applicationFiles": 174,
       "editions": 35,
       "packages": 2,
-      "indexSha256": "956a825fac7a626f6588946e9c0769ffd0c3b2c3507b69e429db77cb7a20b958",
+      "indexSha256": "7f124937406a022062b35b8ac0d6fe8c6abeacf4678cb7c3def4f80f94172b1c",
       "passed": true,
       "provesSemanticFidelity": false
     },
@@ -9261,13 +9274,13 @@
       "chapterCases": 1260,
       "verseIdentifiers": 49070,
       "verseLookups": 1260,
-      "searches": 3684,
-      "hebrewFullBlockSearches": 2492,
-      "available": 1192,
-      "withheld": 68,
+      "searches": 4064,
+      "hebrewFullBlockSearches": 2804,
+      "available": 1260,
+      "withheld": 0,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual TypeScript scripture/search services and production web assets in all35 editions and normal/dev modes; all623 published Hebrew verse pairs searched by complete Meaning and Explanation. Offline assets are excluded."
+      "method": "Actual TypeScript scripture/search services and production web assets in all35 editions and normal/dev modes. All701 Hebrew verse pairs searched by complete Meaning and Explanation; all18 chapters available in every edition with no commentary fallback. Offline assets excluded."
     },
     "offlineZip": {
       "result": "not run",
@@ -9280,7 +9293,7 @@
       "originalSanskritChanged": false
     },
     "buildDiffAudit": {
-      "method": "Matched existing Gita payloads and all174 application fingerprints against the verified committed snapshot. Copied only new Chapter17 payloads and shared index; other scripture metadata matched apart from fetched view counts.",
+      "method": "All174 captured application fingerprints and existing Gita payloads matched before copying only new Chapter18 payloads and the shared index. Other scripture metadata matched apart from fetched view counts. Independent CSS/card work remains in its own commit.",
       "copiedCommentaryFiles": 34,
       "copiedGeneratedFiles": 35,
       "publishedPayloadSha256": {
@@ -9879,10 +9892,44 @@
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/17.json": "5dde3d28d332b9c042afef2b8e480dcf88ad8ac90fe0bc50c847ef9cde4a05f4",
         "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/17.json": "cecda4ec0db2463055cb6fc321327c018d51eb8d5a9cfee88d582d27a566733a",
         "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/17.json": "6655af4970773411d9fd6df6fae96bd6fa890f3374f19a5e7b5948ea4f6d6836",
-        "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/18.json": "7fb803a7c19fd6683de3900e38a4c03f696af2b64a64de448f42473c9860caac"
+        "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/18.json": "7fb803a7c19fd6683de3900e38a4c03f696af2b64a64de448f42473c9860caac",
+        "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/18.json": "e43258b91ad82919a8d8371c5062f34a5c90e8556f2749a2796a44652b11e89f",
+        "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/18.json": "2f42c843041a1c87f58451b851152f0ead04af562adc57fb451b8dbe138e9293",
+        "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/18.json": "f64d3fb417ec37776dcc1a515706053e2f27b6ade233f624047bf9b595daf033",
+        "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/18.json": "9968257cc0fff769eecf211c391c2885f0d3140a1c8d48c79843d7011fbe38f9",
+        "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/18.json": "3e4c061a11261bc3fd0f5de15a711ac53d16dcf1859d083ef031ed34fd5dae59",
+        "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/18.json": "b24462326141583d54ccbf9c292eda9ed4bd401f715e124d6832810ff5a50583",
+        "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/18.json": "58bcc164a9045f4196fdfdf2c326dbee5ad436b119acae112cf450d91dfb3eff",
+        "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/18.json": "a53de8c9c681293ffa495e28ce7f057519edc16e74a30ed51306ebe220053f84",
+        "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/18.json": "f0ed5cd624f58dcfd8416b544d19b5fbc6f4151195220d149830e35268d60b67",
+        "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/18.json": "17e0c510df689f10c09eefd4c6e90193492a0d33b89de055cd1f8d6f82e36cfc",
+        "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/18.json": "f83cda7860294855ad9e02e31d5a0fc00573152742fae311e8d579dae60c553b",
+        "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/18.json": "f0018e11ea3bd3f68726e3715e8c1d03032b83702feae58a670352abdf2bc77f",
+        "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/18.json": "9632d2c5b1a3128ee220afe92e5ab5c81ccf293b7468c356709d3bd23c3a7f2a",
+        "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/18.json": "357d758cfe75bdd43325bfe692552c4c6da6eef840ee8c3d6ebeb74e625576a3",
+        "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/18.json": "81d19c27dade3b39cd21630878e8cf764a2045be43403d8881eac195307c13a4",
+        "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/18.json": "011ffa52a9e34c300d2f4e88a63842644e44d3aa00cd80fc0647a9c7fbdc99ba",
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/18.json": "221ad249e52f1784ddbc8fe7cd35368fe1be2656bfa5d458485e64d5b40c7cb3",
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/18.json": "6f9eb97cc620aacbfce3b10dd76157ca4ba9fd20441048d7373ca3bee091363d",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/18.json": "1d8c20fe369e6caf6aea58fcf0f5a548695dcbfa1016176e2973afad771f341c",
+        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/18.json": "8bb39e1af486e281fc13287d0ffd6a6e73ff52a52627326ae6b8280313d94dea",
+        "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/18.json": "f5a125d3e427d24d97d323908639f9b9d6be85c45137b3545ba5e857a872d3d5",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/18.json": "791097408f9b98fc32e678a2a5f513bb27b01bd749355b817a1ca362bb7903ff",
+        "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/18.json": "5704ffc3002548a6e071e13ef39e14e8b7ab277843c9f11386a4cfea43766d03",
+        "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/18.json": "16942a7b269530f77b3563dd45c911342ac1bcf4eb94cd50b3f3d22b48f7cce6",
+        "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/18.json": "666bfd67c438a2b9d972c9cf2b22d560495eaaa6c31bba4c6539b757c1b6be2a",
+        "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/18.json": "057331ea724fae26df8b0a18c85f4a6f2e1f8b2440d50936893a7d548ab47119",
+        "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/18.json": "66fe5905540fa95d39bd028b44c718b870b7191d1b78b182e4bab793bf1fb003",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/18.json": "ba642440a240f63a7109fe0a73c016a4fa5a9ad0727545315e23f7476eb5f9fd",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/18.json": "54c92a2585684bdf1b0efd03b11ed04af1233f2a13f023272cf19a7d71ae13b0",
+        "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/18.json": "92c469971a35fbd745838a6e2b5a677ba70fcef61a363f0b90d0009cd5b7d4db",
+        "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/18.json": "0b6ac7fb5e905206bd54df05d9a60a29283e73a57cad2fb3af2d968c19ffb007",
+        "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/18.json": "45d8ccec5a0a54a094c4f2e2fdacecc36e02d33eae27a8e47a7456d4006023fb",
+        "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/18.json": "41d10e6e07aaf954c37edc1922978ee777fcbda8acad239df0355f4864b6c555",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/18.json": "16e70681d197009fcb74defcab56ac5a10729fda1c0ece36536c0aa96668f9ba"
       },
-      "generatedWorkingScriptureIndexSha256": "956a825fac7a626f6588946e9c0769ffd0c3b2c3507b69e429db77cb7a20b958",
-      "verifiedAssetSourceCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
+      "generatedWorkingScriptureIndexSha256": "7f124937406a022062b35b8ac0d6fe8c6abeacf4678cb7c3def4f80f94172b1c",
+      "verifiedAssetSourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
       "rootPublishedPayloadsMatchVerifiedSnapshot": true
     },
     "localServer": {
@@ -9890,9 +9937,9 @@
       "url": "http://127.0.0.1:4301",
       "results": [
         {
-          "chapter": 17,
+          "chapter": 18,
           "status": 200,
-          "versePairs": 28,
+          "versePairs": 78,
           "completePayloadMatched": true
         }
       ],
@@ -9909,7 +9956,7 @@
     "reviewedVersePairs": 14300,
     "remainingVersePairs": 9534
   },
-  "validationStatus": "Hebrew Chapter18 freshly authored and separately compared in full, including all78 complete Meaning/Explanation pairs, metadata, both introductions and all3 Sources. Source review now366/612 manuscripts and14300/23834 verse pairs;246 manuscripts and9534 pairs remain in14 unfinished language editions. All18 Hebrew Gita manuscripts are authored and compared, but Chapter18 awaits checks after its source commit. The recorded validation below retains the prior365-manuscript boundary (Chapter17). English and Sanskrit unchanged; automated checks do not establish semantic fidelity.",
+  "validationStatus": "Hebrew Chapter18 committed first at2bcb7053d2, then verified:305 tests, translation checks, production website build after a confirmed transient Google Fonts DNS failure and successful retry, all612-manuscript structural audit,630 published Gita payloads,4064 actual web searches including2804 complete Hebrew paragraph searches, all701 original Sanskrit/IAST verses unchanged, and full local HTTP payload equality. All366 full semantic comparison fingerprints match, covering14300/23834 verse pairs;246 manuscripts and9534 pairs remain across14 other editions. All18 Hebrew Gita manuscripts are now complete and website-verified. Japanese7 has a fresh full comparison with29 queued corrections, not yet applied or counted; Japanese8 lost notes still require reconstruction. Historical offline evidence is not renewed after the independent extension removal. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -10011,9 +10058,9 @@
       "completeProseCompared": true,
       "correctionsApplied": false,
       "countedAsReviewed": false,
-      "queueFile": ".gita-fidelity-work/ja-7-queue.json",
-      "queueFileAvailable": false,
-      "nextAction": "Temporary queue removed by concurrent workspace cleanup; re-read chapter and reconstruct corrections before applying. Not counted as reviewed."
+      "queueFile": "docs/gita-fidelity-queues/ja-07.json",
+      "queueFileAvailable": true,
+      "nextAction": "Fresh complete comparison reconstructed all29 correction operations with English and before/after translation fingerprints. Apply to unchanged source, commit, then verify; not counted yet."
     },
     {
       "language": "ja",
@@ -10049,9 +10096,9 @@
       18
     ],
     "remainingChapters": [],
-    "wholeEditionComplete": false,
+    "wholeEditionComplete": true,
     "method": "Codex authors directly from approved English; no translation API or browser translation. Each full Meaning, Explanation and Sources section is compared before being counted.",
-    "publication": "All18 Gita manuscripts authored and fully compared; Chapter18 awaits source commit and verification. The current verified shared gate remains Chapters1–17 until checks pass."
+    "publication": "All18 Hebrew Gita manuscripts authored, fully compared, committed and website-verified. The existing all34-language chapter gate now publishes all18 Gita chapters. This does not assert completeness of unrelated Hebrew site content."
   },
   "historicalOfflineValidation": {
     "sourceCommit": "e0a4f3e7bf991f6dc9f8ed720a5d65a534803959",

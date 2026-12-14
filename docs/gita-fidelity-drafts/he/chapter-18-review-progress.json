@@ -11,10 +11,7 @@
   "completedRanges": [
     "full fresh draft of metadata, both introductions, all78 complete Meaning/Explanation pairs and all3 Sources"
   ],
-  "remaining": [
-    "commit source and review record",
-    "verify production build, generated assets and reader"
-  ],
+  "remaining": [],
   "reviewedParts": [
     "title",
     "excerpt",
@@ -117,5 +114,7 @@
     "18.71–78 retain EVEN faithful NONHOSTILE LISTENER freed to MERITORIOUS BLESSED WORLDS; SINGLE-POINTED ATTENTION and IGNORANCE-BORN BEWILDERMENT DESTROYED question returning to2.7; Achyuta, remembrance RECOVERED THROUGH GRACE, firm/DOUBT-FREE/I WILL DO WHAT YOU SAY reversing refusal. SANJAYA resumes to DHRITARASHTRA, KRISHNA-VASUDEVA and ARJUNA-PARTHA identities, great-souled and HAIR ON END; VYASA GRACE hearing SUPREME SECRET YOGA DIRECTLY FROM KRISHNA HIMSELF; repeated SACRED DIALOGUE and HARI UNIVERSAL FORM remembrance, GREAT not incomparable amazement and repeated JOY. Closing FORTUNE/VICTORY/FLOURISHING/STEADFAST RIGHT POLICY where LORD-OF-YOGA KRISHNA AND BOW-BEARING ARJUNA present, SANJAYA CONVICTION linked to ARMED ACTION.",
     "All3 complete Sources preserve fixed revision, local transcription corrections, Devanagari/generated IAST, no modern upstream translations/commentary, Unlicense, Telang1882 volumeVIII chapterXVIII, public-domain comparison and original English provenance rendered as translation of original English writing. Source3 preserves DISTINCT Shankara/Ramanuja readings of agency/unity/18.66, explicitly NOT one merged doctrine. All8 URLs exact, all citation markers1–3 and3 retained, all identifiers/Sanskrit-source hash/verse order intact."
   ],
-  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-18.md"
+  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-18.md",
+  "verifiedSourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
+  "verification": "All305 tests, translation checks, production website build retry, all612-manuscript structural audit, source/generated equality, actual scripture/search services and complete local HTTP payload equality passed. Historical offline verification is not renewed."
 }

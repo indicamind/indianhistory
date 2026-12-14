@@ -1,0 +1,16 @@
+{
+  "language": "he",
+  "chapter": 17,
+  "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+  "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-17.md",
+  "fullDraft": true,
+  "fullRead": false,
+  "authoredVersePairs": 28,
+  "comparedVersePairs": 0,
+  "countedAsReviewed": false,
+  "remaining": [
+    "separate full semantic comparison of all metadata, introductions, all28 complete Meaning/Explanation pairs and all3 Sources",
+    "assemble sourceHash and final manuscript",
+    "commit source then verify"
+  ]
+}

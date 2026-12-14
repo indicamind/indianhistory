@@ -42,10 +42,7 @@
     ]
   ],
   "countedAsReviewed": true,
-  "remaining": [
-    "commit source and review record",
-    "verify current website build, generated assets and reader"
-  ],
+  "remaining": [],
   "findings": [
     "Authored fresh from approved English and compared complete metadata, both introductions, all20 full Meaning/Explanation pairs and all5 Sources. Clarified apparent not visible-real division15.7, enduringexperiencer ascontinuingexistencenotperseverance15.16, touchassensorycapacity15.9, and natural unambiguous Hebrew terms forperishable/imperishable.",
     "Preserved ENDURINGnotindestructibleworldTREE ROOTSABOVE BRANCHESBELOW VEDICHYMNLEAVES WHOknowTREEknowVEDAS, branchesBOTHaboveBELOW THREEqualitiesNOURISH SENSEOBJECTSNEWSHOOTS furtherrootsBELOWhumanworld ACTIONBONDAGE, formNOTgraspedMeaning versusCANNOTgraspExplanation ALLformEND BEGINNINGFIRMFOUNDATION, DEEPROOTS STRONGWEAPONNONATTACHMENTCUT THEN seekNORETURNSTATE REFUGEPRIMALPERSON sourceANCIENTworldcourse correctsequence.",
@@ -55,5 +52,7 @@
     "15.16 TWOPERSONSperishableALLBEINGS andimperishableUNCHANGING disputedidentifications ShankaraUNMANIFESTCAUSALPOWER RamanujaBOUNDvsLIBERATEDselves OTHERcommentatorschangingBODIESenduringEXPERIENCER.15.17 HIGHESTPERSONANOTHERdistinctBOTH calledSUPREMESELF imperishableLORD ENTERSANDsustainsTHREEworlds.15.18 ITRANSCENDperishable HIGHEREVENimperishable titlePURUSHOTTAMA WORLDANDVEDA recognised.15.19 UNDELUDED knowingHIMinthisway KNOWWHOLE notunqualifiedknowingallfacts worshipWHOLEBEING notjustmind.15.20 MOSTSECRET sinless/Bharataaddresses understandingwise ACCOMPLISHEDWHATSHOULDACCOMPLISHED.",
     "All5fullSources exactrevisionIASTlocalcorrections noimportupstreammodern/Unlicense/Telang1882VIII XV originalEnglishprovenance; ShankaraRamanujaamsha15.7traditionalreadings, pluraldistinctinterpretations15.16, SomaMOONfoodFOURMODES somecategoryVARIATION15.13–14, ALLURLs citationsmetadata andverseorder preserved; English and Sanskritunchanged."
   ],
-  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-15.md"
+  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-15.md",
+  "verifiedSourceCommit": "5d313f301831a1e4f14bd46d1ade5b334f01c389",
+  "verification": "Current website build, all305 tests, translation checks, manuscript/generated asset equality, actual scripture/search services and local HTTP payload equality passed. Historical offline verification is not renewed."
 }

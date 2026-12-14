@@ -46,10 +46,7 @@
     ]
   ],
   "countedAsReviewed": true,
-  "remaining": [
-    "commit source and review record",
-    "verify current website build, generated assets and reader"
-  ],
+  "remaining": [],
   "findings": [
     "Authored fresh from approved English; separately compared complete metadata, both introductions, all24 complete Meaning/Explanation pairs and both complete Sources. Corrected fierce deeds to violent deeds consistent with the explicit source explanation; removed the narrowing of observances to commandments, and made the denial of all three outcomes in16.23 explicit. English and Sanskrit unchanged.",
     "Preserved every divine quality in16.1–3, knowledge-yoga Meaning versus knowledge AND yoga Explanation, vigour versus resolve, shame as restraint against dishonour, all six asuric qualities, false display of virtue or religious standing, held-to-lead qualifier in16.5 Meaning versus direct assertion Explanation, Arjuna born divine and do-not-grieve, two created kinds based on devas/asuras. In16.7 Krishna states absence of purity/conduct/truth, not that he deprives people of them; action versus restraint, scripture authority, and full closing cross-reference retained.",
@@ -59,5 +56,7 @@
     "16.21 ALL THREE desire/anger/greed gates of HELL DESTROY THE SELF and must be abandoned;16.22 FREED FROM THREE DARK gates then acts for SELF GOOD and thereby HIGHEST GOAL, reverse course to asuric descent.16.23 scripture abandoned for desire impulses yields NONE OF PERFECTION/HAPPINESS/HIGHEST GOAL; scriptural instruction versus desire antecedents explicit.16.24 scripture as authority for BOTH SHOULD/SHOULD NOT, KNOW prescribed action AND ACT HERE; next question faith-worship without scriptural directions retained.",
     "Both complete Sources preserve fixed revision, local transcription corrections, Devanagari/IAST, no modern upstream prose, Unlicense, Telang1882 volumeVIII chapterXVI, public-domain comparison and original English provenance rendered as Hebrew translation of original English writing. All three source URLs exact, including original chaper-xvi spelling; citation range1–2 and all verse IDs/order unchanged."
   ],
-  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-16.md"
+  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-16.md",
+  "verifiedSourceCommit": "5d313f301831a1e4f14bd46d1ade5b334f01c389",
+  "verification": "Current website build, all305 tests, translation checks, manuscript/generated asset equality, actual scripture/search services and local HTTP payload equality passed. Historical offline verification is not renewed."
 }

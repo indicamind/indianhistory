@@ -10,11 +10,13 @@ describe('BookReviewsService', () => {
     const index = {
       '0349122385': {
         isbn10: '0349122385',
+        slug: 'ashoka-the-search-for-india',
         title: 'Ashoka: The Search for India',
         author: 'Charles Allen',
         readingMinutes: 22,
         wordCount: 4400,
         summary: 'Summary',
+        viewCount: 15,
       },
     };
     const injector = Injector.create({
@@ -33,13 +35,16 @@ describe('BookReviewsService', () => {
       ],
     });
     const service = runInInjectionContext(injector, () => new BookReviewsService());
-    const review = await service.getReview('0349122385');
+    const review = await service.getReview('ashoka-the-search-for-india');
+    const byIsbn = await service.getReview('0349122385');
     expect(review?.readingMinutes).toBe(22);
+    expect(review?.viewCount).toBe(15);
+    expect(byIsbn?.slug).toBe('ashoka-the-search-for-india');
     expect(review?.bookInsertionOffsets).toEqual([5, 10]);
     expect(await service.getReview('missing')).toBeUndefined();
     expect(requested).toEqual([
       '/assets/generated/book-reviews.json',
-      '/assets/generated/book-reviews/0349122385.json',
+      '/assets/generated/book-reviews/ashoka-the-search-for-india.json',
     ]);
   });
 });

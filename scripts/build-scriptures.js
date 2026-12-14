@@ -6,6 +6,7 @@ const matter = require('gray-matter');
 const { marked } = require('marked');
 const { LANGUAGES } = require('./translation-languages');
 const { toIAST } = require('./sanskrit-transliteration');
+const { validateSnapshot } = require('./fetch-view-counts');
 const hash = text => crypto.createHash('sha256').update(text).digest('hex');
 const sourceHash = source => hash(JSON.stringify({ title: source.data.title, excerpt: source.data.excerpt, body: source.content.trim() }));
 function manuscripts(root, draft = false) {
@@ -74,6 +75,8 @@ function readBooks(root) {
 }
 function writeJson(file, value) { fs.mkdirSync(path.dirname(file),{recursive:true}); fs.writeFileSync(file,JSON.stringify(value)); }
 function writeScriptures(root, output) {
+  const snapshotPath = path.join(root, 'content', 'data', 'page-views.json');
+  const viewCounts = fs.existsSync(snapshotPath) ? validateSnapshot(JSON.parse(fs.readFileSync(snapshotPath, 'utf8'))).counts : {};
   const books = readBooks(root), approved = manuscripts(root), drafts = manuscripts(root,true), draftIndex = {};
   const base = path.join(output,'scriptures'); fs.rmSync(base,{recursive:true,force:true});
   fs.rmSync(path.join(output,'scripture-drafts'),{recursive:true,force:true});
@@ -109,6 +112,7 @@ function writeScriptures(root, output) {
       }
     }
     return {slug:book.slug,originalTitle:book.originalTitle,editionNote:book.editionNote,sources:book.sources,commentaryChapters,englishCommentaryChapters,
+      viewCount:viewCounts[book.slug]??0,
       verseCount:book.chapters.reduce((n,c)=>n+c.verses.length,0),chapters:book.chapters.map(({verses,...c})=>({...c,verseCount:verses.length}))};
   });
   for(const source of [...approved,...drafts]) assert(books.some(b=>b.slug===source.data.scriptureChapterFor&&b.chapters.some(c=>c.number===source.data.chapter)),'Commentary points to an unknown scripture chapter');

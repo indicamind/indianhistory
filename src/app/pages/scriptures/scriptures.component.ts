@@ -6,6 +6,7 @@ import { LocaleService } from '../../i18n/locale.service';
 import { DevModeService } from '../../services/dev-mode.service';
 import { ScriptureBook, ScriptureChapter, ScripturesService } from '../../services/scriptures.service';
 import { ScriptureProgressService } from '../../services/scripture-progress.service';
+import { PageViewService } from '../../services/page-view.service';
 import { ScriptureControlsComponent } from '../../components/scripture-controls/scripture-controls.component';
 import { ScriptureSearchComponent } from '../../components/scripture-search/scripture-search.component';
 import { ScriptureVerseHit } from '../../services/scripture-search.service';
@@ -21,6 +22,8 @@ export class ScripturesComponent {
   readonly devMode=inject(DevModeService);
   private readonly service=inject(ScripturesService);
   private readonly progress=inject(ScriptureProgressService);
+  private readonly pageViews=inject(PageViewService);
+  private lastCountedSlug: string|null=null;
   private readonly route=inject(ActivatedRoute);
   private readonly router=inject(Router);
   private readonly viewport=inject(ViewportScroller);
@@ -84,6 +87,7 @@ export class ScripturesComponent {
     try {
       const books=await this.service.getBooks();if(version!==this.generation)return;this.books.set(books);
       if(slug){const book=books.find(b=>b.slug===slug);if(!book){this.notFound.set(true);return;}this.book.set(book);
+        if(book.slug!==this.lastCountedSlug){this.lastCountedSlug=book.slug;this.pageViews.record(book.slug);}
         const saved=this.progress.read(book);
         if(!chapterValue && saved){
           await this.router.navigate(['/scriptures',book.slug,saved.chapter],{fragment:this.anchor(`${saved.chapter}.${saved.verse}`),queryParamsHandling:'merge',replaceUrl:true});

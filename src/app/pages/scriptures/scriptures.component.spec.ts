@@ -5,6 +5,7 @@ import {Subject} from 'rxjs';
 import {ScripturesComponent} from './scriptures.component';
 import {ScripturesService} from '../../services/scriptures.service';
 import {ScriptureProgressService} from '../../services/scripture-progress.service';
+import {PageViewService} from '../../services/page-view.service';
 import {LocaleService} from '../../i18n/locale.service';
 import {DevModeService} from '../../services/dev-mode.service';
 import {gitaAffiliateUrls} from '../../data/scripture-books';
@@ -13,7 +14,7 @@ describe('Scripture verse navigation',()=>{
   function setup(reducedMotion=false){
     const fragment=new Subject<string|null>(),navigations:any[]=[],destinations:any[]=[],scrolls:any[]=[],focus:any[]=[],frames:(()=>void)[]=[];
     const params=new Subject<any>(),events=new Subject<any>(),anchors:string[]=[],dataService:any={};
-    const saved=new Map<string,string>();
+    const saved=new Map<string,string>(),recordedSlugs:string[]=[];
     const positions:Record<string,number>={'verse-1-1':-400,'verse-1-2':200,'verse-1-3':800};
     const doc={documentElement:{dir:'ltr'},getSelection:()=>null,
       querySelector:(selector:string)=>selector==='.reader-controls'?{getBoundingClientRect:()=>({bottom:160})}:null,
@@ -27,6 +28,7 @@ describe('Scripture verse navigation',()=>{
       {provide:DevModeService,useValue:{isDevMode:signal(false)}},
       {provide:ScripturesService,useValue:dataService},
       ScriptureProgressService,
+      {provide:PageViewService,useValue:{record:(slug:string)=>recordedSlugs.push(slug)}},
       {provide:ActivatedRoute,useValue:{paramMap:params,fragment}},
       {provide:Router,useValue:{events,navigate:(commands:any,options:any)=>{destinations.push(commands);navigations.push(options);fragment.next(options.fragment);return Promise.resolve(true);}}}
     ]});
@@ -34,7 +36,7 @@ describe('Scripture verse navigation',()=>{
     component.loading.set(false);
     component.chapter.set({book:'bhagavad-gita',number:1,title:'अध्याय',transliteration:'adhyāya',verses:[1,2,3].map(number=>({id:`1.${number}`,number,sanskrit:'धर्म',transliteration:'dharma'}))});
     const pointer=(x:number,y:number,timeStamp:number,extra:any={})=>({isPrimary:true,pointerType:'touch',pointerId:1,clientX:x,clientY:y,timeStamp,target:{closest:()=>null},...extra} as unknown as PointerEvent);
-    return{component,navigations,destinations,scrolls,focus,frames,positions,pointer,doc,saved,params,events,fragment,anchors,dataService};
+    return{component,navigations,destinations,scrolls,focus,frames,positions,pointer,doc,saved,params,events,fragment,anchors,dataService,recordedSlugs};
   }
   it('opens chapter 1 from the top and remaining chapters at the controls while preserving language and query parameters',()=>{
     const{component,navigations,destinations}=setup();
@@ -237,5 +239,14 @@ describe('Scripture verse navigation',()=>{
     expect(component.filteredBooks().map(b=>b.slug)).toEqual(['brahmasphutasiddhanta']);
     component.progressFilter.set('completed');
     expect(component.filteredBooks().map(b=>b.slug)).toEqual(['third']);
+  });
+  it('records a page view when loading a scripture',async()=>{
+    const{params,dataService,recordedSlugs}=setup();
+    const book={slug:'brahmasphutasiddhanta',chapters:[{number:1,verseCount:63}]} as any;
+    dataService.getBooks=async()=>[book];
+    params.next(convertToParamMap({slug:'brahmasphutasiddhanta'}));
+    await Promise.resolve();
+    await Promise.resolve();
+    expect(recordedSlugs).toEqual(['brahmasphutasiddhanta']);
   });
 });

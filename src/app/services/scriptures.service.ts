@@ -9,7 +9,7 @@ export interface ScriptureVerse { id: string; number: number; sanskrit: string; 
 export interface ScriptureChapterSummary { book: string; number: number; title: string; displayTitle?: string; displayTitleLanguage?: 'en'|'sa'; transliteration: string; verseCount: number; }
 export interface ScriptureBook {
   slug: string; name: string; shortDescription: string; originalTitle: string;
-  shareImage?: string; imageAlt?: string;
+  shareImage?: string; imageAlt?: string; viewCount?: number;
   editionNote: string; verseCount: number; chapters: ScriptureChapterSummary[]; commentaryChapters: number[]; englishCommentaryChapters?: number[];
   sources: {label: string; author: string; url: string; license: string; licenseUrl: string}[];
 }

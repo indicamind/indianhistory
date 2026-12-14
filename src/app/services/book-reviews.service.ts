@@ -5,11 +5,13 @@ import { LocaleService } from '../i18n/locale.service';
 
 export interface BookReviewSummary {
   isbn10: string;
+  slug: string;
   title: string;
   author: string;
   readingMinutes: number;
   wordCount: number;
   summary: string;
+  viewCount?: number;
 }
 
 export interface BookReview extends BookReviewSummary {
@@ -34,18 +36,19 @@ export class BookReviewsService {
     return this.indexPromise;
   }
 
-  async getReview(isbn10: string): Promise<BookReview | undefined> {
+  async getReview(slugOrIsbn: string): Promise<BookReview | undefined> {
     const index = await this.getIndex();
-    if (!index[isbn10]) return undefined;
-    let request = this.reviewCache.get(isbn10);
+    const summary = index[slugOrIsbn] ?? Object.values(index).find((item) => item.slug === slugOrIsbn);
+    if (!summary) return undefined;
+    let request = this.reviewCache.get(summary.slug);
     if (!request) {
       request = firstValueFrom(
-        this.http.get<BookReview>(this.locale.generatedAssetsBase + 'book-reviews/' + isbn10 + '.json')
+        this.http.get<BookReview>(this.locale.generatedAssetsBase + 'book-reviews/' + summary.slug + '.json')
       ).catch((error) => {
-        this.reviewCache.delete(isbn10);
+        this.reviewCache.delete(summary.slug);
         throw error;
       });
-      this.reviewCache.set(isbn10, request);
+      this.reviewCache.set(summary.slug, request);
     }
     return request;
   }

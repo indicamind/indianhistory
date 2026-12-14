@@ -47,7 +47,7 @@
         <figcaption>{{ locale.translate('AI-generated illustration · OpenAI') }}</figcaption>
       </figure>
   }
-  <header class="text-hero" [class.reading-hero]="chapter()"><p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:book()!.chapters.length}) }}</p><h1>{{ book()!.name }}</h1>@if (!chapter()) {<p>{{ book()!.shortDescription }}</p>}</header>
+  <header class="text-hero" [class.reading-hero]="chapter()"><p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:book()!.chapters.length}) }}</p><h1>{{ book()!.name }}</h1>@if (book()!.viewCount !== undefined && (devMode.isDevMode() || book()!.viewCount! >= 10)) {<p class="view-count"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true" focusable="false"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z" /><circle cx="12" cy="12" r="3" /></svg>{{ locale.format(book()!.viewCount === 1 ? '{count} view' : '{count} views', {count: book()!.viewCount!}) }}</p>}@if (!chapter()) {<p>{{ book()!.shortDescription }}</p>}</header>
   @if (!chapter()) {
     @if (book()!.slug === 'bhagavad-gita') {
       <app-associated-books class="scripture-recommendation" [books]="gitaBooks" headingId="gita-book-title" />

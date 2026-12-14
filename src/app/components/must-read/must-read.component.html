@@ -14,7 +14,7 @@
     @for (book of visibleBooks(); track book.isbn10) {
       @if (presentation() === 'full' && reviewFor(book.isbn10); as review) {
         <article class="review-article-entry">
-          <a class="review-article-icon" [routerLink]="['/book-reviews', book.isbn10]" [queryParams]="{lang: locale.language}" queryParamsHandling="merge" aria-hidden="true" tabindex="-1">
+          <a class="review-article-icon" [routerLink]="['/book-reviews', review.slug]" [queryParams]="{lang: locale.language}" queryParamsHandling="merge" aria-hidden="true" tabindex="-1">
             <picture>
               <source [srcset]="book.imageUrl | webp" type="image/webp" />
               <img appWebpFallback [src]="book.imageUrl" alt="" loading="lazy" decoding="async" width="52" height="76" translate="no" />
@@ -22,9 +22,9 @@
           </a>
           <div class="review-article-body">
             <p class="review-article-meta">{{ locale.translate(book.category) }} · <span translate="no" class="notranslate">{{ book.author }}</span> · {{ locale.format('{count} min read', { count: review.readingMinutes }) }}</p>
-            <h3 [id]="'catalogue-book-' + book.isbn10" translate="no" class="notranslate"><a class="review-article-title" [routerLink]="['/book-reviews', book.isbn10]" [queryParams]="{lang: locale.language}" queryParamsHandling="merge">{{ review.title }}</a></h3>
+            <h3 [id]="'catalogue-book-' + book.isbn10" translate="no" class="notranslate"><a class="review-article-title" [routerLink]="['/book-reviews', review.slug]" [queryParams]="{lang: locale.language}" queryParamsHandling="merge">{{ review.title }}</a></h3>
             <p class="review-article-snippet">{{ review.summary || book.description }}</p>
-            <a class="read-more" [routerLink]="['/book-reviews', book.isbn10]" [queryParams]="{lang: locale.language}" queryParamsHandling="merge">{{ locale.translate('Read deep summary') }} →</a>
+            <a class="read-more" [routerLink]="['/book-reviews', review.slug]" [queryParams]="{lang: locale.language}" queryParamsHandling="merge">{{ locale.translate('Read deep summary') }} →</a>
           </div>
         </article>
       } @else {
@@ -64,7 +64,7 @@
           }
           <div class="book-actions">
             @if (reviewFor(book.isbn10); as review) {
-              <a class="book-link btn btn-primary" [routerLink]="['/book-reviews', book.isbn10]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">{{ locale.translate('Read deep summary') }} ({{ locale.format('{count} min read', { count: review.readingMinutes }) }}) →</a>
+              <a class="book-link btn btn-primary" [routerLink]="['/book-reviews', review.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">{{ locale.translate('Read deep summary') }} ({{ locale.format('{count} min read', { count: review.readingMinutes }) }}) →</a>
             }
             <a class="book-link btn" [class.btn-primary]="!reviewFor(book.isbn10)" [class.btn-secondary]="!!reviewFor(book.isbn10)" [href]="book.affiliateUrl || book.amazonUrl" target="_blank" [attr.rel]="book.affiliateUrl ? 'sponsored noopener' : 'noopener'" [attr.aria-labelledby]="'catalogue-book-' + book.isbn10">View on Amazon.in</a>
           </div>

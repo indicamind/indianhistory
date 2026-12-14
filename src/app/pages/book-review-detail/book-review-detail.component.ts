@@ -1,10 +1,12 @@
 import { Component, computed, inject, signal } from '@angular/core';
-import { ActivatedRoute, RouterLink } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { Meta, Title } from '@angular/platform-browser';
 import { recommendedBooks } from '../../data/recommended-books';
 import { RecommendedBook } from '../../models/book.model';
 import { LocaleService } from '../../i18n/locale.service';
 import { BookReview, BookReviewsService } from '../../services/book-reviews.service';
+import { DevModeService } from '../../services/dev-mode.service';
+import { PageViewService } from '../../services/page-view.service';
 import { WebpPipe } from '../../pipes/webp.pipe';
 import { WebpFallbackDirective } from '../../directives/webp-fallback.directive';
 import { AssociatedBooksComponent } from '../../components/associated-books/associated-books.component';
@@ -17,10 +19,14 @@ import { AssociatedBooksComponent } from '../../components/associated-books/asso
 })
 export class BookReviewDetailComponent {
   private readonly route = inject(ActivatedRoute);
+  private readonly router = inject(Router);
   private readonly reviews = inject(BookReviewsService);
+  private readonly pageViews = inject(PageViewService);
   private readonly title = inject(Title);
   private readonly meta = inject(Meta);
   readonly locale = inject(LocaleService);
+  readonly devMode = inject(DevModeService);
+  private lastCountedSlug: string | null = null;
 
   readonly loading = signal(true);
   readonly notFound = signal(false);
@@ -42,24 +48,35 @@ export class BookReviewDetailComponent {
 
   constructor() {
     this.route.paramMap.subscribe((params) => {
-      const isbn = params.get('isbn') ?? '';
-      void this.load(isbn);
+      const slug = params.get('slug') ?? '';
+      void this.load(slug);
     });
   }
 
-  private async load(isbn: string): Promise<void> {
+  private async load(slugOrIsbn: string): Promise<void> {
     this.loading.set(true);
     this.notFound.set(false);
-    const foundBook = recommendedBooks.find((b) => b.isbn10 === isbn) ?? null;
-    this.book.set(foundBook);
     try {
-      const review = await this.reviews.getReview(isbn);
+      const review = await this.reviews.getReview(slugOrIsbn);
+      const foundBook = review ? (recommendedBooks.find((b) => b.isbn10 === review.isbn10) ?? null) : null;
+      this.book.set(foundBook);
       if (!foundBook || !review) {
         this.review.set(null);
         this.notFound.set(true);
         return;
       }
+      if (slugOrIsbn !== review.slug) {
+        await this.router.navigate(['/book-reviews', review.slug], {
+          replaceUrl: true,
+          queryParamsHandling: 'preserve',
+        });
+        return;
+      }
       this.review.set(review);
+      if (review.slug !== this.lastCountedSlug) {
+        this.lastCountedSlug = review.slug;
+        this.pageViews.record(review.slug);
+      }
       this.title.setTitle(`${foundBook.title} — ${this.locale.navigation.books} | ${this.locale.translate('Indian and World History')}`);
       this.meta.updateTag({ name: 'description', content: review.summary || foundBook.description });
     } catch {

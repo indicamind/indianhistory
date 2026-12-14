@@ -18,12 +18,7 @@
     "complete Meaning/Explanation pairs11.1–11.20",
     "both complete Sources"
   ],
-  "remaining": [
-    "complete Meaning/Explanation pairs11.21–11.55, especially first-creator coordination11.37",
-    "integrate remaining corrections only after whole chapter comparison",
-    "apply corrections to unchanged SHA-bound source",
-    "record full chapter fingerprints, commit source then verify"
-  ],
+  "remaining": [],
   "candidateCorrections": [
     [
       "第11章：宇宙相の顕現",
@@ -147,5 +142,7 @@
     "Confirmed kindness/self-teaching/delusion gone; perishing beings versus IMPERISHABLE greatness, lotus-eyed personal address; sovereign form and Lordship; CONDITIONAL Arjuna capacity decided byKrishna and divine eye gifted. EVERY divine group including TWO Ashvins, known sacred CATEGORIES, ALL moving/unmoving world and WHATEVER ELSE desired, explicit inability of OWN EYE to see contrasted with giftedDIVINE EYE, Sanjaya directly addressesKING Dhritarashtra not Krishna, Hari/Krishna showsArjuna sovereign form. All plural mouths/EYES/divine ornaments/weapons, garlands/GARMENTS/PERFUMES, INFINITE andALL FACING remain.",
     "11.12 THOUSAND SUNS/SIMULTANEOUS/SKY/IF/MIGHT resemblance preserved;11.13 ENTIRE WORLD stillDIVIDED IN MANY WAYS inONE BODY andONE PLACE, multiplicity AND encompassingunitynotcollapse. Dhananjaya=Arjuna, BODY HAIR/HEAD BOW/HANDS JOINED andastonishment; ALL gods/beingshosts/BRAHMA ON LOTUS/ALL sages/DIVINE SERPENTS. COUNTLESS ARMS/BELLIES/MOUTHS/EYES, noEND/MIDDLE/BEGINNING, explicitE inabilityfindlimitsretained, CROWN/MACE/DISCUS/fire AND SUN/IMMEASURABLE/difficulttoLOOK. IMPERISHABLE supremeREALITY/restingplace andUNFAILING guardian ofETERNAL DHARMA/ETERNAL PERSON, allArjuna claims. INFINITE POWER/INNUMERABLE ARMS/MOON AND SUN EYES/BLAZING FIRE FACE heatsUNIVERSE, HIM ALONE fillsHEAVEN–EARTH ALL DIRECTIONS, THREE WORLDS tremble anddivinehostsenters OR standspraising inFEAR AND ASTONISHMENT.",
     "Both complete Sources retain fixedrevision/localcorrections/Devanagari/generatedIAST/no modernupstreamtranslations/commentary/Unlicense, Telang1882 volumeVIII chapterXI/publicdomaincomparison not reproduction andcandidate correction of originalENGLISH translatedtoJAPANESE provenance. All3 URLs and1–2citation marker remainunchanged. English andSanskrit unchanged; rest ofchapter must stillbe compared before any source edits/count."
-  ]
+  ],
+  "status": "superseded by complete comparison",
+  "supersededBy": "docs/gita-fidelity-queues/ja-11.json"
 }

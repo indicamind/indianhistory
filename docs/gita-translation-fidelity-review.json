@@ -3888,6 +3888,57 @@
       ]
     },
     {
+      "language": "ja",
+      "chapter": 11,
+      "versePairs": 55,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+      "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-11.md",
+      "translationSha256": "8849a95a1d24d61983b21e9d60ebd4fcb1b9084776b0953fbb12b93ae03a770c",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "complete introduction",
+        "all55 complete Meaning/Explanation pairs",
+        "both complete Sources"
+      ],
+      "findings": [
+        "Completed the prior SHA-bound comparison of metadata, introduction, full pairs11.1–20 and both Sources by directly comparing all35 remaining pairs11.21–55. All55 complete pairs now compared. Corrected11.37 in BOTH Meaning and Explanation: Krishna himself is the first creator, greater than Brahma; no separate first creator is an object of comparison. All prior29 candidate corrections integrated and remaining source departures corrected. Approved English and Sanskrit/IAST unchanged.",
+        "11.1–20 retain kindness/self-teaching and delusion gone; perishing beings versus imperishable divine greatness; request sovereign form conditional on Krishna judgement of Arjuna capacity, divine eye granted versus explicit own-eye INABILITY. Hundreds AND thousands, named groups including TWO Ashvins, all moving/unmoving world and whatever else desired in ONE PLACE, Sanjaya addressesKING Dhritarashtra, Hari/Krishna revealsform. All mouths/eyes/weapons/ornaments/garlands/garments/perfumes, all-facing INFINITE form; THOUSAND SUNS SIMULTANEOUS/SKY/IF/MIGHT likeness; stillDIVIDED world heldONE BODY andONE PLACE. All god/sage/serpent/BRAHMA-LOTUS references, all arms/BELLIES/mouths/eyes, noEND/MIDDLE/BEGINNING, crown/MACE/DISCUS, fireANDsun, difficult sight andimmeasurability, imperishable highestreality/restingplace versusUNFAILING guardianETERNAL DHARMA andETERNAL PERSON, infinitepower/innumerablearms/moonSUNeyes/heatedUNIVERSE, HIM ALONE fillsheaven-earth/allDIRECTIONS andTHREE WORLDS tremble retained.",
+        "11.21–32 retain divinehosts ENTER, someFEAR/HANDSJOINED/PRAISE, SVASTI well-being andgreatsages/perfectedSIDHighosts abundantHYMNS. Every Rudra/Aditya/Vasu/Sadhya/Vishvedeva/TWO ASHVINS/Marut/HEAT-DRINKING ANCESTOR offering/Gandharva/Yaksha/ASURA/perfected group preserved. All bodyparts includingTHIGHS/FEET/BELLIES/FANGS andWORLDS AND ARJUNA tremble; enormousSHINING eyes notclosed, sky/manycolours/gapingmouths/innerbeing shaken/no steadiness OR peace/VISHNU. End-of-TIME fires qualifyMOUTHS notonlyfangs, no directions andno comfort/refuge, Lordgods/universeabode andGRACE plea. ALL DhritarashtraSONS/KINGS/Bhishma/Drona/CHARIOTEER SON KARNA AND OWN-SIDE CHIEFS enterfangmouths, HEADS CRUSHED BETWEEN TEETH remain literal. Rivers OCEAN ALONE convergence differs from MOTHS DESTRUCTION repeated, devouringALL WORLDS/lickingALL SIDES/fierceUNIVERSE scorching. Asking WHO/WHY and admission NOT UNDERSTANDING kept, notadded incapacity. TIME grownMIGHTY notphysicallybig, worldDESTROYER, opposingranksALLceaseEVENWITHOUT ARJUNA.",
+        "11.33–44 retain RISE/WIN FAME/DEFEAT ENEMIES/ENJOY PROSPEROUS KINGDOM, alreadySLAIN BY KRISHNA andARJUNA MERELY INSTRUMENT; SAVYASACHIN eitherhandBOW ability. ExplicitSTRIKEDOWN namedDRONA/BHISHMA/JAYADRATHA/KARNA/otherHEROES, TEACHER andREVERED ELDER noteldest, noTREMBLING/FIGHT andBATTLE VICTORY promised. Killing remains literal without adding a massacre characterisation; agent Krishna alreadykilled madeunambiguous. CrownedArjuna/FEAR/falteringVOICE/repeatedBOW/HANDS JOINED, worlddelight/devotion/praiseOFKRISHNA, terrifiedRAKSHASAS fleeEVERYDIRECTION andALL perfectedhostsbow, HrishikeshaLORD SENSES.11.37 Krishna GREATER THAN BRAHMA AND HIMSELF FIRST CREATOR, infiniteLORDgods/universeABODE/imperishable/SAT-ASAT AND BEYOND BOTH.11.38primalGOD/ancientPERSON/knowerANDknown/supremeABODE andUNIVERSE PERVADED BY HIS INFINITE FORM, not reversed. All VAYU/YAMA/AGNI/VARUNA/MOON/PRAJAPATI/GREAT-GRANDFATHER identities andTHOUSAND/repeatedHOMAGE, FRONT/BEHIND/ALL SIDES, infiniteSTRENGTH/immeasurableMIGHT, pervasionTHEREFORE YOUAREALL whilefearUNRESOLVED. RashFRIEND KRISHNA/YADAVA words, CARELESSNESS OR AFFECTION withaffectionNOTDENIED; jest/play/rest/SIT/EAT ALONE OR OTHERS andALL forgiveness, unfailing/immeasurable. FatherALLmoving/unmoving/GREATEST VENERABLE TEACHER, NONEEQUAL soNONEGREATER THREEWORLDS/INCOMPARABLE POWER. BodilyPROSTRATION/grace, bearWITH aspatientendurance notphysicalcarrying, all THREE father-SON/friend-FRIEND/beloved-BELOVED comparisons without imposing lover-versus-beloved asymmetry.",
+        "11.45–55 retain BOTH DELIGHT AND FEAR, requestEARLIER form andGRACE, CROWN/MACE/DISCUS FOUR ARMS versus addressedTHOUSAND ARMS andUNIVERSALFORM. HIS OWN YOGA/FAVOUR grantsRADIANT UNIVERSAL INFINITE PRIMAL SUPREME form, NO ONE OTHER THAN ARJUNA seen. All VEDIC STUDY/SACRIFICE/GIFTS/RITES/SEVERE AUSTERITIES CANNOT conferthissight inHUMANWORLD anyoneexceptArjuna; explicit negativeability preserved. NO DISTRESS OR BEWILDERMENT BOTH commands negated, FEARFREE/GLAD HEART seeSAMEform, SAME SPEAKER reassuranceanddestruction. VASUDEVA againOWN gentleform comfortsFRIGHTENED Arjuna, thenHUMAN gentleform/composure/NORMAL notmetaphysicaloriginalstate, four-armrequest sequenceleftunharmonised. VERY DIFFICULT TO SEE, EVEN GODS CONTINUALLY DESIRE andTHIS FORM inthatsequence; practicesCANNOT ENABLE not merelyfailguarantee. AllFOUR VEDAS/AUSTERITY/GIFTS/SACRIFICE excludedagain. UNDIVIDED devotion directedHIM WITHOUT ANOTHEROBJECT permitsallTHREE KNOW/SEE IN TRUTH/ENTER; removed added ONLY-means qualifier absent from English Meaning. AllFIVE actsFORHIM/HIGHESTHIM/DEVOTEEHIM/nonattachment/HOSTILITY TO NO BEING conditions retained.",
+        "Both complete Sources preserve fixedrevision/localcorrections/Devanagari/generatedIAST/no modernupstreamtranslations/commentary/Unlicense; Telang1882 volumeVIII ChapterXI publicdomaincomparison not reproduction andoriginalENGLISH translatedtoJAPANESE provenance. All3 URLs, exact1–2citationmarker, sourceHash/Sanskrit-sourcehash/metadataIDs/verseorder retained. Vision rendered as seeingtheuniversalform rather than suggestinghallucination, gatheringONEPLACE notmergingentities, possiblelikeness andmodals preserved. Full fingerprints recorded; source commit andverification remain."
+      ]
+    },
+    {
+      "language": "ja",
+      "chapter": 12,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+      "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-12.md",
+      "translationSha256": "dcd40a2a544db0ab77654c545ea2acb22a248ee71714ea913beb4864dcdff5f4",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "complete introduction",
+        "all20 complete Meaning/Explanation pairs",
+        "all3 complete Sources"
+      ],
+      "findings": [
+        "Compared complete metadata/introduction, all20 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Clarified English-source provenance; Chapter11 vision; qualifying participles rather than an added causal because in12.4; UNDIVIDED yoga rather than impartial/non-discriminating yoga in12.6; meditation and attention directed to Krishna rather than an ambiguous self; SOON rather than merely fast deliverance; possessiveness and egoism rather than neutral ownership/self-awareness; forgiveness rather than tolerance; resentment Meaning versus intolerance Explanation; untroubled rather than merely unshaken; ALL undertakings rather than potentially only plots; rejoicing Explanation versus exulting Meaning without added frenzy; happiness versus joy; and EXCEEDINGLY dear rather than an added maximum-degree claim. English and Sanskrit/IAST unchanged.",
+        "12.1–5 retain the comparison of CONSTANT Krishna worshippers with IMPERISHABLE UNMANIFEST worshippers and MOST ACCOMPLISHED YOGA KNOWERS; his definite judgement, mindsONHIM/constantAPPLICATION/HIGHESTTRUST/most fullyjoined. All EIGHT object qualities remain: imperishable/indescribable/unmanifest/ALL PERVADING/inconceivable/unchanging/UNMOVING/constant. Shankara UNMANIFEST BRAHMAN versus Ramanuja SELF DISTINCT FROM MATTER remain distinct, not harmonised. FULL SENSE restraint/even understandingEVERYWHERE/DELIGHT WELFARE ALL BEINGS andTHEYTOO REACH HIM ALONE. Comparative GREATER DIFFICULTY for EMBODIED onUNMANIFEST path statedtwice, difficultnotimpossible; relationto12.2 judgement unchanged.",
+        "12.6–12 retain ALL ACTIONS surrenderedTO HIM/HIGHEST HIM/MEDITATE ONHIM/WORSHIP viaUNDIVIDED yoga, noOTHER AIM dividesdevotion. AttentionINHIM, HE becomesDELIVERER SOON fromOCEAN OF DEATH-BOUND EXISTENCE/cyclebirthdeath. BOTH mindANDunderstanding fixedHIM ALONE, thereafterDWELL INHIM ALONE andNO DOUBT. Actual explicitINABILITY conditions preserved: IF CANNOTSTEADY attention thenREPEATED PRACTICE, IF UNABLE EVEN repeatedpractice thenWORK FORHIM highestconcernandFULFILMENT, IF UNABLE EVEN THIS thenREFUGE HIS YOGA/SELF CONTROL/ALL ACTION FRUITS relinquished. All FOUR stages andall qualifiers maintained. KNOWLEDGE aboveREPEATED PRACTICE, MEDITATION aboveKNOWLEDGE, FRUIT RENUNCIATION aboveMEDITATION, IMMEDIATEPEACE unchanged; Shankara PRAISE foroneUNABLE precedingdisciplines versus Ramanuja DETACHED ACTION PREPARATION forNOTYETMASTERED knowledge/meditation preserved alongside explicit ranking.",
+        "12.13–20 retain NO HATRED TO ANYBEING/friendly/COMPASSION/NO POSSESSIVENESS OR EGOISM/even SUFFERING HAPPINESS/FORGIVING; ALWAYS CONTENT/YOGA DISCIPLINE/SELF GOVERNED/FIRM RESOLVE andBOTH mindUNDERSTANDING offeredHIM. WORLD NOT DISTRESSED BYDEVOTEE AND DEVOTEE NOT BYWORLD, elation/RESENTMENT inMeaning versusINTOLERANCE inExplanation/fear/AGITATION both directions. NoDEMANDS inMeaning/EXPECTATION inExplanation, PURE/CAPABLE/IMPARTIAL/UNTROUBLED/ALL UNDERTAKINGS RENOUNCED. NeitherEXULTS norHATES/GRIEVES/LONGS, relinquishes GOOD AND BAD unqualified. Even ENEMY/FRIEND/HONOUR/DISHONOUR/COLD/HEAT/HAPPINESS/SUFFERING/noATTACHMENT, BLAME/PRAISE, MeaningRESTRAINED SPEECH versus ExplanationSILENCE/mauni, contentWHATEVERCOMES/NO FIXED ABODE/aniketa/STEADY UNDERSTANDING/DEVOTION. AllDEARTOHIM recipientrelations kept. FAITHFULLY liveTHIS LIFE-GIVING DHARMA AS TAUGHT/HIM HIGHEST AIM/EXCEEDINGLY DEAR, nectar-like Explanation retained.",
+        "All3 complete Sources retain pinnedrevision/localcorrections/Devanagari/generatedIAST/no modernupstreamtranslations/commentary/Unlicense; Telang1882 volumeVIII ChapterXII publicdomaincomparison not reproduction andoriginal EnglishtranslatedtoJapaneseprovenance. Source3 names Shankara AND Ramanuja CONTRASTING UNMANIFEST identifications12.1–4 informing12.3, practical comparisons in IMMEDIATE SEQUENCE, no reproduction ofresearchsite moderntranslations; both12.3and12.12 interpretive distinctions retained. All5 URLs, exact1–3andtwo3citationmarkers, sourceHash/Sanskrit-sourcehash/metadataIDs/verseorder unchanged. Full comparison fingerprints recorded; source commit andverification remain."
+      ]
+    },
+    {
       "language": "kn",
       "chapter": 1,
       "versePairs": 47,
@@ -9123,21 +9174,12 @@
   ],
   "nextReview": {
     "language": "ja",
-    "chapter": 11,
-    "progressFile": "docs/gita-fidelity-queues/ja-11-progress.json",
-    "completedRanges": [
-      "title",
-      "excerpt",
-      "tags",
-      "complete introduction",
-      "complete Meaning/Explanation pairs11.1–11.20",
-      "both complete Sources"
-    ],
+    "chapter": 13,
+    "completedRanges": [],
     "remainingRanges": [
-      "complete Meaning/Explanation pairs11.21–11.55, especially first-creator coordination11.37",
-      "integrate remaining corrections only after whole chapter comparison",
-      "apply corrections to unchanged SHA-bound source",
-      "record full chapter fingerprints, commit source then verify"
+      "full comparison of metadata, introduction, all35 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind full source/translation fingerprints",
+      "commit source then verify"
     ],
     "countedAsReviewed": false
   },
@@ -10059,12 +10101,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 370,
-    "remainingManuscripts": 242,
-    "reviewedVersePairs": 14434,
-    "remainingVersePairs": 9400
+    "reviewedManuscripts": 372,
+    "remainingManuscripts": 240,
+    "reviewedVersePairs": 14509,
+    "remainingVersePairs": 9325
   },
-  "validationStatus": "Japanese Chapters9–10 source committed first ata6bf43d78a, then passed305 tests, translation checks, production website build, all612-manuscript structural audit,630 published Gita payload comparisons,4600 actual web searches including536 complete corrected Japanese7–10 paragraph searches and2804 Hebrew paragraph searches, unchanged701 original Sanskrit/IAST verses, and full local HTTP equality. All370 semantic comparison fingerprints match, covering14434/23834 verse pairs;242 manuscripts and9400 pairs remain across14 editions. Japanese1–10 reviewed and website-verified; all18 Hebrew Gita chapters remain complete and website-verified. Japanese11 has a partial comparison of metadata/introduction/first20 full pairs/both Sources;35 pairs remain and the chapter is not counted. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Japanese Chapters11–12 fully compared and corrected, including all75 complete Meaning/Explanation pairs, metadata, introductions and complete Sources. Japanese11.37 now identifies Krishna himself as first creator, greater than Brahma, in both parts. Semantic review covers372/612 manuscripts and14509/23834 verse pairs;240 manuscripts and9325 pairs remain across14 unfinished editions. This source batch awaits checks after its commit. Existing validation retains the previous370-manuscript boundary ata6bf43d78a. All18 Hebrew Gita chapters remain complete and website-verified. English and original Sanskrit unchanged; automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -10089,10 +10131,10 @@
         "pt",
         "or",
         "si",
-        "he"
+        "he",
+        "ja"
       ],
       "remainingLanguages": [
-        "ja",
         "ne",
         "id",
         "th",
@@ -10108,7 +10150,8 @@
         "sw"
       ],
       "countsAsCompleteChapterReview": false,
-      "hebrewEvidence": "Existing full Hebrew11 comparison already records the first-creator clarification in both parts; current11.37 Meaning and Explanation re-read and confirmed. No additional chapter review counted."
+      "hebrewEvidence": "Existing full Hebrew11 comparison already records the first-creator clarification in both parts; current11.37 Meaning and Explanation re-read and confirmed. No additional chapter review counted.",
+      "japaneseEvidence": "Complete Japanese11 prose comparison now corrects both11.37 parts: Krishna greater than Brahma AND himself the first creator. Source fingerprints recorded; source commit and verification pending."
     }
   ],
   "scopeExpansion": {
@@ -10216,13 +10259,23 @@
       "language": "ja",
       "chapter": 11,
       "versePairs": 55,
-      "comparedVersePairs": 20,
-      "completeProseCompared": false,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
-      "queueFile": "docs/gita-fidelity-queues/ja-11-progress.json",
+      "completeProseCompared": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ja-11.json",
       "queueFileAvailable": true,
-      "nextAction": "Compare complete pairs11.21–11.55, including first-creator coordination11.37, before integrating/applying corrections and recording a full review."
+      "nextAction": "Full source comparison complete and corrections applied; await source commit and fresh verification."
+    },
+    {
+      "language": "ja",
+      "chapter": 12,
+      "versePairs": 20,
+      "completeProseCompared": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ja-12.json",
+      "queueFileAvailable": true,
+      "nextAction": "Full source comparison complete and corrections applied; await source commit and fresh verification."
     }
   ],
   "hebrewEdition": {

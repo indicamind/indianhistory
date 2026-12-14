@@ -1,0 +1,139 @@
+{
+  "language": "ja",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "569573a0a67ab53c063395a8be6ceda2c1b3651885c553f29a2db8e779a6eaa7",
+  "translationSha256AfterCorrections": "dcd40a2a544db0ab77654c545ea2acb22a248ee71714ea913beb4864dcdff5f4",
+  "completeProseCompared": true,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "corrections": [
+    [
+      "信愛、修習におけるさまざまな能力、そして信愛ある生き方の振る舞いを扱う全20節について、新たに書かれた意味と文脈に即した解説を示す。",
+      "信愛、修習におけるさまざまな能力、信愛ある生き方の振る舞いを扱う全20詩節の意味と文脈に即した解説を、独自に書かれた英語から日本語に訳したもの。"
+    ],
+    [
+      "各**解説**は、詩節が述べる内容、用語、論旨に沿っている。",
+      "各**解説**は、詩節が述べる内容、用語、論旨に沿った英語の解説を日本語に訳す。"
+    ],
+    [
+      "この問いは、第11章の顕現とクリシュナへの信愛の命じに続くものである。",
+      "この問いは、第11章で宇宙相を見たことと、クリシュナに献身せよという命令に続くものである。"
+    ],
+    [
+      "すべての生きとし生けるものの幸福を喜ぶゆえに",
+      "すべての存在の幸福を喜び"
+    ],
+    [
+      "すべての生きものの幸福を喜ぶ",
+      "すべての存在の幸福を喜ぶ"
+    ],
+    [
+      "他に分け隔てのないヨーガ",
+      "専一のヨーガ"
+    ],
+    [
+      "クリシュナは、すべての行為を自分に委ね、自分を最高の目標とみなし、自分を瞑想し、分け隔てのないヨーガによって自分を礼拝する信愛者たちを描写する。",
+      "クリシュナは、すべての行為を彼に委ね、彼を最高の目標とみなし、彼について瞑想し、専一のヨーガによって彼を礼拝する信愛者たちを描写する。"
+    ],
+    [
+      "私を瞑想し",
+      "私について瞑想し"
+    ],
+    [
+      "他のいかなる目標も彼らの信愛を分かち持たない",
+      "他のいかなる目標によっても彼らの信愛が分けられない"
+    ],
+    [
+      "私は速やかに、死すべき存在の大海からの救い手となる",
+      "私は間もなく、死すべき存在の大海からの救い手となる"
+    ],
+    [
+      "彼らの心は自分に没入しており、自分は速やかに彼らを救い出すと彼は言う。",
+      "彼らの心はクリシュナに没入しており、彼は間もなく彼らを救い出すと言う。"
+    ],
+    [
+      "いかなる生きものをも憎まず",
+      "いかなる存在をも憎まず"
+    ],
+    [
+      "いかなる生きものも憎まず",
+      "いかなる存在も憎まず"
+    ],
+    [
+      "所有意識と自我意識を離れ",
+      "所有への執着と自己中心性を離れ"
+    ],
+    [
+      "所有意識や自我意識を持たず",
+      "所有への執着も自己中心性も持たず"
+    ],
+    [
+      "苦しみと喜びにおいて均等",
+      "苦しみと幸福において均等"
+    ],
+    [
+      "寛容な者",
+      "赦す者"
+    ],
+    [
+      "快と苦において等しくあり、寛容である",
+      "快と苦において等しくあり、赦す者である"
+    ],
+    [
+      "高揚、憤り、恐れ",
+      "高揚、恨み、恐れ"
+    ],
+    [
+      "公平で、動ずることがなく",
+      "公平で、苦悩がなく"
+    ],
+    [
+      "すべての企て",
+      "すべての取り組み"
+    ],
+    [
+      "企ての放棄",
+      "取り組みの放棄"
+    ],
+    [
+      "狂喜することも憎むこともなく",
+      "喜ぶことも憎むこともなく"
+    ],
+    [
+      "喜びと苦しみにおいて均等",
+      "幸福と苦しみにおいて均等"
+    ],
+    [
+      "このうえなく私に愛おしい",
+      "私にとってきわめて愛おしい"
+    ],
+    [
+      "このうえなく自分に愛おしい",
+      "自分にとってきわめて愛おしい"
+    ],
+    [
+      "ここでの意味と解説は、テラング訳の再現ではなく、表示されるサンスクリットに基づく新たに書かれたものである。",
+      "ここでの意味と解説は、テラング訳の再現ではなく、表示されるサンスクリットに基づいて独自に書かれた英語の文章を日本語に訳したものである。"
+    ]
+  ],
+  "nextAction": "Commit source batch, then verify production build, manuscript/generated assets and scripture/search services.",
+  "findings": [
+    "Compared complete metadata/introduction, all20 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Clarified English-source provenance; Chapter11 vision; qualifying participles rather than an added causal because in12.4; UNDIVIDED yoga rather than impartial/non-discriminating yoga in12.6; meditation and attention directed to Krishna rather than an ambiguous self; SOON rather than merely fast deliverance; possessiveness and egoism rather than neutral ownership/self-awareness; forgiveness rather than tolerance; resentment Meaning versus intolerance Explanation; untroubled rather than merely unshaken; ALL undertakings rather than potentially only plots; rejoicing Explanation versus exulting Meaning without added frenzy; happiness versus joy; and EXCEEDINGLY dear rather than an added maximum-degree claim. English and Sanskrit/IAST unchanged.",
+    "12.1–5 retain the comparison of CONSTANT Krishna worshippers with IMPERISHABLE UNMANIFEST worshippers and MOST ACCOMPLISHED YOGA KNOWERS; his definite judgement, mindsONHIM/constantAPPLICATION/HIGHESTTRUST/most fullyjoined. All EIGHT object qualities remain: imperishable/indescribable/unmanifest/ALL PERVADING/inconceivable/unchanging/UNMOVING/constant. Shankara UNMANIFEST BRAHMAN versus Ramanuja SELF DISTINCT FROM MATTER remain distinct, not harmonised. FULL SENSE restraint/even understandingEVERYWHERE/DELIGHT WELFARE ALL BEINGS andTHEYTOO REACH HIM ALONE. Comparative GREATER DIFFICULTY for EMBODIED onUNMANIFEST path statedtwice, difficultnotimpossible; relationto12.2 judgement unchanged.",
+    "12.6–12 retain ALL ACTIONS surrenderedTO HIM/HIGHEST HIM/MEDITATE ONHIM/WORSHIP viaUNDIVIDED yoga, noOTHER AIM dividesdevotion. AttentionINHIM, HE becomesDELIVERER SOON fromOCEAN OF DEATH-BOUND EXISTENCE/cyclebirthdeath. BOTH mindANDunderstanding fixedHIM ALONE, thereafterDWELL INHIM ALONE andNO DOUBT. Actual explicitINABILITY conditions preserved: IF CANNOTSTEADY attention thenREPEATED PRACTICE, IF UNABLE EVEN repeatedpractice thenWORK FORHIM highestconcernandFULFILMENT, IF UNABLE EVEN THIS thenREFUGE HIS YOGA/SELF CONTROL/ALL ACTION FRUITS relinquished. All FOUR stages andall qualifiers maintained. KNOWLEDGE aboveREPEATED PRACTICE, MEDITATION aboveKNOWLEDGE, FRUIT RENUNCIATION aboveMEDITATION, IMMEDIATEPEACE unchanged; Shankara PRAISE foroneUNABLE precedingdisciplines versus Ramanuja DETACHED ACTION PREPARATION forNOTYETMASTERED knowledge/meditation preserved alongside explicit ranking.",
+    "12.13–20 retain NO HATRED TO ANYBEING/friendly/COMPASSION/NO POSSESSIVENESS OR EGOISM/even SUFFERING HAPPINESS/FORGIVING; ALWAYS CONTENT/YOGA DISCIPLINE/SELF GOVERNED/FIRM RESOLVE andBOTH mindUNDERSTANDING offeredHIM. WORLD NOT DISTRESSED BYDEVOTEE AND DEVOTEE NOT BYWORLD, elation/RESENTMENT inMeaning versusINTOLERANCE inExplanation/fear/AGITATION both directions. NoDEMANDS inMeaning/EXPECTATION inExplanation, PURE/CAPABLE/IMPARTIAL/UNTROUBLED/ALL UNDERTAKINGS RENOUNCED. NeitherEXULTS norHATES/GRIEVES/LONGS, relinquishes GOOD AND BAD unqualified. Even ENEMY/FRIEND/HONOUR/DISHONOUR/COLD/HEAT/HAPPINESS/SUFFERING/noATTACHMENT, BLAME/PRAISE, MeaningRESTRAINED SPEECH versus ExplanationSILENCE/mauni, contentWHATEVERCOMES/NO FIXED ABODE/aniketa/STEADY UNDERSTANDING/DEVOTION. AllDEARTOHIM recipientrelations kept. FAITHFULLY liveTHIS LIFE-GIVING DHARMA AS TAUGHT/HIM HIGHEST AIM/EXCEEDINGLY DEAR, nectar-like Explanation retained.",
+    "All3 complete Sources retain pinnedrevision/localcorrections/Devanagari/generatedIAST/no modernupstreamtranslations/commentary/Unlicense; Telang1882 volumeVIII ChapterXII publicdomaincomparison not reproduction andoriginal EnglishtranslatedtoJapaneseprovenance. Source3 names Shankara AND Ramanuja CONTRASTING UNMANIFEST identifications12.1–4 informing12.3, practical comparisons in IMMEDIATE SEQUENCE, no reproduction ofresearchsite moderntranslations; both12.3and12.12 interpretive distinctions retained. All5 URLs, exact1–3andtwo3citationmarkers, sourceHash/Sanskrit-sourcehash/metadataIDs/verseorder unchanged. Full comparison fingerprints recorded; source commit andverification remain."
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "objective": "Verify intent and meaning against the approved English in all 18 Gita chapters and all 33 translations; correct departures without rewriting the English or Sanskrit.",
+  "objective": "Verify intent and meaning against the approved English in all 18 Gita chapters and all 34 translations, including authoring the newly added Hebrew edition fresh from approved English; correct departures without rewriting English or Sanskrit.",
   "status": "in_progress",
   "reviewDate": "2026-12-14",
   "scope": {
@@ -37,10 +37,11 @@
       "it",
       "ms",
       "sw",
-      "fil"
+      "fil",
+      "he"
     ],
-    "expectedManuscripts": 594,
-    "expectedVersePairs": 23133
+    "expectedManuscripts": 612,
+    "expectedVersePairs": 23834
   },
   "method": [
     "Compare full prose directly, preserving agents and recipients, negation, quantities, degrees of certainty, doctrine and commentator attribution.",
@@ -2654,6 +2655,34 @@
       "findings": [
         "Read metadata, entire introduction, all 78 complete Meaning/Explanation pairs and every Source directly against approved English. Preserved renunciation versus relinquishment definitions, all three motives and posthumous fruit distinctions, every one of five causes including divine commentarial alternatives, right/wrong body/speech/mind actions, killing without killing or bondage with both non-agency/dependent-agency interpretations, all knowledge/action/agent/understanding/perseverance/happiness classifications, common nature versus one-self interpretations, all four varnas and their complete stated duties, own-work worship and faults, eligibility for Brahman versus established realisation, devotion/knowledge/entry sequence, action retained with grace, assurance and ruin warning, compulsory nature-driven fighting, the divine mechanism image, whole-being refuge, reflection and choice, all final commands and teaching exclusions/rewards, Arjuna's obedience and Sanjaya's closing judgement.",
         "Restored clarity rather than pleasantness/purity, cultivated understanding rather than mere maturation, vital breaths, grasping reality, egoistic self-assertion rather than display, capacity, active perseverance rather than patience, danger/security rather than fear/fearlessness, conceit, progressive delight through practice, continuing delusion rather than a final-result claim, patience and realised knowledge/sacred trust in the brahmin list, vigour/perseverance and cattle tending, full self-governance and freedom from action, domineering power and possessiveness, serene self, true knowing rather than Krishna-as-truth identification, whole being and abiding state rather than eternal place, secret rather than mysterious, explicit Krishna as devotion/refuge recipient, service-to-service comparison and its human/future qualifications, blessed worlds rather than people, undivided attention, literal hair-standing and fortune/flourishing/right policy. English, original Sanskrit, source hashes, metadata IDs, dates, all names, numbers, citations and exact URLs unchanged."
+      ]
+    },
+    {
+      "language": "he",
+      "chapter": 1,
+      "versePairs": 47,
+      "coverage": "fresh complete translation and full prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+      "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-01.md",
+      "translationSha256": "266f6cee235b4bb514ce13b7f613575fe06920b38811ef809242f1722a6df79b",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Authored Hebrew directly from the approved English, then compared complete metadata, both introduction paragraphs, ALL47 complete Meaning/Explanation pairs and ALL THREE complete Sources. This is a new Hebrew translation, not a machine translation or a revision of an existing Hebrew manuscript. Original English authorship is explicit; English and original Sanskrit/IAST are unchanged.",
+        "1.1–9: Dhritarashtra distinguishes MYSONS/PANDUSONS despite sharedKuru; Kurukshetra FIELD DHARMA notgenericmoralityreplacement. Sanjaya/Duryodhana/Drona speakers and militaryformations clear. Dhrishtadyumna DRUPADASON DRONASPUPIL intelligent trainedOPPOSINGCOMMANDER. Allnames Yuyudhana Virata Drupada Dhrishtaketu Chekitana Kashiking Purujit Kuntibhoja Shaibya Yudhamanyu Uttamaujas SubhadraSON Abhimanyu DraupadiSONS preserved andexplicit brave/vigorous/mah aratha ranks. Drona TWICEBORNFO REMOST explicitlyBrahmin religiousINITIATION, owncommanders Bhishma Karna KripaVICTORIOUS Ashvatthama Vikarna SomadattaSON exact; warriors readyDIE MYSAKE distinctrecipient.",
+        "1.10–18: Meaning followsINSUFFICIENTOWN protectedBHISHMA versusSUFFICIENTTHEIRS protectedBHIMA; Explanation BOTH insufficiency/anxiety andunlimited/boast readings, SHRIDHARAunable versusBALADEVAimmeasurable, no inventedresolution, nextprotectBhishmainstruction compatibleBOTH. AllassignedapproachesprotectHIM. Bhishma VALIANTELDER notoldestclaim, GRANDSIRE LIONROAR delightDURYODHANA. CONCHES kettledrums smallDRUMS HORNS allsoundcollective. Whitehorses greatCHARIOT MADHAVAKRISHNA PANDUSONARJUNA DIVINEconches. HrishikeshaPANCHAJANYA DhananjayaDEVADATTA BhimaVRIKODARA PAUNDRA; Yudhishthira KUNTISON ANANTAVIJAYA NakulaSUGHOSHA SahadevaMANIPUSHPAKA exactfivebrothers. KashikinggreatARCHER ShikhandiMAHARATHA Dhrishtadyumna Virata SATYAKIUNDEFEATED notinvincible. Drupada/DraupadiSONS/SubhadraMIGHTYARMEDSON individualconches; LORDOFEARTH SANJAYAaddressDHRITARASHTRA.",
+        "1.19–30: SOUND earthSKY tearsHEARTS fear/courage notphysicalheartinjury. Arjuna MONKEYBANNER bowraised clashBEGINNING stillintendFIGHT. Speakertransition O KING SANJAYAtoking versusARJUNA toHRISHIKESHA/ACHYUTAKRISHNA CHARIOTEER BETWEENBOTHARMIES. Inspectwarriors whomMUSTFIGHT, OTHERsidepleaseILLMINDEDDURYODHANA ARJUNASassessment noteditorassertion. GUDAKESHA speaks HRISHIKESHA moves EXCELLENTCHARIOT descendantBHARATAaddressDHRITARASHTRA. STOPBEFOREBHISHMA DRONA OTHERRULERS KURUS commonLINEAGE. FATHERSinclFATHERGENERATION PANDUALREADYDEAD no resurrectedfather; allGRANDFATHERS TEACHERS MATERNALUNCLES BROTHERS SONS GRANDSONS FRIENDS; FATHERSINLAW/WELLWISHERS BOTHARMIES, sharedfamilybothsides. CompassionANDsorrow ArjunasOWNPEOPLE. ALL4LIMBweakness MOUTHdry BODYtremble HAIRrise, GANDIVAslips SKINBURN CANNOTSTEADY mindSEEMSREEL qualifierdistinctfromdefinitebodilyfailure.",
+        "1.31–39: ADVERSESIGNS NO GOOD OWNPEOPLEKILLINBATTLE notmerelyunwantedsigns. KESHAVA/GOVINDAADDRESSES Krishna no otheragents; NOVICTORY KINGSHIPPLEASURES KINGDOM ENJOYMENT EVENLIFE desired; sameRELATIVES FORWHOSESAKE desiredrewards present riskLIFEandPOSSESSIONS. AllTEACHERS FATHERS SONS GRANDFATHERS MATERNALUNCLES FATHERSINLAW GRANDSONS BROTHERSINLAW OTHERRELATIVES exact. NO KILL EV ENIFTHEYKILLME notEVEN3WORLDSsoLESSearth. AGGRESSORS andSIN BOTH preserved contradictionwithinArjunareasoning, shouldNOTkillbecauseOWNRELATIVES no prescriptiveeditorreplacement. OpponentsGREEDBLINDED FAMILYDESTROY WRONG/FRIENDBETRAY SIN, OURSIDESEESwhyNOTTURNfromsin, JanardanaKrishnaaddress allagentsnegationsconditional clear.",
+        "1.40–47: LONGSTANDINGfamilyDUTY/TRADITION perish familydestroy thenADHARMAWHOLEfamily, kuladharma INHERITEDDUTYRITESTRADITION all3. WOMENCORRUPTED thenVARNAMIXING varnasankara, DISTINCTVARNALINEAGES claim attributedARJUNA unsoftened. MIXbringsHELL BOTHFAMILYDESTROYERS ANDFAMILY; ANCESTORSFALL because RICEBALLWATER offerings CEASE, livingDEAD ritualeffectliteral. DestroyersFAULTS produceMIX uprootSOCIALGROUP/JATIDHARMA FAMILY/KULADHARMA inheritedsocialritualorder. HEARDTRADITION familydutylost INDEFINITEHELL aniyatam exactduration noteternalnotcertainend; THREATENEDPUNISHMENT explicit. WEINCLUDINGARJUNA greedGREAT SIN readyKILLOWNPEOPLE sameaccusationopponents1.38nowself. IFARMEDDHRITARASHTRASONSKILL MEUNARMED NONRESISTING BETTERTHANFIGHT exactagentrecipient/asymmetricweapons; deathpreferredliteral. SANJAYAresumes ARJUNASITSCHARIOT BOWANDARROWS FALL GRIEF KrishnaREPLYCh2 conditioncontinues.",
+        "All THREE Sources exactpinnedSanskrit revision/Unlicense/localtranscriptionANDUnicodeordering corrections/IASTgeneratedfromDISPLAYEDDEVANAGARI notanotheredition/no upstreamMODERNtranslationswordmeaningscommentary; TELANGKashinathTrimbak1882VIII I PUBLICDOMAIN comparisonNARRATIVEVOCAB ORIGINALENGLISH notTelangphrasing; SHRIDHARABALADEVA1.10 readings withgrammar analysis consultedONLYcomparison. ALLURLs,citations,chapterIDs and Sanskrit terms preserved. Final editorial corrections clarify grandsire without literal great-father claim, mighty-arm without multiple arms, elder without oldest, threatened punishment, readiness rather than training, and Arjuna fighting rather than commanding."
       ]
     },
     {
@@ -8478,16 +8507,13 @@
     }
   ],
   "nextReview": {
-    "language": "ja",
-    "chapter": 7,
-    "completedRanges": [
-      "metadata and introduction",
-      "7.1–7.30 complete Meaning and Explanation",
-      "complete Sources"
-    ],
+    "language": "he",
+    "chapter": 2,
+    "completedRanges": [],
     "remainingRanges": [
-      "apply queued corrections",
-      "compare Japanese Chapter 8",
+      "author full Hebrew metadata and introduction from approved English",
+      "author and compare all 72 complete Meaning and Explanation pairs",
+      "translate and compare complete Sources",
       "commit and verify correction batch"
     ]
   },
@@ -8511,7 +8537,9 @@
         "all-language offline extension",
         "offline ZIP"
       ],
-      "warnings": "Existing bundle and component stylesheet budget warnings remain."
+      "warnings": "Existing bundle and component stylesheet budget warnings remain.",
+      "translationLanguageCount": 33,
+      "coversExpandedHebrewScope": false
     },
     "generatedAssetComparison": {
       "command": "node .codex-tmp/gita-checkpoint-assets.cjs",
@@ -8664,15 +8692,22 @@
         "method": "all complete changed Meaning/Explanation blocks in the committed Odia and Sinhala editions and all reviewed Japanese chapters; compare manuscripts against the original fidelity baseline; source/package equality is separately required"
       },
       "semanticReviewReplacedByAutomation": false
+    },
+    "hebrewBatch": {
+      "chapters": [
+        1
+      ],
+      "result": "awaiting checks after source commit",
+      "scope": "fresh Hebrew Chapter 1; previous full build and runtime checks cover the original 33 translations only"
     }
   },
   "completion": {
-    "reviewedManuscripts": 348,
-    "remainingManuscripts": 246,
-    "reviewedVersePairs": 13599,
-    "remainingVersePairs": 9534
+    "reviewedManuscripts": 349,
+    "remainingManuscripts": 263,
+    "reviewedVersePairs": 13646,
+    "remainingVersePairs": 10188
   },
-  "validationStatus": "All 18 chapters in each of 19 completed editions, plus Japanese Chapters 1–6, have complete prose comparisons with matching current source fingerprints. Fresh integrity, 299 unit tests, full production/offline build, all-package asset comparison, ZIP comparison and actual runtime service checks passed for the 348-manuscript checkpoint. The remaining 246 manuscripts across 14 editions remain in scope, starting with Japanese Chapter 7. The isolated application snapshot excludes independent application/content changes. Independent mainline commit bc711af67 added Hebrew without Gita manuscripts; the current shared gate therefore publishes English commentary and withholds translated chapters, and this checkpoint preserves that gate without restoring withdrawn assets. Structural and runtime checks do not prove semantic fidelity.",
+  "validationStatus": "Scope expanded at the user's request to include all 18 fresh Hebrew translations: 612 manuscripts and 23,834 verse pairs across 34 languages. Source comparison covers 349 manuscripts and 13,646 pairs, including fresh Hebrew Chapter 1. The Hebrew batch awaits checks after its source commit. The preceding 348-manuscript checkpoint passed all recorded checks in the original 33-translation application snapshot; those checks do not cover the new Hebrew scope. Seventeen Hebrew chapters still require authorship. Japanese Chapters 7–8 have full comparison queues but are not counted until corrections are applied. Structural/runtime checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -8712,9 +8747,105 @@
         "tr",
         "it",
         "ms",
-        "sw"
+        "sw",
+        "he"
       ],
       "countsAsCompleteChapterReview": false
     }
-  ]
+  ],
+  "scopeExpansion": {
+    "date": "2026-12-14",
+    "language": "he",
+    "userInstruction": "actually you have to hebrew as well.. you will write them fresh because it's a newly added language..",
+    "additionalManuscripts": 18,
+    "additionalVersePairs": 701,
+    "previousScope": {
+      "chapters": 18,
+      "languages": [
+        "hi",
+        "bn",
+        "ta",
+        "te",
+        "mr",
+        "ur",
+        "gu",
+        "kn",
+        "ml",
+        "pa",
+        "sa",
+        "es",
+        "fr",
+        "ar",
+        "zh",
+        "pt",
+        "or",
+        "si",
+        "ja",
+        "ne",
+        "id",
+        "th",
+        "de",
+        "fa",
+        "ru",
+        "ks",
+        "ko",
+        "vi",
+        "tr",
+        "it",
+        "ms",
+        "sw",
+        "fil"
+      ],
+      "expectedManuscripts": 594,
+      "expectedVersePairs": 23133
+    },
+    "previousVerifiedCheckpoint": "3f3bc0b1d8eb4b99660ccd53c46ef54ae8d6d64e"
+  },
+  "queuedComparisons": [
+    {
+      "language": "ja",
+      "chapter": 7,
+      "versePairs": 30,
+      "completeProseCompared": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "queueFile": ".codex-tmp/ja-7-fidelity-queue.json"
+    },
+    {
+      "language": "ja",
+      "chapter": 8,
+      "versePairs": 28,
+      "completeProseCompared": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "queueFile": ".codex-tmp/ja-8-fidelity-queue.json"
+    }
+  ],
+  "hebrewEdition": {
+    "authoredChapters": [
+      1
+    ],
+    "remainingChapters": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "wholeEditionComplete": false,
+    "method": "Codex authors directly from approved English; no translation API or browser translation. Each full Meaning, Explanation and Sources section is compared before being counted.",
+    "publication": "Keep existing completeness gate; no release assertion for the unfinished Hebrew edition."
+  }
 }

@@ -3090,6 +3090,60 @@
       ]
     },
     {
+      "language": "he",
+      "chapter": 15,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+      "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-15.md",
+      "translationSha256": "7820cdc0156c86c769bfd2d682bea0dd49c4c776680215ba69fc629d50fb86e4",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "both introductions",
+        "all20 complete Meaning/Explanation pairs",
+        "all5 complete Sources"
+      ],
+      "findings": [
+        "Authored fresh from approved English and compared complete metadata, both introductions, all20 full Meaning/Explanation pairs and all5 Sources. Clarified apparent not visible-real division15.7, enduringexperiencer ascontinuingexistencenotperseverance15.16, touchassensorycapacity15.9, and natural unambiguous Hebrew terms forperishable/imperishable.",
+        "Preserved ENDURINGnotindestructibleworldTREE ROOTSABOVE BRANCHESBELOW VEDICHYMNLEAVES WHOknowTREEknowVEDAS, branchesBOTHaboveBELOW THREEqualitiesNOURISH SENSEOBJECTSNEWSHOOTS furtherrootsBELOWhumanworld ACTIONBONDAGE, formNOTgraspedMeaning versusCANNOTgraspExplanation ALLformEND BEGINNINGFIRMFOUNDATION, DEEPROOTS STRONGWEAPONNONATTACHMENTCUT THEN seekNORETURNSTATE REFUGEPRIMALPERSON sourceANCIENTworldcourse correctsequence.",
+        "Allqualifications prideDELUSIONFREE attachmentFAULTconquered CONSTANTSELF desiresturnedAWAY pleasurePAINOPPOSITESFREE UNDELUDEDattainIMPERISHABLEstate; NOSUN NO MOON NOFIRE supremeABODE reachedNORETURN; eternalPORTIONMYSELF livingSELF drawsNATURESENSESMINDSIXTH withShankaraAPPARENTdivisionCONDITIONLIMITS supremeSELF PARTLESS vsRamanujaREALDEPENDENTCONSTITUENT ofLORD noharmonisation.",
+        "15.8 bodyLORDACQUIRESBODY ANDDEPARTScarriesTHESEsensesMIND scentsfromRESTINGPLACESMeaning/SOURCESExplanation sameSELFthroughDEATHREBIRTH.15.9ALL5 hearingSIGHTTOUCHTASTESMELL MINDadditionalinstrument livingSELFexperiences notexperiencedperson.15.10 deludedFAILperceive notaddedINABILITY departingREMAININGEXPERIENCINGgunas knowledgeEYEsees.15.11 EFFORTYOGISperceiveSELFwithin versusUNPREPAREDSELVES LACKINGunderstanding EVENIFSTRIVE nofalseabsenceeffort.",
+        "15.12radianceSUN WHOLEworld MOONFIRE ALLHIS,15.13ENTEREARTH POWERsupportBEINGS becomingSOMA fullNOURISHINGSAP ALLPLANTS EtheirSAP SomaMOONattributionSource5.15.14UNIVERSALFIRElivingBODIES pranaANDapana VITALBREATHS FOURFOODtypes chewingDRINKINGLICKINGSUCKING exampleswithvariationSources, notmerelyairmovement.15.15 EVERYHEART sourceMEMORY KNOWLEDGE ANDTHEIRLOSS IALONE knownALLVEDAS makerVEDANTA knowerVEDAS.",
+        "15.16 TWOPERSONSperishableALLBEINGS andimperishableUNCHANGING disputedidentifications ShankaraUNMANIFESTCAUSALPOWER RamanujaBOUNDvsLIBERATEDselves OTHERcommentatorschangingBODIESenduringEXPERIENCER.15.17 HIGHESTPERSONANOTHERdistinctBOTH calledSUPREMESELF imperishableLORD ENTERSANDsustainsTHREEworlds.15.18 ITRANSCENDperishable HIGHEREVENimperishable titlePURUSHOTTAMA WORLDANDVEDA recognised.15.19 UNDELUDED knowingHIMinthisway KNOWWHOLE notunqualifiedknowingallfacts worshipWHOLEBEING notjustmind.15.20 MOSTSECRET sinless/Bharataaddresses understandingwise ACCOMPLISHEDWHATSHOULDACCOMPLISHED.",
+        "All5fullSources exactrevisionIASTlocalcorrections noimportupstreammodern/Unlicense/Telang1882VIII XV originalEnglishprovenance; ShankaraRamanujaamsha15.7traditionalreadings, pluraldistinctinterpretations15.16, SomaMOONfoodFOURMODES somecategoryVARIATION15.13–14, ALLURLs citationsmetadata andverseorder preserved; English and Sanskritunchanged."
+      ]
+    },
+    {
+      "language": "he",
+      "chapter": 16,
+      "versePairs": 24,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+      "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-16.md",
+      "translationSha256": "05b50176f2b44e2814a52e150f51a4bd0455de3e003081b8c49ff2638841c7cc",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "both introductions",
+        "all24 complete Meaning/Explanation pairs",
+        "all2 complete Sources"
+      ],
+      "findings": [
+        "Authored fresh from approved English; separately compared complete metadata, both introductions, all24 complete Meaning/Explanation pairs and both complete Sources. Corrected fierce deeds to violent deeds consistent with the explicit source explanation; removed the narrowing of observances to commandments, and made the denial of all three outcomes in16.23 explicit. English and Sanskrit unchanged.",
+        "Preserved every divine quality in16.1–3, knowledge-yoga Meaning versus knowledge AND yoga Explanation, vigour versus resolve, shame as restraint against dishonour, all six asuric qualities, false display of virtue or religious standing, held-to-lead qualifier in16.5 Meaning versus direct assertion Explanation, Arjuna born divine and do-not-grieve, two created kinds based on devas/asuras. In16.7 Krishna states absence of purity/conduct/truth, not that he deprives people of them; action versus restraint, scripture authority, and full closing cross-reference retained.",
+        "16.8 retains godless world without truth/foundation/Lord, male-female sexual union and desire as claimed sole cause, attributed as the asuric position reported by Krishna.16.9 selves lost, small understanding, fierce/violent harmful deeds, enemies and WORLD DESTRUCTION remain literal.16.10 insatiable desire, pretence/pride/intoxication, delusion producing false convictions and impure commitments, with beliefs and observances distinguished.16.11 immeasurable anxiety UNTIL DEATH, enjoyment as HIGHEST END and nothing beyond;16.12 HUNDREDS of expectation cords, BOTH desire and anger, wealth through UNJUST MEANS for enjoyment, retained without softening.",
+        "16.13–15 quoted FIRST-PERSON acquisition, planned future wishes and more wealth, enemy ALREADY killed and OTHERS WILL BE KILLED, lord/enjoyer/successful/powerful/happy, noble BIRTH and unequal rank, future sacrifice/GIVING/rejoicing and explicit IGNORANCE remain.16.16 literal IMPURE HELL, many thoughts, NET of delusion, attachment and culmination retained.16.17 self-glorification/rigidity/obstinacy/wealth AND honour intoxication, sacrifice IN NAME ALONE, pretence/display and prescribed observances, proper performance distinguished.",
+        "16.18 egoism/FORCE/arrogance/desire/ANGER plus resentment, hate KRISHNA indwelling BOTH OWN AND OTHERS BODIES, grounds for punishment and repeated asuric births.16.19 Krishna HIMSELF repeatedly CASTS hateful/CRUEL/INAUSPICIOUS LOWEST HUMANS into asuric wombs WITHIN SAMSARA.16.20 delusion BIRTH AFTER BIRTH, failure rather than added incapacity to reach him, EVEN LOWER condition and further degradation remain explicit. No sanitising literal punishment or birth hierarchy.",
+        "16.21 ALL THREE desire/anger/greed gates of HELL DESTROY THE SELF and must be abandoned;16.22 FREED FROM THREE DARK gates then acts for SELF GOOD and thereby HIGHEST GOAL, reverse course to asuric descent.16.23 scripture abandoned for desire impulses yields NONE OF PERFECTION/HAPPINESS/HIGHEST GOAL; scriptural instruction versus desire antecedents explicit.16.24 scripture as authority for BOTH SHOULD/SHOULD NOT, KNOW prescribed action AND ACT HERE; next question faith-worship without scriptural directions retained.",
+        "Both complete Sources preserve fixed revision, local transcription corrections, Devanagari/IAST, no modern upstream prose, Unlicense, Telang1882 volumeVIII chapterXVI, public-domain comparison and original English provenance rendered as Hebrew translation of original English writing. All three source URLs exact, including original chaper-xvi spelling; citation range1–2 and all verse IDs/order unchanged."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -8912,21 +8966,13 @@
   ],
   "nextReview": {
     "language": "he",
-    "chapter": 15,
-    "draftFile": ".gita-fidelity-work/he-chapter-15.md",
-    "progressFile": ".gita-fidelity-work/he-15-progress.json",
-    "completedRanges": [
-      "title",
-      "excerpt",
-      "tags",
-      "both introductions",
-      "all20 complete Meaning/Explanation pairs",
-      "all5 complete Sources"
-    ],
+    "chapter": 17,
+    "completedRanges": [],
     "remainingRanges": [
-      "assemble sourceHash and final manuscript",
-      "commit source and review record",
-      "verify build and generated/runtime/offline assets"
+      "author complete metadata and both introductions",
+      "author and compare all28 complete Meaning/Explanation pairs",
+      "translate and compare complete Sources",
+      "commit complete manuscript, then verify"
     ],
     "countedAsReviewed": false
   },
@@ -9947,12 +9993,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 362,
-    "remainingManuscripts": 250,
-    "reviewedVersePairs": 14150,
-    "remainingVersePairs": 9684
+    "reviewedManuscripts": 364,
+    "remainingManuscripts": 248,
+    "reviewedVersePairs": 14194,
+    "remainingVersePairs": 9640
   },
-  "validationStatus": "Hebrew Chapters 13–14 committed first and verified against the committed source/application snapshot at e0a4f3e7bf991f6dc9f8ed720a5d65a534803959: 305 unit tests, translation checks, full website/offline build, 608-manuscript audit, all 494 published Gita payloads, 6384 searches and byte-exact 4874-file ZIP. All 362 full semantic comparisons remain bound to current English and translation fingerprints, covering 14150/23834 verse pairs; 250 manuscripts and 9684 pairs remain. Hebrew 1–14 authored and verified; 15–18 incomplete. Hebrew 15 full fresh draft compared but not yet assembled, committed or counted. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Hebrew Chapters15–16 fully authored and compared against approved English, including all44 complete Meaning/Explanation pairs, metadata, introductions and complete Sources. Source review covers364/612 manuscripts and14194/23834 verse pairs;248 manuscripts and9640 pairs remain. Chapters15–16 await fresh checks after their source commit. Historical structural/build/runtime results below retain their previous362-manuscript verification boundary. Current application commit bbd6da0c5e removed the Chrome extension; do not claim historical offline verification applies to the current application. English and Sanskrit unchanged; automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -10085,11 +10131,11 @@
       11,
       12,
       13,
-      14
+      14,
+      15,
+      16
     ],
     "remainingChapters": [
-      15,
-      16,
       17,
       18
     ],

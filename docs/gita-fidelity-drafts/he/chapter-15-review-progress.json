@@ -41,11 +41,10 @@
       "המתכלה"
     ]
   ],
-  "countedAsReviewed": false,
+  "countedAsReviewed": true,
   "remaining": [
-    "assemble sourceHash and final manuscript",
     "commit source and review record",
-    "verify build and generated/runtime/offline assets"
+    "verify current website build, generated assets and reader"
   ],
   "findings": [
     "Authored fresh from approved English and compared complete metadata, both introductions, all20 full Meaning/Explanation pairs and all5 Sources. Clarified apparent not visible-real division15.7, enduringexperiencer ascontinuingexistencenotperseverance15.16, touchassensorycapacity15.9, and natural unambiguous Hebrew terms forperishable/imperishable.",
@@ -55,5 +54,6 @@
     "15.12radianceSUN WHOLEworld MOONFIRE ALLHIS,15.13ENTEREARTH POWERsupportBEINGS becomingSOMA fullNOURISHINGSAP ALLPLANTS EtheirSAP SomaMOONattributionSource5.15.14UNIVERSALFIRElivingBODIES pranaANDapana VITALBREATHS FOURFOODtypes chewingDRINKINGLICKINGSUCKING exampleswithvariationSources, notmerelyairmovement.15.15 EVERYHEART sourceMEMORY KNOWLEDGE ANDTHEIRLOSS IALONE knownALLVEDAS makerVEDANTA knowerVEDAS.",
     "15.16 TWOPERSONSperishableALLBEINGS andimperishableUNCHANGING disputedidentifications ShankaraUNMANIFESTCAUSALPOWER RamanujaBOUNDvsLIBERATEDselves OTHERcommentatorschangingBODIESenduringEXPERIENCER.15.17 HIGHESTPERSONANOTHERdistinctBOTH calledSUPREMESELF imperishableLORD ENTERSANDsustainsTHREEworlds.15.18 ITRANSCENDperishable HIGHEREVENimperishable titlePURUSHOTTAMA WORLDANDVEDA recognised.15.19 UNDELUDED knowingHIMinthisway KNOWWHOLE notunqualifiedknowingallfacts worshipWHOLEBEING notjustmind.15.20 MOSTSECRET sinless/Bharataaddresses understandingwise ACCOMPLISHEDWHATSHOULDACCOMPLISHED.",
     "All5fullSources exactrevisionIASTlocalcorrections noimportupstreammodern/Unlicense/Telang1882VIII XV originalEnglishprovenance; ShankaraRamanujaamsha15.7traditionalreadings, pluraldistinctinterpretations15.16, SomaMOONfoodFOURMODES somecategoryVARIATION15.13–14, ALLURLs citationsmetadata andverseorder preserved; English and Sanskritunchanged."
-  ]
+  ],
+  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-15.md"
 }

@@ -1,0 +1,63 @@
+{
+  "language": "he",
+  "chapter": 16,
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-16.md",
+  "fullDraft": true,
+  "fullRead": true,
+  "authoredVersePairs": 24,
+  "comparedVersePairs": 24,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "both introductions",
+    "all24 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "corrections": [
+    [
+      "לכשלים בקיום המצוות ובאופי",
+      "לכשלים בהקפדה על כללי ההתנהלות ובאופי"
+    ],
+    [
+      "מעשים עזים",
+      "מעשים אלימים"
+    ],
+    [
+      "האמונות והמצוות שבאמצעותן",
+      "האמונות והמנהגים שהם מקיימים ושבאמצעותם"
+    ],
+    [
+      "ללא קיום נאות של המצוות",
+      "ללא הקפדה ראויה על כללי הפולחן"
+    ],
+    [
+      "בלי קיום המצוות שנקבעו",
+      "בלי קיום כללי הפולחן שנקבעו"
+    ],
+    [
+      "ובלתי מבשרי הטוב האלה",
+      "ושאינם מבשרי טוב האלה"
+    ],
+    [
+      "אינו משיג שלמות, אושר או את המטרה העליונה",
+      "אינו משיג לא שלמות, לא אושר ולא את המטרה העליונה"
+    ]
+  ],
+  "countedAsReviewed": true,
+  "remaining": [
+    "commit source and review record",
+    "verify current website build, generated assets and reader"
+  ],
+  "findings": [
+    "Authored fresh from approved English; separately compared complete metadata, both introductions, all24 complete Meaning/Explanation pairs and both complete Sources. Corrected fierce deeds to violent deeds consistent with the explicit source explanation; removed the narrowing of observances to commandments, and made the denial of all three outcomes in16.23 explicit. English and Sanskrit unchanged.",
+    "Preserved every divine quality in16.1–3, knowledge-yoga Meaning versus knowledge AND yoga Explanation, vigour versus resolve, shame as restraint against dishonour, all six asuric qualities, false display of virtue or religious standing, held-to-lead qualifier in16.5 Meaning versus direct assertion Explanation, Arjuna born divine and do-not-grieve, two created kinds based on devas/asuras. In16.7 Krishna states absence of purity/conduct/truth, not that he deprives people of them; action versus restraint, scripture authority, and full closing cross-reference retained.",
+    "16.8 retains godless world without truth/foundation/Lord, male-female sexual union and desire as claimed sole cause, attributed as the asuric position reported by Krishna.16.9 selves lost, small understanding, fierce/violent harmful deeds, enemies and WORLD DESTRUCTION remain literal.16.10 insatiable desire, pretence/pride/intoxication, delusion producing false convictions and impure commitments, with beliefs and observances distinguished.16.11 immeasurable anxiety UNTIL DEATH, enjoyment as HIGHEST END and nothing beyond;16.12 HUNDREDS of expectation cords, BOTH desire and anger, wealth through UNJUST MEANS for enjoyment, retained without softening.",
+    "16.13–15 quoted FIRST-PERSON acquisition, planned future wishes and more wealth, enemy ALREADY killed and OTHERS WILL BE KILLED, lord/enjoyer/successful/powerful/happy, noble BIRTH and unequal rank, future sacrifice/GIVING/rejoicing and explicit IGNORANCE remain.16.16 literal IMPURE HELL, many thoughts, NET of delusion, attachment and culmination retained.16.17 self-glorification/rigidity/obstinacy/wealth AND honour intoxication, sacrifice IN NAME ALONE, pretence/display and prescribed observances, proper performance distinguished.",
+    "16.18 egoism/FORCE/arrogance/desire/ANGER plus resentment, hate KRISHNA indwelling BOTH OWN AND OTHERS BODIES, grounds for punishment and repeated asuric births.16.19 Krishna HIMSELF repeatedly CASTS hateful/CRUEL/INAUSPICIOUS LOWEST HUMANS into asuric wombs WITHIN SAMSARA.16.20 delusion BIRTH AFTER BIRTH, failure rather than added incapacity to reach him, EVEN LOWER condition and further degradation remain explicit. No sanitising literal punishment or birth hierarchy.",
+    "16.21 ALL THREE desire/anger/greed gates of HELL DESTROY THE SELF and must be abandoned;16.22 FREED FROM THREE DARK gates then acts for SELF GOOD and thereby HIGHEST GOAL, reverse course to asuric descent.16.23 scripture abandoned for desire impulses yields NONE OF PERFECTION/HAPPINESS/HIGHEST GOAL; scriptural instruction versus desire antecedents explicit.16.24 scripture as authority for BOTH SHOULD/SHOULD NOT, KNOW prescribed action AND ACT HERE; next question faith-worship without scriptural directions retained.",
+    "Both complete Sources preserve fixed revision, local transcription corrections, Devanagari/IAST, no modern upstream prose, Unlicense, Telang1882 volumeVIII chapterXVI, public-domain comparison and original English provenance rendered as Hebrew translation of original English writing. All three source URLs exact, including original chaper-xvi spelling; citation range1–2 and all verse IDs/order unchanged."
+  ],
+  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-16.md"
+}

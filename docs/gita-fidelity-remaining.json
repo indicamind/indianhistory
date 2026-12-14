@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "bbd6da0c5e801cd9eb80388ad4ae5a61bf18e3cb",
+  "inspectedCommit": "0d4ef31ae79862c329346a2e3e841ca5b0a60a69",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "772f7651bdc31a4226d7d20a52bd4a94721e0a0b674eab96d56b0d0422a950e9",
+  "ledgerSha256": "93ee4dfe7052b98ec1b7161bd38b7d86eb78df74770af1cc6bec3c2c729ea95d",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 362,
-    "remainingManuscripts": 250,
-    "reviewedVersePairs": 14150,
-    "remainingVersePairs": 9684,
-    "existingManuscripts": 608,
-    "existingVersePairs": 23684,
-    "missingManuscripts": 4
+    "reviewedManuscripts": 364,
+    "remainingManuscripts": 248,
+    "reviewedVersePairs": 14194,
+    "remainingVersePairs": 9640,
+    "existingManuscripts": 610,
+    "existingVersePairs": 23728,
+    "missingManuscripts": 2
   },
-  "reviewedFingerprintsMatched": 362,
+  "reviewedFingerprintsMatched": 364,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -25,33 +25,10 @@
     "complete Sources"
   ],
   "missing": [
-    "content/translations/he/articles/bhagavad-gita-chapter-15.md",
-    "content/translations/he/articles/bhagavad-gita-chapter-16.md",
     "content/translations/he/articles/bhagavad-gita-chapter-17.md",
     "content/translations/he/articles/bhagavad-gita-chapter-18.md"
   ],
-  "pendingDrafts": [
-    {
-      "chapter": 15,
-      "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-15.md",
-      "draftSha256": "90337cf13a1e644e720b35eb1fd42eb6d1c7c2f0c98a533eda2e59ecc7027180",
-      "progressFile": "docs/gita-fidelity-drafts/he/chapter-15-review-progress.json",
-      "versePairs": 20,
-      "separatelyCompared": true,
-      "countedAsReviewed": false,
-      "nextAction": "assemble final manuscript, commit source, then verify"
-    },
-    {
-      "chapter": 16,
-      "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-16.md",
-      "draftSha256": "bc71e31680f242988cca257496d72b95b24d5a525a55ffaa11b6b97d9e5f7d18",
-      "progressFile": null,
-      "versePairs": 24,
-      "separatelyCompared": false,
-      "countedAsReviewed": false,
-      "nextAction": "perform separate full prose comparison before assembly and commit"
-    }
-  ],
+  "pendingDrafts": [],
   "lostQueues": [
     {
       "language": "ja",
@@ -876,11 +853,11 @@
         11,
         12,
         13,
-        14
+        14,
+        15,
+        16
       ],
       "remainingChapters": [
-        15,
-        16,
         17,
         18
       ]
@@ -3837,30 +3814,6 @@
       "expectedSourceHash": "ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464",
       "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-18.md",
       "translationSha256": "3c2d3f538163b371bb5196b7636aebfbda2c815e87cad8f18f383859c8f57dea",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "he",
-      "chapter": 15,
-      "versePairs": 20,
-      "action": "author fresh from approved English, then compare complete prose",
-      "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
-      "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
-      "expectedSourceHash": "51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026",
-      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-15.md",
-      "translationSha256": null,
-      "countedAsReviewed": false
-    },
-    {
-      "language": "he",
-      "chapter": 16,
-      "versePairs": 24,
-      "action": "author fresh from approved English, then compare complete prose",
-      "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
-      "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
-      "expectedSourceHash": "7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9",
-      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-16.md",
-      "translationSha256": null,
       "countedAsReviewed": false
     },
     {

@@ -1,0 +1,169 @@
+{
+  "language": "ja",
+  "chapter": 14,
+  "versePairs": 27,
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-14.md",
+  "translationSha256BeforeCorrections": "37a781e51b37b270e509be9c547e45360e7abec642b47e72054bc7dbb3f7e291",
+  "reviewedAtSourceCommit": "f77bb0fd0ce42a9b1eb006f4333d6ca67e0cfacd",
+  "completeProseCompared": true,
+  "comparedVersePairs": 27,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all27 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete title/excerpt/tags/introduction, ALL27 complete Meaning/Explanation pairs and ALL3 complete Sources against approved English. Corrected IMPERISHABLE SELF rather than IMPERISHABLE BODY in introduction/14.5, self INBODY rather than self HARBOURINGBODY throughout; introduction DEVOTION explicitly TO KRISHNA not ambiguous devotiontoliberatedperson. Desired results not normative desirable results, ordinary undertaking/works not businessschemes, SELF-DRIVEN not morallySELFISH undertakings, BIRTH notlife inthreefoldsufferings. English-original Japanese provenance added to excerpt, introductory Explanation description and Telang note.",
+    "14.1–5 retain AGAIN HIGHEST/BEST KNOWLEDGE, ALL SAGES SUPREME PERFECTION FROMHERE; REFUGE INKNOWLEDGE andSADHARMYA LIKENESS notidentitywithdivinenature, NO BIRTH ATCREATION AND NO DISTRESS ATDISSOLUTION. GREAT BRAHMAN MYWOMB, KRISHNA PLACESSEED, ALL BEINGS andEVERY FORM OFEVERY WOMB withoutspeciesexclusions, natureWOMB versusKRISHNA SEEDGIVING FATHER. Sattva/rajas/tamas allBORN OFNATURE bindingIMPERISHABLE EMBODIED SELF WITHINBODY, imperishabilityITSELF notliberating.",
+    "14.6–13 retain SATTVA pure/ILLUMINATING/DISORDERFREE bindingBOTH HAPPINESS AND KNOWLEDGE andMUST STILL TRANSCEND, RAJAS PASSION WITH CRAVING AND ATTACHMENT bindingACTION, TAMAS IGNORANCE ORIGIN deludingALL embodiedbeings bindingallHEEDLESSNESS/LAZINESS/SLEEP. Three distinct attachmentobjects HAPPINESS/ACTION/HEEDLESSNESS withKNOWLEDGECOVERING tamas, mutuallyALTERNATING dominance andALL THREE pairwiseOVERCOMING relations; ALL BODY GATES asSENSES withKNOWLEDGE LIGHT marksSATTVA. Rajasic GREED/OUTWARDACTIVITY/UNDERTAKING WORKS/RESTLESSNESS/CRAVING ALL FIVE andgreedacquisition/cravingdesiredobjects/restlessnesspreventsquiet; tamasic NOILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION ALLFOUR. Illumination rendered cognitive LIGHT rather than lighting equipment.",
+    "14.14–20 retain PREVAILING QUALITY ATDEATH andALL THREE REBIRTH DESTINATIONS: sattva PUREWORLDS ofTHOSE KNOWINGHIGHEST butNOT finalLIBERATION; rajas bornAMONG ACTIONATTACHED andtamas DELUDED FORMS withoutaddinganimal-only restriction. GOOD ACTION PURE SATTVICFRUIT, RAJAS SUFFERING/TAMAS IGNORANCE, correspondingknowledge/greed/heedlessnessDELUSIONignorance allretained; actualUPWARD/MIDDLE/DOWNWARD rank andLOWEST TAMAS OPERATION unsanitised. NO AGENT OTHER THANQUALITIES andSELF BEYOND, KRISHNA STATE, THREE QUALITIES GIVE RISE TOBODY andBEYONDALL yields freedomfromBIRTH/DEATH/OLDAGE sufferings andIMMORTALITY.",
+    "14.21–27 retain ALLTHREE QUESTIONS signs/CONDUCT/MEANS, Chapter2 settledwisdom comparison, NO HATRED WHEN ILLUMINATION/ACTIVITY/DELUSION ARISE AND NO LONGING WHEN CEASE forALLTHREE; IMPARTIAL OBSERVER/UNSHAKEN/QUALITIES OPERATING, noaddedONLY in14.23 Meaning whilepreceding14.19 exclusionremains. EqualPLEASURE/PAIN, ESTABLISHED SELF, ALL EARTH-CLOD/STONE/GOLD, steadyPLEASANT/UNPLEASANT, equalBLAME/PERSONALPRAISE notprivatepraise; HONOUR/DISHONOUR FRIEND/ENEMY SIDES, ALL SELF-DRIVEN undertakingsMeaning versusALL undertakingsExplanation thenDESIRE-DRIVEN fruitsbindinginitiatives. UNWAVERING KRISHNA SERVICE THROUGH BHAKTIYOGA beyondgunas makesFIT FOR BRAHMAN notalreadyattained; FOUNDATION OF IMMORTAL/IMPERISHABLE BRAHMAN/ENDURINGDHARMA/COMPLETEHAPPINESS. SHANKARA INNERSELF recognisedSUPREMESELF throughKNOWLEDGE versusRAMANUJA LORD basisLIBERATEDSTATE/HAPPINESS throughUNWAVERING DEVOTION AND REFUGE remainseparate.",
+    "All3 complete Sources preserve pinnedrevision/localcorrections/Devanagari/generatedIAST/no modernupstreamtranslations/commentary; Unlicense nowexplicitly named notgenericlicense. Telang1882 volumeVIII ChapterXIV publicdomaincomparison not reproduced, English-original Japanese provenance; originalSanskrit SHANKARA AND RAMANUJA DIFFERENT KrishnaFOUNDATION-BRAHMAN/LIBERATION explanations14.27. All4URLs, exact1–3and3citationmarkers, metadataIDs/sourceHash/Sanskritsourcehash/verseorder unchanged. Full fingerprints recorded; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "自然の諸性質とそれらを超えた解放についてのすべての詩節に対する、\n  新たに書かれた意味と文脈に即した解説。",
+      "after": "自然の諸性質とそれらを超えた解放についてのすべての詩節の意味と文脈に即した解説を、\n  独自に書かれた英語から日本語に訳したもの。",
+      "occurrences": 1
+    },
+    {
+      "before": "各**解説**は、詩節が述べる内容、用語、論旨に沿っている。",
+      "after": "各**解説**は、詩節が述べる内容、用語、論旨に沿った英語の解説を日本語に訳す。",
+      "occurrences": 1
+    },
+    {
+      "before": "不滅の身体を宿す自己",
+      "after": "身体に宿る不滅の自己",
+      "occurrences": 2
+    },
+    {
+      "before": "身体を宿す自己",
+      "after": "身体に宿る自己",
+      "occurrences": 7
+    },
+    {
+      "before": "身体を宿す存在",
+      "after": "身体を備えた存在",
+      "occurrences": 2
+    },
+    {
+      "before": "身体を宿す者",
+      "after": "身体を備えた者",
+      "occurrences": 2
+    },
+    {
+      "before": "身体を宿す生",
+      "after": "身体を備えた生",
+      "occurrences": 1
+    },
+    {
+      "before": "身体を宿した存在",
+      "after": "身体を備えた存在",
+      "occurrences": 1
+    },
+    {
+      "before": "身体を宿した生命",
+      "after": "身体を備えた生命",
+      "occurrences": 1
+    },
+    {
+      "before": "その者の資質と、彼への揺るぎない信愛",
+      "after": "その者の資質と、クリシュナ自身への揺るぎない信愛",
+      "occurrences": 1
+    },
+    {
+      "before": "この知識に依拠し",
+      "after": "この知識に拠り所を求め",
+      "occurrences": 1
+    },
+    {
+      "before": "活動とそれがもたらす望ましい結果を追い求める",
+      "after": "活動と、それによって得たいと望む結果を追い求める",
+      "occurrences": 1
+    },
+    {
+      "before": "貪欲、事業の企て、落ち着きのなさ、渇望を引き起こす",
+      "after": "貪欲、取り組み、落ち着きのなさ、渇望を引き起こす",
+      "occurrences": 1
+    },
+    {
+      "before": "事業の企て",
+      "after": "仕事への着手",
+      "occurrences": 2
+    },
+    {
+      "before": "照明",
+      "after": "光明",
+      "occurrences": 4
+    },
+    {
+      "before": "光の欠如",
+      "after": "光明の欠如",
+      "occurrences": 2
+    },
+    {
+      "before": "生、死、老いの苦しみ",
+      "after": "誕生、死、老いの苦しみ",
+      "occurrences": 2
+    },
+    {
+      "before": "クリシュナは解放を、自然の諸性質に支配される周期全体からの釈放として述べる。",
+      "after": "クリシュナは解脱を、自然の諸性質に支配される循環全体からの解放として述べる。",
+      "occurrences": 1
+    },
+    {
+      "before": "ただ諸性質が働いているという理解",
+      "after": "諸性質が働いているという理解",
+      "occurrences": 1
+    },
+    {
+      "before": "非難と個人的な称賛",
+      "after": "非難と自分への称賛",
+      "occurrences": 1
+    },
+    {
+      "before": "自己本位のすべての企て",
+      "after": "自己の動機によるすべての取り組み",
+      "occurrences": 1
+    },
+    {
+      "before": "すべての企て",
+      "after": "すべての取り組み",
+      "occurrences": 1
+    },
+    {
+      "before": "欲望に駆られた試み",
+      "after": "欲望に駆られた取り組み",
+      "occurrences": 1
+    },
+    {
+      "before": "`gita/gita` コレクションの改訂 `c6fce39595445768876ddbb8d1268a9c935e1d2b` にある古典サンスクリットの転記に、この閲覧機能が記録するローカルの転記修正を加えて従う。",
+      "after": "改訂 `c6fce39595445768876ddbb8d1268a9c935e1d2b` に固定した `gita/gita` コレクションの古典サンスクリットの転記に、この閲覧機能が記録するローカルの転記修正を加えて従う。",
+      "occurrences": 1
+    },
+    {
+      "before": "[原資料のライセンス]",
+      "after": "[Unlicense]",
+      "occurrences": 1
+    },
+    {
+      "before": "ここでの意味と解説はテラングの翻訳の再現ではなく、表示されるサンスクリットに基づく独自の執筆である。",
+      "after": "ここでの意味と解説はテラングの翻訳の再現ではなく、表示されるサンスクリットに基づいて独自に書かれた英語の文章を日本語に訳したものである。",
+      "occurrences": 1
+    },
+    {
+      "before": "すべての身体を備えた存在を迷わせるものと知れ。",
+      "after": "身体を備えたすべての存在を迷わせるものと知れ。",
+      "occurrences": 1
+    }
+  ],
+  "translationSha256AfterCorrections": "b7f191ccc2ea233a661f01aa9bd9778a13b056c40ae3d9cd925df3fbf4c936aa",
+  "nextAction": "Commit source batch, then verify production build, manuscript/generated assets, scripture/search services, social previews and local HTTP."
+}

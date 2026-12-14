@@ -3939,6 +3939,61 @@
       ]
     },
     {
+      "language": "ja",
+      "chapter": 13,
+      "versePairs": 35,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+      "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-13.md",
+      "translationSha256": "2c99105ba086dec7db81ebd5dfc4e10089753297c806a0d5ed393fb2ab190288",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete title/excerpt/tags/introduction, ALL35 complete Meaning/Explanation pairs and ALL3 complete Sources against approved English. Corrected unswerving DEVOTION through UNDIVIDED YOGA rather than reversing the modifiers; nonknowing in13.26 Meaning without importing the INABILITY stated only in its Explanation; favourable/unfavourable WOMBS in13.22 Meaning while retaining GOOD/EVIL WOMBS in its Explanation. These source differences remain explicit. English-source Japanese provenance added to excerpt, introductory Explanation description and Telang note.",
+        "13.1–7 retain ALL THREE field/knower, nature/spirit and knowledge/knowable PAIRS WITHOUT assuming identity, ARJUNA QUESTION IS13.1 so35VERSES andOTHER EDITIONS OMIT OR UNNUMBER thenKRISHNA REPLY13.1 and laterREFERENCES ONELOWER.13.3 Krishna ALSO knower inEVERYBODY retains SHANKARA ONESELF APPEARING DISTINCT THROUGH BODY LIMITS versus RAMANUJA INDIVIDUAL SELVES DISTINCT FROM LORD WHO KNOWS AND GOVERNS ALL. All field nature/MODIFICATIONS/ORIGINS andknowerIDENTITY/POWERS, inheritedHYMNS AND REASONING, brahma-sutra-pada POSSIBLEformulations versusFURTHER INTERPRETIVE identification withBrahmaSutras. FiveELEMENTS/EGO/UNDERSTANDING/UNMANIFEST/TENSENSES asFIVEPERCEPTION andFIVEACTION/ONEMIND/FIVEOBJECTS; allDESIRE/AVERSION/PLEASURE/PAIN/BODILYAGGREGATE/AWARENESS/SUSTAININGRESOLVE areFIELD notKNOWER preserved.",
+        "13.8–12 retain entire KNOWLEDGE-as-PREPARATORY-DISCIPLINES list: humility/NO PRETENCE rather than mere falsity/NONINJURY/PATIENCE/STRAIGHTFORWARDNESS/TEACHER SERVICE/PURITY/STEADINESS/SELFRESTRAINT; SENSE-DISPASSION, EGOISM FREEDOM rather than loss of neutral self-awareness, repeatedlyrecognised BIRTH/DEATH/OLDAGE/ILLNESS SUFFERING AND LIMITATION; ALL CHILD/SPOUSE/HOME attachments andDESIRED OR UNDESIRED changes, NO alternate object inUNSWERVING KRISHNA DEVOTION, solitude andlittle social delight WITHOUT added SECULAR-only company. REALITY nottruth-only knowledge-purpose, CONSTANT SELF KNOWLEDGE, WHOLE list13.8onwardKNOWLEDGE versusCONTRARY IGNORANCE, selfREALISATION translated knowing/awakening rather than bringing self or object into existence.",
+        "13.13–19 retain IMMORTALITY, BEGINNINGLESS SUPREME BRAHMAN NEITHER SAT NOR ASAT with BOTH GRAMMATICAL READINGS anadimatparam SUPREME OR RELATION TO KRISHNA unresolved. All HANDS/FEET/EYES/HEADS/MOUTHS/EARS EVERYWHERE andENCLOSING WORLD, allSENSE FUNCTIONS yetNO SENSES, UNATTACHED yetSUPPORTS ALL, GUNAFREE yetEXPERIENCES gunas.13.16 independent MOVING AND UNMOVING predicate restored alongside WITHIN AND OUTSIDE ALL, subtle difficultKNOWLEDGE/far AND verynear, UNDIVIDED AS THOUGH DIVIDED, support/ABSORB/ORIGIN andDESTRUCTION/RENEWEDCREATION, LIGHT EVENOFLIGHTS beyondDARKNESS, KNOWLEDGE/KNOWN/REACHED THROUGH KNOWLEDGE allHEARTS, devotee UNDERSTANDING makesFIT TOATTAIN notautomaticattainment.",
+        "13.20–27 retain BOTH NATURE AND SPIRIT BEGINNINGLESS, MODIFICATIONS AND GUNAS FROM NATURE, NATURE producesEFFECTS/INSTRUMENTS versusSPIRIT EXPERIENCES PLEASURE/PAIN, attachmentcauses repeatedbirthwithdifferentconditions, conscious SELF notBODY experiencing. All six13.23 titlesWITNESS/PERMITTER notforgiver/SUSTAINER/EXPERIENCER/GREAT LORD/SUPREME SELF; SHANKARA supremeSELF versusRAMANUJA INDIVIDUAL SELF superior-to/GOVERNING BODY/SENSES/MIND notharmonised. Knowledge sufficient toendbirth HOWEVER PERSON LIVES; meditation WITHINSELF BYSELF, discriminatingKNOWLEDGE, DISCIPLINED notmerelymoderate ACTION, HEARING OTHERS/WORSHIP/DEVOTED TOHEARD too BEYONDDEATH. ALL MOVING/UNMOVING beings fromFIELD-KNOWER CONJUNCTION, BEST Bharata superlative restored.",
+        "13.28–35 retain SUPREME LORD equally inALL/DYING versusUNDYING, equalityofDIVINEPRESENCE notassertionofidenticalbody/life, SELF NOT INJURED THROUGHSELF, identificationignorance removed, NATURE ALONE ALL ACTIONS andSELF NONAGENT withmentalAND sensoryfunctions included. ONE-ground existence not added PEACEFUL REST andEXPANSION FROMTHATALONE givesBRAHMAN; supremeSELF BEGINNINGLESS/GUNAFREE/IMPERISHABLE neitherACTS NOR STAINED despiteBODY, SPACE subtle UNSTAINED pervasiveanalogy thenONE SUN/WHOLEWORLD versusONE KNOWER/WHOLEFIELD, EYE OFKNOWLEDGE bothFIELD-KNOWER DISTINCTION andRELEASE FROM NATURE/conjunctionproducingattachmentbirth.",
+        "All3 complete Sources preserve pinnedrevision/localtranscriptioncorrections/Devanagari/generatedIAST/NO imported modernupstreamprose/Unlicense; Telang1882 volumeVIII ChapterXIII publicdomaincomparison NOT reproduction, English-original Japanese provenance; SHANKARA AND RAMANUJA differ overindividualknowing/LORD. Source3 externalCOMMENTARY PROJECT rather thanthisreader explicitly numbersKRISHNA REPLY13.1 ONELOWER whilelocalQUESTION retained13.1. All4URLs, exact1–3andtwo3citationmarkers, metadataIDs/sourceHash/Sanskritsourcehash/verseorder unchanged. Full fingerprints recorded; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "ja",
+      "chapter": 14,
+      "versePairs": 27,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+      "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-14.md",
+      "translationSha256": "b7f191ccc2ea233a661f01aa9bd9778a13b056c40ae3d9cd925df3fbf4c936aa",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete title/excerpt/tags/introduction, ALL27 complete Meaning/Explanation pairs and ALL3 complete Sources against approved English. Corrected IMPERISHABLE SELF rather than IMPERISHABLE BODY in introduction/14.5, self INBODY rather than self HARBOURINGBODY throughout; introduction DEVOTION explicitly TO KRISHNA not ambiguous devotiontoliberatedperson. Desired results not normative desirable results, ordinary undertaking/works not businessschemes, SELF-DRIVEN not morallySELFISH undertakings, BIRTH notlife inthreefoldsufferings. English-original Japanese provenance added to excerpt, introductory Explanation description and Telang note.",
+        "14.1–5 retain AGAIN HIGHEST/BEST KNOWLEDGE, ALL SAGES SUPREME PERFECTION FROMHERE; REFUGE INKNOWLEDGE andSADHARMYA LIKENESS notidentitywithdivinenature, NO BIRTH ATCREATION AND NO DISTRESS ATDISSOLUTION. GREAT BRAHMAN MYWOMB, KRISHNA PLACESSEED, ALL BEINGS andEVERY FORM OFEVERY WOMB withoutspeciesexclusions, natureWOMB versusKRISHNA SEEDGIVING FATHER. Sattva/rajas/tamas allBORN OFNATURE bindingIMPERISHABLE EMBODIED SELF WITHINBODY, imperishabilityITSELF notliberating.",
+        "14.6–13 retain SATTVA pure/ILLUMINATING/DISORDERFREE bindingBOTH HAPPINESS AND KNOWLEDGE andMUST STILL TRANSCEND, RAJAS PASSION WITH CRAVING AND ATTACHMENT bindingACTION, TAMAS IGNORANCE ORIGIN deludingALL embodiedbeings bindingallHEEDLESSNESS/LAZINESS/SLEEP. Three distinct attachmentobjects HAPPINESS/ACTION/HEEDLESSNESS withKNOWLEDGECOVERING tamas, mutuallyALTERNATING dominance andALL THREE pairwiseOVERCOMING relations; ALL BODY GATES asSENSES withKNOWLEDGE LIGHT marksSATTVA. Rajasic GREED/OUTWARDACTIVITY/UNDERTAKING WORKS/RESTLESSNESS/CRAVING ALL FIVE andgreedacquisition/cravingdesiredobjects/restlessnesspreventsquiet; tamasic NOILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION ALLFOUR. Illumination rendered cognitive LIGHT rather than lighting equipment.",
+        "14.14–20 retain PREVAILING QUALITY ATDEATH andALL THREE REBIRTH DESTINATIONS: sattva PUREWORLDS ofTHOSE KNOWINGHIGHEST butNOT finalLIBERATION; rajas bornAMONG ACTIONATTACHED andtamas DELUDED FORMS withoutaddinganimal-only restriction. GOOD ACTION PURE SATTVICFRUIT, RAJAS SUFFERING/TAMAS IGNORANCE, correspondingknowledge/greed/heedlessnessDELUSIONignorance allretained; actualUPWARD/MIDDLE/DOWNWARD rank andLOWEST TAMAS OPERATION unsanitised. NO AGENT OTHER THANQUALITIES andSELF BEYOND, KRISHNA STATE, THREE QUALITIES GIVE RISE TOBODY andBEYONDALL yields freedomfromBIRTH/DEATH/OLDAGE sufferings andIMMORTALITY.",
+        "14.21–27 retain ALLTHREE QUESTIONS signs/CONDUCT/MEANS, Chapter2 settledwisdom comparison, NO HATRED WHEN ILLUMINATION/ACTIVITY/DELUSION ARISE AND NO LONGING WHEN CEASE forALLTHREE; IMPARTIAL OBSERVER/UNSHAKEN/QUALITIES OPERATING, noaddedONLY in14.23 Meaning whilepreceding14.19 exclusionremains. EqualPLEASURE/PAIN, ESTABLISHED SELF, ALL EARTH-CLOD/STONE/GOLD, steadyPLEASANT/UNPLEASANT, equalBLAME/PERSONALPRAISE notprivatepraise; HONOUR/DISHONOUR FRIEND/ENEMY SIDES, ALL SELF-DRIVEN undertakingsMeaning versusALL undertakingsExplanation thenDESIRE-DRIVEN fruitsbindinginitiatives. UNWAVERING KRISHNA SERVICE THROUGH BHAKTIYOGA beyondgunas makesFIT FOR BRAHMAN notalreadyattained; FOUNDATION OF IMMORTAL/IMPERISHABLE BRAHMAN/ENDURINGDHARMA/COMPLETEHAPPINESS. SHANKARA INNERSELF recognisedSUPREMESELF throughKNOWLEDGE versusRAMANUJA LORD basisLIBERATEDSTATE/HAPPINESS throughUNWAVERING DEVOTION AND REFUGE remainseparate.",
+        "All3 complete Sources preserve pinnedrevision/localcorrections/Devanagari/generatedIAST/no modernupstreamtranslations/commentary; Unlicense nowexplicitly named notgenericlicense. Telang1882 volumeVIII ChapterXIV publicdomaincomparison not reproduced, English-original Japanese provenance; originalSanskrit SHANKARA AND RAMANUJA DIFFERENT KrishnaFOUNDATION-BRAHMAN/LIBERATION explanations14.27. All4URLs, exact1–3and3citationmarkers, metadataIDs/sourceHash/Sanskritsourcehash/verseorder unchanged. Full fingerprints recorded; source commit and verification remain."
+      ]
+    },
+    {
       "language": "kn",
       "chapter": 1,
       "versePairs": 47,
@@ -9174,10 +9229,10 @@
   ],
   "nextReview": {
     "language": "ja",
-    "chapter": 13,
+    "chapter": 15,
     "completedRanges": [],
     "remainingRanges": [
-      "full comparison of metadata, introduction, all35 complete Meaning/Explanation pairs and complete Sources",
+      "full comparison of metadata, introduction, all20 complete Meaning/Explanation pairs and complete Sources",
       "correct departures and bind full source/translation fingerprints",
       "commit source then verify"
     ],
@@ -10791,12 +10846,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 372,
-    "remainingManuscripts": 240,
-    "reviewedVersePairs": 14509,
-    "remainingVersePairs": 9325
+    "reviewedManuscripts": 374,
+    "remainingManuscripts": 238,
+    "reviewedVersePairs": 14571,
+    "remainingVersePairs": 9263
   },
-  "validationStatus": "Japanese Chapters11–12 source committed first atfce5d0aa8f and Hebrew social-preview fix committed at6d600b0e2f before verification. Passed305 tests, translation checks, full production website build in35 editions, all612-manuscript structural audit,630 published Gita payload comparisons,4900 actual web searches including836 complete corrected Japanese7–12 paragraph searches and2804 Hebrew paragraph searches, unchanged701 original Sanskrit/IAST verses, and full local HTTP equality. All372 semantic comparison fingerprints match, covering14509/23834 verse pairs;240 manuscripts and9325 pairs remain across14 editions. Audited/refreshed all630 chapter and35 book social previews, including19 newly generated Hebrew pages, preserving existing app frames and bundles. Japanese1–12 reviewed and website-verified; all18 Hebrew Gita chapters remain complete and website-verified. Next is full Japanese13 comparison. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Japanese Chapters13–14 fully compared and corrected, including all62 complete Meaning/Explanation pairs, metadata, introductions and complete Sources. Semantic review covers374/612 manuscripts and14571/23834 verse pairs;238 manuscripts and9263 pairs remain across14 unfinished editions. This source batch awaits checks after its commit. Existing validation retains the previous372-manuscript boundary at6d600b0e2f. Japanese1–12 and all18 Hebrew chapters remain website-verified, including all665 Gita social previews. English and original Sanskrit unchanged; automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -10970,6 +11025,28 @@
       "nextAction": "Comparison and corrections complete; source committed and current website/generated/search/local HTTP/social-preview checks passed.",
       "verificationPassed": true,
       "verifiedSourceCommit": "6d600b0e2f87b33a214bfe9f82a3baeb9499296d"
+    },
+    {
+      "language": "ja",
+      "chapter": 13,
+      "versePairs": 35,
+      "completeProseCompared": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ja-13.json",
+      "queueFileAvailable": true,
+      "nextAction": "Full source comparison complete and corrections applied; await source commit and fresh verification."
+    },
+    {
+      "language": "ja",
+      "chapter": 14,
+      "versePairs": 27,
+      "completeProseCompared": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ja-14.json",
+      "queueFileAvailable": true,
+      "nextAction": "Full source comparison complete and corrections applied; await source commit and fresh verification."
     }
   ],
   "hebrewEdition": {

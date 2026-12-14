@@ -1,0 +1,205 @@
+{
+  "language": "ja",
+  "chapter": 13,
+  "versePairs": 35,
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-13.md",
+  "translationSha256BeforeCorrections": "72f0bef3e82e4ae34dabd559751fff3e9ff25634914fd7ca94407353c4ce1ea9",
+  "reviewedAtSourceCommit": "f77bb0fd0ce42a9b1eb006f4333d6ca67e0cfacd",
+  "completeProseCompared": true,
+  "comparedVersePairs": 35,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all35 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete title/excerpt/tags/introduction, ALL35 complete Meaning/Explanation pairs and ALL3 complete Sources against approved English. Corrected unswerving DEVOTION through UNDIVIDED YOGA rather than reversing the modifiers; nonknowing in13.26 Meaning without importing the INABILITY stated only in its Explanation; favourable/unfavourable WOMBS in13.22 Meaning while retaining GOOD/EVIL WOMBS in its Explanation. These source differences remain explicit. English-source Japanese provenance added to excerpt, introductory Explanation description and Telang note.",
+    "13.1–7 retain ALL THREE field/knower, nature/spirit and knowledge/knowable PAIRS WITHOUT assuming identity, ARJUNA QUESTION IS13.1 so35VERSES andOTHER EDITIONS OMIT OR UNNUMBER thenKRISHNA REPLY13.1 and laterREFERENCES ONELOWER.13.3 Krishna ALSO knower inEVERYBODY retains SHANKARA ONESELF APPEARING DISTINCT THROUGH BODY LIMITS versus RAMANUJA INDIVIDUAL SELVES DISTINCT FROM LORD WHO KNOWS AND GOVERNS ALL. All field nature/MODIFICATIONS/ORIGINS andknowerIDENTITY/POWERS, inheritedHYMNS AND REASONING, brahma-sutra-pada POSSIBLEformulations versusFURTHER INTERPRETIVE identification withBrahmaSutras. FiveELEMENTS/EGO/UNDERSTANDING/UNMANIFEST/TENSENSES asFIVEPERCEPTION andFIVEACTION/ONEMIND/FIVEOBJECTS; allDESIRE/AVERSION/PLEASURE/PAIN/BODILYAGGREGATE/AWARENESS/SUSTAININGRESOLVE areFIELD notKNOWER preserved.",
+    "13.8–12 retain entire KNOWLEDGE-as-PREPARATORY-DISCIPLINES list: humility/NO PRETENCE rather than mere falsity/NONINJURY/PATIENCE/STRAIGHTFORWARDNESS/TEACHER SERVICE/PURITY/STEADINESS/SELFRESTRAINT; SENSE-DISPASSION, EGOISM FREEDOM rather than loss of neutral self-awareness, repeatedlyrecognised BIRTH/DEATH/OLDAGE/ILLNESS SUFFERING AND LIMITATION; ALL CHILD/SPOUSE/HOME attachments andDESIRED OR UNDESIRED changes, NO alternate object inUNSWERVING KRISHNA DEVOTION, solitude andlittle social delight WITHOUT added SECULAR-only company. REALITY nottruth-only knowledge-purpose, CONSTANT SELF KNOWLEDGE, WHOLE list13.8onwardKNOWLEDGE versusCONTRARY IGNORANCE, selfREALISATION translated knowing/awakening rather than bringing self or object into existence.",
+    "13.13–19 retain IMMORTALITY, BEGINNINGLESS SUPREME BRAHMAN NEITHER SAT NOR ASAT with BOTH GRAMMATICAL READINGS anadimatparam SUPREME OR RELATION TO KRISHNA unresolved. All HANDS/FEET/EYES/HEADS/MOUTHS/EARS EVERYWHERE andENCLOSING WORLD, allSENSE FUNCTIONS yetNO SENSES, UNATTACHED yetSUPPORTS ALL, GUNAFREE yetEXPERIENCES gunas.13.16 independent MOVING AND UNMOVING predicate restored alongside WITHIN AND OUTSIDE ALL, subtle difficultKNOWLEDGE/far AND verynear, UNDIVIDED AS THOUGH DIVIDED, support/ABSORB/ORIGIN andDESTRUCTION/RENEWEDCREATION, LIGHT EVENOFLIGHTS beyondDARKNESS, KNOWLEDGE/KNOWN/REACHED THROUGH KNOWLEDGE allHEARTS, devotee UNDERSTANDING makesFIT TOATTAIN notautomaticattainment.",
+    "13.20–27 retain BOTH NATURE AND SPIRIT BEGINNINGLESS, MODIFICATIONS AND GUNAS FROM NATURE, NATURE producesEFFECTS/INSTRUMENTS versusSPIRIT EXPERIENCES PLEASURE/PAIN, attachmentcauses repeatedbirthwithdifferentconditions, conscious SELF notBODY experiencing. All six13.23 titlesWITNESS/PERMITTER notforgiver/SUSTAINER/EXPERIENCER/GREAT LORD/SUPREME SELF; SHANKARA supremeSELF versusRAMANUJA INDIVIDUAL SELF superior-to/GOVERNING BODY/SENSES/MIND notharmonised. Knowledge sufficient toendbirth HOWEVER PERSON LIVES; meditation WITHINSELF BYSELF, discriminatingKNOWLEDGE, DISCIPLINED notmerelymoderate ACTION, HEARING OTHERS/WORSHIP/DEVOTED TOHEARD too BEYONDDEATH. ALL MOVING/UNMOVING beings fromFIELD-KNOWER CONJUNCTION, BEST Bharata superlative restored.",
+    "13.28–35 retain SUPREME LORD equally inALL/DYING versusUNDYING, equalityofDIVINEPRESENCE notassertionofidenticalbody/life, SELF NOT INJURED THROUGHSELF, identificationignorance removed, NATURE ALONE ALL ACTIONS andSELF NONAGENT withmentalAND sensoryfunctions included. ONE-ground existence not added PEACEFUL REST andEXPANSION FROMTHATALONE givesBRAHMAN; supremeSELF BEGINNINGLESS/GUNAFREE/IMPERISHABLE neitherACTS NOR STAINED despiteBODY, SPACE subtle UNSTAINED pervasiveanalogy thenONE SUN/WHOLEWORLD versusONE KNOWER/WHOLEFIELD, EYE OFKNOWLEDGE bothFIELD-KNOWER DISTINCTION andRELEASE FROM NATURE/conjunctionproducingattachmentbirth.",
+    "All3 complete Sources preserve pinnedrevision/localtranscriptioncorrections/Devanagari/generatedIAST/NO imported modernupstreamprose/Unlicense; Telang1882 volumeVIII ChapterXIII publicdomaincomparison NOT reproduction, English-original Japanese provenance; SHANKARA AND RAMANUJA differ overindividualknowing/LORD. Source3 externalCOMMENTARY PROJECT rather thanthisreader explicitly numbersKRISHNA REPLY13.1 ONELOWER whilelocalQUESTION retained13.1. All4URLs, exact1–3andtwo3citationmarkers, metadataIDs/sourceHash/Sanskritsourcehash/verseorder unchanged. Full fingerprints recorded; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "身体性、知識、根本原質、そして知る者に関するすべての詩節について、\n  新たに書かれた意味と文脈に即した解説を示す。",
+      "after": "身体性、知識、根本原質、そして知る者に関するすべての詩節の意味と文脈に即した解説を、\n  独自に書かれた英語から日本語に訳したもの。",
+      "occurrences": 1
+    },
+    {
+      "before": "各**解説**は、詩節が述べる内容、用語、論旨に沿っている。",
+      "after": "各**解説**は、詩節が述べる内容、用語、論旨に沿った英語の解説を日本語に訳す。",
+      "occurrences": 1
+    },
+    {
+      "before": "バラタよ、すべての場における知る者も私であると知れ。",
+      "after": "バラタよ、私をも、すべての場における知る者と知れ。",
+      "occurrences": 1
+    },
+    {
+      "before": "謙虚、偽りのなさ、不傷害",
+      "after": "謙虚、虚飾のなさ、不傷害",
+      "occurrences": 1
+    },
+    {
+      "before": "自我意識からの自由",
+      "after": "我執からの自由",
+      "occurrences": 2
+    },
+    {
+      "before": "求められる離脱は",
+      "after": "求められる無執着は",
+      "occurrences": 1
+    },
+    {
+      "before": "身体的な生",
+      "after": "身体を備えた生",
+      "occurrences": 2
+    },
+    {
+      "before": "揺らぐことのないヨーガによる私への一途な信愛",
+      "after": "専一のヨーガによる私への揺るぎない信愛",
+      "occurrences": 1
+    },
+    {
+      "before": "混雑した人々の集まりをほとんど喜ばないこと",
+      "after": "人々が混み合う社交の集まりをあまり喜ばないこと",
+      "occurrences": 1
+    },
+    {
+      "before": "世俗の交わりからの離脱",
+      "after": "人との交わりから退くこと",
+      "occurrences": 1
+    },
+    {
+      "before": "自己についての知識における恒常性",
+      "after": "自己についての知識を常に保つこと",
+      "occurrences": 2
+    },
+    {
+      "before": "真理の知識",
+      "after": "実在についての知識",
+      "occurrences": 2
+    },
+    {
+      "before": "自己とその解脱の実現を準備し支える",
+      "after": "自己の悟りと解脱の実現を準備し支える",
+      "occurrences": 1
+    },
+    {
+      "before": "すべての感覚器官を離れている。",
+      "after": "すべての感覚器官をもたない。",
+      "occurrences": 1
+    },
+    {
+      "before": "それは動くものも動かぬものも、すべての存在の内にも外にもある。",
+      "after": "それはすべての存在の外にも内にもあり、動くものでも動かぬものでもある。",
+      "occurrences": 1
+    },
+    {
+      "before": "それは諸々の光の光であり",
+      "after": "それは光にとってさえ光であり",
+      "occurrences": 1
+    },
+    {
+      "before": "実現されるべき究極の対象",
+      "after": "悟られるべき究極の対象",
+      "occurrences": 1
+    },
+    {
+      "before": "知識は実現へと導く修練を含み",
+      "after": "知識は悟りへと導く修練を含み",
+      "occurrences": 1
+    },
+    {
+      "before": "身体的な経験を規定する諸性質",
+      "after": "身体を備えた存在の経験を規定する諸性質",
+      "occurrences": 1
+    },
+    {
+      "before": "それらの性質への執着が、善い胎と悪い胎に生まれる原因である。",
+      "after": "それらの性質への執着が、好ましい胎と好ましくない胎に生まれる原因である。",
+      "occurrences": 1
+    },
+    {
+      "before": "許す者",
+      "after": "許可する者",
+      "occurrences": 2
+    },
+    {
+      "before": "シャンカラはこれらの称号を最高の自己によって説明する。",
+      "after": "シャンカラはこれらの称号を最高の自己に即して説明する。",
+      "occurrences": 1
+    },
+    {
+      "before": "*karma-yoga* は節度ある行為を通じて進む。",
+      "after": "*karma-yoga* は規律ある行為を通じて進む。",
+      "occurrences": 1
+    },
+    {
+      "before": "これらを自己が実現されるための異なる手段として認めている。",
+      "after": "これらを自己を悟るための異なる手段として認めている。",
+      "occurrences": 1
+    },
+    {
+      "before": "これらの方法で知ることのできない他の者たちは",
+      "after": "これらの方法では知らない他の者たちは",
+      "occurrences": 1
+    },
+    {
+      "before": "バラタ族の優れた者よ。",
+      "after": "バラタ族の最も優れた者よ。",
+      "occurrences": 1
+    },
+    {
+      "before": "人は自己によって自己を傷つけることがなくなり",
+      "after": "人は自己によって自己を傷つけず",
+      "occurrences": 1
+    },
+    {
+      "before": "一つのもののうちに安らいでおり",
+      "after": "一つのもののうちに存立し",
+      "occurrences": 1
+    },
+    {
+      "before": "一つの実在のうちに安らいでおり",
+      "after": "一つの実在のうちに存立し",
+      "occurrences": 1
+    },
+    {
+      "before": "身体的な存在に属する変化や結果",
+      "after": "身体を備えた存在に属する変化や結果",
+      "occurrences": 1
+    },
+    {
+      "before": "ここでの意味と解説は、テラングの翻訳の再現ではなく、表示されるサンスクリットに基づいて新たに書かれたものである。",
+      "after": "ここでの意味と解説は、テラングの翻訳の再現ではなく、表示されるサンスクリットに基づいて独自に書かれた英語の文章を日本語に訳したものである。",
+      "occurrences": 1
+    },
+    {
+      "before": "場とそれの知る者",
+      "after": "場とそれを知る者",
+      "occurrences": 1
+    },
+    {
+      "before": "本章は冒頭の問いをローカルに13.1として保持している。このプロジェクトはクリシュナの冒頭の返答を13.1と番号づけており",
+      "after": "本章は冒頭の問いを13.1として保持している。参照先のプロジェクトではクリシュナの冒頭の返答を13.1と番号づけており",
+      "occurrences": 1
+    },
+    {
+      "before": "これらを自己を悟るための異なる手段として認めている。",
+      "after": "これらを、自己を悟るための異なる手段として認めている。",
+      "occurrences": 1
+    }
+  ],
+  "translationSha256AfterCorrections": "2c99105ba086dec7db81ebd5dfc4e10089753297c806a0d5ed393fb2ab190288",
+  "nextAction": "Commit source batch, then verify production build, manuscript/generated assets, scripture/search services, social previews and local HTTP."
+}

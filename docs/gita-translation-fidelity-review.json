@@ -2901,6 +2901,32 @@
       ]
     },
     {
+      "language": "he",
+      "chapter": 8,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-08.md",
+      "translationSha256": "a12a90ebd7b7e729ef014a226ef62d9f19d8fb79f5fa7d72b582ccdc62b4f702",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Authored fresh directly from approved English, then compared full metadata, both introductions, all28 complete Meaning/Explanation pairs and all three Sources. 8.3 outgoing act explicitly translated as sending forth, rather than carrying out an act. 8.13 one syllable avoids implying the only syllable that is Brahman. 8.17 yuga explicitly distinguished by Latin term from the practice of yoga. 8.22 supreme Person pervades world; direction of pervasion made explicit in both paragraphs.",
+        "Preserved all opening questions and definitions, all addressees, embodied lord of sacrifice, productive OR sacrificial visarga, exclusive Krishna remembrance with no doubt, habitual formation and final state, remember AND FIGHT, unwavering practice and all supreme-Person attributes.",
+        "Preserved between-brows versus head/heart breath and mind locations, all sensory gateways, explicit sexual abstinence, Om together with remembrance, daily constant exclusive devotion, no further birth, Brahma creator versus imperishable Brahman, thousand complete four-age cycles EACH for day/night, same helpless multitude, TWO unmanifest realities, no return, supreme abode and all dhama alternatives.",
+        "Preserved exclusive undivided devotion and beings WITHIN Person, time OR course, full bright/dark components and lunar fortnights, SIX months each north/south, Brahman non-return versus lunar light then return, enduring not eternal path qualifier, continual-yoga command, ALL Veda/sacrifice/austerity/gift fruits and primordial not beginningless state.",
+        "All Sources compared completely: pinned Sanskrit revision, local corrections, no imported modern upstream, Unlicense, Telang title/1882/VIII and original English provenance, Shridhara caturyuga attribution, URLs and citations intact. English and Sanskrit unchanged."
+      ]
+    },
+    {
       "language": "hi",
       "chapter": 1,
       "versePairs": 47,
@@ -8723,24 +8749,14 @@
   ],
   "nextReview": {
     "language": "he",
-    "chapter": 8,
-    "draftFile": ".gita-fidelity-work/he-chapter-08.md",
-    "progressFile": ".gita-fidelity-work/he-8-progress.json",
-    "completedRanges": [
-      "title",
-      "excerpt",
-      "tags",
-      "both introduction paragraphs",
-      "every complete Meaning",
-      "every complete Explanation",
-      "all three full Sources"
-    ],
+    "chapter": 9,
+    "completedRanges": [],
     "remainingRanges": [
-      "assemble sourceHash in final manuscript",
-      "commit source and review record",
-      "verify build and generated/runtime/offline assets"
-    ],
-    "countedAsReviewed": false
+      "author complete metadata and both introductions",
+      "author and compare all34 complete Meaning and Explanation pairs",
+      "translate and compare complete Sources",
+      "commit complete manuscript, then verify"
+    ]
   },
   "validation": {
     "translationCheck": {
@@ -9341,12 +9357,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 355,
-    "remainingManuscripts": 257,
-    "reviewedVersePairs": 13909,
-    "remainingVersePairs": 9925
+    "reviewedManuscripts": 356,
+    "remainingManuscripts": 256,
+    "reviewedVersePairs": 13937,
+    "remainingVersePairs": 9897
   },
-  "validationStatus": "Hebrew Chapters6–7 committed first and verified with the current application: 304 unit tests, translation checks, full website/offline build, 601-manuscript structural audit, all256 published commentary payloads, 3504 searches and byte-exact4630-file ZIP. Local reader4301 serves full new payloads. Complete semantic comparisons cover355/612 manuscripts and13909/23834 verse pairs;257 manuscripts/9925 pairs remain. Hebrew1–7 authored and verified; Chapters8–18 incomplete. Chapter8 full draft compared but not counted until assembled/committed/verified. English and original Sanskrit unchanged. Structural/build/runtime checks do not prove semantic fidelity.",
+  "validationStatus": "Fresh Hebrew Chapter8 fully authored and compared, including all28 Meaning/Explanation pairs, metadata, introductions and Sources; awaits checks after source commit. Semantic coverage356/612 manuscripts and13937/23834 pairs;256 manuscripts/9897 pairs remain. Hebrew1–7 verified; Chapter8 awaits verification;9–18 require fresh authorship. Other validation results describe the previous355-manuscript checkpoint. English and original Sanskrit unchanged; automated checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -9472,10 +9488,10 @@
       4,
       5,
       6,
-      7
+      7,
+      8
     ],
     "remainingChapters": [
-      8,
       9,
       10,
       11,

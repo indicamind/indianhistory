@@ -2,24 +2,120 @@
   "language": "he",
   "chapter": 18,
   "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
-  "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-18-part-01.md",
-  "fullDraft": false,
-  "fullRead": false,
-  "authoredVersePairs": 20,
-  "comparedVersePairs": 0,
-  "countedAsReviewed": false,
+  "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-18.md",
+  "fullDraft": true,
+  "fullRead": true,
+  "authoredVersePairs": 78,
+  "comparedVersePairs": 78,
+  "countedAsReviewed": true,
   "completedRanges": [
+    "full fresh draft of metadata, both introductions, all78 complete Meaning/Explanation pairs and all3 Sources"
+  ],
+  "remaining": [
+    "commit source and review record",
+    "verify production build, generated assets and reader"
+  ],
+  "reviewedParts": [
     "title",
     "excerpt",
     "tags",
     "both introductions",
-    "fresh draft of complete Meaning/Explanation pairs18.1–18.20"
+    "all78 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
   ],
-  "remaining": [
-    "author complete Meaning/Explanation pairs18.21–18.78",
-    "translate complete Sources",
-    "separate full prose comparison of entire chapter",
-    "assemble final sourceHash and manuscript",
-    "commit source then verify"
-  ]
+  "corrections": [
+    [
+      "תוך ויתור על ההיקשרות ועל פרייה",
+      "תוך ויתור על ההיקשרות ועל פרי הפעולה"
+    ],
+    [
+      "תוך עזיבת ההיקשרות ופרייה",
+      "תוך ויתור על ההיקשרות ועל פרי הפעולה"
+    ],
+    [
+      "העמדת האני על חשיבותו",
+      "הבלטת האני"
+    ],
+    [
+      "שבאמצעותה מחזיקים בפעילויות התודעה, נשימות החיים והחושים באמצעות יוגה",
+      "שבאמצעותה שומרים על יציבות פעילויות התודעה, נשימות החיים והחושים באמצעות יוגה"
+    ],
+    [
+      "ושבו חדור כל זה",
+      "ושכל זה חדור בו"
+    ],
+    [
+      "ושבה חדור כל זה",
+      "ושכל זה חדור בה"
+    ],
+    [
+      "בהבנה שאינה קשורה בשום מקום",
+      "בהבנה החופשית מכל היקשרות"
+    ],
+    [
+      "הבנה שאינה קשורה בשום מקום",
+      "הבנה החופשית מכל היקשרות"
+    ],
+    [
+      "חופשי מ״שלי״ ובשלום",
+      "חופשי מ״שלי״ ובשלווה"
+    ],
+    [
+      "חופשי מן התביעה ״שלי״ ובשלום",
+      "חופשי מן התביעה ״שלי״ ובשלווה"
+    ],
+    [
+      "ביודעו אותי לאמיתי",
+      "ביודעו אותי באמת"
+    ],
+    [
+      "בקחתך אותי כמטרה העליונה",
+      "בראותך בי את המטרה העליונה"
+    ],
+    [
+      "שמור את תשומת לבך בי בהתמדה",
+      "שמור את תשומת לבך בי תמיד"
+    ],
+    [
+      "ולהחזיק בו את תודעתו בהתמדה",
+      "ולהחזיק בו את תודעתו תמיד"
+    ],
+    [
+      "ידיעה נסתרת מן הנסתר",
+      "ידיעה נסתרת יותר מן הנסתר"
+    ],
+    [
+      "ידיעה סודית מן הסוד",
+      "ידיעה סודית יותר מן הסוד"
+    ],
+    [
+      "בתשומת לב ממוקדת באחת",
+      "בתשומת לב ממוקדת כולה"
+    ],
+    [
+      "המעמיד את השיער",
+      "הגורם לשיער לסמור"
+    ],
+    [
+      "ששמיעתה העמידה את שערו",
+      "ששמיעתה גרמה לשערו לסמור"
+    ],
+    [
+      "פרשנויות נבדלות להיות האדם פועל",
+      "פרשנויות נבדלות להיותו של האדם פועל"
+    ]
+  ],
+  "findings": [
+    "Authored fresh from approved English; separately compared complete metadata, both introductions, all78 complete Meaning/Explanation pairs and all3 complete Sources. Clarified action rather than attachment as the bearer of fruit in18.9; egoistic self-assertion rather than a narrower claim of self-importance in18.24; holding activities steady rather than clinging to them in18.33; pervasion direction in18.46; universal nonattachment in18.49; inner peace in18.53; true knowing and constant attention in18.55–57; explicit MORE hidden/secret in18.63; undivided attention in18.72; and hair standing ON END in18.74. All English and original Sanskrit/IAST unchanged.",
+    "18.1–6 preserve all epithets, separately defined samnyasa abandonment of actions for DESIRED results versus tyaga relinquishment of ALL ACTION FRUITS, both REPORTED views before Krishna OWN settled judgement, THREE relinquishment kinds, all THREE sacrifice/giving/austerity practices MUST CONTINUE and purify, while attachment AND fruit claims must be abandoned.18.7–12 retain prescribed-duty abandonment NOT FITTING, DELUSION tamasic, PAIN/BODILY HARDSHIP FEAR rajasic and NO true relinquishment fruit, sattvic duty ACTUALLY PERFORMED because OUGHT, no hatred for disagreeable or clinging to agreeable, embodied persons IMPOSSIBLE to abandon every action, THREE wanted/unwanted/MIXED fruits AFTER DEATH to nonrenouncers NEVER renouncers.",
+    "18.13–20 retain FIVE causes in conclusive SANKHYA: bodily basis/AGENT/various instruments including SENSES/many efforts including VITAL-BREATH FUNCTIONS/DIVINE FACTOR, with divine presiding powers OR LORD GOVERNANCE not narrowed to divine will. Same five apply to ALL BODY/SPEECH/MIND RIGHT AND WRONG actions; isolated self ALONE agency error attributed to UNCULTIVATED understanding. Literal EVEN WHILE KILLING THESE PEOPLE NEITHER KILLS NOR IS BOUND remains, with Shankara ULTIMATE NONAGENCY distinguished from Ramanuja INDIVIDUAL AGENCY DEPENDENT ON INDWELLING LORD. Knowledge/OBJECT/knower IMPULSE differs from instrument/ACT/agent CONSTITUTION. Sattvic ONE IMPERISHABLE reality UNDIVIDED amid apparent DIVISION retains BOTH one undivided SELF reading AND common imperishable nature of INDIVIDUAL SELVES reading.",
+    "18.21–28 retain rajasic MANY SEPARATE realities and tamasic ONE LIMITED FRAGMENT AS WHOLE without SOUND REASON/reality grasp/adequate SCOPE. Sattvic action PRESCRIBED, no attachment/attraction/aversion/FRUIT desire; rajasic DESIRED OBJECTS OR EGOISTIC SELF-ASSERTION and GREAT STRAIN; tamasic DELUSION with disregard of CONSEQUENCES/LOSS/INJURY/CAPACITY. All agent qualities retained: sattvic no attachment/egoistic boasting, PERSEVERANCE AND ENTHUSIASM, UNCHANGED success/failure; rajasic attached/fruit-seeking/GREEDY/INJURIOUS/IMPURE/elation-GRIEF; tamasic uncollected/UNCULTIVATED/OBSTINATE/DECEITFUL/MALICIOUS/LAZY/DESPONDENT/ENDLESS POSTPONEMENT.",
+    "18.29–40 distinguish full separate understanding and PERSEVERANCE classifications. Sattvic correctly knows ENGAGEMENT/WITHDRAWAL, SHOULD/SHOULD NOT, DANGER/SECURITY, BONDAGE/LIBERATION; rajasic inaccurate dharma/adharma versus tamasic ALL REVERSED under DARKNESS. Sattvic UNWAVERING YOGA holds activities of MIND/VITAL BREATHS/SENSES steady; rajasic holds DHARMA/PLEASURE/MATERIAL GAIN with attachment/FRUIT SEEKING; tamasic no release of SLEEP/FEAR/GRIEF/DESPONDENCY/CONCEIT. All three happiness courses retained: PRACTICE/end of SUFFERING/POISON FIRST and NECTAR RESULT from CLEAR SELF UNDERSTANDING; SENSE CONTACT/NECTAR FIRST and POISON RESULT; DELUSION at BOTH BEGINNING AND CONTINUATION from SLEEP/INDOLENCE/HEEDLESSNESS. No HUMAN OR HEAVENLY GOD free of all THREE nature-born gunas.",
+    "18.41–50 retain all FOUR named VARNAS with OWN-NATURE guna duties: Brahmin CALM/SENSE RESTRAINT/AUSTERITY/PURITY/PATIENCE/STRAIGHTFORWARDNESS/KNOWLEDGE/REALISED UNDERSTANDING/SACRED TEACHING TRUST; Kshatriya COURAGE/VIGOUR/PERSEVERANCE/CAPABILITY/NO BATTLE RETREAT/GENEROSITY/GOVERNANCE and Arjuna membership; Vaishya AGRICULTURE/CATTLE/TRADING and Shudra SERVICE. Fulfilment through OWN WORK worshipping SOURCE AND PERVADER; OWN DHARMA EVEN IMPERFECT superior to ANOTHER WELL PERFORMED, NO SIN from own-nature work. Faults do NOT authorise abandonment; ALL UNDERTAKINGS faulty as SMOKE ON FIRE. Highest FREEDOM FROM ACTION, not inactivity, through RENUNCIATION under universal nonattachment/SELF-MASTERY/no craving; fulfilled person then BRAHMAN as SUPREME KNOWLEDGE CULMINATION.",
+    "18.51–60 retain FIT FOR BRAHMAN rather than automatic attainment, purified understanding/PERSEVERANCE self-control/SOUND AND OTHER SENSE OBJECTS abandoned/attraction AND aversion set aside; SOLITUDE/LIGHT EATING/all SPEECH BODY MIND controlled/ALWAYS meditation/FIRM DISPASSION. ALL EGOISM/DOMINEERING POWER/ARROGANCE/DESIRE/ANGER/POSSESSIVENESS, no MINE and PEACE; Brahman established CLEAR SERENE SELF, no grief OR CRAVING, EQUAL ALL BEINGS then SUPREME DEVOTION TO KRISHNA. DEVOTION then TRUE KNOWLEDGE WHO/HOW GREAT then ENTRY. ALL ACTIONS CONTINUE yet REFUGE/GRACE yields ETERNAL IMPERISHABLE state; mentally ALL actions entrusted/HIGHEST AIM/buddhi-yoga/CONSTANT attention. BOTH grace deliverance ALL difficulties AND EGOISTIC REFUSAL RUIN; I WILL NOT FIGHT futile, OWN NATURE COMPELS even UNWILLING action now refused through DELUSION.",
+    "18.61–70 retain LORD IN ALL HEARTS causing ALL BEINGS REVOLVE BY HIS MAYA on literal MECHANISM in Meaning and AS THOUGH in Explanation. HIM ALONE WHOLE-BEING refuge, GRACE/HIGHEST PEACE/ABIDING STATE; MORE HIDDEN THAN HIDDEN and FULL REFLECTION then ACT AS YOU CHOOSE; renewed MOST SECRET word because ARJUNA DEEPLY DEAR TO KRISHNA for ARJUNA GOOD. All FOUR mind/devotee/WORSHIP/BOW commands, HIM ALONE attainment with TRUE promise because DEAR. ALL DHARMAS relinquished, ME ALONE refuge, ALL wrongdoing/sins freed, NO GRIEF; Shankara ACTION ABANDONMENT/SELF KNOWLEDGE distinguished from Ramanuja AGENCY-FRUITS SURRENDER WHILE DEDICATED DUTIES PERFORMED and burdensome EXPIATORY RITES abandoned through LORD RELIANCE. ALL FOUR teaching exclusions and CERTAIN attainment for teacher among DEVOTEES with SUPREME DEVOTION; service-to-service comparison, no EARTHLY PERSON dearer, student WILL worship via KNOWLEDGE SACRIFICE.",
+    "18.71–78 retain EVEN faithful NONHOSTILE LISTENER freed to MERITORIOUS BLESSED WORLDS; SINGLE-POINTED ATTENTION and IGNORANCE-BORN BEWILDERMENT DESTROYED question returning to2.7; Achyuta, remembrance RECOVERED THROUGH GRACE, firm/DOUBT-FREE/I WILL DO WHAT YOU SAY reversing refusal. SANJAYA resumes to DHRITARASHTRA, KRISHNA-VASUDEVA and ARJUNA-PARTHA identities, great-souled and HAIR ON END; VYASA GRACE hearing SUPREME SECRET YOGA DIRECTLY FROM KRISHNA HIMSELF; repeated SACRED DIALOGUE and HARI UNIVERSAL FORM remembrance, GREAT not incomparable amazement and repeated JOY. Closing FORTUNE/VICTORY/FLOURISHING/STEADFAST RIGHT POLICY where LORD-OF-YOGA KRISHNA AND BOW-BEARING ARJUNA present, SANJAYA CONVICTION linked to ARMED ACTION.",
+    "All3 complete Sources preserve fixed revision, local transcription corrections, Devanagari/generated IAST, no modern upstream translations/commentary, Unlicense, Telang1882 volumeVIII chapterXVIII, public-domain comparison and original English provenance rendered as translation of original English writing. Source3 preserves DISTINCT Shankara/Ramanuja readings of agency/unity/18.66, explicitly NOT one merged doctrine. All8 URLs exact, all citation markers1–3 and3 retained, all identifiers/Sanskrit-source hash/verse order intact."
+  ],
+  "finalManuscript": "content/translations/he/articles/bhagavad-gita-chapter-18.md"
 }

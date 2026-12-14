@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "3dbc19932d5a7f2a90fc8463e03d987bda85aee5",
+  "inspectedCommit": "296279a15970cf4a96d3051970c299e3831bbe8c",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "9e643e0382c4a0a48edb37e5fcbb92815e12343d4696fdd7f7f8e2a483bba194",
+  "ledgerSha256": "5a29b003556fe44031127077d02810df7c407a2473beb11dd51d1e35ca801e1b",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 365,
-    "remainingManuscripts": 247,
-    "reviewedVersePairs": 14222,
-    "remainingVersePairs": 9612,
-    "existingManuscripts": 611,
-    "existingVersePairs": 23756,
-    "missingManuscripts": 1
+    "reviewedManuscripts": 366,
+    "remainingManuscripts": 246,
+    "reviewedVersePairs": 14300,
+    "remainingVersePairs": 9534,
+    "existingManuscripts": 612,
+    "existingVersePairs": 23834,
+    "missingManuscripts": 0
   },
-  "reviewedFingerprintsMatched": 365,
+  "reviewedFingerprintsMatched": 366,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -24,22 +24,8 @@
     "every complete Explanation",
     "complete Sources"
   ],
-  "missing": [
-    "content/translations/he/articles/bhagavad-gita-chapter-18.md"
-  ],
-  "pendingDrafts": [
-    {
-      "chapter": 18,
-      "draftFile": "docs/gita-fidelity-drafts/he/bhagavad-gita-chapter-18-part-01.md",
-      "draftSha256": "383021a47bc066fbb582db90f294a73364c961301eb981b8b47b5328947f3878",
-      "progressFile": "docs/gita-fidelity-drafts/he/chapter-18-review-progress.json",
-      "fullDraft": false,
-      "versePairs": 20,
-      "separatelyCompared": false,
-      "countedAsReviewed": false,
-      "nextAction": "author remaining verses and complete Sources, then compare entire chapter"
-    }
-  ],
+  "missing": [],
+  "pendingDrafts": [],
   "lostQueues": [
     {
       "language": "ja",
@@ -867,11 +853,10 @@
         14,
         15,
         16,
-        17
-      ],
-      "remainingChapters": [
+        17,
         18
-      ]
+      ],
+      "remainingChapters": []
     }
   ],
   "remaining": [
@@ -3825,18 +3810,6 @@
       "expectedSourceHash": "ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464",
       "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-18.md",
       "translationSha256": "3c2d3f538163b371bb5196b7636aebfbda2c815e87cad8f18f383859c8f57dea",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "he",
-      "chapter": 18,
-      "versePairs": 78,
-      "action": "author fresh from approved English, then compare complete prose",
-      "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
-      "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
-      "expectedSourceHash": "ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464",
-      "translationFile": "content/translations/he/articles/bhagavad-gita-chapter-18.md",
-      "translationSha256": null,
       "countedAsReviewed": false
     }
   ]

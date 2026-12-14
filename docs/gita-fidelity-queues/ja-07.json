@@ -7,8 +7,8 @@
   "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-07.md",
   "translationSha256BeforeCorrections": "adb844a19b8c34bb54154da454dd3a4168c493388c745450d71ce84b79af5b9a",
   "completeProseCompared": true,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -140,7 +140,8 @@
     "7.1–10 preserve all opening mind/yoga/REFUGE conditions and FULL DOUBTLESS knowledge, knowledge PLUS realised OR fully discriminated understanding and NOTHING FURTHER, THOUSANDS/PERHAPS ONE/two effort-and-attainment stages, all EIGHT lower nature aspects and higher LIVING principle; BOTH natures HIS and allbeingsarise fromTHEM, origin AND DISSOLUTION wholeworld, NOTHING HIGHER and MANY gems ONE supportingthread without assertingidentityofgems. Every WATER TASTE/MOON SUN RADIANCE/OM ALL VEDAS/SPACE SOUND/HUMAN OR MANLY VIGOUR, EARTH PURE FRAGRANCE/FIRE HEAT SPLENDOUR/ALL LIFE/TAPAS, ETERNAL seed versus PERISHING beings, INTELLIGENCE and SPLENDOUR preserved.",
     "7.11–20 preserve strength WITHOUT DESIRE AND ATTACHMENT and DESIRE qualified by DHARMA; ALL guna-born states FROM HIM ALONE, I NOT IN THEM/THEY IN ME asymmetry with immanence AND transcendence; ENTIRE WORLD DELUDED failsrecognise HIM BEYOND AND IMPERISHABLE; divine HIS maya THREE gunas, DIFFICULT crossing and HIM ALONE refuge. WRONGDOERS/DELUDED/LOWEST HUMANS/KNOWLEDGE TAKEN BY MAYA/ADOPT ASURIC disposition remain unsoftened. All FOUR goodactionworshippers/distressed relief/KNOWLEDGE/MATERIAL BENEFIT/KNOWER, knowerhighest ALWAYS UNITED/ONLY DEVOTION, reciprocaldearnessKNOWER dearKRISHNA andKRISHNA exceedinglydearKNOWER. ALL FOUR noble, KNOWER MY VERY SELF/INTEGRATED SELF/KRISHNA ALONE UNSURPASSED goal, pluraltraditionalUNITY versus ENDURING DISTINCTION retained. MANY BIRTHS then VASUDEVA IS ALL, VERY RARE greatsoul. Specific DESIRES takeunderstanding, OWN NATURE directsotherdeityobservances.",
     "7.21–30 preserve devotee WISHES whichFORM and KRISHNA STEADIES THAT FAITH, proceeds otherform yetfaithanddesiredBENEFITS ORDAINED BY KRISHNA ALONE. SMALL UNDERSTANDING/FINITE fruits, godworshippersreachTHOSE GODS andHIS DEVOTEESreachHIM. UNMANIFEST thoughtBECOMEMANIFEST, highernatureIMPERISHABLE UNSURPASSED, traditionsdivineformembodiment andYOGA MAYA concealment, NOT REVEALED TO EVERYONE, UNBORN/IMPERISHABLE notrecognised; ALL BEINGS PAST PRESENT FUTURE knownBY HIM butNONEknowHIM. ALL beingsatCOMING INTO EXISTENCE deludedOPPOSITES bornDESIRE AND AVERSION, embodiedlifebeginning, meritoriousactionEND OF WRONGDOING freedomOPPOSITES thenFIRMVOWS worship contrast7.15. OLD AGE AND DEATH freedomthroughREFUGE, BRAHMAN/WHOLE SELF REALITY/ALL ACTION, seekerMUSTUNDERSTAND inquiry andChapter8 definitions. AllTHREE domains BEINGS/DIVINE POWERS/SACRIFICE plus INTEGRATED mind knowledge EVEN DEPARTURE/DEATH retained.",
-    "Both full Sources retain fixed revision/local corrections/Devanagari/generatedIAST/no modern upstream translations orcommentary/Unlicense; Telang1882 volumeVIII VII publicdomain comparison not reproduction, explicit originalENGLISH translatedtoJAPANESE provenance. All3 URLs and1–2citationmarker, sourceHash/Sanskrit-source hash, metadataidentifiersandverseorder unchanged. Corrections await application, source commit and verification; no completedreviewcount added yet."
+    "Both full Sources retain fixed revision/local corrections/Devanagari/generatedIAST/no modern upstream translations orcommentary/Unlicense; Telang1882 volumeVIII VII publicdomain comparison not reproduction, explicit originalENGLISH translatedtoJAPANESE provenance. All3 URLs and1–2citationmarker, sourceHash/Sanskrit-source hash, metadataidentifiersandverseorder unchanged. Corrections applied after complete comparison; await source commit and verification."
   ],
-  "translationSha256AfterCorrections": "20c91901622a228ea1bf474d61c8b2262b1ce0842ae3d8af761e84e5f9e4a8fd"
+  "translationSha256AfterCorrections": "20c91901622a228ea1bf474d61c8b2262b1ce0842ae3d8af761e84e5f9e4a8fd",
+  "nextAction": "Commit source batch, then verify current production build, manuscript/generated assets and scripture/search services."
 }

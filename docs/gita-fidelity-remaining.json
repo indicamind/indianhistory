@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "03b428b92b0d9d65d3c8b8f3073dd1e083417078",
+  "inspectedCommit": "f5ee8963237fd0af9d8f9c4e948db561db68e459",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "54519f6ed2abfb80c0300519aa9eedb804eb5cbbb202e6e52cc29a52439daaab",
+  "ledgerSha256": "08471e88044bbe9c1f62b89009e3983f88e9f1d00f3aa904f45430a4e54881e8",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 366,
-    "remainingManuscripts": 246,
-    "reviewedVersePairs": 14300,
-    "remainingVersePairs": 9534,
+    "reviewedManuscripts": 368,
+    "remainingManuscripts": 244,
+    "reviewedVersePairs": 14358,
+    "remainingVersePairs": 9476,
     "existingManuscripts": 612,
     "existingVersePairs": 23834,
     "missingManuscripts": 0
   },
-  "reviewedFingerprintsMatched": 366,
+  "reviewedFingerprintsMatched": 368,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -26,14 +26,7 @@
   ],
   "missing": [],
   "pendingDrafts": [],
-  "lostQueues": [
-    {
-      "language": "ja",
-      "chapter": 8,
-      "queueFile": ".gita-fidelity-work/ja-8-queue.json",
-      "action": "Re-read approved English and translation; reconstruct corrections. Do not infer or count a completed review from the missing queue."
-    }
-  ],
+  "lostQueues": [],
   "languages": [
     {
       "language": "hi",
@@ -475,11 +468,11 @@
         3,
         4,
         5,
-        6
+        6,
+        7,
+        8
       ],
       "remainingChapters": [
-        7,
-        8,
         9,
         10,
         11,
@@ -854,30 +847,6 @@
     }
   ],
   "remaining": [
-    {
-      "language": "ja",
-      "chapter": 7,
-      "versePairs": 30,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
-      "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
-      "expectedSourceHash": "bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac",
-      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-07.md",
-      "translationSha256": "adb844a19b8c34bb54154da454dd3a4168c493388c745450d71ce84b79af5b9a",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "ja",
-      "chapter": 8,
-      "versePairs": 28,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
-      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
-      "expectedSourceHash": "a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607",
-      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-08.md",
-      "translationSha256": "2bdb9ddf6654e19f0d352a435ac5baed79cd940fbb98e04fc89988bb903df486",
-      "countedAsReviewed": false
-    },
     {
       "language": "ja",
       "chapter": 9,

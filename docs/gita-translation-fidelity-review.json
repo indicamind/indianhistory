@@ -92,10 +92,9 @@
       "expectedVersePairs": 23834
     },
     "requiredManuscripts": 612,
-    "manuscriptsChecked": 595,
-    "versePairsChecked": 23180,
+    "manuscriptsChecked": 596,
+    "versePairsChecked": 23252,
     "missingManuscripts": [
-      "content/translations/he/articles/bhagavad-gita-chapter-02.md",
       "content/translations/he/articles/bhagavad-gita-chapter-03.md",
       "content/translations/he/articles/bhagavad-gita-chapter-04.md",
       "content/translations/he/articles/bhagavad-gita-chapter-05.md",
@@ -115,7 +114,7 @@
     ],
     "problems": [],
     "complete": false,
-    "method": "translationProblems and compileCommentary on all595 existing translation manuscripts; all17 absent manuscripts are Hebrew Chapters2–18; all current approved English chapters and original Sanskrit checked in complete current-application archive. Missing chapters are not treated as completed."
+    "method": "translationProblems and compileCommentary on all 596 existing Gita translation manuscripts; 16 absent Hebrew manuscripts explicitly recorded; all current approved English chapters and original Sanskrit checked. Missing chapters are not counted as completed."
   },
   "reviewed": [
     {
@@ -8559,31 +8558,36 @@
   "nextReview": {
     "language": "he",
     "chapter": 3,
-    "completedRanges": [],
+    "completedRanges": [
+      "complete metadata and both introductions",
+      "all43 complete Meaning and Explanation pairs",
+      "both complete Sources"
+    ],
     "remainingRanges": [
-      "author complete metadata and both introductions",
-      "author and compare all43 complete Meaning and Explanation pairs",
-      "translate and compare complete Sources",
-      "commit complete manuscript, then verify"
-    ]
+      "assemble full manuscript with sourceHash",
+      "commit full manuscript, then verify"
+    ],
+    "draftFile": ".codex-tmp/he-chapter-03.md",
+    "progressFile": ".codex-tmp/he-3-authoring-progress.json"
   },
   "validation": {
     "translationCheck": {
       "command": "npm run check-translations",
       "result": "passed",
-      "scope": "all34 configured translation languages,0 English article/blog previews; missing scripture translations are explicitly reported and remain gated; this does not mean the Hebrew Gita edition is complete"
+      "scope": "all 34 configured translation languages, 0 English article/blog previews; missing scripture translations are explicitly reported and remain gated; this does not mean every Gita manuscript is complete"
     },
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "7f7632fe852fb1562521c81efb1423d8d216ba28",
-      "method": "complete isolated git archive of the current application and committed content, including Hebrew configuration and fresh Chapter 1; excludes all uncommitted workspace changes",
+      "sourceCommit": "b34ca6d66529626b408c0e0cb96ffe1c89651569",
+      "method": "complete isolated git archive of current application, refreshed only with committed Hebrew Chapter2 and fidelity documentation; all current application/config/build source files and all596 present Gita manuscripts matched against sourceCommit; no uncommitted workspace changes",
+      "applicationSourceFilesMatched": 174,
       "translationLanguageCount": 34,
       "coversExpandedHebrewScope": true,
       "includes": [
         "required Firestore snapshots",
         "current website production build",
-        "offline extension in35 editions including English",
+        "offline extension in 35 editions including English",
         "offline ZIP"
       ],
       "warnings": "Existing bundle and stylesheet budget warnings remain."
@@ -8591,14 +8595,10 @@
     "generatedAssetComparison": {
       "command": "node .codex-tmp/hebrew-checkpoint-assets.cjs",
       "result": "passed",
-      "manuscriptsChecked": 595,
-      "versePairsChecked": 23180,
+      "manuscriptsChecked": 596,
+      "versePairsChecked": 23252,
       "requiredManuscripts": 612,
       "missingManuscripts": [
-        {
-          "language": "he",
-          "chapter": 2
-        },
         {
           "language": "he",
           "chapter": 3
@@ -8665,7 +8665,8 @@
         }
       ],
       "localizedCommentaryChapters": [
-        1
+        1,
+        2
       ],
       "englishCommentaryChapters": [
         1,
@@ -8687,10 +8688,10 @@
         17,
         18
       ],
-      "commentaryAssetsPerPackage": 52,
+      "commentaryAssetsPerPackage": 86,
       "packages": 3,
       "originalSanskritAndIASTVerses": 701,
-      "reviewedFingerprintMatches": 349,
+      "reviewedFingerprintMatches": 350,
       "articleBlogSearchEditions": 35,
       "problems": [],
       "provesSemanticFidelity": false
@@ -8710,8 +8711,8 @@
     "offlineZip": {
       "command": "python3 .codex-tmp/hebrew-checkpoint-zip.py",
       "result": "passed",
-      "filesCompared": 4418,
-      "commentaryEditions": 52,
+      "filesCompared": 4452,
+      "commentaryEditions": 86,
       "draftsExcluded": true,
       "outboundSourceNavigationDisabled": true,
       "toolbarEntryAndNormalNewTabPreserved": true
@@ -8727,105 +8728,176 @@
       "chapterCases": 2520,
       "verseIdentifiersChecked": 98140,
       "verseLookups": 2520,
-      "searchCases": 584,
-      "commentaryChapterCases": 208,
-      "withheldChapterCases": 2312,
-      "hebrewFullBlockSearches": 376,
+      "searchCases": 1296,
+      "commentaryChapterCases": 344,
+      "withheldChapterCases": 2176,
+      "hebrewFullBlockSearches": 952,
       "passed": true,
-      "method": "actual current committed ScripturesService and ScriptureSearchService; English plus all34 translations in normal/dev and website/offline modes; full47 Hebrew Meaning and Explanation paragraphs searched in all4 combinations; missing Hebrew Chapters2–18 keep every localized counterpart withheld with no English fallback",
+      "method": "actual current committed ScripturesService and ScriptureSearchService; English plus all34 translations in normal/dev and website/offline modes; all119 Hebrew verse Meaning and Explanation paragraphs searched in all4 combinations; missing Hebrew Chapters3–18 keep every localized counterpart withheld with no English fallback",
       "checks": [
-        "all35 editions in normal/dev modes and web/offline packages",
-        "all18 Sanskrit chapters and ordered verse identifiers in every configuration",
-        "all English chapter payloads and Chapter1 in all34 translations match generated assets",
-        "every unavailable localized Chapters2–18 payload remains absent, with no English commentary fallback",
-        "all47 Hebrew Meaning and Explanation blocks searched separately in all4 mode/package configurations",
-        "first-verse reference searches and navigation in all2520 chapter cases"
+        "all 35 editions in normal/dev modes and web/offline packages",
+        "all 18 Sanskrit chapters and ordered verse identifiers in every configuration",
+        "all English chapter payloads and Chapters 1–2 in all 34 translations match generated assets",
+        "all localized Chapters 3–18 remain absent with no English commentary fallback",
+        "all 119 Hebrew Meaning and Explanation pairs searched separately in all four mode/package configurations",
+        "first-verse reference searches and navigation in all 2,520 chapter cases"
       ],
       "provesSemanticFidelity": false
     },
     "buildDiffAudit": {
-      "method": "Complete isolated git archive of current committed application; all595 existing Gita manuscripts checked. Generated artifacts remain in the isolated snapshot; no unrelated workspace changes or generated files copied into the mainline.",
+      "method": "Current committed application and content verified in an isolated snapshot; generated artifacts remain isolated. No unrelated workspace changes or generated files copied into mainline.",
       "verificationDirectory": ".codex-tmp/hebrew-checkpoint",
       "copiedCommentaryFiles": [],
       "verifiedIsolatedCommentaryFiles": [
         "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/2.json",
         "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/1.json",
-        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/1.json"
+        "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/2.json",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/1.json",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/2.json"
       ],
       "verifiedIsolatedCommentarySha256": {
         "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/1.json": "5256a0c5d169882286c5803ec0b6ff8e6df21f86d60b1d7b8163ad16f7dbc7b7",
+        "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/2.json": "3d90c83936164ee2f75891068652c7f636d773e2f3edce529cb5768117a55a58",
         "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/1.json": "50d6ff409170d404bd2305d1ab1e404c783bfa25e8cb18db3ba6864421bb3055",
+        "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/2.json": "684ae5372b317177e592e6f076ac68e95c14ef5015654666448eb5e2d7ac9fa8",
         "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/1.json": "745e917832c77c16a014d5671ef3c8a48f2e9e8431c549ba2646c7c710b82efd",
+        "dist/hello-world/browser/assets/generated/bn/scripture-commentary/bhagavad-gita/2.json": "21e3d24a450aed1f0f1dcb7e61765a9e2c97d36ef632a4d78a086804935a7787",
         "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/1.json": "77666d49108b68fafb7eb3daa19e86c32425f8a5cc810d50fe5b3e0e79ae3cf2",
+        "dist/hello-world/browser/assets/generated/ta/scripture-commentary/bhagavad-gita/2.json": "7c587ab0f4229bf7b20aa5e739cb7ca44654219ed3762a099052aec816331e25",
         "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/1.json": "52630ca673f87983c74d0bc6280fd4ab920c4f3d5c2fc21fa74ef3b7bfaabc7c",
+        "dist/hello-world/browser/assets/generated/te/scripture-commentary/bhagavad-gita/2.json": "69e96b59260e486499ef623f07ef1b0016d4906c1f3988ace5df1534e0e29331",
         "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/1.json": "fa6631eb57f84177075c9e059886bb83b23b7af2c38fd70f12b014662d0146bc",
+        "dist/hello-world/browser/assets/generated/mr/scripture-commentary/bhagavad-gita/2.json": "0ee2b12a6bcbb72e25fb91f0fbbb4fd8e21029b2cbe9f7fa1efceacd368d391f",
         "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/1.json": "11d244fa711b3edd1bbc6131bf2653ac778016fb1cfaaee548a7f28226c63707",
+        "dist/hello-world/browser/assets/generated/ur/scripture-commentary/bhagavad-gita/2.json": "c0b9370bb06a4cb3c74e411aebb4998c311d3288f6b54d8ea553f19237a39364",
         "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/1.json": "985caa7ba9b13c7fe9f5ecadaefc58f92411b05f34e0a50af15267ef344f7079",
+        "dist/hello-world/browser/assets/generated/gu/scripture-commentary/bhagavad-gita/2.json": "22976fbc22d17a940793afc677056713222003b9c8eda2ca89f114528e781b22",
         "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/1.json": "b2112183e5ae350b8fc0e4066d9a41339c2487ee14311ff2b2e8f96576ec370e",
+        "dist/hello-world/browser/assets/generated/kn/scripture-commentary/bhagavad-gita/2.json": "d6ad2b75f27fbcc9bcefae95812a9b9c653f0488c5c9b9ea7efeec9c509d59c9",
         "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/1.json": "a5f4b61f73a3ab700c3d372a3580bc7e9cdde770e7beb171ee1ead70fe984a32",
+        "dist/hello-world/browser/assets/generated/ml/scripture-commentary/bhagavad-gita/2.json": "7370fbc1d3afac3a1bf4bd5a3ba4942e02e51dae5dea946c0704c8864ba71ed5",
         "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/1.json": "7653a461868bf215fdd3d4de874969cf4e053073a9527af07952d05ea1171915",
+        "dist/hello-world/browser/assets/generated/pa/scripture-commentary/bhagavad-gita/2.json": "27624058c48c2b95ad1c2abde9e44ba0cb307fd864ff6c1ee0b74a473906fbe8",
         "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/1.json": "a43092d71ab3063c29242070623c5975d2fa643e022d9d6d5eea10d26515fd40",
+        "dist/hello-world/browser/assets/generated/sa/scripture-commentary/bhagavad-gita/2.json": "749cf7dfaf8d024c89dbb2de99c6e5ab5d98ff45d7fb41b0e2c048c6ed7472f3",
         "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/1.json": "32d152cb3c5a5fa8f732293892465c5858c4b3e1d48ee57badcd535ceba64dce",
+        "dist/hello-world/browser/assets/generated/es/scripture-commentary/bhagavad-gita/2.json": "f55d0cdba22718f2afaad75ef1f6a72edbef6caef8a304cd786ae81594693327",
         "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/1.json": "80410d8d9d94569c4ccbb078a95ac3981e288323251ff071c4213b4330d7912f",
+        "dist/hello-world/browser/assets/generated/fr/scripture-commentary/bhagavad-gita/2.json": "2aba3015e66c3a1d7ed77f69e84d6e7c97bc606dc92eaa266977c786c69598e8",
         "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/1.json": "1bafd9773383e8830a2c8de587b85e12a2df007ca2664ed55e7afc6a232408f2",
+        "dist/hello-world/browser/assets/generated/ar/scripture-commentary/bhagavad-gita/2.json": "23230363bbe796cbf6b1f2a8e65afc29d0ead9e0b09501c2e3f6f26bb6604149",
         "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/1.json": "e1d5141cd2732f2fa40e16b765f8f7bfc8488736af3e42dc5df99c67f576fed4",
+        "dist/hello-world/browser/assets/generated/zh/scripture-commentary/bhagavad-gita/2.json": "0aa2e421743a6555a4e3d91f044522faffb9e6ea49923eb1959f2f141fc52794",
         "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/1.json": "93df53f67f0a72eba1e54bcec7b0821d56ee1635a4b9ac61b407a0e702fd902c",
+        "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/2.json": "7f726408bc64fc7f72f4ca3d5451b0c32ea1de9c9278026e3769b2f2dc8bfb67",
         "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/1.json": "09627efc85f4ebd68cf5ff4b1e4f3906db492f7fd5817fd5ba526fbd53fd1089",
+        "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/2.json": "88f686a0c961979ffd32d5192b9d4bb7cd818c39c281f6fb694e1f7bf188994e",
         "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/1.json": "f0f4be02920ded9bc8df25f7cb527089293ef3b9f344d8a93f8c8aad4efc2e1b",
+        "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/2.json": "7f1573cb295cb5584da7397723aa554c691cbbebfd9994d240b3e5ee5dbdd1a3",
         "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/1.json": "27ddae6a3684131bbc38497316bd962a44a153a83fef036d29756068957de3d0",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/2.json": "77cbf15df5ff82da41b9d321600ab81827175e00df6e8452b83ec6c9906b1429",
         "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/1.json": "04cd5fa3058cbec64396343e33302e59206646ee80957308a8090a82c56473ce",
+        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/2.json": "5f05dddc7ef5fb322f057319920d65e8339507f369c41df2fd6aef09312dcaf9",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/1.json": "bf9c79b08cb67d07af355a7430905926380bbe25d4ca24dde59cdb7e3c099763",
+        "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/2.json": "8d20bf85e27f822eabedaf3d5fa021026a1dc06caf75913304797e243e0a1c35",
         "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/1.json": "5e3b153721fda5cdc7a0955af76763092fbbc722db0ac678081c20e68dea3e54",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/2.json": "0499de73931fb8e6ffb25400e3a6e0ef087d40ee2e5aee7d0676c722d658a33b",
         "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/1.json": "3e4e2cd8cc4e816ad5caca4e5d26cdee26e1208684ca69c1d5b2ce9261ae4c22",
+        "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/2.json": "d29b85e8bb8ecd54bee2d4e3dfe1ada4b83cd39ef2e30c987ce94815d0c2d0b9",
         "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/1.json": "e5d2e57b4e268d860f2faf2acd33e994b967f8fb1418ba355217dbefa6212a28",
+        "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/2.json": "45a9d8c416a244fd65a574d10b2a6cf1d9baecc05fb3e68a5d12316a1d2416c4",
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/1.json": "e4acb21ac3ea670943c691acfc63cee4e62a65fa21d4538ccdaab977f7fb8be5",
+        "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/2.json": "2b12ef4436ee34e330646a3546a992e0343c86851676dbd55af08040cce30ac1",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/1.json": "3c4634669f86fc51401bca91ac1a0d17507ef278b7741b8fdd02db499fa6e631",
+        "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/2.json": "035233cc5de9966a519cfb1ac4a9a96405641b37742787428c838f565ef95c18",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/1.json": "2a47a5657df0d827b1871b320e86f8add82890cd7de508c5eee70af8f9033e93",
+        "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/2.json": "a705d598e4cf73761cf3ec43f6efcf2653cc9d8a163357f6ea6bcf041d1a86b9",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/1.json": "52a25161f1988ee462a3250b79b026293e5f47c5d082bfce0e2194e2fe7b23b0",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/2.json": "1e96e78adb86ed0dc086e704d95307d1bcfbae3d1f8ddfcc41bde2455ae910ec",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/1.json": "455f3d065496c583e6407978688997d98a468862e50c2b44af6626859ddc5025",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/2.json": "db2b497e6078dfc364f47e7851c204a69eb7346ed34d9a6d3adf8a9ad8b1659b",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/1.json": "fe8e360cc48153a8c8ba3ba7b9af7706cacaf4f780ef98e31d634d2eeefc8e3d",
+        "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/2.json": "bf5e7f84f667b75d042a797545625afbbef8443cd94aa2d1bf2097014f36f03f",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/1.json": "c84a7ad96c0d7284788385b05408f07d18785abcfc0d54e5c04fa20cef0cefda",
+        "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/2.json": "d5762692cc2ff8298a7d6652ff3c2a954913bf69a0b44bb13f730114bffbdad0",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/1.json": "a08e4e12089ee203b114debbed2f3d17acd63cf3acbae998475fc943d28d2569",
+        "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/2.json": "fe76c1eca54ec82e83a829276e7379eed5723083e16a75846e6dda0167c80cae",
         "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/1.json": "740985b0f86bd0669f8bbda58f875dcdbaa10d901327d4c4f75a372462aa6db9",
-        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/1.json": "1e06c76d60b26847f80b007d0140e0fb9e29e3dab124b008610d1013e26f4ee3"
+        "dist/hello-world/browser/assets/generated/fil/scripture-commentary/bhagavad-gita/2.json": "42d5aaf9cb9d46b5ce259892f43dc44fe90a80fd17051251114b311bffb7ea0c",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/1.json": "1e06c76d60b26847f80b007d0140e0fb9e29e3dab124b008610d1013e26f4ee3",
+        "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/2.json": "a76a32b89dd242a55f7f0a6b5fe5fe14b69621ef07811f40209878769faaf90e"
       },
       "publicationGatePreserved": true,
       "publicationGateState": {
         "mainlineCommittedLocalizedChapters": [],
         "isolatedVerifiedLocalizedChapters": [
-          1
+          1,
+          2
         ],
         "isolatedEnglishCommentaryChapters": [
           1,
@@ -8847,9 +8919,8 @@
           17,
           18
         ],
-        "hebrewManuscripts": 1,
+        "hebrewManuscripts": 2,
         "missingHebrewChapters": [
-          2,
           3,
           4,
           5,
@@ -8901,11 +8972,35 @@
     },
     "hebrewBatch": {
       "chapters": [
+        1,
         2
       ],
-      "result": "awaiting checks after source commit",
-      "versePairs": 72,
-      "scope": "fresh complete Hebrew Chapter 2; preceding full checks cover Hebrew Chapter 1 and all then-existing595 manuscripts"
+      "result": "passed",
+      "sourceCommit": "b34ca6d66529626b408c0e0cb96ffe1c89651569",
+      "authoredDirectlyFromApprovedEnglish": true,
+      "versePairs": 119,
+      "completeMeaningExplanationParagraphs": 238,
+      "sourceHashAndSanskritHashMatched": true,
+      "referenceLinksAndCitationsPreserved": true,
+      "wholeHebrewEditionComplete": false,
+      "remainingChapters": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ]
     },
     "previous33LanguageCheckpoint": {
       "commit": "3f3bc0b1d8eb4b99660ccd53c46ef54ae8d6d64e",
@@ -8941,7 +9036,7 @@
     "reviewedVersePairs": 13718,
     "remainingVersePairs": 10116
   },
-  "validationStatus": "Fresh Hebrew Chapter 2 has been fully authored and compared, bringing review coverage to 350 of 612 manuscripts and 13,718 verse pairs. Its checks await the source commit. The last verified checkpoint covers 349 reviewed manuscripts, including Hebrew Chapter 1; the validation results below describe that checkpoint. Hebrew Chapters 3–18 still require fresh authorship. The active goal remains all 18 chapters in all 34 translations; English and Sanskrit are unchanged. Structural and runtime checks do not prove semantic fidelity.",
+  "validationStatus": "The expanded goal covers all 18 chapters in 34 translations, including Hebrew authored fresh from approved English: 612 required manuscripts and 23,834 verse pairs. Complete prose comparison covers 350 manuscripts and 13,718 verse pairs, with 262 manuscripts and 10,116 pairs remaining across 15 unfinished editions. Hebrew Chapters 1–2 passed integrity checks, 302 unit tests, the full production/offline build, all-package asset and ZIP comparisons and 1,296 localized search checks. All 350 reviewed source fingerprints match. Of 612 required translations, 596 exist and 16 Hebrew manuscripts are still missing; structural completeness is false. The isolated build opens Chapters 1–2 through the existing shared gate; remaining localized chapters stay withheld with no English fallback. Unapplied Japanese Chapters 7–8 comparison queues and unpublished Hebrew drafts are not counted. Structural and runtime success do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",

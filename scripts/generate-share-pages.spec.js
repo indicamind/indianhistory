@@ -90,6 +90,13 @@ describe('Build-time social previews', () => {
         'Chapter {number}': 'الفصل {number}',
         title: 'غيتا ١: الاختيار والواجب', excerpt: 'مقدمة عربية معتمدة للفصل الأول.',
       },
+      he: {
+        'India History': 'ההיסטוריה של הודו', 'Bhagavad Gita': 'בהגווד גיטה',
+        [catalogue[0].shortDescription]: 'קרישנה וארג׳ונה על פעולה ושחרור.',
+        [catalogue[0].imageAlt]: 'קרישנה מלמד את ארג׳ונה במרכבתם בקורוקשטרה.',
+        'Chapter {number}': 'פרק {number}',
+        title: 'גיטה 1: בחירה וחובה', excerpt: 'מבוא מאושר בעברית לפרק הראשון.',
+      },
     };
     for (const [language, { title, excerpt, ...site }] of Object.entries(editions)) {
       writeJson(`${language}/site.json`, site);
@@ -142,14 +149,16 @@ describe('Build-time social previews', () => {
   it('localizes scripture book and chapter metadata, image alt, canonical URLs and alternates', async () => {
     const { catalogue, editions, writeJson } = await scriptureContent();
     writeJson('ko/site.json', { 'India History': '인도 역사' });
-    await generateSharePages({ root, output, siteUrl: 'https://example.test/' });
+    const result = await generateSharePages({ root, output, siteUrl: 'https://example.test/' });
+    expect(result.languages).toBe(1 + Object.keys(editions).length);
     const english = fs.readFileSync(path.join(output, 'scriptures/bhagavad-gita/index.html'), 'utf8');
     const sharedImage = english.match(/property="og:image" content="([^"]+)"/)[1];
     for (const [language, site] of Object.entries(editions)) {
       const bookRoute = `${language}/scriptures/bhagavad-gita`;
       const book = fs.readFileSync(path.join(output, bookRoute, 'index.html'), 'utf8');
       const chapter = fs.readFileSync(path.join(output, bookRoute, '1/index.html'), 'utf8');
-      expect(book).toContain(`lang="${language}" dir="${language === 'ar' ? 'rtl' : 'ltr'}"`);
+      expect(book).toContain(`lang="${language}" dir="${['ar', 'he'].includes(language) ? 'rtl' : 'ltr'}"`);
+      expect(chapter).toContain(`lang="${language}" dir="${['ar', 'he'].includes(language) ? 'rtl' : 'ltr'}"`);
       expect(book).toContain(`property="og:title" content="${site['Bhagavad Gita']}"`);
       expect(book).toContain(`property="og:description" content="${site[catalogue.shortDescription]}"`);
       expect(book).toContain(`rel="canonical" href="https://example.test/${bookRoute}"`);
@@ -160,7 +169,7 @@ describe('Build-time social previews', () => {
       expect(chapter).toContain(`name="twitter:title" content="${site.title}"`);
       expect(chapter).toContain(`name="twitter:description" content="${site.excerpt}"`);
       for (const html of [book, chapter]) {
-        expect(html).toContain(`property="og:locale" content="${language === 'ar' ? 'ar_AR' : 'hi_IN'}"`);
+        expect(html).toContain(`property="og:locale" content="${{ ar: 'ar_AR', hi: 'hi_IN', he: 'he_IL' }[language]}"`);
         expect(html).toContain(`property="og:site_name" content="${site['India History']}"`);
         expect(html).toContain(`property="og:image" content="${sharedImage}"`);
         expect(html).toContain(`property="og:image:alt" content="${site[catalogue.imageAlt]}"`);
@@ -170,6 +179,7 @@ describe('Build-time social previews', () => {
       expect(chapter).toContain('hreflang="en" href="https://example.test/scriptures/bhagavad-gita/1"');
       expect(chapter).toContain('hreflang="hi" href="https://example.test/hi/scriptures/bhagavad-gita/1"');
       expect(chapter).toContain('hreflang="ar" href="https://example.test/ar/scriptures/bhagavad-gita/1"');
+      expect(chapter).toContain('hreflang="he" href="https://example.test/he/scriptures/bhagavad-gita/1"');
     }
     expect(fs.existsSync(path.join(output, 'ko/scriptures/bhagavad-gita/index.html'))).toBeFalsy();
   });

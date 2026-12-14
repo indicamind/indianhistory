@@ -12,7 +12,7 @@ const OG_LOCALES = {
   or: 'or_IN', ne: 'ne_NP', si: 'si_LK',
   ks: 'ks_IN',
   es: 'es_ES', fr: 'fr_FR', de: 'de_DE', pt: 'pt_BR', ru: 'ru_RU',
-  ar: 'ar_AR', fa: 'fa_IR',
+  ar: 'ar_AR', fa: 'fa_IR', he: 'he_IL',
   zh: 'zh_CN', ja: 'ja_JP', th: 'th_TH', id: 'id_ID',
   ko: 'ko_KR', vi: 'vi_VN', tr: 'tr_TR', it: 'it_IT',
   ms: 'ms_MY', sw: 'sw_KE', fil: 'tl_PH',

@@ -143,5 +143,7 @@
     "Both full Sources retain fixed revision/local corrections/Devanagari/generatedIAST/no modern upstream translations orcommentary/Unlicense; Telang1882 volumeVIII VII publicdomain comparison not reproduction, explicit originalENGLISH translatedtoJAPANESE provenance. All3 URLs and1–2citationmarker, sourceHash/Sanskrit-source hash, metadataidentifiersandverseorder unchanged. Corrections applied after complete comparison; await source commit and verification."
   ],
   "translationSha256AfterCorrections": "20c91901622a228ea1bf474d61c8b2262b1ce0842ae3d8af761e84e5f9e4a8fd",
-  "nextAction": "Commit source batch, then verify current production build, manuscript/generated assets and scripture/search services."
+  "nextAction": "Complete comparison, corrections, source commit and current website/generated/search/local HTTP verification finished.",
+  "verificationPassed": true,
+  "verifiedSourceCommit": "385204c739f9b63679deebe60a3dd8df8d167359"
 }

@@ -97,7 +97,7 @@
     "missingManuscripts": [],
     "problems": [],
     "complete": true,
-    "method": "translationProblems and compileCommentary against all612 Gita translations, approved English and original Sanskrit. Complete structural coverage does not establish semantic fidelity of the246 outstanding manuscripts."
+    "method": "translationProblems and compileCommentary against all612 Gita translations, approved English and original Sanskrit. Complete structural coverage does not establish semantic fidelity of the244 outstanding manuscripts."
   },
   "reviewed": [
     {
@@ -9072,10 +9072,14 @@
   "nextReview": {
     "language": "ja",
     "chapter": 9,
-    "completedRanges": [],
+    "queueFile": "docs/gita-fidelity-queues/ja-09.json",
+    "completedRanges": [
+      "complete comparison of metadata, introduction, all34 full Meaning/Explanation pairs and all3 Sources",
+      "36 precise correction operations bound to English and before/after translation fingerprints"
+    ],
     "remainingRanges": [
-      "full comparison of metadata, introduction, all34 complete Meaning/Explanation pairs and complete Sources",
-      "correct departures and record source/translation fingerprints",
+      "apply queued corrections to unchanged source",
+      "record corrected complete-comparison fingerprints",
       "commit source then verify"
     ],
     "countedAsReviewed": false
@@ -9089,8 +9093,8 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
-      "method": "Isolated committed-source archive plus three SHA-bound copies of concurrent CSS and metadata inputs. The CSS was subsequently committed independently at03b428b92b and matches all174 captured application fingerprints. Normal metadata fetching remained part of the build. No claim is made that the initial archive had zero working input overlays.",
+      "sourceCommit": "385204c739f9b63679deebe60a3dd8df8d167359",
+      "method": "Isolated complete committed-source archive; all174 application fingerprints matched with no working input overlays. Normal root production lifecycle, including fetched metadata, image optimization, content and Angular build, and share previews.",
       "applicationSourceFilesMatched": 174,
       "applicationSourceSha256": {
         "angular.json": "704628bc088c296d420e2e0b0f6d85d7195c6399f074bab24f9bed6976abc365",
@@ -9268,28 +9272,19 @@
         "tsconfig.app.json": "bf05bd4746bfaf10d13952f5c1fd868b603edc3b3543121825d7431fcb09a241",
         "tsconfig.json": "f88ab782788a0ee32d04c10e89e276c00deb9228b5d21a9e4086932c56e9b5c1"
       },
-      "workingInputSha256": {
-        "content/data/article-reactions.json": "35e85ad22ffd0a3952bc0320e2b2c09aed5b7c1e168e0588988e5de128275b9e",
-        "content/data/page-views.json": "10f6002f26a2785aaf451e5ae84e000b6386e941564f2ab95686215617417b7a",
-        "src/app/pages/scriptures/scriptures.component.css": "937c424730c64a92c4879937aee38c3c4767ed7037ecb8d03395f6aeccdbeaca"
-      },
-      "noUncommittedInputOverlays": false,
+      "workingInputSha256": {},
+      "noUncommittedInputOverlays": true,
       "includes": [
         "production website",
         "content and search assets",
         "share preview routes"
       ],
       "warnings": "Existing Angular bundle/style budget warnings, including the independent scripture-card stylesheet.",
-      "applicationCommitMatchingCapturedFiles": "03b428b92b",
+      "applicationCommitMatchingCapturedFiles": "385204c739f9b63679deebe60a3dd8df8d167359",
       "attempts": [
         {
-          "result": "failed",
-          "reason": "Google Fonts DNS lookup ENOTFOUND fonts.googleapis.com; no generated or runtime verification accepted from this attempt."
-        },
-        {
           "result": "passed",
-          "command": "npm run build",
-          "method": "Same source snapshot, normal lifecycle retry after the confirmed terminal failure."
+          "command": "npm run build"
         }
       ]
     },
@@ -9298,17 +9293,16 @@
       "result": "passed",
       "tests": 305,
       "failures": 0,
-      "sourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
-      "workingInputsBoundByBuildManifest": true
+      "sourceCommit": "385204c739f9b63679deebe60a3dd8df8d167359"
     },
     "generatedAssetComparison": {
-      "sourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
+      "sourceCommit": "385204c739f9b63679deebe60a3dd8df8d167359",
       "manuscriptsChecked": 612,
       "versePairsChecked": 23834,
       "missing": [],
       "originalVerses": 701,
       "published": 630,
-      "reviewedFingerprints": 366,
+      "reviewedFingerprints": 368,
       "applicationFiles": 174,
       "editions": 35,
       "packages": 2,
@@ -9322,13 +9316,14 @@
       "chapterCases": 1260,
       "verseIdentifiers": 49070,
       "verseLookups": 1260,
-      "searches": 4064,
+      "searches": 4296,
       "hebrewFullBlockSearches": 2804,
+      "japaneseFullBlockSearches": 232,
       "available": 1260,
       "withheld": 0,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual TypeScript scripture/search services and production web assets in all35 editions and normal/dev modes. All701 Hebrew verse pairs searched by complete Meaning and Explanation; all18 chapters available in every edition with no commentary fallback. Offline assets excluded."
+      "method": "Actual TypeScript scripture/search services and production web assets in all35 editions and normal/dev modes. Every complete Meaning and Explanation across all58 corrected Japanese7–8 verse pairs and all701 Hebrew verse pairs searched separately. All18 chapters available in every edition without commentary fallback. Offline assets excluded."
     },
     "offlineZip": {
       "result": "not run",
@@ -9341,9 +9336,9 @@
       "originalSanskritChanged": false
     },
     "buildDiffAudit": {
-      "method": "All174 captured application fingerprints and existing Gita payloads matched before copying only new Chapter18 payloads and the shared index. Other scripture metadata matched apart from fetched view counts. Independent CSS/card work remains in its own commit.",
-      "copiedCommentaryFiles": 34,
-      "copiedGeneratedFiles": 35,
+      "method": "Matched all174 application fingerprints and all630 published Gita payloads against the verified snapshot. Existing Japanese7–8 payloads had to match the previous verified hashes or the new expected bytes before copying. Copied only those two localized JSON files; shared scripture index and all other editions preserved.",
+      "copiedCommentaryFiles": 2,
+      "copiedGeneratedFiles": 2,
       "publishedPayloadSha256": {
         "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/1.json": "5256a0c5d169882286c5803ec0b6ff8e6df21f86d60b1d7b8163ad16f7dbc7b7",
         "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/1.json": "50d6ff409170d404bd2305d1ab1e404c783bfa25e8cb18db3ba6864421bb3055",
@@ -9574,7 +9569,7 @@
         "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/7.json": "1c921836f3d2b8d194ceea3db4df9e70fb5536a0b50f4facd64a49f37f5f99a2",
         "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/7.json": "ddba30786150e597de71e3986dc5e7ae90e66fa2385da0dc16164ec5038ad1d1",
         "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/7.json": "7d6b7a135e9b5058f27fd95a2f0321471665acb0846cc64f0bdfd00896231dda",
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/7.json": "d3ee003bd0b91818c712611566828cfe0d7de3bd26973e69a3f020a747cfe895",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/7.json": "44794baad03016efd4cf09f6a8f04a3d5bafaef0d8994943b6880abb9e1d2a04",
         "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/7.json": "deda45987c94fa95ceba1d87113229f911954914d2e1650885589b2bb00c910d",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/7.json": "b5ae020dcdd2956d423e4c1116b062ba3c5e5c193944b525428429008f1f2492",
         "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/7.json": "408320be4cd2206817e65bc5f12a70c0b4ec09535526d9f2efd8aec9cf650984",
@@ -9609,7 +9604,7 @@
         "dist/hello-world/browser/assets/generated/pt/scripture-commentary/bhagavad-gita/8.json": "1a93871db6574581190c89652b39a17d924e0c3b38db4de8c02d97c5b7414c54",
         "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/8.json": "69d939946c343bff0396669f4597499f700767e07c1d1e36167fb10d790df482",
         "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/8.json": "f540e614d03340286640c726ea8f5f5dfefcb624e9d033d65d4d7aaf37aec011",
-        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/8.json": "0af7f1816d48fbbf62132885e27b5a9a80877279933e2d54ce4636bd4d945181",
+        "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/8.json": "c40fbb77fa968dac7e2f3184dc803ae414e0dd45c7f7d6cabaecd6c08ed0538c",
         "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/8.json": "15b5027bc19ff85823906f18d4b10453064f3e961459f6088444092685220035",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/8.json": "ae83cc26793208ebf99df409ea2d2579484f3f0bab03e90e277002a309303dd8",
         "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/8.json": "a8fc5a5c028331edc9661e71d6aa18f722631096dd9b18f95de04baff93d2c1e",
@@ -9977,7 +9972,9 @@
         "dist/hello-world/browser/assets/generated/he/scripture-commentary/bhagavad-gita/18.json": "16e70681d197009fcb74defcab56ac5a10729fda1c0ece36536c0aa96668f9ba"
       },
       "generatedWorkingScriptureIndexSha256": "7f124937406a022062b35b8ac0d6fe8c6abeacf4678cb7c3def4f80f94172b1c",
-      "verifiedAssetSourceCommit": "2bcb7053d2446c0a380c8400de3962859d983413",
+      "snapshotScriptureIndexSha256": "7f124937406a022062b35b8ac0d6fe8c6abeacf4678cb7c3def4f80f94172b1c",
+      "sharedIndexPreserved": true,
+      "verifiedAssetSourceCommit": "385204c739f9b63679deebe60a3dd8df8d167359",
       "rootPublishedPayloadsMatchVerifiedSnapshot": true
     },
     "localServer": {
@@ -9985,9 +9982,15 @@
       "url": "http://127.0.0.1:4301",
       "results": [
         {
-          "chapter": 18,
+          "chapter": 7,
           "status": 200,
-          "versePairs": 78,
+          "versePairs": 30,
+          "completePayloadMatched": true
+        },
+        {
+          "chapter": 8,
+          "status": 200,
+          "versePairs": 28,
           "completePayloadMatched": true
         }
       ],
@@ -10004,7 +10007,7 @@
     "reviewedVersePairs": 14358,
     "remainingVersePairs": 9476
   },
-  "validationStatus": "Japanese Chapters7–8 freshly compared in full and corrected, including all58 complete Meaning/Explanation pairs, metadata, introductions and complete Sources. Lost queues reconstructed and preserved under docs/gita-fidelity-queues. Semantic review covers368/612 manuscripts and14358/23834 verse pairs;244 manuscripts and9476 pairs remain across14 unfinished editions. This source batch awaits verification after its commit. The existing validation records retain the previous366-manuscript boundary. All18 Hebrew Gita chapters remain complete and website-verified. English and original Sanskrit unchanged; automated checks do not establish semantic fidelity.",
+  "validationStatus": "Japanese Chapters7–8 source committed first at385204c739, then passed305 tests, translation checks, production website build, all612-manuscript structural audit,630 published Gita payload comparisons,4296 actual web searches including232 full corrected Japanese paragraph searches and2804 Hebrew paragraph searches, unchanged701 original Sanskrit/IAST verses, and complete local HTTP equality. All368 semantic comparison fingerprints match, covering14358/23834 verse pairs;244 manuscripts and9476 pairs remain across14 editions. All18 Hebrew Gita chapters remain complete and website-verified. Japanese9 has a full comparison with36 corrections queued but unapplied and uncounted. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -10028,7 +10031,8 @@
         "zh",
         "pt",
         "or",
-        "si"
+        "si",
+        "he"
       ],
       "remainingLanguages": [
         "ja",
@@ -10044,10 +10048,10 @@
         "tr",
         "it",
         "ms",
-        "sw",
-        "he"
+        "sw"
       ],
-      "countsAsCompleteChapterReview": false
+      "countsAsCompleteChapterReview": false,
+      "hebrewEvidence": "Existing full Hebrew11 comparison already records the first-creator clarification in both parts; current11.37 Meaning and Explanation re-read and confirmed. No additional chapter review counted."
     }
   ],
   "scopeExpansion": {
@@ -10108,7 +10112,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/ja-07.json",
       "queueFileAvailable": true,
-      "nextAction": "Source comparison complete and corrections applied; await source commit and fresh verification."
+      "nextAction": "Comparison and corrections complete; source committed and current website/generated/search/local HTTP checks passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "385204c739f9b63679deebe60a3dd8df8d167359"
     },
     {
       "language": "ja",
@@ -10119,7 +10125,20 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/ja-08.json",
       "queueFileAvailable": true,
-      "nextAction": "Source comparison complete and corrections applied; await source commit and fresh verification."
+      "nextAction": "Comparison and corrections complete; source committed and current website/generated/search/local HTTP checks passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "385204c739f9b63679deebe60a3dd8df8d167359"
+    },
+    {
+      "language": "ja",
+      "chapter": 9,
+      "versePairs": 34,
+      "completeProseCompared": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "queueFile": "docs/gita-fidelity-queues/ja-09.json",
+      "queueFileAvailable": true,
+      "nextAction": "Apply36 queued corrections only to unchanged SHA-bound source; record corrected review fingerprints, commit source then verify."
     }
   ],
   "hebrewEdition": {

@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "9ef95e1d64825d0afefdf31d7035716e42fb5e1d",
   "completeProseCompared": true,
   "comparedVersePairs": 20,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,14 +20,15 @@
     "all5 complete Sources"
   ],
   "findings": [
-    "Directly compared complete title/excerpt/tags/introduction, ALL20 complete Meaning/Explanation pairs and ALL5 complete Sources against approved English. Source remains unchanged and this chapter is NOT counted. Candidate corrections clarify original-English Japanese provenance; BEINGS not biological-only creatures where English does not say living; no additional DISTANCE for wind carrying scents away; FAILS TO PERCEIVE not added absolute INABILITY; vitalBREATHS not merely vitalENERGY; MAKER OF VEDANTA not a narrowed historical FOUNDER claim; Ramanuja REAL DEPENDENT CONSTITUENT OF LORD REALITY rather than only an element depending on it; embodiedsubject notsubjectHARBOURING aBODY; mentalDETACHMENT notphysicaldeparture.",
+    "Directly compared complete title/excerpt/tags/introduction, ALL20 complete Meaning/Explanation pairs and ALL5 complete Sources against approved English. Corrections applied after reconfirming the saved source fingerprints. Corrections clarify original-English Japanese provenance; BEINGS not biological-only creatures where English does not say living; no additional DISTANCE for wind carrying scents away; FAILS TO PERCEIVE not added absolute INABILITY; vitalBREATHS not merely vitalENERGY; MAKER OF VEDANTA not a narrowed historical FOUNDER claim; Ramanuja REAL DEPENDENT CONSTITUENT OF LORD REALITY rather than only an element depending on it; embodiedsubject notsubjectHARBOURING aBODY; mentalDETACHMENT notphysicaldeparture.",
     "15.1–6 retain INVERTED ASHVATTHA ROOTABOVE/BRANCHBELOW/VEDICHYMN LEAVES andKNOWTREE=KNOWVEDAS, branches spread BOTH BELOW AND ABOVE, THREE QUALITIES nourish/SENSEOBJECTS NEWSHOOTS, FURTHER ROOTS inHUMANWORLD bindingACTION/karma. NOTGRASPED treeFORM/END/BEGINNING/FIRMFOUNDATION, STRONG NONATTACHMENT WEAPON andMUST CUT deeplyestablishedROOTS, THEN seekNORETURNSTATE andREFUGE inPRIMALPERSON SOURCE OFANCIENT MOVEMENT, notmerelydestroyworldwithoutrefuge. ALL PRIDE/DELUSION/ATTACHMENT FAULT/CONSTANTSELF/NO DESIRES/PLEASUREPAIN OPPOSITES conditions andUNDELUDED IMPERISHABLE STATE, NO SUN/MOON/FIRE light SUPREMEABODE andNORETURN whilelaterworldlylightKRISHNA retained.",
     "15.7–11 retain ETERNAL PORTION OFKRISHNA livingSELF inWORLD OFBEINGS drawingNATURES FIVE SENSES WITHMIND SIXTH, amsha intimateRELATION questionUNRESOLVED; SHANKARA PARTLESS SUPREMESELF andAPPARENT DIVISION viaLIMITING CONDITIONS versusRAMANUJA REAL DEPENDENT CONSTITUENT ofLORD REALITY. LORD OFBODY ACQUIRES AND DEPARTS takingTHESE withWIND/SCENTS/RESTINGPLACES comparison, SAMESELF retainingCAPACITIES acrossDEATH/REBIRTH; ALL HEARING/SIGHT/TOUCH/TASTE/SMELL PLUS MIND instruments versusSELFEXPERIENCER, DEPARTING/REMAINING/EXPERIENCING throughGUNAS invisibletoDELUDED andseenBY KNOWLEDGEEYE. STRIVING YOGIS seeWITHIN THEMSELVES versusUNPREPARED SELF AND DEFICIENT UNDERSTANDING EVEN WHILE STRIVING, EFFORT ALONE insufficientwithoutPREPARATION/DISCERNMENT.",
     "15.12–15 retain SUN WHOLEWORLD/MOON/FIRE radianceALL KRISHNAS, EARTH ENTERED supportsBEINGS throughHIS POWER, SOMA withNOURISHING SAP andALL PLANTS, Explanation explicitMOON identification andPLANTS THEIR SAP. UNIVERSAL FIRE WITHIN LIVINGBODIES, BOTH PRANA AND APANA vitalBREATHS, FOUR FOOD KINDS byTRADITIONAL consumptionMODES SUCH AS CHEW/DRINK/LICK/SUCK notimposinguniformtaxonomy. ALL HEARTS, MEMORY/KNOWLEDGE AND THEIR LOSS fromSAME LORD, IALONE knownthroughALL VEDAS, MAKER VEDANTA AND KNOWER VEDAS, bothKNOWINGFACULTY AND SACREDKNOWLEDGE GOAL retained.",
     "15.16–20 retain TWO PERSONS PERISHABLE/IMPERISHABLE, ALL BEINGS perishable andUNCHANGING ONE imperishable; EXACT IDENTIFICATIONS DEBATED, SHANKARA secondUNMANIFEST CAUSALPOWER versusRAMANUJA BOUND/LIBERATED SELVES plusOTHER COMMENTATORS CHANGINGBODIES/ENDURING EXPERIENCER, notmerged. DISTINCT THIRD HIGHESTPERSON SUPREMESELF IMPERISHABLE LORD ENTERS AND SUSTAINS ALLTHREE WORLDS, KrishnaTRANSCENDS PERISHABLE AND HIGHER EVEN THANIMPERISHABLE, Purushottama recognisedBOTH WORLD AND VEDA. UNDELUDED KNOWSWHOLE andWORSHIPS WHOLEBEING, MOSTSECRET notmerelysecret teaching/SINLESS/BHARATA/TRULYWISE/WHATISTOBEACCOMPLISHED actuallyFULFILLED, tree/detachment/livingself/supremacyallincluded.",
-    "All5 complete Sources retain pinnedrevision/localcorrections/Devanagari/generatedIAST/NO modernupstreamprose/Unlicense; Telang1882 volumeVIII ChapterXV/publicdomaincomparison NOT reproduction andcandidateEnglish-original Japaneseprovenance. ALL originalSanskrittraditiondistinctions15.7 AMShA and15.16 perishableimperishableidentifications retained;15.13–14 SOMA=MOON andFOURFOODS CONSUMPTIONMODES with SOME CATEGORY VARIATION qualifier preserved. All6 URLs and exact1–5/3/two5/4citationmarkers remain; English/Sanskrit/IAST/sourceHash/textSourceHash/metadataIDs/verseorder unchanged. Full source comparison fingerprints recorded; corrections, source commit and verification remain."
+    "All5 complete Sources retain pinnedrevision/localcorrections/Devanagari/generatedIAST/NO modernupstreamprose/Unlicense; Telang1882 volumeVIII ChapterXV/publicdomaincomparison NOT reproduction andEnglish-original Japaneseprovenance. ALL originalSanskrittraditiondistinctions15.7 AMShA and15.16 perishableimperishableidentifications retained;15.13–14 SOMA=MOON andFOURFOODS CONSUMPTIONMODES with SOME CATEGORY VARIATION qualifier preserved. All6 URLs and exact1–5/3/two5/4citationmarkers remain; English/Sanskrit/IAST/sourceHash/textSourceHash/metadataIDs/verseorder unchanged. Full source comparison fingerprints recorded; source commit and verification remain."
   ],
-  "candidateCorrections": [
+  "nextAction": "Commit source batch, then verify production build, manuscript/generated assets, scripture/search services, social previews and local HTTP.",
+  "corrections": [
     {
       "before": "世俗的生存の樹、生ける自己、そして最高の人格についてのすべての詩節に対する、新たに書かれた意味と文脈に即した解説。",
       "after": "世俗的生存の樹、生ける自己、そして最高の人格についてのすべての詩節の意味と文脈に即した解説を、独自に書かれた英語から日本語に訳したもの。",
@@ -169,5 +170,5 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Reconfirm source fingerprints, apply candidate corrections after editorial re-read, commit source and run fresh website verification before counting."
+  "translationSha256AfterCorrections": "c1b612e1a10bece69995e62c4ccf8210731df07e4455a793b67a357d4e7d085c"
 }

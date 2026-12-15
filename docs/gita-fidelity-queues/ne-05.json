@@ -1,0 +1,103 @@
+{
+  "language": "ne",
+  "chapter": 5,
+  "versePairs": 29,
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-05.md",
+  "translationSha256BeforeCorrections": "e4baff0e45994a1808d78bccb85b35387877e42531a29ffacc7f3f771b6e0669",
+  "reviewedAtSourceCommit": "45f39990caac3ef905213c1f1fd6f07f654779d9",
+  "completeProseCompared": true,
+  "comparedVersePairs": 29,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all29 complete Meaning/Explanation pairs",
+    "both complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all 29 complete Meaning/Explanation pairs and both complete Sources against approved English. The manuscript remains unchanged and uncounted pending corrections and source-first verification. Proposed corrections clarify English-original Nepali provenance, sensory DELIGHT versus attachment, opposing pulls including aversion, IS the self of all beings rather than HAS BECOME in 5.7, SENSES THEMSELVES rather than ONLY senses in 5.11, CONDITIONED nature in 5.14, the neutral all-pervading one rather than added LORD in 5.15, clear/steady understanding and ESTABLISHED IN BRAHMAN in 5.24 Meaning while preserving BECOMING BRAHMAN in its Explanation. Restore Source 1’s displayed Devanagari AND generated IAST, upstream qualifier and named Unlicense; preserve all URLs.",
+    "5.1–5.6 retain Arjuna asking a DECISIVE practical preference between renunciation of ACTIONS and yoga, knowledge burning action and rise into yoga from Chapter 4. BOTH orientations lead to highest good yet KARMA-YOGA superior to action-renunciation; inner freedom difficult WITHOUT discipline, practice and preparation matter. Continual renunciant NEITHER HATES NOR CRAVES, opposing pulls freed within ACTIVE LIFE. Immature persons falsely separate knowledge and action entirely; properly established in EITHER obtains BOTH fruits, orientation suited to one’s condition still required. Shared destination/goals do not erase the preparation required for renunciation; WITHOUT YOGA difficult, contemplative joined to yoga reaches BRAHMAN before long.",
+    "5.7–5.13 retain purified/self-governed/sense-master yogin whose self IS THE SELF OF ALL BEINGS, remaining unstained WHILE ACTING. ALL eight Meaning activities seeing/hearing/touching/smelling/eating/walking/sleeping/breathing continue under I DO NOTHING, followed by speaking/releasing/taking/opening-closing eyes, with excretion and grasping explicit in Explanation. Senses operate among objects, self NONDOER, actions offered into BRAHMAN/no attachment/no sin LIKE LOTUS LEAF IN WATER with contact but no clinging. ALL instruments BODY/MIND/UNDERSTANDING/SENSES THEMSELVES act for SELF PURIFICATION, not only senses. Relinquished fruit yields SETTLED PEACE versus desire/fruit-attachment BONDAGE. Mentally ALL ACTIONS relinquished, embodied self governed and HAPPY in NINE-GATED BODY, exact two eyes/two ears/two nostrils/mouth/two lower openings, NEITHER ACTS NOR CAUSES ACTION.",
+    "5.14–5.20 retain lord/sovereign prabhu denying ALL THREE creation of agency/actions/action-fruit connection, CONDITIONED NATURE operating instead and source Explanation assigning action to nature rather than sovereign self. ALL-PERVADING ONE appropriates NEITHER wrong NOR good/merit, IGNORANCE COVERS KNOWLEDGE causing beings’ confusion; knowledge DESTROYS SELF-IGNORANCE and illuminates supreme LIKE SUN. Repeated THAT includes understanding/self/steadfastness/highest refuge, knowledge-cleared faults and NO-RETURN state as freedom from rebirth. ALL FIVE equal-vision examples learned-HUMBLE BRAHMIN/COW/ELEPHANT/DOG/DOG-COOKER retain literal cooking and explicit LOW/IMPURE position within presupposed hierarchy without sanitising. Brahman FAULTLESS AND EQUAL gives rebirth overcome HERE DURING EMBODIED LIFE; clear steady knower neither exults at pleasant nor shakes at unpleasant, stable wisdom from Chapter 2 applied to changing experience.",
+    "5.21–5.29 retain nonattachment to external contacts, self-happiness and yoga-union BRAHMAN yielding ENDURING/IMPERISHABLE happiness versus contact pleasures beginning/ending and SOURCES OF SUFFERING that discerning persons DO NOT ENJOY. Desire/anger surge withstood HERE BEFORE BODY LEFT AT DEATH, happy disciplined yogin. ALL THREE INWARD HAPPINESS/DELIGHT/LIGHT retained; Meaning says ESTABLISHED IN BRAHMAN while Explanation says BECOMING BRAHMAN, both lead to brahma-nirvana/liberation in Brahman. Seers’ faults DIMINISHED, divided doubts CUT, selves governed and DELIGHT IN WELFARE OF ALL BEINGS give active ethical dimension and loka-samgraha link to Chapter 3. Striving renunciants freed of desire/anger, controlled mind/self-knowledge with liberation NEAR ON EVERY SIDE. External contacts kept OUTSIDE, gaze BETWEEN EYEBROWS, prana/apana movements balanced WITHIN NOSTRILS, sentence completes in 5.28 with ALL senses/mind/understanding governed, liberation aim and desire/fear/anger removed, ALWAYS FREE. Krishna personally BOTH RECIPIENT AND ENJOYER of sacrifices/austerities, GREAT LORD OF ALL WORLDS and FRIEND OF ALL BEINGS yields PEACE and prepares devotion in Chapter 6 meditation.",
+    "Both complete Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, local transcription corrections, displayed Devanagari/generated IAST presently omitted in Nepali Source 1 and proposed for restoration, no modern UPSTREAM translation/commentary import, original named Unlicense. Telang 1882 volume VIII Chapter V public-domain sequence/terminology comparison and original English writing translated into Nepali rather than reproduced Telang. All three URLs, all citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Corrections are proposed only; commit source and run fresh verification before counting the full manuscript as finished."
+  ],
+  "corrections": [
+    {
+      "before": "संन्यास, समदृष्टि र आन्तरिक स्वतन्त्रताका विषयमा रहेका सबै 29 श्लोकहरूको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "संन्यास, समदृष्टि र आन्तरिक स्वतन्त्रताका विषयमा रहेका सबै 29 श्लोकहरूको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "इन्द्रियसुखमाथिको आसक्ति त्याग",
+      "after": "इन्द्रियसुखमा रमाउने प्रवृत्तिको त्याग",
+      "occurrences": 1
+    },
+    {
+      "before": "विरोधी आकर्षणहरूबाट मिलेको यो स्वतन्त्रताले",
+      "after": "विपरीत दिशामा तान्ने प्रवृत्तिहरूबाट मिलेको यो स्वतन्त्रताले",
+      "occurrences": 1
+    },
+    {
+      "before": "जसको आत्मा समस्त प्राणीहरूको आत्मा बनेको छ",
+      "after": "जसको आत्मा समस्त प्राणीहरूको आत्मा हो",
+      "occurrences": 1
+    },
+    {
+      "before": "केवल इन्द्रियहरूद्वारा",
+      "after": "स्वयं इन्द्रियहरूद्वारा",
+      "occurrences": 1
+    },
+    {
+      "before": "बरु, व्यक्तिको स्वभाव नै प्रवृत्त हुन्छ।",
+      "after": "बरु, संस्कारहरूले आकार पाएको व्यक्तिको स्वभाव नै प्रवृत्त हुन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "सर्वव्यापी प्रभुले",
+      "after": "सर्वव्यापीले",
+      "occurrences": 2
+    },
+    {
+      "before": "स्थिर र निर्मोह बुद्धिका साथ",
+      "after": "स्पष्ट र स्थिर बुद्धिका साथ",
+      "occurrences": 1
+    },
+    {
+      "before": "त्यो योगी ब्रह्मभूत भएर ब्रह्मनिर्वाणमा पुग्छ।",
+      "after": "त्यो योगी ब्रह्ममा स्थापित भएर ब्रह्मनिर्वाणमा पुग्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "पाठकमा `gita/gita` सङ्ग्रहको संशोधन `c6fce39595445768876ddbb8d1268a9c935e1d2b` मा रहेको शास्त्रीय संस्कृत लिप्यङ्कन प्रयोग गरिएको छ, र यस पाठकद्वारा अभिलेखित स्थानीय लिप्यङ्कन सुधारहरू पनि समावेश छन्। आधुनिक अनुवाद र टीकाहरू आयात गरिएका छैनन्।",
+      "after": "प्रदर्शित देवनागरी र त्यसबाट तयार गरिएको IAST ले `gita/gita` सङ्ग्रहको संशोधन `c6fce39595445768876ddbb8d1268a9c935e1d2b` मा रहेको शास्त्रीय संस्कृत लिप्यङ्कनको अनुसरण गर्छन्, जसमा यस पठन सुविधाद्वारा अभिलेखित स्थानीय लिप्यङ्कन सुधारहरू समावेश छन्। मूल सङ्ग्रहका आधुनिक अनुवाद र टीकाहरू आयात गरिएका छैनन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "[स्रोतको इजाजतपत्र]",
+      "after": "[Unlicense]",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको अनुवाद",
+      "after": "सार्वजनिक डोमेनमा रहेको अनुवाद",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँ दिइएका अर्थ र व्याख्या देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "after": "यहाँ दिइएका अर्थ र व्याख्या देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and integrate SHA-bound proposed corrections, commit source, then verify generated content, production build, services/search, social previews and local HTTP before counting the chapter."
+}

@@ -19,11 +19,7 @@
     "complete Meaning/Explanation pairs18.1–18.20",
     "all3 complete Sources"
   ],
-  "remaining": [
-    "Compare all58 complete Meaning/Explanation pairs18.21–18.78 directly against English.",
-    "Resolve consistent tyaga/relinquishment wording and integrate candidates with any remaining departures; preserve distinct traditional readings, qualifiers, identifiers and source links.",
-    "Only after the complete78-pair comparison, apply corrections, record full fingerprints, commit source and run fresh website verification."
-  ],
+  "remaining": [],
   "findings": [
     "Partial comparison only: complete metadata/introduction, ALL20 complete Meaning/Explanation pairs18.1–18.20 and ALL3 complete Sources read directly against approved English.58 complete pairs18.21–18.78 remain; source unchanged, no corrections applied and chapter NOT counted. Candidates restore DETAILED inexcerpt, original-English Japaneseprovenance, FORTUNE notprosperity inintro, BlessedLord honorific18.2, DESIRED results notpastdesire, UPCOMING ownjudgement18.4–6, BODILY HARDSHIP notpain-only, broader INSTRUMENTS notorgans-only, embodiedsubject notharbouringbody, actual EVEN WHILE KILLING notaddedIF and AMID divisions notmerelyUNDER classification.",
     "18.1–10 retain separate SAMNYASA renunciation versusTYAGA relinquishment withnamedSanskrit terms, ALL ACTIONS FOR DESIRED RESULTS versusFRUITS OFALL ACTIONS, BOTH reportedviews faulty-actionABANDONMENT versusSACRIFICE/GIVING/AUSTERITY CONTINUATION beforeKRISHNAS OWN SETTLED JUDGEMENT. AllTHREE relinquishmentkinds andmotiveDELUSION/FEAR BODYHARDSHIP/NO FRUITATTACHMENT duty, ALLTHREE purifyingpractices MUST CONTINUE yetWITHOUT ATTACHMENT OR CLAIM TOFRUIT, NOT FITTING prescribedactionabandonment, painfulaction/FROMFEAR bodilyhardship rajasic WITHOUT TRUE RELINQUISHMENTFRUIT. Sattvic DUTY ACTUALLY PERFORMED simplyOUGHT, ATTACHMENT AND FRUIT relinquished notaction, neitherHATE DISAGREEABLE norCLING AGREEABLE, clarityMeaning versusSATTVA Explanation andNO DOUBT retained. Tyaga currently離脱 suggestswithdrawal andproducesawkwardpassives; settle a clear consistent giving-up rendering suchas手放し/手放す after the remaining58 pairs, whilepreserving Englishrenouncer/relinquishing-person variation whereappropriate.",
@@ -140,5 +136,7 @@
       "reviewedOccurrences": 1,
       "scope": "Only metadata/introduction, pairs18.1–20 and Sources have been compared; integrate after reviewing the remaining chapter."
     }
-  ]
+  ],
+  "status": "superseded by complete comparison",
+  "supersededBy": "docs/gita-fidelity-queues/ja-18.json"
 }

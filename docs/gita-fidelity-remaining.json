@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "5547ec6d0843a2d7770005f2d757218d4b4ea368",
+  "inspectedCommit": "c2a2f452f0eeb875d36ebb85a8fd65216ac410f7",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "b291b33f35e6c14868fe7cc1d4d72f6425978f2d91a090f6e7172fd0bb76159b",
+  "ledgerSha256": "455412ff390f649156fcd959e147aaeec4c17848e5f9cea61cda5812f1bf0e61",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 377,
-    "remainingManuscripts": 235,
-    "reviewedVersePairs": 14643,
-    "remainingVersePairs": 9191,
+    "reviewedManuscripts": 378,
+    "remainingManuscripts": 234,
+    "reviewedVersePairs": 14721,
+    "remainingVersePairs": 9113,
     "existingManuscripts": 612,
     "existingVersePairs": 23834,
     "missingManuscripts": 0
   },
-  "reviewedFingerprintsMatched": 377,
+  "reviewedFingerprintsMatched": 378,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -479,11 +479,10 @@
         14,
         15,
         16,
-        17
-      ],
-      "remainingChapters": [
+        17,
         18
-      ]
+      ],
+      "remainingChapters": []
     },
     {
       "language": "ne",
@@ -847,18 +846,6 @@
     }
   ],
   "remaining": [
-    {
-      "language": "ja",
-      "chapter": 18,
-      "versePairs": 78,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
-      "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
-      "expectedSourceHash": "ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464",
-      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-18.md",
-      "translationSha256": "d6e39f0b39a82bcfd209798869bc0e4d43f9aa9eaa52a3a4b314d6e48f39dd2a",
-      "countedAsReviewed": false
-    },
     {
       "language": "ne",
       "chapter": 1,

@@ -4076,6 +4076,37 @@
       ]
     },
     {
+      "language": "ja",
+      "chapter": 18,
+      "versePairs": 78,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+      "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+      "translationFile": "content/translations/ja/articles/bhagavad-gita-chapter-18.md",
+      "translationSha256": "a6bd3cce1fbd4f725a9910fca9c438f792f53927d8190fe8bf9012701c41380a",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Completed the SHA-bound comparison of metadata/introduction/full pairs18.1–20/all3 Sources by directly comparing ALL58 remaining full Meaning/Explanation pairs18.21–78. All78 complete pairs compared. Integrate18 prior candidates andallremainingdepartures. Relinquishment TYAGA rendered捨離 withactualgiving-up verbs手放す, distinct fromSAMNYASA放棄, ordinaryDETACHMENT無執着 andWITHDRAWAL; no longer physicaldeparture離脱. Correct18.53 RELEASE/GIVEUP allnegativequalities rather than UNLEASH THEM. Egoism notneutralself-awareness, EGOISTIC BOASTING notpride, PERSEVERANCE notmerelypassivepatience, retain actualPATIENCE18.42. English-original Japanese provenance restored withDETAILED excerptqualifier.",
+        "18.1–12 retain distinct SAMNYASA abandonmentofACTIONS FORDESIRED RESULTS versusTYAGA FRUITS OFALL ACTIONS, alladdressesincludingHRISHIKESHA/KESHI/BHARATA/TIGERAMONGMEN/PARTHA andBlessedLordhonorific. BOTH reported ACTIONFAULTS-ABANDON andSACRIFICE/GIVING/AUSTERITY-CONTINUE views beforeKRISHNAS OWN SETTLED judgement18.4–6. All3 purifyingpractices MUST CONTINUE WITHOUTATTACHMENT/FRUITCLAIM, THREE relinquishmentkinds byDELUSION/FEARBODYHARDSHIP/DUTYWITHOUTFRUITATTACHMENT, NO fitting abandonmentofPRESCRIBED ACTION, rajasic PAIN andBODYHARDSHIPFEAR withoutTRUE relinquishmentfruit, sattvic dutyACTUALLY DONE becauseOUGHT notmereintent. NeitherHATEDISAGREEABLE norCLINGAGREEABLE, clarityMeaning/SATTVA Explanation/noDOUBT, embodiedperson IMPOSSIBLE ABANDONALL action, THREE UNWANTED/WANTED/MIXED POSTDEATH fruits onlyNONRELINQUISHERS NEVER renouncers.",
+        "18.13–20 retain FIVE CAUSES inCONCLUSIVE SANKHYA ofEVERYACTION: BASIS/AGENT/VARIOUS INSTRUMENTS notorgans-only/MANY DIFFERENT EFFORTS/DIVINE FACTOR FIFTH notdivinewill. Bodilybasis/SENSES examples/vitalBREATHFUNCTIONS andDaiva DIVINE PRESIDING POWERS OR LORD GOVERNANCE, ALL BODY/SPEECH/MIND RIGHT AND WRONG acts fromSAMEFIVE. ISOLATED SELF ALONE SOLEAGENT rejected fromUNCULTIVATED UNDERSTANDING;18.17 egoisticCLAIMING-FREE AND UNSTAINED understanding, EVEN WHILE ACTUALLY KILLING THESE PEOPLE neitherKILLS NOR BOUND, SHANKARA ultimateSELFNONAGENCY versusRAMANUJA INDIVIDUAL AGENCY DEPENDENT ONINDWELLING LORD, BOTH KILLING ANDABSENCE KARMICBONDAGE literal. THREE KNOWLEDGE/OBJECT/KNOWER IMPULSE versusINSTRUMENT/ACT/AGENT CONSTITUTION, eachKNOWLEDGE/ACT/AGENT THREEFOLD forthcoming. SATTVIC ONE IMPERISHABLE UNDIVIDED REALITY ALLBEINGS AMID apparentDIVISIONS, SHANKARA ONESELF versusRAMANUJA COMMON IMPERISHABLE NATURE OFINDIVIDUAL SELVES notmerged.",
+        "18.21–28 retain RAJASIC MANY DISTINCT SEPARATE realities versusTAMASIC LIMITEDFRAGMENT ASIF WHOLE lackingSOUNDREASON/REALITYGRASP/SCOPE. SATTVIC PRESCRIBED ACTION noATTACHMENT/ATTRACTION/AVERSION/FRUITSEEKING; RAJASIC DESIRED OBJECTS OR EGOISTIC SELFASSERTION withMUCHSTRAIN; TAMASIC DELUSION disregardsallCONSEQUENCES/LOSS/INJURY/OWN CAPACITY. Agents retain SATTVIC noATTACHMENT/EGOISTIC BOASTING, PERSEVERANCE AND ENTHUSIASM/UNCHANGED SUCCESSFAILURE; RAJASIC attached/FRUITSEEKING/GREEDY/INJURIOUS/IMPURE/ELATIONSORROW; TAMASIC allUNCOLLECTED/UNCULTIVATED/OBSTINATE/DECEITFUL/MALICIOUS/LAZY/DESPONDENT/ENDLESSLY POSTPONING.",
+        "18.29–40 retain SEPARATE THREEFOLD UNDERSTANDING AND PERSEVERANCE. SATTVIC understandsENGAGEMENT/WITHDRAWAL/SHOULD-SHOULDNOT/DANGERSECURITY/BONDAGELIBERATION correctly, RAJASIC INACCURATELY knowsDHARMA/ADHARMA/SHOULDSHOULDNOT versusTAMASIC DARKNESS/ADHARMA ASDHARMA andALL REVERSED. SATTVIC UNWAVERING PERSEVERANCE holdsACTIVITIES OFALL MIND/VITAL BREATHS/SENSES throughYOGA inMeaning versusUNWAVERING YOGA inExplanation, notvitalenergy-only oronlysenseactivities. RAJASIC attachedfruitseeking DHARMA/PLEASURE/MATERIALGAIN ALL3, TAMASIC holdsSLEEP/FEAR/GRIEF/DESPONDENCY/CONCEIT withNODISCERNMENT. Happiness all3sequences: PRACTICE/DELIGHT/ENDSUFFERING, SATTVIC POISONFIRST/NECTAROUTCOME fromSELFUNDERSTANDINGCLARITY; RAJASIC SENSEOBJECTCONTACT/NECTARFIRST/POISONOUTCOME; TAMASIC DELUDESSELF BOTHBEGINNING ANDCONTINUATION fromSLEEP/INDOLENCE/HEEDLESSNESS. NO EARTHLY OR HEAVENLYGOD being freeofTHREE GUNAS NATUREBORN.",
+        "18.41–50 retain FOUR NAMED VARNAS andOWNNATURE/GUNA DUTY allocation withoutmodernreframing. BRAHMIN calm/SENSERESTRAINT/AUSTERITY/PURITY/PATIENCE notperseverance/STRAIGHTFORWARDNESS/KNOWLEDGE/REALISED UNDERSTANDING/SACREDTEACHING TRUST, jnana-vijnana distinct/astikya affirmation. KSHATRIYA COURAGE/VIGOUR/PERSEVERANCE/CAPABILITY/NO BATTLE RETREAT/GENEROSITY/GOVERNING CAPACITY andARJUNA EXPLICIT KSHATRIYA DUTY. VAISHYA AGRICULTURE/CATTLE TENDING notalllivestock/TRADE; SHUDRA SERVICE. OWNRESPECTIVE WORK givesFULFILMENT throughWORSHIP OFSOURCE/PERVADER ALLBEINGS, OWNDHARMA EVENIMPERFECT superiorOTHER WELL PERFORMED andNO WRONGDOING Meaning/SIN Explanation forOWNNATURE WORK. DO NOT ABANDON BORN-NATURE WORK EVENFAULTY, ALL UNDERTAKINGS faultcovered LIKE FIRE BYSMOKE notonlyplots. RENUNCIATION toHIGHEST FULFILMENT FREEDOMFROMACTION notinactivity underUNATTACHED UNDERSTANDING/SELFMASTERY/NOCRAVING; thenBRAHMAN asSUPREME KNOWLEDGE CULMINATION andnext3fitnessdisciplines.",
+        "18.51–60 retain PURIFIED UNDERSTANDING/PERSEVERANCE-SELFGOVERNANCE/SOUND ETC SENSEOBJECTS relinquished/ATTRACTION ANDAVERSION, SOLITUDE/LIGHTEATING notmerelyregulateddiet/ALL SPEECH BODY MIND control/ALWAYS MEDITATION/FIRM DISPASSION. AllEGOISM/DOMINEERING POWER/ARROGANCE/DESIRE/ANGER/POSSESSIVENESS GIVENUP notunleashed, noMINE/ATPEACE makesFIT forBRAHMAN notalreadyattained. ESTABLISHED BRAHMAN CLEAR SERENE SELF/NO GRIEF ORCRAVING/EQUAL ALLBEINGS yieldsSUPREME DEVOTION toKRISHNA, DEVOTION THEN TRUE KNOWLEDGE WHO/HOWGREAT THEN ENTRY, ALL ACTIONS STILLPERFORMED underREFUGE ANDGRACE toETERNAL IMPERISHABLE STATE. MentallyALL actions entrustedKRISHNA/HIGHEST AIM/BUDDHIYOGA/CONSTANTATTENTION, bothALL DIFFICULTIES deliverancethroughGRACE AND RUIN throughEGOISTIC LISTENREFUSAL. I WILLNOTFIGHT resolutionFUTILE/OWNNATURE IMPELS, OWN WORK NATUREBOUND doingEVENUNWILLING whatNOW refusedthroughDELUSION, actualFIGHT commandcontext retained.",
+        "18.61–70 retain LORD ALLHEARTS causingALLBEINGS REVOLVE THROUGH MAYA MOUNTED ONMECHANISM inMeaning restoredLITERAL whileAS THOUGH remainsONLY Explanation. HIM ALONE WHOLEBEING REFUGE/GRACE/SUPREMEPEACE/ABIDINGSTATE, MOREHIDDEN THANHIDDEN teaching/FULLREFLECTION/THENACT ASYOUCHOOSE alongsideprecedingcompulsion unharmonised. RenewedMOSTSECRET SUPREMEWORD becauseARJUNA DEEPLY DEARTOKRISHNA notreverse, ARJUNASGOOD, allFOUR MIND/DEVOTEE/WORSHIP/BOW withactualBOW notduplicatedworship, MEALONE TRUEPROMISE becauseDEAR. ALLDHARMAS RELINQUISHED/MEALONE REFUGE/ALL WRONGDOING liberation/NOGRIEF; SHANKARA ACTION ABANDONMENT/SELFKNOWLEDGE ESTABLISHMENT versusRAMANUJA AGENCYFRUITS SURRENDER WHILEDUTIES PERFORMED plusBURDENSOME EXPIATORY RITES abandonedTHROUGH LORDRELIANCE, notONE DOCTRINE. AllFOUR SEPARATE teachingEXCLUSIONS noAUSTERITY/noDEVOTION/UNWILLINGLISTENER/FAULTFINDER, DEVOTEE TEACHER withSUPREME DEVOTION CERTAINLY reachesKRISHNA, NO DEARER SERVICE comparingSERVICE TO TEACHERS SERVICE notPERSON TOSERVICE, NOPERSON DEARERONEARTH, futureworshipbySTUDYING DHARMICDIALOGUE throughKNOWLEDGESACRIFICE.",
+        "18.71–78 retain EVEN faithfulNONHOSTILE HEARER freedtoBLESSEDWORLDS ofMERITORIOUSACTORS, SINGLEPOINTED/UNDIVIDED attention notmerelyunwavering, IGNORANCE-BORN DELUSION DESTROYED question. ARJUNA GRACERETURNED REMEMBRANCE/ACHYUTA/FIRM/DOUBTFREE/I WILL DOWHATYOUSAY reversesNOTFIGHT. SANJAYA returnsDHRITARASHTRA narratingKRISHNA-VASUDEVA andARJUNA-PARTHA wondrousGREATSOUL dialogue withHAIR ACTUALLY STANDING fromWONDER notaddedterroridiom; VYASAGRACE DIRECT HEARING KRISHNA HIMSELF LORDOFYOGA. RepeatedDIALOGUE REMEMBRANCE ANDJOY thenHARI EXCEEDINGLYWONDROUS UNIVERSALFORM11/GREAT notincomparableAMAZEMENT/REPEATEDJOY; rememberedVISION notcontemplationonly. AllFOUR FORTUNE/VICTORY/FLOURISHING/STEADFAST RIGHTPOLICY notmerelyrightpath, whereverKRISHNA LORDYOGA ANDARJUNA BOWBEARER, SANJAYAS CONVICTION linkingARMEDACTION retained.",
+        "All3 complete Sources preserve pinnedrevision/localtranscriptioncorrections/Devanagari/generatedIAST/NO modernupstreamprose/explicitUnlicense, Telang1882 volumeVIII ChapterXVIII/publicdomaincomparison NOT reproduction/English-original Japanese provenance. Original Sanskrit SHANKARA AND RAMANUJA DISTINCT AGENCY/KNOWLEDGE UNITY/18.66 RELINQUISHMENT readings NOTONE DOCTRINE, all5commentary links wholechapter/18.14causes/18.16agency/18.20knowledge/18.66refuge andall8URLs/ALL citationmarkers retained. ApprovedEnglish/originalSanskrit/IAST/sourceHash/textSourceHash/metadataIDs/verseorder unchanged. Full fingerprints recorded; source commit and verification remain."
+      ]
+    },
+    {
       "language": "kn",
       "chapter": 1,
       "versePairs": 47,
@@ -9310,21 +9341,13 @@
     }
   ],
   "nextReview": {
-    "language": "ja",
-    "chapter": 18,
-    "progressFile": "docs/gita-fidelity-queues/ja-18-progress.json",
-    "completedRanges": [
-      "title",
-      "excerpt",
-      "tags",
-      "complete introduction",
-      "complete Meaning/Explanation pairs18.1–18.20",
-      "all3 complete Sources"
-    ],
+    "language": "ne",
+    "chapter": 1,
+    "completedRanges": [],
     "remainingRanges": [
-      "Compare all58 complete Meaning/Explanation pairs18.21–18.78 directly against English.",
-      "Resolve consistent tyaga/relinquishment wording and integrate candidates with any remaining departures; preserve distinct traditional readings, qualifiers, identifiers and source links.",
-      "Only after the complete78-pair comparison, apply corrections, record full fingerprints, commit source and run fresh website verification."
+      "full comparison of metadata, introduction, all47 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind full source/translation fingerprints",
+      "commit source then verify"
     ],
     "countedAsReviewed": false
   },
@@ -10942,12 +10965,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 377,
-    "remainingManuscripts": 235,
-    "reviewedVersePairs": 14643,
-    "remainingVersePairs": 9191
+    "reviewedManuscripts": 378,
+    "remainingManuscripts": 234,
+    "reviewedVersePairs": 14721,
+    "remainingVersePairs": 9113
   },
-  "validationStatus": "Japanese Chapters15–17 source committed first at5547ec6d08 before verification. Passed305 tests, translation checks, full production website build in35 editions, all612-manuscript structural audit,630 published Gita payload comparisons,5436 actual web searches including1372 complete corrected Japanese7–17 paragraph searches and2804 Hebrew paragraph searches, unchanged701 original Sanskrit/IAST verses, and full local HTTP equality. All377 semantic comparison fingerprints match, covering14643/23834 verse pairs;235 manuscripts and9191 pairs remain across14 editions. All630 chapter and35 book social previews audited, refreshing onlyJapanese15–17 metadata and preserving existing app frames and bundles. Japanese1–17 reviewed and website-verified; all18 Hebrew Gita chapters remain complete and website-verified. Japanese18 has a partial comparison of metadata/introduction/first20 complete pairs/all3 Sources;58 pairs remain and the chapter is not counted. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Japanese18 fully compared and corrected, including all78 complete Meaning/Explanation pairs, metadata, introduction and all3 Sources. All18 Japanese chapters now have complete semantic comparisons; the Chapter18 source batch awaits checks after its commit. Semantic review covers378/612 manuscripts and14721/23834 verse pairs;234 manuscripts and9113 pairs remain across13 unfinished editions. Existing validation retains the previous377-manuscript boundary at5547ec6d08: Japanese1–17 andall18 Hebrew chapters website-verified, including665 Gita social previews. English andoriginalSanskrit unchanged; automated checks do not establish semantic fidelity. Next is full Nepali1 comparison.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -11191,13 +11214,12 @@
       "language": "ja",
       "chapter": 18,
       "versePairs": 78,
-      "comparedVersePairs": 20,
-      "completeProseCompared": false,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
-      "queueFile": "docs/gita-fidelity-queues/ja-18-progress.json",
+      "completeProseCompared": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ja-18.json",
       "queueFileAvailable": true,
-      "nextAction": "Compare full pairs18.21–18.78 before integrating/applying any candidates or counting the chapter."
+      "nextAction": "Full source comparison complete and corrections applied; await source commit and fresh verification."
     }
   ],
   "hebrewEdition": {

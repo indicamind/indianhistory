@@ -1,0 +1,202 @@
+{
+  "language": "ne",
+  "chapter": 2,
+  "versePairs": 72,
+  "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+  "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-02.md",
+  "translationSha256BeforeCorrections": "fcfdfc159ff0d0cda9efa71a8abd676bd87f3bbe0c53a8d6d135fe04103ace5b",
+  "reviewedAtSourceCommit": "1f9ddea8cd43cd7b4765aa69340ee52b867473a5",
+  "completeProseCompared": true,
+  "comparedVersePairs": 72,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all72 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, complete introduction, all 72 complete Meaning/Explanation pairs and all three complete Sources against approved English. Corrections preserve the English-original provenance of the Nepali edition and clarify faintheartedness, the elder-relative relationship, worn-out garments and bodies, the possible failure to understand despite hearing, action as a sphere, results as a motive, bondage through appropriation of results, the thicket image, competing promises, possessions, imagined fulfilment and clarity or serenity. No English or Sanskrit changes.",
+    "2.1–10 retain Sanjaya as narrator, Arjuna overcome by compassion and grief, Krishna as Madhusudana and his explicit rebuke: unworthy of the noble, obstructing heaven, dishonour, unmanliness or impotence and weakness of heart. Bhishma and Drona remain revered men in the opposing army, begging preferred to killing teachers even if they seek material gain, blood-stained enjoyment, uncertainty over victory or defeat and unwillingness to live after killing Dhritarashtra’s sons. Preserve Arjuna’s confused dharma, disciple/refuge request, both unrivalled earthly kingdom and sovereignty over gods failing to remove grief, explicit refusal to fight and silence, correct Gudakesha/Hrishikesha/Govinda identities, position between both armies and AS IF smiling.",
+    "2.11–21 retain grief for neither living nor dead, enduring existence of Krishna, Arjuna and rulers on both sides, both Shankara’s bodily plurality with unity of self and Ramanuja’s real Lord/individual-self distinction. Childhood/youth/old age and rebirth preserve the embodied self; sensory cold/heat and pleasure/pain are impermanent and to be endured, equanimity fits immortality/liberation. Preserve sat/asat distinction, indestructible pervading reality, perishable bodies versus eternal immeasurable embodied self and explicit THEREFORE FIGHT. Self neither kills nor is killed; unborn/eternal/enduring/ancient does not mean an old material object; knowing the self raises the question of killing or causing killing without reframing the battlefield argument.",
+    "2.22–31 retain worn-out garments/new garments and worn-out bodies/new bodies, continuity through death and rebirth, all four weapons/fire/water/wind negations, eternal/all-pervading/stable/immovable/everlasting attributes, unmanifest/inconceivable/unchanging self and no-grief conclusion. The alternative continual-birth/death supposition remains conditional; death and birth remain certain reciprocally and unavoidable, unmanifest beginning/end versus manifest middle remains exact. Preserve self as wonder through seeing/speaking/hearing with hearing not necessarily yielding knowledge, indestructible self in EVERY body, no grief for any being, then own kshatriya dharma and no higher righteous battle.",
+    "2.32–40 retain UNSOUGHT battle as open heaven-gate, refusal as abandoning own dharma/honour and incurring sin, Krishna’s opposing conclusion to Arjuna’s earlier family-killing argument, lasting dishonour worse than death, great chariot-warriors interpreting withdrawal as fear, enemies belittling ability. Death in battle yields heaven and victory earthly rule; both motivate the explicit command to fight. Preserve equal pleasure/pain, gain/loss and victory/defeat, fighting thus without sin, Sankhya self-understanding followed by yoga discipline, release from action-bondage, no lost beginning or contrary setback and even a little dharma protecting against great fear.",
+    "2.41–50 retain single resolute aim versus endless branching of irresolute thought; criticism of flowery Vedic pronouncements, desired heaven and special rites yielding further birth/enjoyment/power, and their obstruction of concentration. Preserve all commands concerning three gunas, pairs of opposites, clarity, acquiring/preserving possessions and self-establishment; the well amidst abundant water and knowledgeable brahmin/Vedas comparison. All four 2.47 instructions remain: act within the sphere of action, no claim to fruits, no fruit motive, no attachment to inaction. Retain yoga as evenness in success/failure, fruit-driven action inferior to buddhi-yoga, pitiable result-motivated agents, both good/bad results left behind, skill as action without bondage through claiming its fruits, including merit as well as wrongdoing and continued birth even from desirable karmic rewards.",
+    "2.51–60 retain wise agents relinquishing fruits and reaching freedom from birth/affliction; the tangled thicket of delusion, heard and still-to-be-heard teachings, competing promises and steadiness in insight. Concentration replaces scattered hearing; Arjuna asks how the steady person speaks, sits and moves, with the response extending to desires, emotional steadiness, senses and possessions. Preserve ALL mental desires abandoned and self-contentment THROUGH the self, no suffering disturbance/pleasure craving, no attachment/fear/anger, neither rejoicing nor hatred under favourable/unfavourable fortune. Tortoise withdrawal remains a capacity alongside disciplined engagement, not total permanent sensory shutdown; abstention can leave taste while seeing higher reality ends even taste, and turbulent senses can overwhelm even a striving discerning person.",
+    "2.61–72 retain restraint of ALL senses and Krishna himself as HIGHEST AIM, explicit devotion already in early discipline and its later development. Full causal sequence: repeated attention to sense objects, attachment, desire, obstacle, anger, delusion, memory confusion/loss, ruined understanding and personal ruin. Disciplined engagement without attraction/aversion yields prasada/clarity/calm, ending suffering and establishing understanding; collectedness/contemplation/peace/happiness dependencies remain complete. Boat/wind and steering, all-sided restraint and mighty-armed address, reversed night/wakefulness distinguishing sage and ordinary sense preoccupation, full unmoved ocean and incoming desires versus the desire-seeker who does not attain peace all retained. ALL desires relinquished, no craving/possessiveness/egoism, ownership claim and ego-centred identification denied, Brahman-grounded state ends delusion and remaining therein EVEN AT DEATH yields liberation in Brahman.",
+    "All three Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, classical transcription and local corrections, generated IAST, no imported upstream modern translation/commentary, Telang 1882 volume VIII Chapter II public-domain comparison and original writing rather than reproduction, distinct Shankara/Ramanuja Sanskrit readings on 2.12 and grammar consulted ONLY to check specific Sanskrit forms. All four URLs, citation markers, metadata identifiers, sourceHash and textSourceHash unchanged. Full source fingerprints recorded; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "गीताको दोस्रो अध्यायका सबै 72 श्लोकको मौलिक अर्थ र सन्दर्भसहितको विस्तृत व्याख्या।",
+      "after": "गीताको दोस्रो अध्यायका सबै 72 श्लोकको अर्थ र सन्दर्भसहितको विस्तृत व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "आफ्ना ज्येष्ठ र गुरुका रूपमा",
+      "after": "आफ्ना पाका नातेदार र गुरुका रूपमा",
+      "occurrences": 1
+    },
+    {
+      "before": "यी महान् गुरुहरूको हत्या गर्नुभन्दा",
+      "after": "यी महान् गुरुहरूलाई मार्नुभन्दा",
+      "occurrences": 1
+    },
+    {
+      "before": "पूजनीय गुरुहरूको हत्या गर्नुभन्दा",
+      "after": "पूजनीय गुरुहरूलाई मार्नुभन्दा",
+      "occurrences": 1
+    },
+    {
+      "before": "दीनताको दोषले",
+      "after": "कातरपनको दोषले",
+      "occurrences": 1
+    },
+    {
+      "before": "र भविष्यमा पनि हामीमध्ये कोही नहुनेछैनौँ।",
+      "after": "र भविष्यमा पनि हामीमध्ये कसैको अस्तित्व समाप्त हुनेछैन।",
+      "occurrences": 1
+    },
+    {
+      "before": "धीर व्यक्ति यस परिवर्तनले मोहित हुँदैन।",
+      "after": "धीर व्यक्ति यस परिवर्तनले भ्रमित हुँदैन।",
+      "occurrences": 1
+    },
+    {
+      "before": "आत्मा तथा नष्ट हुने शरीरबीचको विरोधाभासको आधार",
+      "after": "आत्मा तथा नष्ट हुने शरीरबीचको भेदको आधार",
+      "occurrences": 1
+    },
+    {
+      "before": "मानिसले पुराना लुगा त्यागेर",
+      "after": "मानिसले जीर्ण लुगा त्यागेर",
+      "occurrences": 2
+    },
+    {
+      "before": "देहधारी आत्माले पुराना शरीर त्यागेर",
+      "after": "देहधारी आत्माले जीर्ण शरीर त्यागेर",
+      "occurrences": 1
+    },
+    {
+      "before": "कसैले सुनेर पनि यसलाई यथार्थमा जान्दैन।",
+      "after": "यसबारे सुनेको व्यक्तिले पनि यसलाई यथार्थमा नजानेको हुन सक्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "रङ्गीचङ्गी कुरा बोल्ने",
+      "after": "अलङ्कारयुक्त वचन बोल्ने",
+      "occurrences": 1
+    },
+    {
+      "before": "तिम्रो अधिकार कर्ममा मात्र छ, कहिल्यै त्यसको फलमा होइन।",
+      "after": "तिम्रो कार्यक्षेत्र कर्म मात्र हो, कहिल्यै त्यसको फल होइन।",
+      "occurrences": 1
+    },
+    {
+      "before": "कर्मको फललाई आफ्नो उद्देश्य नबनाऊ",
+      "after": "कर्मको फललाई आफ्नो प्रेरक कारण नबनाऊ",
+      "occurrences": 1
+    },
+    {
+      "before": "परिणाम उनको उद्देश्य बन्नु हुँदैन",
+      "after": "परिणाम उनको प्रेरक कारण बन्नु हुँदैन",
+      "occurrences": 1
+    },
+    {
+      "before": "फलत्यागलाई कर्म रोक्ने बहाना नबनाऊ",
+      "after": "फलत्यागलाई कर्म रोक्ने कारण नबनाऊ",
+      "occurrences": 1
+    },
+    {
+      "before": "परिणामलाई आफ्नो उद्देश्य बनाउँछन्",
+      "after": "परिणामलाई आफ्नो प्रेरक कारण बनाउँछन्",
+      "occurrences": 1
+    },
+    {
+      "before": "परिणामलाई उद्देश्य बनाउनेहरूलाई",
+      "after": "परिणामलाई प्रेरक कारण बनाउनेहरूलाई",
+      "occurrences": 1
+    },
+    {
+      "before": "परिणाममाथि अधिकार जमाएर बन्धनमा नपरी कर्ममा संलग्न हुने क्षमता नै यो हो।",
+      "after": "कर्मको फललाई आफ्नो ठान्दा उत्पन्न हुने बन्धनमा नपरी कर्ममा संलग्न हुन सक्ने क्षमता नै यो हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "मोहको जटिल जङ्गल",
+      "after": "मोहको अल्झाउने घना झाडी",
+      "occurrences": 1
+    },
+    {
+      "before": "जङ्गलको बिम्बले अल्झन दर्शाउँछ",
+      "after": "घना झाडीको बिम्बले अल्झन दर्शाउँछ",
+      "occurrences": 1
+    },
+    {
+      "before": "परस्पर विरोधी वाचा र नियमहरूको",
+      "after": "प्रतिस्पर्धी आश्वासन र निर्देशनहरूको",
+      "occurrences": 1
+    },
+    {
+      "before": "इन्द्रियसंयम र वस्तुहरूसँगको सम्बन्धसम्म",
+      "after": "इन्द्रियसंयम र आफ्नो स्वामित्वमा रहेका वस्तुहरूसँगको सम्बन्धसम्म",
+      "occurrences": 1
+    },
+    {
+      "before": "शुभ र अशुभ घटनाहरू भइरहन्छन्",
+      "after": "सौभाग्य र दुर्भाग्यका परिस्थितिहरू आइरहन्छन्",
+      "occurrences": 1
+    },
+    {
+      "before": "काल्पनिक पूर्णताका लागि त्यो झन्-झन् महत्त्वपूर्ण बन्दै जान्छ",
+      "after": "आफूले कल्पना गरेको सन्तुष्टिका लागि त्यो झन्-झन् महत्त्वपूर्ण बन्दै जान्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "किनकि जसको मन प्रसन्न छ उसको बुद्धि",
+      "after": "किनकि जसको मन निर्मल छ उसको बुद्धि",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रसन्नताले सबै दुःखको विनाश ल्याउँछ",
+      "after": "मनको शान्तिले सबै दुःखको विनाश ल्याउँछ",
+      "occurrences": 1
+    },
+    {
+      "before": "राग र द्वेषबाट मुक्तिले प्रसन्नता र बुद्धिको स्थिरतातर्फ",
+      "after": "राग र द्वेषबाट मुक्तिले मनको शान्ति र बुद्धिको स्थिरतातर्फ",
+      "occurrences": 1
+    },
+    {
+      "before": "यो विरोधाभासले इन्द्रियविषयको उपस्थितिमा",
+      "after": "यो भेदले इन्द्रियविषयको उपस्थितिमा",
+      "occurrences": 1
+    },
+    {
+      "before": "जसमा यस पाठकले अभिलेख गरेका",
+      "after": "जसमा यस पठन सुविधाले अभिलेख गरेका",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको अनुवाद",
+      "after": "सार्वजनिक डोमेनमा रहेको अनुवाद",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई प्रदर्शित संस्कृतमा आधारित मौलिक लेखन हुन्।",
+      "after": "यहाँका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई प्रदर्शित संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्।",
+      "occurrences": 1
+    }
+  ],
+  "translationSha256AfterCorrections": "fce11276ee9531d77d6acc78c93071746453db54275773618d4534a982a9a4ad",
+  "nextAction": "Commit source batch, then verify production build, manuscript/generated assets, scripture searches, social previews and local HTTP."
+}

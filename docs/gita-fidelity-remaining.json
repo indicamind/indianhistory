@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "9d804c4bf2ce2f397a4d5bb24d49494c994072dd",
+  "inspectedCommit": "1f9ddea8cd43cd7b4765aa69340ee52b867473a5",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "c1a255bf5476c411fac75ecd376a2dd436b495aafaeda06f976126171c32b771",
+  "ledgerSha256": "22180c23eabe9e6ebb78f96b97a2986b30d66f7e934dda7de087023c1963d2a1",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 379,
-    "remainingManuscripts": 233,
-    "reviewedVersePairs": 14768,
-    "remainingVersePairs": 9066,
+    "reviewedManuscripts": 380,
+    "remainingManuscripts": 232,
+    "reviewedVersePairs": 14840,
+    "remainingVersePairs": 8994,
     "existingManuscripts": 612,
     "existingVersePairs": 23834,
     "missingManuscripts": 0
   },
-  "reviewedFingerprintsMatched": 379,
+  "reviewedFingerprintsMatched": 380,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -487,10 +487,10 @@
     {
       "language": "ne",
       "completedChapters": [
-        1
+        1,
+        2
       ],
       "remainingChapters": [
-        2,
         3,
         4,
         5,
@@ -847,18 +847,6 @@
     }
   ],
   "remaining": [
-    {
-      "language": "ne",
-      "chapter": 2,
-      "versePairs": 72,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
-      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
-      "expectedSourceHash": "44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89",
-      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-02.md",
-      "translationSha256": "fcfdfc159ff0d0cda9efa71a8abd676bd87f3bbe0c53a8d6d135fe04103ace5b",
-      "countedAsReviewed": false
-    },
     {
       "language": "ne",
       "chapter": 3,

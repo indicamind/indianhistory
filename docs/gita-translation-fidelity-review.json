@@ -5395,6 +5395,36 @@
       ]
     },
     {
+      "language": "ne",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "fce11276ee9531d77d6acc78c93071746453db54275773618d4534a982a9a4ad",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared title, excerpt, tags, complete introduction, all 72 complete Meaning/Explanation pairs and all three complete Sources against approved English. Corrections preserve the English-original provenance of the Nepali edition and clarify faintheartedness, the elder-relative relationship, worn-out garments and bodies, the possible failure to understand despite hearing, action as a sphere, results as a motive, bondage through appropriation of results, the thicket image, competing promises, possessions, imagined fulfilment and clarity or serenity. No English or Sanskrit changes.",
+        "2.1–10 retain Sanjaya as narrator, Arjuna overcome by compassion and grief, Krishna as Madhusudana and his explicit rebuke: unworthy of the noble, obstructing heaven, dishonour, unmanliness or impotence and weakness of heart. Bhishma and Drona remain revered men in the opposing army, begging preferred to killing teachers even if they seek material gain, blood-stained enjoyment, uncertainty over victory or defeat and unwillingness to live after killing Dhritarashtra’s sons. Preserve Arjuna’s confused dharma, disciple/refuge request, both unrivalled earthly kingdom and sovereignty over gods failing to remove grief, explicit refusal to fight and silence, correct Gudakesha/Hrishikesha/Govinda identities, position between both armies and AS IF smiling.",
+        "2.11–21 retain grief for neither living nor dead, enduring existence of Krishna, Arjuna and rulers on both sides, both Shankara’s bodily plurality with unity of self and Ramanuja’s real Lord/individual-self distinction. Childhood/youth/old age and rebirth preserve the embodied self; sensory cold/heat and pleasure/pain are impermanent and to be endured, equanimity fits immortality/liberation. Preserve sat/asat distinction, indestructible pervading reality, perishable bodies versus eternal immeasurable embodied self and explicit THEREFORE FIGHT. Self neither kills nor is killed; unborn/eternal/enduring/ancient does not mean an old material object; knowing the self raises the question of killing or causing killing without reframing the battlefield argument.",
+        "2.22–31 retain worn-out garments/new garments and worn-out bodies/new bodies, continuity through death and rebirth, all four weapons/fire/water/wind negations, eternal/all-pervading/stable/immovable/everlasting attributes, unmanifest/inconceivable/unchanging self and no-grief conclusion. The alternative continual-birth/death supposition remains conditional; death and birth remain certain reciprocally and unavoidable, unmanifest beginning/end versus manifest middle remains exact. Preserve self as wonder through seeing/speaking/hearing with hearing not necessarily yielding knowledge, indestructible self in EVERY body, no grief for any being, then own kshatriya dharma and no higher righteous battle.",
+        "2.32–40 retain UNSOUGHT battle as open heaven-gate, refusal as abandoning own dharma/honour and incurring sin, Krishna’s opposing conclusion to Arjuna’s earlier family-killing argument, lasting dishonour worse than death, great chariot-warriors interpreting withdrawal as fear, enemies belittling ability. Death in battle yields heaven and victory earthly rule; both motivate the explicit command to fight. Preserve equal pleasure/pain, gain/loss and victory/defeat, fighting thus without sin, Sankhya self-understanding followed by yoga discipline, release from action-bondage, no lost beginning or contrary setback and even a little dharma protecting against great fear.",
+        "2.41–50 retain single resolute aim versus endless branching of irresolute thought; criticism of flowery Vedic pronouncements, desired heaven and special rites yielding further birth/enjoyment/power, and their obstruction of concentration. Preserve all commands concerning three gunas, pairs of opposites, clarity, acquiring/preserving possessions and self-establishment; the well amidst abundant water and knowledgeable brahmin/Vedas comparison. All four 2.47 instructions remain: act within the sphere of action, no claim to fruits, no fruit motive, no attachment to inaction. Retain yoga as evenness in success/failure, fruit-driven action inferior to buddhi-yoga, pitiable result-motivated agents, both good/bad results left behind, skill as action without bondage through claiming its fruits, including merit as well as wrongdoing and continued birth even from desirable karmic rewards.",
+        "2.51–60 retain wise agents relinquishing fruits and reaching freedom from birth/affliction; the tangled thicket of delusion, heard and still-to-be-heard teachings, competing promises and steadiness in insight. Concentration replaces scattered hearing; Arjuna asks how the steady person speaks, sits and moves, with the response extending to desires, emotional steadiness, senses and possessions. Preserve ALL mental desires abandoned and self-contentment THROUGH the self, no suffering disturbance/pleasure craving, no attachment/fear/anger, neither rejoicing nor hatred under favourable/unfavourable fortune. Tortoise withdrawal remains a capacity alongside disciplined engagement, not total permanent sensory shutdown; abstention can leave taste while seeing higher reality ends even taste, and turbulent senses can overwhelm even a striving discerning person.",
+        "2.61–72 retain restraint of ALL senses and Krishna himself as HIGHEST AIM, explicit devotion already in early discipline and its later development. Full causal sequence: repeated attention to sense objects, attachment, desire, obstacle, anger, delusion, memory confusion/loss, ruined understanding and personal ruin. Disciplined engagement without attraction/aversion yields prasada/clarity/calm, ending suffering and establishing understanding; collectedness/contemplation/peace/happiness dependencies remain complete. Boat/wind and steering, all-sided restraint and mighty-armed address, reversed night/wakefulness distinguishing sage and ordinary sense preoccupation, full unmoved ocean and incoming desires versus the desire-seeker who does not attain peace all retained. ALL desires relinquished, no craving/possessiveness/egoism, ownership claim and ego-centred identification denied, Brahman-grounded state ends delusion and remaining therein EVEN AT DEATH yields liberation in Brahman.",
+        "All three Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, classical transcription and local corrections, generated IAST, no imported upstream modern translation/commentary, Telang 1882 volume VIII Chapter II public-domain comparison and original writing rather than reproduction, distinct Shankara/Ramanuja Sanskrit readings on 2.12 and grammar consulted ONLY to check specific Sanskrit forms. All four URLs, citation markers, metadata identifiers, sourceHash and textSourceHash unchanged. Full source fingerprints recorded; source commit and verification remain."
+      ]
+    },
+    {
       "language": "or",
       "chapter": 1,
       "versePairs": 47,
@@ -9372,10 +9402,10 @@
   ],
   "nextReview": {
     "language": "ne",
-    "chapter": 2,
+    "chapter": 3,
     "completedRanges": [],
     "remainingRanges": [
-      "full comparison of metadata, introduction, all72 complete Meaning/Explanation pairs and complete Sources",
+      "full comparison of metadata, introduction, all43 complete Meaning/Explanation pairs and complete Sources",
       "correct departures and bind full source/translation fingerprints",
       "commit source then verify"
     ],
@@ -10985,12 +11015,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 379,
-    "remainingManuscripts": 233,
-    "reviewedVersePairs": 14768,
-    "remainingVersePairs": 9066
+    "reviewedManuscripts": 380,
+    "remainingManuscripts": 232,
+    "reviewedVersePairs": 14840,
+    "remainingVersePairs": 8994
   },
-  "validationStatus": "Nepali1 source committed first at9d804c4bf2 before verification. Passed305 tests, translation checks, full production website build in35 editions, all612-manuscript structural audit,630 published Gita payload comparisons,7056 actual web searches including188 complete Nepali1 paragraph searches plus2804 Japanese and2804 Hebrew paragraph searches acrosseveryMeaning AND Explanation inall18 chapters ofboth editions, unchanged701 original Sanskrit/IAST verses and full local HTTP equality. All379 semantic comparison fingerprints match, covering14768/23834 verse pairs;233 manuscripts and9066 pairs remain across13 editions. All630 chapter and35 book social previews audited, refreshing onlyNepali1 metadata and preserving existing app frames/bundles.21 of34 translation editions remain fully reviewed, includingall18 Japanese andall18 Hebrew chapters. Nepali1 nowwebsite-verified; next is full Nepali2 comparison. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Nepali Chapter 2 fully compared and corrected: all 72 complete Meaning/Explanation pairs, metadata, introduction and all three Sources. Semantic review covers 380/612 manuscripts and 14,840/23,834 verse pairs; 232 manuscripts and 8,994 pairs remain across 13 unfinished editions. This source batch awaits checks after its commit. Existing validation retains the previous 379-manuscript boundary at 9d804c4bf2, including all 18 Japanese and all 18 Hebrew chapters fully compared and website-verified, plus Nepali Chapter 1. Twenty-one full translation editions remain complete. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity. Next is full Nepali Chapter 3 comparison.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -11255,6 +11285,17 @@
       "nextAction": "Comparison and corrections complete; source committed and current website/generated/search/local HTTP/social-preview checks passed.",
       "verificationPassed": true,
       "verifiedSourceCommit": "9d804c4bf2ce2f397a4d5bb24d49494c994072dd"
+    },
+    {
+      "language": "ne",
+      "chapter": 2,
+      "versePairs": 72,
+      "completeProseCompared": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ne-02.json",
+      "queueFileAvailable": true,
+      "nextAction": "Full source comparison complete and corrections applied; await source commit and fresh verification."
     }
   ],
   "hebrewEdition": {

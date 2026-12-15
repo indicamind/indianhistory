@@ -1,0 +1,53 @@
+{
+  "language": "ne",
+  "chapter": 3,
+  "versePairs": 43,
+  "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+  "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-03.md",
+  "translationSha256": "8ddb9ce5a675e246cde74bf3d8f0a0e8f83f17877042ccc6feff6ea21de375fe",
+  "reviewedAtSourceCommit": "d66000a1ae7308b0842e46fde423161a2119869e",
+  "completeProseCompared": false,
+  "comparedVersePairs": 20,
+  "comparedRanges": [
+    "metadata",
+    "complete introduction",
+    "3.1–3.20 complete Meaning and Explanation"
+  ],
+  "remainingRanges": [
+    "3.21–3.43 complete Meaning and Explanation",
+    "complete Sources",
+    "review proposed corrections in context, apply corrections, commit source then verify"
+  ],
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "findings": [
+    "Directly compared title, excerpt, tags, complete introduction and all 20 complete Meaning/Explanation pairs in 3.1–3.20 against approved English. Chapter 3 remains uncounted; its manuscript is unchanged. Neither later verse prose nor Sources has yet been compared.",
+    "3.1–3.3 preserve Arjuna’s question about superior understanding yet dreadful battle against relatives/teachers; apparent mixture and repeated seeming in 3.2 remain qualified rather than a definitive contradiction. Competing instructions should not be strengthened into mutually contradictory instructions. Preserve shreyas as ultimate benefit, the question continuing 2.7, and two settled commitments of knowledge for discerning persons versus action for yogins, not one identical immediate practice for everyone.",
+    "3.10–3.20 preserve Prajapati creating beings WITH sacrifice, mutual nourishment of people and gods, divine enjoyments and the THIEF charge for failing to return an offering. Sacrificial remainder frees faults while cooking only for oneself eats sin; beings/food/rain/sacrifice/action causal chain and Brahman/Veda/imperishable foundation remain explicit. Preserve both sacred utterance or revelation and supreme reality senses, COMMONLY understood as Veda in this sequence. Refusal to follow the cycle is condemned as sinful and vain; self-delighting/contented persons have no unmet private need or dependency. Clarify that 3.18 describes no personal end needing attainment, rather than asserting action cannot fulfil a selfish interest. Preserve ALWAYS performing obligatory action WITHOUT attachment, highest attainment, Janaka and other royal sages’ perfection THROUGH action, and loka-samgraha as holding the world together.",
+    "3.4–3.9 preserve freedom from action AND its binding effects, unbegun duties and outward renunciation alone insufficient for perfection, embodied action including movement/perception/breathing/mental processes, nature and gunas. Retain the without-FULL-independence qualification in 3.5. False conduct/hypocrisy remains bodily restraint with inner attachment; disciplined action through action-organs without attachment is superior, obligatory action sustains even the body, sacrifice-purpose action avoids bondage and the following verses concern offerings to gods and reciprocal benefits. Full later context remains to be read."
+  ],
+  "candidateCorrections": [
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "reason": "Clarify English-original provenance, consistent with completed Nepali chapters."
+    },
+    {
+      "before": "परस्पर विरोधी निर्देशनहरूले",
+      "after": "प्रतिस्पर्धी निर्देशनहरूले",
+      "reason": "Competing does not assert mutually contradictory teachings."
+    },
+    {
+      "before": "यस्तो व्यक्तिको कर्म गर्नाले कुनै व्यक्तिगत स्वार्थ पूरा हुँदैन र कर्म नगर्नाले पनि हुँदैन;",
+      "after": "यस्तो व्यक्तिका लागि कर्म गरेर वा कर्म नगरी प्राप्त गर्नुपर्ने कुनै व्यक्तिगत उद्देश्य हुँदैन;",
+      "reason": "No private end remains to be gained; avoid implying inability to fulfil a selfish interest."
+    },
+    {
+      "before": "प्रत्येक प्राणी पराधीन भएर कर्म गर्न बाध्य पारिन्छ।",
+      "after": "प्रत्येक प्राणी पूर्ण स्वतन्त्रताविना कर्म गर्न बाध्य पारिन्छ।",
+      "reason": "Retain explicit without-full-independence qualification."
+    }
+  ],
+  "nextAction": "Resume direct comparison at 3.21; read through 3.43 and all Sources before finalizing or counting the chapter."
+}

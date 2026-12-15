@@ -5481,6 +5481,33 @@
       ]
     },
     {
+      "language": "ne",
+      "chapter": 5,
+      "versePairs": 29,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+      "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-05.md",
+      "translationSha256": "629253e6cdeaf51a4bc2edf2e21fbde4c1fd4b1a74ae6367f345b7fd04203cd1",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata, introduction, all 29 complete Meaning/Explanation pairs and both complete Sources against approved English. Applied corrections clarify English-original Nepali provenance, sensory DELIGHT versus attachment, opposing pulls including aversion, IS the self of all beings rather than HAS BECOME in 5.7, SENSES THEMSELVES rather than ONLY senses in 5.11, CONDITIONED nature in 5.14, the neutral all-pervading one rather than added LORD in 5.15, clear/steady understanding and ESTABLISHED IN BRAHMAN in 5.24 Meaning while preserving BECOMING BRAHMAN in its Explanation. Restored Source 1’s displayed Devanagari AND generated IAST, upstream qualifier and named Unlicense; preserve all URLs.",
+        "5.1–5.6 retain Arjuna asking a DECISIVE practical preference between renunciation of ACTIONS and yoga, knowledge burning action and rise into yoga from Chapter 4. BOTH orientations lead to highest good yet KARMA-YOGA superior to action-renunciation; inner freedom difficult WITHOUT discipline, practice and preparation matter. Continual renunciant NEITHER HATES NOR CRAVES, opposing pulls freed within ACTIVE LIFE. Immature persons falsely separate knowledge and action entirely; properly established in EITHER obtains BOTH fruits, orientation suited to one’s condition still required. Shared destination/goals do not erase the preparation required for renunciation; WITHOUT YOGA difficult, contemplative joined to yoga reaches BRAHMAN before long.",
+        "5.7–5.13 retain purified/self-governed/sense-master yogin whose self IS THE SELF OF ALL BEINGS, remaining unstained WHILE ACTING. ALL eight Meaning activities seeing/hearing/touching/smelling/eating/walking/sleeping/breathing continue under I DO NOTHING, followed by speaking/releasing/taking/opening-closing eyes, with excretion and grasping explicit in Explanation. Senses operate among objects, self NONDOER, actions offered into BRAHMAN/no attachment/no sin LIKE LOTUS LEAF IN WATER with contact but no clinging. ALL instruments BODY/MIND/UNDERSTANDING/SENSES THEMSELVES act for SELF PURIFICATION, not only senses. Relinquished fruit yields SETTLED PEACE versus desire/fruit-attachment BONDAGE. Mentally ALL ACTIONS relinquished, embodied self governed and HAPPY in NINE-GATED BODY, exact two eyes/two ears/two nostrils/mouth/two lower openings, NEITHER ACTS NOR CAUSES ACTION.",
+        "5.14–5.20 retain lord/sovereign prabhu denying ALL THREE creation of agency/actions/action-fruit connection, CONDITIONED NATURE operating instead and source Explanation assigning action to nature rather than sovereign self. ALL-PERVADING ONE appropriates NEITHER wrong NOR good/merit, IGNORANCE COVERS KNOWLEDGE causing beings’ confusion; knowledge DESTROYS SELF-IGNORANCE and illuminates supreme LIKE SUN. Repeated THAT includes understanding/self/steadfastness/highest refuge, knowledge-cleared faults and NO-RETURN state as freedom from rebirth. ALL FIVE equal-vision examples learned-HUMBLE BRAHMIN/COW/ELEPHANT/DOG/DOG-COOKER retain literal cooking and explicit LOW/IMPURE position within presupposed hierarchy without sanitising. Brahman FAULTLESS AND EQUAL gives rebirth overcome HERE DURING EMBODIED LIFE; clear steady knower neither exults at pleasant nor shakes at unpleasant, stable wisdom from Chapter 2 applied to changing experience.",
+        "5.21–5.29 retain nonattachment to external contacts, self-happiness and yoga-union BRAHMAN yielding ENDURING/IMPERISHABLE happiness versus contact pleasures beginning/ending and SOURCES OF SUFFERING that discerning persons DO NOT ENJOY. Desire/anger surge withstood HERE BEFORE BODY LEFT AT DEATH, happy disciplined yogin. ALL THREE INWARD HAPPINESS/DELIGHT/LIGHT retained; Meaning says ESTABLISHED IN BRAHMAN while Explanation says BECOMING BRAHMAN, both lead to brahma-nirvana/liberation in Brahman. Seers’ faults DIMINISHED, divided doubts CUT, selves governed and DELIGHT IN WELFARE OF ALL BEINGS give active ethical dimension and loka-samgraha link to Chapter 3. Striving renunciants freed of desire/anger, controlled mind/self-knowledge with liberation NEAR ON EVERY SIDE. External contacts kept OUTSIDE, gaze BETWEEN EYEBROWS, prana/apana movements balanced WITHIN NOSTRILS, sentence completes in 5.28 with ALL senses/mind/understanding governed, liberation aim and desire/fear/anger removed, ALWAYS FREE. Krishna personally BOTH RECIPIENT AND ENJOYER of sacrifices/austerities, GREAT LORD OF ALL WORLDS and FRIEND OF ALL BEINGS yields PEACE and prepares devotion in Chapter 6 meditation.",
+        "Both complete Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, local transcription corrections, displayed Devanagari/generated IAST restored to Nepali Source 1, no modern UPSTREAM translation/commentary import, original named Unlicense. Telang 1882 volume VIII Chapter V public-domain sequence/terminology comparison and original English writing translated into Nepali rather than reproduced Telang. All three URLs, all citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Corrections applied and full raw fingerprints bound; source commit and verification remain."
+      ]
+    },
+    {
       "language": "or",
       "chapter": 1,
       "versePairs": 47,
@@ -9458,20 +9485,14 @@
   ],
   "nextReview": {
     "language": "ne",
-    "chapter": 5,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "all29 complete Meaning/Explanation pairs",
-      "both complete Sources"
-    ],
+    "chapter": 6,
+    "completedRanges": [],
     "remainingRanges": [
-      "review and apply the 14 proposed correction operations in ne-05.json",
-      "commit corrected source first",
-      "run fresh build, generated/services/search/social/local HTTP verification before counting Chapter 5"
+      "full comparison of metadata, introduction, all47 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
+      "commit source then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/ne-05.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -11078,12 +11099,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 382,
-    "remainingManuscripts": 230,
-    "reviewedVersePairs": 14925,
-    "remainingVersePairs": 8909
+    "reviewedManuscripts": 383,
+    "remainingManuscripts": 229,
+    "reviewedVersePairs": 14954,
+    "remainingVersePairs": 8880
   },
-  "validationStatus": "Nepali4 source committed first at45f39990ca before verification. Passed305 tests, translation checks, full production website build in35 editions, all612-manuscript structural audit,630 published Gita payload comparisons,7684 actual web searches including816 complete Nepali Chapter 1–4 paragraph searches plus2804 Japanese and2804 Hebrew paragraph searches acrosseveryMeaning AND Explanation inall18 chapters ofboth editions, unchanged701 original Sanskrit/IAST verses and full local HTTP equality. All382 semantic comparison fingerprints match, covering14925/23834 verse pairs;230 manuscripts and8909 pairs remain across13 editions. All630 chapter and35 book social previews audited, refreshing onlyNepali4 metadata and preserving existing app frames/bundles.21 of34 translation editions remain fully reviewed, includingall18 Japanese andall18 Hebrew chapters. Nepali4 nowwebsite-verified; next is full Nepali5 comparison. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Nepali Chapter 5 fully compared and corrected: all 29 complete Meaning/Explanation pairs, metadata, introduction and both Sources. Semantic review covers 383/612 manuscripts and 14,954/23,834 verse pairs; 229 manuscripts and 8,880 pairs remain across 13 unfinished editions. This source batch awaits verification after its commit. Existing checks retain the previous 382-manuscript boundary at 45f39990ca, including Nepali Chapters 1–4 and all Japanese/Hebrew chapters. Twenty-one complete translation editions remain reviewed. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity. Next is full Nepali Chapter 6 comparison.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -11394,11 +11415,11 @@
       "versePairs": 29,
       "completeProseCompared": true,
       "comparedVersePairs": 29,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/ne-05.json",
       "queueFileAvailable": true,
-      "nextAction": "Review and integrate SHA-bound proposed corrections, commit source, then verify generated content, production build, services/search, social previews and local HTTP before counting the chapter."
+      "nextAction": "Complete comparison and corrections applied; commit source then run fresh verification."
     }
   ],
   "hebrewEdition": {

@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "d66000a1ae7308b0842e46fde423161a2119869e",
+  "inspectedCommit": "c99b10d7a3ee27d5b4e96cdbe5a0f72044f9a860",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "f7c5282439a3f556e6cb3f8bda3022c5f150bc45a43c22b6d0e57853f7278ed3",
+  "ledgerSha256": "25c3242b1e3e028e6ea01c8f273ada7ce3ed474007d1d592dffea6d4139faf0c",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 380,
-    "remainingManuscripts": 232,
-    "reviewedVersePairs": 14840,
-    "remainingVersePairs": 8994,
+    "reviewedManuscripts": 381,
+    "remainingManuscripts": 231,
+    "reviewedVersePairs": 14883,
+    "remainingVersePairs": 8951,
     "existingManuscripts": 612,
     "existingVersePairs": 23834,
     "missingManuscripts": 0
   },
-  "reviewedFingerprintsMatched": 380,
+  "reviewedFingerprintsMatched": 381,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -488,10 +488,10 @@
       "language": "ne",
       "completedChapters": [
         1,
-        2
+        2,
+        3
       ],
       "remainingChapters": [
-        3,
         4,
         5,
         6,
@@ -847,18 +847,6 @@
     }
   ],
   "remaining": [
-    {
-      "language": "ne",
-      "chapter": 3,
-      "versePairs": 43,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
-      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
-      "expectedSourceHash": "55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45",
-      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-03.md",
-      "translationSha256": "8ddb9ce5a675e246cde74bf3d8f0a0e8f83f17877042ccc6feff6ea21de375fe",
-      "countedAsReviewed": false
-    },
     {
       "language": "ne",
       "chapter": 4,

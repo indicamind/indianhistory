@@ -1,0 +1,140 @@
+{
+  "language": "ne",
+  "chapter": 3,
+  "versePairs": 43,
+  "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+  "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-03.md",
+  "translationSha256BeforeCorrections": "8ddb9ce5a675e246cde74bf3d8f0a0e8f83f17877042ccc6feff6ea21de375fe",
+  "reviewedAtSourceCommit": "c99b10d7a3ee27d5b4e96cdbe5a0f72044f9a860",
+  "completeProseCompared": true,
+  "comparedVersePairs": 43,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all43 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all 43 complete Meaning/Explanation pairs and both complete Sources against approved English. The previously SHA-bound 3.1–3.20 comparison remains valid; directly completed 3.21–3.43 and Sources before integrating corrections. Correct competing rather than mutually contradictory instructions, without FULL independence, no personal end left to attain, I ALONE am the doer, expectation rather than broad hope, agitation, frustrated desire, an EMBRYO rather than an ambiguous womb, knowledge obscured rather than absent, and FACULTIES rather than tendencies. Clarify English-original Nepali provenance, imperishable reality and public-domain comparison. English and original Sanskrit unchanged.",
+    "3.1–3.9 retain Arjuna’s question about understanding praised above action yet dreadful battle against relatives and teachers; apparent mixture and repeated SEEMING in 3.2 leave room for a distinction he has not grasped. Preserve shreyas and its link to 2.7, two settled commitments of knowledge for discerning persons and action for yogins, niṣṭhā/Sāṃkhya/karma-yoga distinctions, inward freedom and preparation not supplied by outward renunciation alone. Freedom from action includes binding effects; neither leaving duties unbegun nor simply renouncing supplies perfection. Nature and gunas compel action even for a moment, including movement, perception, breathing and mind, without FULL independence. Retain hypocrisy as outer restraint with mental attachment, action-organs under mental governance, superiority of unattached action, prescribed duty and bodily subsistence, and sacrifice-purpose action as exception to action’s bondage.",
+    "3.10–3.20 retain Prajapati creating beings TOGETHER WITH sacrifice, flourishing and desired goods, mutual nourishment of worshippers and gods, gifts and the THIEF charge for enjoying them without reciprocal offering. Sacrificial remainder frees faults, cooking only for oneself eats sin; the entire beings/food/rain/sacrifice/action chain remains direct without modern reframing. Brahman may denote sacred utterance/revelation OR supreme reality, COMMONLY the Veda in this sequence, deriving from the imperishable and grounded continually in sacrifice. Preserve condemnation of nonparticipation as sinful, sensual and vain; threefold self-delight/satisfaction/contentment, no unfulfilled personal need or dependency, yet ALWAYS performing obligatory action without attachment for highest attainment. Janaka and royal sages attain perfection THROUGH action; loka-saṃgraha means holding the world together and sustaining the order others follow.",
+    "3.21–3.26 retain the leader’s conduct and established standard followed by others, public example of Arjuna’s action or withdrawal, Krishna lacking nothing and no unfulfilled duty in ALL THREE worlds yet continuing action. His hypothetical failure to act tirelessly would be followed in EVERY way; his cessation would ruin worlds and destroy creatures through saṅkara/disorder/intermixture, explicitly echoing Arjuna’s Chapter 1 social/family fears. Preserve continued action for BOTH attached unknowing persons and unattached knowers, distinct motives, no unsettling action-attached persons, and disciplined conduct encouraging their own actions.",
+    "3.27–3.35 retain ALL actions by nature’s gunas, deluded ego’s I ALONE AM DOER claim, qualities operating on qualities including senses/objects, knowing this without appropriating activity as self’s doing. Complete knowers must not disturb partial knowers. ALL actions surrendered to Krishna, mind toward self, no expectation/possessiveness/agitation and explicit FIGHT command remain together. Continual faithful non-fault-finding practice yields action-release; opposing fault-finders/nonfollowers are declared deluded, undiscerning and ruined. Nature governs even knowledgeable persons and forceful suppression is questioned, yet the next verse commands NOT submitting to BOTH attraction and aversion. Own prescribed dharma even imperfectly fulfilled exceeds another’s well performed; even DEATH in own duty is better, another’s duty dangerous; Arjuna’s KSHATRIYA duty TO FIGHT remains explicit.",
+    "3.36–3.43 retain Arjuna’s even-UNWILLING wrongdoing question and AS THOUGH compelled qualification; desire AND anger born of rajas, consuming and harmful, frustration turning desire into anger, enemy acting from WITHIN. All three covering images remain FIRE/SMOKE, MIRROR/DUST, EMBRYO/MEMBRANE, illustrating obscured capacity rather than absent capacity; knowledge identified in following verse. Desire is constant enemy difficult to satisfy and fire-like, feeding fire may increase fuel demand, recognition requires ongoing discipline rather than isolated insight. Senses, mind and understanding are desire’s dwelling places; it covers knowledge and deludes embodied self. FIRST control senses then destroy desire, both jñāna/knowledge and vijñāna/realised understanding threatened, hierarchy senses/mind/understanding/self and repeated self THROUGH self preserved. Final command steadies self and KILLS desire, the difficult enemy, through knowledge and self-mastery.",
+    "Both complete Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, classical transcription/local corrections/generated IAST, no imported upstream modern translation/commentary, Telang 1882 volume VIII Chapter III public-domain sequence/terminology comparison, original writing rather than reproduction. All three URLs, all citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Full source fingerprints recorded; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "परस्पर विरोधी निर्देशनहरूले",
+      "after": "प्रतिस्पर्धी निर्देशनहरूले",
+      "occurrences": 1
+    },
+    {
+      "before": "यस्तो व्यक्तिको कर्म गर्नाले कुनै व्यक्तिगत स्वार्थ पूरा हुँदैन र कर्म नगर्नाले पनि हुँदैन;",
+      "after": "यस्तो व्यक्तिका लागि कर्म गरेर वा कर्म नगरी प्राप्त गर्नुपर्ने कुनै व्यक्तिगत उद्देश्य हुँदैन;",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक प्राणी पराधीन भएर कर्म गर्न बाध्य पारिन्छ।",
+      "after": "प्रत्येक प्राणी पूर्ण स्वतन्त्रताविना कर्म गर्न बाध्य पारिन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "भगवद्गीता, अध्याय 3: कर्मलाई केवलै किन त्याग्न सकिँदैन",
+      "after": "भगवद्गीता, अध्याय 3: कर्मलाई केवल त्यागिदिन किन सकिँदैन",
+      "occurrences": 1
+    },
+    {
+      "before": "कर्म, यज्ञ, उत्तरदायित्व र कामनासम्बन्धी सबै ४३ श्लोकहरूको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "कर्म, यज्ञ, उत्तरदायित्व र कामनासम्बन्धी सबै ४३ श्लोकहरूको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "मनको शासनमा इन्द्रियहरूले काम गरिरहन्छन्।",
+      "after": "मनको शासनमा कर्मेन्द्रियहरूले काम गरिरहन्छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "ब्रह्म अक्षरबाट उत्पन्न हुन्छ भनी जान।",
+      "after": "ब्रह्म अविनाशी तत्त्वबाट उत्पन्न हुन्छ भनी जान।",
+      "occurrences": 1
+    },
+    {
+      "before": "जसको स्रोत अक्षर हो।",
+      "after": "जसको स्रोत अविनाशी तत्त्व हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "अहङ्कारले बुद्धि भ्रमित भएको व्यक्तिले सोच्छ: म नै कर्ता हुँ।",
+      "after": "अहङ्कारले बुद्धि भ्रमित भएको व्यक्तिले सोच्छ: म मात्रै कर्ता हुँ।",
+      "occurrences": 1
+    },
+    {
+      "before": "आशा र ममत्वबाट मुक्त भई सन्तापको ज्वरोबिना युद्ध गर।",
+      "after": "अपेक्षा र ममत्वबाट मुक्त भई उद्वेगको ज्वरोबिना युद्ध गर।",
+      "occurrences": 1
+    },
+    {
+      "before": "अपेक्षित मनोभाव आशा, ममत्व र उद्वेगबाट मुक्ति हो",
+      "after": "अपेक्षित मनोभाव अपेक्षा, ममत्व र उद्वेगबाट मुक्ति हो",
+      "occurrences": 1
+    },
+    {
+      "before": "निराशाले त्यो गतिलाई क्रोधमा बदल्न सक्छ।",
+      "after": "कामना पूरा नहुँदाको असन्तोषले त्यो गतिलाई क्रोधमा बदल्न सक्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "आवरणले गर्भलाई घेर्छ",
+      "after": "आवरणले भ्रूणलाई घेर्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "यी बिम्बहरूले केवल अनुपस्थित नभई छोपिएको क्षमता देखाउँछन्।",
+      "after": "यी बिम्बहरूले छोपिएको क्षमता देखाउँछन्, क्षमता नै नभएको अवस्था होइन।",
+      "occurrences": 1
+    },
+    {
+      "before": "र गर्भ त्यसको आवरक झिल्लीले छोपिन सक्छ।",
+      "after": "र भ्रूण त्यसको आवरक झिल्लीले छोपिन सक्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "कृष्णले ती वृत्तिहरूको पहिचान गर्छन्",
+      "after": "कृष्णले ती क्षमताहरूको पहिचान गर्छन्",
+      "occurrences": 1
+    },
+    {
+      "before": "यस श्लोकले इन्द्रियहरूबाट मन र बुद्धि हुँदै बुद्धिभन्दा परको आत्मासम्म वृत्तिहरूको क्रम मिलाउँछ।",
+      "after": "यस श्लोकले इन्द्रियहरूबाट मन र बुद्धि हुँदै बुद्धिभन्दा परको आत्मासम्म क्षमताहरूको क्रम मिलाउँछ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको अनुवाद",
+      "after": "सार्वजनिक डोमेनमा रहेको अनुवाद",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँका अर्थ र व्याख्याहरू प्रदर्शित संस्कृतमा आधारित मौलिक लेखन हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "after": "यहाँका अर्थ र व्याख्याहरू प्रदर्शित संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "occurrences": 1
+    }
+  ],
+  "translationSha256AfterCorrections": "5a42f6a4c9ea9364d8d51d7ef85963effe8010cbc92442d902dcdbc74c7eddd4",
+  "nextAction": "Commit source batch, then verify production build, manuscript/generated assets, scripture searches, social previews and local HTTP."
+}

@@ -49,5 +49,7 @@
       "reason": "Retain explicit without-full-independence qualification."
     }
   ],
-  "nextAction": "Resume direct comparison at 3.21; read through 3.43 and all Sources before finalizing or counting the chapter."
+  "nextAction": "Archived partial comparison; use the complete ne-03 record. Its old raw translation fingerprint is a historical boundary, not the corrected manuscript.",
+  "status": "superseded by complete comparison",
+  "supersededBy": "docs/gita-fidelity-queues/ne-03.json"
 }

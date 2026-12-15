@@ -5425,6 +5425,34 @@
       ]
     },
     {
+      "language": "ne",
+      "chapter": 3,
+      "versePairs": 43,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-03.md",
+      "translationSha256": "5a42f6a4c9ea9364d8d51d7ef85963effe8010cbc92442d902dcdbc74c7eddd4",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata, introduction, all 43 complete Meaning/Explanation pairs and both complete Sources against approved English. The previously SHA-bound 3.1–3.20 comparison remains valid; directly completed 3.21–3.43 and Sources before integrating corrections. Correct competing rather than mutually contradictory instructions, without FULL independence, no personal end left to attain, I ALONE am the doer, expectation rather than broad hope, agitation, frustrated desire, an EMBRYO rather than an ambiguous womb, knowledge obscured rather than absent, and FACULTIES rather than tendencies. Clarify English-original Nepali provenance, imperishable reality and public-domain comparison. English and original Sanskrit unchanged.",
+        "3.1–3.9 retain Arjuna’s question about understanding praised above action yet dreadful battle against relatives and teachers; apparent mixture and repeated SEEMING in 3.2 leave room for a distinction he has not grasped. Preserve shreyas and its link to 2.7, two settled commitments of knowledge for discerning persons and action for yogins, niṣṭhā/Sāṃkhya/karma-yoga distinctions, inward freedom and preparation not supplied by outward renunciation alone. Freedom from action includes binding effects; neither leaving duties unbegun nor simply renouncing supplies perfection. Nature and gunas compel action even for a moment, including movement, perception, breathing and mind, without FULL independence. Retain hypocrisy as outer restraint with mental attachment, action-organs under mental governance, superiority of unattached action, prescribed duty and bodily subsistence, and sacrifice-purpose action as exception to action’s bondage.",
+        "3.10–3.20 retain Prajapati creating beings TOGETHER WITH sacrifice, flourishing and desired goods, mutual nourishment of worshippers and gods, gifts and the THIEF charge for enjoying them without reciprocal offering. Sacrificial remainder frees faults, cooking only for oneself eats sin; the entire beings/food/rain/sacrifice/action chain remains direct without modern reframing. Brahman may denote sacred utterance/revelation OR supreme reality, COMMONLY the Veda in this sequence, deriving from the imperishable and grounded continually in sacrifice. Preserve condemnation of nonparticipation as sinful, sensual and vain; threefold self-delight/satisfaction/contentment, no unfulfilled personal need or dependency, yet ALWAYS performing obligatory action without attachment for highest attainment. Janaka and royal sages attain perfection THROUGH action; loka-saṃgraha means holding the world together and sustaining the order others follow.",
+        "3.21–3.26 retain the leader’s conduct and established standard followed by others, public example of Arjuna’s action or withdrawal, Krishna lacking nothing and no unfulfilled duty in ALL THREE worlds yet continuing action. His hypothetical failure to act tirelessly would be followed in EVERY way; his cessation would ruin worlds and destroy creatures through saṅkara/disorder/intermixture, explicitly echoing Arjuna’s Chapter 1 social/family fears. Preserve continued action for BOTH attached unknowing persons and unattached knowers, distinct motives, no unsettling action-attached persons, and disciplined conduct encouraging their own actions.",
+        "3.27–3.35 retain ALL actions by nature’s gunas, deluded ego’s I ALONE AM DOER claim, qualities operating on qualities including senses/objects, knowing this without appropriating activity as self’s doing. Complete knowers must not disturb partial knowers. ALL actions surrendered to Krishna, mind toward self, no expectation/possessiveness/agitation and explicit FIGHT command remain together. Continual faithful non-fault-finding practice yields action-release; opposing fault-finders/nonfollowers are declared deluded, undiscerning and ruined. Nature governs even knowledgeable persons and forceful suppression is questioned, yet the next verse commands NOT submitting to BOTH attraction and aversion. Own prescribed dharma even imperfectly fulfilled exceeds another’s well performed; even DEATH in own duty is better, another’s duty dangerous; Arjuna’s KSHATRIYA duty TO FIGHT remains explicit.",
+        "3.36–3.43 retain Arjuna’s even-UNWILLING wrongdoing question and AS THOUGH compelled qualification; desire AND anger born of rajas, consuming and harmful, frustration turning desire into anger, enemy acting from WITHIN. All three covering images remain FIRE/SMOKE, MIRROR/DUST, EMBRYO/MEMBRANE, illustrating obscured capacity rather than absent capacity; knowledge identified in following verse. Desire is constant enemy difficult to satisfy and fire-like, feeding fire may increase fuel demand, recognition requires ongoing discipline rather than isolated insight. Senses, mind and understanding are desire’s dwelling places; it covers knowledge and deludes embodied self. FIRST control senses then destroy desire, both jñāna/knowledge and vijñāna/realised understanding threatened, hierarchy senses/mind/understanding/self and repeated self THROUGH self preserved. Final command steadies self and KILLS desire, the difficult enemy, through knowledge and self-mastery.",
+        "Both complete Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, classical transcription/local corrections/generated IAST, no imported upstream modern translation/commentary, Telang 1882 volume VIII Chapter III public-domain sequence/terminology comparison, original writing rather than reproduction. All three URLs, all citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Full source fingerprints recorded; source commit and verification remain."
+      ]
+    },
+    {
       "language": "or",
       "chapter": 1,
       "versePairs": 47,
@@ -9402,19 +9430,14 @@
   ],
   "nextReview": {
     "language": "ne",
-    "chapter": 3,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "3.1–3.20 complete Meaning and Explanation"
-    ],
+    "chapter": 4,
+    "completedRanges": [],
     "remainingRanges": [
-      "3.21–3.43 complete Meaning and Explanation",
-      "complete Sources",
-      "review proposed corrections in context, apply corrections, commit source then verify"
+      "full comparison of metadata, introduction, all42 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind full source/translation fingerprints",
+      "commit source then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/ne-03-progress.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -11026,12 +11049,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 380,
-    "remainingManuscripts": 232,
-    "reviewedVersePairs": 14840,
-    "remainingVersePairs": 8994
+    "reviewedManuscripts": 381,
+    "remainingManuscripts": 231,
+    "reviewedVersePairs": 14883,
+    "remainingVersePairs": 8951
   },
-  "validationStatus": "Nepali2 source committed first atd66000a1ae before verification. Passed305 tests, translation checks, full production website build in35 editions, all612-manuscript structural audit,630 published Gita payload comparisons,7344 actual web searches including476 complete Nepali Chapter 1–2 paragraph searches plus2804 Japanese and2804 Hebrew paragraph searches acrosseveryMeaning AND Explanation inall18 chapters ofboth editions, unchanged701 original Sanskrit/IAST verses and full local HTTP equality. All380 semantic comparison fingerprints match, covering14840/23834 verse pairs;232 manuscripts and8994 pairs remain across13 editions. All630 chapter and35 book social previews audited, refreshing onlyNepali2 metadata and preserving existing app frames/bundles.21 of34 translation editions remain fully reviewed, includingall18 Japanese andall18 Hebrew chapters. Nepali2 nowwebsite-verified; next is full Nepali3 comparison. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Nepali Chapter 3 fully compared and corrected: all 43 complete Meaning/Explanation pairs, metadata, introduction and both Sources. Semantic review covers 381/612 manuscripts and 14,883/23,834 verse pairs; 231 manuscripts and 8,951 pairs remain across 13 unfinished editions. This source batch awaits verification after its commit. Existing checks retain the previous 380-manuscript boundary at d66000a1ae, including Nepali Chapters 1–2 and all Japanese/Hebrew chapters. Twenty-one full translation editions remain complete. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity. Next is full Nepali Chapter 4 comparison.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -11314,13 +11337,12 @@
       "language": "ne",
       "chapter": 3,
       "versePairs": 43,
-      "completeProseCompared": false,
-      "comparedVersePairs": 20,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
-      "queueFile": "docs/gita-fidelity-queues/ne-03-progress.json",
+      "completeProseCompared": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ne-03.json",
       "queueFileAvailable": true,
-      "nextAction": "Resume direct comparison at 3.21; read through 3.43 and all Sources before finalizing or counting the chapter."
+      "nextAction": "Full source comparison complete and corrections applied; await source commit and fresh verification."
     }
   ],
   "hebrewEdition": {

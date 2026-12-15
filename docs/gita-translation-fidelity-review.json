@@ -97,7 +97,7 @@
     "missingManuscripts": [],
     "problems": [],
     "complete": true,
-    "method": "translationProblems and compileCommentary against all612 Gita translations, approved English and original Sanskrit. Structural completeness does not establish semantic fidelity of the230 outstanding manuscripts."
+    "method": "translationProblems and compileCommentary against all612 Gita translations, approved English and original Sanskrit. Structural completeness does not establish semantic fidelity of the229 outstanding manuscripts."
   },
   "reviewed": [
     {
@@ -5504,7 +5504,7 @@
         "5.7–5.13 retain purified/self-governed/sense-master yogin whose self IS THE SELF OF ALL BEINGS, remaining unstained WHILE ACTING. ALL eight Meaning activities seeing/hearing/touching/smelling/eating/walking/sleeping/breathing continue under I DO NOTHING, followed by speaking/releasing/taking/opening-closing eyes, with excretion and grasping explicit in Explanation. Senses operate among objects, self NONDOER, actions offered into BRAHMAN/no attachment/no sin LIKE LOTUS LEAF IN WATER with contact but no clinging. ALL instruments BODY/MIND/UNDERSTANDING/SENSES THEMSELVES act for SELF PURIFICATION, not only senses. Relinquished fruit yields SETTLED PEACE versus desire/fruit-attachment BONDAGE. Mentally ALL ACTIONS relinquished, embodied self governed and HAPPY in NINE-GATED BODY, exact two eyes/two ears/two nostrils/mouth/two lower openings, NEITHER ACTS NOR CAUSES ACTION.",
         "5.14–5.20 retain lord/sovereign prabhu denying ALL THREE creation of agency/actions/action-fruit connection, CONDITIONED NATURE operating instead and source Explanation assigning action to nature rather than sovereign self. ALL-PERVADING ONE appropriates NEITHER wrong NOR good/merit, IGNORANCE COVERS KNOWLEDGE causing beings’ confusion; knowledge DESTROYS SELF-IGNORANCE and illuminates supreme LIKE SUN. Repeated THAT includes understanding/self/steadfastness/highest refuge, knowledge-cleared faults and NO-RETURN state as freedom from rebirth. ALL FIVE equal-vision examples learned-HUMBLE BRAHMIN/COW/ELEPHANT/DOG/DOG-COOKER retain literal cooking and explicit LOW/IMPURE position within presupposed hierarchy without sanitising. Brahman FAULTLESS AND EQUAL gives rebirth overcome HERE DURING EMBODIED LIFE; clear steady knower neither exults at pleasant nor shakes at unpleasant, stable wisdom from Chapter 2 applied to changing experience.",
         "5.21–5.29 retain nonattachment to external contacts, self-happiness and yoga-union BRAHMAN yielding ENDURING/IMPERISHABLE happiness versus contact pleasures beginning/ending and SOURCES OF SUFFERING that discerning persons DO NOT ENJOY. Desire/anger surge withstood HERE BEFORE BODY LEFT AT DEATH, happy disciplined yogin. ALL THREE INWARD HAPPINESS/DELIGHT/LIGHT retained; Meaning says ESTABLISHED IN BRAHMAN while Explanation says BECOMING BRAHMAN, both lead to brahma-nirvana/liberation in Brahman. Seers’ faults DIMINISHED, divided doubts CUT, selves governed and DELIGHT IN WELFARE OF ALL BEINGS give active ethical dimension and loka-samgraha link to Chapter 3. Striving renunciants freed of desire/anger, controlled mind/self-knowledge with liberation NEAR ON EVERY SIDE. External contacts kept OUTSIDE, gaze BETWEEN EYEBROWS, prana/apana movements balanced WITHIN NOSTRILS, sentence completes in 5.28 with ALL senses/mind/understanding governed, liberation aim and desire/fear/anger removed, ALWAYS FREE. Krishna personally BOTH RECIPIENT AND ENJOYER of sacrifices/austerities, GREAT LORD OF ALL WORLDS and FRIEND OF ALL BEINGS yields PEACE and prepares devotion in Chapter 6 meditation.",
-        "Both complete Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, local transcription corrections, displayed Devanagari/generated IAST restored to Nepali Source 1, no modern UPSTREAM translation/commentary import, original named Unlicense. Telang 1882 volume VIII Chapter V public-domain sequence/terminology comparison and original English writing translated into Nepali rather than reproduced Telang. All three URLs, all citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Corrections applied and full raw fingerprints bound; source commit and verification remain."
+        "Both complete Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, local transcription corrections, displayed Devanagari/generated IAST restored to Nepali Source 1, no modern UPSTREAM translation/commentary import, original named Unlicense. Telang 1882 volume VIII Chapter V public-domain sequence/terminology comparison and original English writing translated into Nepali rather than reproduced Telang. All three URLs, all citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Corrections applied and full raw fingerprints bound; source committed and current website verification passed."
       ]
     },
     {
@@ -9503,7 +9503,7 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "45f39990caac3ef905213c1f1fd6f07f654779d9",
+      "sourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46",
       "method": "Isolated complete committed-source archive with all174 application fingerprints matched and no working input overlays. Full normal production lifecycle, including metadata fetches, image optimization, content generation, Angular and share previews in all35 editions.",
       "applicationSourceFilesMatched": 174,
       "applicationSourceSha256": {
@@ -9690,32 +9690,32 @@
         "share preview routes"
       ],
       "warnings": "Existing Angular bundle/style budget warnings, including the independent scripture-card stylesheet.",
-      "applicationCommitMatchingCapturedFiles": "45f39990caac3ef905213c1f1fd6f07f654779d9",
+      "applicationCommitMatchingCapturedFiles": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46",
       "attempts": [
         {
           "result": "passed",
           "command": "npm run build",
-          "log": "build-382-network.log"
+          "log": "build-383-network.log"
         }
       ],
-      "commentarySourceCommit": "45f39990caac3ef905213c1f1fd6f07f654779d9"
+      "commentarySourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46"
     },
     "unitTests": {
       "command": "npm test",
       "result": "passed",
       "tests": 305,
       "failures": 0,
-      "sourceCommit": "45f39990caac3ef905213c1f1fd6f07f654779d9",
+      "sourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46",
       "regressionCoverage": "Existing scripture social-preview localization test includes Hebrew, he_IL, RTL, release discovery, translated metadata and reciprocal alternates."
     },
     "generatedAssetComparison": {
-      "sourceCommit": "45f39990caac3ef905213c1f1fd6f07f654779d9",
+      "sourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46",
       "manuscriptsChecked": 612,
       "versePairsChecked": 23834,
       "missing": [],
       "originalVerses": 701,
       "published": 630,
-      "reviewedFingerprints": 382,
+      "reviewedFingerprints": 383,
       "applicationFiles": 174,
       "editions": 35,
       "packages": 2,
@@ -9729,15 +9729,15 @@
       "chapterCases": 1260,
       "verseIdentifiers": 49070,
       "verseLookups": 1260,
-      "searches": 7684,
+      "searches": 7800,
       "hebrewFullBlockSearches": 2804,
       "japaneseFullBlockSearches": 2804,
-      "nepaliFullBlockSearches": 816,
+      "nepaliFullBlockSearches": 932,
       "available": 1260,
       "withheld": 0,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual TypeScript scripture/search services and production web assets in all35 editions and normal/dev modes. Every complete Meaning and Explanation across all701 Japanese and all701 Hebrew verse pairs, plus all204 Nepali Chapter 1–4 pairs, searched separately in normal and dev modes. All18 chapters available in every edition without commentary fallback. Offline assets excluded."
+      "method": "Actual TypeScript scripture/search services and production web assets in all35 editions and normal/dev modes. Every complete Meaning and Explanation across all701 Japanese and all701 Hebrew verse pairs, plus all233 Nepali Chapter 1–5 pairs, searched separately in normal and dev modes. All18 chapters available in every edition without commentary fallback. Offline assets excluded."
     },
     "offlineZip": {
       "result": "not run",
@@ -9750,7 +9750,7 @@
       "originalSanskritChanged": false
     },
     "buildDiffAudit": {
-      "method": "All174 application fingerprints and all630 published Gita payloads matched the verified snapshot. Existing Nepali4 payloads matched previous verified hashes or new expected bytes before copying. Copied the Nepali4 JSON file and refreshed only social metadata/title blocks in existing Gita preview HTML. Shared index, app bundles and all other commentary payloads preserved.",
+      "method": "All174 application fingerprints and all630 published Gita payloads matched the verified snapshot. Existing Nepali5 payloads matched previous verified hashes or new expected bytes before copying. Copied the Nepali5 JSON file and refreshed only social metadata/title blocks in existing Gita preview HTML. Shared index, app bundles and all other commentary payloads preserved.",
       "copiedCommentaryFiles": 1,
       "copiedGeneratedFiles": 1,
       "publishedPayloadSha256": {
@@ -9914,7 +9914,7 @@
         "dist/hello-world/browser/assets/generated/or/scripture-commentary/bhagavad-gita/5.json": "d240f3f47e989c8adc8c5ddc55cd74d800e6448efba8467a2119194925c9ed2f",
         "dist/hello-world/browser/assets/generated/si/scripture-commentary/bhagavad-gita/5.json": "e94d861be88d036e36ff2f72f8dfbeac74d93a68905190cdef716fe5fb75cfdd",
         "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/5.json": "7ec5c14711afdead63143c57c8f6d8678b68b10c93fb01102686600286a9fe50",
-        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/5.json": "b1441ca0ba590ec967ed844ac93c9d46e58a270993190b2a74d845030a33fdce",
+        "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/5.json": "b66a7ef7dde89a60d92930b7c167e981cba56881b7b8417c77f6ab496afab015",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/5.json": "16825d4013ba76c6c489448b4d95d966f58ffb73791f4b7af5adb33de5732f76",
         "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/5.json": "9ad019ad8bb9b26462c4550a0c48ba8bc8ab13b2d79858d6b2873d256ce41e88",
         "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/5.json": "ea1dd2e604c521e7a9e20ce4d3610b318839852591e228f9c3ea2103c65152a3",
@@ -10388,7 +10388,7 @@
       "generatedWorkingScriptureIndexSha256": "7f124937406a022062b35b8ac0d6fe8c6abeacf4678cb7c3def4f80f94172b1c",
       "snapshotScriptureIndexSha256": "8eeb789e051e34bfc1d0a3563c4063066e30cfa55e5fb525973266fa77a50bb5",
       "sharedIndexPreserved": true,
-      "verifiedAssetSourceCommit": "45f39990caac3ef905213c1f1fd6f07f654779d9",
+      "verifiedAssetSourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46",
       "rootPublishedPayloadsMatchVerifiedSnapshot": true,
       "refreshedSocialPreviewPages": 1
     },
@@ -10398,9 +10398,9 @@
       "language": "ne",
       "results": [
         {
-          "chapter": 4,
+          "chapter": 5,
           "status": 200,
-          "versePairs": 42,
+          "versePairs": 29,
           "completePayloadMatched": true
         }
       ],
@@ -10412,7 +10412,7 @@
     },
     "socialPreviewComparison": {
       "passed": true,
-      "sourceCommit": "45f39990caac3ef905213c1f1fd6f07f654779d9",
+      "sourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46",
       "pagesChecked": 665,
       "chapterPagesChecked": 630,
       "bookPagesChecked": 35,
@@ -10813,7 +10813,7 @@
         "dist/hello-world/browser/ne/scriptures/bhagavad-gita/2/index.html": "1f5e4f28e601be22873d9fe99db1619d94837245b60a62b3c63dde7f33289910",
         "dist/hello-world/browser/ne/scriptures/bhagavad-gita/3/index.html": "7ad7867dc9d105ad4fa4c38e71051f590a810469f352f81d31acfa5964301e8c",
         "dist/hello-world/browser/ne/scriptures/bhagavad-gita/4/index.html": "3ae639eeae8acf68ff3d5bbded5bf04660412d92c60d426b9040ec040b7ae1a3",
-        "dist/hello-world/browser/ne/scriptures/bhagavad-gita/5/index.html": "47bdfbbc8dbbe4fc2f35bf5d7f0e8e31f41cb0a532d8542bb6d1cdf92252fc89",
+        "dist/hello-world/browser/ne/scriptures/bhagavad-gita/5/index.html": "4f23c88878f0b1d33abd2f52742b6d67e73427188c36c86d23b6315aa91f4742",
         "dist/hello-world/browser/ne/scriptures/bhagavad-gita/6/index.html": "b29ac237e855bf001dc9e66cd20de46bef007c0e68d49b7bf5bffbc44820f7ae",
         "dist/hello-world/browser/ne/scriptures/bhagavad-gita/7/index.html": "9f854664d26c2a0b4d5a248738c4c4c5c39bfb3d1edf0b94298b95195f311a86",
         "dist/hello-world/browser/ne/scriptures/bhagavad-gita/8/index.html": "9d968c8cd88d5bb4c5c086e1b11cf681817ef81425c58bf04d28ade296fd5d0e",
@@ -11095,7 +11095,7 @@
         "dist/hello-world/browser/he/scriptures/bhagavad-gita/18/index.html": "19edf4402c53d4df809b33743172274be494e968db866668f05932c79a156071"
       },
       "result": "passed",
-      "finding": "All630 chapter and35 book previews, canonical URLs, reciprocal35-edition alternates, locale/direction, image bytes and existing local script/style references checked against the verified build. Only Nepali Chapter 4 metadata required refreshing at this checkpoint. Hebrew remains included through the existing completeness gate. Existing app frames preserved."
+      "finding": "All630 chapter and35 book previews, canonical URLs, reciprocal35-edition alternates, locale/direction, image bytes and existing local script/style references checked against the verified build. Only Nepali Chapter 5 metadata required refreshing at this checkpoint. Hebrew remains included through the existing completeness gate. Existing app frames preserved."
     }
   },
   "completion": {
@@ -11104,7 +11104,7 @@
     "reviewedVersePairs": 14954,
     "remainingVersePairs": 8880
   },
-  "validationStatus": "Nepali Chapter 5 fully compared and corrected: all 29 complete Meaning/Explanation pairs, metadata, introduction and both Sources. Semantic review covers 383/612 manuscripts and 14,954/23,834 verse pairs; 229 manuscripts and 8,880 pairs remain across 13 unfinished editions. This source batch awaits verification after its commit. Existing checks retain the previous 382-manuscript boundary at 45f39990ca, including Nepali Chapters 1–4 and all Japanese/Hebrew chapters. Twenty-one complete translation editions remain reviewed. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity. Next is full Nepali Chapter 6 comparison.",
+  "validationStatus": "Nepali5 source committed first atfdd6e19029 before verification. Passed305 tests, translation checks, full production website build in35 editions, all612-manuscript structural audit,630 published Gita payload comparisons,7800 actual web searches including932 complete Nepali Chapter 1–5 paragraph searches plus2804 Japanese and2804 Hebrew paragraph searches acrosseveryMeaning AND Explanation inall18 chapters ofboth editions, unchanged701 original Sanskrit/IAST verses and full local HTTP equality. All383 semantic comparison fingerprints match, covering14954/23834 verse pairs;229 manuscripts and8880 pairs remain across13 editions. All630 chapter and35 book social previews audited, refreshing onlyNepali5 metadata and preserving existing app frames/bundles.21 of34 translation editions remain fully reviewed, includingall18 Japanese andall18 Hebrew chapters. Nepali5 nowwebsite-verified; next is full Nepali6 comparison. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -11419,7 +11419,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/ne-05.json",
       "queueFileAvailable": true,
-      "nextAction": "Complete comparison and corrections applied; commit source then run fresh verification."
+      "nextAction": "Comparison and corrections complete; source committed and current website/generated/search/local HTTP/social-preview checks passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46"
     }
   ],
   "hebrewEdition": {

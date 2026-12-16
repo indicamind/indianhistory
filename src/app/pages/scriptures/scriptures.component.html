@@ -1,7 +1,7 @@
 @if (loading()) { <p class="status" role="status">{{ locale.translate('Loading text…') }}</p> }
 @else if (failed()) { <div class="card status"><p>{{ locale.translate('The text could not be loaded. Please try again.') }}</p><a routerLink="/scriptures">{{ locale.translate('Indian Scriptures') }}</a></div> }
 @else if (notFound()) { <div class="card status"><h1>{{ locale.translate('Text not found') }}</h1><a routerLink="/scriptures">{{ locale.translate('Indian Scriptures') }}</a></div> }
-@else if (!book() && !vedaHub() && !vedasOverview() && !ramayanaOverview()) {
+@else if (!book() && !vedaHub() && !vedasOverview() && !ramayanaOverview() && !upanishadsOverview() && !puranasOverview()) {
   <header class="library-hero"><p class="eyebrow">{{ locale.translate('Read the texts') }}</p><h1>{{ locale.translate('Indian Scriptures') }}</h1><p>{{ locale.translate('Scriptures, philosophy and other Indian classics, read on this website.') }}</p></header>
   <app-associated-books class="scripture-recommendation" [books]="gitaBooks" headingId="library-gita-book-title" />
   <nav class="progress-filters" [attr.aria-label]="locale.translate('Reading status')">
@@ -15,7 +15,7 @@
   }
   @for (group of groupedBooks(); track group.category) {
     <section class="scripture-category-section" [attr.aria-labelledby]="'scripture-category-' + $index">
-      <h2 class="scripture-category-heading" [id]="'scripture-category-' + $index">{{ locale.translate(group.category) }} ({{ group.books.length + (group.includeVedas ? 1 : 0) + (group.includeRamayana ? 1 : 0) }})</h2>
+      <h2 class="scripture-category-heading" [id]="'scripture-category-' + $index">{{ locale.translate(group.category) }} ({{ group.books.length + (group.includeVedas ? 1 : 0) + (group.includeRamayana ? 1 : 0) + (group.includeUpanishads ? 1 : 0) + (group.includePuranas ? 1 : 0) }})</h2>
       <div class="library-grid">@for (item of group.books; track item.slug) {
         <a class="scripture-book" [routerLink]="['/scriptures',item.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
           @if (item.shareImage) {
@@ -82,9 +82,165 @@
             <span class="read-link">{{ locale.translate('Explore corpus') }} →</span>
           </div>
         </a>
+      }
+      @if (group.includeUpanishads) {
+        <a class="scripture-book" routerLink="/scriptures/upanishads" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
+          <div class="book-cover book-cover-image">
+            <picture>
+              <source srcset="assets/media/images/vedic-upanishad.webp" type="image/webp">
+              <img src="assets/media/images/vedic-upanishad.jpg" width="1200" height="675" [alt]="locale.translate('Upanishads')">
+            </picture>
+          </div>
+          <div>
+            <p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} texts',{count:allUpanishadBooks().length}) }}</p>
+            <h2>{{ locale.translate('Upanishads') }}</h2>
+            <p>{{ locale.translate('Principal and Muktika Upanishads on Brahman, Ātman, Yoga, and liberation.') }}</p>
+            @if (upanishadsProgress(); as upaPos) {
+              <div class="book-progress">
+                <span><bdi>{{ upaPos.startedBooks.toLocaleString(locale.language) }}</bdi>/<bdi>{{ upaPos.totalBooks.toLocaleString(locale.language) }}</bdi> {{ locale.translate('Started') }} · <bdi>{{ upaPos.completedVerses.toLocaleString(locale.language) }}</bdi>/<bdi>{{ upaPos.totalVerses.toLocaleString(locale.language) }}</bdi> ({{ upaPos.percentLabel }}%)</span>
+                <progress [value]="upaPos.completedVerses" [max]="upaPos.totalVerses" [attr.aria-label]="locale.translate('Upanishads') + ' ' + upaPos.percentLabel + '%'"></progress>
+              </div>
+            }
+            <span class="read-link">{{ locale.translate('Explore corpus') }} →</span>
+          </div>
+        </a>
+      }
+      @if (group.includePuranas) {
+        <a class="scripture-book" routerLink="/scriptures/puranas" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
+          <div class="book-cover book-cover-image">
+            <picture>
+              <source srcset="assets/media/images/vedic-samhita.webp" type="image/webp">
+              <img src="assets/media/images/vedic-samhita.jpg" width="1200" height="675" [alt]="locale.translate('Puranas')">
+            </picture>
+          </div>
+          <div>
+            <p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} texts',{count:allPuranaBooks().length}) }}</p>
+            <h2>{{ locale.translate('Puranas') }}</h2>
+            <p>{{ locale.translate('The Mahāpurāṇas and major Upapurāṇas on cosmology, lineages, and devotion.') }}</p>
+            @if (puranasProgress(); as purPos) {
+              <div class="book-progress">
+                <span><bdi>{{ purPos.startedBooks.toLocaleString(locale.language) }}</bdi>/<bdi>{{ purPos.totalBooks.toLocaleString(locale.language) }}</bdi> {{ locale.translate('Started') }} · <bdi>{{ purPos.completedVerses.toLocaleString(locale.language) }}</bdi>/<bdi>{{ purPos.totalVerses.toLocaleString(locale.language) }}</bdi> ({{ purPos.percentLabel }}%)</span>
+                <progress [value]="purPos.completedVerses" [max]="purPos.totalVerses" [attr.aria-label]="locale.translate('Puranas') + ' ' + purPos.percentLabel + '%'"></progress>
+              </div>
+            }
+            <span class="read-link">{{ locale.translate('Explore corpus') }} →</span>
+          </div>
+        </a>
       }</div>
     </section>
   }
+}
+@else if (upanishadsOverview() && !book() && !vedaHub() && !vedasOverview() && !ramayanaOverview()) {
+  <a class="back-link" routerLink="/scriptures" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Indian Scriptures') }}</a>
+  <figure class="gita-illustration">
+    <picture>
+      <source srcset="assets/media/images/vedic-upanishad.webp" type="image/webp">
+      <img src="assets/media/images/vedic-upanishad.jpg" width="1200" height="675" [alt]="locale.translate('Upanishads')" fetchpriority="high">
+    </picture>
+    <figcaption>{{ locale.translate('AI-generated illustration · OpenAI') }}</figcaption>
+  </figure>
+  <header class="text-hero">
+    <p class="eyebrow">{{ locale.translate('Religious / Spiritual') }} · {{ locale.format('{count} texts',{count:allUpanishadBooks().length}) }}</p>
+    <h1>{{ locale.translate('Upanishads') }}</h1>
+    <p>{{ locale.translate('Principal and Muktika Upanishads on Brahman, Ātman, Yoga, and liberation.') }}</p>
+    @if (upanishadsProgress(); as upaPos) {
+      <div class="book-progress hub-progress">
+        <span><bdi>{{ upaPos.startedBooks.toLocaleString(locale.language) }}</bdi>/<bdi>{{ upaPos.totalBooks.toLocaleString(locale.language) }}</bdi> {{ locale.translate('Started') }} · <bdi>{{ upaPos.completedVerses.toLocaleString(locale.language) }}</bdi>/<bdi>{{ upaPos.totalVerses.toLocaleString(locale.language) }}</bdi> ({{ upaPos.percentLabel }}%)</span>
+        <progress [value]="upaPos.completedVerses" [max]="upaPos.totalVerses" [attr.aria-label]="locale.translate('Upanishads') + ' ' + upaPos.percentLabel + '%'"></progress>
+      </div>
+    }
+  </header>
+  <nav class="progress-filters" [attr.aria-label]="locale.translate('Reading status')">
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='all'" [attr.aria-pressed]="progressFilter()==='all'" (click)="progressFilter.set('all')">{{ locale.translate('All') }} ({{ progressCount('all') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='started'" [attr.aria-pressed]="progressFilter()==='started'" (click)="progressFilter.set('started')">{{ locale.translate('Started') }} ({{ progressCount('started') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='not-started'" [attr.aria-pressed]="progressFilter()==='not-started'" (click)="progressFilter.set('not-started')">{{ locale.translate('Not started') }} ({{ progressCount('not-started') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='completed'" [attr.aria-pressed]="progressFilter()==='completed'" (click)="progressFilter.set('completed')">{{ locale.translate('Completed') }} ({{ progressCount('completed') }})</button>
+  </nav>
+  @if (!filteredUpanishadBooks().length) {
+    <p class="preparation-note">{{ locale.translate('No scriptures match this filter.') }}</p>
+  }
+  <div class="library-grid">@for (item of filteredUpanishadBooks(); track item.slug) {
+    <a class="scripture-book" [routerLink]="['/scriptures',item.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
+      @if (item.shareImage) {
+        <div class="book-cover book-cover-image">
+          <picture>
+            <source [srcset]="item.shareImage.replace('.jpg', '.webp')" type="image/webp">
+            <img [src]="item.shareImage" width="1200" height="675" [alt]="locale.translate(item.imageAlt || item.name)">
+          </picture>
+        </div>
+      } @else {
+        <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
+      }
+      <div>
+        <p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:item.chapters.length}) }}@if (item.shakha) { · {{ item.shakha }} }</p>
+        <h2>{{ item.name }}</h2>
+        <p>{{ item.shortDescription }}</p>
+        @if (savedProgress(item); as pos) {
+          <div class="book-progress">
+            <span>{{ locale.format('Chapter {number}',{number:pos.chapter}) }} · {{ locale.translate('Verse') }} <bdi>{{ pos.verse.toLocaleString(locale.language) }}</bdi> ({{ pos.percent }}%)</span>
+            <progress [value]="pos.completedVerses" [max]="pos.totalVerses" [attr.aria-label]="locale.format('Chapter {number}',{number:pos.chapter}) + ' · ' + locale.translate('Verse') + ' ' + pos.verse"></progress>
+          </div>
+        }
+        <span class="read-link">{{ locale.translate('Start reading') }} →</span>
+      </div>
+    </a>
+  }</div>
+}
+@else if (puranasOverview() && !book() && !vedaHub() && !vedasOverview() && !ramayanaOverview() && !upanishadsOverview()) {
+  <a class="back-link" routerLink="/scriptures" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Indian Scriptures') }}</a>
+  <figure class="gita-illustration">
+    <picture>
+      <source srcset="assets/media/images/vedic-samhita.webp" type="image/webp">
+      <img src="assets/media/images/vedic-samhita.jpg" width="1200" height="675" [alt]="locale.translate('Puranas')" fetchpriority="high">
+    </picture>
+    <figcaption>{{ locale.translate('AI-generated illustration · OpenAI') }}</figcaption>
+  </figure>
+  <header class="text-hero">
+    <p class="eyebrow">{{ locale.translate('Religious / Spiritual') }} · {{ locale.format('{count} texts',{count:allPuranaBooks().length}) }}</p>
+    <h1>{{ locale.translate('Puranas') }}</h1>
+    <p>{{ locale.translate('The Mahāpurāṇas and major Upapurāṇas on cosmology, lineages, and devotion.') }}</p>
+    @if (puranasProgress(); as purPos) {
+      <div class="book-progress hub-progress">
+        <span><bdi>{{ purPos.startedBooks.toLocaleString(locale.language) }}</bdi>/<bdi>{{ purPos.totalBooks.toLocaleString(locale.language) }}</bdi> {{ locale.translate('Started') }} · <bdi>{{ purPos.completedVerses.toLocaleString(locale.language) }}</bdi>/<bdi>{{ purPos.totalVerses.toLocaleString(locale.language) }}</bdi> ({{ purPos.percentLabel }}%)</span>
+        <progress [value]="purPos.completedVerses" [max]="purPos.totalVerses" [attr.aria-label]="locale.translate('Puranas') + ' ' + purPos.percentLabel + '%'"></progress>
+      </div>
+    }
+  </header>
+  <nav class="progress-filters" [attr.aria-label]="locale.translate('Reading status')">
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='all'" [attr.aria-pressed]="progressFilter()==='all'" (click)="progressFilter.set('all')">{{ locale.translate('All') }} ({{ progressCount('all') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='started'" [attr.aria-pressed]="progressFilter()==='started'" (click)="progressFilter.set('started')">{{ locale.translate('Started') }} ({{ progressCount('started') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='not-started'" [attr.aria-pressed]="progressFilter()==='not-started'" (click)="progressFilter.set('not-started')">{{ locale.translate('Not started') }} ({{ progressCount('not-started') }})</button>
+    <button type="button" class="filter-pill" [class.active]="progressFilter()==='completed'" [attr.aria-pressed]="progressFilter()==='completed'" (click)="progressFilter.set('completed')">{{ locale.translate('Completed') }} ({{ progressCount('completed') }})</button>
+  </nav>
+  @if (!filteredPuranaBooks().length) {
+    <p class="preparation-note">{{ locale.translate('No scriptures match this filter.') }}</p>
+  }
+  <div class="library-grid">@for (item of filteredPuranaBooks(); track item.slug) {
+    <a class="scripture-book" [routerLink]="['/scriptures',item.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
+      @if (item.shareImage) {
+        <div class="book-cover book-cover-image">
+          <picture>
+            <source [srcset]="item.shareImage.replace('.jpg', '.webp')" type="image/webp">
+            <img [src]="item.shareImage" width="1200" height="675" [alt]="locale.translate(item.imageAlt || item.name)">
+          </picture>
+        </div>
+      } @else {
+        <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
+      }
+      <div>
+        <p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:item.chapters.length}) }}</p>
+        <h2>{{ item.name }}</h2>
+        <p>{{ item.shortDescription }}</p>
+        @if (savedProgress(item); as pos) {
+          <div class="book-progress">
+            <span>{{ locale.format('Chapter {number}',{number:pos.chapter}) }} · {{ locale.translate('Verse') }} <bdi>{{ pos.verse.toLocaleString(locale.language) }}</bdi> ({{ pos.percent }}%)</span>
+            <progress [value]="pos.completedVerses" [max]="pos.totalVerses" [attr.aria-label]="locale.format('Chapter {number}',{number:pos.chapter}) + ' · ' + locale.translate('Verse') + ' ' + pos.verse"></progress>
+          </div>
+        }
+        <span class="read-link">{{ locale.translate('Start reading') }} →</span>
+      </div>
+    </a>
+  }</div>
 }
 @else if (ramayanaOverview() && !book() && !vedaHub() && !vedasOverview()) {
   <a class="back-link" routerLink="/scriptures" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Indian Scriptures') }}</a>
@@ -117,7 +273,16 @@
   }
   <div class="library-grid">@for (item of filteredRamayanaBooks(); track item.slug) {
     <a class="scripture-book" [routerLink]="['/scriptures',item.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
-      <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
+      @if (item.shareImage) {
+        <div class="book-cover book-cover-image">
+          <picture>
+            <source [srcset]="item.shareImage.replace('.jpg', '.webp')" type="image/webp">
+            <img [src]="item.shareImage" width="1200" height="675" [alt]="locale.translate(item.imageAlt || item.name)">
+          </picture>
+        </div>
+      } @else {
+        <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
+      }
       <div>
         <p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:item.chapters.length}) }}</p>
         <h2>{{ item.name }}</h2>
@@ -165,7 +330,12 @@
   }
   <div class="library-grid">@for (hub of filteredVedaHubs(); track hub.id) {
     <a class="scripture-book" [routerLink]="['/scriptures','vedas',hub.id]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
-      <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ hub.originalTitle }}</strong><span>॥</span></div>
+      <div class="book-cover book-cover-image">
+        <picture>
+          <source [srcset]="hub.shareImage.replace('.jpg', '.webp')" type="image/webp">
+          <img [src]="hub.shareImage" width="1200" height="675" [alt]="locale.translate(hub.name)">
+        </picture>
+      </div>
       <div>
         <p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} texts',{count:booksForVeda(hub.id).length}) }}</p>
         <h2>{{ locale.translate(hub.name) }}</h2>
@@ -184,6 +354,13 @@
 }
 @else if (vedaHub() && !book()) {
   <a class="back-link" routerLink="/scriptures/vedas" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Vedas') }}</a>
+  <figure class="gita-illustration">
+    <picture>
+      <source [srcset]="vedaHub()!.shareImage.replace('.jpg', '.webp')" type="image/webp">
+      <img [src]="vedaHub()!.shareImage" width="1200" height="675" [alt]="locale.translate(vedaHub()!.name)" fetchpriority="high">
+    </picture>
+    <figcaption>{{ locale.translate('AI-generated illustration · OpenAI') }}</figcaption>
+  </figure>
   <header class="text-hero">
     <p class="eyebrow">{{ locale.translate('Vedas') }} · {{ locale.format('{count} texts',{count:booksForVeda(vedaHub()!.id).length}) }}</p>
     <h1>{{ locale.translate(vedaHub()!.name) }}</h1>
@@ -218,7 +395,16 @@
       </div>
       <div class="library-grid">@for (item of group.books; track item.slug) {
         <a class="scripture-book" [routerLink]="['/scriptures',item.slug]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">
-          <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
+          @if (item.shareImage) {
+            <div class="book-cover book-cover-image">
+              <picture>
+                <source [srcset]="item.shareImage.replace('.jpg', '.webp')" type="image/webp">
+                <img [src]="item.shareImage" width="1200" height="675" [alt]="locale.translate(item.imageAlt || item.name)">
+              </picture>
+            </div>
+          } @else {
+            <div class="book-cover notranslate" translate="no" aria-hidden="true"><span>॥</span><strong lang="sa" dir="ltr">{{ item.originalTitle }}</strong><span>॥</span></div>
+          }
           <div>
             <p class="eyebrow">{{ locale.translate('Sanskrit') }} · {{ locale.format('{count} chapters',{count:item.chapters.length}) }}@if (item.shakha) { · {{ item.shakha }} }</p>
             <h2>{{ item.name }}</h2>
@@ -241,6 +427,10 @@
     <a class="back-link" [routerLink]="['/scriptures','vedas',book()!.veda]" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate(vedaHubName(book()!.veda!)) }}</a>
   } @else if (book()!.collection === 'ramayana') {
     <a class="back-link" routerLink="/scriptures/ramayana" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Ramayana') }}</a>
+  } @else if (book()!.collection === 'upanishads') {
+    <a class="back-link" routerLink="/scriptures/upanishads" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Upanishads') }}</a>
+  } @else if (book()!.collection === 'puranas') {
+    <a class="back-link" routerLink="/scriptures/puranas" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Puranas') }}</a>
   } @else {
     <a class="back-link" routerLink="/scriptures" [queryParams]="{lang:locale.language}" queryParamsHandling="merge">← {{ locale.translate('Indian Scriptures') }}</a>
   }

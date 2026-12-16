@@ -322,6 +322,21 @@ describe('Scripture verse navigation',()=>{
     expect(component.allRamayanaBooks().map(b=>b.slug)).toEqual(['valmiki-ramayana','ramcharitmanas']);
     expect(component.ramayanaProgress()).toEqual({completedVerses:50,totalVerses:200,percent:25,percentLabel:'25',startedBooks:1,completedBooks:0,totalBooks:2});
   });
+  it('groups Upanishads and Puranas under Religious / Spiritual and computes their progress',()=>{
+    const{component,saved}=setup();
+    const au={slug:'aitareya-upanishad',categories:['Vedas','Religious / Spiritual'],veda:'rigveda',vedicLayer:'Upaniṣad',verseCount:50,chapters:[{number:1,verseCount:50}]} as any;
+    const muk={slug:'muktikopanishat',categories:['Religious / Spiritual'],collection:'upanishads',verseCount:150,chapters:[{number:1,verseCount:150}]} as any;
+    const bp={slug:'brahma-purana',categories:['Religious / Spiritual'],collection:'puranas',verseCount:200,chapters:[{number:1,verseCount:200}]} as any;
+    component.books.set([au,muk,bp]);
+    saved.set('ih_scripture_progress:muktikopanishat',JSON.stringify({chapter:1,verse:50}));
+    saved.set('ih_scripture_progress:brahma-purana',JSON.stringify({chapter:1,verse:100}));
+    expect(component.groupedBooks().map(g=>[g.category,g.includeUpanishads,g.includePuranas])).toEqual([
+      ['Religious / Spiritual',true,true],
+    ]);
+    expect(component.allUpanishadBooks().map(b=>b.slug)).toEqual(['aitareya-upanishad','muktikopanishat']);
+    expect(component.upanishadsProgress()).toEqual({completedVerses:50,totalVerses:200,percent:25,percentLabel:'25',startedBooks:1,completedBooks:0,totalBooks:2});
+    expect(component.puranasProgress()).toEqual({completedVerses:100,totalVerses:200,percent:50,percentLabel:'50',startedBooks:1,completedBooks:0,totalBooks:1});
+  });
   it('auto-reads verses and stops when landing on an affiliate book card',()=>{
     const{component}=setup();
     component.book.set({slug:'bhagavad-gita',chapters:[{number:1,verseCount:30}]} as any);

@@ -11,7 +11,7 @@ export interface ScriptureChapterSummary { book: string; number: number; title: 
 export interface ScriptureBook {
   slug: string; name: string; shortDescription: string; originalTitle: string;
   categories?: readonly string[];
-  collection?: 'ramayana';
+  collection?: 'ramayana' | 'upanishads' | 'puranas';
   veda?: VedaId;
   vedicLayer?: VedicLayer;
   shakha?: string;

@@ -36,6 +36,8 @@ export class ScripturesComponent {
   readonly vedaHubs=VEDA_HUBS;
   readonly vedasOverview=signal(false);
   readonly ramayanaOverview=signal(false);
+  readonly upanishadsOverview=signal(false);
+  readonly puranasOverview=signal(false);
   readonly vedaHub=signal<VedaHub|null>(null);
   readonly categoryFilter=signal<string>('all');
   readonly availableCategories=computed(()=>{
@@ -68,11 +70,25 @@ export class ScripturesComponent {
     return this.allRamayanaBooks().filter(b=>filter==='all' || this.readingStatus(b)===filter);
   });
   readonly ramayanaProgress=computed(()=>this.aggregateProgress(this.allRamayanaBooks()));
+  readonly allUpanishadBooks=computed(()=>this.books().filter(b=>b.collection==='upanishads' || b.vedicLayer==='Upaniṣad'));
+  readonly filteredUpanishadBooks=computed(()=>{
+    const filter=this.progressFilter();
+    return this.allUpanishadBooks().filter(b=>filter==='all' || this.readingStatus(b)===filter);
+  });
+  readonly upanishadsProgress=computed(()=>this.aggregateProgress(this.allUpanishadBooks()));
+  readonly allPuranaBooks=computed(()=>this.books().filter(b=>b.collection==='puranas'));
+  readonly filteredPuranaBooks=computed(()=>{
+    const filter=this.progressFilter();
+    return this.allPuranaBooks().filter(b=>filter==='all' || this.readingStatus(b)===filter);
+  });
+  readonly puranasProgress=computed(()=>this.aggregateProgress(this.allPuranaBooks()));
   readonly groupedBooks=computed(()=>{
     const cat=this.categoryFilter();
     const filtered=this.filteredBooks();
     const hasVedas=this.filteredVedaHubs().length>0;
     const hasRamayana=this.filteredRamayanaBooks().length>0;
+    const hasUpanishads=this.filteredUpanishadBooks().length>0;
+    const hasPuranas=this.filteredPuranaBooks().length>0;
     const categories=cat==='all' ? this.availableCategories() : [cat];
     return categories
       .filter(category=>category!=='Vedas' && category!=='Upavedas' && category!=='Vedangas')
@@ -80,9 +96,11 @@ export class ScripturesComponent {
         category,
         includeVedas:category==='Religious / Spiritual' && hasVedas,
         includeRamayana:category==='Religious / Spiritual' && hasRamayana,
+        includeUpanishads:category==='Religious / Spiritual' && hasUpanishads,
+        includePuranas:category==='Religious / Spiritual' && hasPuranas,
         books:filtered.filter(b=>(b.categories??[]).includes(category)),
       }))
-      .filter(group=>group.books.length>0 || group.includeVedas || group.includeRamayana);
+      .filter(group=>group.books.length>0 || group.includeVedas || group.includeRamayana || group.includeUpanishads || group.includePuranas);
   });
   readonly allVedicBooks=computed(()=>this.books().filter(b=>!!b.veda));
   readonly vedasOverallProgress=computed(()=>this.aggregateProgress(this.allVedicBooks()));
@@ -132,7 +150,7 @@ export class ScripturesComponent {
   private restoring=false;
   private restoringHistory=false;
   constructor() {
-    this.route.paramMap.pipe(takeUntilDestroyed(this.destroy)).subscribe(params=>void this.load(params.get('slug'),params.get('chapter'),params.get('veda'),Boolean(this.route.snapshot?.data?.['vedasOverview']),Boolean(this.route.snapshot?.data?.['ramayanaOverview'])));
+    this.route.paramMap.pipe(takeUntilDestroyed(this.destroy)).subscribe(params=>void this.load(params.get('slug'),params.get('chapter'),params.get('veda'),Boolean(this.route.snapshot?.data?.['vedasOverview']),Boolean(this.route.snapshot?.data?.['ramayanaOverview']),Boolean(this.route.snapshot?.data?.['upanishadsOverview']),Boolean(this.route.snapshot?.data?.['puranasOverview'])));
     this.route.fragment.pipe(takeUntilDestroyed(this.destroy)).subscribe(fragment=>{this.fragment=fragment;this.scrollToFragment();});
     this.router.events.pipe(takeUntilDestroyed(this.destroy)).subscribe(event=>{
       if(event instanceof NavigationStart)this.restoringHistory=event.navigationTrigger!=='imperative';
@@ -144,7 +162,7 @@ export class ScripturesComponent {
       if(this.scrollFrame!==null)this.document.defaultView?.cancelAnimationFrame(this.scrollFrame);
     });
   }
-  private async load(slug: string|null, chapterValue: string|null, vedaValue: string|null=null, vedasOverview=false, ramayanaOverview=false): Promise<void> {
+  private async load(slug: string|null, chapterValue: string|null, vedaValue: string|null=null, vedasOverview=false, ramayanaOverview=false, upanishadsOverview=false, puranasOverview=false): Promise<void> {
     const version=++this.generation;
     const firstLoad=this.initialLoad;
     this.initialLoad=false;
@@ -153,7 +171,7 @@ export class ScripturesComponent {
     this.restoring=false;
     this.clearAutoPlayTimer();
     if(!chapterValue)this.autoPlaying.set(false);
-    this.loading.set(true);this.failed.set(false);this.notFound.set(false);this.chapter.set(null);this.book.set(null);this.vedaHub.set(null);this.vedasOverview.set(false);this.ramayanaOverview.set(false);this.activeVerse.set(1);this.swipe=null;this.focusAnchor=null;this.setMatches(null);
+    this.loading.set(true);this.failed.set(false);this.notFound.set(false);this.chapter.set(null);this.book.set(null);this.vedaHub.set(null);this.vedasOverview.set(false);this.ramayanaOverview.set(false);this.upanishadsOverview.set(false);this.puranasOverview.set(false);this.activeVerse.set(1);this.swipe=null;this.focusAnchor=null;this.setMatches(null);
     try {
       const books=await this.service.getBooks();if(version!==this.generation)return;this.books.set(books);
       if(vedasOverview){
@@ -162,6 +180,14 @@ export class ScripturesComponent {
       }
       if(ramayanaOverview){
         this.ramayanaOverview.set(true);
+        return;
+      }
+      if(upanishadsOverview){
+        this.upanishadsOverview.set(true);
+        return;
+      }
+      if(puranasOverview){
+        this.puranasOverview.set(true);
         return;
       }
       if(vedaValue){
@@ -459,7 +485,7 @@ export class ScripturesComponent {
   }
   progressCount(filter: 'all' | 'started' | 'not-started' | 'completed'): number {
     const hub = this.vedaHub();
-    const list = hub ? this.booksForVeda(hub.id) : this.vedasOverview() ? this.allVedicBooks() : this.ramayanaOverview() ? this.allRamayanaBooks() : this.books();
+    const list = hub ? this.booksForVeda(hub.id) : this.vedasOverview() ? this.allVedicBooks() : this.ramayanaOverview() ? this.allRamayanaBooks() : this.upanishadsOverview() ? this.allUpanishadBooks() : this.puranasOverview() ? this.allPuranaBooks() : this.books();
     return filter === 'all' ? list.length : list.filter(b => this.readingStatus(b) === filter).length;
   }
   categoryCount(category: string): number {

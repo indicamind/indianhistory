@@ -35,6 +35,8 @@ export const routes: Routes = [
   { path: 'scriptures/vedas', data: { vedasOverview: true }, loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'scriptures/vedas/:veda', loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'scriptures/ramayana', data: { ramayanaOverview: true }, loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
+  { path: 'scriptures/upanishads', data: { upanishadsOverview: true }, loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
+  { path: 'scriptures/puranas', data: { puranasOverview: true }, loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'scriptures/:slug', loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'scriptures/:slug/:chapter', loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'worldhistory/:eventSlug/:slug', component: ArticleDetailComponent, canActivate: [nestedWorldHistoryGuard] },

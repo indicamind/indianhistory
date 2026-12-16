@@ -15,6 +15,7 @@ import { WebpPipe } from '../../pipes/webp.pipe';
 import { WebpFallbackDirective } from '../../directives/webp-fallback.directive';
 import { RecommendedBook } from '../../models/book.model';
 import { SCRIPTURE_BOOK_VERSE_INTERVAL, gitaBooks, gitaBooksForSlot, scriptureBookPool } from '../../data/scripture-books';
+import { VEDA_HUBS, VEDIC_LAYERS, VEDIC_LAYER_PLURALS, VedaHub, VedaId, VedicLayer } from '../../data/vedas';
 @Component({selector:'app-scriptures',imports:[RouterLink,ScriptureControlsComponent,ScriptureSearchComponent,AssociatedBooksComponent,WebpPipe,WebpFallbackDirective],templateUrl:'./scriptures.component.html',styleUrl:'./scriptures.component.css'})
 export class ScripturesComponent {
   readonly gitaBooks=gitaBooks;
@@ -32,28 +33,71 @@ export class ScripturesComponent {
   readonly textDirection=this.document.documentElement.dir || 'ltr';
   readonly books=signal<ScriptureBook[]>([]);
   readonly progressFilter=signal<'all'|'started'|'not-started'|'completed'>('all');
+  readonly vedaHubs=VEDA_HUBS;
+  readonly vedasOverview=signal(false);
+  readonly ramayanaOverview=signal(false);
+  readonly vedaHub=signal<VedaHub|null>(null);
   readonly categoryFilter=signal<string>('all');
   readonly availableCategories=computed(()=>{
-    const order=['Religious / Spiritual','Mathematics','Astronomy'];
+    const order=['Religious / Spiritual','Vedas','Mathematics','Astronomy'];
     const found=[...new Set(this.books().flatMap(b=>b.categories??[]))];
     return [...order.filter(c=>found.includes(c)),...found.filter(c=>!order.includes(c))];
   });
+  readonly nonVedicBooks=computed(()=>this.books().filter(b=>!b.veda && !b.collection));
   readonly filteredBooks=computed(()=>{
     const filter=this.progressFilter();
     const cat=this.categoryFilter();
-    return this.books().filter(b=>{
+    return this.nonVedicBooks().filter(b=>{
       if(filter!=='all' && this.readingStatus(b)!==filter)return false;
       if(cat!=='all' && !(b.categories??[]).includes(cat))return false;
       return true;
     });
   });
+  readonly filteredVedaHubs=computed(()=>{
+    const filter=this.progressFilter();
+    return this.vedaHubs.filter(hub=>{
+      const hubBooks=this.booksForVeda(hub.id);
+      if(!hubBooks.length)return false;
+      if(filter==='all')return true;
+      return hubBooks.some(b=>this.readingStatus(b)===filter);
+    });
+  });
+  readonly allRamayanaBooks=computed(()=>this.books().filter(b=>b.collection==='ramayana'));
+  readonly filteredRamayanaBooks=computed(()=>{
+    const filter=this.progressFilter();
+    return this.allRamayanaBooks().filter(b=>filter==='all' || this.readingStatus(b)===filter);
+  });
+  readonly ramayanaProgress=computed(()=>this.aggregateProgress(this.allRamayanaBooks()));
   readonly groupedBooks=computed(()=>{
     const cat=this.categoryFilter();
     const filtered=this.filteredBooks();
+    const hasVedas=this.filteredVedaHubs().length>0;
+    const hasRamayana=this.filteredRamayanaBooks().length>0;
     const categories=cat==='all' ? this.availableCategories() : [cat];
     return categories
-      .map(category=>({category,books:filtered.filter(b=>(b.categories??[]).includes(category))}))
-      .filter(group=>group.books.length>0);
+      .filter(category=>category!=='Vedas' && category!=='Upavedas' && category!=='Vedangas')
+      .map(category=>({
+        category,
+        includeVedas:category==='Religious / Spiritual' && hasVedas,
+        includeRamayana:category==='Religious / Spiritual' && hasRamayana,
+        books:filtered.filter(b=>(b.categories??[]).includes(category)),
+      }))
+      .filter(group=>group.books.length>0 || group.includeVedas || group.includeRamayana);
+  });
+  readonly allVedicBooks=computed(()=>this.books().filter(b=>!!b.veda));
+  readonly vedasOverallProgress=computed(()=>this.aggregateProgress(this.allVedicBooks()));
+  readonly vedaLayerGroups=computed(()=>{
+    const hub=this.vedaHub();
+    if(!hub)return [];
+    const filter=this.progressFilter();
+    const hubBooks=this.booksForVeda(hub.id).filter(b=>filter==='all' || this.readingStatus(b)===filter);
+    return VEDIC_LAYERS
+      .map((layer: VedicLayer)=>({
+        layer,
+        label: VEDIC_LAYER_PLURALS[layer],
+        books: hubBooks.filter(b=>b.vedicLayer===layer),
+      }))
+      .filter(g=>g.books.length>0);
   });
   readonly book=signal<ScriptureBook|null>(null);
   readonly chapter=signal<ScriptureChapter|null>(null);
@@ -67,6 +111,11 @@ export class ScripturesComponent {
   readonly notFound=signal(false);
   readonly activeVerse=signal(1);
   readonly activeBookVerse=signal<number|null>(null);
+  readonly autoPlaying=signal(false);
+  readonly autoPlayTotalSeconds=15;
+  readonly autoPlayRemaining=signal(15);
+  readonly autoPlayCircumference=150.8;
+  private autoPlayTimer: ReturnType<typeof setInterval>|null=null;
   readonly search=viewChild(ScriptureSearchComponent);
   readonly searchQuery=signal('');
   private readonly verseFilter=signal<Set<string>|null>(null);
@@ -83,7 +132,7 @@ export class ScripturesComponent {
   private restoring=false;
   private restoringHistory=false;
   constructor() {
-    this.route.paramMap.pipe(takeUntilDestroyed(this.destroy)).subscribe(params=>void this.load(params.get('slug'),params.get('chapter')));
+    this.route.paramMap.pipe(takeUntilDestroyed(this.destroy)).subscribe(params=>void this.load(params.get('slug'),params.get('chapter'),params.get('veda'),Boolean(this.route.snapshot?.data?.['vedasOverview']),Boolean(this.route.snapshot?.data?.['ramayanaOverview'])));
     this.route.fragment.pipe(takeUntilDestroyed(this.destroy)).subscribe(fragment=>{this.fragment=fragment;this.scrollToFragment();});
     this.router.events.pipe(takeUntilDestroyed(this.destroy)).subscribe(event=>{
       if(event instanceof NavigationStart)this.restoringHistory=event.navigationTrigger!=='imperative';
@@ -91,19 +140,36 @@ export class ScripturesComponent {
     });
     this.destroy.onDestroy(()=>{
       this.generation++;
+      this.clearAutoPlayTimer();
       if(this.scrollFrame!==null)this.document.defaultView?.cancelAnimationFrame(this.scrollFrame);
     });
   }
-  private async load(slug: string|null, chapterValue: string|null): Promise<void> {
+  private async load(slug: string|null, chapterValue: string|null, vedaValue: string|null=null, vedasOverview=false, ramayanaOverview=false): Promise<void> {
     const version=++this.generation;
     const firstLoad=this.initialLoad;
     this.initialLoad=false;
     const navigation=this.document.defaultView?.performance?.getEntriesByType('navigation')[0] as PerformanceNavigationTiming|undefined;
     const reloading=firstLoad && !this.router.navigated && navigation?.type==='reload';
     this.restoring=false;
-    this.loading.set(true);this.failed.set(false);this.notFound.set(false);this.chapter.set(null);this.book.set(null);this.activeVerse.set(1);this.swipe=null;this.focusAnchor=null;this.setMatches(null);
+    this.clearAutoPlayTimer();
+    if(!chapterValue)this.autoPlaying.set(false);
+    this.loading.set(true);this.failed.set(false);this.notFound.set(false);this.chapter.set(null);this.book.set(null);this.vedaHub.set(null);this.vedasOverview.set(false);this.ramayanaOverview.set(false);this.activeVerse.set(1);this.swipe=null;this.focusAnchor=null;this.setMatches(null);
     try {
       const books=await this.service.getBooks();if(version!==this.generation)return;this.books.set(books);
+      if(vedasOverview){
+        this.vedasOverview.set(true);
+        return;
+      }
+      if(ramayanaOverview){
+        this.ramayanaOverview.set(true);
+        return;
+      }
+      if(vedaValue){
+        const hub=this.vedaHubs.find(v=>v.id===vedaValue)??null;
+        if(!hub){this.notFound.set(true);return;}
+        this.vedaHub.set(hub);
+        return;
+      }
       if(slug){const book=books.find(b=>b.slug===slug);if(!book){this.notFound.set(true);return;}this.book.set(book);
         if(book.slug!==this.lastCountedSlug){this.lastCountedSlug=book.slug;this.pageViews.record(book.slug);}
         const saved=this.progress.read(book);
@@ -121,7 +187,7 @@ export class ScripturesComponent {
         }}
       }
     } catch {if(version===this.generation)this.failed.set(true);}
-    finally {if(version===this.generation){this.loading.set(false);this.scrollToFragment();}}
+    finally {if(version===this.generation){this.loading.set(false);this.scrollToFragment();if(this.autoPlaying() && this.chapter())this.scheduleNextAutoPlay();}}
   }
   chapterFragment(number: number|undefined): string|undefined { return number===1?undefined:'reading-controls'; }
   selectChapter(value: string): void { if(this.book())void this.router.navigate(['/scriptures',this.book()!.slug,value],{fragment:this.chapterFragment(Number(value)),queryParams:{lang:this.locale.language},queryParamsHandling:'merge'}); }
@@ -183,10 +249,73 @@ export class ScripturesComponent {
       fragment:this.anchor(`${next.chapter}.${next.verse}`),queryParamsHandling:'preserve',replaceUrl:true,
     });
   }
+  autoPlayDashOffset(): number {
+    return this.autoPlayCircumference*(this.autoPlayRemaining()/this.autoPlayTotalSeconds);
+  }
+  toggleAutoPlay(): void {
+    if(this.autoPlaying())this.stopAutoPlay();
+    else {
+      if(this.activeBookVerse()!==null)return;
+      this.autoPlaying.set(true);
+      this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
+      this.scheduleNextAutoPlay();
+    }
+  }
+  stopAutoPlay(): void {
+    this.autoPlaying.set(false);
+    this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
+    this.clearAutoPlayTimer();
+  }
+  private clearAutoPlayTimer(): void {
+    if(this.autoPlayTimer!==null){
+      clearInterval(this.autoPlayTimer);
+      this.autoPlayTimer=null;
+    }
+  }
+  private scheduleNextAutoPlay(): void {
+    this.clearAutoPlayTimer();
+    if(!this.autoPlaying() || !this.chapter())return;
+    this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
+    this.autoPlayTimer=setInterval(()=>this.tickAutoPlay(),1000);
+  }
+  tickAutoPlay(): void {
+    if(!this.autoPlaying() || !this.chapter()){
+      this.clearAutoPlayTimer();
+      return;
+    }
+    const next=this.autoPlayRemaining()-1;
+    if(next>0){
+      this.autoPlayRemaining.set(next);
+      return;
+    }
+    this.advanceAutoPlay();
+  }
+  advanceAutoPlay(): void {
+    if(!this.autoPlaying() || !this.chapter())return;
+    if(this.activeBookVerse()!==null){
+      this.stopAutoPlay();
+      return;
+    }
+    const verse=this.activeVerse();
+    if(this.showBookAfterVerse(verse)){
+      this.navigateAdjacent(verse,1);
+      this.stopAutoPlay();
+      return;
+    }
+    const next=this.adjacentDestination(verse,1);
+    if(!next){
+      this.stopAutoPlay();
+      return;
+    }
+    this.navigateAdjacent(verse,1);
+    if(next.chapter===this.chapter()?.number)this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
+    else this.clearAutoPlayTimer();
+  }
   bookAnchor(verseNumber: number): string {
     return `scripture-book-${verseNumber}`;
   }
   private focusBookStop(verseNumber: number): void {
+    this.stopAutoPlay();
     this.activeBookVerse.set(verseNumber);
     this.activeVerse.set(verseNumber);
     const id=this.bookAnchor(verseNumber);
@@ -205,6 +334,7 @@ export class ScripturesComponent {
     const anchor=this.anchor(verse.id);
     this.activeVerse.set(number);
     this.rememberVerse(number);
+    if(this.autoPlaying())this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
     this.focusAnchor=anchor;
     if(this.fragment===anchor)this.scrollToFragment();
     else void this.router.navigate([],{relativeTo:this.route,fragment:anchor,queryParamsHandling:'preserve',replaceUrl:true});
@@ -265,6 +395,14 @@ export class ScripturesComponent {
     });
   }
   anchor(id: string): string { return 'verse-'+id.replace('.','-'); }
+  private formatPercent(completed: number, total: number): { percent: number; percentLabel: string } {
+    if (completed <= 0 || total <= 0) return { percent: 0, percentLabel: '0' };
+    const raw = (completed / total) * 100;
+    if (raw < 0.1) return { percent: 1, percentLabel: '<0.1' };
+    if (raw < 1) return { percent: 1, percentLabel: raw.toFixed(1) };
+    const rounded = Math.min(100, Math.round(raw));
+    return { percent: rounded, percentLabel: String(rounded) };
+  }
   savedProgress(book: ScriptureBook): { chapter: number; verse: number; completedVerses: number; totalVerses: number; percent: number } | undefined {
     const saved = this.progress.read(book);
     if (!saved) return undefined;
@@ -273,14 +411,55 @@ export class ScripturesComponent {
     const totalVerses = book.verseCount || 1;
     return { ...saved, completedVerses, totalVerses, percent: Math.round((completedVerses / totalVerses) * 100) };
   }
+  aggregateProgress(books: readonly ScriptureBook[]): { completedVerses: number; totalVerses: number; percent: number; percentLabel: string; startedBooks: number; completedBooks: number; totalBooks: number } {
+    let completedVerses = 0;
+    let totalVerses = 0;
+    let startedBooks = 0;
+    let completedBooks = 0;
+    for (const b of books) {
+      const total = b.verseCount || b.chapters.reduce((s, c) => s + c.verseCount, 0) || 1;
+      totalVerses += total;
+      const pos = this.savedProgress(b);
+      if (pos) {
+        completedVerses += Math.min(pos.completedVerses, total);
+        startedBooks++;
+        if (pos.completedVerses >= total) completedBooks++;
+      }
+    }
+    const { percent, percentLabel } = this.formatPercent(completedVerses, totalVerses);
+    return { completedVerses, totalVerses, percent, percentLabel, startedBooks, completedBooks, totalBooks: books.length };
+  }
+  vedaProgress(veda: VedaId) {
+    return this.aggregateProgress(this.booksForVeda(veda));
+  }
+  categoryProgress(category: string) {
+    return this.aggregateProgress(this.books().filter(b => (b.categories ?? []).includes(category) || (category === 'Religious / Spiritual' && !!b.veda)));
+  }
+  libraryProgress() {
+    return this.aggregateProgress(this.books());
+  }
+  chapterProgress(book: ScriptureBook, chapterNumber: number, verseCount: number): { completedVerses: number; totalVerses: number; percent: number; percentLabel: string } | undefined {
+    const saved = this.progress.read(book);
+    if (!saved || saved.chapter < chapterNumber) return undefined;
+    const totalVerses = verseCount || 1;
+    const completedVerses = saved.chapter > chapterNumber ? totalVerses : Math.min(saved.verse, totalVerses);
+    const { percent, percentLabel } = this.formatPercent(completedVerses, totalVerses);
+    return { completedVerses, totalVerses, percent, percentLabel };
+  }
   readingStatus(book: ScriptureBook): 'started' | 'not-started' | 'completed' {
     const pos = this.savedProgress(book);
     if (!pos) return 'not-started';
     return pos.completedVerses >= pos.totalVerses ? 'completed' : 'started';
   }
+  booksForVeda(veda: VedaId): ScriptureBook[] {
+    return this.books().filter(b => b.veda === veda);
+  }
+  vedaHubName(veda: VedaId): string {
+    return this.vedaHubs.find(v => v.id === veda)?.name ?? 'Vedas';
+  }
   progressCount(filter: 'all' | 'started' | 'not-started' | 'completed'): number {
-    const cat = this.categoryFilter();
-    const list = cat === 'all' ? this.books() : this.books().filter(b => (b.categories ?? []).includes(cat));
+    const hub = this.vedaHub();
+    const list = hub ? this.booksForVeda(hub.id) : this.vedasOverview() ? this.allVedicBooks() : this.ramayanaOverview() ? this.allRamayanaBooks() : this.books();
     return filter === 'all' ? list.length : list.filter(b => this.readingStatus(b) === filter).length;
   }
   categoryCount(category: string): number {

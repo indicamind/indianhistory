@@ -532,3 +532,123 @@ app-article-detail .article-body td:first-child {
     margin: 0 auto;
   }
 }
+
+.veda-tradition-note {
+  margin-top: 0.55rem;
+  color: var(--accent);
+}
+
+.hub-progress {
+  margin-top: 0.85rem;
+  max-width: 24rem;
+}
+
+.section-heading-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 0 0 0.65rem;
+}
+
+.section-heading-row .scripture-category-heading {
+  margin: 0;
+}
+
+.section-progress {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0;
+  min-width: 8rem;
+}
+
+.section-progress progress {
+  width: 6.5rem;
+  height: 5px;
+}
+
+.chapter-progress {
+  margin-top: 0.65rem;
+  max-width: none;
+}
+
+.next-verse-wrap {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  transform: translateX(-50%);
+}
+
+.next-verse-wrap .verse-arrow.next-verse {
+  transform: none;
+}
+
+.auto-advance-ring {
+  position: absolute;
+  inset: 0;
+  width: 52px;
+  height: 52px;
+  transform: rotate(-90deg);
+  pointer-events: none;
+}
+
+.auto-advance-ring .ring-track {
+  fill: none;
+  stroke: color-mix(in srgb, #244b40 18%, transparent);
+  stroke-width: 3.5;
+}
+
+.auto-advance-ring .ring-progress {
+  fill: none;
+  stroke: #244b40;
+  stroke-width: 3.5;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 0.9s linear;
+}
+
+.rail-autoplay-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 0.5rem;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 0.6rem;
+  border: 1px solid #244b40;
+  border-radius: 999px;
+  background: #244b40;
+  color: var(--surface);
+  box-shadow: 0 3px 10px #244b4024;
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  transform: translateX(-50%);
+  cursor: pointer;
+}
+
+.rail-autoplay-toggle:hover {
+  background: #1a372f;
+  border-color: #1a372f;
+}
+
+.rail-autoplay-toggle.playing {
+  height: 34px;
+  padding: 0 0.65rem;
+  font-size: 0.85rem;
+  background: #1a372f;
+  border-color: #1a372f;
+  color: var(--surface);
+}
+
+.rail-autoplay-toggle:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}

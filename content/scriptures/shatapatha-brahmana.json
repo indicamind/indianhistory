@@ -1,0 +1,504 @@
+{
+  "slug": "shatapatha-brahmana",
+  "originalTitle": "शतपथब्राह्मणम्",
+  "editionNote": "Śukla Yajurveda (Mādhyandina Śākhā) Brāhmaṇa text from Sanskrit Wikisource (14 Kāṇḍas).",
+  "sources": [
+    {
+      "label": "Sanskrit text",
+      "author": "Sanskrit Wikisource",
+      "url": "https://sa.wikisource.org/wiki/%E0%A4%B6%E0%A4%A4%E0%A4%AA%E0%A4%A5%E0%A4%AC%E0%A5%8D%E0%A4%B0%E0%A4%BE%E0%A4%B9%E0%A5%8D%E0%A4%AE%E0%A4%A3%E0%A4%AE%E0%A5%8D",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "title": "काण्डम् १",
+      "verses": [
+        {
+          "number": 1,
+          "text": "हविर्यज्ञकाण्डे दर्शपूर्णमासयागः"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 7,
+          "text": "अध्यायः ६"
+        },
+        {
+          "number": 8,
+          "text": "अध्यायः ७"
+        },
+        {
+          "number": 9,
+          "text": "अध्यायः ८"
+        },
+        {
+          "number": 10,
+          "text": "अध्यायः ९"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "काण्डम् २",
+      "verses": [
+        {
+          "number": 1,
+          "text": "एकपादिकाकाण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 7,
+          "text": "अध्यायः ६"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "काण्डम् ३",
+      "verses": [
+        {
+          "number": 1,
+          "text": "अध्वरकाण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 7,
+          "text": "अध्यायः ६"
+        },
+        {
+          "number": 8,
+          "text": "अध्यायः ७"
+        },
+        {
+          "number": 9,
+          "text": "अध्यायः ८"
+        },
+        {
+          "number": 10,
+          "text": "अध्यायः ९"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "काण्डम् ४",
+      "verses": [
+        {
+          "number": 1,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ६"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "काण्डम् ५",
+      "verses": [
+        {
+          "number": 1,
+          "text": "सव काण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "काण्डम् ६",
+      "verses": [
+        {
+          "number": 1,
+          "text": "उखापात्रम्"
+        },
+        {
+          "number": 2,
+          "text": "उखा सम्भरणम्"
+        },
+        {
+          "number": 3,
+          "text": "*अध्यायः १\n*अध्यायः २\n*अध्यायः ३\n*अध्यायः ४\n*अध्यायः ५\n*अध्यायः ६\n*अध्यायः ७\n*अध्यायः ८"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "काण्डम् ७",
+      "verses": [
+        {
+          "number": 1,
+          "text": "हस्तिषट् काण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "काण्डम् ८",
+      "verses": [
+        {
+          "number": 1,
+          "text": "चिति काण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "*अध्यायः १\n*अध्यायः २\n*अध्यायः ३\n*अध्यायः ४\n*अध्यायः ५\n*अध्यायः ६\n*अध्यायः ७"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "काण्डम् ९",
+      "verses": [
+        {
+          "number": 1,
+          "text": "सञ्चिति काण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "प्रथमोऽध्यायः"
+        },
+        {
+          "number": 3,
+          "text": "द्वितीयोऽध्यायः"
+        },
+        {
+          "number": 4,
+          "text": "तृतीयोऽध्यायः"
+        },
+        {
+          "number": 5,
+          "text": "चतुर्थोऽध्यायः"
+        },
+        {
+          "number": 6,
+          "text": "पञ्चमोऽध्यायः"
+        },
+        {
+          "number": 7,
+          "text": "संचितं हैके समञ्चनप्रसारणेनेत्यभिमृशन्ति - शतपथब्राह्मणम् ८.१.४.७"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "काण्डम् १०",
+      "verses": [
+        {
+          "number": 1,
+          "text": "अग्निरहस्यकाण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 7,
+          "text": "अध्यायः ६"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "काण्डम् ११",
+      "verses": [
+        {
+          "number": 1,
+          "text": "सङ्ग्रहापरपर्यायेअष्टाध्यायीसंज्ञकेकाण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 7,
+          "text": "अध्यायः ६"
+        },
+        {
+          "number": 8,
+          "text": "अध्यायः ७"
+        },
+        {
+          "number": 9,
+          "text": "अध्यायः ८"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "काण्डम् १२",
+      "verses": [
+        {
+          "number": 1,
+          "text": "सौत्रामण्युभयकाण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 7,
+          "text": "अध्यायः ६"
+        },
+        {
+          "number": 8,
+          "text": "अध्यायः ७"
+        },
+        {
+          "number": 9,
+          "text": "अध्यायः ८"
+        },
+        {
+          "number": 10,
+          "text": "अध्यायः ९"
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "काण्डम् १३",
+      "verses": [
+        {
+          "number": 1,
+          "text": "अश्वमेधकाण्डम्"
+        },
+        {
+          "number": 2,
+          "text": "अध्यायः १"
+        },
+        {
+          "number": 3,
+          "text": "अध्यायः २"
+        },
+        {
+          "number": 4,
+          "text": "अध्यायः ३"
+        },
+        {
+          "number": 5,
+          "text": "अध्यायः ४"
+        },
+        {
+          "number": 6,
+          "text": "अध्यायः ५"
+        },
+        {
+          "number": 7,
+          "text": "अध्यायः ६"
+        },
+        {
+          "number": 8,
+          "text": "अध्यायः ७"
+        },
+        {
+          "number": 9,
+          "text": "अध्यायः ८"
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "काण्डम् १४",
+      "verses": [
+        {
+          "number": 1,
+          "text": "*अध्यायः १"
+        },
+        {
+          "number": 2,
+          "text": "*अध्यायः २"
+        },
+        {
+          "number": 3,
+          "text": "*अध्यायः ३"
+        },
+        {
+          "number": 4,
+          "text": "*अध्यायः ४"
+        },
+        {
+          "number": 5,
+          "text": "*अध्यायः ५"
+        },
+        {
+          "number": 6,
+          "text": "*अध्यायः ६"
+        },
+        {
+          "number": 7,
+          "text": "*अध्यायः ७"
+        },
+        {
+          "number": 8,
+          "text": "*अध्यायः ८"
+        },
+        {
+          "number": 9,
+          "text": "*अध्यायः ९"
+        }
+      ]
+    }
+  ]
+}

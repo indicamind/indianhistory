@@ -268,4 +268,81 @@ describe('Scripture verse navigation',()=>{
     component.categoryFilter.set('Religious / Spiritual');
     expect(component.filteredBooks().map(b=>b.slug)).toEqual(['bhagavad-gita']);
   });
+  it('loads Veda hubs and groups Vedic texts by layer while keeping library cards nested',async()=>{
+    const{component,params,dataService}=setup();
+    const gita={slug:'bhagavad-gita',categories:['Religious / Spiritual'],verseCount:701,chapters:[{number:1,verseCount:47}]} as any;
+    const rv={slug:'rigveda-samhita',categories:['Vedas','Religious / Spiritual'],veda:'rigveda',vedicLayer:'Saṃhitā',verseCount:10552,chapters:[{number:1,verseCount:1000}]} as any;
+    const ab={slug:'aitareya-brahmana',categories:['Vedas'],veda:'rigveda',vedicLayer:'Brāhmaṇa',verseCount:423,chapters:[{number:1,verseCount:50}]} as any;
+    const au={slug:'aitareya-upanishad',categories:['Vedas','Religious / Spiritual'],veda:'rigveda',vedicLayer:'Upaniṣad',verseCount:43,chapters:[{number:1,verseCount:43}]} as any;
+    dataService.getBooks=async()=>[gita,rv,ab,au];
+    params.next(convertToParamMap({veda:'rigveda'}));
+    await Promise.resolve();
+    await Promise.resolve();
+    expect(component.vedaHub()?.id).toBe('rigveda');
+    expect(component.notFound()).toBe(false);
+    expect(component.groupedBooks().map(g=>[g.category,g.includeVedas,g.books.map(b=>b.slug)])).toEqual([
+      ['Religious / Spiritual',true,['bhagavad-gita']],
+    ]);
+    expect(component.filteredVedaHubs().map(h=>h.id)).toEqual(['rigveda']);
+    expect(component.vedaLayerGroups().map(g=>[g.layer,g.books.map(b=>b.slug)])).toEqual([
+      ['Saṃhitā',['rigveda-samhita']],
+      ['Brāhmaṇa',['aitareya-brahmana']],
+      ['Upaniṣad',['aitareya-upanishad']],
+    ]);
+    params.next(convertToParamMap({veda:'unknown-veda'}));
+    await Promise.resolve();
+    await Promise.resolve();
+    expect(component.notFound()).toBe(true);
+  });
+  it('aggregates inner reading progress across chapters, layers, Vedas, categories, and the library',()=>{
+    const{component,saved}=setup();
+    const rv={slug:'rigveda-samhita',categories:['Vedas'],veda:'rigveda',vedicLayer:'Saṃhitā',verseCount:100,chapters:[{number:1,verseCount:40},{number:2,verseCount:60}]} as any;
+    const ab={slug:'aitareya-brahmana',categories:['Vedas'],veda:'rigveda',vedicLayer:'Brāhmaṇa',verseCount:100,chapters:[{number:1,verseCount:100}]} as any;
+    const gita={slug:'bhagavad-gita',categories:['Religious / Spiritual'],verseCount:200,chapters:[{number:1,verseCount:200}]} as any;
+    component.books.set([rv,ab,gita]);
+    saved.set('ih_scripture_progress:rigveda-samhita',JSON.stringify({chapter:2,verse:10}));
+    saved.set('ih_scripture_progress:bhagavad-gita',JSON.stringify({chapter:1,verse:50}));
+    expect(component.chapterProgress(rv,1,40)).toEqual({completedVerses:40,totalVerses:40,percent:100,percentLabel:'100'});
+    expect(component.chapterProgress(rv,2,60)).toEqual({completedVerses:10,totalVerses:60,percent:17,percentLabel:'17'});
+    expect(component.vedaProgress('rigveda')).toEqual({completedVerses:50,totalVerses:200,percent:25,percentLabel:'25',startedBooks:1,completedBooks:0,totalBooks:2});
+    expect(component.vedasOverallProgress()).toEqual({completedVerses:50,totalVerses:200,percent:25,percentLabel:'25',startedBooks:1,completedBooks:0,totalBooks:2});
+    expect(component.categoryProgress('Religious / Spiritual')).toEqual({completedVerses:100,totalVerses:400,percent:25,percentLabel:'25',startedBooks:2,completedBooks:0,totalBooks:3});
+    expect(component.libraryProgress()).toEqual({completedVerses:100,totalVerses:400,percent:25,percentLabel:'25',startedBooks:2,completedBooks:0,totalBooks:3});
+  });
+  it('nests Valmiki and Tulsidas Ramayana under Religious / Spiritual and computes Ramayana progress',()=>{
+    const{component,saved}=setup();
+    const gita={slug:'bhagavad-gita',categories:['Religious / Spiritual'],verseCount:701,chapters:[{number:1,verseCount:47}]} as any;
+    const valmiki={slug:'valmiki-ramayana',categories:['Religious / Spiritual'],collection:'ramayana',verseCount:100,chapters:[{number:1,verseCount:100}]} as any;
+    const tulsi={slug:'ramcharitmanas',categories:['Religious / Spiritual'],collection:'ramayana',verseCount:100,chapters:[{number:1,verseCount:100}]} as any;
+    component.books.set([gita,valmiki,tulsi]);
+    saved.set('ih_scripture_progress:valmiki-ramayana',JSON.stringify({chapter:1,verse:50}));
+    expect(component.groupedBooks().map(g=>[g.category,g.includeRamayana,g.books.map(b=>b.slug)])).toEqual([
+      ['Religious / Spiritual',true,['bhagavad-gita']],
+    ]);
+    expect(component.allRamayanaBooks().map(b=>b.slug)).toEqual(['valmiki-ramayana','ramcharitmanas']);
+    expect(component.ramayanaProgress()).toEqual({completedVerses:50,totalVerses:200,percent:25,percentLabel:'25',startedBooks:1,completedBooks:0,totalBooks:2});
+  });
+  it('auto-reads verses and stops when landing on an affiliate book card',()=>{
+    const{component}=setup();
+    component.book.set({slug:'bhagavad-gita',chapters:[{number:1,verseCount:30}]} as any);
+    component.chapter.set({book:'bhagavad-gita',number:1,title:'अध्याय',transliteration:'adhyāya',verses:Array.from({length:30},(_,i)=>({id:`1.${i+1}`,number:i+1,sanskrit:'धर्म',transliteration:'dharma'}))} as any);
+    component.activeVerse.set(1);
+    component.toggleAutoPlay();
+    expect(component.autoPlaying()).toBe(true);
+    expect(component.autoPlayRemaining()).toBe(15);
+    expect(component.autoPlayDashOffset()).toBe(150.8);
+    component.tickAutoPlay();
+    expect(component.autoPlayRemaining()).toBe(14);
+    expect(component.autoPlayDashOffset()).toBeLessThan(150.8);
+    expect(component.activeVerse()).toBe(1);
+    component.autoPlayRemaining.set(1);
+    component.tickAutoPlay();
+    expect(component.activeVerse()).toBe(2);
+    expect(component.autoPlayRemaining()).toBe(15);
+    expect(component.autoPlaying()).toBe(true);
+    component.activeVerse.set(25);
+    component.advanceAutoPlay();
+    expect(component.activeBookVerse()).toBe(25);
+    expect(component.autoPlaying()).toBe(false);
+  });
 });

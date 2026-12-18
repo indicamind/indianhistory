@@ -1,0 +1,83 @@
+{
+  "language": "ne",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "4b52dde910205eeb44db09aa0bbcb7a4318dfbdfdfe351a8a5d8108331eaa8c7",
+  "reviewedAtSourceCommit": "855880c50f53607600b806428127878c2642dc04",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all20 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Proposed corrections clarify English-original Nepali provenance, ocean of MORTAL existence, repeated-practice grammar, HIGHEST CONCERN rather than inserted duty, DEMANDS in12.16 Meaning while retaining EXPECTATION in Explanation, ALL UNDERTAKINGS and LIFE-GIVING dharma in Meaning while retaining nectar-like in Explanation. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "12.1–12.5 retain CONSTANTLY JOINED worshippers of KRISHNA versus IMPERISHABLE UNMANIFEST and BEST ACCOMPLISHED yoga knowers, following Chapter11 vision/command; highest TRUST/FAITH and constant application, definite Krishna judgement ranking devotees FIRST. All imperishable/indescribable/unmanifest/ALLPERVADING/inconceivable/UNCHANGING/UNMOVING/CONSTANT attributes retained. SHANKARA identifies UNMANIFEST BRAHMAN while RAMANUJA reads SELF DISTINCT FROM MATTER, no conflation. 12.3 dash continues12.4 ALL SENSES FULLY RESTRAINED/EQUAL UNDERSTANDING EVERYWHERE/WELFARE OF ALL BEINGS, THEY TOO REACH HIM ALONE. Greater DIFFICULTY stated TWICE, EMBODIED people; no claim unmanifest attainment impossible.",
+    "12.6–12.12 retain ALL actions SURRENDERED TO HIM/HIM HIGHEST AIM/MEDITATION/WORSHIP/UNDIVIDED yoga, ANANYA no other aim; sentence continues divine rescue SOON from DEATH-BOUND BIRTH-DEATH OCEAN for minds ABSORBED IN HIM, PARTHA address. BOTH mind AND understanding placed IN HIM ALONE, THEREAFTER dwelling/no doubt. IF UNABLE steady attention THEN REPEATED PRACTICE with DHANANJAYA; IF UNABLE EVEN THAT THEN dedicated ACTION FOR HIM brings FULFILMENT; IF UNABLE EVEN THAT THEN refuge HIS YOGA/SELF-GOVERNMENT/FRUITS OF ALL ACTIONS renounced. 12.12 explicit hierarchy KNOWLEDGE ABOVE PRACTICE/MEDITATION ABOVE KNOWLEDGE/FRUIT RENUNCIATION ABOVE MEDITATION and PEACE IMMEDIATELY, alongside SHANKARA praise for one unable to sustain prior disciplines versus RAMANUJA detached action as PREPARATION FOR AS-YET-UNMASTERED knowledge/meditation. Stated ranking and differing explanations both remain.",
+    "12.13–12.16 retain HATE NO BEING/FRIENDLY/COMPASSIONATE/NO POSSESSIVENESS OR EGOISM/EQUAL PAIN-PLEASURE/FORGIVING, dash continues ALWAYS CONTENT/YOGA DISCIPLINE/SELF-GOVERNMENT/FIRM RESOLVE/MIND AND UNDERSTANDING OFFERED TO HIM and DEAR refrain. WORLD NOT DISTRESSED BY HIM AND HE NOT BY WORLD, elation/RESENTMENT in Meaning and INTOLERANCE in Explanation/fear/agitation all retained.12.16 free DEMANDS Meaning and without EXPECTATION Explanation distinguished, pure/CAPABLE/IMPARTIAL/UNTROUBLED and RENOUNCES ALL UNDERTAKINGS retained literally, no added qualification limiting renunciation.",
+    "12.17–12.20 retain NEITHER exults/hates/grieves/longs and GOOD AND BAD relinquishment with DEVOTION/dear, no omission of either moral category. EQUAL enemy/FRIEND/honour/DISHONOUR/cold/HEAT/pleasure/PAIN and NO ATTACHMENT; continuing verse EQUAL BLAME/PRAISE, restrained speech Meaning and SILENCE/MAUNI Explanation, CONTENT WHATEVER COMES/NO FIXED ABODE/STEADY UNDERSTANDING/DEVOTED, ANIKETA explicitly no fixed dwelling. Final FAITHFUL living by LIFE-GIVING dharma AS TAUGHT, HIM HIGHEST AIM, EXCEEDINGLY dear; Explanation retains NECTAR-LIKE wording, gathers preceding instructions/qualities.",
+    "All3 Sources retain pinned gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXII public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated to Nepali not reproduced Telang. SHANKARA AND RAMANUJA ORIGINAL SANSKRIT, DIFFERENT unmanifest identification12.1–4 informing12.3, immediate practical sequence and NO modern research-site translations reproduced. All FIVE URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections proposed only; full manuscript uncounted until corrected source committed and verified."
+  ],
+  "corrections": [
+    {
+      "before": "भक्ति, अभ्यासका विभिन्न क्षमताहरू र भक्तिपूर्ण जीवनको आचरणमाथिका सबै 20 श्लोकहरूको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "भक्ति, अभ्यासका विभिन्न क्षमताहरू र भक्तिपूर्ण जीवनको आचरणमाथिका सबै 20 श्लोकहरूको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "मृत्युरूपी संसार–सागरबाट उद्धार गर्ने",
+      "after": "मृत्युको अधीनमा रहेको संसारको सागरबाट उद्धार गर्ने",
+      "occurrences": 1
+    },
+    {
+      "before": "*अभ्यास–योग* ले मनलाई बारम्बार आफ्नो लक्ष्यतर्फ मोड्ने अनुशासनको नाम हो।",
+      "after": "*अभ्यास–योग* मनलाई बारम्बार आफ्नो लक्ष्यतर्फ मोड्ने अनुशासनको नाम हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "मेरो निम्ति कर्म गर्नुलाई आफ्नो परम कर्तव्य बनाऊ।",
+      "after": "मेरो निम्ति कर्म गर्नुलाई आफ्नो सर्वोच्च प्राथमिकता बनाऊ।",
+      "occurrences": 1
+    },
+    {
+      "before": "जो भक्त अपेक्षारहित, शुद्ध, दक्ष, निष्पक्ष र व्यथामुक्त छ, र जसले समस्त आरम्भहरूको त्याग गर्छ",
+      "after": "जो भक्त कुनै माग नराख्ने, शुद्ध, दक्ष, निष्पक्ष र व्यथामुक्त छ, र जसले समस्त कर्मारम्भहरूको त्याग गर्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "श्रद्धापूर्वक यो अमृतमय धर्मलाई",
+      "after": "श्रद्धापूर्वक यो जीवनदायी धर्मलाई",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ।",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँका अर्थ र व्याख्याहरू देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "after": "यहाँका अर्थ र व्याख्याहरू देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Chapter12."
+}

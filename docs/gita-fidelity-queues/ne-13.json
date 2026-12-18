@@ -1,0 +1,134 @@
+{
+  "language": "ne",
+  "chapter": 13,
+  "versePairs": 35,
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-13.md",
+  "translationSha256BeforeCorrections": "2404bcc939897761649bfc16762c0a1bd91d505355c3748edc8dbc75faa1fc22",
+  "reviewedAtSourceCommit": "855880c50f53607600b806428127878c2642dc04",
+  "completeProseCompared": true,
+  "comparedVersePairs": 35,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all35 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all35 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Proposed corrections clarify English-original Nepali provenance, reader as reading software, mental FACULTIES, HYMNS rather than metres, PATIENCE rather than forgiveness, universal scope, SUPPORTING reality, ABSORBER and attribution, Krishna’s STATE rather than ambiguous bhava, FAVOURABLE/UNFAVOURABLE births, discriminating-knowledge yoga and external-project numbering. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "Metadata and full introduction retain nature/person/field/knower/KNOWLEDGE/KNOWN, body as FIELD, constituents and qualities called knowledge, BRAHMAN/NATURE/EXPERIENCER/LIBERATION, nature’s activity versus SELF NEITHER ACTS NOR STAINED. Opening question13.1 explicitly retained,35 verse pairs; editions OMITTING OR LEAVING UNNUMBERED question start reply13.1, later references ONE LOWER. 13.1–13.5 retain ALL THREE PAIRS without assuming members IDENTICAL, conditions/experiencer relationship, liberation-guiding distinctions, Krishna FIRST REPLY13.2. BODY field/conscious SELF knower, bodily sensations/actions/changes KNOWN; Krishna ALSO KNOWER EVERY BODY. SHANKARA MANY KNOWERS ONE SELF appearing distinct by bodily limitations; RAMANUJA INDIVIDUAL SELVES DISTINCT FROM LORD who KNOWS AND GOVERNS ALL. Field nature/modifications/origins and KNOWER IDENTITY/POWERS, physical/sensory/MENTAL FACULTIES. SAGES various HYMNS AND REASONED Brahman statements; brahma-sutra-pada MAY mean formulations, identification with BRAHMA SUTRAS a FURTHER INTERPRETIVE QUESTION.",
+    "13.6–13.12 retain ALL FIVE GREAT ELEMENTS/EGO/UNDERSTANDING/UNMANIFEST/TEN SENSES/ONE MIND/FIVE OBJECTS, ten explicitly FIVE PERCEPTION AND FIVE ACTION. Mind/ego/understanding belong NATURE/FIELD, NOT KNOWER. Desire/AVERSION/pleasure/PAIN/BODILY AGGREGATE/awareness/sustaining RESOLVE and ALL CHANGES; physical AND mental life contrasted with knower. Complete KNOWLEDGE list humility/NO PRETENCE/NONINJURY/PATIENCE/straightforwardness/TEACHER SERVICE/purity/STEADINESS/SELF-RESTRAINT; dispassion sense objects/NO EGO/REPEATED contemplation BIRTH/DEATH/OLD AGE/ILLNESS and SUFFERING/LIMITATION; no possessive clinging CHILDREN/SPOUSE/HOME and EQUAL DESIRED/UNDESIRED EVENTS. UNWAVERING DEVOTION TO KRISHNA with NO OTHER OBJECT, SECLUDED PLACES and LITTLE DELIGHT CROWDS, withdrawal from company. CONSTANCY SELF-KNOWLEDGE/PURPOSE REALITY-KNOWLEDGE, ALL list declared KNOWLEDGE and OPPOSITE IGNORANCE, because supports SELF-REALISATION/LIBERATION, not only conceptual knowledge.",
+    "13.13–13.20 retain known BRAHMAN gives IMMORTALITY, BEGINNINGLESS/SUPREME/NEITHER SAT NOR ASAT, changing-object terms cannot define; anadimat param DIFFERENT GRAMMATICAL READINGS SUPREME BRAHMAN OR RELATION TO KRISHNA. All hands/feet/eyes/HEADS/mouths/EARS EVERYWHERE, WHOLE WORLD encompassed/no singlebody confines. EVERY SENSE FUNCTIONS yet NO SENSES, UNATTACHED yet SUSTAINS ALL, FREE QUALITIES yet EXPERIENCES QUALITIES; supporting consciousness distinguished from instruments/qualities, presence not subjection. WITHIN AND OUTSIDE ALL/MOVING AND UNMOVING/SUBTLE DIFFICULT TO KNOW/FAR AND NEAR. UNDIVIDED AS THOUGH DIVIDED, SUSTAINER/ABSORBER/SOURCE, dissolution and renewed arising, all maintenance/DESTRUCTION/CREATION SAME REALITY, divisions in beings. LIGHT EVEN LIGHTS/BEYOND DARK/KNOWLEDGE/KNOWN/KNOWLEDGE-GOAL/EVERY HEART. THREE field/knowledge/known gathered, devotee UNDERSTANDING FIT TO ATTAIN KRISHNA STATE. BOTH NATURE AND SPIRIT BEGINNINGLESS, modifications/QUALITIES FROM NATURE, CONSCIOUS EXPERIENCER distinct, conjunction explains embodiment.",
+    "13.21–13.28 retain NATURE CAUSE EFFECTS/INSTRUMENTS and SPIRIT CAUSE PLEASURE/PAIN EXPERIENCE, body/faculties versus experiencer. Spirit IN NATURE experiences NATURE-BORN QUALITIES, ATTACHMENT causes births in FAVOURABLE/UNFAVOURABLE WOMBS Meaning; GOOD/EVIL wombs and successive embodiment Explanation, no sanitising. ALL witness/PERMITTER/SUSTAINER/EXPERIENCER/GREAT LORD/SUPREME SELF titles; SHANKARA SUPREME SELF versus RAMANUJA INDIVIDUAL SELF superior to AND GOVERNING OWN BODY/SENSES/MIND, differing referent explicit. Knowledge NATURE/SPIRIT/QUALITIES prevents rebirth HOWEVER LIVING, no inserted conduct condition. THREE meditation/BY SELF IN SELF/discriminating-knowledge yoga/ACTION yoga, each distinct means; OTHERS WITHOUT SUCH KNOWLEDGE HEAR FROM OTHERS/WORSHIP/devoted HEARD and THEY TOO BEYOND DEATH. EVERY moving OR stationary being FROM FIELD-KNOWER CONJUNCTION, universal application. LORD EQUALLY ALL/UNDYING WITHIN DYING/TRULY SEES, bodies/lives differ yet imperishable presence equal.",
+    "13.29–13.35 retain LORD EQUAL EVERYWHERE/NO SELF-INJURY THROUGH SELF/HIGHEST GOAL; ignorance identifies SELF WITH PERISHING BODIES and binds mortal existence, equal vision removes. ALL ACTION NATURE ALONE and SELF NONAGENT, INCLUDING bodily/sensory/MENTAL acts, conscious knower DOES NOT PERFORM. SEPARATE BEINGS rest ONE AND EXPAND FROM THAT ALONE, attaining BRAHMAN; undivided among divided beings/common ground. BEGINNINGLESS/NO QUALITIES/IMPERISHABLE SUPREME SELF IN BODY NEITHER ACTS NOR STAINED, KUNTI’S SON; bodily activity does not change/contaminate self. SPACE EVERYWHERE/SUBTLE/UNSTAINED comparison and SELF THROUGHOUT BODY unaffected by activities/consequences. ONE SUN ENTIRE WORLD/ONE KNOWER WHOLE FIELD, BHARATA address, body/senses/mental FACULTIES known through conscious self; illuminator distinguished from illuminated. EYE OF KNOWLEDGE distinguishes FIELD/KNOWER AND RELEASE FROM NATURE, BOTH body-self difference and release from conjunction producing ATTACHMENT/REPEATED BIRTH, SUPREME attainment.",
+    "All3 Sources retain pinned gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXIII public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated Nepali not reproduced Telang. SHANKARA/RAMANUJA relation INDIVIDUAL KNOWING/LORD differs; local QUESTION13.1 versus cited PROJECT REPLY13.1 ONE LOWER. All FOUR URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections proposed only; full manuscript uncounted until corrected source committed and verified."
+  ],
+  "corrections": [
+    {
+      "before": "देहधारण, ज्ञान, प्रकृति र ज्ञातासम्बन्धी प्रत्येक श्लोकको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "देहधारण, ज्ञान, प्रकृति र ज्ञातासम्बन्धी प्रत्येक श्लोकको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकले अर्जुनको सुरुवाती प्रश्नलाई",
+      "after": "यस पठन सुविधाले अर्जुनको सुरुवाती प्रश्नलाई",
+      "occurrences": 1
+    },
+    {
+      "before": "मानसिक वृत्तिहरू",
+      "after": "मानसिक क्षमताहरू",
+      "occurrences": 2
+    },
+    {
+      "before": "विभिन्न पवित्र छन्दहरूमा अलगअलग",
+      "after": "विभिन्न पवित्र सूक्तहरूमा अलगअलग",
+      "occurrences": 1
+    },
+    {
+      "before": "अहिंसा, क्षमा, सरलता",
+      "after": "अहिंसा, सहनशीलता, सरलता",
+      "occurrences": 1
+    },
+    {
+      "before": "अहिंसा, क्षमा र सरलताबाट",
+      "after": "अहिंसा, सहनशीलता र सरलताबाट",
+      "occurrences": 1
+    },
+    {
+      "before": "ब्रह्मको यस सार्वभौम वर्णनमा",
+      "after": "ब्रह्मको यस सर्वव्यापी वर्णनमा",
+      "occurrences": 1
+    },
+    {
+      "before": "आधारभूत, चेतन सत्यलाई",
+      "after": "सबैलाई आधार दिने चेतन तत्त्वलाई",
+      "occurrences": 1
+    },
+    {
+      "before": "तिनको संहारकर्ता र तिनको उत्पत्तिको स्रोतका रूपमा",
+      "after": "तिनलाई आफूमा समेट्ने र तिनको उत्पत्तिको स्रोतका रूपमा",
+      "occurrences": 1
+    },
+    {
+      "before": "संसारको पालन, विनाश र पुनः सिर्जनालाई एउटै सत्यमा अर्पण गर्छ।",
+      "after": "संसारको पालन, विनाश र पुनः सिर्जनालाई एउटै तत्त्वको कार्य ठान्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "मेरो भाव प्राप्त गर्न योग्य बन्छ।",
+      "after": "मेरो अवस्था प्राप्त गर्न योग्य बन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "उनको भाव प्राप्त गर्न योग्य बन्छन्।",
+      "after": "उनको अवस्था प्राप्त गर्न योग्य बन्छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "शुभ र अशुभ योनिहरूमा त्यसको जन्मको कारण",
+      "after": "अनुकूल र प्रतिकूल योनिहरूमा त्यसको जन्मको कारण",
+      "occurrences": 1
+    },
+    {
+      "before": "अरूहरू सांख्ययोगद्वारा, र अरू कोही कर्मयोगद्वारा।",
+      "after": "अरूहरू भेद छुट्याउने ज्ञानको योगद्वारा, र अरू कोही कर्मयोगद्वारा।",
+      "occurrences": 1
+    },
+    {
+      "before": "यो भेद सार्वभौम रूपमा लागू गर्छन्।",
+      "after": "यो भेद सर्वत्र लागू गर्छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ।",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँका अर्थ र व्याख्या देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "after": "यहाँका अर्थ र व्याख्या देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "परियोजनाले कृष्णको सुरुवाती जवाफलाई 13.1 सङ्ख्याङ्कित गर्छ, जुन यस पाठकभन्दा एक कम छ।",
+      "after": "सन्दर्भित परियोजनाले कृष्णको सुरुवाती जवाफलाई 13.1 सङ्ख्याङ्कित गर्छ, जुन यस पठन सुविधाभन्दा एक कम छ।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Chapter13."
+}

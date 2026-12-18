@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "597ef1d2f5ff54e5b7a7f35dbe95515ec64586f0",
   "completeProseCompared": true,
   "comparedVersePairs": 27,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,13 +20,13 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata/introduction, all27 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Proposed corrections clarify English-original Nepali provenance, a freedom noun, outward ACTIVITY and INACTIVITY, operation rather than ambiguous vyapara, Krishna’s STATE, manifestations, qualities THEMSELVES operating without an added automaticity implication, SELF-DRIVEN rather than necessarily selfish undertakings, and source provenance. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "Directly compared complete metadata/introduction, all27 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Applied corrections clarify English-original Nepali provenance, a freedom noun, outward ACTIVITY and INACTIVITY, operation rather than ambiguous vyapara, Krishna’s STATE, manifestations, qualities THEMSELVES operating without an added automaticity implication, SELF-DRIVEN rather than necessarily selfish undertakings, and source provenance.",
     "14.1–14.4 retain AGAIN/HIGHEST/BEST KNOWLEDGE/ALL SAGES SUPREME PERFECTION FROM HERE, qualities’ binding and release as stated liberation. Knowledge refuge/SADHARMYA LIKENESS TO KRISHNA NATURE, NO BIRTH AT CREATION/NO DISTRESS AT DISSOLUTION, release recurring COSMIC CYCLE; no claim likeness necessarily personal identity. GREAT BRAHMAN WOMB, KRISHNA PLACES SEED, ALL BEINGS from conjunction; EVERY FORM/ALL WOMBS, KUNTI’S SON, shared generative NATURE versus divine SEED-GIVING FATHER.",
     "14.5–14.10 retain ALL SATTVA/RAJAS/TAMAS NATURE-BORN binding IMPERISHABLE EMBODIED SELF WITHIN BODY, imperishability alone NOT FREEDOM. SATTVA PURE/ILLUMINATING/FREE DISORDER yet binds HAPPINESS AND KNOWLEDGE ATTACHMENT, desirable conditions still bind and must be transcended. RAJAS PASSION/arises WITH CRAVING AND ATTACHMENT, binds ACTION ATTACHMENT/desired results. TAMAS IGNORANCE-BORN/DELUDES ALL EMBODIED/HEEDLESSNESS/LAZINESS/SLEEP, obscures knowledge and neglect. All THREE specified binding objects retained; each ALTERNATELY OVERCOMES BOTH OTHERS, no fixed permanent predominance.",
     "14.11–14.18 retain knowledge LIGHT THROUGH ALL BODY GATES=senses signals SATTVA INCREASE, clarity perception/understanding. RAJAS INCREASE all GREED/OUTWARD ACTIVITY/WORK UNDERTAKINGS/RESTLESSNESS/CRAVING; greed ACQUISITION, craving desired OBJECTS, restless prevents QUIET. TAMAS INCREASE NO ILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION, contrasts both clarity and restless activity. SATTVA AT DEATH reaches PURE WORLDS OF HIGHEST KNOWERS, FAVOURABLE yet NOT ULTIMATE LIBERATION. RAJAS DEATH births ACTION-ATTACHED, TAMAS DEATH DELUDED BEINGS/FORMS OF BIRTH, successive embodiments not merely present psychology. GOOD ACTION PURE SATTVIC FRUIT, RAJAS SUFFERING, TAMAS IGNORANCE; favourable fruit still INSIDE threefold domain. SATTVA KNOWLEDGE/RAJAS GREED/TAMAS HEEDLESSNESS DELUSION IGNORANCE. SATTVA UPWARD/RAJAS MIDDLE/LOWEST TAMAS OPERATIONS DOWNWARD, hierarchy stated directly before transcending WHOLE domain.",
     "14.19–14.24 retain NO AGENT APART FROM QUALITIES and KNOWING WHAT BEYOND yields KRISHNA STATE; NATURE ACTION versus SELF NONAGENT from Chapter13, no self-agency inserted. THREE body-producing QUALITIES transcended releases BIRTH/DEATH/OLD-AGE SUFFERING and gives IMMORTALITY. Arjuna THREE questions SIGNS/CONDUCT/MEANS, parallels CHAPTER2 settled wisdom; answer qualities’ ARISE AND CEASE. NEITHER HATE illumination/ACTIVITY/DELUSION WHEN ARISE NOR LONG WHEN CEASE, allthree equally included. IMPARTIAL OBSERVER/unshaken/firm KNOWLEDGE QUALITIES THEMSELVES OPERATE, movement NATURE, no SELF identification. EQUAL pleasure/PAIN/SELF-ESTABLISHED/EARTH-LUMP/STONE/GOLD/PLEASANT-UNPLEASANT/BLAME-PERSONAL PRAISE, ordinary value/experience differences no longer disturb steadiness.",
     "14.25–14.27 retain EQUAL HONOUR-DISHONOUR/FRIEND-ENEMY SIDES, ALL SELF-DRIVEN UNDERTAKINGS renounced Meaning while Explanation first ALL UNDERTAKINGS then specifies DESIRE-DRIVEN initiatives binding ACTION TO FRUITS; no inserted limitation to only morally selfish actions. UNWAVERING BHAKTI-YOGA SERVICE TO KRISHNA crosses THREE QUALITIES/FIT FOR BRAHMAN STATE, undeviating devotion required, freedom mortal existence same as before. KRISHNA FOUNDATION IMMORTAL IMPERISHABLE BRAHMAN/EVERLASTING DHARMA/COMPLETE HAPPINESS. SHANKARA inner Self recognised SUPREME SELF THROUGH KNOWLEDGE versus RAMANUJA LORD BASIS LIBERATED STATE/HAPPINESS through UNWAVERING DEVOTION AND REFUGE, both readings explain preceding promise within differing liberation accounts.",
-    "All3 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, already-present displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXIV public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated Nepali not reproduced Telang. SHANKARA AND RAMANUJA ORIGINAL SANSKRIT different14.27 accounts of KRISHNA FOUNDATION BRAHMAN AND LIBERATION. All FOUR URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections proposed only; full manuscript uncounted until corrected source committed and verified."
+    "All3 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, already-present displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXIV public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated Nepali not reproduced Telang. SHANKARA AND RAMANUJA ORIGINAL SANSKRIT different14.27 accounts of KRISHNA FOUNDATION BRAHMAN AND LIBERATION. All FOUR URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections applied; source commit and verification remain."
   ],
   "corrections": [
     {
@@ -120,5 +120,7 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Chapter14."
+  "nextAction": "Commit source first, then verify the current committed application build, generated content, scripture/search services, social previews and local HTTP.",
+  "translationSha256AfterCorrections": "1298d0e154523494f5488f9541d9a5e1efa7582ad653ef85752576ba9a055ce2",
+  "correctionsAppliedAtCommitBaseline": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca"
 }

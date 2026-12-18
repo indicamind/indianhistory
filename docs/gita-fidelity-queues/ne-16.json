@@ -1,0 +1,150 @@
+{
+  "language": "ne",
+  "chapter": 16,
+  "versePairs": 24,
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-16.md",
+  "translationSha256BeforeCorrections": "fb58a1c44b12a04c82bd9e55c842508d0fb085d0dcd4200d1994b1dfc51f827c",
+  "reviewedAtSourceCommit": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca",
+  "completeProseCompared": true,
+  "comparedVersePairs": 24,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all24 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all24 complete Meaning/Explanation pairs and both complete Sources against approved English. Applied corrections clarify destructive in the title, English-original Nepali provenance, frivolity, RESOLVE rather than patience while FORGIVENESS remains, endowment, ATTRIBUTES rather than bestows, self-conceit rather than self-praise in16.4 while16.17 self-glorification remains, leads rather than purpose, sexual union, LOST rather than annihilated selfhood in16.9 while16.21 literal self-destruction remains, pride/intoxication, false convictions, LORDSHIP, RESENTMENT rather than envy, and the declarative denial of three outcomes.",
+    "Metadata/introduction retain DIVINE LIBERATION versus ASURIC BONDAGE, asuric BELIEFS/DESIRES/DEEDS, HELL/REPEATED ASURIC WOMBS, desire/ANGER/GREED gates and SCRIPTURE AUTHORITY.16.1–16.6 complete divine list fearlessness/INNER PURITY/KNOWLEDGE-YOGA STEADFASTNESS/GENEROSITY/RESTRAINT/SACRIFICE/SACRED STUDY/AUSTERITY/STRAIGHTFORWARDNESS/NONINJURY/TRUTH/NO ANGER/RELINQUISHMENT/PEACE/NO MALICIOUS FAULTFINDING/COMPASSION/NO GREED/GENTLENESS/SHAME/NO RESTLESS FRIVOLITY/VIGOUR/FORGIVENESS/RESOLVE/PURITY/NO HOSTILITY/NO EXCESSIVE SELF-IMPORTANCE. Shame restrains DISHONOURABLE CONDUCT. Daivi sampad endowment/collection, born with it; full asuric PRETENCE/ARROGANCE/SELF-CONCEIT/ANGER/HARSHNESS/IGNORANCE list and false VIRTUE/RELIGIOUS STANDING display. Divine LEADS LIBERATION/asuric HELD LEAD BONDAGE, DO NOT GRIEVE ARJUNA DIVINE-BORN, TWO CREATED kinds WORLD/deva-asura distinction applied to BEINGS, not reduced to temporary moods.",
+    "16.7–16.12 retain ASURIC DO NOT KNOW WHAT UNDERTAKE/AVOID, NEITHER PURITY/PROPER CONDUCT/TRUTH, scripture criterion at end. THEY SAY world NO TRUTH/FOUNDATION/LORD, SEXUAL UNION MALE-FEMALE and DESIRE ONLY CAUSE; attributed to asuric view, not site endorsement or modern critique. HOLDING VIEW/LOST SELVES/SMALL UNDERSTANDING/HARMFUL FIERCE DEEDS/ENEMIES WORLD/WORK WORLD DESTRUCTION, explicit view-to-violent-action connection. INSATIABLE DESIRE/PRETENCE/PRIDE/INTOXICATION/DELUSION/FALSE CONVICTIONS/IMPURE COMMITMENTS with beliefs/observances. IMMEASURABLE ANXIETY UNTIL DEATH, DESIRE ENJOYMENT HIGHEST END/NOTHING BEYOND. HUNDREDS EXPECTATION CORDS, DESIRE AND ANGER, UNJUST WEALTH ACCUMULATION FOR ENJOYMENT, both wrongful means and purpose explicit.",
+    "16.13–16.18 retain first-person QUOTED boasts TODAY GAINED/FUTURE WISH/OWNED WEALTH/MORE TO COME; ENEMY KILLED BY ME/WILL KILL OTHERS, LORD/ENJOYER/SUCCESSFUL/POWERFUL/HAPPY, killing and LORDSHIP same superiority boast. WEALTHY/WELL-BORN/NONE EQUAL/I SACRIFICE/GIVE/REJOICE, NOBLE BIRTH and ritual charity used to proclaim status, ignorance/delusion named directly. MANY THOUGHTS/NET DELUSION/DESIRE ENJOYMENT culminate IMPURE HELL literal consequence, not a psychological metaphor. SELF-GLORIFYING/OBSTINATE/WEALTH-HONOUR INTOXICATION, sacrifice NAME ALONE/DISPLAY/NO PRESCRIBED OBSERVANCE. EGO/FORCE/ARROGANCE/DESIRE/ANGER, RESENTFUL HATE KRISHNA IN OWN AND OTHERS’ BODIES, hostility INDWELLING LORD; hatred/RESENTMENT/CRUELTY grounds punishment/repeated births.",
+    "16.19–16.24 retain HATEFUL/CRUEL/INAUSPICIOUS/LOWEST HUMAN BEINGS, KRISHNA PERSONALLY REPEATEDLY CASTS into ASURIC WOMBS IN SAMSARA. Punishment attributed TO HIM, no substitution of impersonal karma or sanitisation. ASURIC BIRTH AFTER BIRTH DELUDED, FAIL ATTAIN HIM and EVEN LOWER CONDITION, repeated birth does not end delusion. THREE HELL GATES DESIRE/ANGER/GREED DESTROY SELF, DIRECT ABANDON command; literal self-destruction wording retained here independently of16.9 LOST wording. FREED DARKNESS GATES/ACT SELF-GOOD/HIGHEST GOAL, opposite descent. SET ASIDE SCRIPTURE/FOLLOW DESIRE yields NONE PERFECTION/HAPPINESS/HIGHEST GOAL, ALL THREE expressly denied as outcomes; final SCRIPTURE YOUR AUTHORITY WHAT DO/NOT DO, KNOW prescribed ACTION/PERFORM HERE, answers lack of restraint and prepares next question FAITH WITHOUT SCRIPTURE OBSERVANCE.",
+    "Both Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXVI public-domain sequence/terminology comparison; ORIGINAL ENGLISH writing translated Nepali, not reproduced Telang. All THREE URLs including English source’s chaper-xvi spelling/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections applied; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "भगवद्गीता, अध्याय 16: दैवी र आसुरी प्रवृत्ति",
+      "after": "भगवद्गीता, अध्याय 16: दैवी र विनाशकारी प्रवृत्ति",
+      "occurrences": 1
+    },
+    {
+      "before": "स्वभाव, इच्छा, विनाशकारी आचरण र विवेकका बारेमा प्रत्येक श्लोकको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "स्वभाव, इच्छा, विनाशकारी आचरण र विवेकका बारेमा प्रत्येक श्लोकको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "कोमलता, लज्जा र चञ्चलताको अभाव",
+      "after": "कोमलता, लज्जा र व्यर्थको चञ्चलताको अभाव",
+      "occurrences": 1
+    },
+    {
+      "before": "तेज, क्षमा, धैर्य, शुचिता",
+      "after": "तेज, क्षमा, दृढ सङ्कल्प, शुचिता",
+      "occurrences": 2
+    },
+    {
+      "before": "दैवी वैभव वा गुणहरूको सङ्ग्रह",
+      "after": "दैवी गुणसम्पदा वा गुणहरूको सङ्ग्रह",
+      "occurrences": 1
+    },
+    {
+      "before": "कृष्णले यी गुणहरू त्यस सम्पत्तिका साथ जन्मिएकाहरूलाई प्रदान गर्छन्",
+      "after": "कृष्णले यी गुणहरू त्यस सम्पत्तिका साथ जन्मिएकाहरूमा रहेका बताउँछन्",
+      "occurrences": 1
+    },
+    {
+      "before": "दम्भ, घमण्ड, आत्मप्रशंसा, क्रोध",
+      "after": "दम्भ, घमण्ड, आत्माभिमान, क्रोध",
+      "occurrences": 2
+    },
+    {
+      "before": "घमण्ड र आत्मप्रशंसाले आफूलाई उच्च ठान्छन्।",
+      "after": "घमण्ड र आत्माभिमानमा व्यक्तिले आफूलाई उच्च ठान्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "दैवी सम्पत्ति मुक्तिका लागि हुन्छ र आसुरी सम्पत्ति बन्धनका लागि मानिन्छ।",
+      "after": "दैवी सम्पत्तिले मुक्तितर्फ लैजान्छ; आसुरी सम्पत्तिले बन्धनतर्फ लैजान्छ भन्ने मानिन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "आपसी कामसंयोगबाट",
+      "after": "आपसी यौन संयोगबाट",
+      "occurrences": 1
+    },
+    {
+      "before": "स्त्री र पुरुषको कामसंयोगबाट",
+      "after": "स्त्री र पुरुषको यौन संयोगबाट",
+      "occurrences": 1
+    },
+    {
+      "before": "आत्मा नष्ट भएका र बुद्धि न्यून भएका",
+      "after": "आत्मा गुमाएका र बुद्धि न्यून भएका",
+      "occurrences": 1
+    },
+    {
+      "before": "दम्भ, मद र उन्माद",
+      "after": "दम्भ, अभिमान र मद",
+      "occurrences": 2
+    },
+    {
+      "before": "झूटा आग्रह धारण गर्छन्",
+      "after": "झूटा मान्यताहरू अपनाउँछन्",
+      "occurrences": 1
+    },
+    {
+      "before": "झूटा आग्रह पक्रन",
+      "after": "झूटा मान्यताहरू समात्न",
+      "occurrences": 1
+    },
+    {
+      "before": "स्वामित्वको दाबी गर्नु",
+      "after": "प्रभुत्वको दाबी गर्नु",
+      "occurrences": 1
+    },
+    {
+      "before": "यी ईर्ष्यालु मानिसहरूले",
+      "after": "यी रिसराग राख्ने मानिसहरूले",
+      "occurrences": 1
+    },
+    {
+      "before": "कृष्णले ईर्ष्या र क्रूरतासँगै",
+      "after": "कृष्णले रिसराग र क्रूरतासँगै",
+      "occurrences": 1
+    },
+    {
+      "before": "अघिल्लोलाई पन्छाएर पछिल्लोलाई पछ्याउने आचरणलाई कृष्णले तीनवटै इष्ट फलबाट वञ्चित गर्छन्।",
+      "after": "अघिल्लोलाई पन्छाएर पछिल्लोलाई पछ्याउने आचरणबाट तीनवटै इष्ट फल प्राप्त हुँदैनन् भनी कृष्ण बताउँछन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ।",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्।",
+      "after": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit source first, then verify the current committed application build, generated content, scripture/search services, social previews and local HTTP.",
+  "translationSha256AfterCorrections": "b718a5bfdbc92fead1d7bbe82b72f0392c167847edaebd18816125f0491fee1e",
+  "correctionsAppliedAtCommitBaseline": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca"
+}

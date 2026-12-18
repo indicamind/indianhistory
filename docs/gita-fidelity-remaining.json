@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "597ef1d2f5ff54e5b7a7f35dbe95515ec64586f0",
+  "inspectedCommit": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "e0f40dc2a5151953e94c18aec843111b85fc24337b4b14775c81849e7c8c265c",
+  "ledgerSha256": "97816733c8f3656707174a20a9a5cb25dd40d81408e6862822ac3d68b38af31d",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 391,
-    "remainingManuscripts": 221,
-    "reviewedVersePairs": 15245,
-    "remainingVersePairs": 8589,
+    "reviewedManuscripts": 395,
+    "remainingManuscripts": 217,
+    "reviewedVersePairs": 15344,
+    "remainingVersePairs": 8490,
     "existingManuscripts": 612,
     "existingVersePairs": 23834,
     "missingManuscripts": 0
   },
-  "reviewedFingerprintsMatched": 391,
+  "reviewedFingerprintsMatched": 395,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -499,13 +499,13 @@
         10,
         11,
         12,
-        13
-      ],
-      "remainingChapters": [
+        13,
         14,
         15,
         16,
-        17,
+        17
+      ],
+      "remainingChapters": [
         18
       ]
     },
@@ -847,54 +847,6 @@
     }
   ],
   "remaining": [
-    {
-      "language": "ne",
-      "chapter": 14,
-      "versePairs": 27,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
-      "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
-      "expectedSourceHash": "509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d",
-      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-14.md",
-      "translationSha256": "3bff10919e95fafaca0627c50b689b516610fca82d03c62fccbc6ec3f64efceb",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "ne",
-      "chapter": 15,
-      "versePairs": 20,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
-      "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
-      "expectedSourceHash": "51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026",
-      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-15.md",
-      "translationSha256": "41b93eb5b9f1c3f224092165150ac0fb60c7807945b1125db534f1424c41bdb6",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "ne",
-      "chapter": 16,
-      "versePairs": 24,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
-      "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
-      "expectedSourceHash": "7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9",
-      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-16.md",
-      "translationSha256": "fb58a1c44b12a04c82bd9e55c842508d0fb085d0dcd4200d1994b1dfc51f827c",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "ne",
-      "chapter": 17,
-      "versePairs": 28,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
-      "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
-      "expectedSourceHash": "141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea",
-      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-17.md",
-      "translationSha256": "577f701637e727ef1944cef6c55df58265171d72899f27b7b434c1e780cca15e",
-      "countedAsReviewed": false
-    },
     {
       "language": "ne",
       "chapter": 18,

@@ -1,0 +1,156 @@
+{
+  "language": "ne",
+  "chapter": 17,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+  "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-17.md",
+  "translationSha256BeforeCorrections": "577f701637e727ef1944cef6c55df58265171d72899f27b7b434c1e780cca15e",
+  "reviewedAtSourceCommit": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all28 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Applied corrections clarify English-original Nepali provenance, own disposition, MOTIVE versus goal, complete JUICY/NOURISHING/SUSTAINING/PLEASING food list, distress, RITUAL impurity, explicit SEXUAL CONTINENCE rather than general sense-restraint, SERENITY rather than happiness, INTENTION, REPAYMENT rather than ambiguous badala and giver resentment.",
+    "Metadata/introduction and17.1–17.4 retain FAITH PRESENT/SCRIPTURAL OBSERVANCE ABSENT question after Chapter16 scripture authority, THREE qualities classify religious practice. Faith SATTVIC/RAJASIC/TAMASIC FROM OWN SVABHAVA, same qualities govern nature/conduct.17.3 SATTVA is INNER DISPOSITION rather than ONLY one good quality, person MADE OF FAITH/WHATEVER FAITH THAT PERSON IS. Worship class signs ranked GODS versus YAKSHAS/RAKSHASAS versus DEPARTED SPIRITS/HOSTS OF BEINGS, not collapsed or modernised.",
+    "17.5–17.10 retain DREADFUL UNSCRIPTURAL AUSTERITIES/PRETENCE/EGO/DESIRE/ATTACHMENT motives, harm BODY ELEMENTS AND KRISHNA INDWELLING, SENSELESS/DESTRUCTIVE ASURIC RESOLVE, condemnation injury AND unauthorised discipline. THREEFOLD preferred FOOD/SACRIFICE/AUSTERITY/GIVING announced, classified qualities AND stated motive/manner. SATTVIC foods all LIFE/VITALITY/STRENGTH/HEALTH/HAPPINESS/SATISFACTION plus JUICY/NOURISHING/SUSTAINING/PLEASING, no added oily criterion from Sanskrit in place of approved English’s sustaining description. RAJASIC EXCESSIVELY bitter/SOUR/SALTY/HOT/PUNGENT/DRY/BURNING cause PAIN/DISTRESS/ILLNESS, qualified excess retained. TAMASIC STOOD TOO LONG/LOST TASTE/PUTRID/STALE/ANOTHER LEFTOVERS/RITUALLY IMPURE; UCCHISHTA meal leavings/AMEDHYA impure OR unsuitable SACRIFICE, both spoilage and RITUAL categories remain.",
+    "17.11–17.16 retain SATTVIC sacrifice PRESCRIBED RULE/NO REWARD EXPECTATION/MIND THIS OUGHT BE OFFERED, both observance and fruit-freedom. RAJASIC REWARD OR DISPLAY/religious standing, motive opposed duty; TAMASIC lacks ALL PROCEDURE/FOOD DISTRIBUTION/MANTRAS/OFFICIANT GIFTS/FAITH, DAKSHINA explicit part. BODY AUSTERITY honours GODS/TWICE-BORN/TEACHERS/WISE, TWICE-BORN specifically BRAHMIN/KSHATRIYA/VAISHYA CLASSES ENTITLED VEDIC INITIATION, no removal or broadening eligibility. PURITY/STRAIGHTFORWARDNESS/BRAHMACHARYA EXPLICIT SEXUAL CONTINENCE/NONINJURY. SPEECH NO AGITATION/TRUTHFUL/PLEASING/BENEFICIAL PLUS REGULAR SACRED RECITATION AND STUDY, ordinary AND religious speech. MIND SERENITY/GENTLENESS/SILENCE/SELF-RESTRAINT/PURE INTENTION, silence includes thought restraint AND absence speech; body/speech/mind complete.",
+    "17.17–17.22 retain SATTVIC THREE AUSTERITIES/DISCIPLINED/DEEP FAITH/NO REWARD, inward motive plus practices. RAJASIC RECOGNITION/HONOUR/REVERENCE/PRETENCE, UNSTABLE AND IMPERMANENT, others’ ESTEEM intended reward. TAMASIC DELUDED OBSTINACY/SELF TORMENT/DESTROY ANOTHER, condemnation SELF-INFLICTED SUFFERING AND ENEMY-DESTRUCTION, no softening into generic effort. SATTVIC GIFT OUGHT GIVE/NO EXPECTED REPAYMENT/PROPER PLACE/TIME/WORTHY RECIPIENT; PATRA fitting/qualified and ALL requirements retained. RAJASIC REPAYMENT/REWARD/GRUDGINGLY, giver claims result OR RESENTS PARTING; TAMASIC IMPROPER PLACE/TIME/UNSUITABLE RECIPIENT/NO RESPECT/CONTEMPT. Worthiness/occasion/manner requirements not erased or equated with all giving.",
+    "17.23–17.28 retain OM TAT SAT THREEFOLD BRAHMAN DESIGNATION, ANCIENT ESTABLISHMENT BRAHMINS/VEDAS/SACRIFICES, origin AND authority; those SPEAK OF BRAHMAN begin PRESCRIBED SACRIFICE/GIVING/AUSTERITY ALWAYS OM. TAT means THAT, LIBERATION SEEKERS/VARIOUS ACTS/NO FRUIT AIM, directs acts BRAHMAN rather than reward. SAT BEING OR REALITY/GOODNESS/COMMENDABLE ACTION, PARTHA address; STEADFASTNESS SACRIFICE/AUSTERITY/GIVING AND ACTS FOR THEIR PURPOSE Sat, maintenance and serving acts both retained. All OFFERED/GIVEN/AUSTERISED/OTHER ACTS WITHOUT FAITH ASAT and NO WORTH HEREAFTER OR HERE, life AND after death, faith necessary alongside OBSERVANCE/MOTIVES, not an optional emotional addition.",
+    "All3 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXVII public-domain sequence/terminology comparison; ORIGINAL ENGLISH writing translated Nepali, not reproduced Telang. CLASSICAL SANSKRIT17.23 original OM/THREEFOLD DESIGNATION/RELATION VEDIC PRACTICES checked against Sanskrit verse/commentarial discussion. All FOUR URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections applied; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "श्रद्धा, भोजन, यज्ञ, तपस्या, दान र ओम तत् सत् का बारेमा प्रत्येक श्लोकको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "श्रद्धा, भोजन, यज्ञ, तपस्या, दान र ओम तत् सत् का बारेमा प्रत्येक श्लोकको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "देहधारी व्यक्तिको आफ्नै प्रकृतिबाट उत्पन्न हुन्छ।",
+      "after": "देहधारी व्यक्तिको आफ्नै स्वभावबाट उत्पन्न हुन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "कृष्णले तिनका उद्देश्यहरू पहिचान गर्छन्।",
+      "after": "कृष्णले तिनका प्रेरक कारणहरू पहिचान गर्छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "तिनका उद्देश्य र गर्ने तरिकाअनुसार",
+      "after": "तिनका प्रेरक कारण र गर्ने तरिकाअनुसार",
+      "occurrences": 1
+    },
+    {
+      "before": "रसिलो, स्निग्ध, पौष्टिक तथा मनमोहक",
+      "after": "रसिलो, पोषक, शरीरलाई टिकाइराख्ने तथा मनपर्ने",
+      "occurrences": 1
+    },
+    {
+      "before": "रसिलो, स्निग्ध, पौष्टिक र मनमोहक",
+      "after": "रसिलो, पोषक, शरीरलाई टिकाइराख्ने र मनपर्ने",
+      "occurrences": 1
+    },
+    {
+      "before": "पीडा, शोक र रोग",
+      "after": "पीडा, व्यथा र रोग",
+      "occurrences": 2
+    },
+    {
+      "before": "धार्मिक दृष्टिले अशुद्ध भोजन",
+      "after": "अनुष्ठानिक दृष्टिले अशुद्ध भोजन",
+      "occurrences": 2
+    },
+    {
+      "before": "कृष्णले यस उद्देश्यलाई",
+      "after": "कृष्णले यस प्रेरक कारणलाई",
+      "occurrences": 1
+    },
+    {
+      "before": "*ब्रह्मचर्य* अर्थात् इन्द्रिय संयम",
+      "after": "*ब्रह्मचर्य* अर्थात् यौन संयम",
+      "occurrences": 1
+    },
+    {
+      "before": "मनको प्रसन्नता, सौम्यता",
+      "after": "मनको शान्ति, सौम्यता",
+      "occurrences": 1
+    },
+    {
+      "before": "मानसिक तपस्यामा प्रसन्नता, सौम्यता",
+      "after": "मानसिक तपस्यामा शान्ति, सौम्यता",
+      "occurrences": 1
+    },
+    {
+      "before": "उद्देश्यको शुद्धता",
+      "after": "अभिप्रायको शुद्धता",
+      "occurrences": 2
+    },
+    {
+      "before": "तिनको आन्तरिक उद्देश्यले",
+      "after": "तिनको आन्तरिक प्रेरक कारणले",
+      "occurrences": 1
+    },
+    {
+      "before": "यो वर्गीकरण यिनै उद्देश्यहरू र",
+      "after": "यो वर्गीकरण यिनै प्रेरक कारणहरू र",
+      "occurrences": 1
+    },
+    {
+      "before": "बदलाको अपेक्षा",
+      "after": "प्रतिदानको अपेक्षा",
+      "occurrences": 4
+    },
+    {
+      "before": "बदलाका लागि",
+      "after": "प्रतिदानका लागि",
+      "occurrences": 2
+    },
+    {
+      "before": "वा त्यो त्याग्दा खिन्न हुन्छ।",
+      "after": "वा त्यो त्याग्नुपर्दा रिसराग राख्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यी उद्देश्यहरूले राजसिक दानलाई",
+      "after": "यी प्रेरक कारणहरूले राजसिक दानलाई",
+      "occurrences": 1
+    },
+    {
+      "before": "पहिले नै छुट्याइएका नियम र उद्देश्यहरूका अतिरिक्त",
+      "after": "पहिले नै छुट्याइएका नियम र प्रेरक कारणहरूका अतिरिक्त",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ।",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्।",
+      "after": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit source first, then verify the current committed application build, generated content, scripture/search services, social previews and local HTTP.",
+  "translationSha256AfterCorrections": "e4617bff3f6e35a00f224506f5f35efcdcfe64026910d23df6da809c2f1ffc92",
+  "correctionsAppliedAtCommitBaseline": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca"
+}

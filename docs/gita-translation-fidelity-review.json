@@ -5563,6 +5563,61 @@
       ]
     },
     {
+      "language": "ne",
+      "chapter": 8,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-08.md",
+      "translationSha256": "39821fd9d063ff61885ea71109b28638c2cf85c026df2a34b73bd6c44dedaa7b",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all 28 complete Meaning/Explanation pairs and all three complete Sources against approved English. Applied corrections clarify English-original Nepali provenance, BEINGS rather than ambiguous bhutas, own ESSENTIAL NATURE, OUTGOING visarga rather than a new renunciation definition, PRESIDING rather than being situated, STATE rather than potential mood language, faculties, explicit OBJECT OF CONTEMPLATION, CELIBACY rather than general restraint, DAILY remembrance, contrast rather than contradiction, the FOUR-AGE CYCLE, HELPLESSNESS attached to DAYBREAK arising, BRIGHT/DARK COURSES without confusion with the personal name Krishna, ENDURING rather than an added eternal qualification, and complete Devanagari/IAST source provenance.",
+        "8.1–8.7 retain ALL six Chapter7 terms and questions about Brahman/self/action/beings/divine/sacrifice, Krishna addressed highest Person/Madhusudana, HERE IN BODY sacrifice-lord and disciplined selves knowing him AT DEPARTURE. Brahman SUPREME IMPERISHABLE, own essential nature adhyatma, outgoing visarga bringing conditions of beings into existence, productive/sacrificial sending-forth or offering sense, action beyond an immediate personal choice. Perishable adhibhuta, divine PERSON, KRISHNA HIMSELF sacrifice-lord IN BODY and connected changing/presiding/sacrifice-grounding domains. Remembering ME ALONE at final departure yields HIS STATE with NO DOUBT, mad-bhava state/being and precise divine relation differing across traditions preserved. WHATEVER state remembered leads to THAT VERY state through habitual formation, therefore remember KRISHNA AT ALL TIMES AND FIGHT, BOTH mind/understanding offered to him with CERTAIN attainment; no pacifist reframing.",
+        "8.8–8.14 retain repeated-practice yoga, attention GOING NOWHERE ELSE and continuing contemplation OF SUPREME DIVINE PERSON yielding HIM. ALL ancient SEER/RULER/subtler-than-subtle/ALL SUSTAINER/form BEYOND THOUGHT/SUN-LIKE/beyond darkness attributes and devotion/unwavering mind/yoga-power/LIFE-BREATH BETWEEN BROWS AT DEATH remain. Veda-knowers proclaim imperishable goal, striving ascetics WITHOUT ATTACHMENT enter it and seekers practise BRAHMACARYA with explicit CELIBACY AND DISCIPLINED SACRED LIFE. ALL sensory gateways restrained, mind IN HEART and prana IN HEAD, then OM SINGLE SYLLABLE THAT IS BRAHMAN and REMEMBER ME while leaving body yields HIGHEST destination. Constant AND DAILY remembrance with NO OTHER END makes Krishna EASY TO REACH, devotional life prepares final concentration.",
+        "8.15–8.22 retain great souls’ SUPREME FULFILMENT/no rebirth as IMPERMANENT ABODE OF SUFFERING, ALL WORLDS INCLUDING BRAHMA’S return yet KRISHNA attainment NO FURTHER BIRTH. Explicit CREATOR BRAHMA with measurable cosmic time distinct from IMPERISHABLE BRAHMAN; highest realm’s longer residence still inferior to beyond-world destination. BOTH day AND night each THOUSAND YUGAS; here YUGA explicitly COMPLETE FOUR-AGE CYCLE, with Shridhara/caturyuga source note. ALL manifest forms arise from unmanifest AT DAY and dissolve into SAME unmanifest AT NIGHT; SAME multitude repeatedly arises HELPLESSLY AT DAYBREAK, avaśa no control over cosmic alternation. ANOTHER eternal unmanifest beyond this cyclical unmanifest remains WHEN ALL BEINGS PERISH, not temporary absence of forms. Highest IMPERISHABLE/UNMANIFEST destination NO RETURN identified KRISHNA’S SUPREME DHAMA with abode/domain/luminous-presence range. ALL BEINGS WITHIN SUPREME PERSON and WORLD PERVADED BY HIM, UNDIVIDED DEVOTION/no separate highest end as means.",
+        "8.23–8.28 retain TIME OR COURSE qualification, TWO departures/nonreturn versus renewed birth, kala as TIME and periods named in next verses. ALL FIRE/LIGHT/DAY/BRIGHT LUNAR FORTNIGHT/SIX MONTHS NORTHERN SUN COURSE yield BRAHMAN for its knowers, versus SMOKE/NIGHT/DARK LUNAR FORTNIGHT/SIX MONTHS SOUTHERN COURSE yielding LUNAR LIGHT THEN RETURN. Distinct light/dark courses, LUNAR destination not BRAHMAN, regarded WORLD’S ENDURING PATHS with outcomes nonreturn/return. Knowing BOTH removes delusion; ALWAYS ESTABLISHED IN YOGA for entire life returns to 8.7 remembrance command. Beyond ALL MERITORIOUS FRUITS through VEDAS/SACRIFICES/AUSTERITIES/GIFTS to SUPREME PRIMORDIAL STATE; ordinary religious rewards acknowledged meritorious but distinguished from highest state, changed destination rather than more benefits within recurring existence.",
+        "All three Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b and local transcription corrections, displayed DEVANAGARI/generated IAST restored to Nepali Source1, modern UPSTREAM translation/commentary not imported, named Unlicense. Telang1882 volumeVIII ChapterVIII public-domain sequence/terminology comparison and original English writing translated to Nepali rather than reproduction. Original Sanskrit 8.17 commentaries attribute FOUR-AGE COMPLETE CYCLE interpretation explicitly to SHRIdHARA and caturyuga. All FOUR URLs, citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Corrections applied and full source fingerprints bound; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "ne",
+      "chapter": 9,
+      "versePairs": 34,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+      "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+      "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-09.md",
+      "translationSha256": "9c05e135e1386e3b50053956e1c2f5220e863ec8ee3192152cb9a291fba232c8",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all 34 complete Meaning/Explanation pairs and all three complete Sources against approved English. Applied corrections address resentment rather than added envy, harmful rather than merely inauspicious, sending-forth as renewed manifestation, AS THOUGH uninvolved and active SOURCEHOOD, HIGHER NATURE, failure to know rather than intrinsic inability, lost understanding, ONE rather than uniform form, literal ancestral offering and healing OR sacrificial PLANT, consuming fire, ancestral source, IMMORTALITY rather than nectar, EXHAUSTED rather than merely diminished merit, sacrifice TO KRISHNA rather than HIS ritual, self-discipline, favourable/unfavourable fruits, regarded GOOD without implying an ascetic status, enduring peace and neutral 9.32 list punctuation. English-original Nepali provenance and displayed Devanagari/IAST restored.",
+        "9.1–9.6 retain Arjuna WITHOUT RESENTFUL FAULT-FINDING, MOST SECRET knowledge AND realised understanding, freedom from harmful/evil, ROYAL knowledge/secret as preeminence, highest purifier/DIRECTLY REALISABLE/DHARMA-CONFORMING/EASY/IMPERISHABLE teaching. NO FAITH leads failure to reach Krishna and BIRTH-DEATH CYCLE, while attaining him releases. UNMANIFEST FORM pervades WHOLE WORLD, ALL BEINGS IN HIM but HE NOT IN THEM in 9.4; 9.5 explicitly says BEINGS NOT IN HIM, preserving both declarations without harmonising them. Sovereign yoga/self SUSTAINS AND PRODUCES beings WITHOUT residence in them; GREAT WIND everywhere ALWAYS WITHIN SPACE supplies the comparison.",
+        "9.7–9.16 retain ALL beings entering MY NATURE at KALPA END and sent forth at KALPA BEGINNING, repeated WHOLE multitude POWERLESS under nature while KRISHNA COMMANDS his OWN nature. Creation ACTION yet NOT BINDING, AS THOUGH uninvolved and UNATTACHED while active sourcehood remains, prakriti produces BOTH moving/unmoving UNDER HIS SUPERVISION and world CONTINUES TURNING. Deluded disregard HUMAN-BODIED Krishna without knowing HIGHER NATURE/GREAT LORD OF BEINGS, HOPES/ACTIONS/KNOWLEDGE ALL FRUITLESS, rakshasa/asura deluding nature versus MAHATMAS DIVINE NATURE/IMPERISHABLE ORIGIN/UNDIVIDED worship. ALL praise/STRIVING/FIRM VOWS/PHYSICAL BOWING/DEVOTION/CONTINUAL UNION retained. Knowledge-sacrifice approaches ONE/DISTINCT/MANIFOLD/FACES EVERYWHERE, different philosophical readings left open. ALL VEDIC RITE/SACRIFICE/ANCESTRAL OFFERING/HEALING OR SACRIFICIAL PLANT/MANTRA/CLARIFIED BUTTER/FIRE/OFFERED OBLATION identified with Krishna; aushadha range PLANTS/FOOD/MEDICINAL SUBSTANCES remains in Explanation.",
+        "9.17–9.25 retain ALL father/MOTHER/sustainer/GRANDFATHER/known object/purifier/OM/RIG-SAMA-YAJUR VEDAS, immediate/ANCESTRAL life sources, destination/supporter/LORD/WITNESS/dwelling/REFUGE/FRIEND/origin/DISSOLUTION/abiding ground/resting place/IMPERISHABLE SEED. Gives HEAT, BOTH WITHHOLDS AND RELEASES RAIN, BOTH IMMORTALITY AND DEATH and SAT/ASAT existence/nonexistence, with MANIFEST/UNMANIFEST sense in Explanation. THREE VEDA knowers/SOMA drinkers/purified sins/SACRIFICES TO KRISHNA seeking HEAVEN attain INDRA realm/divine pleasures, until merit EXHAUSTED then MORTAL RETURN and repeated going-coming. ME ALONE contemplation/constant devotion, yoga-kshema gaining LACKED/keeping GAINED personally carried by KRISHNA. Other-deity FAITHFUL worship sacrifices TO HIM ALONE yet NOT PROPER manner because no TRUE knowledge of HIM as ENJOYER AND LORD OF ALL sacrifices, then FALL AWAY. ALL FOUR destination pairs remain GODS→GODS/ANCESTORS→ANCESTORS/SPIRITS→SPIRITS/HIS WORSHIPPERS→HIM; bhuta in9.25 retains SPIRITS meaning distinct from ordinary BEINGS elsewhere.",
+        "9.26–9.31 retain any LEAF/FLOWER/FRUIT/WATER WITH DEVOTION from SELF-DISCIPLINED SINCERE giver, bhakti qualifies BOTH act AND giver, ashnami literally I EAT/PARTAKE. ALL whatever DO/EAT/SACRIFICE/GIVE/AUSTERITY made OFFERING TO KRISHNA, BOTH FAVOURABLE AND UNFAVOURABLE fruits bind, release through renunciation-yoga while ACTIVITY CONTINUES and liberated person COMES TO HIM. EQUAL ALL BEINGS/none HATEFUL OR SPECIALLY DEAR stands beside mutual DWELLING WITH DEVOTEES, no harmonising away either. EVEN VERY BAD CONDUCT person if UNDIVIDED DEVOTION is to be regarded GOOD because RIGHTLY DIRECTED RESOLVE; source places decisive weight on EXCLUSIVE WORSHIP, then SOON RIGHTEOUS and ENDURING PEACE with confident MY DEVOTEE DOES NOT PERISH declaration. No added requirement of prior reform or apologetic qualification.",
+        "9.32–9.34 retain literal SINFUL BIRTH/papa-yoni, WOMEN/VAISHYAS/SHUDRAS and HIGHEST DESTINATION through refuge in Krishna. Meaning restored to English comma list rather than an em-dash apposition forcing ONLY Shankara’s grouping. Explanation remains explicit that SHANKARA identifies WOMEN/VAISHYAS/SHUDRAS AS groups of SINFUL BIRTH, while SHRIdHARA treats LOW BIRTH SEPARATELY then AGRICULTURAL VAISHYAS and WOMEN/SHUDRAS EXCLUDED FROM VEDIC STUDY. Grouping difference preserved, no sanitisation. 9.33 MERITORIOUS BRAHMINS AND DEVOTED ROYAL SAGES explicitly HIGHER STANDING with HOW MUCH MORE comparison, IMPERMANENT UNHAPPY WORLD then WORSHIP command. Final ALL FOUR MIND/DEVOTEE/SACRIFICE/PHYSICAL BOW commands to HIM, self JOINED and HIM AS HIGHEST END yields HIM, future repetition in18.65 preserved.",
+        "All three Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed Devanagari/generated IAST/local corrections/no modern UPSTREAM prose import, named Unlicense. Telang1882 volumeVIII ChapterIX public-domain sequence/terminology comparison and original writing not reproduced. Shankara/Shridhara ORIGINAL SANSKRIT consulted DIRECTLY for 9.32 grouping comparison, English explanation NEWLY WRITTEN and translated here. All FOUR URLs, citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Full source fingerprints bound; source commit and verification remain."
+      ]
+    },
+    {
       "language": "or",
       "chapter": 1,
       "versePairs": 47,
@@ -9540,20 +9595,14 @@
   ],
   "nextReview": {
     "language": "ne",
-    "chapter": 8,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "all28 complete Meaning/Explanation pairs",
-      "all3 complete Sources"
-    ],
+    "chapter": 10,
+    "completedRanges": [],
     "remainingRanges": [
-      "review and apply the 31 proposed correction operations in ne-08.json",
-      "commit corrected source first",
-      "verify build, generated assets, scripture/search services, social previews and local HTTP before counting Chapter 8"
+      "full comparison of metadata, introduction, all42 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
+      "commit source then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/ne-08.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -11184,12 +11233,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 385,
-    "remainingManuscripts": 227,
-    "reviewedVersePairs": 15031,
-    "remainingVersePairs": 8803
+    "reviewedManuscripts": 387,
+    "remainingManuscripts": 225,
+    "reviewedVersePairs": 15093,
+    "remainingVersePairs": 8741
   },
-  "validationStatus": "Nepali Chapters6–7 source committed first at2ea3b6c242. Passed310 tests, translation checks, full current committed-source production website build with independent corpus expansion, excluding247 unfinished untracked English drafts after a build including them failed for missing final Sources, all612-manuscript structural audit, all630 Gita payload comparisons and8108 actual searches including1240 complete Nepali Chapters1–7 Meaning/Explanation searches plus2804 each for all Japanese/Hebrew blocks. Original701 Sanskrit/IAST verses unchanged against pre-expansion477f6499ae. All385 reviewed fingerprints match, covering15031/23834 pairs;227 manuscripts and8803 pairs remain across13 unfinished editions. All665 Gita social previews verified and both corrected local HTTP payloads match.21 of34 Gita translation editions fully reviewed, including all Japanese/Hebrew chapters. Next is Nepali8. Unrelated drafts/helpers remain uncommitted. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Nepali Chapters 8–9 fully compared and corrected: all 62 complete Meaning/Explanation pairs, metadata, introductions and all Sources. Semantic review covers 387/612 manuscripts and 15,093/23,834 verse pairs; 225 manuscripts and 8,741 pairs remain across 13 unfinished editions. This source batch awaits verification after its commit. Existing checks retain the previous 385-manuscript Gita boundary at 2ea3b6c242, including Nepali Chapters 1–7 and all Japanese/Hebrew chapters. Twenty-one Gita translation editions remain fully reviewed. Current committed app includes the independent corpus expansion; unrelated unfinished English drafts remain uncommitted and excluded from production verification after the prior draft-inclusive build failed for missing Sources. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity. Next is full Nepali Chapter 10 comparison.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -11542,11 +11591,23 @@
       "versePairs": 28,
       "completeProseCompared": true,
       "comparedVersePairs": 28,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/ne-08.json",
       "queueFileAvailable": true,
-      "nextAction": "Review and integrate proposed corrections, commit source, then verify current production build, generated assets, actual scripture/search services, social previews and local HTTP before counting the full chapter."
+      "nextAction": "Full comparison and corrections complete; commit source then verify."
+    },
+    {
+      "language": "ne",
+      "chapter": 9,
+      "versePairs": 34,
+      "completeProseCompared": true,
+      "comparedVersePairs": 34,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "queueFile": "docs/gita-fidelity-queues/ne-09.json",
+      "queueFileAvailable": true,
+      "nextAction": "Full comparison and corrections complete; commit source then verify."
     }
   ],
   "hebrewEdition": {

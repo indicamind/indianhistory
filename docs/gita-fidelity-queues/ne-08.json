@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "2ea3b6c242264d44bca38f65634b0e3f3e529e51",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,12 +20,12 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata/introduction, all 28 complete Meaning/Explanation pairs and all three complete Sources against approved English. Manuscript remains unchanged and uncounted pending application, source commit and verification. Proposed corrections clarify English-original Nepali provenance, BEINGS rather than ambiguous bhutas, own ESSENTIAL NATURE, OUTGOING visarga rather than a new renunciation definition, PRESIDING rather than being situated, STATE rather than potential mood language, faculties, explicit OBJECT OF CONTEMPLATION, CELIBACY rather than general restraint, DAILY remembrance, contrast rather than contradiction, the FOUR-AGE CYCLE, HELPLESSNESS attached to DAYBREAK arising, BRIGHT/DARK COURSES without confusion with the personal name Krishna, ENDURING rather than an added eternal qualification, and complete Devanagari/IAST source provenance.",
+    "Directly compared complete metadata/introduction, all 28 complete Meaning/Explanation pairs and all three complete Sources against approved English. Applied corrections clarify English-original Nepali provenance, BEINGS rather than ambiguous bhutas, own ESSENTIAL NATURE, OUTGOING visarga rather than a new renunciation definition, PRESIDING rather than being situated, STATE rather than potential mood language, faculties, explicit OBJECT OF CONTEMPLATION, CELIBACY rather than general restraint, DAILY remembrance, contrast rather than contradiction, the FOUR-AGE CYCLE, HELPLESSNESS attached to DAYBREAK arising, BRIGHT/DARK COURSES without confusion with the personal name Krishna, ENDURING rather than an added eternal qualification, and complete Devanagari/IAST source provenance.",
     "8.1–8.7 retain ALL six Chapter7 terms and questions about Brahman/self/action/beings/divine/sacrifice, Krishna addressed highest Person/Madhusudana, HERE IN BODY sacrifice-lord and disciplined selves knowing him AT DEPARTURE. Brahman SUPREME IMPERISHABLE, own essential nature adhyatma, outgoing visarga bringing conditions of beings into existence, productive/sacrificial sending-forth or offering sense, action beyond an immediate personal choice. Perishable adhibhuta, divine PERSON, KRISHNA HIMSELF sacrifice-lord IN BODY and connected changing/presiding/sacrifice-grounding domains. Remembering ME ALONE at final departure yields HIS STATE with NO DOUBT, mad-bhava state/being and precise divine relation differing across traditions preserved. WHATEVER state remembered leads to THAT VERY state through habitual formation, therefore remember KRISHNA AT ALL TIMES AND FIGHT, BOTH mind/understanding offered to him with CERTAIN attainment; no pacifist reframing.",
     "8.8–8.14 retain repeated-practice yoga, attention GOING NOWHERE ELSE and continuing contemplation OF SUPREME DIVINE PERSON yielding HIM. ALL ancient SEER/RULER/subtler-than-subtle/ALL SUSTAINER/form BEYOND THOUGHT/SUN-LIKE/beyond darkness attributes and devotion/unwavering mind/yoga-power/LIFE-BREATH BETWEEN BROWS AT DEATH remain. Veda-knowers proclaim imperishable goal, striving ascetics WITHOUT ATTACHMENT enter it and seekers practise BRAHMACARYA with explicit CELIBACY AND DISCIPLINED SACRED LIFE. ALL sensory gateways restrained, mind IN HEART and prana IN HEAD, then OM SINGLE SYLLABLE THAT IS BRAHMAN and REMEMBER ME while leaving body yields HIGHEST destination. Constant AND DAILY remembrance with NO OTHER END makes Krishna EASY TO REACH, devotional life prepares final concentration.",
     "8.15–8.22 retain great souls’ SUPREME FULFILMENT/no rebirth as IMPERMANENT ABODE OF SUFFERING, ALL WORLDS INCLUDING BRAHMA’S return yet KRISHNA attainment NO FURTHER BIRTH. Explicit CREATOR BRAHMA with measurable cosmic time distinct from IMPERISHABLE BRAHMAN; highest realm’s longer residence still inferior to beyond-world destination. BOTH day AND night each THOUSAND YUGAS; here YUGA explicitly COMPLETE FOUR-AGE CYCLE, with Shridhara/caturyuga source note. ALL manifest forms arise from unmanifest AT DAY and dissolve into SAME unmanifest AT NIGHT; SAME multitude repeatedly arises HELPLESSLY AT DAYBREAK, avaśa no control over cosmic alternation. ANOTHER eternal unmanifest beyond this cyclical unmanifest remains WHEN ALL BEINGS PERISH, not temporary absence of forms. Highest IMPERISHABLE/UNMANIFEST destination NO RETURN identified KRISHNA’S SUPREME DHAMA with abode/domain/luminous-presence range. ALL BEINGS WITHIN SUPREME PERSON and WORLD PERVADED BY HIM, UNDIVIDED DEVOTION/no separate highest end as means.",
     "8.23–8.28 retain TIME OR COURSE qualification, TWO departures/nonreturn versus renewed birth, kala as TIME and periods named in next verses. ALL FIRE/LIGHT/DAY/BRIGHT LUNAR FORTNIGHT/SIX MONTHS NORTHERN SUN COURSE yield BRAHMAN for its knowers, versus SMOKE/NIGHT/DARK LUNAR FORTNIGHT/SIX MONTHS SOUTHERN COURSE yielding LUNAR LIGHT THEN RETURN. Distinct light/dark courses, LUNAR destination not BRAHMAN, regarded WORLD’S ENDURING PATHS with outcomes nonreturn/return. Knowing BOTH removes delusion; ALWAYS ESTABLISHED IN YOGA for entire life returns to 8.7 remembrance command. Beyond ALL MERITORIOUS FRUITS through VEDAS/SACRIFICES/AUSTERITIES/GIFTS to SUPREME PRIMORDIAL STATE; ordinary religious rewards acknowledged meritorious but distinguished from highest state, changed destination rather than more benefits within recurring existence.",
-    "All three Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b and local transcription corrections, displayed DEVANAGARI/generated IAST currently omitted in Nepali Source1 and proposed for restoration, modern UPSTREAM translation/commentary not imported, named Unlicense. Telang1882 volumeVIII ChapterVIII public-domain sequence/terminology comparison and original English writing translated to Nepali rather than reproduction. Original Sanskrit 8.17 commentaries attribute FOUR-AGE COMPLETE CYCLE interpretation explicitly to SHRIdHARA and caturyuga. All FOUR URLs, citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Proposed corrections are not yet applied; full manuscript remains uncounted until corrected source is committed and verified."
+    "All three Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b and local transcription corrections, displayed DEVANAGARI/generated IAST restored to Nepali Source1, modern UPSTREAM translation/commentary not imported, named Unlicense. Telang1882 volumeVIII ChapterVIII public-domain sequence/terminology comparison and original English writing translated to Nepali rather than reproduction. Original Sanskrit 8.17 commentaries attribute FOUR-AGE COMPLETE CYCLE interpretation explicitly to SHRIdHARA and caturyuga. All FOUR URLs, citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Corrections applied and full source fingerprints bound; source commit and verification remain."
   ],
   "corrections": [
     {
@@ -49,9 +49,10 @@
       "occurrences": 1
     },
     {
-      "before": "विसर्ग (त्याग वा सृजनको कर्म)",
-      "after": "विसर्ग (बाहिर प्रवाहित गर्ने क्रिया)",
-      "occurrences": 1
+      "before": "प्राणीहरूका भाव उत्पन्न गर्ने विसर्ग (त्याग वा सृजनको कर्म) नै कर्म कहलाइन्छ।",
+      "after": "जीवित प्राणीहरूका अवस्थाहरूलाई अस्तित्वमा ल्याउने विसर्ग (बाहिर प्रवाहित गर्ने क्रिया) नै कर्म कहलाइन्छ।",
+      "occurrences": 1,
+      "reason": "Preserve the complete outgoing-act clause and conditions of living beings without an added renunciation definition."
     },
     {
       "before": "जे बदलिन्छ, जे अधिष्ठित छ, र जे यज्ञ ग्रहण गर्छ",
@@ -184,5 +185,7 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Review and integrate proposed corrections, commit source, then verify current production build, generated assets, actual scripture/search services, social previews and local HTTP before counting the full chapter."
+  "nextAction": "Commit source first, then verify the current committed application build, generated content, scripture/search services, social previews and local HTTP.",
+  "translationSha256AfterCorrections": "39821fd9d063ff61885ea71109b28638c2cf85c026df2a34b73bd6c44dedaa7b",
+  "correctionsAppliedAtCommitBaseline": "1898a19a10d1401cd76fbc663ed7c1748531b93b"
 }

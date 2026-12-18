@@ -1,0 +1,188 @@
+{
+  "language": "ne",
+  "chapter": 8,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-08.md",
+  "translationSha256BeforeCorrections": "a276b23380646bdebd0d1c4c99b836510efffe793cc59e06f1a7c6b4e16ff6c4",
+  "reviewedAtSourceCommit": "2ea3b6c242264d44bca38f65634b0e3f3e529e51",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all 28 complete Meaning/Explanation pairs and all three complete Sources against approved English. Manuscript remains unchanged and uncounted pending application, source commit and verification. Proposed corrections clarify English-original Nepali provenance, BEINGS rather than ambiguous bhutas, own ESSENTIAL NATURE, OUTGOING visarga rather than a new renunciation definition, PRESIDING rather than being situated, STATE rather than potential mood language, faculties, explicit OBJECT OF CONTEMPLATION, CELIBACY rather than general restraint, DAILY remembrance, contrast rather than contradiction, the FOUR-AGE CYCLE, HELPLESSNESS attached to DAYBREAK arising, BRIGHT/DARK COURSES without confusion with the personal name Krishna, ENDURING rather than an added eternal qualification, and complete Devanagari/IAST source provenance.",
+    "8.1–8.7 retain ALL six Chapter7 terms and questions about Brahman/self/action/beings/divine/sacrifice, Krishna addressed highest Person/Madhusudana, HERE IN BODY sacrifice-lord and disciplined selves knowing him AT DEPARTURE. Brahman SUPREME IMPERISHABLE, own essential nature adhyatma, outgoing visarga bringing conditions of beings into existence, productive/sacrificial sending-forth or offering sense, action beyond an immediate personal choice. Perishable adhibhuta, divine PERSON, KRISHNA HIMSELF sacrifice-lord IN BODY and connected changing/presiding/sacrifice-grounding domains. Remembering ME ALONE at final departure yields HIS STATE with NO DOUBT, mad-bhava state/being and precise divine relation differing across traditions preserved. WHATEVER state remembered leads to THAT VERY state through habitual formation, therefore remember KRISHNA AT ALL TIMES AND FIGHT, BOTH mind/understanding offered to him with CERTAIN attainment; no pacifist reframing.",
+    "8.8–8.14 retain repeated-practice yoga, attention GOING NOWHERE ELSE and continuing contemplation OF SUPREME DIVINE PERSON yielding HIM. ALL ancient SEER/RULER/subtler-than-subtle/ALL SUSTAINER/form BEYOND THOUGHT/SUN-LIKE/beyond darkness attributes and devotion/unwavering mind/yoga-power/LIFE-BREATH BETWEEN BROWS AT DEATH remain. Veda-knowers proclaim imperishable goal, striving ascetics WITHOUT ATTACHMENT enter it and seekers practise BRAHMACARYA with explicit CELIBACY AND DISCIPLINED SACRED LIFE. ALL sensory gateways restrained, mind IN HEART and prana IN HEAD, then OM SINGLE SYLLABLE THAT IS BRAHMAN and REMEMBER ME while leaving body yields HIGHEST destination. Constant AND DAILY remembrance with NO OTHER END makes Krishna EASY TO REACH, devotional life prepares final concentration.",
+    "8.15–8.22 retain great souls’ SUPREME FULFILMENT/no rebirth as IMPERMANENT ABODE OF SUFFERING, ALL WORLDS INCLUDING BRAHMA’S return yet KRISHNA attainment NO FURTHER BIRTH. Explicit CREATOR BRAHMA with measurable cosmic time distinct from IMPERISHABLE BRAHMAN; highest realm’s longer residence still inferior to beyond-world destination. BOTH day AND night each THOUSAND YUGAS; here YUGA explicitly COMPLETE FOUR-AGE CYCLE, with Shridhara/caturyuga source note. ALL manifest forms arise from unmanifest AT DAY and dissolve into SAME unmanifest AT NIGHT; SAME multitude repeatedly arises HELPLESSLY AT DAYBREAK, avaśa no control over cosmic alternation. ANOTHER eternal unmanifest beyond this cyclical unmanifest remains WHEN ALL BEINGS PERISH, not temporary absence of forms. Highest IMPERISHABLE/UNMANIFEST destination NO RETURN identified KRISHNA’S SUPREME DHAMA with abode/domain/luminous-presence range. ALL BEINGS WITHIN SUPREME PERSON and WORLD PERVADED BY HIM, UNDIVIDED DEVOTION/no separate highest end as means.",
+    "8.23–8.28 retain TIME OR COURSE qualification, TWO departures/nonreturn versus renewed birth, kala as TIME and periods named in next verses. ALL FIRE/LIGHT/DAY/BRIGHT LUNAR FORTNIGHT/SIX MONTHS NORTHERN SUN COURSE yield BRAHMAN for its knowers, versus SMOKE/NIGHT/DARK LUNAR FORTNIGHT/SIX MONTHS SOUTHERN COURSE yielding LUNAR LIGHT THEN RETURN. Distinct light/dark courses, LUNAR destination not BRAHMAN, regarded WORLD’S ENDURING PATHS with outcomes nonreturn/return. Knowing BOTH removes delusion; ALWAYS ESTABLISHED IN YOGA for entire life returns to 8.7 remembrance command. Beyond ALL MERITORIOUS FRUITS through VEDAS/SACRIFICES/AUSTERITIES/GIFTS to SUPREME PRIMORDIAL STATE; ordinary religious rewards acknowledged meritorious but distinguished from highest state, changed destination rather than more benefits within recurring existence.",
+    "All three Sources compared: fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b and local transcription corrections, displayed DEVANAGARI/generated IAST currently omitted in Nepali Source1 and proposed for restoration, modern UPSTREAM translation/commentary not imported, named Unlicense. Telang1882 volumeVIII ChapterVIII public-domain sequence/terminology comparison and original English writing translated to Nepali rather than reproduction. Original Sanskrit 8.17 commentaries attribute FOUR-AGE COMPLETE CYCLE interpretation explicitly to SHRIdHARA and caturyuga. All FOUR URLs, citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Proposed corrections are not yet applied; full manuscript remains uncounted until corrected source is committed and verified."
+  ],
+  "corrections": [
+    {
+      "before": "आत्मा, मृत्यु, ब्रह्माण्डीय चक्र र परम गन्तव्यसम्बन्धी सबै 28 श्लोकहरूको मौलिक अर्थ र व्याख्या।",
+      "after": "आत्मा, मृत्यु, ब्रह्माण्डीय चक्र र परम गन्तव्यसम्बन्धी सबै 28 श्लोकहरूको अर्थ र व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "अधिभूत र अधिदैव भूतहरू र दैवी शक्तिसँग",
+      "after": "अधिभूत र अधिदैव प्राणीहरू र दैवी शक्तिसँग",
+      "occurrences": 1
+    },
+    {
+      "before": "आफ्नो स्वरूप स्वभावलाई अध्यात्म भनिन्छ।",
+      "after": "आफ्नै मूल स्वरूपलाई अध्यात्म भनिन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "विसर्ग (त्याग वा सृजनको कर्म)",
+      "after": "विसर्ग (बाहिर प्रवाहित गर्ने क्रिया)",
+      "occurrences": 1
+    },
+    {
+      "before": "जे बदलिन्छ, जे अधिष्ठित छ, र जे यज्ञ ग्रहण गर्छ",
+      "after": "जे बदलिन्छ, जो अधिष्ठाता हो, र जे यज्ञ ग्रहण गर्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "ऊ मेरो भावलाई प्राप्त हुन्छ।",
+      "after": "ऊ मेरो अवस्था प्राप्त गर्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "आफ्नो भाव प्रदान गर्ने वचन",
+      "after": "आफ्नो अवस्था प्राप्त हुने वचन",
+      "occurrences": 1
+    },
+    {
+      "before": "उनको भाव वा सत्ता हो",
+      "after": "उनको अवस्था वा सत्ता हो",
+      "occurrences": 1
+    },
+    {
+      "before": "जुनसुकै भाव स्मरण गरे पनि",
+      "after": "जुनसुकै अवस्था स्मरण गरे पनि",
+      "occurrences": 1
+    },
+    {
+      "before": "हे कुन्तीपुत्र, अन्त्यमा शरीर छोड्दा मानिसले जुन-जुन भावको स्मरण गर्छ, ऊ त्यही भावमा पुग्छ, किनभने ऊ निरन्तर त्यसै भावबाट भावित भएको हुन्छ।",
+      "after": "हे कुन्तीपुत्र, अन्त्यमा शरीर छोड्दा मानिसले जुन-जुन अवस्था स्मरण गर्छ, ऊ त्यही अवस्थामा पुग्छ, किनभने ऊ निरन्तर त्यसैअनुसार ढलिएको हुन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "स्मरण गरिएको भावले नै",
+      "after": "स्मरण गरिएको अवस्थाले नै",
+      "occurrences": 1
+    },
+    {
+      "before": "मानिसले त्यो भावमा गर्ने निरन्तर चिन्तनमार्फत",
+      "after": "मानिसले त्यही अवस्थाबारे गर्ने निरन्तर चिन्तनमार्फत",
+      "occurrences": 1
+    },
+    {
+      "before": "आफ्ना भित्री वृत्तिहरूलाई कृष्णप्रति",
+      "after": "आफ्ना आन्तरिक क्षमताहरूलाई कृष्णप्रति",
+      "occurrences": 1
+    },
+    {
+      "before": "अभ्यासयोगमा जोडिएको र अन्त कतै नजाने मनले निरन्तर चिन्तन गर्ने मानिस परम दिव्य पुरुषमा पुग्छ।",
+      "after": "अभ्यासयोगमा जोडिएको र अन्त कतै नजाने मनले परम दिव्य पुरुषको निरन्तर चिन्तन गर्ने मानिस उनैमा पुग्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "ब्रह्मचर्य—संयम र अनुशासित पवित्र जीवन—",
+      "after": "ब्रह्मचर्य—यौनसम्बन्धबाट विरति र अनुशासित पवित्र जीवन—",
+      "occurrences": 1
+    },
+    {
+      "before": "नित्य र निरन्तर मेरो स्मरण गर्छ",
+      "after": "निरन्तर र दिनहुँ मेरो स्मरण गर्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "त्यो भेद स्पष्ट राख्दा विरोधाभास बुझिन्छ।",
+      "after": "त्यो भेद स्पष्ट राख्दा यहाँ देखाइएको अन्तर बुझिन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँ प्रयोग गरिएको गणनामा, एक युग चार युगहरूको पूर्ण चक्र हो",
+      "after": "यहाँ प्रयोग गरिएको गणनामा, एक युग भनेको चार युग समेट्ने पूर्ण चक्र (चतुर्युग) हो",
+      "occurrences": 1
+    },
+    {
+      "before": "रातको आगमनमा विवश भएर विलीन हुन्छ, र दिनको आगमनमा पुनः उत्पन्न हुन्छ।",
+      "after": "रातको आगमनमा विलीन हुन्छ, र दिनको आगमनमा विवश भएर पुनः उत्पन्न हुन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "शुक्ल र कृष्ण मार्ग",
+      "after": "उज्यालो र अँध्यारो मार्ग",
+      "occurrences": 3
+    },
+    {
+      "before": "शुक्ल मार्गमा अग्नि",
+      "after": "उज्यालो मार्गमा अग्नि",
+      "occurrences": 1
+    },
+    {
+      "before": "यसविपरीत कृष्ण मार्गले",
+      "after": "यसविपरीत अँध्यारो मार्गले",
+      "occurrences": 1
+    },
+    {
+      "before": "कृष्ण मार्गमा धूँवा",
+      "after": "अँध्यारो मार्गमा धूँवा",
+      "occurrences": 1
+    },
+    {
+      "before": "शुक्ल मार्गले पुनरावृत्तिभन्दा",
+      "after": "उज्यालो मार्गले पुनरावृत्तिभन्दा",
+      "occurrences": 1
+    },
+    {
+      "before": "कृष्ण मार्गले चन्द्र गन्तव्यपछि",
+      "after": "अँध्यारो मार्गले चन्द्र गन्तव्यपछि",
+      "occurrences": 1
+    },
+    {
+      "before": "जगत्‌का शाश्वत पथ",
+      "after": "जगत्‌का दीर्घस्थायी पथ",
+      "occurrences": 2
+    },
+    {
+      "before": "पाठकमा `gita/gita` सङ्ग्रहको संशोधन `c6fce39595445768876ddbb8d1268a9c935e1d2b` मा रहेको शास्त्रीय संस्कृत लिप्यङ्कन प्रयोग गरिएको छ, जुन Unlicense अन्तर्गत प्रकाशित छ र यस पाठकद्वारा अभिलेखित स्थानीय लिप्यङ्कन सुधारसहित छ।",
+      "after": "प्रदर्शित देवनागरी र त्यसबाट तयार गरिएको IAST ले `gita/gita` सङ्ग्रहको संशोधन `c6fce39595445768876ddbb8d1268a9c935e1d2b` मा रहेको शास्त्रीय संस्कृत लिप्यङ्कनको अनुसरण गर्छन्, जसमा यस पठन सुविधाद्वारा अभिलेखित स्थानीय लिप्यङ्कन सुधारहरू समावेश छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "[स्रोतको इजाजतपत्र]",
+      "after": "[Unlicense]",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ",
+      "occurrences": 1
+    },
+    {
+      "before": "माथिका अर्थ र व्याख्या देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्; तिनले तेलङ्गको अनुवाद पुनरुत्पादन गर्दैनन्।",
+      "after": "माथिका अर्थ र व्याख्या देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्; तिनले तेलङ्गको अनुवाद पुनरुत्पादन गर्दैनन्।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and integrate proposed corrections, commit source, then verify current production build, generated assets, actual scripture/search services, social previews and local HTTP before counting the full chapter."
+}

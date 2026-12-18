@@ -1,0 +1,99 @@
+{
+  "language": "ne",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "41b93eb5b9f1c3f224092165150ac0fb60c7807945b1125db534f1424c41bdb6",
+  "reviewedAtSourceCommit": "597ef1d2f5ff54e5b7a7f35dbe95515ec64586f0",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all20 complete Meaning/Explanation pairs and all5 complete Sources against approved English. Proposed corrections clarify English-original Nepali provenance, ENDURING tree rather than imperishable, NO RETURN rather than merely no requirement to return, senses WITH MIND SIXTH belonging to nature, takes THESE along, failure to perceive rather than intrinsic inability, UNIVERSAL fire gloss, memory/knowledge LOSS and WHOLE OF ONE’S BEING rather than ambiguous bhava. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "Metadata/introduction retain INVERTED ASHVATTHA WORLDLY EXISTENCE/TREE CUT WITH NONATTACHMENT WEAPON, living-self RELATION TO KRISHNA/BETWEEN BODIES and divine presence SUN/EARTH/FOOD/MEMORY, final PERISHABLE/IMPERISHABLE/SUPREME PERSON distinction.15.1–15.4 retain ENDURING tree ROOTS ABOVE/BRANCHES BELOW/LEAVES VEDIC HYMNS, KNOW TREE=KNOW VEDAS, root SOURCE supporting spreading world/action/sacred teaching. Branches BOTH BELOW AND ABOVE, THREE QUALITIES NOURISH/SENSE OBJECTS NEW SHOOTS; FURTHER ROOTS DOWNWARD HUMAN WORLD BIND BY ACTION. FULL FORM/END/BEGINNING/FIRM FOUNDATION NOT GRASPED HERE, DEEPLY ROOTED tree CUT STRONG NONATTACHMENT WEAPON, sever sustaining attachment/rebirth. THEN SEEK STATE NO RETURN and REFUGE PRIMAL PERSON SOURCE ANCIENT MOVEMENT, detachment followed by refuge in source, end repeated birth.",
+    "15.5–15.9 retain ALL pride/DELUSION freedom, ATTACHMENT FAULT conquered, SELF CONSTANCY/DESIRES TURNED AWAY/PLEASURE-PAIN OPPOSITES freedom/UNDELUDED reach IMPERISHABLE STATE. SUPREME ABODE illuminated by NEITHER SUN NOR MOON NOR FIRE, NO RETURN beyond rebirth, later worldly lights Krishna’s radiance. ETERNAL PORTION OF KRISHNA becomes LIVING SELF, draws NATURE’S SENSES WITH MIND SIXTH. AMSHA portion relation includes SHANKARA APPARENT DIVISION through LIMITING CONDITIONS because SUPREME SELF PARTLESS versus RAMANUJA REAL DEPENDENT CONSTITUENT LORD REALITY. LORD OF BODY ACQUIRES/DEPARTS carries THESE SENSES/MIND like WIND SCENTS FROM SOURCES/RESTING PLACES, SAME SELF continuity DEATH-REBIRTH. All HEARING/SIGHT/TOUCH/TASTE/SMELL AND MIND instruments, self EXPERIENCER distinct from functions.",
+    "15.10–15.12 retain DELUDED FAIL TO PERCEIVE self DEPARTING/REMAINING/EXPERIENCING WITH QUALITIES; KNOWLEDGE-EYE DOES PERCEIVE. STRIVING YOGIS perceive SELF IN THEMSELVES; UNPREPARED SELVES/DEFICIENT UNDERSTANDING do NOT EVEN IF STRIVE, effort needs preparation AND discernment, no promise effort alone sufficient. SUN RADIANCE WHOLE WORLD/MOON/FIRE ALL HIS, opens sustaining-power sequence light/EARTH SUPPORT/PLANT NOURISHMENT/FOOD DIGESTION.",
+    "15.13–15.16 retain ENTER EARTH/SUSTAIN BEINGS BY HIS POWER, SOMA FULL NOURISHING SAP nourishes ALL PLANTS, SOMA explicitly MOON as understood HERE, sources stated directly without modern softening. UNIVERSAL DIGESTIVE FIRE in LIVING BODIES, BOTH PRANA AND APANA VITAL BREATHS, FOUR FOOD KINDS/modes CHEW/DRINK/LICK/SUCK. EVERY HEART divine seat, MEMORY AND KNOWLEDGE AND THEIR DISAPPEARANCE from HIM, ALL VEDAS KNOW HIM ALONE, MAKER VEDANTA/KNOWER VEDAS, knowing FACULTY AND GOAL. TWO PERSONS PERISHABLE/IMPERISHABLE, ALL BEINGS PERISHABLE/UNCHANGED ONE IMPERISHABLE. PRECISE IDENTIFICATION DEBATED: SHANKARA second UNMANIFEST CAUSAL POWER; RAMANUJA BOUND AND LIBERATED SELVES; OTHERS changing BODIES/ENDURING EXPERIENCER, none collapsed into single interpretation. Pair prepares FURTHER THIRD distinction.",
+    "15.17–15.20 retain HIGHEST PERSON ANOTHER DISTINCT FROM BOTH prior categories, SUPREME SELF/IMPERISHABLE LORD/ENTERS AND SUSTAINS ALL THREE WORLDS, support exceeds both. KRISHNA HIMSELF TRANSCENDS PERISHABLE/HIGHER EVEN IMPERISHABLE, recognised WORLD AND VEDA PURUSHOTTAMA, HIGHEST OF THREE. UNDELUDED KNOWING HIM AS SUPREME PERSON KNOWS WHOLE and WORSHIPS WHOLE BEING, BHARATA address, complete DEVOTION directly from supremacy knowledge. MOST SECRET TEACHING/SINLESS ADDRESS/UNDERSTANDING makes TRULY WISE AND ACCOMPLISHED WHAT TO ACCOMPLISH, final BHARATA; alltree/detachment/selfrelation/supremacy teachings gathered.",
+    "All5 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, already-present displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXV public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated Nepali not reproduced Telang. SHANKARA/RAMANUJA ORIGINAL SANSKRIT AMSHA15.7/individual-divine relationship readings;15.16 differing perishable/imperishable identifications distinguished;15.13–14 SOMA MOON and FOUR FOOD MODES with SOME CATEGORY VARIATION preserved. All SIX URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections proposed only; full manuscript uncounted until corrected source committed and verified."
+  ],
+  "corrections": [
+    {
+      "before": "सांसारिक अस्तित्वको वृक्ष, जीवात्मा र परम पुरुषका बारेमा प्रत्येक श्लोकको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "सांसारिक अस्तित्वको वृक्ष, जीवात्मा र परम पुरुषका बारेमा प्रत्येक श्लोकको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "अविनाशी अश्वत्थ वृक्षको वर्णन गरिन्छ",
+      "after": "दीर्घस्थायी अश्वत्थ वृक्षको वर्णन गरिन्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "साधकले त्यस्तो अवस्था खोज्नुपर्छ जहाँबाट फर्कनु पर्दैन।",
+      "after": "साधकले त्यस्तो अवस्था खोज्नुपर्छ जहाँ पुग्नेहरू फर्केर आउँदैनन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रकृतिमा रहेका मनलाई छैटौँ मानेर इन्द्रियहरूलाई आफूतिर तान्छ।",
+      "after": "प्रकृतिसँग सम्बन्धित इन्द्रियहरूलाई, मनलाई छैटौँका रूपमा समेटेर, आफूतिर तान्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "तब त्यसले यी सबको साथमा लैजान्छ",
+      "after": "तब त्यसले यी सबैलाई साथमा लैजान्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "त्यसलाई देख्न सक्दैनन्।",
+      "after": "त्यसलाई देख्दैनन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "शरीरभित्र वैश्वानर अग्नि बनेर",
+      "after": "शरीरभित्र सार्वत्रिक अग्नि (वैश्वानर) बनेर",
+      "occurrences": 1
+    },
+    {
+      "before": "स्मृति, ज्ञान तथा तिनको क्षयको स्रोत",
+      "after": "स्मृति, ज्ञान तथा तिनको लोपको स्रोत",
+      "occurrences": 1
+    },
+    {
+      "before": "सम्पूर्ण भावले",
+      "after": "आफ्नो सम्पूर्ण अस्तित्वले",
+      "occurrences": 2
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ।",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्।",
+      "after": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Chapter15."
+}

@@ -1,0 +1,124 @@
+{
+  "language": "ne",
+  "chapter": 14,
+  "versePairs": 27,
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-14.md",
+  "translationSha256BeforeCorrections": "3bff10919e95fafaca0627c50b689b516610fca82d03c62fccbc6ec3f64efceb",
+  "reviewedAtSourceCommit": "597ef1d2f5ff54e5b7a7f35dbe95515ec64586f0",
+  "completeProseCompared": true,
+  "comparedVersePairs": 27,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all27 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all27 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Proposed corrections clarify English-original Nepali provenance, a freedom noun, outward ACTIVITY and INACTIVITY, operation rather than ambiguous vyapara, Krishna’s STATE, manifestations, qualities THEMSELVES operating without an added automaticity implication, SELF-DRIVEN rather than necessarily selfish undertakings, and source provenance. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "14.1–14.4 retain AGAIN/HIGHEST/BEST KNOWLEDGE/ALL SAGES SUPREME PERFECTION FROM HERE, qualities’ binding and release as stated liberation. Knowledge refuge/SADHARMYA LIKENESS TO KRISHNA NATURE, NO BIRTH AT CREATION/NO DISTRESS AT DISSOLUTION, release recurring COSMIC CYCLE; no claim likeness necessarily personal identity. GREAT BRAHMAN WOMB, KRISHNA PLACES SEED, ALL BEINGS from conjunction; EVERY FORM/ALL WOMBS, KUNTI’S SON, shared generative NATURE versus divine SEED-GIVING FATHER.",
+    "14.5–14.10 retain ALL SATTVA/RAJAS/TAMAS NATURE-BORN binding IMPERISHABLE EMBODIED SELF WITHIN BODY, imperishability alone NOT FREEDOM. SATTVA PURE/ILLUMINATING/FREE DISORDER yet binds HAPPINESS AND KNOWLEDGE ATTACHMENT, desirable conditions still bind and must be transcended. RAJAS PASSION/arises WITH CRAVING AND ATTACHMENT, binds ACTION ATTACHMENT/desired results. TAMAS IGNORANCE-BORN/DELUDES ALL EMBODIED/HEEDLESSNESS/LAZINESS/SLEEP, obscures knowledge and neglect. All THREE specified binding objects retained; each ALTERNATELY OVERCOMES BOTH OTHERS, no fixed permanent predominance.",
+    "14.11–14.18 retain knowledge LIGHT THROUGH ALL BODY GATES=senses signals SATTVA INCREASE, clarity perception/understanding. RAJAS INCREASE all GREED/OUTWARD ACTIVITY/WORK UNDERTAKINGS/RESTLESSNESS/CRAVING; greed ACQUISITION, craving desired OBJECTS, restless prevents QUIET. TAMAS INCREASE NO ILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION, contrasts both clarity and restless activity. SATTVA AT DEATH reaches PURE WORLDS OF HIGHEST KNOWERS, FAVOURABLE yet NOT ULTIMATE LIBERATION. RAJAS DEATH births ACTION-ATTACHED, TAMAS DEATH DELUDED BEINGS/FORMS OF BIRTH, successive embodiments not merely present psychology. GOOD ACTION PURE SATTVIC FRUIT, RAJAS SUFFERING, TAMAS IGNORANCE; favourable fruit still INSIDE threefold domain. SATTVA KNOWLEDGE/RAJAS GREED/TAMAS HEEDLESSNESS DELUSION IGNORANCE. SATTVA UPWARD/RAJAS MIDDLE/LOWEST TAMAS OPERATIONS DOWNWARD, hierarchy stated directly before transcending WHOLE domain.",
+    "14.19–14.24 retain NO AGENT APART FROM QUALITIES and KNOWING WHAT BEYOND yields KRISHNA STATE; NATURE ACTION versus SELF NONAGENT from Chapter13, no self-agency inserted. THREE body-producing QUALITIES transcended releases BIRTH/DEATH/OLD-AGE SUFFERING and gives IMMORTALITY. Arjuna THREE questions SIGNS/CONDUCT/MEANS, parallels CHAPTER2 settled wisdom; answer qualities’ ARISE AND CEASE. NEITHER HATE illumination/ACTIVITY/DELUSION WHEN ARISE NOR LONG WHEN CEASE, allthree equally included. IMPARTIAL OBSERVER/unshaken/firm KNOWLEDGE QUALITIES THEMSELVES OPERATE, movement NATURE, no SELF identification. EQUAL pleasure/PAIN/SELF-ESTABLISHED/EARTH-LUMP/STONE/GOLD/PLEASANT-UNPLEASANT/BLAME-PERSONAL PRAISE, ordinary value/experience differences no longer disturb steadiness.",
+    "14.25–14.27 retain EQUAL HONOUR-DISHONOUR/FRIEND-ENEMY SIDES, ALL SELF-DRIVEN UNDERTAKINGS renounced Meaning while Explanation first ALL UNDERTAKINGS then specifies DESIRE-DRIVEN initiatives binding ACTION TO FRUITS; no inserted limitation to only morally selfish actions. UNWAVERING BHAKTI-YOGA SERVICE TO KRISHNA crosses THREE QUALITIES/FIT FOR BRAHMAN STATE, undeviating devotion required, freedom mortal existence same as before. KRISHNA FOUNDATION IMMORTAL IMPERISHABLE BRAHMAN/EVERLASTING DHARMA/COMPLETE HAPPINESS. SHANKARA inner Self recognised SUPREME SELF THROUGH KNOWLEDGE versus RAMANUJA LORD BASIS LIBERATED STATE/HAPPINESS through UNWAVERING DEVOTION AND REFUGE, both readings explain preceding promise within differing liberation accounts.",
+    "All3 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, already-present displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXIV public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated Nepali not reproduced Telang. SHANKARA AND RAMANUJA ORIGINAL SANSKRIT different14.27 accounts of KRISHNA FOUNDATION BRAHMAN AND LIBERATION. All FOUR URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections proposed only; full manuscript uncounted until corrected source committed and verified."
+  ],
+  "corrections": [
+    {
+      "before": "प्रकृतिका गुणहरू र तिनबाट पार मुक्तिका बारेमा प्रत्येक श्लोकको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "प्रकृतिका गुणहरू र तिनबाट पार मुक्तिका बारेमा प्रत्येक श्लोकको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "परिस्थितिहरूबाट मुक्तसँग जोड्छ।",
+      "after": "परिस्थितिहरूबाट मुक्तिसँग जोड्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "लोभ, बाह्य प्रवृत्ति, कर्महरूको आरम्भ",
+      "after": "लोभ, बाह्य क्रियाशीलता, कर्महरूको आरम्भ",
+      "occurrences": 1
+    },
+    {
+      "before": "लोभ, प्रवृत्ति, कर्महरूको आरम्भ",
+      "after": "लोभ, क्रियाशीलता, कर्महरूको आरम्भ",
+      "occurrences": 1
+    },
+    {
+      "before": "अप्रकाश, अप्रवृत्ति, प्रमाद",
+      "after": "अप्रकाश, निष्क्रियता, प्रमाद",
+      "occurrences": 2
+    },
+    {
+      "before": "तमस्को निम्नतम व्यापारमा",
+      "after": "तमस्को निम्नतम क्रियाकलापमा",
+      "occurrences": 2
+    },
+    {
+      "before": "मेरो भाव प्राप्त गर्छ।",
+      "after": "मेरो अवस्था प्राप्त गर्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "कृष्णको भावतर्फ लैजान्छ।",
+      "after": "कृष्णको अवस्थातर्फ लैजान्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "जो प्रकाश, प्रवृत्ति वा मोह उत्पन्न हुँदा",
+      "after": "जो प्रकाश, क्रियाशीलता वा मोह उत्पन्न हुँदा",
+      "occurrences": 1
+    },
+    {
+      "before": "तिनका आविष्कार उत्पन्न हुँदा",
+      "after": "तिनका प्रकटीकरण देखा पर्दा",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रवृत्तिले रजस्को",
+      "after": "क्रियाशीलताले रजस्को",
+      "occurrences": 1
+    },
+    {
+      "before": "गुणहरू नै स्वतः चलिरहेका छन्",
+      "after": "गुणहरू स्वयं क्रियाशील छन्",
+      "occurrences": 1
+    },
+    {
+      "before": "जसले सबै स्वार्थप्रेरित आरम्भहरू त्यागेको छ",
+      "after": "जसले आफ्नै प्रेरणाबाट थालिएका सबै कर्मारम्भहरू त्यागेको छ",
+      "occurrences": 1
+    },
+    {
+      "before": "त्यस व्यक्तिले सबै आरम्भहरू पनि त्यागेको छ",
+      "after": "त्यस व्यक्तिले सबै कर्मारम्भहरू पनि त्यागेको छ",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ।",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ।",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्।",
+      "after": "यहाँ दिइएका अर्थ र व्याख्याहरू तेलङ्गको अनुवादको पुनरुत्पादन नभई देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Chapter14."
+}

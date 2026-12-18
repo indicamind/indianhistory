@@ -1,8 +1,8 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "7bc96c72535544132eee2a65286e37f9697b3758",
+  "inspectedCommit": "597ef1d2f5ff54e5b7a7f35dbe95515ec64586f0",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "bd103372cd937332cd47c6764bc0b9b9fc80db89390c28aa81f7e94ecb97c1d0",
+  "ledgerSha256": "e0f40dc2a5151953e94c18aec843111b85fc24337b4b14775c81849e7c8c265c",
   "counts": {
     "expectedManuscripts": 612,
     "reviewedManuscripts": 391,

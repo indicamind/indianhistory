@@ -1,0 +1,171 @@
+{
+  "language": "ne",
+  "chapter": 6,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+  "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-06.md",
+  "translationSha256BeforeCorrections": "47b71c21c103a1ce60fa57527e941bef6ef2d3bc5220951841ef3c08b004ec45",
+  "reviewedAtSourceCommit": "fdd6e19029b3ef0b10f0604cf66c95f710d5bd46",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all4 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all 47 complete Meaning/Explanation pairs and all four complete Sources against approved English. Applied corrections distinguish STILLNESS from peace where stillness is specified, raising self from an added salvation reading, expectation/possessive accumulation, restraint from cessation of sensory activity, ALL mind/sense faculties, aligned posture, gaze TOWARD the nose-tip, LAMP FLICKER, repeated practice, evil destiny, long ages, a SEEKER rather than search itself, neutral possessors of knowledge and SCRIPTURAL LEARNING. English-original Nepali provenance clarified. English and original Sanskrit unchanged.",
+    "6.1–6.9 preserve prescribed action WITHOUT fruit-dependence as renunciant/yogin, giving up sacred fire or stopping work NOT sufficient, HOUSEHOLDER ritual responsibilities and inward renunciation from Chapter 5. Sankalpa as desire-shaped intention required to be relinquished, SAME contemplative ACTION as preparatory means then STILLNESS when established, no attachment to senses/actions and ALL desire-intentions abandoned. Self THROUGH SELF raised/not allowed to sink, self BOTH friend and enemy according to self-mastery; atman may name person AND faculties, not narrowed to soul salvation. Cold/heat, pleasure/pain, honour/dishonour all accompany supreme-self establishment. Knowledge AND realised understanding, earth-lump/stone/gold equality, all nine categories wellwishers/friends/enemies/indifferent/mediators/disliked/relatives/good/wrongdoers retained.",
+    "6.10–6.18 preserve CONTINUAL solitary/secluded discipline, mind AND self governed, no EXPECTATION or POSSESSIVE ACCUMULATION. CLEAN firm seat neither high nor low, CLOTH ABOVE SKIN and KUSHA GRASS BELOW, no removal of animal skin. One-pointed mind, mind AND sense activities restrained for inward purification, UPRIGHT ALIGNED STILL body/head/neck and gaze TOWARD NOSETIP without looking around. BRAHMACARYA celibate-discipline vow, peace/no fear/thought TO KRISHNA and HIM AS HIGHEST AIM all retained, liberation-crowning peace FOUNDED IN HIM. Neither excess food nor NO FOOD, neither excess sleep nor CONTINUAL WAKEFULNESS; measured food/recreation/action/sleep/waking destroys suffering. Fully governed mind in SELF ALONE, no longing for ALL desired objects.",
+    "6.19–6.28 preserve WINDLESS LAMP NOT FLICKERING, steady luminous FLAME NOT EXTINGUISHED, self seen THROUGH self and self-contentment, supreme happiness grasped by UNDERSTANDING BEYOND SENSES, no departure from truth and no greater gain, not shaken even by GREAT suffering. Yoga as separation FROM ASSOCIATION WITH SUFFERING, determined undiscouraged practice, ALL desires born from mental projections wholly relinquished and ENTIRE SENSE GROUP controlled on EVERY SIDE. Gradual STILLING with resolve-held understanding, mind in SELF and NO OTHER THOUGHT, EVERY wandering returned WHATEVER its object. Peaceful mind/subsided RAJAS/no stain, ESTABLISHED IN BRAHMAN in Meaning versus BECOME BRAHMAN in Explanation remain distinct; continued purified practice yields LIMITLESS happiness of CONTACT WITH BRAHMAN.",
+    "6.29–6.36 preserve self in ALL beings and ALL beings in self, Shankara identity of SELF AND BRAHMAN DISTINCT from Ramanuja essential likeness of SELVES despite embodied difference. Reciprocal NEVER LOSE SIGHT of Krishna/person, worship Krishna IN ALL BEINGS with UNITY and abiding in HIM REGARDLESS LIFE/ACTION, comparison with SELF gives all others’ pleasure/pain EQUAL regard and highest-yogin rank. Arjuna restless-mind objection and ALL restless/turbulent/powerful/obstinate descriptions, governing mind LIKE WIND, Krishna agrees difficult yet repeated PRACTICE AND DISPASSION as complementary return-capacity/reduced pull. Self-control AND striving plus appropriate means needed; no assurance of effortless attainment.",
+    "6.37–6.47 preserve faithful practitioner with INSUFFICIENT PERSEVERANCE before perfection, fear of losing BOTH worldly/Vedic-action fruit AND yoga goal, TORN CLOUD unsupported/Brahman-path bewildered, Krishna ALONE can settle complete doubt. NO destruction HERE OR HEREAFTER for good-doer, heavenly meritorious worlds for LONG AGES then PURE PROSPEROUS household OR even RARER WISE-YOGIN FAMILY. Previous-body understanding regained, previous-life practice carries person even INVOLUNTARILY, even YOGA SEEKER goes BEYOND VEDIC WORD/RITUAL SPHERE, earnest effort/purification/MANY BIRTHS maturity before HIGHEST goal. Yogin ABOVE austerity/knowledge-possession/ritual-action disciplines; Shankara SCRIPTURAL LEARNING versus Ramanuja knowledge OTHER THAN SELF-KNOWLEDGE retained distinctly. Final ALL YOGINS comparison singles out FAITHFUL WORSHIPPER inwardly absorbed IN KRISHNA as MOST JOINED, connecting 6.14/6.30–31 and Chapter 7.",
+    "All four Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed Devanagari/generated IAST/local corrections, no modern UPSTREAM prose imports, Telang 1882 volume VIII Chapter VI public-domain sequence/terminology comparison and original writing not reproduced. BOTH 6.29 identity-versus-likeness readings and distinct 6.46 knowledge/austerity/action commentaries preserved. All FIVE URLs including the English source’s exact chatper-vi spelling, citation markers, metadata identifiers, sourceHash and textSourceHash remain unchanged. Full source fingerprints recorded; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "ध्यान, स्थिरता, समदृष्टि र भक्तिसम्बन्धी सबै 47 श्लोकको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "ध्यान, स्थिरता, समदृष्टि र भक्तिसम्बन्धी सबै 47 श्लोकको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "योगमा स्थापित भइसकेको त्यही व्यक्तिका लागि शान्तिलाई साधन भनिन्छ।",
+      "after": "योगमा स्थापित भइसकेको त्यही व्यक्तिका लागि निश्चलतालाई साधन भनिन्छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "6.3 मा शान्तिलाई साधन भनिएको",
+      "after": "6.3 मा निश्चलतालाई साधन भनिएको",
+      "occurrences": 1
+    },
+    {
+      "before": "मानिसले आफैँद्वारा आफ्नो आत्मको उद्धार गर्नुपर्छ र आत्मलाई तल खस्न दिनु हुँदैन। आत्म नै आत्मको मित्र हो, र आत्म नै आत्मको शत्रु हो।",
+      "after": "मानिसले आफैँद्वारा आफूलाई माथि उठाउनुपर्छ र आफूलाई तल खस्न दिनु हुँदैन। आफैँ नै आफ्नो मित्र हो, र आफैँ नै आफ्नो शत्रु हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "व्यक्तिलाई आफैँद्वारा आफ्नो उद्धार गर्न र पतन हुन नदिन",
+      "after": "व्यक्तिलाई आफैँद्वारा आफूलाई माथि उठाउन र तल खस्न नदिन",
+      "occurrences": 1
+    },
+    {
+      "before": "आशा र सङ्ग्रहबाट मुक्त भएर",
+      "after": "अपेक्षा र आफ्नो ठानेर गरिने सञ्चयबाट मुक्त भएर",
+      "occurrences": 1
+    },
+    {
+      "before": "मन तथा इन्द्रियका गतिविधि रोक्छ",
+      "after": "मन तथा इन्द्रियका गतिविधि संयमित गर्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "ध्यान एकत्रित गर्ने र इन्द्रियहरूको नियन्त्रण गर्ने",
+      "after": "ध्यान एकत्रित गर्ने र मन तथा इन्द्रियहरूको नियन्त्रण गर्ने",
+      "occurrences": 1
+    },
+    {
+      "before": "शरीर, टाउको र घाँटी सिधा, सन्तुलित र अचल राखिन्छ।",
+      "after": "शरीर, टाउको र घाँटी ठाडा, एकै सीधमा र अचल राखिन्छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "योगीले दृष्टि नाकको टुप्पोमा स्थिर गर्छ",
+      "after": "योगीले दृष्टि नाकको टुप्पोतिर लगाउँछ",
+      "occurrences": 1
+    },
+    {
+      "before": "हावा नचल्ने ठाउँमा राखिएको दियो हल्लिँदैन",
+      "after": "हावा नचल्ने ठाउँमा राखिएको दियो टिमटिमाउँदैन",
+      "occurrences": 1
+    },
+    {
+      "before": "बिस्तारै शान्त हुनुपर्छ",
+      "after": "बिस्तारै निश्चल हुनुपर्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "योगी क्रमशः शान्त हुनुपर्छ",
+      "after": "योगी क्रमशः निश्चल हुनुपर्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "6.25 मा वर्णित क्रमिक शान्तिलाई",
+      "after": "6.25 मा वर्णित क्रमिक निश्चलतालाई",
+      "occurrences": 1
+    },
+    {
+      "before": "निरन्तर अभ्यास र वैराग्यद्वारा",
+      "after": "बारम्बारको अभ्यास र वैराग्यद्वारा",
+      "occurrences": 1
+    },
+    {
+      "before": "अर्जुनालाई डर छ",
+      "after": "अर्जुनलाई डर छ",
+      "occurrences": 1
+    },
+    {
+      "before": "असल गर्ने कोही पनि अशुभ गतिमा पुग्दैन।",
+      "after": "असल गर्ने कोही पनि दुर्गतिमा पुग्दैन।",
+      "occurrences": 1
+    },
+    {
+      "before": "र त्यहाँ लामो समय बसेर",
+      "after": "र त्यहाँ अत्यन्त लामो समय बसेर",
+      "occurrences": 1
+    },
+    {
+      "before": "योग जान्न चाहने खोजीसमेत",
+      "after": "योग जान्न चाहने जिज्ञासुसमेत",
+      "occurrences": 1
+    },
+    {
+      "before": "ज्ञानीहरूभन्दा पनि उच्च मानिन्छ",
+      "after": "ज्ञान भएकाहरूभन्दा पनि उच्च मानिन्छ",
+      "occurrences": 1
+    },
+    {
+      "before": "शङ्करले यहाँ शास्त्रीय ज्ञानलाई चिनाउँछन्",
+      "after": "शङ्करले यहाँ शास्त्राध्ययनलाई चिनाउँछन्",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकमा प्रयोग गरिएको",
+      "after": "यस पठन सुविधामा प्रयोग गरिएको",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "आधुनिक अनुवाद र टीकाहरू आयात गरिएका छैनन्।",
+      "after": "मूल सङ्ग्रहका आधुनिक अनुवाद र टीकाहरू आयात गरिएका छैनन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको स्रोत",
+      "after": "सार्वजनिक डोमेनमा रहेको स्रोत",
+      "occurrences": 1
+    },
+    {
+      "before": "माथिका अर्थ र व्याख्याहरू देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "after": "माथिका अर्थ र व्याख्याहरू देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "occurrences": 1
+    }
+  ],
+  "translationSha256AfterCorrections": "6e4b6c9f5340ffaa990b43eae019974c3b60930d26e36bccc4ed71326b9b4b56",
+  "correctionsAppliedAtCommitBaseline": "5e6d0b56c8c78d2f19d59b5f63ac35d119e6c57e",
+  "nextAction": "Commit source first, then verify current website build, generated content, actual scripture/search services, social previews and local HTTP."
+}

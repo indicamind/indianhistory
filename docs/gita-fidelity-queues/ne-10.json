@@ -1,0 +1,180 @@
+{
+  "language": "ne",
+  "chapter": 10,
+  "versePairs": 42,
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationFile": "content/translations/ne/articles/bhagavad-gita-chapter-10.md",
+  "translationSha256BeforeCorrections": "21cb5685ed7b7ad1f0d9b33383bfc2e2036700c142738cad13f87f2148d28e32",
+  "reviewedAtSourceCommit": "51c39afab28c94872dbd3d4e3be6362cb92941e3",
+  "completeProseCompared": true,
+  "comparedVersePairs": 42,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all42 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all 42 complete Meaning/Explanation pairs and all three complete Sources against approved English. Manuscript unchanged and uncounted pending correction/commit/verification. Proposed corrections clarify English-original Nepali provenance, MOTIVE rather than purpose, PATIENCE in10.4 while preserving FORGIVENESS in10.34, HONOUR/DISHONOUR rather than fame, neutral FOUR ANCIENT ONES without forcing sages-only grouping, LIVES devoted without implying a literal life-breath offering, PURIFIER rather than pure, lordship rather than ownership, correct BEFORE/AFTER sequence at10.19, universal rather than sovereign scope, lunar mansions without implying physical moon dwellings, HOUSEHOLD priest qualifier, GENERATION as procreation, GOODNESS OR STRENGTH, inspired poets, discipline, a pronoun typo and source provenance. English and original Sanskrit unchanged.",
+    "10.1–10.7 retain highest word AGAIN, Arjuna DELIGHTED LISTENING and Krishna’s motive WELFARE, GOD HOSTS AND GREAT SAGES do not know origin because KRISHNA THEIR SOURCE IN EVERY WAY, priority beyond ordinary human knowledge. UNBORN/BEGINNINGLESS/GREAT LORD OF WORLDS knowledge gives DELUSION-FREEDOM and ALL WRONGDOING release. Complete10.4–5 shared list of understanding/knowledge/no delusion/PATIENCE/TRUTH/sense control/MIND CALM/pleasure/PAIN/BECOMING/PASSING/FEAR/FEARLESSNESS/NONHARMING/EQUALITY/CONTENTMENT/AUSTERITY/GIVING/HONOUR/DISHONOUR ALL arise FROM HIM ALONE, including opposing conditions. SEVEN GREAT SAGES/FOUR ANCIENT ONES/MANUS/descendants this world/born from HIS MIND/endowed HIS BEING; four ancient ones MAY attach to MANUS OR be ADDITIONAL PRIMORDIAL SAGES. No sages-only commitment in Meaning or Sources. Shankara/Vishvanatha grouping difference retained without assigning a reading not identified in English. TRUE knowledge of VIBHUTI AND YOGA yields UNWAVERING YOGA/NO DOUBT, manifestations versus sovereign power/activity distinguished.",
+    "10.8–10.14 retain ORIGIN OF EVERYTHING/ALL proceeds FROM HIM, wise devoted disposition and bhava affective depth, minds TO HIM and LIVES DEVOTED TO HIM, mutual teaching/CONTINUAL SPEECH/contentment/DELIGHT. LOVING worship and CONSTANT DEDICATION receive BUDDHI-YOGA as KRISHNA’S GIFT bringing HIM, divine initiative joined with practice, not insight without devotion. COMPASSION motive/HIS indwelling being/SHINING KNOWLEDGE LAMP destroying IGNORANCE DARKNESS. Arjuna identifies speaker as SUPREME BRAHMAN/ABODE/HIGHEST PURIFIER/ETERNAL DIVINE PERSON/PRIMORDIAL DEITY/UNBORN/ALLPERVADING, followed by ALL SAGES including NARADA/ASITA/DEVALA/VYASA and KRISHNA’S OWN testimony. Arjuna HOLDS ALL WORDS TRUE while neither GODS NOR DANAVAS know manifestation, trust does not end inquiry.",
+    "10.15–10.20 retain YOU ALONE KNOW YOURSELF THROUGH YOURSELF with ALL highest Person/source of beings/Lord of beings/God of gods/Lord of world addresses, later Chapter11 vision through DIVINE SELF-REVELATION. Request FULL manifestation list/pervading worlds versus necessarily SELECTIVE finite account, continual contemplation and WHICH PARTICULAR FORMS, nectar-like words NEVER SATIATE. Krishna agrees CHIEF EXAMPLES because HIS EXTENT NO END; inexhaustibility repeated at catalogue close BEFORE general radiance rule. First manifestation UNIVERSAL INNER SELF in HEARTS OF ALL BEINGS, BOTH beginning/MIDDLE/END, connects10.11 inward illumination to full cosmic catalogue.",
+    "10.21–10.28 retain ALL named class/example pairs ADITYAS→VISHNU/LIGHTS→RADIANT SUN/MARUTS→MARICHI/NAKSHATRAS stars or lunar mansions→MOON; VEDAS→SAMA/GODS→VASAVA=INDRA/SENSES→MIND/LIVING BEINGS→CONSCIOUSNESS; RUDRAS→SHANKARA=SHIVA/YAKSHA-RAKSHASA→WEALTH LORD=KUBERA/VASUS→FIRE/PEAKED MOUNTAINS→MERU. HOUSEHOLD PRIESTS→BRIHASPATI as CHIEF/ARMY COMMANDERS→SKANDA/WATER BODIES→OCEAN; GREAT SAGES→BHRIGU/UTTERANCES→SINGLE SYLLABLE OM/SACRIFICES→RECITATION/IMMOVABLES→HIMALAYA. TREES→ASHVATTHA=PIPAL with Chapter15 different context/DIVINE SAGES→NARADA/GANDHARVAS→CHITRARATHA/PERFECTED BEINGS→KAPILA. HORSES→UCCHAIHSHRAVAS born WITH IMMORTALITY NECTAR through GOD-ASURA OCEAN CHURNING/LORDLY ELEPHANTS→AIRAVATA/HUMANS→KING at HIGHEST POLITICAL STANDING. WEAPONS→THUNDERBOLT/COWS→WISHFULFILLING COW/KANDARPA→GENERATION/ SERPENTS→VASUKI; procreative DESIRE qualified by7.11 rather than mere artistic creativity.",
+    "10.29–10.35 retain NAGAS→ANANTA/WATER BEINGS→VARUNA/ANCESTORS→ARYAMAN/RESTRAINERS→YAMA, continuing Vasuki imagery; DAITYAS→PRAHLADA born inDAITYA lineage/RECKONERS→TIME/ANIMALS→LION/BIRDS→GARUDA VINATA’S SON. PURIFIERS→WIND/WEAPON BEARERS→RAMA/AQUATICS→MAKARA with variable traditional identification/STREAMS→JAHNAVI=GANGA associated JAHNU. CREATIONS all BEGINNING/END/MIDDLE, KNOWLEDGE FIELDS→SELF KNOWLEDGE/DEBATERS→REASONED TRUTH-SEEKING DISCUSSION. LETTERS→SOUND A/COMPOUNDS→COORDINATE DVANDVA preserving grouped terms/INEXHAUSTIBLE TIME/ALL-FACING SUSTAINER. DEATH TAKES ALL and ARISING OF YET-TO-BE, all SEVEN FEMININE POWERS fame/prosperity/SPEECH/MEMORY/INTELLIGENCE/STEADFASTNESS/FORGIVENESS with feminine names/DIVINE PERSONIFICATIONS. SAMA CHANTS→BRIHAT SAMAN/METRES→GAYATRI/MONTHS→MARGASHIRSHA/SEASONS→FLOWER-BEARING SPRING, no alteration of proper identities.",
+    "10.36–10.42 retain GAMBLING AMONG DECEIVERS stated directly, brilliance/victory/RESOLVE and SATTVA with GOODNESS/STRENGTH/VIGOUR range, no justification or sanitisation of deception. VRISHNIS→VASUDEVA=KRISHNA/PANDAVAS→DHANANJAYA=ARJUNA/SAGES→VYASA/INSPIRED POETS→USHANAS, speaker AND addressee both listed. DISCIPLINERS→ROD OF AUTHORITY as PUNISHMENT/DISCIPLINE/GOVERNING RESTRAINT; VICTORY SEEKERS→SOUND POLICY/SECRETS→SILENCE/KNOWERS→KNOWLEDGE. ALL BEINGS’ SEED KRISHNA, NO moving OR unmoving being can exist WITHOUT HIM, current dependence beyond examples. NO END to divine manifestations, list ONLY INDICATION reiterating10.19 then broader SPLENDOUR/BEAUTY/FORCE rule from PORTION OF RADIANCE; Explanation prosperity/vigorous power wording retained. Portion does NOT exhaust him, real capacity distinctions remain. FINAL WHOLE WORLD sustained WITH SINGLE PORTION, HE REMAINS, redirects names to DEPENDENCE and prepares WORLD-HOLDING DIVINE FORM vision request.",
+    "All three Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, already-present displayed Devanagari/generated IAST/local transcription corrections/no modern UPSTREAM imports/Unlicense. Telang1882 volumeVIII ChapterX public-domain comparison and original English writing translated into Nepali rather than reproduced Telang. Source3 retains SHANKARA AND VISHVANATHA illustrating differing FOUR ANCIENT ONES/MANUS grouping and original ENGLISH prose, without inserting sages as an exclusive grouping. All FOUR URLs, citation markers, metadata identifiers, sourceHash and textSourceHash unchanged. Proposed corrections not applied; full manuscript remains uncounted until corrected source is committed and verified."
+  ],
+  "corrections": [
+    {
+      "before": "दिव्य विभूति र पहिचानको अभ्याससम्बन्धी सबै ४२ श्लोकको मौलिक अर्थ र सन्दर्भसहितको व्याख्या।",
+      "after": "दिव्य विभूति र पहिचानको अभ्याससम्बन्धी सबै ४२ श्लोकको अर्थ र सन्दर्भसहितको व्याख्या मौलिक अङ्ग्रेजी पाठबाट नेपालीमा अनुवाद गरिएका छन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्छ।",
+      "after": "प्रत्येक **व्याख्या** श्लोकका कथन, शब्द र तर्कको अनुसरण गर्ने अङ्ग्रेजी पाठको नेपाली अनुवाद हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "श्रोताको कल्याणको चिन्तालाई आफ्नो उद्देश्यका रूपमा",
+      "after": "श्रोताको कल्याणको चिन्तालाई आफ्नो प्रेरक कारणका रूपमा",
+      "occurrences": 1
+    },
+    {
+      "before": "मोहबाट मुक्ति, क्षमा, सत्यवादिता",
+      "after": "मोहबाट मुक्ति, सहनशीलता, सत्यवादिता",
+      "occurrences": 1
+    },
+    {
+      "before": "संयम, क्षमा र सत्यवादितासँगै",
+      "after": "संयम, सहनशीलता र सत्यवादितासँगै",
+      "occurrences": 1
+    },
+    {
+      "before": "यश र अपयश",
+      "after": "सम्मान र अपमान",
+      "occurrences": 2
+    },
+    {
+      "before": "चार प्राचीन ऋषि र मनुहरू",
+      "after": "चार प्राचीन र मनुहरू",
+      "occurrences": 1
+    },
+    {
+      "before": "ममा प्राण अर्पण गरेर",
+      "after": "मलाई आफ्नो जीवन समर्पित गरेर",
+      "occurrences": 1
+    },
+    {
+      "before": "आफ्नो मन र आफ्नो प्राण कृष्णतर्फ",
+      "after": "आफ्नो मन र आफ्नो जीवन कृष्णतर्फ",
+      "occurrences": 1
+    },
+    {
+      "before": "करुणाले यस कार्यको उद्देश्य प्रदान गर्छ।",
+      "after": "यस कार्यको प्रेरक कारण करुणा हो।",
+      "occurrences": 1
+    },
+    {
+      "before": "परम ब्रह्म, परम धाम, परम पवित्र, शाश्वत दिव्य पुरुष",
+      "after": "परम ब्रह्म, परम धाम, पवित्र पार्ने परम सत्ता, शाश्वत दिव्य पुरुष",
+      "occurrences": 1
+    },
+    {
+      "before": "स्रोत, स्वामित्व र दिव्य प्राणीहरूमाथिको सर्वोच्चता",
+      "after": "स्रोत, प्रभुत्व र दिव्य प्राणीहरूमाथिको सर्वोच्चता",
+      "occurrences": 1
+    },
+    {
+      "before": "त्यसअघि कृष्णले प्रत्येक विशिष्ट विभूति",
+      "after": "त्यसपछि कृष्णले प्रत्येक विशिष्ट विभूति",
+      "occurrences": 1
+    },
+    {
+      "before": "पहिलो विभूति आन्तरिक र सार्वभौम छ।",
+      "after": "पहिलो विभूति आन्तरिक र सर्वव्यापी छ।",
+      "occurrences": 1
+    },
+    {
+      "before": "उनको सार्वभौम घोषणापछि",
+      "after": "सबैलाई समेट्ने उनको घोषणापछि",
+      "occurrences": 1
+    },
+    {
+      "before": "*नक्षत्र* ले तारा वा चन्द्र-निवासलाई जनाउँछ।",
+      "after": "*नक्षत्र* ले तारा वा चन्द्रमाको मार्गका नक्षत्रस्थानहरूलाई जनाउँछ।",
+      "occurrences": 1
+    },
+    {
+      "before": "पुरोहितहरूमध्ये",
+      "after": "गृहपुरोहितहरूमध्ये",
+      "occurrences": 2
+    },
+    {
+      "before": "म सृजनको शक्ति कन्दर्प हुँ",
+      "after": "म प्रजननको शक्ति कन्दर्प हुँ",
+      "occurrences": 1
+    },
+    {
+      "before": "बल, प्रचुरता, सृजन र सर्प-प्रभुत्वले",
+      "after": "बल, प्रचुरता, प्रजनन र सर्प-प्रभुत्वले",
+      "occurrences": 1
+    },
+    {
+      "before": "कन्दर्पले कामलाई त्यसको सृजनात्मक पक्षमा",
+      "after": "कन्दर्पले कामलाई त्यसको प्रजननसम्बन्धी पक्षमा",
+      "occurrences": 1
+    },
+    {
+      "before": "सत्त्ववान्‌हरूको सत्त्व वा बल हुँ",
+      "after": "सत्त्ववान्‌हरूको भलाइ वा बल हुँ",
+      "occurrences": 1
+    },
+    {
+      "before": "क्रान्तदर्शी कविहरूमध्ये",
+      "after": "प्रेरणाप्राप्त कविहरूमध्ये",
+      "occurrences": 2
+    },
+    {
+      "before": "दमन गर्नेहरूमध्ये म राजदण्ड हुँ",
+      "after": "अनुशासनमा राख्नेहरूमध्ये म राजदण्ड हुँ",
+      "occurrences": 1
+    },
+    {
+      "before": "उनिबना कुनै पनि चर वा अचर",
+      "after": "उनीबिना कुनै पनि चर वा अचर",
+      "occurrences": 1
+    },
+    {
+      "before": "यस पाठकद्वारा अभिलेखित",
+      "after": "यस पठन सुविधाद्वारा अभिलेखित",
+      "occurrences": 1
+    },
+    {
+      "before": "सार्वजनिक स्वामित्वको सन्दर्भ",
+      "after": "सार्वजनिक डोमेनमा रहेको सन्दर्भ",
+      "occurrences": 1
+    },
+    {
+      "before": "यहाँका अर्थ र व्याख्याहरू देखाइएको संस्कृतमा आधारित मौलिक लेखन हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "after": "यहाँका अर्थ र व्याख्याहरू देखाइएको संस्कृतमा आधारित मौलिक अङ्ग्रेजी लेखनका नेपाली अनुवाद हुन्, तेलङ्गको अनुवादको पुनरुत्पादन होइनन्।",
+      "occurrences": 1
+    },
+    {
+      "before": "“चार प्राचीन ऋषिहरू” र मनुहरूको",
+      "after": "“चार प्राचीन” र मनुहरूको",
+      "occurrences": 1
+    },
+    {
+      "before": "गद्य मौलिक छ।",
+      "after": "यहाँ अनुवाद गरिएको अङ्ग्रेजी गद्य मौलिक छ।",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and integrate proposed corrections, commit source, then verify the current committed application build, generated assets, scripture/search services, social previews and local HTTP before counting the full chapter."
+}

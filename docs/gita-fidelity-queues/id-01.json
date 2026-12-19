@@ -1,0 +1,70 @@
+{
+  "language": "id",
+  "chapter": 1,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+  "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+  "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-01.md",
+  "translationSha256BeforeCorrections": "039aa05ffc6cf4cfe150f35afd543965b76a0247f829a00e795dd8a0602b71bf",
+  "reviewedAtSourceCommit": "8e85cb23d4a6df23417230ba4c692fe2df7f1af0",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all47 complete Meaning/Explanation pairs and all3 complete Sources against approved English. Proposed corrections clarify original-English Indonesian provenance, the comparative smaller drums, GRANDSONS as male in1.26/1.34, standing STEADY rather than upright and reader as the reading feature. No substantive departure found in the remaining prose, including family/varna claims and1.10/1.44 interpretive qualifications. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "Metadata/introduction retain TWO ARMIES KURUKSHETRA/leaders/formations/CONCHES, Arjuna CHARIOT BETWEEN THEM/RELATIVES AND TEACHERS/REFUSAL, FAMILY KILLING SIN/FAMILY DUTIES/VARNA LINEAGES/ANCESTORS and BOW DOWN IN GRIEF.1.1–1.8 retain Dhritarashtra MY SONS versus PANDU SONS despite SHARED KURU FAMILY, DHARMA FIELD/EAGER FIGHT, SANJAYA REPORT, DURYODHANA TEACHER DRONA, intelligent pupil DRUPADA SON DHRISHTADYUMNA trained by same teacher now OPPOSING COMMANDER. ALL warriors/epithets YUYUDHANA/VIRATA/DRUPADA MAHARATHA/BHIMA-ARJUNA comparison/DHRISHTAKETU/CHEKITANA/POWERFUL KASHI KING/PURUJIT/KUNTIBHOJA/OUTSTANDING SHAIBYA/BRAVE YUDHAMANYU/VIGOROUS UTTAMAUJAS/SUBHADRA SON ABHIMANYU/DRAUPADI SONS all GREAT CHARIOT WARRIORS. Drona FOREMOST TWICE-BORN BRAHMIN/SECOND BIRTH RELIGIOUS INITIATION, own commanders DRONA/BHISHMA/KARNA/VICTORIOUS KRIPA/ASHVATTHAMA/VIKARNA/SOMADATTA SON, no identities omitted or exchanged.",
+    "1.9–1.16 retain MANY OTHER HEROES READY DIE FOR DURYODHANA, various WEAPONS/SKILLED WARFARE.1.10 Meaning OUR BHISHMA-PROTECTED FORCE INSUFFICIENT versus THEIR BHIMA-PROTECTED FORCE SUFFICIENT. APARYAPTAM rival INSUFFICIENT/ANXIOUS versus UNLIMITED/BOASTFUL readings; SHRIdHARA unable meet opponent versus BALADEVA IMMEASURABLE, Meaning follows FIRST, SAME SANSKRIT, protect-Bhishma instruction compatible EITHER, both full explanation paragraphs read. ALL COMMANDERS ASSIGNED APPROACHES SHARED PROTECT BHISHMA ESPECIALLY. VALIANT KURU ELDER/GRANDSIRE LION ROAR/CONCH delights DURYODHANA; conches/KETTLEDRUMS/SMALLER DRUMS/HORNS collective UPROAR. KRISHNA-ARJUNA MADHAVA/PANDU SON GREAT WHITE-HORSE CHARIOT/DIVINE CONCHES, HRISHIKESHA PANCHAJANYA/DHANANJAYA DEVADATTA/VRIKODARA BHIMA PAUNDRA size/strength, KING KUNTI SON YUDHISHTHIRA ANANTAVIJAYA/NAKULA SUGHOSHA/SAHADEVA MANIPUSHPAKA, all FIVE BROTHERS identified.",
+    "1.17–1.24 retain GREAT ARCHER KASHI KING/SHIKHANDI GREAT CHARIOT WARRIOR/DHRISHTADYUMNA/VIRATA/UNDEFEATED SATYAKI/DRUPADA/DRAUPADI SONS/MIGHTY-ARM SUBHADRA SON each CONCH, LORD EARTH addressed DHRITARASHTRA. Sound SKY AND EARTH/TEARS DHRITARASHTRA PEOPLE HEARTS/FEAR COURAGE SHAKEN before developing battle. ARJUNA MONKEY BANNER/RAISES BOW/WEAPON CLASH BEGINNING, still INTENDS FIGHT.1.21 KING Sanjaya-to-DHRITARASHTRA separate from ARJUNA-TO-KRISHNA request, HRISHIKESHA/ACHYUTA both KRISHNA. BETWEEN BOTH ARMIES to VIEW EAGER WARRIORS/WHOM CONTEND, request continues1.23, opponents PLEASE ILL-MINDED DURYODHANA, assessment attributed ARJUNA. GUDAKESHA request/HRISHIKESHA excellent CHARIOT movement, BHARATA DESCENDANT Sanjaya-to-DHRITARASHTRA.",
+    "1.25–1.32 retain BEFORE BHISHMA/DRONA/OTHER RULERS, KRISHNA PARTHA LOOK ASSEMBLED KURUS shared LINEAGE. FULL family list FATHERS/GRANDFATHERS/TEACHERS/MATERNAL UNCLES/BROTHERS/SONS/GRANDSONS/FRIENDS, FATHERS includes father-generation while PANDU ALREADY DEAD. FATHERS-IN-LAW/WELL-WISHERS IN BOTH ARMIES, both sides relatives/connections. SANJAYA compassion/sorrow then ARJUNA OWN PEOPLE EAGER FIGHT unfinished sentence. FOUR symptoms LIMBS FAIL/DRY MOUTH/TREMBLE/HAIR STANDS END, GANDIVA SLIPS/SKIN BURNS/CANNOT STAND STEADY/MIND SEEMS REEL; bodily distress then ADVERSE SIGNS/NO GOOD KILL OWN PEOPLE/KESHAVA. NO VICTORY/KINGSHIP/PLEASURE, WHAT USE KINGDOM/ENJOYMENT/EVEN LIFE GOVINDA, next relatives explain rejected rewards.",
+    "1.33–1.40 retain people FOR WHOSE SAKE KINGDOM/ENJOYMENT/PLEASURE wanted now BATTLE RISK LIVES AND POSSESSIONS, victory entails fighting same beneficiaries. FULL teachers/FATHERS/SONS/GRANDFATHERS/MATERNAL UNCLES/FATHERS-IN-LAW/GRANDSONS/BROTHERS-IN-LAW/OTHER RELATIVES, elders/descendants/marriage relations. NO KILL EVEN IF THEY KILL HIM/NOT EVEN THREE WORLD SOVEREIGNTY MUCH LESS EARTH, MADHUSUDANA. DHRITARASHTRA SONS AGGRESSORS YET KILLING THEM SIN TO OWN SIDE, family relationship and aggression BOTH retained without reconciliation. OWN PEOPLE KILLING NO HAPPINESS/MADHAVA, enemy GREED-BLINDED to FAMILY DESTRUCTION AND FRIEND BETRAYAL, Arjuna/companions SEE consequences and should TURN AWAY SIN/JANARDANA. FAMILY DESTROYED→LONGSTANDING INHERITED DUTIES/RITES/TRADITIONS PERISH→ADHARMA WHOLE FAMILY, no replacement with generic sadness or modern moral qualification.",
+    "1.41–1.47 retain ARJUNA’S CLAIM ADHARMA→FAMILY WOMEN CORRUPTED→VARNA INTERMIXTURE, WOMEN CONDUCT linked CONTINUATION DISTINCT VARNA LINEAGES, VRISHNI address, no sanitisation or modern explanatory substitution. INTERMIXTURE brings HELL BOTH FAMILY DESTROYERS AND FAMILY; ANCESTORS FALL deprived RICE-BALL AND WATER OFFERINGS, living/dead affected by lost descendants rites. FAMILY DESTROYER FAULTS cause MIXTURE/UPROOT LONGSTANDING SOCIAL-GROUP AND FAMILY DUTIES, JATI-DHARMA SOCIAL GROUP versus KULA-DHARMA FAMILY, inherited SOCIAL/RITUAL ORDER.1.44 TRADITION WE HEARD, edition ANIYATAM INDEFINITE HELL STAY, not eternal certainty.1.45 OWN SIDE INCLUDING ARJUNA GREAT SIN/GREED KINGSHIP PLEASURES/READY KILL OWN PEOPLE, prior greed allegation now reflexive. ARMED DHRITARASHTRA SONS KILL ARJUNA UNARMED AND UNRESISTING BETTER, prefers SUFFERING DEATH TO FIGHT. SANJAYA resumes/ARJUNA SITS CHARIOT BATTLEFIELD/LETS BOW AND ARROWS FALL/OVERWHELMED SORROW, refusal enacted, Krishna reply Chapter2 same condition.",
+    "All3 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b/UNLICENSE, local TRANSCRIPTION AND UNICODE-ORDER CORRECTIONS, ROMAN TRANSLITERATION DIRECT DISPLAYED DEVANAGARI NOT ANOTHER EDITION, NO MODERN UPSTREAM TRANSLATIONS/WORD MEANINGS/COMMENTARY imported. Telang1882 Sacred Books of the East volumeVIII ChapterI PUBLIC-DOMAIN NARRATIVE/VOCAB COMPARISON, NEW ENGLISH prose translated Indonesian NOT reproduced TELANG phrasing. SHRIdHARA/BALADEVA ORIGINAL SANSKRIT1.10 with project GRAMMAR, INSUFFICIENCY versus UNLIMITED EXTENT, modern project analysis consulted ONLY THIS COMPARISON. All FOUR URLs/citation markers/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections proposed only; full manuscript uncounted until corrected source committed and verified."
+  ],
+  "corrections": [
+    {
+      "before": "Makna orisinal dan penjelasan kontekstual setiap ayat dalam bab pembuka Gita.",
+      "after": "Makna dan penjelasan kontekstual setiap ayat dalam bab pembuka Gita, diterjemahkan dari tulisan orisinal berbahasa Inggris.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "after": "Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "occurrences": 1
+    },
+    {
+      "before": "timpani, genderang kecil, dan terompet tanduk",
+      "after": "timpani, genderang yang lebih kecil, dan terompet tanduk",
+      "occurrences": 1
+    },
+    {
+      "before": "cucu,",
+      "after": "cucu laki-laki,",
+      "occurrences": 2
+    },
+    {
+      "before": "aku tak dapat berdiri tegak",
+      "after": "aku tak dapat berdiri dengan mantap",
+      "occurrences": 1
+    },
+    {
+      "before": "Pembaca menggunakan transkripsi Sanskerta klasik",
+      "after": "Fitur pembaca ini menggunakan transkripsi Sanskerta klasik",
+      "occurrences": 1
+    },
+    {
+      "before": "Makna dan penjelasan di atas ditulis baru; bukan reproduksi ungkapan Telang.",
+      "after": "Makna dan penjelasan di atas merupakan terjemahan bahasa Indonesia dari tulisan baru berbahasa Inggris; bukan reproduksi ungkapan Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter1."
+}

@@ -1,0 +1,92 @@
+{
+  "language": "th",
+  "chapter": 1,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+  "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-01.md",
+  "translationSha256BeforeCorrections": "5a62534e0f391616668e420c8ba4ee85424c7d714b097f70b7d162a821f6ba51",
+  "reviewedAtSourceCommit": "511517d17e5f54f139f39b83df6bb8370c2f19ff",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata and introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections restore warrior rather than warlord and avoid implying fighting already completed in the chapter title; explicit original-English-to-Thai provenance in excerpt, Explanation introduction and Telang source note; literal twice-born; Baladeva immeasurable rather than innumerable; kettledrums rather than merely large drums; horns without an unsupported animal-material qualification; mighty arms belonging unambiguously to Subhadra’s son; male brothers/sons and grandsons as descendants rather than ambiguous nephews; brothers-in-law without narrowing to the wife’s siblings. All corrections remain proposed, unapplied and uncounted.",
+    "1.1–1.6 retain Dhritarashtra MY SONS versus PANDU SONS, sacred dharma-field/Kurukshetra and eagerness to fight; Sanjaya narrates Duryodhana surveying Pandava formation then addressing Drona; Drupada’s intelligent son Dhrishtadyumna is Drona’s pupil and opposing commander. Yuyudhana/Virata/Drupada equal Bhima and Arjuna in battle and great-chariot-warrior status; Dhrishtaketu/Chekitana/powerful Kashi king/Purujit/Kuntibhoja/Shaibya retained. Brave Yudhamanyu/vigorous Uttamaujas/Subhadra’s son Abhimanyu/all Draupadi sons all mighty chariot warriors retained.",
+    "1.7–1.12 retain twice-born Drona as Brahmin with second religious initiation explained, Drona himself/Bhishma/Karna/victorious Kripa/Ashvatthama/Vikarna/Somadatta’s son, other heroes ready to die for Duryodhana with varied weapons and battle skill. Selected 1.10 Meaning retains own Bhishma-protected force INSUFFICIENT versus enemy Bhima-protected force SUFFICIENT. Complete Explanation distinguishes Shridhara insufficient/unable to face enemy from Baladeva immeasurable/unlimited, anxiety versus boast, same Sanskrit and both readings explaining next command, citations [2,3]. All commanders protect Bhishma from assigned approaches; Bhishma’s lion roar/conch gladdens Duryodhana.",
+    "1.13–1.18 retain conches/kettledrums/small drums/horns sounding simultaneously with tremendous uproar; Madhava Krishna/Pandu son Arjuna great white-horse chariot and divine conches. Hrishikesha/Panchajanya, Dhananjaya/Devadatta, Bhima Vrikodara/great Paundra; Kunti’s kingly son Yudhishthira/Anantavijaya, Nakula/Sughosha, Sahadeva/Manipushpaka identify all five brothers. Great archer Kashi king/maharatha Shikhandi/Dhrishtadyumna/Virata/unconquered Satyaki, Drupada/Draupadi sons/Subhadra’s mighty-armed son each blow conches. Lord of earth addresses Dhritarashtra as Sanjaya’s listener, not Arjuna.",
+    "1.19–1.24 retain conches echoing earth and sky and tearing courage from Dhritarashtra’s people; monkey-banner Arjuna raises bow as weapons begin clashing and still intends to fight. Sanjaya’s O king to Dhritarashtra is distinguished from Arjuna addressing Krishna Hrishikesha/Achyuta to place chariot between both armies. Arjuna wants to inspect those he must fight; ill-minded Duryodhana assessment belongs to Arjuna. Krishna obeys Gudakesha; descendant of Bharata is Sanjaya addressing Dhritarashtra, next verse identifies halted position.",
+    "1.25–1.30 retain Bhishma/Drona and other rulers directly before Arjuna, shared Kuru lineage and Partha address. Fathers includes father-generation relatives because Pandu already dead; fathers/grandfathers/teachers/maternal uncles/brothers/sons/grandsons/friends and fathers-in-law/well-wishers in BOTH armies. Compassion and grief overwhelm Arjuna; own people eager to fight sentence continues across1.28–29. Four bodily symptoms limb weakness/dry mouth/trembling/hair standing followed by slipping Gandiva/burning skin/unsteady standing/mind SEEMS to reel; physical and mental distress unchanged.",
+    "1.31–1.36 retain adverse signs/no good killing own people; Keshava/Govinda/Madhusudana/Janardana address Krishna. Arjuna rejects victory/kingship/enjoyments/even life because recipients of desired rewards risk lives and possessions on battlefield. Teachers/fathers/sons/grandfathers/maternal uncles/fathers-in-law/grandsons/brothers-in-law/other relatives remain. Refuses killing even if killed himself, even for THREE WORLDS, much less earth. Dhritarashtra’s sons are BOTH aggressors and relatives whose killing Arjuna calls sinful; no removal of either judgement.",
+    "1.37–1.42 retain own relatives must not be killed/no happiness, opponents blinded by greed fail to see family destruction and betrayal of friends whereas own side sees harm and should turn from sin. Destroyed family loses longstanding kula-dharma duties/rites/traditions; adharma overtakes entire family. Arjuna’s account retains women becoming corrupted, intermixture of varnas (varna-sankara), women’s conduct and continuation of DISTINCT VARNA LINEAGES, hell for BOTH family destroyers and family itself, ancestors falling because rice-ball AND water offerings cease, effects upon dead and living. Claims remain explicitly attributed to Arjuna without modern reframing.",
+    "1.43–1.47 retain family destroyers’ faults producing varna intermixture/uprooting enduring duties of social groups (jati-dharma) AND families (kula-dharma), inherited social and ritual order. Traditional report says destroyed family duties cause INDEFINITE stay in hell; this edition’s aniyatam reading remains explicit rather than eternal-punishment substitution. Arjuna applies greed for kingship and great sin to WE including himself, reversing earlier charge against enemies. Better to be killed UNARMED/UNRESISTING by ARMED Dhritarashtra sons than fight; Sanjaya resumes narration, Arjuna sits in battlefield chariot and drops BOW AND ARROWS in grief, Krishna reply begins Chapter2.",
+    "All3 complete Sources retain pinned gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, Unlicense, local transcription/Unicode-order corrections, Roman transliteration GENERATED FROM DISPLAYED DEVANAGARI, no imported upstream modern translations/word meanings/commentary. Thai ตัวอ่าน correctly identifies reading app while ผู้อ่าน elsewhere means human reader. Telang1882 Sacred Books EastVIII ChapterI is public-domain narrative/vocabulary comparison, not copied phrasing; proposed provenance clarifies original English translated Thai. Shridhara/Baladeva original Sanskrit reproduced with grammar, aparyaptam insufficiency versus unlimited extent, modern analysis consulted ONLY for this comparison. All4 URLs, citations, identifiers and English-derived sourceHash/textSourceHash remain unchanged. English/original Sanskrit unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "ภควัทคีตา บทที่ 1: เมื่อขุนศึกหยุดรบ",
+      "after": "ภควัทคีตา บทที่ 1: เมื่อนักรบหยุดลง",
+      "occurrences": 1
+    },
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทุกโศลกในบทเปิดของคีตา",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทุกโศลกในบทเปิดของคีตา แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายข้างต้นเขียนขึ้นใหม่ มิใช่การทำซ้ำถ้อยคำของเตลัง",
+      "after": "ความหมายและคำอธิบายข้างต้นแปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษ มิใช่การทำซ้ำถ้อยคำของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "หมู่ทวิชะ",
+      "after": "หมู่ผู้เกิดสองครั้ง",
+      "occurrences": 2
+    },
+    {
+      "before": "ขณะที่พลเทวะอ่านว่าเหลือคณานับ",
+      "after": "ขณะที่พลเทวะอ่านว่าไม่อาจวัดได้",
+      "occurrences": 1
+    },
+    {
+      "before": "กลองใหญ่",
+      "after": "กลองทรงหม้อ",
+      "occurrences": 1
+    },
+    {
+      "before": "แตรเขาสัตว์",
+      "after": "แตร",
+      "occurrences": 2
+    },
+    {
+      "before": "บุตรของสุภัทราผู้มีแขนอันทรงพลัง",
+      "after": "บุตรผู้มีแขนอันทรงพลังของสุภัทรา",
+      "occurrences": 1
+    },
+    {
+      "before": "พี่น้อง บุตร หลาน และมิตร",
+      "after": "พี่น้องชาย บุตรชาย บุตรชายของบุตร และมิตร",
+      "occurrences": 1
+    },
+    {
+      "before": "อาจารย์ บิดา บุตร และปู่ ลุงและน้าฝ่ายมารดา พ่อตา หลาน พี่น้องของภรรยา และญาติอื่น",
+      "after": "อาจารย์ บิดา บุตรชาย และปู่ ลุงและน้าฝ่ายมารดา พ่อตา บุตรชายของบุตร พี่น้องเขย และญาติอื่น",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply the SHA-bound proposed corrections, commit corrected source first, then verify the full current website build, generated assets, actual scripture/search services, social previews and local HTTP before counting this chapter."
+}

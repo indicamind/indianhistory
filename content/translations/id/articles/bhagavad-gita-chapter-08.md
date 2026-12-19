@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bab 8: ingatan dan yang tak termusnahkan'
 excerpt: >-
-  Makna orisinal dan penjelasan untuk semua 28 ayat mengenai diri, kematian,
-  siklus kosmis, dan tujuan tertinggi.
+  Makna dan penjelasan untuk semua 28 ayat mengenai diri, kematian,
+  siklus kosmis, dan tujuan tertinggi, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
 tags:
@@ -13,9 +13,9 @@ textSourceHash: b1a35f91ef9c8992526a0806d55fc4d1b012119fcdb0d3843d31dbcd84ee97a2
 sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 ---
 
-Arjuna bertanya tentang Brahman, diri, tindakan, dan yang ilahi, serta bagaimana Krishna dikenal pada saat kematian. Krishna mengajarkan ingatan kepadanya pada saat terakhir, menguraikan keadaan-keadaan yang dicapai setelah kematian, dan memaparkan siklus kosmis siang dan malam Brahma. Bab ini membedakan kembalinya ke kelahiran kembali dari pencapaian tujuan yang tak termusnahkan.
+Arjuna bertanya tentang Brahman, diri, tindakan, dan yang ilahi, serta bagaimana Krishna dikenal pada saat kematian. Krishna mengajarkan untuk mengingat Krishna pada saat terakhir, menguraikan keadaan-keadaan yang dicapai setelah kematian, dan memaparkan siklus kosmis siang dan malam Brahma. Bab ini membedakan kembalinya ke kelahiran kembali dari pencapaian tujuan yang tak termusnahkan.
 
-Setiap **Makna** menerjemahkan teks Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang disebut namanya dibedakan apabila terdapat perbedaan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang disebut namanya dibedakan apabila terdapat perbedaan. [1–3]
 
 ## 8.1
 
@@ -65,7 +65,7 @@ Siapa pun yang pergi pada saat terakhir, meninggalkan tubuh sambil mengingat aku
 
 ### Penjelasan
 
-Krishna menjanjikan keadaannya sendiri kepada siapa pun yang mengingatnya saja saat meninggalkan tubuh pada saat kematian. *Mad-bhāva* berarti keadaan atau wujudnya; berbagai tradisi berbeda pendapat mengenai hubungan tepatnya dengan Krishna yang terkandung dalam pencapaian ini. Jaminan tersebut bersifat tegas: tidak ada keraguan mengenai hasilnya. Ayat berikutnya menyatakan kaidah yang sepadan bagi keadaan apa pun yang diingat oleh orang yang sedang sekarat.
+Krishna menjanjikan keadaannya sendiri kepada siapa pun yang mengingatnya saja saat meninggalkan tubuh pada saat kematian. *Mad-bhāva* berarti keadaan atau keberadaannya; berbagai tradisi berbeda pendapat mengenai hubungan tepatnya dengan Krishna yang terkandung dalam pencapaian ini. Jaminan tersebut bersifat tegas: tidak ada keraguan mengenai hasilnya. Ayat berikutnya menyatakan kaidah yang sepadan bagi keadaan apa pun yang diingat oleh orang yang sedang sekarat.
 
 ## 8.6
 
@@ -121,7 +121,7 @@ Pada saat kematian, pelaku yoga menahan pikiran agar mantap, memelihara bakti, d
 
 ### Makna
 
-Akan kujelaskan secara singkat tujuan yang tak termusnahkan itu, yang dimaklumkan oleh para pengenal Weda, yang dimasuki oleh para pertapa yang bersungguh-sungguh dan bebas dari keterikatan, dan demi menginginkannya orang-orang menjalankan *brahmacarya*.
+Akan kujelaskan secara singkat tujuan yang tak termusnahkan itu, yang dimaklumkan oleh para pengenal Weda, yang dimasuki oleh para pertapa yang bersungguh-sungguh dan bebas dari keterikatan, dan karena menginginkannya orang-orang menjalankan *brahmacarya*.
 
 ### Penjelasan
 
@@ -131,7 +131,7 @@ Krishna mengumumkan tujuan tak termusnahkan yang dimaklumkan oleh para pengenal 
 
 ### Makna
 
-Dengan menahan semua pintu gerbang, menahan pikiran di dalam hati, dan menempatkan napas hidup seseorang di kepala, ia tetap teguh dalam pemusatan yoga.
+Dengan menahan semua pintu gerbang, menahan pikiran di dalam hati, dan menempatkan napas hidupnya sendiri di kepala, ia tetap teguh dalam pemusatan yoga.
 
 ### Penjelasan
 
@@ -225,7 +225,7 @@ Ia disebut tak termanifestasi dan tak termusnahkan; ia dikatakan sebagai tujuan 
 
 ### Penjelasan
 
-Istilah-istilah sebelumnya dihimpun di sekitar tujuan tersebut. Tak tampak, tak termusnahkan, tujuan tertinggi, dan tempat kediaman Krishna yang tertinggi menggambarkan pemenuhan yang melampaui kelahiran yang berulang. *Dhāma* dapat berarti tempat kediaman, ranah, atau kehadiran yang bercahaya, dan perhatian utama ayat ini adalah kekekalan dari apa yang dicapai. Penegasannya di bagian akhir membawa pembahasan tentang kondisi-kondisi kosmis kembali kepada hubungan pribadi dengan Krishna yang membentuk struktur ajaran bab ini.
+Istilah-istilah sebelumnya dihimpun di sekitar tujuan tersebut. Tak termanifestasi, tak termusnahkan, tujuan tertinggi, dan tempat kediaman Krishna yang tertinggi menggambarkan pemenuhan yang melampaui kelahiran yang berulang. *Dhāma* dapat berarti tempat kediaman, ranah, atau kehadiran yang bercahaya, dan perhatian utama ayat ini adalah kekekalan dari apa yang dicapai. Penegasannya di bagian akhir membawa pembahasan tentang kondisi-kondisi kosmis kembali kepada hubungan pribadi dengan Krishna yang membentuk struktur ajaran bab ini.
 
 ## 8.22
 
@@ -275,7 +275,7 @@ Jalan terang dan jalan gelap ini dipandang sebagai lintasan dunia yang terus ber
 
 ### Penjelasan
 
-Jalan terang dan jalan gelap disebut sebagai lintasan dunia yang terus berlangsung. Jalan terang membawa melampaui kembalinya ke kelahiran; jalan gelap membawa kembali ke keberadaan bertubuh setelah tujuan bulan. Krishna menyatakan perbedaan itu sebagai hasil dari masing-masing kepergian. Ia kemudian memberi tahu Arjuna bahwa mengetahui keduanya melenyapkan khayalan dan memerintahkannya untuk tetap teguh dalam yoga.
+Jalan terang dan jalan gelap disebut sebagai lintasan dunia yang terus berlangsung. Jalan terang membawa melampaui kembalinya ke kelahiran; jalan gelap membawa kembali ke keberadaan bertubuh setelah tujuan bulan. Krishna menyatakan perbedaan itu sebagai hasil dari masing-masing kepergian. Ia kemudian memberi tahu Arjuna bahwa mengetahui keduanya melenyapkan kekeliruan dan memerintahkannya untuk tetap teguh dalam yoga.
 
 ## 8.27
 
@@ -285,13 +285,13 @@ Dengan mengetahui kedua jalan ini, tidak ada yogin yang terkelabui, Partha. Kare
 
 ### Penjelasan
 
-Pengetahuan tentang kedua jalan itu melenyapkan khayalan sang yogin mengenai kepergian dan hasilnya. Karena itu Krishna memerintahkan Arjuna untuk tetap teguh dalam yoga setiap saat. Ini kembali kepada ingatan terus-menerus yang diperintahkan dalam 8.7. Uraian tentang jalan terang dan jalan gelap berakhir dengan perintah yang mengatur praktik Arjuna sepanjang hidup.
+Pengetahuan tentang kedua jalan itu melenyapkan kekeliruan sang yogin mengenai kepergian dan hasilnya. Karena itu Krishna memerintahkan Arjuna untuk tetap teguh dalam yoga setiap saat. Ini kembali kepada ingatan terus-menerus yang diperintahkan dalam 8.7. Uraian tentang jalan terang dan jalan gelap berakhir dengan perintah yang mengatur praktik Arjuna sepanjang hidup.
 
 ## 8.28
 
 ### Makna
 
-Dengan mengetahui hal ini, sang yogin melampaui semua buah kebajikan yang dijanjikan melalui Weda, kurban, tapa brata, dan derma, serta mencapai keadaan tertinggi dan purba.
+Dengan mengetahui hal ini, sang yogin melampaui semua buah kebajikan yang dijanjikan melalui Weda, kurban, tapa brata, dan derma, serta mencapai keadaan tertinggi yang asali.
 
 ### Penjelasan
 
@@ -299,8 +299,8 @@ Bab ini ditutup dengan menempatkan tujuannya melampaui imbalan-imbalan khusus da
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 8, teks Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 8, teks Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VIII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VIII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
 
 3. **Komentar Sanskerta asli atas 8.17.** Shridhara secara eksplisit menjelaskan istilah *yuga* di sini sebagai satu siklus lengkap empat zaman (*caturyuga*). [Ayat 8.17 dan komentar](https://www.bhagavadgita.eu/en/?p=3806).

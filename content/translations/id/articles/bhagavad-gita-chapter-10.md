@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bab 10: mengenali kemegahan ilahi di dunia'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual untuk semua 42 ayat tentang
-  manifestasi ilahi dan praktik pengenalan.
+  Makna dan penjelasan kontekstual untuk semua 42 ayat tentang
+  manifestasi ilahi dan praktik pengenalan, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 10
 tags:
@@ -15,7 +15,7 @@ sourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a
 
 Krishna menguraikan kebesaran-Nya dan pemahaman yang Ia berikan kepada para pemuja-Nya. Arjuna bertanya wujud dan manifestasi mana yang harus ia renungkan. Krishna menyebutkan contoh-contoh di antara para dewa, resi, hewan, penguasa, fenomena alam, kata-kata, dan sifat-sifat manusia, termasuk kekuasaan raja, hukuman, dan perjudian. Ia mengakhirinya dengan menyatakan bahwa Ia menopang seluruh dunia dengan satu bagian dari diri-Nya.
 
-Setiap **Makna** menerjemahkan teks Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang disebutkan namanya dibedakan apabila terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang disebutkan namanya dibedakan apabila terdapat perbedaan pandangan. [1–3]
 
 ## 10.1
 
@@ -41,21 +41,21 @@ Bahkan makhluk-makhluk yang dikaitkan dengan pengetahuan luar biasa pun berada d
 
 ### Makna
 
-Siapa pun di antara manusia fana yang mengenalku sebagai yang tak terlahirkan, tanpa awal, dan Penguasa agung dunia-dunia, terbebas dari khayalan dan dilepaskan dari segala perbuatan salah.
+Siapa pun di antara manusia fana yang mengenalku sebagai yang tak terlahirkan, tanpa awal, dan Penguasa agung dunia-dunia, terbebas dari kekeliruan dan dilepaskan dari segala perbuatan salah.
 
 ### Penjelasan
 
-Orang yang mengenal Krishna sebagai yang tak terlahirkan, tanpa awal, dan Penguasa agung dunia-dunia terbebas dari khayalan dan segala perbuatan salah. Ketiga sebutan itu membedakannya dari para dewa dan resi yang asalnya ia klaim berasal darinya. Oleh karena itu, mengenalnya dalam kebenaran memiliki hasil yang dinyatakan bagi manusia fana: pembebasan dari dosa-dosa yang mengikat mereka.
+Orang yang mengenal Krishna sebagai yang tak terlahirkan, tanpa awal, dan Penguasa agung dunia-dunia terbebas dari kekeliruan dan segala perbuatan salah. Ketiga sebutan itu membedakannya dari para dewa dan resi yang asalnya ia klaim berasal darinya. Oleh karena itu, mengenal Krishna sebagaimana ia sesungguhnya memiliki hasil yang dinyatakan bagi manusia fana: pembebasan dari dosa-dosa yang mengikat mereka.
 
 ## 10.4
 
 ### Makna
 
-Pemahaman, pengetahuan, bebas dari khayalan, kesabaran, kejujuran, pengendalian indra, ketenangan pikiran, kesenangan, penderitaan, kemunculan, kepergian, ketakutan, dan ketiadaan rasa takut—
+Pemahaman, pengetahuan, bebas dari kekeliruan, kesabaran, kejujuran, pengendalian indra, ketenangan pikiran, kesenangan, penderitaan, kemunculan, kepergian, ketakutan, dan ketiadaan rasa takut—
 
 ### Penjelasan
 
-Daftar ini berlanjut ke ayat berikutnya. Pemahaman, pengetahuan, dan bebas dari khayalan muncul berdampingan dengan pengendalian diri, kesabaran, dan kejujuran; kesenangan, penderitaan, kelahiran, kematian, ketakutan, dan ketiadaan rasa takut juga disertakan. Semuanya menerima predikat yang sama dalam 10.5: berbagai keadaan makhluk ini muncul dari Krishna saja. Ia mengklaim sebagai sumbernya di seluruh bentuknya yang saling berlawanan.
+Daftar ini berlanjut ke ayat berikutnya. Pemahaman, pengetahuan, dan bebas dari kekeliruan muncul berdampingan dengan pengendalian diri, kesabaran, dan kejujuran; kesenangan, penderitaan, kelahiran, kematian, ketakutan, dan ketiadaan rasa takut juga disertakan. Semuanya menerima predikat yang sama dalam 10.5: berbagai keadaan makhluk ini muncul dari Krishna saja. Ia mengklaim sebagai sumbernya di seluruh bentuknya yang saling berlawanan.
 
 ## 10.5
 
@@ -101,7 +101,7 @@ Hubungan antara pengetahuan dan pemujaan dinyatakan secara langsung. Orang-orang
 
 ### Makna
 
-Dengan pikiran yang tertuju kepadaku dan hidup yang dibaktikan kepadaku, saling menerangi dan terus-menerus berbicara tentangku, mereka menemukan kepuasan dan sukacita.
+Dengan pikiran yang tertuju kepadaku dan hidup yang dibaktikan kepadaku, saling mencerahkan dan terus-menerus berbicara tentangku, mereka menemukan kepuasan dan sukacita.
 
 ### Penjelasan
 
@@ -135,7 +135,7 @@ Arjuna berkata: Engkaulah Brahman tertinggi, tempat tinggal tertinggi, penyuci t
 
 ### Penjelasan
 
-Arjuna memulai penegasan yang berlanjut pada ayat berikutnya. Gelar-gelar itu menghimpun banyak hal yang telah diajarkan Krishna tentang kekekalan, kedudukan sebagai sumber, dan tujuan tertinggi. Gelar-gelar itu juga menyingkapkan seberapa jauh percakapan telah bergerak dari gambaran awal seorang kesatria yang berbicara kepada kusir keretanya. Arjuna mengidentifikasi pribadi di hadapannya dengan realitas ilahi yang menyeluruh sebagaimana diuraikan dalam pengajaran tersebut.
+Arjuna memulai penegasan yang berlanjut pada ayat berikutnya. Gelar-gelar itu menghimpun banyak hal yang telah diajarkan Krishna tentang sifat tak dapat binasa, kedudukan sebagai sumber, dan tujuan tertinggi. Gelar-gelar itu juga menyingkapkan seberapa jauh percakapan telah bergerak dari gambaran awal seorang kesatria yang berbicara kepada kusir keretanya. Arjuna mengidentifikasi pribadi di hadapannya dengan realitas ilahi yang menyeluruh sebagaimana diuraikan dalam pengajaran tersebut.
 
 ## 10.13
 
@@ -151,7 +151,7 @@ Arjuna menempatkan uraian diri Krishna di samping kesaksian para resi yang diaku
 
 ### Makna
 
-Aku meyakini segala sesuatu yang engkau katakan kepadaku sebagai kebenaran, Keshava. Baik para dewa maupun para danawa tidak mengetahui manifestasimu, Tuan.
+Aku meyakini segala sesuatu yang engkau katakan kepadaku sebagai kebenaran, Keshava. Baik para dewa maupun para danawa tidak mengetahui manifestasimu, Tuhan.
 
 ### Penjelasan
 
@@ -161,7 +161,7 @@ Pengakuan ini menggemakan pernyataan Krishna sebelumnya tentang batas-batas peng
 
 ### Makna
 
-Engkau sendiri mengenal dirimu melalui dirimu sendiri, Pribadi tertinggi, sumber segala makhluk, Penguasa segala makhluk, Dewa segala dewa, dan Penguasa dunia.
+Hanya engkaulah yang mengenal dirimu melalui dirimu sendiri, Pribadi tertinggi, sumber segala makhluk, Penguasa segala makhluk, Dewa segala dewa, dan Penguasa dunia.
 
 ### Penjelasan
 
@@ -171,7 +171,7 @@ Sapaan-sapaan yang berulang ini menggambarkan Krishna melalui hubungan-hubungan 
 
 ### Makna
 
-Engkau hendaknya menguraikan sepenuhnya manifestasi-manifestasi ilahimu, yang dengannya engkau meliputi dan tetap berada di seluruh dunia ini.
+Engkau hendaknya menguraikan sepenuhnya manifestasi-manifestasi ilahimu, yang dengannya engkau meliputi dan tetap berada di semua dunia ini.
 
 ### Penjelasan
 
@@ -181,7 +181,7 @@ Arjuna meminta wujud-wujud yang banyak jumlahnya yang melaluinya kehadiran menye
 
 ### Makna
 
-Bagaimana aku dapat mengenalmu, wahai yogin, dengan terus-menerus merenungkanmu? Dalam keadaan atau wujud khusus mana sajakah aku harus memikirkanmu, Tuan?
+Bagaimana aku dapat mengenalmu, wahai yogin, dengan terus-menerus merenungkanmu? Dalam keadaan atau wujud khusus mana sajakah aku harus memikirkanmu, Tuhan?
 
 ### Penjelasan
 
@@ -191,7 +191,7 @@ Arjuna bertanya bagaimana cara mengenal Krishna melalui perenungan yang terus-me
 
 ### Makna
 
-Ceritakan lagi kepadaku secara terperinci tentang yoga dan manifestasimu, Janardana, karena aku tidak pernah merasa puas mendengar kata-katamu yang bagaikan nektar.
+Ceritakan lagi kepadaku secara terperinci tentang yoga dan manifestasimu, Janardana, karena aku tidak merasa cukup mendengar kata-katamu yang bagaikan nektar.
 
 ### Penjelasan
 
@@ -221,11 +221,11 @@ Manifestasi pertama bersifat batiniah dan universal. Krishna diidentifikasi deng
 
 ### Makna
 
-Di antara para Aditya aku adalah Vishnu; di antara cahaya, matahari yang bersinar terang. Di antara para Marut aku adalah Marichi, dan di antara gugus bintang atau bintang-bintang, akulah bulan.
+Di antara para Aditya aku adalah Vishnu; di antara cahaya, matahari yang bersinar terang. Di antara para Marut aku adalah Marichi, dan di antara ruas-ruas lintasan bulan atau bintang-bintang, akulah bulan.
 
 ### Penjelasan
 
-Di antara para Aditya Krishna menyebut Vishnu, di antara cahaya matahari yang bersinar terang, di antara para Marut Marichi, dan di antara nakṣatra bulan. Nakṣatra merujuk pada bintang-bintang atau gugus edar bulan. Setiap kelompok menerima satu identifikasi bernama dengan Krishna. Ayat ini memulai daftar terperinci setelah pernyataan universalnya bahwa ia adalah diri di dalam setiap makhluk serta awal, pertengahan, dan akhir mereka.
+Di antara para Aditya Krishna menyebut Vishnu, di antara cahaya matahari yang bersinar terang, di antara para Marut Marichi, dan di antara nakṣatra bulan. Nakṣatra merujuk pada bintang-bintang atau ruas-ruas lintasan bulan. Setiap kelompok menerima satu identifikasi bernama dengan Krishna. Ayat ini memulai daftar terperinci setelah pernyataan universalnya bahwa ia adalah diri di dalam setiap makhluk serta awal, pertengahan, dan akhir mereka.
 
 ## 10.22
 
@@ -261,11 +261,11 @@ Brihaspati disebut sebagai pendeta rumah tangga yang terkemuka, Skanda di antara
 
 ### Makna
 
-Di antara para resi agung aku adalah Bhrigu; di antara ucapan, suku kata tunggal Om. Di antara kurban-kurban aku adalah kurban pengucapan doa; di antara hal-hal yang tak bergerak, Himalaya.
+Di antara para resi agung aku adalah Bhrigu; di antara ucapan, suku kata tunggal Om. Di antara kurban-kurban aku adalah kurban pelafalan; di antara hal-hal yang tak bergerak, Himalaya.
 
 ### Penjelasan
 
-Rangkaian ini menghubungkan seorang resi, bunyi suci yang terpusat, tindakan bhakti yang diulang-ulang, dan jajaran pegunungan. Japa-yajña menempatkan pengucapan doa di dalam bahasa kurban, menghubungkan praktik yang mudah diakses dengan kerangka ritual yang lebih besar. Om memadatkan ucapan suci ke dalam satu suku kata, sementara Himalaya mengungkapkan keagungan yang bertahan lama melalui tempat. Contoh-contoh ini memberi perenungan penopang yang dapat diulang secara batiniah maupun dikenali secara lahiriah.
+Rangkaian ini menghubungkan seorang resi, bunyi suci yang terpusat, tindakan bhakti yang diulang-ulang, dan jajaran pegunungan. Japa-yajña menempatkan pelafalan di dalam bahasa kurban, menghubungkan praktik yang mudah diakses dengan kerangka ritual yang lebih besar. Om memadatkan ucapan suci ke dalam satu suku kata, sementara Himalaya mengungkapkan keagungan yang bertahan lama melalui tempat. Contoh-contoh ini memberi perenungan penopang yang dapat diulang secara batiniah maupun dikenali secara lahiriah.
 
 ## 10.26
 
@@ -391,11 +391,11 @@ Vasudeva menamai Krishna di antara kaum Vrishni; Dhananjaya menamai Arjuna di an
 
 ### Makna
 
-Di antara mereka yang mendisiplinkan aku adalah tongkat kekuasaan; di antara mereka yang mencari kemenangan, kebijakan yang tepat. Di antara rahasia-rahasia aku adalah keheningan, dan di antara para pengetahui, pengetahuan.
+Di antara mereka yang mendisiplinkan aku adalah tongkat kekuasaan; di antara mereka yang mencari kemenangan, kebijakan yang tepat. Di antara rahasia-rahasia aku adalah keheningan, dan di antara orang-orang yang mengetahui, pengetahuan.
 
 ### Penjelasan
 
-Tongkat, daṇḍa, adalah alat hukuman atau pendisiplinan. Krishna mengidentifikasi dirinya dengannya di antara mereka yang memerintah melalui pengekangan, dan dengan kebijakan di antara mereka yang mencari kemenangan. Keheningan adalah identifikasinya di antara rahasia-rahasia, dan pengetahuan di antara para pengetahui. Ayat ini membawa otoritas, strategi, kerahasiaan, dan pemahaman ke dalam uraian tentang manifestasi-manifestasinya.
+Tongkat, daṇḍa, adalah alat hukuman atau pendisiplinan. Krishna mengidentifikasi dirinya dengannya di antara mereka yang memerintah melalui pengekangan, dan dengan kebijakan di antara mereka yang mencari kemenangan. Keheningan adalah identifikasinya di antara rahasia-rahasia, dan pengetahuan di antara orang-orang yang mengetahui. Ayat ini membawa otoritas, strategi, kerahasiaan, dan pemahaman ke dalam uraian tentang manifestasi-manifestasinya.
 
 ## 10.39
 
@@ -425,7 +425,7 @@ Makhluk apa pun yang memiliki kemegahan, keindahan, atau kekuatan yang khas, pah
 
 ### Penjelasan
 
-Pemilihan contoh-contoh menjadi kaidah perenungan yang lebih luas. Kemegahan, kemakmuran, dan kekuatan yang tangguh dapat mengarahkan perhatian kepada cahaya yang darinya semuanya berasal. Aṃśa, “bagian”, memberi hubungan itu bahasa partisipasi tanpa menjadikan satu contoh pun sebagai ukuran yang menghabiskan hakikat Krishna. Klaim ini juga menjaga perbedaan nyata kapasitas di dunia tetap terlihat: keunggulannya dapat melayani pengenalan sementara ketergantungannya tetap mendasar.
+Pemilihan contoh-contoh menjadi kaidah perenungan yang lebih luas. Kemegahan, kemakmuran, dan kekuatan yang tangguh dapat mengarahkan perhatian kepada cahaya yang darinya semuanya berasal. Aṃśa, “bagian”, memberi hubungan itu bahasa partisipasi tanpa menjadikan satu contoh pun sebagai ukuran yang mencakup seluruh hakikat Krishna. Klaim ini juga menjaga perbedaan nyata kapasitas di dunia tetap terlihat: keunggulannya dapat melayani pengenalan sementara ketergantungannya tetap mendasar.
 
 ## 10.42
 
@@ -439,8 +439,8 @@ Kesimpulan menghimpun daftar tersebut ke dalam satu pernyataan menyeluruh. Kehad
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 10, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 10, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab X.** Pembanding domain publik untuk urutan dan terminologi bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab X.** Pembanding domain publik untuk urutan dan terminologi bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Komentar Sanskerta tradisional atas Bhagavad Gita 10.6.** Shankara dan Vishvanatha menggambarkan pengelompokan yang berbeda mengenai “keempat yang purba” dan para Manu. Bacaan klasik mereka dicatat dalam penjelasan; prosa bahasa Indonesia ini merupakan terjemahan dari tulisan orisinal. [Komentar Sanskerta asli](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Komentar Sanskerta tradisional atas Bhagavad Gita 10.6.** Shankara dan Vishvanatha menggambarkan pengelompokan yang berbeda mengenai “keempat yang purba” dan para Manu. Bacaan klasik mereka dicatat dalam penjelasan; prosa bahasa Indonesia ini merupakan terjemahan dari tulisan orisinal berbahasa Inggris. [Komentar Sanskerta asli](https://www.bhagavadgita.eu/en/?p=4284).

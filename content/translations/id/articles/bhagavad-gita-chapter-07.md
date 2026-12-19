@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bab 7: mengenal sumber dunia'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual untuk seluruh 30 ayat tentang
-  pengetahuan, alam, dan bakti.
+  Makna dan penjelasan kontekstual untuk seluruh 30 ayat tentang
+  pengetahuan, alam, dan bakti, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
 tags:
@@ -13,15 +13,15 @@ textSourceHash: 48e133b1a6d74d172ae104a06719d79d4cbfc5feee4c1a266fa4226a66029188
 sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 ---
 
-Krishna menjelaskan sifat rendah dan sifat tingginya serta menyatakan dirinya sebagai sumber dan penopang dunia. Ia menggambarkan bagaimana guna dan maya mengaburkan pengetahuan tentang dirinya, membedakan mereka yang menolak dan mereka yang mencarinya, serta membahas pemujaan terhadap dewa-dewa lain. Bab ini berakhir dengan mengenal Brahman, tindakan, dan Krishna pada saat kematian.
+Krishna menjelaskan sifatnya yang lebih rendah dan sifatnya yang lebih tinggi serta menyatakan dirinya sebagai sumber dan penopang dunia. Ia menggambarkan bagaimana guna dan maya mengaburkan pengetahuan tentang dirinya, membedakan mereka yang menolak dan mereka yang mencarinya, serta membahas pemujaan terhadap dewa-dewa lain. Bab ini berakhir dengan mengenal Brahman, tindakan, dan Krishna pada saat kematian.
 
-Setiap **Makna** menyajikan teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
 
 ## 7.1
 
 ### Makna
 
-Krishna berkata: Dengan pikiranmu tertuju padaku, mempraktikkan yoga dan berlindung padaku, dengarkanlah bagaimana engkau akan mengenalku sepenuhnya dan tanpa keraguan, Partha.
+Krishna berkata: Dengan pikiranmu terpaut padaku, mempraktikkan yoga dan berlindung padaku, dengarkanlah bagaimana engkau akan mengenalku sepenuhnya dan tanpa keraguan, Partha.
 
 ### Penjelasan
 
@@ -41,11 +41,11 @@ Jñāna dan vijñāna memadukan pengetahuan dengan pemahaman yang dihayati secar
 
 ### Makna
 
-Di antara ribuan orang, barangkali satu yang berusaha mencapai kesempurnaan; bahkan di antara mereka yang berusaha dan mencapainya, barangkali satu yang mengenalku dalam kebenaran.
+Di antara ribuan orang, barangkali satu yang berusaha mencapai kesempurnaan; bahkan di antara mereka yang berusaha dan mencapainya, barangkali satu yang mengenalku sebagaimana aku sesungguhnya.
 
 ### Penjelasan
 
-Krishna menggambarkan serangkaian pencapaian yang makin langka. Sedikit orang yang berusaha mencapai kesempurnaan, dan bahkan di antara mereka yang berusaha dan mencapainya, sedikit yang mengenalnya dalam kebenaran. Pencapaian spiritual dan pengetahuan sejati tentang Krishna dibedakan. Uraian tentang alam dan keunggulan ilahi yang menyusul menyediakan pengetahuan yang kini ditawarkannya kepada Arjuna.
+Krishna menggambarkan serangkaian pencapaian yang makin langka. Sedikit orang yang berusaha mencapai kesempurnaan, dan bahkan di antara mereka yang berusaha dan mencapainya, sedikit yang mengenal Krishna sebagaimana ia sesungguhnya. Pencapaian spiritual dan pengetahuan sejati tentang Krishna dibedakan. Uraian tentang alam dan keunggulan ilahi yang menyusul menyediakan pengetahuan yang kini ditawarkannya kepada Arjuna.
 
 ## 7.4
 
@@ -55,17 +55,17 @@ Tanah, air, api, udara, ruang, pikiran, pemahaman, dan rasa “aku”: inilah si
 
 ### Penjelasan
 
-Prakṛti, sifat Krishna, terbagi menjadi delapan aspek. Lima di antaranya adalah unsur-unsur besar: tanah, air, api, udara, dan ruang. Tiga lainnya adalah pikiran, pemahaman yang membedakan, dan ego, rasa “aku.” Aktivitas mental dan identifikasi diri dengan demikian termasuk dalam sifat yang sama dengan dunia unsur-unsur. Krishna menyebutnya sebagai sifat rendahnya pada ayat berikutnya.
+Prakṛti, sifat Krishna, terbagi menjadi delapan aspek. Lima di antaranya adalah unsur-unsur besar: tanah, air, api, udara, dan ruang. Tiga lainnya adalah pikiran, pemahaman yang membedakan, dan ego, rasa “aku.” Aktivitas mental dan identifikasi diri dengan demikian termasuk dalam sifat yang sama dengan dunia unsur-unsur. Krishna menyebutnya sebagai sifatnya yang lebih rendah pada ayat berikutnya.
 
 ## 7.5
 
 ### Makna
 
-Inilah sifat rendahku. Kenalilah sifatku yang lain, yang lebih tinggi darinya, yang menjadi makhluk hidup dan menopang dunia ini, Arjuna berlengan perkasa.
+Inilah sifatku yang lebih rendah. Kenalilah sifatku yang lain, yang lebih tinggi darinya, yang menjadi makhluk hidup dan menopang dunia ini, Arjuna berlengan perkasa.
 
 ### Penjelasan
 
-Krishna membedakan sifat rendah berunsur delapan itu dari sifat tingginya, prinsip hidup yang menopang dunia. Sifat tinggi itu digambarkan sebagai jīva-bhūta, yang hadir sebagai makhluk hidup. Keduanya adalah miliknya. Pembedaan ini menghubungkan uraian tentang unsur-unsur material dan mental dengan uraian tentang diri-diri yang hidup, yang penyatuannya dengan unsur-unsur tersebut memunculkan para makhluk yang dijelaskan berikutnya.
+Krishna membedakan sifat yang lebih rendah dan berunsur delapan itu dari sifatnya yang lebih tinggi, prinsip hidup yang menopang dunia. Sifat yang lebih tinggi itu digambarkan sebagai jīva-bhūta, yang hadir sebagai makhluk hidup. Keduanya adalah miliknya. Pembedaan ini menghubungkan uraian tentang unsur-unsur material dan mental dengan uraian tentang diri-diri yang hidup, yang penyatuannya dengan unsur-unsur tersebut memunculkan para makhluk yang dijelaskan berikutnya.
 
 ## 7.6
 
@@ -151,7 +151,7 @@ Sattva, rajas, dan tamas menghasilkan keadaan-keadaan yang menyesatkan seluruh d
 
 ### Makna
 
-Māyā ilahiku yang terbuat dari guṇa-guṇa ini sulit diseberangi. Mereka yang berlindung kepadaku semata dapat menyeberangi māyā ini.
+Māyā ilahiku yang terbuat dari guṇa-guṇa ini sulit diseberangi. Mereka yang berlindung kepadaku semata melampaui māyā ini.
 
 ### Penjelasan
 
@@ -205,7 +205,7 @@ Pada akhir banyak kelahiran, orang yang berpengetahuan berlindung kepadaku, deng
 
 ### Penjelasan
 
-Banyak kelahiran mendahului pengetahuan yang digambarkan di sini. Pada akhirnya, orang yang berpengetahuan berlindung kepada Krishna dengan pemahaman bahwa Vasudeva adalah segala sesuatu. Vasudeva adalah nama Krishna, dan pernyataan itu menghimpun seluruh dunia di bawah identifikasi tersebut. Krishna menyebut jiwa agung seperti itu sangat langka, kembali pada kelangkaan mengenalnya dalam kebenaran yang dinyatakan pada awal bab ini.
+Banyak kelahiran mendahului pengetahuan yang digambarkan di sini. Pada akhirnya, orang yang berpengetahuan berlindung kepada Krishna dengan pemahaman bahwa Vasudeva adalah segala sesuatu. Vasudeva adalah nama Krishna, dan pernyataan itu menghimpun seluruh dunia di bawah identifikasi tersebut. Krishna menyebut jiwa agung seperti itu sangat langka, kembali pada kelangkaan mengenal Krishna sebagaimana ia sesungguhnya yang dinyatakan pada awal bab ini.
 
 ## 7.20
 
@@ -251,11 +251,11 @@ Krishna menyebut para pemuja ini sebagai orang-orang yang pemahamannya sempit da
 
 ### Makna
 
-Mereka yang tidak memiliki daya pembeda menganggapku, yang tak termanifestasi, telah menjadi termanifestasi, karena gagal mengenal sifat tinggiku, yang tak termusnahkan dan tak terlampaui.
+Mereka yang tidak memiliki daya pembeda menganggapku, yang tak termanifestasi, telah menjadi termanifestasi, karena gagal mengenal sifatku yang lebih tinggi, yang tak termusnahkan dan tak terlampaui.
 
 ### Penjelasan
 
-Krishna mengatakan bahwa mereka yang tidak memiliki daya pembeda menganggap yang tak termanifestasi telah menjadi termanifestasi. Mereka tidak mengenal sifat tingginya, yang ia sebut tak termusnahkan dan tak terlampaui. Pembedaan ini menyangkut hubungan antara manifestasinya dan keberadaannya yang langgeng. Berbagai tradisi menjelaskan hubungan itu melalui pandangan mereka tentang wujud dan penjelmaan ilahi; ayat berikutnya menambahkan penyembunyiannya melalui yoga-māyā.
+Krishna mengatakan bahwa mereka yang tidak memiliki daya pembeda menganggap yang tak termanifestasi telah menjadi termanifestasi. Mereka tidak mengenal sifatnya yang lebih tinggi, yang ia sebut tak termusnahkan dan tak terlampaui. Pembedaan ini menyangkut hubungan antara manifestasinya dan keberadaannya yang langgeng. Berbagai tradisi menjelaskan hubungan itu melalui pandangan mereka tentang wujud dan penjelmaan ilahi; ayat berikutnya menambahkan penyembunyiannya melalui yoga-māyā.
 
 ## 7.25
 
@@ -281,11 +281,11 @@ Krishna menyatakan pengetahuan tentang setiap makhluk melintasi masa lalu, masa 
 
 ### Makna
 
-Melalui kesesatan pasangan yang berlawanan, yang lahir dari hasrat dan kebencian, semua makhluk masuk ke dalam kebingungan saat mereka muncul ke dalam keberadaan, keturunan Bharata, pembakar para musuh.
+Melalui kesesatan pasangan yang berlawanan, yang lahir dari hasrat dan penolakan, semua makhluk masuk ke dalam kebingungan saat mereka muncul ke dalam keberadaan, keturunan Bharata, pembakar para musuh.
 
 ### Penjelasan
 
-Hasrat dan kebencian menghasilkan kesesatan pasangan yang berlawanan. Melalui kesesatan itu, semua makhluk jatuh ke dalam kebingungan ketika mereka memasuki keberadaan. Kesenangan dan penderitaan, serta apa yang diinginkan dan tidak disukai, membelah pengalaman mereka. Krishna menempatkan kesesatan ini pada awal kehidupan berjasmani; ayat berikutnya menggambarkan mereka yang tindakan berbudi dan kebebasannya dari perbuatan salah memungkinkan mereka terlepas darinya.
+Hasrat dan penolakan menghasilkan kesesatan pasangan yang berlawanan. Melalui kesesatan itu, semua makhluk jatuh ke dalam kebingungan ketika mereka memasuki keberadaan. Kesenangan dan penderitaan, serta apa yang diinginkan dan tidak disukai, membelah pengalaman mereka. Krishna menempatkan kesesatan ini pada awal kehidupan berjasmani; ayat berikutnya menggambarkan mereka yang tindakan berbudi dan kebebasannya dari perbuatan salah memungkinkan mereka terlepas darinya.
 
 ## 7.28
 
@@ -305,7 +305,7 @@ Mereka yang berjuang untuk bebas dari usia tua dan kematian, dengan berlindung k
 
 ### Penjelasan
 
-Keinginan akan pembebasan kini membawa beberapa istilah teknis ke dalam pandangan. Brahman, adhyātma, dan karma menamai dimensi-dimensi realitas yang harus dipahami oleh pencari. Bab ini menampilkan perlindungan dalam Krishna sebagai dasar dari penyelidikan menyeluruh tersebut. Usia tua dan kematian menghubungkan tujuannya dengan kerentanan kehidupan berjasmani, sementara keluasan pengetahuan yang dijanjikan menyiapkan permintaan Arjuna akan definisi-definisi yang lebih tepat pada bab berikutnya.
+Keinginan akan pembebasan kini membawa beberapa istilah teknis ke dalam pandangan. Brahman, adhyātma, dan karma menamai dimensi-dimensi realitas yang harus dipahami oleh pencari. Bab ini menampilkan tindakan berlindung kepada Krishna sebagai dasar dari penyelidikan menyeluruh tersebut. Usia tua dan kematian menghubungkan tujuannya dengan kerentanan kehidupan berjasmani, sementara keluasan pengetahuan yang dijanjikan menyiapkan permintaan Arjuna akan definisi-definisi yang lebih tepat pada bab berikutnya.
 
 ## 7.30
 
@@ -319,6 +319,6 @@ Pengetahuan tentang Krishna mencakup adhibhūta, adhidaiva, dan adhiyajña: wila
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 7, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern di sumber asal tidak diimpor. [Sumber Sanskerta yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 7, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern di sumber asal tidak diimpor. [Sumber Sanskerta yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini adalah tulisan asli berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 6: melatih pikiran'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual seluruh 47 ayat tentang meditasi, keteguhan, pandangan yang setara, dan bakti.
+  Makna dan penjelasan kontekstual seluruh 47 ayat tentang meditasi, keteguhan, pandangan yang setara, dan bakti, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -12,29 +12,29 @@ textSourceHash: bb6d78d2160a225c585d75467a6e51f77ce491d278abf829ccc05fe011ce05d9
 sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 ---
 
-Krishna menguraikan pelepasan ikatan dan yoga, pengendalian diri, persiapan untuk meditasi, sikap duduk, kesederhanaan, serta pemusatan pikiran yang berulang pada diri. Arjuna bertanya bagaimana pikiran yang gelisah dapat dikendalikan dan apa yang terjadi pada seorang pelaku yang yoganya belum sempurna. Krishna menjawab melalui latihan berulang, ketidakterikatan, dan kelahiran kembali dalam rumah tangga yang baik, lalu menutup dengan menyebut yogin yang beriman dan berbakti kepadanya sebagai yang paling menyatu secara penuh.
+Krishna menguraikan pelepasan dan yoga, pengendalian diri, persiapan untuk meditasi, sikap duduk, pengaturan yang seimbang, serta pemusatan pikiran yang berulang pada diri. Arjuna bertanya bagaimana pikiran yang gelisah dapat dikendalikan dan apa yang terjadi pada seorang pelaku yang yoganya belum sempurna. Krishna menjawab melalui latihan berulang, ketidakterikatan, dan kelahiran kembali dalam rumah tangga dengan kondisi yang menguntungkan, lalu menutup dengan menyebut yogin yang beriman dan berbakti kepadanya sebagai yang paling menyatu secara penuh.
 
-Setiap **Makna** menyajikan terjemahan bahasa Indonesia dari teks Sanskerta. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–4]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–4]
 
 ## 6.1
 
 ### Makna
 
-Tuhan berkata: Orang yang melaksanakan tindakan yang patut dilakukan tanpa bergantung pada buahnya adalah seorang yang melepaskan keterikatan dan seorang yogin; sekadar meninggalkan api suci atau menghentikan aktivitas tidak menjadikan seseorang demikian.
+Tuhan berkata: Orang yang melaksanakan tindakan yang patut dilakukan tanpa bergantung pada buahnya adalah orang yang menjalani pelepasan dan seorang yogin; sekadar meninggalkan api suci atau menghentikan aktivitas tidak menjadikan seseorang demikian.
 
 ### Penjelasan
 
-Api suci merujuk pada tanggung jawab ritual yang berkaitan dengan kehidupan seorang perumah tangga. Meninggalkannya dapat menandai perubahan lahiriah dalam keadaan keagamaan, tetapi Krishna menjadikan kebebasan dari ketergantungan pada buah tindakan sebagai inti perbandingan ini. Ayat ini membawa uraian Bab 5 tentang pelepasan batin ke dalam pembahasan mengenai meditasi. Watak suatu praktik ditentukan oleh apa yang dilepaskan seseorang dalam hal keinginan dan keterikatan diri.
+Api suci merujuk pada tanggung jawab ritual yang berkaitan dengan kehidupan seorang perumah tangga. Meninggalkannya dapat menandai perubahan lahiriah dalam keadaan keagamaan, tetapi Krishna menjadikan kebebasan dari ketergantungan pada buah tindakan sebagai inti perbandingan ini. Ayat ini membawa uraian Bab 5 tentang pelepasan batin ke dalam pembahasan mengenai meditasi. Watak suatu praktik ditentukan oleh apa yang dilepaskan seseorang dalam hal keinginan dan identifikasi diri.
 
 ## 6.2
 
 ### Makna
 
-Apa yang disebut orang sebagai pelepasan ikatan, ketahuilah bahwa itulah yoga, Pandawa; tidak seorang pun menjadi yogin tanpa melepaskan niat yang dibentuk oleh keinginan.
+Apa yang disebut orang sebagai pelepasan, ketahuilah bahwa itulah yoga, Pandawa; tidak seorang pun menjadi yogin tanpa melepaskan niat yang dibentuk oleh keinginan.
 
 ### Penjelasan
 
-*Saṅkalpa* adalah niat atau tekad, yang di sini dikaitkan dengan hasil yang diinginkan. Krishna menyamakan pelepasan ikatan dengan yoga dan menyatakan bahwa orang yang belum melepaskan niat semacam itu tidak dapat menjadi yogin. Pelepasan adalah syarat mutlak bagi yoga.
+*Saṅkalpa* adalah niat atau tekad, yang di sini dikaitkan dengan hasil yang diinginkan. Krishna menyamakan pelepasan dengan yoga dan menyatakan bahwa orang yang belum melepaskan niat semacam itu tidak dapat menjadi yogin. Pelepasan adalah syarat mutlak bagi yoga.
 
 ## 6.3
 
@@ -64,7 +64,7 @@ Seseorang harus mengangkat diri melalui diri dan jangan membiarkan diri merosot.
 
 ### Penjelasan
 
-Krishna memerintahkan seseorang untuk mengangkat diri melalui diri dan tidak membiarkannya jatuh. Pengulangan kata *ātman* dapat menunjuk pada pribadi itu sendiri maupun daya-daya batin yang dengannya penguasaan diri dijalankan. Diri disebut sekaligus sahabat dan musuh menurut apakah ia membantu atau menghalangi pendakian ini.
+Krishna memerintahkan seseorang untuk mengangkat diri melalui diri dan tidak membiarkannya jatuh. Pengulangan kata *ātman* dapat menunjuk pada pribadi itu sendiri maupun kemampuan-kemampuan yang dengannya penguasaan diri dijalankan. Diri disebut sekaligus sahabat dan musuh menurut apakah ia membantu atau menghalangi pendakian ini.
 
 ## 6.6
 
@@ -100,7 +100,7 @@ Pengetahuan dan pemahaman yang dihayati secara langsung memuaskan yogin ini. Ket
 
 ### Makna
 
-Orang yang pemahamannya merata terhadap orang yang menghendaki kebaikan bagi orang lain, sahabat, musuh, orang yang bersikap acuh, penengah, orang yang dibenci, kerabat, orang baik, dan pelaku kejahatan memiliki keunggulan khusus.
+Orang yang pemahamannya merata terhadap orang yang menghendaki kebaikan bagi orang lain, sahabat, musuh, orang yang bersikap acuh tak acuh, penengah, orang yang tidak disukai, kerabat, orang baik, dan pelaku kejahatan memiliki keunggulan khusus.
 
 ### Penjelasan
 
@@ -134,13 +134,13 @@ Duduk di sana, menjadikan pikiran terpusat pada satu titik serta mengendalikan a
 
 ### Penjelasan
 
-Di atas tempat duduk yang telah disiapkan, sang yogin memusatkan pikiran pada satu titik dan menahan aktivitas pikiran serta indra. Tujuan yang dinyatakan adalah penyucian diri. Petunjuk ini menyangkut baik pengumpulan perhatian maupun pengendalian daya-daya batin selama yoga.
+Di atas tempat duduk yang telah disiapkan, sang yogin memusatkan pikiran pada satu titik dan menahan aktivitas pikiran serta indra. Tujuan yang dinyatakan adalah penyucian diri. Petunjuk ini menyangkut baik pengumpulan perhatian maupun pengendalian kemampuan-kemampuan selama yoga.
 
 ## 6.13
 
 ### Makna
 
-Menegakkan badan, kepala, dan leher secara lurus dan teguh, seseorang hendaknya tetap diam, mengarahkan pandangan ke ujung hidung dan tidak menoleh ke berbagai arah.
+Menegakkan badan, kepala, dan leher secara lurus dan teguh, seseorang hendaknya tetap diam, mengarahkan pandangan ke ujung hidung dan tidak memandang ke berbagai arah.
 
 ### Penjelasan
 
@@ -150,7 +150,7 @@ Badan, kepala, dan leher dipertahankan tegak, sejajar, dan tidak bergerak. Sang 
 
 ### Makna
 
-Damai, bebas dari rasa takut, dan teguh dalam kaul disiplin selibat, mengendalikan pikiran dan mengarahkan gagasan kepadaku, yogin hendaknya duduk dengan menjadikan aku tujuan tertinggi.
+Damai, bebas dari rasa takut, dan teguh dalam kaul disiplin selibat, mengendalikan pikiran dan mengarahkan pikiran kepadaku, yogin hendaknya duduk dengan menjadikan aku tujuan tertinggi.
 
 ### Penjelasan
 
@@ -240,11 +240,11 @@ Setelah mencapai keadaan ini, sang yogin tidak memandang pencapaian lain mana pu
 
 ### Makna
 
-Ketahuilah bahwa keterpisahan dari persekutuan dengan penderitaan itulah yang disebut yoga. Yoga ini hendaknya dilatih dengan tekad dan pikiran yang tidak patah semangat.
+Ketahuilah bahwa keterpisahan dari keterkaitan dengan penderitaan itulah yang disebut yoga. Yoga ini hendaknya dilatih dengan tekad dan pikiran yang tidak patah semangat.
 
 ### Penjelasan
 
-Krishna mendefinisikan yoga sebagai keterpisahan, *viyoga*, dari persekutuan dengan penderitaan. Hal ini melengkapi gambaran pencapaian dalam 6.20–22. Praktik ini harus dijalani dengan tekad yang teguh dan pikiran yang tidak putus asa.
+Krishna mendefinisikan yoga sebagai keterpisahan, *viyoga*, dari keterkaitan dengan penderitaan. Hal ini melengkapi gambaran pencapaian dalam 6.20–22. Praktik ini harus dijalani dengan tekad yang teguh dan pikiran yang tidak putus asa.
 
 ## 6.24
 
@@ -304,7 +304,7 @@ Diri yang menyatu dengan yoga, memandang ke mana-mana dengan pandangan yang seta
 
 ### Penjelasan
 
-Cakupan penglihatan perenungan kini menjadi semesta. Tafsir tradisional berbeda mengenai metafisikanya: Shankara membaca bagian ini melalui kesatuan hakiki antara diri dan Brahman, sementara Ramanuja menekankan kesamaan hakiki antar-diri di luar perbedaan jasmaninya. Gerak langsungnya menuju pada pandangan yang setara terhadap semua makhluk, memperluas kesetaraan yang diuraikan dalam Bab 5. [3]
+Cakupan penglihatan perenungan kini menjadi semesta. Tafsir tradisional berbeda mengenai metafisikanya: Shankara membaca bagian ini melalui keidentikan diri dan Brahman, sementara Ramanuja menekankan kesamaan hakiki antar-diri di luar perbedaan jasmaninya. Gerak langsungnya menuju pada pandangan yang setara terhadap semua makhluk, memperluas kesetaraan yang diuraikan dalam Bab 5. [3]
 
 ## 6.30
 
@@ -314,7 +314,7 @@ Orang yang melihat aku di mana-mana dan melihat segala sesuatu di dalam diriku t
 
 ### Penjelasan
 
-Krishna kini berbicara secara pribadi di dalam penglihatan semesta yang digambarkan pada 6.29. Melihat dirinya dalam segala hal dan segala hal dalam dirinya membangun hubungan yang tidak lagi terbatas pada satu tempat atau kesempatan. Jaminan berpasangan itu menjadikan hubungan tersebut timbal balik. Ayat ini membawa perenungan menuju pengenalan berkelanjutan atas kehadiran ilahi di dunia tempat sang yogin hidup.
+Krishna kini berbicara secara pribadi di dalam penglihatan semesta yang digambarkan pada 6.29. Melihat Krishna dalam segala hal dan segala hal di dalam Krishna membangun hubungan yang tidak lagi terbatas pada satu tempat atau kesempatan. Jaminan berpasangan itu menjadikan hubungan tersebut timbal balik. Ayat ini membawa perenungan menuju pengenalan berkelanjutan atas kehadiran ilahi di dunia tempat sang yogin hidup.
 
 ## 6.31
 
@@ -324,7 +324,7 @@ Yogin yang memujaku sebagai hadir dalam semua makhluk, yang mapan dalam kesatuan
 
 ### Penjelasan
 
-Sang yogin memuja Krishna sebagai hadir dalam semua makhluk dan tetap mapan dalam kesatuan. Krishna menyatakan orang ini berdiam di dalam dirinya terlepas dari cara hidup atau tindakannya. Pemujaan dan penglihatan terhadap Krishna dalam setiap makhluk menentukan orang yang kepadanya pernyataan ini berlaku.
+Sang yogin memuja Krishna sebagai hadir dalam semua makhluk dan tetap mapan dalam kesatuan. Krishna menyatakan orang ini berdiam di dalam Krishna terlepas dari cara hidup atau tindakannya. Pemujaan dan penglihatan terhadap Krishna dalam setiap makhluk menentukan orang yang kepadanya pernyataan ini berlaku.
 
 ## 6.32
 
@@ -400,7 +400,7 @@ Arjuna khawatir pelaku yang gagal itu kehilangan kedua hal ini: buah tindakan du
 
 ### Makna
 
-Krishna, engkau hendaknya melenyapkan keraguanku ini sepenuhnya, sebab tidak ada seorang pun selain dirimu yang mampu menguraikannya.
+Krishna, engkau hendaknya melenyapkan keraguanku ini sepenuhnya, sebab tidak ada seorang pun selain dirimu yang mampu menuntaskannya.
 
 ### Penjelasan
 
@@ -410,7 +410,7 @@ Arjuna meminta Krishna menghilangkan keraguan itu sepenuhnya dan berkata tidak a
 
 ### Makna
 
-Tuhan berkata: Partha, tidak ada kehancuran bagi orang itu baik di sini maupun di alam nanti. Tidak seorang pun yang berbuat baik pergi menuju tujuan yang buruk, wahai yang terkasih.
+Tuhan berkata: Partha, tidak ada kehancuran bagi orang itu baik di sini maupun di alam nanti. Tidak seorang pun yang berbuat baik menuju nasib yang buruk, wahai yang terkasih.
 
 ### Penjelasan
 
@@ -488,9 +488,9 @@ Bab ini ditutup dengan memberi uraian tertingginya suatu pusat bakti. Penyerapan
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 6, sumber Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditautkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar hulu modern tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 6, sumber Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditautkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar hulu modern tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VI.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VI.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
 3. **Shankara dan Ramanuja, komentar Sanskerta atas Bhagavad Gita 6.29.** Perbandingan ini menyangkut pembacaan nondual atas diri dan Brahman serta pembacaan yang berpusat pada kesamaan hakiki antar-diri di luar perbedaan jasmani. [Komentar tradisional atas 6.29](https://www.bhagavadgita.eu/en/?p=3487).
 

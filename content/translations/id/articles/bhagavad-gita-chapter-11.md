@@ -14,19 +14,19 @@ textSourceHash: 8ba7fdd31991e1edd3b81a56c4a40f7b8269487eda22614b831b80c5f8b7ea29
 sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 ---
 
-Arjuna memohon untuk melihat wujud semesta Krishna dan menerima mata ilahi yang diperlukan untuk menyaksikannya. Ia melihat para dewa, dunia-dunia, dan para pejuang memasuki mulut-mulutnya yang melahap. Krishna menyatakan dirinya sebagai Waktu, penghancur dunia, dan memerintahkan Arjuna untuk bangkit serta membunuh para pejuang yang telah dibunuh oleh-Nya. Arjuna memuji Krishna, memohon ampun, dan meminta wujud yang lebih lembut. Bab ini ditutup dengan syarat pengabdian yang tidak terbagi.
+Arjuna memohon untuk melihat wujud semesta Krishna dan menerima mata ilahi yang diperlukan untuk menyaksikannya. Ia melihat para dewa, dunia-dunia, dan para pejuang memasuki mulut-mulutnya yang melahap. Krishna menyatakan dirinya sebagai Waktu, penghancur dunia-dunia, dan memerintahkan Arjuna untuk bangkit serta membunuh para pejuang yang telah dibunuh oleh-Nya. Arjuna memuji Krishna, memohon ampun, dan meminta wujud yang lebih lembut. Bab ini ditutup dengan syarat pengabdian yang tidak terbagi.
 
-Setiap **Makna** menyajikan terjemahan bahasa Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
+Setiap **Makna** menyajikan terjemahan bahasa Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
 
 ## 11.1
 
 ### Makna
 
-Arjuna berkata: Melalui ajaran batin yang luhur yang telah Engkau sabdakan karena belas kasih kepadaku, khayalan diriku ini telah lenyap.
+Arjuna berkata: Melalui ajaran batin yang luhur yang telah Engkau sabdakan karena belas kasih kepadaku, kekeliruanku ini telah lenyap.
 
 ### Penjelasan
 
-Arjuna menyatakan bahwa ajaran rahasia tertinggi tentang diri telah melenyapkan khayalannya. Ia menisbatkan pengajaran itu pada belas kasih Krishna kepadanya. *Adhyātma* menamai pokok bahasannya sebagai diri dan realitasnya yang terdalam. Pengakuan ini mengantar permohonannya untuk melihat wujud ilahi: ia yang ajarannya telah menghalau kebingungannya kini dimohon untuk menyingkapkan rupa kedaulatan-Nya.
+Arjuna menyatakan bahwa ajaran rahasia tertinggi tentang diri telah melenyapkan kekeliruannya. Ia menisbatkan pengajaran itu pada belas kasih Krishna kepadanya. *Adhyātma* menamai pokok bahasannya sebagai diri dan realitasnya yang terdalam. Pengakuan ini mengantar permohonannya untuk melihat wujud ilahi: ia yang ajarannya telah menghalau kebingungannya kini dimohon untuk menyingkapkan rupa kedaulatan-Nya.
 
 ## 11.2
 
@@ -56,7 +56,7 @@ Jika Engkau memandang bahwa aku mampu melihatnya, Tuhan, maka, wahai penguasa yo
 
 ### Penjelasan
 
-Arjuna memohon kepada Krishna agar memperlihatkan diri-Nya yang tidak binasa jika Krishna menganggap dirinya mampu melihatnya. Keputusan itu diserahkan kepada Tuhan, yang disapa sebagai penguasa yoga. Permohonan ini menghubungkan kesanggupan Arjuna untuk menerima penglihatan itu dengan penilaian dan kuasa Krishna. Krishna akan menjawab dengan menganugerahkan mata ilahi yang melaluinya wujud tersebut dapat dilihat.
+Arjuna memohon kepada Krishna agar memperlihatkan diri-Nya yang tidak binasa jika Krishna menganggap Arjuna mampu melihatnya. Keputusan itu diserahkan kepada Tuhan, yang disapa sebagai penguasa yoga. Permohonan ini menghubungkan kesanggupan Arjuna untuk menerima penglihatan itu dengan penilaian dan kuasa Krishna. Krishna akan menjawab dengan menganugerahkan mata ilahi yang melaluinya wujud tersebut dapat dilihat.
 
 ## 11.5
 
@@ -76,7 +76,7 @@ Lihatlah para Aditya, para Vasu, para Rudra, kedua Ashvin, dan para Marut. Lihat
 
 ### Penjelasan
 
-Ini adalah kelompok-kelompok bernama dalam dunia ilahi yang diwariskan, beberapa di antaranya telah dijumpai di antara perwujudan pada Bab 10. Para Aditya, Vasu, Rudra, si kembar Ashvin, dan para Marut kini harus dilihat bersama-sama. “Belum pernah terlihat sebelumnya” menjadikan penyingkapan itu baru bagi Arjuna meskipun nama-nama ilahi itu sudah dikenal. Penglihatan ini menghimpun kategori-kategori suci yang telah dikenal ke dalam keseluruhan yang belum pernah ada sebelumnya, menyiapkan penyertaan lebih lanjut atas makhluk bumi dan medan perang.
+Ini adalah kelompok-kelompok bernama dalam dunia ilahi yang diwariskan, beberapa di antaranya telah dijumpai di antara perwujudan pada Bab 10. Para Aditya, Vasu, Rudra, si kembar Ashvin, dan para Marut kini harus dilihat bersama-sama. “Belum pernah terlihat sebelumnya” menjadikan penyingkapan itu baru bagi Arjuna meskipun nama-nama ilahi itu sudah dikenal. Penglihatan ini menghimpun kategori-kategori suci yang telah dikenal ke dalam keseluruhan yang belum pernah disaksikan sebelumnya, menyiapkan penyertaan lebih lanjut atas makhluk bumi dan medan perang.
 
 ## 11.7
 
@@ -116,7 +116,7 @@ Wujud itu memiliki banyak mulut dan mata, banyak pemandangan yang menakjubkan, b
 
 ### Penjelasan
 
-Penggambaran pertama menumpuk rincian alih-alih menetapkan garis bentuk. Mulut dan mata berlipat ganda, sementara perhiasan dan senjata yang terangkat memadukan kemegahan dengan kuasa. Senjata-senjata itu sudah hadir sejak awal, mendahului segi mengerikan yang kelak melumpuhkan Arjuna. Pada tahap ini penekanan Sanjaya tetap pada rasa takjub: wujud itu menghimpun tanda-tanda keagungan ilahi dalam jumlah yang melampaui dugaan lazim mengenai bentuk satu tubuh.
+Penggambaran pertama menumpuk rincian alih-alih menetapkan garis bentuk. Mulut dan mata berlipat ganda, sementara perhiasan dan senjata yang terangkat memadukan kemegahan dengan kuasa. Senjata-senjata itu sudah hadir sejak awal, mendahului segi mengerikan yang kelak membuat Arjuna kewalahan. Pada tahap ini penekanan Sanjaya tetap pada rasa takjub: wujud itu menghimpun tanda-tanda keagungan ilahi dalam jumlah yang melampaui dugaan lazim mengenai bentuk satu tubuh.
 
 ## 11.11
 
@@ -162,11 +162,11 @@ Arjuna dipenuhi rasa takjub, bulu romanya berdiri, dan ia menundukkan kepala den
 
 ### Makna
 
-Arjuna berkata: Di dalam tubuh-Mu, ya Tuhan, aku melihat semua dewa dan berbagai himpunan makhluk, Tuhan Brahma yang duduk di atas teratai, semua resi, dan para naga ilahi.
+Arjuna berkata: Di dalam tubuh-Mu, ya Tuhan, aku melihat semua dewa dan berbagai himpunan makhluk, Tuhan Brahma yang duduk di atas teratai, semua resi, dan ular-ular ilahi.
 
 ### Penjelasan
 
-Arjuna mulai menamai apa yang dilihatnya, menempatkan dunia ilahi beserta makhluk-makhluknya di dalam Krishna. Singgasana teratai Brahma, para resi, dan naga-naga surgawi memberi isi konkret pada laporan Sanjaya sebelumnya tentang keberagaman. Daftar itu tidak terbatas pada kehidupan manusia atau medan perang. Keluasannya membuat kemunculan para pejuang secara individual kelak terasa lebih mengejutkan: pribadi-pribadi yang dikenal itu akan dijumpai di dalam wujud yang serba merangkum yang sama.
+Arjuna mulai menamai apa yang dilihatnya, menempatkan dunia ilahi beserta makhluk-makhluknya di dalam Krishna. Singgasana teratai Brahma, para resi, dan ular-ular surgawi memberi isi konkret pada laporan Sanjaya sebelumnya tentang keberagaman. Daftar itu tidak terbatas pada kehidupan manusia atau medan perang. Keluasannya membuat kemunculan para pejuang secara individual kelak terasa lebih mengejutkan: pribadi-pribadi yang dikenal itu akan dijumpai di dalam wujud yang serba merangkum yang sama.
 
 ## 11.16
 
@@ -192,7 +192,7 @@ Arjuna melihat mahkota, gada, dan cakra di dalam wujud yang tak terukur itu. Cah
 
 ### Makna
 
-Engkau adalah yang tak binasa, realitas tertinggi yang harus diketahui. Engkau adalah tempat perhentian tertinggi bagi alam semesta ini. Engkau adalah penjaga abadi dharma yang kekal. Aku memahami-Mu sebagai Pribadi yang kekal.
+Engkau adalah yang tak binasa, realitas tertinggi yang harus diketahui. Engkau adalah tempat perhentian tertinggi bagi alam semesta ini. Engkau adalah penjaga yang tak pernah gagal bagi dharma yang kekal. Aku memahami-Mu sebagai Pribadi yang kekal.
 
 ### Penjelasan
 
@@ -222,7 +222,7 @@ Krishna seorang memenuhi ruang antara langit dan bumi serta setiap penjuru. Keti
 
 ### Makna
 
-Himpunan para dewa ini sedang memasuki-Mu. Sebagian, karena takut, memuji-Mu dengan tangan terkatup. Himpunan para resi agung dan makhluk-makhluk sempurna berseru “Semoga ada kesejahteraan!” dan memuji-Mu dengan pujaan yang berlimpah.
+Himpunan para dewa ini sedang memasuki-Mu. Sebagian, karena takut, memuji-Mu dengan tangan terkatup. Himpunan para resi agung dan makhluk-makhluk sempurna berseru “Semoga ada kesejahteraan!” dan memuji-Mu dengan nyanyian pujian yang berlimpah.
 
 ### Penjelasan
 
@@ -312,11 +312,11 @@ Ngengat bergegas masuk ke dalam nyala api yang membakar dan binasa di dalamnya. 
 
 ### Makna
 
-Melahap seluruh dunia dengan mulut-mulut yang berkobar, Engkau menjilati mereka di setiap sisi. Cahaya-Mu yang dahsyat memenuhi seluruh alam semesta dengan kilau dan menghanguskannya, wahai Vishnu.
+Melahap semua dunia dengan mulut-mulut yang berkobar, Engkau menjilati mereka di setiap sisi. Cahaya-Mu yang dahsyat memenuhi seluruh alam semesta dengan kilau dan menghanguskannya, wahai Vishnu.
 
 ### Penjelasan
 
-Mulut-mulut Krishna yang berkobar melahap semua dunia dan menjilatinya di setiap sisi. Cahaya-Nya yang dahsyat memenuhi dan menghanguskan alam semesta. Arjuna kembali menyapa-Nya sebagai Vishnu sambil menggambarkan kehancuran ini. Penglihatan bergerak melampaui para pejuang yang memasuki mulut menuju pelahapan seluruh dunia, yang mengantar pada pertanyaannya tentang jati diri dan tujuan wujud mengerikan itu.
+Mulut-mulut Krishna yang berkobar melahap semua dunia dan menjilatinya di setiap sisi. Cahaya-Nya yang dahsyat memenuhi dan menghanguskan alam semesta. Arjuna kembali menyapa-Nya sebagai Vishnu sambil menggambarkan kehancuran ini. Penglihatan bergerak melampaui para pejuang yang memasuki mulut menuju pelahapan semua dunia, yang mengantar pada pertanyaannya tentang jati diri dan tujuan wujud mengerikan itu.
 
 ## 11.31
 
@@ -332,11 +332,11 @@ Pertanyaan Arjuna menyangkut jati diri melalui tindakan: apa yang sedang dilakuk
 
 ### Makna
 
-Tuhan Yang Mahamulia bersabda: Akulah Waktu, yang telah tumbuh perkasa, penghancur dunia, yang hadir di sini untuk membawa dunia-dunia pada akhirnya. Bahkan tanpa dirimu, semua pejuang yang berdiri di barisan lawan ini akan berhenti ada.
+Tuhan Yang Mahamulia bersabda: Akulah Waktu, yang telah tumbuh perkasa, penghancur dunia-dunia, yang hadir di sini untuk membawa dunia-dunia pada akhirnya. Bahkan tanpa dirimu, semua pejuang yang berdiri di barisan lawan ini akan berhenti ada.
 
 ### Penjelasan
 
-Krishna mengidentifikasi diri-Nya sebagai *Kāla*, Waktu, yang tumbuh perkasa dan menghancurkan dunia. Ia bersabda bahwa tindakan-Nya saat ini adalah kehancuran mereka. Semua pejuang di barisan lawan akan lenyap bahkan tanpa tindakan Arjuna. Ini menjawab pertanyaan tentang tujuan wujud mengerikan itu dan mendahului perintah agar Arjuna bangkit serta mengambil bagian dalam pembunuhan yang telah diselesaikan oleh Krishna.
+Krishna mengidentifikasi diri-Nya sebagai *Kāla*, Waktu, yang tumbuh perkasa dan menghancurkan dunia-dunia. Ia bersabda bahwa tindakan-Nya saat ini adalah kehancuran mereka. Semua pejuang di barisan lawan akan lenyap bahkan tanpa tindakan Arjuna. Ini menjawab pertanyaan tentang tujuan wujud mengerikan itu dan mendahului perintah agar Arjuna bangkit serta mengambil bagian dalam pembunuhan yang telah diselesaikan oleh Krishna.
 
 ## 11.33
 
@@ -346,23 +346,23 @@ Karena itu bangkitlah, raih kemasyhuran, kalahkan musuh-musuhmu, dan nikmatilah 
 
 ### Penjelasan
 
-Krishna memerintahkan Arjuna untuk bangkit, meraih kemasyhuran, mengalahkan musuh-musuhnya, dan menikmati kerajaan yang makmur. Ia bersabda bahwa Ia telah membunuh para lawan dan Arjuna hanyalah menjadi alat-Nya. *Savyasachin* memuji kecakapan Arjuna memainkan busur dengan kedua tangan. Pejuang yang terampil itu kini diperintahkan untuk menuntaskan kemenangan yang korban-korbannya oleh Krishna dinyatakan telah terbunuh.
+Krishna memerintahkan Arjuna untuk bangkit, meraih kemasyhuran, mengalahkan musuh-musuhnya, dan menikmati kerajaan yang makmur. Ia bersabda bahwa Ia telah membunuh para lawan dan Arjuna hanyalah menjadi alat-Nya. *Savyasachin* memuji kecakapan Arjuna menggunakan busur dengan tangan kanan maupun tangan kiri. Pejuang yang terampil itu kini diperintahkan untuk menuntaskan kemenangan yang korban-korbannya oleh Krishna dinyatakan telah terbunuh.
 
 ## 11.34
 
 ### Makna
 
-Hantamlah Drona, Bhishma, Jayadratha, Karna, serta para pahlawan pejuang lainnya yang telah Kubunuh. Jangan gemetar. Berperanglah: engkau akan menaklukkan musuh-musuhmu dalam pertempuran.
+Bunuhlah Drona, Bhishma, Jayadratha, Karna, serta para pahlawan pejuang lainnya yang telah Kubunuh. Jangan gemetar. Berperanglah: engkau akan menaklukkan musuh-musuhmu dalam pertempuran.
 
 ### Penjelasan
 
-Krishna menyebut Drona, Bhishma, Jayadratha, dan Karna di antara para pejuang yang harus dihantam Arjuna. Drona adalah gurunya dan Bhishma sesepuhnya yang dihormati. Krishna kembali bersabda bahwa Ia telah membunuh mereka. Ia memerintahkan Arjuna mengatasi rasa gemetarnya dan berperang, menjanjikan kemenangan atas musuh-musuhnya di medan laga. Nama-nama itu merinci pembunuhan yang dituntut darinya.
+Krishna menyebut Drona, Bhishma, Jayadratha, dan Karna di antara para pejuang yang harus dibunuh Arjuna. Drona adalah gurunya dan Bhishma sesepuhnya yang dihormati. Krishna kembali bersabda bahwa Ia telah membunuh mereka. Ia memerintahkan Arjuna mengatasi rasa gemetarnya dan berperang, menjanjikan kemenangan atas musuh-musuhnya di medan laga. Nama-nama itu merinci pembunuhan yang dituntut darinya.
 
 ## 11.35
 
 ### Makna
 
-Sanjaya berkata: Mendengar sabda Keshava ini, Arjuna yang bermahkota gemetar, mengatupkan tangannya, dan bersujud. Diliputi rasa takut, ia kembali bersujud dan berbicara kepada Krishna dengan suara bergetar.
+Sanjaya berkata: Mendengar sabda Keshava ini, Arjuna yang bermahkota gemetar, mengatupkan tangannya, dan bersujud. Diliputi rasa takut, ia kembali bersujud dan berbicara kepada Krishna dengan suara tersendat-sendat.
 
 ### Penjelasan
 
@@ -402,11 +402,11 @@ Arjuna menyebut Krishna Dewa yang purba dan Pribadi yang kuno, tempat perhentian
 
 ### Makna
 
-Engkaulah Vayu, Yama, Agni, Varuna, bulan, Prajapati, dan kakek buyut agung. Sembah sujud, sembah sujud kepada-Mu seribu kali; lagi dan lagi, sembah sujud kepada-Mu.
+Engkaulah Vayu, Yama, Agni, Varuna, bulan, Prajapati, dan kakek buyut. Sembah sujud, sembah sujud kepada-Mu seribu kali; lagi dan lagi, sembah sujud kepada-Mu.
 
 ### Penjelasan
 
-Arjuna mengidentifikasi Krishna dengan Vayu, Yama, Agni, Varuna, bulan, dan Prajapati. Sebutan kakek buyut agung menempatkan-Nya sebelum para leluhur mula dunia pula. Identitas-identitas ilahi ini diikuti oleh sembah sujud berulang, dipersembahkan seribu kali serta lagi dan lagi. Banyaknya nama dan penghormatan itu melanjutkan pengakuannya atas wujud semesta sebagai yang merangkum para dewa beserta kuasa mereka.
+Arjuna mengidentifikasi Krishna dengan Vayu, Yama, Agni, Varuna, bulan, dan Prajapati. Sebutan kakek buyut menempatkan-Nya sebelum para leluhur mula dunia pula. Identitas-identitas ilahi ini diikuti oleh sembah sujud berulang, dipersembahkan seribu kali serta lagi dan lagi. Banyaknya nama dan penghormatan itu melanjutkan pengakuannya atas wujud semesta sebagai yang merangkum para dewa beserta kuasa mereka.
 
 ## 11.40
 
@@ -452,11 +452,11 @@ Arjuna menyebut Krishna bapa bagi semua makhluk yang bergerak dan tidak bergerak
 
 ### Makna
 
-Karena itu aku membungkuk, merebahkan tubuhku bersujud, dan memohon kemurahan-Mu, wahai Tuhan yang patut dipuja. Sebagaimana seorang ayah memaklumi anaknya, seorang sahabat memaklumi sahabatnya, dan seorang kekasih memaklumi kekasihnya, ya Tuhan, kiranya Engkau memaklumiku.
+Karena itu aku membungkuk, merebahkan tubuhku bersujud, dan memohon kemurahan-Mu, wahai Tuhan yang patut dipuja. Sebagaimana seorang ayah memaklumi anak laki-lakinya, seorang sahabat memaklumi sahabatnya, dan seorang kekasih memaklumi kekasihnya, ya Tuhan, kiranya Engkau memaklumiku.
 
 ### Penjelasan
 
-Arjuna merebahkan tubuhnya bersujud dan memohon agar Krishna memakluminya. Ia memberikan tiga perbandingan bagi ampunan yang dimintanya: seorang ayah terhadap anaknya, seorang sahabat terhadap sahabatnya, dan seorang kekasih terhadap kekasihnya. Permohonan itu menyangkut ketidakhormatan melalui keakraban yang diakui dalam 11.41–42. Arjuna memohon kemurahan hati dari Tuhan yang baru saja dinyatakannya tiada tara di ketiga dunia.
+Arjuna merebahkan tubuhnya bersujud dan memohon agar Krishna memakluminya. Ia memberikan tiga perbandingan bagi ampunan yang dimintanya: seorang ayah terhadap anak laki-lakinya, seorang sahabat terhadap sahabatnya, dan seorang kekasih terhadap kekasihnya. Permohonan itu menyangkut ketidakhormatan melalui keakraban yang diakui dalam 11.41–42. Arjuna memohon kemurahan hati dari Tuhan yang baru saja dinyatakannya tiada tara di ketiga dunia.
 
 ## 11.45
 
@@ -492,7 +492,7 @@ Krishna bersabda bahwa Ia telah memperlihatkan wujud tertinggi itu karena kemura
 
 ### Makna
 
-Tidak melalui pelajaran Weda dan kurban, tidak pula melalui pemberian, upacara, atau tapa brata yang keras, Aku dapat dilihat dalam wujud ini di dunia manusia oleh siapa pun selain dirimu, wahai pahlawan kaum Kuru.
+Di dunia manusia, tidak seorang pun selain dirimu dapat melihat-Ku dalam wujud ini melalui pembelajaran Weda dan kurban, ataupun melalui pemberian, upacara, atau tapa brata yang keras, wahai pahlawan kaum Kuru.
 
 ### Penjelasan
 
@@ -542,7 +542,7 @@ Krishna bersabda bahwa wujud yang telah dilihat Arjuna amat sulit disaksikan dan
 
 ### Makna
 
-Tidak melalui Weda, tidak pula melalui tapa, pemberian, atau kurban, Aku dapat dilihat dengan cara seperti yang telah kaulihat pada diri-Ku ini.
+Aku tidak dapat dilihat dengan cara seperti yang telah kaulihat pada diri-Ku ini melalui Weda, tapa, pemberian, ataupun kurban.
 
 ### Penjelasan
 
@@ -552,11 +552,11 @@ Krishna mengulang bahwa Weda, tapa, pemberian, dan kurban tidak memampukan seseo
 
 ### Makna
 
-Namun melalui bakti yang tidak terbagi, wahai Arjuna, dengan cara ini Aku dapat dikenal, dilihat dalam kebenaran, dan dimasuki, wahai pembakar musuh.
+Namun melalui bakti yang tidak terbagi, wahai Arjuna, dengan cara ini Aku dapat dikenal, dilihat sebagaimana Aku sesungguhnya, dan dimasuki, wahai pembakar musuh.
 
 ### Penjelasan
 
-Krishna menyatakan bahwa bakti yang tidak terbagi memampukan-Nya dikenal, dilihat dalam kebenaran, dan dimasuki. *Ananyā bhakti* berarti bakti yang diarahkan kepada-Nya tanpa sasaran lain. Ketiga tindakan mengenal, melihat, dan memasuki semuanya termasuk dalam janji tersebut. Ini menyusul pengecualian pelajaran Weda, tapa, pemberian, dan kurban sebagai sarana memperoleh penglihatan yang telah diterima Arjuna.
+Krishna menyatakan bahwa bakti yang tidak terbagi memampukan-Nya dikenal, dilihat sebagaimana Ia sesungguhnya, dan dimasuki. *Ananyā bhakti* berarti bakti yang diarahkan kepada-Nya tanpa sasaran lain. Ketiga tindakan mengenal, melihat, dan memasuki semuanya termasuk dalam janji tersebut. Ini menyusul pengecualian pelajaran Weda, tapa, pemberian, dan kurban sebagai sarana memperoleh penglihatan yang telah diterima Arjuna.
 
 ## 11.55
 
@@ -570,6 +570,6 @@ Krishna menyebut lima syarat bagi orang yang datang kepada-Nya: bertindak demi D
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 11, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 11, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XI.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan asli berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XI.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

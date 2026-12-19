@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bab 9: ajaran di inti pengabdian'
 excerpt: >-
-  Makna orisinal dan penjelasan untuk seluruh 34 ayat tentang kehadiran ilahi,
-  persembahan, tempat berlindung, dan jangkauan pengabdian.
+  Makna dan penjelasan untuk seluruh 34 ayat tentang kehadiran ilahi,
+  persembahan, tempat berlindung, dan jangkauan pengabdian, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 9
 tags:
@@ -13,29 +13,29 @@ textSourceHash: d52bafc3c0e59b9240baeb1c5ffd27ad54b0688595e3c0fd17c822d2b08259c3
 sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 ---
 
-Krishna menyebut ajaran ini sebagai pengetahuan raja dan rahasia raja. Ia menggambarkan hubungannya dengan dunia, penciptaan, kurban suci, dan para dewa, serta membedakan tujuan-tujuan yang dicapai melalui berbagai bentuk pemujaan. Ia menjanjikan pencapaian kepada mereka yang berlindung kepadanya dan memerintahkan Arjuna untuk mengarahkan pikiran, pengabdian, pemujaan, dan penghormatan kepadanya.
+Krishna menyebut ajaran ini sebagai pengetahuan rajawi dan rahasia rajawi. Ia menggambarkan hubungannya dengan dunia, penciptaan, kurban suci, dan para dewa, serta membedakan tujuan-tujuan yang dicapai melalui berbagai bentuk pemujaan. Ia menjanjikan pencapaian kepada mereka yang berlindung kepadanya dan memerintahkan Arjuna untuk mengarahkan pikiran, pengabdian, pemujaan, dan penghormatan kepadanya.
 
-Setiap **Makna** menerjemahkan teks Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang disebutkan namanya dibedakan apabila terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat tersebut. Tafsir tradisional yang disebutkan namanya dibedakan apabila terdapat perbedaan pandangan. [1–3]
 
 ## 9.1
 
 ### Makna
 
-Krishna berkata: Kepadamu, yang bebas dari rasa dengki, aku akan menjelaskan pengetahuan yang paling rahasia ini bersama pemahaman yang terwujud. Dengan mengetahuinya, engkau akan terbebas dari apa yang berbahaya.
+Krishna berkata: Kepadamu, yang bebas dari rasa kesal, aku akan menjelaskan pengetahuan yang paling rahasia ini bersama pemahaman yang dihayati secara langsung. Dengan mengetahuinya, engkau akan terbebas dari apa yang berbahaya.
 
 ### Penjelasan
 
-Krishna menyapa Arjuna sebagai *anasūyu*, seseorang yang bebas dari sikap mencari-cari kesalahan dengan dengki. Kepadanya ia akan mengajarkan pengetahuan yang paling rahasia bersama pemahaman yang terwujud. Mengetahuinya membawa pembebasan dari *aśubha*, kejahatan atau apa yang berbahaya. Janji itu menyatakan hasil ajaran tersebut sebelum Krishna menggambarkan keagungan, kemurnian, dan sifatnya yang tak binasa pada ayat berikutnya.
+Krishna menyapa Arjuna sebagai *anasūyu*, seseorang yang bebas dari sikap mencari-cari kesalahan dengan rasa kesal. Kepadanya ia akan mengajarkan pengetahuan yang paling rahasia bersama pemahaman yang dihayati secara langsung. Mengetahuinya membawa pembebasan dari *aśubha*, kejahatan atau apa yang berbahaya. Janji itu menyatakan hasil ajaran tersebut sebelum Krishna menggambarkan keagungan, kemurnian, dan sifatnya yang tak binasa pada ayat berikutnya.
 
 ## 9.2
 
 ### Makna
 
-Ini adalah pengetahuan raja, rahasia raja, penyuci tertinggi: dapat diwujudkan secara langsung, selaras dengan dharma, sangat mudah diamalkan, dan tak binasa.
+Ini adalah pengetahuan rajawi, rahasia rajawi, penyuci tertinggi: dapat dihayati secara langsung, selaras dengan dharma, sangat mudah diamalkan, dan tak binasa.
 
 ### Penjelasan
 
-Rangkaian gambaran ini memuji baik kedudukan ajaran tersebut maupun kemudahannya untuk dijangkau. “Raja” menyampaikan keunggulan di antara berbagai jenis pengetahuan dan rahasia. Sifat dapat diwujudkan secara langsung dan kemudahan pengamalan mengantisipasi persembahan sederhana serta kegiatan sehari-hari yang dijelaskan kemudian dalam bab ini. Sifatnya yang tak binasa juga menjawab kontras dengan ganjaran yang terbatas: ajaran ini menyangkut hubungan dengan Krishna yang pemenuhannya disajikan sebagai sesuatu yang kekal.
+Rangkaian gambaran ini memuji baik kedudukan ajaran tersebut maupun kemudahannya untuk dijangkau. “Rajawi” menyampaikan keunggulan di antara berbagai jenis pengetahuan dan rahasia. Sifat dapat dihayati secara langsung dan kemudahan pengamalan mengantisipasi persembahan sederhana serta kegiatan sehari-hari yang dijelaskan kemudian dalam bab ini. Sifatnya yang tak binasa juga menjawab kontras dengan ganjaran yang terbatas: ajaran ini menyangkut hubungan dengan Krishna yang pemenuhannya disajikan sebagai sesuatu yang terus bertahan.
 
 ## 9.3
 
@@ -71,11 +71,11 @@ Krishna kini berkata bahwa makhluk-makhluk tidak berdiam di dalam dirinya, menyu
 
 ### Makna
 
-Sebagaimana angin besar, yang bergerak ke mana-mana, selalu bersemayam di ruang angkasa, pahamilah bahwa semua makhluk dengan cara yang sama bersemayam di dalam diriku.
+Sebagaimana angin besar, yang bergerak ke mana-mana, selalu bersemayam di ruang, pahamilah bahwa semua makhluk dengan cara yang sama bersemayam di dalam diriku.
 
 ### Penjelasan
 
-Angin besar bergerak ke mana-mana sambil tetap berada di dalam ruang angkasa. Krishna memberi tahu Arjuna agar memahami keberadaan semua makhluk di dalam dirinya melalui perbandingan ini. Banyaknya gerak dan perubahan mereka terjadi di dalam satu pribadi yang menopang mereka. Gambaran ini mengikuti pernyataannya bahwa ia memunculkan makhluk-makhluk ke dalam keberadaan dan menopang mereka tanpa berada di dalam mereka.
+Angin besar bergerak ke mana-mana sambil tetap berada di dalam ruang. Krishna memberi tahu Arjuna agar memahami keberadaan semua makhluk di dalam dirinya melalui perbandingan ini. Banyaknya gerak dan perubahan mereka terjadi di dalam satu pribadi yang menopang mereka. Gambaran ini mengikuti pernyataannya bahwa ia memunculkan makhluk-makhluk ke dalam keberadaan dan menopang mereka tanpa berada di dalam mereka.
 
 ## 9.7
 
@@ -141,11 +141,11 @@ Harapan, tindakan, dan pengetahuan mereka yang mengabaikan Krishna semuanya dise
 
 ### Makna
 
-Tetapi jiwa-jiwa agung, Partha, yang berlindung pada sifat ilahi dan mengenalku sebagai asal-usul makhluk yang tak binasa, memujaku dengan pikiran yang tak terbagi.
+Tetapi jiwa-jiwa agung, Partha, yang berlindung pada sifat ilahi dan mengenalku sebagai asal-usul yang tak binasa bagi makhluk-makhluk, memujaku dengan pikiran yang tak terbagi.
 
 ### Penjelasan
 
-Jiwa-jiwa agung berlindung pada sifat ilahi dan mengenal Krishna sebagai asal-usul makhluk yang tak binasa. Pikiran mereka tak terbagi dalam pemujaan kepadanya. Mereka dipertentangkan dengan orang-orang terdelusi pada ayat sebelumnya, yang harapan, tindakan, dan pengetahuannya sia-sia. Pengetahuan tentang sifat Tuhan yang tak binasa menyertai pengabdian yang dengannya jiwa-jiwa agung ini memujanya.
+Jiwa-jiwa agung berlindung pada sifat ilahi dan mengenal Krishna sebagai asal-usul yang tak binasa bagi makhluk-makhluk. Pikiran mereka tak terbagi dalam pemujaan kepadanya. Mereka dipertentangkan dengan orang-orang terdelusi pada ayat sebelumnya, yang harapan, tindakan, dan pengetahuannya sia-sia. Pengetahuan tentang sifat Tuhan yang tak binasa menyertai pengabdian yang dengannya jiwa-jiwa agung ini memujanya.
 
 ## 9.14
 
@@ -171,7 +171,7 @@ Bab ini mengakui beragam pendekatan kontemplatif melalui bahasa kurban pengetahu
 
 ### Makna
 
-Akulah upacara Weda dan kurban itu; akulah persembahan bagi leluhur dan tanaman penyembuh atau persembahan. Akulah mantra, mentega murni, api, dan persembahan yang diletakkan di dalamnya.
+Akulah upacara Weda dan kurban itu; akulah persembahan bagi leluhur dan tanaman penyembuh atau tanaman untuk kurban. Akulah mantra, mentega yang dimurnikan, api, dan persembahan yang diletakkan di dalamnya.
 
 ### Penjelasan
 
@@ -215,7 +215,7 @@ Mereka yang mengetahui tiga Weda, meminum soma, dan disucikan dari perbuatan sal
 
 ### Penjelasan
 
-Para pengetahu tiga Weda meminum soma, disucikan dari perbuatan salah, dan mempersembahkan kurban kepada Krishna sambil mencari surga. Mereka mencapai alam Indra dan menikmati kesenangan para dewa di sana. Ayat ini menggambarkan hasil kurban mereka: kenikmatan surgawi. Lama waktunya dan kembalinya mereka setelah itu dijelaskan pada ayat berikutnya.
+Orang-orang yang mengetahui tiga Weda meminum soma, disucikan dari perbuatan salah, dan mempersembahkan kurban kepada Krishna sambil mencari surga. Mereka mencapai alam Indra dan menikmati kesenangan para dewa di sana. Ayat ini menggambarkan hasil kurban mereka: kenikmatan surgawi. Lama waktunya dan kembalinya mereka setelah itu dijelaskan pada ayat berikutnya.
 
 ## 9.21
 
@@ -245,13 +245,13 @@ Bahkan para pemuja dewa-dewa lain yang berkurban dengan keyakinan sesungguhnya b
 
 ### Penjelasan
 
-Krishna berkata bahwa para pemuja dewa-dewa lain berkurban kepadanya saja, meskipun mereka menujukan kurban itu kepada dewa-dewa lain tersebut dengan keyakinan. Namun demikian, ia menyebut pemujaan mereka *avidhi-pūrvakam*, tidak dilakukan dengan cara yang tepat. Ayat berikutnya memberikan alasannya: mereka tidak mengenalnya dalam kebenaran sebagai penikmat dan Tuhan dari setiap kurban. Kurban mereka yang penuh keyakinan diarahkan kepadanya tanpa pengetahuan itu.
+Krishna berkata bahwa para pemuja dewa-dewa lain berkurban kepadanya saja, meskipun mereka menujukan kurban itu kepada dewa-dewa lain tersebut dengan keyakinan. Namun demikian, ia menyebut pemujaan mereka *avidhi-pūrvakam*, tidak dilakukan dengan cara yang tepat. Ayat berikutnya memberikan alasannya: mereka tidak mengenal Krishna sebagaimana ia sesungguhnya sebagai penikmat dan Tuhan dari setiap kurban. Kurban mereka yang penuh keyakinan diarahkan kepadanya tanpa pengetahuan itu.
 
 ## 9.24
 
 ### Makna
 
-Sebab akulah penikmat dan Tuhan dari semua kurban. Tetapi mereka tidak mengenaliku dalam kebenaran, dan karena itu mereka terjatuh.
+Sebab akulah penikmat dan Tuhan dari semua kurban. Tetapi mereka tidak mengenaliku sebagaimana aku sesungguhnya, dan karena itu mereka terjatuh.
 
 ### Penjelasan
 
@@ -315,7 +315,7 @@ Sekalipun seseorang yang berperilaku sangat buruk memujaku dengan pengabdian yan
 
 ### Penjelasan
 
-Bahkan seseorang yang berperilaku sangat buruk pun harus dipandang sebagai orang baik jika orang itu memuja Krishna dengan pengabdian yang tak terbagi. Alasan yang dinyatakan adalah bahwa tekadnya telah diarahkan dengan benar. Krishna meletakkan bobot yang menentukan ini pada pemujaan eksklusif terhadap dirinya. Ayat berikutnya menambahkan bahwa pengabdi seperti itu segera menjadi berbudi benar dan mencapai kedamaian yang abadi.
+Bahkan seseorang yang berperilaku sangat buruk pun harus dipandang sebagai orang baik jika orang itu memuja Krishna dengan pengabdian yang tak terbagi. Alasan yang dinyatakan adalah bahwa tekadnya telah diarahkan dengan benar. Krishna meletakkan bobot yang menentukan ini pada pemujaan eksklusif terhadap dirinya. Ayat berikutnya menambahkan bahwa pengabdi seperti itu segera menjadi berbudi benar dan mencapai kedamaian yang bertahan lama.
 
 ## 9.31
 
@@ -335,17 +335,17 @@ Sebab, Partha, bahkan mereka yang terlahir dalam kelahiran penuh dosa, kaum pere
 
 ### Penjelasan
 
-*Pāpa-yoni* secara harfiah berarti “kelahiran penuh dosa.” Shankara mengidentifikasi kaum perempuan, kaum Waisya, dan kaum Sudra sebagai kelompok-kelompok yang disebut demikian. Shridhara memperlakukan kelahiran rendah secara terpisah, lalu menyebut kaum Waisya yang bekerja di bidang pertanian serta kaum perempuan dan kaum Sudra yang dikecualikan dari kajian Weda. Pembacaan-pembacaan ini berbeda dalam cara mengelompokkan daftar tersebut. Krishna berkata bahwa mereka yang disebutkan itu mencapai tujuan tertinggi dengan berlindung kepadanya. Ayat 9.33 membuat perbandingan lebih lanjut dengan para Brahmana dan resi kerajaan. [3]
+*Pāpa-yoni* secara harfiah berarti “kelahiran penuh dosa.” Shankara mengidentifikasi kaum perempuan, kaum Waisya, dan kaum Sudra sebagai kelompok-kelompok yang disebut demikian. Shridhara memperlakukan kelahiran rendah secara terpisah, lalu menyebut kaum Waisya yang bekerja di bidang pertanian serta kaum perempuan dan kaum Sudra yang dikecualikan dari kajian Weda. Pembacaan-pembacaan ini berbeda dalam cara mengelompokkan daftar tersebut. Krishna berkata bahwa mereka yang disebutkan itu mencapai tujuan tertinggi dengan berlindung kepadanya. Ayat 9.33 membuat perbandingan lebih lanjut dengan para Brahmana dan raja yang juga resi. [3]
 
 ## 9.33
 
 ### Makna
 
-Apalagi para Brahmana yang penuh jasa dan para resi kerajaan yang berbakti! Setelah datang ke dunia yang tak kekal dan penuh derita ini, pujalah aku.
+Apalagi para Brahmana yang penuh jasa dan para raja yang juga resi yang berbakti! Setelah datang ke dunia yang tak kekal dan penuh derita ini, pujalah aku.
 
 ### Penjelasan
 
-Perbandingan ini menempatkan para Brahmana yang penuh jasa dan para resi kerajaan yang berbakti pada kedudukan yang lebih tinggi daripada kelompok-kelompok yang disebut pada ayat sebelumnya: jika kelompok-kelompok itu dapat mencapai tujuan tertinggi, apalagi mereka ini. Krishna lalu memerintahkan Arjuna untuk memujanya. Alasan yang diberikan adalah keadaan dunia yang telah dimasuki Arjuna—tak kekal dan penuh derita. Pemujaan adalah perintah langsung yang mengikuti perbandingan bertingkat tersebut.
+Perbandingan ini menempatkan para Brahmana yang penuh jasa dan para raja yang juga resi yang berbakti pada kedudukan yang lebih tinggi daripada kelompok-kelompok yang disebut pada ayat sebelumnya: jika kelompok-kelompok itu dapat mencapai tujuan tertinggi, apalagi mereka ini. Krishna lalu memerintahkan Arjuna untuk memujanya. Alasan yang diberikan adalah keadaan dunia yang telah dimasuki Arjuna—tak kekal dan penuh derita. Pemujaan adalah perintah langsung yang mengikuti perbandingan bertingkat tersebut.
 
 ## 9.34
 
@@ -359,8 +359,8 @@ Krishna memerintahkan Arjuna untuk mengarahkan pikirannya kepadanya, menjadi pen
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 9, sumber Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang dikunci pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan modern dan komentar dari sumber hulu tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 9, sumber Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang dikunci pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan modern dan komentar dari sumber hulu tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IX.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini adalah tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IX.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara dan Shridhara, komentar Sanskerta atas Bhagavad Gita 9.32.** Penjelasan mereka tentang *pāpa-yoni* dan kelompok-kelompok sosial yang disebutkan dibandingkan dalam catatan pada ayat tersebut. Komentar Sanskerta klasik dirujuk secara langsung; penjelasan di sini ditulis baru. [Komentar asli](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara dan Shridhara, komentar Sanskerta atas Bhagavad Gita 9.32.** Penjelasan mereka tentang *pāpa-yoni* dan kelompok-kelompok sosial yang disebutkan dibandingkan dalam catatan pada ayat tersebut. Komentar Sanskerta klasik dirujuk secara langsung; penjelasan di sini merupakan terjemahan bahasa Indonesia dari penjelasan berbahasa Inggris yang ditulis baru. [Komentar asli](https://www.bhagavadgita.eu/en/?p=4005).

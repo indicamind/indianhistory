@@ -3774,6 +3774,170 @@
       ]
     },
     {
+      "language": "id",
+      "chapter": 6,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+      "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-06.md",
+      "translationSha256": "074fbaa65a760d70ffe5639f906cb183f1d200787173d22b58e9668553970c6f",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all47 full Meaning/Explanation pairs and all4 complete Sources with approved English. Applied corrections restore English-intermediary provenance, MODERATION rather than simplicity, FAVOURABLE household conditions including wealth rather than moral goodness alone, renunciation without narrowing to attachment, IDENTIFICATION rather than attachment, generic faculties rather than inner powers, INDIFFERENT rather than caring, DISLIKED rather than hated, gaze rather than head movement, THOUGHT rather than ideas, association rather than alliance with suffering, explicit SELF-BRAHMAN IDENTITY in Shankara distinguished from Ramanuja essential likeness of selves, Krishna as personal referent, resolving doubt rather than merely explaining it, evil DESTINY rather than bad purpose, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "6.1–6.10 retain ACTION OUGHT DONE independent FRUITS is RENUNCIANT AND YOGIN; merely SACRED FIRE ABANDONED or CEASING ACTION insufficient. Fire HOUSEHOLDER RITUAL responsibilities, outward religious change versus inward desire/identification. SANKALPA intention/resolve DESIRED RESULTS, yoga necessary renouncing such intentions. SAME contemplative person ascends through ACTION then established through STILLNESS/SHAMA, development within practice. NEITHER sense-object NOR action attachment; ALL desire-shaped intentions relinquished. SELF raises SELF/not sinks; SELF ALONE BOTH FRIEND/ENEMY according to SELF MASTERY. PARAMATMAN supreme self steadily present across COLD/HEAT, pleasure/pain, honour/dishonour: bodily/feeling/social judgments. Knowledge AND realised understanding/mastery EARTH LUMP-STONE-GOLD equal despite different material values. ALL9 classes including WELL-WISHERS, friends, ENEMIES, INDIFFERENT, mediators, DISLIKED, relatives, virtuous and WRONGDOERS/SINNERS; impartial understanding not erasure of categories. CONTINUAL SECLUDED ALONE practice, MIND/SELF governed, NO EXPECTATION/POSSESSIVE ACCUMULATION and Explanation freedom possessions.",
+        "6.11–6.20 retain CLEAN/FIRM SEAT neither HIGH nor LOW; CLOTH ABOVE SKIN and KUSHA GRASS beneath, no added skin species. SEATED/ONE-POINTED MIND/activities MIND AND SENSES governed for INWARD PURIFICATION/SELF. BODY/HEAD/NECK UPRIGHT ALIGNED MOTIONLESS, GAZE NOSE TIP not looking about. Explicit vow CELIBATE DISCIPLINE/BRAHMACARYA, PEACE/NO FEAR/MIND governed/THOUGHT to KRISHNA/HIM HIGHEST AIM/MATPARA, ascetic conduct AND devotional commitment. Continual practice/controlled mind PEACE culminates LIBERATION and rests KRISHNA. Neither EXCESS FOOD nor NO FOOD AT ALL, neither EXCESS SLEEP nor CONTINUAL WAKING: balance rejects excess AND deprivation. Measured FOOD/RECREATION/EFFORT IN ACTION/SLEEP/WAKING all governed YUKTA destroys suffering; no invented prescribed quantities. THOROUGH mind control/SELF ALONE/no ALL desired-object longing. Windless lamp LUMINOUS STABLE, no extinction. Mind restrained by yoga, SELF SEEN THROUGH SELF and SELF CONTENTMENT continued through6.23.",
+        "6.21–6.30 retain ULTIMATE happiness grasped UNDERSTANDING BEYOND SENSES/no depart TRUTH, clarified understanding/contemplative stability; NO OTHER GAIN GREATER and EVEN GREAT SUFFERING cannot shake. Yoga defined SEPARATION/VIYOGA from ASSOCIATION suffering, firm resolve and UNDISCOURAGED mind. ALL desires mental projections/SANKALPA no exception, ENTIRE SENSE GROUP governed by mind EVERY SIDE. GRADUAL stillness/UNDERSTANDING firm RESOLVE/SELF established mind/no OTHER thoughts. EVERY restless departure WHATEVER OBJECT restrained and RETURN SELF CONTROL. Highest happiness peaceful mind/QUIET RAJAS/no SIN, ESTABLISHED BRAHMAN Meaning and BECOME BRAHMAN Explanation both retained. Continual practice/FAULTS FALL AWAY/READILY LIMITLESS happiness CONTACT BRAHMAN/BRAHMASAMSPARSHA after sin/impurity removed. SELF IN ALL BEINGS/ALL BEINGS SELF/equal vision universal: SHANKARA SELF-BRAHMAN IDENTITY versus RAMANUJA ESSENTIAL LIKENESS SELVES apart bodily differences, Chapter5 continuity. KRISHNA EVERYWHERE/ALL IN HIM, RECIPROCAL NEVER LOSE SIGHT and divine presence wherever yogin lives, not yogin self as substitute for Krishna.",
+        "6.31–6.40 retain worship KRISHNA PRESENT ALL BEINGS/ESTABLISHED UNITY/ABIDES HIM HOWEVER LIFE AND ACTION, conditions specify recipient of assurance. ATMAUPAMYA comparison ONESELF, others HAPPINESS AND SUFFERING regarded as own everywhere/HIGHEST YOGIN. ARJUNA practical objection yoga evenness cannot last MIND RESTLESS; mind RESTLESS/TURBULENT/POWERFUL/OBSTINATE, governing as WIND; Krishna first AGREES actual difficulty. ABHYASA REPEATED PRACTICE returns attention, VAIRAGYA DISPASSION loosens competing attachment, complementary means connected6.26. WITHOUT RESTRAINT yoga difficult; SELF-GOVERNED STRIVES and APPROPRIATE MEANS can attain. FAILED PRACTITIONER FAITH/TRUST yet INSUFFICIENT PERSEVERANCE/mind falls before PERFECTION. Fear LOST BOTH worldly or VEDIC fruits AND yoga attainment, TORN CLOUD/NO FIRM SUPPORT/BEWILDERED BRAHMAN PATH. THIS DOUBT COMPLETELY remove/NO ONE ELSE resolves. NO DESTRUCTION HERE OR HEREAFTER, NO GOOD DOER EVIL DESTINY: no weakening assurance or rebirth claims.",
+        "6.41–6.47 retain MERITORIOUS WORLDS LONG AGES then PURE PROSPEROUS/WEALTHY household, heavenly reward and favourable human birth. OR family WISE YOGINS birth EVEN RARER than6.41. PREVIOUS BODY UNDERSTANDING regained, earlier attainment CARRIES DEATH AND EMBODIMENT, resumes perfection effort. PRIOR PRACTICE carries EVEN INVOLUNTARILY/without FULL control; EVEN seeker wishing KNOW yoga goes BEYOND SHABDA-BRAHMAN/VEDIC WORD and prescribed ritual sphere, not only secular action. EARNEST striving/PURIFIED faults Meaning and SINS Explanation/MANY BIRTHS maturity→HIGHEST DESTINATION, practice resumed after failure. Yogin HIGHER AUSTERITY practitioners/KNOWLEDGE possessors/RITUAL action performers, therefore become yogin. SHANKARA knowledge SCRIPTURAL LEARNING versus RAMANUJA KNOWLEDGE OTHER THAN SELF, realised understanding contextual comparison not universal rejection learning. AMONG ALL YOGINS inward SELF ABSORBED KRISHNA/TRUSTING WORSHIP considered MOST DEEPLY JOINED; links6.14/6.30–31 and opensChapter7 knowingKrishna.",
+        "All4 Sources retain pinned gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed Devanagari/generated IAST/local transcription corrections/no modern upstream translations/commentary/UNLICENSE. Telang1882 Sacred Books of the East VIII ChapterVI public-domain sequence/terminology COMPARISON; English original based Sanskrit rendered Indonesian, NOT Telang reproduction. Source3 SHANKARA/RAMANUJA nondual SELF-BRAHMAN versus essential similarity SELVES beyond bodily difference at6.29; Source4 traditional commentators forms KNOWLEDGE/AUSTERITY/ACTION at6.46. All5 source URLs, citation markers, English-derived sourceHash/textSourceHash and identifiers unchanged. Approved English and original Sanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 7,
+      "versePairs": 30,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+      "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-07.md",
+      "translationSha256": "498efe782a632916eebd26ba4ab4eb4623899e4a50a505e9318098b50a59242f",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all30 full Meaning/Explanation pairs and both complete Sources with approved English. Applied corrections restore English-intermediary provenance, mind ATTACHED rather than merely directed to Krishna, knowing him IN TRUTH rather than being within truth, explicit comparative LOWER/HIGHER natures, definite CROSSING MAYA rather than possibility alone, AVERSION rather than stronger hatred, active taking REFUGE rather than passive protection, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "7.1–7.8 retain mind ATTACHED KRISHNA/YOGA PRACTICE/REFUGE HIM as CONDITIONS for COMPLETE DOUBTLESS knowledge, nature/world relation/worship attained. JNANA AND VIJNANA realised or fully discriminated understanding COMPLETELY taught/NOTHING FURTHER HERE to know. THOUSANDS perhaps ONE STRIVES, EVEN attaining ONE KNOWS IN TRUTH: rarity and distinction attainment/knowledge not absolute denial any knowledge. LOWER PRAKRITI EIGHT aspects EARTH/WATER/FIRE/AIR/SPACE/MIND/UNDERSTANDING/EGO sense I; five elements/three mental constituents/SELF IDENTIFICATION same nature. HIGHER JIVABHUTA LIVING principle sustains WORLD, BOTH HIS and union living selves/constituents generates beings. ALL BEINGS FROM THESE, KRISHNA ORIGIN AND DISSOLUTION whole world/PRABHAVA-PRALAYA cosmic scope. NOTHING WHATSOEVER HIGHER, gems MULTIPLE threaded ONE SUPPORT/world dependence AND divine immanence/supremacy. Taste WATER/radiance MOON-SUN/OM ALL VEDAS/sound SPACE/PAURUSHA HUMAN OR MANLY VIGOUR, all elemental/celestial/Vedic/human examples.",
+        "7.9–7.16 retain PURE EARTH FRAGRANCE/FIRE BRILLIANCE with HEAT and splendour/ALL BEINGS LIFE/TAPAS austerity conscious discipline. ETERNAL SEED ALL BEINGS contrasts source with PERISHING beings; INTELLIGENT UNDERSTANDING/SPLENDID splendour attributed KRISHNA. Strength FREE DESIRE AND ATTACHMENT; desire only NONCONFLICT DHARMA, qualifier governs identification not blanket any craving. ALL SATTVA/RAJAS/TAMAS conditions FROM ME ALONE, I NOT IN THEM/THEY IN ME asymmetry dependence not exhaustive divinity. WHOLE WORLD deluded by THREE GUNAS fails recognise HIM BEYOND/IMPERISHABLE. HIS DIVINE MAYA composed GUNAS/DIFFICULT CROSS, those REFUGE HIM ALONE CROSS not merely maybe; my possessive power/alone means. WRONGDOERS/DELUDED/LOWEST HUMANS/knowledge STOLEN MAYA/ASURIC disposition REFUSE REFUGE, no softened claim; Chapter16 consequences. FOUR GOOD-ACTION devotees DISTRESSED/KNOWLEDGE SEEKER/MATERIAL BENEFIT SEEKER/KNOWER all worship, purposes relief/inquiry/prosperity/understanding, next knower highest.",
+        "7.17–7.24 retain KNOWER EXCELS ALWAYS UNITED and DEVOTED HIM ALONE, RECIPROCAL exceedingly dear, knowledge/LOVE joined and KRISHNA HIMSELF END rather than benefits. ALL FOUR NOBLE yet KNOWER MY VERY SELF, INTEGRATED SELF/HIM ALONE/UNSURPASSED GOAL, different traditional UNITY/ENDURING DISTINCTION left distinguished rather than imposed single reading. MANY BIRTHS END KNOWER REFUGE REALISING VASUDEVA ALL, great soul VERY RARE/VASUDEVA KRISHNA name/world identification. PARTICULAR DESIRES steal UNDERSTANDING/OTHER DEITIES/RESPECTIVE RITES/OWN NATURE, not generic all worship equal claim. WHATEVER DIVINE FORM faith worship, KRISHNA FIRMS FAITH; selected deity worship gets desired objects but benefits ORDAINED HIM ALONE. BOTH FAITH AND FRUIT depend HIM, ultimate giver. SMALL UNDERSTANDING and FINITE FRUIT, DEITY worshippers TO DEITIES/HIS DEVOTEES TO HIM, evaluative hierarchy intact. NONDISCERNING think UNMANIFEST BECOME MANIFEST, fail HIGHER NATURE IMPERISHABLE/UNSURPASSED, varying traditions embodiment/divineform not collapsed.",
+        "7.25–7.30 retain NOT REVEALED EVERYONE/YOGA-MAYA VEIL, DELUDED world NOT KNOW UNBORN IMPERISHABLE, disclosed/concealed presence not automatic. ALL BEINGS PAST/PRESENT/FUTURE KNOWN HIM yet NO ONE KNOWS HIM, contrast intact no invented exceptions. DESIRE AND AVERSION→OPPOSITES DELUSION→ALL BEINGS CONFUSED AT COMING EXISTENCE, pleasure/pain and wanted/disliked, beginning EMBODIED LIFE. MERITORIOUS ACTORS WRONGDOING ENDED/FREE OPPOSITES DELUSION→FIRM RESOLVE/VOW WORSHIP, EXHAUSTION WRONGDOING and contrast7.15 preserved. Strive OLD AGE/DEATH liberation with REFUGE HIM→BRAHMAN/WHOLE SELF REALITY ADHYATMA/ACTION ENTIRETY KARMA, nextchapter precise definitions. KNOW HIM WITH ADHIBHUTA beings/ADHIDAIVA divine powers/ADHIYAJNA sacrifice/INTEGRATED MIND EVEN DEPARTURE-DEATH, terms lead ArjunaChapter8 questions.",
+        "Both Sources retain pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b, Devanagari/generatedIAST/local corrections/no modern upstream translations/commentary/Unlicense. TELANG1882 Sacred Books of the East VIII ChapterVII PUBLIC-DOMAIN sequence/terminology comparison, ORIGINAL ENGLISH based Sanskrit translated Indonesian NOT Telang reproduction. All3 URLs, citation markers, English-derived sourceHash/textSourceHash and metadata IDs unchanged. English and original Sanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 8,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-08.md",
+      "translationSha256": "5779345de28d02727358aae740e1a77710910917ae95ceda09485d0eb3878c45",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs and all3 complete Sources with approved English. Applied corrections restore English-intermediary provenance, remembering KRISHNA explicitly, MADBHAVA STATE OR BEING rather than form alone, DESIRING GOAL as cause for brahmacarya rather than practising in order to desire, ones OWN life-breath rather than another persons, UNMANIFEST rather than merely invisible, DELUSION rather than fantasy, PRIMORDIAL rather than ancient state, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "8.1–8.9 retain Arjuna questions BRAHMAN/SELF REALITY ADHYATMA/ACTION KARMA/BEINGS ADHIBHUTA/DIVINE ADHIDAIVA, address HIGHEST PERSON, SACRIFICE LORD HERE IN BODY/HOW PRESENT and KNOWN AT DEPARTURE disciplined selves. BRAHMAN SUPREME IMPERISHABLE, OWN ESSENTIAL NATURE adhyatma, VISARGA sending forth/OFFERING productive-sacrificial act brings conditions LIVING BEINGS into existence beyond individual immediate choice. BEINGS domain PERISHABLE, divine domain PERSON, KRISHNA HIMSELF sacrifice LORD BODY, changing/presiding/receiving sacrificial relationship. FINAL MOMENT leaving BODY REMEMBER HIM ALONE→HIS STATE NO DOUBT; MADBHAVA state/being traditional RELATION interpretations differ. WHATEVER STATE remembered at end THAT VERY STATE reached because CONTINUAL LIFE FORMATION/habitual contemplation. REMEMBER ALWAYS AND FIGHT explicit BOTH commands, mind/understanding OFFERED KRISHNA/CERTAIN attain HIM, inward faculties dedication not withdrawal battle. ABHYASA REPEATED PRACTICE/nonwandering mind CONTINUAL SUPREME DIVINE PERSON contemplation→REACH PERSON. ANCIENT SEER/RULER/SUBTLER SUBTLE/SUSTAIN ALL/FORM BEYOND THOUGHT/SUN RADIANCE/BEYOND DARKNESS all attributes remembered.",
+        "8.10–8.18 retain DEPARTURE UNWAVERING MIND/DEVOTION/YOGA POWER/PRANA BETWEEN BROWS PROPERLY→SUPREME DIVINE PERSON. Brief IMPERISHABLE GOAL VEDA KNOWERS PROCLAIM/STRIVING ASCETICS NO ATTACHMENT ENTER/PEOPLE DESIRE IT PRACTISE BRAHMACARYA, EXPLICIT CELIBACY AND DISCIPLINED SACRED LIFE. ALL SENSORY GATES close/MIND IN HEART/OWN PRANA HEAD/yogic concentration, distinct locations not reversed; next OM SINGLE SYLLABLE BRAHMAN/REMEMBER KRISHNA/LEAVE BODY→HIGHEST DESTINATION. CONSTANT DAILY REMEMBRANCE/NO OTHER AIM makes HIM EASY ATTAIN, established DEVOTIONAL life complements demanding death concentration. GREAT SOULS supreme fulfilment HIM→NO REBIRTH, impermanent ABODE SUFFERING. ALL WORLDS UP TO BRAHMA SUBJECT RETURN versus HIM NO FURTHER BIRTH; BRAHMA CREATOR/world/measurable duration distinguished BRAHMAN IMPERISHABLE opening. DAY BRAHMA1000 YUGAS/NIGHT1000 separately, each YUGA COMPLETE FOUR-AGE CYCLE/CHATURYUGA not one isolated age, cyclic manifestation/dissolution even BRAHMA realm recurring END. DAY ALL MANIFEST from UNMANIFEST/NIGHT SAME UNMANIFEST dissolve, this unmanifest remains WITHIN cosmiccycle not highest eternal reality8.20.",
+        "8.19–8.28 retain SAME MULTITUDE repeatedly manifests/dissolves, HELPLESS/AVASHA without control cosmic DAY-NIGHT determines, RETURN at DAY after NIGHT dissolution. BEYOND THAT UNMANIFEST ANOTHER ETERNAL UNMANIFEST NOT PERISH WHEN ALL PERISH, no conflation temporary formless interval with supremegoal. Called UNMANIFEST/IMPERISHABLE/HIGHEST DESTINATION/HIS SUPREME ABODE/NO RETURN afterattain, DHAMA abode/domain/LUMINOUS PRESENCE all alternatives retained. SUPREME PERSON UND IVIDED DEVOTION/ANANYA BHAKTI no separate highestaim, BEINGS WITHIN HIM/ALL PERVADED HIM. Two TIME OR COURSE/KALA DEPARTURES NONRETURN vs RETURN, FIRE/LIGHT/DAY/BRIGHT LUNAR FORTNIGHT/SIX MONTHS SUN NORTH→BRAHMAN for KNOWERS, SMOKE/NIGHT/DARK FORTNIGHT/SIX MONTHS SUN SOUTH→LUNAR LIGHT THEN RETURN, none reversed. WORLD ENDURING paths/NOT added imperishable, goal contrast. KNOW TWO no yogin DELUDED about departure/results; THEREFORE ALWAYS YOGA commands continuous practice recalls8.7. KNOW THIS→BEYOND ALL MERITORIOUS FRUITS VEDAS/SACRIFICES/AUSTERITIES/GIFTS→SUPREME PRIMORDIAL STATE, particular respected religious benefits distinguished higheststate, changes destination not merely enlarge recurring-world rewards.",
+        "All3 Sources retain gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generated IAST/local corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 Sacred Books of EastVIII ChapterVIII PUBLIC-DOMAIN sequence-terminology COMPARISON and ORIGINAL ENGLISH based displayed Sanskrit rendered Indonesian NOT Telang reproduction. Source3 ORIGINAL SANSKRIT COMMENTARIES8.17, SHRIDHARA explicitly YUGA COMPLETE FOUR AGES/CHATURYUGA. All4 URLs/citationmarkers/English-derived sourceHash and textSourceHash/identifiers unchanged. English and original Sanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 9,
+      "versePairs": 34,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+      "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-09.md",
+      "translationSha256": "4147756a33954ef2cb57755f2869ac28fde3ebf3cc9cec7a76690c88e7335cbf",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all34 full Meaning/Explanation pairs and all3 complete Sources with approved English. Applied corrections restore English-intermediary provenance including source3, ROYAL rather than possible kings possession, RESENTMENT rather than envy, REALISED/directly REALISABLE understanding rather than material manifestation, ENDURING not added eternity, SPACE not outer space for wind, IMPERISHABLE qualifies ORIGIN not beings, SACRIFICIAL PLANT rather than offering as alternative to plant, CLARIFIED BUTTER, plain VEDA KNOWERS noun, IN TRUTH, ROYAL SAGES as rulers who are sages rather than palace sages, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "9.1–9.10 retain ANASUYU no RESENTFUL FAULT-FINDING/secret KNOWLEDGE AND REALISED UNDERSTANDING→freedom ASHUBHA evil/HARM. ROYAL preeminence of knowledge/secret/HIGHEST PURIFIER/DIRECT REALISABILITY/DHARMA/EASY PRACTISE/IMPERISHABLE, ordinary offerings/accessibility not erased. NO FAITH THIS DHARMA→FAIL KRISHNA/RETURN SAMSARA birth-death, absence faith named cause. UNMANIFEST FORM pervades WHOLE WORLD/ALL BEINGS IN HIM/HE NOT IN THEM; AVYAKTAMURTI unmanifest plus FORM and asymmetric dependence. Then BEINGS NOT IN HIM, SOVEREIGN YOGA SELF SUSTAINS/PRODUCES WITHOUT RESIDING, BOTH declarations9.4–5 retained without harmonising contradiction away. GREAT WIND moving EVERYWHERE ALWAYS SPACE compares all beings HIM. KALPA END ALL INTO HIS NATURE/BEGINNING SEND AGAIN, PRAKRITI cosmic recurrence Chapter8. COMMAND OWN PRAKRITI REPEATED ENTIRE MULTITUDE/BEINGS POWERLESS AVASHA NATURE SWAY, Lord command distinct beings dependent. CREATION ACTIONS NOT BIND/AS THOUGH UNINVOLVED/NO ATTACHMENT, as though qualifier retains actual sourcehood. PRAKRITI UNDER HIS SUPERVISION brings MOVING/UNMOVING/world CONTINUES TURNING not single finished act.",
+        "9.11–9.20 retain HUMAN BODY taken/DELUDED DISREGARD/HIGHER NATURE GREAT LORD BEINGS, same speaker human/divine not one negated. HOPES/ACTS/KNOWLEDGE ALL MOGHA FRUITLESS, lost understanding/DELUDING RAKSHASA AND ASURA NATURE adopted, consequences failure recognise HIM. GREAT SOULS DIVINE NATURE/KNOW IMPERISHABLE ORIGIN/UNDIVIDED WORSHIP opposed fruitless deluded. ALWAYS PRAISE/STRIVE FIRM VOWS/BOW DEVOTION/CONTINUALLY JOINED, speech/intention/bodilyaction and Chapter8 remembrance continuity. KNOWLEDGE SACRIFICE ONENESS/DISTINCTION/MANY FORMS/FACES EVERYWHERE, varying philosophical explanations acknowledged. KRISHNA ALL RITE/SACRIFICE/ANCESTRAL OFFERING/HEALING OR SACRIFICIAL PLANT/MANTRA/CLARIFIED BUTTER/FIRE/OFFERING IN IT; AUSHADHA plants/FOOD/MEDICINAL SUBSTANCES ritual range allretained. FATHER/MOTHER/SUSTAINER/GRANDFATHER/TO BE KNOWN/PURIFIER/OM/RIG-SAMA-YAJUR names3VEDAS. DESTINATION/SUPPORTER/LORD/WITNESS/DWELLING/REFUGE/FRIEND/ORIGIN/DISSOLUTION/ABIDING GROUND/RESTINGPLACE/IMPERISHABLE SEED all12roles. HEAT/RAIN WITHHOLD AND RELEASE/IMMORTALITY-DEATH/SAT-ASAT BEING-NONBEING incl manifest/unmanifest, sustaining AND destructivepowers. THREE VEDA KNOWERS/SOMA DRINK/PURIFIED WRONGDOING sacrifice HIM SEEK HEAVEN→INDRA MERITORIOUS REALM/DIVINE GOD PLEASURES, duration nextverse.",
+        "9.21–9.28 retain VAST HEAVEN ENJOYED/MERIT EXHAUSTED→MORTAL WORLD RETURN, THREE VEDA RELIGION REWARD DESIRE causes REPEATED GOING/COMING, temporary benefit consumed. EXCLUSIVE CONTEMPLATION/WORSHIP/STEADFAST DEVOTION→HE HIMSELF CARRIES YOGA-KSHEMA ACQUISITION missing/PRESERVATION gained. EVEN FAITHFUL OTHER DEITY SACRIFICE HIM ALONE BUT AVIDHIPURVAKAM NOT PROPER MANNER, reason NOT KNOW HIM IN TRUTH ENJOYER/LORD EVERY SACRIFICE→FALL/CYAVANTI; no levelling of religious destinations. FOUR DESTINATIONS GODS/ANCESTORS/SPIRITS/KRISHNA correspond worship. LEAF/FLOWER/FRUIT/WATER accepted DEVOTION + DISCIPLINED SINCERE GIVER, BHAKTI BOTH ACT/GIVER, ASHNAMI literal I EAT/PARTAKE retained. WHATEVER DO/EAT/SACRIFICE/GIVE/AUSTERITY ALL OFFER HIM, ordinary/ritual acts both. BOTH FAVOURABLE AND UNFAVOURABLE ACT-FRUIT bonds release, SELF JOINED YOGA RENUNCIATION CONTINUING ACTIVITY→LIBERATED COME HIM.",
+        "9.29–9.34 retain EQUAL ALL/NO HATE OR SPECIALLY DEAR YET DEVOTEES IN HIM/HE IN THEM, equality AND particular mutualdwelling bothassertions. EVEN VERY BAD CONDUCT exclusive UNDIVIDED DEVOTION regard GOOD BECAUSE RESOLVE RIGHTLY DIRECTED, not softened as merely trying, next SOON DHARMA/ENDURING PEACE/CONFIDENTLY PROCLAIM HIS DEVOTEE DOES NOT PERISH. PAPA-YONI literal SINFUL BIRTH; Meaning WOMEN/VAISHYAS/SHUDRAS attain HIGHEST REFUGE HIM. SHANKARA identifies named3as sinfulbirth groups versus SHRIDHARA separates LOW BIRTH then VAISHYAS AGRICULTURE and WOMEN/SHUDRAS EXCLUDED VEDIC STUDY, difference grouping explicitlypreserved.9.33 RANKED COMPARISON MERITORIOUS BRAHMINS/DEVOTED ROYAL SAGES HIGHER thanprecedinggroups, HOW MUCH MORE ifthoseattain; no modern reframing. World IMPERMANENT/UNHAPPY→WORSHIP command. Final MIND HIM/BECOME DEVOTEE/SACRIFICE HIM/BOW HIM/SELF UNITED/HIM HIGHEST AIM→COME HIM, sameobject mental/ritual/bodilyactions and repeated18.65.",
+        "All3 Sources retain gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/localcorrectedtranscription/no modern upstream translation-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterIX public-domain comparison SEQUENCE/TERMINOLOGY, ORIGINAL ENGLISH based displayed Sanskrit translated Indonesian NOT Telang reproduction. Source3 SHANKARA/SHRIDHARA ORIGINAL SANSKRIT DIRECT consultation PAPA-YONI/group classifications in9.32 note; EXPLANATION NEWLY WRITTEN ENGLISH translated Indonesian, not an independently new Indonesian commentary. All4URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged; English and original Sanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 10,
+      "versePairs": 42,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+      "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-10.md",
+      "translationSha256": "fc449b423fcd5875072051cc44b52000ad39138fbc68c1964d9d4d45479dfcc9",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all42 full Meaning/Explanation pairs and all3 complete Sources with approved English. Applied corrections restore English-intermediary provenance including source3, DELUSION rather than fantasy, knowing IN TRUTH, mental ENLIGHTENING rather than physical lighting, IMPERISHABILITY rather than eternity alone, LORD rather than Sir, YOU ALONE rather than merely you yourself, plural THESE WORLDS, no satiation rather than dissatisfaction or added never, LUNAR MANSIONS rather than star clusters, RECITATION not restricted to prayers, plain KNOWERS noun, EXHAUSTIVE measure rather than depleting Krishna, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "10.1–10.10 retain HIGHEST WORD AGAIN/DELIGHT LISTENER/WELFARE divine motive, knowledge-devotion reinforcing. GOD HOSTS AND GREAT SAGES NOT KNOW HIS ORIGIN/HE THEIR ORIGIN IN EVERY WAY, beyond human limitations. MORTAL KNOWS UNBORN/BEGINNINGLESS/GREAT LORD WORLDS→NO DELUSION/ALL WRONGDOING RELEASE/SINS binding. Continuous10.4–5 list UNDERSTANDING/KNOWLEDGE/NO DELUSION/PATIENCE/TRUTH/SENSE CONTROL/MIND CALM/PLEASURE-PAIN/BECOMING-PASSING/FEAR-FEARLESSNESS/NONHARMING/EQUALITY/CONTENTMENT/AUSTERITY/GIVING/HONOUR-DISHONOUR, varied conditions FROM HIM ALONE including opposedexperiences not only virtues. SEVEN GREAT SAGES/FOUR ANCIENT/MANUS descendants world PEOPLE/MIND BORN/endowed HIS BEING, traditional grouping FOUR linked MANUS OR extra primordialsages bothretained. TRUE VIBHUTI/YOGA knowledge→UNWAVERING YOGA NO DOUBT, VIBHUTI divine manifestations/YOGA sovereign power. ORIGIN EVERYTHING/ALL PROCEEDS→WISE devotedworship, BHAVA affective depth/live disposition. MINDS/LIVES HIM/MUTUAL ENLIGHTEN/CONTINUAL SPEAK→CONTENTMENT DELIGHT. CONTINUAL LOVING WORSHIP→HE GIVES BUDDHIYOGA attainment, effort AND divineinitiative not knowledge detacheddevotion.",
+        "10.11–10.20 retain COMPASSION/DWELL WITHIN THEIR OWN BEING→DESTROY IGNORANCE DARK SHINING KNOWLEDGE LAMP, spiritualunderstanding illumination. ARJUNA SUPREME BRAHMAN/ABODE/PURIFIER/ETERNAL DIVINE PERSON/PRIMORDIAL DEITY/UNBORN/ALLPERVADING. ALL SAGES testify NARADA/ASITA/DEVALA/VYASA plus HIMSELF tells, inheritedauthority AND directdialogue, trust continuesinquiry. EVERYTHING KRISHNA TELLS TRUE/NEITHER GODS NOR DANAVAS KNOW MANIFESTATION. YOU ALONE SELF-KNOW THROUGH SELF/HIGHEST PERSON/BEINGS SOURCE-LORD/GOD GODS/LORD WORLD, disclosure Chapter11divinerevelation. FULL MANIFESTATIONS PERVADE-REMAIN THESE WORLDS requested, desirehearfully versus finite spoken examples. CONTINUAL CONTEMPLATE KNOW? WHICH CONDITIONS/FORMS? MORE DETAIL YOGA/MANIFESTATION NO SATIATION NECTAR WORDS, affective sustainingdelight not complaint dissatisfaction. KRISHNA AGREES PRINCIPAL EXAMPLES/NO END EXTENT, selection explicit. SELF HEARTS ALL BEINGS/BEGINNING-MIDDLE-END, universal inward foundation differentiatedcatalogue and10.11illumination.",
+        "10.21–10.31 retain exact class/name identifications ADITYAS VISHNU/LIGHTS SUN/MARUTS MARICHI/NAKSHATRAS MOON and LUNAR MANSIONS OR STARS bothalternatives. VEDAS SAMA/GODS VASAVA-INDRA/SENSES MIND/BEINGS CONSCIOUSNESS. RUDRAS SHANKARA-SHIVA/YAKSHAS RAKSHASAS WEALTH LORD KUBERA/VASUS FIRE/PEAKED MOUNTAINS MERU. HOUSEHOLD PRIESTS CHIEF BRIHASPATI/COMMANDERS SKANDA/WATERS OCEAN. GREAT SAGES BHRIGU/UTTERANCES SINGLE OM/SACRIFICES JAPA RECITATION/IMMOVABLE HIMALAYA, repeateddevotionalact not narrowed only petition prayer. ALL TREES ASHVATTHA-PIPAL laterChapter15 DIFFERENT CONTEXT/DIVINE SAGES NARADA/GANDHARVAS CHITRARATHA/PERFECTED KAPILA. HORSES UCCHAIHSHRAVAS NECTAR IMMORTALITY OCEAN CHURN DEVA-ASURA/ELEPHANTS AIRAVATA sameaccount/HUMANS KING HIGHEST POLITICAL ORDER, kingship not softened. WEAPONS THUNDERBOLT/COW WISHFULFILLING/KANDARPA GENERATION-DESIRE qualified7.11/SERPENTS VASUKI. NAGAS ANANTA/WATERS VARUNA/ANCESTORS ARYAMAN/RESTRAINERS YAMA. DAITYAS PRAHLADA devoted withinlineage/RECKONERS TIME/ANIMALS LION/BIRDS VINATA SON GARUDA. PURIFIERS WIND/WEAPON BEARERS RAMA/WATER CREATURE MAKARA varies traditionalidentification/STREAMS JAHNAVI GANGA associatedJAHNU, no imposedcrocodile species.",
+        "10.32–10.42 retain CREATIONS BEGINNING-END-MIDDLE/KNOWLEDGE SELF/DEBATE REASONED VADA TRUTH aimed, reflectiveexchange inclactualdialogue. LETTERS A/COMPOUNDS DVANDVA COORDINATE paired/groupedstanding/INEXHAUSTIBLE TIME/FACES EVERYWHERE SUSTAINER. DEATH TAKES ALL/ARISING YETUNBORN, FEMININE POWERS FAME/PROSPERITY/SPEECH/MEMORY/INTELLIGENCE/STEADFASTNESS/FORGIVENESS all7 names/personifications. SAMA BRIHATSAMAN/METRES GAYATRI/MONTHS MARGASHIRSHA/SEASONS FLOWER SPRING, calendricnotrenumbered. DECEIVERS GAMBLING explicitly NOT excused or removed, BRILLIANCE/VICTORY/RESOLVE/SATTVA GOODNESS-STRENGTH-VIGOUR bothalternatives. VRISHNIS VASUDEVA KRISHNA/PANDAVAS DHANANJAYA ARJUNA/SAGES VYASA/INSPIRED POETS USHANAS, includes speaker AND listener. DISCIPLINERS ROD DANDA PUNISHMENT-AUTHORITY/VICTORY SEEKERS SOUND POLICY/SECRETS SILENCE/KNOWERS KNOWLEDGE, coercionpunishment stateddirectly. ALL BEINGS SEED HIM/NO MOVING OR UNMOVING CAN EXIST WITHOUT HIM. NO END DIVINE MANIFESTATIONS/ONLY INDICATION examples repeats10.19 qualifier. ANY DISTINCTIVE SPLENDOUR-BEAUTY-FORCE FROM PORTION RADIANCE/AMSHA participation NOT exhaustive measure, real distinctionscapacities remain. Final WHY ALL DETAIL? WHOLE WORLD SUSTAIN SINGLE PORTION HIMSELF/HE REMAINS, exceeds sum examples, prepares Chapter11 WORLDHOLDING DIVINE FORM.",
+        "All3 Sources retain fixed gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local transcription corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterX public-domain SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH from displayedSanskrit translatedIndonesian NOT Telangreproduction. Source3 SHANKARA AND VISHVANATHA alternative FOUR ANCIENT/MANUS grouping10.6 classicalreadings notedexplanation, ENGLISH PROSE ORIGINAL translatedIndonesian. All4URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 11,
+      "versePairs": 55,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+      "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-11.md",
+      "translationSha256": "1fe837bc43fab6680efad9805e0878e80434136ee201ba02522203793fbf4036",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all55 full Meaning/Explanation pairs and both complete Sources with approved English. Applied corrections restore English provenance for Explanation and Sources (Meaning introduction already explicit), plural WORLDS, MY DELUSION rather than fantasy of self, ARJUNA as person judged able, previously UNSEEN whole rather than newly existing whole, overwhelmed rather than paralysed, DIVINE SERPENTS rather than ambiguous dragons, UNFAILING not eternal guardian, HYMNS as songs, EITHER HAND archery rather than ordinary use of both hands together, STRIKE DOWN as killing in context, FALTERING voice, genealogical GREAT-GRANDFATHER without added mighty epithet, SON not merely child, unambiguous negation of seeing through listed practices11.48/53, seeing HIM IN TRUTH, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "11.1–11.10 retain supreme INWARD teaching KINDNESS→THIS DELUSION GONE, Explanation SECRET SELF/ADHYATMA and request sovereignappearance. Detailed ARISE/PASS BEINGS + IMPERISHABLE GREATNESS recallCh7–10/personal LOTUS EYES. AFFIRMS KRISHNA AS DECLARED yet wants SOVEREIGN AISHVARA FORM/HIGHEST PERSON. IF KRISHNA JUDGES ARJUNA ABLE, asks IMPERISHABLE SELF/masterYOGA, decisiondivine. HUNDREDS THOUSANDS DIVINE varied COLOUR/SHAPE, ADITYAS/VASUS/RUDRAS/TWO ASHVINS/MARUTS NEVER SEEN WONDERS. ENTIRE MOVING/UNMOVING WORLD AND WHATEVER ELSE TODAY BODY ONE PLACE, beyond spatial-successive observations/warriors question. OWN EYE CANNOT/HE GIVES DIVINE EYE/SOVEREIGN YOGA, BOTH FORM AND CAPACITY FROM HIM. SANJAYA narrates TO KING DHRITARASHTRA/HARI KRISHNA GREAT YOGA MASTER revealsPARTHA. MANY MOUTHS/EYES/WONDERS/ORNAMENTS/RAISED DIVINE WEAPONS frombeginning foreshadowTERROR, not only peacefulsplendour.",
+        "11.11–11.20 retain DIVINE GARLANDS/GARMENTS/PERFUMES/WHOLLY WONDROUS RADIANT INFINITE/ALL FACING, unbounded beyond sensoryportrait. IF THOUSAND SUNS SIMULTANEOUS SKY MIGHT RESEMBLE, BOTH CONDITIONAL/POSSIBLE qualifier preserved rather than actualastronomicalequivalence. GOD OF GODS BODY ENTIRE WORLD STILL MANYDIVIDED ONEPLACE, diversity AND comprehensiveunity. ARJUNA DHANANJAYA WONDER/HAIR ON END/HEAD BOW/HANDS JOIN, reverence not fearalone. ALL GODS/HOSTS/LOTUS BRAHMA/ALL SAGES/DIVINE SERPENTS withinbody. COUNTLESS ARMS/BELLIES/MOUTHS/EYES/NO END-MIDDLE-BEGINNING/UNIVERSAL VISHVARUPA, repeated ISEE immediate notboundedobject. CROWN/MACE/DISCUS/ALL RADIANCE/FIRE SUN/DIFFICULT LOOK/IMMEASURABLE. IMPERISHABLE SUPREME KNOWABLE/HIGHEST RESTING UNIVERSE/UNFAILING ETERNAL DHARMA GUARDIAN/ETERNAL PERSON explicitdifferentproperties. INFINITE POWER/INNUMERABLE ARMS/MOON SUN EYES/FIRE FACE/HEAT UNIVERSE. HE ALONE HEAVEN-EARTH SPACE/ALLDIRECTIONS filled, WONDER AND TERRIBLE THREE WORLDS TREMBLE.",
+        "11.21–11.30 retain GOD HOSTS ENTER/SOME FEAR JOINEDHAND PRAISE/MAHARSHI AND SIDDHA SVASTI WELLBEING/ABUNDANT HYMNS. RUDRA/ADITYA/VASU/SADHYA/VISHVEDEVA/TWIN ASHVIN/MARUT/HEATDRINKING ANCESTORS USHMAPAH OFFERINGS/GANDHARVA/YAKSHA/ASURA/PERFECTED allastonished. MANY MOUTHS/EYES/ARMS/THIGHS/FEET/BELLIES/TERRIBLE FANGS WORLDS AND ARJUNA TREMBLE, explicitly destructive. SKY TOUCHING MANYCOLOURED/GAPING MOUTHS/ENORMOUS EYES shakes INNER SELF/NEITHER STEADY NOR PEACE/VISHNU. END TIME FIRE FANGED MOUTHS/LOST DIRECTIONS/NO REFUGE/GRACE LORD GODS UNIVERSE DWELLING. DHRITARASHTRA ALL SONS/KING HOSTS/BHISHMA/DRONA/CHARIOTEER SON KARNA/OWN SIDE CHIEF WARRIORS, destruction BOTH sides not onlyenemy. RUSH FANGED MOUTHS/TEETH CAUGHT/HEADS CRUSHED TO PIECES no goreomitted. RIVERS MANYCURRENTS OCEAN ALONE/HEROES HUMAN WORLD blazingmouths, then MOTHS FIRE DESTRUCTION mirroredWARRIORS destruction explicitlyrepeated. ALL WORLDS DEVOURED/LICK EVERY SIDE/FIERCE RADIANCE ENTIRE UNIVERSE SCORCH VISHNU, scope not onlybattle.",
+        "11.31–11.40 retain TERRIBLEFORM WHO/PRIMAL ONE/NOT UNDERSTAND UNDERTAKING, reverentquestion actionandpurpose. KALA TIME GROWN MIGHTY DESTROYER WORLDS/END WORLDS/HERE undertaking, EVEN WITHOUT ARJUNA ALL OPPOSING WARRIORS CEASE. ARISE RENOWN/DEFEAT ENEMIES/ENJOY PROSPEROUS KINGDOM/ALREADY SLAIN HIM/MERELY INSTRUMENT, SAVYASACHIN EITHER HAND BOW skill. STRIKE DOWN DRONA/BHISHMA/JAYADRATHA/KARNA/OTHER HEROES alreadyHIMSLAIN, NO TREMBLE/FIGHT/CERTAIN VICTORY, reveredelder/teacher killingspecifics explicit. SANJAYA CROWNED ARJUNA TREMBLES/JOINEDHAND/BOW AGAIN/FEAR/FALTER VOICE afterdeclaration. WORLD PRAISE DELIGHT DEVOTION FITTING/RAKSHASA FEAR FLEE EVERYDIRECTION/SIDDHAS BOW, HRISHIKESHA LORD SENSES.11.37 follows APPROVED ENGLISH exact relation GREATER THAN BRAHMA AND FIRST CREATOR, not silently rewritten; INFINITE GODSLORD/UNIVERSE DWELLING/IMPERISHABLE/SAT-ASAT/BEYOND BOTH. PRIMAL GOD/ANCIENT PERSON/HIGHEST RESTING/KNOWER AND KNOWABLE/SUPREME ABODE/INFINITEFORM PERVASION. VAYU/YAMA/AGNI/VARUNA/MOON/PRAJAPATI/GREAT-GRANDFATHER genealogical title, THOUSAND HOMAGES AGAINANDAGAIN. FRONT-BEHIND-ALLSIDES HOMAGE/ALL/INFINITE STRENGTH IMMEASURABLE MIGHT/PERVADE EVERYTHING THEREFORE EVERYTHING, no disappearance fearclaimed.",
+        "11.41–11.48 retain FRIENDFAMILIAR KRISHNA/YADAVA/FRIEND RASH/UNAWARE GREATNESS THROUGH CARELESSNESS OR AFFECTION, incomplete sentencecontinues. DISRESPECT JEST/PLAY/REST/SIT/EAT/ALONE OR OTHERS/UNFAILING IMMEASURABLE FORGIVE ALL. FATHER WORLD MOVING UNMOVING/GREATEST VENERABLE TEACHER/NONE EQUAL HOW GREATER THREE WORLDS/INCOMPARABLE POWER. PROSTRATE BODY/ASK GRACE WORSHIPFUL LORD/BEARWITH as FATHER SON/FRIEND FRIEND/BELOVED BELOVED all3comparisons. DELIGHT NEVERSEEN YET MIND FEAR/SAME GOD GRACE asksEARLIERFORM. CROWN/MACE/DISCUS/FOUR ARMS request toTHOUSAND ARMED UNIVERSALFORM, contrast explicit. FAVOUR ARJUNA/OWN YOGA reveals SUPREME RADIANT UNIVERSAL INFINITE PRIMAL FORM/NONEOTHER SEEN BEFORE, gracepowerANDexceptionalrecipient.11.48 nooneotherARJUNA HUMANWORLD canSEE THISFORM via VEDIC STUDY/SACRIFICE/GIFTS/RITES/SEVERE AUSTERITIES, negation scoped clearly not permission to seethroughthese.",
+        "11.49–11.55 retain NOT DISTRESSED/BEWILDERED TERRIBLEFORM/FREEFEAR GLADHEART SEE EARLIERFORM again, destructive AND approachable SAME SPEAKER. SANJAYA VASUDEVA OWNFORM AGAIN/GENTLE/GREATSELF COMFORT FRIGHTENEDARJUNA. ARJUNA HUMAN GENTLEFORM REGAINS COMPOSURE/NORMALSTATE, sequence afterFOURARM request left as English explains not forcednewinterpretation. VERY DIFFICULT SEE THISFORM/EVEN GODS CONTINUALLY LONG, phrase spoken aftergentlehuman return explicitlysequenced.11.53 NEITHER VEDAS/AUSTERITY/GIFTS/SACRIFICE canSEE HIM thiswayAS ARJUNA, repeats11.48 exclusion. BUT UND IVIDED ANANYA BHAKTI withoutANOTHEROBJECT enables ALL3 KNOWN/SEEN IN TRUTH/ENTERED. FINAL FIVE CONDITIONS ACT FOR HIM/HIM HIGHESTEND/DEVOTEE/NO ATTACHMENT/NO HOSTILITY ANYBEING→COMES HIM, allfivecombined not devotion alone replacingotherconditions.",
+        "Both Sources retain pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b, Devanagari/generatedIAST/local transcriptioncorrections/no modernupstream translation-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXI PUBLICDOMAIN sequence/terminologycomparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproduced Telang. All3URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and original Sanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
       "language": "ja",
       "chapter": 1,
       "versePairs": 47,
@@ -9992,20 +10156,14 @@
   ],
   "nextReview": {
     "language": "id",
-    "chapter": 6,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "all47 complete Meaning/Explanation pairs",
-      "all4 complete Sources"
-    ],
+    "chapter": 12,
+    "completedRanges": [],
     "remainingRanges": [
-      "review and apply the 23 proposed correction operations in id-06.json",
-      "commit corrected source first",
-      "verify build, generated assets, scripture/search services, social previews and local HTTP before counting Chapter 6"
+      "full comparison of metadata, introduction, all20 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
+      "commit source then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/id-06.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -11636,12 +11794,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 401,
-    "remainingManuscripts": 211,
-    "reviewedVersePairs": 15655,
-    "remainingVersePairs": 8179
+    "reviewedManuscripts": 407,
+    "remainingManuscripts": 205,
+    "reviewedVersePairs": 15891,
+    "remainingVersePairs": 7943
   },
-  "validationStatus": "Indonesian Chapters3–5 fully compared/corrected; source committed first at19a769d976. Passed310 tests, translation checks, full current committed-source production build, all612-manuscript structural audit, all630 Gita payload comparisons and10604 actual searches including932 complete Indonesian1–5 Meaning/Explanation searches plus2804 EACH across all Nepali/Japanese/Hebrew chapters in normal/dev modes. Original701 Sanskrit/IAST verses unchanged against pre-expansion477f6499ae. All401 reviewed fingerprints match, covering15655/23834 pairs;211 manuscripts and8179 pairs remain across12 unfinished editions. All665 Gita social previews and all three corrected Indonesian local HTTP payloads match.22 of34 Gita editions fully reviewed. Next is Indonesian Chapter6. Current app includes independent corpus expansion;247 unrelated unfinished untracked English drafts remain intact and excluded from the committed-source build after an earlier missing-Sources failure. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Indonesian Chapters6–11 fully compared and corrected: all236 complete Meaning/Explanation pairs, metadata, introductions and complete Sources. Semantic review covers407/612 manuscripts and15891/23834 pairs;205 manuscripts and7943 pairs remain across12 unfinished editions. This source batch awaits verification after its commit. Existing checks retain401 manuscripts at19a769d976, including Indonesian1–5 and all Nepali/Japanese/Hebrew chapters.22 editions remain fully reviewed. The current app includes independent corpus expansion; unrelated unfinished drafts remain intact and excluded from committed-source production verification after an earlier missing-Sources failure. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity. Next is Indonesian Chapter12.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -12219,11 +12377,12 @@
       "versePairs": 47,
       "completeProseCompared": true,
       "comparedVersePairs": 47,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-06.json",
       "queueFileAvailable": true,
-      "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter6."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     },
     {
       "language": "id",
@@ -12231,11 +12390,12 @@
       "versePairs": 30,
       "completeProseCompared": true,
       "comparedVersePairs": 30,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-07.json",
       "queueFileAvailable": true,
-      "nextAction": "After Indonesian Chapter6, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter7."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     },
     {
       "language": "id",
@@ -12243,11 +12403,12 @@
       "versePairs": 28,
       "completeProseCompared": true,
       "comparedVersePairs": 28,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-08.json",
       "queueFileAvailable": true,
-      "nextAction": "After Indonesian Chapters6–7, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter8."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     },
     {
       "language": "id",
@@ -12255,11 +12416,12 @@
       "versePairs": 34,
       "completeProseCompared": true,
       "comparedVersePairs": 34,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-09.json",
       "queueFileAvailable": true,
-      "nextAction": "After Indonesian Chapters6–8, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter9."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     },
     {
       "language": "id",
@@ -12267,11 +12429,12 @@
       "versePairs": 42,
       "completeProseCompared": true,
       "comparedVersePairs": 42,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-10.json",
       "queueFileAvailable": true,
-      "nextAction": "After Indonesian Chapters6–9, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter10."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     },
     {
       "language": "id",
@@ -12279,11 +12442,12 @@
       "versePairs": 55,
       "completeProseCompared": true,
       "comparedVersePairs": 55,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-11.json",
       "queueFileAvailable": true,
-      "nextAction": "After Indonesian Chapters6–10, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter11."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     }
   ],
   "hebrewEdition": {

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 1: ketika sang pejuang berhenti'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual setiap ayat dalam bab pembuka Gita.
+  Makna dan penjelasan kontekstual setiap ayat dalam bab pembuka Gita, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 1
 tags:
@@ -14,7 +14,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Dhritarashtra bertanya kepada Sanjaya tentang apa yang terjadi ketika kedua pasukan berkumpul di Kurukshetra. Sanjaya menggambarkan para pemimpin, formasi, dan sangkakala kerang mereka. Arjuna meminta Krishna menempatkan keretanya di antara kedua pasukan, melihat para kerabat dan gurunya, lalu menolak bertempur melawan mereka. Ucapannya menyebut dosa membunuh anggota keluarga serta akibatnya bagi kewajiban keluarga, garis keturunan varna, dan para leluhur. Bab ini berakhir ketika Arjuna meletakkan busurnya dalam kesedihan.
 
-Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
 
 ## 1.1
 
@@ -142,7 +142,7 @@ Bhishma, sesepuh Kuru, menanggapi dengan meniup sangkakala kerangnya. Bunyinya y
 
 ### Makna
 
-Sangkakala kerang, timpani, genderang kecil, dan terompet tanduk kemudian berbunyi bersama, menghasilkan deru yang dahsyat.
+Sangkakala kerang, timpani, genderang yang lebih kecil, dan terompet tanduk kemudian berbunyi bersama, menghasilkan deru yang dahsyat.
 
 ### Penjelasan
 
@@ -272,7 +272,7 @@ Krishna berhenti di hadapan Bhishma, Drona, dan para penguasa lainnya, lalu memi
 
 ### Makna
 
-Di sana Partha melihat para ayah dan kakek, guru, paman dari pihak ibu, saudara laki-laki, putra, cucu, dan sahabat berdiri di hadapannya.
+Di sana Partha melihat para ayah dan kakek, guru, paman dari pihak ibu, saudara laki-laki, putra, cucu laki-laki, dan sahabat berdiri di hadapannya.
 
 ### Penjelasan
 
@@ -312,7 +312,7 @@ Arjuna menyebut empat gejala jasmani: kelemahan anggota tubuh, mulut kering, gem
 
 ### Makna
 
-Gandiva terlepas dari tanganku, kulitku terasa terbakar, aku tak dapat berdiri tegak, dan pikiranku seolah berputar.
+Gandiva terlepas dari tanganku, kulitku terasa terbakar, aku tak dapat berdiri dengan mantap, dan pikiranku seolah berputar.
 
 ### Penjelasan
 
@@ -352,7 +352,7 @@ Arjuna berkata bahwa orang-orang yang demi mereka ia dan saudara-saudaranya meng
 
 ### Makna
 
-Para guru, ayah, putra, dan kakek; paman dari pihak ibu, ayah mertua, cucu, saudara ipar laki-laki, dan kerabat lainnya ada di sini.
+Para guru, ayah, putra, dan kakek; paman dari pihak ibu, ayah mertua, cucu laki-laki, saudara ipar laki-laki, dan kerabat lainnya ada di sini.
 
 ### Penjelasan
 
@@ -490,8 +490,8 @@ Sanjaya melanjutkan narasi setelah ucapan Arjuna. Arjuna duduk di kereta dan mem
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 1, teks Sanskerta.** Pembaca menggunakan transkripsi Sanskerta klasik dalam koleksi `gita/gita`, revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, yang dirilis dengan Unlicense. Sumber lokal mencatat koreksi terhadap kesalahan transkripsi dan urutan Unicode. Transliterasi Latin dihasilkan langsung dari aksara Dewanagari yang ditampilkan, bukan disalin dari edisi lain. Terjemahan modern, arti kata, dan komentar dalam koleksi asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [lisensi sumber](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 1, teks Sanskerta.** Fitur pembaca ini menggunakan transkripsi Sanskerta klasik dalam koleksi `gita/gita`, revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, yang dirilis dengan Unlicense. Sumber lokal mencatat koreksi terhadap kesalahan transkripsi dan urutan Unicode. Transliterasi Latin dihasilkan langsung dari aksara Dewanagari yang ditampilkan, bukan disalin dari edisi lain. Terjemahan modern, arti kata, dan komentar dalam koleksi asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [lisensi sumber](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab I.** Terjemahan domain publik yang digunakan sebagai pembanding untuk narasi dan kosakata bab ini. Makna dan penjelasan di atas ditulis baru; bukan reproduksi ungkapan Telang. [Bab I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab I.** Terjemahan domain publik yang digunakan sebagai pembanding untuk narasi dan kosakata bab ini. Makna dan penjelasan di atas merupakan terjemahan bahasa Indonesia dari tulisan baru berbahasa Inggris; bukan reproduksi ungkapan Telang. [Bab I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
 
 3. **Shridhara dan Baladeva, komentar Sanskerta atas Bhagavad Gita 1.10, yang disajikan kembali bersama analisis tata bahasa oleh proyek penelitian Bhagavadgita.** Pembacaan mereka berbeda mengenai apakah *aparyāptam* menggambarkan ketidakcukupan atau keluasan tanpa batas. Perbedaan ini ditunjukkan dalam penjelasan ayat 1.10; analisis modern proyek tersebut hanya digunakan untuk perbandingan itu. [Teks, tata bahasa, dan komentar tradisional](https://www.bhagavadgita.eu/en/?p=310).

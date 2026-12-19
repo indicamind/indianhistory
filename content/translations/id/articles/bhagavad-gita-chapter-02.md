@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Bab 2: memahami diri dan belajar bertindak'
-excerpt: 'Makna orisinal dan penjelasan kontekstual terperinci bagi seluruh 72 ayat dalam bab kedua Gita.'
+excerpt: 'Makna dan penjelasan kontekstual terperinci bagi seluruh 72 ayat dalam bab kedua Gita, diterjemahkan dari tulisan orisinal berbahasa Inggris.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Krishna menegur penolakan Arjuna untuk bertempur dan mengajarkan bahwa diri itu kekal, sedangkan tubuh binasa. Kemudian ia menyerukan kewajiban Arjuna sebagai seorang kshatriya dan menyuruhnya bertempur tanpa keterikatan pada untung, rugi, kemenangan, atau kekalahan. Bab ini menjelaskan tindakan tanpa menginginkan buahnya dan ditutup dengan ciri-ciri orang yang kebijaksanaannya teguh.
 
-Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
 
 ## 2.1
 
@@ -359,11 +359,11 @@ Krishna memperingatkan bahwa orang akan lama membicarakan kehinaan Arjuna. Bagi 
 
 ### Makna
 
-Para pejuang kereta agung akan mengira engkau mundur dari pertempuran karena takut. Mereka yang dahulu sangat menghormatimu akan mulai meremehkanmu.
+Para pejuang agung berkereta perang akan mengira engkau mundur dari pertempuran karena takut. Mereka yang dahulu sangat menghormatimu akan mulai meremehkanmu.
 
 ### Penjelasan
 
-Para pejuang kereta agung akan menafsirkan mundurnya Arjuna sebagai ketakutan. Mereka yang dahulu menghormatinya akan berhenti melakukannya. Krishna mengontraskan alasan Arjuna menolak pertempuran dengan penilaian yang akan dibuat para pejuang lain atas penolakan itu.
+Para pejuang agung berkereta perang akan menafsirkan mundurnya Arjuna sebagai ketakutan. Mereka yang dahulu menghormatinya akan berhenti melakukannya. Krishna mengontraskan alasan Arjuna menolak pertempuran dengan penilaian yang akan dibuat para pejuang lain atas penolakan itu.
 
 ## 2.36
 
@@ -479,7 +479,7 @@ Sebuah sumur memenuhi kebutuhan tertentu, tetapi ketika air berlimpah di segala 
 
 ### Makna
 
-Ranahmu hanyalah tindakan, bukan buahnya. Jangan jadikan buah tindakan sebagai motifmu dan jangan menjadi terikat pada tidak bertindak.
+Ranahmu hanyalah tindakan; buahnya tidak pernah menjadi ranahmu. Jangan jadikan buah tindakan sebagai motifmu dan jangan menjadi terikat pada tidak bertindak.
 
 ### Penjelasan
 
@@ -513,7 +513,7 @@ Orang yang bersatu dengan pemahaman meninggalkan hasil karma baik maupun buruk d
 
 ### Penjelasan
 
-«Kecakapan» ditentukan oleh pembahasan sebelumnya tentang pemahaman, keterikatan, dan kebebasan dari belenggu. Itu adalah kemampuan menjalani tindakan tanpa terbelenggu melalui pengambilan hasilnya sebagai milik sendiri. Rujukan pada hasil baik dan buruk mencakup pahala maupun kesalahan, sebab bahkan ganjaran karma yang diinginkan dapat melanjutkan siklus kelahiran. Ayat ini memberi tempat bagi tindakan dalam pembebasan dengan menjelaskan bagaimana hubungannya dengan pelaku dapat diubah.
+«Kecakapan» ditentukan oleh pembahasan sebelumnya tentang pemahaman, keterikatan, dan kebebasan dari belenggu. Itu adalah kemampuan menjalani tindakan tanpa terbelenggu akibat menganggap hasilnya sebagai milik sendiri. Rujukan pada hasil baik dan buruk mencakup pahala maupun kesalahan, sebab bahkan ganjaran karma yang diinginkan dapat melanjutkan siklus kelahiran. Ayat ini memberi tempat bagi tindakan dalam pembebasan dengan menjelaskan bagaimana hubungannya dengan pelaku dapat diubah.
 
 ## 2.51
 
@@ -679,7 +679,7 @@ Tanpa keterpusatan, tidak ada pemahaman maupun perenungan berkelanjutan; tanpa p
 
 ### Makna
 
-Ketika pikiran mengikuti indra yang mengembara, ia membawa pergi kebijaksanaan seseorang seperti angin membawa perahu di atas air.
+Ketika pikiran mengikuti indra yang mengembara, ia membawa pergi kebijaksanaan seseorang seperti angin menghanyutkan perahu di atas air.
 
 ### Penjelasan
 
@@ -719,7 +719,7 @@ Samudra tetap penuh dan tak bergerak sementara sungai-sungai memasukinya. Krishn
 
 ### Makna
 
-Orang yang melepaskan semua keinginan, bergerak tanpa hasrat, dan bebas dari rasa memiliki serta tuntutan yang berpusat pada ego mencapai kedamaian.
+Orang yang melepaskan semua keinginan, bergerak tanpa hasrat, dan bebas dari rasa memiliki serta klaim yang berpusat pada ego mencapai kedamaian.
 
 ### Penjelasan
 
@@ -737,8 +737,8 @@ Krishna menyebut ini keadaan yang berlandaskan Brahman. Setelah mencapainya, ses
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 2, sumber Sanskerta.** Devanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang dipatok pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi setempat yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari koleksi asal tidak diimpor. [Sumber Sanskerta pada revisi yang dipatok](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 2, sumber Sanskerta.** Devanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang dipatok pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi setempat yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari koleksi asal tidak diimpor. [Sumber Sanskerta pada revisi yang dipatok](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab II.** Terjemahan domain publik untuk membandingkan urutan dan istilah bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab II.** Terjemahan domain publik untuk membandingkan urutan dan istilah bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 
 3. **Shankara dan Ramanuja tentang Bhagavad Gita 2.12, komentar asli dalam bahasa Sanskerta.** Perbedaan bacaan mereka atas bahasa jamak ayat ini diidentifikasi dalam penjelasan 2.12. Proyek penelitian itu juga menyediakan informasi tata bahasa, yang dirujuk hanya untuk memeriksa bentuk Sanskerta tertentu. [Komentar Sanskerta tentang 2.12](https://www.bhagavadgita.eu/en/?p=702).

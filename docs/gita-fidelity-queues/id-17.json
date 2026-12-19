@@ -1,0 +1,103 @@
+{
+  "language": "id",
+  "chapter": 17,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+  "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+  "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-17.md",
+  "translationSha256BeforeCorrections": "707169d03e897acf4791afe5d6ef0261f21804e11abf928c84a047c420b3203f",
+  "reviewedAtSourceCommit": "1529d24a4b2d5a458612d2f6d379c2b2e5fd4a0d",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs and all3 complete Sources with approved English. Proposed corrections restore English-intermediary provenance, COMMITMENT rather than steadfastness alone in Arjuna question, HOSTS OF BEINGS without added subtle/spirit qualifier, SUSTAINING food rather than strengthening alone, literal TWICE-BORN and explicit SEXUAL CONTINENCE rather than generic regulation, REVERENCE rather than intensified worship of practitioner, an inanimate pronoun for the gift, and reader as reading feature. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "17.1–17.7 retain FAITHFUL WORSHIP BUT SET ASIDE SCRIPTURAL DIRECTIONS, asks SATTVA/RAJAS/TAMAS condition afterCh16scriptureauthority. FAITH THREEFOLD OWN SVABHAVA DISPOSITION, qualitiesgovernfaithasconduct; FAITH INNER CONSTITUTION/PERSON FORMED FAITH/WHATEVER FAITH THAT PERSON, SATTVA HERE INNER DISPOSITION NOT ONLY ONE GUNA explicit. SATTVIC GODS/RAJASIC YAKSHAS RAKSHASAS/TAMASIC DEPARTED SPIRITS AND HOSTS BEINGS, rankedobjectscorrespondfaith. DREADFUL AUSTERITIES NOT SCRIPTURE PRESCRIBED/PRETENCE-EGO/DESIRE-ATTACHMENT driven; SENSELESS BODY ELEMENT COLLECTION TORMENT AND KRISHNA INDWELLING TORMENT/DESTRUCTIVE ASURIC RESOLVE, condemnation BOTH unauthorisedpractices AND harm. FOOD PREFERRED EACH THREEKINDS alongside SACRIFICE/AUSTERITY/GIVING, qualities/motives/manner where specified not genericunqualifiedgoodbad.",
+    "17.8–17.13 retain SATTVIC FOOD increases LIFE/VITALITY/STRENGTH/HEALTH/HAPPINESS/SATISFACTION, JUICY/NOURISHING/SUSTAINING/PLEASING allqualitieseffects. RAJASIC EXCESS BITTER/SOUR/SALTY/HOT/PUNGENT/DRY/BURNING→PAIN-DISTRESS-ILLNESS, excess qualifier and painfulclaims preserved as Krishna classification. TAMASIC TOO LONG STOOD/TASTE LOST/PUTRID-STALE/ANOTHERS LEFTOVERS/RITUALLY IMPURE, UCCHISHTA MEAL LEAVINGS/AMEDHYA IMPURE OR SACRIFICE UNSUITABLE, ritualcategories retainedseparatefooddecay. SATTVIC SACRIFICE PRESCRIBED RULE/NO REWARD/MIND THIS OUGHT OFFER obligation, BOTH observance AND nofruitdesire. RAJASIC FRUIT VIEW OR DISPLAY/RELIGIOUS STANDING/PRETENCE; TAMASIC LACK PROCEDURE/FOOD DISTRIBUTION/MANTRAS/OFFICIANT GIFTS DAKSHINA/FAITH allfive, not omittedmaterialobligations.",
+    "17.14–17.19 retain BODY AUSTERITY HONOUR GODS/TWICEBORN/TEACHERS/WISE, TWICEBORN explicitly BRAHMIN-KSHATRIYA-VAISHYA CLASSES ENTITLED VEDIC INITIATION, not allpeople initiatoryeligibility. PURITY/STRAIGHTFORWARD/BRAHMACHARYA SEXUAL CONTINENCE/NONINJURY, no softening abstention into generic moderation. SPEECH NO AGITATION/TRUTHFUL/PLEASING/BENEFICIAL/REGULAR SACRED TEXT RECITATION AND STUDY, ordinary AND religiousspeech. MIND SERENITY/GENTLENESS/SILENCE/SELFRESTRAINT/INTENTION PURE, SILENCE BOTH thoughtrestraint AND no speech. THREEFOLD BODY/SPEECH/MIND DISCIPLINED/DEEP FAITH/NO REWARDS→SATTVIC; RECOGNITION-HONOUR-REVERENCE OR PRETENCE→RAJASIC UNSTABLE IMPERMANENT; DELUDED OBSTINACY/SELF TORMENT OR AIM ANOTHER DESTRUCTION→TAMASIC, enemyharm and selfharm bothdirectlycondemned, mirrors17.5–6.",
+    "17.20–17.28 retain SATTVIC GIFT OUGHT GIVEN/NO RETURN EXPECTED/PROPER PLACE-TIME/WORTHY RECIPIENT PATRA qualified allrequirements, not indiscriminate gifting claim. RAJASIC REPAYMENT/EXPECTED REWARD/GRUDGING parting; TAMASIC IMPROPER PLACE-TIME/UNSUITABLE RECIPIENTS/NO RESPECT/CONTEMPT.17.23 OM TAT SAT complete IN ORDER retainedincludingopeningOM, THREEFOLD BRAHMAN DESIGNATION/byIT ANCIENT BRAHMINS-VEDAS-SACRIFICES ESTABLISHED, origin/authorityconnection. PRESCRIBED SACRIFICE-GIFT-AUSTERITY BRAHMANSPEAKERS ALWAYS BEGIN OM; LIBERATION SEEKERS TAT THAT/NO REWARD/variousacts referBRAHMAN not performerfruit. SAT BEING/REALITY/GOODNESS/COMMENDABLE ACT then STEADFAST SACRIFICE-AUSTERITY-GIFT AND ACTS FOR THEIR PURPOSE, allsemanticusesdistinguished. FAITHLESS OFFERINGS/GIFTS/TAPAS/OTHER ACTS ASAT/NO WORTH HEREAFTER OR HERE, bothlivesdeniedritualvalue, FAITH REQUIREMENT alongside observances/motives not alternative to them.",
+    "All3 Sources retain pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local transcription corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXVII public-domain SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 CLASSICAL SANSKRIT17.23 opening OM/THREEFOLD DESIGNATION/RELATION VEDIC PRACTICES checkedagainstverse AND COMMENTARIES. All4URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison complete; manuscript unchanged and uncounted pending appliedcorrections/sourcecommit/verification."
+  ],
+  "corrections": [
+    {
+      "before": "Makna orisinal dan penjelasan kontekstual setiap ayat mengenai keyakinan, makanan, pengorbanan, pertapaan, pemberian, serta Om Tat Sat.",
+      "after": "Makna dan penjelasan kontekstual setiap ayat mengenai keyakinan, makanan, pengorbanan, pertapaan, pemberian, serta Om Tat Sat, diterjemahkan dari tulisan orisinal berbahasa Inggris.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Makna** menyajikan terjemahan bahasa Sanskerta ke dalam bahasa Indonesia.",
+      "after": "Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "after": "Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "occurrences": 1
+    },
+    {
+      "before": "apakah keteguhan mereka termasuk sattva, rajas, atau tamas",
+      "after": "apakah komitmen mereka termasuk sattva, rajas, atau tamas",
+      "occurrences": 1
+    },
+    {
+      "before": "golongan makhluk halus",
+      "after": "himpunan makhluk",
+      "occurrences": 2
+    },
+    {
+      "before": "berair, bergizi, menguatkan, dan menyenangkan",
+      "after": "berair, bergizi, menopang kehidupan, dan menyenangkan",
+      "occurrences": 2
+    },
+    {
+      "before": "kaum dwija",
+      "after": "kaum yang lahir dua kali",
+      "occurrences": 2
+    },
+    {
+      "before": "“Dwija” menandakan",
+      "after": "“Yang lahir dua kali” menandakan",
+      "occurrences": 1
+    },
+    {
+      "before": "*brahmacharya* atau pengendalian seksual",
+      "after": "*brahmacharya* atau pantang hubungan seksual",
+      "occurrences": 1
+    },
+    {
+      "before": "pengakuan, kehormatan, dan pemujaan",
+      "after": "pengakuan, kehormatan, dan penghormatan",
+      "occurrences": 1
+    },
+    {
+      "before": "pengakuan, kehormatan, atau pemujaan",
+      "after": "pengakuan, kehormatan, atau penghormatan",
+      "occurrences": 1
+    },
+    {
+      "before": "“ia patut diberikan,”",
+      "after": "“ini patut diberikan,”",
+      "occurrences": 1
+    },
+    {
+      "before": "dicatat oleh pembaca ini",
+      "after": "dicatat oleh fitur pembaca ini",
+      "occurrences": 1
+    },
+    {
+      "before": "Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "after": "Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "After Indonesian Chapters15–16, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter17."
+}

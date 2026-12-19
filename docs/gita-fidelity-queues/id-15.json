@@ -1,0 +1,113 @@
+{
+  "language": "id",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "988db10efdbbe90cae682b70ce566bb6c5aa1177f265c7e48eb7bb1c512402fc",
+  "reviewedAtSourceCommit": "1529d24a4b2d5a458612d2f6d379c2b2e5fd4a0d",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all20 full Meaning/Explanation pairs and all5 complete Sources with approved English. Proposed corrections restore English-intermediary provenance, ENDURING tree rather than eternal, RETURN rather than transitive refund/restoration, DELUSION rather than fantasy and UNDELUDED rather than unimaginable, SHANKARA PARTLESS Self explicitly, RAMANUJA living self a REAL DEPENDENT CONSTITUENT OF LORDS REALITY rather than merely something dependent on it, realised perception as direct understanding rather than material manifestation, plain VEDA KNOWER phrase and reader as reading feature. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "15.1–15.6 retain ASHVATTHA ENDURING ROOT ABOVE/BRANCH BELOW/LEAVES VEDIC HYMNS/KNOW TREE KNOW VEDAS, world/action/sacredteaching comprehensive. BRANCHES ABOVE AND BELOW THREE GUNAS NOURISH/SENSEOBJECTS NEW SHOOTS/FURTHER ROOTS HUMANWORLD BIND ACTION, worldlykarmasystem. FULL FORM/END/BEGINNING/FIRM FOUNDATION NOT GRASPED HERE yet DEEP ROOT TREE CUT STRONG NONATTACHMENT WEAPON, cut attachment/rebirth then SEEK NORETURN STATE/REFUGE PRIMAL PERSON ANCIENT WORLD MOVEMENT SOURCE. PRIDE-DELUSION FREE/CONQUER ATTACHMENT FAULT/SELF CONSTANT/DESIRES TURNED/PLEASURE-PAIN OPPOSITES FREE/UNDELUDED→IMPERISHABLE STATE, allqualifications. NEITHER SUN NOR MOON NOR FIRE LIGHT THAT/HIS SUPREME ABODE/NORETURN, ordinarylightindependence and laterKrishna sourceoflight distinct.",
+    "15.7–15.11 retain ETERNAL PORTION MYSELF LIVINGSELF WORLD/ATTRACTS NATURE SENSES MIND SIXTH. AMSHA PORTION interpretation SHANKARA APPARENT DIVISION LIMITING CONDITIONS/SUPREMESELF PARTLESS versus RAMANUJA REAL DEPENDENT CONSTITUENT OF LORD REALITY, not homogenised or weakenedto externaldependencealone. LORD BODY ENTER AND DEPART TAKES SENSES/MIND like WIND SCENTS FROM SOURCES, SAME SELF retainscapacities across DEATH REBIRTH. HEARING/SIGHT/TOUCH/TASTE/SMELL/MIND ALL6 instruments for OBJECT EXPERIENCE. DELUDED NOT PERCEIVE DEPART/REMAIN/EXPERIENCE ASSOCIATED GUNAS, KNOWLEDGE EYE DOES, correct perceptualcognitivecontrast not imaginable/unimaginable. STRIVING YOGIS PERCEIVE SELF WITHIN but UNPREPARED SELF/DEFICIENT UNDERSTANDING NOT EVEN STRIVING, necessary preparationdiscernment not effortalone.",
+    "15.12–15.15 retain SUN WORLD LIGHT/MOON/FIRE RADIANCE ALL KRISHNAS. ENTER EARTH POWER SUSTAIN/AS SOMA FULL NOURISHING SAP NOURISH ALL PLANTS, SOMA MOON here percommentary not omitted. UNIVERSAL FIRE LIVING BODIES/PRANA-APANA VITAL BREATHS FOUR FOODS DIGESTED, modes CHEWING/DRINKING/LICKING/SUCKING asEXAMPLES with variationcategories inSource5 not fabricated rigiduniversallist. EVERYHEART KRISHNA/MEMORY-KNOWLEDGE AND THEIR DISAPPEARANCE FROM HIM, not memoryknowledgeonly. HE ALONE KNOWN THROUGH ALL VEDAS/MAKER VEDANTA/KNOWER VEDAS, BOTH facultyknowing AND sacredknowledgegoal.",
+    "15.16–15.20 retain TWO PERSONS KSHARA PERISHABLE ALL BEINGS/AKSHARA UNCHANGING IMPERISHABLE. Debated preciseidentification SHANKARA UNMANIFEST CAUSAL POWER second versus RAMANUJA BOUND AND LIBERATED SELVES, OTHER COMMENTATORS CHANGING BODIES/ENDURING EXPERIENCER, allreadings distinguished. HIGHEST PERSON ANOTHER/SUPREMESELF/IMPERISHABLE LORD ENTERS SUSTAINS THREE WORLDS, exceeds BOTH priorcategories not merely imperishableprinciple. KRISHNA TRANSCENDS PERISHABLE/HIGHER EVEN IMPERISHABLE→WORLD AND VEDA SUPREMEPERSON PURUSHOTTAMA CELEBRATED. UNDELUDED KNOWS HIM THISWAY SUPREMEPERSON→KNOWS WHOLE/WORSHIPS WHOLE BEING, knowledge→complete devotion. MOST SECRET TEACHING/SINLESS addressed/UNDERSTAND→TRULYWISE/ACCOMPLISHED WHAT TO ACCOMPLISH, integrates tree-detachment/livingselfrelation/supremacy not selective ethicalsummary.",
+    "All5 Sources retain gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local transcription corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXV PUBLICDOMAIN sequence/terminology comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 ORIGINAL SHANKARA/RAMANUJA AMSHA15.7 differinglivingself-divine relations. Source4 PERISHABLE/IMPERISHABLE15.16 differingidentifications explicitlycompared. Source5 SOMA MOON/FOUR FOODS CONSUMPTION MODES/SOME CATEGORY VARIATION15.13–14. All6URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison complete; manuscript unchanged and uncounted pending appliedcorrections/sourcecommit/verification."
+  ],
+  "corrections": [
+    {
+      "before": "Makna orisinal dan penjelasan kontekstual setiap ayat mengenai pohon kehidupan duniawi, diri yang hidup, dan pribadi tertinggi.",
+      "after": "Makna dan penjelasan kontekstual setiap ayat mengenai pohon kehidupan duniawi, diri yang hidup, dan pribadi tertinggi, diterjemahkan dari tulisan orisinal berbahasa Inggris.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Makna** menyajikan terjemahan bahasa Sanskerta ke dalam bahasa Indonesia.",
+      "after": "Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "after": "Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "occurrences": 1
+    },
+    {
+      "before": "pohon ashvattha yang abadi",
+      "after": "pohon ashvattha yang terus bertahan",
+      "occurrences": 1
+    },
+    {
+      "before": "keadaan yang darinya tidak ada pengembalian",
+      "after": "keadaan yang darinya seseorang tidak kembali",
+      "occurrences": 1
+    },
+    {
+      "before": "Pencapaian sumber itu mengakhiri pengembalian menuju kelahiran berulang.",
+      "after": "Pencapaian sumber itu mengakhiri kembalinya seseorang pada kelahiran berulang.",
+      "occurrences": 1
+    },
+    {
+      "before": "khayalan",
+      "after": "kekeliruan",
+      "occurrences": 3
+    },
+    {
+      "before": "mereka yang tak terkhayalkan",
+      "after": "mereka yang tidak terkecoh",
+      "occurrences": 1
+    },
+    {
+      "before": "Orang-orang yang terkhayalkan",
+      "after": "Orang-orang yang terkecoh",
+      "occurrences": 2
+    },
+    {
+      "before": "Orang yang tak terkhayalkan",
+      "after": "Orang yang tidak terkecoh",
+      "occurrences": 1
+    },
+    {
+      "before": "karena Diri tertinggi tidak berbagian",
+      "after": "karena Diri tertinggi tidak memiliki bagian-bagian",
+      "occurrences": 1
+    },
+    {
+      "before": "Ramanuja membaca diri yang hidup sebagai unsur nyata yang bergantung pada realitas Tuhan.",
+      "after": "Ramanuja membaca diri yang hidup sebagai unsur nyata dari realitas Tuhan; diri itu bergantung kepada-Nya.",
+      "occurrences": 1
+    },
+    {
+      "before": "persepsi yang terwujud dari seorang yogin",
+      "after": "persepsi yang dihayati secara langsung oleh seorang yogin",
+      "occurrences": 1
+    },
+    {
+      "before": "pengetahui Weda",
+      "after": "yang mengetahui Weda",
+      "occurrences": 2
+    },
+    {
+      "before": "dicatat oleh pembaca ini",
+      "after": "dicatat oleh fitur pembaca ini",
+      "occurrences": 1
+    },
+    {
+      "before": "Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "after": "Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter15."
+}

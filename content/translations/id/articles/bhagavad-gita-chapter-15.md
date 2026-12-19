@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Bab 15: pohon dan pribadi tertinggi'
-excerpt: 'Makna orisinal dan penjelasan kontekstual setiap ayat mengenai pohon kehidupan duniawi, diri yang hidup, dan pribadi tertinggi.'
+excerpt: 'Makna dan penjelasan kontekstual setiap ayat mengenai pohon kehidupan duniawi, diri yang hidup, dan pribadi tertinggi, diterjemahkan dari tulisan orisinal berbahasa Inggris.'
 scriptureChapterFor: bhagavad-gita
 chapter: 15
 tags:
@@ -13,13 +13,13 @@ sourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026
 
 Krishna menggambarkan kehidupan duniawi sebagai pohon ashvattha terbalik dan memerintahkan agar pohon itu ditebang dengan senjata ketidakterikatan. Ia menjelaskan hubungan diri yang hidup dengan-Nya, perpindahannya di antara badan-badan, serta kehadiran-Nya dalam matahari, bumi, makanan, dan ingatan. Bab ini diakhiri dengan membedakan yang fana, yang tak fana, dan Pribadi tertinggi.
 
-Setiap **Makna** menyajikan terjemahan bahasa Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–5]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–5]
 
 ## 15.1
 
 ### Makna
 
-Tuhan bersabda: Mereka berbicara tentang sebuah pohon ashvattha yang abadi dengan akar di atas dan cabang di bawah, yang daun-daunnya adalah nyanyian-nyanyian Weda. Barang siapa mengetahui pohon ini, ia mengetahui Weda.
+Tuhan bersabda: Mereka berbicara tentang sebuah pohon ashvattha yang terus bertahan dengan akar di atas dan cabang di bawah, yang daun-daunnya adalah nyanyian-nyanyian Weda. Barang siapa mengetahui pohon ini, ia mengetahui Weda.
 
 ### Penjelasan
 
@@ -53,17 +53,17 @@ Seseorang hendaknya mencari keadaan itu, yang darinya mereka yang telah mencapai
 
 ### Penjelasan
 
-Setelah menebang pohon itu, pencari harus menemukan keadaan yang darinya tidak ada pengembalian. Pencari berlindung kepada pribadi purba yang darinya arus purbakala kehidupan duniawi berasal. Pelepasan dari pohon itu dengan demikian diikuti oleh pencarian perlindungan pada sumbernya. Pencapaian sumber itu mengakhiri pengembalian menuju kelahiran berulang.
+Setelah menebang pohon itu, pencari harus menemukan keadaan yang darinya seseorang tidak kembali. Pencari berlindung kepada pribadi purba yang darinya arus purbakala kehidupan duniawi berasal. Pelepasan dari pohon itu dengan demikian diikuti oleh pencarian perlindungan pada sumbernya. Pencapaian sumber itu mengakhiri kembalinya seseorang pada kelahiran berulang.
 
 ## 15.5
 
 ### Makna
 
-Bebas dari kesombongan dan khayalan, telah menaklukkan cacat keterikatan, teguh dalam diri, dengan keinginan-keinginan yang telah dipalingkan serta terbebas dari pasangan berlawanan yang disebut suka dan duka, mereka yang tak terkhayalkan mencapai keadaan yang tak binasa itu.
+Bebas dari kesombongan dan kekeliruan, telah menaklukkan cacat keterikatan, teguh dalam diri, dengan keinginan-keinginan yang telah dipalingkan serta terbebas dari pasangan berlawanan yang disebut suka dan duka, mereka yang tidak terkecoh mencapai keadaan yang tak binasa itu.
 
 ### Penjelasan
 
-Keadaan yang tak binasa dicapai oleh mereka yang bebas dari kesombongan dan khayalan, menang atas keterikatan, teguh dalam diri, serta berpaling dari keinginan. Kebebasan dari pasangan berlawanan berupa suka dan duka melengkapi uraian tersebut. Inilah kualifikasi mereka yang memutus keterikatan duniawi dan mencapai tujuan yang diumumkan pada ayat sebelumnya.
+Keadaan yang tak binasa dicapai oleh mereka yang bebas dari kesombongan dan kekeliruan, menang atas keterikatan, teguh dalam diri, serta berpaling dari keinginan. Kebebasan dari pasangan berlawanan berupa suka dan duka melengkapi uraian tersebut. Inilah kualifikasi mereka yang memutus keterikatan duniawi dan mencapai tujuan yang diumumkan pada ayat sebelumnya.
 
 ## 15.6
 
@@ -83,7 +83,7 @@ Bagian kekal dari diri-Ku menjadi diri yang hidup di dunia para makhluk dan mena
 
 ### Penjelasan
 
-Kata *amsha*, “bagian,” menghubungkan diri yang hidup secara erat dengan Krishna sekaligus menimbulkan pertanyaan mengenai bagaimana hubungan itu harus dipahami. Shankara menjelaskan pembagian yang tampak itu melalui kondisi-kondisi pembatas, karena Diri tertinggi tidak berbagian; Ramanuja membaca diri yang hidup sebagai unsur nyata yang bergantung pada realitas Tuhan. Ayat ini kemudian menggambarkan keterlibatan dalam badan melalui pengumpulan daya-daya indrawi dan pikiran dari alam. [3]
+Kata *amsha*, “bagian,” menghubungkan diri yang hidup secara erat dengan Krishna sekaligus menimbulkan pertanyaan mengenai bagaimana hubungan itu harus dipahami. Shankara menjelaskan pembagian yang tampak itu melalui kondisi-kondisi pembatas, karena Diri tertinggi tidak memiliki bagian-bagian; Ramanuja membaca diri yang hidup sebagai unsur nyata dari realitas Tuhan; diri itu bergantung kepada-Nya. Ayat ini kemudian menggambarkan keterlibatan dalam badan melalui pengumpulan daya-daya indrawi dan pikiran dari alam. [3]
 
 ## 15.8
 
@@ -109,11 +109,11 @@ Diri yang hidup mengalami objek-objek melalui pendengaran, penglihatan, perabaan
 
 ### Makna
 
-Orang-orang yang terkhayalkan tidak melihatnya ketika berangkat, menetap, atau mengalami dalam hubungannya dengan sifat-sifat alam. Mereka yang memiliki mata pengetahuan melihatnya.
+Orang-orang yang terkecoh tidak melihatnya ketika berangkat, menetap, atau mengalami dalam hubungannya dengan sifat-sifat alam. Mereka yang memiliki mata pengetahuan melihatnya.
 
 ### Penjelasan
 
-Orang-orang yang terkhayalkan gagal melihat diri ketika meninggalkan badan, menetap di dalamnya, atau mengalami objek-objek melalui sifat-sifat alam. Mereka yang memiliki mata pengetahuan melihatnya dalam keadaan-keadaan tersebut. Pembedaan ini menyangkut pengetahuan tentang diri yang hidup dan aktivitasnya, termasuk kepergiannya saat kematian serta hubungannya dengan pengalaman yang berbadan.
+Orang-orang yang terkecoh gagal melihat diri ketika meninggalkan badan, menetap di dalamnya, atau mengalami objek-objek melalui sifat-sifat alam. Mereka yang memiliki mata pengetahuan melihatnya dalam keadaan-keadaan tersebut. Pembedaan ini menyangkut pengetahuan tentang diri yang hidup dan aktivitasnya, termasuk kepergiannya saat kematian serta hubungannya dengan pengalaman yang berbadan.
 
 ## 15.11
 
@@ -123,7 +123,7 @@ Para yogi yang bersungguh-sungguh melihatnya bersemayam di dalam diri mereka sen
 
 ### Penjelasan
 
-Para yogi yang bersungguh-sungguh melihat diri bersemayam di dalam diri mereka sendiri. Mereka yang dirinya belum siap dan pemahamannya kurang tidak melihatnya, sekalipun mereka berusaha. Oleh karena itu, usaha harus disertai persiapan dan ketajaman pemahaman yang diperlukan bagi pengetahuan diri. Krishna membedakan persepsi yang terwujud dari seorang yogin dengan usaha yang tidak berhasil tanpa persiapan tersebut.
+Para yogi yang bersungguh-sungguh melihat diri bersemayam di dalam diri mereka sendiri. Mereka yang dirinya belum siap dan pemahamannya kurang tidak melihatnya, sekalipun mereka berusaha. Oleh karena itu, usaha harus disertai persiapan dan ketajaman pemahaman yang diperlukan bagi pengetahuan diri. Krishna membedakan persepsi yang dihayati secara langsung oleh seorang yogin dengan usaha yang tidak berhasil tanpa persiapan tersebut.
 
 ## 15.12
 
@@ -159,11 +159,11 @@ Krishna menjadi api pencernaan di dalam badan-badan hidup dan mencerna makanan b
 
 ### Makna
 
-Aku bersemayam di dalam hati setiap orang. Dari-Ku datang ingatan, pengetahuan, dan lenyapnya keduanya. Aku sajalah yang harus diketahui melalui seluruh Weda; Akulah pembuat Wedanta dan pengetahui Weda.
+Aku bersemayam di dalam hati setiap orang. Dari-Ku datang ingatan, pengetahuan, dan lenyapnya keduanya. Aku sajalah yang harus diketahui melalui seluruh Weda; Akulah pembuat Wedanta dan yang mengetahui Weda.
 
 ### Penjelasan
 
-Krishna bersemayam di dalam hati setiap orang dan merupakan sumber ingatan, pengetahuan, serta hilangnya keduanya. Ia juga menyatakan diri-Nya sebagai objek yang harus diketahui melalui setiap Weda, pembuat Wedanta, dan pengetahui Weda. Ayat ini menisbatkan baik daya mengetahui maupun tujuan pengetahuan suci kepada-Nya.
+Krishna bersemayam di dalam hati setiap orang dan merupakan sumber ingatan, pengetahuan, serta hilangnya keduanya. Ia juga menyatakan diri-Nya sebagai objek yang harus diketahui melalui setiap Weda, pembuat Wedanta, dan yang mengetahui Weda. Ayat ini menisbatkan baik daya mengetahui maupun tujuan pengetahuan suci kepada-Nya.
 
 ## 15.16
 
@@ -199,11 +199,11 @@ Krishna mengidentifikasikan diri-Nya sebagai pribadi tertinggi, *Purushottama*, 
 
 ### Makna
 
-Barang siapa mengenal-Ku dengan cara demikian, bebas dari khayalan, sebagai pribadi tertinggi, ia mengetahui keseluruhan dan menyembah-Ku dengan segenap keberadaannya, wahai Bharata.
+Barang siapa mengenal-Ku dengan cara demikian, bebas dari kekeliruan, sebagai pribadi tertinggi, ia mengetahui keseluruhan dan menyembah-Ku dengan segenap keberadaannya, wahai Bharata.
 
 ### Penjelasan
 
-Orang yang tak terkhayalkan yang mengenal Krishna sebagai pribadi tertinggi dikatakan mengetahui keseluruhan dan menyembah-Nya dengan segenap keberadaannya. Pengetahuan tentang keunggulan tertinggi Krishna secara langsung mengarah pada pengabdian yang utuh. Inilah hasil dari memahami hubungan-Nya dengan dunia yang fana, prinsip yang tak fana, dan diri yang hidup.
+Orang yang tidak terkecoh yang mengenal Krishna sebagai pribadi tertinggi dikatakan mengetahui keseluruhan dan menyembah-Nya dengan segenap keberadaannya. Pengetahuan tentang keunggulan tertinggi Krishna secara langsung mengarah pada pengabdian yang utuh. Inilah hasil dari memahami hubungan-Nya dengan dunia yang fana, prinsip yang tak fana, dan diri yang hidup.
 
 ## 15.20
 
@@ -217,9 +217,9 @@ Krishna menyebut hal ini sebagai ajaran yang paling rahasia. Memahaminya menjadi
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 15, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 15, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XV.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XV.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
 
 3. **Shankara dan Ramanuja atas 15.7.** Komentar Sanskerta aslinya menjelaskan kata *amsha* dan hubungan antara diri yang hidup dan yang ilahi dengan cara yang berbeda. [Teks Sanskerta dan komentar atas 15.7](https://www.bhagavadgita.eu/en/?p=5062).
 

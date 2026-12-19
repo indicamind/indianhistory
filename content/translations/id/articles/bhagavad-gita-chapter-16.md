@@ -1,7 +1,7 @@
 ---
-title: 'Bhagavad Gita, Bab 16: watak ilahi dan asura'
+title: 'Bhagavad Gita, Bab 16: watak ilahi dan watak yang merusak'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual setiap ayat mengenai watak, hasrat, perilaku yang merusak, dan daya pembeda.
+  Makna dan penjelasan kontekstual setiap ayat mengenai watak, hasrat, perilaku yang merusak, dan daya pembeda, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 16
 tags:
@@ -14,7 +14,7 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna membedakan sifat-sifat ilahi dari sifat-sifat asura dengan menyatakan bahwa sifat ilahi menuntun pada pembebasan, sedangkan sifat asura menuntun pada keterikatan. Ia menguraikan keyakinan, hasrat, dan perbuatan orang-orang berwatak asura, kejatuhan mereka ke neraka, serta kelahiran kembali mereka secara berulang dalam rahim asura. Bab ini ditutup dengan menyebut hasrat, amarah, dan keserakahan sebagai pintu-pintu neraka serta menetapkan kitab suci sebagai otoritas untuk menentukan apa yang patut dan tidak patut dilakukan.
 
-Setiap **Makna** menyajikan terjemahan bahasa Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
 
 ## 16.1
 
@@ -30,11 +30,11 @@ Sifat-sifat pertama dari bekal ilahi ialah ketidakgentaran, kemurnian watak bati
 
 ### Makna
 
-Tanpa kekerasan, kejujuran, bebas dari amarah, pelepasan, kedamaian, bebas dari pencarian kesalahan yang dengki, welas asih kepada makhluk, ketiadaan keserakahan, kelembutan, rasa malu, dan ketiadaan kegelisahan yang sia-sia—
+Tidak menyakiti, kejujuran, bebas dari amarah, pelepasan, kedamaian, bebas dari sikap mencari-cari kesalahan dengan niat buruk, welas asih kepada makhluk, ketiadaan keserakahan, kelembutan, rasa malu, dan ketiadaan tingkah laku remeh yang tidak tenang—
 
 ### Penjelasan
 
-Sifat-sifat ilahi mencakup tanpa kekerasan, kejujuran, ketiadaan amarah, pelepasan, dan kedamaian. Krishna menambahkan bebas dari pencarian kesalahan yang dengki, welas asih kepada makhluk, ketiadaan keserakahan, kelembutan, rasa malu, dan bebas dari kegelisahan yang sia-sia. Rasa malu di sini adalah penahanan diri terhadap perilaku yang tercela. Daftar ini menggambarkan baik watak maupun perilaku yang termasuk dalam bekal ilahi.
+Sifat-sifat ilahi mencakup tidak menyakiti, kejujuran, ketiadaan amarah, pelepasan, dan kedamaian. Krishna menambahkan bebas dari sikap mencari-cari kesalahan dengan niat buruk, welas asih kepada makhluk, ketiadaan keserakahan, kelembutan, rasa malu, dan bebas dari tingkah laku remeh yang tidak tenang. Rasa malu di sini adalah penahanan diri terhadap perilaku yang tercela. Daftar ini menggambarkan baik watak maupun perilaku yang termasuk dalam bekal ilahi.
 
 ## 16.3
 
@@ -110,17 +110,17 @@ Mereka yang berpegang pada pandangan sebelumnya disebut tersesat dirinya dan kur
 
 ### Makna
 
-Melekat pada hasrat yang tak terpuaskan, dipenuhi kepura-puraan, kesombongan, dan kemabukan, mereka menganut keyakinan keliru melalui khayalan dan bertindak dengan tekad yang tidak murni.
+Melekat pada hasrat yang tak terpuaskan, dipenuhi kepura-puraan, kesombongan, dan kemabukan, mereka menganut keyakinan keliru melalui kekeliruan dan bertindak dengan komitmen yang tidak murni.
 
 ### Penjelasan
 
-Orang-orang asura melekat pada hasrat yang tidak dapat dipuaskan. Kepura-puraan, kesombongan, dan kemabukan menyertainya. Khayalan membuat mereka menggenggam keyakinan keliru dan menjalankan tekad yang tidak murni. Krishna menguraikan baik nafsu mereka maupun keyakinan serta tata cara yang mereka pakai untuk mewujudkannya, melanjutkan uraian tentang ketiadaan kebenaran dan perilaku yang pantas pada diri mereka.
+Orang-orang asura melekat pada hasrat yang tidak dapat dipuaskan. Kepura-puraan, kesombongan, dan kemabukan menyertainya. Kekeliruan membuat mereka menggenggam keyakinan keliru dan menjalankan komitmen yang tidak murni. Krishna menguraikan baik nafsu mereka maupun keyakinan serta tata cara yang mereka pakai untuk mewujudkannya, melanjutkan uraian tentang ketiadaan kebenaran dan perilaku yang pantas pada diri mereka.
 
 ## 16.11
 
 ### Makna
 
-Menyerahkan diri pada kecemasan tak terukur yang berlangsung hingga kematian, menjadikan pemenuhan hasrat sebagai tujuan tertinggi, mereka yakin bahwa hanya inilah segalanya.
+Menyerahkan diri pada kecemasan tak terukur yang berlangsung hingga kematian, menjadikan kenikmatan dari pemuasan hasrat sebagai tujuan tertinggi, mereka yakin bahwa hanya inilah segalanya.
 
 ### Penjelasan
 
@@ -140,11 +140,11 @@ Ratusan pengharapan mengikat mereka bagaikan tali. Mengabdi pada hasrat dan amar
 
 ### Makna
 
-“Hari ini aku memperoleh ini; aku akan mendapatkan keinginan itu. Kekayaan ini milikku, dan lebih banyak lagi akan menjadi milikku kelak.”
+“Hari ini aku memperoleh ini; aku akan memenuhi keinginan itu. Kekayaan ini milikku, dan lebih banyak lagi akan menjadi milikku kelak.”
 
 ### Penjelasan
 
-Ucapan yang dikutip ini mengungkapkan kepemilikan dan rencana perolehan: ini telah diraih, keinginan lain akan didapatkan, dan kekayaan yang ada sekarang akan bertambah. Krishna menyampaikan klaim orang asura itu dalam orang pertama. Bualan-bualan ini menggambarkan banyaknya pengharapan serta pengejaran kekayaan demi kenikmatan yang diuraikan pada ayat sebelumnya.
+Ucapan yang dikutip ini mengungkapkan kepemilikan dan rencana perolehan: ini telah diraih, keinginan lain akan dipenuhi, dan kekayaan yang ada sekarang akan bertambah. Krishna menyampaikan klaim orang asura itu dalam orang pertama. Bualan-bualan ini menggambarkan banyaknya pengharapan serta pengejaran kekayaan demi kenikmatan yang diuraikan pada ayat sebelumnya.
 
 ## 16.14
 
@@ -154,7 +154,7 @@ Ucapan yang dikutip ini mengungkapkan kepemilikan dan rencana perolehan: ini tel
 
 ### Penjelasan
 
-Pembicara membual telah membunuh seorang musuh dan berniat membunuh yang lain. Ia lalu mengaku sebagai penguasa, penikmat, berhasil, berkuasa, dan berbahagia. Membunuh lawan dan mengklaim ketuhanan atau kekuasaan termasuk dalam pernyataan keunggulan yang sama. Krishna mengutip kata-kata ini sebagai ungkapan lebih lanjut dari kesombongan dan ketidaktahuan orang asura.
+Pembicara membual telah membunuh seorang musuh dan berniat membunuh yang lain. Ia lalu mengaku sebagai penguasa, penikmat, berhasil, berkuasa, dan berbahagia. Membunuh lawan dan mengklaim kedudukan sebagai penguasa termasuk dalam pernyataan keunggulan yang sama. Krishna mengutip kata-kata ini sebagai ungkapan lebih lanjut dari kesombongan dan ketidaktahuan orang asura.
 
 ## 16.15
 
@@ -164,17 +164,17 @@ Pembicara membual telah membunuh seorang musuh dan berniat membunuh yang lain. I
 
 ### Penjelasan
 
-Kekayaan dan kelahiran mulia menjadi dasar klaim bahwa tidak ada seorang pun yang setara dengan pembicara. Ia juga membual bahwa ia akan mengadakan kurban suci, memberi, dan bersukacita. Krishna menyebut hal ini ketidaktahuan dan khayalan. Kurban dan pemberian dimasukkan ke dalam bualan tersebut karena keduanya pun dapat dipakai untuk memamerkan kekayaan dan keunggulan.
+Kekayaan dan kelahiran mulia menjadi dasar klaim bahwa tidak ada seorang pun yang setara dengan pembicara. Ia juga membual bahwa ia akan mengadakan kurban suci, memberi, dan bersukacita. Krishna menyebut hal ini ketidaktahuan dan kekeliruan. Kurban dan pemberian dimasukkan ke dalam bualan tersebut karena keduanya pun dapat dipakai untuk memamerkan kekayaan dan keunggulan.
 
 ## 16.16
 
 ### Makna
 
-Bingung oleh banyak pikiran, terjerat dalam jaring khayalan, dan melekat pada kenikmatan hasrat, mereka jatuh ke dalam neraka yang najis.
+Bingung oleh banyak pikiran, terjerat dalam jaring kekeliruan, dan melekat pada kenikmatan hasrat, mereka jatuh ke dalam neraka yang najis.
 
 ### Penjelasan
 
-Bingung oleh banyak pikiran, terperangkap dalam khayalan, dan melekat pada kenikmatan hasrat, orang-orang ini jatuh ke dalam neraka yang najis. Krishna menyatakan neraka sebagai akibat dari kehidupan asura yang baru saja diuraikan. Jaring khayalan, berlipat gandanya hasrat, dan keterikatan pada kenikmatan bermuara pada kejatuhan ini.
+Bingung oleh banyak pikiran, terperangkap dalam kekeliruan, dan melekat pada kenikmatan hasrat, orang-orang ini jatuh ke dalam neraka yang najis. Krishna menyatakan neraka sebagai akibat dari kehidupan asura yang baru saja diuraikan. Jaring kekeliruan, berlipat gandanya hasrat, dan keterikatan pada kenikmatan bermuara pada kejatuhan ini.
 
 ## 16.17
 
@@ -190,11 +190,11 @@ Orang-orang asura mengagungkan diri sendiri, tetap keras kepala, dan mabuk oleh 
 
 ### Makna
 
-Mengandalkan keakuan, kekuatan, keangkuhan, hasrat, dan amarah, orang-orang yang penuh dendam ini membenci-Ku di dalam tubuh mereka sendiri dan di dalam tubuh orang lain.
+Mengandalkan keakuan, kekuatan, keangkuhan, hasrat, dan amarah, orang-orang yang penuh rasa kesal ini membenci-Ku di dalam tubuh mereka sendiri dan di dalam tubuh orang lain.
 
 ### Penjelasan
 
-Dengan mengandalkan keakuan, kekuatan, keangkuhan, hasrat, dan amarah, mereka membenci Krishna yang hadir di dalam tubuh mereka sendiri dan di dalam tubuh orang lain. Oleh karena itu, permusuhan mereka menyasar Tuhan yang bersemayam di dalam batin. Krishna mengidentifikasi kebencian ini, bersama rasa dendam dan kekejaman, sebagai dasar bagi hukuman dan kelahiran asura yang berulang sebagaimana dinyatakan dalam ayat-ayat berikutnya.
+Dengan mengandalkan keakuan, kekuatan, keangkuhan, hasrat, dan amarah, mereka membenci Krishna yang hadir di dalam tubuh mereka sendiri dan di dalam tubuh orang lain. Oleh karena itu, permusuhan mereka menyasar Tuhan yang bersemayam di dalam batin. Krishna mengidentifikasi kebencian ini, bersama rasa kesal dan kekejaman, sebagai dasar bagi hukuman dan kelahiran asura yang berulang sebagaimana dinyatakan dalam ayat-ayat berikutnya.
 
 ## 16.19
 
@@ -214,7 +214,7 @@ Memasuki kelahiran-kelahiran asura, tersesat dari kelahiran ke kelahiran, mereka
 
 ### Penjelasan
 
-Setelah memasuki rahim-rahim asura, mereka tetap tersesat dari kelahiran ke kelahiran. Mereka gagal mencapai Krishna dan turun ke keadaan yang lebih rendah lagi. Ayat ini melanjutkan hukuman yang diumumkan pada ayat sebelumnya: kelahiran asura yang berulang tidak mengakhiri khayalan mereka, melainkan diikuti oleh kemerosotan lebih lanjut dan kegagalan yang terus-menerus untuk mencapai Tuhan.
+Setelah memasuki rahim-rahim asura, mereka tetap tersesat dari kelahiran ke kelahiran. Mereka gagal mencapai Krishna dan turun ke keadaan yang lebih rendah lagi. Ayat ini melanjutkan hukuman yang diumumkan pada ayat sebelumnya: kelahiran asura yang berulang tidak mengakhiri kekeliruan mereka, melainkan diikuti oleh kemerosotan lebih lanjut dan kegagalan yang terus-menerus untuk mencapai Tuhan.
 
 ## 16.21
 
@@ -258,6 +258,6 @@ Kitab suci adalah otoritas untuk menentukan apa yang patut dan tidak patut dilak
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 16, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 16, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVI.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVI.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).

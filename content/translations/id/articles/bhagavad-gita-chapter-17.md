@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 17: keyakinan, disiplin, dan pemberian'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual setiap ayat mengenai keyakinan, makanan, pengorbanan, pertapaan, pemberian, serta Om Tat Sat.
+  Makna dan penjelasan kontekstual setiap ayat mengenai keyakinan, makanan, pengorbanan, pertapaan, pemberian, serta Om Tat Sat, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
 tags:
@@ -14,7 +14,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna bertanya tentang keyakinan orang-orang yang memuja tanpa mengikuti aturan kitab suci. Krishna menguraikan tiga jenis keyakinan dan menggolongkan pemujaan, makanan, pengorbanan, pertapaan, serta pemberian menurut sattva, rajas, dan tamas. Bab ini ditutup dengan Om Tat Sat dan pernyataan bahwa pengorbanan, pemberian, dan pertapaan yang dilakukan tanpa keyakinan adalah asat dan tidak menghasilkan buah di dunia ini maupun di akhirat.
 
-Setiap **Makna** menyajikan terjemahan bahasa Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
 
 ## 17.1
 
@@ -24,7 +24,7 @@ Arjuna berkata: Krishna, orang-orang yang mengesampingkan petunjuk kitab suci na
 
 ### Penjelasan
 
-Arjuna bertanya tentang para pemuja yang memiliki keyakinan tetapi mengabaikan petunjuk kitab suci. Ia ingin mengetahui apakah keteguhan mereka termasuk sattva, rajas, atau tamas. Pertanyaan itu menyusul pernyataan Krishna bahwa kitab suci adalah otoritas bagi perilaku. Pertanyaan ini menanyakan bagaimana ketiga guna menggolongkan praktik keagamaan ketika keyakinan hadir namun pelaksanaan yang ditetapkan tidak ada.
+Arjuna bertanya tentang para pemuja yang memiliki keyakinan tetapi mengabaikan petunjuk kitab suci. Ia ingin mengetahui apakah komitmen mereka termasuk sattva, rajas, atau tamas. Pertanyaan itu menyusul pernyataan Krishna bahwa kitab suci adalah otoritas bagi perilaku. Pertanyaan ini menanyakan bagaimana ketiga guna menggolongkan praktik keagamaan ketika keyakinan hadir namun pelaksanaan yang ditetapkan tidak ada.
 
 ## 17.2
 
@@ -50,11 +50,11 @@ Keyakinan seseorang sesuai dengan susunan batiniah orang tersebut. Di sini *satt
 
 ### Makna
 
-Mereka yang berwatak sattvik memuja para dewa; mereka yang berwatak rajasik memuja yaksha dan rakshasa; yang lain yang berwatak tamasik memuja roh orang mati dan golongan makhluk halus.
+Mereka yang berwatak sattvik memuja para dewa; mereka yang berwatak rajasik memuja yaksha dan rakshasa; yang lain yang berwatak tamasik memuja roh orang mati dan himpunan makhluk.
 
 ### Penjelasan
 
-Orang-orang sattvik memuja para dewa. Orang-orang rajasik memuja yaksha dan rakshasa, sedangkan orang-orang tamasik memuja roh orang mati dan golongan makhluk halus. Krishna mengurutkan jenis-jenis pemujaan ini menurut ketiga guna. Objek yang dipuja merupakan tanda yang dinyatakan bagi bentuk keyakinan yang bersangkutan.
+Orang-orang sattvik memuja para dewa. Orang-orang rajasik memuja yaksha dan rakshasa, sedangkan orang-orang tamasik memuja roh orang mati dan himpunan makhluk. Krishna mengurutkan jenis-jenis pemujaan ini menurut ketiga guna. Objek yang dipuja merupakan tanda yang dinyatakan bagi bentuk keyakinan yang bersangkutan.
 
 ## 17.5
 
@@ -90,11 +90,11 @@ Makanan yang disukai, pengorbanan, pertapaan, dan pemberian masing-masing memili
 
 ### Makna
 
-Makanan yang menambah usia, daya hidup, kekuatan, kesehatan, kebahagiaan, dan kepuasan, serta berair, bergizi, menguatkan, dan menyenangkan, disukai oleh mereka yang berwatak sattvik.
+Makanan yang menambah usia, daya hidup, kekuatan, kesehatan, kebahagiaan, dan kepuasan, serta berair, bergizi, menopang kehidupan, dan menyenangkan, disukai oleh mereka yang berwatak sattvik.
 
 ### Penjelasan
 
-Orang-orang sattvik menyukai makanan yang menambah usia, daya hidup, kekuatan, kesehatan, kebahagiaan, dan kepuasan. Makanan ini berair, bergizi, menguatkan, dan menyenangkan. Krishna menyebutkan sifat sekaligus akibatnya. Wataknya yang menyehatkan dan menguatkan sesuai dengan kemurnian dan kesejahteraan yang dikaitkan dengan sattva dalam uraian tentang tiga guna.
+Orang-orang sattvik menyukai makanan yang menambah usia, daya hidup, kekuatan, kesehatan, kebahagiaan, dan kepuasan. Makanan ini berair, bergizi, menopang kehidupan, dan menyenangkan. Krishna menyebutkan sifat sekaligus akibatnya. Wataknya yang menyehatkan dan menguatkan sesuai dengan kemurnian dan kesejahteraan yang dikaitkan dengan sattva dalam uraian tentang tiga guna.
 
 ## 17.9
 
@@ -150,11 +150,11 @@ Pengorbanan tamasik tidak memiliki tata cara yang ditetapkan, pembagian makanan,
 
 ### Makna
 
-Menghormati para dewa, kaum dwija, guru, dan orang bijaksana; kemurnian, kelurusan hati, brahmacharya, dan tidak menyakiti—semuanya disebut pertapaan jasmani.
+Menghormati para dewa, kaum yang lahir dua kali, guru, dan orang bijaksana; kemurnian, kelurusan hati, brahmacharya, dan tidak menyakiti—semuanya disebut pertapaan jasmani.
 
 ### Penjelasan
 
-Pertapaan jasmani meliputi penghormatan kepada para dewa, kaum dwija, guru, dan orang bijaksana. “Dwija” menandakan golongan Brahmana, Kshatriya, dan Vaishya yang berhak atas inisiasi Weda. Kemurnian, kelurusan hati, *brahmacharya* atau pengendalian seksual, dan tidak menyakiti melengkapi daftar itu. Dengan demikian Krishna mendefinisikan disiplin jasmani melalui pemujaan, penghormatan, kebersihan, dan pengendalian diri, sebelum beralih ke disiplin ucapan dan pikiran.
+Pertapaan jasmani meliputi penghormatan kepada para dewa, kaum yang lahir dua kali, guru, dan orang bijaksana. “Yang lahir dua kali” menandakan golongan Brahmana, Kshatriya, dan Vaishya yang berhak atas inisiasi Weda. Kemurnian, kelurusan hati, *brahmacharya* atau pantang hubungan seksual, dan tidak menyakiti melengkapi daftar itu. Dengan demikian Krishna mendefinisikan disiplin jasmani melalui pemujaan, penghormatan, kebersihan, dan pengendalian diri, sebelum beralih ke disiplin ucapan dan pikiran.
 
 ## 17.15
 
@@ -190,11 +190,11 @@ Ketiga pertapaan tubuh, ucapan, dan pikiran bersifat sattvik apabila orang-orang
 
 ### Makna
 
-Pertapaan yang dijalankan demi pengakuan, kehormatan, dan pemujaan, serta dengan kepura-puraan, dinyatakan di sini sebagai rajasik: ia tidak stabil dan tidak kekal.
+Pertapaan yang dijalankan demi pengakuan, kehormatan, dan penghormatan, serta dengan kepura-puraan, dinyatakan di sini sebagai rajasik: ia tidak stabil dan tidak kekal.
 
 ### Penjelasan
 
-Pertapaan yang dijalankan untuk memperoleh pengakuan, kehormatan, atau pemujaan, atau dilakukan dengan kepura-puraan, adalah rajasik. Krishna menyebutnya tidak stabil dan tidak kekal. Imbalan yang dimaksud ialah penghargaan dari orang lain, berbeda dengan ketiadaan pencarian imbalan dalam pertapaan sattvik. Penggolongan ini bertumpu pada motif-motif tersebut dan pertunjukan yang melaluinya pertapaan itu dilakukan.
+Pertapaan yang dijalankan untuk memperoleh pengakuan, kehormatan, atau penghormatan, atau dilakukan dengan kepura-puraan, adalah rajasik. Krishna menyebutnya tidak stabil dan tidak kekal. Imbalan yang dimaksud ialah penghargaan dari orang lain, berbeda dengan ketiadaan pencarian imbalan dalam pertapaan sattvik. Penggolongan ini bertumpu pada motif-motif tersebut dan pertunjukan yang melaluinya pertapaan itu dilakukan.
 
 ## 17.19
 
@@ -210,7 +210,7 @@ Pertapaan tamasik dilakukan melalui kebebalan yang tersesat, penyiksaan terhadap
 
 ### Makna
 
-Pemberian yang diberikan dengan pikiran “ia patut diberikan,” kepada seseorang yang darinya tidak diharapkan balasan, pada tempat dan waktu yang tepat serta kepada penerima yang layak, dianggap sattvik.
+Pemberian yang diberikan dengan pikiran “ini patut diberikan,” kepada seseorang yang darinya tidak diharapkan balasan, pada tempat dan waktu yang tepat serta kepada penerima yang layak, dianggap sattvik.
 
 ### Penjelasan
 
@@ -298,8 +298,8 @@ Persembahan, pemberian, pertapaan, dan tindakan lain yang dilakukan tanpa keyaki
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 17, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 17, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
 
 3. **Komentar Sanskerta klasik atas 17.23.** Om pembuka, sebutan rangkap tiga, dan hubungannya dengan praktik-praktik Weda diperiksa terhadap ayat Sanskerta dan pembahasan komentarnya. [Bhagavadgita.eu, 17.23](https://www.bhagavadgita.eu/en/?p=5307).

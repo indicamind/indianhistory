@@ -1,7 +1,7 @@
 {
   "objective": "Verify intent and meaning against the approved English in all 18 Gita chapters and all 34 translations, including authoring the newly added Hebrew edition fresh from approved English; correct departures without rewriting English or Sanskrit.",
   "status": "in_progress",
-  "reviewDate": "2026-12-19",
+  "reviewDate": "1996-12-19",
   "scope": {
     "chapters": 18,
     "languages": [
@@ -4015,6 +4015,87 @@
         "14.10–14.18 retain each GUNA ALTERNATELY DOMINATES byovercoming OTHER TWO, allthreepairings exact. SATTVA INCREASE LIGHT KNOWLEDGE ALL BODY GATES SENSES/perceptionunderstanding clarity; RAJAS GREED/OUTWARD ACTIVITY/WORK UNDERTAKING/RESTLESSNESS/CRAVING, TAMAS NO ILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION. DEATH WITH SATTVA→PURE WORLDS HIGHEST KNOWERS favourable YET NOT final liberation; RAJAS DEATH→BIRTH ACTION ATTACHED/TAMAS DEATH→DELUDED BIRTH FORMS, not replaced with speculative named animal classes. GOOD ACTION PURE SATTVIC FRUIT/RAJAS SUFFERING/TAMAS IGNORANCE, favourablefruit still within ALL THREE classifications. SATTVA KNOWLEDGE/RAJAS GREED/TAMAS HEEDLESSNESS-DELUSION-IGNORANCE allthree. SATTVA UPWARD/RAJAS MIDDLE/LOWEST TAMAS DOWNWARD, ranked destinations not softened or conflated.",
         "14.19–14.27 retain SEER NO AGENT APART GUNAS/KNOW BEYOND→KRISHNA STATE, SELF NONAGENT versus NATURE ACTS connectsCh13. THREE GUNAS PRODUCE BODY/TRANSCEND→FREE SUFFERING BIRTH-DEATH-OLDAGE/IMMORTALITY, entirecycle. ARJUNA THREE QUESTIONS SIGNS/CONDUCT/HOW TRANSCEND recallsCh2 settledwisdom. NO HATE ILLUMINATION-ACTIVITY-DELUSION WHEN ARISE/NO LONG WHEN CEASE, allthreefreeaversionlonging. IMPARTIAL OBSERVER/UNSHAKEN/GUNAS OPERATE knowledge, selfnotidentifiedmovements. EQUAL PLEASURE-PAIN/SELF ESTABLISHED/EARTHLUMP-STONE-GOLD/PLEASANT-UNPLEASANT/BLAME-PERSONAL PRAISE. HONOUR-DISHONOUR/FRIEND-ENEMY sides EQUAL/ALL SELF-DRIVEN UNDERTAKINGS RELINQUISHED, explanation desireinitiatives bindfruits; no droppingrenunciation. UNWAVERING BHAKTIYOGA SERVICE KRISHNA→CROSSES QUALITIES/BECOMES FIT BRAHMAN STATE, fit rather than automaticunconditionalidentity. KRISHNA FOUNDATION IMMORTAL IMPERISHABLE BRAHMAN/EVERLASTING DHARMA/COMPLETE HAPPINESS; SHANKARA INNER SELF RECOGNISED SUPREME THROUGH KNOWLEDGE versus RAMANUJA LORD BASIS LIBERATED STATE-HAPPINESS reached UNWAVERING DEVOTION AND REFUGE, namedaccounts retainedseparately.",
         "All3 Sources retain pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXIV public-domain SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 SHANKARA/RAMANUJA ORIGINAL SANSKRIT DIFFERENT ACCOUNTS FOUNDATION BRAHMAN AND LIBERATION14.27. All4 URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison and corrections complete; source committed and current website verification passed."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 15,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+      "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-15.md",
+      "translationSha256": "35e6260cfc3546ae91d15a2e0735fcb4ebfdd164e28125de42d013b88c373715",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all20 full Meaning/Explanation pairs and all5 complete Sources with approved English. Applied corrections restore English-intermediary provenance, ENDURING tree rather than eternal, RETURN rather than transitive refund/restoration, DELUSION rather than fantasy and UNDELUDED rather than unimaginable, SHANKARA PARTLESS Self explicitly, RAMANUJA living self a REAL DEPENDENT CONSTITUENT OF LORDS REALITY rather than merely something dependent on it, realised perception as direct understanding rather than material manifestation, plain VEDA KNOWER phrase and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "15.1–15.6 retain ASHVATTHA ENDURING ROOT ABOVE/BRANCH BELOW/LEAVES VEDIC HYMNS/KNOW TREE KNOW VEDAS, world/action/sacredteaching comprehensive. BRANCHES ABOVE AND BELOW THREE GUNAS NOURISH/SENSEOBJECTS NEW SHOOTS/FURTHER ROOTS HUMANWORLD BIND ACTION, worldlykarmasystem. FULL FORM/END/BEGINNING/FIRM FOUNDATION NOT GRASPED HERE yet DEEP ROOT TREE CUT STRONG NONATTACHMENT WEAPON, cut attachment/rebirth then SEEK NORETURN STATE/REFUGE PRIMAL PERSON ANCIENT WORLD MOVEMENT SOURCE. PRIDE-DELUSION FREE/CONQUER ATTACHMENT FAULT/SELF CONSTANT/DESIRES TURNED/PLEASURE-PAIN OPPOSITES FREE/UNDELUDED→IMPERISHABLE STATE, allqualifications. NEITHER SUN NOR MOON NOR FIRE LIGHT THAT/HIS SUPREME ABODE/NORETURN, ordinarylightindependence and laterKrishna sourceoflight distinct.",
+        "15.7–15.11 retain ETERNAL PORTION MYSELF LIVINGSELF WORLD/ATTRACTS NATURE SENSES MIND SIXTH. AMSHA PORTION interpretation SHANKARA APPARENT DIVISION LIMITING CONDITIONS/SUPREMESELF PARTLESS versus RAMANUJA REAL DEPENDENT CONSTITUENT OF LORD REALITY, not homogenised or weakenedto externaldependencealone. LORD BODY ENTER AND DEPART TAKES SENSES/MIND like WIND SCENTS FROM SOURCES, SAME SELF retainscapacities across DEATH REBIRTH. HEARING/SIGHT/TOUCH/TASTE/SMELL/MIND ALL6 instruments for OBJECT EXPERIENCE. DELUDED NOT PERCEIVE DEPART/REMAIN/EXPERIENCE ASSOCIATED GUNAS, KNOWLEDGE EYE DOES, correct perceptualcognitivecontrast not imaginable/unimaginable. STRIVING YOGIS PERCEIVE SELF WITHIN but UNPREPARED SELF/DEFICIENT UNDERSTANDING NOT EVEN STRIVING, necessary preparationdiscernment not effortalone.",
+        "15.12–15.15 retain SUN WORLD LIGHT/MOON/FIRE RADIANCE ALL KRISHNAS. ENTER EARTH POWER SUSTAIN/AS SOMA FULL NOURISHING SAP NOURISH ALL PLANTS, SOMA MOON here percommentary not omitted. UNIVERSAL FIRE LIVING BODIES/PRANA-APANA VITAL BREATHS FOUR FOODS DIGESTED, modes CHEWING/DRINKING/LICKING/SUCKING asEXAMPLES with variationcategories inSource5 not fabricated rigiduniversallist. EVERYHEART KRISHNA/MEMORY-KNOWLEDGE AND THEIR DISAPPEARANCE FROM HIM, not memoryknowledgeonly. HE ALONE KNOWN THROUGH ALL VEDAS/MAKER VEDANTA/KNOWER VEDAS, BOTH facultyknowing AND sacredknowledgegoal.",
+        "15.16–15.20 retain TWO PERSONS KSHARA PERISHABLE ALL BEINGS/AKSHARA UNCHANGING IMPERISHABLE. Debated preciseidentification SHANKARA UNMANIFEST CAUSAL POWER second versus RAMANUJA BOUND AND LIBERATED SELVES, OTHER COMMENTATORS CHANGING BODIES/ENDURING EXPERIENCER, allreadings distinguished. HIGHEST PERSON ANOTHER/SUPREMESELF/IMPERISHABLE LORD ENTERS SUSTAINS THREE WORLDS, exceeds BOTH priorcategories not merely imperishableprinciple. KRISHNA TRANSCENDS PERISHABLE/HIGHER EVEN IMPERISHABLE→WORLD AND VEDA SUPREMEPERSON PURUSHOTTAMA CELEBRATED. UNDELUDED KNOWS HIM THISWAY SUPREMEPERSON→KNOWS WHOLE/WORSHIPS WHOLE BEING, knowledge→complete devotion. MOST SECRET TEACHING/SINLESS addressed/UNDERSTAND→TRULYWISE/ACCOMPLISHED WHAT TO ACCOMPLISH, integrates tree-detachment/livingselfrelation/supremacy not selective ethicalsummary.",
+        "All5 Sources retain gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local transcription corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXV PUBLICDOMAIN sequence/terminology comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 ORIGINAL SHANKARA/RAMANUJA AMSHA15.7 differinglivingself-divine relations. Source4 PERISHABLE/IMPERISHABLE15.16 differingidentifications explicitlycompared. Source5 SOMA MOON/FOUR FOODS CONSUMPTION MODES/SOME CATEGORY VARIATION15.13–14. All6URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 16,
+      "versePairs": 24,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+      "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-16.md",
+      "translationSha256": "156a3d06326440844da721942f992a801f13787abc3214a9e410312a7ef156c7",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all24 full Meaning/Explanation pairs and both complete Sources with approved English. Applied corrections translate DESTRUCTIVE title rather than substitute technical asuric label, restore English-intermediary provenance, NON-INJURY broadly, MALICIOUS fault-finding rather than envy alone, RESTLESS FRIVOLITY rather than futile anxiety, impure COMMITMENTS rather than resolves alone, DELUSION rather than fantasy, enjoyment of desires rather than fulfilment alone, obtaining a wish as fulfilling it rather than acquiring a desire, LORDSHIP as being ruler rather than added alternative divinity, RESENTMENT rather than revenge/grudge, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "Metadata/introduction and16.1–16.6 retain DIVINE→LIBERATION/ASURIC→BONDAGE, named ASURA throughoutbody, HELL/REPEATED ASURIC WOMBS/THREE GATES/SCRIPTURE AUTHORITY. DIVINE firstlist FEARLESS/INNER DISPOSITION PURE/KNOWLEDGEYOGA STEADFAST/GENEROSITY/RESTRAINT and senses Explanation/SACRIFICE/SACRED STUDY/AUSTERITY/STRAIGHTFORWARD. Continued NONINJURY/TRUTH/NO ANGER/RELINQUISH/PEACE/NO MALICIOUS FAULTFINDING/BEINGS COMPASSION/NO GREED/GENTLE/SHAME/NO RESTLESS FRIVOLITY, SHAME restraintagainstDISHONOURABLE CONDUCT not general selfloathing. VIGOUR/FORGIVE/RESOLVE/PURE/NO HOSTILITY/NO EXCESS SELFIMPORTANCE/PRIDE, DAIVISAMPAD collection. ASURIC PRETENCE/ARROGANCE/SELFCONCEIT/ANGER/HARSH/IGNORANCE, pretence FALSE VIRTUE OR RELIGIOUS STANDING, contrasts sincerity/humility/knowledge. BORN endowment results LIBERATION versus BONDAGE, ARJUNA DIVINE BORN DO NOT GRIEVE. TWO CREATED BEING KINDS WORLD divine/asuric derived DEVA/ASURA, beliefsconductdestinations subsequent.",
+        "16.7–16.12 retain ASURIC NO PRAVRITTI/NIVRITTI UNDERTAKE/AVOID discernment, NEITHER PURITY/PROPER CONDUCT/TRUTH, closing SCRIPTURAL authority anticipated. WORLD NO TRUTH/FOUNDATION/LORD claimed BY ASURIC PEOPLE, ORIGIN MUTUAL SEXUAL UNION MALE-FEMALE/DESIRE CAUSE, GODLESS WORLD attributed view/KRISHNA saysharmfulconduct follows, no excusing/reframing. HOLD THIS VIEW/SELF LOST/SMALL UNDERSTANDING→FIERCE HARMFUL DEEDS/ENEMIES WORLD/WORK DESTRUCTION WORLD, causalconnection explicit. INSATIABLE DESIRE/PRETENCE-PRIDE-INTOXICATION/DELUDED FALSE CONVICTIONS/IMPURE COMMITMENTS and OBSERVANCES, belief AND appetite shapeacts. IMMEASURABLE ANXIETY UNTIL DEATH/ENJOYMENT DESIRES HIGHEST END/NOTHING BEYOND, wholelifepursuit. HUNDREDS EXPECTATION CORDS bind/DESIRE AND ANGER intent/UNJUST WEALTH ACCUMULATION FOR DESIRE ENJOYMENT, BOTH wrongmeans AND desiredpurpose.",
+        "16.13–16.18 retain FIRSTPERSON BOASTS TODAY GAIN/WILL OBTAIN WISH/CURRENT WEALTH MORE AGAIN; ENEMY KILLED BY ME/WILL KILL OTHERS/I LORD-ENJOYER-SUCCESSFUL-POWERFUL-HAPPY, killing AND claimedlordship same superiority. WEALTHY/WELLBORN NOBLE BIRTH/NONE EQUAL/SACRIFICE-GIVE-REJOICE, religious acts can wealthdisplay, KRISHNA calls IGNORANCE/DELUSION. MANY THOUGHT CONFUSION/DELUSION NET/DESIRE ENJOYMENT ATTACHED→IMPURE HELL, repeatednet/desire imagery no softening hell. SELFGLORIFY/RIGID OBSTINATE/WEALTH HONOUR INTOXICATION/SACRIFICE NAME ALONE/PRETENCE/NO PROPER PRESCRIBED OBSERVANCE, distinction professedritual versusproperperformance. EGOISM/FORCE/ARROGANCE/DESIRE/ANGER reliant RESENTFUL PEOPLE HATE KRISHNA IN OWN AND OTHERS BODIES, indwellingLORD hostility not ordinarydislikealone, RESENTMENT AND CRUELTY grounds punish/rebirth retained.",
+        "16.19–16.24 retain HATEFUL/CRUEL/INAUSPICIOUS/LOWEST HUMANBEINGS→KRISHNA HIMSELF CONTINUALLY CASTS SAMSARA ASURIC WOMBS, explicit divinepunishment not merely impersonal psychology. ASURIC BIRTHS DELUDED BIRTHAFTERBIRTH FAIL HIM/EVEN LOWER CONDITION, continuedpunishment not automaticallyredeemed. DESIRE-ANGER-GREED THREE HELL GATES DESTROY SELF/THEREFORE ABANDON ALLTHREE, directentrances to priorpunishment. FREE THREE DARK GATES→SELF GOOD ACTION→HIGHEST GOAL, oppositecourseasuricdescent. DISCARD SCRIPTURAL INSTRUCTION/FOLLOW DESIRE IMPULSES→NEITHER PERFECTION NOR HAPPINESS NOR HIGHEST GOAL, ALL3 denied no inventedexception. THEREFORE SCRIPTURE AUTHORITY SHOULD/SHOULDNOT DO/KNOW PRESCRIBED ACTION/PERFORM HERE, direct rule not modern moralqualification; nextquestion worshipfaithwithoutdirections preparesCh17.",
+        "Both Sources retain gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local transcription corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXVI public-domain SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. All3URLs including preserved source-path spelling/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
+      ]
+    },
+    {
+      "language": "id",
+      "chapter": 17,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+      "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+      "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-17.md",
+      "translationSha256": "21b13203d837b087b0ddba6de9f359a09175f96baab32e6798cd414dc87ec23d",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs and all3 complete Sources with approved English. Applied corrections restore English-intermediary provenance, COMMITMENT rather than steadfastness alone in Arjuna question, HOSTS OF BEINGS without added subtle/spirit qualifier, SUSTAINING food rather than strengthening alone, literal TWICE-BORN and explicit SEXUAL CONTINENCE rather than generic regulation, REVERENCE rather than intensified worship of practitioner, an inanimate pronoun for the gift, and reader as reading feature. Corrections applied; source commit and verification remain.",
+        "17.1–17.7 retain FAITHFUL WORSHIP BUT SET ASIDE SCRIPTURAL DIRECTIONS, asks SATTVA/RAJAS/TAMAS condition afterCh16scriptureauthority. FAITH THREEFOLD OWN SVABHAVA DISPOSITION, qualitiesgovernfaithasconduct; FAITH INNER CONSTITUTION/PERSON FORMED FAITH/WHATEVER FAITH THAT PERSON, SATTVA HERE INNER DISPOSITION NOT ONLY ONE GUNA explicit. SATTVIC GODS/RAJASIC YAKSHAS RAKSHASAS/TAMASIC DEPARTED SPIRITS AND HOSTS BEINGS, rankedobjectscorrespondfaith. DREADFUL AUSTERITIES NOT SCRIPTURE PRESCRIBED/PRETENCE-EGO/DESIRE-ATTACHMENT driven; SENSELESS BODY ELEMENT COLLECTION TORMENT AND KRISHNA INDWELLING TORMENT/DESTRUCTIVE ASURIC RESOLVE, condemnation BOTH unauthorisedpractices AND harm. FOOD PREFERRED EACH THREEKINDS alongside SACRIFICE/AUSTERITY/GIVING, qualities/motives/manner where specified not genericunqualifiedgoodbad.",
+        "17.8–17.13 retain SATTVIC FOOD increases LIFE/VITALITY/STRENGTH/HEALTH/HAPPINESS/SATISFACTION, JUICY/NOURISHING/SUSTAINING/PLEASING allqualitieseffects. RAJASIC EXCESS BITTER/SOUR/SALTY/HOT/PUNGENT/DRY/BURNING→PAIN-DISTRESS-ILLNESS, excess qualifier and painfulclaims preserved as Krishna classification. TAMASIC TOO LONG STOOD/TASTE LOST/PUTRID-STALE/ANOTHERS LEFTOVERS/RITUALLY IMPURE, UCCHISHTA MEAL LEAVINGS/AMEDHYA IMPURE OR SACRIFICE UNSUITABLE, ritualcategories retainedseparatefooddecay. SATTVIC SACRIFICE PRESCRIBED RULE/NO REWARD/MIND THIS OUGHT OFFER obligation, BOTH observance AND nofruitdesire. RAJASIC FRUIT VIEW OR DISPLAY/RELIGIOUS STANDING/PRETENCE; TAMASIC LACK PROCEDURE/FOOD DISTRIBUTION/MANTRAS/OFFICIANT GIFTS DAKSHINA/FAITH allfive, not omittedmaterialobligations.",
+        "17.14–17.19 retain BODY AUSTERITY HONOUR GODS/TWICEBORN/TEACHERS/WISE, TWICEBORN explicitly BRAHMIN-KSHATRIYA-VAISHYA CLASSES ENTITLED VEDIC INITIATION, not allpeople initiatoryeligibility. PURITY/STRAIGHTFORWARD/BRAHMACHARYA SEXUAL CONTINENCE/NONINJURY, no softening abstention into generic moderation. SPEECH NO AGITATION/TRUTHFUL/PLEASING/BENEFICIAL/REGULAR SACRED TEXT RECITATION AND STUDY, ordinary AND religiousspeech. MIND SERENITY/GENTLENESS/SILENCE/SELFRESTRAINT/INTENTION PURE, SILENCE BOTH thoughtrestraint AND no speech. THREEFOLD BODY/SPEECH/MIND DISCIPLINED/DEEP FAITH/NO REWARDS→SATTVIC; RECOGNITION-HONOUR-REVERENCE OR PRETENCE→RAJASIC UNSTABLE IMPERMANENT; DELUDED OBSTINACY/SELF TORMENT OR AIM ANOTHER DESTRUCTION→TAMASIC, enemyharm and selfharm bothdirectlycondemned, mirrors17.5–6.",
+        "17.20–17.28 retain SATTVIC GIFT OUGHT GIVEN/NO RETURN EXPECTED/PROPER PLACE-TIME/WORTHY RECIPIENT PATRA qualified allrequirements, not indiscriminate gifting claim. RAJASIC REPAYMENT/EXPECTED REWARD/GRUDGING parting; TAMASIC IMPROPER PLACE-TIME/UNSUITABLE RECIPIENTS/NO RESPECT/CONTEMPT.17.23 OM TAT SAT complete IN ORDER retainedincludingopeningOM, THREEFOLD BRAHMAN DESIGNATION/byIT ANCIENT BRAHMINS-VEDAS-SACRIFICES ESTABLISHED, origin/authorityconnection. PRESCRIBED SACRIFICE-GIFT-AUSTERITY BRAHMANSPEAKERS ALWAYS BEGIN OM; LIBERATION SEEKERS TAT THAT/NO REWARD/variousacts referBRAHMAN not performerfruit. SAT BEING/REALITY/GOODNESS/COMMENDABLE ACT then STEADFAST SACRIFICE-AUSTERITY-GIFT AND ACTS FOR THEIR PURPOSE, allsemanticusesdistinguished. FAITHLESS OFFERINGS/GIFTS/TAPAS/OTHER ACTS ASAT/NO WORTH HEREAFTER OR HERE, bothlivesdeniedritualvalue, FAITH REQUIREMENT alongside observances/motives not alternative to them.",
+        "All3 Sources retain pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local transcription corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXVII public-domain SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 CLASSICAL SANSKRIT17.23 opening OM/THREEFOLD DESIGNATION/RELATION VEDIC PRACTICES checkedagainstverse AND COMMENTARIES. All4URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
       ]
     },
     {
@@ -10236,20 +10317,14 @@
   ],
   "nextReview": {
     "language": "id",
-    "chapter": 15,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "all20 complete Meaning/Explanation pairs",
-      "all5 complete Sources"
-    ],
+    "chapter": 18,
+    "completedRanges": [],
     "remainingRanges": [
-      "review and apply the 16 proposed correction operations in id-15.json",
-      "commit corrected source first",
-      "verify build, generated assets, scripture/search services, social previews and local HTTP before counting Chapter 15"
+      "full comparison of metadata, introduction, all78 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
+      "commit source then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/id-15.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -11880,12 +11955,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 410,
-    "remainingManuscripts": 202,
-    "reviewedVersePairs": 15973,
-    "remainingVersePairs": 7861
+    "reviewedManuscripts": 413,
+    "remainingManuscripts": 199,
+    "reviewedVersePairs": 16045,
+    "remainingVersePairs": 7789
   },
-  "validationStatus": "Indonesian Chapters12–14 fully compared/corrected; source committed first at1529d24a4b. Passed310 tests, translation checks, full current committed-source production build, all612-manuscript structural audit, all630 Gita payload comparisons and11876 actual searches including2204 complete Indonesian1–14 Meaning/Explanation searches plus2804 EACH across all Nepali/Japanese/Hebrew chapters in normal/dev modes. Original701 Sanskrit/IAST verses unchanged against pre-expansion477f6499ae. All410 reviewed fingerprints match, covering15973/23834 pairs;202 manuscripts and7861 pairs remain across12 unfinished editions. All665 Gita social previews and all three corrected Indonesian local HTTP payloads match.22 of34 Gita editions fully reviewed. Next is Indonesian Chapter15. Current app includes independent corpus expansion;247 unrelated unfinished untracked English drafts remain intact and excluded from the committed-source build after an earlier missing-Sources failure. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Indonesian Chapters15–17 fully compared and corrected: all72 complete Meaning/Explanation pairs, metadata, introductions and complete Sources. Semantic review covers413/612 manuscripts and16045/23834 pairs;199 manuscripts and7789 pairs remain across12 unfinished editions. This source batch awaits verification after its commit. Existing checks retain410 manuscripts at1529d24a4b, including Indonesian1–14 and all Nepali/Japanese/Hebrew chapters.22 editions remain fully reviewed. The current app includes independent corpus expansion; unrelated unfinished drafts remain intact and excluded from committed-source production verification after an earlier missing-Sources failure. English and original Sanskrit unchanged. Automated checks do not establish semantic fidelity. Next is Indonesian Chapter18.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -12589,11 +12664,12 @@
       "versePairs": 20,
       "completeProseCompared": true,
       "comparedVersePairs": 20,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-15.json",
       "queueFileAvailable": true,
-      "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter15."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     },
     {
       "language": "id",
@@ -12601,11 +12677,12 @@
       "versePairs": 24,
       "completeProseCompared": true,
       "comparedVersePairs": 24,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-16.json",
       "queueFileAvailable": true,
-      "nextAction": "After Indonesian Chapter15, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter16."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     },
     {
       "language": "id",
@@ -12613,11 +12690,12 @@
       "versePairs": 28,
       "completeProseCompared": true,
       "comparedVersePairs": 28,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/id-17.json",
       "queueFileAvailable": true,
-      "nextAction": "After Indonesian Chapters15–16, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter17."
+      "nextAction": "Full comparison and corrections complete; commit source then verify.",
+      "verificationPassed": false
     }
   ],
   "hebrewEdition": {

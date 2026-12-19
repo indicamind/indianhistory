@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Bab 4: pengetahuan yang mengubah tindakan'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual atas seluruh 42 ayat tentang
-  perwujudan ilahi, persembahan, dan pengetahuan yang membebaskan.
+  Makna dan penjelasan kontekstual atas seluruh 42 ayat tentang
+  perwujudan ilahi, persembahan, dan pengetahuan yang membebaskan,
+  diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
 tags:
@@ -15,13 +16,13 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna menguraikan pewarisan yoga sejak zaman purba dan perwujudannya sendiri yang berulang kali untuk melindungi orang baik, membinasakan pelaku kejahatan, dan menegakkan dharma. Ia menjelaskan tindakan dan ketidaktindakan, berbagai bentuk kurban, serta pengetahuan yang membakar habis karma. Arjuna diperintahkan untuk memperoleh pengetahuan dari mereka yang telah melihat kebenaran dan memotong keraguannya.
 
-Setiap **Makna** menerjemahkan teks Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan argumen ayat tersebut. Tafsir tradisional dari penafsir yang disebut namanya dibedakan apabila terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan argumen ayat tersebut. Tafsir tradisional dari penafsir yang disebut namanya dibedakan apabila terdapat perbedaan pandangan. [1–3]
 
 ## 4.1
 
 ### Makna
 
-Sang Penguasa berkata: Aku mengajarkan yoga yang kekal ini kepada Vivasvan; Vivasvan mengajarkannya kepada Manu, dan Manu menyampaikannya kepada Ikshvaku.
+Sang Penguasa berkata: Aku mengajarkan yoga yang terus bertahan ini kepada Vivasvan; Vivasvan mengajarkannya kepada Manu, dan Manu menyampaikannya kepada Ikshvaku.
 
 ### Penjelasan
 
@@ -31,7 +32,7 @@ Krishna mengatakan bahwa ia mengajarkan yoga yang tak termusnahkan ini kepada Vi
 
 ### Makna
 
-Diterima secara turun-temurun dengan cara ini, para resi kerajaan mengetahui yoga ini. Dalam perjalanan waktu yang panjang, yoga itu lenyap di dunia ini, wahai pembakar musuh.
+Diterima secara turun-temurun dengan cara ini, para raja yang juga resi mengetahui yoga ini. Dalam perjalanan waktu yang panjang, yoga itu lenyap di dunia ini, wahai pembakar musuh.
 
 ### Penjelasan
 
@@ -65,13 +66,13 @@ Sang Penguasa berkata: Banyak kelahiranku dan kelahiranmu telah berlalu, Arjuna.
 
 ### Penjelasan
 
-Krishna menjawab dalam kerangka ajaran bab ini tentang kelahiran yang berulang, sembari menunjukkan ketimpangan dalam pengetahuan. Baik pembicara maupun pendengar memiliki sejarah yang melampaui kehidupan sekarang, tetapi Krishna mengingat seluruh sejarah itu secara utuh. Jawaban ini mulai membedakan perwujudan ilahi dari keberadaan berbadan yang biasa. Ayat berikutnya menjelaskan bagaimana Krishna dapat berbicara tentang kelahiran sekaligus menyatakan dirinya tak terlahirkan dan kekal.
+Krishna menjawab dalam kerangka ajaran bab ini tentang kelahiran yang berulang, sembari menunjukkan ketimpangan dalam pengetahuan. Baik pembicara maupun pendengar memiliki sejarah yang melampaui kehidupan sekarang, tetapi Krishna mengingat seluruh sejarah itu secara utuh. Jawaban ini mulai membedakan perwujudan ilahi dari keberadaan berbadan yang biasa. Ayat berikutnya menjelaskan bagaimana Krishna dapat berbicara tentang kelahiran sekaligus menyatakan dirinya tak terlahirkan dan tak dapat binasa.
 
 ## 4.6
 
 ### Makna
 
-Meskipun tak terlahirkan, berhakikat kekal, dan Penguasa segala makhluk, aku mewujudkan diri melalui dayaku sendiri, dengan menguasai kodratku sendiri.
+Meskipun tak terlahirkan, berhakikat tak dapat binasa, dan Penguasa segala makhluk, aku mewujudkan diri melalui dayaku sendiri, dengan menguasai kodratku sendiri.
 
 ### Penjelasan
 
@@ -85,7 +86,7 @@ Kapan pun dharma merosot dan adharma bangkit, wahai keturunan Bharata, saat itul
 
 ### Penjelasan
 
-Krishna menyatakan bahwa ia memunculkan dirinya sendiri setiap kali dharma merosot dan adharma bangkit. Perwujudannya menanggapi kemerosotan kebenaran dan tatanan yang telah ditetapkan. Pernyataan ini menjelaskan kapan perwujudan ilahi yang digambarkan dalam 4.6 terjadi.
+Krishna menyatakan bahwa ia memunculkan dirinya sendiri setiap kali dharma merosot dan adharma bangkit. Perwujudannya menanggapi kemerosotan kebenaran moral dan tatanan yang telah ditetapkan. Pernyataan ini menjelaskan kapan perwujudan ilahi yang digambarkan dalam 4.6 terjadi.
 
 ## 4.8
 
@@ -121,11 +122,11 @@ Ajaran ini memadukan pemahaman, penyucian, dan bakti. Keterikatan, rasa takut, d
 
 ### Makna
 
-Dengan cara apa pun orang mendekatiku, aku membalas mereka sesuai dengan itu. Dalam segala hal, wahai Partha, manusia mengikuti jalanku.
+Dengan cara apa pun orang mendekatiku, aku menanggapi mereka sesuai dengan itu. Dalam segala hal, wahai Partha, manusia mengikuti jalanku.
 
 ### Penjelasan
 
-Krishna membalas manusia sesuai dengan cara mereka mendekatinya. Ia juga menyatakan bahwa manusia mengikuti jalannya dalam segala hal. Pendekatan yang berbeda memperoleh hasil yang sepadan; ayat berikutnya mengidentifikasi keberhasilan cepat dalam tindakan sebagai salah satu tujuan tersebut.
+Krishna menanggapi manusia sesuai dengan cara mereka mendekatinya. Ia juga menyatakan bahwa manusia mengikuti jalannya dalam segala hal. Pendekatan yang berbeda memperoleh hasil yang sepadan; ayat berikutnya mengidentifikasi keberhasilan cepat dalam tindakan sebagai salah satu tujuan tersebut.
 
 ## 4.12
 
@@ -141,11 +142,11 @@ Orang-orang yang menginginkan keberhasilan dalam tindakan memuja para dewa karen
 
 ### Makna
 
-Tatanan empat varna diciptakan olehku menurut pembagian kualitas dan tindakan. Meskipun penciptanya, ketahuilah aku sebagai yang bukan pelaku yang tak berubah.
+Tatanan empat varna diciptakan olehku menurut pembagian kualitas dan tindakan. Meskipun aku penciptanya, ketahuilah bahwa aku tak berubah dan bukan pelaku.
 
 ### Penjelasan
 
-Ayat ini menisbatkan tatanan sosial empat golongan kepada Krishna dan menyebutkan *guṇa* dan *karma*, kualitas dan tindakan, sebagai prinsip pembedanya. Bab 18 kelak menguraikan keempat golongan beserta kewajibannya. Di sini pernyataan itu juga melayani argumen tentang keagenan: Krishna mengklaim peran pencipta sementara tetap tak berubah dan tak terikat oleh tindakan. Penataan sosial dan persoalan ketidakterlibatan ilahi sebagai pelaku bertemu dalam satu kalimat.
+Ayat ini menisbatkan tatanan sosial empat golongan kepada Krishna dan menyebutkan *guṇa* dan *karma*, kualitas dan tindakan, sebagai prinsip pembedanya. Bab 18 kelak menguraikan keempat golongan beserta kewajibannya. Di sini pernyataan itu juga melayani argumen tentang siapa yang bertindak: Krishna mengklaim peran pencipta sementara tetap tak berubah dan tak terikat oleh tindakan. Penataan sosial dan persoalan ketidakterlibatan ilahi sebagai pelaku bertemu dalam satu kalimat.
 
 ## 4.14
 
@@ -195,7 +196,7 @@ Orang yang melihat ketidaktindakan dalam tindakan dan tindakan dalam ketidaktind
 
 ### Penjelasan
 
-Orang bijak melihat ketidaktindakan di dalam tindakan dan tindakan di dalam ketidaktindakan. Pembedaan itu menyangkut watak sejati keagenan, bukan sekadar ada atau tidaknya gerak tubuh. Ayat-ayat berikut menggambarkan orang yang mengetahui, yang terus bertindak sambil terbebas dari keinginan, keterikatan, dan akibat tindakan yang mengikat.
+Orang bijak melihat ketidaktindakan di dalam tindakan dan tindakan di dalam ketidaktindakan. Pembedaan itu menyangkut hakikat menjadi pelaku tindakan, bukan sekadar ada atau tidaknya gerak tubuh. Ayat-ayat berikut menggambarkan orang yang mengetahui, yang terus bertindak sambil terbebas dari keinginan, keterikatan, dan akibat tindakan yang mengikat.
 
 ## 4.19
 
@@ -311,7 +312,7 @@ Nama tradisional *prāṇa* dan *apāna* menandai gerak-gerak vital yang digunak
 
 ### Makna
 
-Yang lain, berdisiplin dalam makanan, mempersembahkan napas-napas kehidupan ke dalam napas-napas kehidupan. Semua ini memahami kurban dan segala noda mereka terkikis habis melalui kurban.
+Yang lain, berdisiplin dalam makanan, mempersembahkan napas-napas kehidupan ke dalam napas-napas kehidupan. Semua ini memahami kurban dan noda-noda mereka terkikis habis melalui kurban.
 
 ### Penjelasan
 
@@ -365,7 +366,7 @@ Dengan mengetahui ini, engkau tidak akan jatuh lagi ke dalam kebingungan seperti
 
 ### Penjelasan
 
-Pengetahuan yang diterima dari para guru menyingkirkan khayalan yang menimpa Arjuna. Melalui pengetahuan itu ia akan melihat semua makhluk di dalam diri dan kemudian di dalam Krishna. Krishna menjanjikan penglihatan atas hubungan antara makhluk, diri, dan dirinya sendiri, bersama kebebasan dari kebingungan yang berulang.
+Pengetahuan yang diterima dari para guru menyingkirkan kebingungan yang menimpa Arjuna. Melalui pengetahuan itu ia akan melihat semua makhluk di dalam diri dan kemudian di dalam Krishna. Krishna menjanjikan penglihatan atas hubungan antara makhluk, diri, dan dirinya sendiri, bersama kebebasan dari kebingungan yang berulang.
 
 ## 4.36
 
@@ -385,7 +386,7 @@ Sebagaimana api yang menyala mengubah bahan bakar menjadi abu, Arjuna, demikian 
 
 ### Penjelasan
 
-Citra api kembali dari 4.19 dengan daya transformatifnya yang dinyatakan secara tegas. Bahan bakar berhenti berfungsi sebagai bahan bakar setelah habis terbakar; demikian pula, pengetahuan menghancurkan daya ikat yang dinisbatkan kepada tindakan dalam argumen ini. Ayat ini menyangkut realisasi yang dikembangkan sepanjang bab, termasuk pelepasan kepemilikan egois. Bahasanya menjelaskan mengapa Krishna memberi pengetahuan tempat yang begitu sentral di antara berbagai bentuk kurban.
+Citra api kembali dari 4.19 dengan daya transformatifnya yang dinyatakan secara tegas. Bahan bakar berhenti berfungsi sebagai bahan bakar setelah habis terbakar; demikian pula, pengetahuan menghancurkan daya ikat yang dinisbatkan kepada tindakan dalam argumen ini. Ayat ini menyangkut realisasi yang dikembangkan sepanjang bab, termasuk pelepasan klaim kepemilikan yang berpusat pada ego. Bahasanya menjelaskan mengapa Krishna memberi pengetahuan tempat yang begitu sentral di antara berbagai bentuk kurban.
 
 ## 4.38
 
@@ -411,11 +412,11 @@ Keyakinan, pengabdian, dan pengendalian indra merupakan syarat untuk memperoleh 
 
 ### Makna
 
-Orang bodoh yang tidak memiliki keyakinan dan penuh keraguan akan binasa. Bagi orang yang penuh keraguan seperti itu tidak ada dunia ini maupun dunia berikutnya, dan tidak ada kebahagiaan.
+Orang yang tidak berpengetahuan, tidak memiliki keyakinan, dan penuh keraguan akan binasa. Bagi orang yang penuh keraguan seperti itu tidak ada dunia ini maupun dunia berikutnya, dan tidak ada kebahagiaan.
 
 ### Penjelasan
 
-Orang bodoh, tak berkeyakinan, dan peragu akan binasa. Krishna meniadakan kebahagiaan, dunia ini, dan dunia berikutnya bagi orang tersebut. Peringatan ini kontras dengan janji pengetahuan dan kedamaian yang diberikan kepada orang yang berkeyakinan dalam 4.39.
+Orang yang tidak berpengetahuan, tidak berkeyakinan, dan penuh keraguan akan binasa. Krishna meniadakan kebahagiaan, dunia ini, dan dunia berikutnya bagi orang tersebut. Peringatan ini kontras dengan janji pengetahuan dan kedamaian yang diberikan kepada orang yang berkeyakinan dalam 4.39.
 
 ## 4.41
 
@@ -431,7 +432,7 @@ Tindakan tidak mengikat orang yang telah melepaskannya melalui yoga, memotong ke
 
 ### Makna
 
-Oleh karena itu tebaslah, dengan pedang pengetahuan, keraguan di dalam hatimu yang timbul dari ketidaktahuan ini. Berdirilah dalam yoga dan bangkitlah, wahai keturunan Bharata.
+Oleh karena itu, tebaslah dengan pedang pengetahuan keraguan ini yang ada di dalam hatimu dan timbul dari ketidaktahuan. Berdirilah dalam yoga dan bangkitlah, wahai keturunan Bharata.
 
 ### Penjelasan
 
@@ -439,8 +440,8 @@ Krishna memerintahkan Arjuna untuk memotong keraguan yang lahir dari ketidaktahu
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 4, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan transliterasi IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan modern dan komentar dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 4, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan transliterasi IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan modern dan komentar dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IV.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di atas merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IV.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di atas merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
 
 3. **Shankara dan Ramanuja, komentar Sanskerta atas Bhagavad Gita 4.6.** Uraian mereka membedakan perwujudan ilahi dari kelahiran biasa yang dikondisikan oleh karma, namun berbeda pendapat mengenai hakikatnya yang tepat. Perbandingan dalam 4.6 didasarkan pada komentar Sanskerta mereka, bukan reproduksi komentar modern. [Komentar tradisional](https://www.bhagavadgita.eu/en/?p=3033).

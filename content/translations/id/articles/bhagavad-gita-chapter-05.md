@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bab 5: pelepasan di dalam tindakan'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual atas seluruh 29 ayat tentang pelepasan,
-  pandangan yang setara, dan kebebasan batin.
+  Makna dan penjelasan kontekstual atas seluruh 29 ayat tentang pelepasan,
+  pandangan yang setara, dan kebebasan batin, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 5
 tags:
@@ -13,9 +13,9 @@ textSourceHash: be91a622f3603e49e937763a545a66c30e327139597c525b33c0ffd7692f5296
 sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 ---
 
-Arjuna bertanya apakah pelepasan atau yoga tindakan yang lebih baik. Krishna memuji keduanya tetapi menyebut karma-yoga lebih unggul, lalu menjelaskan pelepasan, keadaan bukan sebagai pelaku, dan kebebasan dari buah tindakan. Bab ini menguraikan pandangan yang setara, penolakan atas kesenangan dalam kenikmatan indrawi, dan pembebasan di dalam Brahman. Bab ini berakhir dengan Krishna menyatakan dirinya sebagai penikmat kurban dan pertapaan, Tuhan seluruh dunia, dan sahabat semua makhluk.
+Arjuna bertanya apakah pelepasan atau yoga tindakan yang lebih baik. Krishna memuji keduanya tetapi menyebut karma-yoga lebih unggul, lalu menjelaskan pelepasan, keadaan bukan sebagai pelaku, dan kebebasan dari buah tindakan. Bab ini menguraikan pandangan yang setara, penolakan atas kesenangan dalam kenikmatan indrawi, dan pembebasan di dalam Brahman. Bab ini berakhir dengan Krishna menyatakan dirinya sebagai penikmat kurban dan pertapaan, Tuhan semua dunia, dan sahabat semua makhluk.
 
-Setiap **Makna** menyajikan terjemahan teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
 
 ## 5.1
 
@@ -41,7 +41,7 @@ Krishna mengakui tujuan pembebasan dari kedua orientasi tersebut sambil memberi 
 
 ### Makna
 
-Kenalilah sebagai seorang pelepas yang terus-menerus orang yang tidak membenci dan tidak pula mendambakan. Bebas dari tarikan yang berlawanan, orang itu mudah terlepas dari ikatan, wahai yang berlengan perkasa.
+Kenalilah orang yang tidak membenci dan tidak pula mendambakan sebagai orang yang senantiasa menjalani pelepasan. Bebas dari tarikan yang berlawanan, orang itu mudah terlepas dari ikatan, wahai yang berlengan perkasa.
 
 ### Penjelasan
 
@@ -91,21 +91,21 @@ Seorang yogin disucikan, mengendalikan diri, dan menguasai indra-indranya. Ayat 
 
 ### Makna
 
-Seorang pengetahui realitas yang berdisiplin harus memahami: aku sama sekali tidak melakukan apa pun, bahkan ketika melihat, mendengar, menyentuh, mencium, makan, berjalan, tidur, dan bernapas.
+Orang yang berdisiplin dan mengetahui realitas harus memahami: aku sama sekali tidak melakukan apa pun, bahkan ketika melihat, mendengar, menyentuh, mencium, makan, berjalan, tidur, dan bernapas.
 
 ### Penjelasan
 
-Sang pengetahui memahami “aku sama sekali tidak melakukan apa pun” sementara aktivitas tubuh yang disebutkan itu terus berlangsung. Melihat, mendengar, makan, berjalan, tidur, dan bernapas tidak menjadikan diri sebagai pelakunya. Kalimat ini berlanjut pada 5.9 dengan penjelasan bahwa indra-indra bekerja di antara objek-objeknya.
+Orang yang mengetahui memahami “aku sama sekali tidak melakukan apa pun” sementara aktivitas tubuh yang disebutkan itu terus berlangsung. Melihat, mendengar, makan, berjalan, tidur, dan bernapas tidak menjadikan diri sebagai pelakunya. Kalimat ini berlanjut pada 5.9 dengan penjelasan bahwa indra-indra bekerja di antara objek-objeknya.
 
 ## 5.9
 
 ### Makna
 
-Bahkan ketika berbicara, melepaskan, mengambil, membuka dan menutup mata, sang pengetahui memahami bahwa indra-indra sedang bekerja di antara objek-objeknya.
+Bahkan ketika berbicara, melepaskan, mengambil, membuka dan menutup mata, orang yang mengetahui memahami bahwa indra-indra sedang bekerja di antara objek-objeknya.
 
 ### Penjelasan
 
-Berbicara, buang air, menggenggam, serta membuka atau menutup mata melengkapi daftar yang dimulai pada 5.8. Sang pengetahui memahami fungsi-fungsi ini sebagai bekerjanya indra-indra di antara objek-objeknya. Pernyataan ini menyangkut keadaan bukan sebagai pelaku pada diri selama aktivitas tubuh terus berlangsung.
+Berbicara, buang air, menggenggam, serta membuka atau menutup mata melengkapi daftar yang dimulai pada 5.8. Orang yang mengetahui memahami fungsi-fungsi ini sebagai bekerjanya indra-indra di antara objek-objeknya. Pernyataan ini menyangkut keadaan bukan sebagai pelaku pada diri selama aktivitas tubuh terus berlangsung.
 
 ## 5.10
 
@@ -151,11 +151,11 @@ Kota bersembilan gerbang adalah tubuh: dua mata, dua telinga, dua lubang hidung,
 
 ### Makna
 
-Sang tuan tidak menciptakan keagenan maupun tindakan-tindakan dunia, tidak pula penyatuan tindakan dengan buahnya. Sebaliknya, kodrat seseorang yang terkondisilah yang bekerja.
+Sang tuan tidak menciptakan keadaan sebagai pelaku tindakan maupun tindakan-tindakan dunia, tidak pula penyatuan tindakan dengan buahnya. Sebaliknya, kodrat seseorang yang terkondisilah yang bekerja.
 
 ### Penjelasan
 
-*Prabhu* berarti tuan atau penguasa. Ayat ini menyangkal bahwa tuan tersebut menciptakan keagenan, tindakan, atau hubungan antara tindakan dan buahnya. *Svabhāva*, kodrat, itulah yang bekerja. Pembedaan ini menisbatkan penghasilan tindakan kepada kodrat, bukan kepada diri yang berdaulat.
+*Prabhu* berarti tuan atau penguasa. Ayat ini menyangkal bahwa tuan tersebut menciptakan keadaan sebagai pelaku, tindakan, atau hubungan antara tindakan dan buahnya. *Svabhāva*, kodrat, itulah yang bekerja. Pembedaan ini menisbatkan penghasilan tindakan kepada kodrat, bukan kepada diri yang berdaulat.
 
 ## 5.15
 
@@ -221,11 +221,11 @@ Pandangan yang setara dari ayat-ayat sebelumnya kini tampak dalam tanggapan sese
 
 ### Makna
 
-Tidak terikat pada persentuhan luar, seseorang menemukan kebahagiaan di dalam diri. Dengan diri yang terhubung kepada Brahman melalui yoga, orang itu mengalami kebahagiaan yang abadi.
+Tidak terikat pada persentuhan luar, seseorang menemukan kebahagiaan di dalam diri. Dengan diri yang terhubung kepada Brahman melalui yoga, orang itu mengalami kebahagiaan yang terus bertahan.
 
 ### Penjelasan
 
-Orang yang terlepas dari persentuhan luar menemukan kebahagiaan di dalam diri. Penyatuan dengan Brahman melalui yoga membawa kebahagiaan yang tidak binasa. Krishna mempertentangkan kebahagiaan abadi ini dengan kesenangan yang bergantung pada persentuhan indra dan objek.
+Orang yang terlepas dari persentuhan luar menemukan kebahagiaan di dalam diri. Penyatuan dengan Brahman melalui yoga membawa kebahagiaan yang tidak binasa. Krishna mempertentangkan kebahagiaan yang terus bertahan ini dengan kesenangan yang bergantung pada persentuhan indra dan objek.
 
 ## 5.22
 
@@ -235,7 +235,7 @@ Kenikmatan yang lahir dari persentuhan adalah sumber penderitaan, sebab ia memil
 
 ### Penjelasan
 
-Krishna menyebut kesenangan yang lahir dari persentuhan sebagai sumber penderitaan karena ia bermula dan berakhir. Orang bijak tidak bersenang-senang di dalamnya. Ayat ini menolak kesenangan-kesenangan tersebut sebagai objek kenikmatan bagi orang yang berdaya pembeda dan melanjutkan pertentangannya dengan kebahagiaan abadi di dalam Brahman.
+Krishna menyebut kesenangan yang lahir dari persentuhan sebagai sumber penderitaan karena ia bermula dan berakhir. Orang bijak tidak bersenang-senang di dalamnya. Ayat ini menolak kesenangan-kesenangan tersebut sebagai objek kenikmatan bagi orang yang berdaya pembeda dan melanjutkan pertentangannya dengan kebahagiaan yang tak dapat binasa di dalam Brahman.
 
 ## 5.23
 
@@ -271,11 +271,11 @@ Kepedulian terhadap kebaikan semua makhluk termasuk langsung dalam uraian tentan
 
 ### Makna
 
-Bagi para pelepas yang berjuang dan bebas dari keinginan serta kemarahan, yang pikirannya terkendali dan yang mengenal diri, pembebasan di dalam Brahman sudah dekat di segala sisi.
+Bagi orang-orang yang menjalani pelepasan, yang berjuang dan bebas dari keinginan serta kemarahan, yang pikirannya terkendali dan yang mengenal diri, pembebasan di dalam Brahman sudah dekat di segala sisi.
 
 ### Penjelasan
 
-Pembebasan di dalam Brahman dekat bagi para pelepas yang digambarkan di sini. Mereka telah membuang keinginan dan kemarahan, mengendalikan pikiran, dan mengenal diri. Krishna mengaitkan pembebasan mereka dengan bentuk-bentuk pengendalian dan pengetahuan ini.
+Pembebasan di dalam Brahman dekat bagi orang-orang yang menjalani pelepasan sebagaimana digambarkan di sini. Mereka telah membuang keinginan dan kemarahan, mengendalikan pikiran, dan mengenal diri. Krishna mengaitkan pembebasan mereka dengan bentuk-bentuk pengendalian dan pengetahuan ini.
 
 ## 5.27
 
@@ -301,7 +301,7 @@ Orang bijak mengendalikan indra, pikiran, dan pemahaman, mencari pembebasan, ser
 
 ### Makna
 
-Dengan mengenaliku sebagai penerima dan penikmat kurban serta pertapaan, Tuhan Yang Mahaagung atas seluruh dunia, dan sahabat semua makhluk, seseorang mencapai kedamaian.
+Dengan mengenaliku sebagai penerima dan penikmat kurban serta pertapaan, Tuhan Yang Mahaagung atas semua dunia, dan sahabat semua makhluk, seseorang mencapai kedamaian.
 
 ### Penjelasan
 
@@ -309,6 +309,6 @@ Bab ini berakhir dengan mengidentifikasi Krishna secara pribadi di dalam tatanan
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 5, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 5, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab V.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini adalah tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab V.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).

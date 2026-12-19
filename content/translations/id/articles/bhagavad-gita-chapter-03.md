@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 3: mengapa tindakan tidak dapat begitu saja ditinggalkan'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual atas semua 43 ayat tentang tindakan, persembahan, tanggung jawab, dan hasrat.
+  Makna dan penjelasan kontekstual atas semua 43 ayat tentang tindakan, persembahan, tanggung jawab, dan hasrat, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna bertanya mengapa Krishna mendesaknya melakukan tindakan yang mengerikan jika pemahaman lebih tinggi daripada tindakan. Krishna menjelaskan keniscayaan tindakan, kurban dan para dewa, teladan yang ditetapkan para pemimpin, serta pelaksanaan kewajiban diri sendiri. Bab ini berakhir dengan mengidentifikasi hasrat dan kemarahan sebagai musuh yang mengaburkan pengetahuan dan harus ditaklukkan.
 
-Setiap **Makna** menyajikan teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–2]
 
 ## 3.1
 
@@ -40,7 +40,7 @@ Pengulangan kesan “seolah-olah” menyisakan ruang bagi pembedaan yang belum d
 
 ### Makna
 
-Tuhan berkata: Wahai yang tak bercela, sebelumnya telah kuajarkan komitmen rangkap dua di dunia ini: disiplin pengetahuan bagi para pencerna kebenaran, dan disiplin tindakan bagi para yogin.
+Tuhan berkata: Wahai yang tak bercela, sebelumnya telah kuajarkan komitmen rangkap dua di dunia ini: disiplin pengetahuan bagi orang-orang yang mampu membedakan, dan disiplin tindakan bagi para yogin.
 
 ### Penjelasan
 
@@ -220,7 +220,7 @@ Janaka dan para resi raja lainnya disebut telah mencapai kesempurnaan melalui ti
 
 ### Makna
 
-Apa pun yang dilakukan oleh seorang pemimpin, orang lain pun melakukannya. Standar apa pun yang ditetapkan orang itu, dunia mengikutinya.
+Apa pun yang dilakukan oleh seorang tokoh terkemuka, orang lain pun melakukannya. Standar apa pun yang ditetapkan orang itu, dunia mengikutinya.
 
 ### Penjelasan
 
@@ -284,7 +284,7 @@ Semua tindakan dilakukan oleh sifat-sifat alam. Orang yang pemahamannya dibingun
 
 ### Penjelasan
 
-*Guṇa*-*guṇa* alam melakukan semua tindakan. Orang yang disesatkan oleh *ahaṃkāra*, rasa keakuan, mengatribusikan tindakan-tindakan tersebut kepada diri dan berpikir “Akulah pelakunya.” Krishna menempatkan tindakan di dalam alam dan mengidentifikasi klaim keagenan oleh ego sebagai kekeliruan.
+*Guṇa*-*guṇa* alam melakukan semua tindakan. Orang yang disesatkan oleh *ahaṃkāra*, rasa keakuan, mengatribusikan tindakan-tindakan tersebut kepada diri dan berpikir “Akulah pelakunya.” Krishna menempatkan tindakan di dalam alam dan menyatakan bahwa klaim ego sebagai pelaku adalah kekeliruan.
 
 ## 3.28
 
@@ -320,7 +320,7 @@ Krishna memerintahkan Arjuna menyerahkan semua tindakan kepadanya dan bertempur.
 
 ### Makna
 
-Orang-orang yang senantiasa mengikuti ajaranku ini, dengan kepercayaan dan tanpa mencari-cari kesalahan dengan dengki, juga dibebaskan dari belenggu tindakan.
+Orang-orang yang senantiasa mengikuti ajaranku ini, dengan kepercayaan dan tanpa mencari-cari kesalahan dengan rasa kesal, juga dibebaskan dari belenggu tindakan.
 
 ### Penjelasan
 
@@ -340,21 +340,21 @@ Mereka yang mencari-cari kesalahan dalam ajaran Krishna dan menolak mengikutinya
 
 ### Makna
 
-Bahkan orang yang berpengetahuan pun bertindak sesuai dengan alamnya sendiri. Makhluk hidup mengikuti alam; apa yang akan dicapai oleh penekanan paksa?
+Bahkan orang yang berpengetahuan pun bertindak sesuai dengan sifat dasarnya sendiri. Makhluk hidup mengikuti sifat dasarnya; apa yang akan dicapai oleh penekanan paksa?
 
 ### Penjelasan
 
-Bahkan orang yang memiliki pengetahuan pun bertindak menurut *prakṛti*, atau alamnya sendiri. Makhluk hidup mengikuti alamnya, dan Krishna bertanya apa yang dapat dicapai oleh pengekangan terhadapnya. Namun ayat berikutnya memerintahkan perlawanan terhadap ketertarikan dan kebencian, membedakan kekuatan alam dari ketundukan pada dua dorongan tersebut.
+Bahkan orang yang memiliki pengetahuan pun bertindak menurut *prakṛti*, atau sifat dasarnya sendiri. Makhluk hidup mengikuti sifat dasarnya, dan Krishna bertanya apa yang dapat dicapai oleh pengekangan terhadapnya. Namun ayat berikutnya memerintahkan perlawanan terhadap ketertarikan dan penolakan, membedakan kekuatan sifat dasar itu dari ketundukan pada dua dorongan tersebut.
 
 ## 3.34
 
 ### Makna
 
-Ketertarikan dan kebencian tertanam dalam hubungan setiap indra dengan objek-objeknya. Janganlah berada di bawah kendali keduanya, sebab keduanya adalah rintangan di jalan seseorang.
+Ketertarikan dan penolakan tertanam dalam hubungan setiap indra dengan objek-objeknya. Janganlah berada di bawah kendali keduanya, sebab keduanya adalah rintangan di jalan seseorang.
 
 ### Penjelasan
 
-Ketertarikan dan kebencian melekat pada indra dalam hubungannya dengan objek-objek. Krishna memerintahkan agar seseorang tidak tunduk pada keduanya, menyebut keduanya musuh atau rintangan di jalan. Kehadiran keduanya dalam kehidupan berwujud dibedakan dari membiarkan keduanya mengatur tindakan.
+Ketertarikan dan penolakan melekat pada indra dalam hubungannya dengan objek-objek. Krishna memerintahkan agar seseorang tidak tunduk pada keduanya, menyebut keduanya musuh atau rintangan di jalan. Kehadiran keduanya dalam kehidupan berwujud dibedakan dari membiarkan keduanya mengatur tindakan.
 
 ## 3.35
 
@@ -414,7 +414,7 @@ Indra, pikiran, dan pemahaman dikatakan sebagai tempat tinggalnya. Melalui ketig
 
 ### Penjelasan
 
-Indra, pikiran, dan pemahaman adalah tempat tinggal hasrat. Bekerja melalui ketiganya, hasrat menutupi pengetahuan dan menyesatkan diri yang berwujud. Krishna mengidentifikasi daya-daya batin yang melaluinya musuh ini bertindak sebelum memerintahkan penahanan indra pada 3.41.
+Indra, pikiran, dan pemahaman adalah tempat tinggal hasrat. Bekerja melalui ketiganya, hasrat menutupi pengetahuan dan menyesatkan diri yang berwujud. Krishna mengidentifikasi kemampuan-kemampuan yang melaluinya musuh ini bertindak sebelum memerintahkan penahanan indra pada 3.41.
 
 ## 3.41
 
@@ -448,6 +448,6 @@ Dengan mengetahui bahwa diri melampaui pemahaman, Arjuna harus memantapkan diri 
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 3, teks Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan modern dan komentar dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 3, teks Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan modern dan komentar dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab III.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab III.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

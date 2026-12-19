@@ -1,0 +1,126 @@
+{
+  "language": "id",
+  "chapter": 5,
+  "versePairs": 29,
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-05.md",
+  "translationSha256BeforeCorrections": "f7620bb9a9cd0fa642c83bb9208fbdd90b800f510be59cd2de63ff52cf539d01",
+  "reviewedAtSourceCommit": "4c20e2cf4b49a36832fe23a397dc24271134cb80",
+  "completeProseCompared": true,
+  "comparedVersePairs": 29,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all29 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all29 complete Meaning/Explanation pairs and both complete Sources against approved English. Applied corrections clarify English-intermediary Indonesian provenance, renunciant and knower as plain noun phrases without adding formal ordination, agency as being a doer, ENDURING in5.21 versus IMPERISHABLE in the explanation/5.22, ALL WORLDS rather than a possible entire-world reading, and reader as the reading feature. Remaining full prose retains the approved argument and qualifiers.",
+    "Metadata/introduction and5.1–5.6 retain BOTH renunciation and action-yoga praised yet KARMA-YOGA SUPERIOR, non-doership/NO FRUIT BOND/EQUAL VISION/NO SENSUAL DELIGHT/BRAHMAN liberation, final KRISHNA ENJOYER SACRIFICE-AUSTERITY/LORD ALL WORLDS/FRIEND ALL BEINGS. ARJUNA DECISIVE WHICH BETTER after Chapter4 knowledge burns acts/RISE YOGA, asks PRACTICAL DECISION not only both valued. BOTH HIGHEST GOOD yet discipline action SUPERIOR for practice/preparation condition, not generic identity all methods without qualification. CONTINUAL RENUNCIANT NEITHER HATES NOR CRAVES/FREE OPPOSING PULLS/READILY UNBOUND, within ACTIVE LIFE. IMMATURE separate KNOWLEDGE/ACTION, WISE NOT; FIRMLY ESTABLISHED EITHER FRUIT BOTH, practice CARRIED THROUGH with understanding/discipline appropriate person condition. SAME STATE STHANA destination both KNOWLEDGE AND YOGA trulysees joined goal; RENUNCIATION DIFFICULT WITHOUT YOGA, contemplative YOGA-JOINED BRAHMAN BEFORE LONG, no added immediacy.",
+    "5.7–5.12 retain YOGA-JOINED/INWARD PURITY/SELF GOVERN/SENSE MASTERY/SELF IS SELF ALL BEINGS, ACTS YET UNSTAINED, not reduced to general ethical empathy. DISCIPLINED REALITY KNOWER I DO NOTHING EVEN SEE/HEAR/TOUCH/SMELL/EAT/WALK/SLEEP/BREATHE, continued activities NOT SELF AGENT. SPEAK/RELEASE-EXCRETE/TAKE-GRASP/EYES OPEN-CLOSE, SENSES AMONG OBJECTS not retirement from all bodily action. ACTIONS IN BRAHMAN/NO ATTACHMENT/NO WRONGDOING STAIN like LOTUS NOT WET, contact without clinging while environment remains. BODY/MIND/UNDERSTANDING/SENSES ALL act FOR SELF-PURIFICATION NO ATTACHMENT, both bodily/intellectual practice and preparation not private reward. DISCIPLINED FRUIT RELINQUISH→SETTLED PEACE versus UNDISCIPLINED DESIRE/ATTACH FRUIT→BOUND, condition explicitly attachment not simply activity.",
+    "5.13–5.18 retain MENTALLY ALL ACTIONS RELINQUISHED/SELF-GOVERNED EMBODIED HAPPY NINE-GATE CITY, two EYES/two EARS/two NOSTRILS/MOUTH/two LOWER OPENINGS exact NINE. SELF NEITHER ACTS NOR CAUSES ACTION. PRABHU LORD/SOVEREIGN creates NEITHER AGENCY NOR WORLD ACTS NOR ACT-FRUIT JOINING, CONDITIONED SVABHAVA NATURE OPERATES, production attributed NATURE rather than SOVEREIGN SELF, not automatically assigned to Krishna by translation. ALLPERVADING ONE takes NEITHER ANYONE WRONGDOING NOR GOOD ACT, Explanation SIN AND MERIT/no appropriation, IGNORANCE COVERS KNOWLEDGE/BEINGS CONFUSED. KNOWLEDGE destroys SELF IGNORANCE/ILLUMINATES SUPREME LIKE SUN, knowledge agent causal role. Understanding directed THAT/SELF THAT/STEADFAST THAT/HIGHEST REFUGE THAT, WHOLE LIFE orientation→NO RETURN REBIRTH RELEASE/FAULTS CLEARED KNOWLEDGE. EQUAL VISION LEARNED HUMBLE BRAHMIN/COW/ELEPHANT/DOG/DOG-COOKER SHVAPAKA, dog-cooker explicitly LOW AND IMPURE SOCIAL HIERARCHY presupposed by list, all contextual qualifier and distinctions retained without modern reframing.",
+    "5.19–5.24 retain EQUALITY MINDS conquer CYCLE BECOMING HERE embodiedlife, BRAHMAN FAULTLESS/EQUAL→ESTABLISHED, connects5.18 equality directly liberation. KNOW/ESTABLISHED BRAHMAN NO EXULT PLEASANT/NO SHAKE UNPLEASANT/CLEAR STEADY UNDERSTANDING, experiences still arrive not worldly numbness. NO EXTERNAL CONTACT ATTACHMENT/HAPPINESS SELF/YOGA JOIN BRAHMAN→ENDURING HAPPINESS Meaning, IMPERISHABLE in Explanation; contrasted CONTACT PLEASURES BEGIN AND END/SOURCES SUFFERING/DISCERNING NOT DELIGHT. DESIRE-ANGER SURGE ENDURED HERE BEFORE BODY DEATH/DISCIPLINED HAPPY, mastery in PRESENT LIFE. INWARD HAPPINESS/DELIGHT/LIGHT all3, ESTABLISHED BRAHMAN Meaning and BECOMING BRAHMAN Explanation→BRAHMA-NIRVANA liberation, both formulations retained.",
+    "5.25–5.29 retain SEERS FAULTS DIMINISHED, not an added complete elimination; DIVIDED DOUBTS CUT/SELVES GOVERNED/DELIGHT ALL BEINGS WELFARE→BRAHMAN LIBERATION. Equal vision ACTIVE ETHICAL welfare dimension, purification/clarity/governance together and Chapter3 LOKA-SAMGRAHA link. STRIVING RENUNCIANTS NO DESIRE-ANGER/MINDS GOVERNED/SELF KNOWERS BRAHMAN LIBERATION NEAR EVERY SIDE. External contacts OUTSIDE/GAZE BETWEEN EYEBROWS/PRANA-APANA balanced WITHIN NOSTRILS, no direction reversal. SAGE SENSES/MIND/UNDERSTANDING governs/LIBERATION AIM/NO DESIRE-FEAR-ANGER ALWAYS FREE, completes5.27 conditions/goals. KNOW KRISHNA personally RECIPIENT AND ENJOYER SACRIFICES AND AUSTERITIES/GREAT LORD ALL WORLDS/FRIEND ALL BEINGS→PEACE; worship/COSMIC SOVEREIGNTY/care join knowledge-renunciation/RELATION TO KRISHNA preparing NEXT MEDITATION DEVOTION, not impersonal-only liberation claim.",
+    "Both Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, displayed DEVANAGARI/generated IAST/local transcription corrections/no modern UPSTREAM translations/commentary/UNLICENSE. Telang1882 Sacred Books of the East volumeVIII ChapterV PUBLIC-DOMAIN SEQUENCE/TERMINOLOGY COMPARISON, ORIGINAL ENGLISH based Sanskrit translated INDONESIAN NOT reproduced TELANG. All THREE URLs/citation markers/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections applied; source commit and verification remain."
+  ],
+  "corrections": [
+    {
+      "before": "Makna orisinal dan penjelasan kontekstual atas seluruh 29 ayat tentang pelepasan,\n  pandangan yang setara, dan kebebasan batin.",
+      "after": "Makna dan penjelasan kontekstual atas seluruh 29 ayat tentang pelepasan,\n  pandangan yang setara, dan kebebasan batin, diterjemahkan dari tulisan orisinal berbahasa Inggris.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Makna** menyajikan terjemahan teks Sanskerta dalam bahasa Indonesia.",
+      "after": "Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "after": "Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "occurrences": 1
+    },
+    {
+      "before": "Tuhan seluruh dunia, dan sahabat semua makhluk",
+      "after": "Tuhan semua dunia, dan sahabat semua makhluk",
+      "occurrences": 1
+    },
+    {
+      "before": "Kenalilah sebagai seorang pelepas yang terus-menerus orang yang tidak membenci dan tidak pula mendambakan.",
+      "after": "Kenalilah orang yang tidak membenci dan tidak pula mendambakan sebagai orang yang senantiasa menjalani pelepasan.",
+      "occurrences": 1
+    },
+    {
+      "before": "Seorang pengetahui realitas yang berdisiplin",
+      "after": "Orang yang berdisiplin dan mengetahui realitas",
+      "occurrences": 1
+    },
+    {
+      "before": "Sang pengetahui memahami",
+      "after": "Orang yang mengetahui memahami",
+      "occurrences": 2
+    },
+    {
+      "before": "sang pengetahui memahami",
+      "after": "orang yang mengetahui memahami",
+      "occurrences": 1
+    },
+    {
+      "before": "menciptakan keagenan maupun tindakan-tindakan dunia",
+      "after": "menciptakan keadaan sebagai pelaku tindakan maupun tindakan-tindakan dunia",
+      "occurrences": 1
+    },
+    {
+      "before": "menciptakan keagenan, tindakan, atau hubungan",
+      "after": "menciptakan keadaan sebagai pelaku, tindakan, atau hubungan",
+      "occurrences": 1
+    },
+    {
+      "before": "orang itu mengalami kebahagiaan yang abadi.",
+      "after": "orang itu mengalami kebahagiaan yang terus bertahan.",
+      "occurrences": 1
+    },
+    {
+      "before": "Krishna mempertentangkan kebahagiaan abadi ini",
+      "after": "Krishna mempertentangkan kebahagiaan yang terus bertahan ini",
+      "occurrences": 1
+    },
+    {
+      "before": "pertentangannya dengan kebahagiaan abadi di dalam Brahman.",
+      "after": "pertentangannya dengan kebahagiaan yang tak dapat binasa di dalam Brahman.",
+      "occurrences": 1
+    },
+    {
+      "before": "Bagi para pelepas yang berjuang dan bebas dari keinginan serta kemarahan",
+      "after": "Bagi orang-orang yang menjalani pelepasan, yang berjuang dan bebas dari keinginan serta kemarahan",
+      "occurrences": 1
+    },
+    {
+      "before": "dekat bagi para pelepas yang digambarkan di sini.",
+      "after": "dekat bagi orang-orang yang menjalani pelepasan sebagaimana digambarkan di sini.",
+      "occurrences": 1
+    },
+    {
+      "before": "Tuhan Yang Mahaagung atas seluruh dunia",
+      "after": "Tuhan Yang Mahaagung atas semua dunia",
+      "occurrences": 1
+    },
+    {
+      "before": "dicatat oleh pembaca ini",
+      "after": "dicatat oleh fitur pembaca ini",
+      "occurrences": 1
+    },
+    {
+      "before": "Makna dan penjelasan di sini adalah tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "after": "Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit source first, then verify the current committed app, generated content, scripture/search services, social previews and local HTTP.",
+  "translationSha256AfterCorrections": "998b6a7e4abd5950f30b156f9f8e8a1418cd2d72bc75147e3fea6f30ad0d0f8d",
+  "correctionsAppliedAtCommitBaseline": "4c20e2cf4b49a36832fe23a397dc24271134cb80"
+}

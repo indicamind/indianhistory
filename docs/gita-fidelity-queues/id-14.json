@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "72d6f8d241b4425bf9e714050b5b92622f4fe409",
   "completeProseCompared": true,
   "comparedVersePairs": 27,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,11 +20,11 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata/introduction, all27 full Meaning/Explanation pairs and all3 complete Sources with approved English. Proposed corrections restore English-intermediary provenance, DISTRESS at dissolution rather than grief alone, AVERSION rather than stronger hatred in the explanation while preserving HATE in the approved Meaning, SELF-DRIVEN undertakings as desire-driven initiatives rather than technical egoism alone, REFUGE rather than submission alone, and reader as reading feature. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "Directly compared complete metadata/introduction, all27 full Meaning/Explanation pairs and all3 complete Sources with approved English. Applied corrections restore English-intermediary provenance, DISTRESS at dissolution rather than grief alone, AVERSION rather than stronger hatred in the explanation while preserving HATE in the approved Meaning, SELF-DRIVEN undertakings as desire-driven initiatives rather than technical egoism alone, REFUGE rather than submission alone, and reader as reading feature. Corrections applied; source commit and verification remain.",
     "14.1–14.9 retain HIGHEST/BEST KNOWLEDGE AGAIN/ALL SAGES SUPREME PERFECTION, nature THREE GUNAS bind embodied IMPERISHABLE SELF and meansbeyond. REFUGE KNOWLEDGE/SADHARMYA LIKENESS KRISHNA NATURE not identity, NO BIRTH AT CREATION/NO DISTRESS DISSOLUTION, release cosmicrecurrence. GREAT BRAHMAN HIS WOMB/HE PLACES SEED→ALL BEINGS, generativePRAKRITI plus divineinitiative. ALL FORMS ALL WOMBS/SAME GREAT BRAHMAN WOMB/KRISHNA SEED-GIVING FATHER, no restrictionhumanbirth. SATTVA/RAJAS/TAMAS NATURE BORN bind IMPERISHABLE SELF IN BODY, imperishability ALONE not release. SATTVA PURE ILLUMINATING FREE DISORDER yet binds through attachment HAPPINESS AND KNOWLEDGE, EVEN desirableconditions requiretranscendence. RAJAS PASSION WITH CRAVING/ATTACHMENT binds ACTION ATTACHMENT, activitydesiredresults. TAMAS IGNORANCE BORN DELUDES ALL EMBODIED/HEEDLESSNESS-LAZINESS-SLEEP bonds, concealsknowledge. SATTVA attaches HAPPINESS/RAJAS ACTION/TAMAS KNOWLEDGE COVERED HEEDLESSNESS, distinct manners and objects all retained.",
     "14.10–14.18 retain each GUNA ALTERNATELY DOMINATES byovercoming OTHER TWO, allthreepairings exact. SATTVA INCREASE LIGHT KNOWLEDGE ALL BODY GATES SENSES/perceptionunderstanding clarity; RAJAS GREED/OUTWARD ACTIVITY/WORK UNDERTAKING/RESTLESSNESS/CRAVING, TAMAS NO ILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION. DEATH WITH SATTVA→PURE WORLDS HIGHEST KNOWERS favourable YET NOT final liberation; RAJAS DEATH→BIRTH ACTION ATTACHED/TAMAS DEATH→DELUDED BIRTH FORMS, not replaced with speculative named animal classes. GOOD ACTION PURE SATTVIC FRUIT/RAJAS SUFFERING/TAMAS IGNORANCE, favourablefruit still within ALL THREE classifications. SATTVA KNOWLEDGE/RAJAS GREED/TAMAS HEEDLESSNESS-DELUSION-IGNORANCE allthree. SATTVA UPWARD/RAJAS MIDDLE/LOWEST TAMAS DOWNWARD, ranked destinations not softened or conflated.",
     "14.19–14.27 retain SEER NO AGENT APART GUNAS/KNOW BEYOND→KRISHNA STATE, SELF NONAGENT versus NATURE ACTS connectsCh13. THREE GUNAS PRODUCE BODY/TRANSCEND→FREE SUFFERING BIRTH-DEATH-OLDAGE/IMMORTALITY, entirecycle. ARJUNA THREE QUESTIONS SIGNS/CONDUCT/HOW TRANSCEND recallsCh2 settledwisdom. NO HATE ILLUMINATION-ACTIVITY-DELUSION WHEN ARISE/NO LONG WHEN CEASE, allthreefreeaversionlonging. IMPARTIAL OBSERVER/UNSHAKEN/GUNAS OPERATE knowledge, selfnotidentifiedmovements. EQUAL PLEASURE-PAIN/SELF ESTABLISHED/EARTHLUMP-STONE-GOLD/PLEASANT-UNPLEASANT/BLAME-PERSONAL PRAISE. HONOUR-DISHONOUR/FRIEND-ENEMY sides EQUAL/ALL SELF-DRIVEN UNDERTAKINGS RELINQUISHED, explanation desireinitiatives bindfruits; no droppingrenunciation. UNWAVERING BHAKTIYOGA SERVICE KRISHNA→CROSSES QUALITIES/BECOMES FIT BRAHMAN STATE, fit rather than automaticunconditionalidentity. KRISHNA FOUNDATION IMMORTAL IMPERISHABLE BRAHMAN/EVERLASTING DHARMA/COMPLETE HAPPINESS; SHANKARA INNER SELF RECOGNISED SUPREME THROUGH KNOWLEDGE versus RAMANUJA LORD BASIS LIBERATED STATE-HAPPINESS reached UNWAVERING DEVOTION AND REFUGE, namedaccounts retainedseparately.",
-    "All3 Sources retain pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXIV public-domain SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 SHANKARA/RAMANUJA ORIGINAL SANSKRIT DIFFERENT ACCOUNTS FOUNDATION BRAHMAN AND LIBERATION14.27. All4 URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison complete; manuscript unchanged and uncounted pending application/sourcecommit/verification."
+    "All3 Sources retain pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXIV public-domain SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 SHANKARA/RAMANUJA ORIGINAL SANSKRIT DIFFERENT ACCOUNTS FOUNDATION BRAHMAN AND LIBERATION14.27. All4 URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison and corrections complete; source commit and verification remain."
   ],
   "corrections": [
     {
@@ -78,5 +78,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "After Indonesian Chapters12–13, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter14."
+  "nextAction": "Commit source first, then verify the current committed app, generated content, scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "715cbb36cbdde87e6355a755d9a03eef98f720fb675155d28bbe97cd67d51862",
+  "correctionsAppliedAtCommitBaseline": "7d6af681318484e7262cc5110e5ce8aba34a6bf4"
 }

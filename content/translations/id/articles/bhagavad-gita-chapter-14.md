@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 14: tiga untaian alam'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual setiap ayat mengenai sifat-sifat alam dan kebebasan melampauinya.
+  Makna dan penjelasan kontekstual setiap ayat mengenai sifat-sifat alam dan kebebasan melampauinya, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 14
 tags:
@@ -14,7 +14,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna menguraikan bagaimana sattva, rajas, dan tamas muncul dari alam serta mengikat diri yang berbadan dan tak binasa itu. Ia membedakan pengaruh ketiganya dalam perilaku, pengetahuan, dan kelahiran kembali, lalu menjelaskan pembebasan dari guna. Arjuna bertanya bagaimana mengenali orang yang telah melampaui ketiganya. Krishna menjawab dengan sifat-sifat orang tersebut dan pengabdian yang tak tergoyahkan kepada-Nya.
 
-Setiap **Makna** menyajikan terjemahan bahasa Sanskerta ke dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
 
 ## 14.1
 
@@ -24,13 +24,13 @@ Tuhan bersabda: Aku akan kembali menjelaskan pengetahuan tertinggi, yang terbaik
 
 ### Penjelasan
 
-Krishna kembali menjanjikan pengetahuan tertinggi, yang melaluinya para resi mencapai kesempurnaan tertinggi. Pengetahuan itu menyangkut tiga sifat alam, cara ketiganya mengikat diri yang berbadan, serta jalan untuk melampauinya. Hasil yang dinyatakan ialah pembebasan, yang pada ayat berikutnya digambarkan sebagai kebebasan dari kelahiran saat penciptaan dan kesedihan saat peleburan semesta.
+Krishna kembali menjanjikan pengetahuan tertinggi, yang melaluinya para resi mencapai kesempurnaan tertinggi. Pengetahuan itu menyangkut tiga sifat alam, cara ketiganya mengikat diri yang berbadan, serta jalan untuk melampauinya. Hasil yang dinyatakan ialah pembebasan, yang pada ayat berikutnya digambarkan sebagai kebebasan dari kelahiran saat penciptaan dan kesusahan saat peleburan semesta.
 
 ## 14.2
 
 ### Makna
 
-Dengan berlindung pada pengetahuan ini dan mencapai keserupaan dengan hakikat-Ku, mereka tidak dilahirkan saat penciptaan dan tidak berduka saat peleburan.
+Dengan berlindung pada pengetahuan ini dan mencapai keserupaan dengan hakikat-Ku, mereka tidak dilahirkan saat penciptaan dan tidak mengalami kesusahan saat peleburan.
 
 ### Penjelasan
 
@@ -234,7 +234,7 @@ Tuhan bersabda: Orang yang tidak membenci penerangan, aktivitas, atau delusi ket
 
 ### Penjelasan
 
-Orang yang melampaui sifat-sifat tidak membenci perwujudannya ketika muncul dan tidak merindukannya ketika menghilang. Penerangan menamai akibat sattva, aktivitas menamai akibat rajas, dan delusi menamai akibat tamas. Kebebasan dari rasa benci maupun rindu terhadap ketiganya adalah tanda pertama yang diberikan Krishna tentang pelampauan tersebut.
+Orang yang melampaui sifat-sifat tidak membenci perwujudannya ketika muncul dan tidak merindukannya ketika menghilang. Penerangan menamai akibat sattva, aktivitas menamai akibat rajas, dan delusi menamai akibat tamas. Kebebasan dari penolakan maupun rindu terhadap ketiganya adalah tanda pertama yang diberikan Krishna tentang pelampauan tersebut.
 
 ## 14.23
 
@@ -260,7 +260,7 @@ Orang itu teguh dalam diri dan tetap sama dalam suka maupun duka. Tanah, batu, d
 
 ### Makna
 
-Orang yang sama dalam kehormatan dan kehinaan, sama terhadap pihak kawan dan lawan, serta telah melepaskan segala usaha yang digerakkan oleh keakuan dikatakan telah melampaui sifat-sifat itu.
+Orang yang sama dalam kehormatan dan kehinaan, sama terhadap pihak kawan dan lawan, serta telah melepaskan segala usaha yang didorong oleh keinginan diri dikatakan telah melampaui sifat-sifat itu.
 
 ### Penjelasan
 
@@ -284,12 +284,12 @@ Sebab Akulah landasan bagi Brahman yang abadi dan tak binasa, bagi dharma yang k
 
 ### Penjelasan
 
-Krishna menjelaskan mengapa pengabdian kepada-Nya dapat mengantar melampaui sifat-sifat dengan menyatakan diri-Nya sebagai landasan bagi Brahman, keabadian, dharma yang lestari, dan kebahagiaan yang sempurna. Shankara menghubungkan landasan ini dengan Diri batiniah yang dikenali sebagai Diri tertinggi melalui pengetahuan. Ramanuja menekankan Tuhan sebagai dasar keadaan terbebas dan kebahagiaannya, yang dicapai melalui pengabdian yang tak tergoyahkan dan penyerahan diri. Kedua pembacaan ini menjelaskan janji pada ayat sebelumnya dalam kerangka masing-masing tentang pembebasan. [3]
+Krishna menjelaskan mengapa pengabdian kepada-Nya dapat mengantar melampaui sifat-sifat dengan menyatakan diri-Nya sebagai landasan bagi Brahman, keabadian, dharma yang lestari, dan kebahagiaan yang sempurna. Shankara menghubungkan landasan ini dengan Diri batiniah yang dikenali sebagai Diri tertinggi melalui pengetahuan. Ramanuja menekankan Tuhan sebagai dasar keadaan terbebas dan kebahagiaannya, yang dicapai melalui pengabdian yang tak tergoyahkan dan tindakan berlindung kepada-Nya. Kedua pembacaan ini menjelaskan janji pada ayat sebelumnya dalam kerangka masing-masing tentang pembebasan. [3]
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 14, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 14, sumber Sanskerta.** Aksara Dewanagari yang ditampilkan dan IAST yang dihasilkan darinya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, yang ditetapkan pada revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, beserta perbaikan transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asalnya tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIV.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIV.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
 
 3. **Shankara dan Ramanuja atas 14.27.** Komentar Sanskerta aslinya memberikan uraian yang berbeda mengenai Krishna sebagai landasan Brahman dan pembebasan. [Teks Sanskerta dan komentar atas 14.27](https://www.bhagavadgita.eu/en/?p=4970).

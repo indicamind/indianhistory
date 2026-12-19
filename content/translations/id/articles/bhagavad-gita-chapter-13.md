@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bab 13: medan dan yang mengetahuinya'
 excerpt: >-
-  Makna orisinal dan penjelasan kontekstual setiap ayat tentang keterwujudan
-  dalam tubuh, pengetahuan, alam, dan sang pengetahui.
+  Makna dan penjelasan kontekstual setiap ayat tentang keterwujudan
+  dalam tubuh, pengetahuan, alam, dan yang mengetahui, diterjemahkan dari tulisan orisinal berbahasa Inggris.
 scriptureChapterFor: bhagavad-gita
 chapter: 13
 tags:
@@ -13,51 +13,51 @@ textSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571
 sourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3
 ---
 
-Arjuna bertanya tentang alam, pribadi, medan, pengetahui medan, pengetahuan, dan apa yang harus diketahui. Krishna mengidentifikasi tubuh sebagai medan, menjelaskan unsur-unsurnya dan kualitas-kualitas yang disebut pengetahuan, serta menguraikan Brahman, alam, sang pengalami, dan pembebasan. Bab ini membedakan aktivitas alam dari diri yang tidak bertindak maupun ternoda.
+Arjuna bertanya tentang alam, pribadi, medan, yang mengetahui medan, pengetahuan, dan apa yang harus diketahui. Krishna mengidentifikasi tubuh sebagai medan, menjelaskan unsur-unsurnya dan kualitas-kualitas yang disebut pengetahuan, serta menguraikan Brahman, alam, yang mengalami, dan pembebasan. Bab ini membedakan aktivitas alam dari diri yang tidak bertindak maupun ternoda.
 
-Pembaca ini menomori pertanyaan pembuka Arjuna sebagai **13.1**, sehingga bab ini terdiri atas 35 ayat. Edisi yang menghilangkan atau tidak menomori pertanyaan tersebut memulai jawaban Krishna pada 13.1; oleh karena itu, rujukan ayat selanjutnya lebih rendah satu angka daripada yang digunakan di sini.
+Fitur pembaca ini menomori pertanyaan pembuka Arjuna sebagai **13.1**, sehingga bab ini terdiri atas 35 ayat. Edisi yang menghilangkan atau tidak menomori pertanyaan tersebut memulai jawaban Krishna pada 13.1; oleh karena itu, rujukan ayat selanjutnya lebih rendah satu angka daripada yang digunakan di sini.
 
-Setiap **Makna** menerjemahkan teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
+Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia. Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat. Tafsir tradisional yang dikaitkan dengan penafsir tertentu dibedakan ketika terdapat perbedaan pandangan. [1–3]
 
 ## 13.1
 
 ### Makna
 
-Arjuna berkata: Keshava, aku ingin memahami alam dan roh, medan dan pengetahui medan, pengetahuan dan apa yang harus diketahui.
+Arjuna berkata: Keshava, aku ingin memahami alam dan roh, medan dan yang mengetahui medan, pengetahuan dan apa yang harus diketahui.
 
 ### Penjelasan
 
-Pertanyaan ini menghimpun tiga pasangan tanpa mengasumsikan bahwa anggota-anggotanya identik. Alam dan roh menyangkut syarat-syarat pengalaman dan sang pengalami; medan dan pengetahui membuat hubungan itu lebih mudah ditelaah; pengetahuan dan objeknya menanyakan bagaimana pemahaman menjadi mungkin. Arjuna menanyakan pembedaan-pembedaan yang dapat menuntun pada pembebasan. Dalam edisi ini pertanyaannya menjadi ayat pembuka, sehingga jawaban pertama Krishna menyusul sebagai 13.2.
+Pertanyaan ini menghimpun tiga pasangan tanpa mengasumsikan bahwa anggota-anggotanya identik. Alam dan roh menyangkut syarat-syarat pengalaman dan yang mengalami; medan dan yang mengetahui membuat hubungan itu lebih mudah ditelaah; pengetahuan dan objeknya menanyakan bagaimana pemahaman menjadi mungkin. Arjuna menanyakan pembedaan-pembedaan yang dapat menuntun pada pembebasan. Dalam edisi ini pertanyaannya menjadi ayat pembuka, sehingga jawaban pertama Krishna menyusul sebagai 13.2.
 
 ## 13.2
 
 ### Makna
 
-Sri Bhagavan berkata: Putra Kunti, tubuh ini disebut medan. Mereka yang memahami hal-hal ini menyebut dia yang mengetahuinya sebagai pengetahui medan.
+Tuhan berkata: Putra Kunti, tubuh ini disebut medan. Mereka yang memahami hal-hal ini menyebut dia yang mengetahuinya sebagai yang mengetahui medan.
 
 ### Penjelasan
 
-Tubuh adalah medan, dan diri yang sadar yang mengetahui tubuh adalah pengetahuinya. Sensasi, tindakan, dan perubahan tubuh termasuk dalam apa yang diketahui. Pembedaan antara keduanya menghasilkan istilah-istilah utama bab ini: *kshetra*, medan, dan *kshetrajna*, pengetahui medan. Krishna akan menjelaskan sifat dan hubungan keduanya.
+Tubuh adalah medan, dan diri yang sadar yang mengetahui tubuh adalah yang mengetahuinya. Sensasi, tindakan, dan perubahan tubuh termasuk dalam apa yang diketahui. Pembedaan antara keduanya menghasilkan istilah-istilah utama bab ini: *kshetra*, medan, dan *kshetrajna*, yang mengetahui medan. Krishna akan menjelaskan sifat dan hubungan keduanya.
 
 ## 13.3
 
 ### Makna
 
-Ketahuilah aku juga sebagai pengetahui di setiap medan, Bharata. Pengetahuan tentang medan dan pengetahuinya itulah yang kuanggap sebagai pengetahuan.
+Ketahuilah aku juga sebagai yang mengetahui di setiap medan, Bharata. Pengetahuan tentang medan dan yang mengetahuinya itulah yang kuanggap sebagai pengetahuan.
 
 ### Penjelasan
 
-Krishna menyatakan dirinya sebagai pengetahui di setiap tubuh dan menyebut pengetahuan tentang medan dan pengetahui sebagai pengetahuan sejati. Shankara menjelaskan para pengetahui yang banyak itu sebagai satu Diri yang tampak berbeda melalui batasan-batasan tubuh. Ramanuja membedakan diri-diri individual dari Tuhan, yang mengetahui dan mengatur semuanya. Perbedaan itu menyangkut hubungan antara pengetahui individual dan pengetahui ilahi. [3]
+Krishna menyatakan dirinya sebagai yang mengetahui di setiap tubuh dan menyebut pengetahuan tentang medan dan yang mengetahui sebagai pengetahuan sejati. Shankara menjelaskan banyak diri yang mengetahui itu sebagai satu Diri yang tampak berbeda melalui batasan-batasan tubuh. Ramanuja membedakan diri-diri individual dari Tuhan, yang mengetahui dan mengatur semuanya. Perbedaan itu menyangkut hubungan antara diri individual yang mengetahui dan Tuhan yang mengetahui. [3]
 
 ## 13.4
 
 ### Makna
 
-Dengarkanlah dariku secara singkat apa medan itu, seperti apa keadaannya, bagaimana ia berubah, apa yang timbul dari apa, serta siapa pengetahuinya dan apa saja daya-dayanya.
+Dengarkanlah dariku secara singkat apa medan itu, seperti apa keadaannya, bagaimana ia berubah, apa yang timbul dari apa, serta siapa yang mengetahuinya dan apa saja daya-dayanya.
 
 ### Penjelasan
 
-Krishna mengumumkan apa yang akan ia jelaskan: sifat medan, perubahan-perubahan dan asal-usulnya, serta identitas dan daya-daya pengetahuinya. Uraian tentang medan mencakup unsur-unsur fisik, indra-indra, dan daya-daya mental. Uraian tentang pengetahuinya menyangkut prinsip sadar yang dibedakan dari unsur-unsur dan perubahan-perubahan tersebut.
+Krishna mengumumkan apa yang akan ia jelaskan: sifat medan, perubahan-perubahan dan asal-usulnya, serta siapa yang mengetahuinya dan daya-daya yang dimilikinya. Uraian tentang medan mencakup unsur-unsur fisik, indra-indra, dan daya-daya mental. Uraian tentang yang mengetahuinya menyangkut prinsip sadar yang dibedakan dari unsur-unsur dan perubahan-perubahan tersebut.
 
 ## 13.5
 
@@ -67,7 +67,7 @@ Para resi telah menyanyikan hal ini dengan berbagai cara, secara terpisah dalam 
 
 ### Penjelasan
 
-Krishna mengatakan bahwa para resi telah mengajarkan tentang medan dan pengetahuinya melalui himne-himne suci dan pernyataan-pernyataan bernalar mengenai Brahman. Ungkapan *brahma-sutra-pada* dapat menandakan rumusan-rumusan tentang Brahman; identifikasinya dengan Brahma Sutra merupakan pertanyaan tafsir lebih lanjut. Ayat ini merujuk baik pada ajaran suci yang diwariskan maupun pada argumen untuk mendukung uraian yang menyusul.
+Krishna mengatakan bahwa para resi telah mengajarkan tentang medan dan yang mengetahuinya melalui himne-himne suci dan pernyataan-pernyataan bernalar mengenai Brahman. Ungkapan *brahma-sutra-pada* dapat menandakan rumusan-rumusan tentang Brahman; identifikasinya dengan Brahma Sutra merupakan pertanyaan tafsir lebih lanjut. Ayat ini merujuk baik pada ajaran suci yang diwariskan maupun pada argumen untuk mendukung uraian yang menyusul.
 
 ## 13.6
 
@@ -77,27 +77,27 @@ Unsur-unsur agung, ego, budi, dan yang tak termanifestasi; sepuluh indra dan sat
 
 ### Penjelasan
 
-Medan mencakup lima unsur agung, ego, budi, alam yang tak termanifestasi, sepuluh indra, pikiran, dan lima objek indra. Sepuluh indra terdiri atas lima daya persepsi dan lima daya tindakan. Pikiran, ego, dan budi dimasukkan ke dalam unsur-unsur alam bersama unsur-unsur fisik. Semuanya termasuk medan yang diketahui, alih-alih membentuk sang pengetahui.
+Medan mencakup lima unsur agung, ego, budi, alam yang tak termanifestasi, sepuluh indra, pikiran, dan lima objek indra. Sepuluh indra terdiri atas lima daya persepsi dan lima daya tindakan. Pikiran, ego, dan budi dimasukkan ke dalam unsur-unsur alam bersama unsur-unsur fisik. Semuanya termasuk medan yang diketahui, alih-alih membentuk yang mengetahui.
 
 ## 13.7
 
 ### Makna
 
-Keinginan dan penolakan, kesenangan dan penderitaan, kesatuan tubuh, kesadaran di dalamnya, dan keteguhan yang menopang: inilah medan, yang diuraikan secara singkat bersama perubahan-perubahannya.
+Keinginan dan penolakan, kesenangan dan penderitaan, kumpulan unsur tubuh, kesadaran di dalamnya, dan keteguhan yang menopang: inilah medan, yang diuraikan secara singkat bersama perubahan-perubahannya.
 
 ### Penjelasan
 
-Keinginan, penolakan, kesenangan, dan penderitaan adalah perubahan-perubahan medan. Kesatuan tubuh, berfungsinya kesadaran di dalamnya, dan keteguhan yang menopangnya juga termasuk dalam uraian ini. Dengan demikian Krishna memasukkan kehidupan fisik dan mental ke dalam medan. Keadaan-keadaan yang berubah ini dibedakan dari sang pengetahui yang sifatnya sedang dijelaskan dalam bab ini.
+Keinginan, penolakan, kesenangan, dan penderitaan adalah perubahan-perubahan medan. Kumpulan unsur tubuh, berfungsinya kesadaran di dalamnya, dan keteguhan yang menopangnya juga termasuk dalam uraian ini. Dengan demikian Krishna memasukkan kehidupan fisik dan mental ke dalam medan. Keadaan-keadaan yang berubah ini dibedakan dari yang mengetahui yang sifatnya sedang dijelaskan dalam bab ini.
 
 ## 13.8
 
 ### Makna
 
-Kerendahan hati, bebas dari kepura-puraan, tidak menyakiti, kesabaran, ketulusan lurus, pengabdian kepada seorang guru, kemurnian, keteguhan, dan pengendalian diri—
+Kerendahan hati, bebas dari kepura-puraan, tidak menyakiti, kesabaran, kelurusan sikap, pengabdian kepada seorang guru, kemurnian, keteguhan, dan pengendalian diri—
 
 ### Penjelasan
 
-Krishna memulai daftar yang akan disebutnya pengetahuan dengan kerendahan hati, ketulusan, tidak menyakiti, kesabaran, dan kejujuran lurus. Pengabdian kepada guru, kemurnian, keteguhan, dan pengendalian diri melengkapi daftar ayat ini. Semua ini adalah disiplin yang diperlukan bagi pengetahuan tentang diri. Bagian ini memperlakukan perilaku dan pengendalian sang pencari sebagai bagian dari persiapan menuju pengetahuan tersebut.
+Krishna memulai daftar yang akan disebutnya pengetahuan dengan kerendahan hati, ketulusan, tidak menyakiti, kesabaran, dan kelurusan sikap. Pengabdian kepada guru, kemurnian, keteguhan, dan pengendalian diri melengkapi daftar ayat ini. Semua ini adalah disiplin yang diperlukan bagi pengetahuan tentang diri. Bagian ini memperlakukan perilaku dan pengendalian sang pencari sebagai bagian dari persiapan menuju pengetahuan tersebut.
 
 ## 13.9
 
@@ -157,7 +157,7 @@ Dengan tangan dan kaki di mana-mana, dengan mata, kepala, dan mulut di mana-mana
 
 ### Penjelasan
 
-Kenyataan yang diuraikan memiliki tangan, kaki, mata, kepala, mulut, dan telinga di mana-mana serta meliputi seluruh dunia. Tidak ada satu tubuh pun yang membatasi kehadirannya. Banyaknya organ tubuh yang melaluinya makhluk bertindak dan mempersepsi tercakup dalam uraian universal tentang Brahman ini, melanjutkan pernyataan bahwa Krishna adalah pengetahui di setiap medan.
+Kenyataan yang diuraikan memiliki tangan, kaki, mata, kepala, mulut, dan telinga di mana-mana serta meliputi seluruh dunia. Tidak ada satu tubuh pun yang membatasi kehadirannya. Banyaknya organ tubuh yang melaluinya makhluk bertindak dan mempersepsi tercakup dalam uraian universal tentang Brahman ini, melanjutkan pernyataan bahwa Krishna adalah yang mengetahui di setiap medan.
 
 ## 13.15
 
@@ -187,7 +187,7 @@ Tak terbagi, ia berdiri di dalam makhluk-makhluk seolah-olah terbagi. Ia harus d
 
 ### Penjelasan
 
-Brahman tetap tak terbagi meskipun tampak terbagi di antara makhluk-makhluk yang berbeda. Ia menopang mereka, menyerap mereka pada saat peleburan, dan memunculkan mereka ketika mereka timbul kembali. Ayat ini mengatribusikan pemeliharaan, penghancuran, dan penciptaan ulang dunia kepada kenyataan yang sama. Pembagian-pembagian itu berasal dari makhluk-makhluk tempat kenyataan yang tak terbagi itu hadir.
+Brahman tetap tak terbagi meskipun tampak terbagi di antara makhluk-makhluk yang berbeda. Ia menopang mereka, menyerap mereka pada saat peleburan, dan memunculkan mereka ketika mereka timbul kembali. Ayat ini mengatribusikan pemeliharaan, penghancuran, dan penciptaan ulang dunia kepada kenyataan yang sama. Pembagian-pembagian itu terdapat pada makhluk-makhluk tempat kenyataan yang tak terbagi itu hadir.
 
 ## 13.18
 
@@ -207,7 +207,7 @@ Demikianlah medan, pengetahuan, dan apa yang harus diketahui telah dijelaskan se
 
 ### Penjelasan
 
-Krishna merangkum ajaran sebelumnya di bawah medan, pengetahuan, dan yang dapat diketahui. Medan mencakup kondisi-kondisi tubuh dan batin; pengetahuan mencakup disiplin-disiplin yang menuntun pada realisasi; yang dapat diketahui adalah kenyataan yang diuraikan sebagai Brahman. Pemujanya yang memahami hal-hal ini menjadi layak mencapai keadaannya. Dengan demikian bhakti dan pengetahuan dipadukan dalam hasil yang dinyatakan.
+Krishna merangkum ajaran sebelumnya di bawah medan, pengetahuan, dan yang dapat diketahui. Medan mencakup kondisi-kondisi tubuh dan batin; pengetahuan mencakup disiplin-disiplin yang menuntun pada realisasi; yang dapat diketahui adalah kenyataan yang diuraikan sebagai Brahman. Pemujanya yang memahami hal-hal ini menjadi layak mencapai keadaan Krishna. Dengan demikian bhakti dan pengetahuan dipadukan dalam hasil yang dinyatakan.
 
 ## 13.20
 
@@ -217,7 +217,7 @@ Ketahuilah bahwa alam dan roh adalah tanpa awal; ketahuilah pula bahwa perubahan
 
 ### Penjelasan
 
-Alam dan roh, *prakriti* dan *purusha*, keduanya dinyatakan tanpa awal. Alam adalah sumber perubahan-perubahan dan sifat-sifat yang menentukan pengalaman bertubuh. Roh adalah pengalami sadar yang dibedakan dari perubahan-perubahan tersebut. Perpaduan keduanya menjelaskan keberadaan bertubuh, dan ayat-ayat berikutnya menguraikan peran masing-masing dalam tindakan, pengalaman, dan kelahiran kembali.
+Alam dan roh, *prakriti* dan *purusha*, keduanya dinyatakan tanpa awal. Alam adalah sumber perubahan-perubahan dan sifat-sifat yang menentukan pengalaman bertubuh. Roh adalah diri yang sadar dan mengalami, yang dibedakan dari perubahan-perubahan tersebut. Perpaduan keduanya menjelaskan keberadaan bertubuh, dan ayat-ayat berikutnya menguraikan peran masing-masing dalam tindakan, pengalaman, dan kelahiran kembali.
 
 ## 13.21
 
@@ -227,7 +227,7 @@ Alam dikatakan sebagai sebab dalam menghasilkan akibat-akibat dan alat-alat; roh
 
 ### Penjelasan
 
-Alam menghasilkan akibat-akibat dan alat-alat kehidupan bertubuh, termasuk tubuh dan daya-dayanya. Roh adalah pengalami kesenangan dan penderitaan. Krishna menetapkan peran yang berbeda ini kepada alam dan roh: yang satu menyediakan syarat-syarat dan kerja-kerjanya, sedangkan yang lain mengalami apa yang terjadi melaluinya. Ayat berikutnya menjelaskan bagaimana pengalaman ini menjadi ikatan.
+Alam menghasilkan akibat-akibat dan alat-alat kehidupan bertubuh, termasuk tubuh dan daya-dayanya. Roh adalah yang mengalami kesenangan dan penderitaan. Krishna menetapkan peran yang berbeda ini kepada alam dan roh: yang satu menyediakan syarat-syarat dan kerja-kerjanya, sedangkan yang lain mengalami apa yang terjadi melaluinya. Ayat berikutnya menjelaskan bagaimana pengalaman ini menjadi ikatan.
 
 ## 13.22
 
@@ -237,17 +237,17 @@ Roh, yang berada di dalam alam, mengalami sifat-sifat yang lahir dari alam. Kete
 
 ### Penjelasan
 
-Roh mengalami sifat-sifat alam melalui keberadaannya di dalam alam. Keterikatan pada sifat-sifat tersebut menyebabkan kelahiran dalam rahim yang baik dan yang buruk. Ayat ini memberikan uraian langsung tentang kelahiran kembali: pergaulan dan keterikatan mengikat diri sadar pada perwujudan-perwujudan berulang, yang kondisinya berbeda-beda sesuai keterikatan itu. Pengetahuan tentang roh dan alam selanjutnya dikatakan mengakhiri kelahiran lebih lanjut.
+Roh mengalami sifat-sifat alam melalui keberadaannya di dalam alam. Keterikatan pada sifat-sifat tersebut menyebabkan kelahiran dalam rahim yang baik dan yang buruk. Ayat ini memberikan uraian langsung tentang kelahiran kembali: keterhubungan dan keterikatan mengikat diri sadar pada perwujudan-perwujudan berulang, yang kondisinya berbeda-beda sesuai keterikatan itu. Pengetahuan tentang roh dan alam selanjutnya dikatakan mengakhiri kelahiran lebih lanjut.
 
 ## 13.23
 
 ### Makna
 
-Roh tertinggi di dalam tubuh ini juga disebut saksi, pemberi izin, penopang, pengalami, Tuhan yang agung, dan Diri tertinggi.
+Roh tertinggi di dalam tubuh ini juga disebut saksi, pemberi izin, penopang, yang mengalami, Tuhan yang agung, dan Diri tertinggi.
 
 ### Penjelasan
 
-*Puruṣa* yang hadir di dalam tubuh disebut saksi, pemberi izin, penopang, pengalami, Tuhan yang agung, dan Diri tertinggi. Shankara menjelaskan gelar-gelar ini melalui Diri tertinggi. Ramanuja menerapkannya pada diri individual, yang lebih unggul daripada serta mengatur tubuh, indra, dan pikirannya. Pembacaan mereka berbeda mengenai siapa yang dirujuk oleh gelar-gelar tersebut. [3]
+*Puruṣa* yang hadir di dalam tubuh disebut saksi, pemberi izin, penopang, yang mengalami, Tuhan yang agung, dan Diri tertinggi. Shankara menjelaskan gelar-gelar ini melalui Diri tertinggi. Ramanuja menerapkannya pada diri individual, yang lebih unggul daripada serta mengatur tubuh, indra, dan pikirannya. Pembacaan mereka berbeda mengenai siapa yang dirujuk oleh gelar-gelar tersebut. [3]
 
 ## 13.24
 
@@ -257,7 +257,7 @@ Barang siapa mengetahui roh dan alam bersama sifat-sifatnya dengan cara ini tida
 
 ### Penjelasan
 
-Mengetahui roh, alam, dan sifat-sifatnya mengakhiri kelahiran kembali, apa pun cara hidup sang pengetahui. Inilah hasil yang dijanjikan dari memahami pembedaan yang baru saja dijelaskan. Keterikatan roh pada sifat-sifat alam menyebabkan perwujudan berulang; pengetahuan melepaskannya dari ikatan itu. Krishna menyajikan pengetahuan ini sebagai hal yang memadai untuk mencegah kelahiran berikutnya.
+Mengetahui roh, alam, dan sifat-sifatnya mengakhiri kelahiran kembali, apa pun cara hidup orang yang mengetahui. Inilah hasil yang dijanjikan dari memahami pembedaan yang baru saja dijelaskan. Keterikatan roh pada sifat-sifat alam menyebabkan perwujudan berulang; pengetahuan melepaskannya dari ikatan itu. Krishna menyajikan pengetahuan ini sebagai hal yang memadai untuk mencegah kelahiran berikutnya.
 
 ## 13.25
 
@@ -283,11 +283,11 @@ Mereka yang tidak mampu mengetahui diri melalui jalan-jalan sebelumnya dapat mem
 
 ### Makna
 
-Makhluk apa pun yang muncul ke dalam keberadaan, yang bergerak maupun yang tidak bergerak, ketahuilah bahwa ia timbul dari perpaduan medan dan pengetahui medan, yang terbaik di antara para Bharata.
+Makhluk apa pun yang muncul ke dalam keberadaan, yang bergerak maupun yang tidak bergerak, ketahuilah bahwa ia timbul dari perpaduan medan dan yang mengetahui medan, yang terbaik di antara para Bharata.
 
 ### Penjelasan
 
-Setiap makhluk, yang bergerak maupun yang tidak bergerak, timbul melalui perpaduan medan dan pengetahui. Medan menyediakan kondisi-kondisi tubuh dan batin; pengetahui adalah prinsip sadar yang terhubung dengannya. Krishna menerapkan pembedaan ini secara universal, termasuk makhluk yang digolongkan diam maupun yang bergerak. Keberadaan bertubuh mereka bergantung pada perpaduan ini.
+Setiap makhluk, yang bergerak maupun yang tidak bergerak, timbul melalui perpaduan medan dan yang mengetahui. Medan menyediakan kondisi-kondisi tubuh dan batin; yang mengetahui adalah prinsip sadar yang terhubung dengannya. Krishna menerapkan pembedaan ini secara universal, termasuk makhluk yang digolongkan diam maupun yang bergerak. Keberadaan bertubuh mereka bergantung pada perpaduan ini.
 
 ## 13.28
 
@@ -307,7 +307,7 @@ Dengan melihat Tuhan hadir secara setara di mana-mana, seseorang tidak menyakiti
 
 ### Penjelasan
 
-Dengan melihat Tuhan hadir secara setara di mana-mana, sang pengetahui tidak lagi menyakiti diri melalui diri dan mencapai tujuan tertinggi. Menyakiti diri sendiri menyangkut ketidaktahuan yang melaluinya diri diidentikkan dengan tubuh yang binasa dan terikat pada keberadaan fana. Penglihatan yang setara atas Tuhan yang tak binasa menghilangkan kekeliruan itu dan menuntun pada pembebasan.
+Dengan melihat Tuhan hadir secara setara di mana-mana, yang mengetahui tidak lagi menyakiti diri melalui diri dan mencapai tujuan tertinggi. Menyakiti diri sendiri menyangkut ketidaktahuan yang melaluinya diri diidentikkan dengan tubuh yang binasa dan terikat pada keberadaan fana. Penglihatan yang setara atas Tuhan yang tak binasa menghilangkan kekeliruan itu dan menuntun pada pembebasan.
 
 ## 13.30
 
@@ -317,7 +317,7 @@ Barang siapa melihat semua tindakan dilakukan oleh alam semata, dan melihat diri
 
 ### Penjelasan
 
-Semua tindakan dilakukan oleh alam; diri bukanlah pelaku. Krishna menyebut pengakuan atas dua kenyataan ini sebagai penglihatan sejati. Aktivitas tubuh, fungsi indra, dan proses mental termasuk milik alam. Diri sadar yang mengetahuinya tidak melakukannya. Pembedaan antara aktivitas alam dan ketidakpelakuan diri ini menjelaskan bagaimana pengetahuan membebaskan diri dari ikatan.
+Semua tindakan dilakukan oleh alam; diri bukanlah pelaku. Krishna menyebut pengakuan atas dua kenyataan ini sebagai penglihatan sejati. Aktivitas tubuh, fungsi indra, dan proses mental termasuk milik alam. Diri sadar yang mengetahuinya tidak melakukannya. Pembedaan antara aktivitas alam dan keadaan diri yang bukan pelaku ini menjelaskan bagaimana pengetahuan membebaskan diri dari ikatan.
 
 ## 13.31
 
@@ -327,7 +327,7 @@ Ketika seseorang melihat keberadaan makhluk-makhluk yang terpisah itu bertumpu p
 
 ### Penjelasan
 
-Sang pengetahui melihat makhluk-makhluk yang terpisah itu bertumpu pada satu kenyataan dan meluas darinya. Melihat kesatuan ini dan manifestasinya dikatakan sebagai pencapaian Brahman. Ayat ini mengulang uraian tentang kenyataan yang tak terbagi yang hadir di antara makhluk-makhluk yang terbagi, kini menyatakan hasil pembebasan dari mengetahui dasar bersama mereka.
+Yang mengetahui melihat makhluk-makhluk yang terpisah itu bertumpu pada satu kenyataan dan meluas darinya. Melihat kesatuan ini dan manifestasinya dikatakan sebagai pencapaian Brahman. Ayat ini mengulang uraian tentang kenyataan yang tak terbagi yang hadir di antara makhluk-makhluk yang terbagi, kini menyatakan hasil pembebasan dari mengetahui dasar bersama mereka.
 
 ## 13.32
 
@@ -353,26 +353,26 @@ Ruang meliputi segala sesuatu tanpa ternoda olehnya; kehalusannya memungkinkanny
 
 ### Makna
 
-Sebagaimana satu matahari menerangi seluruh dunia ini, Bharata, demikian pula pengetahui medan menerangi seluruh medan.
+Sebagaimana satu matahari menerangi seluruh dunia ini, Bharata, demikian pula yang mengetahui medan menerangi seluruh medan.
 
 ### Penjelasan
 
-Satu matahari menerangi seluruh dunia; satu pengetahui menerangi seluruh medan. Tubuh, indra, dan daya-daya mental diketahui melalui kehadiran diri yang sadar. Dengan demikian diri dibedakan dari medan yang dibuatnya tampak, sebagaimana matahari yang menerangi dibedakan dari dunia yang menerima cahayanya.
+Satu matahari menerangi seluruh dunia; satu diri yang mengetahui menerangi seluruh medan. Tubuh, indra, dan daya-daya mental diketahui melalui kehadiran diri yang sadar. Dengan demikian diri dibedakan dari medan yang dibuatnya tampak, sebagaimana matahari yang menerangi dibedakan dari dunia yang menerima cahayanya.
 
 ## 13.35
 
 ### Makna
 
-Mereka yang mengetahui, melalui mata pengetahuan, pembedaan antara medan dan pengetahui, serta pembebasan dari alam makhluk-makhluk, mencapai yang tertinggi.
+Mereka yang mengetahui, melalui mata pengetahuan, pembedaan antara medan dan yang mengetahui, serta pembebasan dari alam makhluk-makhluk, mencapai yang tertinggi.
 
 ### Penjelasan
 
-Mereka yang membedakan medan dari pengetahuinya dan memahami pembebasan dari alam mencapai yang tertinggi. “Mata pengetahuan” adalah daya pembeda yang diajarkan sepanjang bab ini. Objeknya adalah baik perbedaan antara tubuh dan diri maupun pembebasan dari perpaduan dengan alam yang menghasilkan keterikatan dan kelahiran berulang.
+Mereka yang membedakan medan dari yang mengetahuinya dan memahami pembebasan dari alam mencapai yang tertinggi. “Mata pengetahuan” adalah daya pembeda yang diajarkan sepanjang bab ini. Objeknya adalah baik perbedaan antara tubuh dan diri maupun pembebasan dari perpaduan dengan alam yang menghasilkan keterikatan dan kelahiran berulang.
 
 ## Sumber
 
-1. **Bhagavad Gita, Bab 13, teks Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Bab 13, teks Sanskerta.** Dewanagari yang ditampilkan dan IAST yang dihasilkannya mengikuti transkripsi Sanskerta klasik dalam koleksi `gita/gita`, revisi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan koreksi transkripsi lokal yang dicatat oleh fitur pembaca ini. Terjemahan dan komentar modern dari sumber asal tidak diimpor. [Sumber Sanskerta pada revisi yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini ditulis secara orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIII.** Pembanding domain publik untuk urutan dan peristilahan bab ini. Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang. [Bab XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
 
-3. **Komentar Sanskerta tradisional tentang medan dan pengetahuinya.** Shankara dan Ramanuja menjelaskan hubungan antara pengetahuan individual dan Tuhan secara berbeda. Bab ini mempertahankan pertanyaan lokal pada 13.1; proyek tersebut menomori jawaban pembuka Krishna sebagai 13.1, satu angka lebih rendah daripada pembaca ini. [Teks Sanskerta dan komentar Bab 13](https://www.bhagavadgita.eu/en/?cat=12).
+3. **Komentar Sanskerta tradisional tentang medan dan yang mengetahuinya.** Shankara dan Ramanuja menjelaskan hubungan antara proses mengetahui pada diri individual dan Tuhan secara berbeda. Bab ini mempertahankan pertanyaan lokal pada 13.1; proyek tersebut menomori jawaban pembuka Krishna sebagai 13.1, satu angka lebih rendah daripada fitur pembaca ini. [Teks Sanskerta dan komentar Bab 13](https://www.bhagavadgita.eu/en/?cat=12).

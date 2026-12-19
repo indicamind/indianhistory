@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata and introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore warrior rather than warlord and avoid implying fighting already completed in the chapter title; explicit original-English-to-Thai provenance in excerpt, Explanation introduction and Telang source note; literal twice-born; Baladeva immeasurable rather than innumerable; kettledrums rather than merely large drums; horns without an unsupported animal-material qualification; mighty arms belonging unambiguously to Subhadra’s son; male brothers/sons and grandsons as descendants rather than ambiguous nephews; brothers-in-law without narrowing to the wife’s siblings. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata and introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore warrior rather than warlord and avoid implying fighting already completed in the chapter title; explicit original-English-to-Thai provenance in excerpt, Explanation introduction and Telang source note; literal twice-born; Baladeva immeasurable rather than innumerable; kettledrums rather than merely large drums; horns without an unsupported animal-material qualification; mighty arms belonging unambiguously to Subhadra’s son; male brothers/sons and grandsons as descendants rather than ambiguous nephews; brothers-in-law without narrowing to the wife’s siblings. Corrections applied; source committed and current website verification passed.",
     "1.1–1.6 retain Dhritarashtra MY SONS versus PANDU SONS, sacred dharma-field/Kurukshetra and eagerness to fight; Sanjaya narrates Duryodhana surveying Pandava formation then addressing Drona; Drupada’s intelligent son Dhrishtadyumna is Drona’s pupil and opposing commander. Yuyudhana/Virata/Drupada equal Bhima and Arjuna in battle and great-chariot-warrior status; Dhrishtaketu/Chekitana/powerful Kashi king/Purujit/Kuntibhoja/Shaibya retained. Brave Yudhamanyu/vigorous Uttamaujas/Subhadra’s son Abhimanyu/all Draupadi sons all mighty chariot warriors retained.",
     "1.7–1.12 retain twice-born Drona as Brahmin with second religious initiation explained, Drona himself/Bhishma/Karna/victorious Kripa/Ashvatthama/Vikarna/Somadatta’s son, other heroes ready to die for Duryodhana with varied weapons and battle skill. Selected 1.10 Meaning retains own Bhishma-protected force INSUFFICIENT versus enemy Bhima-protected force SUFFICIENT. Complete Explanation distinguishes Shridhara insufficient/unable to face enemy from Baladeva immeasurable/unlimited, anxiety versus boast, same Sanskrit and both readings explaining next command, citations [2,3]. All commanders protect Bhishma from assigned approaches; Bhishma’s lion roar/conch gladdens Duryodhana.",
     "1.13–1.18 retain conches/kettledrums/small drums/horns sounding simultaneously with tremendous uproar; Madhava Krishna/Pandu son Arjuna great white-horse chariot and divine conches. Hrishikesha/Panchajanya, Dhananjaya/Devadatta, Bhima Vrikodara/great Paundra; Kunti’s kingly son Yudhishthira/Anantavijaya, Nakula/Sughosha, Sahadeva/Manipushpaka identify all five brothers. Great archer Kashi king/maharatha Shikhandi/Dhrishtadyumna/Virata/unconquered Satyaki, Drupada/Draupadi sons/Subhadra’s mighty-armed son each blow conches. Lord of earth addresses Dhritarashtra as Sanjaya’s listener, not Arjuna.",
@@ -88,8 +88,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify the full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "4a4a25dc8efd1cc8e1b119aeeb68d34df9193aac8fd1b5fb950520465349fcb8",
-  "correctionsAppliedAtCommitBaseline": "959cacc01488df8e9c0fdaf98ea207f47994b653"
+  "correctionsAppliedAtCommitBaseline": "959cacc01488df8e9c0fdaf98ea207f47994b653",
+  "verifiedSourceCommit": "c8a5c2133d123c2710ee179b9a7602a73d0d0f92",
+  "commentarySourceCommit": "c8a5c2133d123c2710ee179b9a7602a73d0d0f92"
 }

@@ -1,0 +1,247 @@
+{
+  "language": "id",
+  "chapter": 18,
+  "versePairs": 78,
+  "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-18.md",
+  "translationSha256BeforeCorrections": "6f1a6cad806f346e9c43f88d379ae309a3b98e0ca82c811a8281455ebb4a39fa",
+  "reviewedAtSourceCommit": "fb8f994a08478217a892eda282f44542f794595a",
+  "completeProseCompared": true,
+  "comparedVersePairs": 78,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt including detailed qualifier",
+    "tags",
+    "complete introduction",
+    "all78 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all78 full Meaning/Explanation pairs and all3 complete Sources with approved English. Proposed corrections restore DETAILED qualifier and English-intermediary provenance, explicit REFUGE, DESTROYER Keshi, DISCERNMENT versus general wisdom, FIVE CAUSES rather than the analysis as cause, conclusive and presiding terminology, CLAIMING rather than confession, THREE FORMS rather than merely a count of three, strenuous EXERTION rather than tension alone, BOASTING rather than pride alone, EQUANIMITY, MALICIOUS rather than envious, SHOULD NOT rather than not required, STRAIGHTFORWARDNESS/REALISED understanding, Arjuna BELONGING TO VARNA rather than merely following it, CATTLE rather than all livestock, the personal BEING rather than a form, incurring wrong rather than error, CRAVING, EATING LIGHTLY rather than enough, metaphysical EGOISM rather than selfishness alone, knowing KRISHNA IN TRUTH, mechanism qualification as approved separately in Meaning/Explanation, divine compulsion, WHOLE BEING and ABIDING STATE rather than form and eternal place. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "18.1–18.10 retain distinct SAMNYASA RENUNCIATION/TYAGA RELINQUISHMENT requested, mighty HRISHIKESHA/KESHI DESTROYER. SAMNYASA layaside ACTIONS DESIRED RESULTS versus TYAGA FRUITS ALL ACTIONS, objects distinguish definitions. SOME ACTION FAULTY ABANDON/OTHERS SACRIFICE-GIVING-AUSTERITY CONTINUE, Krishna settledjudgement THREEFOLD follows. ALL3 PRACTICES PURIFY understanding therefore DO NOT ABANDON, EVEN THESE NO ATTACHMENT/NO FRUIT CLAIM firmconsidered judgement. PRESCRIBED DUTY ABANDON DELUSION TAMASIC/NOT FITTING, PAINFUL/BODILY HARDSHIP FEAR RAJASIC/NO TRUE RELINQUISHMENT FRUIT; DUTY OUGHT DONE +NO ATTACHMENT/FRUIT SATTVIC. CLEAR DISCERNING DOUBTFREE renouncer NEITHER HATE DISAGREEABLE NOR CLING AGREEABLE, attractionaversion not determineacceptedduty.",
+    "18.11–18.20 retain EMBODIED cannotABANDON ALL ACTION COMPLETELY/FRUIT RELINQUISHER true renouncer. POST-DEATH UNWANTED/WANTED/MIXED FRUIT NONRELINQUISHERS, NEVER RENOUNCERS. FIVE CAUSES EVERY ACTION via CONCLUSIVE SANKHYA: BODILY BASIS/AGENT/VARIOUS INSTRUMENTS inclSENSES/VARIOUS EFFORTS inclVITALBREATH FUNCTIONS/DIVINE FIFTH, DAIVA commentarial DIVINE PRESIDING POWERS OR LORD GOVERNANCE. ALL BODY/SPEECH/MIND ACTS RIGHT OR WRONG samefive. ISOLATED SELF ALONE AGENT error UNCULTIVATED UNDERSTANDING/NOT TRUE SEEING, not denialofanyindividualagencyinalltraditions.18.17 NO EGOISTIC CLAIM/UNSTAINED UNDERSTANDING EVEN KILL THESEPEOPLE NEITHER KILLS NOR BOUND, explicit violence and karmicimmunity claim retained. SHANKARA ULTIMATE SELF NONAGENCY versus RAMANUJA INDIVIDUAL AGENCY DEPENDENT INDWELLING LORD. KNOWLEDGE-KNOWN-KNOWER impulse versus INSTRUMENT-ACT-AGENT constitution ofact. EACH KNOWLEDGE/ACT/AGENT THREEFORMS byGUNAS. SATTVIC ONE IMPERISHABLE UNDIVIDED REALITY ALL BEINGS, SHANKARA ONE UNDIVIDED SELF versus RAMANUJA COMMON IMPERISHABLE NATURE INDIVIDUAL SELVES, unity AND differingidentity retained.",
+    "18.21–18.30 retain RAJASIC KNOWLEDGE MANY DISTINCT SEPARATELY CONSTITUTED REALITIES; TAMASIC ONE LIMITED FRAGMENT AS WHOLE/NO SOUND REASON/NO REALITY GRASP/CONFINED SCOPE. SATTVIC PRESCRIBED ACT NO ATTACHMENT/ATTRACTION/AVERSION/FRUIT DESIRE; RAJASIC DESIREDOBJECTS OR EGOISTIC SELFASSERTION/MUCH STRAIN EXERTION; TAMASIC DELUSION/NO REGARD CONSEQUENCES-LOSS-INJURY-CAPACITY, allfour omissions. SATTVIC AGENT NO ATTACHMENT/NO EGOISTIC BOAST/PERSEVERANCE-ENTHUSIASM/UNCHANGED SUCCESS-FAILURE/EQUANIMITY. RAJASIC ATTACHMENT/FRUIT SEEK/GREED/INJURIOUS/IMPURE/ELATION-GRIEF; TAMASIC UNCOLLECTED/UNCULTIVATED/OBSTINATE/DECEITFUL/MALICIOUS/LAZY/DESPONDENT/ENDLESS POSTPONEMENT all8. BUDDHI UNDERSTANDING/DHRITI PERSEVERANCE FULLY SEPARATELY threequalities. SATTVIC UNDERSTANDING ENGAGE-WITHDRAW/SHOULD-SHOULDNOT DO/DANGER-SECURITY/BONDAGE-LIBERATION, normativeprohibition not merely optional act.",
+    "18.31–18.40 retain RAJASIC DHARMA-ADHARMA/DUTY-NONDUTY INACCURATE KNOWING versus TAMASIC DARK COVERED ADHARMA AS DHARMA/ALL REVERSED. SATTVIC UNWAVERING PERSEVERANCE MIND/VITALBREATH/SENSE ACTIVITIES YOGA disciplined; RAJASIC holds DHARMA-PLEASURE-MATERIALGAIN ATTACHED FRUITS; TAMASIC UNDISCERNING CLINGS SLEEP-FEAR-GRIEF-DESPONDENCY-CONCEIT. THREE HAPPINESS PRACTICE DELIGHT/END SUFFERING, SATTVIC POISON FIRST/NECTAR OUTCOME/SELF UNDERSTANDING CLARITY; RAJASIC SENSE-OBJECT CONTACT NECTAR FIRST/POISON OUTCOME; TAMASIC DELUDES FIRST AND THROUGHOUT/SLEEP-INDOLENCE-HEEDLESSNESS. NO BEING EARTH OR GODS HEAVEN FREE THREE NATURE GUNAS, completesallclassifications beforevarna.",
+    "18.41–18.50 retain BRAHMIN/KSHATRIYA/VAISHYA/SHUDRA DUTIES GUNAS OWN SVABHAVA NATURE, no modern rewriting as free careerchoice. BRAHMIN CALM/SENSE RESTRAINT/AUSTERITY/PURE/PATIENCE/STRAIGHTFORWARD/KNOWLEDGE/REALISED UNDERSTANDING/FAITH SACRED TEACHING, JNANA-VIJNANA and ASTIKYA explained. KSHATRIYA COURAGE/VIGOUR/PERSEVERE/CAPABLE/NO BATTLE RETREAT/GENEROUS/GOVERN, ARJUNA VARNA explicitrefusalflight. VAISHYA AGRICULTURE/CATTLE TEND/TRADE, SHUDRA SERVICE, fromrespectivenatures. OWN RESPECTIVE WORK DEVOTED→FULFILMENT, followsFOUR CASTE DUTIES, WORSHIP THROUGH OWN WORK SOURCE ALL BEINGS/PERVADES ALL→FULFILMENT. OWN DHARMA IMPERFECT BETTER ANOTHERS WELL DONE/OWN NATURE WORK NO WRONGDOING, dutiescontext18.41–44 and worship18.46 not removed. NATUREBORN WORK FAULTS STILL NOT ABANDON/ALL UNDERTAKINGS FAULT SMOKE FIRE. UNATTACHED UNDERSTANDING EVERYWHERE/SELF GOVERN/NO CRAVING RENUNCIATION→HIGHEST NAISHKARMYASIDDHI FREEDOM ACTION. FULFILLED PERSON→BRAHMAN SUPREME KNOWLEDGE CULMINATION, next3FIT conditionsnotautomaticstate.",
+    "18.51–18.60 retain PURIFIED UNDERSTANDING/SELF GOVERN PERSEVERANCE/RELINQUISH SENSEOBJECTS SOUND/NO ATTRACTION-AVERSION; SOLITUDE/LIGHT EATING/SPEECH-BODY-MIND GOVERN/ALWAYS MEDITATION/DISPASSION; EGOISM/DOMINEERING POWER/ARROGANCE/DESIRE/ANGER/POSSESSIVENESS RELEASE/NO MINE/PEACE→FIT BRAHMAN, not nonattachmentonly. ESTABLISHED BRAHMAN CLEAR SERENE SELF/NEITHER GRIEVES NOR CRAVES/EQUAL ALL→SUPREME KRISHNA DEVOTION. DEVOTION→KNOW HIM IN TRUTH WHO AND GREATNESS→ENTER HIM, sequence preserved no forced identity interpretation. EVEN ALWAYS ALL ACTIONS continuing/REFUGE HIM→ETERNAL IMPERISHABLE STATE BY GRACE. MENTALLY ALL ACTS HIM/HIM HIGHEST AIM/BUDDHIYOGA/CONSTANT MIND. ATTEND HIM→ALL DIFFICULTIES CROSS GRACE versus EGOISTIC REFUSAL LISTEN→LOST/RUIN/DESTRUCTION. EGOISTIC I WILL NOT FIGHT FUTILE/OWN NATURE IMPELS, bound OWN NATURE WORK WILL EVEN UNWILLING DO CURRENTLY REFUSED DELUDED, no optional weakening compulsion.",
+    "18.61–18.70 retain LORD EVERYHEART/CAUSE ALL REVOLVE MAYA/MOUNTED MECHANISM Meaning, AS THOUGH qualifier Explanation separatelyasEnglish, divinegovernance follows NATURE COMPEL. REFUGE HIM ALONE WHOLE BEING→HIGHEST PEACE/ABIDING STATE BY GRACE, state not physicalabode substitution. MORE HIDDEN KNOWLEDGE FULL REFLECTION THEN ACT AS CHOOSE, maintained alongside preceding compulsion no harmonising. SUPREME SECRET AGAIN BECAUSE DEEPLY DEAR/FOR ARJUNA GOOD. MIND HIM/DEVOTEE/WORSHIP/BOW/CERTAIN HIM ALONE TRUE PROMISE/DEAR, repeats9.34.18.66 ALL DHARMAS RELINQUISH/REFUGE ME ALONE/ALL WRONGDOING-SINS LIBERATE/DO NOT GRIEVE, no narrowing ALL or withholding promise. SHANKARA ABANDON ACTS/SELF KNOWLEDGE ESTABLISH versus RAMANUJA AGENCY-FRUITS SURRENDER WHILE DEDICATED DUTIES PERFORMED plus BURDENSOME EXPIATORY RITES ABANDON RELY LORD, BOTH full readings kept. NEVER TEACH FOUR NO AUSTERITY/NO DEVOTION/UNWILLING LISTEN/FAULTFINDING HIM; HIGHESTSECRET EXPLAIN AMONG DEVOTEES SUPREME DEVOTION→CERTAIN HIM, not unrestrictedteaching guarantee. NO HUMAN DEARER SERVICE/NO EARTH PERSON WILL BE DEARER, associatedteacher18.68. STUDY DHARMIC DIALOGUE worship KNOWLEDGE SACRIFICE inKRISHNA JUDGEMENT.",
+    "18.71–18.78 retain EVEN HEAR FAITH/NO HOSTILITY→FREED/BLESSED WORLDS MERITORIOUS ACTORS, absence hostilefaultfinding qualifies. KRISHNA SINGLEPOINTED ATTENTION? IGNORANCEBORN BEWILDERMENT DESTROYED? recalls2.7. ARJUNA DELUSION GONE/GRACE REMEMBRANCE RECOVERED/STEADY DOUBTFREE/I WILL DO WHAT YOU SAY, explicitly REVERSES REFUSAL FIGHT. SANJAYA TO DHRITARASHTRA WONDROUS VASUDEVA-KRISHNA/PARTHA-ARJUNA DIALOGUE/HAIR ON END. VYASA GRACE SUPREME SECRET YOGA HEARD DIRECTLY KRISHNA LORD YOGA HIMSELF SPEAKING, not changed to authorshipclaim. AGAINANDAGAIN REMEMBER SACRED KESHAVA DIALOGUE→REJOICE AGAIN; HARI UNIVERSALFORM RECALL CH11→GREAT AMAZEMENT/RENEWED JOY. FINAL WHERE KRISHNA LORD YOGA AND ARJUNA BOWBEARER FORTUNE/VICTORY/FLOURISHING/STEADFAST RIGHT POLICY/SANJAYA CONVICTION, links DIVINE PRESENCE AND ARMED ACTION not merely pacific spirituality.",
+    "All3 Sources retain gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generatedIAST/local transcription corrections/no modernupstream translations-commentary/Unlicense. TELANG1882 Sacred Books EastVIII ChapterXVIII PUBLICDOMAIN sequence/terminology comparison, ORIGINAL ENGLISH based displayedSanskrit translated Indonesian NOT reproducedTelang. Source3 ORIGINAL SHANKARA/RAMANUJA DISTINCT AGENCY/KNOWLEDGE UNITY/RELINQUISHMENT18.66 READINGS, explicitly NOT ONE DOCTRINE; chapterlink and fivecauses18.14/agency18.16/knowledge18.20/refuge18.66 links retained. All8URLs/citationmarkers/English-derived sourceHash/textSourceHash/identifiers unchanged. English and originalSanskrit unchanged. Full comparison complete; manuscript unchanged and uncounted pending appliedcorrections/sourcecommit/verification."
+  ],
+  "corrections": [
+    {
+      "before": "Makna orisinal dan penjelasan kontekstual atas seluruh 78 ayat dalam bab penutup Gita.",
+      "after": "Makna dan penjelasan kontekstual terperinci atas seluruh 78 ayat dalam bab penutup Gita, diterjemahkan dari tulisan orisinal berbahasa Inggris.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Makna** menyajikan terjemahan bahasa Sanskerta ke dalam bahasa Indonesia.",
+      "after": "Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "after": "Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat.",
+      "occurrences": 1
+    },
+    {
+      "before": "lalu memerintahkan pengabdian dan penyerahan diri kepada-Nya.",
+      "after": "lalu memerintahkan pengabdian dan tindakan berlindung kepada-Nya.",
+      "occurrences": 1
+    },
+    {
+      "before": "penakluk Keshi",
+      "after": "pembinasa Keshi",
+      "occurrences": 1
+    },
+    {
+      "before": "Orang-orang yang bijaksana menggambarkan penanggalan",
+      "after": "Orang-orang yang memiliki daya pembeda menggambarkan penanggalan",
+      "occurrences": 1
+    },
+    {
+      "before": "dipenuhi kejernihan, bijaksana, dan bebas dari keraguan",
+      "after": "dipenuhi kejernihan, memiliki daya pembeda, dan bebas dari keraguan",
+      "occurrences": 1
+    },
+    {
+      "before": "Orang yang melepaskan dan bijaksana",
+      "after": "Orang yang melepaskan dan memiliki daya pembeda",
+      "occurrences": 1
+    },
+    {
+      "before": "Pelajarilah dariku, wahai yang berlengan perkasa, kelima sebab ini yang dinyatakan dalam analisis Sankhya yang menentukan bagi terlaksananya setiap tindakan.",
+      "after": "Pelajarilah dariku, wahai yang berlengan perkasa, kelima sebab ini bagi terlaksananya setiap tindakan, sebagaimana dinyatakan dalam analisis Sankhya yang konklusif.",
+      "occurrences": 1
+    },
+    {
+      "before": "uraian yang menentukan tentang tindakan dan sebab-sebabnya",
+      "after": "uraian konklusif tentang tindakan dan sebab-sebabnya",
+      "occurrences": 1
+    },
+    {
+      "before": "kuasa ilahi yang membimbing atau tata kelola Tuhan",
+      "after": "kuasa-kuasa ilahi yang memimpin atau tata kelola Tuhan",
+      "occurrences": 1
+    },
+    {
+      "before": "pengakuan egoistik",
+      "after": "klaim egoistik",
+      "occurrences": 2
+    },
+    {
+      "before": "masing-masing dikatakan berjumlah tiga",
+      "after": "masing-masing dikatakan memiliki tiga bentuk",
+      "occurrences": 1
+    },
+    {
+      "before": "Tindakan yang dilakukan dengan banyak ketegangan",
+      "after": "Tindakan yang dilakukan dengan pengerahan tenaga yang besar",
+      "occurrences": 1
+    },
+    {
+      "before": "Pelaksanaannya yang penuh ketegangan terikat pada keinginan",
+      "after": "Pelaksanaannya yang menuntut pengerahan tenaga yang besar terikat pada hasrat",
+      "occurrences": 1
+    },
+    {
+      "before": "bebas dari keterikatan dan kesombongan egoistik",
+      "after": "bebas dari keterikatan dan sikap membual yang egoistik",
+      "occurrences": 2
+    },
+    {
+      "before": "Ketidakterikatan dan ketenangan batin",
+      "after": "Ketidakterikatan dan keseimbangan batin",
+      "occurrences": 1
+    },
+    {
+      "before": "pendengki",
+      "after": "berniat buruk",
+      "occurrences": 2
+    },
+    {
+      "before": "apa yang harus dan tidak harus dilakukan",
+      "after": "apa yang patut dan tidak patut dilakukan",
+      "occurrences": 1
+    },
+    {
+      "before": "orang yang tidak bijaksana",
+      "after": "orang yang tidak memiliki daya pembeda",
+      "occurrences": 2
+    },
+    {
+      "before": "kesabaran, ketulusan, pengetahuan",
+      "after": "kesabaran, kelurusan sikap, pengetahuan",
+      "occurrences": 2
+    },
+    {
+      "before": "pemahaman yang terwujud",
+      "after": "pemahaman yang dihayati secara langsung",
+      "occurrences": 3
+    },
+    {
+      "before": "tugas varna yang diikuti Arjuna",
+      "after": "tugas varna Arjuna",
+      "occurrences": 1
+    },
+    {
+      "before": "pemeliharaan ternak",
+      "after": "pemeliharaan sapi",
+      "occurrences": 2
+    },
+    {
+      "before": "wujud yang darinya segala makhluk muncul",
+      "after": "Dia yang darinya segala makhluk muncul",
+      "occurrences": 1
+    },
+    {
+      "before": "tidak terkena kesalahan",
+      "after": "tidak menanggung kesalahan",
+      "occurrences": 1
+    },
+    {
+      "before": "bebas dari keinginan",
+      "after": "bebas dari hasrat",
+      "occurrences": 1
+    },
+    {
+      "before": "ketiadaan keinginan",
+      "after": "ketiadaan hasrat",
+      "occurrences": 1
+    },
+    {
+      "before": "makan secukupnya",
+      "after": "makan sedikit",
+      "occurrences": 2
+    },
+    {
+      "before": "keegoisan",
+      "after": "keakuan",
+      "occurrences": 5
+    },
+    {
+      "before": "seseorang tidak bersedih dan tidak pula menginginkan",
+      "after": "seseorang tidak bersedih dan tidak pula mendambakan",
+      "occurrences": 1
+    },
+    {
+      "before": "setelah mengenalku dalam kebenaran",
+      "after": "setelah mengenalku sebagaimana aku sesungguhnya",
+      "occurrences": 1
+    },
+    {
+      "before": "Melalui pengabdian, seseorang mengenal Krishna dalam kebenaran—baik siapa dirinya maupun keagungannya.",
+      "after": "Melalui pengabdian, seseorang mengenal Krishna sebagaimana ia sesungguhnya—baik siapa Krishna maupun keagungannya.",
+      "occurrences": 1
+    },
+    {
+      "before": "melalui maya-Nya, seolah terpasang pada suatu mekanisme",
+      "after": "melalui maya-Nya, terpasang pada suatu mekanisme",
+      "occurrences": 1
+    },
+    {
+      "before": "Arjuna yang didorong oleh kodratnya sendiri",
+      "after": "Arjuna yang dipaksa oleh kodratnya sendiri",
+      "occurrences": 1
+    },
+    {
+      "before": "segenap wujudmu",
+      "after": "segenap keberadaanmu",
+      "occurrences": 1
+    },
+    {
+      "before": "segenap wujudnya",
+      "after": "segenap keberadaannya",
+      "occurrences": 1
+    },
+    {
+      "before": "tempat yang abadi",
+      "after": "keadaan yang langgeng",
+      "occurrences": 2
+    },
+    {
+      "before": "Dua ayat berikutnya memuat perintah terakhir tentang pengabdian dan penyerahan diri.",
+      "after": "Dua ayat berikutnya memuat perintah terakhir tentang pengabdian dan tindakan berlindung kepada-Nya.",
+      "occurrences": 1
+    },
+    {
+      "before": "Krishna memerintahkan pelepasan semua dharma dan penyerahan diri kepada-Nya semata",
+      "after": "Krishna memerintahkan pelepasan semua dharma dan tindakan berlindung kepada-Nya semata",
+      "occurrences": 1
+    },
+    {
+      "before": "dicatat oleh pembaca ini",
+      "after": "dicatat oleh fitur pembaca ini",
+      "occurrences": 1
+    },
+    {
+      "before": "Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "after": "Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter18 and the whole Indonesian edition."
+}

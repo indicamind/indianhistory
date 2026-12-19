@@ -26,7 +26,7 @@
     "15.10–15.12 retain DELUDED FAIL TO PERCEIVE self DEPARTING/REMAINING/EXPERIENCING WITH QUALITIES; KNOWLEDGE-EYE DOES PERCEIVE. STRIVING YOGIS perceive SELF IN THEMSELVES; UNPREPARED SELVES/DEFICIENT UNDERSTANDING do NOT EVEN IF STRIVE, effort needs preparation AND discernment, no promise effort alone sufficient. SUN RADIANCE WHOLE WORLD/MOON/FIRE ALL HIS, opens sustaining-power sequence light/EARTH SUPPORT/PLANT NOURISHMENT/FOOD DIGESTION.",
     "15.13–15.16 retain ENTER EARTH/SUSTAIN BEINGS BY HIS POWER, SOMA FULL NOURISHING SAP nourishes ALL PLANTS, SOMA explicitly MOON as understood HERE, sources stated directly without modern softening. UNIVERSAL DIGESTIVE FIRE in LIVING BODIES, BOTH PRANA AND APANA VITAL BREATHS, FOUR FOOD KINDS/modes CHEW/DRINK/LICK/SUCK. EVERY HEART divine seat, MEMORY AND KNOWLEDGE AND THEIR DISAPPEARANCE from HIM, ALL VEDAS KNOW HIM ALONE, MAKER VEDANTA/KNOWER VEDAS, knowing FACULTY AND GOAL. TWO PERSONS PERISHABLE/IMPERISHABLE, ALL BEINGS PERISHABLE/UNCHANGED ONE IMPERISHABLE. PRECISE IDENTIFICATION DEBATED: SHANKARA second UNMANIFEST CAUSAL POWER; RAMANUJA BOUND AND LIBERATED SELVES; OTHERS changing BODIES/ENDURING EXPERIENCER, none collapsed into single interpretation. Pair prepares FURTHER THIRD distinction.",
     "15.17–15.20 retain HIGHEST PERSON ANOTHER DISTINCT FROM BOTH prior categories, SUPREME SELF/IMPERISHABLE LORD/ENTERS AND SUSTAINS ALL THREE WORLDS, support exceeds both. KRISHNA HIMSELF TRANSCENDS PERISHABLE/HIGHER EVEN IMPERISHABLE, recognised WORLD AND VEDA PURUSHOTTAMA, HIGHEST OF THREE. UNDELUDED KNOWING HIM AS SUPREME PERSON KNOWS WHOLE and WORSHIPS WHOLE BEING, BHARATA address, complete DEVOTION directly from supremacy knowledge. MOST SECRET TEACHING/SINLESS ADDRESS/UNDERSTANDING makes TRULY WISE AND ACCOMPLISHED WHAT TO ACCOMPLISH, final BHARATA; alltree/detachment/selfrelation/supremacy teachings gathered.",
-    "All5 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, already-present displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXV public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated Nepali not reproduced Telang. SHANKARA/RAMANUJA ORIGINAL SANSKRIT AMSHA15.7/individual-divine relationship readings;15.16 differing perishable/imperishable identifications distinguished;15.13–14 SOMA MOON and FOUR FOOD MODES with SOME CATEGORY VARIATION preserved. All SIX URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections applied; source commit and verification remain."
+    "All5 Sources retain fixed gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b, already-present displayed DEVANAGARI/generated IAST/local corrections/no modern UPSTREAM imports/Unlicense. Telang1882 Sacred Books of the East volumeVIII ChapterXV public-domain sequence/terminology comparison, ORIGINAL ENGLISH writing translated Nepali not reproduced Telang. SHANKARA/RAMANUJA ORIGINAL SANSKRIT AMSHA15.7/individual-divine relationship readings;15.16 differing perishable/imperishable identifications distinguished;15.13–14 SOMA MOON and FOUR FOOD MODES with SOME CATEGORY VARIATION preserved. All SIX URLs/citations/sourceHash/textSourceHash/metadata identifiers unchanged. English and original Sanskrit unchanged. Corrections applied; source committed and current website verification passed."
   ],
   "corrections": [
     {
@@ -95,7 +95,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit source first, then verify the current committed application build, generated content, scripture/search services, social previews and local HTTP.",
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
   "translationSha256AfterCorrections": "c612f432ae573080549484811f62869be0160b06e23a3524304a24616e213d2d",
-  "correctionsAppliedAtCommitBaseline": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca"
+  "correctionsAppliedAtCommitBaseline": "cc5e75e2d814b5d335dd24ebb5980ca36f4bceca",
+  "verificationPassed": true,
+  "verifiedSourceCommit": "8d9e75f09e4507b0c74b3b8604f5003414b84a9a",
+  "commentarySourceCommit": "8d9e75f09e4507b0c74b3b8604f5003414b84a9a"
 }

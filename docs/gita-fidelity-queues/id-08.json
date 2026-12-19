@@ -1,0 +1,92 @@
+{
+  "language": "id",
+  "chapter": 8,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationFile": "content/translations/id/articles/bhagavad-gita-chapter-08.md",
+  "translationSha256BeforeCorrections": "b0d211443cb3c0b4e03ca6f5091e3a3a8a3229c70e3cfdc92b9da76c980c11c5",
+  "reviewedAtSourceCommit": "19a769d976b190b4fa6031bf60730bfca4e98092",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs and all3 complete Sources with approved English. Proposed corrections restore English-intermediary provenance, remembering KRISHNA explicitly, MADBHAVA STATE OR BEING rather than form alone, DESIRING GOAL as cause for brahmacarya rather than practising in order to desire, ones OWN life-breath rather than another persons, UNMANIFEST rather than merely invisible, DELUSION rather than fantasy, PRIMORDIAL rather than ancient state, and reader as reading feature. Manuscript unchanged and uncounted pending correction/commit/verification.",
+    "8.1–8.9 retain Arjuna questions BRAHMAN/SELF REALITY ADHYATMA/ACTION KARMA/BEINGS ADHIBHUTA/DIVINE ADHIDAIVA, address HIGHEST PERSON, SACRIFICE LORD HERE IN BODY/HOW PRESENT and KNOWN AT DEPARTURE disciplined selves. BRAHMAN SUPREME IMPERISHABLE, OWN ESSENTIAL NATURE adhyatma, VISARGA sending forth/OFFERING productive-sacrificial act brings conditions LIVING BEINGS into existence beyond individual immediate choice. BEINGS domain PERISHABLE, divine domain PERSON, KRISHNA HIMSELF sacrifice LORD BODY, changing/presiding/receiving sacrificial relationship. FINAL MOMENT leaving BODY REMEMBER HIM ALONE→HIS STATE NO DOUBT; MADBHAVA state/being traditional RELATION interpretations differ. WHATEVER STATE remembered at end THAT VERY STATE reached because CONTINUAL LIFE FORMATION/habitual contemplation. REMEMBER ALWAYS AND FIGHT explicit BOTH commands, mind/understanding OFFERED KRISHNA/CERTAIN attain HIM, inward faculties dedication not withdrawal battle. ABHYASA REPEATED PRACTICE/nonwandering mind CONTINUAL SUPREME DIVINE PERSON contemplation→REACH PERSON. ANCIENT SEER/RULER/SUBTLER SUBTLE/SUSTAIN ALL/FORM BEYOND THOUGHT/SUN RADIANCE/BEYOND DARKNESS all attributes remembered.",
+    "8.10–8.18 retain DEPARTURE UNWAVERING MIND/DEVOTION/YOGA POWER/PRANA BETWEEN BROWS PROPERLY→SUPREME DIVINE PERSON. Brief IMPERISHABLE GOAL VEDA KNOWERS PROCLAIM/STRIVING ASCETICS NO ATTACHMENT ENTER/PEOPLE DESIRE IT PRACTISE BRAHMACARYA, EXPLICIT CELIBACY AND DISCIPLINED SACRED LIFE. ALL SENSORY GATES close/MIND IN HEART/OWN PRANA HEAD/yogic concentration, distinct locations not reversed; next OM SINGLE SYLLABLE BRAHMAN/REMEMBER KRISHNA/LEAVE BODY→HIGHEST DESTINATION. CONSTANT DAILY REMEMBRANCE/NO OTHER AIM makes HIM EASY ATTAIN, established DEVOTIONAL life complements demanding death concentration. GREAT SOULS supreme fulfilment HIM→NO REBIRTH, impermanent ABODE SUFFERING. ALL WORLDS UP TO BRAHMA SUBJECT RETURN versus HIM NO FURTHER BIRTH; BRAHMA CREATOR/world/measurable duration distinguished BRAHMAN IMPERISHABLE opening. DAY BRAHMA1000 YUGAS/NIGHT1000 separately, each YUGA COMPLETE FOUR-AGE CYCLE/CHATURYUGA not one isolated age, cyclic manifestation/dissolution even BRAHMA realm recurring END. DAY ALL MANIFEST from UNMANIFEST/NIGHT SAME UNMANIFEST dissolve, this unmanifest remains WITHIN cosmiccycle not highest eternal reality8.20.",
+    "8.19–8.28 retain SAME MULTITUDE repeatedly manifests/dissolves, HELPLESS/AVASHA without control cosmic DAY-NIGHT determines, RETURN at DAY after NIGHT dissolution. BEYOND THAT UNMANIFEST ANOTHER ETERNAL UNMANIFEST NOT PERISH WHEN ALL PERISH, no conflation temporary formless interval with supremegoal. Called UNMANIFEST/IMPERISHABLE/HIGHEST DESTINATION/HIS SUPREME ABODE/NO RETURN afterattain, DHAMA abode/domain/LUMINOUS PRESENCE all alternatives retained. SUPREME PERSON UND IVIDED DEVOTION/ANANYA BHAKTI no separate highestaim, BEINGS WITHIN HIM/ALL PERVADED HIM. Two TIME OR COURSE/KALA DEPARTURES NONRETURN vs RETURN, FIRE/LIGHT/DAY/BRIGHT LUNAR FORTNIGHT/SIX MONTHS SUN NORTH→BRAHMAN for KNOWERS, SMOKE/NIGHT/DARK FORTNIGHT/SIX MONTHS SUN SOUTH→LUNAR LIGHT THEN RETURN, none reversed. WORLD ENDURING paths/NOT added imperishable, goal contrast. KNOW TWO no yogin DELUDED about departure/results; THEREFORE ALWAYS YOGA commands continuous practice recalls8.7. KNOW THIS→BEYOND ALL MERITORIOUS FRUITS VEDAS/SACRIFICES/AUSTERITIES/GIFTS→SUPREME PRIMORDIAL STATE, particular respected religious benefits distinguished higheststate, changes destination not merely enlarge recurring-world rewards.",
+    "All3 Sources retain gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Devanagari/generated IAST/local corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 Sacred Books of EastVIII ChapterVIII PUBLIC-DOMAIN sequence-terminology COMPARISON and ORIGINAL ENGLISH based displayed Sanskrit rendered Indonesian NOT Telang reproduction. Source3 ORIGINAL SANSKRIT COMMENTARIES8.17, SHRIDHARA explicitly YUGA COMPLETE FOUR AGES/CHATURYUGA. All4 URLs/citationmarkers/English-derived sourceHash and textSourceHash/identifiers unchanged. English and original Sanskrit unchanged. Comparison complete, proposed corrections only; unedited and uncounted pending applied corrections/commit/verification."
+  ],
+  "corrections": [
+    {
+      "before": "Makna orisinal dan penjelasan untuk semua 28 ayat mengenai diri, kematian,\n  siklus kosmis, dan tujuan tertinggi.",
+      "after": "Makna dan penjelasan untuk semua 28 ayat mengenai diri, kematian,\n  siklus kosmis, dan tujuan tertinggi, diterjemahkan dari tulisan orisinal berbahasa Inggris.",
+      "occurrences": 1
+    },
+    {
+      "before": "Krishna mengajarkan ingatan kepadanya pada saat terakhir",
+      "after": "Krishna mengajarkan untuk mengingat Krishna pada saat terakhir",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Makna** menerjemahkan teks Sanskerta ke dalam bahasa Indonesia.",
+      "after": "Setiap **Makna** menyajikan terjemahan Inggris dari teks Sanskerta dalam bahasa Indonesia.",
+      "occurrences": 1
+    },
+    {
+      "before": "Setiap **Penjelasan** mengikuti pernyataan, istilah, dan alur argumen ayat tersebut.",
+      "after": "Setiap **Penjelasan** merupakan terjemahan bahasa Indonesia dari uraian berbahasa Inggris yang mengikuti pernyataan, istilah, dan alur argumen ayat tersebut.",
+      "occurrences": 1
+    },
+    {
+      "before": "*Mad-bhāva* berarti keadaan atau wujudnya",
+      "after": "*Mad-bhāva* berarti keadaan atau keberadaannya",
+      "occurrences": 1
+    },
+    {
+      "before": "dan demi menginginkannya orang-orang menjalankan *brahmacarya*",
+      "after": "dan karena menginginkannya orang-orang menjalankan *brahmacarya*",
+      "occurrences": 1
+    },
+    {
+      "before": "menempatkan napas hidup seseorang di kepala",
+      "after": "menempatkan napas hidupnya sendiri di kepala",
+      "occurrences": 1
+    },
+    {
+      "before": "Tak tampak, tak termusnahkan, tujuan tertinggi",
+      "after": "Tak termanifestasi, tak termusnahkan, tujuan tertinggi",
+      "occurrences": 1
+    },
+    {
+      "before": "melenyapkan khayalan",
+      "after": "melenyapkan kekeliruan",
+      "occurrences": 2
+    },
+    {
+      "before": "keadaan tertinggi dan purba",
+      "after": "keadaan tertinggi yang asali",
+      "occurrences": 1
+    },
+    {
+      "before": "dicatat oleh pembaca ini",
+      "after": "dicatat oleh fitur pembaca ini",
+      "occurrences": 1
+    },
+    {
+      "before": "Makna dan penjelasan di sini merupakan tulisan orisinal berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "after": "Makna dan penjelasan di sini merupakan terjemahan bahasa Indonesia dari tulisan orisinal berbahasa Inggris berdasarkan teks Sanskerta yang ditampilkan, bukan reproduksi terjemahan Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "After Indonesian Chapters6–7, review and apply proposed corrections, commit source first, then verify build, generated content, scripture/search services, social previews and local HTTP before counting Indonesian Chapter8."
+}

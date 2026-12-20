@@ -97,7 +97,7 @@
     "missingManuscripts": [],
     "problems": [],
     "complete": true,
-    "method": "Current translationProblems and compileCommentary across all612 Gita translations, approved English and original Sanskrit. Structural completeness does not prove semantic fidelity of the191 outstanding manuscripts."
+    "method": "Current translationProblems and compileCommentary across all612 Gita translations, approved English and original Sanskrit. Structural completeness does not prove semantic fidelity of the188 outstanding manuscripts."
   },
   "reviewed": [
     {
@@ -9669,12 +9669,12 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore 28 VERSES rather than chapters, explicit English-intermediary provenance, SELF terminology (all5 อัตตา occurrences refer to self, not ego), embodied BECOMING rather than mere change, clear VOCATIVE address to Arjuna in8.4, contemplation OBJECT rather than purpose, ancient SEER rather than foresight specifically, explicit sexual CELIBACY while retaining disciplined sacred life, personal KRISHNA rather than an impersonal THING, CONTINUAL rather than merely regular remembrance, speaks PERSONALLY of himself rather than merely informal register, IMPERMANENT ABODE modifier rather than potentially impermanent suffering, neutral UNMANIFEST rather than NOT YET manifest, HELPLESSNESS as lack of power/control rather than despair alone, central CONCERN as subject rather than emotional worry and unambiguous KRISHNA/PERSON PERVADING THE WORLD agency. Corrections applied; source commit and verification remain.",
+        "Directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore 28 VERSES rather than chapters, explicit English-intermediary provenance, SELF terminology (all5 อัตตา occurrences refer to self, not ego), embodied BECOMING rather than mere change, clear VOCATIVE address to Arjuna in8.4, contemplation OBJECT rather than purpose, ancient SEER rather than foresight specifically, explicit sexual CELIBACY while retaining disciplined sacred life, personal KRISHNA rather than an impersonal THING, CONTINUAL rather than merely regular remembrance, speaks PERSONALLY of himself rather than merely informal register, IMPERMANENT ABODE modifier rather than potentially impermanent suffering, neutral UNMANIFEST rather than NOT YET manifest, HELPLESSNESS as lack of power/control rather than despair alone, central CONCERN as subject rather than emotional worry and unambiguous KRISHNA/PERSON PERVADING THE WORLD agency. Corrections applied; source committed and current website verification passed.",
         "8.1–8.7 retain Arjuna definitions BRAHMAN/ADHYATMA SELF REALITY/KARMA ACTION/ADHIBHUTA BEINGS/ADHIDAIVA DIVINE POWER, HIGHEST PERSON address, then LORD SACRIFICE WHO AND HOW IN BODY/KNOW KRISHNA AT DEPARTURE DISCIPLINED SELVES. BRAHMAN SUPREME IMPERISHABLE/ADHYATMA OWN ESSENTIAL NATURE/KARMA OUTGOING ACT brings LIVING-BEING CONDITIONS INTO EXISTENCE, VISARGA productiveSENDING/OFFERING sacrificial sense atembodiedbecominglevelbeyondimmediatechoice. BEING DOMAIN PERISHABLE EXISTENCE/DIVINE DOMAIN COSMIC PERSON/KRISHNA HIMSELF LORD SACRIFICE IN BODY, bestembodiedArjunaaddress. REMEMBER HIM ALONE LEAVE BODY FINALMOMENT→HIS STATE NO DOUBT, MADBHAVA STATE/BEING and differingtraditions PRECISERELATION retained. WHATEVER STATE REMEMBERED DEATH→THAT VERYSTATE becauseCONTINUAL LIFE FORMATION/HABITUAL CONTEMPLATION. THEREFORE REMEMBER HIM ALWAYS AND FIGHT, MIND AND UNDERSTANDING OFFER HIM→CERTAIN COME HIM, no removal battlecommand.",
         "8.8–8.14 retain REPEATED PRACTICE ABHYASA/MIND GO NOWHEREELSE/CONTINUALLY CONTEMPLATE SUPREME DIVINE PERSON→REACH PERSON, sustainednotcompetingaims/finalremembrance fromestablishedlife. ANCIENT SEER/RULER/SUBTLER THAN SUBTLE/SUSTAINER ALL/FORM BEYOND THOUGHT/RADIANT SUN/BEYOND DARKNESS all7divineattributes. DEPARTURE UNWAVERING MIND/DEVOTION/YOGA POWER/PRANA PROPERLY BETWEEN BROWS→SUPREME DIVINE PERSON, posturebodyall retained. IMPERISHABLE GOAL VEDA KNOWERS PROCLAIM/STRIVING UNATTACHED ASCETICS ENTER/desiringIT BRAHMACARYA PRACTISE, CELIBACY AND DISCIPLINED SACRED LIFE both explicit. ALL GATEWAYS RESTRAIN/MIND HEART/LIFEBREATH HEAD→YOGIC CONCENTRATION, anatomicalpositions intact. OM SINGLE SYLLABLE BRAHMAN/REMEMBER ME/LEAVE BODY→HIGHEST DESTINATION, audibleandremembrancejoined personalKrishna. CONSTANTLY AND DAILY REMEMBER/NO OTHER END→HIM EASY REACH, not unrestrictedpromiseforall or impersonalobject.",
         "8.15–8.21 retain REACH KRISHNA/GREATSOUL SUPREME FULFILMENT→NO REBIRTH IMPERMANENT SUFFERING ABODE, distinctioncontinuedbirthversusHim. ALL WORLDS UPTO BRAHMA WORLD RETURN versusREACH HIM NO FURTHER BIRTH. Creator BRAHMA world/timeMEASURABLE distinctopeningimperishable BRAHMAN, highestcosmicrealmstillrecurs notsimplelongerheavenstay.8.17 BRAHMA DAY1000YUGAS AND NIGHT1000YUGAS, EACH YUGA COMPLETE FOURAGE CYCLE CATURYUGA, explicitly1000cyclesday +ANOTHER1000night andcyclicEND [3], no lostquantifier. DAY ALLMANIFEST FORMS FROM UNMANIFEST/NIGHT DISSOLVE SAME UNMANIFEST, sourceWITHIN CYCLE. SAME BEING MULTITUDE AGAINAGAIN emerges/dissolves/COSMICCONTROL HELPLESS notindependentappearance. BEYOND THAT another ETERNAL UNMANIFEST REALITY remains WHEN ALL BEINGS PERISH, distincttwoUNMANIFEST uses not highesttemporaryabsenceorNOTYET manifestation. UNMANIFEST/IMPERISHABLE/HIGHEST DESTINATION/NO RETURN/HIS SUPREME ABODE, DHAMA abodeDOMAIN/LUMINOUS PRESENCE alternatives andpermanence/personalrelation retained.",
         "8.22–8.28 retain SUPREME PERSON UNDIVIDED DEVOTION reached/BEINGS WITHIN HIM/ALLWORLD PERVADED BY HIM, ANANYA BHAKTI NO SEPARATE HIGHEST END, cosmologyANDdevotion oneargument. KALA TIME OR COURSE twoDEPARTURES NONRETURN versusRETURN/REBIRTH, FIRE OR SMOKE/DAY OR NIGHT/LUNAR FORTNIGHTS/NORTH OR SOUTH SUN.8.24 FIRE LIGHT DAY BRIGHT FORTNIGHT SIXMONTHS SUN NORTH→BRAHMAN KNOWERS BRAHMAN/NONRETURN.8.25 SMOKE NIGHT DARK FORTNIGHT SIXMONTHS SUN SOUTH→YOGIN LUNAR LIGHT THEN RETURN, notsamegoal. BRIGHT/DARK WORLD ENDURING PATHS notnecessarilyeternal, oneNONRETURN/otherRETURN. KNOW TWO→NO YOGIN DELUDED/THEREFORE ESTABLISHED YOGA ALWAYS ARJUNA, lifepractice links8.7. KNOW THIS→BEYOND ALL MERITORIOUS FRUITS VEDAS/SACRIFICES/AUSTERITIES/GIFTS→SUPREME PRIMORDIAL STATE, these CANmeritoriousbutgoaldifferent not merelygreaterrecurrentworldbenefits.",
-        "All3 complete Sources retain DISPLAYED DEVANAGARI/generatedIAST/classicalSanskrit gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/noimport modernupstreamtranslationscommentary/Unlicense. Telang1882 SacredBooksEastVIII ChapterVIII PUBLICDOMAIN sequence/terminologycomparison, originalwriting basedDISPLAYEDSANSKRIT notTelangreproduction, correctedclarification originalEnglish translatedThai. ORIGINAL SANSKRIT COMMENTARIES8.17 SHRIdhara explicitly YUGA COMPLETE FOURAGES CATURYUGA, supportsboth1000quantities. All4 URLs/citations/metadataidentifiers/English-derived sourceHash/textSourceHash unchanged. English/originalSanskrit unchanged; Full comparison and corrections complete; source commit and verification remain."
+        "All3 complete Sources retain DISPLAYED DEVANAGARI/generatedIAST/classicalSanskrit gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/noimport modernupstreamtranslationscommentary/Unlicense. Telang1882 SacredBooksEastVIII ChapterVIII PUBLICDOMAIN sequence/terminologycomparison, originalwriting basedDISPLAYEDSANSKRIT notTelangreproduction, correctedclarification originalEnglish translatedThai. ORIGINAL SANSKRIT COMMENTARIES8.17 SHRIdhara explicitly YUGA COMPLETE FOURAGES CATURYUGA, supportsboth1000quantities. All4 URLs/citations/metadataidentifiers/English-derived sourceHash/textSourceHash unchanged. English/originalSanskrit unchanged; Full comparison and corrections complete; source committed and current website verification passed."
       ]
     },
     {
@@ -9696,13 +9696,13 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared complete metadata/introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore explicit English-intermediary provenance and REFUGE rather than mere dependence, definitively NOT Telang reproduction, RESENTMENT rather than envy, knowledge as highest PURIFIER rather than a person, clear ARJUNA VOCATIVE addresses, SPACE rather than AIR in wind metaphor, POWERLESS rather than physically weak, DELUDING rather than potentially haunting, VOWS rather than the narrower truth-oath, divine WORSHIP OBJECT rather than a separate goal, SACRIFICIAL plant rather than any ritual plant, descriptive CAN HAVE rather than SHOULD HAVE relations, purified STATE rather than purification action alone, MORTAL WORLD rather than a world of death, FALL AWAY without adding moral decline, BEINGS without restricting to living bodies, offering CONDITIONS rather than valuation, a renunciation typo and explicit bodily BOW. Corrections applied; source commit and verification remain.",
+        "Directly compared complete metadata/introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore explicit English-intermediary provenance and REFUGE rather than mere dependence, definitively NOT Telang reproduction, RESENTMENT rather than envy, knowledge as highest PURIFIER rather than a person, clear ARJUNA VOCATIVE addresses, SPACE rather than AIR in wind metaphor, POWERLESS rather than physically weak, DELUDING rather than potentially haunting, VOWS rather than the narrower truth-oath, divine WORSHIP OBJECT rather than a separate goal, SACRIFICIAL plant rather than any ritual plant, descriptive CAN HAVE rather than SHOULD HAVE relations, purified STATE rather than purification action alone, MORTAL WORLD rather than a world of death, FALL AWAY without adding moral decline, BEINGS without restricting to living bodies, offering CONDITIONS rather than valuation, a renunciation typo and explicit bodily BOW. Corrections applied; source committed and current website verification passed.",
         "9.1–9.7 retain ARJUNA WITHOUT RESENTFUL FAULTFINDING/TEACH MOSTSECRET KNOWLEDGE AND REALISEDUNDERSTANDING→FREE ASHUBHA EVIL/HARMFUL. ROYAL KNOWLEDGE/ROYAL SECRET/HIGHEST PURIFIER/DIRECTLY REALISABLE/DHARMA CONFORM/VERY EASY PRACTISE/IMPERISHABLE, royal PREEMINENCE not restrictedroyalclass. NO FAITH THIS DHARMA→NO ATTAIN KRISHNA/RETURN SAMSARA BIRTH-DEATH, directconditionalclaim.9.4 UNMANIFEST FORM PERVADES WHOLEWORLD/ALL BEINGS IN HIM/HE NOT IN THEM and9.5 YET BEINGS NOT IN HIM, BOTH statements retained withno harmonising. SOVEREIGN YOGA/HIS SELF SUSTAINS AND PRODUCES BEINGS whileNOT SITUATED THEM, unequaldependence. GREAT WIND EVERYWHERE ALWAYS SPACE→ALLBEINGS REST HIM, space ratherthanphysicalair. KALPA END ALLBEINGS HIS NATURE/BEGINNING SEND AGAIN, cosmiccycles hisownPRAKRITI/freedomversusdependentbeings.",
         "9.8–9.14 retain KRISHNA COMMAND OWN NATURE/REPEATED ALL MULTITUDE SEND FORTH/BEINGS POWERLESS UNDER NATURE, agencycontrastnotmuscularweakness. ACTIONS NOT BIND HIM/AS THOUGH UNINVOLVED andNO ATTACHMENT, ASIF qualifier explained whileACTIVELY CREATES. UNDER HIS SUPERVISION NATURE produces MOVING AND UNMOVING/WORLD CONTINUES TURNING, ongoingnotonecompletedact. DELUDED DISREGARDHIM HUMANBODY/FAIL HIGHER NATURE GREAT LORD BEINGS, SAME SPEAKER humanappearance/divinelordship with7.24–25 link; current Thai ดูหมิ่น retained without softening the condemnation. FRUITLESS MOGHA HOPES/ACTIONS/KNOWLEDGE/UNDERSTANDING LOST/DECEIVING RAKSHASA ASURA NATURE refuge versus GREATSOULS DIVINE NATURE refuge/KNOW HIM IMPERISHABLE ORIGIN/UNDIVIDED WORSHIP. ALWAYS PRAISE/STRIVE FIRM VOWS/BOW DEVOTION/CONTINUALLY UNITED HIM, speechintentionbodyanddailyreturn all retained.",
         "9.15–9.21 retain KNOWLEDGE SACRIFICE WORSHIP HIM AS ONE/AS DISTINCT/MANIFOLD/FACES EVERYWHERE, differentphilosophicalreadingsandimmediatebreadth, no forcedoneinterpretation. ALL RITUAL constituents HIM VEDIC RITE/SACRIFICE/ANCESTRAL OFFERING/HEALING OR SACRIFICIAL PLANT/MANTRA/CLARIFIED BUTTER/FIRE/OFFERING IN FIRE. AUSHADHA broadPLANTS/FOOD/MEDICINAL ritualcontext, notmedicinesonly. WORLD FATHER/MOTHER/SUSTAINER/GRANDFATHER, WHAT KNOWN/PURIFIER/OM/RIG-SAMA-YAJUR VEDAS all3. DESTINATION/SUPPORTER/LORD/WITNESS/DWELLING/REFUGE/FRIEND/ORIGIN/DISSOLUTION/ABIDING GROUND/RESTINGPLACE/IMPERISHABLE SEED all12 names; possibleDEPENDENCE AND TRUST relations notmandatorynewduties. HEAT/RAIN WITHHOLD AND RELEASE/IMMORTALITY AND DEATH/SAT ASAT BEING-NONBEING andMANIFEST-UNMANIFEST meanings, sustainingANDdestructive both. THREEVEDA KNOWERS/SOMA DRINK/PURIFIED WRONGDOING/SACRIFICES KRISHNA/SEEK HEAVEN→INDRA MERITORIOUS REALM/GODS DIVINE PLEASURES. VAST HEAVEN ENJOY UNTIL MERIT EXHAUSTED→MORTAL WORLD RETURN/THREEVEDIC RELIGION REWARD DESIRE→REPEATED GO-COME, not a deathworldorhellsubstitution.",
         "9.22–9.28 retain CONTEMPLATE KRISHNA ALONE/WORSHIP/ALWAYS DEDICATED→HE CARRIES YOGAKSHEMA ACQUISITION AND PRESERVATION, obtainLACKING/KEEPGAINED, promise EXCLUSIVELYDEVOTED notunrestricted. EVEN OTHER DEITY WORSHIPPERS FAITH sacrificeTO HIM ALONE yet AVIDHIPURVAKAM NOT PROPER MANNER, because ALL SACRIFICES ENJOYER AND LORD HIM NOT KNOWN TRULY→FALL AWAY, faithfulothersnotidenticalhighestattainment. GOD DEVOTEES→GODS/ANCESTOR→ANCESTORS/SPIRIT WORSHIPPERS→SPIRITS/HIS WORSHIPPERS→HIM, FOUR distinctdestinations. LEAF/FLOWER/FRUIT/WATER DEVOTION GIVER DISCIPLINED AND SINCERE→HE ACCEPTS, BHAKTI BOTH ACT/GIVER, ASHNAMI literally I EAT/PARTAKE preserved in Thai eating phrases, materialssimple butconditionedpresentation no added value ranking. WHATEVER DO/EAT/SACRIFICE/GIVE/AUSTERITY ALL OFFER HIM, fulluniversalactivity scope. BOTH FAVOURABLE AND UNFAVOURABLE FRUITS BONDS FREED/SELF JOINED RENUNCIATION YOGA/LIBERATED COME HIM, continuedactiondedicationnotcessation.",
         "9.29–9.34 retain EQUAL ALL BEINGS/NONE HATEFUL OR SPECIALLYDEAR yet DEVOTIONAL WORSHIPPERS IN HIM/HE IN THEM, BOTH claims together nofalsecontradictionrepair. EVEN VERY BAD CONDUCT +UNDIVIDED DEVOTION→REGARD GOOD because RESOLVE RIGHTLY DIRECTED, exclusiveworshipdecisive; SOON BECOME RIGHTEOUS/ENDURING PEACE/DECLARE CONFIDENT MY DEVOTEE NOT PERISH, notlegalexcuseorunqualifiedallconductpromise.9.32 EVEN SINFUL BIRTH/WOMEN/VAISHYAS/SHUDRAS→HIGHEST VIAREFUGE HIM, noneomitted. PAPA YONI literally SINFUL BIRTH; SHANKARA identifies WOMEN/VAISHYAS/SHUDRAS under thatdesignation; SHRIDHARA LOW BIRTH SEPARATELY then VAISHYAS AGRICULTURE and WOMEN/SHUDRAS EXCLUDED VEDIC STUDY, distinctGROUPINGS named fully [3].9.33 HOW MUCH MORE MERITORIOUS BRAHMINS/DEVOTED ROYAL SAGES HIGHER STANDING thanpreviousgroups, IMPERMANENT UNHAPPY WORLD→WORSHIP HIM, rankedcomparisonnotmodernreframing.9.34 MIND HIM/BECOME DEVOTEE/SACRIFICE HIM/BOW HIM/SELF UNITED/HIM HIGHEST END→COME HIM, sameobjectallfaculties and18.65 recurrence.",
-        "All3 complete Sources retain DISPLAYED DEVANAGARI/generatedIAST/classical gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/noimport modernupstreamtranslationscommentary/Unlicense. TELANG1882 SacredBooksEastVIII ChapterIX PUBLICDOMAIN sequence/terminologycomparison, originalwriting basedDISPLAYEDSANSKRIT NOT Telangreproduction, correctedclarification originalEnglish translatedThai. ORIGINAL SHANKARA/SHRIDHARA Sanskrit9.32 PAPA YONI/namedSOCIAL GROUPS compare, ORIGINALS directlyconsulted and ENGLISH explanation NEWLY WRITTEN claim kept withThaiintermediaryprovenanceclear. All4 URLs/citations/metadataidentifiers/English-derived sourceHash/textSourceHash unchanged. English/originalSanskrit unchanged; Full comparison and corrections complete; source commit and verification remain."
+        "All3 complete Sources retain DISPLAYED DEVANAGARI/generatedIAST/classical gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/noimport modernupstreamtranslationscommentary/Unlicense. TELANG1882 SacredBooksEastVIII ChapterIX PUBLICDOMAIN sequence/terminologycomparison, originalwriting basedDISPLAYEDSANSKRIT NOT Telangreproduction, correctedclarification originalEnglish translatedThai. ORIGINAL SHANKARA/SHRIDHARA Sanskrit9.32 PAPA YONI/namedSOCIAL GROUPS compare, ORIGINALS directlyconsulted and ENGLISH explanation NEWLY WRITTEN claim kept withThaiintermediaryprovenanceclear. All4 URLs/citations/metadataidentifiers/English-derived sourceHash/textSourceHash unchanged. English/originalSanskrit unchanged; Full comparison and corrections complete; source committed and current website verification passed."
       ]
     },
     {
@@ -9724,14 +9724,14 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared complete metadata/introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore 42 VERSES rather than chapters, explicit English-intermediary provenance, grammatical forms/manifestations in introduction, ENLIGHTENING KNOWLEDGE rather than merely giving light, BUDDHI rather than BUDDHA spelling in buddhi-yoga, NO SATIATION rather than merely no boredom, BEST superlative, SELF terminology (all5 อัตตา occurrences are self, not ego), named ADITYA group rather than suns, LIGHTS rather than lamps alone, LUNAR MANSIONS rather than the Moon’s orbit itself, RECITATION rather than meditation broadly, PERFECTED beings without an added liberation qualifier, LORDLY ELEPHANTS rather than royal mounts alone, RECKONERS rather than potentially countable things, ANIMALS rather than only wild animals, MAKARA as the named variable-identification watercreature rather than specifically dragon, FEMININE POWERS rather than women alone, FAME rather than honour, STEADFASTNESS rather than general stability, SOUND POLICY rather than specifically stratagem, ANY BEING rather than only living things, and SPLENDOUR/BEAUTY in Meaning versus SPLENDOUR/PROSPERITY in Explanation. Corrections applied; source commit and verification remain.",
+        "Directly compared complete metadata/introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections restore 42 VERSES rather than chapters, explicit English-intermediary provenance, grammatical forms/manifestations in introduction, ENLIGHTENING KNOWLEDGE rather than merely giving light, BUDDHI rather than BUDDHA spelling in buddhi-yoga, NO SATIATION rather than merely no boredom, BEST superlative, SELF terminology (all5 อัตตา occurrences are self, not ego), named ADITYA group rather than suns, LIGHTS rather than lamps alone, LUNAR MANSIONS rather than the Moon’s orbit itself, RECITATION rather than meditation broadly, PERFECTED beings without an added liberation qualifier, LORDLY ELEPHANTS rather than royal mounts alone, RECKONERS rather than potentially countable things, ANIMALS rather than only wild animals, MAKARA as the named variable-identification watercreature rather than specifically dragon, FEMININE POWERS rather than women alone, FAME rather than honour, STEADFASTNESS rather than general stability, SOUND POLICY rather than specifically stratagem, ANY BEING rather than only living things, and SPLENDOUR/BEAUTY in Meaning versus SPLENDOUR/PROSPERITY in Explanation. Corrections applied; source committed and current website verification passed.",
         "10.1–10.7 retain HEAR AGAIN HIGHEST WORD/MIGHTYARMS/DELIGHT LISTENING/KRISHNA WELFARE MOTIVE, knowledgeANDdevotion. GOD HOSTS AND GREAT SAGES DO NOT KNOW HIS ORIGIN because HE IN EVERYWAY THEIR ORIGIN, prioritybeyondhumanknowledge. MORTAL KNOW UNBORN/BEGINNINGLESS/GREAT WORLD LORD→NO DELUSION/ALL WRONGDOING RELEASED. FULL10.4–5 list UNDERSTANDING/KNOWLEDGE/NO DELUSION/PATIENCE/TRUTHFULNESS/SENSE CONTROL/MIND CALM/PLEASURE/PAIN/BECOMING/PASSING/FEAR/FEARLESSNESS plus NONHARM/EQUALITY/CONTENTMENT/AUSTERITY/GIVING/HONOUR/DISHONOUR, ALL VARIED CONDITIONS FROM HIM ALONE includingoppositesnotonlyvirtues. SEVEN GREAT SAGES/FOUR ANCIENT ONES/MANUS/DESCENDANTS WORLDPEOPLE/MIND-BORN HIS BEING, traditionalgrouping FOUR connectedMANUS versus ADDITIONAL PRIMORDIAL SAGE GROUP bothnamedwithoutforcedonecount [3]. TRULY KNOW VIBHUTI MANIFESTATION AND YOGA SOVEREIGN POWER→UNWAVERING YOGA JOINED HIM/NO DOUBT.",
         "10.8–10.14 retain EVERYTHING ORIGIN HIM/EVERYTHING PROCEEDS HIM→WISE KNOW AND WORSHIP DEVOTED BHAVA disposition, sourcecontinuinggroundaffectiveknowing. MIND HIM/LIFE HIM/ENLIGHTEN EACHOTHER/CONTINUALLY SPEAK HIM→CONTENTMENT DELIGHT, mutualteaching notonlyphysicalillumination. CONTINUALLY DEDICATED/LOVE WORSHIP→HE GIVES BUDDHIYOGA UNDERSTANDING→COME HIM, practiceANDdivinegift no secularinsightreplacement. COMPASSION/HIM DWELL OWN BEING/DESTROY IGNORANCE DARKNESS SHINING KNOWLEDGE LAMP, personalillumination. ARJUNA affirms SUPREME BRAHMAN/SUPREME ABODE/HIGHEST PURIFIER/ETERNAL DIVINE PERSON/PRIMORDIAL DEITY/UNBORN/ALLPERVADING, sentencecontinues10.13 ALL SAGES NARADA/ASITA/DEVALA/VYASA andKRISHNA SELFTESTIMONY. EVERYTHING HE TELLS TRUE/KESHAVA/NEITHER GODS NOR DANAVAS KNOW MANIFESTATION, trustdoesnotendinquiry.",
         "10.15–10.21 retain YOU ALONE KNOW YOURSELF THROUGH YOURSELF/HIGHEST PERSON/BEING SOURCE/BEING LORD/GOD OF GODS/WORLD LORD, divineSELFREVELATION leadsChapter11. FULL descriptionrequested HOW PERVADE AND REMAIN WORLDS, desireFULL yetspokenlistSELECTIVE dueINEXHAUSTIBLE. KNOW byCONTINUAL CONTEMPLATION WHICH PARTICULAR CONDITIONS/FORMS LORD, notrestrictedphysicalavatars. AGAIN DETAIL YOGA/MANIFESTATION JANARDANA NO SATIATION NECTAR WORDS, sustainsquestionnotmerelynotbored. CHIEF EXAMPLES BEST KURUS/NO END EXTENT, principalnotexhaustive. SELF ALLHEARTS/BEINGS BEGINNING MIDDLE END, inwardUNIVERSAL foundation. AMONG ADITYAS VISHNU/LIGHTS RADIANT SUN/MARUTS MARICHI/NAKSHATRAS LUNAR MANSIONS OR STARS MOON, allFOUR GROUPS correctnames/categories, no replacinglunarstationswithorbitalpath.",
         "10.22–10.28 retain VEDAS SAMA/GODS VASAVA INDRA/SENSES MIND/LIVINGBEINGS CONSCIOUSNESS, ordinaryfacultiesANDdivinefigures. RUDRAS SHANKARA=SHIVA/YAKSHAS RAKSHASAS WEALTH LORD=KUBERA/VASUS FIRE/PEAKED MOUNTAINS MERU, no droppedgroups. HOUSEHOLD PRIESTS CHIEF BRIHASPATI (explicit household/family priests)/ARMY COMMANDERS SKANDA/WATERBODIES OCEAN, warandritualclassesdistinct. GREAT SAGES BHRIGU/UTTERANCES SINGLE SYLLABLE OM/SACRIFICES JAPA RECITATION/IMMOVABLE HIMALAYA, repeatedutterance notgenericmeditation. TREES ALL ASHVATTHA PIPAL/Bodhi tree contextChapter15 later/DIVINE SAGES NARADA/GANDHARVAS CHITRARATHA/PERFECTED SAGE KAPILA, namesandidentities retained. HORSES UCCAISHSHRAVAS bornNECTAR IMMORTALITY oceanCHURN GODS AND ASURAS/ELEPHANT LORDS AIRAVATA sameaccount/HUMANS KING HIGHEST POLITICAL ORDER, kingshipnotsoftened. WEAPONS THUNDERBOLT VAJRA/COWS WISH-FULFILLING/KANDARPA POWER OF GENERATION PROCREATION linkedDHARMA QUALIFIED DESIRE7.11/SERPENTS VASUKI, notgenericcreativitysubstitution.",
         "10.29–10.35 retain NAGAS ANANTA/WATER BEINGS VARUNA/ANCESTORS ARYAMAN/RESTRAINERS YAMA, namesandgroups fromVasuki10.28 distinct. DAITYAS PRAHLADA devotewithinDAITYA LINEAGE/RECKONERS TIME/ANIMALS LION/BIRDS VINATA SON GARUDA, allFOUR identifications. PURIFIERS WIND/WEAPON BEARERS RAMA/AQUATIC MAKARA withTRADITIONAL IDENTIFICATIONS VARY/GANGA JAHNAVI associatedSAGE JAHNU, no forceddragoncrocodilesharktaxon. CREATIONS BEGINNING END MIDDLE/KNOWLEDGE FIELDS SELFKNOWLEDGE ADHYATMAVIDYA/DEBATERS REASONED VADA truthestablishingdiscussion. LETTERS SOUND A/COMPOUNDS COORDINATE DVANDVA preservingPAIRS OR GROUPS/INEXHAUSTIBLE TIME/SUSTAINER ALLFACING, exactcurrentEnglish sustainer title retained. DEATH TAKES ALL/ARISING YETTOBE/FEMININE POWERS FAME PROSPERITY SPEECH MEMORY INTELLIGENCE STEADFASTNESS FORGIVENESS all7 and FEMININE NAMES/DIVINE PERSONIFICATIONS, notonlywomen’shumanabilities. SAMA CHANTS BRIHATSAMAN/METRES GAYATRI/MONTH MARGASHIRSHA/SEASON SPRING literallyFLOWERBEARING, allnamedclasses.",
         "10.36–10.42 retain AMONG DECEIVERS GAMBLING directdeceptionclaim plusBRILLIANCE BRILLIANT/VICTORY/RESOLVE/SATTVA GOODNESS-STRENGTH-VIGOUR allreadings, no moral sanitisation. VRISHNIS VASUDEVA KRISHNA/PANDAVAS DHANANJAYA ARJUNA/SAGES VYASA/INSPIRED POETS USHANAS, includesspeakerANDlistener. DISCIPLINARIANS LITERAL ROD AUTHORITY DANDA INSTRUMENT PUNISHMENT/DISCIPLINE retained as Thai คทา ทัณฑะ, not reducedtoabstractadvice. VICTORY SEEKERS SOUND POLICY/SECRETS SILENCE/KNOWERS KNOWLEDGE, authoritystrategysecrecyunderstanding all. SEED ALLBEINGS/NO MOVING OR UNMOVING BEING WITHOUT HIM, universaldependencebeyondnamedexamples notliving-onlyrestriction. NO END DIVINE MANIFESTATIONS/EXTENT ACCOUNT ONLY INDICATION repeats10.19finitecatalog. ANY DISTINCTIVE SPLENDOUR BEAUTY FORCE Meaning versus SPLENDOUR PROSPERITY VIGOROUS POWER Explanation→PORTION HIS RADIANCE, differentwording preserved, no exampleexhaustiveHimmeasure. FINAL WHAT NEED ALL DETAIL/WHOLE WORLD SUPPORTED SINGLE PORTION HIMSELF/I REMAIN, entireworldstillnotexhaustHisextent, preparesARJUNA REQUEST SEE FORM Chapter11.",
-        "All3 complete Sources retain DISPLAYED DEVANAGARI/generatedIAST/classical gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/noimport modernupstreamtranslationscommentary/Unlicense. TELANG1882 SacredBooksEastVIII ChapterX PUBLICDOMAIN sequence/terminologycomparison, originalwriting basedDISPLAYEDSANSKRIT notTelangreproduction, correctedclarification EnglishtranslatedThai. ORIGINAL TRADITIONAL SANSKRIT10.6 SHANKARA/VISHVANATHA DIFFERENT FOUR ANCIENT ONES/MANUS GROUPINGS, classicalreadingsnoted and ENGLISH PROSE ORIGINAL claim kept. All4 URLs/citations/metadataidentifiers/English-derived sourceHash/textSourceHash unchanged. English/originalSanskrit unchanged; Full comparison and corrections complete; source commit and verification remain."
+        "All3 complete Sources retain DISPLAYED DEVANAGARI/generatedIAST/classical gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/noimport modernupstreamtranslationscommentary/Unlicense. TELANG1882 SacredBooksEastVIII ChapterX PUBLICDOMAIN sequence/terminologycomparison, originalwriting basedDISPLAYEDSANSKRIT notTelangreproduction, correctedclarification EnglishtranslatedThai. ORIGINAL TRADITIONAL SANSKRIT10.6 SHANKARA/VISHVANATHA DIFFERENT FOUR ANCIENT ONES/MANUS GROUPINGS, classicalreadingsnoted and ENGLISH PROSE ORIGINAL claim kept. All4 URLs/citations/metadataidentifiers/English-derived sourceHash/textSourceHash unchanged. English/originalSanskrit unchanged; Full comparison and corrections complete; source committed and current website verification passed."
       ]
     },
     {
@@ -10639,13 +10639,19 @@
   "nextReview": {
     "language": "th",
     "chapter": 11,
-    "completedRanges": [],
-    "remainingRanges": [
-      "full comparison of metadata, introduction, all55 complete Meaning/Explanation pairs and complete Sources",
-      "correct departures and bind source/translation fingerprints",
-      "commit corrected source first then verify"
+    "completedRanges": [
+      "metadata",
+      "complete introduction",
+      "all55 complete Meaning/Explanation pairs",
+      "all2 complete Sources"
     ],
-    "countedAsReviewed": false
+    "remainingRanges": [
+      "review and apply the 29 proposed correction operations in th-11.json",
+      "commit corrected source first",
+      "verify build, generated assets, scripture/search services, social previews and local HTTP before counting Chapter 11"
+    ],
+    "countedAsReviewed": false,
+    "progressFile": "docs/gita-fidelity-queues/th-11.json"
   },
   "validation": {
     "translationCheck": {
@@ -10656,7 +10662,7 @@
     "build": {
       "command": "npm run build",
       "result": "passed",
-      "sourceCommit": "661ce873e8f4f70bd1fb655da14c8574ae96de50",
+      "sourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
       "method": "Full committed-source archive of the current independently expanded app. At an earlier checkpoint, a build including unrelated untracked drafts failed for missing final Sources. Those drafts and unrelated helpers remain intact and uncommitted in the main workspace, excluded from the successful clean production build. Full normal production lifecycle includes metadata fetches, image optimization, content generation, Angular and social previews.",
       "applicationSourceFilesMatched": 175,
       "applicationSourceSha256": {
@@ -10844,15 +10850,15 @@
         "share preview routes"
       ],
       "warnings": "Existing Angular bundle/style budget warnings, including the independent scripture-card stylesheet.",
-      "applicationCommitMatchingCapturedFiles": "661ce873e8f4f70bd1fb655da14c8574ae96de50",
+      "applicationCommitMatchingCapturedFiles": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
       "attempts": [
         {
           "command": "npm run build",
           "result": "passed",
-          "log": "build-421-committed.log"
+          "log": "build-424-committed.log"
         }
       ],
-      "commentarySourceCommit": "661ce873e8f4f70bd1fb655da14c8574ae96de50",
+      "commentarySourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
       "noUncommittedApplicationOverlays": true,
       "uncommittedEnglishDraftInputs": 0,
       "excludedUntrackedHelperInputs": 150,
@@ -10869,17 +10875,17 @@
       "result": "passed",
       "tests": 310,
       "failures": 0,
-      "sourceCommit": "661ce873e8f4f70bd1fb655da14c8574ae96de50",
+      "sourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
       "regressionCoverage": "Current full suite, including the independent scripture corpus/navigation additions and existing Gita social-preview localization coverage."
     },
     "generatedAssetComparison": {
-      "sourceCommit": "661ce873e8f4f70bd1fb655da14c8574ae96de50",
+      "sourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
       "manuscriptsChecked": 612,
       "versePairsChecked": 23834,
       "missing": [],
       "originalVerses": 701,
       "published": 630,
-      "reviewedFingerprints": 421,
+      "reviewedFingerprints": 424,
       "applicationFiles": 175,
       "editions": 35,
       "packages": 2,
@@ -10893,17 +10899,17 @@
       "chapterCases": 1260,
       "verseIdentifiers": 49070,
       "verseLookups": 1260,
-      "searches": 13716,
+      "searches": 14132,
       "hebrewFullBlockSearches": 2804,
       "japaneseFullBlockSearches": 2804,
       "nepaliFullBlockSearches": 2804,
       "indonesianFullBlockSearches": 2804,
-      "thaiFullBlockSearches": 1240,
+      "thaiFullBlockSearches": 1656,
       "available": 1260,
       "withheld": 0,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual current TypeScript scripture/search services and production assets across all35 Gita editions, normal/dev modes. Every complete Meaning and Explanation across all701 Nepali/Japanese/Hebrew pairs per edition and all701 Indonesian Chapters1–18 pairs searched separately in both modes. Every complete Meaning and Explanation in all310 Thai Chapters1–7 pairs also searched in both modes. All18 chapters available without commentary fallback. This does not assert semantic review of other scripture books."
+      "method": "Actual current TypeScript scripture/search services and production assets across all35 Gita editions, normal/dev modes. Every complete Meaning and Explanation across all701 Nepali/Japanese/Hebrew pairs per edition and all701 Indonesian Chapters1–18 pairs searched separately in both modes. Every complete Meaning and Explanation in all414 Thai Chapters1–10 pairs also searched in both modes. All18 chapters available without commentary fallback. This does not assert semantic review of other scripture books."
     },
     "offlineZip": {
       "result": "not run",
@@ -10916,7 +10922,7 @@
       "originalSanskritChanged": false
     },
     "buildDiffAudit": {
-      "method": "Every current application fingerprint, all421 reviewed raw source fingerprints and all630 Gita payloads matched the verified build. Original701 Sanskrit/IAST verses additionally compared against committed pre-corpus-expansion checkpoint477f6499ae. Only Thai5–7 commentary JSON and verified Gita metadata/title blocks copied; existing app frames/bundles and shared index preserved.",
+      "method": "Every current application fingerprint, all424 reviewed raw source fingerprints and all630 Gita payloads matched the verified build. Original701 Sanskrit/IAST verses additionally compared against committed pre-corpus-expansion checkpoint477f6499ae. Only Thai8–10 commentary JSON and verified Gita metadata/title blocks copied; existing app frames/bundles and shared index preserved.",
       "copiedCommentaryFiles": 3,
       "copiedGeneratedFiles": 3,
       "publishedPayloadSha256": {
@@ -11187,7 +11193,7 @@
         "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/8.json": "c40fbb77fa968dac7e2f3184dc803ae414e0dd45c7f7d6cabaecd6c08ed0538c",
         "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/8.json": "dbf4189003d582d9f41fe7b1bcde9378e191743a4d658144060cc62eb3af82a6",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/8.json": "0ed63bd24f4d5ffed169567487c02a996137f8ae2a8269df493312ce66ab17a2",
-        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/8.json": "a8fc5a5c028331edc9661e71d6aa18f722631096dd9b18f95de04baff93d2c1e",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/8.json": "6b28659b48dd954b61dffd0767998585d6a4b917b8b305c91ee5686b2220001b",
         "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/8.json": "0a61826f76e2dddc16874213e487741739a690359a6bf0055aba5ebef4cba833",
         "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/8.json": "17b246f76d883fdc83e6b9c58701af0dd6a2312fce8919f527449c619b9e0861",
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/8.json": "a452d0ffd3f2e6e2b2711e506a39446f51162f1dd674b1cfbf962cd50d135762",
@@ -11222,7 +11228,7 @@
         "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/9.json": "7e672ffa6c870712e5c7d286f0070a981a27a0143efa19dbdb191b15b9ca1673",
         "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/9.json": "f81f2339b337f95311e152d98d0663bd44dd92468799d6b345f033107f258053",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/9.json": "62bb10c62a100462f395a0aa2a6b919bfefdbac786ef987b9792cdc179314683",
-        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/9.json": "a0fb637875c940fd78e6531a017617b3918e57b988057efc5e6c9219ed20cc2a",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/9.json": "69723395876add8b62a2be57d593e1365c513efb0a8f921c8e0f3b93a0245d96",
         "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/9.json": "6a6de868d6b77b14493d3043f889a52d5fc6b55f55a1fce3f587c77022bcc8b5",
         "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/9.json": "a42c7cfa6927081d5b79de145e4f9e16c9d6b05a912ea44b213def1c3033502a",
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/9.json": "fa745e80fd5ba7fe6779d6de31dfe88e9bd2915b88e6ce3108c05413fca044ce",
@@ -11257,7 +11263,7 @@
         "dist/hello-world/browser/assets/generated/ja/scripture-commentary/bhagavad-gita/10.json": "712ce8b1e4e35ceab6a96890abed7c1c78ac397c7253efbe828ce426597f17d7",
         "dist/hello-world/browser/assets/generated/ne/scripture-commentary/bhagavad-gita/10.json": "bac0c1264c2335087f8720821097d34324cda0774fd55e41baeb1609b1a418f1",
         "dist/hello-world/browser/assets/generated/id/scripture-commentary/bhagavad-gita/10.json": "e9830014772a1e1a10609661674aece18d908bed8aa4220b5d6eadb4acf90e85",
-        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/10.json": "1ec30c66a714cecbf46a27dd6342d44331ac74764209696c7459a0e32bdaebb2",
+        "dist/hello-world/browser/assets/generated/th/scripture-commentary/bhagavad-gita/10.json": "725b8b8069bd39e2eec3898dbbe529233834768c515011bd0b5c2bd78fa5bf9b",
         "dist/hello-world/browser/assets/generated/de/scripture-commentary/bhagavad-gita/10.json": "c6e8fc66799ec6e6bf96e5b58e42d025e6465495b535f060594bec6072f699f6",
         "dist/hello-world/browser/assets/generated/fa/scripture-commentary/bhagavad-gita/10.json": "68c17799e3120a2ad67e8da7383f74a63e3b3233644a70de33861773b7e401ca",
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/10.json": "59c2aabb8cd424cbbc2f5129d973e9460fa5631690bfbf6126920c52438e2050",
@@ -11554,7 +11560,7 @@
       "generatedWorkingScriptureIndexSha256": "2b513e2699395c0357aee2c874228cc5322c0b3444e1944204f8c8cac897cf2e",
       "snapshotScriptureIndexSha256": "aa79360a3316978c14e240fa92179ba7b7d3d6e7567d8a18c877b387b6b018f3",
       "sharedIndexPreserved": true,
-      "verifiedAssetSourceCommit": "661ce873e8f4f70bd1fb655da14c8574ae96de50",
+      "verifiedAssetSourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
       "rootPublishedPayloadsMatchVerifiedSnapshot": true,
       "refreshedSocialPreviewPages": 3
     },
@@ -11564,21 +11570,21 @@
       "language": "th",
       "results": [
         {
-          "chapter": 5,
+          "chapter": 8,
           "status": 200,
-          "versePairs": 29,
+          "versePairs": 28,
           "completePayloadMatched": true
         },
         {
-          "chapter": 6,
+          "chapter": 9,
           "status": 200,
-          "versePairs": 47,
+          "versePairs": 34,
           "completePayloadMatched": true
         },
         {
-          "chapter": 7,
+          "chapter": 10,
           "status": 200,
-          "versePairs": 30,
+          "versePairs": 42,
           "completePayloadMatched": true
         }
       ],
@@ -11590,7 +11596,7 @@
     },
     "socialPreviewComparison": {
       "passed": true,
-      "sourceCommit": "661ce873e8f4f70bd1fb655da14c8574ae96de50",
+      "sourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
       "pagesChecked": 665,
       "chapterPagesChecked": 630,
       "bookPagesChecked": 35,
@@ -12032,9 +12038,9 @@
         "dist/hello-world/browser/th/scriptures/bhagavad-gita/5/index.html": "9b3353f4133474fd3c1afc155c3757413c9b4d866a3683adab2d30e8238598fd",
         "dist/hello-world/browser/th/scriptures/bhagavad-gita/6/index.html": "39179104202c914e2ff2a372e1d698ee6545c5540bab3a8669d7576622ede97f",
         "dist/hello-world/browser/th/scriptures/bhagavad-gita/7/index.html": "ef2c7442d9db133aa7db006dacfdaed2db8d347359d1a21e99d3b8663574bfba",
-        "dist/hello-world/browser/th/scriptures/bhagavad-gita/8/index.html": "4c1bf68bdbb04541b27e5b6bfbb4827f31977662dad9d837fc8717c6042fe9e9",
-        "dist/hello-world/browser/th/scriptures/bhagavad-gita/9/index.html": "9303113482c2e0f051a7111c33577654e99dd51dc8a39be5603764f5ccc4960a",
-        "dist/hello-world/browser/th/scriptures/bhagavad-gita/10/index.html": "a337996cdf12555fa7d01714347b44c4d4297e43597abac31ad04474ba8aca2d",
+        "dist/hello-world/browser/th/scriptures/bhagavad-gita/8/index.html": "f24b97f2b2814fb4402f491c123eae8692fc01ebeb70647731b919a47fe5eaf0",
+        "dist/hello-world/browser/th/scriptures/bhagavad-gita/9/index.html": "2875e314e47b2e353cb7a67e9f05bccd799b856d1cfb62f21a946a1bf231e9df",
+        "dist/hello-world/browser/th/scriptures/bhagavad-gita/10/index.html": "3e03152eeba271cf8f3eb7a0614da4773cc53024fb5f2df4e1d8ff05320ee8df",
         "dist/hello-world/browser/th/scriptures/bhagavad-gita/11/index.html": "80467fa6f907ab8e535caa3a9ccb8305c4830e30ffafcd871aad9dd184e35312",
         "dist/hello-world/browser/th/scriptures/bhagavad-gita/12/index.html": "589e697d19c019b8399bd8001be11fdcbee40ca7b93774f045a6b5acad829952",
         "dist/hello-world/browser/th/scriptures/bhagavad-gita/13/index.html": "b3b57fe006651ec3a6519bddfcef703e5ddb79b06c69cde357d388e5183ec2cc",
@@ -12282,7 +12288,7 @@
     "reviewedVersePairs": 16537,
     "remainingVersePairs": 7297
   },
-  "validationStatus": "Thai Chapters8–10 fully compared and corrected: metadata, introductions, all104 complete Meaning/Explanation pairs and complete Sources. Their source commit and website checks remain. Semantic review covers424/612 manuscripts and16537/23834 pairs;188 manuscripts and7297 pairs remain across11 unfinished editions. Existing website verification retains421 manuscripts, including Thai1–7 and all18 Indonesian/Nepali/Japanese/Hebrew chapters and23 complete editions. Next is Thai Chapter11. English, original Sanskrit, dates, URLs and English-derived hashes unchanged. Unrelated unfinished drafts remain intact and excluded from committed-source production verification after an earlier missing-Sources failure. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Thai Chapters8–10 fully compared/corrected; source committed first at74f5ba5e89. Passed310 tests, translation checks, full current committed-source production build, all612-manuscript structural audit, all630 Gita payload comparisons and14132 actual searches, including1656 complete Thai1–10 Meaning/Explanation searches and2804 EACH across all18 Indonesian/Nepali/Japanese/Hebrew chapters in normal/dev modes. Original701 Sanskrit/IAST unchanged against pre-expansion477f6499ae. All424 reviewed fingerprints match, covering16537/23834 pairs;188 manuscripts and7297 pairs remain across11 unfinished editions. All665 Gita social previews and complete corrected Thai8–10 local HTTP payloads match.23 of34 Gita editions fully reviewed. Next is Thai Chapter11. Current app includes independent corpus expansion;247 unfinished untracked English drafts remain intact and excluded from committed-source build after an earlier missing-Sources failure. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -13144,8 +13150,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/th-08.json",
       "queueFileAvailable": true,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
-      "verificationPassed": false
+      "nextAction": "Full comparison and corrections complete; source committed and current website checks passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc"
     },
     {
       "language": "th",
@@ -13157,8 +13164,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/th-09.json",
       "queueFileAvailable": true,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
-      "verificationPassed": false
+      "nextAction": "Full comparison and corrections complete; source committed and current website checks passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc"
     },
     {
       "language": "th",
@@ -13170,8 +13178,33 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/th-10.json",
       "queueFileAvailable": true,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
-      "verificationPassed": false
+      "nextAction": "Full comparison and corrections complete; source committed and current website checks passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc"
+    },
+    {
+      "language": "th",
+      "chapter": 11,
+      "versePairs": 55,
+      "completeProseCompared": true,
+      "comparedVersePairs": 55,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "queueFile": "docs/gita-fidelity-queues/th-11.json",
+      "queueFileAvailable": true,
+      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter11."
+    },
+    {
+      "language": "th",
+      "chapter": 12,
+      "versePairs": 20,
+      "completeProseCompared": true,
+      "comparedVersePairs": 20,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "queueFile": "docs/gita-fidelity-queues/th-12.json",
+      "queueFileAvailable": true,
+      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter12."
     }
   ],
   "hebrewEdition": {

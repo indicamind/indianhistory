@@ -1,0 +1,105 @@
+{
+  "language": "th",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "cc1857ef9be6a65c13a21fc93538958150aadce2e01eeebfdee2d278576a5e38",
+  "reviewedAtSourceCommit": "74f5ba5e8950ff51fb3c91ce07588849dae0cbcc",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all20 complete Meaning/Explanation pairs and all3 complete Sources with unchanged approved English. Proposed corrections make English-intermediary provenance explicit, standardise Blessed Lord, preserve UNMOVING distinct from unshaken, hardship stated TWICE rather than two kinds, mortal existence in Meaning distinct from cycle-of-birth-and-death interpretation in Explanation, PARTHA spelling, inability to perform EVEN THE PRECEDING instruction rather than ALL previous instructions, egoism terminology, a repeated REFRAIN rather than summary, UN TROUBLED rather than unshaken, NO EXULTATION without adding an indecency/excess qualifier, DESIRE without an excess qualifier, and SILENCE in speech rather than general stillness. Corrections remain proposed/unapplied; manuscript unchanged and uncounted.",
+    "12.1–12.4 retain comparison of constantly devoted Krishna worshippers versus imperishable/unmanifest worshippers, MOST accomplished yoga-knowers. Krishna gives definite own JUDGEMENT, constant practice and HIGHEST TRUST/FAITH. ALL EIGHT unmanifest predicates: imperishable/indescribable/unmanifest/all-pervading/inconceivable/unchanging/unmoving/constant. Named DIFFERENT readings: Shankara UNMANIFEST BRAHMAN, Ramanuja SELF DISTINCT FROM MATTER, no harmonisation or dropping [3]. Sentence crosses12.3–4: ALL senses restrained, EVEN understanding EVERYWHERE, DELIGHT in ALL beings’ welfare, THEY TOO reach HIM ALONE. The ranking does not exclude the alternative path.",
+    "12.5–12.7 retain GREATER difficulty of unmanifest path for EMBODIED people, difficulty stated TWICE, not impossibility. Those who surrender ALL actions INTO HIM, HIM highest aim, meditate and worship UND IVIDED yoga; ANANYA no competing aim. Sentence crosses12.6–7; Krishna personally becomes deliverer SOON for minds placed in HIM. Meaning OCEAN OF MORTAL EXISTENCE, Explanation DEATH-BOUND EXISTENCE/cycle of BIRTH AND DEATH; distinguish wording, no mere mortal-danger rescue. PARTHA epithet retained.",
+    "12.8–12.11 retain MIND and UNDERSTANDING in HIM ALONE→thereafter DWELL IN HIM ALONE, NO DOUBT. IF UNABLE steady attention→REPEATED PRACTICE/ABHYASA-YOGA, repeatedly directing mind to object. IF UNABLE even this practice→actions FOR KRISHNA as HIGHEST concern, fulfillment. IF UNABLE even preceding dedicated-action instruction→REFUGE IN HIS YOGA plus SELF GOVERNANCE and relinquishment of fruits of ALL actions, not cessation of all action or a requirement first to fail every preceding discipline.",
+    "12.12 preserves actual ranking KNOWLEDGE > REPEATED PRACTICE, MEDITATION > KNOWLEDGE, FRUIT RELINQUISHMENT > MEDITATION, PEACE IMMEDIATELY after relinquishment. Shankara praises fruit-renunciation for those unable to sustain earlier disciplines; Ramanuja reads DETACHED ACTION as PREPARATION for knowledge/meditation not yet mastered. BOTH explicitly attributed explanations and stated ranking retained, no flattening into a single order [3].",
+    "12.13–12.16: HATES NO BEING, FRIENDLY/COMPASSIONATE, NO POSSESSIVENESS or EGOISM, equal SUFFERING/HAPPINESS, FORGIVING. Sentence continues12.14: ALWAYS CONTENT/yoga discipline/SELF CONTROL/FIRM RESOLVE/MIND AND UNDERSTANDING OFFERED HIM→DEAR TO HIM refrain. World NOT DISTRESSED BY devotee and devotee NOT DISTRESSED BY WORLD, both directions, ELATION/RESENTMENT Meaning and INTOLERANCE Explanation/FEAR/AGITATION retained. NO DEMANDS/EXPECTATION, PURE/CAPABLE/IMPARTIAL/UNTROUBLED and renouncing ALL UNDERTAKINGS, no added qualification to evade difficult renunciation claim.",
+    "12.17–12.20: neither EXULTS nor HATES, neither GRIEVES nor LONGS/DESIRES, relinquishes GOOD AND BAD, unqualified claims retained. Even ENEMY/FRIEND, HONOUR/DISHONOUR, COLD/HEAT, HAPPINESS/SUFFERING and no attachment. Sentence12.18–19: same in BLAME/PRAISE, restrained speech Meaning versus SILENCE/MAUNI Explanation, CONTENT WHATEVER COMES, WITHOUT FIXED ABODE/ANIKETA, STEADY understanding, DEVOTION, dear to HIM. Homelessness/absence of fixed dwelling retained literally, not softened into mere inward detachment. Final devotees FAITHFULLY LIVE life-giving DHARMA AS TAUGHT, HIM highest aim, EXCEEDINGLY DEAR; Explanation nectar-like dharma gathers prior practices/qualities.",
+    "Complete Sources: displayed DEVANAGARI/generatedIAST/gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translation or commentary/Unlicense. TELANG1882 SBE VIII ChapterXII public-domain sequence/terminology comparison, original approved English translated into Thai, not Telang reproduction. Shankara/Ramanuja original SANSKRIT DIFFERENT unmanifest identifications12.1–4 inform12.3; practical comparisons in immediate sequence, no modern research-site translation reproduced; Sanskrit12.12 link intact. All5 URLs, all citation markers, metadata identifiers, sourceHash/textSourceHash and factual qualifiers preserved. English/original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทั้ง 20 โศลก ว่าด้วยความภักดี ความสามารถที่ต่างกันในการฝึกปฏิบัติ และความประพฤติของชีวิตที่เปี่ยมด้วยความภักดี",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทั้ง 20 โศลก ว่าด้วยความภักดี ความสามารถที่ต่างกันในการฝึกปฏิบัติ และความประพฤติของชีวิตที่เปี่ยมด้วยความภักดี แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายข้างต้นเขียนขึ้นใหม่โดยอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "after": "ความหมายและคำอธิบายข้างต้นแปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษซึ่งอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "พระผู้เป็นเจ้าผู้ทรงเปี่ยมด้วยพระสิริตรัสตอบว่า",
+      "after": "พระผู้มีพระภาคตรัสตอบว่า",
+      "occurrences": 1
+    },
+    {
+      "before": "ไม่เปลี่ยนแปลง ไม่หวั่นไหว และมั่นคง",
+      "after": "ไม่เปลี่ยนแปลง ไม่เคลื่อนไหว และมั่นคง",
+      "occurrences": 2
+    },
+    {
+      "before": "ความยากลำบากถูกกล่าวถึงสองประการ คือ",
+      "after": "ความยากลำบากถูกกล่าวย้ำสองครั้ง คือ",
+      "occurrences": 1
+    },
+    {
+      "before": "ผู้ช่วยปลดปล่อยจากห้วงสมุทรแห่งการเวียนว่ายตายเกิด โอ้ ปารธะ",
+      "after": "ผู้ช่วยปลดปล่อยจากห้วงสมุทรแห่งชีวิตที่ต้องพบความตาย โอ้ ปารทะ",
+      "occurrences": 1
+    },
+    {
+      "before": "หากอรชุนไม่สามารถปฏิบัติตามคำสอนก่อนหน้านี้ได้แม้แต่อย่างเดียว",
+      "after": "หากอรชุนไม่สามารถปฏิบัติตามคำสอนที่เพิ่งกล่าวไปนี้ได้ด้วยซ้ำ",
+      "occurrences": 1
+    },
+    {
+      "before": "ความถือตัว",
+      "after": "ความยึดมั่นในตัวตน",
+      "occurrences": 2
+    },
+    {
+      "before": "วางบทสรุปที่กล่าวซ้ำ",
+      "after": "วางถ้อยคำหลักที่กล่าวซ้ำ",
+      "occurrences": 1
+    },
+    {
+      "before": "เป็นกลาง และไม่หวั่นไหว",
+      "after": "เป็นกลาง และไม่ทุกข์ร้อน",
+      "occurrences": 1
+    },
+    {
+      "before": "ไม่ยินดีจนเกินงามและไม่เกลียดชัง",
+      "after": "ไม่ลิงโลดและไม่เกลียดชัง",
+      "occurrences": 1
+    },
+    {
+      "before": "ไม่โศกเศร้าและไม่ทะยานอยาก",
+      "after": "ไม่โศกเศร้าและไม่ปรารถนา",
+      "occurrences": 1
+    },
+    {
+      "before": "คำบรรยายเพิ่มเติมความเสมอกันต่อคำติเตียนและคำสรรเสริญ ความสงบนิ่ง",
+      "after": "คำบรรยายเพิ่มเติมความเสมอกันต่อคำติเตียนและคำสรรเสริญ ความสงบวาจา",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter12."
+}

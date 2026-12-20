@@ -1,0 +1,74 @@
+{
+  "language": "de",
+  "chapter": 5,
+  "versePairs": 29,
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-05.md",
+  "translationSha256BeforeCorrections": "8817f9d03a464038e4e8e9a4a933c61578b1cf7d56484a27d3aca822ce6698ff",
+  "reviewedAtSourceCommit": "fec3b7d22c897e6c7eea4f70db316e50a1fc025f",
+  "completeProseCompared": true,
+  "comparedVersePairs": 29,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all29 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all29 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Proposed corrections make English-intermediary provenance explicit in excerpt, BOTH Meaning/Explanation methods and Source2, clarify that Krishna EXPRESSES A PREFERENCE TO ARJUNA rather than giving Arjuna preferential treatment, preserve SOCIAL HIERARCHY rather than only a generic social order in5.18, and use natural German wording for a discerning person. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/full introduction retain RENUNCIATION WITHIN ACTION/all29verses/RENUNCIATION-EQUAL VISION-INWARD FREEDOM. BOTH praised but KARMA-YOGA SUPERIOR, renunciation/NONDOERSHIP/NO ACTION FRUITS, no sensorydelight/BRAHMAN LIBERATION, KRISHNA PERSONAL ENJOYER SACRIFICE+AUSTERITY/LORD ALLWORLDS/FRIEND ALLBEINGS. No omission of personal devotion or replacement of source hierarchy with a modern frame.",
+    "5.1–5.7 retain ARJUNA BOTH RENUNCIATION AND YOGA PRAISED/DECISIVE WHICH BETTER after4KNOWLEDGE BURNS ACTION/RISEYOGA, practicalchoice not onlybothvalue. BOTH HIGHEST GOOD BUT ACTION DISCIPLINE SUPERIOR RENUNCIATION, innerfreedom difficultwithoutdiscipline and actionprepares/expressesit. Krishna’s preference communicated TO Arjuna not preference FOR Arjuna. CONTINUAL RENUNCIANT NO HATRED NOR CRAVING/FREE OPPOSITES READILY RELEASED/MIGHTYARMS, active-liferenunciation. IMMATURE SEPARATE KNOWLEDGE/ACTION, WISE NOT; FIRMLY ESTABLISHED EITHER obtainsBOTH FRUITS, requiredpractice not vagueequivalence. SAME STATE/STHANA/JOINED GOAL, not denyingdifferentpreparation. RENUNCIATION DIFFICULT WITHOUT YOGA/CONTEMPLATIVE JOINED YOGA BRAHMAN BEFORE LONG. YOGA/PURIFIED/SELF GOVERNED/SENSE MASTER/SELF=ALLBEINGS SELF/ACTING UNSTAINED, identity claim not softened.",
+    "5.8–5.14 retain KNOWER I DO NOTHING while EIGHT Meaning activities SEE/HEAR/TOUCH/SMELL/EAT/WALK/SLEEP/BREATHE, Explanation SIX as actually in English not mistakenly filled fromMeaning.5.9 SPEAK/RELEASE/TAKE/EYES OPEN CLOSE Meaning, EXCRETION/GRASP Explanation, SENSES OPERATE AMONG OBJECTS, continuingbodyactivities NONAGENT SELF. ACTION IN BRAHMAN/NO ATTACHMENT/NO WRONGDOING STAIN LOTUS LEAF NOT WET, contact notcling/not ordinaryadhesion, actionstilllived. BODY/MIND/UNDERSTANDING/SENSES ALL instruments/SELF PURIFICATION notprivatefruitreward. DISCIPLINED FRUIT RELINQUISH→SETTLED PEACE versus UNDISCIPLINED DESIRE+FRUIT ATTACH→BOUND. MENTAL ALL ACTION RENUNCIATION/SELF GOVERNED EMBODIED HAPPY CITY NINE GATES, 2EYES+2EARS+2NOSTRILS+MOUTH+2LOWEROPENINGS, NEITHER ACTS NOR CAUSES ACTION. PRABHU LORD/SOVEREIGN createsNEITHER AGENCY/ACTIONS/FRUIT CONNECTION, SVABHAVA conditionednature operates, sovereignSELF distinguished, no forced added deity-identification.",
+    "5.15–5.21 retain ALLPERVADING takesNEITHER WRONGDOING NOR GOOD ACTION Meaning/SIN NOR MERIT Explanation, ignoranceCOVERS knowledge→BEINGS CONFUSED. SELF IGNORANCE DESTROYED BY KNOWLEDGE→SUPREME ILLUMINATED SUN, knowledgeagent not added external agency. Repeated THAT directs UNDERSTANDING/SELF/STEADFASTNESS/HIGHEST REFUGE→NO RETURN/FAULTS KNOWLEDGE CLEARED, German darauf/darin grammaticalreference retains4dimensions and releaseREBIRTH. EQUAL VISION LEARNED HUMBLE BRAHMIN/COW/ELEPHANT/DOG/PERSON COOKS DOGS, all5. DOGCOOKER SHVAPAKA LOW AND IMPURE in SOCIAL HIERARCHY PRESUPPOSED LIST, not sitepresentdayassertion and not euphemised. BRAHMAN EQUAL FAULTLESS→EQUAL MIND/REBIRTH OVERCOME HERE DURING EMBODIED LIFE. PLEASANT NO EXULT/UNPLEASANT NO SHAKEN/STEADY UNDERSTANDING while eventspersist, Chapter2connection. UNATTACHED EXTERNAL CONTACT/SELF HAPPINESS/YOGA JOIN BRAHMAN→ENDURING happiness Meaning versus IMPERISHABLE Explanation, strengths retained.",
+    "5.22–5.29 retain SENSE-CONTACT ENJOYMENTS BEGIN+END→SOURCES SUFFERING/DISCERNING NO DELIGHT/KUNTI, no weakening absolute textualclaim. HERE BEFORE BODY LEFT AT DEATH withstand DESIRE/ANGER SURGE→DISCIPLINED/YOGIN/HAPPY, presentembodied mastery. INWARD HAPPINESS/DELIGHT/LIGHT, ESTABLISHED BRAHMAN Meaning versus BECOMING BRAHMAN Explanation→BRAHMA-NIRVANA, no harmonisation wording. SEERS FAULTS DIMINISHED/DIVIDED DOUBTS CUT/SELVES GOVERNED/DELIGHT ALLBEINGS WELFARE→LIBERATION, activeethicaldimension/loka-samgraha3. STRIVING RENUNCIANTS NO DESIRE/ANGER/MINDCONTROL/SELFKNOWLEDGE→BRAHMAN LIBERATION NEAR ALLSIDES. EXCLUDE EXTERNAL CONTACTS/GAZE EYEBROWS BETWEEN/PRANA APANA NOSTRIL MOVEMENTS BALANCED, no added inhale-exhale map. SENSES/MIND/UNDERSTANDING GOVERNED/LIBERATION AIM/NO DESIRE FEAR ANGER→ALWAYS FREE, sentence27–28complete. KNOW HIM RECIPIENT AND ENJOYER SACRIFICE/AUSTERITY/GREAT LORD ALL WORLDS/FRIEND ALL BEINGS→PEACE, worship/cosmicsovereignty/care preparesDEVOTIONAL meditation nextchapter.",
+    "Both complete Sources preserve DISPLAYED DEVANAGARI/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterV PUBLIC DOMAIN SEQUENCE/TERMINOLOGY comparison, original English Sanskrit-based writing translated German not Telang reproduction. All3 URLs, citations, numeric facts, metadata IDs and sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eine eigenständige Bedeutungswiedergabe und kontextbezogene Erklärung aller 29\n  Verse über Entsagung, gleiche Sichtweise und innere Freiheit.",
+      "after": "  Bedeutung und kontextbezogene Erklärung aller 29 Verse über Entsagung, gleiche\n  Sichtweise und innere Freiheit, aus den eigens verfassten englischen\n  Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder.",
+      "after": "Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die obigen Bedeutungen und Erklärungen sind eigenständig auf Grundlage des angezeigten Sanskrit verfasst und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die obigen Bedeutungen und Erklärungen sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "und gibt Arjuna zugleich einen eindeutigen Vorzug",
+      "after": "und äußert gegenüber Arjuna zugleich eine eindeutige Präferenz",
+      "occurrences": 1
+    },
+    {
+      "before": "in der von der Aufzählung vorausgesetzten sozialen Ordnung",
+      "after": "in der von der Aufzählung vorausgesetzten sozialen Hierarchie",
+      "occurrences": 1
+    },
+    {
+      "before": "Der unterscheidende Mensch erfreut sich nicht an ihnen",
+      "after": "Der einsichtige Mensch erfreut sich nicht an ihnen",
+      "occurrences": 1
+    },
+    {
+      "before": "als Gegenstand des Genusses für den unterscheidenden Menschen",
+      "after": "als Gegenstand des Genusses für den einsichtigen Menschen",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter5."
+}

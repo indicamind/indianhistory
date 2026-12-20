@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata/introduction, all27 complete Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit, attach IMPERISHABLE to SELF rather than BODY, render GREAT BRAHMAN plainly, preserve FREE FROM DISORDER distinct from mere cloudlessness, BEST superlative, DESCENDANT as a person, plural PURE WORLDS, DELUDED rather than infatuated, ACQUISITION rather than generic seeking, lowest OPERATIONS OF TAMAS rather than wording suggesting low-status jobs, NOT IDENTIFIED WITH qualities rather than merely not bound to them, SELF-DRIVEN initiatives rather than self-origin, and FIT FOR Brahman rather than deserving it. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata/introduction, all27 complete Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit, attach IMPERISHABLE to SELF rather than BODY, render GREAT BRAHMAN plainly, preserve FREE FROM DISORDER distinct from mere cloudlessness, BEST superlative, DESCENDANT as a person, plural PURE WORLDS, DELUDED rather than infatuated, ACQUISITION rather than generic seeking, lowest OPERATIONS OF TAMAS rather than wording suggesting low-status jobs, NOT IDENTIFIED WITH qualities rather than merely not bound to them, SELF-DRIVEN initiatives rather than self-origin, and FIT FOR Brahman rather than deserving it. Corrections applied; source committed and current website verification passed.",
     "14.1–14.5: AGAIN HIGHEST/BEST knowledge, ALL sages SUPREME perfection FROM HERE; liberation beyond birth at creation/distress at dissolution. Refuge in knowledge/SADHARMYA likeness to HIS NATURE, no birth at CREATION/no distress at DISSOLUTION, recurring COSMIC cycle not merely personal mood. GREAT BRAHMAN womb, HE places SEED→ALL beings; EVERY FORM in ALL WOMBS, SON KUNTI, HIM seed-giving FATHER, nature common womb, no reduced metaphor-only reading. SATTVA/RAJAS/TAMAS born NATURE bind IMPERISHABLE embodied SELF WITHIN BODY, mighty-arms; imperishability ALONE does not free attachments.",
     "14.6–14.10: SATTVA pure/illuminating/FREE FROM DISORDER yet binds ATTACHMENT HAPPINESS AND KNOWLEDGE; EVEN desirable qualities require transcendence. RAJAS passionate/arises with CRAVING AND ATTACHMENT, binds ACTION attachment. TAMAS born IGNORANCE deludes ALL EMBODIED, binds HEEDLESSNESS/LAZINESS/SLEEP. Repeated summary happiness/action/heedlessness, TAMAS COVERS KNOWLEDGE. All three ALTERNATELY PREDOMINATE by overcoming EACH OTHER, exact opposing pairs preserved; changing strength affects knowledge/desire/activity/ignorance.",
     "14.11–14.15: SATTVA light of KNOWLEDGE through ALL bodily GATES, gates=SENSES, clarity perception/understanding. RAJAS GREED/OUTWARD ACTIVITY/UNDERTAKING WORK/RESTLESSNESS/CRAVING, BEST Bharatas; greed ACQUISITION versus craving desired objects, restlessness prevents quiet. TAMAS NO ILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION, KURU DESCENDANT. AT DEATH predominant SATTVA→PURE WORLDS OF HIGHEST-KNOWERS, favourable but NOT ultimate freedom. Death RAJAS→birth ACTION-ATTACHED; death TAMAS→DELUDED births/beings. Actual successive embodiments and condition AT DEATH retained, no replacement with psychological states.",
@@ -110,8 +110,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "a43b7d7e95c6447786f9ee255c15c34713b4de3fc1b97a48e1503d837dfd56d8",
-  "correctionsAppliedAtCommitBaseline": "0920053cc4a0f64f6099be7ca4d9f67429a9da7d"
+  "correctionsAppliedAtCommitBaseline": "0920053cc4a0f64f6099be7ca4d9f67429a9da7d",
+  "verifiedSourceCommit": "dff66b51e97741e1fe1ee6f50bd044719611904b",
+  "commentarySourceCommit": "dff66b51e97741e1fe1ee6f50bd044719611904b"
 }

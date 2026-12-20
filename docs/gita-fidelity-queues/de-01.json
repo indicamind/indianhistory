@@ -1,0 +1,53 @@
+{
+  "language": "de",
+  "chapter": 1,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+  "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-01.md",
+  "translationSha256BeforeCorrections": "2e90fe9f323f844abf3fce82bda991ef8797384becb6f957c8f7be63b7b6f606",
+  "reviewedAtSourceCommit": "dff66b51e97741e1fe1ee6f50bd044719611904b",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. The verse prose preserves the English statements, speaker transitions, qualifiers, martial details, named traditional disagreements, varna/family/ancestor claims and literal hell/rebirth context without substantive departures found in this complete comparison. Three proposed operations make English-intermediary provenance explicit in excerpt, Explanation-method introduction and Source2 rather than claiming fresh German authorship. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/full introduction preserve warrior STOPS, EVERY opening-chapter verse, Dhritarashtra asks Sanjaya/Kurukshetra/LEADERS-FORMATIONS-CONCHES, Arjuna asks chariot BETWEEN ARMIES/SEES RELATIVES+TEACHERS/REFUSES FIGHT, SIN KILL FAMILY/FAMILY DUTIES/VARNA LINEAGES/ANCESTORS, ends BOW DOWN GRIEF. Meaning introduction already explicitly English-to-German, proposed Explanation/source/excerpt clarify same provenance. No modernising apology or replacing the source’s claims with site judgement.",
+    "1.1–1.6 retain MY SONS versus PANDU SONS despite COMMON KURU FAMILY, eager fight/DHARMA FIELD. DURYODHANA sees PANDAVA FORMATION→TEACHER DRONA, DRUPADA SON DHRISHTADYUMNA INTELLIGENT TEACHER’S PUPIL commands enemy. HEROES/GREAT BOWMEN/BHIMA-ARJUNA EQUAL battle: YUYUDHANA/VIRATA/DRUPADA GREAT CHARIOT WARRIOR/MAHARATHA. DHRISHTAKETU/CHEKITANA/POWERFUL KASHI KING/PURUJIT/KUNTIBHOJA/SHAIBYA OUTSTANDING MAN. BRAVE YUDHAMANYU/VIGOROUS UTTAMAUJAS/SUBHADRA SON ABHIMANYU/DRAUPADI SONS ALL GREAT CHARIOT WARRIORS, younger generation, no names or epithet reassigned.",
+    "1.7–1.12 retain distinguished OUR SIDE/MY ARMY commanders, FOREMOST TWICE-BORN DRONA BRAHMIN/SECOND BIRTH RELIGIOUS INITIATION. YOUSELF DRONA/BHISHMA/KARNA/KRIPA VICTORIOUS/ASHVATTHAMA/VIKARNA/SOMADATTA SON. MANY OTHERS READY DIE FOR DURYODHANA/VARIED WEAPONS/ALL WAR SKILL.1.10 Meaning OUR BHISHMA-PROTECTED INSUFFICIENT versus THEIR BHIMA-PROTECTED SUFFICIENT. APARYAPTAM disputed INSUFFICIENT→ANXIETY versus UNLIMITED→BOAST; named SHRIDHARA unable meet opponent versus BALADEVA IMMEASURABLE, Meaning FIRST READING, SAME SANSKRIT, next protectBhishma compatible EITHER [2,3], no forced one resolution. ALL assigned APPROACHES protect BHISHMA PARTICULARLY. VALIANT ELDER/GRANDSIRE Bhishma LION ROAR/CONCH→DURYODHANA JOY, response begins.",
+    "1.13–1.18 retain CONCHES/KETTLEDRUMS/SMALL DRUMS/HORNS TOGETHER TREMENDOUS UPROAR. MADHAVA KRISHNA and PANDU SON ARJUNA GREAT WHITE-HORSE CHARIOT/DIVINE CONCHES. HRISHIKESHA PANCHAJANYA/DHANANJAYA DEVADATTA/BHIMA VRIKODARA GREAT PAUNDRA, same three warriors. KING KUNTI SON YUDHISHTHIRA ANANTAVIJAYA/NAKULA SUGHOSHA/SAHADEVA MANIPUSHPAKA, ALL FIVE BROTHERS. KASHI KING GREAT ARCHER/SHIKHANDI GREAT CHARIOT WARRIOR/DHRISHTADYUMNA/VIRATA/SATYAKI UNDEFEATED, not invincible substituted. DRUPADA/DRAUPADI SONS/MIGHTY-ARMS SUBHADRA SON EACH HORN, LORD EARTH addresses DHRITARASHTRA, not Krishna.",
+    "1.19–1.24 retain SKY EARTH tremendous SOUND/TEARS HEARTS Dhritarashtra PEOPLE/fearCOURAGE, before fullfighting. PANDU SON MONKEY BANNER seesenemyFORMATION/RAISESBOW CLASHBEGINNING/STILLINTENDSFIGHT. KING address SANJAYA→DHRITARASHTRA distinct ARJUNA→HRISHIKESHA/ACHYUTA placechariotBETWEEN TWO armies. INSPECT FIGHT-WILLING/WHOM MUST OPPOSE, bothformations. Opponents PLEASE ILL-MINDED DHRITARASHTRA SON DURYODHANA: ARJUNA own assessment while stillfight, no sourceclaim falsely reassigned. GUDAKESHA requests/HRISHIKESHA movesEXCELLENT chariot, DESCENDANT BHARATA SANJAYA addressesking.",
+    "1.25–1.30 retain BHISHMA/DRONA/OTHER RULERS infront, PARTHA BEHOLD ASSEMBLED KURUS SAME LINEAGE. FATHERS/GRANDFATHERS/TEACHERS/MATERNAL UNCLES/BROTHERS/SONS/GRANDSONS/FRIENDS, father’s GENERATION because OWN FATHER PANDU ALREADY DEAD; then FATHERS-IN-LAW/WELLWISHERS BOTH ARMIES/ALL RELATIVES. Deep COMPASSION AND SORROW, ownpeople eagerfight sentence continues. FOUR bodilysymptoms LIMBS FAIL/MOUTH DRY/BODY TREMBLE/HAIR ON END. GANDIVA SLIPS HAND/SKIN BURNS/CANNOT STAND STEADY/MIND SEEMS REEL, uncertainty SEEMS retained, not medical diagnosis.",
+    "1.31–1.36 retain ADVERSE SIGNS/KESHAVA/NO GOOD KILL OWN battle. NO VICTORY/KINGSHIP/PLEASURES, WHAT USE KINGDOM/ENJOYMENTS/EVEN LIFE/GOVINDA; relatives FOR WHOM wantedrewards NOW RISK LIVES+POSSESSIONS. TEACHERS/FATHERS/SONS/GRANDFATHERS/MATERNAL UNCLES/FATHERS-IN-LAW/GRANDSONS/BROTHERS-IN-LAW/OTHER RELATIVES, alllisted. DO NOT WISH KILL EVEN IF KILLED BY THEM/NOT EVEN THREE WORLDS SOVEREIGNTY/MUCH LESS EARTH/MADHUSUDANA. JANARDANA JOY? KILL DHRITARASHTRA SONS→SIN OWN SIDE EVEN THESE AGGRESSORS, holds AGGRESSORS AND RELATIVES/SINFUL IN ARJUNA JUDGEMENT together, no erasing either qualification.",
+    "1.37–1.42 retain THEREFORE DO NOT KILL OWN RELATIVES/MADHAVA/HOW HAPPY? GREED BLINDS OTHER SIDE FAMILY DESTRUCTION WRONG/FRIEND BETRAYAL SIN, sentence38→39; OWN side CLEARLY SEES HARM shouldturnaway/JANARDANA. FAMILY DESTROYED→LONGSTANDING KULA-DHARMA DUTIES-RITES-TRADITIONS PERISH→ADHARMA WHOLE FAMILY. ADHARMA→FAMILY WOMEN CORRUPTED→VARNA-SANKARA INTERMIXTURE, distinct VARNA LINEAGES preserved; attributed ARJUNA argument, no softening corruption, removing gender claim or adding modern excusal. INTERMIXTURE→HELL FAMILY DESTROYERS AND FAMILY, ANCESTORS FALL because RICEBALL/WATER OFFERINGS CEASE, affects DEAD AND LIVING.",
+    "1.43–1.47 retain FAMILY-DESTROYER FAULTS cause VARNA INTERMIXTURE/UPROOT LONGSTANDING SOCIAL-GROUP JATI-DHARMA AND FAMILY KULA-DHARMA, inherited social/ritual order literal. WE HAVE HEARD TRADITION→lost FAMILY DUTIES/INDEFINITE HELL STAY, edition ANIYATAM/INDEFINITE specifically, not eternal nor guaranteed shortduration. ALAS WE RESOLVED GREAT SIN/GREED KINGSHIP PLEASURES/OWN PEOPLE KILL, now greed applied OWN SIDE INCLUDING ARJUNA notenemyonly. ARMED DHRITARASHTRA SONS KILL HIM UNARMED/NO RESISTANCE wouldBETTER, prefersDEATH toFIGHT RELATIVES. SANJAYA NARRATION resumed, ARJUNA SITS CHARIOT BATTLEFIELD/LETS BOW AND ARROWS FALL/MIND OVERWHELMED SORROW, refusal enacted, KRISHNA REPLY CH2 samecondition.",
+    "All3 complete Sources preserve classicalSanskrit gita/gita revision c6fce39595445768876ddbb8d1268a9c935e1d2b/Unlicense, LOCAL TRANSCRIPTION AND UNICODE-ORDER corrections, Roman transliteration GENERATED DIRECT DISPLAYED DEVANAGARI NOT OTHER EDITION, no modern upstream TRANSLATIONS/WORD MEANINGS/COMMENTARY. TELANG1882 SBE VIII ChapterI PUBLIC DOMAIN NARRATIVE/VOCAB comparison, NEW ENGLISH prose translated German not copied Telang phrasing. SHRIDHARA/BALADEVA original SANSKRIT1.10 withGRAMMAR reproduced by researchproject, APARYAPTAM insufficient/unlimited disagreement, modernresearchanalysis ONLY THIS comparison. All4 URLs/citations/numerical facts/metadata IDs and sourceHash/textSourceHash retained. English and original Sanskrit unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "  Eine eigenständig verfasste Wiedergabe der Bedeutung und eine Erklärung im Kontext\n  zu jedem Vers des ersten Kapitels der Gita.",
+      "after": "  Bedeutung und Erklärung im Kontext zu jedem Vers des ersten Kapitels der Gita,\n  aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die obigen Bedeutungswiedergaben und Erklärungen sind neu verfasst; sie geben Telangs Formulierungen nicht wieder.",
+      "after": "Die obigen Bedeutungswiedergaben und Erklärungen sind deutsche Übersetzungen eigens verfasster englischer Texte; sie geben Telangs Formulierungen nicht wieder.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter1."
+}

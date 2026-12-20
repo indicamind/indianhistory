@@ -1,0 +1,89 @@
+{
+  "language": "fa",
+  "chapter": 8,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-08.md",
+  "translationSha256BeforeCorrections": "fafeedc7ee08d25416aceb8df635878aaa09d4ee67f658a0bbdc8bddcf47e3c2",
+  "reviewedAtSourceCommit": "a94591343e0cfb2f26ebb6d0b274fa35b43848e5",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2 (Meaning-method already correct); preserve remembering ME ALONE rather than remembering me as the ONLY METHOD in8.5, SUBTLER rather than physically thinner in8.9, explicit CELIBACY rather than generic piety in8.11, helpless or without control rather than without refuge in8.19, lunar FORTNIGHT in8.25, and remove an added ALL TIMES from8.26 Explanation while retaining it where English commands it in8.27. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain ALL28/REMEMBRANCE IMPERISHABLE/SELF DEATH COSMIC CYCLES HIGHEST DESTINATION, Arjuna BRAHMAN SELF ACTION DIVINE and KNOW KRISHNA DEATH questions, REMEMBER HIM FINALMOMENT/postdeathstates/BRAHMA DAY NIGHT cycle/REBIRTH RETURN versus IMPERISHABLE GOAL. Tags and named traditional distinctions [1–3] retained, no unapproved English rewrite.",
+    "8.1–8.7 retain ARJUNA WHAT BRAHMAN/SELF REALITY/ACTION/HIGHEST PERSON/BEINGS DOMAIN/DIVINE DOMAIN,5technicalterms atCh7close/DEATH AND SACRIFICE questionnext. LORD SACRIFICE HERE THIS BODY/WHO HOW PRESENT/MADHUSUDANA/DEPARTURE knownDISCIPLINED SELVES, embodiedpractice andunderstandingunderdeathpressure. KRISHNA BRAHMAN SUPREME IMPERISHABLE/OWN ESSENTIAL NATURE ADHYATMA/OUTGOING ACT createsLIVINGBEING CONDITIONS KARMA, VISARGA productive OR SACRIFICIAL/embodiedbecoming beyondimmediateindividualchoice. PERISHABLE EXISTENCE ADHIBHUTA/PERSON DIVINEDOMAIN/HIMSELF LORD SACRIFICE BODY/BEST EMBODIED, cosmicPersonandKrishna presence/what changes presides receivesgrounds sacrifice connected. FINALMOMENT LEAVE BODY REMEMBER HIM ALONE→HIS STATE/NO DOUBT/MADBHAVA STATE OR BEING/traditionsdiffer precise relation toHim, assurancecertain. WHATEVER STATE REMEMBER DYING→THAT VERY STATE/KUNTISON/becauseCONTINUALLY FORMED BYIT, lifelonghabit contemplationcausalrule. THEREFORE REMEMBER HIM ALL TIMES AND FIGHT/MIND UNDERSTANDING OFFERED→CERTAIN REACH HIM, directbattlecommand repeated throughoutExplanation unsoftened.",
+    "8.8–8.14 retain MIND REPEATED PRACTICE YOGA/GO NOWHERE ELSE/CONTINUAL SUPREME DIVINE PERSON→REACH HIM/PARTHA/ABHYASA, sustainedconcentration notcompetingaimsequence, death culminationlifedisposition. ANCIENT SEER/RULER/SUBTLER THAN SUBTLE/SUSTAIN ALL/FORM BEYOND THOUGHT/SUN RADIANT/BEYOND DARKNESS, Explanation SUBTLER THAN SMALLEST retained. DEPARTURE UNWAVERING MIND/DEVOTION AND YOGAPOWER/LIFEBREATH BETWEEN BROWS PROPER→SUPREME DIVINE PERSON, mindcondition devotion vitalbreathposition all. BRIEF EXPLANATION IMPERISHABLE GOAL/VEDA KNOWERS proclaim/STRIVING ATTACHMENTFREE ASCETICS ENTER/BRAHMACARYA practisedDESIRINGIT, Explanation CELIBACY AND DISCIPLINED SACRED LIFE explicit notgenericpiety. ALL SENSE GATEWAYS restrained/MIND HEART/LIFEBREATH HEAD→YOGIC CONCENTRATION, actualbodylocations retained/Omnextsentence. OM SINGLE SYLLABLE BRAHMAN/REMEMBER HIM/DEPART LEAVE BODY→HIGHEST DESTINATION, sound andinwardKrishnaorientation/definitionsgathered. CONSTANT DAILY REMEMBER HIM/NO OTHER END ATTENTION→EASY REACH/PARTHA, close relationshipthroughlifedevotion beyonddemandingdeathconcentration/realitybeyondordinarythought.",
+    "8.15–8.22 retain REACHED HIM/GREAT SOULS SUPREME FULFILMENT/NO REBIRTH IMPERMANENT ABODE SUFFERING, contrast allworldsnext. ALL WORLDS THROUGH BRAHMA WORLD RETURN/ARJUNA/but REACH HIM NO BIRTH/KUNTISON, BRAHMA CREATOR measurableworldduration distinct BRAHMAN IMPERISHABLE, beyondgradedworlds notlongersummitstay. BRAHMA DAY THOUSAND YUGAS/NIGHT THOUSAND YUGAS/EACH full4AGE CATURYUGA cycle, day/nightmanifestationdissolution/evenBrahma recurringend [3]. DAY ALL MANIFEST FROM UNMANIFEST/NIGHT DISSOLVE SAME UNMANIFEST, cosmiccyclecondition distinct OTHER unmanifest8.20. SAME MULTITUDE REPEATED EXISTENCE/NIGHT DISSOLVE/DAY ARISE HELPLESS/PARTHA/AVASHA HELPLESS OR WITHOUTCONTROL/cosmicalternation governsnotlackrefuge. BEYOND THAT UNMANIFEST OTHER ETERNAL UNMANIFEST REALITY/NOT PERISH WHEN ALL BEINGS PERISH, nottemporaryabsenceforms. UNMANIFEST IMPERISHABLE HIGHEST DESTINATION/REACH NO RETURN/HIS SUPREME ABODE/DHAMA abode domain OR LUMINOUS PRESENCE possibilities/goalpermanence personalrelationship. SUPREME PERSON reachedUNDIVIDED DEVOTION/PARTHA/BEINGS WITHIN HIM/HE PERVADES ALL, ANANYA BHAKTI no separate highestend/metaphysicsanddedication joined.",
+    "8.23–8.28 retain TIME OR COURSE DEPARTURE/YOGINS NONRETURN versus RETURN/BEST BHARATAS/KALA TIME/nextperiodsfire-smoke day-night lunarfortnights solarcourses/distinctdestinations. BRIGHT FIRE LIGHT DAY BRIGHT FORTNIGHT SIX MONTHS SUN NORTH/KNOW BRAHMAN→BRAHMAN NONRETURN/8.26explicit. DARK SMOKE NIGHT DARK LUNAR FORTNIGHT SIX MONTHS SUN SOUTH→LUNAR LIGHT THEN RETURN, all5elements andtemporalsequence distinctfromBrahman. BRIGHT DARK WORLD ENDURINGPATHS/ONE NONRETURN OTHER RETURN AGAIN, darkafterlunardestination backembodied/KNOW BOTH removesdelusion/COMMAND YOGA. KNOW TWO NO YOGIN DELUDED/PARTHA/THEREFORE ESTABLISHED YOGA ALL TIMES/ARJUNA/8.7continuousremembrance/lifelongpractice. KNOW THIS→BEYOND ALL MERITORIOUS VEDA SACRIFICE AUSTERITY GIFTS FRUITS/HIGHEST PRIMORDIAL STATE, respectedritualscanmeritorious butlimited/notmereenlargedbenefitstore recurringexistence, destinationchanged.",
+    "All3 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterVIII public domain sequence/terminology, original English Sanskrit-based prose translated Persian not Telang reproduction. ORIGINAL SANSKRIT8.17 commentary SHRIDHARA explicitly YUGA FULL FOUR AGE CATURYUGA cycle. All4 URLs, citations, numerals, metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  معناها و توضیح‌های تازه برای هر 28 بیت دربارهٔ خویشتن، مرگ، چرخه‌های کیهانی و برترین مقصد.",
+      "after": "  معناها و توضیح‌های همهٔ 28 بیت دربارهٔ خویشتن، مرگ، چرخه‌های کیهانی و برترین مقصد،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتاری تازه بر پایهٔ سانسکریتِ نمایش‌داده‌شده هستند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "در حالی که تنها با یادآوریِ من بدن را ترک می‌کند",
+      "after": "در حالی که تنها مرا به یاد می‌آورد و بدن را ترک می‌کند",
+      "occurrences": 1
+    },
+    {
+      "before": "باریک‌تر از باریک",
+      "after": "لطیف‌تر از لطیف",
+      "occurrences": 1
+    },
+    {
+      "before": "باریک‌تر از کوچک‌ترین چیز",
+      "after": "لطیف‌تر از کوچک‌ترین چیز",
+      "occurrences": 1
+    },
+    {
+      "before": "یعنی پارسایی و زندگیِ مقدسِ منضبط",
+      "after": "یعنی پرهیز از رابطهٔ جنسی و زندگیِ مقدسِ منضبط",
+      "occurrences": 1
+    },
+    {
+      "before": "بی‌پناه پدید می‌آید",
+      "after": "بی‌اختیار پدید می‌آید",
+      "occurrences": 1
+    },
+    {
+      "before": "یعنی بی‌پناه یا بی‌اختیار",
+      "after": "یعنی درمانده یا بی‌اختیار",
+      "occurrences": 1
+    },
+    {
+      "before": "دود، شب، نیمهٔ تاریک و شش ماهِ مسیرِ جنوبیِ خورشید",
+      "after": "دود، شب، نیمهٔ تاریکِ ماه و شش ماهِ مسیرِ جنوبیِ خورشید",
+      "occurrences": 1
+    },
+    {
+      "before": "سپس به آرجونا می‌گوید که شناخت این دو، فریب‌خوردگی را می‌زداید و به او فرمان می‌دهد در همهٔ زمان‌ها در یوگا استوار بماند.",
+      "after": "سپس به آرجونا می‌گوید که شناخت این دو، فریب‌خوردگی را می‌زداید و به او فرمان می‌دهد در یوگا استوار بماند.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter8."
+}

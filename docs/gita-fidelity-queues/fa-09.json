@@ -1,0 +1,115 @@
+{
+  "language": "fa",
+  "chapter": 9,
+  "versePairs": 34,
+  "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+  "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-09.md",
+  "translationSha256BeforeCorrections": "b4f6f41e239cbc89935fdff688ed97e6566215ad14458a7a38e95017a208ddaf",
+  "reviewedAtSourceCommit": "a94591343e0cfb2f26ebb6d0b274fa35b43848e5",
+  "completeProseCompared": true,
+  "comparedVersePairs": 34,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all34 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections remove added HIDDEN from title, clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Sources2–3, retain RESENTMENT without added ENVY9.1, remove an extra nature epithet9.10, preserve JOINED/UNITING rather than asserted IDENTITY9.14 and9.34, SACRIFICIAL PLANT rather than plant or sacrifice9.16, CLARIFIED BUTTER rather than generic purified oil9.16, RESTING PLACE rather than tomb9.18, disciplined sincere person rather than tame true person9.26, and UNHAPPY rather than unpleasant world9.33. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain ALL34/TEACHING HEART DEVOTION/DIVINE PRESENCE OFFERING REFUGE REACH DEVOTION, ROYAL KNOWLEDGE ROYAL SECRET, relationWORLD CREATION SACRIFICE GODS/differentworship DIFFERENT DESTINATIONS, REFUGE HIM→ATTAIN/ARJUNA MIND DEVOTION WORSHIP REVERENCE toward HIM. Tags and named traditional distinctions [1–3] retained; no unapproved English rewrite.",
+    "9.1–9.8 retain KRISHNA/ARJUNA FREE RESENTMENT/ANASUYU noresentfulfaultfinding/MOST SECRET KNOWLEDGE WITH REALISED UNDERSTANDING→FREE HARM/ASHUBHA EVIL OR HARM, resultprecedessupremacypurityimperishability. ROYAL KNOWLEDGE ROYAL SECRET/HIGHEST PURIFIER/DIRECTLY REALISABLE/DHARMA ACCORD/VERY EASY PRACTISE/IMPERISHABLE, preeminence notliteralpoliticalownership/simpleofferinganddailyactsprefigured/finitefruitscontrast. NO FAITH THIS DHARMA→NO REACH HIM/SAMSARA BIRTH DEATH RETURN/FOESCORCHER/SHRADDHA absence cause, directexclusion retained. UNMANIFEST FORM PERVADES WHOLE WORLD/ALL BEINGS IN HIM/YET HE NOT IN THEM/AVYAKTAMURTI/unqualdependencenotconfinedbeing. YET BEINGS NOT IN HIM/SOVEREIGN YOGA/SELF SUSTAINS PRODUCES BEINGS NOT SITUATED THEM, BOTH9.4 AND9.5 declarations retained rather than resolving apparent contradiction. GREAT WIND EVERYWHERE ALWAYS IN SPACE/ALLBEINGS SIMILARLY IN HIM/movementschanges within sustainer. KALPA END ALL HIS NATURE/KUNTISON/KALPA START SEND AGAIN/Ch8cosmicrecurrence/PRAKRITI/creationANDdissolution divine sovereignty. COMMAND OWN NATURE/REPEATED ALL MULTITUDE SEND/BEINGS POWERLESS NATURE SWAY/AVASHA, Lord commandsnature versus subjectbeings.",
+    "9.9–9.17 retain THESE ACTIONS NO BIND HIM/DHANANJAYA/AS THOUGH UNINVOLVED/NO ATTACHMENT, AS THOUGH qualifier and activecosmicsourcehood both intact, actingwithoutbondage. UNDER HIS SUPERVISION NATURE MOVING AND UNMOVING creates/KUNTISON/WORLD CONTINUES TURN, continuingprocess notonecompletedact/natureproductivebutLordoversight. DELUDED DISREGARD HIM HUMANBODY/notKNOW HIGHER GREAT LORD BEINGS, appearanceandlordship SAME SPEAKER/7.24–25. HOPES ACTION KNOWLEDGE FRUITLESS/MOGHA/NO CLEAR UNDERSTANDING/RAKSHASA ASURA DELUDINGNATURE REFUGE, consequencesnotexcused/greatsoulscontrastnext. GREATSOULS PARTHA DIVINENATURE REFUGE/KNOW HIM IMPERISHABLE ORIGIN/UNDIVIDED MINDS WORSHIP. ALWAYS PRAISE/FIRM VOW STRIVE/DEVOTION BOW/WORSHIP/CONTINUALLY UNITED, speechintentionaction/bodyreverence/Ch8remembrance/activehabits. OTHERS KNOWLEDGE SACRIFICE/AS ONE/AS DISTINCT/MANY WAYS/FACES EVERYWHERE, philosophicalinterpretationsdiffer but reflectiveworshipbroad. HE VEDIC RITE/SACRIFICE/ANCESTRAL OFFERING/HEALING OR SACRIFICIAL PLANT/MANTRA/CLARIFIED BUTTER/FIRE/OFFEREDITEM, everyconstituent; AUSHADHA rangePLANTS FOOD OR MEDICINAL substances qualifier retained. WORLD FATHER MOTHER SUSTAINER GRANDFATHER/KNOWABLE/PURIFIER/OM/RIG SAMA YAJUR VEDAS, three namedVedasall/ancestralimmediateorigins.",
+    "9.18–9.25 retain DESTINATION SUPPORTER LORD WITNESS DWELLING REFUGE FRIEND/ORIGIN DISSOLUTION ABIDING GROUND RESTING PLACE IMPERISHABLE SEED, dependenceANDtrust/wholeexistentialcourse/cosmicpersonal SAMEKRISHNA. HE HEAT/RAIN WITHHOLDS AND RELEASES/IMMORTALITY DEATH/EXISTENCE NONEXISTENCE/ARJUNA/SAT ASAT alsoMANIFEST UNMANIFEST senses, sustainingANDdestructive powersnotnormalised. THREE VEDA KNOWERS/SOMA DRINK/PURIFIED WRONGDOING/SACRIFICES HIM/HEAVEN SEEK→INDRA MERITORIOUS REALM/DIVINE GODS PLEASURES, literalritualandheavenrewards. VAST HEAVEN ENJOY/MERIT EXHAUSTED→MORTALWORLD/THREEVEDA RELIGION DESIREDREWARDS→REPEATED GOINGCOMING, earnedconsumedfiniteresult versus exclusiveHimworship. HIM ALONE CONTEMPLATE/WORSHIP/ALWAYS STEADFAST→HE CARRIES ACQUISITION PRESERVATION/YOGAKSHEMA gainingLACK andkeepingGAINED, exclusive promise. OTHERDEITY DEVOTEES FAITH SACRIFICE→HIM ALONE/KUNTISON BUT IMPROPER MANNER/AVIDHIPURVAKAM, neither faithfulworshipdenied nor propermannerasserted; no truthknowledgeEnjoyerLord reasonnext. HE ALL SACRIFICE ENJOYER AND LORD/notrecogniseHimTRUTH→FALL/CYAVANTI fallORdeparture. FOUR correspondingdestinations GODS→GODS/ANCESTORS→ANCESTORS/SPIRITS→SPIRITS/HIS WORSHIPPERS→HIM, distinctionsunsoftened.",
+    "9.26–9.31 retain LEAF FLOWER FRUIT WATER/DEVOTION OFFER/HE ACCEPTS/DISCIPLINED SINCERE GIVER/BHAKTI ACT AND GIVER/ASHNAMI literal I EAT OR PARTAKE/simplematerials versus requiredcondition. WHATEVER DO EAT SACRIFICE GIVE AUSTERITY/KUNTISON→ALL OFFERING HIM, ordinaryandreligious action/fullrepeatedWHATEVER/everyactrecipientKRISHNA. RELEASE ACTION BONDS FAVOURABLE AND UNFAVOURABLE FRUITS/BOTH bind/SELF joinedRENUNCIATION YOGA/LIBERATED→HIM, continueddedicatedactivitynotabandonment. HE EQUAL ALL/NONE HATEFUL OR SPECIALLY DEAR/butDEVOTED WORSHIPPERS IN HIM AND HE IN THEM, equalityandparticularmutualdwelling bothstand. EVEN VERY BAD CONDUCT/UNDIVIDED DEVOTION WORSHIP HIM→REGARD GOOD/BECAUSE RIGHTLY DIRECTED RESOLVE, fullclaim andexclusiveworship notsanitised. SOON DHARMA ESTABLISHED RIGHTEOUS/ENDURING PEACE/DECLARE CONFIDENT KUNTISON HIS DEVOTEE NOT PERISH, ensuingrighteousnesspeacepreservation promised rather than excusingcontinuedwickedness.",
+    "9.32–9.34 retain PARTHA EVEN SINFUL BIRTH/WOMEN VAISHYAS SHUDRAS/REFUGE HIM→HIGHEST DESTINATION. PAPAYONI literal SINFUL BIRTH, SHANKARA names WOMEN VAISHYAS SHUDRAS as groups so named; SHRIDHARA LOWBIRTH separately then AGRICULTURAL VAISHYAS and WOMEN SHUDRAS EXCLUDED VEDIC STUDY. DIFFERENT GROUPING explicit, not apologised/sanitised or blended [3], further9.33rank comparison. HOW MUCH MORE MERITORIOUS BRAHMINS DEVOTED ROYAL SAGES/HIGHER STANDING thanpreviousgroups explicitly retained/IMPERMANENT UNHAPPY WORLD→WORSHIP HIM, directcommand followsrankedcomparison. SET MIND HIM/BECOME DEVOTEE/SACRIFICE HIM/BOW HIM/UNITE SELF WITH HIM/HIM HIGHEST END→COME HIM, fourcommandsandpromise/sameobjectmindworshipbodilyhomage/repeated18.65.",
+    "All3 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterIX public domain sequence/terminology, original English Sanskrit-based prose translated Persian not Telang reproduction. SHANKARA SHRIDHARA Sanskrit9.32 PAPAYONI andNAMED SOCIALGROUPS comparison, classicalSanskritconsulteddirectly/ENGLISH explanation newlywritten translatedPersian notfreshPersianclaim. All4 URLs, citations, numerals, metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "بهاگاواد گیتا، فصل 9: آموزهٔ نهفته در دل دلدادگی",
+      "after": "بهاگاواد گیتا، فصل 9: آموزه‌ای در دل دلدادگی",
+      "occurrences": 1
+    },
+    {
+      "before": "  معانی و توضیح‌های تازه برای هر 34 بیت دربارهٔ حضور الهی، پیشکش، پناه و گسترهٔ دلدادگی.",
+      "after": "  معناها و توضیح‌های همهٔ 34 بیت دربارهٔ حضور الهی، پیشکش، پناه و گسترهٔ دلدادگی،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر بخش **معنا** برگردان فارسی متن سانسکریت را ارائه می‌کند.",
+      "after": "هر بخش **معنا** برگردان فارسیِ ترجمهٔ انگلیسیِ متن سانسکریت را ارائه می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتهٔ اصلی بر پایهٔ سانسکریتِ نمایش‌داده‌شده هستند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "تفسیرهای سانسکریتِ کلاسیک مستقیماً بررسی شده‌اند؛ توضیحِ حاضر تازه نوشته شده است.",
+      "after": "تفسیرهای سانسکریتِ کلاسیک مستقیماً بررسی شده‌اند؛ توضیحِ انگلیسیِ تازه‌نوشته‌شدهٔ اینجا به فارسی ترجمه شده است.",
+      "occurrences": 1
+    },
+    {
+      "before": "از رشک و کینه به دوری",
+      "after": "از کینه به دوری",
+      "occurrences": 1
+    },
+    {
+      "before": "زیر نظر من، طبیعتِ جهان‌ساز، جنبنده و ناجنبنده را پدید می‌آورد.",
+      "after": "زیر نظر من، طبیعت جنبنده و ناجنبنده را پدید می‌آورد.",
+      "occurrences": 1
+    },
+    {
+      "before": "آنان مرا می‌پرستند، پیوسته با من یگانه.",
+      "after": "آنان مرا می‌پرستند و پیوسته با من در پیوندند.",
+      "occurrences": 1
+    },
+    {
+      "before": "گیاهِ درمان‌بخش یا قربانی‌ام",
+      "after": "گیاهِ درمان‌بخش یا گیاهِ ویژهٔ قربانی‌ام",
+      "occurrences": 1
+    },
+    {
+      "before": "روغنِ پالوده",
+      "after": "کرهٔ تصفیه‌شده",
+      "occurrences": 1
+    },
+    {
+      "before": "تکیه‌گاهِ پایدار، آرامگاه و بذرِ فناناپذیر",
+      "after": "تکیه‌گاهِ پایدار، جای آرام‌گرفتن و بذرِ فناناپذیر",
+      "occurrences": 1
+    },
+    {
+      "before": "از کسی که خودِ او رام و راستین است",
+      "after": "از کسی که خویشتن‌دار و صادق است",
+      "occurrences": 1
+    },
+    {
+      "before": "از سوی شخصی رام و راستین",
+      "after": "از سوی شخصی خویشتن‌دار و صادق",
+      "occurrences": 1
+    },
+    {
+      "before": "ناپایدار و ناخوشایند",
+      "after": "ناپایدار و ناشاد",
+      "occurrences": 2
+    },
+    {
+      "before": "با یگانه‌ساختنِ خود با من بدین سان",
+      "after": "با پیوستنِ خود به من بدین سان",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter9."
+}

@@ -1,19 +1,19 @@
 {
   "purpose": "Recovery worklist derived from the surviving committed review ledger and current manuscripts. Automated integrity checks do not establish semantic fidelity.",
-  "inspectedCommit": "cc38fb4200584b3220b5fee68fef3763160c95ed",
+  "inspectedCommit": "d1536e52654eb054ed40a20a129ced4eb3de5d64",
   "ledgerFile": "docs/gita-translation-fidelity-review.json",
-  "ledgerSha256": "e81e0944a78afad2fa2b4263ca074b45a1a7650c3d3dd9c1ae428802ec6ad367",
+  "ledgerSha256": "4c78b30c56ac0fe43e563aea8bcf130de23e92d56d18d9a96cb00c46fd47990a",
   "counts": {
     "expectedManuscripts": 612,
-    "reviewedManuscripts": 450,
-    "remainingManuscripts": 162,
-    "reviewedVersePairs": 17525,
-    "remainingVersePairs": 6309,
+    "reviewedManuscripts": 453,
+    "remainingManuscripts": 159,
+    "reviewedVersePairs": 17687,
+    "remainingVersePairs": 6147,
     "existingManuscripts": 612,
     "existingVersePairs": 23834,
     "missingManuscripts": 0
   },
-  "reviewedFingerprintsMatched": 450,
+  "reviewedFingerprintsMatched": 453,
   "verificationBoundary": "This recovery checks manuscript integrity and existing semantic-review fingerprints only. It does not rerun or renew historical website, runtime, test or offline-package verification.",
   "requiredCoverage": [
     "title",
@@ -582,11 +582,12 @@
     },
     {
       "language": "fa",
-      "completedChapters": [],
-      "remainingChapters": [
+      "completedChapters": [
         1,
         2,
-        3,
+        3
+      ],
+      "remainingChapters": [
         4,
         5,
         6,
@@ -846,42 +847,6 @@
     }
   ],
   "remaining": [
-    {
-      "language": "fa",
-      "chapter": 1,
-      "versePairs": 47,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
-      "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
-      "expectedSourceHash": "7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb",
-      "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-01.md",
-      "translationSha256": "3abeed6bae8afe2d8e9de4282d2f4b712d72e66b02720acca43d219ccc16795b",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "fa",
-      "chapter": 2,
-      "versePairs": 72,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
-      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
-      "expectedSourceHash": "44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89",
-      "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-02.md",
-      "translationSha256": "376f3110e28c5505650b8276af21794494b8bc4c3c492181423089e8caa596bc",
-      "countedAsReviewed": false
-    },
-    {
-      "language": "fa",
-      "chapter": 3,
-      "versePairs": 43,
-      "action": "compare complete prose and correct departures",
-      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
-      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
-      "expectedSourceHash": "55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45",
-      "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-03.md",
-      "translationSha256": "f87b66fd029b98eb597ab9a621f470edb744636382e43c0aecb5fa470e7616cc",
-      "countedAsReviewed": false
-    },
     {
       "language": "fa",
       "chapter": 4,

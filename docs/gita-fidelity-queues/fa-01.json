@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "cc38fb4200584b3220b5fee68fef3763160c95ed",
   "completeProseCompared": true,
   "comparedVersePairs": 47,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly names the English translation and is retained. In1.42, AS WELL AS means both dead and living are affected, without an unsupported claim that the effect is quantitatively EQUAL. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly names the English translation and is retained. In1.42, AS WELL AS means both dead and living are affected, without an unsupported claim that the effect is quantitatively EQUAL. Corrections applied; source commit and verification remain.",
     "Metadata/full introduction retain WARRIOR STOPS/ORIGINAL MEANING AND CONTEXTUAL EXPLANATION EVERYVERSE, DHRITARASHTRA SANJAYA/KURUKSHETRA ASSEMBLED ARMIES/LEADERS FORMATIONS CONCHES/ARJUNA REQUEST BETWEENARMIES/SEES RELATIVES TEACHERS/REFUSES FIGHT/SIN FAMILYSLAUGHTER/FAMILY DUTIES VARNA LINEAGES ANCESTORS/ENDS BOWDOWN GRIEF. No softening or modern apology for historical varna, women-corruption and hell claims; claims remain attributed to Arjuna.",
     "1.1–1.6 retain MY SONS versus PANDU SONS/SAME KURU FAMILY/DHARMA FIELD/EAGER BATTLE/WHAT DIDTHEYDO, SANJAYA TO KING framing. DURYODHANA SEES PANDAVA FORMATION/TEACHER DRONA, DRUPADA SON DHRISHTADYUMNA INTELLIGENT PUPIL trainedbyhim NOW commandsopponents. GREAT ARCHERS BHIMA ARJUNA EQUAL/ YUYUDHANA VIRATA DRUPADA MAHARATHA; DHRISHTAKETU CHEKITANA POWERFUL KASHIKING PURUJIT KUNTIBHOJA OUTSTANDING SHAIBYA; BRAVE YUDHAMANYU VIGOROUS UTTAMAUJAS SUBHADRA SON ABHIMANYU DRAUPADI SONS ALL GREAT CHARIOTWARRIORS, younggeneration andallnames retained.",
     "1.7–1.12 retain OWNARMY LEADERS/FOREMOST TWICEBORN DRONA BRAHMIN/SECOND BIRTH RELIGIOUS INITIATION, commanderknowledgeaudience. DRONA BHISHMA KARNA BATTLEVICTOR KRIPA ASHVATTHAMA VIKARNA SOMADATTA SON; OTHER HEROES LIVES COMMITTED HIM/READY DIE/VARIED WEAPONS/ALLSKILLED.1.10 Meaning OWN BHISHMA-PROTECTED INSUFFICIENT versus ENEMY BHIMA-PROTECTED SUFFICIENT, explanation APARYAPTAM INSUFFICIENT ANXIETY versus UNLIMITED BOAST, SHRIDHARA UNABLE MEETOPPONENT versus BALADEVA IMMEASURABLE, FIRSTREADING CHOSEN BOTH SAME SANSKRIT/PROTECTBHISHMA NEXT COHERENT BOTH/[2,3]. ALL ASSIGNED APPROACHES PROTECT BHISHMA IN PARTICULAR sharedtask, THEN BHISHMA VALIANT KURU GRANDSIRE LIONROAR CONCH DURYODHANA DELIGHT.",
@@ -53,5 +53,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter1."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "759819400b043ae08ab97c08b9bcc56821f07325353c4602cb46f1a24a48b4e2",
+  "correctionsAppliedAtCommitBaseline": "d1536e52654eb054ed40a20a129ced4eb3de5d64"
 }

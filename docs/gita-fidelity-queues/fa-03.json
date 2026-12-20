@@ -1,0 +1,103 @@
+{
+  "language": "fa",
+  "chapter": 3,
+  "versePairs": 43,
+  "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+  "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-03.md",
+  "translationSha256BeforeCorrections": "f87b66fd029b98eb597ab9a621f470edb744636382e43c0aecb5fa470e7616cc",
+  "reviewedAtSourceCommit": "d1536e52654eb054ed40a20a129ced4eb3de5d64",
+  "completeProseCompared": true,
+  "comparedVersePairs": 43,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all43 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all43 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; translate excerpt OFFERING distinctly from the body's SACRIFICE. Preserve owed sacrificial return to divine givers, EAT WRONGDOING rather than decay, NO PERSONAL END LEFT TO GAIN rather than inability to gain, DESTROY creatures in Explanation versus HARM Meaning, POSSESSIVENESS as attitude rather than all property, EVEN AGAINST WILL, DIFFICULT TO SATISFY rather than impossible/insatiable, and sinful desire rather than a culpable person. Corrections applied; source commit and verification remain.",
+    "Metadata/introduction retain ALL43/ACTION OFFERING RESPONSIBILITY DESIRE, ARJUNA WHY DREADFUL ACTION IF UNDERSTANDING SUPERIOR, KRISHNA inevitabilityACTION/SACRIFICE GODS/LEADERS EXAMPLE/OWNDUTY, DESIRE ANGER ENEMIES COVERKNOWLEDGE OVERCOME. No unapproved English rewrite, metaphor-only ritual reading or softened warcommand.",
+    "3.1–3.8 retain JANARDANA KESHAVA/UNDERSTANDING HIGHER WHY TERRIBLE BATTLE AGAINST KIN TEACHERS. APPARENTLY MIXED WORDS SEEM CONFUSE repeateduncertainty/ONE DECISIVE BEST SHREYAS/2.7continuity, notassertedrealcontradiction. BLAMELESS LORD/PREVIOUS TWO NISHTHA SETTLED COMMITMENTS SANKHYA DISCERNING KNOWLEDGE versus YOGIN ACTION, notsameimmediatepracticeeveryone. NO NAISHKARMYA MERELY UNBEGUN ACTION/NO PERFECTION RENUNCIATION ALONE, innerpreparationrequired. NOBODY EVENMOMENT NOACT/NATUREGUNAS ACT WITHOUT FULL INDEPENDENCE, movementperceptionbreathmentalactivity. ORGANS RESTRAIN BUT MIND RECALL OBJECTS CONFUSED/MITHYACHARA FALSECONDUCT HYPOCRISY. MIND GOVERNS SENSES/ACTIONORGANS ACT WITHOUT ATTACHMENT→SUPERIOR ARJUNA, hypocriticalrenunciant lower. OWN PRESCRIBED OBLIGATORY NIYATAKARMA PERFORM/ACTION BETTER INACTION/BODILY SUBSISTENCE EVEN REQUIRES ACT.",
+    "3.9–3.16 retain EXCEPT YAJNA SACRIFICE ACTION WORLD BOUND/KUNTISON ACT FORSACRIFICE UNATTACHED, notgenericsecularoffering replacing namedgods. PRAJAPATI CREATES BEINGS WITH SACRIFICE/THROUGHIT FLOURISH DESIREYIELD/divinecreationorder. HUMANS NOURISH GODS/GODS NOURISH HUMANS MUTUAL HIGHESTGOOD, specificallyworshippergodreciprocity. GODS YAJNA-NOURISHED GIVE DESIREDENJOYMENTS/NO RETURN OFFERING→THIEF, rightfulsacrificialreturn not ambiguousaccusationowingmoney. GOOD EAT SACRIFICE REMAINS FREE FAULTS Meaning/SINS Explanation versus ONLY SELFCOOK EAT WRONGDOING Meaning/SIN ITSELF Explanation, literalmoralcharge retained. FULL CAUSALCHAIN BEINGS FOOD/FOOD RAIN/RAIN SACRIFICE/SACRIFICE ACTION, traditionalclaimnotsanitised. ACTION BRAHMAN/BRAHMAN IMPERISHABLE/ALLPERVADING BRAHMAN CONTINUOUS SACRIFICE, BRAHMAN CAN SACRED UTTERANCE REVELATION OR SUPREME REALITY/COMMONLY HERE VEDA qualifier intact. CYCLE NONFOLLOW/WRONGLIFE/SENSEDELIGHT ONLY/VANITY/PARTHA, explicitSINFUL refusalritual inExplanation.",
+    "3.17–3.24 retain SELF DELIGHT/SATISFIED/CONTENT SELF ALONE→NOTHING OUGHTDONE, beyondunmetpersonalneed. NO PERSONAL END TOGAIN BY ACT OR OMIT/NO BEING DEPENDENCE FOR PRIVATEPURPOSE, satisfactionnotfailuretoattain. THEREFORE ALWAYS OUGHTACTION NO ATTACHMENT→HIGHEST. JANAKA ROYALSAGES ACTION ITSELF PERFECTION/LOKASAMGRAHA WORLD HOLDTOGETHER, prescribeddutiesmaintainorder. LEADER EXAMPLE OTHERS FOLLOW/WORLD STANDARD, choicespublicimitation. KRISHNA NO UNATTAINED AIM OR DUTY OWN GAIN ALLTHREE WORLDS YET ACTS. IF EVER CEASE TIRELESS ACTION PEOPLE FOLLOW EVERYWAY/PARTHA, conditionalmaintained. IF NO ACTION WORLDS RUIN/CAUSE DISORDER HARM CREATURES Meaning versus DESTROY CREATURES Explanation, SANKARA DISORDER OR INTERMIXTURE echoesCh1familyorder, nottheuncitedphilosopherShankara.",
+    "3.25–3.32 retain UNKNOWING ACT ATTACHED versus KNOWING ACT UNATTACHED WORLD MAINTAIN/BHARATA, continuedactionBOTH differingmotive. WISE NOT UNSETTLE ACTIONATTACHED/WISE DISCIPLINED ACT ENCOURAGE OTHERS THEIR ACTION, preservescommitmentnotstopactivity. ALL ACTIONS NATUREGUNAS/EGO AHAMKARA DELUDED I ALONE DOER, sensesobjectsqualitiesinteract/GUNAS ON GUNAS/TRUTHKNOWER NO SELFAPPROPRIATION/MIGHTYARMS. WHOLEKNOWER NOT DISTURB PARTKNOWERS, repeats3.26. ALLACTIONS ENTRUST KRISHNA/MIND SELF/NO EXPECTATION POSSESSIVENESS/FEVERAGITATIONFREE FIGHT, inwardmineattitude notabsenceproperty. CONSTANT FOLLOW HIS TEACHING TRUST Meaning/FAITH Explanation/NO RESENTFUL FAULTFIND→ACTIONBOND RELEASE, opposed FAULTFIND NONFOLLOW ALLKNOWLEDGE DELUDED/NO DISCERNMENT/RUIN, actualcondemnationnothedged.",
+    "3.33–3.43 retain EVEN KNOWLEDGEABLE OWNNATURE PRAKRITI ACT/BEINGS FOLLOWNATURE/FORCE SUPPRESS WHATUSE, neverthelessNEXTCOMMAND resistATTRACTION AVERSION, notdeterminismexcusingallconduct. BOTH EACH SENSEOBJECTRELATION/DO NOT SUBMIT ENEMIES OBSTACLES. OWN SVADHARMA IMPERFECT BETTER OTHER WELL PERFORMED/DEATH OWN BETTER/OTHER DUTY DANGER, ARJUNA KSHATRIYA FIGHT explicit. ARJUNA WHATDRIVES WRONGDOING EVEN UNWILLING AS THOUGH FORCED/VRISHNI DESCENDANT, AS THOUGH qualifier notliteralforcecertainty. LORD DESIRE ANGER RAJAS PASSION/CONSUMING DEEPLY HARMFUL ENEMY, desirefrustrationangerrelatedinsideperson. SMOKE FIRE/DUST MIRROR/MEMBRANE EMBRYO→KNOWLEDGE COVERED desire, potentialobscurednotabsence. CONSTANT DISCERNER ENEMY DESIRE DIFFICULT SATISFY FIREFORM/KUNTISON, DIFFICULT notIMPOSSIBLE andfirefeedmayincreasedemand. SENSE MIND UNDERSTANDING DWELLINGPLACES/THROUGH THEM COVER KNOWLEDGE DELUDE EMBODIED. FIRST GOVERN SENSES/OVERCOME HARMFULFORCE DESTROYS JNANA VIJNANA/BEST BHARATAS, Explanation DESIRE SINFUL DESTROY notpersoncriminal. HIERARCHY SENSES HIGHER/MIND HIGHER/UNDERSTANDING HIGHER/SELF BEYOND, KNOW THAT/SELF STEADY THROUGH SELF/MIGHTYARMS/OVERCOME DESIRE ENEMY Meaning versus KILL DESIRE Explanation, dualATMANreferencekept.",
+    "All2 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterIII PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated Persian notTelangreproduction. All3 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  معنایی اصیل و توضیحی بافتارمند از هر 43 بیت دربارهٔ عمل، قربانی، مسئولیت و میل.",
+      "after": "  معنا و توضیحی بافتارمند از هر 43 بیت دربارهٔ عمل، پیشکش، مسئولیت و میل،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر بخش **معنا** سانسکریت را به فارسی برمی‌گرداند.",
+      "after": "هر بخش **معنا** برگردان فارسیِ ترجمهٔ انگلیسیِ متن سانسکریت را ارائه می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتهٔ اصیلِ مبتنی بر سانسکریتِ نمایش‌داده‌شده است، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "این اتهام دربارهٔ بازداشتنِ بازپرداختِ قربانی است که به بخشندگانِ ایزدی بدهکار است.",
+      "after": "این اتهام به خودداری از ادای پیشکشِ قربانی‌ای مربوط است که باید در برابر بخشش‌ها به بخشندگانِ ایزدی داده شود.",
+      "occurrences": 1
+    },
+    {
+      "before": "تباهی می‌خورند",
+      "after": "گناه می‌خورند",
+      "occurrences": 1
+    },
+    {
+      "before": "چنین کسی نه از انجام عمل و نه از رها کردن عمل هیچ غرض شخصی به دست نمی‌آورد",
+      "after": "چنین کسی هیچ مقصود شخصی‌ای ندارد که با انجام دادن یا فروگذاشتن عمل به آن برسد",
+      "occurrences": 1
+    },
+    {
+      "before": "این آفریدگان را تباه می‌کرد",
+      "after": "این آفریدگان را نابود می‌کرد",
+      "occurrences": 1
+    },
+    {
+      "before": "آزاد از چشم‌داشت و تملک",
+      "after": "آزاد از چشم‌داشت و احساس تملک",
+      "occurrences": 1
+    },
+    {
+      "before": "رهایی از چشم‌داشت، تملک و اضطراب",
+      "after": "رهایی از چشم‌داشت، احساس تملک و اضطراب",
+      "occurrences": 1
+    },
+    {
+      "before": "حتی ناخواسته، گویی به زور واداشته شده",
+      "after": "حتی برخلاف میل خود، گویی به زور واداشته شده",
+      "occurrences": 1
+    },
+    {
+      "before": "میل، که سیری‌ناپذیر است و همچون آتش می‌سوزد",
+      "after": "میل، که به‌سختی ارضا می‌شود و همچون آتش می‌سوزد",
+      "occurrences": 1
+    },
+    {
+      "before": "میل گناهکار و تباه‌کنندهٔ",
+      "after": "میل گناه‌آلود و نابودکنندهٔ",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "a9234c2a02581a8781dfd0bb26318769e963bd80ba0bf531eb6ab98e4257db5b",
+  "correctionsAppliedAtCommitBaseline": "d1536e52654eb054ed40a20a129ced4eb3de5d64"
+}

@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Kapitel 1: als der Krieger innehält'
 excerpt: >-
-  Eine eigenständig verfasste Wiedergabe der Bedeutung und eine Erklärung im Kontext
-  zu jedem Vers des ersten Kapitels der Gita.
+  Bedeutung und Erklärung im Kontext zu jedem Vers des ersten Kapitels der Gita,
+  aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 1
 tags:
@@ -15,7 +15,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Dhritarashtra fragt Sanjaya, was geschah, als sich die Heere auf dem Kurukshetra versammelten. Sanjaya beschreibt ihre Anführer, Aufstellungen und Muschelhörner. Arjuna bittet Krishna, seinen Wagen zwischen die Heere zu lenken, sieht seine Verwandten und Lehrer und weigert sich, gegen sie zu kämpfen. Seine Rede nennt die Sünde, Familienmitglieder zu töten, und die Folgen für die Familienpflichten, die Abstammungslinien der Varnas und die Ahnen. Das Kapitel endet damit, dass Arjuna in Trauer seinen Bogen niederlegt.
 
-Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 1.1
 
@@ -493,6 +493,6 @@ Sanjaya nimmt nach Arjunas Rede die Erzählung wieder auf. Arjuna setzt sich im 
 
 1. **Die Bhagavad Gita, Kapitel 1, Sanskrittext.** Der Leser verwendet die Transkription des klassischen Sanskrit aus der Sammlung `gita/gita`, Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, veröffentlicht unter der Unlicense. Die lokale Quelle verzeichnet Korrekturen an Transkriptionsfehlern und Fehlern in der Unicode-Reihenfolge. Die lateinische Transliteration wird unmittelbar aus dem angezeigten Devanagari erzeugt, statt aus einer anderen Ausgabe kopiert zu werden. Moderne Übersetzungen, Wortbedeutungen und Kommentare der ursprünglichen Sammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Lizenz der Quelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel I.** Eine gemeinfreie Übersetzung, die zum Vergleich mit der Erzählung und dem Wortschatz des Kapitels herangezogen wurde. Die obigen Bedeutungswiedergaben und Erklärungen sind neu verfasst; sie geben Telangs Formulierungen nicht wieder. [Kapitel I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel I.** Eine gemeinfreie Übersetzung, die zum Vergleich mit der Erzählung und dem Wortschatz des Kapitels herangezogen wurde. Die obigen Bedeutungswiedergaben und Erklärungen sind deutsche Übersetzungen eigens verfasster englischer Texte; sie geben Telangs Formulierungen nicht wieder. [Kapitel I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
 
 3. **Shridhara und Baladeva, Sanskritkommentare zu Bhagavad Gita 1.10, vom Forschungsprojekt Bhagavadgita zusammen mit einer grammatischen Analyse wiedergegeben.** Ihre Lesarten unterscheiden sich darin, ob *aparyāptam* Unzulänglichkeit oder unbegrenzte Ausdehnung bezeichnet. Dieser Unterschied wird in der Erklärung zu Vers 1.10 benannt; die moderne Analyse des Projekts wird nur für diesen Vergleich herangezogen. [Text, Grammatik und traditionelle Kommentare](https://www.bhagavadgita.eu/en/?p=310).

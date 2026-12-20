@@ -1,0 +1,88 @@
+{
+  "language": "fa",
+  "chapter": 6,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+  "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-06.md",
+  "translationSha256BeforeCorrections": "ba6ea17b5271a840d52a3b1c0edae9296bc59f7c3acc1b0e5c86f9c51e16628c",
+  "reviewedAtSourceCommit": "123bfb0a2dbf6488d4335085608f0e8ddaf46e6c",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all4 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all47 full Meaning/Explanation pairs and all4 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2 (Meaning-method already correct); restore REPEATED concentration in introduction, dispassion as release of attachment rather than a syntactic disinclination toward discipline in6.35, DO NOT LOSE HEART as not becoming discouraged rather than a Persian falling-in-love idiom or impossibility of discouragement in6.23, karmic MERIT rather than generic competence in6.37, and Shankara SCRIPTURAL LEARNING rather than unspecified texts in6.46. Corrections applied; source commit and verification remain.",
+    "Metadata/introduction retain ALL47/MIND TRAINING/MEDITATION STEADINESS EQUAL VISION DEVOTION, renunciation and Yoga/self-control/preparation/posture/moderation/repeated self-concentration, Arjuna restlessmind and incompletepractitioner questions, PRACTICE/DISPASSION/favourablehousehold rebirth, faithful Krishna-devoted yogin MOST FULLY JOINED. Tags and named traditional differences [1–4] retained; no unapproved English rewrite.",
+    "6.1–6.9 retain LORD/PRESCRIBED ACTION no FRUIT DEPENDENCE→RENUNCIANT AND YOGIN/not merely SACRED FIRE abandonment or ceasing activity, householder RITUAL responsibilities and outward religious change versus inward desire/identification. RENUNCIATION IS YOGA/PANDAVA/no yogin without DESIRE-SHAPED INTENTIONS/SANKALPA resolve desiredresults/necessarycondition. SAME contemplative ascending→ACTION MEANS versus ESTABLISHED→STILLNESS MEANS/SHAMA quieting/maturation within same life, activepreparation and withdrawal both. NO SENSEOBJECT NOR ACTION ATTACHMENT/ALL desireintentions renounced→YOGA ESTABLISHED/6.3. RAISE SELF BY SELF/not sink/SELF ALONE FRIEND AND ENEMY/ATMAN person and faculties CAN qualifier, self-mastery helps or obstructs. MASTERED SELF→FRIEND/unmastered→ENEMY/6.5. PEACEFUL SELF-MASTER→SUPREME SELF steady COLD HEAT/PLEASURE PAIN/HONOUR DISHONOUR, bodily/felt/social allthree/PARAMATMAN highestself. KNOWLEDGE AND REALISED UNDERSTANDING satisfied/STEADY/SENSEMASTER/disciplined/EQUAL EARTH STONE GOLD despite materialvalues. EVEN understanding WELLWISHERS FRIENDS ENEMIES INDIFFERENT MEDIATORS DISLIKED RELATIVES GOOD WRONGDOERS→SPECIAL DISTINCTION/Explanation VIRTUOUS SINNERS, all9 classes retained.",
+    "6.10–6.18 retain CONTINUAL SECLUDED ALONE practice/MIND SELF GOVERNED/no EXPECTATION/POSSESSIVE ACCUMULATION Meaning versus POSSESSIONS Explanation. CLEAN PLACE/FIRM SEAT/not HIGH nor LOW/CLOTH SKIN KUSHA layers cloth ABOVE skin/grass BENEATH. SEATED/ONEPOINT MIND/govern MIND SENSE ACTIVITIES→INWARD PURIFICATION Meaning/SELF PURIFICATION Explanation. BODY HEAD NECK UPRIGHT STEADY ALIGNED STILL/GAZE NOSE TIP/not look around, actual physical prescription retained. PEACE/no FEAR/FIRM CELIBATE VOW BRAHMACARYA/govern MIND/THOUGHT KRISHNA/HIM HIGHEST AIM/MATPARA, conduct asceticcontext plus devotion not reduced posture. CONTINUAL CONTROLLED MIND→PEACE CULMINATION LIBERATION/FOUNDATION HIM/6.10–14. NO EXCESS EATING/NONEATING/EXCESS SLEEP/CONTINUAL WAKE/ARJUNA, whole life and measuredhabit preparation. MEASURED FOOD RECREATION ACTION EFFORT SLEEP WAKING/YUKTA→YOGA DESTROYS SUFFERING/6.16 contrast. COMPLETELY GOVERNED MIND SELF ALONE/no LONGING ALL DESIREOBJECTS→JOINED YOGA after preparation.",
+    "6.19–6.30 retain WINDLESS LAMP NO FLICKER/sense-governedSELF YOGA, STABILITY NOT EXTINCTION/stillLIGHT. MIND QUIET RESTRAINED YOGA/SEE SELF THROUGH SELF/CONTENT SELF/6.20–23. ULTIMATE HAPPINESS UNDERSTANDING-GRASPED/BEYOND SENSES/STAY TRUTH, clarified faculty and stability. NO GAIN GREATER/EVEN SEVERE SUFFERING NO SHAKE/6.20–21. VIYOGA separation FROM SUFFERING ASSOCIATION defined YOGA/DETERMINATION/UNDISCOURAGED MIND/6.20–22. ALL mentalprojection DESIRES COMPLETELY RENOUNCE/no exception/SANKALPA intentions-conceptions/mind govern ENTIRE SENSEGROUP EVERY SIDE. GRADUALLY STILL/UNDERSTANDING FIRM RESOLVE/MIND SELF/NO OTHER THOUGHT/progressive outwardthought cessation. WHEREVER RESTLESS MIND WANDERS/BRING BACK/SELF ALONE GOVERNANCE/every departure WHATEVER OBJECT/6.25 repeatedrestraint. PEACEFUL MIND/PASSION QUIET/STAINFREE/ESTABLISHED BRAHMAN Meaning versus RAJAS/SINFREE/BECOME BRAHMAN Explanation→HIGHEST HAPPINESS. CONTINUAL PURIFIED PRACTICE→READILY LIMITLESS BRAHMAN CONTACT HAPPINESS/BRAHMA SAMSPARSHA/after SIN OR IMPURITY removed. SELF IN ALL BEINGS AND ALL BEINGS IN SELF/EVERYWHERE EQUAL, SHANKARA self-Brahman IDENTITY versus RAMANUJA ESSENTIAL LIKENESS SELVES APART EMBODIED DIFFERENCES, metaphysical disagreement explicit [3]/Ch5 continuity. SEE KRISHNA EVERYWHERE/ALL IN HIM/never lose each other sight, reciprocal relation beyond place/occasion.",
+    "6.31–6.39 retain WORSHIP HIM PRESENT ALL BEINGS/ESTABLISHED UNITY/ABIDE HIM HOWEVER LIFE ACTION, worship andvision conditions explicit not licence divorced from devotion. COMPARE SELF/ATM AUPAMYA/all others HAPPINESS SUFFERING LIKE OWN/EQUAL EVERYWHERE→HIGHEST YOGIN/ARJUNA. ARJUNA MADHUSUDANA yogaEVENNESS cannot see stablebecauseRESTLESS MIND, practical objection notmerehostility. MIND RESTLESS TURBULENT POWERFUL OBSTINATE/KRISHNA/GOVERN LIKE WIND difficult, fourqualities andaccepteddifficulty. LORD WITHOUT DOUBT/MIGHTYARMS/MIND HARD GOVERN/but REPEATED PRACTICE AND DISPASSION/KUNTISON/ABHYASA returnability/VAIRAGYA loosens competingattachment/6.26. IN HIS VIEW no SELFRESTRAINT→DIFFICULT notimpossible/YOGA attainable SELF-GOVERNED STRIVER APPROPRIATE MEANS. ARJUNA TRUST but INSUFFICIENT PERSEVERANCE/MIND FALLS BEFORE PERFECTION/KRISHNA/fate unfinished practice/meritrebirth explanation. FALLEN BOTH WAYS/PERISH TORN CLOUD/NO FIRM SUPPORT/BRAHMANPATH BEWILDERED/MIGHTYARMS, WORLDLY OR VEDIC ACTION fruits plus YOGA attainment BOTH supports. KRISHNA REMOVE DOUBT COMPLETELY/NO ONE ELSE CAN/6.37–38, presentotherworldfuturebirths answer.",
+    "6.40–6.47 retain LORD PARTHA/NO DESTRUCTION HERE NOR HEREAFTER/GOODDOER NO EVIL DESTINY/DEARONE, reassurance bothworldfruit andYogagoal notlost. WORLDS MERITORIOUS/LONG AGES THEN PURE PROSPEROUS HOUSEHOLD birth, HEAVEN REWARD THEN FAVOURABLE HUMANBIRTH. OR WISE YOGIN FAMILY/EVEN RARER than6.41, bornamong alreadyyogicknowledge holders. REGAIN UNDERSTANDING PREVIOUS BODY/STRIVE AGAIN PERFECTION/KURU DESCENDANT/practice crossesdeath. PRIOR PRACTICE draws EVEN WITHOUT FULL CONTROL Meaning/EVEN INVOLUNTARILY Explanation/EVEN SEEK KNOW YOGA BEYOND SACRED WORD SHABDABRAHMAN VEDIC RITUAL SPHERE, ordinaryritualsurpassed notgenericwords. EARNEST YOGIN/FAULTFREE/MANY BIRTHS MATURITY→HIGHEST DESTINATION, Explanation SINS purification/earlierfailure coursecompletion. YOGIN HIGHER AUSTERITY PRACTITIONERS/KNOWLEDGE HOLDERS/RITUAL ACTORS→BECOME YOGIN ARJUNA. SHANKARA SCRIPTURAL LEARNING versus RAMANUJA KNOWLEDGE OTHER THAN SELFKNOWLEDGE, realisedunderstanding stress andencouragement [4]. AMONG ALL YOGINS TRUSTING WORSHIP HIM/INNERSELF ABSORBED HIM→DEEPEST JOINED IN HIS JUDGMENT, devotioncenter/6.14/6.30–31/Ch7opening intact.",
+    "All4 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterVI public domain sequence/terminology, original English Sanskrit-based prose translated Persian not Telang reproduction; preserve approved chatper-vi URL spelling. SHANKARA/RAMANUJA6.29 nondual SELF BRAHMAN versus ESSENTIAL SIMILARITY SELVES beyond embodiment. Traditional6.46 SHANKARA/RAMANUJA/OTHER commentators specifying KNOWLEDGE AUSTERITY ACTION comparison. All5 URLs, citations, numerals (including Persian ۴۷), metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  بازگویی تازه‌ای از معنای همهٔ ۴۷ بیت دربارهٔ مراقبه، استواری،\n  نگاه برابر و سرسپردگی همراه با توضیح در بستر متن.",
+      "after": "  معنا و توضیح زمینه‌ایِ همهٔ ۴۷ بیت دربارهٔ مراقبه، استواری، نگاه برابر و سرسپردگی،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشته‌ای تازه بر پایهٔ سانسکریت نمایش‌داده‌شده هستند و بازتولید ترجمهٔ تلانگ نیستند.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند و بازتولید ترجمهٔ تلانگ نیستند.",
+      "occurrences": 1
+    },
+    {
+      "before": "تمرکز پیوسته بر خویشتن",
+      "after": "تمرکز مکرر بر خویشتن",
+      "occurrences": 1
+    },
+    {
+      "before": "کریشنا با بیان تمرین، بی‌رغبتی و زایش دوباره",
+      "after": "کریشنا با بیان تمرین، رهایی از دلبستگی و زایش دوباره",
+      "occurrences": 1
+    },
+    {
+      "before": "ذهنی که دل از دست نمی‌دهد",
+      "after": "ذهنی که ناامید نمی‌شود",
+      "occurrences": 1
+    },
+    {
+      "before": "ذهنی ناامیدنشدنی",
+      "after": "ذهنی که ناامید نشده است",
+      "occurrences": 1
+    },
+    {
+      "before": "اما به یاری تمرین پی‌درپی و بی‌رغبتی به انضباط درمی‌آید",
+      "after": "اما با تمرین پی‌درپی و رهایی از دلبستگی مهار می‌شود",
+      "occurrences": 1
+    },
+    {
+      "before": "با بیان شایستگی و زایش دوباره",
+      "after": "با بیان ثوابِ کردار و زایش دوباره",
+      "occurrences": 1
+    },
+    {
+      "before": "شانکارا اینجا به آموختن متون اشاره می‌کند",
+      "after": "شانکارا اینجا آموختنِ متون مقدس را مراد می‌داند",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "dbdd4f16b7159636e66079642e68a36322c10d6826d8334fe9cc8c98abd48a9c",
+  "correctionsAppliedAtCommitBaseline": "123bfb0a2dbf6488d4335085608f0e8ddaf46e6c"
+}

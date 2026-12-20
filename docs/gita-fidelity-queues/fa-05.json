@@ -1,0 +1,85 @@
+{
+  "language": "fa",
+  "chapter": 5,
+  "versePairs": 29,
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-05.md",
+  "translationSha256BeforeCorrections": "08c09072c2b7a8bfe673f1d57238a7613bf1d03e6a3d7f78e1a1c6f9152c5ed0",
+  "reviewedAtSourceCommit": "188f71803ccd6a9f2b587ff6525028f0bdba6f91",
+  "completeProseCompared": true,
+  "comparedVersePairs": 29,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all29 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all29 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2, NON-DOERSHIP as lack of agency rather than inactivity in introduction and5.9, DECISIVELY rather than clearly in5.1, DISCIPLINED KNOWER rather than an ambiguous disciplined reality in5.8, CAUSING ACTION rather than only inciting action in5.13, governed selves rather than obedient selves in5.25, and intent on liberation without using the chapter's attachment vocabulary in5.28. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain ALL29/RENUNCIATION WITHIN ACTION/EQUAL VISION/INWARD FREEDOM, Arjuna choice renunciation versus action-yoga, Krishna praises BOTH but KARMA-YOGA SUPERIOR, renunciation/non-doership/free actionfruits/equal vision/abandon sensorydelight/liberation BRAHMAN, final KRISHNA recipient-enjoyer sacrifice/austerity/LORD ALL WORLDS/FRIEND ALL BEINGS. Tags and named-tradition distinction [1–2] retained; no unapproved English rewrite.",
+    "5.1–5.6 retain ARJUNA KRISHNA praises BOTH RENUNCIATION ACTIONS AND YOGA/DECISIVELY WHICH BETTER, Chapter4 KNOWLEDGE BURNS ACTION plus RISE YOGA/practicaldecision not merely both valuable. LORD BOTH HIGHEST GOOD/but ACTION DISCIPLINE SUPERIOR TO ACTIONRENUNCIATION, actual practice/preparation and conditions. CONTINUAL RENUNCIANT neither HATES NOR CRAVES/opposing pulls free/READILY released BONDAGE/MIGHTYARMS, active-life relinquishment beyond pleasant/unpleasant pursuit. IMMATURE entirely separates KNOWLEDGE/ACTION ways/WISE DO NOT/FIRMLY ESTABLISHED EITHER→FRUIT BOTH, actual fulfilled practice and appropriate orientation retained. Followers KNOWLEDGE AND YOGA SAME STATE/joined GOAL truly sees/STHANA destination/does not discredit other. WITHOUT YOGA RENUNCIATION DIFFICULT/CONTEMPLATIVE JOINED YOGA→BRAHMAN BEFORE LONG/MIGHTYARMS/5.2 preference reason.",
+    "5.7–5.13 retain YOGA JOINED/inwardly PURE/SELF GOVERNED/SENSE MASTER/SELF IS SELF ALL BEINGS/ACT YET UNSTAINED, all-being statement not softened. DISCIPLINED KNOWER OF REALITY I DO NOTHING EVEN seeing/hearing/touching/smelling/eating/walking/sleeping/breathing, Meaning includes all8 actions/Explanation shorter English list retained, self NOT AGENT not bodily inactivity,5.9 continuation. SPEAKING/RELEASING/TAKING/OPEN CLOSE EYES Meaning versus EXCRETION/GRASPING Explanation/senses operate AMONG OBJECTS, non-doership despite bodily activity. ACTION IN BRAHMAN/NO ATTACHMENT/NO WRONGDOING STAIN/LOTUS LEAF WATER NOT WET, contact without clinging/possessiveness attitude correctly rendered. BODY/MIND/UNDERSTANDING/SENSES all ACTION INSTRUMENTS/NO ATTACHMENT/SELF PURIFY, spiritual preparation distinguished private reward. DISCIPLINED relinquishes FRUIT→SETTLED PEACE versus UNDISCIPLINED DESIRE AND FRUIT ATTACHMENT→BOUND, different outcome same action attachment. MENTALLY ALL ACTIONS RELINQUISHED/SELF GOVERNED EMBODIED/HAPPY NINE GATE CITY/NEITHER ACT NOR CAUSE ACTION, body gates TWO EYES/TWO EARS/TWO NOSTRILS/MOUTH/TWO LOWER OPENINGS all retained.",
+    "5.14–5.20 retain LORD creates NEITHER AGENCY NOR ACTION NOR FRUIT CONNECTION/CONDITIONED NATURE OPERATES, PRABHU lord-sovereign/SVABHAVA nature/sovereign SELF distinct. ALL PERVADING assumes NO WRONGDOING NOR GOOD ACTION Meaning/SIN NOR MERIT Explanation, IGNORANCE COVERS KNOWLEDGE→BEINGS CONFUSED. KNOWLEDGE DESTROYS IGNORANCE SELF→ILLUMINATES SUPREME LIKE SUN/contrast5.15, knowledge agent. Four THAT dimensions UNDERSTANDING/SELF ESTABLISHED/STEADFAST/HIGHEST REFUGE→NO RETURN/FAULTS CLEARED KNOWLEDGE, discernmentidentitysteadfastnessultimateorientation/REPEATED BIRTH liberation/reality5.16. Equal vision LEARNED HUMBLE BRAHMIN/COW/ELEPHANT/DOG/DOG COOKER, SVAPAKA LOW AND IMPURE social hierarchy presupposed not apologised or universalised,5.19 BRAHMAN EQUAL FAULTLESS. Minds EQUALITY→OVERCOME BECOMING HERE ITSELF, REBIRTH OVERCOME DURING EMBODIED LIFE not only death, BRAHMAN FAULTLESS EQUAL reason established. KNOW AND ESTABLISHED BRAHMAN/NO EXULT PLEASANT/NO SHAKE UNPLEASANT/CLEAR STEADY UNDERSTANDING/Ch2 stable wisdom, actual changing experiences still occur.",
+    "5.21–5.26 retain externalCONTACT unattached→SELF HAPPINESS/SELF joined BRAHMAN YOGA→ENDURING Meaning versus IMPERISHABLE Explanation, sensoryobject pleasure contrast. CONTACT ENJOYMENTS SOURCE SUFFERING/BEGIN AND END/KUNTISON/DISCERNING NO DELIGHT, explicit rejection not moderation rewrite. HERE BEFORE LEAVING BODY bear DESIRE ANGER SURGE→DISCIPLINED HAPPY/YOGIN, mastery within PRESENT EMBODIED LIFE. ALL THREE inward HAPPINESS/DELIGHT/LIGHT/YOGIN ESTABLISHED BRAHMAN Meaning versus BECOMING BRAHMAN Explanation→BRAHMA NIRVANA/liberation Brahman, exact distinct predicates retained. SEERS FAULTS DIMINISHED/divided DOUBTS CUT/SELVES GOVERNED/DELIGHT ALL BEINGS WELFARE→LIBERATION, activeethicaldimension/equalvision/Ch3 LOKASAMGRAHA continuity. STRIVING RENUNCIANTS NO DESIRE ANGER/MINDS GOVERNED/KNOW SELF→LIBERATION NEAR EVERY SIDE, Explanation conditions restraint/knowledge retained.",
+    "5.27–5.29 retain EXTERNAL CONTACTS OUTSIDE/GAZE BETWEEN EYEBROWS/PRANA APANA EQUALLY WITHIN NOSTRILS, vital movements,5.28 completing sentence. SAGE governs SENSES MIND UNDERSTANDING/INTENT LIBERATION/NO DESIRE FEAR ANGER/ALWAYS FREE, all conditions and continuous liberation retained. KNOW KRISHNA recipient AND enjoyer SACRIFICES AUSTERITIES/GREAT LORD ALL WORLDS/FRIEND ALL BEINGS→PEACE, devotional personal relationship not generic principle. Worship/cosmic sovereignty/care and knowledge-renunciation relationship prepares NEXT CHAPTER meditation.",
+    "All2 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterV public domain comparison sequence/terminology, original English Sanskrit-based prose translated Persian not Telang reproduction. All3 URLs, citations, numerals (including Persian ۲۹), metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  برگردانی تازه از معنا و توضیحِ در‌بستر برای هر ۲۹ بیت دربارهٔ وارستگی، نگاه یکسان و آزادی درونی.",
+      "after": "  معنا و توضیحِ زمینه‌ایِ هر ۲۹ بیت دربارهٔ وارستگی، نگاه یکسان و آزادی درونی،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر بخش **معنا** برگردان فارسیِ متن سانسکریت را ارائه می‌کند.",
+      "after": "هر بخش **معنا** برگردان فارسیِ ترجمهٔ انگلیسیِ متن سانسکریت را ارائه می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های این‌جا نوشته‌ای اصیل بر پایهٔ سانسکریتِ نمایش‌داده‌شده هستند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های این‌جا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "ناکنشگری",
+      "after": "فاعل‌نبودن",
+      "occurrences": 2
+    },
+    {
+      "before": "به‌روشنی به من بگو",
+      "after": "قاطعانه به من بگو",
+      "occurrences": 1
+    },
+    {
+      "before": "دانندهٔ حقیقتِ منضبط",
+      "after": "دانندهٔ منضبطِ حقیقت",
+      "occurrences": 1
+    },
+    {
+      "before": "نه کنش می‌کند و نه به کنش برمی‌انگیزد.",
+      "after": "نه کنش می‌کند و نه سببِ کنش می‌شود.",
+      "occurrences": 1
+    },
+    {
+      "before": "خویشتنشان فرمان‌بردار شده",
+      "after": "خویشتنشان مهار شده",
+      "occurrences": 1
+    },
+    {
+      "before": "که دل‌بستهٔ رهایی است",
+      "after": "که در پی رهایی است",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter5."
+}

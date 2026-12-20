@@ -1,0 +1,119 @@
+{
+  "language": "th",
+  "chapter": 13,
+  "versePairs": 35,
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-13.md",
+  "translationSha256BeforeCorrections": "86ac225fabbcc8f3fef4d3d13abedb03f91ca94b46653a36105c82baf9b61a6f",
+  "reviewedAtSourceCommit": "40a314eb120edbbad63eeb71af5c18ac2dcd356a",
+  "completeProseCompared": true,
+  "comparedVersePairs": 35,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all35 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared full metadata/introduction, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections preserve EMBODIMENT rather than body alone, English-intermediary provenance, SELF terminology in all41 self-context occurrences distinct from ego/egoism, plain UNMANIFEST without importing another technical category, FIVE sense OBJECTS rather than objects of FIVE senses, egoism as I-claim rather than pride alone, SOLITUDE rather than contentment, sense FUNCTIONS AS CHANNELS through which reality is encountered, FIT TO ATTAIN rather than moral deservingness, NOT KNOWING in Meaning distinct from INABILITY in Explanation at13.26, ANY moving/unmoving BEING without a living-only restriction, BEST superlative, and SPACE rather than air in13.32–33. Corrections applied; source commit and verification remain.",
+    "Metadata and complete introduction preserve body as FIELD, nature/person/field/knower/knowledge/knowable, contents/knowledge-qualities/Brahman/experiencer/liberation and self NEITHER ACTS NOR STAINED. Explicit local opening question13.1 makes35 verses; editions omitting or leaving question unnumbered have Krishna reply13.1 and subsequent references ONE LOWER. No renumbering, omission or merging of opening question.",
+    "13.1–13.7 retain THREE PAIRS without assuming identity: nature/spirit, field/knower, knowledge/knowable; KESHAVA. Body FIELD, conscious self KNOWER, sensations/actions/changes KNOWN. Krishna ALSO knower in EVERY field, own judgement knowledge of BOTH. Shankara MANY KNOWERS as ONE SELF appearing distinct through bodily limits versus Ramanuja INDIVIDUAL SELVES DISTINCT FROM LORD who knows/governs ALL, attribution/difference/[3] intact. Field nature/modifications/origins and knower identity/powers. Sages sacred hymns AND firmly reasoned BRAHMAN statements; brahma-sutra-pada MAY mean formulations, identity with Brahma Sutras FURTHER interpretive question, no asserted anachronistic identity. FIVE elements/ego/understanding/unmanifest/TEN senses/ONE mind/FIVE objects; ten = FIVE perception + FIVE action. Mind/ego/understanding belong FIELD not KNOWER. Desire/aversion/pleasure/pain/body aggregate/awareness/sustaining resolve, mental AND physical changing field.",
+    "13.8–13.12 retain complete required knowledge-disciplines: humility/no pretence/non-injury/patience/straightness/teacher service/purity/steadiness/self-restraint; dispassion toward sense objects, no EGOISM explicitly relinquishing I-claim, REPEATED contemplation suffering AND limitation in BIRTH/DEATH/OLD AGE/ILLNESS. Nonattachment to CHILDREN/SPOUSE/HOME and like, ANABHISHVANGA no INTENSE possessive clinging; desired OR undesired events, consistently even mind. UNSWERVING devotion HIM through UNDIVIDED yoga/no other object, secluded places, LITTLE DELIGHT Meaning versus lack of delight Explanation in gatherings, solitude/withdrawal not softened. CONSTANCY self-knowledge, PURPOSE reality-knowledge; ALL disciplines13.8 onward KNOWLEDGE and contrary IGNORANCE, preparation/sustaining self-realisation/liberation.",
+    "13.13–13.19 retain knowable knowledge→IMMORTALITY, BEGINNINGLESS SUPREME BRAHMAN NEITHER SAT NOR ASAT being/non-being; cannot define as changing objects. ANADIMAT PARAM admits grammatical alternatives SUPREME Brahman versus relation Krishna, not collapsed. Hands/feet/eyes/heads/mouths/ears EVERYWHERE, encompasses WHOLE WORLD. All sense FUNCTIONS yet NO SENSES, UNATTACHED yet SUSTAINS ALL, FREE OF QUALITIES yet EXPERIENCES THEM, all paired claims. INSIDE/OUTSIDE ALL, moving/unmoving, subtle→difficult ordinary perception, FAR AND VERY NEAR. UNDIVIDED AS THOUGH DIVIDED, sustainer/absorber/source, maintenance/destruction/renewed creation SAME reality. LIGHT OF LIGHTS beyond darkness, KNOWLEDGE/KNOWN/GOAL THROUGH KNOWLEDGE, EVERY HEART. Field/knowledge/knowable summary, devotee understanding becomes FIT TO ATTAIN HIS STATE, knowledge AND devotion joined.",
+    "13.20–13.24 retain BOTH PRAKRITI AND PURUSHA BEGINNINGLESS; changes AND qualities from nature; conscious experiencer distinguished. NATURE CAUSE in EFFECTS/INSTRUMENTS production including body/faculties versus SPIRIT CAUSE in pleasure/pain EXPERIENCE; distinct roles. Spirit IN nature experiences qualities, ATTACHMENT causes favourable/unfavourable wombs Meaning versus GOOD AND EVIL Explanation, explicit rebirth not sanitised to life situations. Supreme spirit BODY: WITNESS/PERMITTER/SUSTAINER/EXPERIENCER/GREAT LORD/SUPREME SELF. Shankara titles SUPREME SELF versus Ramanuja INDIVIDUAL SELF superior to/governing body/senses/mind, genuinely different identities retained [3]. Knowing spirit/nature/qualities sufficient NO FURTHER BIRTH HOWEVER LIVING, no added moral condition to resolve uncomfortable claim.",
+    "13.25–13.28 retain THREE ways to see SELF INWARDLY BY SELF: meditation, SANKHYA discriminating self/nature knowledge, KARMA disciplined action; no exclusivity. Others WITHOUT KNOWING these ways worship HEARING FROM OTHERS, THEY TOO BEYOND DEATH devoted to HEARD teaching. Explanation UNABLE retains its own stronger wording. ANY moving/unmoving being arises CONJUNCTION FIELD AND KNOWER, universal including stationary; BEST BHARATAS. Highest LORD EQUALLY ALL beings/UNDYING WITHIN DYING; bodily forms/lives DIFFER, divine presence equal, no erasure of difference.",
+    "13.29–13.35 retain SELF not injured THROUGH SELF, contextual ignorance identifies SELF with perishing bodies/binds mortal existence, equal vision removes error→HIGHEST. ALL ACTION NATURE ALONE, SELF NONAGENT; physical/sensory/MENTAL processes all nature, conscious knower does not perform them. SEPARATE beings rest in ONE, expand from THAT ALONE→BRAHMAN, undivided reality/multiplicity and liberating result. BEGINNINGLESS/FREE of nature qualities/IMPERISHABLE SUPREME SELF, THOUGH IN BODY NEITHER ACTS NOR STAINED. SPACE EVERYWHERE not stained BECAUSE SUBTLETY, SELF throughout body likewise unstained: comparison is SPACE, not element air. ONE SUN illuminates ENTIRE world/ONE KNOWER WHOLE FIELD, knower distinct from body/senses/mental faculties. EYE OF KNOWLEDGE knows FIELD-KNOWER DISTINCTION AND release from NATURE producing attachment/rebirth→SUPREME; both objects retained.",
+    "All3 complete Sources retain displayed Devanagari/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b, recorded local transcription corrections, NO modern upstream translations/commentary, Unlicense. TELANG1882 SBE VIII ChapterXIII public-domain sequence/terminology comparison; approved English original prose translated Thai, no reproduction. Shankara/Ramanuja DIFFERENT individual-knower/Lord relationship, LOCAL QUESTION13.1; research project Krishna reply13.1 ONE LOWER, link preserved. All4 URLs, numeric facts, citation markers, IDs, sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทุกโศลก ว่าด้วยกาย ความรู้ ธรรมชาติ และผู้รู้",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทุกโศลก ว่าด้วยการมีร่างกาย ความรู้ ธรรมชาติ และผู้รู้ แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายในที่นี้เป็นงานเขียนขึ้นใหม่โดยอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "after": "ความหมายและคำอธิบายในที่นี้แปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษซึ่งอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "อัตตา",
+      "after": "อาตมัน",
+      "occurrences": 41
+    },
+    {
+      "before": "อัพยากฤต",
+      "after": "สภาวะอันไม่ปรากฏ",
+      "occurrences": 1
+    },
+    {
+      "before": "อารมณ์ของอินทรีย์ทั้งห้า",
+      "after": "อารมณ์ทั้งห้าของอินทรีย์",
+      "occurrences": 2
+    },
+    {
+      "before": "ความถือตัว",
+      "after": "ความยึดมั่นในตัวตน",
+      "occurrences": 2
+    },
+    {
+      "before": "ความภักดี ความสันโดษ และการปลีกตัว",
+      "after": "ความภักดี ความสงัด และการปลีกตัว",
+      "occurrences": 1
+    },
+    {
+      "before": "ออกจากอวัยวะทางกายและคุณลักษณะที่มันถูกพบเห็น",
+      "after": "ออกจากอวัยวะทางกายและคุณลักษณะซึ่งเป็นช่องทางให้รับรู้ความจริงแท้นั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "สมควรแก่การบรรลุถึง",
+      "after": "มีคุณสมบัติพร้อมที่จะบรรลุถึง",
+      "occurrences": 2
+    },
+    {
+      "before": "ส่วนคนอื่น ๆ ที่ไม่อาจรู้ด้วยวิธีเหล่านี้",
+      "after": "ส่วนคนอื่น ๆ ที่มิได้รู้ด้วยวิธีเหล่านี้",
+      "occurrences": 1
+    },
+    {
+      "before": "ไม่ว่าสิ่งมีชีวิตใดอุบัติขึ้น",
+      "after": "สิ่งใดก็ตามที่อุบัติขึ้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ทุกสิ่งมีชีวิต ทั้งที่เคลื่อนไหวและไม่เคลื่อนไหว",
+      "after": "สิ่งทั้งปวง ทั้งที่เคลื่อนไหวและไม่เคลื่อนไหว",
+      "occurrences": 1
+    },
+    {
+      "before": "รวมถึงสิ่งมีชีวิตที่จัดว่าอยู่กับที่",
+      "after": "รวมถึงสิ่งที่จัดว่าอยู่กับที่",
+      "occurrences": 1
+    },
+    {
+      "before": "ผู้ประเสริฐแห่งภารตะ",
+      "after": "ผู้ประเสริฐสุดแห่งภารตะ",
+      "occurrences": 1
+    },
+    {
+      "before": "อากาศ",
+      "after": "ที่ว่าง",
+      "occurrences": 3
+    }
+  ],
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "057c002a33bb54db0e3a4cdffb9971a4144ce30df8360125c119bc6e03d62d07",
+  "correctionsAppliedAtCommitBaseline": "40a314eb120edbbad63eeb71af5c18ac2dcd356a"
+}

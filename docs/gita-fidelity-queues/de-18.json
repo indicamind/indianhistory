@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all78 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2, restore LORD title, make action the explicit referent of its fruits, repair both negations in18.17/18.54, clarify threefold composition, rajasic spelling, CATTLE-TENDING rather than all-livestock breeding, POSSESSIVENESS rather than acquisition, SERENITY rather than cheerfulness, EVEN AGAINST WILL, MECHANISM rather than engine and literal-mounted Meaning versus as-if Explanation, and DEAR SERVICE rather than a financially costlier service. SAMNYASA ENTSAGUNG versus TYAGA VERZICHT remains distinct; English itself uses renouncer in some Explanations and that distinction remains. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata, introduction, all78 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2, restore LORD title, make action the explicit referent of its fruits, repair both negations in18.17/18.54, clarify threefold composition, rajasic spelling, CATTLE-TENDING rather than all-livestock breeding, POSSESSIVENESS rather than acquisition, SERENITY rather than cheerfulness, EVEN AGAINST WILL, MECHANISM rather than engine and literal-mounted Meaning versus as-if Explanation, and DEAR SERVICE rather than a financially costlier service. SAMNYASA ENTSAGUNG versus TYAGA VERZICHT remains distinct; English itself uses renouncer in some Explanations and that distinction remains. Corrections applied; source committed and current website verification passed.",
     "Metadata/introduction retain ALL78 concludingchapter/DETAILED explanations/RENUNCIATION GRACE ARJUNA DECISION, renunciationversusrelinquishment/CAUSES ACTION/GUNA KNOWLEDGE ACTION AGENT/FOUR VARNAS DUTIES/BRAHMAN ATTAINMENT/COMMAND DEVOTION REFUGE HIM/ARJUNA OBEYS/SANJAYA FORTUNE VICTORY WHERE KRISHNA BOW ARJUNA, no modern apology or policygloss added.",
     "18.1–18.6 retain MIGHTYARMS HRISHIKESHA KESHI DESTROYER/EACH SEPARATE SAMNYASA TYAGA question. LEARNED RENUNCIATION ABANDON ACTIONS FOR DESIRED RESULTS versus DISCERNING RELINQUISH FRUITS ALLACTIONS. SOME ACTION FAULTY GIVEUP versus OTHERS SACRIFICE GIVING AUSTERITY NOT GIVEUP, HIS JUDGEMENTFOLLOWS18.4–6. SETTLED JUDGEMENT/BEST BHARATAS/TIGER MEN/THREEFOLD RELINQUISHMENT. THREE PRACTICES PERFORM PURIFY KNOWERS, EVEN THESE MUST ABANDON ATTACHMENT AND THEIR ACTION FRUITS/FIRM CONSIDERED JUDGEMENT/PARTHA, explicitreferentfruitsnotattachmentfruit.",
     "18.7–18.12 retain PRESCRIBED ACTION RENUNCIATION NOT FITTING/DELUDED ABANDON TAMASIC; PAINFUL ACTION ABANDON BODYHARDSHIP FEAR RAJASIC/NO TRUE RELINQUISH FRUIT. PRESCRIBED DUTY OUGHT DONE/ARJUNA/NO ATTACHMENT ACTIONFRUIT→SATTVIC, dutycontinuednotceased. CLARITY DISCERNMENT NODOUBT/NEITHER HATE DISAGREEABLE NOR CLING AGREEABLE ACTION, Meaning RELINQUISHER versus English Explanation RENOUNCER retained. EMBODIED IMPOSSIBLE COMPLETELY ABANDON ALLACTIONS/FRUITGIVERUP RELINQUISHER Meaning versus RENOUNCER Explanation. THREE ACTIONFRUITS UNWANTED WANTED MIXED/AFTERDEATH NONRELINQUISHERS BUT NEVER RENOUNCERS, literalposthumouskarma claimretained.",
@@ -136,8 +136,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "b412db395c2c5f685748bfa2c6212a6477819a72ec453b94894ac1342160283a",
-  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c"
+  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c",
+  "verifiedSourceCommit": "cc38fb4200584b3220b5fee68fef3763160c95ed",
+  "commentarySourceCommit": "cc38fb4200584b3220b5fee68fef3763160c95ed"
 }

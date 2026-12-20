@@ -1,0 +1,57 @@
+{
+  "language": "fa",
+  "chapter": 1,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+  "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-01.md",
+  "translationSha256BeforeCorrections": "3abeed6bae8afe2d8e9de4282d2f4b712d72e66b02720acca43d219ccc16795b",
+  "reviewedAtSourceCommit": "cc38fb4200584b3220b5fee68fef3763160c95ed",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly names the English translation and is retained. In1.42, AS WELL AS means both dead and living are affected, without an unsupported claim that the effect is quantitatively EQUAL. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/full introduction retain WARRIOR STOPS/ORIGINAL MEANING AND CONTEXTUAL EXPLANATION EVERYVERSE, DHRITARASHTRA SANJAYA/KURUKSHETRA ASSEMBLED ARMIES/LEADERS FORMATIONS CONCHES/ARJUNA REQUEST BETWEENARMIES/SEES RELATIVES TEACHERS/REFUSES FIGHT/SIN FAMILYSLAUGHTER/FAMILY DUTIES VARNA LINEAGES ANCESTORS/ENDS BOWDOWN GRIEF. No softening or modern apology for historical varna, women-corruption and hell claims; claims remain attributed to Arjuna.",
+    "1.1–1.6 retain MY SONS versus PANDU SONS/SAME KURU FAMILY/DHARMA FIELD/EAGER BATTLE/WHAT DIDTHEYDO, SANJAYA TO KING framing. DURYODHANA SEES PANDAVA FORMATION/TEACHER DRONA, DRUPADA SON DHRISHTADYUMNA INTELLIGENT PUPIL trainedbyhim NOW commandsopponents. GREAT ARCHERS BHIMA ARJUNA EQUAL/ YUYUDHANA VIRATA DRUPADA MAHARATHA; DHRISHTAKETU CHEKITANA POWERFUL KASHIKING PURUJIT KUNTIBHOJA OUTSTANDING SHAIBYA; BRAVE YUDHAMANYU VIGOROUS UTTAMAUJAS SUBHADRA SON ABHIMANYU DRAUPADI SONS ALL GREAT CHARIOTWARRIORS, younggeneration andallnames retained.",
+    "1.7–1.12 retain OWNARMY LEADERS/FOREMOST TWICEBORN DRONA BRAHMIN/SECOND BIRTH RELIGIOUS INITIATION, commanderknowledgeaudience. DRONA BHISHMA KARNA BATTLEVICTOR KRIPA ASHVATTHAMA VIKARNA SOMADATTA SON; OTHER HEROES LIVES COMMITTED HIM/READY DIE/VARIED WEAPONS/ALLSKILLED.1.10 Meaning OWN BHISHMA-PROTECTED INSUFFICIENT versus ENEMY BHIMA-PROTECTED SUFFICIENT, explanation APARYAPTAM INSUFFICIENT ANXIETY versus UNLIMITED BOAST, SHRIDHARA UNABLE MEETOPPONENT versus BALADEVA IMMEASURABLE, FIRSTREADING CHOSEN BOTH SAME SANSKRIT/PROTECTBHISHMA NEXT COHERENT BOTH/[2,3]. ALL ASSIGNED APPROACHES PROTECT BHISHMA IN PARTICULAR sharedtask, THEN BHISHMA VALIANT KURU GRANDSIRE LIONROAR CONCH DURYODHANA DELIGHT.",
+    "1.13–1.19 retain CONCHES KETTLEDRUMS SMALLERDRUMS HORNS TOGETHER TREMENDOUS UPROAR, collectiveanswer. MADHAVA KRISHNA/PANDUSON ARJUNA WHITEHORSES GREAT CHARIOT/DIVINE CONCHES. HRISHIKESHA PANCHAJANYA/DHANANJAYA DEVADATTA/MIGHTY BHIMA VRIKODARA GREAT PAUNDRA, epithets refer SAME THREE. KING YUDHISHTHIRA KUNTISON ANANTAVIJAYA/NAKULA SUGHOSHA/SAHADEVA MANIPUSHPAKA/FIVEBROTHERS allconches, noowner swaps. KASHIKING GREATARCHER/SHIKHANDI MAHARATHA/DHRISHTADYUMNA VIRATA UNDEFEATED SATYAKI/DRUPADA DRAUPADISONS MIGHTYARM SUBHADRASSON, LORD EARTH ADDRESS DHRITARASHTRA. SOUND SKY EARTH/TEARS DHRITARASHTRA PEOPLE HEARTS/FEAR courageeffect/BEFORE fightingdevelops.",
+    "1.20–1.27 retain ARJUNA MONKEY EMBLEM/SEES OPPONENTS RAISES BOW/CLASH WEAPONS BEGINNING/STILL intendsfight. KING ADDRESS SANJAYA toDHRITARASHTRA versus ARJUNA ACHYUTA HRISHIKESHA REQUEST CHARIOT BETWEEN, speakertransition distinct. SEE WARRIORS DESIRINGFIGHT/WHOM MUST OPPOSE/UNDERTAKING, NEXT ILLMINDED DHRITARASHTRA SON DURYODHANA PLEASEGATHERERS asARJUNA judgement. SANJAYA BHARATA DESCENDANT DHRITARASHTRA/GUDAKESHA REQUEST/HRISHIKESHA EXCELLENT CHARIOT PLACED, BEFORE BHISHMA DRONA RULERS/PARTHA SEE KURUS SHAREDLINEAGE. FATHERS GRANDFATHERS TEACHERS MATERNALUNCLES BROTHERS SONS GRANDSONS FRIENDS, FATHERS FATHERGENERATION/PANDU ALREADYDEAD. FATHERSINLAW WELLWISHERS BOTH ARMIES/KUNTISON ALLRELATIVES, no movingallkin tooneside.",
+    "1.28–1.36 retain DEEP COMPASSION SORROW/OWNPEOPLE EAGER FIGHT/SPEECH CONTINUES1.29, FOUR bodyfailures WEAK LIMBS DRY MOUTH TREMBLE HAIR END, GANDIVA SLIPS SKIN BURNS NO STEADINESS MIND SEEMS REEL, bodilyweaponmentalcontrolall. ADVERSE SIGNS KESHAVA/NO GOOD KILL OWNPEOPLE. NO VICTORY KINGSHIP PLEASURES/KRISHNA/WHATUSE KINGDOM ENJOYMENTS EVENLIFE/GOVINDA, becauseBENEFICIARYKIN ONFIELD RISK LIVES POSSESSIONS. TEACHERS FATHERS SONS GRANDFATHERS MATERNALUNCLES FATHERSINLAW GRANDSONS BROTHERSINLAW OTHERKIN, allrelations. MADHUSUDANA NO KILL EVEN IF THEYKILL HIM/NOT EVEN THREEWORLD SOVEREIGNTY MUCHLESS EARTH. JANARDANA WHATJOY KILL DHRITARASHTRA SONS/SIN EVEN THESE AGGRESSORS, BOTH AGGRESSOR AND SINFULTOKILLRELATIVE descriptionspreserved.",
+    "1.37–1.43 retain NO KILL OWNRELATIVES/MADHAVA HOWHAPPY AFTEROWNKILLING. OPPONENTS GREEDBLINDED NOSEE FAMILYDESTRUCTION WRONG/FRIENDBETRAYAL SIN versus WE CLEARLYSEE FAMILYHARM SHOULD TURN SIN/JANARDANA/1.38–39argument. FAMILYDESTROY→LONGSTANDING KULA DHARMA DUTIES RITES TRADITIONS PERISH→ADHARMA ALLFAMILY. ADHARMA→WOMEN FAMILY CORRUPTED/KRISHNA/VRISHNI DESCENDANT→VARNA SANKARA INTERMIXTURE, WOMENCONDUCT/DISTINCT VARNALINEAGE preservation explicitsourceclaim. INTERMIXTURE→DESTROYERS AND FAMILY HELL/ANCESTORS FALL RICEBALL WATER OFFERINGS CEASE, dead AND livingaffected withoutassertingequalamount. FAULTS FAMILYDESTROYERS CAUSE INTERMIXTURE/UPROOT LONG DUTIES JATIDHARMA SOCIALGROUPS KULADHARMA FAMILY, inheritedsocialritualorderdestruction retained.",
+    "1.44–1.47 retain WE HAVEHEARD TRADITION/JANARDANA/FAMILYDUTYDESTROYED PEOPLE INDEFINITE HELLSTAY, ANIYATAM THIS EDITION INDEFINITE noteternalityorsurefixedterm. ALAS WE RESOLVED GREATSIN/KINGSHIP PLEASURE GREED READY OWNPEOPLE KILL, greedaccusation1.38 NOW WE INCLUDING ARJUNA notblameonlyopponents. IF ARMED DHRITARASHTRA SONS KILL HIM UNARMED NORESISTANCE BATTLE BETTER FOR HIM, willingdeathratherthankinbattle. SANJAYA RESUMES ARJUNA SAT CHARIOT BATTLEFIELD/BOW AND ARROWS FALL/MIND SORROW, refusalexpressedinaction/CH2 KRISHNA REPLY STILL ARJUNA DISTRESSED.",
+    "All3 complete Sources retain classical gita-gita Sanskrit pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Unlicense/LOCAL TRANSCRIPTION AND UNICODEORDER CORRECTIONS/DIRECT displayedDEVANAGARI ROMAN TRANSLITERATION nototheredition/NOMODERN UPSTREAM TRANSLATIONS WORDMEANINGS COMMENTARY. TELANG1882 SBE VIII ChapterI PUBLIC DOMAIN NARRATIVE VOCABULARY COMPARISON/originalENGLISH prose translated Persian notTelangreproduction. SHRIDHARA BALADEVA originalSanskrit1.10/RESEARCH PROJECT GRAMMATICAL ANALYSIS onlyfor APARYAPTAM INSUFFICIENT versus UNLIMITED comparison, attributionmethodlimitsunchanged. All4 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  بازگویی تازه‌ای از معنای هر بیتِ فصل آغازین گیتا،\n  همراه با توضیح آن در بستر متن.",
+      "after": "  معنای هر بیتِ فصل آغازین گیتا و توضیح آن در بستر متن،\n  از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی ترجمه شده‌اند.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های بالا تازه نوشته شده‌اند و بازتولید عبارت‌های تلانگ نیستند.",
+      "after": "معناها و توضیح‌های بالا ترجمهٔ فارسیِ متن‌های تازه‌نوشتهٔ انگلیسی‌اند و بازتولید عبارت‌های تلانگ نیستند.",
+      "occurrences": 1
+    },
+    {
+      "before": "بنابراین از دست رفتن فرزندانی که این آیین‌ها را ادامه می‌دهند، همان‌قدر که بر زندگانِ پس از نبرد اثر می‌گذارد، مردگان را نیز متأثر می‌کند.",
+      "after": "بنابراین از دست رفتن فرزندانی که این آیین‌ها را ادامه می‌دهند، هم بر مردگان و هم بر زندگانِ پس از نبرد اثر می‌گذارد.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter1."
+}

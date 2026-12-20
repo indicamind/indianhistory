@@ -1,0 +1,177 @@
+{
+  "language": "fa",
+  "chapter": 2,
+  "versePairs": 72,
+  "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+  "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-02.md",
+  "translationSha256BeforeCorrections": "376f3110e28c5505650b8276af21794494b8bc4c3c492181423089e8caa596bc",
+  "reviewedAtSourceCommit": "cc38fb4200584b3220b5fee68fef3763160c95ed",
+  "completeProseCompared": true,
+  "comparedVersePairs": 72,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all72 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all72 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly uses the English version and is retained. Preserve WORSHIP versus mere honour in2.4 Explanation, DECISIVELY versus merely clearly in2.7, relative-clause grammar, DESCENDANT rather than addressing a whole generation, EQUANIMITY/EQUAL REGARD rather than sameness, explicit SELF as the one incorrectly thought killed, HAVING EXISTED without implying the unborn Self CAME INTO EXISTENCE, UNSOUGHT rather than UNWANTED, reducedesteem rather than contempt, natural FLOWERY/SETTLED wording, and POSSESSIVENESS rather than acquisitiveness. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/full introduction retain ALL72/DETAILED CONTEXTUAL explanations/SELF AND LEARNING ACTION, KRISHNA REBUKES REFUSAL FIGHT/ETERNAL SELF PERISHING BODIES/KSHATRIYA DUTY/FIGHT WITHOUT GAIN LOSS VICTORY DEFEAT ATTACHMENT/NO ACTIONFRUIT DESIRE/STEADY WISDOM qualities. Persian numeral۷۲ retained exactly; sourceHash/textSourceHash derive unchanged English.",
+    "2.1–2.10 retain SANJAYA ARJUNA COMPASSION DISTRESS TEAR EYES/SORROW/MADHUSUDANA, KRISHNA CRISIS REBUKE UNWORTHY NOBLE/AWAY HEAVEN/DISHONOUR. KLAIBYA UNMANLINESS OR SEXUAL IMPOTENCE, no modern softening/ petty HEARTWEAKNESS ABANDON RISE/PARTHA FOESCORCHER. ARJUNA BHISHMA DRONA REVERENCE Meaning versus WORTHY WORSHIP Explanation, teacherelder/opposingarmy/ENEMYDESTROYER. BEGGING BETTER TEACHERKILLING EVEN WORLDLYGAINSEEKERS/BLOODSTAINED PLEASURES. NO KNOW BETTER CONQUER OR DEFEATED/DHRITARASHTRA SONS NO WISH LIVE AFTER KILL. NATURE FAINTHEART FAULT/DHARMA CONFUSION/DECISIVE GOOD INSTRUCTION/DISCIPLE REFUGE. NOTHING REMOVES SENSEDRYING GRIEF EVEN UNRIVALLED EARTHKINGDOM OR GODSLORDSHIP. GUDAKESHA ARJUNA GOVINDA HRISHIKESHA KRISHNA/I WILLNOT FIGHT/SILENCE, then BETWEEN ARMIES KRISHNA AS IF SMILING/BHARATA descendant, AS IF qualifier retained.",
+    "2.11–2.20 retain GRIEVE UNWORTHY WHILE WISDOM WORDS/WISE NO GRIEF LIVING OR DEAD. NEVER I YOU RULERS DIDNOT EXIST/NEVER FUTURE CEASE, PLURAL SELF CONTINUITY/SHANKARA DISTINCT BODIES ONESELF versus RAMANUJA REAL LORD INDIVIDUALSELF DIFFERENCE[3]. SAME SELF CHILD YOUTH OLDAGE BODY THEN ANOTHERBODY/notbewildered, literalrebirth. SENSECONTACT COLD HEAT PLEASURE PAIN COMEGO IMPERMANENT/ENDURE/KUNTI SON/BHARATA descendant, STEADY EQUAL EXPERIENCES→FIT IMMORTALITY/FOREMOST MEN. SAT ENDURING EXISTENCE versus ASAT NONENDURING/seersboundaries. ALLPERVADING INDESTRUCTIBLE NONE DESTROY, BODIES ENDED ETERNAL IMMEASURABLE SELF→THEREFORE FIGHT/BHARATA, battlefieldimplicationexplicit. SELF THOUGHT KILLER OR KILLED BOTH WRONG/NEITHER KILLS NOR KILLED, subjectSELF notperson mistakenaboutownbodydeath. NEVER BORN NEVER DIES/HAVING EXISTED NO CEASE/UNBORN ETERNAL ENDURING ANCIENT/NOT KILLED BODYKILLED, no originatedbeingadded.",
+    "2.21–2.30 retain KNOW INDESTRUCTIBLE ETERNAL UNBORN IMPERISHABLE Meaning versus UNCHANGING Explanation/PARTHA/HOW KILL OR CAUSE KILL?, nonagencynotnewpermission. OLD CLOTHES DISCARD NEW WEAR→SAME SELF OLD BODIES LEAVE NEW ENTER, continuum. WEAPONS NOT CUT/FIRE NOT BURN/WATER NOT WET/WIND NOT DRY, materialmeansnotaffectSelf. CANNOT CUT BURN WET DRY/ETERNAL ALLPERVADING STABLE IMMOVABLE EVERLASTING. UNMANIFEST BEYOND ORDINARYTHOUGHT UNCHANGING→NOGRIEF. EVEN ALTERNATIVE SUPPOSE SELF CONTINUALLY BORN DIES STILL NOGRIEF/MIGHTYARMS, hypotheticalnotreplacementdoctrine. BORN DEATH CERTAIN/DEAD BIRTH CERTAIN/UNAVOIDABLE. UNMANIFEST START/MANIFEST MIDDLE/UNMANIFEST END/BHARATA WHY LAMENT. SELF WONDER SEEN SPOKEN HEARD YET MAY HEAR NOTKNOW, hearingnotnecessarilyunderstanding. ALLBODY EMBODIEDSELF ALWAYS UNKILLABLE/NO GRIEF ANYBEING/BHARATA, closesontologybeforeduty.",
+    "2.31–2.40 retain OWN KSHATRIYA SVADHARMA/NOWAVERING/NOTHING HIGHER RIGHTEOUS BATTLE. FORTUNATE KSHATRIYAS UNSOUGHT BATTLE/PARTHA OPEN HEAVENGATE, notsayingunwantedbattle; heavenspecificreward. REFUSE RIGHTBATTLE→ABANDON DUTY HONOUR INCUR SIN, contraryARJUNA claim fightingisSIN explicit. LASTING DISHONOUR/ESTEEMED DISGRACE WORSE DEATH, GREAT CHARIOTWARRIORS WITHDRAWAL FEAR/ONCE HIGHREGARD NOW LIGHTLY, ENEMY UNSPEAKABLE INSULTS BELITTLE FIGHTCAPACITY/WHATPAINFULLER. KILLED HEAVEN/VICTORIOUS EARTH/KUNTISON RISE DETERMINED FIGHT, BOTH goodoutcomespromoted. EQUAL PLEASURE PAIN GAIN LOSS VICTORY DEFEAT THEN BATTLE NO SIN, innerEQUANIMITY notgeneric sameness. SANKHYA SELFUNDERSTANDING versus NOW YOGA DISCIPLINE/PARTHA/UNDERSTANDINGJOINED SHED ACTIONBONDS. NO BEGINNING LOST/NO CONTRARY SETBACK/EVEN LITTLE DHARMA GREATFEAR PROTECT, nopracticalityhedgeadded.",
+    "2.41–2.50 retain RESOLUTE SINGLE AIM/KURU DESCENDANT versus IRRESOLUTE MANYBRANCH ENDLESS, settledgoalnotmerelyplaced. WITHOUT DISCERNMENT/PARTHA/FLOWERY VEDIC WORDS/NONE BEYOND insist, DESIRE HEAVEN GOAL/SPECIAL RITES ENJOYMENT POWER BUT ACTIONFRUIT MOREBIRTH. ATTACHED ENJOYMENT POWER MIND CARRIEDWORDS→RESOLUTE UNDERSTANDING NOT CONCENTRATION, no neutralisingcriticism. VEDAS THREE GUNAS/ARJUNA GO BEYOND/NO OPPOSITES/STEADFAST CLARITY/NO ACQUISITION PRESERVATION ANXIETY/SELF ESTABLISHED. UNDERSTANDING BRAHMIN ALL VEDAS WELL UTILITY IN WATER ALLSIDES, fullnessfulfilsseparateritualneeds. ACTION ALONE SPHERE NEVER FRUIT/NO FRUIT MOTIVE/NO INACTION ATTACHMENT, allfourinstructionsretained. YOGA ESTABLISHED ACT/ABANDON ATTACHMENT/DHANANJAYA/EQUAL SUCCESS FAILURE=YOGA, equalregard. FRUITACTION FARLOWER BUDDHI YOGA/REFUGE UNDERSTANDING/FRUITMOTIVE PITIABLE, inequalitynotreframed. UNDERSTANDINGJOINED BOTH GOOD BAD KARMIC RESULTS LEFT HERE/YOGA SKILL ACTION, MERIT ALSO CAN BIND REBIRTH notonlybaddeeds.",
+    "2.51–2.60 retain WISE UNDERSTANDING FRUITRELINQUISH/BIRTHBOND FREE/AFFLICTIONBEYOND, repeatedembodimentended. DELUSION THICKET CROSS→DISPASSION HEARD AND TOHEAR, ritualrewardteachings2.42–46 context ratherthanalllearningdismissal. HEARINGCONFUSED UNDERSTANDING UNMOVING CONCENTRATION→YOGA, SETTLED orientation notplaced. ARJUNA KESHAVA STEADYWISDOM HOW SPEAK SIT MOVE?, conductbeyondpostures/desires/affect/senses/possessions. ALLMIND DESIRES ABANDON/SELF CONTENT THROUGH SELF/PARTHA→STEADYWISDOM. NO SUFFERING SHAKE/NO PLEASURE CRAVE/NO ATTACHMENT FEAR ANGER sage, allnegations. CLINGS NOWHERE/NEITHER EXULT NOR HATE FAVOURABLE UNFAVOURABLE. TORTOISE ALLSIDES SENSEWITHDRAWAL wisdomstable, laterdisciplinedengagementalsoretained. ABSTAIN OBJECTS RECEDE YET RASA TASTE REMAINS/SEE HIGHER EVEN TASTE CEASES, contactversusattractiondistinct. EVEN STRIVING DISCERNER TURBULENT SENSES FORCE MIND AWAY/KUNTISON, effortunderstandingaloneinsufficient.",
+    "2.61–2.72 retain ALLSENSE RESTRAIN/COLLECTED/KRISHNA HIMSELF HIGHEST AIM/CONTROL SENSES→WISDOM ESTABLISHED, earlyDEVOTIONexplicitnotomittedaslateraddition. COMPLETE CAUSAL SEQUENCE REPEATED OBJECT ATTENTION→ATTACHMENT→DESIRE→ANGER WHEN OBSTACLE→DELUSION→MEMORY CONFUSION Meaning versus MEMORY LOSS Explanation→UNDERSTANDING RUIN→PERSON LOST/PERISH, no clinicalreframing. DISCIPLINED OBJECTENGAGEMENT SELFCONTROL SENSES NO ATTRACTION AVERSION→TRANQUILLITY/PRASADA CLARITY CALM SERENITY/THEN ALL SUFFERING ENDS AND UNDERSTANDING SOON FIRM. UNCOLLECTED NO SETTLED UNDERSTANDING NOR SUSTAINED CONTEMPLATION/NO CONTEMPLATION NO PEACE/NO PEACE HOW HAPPINESS, dependencechain. MIND FOLLOW WANDERING SENSES CARRIES WISDOM WIND BOAT WATER simile, steeringpreservedbyrestraint. ALLSIDES CONTROL/MIGHTYARMS wisdomstable/2.54return. NIGHT ALLBEINGS WAKE SAGE versus ORDINARYWAKE SAGENIGHT, distinctselfknowledgeandsensepreoccupation. FULL UNMOVED OCEAN INCOMING WATERS→ALLDESIRES ENTERPERSON PEACE versus DESIREFULFILMENTSEEKER NOPEACE. ALLDESIRES ABANDON/NO CRAVING/POSSESSIVENESS EGOCLAIM FREE→PEACE, ownershipclaimnotonlydesireacquire. BRAHMAN GROUNDEDSTATE/PARTHA/ATTAIN NOLONGERDELUDED/REMAIN EVENDEATH→BRAHMAN LIBERATION, finalconditionnotweakened.",
+    "All3 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterII PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated Persian notTelangreproduction. SHANKARA RAMANUJA originalSanskrit2.12 PLURAL LANGUAGE DIFFERENT SELF INTERPRETATIONS, researchprojectgrammar ONLY CHECK SPECIFIC SANSKRITFORMS. All4 URLs, citation markers/numeric facts including Persian۷۲/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "excerpt: 'معنای اصیل و توضیح زمینه‌ایِ مفصلِ همهٔ ۷۲ بیت در فصل دوم گیتا.'",
+      "after": "excerpt: 'معنا و توضیح زمینه‌ایِ مفصلِ همهٔ ۷۲ بیت در فصل دوم گیتا، ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.'",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتهٔ اصیل بر پایهٔ سانسکریتِ نمایش‌داده‌شده‌اند، نه بازتولید ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولید ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "که آنان را شایستهٔ تکریم می‌داند",
+      "after": "که آنان را شایستهٔ پرستش می‌داند",
+      "occurrences": 1
+    },
+    {
+      "before": "به روشنی به من بگو",
+      "after": "قاطعانه به من بگو",
+      "occurrences": 1
+    },
+    {
+      "before": "به روشنی بگوید",
+      "after": "قاطعانه بگوید",
+      "occurrences": 1
+    },
+    {
+      "before": "در حالی که سخنانی خردمندانه به نظر می‌رسند بر زبان می‌آورد",
+      "after": "در حالی که سخنانی را بر زبان می‌آورد که خردمندانه به نظر می‌رسند",
+      "occurrences": 1
+    },
+    {
+      "before": "ای نسل بهاراتا",
+      "after": "ای از تبار بهاراتا",
+      "occurrences": 5
+    },
+    {
+      "before": "ای نسل کورو",
+      "after": "ای از تبار کورو",
+      "occurrences": 1
+    },
+    {
+      "before": "شکیبایی و همسانی",
+      "after": "شکیبایی و تعادلِ خاطر",
+      "occurrences": 1
+    },
+    {
+      "before": "کسی که می‌پندارد کشته می‌شود",
+      "after": "کسی که می‌پندارد خویشتن کشته می‌شود",
+      "occurrences": 2
+    },
+    {
+      "before": "پس از آنکه هستی یافت، دیگر از هستی نمی‌افتد.",
+      "after": "پس از آنکه وجود داشته است، دیگر از هستی نمی‌افتد.",
+      "occurrences": 1
+    },
+    {
+      "before": "که ناخواسته به سراغشان می‌آید",
+      "after": "که بی‌آنکه در پی‌اش باشند به سراغشان می‌آید",
+      "occurrences": 1
+    },
+    {
+      "before": "اینک خوارت خواهند شمرد",
+      "after": "تو را کم‌ارج خواهند شمرد",
+      "occurrences": 1
+    },
+    {
+      "before": "جنگیدن با این همسانی",
+      "after": "جنگیدن با این تعادل خاطر",
+      "occurrences": 1
+    },
+    {
+      "before": "همسانی در عمل",
+      "after": "تعادل خاطر در عمل",
+      "occurrences": 1
+    },
+    {
+      "before": "یک هدفِ قرارگرفته",
+      "after": "یک هدفِ ثابت",
+      "occurrences": 1
+    },
+    {
+      "before": "سخنان گل‌واژه‌ای می‌گویند",
+      "after": "سخنان آراسته می‌گویند",
+      "occurrences": 1
+    },
+    {
+      "before": "این همسانی یوگا نامیده می‌شود",
+      "after": "این یکسان‌نگری یوگا نامیده می‌شود",
+      "occurrences": 1
+    },
+    {
+      "before": "همان همسانی باید نگاه داشته شود",
+      "after": "همان یکسان‌نگری باید نگاه داشته شود",
+      "occurrences": 1
+    },
+    {
+      "before": "فهمِ همسانِ تعریف‌شده",
+      "after": "فهمِ یکسان‌نگرِ تعریف‌شده",
+      "occurrences": 1
+    },
+    {
+      "before": "جهت‌گیریِ قرارگرفته",
+      "after": "جهت‌گیریِ استوار",
+      "occurrences": 1
+    },
+    {
+      "before": "خردِ قرارگرفته",
+      "after": "خردِ استوار",
+      "occurrences": 1
+    },
+    {
+      "before": "خرد قرارگرفته",
+      "after": "خرد استوار",
+      "occurrences": 1
+    },
+    {
+      "before": "همسانیِ 2.56",
+      "after": "یکسان‌نگریِ 2.56",
+      "occurrences": 1
+    },
+    {
+      "before": "فهمِ قرارگرفته‌ای",
+      "after": "فهمِ استواری",
+      "occurrences": 1
+    },
+    {
+      "before": "از مالکیت‌جویی و ادعای خودمحورانه آزاد است",
+      "after": "از احساس تملک و ادعای خودمحورانه آزاد است",
+      "occurrences": 1
+    },
+    {
+      "before": "و بی‌تمنا، بی‌مالکیت‌خواهی و بی‌خودبینی حرکت می‌کند",
+      "after": "و بدون تمنا، احساس تملک یا خودبینی حرکت می‌کند",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter2."
+}

@@ -1,0 +1,69 @@
+{
+  "language": "de",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "18f1a24fb9d44ee49f87871d5a88b884fc70339326e42bceb7e2b18d31131859",
+  "reviewedAtSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly uses English and remains unchanged. In12.4 ALONE qualifies KRISHNA as DESTINATION, not the unmanifest worshippers as solepeople; in12.14 DISCIPLINED IN YOGA rather than merely practised; in12.16 FREE FROM DISTRESS rather than only unshaken. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain all20/DEVOTION/DIFFERENT PRACTICE CAPACITIES/DEVOTED CONDUCT, Arjuna COMPARISON KRISHNA DEVOTEES versus IMPERISHABLE UNMANIFEST WORSHIPPERS MOST ACCOMPLISHED YOGA, KRISHNA judgement/greaterdifficultyUNMANIFEST, SUCCESSIVE concentration/repeatedpractice/dedicatedaction/fruitrelinquishment, then DEARDEVOTEES QUALITIES. No flattening ranking or collapsingdifferenttraditionalinterpretations.",
+    "12.1–12.5 retain CONSTANT JOIN HIM WORSHIP versus IMPERISHABLE UNMANIFEST REALITY, question followsCh11command, differentobjectidentitiesnot assumedidentical. HIS JUDGEMENT MIND HIM/CONTINUALAPPLICATION/HIGHEST TRUST Meaning versus FAITH Explanation/MOST FULLY JOINED, definitefirstplace. UNMANIFEST EIGHT attributes IMPERISHABLE INDESCRIBABLE UNMANIFEST ALLPERVADING INCONCEIVABLE UNCHANGING UNMOVING CONSTANT, SHANKARA UNMANIFEST BRAHMAN versus RAMANUJA SELF DISTINCT MATTER, explicit[3]. Continuation RESTRAIN ALLSENSES/EVEN UNDERSTANDING EVERYWHERE/DELIGHT ALLBEINGS WELFARE→THEY TOO REACH HIM ALONE, ALONE destinationnotrestrictiononpeople. GREATER DIFFICULTY MINDS ATTACHED UNMANIFEST/BODIED PEOPLE DIFFICULT GOAL, hardshipstatedtwice and comparison12.2 retained.",
+    "12.6–12.12 retain RELINQUISH ALL ACTIONS INTO HIM/HIM HIGHEST AIM/MEDITATE HIM/WORSHIP UNDIVIDED YOGA ANANYA NOOTHER AIM→MINDS HIM/HE SOON DELIVER OCEAN MORTAL DEATHBOUND EXISTENCE/PARTHA, literalcyclebirthdeath. PLACE MIND HIM ALONE/UNDERSTANDING HIM→THEREAFTER DWELL HIM ALONE NO DOUBT. IF CANNOT STEADY ATTENTION/DHANANJAYA→ABHYASA REPEATED PRACTICE; IF EVEN THAT UNABLE→WORK HIM HIGHEST CONCERN/ACTION HIMSAKE→FULFILMENT; IF EVEN THIS UNABLE→REFUGE HIS YOGA/SELF GOVERN/ALL ACTION FRUITS ABANDON, alternatives conditionedoncapacitynotdiscardinginstructions. KNOWLEDGE ABOVE PRACTICE/MEDITATION ABOVE KNOWLEDGE/FRUITRELINQUISH ABOVE MEDITATION/PEACE IMMEDIATE AFTER RELINQUISH. SHANKARA PRAISE FRUITRENUNCIATION FOR PERSON UNABLE PRIOR DISCIPLINES versus RAMANUJA DETACHED ACTION PREPARES NOTYETMASTERED KNOWLEDGE+MEDITATION, actualRANKING AND differingsequenceexplanations BOTH KEPT[3].",
+    "12.13–12.17 retain NO BEING HATE/FRIENDLY COMPASSIONATE/NO POSSESSIVENESS EGOISM/EQUAL SUFFERING HAPPINESS/FORGIVING, continued ALWAYS CONTENT/DISCIPLINED YOGA/SELF GOVERN/FIRM RESOLVE/MIND UNDERSTANDING OFFER HIM→DEAR, allattributesnotgenericethic alone. WORLD NOT DISTRESSED THROUGH DEVOTEE AND DEVOTEE NOT DISTRESSED WORLD, FREE ELATION/RESENTMENT Meaning versus INTOLERANCE Explanation/FEAR/AGITATION, bidirectionaldisturbance preserved. NO DEMANDS Meaning versus EXPECTATION Explanation/PURE/CAPABLE/IMPARTIAL/UNTROUBLED/ALL UNDERTAKINGS RENOUNCED→DEAR, undertakingsnotsoftened toonlyselfishones. NEITHER EXULT NOR HATE/GRIEVE NOR LONG/RELINQUISH GOOD AND BAD/DEVOTED→DEAR, goodandbad bothnotrewrittenasbadonly.",
+    "12.18–12.20 retain EQUAL ENEMY FRIEND/HONOUR DISHONOUR/COLD HEAT/HAPPINESS SUFFERING/NO ATTACHMENT, continuation EQUAL BLAME PRAISE/RESTRAINED SPEECH Meaning versus SILENCE Explanation/CONTENT WHATEVER COMES/NO FIXED ABODE/STEADY UNDERSTANDING/DEVOTED→DEAR. MAUNI SILENT/ANIKETA NO FIXED DWELLING, actualasceticconditionnotmetaphoricnonattachment only. FAITHFULLY LIVE TAUGHT LIFE GIVING DHARMA Meaning/NECTARLIKE DHARMA Explanation/HIM HIGHEST AIM→EXCEEDINGLY DEAR, wholepracticalsequenceandqualitiesgatherednotneutralvirtueonly.",
+    "All3 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXII PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. SHANKARA AND RAMANUJA originalSanskrit12.1–4 CONTRASTING UNMANIFEST IDENTIFICATIONS/interpretivenote12.3, practicalcomparisonsimmediatesequence/12.12commentary, no modern researchsitetranslations reproduced. All5 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eine eigenständig verfasste Bedeutungswiedergabe und Erklärung im Kontext zu\n  allen 20 Versen über Hingabe, unterschiedliche Fähigkeiten zur Übung und die\n  Führung eines hingegebenen Lebens.",
+      "after": "  Bedeutung und Erklärung im Kontext zu allen 20 Versen über Hingabe,\n  unterschiedliche Fähigkeiten zur Übung und die Führung eines hingegebenen\n  Lebens, aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "gelangen auch sie allein zu mir",
+      "after": "gelangen auch sie zu mir allein",
+      "occurrences": 1
+    },
+    {
+      "before": "dass auch sie allein zu ihm gelangen",
+      "after": "dass auch sie zu ihm allein gelangen",
+      "occurrences": 1
+    },
+    {
+      "before": "im Yoga geübt",
+      "after": "im Yoga diszipliniert",
+      "occurrences": 2
+    },
+    {
+      "before": "unparteiisch und unerschüttert",
+      "after": "unparteiisch und frei von Bedrängnis",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter12."
+}

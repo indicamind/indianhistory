@@ -1,0 +1,87 @@
+{
+  "language": "de",
+  "chapter": 10,
+  "versePairs": 42,
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-10.md",
+  "translationSha256BeforeCorrections": "43834f64375243b6276de814f10a566f3f1d505187e56e1560fb7f331922e6a7",
+  "reviewedAtSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
+  "completeProseCompared": true,
+  "comparedVersePairs": 42,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all42 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Sources2–3; Meaning method already explicitly uses English and remains unchanged. Preserve EQUALITY rather than substitute equanimity, those who RESTRAIN rather than those practising self-discipline, LETTERS versus sounds in class of A, general GAMBLING rather than dice-only, and SCORCHER rather than torturer epithet. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/full introduction retain all42/DIVINE MANIFESTATIONS/RECOGNITION, KRISHNA GREATNESS/UNDERSTANDING GIFT DEVOTEES/ARJUNA asksFORMS, GODS/SAGES/ANIMALS/RULERS/NATURE/WORDS/HUMAN QUALITIES and explicit KINGSHIP/PUNISHMENT/GAMBLING, ALLWORLD SUPPORTED SINGLE PORTION SELF. No moral filtering of catalogue or new English rewrite.",
+    "10.1–10.6 retain HEAR AGAIN HIGHEST WORD/MIGHTYARMS/LISTEN DELIGHT/SEEK LISTENER WELFARE, knowledge-devotion mutual. GODHOSTS+GREAT SAGES NOT KNOW HISORIGIN because HE THEIR ORIGIN IN EVERYWAY. MORTALS KNOW UNBORN/BEGINNINGLESS/GREAT WORLD LORD→FREE DELUSION/ALL WRONGDOING, sins binding. FULL conditions13 in10.4: UNDERSTANDING/KNOWLEDGE/NONDELUSION/PATIENCE/TRUTH/SENSECONTROL/MINDCALM/PLEASURE/PAIN/BECOMING/PASSING/FEAR/FEARLESSNESS, Explanation birth/death specificity retained;10.5 NONHARM/EQUALITY/CONTENTMENT/AUSTERITY/GIVING/HONOUR/DISHONOUR ALL FROM HIM ALONE, BOTH VIRTUES AND OPPOSED EXPERIENCES. SEVEN GREAT SAGES/FOUR ANCIENT ONES/MANUS/WORLD DESCENDANTS/HIS MIND-BORN ENDOWED HISBEING, traditionalFOUR mayattachMANUS OR separatePRIMORDIAL SAGES[3], no forcedsingle grouping.",
+    "10.7–10.11 retain KNOW VIBHUTI AND YOGA TRUE→UNWAVERING JOINING/NO DOUBT, VIBHUTI MANIFESTATIONS/YOGA POWER OR SOVEREIGN ACTIVITY. HIM ORIGIN EVERYTHING/ALL PROCEEDS HIM→WISE DEVOTED WORSHIP, BHAVA affectivedisposition. MIND HIM/LIFE HIM/MUTUAL ENLIGHTENING/CONTINUAL TALK HIM→CONTENT+DELIGHT, sharedteachingnotprivateknowledgeonly. CONTINUALLY DEDICATED LOVE WORSHIP→HE GIVES BUDDHI YOGA TO ATTAIN HIM, practiceanddivineinitiative together. HIS COMPASSION/DWELL THEIR OWNBEING/DESTROY IGNORANCE DARKNESS SHINING KNOWLEDGE LAMP, innerpersonillumination/worldsource givesrecognition.",
+    "10.12–10.20 retain ARJUNA SUPREME BRAHMAN/SUPREME ABODE/HIGHEST PURIFIER/ETERNAL DIVINE PERSON/PRIMORDIAL DEITY/UNBORN/ALLPERVADING; CONTINUED affirmation NARADA/ASITA/DEVALA/VYASA alltestimony plusKRISHNA HIMSELF, trustnotendquestion. ALL HISWORDS TRUE/KESHAVA/GODS+DANAVAS NOT KNOW MANIFESTATION/LORD, outsideinferenceinsufficient. HE ALONE KNOWS SELF THROUGH SELF, HIGHEST PERSON/BEINGS SOURCE+LORD/GODS GOD/WORLD LORD, preparesdivineSELF REVELATION Ch11. FULL DESCRIBE MANIFESTATIONS PERVADE+REMAIN ALLWORLDS, requestFULL versusFINITE LIST selection. HOW KNOW CONTINUAL CONTEMPLATE/WHICH STATES OR FORMS/YOGIN LORD, AGAIN DETAIL YOGA+MANIFESTATION/JANARDANA/NO SATIATION NECTARWORDS. AGREES CHIEF EXAMPLES/BEST KURUS/NO END EXTENT. SELF HEARTS ALLBEINGS/GUDAKESHA/BEGINNING MIDDLE END, universalinward source beforeparticularcatalogue.",
+    "10.21–10.27 retain allclass-identification pairs: ADITYAS VISHNU/LIGHTS SUN/MARUTS MARICHI/NAKSHATRAS MOON, nakshatra STARS OR LUNAR MANSIONS both. VEDAS SAMA/GODS VASAVA INDRA/SENSES MIND/LIVING BEINGS CONSCIOUSNESS. RUDRAS SHANKARA SHIVA/YAKSHAS+RAKSHASAS KUBERA wealthlord/VASUS FIRE/PEAKED MOUNTAINS MERU. HOUSEHOLD PRIESTS CHIEF BRIHASPATI/PARTHA/COMMANDERS SKANDA/WATERS OCEAN. GREAT SAGES BHRIGU/UTTERANCES OM SINGLE SYLLABLE/SACRIFICES JAPA RECITATION/IMMOVABLE HIMALAYA. ALLTREES ASHVATTHA PIPAL/DIVINESAGES NARADA/GANDHARVAS CHITRARATHA/PERFECTED KAPILA, Chapter15tree context distinct. HORSES UCCHAIHSHRAVAS NECTAR IMMORTALITY birth/GODS+ASURAS OCEAN CHURNING, LORDLY ELEPHANTS AIRAVATA sameaccount/HUMANS KING HIGHEST POLITICAL RANK, notmodernised.",
+    "10.28–10.32 retain WEAPONS THUNDERBOLT/COWS WISHFULFILLING COW/KANDARPA GENERATIVE DESIRE/SERPENTS VASUKI, qualifieddesire7.11 reference. NAGAS ANANTA/WATER BEINGS VARUNA/ANCESTORS ARYAMAN/RESTRAINERS YAMA, judicialrestraining notmere personalabstinence, serpentcontinuity10.28. DAITYAS PRAHLADA/TIME RECKONERS/ANIMALS LION/BIRDS VINATA SON GARUDA, devoteeinDAITYA lineage. PURIFIERS WIND/WEAPONBEARERS RAMA/WATER CREATURES MAKARA/STREAMS JAHNAVI GANGA, MAKARA identificationVARIES traditionalaccounts, JAHNU association notmadea definitive zoological claim. CREATIONS BEGINNING END MIDDLE/ARJUNA/KNOWLEDGEFIELDS SELFKNOWLEDGE ADHYATMA VIDYA/DEBATERS REASONED DISCUSSION VADA AIM TRUE, dialoguerecognisednot mere verbal victory.",
+    "10.33–10.38 retain LETTERS A SOUND/COMPOUNDS DVANDVA COORDINATE paired-groupedstanding/INEXHAUSTIBLE TIME/ALLFACING SUSTAINER, languageandcosmiccontinuation. DEATH ALLTAKING/ARISING NOTYETBORN/FEMININE POWERS FAME PROSPERITY SPEECH MEMORY INTELLIGENCE STEADFASTNESS FORGIVENESS, sevenallnamed/femininenamesdivinepersonifications. SAMA CHANTS BRIHAT SAMAN/METRES GAYATRI/MONTHS MARGASHIRSHA/SEASONS FLOWERBEARING SPRING. DECEIVERS GAMBLING explicitlynamedwithoutapology, BRILLIANCE BRILLIANT/VICTORY/RESOLVE/SATTVA GOODNESS OR STRENGTH Meaning plusVIGOUR Explanation. VRISHNIS VASUDEVA KRISHNA/PANDAVAS DHANANJAYA ARJUNA/SAGES VYASA/INSPIRED POETS USHANAS, speaker+addressee bothincluded. DISCIPLINERS ROD AUTHORITY DANDA PUNISHMENT/RESTRAINT GOVERNANCE/VICTORY SEEKERS SOUND POLICY/SECRETS SILENCE/KNOWERS KNOWLEDGE, coerciveauthoritystrategynotexpunged.",
+    "10.39–10.42 retain WHATEVER ALLBEINGS SEED HE/ARJUNA/NO MOVING OR UNMOVING BEING WITHOUT HIM, beyondallselectedexamples. MANIFESTATIONS NO END/FOE SCORCHER/ONLY INDICATION notexhaustive despiteArjunaFULL request,10.19 qualificationrepeated. DISTINCTIVE SPLENDOUR BEAUTY FORCE Meaning versus SPLENDOUR PROSPERITY VIGOROUS POWER Explanation distinctionretained, FROM PORTION HIS RADIANCE/AMSHA, realdifferences capacitiesnoterased/noexampleexhaustsHim. WHATNEED ALLDETAIL/ARJUNA/HOLD WHOLEWORLD SINGLE PORTION SELF/HE REMAINS, comprehensivepower exceedslist/nextCh11visionrequest.",
+    "All3 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterX PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. SHANKARA AND VISHVANATHA originalSanskrit10.6 differing FOUR ANCIENT ONES/MANUS groupings, originalENGLISH prose GermantranslationnotfreshGermanresearchclaim. All4 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eigenständige Bedeutungen und kontextbezogene Erklärungen zu allen 42 Versen\n  über göttliche Erscheinungsformen und die Praxis des Erkennens.",
+      "after": "  Bedeutungen und kontextbezogene Erklärungen zu allen 42 Versen über göttliche\n  Erscheinungsformen und die Praxis des Erkennens, aus den eigens verfassten\n  englischen Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit, keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ihre klassischen Lesarten werden in der Erklärung vermerkt; die deutsche Prosa ist eigenständig verfasst.",
+      "after": "Ihre klassischen Lesarten werden in der Erklärung vermerkt; die eigenständig verfasste englische Prosa ist hier ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Nichtverletzen, Gleichmut, Zufriedenheit",
+      "after": "Nichtverletzen, Gleichheit, Zufriedenheit",
+      "occurrences": 2
+    },
+    {
+      "before": "die Zucht üben",
+      "after": "die Einhalt gebieten",
+      "occurrences": 2
+    },
+    {
+      "before": "die Macht der Zurückhaltung",
+      "after": "die Macht der Zügelung",
+      "occurrences": 1
+    },
+    {
+      "before": "Unter den Lauten bin ich der Laut A",
+      "after": "Unter den Buchstaben bin ich der Laut A",
+      "occurrences": 1
+    },
+    {
+      "before": "Würfelspiel",
+      "after": "Glücksspiel",
+      "occurrences": 3
+    },
+    {
+      "before": "Quäler der Feinde",
+      "after": "Versenger der Feinde",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter10."
+}

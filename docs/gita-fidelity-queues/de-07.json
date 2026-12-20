@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all30 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Source2. Preserve ATTACHED TO KRISHNA rather than merely directed attention, fully DIFFERENTIATED understanding, CLUSTERS OF GEMS rather than tufts, reciprocal DEARNESS rather than monetary preciousness, and DISLIKED rather than rejected objects. Clarify seekers KNOW KRISHNA: the gunas do not obscure Krishna's own self-knowledge. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata, introduction, all30 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Source2. Preserve ATTACHED TO KRISHNA rather than merely directed attention, fully DIFFERENTIATED understanding, CLUSTERS OF GEMS rather than tufts, reciprocal DEARNESS rather than monetary preciousness, and DISLIKED rather than rejected objects. Clarify seekers KNOW KRISHNA: the gunas do not obscure Krishna's own self-knowledge. Corrections applied; source committed and current website verification passed.",
     "Metadata/introduction retain all30, knowledge/nature/devotion, LOWER/HIGHER natures both HIS, SOURCE/SUPPORT WORLD, GUNAS/MAYA obscure seekers knowledge OF HIM, REFUSERS/SEEKERS/OTHER GODS, BRAHMAN/ACTION/KNOW HIM AT DEATH. No unapproved English rewrite, fresh German composition claim or erasure of personal devotion.",
     "7.1–7.7 retain MIND ATTACHED HIM/YOGA/REFUGE HIM/HEAR KNOW FULLY WITHOUT DOUBT/PARTHA, allconditions rather than attention alone. JNANA AND VIJNANA REALISED OR FULLY DISCRIMINATED understanding, COMPLETE TEACHING/NOTHING FURTHER HERE TO KNOW. THOUSANDS/PERHAPS twice, striving/perfection distinct from knowing Him truth, notfixed statistics. EIGHT LOWER NATURE constituents EARTH/WATER/FIRE/AIR/SPACE/MIND/UNDERSTANDING/I-SENSE; physical, mental and ego nature all HIS. OTHER HIGHER LIVING PRINCIPLE/JIVA-BHUTA sustainsWORLD, living selves union with constituents yieldsbeings, BOTH natures HIS. ALLBEINGS originateTHESE TWO, HE WHOLEWORLD ORIGIN AND DISSOLUTION/PRABHAVA PRALAYA cosmic scale, shareddependence despite particularforms. NONE HIGHER HIM/DHANANJAYA, MULTIPLE GEMS CLUSTERS strung thread/necklace internal support, IMMANENCE AND SUPREMACY retained without dissolvingmultiplicity.",
     "7.8–7.14 retain TASTE WATER/KUNTI son/MOON SUN RADIANCE/OM ALL VEDAS/SOUND SPACE/HUMAN VIGOUR PEOPLE; explanation PAURUSHA HUMAN OR MANLY, elemental/celestial/Vedic/human capacities. PURE EARTH FRAGRANCE/FIRE BRILLIANCE heat+splendour/LIFE ALLBEINGS/AUSTERITY TAPAS, distinctcharacteristicpowers. ETERNAL SEED ALLBEINGS/PARTHA, eternalSOURCE versusperishingbeings, INTELLIGENCE INTELLIGENT/SPLENDOUR SPLENDID. STRENGTH FREE DESIRE ATTACHMENT versus DESIRE NOT CONFLICT DHARMA/BEST BHARATAS, scope qualifier preserved rather than denyingall desire. SATTVA/RAJAS/TAMAS conditions FROM HIM ALONE, ASYMMETRY NOT HE IN THEM BUT THEY IN HIM, dependence not exhaustive identity, presence+transcendence. WHOLEWORLD DELUDED THREE CONDITIONS/NOT KNOW HIM BEYOND AND IMPERISHABLE. HIS DIVINE MAYA GUNA-MADE DIFFICULT CROSS, HIM ALONE REFUGE crosses; possessive HIS and ALONE both kept.",
@@ -92,8 +92,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "f69df02cbeede2a6e1fdfc2a267249bc326711b37fc479801e569ba3a15034a1",
-  "correctionsAppliedAtCommitBaseline": "faf1461083372ea28093099346835d6dec8782b6"
+  "correctionsAppliedAtCommitBaseline": "faf1461083372ea28093099346835d6dec8782b6",
+  "verifiedSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
+  "commentarySourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83"
 }

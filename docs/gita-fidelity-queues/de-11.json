@@ -1,0 +1,82 @@
+{
+  "language": "de",
+  "chapter": 11,
+  "versePairs": 55,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-11.md",
+  "translationSha256BeforeCorrections": "1c0a6ab0bafa15bad027e9943873ee99fbca2012ad67a6ccc38c4d56c7ee44a2",
+  "reviewedAtSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
+  "completeProseCompared": true,
+  "comparedVersePairs": 55,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all55 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all55 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in Explanation-method and Source2; Meaning method already explicitly names English and descriptive excerpt remains unchanged. Preserve ASTONISHMENT rather than premature dismay, HEADS CRUSHED TO PIECES in Explanation as in Meaning, bow mastery WITH EITHER HAND rather than both simultaneously, explicit ALREADY SLAIN, ENTRY INTO KRISHNA rather than physically walking into a building, SCORCHER OF FOES and idiomatic highest-goal statement. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/full introduction retain UNIVERSALFORM, divineSPLENDOUR/WARRIORS DESTRUCTION/TIME/gentlerreturn, DIVINE EYE GIFT, GODS/WORLDS/WARRIORS DEVOURING MOUTHS, KRISHNA TIME DESTROYER and commandARJUNA RISE KILL ALREADY SLAIN, praise/FORGIVENESS/GENTLERFORM/UNDIVIDED DEVOTION conclusion. No apologetic allegorisation of killing or softened battlefieldaccount.",
+    "11.1–11.8 retain ARJUNA SUPREME INWARD SECRET SELFTEACHING/KRISHNA KINDNESS→HIS DELUSION GONE, ADHYATMA SELFDEEPESTREALITY; heard ARISE/PASS BEINGS andIMPERISHABLE GREATNESS/LOTUSEYED/Ch7–10preparation. AFFIRM HIS SELFDECLARATION but WISH SEE SOVEREIGN FORM/HIGHEST PERSON/AISHVARA LORDSHIP, IF KRISHNA JUDGES HIM ABLE/MASTER YOGA SHOW IMPERISHABLE SELF, graceandcapacity. LORD SHOW HUNDREDS THOUSANDS DIVINE COLOURS SHAPES/PARTHA, ADITYAS VASUS RUDRAS TWO ASHVINS MARUTS/NEVERSEENWONDERS/BHARATA. TODAY HERE HISBODY ALL MOVING UNMOVING WORLD ONEPLACE andWHATEVER ELSE ARJUNA WISH/GUDAKESHA, notdispersed successiveglimpses. OWN EYE INSUFFICIENT/HE GIVES DIVINE EYE→BEHOLD SOVEREIGN YOGA, bothformandfaculty HISGIFT.",
+    "11.9–11.14 retain SANJAYA ADDRESS KING DHRITARASHTRA/HARI KRISHNA GREAT YOGA MASTER SHOW PARTHA SUPREME SOVEREIGN FORM. MANY MOUTHS/EYES/ASTONISHING SIGHTS/DIVINE ORNAMENTS/RAISED DIVINE WEAPONS, weaponsanticipatefrighteningaspect. DIVINE GARLANDS/GARMENTS/PERFUME ANOINTMENT/WHOLLY WONDROUS/RADIANT/INFINITE/EVERY DIRECTION, sensoryrichnessnotboundedportrait. IF THOUSAND SUNS SIMULTANEOUS SKY MIGHT RESEMBLE radiance conditionalcomparison preserved. GOD OF GODS BODY WHOLEWORLD MANYDIVISIONS ONEPLACE/PANDAVA, multiplicitynotobliterated. DHANANJAYA ASTONISHED HAIR END/BOW HEAD/JOIN HANDS/SPEAK, physicalastonishmentandREVERENCE not yet distress insertedatthisstage.",
+    "11.15–11.22 retain ALLGODS/VARIOUS BEINGHOSTS/BRAHMA LOTUS/SAGES/DIVINE SERPENTS HISBODY, beyondbattlefield. COUNTLESS ARMS BELLIES MOUTHS EYES/INFINITE ALLSIDES/NO END MIDDLE BEGINNING/LORD UNIVERSE VISHVARUPA, failurelocatelimits. CROWN MACE DISCUS/RADIANCEMASS/FIRE SUN/DIFFICULT LOOK/IMMEASURABLE, familiarattributes withinunboundedform. IMPERISHABLE SUPREME KNOWABLE/HIGHEST UNIVERSE RESTINGPLACE/GUARDIAN ETERNAL DHARMA/ETERNAL PERSON, Arjuna's understandingexplicit. NO BEGIN MIDDLE END/INFINITEPOWER/INNUMERABLE ARMS/MOON SUN EYES/FIREFACE/HEAT WHOLEWORLD. HE ALONE SPACE HEAVEN EARTH ALLDIRECTIONS/THREE WORLDS TREMBLE/WONDROUS TERRIBLE/GREATSELF. GODHOSTS ENTER/SOME AFRAID PRAISE HANDSJOIN/GREATSAGES SIDDHAS SVASTI WELLBEING HYMNS, cosmicfearnotArjunaalone. RUDRAS ADITYAS VASUS SADHYAS VISHVEDEVAS TWOASHVINS MARUTS HEATDRINKING ANCESTORS/GANDHARVAS YAKSHAS ASURAS PERFECTED ALL ASTONISHED, USHMAPAH ancestralofferingrecipients intact.",
+    "11.23–11.31 retain MANY MOUTHS EYES ARMS THIGHS FEET BELLIES/TERRIBLE FANGS/WORLDS AND ARJUNA TREMBLE/MIGHTYARMS. SKYTOUCHING MANYCOLOUR FLAME/GAPING MOUTHS/ENORMOUS SHINING EYES→INNERSELF SHAKEN/NO STEADINESS PEACE/VISHNU. FANGMOUTHS ENDTIME FIRES/LOSE DIRECTIONS NO REFUGE→GRACE LORDGODS UNIVERSEDWELLING, comfortinggracefromsamefrighteningLord. ALL DHRITARASHTRA SONS/KINGHOSTS/BHISHMA/DRONA/CHARIOTEERSON KARNA/OWN SIDE CHIEFWARRIORS→RUSH FANGMOUTHS/SOME CAUGHT TEETH HEADS CRUSHED TO PIECES, explicit BOTH SIDES and namedpersons. RIVERS OCEAN ALONE HEROES ENTER BLAZINGMOUTHS, THEN MOTHS HURRY FLAME DESTRUCTION repeatedIN BOTH SIMILE AND APPLICATION. ALLWORLDS DEVOURED/LICK EVERY SIDE/RADIANCES FILL SCORCH WHOLEUNIVERSE/VISHNU. WHO TERRIBLEFORM?/HOMAGE HIGHEST GOD/GRACE/PRIMAL KNOW/DO NOT UNDERSTAND UNDERTAKING, admittingincomprehensionwithinreverence.",
+    "11.32–11.40 retain LORD TIME KALA GROWN MIGHTY/DESTROYER WORLDS/HERE END WORLDS/EVEN WITHOUT ARJUNA ALL OPPOSINGWARRIORS CEASE, not speculativepossibility. THEREFORE RISE/RENOWN/DEFEAT ENEMIES/ENJOY FLOURISHINGKINGDOM/ALREADY SLAIN HIM/MERELY INSTRUMENT SAVYASACHIN EITHERHAND BOWSKILL. STRIKE DRONA BHISHMA JAYADRATHA KARNA OTHER HEROES ALREADY SLAIN/DO NOT TREMBLE/FIGHT WILL CONQUER, teacherandvenerableelder named/no euphemisticomission. SANJAYA CROWNED ARJUNA TREMBLES HANDSJOIN REPEATEDBOW FALTERVOICE FEAR, explanationnotremovefear. WORLD DELIGHTPRAISE DEVOTED/RAKSHASAS TERRIFIED FLEE EVERYDIRECTION/PERFECTEDHOST BOW fitting/HRISHIKESHA SENSELORD. WHY NOT BOW/GREATSELF/GREATER BRAHMA/FIRST CREATOR/INFINITE GODSLORD UNIVERSEDWELLING/IMPERISHABLE SAT ASAT AND BEYOND. PRIMAL GOD ANCIENT PERSON/HIGHEST REST/KNOWER+KNOWABLE/SUPREMEABODE/INFINITEFORM PERVADESALL. VAYU YAMA AGNI VARUNA MOON PRAJAPATI GREATGRANDFATHER/HOMAGE THOUSAND REPEATED. FRONT BEHIND ALLSIDES/ALL/INFINITESTRENGTH IMMEASURABLE MIGHT/PERVADESALL THEREFORE ALL, continuingfearnotalreadyresolved.",
+    "11.41–11.48 retain FRIEND ASSUMPTION RASH KRISHNA YADAVA FRIEND addresses/UNAWARE GREATNESS/CARELESSNESS OR AFFECTION, notdenyingaffection. DISRESPECT JEST PLAY REST SIT EAT/ALONE OR BEFOREOTHERS/UNFAILING IMMEASURABLE→FORGIVE ALL. WORLD FATHER MOVING UNMOVING/GREATEST VENERABLE TEACHER/NONE EQUAL SO NONE GREATER THREEWORLDS/INCOMPARABLE POWER. BODY PROSTRATE GRACE WORSHIPFUL LORD/THREE BEARWITH comparisons FATHER SON/FRIEND FRIEND/BELOVED BELOVED, familiarityconfession11.41–42. BOTH DELIGHT UNPRECEDENTED AND FEAR SHAKEN, REQUEST EARLIERFORM GRACE GODSLORD UNIVERSEDWELLING. CROWN MACE DISCUS/THAT SAME FOURARM FORM/THOUSANDARM UNIVERSAL ADDRESS, notconfusingcounts. HISFAVOUR OWN YOGA SUPREME RADIANT UNIVERSAL INFINITE PRIMAL/NONE ELSE BEFORE ARJUNA. NOT VEDASTUDY SACRIFICE GIFTS RITES SEVERE AUSTERITIES ANYOTHER HUMANWORLD THISFORM/HERO KURUS, specificityandexclusivevision retained.",
+    "11.49–11.55 retain NOT DISTRESS BEWILDER TERRIBLEFORM/FREE FEAR GLAD HEART BEHOLD SAMEFORM AGAIN, samePERSON destructionandapproachability. SANJAYA VASUDEVA OWNFORM AGAIN/GENTLE APPEARANCE/GREATSELF COMFORT FRIGHTENED ARJUNA, fearpersistsuntilcomfort. ARJUNA GENTLE HUMANFORM/JANARDANA COMPOSURE RESTORED/NORMALSTATE, sequenceAFTER FOURARMS requestandgentleownform noteditoriallyreconciledtoonefixedvisual. THISFORM VERY DIFFICULT EVEN GODS CONTINUAL LONG, sequencecontextpreserved. NEITHER VEDAS AUSTERITY GIFTS SACRIFICE ENABLE HISSEEN SIGHT/11.48repeat. BUT UNDIVIDED DEVOTION ARJUNA/SCORCHER FOES→KNOWN/SEEN TRUTH/ENTERED, ENTRY INTO HIM distinctfromexternalbuildingentry/allTHREE promises. FIVE CONDITIONS ACT HIM/HIM HIGHEST END/DEVOTEE/NO ATTACHMENT/NO HOSTILITY ANYBEING→COME HIM/PANDAVA, serviceexclusiveaimnonattachmentnonenmity alltogether intact.",
+    "All2 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXI PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. All3 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "körperlichen Zeichen der Bestürzung und Ehrfurcht",
+      "after": "körperlichen Zeichen des Staunens und der Ehrfurcht",
+      "occurrences": 1
+    },
+    {
+      "before": "mit zermalmten Köpfen",
+      "after": "mit in Stücke zermalmten Köpfen",
+      "occurrences": 1
+    },
+    {
+      "before": "den Bogen mit beiden Händen zu führen",
+      "after": "den Bogen mit jeder der beiden Hände zu führen",
+      "occurrences": 1
+    },
+    {
+      "before": "denen ich bereits den Tod gegeben habe",
+      "after": "die ich bereits erschlagen habe",
+      "occurrences": 1
+    },
+    {
+      "before": "dass er ihnen bereits den Tod gegeben hat",
+      "after": "dass er sie bereits erschlagen hat",
+      "occurrences": 1
+    },
+    {
+      "before": "Doch durch ungeteilte Hingabe, Arjuna, kann ich auf diese Weise erkannt, wahrhaft gesehen und betreten werden, Feindebezwinger.",
+      "after": "Doch durch ungeteilte Hingabe, Arjuna, ist es möglich, mich auf diese Weise zu erkennen, wahrhaft zu sehen und in mich einzugehen, Versenger der Feinde.",
+      "occurrences": 1
+    },
+    {
+      "before": "mich als höchstes Ziel hält",
+      "after": "mich zum höchsten Ziel nimmt",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter11."
+}

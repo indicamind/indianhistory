@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata/introduction, all29 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit in excerpt, BOTH Meaning/Explanation methods and Source2, clarify that Krishna EXPRESSES A PREFERENCE TO ARJUNA rather than giving Arjuna preferential treatment, preserve SOCIAL HIERARCHY rather than only a generic social order in5.18, and use natural German wording for a discerning person. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata/introduction, all29 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit in excerpt, BOTH Meaning/Explanation methods and Source2, clarify that Krishna EXPRESSES A PREFERENCE TO ARJUNA rather than giving Arjuna preferential treatment, preserve SOCIAL HIERARCHY rather than only a generic social order in5.18, and use natural German wording for a discerning person. Corrections applied; source committed and current website verification passed.",
     "Metadata/full introduction retain RENUNCIATION WITHIN ACTION/all29verses/RENUNCIATION-EQUAL VISION-INWARD FREEDOM. BOTH praised but KARMA-YOGA SUPERIOR, renunciation/NONDOERSHIP/NO ACTION FRUITS, no sensorydelight/BRAHMAN LIBERATION, KRISHNA PERSONAL ENJOYER SACRIFICE+AUSTERITY/LORD ALLWORLDS/FRIEND ALLBEINGS. No omission of personal devotion or replacement of source hierarchy with a modern frame.",
     "5.1–5.7 retain ARJUNA BOTH RENUNCIATION AND YOGA PRAISED/DECISIVE WHICH BETTER after4KNOWLEDGE BURNS ACTION/RISEYOGA, practicalchoice not onlybothvalue. BOTH HIGHEST GOOD BUT ACTION DISCIPLINE SUPERIOR RENUNCIATION, innerfreedom difficultwithoutdiscipline and actionprepares/expressesit. Krishna’s preference communicated TO Arjuna not preference FOR Arjuna. CONTINUAL RENUNCIANT NO HATRED NOR CRAVING/FREE OPPOSITES READILY RELEASED/MIGHTYARMS, active-liferenunciation. IMMATURE SEPARATE KNOWLEDGE/ACTION, WISE NOT; FIRMLY ESTABLISHED EITHER obtainsBOTH FRUITS, requiredpractice not vagueequivalence. SAME STATE/STHANA/JOINED GOAL, not denyingdifferentpreparation. RENUNCIATION DIFFICULT WITHOUT YOGA/CONTEMPLATIVE JOINED YOGA BRAHMAN BEFORE LONG. YOGA/PURIFIED/SELF GOVERNED/SENSE MASTER/SELF=ALLBEINGS SELF/ACTING UNSTAINED, identity claim not softened.",
     "5.8–5.14 retain KNOWER I DO NOTHING while EIGHT Meaning activities SEE/HEAR/TOUCH/SMELL/EAT/WALK/SLEEP/BREATHE, Explanation SIX as actually in English not mistakenly filled fromMeaning.5.9 SPEAK/RELEASE/TAKE/EYES OPEN CLOSE Meaning, EXCRETION/GRASP Explanation, SENSES OPERATE AMONG OBJECTS, continuingbodyactivities NONAGENT SELF. ACTION IN BRAHMAN/NO ATTACHMENT/NO WRONGDOING STAIN LOTUS LEAF NOT WET, contact notcling/not ordinaryadhesion, actionstilllived. BODY/MIND/UNDERSTANDING/SENSES ALL instruments/SELF PURIFICATION notprivatefruitreward. DISCIPLINED FRUIT RELINQUISH→SETTLED PEACE versus UNDISCIPLINED DESIRE+FRUIT ATTACH→BOUND. MENTAL ALL ACTION RENUNCIATION/SELF GOVERNED EMBODIED HAPPY CITY NINE GATES, 2EYES+2EARS+2NOSTRILS+MOUTH+2LOWEROPENINGS, NEITHER ACTS NOR CAUSES ACTION. PRABHU LORD/SOVEREIGN createsNEITHER AGENCY/ACTIONS/FRUIT CONNECTION, SVABHAVA conditionednature operates, sovereignSELF distinguished, no forced added deity-identification.",
@@ -70,8 +70,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "2552f7bd9d0908f09375827acf58729142557dd59b803264dd96aca9c395abfe",
-  "correctionsAppliedAtCommitBaseline": "faf1461083372ea28093099346835d6dec8782b6"
+  "correctionsAppliedAtCommitBaseline": "faf1461083372ea28093099346835d6dec8782b6",
+  "verifiedSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
+  "commentarySourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83"
 }

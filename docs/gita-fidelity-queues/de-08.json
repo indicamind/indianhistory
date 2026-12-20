@@ -1,0 +1,91 @@
+{
+  "language": "de",
+  "chapter": 8,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-08.md",
+  "translationSha256BeforeCorrections": "d02bd26e15da64052988d02a8c9c590386009f40a542d159119fcd07fafd79cf",
+  "reviewedAtSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Source2, OUTGOING rather than emerging action, attainment OF KRISHNA rather than ambiguity about one's own self, explicit SEXUAL CELIBACY, cosmic HIERARCHY, HELPLESS/WITHOUT CONTROL, and grammatical universal statements about Brahman-knowers and undeluded yogins. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain all28, SELF/DEATH/COSMIC CYCLES/HIGHEST DESTINATION, Arjunaquestions BRAHMAN/SELF/ACTION/DIVINE/KNOW KRISHNA AT DEATH, REMEMBER HIM FINALMOMENT, actualstatesAFTER DEATH, BRAHMA DAYS/NIGHTS, RETURN REBIRTH versus IMPERISHABLE GOAL. No reduction of afterlife/cycles to psychological metaphors or revision of approved English.",
+    "8.1–8.4 retain BRAHMAN/ADHYATMA/KARMA/ADHIBHUTA/ADHIDAIVA queries/HIGHEST PERSON address, continuation Ch7, plus LORD SACRIFICE HERE BODY/HOW PRESENT/MADHUSUDANA/DISCIPLINED SELVES KNOW HIM DEPARTURE. BRAHMAN SUPREME IMPERISHABLE/OWN ESSENTIAL NATURE ADHYATMA/OUTGOING ACT produces livingbeingconditions KARMA, VISARGA sendingforth OR offering explanation productive/sacrificial significance beyond individualchoice. BEINGS DOMAIN PERISHABLE EXISTENCE/DIVINE DOMAIN PERSON/HE HIMSELF SACRIFICE LORD HERE BODY/BEST EMBODIED, interconnected changing/presiding/receiving-or-grounding sacrifice, no conflatingthree domains.",
+    "8.5–8.9 retain FINALMOMENT LEAVE BODY REMEMBER HIM ALONE→HIS STATE/NO DOUBT; MAD-BHAVA STATE OR BEING/different traditions exactrelation qualifiers remain. WHATEVER STATE REMEMBERED DEATH→THAT VERY STATE/CONTINUALLY FORMED BY IT/KUNTI son, lifetimehabit mechanism not magic arbitrarywish. REMEMBER HIM ALLTIMES AND FIGHT, MIND AND UNDERSTANDING OFFERED HIM/CERTAIN HIM attainment, inwarddedication withactualbattle retained. ABHYASA repeated YOGA MIND GOING NOWHERE ELSE/CONTEMPLATE SUPREME DIVINE PERSON→THAT PERSON/PARTHA, continuity finalculmination. ANCIENT SEER/RULER/SUBTLER SUBTLE/SUSTAINER ALL/FORM BEYOND THOUGHT/SUN RADIANCE/BEYOND DARKNESS, nextdevotionbreathconditions.",
+    "8.10–8.14 retain AT DEPARTURE UNWAVERING MIND/DEVOTION/YOGA POWER/PRANA PROPERLY BETWEEN BROWS→SUPREME DIVINE PERSON; not imported nose-tip location fromCh6. BRIEF IMPERISHABLE GOAL teaching/VEDA KNOWERS PROCLAIM/STRIVING FREE ATTACHMENT ASCETICS ENTER/BRAHMACARYA CELIBACY AND DISCIPLINED SACREDLIFE forGOAL. RESTRAIN ALL GATEWAYS/MIND HEART/PRANA HEAD/YOGIC CONCENTRATION; physicalpractice locations heartversushead/nextOM sentence retained. OM SINGLE SYLLABLE BRAHMAN/REMEMBER HIM/LEAVE BODY→HIGHEST DESTINATION, recitation anddevotion integrated. CONTINUALLY DAILY REMEMBER HIM/NO OTHER END→HIM EASY REACH/PARTHA, accessibility growsdailydevotionnotweakened to occasionalremembrance.",
+    "8.15–8.19 retain HIM REACHED/GREATSOULS SUPREME FULFILMENT/NO REBIRTH IMPERMANENT ABODE SUFFERING, cosmicextension. ALL WORLDS EVEN BRAHMA RETURN/ARJUNA/HIM REACHED NO FURTHER BIRTH/KUNTI son; BRAHMA CREATOR world/measured duration distinct BRAHMAN IMPERISHABLE, actualgradedcosmic hierarchy not neutral order. BRAHMA DAY THOUSAND YUGAS AND NIGHT ANOTHER THOUSAND, EACH YUGA COMPLETE FOUR AGE CYCLE perSHRIDHARA[3], notoneage/nightnotsame1000total. ALL MANIFEST FORMS Meaning/BEINGS Explanation FROM UNMANIFEST DAY/DISSOLVE SAME UNMANIFEST NIGHT, recurring emergencewithdrawal; thisUNMANIFEST WITHINCYCLE distinct8.20 eternal. SAME MULTITUDE REPEATEDLY arises/dissolves NIGHT/DAY HELPLESS AVASHA WITHOUT CONTROL/PARTHA, governedcosmicalternationnotchosenrebirth.",
+    "8.20–8.22 retain ANOTHER ETERNAL UNMANIFEST BEYOND firstUNMANIFEST/REMAINS WHEN ALL BEINGS PERISH, not temporaryformabsence. UNMANIFEST IMPERISHABLE/HIGHEST DESTINATION/NO RETURN/KRISHNA SUPREME ABODE; DHAMA ABODE OR DOMAIN OR LUMINOUS PRESENCE alternatives notcollapsed. SUPREME PERSON THROUGH UNDIVIDED DEVOTION/PARTHA, BEINGS WITHIN HIM AND ALLWORLD PERVADED BY HIM bothdirections, ANANYA BHAKTI NO SEPARATE HIGHEST END, metaphysicalgoal anddevotionalmeansjoined.",
+    "8.23–8.28 retain TIME OR COURSE DEPARTURE tworesults NONRETURN OR RETURN/BEST BHARATAS/KALA TIME, FIRE/SMOKE DAY/NIGHT LUNAR FORTNIGHTS SUN NORTH/SOUTH. BRIGHT FIRE/LIGHT/DAY/BRIGHT FORTNIGHT/SIX MONTHS NORTH→BRAHMAN KNOWERS BRAHMAN/NONRETURN[8.26], DARK SMOKE/NIGHT/DARK FORTNIGHT/SIX MONTHS SOUTH→YOGIN LUNARLIGHT THEN RETURN, literal destinations andrelativejudgement. BOTH ENDURING WORLD PATHS/ONE NONRETURN OTHER RETURN; KNOW TWO NO YOGIN DELUDED/PARTHA→ALLTIMES YOGA/ARJUNA, returns8.7dailypractice. KNOW THIS→BEYOND ALL MERITORIOUS FRUITS VEDAS/SACRIFICES/AUSTERITIES/GIFTS→SUPREME PRIMORDIAL STATE, notdenyingrespectedpractices canbe meritorious, goalchangesdestination notjustbenefitstore withinrecurrence.",
+    "All3 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterVIII PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. SHRIDHARA originalSanskrit8.17 YUGA COMPLETE FOURAGE CYCLE CATURYUGA. All4 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eigenständige Bedeutungen und Erklärungen zu allen 28 Versen über das Selbst,\n  den Tod, kosmische Zyklen und das höchste Ziel.",
+      "after": "  Bedeutungen und Erklärungen zu allen 28 Versen über das Selbst, den Tod,\n  kosmische Zyklen und das höchste Ziel, aus den eigens verfassten englischen\n  Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder.",
+      "after": "Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "Das hervortretende Tun, das die Daseinsbedingungen der Lebewesen hervorbringt",
+      "after": "Die nach außen gerichtete Handlung, die die Daseinsbedingungen der Lebewesen hervorbringt",
+      "occurrences": 1
+    },
+    {
+      "before": "Das verheißene Ergebnis ist das sichere Erlangen seiner selbst.",
+      "after": "Das verheißene Ergebnis ist das sichere Erlangen Krishnas.",
+      "occurrences": 1
+    },
+    {
+      "before": "brahmacarya* üben, Enthaltsamkeit und ein gezügeltes heiliges Leben.",
+      "after": "brahmacarya* üben, sexuelle Enthaltsamkeit und ein gezügeltes heiliges Leben.",
+      "occurrences": 1
+    },
+    {
+      "before": "innerhalb der kosmischen Ordnung",
+      "after": "innerhalb der kosmischen Hierarchie",
+      "occurrences": 1
+    },
+    {
+      "before": "hilflos oder ohne eigene Gewalt",
+      "after": "hilflos oder ohne eigene Kontrolle",
+      "occurrences": 1
+    },
+    {
+      "before": "Wer auf diesem Gang scheidet, der Brahman kennt, erreicht Brahman.",
+      "after": "Wer Brahman kennt und auf diesem Gang scheidet, erreicht Brahman.",
+      "occurrences": 1
+    },
+    {
+      "before": "Wer diese beiden Gänge kennt, kein solcher Yogin wird verblendet, Partha.",
+      "after": "Kein Yogin, der diese beiden Gänge kennt, ist verblendet, Partha.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter8."
+}

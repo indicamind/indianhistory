@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 17: Glaube, Disziplin und Geben'
 excerpt: >-
-  Eine eigenständige Bedeutungswiedergabe und kontextuelle Erklärung jedes
-  Verses über Glaube, Nahrung, Opfer, Askese, Geben und Om Tat Sat.
+  Bedeutung und kontextuelle Erklärung jedes Verses über Glauben, Nahrung,
+  Opfer, Askese, Geben und Om Tat Sat, aus den eigens verfassten englischen
+  Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
 tags:
@@ -15,7 +16,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna fragt nach dem Glauben jener, die ohne Beachtung der Schriftregeln verehren. Krishna beschreibt drei Arten des Glaubens und ordnet Verehrung, Nahrung, Opfer, Askese und Geben nach Sattva, Rajas und Tamas ein. Das Kapitel schließt mit Om Tat Sat und mit der Erklärung, dass Opfer, Gaben und Askese ohne Glauben asat sind und weder hier noch im Jenseits Frucht tragen.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 17.1
 
@@ -51,7 +52,7 @@ Der Glaube eines Menschen entspricht seiner inneren Beschaffenheit. Hier bezeich
 
 ### Bedeutung
 
-Diejenigen von sattvischer Veranlagung verehren die Götter; diejenigen von rajasicher Veranlagung verehren Yakshas und Rakshasas; andere von tamasischer Veranlagung verehren abgeschiedene Geister und Scharen von Wesen.
+Diejenigen von sattvischer Veranlagung verehren die Götter; diejenigen von rajasischer Veranlagung verehren Yakshas und Rakshasas; andere von tamasischer Veranlagung verehren abgeschiedene Geister und Scharen von Wesen.
 
 ### Erklärung
 
@@ -65,17 +66,17 @@ Jene Menschen, die furchtbare Kasteiungen üben, die nicht von den Schriften vor
 
 ### Erklärung
 
-Die verurteilten Kasteiungen sind furchtbare Praktiken, die nicht von den Schriften vorgeschrieben sind. Wer sie ausübt, wird von Heuchelei, Ichsucht, Begierde und Anhaftung angetrieben. Krishna benennt ihre Beweggründe, bevor er im folgenden Vers ihre körperlichen Wirkungen beschreibt. Diese Praktiken werden von den körperlichen, sprachlichen und geistigen Kasteiungen unterschieden, die anschließend als rechte Disziplin bestimmt werden.
+Die verurteilten Kasteiungen sind furchtbare Praktiken, die nicht von den Schriften vorgeschrieben sind. Wer sie ausübt, wird von Heuchelei, Ichsucht, Begierde und Anhaftung angetrieben. Krishna benennt ihre Beweggründe, bevor er im folgenden Vers ihre körperlichen Wirkungen beschreibt. Diese Praktiken werden von den körperlichen, sprachlichen und geistigen Askeseübungen unterschieden, die anschließend als rechte Disziplin bestimmt werden.
 
 ## 17.6
 
 ### Bedeutung
 
-Sinnlos die Ansammlung der Elemente im Körper quälend und auch mich, der ich im Körper wohne—wisse, dass sie einen zerstörerischen, asurischen Entschluss besitzen.
+Ohne Einsicht die Ansammlung der Elemente im Körper quälend und auch mich, der ich im Körper wohne—wisse, dass sie einen zerstörerischen, asurischen Entschluss besitzen.
 
 ### Erklärung
 
-Solche Praktizierenden quälen die Ansammlung der Elemente des Körpers und Krishna selbst, der darin wohnt. Er nennt sie sinnlos und von asurischem Entschluss erfüllt. Die Verurteilung betrifft sowohl die unbefugte Askese als auch ihre Verletzung des Körpers und des innewohnenden Herrn. Sie folgt auf die Darstellung von Heuchelei, Ichsucht und Begierde als Triebkräfte ihrer Praktiken.
+Solche Praktizierenden quälen die Ansammlung der Elemente des Körpers und Krishna selbst, der darin wohnt. Er nennt sie uneinsichtig und von asurischem Entschluss erfüllt. Die Verurteilung betrifft sowohl die unbefugte Askese als auch ihre Verletzung des Körpers und des innewohnenden Herrn. Sie folgt auf die Darstellung von Heuchelei, Ichsucht und Begierde als Triebkräfte ihrer Praktiken.
 
 ## 17.7
 
@@ -101,7 +102,7 @@ Sattvische Menschen bevorzugen Speisen, die Leben, Lebenskraft, Stärke, Gesundh
 
 ### Bedeutung
 
-Speisen, die übermäßig bitter, sauer, salzig, heiß, scharf, trocken und brennend sind, werden von jenen mit rajasicher Veranlagung bevorzugt; sie bringen Schmerz, Kummer und Krankheit.
+Speisen, die übermäßig bitter, sauer, salzig, heiß, scharf, trocken und brennend sind, werden von jenen mit rajasischer Veranlagung bevorzugt; sie bringen Schmerz, Kummer und Krankheit.
 
 ### Erklärung
 
@@ -155,7 +156,7 @@ Ehrung der Götter, der Zweimalgeborenen, der Lehrer und der Weisen; Reinheit, G
 
 ### Erklärung
 
-Die körperliche Askese umfasst die Ehrung der Götter, der Zweimalgeborenen, der Lehrer und der Weisen. „Zweimalgeborene“ bezeichnet die Stände der Brahmanen, Kshatriyas und Vaishyas, die zur vedischen Einführung berechtigt sind. Reinheit, Geradlinigkeit, *brahmacharya* oder sexuelle Enthaltsamkeit sowie Gewaltlosigkeit vervollständigen die Liste. Krishna bestimmt somit die körperliche Disziplin durch Verehrung, Achtung, Reinlichkeit und Selbstbeherrschung, bevor er sich den Disziplinen der Sprache und des Geistes zuwendet.
+Die körperliche Askese umfasst die Ehrung der Götter, der Zweimalgeborenen, der Lehrer und der Weisen. „Zweimalgeborene“ bezeichnet die Stände der Brahmanen, Kshatriyas und Vaishyas, die zur vedischen Initiation berechtigt sind. Reinheit, Geradlinigkeit, *brahmacharya* oder sexuelle Enthaltsamkeit sowie Gewaltlosigkeit vervollständigen die Liste. Krishna bestimmt somit die körperliche Disziplin durch Verehrung, Achtung, Reinlichkeit und Selbstbeherrschung, bevor er sich den Disziplinen der Sprache und des Geistes zuwendet.
 
 ## 17.15
 
@@ -165,17 +166,17 @@ Rede, die keine Erregung verursacht, die wahrhaftig, angenehm und wohltuend ist,
 
 ### Erklärung
 
-Die Askese der Rede erfordert Worte, die nicht erregen und die wahrhaftig, angenehm und wohltuend sind. Regelmäßige Rezitation und das Studium heiliger Texte gehören ebenfalls dazu. Diese Erfordernisse regeln sowohl das alltägliche Sprechen als auch den religiösen Gebrauch der Rede. Krishna nennt sie zusammen als das sprachliche Gegenstück zu den im vorigen Vers aufgeführten körperlichen Kasteiungen.
+Die Askese der Rede erfordert Worte, die nicht erregen und die wahrhaftig, angenehm und wohltuend sind. Regelmäßige Rezitation und das Studium heiliger Texte gehören ebenfalls dazu. Diese Erfordernisse regeln sowohl das alltägliche Sprechen als auch den religiösen Gebrauch der Rede. Krishna nennt sie zusammen als das sprachliche Gegenstück zu den im vorigen Vers aufgeführten körperlichen Askeseübungen.
 
 ## 17.16
 
 ### Bedeutung
 
-Heiterkeit des Geistes, Sanftmut, Schweigen, Selbstbeherrschung und Reinheit der Gesinnung—dies wird Askese des Geistes genannt.
+Gelassenheit des Geistes, Sanftmut, Schweigen, Selbstbeherrschung und Reinheit der Gesinnung—dies wird Askese des Geistes genannt.
 
 ### Erklärung
 
-Geistige Askese besteht aus Heiterkeit, Sanftmut, Schweigen, Selbstbeherrschung und Reinheit der Gesinnung. Die Einbeziehung des Schweigens verbindet es hier sowohl mit Gefasstheit und Zügelung der Gedanken als auch mit dem Verzicht auf Rede. Diese Eigenschaften vervollständigen die dreifache Darstellung der Askese durch Körper, Rede und Geist. Der nächste Vers ordnet ihre Ausübung nach Glauben und Verlangen nach Ergebnissen ein.
+Geistige Askese besteht aus Gelassenheit, Sanftmut, Schweigen, Selbstbeherrschung und Reinheit der Gesinnung. Die Einbeziehung des Schweigens verbindet es hier sowohl mit Gefasstheit und Zügelung der Gedanken als auch mit dem Verzicht auf Rede. Diese Eigenschaften vervollständigen die dreifache Darstellung der Askese durch Körper, Rede und Geist. Der nächste Vers ordnet ihre Ausübung nach Glauben und Verlangen nach Ergebnissen ein.
 
 ## 17.17
 
@@ -185,7 +186,7 @@ Diese dreifache Askese, geübt mit tiefem Glauben von disziplinierten Menschen, 
 
 ### Erklärung
 
-Die drei Kasteiungen des Körpers, der Rede und des Geistes sind sattvisch, wenn disziplinierte Menschen sie mit tiefem Glauben und ohne Erwartung von Lohn üben. Ihr innerer Beweggrund bestimmt diese Einordnung zusammen mit den Disziplinen selbst. Die Darstellung entspricht dem sattvischen Opfer: Die Praxis wird ordnungsgemäß unternommen, während das Verlangen nach ihren Früchten aufgegeben wird.
+Die drei Askeseformen des Körpers, der Rede und des Geistes sind sattvisch, wenn disziplinierte Menschen sie mit tiefem Glauben und ohne Erwartung von Lohn üben. Ihr innerer Beweggrund bestimmt diese Einordnung zusammen mit den Disziplinen selbst. Die Darstellung entspricht dem sattvischen Opfer: Die Praxis wird ordnungsgemäß unternommen, während das Verlangen nach ihren Früchten aufgegeben wird.
 
 ## 17.18
 
@@ -215,17 +216,17 @@ Eine Gabe, die mit dem Gedanken „es soll gegeben werden“ an jemanden gegeben
 
 ### Erklärung
 
-Eine sattvische Gabe wird gegeben, weil sie gegeben werden soll, ohne Erwartung einer Rückgabe. Sie muss auch am rechten Ort und zur rechten Zeit und an einen würdigen Empfänger gemacht werden. Der Begriff *patra* bezeichnet einen geeigneten oder befähigten Empfänger. Krishna verlangt sowohl die passende Gelegenheit und den passenden Empfänger als auch die Freiheit von Erwartung einer Gegenleistung.
+Eine sattvische Gabe wird gegeben, weil sie gegeben werden soll, ohne Erwartung einer Gegenleistung. Sie muss auch am rechten Ort und zur rechten Zeit und an einen würdigen Empfänger gemacht werden. Der Begriff *patra* bezeichnet einen geeigneten oder befähigten Empfänger. Krishna verlangt sowohl die passende Gelegenheit und den passenden Empfänger als auch die Freiheit von Erwartung einer Gegenleistung.
 
 ## 17.21
 
 ### Bedeutung
 
-Aber eine Gabe, die um der Rückgabe willen, im Hinblick auf einen Lohn oder widerwillig gegeben wird, gilt als rajasisch.
+Aber eine Gabe, die um einer Gegenleistung willen, im Hinblick auf einen Lohn oder widerwillig gegeben wird, gilt als rajasisch.
 
 ### Erklärung
 
-Eine rajasische Gabe wird um der Rückgabe willen, für einen erwarteten Lohn oder widerwillig gemacht. Der Geber behält daher einen Anspruch auf das, was die Gabe hervorbringen soll, oder empfindet Unmut darüber, sich von ihr zu trennen. Diese Beweggründe unterscheiden rajasiches Geben von der vorangehenden Gabe, die allein deshalb gegeben wird, weil Geben geboten ist, ohne Erwartung einer Gegenleistung.
+Eine rajasische Gabe wird um einer Gegenleistung willen, für einen erwarteten Lohn oder widerwillig gemacht. Der Geber behält daher einen Anspruch auf das, was die Gabe hervorbringen soll, oder empfindet Unmut darüber, sich von ihr zu trennen. Diese Beweggründe unterscheiden rajasisches Geben von der vorangehenden Gabe, die allein deshalb gegeben wird, weil Geben geboten ist, ohne Erwartung einer Gegenleistung.
 
 ## 17.22
 
@@ -261,11 +262,11 @@ Diejenigen, die vom Brahman sprechen, beginnen die vorgeschriebenen Akte des Opf
 
 ### Bedeutung
 
-Mit dem Ausspruch „Tat“ und ohne auf einen Lohn zu zielen vollziehen jene, die Befreiung suchen, Opfer, Kasteiungen und Gaben verschiedener Art.
+Mit dem Ausspruch „Tat“ und ohne auf einen Lohn zu zielen vollziehen jene, die Befreiung suchen, Opfer, Askeseübungen und Gaben verschiedener Art.
 
 ### Erklärung
 
-Suchende nach Befreiung sprechen „Tat“, was „Jenes“ bedeutet, während sie Opfer, Kasteiungen und Gaben vollziehen, ohne auf deren Früchte zu zielen. Der Ausdruck bezieht die Handlungen auf Brahman statt auf den vom Ausführenden gesuchten Lohn. Dies verbindet die heilige Bezeichnung mit dem Verzicht auf Ergebnisse, der wiederholt für sattvische religiöse Praxis gefordert wird.
+Suchende nach Befreiung sprechen „Tat“, was „Jenes“ bedeutet, während sie Opfer, Askeseübungen und Gaben vollziehen, ohne auf deren Früchte zu zielen. Der Ausdruck bezieht die Handlungen auf Brahman statt auf den vom Ausführenden gesuchten Lohn. Dies verbindet die heilige Bezeichnung mit dem Verzicht auf Ergebnisse, der wiederholt für sattvische religiöse Praxis gefordert wird.
 
 ## 17.26
 
@@ -291,16 +292,16 @@ Beständigkeit in Opfer, Askese und Geben wird Sat genannt. Handlungen, die auf 
 
 ### Bedeutung
 
-Was auch immer ohne Glauben geopfert, gegeben, als Askese geübt oder sonst getan wird, wird „asat“ genannt, Partha. Es hat keinen Wert weder im Jenseits noch hier.
+Was auch immer ohne Glauben geopfert, gegeben, als Askese geübt oder sonst getan wird, wird „asat“ genannt, Partha. Es hat weder im Jenseits noch hier einen Wert.
 
 ### Erklärung
 
-Opfergaben, Gaben, Kasteiungen und andere Handlungen, die ohne Glauben ausgeführt werden, werden asat genannt. Krishna spricht ihnen sowohl nach dem Tod als auch in diesem Leben den Wert ab. Glaube ist daher eine Voraussetzung für die Wirksamkeit dieser Handlungen, neben den bereits unterschiedenen Befolgungen und Beweggründen. Das Kapitel endet mit der Erklärung, was aus religiöser Ausführung wird, wenn dieser Glaube fehlt.
+Opfergaben, Gaben, Askeseübungen und andere Handlungen, die ohne Glauben ausgeführt werden, werden asat genannt. Krishna spricht ihnen sowohl nach dem Tod als auch in diesem Leben den Wert ab. Glaube ist daher eine Voraussetzung für die Wirksamkeit dieser Handlungen, neben den bereits unterschiedenen Befolgungen und Beweggründen. Das Kapitel endet mit der Erklärung, was aus religiöser Ausführung wird, wenn dieser Glaube fehlt.
 
 ## Quellen
 
 1. **Bhagavad Gita, Kapitel 17, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Quelle werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XVII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XVII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
 
 3. **Klassische Sanskritkommentare zu 17.23.** Das einleitende Om, die dreifache Bezeichnung und ihr Verhältnis zu den vedischen Praktiken sind anhand des Sanskritverses und der kommentierenden Erörterung geprüft. [Bhagavadgita.eu, 17.23](https://www.bhagavadgita.eu/en/?p=5307).

@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 16: Die göttlichen und die zerstörerischen Anlagen'
 excerpt: >-
-  Eine eigenständige Bedeutungswiedergabe und kontextuelle Erklärung jedes
-  Verses über Charakter, Begierde, zerstörerisches Verhalten und Unterscheidung.
+  Bedeutung und kontextuelle Erklärung jedes Verses über Charakter, Begierde,
+  zerstörerisches Verhalten und Unterscheidung, aus den eigens verfassten
+  englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 16
 tags:
@@ -15,7 +16,7 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna unterscheidet göttliche von asurischen Eigenschaften und sagt, dass die göttlichen zur Befreiung und die asurischen zur Bindung führen. Er beschreibt die Überzeugungen, Begierden und Handlungen asurischer Menschen, ihren Sturz in die Hölle und ihre wiederholten Geburten in asurischen Mutterschößen. Das Kapitel endet damit, dass Begierde, Zorn und Gier als Tore der Hölle benannt und die Schrift zur Autorität für das gemacht wird, was getan und nicht getan werden soll.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
 
 ## 16.1
 
@@ -31,11 +32,11 @@ Die ersten Eigenschaften der göttlichen Ausstattung sind Furchtlosigkeit, Reinh
 
 ### Bedeutung
 
-Gewaltlosigkeit, Wahrhaftigkeit, Freiheit von Zorn, Entsagung, Frieden, Freiheit von böswilligem Fehlersuchen, Mitgefühl gegenüber den Wesen, Mangel an Gier, Sanftmut, Schamgefühl und Abwesenheit rastloser Leichtfertigkeit—
+Gewaltlosigkeit, Wahrhaftigkeit, Freiheit von Zorn, Loslassen, Frieden, Freiheit von böswilligem Fehlersuchen, Mitgefühl gegenüber den Wesen, Mangel an Gier, Sanftmut, Schamgefühl und Abwesenheit rastloser Leichtfertigkeit—
 
 ### Erklärung
 
-Zu den göttlichen Eigenschaften gehören Gewaltlosigkeit, Wahrhaftigkeit, Abwesenheit von Zorn, Entsagung und Frieden. Krishna fügt Freiheit von böswilligem Fehlersuchen, Mitgefühl gegenüber den Wesen, Abwesenheit von Gier, Sanftmut, Scham und Freiheit von rastloser Leichtfertigkeit hinzu. Scham bedeutet hier die Zurückhaltung vor unehrenhaftem Verhalten. Die Liste beschreibt sowohl die Anlagen als auch das Verhalten, die zur göttlichen Ausstattung gehören.
+Zu den göttlichen Eigenschaften gehören Gewaltlosigkeit, Wahrhaftigkeit, Abwesenheit von Zorn, Loslassen und Frieden. Krishna fügt Freiheit von böswilligem Fehlersuchen, Mitgefühl gegenüber den Wesen, Abwesenheit von Gier, Sanftmut, Scham und Freiheit von rastloser Leichtfertigkeit hinzu. Scham bedeutet hier die Zurückhaltung vor unehrenhaftem Verhalten. Die Liste beschreibt sowohl die Anlagen als auch das Verhalten, die zur göttlichen Ausstattung gehören.
 
 ## 16.3
 
@@ -55,7 +56,7 @@ Heuchelei, Arroganz, Eigendünkel, Zorn, Härte und Unwissenheit gehören demjen
 
 ### Erklärung
 
-Heuchelei, Arroganz, Dünkel, Zorn, Härte und Unwissenheit sind die Eigenschaften derer, die mit der asurischen Ausstattung geboren sind. Heuchelei ist die falsche Zurschaustellung von Tugend oder religiösem Rang; Arroganz und Dünkel erheben sich selbst. Diese Eigenschaften stehen im Gegensatz zu der Aufrichtigkeit, Demut, Sanftmut und Erkenntnis, die für die göttliche Anlage erforderlich sind. Krishna entfaltet den asurischen Charakter in den folgenden Versen.
+Heuchelei, Arroganz, Dünkel, Zorn, Härte und Unwissenheit sind die Eigenschaften derer, die mit der asurischen Ausstattung geboren sind. Heuchelei ist die falsche Zurschaustellung von Tugend oder religiösem Rang; durch Arroganz und Dünkel erhöht man sich selbst. Diese Eigenschaften stehen im Gegensatz zu der Aufrichtigkeit, Demut, Sanftmut und Erkenntnis, die für die göttliche Anlage erforderlich sind. Krishna entfaltet den asurischen Charakter in den folgenden Versen.
 
 ## 16.5
 
@@ -111,11 +112,11 @@ Wer an der vorangehenden Ansicht festhält, wird als im Selbst verloren und im V
 
 ### Bedeutung
 
-An unersättlicher Begierde hängend, erfüllt von Heuchelei, Stolz und Berauschung, nehmen sie aus Verblendung falsche Überzeugungen an und gehen mit unreinen Gelübden vor.
+An unersättlicher Begierde hängend, erfüllt von Heuchelei, Stolz und Berauschung, nehmen sie aus Verblendung falsche Überzeugungen an und gehen mit unreinen Selbstverpflichtungen vor.
 
 ### Erklärung
 
-Die asurischen Menschen hängen an Begierde, die nicht gestillt werden kann. Heuchelei, Stolz und Berauschung begleiten sie. Verblendung führt sie dazu, falsche Überzeugungen zu ergreifen und unreine Gelübde zu verfolgen. Krishna beschreibt sowohl ihre Gelüste als auch die Überzeugungen und Bräuche, durch die sie diese ausführen, und setzt damit den Bericht über ihren Mangel an Wahrheit und rechtem Verhalten fort.
+Die asurischen Menschen hängen an Begierde, die nicht gestillt werden kann. Heuchelei, Stolz und Berauschung begleiten sie. Verblendung führt sie dazu, falsche Überzeugungen zu ergreifen und unreine Selbstverpflichtungen zu verfolgen. Krishna beschreibt sowohl ihre Gelüste als auch die Überzeugungen und Bräuche, durch die sie diese ausführen, und setzt damit den Bericht über ihren Mangel an Wahrheit und rechtem Verhalten fort.
 
 ## 16.11
 
@@ -261,4 +262,4 @@ Die Schrift ist die Autorität für die Bestimmung dessen, was getan und was nic
 
 1. **Bhagavad Gita, Kapitel 16, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Quelle werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XVI.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XVI.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).

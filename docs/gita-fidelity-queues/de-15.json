@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
   "completeProseCompared": true,
   "comparedVersePairs": 20,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all5 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve ENDURING WORLDLY TREE rather than imperishable tree, roots CUT rather than felled, and BECOMING SOMA rather than static as-Soma in Meaning. The imperishable destination remains explicitly different from the worldly tree that can be severed. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve ENDURING WORLDLY TREE rather than imperishable tree, roots CUT rather than felled, and BECOMING SOMA rather than static as-Soma in Meaning. The imperishable destination remains explicitly different from the worldly tree that can be severed. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain INVERTED ASHVATTHA WORLDLYEXISTENCE/COMMAND CUT WEAPON NONATTACHMENT, LIVINGSELF HISRELATION/MOVEMENT BETWEEN BODIES, HIS PRESENCE SUN EARTH FOOD MEMORY, PERISHABLE/IMPERISHABLE/SUPREME PERSON finaldistinction. No materialtreecutting instruction substitutedforseveringattachment or reinterpreted rebirthasmetaphor.",
     "15.1–15.6 retain ENDURING ASHVATTHA ROOTS ABOVE BRANCHES BELOW/VEDIC HYMNS LEAVES/KNOW TREE KNOW VEDAS, source-root supportsworldactionteaching. BRANCHES ABOVE BELOW GUNA-NOURISHED/SENSEOBJECT NEW SHOOTS/FURTHER ROOTS HUMANWORLD BELOW ACTION BIND, nourishedtransmigration. FORM NOT GRASPED HERE/END BEGIN FIRMFOUNDATION unknown/YET DEEP ROOT TREE CUT STRONG NONATTACHMENT WEAPON, then SEEK STATE NO RETURN/REFUGE PRIMALPERSON ANCIENT MOVEMENT SOURCE, actualcut ofattachment notdenialtreeexistence. NO PRIDE DELUSION/ATTACHMENT FAULT CONQUERED/CONSTANT SELF/DESIRES TURNED/PLEASURE PAIN OPPOSITES FREE→UNDELUDED IMPERISHABLE STATE. SUN MOON FIRE NOT LIGHT IT/HIS SUPREME ABODE/REACHED NO RETURN, unlikeordinaryworldlylightslaterattributedHim.",
     "15.7–15.11 retain ETERNAL PORTION HIM BECOMES LIVINGSELF IN BEINGSWORLD/DRAWS NATURAL SENSES MIND SIXTH, AMSHA relationquestion. SHANKARA APPARENT DIVISION THROUGH LIMITING CONDITIONS/SUPREMESELF PARTLESS versus RAMANUJA REAL DEPENDENT CONSTITUENT OF LORD REALITY, both[3] notflattened. BODYLORD ACQUIRES/LEAVES BODY CARRIES THESE WIND SCENTS SOURCES SIMILE, SAMESELF deathrebirthcontinuity retained. FIVE hearing/sight/touch/taste/smell AND MIND→OBJECT EXPERIENCE, selfexperiencerinstrumentsfromnature. DELUDED NOT PERCEIVE DEPART REMAIN EXPERIENCE GUNA ASSOCIATION/KNOWLEDGEEYE DOES, no gratuitousvisionclaim. STRIVING YOGINS SELF WITHIN versus UNPREPARED SELVES DEFICIENT UNDERSTANDING NOT SEE EVEN STRIVE, effortnecessarywithpreparationnotautomatic.",
@@ -65,5 +65,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter15."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "4a0a107a12b2a75e71f35ba2eebc54d6659b85a1f5d20c5143fb5bc0c5f06fb8",
+  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c"
 }

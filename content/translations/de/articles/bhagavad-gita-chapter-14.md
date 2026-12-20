@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 14: Die drei Stränge der Natur'
 excerpt: >-
-  Eine eigenständige Bedeutungswiedergabe und kontextuelle Erklärung jedes
-  Verses über die Eigenschaften der Natur und die Freiheit jenseits von ihnen.
+  Bedeutung und kontextuelle Erklärung jedes Verses über die Eigenschaften
+  der Natur und die Freiheit jenseits von ihnen, aus den eigens verfassten
+  englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 14
 tags:
@@ -15,7 +16,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna beschreibt, wie Sattva, Rajas und Tamas aus der Natur entstehen und das unvergängliche verkörperte Selbst binden. Er unterscheidet ihre Wirkungen auf Verhalten, Erkenntnis und Wiedergeburt und erklärt dann die Befreiung von den Gunas. Arjuna fragt, wie man jemanden erkennt, der über sie hinausgegangen ist. Krishna antwortet mit den Eigenschaften dieser Person und mit unerschütterlicher Hingabe an ihn.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 14.1
 
@@ -35,7 +36,7 @@ Wer Zuflucht zu diesem Wissen nimmt und Ähnlichkeit mit meiner Natur erlangt, w
 
 ### Erklärung
 
-Wer sich auf dieses Wissen stützt, erlangt *sadharmya*, Ähnlichkeit mit Krishnas Natur. Sie hören auf, Geburt zu erleiden, wenn die Welt erschaffen wird, und Leiden, wenn sie sich auflöst. Wissen befreit sie daher aus dem wiederkehrenden kosmischen Kreislauf. Der Vers verbindet die Erlangung der göttlichen Natur mit der Freiheit von den Bedingungen, die das verkörperte Dasein bestimmen.
+Diejenigen, die sich auf dieses Wissen stützen, erlangen *sadharmya*, Ähnlichkeit mit Krishnas Natur. Sie hören auf, Geburt zu erleiden, wenn die Welt erschaffen wird, und Leiden, wenn sie sich auflöst. Wissen befreit sie daher aus dem wiederkehrenden kosmischen Kreislauf. Der Vers verbindet die Erlangung der göttlichen Natur mit der Freiheit von den Bedingungen, die das verkörperte Dasein bestimmen.
 
 ## 14.3
 
@@ -71,11 +72,11 @@ Sattva, Rajas und Tamas sind die drei aus der Natur geborenen Eigenschaften. Sie
 
 ### Bedeutung
 
-Unter ihnen leuchtet Sattva wegen seiner Reinheit und ist frei von Störung. Es bindet durch Anhaftung an Glück und durch Anhaftung an Wissen, Sündloser.
+Unter ihnen wirkt Sattva wegen seiner Reinheit erhellend und ist frei von Störung. Es bindet durch Anhaftung an Glück und durch Anhaftung an Wissen, Sündloser.
 
 ### Erklärung
 
-Sattva ist rein, leuchtend und frei von Störung. Es bindet durch Anhaftung an Glück und Wissen. Selbst diese erstrebenswerten Zustände halten das verkörperte Selbst an die Natur gebunden, wenn es an ihnen festhält. Sattva wird daher zu den Eigenschaften gezählt, die zu überwinden sind, obwohl seine Klarheit sich von der Leidenschaft des Rajas und der Unwissenheit des Tamas unterscheidet.
+Sattva ist rein, erhellend und frei von Störung. Es bindet durch Anhaftung an Glück und Wissen. Selbst diese erstrebenswerten Zustände halten das verkörperte Selbst an die Natur gebunden, wenn es an ihnen festhält. Sattva wird daher zu den Eigenschaften gezählt, die zu überwinden sind, obwohl seine Klarheit sich von der Leidenschaft des Rajas und der Unwissenheit des Tamas unterscheidet.
 
 ## 14.7
 
@@ -251,7 +252,7 @@ Der Mensch bleibt wie ein unparteiischer Zeuge, unerschüttert von den Eigenscha
 
 ### Bedeutung
 
-Wer in Freude und Leid gleichmütig ist, im Selbst gefestigt, einen Erdklumpen, einen Stein und Gold gleich ansieht; standhaft gegenüber Angenehmem und Unangenehmem und gleichmütig bei Tadel und eigenem Lob –
+Wer in Freude und Leid gleichmütig ist, im Selbst gefestigt, einen Erdklumpen, einen Stein und Gold gleich ansieht; standhaft gegenüber Angenehmem und Unangenehmem und gleichmütig bei Tadel und Lob der eigenen Person –
 
 ### Erklärung
 
@@ -291,6 +292,6 @@ Krishna erklärt, warum Hingabe an ihn über die Eigenschaften hinausführen kan
 
 1. **Bhagavad Gita, Kapitel 14, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Quelle werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XIV.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XIV.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
 
 3. **Shankara und Ramanuja zu 14.27.** Die ursprünglichen Sanskritkommentare geben unterschiedliche Darstellungen von Krishna als Grundlage des Brahman und der Befreiung. [Sanskrittext und Kommentare zu 14.27](https://www.bhagavadgita.eu/en/?p=4970).

@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve SENSELESS PEOPLE as lacking insight rather than meaningless people, ritual INITIATION rather than generic introduction, proper BODILY/VERBAL/MENTAL AUSTERITY rather than automatically bodily mortification, SERENITY rather than cheerfulness, reciprocal REPAYMENT rather than literal return of the same gift, complete NEITHER HERE NOR HEREAFTER negation, and German grammar/spelling. Dreadful unauthorised bodily mortification remains explicitly dreadful and condemned. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve SENSELESS PEOPLE as lacking insight rather than meaningless people, ritual INITIATION rather than generic introduction, proper BODILY/VERBAL/MENTAL AUSTERITY rather than automatically bodily mortification, SERENITY rather than cheerfulness, reciprocal REPAYMENT rather than literal return of the same gift, complete NEITHER HERE NOR HEREAFTER negation, and German grammar/spelling. Dreadful unauthorised bodily mortification remains explicitly dreadful and condemned. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain FAITH/FOOD/SACRIFICE/AUSTERITY/GIVING/OM TAT SAT, ARJUNA asks FAITH WORSHIP WITHOUT SCRIPTURE RULES, THREE faithkinds/GUNA CLASSIFICATION, WITHOUTFAITH ACTS ASAT NO FRUIT HERE OR HEREAFTER, no broadreligiousvaluejudgementmodernisedaway.",
     "17.1–17.6 retain DISREGARD SCRIPTURE YET FAITHFULWORSHIP WHICH SATTVA RAJAS TAMAS condition, follows16SCRIPTURE AUTHORITY. THREEFOLD EMBODIED FAITH FROM OWN SVABHAVA DISPOSITION, appliesguna classificationfaithitself. FAITH INNERCONSTITUTION/BHARATA DESCENDANT/PERSON MADEFAITH WHATFAITH THATPERSON, SATTVA HERE INNERDISPOSITION notjustoneguna. SATTVIC GODS/RAJASIC YAKSHAS RAKSHASAS/TAMASIC DEPARTEDSPIRITS BEINGHOSTS, correspondingworshiprankednotflattened. DREADFUL AUSTERITIES NOT PRESCRIBED/PRETENCE EGO/DESIRE ATTACHMENT FORCE, harmfulversusproperdisciplines. SENSELESS TORMENT BODY ELEMENTS AND KRISHNA INDWELLER→DESTRUCTIVE ASURIC RESOLVE, ignoranceofagentsnotmeaninglessness; actualbodyinjurynoavoidance.",
     "17.7–17.10 retain PREFERRED FOODS AND SACRIFICE AUSTERITY GIVING EACH THREEFORMS, qualitiesmotivesmannerwhereSPECIFIED. SATTVIC LIFE VITALITY STRENGTH HEALTH HAPPINESS SATISFACTION increase/juicy nourishing sustaining pleasing; sourcehistoricalclaim retained notmodernmedicalrecommendation. RAJASIC EXCESSIVELY bitter sour salty hot pungent dry burning→PAIN DISTRESS ILLNESS, allseven qualities/excessqualifier. TAMASIC TOO LONG STANDING/TASTE LOST/PUTRID STALE/ANOTHER LEFTOVERS/RITUALLY IMPURE, UCCHISHTA MEAL LEAVINGS/AMEDHYA IMPURE UNSUITABLE SACRIFICE, ritualpuritynotremovedas mere hygiene.",
@@ -126,5 +126,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter17."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "21df79feb0e027ec20aa5637c3a5c5e57cd8925544d10bf54cc908826994c9e3",
+  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c"
 }

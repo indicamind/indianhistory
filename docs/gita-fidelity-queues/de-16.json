@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
   "completeProseCompared": true,
   "comparedVersePairs": 24,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all24 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve RELINQUISHMENT rather than conflate with renunciation, grammatical self-exaltation through arrogance rather than abstract qualities exalting themselves, and IMPURE COMMITMENTS rather than narrow all commitments to solemn vows. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all24 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve RELINQUISHMENT rather than conflate with renunciation, grammatical self-exaltation through arrogance rather than abstract qualities exalting themselves, and IMPURE COMMITMENTS rather than narrow all commitments to solemn vows. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain DIVINE versus ASURIC QUALITIES/LIBERATION versus BONDAGE, BELIEFS DESIRES ACTIONS/HELL FALL/REPEATED ASURIC WOMBS, DESIRE ANGER GREED HELLGATES/SCRIPTURAL AUTHORITY OUGHT AND OUGHTNOT. Actualpunishment/hell/rebirth retained asKrishna claims, notsoftenedpsychologicalmetaphor or modernqualification.",
     "16.1–16.3 retain FULL divine list: FEARLESSNESS/INNER DISPOSITION PURITY/KNOWLEDGE YOGA STEADFASTNESS/GIVING/RESTRAINT/SACRIFICE/SACRED STUDY/AUSTERITY/STRAIGHTFORWARDNESS; NONINJURY/TRUTH/NO ANGER/RELINQUISHMENT/PEACE/NO MALICIOUS FAULTFINDING/COMPASSION/NO GREED/GENTLENESS/SHAME/NO RESTLESS FRIVOLITY, SHAME restrainsDISHONOURABLE conduct. VIGOUR/FORGIVENESS/RESOLVE/PURITY/NO HOSTILITY/NO EXCESSIVE SELFIMPORTANCE Meaning versus EXCESSIVE PRIDE Explanation/BHARATA, BORN WITH DIVINE ENDOWMENT/DAIVISAMPAD collection leadsliberation.",
     "16.4–16.7 retain PRETENCE ARROGANCE SELFCONCEIT ANGER HARSHNESS IGNORANCE/ASURIC BIRTH/PARTHA, PRETENCE FALSE DISPLAY VIRTUE OR RELIGIOUS RANK, prideexaltspersonnotitself. DIVINE LIBERATES/ASURIC HELD TO BOND Meaning versus LEADS BOND Explanation/DO NOT GRIEVE ARJUNA DIVINEBORN/PANDAVA. TWO CREATEDBEING KINDS WORLD DIVINE-ASURIC/devas-asuras basis/PARTHA, notmerelytwointerchangeablestates. ASURIC NO PRAVRITTI NIVRITTI OUGHT UNDERTAKE AVOID/NO PURITY PROPERCONDUCT TRUTH, sourcecondemnation notexcused, finalscriptureauthorityprefigured.",
@@ -71,5 +71,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter16."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "4b7eb5d0156bc421b3e9595e0fb6cc11f3568dec87e5fb4b4e8430dbaa3d3d3c",
+  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c"
 }

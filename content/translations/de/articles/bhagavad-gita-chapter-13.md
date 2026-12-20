@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 13: das Feld und der, der es kennt'
 excerpt: >-
-  Eine eigenständig verfasste Wiedergabe der Bedeutung und eine Erklärung im Kontext
-  zu jedem Vers über Verkörperung, Erkenntnis, Natur und den Erkennenden.
+  Bedeutung und Erklärung im Kontext zu jedem Vers über Verkörperung, Erkenntnis,
+  Natur und den Erkennenden, aus den eigens verfassten englischen Originaltexten
+  ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 13
 tags:
@@ -17,7 +18,7 @@ Arjuna fragt nach der Natur, der Person, dem Feld, dem Kenner des Feldes, der Er
 
 Dieser Leser zählt Arjunas einleitende Frage als **13.1**, sodass dies ein Kapitel mit 35 Versen ist. Ausgaben, die diese Frage weglassen oder ungezählt lassen, beginnen Krishnas Antwort bei 13.1; ihre späteren Versangaben liegen daher um eins niedriger als die hier verwendeten.
 
-Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 13.1
 
@@ -123,7 +124,7 @@ Die geforderte Loslösung erstreckt sich auf Kinder, Ehepartner, Haus und ähnli
 
 ### Bedeutung
 
-Unerschütterliche Hingabe an mich durch ungeteilten Yoga, Vorliebe für abgeschiedene Orte und geringe Freude an dicht gedrängten Versammlungen—
+Unerschütterliche Hingabe an mich durch ungeteilten Yoga, Vorliebe für abgeschiedene Orte und geringe Freude an dicht gedrängten geselligen Zusammenkünften—
 
 ### Erklärung
 
@@ -167,7 +168,7 @@ Es erscheint durch die Verrichtungen jedes Sinnes, ist aber frei von allen Sinne
 
 ### Erklärung
 
-Brahman zeigt sich durch die Verrichtungen jedes Sinnes, während es selbst keine Sinne besitzt. Es trägt alle Wesen ohne Bindung und erfährt die Eigenschaften, während es frei von ihnen bleibt. Diese gepaarten Aussagen unterscheiden die tragende, bewusste Wirklichkeit von den körperlichen Organen und Eigenschaften, durch die sie begegnet. Seine Gegenwart in der Natur unterwirft es nicht den Begrenzungen der Natur.
+Brahman zeigt sich durch die Verrichtungen jedes Sinnes, während es selbst keine Sinne besitzt. Es trägt alle Wesen ohne Bindung und erfährt die Eigenschaften, während es frei von ihnen bleibt. Diese gepaarten Aussagen unterscheiden die tragende, bewusste Wirklichkeit von den körperlichen Organen und Eigenschaften, durch die man ihr begegnet. Seine Gegenwart in der Natur unterwirft es nicht den Begrenzungen der Natur.
 
 ## 13.16
 
@@ -237,7 +238,7 @@ Der Geist, in der Natur befindlich, erfährt die aus der Natur geborenen Eigensc
 
 ### Erklärung
 
-Der Geist erfährt die Eigenschaften der Natur durch seine Gegenwart in der Natur. Die Bindung an diese Eigenschaften verursacht Geburt in guten und schlechten Mutterschößen. Der Vers gibt eine unmittelbare Erklärung der Wiedergeburt: Verbindung und Bindung fesseln das bewusste Selbst an aufeinanderfolgende Verkörperungen, deren Bedingungen sich nach jener Bindung richten. Von der Erkenntnis von Geist und Natur wird im Folgenden gesagt, sie beende weitere Geburt.
+Der Geist erfährt die Eigenschaften der Natur durch seine Gegenwart in der Natur. Die Bindung an diese Eigenschaften verursacht Geburt in guten und bösen Mutterschößen. Der Vers gibt eine unmittelbare Erklärung der Wiedergeburt: Verbindung und Bindung fesseln das bewusste Selbst an aufeinanderfolgende Verkörperungen, deren Bedingungen sich nach jener Bindung richten. Von der Erkenntnis von Geist und Natur wird im Folgenden gesagt, sie beende weitere Geburt.
 
 ## 13.23
 
@@ -333,11 +334,11 @@ Der Erkennende sieht die getrennten Wesen in einer Wirklichkeit ruhen und sich a
 
 ### Bedeutung
 
-Weil es anfangslos und ohne die Eigenschaften ist, handelt dieses unvergängliche höchste Selbst, obwohl im Körper gegenwärtig, weder noch wird es befleckt, Sohn Kuntis.
+Weil es anfangslos und ohne die Eigenschaften ist, handelt dieses unvergängliche höchste Selbst nicht und wird auch nicht befleckt, obwohl es im Körper gegenwärtig ist, Sohn Kuntis.
 
 ### Erklärung
 
-Das höchste Selbst ist unvergänglich, weil es keinen Anfang hat und keine der Eigenschaften der Natur besitzt. Obwohl in einem Körper gegenwärtig, handelt es weder noch nimmt es den Makel der Handlung an. Die Tätigkeit des Körpers verändert oder verunreinigt das Selbst daher nicht. Krishna erläutert dieses Verhältnis als Nächstes durch die Vergleiche mit dem Raum und der Sonne.
+Das höchste Selbst ist unvergänglich, weil es keinen Anfang hat und keine der Eigenschaften der Natur besitzt. Obwohl es in einem Körper gegenwärtig ist, handelt es nicht und nimmt auch nicht den Makel der Handlung an. Die Tätigkeit des Körpers verändert oder verunreinigt das Selbst daher nicht. Krishna erläutert dieses Verhältnis als Nächstes durch die Vergleiche mit dem Raum und der Sonne.
 
 ## 13.33
 
@@ -373,6 +374,6 @@ Wer das Feld von seinem Kenner unterscheidet und die Befreiung von der Natur ver
 
 1. **Die Bhagavad Gita, Kapitel 13, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit aus der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Vorlage werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XIII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XIII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
 
 3. **Traditionelle Sanskritkommentare über das Feld und seinen Kenner.** Shankara und Ramanuja erklären das Verhältnis zwischen dem einzelnen Erkennen und dem Herrn unterschiedlich. Dieses Kapitel behält die lokale Frage bei 13.1 bei; das Projekt zählt Krishnas einleitende Antwort als 13.1, um eins niedriger als dieser Leser. [Sanskrittext und Kommentare zu Kapitel 13](https://www.bhagavadgita.eu/en/?cat=12).

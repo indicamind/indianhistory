@@ -1,9 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 15: Der Baum und die höchste Person'
 excerpt: >-
-  Eine eigenständige Bedeutungswiedergabe und kontextuelle Erklärung jedes
-  Verses über den Baum des weltlichen Daseins, das lebende Selbst und die
-  höchste Person.
+  Bedeutung und kontextuelle Erklärung jedes Verses über den Baum des weltlichen
+  Daseins, das lebende Selbst und die höchste Person, aus den eigens verfassten
+  englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 15
 tags:
@@ -16,13 +16,13 @@ sourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026
 
 Krishna beschreibt das weltliche Dasein als einen umgekehrten Ashvattha-Baum und gebietet, ihn mit der Waffe der Nichtanhaftung zu fällen. Er erklärt die Beziehung des lebenden Selbst zu ihm, seine Wanderung zwischen Körpern sowie seine Gegenwart in Sonne, Erde, Nahrung und Erinnerung. Das Kapitel schließt mit der Unterscheidung zwischen dem Vergänglichen, dem Unvergänglichen und der höchsten Person.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–5]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–5]
 
 ## 15.1
 
 ### Bedeutung
 
-Der Herr sprach: Man spricht von einem unvergänglichen Ashvattha-Baum mit Wurzeln oben und Zweigen unten, dessen Blätter die vedischen Hymnen sind. Wer diesen Baum kennt, kennt die Veden.
+Der Herr sprach: Man spricht von einem fortbestehenden Ashvattha-Baum mit Wurzeln oben und Zweigen unten, dessen Blätter die vedischen Hymnen sind. Wer diesen Baum kennt, kennt die Veden.
 
 ### Erklärung
 
@@ -46,7 +46,7 @@ Seine Gestalt wird hier nicht auf diese Weise erfasst, noch sein Ende, sein Anfa
 
 ### Erklärung
 
-Die vollständige Gestalt, der Anfang, das Ende und die Grundlage des Baumes können hier nicht erfasst werden. Dennoch müssen seine tief verankerten Wurzeln mit der starken Waffe der Nichtanhaftung gefällt werden. Den Baum zu fällen bedeutet, die Anhaftung zu durchtrennen, die das weltliche Dasein und die wiederholte Geburt aufrechterhält. Der nächste Vers nennt, was nach dieser Durchtrennung zu suchen ist.
+Die vollständige Gestalt, der Anfang, das Ende und die Grundlage des Baumes können hier nicht erfasst werden. Dennoch müssen seine tief verankerten Wurzeln mit der starken Waffe der Nichtanhaftung durchtrennt werden. Den Baum zu fällen bedeutet, die Anhaftung zu durchtrennen, die das weltliche Dasein und die wiederholte Geburt aufrechterhält. Der nächste Vers nennt, was nach dieser Durchtrennung zu suchen ist.
 
 ## 15.4
 
@@ -142,7 +142,7 @@ Das Licht in Sonne, Mond und Feuer ist Krishnas Glanz. Die Aussage schreibt ihm 
 
 ### Bedeutung
 
-Indem ich in die Erde eingehe, erhalte ich die Wesen durch meine Kraft; als Soma, voll nährender Säfte, nähre ich alle Pflanzen.
+Indem ich in die Erde eingehe, erhalte ich die Wesen durch meine Kraft; indem ich zu Soma werde, voll nährender Säfte, nähre ich alle Pflanzen.
 
 ### Erklärung
 
@@ -222,7 +222,7 @@ Krishna nennt dies die geheimste Lehre. Sie zu verstehen macht einen Menschen we
 
 1. **Bhagavad Gita, Kapitel 15, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Quelle werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XV.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XV.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
 
 3. **Shankara und Ramanuja zu 15.7.** Ihre ursprünglichen Sanskritkommentare erklären das Wort *amsha* und die Beziehung zwischen dem lebenden Selbst und dem Göttlichen auf unterschiedliche Weise. [Sanskrittext und Kommentare zu 15.7](https://www.bhagavadgita.eu/en/?p=5062).
 

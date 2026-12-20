@@ -1,0 +1,143 @@
+{
+  "language": "de",
+  "chapter": 18,
+  "versePairs": 78,
+  "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-18.md",
+  "translationSha256BeforeCorrections": "633312465d9bf2c73a85a9875c552b8fbb8a8919df4b797a76ff1b04d349aac1",
+  "reviewedAtSourceCommit": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c",
+  "completeProseCompared": true,
+  "comparedVersePairs": 78,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all78 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all78 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2, restore LORD title, make action the explicit referent of its fruits, repair both negations in18.17/18.54, clarify threefold composition, rajasic spelling, CATTLE-TENDING rather than all-livestock breeding, POSSESSIVENESS rather than acquisition, SERENITY rather than cheerfulness, EVEN AGAINST WILL, MECHANISM rather than engine and literal-mounted Meaning versus as-if Explanation, and DEAR SERVICE rather than a financially costlier service. SAMNYASA ENTSAGUNG versus TYAGA VERZICHT remains distinct; English itself uses renouncer in some Explanations and that distinction remains. Corrections applied; source commit and verification remain.",
+    "Metadata/introduction retain ALL78 concludingchapter/DETAILED explanations/RENUNCIATION GRACE ARJUNA DECISION, renunciationversusrelinquishment/CAUSES ACTION/GUNA KNOWLEDGE ACTION AGENT/FOUR VARNAS DUTIES/BRAHMAN ATTAINMENT/COMMAND DEVOTION REFUGE HIM/ARJUNA OBEYS/SANJAYA FORTUNE VICTORY WHERE KRISHNA BOW ARJUNA, no modern apology or policygloss added.",
+    "18.1–18.6 retain MIGHTYARMS HRISHIKESHA KESHI DESTROYER/EACH SEPARATE SAMNYASA TYAGA question. LEARNED RENUNCIATION ABANDON ACTIONS FOR DESIRED RESULTS versus DISCERNING RELINQUISH FRUITS ALLACTIONS. SOME ACTION FAULTY GIVEUP versus OTHERS SACRIFICE GIVING AUSTERITY NOT GIVEUP, HIS JUDGEMENTFOLLOWS18.4–6. SETTLED JUDGEMENT/BEST BHARATAS/TIGER MEN/THREEFOLD RELINQUISHMENT. THREE PRACTICES PERFORM PURIFY KNOWERS, EVEN THESE MUST ABANDON ATTACHMENT AND THEIR ACTION FRUITS/FIRM CONSIDERED JUDGEMENT/PARTHA, explicitreferentfruitsnotattachmentfruit.",
+    "18.7–18.12 retain PRESCRIBED ACTION RENUNCIATION NOT FITTING/DELUDED ABANDON TAMASIC; PAINFUL ACTION ABANDON BODYHARDSHIP FEAR RAJASIC/NO TRUE RELINQUISH FRUIT. PRESCRIBED DUTY OUGHT DONE/ARJUNA/NO ATTACHMENT ACTIONFRUIT→SATTVIC, dutycontinuednotceased. CLARITY DISCERNMENT NODOUBT/NEITHER HATE DISAGREEABLE NOR CLING AGREEABLE ACTION, Meaning RELINQUISHER versus English Explanation RENOUNCER retained. EMBODIED IMPOSSIBLE COMPLETELY ABANDON ALLACTIONS/FRUITGIVERUP RELINQUISHER Meaning versus RENOUNCER Explanation. THREE ACTIONFRUITS UNWANTED WANTED MIXED/AFTERDEATH NONRELINQUISHERS BUT NEVER RENOUNCERS, literalposthumouskarma claimretained.",
+    "18.13–18.18 retain FIVECAUSES CONCLUSIVE SANKHYA ANALYSIS EVERYACTION/MIGHTYARMS; BODYBASIS/AGENT/VARIOUS INSTRUMENTS/MANY EFFORTS/FIFTH DIVINE, senseinstruments/vitalbreathfunctions. DAIVA DIVINE PRESIDING POWERS OR LORD GOVERNANCE alternatives[3]. EVERY BODY SPEECH MIND ACTION RIGHT OR OPPOSITE samefivecauses. ISOLATED SELF ALONE AGENT falsevision/UNCULTIVATED UNDERSTANDING, notdenyingallindividualagency.18.17 NO EGOISTIC CLAIM/UNSTAINED UNDERSTANDING EVEN WHILE KILLING THESE PEOPLE NEITHER KILLS NOR BOUND, full unsoftened paradox bothnegations grammatical. SHANKARA ULTIMATE SELF NONAGENCY versus RAMANUJA INDIVIDUAL AGENCY DEPENDENT INDWELLING LORD, bothkillingandabsencekarmabond[3]. KNOWLEDGE KNOWABLE KNOWER THREE IMPULSE versus INSTRUMENT ACTION AGENT THREE COMPOSITION, cognitivepromptingversusperformanceparts.",
+    "18.19–18.28 retain KNOWLEDGE/ACTION/AGENT EACH GUNA THREEFOLD. SATTVIC ONE IMPERISHABLE UNDIVIDED REALITY ALLBEINGS, SHANKARA ONESELF versus RAMANUJA COMMON IMPERISHABLE NATURE DISTINCT SELVES[3], notidenticaldoctrine. RAJASIC MANY DISTINCT SEPARATE REALITIES; TAMASIC ONE FRAGMENT AS WHOLE/NOSOUNDREASON/NO REALITYGRASP/CONFINED SCOPE. SATTVIC PRESCRIBED NO ATTACHMENT ATTRACTION AVERSION FRUITSEEK, RAJASIC MUCH STRAIN DESIREDOBJECTS OR EGO SELFASSERTION, TAMASIC DELUSION NO REGARD CONSEQUENCES LOSS INJURY OWN CAPACITY. SATTVIC AGENT NO ATTACHMENT EGOBOAST/PERSEVERANCE ENTHUSIASM/UNCHANGED SUCCESS FAILURE; RAJASIC ATTACHED FRUITSEEK GREED INJURY IMPURITY ELATION SORROW; TAMASIC UNCOLLECTED UNCULTIVATED OBSTINATE DECEIT MALICE LAZY DESPONDENT ENDLESS DELAY, allattributesretained.",
+    "18.29–18.39 retain BUDDHI UNDERSTANDING DISCERNMENT/DHRITI PERSEVERANCE EACH SEPARATE THREEFORMS/DHANANJAYA. SATTVIC ENGAGEMENT WITHDRAWAL/OUGHT OUGHTNOT/DANGER SECURITY/BOND LIBERATION KNOW; RAJASIC DHARMA ADHARMA/OUGHT OUGHTNOT INACCURATE; TAMASIC DARKNESS/ADHARMA TAKEN DHARMA/ALL REVERSED/PARTHA. SATTVIC UNWAVERING YOGA HOLDS MIND VITALBREATH SENSE ACTIVITIES; RAJASIC ATTACHED DHARMA PLEASURE MATERIALGAIN FRUITS/ARJUNA; TAMASIC UNDISCERNING WILLNOTRELEASE SLEEP FEAR GRIEF DESPONDENCY CONCEIT/PARTHA. THREE HAPPINESSES/BEST BHARATAS/PRACTICE DELIGHT END SUFFERING, SATTVIC POISON START NECTAR OUTCOME SELFUNDERSTANDING CLARITY, RAJASIC SENSEOBJECTCONTACT NECTAR START POISON OUTCOME, TAMASIC DELUDES BEGINNING THROUGHOUT/SLEEP INDOLENCE HEEDLESSNESS, directionsnotreversed.",
+    "18.40–18.48 retain NO EARTHBEING OR HEAVENGODS FREE THREE NATUREBORN GUNAS. FOUR VARNAS BRAHMIN KSHATRIYA VAISHYA SHUDRA DUTIES GUNAS OWN SVABHAVA/FOESCORCHER, assignmentsnotgenericcareerchoice. BRAHMIN CALM SENSECONTROL AUSTERITY PURITY PATIENCE STRAIGHTFORWARDNESS JNANA VIJNANA TRUST Meaning/FAITH Explanation ASTIKYA SACREDTEACHING. KSHATRIYA COURAGE VIGOUR PERSEVERANCE CAPACITY NORETREAT BATTLE GENEROSITY GOVERN, ARJUNA WARVARNADUTY explicit. VAISHYA AGRICULTURE CATTLE TENDING TRADE versus SHUDRA SERVICE bothOWNNATURE, no expandedalllivestockbreeding. OWN RESPECTIVE WORK DEVOTION→FULFILMENT/WORSHIP THROUGH OWNWORK BEINGSSOURCE PERVADER. OWN DHARMA IMPERFECT BETTER OTHER WELL PERFORMED/OWNNATURE WORK NO WRONGDOING Meaning versus NO SIN Explanation, sequence18.41–44/18.46 referenced. DO NOT ABANDON NATUREBORN WORK EVEN FAULTY/KUNTI son/EVERY UNDERTAKING FAULT LIKE FIRE SMOKE, not modern qualification.",
+    "18.49–18.54 retain UNDERSTANDING EVERYWHERE UNATTACHED/SELF GOVERN/NO CRAVING/RENUNCIATION→HIGHEST NAISHKARMYA FREEDOM ACTION FULFILMENT. BRIEF FULFILLED HOW BRAHMAN SUPREME KNOWLEDGE CULMINATION/KUNTI son. PURIFIED UNDERSTANDING/PERSEVERANCE SELF GOVERN/SOUND OTHER SENSEOBJECT ABANDON/ATTRACTION AVERSION SETASIDE; SOLITUDE/LIGHT EATING/SPEECH BODY MIND CONTROL/ALWAYS MEDITATIONYOGA/FIRM DISPASSION. RELEASE EGOISM DOMINEERING POWER ARROGANCE DESIRE ANGER POSSESSIVENESS, NO MINE/PEACE→FIT BRAHMAN, notunleashnegativequalities or merelynotacquiringwealth. BRAHMAN ESTABLISHED/CLEAR SERENE SELF/NEITHER GRIEVE NOR CRAVE/EQUAL ALLBEINGS→SUPREME HIM DEVOTION, explicitbothnegationsandserenitynotcheerfulness.",
+    "18.55–18.63 retain THROUGH DEVOTION TRUE KNOW WHO AND GREATNESS THEN ENTER HIM, sequenceknowentrynotgenericadmiration. EVEN ALLACTIONS CONTINUE/REFUGE HIM/HIS GRACE→ETERNAL IMPERISHABLE, gracewithongoingaction. MENTALLY ENTRUST ALLACTION/HIM HIGHEST AIM/BUDDHI YOGA/CONSTANT ATTENTION, assurancewarning. HIM ATTENTION/HISGRACE CROSS ALLDIFFICULTIES versus EGO REFUSE LISTEN LOST/RUIN, bothsalvationanddestruction. EGO I WILLNOT FIGHT FUTILE/NATURE IMPELS/2.9refusalanswered; NATUREBORN OWNWORK BINDS/KUNTI son/EVEN UNWILLINGLY DO NOW DELUSION REFUSES, actualcompulsiontofightretained. LORD ALLHEARTS MAYA REVOLVE ALLBEINGS MOUNTED MECHANISM Meaning versus AS THOUGH MOUNTED Explanation, not narrowmodernengine. REFUGE HIM ALONE WHOLEBEING/BHARATA descendant/HISGRACE SUPREME PEACE ABIDINGSTATE. KNOWLEDGE MORE HIDDEN THAN HIDDEN/FULL REFLECT/THEN ACT ASCHOOSE, deliberativeinstructionnoterasedalongsidecompulsion.",
+    "18.64–18.69 retain SUPREME MOST SECRET WORD AGAIN/DEEPLY DEAR ARJUNA/FOR HISGOOD, MIND HIM/DEVOTEE/WORSHIP/BOW→HIM ALONE TRUE PROMISE BECAUSE DEAR/9.34repeat. ALL DHARMAS RELINQUISH/REFUGE HIM ALONE/HE FREES ALL WRONGDOING Meaning versus ALLSINS Explanation/DO NOTGRIEVE. SHANKARA ABANDON ACTIONS/ESTABLISH SELFKNOWLEDGE versus RAMANUJA SURRENDER AGENCY FRUITS WHILE DEDICATED DUTIES AND BURDENSOME EXPIATORY RITES ABANDON TRUST LORD, bothdifferingreadings[3]. NEVER TRANSMIT FOURGROUPS NO AUSTERITY/NO DEVOTION/UNWILLING HEAR/FAULTFIND HIM, actualaudiencerestriction. HIGHESTSECRET EXPLAIN AMONG HISDEVOTEES WITH SUPREME DEVOTION→CERTAIN HIM; NONE DEARER SERVICE/NONE EARTH DEARER TEACHER, belovedservice notfinancialcost.",
+    "18.70–18.78 retain STUDY OUR DHARMIC DIALOGUE HISJUDGEMENT KNOWLEDGESACRIFICE WORSHIP, HEAR EVEN TRUST Meaning/FAITH Explanation AND NOHOSTILITY→FREED BLESSED MERITORIOUS WORLDS, qualificationsnotremoved. PARTHA SINGLEPOINT ATTENTION?/IGNORANCE CONFUSION DESTROYED?/DHANANJAYA/2.7reference. ARJUNA DELUSION GONE REMEMBRANCE RESTORED HISGRACE/ACHYUTA/FIRM NODOUBT/WILL DO WHAT HE SAYS, reversespriorrefusalfight. SANJAYA TO DHRITARASHTRA WONDROUS VASUDEVA PARTHA DIALOGUE HAIR END; VYASA GRACE DIRECT KRISHNA YOGALORD OWN SPEECH SUPREMESECRET. KING REPEATED SACRED WORD REMEMBRANCE JOY, THEN HARI WONDROUS FORM CH11 AMAZEMENT JOY/18.76reference. WHERE KRISHNA YOGALORD AND PARTHA BOWBEARER→FORTUNE VICTORY FLOURISHING STEADFAST RIGHTPOLICY/SANJAYA CONVICTION, closingARMEDACTION andparticularspeakerjudgementnotgeneralguarantee.",
+    "All3 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXVIII PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. SHANKARA/RAMANUJA distinct AGENCY/KNOWLEDGE UNITY/18.66 RELINQUISHMENT accounts compared asdifferentnotone doctrine, original Sanskrit sources18chapter/18.14fivecauses/18.16agency/18.20knowledge/18.66refuge. All8 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "excerpt: 'Eine eigenständige Bedeutungswiedergabe und ausführliche kontextuelle Erklärung aller 78 Verse im Schlusskapitel der Gita.'",
+      "after": "excerpt: 'Bedeutung und ausführliche kontextuelle Erklärung aller 78 Verse im Schlusskapitel der Gita, aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.'",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder.",
+      "after": "Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "Der Erhabene sprach:",
+      "after": "Der Erhabene Herr sprach:",
+      "occurrences": 1
+    },
+    {
+      "before": "während man Anhaftung und ihre Früchte aufgibt",
+      "after": "während man Anhaftung und die Früchte dieser Handlungen aufgibt",
+      "occurrences": 1
+    },
+    {
+      "before": "unter Verzicht auf Anhaftung und seine Frucht",
+      "after": "unter Verzicht auf Anhaftung und die Frucht des Handelns",
+      "occurrences": 1
+    },
+    {
+      "before": "während man Anhaftung und seine Frucht aufgibt",
+      "after": "während man Anhaftung und die Frucht des Handelns aufgibt",
+      "occurrences": 1
+    },
+    {
+      "before": "Wessen Gesinnung frei von egoistischem Beanspruchen und wessen Verständnis unbefleckt ist, der tötet, selbst wenn er diese Menschen tötet, weder noch wird er gebunden.",
+      "after": "Wessen Gesinnung frei von egoistischem Beanspruchen und wessen Verständnis unbefleckt ist, der tötet nicht und wird nicht gebunden, obwohl er diese Menschen tötet.",
+      "occurrences": 1
+    },
+    {
+      "before": "dreifache Verfassung",
+      "after": "dreifache Zusammensetzung",
+      "occurrences": 2
+    },
+    {
+      "before": "Ein rajasicher Handelnder",
+      "after": "Ein rajasischer Handelnder",
+      "occurrences": 1
+    },
+    {
+      "before": "Viehzucht",
+      "after": "Rinderhaltung",
+      "occurrences": 2
+    },
+    {
+      "before": "Besitzstreben",
+      "after": "Besitzdenken",
+      "occurrences": 2
+    },
+    {
+      "before": "Im Brahman feststehend, mit klarem und heiterem Selbst, trauert man weder noch begehrt man.",
+      "after": "Im Brahman feststehend, mit klarem und gelassenem Selbst, trauert man nicht und begehrt auch nicht.",
+      "occurrences": 1
+    },
+    {
+      "before": "Wer im Brahman feststeht, ist heiter, trauert nicht noch begehrt er, und betrachtet alle Wesen gleich.",
+      "after": "Wer im Brahman feststeht, ist gelassen, trauert nicht, begehrt nicht und betrachtet alle Wesen gleich.",
+      "occurrences": 1
+    },
+    {
+      "before": "selbst unwillig",
+      "after": "selbst wider Willen",
+      "occurrences": 2
+    },
+    {
+      "before": "wie auf ein Triebwerk gesetzt",
+      "after": "auf einen Mechanismus gesetzt",
+      "occurrences": 1
+    },
+    {
+      "before": "als wären sie auf ein Triebwerk gesetzt",
+      "after": "als wären sie auf einen Mechanismus gesetzt",
+      "occurrences": 1
+    },
+    {
+      "before": "Niemand unter den Menschen tut mir einen teureren Dienst als dieser Mensch, und niemand auf Erden wird mir teurer sein.",
+      "after": "Niemand unter den Menschen erweist mir einen willkommeneren Dienst als dieser Mensch, und niemand auf Erden wird mir lieber sein.",
+      "occurrences": 1
+    },
+    {
+      "before": "Krishna sagt, dass kein Mensch ihm einen teureren Dienst tut als der in 18.68 beschriebene Lehrer, und dass niemand auf Erden ihm teurer sein wird.",
+      "after": "Krishna sagt, dass kein Mensch ihm einen willkommeneren Dienst erweist als der in 18.68 beschriebene Lehrer und dass niemand auf Erden ihm lieber sein wird.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "b412db395c2c5f685748bfa2c6212a6477819a72ec453b94894ac1342160283a",
+  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c"
+}

@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Kapitel 18: Entsagung, Gnade und Arjunas Entscheidung'
-excerpt: 'Eine eigenständige Bedeutungswiedergabe und ausführliche kontextuelle Erklärung aller 78 Verse im Schlusskapitel der Gita.'
+excerpt: 'Bedeutung und ausführliche kontextuelle Erklärung aller 78 Verse im Schlusskapitel der Gita, aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.'
 scriptureChapterFor: bhagavad-gita
 chapter: 18
 tags:
@@ -13,7 +13,7 @@ sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 
 Krishna unterscheidet Entsagung von Verzicht, erklärt die Ursachen des Handelns und ordnet Erkenntnis, Handeln und den Handelnden nach den Gunas. Er legt die Pflichten der vier Varnas und die Erlangung des Brahman dar und gebietet dann Hingabe und Zuflucht bei ihm. Arjuna erklärt, dass er gehorchen wird. Sanjaya schließt, indem er Glück und Sieg dort bekräftigt, wo Krishna und der bogentragende Arjuna gegenwärtig sind.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 18.1
 
@@ -29,7 +29,7 @@ Arjuna bittet Krishna, *saṃnyāsa*, Entsagung, von *tyāga*, Verzicht, zu unte
 
 ### Bedeutung
 
-Der Erhabene sprach: Die Gelehrten verstehen unter Entsagung das Ablegen von Handlungen, die für ersehnte Ergebnisse unternommen werden. Die Einsichtigen beschreiben Verzicht als das Aufgeben der Früchte aller Handlungen.
+Der Erhabene Herr sprach: Die Gelehrten verstehen unter Entsagung das Ablegen von Handlungen, die für ersehnte Ergebnisse unternommen werden. Die Einsichtigen beschreiben Verzicht als das Aufgeben der Früchte aller Handlungen.
 
 ### Erklärung
 
@@ -69,7 +69,7 @@ Opfer, Geben und Askese sollen vollzogen und nicht aufgegeben werden. Krishna ne
 
 ### Bedeutung
 
-Selbst diese Handlungen sollten vollzogen werden, während man Anhaftung und ihre Früchte aufgibt. Dies ist mein festes und wohlbedachtes Urteil, Partha.
+Selbst diese Handlungen sollten vollzogen werden, während man Anhaftung und die Früchte dieser Handlungen aufgibt. Dies ist mein festes und wohlbedachtes Urteil, Partha.
 
 ### Erklärung
 
@@ -99,11 +99,11 @@ Verzicht ist rajasisch, wenn jemand eine Handlung aufgibt, weil sie schmerzhaft 
 
 ### Bedeutung
 
-Wenn vorgeschriebenes Handeln einfach deshalb vollzogen wird, weil es getan werden sollte, Arjuna, unter Verzicht auf Anhaftung und seine Frucht, gilt dieser Verzicht als sattvisch.
+Wenn vorgeschriebenes Handeln einfach deshalb vollzogen wird, weil es getan werden sollte, Arjuna, unter Verzicht auf Anhaftung und die Frucht des Handelns, gilt dieser Verzicht als sattvisch.
 
 ### Erklärung
 
-Sattvischer Verzicht besteht darin, vorgeschriebenes Handeln einfach deshalb zu vollziehen, weil es getan werden sollte, während man Anhaftung und seine Frucht aufgibt. Die Pflicht wird ausgeführt. Aufgegeben wird die Anhaftung daran, sie für sich selbst zu tun und ihr Ergebnis zu beanspruchen.
+Sattvischer Verzicht besteht darin, vorgeschriebenes Handeln einfach deshalb zu vollziehen, weil es getan werden sollte, während man Anhaftung und die Frucht des Handelns aufgibt. Die Pflicht wird ausgeführt. Aufgegeben wird die Anhaftung daran, sie für sich selbst zu tun und ihr Ergebnis zu beanspruchen.
 
 ## 18.10
 
@@ -179,7 +179,7 @@ Nachdem er fünf Ursachen genannt hat, weist Krishna die Ansicht zurück, dass a
 
 ### Bedeutung
 
-Wessen Gesinnung frei von egoistischem Beanspruchen und wessen Verständnis unbefleckt ist, der tötet, selbst wenn er diese Menschen tötet, weder noch wird er gebunden.
+Wessen Gesinnung frei von egoistischem Beanspruchen und wessen Verständnis unbefleckt ist, der tötet nicht und wird nicht gebunden, obwohl er diese Menschen tötet.
 
 ### Erklärung
 
@@ -189,11 +189,11 @@ Krishna sagt, dass jemand ohne egoistisches Beanspruchen und mit unbeflecktem Ve
 
 ### Bedeutung
 
-Erkenntnis, das zu Erkennende und der Erkennende bilden den dreifachen Antrieb zum Handeln. Werkzeug, Handlung und Handelnder bilden die dreifache Verfassung des Handelns.
+Erkenntnis, das zu Erkennende und der Erkennende bilden den dreifachen Antrieb zum Handeln. Werkzeug, Handlung und Handelnder bilden die dreifache Zusammensetzung des Handelns.
 
 ### Erklärung
 
-Erkenntnis, ihr Gegenstand und der Erkennende bilden den dreifachen Antrieb, der zum Handeln veranlasst. Werkzeug, Handlung und Handelnder bilden die dreifache Verfassung, durch die Handeln ausgeführt wird. Krishna trennt das Erkennen, das einer Tat vorausgeht, von Mittel, Tat und Täter, die an ihrer Ausführung beteiligt sind.
+Erkenntnis, ihr Gegenstand und der Erkennende bilden den dreifachen Antrieb, der zum Handeln veranlasst. Werkzeug, Handlung und Handelnder bilden die dreifache Zusammensetzung, durch die Handeln ausgeführt wird. Krishna trennt das Erkennen, das einer Tat vorausgeht, von Mittel, Tat und Täter, die an ihrer Ausführung beteiligt sind.
 
 ## 18.19
 
@@ -283,7 +283,7 @@ Ein Handelnder, der anhaftet, die Frucht des Handelns sucht, gierig, verletzend 
 
 ### Erklärung
 
-Ein rajasicher Handelnder haftet an, sucht die Frucht, ist gierig, verletzend und unrein und wechselt zwischen Hochgefühl und Gram. Krishna verbindet das Verlangen nach Ergebnissen mit diesen Eigenschaften des Verhaltens und der Reaktion. Die Beschreibung steht im Gegensatz zum unangehafteten und gleichmütigen Handelnden in 18.26.
+Ein rajasischer Handelnder haftet an, sucht die Frucht, ist gierig, verletzend und unrein und wechselt zwischen Hochgefühl und Gram. Krishna verbindet das Verlangen nach Ergebnissen mit diesen Eigenschaften des Verhaltens und der Reaktion. Die Beschreibung steht im Gegensatz zum unangehafteten und gleichmütigen Handelnden in 18.26.
 
 ## 18.28
 
@@ -449,11 +449,11 @@ Das Werk des Kshatriya umfasst Mut, Tatkraft, Ausdauer, Tüchtigkeit, die Weiger
 
 ### Bedeutung
 
-Ackerbau, Viehzucht und Handel sind das aus der Natur entstehende Werk des Vaishya. Werk, das im Dienen besteht, ist gleichermaßen das aus der Natur entstehende Werk des Shudra.
+Ackerbau, Rinderhaltung und Handel sind das aus der Natur entstehende Werk des Vaishya. Werk, das im Dienen besteht, ist gleichermaßen das aus der Natur entstehende Werk des Shudra.
 
 ### Erklärung
 
-Krishna weist Ackerbau, Viehzucht und Handel dem Vaishya zu und Werk, das im Dienen besteht, dem Shudra. Beides wird als aus ihrer jeweiligen Natur entstehend beschrieben. Dies vervollständigt die in 18.41 begonnene Darlegung des Werkes der vier Varnas.
+Krishna weist Ackerbau, Rinderhaltung und Handel dem Vaishya zu und Werk, das im Dienen besteht, dem Shudra. Beides wird als aus ihrer jeweiligen Natur entstehend beschrieben. Dies vervollständigt die in 18.41 begonnene Darlegung des Werkes der vier Varnas.
 
 ## 18.45
 
@@ -539,21 +539,21 @@ Der Übende lebt in Einsamkeit, isst leicht, zügelt Rede, Körper und Geist, bl
 
 ### Bedeutung
 
-– Egoismus, herrschsüchtige Macht, Hochmut, Begierde, Zorn und Besitzstreben loslassend, frei von „mein“ und im Frieden, wird man fähig, im Brahman festzustehen.
+– Egoismus, herrschsüchtige Macht, Hochmut, Begierde, Zorn und Besitzdenken loslassend, frei von „mein“ und im Frieden, wird man fähig, im Brahman festzustehen.
 
 ### Erklärung
 
-Der Übende gibt Egoismus, herrschsüchtige Macht, Hochmut, Begierde, Zorn und Besitzstreben auf. Frei vom Anspruch „mein“ und im Frieden, wird ein solcher Mensch fähig, im Brahman festzustehen. Dies vervollständigt den Satz von 18.51–53.
+Der Übende gibt Egoismus, herrschsüchtige Macht, Hochmut, Begierde, Zorn und Besitzdenken auf. Frei vom Anspruch „mein“ und im Frieden, wird ein solcher Mensch fähig, im Brahman festzustehen. Dies vervollständigt den Satz von 18.51–53.
 
 ## 18.54
 
 ### Bedeutung
 
-Im Brahman feststehend, mit klarem und heiterem Selbst, trauert man weder noch begehrt man. Gleichmütig gegen alle Wesen, erlangt man höchste Hingabe an mich.
+Im Brahman feststehend, mit klarem und gelassenem Selbst, trauert man nicht und begehrt auch nicht. Gleichmütig gegen alle Wesen, erlangt man höchste Hingabe an mich.
 
 ### Erklärung
 
-Wer im Brahman feststeht, ist heiter, trauert nicht noch begehrt er, und betrachtet alle Wesen gleich. Krishna sagt, dass ein solcher Mensch höchste Hingabe an ihn erlangt. Der Vers verbindet den Zustand der Brahman-Verwirklichung mit der Erlangung der höchsten Hingabe.
+Wer im Brahman feststeht, ist gelassen, trauert nicht, begehrt nicht und betrachtet alle Wesen gleich. Krishna sagt, dass ein solcher Mensch höchste Hingabe an ihn erlangt. Der Vers verbindet den Zustand der Brahman-Verwirklichung mit der Erlangung der höchsten Hingabe.
 
 ## 18.55
 
@@ -609,21 +609,21 @@ Krishna nennt den egoistischen Entschluss „Ich werde nicht kämpfen“ vergebl
 
 ### Bedeutung
 
-Gebunden durch dein eigenes, aus deiner Natur entstehendes Werk, Sohn der Kunti, wirst du selbst unwillig tun, was du jetzt aus Verblendung nicht tun willst.
+Gebunden durch dein eigenes, aus deiner Natur entstehendes Werk, Sohn der Kunti, wirst du selbst wider Willen tun, was du jetzt aus Verblendung nicht tun willst.
 
 ### Erklärung
 
-Arjuna ist durch Werk gebunden, das aus seiner eigenen Natur entsteht. Krishna sagt, dass er, selbst unwillig, das ausführen wird, was er jetzt aus Verblendung verweigert. Der Vers setzt die Aussage von 18.59 fort, dass seine Natur ihn zum Kämpfen zwingen wird.
+Arjuna ist durch Werk gebunden, das aus seiner eigenen Natur entsteht. Krishna sagt, dass er, selbst wider Willen, das ausführen wird, was er jetzt aus Verblendung verweigert. Der Vers setzt die Aussage von 18.59 fort, dass seine Natur ihn zum Kämpfen zwingen wird.
 
 ## 18.61
 
 ### Bedeutung
 
-Der Herr wohnt im Herzen aller Wesen, Arjuna, und lässt alle Wesen durch seine Maya kreisen, wie auf ein Triebwerk gesetzt.
+Der Herr wohnt im Herzen aller Wesen, Arjuna, und lässt alle Wesen durch seine Maya kreisen, auf einen Mechanismus gesetzt.
 
 ### Erklärung
 
-Der Herr wohnt im Herzen jedes Wesens und lässt die Wesen durch seine Maya kreisen, als wären sie auf ein Triebwerk gesetzt. Das Bild beschreibt die göttliche Lenkung verkörperter Wesen. Es folgt der Darlegung, dass Arjuna von seiner eigenen Natur gezwungen wird, und geht der Aufforderung voraus, bei diesem Herrn Zuflucht zu nehmen.
+Der Herr wohnt im Herzen jedes Wesens und lässt die Wesen durch seine Maya kreisen, als wären sie auf einen Mechanismus gesetzt. Das Bild beschreibt die göttliche Lenkung verkörperter Wesen. Es folgt der Darlegung, dass Arjuna von seiner eigenen Natur gezwungen wird, und geht der Aufforderung voraus, bei diesem Herrn Zuflucht zu nehmen.
 
 ## 18.62
 
@@ -699,11 +699,11 @@ Wer dieses höchste Geheimnis unter Krishnas Hingebungsvollen erklärt, mit höc
 
 ### Bedeutung
 
-Niemand unter den Menschen tut mir einen teureren Dienst als dieser Mensch, und niemand auf Erden wird mir teurer sein.
+Niemand unter den Menschen erweist mir einen willkommeneren Dienst als dieser Mensch, und niemand auf Erden wird mir lieber sein.
 
 ### Erklärung
 
-Krishna sagt, dass kein Mensch ihm einen teureren Dienst tut als der in 18.68 beschriebene Lehrer, und dass niemand auf Erden ihm teurer sein wird. Die gepriesene Tat ist das Erklären dieses höchsten Geheimnisses unter seinen Hingebungsvollen mit Hingabe.
+Krishna sagt, dass kein Mensch ihm einen willkommeneren Dienst erweist als der in 18.68 beschriebene Lehrer und dass niemand auf Erden ihm lieber sein wird. Die gepriesene Tat ist das Erklären dieses höchsten Geheimnisses unter seinen Hingebungsvollen mit Hingabe.
 
 ## 18.70
 
@@ -799,6 +799,6 @@ Sanjaya erklärt, dass dort, wo Krishna, Herr des Yoga, und Arjuna, Träger des 
 
 1. **Bhagavad Gita, Kapitel 18, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Quelle werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XVIII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XVIII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
 
 3. **Ursprüngliche Sanskritkommentare zu Kapitel 18.** Shankara und Ramanuja geben unterschiedliche Lesarten von Täterschaft, der durch Erkenntnis wahrgenommenen Einheit und dem Verzicht in 18.66. Die vergleichenden Erklärungen benennen diese Unterschiede, statt sie als eine einzige Lehre zu behandeln. [Kommentare zu Kapitel 18](https://www.bhagavadgita.eu/en/?cat=7); [fünf Ursachen, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [Täterschaft, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [Erkenntnis, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [Zuflucht, 18.66](https://www.bhagavadgita.eu/en/?p=5529).

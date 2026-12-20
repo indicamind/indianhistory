@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
   "completeProseCompared": true,
   "comparedVersePairs": 27,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Repair singular/plural antecedent in14.2, render sattva as ILLUMINATING rather than merely shining in14.6, and clarify PERSONAL PRAISE is praise directed at the person rather than self-praise in14.24. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Repair singular/plural antecedent in14.2, render sattva as ILLUMINATING rather than merely shining in14.6, and clarify PERSONAL PRAISE is praise directed at the person rather than self-praise in14.24. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain THREE STRANDS SATTVA RAJAS TAMAS fromNATURE bind IMPERISHABLE EMBODIED SELF, effectsCONDUCT/KNOWLEDGE/REBIRTH/RELEASE, Arjuna RECOGNITION question, CHARACTERISTICS AND UNWAVERING HIM DEVOTION, no completeedition/releaseclaim.",
     "14.1–14.4 retain AGAIN HIGHEST KNOWLEDGE BEST FORM/ALL SAGES SUPREME PERFECTION FROM HERE, liberationbeyondbirthcreation/distressdissolution. REFUGE KNOWLEDGE/SADHARMYA LIKENESS TO HIS NATURE/NO BIRTH CREATION NO SUFFERING DISSOLUTION, likenessnotidentity. GREAT BRAHMAN HIS WOMB/HE PLACE SEED/ALLBEINGS BIRTH/BHARATA, generatingnature+divineseedconjunction. ALLFORMS ALLWOMBS/KUNTI son/GREAT BRAHMAN COMMONWOMB/HE SEEDGIVING FATHER, allbirthformssourcedespitedifferences.",
     "14.5–14.9 retain THREE NATUREBORN GUNAS BIND IMPERISHABLE SELF BODY/MIGHTYARMS, imperishabilityaloneNOT freedom. SATTVA PURE ILLUMINATES NO DISORDER/SINLESSONE/BINDS ATTACHMENT HAPPINESS AND KNOWLEDGE, desirablequalitiesstillbinding/beyondallthree. RAJAS PASSION ARISE WITH CRAVING ATTACHMENT/BINDS ACTION ATTACHMENT/KUNTI son, desireactivityresults. TAMAS BORN IGNORANCE DELUDES ALLBODIED/BHARATA/BINDS HEEDLESSNESS LAZINESS SLEEP, not just restneutral. SATTVA HAPPINESS/RAJAS ACTION/TAMAS COVER KNOWLEDGE HEEDLESSNESS, eachobjectmannerdistinct.",
@@ -72,5 +72,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter14."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "e6a95c1251622f514b97ecb401e23f356b9035a707324304098a8e5c345b13c5",
+  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c"
 }

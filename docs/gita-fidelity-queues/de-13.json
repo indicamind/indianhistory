@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
   "completeProseCompared": true,
   "comparedVersePairs": 35,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -21,7 +21,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, complete numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly names English and is retained. Preserve SOCIAL gatherings, grammatical encounter with reality, GOOD AND EVIL wombs in Explanation distinct from favourable/unfavourable Meaning, and complete negation of BOTH acting AND staining in13.32 rather than broken weder-noch grammar. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, complete numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly names English and is retained. Preserve SOCIAL gatherings, grammatical encounter with reality, GOOD AND EVIL wombs in Explanation distinct from favourable/unfavourable Meaning, and complete negation of BOTH acting AND staining in13.32 rather than broken weder-noch grammar. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain BODY FIELD/CONSTITUENTS/KNOWLEDGE QUALITIES/BRAHMAN/NATURE/EXPERIENCER/LIBERATION, NATURE ACTS versus SELF NEITHER ACTS NOR STAINED. Full numbering note retains ARJUNA QUESTION13.1/35 VERSES/KRISHNA REPLY13.2 HERE, othereditions OMIT OR UNNUMBER QUESTION/START REPLY13.1/ALL LATER REFERENCES ONE LOWER, allcurrent35 identifiersunchanged.",
     "13.1–13.7 retain THREE PAIRS NATURE SPIRIT/FIELD KNOWER/KNOWLEDGE KNOWABLE/KESHAVA, no assumedidentity. BODY FIELD/KUNTI son/CONSCIOUS SELF KNOWER, sensations/actions/changesKNOWN. KRISHNA ALSO KNOWER EVERYFIELD/BHARATA/KNOW FIELD+KNOWER TRUEKNOWLEDGE, SHANKARA ONESELF APPARENT MANY THROUGH BODY LIMITS versus RAMANUJA DISTINCT INDIVIDUAL SELVES AND LORD KNOWS GOVERNS ALL[3]. BRIEF fieldnature/modifications/origins/knoweridentitypowers. SAGES VARIOUS HYMNS/REASONED BRAHMAN STATEMENTS, BRAHMA-SUTRA-PADA formulations MAY BE BRAHMA SUTRAS furtherinterpretivequestionnotdefinitecitation. FIVE GREAT ELEMENTS/EGO/UNDERSTANDING/UNMANIFEST/TEN SENSES FIVEPERCEPTION+FIVEACTION/ONE MIND/FIVE OBJECTS, ALL FIELD NOT KNOWER. DESIRE AVERSION PLEASURE PAIN/BODILY AGGREGATE/AWARENESS WITHIN/SUSTAINING RESOLVE, consciousness functioning herefield distinguishedfromknower.",
     "13.8–13.12 retain HUMILITY/NOPRETENCE/NONINJURY/PATIENCE/STRAIGHTFORWARDNESS/TEACHER SERVICE/PURITY/STEADINESS/SELFRESTRAINT, ethicaldisciplines requiredknowledge. DISPASSION SENSEOBJECTS/NO EGOISM/REPEATED BIRTH DEATH OLDAGE ILLNESS SUFFERING LIMITATION, mortalvulnerability notneutralised. NONATTACHMENT/NO POSSESSIVE CHILD SPOUSE HOME CLING/EVEN DESIRED UNDESIRED EVENTS, literal domesticattachmentsrenounced. UNSWERVING HIM DEVOTION UNDIVIDED YOGA/SECLUDED PLACE LIKING/LITTLE DELIGHT CROWDED SOCIAL GATHERINGS, devotionandactualsolitude. CONSTANCY SELFKNOWLEDGE/PURPOSE REALITYKNOWLEDGE INSIGHT/ENTIRE13.8LIST CALLED KNOWLEDGE/OTHERWISE IGNORANCE, preparesandmaintainsrealisationliberation.",
@@ -72,5 +72,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter13."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "838582dd2d309dcbf6c4a3f69d284f1e3b2ee41f89fce07b4d754f7b2cf0777f",
+  "correctionsAppliedAtCommitBaseline": "0956413c6dd1ec5119915e27cd7bd9a15eba7d4c"
 }

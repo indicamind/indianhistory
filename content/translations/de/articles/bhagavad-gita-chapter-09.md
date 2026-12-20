@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 9: die Lehre im Herzen der Hingabe'
 excerpt: >-
-  Eigenständige Bedeutungswiedergaben und Erklärungen zu allen 34 Versen über
-  göttliche Gegenwart, Opfergabe, Zuflucht und die Reichweite der Hingabe.
+  Bedeutungswiedergaben und Erklärungen zu allen 34 Versen über göttliche
+  Gegenwart, Opfergabe, Zuflucht und die Reichweite der Hingabe, aus den eigens
+  verfassten englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 9
 tags:
@@ -15,7 +16,7 @@ sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 
 Krishna nennt diese Lehre königliches Wissen und ein königliches Geheimnis. Er beschreibt sein Verhältnis zur Welt, zur Schöpfung, zum Opfer und zu den Göttern und unterscheidet die Ziele, die durch verschiedene Formen der Verehrung erreicht werden. Er verheißt denen, die bei ihm Zuflucht suchen, dass sie ihn erreichen, und gebietet Arjuna, Geist, Hingabe, Verehrung und Ehrerbietung auf ihn zu richten.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 9.1
 
@@ -65,7 +66,7 @@ Und doch weilen die Wesen nicht in mir. Sieh mein souveränes Yoga: Mein Selbst 
 
 ### Erklärung
 
-Krishna sagt nun, dass die Wesen nicht in ihm weilen, nachdem er in 9.4 erklärt hat, dass sie es tun. Er ruft Arjuna auf, sein souveränes Yoga zu schauen. Sein Selbst trägt die Wesen und bringt sie hervor, während es in ihnen unbegründet bleibt. Die gepaarten Aussagen beschreiben seine Macht, sowohl die Welt zu erhalten als auch von dem Verhältnis des Wohnens frei zu bleiben, das von ihren Wesen ausgesagt wird.
+Krishna sagt nun, dass die Wesen nicht in ihm weilen, nachdem er in 9.4 erklärt hat, dass sie es tun. Er ruft Arjuna auf, sein souveränes Yoga zu schauen. Sein Selbst trägt die Wesen und bringt sie hervor, ohne in ihnen seinen Sitz zu haben. Die gepaarten Aussagen beschreiben seine Macht, sowohl die Welt zu erhalten als auch von dem Verhältnis des Wohnens frei zu bleiben, das von ihren Wesen ausgesagt wird.
 
 ## 9.6
 
@@ -265,7 +266,7 @@ Die den Göttern Hingegebenen gehen zu den Göttern; die den Ahnen Hingegebenen 
 
 ### Erklärung
 
-Die Verehrung bestimmt das Ziel. Wer den Göttern hingegeben ist, erreicht die Götter, wer den Ahnen hingegeben ist, erreicht die Ahnen, und wer Geister verehrt, erreicht Geister. Krishnas Verehrer kommen zu ihm. Der Vers nennt vier entsprechende Ergebnisse und unterscheidet das Erlangen seiner von den übrigen. Er setzt seine Darlegung über die Verehrung fort, die ohne Kenntnis des Herrn aller Opfer auf andere Wesen gerichtet wird.
+Die Verehrung bestimmt das Ziel. Wer den Göttern hingegeben ist, erreicht die Götter, wer den Ahnen hingegeben ist, erreicht die Ahnen, und wer Geister verehrt, erreicht Geister. Krishnas Verehrer kommen zu ihm. Der Vers nennt vier entsprechende Ergebnisse und unterscheidet das Erlangen Krishnas von den übrigen. Er setzt seine Darlegung über die Verehrung fort, die ohne Kenntnis des Herrn aller Opfer auf andere Wesen gerichtet wird.
 
 ## 9.26
 
@@ -275,7 +276,7 @@ Wer mir ein Blatt, eine Blume, eine Frucht oder Wasser mit Hingabe darbringt: Ic
 
 ### Erklärung
 
-Krishna nimmt ein Blatt, eine Blume, eine Frucht oder Wasser an, wenn es von einem gezügelten und aufrichtigen Menschen mit Hingabe dargebracht wird. *Bhakti* erscheint in der Beschreibung sowohl der Handlung als auch des Gebenden. *Aśnāmi* bedeutet wörtlich „ich esse“ oder „ich genieße“ und beschreibt seine Annahme der Gabe. Die genannten Dinge sind einfach, während Hingabe und die Verfassung des Gebenden ihre Darbringung auszeichnen.
+Krishna nimmt ein Blatt, eine Blume, eine Frucht oder Wasser an, wenn es von einem gezügelten und aufrichtigen Menschen mit Hingabe dargebracht wird. *Bhakti* erscheint in der Beschreibung sowohl der Handlung als auch des Gebenden. *Aśnāmi* bedeutet wörtlich „ich esse“ oder „ich nehme zu mir“ und beschreibt seine Annahme der Gabe. Die genannten Dinge sind einfach, während Hingabe und die Verfassung des Gebenden ihre Darbringung auszeichnen.
 
 ## 9.27
 
@@ -361,6 +362,6 @@ Krishna gebietet Arjuna, seinen Geist auf ihn zu richten, sein Hingegebener zu w
 
 1. **Die Bhagavad Gita, Kapitel 9, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der ursprünglichen Sammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel IX.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die obigen Bedeutungswiedergaben und Erklärungen sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel IX.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die obigen Bedeutungswiedergaben und Erklärungen sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara und Shridhara, Sanskritkommentare zu Bhagavad Gita 9.32.** Ihre Erklärungen zu *pāpa-yoni* und den genannten gesellschaftlichen Gruppen werden in der Anmerkung zu diesem Vers verglichen. Die klassischen Sanskritkommentare werden unmittelbar herangezogen; die deutsche Erklärung hier ist neu verfasst. [Originalkommentare](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara und Shridhara, Sanskritkommentare zu Bhagavad Gita 9.32.** Ihre Erklärungen zu *pāpa-yoni* und den genannten gesellschaftlichen Gruppen werden in der Anmerkung zu diesem Vers verglichen. Die englische Erklärung wurde unter unmittelbarer Heranziehung der klassischen Sanskritkommentare neu verfasst; die deutsche Erklärung hier übersetzt diesen englischen Text. [Originalkommentare](https://www.bhagavadgita.eu/en/?p=4005).

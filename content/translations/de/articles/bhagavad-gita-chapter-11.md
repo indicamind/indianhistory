@@ -15,7 +15,7 @@ sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 
 Arjuna bittet darum, Krishnas Weltgestalt zu sehen, und empfängt das göttliche Auge, das nötig ist, um sie zu schauen. Er sieht Götter, Welten und Krieger in ihre verschlingenden Münder eintreten. Krishna erklärt sich selbst zur Zeit, dem Zerstörer der Welten, und gebietet Arjuna, sich zu erheben und die bereits von ihm erschlagenen Krieger zu töten. Arjuna preist Krishna, bittet um Vergebung und ersucht um eine mildere Gestalt. Das Kapitel schließt mit der Forderung nach ungeteilter Hingabe.
 
-Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
 
 ## 11.1
 
@@ -155,7 +155,7 @@ Da neigte Dhananjaya, von Staunen erfüllt und mit gesträubten Körperhaaren, s
 
 ### Erklärung
 
-Arjuna ist von Staunen erfüllt, seine Haare sträuben sich, und er neigt sein Haupt mit zusammengelegten Händen. Dhananjaya ist ein weiterer Name für ihn. Sanjaya beschreibt diese körperlichen Zeichen der Bestürzung und Ehrfurcht, bevor er Arjunas eigene Worte wiedergibt. Arjuna nennt dann die Götter, Weisen und Wesen, die er in der Gestalt sieht, und erklärt, dass er keine ihrer Grenzen finden kann.
+Arjuna ist von Staunen erfüllt, seine Haare sträuben sich, und er neigt sein Haupt mit zusammengelegten Händen. Dhananjaya ist ein weiterer Name für ihn. Sanjaya beschreibt diese körperlichen Zeichen des Staunens und der Ehrfurcht, bevor er Arjunas eigene Worte wiedergibt. Arjuna nennt dann die Götter, Weisen und Wesen, die er in der Gestalt sieht, und erklärt, dass er keine ihrer Grenzen finden kann.
 
 ## 11.15
 
@@ -285,7 +285,7 @@ Sie stürzen in deine furchtbaren Münder, schrecklich durch Fangzähne. Manche 
 
 ### Erklärung
 
-Die in 11.26 genannten Krieger stürzen in Krishnas mit Fangzähnen besetzte Münder. Manche werden zwischen den Zähnen eingeklemmt, mit zermalmten Köpfen. Die Schau zeigt den Tod Bhishmas, Dronas, Karnas, der Söhne Dhritarashtras und von Kriegern auf Arjunas eigener Seite. Diese benennbaren Personen treten in die zerstörerische göttliche Gestalt ein, die Arjuna beschrieben hat.
+Die in 11.26 genannten Krieger stürzen in Krishnas mit Fangzähnen besetzte Münder. Manche werden zwischen den Zähnen eingeklemmt, mit in Stücke zermalmten Köpfen. Die Schau zeigt den Tod Bhishmas, Dronas, Karnas, der Söhne Dhritarashtras und von Kriegern auf Arjunas eigener Seite. Diese benennbaren Personen treten in die zerstörerische göttliche Gestalt ein, die Arjuna beschrieben hat.
 
 ## 11.28
 
@@ -345,17 +345,17 @@ Darum erhebe dich, gewinne Ruhm, besiege deine Feinde und genieße ein blühende
 
 ### Erklärung
 
-Krishna befiehlt Arjuna, sich zu erheben, Ruhm zu gewinnen, seine Feinde zu besiegen und ein blühendes Königreich zu genießen. Er sagt, er habe die Gegner bereits erschlagen und Arjuna solle bloß sein Werkzeug sein. Savyasachin preist Arjunas Fähigkeit, den Bogen mit beiden Händen zu führen. Diesem geschickten Krieger wird nun befohlen, den Sieg zu vollenden, dessen Opfer Krishna bereits für getötet erklärt.
+Krishna befiehlt Arjuna, sich zu erheben, Ruhm zu gewinnen, seine Feinde zu besiegen und ein blühendes Königreich zu genießen. Er sagt, er habe die Gegner bereits erschlagen und Arjuna solle bloß sein Werkzeug sein. Savyasachin preist Arjunas Fähigkeit, den Bogen mit jeder der beiden Hände zu führen. Diesem geschickten Krieger wird nun befohlen, den Sieg zu vollenden, dessen Opfer Krishna bereits für getötet erklärt.
 
 ## 11.34
 
 ### Bedeutung
 
-Schlage Drona, Bhishma, Jayadratha, Karna und die anderen Kriegerhelden nieder, denen ich bereits den Tod gegeben habe. Zittere nicht. Kämpfe: Du wirst deine Feinde in der Schlacht besiegen.
+Schlage Drona, Bhishma, Jayadratha, Karna und die anderen Kriegerhelden nieder, die ich bereits erschlagen habe. Zittere nicht. Kämpfe: Du wirst deine Feinde in der Schlacht besiegen.
 
 ### Erklärung
 
-Krishna nennt Drona, Bhishma, Jayadratha und Karna unter den Kriegern, die Arjuna niederschlagen muss. Drona ist sein Lehrer und Bhishma sein verehrter Ältester. Krishna sagt erneut, dass er ihnen bereits den Tod gegeben hat. Er befiehlt Arjuna, sein Zittern zu überwinden und zu kämpfen, und verheißt ihm den Sieg über seine Feinde in der Schlacht. Die Namen bestimmen das Töten, das von ihm verlangt wird.
+Krishna nennt Drona, Bhishma, Jayadratha und Karna unter den Kriegern, die Arjuna niederschlagen muss. Drona ist sein Lehrer und Bhishma sein verehrter Ältester. Krishna sagt erneut, dass er sie bereits erschlagen hat. Er befiehlt Arjuna, sein Zittern zu überwinden und zu kämpfen, und verheißt ihm den Sieg über seine Feinde in der Schlacht. Die Namen bestimmen das Töten, das von ihm verlangt wird.
 
 ## 11.35
 
@@ -551,7 +551,7 @@ Krishna wiederholt, dass die Veden, Askese, Gaben und Opfer einen Menschen nicht
 
 ### Bedeutung
 
-Doch durch ungeteilte Hingabe, Arjuna, kann ich auf diese Weise erkannt, wahrhaft gesehen und betreten werden, Feindebezwinger.
+Doch durch ungeteilte Hingabe, Arjuna, ist es möglich, mich auf diese Weise zu erkennen, wahrhaft zu sehen und in mich einzugehen, Versenger der Feinde.
 
 ### Erklärung
 
@@ -561,7 +561,7 @@ Krishna erklärt, dass ungeteilte Hingabe es ermöglicht, ihn zu erkennen, wahrh
 
 ### Bedeutung
 
-Wer für mich handelt, mich als höchstes Ziel hält, mir ergeben ist, frei von Anhaftung ist und keinem Wesen Feindseligkeit entgegenbringt – dieser Mensch kommt zu mir, Pandava.
+Wer für mich handelt, mich zum höchsten Ziel nimmt, mir ergeben ist, frei von Anhaftung ist und keinem Wesen Feindseligkeit entgegenbringt – dieser Mensch kommt zu mir, Pandava.
 
 ### Erklärung
 
@@ -571,4 +571,4 @@ Krishna nennt fünf Bedingungen für den Menschen, der zu ihm kommt: für ihn ha
 
 1. **Bhagavad Gita, Kapitel 11, Sanskritquelle.** Das angezeigte Devanagari und seine erzeugte IAST-Transliteration folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der ursprünglichen Sammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XI.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XI.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

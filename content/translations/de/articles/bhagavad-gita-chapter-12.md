@@ -1,9 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 12: Hingabe, Übung und die Eigenschaften eines Hingebungsvollen'
 excerpt: >-
-  Eine eigenständig verfasste Bedeutungswiedergabe und Erklärung im Kontext zu
-  allen 20 Versen über Hingabe, unterschiedliche Fähigkeiten zur Übung und die
-  Führung eines hingegebenen Lebens.
+  Bedeutung und Erklärung im Kontext zu allen 20 Versen über Hingabe,
+  unterschiedliche Fähigkeiten zur Übung und die Führung eines hingegebenen
+  Lebens, aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 12
 tags:
@@ -16,7 +16,7 @@ sourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1
 
 Arjuna fragt, ob die Hingebungsvollen Krishnas oder die Verehrer des unvergänglichen Unoffenbaren die Vollkommensten im Yoga sind. Krishna gibt sein Urteil ab, beschreibt die Schwierigkeit des Weges zum Unoffenbaren und legt aufeinanderfolgende Übungen der Sammlung, der wiederholten Praxis, des geweihten Handelns und des Loslassens der Früchte dar. Anschließend zählt er die Eigenschaften der Hingebungsvollen auf, die ihm lieb sind.
 
-Jede **Bedeutung** gibt das Sanskrit auf Grundlage der englischen Fassung im Deutschen wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt das Sanskrit auf Grundlage der englischen Fassung im Deutschen wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 12.1
 
@@ -52,11 +52,11 @@ Der verehrte Gegenstand wird als unvergänglich, unbeschreiblich, unoffenbar, al
 
 ### Bedeutung
 
-—indem sie ihre Sinne vollständig gezügelt haben, überall eine gleichmütige Einsicht bewahren und sich am Wohl aller Wesen erfreuen, gelangen auch sie allein zu mir.
+—indem sie ihre Sinne vollständig gezügelt haben, überall eine gleichmütige Einsicht bewahren und sich am Wohl aller Wesen erfreuen, gelangen auch sie zu mir allein.
 
 ### Erklärung
 
-Jene, die das Unvergängliche verehren, zügeln alle ihre Sinne, bewahren überall eine gleiche Einsicht und erfreuen sich am Wohl aller Wesen. Krishna sagt, dass auch sie allein zu ihm gelangen. Dies vollendet den in 12.3 begonnenen Satz und nennt sowohl das erforderliche Verhalten als auch das Ergebnis dieser Übung.
+Jene, die das Unvergängliche verehren, zügeln alle ihre Sinne, bewahren überall eine gleiche Einsicht und erfreuen sich am Wohl aller Wesen. Krishna sagt, dass auch sie zu ihm allein gelangen. Dies vollendet den in 12.3 begonnenen Satz und nennt sowohl das erforderliche Verhalten als auch das Ergebnis dieser Übung.
 
 ## 12.5
 
@@ -152,11 +152,11 @@ Krishna beginnt, die Eigenschaften eines ihm lieben Hingebungsvollen aufzuzähle
 
 ### Bedeutung
 
-—wer stets zufrieden, im Yoga geübt, selbstbeherrscht und fest im Entschluss ist, mit Geist und Verstehen mir dargebracht: Dieser Hingebungsvolle ist mir lieb.
+—wer stets zufrieden, im Yoga diszipliniert, selbstbeherrscht und fest im Entschluss ist, mit Geist und Verstehen mir dargebracht: Dieser Hingebungsvolle ist mir lieb.
 
 ### Erklärung
 
-Der Hingebungsvolle ist stets zufrieden, im Yoga geübt, selbstbeherrscht und fest im Entschluss. Geist und Verstehen sind Krishna dargebracht. Krishna sagt, dass ein solcher Hingebungsvoller ihm lieb ist. Dies vollendet die in 12.13 begonnene Beschreibung und begründet den Kehrvers, der sich durch den Rest des Kapitels zieht.
+Der Hingebungsvolle ist stets zufrieden, im Yoga diszipliniert, selbstbeherrscht und fest im Entschluss. Geist und Verstehen sind Krishna dargebracht. Krishna sagt, dass ein solcher Hingebungsvoller ihm lieb ist. Dies vollendet die in 12.13 begonnene Beschreibung und begründet den Kehrvers, der sich durch den Rest des Kapitels zieht.
 
 ## 12.15
 
@@ -172,7 +172,7 @@ Der Hingebungsvolle verstört weder die Welt, noch wird er von ihr verstört. Ei
 
 ### Bedeutung
 
-Der Hingebungsvolle, der frei von Ansprüchen, rein, fähig, unparteiisch und unerschüttert ist und der alle Unternehmungen aufgibt, ist mir lieb.
+Der Hingebungsvolle, der frei von Ansprüchen, rein, fähig, unparteiisch und frei von Bedrängnis ist und der alle Unternehmungen aufgibt, ist mir lieb.
 
 ### Erklärung
 
@@ -222,6 +222,6 @@ Krishna nennt jene, die diesem als nektargleich beschriebenen Dharma folgen, üb
 
 1. **Die Bhagavad Gita, Kapitel 12, Sanskrittext.** Das angezeigte Devanagari und seine erzeugte IAST-Umschrift folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare der Ausgangssammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel XII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 
 3. **Shankara und Ramanuja, ursprüngliche Sanskritkommentare zu Kapitel 12.** Ihre gegensätzlichen Bestimmungen des Unoffenbaren in 12.1–4 begründen die Deutungsanmerkung zu 12.3; die praktischen Vergleiche des Kapitels werden in ihrer unmittelbaren Abfolge gelesen. Moderne Übersetzungen auf der Forschungsseite werden nicht wiedergegeben. [Ursprüngliche Kommentare und Kapiteltext](https://www.bhagavadgita.eu/en/?cat=13); [Sanskritkommentare zu 12.12](https://www.bhagavadgita.eu/en/?p=4718).

@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 10: göttliche Herrlichkeit in der Welt erkennen'
 excerpt: >-
-  Eigenständige Bedeutungen und kontextbezogene Erklärungen zu allen 42 Versen
-  über göttliche Erscheinungsformen und die Praxis des Erkennens.
+  Bedeutungen und kontextbezogene Erklärungen zu allen 42 Versen über göttliche
+  Erscheinungsformen und die Praxis des Erkennens, aus den eigens verfassten
+  englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 10
 tags:
@@ -15,7 +16,7 @@ sourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a
 
 Krishna beschreibt seine Größe und das Verständnis, das er seinen Verehrern gibt. Arjuna fragt, welche Formen und Erscheinungen er betrachten soll. Krishna nennt Beispiele unter Göttern, Weisen, Tieren, Herrschern, Naturerscheinungen, Wörtern und menschlichen Eigenschaften, darunter Königtum, Strafe und Glücksspiel. Er schließt mit der Aussage, dass er die ganze Welt mit einem einzigen Teil seiner selbst trägt.
 
-Jede **Bedeutung** gibt das Sanskrit über das Englische auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt das Sanskrit über das Englische auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 10.1
 
@@ -61,11 +62,11 @@ Diese Aufzählung setzt sich im nächsten Vers fort. Einsicht, Wissen und Freihe
 
 ### Bedeutung
 
-Nichtverletzen, Gleichmut, Zufriedenheit, Askese, Geben, Ehre und Unehre: diese vielfältigen Zustände der Wesen entstehen allein aus mir.
+Nichtverletzen, Gleichheit, Zufriedenheit, Askese, Geben, Ehre und Unehre: diese vielfältigen Zustände der Wesen entstehen allein aus mir.
 
 ### Erklärung
 
-Nichtverletzen, Gleichmut, Zufriedenheit, Askese, Geben, Ehre und Unehre vervollständigen die Liste. Krishna sagt, dass all diese vielfältigen Zustände der Wesen allein aus ihm entstehen. Die Erklärung umfasst sowohl Tugenden als auch gegensätzliche Erfahrungen wie Ehre und Unehre und setzt damit die Paare Freude und Leid sowie Furcht und Furchtlosigkeit des vorherigen Verses fort.
+Nichtverletzen, Gleichheit, Zufriedenheit, Askese, Geben, Ehre und Unehre vervollständigen die Liste. Krishna sagt, dass all diese vielfältigen Zustände der Wesen allein aus ihm entstehen. Die Erklärung umfasst sowohl Tugenden als auch gegensätzliche Erfahrungen wie Ehre und Unehre und setzt damit die Paare Freude und Leid sowie Furcht und Furchtlosigkeit des vorherigen Verses fort.
 
 ## 10.6
 
@@ -301,11 +302,11 @@ Gewalt, Überfluss, Zeugung und Schlangenherrschaft liefern unterschiedliche For
 
 ### Bedeutung
 
-Unter den Nagas bin ich Ananta; unter den Wesen der Wasser Varuna. Unter den Ahnen bin ich Aryaman; unter denen, die Zucht üben, bin ich Yama.
+Unter den Nagas bin ich Ananta; unter den Wesen der Wasser Varuna. Unter den Ahnen bin ich Aryaman; unter denen, die Einhalt gebieten, bin ich Yama.
 
 ### Erklärung
 
-Krishna nennt Ananta unter den Nagas und Varuna unter den Wesen der Wasser. Aryaman ist seine Gleichsetzung unter den Ahnen, während Yama unter denen genannt wird, die Zucht üben. Der Vers führt die Schlangenbildlichkeit von Vasuki aus 10.28 fort und erweitert den Katalog über Wasser, Ahnenwesen und die Macht der Zurückhaltung. Diese genannten Herrscher und Mächte werden als seine Erscheinungsformen dargestellt.
+Krishna nennt Ananta unter den Nagas und Varuna unter den Wesen der Wasser. Aryaman ist seine Gleichsetzung unter den Ahnen, während Yama unter denen genannt wird, die Einhalt gebieten. Der Vers führt die Schlangenbildlichkeit von Vasuki aus 10.28 fort und erweitert den Katalog über Wasser, Ahnenwesen und die Macht der Zügelung. Diese genannten Herrscher und Mächte werden als seine Erscheinungsformen dargestellt.
 
 ## 10.30
 
@@ -341,7 +342,7 @@ Der Vers kehrt zum gesamten Verlauf des Daseins zurück und benennt dann zwei Fo
 
 ### Bedeutung
 
-Unter den Lauten bin ich der Laut A; unter den Komposita das koordinierende Kompositum. Ich bin die unerschöpfliche Zeit und der Erhalter, dessen Antlitze überall sind.
+Unter den Buchstaben bin ich der Laut A; unter den Komposita das koordinierende Kompositum. Ich bin die unerschöpfliche Zeit und der Erhalter, dessen Antlitze überall sind.
 
 ### Erklärung
 
@@ -371,11 +372,11 @@ Das Brihat Saman wird unter den Sama-Gesängen gewählt, Gayatri unter den Versm
 
 ### Bedeutung
 
-Unter den Täuschern bin ich das Würfelspiel; ich bin der Glanz der Glänzenden. Ich bin Sieg, Entschlossenheit und die Güte oder Stärke derer, die damit begabt sind.
+Unter den Täuschern bin ich das Glücksspiel; ich bin der Glanz der Glänzenden. Ich bin Sieg, Entschlossenheit und die Güte oder Stärke derer, die damit begabt sind.
 
 ### Erklärung
 
-Krishna identifiziert sich mit dem Würfelspiel unter den Täuschern. Dann nennt er den Glanz der Glänzenden, Sieg, entschlossenes Streben und das Sattva derer, die es besitzen. Sattva trägt hier die Bedeutungen Güte, Stärke oder Tatkraft. Würfelspiel und Täuschung werden direkt unter den Erscheinungsformen genannt, neben erfolgreichen und kraftvollen menschlichen Fähigkeiten.
+Krishna identifiziert sich mit dem Glücksspiel unter den Täuschern. Dann nennt er den Glanz der Glänzenden, Sieg, entschlossenes Streben und das Sattva derer, die es besitzen. Sattva trägt hier die Bedeutungen Güte, Stärke oder Tatkraft. Glücksspiel und Täuschung werden direkt unter den Erscheinungsformen genannt, neben erfolgreichen und kraftvollen menschlichen Fähigkeiten.
 
 ## 10.37
 
@@ -411,7 +412,7 @@ Krishna nennt sich selbst den Samen aller Wesen und sagt, dass kein bewegliches 
 
 ### Bedeutung
 
-Meine göttlichen Erscheinungsformen haben kein Ende, Quäler der Feinde. Dieser Bericht über ihre Ausdehnung ist nur als Hinweis gegeben worden.
+Meine göttlichen Erscheinungsformen haben kein Ende, Versenger der Feinde. Dieser Bericht über ihre Ausdehnung ist nur als Hinweis gegeben worden.
 
 ### Erklärung
 
@@ -441,6 +442,6 @@ Der Schluss fasst den Katalog in einer umfassenden Aussage zusammen. Krishnas tr
 
 1. **Bhagavad Gita, Kapitel 10, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Vorlage werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel X.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit, keine Wiedergabe von Telangs Übersetzung. [Kapitel X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel X.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Traditionelle Sanskritkommentare zu Bhagavad Gita 10.6.** Shankara und Vishvanatha veranschaulichen unterschiedliche Gruppierungen der „vier Uralten“ und der Manus. Ihre klassischen Lesarten werden in der Erklärung vermerkt; die deutsche Prosa ist eigenständig verfasst. [Originale Sanskritkommentare](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Traditionelle Sanskritkommentare zu Bhagavad Gita 10.6.** Shankara und Vishvanatha veranschaulichen unterschiedliche Gruppierungen der „vier Uralten“ und der Manus. Ihre klassischen Lesarten werden in der Erklärung vermerkt; die eigenständig verfasste englische Prosa ist hier ins Deutsche übersetzt. [Originale Sanskritkommentare](https://www.bhagavadgita.eu/en/?p=4284).

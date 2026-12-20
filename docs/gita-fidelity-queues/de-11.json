@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
   "completeProseCompared": true,
   "comparedVersePairs": 55,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all55 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in Explanation-method and Source2; Meaning method already explicitly names English and descriptive excerpt remains unchanged. Preserve ASTONISHMENT rather than premature dismay, HEADS CRUSHED TO PIECES in Explanation as in Meaning, bow mastery WITH EITHER HAND rather than both simultaneously, explicit ALREADY SLAIN, ENTRY INTO KRISHNA rather than physically walking into a building, SCORCHER OF FOES and idiomatic highest-goal statement. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all55 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in Explanation-method and Source2; Meaning method already explicitly names English and descriptive excerpt remains unchanged. Preserve ASTONISHMENT rather than premature dismay, HEADS CRUSHED TO PIECES in Explanation as in Meaning, bow mastery WITH EITHER HAND rather than both simultaneously, explicit ALREADY SLAIN, ENTRY INTO KRISHNA rather than physically walking into a building, SCORCHER OF FOES and idiomatic highest-goal statement. Corrections applied; source commit and verification remain.",
     "Metadata/full introduction retain UNIVERSALFORM, divineSPLENDOUR/WARRIORS DESTRUCTION/TIME/gentlerreturn, DIVINE EYE GIFT, GODS/WORLDS/WARRIORS DEVOURING MOUTHS, KRISHNA TIME DESTROYER and commandARJUNA RISE KILL ALREADY SLAIN, praise/FORGIVENESS/GENTLERFORM/UNDIVIDED DEVOTION conclusion. No apologetic allegorisation of killing or softened battlefieldaccount.",
     "11.1–11.8 retain ARJUNA SUPREME INWARD SECRET SELFTEACHING/KRISHNA KINDNESS→HIS DELUSION GONE, ADHYATMA SELFDEEPESTREALITY; heard ARISE/PASS BEINGS andIMPERISHABLE GREATNESS/LOTUSEYED/Ch7–10preparation. AFFIRM HIS SELFDECLARATION but WISH SEE SOVEREIGN FORM/HIGHEST PERSON/AISHVARA LORDSHIP, IF KRISHNA JUDGES HIM ABLE/MASTER YOGA SHOW IMPERISHABLE SELF, graceandcapacity. LORD SHOW HUNDREDS THOUSANDS DIVINE COLOURS SHAPES/PARTHA, ADITYAS VASUS RUDRAS TWO ASHVINS MARUTS/NEVERSEENWONDERS/BHARATA. TODAY HERE HISBODY ALL MOVING UNMOVING WORLD ONEPLACE andWHATEVER ELSE ARJUNA WISH/GUDAKESHA, notdispersed successiveglimpses. OWN EYE INSUFFICIENT/HE GIVES DIVINE EYE→BEHOLD SOVEREIGN YOGA, bothformandfaculty HISGIFT.",
     "11.9–11.14 retain SANJAYA ADDRESS KING DHRITARASHTRA/HARI KRISHNA GREAT YOGA MASTER SHOW PARTHA SUPREME SOVEREIGN FORM. MANY MOUTHS/EYES/ASTONISHING SIGHTS/DIVINE ORNAMENTS/RAISED DIVINE WEAPONS, weaponsanticipatefrighteningaspect. DIVINE GARLANDS/GARMENTS/PERFUME ANOINTMENT/WHOLLY WONDROUS/RADIANT/INFINITE/EVERY DIRECTION, sensoryrichnessnotboundedportrait. IF THOUSAND SUNS SIMULTANEOUS SKY MIGHT RESEMBLE radiance conditionalcomparison preserved. GOD OF GODS BODY WHOLEWORLD MANYDIVISIONS ONEPLACE/PANDAVA, multiplicitynotobliterated. DHANANJAYA ASTONISHED HAIR END/BOW HEAD/JOIN HANDS/SPEAK, physicalastonishmentandREVERENCE not yet distress insertedatthisstage.",
@@ -78,5 +78,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter11."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "e71582402843289891a9021d41a1deeff347f61273e8cd8cd6f4896cf13237bf",
+  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2"
 }

@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "3bf300d3ae58f4198c6b5f5124992f8138c13c83",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Source2, OUTGOING rather than emerging action, attainment OF KRISHNA rather than ambiguity about one's own self, explicit SEXUAL CELIBACY, cosmic HIERARCHY, HELPLESS/WITHOUT CONTROL, and grammatical universal statements about Brahman-knowers and undeluded yogins. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Source2, OUTGOING rather than emerging action, attainment OF KRISHNA rather than ambiguity about one's own self, explicit SEXUAL CELIBACY, cosmic HIERARCHY, HELPLESS/WITHOUT CONTROL, and grammatical universal statements about Brahman-knowers and undeluded yogins. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain all28, SELF/DEATH/COSMIC CYCLES/HIGHEST DESTINATION, Arjunaquestions BRAHMAN/SELF/ACTION/DIVINE/KNOW KRISHNA AT DEATH, REMEMBER HIM FINALMOMENT, actualstatesAFTER DEATH, BRAHMA DAYS/NIGHTS, RETURN REBIRTH versus IMPERISHABLE GOAL. No reduction of afterlife/cycles to psychological metaphors or revision of approved English.",
     "8.1–8.4 retain BRAHMAN/ADHYATMA/KARMA/ADHIBHUTA/ADHIDAIVA queries/HIGHEST PERSON address, continuation Ch7, plus LORD SACRIFICE HERE BODY/HOW PRESENT/MADHUSUDANA/DISCIPLINED SELVES KNOW HIM DEPARTURE. BRAHMAN SUPREME IMPERISHABLE/OWN ESSENTIAL NATURE ADHYATMA/OUTGOING ACT produces livingbeingconditions KARMA, VISARGA sendingforth OR offering explanation productive/sacrificial significance beyond individualchoice. BEINGS DOMAIN PERISHABLE EXISTENCE/DIVINE DOMAIN PERSON/HE HIMSELF SACRIFICE LORD HERE BODY/BEST EMBODIED, interconnected changing/presiding/receiving-or-grounding sacrifice, no conflatingthree domains.",
     "8.5–8.9 retain FINALMOMENT LEAVE BODY REMEMBER HIM ALONE→HIS STATE/NO DOUBT; MAD-BHAVA STATE OR BEING/different traditions exactrelation qualifiers remain. WHATEVER STATE REMEMBERED DEATH→THAT VERY STATE/CONTINUALLY FORMED BY IT/KUNTI son, lifetimehabit mechanism not magic arbitrarywish. REMEMBER HIM ALLTIMES AND FIGHT, MIND AND UNDERSTANDING OFFERED HIM/CERTAIN HIM attainment, inwarddedication withactualbattle retained. ABHYASA repeated YOGA MIND GOING NOWHERE ELSE/CONTEMPLATE SUPREME DIVINE PERSON→THAT PERSON/PARTHA, continuity finalculmination. ANCIENT SEER/RULER/SUBTLER SUBTLE/SUSTAINER ALL/FORM BEYOND THOUGHT/SUN RADIANCE/BEYOND DARKNESS, nextdevotionbreathconditions.",
@@ -87,5 +87,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter8."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "9f944971268e98fab6bcc0794ba6f208c84831fbbb239dbdac36de751d61d598",
+  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2"
 }

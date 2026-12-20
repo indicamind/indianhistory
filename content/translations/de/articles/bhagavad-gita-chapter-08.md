@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 8: das Erinnern und das Unvergängliche'
 excerpt: >-
-  Eigenständige Bedeutungen und Erklärungen zu allen 28 Versen über das Selbst,
-  den Tod, kosmische Zyklen und das höchste Ziel.
+  Bedeutungen und Erklärungen zu allen 28 Versen über das Selbst, den Tod,
+  kosmische Zyklen und das höchste Ziel, aus den eigens verfassten englischen
+  Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
 tags:
@@ -15,7 +16,7 @@ sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 
 Arjuna fragt nach Brahman, dem Selbst, dem Handeln und dem Göttlichen sowie danach, wie Krishna im Tod erkannt wird. Krishna lehrt das Erinnern an ihn im letzten Augenblick, beschreibt die nach dem Tod erreichten Zustände und legt den kosmischen Zyklus von Brahmas Tagen und Nächten dar. Das Kapitel unterscheidet die Rückkehr zur Wiedergeburt vom Erreichen des unvergänglichen Ziels.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 8.1
 
@@ -41,7 +42,7 @@ Die zweite Frage führt die Begriffe zur verkörperten Praxis zurück. Arjuna m�
 
 ### Bedeutung
 
-Krishna sprach: Brahman ist das höchste Unvergängliche. Das eigene Wesen wird *adhyātma* genannt. Das hervortretende Tun, das die Daseinsbedingungen der Lebewesen hervorbringt, wird *karma* genannt.
+Krishna sprach: Brahman ist das höchste Unvergängliche. Das eigene Wesen wird *adhyātma* genannt. Die nach außen gerichtete Handlung, die die Daseinsbedingungen der Lebewesen hervorbringt, wird *karma* genannt.
 
 ### Erklärung
 
@@ -85,7 +86,7 @@ Darum gedenke meiner zu allen Zeiten und kämpfe. Wenn Geist und Verstand mir da
 
 ### Erklärung
 
-Krishna gebietet Arjuna sowohl, seiner beständig zu gedenken, als auch zu kämpfen. Geist und Verstand sollen Krishna dargebracht werden, während der Kampf geführt wird. Das verheißene Ergebnis ist das sichere Erlangen seiner selbst. Die Anweisung wendet die Lehre vom Erinnern im Tod unmittelbar auf Arjunas gegenwärtige Lage an: Er muss kämpfen, während seine inneren Kräfte Krishna gewidmet sind.
+Krishna gebietet Arjuna sowohl, seiner beständig zu gedenken, als auch zu kämpfen. Geist und Verstand sollen Krishna dargebracht werden, während der Kampf geführt wird. Das verheißene Ergebnis ist das sichere Erlangen Krishnas. Die Anweisung wendet die Lehre vom Erinnern im Tod unmittelbar auf Arjunas gegenwärtige Lage an: Er muss kämpfen, während seine inneren Kräfte Krishna gewidmet sind.
 
 ## 8.8
 
@@ -125,7 +126,7 @@ Ich werde kurz jenes unvergängliche Ziel erklären, das die Kenner der Veden ve
 
 ### Erklärung
 
-Krishna kündigt das unvergängliche Ziel an, das von den Kennern der Veden verkündet und von strebsamen, von Anhaftung freien Asketen betreten wird. Es ist auch das Ziel, um dessentwillen Menschen *brahmacarya* üben, Enthaltsamkeit und ein gezügeltes heiliges Leben. Das gemeinsame Ziel verbindet diese Beschreibungen von Gelehrsamkeit und Übung. Die folgenden Verse bestimmen die Zügelung der Sinne, die Sammlung, die Lenkung des Lebensodems und das Aussprechen von Om.
+Krishna kündigt das unvergängliche Ziel an, das von den Kennern der Veden verkündet und von strebsamen, von Anhaftung freien Asketen betreten wird. Es ist auch das Ziel, um dessentwillen Menschen *brahmacarya* üben, sexuelle Enthaltsamkeit und ein gezügeltes heiliges Leben. Das gemeinsame Ziel verbindet diese Beschreibungen von Gelehrsamkeit und Übung. Die folgenden Verse bestimmen die Zügelung der Sinne, die Sammlung, die Lenkung des Lebensodems und das Aussprechen von Om.
 
 ## 8.12
 
@@ -175,7 +176,7 @@ Alle Welten bis hin zur Welt Brahmas sind der Wiederkehr unterworfen, Arjuna. Do
 
 ### Erklärung
 
-Selbst der höchste Bereich, der innerhalb der kosmischen Ordnung genannt wird, bleibt innerhalb der Wiederkehr. Brahma ist hier der Schöpfer, der mit einer Welt und einer messbaren kosmischen Dauer verbunden ist, während Brahman in der Eingangsdefinition die unvergängliche Wirklichkeit bezeichnete. Diese Unterscheidung klarzuhalten erklärt den Gegensatz. Krishna bietet ein Ziel jenseits der gesamten abgestuften Reihe der Welten, nicht bloß einen längeren Aufenthalt auf dem Gipfel dieser Reihe.
+Selbst der höchste Bereich, der innerhalb der kosmischen Hierarchie genannt wird, bleibt innerhalb der Wiederkehr. Brahma ist hier der Schöpfer, der mit einer Welt und einer messbaren kosmischen Dauer verbunden ist, während Brahman in der Eingangsdefinition die unvergängliche Wirklichkeit bezeichnete. Diese Unterscheidung klarzuhalten erklärt den Gegensatz. Krishna bietet ein Ziel jenseits der gesamten abgestuften Reihe der Welten, nicht bloß einen längeren Aufenthalt auf dem Gipfel dieser Reihe.
 
 ## 8.17
 
@@ -205,7 +206,7 @@ Eben diese Menge der Wesen tritt immer wieder ins Dasein, löst sich beim Anbruc
 
 ### Erklärung
 
-Dieselbe Menge der Wesen tritt mit Brahmas Tag und Nacht wiederholt hervor und löst sich auf. Krishna nennt sie *avaśa*, hilflos oder ohne eigene Gewalt: Ihr Erscheinen und Verschwinden wird von jenem kosmischen Wechsel bestimmt. Die Wesen entstehen bei Tagesanbruch neu, nachdem sie sich in der Nacht aufgelöst haben. Ihr wiederholtes Dasein innerhalb dieses Zyklus wird der ewigen Wirklichkeit gegenübergestellt, die als Nächstes eingeführt wird.
+Dieselbe Menge der Wesen tritt mit Brahmas Tag und Nacht wiederholt hervor und löst sich auf. Krishna nennt sie *avaśa*, hilflos oder ohne eigene Kontrolle: Ihr Erscheinen und Verschwinden wird von jenem kosmischen Wechsel bestimmt. Die Wesen entstehen bei Tagesanbruch neu, nachdem sie sich in der Nacht aufgelöst haben. Ihr wiederholtes Dasein innerhalb dieses Zyklus wird der ewigen Wirklichkeit gegenübergestellt, die als Nächstes eingeführt wird.
 
 ## 8.20
 
@@ -251,7 +252,7 @@ Krishna kündigt zwei Arten des Scheidens mit unterschiedlichen Ergebnissen an: 
 
 ### Bedeutung
 
-Feuer, Licht, Tag, die helle Monatshälfte und die sechs Monate des nördlichen Laufs der Sonne: Wer auf diesem Gang scheidet, der Brahman kennt, erreicht Brahman.
+Feuer, Licht, Tag, die helle Monatshälfte und die sechs Monate des nördlichen Laufs der Sonne: Wer Brahman kennt und auf diesem Gang scheidet, erreicht Brahman.
 
 ### Erklärung
 
@@ -281,7 +282,7 @@ Der helle und der dunkle Gang werden die dauernden Pfade der Welt genannt. Der h
 
 ### Bedeutung
 
-Wer diese beiden Gänge kennt, kein solcher Yogin wird verblendet, Partha. Darum bleibe zu allen Zeiten im Yoga gefestigt, Arjuna.
+Kein Yogin, der diese beiden Gänge kennt, ist verblendet, Partha. Darum bleibe zu allen Zeiten im Yoga gefestigt, Arjuna.
 
 ### Erklärung
 
@@ -301,6 +302,6 @@ Das Kapitel schließt damit, dass es sein Ziel über die besonderen Belohnungen 
 
 1. **Bhagavad Gita, Kapitel 8, Sanskritquelle.** Das angezeigte Devanagari und das daraus erzeugte IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den lokalen Transkriptionskorrekturen, die von diesem Leser verzeichnet werden. Moderne Übersetzungen und Kommentare aus der Quelle werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel VIII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel VIII.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
 
 3. **Ursprüngliche Sanskritkommentare zu 8.17.** Shridhara erklärt den Begriff *yuga* hier ausdrücklich als einen vollständigen Zyklus von vier Weltaltern (*caturyuga*). [Vers 8.17 und Kommentare](https://www.bhagavadgita.eu/en/?p=3806).

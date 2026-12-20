@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
   "completeProseCompared": true,
   "comparedVersePairs": 24,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared full metadata/introduction, all24 complete Meaning/Explanation pairs and both complete Sources against unchanged approved English. Proposed corrections match DESTRUCTIVE DISPOSITIONS title, English-intermediary provenance, SHAME without adding sin-only qualifier, VIGOUR distinct from resolve, EXCESSIVE self-importance qualifier, PARTHA spelling, self-EXALTATION without adding humiliation of others, BEINGS rather than animals alone,16.7 double negative that currently DENIES their LACK of purity/conduct/truth instead of affirming it, a16.8 typo, LOST SELVES rather than minds alone, impure COMMITMENTS/OBSERVANCES not only spoken vows, SUCCESSFUL rather than potentially perfected adept, DELUDED not infatuated,16.17 typo, EGOISM distinct from SELF, RESENTMENT not envy, and casting WITHIN samsara not into samsara from outside it. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared full metadata/introduction, all24 complete Meaning/Explanation pairs and both complete Sources against unchanged approved English. Applied corrections match DESTRUCTIVE DISPOSITIONS title, English-intermediary provenance, SHAME without adding sin-only qualifier, VIGOUR distinct from resolve, EXCESSIVE self-importance qualifier, PARTHA spelling, self-EXALTATION without adding humiliation of others, BEINGS rather than animals alone,16.7 double negative that currently DENIES their LACK of purity/conduct/truth instead of affirming it, a16.8 typo, LOST SELVES rather than minds alone, impure COMMITMENTS/OBSERVANCES not only spoken vows, SUCCESSFUL rather than potentially perfected adept, DELUDED not infatuated,16.17 typo, EGOISM distinct from SELF, RESENTMENT not envy, and casting WITHIN samsara not into samsara from outside it. Corrections applied; source commit and verification remain.",
     "Introduction retains divine→LIBERATION/asuric→BONDAGE, asuric BELIEFS/DESIRES/ACTIONS, actual HELL and repeated ASURIC WOMBS, desire/anger/greed GATES HELL, SCRIPTURE AUTHORITY should/should-not. No sanitising punishment/rebirth, dismissing them as metaphors, or attributing Krishna’s claims directly to the site.",
     "16.1–16.3 retain entire THREE-VERSE divine list: FEARLESSNESS/INNER DISPOSITION PURITY/steadfast KNOWLEDGE-YOGA, generosity/restraint/SACRIFICE/SACRED STUDY/AUSTERITY/straightforwardness; NON-INJURY/TRUTH/NO ANGER/RELINQUISHMENT/PEACE/NO MALICIOUS FAULTFINDING/BEING COMPASSION/NO GREED/GENTLENESS/SHAME/NO RESTLESS FRIVOLITY; VIGOUR/FORGIVENESS/RESOLVE/PURITY/NO HOSTILITY/NO EXCESSIVE SELF-IMPORTANCE. Explanation shame restraint against DISHONOURABLE CONDUCT, daivi sampad divine endowment/collection, BORN with endowment, liberation result. Do not add sin-only limit or lose excessive qualifier.",
     "16.4–16.8 retain asuric PRETENCE/ARROGANCE/CONCEIT/ANGER/HARSHNESS/IGNORANCE, pretence false display of virtue OR RELIGIOUS STANDING, conceit self-exaltation. DIVINE endowment LIBERATION versus ASURIC BONDAGE; ARJUNA born DIVINE/DO NOT GRIEVE/PANDAVA. TWO CREATED-BEING kinds WORLD, devas/asuras relation, transition detailed divine→asuric/PARTHA. PRAVRITTI/NIVRITTI should-undertake/should-avoid, NO PURITY/PROPER CONDUCT/TRUTH, not reversed by a double negative. THEY SAY WORLD NO TRUTH/FOUNDATION/LORD, SEXUAL UNION MALE+FEMALE and DESIRE only cause, explicit source attribution to asuric outlook, no softening sexual claim or adding present-day targets.",
@@ -152,5 +152,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter16."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "50fc3b67b84db8f75e5981b354e9e94bfe69086113c62170348282427258d34c",
+  "correctionsAppliedAtCommitBaseline": "0920053cc4a0f64f6099be7ca4d9f67429a9da7d"
 }

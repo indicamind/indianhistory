@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
   "completeProseCompared": true,
   "comparedVersePairs": 20,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all5 complete Sources"
   ],
   "findings": [
-    "Directly compared full metadata/introduction, all20 complete Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Proposed corrections make English-intermediary provenance explicit, preserve enjoyment of SENSE OBJECTS rather than senses themselves, FROM WHOM source-agency of the primal Person in15.4, LATER rather than specifically chapter END, Ramanuja living self as REAL DEPENDENT CONSTITUENT OF the Lord’s reality, five SENSORY FUNCTIONS rather than substituting physical organs for some, UNPREPARED rather than only untrained, DISCERNMENT rather than adjudication, WHOLE BEING rather than lifetime, and SINLESS epithet. Manuscript unchanged; corrections remain proposed/unapplied and uncounted.",
+    "Directly compared full metadata/introduction, all20 complete Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit, preserve enjoyment of SENSE OBJECTS rather than senses themselves, FROM WHOM source-agency of the primal Person in15.4, LATER rather than specifically chapter END, Ramanuja living self as REAL DEPENDENT CONSTITUENT OF the Lord’s reality, five SENSORY FUNCTIONS rather than substituting physical organs for some, UNPREPARED rather than only untrained, DISCERNMENT rather than adjudication, WHOLE BEING rather than lifetime, and SINLESS epithet. Corrections applied; source commit and verification remain.",
     "15.1–15.4 retain enduring ASHVATTHA with ROOTS ABOVE/BRANCHES BELOW/VEDIC HYMNS LEAVES; knower TREE knows VEDAS because WORLD/ACTION/SACRED TEACHING encompassed. Branches BELOW AND ABOVE nourished QUALITIES, SENSE OBJECTS NEW SHOOTS; FURTHER roots DOWN HUMAN WORLD bind ACTION/KARMA. Form NOT GRASPED HERE IN THIS WAY, NOR END/BEGINNING/FIRM FOUNDATION; DEEPLY ROOTED tree CUT with STRONG NONATTACHMENT WEAPON. Cutting means severing worldly attachment/rebirth; incomplete sentence leads NEXT verse. THEN seek state ARRIVE→NO RETURN, REFUGE PRIMAL PERSON FROM WHOM ancient course/world movement issues; detachment followed source-refuge, no return to repeated birth.",
     "15.5–15.7 retain NO PRIDE/DELUSION, CONQUER ATTACHMENT FAULT, SELF CONSTANCY, TURN FROM DESIRES, FREE OPPOSITES PLEASURE/PAIN, UNDELUDED reach IMPERISHABLE state. Neither SUN/MOON/FIRE illuminates HIS SUPREME ABODE, ARRIVE→NO RETURN; later worldly-light radiance HIM. ETERNAL PORTION OF HIM becomes LIVING SELF in beings’ world, draws nature’s senses with MIND AS SIXTH. AMSHA portion: Shankara APPARENT DIVISION through limiting conditions because SUPREME SELF PARTLESS versus Ramanuja REAL DEPENDENT CONSTITUENT of LORD’S REALITY. Attributed difference/[3] not harmonised; nature sensory capacities and mind gathered.",
     "15.8–15.11 retain LORD OF BODY acquires/departs body CARRIES THESE capacities like WIND SCENTS FROM SOURCES, same self continuous across DEATH/REBIRTH not new unrelated self. HEARING/SIGHT/TOUCH/TASTE/SMELL AND MIND, SELF EXPERIENCER using capacities nature-sourced carried between bodies. DELUDED fail perceive DEPARTING/REMAINING/EXPERIENCING IN ASSOCIATION WITH QUALITIES; KNOWLEDGE EYE perceives. STRIVING yogis see INNER SELF, UNPREPARED selves/DEFICIENT UNDERSTANDING do NOT EVEN WHEN STRIVING; effort alone insufficient, preparation AND discernment necessary, not generic exhortation promising success through effort alone.",
@@ -95,5 +95,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter15."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "50ba8cb0fefea1e5da25549fb6dab6f2286f6ce89040ecd7f3dacd12b8987672",
+  "correctionsAppliedAtCommitBaseline": "0920053cc4a0f64f6099be7ca4d9f67429a9da7d"
 }

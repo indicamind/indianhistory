@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared full metadata/introduction, all28 complete Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections make English-intermediary provenance explicit, preserve BEINGS rather than animals/ghosts-only restriction, EGO rather than metaphysical Self, SUSTAINING rather than enduring food, STALE distinct from putrid, BEST superlative, mental SERENITY rather than brightness and SILENCE rather than mere stillness,17.20 GIVER expects NO RETURN FROM RECIPIENT rather than recipient expecting nothing,17.21 IN EXPECTATION OF REPAYMENT rather than possibly giver repaying another, PARTHA spelling, and offerings/OFFERED rather than object-worshipped at17.28. Manuscript unchanged; proposed corrections unapplied and uncounted.",
+    "Directly compared full metadata/introduction, all28 complete Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit, preserve BEINGS rather than animals/ghosts-only restriction, EGO rather than metaphysical Self, SUSTAINING rather than enduring food, STALE distinct from putrid, BEST superlative, mental SERENITY rather than brightness and SILENCE rather than mere stillness,17.20 GIVER expects NO RETURN FROM RECIPIENT rather than recipient expecting nothing,17.21 IN EXPECTATION OF REPAYMENT rather than possibly giver repaying another, PARTHA spelling, and offerings/OFFERED rather than object-worshipped at17.28. Corrections applied; source commit and verification remain.",
     "Metadata/full introduction retain FAITH/FOOD/SACRIFICE/AUSTERITY/GIVING/OM TAT SAT, three qualities and final NO FAITH→ASAT/NO FRUIT HERE OR HEREAFTER. Arjuna question worship FAITH PRESENT but SCRIPTURAL OBSERVANCE ABSENT, continuation16.24 scripture authority. No inference that faith alone makes all practices equally valid.",
     "17.1–17.7 retain THREEFOLD faith of EMBODIED beings from OWN DISPOSITION/SVABHAVA. EVERYONE faith accords INNER disposition; here SATTVA inner constitution NOT ONLY sattvic quality, person FORMED OF FAITH/WHATEVER FAITH THAT THEY ARE. SATTVIC GODS, RAJASIC YAKSHAS/RAKSHASAS, TAMASIC DEPARTED SPIRITS AND HOSTS OF BEINGS, ranked worship kinds. DREADFUL austerities NOT PRESCRIBED SCRIPTURE/PRETENCE/EGO/FORCE DESIRE+ATTACHMENT; sentence17.5–6 torments BODY ELEMENTS AND KRISHNA INDWELLING, SENSELESS/DESTRUCTIVE ASURIC RESOLVE, distinct from proper body/speech/mind discipline. Even PREFERRED FOOD threefold as SACRIFICE/AUSTERITY/GIVING, quality AND where specified MOTIVE/MANNER classifications.",
     "17.8–17.10 retain all SATTVIC food effects LIFE/VITALITY/STRENGTH/HEALTH/HAPPINESS/SATISFACTION and JUICY/NOURISHING/SUSTAINING/PLEASING. RAJASIC foods EXCESSIVELY BITTER/SOUR/SALTY/HOT/PUNGENT/DRY/BURNING, cause PAIN/DISTRESS/ILLNESS, excessive qualifier retained. TAMASIC STOOD TOO LONG/LOST TASTE/PUTRID OR STALE/ANOTHER’S LEFTOVERS/RITUALLY IMPURE, UCCHISHTA meal-leavings/AMEDHYA impure OR unsuitable sacrifice; both deterioration AND ritual categories, no replacing textual food judgement with present-day nutritional advice.",
@@ -117,5 +117,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter17."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "bf5f883c13673f441206d4cb570578f52ec0b97b3143acb9d2d1cbde19c361b2",
+  "correctionsAppliedAtCommitBaseline": "0920053cc4a0f64f6099be7ca4d9f67429a9da7d"
 }

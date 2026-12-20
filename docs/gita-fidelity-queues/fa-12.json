@@ -1,0 +1,114 @@
+{
+  "language": "fa",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "a9a62cd1db7738df699c76ed2c26cfb5e1c907ac0ea9cd63d8efdb04532f96b9",
+  "reviewedAtSourceCommit": "11ba71c213e5c3a9bbc670fd340ebb8b8e97652a",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2 (Meaning-method already correct), contrasting IDENTIFICATIONS rather than contradictory recognitions in Source3, MOST ACCOMPLISHED rather than adorned or merely most knowledgeable in introduction/12.1, plural subject agreement12.2, discernment spelling12.8, action FOR ME clause12.10, SUSTAIN rather than endure disciplines and practices NOT YET MASTERED BY THE PERSON rather than themselves becoming masters12.12, POSSESSIVENESS rather than acquisition12.13, ELATION without added UNDUE qualifier12.15, and ALL UNDERTAKINGS rather than encroachments and DEMANDS rather than every desire12.16. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain ALL20/DEVOTION PRACTICE DEVOTEE QUALITIES/different CAPACITIES/conduct DEVOTED LIFE, ARJUNA KRISHNA DEVOTEES versus IMPERISHABLE UNMANIFEST worshipper comparison/MOST ACCOMPLISHED YOGA, KRISHNA JUDGMENT/difficultyunmanifestpath/successive CONCENTRATION REPEATED PRACTICE DEDICATED ACTION FRUIT RELINQUISHMENT/qualities DEAR HIM. Tags and named traditional distinctions [1–3] retained; no English rewrite or universalising rival paths.",
+    "12.1–12.5 retain ARJUNA CONSTANTLY JOINED HIM WORSHIP versus IMPERISHABLE UNMANIFEST worship/MOST ACCOMPLISHED KNOWERS YOGA, Ch11visionanddevotion commandcontext/identityunmanifest traditionsdiffer at12.3. BLESSED LORD MIND IN HIM/CONSTANT APPLICATION WORSHIP/HIGHEST TRUST Meaning/FAITH Explanation→MOST FULLY JOINED HIS JUDGMENT, definitepreferencefirst. ALL8 descriptors IMPERISHABLE INDESCRIBABLE UNMANIFEST ALLPERVADING INCONCEIVABLE UNCHANGING UNMOVING CONSTANT, SHANKARA unmanifest BRAHMAN versus RAMANUJA SELF DISTINCT FROM MATTER contemplation explicitly separate [3]. FULL SENSE RESTRAINT/EVERYWHERE EVEN UNDERSTANDING/ALL BEINGS WELFARE DELIGHT/THEY TOO HIM ALONE REACH,12.3sentencecompletedbothconductandresult. GREATER DIFFICULTY unmanifest-attached mind/EMBODIED attain DIFFICULT, repeatedhardshipnotimpossibility/contrast12.2preferreddevotees.",
+    "12.6–12.12 retain ALL ACTIONS INTO HIM/HIM HIGHEST AIM/MEDITATE HIM/UNDIVIDED YOGA worship/ANANYA NO OTHER AIM dividesdevotion, sentencepromisecontinued12.7. THEIR ATTENTION HIM→HE SOON DELIVERS MORTAL EXISTENCE OCEAN/PARTHA/deathboundBIRTHDEATHcycle release. MIND HIM ALONE/UNDERSTANDING HIM→DWELL HIM ALONE/NO DOUBT, boththoughtdiscernment. IF CANNOT STEADYATTENTION HIM/DHANANJAYA→REPEATED PRACTICE YOGA ATTAIN HIM/ABHYASA mind repeatedlydirected/firstalternative12.8. IF EVEN PRACTICE UNABLE→ACTION FOR HIM HIGHEST CONCERN/DO FOR HIS SAKE→FULFILMENT, successiveconcentrationpracticeaction notallrequiredsimultaneously. IF EVEN THIS UNABLE→HIS YOGA REFUGE/SELF GOVERNED/ALLACTION FRUITS RELINQUISH, everyactionresultandrestraint. KNOWLEDGE ABOVE REPEATEDPRACTICE/MEDITATION ABOVE KNOWLEDGE/FRUIT RENUNCIATION ABOVE MEDITATION/PEACE IMMEDIATE, statedranking fullyretained. SHANKARA praiseFRUIT RENUNCIATION forpersonUNABLE SUSTAIN precedingdisciplines; RAMANUJA DETACHED ACTION PREPARATION KNOWLEDGE MEDITATION NOT YET MASTERED BY PERSON, distinctaccounts andliteralranking BOTH preserved [3].",
+    "12.13–12.16 retain NO HATE ANYBEING/FRIENDLY COMPASSIONATE/NO POSSESSIVENESS EGOISM/EVEN SUFFERING HAPPINESS/FORGIVING, Explanation pleasurepainandcontinueddevotionnext. ALWAYS CONTENT/YOGA DISCIPLINED/SELF GOVERNED/FIRM RESOLVE/MIND UNDERSTANDING OFFERED HIM→DEAR HIM,12.13continued/refrainthroughrest. WORLD NOT DISTRESSED BY PERSON/PERSON NOT BYWORLD/FREE ELATION RESENTMENT FEAR AGITATION Meaning versus INTOLERANCE Explanation, BOTH causal directions andexactdifferentEnglishterms retained/no extra UNDUE joy qualifier. DEVOTEE NO DEMANDS/PURE/CAPABLE/IMPARTIAL/UNTROUBLED/RENOUNCE ALL UNDERTAKINGS→DEAR HIM, Explanation WITHOUT EXPECTATION andPERSONAL DEMANDS, ALL UNDERTAKINGS not only intrusive/ego-driven undertakings; no sanitising by restricting English scope.",
+    "12.17–12.20 retain NEITHER EXULT HATE NOR GRIEVE LONG/GOOD BAD RELINQUISH/DEVOTION→DEAR HIM, all4 negations andbothvalues. EQUAL ENEMY FRIEND/HONOUR DISHONOUR/COLD HEAT/HAPPINESS SUFFERING/ATTACHMENTFREE, all4pairsandcontinueddescription. ALIKE BLAME PRAISE/RESTRAINED SPEECH Meaning versus SILENCE Explanation/CONTENT WHATEVERCOMES/NO FIXED ABODE/STEADY UNDERSTANDING/DEVOTED→DEAR HIM, MAUNI silent/ANIKETA withoutfixedDWELLING notmerelyinwardhome metaphor. FAITHFULLY LIVE TAUGHT LIFE-GIVING DHARMA/HIM HIGHEST AIM→EXCEEDINGLY DEAR, Explanation NECTARLIKE description/faithhighestaim andpriorqualitiesgathered.",
+    "All3 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXII public domain sequence/terminology, original English Sanskrit-based prose translated Persian not Telang reproduction. SHANKARA/RAMANUJA ORIGINAL SANSKRIT Chapter12/contrastingUNMANIFEST identity12.1–4 informs12.3/PRACTICAL COMPARISONS immediate sequence/MODERN RESEARCHSITE translationsNOTREPRODUCED, separate12.12link. All5 URLs, citations, numerals, metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  بازگویی تازه‌ای از معنا و توضیح در بستر متن برای هر 20 بیت دربارهٔ دلدادگی، توانایی‌های گوناگون برای تمرین و سلوک زندگی دلداده‌وار.",
+      "after": "  معنا و توضیح زمینه‌ایِ هر 20 بیت دربارهٔ دلدادگی، توانایی‌های گوناگون برای تمرین و سلوک زندگی دلداده‌وار،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتهٔ اصلی بر پایهٔ سانسکریت نمایش‌داده‌شده هستند، نه بازتولید ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولید ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "بازشناسی‌های متضاد آنان از ناپیدا",
+      "after": "برداشت‌های متفاوتِ آنان از هویتِ ناپیدا",
+      "occurrences": 1
+    },
+    {
+      "before": "در یوگا آراسته‌ترند",
+      "after": "در یوگا از همه ورزیده‌ترند",
+      "occurrences": 1
+    },
+    {
+      "before": "آگاه‌ترینِ یوگاکنندگان‌اند",
+      "after": "ورزیده‌ترینِ آگاهان به یوگا هستند",
+      "occurrences": 1
+    },
+    {
+      "before": "آنان که ذهن خود را در من می‌نهد",
+      "after": "آنان که ذهن خود را در من می‌نهند",
+      "occurrences": 1
+    },
+    {
+      "before": "اندیشه و تمیز",
+      "after": "اندیشه و تمییز",
+      "occurrences": 1
+    },
+    {
+      "before": "کنش برای مرا برترین دغدغهٔ خود بساز",
+      "after": "کنش برای من را برترین دغدغهٔ خود قرار بده",
+      "occurrences": 1
+    },
+    {
+      "before": "کسی می‌خواند که نمی‌تواند انضباط‌های پیشین را تاب بیاورد",
+      "after": "کسی می‌خواند که نمی‌تواند انضباط‌های پیشین را پیوسته دنبال کند",
+      "occurrences": 1
+    },
+    {
+      "before": "رامانوجا کنشِ بی‌دلبستگی را آماده‌سازی برای دانش و مراقبه‌ای توضیح می‌دهد که هنوز به استادی نرسیده‌اند.",
+      "after": "رامانوجا کنشِ بی‌دلبستگی را آماده‌سازی برای دانش و مراقبه‌ای توضیح می‌دهد که شخص هنوز بر آن‌ها تسلط نیافته است.",
+      "occurrences": 1
+    },
+    {
+      "before": "دارایی‌طلبی",
+      "after": "احساس تملک",
+      "occurrences": 2
+    },
+    {
+      "before": "سرخوشیِ بیجا",
+      "after": "سرخوشی",
+      "occurrences": 2
+    },
+    {
+      "before": "دست‌اندازی‌ها",
+      "after": "اقدام‌ها",
+      "occurrences": 3
+    },
+    {
+      "before": "دلداده‌ای که از خواسته‌ها آزاد است",
+      "after": "دلداده‌ای که از توقع‌ها آزاد است",
+      "occurrences": 1
+    },
+    {
+      "before": "آزادی از خواسته‌های شخصی",
+      "after": "آزادی از توقع‌های شخصی",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter12."
+}

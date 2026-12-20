@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "a94591343e0cfb2f26ebb6d0b274fa35b43848e5",
   "completeProseCompared": true,
   "comparedVersePairs": 34,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections remove added HIDDEN from title, clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Sources2–3, retain RESENTMENT without added ENVY9.1, remove an extra nature epithet9.10, preserve JOINED/UNITING rather than asserted IDENTITY9.14 and9.34, SACRIFICIAL PLANT rather than plant or sacrifice9.16, CLARIFIED BUTTER rather than generic purified oil9.16, RESTING PLACE rather than tomb9.18, disciplined sincere person rather than tame true person9.26, and UNHAPPY rather than unpleasant world9.33. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections remove added HIDDEN from title, clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Sources2–3, retain RESENTMENT without added ENVY9.1, remove an extra nature epithet9.10, preserve JOINED/UNITING rather than asserted IDENTITY9.14 and9.34, SACRIFICIAL PLANT rather than plant or sacrifice9.16, CLARIFIED BUTTER rather than generic purified oil9.16, RESTING PLACE rather than tomb9.18, disciplined sincere person rather than tame true person9.26, and UNHAPPY rather than unpleasant world9.33. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain ALL34/TEACHING HEART DEVOTION/DIVINE PRESENCE OFFERING REFUGE REACH DEVOTION, ROYAL KNOWLEDGE ROYAL SECRET, relationWORLD CREATION SACRIFICE GODS/differentworship DIFFERENT DESTINATIONS, REFUGE HIM→ATTAIN/ARJUNA MIND DEVOTION WORSHIP REVERENCE toward HIM. Tags and named traditional distinctions [1–3] retained; no unapproved English rewrite.",
     "9.1–9.8 retain KRISHNA/ARJUNA FREE RESENTMENT/ANASUYU noresentfulfaultfinding/MOST SECRET KNOWLEDGE WITH REALISED UNDERSTANDING→FREE HARM/ASHUBHA EVIL OR HARM, resultprecedessupremacypurityimperishability. ROYAL KNOWLEDGE ROYAL SECRET/HIGHEST PURIFIER/DIRECTLY REALISABLE/DHARMA ACCORD/VERY EASY PRACTISE/IMPERISHABLE, preeminence notliteralpoliticalownership/simpleofferinganddailyactsprefigured/finitefruitscontrast. NO FAITH THIS DHARMA→NO REACH HIM/SAMSARA BIRTH DEATH RETURN/FOESCORCHER/SHRADDHA absence cause, directexclusion retained. UNMANIFEST FORM PERVADES WHOLE WORLD/ALL BEINGS IN HIM/YET HE NOT IN THEM/AVYAKTAMURTI/unqualdependencenotconfinedbeing. YET BEINGS NOT IN HIM/SOVEREIGN YOGA/SELF SUSTAINS PRODUCES BEINGS NOT SITUATED THEM, BOTH9.4 AND9.5 declarations retained rather than resolving apparent contradiction. GREAT WIND EVERYWHERE ALWAYS IN SPACE/ALLBEINGS SIMILARLY IN HIM/movementschanges within sustainer. KALPA END ALL HIS NATURE/KUNTISON/KALPA START SEND AGAIN/Ch8cosmicrecurrence/PRAKRITI/creationANDdissolution divine sovereignty. COMMAND OWN NATURE/REPEATED ALL MULTITUDE SEND/BEINGS POWERLESS NATURE SWAY/AVASHA, Lord commandsnature versus subjectbeings.",
     "9.9–9.17 retain THESE ACTIONS NO BIND HIM/DHANANJAYA/AS THOUGH UNINVOLVED/NO ATTACHMENT, AS THOUGH qualifier and activecosmicsourcehood both intact, actingwithoutbondage. UNDER HIS SUPERVISION NATURE MOVING AND UNMOVING creates/KUNTISON/WORLD CONTINUES TURN, continuingprocess notonecompletedact/natureproductivebutLordoversight. DELUDED DISREGARD HIM HUMANBODY/notKNOW HIGHER GREAT LORD BEINGS, appearanceandlordship SAME SPEAKER/7.24–25. HOPES ACTION KNOWLEDGE FRUITLESS/MOGHA/NO CLEAR UNDERSTANDING/RAKSHASA ASURA DELUDINGNATURE REFUGE, consequencesnotexcused/greatsoulscontrastnext. GREATSOULS PARTHA DIVINENATURE REFUGE/KNOW HIM IMPERISHABLE ORIGIN/UNDIVIDED MINDS WORSHIP. ALWAYS PRAISE/FIRM VOW STRIVE/DEVOTION BOW/WORSHIP/CONTINUALLY UNITED, speechintentionaction/bodyreverence/Ch8remembrance/activehabits. OTHERS KNOWLEDGE SACRIFICE/AS ONE/AS DISTINCT/MANY WAYS/FACES EVERYWHERE, philosophicalinterpretationsdiffer but reflectiveworshipbroad. HE VEDIC RITE/SACRIFICE/ANCESTRAL OFFERING/HEALING OR SACRIFICIAL PLANT/MANTRA/CLARIFIED BUTTER/FIRE/OFFEREDITEM, everyconstituent; AUSHADHA rangePLANTS FOOD OR MEDICINAL substances qualifier retained. WORLD FATHER MOTHER SUSTAINER GRANDFATHER/KNOWABLE/PURIFIER/OM/RIG SAMA YAJUR VEDAS, three namedVedasall/ancestralimmediateorigins.",
@@ -111,5 +111,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter9."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "343a483d70192808c00dd33975330b9bf7cc425a06c83c76c3816710b8d35941",
+  "correctionsAppliedAtCommitBaseline": "ab0d51d13330c1ad2d1feaee5c2b957c41958f64"
 }

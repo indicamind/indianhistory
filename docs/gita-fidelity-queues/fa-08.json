@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "a94591343e0cfb2f26ebb6d0b274fa35b43848e5",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2 (Meaning-method already correct); preserve remembering ME ALONE rather than remembering me as the ONLY METHOD in8.5, SUBTLER rather than physically thinner in8.9, explicit CELIBACY rather than generic piety in8.11, helpless or without control rather than without refuge in8.19, lunar FORTNIGHT in8.25, and remove an added ALL TIMES from8.26 Explanation while retaining it where English commands it in8.27. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2 (Meaning-method already correct); preserve remembering ME ALONE rather than remembering me as the ONLY METHOD in8.5, SUBTLER rather than physically thinner in8.9, explicit CELIBACY rather than generic piety in8.11, helpless or without control rather than without refuge in8.19, lunar FORTNIGHT in8.25, and remove an added ALL TIMES from8.26 Explanation while retaining it where English commands it in8.27. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain ALL28/REMEMBRANCE IMPERISHABLE/SELF DEATH COSMIC CYCLES HIGHEST DESTINATION, Arjuna BRAHMAN SELF ACTION DIVINE and KNOW KRISHNA DEATH questions, REMEMBER HIM FINALMOMENT/postdeathstates/BRAHMA DAY NIGHT cycle/REBIRTH RETURN versus IMPERISHABLE GOAL. Tags and named traditional distinctions [1–3] retained, no unapproved English rewrite.",
     "8.1–8.7 retain ARJUNA WHAT BRAHMAN/SELF REALITY/ACTION/HIGHEST PERSON/BEINGS DOMAIN/DIVINE DOMAIN,5technicalterms atCh7close/DEATH AND SACRIFICE questionnext. LORD SACRIFICE HERE THIS BODY/WHO HOW PRESENT/MADHUSUDANA/DEPARTURE knownDISCIPLINED SELVES, embodiedpractice andunderstandingunderdeathpressure. KRISHNA BRAHMAN SUPREME IMPERISHABLE/OWN ESSENTIAL NATURE ADHYATMA/OUTGOING ACT createsLIVINGBEING CONDITIONS KARMA, VISARGA productive OR SACRIFICIAL/embodiedbecoming beyondimmediateindividualchoice. PERISHABLE EXISTENCE ADHIBHUTA/PERSON DIVINEDOMAIN/HIMSELF LORD SACRIFICE BODY/BEST EMBODIED, cosmicPersonandKrishna presence/what changes presides receivesgrounds sacrifice connected. FINALMOMENT LEAVE BODY REMEMBER HIM ALONE→HIS STATE/NO DOUBT/MADBHAVA STATE OR BEING/traditionsdiffer precise relation toHim, assurancecertain. WHATEVER STATE REMEMBER DYING→THAT VERY STATE/KUNTISON/becauseCONTINUALLY FORMED BYIT, lifelonghabit contemplationcausalrule. THEREFORE REMEMBER HIM ALL TIMES AND FIGHT/MIND UNDERSTANDING OFFERED→CERTAIN REACH HIM, directbattlecommand repeated throughoutExplanation unsoftened.",
     "8.8–8.14 retain MIND REPEATED PRACTICE YOGA/GO NOWHERE ELSE/CONTINUAL SUPREME DIVINE PERSON→REACH HIM/PARTHA/ABHYASA, sustainedconcentration notcompetingaimsequence, death culminationlifedisposition. ANCIENT SEER/RULER/SUBTLER THAN SUBTLE/SUSTAIN ALL/FORM BEYOND THOUGHT/SUN RADIANT/BEYOND DARKNESS, Explanation SUBTLER THAN SMALLEST retained. DEPARTURE UNWAVERING MIND/DEVOTION AND YOGAPOWER/LIFEBREATH BETWEEN BROWS PROPER→SUPREME DIVINE PERSON, mindcondition devotion vitalbreathposition all. BRIEF EXPLANATION IMPERISHABLE GOAL/VEDA KNOWERS proclaim/STRIVING ATTACHMENTFREE ASCETICS ENTER/BRAHMACARYA practisedDESIRINGIT, Explanation CELIBACY AND DISCIPLINED SACRED LIFE explicit notgenericpiety. ALL SENSE GATEWAYS restrained/MIND HEART/LIFEBREATH HEAD→YOGIC CONCENTRATION, actualbodylocations retained/Omnextsentence. OM SINGLE SYLLABLE BRAHMAN/REMEMBER HIM/DEPART LEAVE BODY→HIGHEST DESTINATION, sound andinwardKrishnaorientation/definitionsgathered. CONSTANT DAILY REMEMBER HIM/NO OTHER END ATTENTION→EASY REACH/PARTHA, close relationshipthroughlifedevotion beyonddemandingdeathconcentration/realitybeyondordinarythought.",
@@ -85,5 +85,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter8."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "93bf508f185be8675fe0911fb265ec478adb5c77b2c7d54ea1d6c90be57adb48",
+  "correctionsAppliedAtCommitBaseline": "ab0d51d13330c1ad2d1feaee5c2b957c41958f64"
 }

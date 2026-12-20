@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 7: die Quelle der Welt erkennen'
 excerpt: >-
-  Eigenständige Bedeutungswiedergaben und kontextbezogene Erklärungen zu allen
-  30 Versen über Erkenntnis, Natur und Hingabe.
+  Bedeutungswiedergaben und kontextbezogene Erklärungen zu allen 30 Versen über
+  Erkenntnis, Natur und Hingabe, aus den eigens verfassten englischen
+  Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
 tags:
@@ -13,19 +14,19 @@ textSourceHash: 48e133b1a6d74d172ae104a06719d79d4cbfc5feee4c1a266fa4226a66029188
 sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 ---
 
-Krishna erklärt seine niedere und seine höhere Natur und bezeichnet sich selbst als Quelle und Stütze der Welt. Er beschreibt, wie die Gunas und Maya die Erkenntnis seiner selbst verdunkeln, unterscheidet zwischen jenen, die ihn abweisen, und jenen, die ihn suchen, und erörtert die Verehrung anderer Götter. Das Kapitel endet mit der Erkenntnis Brahmans, des Handelns und Krishnas im Augenblick des Todes.
+Krishna erklärt seine niedere und seine höhere Natur und bezeichnet sich selbst als Quelle und Stütze der Welt. Er beschreibt, wie die Gunas und Maya das Wissen um ihn verdunkeln, unterscheidet zwischen jenen, die ihn abweisen, und jenen, die ihn suchen, und erörtert die Verehrung anderer Götter. Das Kapitel endet mit der Erkenntnis Brahmans, des Handelns und Krishnas im Augenblick des Todes.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
 
 ## 7.1
 
 ### Bedeutung
 
-Krishna sprach: Mit deinem Geist auf mich gerichtet, Yoga übend und Zuflucht bei mir suchend, höre, wie du mich vollständig und ohne Zweifel erkennen wirst, Partha.
+Krishna sprach: Mit deinem an mich gebundenen Geist, Yoga übend und Zuflucht bei mir suchend, höre, wie du mich vollständig und ohne Zweifel erkennen wirst, Partha.
 
 ### Erklärung
 
-Krishna fordert Arjuna auf, seinen Geist an ihn zu binden, Zuflucht bei ihm zu suchen und Yoga zu üben. Dies sind die Bedingungen, unter denen er vollständige und zweifelsfreie Erkenntnis seiner selbst verheißt. Die folgende Lehre betrifft seine Natur, sein Verhältnis zur Welt und die Verehrung, durch die er erlangt wird. Das Hören wird mit der Hingabe und Disziplin verbunden, die zu Beginn geboten werden.
+Krishna fordert Arjuna auf, seinen Geist an ihn zu binden, Zuflucht bei ihm zu suchen und Yoga zu üben. Dies sind die Bedingungen, unter denen er Arjuna verheißt, dass dieser ihn vollständig und ohne Zweifel erkennen wird. Die folgende Lehre betrifft seine Natur, sein Verhältnis zur Welt und die Verehrung, durch die er erlangt wird. Das Hören wird mit der Hingabe und Disziplin verbunden, die zu Beginn geboten werden.
 
 ## 7.2
 
@@ -35,7 +36,7 @@ Ich werde dir dieses Wissen zusammen mit verwirklichter Einsicht vollständig da
 
 ### Erklärung
 
-*Jñāna* und *vijñāna* verbinden Wissen mit seiner verwirklichten oder vollständig unterschiedenen Einsicht. Krishna verspricht, beides vollständig zu lehren. Die Erklärung, dass nichts weiter zu erkennen bleibt, weist diesem Wissen den höchsten Rang zu: Krishna zu kennen schließt ein, die Quelle der Welt und der Wesen in ihr zu verstehen. Die folgende Darstellung seiner beiden Naturen beginnt, die Tragweite dieses Anspruchs zu erläutern.
+*Jñāna* und *vijñāna* verbinden Wissen mit seiner verwirklichten oder vollständig differenzierten Einsicht. Krishna verspricht, beides vollständig zu lehren. Die Erklärung, dass nichts weiter zu erkennen bleibt, weist diesem Wissen den höchsten Rang zu: Krishna zu kennen schließt ein, die Quelle der Welt und der Wesen in ihr zu verstehen. Die folgende Darstellung seiner beiden Naturen beginnt, die Tragweite dieses Anspruchs zu erläutern.
 
 ## 7.3
 
@@ -81,7 +82,7 @@ Die beiden Naturen der vorhergehenden Verse bilden den unmittelbaren Bezugspunkt
 
 ### Bedeutung
 
-Es gibt überhaupt nichts Höheres als mich, Dhananjaya. Dies alles ist auf mir aufgereiht wie Büschel von Edelsteinen auf einem Faden.
+Es gibt überhaupt nichts Höheres als mich, Dhananjaya. Dies alles ist auf mir aufgereiht wie Gruppen von Edelsteinen auf einem Faden.
 
 ### Erklärung
 
@@ -185,7 +186,7 @@ Unter ihnen ragt der Wissende heraus, stets mit mir vereint und allein mir hinge
 
 ### Erklärung
 
-Die Auszeichnung des Wissenden liegt in Beständigkeit und ungeteilter Hingabe. Erkenntnis und Liebe werden verbunden, statt unzusammenhängenden spirituellen Wegen zugewiesen zu werden: Krishna zu verstehen formt die Zuneigung zu ihm, und Krishna spricht von einer wechselseitigen Kostbarkeit. Dies verleiht der früheren Sprache des Kapitels von Quelle und Stütze persönlichen Ausdruck. Der Wissende sucht Krishna selbst als Ziel, nicht bloß etwas, das Krishna gewähren könnte.
+Die Auszeichnung des Wissenden liegt in Beständigkeit und ungeteilter Hingabe. Erkenntnis und Liebe werden verbunden, statt unzusammenhängenden spirituellen Wegen zugewiesen zu werden: Krishna zu verstehen formt die Zuneigung zu ihm, und Krishna spricht davon, wie teuer der Wissende und er einander sind. Dies verleiht der früheren Sprache des Kapitels von Quelle und Stütze persönlichen Ausdruck. Der Wissende sucht Krishna selbst als Ziel, nicht bloß etwas, das Krishna gewähren könnte.
 
 ## 7.18
 
@@ -205,7 +206,7 @@ Am Ende vieler Geburten sucht der Mensch der Erkenntnis Zuflucht bei mir und erk
 
 ### Erklärung
 
-Viele Geburten gehen der hier beschriebenen Erkenntnis voraus. An ihrem Ende sucht der Wissende Zuflucht bei Krishna mit der Einsicht, dass Vasudeva alles ist. Vasudeva ist ein Name Krishnas, und diese Erklärung fasst die gesamte Welt unter dieser Gleichsetzung zusammen. Krishna nennt eine solche große Seele sehr selten und knüpft damit an die Seltenheit wahrer Erkenntnis seiner selbst zu Beginn des Kapitels an.
+Viele Geburten gehen der hier beschriebenen Erkenntnis voraus. An ihrem Ende sucht der Wissende Zuflucht bei Krishna mit der Einsicht, dass Vasudeva alles ist. Vasudeva ist ein Name Krishnas, und diese Erklärung fasst die gesamte Welt unter dieser Gleichsetzung zusammen. Krishna nennt eine solche große Seele sehr selten und knüpft damit an die Seltenheit wahrer Erkenntnis Krishnas zu Beginn des Kapitels an.
 
 ## 7.20
 
@@ -285,7 +286,7 @@ Durch die Verblendung der Gegensätze, geboren aus Begierde und Abneigung, gerat
 
 ### Erklärung
 
-Begierde und Abneigung erzeugen die Verblendung der Gegensätze. Durch diese Verblendung fallen alle Wesen in Verwirrung, wenn sie ins Dasein treten. Lust und Schmerz sowie Begehrtes und Abgelehntes teilen ihre Erfahrung. Krishna verortet diese Verblendung am Beginn des verkörperten Lebens; der nächste Vers beschreibt jene, deren verdienstvolles Handeln und Freiheit von Vergehen ihnen ermöglichen, ihr zu entkommen.
+Begierde und Abneigung erzeugen die Verblendung der Gegensätze. Durch diese Verblendung fallen alle Wesen in Verwirrung, wenn sie ins Dasein treten. Lust und Schmerz sowie das, was sie begehren und was sie nicht mögen, teilen ihre Erfahrung. Krishna verortet diese Verblendung am Beginn des verkörperten Lebens; der nächste Vers beschreibt jene, deren verdienstvolles Handeln und Freiheit von Vergehen ihnen ermöglichen, ihr zu entkommen.
 
 ## 7.28
 
@@ -321,4 +322,4 @@ Die Erkenntnis Krishnas schließt *adhibhūta*, *adhidaiva* und *adhiyajña* ein
 
 1. **Bhagavad Gita, Kapitel 7, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den lokalen Transkriptionskorrekturen, die dieser Leser verzeichnet. Moderne Übersetzungen und Kommentare aus der ursprünglichen Sammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel VII.** Gemeinfreier Vergleich für Abfolge und Terminologie des Kapitels. Die obigen Bedeutungswiedergaben und Erklärungen sind neu auf Grundlage des angezeigten Sanskrit verfasst und keine Wiedergabe von Telangs Übersetzung. [Kapitel VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel VII.** Gemeinfreier Vergleich für Abfolge und Terminologie des Kapitels. Die obigen Bedeutungswiedergaben und Erklärungen sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

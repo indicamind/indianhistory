@@ -1081,6 +1081,95 @@
       ]
     },
     {
+      "language": "de",
+      "chapter": 5,
+      "versePairs": 29,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+      "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+      "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-05.md",
+      "translationSha256": "2552f7bd9d0908f09375827acf58729142557dd59b803264dd96aca9c395abfe",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all29 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit in excerpt, BOTH Meaning/Explanation methods and Source2, clarify that Krishna EXPRESSES A PREFERENCE TO ARJUNA rather than giving Arjuna preferential treatment, preserve SOCIAL HIERARCHY rather than only a generic social order in5.18, and use natural German wording for a discerning person. Corrections applied; source commit and verification remain.",
+        "Metadata/full introduction retain RENUNCIATION WITHIN ACTION/all29verses/RENUNCIATION-EQUAL VISION-INWARD FREEDOM. BOTH praised but KARMA-YOGA SUPERIOR, renunciation/NONDOERSHIP/NO ACTION FRUITS, no sensorydelight/BRAHMAN LIBERATION, KRISHNA PERSONAL ENJOYER SACRIFICE+AUSTERITY/LORD ALLWORLDS/FRIEND ALLBEINGS. No omission of personal devotion or replacement of source hierarchy with a modern frame.",
+        "5.1–5.7 retain ARJUNA BOTH RENUNCIATION AND YOGA PRAISED/DECISIVE WHICH BETTER after4KNOWLEDGE BURNS ACTION/RISEYOGA, practicalchoice not onlybothvalue. BOTH HIGHEST GOOD BUT ACTION DISCIPLINE SUPERIOR RENUNCIATION, innerfreedom difficultwithoutdiscipline and actionprepares/expressesit. Krishna’s preference communicated TO Arjuna not preference FOR Arjuna. CONTINUAL RENUNCIANT NO HATRED NOR CRAVING/FREE OPPOSITES READILY RELEASED/MIGHTYARMS, active-liferenunciation. IMMATURE SEPARATE KNOWLEDGE/ACTION, WISE NOT; FIRMLY ESTABLISHED EITHER obtainsBOTH FRUITS, requiredpractice not vagueequivalence. SAME STATE/STHANA/JOINED GOAL, not denyingdifferentpreparation. RENUNCIATION DIFFICULT WITHOUT YOGA/CONTEMPLATIVE JOINED YOGA BRAHMAN BEFORE LONG. YOGA/PURIFIED/SELF GOVERNED/SENSE MASTER/SELF=ALLBEINGS SELF/ACTING UNSTAINED, identity claim not softened.",
+        "5.8–5.14 retain KNOWER I DO NOTHING while EIGHT Meaning activities SEE/HEAR/TOUCH/SMELL/EAT/WALK/SLEEP/BREATHE, Explanation SIX as actually in English not mistakenly filled fromMeaning.5.9 SPEAK/RELEASE/TAKE/EYES OPEN CLOSE Meaning, EXCRETION/GRASP Explanation, SENSES OPERATE AMONG OBJECTS, continuingbodyactivities NONAGENT SELF. ACTION IN BRAHMAN/NO ATTACHMENT/NO WRONGDOING STAIN LOTUS LEAF NOT WET, contact notcling/not ordinaryadhesion, actionstilllived. BODY/MIND/UNDERSTANDING/SENSES ALL instruments/SELF PURIFICATION notprivatefruitreward. DISCIPLINED FRUIT RELINQUISH→SETTLED PEACE versus UNDISCIPLINED DESIRE+FRUIT ATTACH→BOUND. MENTAL ALL ACTION RENUNCIATION/SELF GOVERNED EMBODIED HAPPY CITY NINE GATES, 2EYES+2EARS+2NOSTRILS+MOUTH+2LOWEROPENINGS, NEITHER ACTS NOR CAUSES ACTION. PRABHU LORD/SOVEREIGN createsNEITHER AGENCY/ACTIONS/FRUIT CONNECTION, SVABHAVA conditionednature operates, sovereignSELF distinguished, no forced added deity-identification.",
+        "5.15–5.21 retain ALLPERVADING takesNEITHER WRONGDOING NOR GOOD ACTION Meaning/SIN NOR MERIT Explanation, ignoranceCOVERS knowledge→BEINGS CONFUSED. SELF IGNORANCE DESTROYED BY KNOWLEDGE→SUPREME ILLUMINATED SUN, knowledgeagent not added external agency. Repeated THAT directs UNDERSTANDING/SELF/STEADFASTNESS/HIGHEST REFUGE→NO RETURN/FAULTS KNOWLEDGE CLEARED, German darauf/darin grammaticalreference retains4dimensions and releaseREBIRTH. EQUAL VISION LEARNED HUMBLE BRAHMIN/COW/ELEPHANT/DOG/PERSON COOKS DOGS, all5. DOGCOOKER SHVAPAKA LOW AND IMPURE in SOCIAL HIERARCHY PRESUPPOSED LIST, not sitepresentdayassertion and not euphemised. BRAHMAN EQUAL FAULTLESS→EQUAL MIND/REBIRTH OVERCOME HERE DURING EMBODIED LIFE. PLEASANT NO EXULT/UNPLEASANT NO SHAKEN/STEADY UNDERSTANDING while eventspersist, Chapter2connection. UNATTACHED EXTERNAL CONTACT/SELF HAPPINESS/YOGA JOIN BRAHMAN→ENDURING happiness Meaning versus IMPERISHABLE Explanation, strengths retained.",
+        "5.22–5.29 retain SENSE-CONTACT ENJOYMENTS BEGIN+END→SOURCES SUFFERING/DISCERNING NO DELIGHT/KUNTI, no weakening absolute textualclaim. HERE BEFORE BODY LEFT AT DEATH withstand DESIRE/ANGER SURGE→DISCIPLINED/YOGIN/HAPPY, presentembodied mastery. INWARD HAPPINESS/DELIGHT/LIGHT, ESTABLISHED BRAHMAN Meaning versus BECOMING BRAHMAN Explanation→BRAHMA-NIRVANA, no harmonisation wording. SEERS FAULTS DIMINISHED/DIVIDED DOUBTS CUT/SELVES GOVERNED/DELIGHT ALLBEINGS WELFARE→LIBERATION, activeethicaldimension/loka-samgraha3. STRIVING RENUNCIANTS NO DESIRE/ANGER/MINDCONTROL/SELFKNOWLEDGE→BRAHMAN LIBERATION NEAR ALLSIDES. EXCLUDE EXTERNAL CONTACTS/GAZE EYEBROWS BETWEEN/PRANA APANA NOSTRIL MOVEMENTS BALANCED, no added inhale-exhale map. SENSES/MIND/UNDERSTANDING GOVERNED/LIBERATION AIM/NO DESIRE FEAR ANGER→ALWAYS FREE, sentence27–28complete. KNOW HIM RECIPIENT AND ENJOYER SACRIFICE/AUSTERITY/GREAT LORD ALL WORLDS/FRIEND ALL BEINGS→PEACE, worship/cosmicsovereignty/care preparesDEVOTIONAL meditation nextchapter.",
+        "Both complete Sources preserve DISPLAYED DEVANAGARI/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterV PUBLIC DOMAIN SEQUENCE/TERMINOLOGY comparison, original English Sanskrit-based writing translated German not Telang reproduction. All3 URLs, citations, numeric facts, metadata IDs and sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+      ]
+    },
+    {
+      "language": "de",
+      "chapter": 6,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+      "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+      "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-06.md",
+      "translationSha256": "8a4a840a49a00857ee943b41f0198ffcc4b2ed3ea1cad03ffec3bf327863fe70",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all47 full Meaning/Explanation pairs and all4 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly uses the English intermediary and is retained. Other corrections preserve FAITHFUL in the introduction versus TRUST in6.47, DISLIKED rather than actively rejected people, explicit SEXUAL CELIBACY rather than generic abstinence, lamp STABILITY RATHER THAN EXTINCTION without a merely comparative hedge, MORAL FAULTS rather than practice errors, natural non-derogatory wording for one whose yoga fell short, and a comparison between TWO BIRTHS rather than a birth and a household. Corrections applied; source commit and verification remain.",
+        "Metadata/full introduction retain MIND TRAINING/all47verses/MEDITATION-STEADINESS-EQUAL VISION-DEVOTION. RENUNCIATION/YOGA/SELF CONTROL/POSTURE/PREPARATION/MODERATION/REPEATED SELF CONCENTRATION, Arjuna RESTLESS MIND and INCOMPLETE YOGA questions, PRACTICE/DISPASSION/REAL REBIRTH FAVOURABLE HOUSEHOLDS, faithful KRISHNA DEVOTEE highestjoined. No reducing birth/rebirth to a psychological metaphor or omitting personal Krishna-centred conclusion.",
+        "6.1–6.7 retain prescribedOUGHT ACTION/NO FRUIT DEPENDENCE=RENUNCIANT AND YOGIN, merely NO SACRED FIRE OR NO ACTIVITY insufficient, HOUSEHOLDER RITUAL responsibility and inwardrenunciation. RENUNCIATION=YOGA/PANDAVA/NO YOGIN WITHOUT DESIRE-INTENTION relinquishment/SANKALPA desire-results context. SAME CONTEMPLATIVE ASCENT ACTION MEANS versus ESTABLISHED STILLNESS SHAMA MEANS, development withinonepractice nottwofixedcastes. NO ATTACHMENT SENSE OBJECTS OR ACTIONS/NO DESIRE INTENTIONS→ESTABLISHED. RAISE SELF THROUGH SELF/DO NOT SINK/SELF ALONE FRIEND AND ENEMY, repeatedATMAN MAY person/faculties, interpretationqualifier MAY kept. MASTER SELF→FRIEND versus NO MASTERY→LIKE ENEMY Meaning/ENEMY Explanation, strengths notharmonised. MASTER SELF/PEACE/SUPREME SELF STEADY COLD-HEAT/PLEASURE-PAIN/HONOUR-DISHONOUR, physical/affective/social threefields/PARAMATMAN spiritualcentre.",
+        "6.8–6.14 retain KNOWLEDGE AND REALISED UNDERSTANDING/SATISFIED/STEADY/SENSE MASTER/DISCIPLINED, EARTH-STONE-GOLD EQUAL REGARD notmaterialvalueerasure. NINE categories WELLWISHERS/FRIENDS/ENEMIES/INDIFFERENT/MEDIATORS/DISLIKED/RELATIVES/GOOD/WRONGDOERS, specialdistinction, disliked not rejected. CONTINUAL SOLITARY SECLUDED practice/CONTROL MIND+SELF/NO EXPECTATION/POSSESSIVE ACCUMULATION Meaning versus POSSESSIONS Explanation, actualsolitude retained. CLEAN FIRM SEAT NEITHER TOO HIGH/LOW/CLOTH ABOVE SKIN ABOVE KUSHA GRASS, no added deer species. ONEPOINTED MIND/CONTROL MIND-SENSE ACTIVITIES/INWARD PURIFICATION Meaning versus SELF PURIFICATION Explanation. BODY/HEAD/NECK UPRIGHT ALIGNED STILL/NO LOOK AROUND/GAZE NOSE TIP, not harmonised to EYEBROWS from5.27. PEACE/NO FEAR/FIRM CELIBATE VOW/MIND KRISHNA/HIM HIGHEST AIM, BRAHMACARYA asceticliving/CONTEMPLATION/DEVOTION, sexualcontinence explicit inMeaning.",
+        "6.15–6.21 retain CONTINUAL practice/GOVERN MIND→PEACE CULMINATES LIBERATION/FOUNDATION HIM, described10–14devotionconditions. YOGA NOT OVER-EAT/NO FOOD AT ALL/EXCESS SLEEP/CONTINUAL WAKE, pairedextremes. MEASURED FOOD/RECREATION/ACTION EFFORT/SLEEP/WAKE all5/YUKTA→YOGA DESTROYS SUFFERING, unsoftened source claim. COMPLETELY GOVERNED MIND/SELF ALONE/NO LONGING ALL OBJECTS→YOGA. WINDLESS LAMP NONFLICKER, STILL LIGHT/STABLE ATTENTION NOT EXTINCTION, no weakening to merely more stable than extinguished. RESTRAINED YOGA MIND QUIET/SELF SEES THROUGH SELF/CONTENTMENT SELF, sentence20–23. ULTIMATE HAPPINESS GRASPED UNDERSTANDING/BEYOND SENSES, clarifiedunderstanding notineffability; established NO DEPART TRUTH.",
+        "6.22–6.28 retain NO OTHER GAIN GREATER/ESTABLISHED NOT SHAKEN EVEN GREAT SUFFERING. YOGA=VIYOGA SEPARATION FROM ASSOCIATION SUFFERING, FIRM RESOLVE/UNDEJECTED MIND, completes20–22. ALL SANKALPA MENTAL-PROJECTION DESIRES COMPLETELY ABANDON WITHOUT EXCEPTION, WHOLE SENSE GROUP MIND GOVERN ALLSIDES. LITTLE BY LITTLE UNDERSTANDING RESOLVEHELD/SELF ESTABLISH MIND/THINK NOTHING ELSE, OTHER qualifier retained. EVERY RESTLESS UNSTEADY WANDER RETURN SELF GOVERNANCE ALONE/WHATEVER OBJECT, repetition25. HIGHEST HAPPINESS PEACEFUL MIND/QUIET PASSION Meaning versus RAJAS Explanation/NO STAIN versus NO SIN/ESTABLISHED BRAHMAN versus BECOME BRAHMAN, distinctions kept. CONTINUAL YOGA/PURIFIED FAULTS FELL→READILY LIMITLESS HAPPINESS CONTACT BRAHMAN/BRAHMA-SAMSPARSHA, moralblemish not merely technical practice errors.",
+        "6.29–6.35 retain SELF JOINED YOGA/EQUAL EVERYWHERE/SELF ALLBEINGS/ALLBEINGS SELF. SHANKARA IDENTITY SELF AND BRAHMAN versus RAMANUJA ESSENTIAL LIKENESS DISTINCT SELVES BEYOND EMBODIED DIFFERENCES, explicit different metaphysics [3], extendsCh5. KRISHNA PERSONAL ALLTHINGS/ALLINHIM→RECIPROCAL NEVER LOSE SIGHT, notonewayattentiononly. WORSHIP HIM ALLBEINGS/UNITY→ABIDE HIM HOWEVER LIFE AND ACTION, WHO condition explicitlypreserved. ATMAUPAMYA compareOWNSELF/HAPPINESS SUFFERING OTHERS AS OWN/EQUAL EVERYWHERE→HIGHEST YOGIN/ARJUNA. ARJUNA restlessmind makesYOGA EVENNESS unstable, WIND comparison FOUR properties RESTLESS/TURBULENT/POWERFUL/OBSTINATE, practicalobjectionaccepted. KRISHNA WITHOUT DOUBT DIFFICULT BUT REPEATED ABHYASA AND VAIRAGYA DISPASSION, complementary RETURN ABILITY and REDUCE DISTRACTOR CLAIM, links26/renunciation, not instantcure.",
+        "6.36–6.42 retain IN HIS VIEW difficult WITHOUT SELF RESTRAINT/SELF GOVERNED STRIVING PROPER MEANS CAN ATTAIN, conditionsnotinfallibility. ARJUNA TRUST BUT INSUFFICIENT PERSEVERANCE/MIND FALLS AWAY BEFORE PERFECTION, unfinishedpractice. BOTH WORLDLY/VEDIC ACTION FRUIT AND YOGA GOAL LOST?/TORN CLOUD DESTRUCTION/NO FIRM SUPPORT/BRAHMAN PATH CONFUSED, question not fact. COMPLETELY REMOVE DOUBT/NONE OTHER KRISHNA, destiny THIS/OTHER WORLDS/FUTURE BIRTHS. PARTHA NO DESTRUCTION HERE OR HEREAFTER/NO GOOD DOER EVIL DESTINY/DEAR ONE, allassurances. MERITORIOUS WORLDS LONG AGES THEN PURE PROSPEROUS HOUSEHOLD humanREBIRTH, realfavourablebirth no modern apology. OR WISE YOGIN FAMILY EVEN HARDER/RARER BIRTH, comparison to BIRTH in purewealthyhousehold not dwellingitself; no claim of mental deficiency from yoga incompletion.",
+        "6.43–6.47 retain PRIOR BODY UNDERSTANDING REGAINED/STRIVE AGAIN PERFECTION/KURU, deathandnewbodycontinuitynotjustcurrenthabit. PRIOR PRACTICE CARRIES EVEN WITHOUT FULL CONTROL Meaning/INVOLUNTARILY Explanation; EVEN SEEK KNOW YOGA BEYOND SACRED WORD/SHABDA-BRAHMAN VEDIC RITUAL SPHERE, notallreligiouslanguage repudiated. EARNEST STRIVE/MORAL FAULT PURIFIED/MANY BIRTHS MATURE→HIGHEST DESTINATION, earlierfailure ultimatelycompletion. YOGIN HIGHER AUSTERITY PRACTITIONERS/KNOWLEDGE POSSESSORS/RITUAL ACTION DOERS→BECOME YOGIN. SHANKARA comparisonSCRIPTURAL LEARNING versus RAMANUJA KNOWLEDGE OTHER THAN SELF KNOWLEDGE, bothattributionsand[4] kept. AMONG ALL YOGINS TRUST WORSHIP HIM/INNER SELF ABSORBED HIM→HIS JUDGEMENT MOST DEEPLY JOINED, devotionalcentre/6.14HIGHEST AIM/6.30–31universalvision/prepares7knowingHIM, no generic self-focus-only conclusion.",
+        "All4 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterVI PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. Original SANSKRIT SHANKARA/RAMANUJA6.29 NONDUAL SELF-BRAHMAN versus ESSENTIAL SELF-SIMILARITY beyond embodieddifferences; traditional6.46 SHANKARA/RAMANUJA/OTHERS specify KNOWLEDGE/AUSTERITY/ACTION comparisons. All5 URLs including approved source spelling chatper-vi, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+      ]
+    },
+    {
+      "language": "de",
+      "chapter": 7,
+      "versePairs": 30,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+      "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+      "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-07.md",
+      "translationSha256": "f69df02cbeede2a6e1fdfc2a267249bc326711b37fc479801e569ba3a15034a1",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata, introduction, all30 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Source2. Preserve ATTACHED TO KRISHNA rather than merely directed attention, fully DIFFERENTIATED understanding, CLUSTERS OF GEMS rather than tufts, reciprocal DEARNESS rather than monetary preciousness, and DISLIKED rather than rejected objects. Clarify seekers KNOW KRISHNA: the gunas do not obscure Krishna's own self-knowledge. Corrections applied; source commit and verification remain.",
+        "Metadata/introduction retain all30, knowledge/nature/devotion, LOWER/HIGHER natures both HIS, SOURCE/SUPPORT WORLD, GUNAS/MAYA obscure seekers knowledge OF HIM, REFUSERS/SEEKERS/OTHER GODS, BRAHMAN/ACTION/KNOW HIM AT DEATH. No unapproved English rewrite, fresh German composition claim or erasure of personal devotion.",
+        "7.1–7.7 retain MIND ATTACHED HIM/YOGA/REFUGE HIM/HEAR KNOW FULLY WITHOUT DOUBT/PARTHA, allconditions rather than attention alone. JNANA AND VIJNANA REALISED OR FULLY DISCRIMINATED understanding, COMPLETE TEACHING/NOTHING FURTHER HERE TO KNOW. THOUSANDS/PERHAPS twice, striving/perfection distinct from knowing Him truth, notfixed statistics. EIGHT LOWER NATURE constituents EARTH/WATER/FIRE/AIR/SPACE/MIND/UNDERSTANDING/I-SENSE; physical, mental and ego nature all HIS. OTHER HIGHER LIVING PRINCIPLE/JIVA-BHUTA sustainsWORLD, living selves union with constituents yieldsbeings, BOTH natures HIS. ALLBEINGS originateTHESE TWO, HE WHOLEWORLD ORIGIN AND DISSOLUTION/PRABHAVA PRALAYA cosmic scale, shareddependence despite particularforms. NONE HIGHER HIM/DHANANJAYA, MULTIPLE GEMS CLUSTERS strung thread/necklace internal support, IMMANENCE AND SUPREMACY retained without dissolvingmultiplicity.",
+        "7.8–7.14 retain TASTE WATER/KUNTI son/MOON SUN RADIANCE/OM ALL VEDAS/SOUND SPACE/HUMAN VIGOUR PEOPLE; explanation PAURUSHA HUMAN OR MANLY, elemental/celestial/Vedic/human capacities. PURE EARTH FRAGRANCE/FIRE BRILLIANCE heat+splendour/LIFE ALLBEINGS/AUSTERITY TAPAS, distinctcharacteristicpowers. ETERNAL SEED ALLBEINGS/PARTHA, eternalSOURCE versusperishingbeings, INTELLIGENCE INTELLIGENT/SPLENDOUR SPLENDID. STRENGTH FREE DESIRE ATTACHMENT versus DESIRE NOT CONFLICT DHARMA/BEST BHARATAS, scope qualifier preserved rather than denyingall desire. SATTVA/RAJAS/TAMAS conditions FROM HIM ALONE, ASYMMETRY NOT HE IN THEM BUT THEY IN HIM, dependence not exhaustive identity, presence+transcendence. WHOLEWORLD DELUDED THREE CONDITIONS/NOT KNOW HIM BEYOND AND IMPERISHABLE. HIS DIVINE MAYA GUNA-MADE DIFFICULT CROSS, HIM ALONE REFUGE crosses; possessive HIS and ALONE both kept.",
+        "7.15–7.19 retain WRONGDOERS/DELUDED/LOWEST HUMAN BEINGS/MAYA CARRIED KNOWLEDGE/ASURIC NATURE/NO REFUGE, explicit hierarchy and condemnation not softened, Chapter16 reference intact. FOUR GOOD ACTION WORSHIPPERS distressed/inquirer/materialbenefitseeker/knower; allgood, knowerhighest. KNOWER ALWAYS UNITED/DEVOTED HIM ALONE, EXCEEDINGLY DEAR bothways; knowledge and love joined/personal source-support/seekHIM asEND rather than benefits. ALL FOUR NOBLE but KNOWER HIS VERY SELF, INTEGRATED SELF/HIM ALONE UNSURPASSED GOAL, differing UNITY/ENDURING DISTINCTION accounts remain. MANY BIRTHS then KNOWLEDGE REFUGE HIM/VASUDEVA ALL/VERY RARE greatsoul, literalrebirth/worldwideidentityclaim not metaphoric reduction.",
+        "7.20–7.23 retain PARTICULAR DESIRES carry UNDERSTANDING/OTHER DEITIES/RESPECTIVE OBSERVANCES/OWNNATURE DIRECTS, desiredobject governsdeityandrite. WHATEVER FORM devotee WISHES FAITH WORSHIP→KRISHNA STEADIES THAT FAITH, not arbitrarilychangeschosenform. WITH THAT FAITH worshipchosenform/desiredthingsFROM IT yet BENEFITS ORDAINED HIM ALONE, bothfaithandresultsdependHim/ultimateGIVER distinction. SMALL UNDERSTANDING worshippers FINITE FRUIT, OTHER GODS WORSHIPPERS GO OTHER GODS versus HIS DEVOTEES COME HIM; neither universal equality of rewards nor modern pluralistic qualification added.",
+        "7.24–7.28 retain WITHOUT DISCERNMENT thinkUNMANIFEST BECOME MANIFEST/failknowHIGHER NATURE IMPERISHABLE UNSURPASSED; different traditions divineform/embodiment accounts namedasplural notcollapsed. NOT REVEALED EVERYONE/YOGA-MAYA VEIL/DELUDEDWORLD NOT KNOW UNBORN IMPERISHABLE; manifestation notautomaticrecognition. KNOWS ALL PAST/PRESENT/FUTURE BEINGS/ARJUNA but NONE KNOW HIM, comprehensiveversuslimitedknowledge notsoftened. DESIRE+AVERSION→OPPOSITES DELUSION→ALLBEINGS CONFUSED AT COMING EXISTENCE/BHARATA descendant/FOES SCORCHER, embodiedlife onset, pleasure/pain and DESIRED/DISLIKED distinction. MERITORIOUS ACTION/WRONGDOING ENDED→FREE DELUSION→FIRM RESOLVE Meaning/FIRM VOWS Explanation worshipHIM, counterpoint7.15 remains, moralqualifications not excused.",
+        "7.29–7.30 retain STRIVE FREEDOM OLD AGE AND DEATH/REFUGE HIM→KNOW BRAHMAN/WHOLE REALITY SELF/ACTION ENTIRETY; ADHYATMA/KARMA technical terms comprehensiveinquiry, vulnerabilityembodiment, preparesprecisedefinitions. KNOW HIM TOGETHER BEINGS/DIVINE POWERS/SACRIFICE DOMAINS, ADHIBHUTA/ADHIDAIVA/ADHIYAJNA distinct, INTEGRATED MIND EVEN DEPARTURE Meaning/DEATH Explanation, sixterms leadArjunaquestions Chapter8. No newdefinitions inserted from otherchapter.",
+        "All2 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterVII PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. All3 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+      ]
+    },
+    {
       "language": "es",
       "chapter": 1,
       "versePairs": 47,
@@ -11009,20 +11098,14 @@
   ],
   "nextReview": {
     "language": "de",
-    "chapter": 5,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "all29 complete Meaning/Explanation pairs",
-      "all2 complete Sources"
-    ],
+    "chapter": 8,
+    "completedRanges": [],
     "remainingRanges": [
-      "review and apply the 8 proposed correction operations in de-05.json",
-      "commit corrected source first",
-      "verify build, generated assets, scripture/search services, social previews and local HTTP before counting German Chapter 5"
+      "full comparison of metadata, introduction, all28 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
+      "commit corrected source first then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/de-05.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -12660,12 +12743,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 436,
-    "remainingManuscripts": 176,
-    "reviewedVersePairs": 17028,
-    "remainingVersePairs": 6806
+    "reviewedManuscripts": 439,
+    "remainingManuscripts": 173,
+    "reviewedVersePairs": 17134,
+    "remainingVersePairs": 6700
   },
-  "validationStatus": "German Chapters2–4 fully compared/corrected; source committed first atfec3b7d22c. Passed310 tests, translation checks, full current committed-source production build, all612-manuscript structural audit, all630 Gita payload comparisons and16096 actual searches, including816 full German1–4 Meaning/Explanation searches and2804 EACH across all18 Thai/Indonesian/Nepali/Japanese/Hebrew chapters in normal/dev modes. Original701 Sanskrit/IAST unchanged against pre-expansion477f6499ae. All436 reviewed fingerprints match, covering17028/23834 pairs;176 manuscripts and6806 pairs remain across10 unfinished editions. All665 Gita social previews and complete corrected German2–4 local HTTP payloads match.24 of34 Gita editions fully reviewed. Next is German Chapter5. Current app includes independent corpus expansion;247 unfinished untracked English drafts remain intact and excluded from committed-source build after an earlier missing-Sources failure. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "German Chapters5–7 fully compared and corrected: metadata, introductions, all106 complete Meaning/Explanation pairs and complete Sources. Their source commit and website checks remain. Semantic review covers439/612 manuscripts and17134/23834 pairs;173 manuscripts and6700 pairs remain across10 unfinished editions. Existing website verification retains436 manuscripts and24 fully reviewed editions, including all18 Thai/Indonesian/Nepali/Japanese/Hebrew chapters and German Chapters1–4. Next is German Chapter8. English, original Sanskrit, dates, URLs and English-derived hashes unchanged. Unrelated unfinished drafts remain intact and excluded from committed-source production verification after an earlier missing-Sources failure. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -13733,11 +13816,12 @@
       "versePairs": 29,
       "completeProseCompared": true,
       "comparedVersePairs": 29,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/de-05.json",
       "queueFileAvailable": true,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter5."
+      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
+      "verificationPassed": false
     },
     {
       "language": "de",
@@ -13745,11 +13829,12 @@
       "versePairs": 47,
       "completeProseCompared": true,
       "comparedVersePairs": 47,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/de-06.json",
       "queueFileAvailable": true,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter6."
+      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
+      "verificationPassed": false
     },
     {
       "language": "de",
@@ -13757,11 +13842,12 @@
       "versePairs": 30,
       "completeProseCompared": true,
       "comparedVersePairs": 30,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/de-07.json",
       "queueFileAvailable": true,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter7."
+      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
+      "verificationPassed": false
     }
   ],
   "hebrewEdition": {

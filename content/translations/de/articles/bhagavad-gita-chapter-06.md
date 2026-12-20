@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 6: den Geist schulen'
 excerpt: >-
-  Eine eigenständig verfasste Bedeutungswiedergabe und eine Erklärung im Kontext
-  zu allen 47 Versen über Meditation, Beständigkeit, gleiche Sichtweise und Hingabe.
+  Bedeutung und Erklärung im Kontext zu allen 47 Versen über Meditation,
+  Beständigkeit, gleiche Sichtweise und Hingabe, aus den eigens verfassten
+  englischen Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -13,9 +14,9 @@ textSourceHash: bb6d78d2160a225c585d75467a6e51f77ce491d278abf829ccc05fe011ce05d9
 sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 ---
 
-Krishna beschreibt Entsagung und Yoga, Selbstbeherrschung, die Vorbereitung auf die Meditation, Haltung, Mäßigung und wiederholte Konzentration auf das Selbst. Arjuna fragt, wie der unruhige Geist gebändigt werden kann und was mit einem Übenden geschieht, dessen Yoga unvollendet bleibt. Krishna antwortet durch Übung, Leidenschaftslosigkeit und Wiedergeburt in günstigen Haushalten und schließt damit, dass er den vertrauensvollen, ihm hingegebenen Yogin als am vollkommensten verbunden bezeichnet.
+Krishna beschreibt Entsagung und Yoga, Selbstbeherrschung, die Vorbereitung auf die Meditation, Haltung, Mäßigung und wiederholte Konzentration auf das Selbst. Arjuna fragt, wie der unruhige Geist gebändigt werden kann und was mit einem Übenden geschieht, dessen Yoga unvollendet bleibt. Krishna antwortet durch Übung, Leidenschaftslosigkeit und Wiedergeburt in günstigen Haushalten und schließt damit, dass er den gläubigen, ihm hingegebenen Yogin als am vollkommensten verbunden bezeichnet.
 
-Jede **Bedeutung** gibt das Sanskrit anhand des englischen Textes auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–4]
+Jede **Bedeutung** gibt das Sanskrit anhand des englischen Textes auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–4]
 
 ## 6.1
 
@@ -101,7 +102,7 @@ Wissen und verwirklichtes Verstehen stellen diesen Yogin zufrieden. Beständigke
 
 ### Bedeutung
 
-Wer gegenüber Wohlwollenden, Freunden, Feinden, Gleichgültigen, Vermittlern, Abgelehnten, Verwandten, Guten und Übeltätern ein gleichmäßiges Verstehen hat, zeichnet sich besonders aus.
+Wer gegenüber Wohlwollenden, Freunden, Feinden, Gleichgültigen, Vermittlern, Menschen, die man nicht mag, Verwandten, Guten und Übeltätern ein gleichmäßiges Verstehen hat, zeichnet sich besonders aus.
 
 ### Erklärung
 
@@ -151,7 +152,7 @@ Körper, Kopf und Nacken werden aufrecht, ausgerichtet und regungslos gehalten. 
 
 ### Bedeutung
 
-Friedvoll, frei von Furcht und fest im Gelübde enthaltsamer Zucht, den Geist beherrschend und das Denken auf mich richtend, soll der Yogin sitzen und mich als höchstes Ziel haben.
+Friedvoll, frei von Furcht und fest im Gelübde sexueller Enthaltsamkeit, den Geist beherrschend und das Denken auf mich richtend, soll der Yogin sitzen und mich als höchstes Ziel haben.
 
 ### Erklärung
 
@@ -205,7 +206,7 @@ Eine Lampe, die an einem windstillen Ort steht, flackert nicht: Dies ist der Ver
 
 ### Erklärung
 
-Die Flamme bleibt leuchtend und ruhig, wenn sich die Strömungen gelegt haben, die sie stören. Das Bild beschreibt die Qualität der Aufmerksamkeit, die mit disziplinierter Kontemplation verbunden ist. Seine Kraft liegt eher in der Beständigkeit als im Erlöschen: Es gibt noch Licht, aber seine Bewegung hindert ein ruhiges Leuchten nicht mehr. Die nächsten Verse führen aus, was sich erschließt, wenn eine solche gesammelte Aufmerksamkeit gefestigt wird.
+Die Flamme bleibt leuchtend und ruhig, wenn sich die Strömungen gelegt haben, die sie stören. Das Bild beschreibt die Qualität der Aufmerksamkeit, die mit disziplinierter Kontemplation verbunden ist. Seine Kraft liegt in der Beständigkeit statt im Erlöschen: Es gibt noch Licht, aber seine Bewegung hindert ein ruhiges Leuchten nicht mehr. Die nächsten Verse führen aus, was sich erschließt, wenn eine solche gesammelte Aufmerksamkeit gefestigt wird.
 
 ## 6.20
 
@@ -291,7 +292,7 @@ Das höchste Glück kommt zu dem Yogin, dessen Geist friedvoll ist, dessen *raja
 
 ### Bedeutung
 
-Indem er beständig auf diese Weise übt, erfährt der Yogin, dessen Fehler abgefallen sind, mühelos das grenzenlose Glück der Berührung mit Brahman.
+Indem er beständig auf diese Weise übt, erfährt der Yogin, dessen Makel abgefallen sind, mühelos das grenzenlose Glück der Berührung mit Brahman.
 
 ### Erklärung
 
@@ -421,7 +422,7 @@ Krishna verneint, dass der erfolglose Übende in dieser Welt oder im Jenseits ve
 
 ### Bedeutung
 
-Nachdem er die Welten derer erreicht hat, die verdienstvoll handeln, und dort lange Zeitalter gelebt hat, wird der im Yoga Zurückgebliebene in einem reinen und wohlhabenden Haushalt geboren.
+Nachdem er die Welten derer erreicht hat, die verdienstvoll handeln, und dort lange Zeitalter gelebt hat, wird derjenige, der im Yoga nicht zur Vollendung gelangt ist, in einem reinen und wohlhabenden Haushalt geboren.
 
 ### Erklärung
 
@@ -435,7 +436,7 @@ Oder ein solcher Mensch wird in einer Familie weiser Yogins geboren. Eine Geburt
 
 ### Erklärung
 
-Die andere genannte Geburt geschieht in einer Familie weiser Yogins. Krishna erklärt diese Geburt für seltener als den in 6.41 beschriebenen reinen und wohlhabenden Haushalt. Sie stellt den wiedergeborenen Übenden unter Menschen, die bereits über yogisches Wissen verfügen.
+Die andere genannte Geburt geschieht in einer Familie weiser Yogins. Krishna erklärt diese Geburt für seltener als eine Geburt in dem in 6.41 beschriebenen reinen und wohlhabenden Haushalt. Sie stellt den wiedergeborenen Übenden unter Menschen, die bereits über yogisches Wissen verfügen.
 
 ## 6.43
 
@@ -461,7 +462,7 @@ Durch jene frühere Übung wird der Mensch sogar ohne volle Beherrschung vorange
 
 ### Bedeutung
 
-Aber der Yogin, der sich ernsthaft bemüht, von Fehlern geläutert und durch viele Geburten zur Reife gebracht, erreicht dann das höchste Ziel.
+Aber der Yogin, der sich ernsthaft bemüht, von Makeln geläutert und durch viele Geburten zur Reife gebracht, erreicht dann das höchste Ziel.
 
 ### Erklärung
 
@@ -491,7 +492,7 @@ Das Kapitel schließt damit, dass es seiner höchsten Beschreibung einen hingebu
 
 1. **Bhagavad Gita, Kapitel 6, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den lokalen Transkriptionskorrekturen, die von diesem Leser verzeichnet sind. Moderne Übersetzungen und Kommentare der Ausgangssammlung werden nicht übernommen. [Festgelegte Sanskritquelle](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel VI.** Gemeinfreier Vergleich für Abfolge und Begrifflichkeit des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung. [Kapitel VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel VI.** Gemeinfreier Vergleich für Abfolge und Begrifflichkeit des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
 3. **Shankara und Ramanuja, Sanskritkommentare zu Bhagavad Gita 6.29.** Der Vergleich betrifft die nichtduale Lesart von Selbst und Brahman und die Lesart, die auf der wesenhaften Ähnlichkeit der Selbste jenseits verkörperter Unterschiede beruht. [Traditionelle Kommentare zu 6.29](https://www.bhagavadgita.eu/en/?p=3487).
 

@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 5: Entsagung im Handeln'
 excerpt: >-
-  Eine eigenständige Bedeutungswiedergabe und kontextbezogene Erklärung aller 29
-  Verse über Entsagung, gleiche Sichtweise und innere Freiheit.
+  Bedeutung und kontextbezogene Erklärung aller 29 Verse über Entsagung, gleiche
+  Sichtweise und innere Freiheit, aus den eigens verfassten englischen
+  Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 5
 tags:
@@ -15,7 +16,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna fragt, ob die Entsagung oder der Yoga des Handelns besser sei. Krishna preist beide, nennt jedoch Karma-Yoga überlegen und erklärt dann Entsagung, Nicht-Täterschaft und Freiheit von den Früchten des Handelns. Das Kapitel beschreibt gleiche Sichtweise, das Aufgeben der Freude an Sinnesgenüssen und die Befreiung in Brahman. Es endet damit, dass Krishna sich als den Genießer von Opfer und Askese, als Herrn aller Welten und als Freund aller Wesen zu erkennen gibt.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich genannte traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
 
 ## 5.1
 
@@ -35,7 +36,7 @@ Der Herr sprach: Entsagung und die Disziplin des Handelns führen beide zum höc
 
 ### Erklärung
 
-Krishna erkennt das befreiende Ziel beider Ausrichtungen an und gibt Arjuna zugleich einen eindeutigen Vorzug. Die späteren Verse erklären warum: Die zur Entsagung gehörende innere Freiheit ist ohne Disziplin schwer zu festigen, während Handeln diese Freiheit vorbereiten und ausdrücken kann. Der Vergleich gehört daher zu einem Gespräch über tatsächliche spirituelle Praxis, einschließlich der Bedingungen, unter denen ein Mensch sie gut ausüben kann.
+Krishna erkennt das befreiende Ziel beider Ausrichtungen an und äußert gegenüber Arjuna zugleich eine eindeutige Präferenz. Die späteren Verse erklären warum: Die zur Entsagung gehörende innere Freiheit ist ohne Disziplin schwer zu festigen, während Handeln diese Freiheit vorbereiten und ausdrücken kann. Der Vergleich gehört daher zu einem Gespräch über tatsächliche spirituelle Praxis, einschließlich der Bedingungen, unter denen ein Mensch sie gut ausüben kann.
 
 ## 5.3
 
@@ -195,7 +196,7 @@ Die Weisen blicken mit gleichem Blick auf einen gelehrten und bescheidenen Brahm
 
 ### Erklärung
 
-Die Beispiele reichen von einem gelehrten, bescheidenen Brahmanen bis zu Tieren und einem Hundekoch, *śvapāka*. Der Hundekoch nimmt in der von der Aufzählung vorausgesetzten sozialen Ordnung eine niedrige und unreine Stellung ein. Die Weisen sehen über diese Unterschiede hinweg gleich, weil Brahman, wie 5.19 sagt, gleich und makellos ist.
+Die Beispiele reichen von einem gelehrten, bescheidenen Brahmanen bis zu Tieren und einem Hundekoch, *śvapāka*. Der Hundekoch nimmt in der von der Aufzählung vorausgesetzten sozialen Hierarchie eine niedrige und unreine Stellung ein. Die Weisen sehen über diese Unterschiede hinweg gleich, weil Brahman, wie 5.19 sagt, gleich und makellos ist.
 
 ## 5.19
 
@@ -231,11 +232,11 @@ Der von äußeren Berührungen gelöste Mensch findet Glück im Selbst. Die Vere
 
 ### Bedeutung
 
-Genüsse, die aus Berührung entstehen, sind Quellen des Leidens, denn sie haben einen Anfang und ein Ende, Sohn Kuntis. Der unterscheidende Mensch erfreut sich nicht an ihnen.
+Genüsse, die aus Berührung entstehen, sind Quellen des Leidens, denn sie haben einen Anfang und ein Ende, Sohn Kuntis. Der einsichtige Mensch erfreut sich nicht an ihnen.
 
 ### Erklärung
 
-Krishna nennt Freuden, die aus Berührung entstehen, Quellen des Leidens, weil sie beginnen und enden. Der weise Mensch erfreut sich nicht an ihnen. Der Vers weist diese Freuden als Gegenstand des Genusses für den unterscheidenden Menschen zurück und führt den Gegensatz zum unvergänglichen Glück in Brahman fort.
+Krishna nennt Freuden, die aus Berührung entstehen, Quellen des Leidens, weil sie beginnen und enden. Der weise Mensch erfreut sich nicht an ihnen. Der Vers weist diese Freuden als Gegenstand des Genusses für den einsichtigen Menschen zurück und führt den Gegensatz zum unvergänglichen Glück in Brahman fort.
 
 ## 5.23
 
@@ -311,4 +312,4 @@ Das Kapitel endet damit, dass es Krishna persönlich innerhalb der beschriebenen
 
 1. **Bhagavad Gita, Kapitel 5, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare aus der Quelle werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel V.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die obigen Bedeutungen und Erklärungen sind eigenständig auf Grundlage des angezeigten Sanskrit verfasst und keine Wiedergabe von Telangs Übersetzung. [Kapitel V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel V.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die obigen Bedeutungen und Erklärungen sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).

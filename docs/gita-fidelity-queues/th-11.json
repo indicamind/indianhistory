@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Direct comparison of complete metadata, introduction, all55 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Applied corrections preserve GENTLER comparison, English-intermediary provenance, Blessed Lord wording, descendant as a person, PARTHA epithet, all BEINGS rather than animals alone, UNFAILING guardianship rather than general infallibility, HEATING at11.19 distinct from SCORCHING at11.30, END OF TIME without an added kalpa, TOWARD destruction rather than purpose of self-destruction, TIME GROWN MIGHTY and already ENGAGED in destruction rather than intention alone, WIN RENOWN and ENJOY a kingdom without assuming accession to kingship, GREAT-GRANDFATHER rather than grand-father, comprehensive IDENTITY rather than uniqueness, FAMILIARITY rather than unpretentiousness, UNFAILING rather than imperishable at11.42, father-SON, knowing/seeing/ENTERING as three distinct acts, and NO HOSTILITY to any being rather than only not bearing a grudge. Typographical errors corrected. Corrections applied; source commit and verification remain.",
+    "Direct comparison of complete metadata, introduction, all55 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Applied corrections preserve GENTLER comparison, English-intermediary provenance, Blessed Lord wording, descendant as a person, PARTHA epithet, all BEINGS rather than animals alone, UNFAILING guardianship rather than general infallibility, HEATING at11.19 distinct from SCORCHING at11.30, END OF TIME without an added kalpa, TOWARD destruction rather than purpose of self-destruction, TIME GROWN MIGHTY and already ENGAGED in destruction rather than intention alone, WIN RENOWN and ENJOY a kingdom without assuming accession to kingship, GREAT-GRANDFATHER rather than grand-father, comprehensive IDENTITY rather than uniqueness, FAMILIARITY rather than unpretentiousness, UNFAILING rather than imperishable at11.42, father-SON, knowing/seeing/ENTERING as three distinct acts, and NO HOSTILITY to any being rather than only not bearing a grudge. Typographical errors corrected. Corrections applied; source committed and current website verification passed.",
     "11.1–11.6: supreme inward/secret Self teaching received through KINDNESS removes delusion; detailed arising/passing of beings and imperishable greatness. Arjuna affirms Krishna as declared, asks sovereign form IF JUDGED ABLE, divine sight is a gift. HUNDREDS AND THOUSANDS of divine differently coloured/shaped forms; Adityas, Vasus, Rudras, TWO Ashvins, Maruts and NEVER BEFORE seen wonders. Named groups, conditional request and personal relation retained.",
     "11.7–11.12: whole moving/unmoving world and WHATEVER ELSE DESIRED in ONE place/body. Ordinary eyes CANNOT see; DIVINE EYE granted by Lord of yoga. Sanjaya addresses king Dhritarashtra; Hari reveals supreme form to PARTHA. MANY mouths/eyes, ornaments, RAISED WEAPONS, garlands, garments, perfumes, infinite/all-facing. IF a THOUSAND suns rose SIMULTANEOUSLY their radiance MIGHT resemble it: both conditional qualifiers retained, no literal physical-event claim.",
     "11.13–11.18: Pandava sees ONE world still diverse/divided in many ways within ONE divine body. Wonder/body hair raised/head bowed/joined hands; speaker transitions kept. ALL gods, hosts of BEINGS, Brahma lotus-seated, ALL sages and divine serpents. Countless arms/bellies/mouths/eyes; NO beginning/middle/end. CROWN/MACE/DISCUS, fire/sun, hard to look upon, immeasurable. IMPERISHABLE highest reality/resting place, UNFAILING eternal-DHARMA GUARDIAN, eternal PERSON explicitly Arjuna’s judgement.",
@@ -179,8 +179,10 @@
       "occurrences": 2
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "c43a2f314592d47527a9b7f6dd6d40de2be1eeeb4577a47c81405e4014015ed1",
-  "correctionsAppliedAtCommitBaseline": "40a314eb120edbbad63eeb71af5c18ac2dcd356a"
+  "correctionsAppliedAtCommitBaseline": "40a314eb120edbbad63eeb71af5c18ac2dcd356a",
+  "verifiedSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
+  "commentarySourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369"
 }

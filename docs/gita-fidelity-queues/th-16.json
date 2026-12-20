@@ -1,0 +1,156 @@
+{
+  "language": "th",
+  "chapter": 16,
+  "versePairs": 24,
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-16.md",
+  "translationSha256BeforeCorrections": "4c32bfc44e62c28f1ebb4bec59af89611046a0b6713afd2d86c1c17c406da00e",
+  "reviewedAtSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
+  "completeProseCompared": true,
+  "comparedVersePairs": 24,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all24 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared full metadata/introduction, all24 complete Meaning/Explanation pairs and both complete Sources against unchanged approved English. Proposed corrections match DESTRUCTIVE DISPOSITIONS title, English-intermediary provenance, SHAME without adding sin-only qualifier, VIGOUR distinct from resolve, EXCESSIVE self-importance qualifier, PARTHA spelling, self-EXALTATION without adding humiliation of others, BEINGS rather than animals alone,16.7 double negative that currently DENIES their LACK of purity/conduct/truth instead of affirming it, a16.8 typo, LOST SELVES rather than minds alone, impure COMMITMENTS/OBSERVANCES not only spoken vows, SUCCESSFUL rather than potentially perfected adept, DELUDED not infatuated,16.17 typo, EGOISM distinct from SELF, RESENTMENT not envy, and casting WITHIN samsara not into samsara from outside it. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Introduction retains divine→LIBERATION/asuric→BONDAGE, asuric BELIEFS/DESIRES/ACTIONS, actual HELL and repeated ASURIC WOMBS, desire/anger/greed GATES HELL, SCRIPTURE AUTHORITY should/should-not. No sanitising punishment/rebirth, dismissing them as metaphors, or attributing Krishna’s claims directly to the site.",
+    "16.1–16.3 retain entire THREE-VERSE divine list: FEARLESSNESS/INNER DISPOSITION PURITY/steadfast KNOWLEDGE-YOGA, generosity/restraint/SACRIFICE/SACRED STUDY/AUSTERITY/straightforwardness; NON-INJURY/TRUTH/NO ANGER/RELINQUISHMENT/PEACE/NO MALICIOUS FAULTFINDING/BEING COMPASSION/NO GREED/GENTLENESS/SHAME/NO RESTLESS FRIVOLITY; VIGOUR/FORGIVENESS/RESOLVE/PURITY/NO HOSTILITY/NO EXCESSIVE SELF-IMPORTANCE. Explanation shame restraint against DISHONOURABLE CONDUCT, daivi sampad divine endowment/collection, BORN with endowment, liberation result. Do not add sin-only limit or lose excessive qualifier.",
+    "16.4–16.8 retain asuric PRETENCE/ARROGANCE/CONCEIT/ANGER/HARSHNESS/IGNORANCE, pretence false display of virtue OR RELIGIOUS STANDING, conceit self-exaltation. DIVINE endowment LIBERATION versus ASURIC BONDAGE; ARJUNA born DIVINE/DO NOT GRIEVE/PANDAVA. TWO CREATED-BEING kinds WORLD, devas/asuras relation, transition detailed divine→asuric/PARTHA. PRAVRITTI/NIVRITTI should-undertake/should-avoid, NO PURITY/PROPER CONDUCT/TRUTH, not reversed by a double negative. THEY SAY WORLD NO TRUTH/FOUNDATION/LORD, SEXUAL UNION MALE+FEMALE and DESIRE only cause, explicit source attribution to asuric outlook, no softening sexual claim or adding present-day targets.",
+    "16.9–16.12 retain view→LOST SELVES/SMALL UNDERSTANDING, FIERCE HARMFUL DEEDS/ENEMIES WORLD/WORLD DESTRUCTION, direct association not excused. INSATIABLE desire, PRETENCE/PRIDE/INTOXICATION, DELUSION/FALSE CONVICTIONS/IMPURE COMMITMENTS/OBSERVANCES. IMMEASURABLE ANXIETY UNTIL DEATH, DESIRE ENJOYMENT HIGHEST END, conviction NOTHING BEYOND. HUNDREDS EXPECTATION CORDS, DESIRE AND ANGER, WEALTH ACCUMULATION UNJUSTLY FOR DESIRE ENJOYMENT; BOTH wrongful means AND end explicit.",
+    "16.13–16.16 retain quoted FIRST-PERSON asuric BOASTS: TODAY GAINED/WILL OBTAIN WISH/THIS WEALTH MINE/MORE MINE; ENEMY KILLED BY ME/WILL KILL OTHERS, I LORD/ENJOYER/SUCCESSFUL/POWERFUL/HAPPY. WEALTHY AND WELL-BORN/NONE EQUAL, WILL SACRIFICE/GIVE/REJOICE; religious giving and sacrifice can be superiority displays, no automatic piety exemption. IGNORANCE BEWILDERS, MANY THOUGHTS/DELUSION NET/DESIRE ENJOYMENT attachment→IMPURE HELL, actual stated consequence, no metaphor-only paraphrase.",
+    "16.17–16.20 retain SELF GLORIFICATION/OBSTINACY/WEALTH-HONOUR INTOXICATION, SACRIFICES IN NAME ALONE/PRETENCE/NO PROPER OBSERVANCE, difference claim-versus-performance. EGOISM/FORCE/ARROGANCE/DESIRE/ANGER, RESENTFUL hate HIM in OWN AND OTHER BODIES, indwelling LORD hostility, resentment AND cruelty→PUNISHMENT/REPEATED ASURIC BIRTHS. HIM personally CONTINUALLY CASTS HATEFUL/CRUEL/INAUSPICIOUS/LOWEST HUMANS WITHIN SAMSARA into ASURIC WOMBS; agency/condemnation not softened. DELUDED BIRTH AFTER BIRTH, FAIL REACH HIM/THEN EVEN LOWER CONDITION, repeated births do NOT remove delusion and further degradation explicit.",
+    "16.21–16.24 retain THREE HELL GATES DESTRUCTIVE OF SELF: DESIRE/ANGER/GREED, ABANDON ALL THREE; direct entry to prior punishment. Freed THREE DARKNESS GATES, act SELF GOOD→HIGHEST GOAL, opposite course to asuric descent. SET ASIDE SCRIPTURAL INSTRUCTION/ACT DESIRE IMPULSES→NEITHER PERFECTION NOR HAPPINESS NOR HIGHEST GOAL, all3 denied. SCRIPTURE AUTHORITY for SHOULD AND SHOULD NOT, KNOW PRESCRIBED ACTION AND ACT HERE, direct conduct rule. Following ARJUNA question faith-based worship WITHOUT scriptural directions foreshadowed, no reducing source authority claim to optional modern advice.",
+    "Both complete Sources retain displayed Devanagari/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b, recorded local transcription corrections, no modern upstream translations/commentary, Unlicense. TELANG1882 SBE VIII ChapterXVI PUBLIC DOMAIN sequence/terminology comparison, original approved English translated Thai rather than Telang reproduction. Preserve all3 original URLs including source spelling chaper-xvi, citation markers/numeric facts/IDs/sourceHash/textSourceHash. English and original Sanskrit unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "ภควัทคีตา บทที่ 16: คุณสมบัติแห่งเทวะและคุณสมบัติแห่งอสูร",
+      "after": "ภควัทคีตา บทที่ 16: อุปนิสัยแห่งเทวะและอุปนิสัยที่นำสู่ความพินาศ",
+      "occurrences": 1
+    },
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทุกโศลกเกี่ยวกับอุปนิสัย ความปรารถนา ความประพฤติอันเป็นเหตุแห่งความพินาศ และการแยกแยะผิดชอบ",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทุกโศลกเกี่ยวกับอุปนิสัย ความปรารถนา ความประพฤติอันเป็นเหตุแห่งความพินาศ และการแยกแยะผิดชอบ แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายข้างต้นเป็นงานเขียนขึ้นใหม่โดยอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "after": "ความหมายและคำอธิบายข้างต้นแปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษซึ่งอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "ความละอายต่อบาป",
+      "after": "ความละอาย",
+      "occurrences": 1
+    },
+    {
+      "before": "ความเด็ดเดี่ยว",
+      "after": "ความมีพลัง",
+      "occurrences": 2
+    },
+    {
+      "before": "ความปราศจากการถือตัวโอหัง",
+      "after": "ความปราศจากการสำคัญตนเกินควร",
+      "occurrences": 1
+    },
+    {
+      "before": "ปารถะ",
+      "after": "ปารทะ",
+      "occurrences": 2
+    },
+    {
+      "before": "คือการยกตนข่มท่าน",
+      "after": "คือการยกตนให้สูงส่ง",
+      "occurrences": 1
+    },
+    {
+      "before": "สัตว์ที่ถูกสร้างขึ้น",
+      "after": "สรรพสัตว์ที่ถูกสร้างขึ้น",
+      "occurrences": 2
+    },
+    {
+      "before": "จำพวกของสัตว์ที่พบ",
+      "after": "จำพวกของสรรพสัตว์ที่พบ",
+      "occurrences": 1
+    },
+    {
+      "before": "กฤษณะยังทรงปฏิเสธว่าพวกเขาไม่มี",
+      "after": "กฤษณะยังตรัสว่าพวกเขาไม่มี",
+      "occurrences": 1
+    },
+    {
+      "before": "อีกเล่าอกจาก",
+      "after": "อีกเล่านอกจาก",
+      "occurrences": 1
+    },
+    {
+      "before": "ด้วยจิตที่เสื่อมสูญและปัญญาอันน้อยนิด",
+      "after": "ด้วยตัวตนอันเสื่อมสูญและปัญญาอันน้อยนิด",
+      "occurrences": 1
+    },
+    {
+      "before": "คำปฏิญาณอันไม่บริสุทธิ์",
+      "after": "ข้อยึดถือปฏิบัติอันไม่บริสุทธิ์",
+      "occurrences": 2
+    },
+    {
+      "before": "ข้าเป็นผู้สำเร็จ ผู้ทรงอำนาจ",
+      "after": "ข้าเป็นผู้ประสบความสำเร็จ ผู้ทรงอำนาจ",
+      "occurrences": 1
+    },
+    {
+      "before": "เป็นผู้สำเร็จ เป็นผู้ทรงอำนาจ",
+      "after": "เป็นผู้ประสบความสำเร็จ เป็นผู้ทรงอำนาจ",
+      "occurrences": 1
+    },
+    {
+      "before": "หลงใหล",
+      "after": "หลงผิด",
+      "occurrences": 3
+    },
+    {
+      "before": "ออกจากากรปฏิบัติ",
+      "after": "ออกจากการปฏิบัติ",
+      "occurrences": 1
+    },
+    {
+      "before": "เมื่ออาศัยอัตตา",
+      "after": "เมื่ออาศัยความยึดมั่นในตัวตน",
+      "occurrences": 2
+    },
+    {
+      "before": "ชนผู้ริษยาเหล่านี้",
+      "after": "ชนผู้ขุ่นเคืองเหล่านี้",
+      "occurrences": 1
+    },
+    {
+      "before": "ร่วมกับความริษยาและความโหดร้าย",
+      "after": "ร่วมกับความขุ่นเคืองและความโหดร้าย",
+      "occurrences": 1
+    },
+    {
+      "before": "เราซัดให้ตกลงไปในสังสารวัฏสู่ครรภ์แห่งอสูรอยู่เนืองๆ",
+      "after": "เราซัดให้ตกลงสู่ครรภ์แห่งอสูรภายในสังสารวัฏอยู่เนืองๆ",
+      "occurrences": 1
+    },
+    {
+      "before": "ในหมู่สัตว์จำพวกอสูรเช่นเดียวกัน",
+      "after": "ในหมู่สรรพสัตว์จำพวกอสูรเช่นเดียวกัน",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter16."
+}

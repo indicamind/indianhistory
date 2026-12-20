@@ -1,0 +1,121 @@
+{
+  "language": "th",
+  "chapter": 17,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+  "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-17.md",
+  "translationSha256BeforeCorrections": "738581fc279de38732c5e13ca6aff57db1002e44bda090870f89dd882b90ddf2",
+  "reviewedAtSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared full metadata/introduction, all28 complete Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections make English-intermediary provenance explicit, preserve BEINGS rather than animals/ghosts-only restriction, EGO rather than metaphysical Self, SUSTAINING rather than enduring food, STALE distinct from putrid, BEST superlative, mental SERENITY rather than brightness and SILENCE rather than mere stillness,17.20 GIVER expects NO RETURN FROM RECIPIENT rather than recipient expecting nothing,17.21 IN EXPECTATION OF REPAYMENT rather than possibly giver repaying another, PARTHA spelling, and offerings/OFFERED rather than object-worshipped at17.28. Manuscript unchanged; proposed corrections unapplied and uncounted.",
+    "Metadata/full introduction retain FAITH/FOOD/SACRIFICE/AUSTERITY/GIVING/OM TAT SAT, three qualities and final NO FAITH→ASAT/NO FRUIT HERE OR HEREAFTER. Arjuna question worship FAITH PRESENT but SCRIPTURAL OBSERVANCE ABSENT, continuation16.24 scripture authority. No inference that faith alone makes all practices equally valid.",
+    "17.1–17.7 retain THREEFOLD faith of EMBODIED beings from OWN DISPOSITION/SVABHAVA. EVERYONE faith accords INNER disposition; here SATTVA inner constitution NOT ONLY sattvic quality, person FORMED OF FAITH/WHATEVER FAITH THAT THEY ARE. SATTVIC GODS, RAJASIC YAKSHAS/RAKSHASAS, TAMASIC DEPARTED SPIRITS AND HOSTS OF BEINGS, ranked worship kinds. DREADFUL austerities NOT PRESCRIBED SCRIPTURE/PRETENCE/EGO/FORCE DESIRE+ATTACHMENT; sentence17.5–6 torments BODY ELEMENTS AND KRISHNA INDWELLING, SENSELESS/DESTRUCTIVE ASURIC RESOLVE, distinct from proper body/speech/mind discipline. Even PREFERRED FOOD threefold as SACRIFICE/AUSTERITY/GIVING, quality AND where specified MOTIVE/MANNER classifications.",
+    "17.8–17.10 retain all SATTVIC food effects LIFE/VITALITY/STRENGTH/HEALTH/HAPPINESS/SATISFACTION and JUICY/NOURISHING/SUSTAINING/PLEASING. RAJASIC foods EXCESSIVELY BITTER/SOUR/SALTY/HOT/PUNGENT/DRY/BURNING, cause PAIN/DISTRESS/ILLNESS, excessive qualifier retained. TAMASIC STOOD TOO LONG/LOST TASTE/PUTRID OR STALE/ANOTHER’S LEFTOVERS/RITUALLY IMPURE, UCCHISHTA meal-leavings/AMEDHYA impure OR unsuitable sacrifice; both deterioration AND ritual categories, no replacing textual food judgement with present-day nutritional advice.",
+    "17.11–17.14 retain SATTVIC SACRIFICE PRESCRIBED RULE/NO REWARD/SETTLED MIND OUGHT OFFER, proper observance AND motive both. RAJASIC REWARD IN VIEW OR DISPLAY, BEST BHARATAS. TAMASIC NO PRESCRIBED PROCEDURE/FOOD DISTRIBUTION/MANTRAS/GIFTS OFFICIANTS/FAITH, all5 omissions; DAKSHINA officiant gifts not generic charity. BODY AUSTERITY honours GODS/TWICE-BORN/TEACHERS/WISE, PURITY/STRAIGHTNESS/BRAHMACHARYA/NONINJURY. TWICE-BORN explicitly BRAHMIN/KSHATRIYA/VAISHYA CLASSES ENTITLED VEDIC INITIATION, no erasure of class restriction. BRAHMACHARYA sexual continence explicit.",
+    "17.15–17.19 retain SPEECH NOT AGITATING/TRUTHFUL/PLEASING/BENEFICIAL AND REGULAR SACRED RECITATION+STUDY, ordinary AND religious speech. MIND SERENITY/GENTLENESS/SILENCE/SELF RESTRAINT/PURE INTENTION, silence related thought composure/restraint AND ABSENCE OF SPEECH, all5. THREEFOLD austerity DISCIPLINED PEOPLE/DEEP FAITH/NO REWARD→SATTVIC. RECOGNITION/HONOUR/REVERENCE/PRETENCE→RAJASIC, UNSTABLE/IMPERMANENT; Meaning AND versus Explanation OR retained exactly. DELUDED OBSTINACY/SELF TORMENT OR AIM DESTROY ANOTHER→TAMASIC, explicit enemy destruction alongside self-inflicted suffering, no sanitising.",
+    "17.20–17.22 retain SATTVIC gift OUGHT GIVEN/NO RETURN EXPECTED FROM RECIPIENT/PROPER PLACE AND TIME/WORTHY RECIPIENT, PATRA FITTING OR QUALIFIED, occasion AND recipient AND motive all required. RAJASIC gift EXPECTED REPAYMENT/REWARD OR GRUDGING, retains giver claim OR resentment. TAMASIC IMPROPER PLACE AND TIME Meaning versus PLACE OR TIME Explanation, UNFIT RECIPIENT/NO RESPECT/CONTEMPT, all requirements and connector differences retained. In17.20 source agency must remain GIVER expectation, not recipient expectation.",
+    "17.23–17.28 retain OM TAT SAT THREEFOLD DESIGNATION BRAHMAN remembered, THROUGH IT BRAHMINS/VEDAS/SACRIFICES established ANCIENT TIMES, ORIGIN/AUTHORITY Vedic practice [3]. OM ALWAYS START prescribed SACRIFICE/GIVING/AUSTERITY among BRAHMAN speakers. TAT=THAT, liberation seekers VARIOUS SACRIFICES/AUSTERITIES/GIFTS NO AIM REWARD, refer acts BRAHMAN rather than fruit. SAT=BEING/GOODNESS and COMMENDABLE ACT/PARTHA; SAT also STEADFAST SACRIFICE/AUSTERITY/GIVING and ACTS FOR THEIR PURPOSE. ALL OFFERED/GIVEN/AUSTERITY/OTHER ACTS WITHOUT FAITH=ASAT, NO WORTH HEREAFTER OR HERE, both life/after-death denied, FAITH necessary ALONGSIDE observance and motive. No adding separate missing OM or dropping distinction gift versus offering.",
+    "All3 complete Sources retain displayed Devanagari/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations/commentary/Unlicense. TELANG1882 SBE VIII ChapterXVII PUBLIC DOMAIN sequence/terminology comparison, original approved English translated Thai not reproduced Telang. CLASSICAL SANSKRIT17.23 opening OM/THREEFOLD DESIGNATION/RELATION VEDIC PRACTICES checked against verse/commentarial discussion, intactsource claim. All4 URLs, citation markers, numeric facts, metadata IDs and sourceHash/textSourceHash preserved. English/original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทุกโศลกเกี่ยวกับศรัทธา อาหาร ยัญ ตบะ การให้ทาน และโอม ตัต สัต",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทุกโศลกเกี่ยวกับศรัทธา อาหาร ยัญ ตบะ การให้ทาน และโอม ตัต สัต แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายข้างต้นเป็นงานเขียนขึ้นใหม่โดยอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "after": "ความหมายและคำอธิบายข้างต้นแปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษซึ่งอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "ศรัทธาของสัตว์ผู้มีกาย",
+      "after": "ศรัทธาของสรรพสัตว์ผู้มีกาย",
+      "occurrences": 1
+    },
+    {
+      "before": "หมู่ภูตทั้งหลาย",
+      "after": "หมู่สรรพสัตว์ทั้งหลาย",
+      "occurrences": 2
+    },
+    {
+      "before": "อัตตา",
+      "after": "ความยึดมั่นในตัวตน",
+      "occurrences": 3
+    },
+    {
+      "before": "บำรุงเลี้ยง ยั่งยืน",
+      "after": "บำรุงเลี้ยง ค้ำจุนชีวิต",
+      "occurrences": 2
+    },
+    {
+      "before": "เน่าเสียหรือบูด",
+      "after": "เน่าเสียหรือเก่าเก็บ",
+      "occurrences": 2
+    },
+    {
+      "before": "ผู้ประเสริฐแห่งชาวภารตะ",
+      "after": "ผู้ประเสริฐสุดแห่งชาวภารตะ",
+      "occurrences": 1
+    },
+    {
+      "before": "ความผ่องใสแห่งจิต",
+      "after": "ความสงบแห่งจิต",
+      "occurrences": 1
+    },
+    {
+      "before": "ความผ่องใส ความอ่อนโยน",
+      "after": "ความสงบ ความอ่อนโยน",
+      "occurrences": 1
+    },
+    {
+      "before": "ความสงบนิ่ง",
+      "after": "ความเงียบ",
+      "occurrences": 3
+    },
+    {
+      "before": "แก่ผู้ที่มิได้หวังสิ่งตอบแทน",
+      "after": "แก่ผู้ที่ผู้ให้ไม่คาดหวังว่าจะได้รับสิ่งตอบแทนจากเขา",
+      "occurrences": 1
+    },
+    {
+      "before": "ให้เพื่อการตอบแทน",
+      "after": "ให้เพื่อหวังการตอบแทน",
+      "occurrences": 2
+    },
+    {
+      "before": "ปารธะ",
+      "after": "ปารทะ",
+      "occurrences": 2
+    },
+    {
+      "before": "สิ่งใดก็ตามที่บูชา ให้ทาน",
+      "after": "สิ่งใดก็ตามที่ถวาย ให้ทาน",
+      "occurrences": 1
+    },
+    {
+      "before": "การบูชา ทาน ตบะ และการกระทำอื่นๆ",
+      "after": "ของถวาย ทาน ตบะ และการกระทำอื่นๆ",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter17."
+}

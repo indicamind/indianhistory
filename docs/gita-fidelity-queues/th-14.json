@@ -1,0 +1,114 @@
+{
+  "language": "th",
+  "chapter": 14,
+  "versePairs": 27,
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-14.md",
+  "translationSha256BeforeCorrections": "8ba75e9063b8b9df51e502e3eb5089f6d6a9f56200c8acfa525a7a3362e84730",
+  "reviewedAtSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
+  "completeProseCompared": true,
+  "comparedVersePairs": 27,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all27 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all27 complete Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections make English-intermediary provenance explicit, attach IMPERISHABLE to SELF rather than BODY, render GREAT BRAHMAN plainly, preserve FREE FROM DISORDER distinct from mere cloudlessness, BEST superlative, DESCENDANT as a person, plural PURE WORLDS, DELUDED rather than infatuated, ACQUISITION rather than generic seeking, lowest OPERATIONS OF TAMAS rather than wording suggesting low-status jobs, NOT IDENTIFIED WITH qualities rather than merely not bound to them, SELF-DRIVEN initiatives rather than self-origin, and FIT FOR Brahman rather than deserving it. Proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "14.1–14.5: AGAIN HIGHEST/BEST knowledge, ALL sages SUPREME perfection FROM HERE; liberation beyond birth at creation/distress at dissolution. Refuge in knowledge/SADHARMYA likeness to HIS NATURE, no birth at CREATION/no distress at DISSOLUTION, recurring COSMIC cycle not merely personal mood. GREAT BRAHMAN womb, HE places SEED→ALL beings; EVERY FORM in ALL WOMBS, SON KUNTI, HIM seed-giving FATHER, nature common womb, no reduced metaphor-only reading. SATTVA/RAJAS/TAMAS born NATURE bind IMPERISHABLE embodied SELF WITHIN BODY, mighty-arms; imperishability ALONE does not free attachments.",
+    "14.6–14.10: SATTVA pure/illuminating/FREE FROM DISORDER yet binds ATTACHMENT HAPPINESS AND KNOWLEDGE; EVEN desirable qualities require transcendence. RAJAS passionate/arises with CRAVING AND ATTACHMENT, binds ACTION attachment. TAMAS born IGNORANCE deludes ALL EMBODIED, binds HEEDLESSNESS/LAZINESS/SLEEP. Repeated summary happiness/action/heedlessness, TAMAS COVERS KNOWLEDGE. All three ALTERNATELY PREDOMINATE by overcoming EACH OTHER, exact opposing pairs preserved; changing strength affects knowledge/desire/activity/ignorance.",
+    "14.11–14.15: SATTVA light of KNOWLEDGE through ALL bodily GATES, gates=SENSES, clarity perception/understanding. RAJAS GREED/OUTWARD ACTIVITY/UNDERTAKING WORK/RESTLESSNESS/CRAVING, BEST Bharatas; greed ACQUISITION versus craving desired objects, restlessness prevents quiet. TAMAS NO ILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION, KURU DESCENDANT. AT DEATH predominant SATTVA→PURE WORLDS OF HIGHEST-KNOWERS, favourable but NOT ultimate freedom. Death RAJAS→birth ACTION-ATTACHED; death TAMAS→DELUDED births/beings. Actual successive embodiments and condition AT DEATH retained, no replacement with psychological states.",
+    "14.16–14.21: GOOD ACTION pure/SATTVIC FRUIT, RAJAS SUFFERING, TAMAS IGNORANCE, favourable fruit STILL within qualities and requires transcendence. SATTVA→KNOWLEDGE, RAJAS→GREED, TAMAS→HEEDLESSNESS/DELUSION/IGNORANCE. SATTVA UPWARD, RAJAS MIDDLE, LOWEST TAMAS OPERATIONS DOWNWARD: hierarchy and destinations literal, no added class/job identification. Seer NO AGENT EXCEPT QUALITIES AND knows BEYOND QUALITIES→HIS STATE, self NONAGENT fromChapter13. THREE qualities GENERATE BODY, transcending→NO BIRTH/DEATH/OLD-AGE SUFFERING and IMMORTALITY. Arjuna THREE questions SIGNS/CONDUCT/HOW ATTAIN, comparison settled wisdomChapter2 preserved.",
+    "14.22–14.27: NO HATRED illumination/activity/delusion WHEN ARISE, NO LONGING WHEN CEASE, ALL THREE included. IMPARTIAL WITNESS/UNSHAKEN/knows QUALITIES THEMSELVES OPERATE, nature’s activity, self no longer IDENTIFIED with them. Equal pleasure/pain, SELF-ESTABLISHED, EARTH/STONE/GOLD alike, pleasant/unpleasant, blame/PERSONAL praise; no erasing conventional differences, they no longer disturb. Equal HONOUR/DISHONOUR and FRIEND/ENEMY SIDES, ALL SELF-DRIVEN undertakings relinquished; Explanation DESIRE-DRIVEN initiatives bind fruits. UNWAVERING BHAKTI-YOGA SERVICE TO HIM→BEYOND qualities/FIT FOR BRAHMAN, not final attainment merely inferred or moral deservedness. HIM FOUNDATION of IMMORTAL IMPERISHABLE BRAHMAN/ETERNAL DHARMA/COMPLETE HAPPINESS. Shankara INNER SELF known as SUPREME SELF THROUGH KNOWLEDGE versus Ramanuja LORD BASIS liberated state/happiness THROUGH UNWAVERING DEVOTION/REFUGE, both distinct attributed readings [3].",
+    "All3 complete Sources retain displayed Devanagari/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translation or commentary/Unlicense. TELANG1882 SBE VIII ChapterXIV public-domain sequence/terminology comparison, original approved English translated Thai not reproduced Telang. Original Sanskrit Shankara/Ramanuja14.27 DIFFERENT accounts Krishna FOUNDATION BRAHMAN/LIBERATION. All4 URLs, citations, numeric facts, metadata IDs and sourceHash/textSourceHash unchanged; English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทุกโศลกเกี่ยวกับคุณสมบัติแห่งธรรมชาติและอิสรภาพเหนือคุณสมบัติดังกล่าว",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทุกโศลกเกี่ยวกับคุณสมบัติแห่งธรรมชาติและอิสรภาพเหนือคุณสมบัติดังกล่าว แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายข้างต้นเป็นงานเขียนขึ้นใหม่โดยอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "after": "ความหมายและคำอธิบายข้างต้นแปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษซึ่งอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "อาตมันผู้มีกายอันไม่เสื่อมสลาย",
+      "after": "อาตมันอันไม่เสื่อมสลายผู้มีกาย",
+      "occurrences": 2
+    },
+    {
+      "before": "มหัพพรหมัน",
+      "after": "พรหมันอันยิ่งใหญ่",
+      "occurrences": 4
+    },
+    {
+      "before": "ปราศจากความขุ่นมัว",
+      "after": "ปราศจากความผิดปกติ",
+      "occurrences": 2
+    },
+    {
+      "before": "ผู้ประเสริฐแห่งภารตะ",
+      "after": "ผู้ประเสริฐสุดแห่งภารตะ",
+      "occurrences": 1
+    },
+    {
+      "before": "เชื้อสายกุรุ",
+      "after": "ผู้สืบเชื้อสายกุรุ",
+      "occurrences": 1
+    },
+    {
+      "before": "โลกอันบริสุทธิ์",
+      "after": "โลกทั้งหลายอันบริสุทธิ์",
+      "occurrences": 2
+    },
+    {
+      "before": "หลงใหล",
+      "after": "หลงผิด",
+      "occurrences": 2
+    },
+    {
+      "before": "รชัสผลักดันการแสวงหา",
+      "after": "รชัสผลักดันการแสวงหาสิ่งมาครอบครอง",
+      "occurrences": 1
+    },
+    {
+      "before": "การทำงานอันต่ำต้อยที่สุดของตมัส",
+      "after": "การแสดงผลในระดับต่ำที่สุดของตมัส",
+      "occurrences": 2
+    },
+    {
+      "before": "อาตมันไม่ถูกนำไปผูกติดกับมันอีกต่อไป",
+      "after": "ไม่มีการถือว่าอาตมันเป็นสิ่งเดียวกับคุณสมบัติเหล่านั้นอีกต่อไป",
+      "occurrences": 1
+    },
+    {
+      "before": "การริเริ่มอันเกิดจากตนเองทั้งปวง",
+      "after": "การริเริ่มที่ตนเป็นผู้ผลักดันทั้งปวง",
+      "occurrences": 1
+    },
+    {
+      "before": "เป็นผู้ควรแก่สภาวะแห่งพรหมัน",
+      "after": "มีคุณสมบัติพร้อมที่จะเข้าถึงสภาวะแห่งพรหมัน",
+      "occurrences": 1
+    },
+    {
+      "before": "ทำให้บุคคลนั้นควรแก่สภาวะแห่งพรหมัน",
+      "after": "ทำให้บุคคลนั้นมีคุณสมบัติพร้อมที่จะเข้าถึงสภาวะแห่งพรหมัน",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter14."
+}

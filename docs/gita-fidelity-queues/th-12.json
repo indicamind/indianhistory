@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata/introduction, all20 complete Meaning/Explanation pairs and all3 complete Sources with unchanged approved English. Applied corrections make English-intermediary provenance explicit, standardise Blessed Lord, preserve UNMOVING distinct from unshaken, hardship stated TWICE rather than two kinds, mortal existence in Meaning distinct from cycle-of-birth-and-death interpretation in Explanation, PARTHA spelling, inability to perform EVEN THE PRECEDING instruction rather than ALL previous instructions, egoism terminology, a repeated REFRAIN rather than summary, UNTROUBLED rather than unshaken, NO EXULTATION without adding an indecency/excess qualifier, DESIRE without an excess qualifier, and SILENCE in speech rather than general stillness. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata/introduction, all20 complete Meaning/Explanation pairs and all3 complete Sources with unchanged approved English. Applied corrections make English-intermediary provenance explicit, standardise Blessed Lord, preserve UNMOVING distinct from unshaken, hardship stated TWICE rather than two kinds, mortal existence in Meaning distinct from cycle-of-birth-and-death interpretation in Explanation, PARTHA spelling, inability to perform EVEN THE PRECEDING instruction rather than ALL previous instructions, egoism terminology, a repeated REFRAIN rather than summary, UNTROUBLED rather than unshaken, NO EXULTATION without adding an indecency/excess qualifier, DESIRE without an excess qualifier, and SILENCE in speech rather than general stillness. Corrections applied; source committed and current website verification passed.",
     "12.1–12.4 retain comparison of constantly devoted Krishna worshippers versus imperishable/unmanifest worshippers, MOST accomplished yoga-knowers. Krishna gives definite own JUDGEMENT, constant practice and HIGHEST TRUST/FAITH. ALL EIGHT unmanifest predicates: imperishable/indescribable/unmanifest/all-pervading/inconceivable/unchanging/unmoving/constant. Named DIFFERENT readings: Shankara UNMANIFEST BRAHMAN, Ramanuja SELF DISTINCT FROM MATTER, no harmonisation or dropping [3]. Sentence crosses12.3–4: ALL senses restrained, EVEN understanding EVERYWHERE, DELIGHT in ALL beings’ welfare, THEY TOO reach HIM ALONE. The ranking does not exclude the alternative path.",
     "12.5–12.7 retain GREATER difficulty of unmanifest path for EMBODIED people, difficulty stated TWICE, not impossibility. Those who surrender ALL actions INTO HIM, HIM highest aim, meditate and worship UNDIVIDED yoga; ANANYA no competing aim. Sentence crosses12.6–7; Krishna personally becomes deliverer SOON for minds placed in HIM. Meaning OCEAN OF MORTAL EXISTENCE, Explanation DEATH-BOUND EXISTENCE/cycle of BIRTH AND DEATH; distinguish wording, no mere mortal-danger rescue. PARTHA epithet retained.",
     "12.8–12.11 retain MIND and UNDERSTANDING in HIM ALONE→thereafter DWELL IN HIM ALONE, NO DOUBT. IF UNABLE steady attention→REPEATED PRACTICE/ABHYASA-YOGA, repeatedly directing mind to object. IF UNABLE even this practice→actions FOR KRISHNA as HIGHEST concern, fulfillment. IF UNABLE even preceding dedicated-action instruction→REFUGE IN HIS YOGA plus SELF GOVERNANCE and relinquishment of fruits of ALL actions, not cessation of all action or a requirement first to fail every preceding discipline.",
@@ -101,8 +101,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "02e05eaa216a595cc1d6493e2e90d12f668bcf8822c55acdb33a87524004c389",
-  "correctionsAppliedAtCommitBaseline": "40a314eb120edbbad63eeb71af5c18ac2dcd356a"
+  "correctionsAppliedAtCommitBaseline": "40a314eb120edbbad63eeb71af5c18ac2dcd356a",
+  "verifiedSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
+  "commentarySourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369"
 }

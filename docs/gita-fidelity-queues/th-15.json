@@ -1,0 +1,99 @@
+{
+  "language": "th",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "ec28826d554bb8a9b4247d00589bf6abc0f455888011029b414055862d7bdeeb",
+  "reviewedAtSourceCommit": "4ce11ad2158523c13aad307950c3f38880b86369",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Directly compared full metadata/introduction, all20 complete Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Proposed corrections make English-intermediary provenance explicit, preserve enjoyment of SENSE OBJECTS rather than senses themselves, FROM WHOM source-agency of the primal Person in15.4, LATER rather than specifically chapter END, Ramanuja living self as REAL DEPENDENT CONSTITUENT OF the Lord’s reality, five SENSORY FUNCTIONS rather than substituting physical organs for some, UNPREPARED rather than only untrained, DISCERNMENT rather than adjudication, WHOLE BEING rather than lifetime, and SINLESS epithet. Manuscript unchanged; corrections remain proposed/unapplied and uncounted.",
+    "15.1–15.4 retain enduring ASHVATTHA with ROOTS ABOVE/BRANCHES BELOW/VEDIC HYMNS LEAVES; knower TREE knows VEDAS because WORLD/ACTION/SACRED TEACHING encompassed. Branches BELOW AND ABOVE nourished QUALITIES, SENSE OBJECTS NEW SHOOTS; FURTHER roots DOWN HUMAN WORLD bind ACTION/KARMA. Form NOT GRASPED HERE IN THIS WAY, NOR END/BEGINNING/FIRM FOUNDATION; DEEPLY ROOTED tree CUT with STRONG NONATTACHMENT WEAPON. Cutting means severing worldly attachment/rebirth; incomplete sentence leads NEXT verse. THEN seek state ARRIVE→NO RETURN, REFUGE PRIMAL PERSON FROM WHOM ancient course/world movement issues; detachment followed source-refuge, no return to repeated birth.",
+    "15.5–15.7 retain NO PRIDE/DELUSION, CONQUER ATTACHMENT FAULT, SELF CONSTANCY, TURN FROM DESIRES, FREE OPPOSITES PLEASURE/PAIN, UNDELUDED reach IMPERISHABLE state. Neither SUN/MOON/FIRE illuminates HIS SUPREME ABODE, ARRIVE→NO RETURN; later worldly-light radiance HIM. ETERNAL PORTION OF HIM becomes LIVING SELF in beings’ world, draws nature’s senses with MIND AS SIXTH. AMSHA portion: Shankara APPARENT DIVISION through limiting conditions because SUPREME SELF PARTLESS versus Ramanuja REAL DEPENDENT CONSTITUENT of LORD’S REALITY. Attributed difference/[3] not harmonised; nature sensory capacities and mind gathered.",
+    "15.8–15.11 retain LORD OF BODY acquires/departs body CARRIES THESE capacities like WIND SCENTS FROM SOURCES, same self continuous across DEATH/REBIRTH not new unrelated self. HEARING/SIGHT/TOUCH/TASTE/SMELL AND MIND, SELF EXPERIENCER using capacities nature-sourced carried between bodies. DELUDED fail perceive DEPARTING/REMAINING/EXPERIENCING IN ASSOCIATION WITH QUALITIES; KNOWLEDGE EYE perceives. STRIVING yogis see INNER SELF, UNPREPARED selves/DEFICIENT UNDERSTANDING do NOT EVEN WHEN STRIVING; effort alone insufficient, preparation AND discernment necessary, not generic exhortation promising success through effort alone.",
+    "15.12–15.15 retain SUN RADIANCE WHOLE WORLD AND MOON AND FIRE all HIS; light/earth support/plant nourishment/digestion sequence. ENTER EARTH sustain beings HIS POWER; BECOME SOMA full NOURISHING SAP, ALL PLANTS. Explanation Soma HERE MOON, nourishes plants THROUGH THEIR SAP, divine action [5]. BECOME UNIVERSAL FIRE IN LIVING BODIES, JOIN PRANA/APANA vital breaths, DIGEST FOUR KINDS FOOD; traditional modes CHEW/DRINK/LICK/SUCK examples [5], Sources acknowledge category variation. EVERY HEART, HIM MEMORY/KNOWLEDGE AND THEIR DISAPPEARANCE/LOSS, not only beneficial cognition. HIM ALONE KNOWABLE THROUGH ALL VEDAS, MAKER VEDANTA/KNOWER VEDAS, faculty AND goal.",
+    "15.16–15.20 retain TWO persons PERISHABLE/IMPERISHABLE, ALL BEINGS perishable/UNCHANGING one imperishable. Precise KSHARA/AKSHARA identities DEBATED: Shankara SECOND unmanifest CAUSAL POWER; Ramanuja BOUND/LIBERATED SELVES; OTHER COMMENTATORS changing BODIES/enduring EXPERIENCER, all3 readings and [4] intact. ANOTHER HIGHEST PERSON distinct BOTH, SUPREME SELF/IMPERISHABLE LORD ENTERS THREE WORLDS/SUSTAINS, support exceeds two categories. KRISHNA identifies HIMSELF PURUSHOTTAMA because TRANSCENDS perishable/HIGHER EVEN imperishable, celebrated WORLD AND VEDA. UNDELUDED knows HIM SUPREME→KNOWS WHOLE/WORSHIPS WHOLE BEING, complete devotion. MOST SECRET teaching, SINLESS/BHARATA epithets, understand→TRULY WISE/ACCOMPLISHED WHAT TO ACCOMPLISH, includes tree/nonattachment/living self relation/supremacy over BOTH.",
+    "All5 complete Sources retain displayed Devanagari/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translation/commentary/Unlicense. TELANG1882 SBE VIII ChapterXV PUBLIC DOMAIN sequence/terminology comparison, approved English original translated Thai not Telang reproduction. Shankara/Ramanuja ORIGINAL SANSKRIT DIFFERENT AMSHA living-self/divine relation15.7; traditional DIFFERENT perishable/imperishable identities15.16 explicitly compared; Soma MOON and FOUR food modes15.13–14 with SOME CATEGORY VARIATION. All6 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English/original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทุกโศลกเกี่ยวกับต้นไม้แห่งการดำรงอยู่ทางโลก ชีวาตมัน และบุรุษสูงสุด",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทุกโศลกเกี่ยวกับต้นไม้แห่งการดำรงอยู่ทางโลก ชีวาตมัน และบุรุษสูงสุด แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายข้างต้นเป็นงานเขียนขึ้นใหม่โดยอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "after": "ความหมายและคำอธิบายข้างต้นแปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษซึ่งอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "การเสพอินทรีย์",
+      "after": "การเสพอารมณ์ทางอินทรีย์",
+      "occurrences": 1
+    },
+    {
+      "before": "บุรุษดั้งเดิมผู้ซึ่งความเคลื่อนไหวอันเก่าแก่นี้แผ่ซ่านออกมา",
+      "after": "บุรุษดั้งเดิมผู้เป็นต้นทางที่ความเคลื่อนไหวอันเก่าแก่นี้แผ่ออกมา",
+      "occurrences": 1
+    },
+    {
+      "before": "บุรุษดั้งเดิมผู้ซึ่งกระแสอันเก่าแก่ของการดำรงอยู่ทางโลกหลั่งไหลออกมา",
+      "after": "บุรุษดั้งเดิมผู้เป็นต้นทางที่กระแสอันเก่าแก่ของการดำรงอยู่ทางโลกหลั่งไหลออกมา",
+      "occurrences": 1
+    },
+    {
+      "before": "ในตอนท้ายของบทนี้ ความสว่างไสว",
+      "after": "ต่อมาในบทนี้ ความสว่างไสว",
+      "occurrences": 1
+    },
+    {
+      "before": "ชีวาตมันเป็นองค์ประกอบที่แท้จริงและพึ่งพาอาศัยความเป็นจริงของพระผู้เป็นเจ้า",
+      "after": "ชีวาตมันเป็นองค์ประกอบที่แท้จริงของความเป็นจริงแห่งพระผู้เป็นเจ้า โดยดำรงอยู่อย่างพึ่งพาพระองค์",
+      "occurrences": 1
+    },
+    {
+      "before": "โดยตั้งมั่นอยู่ในโสต จักษุ ผิวหนัง ลิ้น และฆานะ",
+      "after": "โดยตั้งมั่นอยู่ในการได้ยิน การเห็น การสัมผัส การลิ้มรส และการดมกลิ่น",
+      "occurrences": 1
+    },
+    {
+      "before": "ผู้ที่ตนยังไม่ได้รับการฝึกฝนและขาดความเข้าใจ",
+      "after": "ผู้ที่ตนยังไม่ได้รับการเตรียมพร้อมและขาดความเข้าใจ",
+      "occurrences": 1
+    },
+    {
+      "before": "การเตรียมพร้อมและการวินิจฉัยที่จำเป็น",
+      "after": "การเตรียมพร้อมและการรู้แยกแยะที่จำเป็น",
+      "occurrences": 1
+    },
+    {
+      "before": "ด้วยทั้งหมดแห่งชีวิตของตน",
+      "after": "ด้วยตัวตนทั้งหมดของตน",
+      "occurrences": 2
+    },
+    {
+      "before": "ผู้ไร้มลทิน",
+      "after": "ผู้ไร้บาป",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter15."
+}

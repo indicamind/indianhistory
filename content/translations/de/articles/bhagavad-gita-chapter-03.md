@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 3: warum das Handeln nicht einfach aufgegeben werden kann'
 excerpt: >-
-  Eine eigenständig verfasste Wiedergabe der Bedeutung und eine Erklärung im Kontext
-  zu allen 43 Versen über Handeln, Opfergabe, Verantwortung und Begierde.
+  Bedeutung und Erklärung im Kontext zu allen 43 Versen über Handeln, Opfergabe,
+  Verantwortung und Begierde, aus den eigens verfassten englischen Originaltexten
+  ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -15,7 +16,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna fragt, warum Krishna ihn zu schrecklichem Handeln drängt, wenn Erkenntnis höher steht als Handeln. Krishna erklärt die Unvermeidlichkeit des Handelns, das Opfer und die Götter, das Beispiel der Führenden und die Erfüllung der eigenen Pflicht. Das Kapitel endet damit, dass Begierde und Zorn als Feinde benannt werden, die das Wissen verdunkeln und überwunden werden müssen.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–2]
 
 ## 3.1
 
@@ -41,7 +42,7 @@ Die Wiederholung des Sinns von „scheinen“ lässt Raum für eine Unterscheidu
 
 ### Bedeutung
 
-Der Herr sprach: Makelloser, ich habe zuvor eine zweifache Ausrichtung in dieser Welt gelehrt: die Disziplin des Wissens für die Unterscheidenden und die Disziplin des Handelns für die Yogins.
+Der Herr sprach: Makelloser, ich habe zuvor eine zweifache Ausrichtung in dieser Welt gelehrt: die Disziplin des Wissens für die Einsichtigen und die Disziplin des Handelns für die Yogins.
 
 ### Erklärung
 
@@ -101,7 +102,7 @@ Vollbringe die Handlung, die dir zukommt. Handeln ist besser als Nichthandeln; s
 
 ### Bedeutung
 
-Außer durch Handeln, das für das Opfer unternommen wird, ist diese Welt durch Handeln gebunden. Darum, Sohn der Kunti, handle zu diesem Zweck, frei von Anhaftung.
+Diese Welt wird durch Handeln gebunden, außer wenn es für das Opfer unternommen wird. Darum, Sohn der Kunti, handle zu diesem Zweck, frei von Anhaftung.
 
 ### Erklärung
 
@@ -115,7 +116,7 @@ Am Anfang schuf der Herr der Geschöpfe die Wesen zusammen mit dem Opfer und spr
 
 ### Erklärung
 
-*Prajāpati*, der Herr der Geschöpfe, erschafft die Wesen zusammen mit dem Opfer. Er setzt das Opfer als das Mittel ein, durch das sie gedeihen und ihre Wünsche erlangen sollen. Der Vergleich mit einer wunscherfüllenden Quelle des Überflusses stellt das Opfer als Teil der göttlich eingerichteten Schöpfungsordnung dar.
+*Prajāpati*, der Herr der Geschöpfe, erschafft die Wesen zusammen mit dem Opfer. Er setzt das Opfer als das Mittel ein, durch das sie gedeihen und das von ihnen Gewünschte erlangen sollen. Der Vergleich mit einer wunscherfüllenden Quelle des Überflusses stellt das Opfer als Teil der göttlich eingerichteten Schöpfungsordnung dar.
 
 ## 3.11
 
@@ -275,7 +276,7 @@ Der Weise soll das Verständnis der an das Handeln gebundenen Menschen nicht ers
 
 ### Erklärung
 
-Dem Weisen wird gesagt, er solle Menschen, die noch am Handeln hängen, nicht verunsichern. Stattdessen soll der Weise diszipliniert handeln und sie ermutigen, ihre Handlungen auszuführen. Krishna macht die Bewahrung ihrer Bindung an das Handeln zu einem Teil des Verhaltens des Wissenden.
+Dem Weisen wird gesagt, er solle Menschen, die noch am Handeln hängen, nicht verunsichern. Stattdessen soll der Weise diszipliniert handeln und sie ermutigen, ihre Handlungen auszuführen. Krishna macht die Bewahrung ihres Engagements für das Handeln zu einem Teil des Verhaltens des Wissenden.
 
 ## 3.27
 
@@ -361,7 +362,7 @@ Anziehung und Abneigung gehören zu den Sinnen in ihrer Beziehung zu den Objekte
 
 ### Bedeutung
 
-Der eigene Dharma, selbst unvollkommen erfüllt, ist besser als der eines anderen, wenn er gut ausgeführt wird. Der Tod im eigenen Dharma ist besser; der Dharma eines anderen bringt Gefahr.
+Der eigene Dharma ist selbst unvollkommen erfüllt besser als der gut ausgeführte Dharma eines anderen. Der Tod im eigenen Dharma ist besser; der Dharma eines anderen bringt Gefahr.
 
 ### Erklärung
 
@@ -395,17 +396,17 @@ Wie Rauch das Feuer bedeckt, Staub einen Spiegel bedeckt und eine Hülle einen E
 
 ### Erklärung
 
-Die Bilder zeigen eine verdeckte und nicht einfach abwesende Fähigkeit. Feuer kann von Rauch verborgen werden, die spiegelnde Fläche eines Spiegels von Staub und ein Embryo von der ihn umgebenden Haut. Zusammen mit dem nächsten Vers gelesen, ist das Bedeckte das Wissen. Die Beispiele lenken die Aufmerksamkeit auf die Bedingungen, die das Verstehen verbergen, und machen Reinigung sowie disziplinierte Praxis als Wege zur Beseitigung eines Hindernisses verständlich.
+Die Bilder zeigen eine verdeckte und nicht einfach abwesende Fähigkeit. Feuer kann von Rauch verborgen werden, die spiegelnde Fläche eines Spiegels von Staub und ein Embryo von der ihn umgebenden Membran. Zusammen mit dem nächsten Vers gelesen, ist das Bedeckte das Wissen. Die Beispiele lenken die Aufmerksamkeit auf die Bedingungen, die das Verstehen verbergen, und machen Reinigung sowie disziplinierte Praxis als Wege zur Beseitigung eines Hindernisses verständlich.
 
 ## 3.39
 
 ### Bedeutung
 
-Das Wissen wird von diesem beständigen Feind des Unterscheidenden bedeckt: der Begierde, die schwer zu sättigen ist und wie Feuer brennt, Sohn der Kunti.
+Das Wissen wird von diesem beständigen Feind des Einsichtigen bedeckt: der Begierde, die schwer zu sättigen ist und wie Feuer brennt, Sohn der Kunti.
 
 ### Erklärung
 
-Die vorigen Bilder erhalten nun ihren ausdrücklichen Bezug: Begierde verbirgt das Wissen. Das Feuer liefert einen zweiten Aspekt der Metapher, da das Nähren eines Feuers dessen Bedarf an Brennstoff steigern kann. Selbst ein unterscheidender Mensch hat daher Grund, auf die Wirkungen der Begierde zu achten. Der Vers erklärt, warum Erkenntnis zu einer fortlaufenden Disziplin werden muss, statt eine vereinzelte intellektuelle Einsicht zu bleiben.
+Die vorigen Bilder erhalten nun ihren ausdrücklichen Bezug: Begierde verbirgt das Wissen. Das Feuer liefert einen zweiten Aspekt der Metapher, da das Nähren eines Feuers dessen Bedarf an Brennstoff steigern kann. Selbst ein einsichtiger Mensch hat daher Grund, auf die Wirkungen der Begierde zu achten. Der Vers erklärt, warum Erkenntnis zu einer fortlaufenden Disziplin werden muss, statt eine vereinzelte intellektuelle Einsicht zu bleiben.
 
 ## 3.40
 
@@ -451,4 +452,4 @@ In dem Wissen, dass das Selbst jenseits des Verständnisses liegt, soll Arjuna d
 
 1. **Bhagavad Gita, Kapitel 3, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit aus der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den lokalen Transkriptionskorrekturen, die von diesem Leser verzeichnet werden. Moderne Übersetzungen und Kommentare aus der ursprünglichen Quelle werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel III.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die obigen Bedeutungswiedergaben und Erklärungen sind eigenständig auf Grundlage des angezeigten Sanskrit verfasst und keine Wiedergabe von Telangs Übersetzung. [Kapitel III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel III.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die obigen Bedeutungswiedergaben und Erklärungen sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

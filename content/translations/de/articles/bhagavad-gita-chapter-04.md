@@ -1,8 +1,9 @@
 ---
 title: 'Bhagavad Gita, Kapitel 4: Wissen, das Handeln verwandelt'
 excerpt: >-
-  Eine eigenständig verfasste Wiedergabe der Bedeutung und eine Erklärung im Kontext
-  aller 42 Verse über göttliche Manifestation, Opfergabe und befreiendes Wissen.
+  Bedeutung und Erklärung im Kontext aller 42 Verse über göttliche Manifestation,
+  Opfergabe und befreiendes Wissen, aus den eigens verfassten englischen
+  Originaltexten ins Deutsche übersetzt.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
 tags:
@@ -13,15 +14,15 @@ textSourceHash: 3ba571de74be9bd1a569bfe64eb1924bed1cdadedfcdbda3d1b2719ea92b80a5
 sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 ---
 
-Krishna beschreibt die alte Überlieferung des Yoga und seine eigenen wiederholten Manifestationen zum Schutz der Guten, zur Vernichtung der Übeltäter und zur Aufrichtung des Dharma. Er erklärt Handeln und Nichthandeln, verschiedene Formen des Opfers sowie das Wissen, das Karma verzehrt. Arjuna wird angewiesen, Wissen von jenen zu erlangen, die die Wahrheit geschaut haben, und seinen Zweifel zu durchtrennen.
+Krishna beschreibt die alte Überlieferung des Yoga und seine eigenen wiederholten Manifestationen zum Schutz der Guten, zur Vernichtung der Übeltäter und zur Aufrichtung des Dharma. Er erklärt Handeln und Nichthandeln, verschiedene Formen des Opfers sowie das Wissen, das Karma verbrennt. Arjuna wird angewiesen, Wissen von jenen zu erlangen, die die Wahrheit geschaut haben, und seinen Zweifel zu durchtrennen.
 
-Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt. Namentlich zugeordnete traditionelle Deutungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 4.1
 
 ### Bedeutung
 
-Der Herr sprach: Ich lehrte diesen unvergänglichen Yoga dem Vivasvan; Vivasvan lehrte ihn dem Manu, und Manu gab ihn an Ikshvaku weiter.
+Der Herr sprach: Ich lehrte diesen beständigen Yoga dem Vivasvan; Vivasvan lehrte ihn dem Manu, und Manu gab ihn an Ikshvaku weiter.
 
 ### Erklärung
 
@@ -31,7 +32,7 @@ Krishna sagt, er habe diesen unvergänglichen Yoga dem Sonnengott Vivasvan geleh
 
 ### Bedeutung
 
-Auf diese Weise durch Überlieferungsfolge empfangen, kannten die königlichen Weisen diesen Yoga. Über einen langen Zeitraum hinweg ging jener Yoga hier verloren, Bedränger der Feinde.
+Auf diese Weise durch Überlieferungsfolge empfangen, kannten die königlichen Weisen diesen Yoga. Über einen langen Zeitraum hinweg ging jener Yoga hier verloren, Versenger der Feinde.
 
 ### Erklärung
 
@@ -41,11 +42,11 @@ Die *rājarṣis*, Herrscher, die zugleich Weise sind, verbinden Einsicht mit Ve
 
 ### Bedeutung
 
-Derselbe alte Yoga ist heute von mir dir gelehrt worden, weil du mein Hingegebener und Freund bist; dies ist ein höchstes Geheimnis.
+Derselbe alte Yoga ist heute von mir dir gelehrt worden, weil du mir hingegeben und mein Freund bist; dies ist ein höchstes Geheimnis.
 
 ### Erklärung
 
-Krishna lehrt denselben alten Yoga dem Arjuna, weil Arjuna sowohl sein Hingegebener als auch sein Freund ist. Er nennt ihn das höchste Geheimnis. Der Vers benennt ihre Beziehung als den Grund, weshalb Arjuna die Lehre empfängt, die aus der Überlieferungslinie verloren gegangen war.
+Krishna lehrt denselben alten Yoga dem Arjuna, weil Arjuna ihm hingegeben und zugleich sein Freund ist. Er nennt ihn das höchste Geheimnis. Der Vers benennt ihre Beziehung als den Grund, weshalb Arjuna die Lehre empfängt, die aus der Überlieferungslinie verloren gegangen war.
 
 ## 4.4
 
@@ -55,17 +56,17 @@ Arjuna sprach: Deine Geburt liegt später, während Vivasvans Geburt früher war
 
 ### Erklärung
 
-Arjuna stellt eine direkte Frage zu der Zeitfolge, die Krishna soeben dargelegt hat. Seine Erfahrung Krishnas als Zeitgenossen passt nicht ohne Weiteres zu dem Anspruch, eine uranfängliche Gestalt unterwiesen zu haben. Die Frage gibt dem folgenden Abschnitt seinen Zweck: Krishna muss den Unterschied zwischen seinem scheinbaren menschlichen Leben und der göttlichen Identität erklären, die er sogleich deutlicher offenlegen wird.
+Arjuna stellt eine direkte Frage zu der Zeitfolge, die Krishna soeben dargelegt hat. Seine Erfahrung Krishnas als Zeitgenossen passt nicht ohne Weiteres zu dem Anspruch, eine uranfängliche Gestalt unterwiesen zu haben. Die Frage gibt dem folgenden Abschnitt seinen Zweck: Krishna muss den Unterschied zwischen seinem als menschlich erscheinenden Leben und der göttlichen Identität erklären, die er sogleich deutlicher offenlegen wird.
 
 ## 4.5
 
 ### Bedeutung
 
-Der Herr sprach: Viele Geburten von mir und dir sind vergangen, Arjuna. Ich kenne sie alle; du kennst sie nicht, Bedränger der Feinde.
+Der Herr sprach: Viele Geburten von mir und dir sind vergangen, Arjuna. Ich kenne sie alle; du kennst sie nicht, Versenger der Feinde.
 
 ### Erklärung
 
-Krishna antwortet innerhalb der Darstellung wiederholter Geburten in diesem Kapitel und benennt zugleich eine Asymmetrie im Wissen. Sowohl der Sprecher als auch der Hörer haben eine Geschichte, die über das gegenwärtige Leben hinausreicht, doch Krishna erinnert sich vollständig an diese Geschichte. Die Antwort beginnt, göttliche Manifestation von gewöhnlicher verkörperter Existenz zu unterscheiden. Der nächste Vers erklärt, wie Krishna von Geburt sprechen und zugleich beanspruchen kann, ungeboren und unvergänglich zu sein.
+Krishna antwortet innerhalb der Darstellung wiederholter Geburten in diesem Kapitel und benennt zugleich eine Asymmetrie im Wissen. Sowohl der Sprecher als auch der Hörer haben eine Geschichte, die über das gegenwärtige Leben hinausreicht, doch Krishna erinnert sich vollständig an diese Geschichte. Die Antwort beginnt, göttliche Manifestation von gewöhnlicher verkörperter Existenz zu unterscheiden. Der nächste Vers erklärt, wie Krishna von Geburt sprechen und zugleich von sich sagen kann, ungeboren und unvergänglich zu sein.
 
 ## 4.6
 
@@ -175,7 +176,7 @@ Selbst die Urteilsfähigen sind verwirrt darüber, was Handeln ist und was Nicht
 
 ### Erklärung
 
-Krishna erkennt an, dass äußere Beobachtung allein die Frage nicht entscheidet. Körperliche Bewegung, Enthaltsamkeit und innere Anhaftung können auf verschiedene Weise zusammentreffen. Dadurch ist der ethische und geistige Charakter einer Tat schwerer zu beurteilen, als ihr Anschein vermuten lässt. Die versprochene Erklärung betrifft das Verständnis, durch das Handeln aufhört zu binden, und nicht bloß eine Liste von Tätigkeiten, die zu tun oder zu meiden wären.
+Krishna erkennt an, dass äußere Beobachtung allein die Frage nicht entscheidet. Körperliche Bewegung, das Unterlassen von Handlungen und innere Anhaftung können auf verschiedene Weise zusammentreffen. Dadurch ist der ethische und geistige Charakter einer Tat schwerer zu beurteilen, als ihr Anschein vermuten lässt. Die versprochene Erklärung betrifft das Verständnis, durch das Handeln aufhört zu binden, und nicht bloß eine Liste von Tätigkeiten, die zu tun oder zu meiden wären.
 
 ## 4.17
 
@@ -191,7 +192,7 @@ Die drei Begriffe erweitern die Untersuchung. Vorgeschriebenes oder angemessenes
 
 ### Bedeutung
 
-Wer Nichthandeln im Handeln und Handeln im Nichthandeln sieht, ist weise unter den Menschen; ein solcher Mensch ist gezügelt und hat alles Handeln vollendet.
+Wer Nichthandeln im Handeln und Handeln im Nichthandeln sieht, ist weise unter den Menschen; ein solcher Mensch ist diszipliniert und hat alles Handeln vollendet.
 
 ### Erklärung
 
@@ -221,7 +222,7 @@ Der Mensch hat die Anhaftung an die Früchte des Handelns aufgegeben, ist stets 
 
 ### Bedeutung
 
-Frei von Erwartung, mit gezügeltem Geist und Selbst und aller Besitzgier ledig, lädt man keine Schuld auf sich, wenn man nur tut, was das leibliche Leben erhält.
+Frei von Erwartung, mit gezügeltem Geist und Selbst und von allem Besitzdenken gelöst, lädt man keine Schuld auf sich, wenn man nur tut, was das leibliche Leben erhält.
 
 ### Erklärung
 
@@ -241,7 +242,7 @@ Mehrere vertraute Quellen der Unruhe werden zusammengeführt: Erwerb, schmerzhaf
 
 ### Bedeutung
 
-Für den, dessen Anhaftung geschwunden ist, der frei ist, dessen Geist im Wissen gefestigt ist und der als Opfergabe handelt, löst sich das Handeln vollständig auf.
+Für den, dessen Anhaftung geschwunden ist, der frei ist, dessen Geist im Wissen gefestigt ist und der sein Handeln als Opfergabe darbringt, löst sich das Handeln vollständig auf.
 
 ### Erklärung
 
@@ -281,11 +282,11 @@ Die Sinne selbst werden in einem Opfer in die Feuer der Zügelung dargebracht. I
 
 ### Bedeutung
 
-Andere opfern alle Tätigkeiten der Sinne und die Lebenshauche in das vom Wissen entzündete Feuer der Selbstbeherrschung durch Yoga.
+Andere opfern alle Tätigkeiten der Sinne und der Lebenshauche in das vom Wissen entzündete Feuer der Selbstbeherrschung durch Yoga.
 
 ### Erklärung
 
-Alle Tätigkeiten der Sinne und die Lebenshauche werden in das Feuer yogischer Selbstbeherrschung geopfert. Wissen entzündet dieses Feuer. Das Opfer umfasst die sinnlichen und vitalen Vorgänge gemeinsam, nicht nur einen einzelnen Sinn oder ein einzelnes Objekt.
+Alle Tätigkeiten der Sinne und der Lebenshauche werden in das Feuer yogischer Selbstbeherrschung geopfert. Wissen entzündet dieses Feuer. Das Opfer umfasst die sinnlichen und vitalen Vorgänge gemeinsam, nicht nur einen einzelnen Sinn oder ein einzelnes Objekt.
 
 ## 4.28
 
@@ -311,7 +312,7 @@ Die traditionellen Namen *prāṇa* und *apāna* bezeichnen vitale Bewegungen, d
 
 ### Bedeutung
 
-Andere, in der Nahrung gezügelt, opfern die Lebenshauche in die Lebenshauche. Alle diese verstehen das Opfer und lassen ihre Unreinheiten durch das Opfer verzehren.
+Andere, in der Nahrung gezügelt, opfern die Lebenshauche in die Lebenshauche. Alle diese verstehen das Opfer, und ihre Unreinheiten werden durch das Opfer abgetragen.
 
 ### Erklärung
 
@@ -341,7 +342,7 @@ Die vielen Opfer sind im Veda dargelegt und entstehen alle aus dem Handeln. Kris
 
 ### Bedeutung
 
-Das Opfer des Wissens ist höher als das Opfer, das aus materiellen Gütern besteht, Bedränger der Feinde. Jedes Handeln ohne Ausnahme findet seine Erfüllung im Wissen, Partha.
+Das Opfer des Wissens ist höher als das Opfer, das aus materiellen Gütern besteht, Versenger der Feinde. Jedes Handeln ohne Ausnahme findet seine Erfüllung im Wissen, Partha.
 
 ### Erklärung
 
@@ -361,17 +362,17 @@ Arjuna soll jenen, die die Wahrheit kennen, mit Niederwerfung, Fragen und Dienst
 
 ### Bedeutung
 
-Wenn du dies weißt, wirst du nicht wieder in solche Verwirrung fallen, Pandava. Durch es wirst du alle Wesen ohne Ausnahme im Selbst sehen und sodann in mir.
+Wenn du dies weißt, wirst du nicht wieder in solche Verwirrung fallen, Pandava. Dadurch wirst du alle Wesen ohne Ausnahme im Selbst sehen und sodann in mir.
 
 ### Erklärung
 
-Das von den Lehrern empfangene Wissen beseitigt die Verblendung, die Arjuna bedrängt. Durch es wird er alle Wesen im Selbst und sodann in Krishna sehen. Krishna verheißt eine Schau des Verhältnisses zwischen Wesen, Selbst und ihm selbst zusammen mit der Befreiung von erneuter Verwirrung.
+Das von den Lehrern empfangene Wissen beseitigt die Verblendung, die Arjuna bedrängt. Dadurch wird er alle Wesen im Selbst und sodann in Krishna sehen. Krishna verheißt eine Schau des Verhältnisses zwischen Wesen, Selbst und ihm selbst zusammen mit der Befreiung von erneuter Verwirrung.
 
 ## 4.36
 
 ### Bedeutung
 
-Selbst wenn du der größte Übeltäter unter allen Übeltätern wärst, würdest du alle Missetat auf dem Floß des Wissens überqueren.
+Selbst wenn du der größte Übeltäter unter allen Übeltätern wärst, würdest du alles Unrecht auf dem Floß des Wissens überqueren.
 
 ### Erklärung
 
@@ -405,17 +406,17 @@ Ein Mensch mit Vertrauen, dem Ziel hingegeben und die Sinne beherrschend, erlang
 
 ### Erklärung
 
-Vertrauen, Hingabe und Beherrschung der Sinne sind die Bedingungen dafür, Wissen zu erlangen. Sobald Wissen erlangt ist, folgt bald höchster Friede. Krishna verknüpft den verheißenen Frieden mit diesen Disziplinen und dem Wissen, das sie ermöglichen.
+Glaube, Hingabe und Beherrschung der Sinne sind die Bedingungen dafür, Wissen zu erlangen. Sobald Wissen erlangt ist, folgt bald höchster Friede. Krishna verknüpft den verheißenen Frieden mit diesen Disziplinen und dem Wissen, das sie ermöglichen.
 
 ## 4.40
 
 ### Bedeutung
 
-Der Unwissende, dem Vertrauen fehlt und der voller Zweifel ist, geht zugrunde. Für einen solchen Zweifelnden gibt es weder diese Welt noch die nächste noch Glück.
+Der Unwissende, dem der Glaube fehlt und der voller Zweifel ist, geht zugrunde. Für einen solchen Zweifelnden gibt es weder diese Welt noch die nächste noch Glück.
 
 ### Erklärung
 
-Der unwissende, vertrauenslose und zweifelnde Mensch geht zugrunde. Krishna spricht diesem Menschen Glück, diese Welt und die nächste ab. Die Warnung steht im Gegensatz zu der Verheißung von Wissen und Frieden, die dem vertrauenden Menschen in 4.39 gegeben wurde.
+Der unwissende, glaubenslose und zweifelnde Mensch geht zugrunde. Krishna spricht diesem Menschen Glück, diese Welt und die nächste ab. Die Warnung steht im Gegensatz zu der Verheißung von Wissen und Frieden, die dem gläubigen Menschen in 4.39 gegeben wurde.
 
 ## 4.41
 
@@ -431,16 +432,16 @@ Handlungen binden den Menschen nicht, der ihnen durch Yoga entsagt, den Zweifel 
 
 ### Bedeutung
 
-Zerschneide darum mit dem Schwert des Wissens diesen Zweifel in deinem Herzen, der aus Unwissenheit entstanden ist. Steh im Yoga und erhebe dich, Nachkomme Bharatas.
+Zerschneide darum mit dem Schwert des Wissens diesen Zweifel in deinem Herzen, der aus Unwissenheit entstanden ist. Festige dich im Yoga und erhebe dich, Nachkomme Bharatas.
 
 ### Erklärung
 
-Krishna gebietet Arjuna, den aus Unwissenheit geborenen Zweifel mit dem Schwert des Wissens zu zerschneiden. Danach soll er im Yoga standhalten und sich erheben. Das Gebot führt die Lehre über Wissen und ungebundenes Handeln auf Arjunas Lage auf dem Schlachtfeld zurück.
+Krishna gebietet Arjuna, den aus Unwissenheit geborenen Zweifel mit dem Schwert des Wissens zu zerschneiden. Danach soll er sich im Yoga festigen und sich erheben. Das Gebot führt die Lehre über Wissen und ungebundenes Handeln auf Arjunas Lage auf dem Schlachtfeld zurück.
 
 ## Quellen
 
 1. **Bhagavad Gita, Kapitel 4, Sanskritquelle.** Das angezeigte Devanagari und sein erzeugtes IAST folgen der Transkription des klassischen Sanskrit in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Leser verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare der Ausgangssammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel IV.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die hier vorliegenden Bedeutungen und Erklärungen sind neu auf Grundlage des angezeigten Sanskrit verfasst und keine Wiedergabe von Telangs Übersetzung. [Kapitel IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel IV.** Gemeinfreier Vergleich für die Abfolge und Terminologie des Kapitels. Die hier vorliegenden Bedeutungen und Erklärungen sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
 
 3. **Shankara und Ramanuja, Sanskritkommentare zu Bhagavad Gita 4.6.** Ihre Darstellungen unterscheiden göttliche Manifestation von gewöhnlicher, karmisch bedingter Geburt, weichen jedoch hinsichtlich ihrer genauen Natur voneinander ab. Der Vergleich in 4.6 stützt sich auf ihren Sanskritkommentar und nicht auf wiedergegebene moderne Kommentare. [Traditionelle Kommentare](https://www.bhagavadgita.eu/en/?p=3033).

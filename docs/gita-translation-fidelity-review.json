@@ -985,6 +985,102 @@
       ]
     },
     {
+      "language": "de",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "3b14100fc4b6f0b9fd56c32a3a8f2494ca38367744247d83270953f3e7df9daa",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all72 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit in excerpt, Explanation-method and Source2, clarify project-local rather than geographical corrections, natural German wording for Bhishma as Arjuna’s elder relative and for a discerning person, and explicitly MENTAL dwelling on sense objects in2.62–63 rather than possible physical lingering. The distinction matters because2.64 allows disciplined engagement with sense objects. Corrections applied; source commit and verification remain.",
+        "Metadata/full introduction retain SELF understanding/ACTION learning, all72 DETAILED contextual explanations. Krishna REBUKES REFUSAL FIGHT/SELF ETERNAL BODY PERISHES/KSHATRIYA DUTY/FIGHT no attachment GAIN-LOSS/VICTORY-DEFEAT/ACTION NO FRUIT DESIRE/STEADY WISDOM conclusion. Meaning method already English-mediated. No softening martial commands, gendered rebuke or criticism of reward-seeking Vedic rites; claims remain attributed to speaker/source.",
+        "2.1–2.6 retain SANJAYA/compassion AND distress/tearful troubled EYES/sorrowMIND/MADHUSUDANA. Blessed Lord rebukes CRISIS CONFUSION/UNWORTHY NOBLE/AWAY HEAVEN/DISHONOUR, all3. KLAIBYA UNMANLINESS OR IMPOTENCE explicitly, PETTY HEART WEAKNESS/CAST OFF/STAND/SCORCHER ENEMIES, no substitution with generic discouragement. ARJUNA asks HOW ARROWS BHISHMA DRONA deserving REVERENCE/WORSHIP, ELDER AND TEACHER/ENEMY DESTROYER. BETTER BEGGING than KILL GREAT TEACHERS EVEN SEEK MATERIAL GAIN, enjoyment BLOOD-STAINED. UNKNOWN BETTER OUR VICTORY OR THEIRS, kill Dhritarashtra sons→NO WISH LIVE, both possible outcomes disturb.",
+        "2.7–2.12 retain FAINTHEARTEDNESS fault overpowers OWN NATURE/UNDERSTANDING CONFUSED DHARMA, DECISIVE TRUE GOOD/DECLARE DISCIPLE/REFUGE/INSTRUCT. NOTHING removes SORROW DRY SENSES EVEN PROSPEROUS UNRIVALLED EARTH KINGDOM OR GOD LORDSHIP, earthly AND heavenly reward refused. SANJAYA GUDAKESHA/SCORCHER=ARJUNA versus HRISHIKESHA/GOVINDA=KRISHNA, I WILL NOT FIGHT/SILENCE. BETWEEN ARMIES AS IF SMILING qualifier not unequivocal laughter, BHARATA DESCENDANT SANJAYA kingaddress. GRIEVE THOSE NOT TO GRIEVE while WISE WORDS, learned NEITHER LIVING NOR DEAD. NEVER TIME I/YOU/THESE RULERS NONEXISTENT/NONE CEASE FUTURE, BODILY deaths NOT SELVES annihilation IN THIS TEACHING. PLURAL different: SHANKARA DISTINCT BODIES but SELF UNITY versus RAMANUJA LORD/INDIVIDUAL SELVES distinction REAL, both lastingexistence/[3], no harmonisation.",
+        "2.13–2.18 retain CHILDHOOD/YOUTH/OLD AGE SAME BODY→ANOTHER BODY/rebirth alongside current-life changes, DISCERNING notbewildered. SENSE OBJECT CONTACT→COLD/HEAT/PLEASURE/PAIN, COME GO/IMPERMANENT/ENDURE, KUNTI/BHARATA addresses. STEADY notunsettled/EQUAL painpleasure→FIT immortality, not already attainment, FOREMOST MEN. ASAT unreal/NONEXISTENT NO ENDURING BEING versus SAT real/EXISTENT NEVER CEASE, truth-seers BOUNDARY distinction, appliedSELF/BODY not added fact about particles. ALL-PERVADING INDESTRUCTIBLE NONE CAN DESTROY. BODIES END but SELF ETERNAL/INDESTRUCTIBLE/IMMEASURABLE→THEREFORE FIGHT, explicit battlefield inference not generic act.",
+        "2.19–2.24 retain THINK SELF KILLS OR KILLED BOTH NO UNDERSTANDING, NEITHER KILLS NOR KILLED. SELF NEVER BORN/NEVER DIES/HAVING BEEN NOT CEASE/UNBORN/ETERNAL/ENDURING/ANCIENT/NOT KILLED WHEN BODY KILLED; ANCIENT not old material thing. KNOWER SELF INDESTRUCTIBLE/ETERNAL/UNBORN/IMPERISHABLE Meaning versus UNCHANGING Explanation→HOW KILL ANYONE OR CAUSE KILLED, agencyANDvictim distinction. WORN CLOTHES discard/NEW CLOTHES puton SAME WEARER, wornBODIES/NEW BODIES SELF continuity DEATH REBIRTH. WEAPONS cannot CUT/FIRE cannot BURN/WATER cannot WET/WIND cannot DRY, all4, SELF notmaterialaffected. Repeated immutability ETERNAL/ALLPERVADING/STABLE/IMMOVABLE/EVERLASTING, no qualifiers omitted.",
+        "2.25–2.30 retain UNMANIFEST/BEYOND ORDINARY THOUGHT Meaning versus INCONCEIVABLE Explanation/UNCHANGING, knowing→DO NOT GRIEVE. EVEN ALTERNATIVE ASSUMPTION SELF CONTINUALLY BORN AND DIES→STILL no grief, not falsely Krishna’s own unconditional ontological position. BORN→DEATH CERTAIN/DIED→BIRTH CERTAIN/unavoidable cycle. BEINGS UNMANIFEST BEGINNING/MANIFEST MIDDLE/UNMANIFEST END, no grief occasion. ONE SEES/OTHER SPEAKS/OTHER HEARS SELF WONDER/YET MAY HEAR NOT TRULY KNOW, hearing NOT NECESSARILY understanding. EVERY BODY SELF ALWAYS CANNOT KILLED/NO BEING TO GRIEVE, allwarriors included, transition SELF→KSHATRIYA DUTY.",
+        "2.31–2.36 retain OWN SVADHARMA KSHATRIYA/NO WAVER/NOTHING HIGHER RIGHTEOUS BATTLE. HAPPY/FORTUNATE KSHATRIYAS encounter such battle UNSOUGHT/OPEN HEAVEN DOOR, reward literal. REFUSAL this RIGHTEOUS battle→ABANDON OWN DHARMA/HONOUR/INCUR SIN, direct OPPOSING conclusion to Arjuna killrelatives sinful; UNDER THESE CIRCUMSTANCES qualifier retained. LASTING DISHONOUR/HONOURED MAN disgrace WORSE DEATH, not softened. GREAT CHARIOT WARRIORS judgeWITHDRAWAL FEAR/FORMER ESTEEM→LOW REGARD, contrast own reason/others judgement. ENEMIES UNSPEAKABLE INSULTS/BELITTLE ABILITY/WHAT MORE PAINFUL, specific martialability inExplanation.",
+        "2.37–2.42 retain KILLED→HEAVEN/VICTORIOUS→ENJOY EARTH KINGSHIP, BOTH reasons FIGHT, STAND RESOLVED/KUNTI. EQUALLY PLEASURE-PAIN/GAIN-LOSS/VICTORY-DEFEAT THEN BATTLE→NO WRONGDOING Meaning/SIN Explanation, no pacific rewriting. SELF UNDERSTANDING SANKHYA then YOGA discipline, JOIN→CAST KARMA BONDAGE/PARTHA. NO BEGINNING LOST/NO CONTRARY SETBACK/EVEN LITTLE DHARMA GREAT FEAR PROTECTION, buddhi-yoga introduced. RESOLUTE ONE SETTLED AIM versus IRRESOLUTE ENDLESS MANYBRANCH thoughts/KURU. NO DISCERNMENT/FLOWERY WORDS/DELIGHT VEDIC PRONOUNCEMENTS/NOTHING BEYOND, sentence42–44 criticises reward-seeking ritualprescriptions, source criticism retained.",
+        "2.43–2.48 retain DESIRE/HEAVEN GOAL/MANY SPECIAL RITES→REBIRTH as ACTION FRUIT/ENJOYMENT POWER, not everlasting heaven conflation. Enjoyment/power attachment/FLOWERY SPEECH CARRIES MIND→NO RESOLUTE UNDERSTANDING ESTABLISHED CONCENTRATION, sentence42–44 ends. VEDAS THREE GUNAS→GO BEYOND, NO OPPOSITES/STEADFAST CLARITY/NO ACQUISITION-PRESERVATION ANXIETY/SELF ESTABLISHED, possessions explicitExplanation. ALL VEDAS BRAHMIN WHO UNDERSTANDS analogous WELL WHEN WATER EVERY SIDE, retains BRAHMIN qualifier not generic wiseperson. SPHERE ACTION ALONE/NEVER FRUITS/NO FRUIT MOTIVE/NO INACTION ATTACHMENT, ALL FOUR together, not rationale stopacting. ESTABLISHED YOGA/ACT/RELINQUISH ATTACHMENT/EQUAL SUCCESS FAILURE=YOGA, DHANANJAYA.",
+        "2.49–2.54 retain FRUIT-SEEK ACTION FAR INFERIOR UNDERSTANDING-YOGA/REFUGE UNDERSTANDING/RESULT-MOTIVATED PITIABLE. GOOD AND BAD KARMIC RESULTS relinquished, MERIT ALSO can sustain BIRTH CYCLE; SKILL ACTION defined FREEDOM FROM APPROPRIATING RESULTS/BONDAGE, not generic efficiency advice. WISE FRUIT RELINQUISH→FREE BIRTH BONDAGE/BEYOND AFFLICTION/REPEATED EMBODIMENT. THICKET DELUSION multiplydirections/HEARD AND YET HEARD DISPASSION, context42–46 rewardpromises not blanket knowledge destruction. HEARD-CONFUSED understanding STEADY UNMOVING CONCENTRATION→YOGA, inward maturity→ordinaryCONDUCT. ARJUNA KESHAVA asks SETTLED WISDOM/CONCENTRATION characteristics/SPEAK-SIT-MOVE, answer beyond postures to desire/emotions/senses/possessions.",
+        "2.55–2.60 retain GIVE ALL MIND-ARISING DESIRES/CONTENT IN SELF THROUGH SELF/PARTHA→SETTLED WISDOM. SUFFERING UNSHAKEN/NO PLEASURE CRAVING/NO ATTACHMENT-FEAR-ANGER, all3. CLING NOWHERE/favourable-unfavourable conditions NEITHER EXULT NOR HATE, encountersCONTINUE no emotional reaction. TORTOISE allside WITHDRAW SENSES fromOBJECTS asLIMBS, available capacity not compulsory permanent withdrawal; laterDISCIPLINED ENGAGEMENT retained. ABSTAIN CONTACT REMOVED yet TASTE RASA REMAINS, EVEN TASTE CEASES HIGHER REALITY SEEN, RESTRAINT AND KNOWLEDGE together. EVEN DISCERNING STRIVING person TURBULENT SENSES FORCEFULLY CARRY MIND, EFFORT/UNDERSTANDING ALONE insufficient, no infallibility claim.",
+        "2.61–2.66 retain RESTRAIN ALL/REMAIN COLLECTED/HIM HIGHEST AIM/CONTROLLED SENSES firmWISDOM, DEVOTION already included, teacherrelation/SELF KNOWLEDGE/ATTENTION joined. MENTAL DWELL ON OBJECTS→ATTACHMENT→DESIRE→ANGER whendemandOBSTACLE, notmerephysicalpresence; applied gedanklich inMeaning/Explanation and63crossreference. ANGER→BEWILDERMENT→MEMORY CONFUSION→UNDERSTANDING RUIN→PERSON LOST/PERISHES, all5stages/strongconsequence, no flattening to discomfort. DISCIPLINED MOVE AMONG OBJECTS/SENSES SELF-GOVERNED/NO ATTRACTION AVERSION→PRASADA CLARITY CALM SERENITY; explicit complements TORTOISE rather than contradicts it. TRANQUILLITY→ALL SUFFERING ENDS/CLEAR MIND UNDERSTANDING SOON FIRM. UNCOLLECTED NO UNDERSTANDING NOR SUSTAINED CONTEMPLATION/NO CONTEMPLATION NO PEACE/NO PEACE HOW HAPPINESS, entiredependencesequence.",
+        "2.67–2.72 retain MIND FOLLOWS WANDERING SENSES→WISDOM CARRIED AWAY WIND BOAT ON WATER, steeringmetaphor while personstillmeetschangingworld. SENSES ALLSIDES restrained→FIRMWISDOM/MIGHTY ARMS, links54question and governance attention. NIGHT ALLBEINGS=WAKE SELF-CONTROLLED SAGE, ORDINARY WAKE=SAGE NIGHT, reversedperspectives SELF KNOWLEDGE versus ordinarysensepreoccupation. OCEAN WATERS ENTER/FILLED YET FIRM, DESIRES ENTER withoutdisturbance→PEACE; oneLONGS DESIRES noPEACE, Explanation fulfilment distinct wording retained. ALL DESIRES ABANDON/NO CRAVING/POSSESSIVENESS/EGO-CENTRED CLAIM, WITHOUT MINE ownership/WITHOUT I egoisticidentification, peace. FINAL BRAHMAN-GROUNDED state/PARTHA/ATTAIN→NO DELUSION/REMAIN EVEN AT DEATH→LIBERATION IN BRAHMAN, conditions not omitted or presented as present health advice.",
+        "All3 complete Sources preserve DISPLAYED DEVANAGARI/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no imported modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterII PUBLIC DOMAIN SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH Sanskrit-based prose translated German not Telang reproduction. SHANKARA/RAMANUJA ORIGINAL SANSKRIT2.12 DIFFERENT PLURAL readings noted there, researchGRAMMAR consulted ONLY SPECIFIC SANSKRIT FORMS. All4 URLs, citations, numeric facts, metadata IDs and sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+      ]
+    },
+    {
+      "language": "de",
+      "chapter": 3,
+      "versePairs": 43,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+      "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-03.md",
+      "translationSha256": "741a0864bfc677c82601ba126e983ba5768146aa6df063ea281958e26a8be9ab",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all43 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit in excerpt, BOTH Meaning and Explanation methods, and Source2. Further corrections remove ambiguity in3.9 so sacrificial action is clearly EXCLUDED from binding action, specify obtaining DESIRED THINGS rather than wishes themselves, preserve COMMITMENT to action rather than psychological attachment in3.26, make3.35 comparison unambiguously OWN imperfect dharma versus ANOTHER well performed, distinguish EMBRYO MEMBRANE from skin, and use natural German wording for a discerning person. Corrections applied; source commit and verification remain.",
+        "Metadata/full introduction retain WHY ACTION NOT SIMPLY ABANDONED/all43verses/ACTION-OFFERING-RESPONSIBILITY-DESIRE. ARJUNA WHY TERRIBLE ACTION IF UNDERSTANDING SUPERIOR, Krishna ACTION INEVITABLE/SACRIFICE AND GODS/LEADER EXAMPLE/OWN DUTY, DESIRE AND ANGER enemies OBSCURE KNOWLEDGE/MUST OVERCOME. No modernising sacrifice into only social service, excusing source ritual claims, or removing battle and duty contexts.",
+        "3.1–3.7 retain JANARDANA/KESHAVA/IF UNDERSTANDING HIGHER WHY DREADFUL ACTION, specifically WAR AGAINST RELATIVES AND TEACHERS, Arjuna inference knowledge implies actionrenunciation. APPARENTLY MIXED words SEEM CONFUSE, repeated uncertainty leaves ungrasped distinction, DECISIVE ONE course/SHREYAS ultimatelybeneficial/2.7. TWO PREVIOUS COMMITMENTS WORLD/BLAMELESS, KNOWLEDGE DISCERNING SANKHYA versus ACTION YOGINS/KARMA-YOGA, NISTHA sustained settledpractice not everyone sameimmediateaction. NO freedom ACTION by merely LEAVING UNBEGUN/NO PERFECTION RENUNCIATION ALONE/NAISKARMYA freedom bindingeffects. NONE NO ACT EVEN MOMENT, NATURE QUALITIES impel WITHOUT FULL INDEPENDENCE, bodymotion/perception/BREATH/MIND included. RESTRAIN ACTION ORGANS yet MENTAL SENSE-OBJECT RECALL→CONFUSED/FALSECONDUCT/MITHYACARA HYPOCRISY. MIND GOVERNS SENSES/ACT ORGANS WITHOUT ATTACHMENT SUPERIOR/ARJUNA, actioncontinues notmereappearance.",
+        "3.8–3.14 retain NIYATA prescribed/obligatory OWN action BETTER INACTION, even BODY SUBSISTENCE requiresaction. ALL WORLD ACTION BINDS EXCEPT SACRIFICE-PURPOSE, KUNTI SON doTHAT PURPOSE NO ATTACHMENT, applied unambiguous exception. YAJNA explicitly SACRIFICE and nextGODS return not onlyhuman mutualaid. PRIMAL PRAJAPATI LORD CREATURES creates BEINGS WITH SACRIFICE→FLOURISH/DESIRED THINGS/WISH-YIELD ABUNDANCE DIVINE CREATION ORDER. NOURISH GODS/SACRIFICE, GODS NOURISH HUMANS→HIGHEST GOOD, relationship SPECIFIC worshippers-GODS. GOD GIFTS desiredenjoyments, TAKE WITHOUT RETURN OFFERING=THIEF indeed, owed sacrificialreturn. GOOD EAT SACRIFICIAL REMAINDER freed FAULTS Meaning/SINS Explanation, COOK ONLY OWN→EAT WRONGDOING/SIN ITSELF, no secular substitute. BEINGS arise/live FOOD/FOOD RAIN/RAIN SACRIFICE/SACRIFICE ACTION, literal religiouscausation retained.",
+        "3.15–3.21 retain ACTION FROM BRAHMAN/BRAHMAN IMPERISHABLE/allPERVADING BRAHMAN CONTINUALLY SACRIFICE. BRAHMAN can SACRED UTTERANCE/REVELATION OR SUPREME REALITY, HERE COMMONLY VEDA groundingritual, qualifier COMMONLY not forced soleidentity, revealedorder enactedhumanworld. FAIL SACRIFICIAL CYCLE/WRONG LIVING/SENSES ONLY→LIFE VAIN/SINFUL/PARTHA, condemnation sourceattributed. SELF DELIGHT/SELF SATISFACTION/SELF ALONE CONTENT→NOTHING MUST DO, unmetprivatepurpose absent, nextwhyactforOTHERS. NO END GAIN PERFORM OR OMIT/NO BEING DEPENDENCE forPRIVATE END. THEREFORE ALWAYS prescribedought action NO ATTACHMENT→HIGHEST, not abandonment. JANAKA/ROYAL SAGES ACTION ITSELF PERFECTION, LOKA-SAMGRAHA HOLD WORLD TOGETHER/order othersfollow. LEADING PERSON whateverDO/STANDARD WORLD FOLLOWS, PUBLIC EXAMPLE ACTION OR WITHDRAWAL effectsotherslearning evenwithoutformalTEACHING.",
+        "3.22–3.28 retain KRISHNA NOTHING DUTY/NOTHING UNATTAINED NEED ATTAIN ALL THREE WORLDS/YET ACTS, divineexample no personalend. IF EVER NOT TIRELESS ACTION ALL PEOPLE FOLLOW IN EVERY WAY, hypothetical preserved notclaimHestopped. IF NOT ACT WORLDS RUIN Meaning/HARM CREATURES versus PERISH/DESTROY Explanation, no harmonising verbstrength. SANKARA DISORDER OR INTERMIXTURE echoesChapter1FAMILY/SOCIAL ORDER feared, not only genericchaos. UNKNOWING ACT ATTACHED versus KNOWER ACT UNATTACHED WORLD MAINTENANCE, bothcontinue differentmotive. WISE DO NOT UNSETTLE ATTACHED UNDERSTANDING/DISCIPLINED OWN ACTION ENCOURAGE OTHERS ACTION, preserve COMMITMENT not cultivateattachment. ALL ACTION NATURE GUNAS, AHAMKARA I-SENSE confusion→I ALONE DOER, natureagency/selfmisattribution explicit. TRUTH KNOW distinctions QUALITIES/ACTIONS, SENSES/OBJECTS qualities actonqualities→NO ATTACHMENT asSELF OWNACT, MIGHTY ARMS.",
+        "3.29–3.35 retain NATURE QUALITY CONFUSION→ATTACHED QUALITY ACTIONS, WHOLE KNOWER DO NOT DISTURB PARTIAL KNOWERS, repeats26preservepracticecommitment. ALL ACTION ENTRUST HIM/MIND SELF/NO EXPECTATION/POSSESSIVENESS/FIGHT NO FEVER AGITATION, directBATTLE not metaphor. CONTINUALLY FOLLOW HIS TEACHING WITH TRUST/NO RESENTFUL FAULTFINDING→KARMA BONDS RELEASE, devotion/practiceconditions; FAULTFIND AND NOT FOLLOW→ALL KNOWLEDGE DELUSION/NO DISCERNMENT/RUIN, harshoppositeconsequence retained. EVEN KNOWLEDGEABLE ownNATURE, BEINGS FOLLOWNATURE/WHAT FORCEFUL SUPPRESSION?, Explanation RESTRAINT wording keptandnextverseNEVERTHELESSRESIST. EACH SENSE OBJECT RELATION ATTRACTION/AVERSION EXIST but NOT SUBMIT/ENEMIES OBSTACLES, existenceversusgovernance distinct. OWN SVADHARMA IMPERFECT BETTER ANOTHER WELL PERFORMED, OWN DUTY DEATH BETTER/ANOTHER DUTY DANGER, ARJUNA KSHATRIYA FIGHT context explicit, comparison not accidentally conditional on own perfection.",
+        "3.36–3.43 retain ARJUNA WRONGDOING EVEN UNWILLING AS THOUGH FORCE COMPELS/VRISHNI DESCENDANT, intention-performancegap conditional AS THOUGH preserved. DESIRE/ANGER BORN PASSION RAJAS/CONSUMING/DEEPLY HARMFUL/ENEMY INTERNAL, frustration desire→anger, satisfactionalone notsettle. THREE analogies FIRE SMOKE/MIRROR DUST/EMBRYO COVERING, knowledge OBSCURED notABSENT, membrane notskin. DESIRE CONSTANT ENEMY DISCERNING/DIFFICULT SATISFY/BURNS FIRE/KUNTI, fire fedINCREASE demand, continuingdisciplinenotoneintellectualinsight. DESIRE DWELLS SENSES/MIND/UNDERSTANDING→KNOWLEDGE COVERS/EMBODIED SELF DELUDED. FIRST SENSE CONTROL THEN OVERCOME HARMFUL FORCE Meaning/DESTROY DESIRE sinful Explanation, BOTH JNANA KNOWLEDGE/VIJNANA REALISED UNDERSTANDING destroyed, BEST BHARATAS. HIERARCHY SENSES<MIND<UNDERSTANDING<SELF, alllevels. KNOW SELF BEYOND UNDERSTANDING/STEADY SELF THROUGH SELF/MIGHTY ARMS/OVERCOME Meaning versus KILL Explanation DIFFICULT DESIRE ENEMY, doubleATMAN object AND means explicit, no forcednew interpretation.",
+        "Both complete Sources retain DISPLAYED DEVANAGARI/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterIII PUBLIC DOMAIN SEQUENCE/TERMINOLOGY comparison, English original Sanskrit-based writing translated German not Telang reproduction. All3 URLs/citations/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+      ]
+    },
+    {
+      "language": "de",
+      "chapter": 4,
+      "versePairs": 42,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-04.md",
+      "englishSha256": "4e2cb8fbf72579e9e2d5b55f38ee7fac7e96d4693e433a9184bd198dc1fb9504",
+      "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-04.md",
+      "translationSha256": "db5a50e88564f343c421fb1fb98064eb8ba33e9d04390fba09fbd1b2b24c88e4",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections make English-intermediary provenance explicit in excerpt, BOTH Meaning/Explanation methods and Source2; retain intro fire image, ENDURING Meaning versus IMPERISHABLE Explanation, SCORCHER rather than harasser epithet, natural German devotee/self-description wording, neutral APPARENT human life without asserting it merely false, ABSTENTION FROM ACTION rather than ascetic abstinence, DISCIPLINED rather than merely restrained, POSSESSIVENESS rather than acquisitive greed, ACTION offered rather than an agent as offering, ACTIVITIES OF BOTH SENSES AND LIFE-BREATHS rather than sense activities plus breath substance, WORN AWAY rather than a new consuming metaphor, natural knowledge-reference and all-wrongdoing wording, FAITH distinct from the explicit trust wording in4.39 Meaning, and establishment IN YOGA distinct from physically rising. Corrections applied; source commit and verification remain.",
+        "Metadata/full introduction retain KNOWLEDGE TRANSFORMS ACTION/all42verses/DIVINE MANIFESTATION-OFFERING-LIBERATING KNOWLEDGE. ANCIENT TRANSMISSION/OWN REPEATED manifestations PROTECT GOOD/DESTROY WRONGDOERS/ESTABLISH DHARMA, action/inaction/MANY SACRIFICES/KNOWLEDGE BURNS KARMA, teacherstruthseen/cutDOUBT. No softening destruction, removing caste statement, or replacing divine manifestation with an unrelated modern metaphor.",
+        "4.1–4.7 retain KRISHNA teaches VIVASVAN SUN GOD→MANU→IKSHVAKU, ENDURING Meaning versus IMPERISHABLE Explanation, divine/royal ancestors. RAJARSHIS royalSAGES transmission succession, LONG TIME LOST HERE/SCORCHER, words mustremain KNOWN AND PRACTISED, continuityANDinterruption. SAME ANCIENT YOGA TODAY because DEVOTEE AND FRIEND/HIGHEST SECRET. ARJUNA birthCHRONOLOGY YOUR LATER/VIVASVAN EARLIER/HOW PRIMAL teaching, apparent human life versus divineidentity, no new claim of illusory-only life. MANY BIRTHS BOTH/HE KNOWS ALL/ARJUNA DOES NOT, asymmetry acrosslives. UNBORN/IMPERISHABLE/LORD CREATURES/MANIFEST OWN POWER/PRESIDE OWN NATURE. ATMA-MAYA: SHANKARA APPEARING EMBODIED THROUGH DIVINE MAYA versus RAMANUJA FREELY CHOSEN MANIFESTATION WITHOUT LOSS DIVINE QUALITIES, BOTH distinct from ordinary KARMA-PRESSURE birth [3]. WHENEVER DHARMA DECLINES/ADHARMA RISES HE BRINGS SELF FORTH/BHARATA, prescribed righteousness/order context.",
+        "4.8–4.14 retain THREE purposes PROTECTION GOOD/DESTRUCTION WRONGDOERS/REESTABLISH DHARMA, AGE AFTER AGE recurring. TRULY KNOW DIVINE BIRTH AND ACTION→LEAVE BODY/NO ANOTHER BIRTH/COME HIM/ARJUNA, character of action AND manifestationfact. FREE ATTACHMENT-FEAR-ANGER/ABSORBED HIM/REFUGE HIM/MANY PURIFIED JNANA-TAPAS KNOWLEDGE DISCIPLINE→HIS STATE, MANY earlier seekers. WHATEVER APPROACH HIS RESPONSE CORRESPONDING/ALL WAYS HIS PATH/PARTHA, different results with nextquicksuccess not flattened into identical salvation. DESIRE ACTION SUCCESS→WORSHIP GODS/SUCCESS QUICK HUMAN WORLD, efficacy aimSUCCESS distinctLIBERATION. HE CREATED FOURFOLD VARNA ORDER by GUNA/KARMA divisions, CREATOR YET UNCHANGING NONDOER; Chapter18fourgroups/duties/source socialordering and agency both kept. ACTION NO STAIN/NO FRUIT LONGING→KNOWER LIKEWISE UNBOUND, Meaning AND versus Explanation BECAUSE retained.",
+        "4.15–4.21 retain EARLIER LIBERATION SEEKERS KNOW FREEDOM YET ACT/ARJUNA ALSO ACT. EVEN DISCERNING CONFUSED ACTION/INACTION, promised knowingFREED HARM, outward movement/ABSTENTION/inwardattachment can combine, not just listactivities. ACTION/WRONG ACTION VIKARMA/INACTION AKARMA allmustUNDERSTAND/difficultcourse, purpose/knowledge/consequence beyondvisibleeffort. INACTION IN ACTION AND ACTION IN INACTION wise/DISCIPLINED/ALL ACTION ACCOMPLISHED, trueagency notmerebodymotion. ALL UNDERTAKINGS NO DESIRE-INTENT, ACTIONS BURNED KNOWLEDGE FIRE→DISCERNING CALL WISE, bindingcapacitydestroyed. NO FRUIT ATTACHMENT/ALWAYS CONTENT/NO EXTERNAL SUPPORT FOR FULFILMENT→FULLY ACTING YET DOES NOTHING, literalnonagencyparadox retained. NO EXPECTATION/GOVERN MIND AND SELF/RELINQUISH ALL POSSESSIVENESS Meaning versus POSSESSIONS Explanation/BODY MAINTENANCE ONLY→NO FAULT/SIN, mental ownership not only excessive acquisitive greed.",
+        "4.22–4.28 retain CONTENT WHAT COMES ITSELF/BEYOND OPPOSITES/NO ENVY/EQUAL SUCCESS FAILURE/ACTING UNBOUND; acquisition/contrast/comparison/successdemand all4 agitation sources. NO ATTACHMENT/FREE/MIND KNOWLEDGE/ACTION OFFERED→ACTION COMPLETELY DISSOLVES bindingaccumulation, not person literally offeredasobject. ALL FIVE sacrificeelements BRAHMAN: INSTRUMENT/SUBSTANCE/AGENT/FIRE/ACT, attentionACTION AS BRAHMAN→BRAHMAN. SOME GOD SACRIFICE/OTHERS SACRIFICE ITSELF THROUGH SACRIFICE BRAHMAN FIRE, not dropping repeatedstructure. HEARING etcSENSES→RESTRAINT FIRES versus SOUND etcOBJECTS→SENSE FIRES, distinctsacrifices. ALL ACTIVITIES OF SENSES AND VITAL BREATHS→YOGIC SELF-RESTRAINT FIRE KINDLED KNOWLEDGE, genitivescope BOTH activities, not sense activities plus breath substance. MATERIAL GOODS/AUSTERITY/YOGA/STUDY/KNOWLEDGE, ASCETICS STRIVE/FIRM VOWS, purifyingcatalogue.",
+        "4.29–4.35 retain PRANA INTO APANA/OTHERS APANA INTO PRANA/RESTRAIN BOTH MOVEMENTS/BREATH REGULATION, vitalmovementsinritual language not added specific inhalation/exhalation mapping. FOOD DISCIPLINED/LIFE-BREATHS INTO LIFE-BREATHS, ALL catalogue SACRIFICE KNOWERS/IMPURITIES WORN AWAY Meaning versus SINS OR IMPURITIES DESTROYED Explanation, strengthdifference kept. SACRIFICIAL REMAINDER NECTAR→ETERNAL BRAHMAN/NO SACRIFICE NOT EVEN THIS WORLD THEN HOW OTHER/BEST KURUS, literalworldlyANDotherworldly necessity. MANY SACRIFICES SACRED REVELATION Meaning/VEDA Explanation/ALL ARISE ACTION/KNOW→RELEASE. KNOWLEDGE SACRIFICE HIGHER MATERIAL GOODS/SCORCHER/EVERY ACTION WITHOUT EXCEPTION CULMINATES KNOWLEDGE/PARTHA, allqualifiers. PROSTRATION/SEARCHING QUESTIONS/SERVICE toTRUTHSEERS, SUBMISSION AND INQUIRY BOTH REQUIRED, no mere reverent greeting. KNOW→NOT AGAIN SUCH CONFUSION/PANDAVA/ALL BEINGS WITHOUT EXCEPTION IN SELF AND THEN HIM, relationnotcollapsedintooneidentity.",
+        "4.36–4.42 retain EVEN GREATEST WRONGDOER AMONG ALL/RAFT KNOWLEDGE ACROSS ALL WRONGDOING Meaning versus SIN/SINNER Explanation, no sin beyondreach. BLAZING FIRE FUEL ASHES→KNOWLEDGE FIRE ALL ACTIONS ASHES/ARJUNA, bindingEFFICACY destroyed/egoicappropriation relinquished, not physical cessation wrongly inferred. NO WORLD PURIFIER COMPARABLE KNOWLEDGE, PERFECTED YOGA→FINDS WITHIN SELF IN TIME, preparation notinstantallknowledge. TRUST Meaning/FAITH Explanation, DEDICATED AIM/SENSE CONTROL→KNOWLEDGE THEN SOON HIGHEST PEACE, timing bothstepsintact. IGNORANT LACK FAITH FULL DOUBT PERISHES/NEITHER THIS WORLD NOR NEXT NOR HAPPINESS, jointconditions and harshdenialsourceattributed. SELF GOVERNED/ACTIONS RELINQUISHED YOGA/DOUBTS CUT KNOWLEDGE→NO ACTION BONDAGE/DHANANJAYA/ATMAVANT SELF-MASTERY. SWORD KNOWLEDGE CUT HEART DOUBT FROM IGNORANCE/ESTABLISH YOGA AND RISE/BHARATA returnsBATTLEFIELD, no inward-only reframe.",
+        "All3 complete Sources retain DISPLAYED DEVANAGARI/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no imported modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterIV PUBLIC DOMAIN SEQUENCE/TERMINOLOGY comparison, English original Sanskrit-based prose translated German not copied Telang. SHANKARA/RAMANUJA ORIGINAL SANSKRIT4.6 distinguish DIVINE MANIFESTATION from ORDINARY KARMA-CONDITIONED BIRTH while DIFFER preciseNATURE, comparisonoriginalSanskrit not reproduced moderncommentary. All4 URLs/citations/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+      ]
+    },
+    {
       "language": "es",
       "chapter": 1,
       "versePairs": 47,
@@ -10913,20 +11009,14 @@
   ],
   "nextReview": {
     "language": "de",
-    "chapter": 2,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "all72 complete Meaning/Explanation pairs",
-      "all3 complete Sources"
-    ],
+    "chapter": 5,
+    "completedRanges": [],
     "remainingRanges": [
-      "review and apply the 11 proposed correction operations in de-02.json",
-      "commit corrected source first",
-      "verify build, generated assets, scripture/search services, social previews and local HTTP before counting German Chapter 2"
+      "full comparison of metadata, introduction, all29 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
+      "commit corrected source first then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/de-02.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -12558,12 +12648,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 433,
-    "remainingManuscripts": 179,
-    "reviewedVersePairs": 16871,
-    "remainingVersePairs": 6963
+    "reviewedManuscripts": 436,
+    "remainingManuscripts": 176,
+    "reviewedVersePairs": 17028,
+    "remainingVersePairs": 6806
   },
-  "validationStatus": "Thai Chapter18 and German Chapter1 fully compared/corrected; source committed first atff7c8da3df. Passed310 tests, translation checks, full current committed-source production build, all612-manuscript structural audit, all630 Gita payload comparisons and15468 actual searches, including2804 EACH across all18 Thai/Indonesian/Nepali/Japanese/Hebrew chapters and188 full German Chapter1 Meaning/Explanation searches in normal/dev modes. Original701 Sanskrit/IAST unchanged against pre-expansion477f6499ae. All433 reviewed fingerprints match, covering16871/23834 pairs;179 manuscripts and6963 pairs remain across10 unfinished editions. All665 Gita social previews and complete corrected Thai18/German1 local HTTP payloads match.24 of34 Gita editions fully reviewed, including all18 Thai chapters. Next is German Chapter2. Current app includes independent corpus expansion;247 unfinished untracked English drafts remain intact and excluded from committed-source build after an earlier missing-Sources failure. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "German Chapters2–4 fully compared and corrected: metadata, introductions, all157 complete Meaning/Explanation pairs and complete Sources. Their source commit and website checks remain. Semantic review covers436/612 manuscripts and17028/23834 pairs;176 manuscripts and6806 pairs remain across10 unfinished editions. Existing website verification retains433 manuscripts and24 fully reviewed editions, including all18 Thai/Indonesian/Nepali/Japanese/Hebrew chapters and German Chapter1. Next is German Chapter5. English, original Sanskrit, dates, URLs and English-derived hashes unchanged. Unrelated unfinished drafts remain intact and excluded from committed-source production verification after an earlier missing-Sources failure. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -13589,11 +13679,12 @@
       "versePairs": 72,
       "completeProseCompared": true,
       "comparedVersePairs": 72,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/de-02.json",
       "queueFileAvailable": true,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter2."
+      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
+      "verificationPassed": false
     },
     {
       "language": "de",
@@ -13601,11 +13692,25 @@
       "versePairs": 43,
       "completeProseCompared": true,
       "comparedVersePairs": 43,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/de-03.json",
       "queueFileAvailable": true,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter3."
+      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
+      "verificationPassed": false
+    },
+    {
+      "language": "de",
+      "chapter": 4,
+      "versePairs": 42,
+      "completeProseCompared": true,
+      "comparedVersePairs": 42,
+      "queueFile": "docs/gita-fidelity-queues/de-04.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
+      "verificationPassed": false,
+      "nextAction": "Full comparison and corrections complete; commit source first then verify."
     }
   ],
   "hebrewEdition": {

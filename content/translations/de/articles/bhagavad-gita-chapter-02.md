@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Kapitel 2: das Selbst verstehen und handeln lernen'
-excerpt: 'Eine neu verfasste Bedeutungsübersetzung und ausführliche Erklärung im Zusammenhang zu allen 72 Versen des zweiten Kapitels der Gita.'
+excerpt: 'Eine Bedeutungswiedergabe und ausführliche Erklärung im Zusammenhang zu allen 72 Versen des zweiten Kapitels der Gita, aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Krishna tadelt Arjunas Weigerung zu kämpfen und lehrt, dass das Selbst ewig ist, während die Körper vergehen. Dann beruft er sich auf Arjunas Pflicht als Kshatriya und fordert ihn auf, ohne Anhaftung an Gewinn, Verlust, Sieg oder Niederlage zu kämpfen. Das Kapitel erklärt Handeln ohne Verlangen nach seinen Früchten und endet mit den Merkmalen eines Menschen, dessen Weisheit beständig ist.
 
-Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** folgt den Aussagen, Begriffen und der Argumentation des Verses. Namentlich zugeordnete traditionelle Auslegungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
+Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder. Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und der Argumentation des Verses folgt. Namentlich zugeordnete traditionelle Auslegungen werden dort unterschieden, wo sie voneinander abweichen. [1–3]
 
 ## 2.1
 
@@ -53,7 +53,7 @@ Arjuna sagte: Madhusudana, wie kann ich Bhishma und Drona in der Schlacht mit Pf
 
 ### Erklärung
 
-Arjuna fragt, wie er Pfeile auf Bhishma und Drona schießen könne, die er für verehrungswürdig hält. Er spricht Krishna als Madhusudana und Vernichter der Feinde an. Die Frage betrifft den Kampf gegen diese beiden verehrten Männer, die als sein Älterer und sein Lehrer im gegnerischen Heer stehen.
+Arjuna fragt, wie er Pfeile auf Bhishma und Drona schießen könne, die er für verehrungswürdig hält. Er spricht Krishna als Madhusudana und Vernichter der Feinde an. Die Frage betrifft den Kampf gegen diese beiden verehrten Männer, die als sein älterer Verwandter und sein Lehrer im gegnerischen Heer stehen.
 
 ## 2.5
 
@@ -143,7 +143,7 @@ Wie das verkörperte Selbst in diesem Körper Kindheit, Jugend und Alter durchl�
 
 ### Erklärung
 
-Das verkörperte Selbst bleibt durch Kindheit, Jugend und Alter des Körpers hindurch bestehen und geht ebenso in einen anderen Körper über. Krishna stellt die Wiedergeburt neben die Veränderungen des körperlichen Zustands innerhalb eines Lebens. Der unterscheidende Mensch wird durch diese Veränderungen nicht verwirrt, weil das verkörperte Selbst durch sie hindurch fortbesteht.
+Das verkörperte Selbst bleibt durch Kindheit, Jugend und Alter des Körpers hindurch bestehen und geht ebenso in einen anderen Körper über. Krishna stellt die Wiedergeburt neben die Veränderungen des körperlichen Zustands innerhalb eines Lebens. Der einsichtige Mensch wird durch diese Veränderungen nicht verwirrt, weil das verkörperte Selbst durch sie hindurch fortbesteht.
 
 ## 2.14
 
@@ -609,11 +609,11 @@ Der Vers unterscheidet eine Veränderung des äußeren Kontakts von einer Verän
 
 ### Bedeutung
 
-Selbst einem unterscheidenden Menschen, der sich bemüht, Sohn Kuntis, können die ungestümen Sinne den Geist gewaltsam fortreißen.
+Selbst einem einsichtigen Menschen, der sich bemüht, Sohn Kuntis, können die ungestümen Sinne den Geist gewaltsam fortreißen.
 
 ### Erklärung
 
-Krishna warnt, die ungestümen Sinne könnten selbst den Geist eines unterscheidenden Menschen, der sich bemüht, gewaltsam fortreißen. Verständnis und Anstrengung allein bringen die Sinne nicht unter Kontrolle. Die Warnung führt unmittelbar zum Befehl in 2.61, sie zu zügeln und Krishna hingegeben zu bleiben.
+Krishna warnt, die ungestümen Sinne könnten selbst den Geist eines einsichtigen Menschen, der sich bemüht, gewaltsam fortreißen. Verständnis und Anstrengung allein bringen die Sinne nicht unter Kontrolle. Die Warnung führt unmittelbar zum Befehl in 2.61, sie zu zügeln und Krishna hingegeben zu bleiben.
 
 ## 2.61
 
@@ -629,11 +629,11 @@ Der Vers gibt der Zügelung eine positive Ausrichtung: Krishna selbst soll als h
 
 ### Bedeutung
 
-Wenn ein Mensch bei den Gegenständen der Sinne verweilt, entsteht Anhaftung an sie. Aus Anhaftung entsteht Verlangen, und aus Verlangen entsteht Zorn.
+Wenn ein Mensch gedanklich bei den Gegenständen der Sinne verweilt, entsteht Anhaftung an sie. Aus Anhaftung entsteht Verlangen, und aus Verlangen entsteht Zorn.
 
 ### Erklärung
 
-Krishna zeichnet eine Abfolge nach, die mit wiederholter Aufmerksamkeit beginnt. Bei einem Gegenstand zu verweilen macht ihn für die vorgestellte eigene Erfüllung zunehmend wichtig; Anhaftung wird dann zur Forderung, ihn zu erlangen oder zu behalten. Zorn entsteht innerhalb dieser Bewegung, wenn die Forderung auf ein Hindernis trifft. Der Vers beschreibt ein Muster, durch das Aufmerksamkeit zu Bindung werden kann. Er zeigt auch, warum frühere Verse der Sinneszügelung und dem Verständnis schon vor dem Augenblick offenkundigen Handelns einen Platz gegeben haben.
+Krishna zeichnet eine Abfolge nach, die mit wiederholter Aufmerksamkeit beginnt. Gedanklich bei einem Gegenstand zu verweilen macht ihn für die vorgestellte eigene Erfüllung zunehmend wichtig; Anhaftung wird dann zur Forderung, ihn zu erlangen oder zu behalten. Zorn entsteht innerhalb dieser Bewegung, wenn die Forderung auf ein Hindernis trifft. Der Vers beschreibt ein Muster, durch das Aufmerksamkeit zu Bindung werden kann. Er zeigt auch, warum frühere Verse der Sinneszügelung und dem Verständnis schon vor dem Augenblick offenkundigen Handelns einen Platz gegeben haben.
 
 ## 2.63
 
@@ -643,7 +643,7 @@ Aus Zorn entsteht Verwirrung; aus Verwirrung die Verwirrung der Erinnerung; aus 
 
 ### Erklärung
 
-Zorn erzeugt Verblendung; Verblendung stört die Erinnerung; der Verlust der Erinnerung zerstört das Verständnis; und wenn das Verständnis zerstört ist, geht der Mensch zugrunde. Dies vollendet die in 2.62 mit dem Verweilen bei Sinnesgegenständen begonnene Abfolge. Krishna zeichnet nach, wie Anhaftung und Verlangen durch Zorn zur Zerstörung der Fähigkeit führen, die das Verhalten lenkt.
+Zorn erzeugt Verblendung; Verblendung stört die Erinnerung; der Verlust der Erinnerung zerstört das Verständnis; und wenn das Verständnis zerstört ist, geht der Mensch zugrunde. Dies vollendet die in 2.62 mit dem gedanklichen Verweilen bei Sinnesgegenständen begonnene Abfolge. Krishna zeichnet nach, wie Anhaftung und Verlangen durch Zorn zur Zerstörung der Fähigkeit führen, die das Verhalten lenkt.
 
 ## 2.64
 
@@ -737,8 +737,8 @@ Krishna nennt dies den in Brahman gegründeten Zustand. Hat ein Mensch ihn erlan
 
 ## Quellen
 
-1. **Bhagavad Gita, Kapitel 2, Sanskritquelle.** Das angezeigte Devanagari und das daraus erzeugte IAST folgen der klassischen Sanskrittranskription in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Lesesystem verzeichneten örtlichen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare der ursprünglichen Sammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Kapitel 2, Sanskritquelle.** Das angezeigte Devanagari und das daraus erzeugte IAST folgen der klassischen Sanskrittranskription in der Sammlung `gita/gita`, festgelegt auf Revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`, mit den von diesem Lesesystem verzeichneten lokalen Transkriptionskorrekturen. Moderne Übersetzungen und Kommentare der ursprünglichen Sammlung werden nicht übernommen. [Sanskritquelle in der festgelegten Revision](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel II.** Gemeinfreie Vergleichsübersetzung für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind eigenständige, auf dem angezeigten Sanskrit beruhende Texte und keine Wiedergabe von Telangs Übersetzung. [Kapitel II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, Band VIII (1882), Kapitel II.** Gemeinfreie Vergleichsübersetzung für die Abfolge und Terminologie des Kapitels. Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung. [Kapitel II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 
 3. **Shankara und Ramanuja zu Bhagavad Gita 2.12, ursprüngliche Sanskritkommentare.** Ihre unterschiedlichen Lesarten der Mehrzahl im Vers werden in der Erklärung zu 2.12 benannt. Das Forschungsprojekt bietet auch grammatische Informationen, die ausschließlich zur Prüfung bestimmter Sanskritformen herangezogen wurden. [Sanskritkommentare zu 2.12](https://www.bhagavadgita.eu/en/?p=702).

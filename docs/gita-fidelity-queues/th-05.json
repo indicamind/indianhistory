@@ -1,0 +1,103 @@
+{
+  "language": "th",
+  "chapter": 5,
+  "versePairs": 29,
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-05.md",
+  "translationSha256BeforeCorrections": "ff4b1574c8720c7532f5b3529059356cc682f9e43264aa66865c28dee1a98cc2",
+  "reviewedAtSourceCommit": "0162b9a16ad411c8c2c17af500496bb553e70a3a",
+  "completeProseCompared": true,
+  "comparedVersePairs": 29,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all29 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all29 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Proposed corrections restore explicit English-intermediary provenance, no CRAVING rather than no desire at all, opposing PULLS rather than opposed attractions alone, ATTRACTION/AVERSION rather than pleasure/displeasure, unambiguous Sanskrit SELF terminology (all13 อัตตา occurrences denote self, not egoism), SLEEPING rather than potentially merely lying down, RELEASING/TAKING in5.9 Meaning while preserving the separately explicit EXCRETION/GRASPING Explanation, CAUSING ACTION rather than merely inducing another person, mental UNATTACHMENT rather than physical withdrawal and explicit VITAL BREATHS. All corrections remain proposed, unapplied and uncounted.",
+    "5.1–5.7 retain Arjuna’s DECISIVE WHICH BETTER request after Chapter4 KNOWLEDGE BURNS ACT/RISE YOGA, notmerelybothvaluable. BOTH RENUNCIATION/ACTION DISCIPLINE HIGHEST GOOD yet KARMA YOGA SUPERIOR, necessarypreparationconditions retained. CONTINUAL RENOUNCER neitherHATES norCRAVES/OPPOSING PULLS FREE→READILY RELEASED, relinquishment ACTIVE LIFE. IMMATURE two ways ENTIRELY SEPARATE versusWISE NOT, FIRMLY ESTABLISHED EITHER→BOTH FRUITS, actualcarriedthroughpractice notcasualequivalence. KNOWLEDGE/YOGA SAME STATE joinedGOAL, not eraseddifferentpreparation. RENUNCIATION DIFFICULT WITHOUT YOGA/CONTEMPLATIVE JOINED→BRAHMAN SOON. YOGIN INWARDLYPURE/SELF GOVERNED/MASTER SENSES/SELF IS SELF OF ALL BEINGS→UNSTAINED EVEN ACTING, identityclaim andallconditions retained.",
+    "5.8–5.14 retain disciplinedREALITY KNOWER I DO NOTHING AT ALL while SEEING/HEARING/TOUCHING/SMELLING/EATING/WALKING/SLEEPING/BREATHING, all8.5.9 SPEAKING/RELEASING/TAKING/EYE OPEN-CLOSE Meaning, EXCRETION/GRASPING Explanation separatelyasEnglish, SENSES AMONG OBJECTS/self NONDOER duringcontinuedbodilyacts. ACTIONS IN BRAHMAN/noATTACHMENT→NO WRONGDOING STAIN likeLOTUS NOT WET, offeringandPOSSESSIVENESS releasednotphysicalinactivity. BODY/MIND/UNDERSTANDING/SENSES allACT/relinquishattachment/SELF PURIFICATION notprivatefruits. DISCIPLINED FRUIT RELEASE→SETTLED PEACE versusUNDISCIPLINED desireFRUITATTACHMENT→BONDAGE. MENTALLY ALL ACTS RENOUNCE/SELF GOVERNED EMBODIED HAPPILY NINEGATE CITY=2EYES/2EARS/2NOSTRILS/MOUTH/2LOWER OPENINGS, NEITHER ACTS NOR CAUSES ACT. PRABHU LORD/SOVEREIGN createsNEITHER AGENCY NOR WORLD ACTIONS NOR FRUIT CONNECTION, CONDITIONED OWN NATURE OPERATES Meaning andSVABHAVA NATURE Explanation, natureversussovereignself attribution retained.",
+    "5.15–5.21 retain ALLPERVADINGONE NEITHER APPROPRIATES ANYONE SIN NOR GOODACT/MERIT, IGNORANCE COVERS KNOWLEDGE→BEINGS DELUDED. KNOWLEDGE destroysSELF IGNORANCE→SUPREME ILLUMINATED SUN, knowledgeagent not ignorance. UnderstandingTOTHAT/SELF INTHAT/STEADFAST INTHAT/HIGHEST REFUGE THAT→NO RETURN REBIRTH RELEASE/FAULTS CLEANED KNOWLEDGE, ALL4 orientations. EQUAL VISION exactrankedlist LEARNED HUMBLE BRAHMIN/COW/ELEPHANT/DOG/PERSON COOKS DOGS, SHVAPAKA LOW AND IMPURE POSITION inpresupposedSOCIAL HIERARCHY explicit, no softened genericoutsider substitution. EQUALITY minds→CYCLE BECOMING/REBIRTH OVERCOME HERE DURING EMBODIED LIFE, BRAHMAN FAULTLESS SAME→ESTABLISHED BRAHMAN. Neither EXULT PLEASANT NOR SHAKEN UNPLEASANT/UNDERSTANDING CLEAR STEADY, eventscontinue. NO ATTACHMENT EXTERNAL CONTACTS→HAPPINESS SELF/YOGA JOINED BRAHMAN→ENDURING HAPPINESS Meaning versus IMPERISHABLE Explanation, distinction kept; mentaldetachment notmandatoryphysicalwithdrawal.",
+    "5.22–5.29 retain CONTACT-BORN ENJOYMENTS SUFFERING SOURCES BEGIN/END/DISCERNING NO DELIGHT, imperishableBrahman contrast. WITHSTAND DESIRE/ANGER SURGE HERE BEFORE BODY DEATH→YOGIN/HAPPY, presentlife mastery. INWARD HAPPINESS/DELIGHT/LIGHT, ESTABLISHED BRAHMAN Meaning versus BECOMING BRAHMAN Explanation→BRAHMAN LIBERATION, distinctwording preserved. SEERS FAULTS DIMINISHED not necessarily fullygone/DOUBTS CUT/SELVES GOVERNED/DELIGHT ALL-BEING WELFARE→BRAHMAN LIBERATION, ethicalactionandLOKASAMGRAHA link. STRIVING RENUNCIANTS NO DESIRE/ANGER/MIND GOVERNED/KNOWSELF→LIBERATION NEAR EVERYSIDE. EXTERNAL CONTACTS OUTSIDE/GAZE BETWEEN EYEBROWS/PRANA APANA BOTH BALANCED WITHIN NOSTRILS, bodilyinstructionallretained.5.28 completes5.27: SENSES/MIND/UNDERSTANDING GOVERN/INTENT LIBERATION/NO DESIRE FEAR ANGER→ALWAYSFREE, allconditions.5.29 KNOW KRISHNA PERSONALLY RECIPIENT AND ENJOYER SACRIFICES AND AUSTERITIES/GREAT LORD ALLWORLDS/FRIEND ALLBEINGS→PEACE, worshipcosmicsovereigntycareno depersonalisation, preparesNEXT chapterdevotionalmeditation.",
+    "Both complete Sources retain DISPLAYED DEVANAGARI anditsGENERATED IAST/classical gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/noimport modernupstreamtranslationscommentary/Unlicense. Telang1882 SacredBooksEastVIII ChapterV PUBLICDOMAIN sequence/terminologycomparison, originalwriting basedDISPLAYEDSANSKRIT notTelangreproduction, proposedclarification originalEnglish translatedThai. All3 URLs/citations/metadataidentifiers/English-derived sourceHash/textSourceHash unchanged. English/originalSanskrit unchanged; manuscript unchanged and uncounted pending correction/commit/verification."
+  ],
+  "corrections": [
+    {
+      "before": "คำแปลความหมายและคำอธิบายตามบริบทที่เขียนขึ้นใหม่สำหรับทั้ง 29 โศลก ว่าด้วยการสละละวาง การมองอย่างเสมอภาค และอิสรภาพภายใน",
+      "after": "ความหมายและคำอธิบายตามบริบทสำหรับทั้ง 29 โศลก ว่าด้วยการสละละวาง การมองอย่างเสมอภาค และอิสรภาพภายใน แปลจากงานเขียนต้นฉบับภาษาอังกฤษ",
+      "occurrences": 1
+    },
+    {
+      "before": "**ความหมาย** แต่ละส่วนถ่ายทอดต้นฉบับสันสกฤตเป็นภาษาไทย",
+      "after": "**ความหมาย** แต่ละส่วนถ่ายทอดคำแปลภาษาอังกฤษของต้นฉบับสันสกฤตเป็นภาษาไทย",
+      "occurrences": 1
+    },
+    {
+      "before": "**คำอธิบาย** แต่ละส่วนดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "after": "**คำอธิบาย** แต่ละส่วนเป็นคำแปลภาษาไทยของคำอธิบายภาษาอังกฤษ ซึ่งดำเนินตามข้อความ ศัพท์ และเหตุผลของโศลกนั้น",
+      "occurrences": 1
+    },
+    {
+      "before": "ความหมายและคำอธิบายข้างต้นเป็นงานเขียนขึ้นใหม่โดยอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "after": "ความหมายและคำอธิบายข้างต้นแปลเป็นภาษาไทยจากงานเขียนต้นฉบับภาษาอังกฤษซึ่งอิงจากต้นฉบับสันสกฤตที่แสดง มิใช่การทำซ้ำคำแปลของเตลัง",
+      "occurrences": 1
+    },
+    {
+      "before": "ผู้ที่ไม่เกลียดชังและไม่ปรารถนา",
+      "after": "ผู้ที่ไม่เกลียดชังและไม่โหยหา",
+      "occurrences": 1
+    },
+    {
+      "before": "แรงดึงดูดอันตรงข้าม",
+      "after": "แรงดึงที่ตรงข้ามกัน",
+      "occurrences": 2
+    },
+    {
+      "before": "ต่อความพอใจและความไม่พอใจ",
+      "after": "ต่อความชอบและความชัง",
+      "occurrences": 1
+    },
+    {
+      "before": "อัตตา",
+      "after": "อาตมัน",
+      "occurrences": 13
+    },
+    {
+      "before": "กิน เดิน นอน และหายใจ",
+      "after": "กิน เดิน หลับ และหายใจ",
+      "occurrences": 1
+    },
+    {
+      "before": "การกิน การเดิน การนอน และการหายใจ",
+      "after": "การกิน การเดิน การหลับ และการหายใจ",
+      "occurrences": 1
+    },
+    {
+      "before": "แม้ในขณะพูด ขับถ่าย หยิบจับ และลืมตาหลับตา",
+      "after": "แม้ในขณะพูด ปล่อย หยิบเอา และลืมตาหลับตา",
+      "occurrences": 1
+    },
+    {
+      "before": "ไม่ชักนำให้กระทำ",
+      "after": "ไม่ทำให้เกิดการกระทำ",
+      "occurrences": 2
+    },
+    {
+      "before": "บุคคลผู้ปลีกตัวจากสัมผัสภายนอก",
+      "after": "บุคคลผู้ไม่ยึดติดกับสัมผัสภายนอก",
+      "occurrences": 1
+    },
+    {
+      "before": "อันเป็นการเคลื่อนไหวแห่งปราณภายในรูจมูก",
+      "after": "อันเป็นการเคลื่อนไหวแห่งลมปราณภายในรูจมูก",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Chapter5."
+}

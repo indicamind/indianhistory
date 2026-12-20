@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly uses English and remains unchanged. In12.4 ALONE qualifies KRISHNA as DESTINATION, not the unmanifest worshippers as solepeople; in12.14 DISCIPLINED IN YOGA rather than merely practised; in12.16 FREE FROM DISTRESS rather than only unshaken. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly uses English and remains unchanged. In12.4 ALONE qualifies KRISHNA as DESTINATION, not the unmanifest worshippers as solepeople; in12.14 DISCIPLINED IN YOGA rather than merely practised; in12.16 FREE FROM DISTRESS rather than only unshaken. Corrections applied; source committed and current website verification passed.",
     "Metadata/introduction retain all20/DEVOTION/DIFFERENT PRACTICE CAPACITIES/DEVOTED CONDUCT, Arjuna COMPARISON KRISHNA DEVOTEES versus IMPERISHABLE UNMANIFEST WORSHIPPERS MOST ACCOMPLISHED YOGA, KRISHNA judgement/greaterdifficultyUNMANIFEST, SUCCESSIVE concentration/repeatedpractice/dedicatedaction/fruitrelinquishment, then DEARDEVOTEES QUALITIES. No flattening ranking or collapsingdifferenttraditionalinterpretations.",
     "12.1–12.5 retain CONSTANT JOIN HIM WORSHIP versus IMPERISHABLE UNMANIFEST REALITY, question followsCh11command, differentobjectidentitiesnot assumedidentical. HIS JUDGEMENT MIND HIM/CONTINUALAPPLICATION/HIGHEST TRUST Meaning versus FAITH Explanation/MOST FULLY JOINED, definitefirstplace. UNMANIFEST EIGHT attributes IMPERISHABLE INDESCRIBABLE UNMANIFEST ALLPERVADING INCONCEIVABLE UNCHANGING UNMOVING CONSTANT, SHANKARA UNMANIFEST BRAHMAN versus RAMANUJA SELF DISTINCT MATTER, explicit[3]. Continuation RESTRAIN ALLSENSES/EVEN UNDERSTANDING EVERYWHERE/DELIGHT ALLBEINGS WELFARE→THEY TOO REACH HIM ALONE, ALONE destinationnotrestrictiononpeople. GREATER DIFFICULTY MINDS ATTACHED UNMANIFEST/BODIED PEOPLE DIFFICULT GOAL, hardshipstatedtwice and comparison12.2 retained.",
     "12.6–12.12 retain RELINQUISH ALL ACTIONS INTO HIM/HIM HIGHEST AIM/MEDITATE HIM/WORSHIP UNDIVIDED YOGA ANANYA NOOTHER AIM→MINDS HIM/HE SOON DELIVER OCEAN MORTAL DEATHBOUND EXISTENCE/PARTHA, literalcyclebirthdeath. PLACE MIND HIM ALONE/UNDERSTANDING HIM→THEREAFTER DWELL HIM ALONE NO DOUBT. IF CANNOT STEADY ATTENTION/DHANANJAYA→ABHYASA REPEATED PRACTICE; IF EVEN THAT UNABLE→WORK HIM HIGHEST CONCERN/ACTION HIMSAKE→FULFILMENT; IF EVEN THIS UNABLE→REFUGE HIS YOGA/SELF GOVERN/ALL ACTION FRUITS ABANDON, alternatives conditionedoncapacitynotdiscardinginstructions. KNOWLEDGE ABOVE PRACTICE/MEDITATION ABOVE KNOWLEDGE/FRUITRELINQUISH ABOVE MEDITATION/PEACE IMMEDIATE AFTER RELINQUISH. SHANKARA PRAISE FRUITRENUNCIATION FOR PERSON UNABLE PRIOR DISCIPLINES versus RAMANUJA DETACHED ACTION PREPARES NOTYETMASTERED KNOWLEDGE+MEDITATION, actualRANKING AND differingsequenceexplanations BOTH KEPT[3].",
@@ -65,8 +65,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "30f6e246c4d2b7b9e84305ae71ccff4fac2953cb01eef890ee8a79e1c3f5e0c1",
-  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2"
+  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2",
+  "verifiedSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
+  "commentarySourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8"
 }

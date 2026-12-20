@@ -1,0 +1,75 @@
+{
+  "language": "de",
+  "chapter": 16,
+  "versePairs": 24,
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-16.md",
+  "translationSha256BeforeCorrections": "8e1e4936b0fb346df03d1dc1cbdafabfcbc928e5e7b9ee3238983d77b58eba3a",
+  "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
+  "completeProseCompared": true,
+  "comparedVersePairs": 24,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all24 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all24 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve RELINQUISHMENT rather than conflate with renunciation, grammatical self-exaltation through arrogance rather than abstract qualities exalting themselves, and IMPURE COMMITMENTS rather than narrow all commitments to solemn vows. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain DIVINE versus ASURIC QUALITIES/LIBERATION versus BONDAGE, BELIEFS DESIRES ACTIONS/HELL FALL/REPEATED ASURIC WOMBS, DESIRE ANGER GREED HELLGATES/SCRIPTURAL AUTHORITY OUGHT AND OUGHTNOT. Actualpunishment/hell/rebirth retained asKrishna claims, notsoftenedpsychologicalmetaphor or modernqualification.",
+    "16.1–16.3 retain FULL divine list: FEARLESSNESS/INNER DISPOSITION PURITY/KNOWLEDGE YOGA STEADFASTNESS/GIVING/RESTRAINT/SACRIFICE/SACRED STUDY/AUSTERITY/STRAIGHTFORWARDNESS; NONINJURY/TRUTH/NO ANGER/RELINQUISHMENT/PEACE/NO MALICIOUS FAULTFINDING/COMPASSION/NO GREED/GENTLENESS/SHAME/NO RESTLESS FRIVOLITY, SHAME restrainsDISHONOURABLE conduct. VIGOUR/FORGIVENESS/RESOLVE/PURITY/NO HOSTILITY/NO EXCESSIVE SELFIMPORTANCE Meaning versus EXCESSIVE PRIDE Explanation/BHARATA, BORN WITH DIVINE ENDOWMENT/DAIVISAMPAD collection leadsliberation.",
+    "16.4–16.7 retain PRETENCE ARROGANCE SELFCONCEIT ANGER HARSHNESS IGNORANCE/ASURIC BIRTH/PARTHA, PRETENCE FALSE DISPLAY VIRTUE OR RELIGIOUS RANK, prideexaltspersonnotitself. DIVINE LIBERATES/ASURIC HELD TO BOND Meaning versus LEADS BOND Explanation/DO NOT GRIEVE ARJUNA DIVINEBORN/PANDAVA. TWO CREATEDBEING KINDS WORLD DIVINE-ASURIC/devas-asuras basis/PARTHA, notmerelytwointerchangeablestates. ASURIC NO PRAVRITTI NIVRITTI OUGHT UNDERTAKE AVOID/NO PURITY PROPERCONDUCT TRUTH, sourcecondemnation notexcused, finalscriptureauthorityprefigured.",
+    "16.8–16.12 retain ASURIC SAY WORLD NO TRUTH FOUNDATION LORD/SEXUAL UNION MALE FEMALE/DESIRE ONLYCAUSE, attributedASURICOUTLOOK notsiteassertion. HOLDVIEW SELVES LOST SMALL UNDERSTANDING/FIERCE HARMFUL DEEDS/WORLD ENEMIES DESTROY WORLD, directbeliefconductconnection asKrishna asserts. INSATIABLE DESIRE/PRETENCE PRIDE INTOXICATION/DELUDED FALSE CONVICTIONS/IMPURE COMMITMENTS, beliefsobservancesappetites joinedwithoutnewvowlimitation. IMMEASURABLE ANXIETY UNTIL DEATH/ENJOY DESIRES HIGHEST END/BELIEVE THIS ALL. HUNDREDS EXPECTATION CORDS/DESIRE ANGER/UNJUST WEALTH ACCUMULATION FOR DESIREENJOYMENT, wrongfulMEANS explicitlyretainednotonlymotive.",
+    "16.13–16.18 retain FIRSTPERSON quotedBOASTS TODAY ACQUIRED/FUTUREWISH/MINEWEALTH MORECOMING, KILLED ENEMY WILL KILL OTHERS/LORD ENJOYER SUCCESSFUL POWERFUL HAPPY, literalviolence andselflordship. WEALTHY WELLBORN WHOEQUAL/SACRIFICE GIVE REJOICE→IGNORANCE DELUDED, nobleBIRTH/religiousdisplaystatus notsanitised. MANY THOUGHTS/DELUSION NET/DESIREENJOYMENT ATTACHED→IMPURE HELL actualfall. SELFGLORIFYING RIGID/WEALTH HONOUR INTOXICATED/SACRIFICE NAMEONLY/PRETENCE/NO PROPER OBSERVANCES, religiouspretence contrastedprescription. EGOISM FORCE ARROGANCE DESIRE ANGER/RESENTFUL HATE KRISHNA OWN AND OTHERBODIES, indwellingLordhostility/RESENTMENT CRUELTY groundsPUNISHMENT REPEATEDBIRTH.",
+    "16.19–16.24 retain HE PERSONALLY CONTINUALLY CASTS HATEFUL CRUEL INAUSPICIOUS LOWEST HUMANBEINGS INTO ASURIC WOMBS WITHIN SAMSARA, source explicitlydivinepunishmentnotautomaticneutralmechanism. ASURIC BIRTHS DELUDED BIRTHAFTERBIRTH/FAIL ATTAIN HIM/KUNTI son/EVENLOWER CONDITION, repeatedpunishmentdoesnotcuredelusion. THREE HELLGATES DESTROYSELF DESIRE ANGER GREED→ABANDON ALLTHREE, no disclaimeror modernreinterpretation. FREE THREE DARKNESSGATES/KUNTI son/SELF GOOD ACTION→HIGHEST GOAL. SETASIDE SCRIPTURE FOLLOW DESIRE→NEITHER PERFECTION NOR HAPPINESS NOR HIGHEST GOAL, ALLTHREE denied. THEREFORE SCRIPTURE AUTHORITY DETERMINE OUGHT/OUGHTNOT/KNOW SCRIPTURETAUGHT ACTION/ACT HERE, actualnormativeauthority retained; nextCh17faithfulworshipwithoutscripturequestion.",
+    "All2 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXVI PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. All3 URLs including approved source spelling chaper-xvi, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eine eigenständige Bedeutungswiedergabe und kontextuelle Erklärung jedes\n  Verses über Charakter, Begierde, zerstörerisches Verhalten und Unterscheidung.",
+      "after": "  Bedeutung und kontextuelle Erklärung jedes Verses über Charakter, Begierde,\n  zerstörerisches Verhalten und Unterscheidung, aus den eigens verfassten\n  englischen Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder.",
+      "after": "Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "Entsagung",
+      "after": "Loslassen",
+      "occurrences": 2
+    },
+    {
+      "before": "Arroganz und Dünkel erheben sich selbst.",
+      "after": "durch Arroganz und Dünkel erhöht man sich selbst.",
+      "occurrences": 1
+    },
+    {
+      "before": "unreinen Gelübden",
+      "after": "unreinen Selbstverpflichtungen",
+      "occurrences": 1
+    },
+    {
+      "before": "unreine Gelübde",
+      "after": "unreine Selbstverpflichtungen",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter16."
+}

@@ -1,0 +1,76 @@
+{
+  "language": "de",
+  "chapter": 13,
+  "versePairs": 35,
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-13.md",
+  "translationSha256BeforeCorrections": "0521ad9b7402cc2841f74b9b3fa6aae66f541028261cb084eabcc19749ef7605",
+  "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
+  "completeProseCompared": true,
+  "comparedVersePairs": 35,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "complete verse-numbering note",
+    "all35 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, complete numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning method already explicitly names English and is retained. Preserve SOCIAL gatherings, grammatical encounter with reality, GOOD AND EVIL wombs in Explanation distinct from favourable/unfavourable Meaning, and complete negation of BOTH acting AND staining in13.32 rather than broken weder-noch grammar. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain BODY FIELD/CONSTITUENTS/KNOWLEDGE QUALITIES/BRAHMAN/NATURE/EXPERIENCER/LIBERATION, NATURE ACTS versus SELF NEITHER ACTS NOR STAINED. Full numbering note retains ARJUNA QUESTION13.1/35 VERSES/KRISHNA REPLY13.2 HERE, othereditions OMIT OR UNNUMBER QUESTION/START REPLY13.1/ALL LATER REFERENCES ONE LOWER, allcurrent35 identifiersunchanged.",
+    "13.1–13.7 retain THREE PAIRS NATURE SPIRIT/FIELD KNOWER/KNOWLEDGE KNOWABLE/KESHAVA, no assumedidentity. BODY FIELD/KUNTI son/CONSCIOUS SELF KNOWER, sensations/actions/changesKNOWN. KRISHNA ALSO KNOWER EVERYFIELD/BHARATA/KNOW FIELD+KNOWER TRUEKNOWLEDGE, SHANKARA ONESELF APPARENT MANY THROUGH BODY LIMITS versus RAMANUJA DISTINCT INDIVIDUAL SELVES AND LORD KNOWS GOVERNS ALL[3]. BRIEF fieldnature/modifications/origins/knoweridentitypowers. SAGES VARIOUS HYMNS/REASONED BRAHMAN STATEMENTS, BRAHMA-SUTRA-PADA formulations MAY BE BRAHMA SUTRAS furtherinterpretivequestionnotdefinitecitation. FIVE GREAT ELEMENTS/EGO/UNDERSTANDING/UNMANIFEST/TEN SENSES FIVEPERCEPTION+FIVEACTION/ONE MIND/FIVE OBJECTS, ALL FIELD NOT KNOWER. DESIRE AVERSION PLEASURE PAIN/BODILY AGGREGATE/AWARENESS WITHIN/SUSTAINING RESOLVE, consciousness functioning herefield distinguishedfromknower.",
+    "13.8–13.12 retain HUMILITY/NOPRETENCE/NONINJURY/PATIENCE/STRAIGHTFORWARDNESS/TEACHER SERVICE/PURITY/STEADINESS/SELFRESTRAINT, ethicaldisciplines requiredknowledge. DISPASSION SENSEOBJECTS/NO EGOISM/REPEATED BIRTH DEATH OLDAGE ILLNESS SUFFERING LIMITATION, mortalvulnerability notneutralised. NONATTACHMENT/NO POSSESSIVE CHILD SPOUSE HOME CLING/EVEN DESIRED UNDESIRED EVENTS, literal domesticattachmentsrenounced. UNSWERVING HIM DEVOTION UNDIVIDED YOGA/SECLUDED PLACE LIKING/LITTLE DELIGHT CROWDED SOCIAL GATHERINGS, devotionandactualsolitude. CONSTANCY SELFKNOWLEDGE/PURPOSE REALITYKNOWLEDGE INSIGHT/ENTIRE13.8LIST CALLED KNOWLEDGE/OTHERWISE IGNORANCE, preparesandmaintainsrealisationliberation.",
+    "13.13–13.19 retain KNOWABLE→IMMORTALITY/BEGINNINGLESS SUPREME BRAHMAN/NEITHER SAT ASAT, ordinarychangingobject categoriesnotdefineit. ANADIMAT PARAM differentGRAMMATICAL READINGS SUPREME or RELATION KRISHNA uncertainty intact. HANDS FEET EYES HEADS MOUTHS EARS EVERYWHERE/WHOLEWORLD ENCOMPASS, NO SINGLE BODY LIMIT. THROUGH EVERY SENSEFUNCTION YET NO SENSES/UNATTACHED SUSTAINS ALL/QUALITYFREE YET EXPERIENCE QUALITIES, allpairedclaims notharmonisedaway. OUTSIDE INSIDE ALLBEINGS/MOVING UNMOVING/SUBTLE DIFFICULT KNOW/FAR+NEAR, ordinaryperceptioninsufficient. UNDIVIDED AS THOUGH DIVIDED/BEINGS SUSTAIN ABSORB SOURCE, maintenance destruction renewal sameReality. LIGHT EVEN LIGHTS/BEYOND DARK/KNOWLEDGE KNOWN KNOWLEDGE-REACHED/ALLHEARTS, epistemictripleunion. FIELD+KNOWLEDGE+KNOWABLE BRIEF/HIS DEVOTEE UNDERSTANDS→FIT HISSTATE, devotionalcondition retained.",
+    "13.20–13.26 retain BOTH PRAKRITI/PURUSHA BEGINNINGLESS, CHANGES GUNAS FROM NATURE, SPIRIT CONSCIOUS EXPERIENCER DISTINCT. NATURE CAUSE EFFECTS+INSTRUMENTS versus SPIRIT CAUSE PLEASURE PAIN EXPERIENCE, bodyfaculties/conditionsversusconsciousknower. SPIRIT IN NATURE EXPERIENCES NATUREGUNAS/ATTACHMENT→FAVOURABLE UNFAVOURABLE WOMBS Meaning/GOOD EVIL WOMBS Explanation, realrebirth andmorallyrankedconditionsourceclaim notsanitised. SUPREME SPIRIT BODY SIXTITLES WITNESS/PERMITTER/SUSTAINER/EXPERIENCER/GREAT LORD/SUPREMESELF; SHANKARA SUPREMESELF versus RAMANUJA INDIVIDUALSELF SUPERIOR GOVERNS BODY SENSES MIND, differWHOMtitlesname[3]. KNOW SPIRIT+NATURE+GUNAS→NO REBIRTH HOWEVER LIVING, statedSUFFICIENCY notadditionalconditions. MEDITATION BY SELF WITHINSELF/SANKHYA DISCRIMINATING SELF-NATURE/YOGA ACTION, THREE MEANS. OTHERS NOTKNOW THOSEWAYS HEAR OTHERS WORSHIP/DEVOTED HEARD→THEY TOO BEYOND DEATH, listeningalongsideearliermeans.",
+    "13.27–13.35 retain ALL MOVING UNMOVING BEINGS FROM FIELD KNOWER CONJUNCTION/BEST BHARATAS, stationarylifealsoincluded. TRUE SEE SUPREME LORD EQUAL ALL/UNDYING IN DYING, divinepresencebeyondbodilydifferences. SEE LORD EQUALLY EVERYWHERE→NO SELF INJURY THROUGH SELF→HIGHEST GOAL, ignorancebodyidentification mechanism. ALLACTION NATURE ALONE/SELF NONAGENT→TRUESEEING, BODY SENSE MENTAL PROCESSES NOT SELF ACTION. SEPARATE BEINGS REST ONE/EXPAND FROM THAT ALONE→BRAHMAN, diversityandoneground both. SELF BEGINNINGLESS NOQUALITIES/IMPERISHABLE/SUPREME/PRESENT BODY YET NEITHER ACT NOR STAIN/KUNTI son, bothnegations fullandgrammatical. SPACE EVERYWHERE UNSTAINED SUBTLETY→SELF THROUGHOUT BODY UNSTAINED, presencecompatiblewithfreedomfrombodyconsequences. ONE SUN WORLD→ONE KNOWER WHOLEFIELD/BHARATA, illuminator versus illuminateddistinction. KNOWLEDGEEYE FIELD KNOWER DIFFERENCE AND RELEASE NATURE BEINGS→SUPREME, liberationfromconjunction attachmentrebirth.",
+    "All3 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXIII PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. SHANKARA AND RAMANUJA originalSanskrit FIELD KNOWER differing INDIVIDUAL/LORD relation, THIS READER RETAINS QUESTION13.1 while linkedPROJECT NUMBERS KRISHNA REPLY13.1 ONE LOWER. All4 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eine eigenständig verfasste Wiedergabe der Bedeutung und eine Erklärung im Kontext\n  zu jedem Vers über Verkörperung, Erkenntnis, Natur und den Erkennenden.",
+      "after": "  Bedeutung und Erklärung im Kontext zu jedem Vers über Verkörperung, Erkenntnis,\n  Natur und den Erkennenden, aus den eigens verfassten englischen Originaltexten\n  ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "geringe Freude an dicht gedrängten Versammlungen",
+      "after": "geringe Freude an dicht gedrängten geselligen Zusammenkünften",
+      "occurrences": 1
+    },
+    {
+      "before": "von den körperlichen Organen und Eigenschaften, durch die sie begegnet",
+      "after": "von den körperlichen Organen und Eigenschaften, durch die man ihr begegnet",
+      "occurrences": 1
+    },
+    {
+      "before": "Geburt in guten und schlechten Mutterschößen",
+      "after": "Geburt in guten und bösen Mutterschößen",
+      "occurrences": 1
+    },
+    {
+      "before": "Weil es anfangslos und ohne die Eigenschaften ist, handelt dieses unvergängliche höchste Selbst, obwohl im Körper gegenwärtig, weder noch wird es befleckt, Sohn Kuntis.",
+      "after": "Weil es anfangslos und ohne die Eigenschaften ist, handelt dieses unvergängliche höchste Selbst nicht und wird auch nicht befleckt, obwohl es im Körper gegenwärtig ist, Sohn Kuntis.",
+      "occurrences": 1
+    },
+    {
+      "before": "Obwohl in einem Körper gegenwärtig, handelt es weder noch nimmt es den Makel der Handlung an.",
+      "after": "Obwohl es in einem Körper gegenwärtig ist, handelt es nicht und nimmt auch nicht den Makel der Handlung an.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter13."
+}

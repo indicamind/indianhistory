@@ -1,0 +1,69 @@
+{
+  "language": "de",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "aabcf6a446561f2ab25da041c042d39eb99b1667b1b974caaa159fb2543ade8f",
+  "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Preserve ENDURING WORLDLY TREE rather than imperishable tree, roots CUT rather than felled, and BECOMING SOMA rather than static as-Soma in Meaning. The imperishable destination remains explicitly different from the worldly tree that can be severed. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain INVERTED ASHVATTHA WORLDLYEXISTENCE/COMMAND CUT WEAPON NONATTACHMENT, LIVINGSELF HISRELATION/MOVEMENT BETWEEN BODIES, HIS PRESENCE SUN EARTH FOOD MEMORY, PERISHABLE/IMPERISHABLE/SUPREME PERSON finaldistinction. No materialtreecutting instruction substitutedforseveringattachment or reinterpreted rebirthasmetaphor.",
+    "15.1–15.6 retain ENDURING ASHVATTHA ROOTS ABOVE BRANCHES BELOW/VEDIC HYMNS LEAVES/KNOW TREE KNOW VEDAS, source-root supportsworldactionteaching. BRANCHES ABOVE BELOW GUNA-NOURISHED/SENSEOBJECT NEW SHOOTS/FURTHER ROOTS HUMANWORLD BELOW ACTION BIND, nourishedtransmigration. FORM NOT GRASPED HERE/END BEGIN FIRMFOUNDATION unknown/YET DEEP ROOT TREE CUT STRONG NONATTACHMENT WEAPON, then SEEK STATE NO RETURN/REFUGE PRIMALPERSON ANCIENT MOVEMENT SOURCE, actualcut ofattachment notdenialtreeexistence. NO PRIDE DELUSION/ATTACHMENT FAULT CONQUERED/CONSTANT SELF/DESIRES TURNED/PLEASURE PAIN OPPOSITES FREE→UNDELUDED IMPERISHABLE STATE. SUN MOON FIRE NOT LIGHT IT/HIS SUPREME ABODE/REACHED NO RETURN, unlikeordinaryworldlylightslaterattributedHim.",
+    "15.7–15.11 retain ETERNAL PORTION HIM BECOMES LIVINGSELF IN BEINGSWORLD/DRAWS NATURAL SENSES MIND SIXTH, AMSHA relationquestion. SHANKARA APPARENT DIVISION THROUGH LIMITING CONDITIONS/SUPREMESELF PARTLESS versus RAMANUJA REAL DEPENDENT CONSTITUENT OF LORD REALITY, both[3] notflattened. BODYLORD ACQUIRES/LEAVES BODY CARRIES THESE WIND SCENTS SOURCES SIMILE, SAMESELF deathrebirthcontinuity retained. FIVE hearing/sight/touch/taste/smell AND MIND→OBJECT EXPERIENCE, selfexperiencerinstrumentsfromnature. DELUDED NOT PERCEIVE DEPART REMAIN EXPERIENCE GUNA ASSOCIATION/KNOWLEDGEEYE DOES, no gratuitousvisionclaim. STRIVING YOGINS SELF WITHIN versus UNPREPARED SELVES DEFICIENT UNDERSTANDING NOT SEE EVEN STRIVE, effortnecessarywithpreparationnotautomatic.",
+    "15.12–15.15 retain SUN RADIANCE WORLDLIGHT/MOON/FIRE ALL HIS, begins sustainingpowersseries. ENTER EARTH/POWER SUSTAIN BEINGS/BECOME SOMA NOURISHING SAP/ALL PLANTS NOURISH, SOMA HERE MOON qualifier and[5], earthsupport/vegetationdivineact. BECOME UNIVERSAL FIRE LIVINGBODIES/PRANA APANA VITALBREATHS/DIGEST FOUR FOODTYPES, Explanation DIGESTIVE FIRE and FOUR CONSUMPTION MODES SUCH AS CHEW DRINK LICK SUCK/traditionalcategoryvariation notunqualifiedmodernnutritionclaim[5]. ALLHEARTS SEATED/MEMORY KNOWLEDGE THEIR LOSS FROM HIM/HE ALONE ALLVEDAS KNOWABLE/VEDANTA MAKER/VEDAS KNOWER, forgettingalsoHim notomitted.",
+    "15.16–15.20 retain TWO WORLD PERSONS PERISHABLE ALLBEINGS versus IMPERISHABLE UNCHANGING, PRECISE IDENTIFICATION DEBATED. SHANKARA SECOND UNMANIFEST CAUSAL POWER versus RAMANUJA BOUND AND LIBERATED SELVES versus OTHERS CHANGING BODIES ENDURING EXPERIENCER, THREE alternatives[4] retained. ANOTHER SUPREME PERSON/SUPREMESELF/IMPERISHABLE LORD ENTERS SUSTAINS THREEWORLDS, DISTINCT BOTH precedingcategories. HE TRANSCENDS PERISHABLE AND HIGHER EVEN IMPERISHABLE→WORLD AND VEDA CELEBRATE PURUSHOTTAMA, notmerelyoneoftwo. UNDELUDED KNOW HIM SUPREME→KNOW WHOLE/WHOLEBEING WORSHIP/BHARATA, knowledgecompletedevotion. MOST SECRET TEACHING/SINLESSONE/UNDERSTAND TRULYWISE/ACCOMPLISHED WHAT TO ACCOMPLISH/BHARATA, recap treesevering/selfrelation/supremacy includesallnotonlytreeimage.",
+    "All5 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXV PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. SHANKARA/RAMANUJA15.7 AMSHA SELF DIVINE relationdifferent; traditional15.16 KSHARA/AKSHARA identificationsdiffer; traditional15.13–14 SOMA MOON/FOUR FOODS MODES OF CONSUMPTION WITH CATEGORY VARIATION. All6 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eine eigenständige Bedeutungswiedergabe und kontextuelle Erklärung jedes\n  Verses über den Baum des weltlichen Daseins, das lebende Selbst und die\n  höchste Person.",
+      "after": "  Bedeutung und kontextuelle Erklärung jedes Verses über den Baum des weltlichen\n  Daseins, das lebende Selbst und die höchste Person, aus den eigens verfassten\n  englischen Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder.",
+      "after": "Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "einem unvergänglichen Ashvattha-Baum",
+      "after": "einem fortbestehenden Ashvattha-Baum",
+      "occurrences": 1
+    },
+    {
+      "before": "seine tief verankerten Wurzeln mit der starken Waffe der Nichtanhaftung gefällt werden",
+      "after": "seine tief verankerten Wurzeln mit der starken Waffe der Nichtanhaftung durchtrennt werden",
+      "occurrences": 1
+    },
+    {
+      "before": "als Soma, voll nährender Säfte, nähre ich alle Pflanzen",
+      "after": "indem ich zu Soma werde, voll nährender Säfte, nähre ich alle Pflanzen",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter15."
+}

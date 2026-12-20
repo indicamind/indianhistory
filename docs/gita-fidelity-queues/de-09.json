@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Sources2–3. In9.5 UNESTABLISHED IN BEINGS is spatial/ontological, not UNJUSTIFIED; in9.25 clarify attainment OF KRISHNA; in9.26 ASHNAMI EAT/PARTAKE not merely enjoyment. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata, introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation method and Sources2–3. In9.5 UNESTABLISHED IN BEINGS is spatial/ontological, not UNJUSTIFIED; in9.25 clarify attainment OF KRISHNA; in9.26 ASHNAMI EAT/PARTAKE not merely enjoyment. Corrections applied; source committed and current website verification passed.",
     "Metadata/introduction retain all34, divinepresence/offering/refuge/reachdevotion, ROYAL KNOWLEDGE AND ROYAL SECRET, relationWORLD/CREATION/SACRIFICE/GODS, differing WORSHIP DESTINATIONS, REFUGE HIM→HIM ATTAIN, ARJUNA COMMAND MIND/DEVOTION/WORSHIP/REVERENCE HIM. No generic religious inclusivity replacing Krishna-specific commands.",
     "9.1–9.6 retain ARJUNA FREE RESENTFUL FAULTFINDING ANASUYU/MOST SECRET KNOWLEDGE+REALISED UNDERSTANDING→RELEASE HARM/ASHUBHA EVIL, then SUPREMACY/PURITY/IMPERISHABLE. ROYAL preeminence/HIGHEST PURIFIER/DIRECT REALISABLE/DHARMA/VERY EASY PRACTISE/IMPERISHABLE, simpledailyofferings anticipateenduringKrishnarelation. NO FAITH DHARMA→NOT HIM→RETURN BIRTH DEATH SAMSARA/FOE SCORCHER, clearfaithcondition retained. WHOLEWORLD PERVADED UNMANIFEST FORM/ALLBEINGS IN HIM/NOT HIM IN THEM, AVYAKTA MURTI form+unmanifest/asymmetricdependence. NEXT VERSE YET BEINGS NOT IN HIM, explicitpaireddeclarations rather than editorialharmonisation, SOVEREIGN YOGA/SELF SUSTAINS+PRODUCES BEINGS WITHOUT RESIDING IN THEM, not assertion HisSelfunjustified. GREAT WIND EVERYWHERE ALWAYS SPACE→ALLBEINGS HIM, changingmotion withinSUSTAINER.",
     "9.7–9.12 retain KALPA END ALLBEINGS HISNATURE/KUNTI son/KALPA BEGIN HE SENDS AGAIN, cosmiccyclesCh8 and dissolutionwithinsovereignty. COMMAND HIS OWN PRAKRITI/AGAIN AGAIN WHOLE MULTITUDE/BEINGS POWERLESS AVASHA UNDER NATURE, LORD COMMANDS versus BEINGS SUBJECT. ACTION NOT BIND HIM/DHANANJAYA/AS THOUGH UNINVOLVED/UNATTACHED, AS THOUGH qualification central because activeSOURCE affirmed. NATURE PRODUCTIVE UNDER HIS SUPERVISION MOVING+UNMOVING/KUNTI son/WORLD CONTINUES TURNING, recurringprocess notonceonlycreation; distinctionnatureprocesses/supervisor. DELUDED DISREGARD HUMANBODY/FAIL KNOW HIGHER GREAT LORD BEINGS, actualsameincarnatespeaker/bothhumananddivine/7.24–25. HOPES/ACTIONS/KNOWLEDGE ALL FRUITLESS MOGHA/LOST UNDERSTANDING/DELUDE RAKSHASA-ASURA NATURE, consequences statedratherthanexcused.",
@@ -72,8 +72,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "421967a3816f546b2cc4c2d2b29bc382d83f32876e31d4a85e70cc2b57d36da1",
-  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2"
+  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2",
+  "verifiedSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
+  "commentarySourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8"
 }

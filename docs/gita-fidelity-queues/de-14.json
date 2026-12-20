@@ -1,0 +1,76 @@
+{
+  "language": "de",
+  "chapter": 14,
+  "versePairs": 27,
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-14.md",
+  "translationSha256BeforeCorrections": "7548a18b99b5205962417acc763b5917c063a6ec9b40a58e6820cb427ededa0e",
+  "reviewedAtSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
+  "completeProseCompared": true,
+  "comparedVersePairs": 27,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all27 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2. Repair singular/plural antecedent in14.2, render sattva as ILLUMINATING rather than merely shining in14.6, and clarify PERSONAL PRAISE is praise directed at the person rather than self-praise in14.24. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain THREE STRANDS SATTVA RAJAS TAMAS fromNATURE bind IMPERISHABLE EMBODIED SELF, effectsCONDUCT/KNOWLEDGE/REBIRTH/RELEASE, Arjuna RECOGNITION question, CHARACTERISTICS AND UNWAVERING HIM DEVOTION, no completeedition/releaseclaim.",
+    "14.1–14.4 retain AGAIN HIGHEST KNOWLEDGE BEST FORM/ALL SAGES SUPREME PERFECTION FROM HERE, liberationbeyondbirthcreation/distressdissolution. REFUGE KNOWLEDGE/SADHARMYA LIKENESS TO HIS NATURE/NO BIRTH CREATION NO SUFFERING DISSOLUTION, likenessnotidentity. GREAT BRAHMAN HIS WOMB/HE PLACE SEED/ALLBEINGS BIRTH/BHARATA, generatingnature+divineseedconjunction. ALLFORMS ALLWOMBS/KUNTI son/GREAT BRAHMAN COMMONWOMB/HE SEEDGIVING FATHER, allbirthformssourcedespitedifferences.",
+    "14.5–14.9 retain THREE NATUREBORN GUNAS BIND IMPERISHABLE SELF BODY/MIGHTYARMS, imperishabilityaloneNOT freedom. SATTVA PURE ILLUMINATES NO DISORDER/SINLESSONE/BINDS ATTACHMENT HAPPINESS AND KNOWLEDGE, desirablequalitiesstillbinding/beyondallthree. RAJAS PASSION ARISE WITH CRAVING ATTACHMENT/BINDS ACTION ATTACHMENT/KUNTI son, desireactivityresults. TAMAS BORN IGNORANCE DELUDES ALLBODIED/BHARATA/BINDS HEEDLESSNESS LAZINESS SLEEP, not just restneutral. SATTVA HAPPINESS/RAJAS ACTION/TAMAS COVER KNOWLEDGE HEEDLESSNESS, eachobjectmannerdistinct.",
+    "14.10–14.13 retain ALTERNATE PREDOMINANCE EACH OVER OTHER TWO/BHARATA, no staticcharacter-only reading. LIGHT KNOWLEDGE THROUGH ALL BODY GATES/SENSES→SATTVA INCREASE, perceptionunderstandingclarity. GREED OUTWARD ACTIVITY UNDERTAKINGS RESTLESSNESS CRAVING→RAJAS/BEST BHARATAS, acquisitionsversusdesiredobjects. NO ILLUMINATION INACTIVITY HEEDLESSNESS DELUSION→TAMAS/KURU descendant, contrastsallthreeeffects.",
+    "14.14–14.18 retain SATTVA AT DEATH→PURE WORLDS HIGHEST KNOWERS, favourable BUT notultimatefreedombeyondqualities. RAJAS DEATH→BIRTH ACTION ATTACHED/TAMAS DEATH→DELUDED BIRTHFORMS Meaning/DELUDED BEINGS Explanation, literalrebirth. GOOD ACTION PURE SATTVIC FRUIT/RAJAS SUFFERING/TAMAS IGNORANCE, goodstillwithinthreefoldnotliberation. SATTVA KNOWLEDGE/RAJAS GREED/TAMAS HEEDLESSNESS DELUSION IGNORANCE. SATTVA UPWARD/RAJAS MIDDLE/LOWEST TAMAS DOWNWARD, source explicitlyranksdestinationsratherthanegalitarianreinterpretation.",
+    "14.19–14.23 retain SEER NO AGENT EXCEPT GUNAS/KNOW BEYOND GUNAS→HISSTATE, NATURE AGENT/SELF NONAGENT Chapter13continuity. BEYOND THREE BODYPRODUCING QUALITIES→FREED BIRTH DEATH OLDAGE SUFFERINGS/IMMORTALITY. ARJUNA THREE questions SIGNS/CONDUCT/MEANS ofTRANSCENDENCE/LORD, resemblesCh2settledwisdom. LORD NO HATE ILLUMINATION ACTIVITY DELUSION WHEN ARISE/NO LONG WHEN CEASE/PANDAVA, no moralfilteringignorancemanifestationoutofequanimity. IMPARTIAL OBSERVER/UNSHAKEN/FIRM GUNAS OPERATE, selfnotidentifiednatureactivity.",
+    "14.24–14.27 retain EQUAL PLEASURE PAIN/SELF ESTABLISHED/EARTHLUMP STONE GOLD/PLEASANT UNPLEASANT/BLAME PERSONALPRAISE, praiseofpersonnotselfboasting. HONOUR DISHONOUR/FRIEND ENEMY SIDES/ALL SELFDRIVEN UNDERTAKINGS relinquished Meaning versus ALL UNDERTAKINGS Explanation clarifiedDESIREDRIVEN initiatives, nooverharmonisation. UNWAVERING HIM SERVICE BHAKTI YOGA→BEYOND GUNAS/FIT BRAHMAN STATE, UNDEVIATING devotionalcondition. HE FOUNDATION IMMORTAL IMPERISHABLE BRAHMAN/ETERNAL DHARMA/COMPLETE HAPPINESS. SHANKARA INNER SELF KNOWN SUPREME THROUGH KNOWLEDGE versus RAMANUJA LORD BASIS LIBERATED STATE AND HAPPINESS THROUGH DEVOTION+REFUGE, bothdifferentliberationaccounts[3] intact.",
+    "All3 complete Sources retain displayedDevanagari/generatedIAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXIV PUBLIC DOMAIN sequence/terminology, original English Sanskrit-based prose translated German not Telang reproduction. SHANKARA AND RAMANUJA originalSanskrit14.27 differing KRISHNA FOUNDATION BRAHMAN/LIBERATION accounts. All4 URLs, citation markers/numeric facts/metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  Eine eigenständige Bedeutungswiedergabe und kontextuelle Erklärung jedes\n  Verses über die Eigenschaften der Natur und die Freiheit jenseits von ihnen.",
+      "after": "  Bedeutung und kontextuelle Erklärung jedes Verses über die Eigenschaften\n  der Natur und die Freiheit jenseits von ihnen, aus den eigens verfassten\n  englischen Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Bedeutung** gibt das Sanskrit auf Deutsch wieder.",
+      "after": "Jede **Bedeutung** gibt die englische Übersetzung des Sanskrit auf Deutsch wieder.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und dem Gedankengang des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und dem Gedankengang des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige Texte auf Grundlage des angezeigten Sanskrit und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "Wer sich auf dieses Wissen stützt, erlangt *sadharmya*, Ähnlichkeit mit Krishnas Natur.",
+      "after": "Diejenigen, die sich auf dieses Wissen stützen, erlangen *sadharmya*, Ähnlichkeit mit Krishnas Natur.",
+      "occurrences": 1
+    },
+    {
+      "before": "Unter ihnen leuchtet Sattva wegen seiner Reinheit und ist frei von Störung.",
+      "after": "Unter ihnen wirkt Sattva wegen seiner Reinheit erhellend und ist frei von Störung.",
+      "occurrences": 1
+    },
+    {
+      "before": "Sattva ist rein, leuchtend und frei von Störung.",
+      "after": "Sattva ist rein, erhellend und frei von Störung.",
+      "occurrences": 1
+    },
+    {
+      "before": "gleichmütig bei Tadel und eigenem Lob",
+      "after": "gleichmütig bei Tadel und Lob der eigenen Person",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter14."
+}

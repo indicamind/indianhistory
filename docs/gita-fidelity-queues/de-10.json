@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Sources2–3; Meaning method already explicitly uses English and remains unchanged. Preserve EQUALITY rather than substitute equanimity, those who RESTRAIN rather than those practising self-discipline, LETTERS versus sounds in class of A, general GAMBLING rather than dice-only, and SCORCHER rather than torturer epithet. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata, introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Sources2–3; Meaning method already explicitly uses English and remains unchanged. Preserve EQUALITY rather than substitute equanimity, those who RESTRAIN rather than those practising self-discipline, LETTERS versus sounds in class of A, general GAMBLING rather than dice-only, and SCORCHER rather than torturer epithet. Corrections applied; source committed and current website verification passed.",
     "Metadata/full introduction retain all42/DIVINE MANIFESTATIONS/RECOGNITION, KRISHNA GREATNESS/UNDERSTANDING GIFT DEVOTEES/ARJUNA asksFORMS, GODS/SAGES/ANIMALS/RULERS/NATURE/WORDS/HUMAN QUALITIES and explicit KINGSHIP/PUNISHMENT/GAMBLING, ALLWORLD SUPPORTED SINGLE PORTION SELF. No moral filtering of catalogue or new English rewrite.",
     "10.1–10.6 retain HEAR AGAIN HIGHEST WORD/MIGHTYARMS/LISTEN DELIGHT/SEEK LISTENER WELFARE, knowledge-devotion mutual. GODHOSTS+GREAT SAGES NOT KNOW HISORIGIN because HE THEIR ORIGIN IN EVERYWAY. MORTALS KNOW UNBORN/BEGINNINGLESS/GREAT WORLD LORD→FREE DELUSION/ALL WRONGDOING, sins binding. FULL conditions13 in10.4: UNDERSTANDING/KNOWLEDGE/NONDELUSION/PATIENCE/TRUTH/SENSECONTROL/MINDCALM/PLEASURE/PAIN/BECOMING/PASSING/FEAR/FEARLESSNESS, Explanation birth/death specificity retained;10.5 NONHARM/EQUALITY/CONTENTMENT/AUSTERITY/GIVING/HONOUR/DISHONOUR ALL FROM HIM ALONE, BOTH VIRTUES AND OPPOSED EXPERIENCES. SEVEN GREAT SAGES/FOUR ANCIENT ONES/MANUS/WORLD DESCENDANTS/HIS MIND-BORN ENDOWED HISBEING, traditionalFOUR mayattachMANUS OR separatePRIMORDIAL SAGES[3], no forcedsingle grouping.",
     "10.7–10.11 retain KNOW VIBHUTI AND YOGA TRUE→UNWAVERING JOINING/NO DOUBT, VIBHUTI MANIFESTATIONS/YOGA POWER OR SOVEREIGN ACTIVITY. HIM ORIGIN EVERYTHING/ALL PROCEEDS HIM→WISE DEVOTED WORSHIP, BHAVA affectivedisposition. MIND HIM/LIFE HIM/MUTUAL ENLIGHTENING/CONTINUAL TALK HIM→CONTENT+DELIGHT, sharedteachingnotprivateknowledgeonly. CONTINUALLY DEDICATED LOVE WORSHIP→HE GIVES BUDDHI YOGA TO ATTAIN HIM, practiceanddivineinitiative together. HIS COMPASSION/DWELL THEIR OWNBEING/DESTROY IGNORANCE DARKNESS SHINING KNOWLEDGE LAMP, innerpersonillumination/worldsource givesrecognition.",
@@ -83,8 +83,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "2d51383b71745757e7f6bc5de9159542f57f813fb8d219620a31abd10aecda89",
-  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2"
+  "correctionsAppliedAtCommitBaseline": "7502a28079c18186d8e027460de6561b7e9c18d2",
+  "verifiedSourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8",
+  "commentarySourceCommit": "99aeec6b2840aca6e14a13b22ef0c040b075f8d8"
 }

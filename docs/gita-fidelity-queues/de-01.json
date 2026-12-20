@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata/introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. The verse prose preserves the English statements, speaker transitions, qualifiers, martial details, named traditional disagreements, varna/family/ancestor claims and literal hell/rebirth context without substantive departures found in this complete comparison. Three applied operations make English-intermediary provenance explicit in excerpt, Explanation-method introduction and Source2 rather than claiming fresh German authorship. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata/introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. The verse prose preserves the English statements, speaker transitions, qualifiers, martial details, named traditional disagreements, varna/family/ancestor claims and literal hell/rebirth context without substantive departures found in this complete comparison. Three applied operations make English-intermediary provenance explicit in excerpt, Explanation-method introduction and Source2 rather than claiming fresh German authorship. Corrections applied; source committed and current website verification passed.",
     "Metadata/full introduction preserve warrior STOPS, EVERY opening-chapter verse, Dhritarashtra asks Sanjaya/Kurukshetra/LEADERS-FORMATIONS-CONCHES, Arjuna asks chariot BETWEEN ARMIES/SEES RELATIVES+TEACHERS/REFUSES FIGHT, SIN KILL FAMILY/FAMILY DUTIES/VARNA LINEAGES/ANCESTORS, ends BOW DOWN GRIEF. Meaning introduction already explicitly English-to-German, applied Explanation/source/excerpt clarify same provenance. No modernising apology or replacing the source’s claims with site judgement.",
     "1.1–1.6 retain MY SONS versus PANDU SONS despite COMMON KURU FAMILY, eager fight/DHARMA FIELD. DURYODHANA sees PANDAVA FORMATION→TEACHER DRONA, DRUPADA SON DHRISHTADYUMNA INTELLIGENT TEACHER’S PUPIL commands enemy. HEROES/GREAT BOWMEN/BHIMA-ARJUNA EQUAL battle: YUYUDHANA/VIRATA/DRUPADA GREAT CHARIOT WARRIOR/MAHARATHA. DHRISHTAKETU/CHEKITANA/POWERFUL KASHI KING/PURUJIT/KUNTIBHOJA/SHAIBYA OUTSTANDING MAN. BRAVE YUDHAMANYU/VIGOROUS UTTAMAUJAS/SUBHADRA SON ABHIMANYU/DRAUPADI SONS ALL GREAT CHARIOT WARRIORS, younger generation, no names or epithet reassigned.",
     "1.7–1.12 retain distinguished OUR SIDE/MY ARMY commanders, FOREMOST TWICE-BORN DRONA BRAHMIN/SECOND BIRTH RELIGIOUS INITIATION. YOUSELF DRONA/BHISHMA/KARNA/KRIPA VICTORIOUS/ASHVATTHAMA/VIKARNA/SOMADATTA SON. MANY OTHERS READY DIE FOR DURYODHANA/VARIED WEAPONS/ALL WAR SKILL.1.10 Meaning OUR BHISHMA-PROTECTED INSUFFICIENT versus THEIR BHIMA-PROTECTED SUFFICIENT. APARYAPTAM disputed INSUFFICIENT→ANXIETY versus UNLIMITED→BOAST; named SHRIDHARA unable meet opponent versus BALADEVA IMMEASURABLE, Meaning FIRST READING, SAME SANSKRIT, next protectBhishma compatible EITHER [2,3], no forced one resolution. ALL assigned APPROACHES protect BHISHMA PARTICULARLY. VALIANT ELDER/GRANDSIRE Bhishma LION ROAR/CONCH→DURYODHANA JOY, response begins.",
@@ -49,8 +49,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "2719a66f9bffc0e3714febf1493d9f31aff94af98aec989c99c5a872ab7cc472",
-  "correctionsAppliedAtCommitBaseline": "f242314adca2ffbec48fcf415fb7dd2ca36ef924"
+  "correctionsAppliedAtCommitBaseline": "f242314adca2ffbec48fcf415fb7dd2ca36ef924",
+  "verifiedSourceCommit": "ff7c8da3dfc65d0cb3dd3cf7a276b1215783b942",
+  "commentarySourceCommit": "ff7c8da3dfc65d0cb3dd3cf7a276b1215783b942"
 }

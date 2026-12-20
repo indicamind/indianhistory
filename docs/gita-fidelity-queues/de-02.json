@@ -1,0 +1,97 @@
+{
+  "language": "de",
+  "chapter": 2,
+  "versePairs": 72,
+  "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+  "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-02.md",
+  "translationSha256BeforeCorrections": "ee3c69cf8c0d16eb9d85dbd1474933bee4ad8d0c1354788c535ce55d0d5aef4b",
+  "reviewedAtSourceCommit": "ff7c8da3dfc65d0cb3dd3cf7a276b1215783b942",
+  "completeProseCompared": true,
+  "comparedVersePairs": 72,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all72 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all72 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections make English-intermediary provenance explicit in excerpt, Explanation-method and Source2, clarify project-local rather than geographical corrections, natural German wording for Bhishma as Arjuna’s elder relative and for a discerning person, and explicitly MENTAL dwelling on sense objects in2.62–63 rather than possible physical lingering. The distinction matters because2.64 allows disciplined engagement with sense objects. All proposed corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/full introduction retain SELF understanding/ACTION learning, all72 DETAILED contextual explanations. Krishna REBUKES REFUSAL FIGHT/SELF ETERNAL BODY PERISHES/KSHATRIYA DUTY/FIGHT no attachment GAIN-LOSS/VICTORY-DEFEAT/ACTION NO FRUIT DESIRE/STEADY WISDOM conclusion. Meaning method already English-mediated. No softening martial commands, gendered rebuke or criticism of reward-seeking Vedic rites; claims remain attributed to speaker/source.",
+    "2.1–2.6 retain SANJAYA/compassion AND distress/tearful troubled EYES/sorrowMIND/MADHUSUDANA. Blessed Lord rebukes CRISIS CONFUSION/UNWORTHY NOBLE/AWAY HEAVEN/DISHONOUR, all3. KLAIBYA UNMANLINESS OR IMPOTENCE explicitly, PETTY HEART WEAKNESS/CAST OFF/STAND/SCORCHER ENEMIES, no substitution with generic discouragement. ARJUNA asks HOW ARROWS BHISHMA DRONA deserving REVERENCE/WORSHIP, ELDER AND TEACHER/ENEMY DESTROYER. BETTER BEGGING than KILL GREAT TEACHERS EVEN SEEK MATERIAL GAIN, enjoyment BLOOD-STAINED. UNKNOWN BETTER OUR VICTORY OR THEIRS, kill Dhritarashtra sons→NO WISH LIVE, both possible outcomes disturb.",
+    "2.7–2.12 retain FAINTHEARTEDNESS fault overpowers OWN NATURE/UNDERSTANDING CONFUSED DHARMA, DECISIVE TRUE GOOD/DECLARE DISCIPLE/REFUGE/INSTRUCT. NOTHING removes SORROW DRY SENSES EVEN PROSPEROUS UNRIVALLED EARTH KINGDOM OR GOD LORDSHIP, earthly AND heavenly reward refused. SANJAYA GUDAKESHA/SCORCHER=ARJUNA versus HRISHIKESHA/GOVINDA=KRISHNA, I WILL NOT FIGHT/SILENCE. BETWEEN ARMIES AS IF SMILING qualifier not unequivocal laughter, BHARATA DESCENDANT SANJAYA kingaddress. GRIEVE THOSE NOT TO GRIEVE while WISE WORDS, learned NEITHER LIVING NOR DEAD. NEVER TIME I/YOU/THESE RULERS NONEXISTENT/NONE CEASE FUTURE, BODILY deaths NOT SELVES annihilation IN THIS TEACHING. PLURAL different: SHANKARA DISTINCT BODIES but SELF UNITY versus RAMANUJA LORD/INDIVIDUAL SELVES distinction REAL, both lastingexistence/[3], no harmonisation.",
+    "2.13–2.18 retain CHILDHOOD/YOUTH/OLD AGE SAME BODY→ANOTHER BODY/rebirth alongside current-life changes, DISCERNING notbewildered. SENSE OBJECT CONTACT→COLD/HEAT/PLEASURE/PAIN, COME GO/IMPERMANENT/ENDURE, KUNTI/BHARATA addresses. STEADY notunsettled/EQUAL painpleasure→FIT immortality, not already attainment, FOREMOST MEN. ASAT unreal/NONEXISTENT NO ENDURING BEING versus SAT real/EXISTENT NEVER CEASE, truth-seers BOUNDARY distinction, appliedSELF/BODY not added fact about particles. ALL-PERVADING INDESTRUCTIBLE NONE CAN DESTROY. BODIES END but SELF ETERNAL/INDESTRUCTIBLE/IMMEASURABLE→THEREFORE FIGHT, explicit battlefield inference not generic act.",
+    "2.19–2.24 retain THINK SELF KILLS OR KILLED BOTH NO UNDERSTANDING, NEITHER KILLS NOR KILLED. SELF NEVER BORN/NEVER DIES/HAVING BEEN NOT CEASE/UNBORN/ETERNAL/ENDURING/ANCIENT/NOT KILLED WHEN BODY KILLED; ANCIENT not old material thing. KNOWER SELF INDESTRUCTIBLE/ETERNAL/UNBORN/IMPERISHABLE Meaning versus UNCHANGING Explanation→HOW KILL ANYONE OR CAUSE KILLED, agencyANDvictim distinction. WORN CLOTHES discard/NEW CLOTHES puton SAME WEARER, wornBODIES/NEW BODIES SELF continuity DEATH REBIRTH. WEAPONS cannot CUT/FIRE cannot BURN/WATER cannot WET/WIND cannot DRY, all4, SELF notmaterialaffected. Repeated immutability ETERNAL/ALLPERVADING/STABLE/IMMOVABLE/EVERLASTING, no qualifiers omitted.",
+    "2.25–2.30 retain UNMANIFEST/BEYOND ORDINARY THOUGHT Meaning versus INCONCEIVABLE Explanation/UNCHANGING, knowing→DO NOT GRIEVE. EVEN ALTERNATIVE ASSUMPTION SELF CONTINUALLY BORN AND DIES→STILL no grief, not falsely Krishna’s own unconditional ontological position. BORN→DEATH CERTAIN/DIED→BIRTH CERTAIN/unavoidable cycle. BEINGS UNMANIFEST BEGINNING/MANIFEST MIDDLE/UNMANIFEST END, no grief occasion. ONE SEES/OTHER SPEAKS/OTHER HEARS SELF WONDER/YET MAY HEAR NOT TRULY KNOW, hearing NOT NECESSARILY understanding. EVERY BODY SELF ALWAYS CANNOT KILLED/NO BEING TO GRIEVE, allwarriors included, transition SELF→KSHATRIYA DUTY.",
+    "2.31–2.36 retain OWN SVADHARMA KSHATRIYA/NO WAVER/NOTHING HIGHER RIGHTEOUS BATTLE. HAPPY/FORTUNATE KSHATRIYAS encounter such battle UNSOUGHT/OPEN HEAVEN DOOR, reward literal. REFUSAL this RIGHTEOUS battle→ABANDON OWN DHARMA/HONOUR/INCUR SIN, direct OPPOSING conclusion to Arjuna killrelatives sinful; UNDER THESE CIRCUMSTANCES qualifier retained. LASTING DISHONOUR/HONOURED MAN disgrace WORSE DEATH, not softened. GREAT CHARIOT WARRIORS judgeWITHDRAWAL FEAR/FORMER ESTEEM→LOW REGARD, contrast own reason/others judgement. ENEMIES UNSPEAKABLE INSULTS/BELITTLE ABILITY/WHAT MORE PAINFUL, specific martialability inExplanation.",
+    "2.37–2.42 retain KILLED→HEAVEN/VICTORIOUS→ENJOY EARTH KINGSHIP, BOTH reasons FIGHT, STAND RESOLVED/KUNTI. EQUALLY PLEASURE-PAIN/GAIN-LOSS/VICTORY-DEFEAT THEN BATTLE→NO WRONGDOING Meaning/SIN Explanation, no pacific rewriting. SELF UNDERSTANDING SANKHYA then YOGA discipline, JOIN→CAST KARMA BONDAGE/PARTHA. NO BEGINNING LOST/NO CONTRARY SETBACK/EVEN LITTLE DHARMA GREAT FEAR PROTECTION, buddhi-yoga introduced. RESOLUTE ONE SETTLED AIM versus IRRESOLUTE ENDLESS MANYBRANCH thoughts/KURU. NO DISCERNMENT/FLOWERY WORDS/DELIGHT VEDIC PRONOUNCEMENTS/NOTHING BEYOND, sentence42–44 criticises reward-seeking ritualprescriptions, source criticism retained.",
+    "2.43–2.48 retain DESIRE/HEAVEN GOAL/MANY SPECIAL RITES→REBIRTH as ACTION FRUIT/ENJOYMENT POWER, not everlasting heaven conflation. Enjoyment/power attachment/FLOWERY SPEECH CARRIES MIND→NO RESOLUTE UNDERSTANDING ESTABLISHED CONCENTRATION, sentence42–44 ends. VEDAS THREE GUNAS→GO BEYOND, NO OPPOSITES/STEADFAST CLARITY/NO ACQUISITION-PRESERVATION ANXIETY/SELF ESTABLISHED, possessions explicitExplanation. ALL VEDAS BRAHMIN WHO UNDERSTANDS analogous WELL WHEN WATER EVERY SIDE, retains BRAHMIN qualifier not generic wiseperson. SPHERE ACTION ALONE/NEVER FRUITS/NO FRUIT MOTIVE/NO INACTION ATTACHMENT, ALL FOUR together, not rationale stopacting. ESTABLISHED YOGA/ACT/RELINQUISH ATTACHMENT/EQUAL SUCCESS FAILURE=YOGA, DHANANJAYA.",
+    "2.49–2.54 retain FRUIT-SEEK ACTION FAR INFERIOR UNDERSTANDING-YOGA/REFUGE UNDERSTANDING/RESULT-MOTIVATED PITIABLE. GOOD AND BAD KARMIC RESULTS relinquished, MERIT ALSO can sustain BIRTH CYCLE; SKILL ACTION defined FREEDOM FROM APPROPRIATING RESULTS/BONDAGE, not generic efficiency advice. WISE FRUIT RELINQUISH→FREE BIRTH BONDAGE/BEYOND AFFLICTION/REPEATED EMBODIMENT. THICKET DELUSION multiplydirections/HEARD AND YET HEARD DISPASSION, context42–46 rewardpromises not blanket knowledge destruction. HEARD-CONFUSED understanding STEADY UNMOVING CONCENTRATION→YOGA, inward maturity→ordinaryCONDUCT. ARJUNA KESHAVA asks SETTLED WISDOM/CONCENTRATION characteristics/SPEAK-SIT-MOVE, answer beyond postures to desire/emotions/senses/possessions.",
+    "2.55–2.60 retain GIVE ALL MIND-ARISING DESIRES/CONTENT IN SELF THROUGH SELF/PARTHA→SETTLED WISDOM. SUFFERING UNSHAKEN/NO PLEASURE CRAVING/NO ATTACHMENT-FEAR-ANGER, all3. CLING NOWHERE/favourable-unfavourable conditions NEITHER EXULT NOR HATE, encountersCONTINUE no emotional reaction. TORTOISE allside WITHDRAW SENSES fromOBJECTS asLIMBS, available capacity not compulsory permanent withdrawal; laterDISCIPLINED ENGAGEMENT retained. ABSTAIN CONTACT REMOVED yet TASTE RASA REMAINS, EVEN TASTE CEASES HIGHER REALITY SEEN, RESTRAINT AND KNOWLEDGE together. EVEN DISCERNING STRIVING person TURBULENT SENSES FORCEFULLY CARRY MIND, EFFORT/UNDERSTANDING ALONE insufficient, no infallibility claim.",
+    "2.61–2.66 retain RESTRAIN ALL/REMAIN COLLECTED/HIM HIGHEST AIM/CONTROLLED SENSES firmWISDOM, DEVOTION already included, teacherrelation/SELF KNOWLEDGE/ATTENTION joined. MENTAL DWELL ON OBJECTS→ATTACHMENT→DESIRE→ANGER whendemandOBSTACLE, notmerephysicalpresence; proposed gedanklich inMeaning/Explanation and63crossreference. ANGER→BEWILDERMENT→MEMORY CONFUSION→UNDERSTANDING RUIN→PERSON LOST/PERISHES, all5stages/strongconsequence, no flattening to discomfort. DISCIPLINED MOVE AMONG OBJECTS/SENSES SELF-GOVERNED/NO ATTRACTION AVERSION→PRASADA CLARITY CALM SERENITY; explicit complements TORTOISE rather than contradicts it. TRANQUILLITY→ALL SUFFERING ENDS/CLEAR MIND UNDERSTANDING SOON FIRM. UNCOLLECTED NO UNDERSTANDING NOR SUSTAINED CONTEMPLATION/NO CONTEMPLATION NO PEACE/NO PEACE HOW HAPPINESS, entiredependencesequence.",
+    "2.67–2.72 retain MIND FOLLOWS WANDERING SENSES→WISDOM CARRIED AWAY WIND BOAT ON WATER, steeringmetaphor while personstillmeetschangingworld. SENSES ALLSIDES restrained→FIRMWISDOM/MIGHTY ARMS, links54question and governance attention. NIGHT ALLBEINGS=WAKE SELF-CONTROLLED SAGE, ORDINARY WAKE=SAGE NIGHT, reversedperspectives SELF KNOWLEDGE versus ordinarysensepreoccupation. OCEAN WATERS ENTER/FILLED YET FIRM, DESIRES ENTER withoutdisturbance→PEACE; oneLONGS DESIRES noPEACE, Explanation fulfilment distinct wording retained. ALL DESIRES ABANDON/NO CRAVING/POSSESSIVENESS/EGO-CENTRED CLAIM, WITHOUT MINE ownership/WITHOUT I egoisticidentification, peace. FINAL BRAHMAN-GROUNDED state/PARTHA/ATTAIN→NO DELUSION/REMAIN EVEN AT DEATH→LIBERATION IN BRAHMAN, conditions not omitted or presented as present health advice.",
+    "All3 complete Sources preserve DISPLAYED DEVANAGARI/generatedIAST, pinned gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no imported modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterII PUBLIC DOMAIN SEQUENCE/TERMINOLOGY comparison, ORIGINAL ENGLISH Sanskrit-based prose translated German not Telang reproduction. SHANKARA/RAMANUJA ORIGINAL SANSKRIT2.12 DIFFERENT PLURAL readings noted there, researchGRAMMAR consulted ONLY SPECIFIC SANSKRIT FORMS. All4 URLs, citations, numeric facts, metadata IDs and sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "Eine neu verfasste Bedeutungsübersetzung und ausführliche Erklärung im Zusammenhang zu allen 72 Versen des zweiten Kapitels der Gita.",
+      "after": "Eine Bedeutungswiedergabe und ausführliche Erklärung im Zusammenhang zu allen 72 Versen des zweiten Kapitels der Gita, aus den eigens verfassten englischen Originaltexten ins Deutsche übersetzt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Jede **Erklärung** folgt den Aussagen, Begriffen und der Argumentation des Verses.",
+      "after": "Jede **Erklärung** ist eine deutsche Übersetzung der englischen Erklärung, die den Aussagen, Begriffen und der Argumentation des Verses folgt.",
+      "occurrences": 1
+    },
+    {
+      "before": "Die Bedeutungen und Erklärungen hier sind eigenständige, auf dem angezeigten Sanskrit beruhende Texte und keine Wiedergabe von Telangs Übersetzung.",
+      "after": "Die Bedeutungen und Erklärungen hier sind deutsche Übersetzungen eigenständiger englischer Texte, die auf dem angezeigten Sanskrit beruhen, und keine Wiedergabe von Telangs Übersetzung.",
+      "occurrences": 1
+    },
+    {
+      "before": "örtlichen Transkriptionskorrekturen",
+      "after": "lokalen Transkriptionskorrekturen",
+      "occurrences": 1
+    },
+    {
+      "before": "als sein Älterer und sein Lehrer",
+      "after": "als sein älterer Verwandter und sein Lehrer",
+      "occurrences": 1
+    },
+    {
+      "before": "Der unterscheidende Mensch wird durch diese Veränderungen nicht verwirrt",
+      "after": "Der einsichtige Mensch wird durch diese Veränderungen nicht verwirrt",
+      "occurrences": 1
+    },
+    {
+      "before": "Selbst einem unterscheidenden Menschen, der sich bemüht",
+      "after": "Selbst einem einsichtigen Menschen, der sich bemüht",
+      "occurrences": 1
+    },
+    {
+      "before": "den Geist eines unterscheidenden Menschen, der sich bemüht",
+      "after": "den Geist eines einsichtigen Menschen, der sich bemüht",
+      "occurrences": 1
+    },
+    {
+      "before": "Wenn ein Mensch bei den Gegenständen der Sinne verweilt",
+      "after": "Wenn ein Mensch gedanklich bei den Gegenständen der Sinne verweilt",
+      "occurrences": 1
+    },
+    {
+      "before": "Bei einem Gegenstand zu verweilen macht ihn",
+      "after": "Gedanklich bei einem Gegenstand zu verweilen macht ihn",
+      "occurrences": 1
+    },
+    {
+      "before": "mit dem Verweilen bei Sinnesgegenständen begonnene Abfolge",
+      "after": "mit dem gedanklichen Verweilen bei Sinnesgegenständen begonnene Abfolge",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting German Chapter2."
+}

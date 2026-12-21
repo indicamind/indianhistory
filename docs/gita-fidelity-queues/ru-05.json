@@ -1,0 +1,69 @@
+{
+  "language": "ru",
+  "chapter": 5,
+  "versePairs": 29,
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-05.md",
+  "translationSha256BeforeCorrections": "a29e79a7ee78a3a80766a6cea55dcc28f4547b6294656511178f6560d928fe24",
+  "reviewedAtSourceCommit": "7e10adf49456ad78aaf3d508f56508ede6a45f8b",
+  "completeProseCompared": true,
+  "comparedVersePairs": 29,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all29 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all29 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English in full ranges1–14/15–29. Proposed corrections clarify original-English-to-Russian provenance in excerpt, Explanation-method and Source2; Meaning-method already names English intermediary. CRAVES rather than general desire5.3; singular VERSE not plural verses5.4/17; CAUSING action rather than merely prompting action5.13, aligning approved Explanation. Remaining complete prose preserves source claims and qualifiers. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain RENUNCIATION WITHIN ACTION/29 renunciationEQUALVISION INWARDFREEDOM, ARJUNA whichBETTER bothpraised KAR M AYOGA superior, renunciationNONDOERSHIP FRUITSFREEDOM, EQUALVISION no sensorypleasureDELIGHT BRAHMANLIBERATION, KRISHNA ENJOYER SACRIFICEAUSTERITY LORDALLWORLDS FRIENDALLBEINGS. Tags and both methods/namedinterpretations [1–2] intact, no English rewrite or originalSanskrit change.",
+    "5.1–5.7 retain ARJUNA RENUNCIATIONACTIONS YOGA WHICHBETTER decisively/practicaldecision chapter4 knowledgeburnsact riseYOGA. LORD BOTH HIGHESTGOOD KAR M AYOGA SUPERIOR RENUNCIATIONACTION, practiceconditionpreparation notdismissingonepath. CONTINUAL RENUNCIANT NEITHER HATES NORCRAVES OPPOSITEPULL FREE readilyBONDAGERELEASE mightyarmed, withinactivelife. IMMATURE ENTIRELYSEPARATE KNOWLEDGE ACTION vs WISE/FIRMLY ESTABLISHED EITHER→BOTHFRUIT, actuallycarriedthroughnecessary understandingdiscipline. SAMESTATE KNOWLEDGE FOLLOWERS YOGAFOLLOWERS/SEES JOINEDGOAL TRULYSEES/STHANA goalnotidentityofallpractices. RENUNCIATION DIFFICULT WITHOUTYOGA mightyarmed/YOGACONTEMPLATIVE SOONBRAHMAN, difficulty qualifier notimpossibility. YOGA INNERPURIFIED SELFGOVERN SENSEMASTER SELF ALLBEINGSSELF EVENACT UNSTAINED, metaphysicalidentityphrase retainednotreplacedbyethicsalone.",
+    "5.8–5.14 retain KNOWREALITY DISCIPLINED I DONOTHINGALL evenSEE HEAR TOUCH SMELL EAT WALK SLEEP BREATHE/continuesnext SPEAK RELEASE TAKE OPEN CLOSEEYES/ExplanationEXCRETION GRASP andsenseobjectsinteraction, SELF NONAGENCY DURING ACTION notphysicalinertness. ACTIONS PLACEBRAHMAN RELINQUISHATTACHMENT NO WRONGDOING STAIN LOTUS WATER notwet; leafcontextcontactwithoutclinging offeringandpossessivenessrelinquish. BODY MIND UNDERSTANDING SENSES ACT noATTACH SELFPURIFICATION/allinstrumentsspiritualpreparation notprivatereward. DISCIPLINED FRUITRELINQUISH SETTLEDPEACE vs UNDISCIPLINED DESIREDRIVEN FRUITATTACH BOUND. ALLACTION MENTALRELINQUISH SELFGOVERN EMBODIED HAPPY NINEGATECITY neitherACT NORCAUSE/body2eyes2ears2nostrils mouth2loweropenings. LORD PRABHU SOVEREIGN createsNEITHER AGENCY WORLDACTIONS ACTIONFRUIT JOIN/CONDITIONEDNATURE SVABHAVA operates, Explanation sovereignSELF notattributingallto personalSupremeLord indiscriminately.",
+    "5.15–5.22 retain ALLPERVADINGONE TAKES NEITHER ANY WRONGDOING GOODACTION/SIN MERIT NO APPROPRIATION/IGNORANCE COVERS KNOWLEDGE BEINGSDELUDED. SELFIGNORANCE DESTROYED KNOWLEDGE illuminatesSUPREME SUN, knowledgeagentillumination. ALL repeatedTHAT UNDERSTANDING SELF ESTABLISHED STEADY HIGHESTREFUGE FAULTSCLEARED→NORETURN repeatedbirthreleasewholelifeorientation. WISE EQUALVISION LEARNED HUMBLE BRAHMIN COW ELEPHANT DOG DOGCOOKER SVAPAKA, LOW IMPURE SOCIALHIERARCHY PRESUPPOSED bylist explicitly retained, no modern sanitising gloss; equalbecauseBRAHMAN EQUALFAULTLESS5.19. EQUALITYMINDS HERE EMBODIEDLIFE REBIRTHOVERCOME BRAHMAN FAULTLESS EQUAL THEREFOREESTABLISHED. KNOWBRAHMAN ESTABLISHED NOPLEASANT EXULT NO UNPLEASANT SHAKEN STEADY CLEARUNDERSTANDING/pleasantunpleasant eventsstilloccur chapter2wisdom. NOEXTERNAL CONTACTATTACH SELF HAPPINESS SELFBRAHMAN YOGAJOIN ENDURINGHAPPINESS/ExplanationIMPERISHABLE contrast contactdependent. CONTACT ENJOYMENT SUFFERINGSOURCES BEGINEND KUNTISON DISCERNING NODELIGHT rejectspleasures inthatcapacity.",
+    "5.23–5.29 retain DESIREANGER SURGE WITHSTAND HERE BEFORE BODYLEFT/DEATH yoginHAPPY requiredmasteryPRESENTLIFE. INNER HAPPINESS DELIGHT LIGHT YOGIN BRAHMANESTABLISHED BRAHMANLIBERATION/Explanation BECOMINGBRAHMAN BRAHMANIRVANA distinctwordingnotnormalisedaway. SEERS FAULTS DIMINISHED notallalreadyeliminated/DIVIDEDDOUBTS CUT SELVES GOVERNED DELIGHT ALLBEINGSWELFARE→BRAHMANLIBERATION, activeethical equalvision dimension/LOKASAMGRAHA3worldsustain. STRIVING RENUNCIANTS NODESIREANGER MINDGOVERN SELFKNOW BRAHMANLIBERATION NEARALLSIDES. EXTERNAL CONTACT OUTSIDE GAZE BETWEENBROWS PRANA APANA MOVEMENTS NOSTRILS BALANCED equalised/continues5.28 SENSE MIND UNDERSTANDING GOVERN LIBERATIONAIM NODESIRE FEAR ANGER ALWAYS FREE/alwaysLIBERATED declaration. KNOW KRISHNA RECIPIENT ENJOYER SACRIFICEAUSTERITY GREATLORD ALLWORLDS FRIENDALLBEINGS→PEACE, worship COSMICSOVEREIGNTY CARE combine knowledgeandrenunciationwithrelationshipHIM preparingnextchaptermeditationdevotion.",
+    "All2 complete Sources retain displayedDEVANAGARI generatedIAST gita-gita pinnedc6fce39595445768876ddbb8d1268a9c935e1d2b localtranscriptioncorrections/no modernupstreamtranslationscommentary/UNLICENSE. TELANG1882 SBE VIII ChapterV publicdomain sequence terminology comparison/originalEnglish Sanskrit-based meaningsandexplanations translatedRussian notTelangreproduction. All3URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "  Оригинальное изложение смысла и контекстное пояснение всех 29 стихов\n  об отречении, равном видении и внутренней свободе.",
+      "after": "  Русский перевод оригинального английского изложения смысла и контекстного пояснения\n  всех 29 стихов об отречении, равном видении и внутренней свободе.",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Приведённые здесь изложения смысла и пояснения представляют собой оригинальный текст, основанный на отображаемом санскрите, а не воспроизведение перевода Теланга.",
+      "after": "Приведённые здесь изложения смысла и пояснения переведены с оригинальных английских текстов, основанных на отображаемом санскрите, а не являются воспроизведением перевода Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "кто ни ненавидит, ни желает",
+      "after": "кто ни ненавидит, ни жаждет",
+      "occurrences": 1
+    },
+    {
+      "before": "Стихи рассматривают два пути",
+      "after": "Стих рассматривает два пути",
+      "occurrences": 1
+    },
+    {
+      "before": "Стихи описывают целую жизнь",
+      "after": "Стих описывает целую жизнь",
+      "occurrences": 1
+    },
+    {
+      "before": "не действуя и не побуждая к действию",
+      "after": "не действуя и не вызывая действия",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter5."
+}

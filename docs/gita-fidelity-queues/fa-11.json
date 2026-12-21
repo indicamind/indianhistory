@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "11ba71c213e5c3a9bbc670fd340ebb8b8e97652a",
   "completeProseCompared": true,
   "comparedVersePairs": 55,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all55 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in Explanation-method and Source2 (Meaning-method already correct); translate UNDIVIDED devotion without asserting metaphysical NONDUALITY, SECRET rather than mysterious teaching11.1, DESCENDANT rather than direct birth11.6, experiential IMMEDIACY rather than urgency11.16, RESTING PLACE rather than tomb11.18 and11.38, GRACE rather than always forgiveness11.25 and11.44, GROWN MIGHTY rather than merely large11.32, EITHER HAND rather than both hands together11.33, UNFAILING rather than infallible11.42, complete greatest-teacher phrase11.43, BEAR WITH rather than only forgive11.44, VEDIC STUDY rather than research11.48, and GENTLE rather than simply calm appearance. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all55 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in Explanation-method and Source2 (Meaning-method already correct); translate UNDIVIDED devotion without asserting metaphysical NONDUALITY, SECRET rather than mysterious teaching11.1, DESCENDANT rather than direct birth11.6, experiential IMMEDIACY rather than urgency11.16, RESTING PLACE rather than tomb11.18 and11.38, GRACE rather than always forgiveness11.25 and11.44, GROWN MIGHTY rather than merely large11.32, EITHER HAND rather than both hands together11.33, UNFAILING rather than infallible11.42, complete greatest-teacher phrase11.43, BEAR WITH rather than only forgive11.44, VEDIC STUDY rather than research11.48, and GENTLE rather than simply calm appearance. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain VISION UNIVERSAL FORM/WORLD WITHIN KRISHNA/DIVINE SPLENDOUR/WARRIOR DESTRUCTION/TIME ITSELF/return GENTLER encounter, ARJUNA REQUEST and DIVINE EYE necessary/DEVOURED gods worlds warriors/KRISHNA TIME DESTROYER WORLDS/RISE KILL WARRIORS ALREADY SLAIN BY HIM/praiseforgivenessgentlerform/UNDIVIDED DEVOTION requirement. Tags and traditional distinctions [1–2] retained; no English rewrite or softened war command.",
     "11.1–11.8 retain ARJUNA SUPREME INWARD TEACHING fromKINDNESS→DELUSION GONE, Explanation SUPREME SECRET ABOUT SELF/ADHYATMA selfdeepestreality→see sovereignappearance. DETAILED BEINGS ARISING PASSING/LOTUSEYED/IMPERISHABLE GREATNESS, Ch7–10 naturecyclesmanifestations preparation notunrelatedspectacle/personaladdress. SUPREME LORD AS HE DECLARED/YET WISH SEE SOVEREIGN FORM/HIGHEST PERSON/AISHVARA lordshippower, sourcepervasionmanifestations→visible. IF KRISHNA THINKS ARJUNA ABLE/LORD MASTER YOGA→SHOW IMPERISHABLE SELF, capacityconditional/decisionHis/divineeyenext. BLESSED LORD LOOK PARTHA HUNDREDS THOUSANDS DIVINE COLOURS SHAPES, commandsplurality beginning. ADITYAS VASUS RUDRAS TWO ASHVINS MARUTS/NEVERSEEN WONDERS/BHARATA DESCENDANT, familiarcategoriesunprecedentedwhole/Ch10andbattlefieldprepare. HERE TODAY BODY ONEPLACE ENTIRE MOVING UNMOVING WORLD/WHATEVER ELSE WISH/GUDAKESHA, everythinginoneplace versusseparateobservation/warriorpersonalquestion. OWN EYE CANNOT SEE/HE GIVES DIVINE EYE/BEHOLD SOVEREIGN YOGA, formANDcapacity bothHis.",
     "11.9–11.18 retain SANJAYA KING DHRITARASHTRA battlefieldnarration/HARI KRISHNA GREAT YOGAMASTER→PARTHA SUPREME SOVEREIGN FORM, divinepromise fulfilled. MANY MOUTHS EYES WONDROUS SIGHTS ORNAMENTS RAISED DIVINE WEAPONS, powerandterribleanticipation fromstart. DIVINE GARLANDS GARMENTS PERFUMES/WONDROUS RADIANT INFINITE ALLFACING, beyondanatomyceremonial/observeranglecannotbound. IF THOUSAND SUNS SIMULTANEOUS SKY MIGHT RESEMBLE greatbeingSPLENDOUR, bothconditionalandpossible likeness preserved. GOD GODS BODY/PANDAVA ALLWORLD MANYDIVIDED ONEPLACE, pluralityANDunity both retained/11.7fulfilled/Ch10selectedexamples exceeded. DHANANJAYA WONDER/HAIRS STAND/BOW HEAD/GOD/JOIN HANDS SPEAK, bodilyastonishmentreverence/speakeridentity. ARJUNA ALL GODS VARIOUS BEINGHOSTS/BRAHMA LOTUSSEATED/ALLSAGES DIVINE SERPENTS BODY, nohuman/battlefield-only reduction. COUNTLESS ARMS BELLIES MOUTHS EYES/INFINITE EVERYSIDE/NO END MIDDLE BEGINNING/LORD UNIVERSE VISHVARUPA, repeated I SEE directexperience cannotmanagebounds. CROWN MACE DISCUS/ALLRADIANCE/HARD LOOK/FIRE SUN/IMMEASURABLE, familiarattributesoverwhelmingbrightness. IMPERISHABLE SUPREME KNOWABLE/UNIVERSE HIGHEST RESTINGPLACE/UNFAILING ETERNAL DHARMA GUARDIAN/ETERNAL PERSON, personalunderstandingaffirmsnamesultimatereality.",
@@ -162,5 +162,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter11."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "9c000df36b4fa40bdbe5ff255f03e93ad470fe7a4ef35748f7faaa82921267c2",
+  "correctionsAppliedAtCommitBaseline": "fa9e0482c0cff62584a5505487bdaa33a91ca4f6"
 }

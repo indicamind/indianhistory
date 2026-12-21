@@ -129,11 +129,6 @@ export class ScripturesComponent {
   readonly notFound=signal(false);
   readonly activeVerse=signal(1);
   readonly activeBookVerse=signal<number|null>(null);
-  readonly autoPlaying=signal(false);
-  readonly autoPlayTotalSeconds=15;
-  readonly autoPlayRemaining=signal(15);
-  readonly autoPlayCircumference=150.8;
-  private autoPlayTimer: ReturnType<typeof setInterval>|null=null;
   readonly search=viewChild(ScriptureSearchComponent);
   readonly searchQuery=signal('');
   private readonly verseFilter=signal<Set<string>|null>(null);
@@ -158,7 +153,6 @@ export class ScripturesComponent {
     });
     this.destroy.onDestroy(()=>{
       this.generation++;
-      this.clearAutoPlayTimer();
       if(this.scrollFrame!==null)this.document.defaultView?.cancelAnimationFrame(this.scrollFrame);
     });
   }
@@ -169,8 +163,6 @@ export class ScripturesComponent {
     const navigation=this.document.defaultView?.performance?.getEntriesByType('navigation')[0] as PerformanceNavigationTiming|undefined;
     const reloading=firstLoad && !this.router.navigated && navigation?.type==='reload';
     this.restoring=false;
-    this.clearAutoPlayTimer();
-    if(!chapterValue)this.autoPlaying.set(false);
     this.loading.set(true);this.failed.set(false);this.notFound.set(false);this.chapter.set(null);this.book.set(null);this.vedaHub.set(null);this.vedasOverview.set(false);this.ramayanaOverview.set(false);this.upanishadsOverview.set(false);this.puranasOverview.set(false);this.activeVerse.set(1);this.swipe=null;this.focusAnchor=null;this.setMatches(null);
     try {
       const books=await this.service.getBooks();if(version!==this.generation)return;this.books.set(books);
@@ -213,7 +205,7 @@ export class ScripturesComponent {
         }}
       }
     } catch {if(version===this.generation)this.failed.set(true);}
-    finally {if(version===this.generation){this.loading.set(false);this.scrollToFragment();if(this.autoPlaying() && this.chapter())this.scheduleNextAutoPlay();}}
+    finally {if(version===this.generation){this.loading.set(false);this.scrollToFragment();}}
   }
   chapterFragment(number: number|undefined): string|undefined { return number===1?undefined:'reading-controls'; }
   selectChapter(value: string): void { if(this.book())void this.router.navigate(['/scriptures',this.book()!.slug,value],{fragment:this.chapterFragment(Number(value)),queryParams:{lang:this.locale.language},queryParamsHandling:'merge'}); }
@@ -275,73 +267,10 @@ export class ScripturesComponent {
       fragment:this.anchor(`${next.chapter}.${next.verse}`),queryParamsHandling:'preserve',replaceUrl:true,
     });
   }
-  autoPlayDashOffset(): number {
-    return this.autoPlayCircumference*(this.autoPlayRemaining()/this.autoPlayTotalSeconds);
-  }
-  toggleAutoPlay(): void {
-    if(this.autoPlaying())this.stopAutoPlay();
-    else {
-      if(this.activeBookVerse()!==null)return;
-      this.autoPlaying.set(true);
-      this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
-      this.scheduleNextAutoPlay();
-    }
-  }
-  stopAutoPlay(): void {
-    this.autoPlaying.set(false);
-    this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
-    this.clearAutoPlayTimer();
-  }
-  private clearAutoPlayTimer(): void {
-    if(this.autoPlayTimer!==null){
-      clearInterval(this.autoPlayTimer);
-      this.autoPlayTimer=null;
-    }
-  }
-  private scheduleNextAutoPlay(): void {
-    this.clearAutoPlayTimer();
-    if(!this.autoPlaying() || !this.chapter())return;
-    this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
-    this.autoPlayTimer=setInterval(()=>this.tickAutoPlay(),1000);
-  }
-  tickAutoPlay(): void {
-    if(!this.autoPlaying() || !this.chapter()){
-      this.clearAutoPlayTimer();
-      return;
-    }
-    const next=this.autoPlayRemaining()-1;
-    if(next>0){
-      this.autoPlayRemaining.set(next);
-      return;
-    }
-    this.advanceAutoPlay();
-  }
-  advanceAutoPlay(): void {
-    if(!this.autoPlaying() || !this.chapter())return;
-    if(this.activeBookVerse()!==null){
-      this.stopAutoPlay();
-      return;
-    }
-    const verse=this.activeVerse();
-    if(this.showBookAfterVerse(verse)){
-      this.navigateAdjacent(verse,1);
-      this.stopAutoPlay();
-      return;
-    }
-    const next=this.adjacentDestination(verse,1);
-    if(!next){
-      this.stopAutoPlay();
-      return;
-    }
-    this.navigateAdjacent(verse,1);
-    if(next.chapter===this.chapter()?.number)this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
-    else this.clearAutoPlayTimer();
-  }
   bookAnchor(verseNumber: number): string {
     return `scripture-book-${verseNumber}`;
   }
   private focusBookStop(verseNumber: number): void {
-    this.stopAutoPlay();
     this.activeBookVerse.set(verseNumber);
     this.activeVerse.set(verseNumber);
     const id=this.bookAnchor(verseNumber);
@@ -360,7 +289,6 @@ export class ScripturesComponent {
     const anchor=this.anchor(verse.id);
     this.activeVerse.set(number);
     this.rememberVerse(number);
-    if(this.autoPlaying())this.autoPlayRemaining.set(this.autoPlayTotalSeconds);
     this.focusAnchor=anchor;
     if(this.fragment===anchor)this.scrollToFragment();
     else void this.router.navigate([],{relativeTo:this.route,fragment:anchor,queryParamsHandling:'preserve',replaceUrl:true});

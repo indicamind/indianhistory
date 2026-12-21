@@ -337,27 +337,4 @@ describe('Scripture verse navigation',()=>{
     expect(component.upanishadsProgress()).toEqual({completedVerses:50,totalVerses:200,percent:25,percentLabel:'25',startedBooks:1,completedBooks:0,totalBooks:2});
     expect(component.puranasProgress()).toEqual({completedVerses:100,totalVerses:200,percent:50,percentLabel:'50',startedBooks:1,completedBooks:0,totalBooks:1});
   });
-  it('auto-reads verses and stops when landing on an affiliate book card',()=>{
-    const{component}=setup();
-    component.book.set({slug:'bhagavad-gita',chapters:[{number:1,verseCount:30}]} as any);
-    component.chapter.set({book:'bhagavad-gita',number:1,title:'अध्याय',transliteration:'adhyāya',verses:Array.from({length:30},(_,i)=>({id:`1.${i+1}`,number:i+1,sanskrit:'धर्म',transliteration:'dharma'}))} as any);
-    component.activeVerse.set(1);
-    component.toggleAutoPlay();
-    expect(component.autoPlaying()).toBe(true);
-    expect(component.autoPlayRemaining()).toBe(15);
-    expect(component.autoPlayDashOffset()).toBe(150.8);
-    component.tickAutoPlay();
-    expect(component.autoPlayRemaining()).toBe(14);
-    expect(component.autoPlayDashOffset()).toBeLessThan(150.8);
-    expect(component.activeVerse()).toBe(1);
-    component.autoPlayRemaining.set(1);
-    component.tickAutoPlay();
-    expect(component.activeVerse()).toBe(2);
-    expect(component.autoPlayRemaining()).toBe(15);
-    expect(component.autoPlaying()).toBe(true);
-    component.activeVerse.set(25);
-    component.advanceAutoPlay();
-    expect(component.activeBookVerse()).toBe(25);
-    expect(component.autoPlaying()).toBe(false);
-  });
 });

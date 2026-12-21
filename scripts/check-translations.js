@@ -21,7 +21,6 @@ const DYNAMIC_COPY = [
   'Read each verse in Devanagari and Roman transliteration, with meaning and explanation as they become available.',
   'Chapter', 'Verse', 'Chapter navigation', 'Meanings and explanations are being prepared.',
   'Previous verse', 'Next verse', 'Verse {number} of {count}', 'Swipe left or right to change verse',
-  'Auto-advance', 'Pause',
   'Search this scripture', 'Words, names or verse number', 'No matching verses in this chapter.',
   'Scripture search could not be loaded. Please try again.',
   'Roman transliteration (IAST)', 'Meaning', 'Explanation', 'Previous chapter', 'Next chapter',

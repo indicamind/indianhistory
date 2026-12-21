@@ -20,7 +20,7 @@
     "all5 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; repair14 malformed IMPERISHABLE compounds without changing PERISHABLE; preserve actual IS REACHED rather than availability15.5, scents resting locations rather than places of peace15.8, discernment spelling15.11, CAUSAL-power spelling15.16, I TAUGHT rather than I learnt15.20, and SOME food-category variation without adding SLIGHT in Source5. Corrections applied; source commit and verification remain.",
+    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; repair14 malformed IMPERISHABLE compounds without changing PERISHABLE; preserve actual IS REACHED rather than availability15.5, scents resting locations rather than places of peace15.8, discernment spelling15.11, CAUSAL-power spelling15.16, I TAUGHT rather than I learnt15.20, and SOME food-category variation without adding SLIGHT in Source5. Corrections applied; source committed and current website verification passed.",
     "Metadata/introduction retain TREE SUPREME PERSON/everyverse TREE WORLDLY EXISTENCE LIVINGSELF SUPREMEPERSON, INVERTED ASHVATTHA/CUT NONATTACHMENT WEAPON, livingSELF relationHIM/MOVE BODIES/HIS SUN EARTH FOOD MEMORY presence/PERISHABLE IMPERISHABLE SUPREME PERSON DISTINCTION close. Tags and named traditional differences [1–5] retained; no English rewrite.",
     "15.1–15.6 retain LORD ENDURING ASHVATTHA ROOTS ABOVE BRANCHES BELOW/LEAVES VEDIC HYMNS/KNOW TREE KNOW VEDAS, worldlyexistence/sourceworldaction sacredteaching. BELOW AND ABOVE BRANCHES GUNA NOURISHED/SENSEOBJECTS NEW SHOOTS/FURTHERROOTS HUMANWORLD DOWN/ACTION BINDING, qualitiesenjoymentkarma systemcommandcut. FORM END BEGINNING FIRM FOUNDATION NOT GRASPED HERE/DEEPLY ROOTED/STRONG NONATTACHMENT WEAPON CUT, attachmentsevered stopsworldlyexistence repeatedbirth/nextsoughtgoal. THEN SEEK STATE ARRIVE NO RETURN/PRIMAL PERSON REFUGE/ANCIENT WORLDLY MOVEMENT FROMHIM, detachmentfollowedsource-refuge notmerelytreeeradication. NO PRIDE DELUSION/ATTACHMENT FAULT CONQUERED/CONSTANT SELF/DESIRES TURNEDAWAY/PLEASUREPAIN OPPOSITESFREE/UNDELUDED→IMPERISHABLE STATE, IS REACHED notonlyaccessiblepromise. NO SUN MOON FIRE ILLUMINE/REACH NO RETURN/HIS SUPREME ABODE, destinationbeyondordinarylightsbirth/laterlightssourcedHIM.",
     "15.7–15.11 retain ETERNAL PORTION HIM→LIVINGSELF BEINGWORLD/DRAWS SENSES MIND SIXTH NATURE, AMSHA portionrelationshipquestion; SHANKARA APPARENT DIVISION LIMITINGCONDITIONS/SUPREMESELF PARTLESS versus RAMANUJA REAL DEPENDENT CONSTITUENT LORD REALITY, bothnotcollapsed [3]. LORD BODY ACQUIRES OR LEAVES BODY/CARRIES THESE SENSES MIND/WIND SCENTS SOURCES restinglocations, sameSELF capacitiesCONTINUE DEATH REBIRTH. FIVE HEARING SIGHT TOUCH TASTE SMELL PLUS MIND/SELF EXPERIENCES OBJECTS, all5andmindnatureinstrument notitselfexperiencer. DELUDED NOT PERCEIVE DEPART REMAIN OR EXPERIENCE WITH GUNAS/KNOWLEDGE-EYE DO PERCEIVE, bodilydeathandexperienceboth. STRIVING YOGINS SEE SELF WITHIN/UNPREPARED SELVES DEFICIENT UNDERSTANDING EVEN STRIVE NO SEE, effortrequirespreparationDISCERNMENT notguaranteedbyeffortalone.",
@@ -85,8 +85,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "9d0c04fc142adfd6e6fa862277f5f4712b845c294f0802795c50613800d6b94f",
-  "correctionsAppliedAtCommitBaseline": "229b8dbc8542627bb2d310f3b3e757ef5572e3ff"
+  "correctionsAppliedAtCommitBaseline": "229b8dbc8542627bb2d310f3b3e757ef5572e3ff",
+  "verifiedSourceCommit": "48bf6a55e868ee9fa73332fd280d76ba09787d4f",
+  "commentarySourceCommit": "48bf6a55e868ee9fa73332fd280d76ba09787d4f"
 }

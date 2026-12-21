@@ -1,0 +1,86 @@
+{
+  "language": "ru",
+  "chapter": 2,
+  "versePairs": 72,
+  "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+  "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-02.md",
+  "translationSha256BeforeCorrections": "91fd3904bd257e6beccda3875c4d50c53bf2b5ac462789d4b4c0073be9327cd8",
+  "reviewedAtSourceCommit": "48bf6a55e868ee9fa73332fd280d76ba09787d4f",
+  "completeProseCompared": true,
+  "comparedVersePairs": 72,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all72 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all72 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–12/13–24/25–36/37–48/49–60/61–72. Proposed corrections clarify original-English-to-Russian provenance in excerpt, Explanation-method and Source2; Meaning-method already states English intermediary. Make the STATE of dejection, not an ambiguous male pronoun for Arjuna, the referent of all3 condemnations2.2; explicit vocative BHARATADESCENDANT2.10 avoids reading it as a name for Hrishikesha; ENDURING rather than merely continuous self2.14; FIT/READY for immortality rather than a moral worthiness claim2.15; immediate STIMULATION not possible irritation2.58; SUSTAINED rather than necessarily unbroken contemplation2.66. All other complete prose checked for claims and qualifiers. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain understandingSELF learningACTION/title,72verses detailedcontext, KRISHNA REBUKES FIGHTREFUSAL ETERNALSELF PERISHBODIES/KSHATRIYA DUTY FIGHT gainLOSS VICTORYDEFEAT UNATTACHED/NO FRUITDESIRE ACTION/STEADYWISDOM portrait. Alltags and both methods/named differingtraditions [1–3] preserved; English and original Sanskrit unchanged.",
+    "2.1–2.12 retain SANJAYA COMPASSION DISTRESS TEAREYES SORROW MIN D/MADHUSUDANA/endchapter1condition; BLESSEDLORD CRISISCONFUSION THREE condemnation UNWORTHYNOBLE AWAYHEAVEN DISHONOUR, stateofrefusal not sanitised. KLAIBYA UNMANLINESS IMPOTENCE/PARTHA PETTY HEARTWEAKNESS CASTOFF STAND ENEMYSCORCHER/familiarprowesscurrentcollapse. ARJUNA BHISHMA DRONA worthyREVERENCE ARROWS BATTLE eldersTEACHER/MADHUSUDANA ENEMYDESTROYER. BEGGINGBETTER THAN KILL GREATTEACHERS EVEN THEY MATERIALGAIN SEEK/PLEASURE BLOODSTAINED worldlykingdomrejected. NO KNOW BETTER CONQUER OR CONQUERED/DHRITARASHTRASON killedTHEN NOWISHLIVE. FAINTHEARTEDNESS fault NATUREOVERPOWERED DHARMA UNDERSTANDINGCONFUSED/DECISIVE TRULYGOOD DISCIPLE REFUGE INSTRUCT. PROSPEROUS UNRIVALLED EARTHKINGDOM OR GODLORDSHIP NO REMOVE SENSEDRYINGGRIEF. SANJAYA GUDAKESHA SCORCHER HRISHIKESHA GOVINDA identitydistinctions IWONTFIGHT SILENT. BETWEENARMIES GRIEVING ASIFSMILING qualifier BHARATAKINGADDRESS. GRIEVE UNWORTHYGRIEF WHILE WISDOMWORDS soundwise/wiseneitherLIVING NORDEAD grieve. NEVER I YOU RULERS NOTEXIST/NEVER ANY CEASE, allbodilydeathnotselfannihilation; SHANKARA plural DISTINCTBODIES ONESELF vs RAMANUJA LORD INDIVIDUALSELVES REAL DISTINCTION, bothENDURING existence [3].",
+    "2.13–2.24 retain EMBODIEDSELF CHILD YOUTH OLDAGE→OTHERBODY/STEADY unbewildered/rebirthalongsideonebodychange. SENSECONTACT coldHEAT PLEASUREPAIN transient COMEGO/ENDURE KUNTISON BHARATA vsENDURINGSELF. EQUANIMITY undisturbed contacts→FIT IMMORTALITY FOREMOSTMEN/endurance linkedliberation. SAT REAL EXISTENT NOCEASE vs ASAT UNREAL NONEXISTENT NOENDURING BEING/TRUTHSEERS boundary/selfbodiesapplication. ALLPERVADING INDESTRUCTIBLE IMPERISHABLE NONEDESTROY. BODIES END ETERNAL INDESTRUCTIBLE IMMEASURABLE SELF THEREFORE FIGHT BHARATA, imperishability explicitlybattleargument. SELFNEITHER KILLS NOR KILLED BOTHMISUNDERSTAND killingorbeingkilled/selfbody distinction not excuse reframed. NEVER BORN DIES/EXISTED NOCEASE UNBORN ETERNAL ENDURING ANCIENT BODYKILLED NOTSELF, ANCIENT qualifiedunborneternal notoldphysicalobject. KNOWER INDESTRUCTIBLE ETERNAL UNBORN IMPERISHABLE HOW KILL OR CAUSEKILL PARTHA/nonagent notdestroyed. WORN CLOTHES NEW CLOTHES sameWEARER continuityBODYREBIRTH. WEAPONS FIRE WATER WIND noCUT BURN WET DRY self immunity, all5 ETERNAL ALLPERVADING STABLE IMMOVABLE EVERLASTING vsbodychangebasisdontgrieve.",
+    "2.25–2.36 retain UNMANIFEST BEYOND ORDINARYTHOUGHT UNCHANGING KNOW DONTGRIEVE/notvisiblechangingobject. ALTERNATIVE EVENIF CONTINUALLY BORN DIE mightyarmed STILL DONTGRIEVE, hypothesis notasserted mainview. BORN DEATHCERTAIN DEAD BIRTHCERTAIN unavoidablecycle; UNMANIFEST BEGIN/END MANIFEST MIDDLE BHARATA whatlamentation; WONDER SEE SPEAK HEAR yetHEARING MAYNOT TRULYKNOW, no guaranteeunderstanding. ALL EMBODIEDSELVE S NEVERKILLABLE allwarriors/DONTGRIEVE ANY→switchkshatriyaduty. OWN DHARMA SVADHARMA KSHATRIYA NOTHING HIGHER RIGHTEOUSBATTLE DONTWAVER; UNSOUGHT BATTLE fortunate OPEN HEAVENGATE/PARTHA, spiritualreward explicit. IF NOTFIGHT→OWNDHARMA HONOUR ABANDON WRONGDOING SIN, KrishnaOPPOSITE ArjunakillingrelativeSIN conclusion. LASTING DISHONOUR PEOPLE TALK/ESTEEMED DISGRACE WORSEDEATH; GREATCHARIOTWARRIORS interpretWITHDRAWALFEAR/highregardnowLIGHTREGARD, theirjudgmentvsArjunareasons; ENEMIES UNSPEAKABLEWORDS BELITTLEABILITY greaterPAINquestion.",
+    "2.37–2.48 retain KILLED HEAVEN VICTORIOUS EARTHENJOY/KUNTISON STAND DETERMINEDFIGHT bothoutcomes supportbattle. ALLPAIRS PLEASUREPAIN GAINLOSS VICTORYDEFEAT EVEN THENBATTLE→NOSIN, connects fightcommand yoga. SELFUNDERSTANDING SANKHYA nowYOGA/PARTHA JOIN UNDERSTANDING→CAST ACTIONBONDAGE; NOBEGINNING LOST NOCONTRARYSETBACK evenLITTLE DHARMA GREATFEAR PROTECT/BUDDHIYOGA introduced. KURU RESOLUTE SINGLEAIM vs IRRESOLUTE endlessbranches/desirepursuitsritualpromises dividedattention. UNDISCERNING FLOWERY VEDICPRONOUNCEMENT DELIGHT NOTHINGBEYOND/PARTHA, desireHEAVEN SPECIALRITES ACTIONFRUIT REBIRTH ENJOYPOWER, fullsentence42–44 attachmentmindsCAR RIEDAWAY→RESOLUTE UNDERSTANDING NOT ESTABLISHED concentration. VEDAS THREEGUNAS GO BEYOND ARJUNA/OPPOSITEPAIRS FREE CLARITYSTEADY NO ACQUISITIONPRESERVATION ANXIETY SELFESTABLISHED allcommands. UNDERSTANDING BRAHMIN ALLVEDAS WELL WATER ALLSIDES, comprehensiveknowledge overseparatebenefits. ACTIONALONE SPHERE NEVERFRUITS/noFRUITMOTIVE/noINACTIONATTACH all4relatedinstructions not giving licence toinaction. ESTABLISHED YOGA PERFORM RELINQUISH ATTACH DHANANJAYA/SUCCESSFAILURE EVENNESS ITSELF YOGA.",
+    "2.49–2.60 retain FRUITACTION FARLOWER BUDDHIYOGA DHANANJAYA REFUGE UNDERSTANDING RESULTS MOTIVE PITIABLE. JOIN UNDERSTANDING LEAVE BOTH GOOD BAD KARMA HERE YOGASKILL ACTION definednonbindingresultsappropriation, MERIT AND WRONGDOING evenDESIRABLE karma REBIRTH continuance. WISE FRUITS RELINQUISH BIRTHBONDAGE FREE→BEYONDAFFLICTION repeatedembodimentliberation not only mentalwellbeing. DELUSIONTHICKET CROSS→DISPASSION HEARD YETTOHEAR competingritualpromisesprescriptionscontext42–46; HEARINGBEWILDERED UNDERSTANDING UNMOVING CONCENTRATION→YOGA/inwardmaturityordinaryconduct. ARJUNA KESHAVA STEADYWISDOM CONCENTRATED SPEAKS SITS MOVES questions, answerbroaderdesiresteadinesssensepossession. BLESSEDLORD ALL MINDDESIRES ABANDON SELFCONTENT THROUGHSELF PARTHA STEADYWISDOM, no replacing selfwithpossessions. SUFFERING UNSHAKEN NOP LEASURECRAVING NOATTACH FEAR ANGER STEADYSAGE; CLINGNOWHERE FAVOURABLEUNFAVOURABLE neitherEXULT HATE/fortuneencounterscontinue. TORTOISE WITHDRAW ALLSIDES SENSEOBJECTS, attentionindependence immediateSTIMULATION/availablewithdrawalcapacity pluslater GOVERNED ENGAGEMENT bothpreserved. ABSTAIN objectsRECEDE BUTTASTE REMAINS/EVENRASA CEASE HIGHERREALITY SEEN, outwardcontact vsinwardattraction/knowledgeandrestraintboth. EVEN DISCERNING STRIVING KUNTISON TURBULENTSENSES FORCIBLY CARRYMIND/POSSIBILITYcan retained not guarantee failure.",
+    "2.61–2.72 retain RESTRAIN ALLSENSES COLLECTED HIM HIGHESTAIM→STEADYWISDOM/controlattentionSELFknowledge devotion already here relationteacher laterchapters. DWELL SENSEOBJECTS→ATTACHMENT→DESIRE→ANGER and imaginedfulfilment possessionobstacle account, attentionbeforeaction. ANGER→BEWILDERMENT→MEMORYCONFUSION→UNDERSTANDINGRUIN→LOST/perishes Explanation unsoftened, causalorder intact. DISCIPLINED MOVE AMONGOBJECTS selfgovernedSENSES NOATTRACTIONAVERSION→PRASADA CLARITY CALM SERENITY, BOTH withdrawalengagementneededlife. SERENITY→ALLSUFFERING END/UNDERSTANDING SOON FIRMLYESTABLISHED. UNCOLLECTED NO SETTLED UNDERSTANDING NO SUSTAINED CONTEMPLATION/noCONTEMPLATION noPEACE/noPEACE whenceHAPPINESS alldependencies. MIND WANDERINGSENSES FOLLOW→WISDOMAWAY WIND BOAT WATER/losessteer whileworldchanging/guidancepurpose. THEREFORE ALLSIDES SENSESRESTRAINED→STEADYWISDOM MIGHTYARMED strength recalledattentionsteadiness/2.54answer. ALLBEINGS NIGHT selfcontrolledWAKE/BEINGS WAKE sageNIGHT reversedimage selfknowledgevssensepreoccupation. FULL UNMOVED OCEAN RIVERS ENTER desiresenterPERSON PEACE vs DESIREFULFILMENTLONGER NOPEACE, not claimingnosenseobjectsseen. ALLDESIRES GIVEUP NOCRAVING NOPOSSESS EGOCLAIM→PEACE/MINE ownership I egoidentity explicitly distinguished. BRAHMAN GROUNDEDSTATE PARTHA ATTAINED NO DELUSION REMAIN EVEN ATDEATH→BRAHMANLIBERATION/endgoalsteadyunderstandingdesirelessness.",
+    "All3 complete Sources retain Sanskrit gita-gita revisionc6fce39595445768876ddbb8d1268a9c935e1d2b/displayedDEVANAGARI generatedIAST/localtranscriptioncorrections/NO modernupstream translationcommentary/UNLICENSE. TELANG1882 SBE VIII ChapterII publicdomain sequence/terminology/neworiginalEnglish Sanskrit-based prose translatedRussian not reproduction. SHANKARA RAMANUJA originalSanskrit2.12 differing PLURALlanguage readings specificallyidentified/modernproject grammar consulted ONLY SPECIFIC Sanskritforms. All4URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "excerpt: 'Оригинальное изложение смысла и подробное пояснение контекста всех 72 стихов второй главы Гиты.'",
+      "after": "excerpt: 'Русский перевод оригинального английского изложения смысла и подробного пояснения контекста всех 72 стихов второй главы Гиты.'",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Представленные здесь смыслы и пояснения написаны заново на основе показанного санскрита, а не воспроизводят перевод Теланга.",
+      "after": "Представленные здесь смыслы и пояснения переведены с оригинальных английских текстов, написанных заново на основе показанного санскрита, а не воспроизводят перевод Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "Он называет его недостойным благородных",
+      "after": "Он называет это состояние недостойным благородных",
+      "occurrences": 1
+    },
+    {
+      "before": "Хришикеша сказал, словно улыбаясь, потомок Бхараты.",
+      "after": "Хришикеша сказал, словно улыбаясь, о потомок Бхараты.",
+      "occurrences": 1
+    },
+    {
+      "before": "непрерывному Я",
+      "after": "непреходящему Я",
+      "occurrences": 1
+    },
+    {
+      "before": "достоин бессмертия",
+      "after": "готов к бессмертию",
+      "occurrences": 1
+    },
+    {
+      "before": "достойным бессмертия",
+      "after": "готовым к бессмертию",
+      "occurrences": 1
+    },
+    {
+      "before": "непосредственного раздражения",
+      "after": "непосредственной стимуляции",
+      "occurrences": 1
+    },
+    {
+      "before": "непрерывного созерцания",
+      "after": "устойчивого созерцания",
+      "occurrences": 2
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter2."
+}

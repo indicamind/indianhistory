@@ -1,0 +1,54 @@
+{
+  "language": "ru",
+  "chapter": 1,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+  "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-01.md",
+  "translationSha256BeforeCorrections": "83c755583baac22db74fb937714c3c220ddac19a898a91ce0e62f7054b60c43f",
+  "reviewedAtSourceCommit": "48bf6a55e868ee9fa73332fd280d76ba09787d4f",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all47 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–12/13–24/25–36/37–47. Proposed corrections clarify original-English-to-Russian provenance in excerpt, Explanation-method and Source2; retain already explicit English-intermediary Meaning-method; translate IN PARTICULAR as especially rather than imposing first-priority hierarchy1.11. Other complete prose retains source claims and qualifiers without substantive changes. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction preserve warriorstops/allopeningverses, Dhritarashtra→Sanjaya armyquestion, leadersformationsconches, Arjuna chariotbetween armies/relatives teachers/refusesfight/SIN FAMILYDUTIES VARNALINEAGES ANCESTORS/endsbowgrief. Alltagsandnamedinterpretationmethod [1–3] retained, original English and Sanskrit untouched.",
+    "1.1–1.12 retain DHRITARASHTRA MYSONS vs PANDUSONS bothKURULINEAGE/KURUKSHETRA DHARMAFIELD eagerfight/whatdiddo, SANJAYA DURYODHANA seesPANDAVA FORMATION approachesDRONA TEACHER. DRUPADASON DHRISHTADYUMNA DRONA INTELLIGENTPUPIL OPPOSINGCOMMANDER; YUYUDHANA VIRATA DRUPADA equal BHIMA ARJUNA GREATBOWMEN/MAHARATHA greatchariotwarrior; DHRISHTAKETU CHEKITANA POWERFUL KASHIKING PURUJIT KUNTIBHOJA SHAIBYA OUTSTANDING; BRAVE YUDHAMANYU VIGOROUS UTTAMAUJAS SUBHADRAS ABHIMANYU DRAUPADISONS allgreatchariotwarriors youngerPandavageneration. DRONA FOREMOST TWICEBORN BRAHMIN secondbirth RELIGIOUSINITIATION/ownleaders DRONA BHISHMA KARNA VICTORIOUS KRIPA ASHVATTHAMA VIKARNA SOMADATTASON allnamed. OTHERHEROES LIVES FOR DURYODHANA weapons battleSKILL. APARYAPTAM keydifference INSUFFICIENT vs UNLIMITED/anxiety vs boast, SHRIDHARA unablemeetopponent vs BALADEVA IMMEASURABLE, Meaning FIRSTreading BOTHsameSanskrit/eitherread nextprotectBhishma [2,3]. ALL appointed APPROACHES protect BHISHMA IN PARTICULAR/sharedcommandertask. VALIANT KURU ELDER GRANDSIRE BHISHMA lionroar conch DELIGHTS DURYODHANA before armyresponse.",
+    "1.13–1.24 retain CONCHES KETTLEDRUMS SMALLDRUMS HORNS simultaneousUPROAR; MADHAVA KRISHNA PANDUSON ARJUNA WHITEHORSE GREATCHARIOT DIVINECONCHES. HRISHIKESHA PANCHAJANYA/DHANANJAYA DEVADATTA/BHIMA VRIKODARA GREATPAUNDRA bothstrengthsize; KING KUNTISON YUDHISHTHIRA ANANTAVIJAYA/NAKULA SUGHOSHA/SAHADEVA MANIPUSHPAKA allfivebrothers. KASHIKING GREATARCHER/SHIKHANDI GREATCHARIOTWARRIOR/DHRISHTADYUMNA VIRATA UNDEFEATED SATYAKI listcontinues/DRUPADA DRAUPADISONS SUBHADRAMIGHTYARMSON ABHIMANYU eachconch/LORDEARTH SanjayaaddressDHRITARASHTRA. SOUND SKY EARTH TEARS DHRITARASHTRAPEOPLE HEARTS/fearcourage beforefight. ARJUNA MONKEYBANNER raisesbow asWEAPONCLASHBEGIN/requ eststillfightingintent. OKING SANJAYAtransition ARJUNA HRISHIKESHA ACHYUTA chariotBETWEEN ARMIES, distinguishspeakeraddress fromArjunarequest. inspectBOTH formations whomcontend/purposecontinuation1.23; ILLMINDED DHRITARASHTRASON DURYODHANA supportersPLEASEHIM Arjunaownassessment. SANJAYA GUDAKESHA HRISHIKESHA EXCELLENTCHARIOT betweenarmies BHARATADESCENDANT addressesking notArjuna.",
+    "1.25–1.36 retain BEFORE BHISHMA DRONA OTHER RULERS KRISHNA PARTHA LOOK KURUS/COMMONLINEAGE elderteacher. ARJUNA FATHERS GRANDFATHERS TEACHERS MATERNALUNCLES BROTHERS SONS GRANDSONS FRIENDS/fathersgeneration OWN PANDU ALREADYDEAD. FATHERSINLAW WELLWISHERS BOTHARMIES/KUNTISON relativesconnectionsbothsides. DEEPCOMPASSION SORROW beginsKRISHNASEEOWNPEOPLE eagerfight/continuation bodilyeffects four LIMBSFAIL DRYMOUTH TREMBLE HAIRRAISED, then GANDIVASLIPS SKINBURN CANTSTAND MINDREELS/SEEMS qualifier. ADVERSESIGNS KESHAVA NO GOOD KILL OWN inbattle/physicaldistress→reasonedrefusal. NO VICTORY KINGSHIP PLEASURES desiredKRISHNA/KINGDOM ENJOYMENT EVENLIFE USE? GOVINDA; relativesforwhoseSAKE wantedrewardriskLIVES POSSESSIONS. TEACHERS FATHERS SONS GRANDFATHERS MATERNALUNCLES FATHERSINLAW GRANDSONS BROTHERSINLAW OTHERRELATIVES, sharingrewardswouldkillthosepeople. MADHUSUDANA WONTKILL EVENIF THEYKILL HIM/NOTEVEN THREEWORLD SOVEREIGNTY MUCHLESS EARTH, fullrefusal. JANARDANA KILL DHRITARASHTRASON AGGRESSORS→SIN OWN SIDE noJOY, bothAGGRESSORS andFAMILY/SINFUL qualifiersretained.",
+    "1.37–1.47 retain THEREFORE DONTKILL OWNRELATIVES HOWHAPPY MADHAVA. OPPONENTGREED BLINDED FAMILYDESTRUCTION FRIENDSBETRAYAL wrongsin/continuation WE CLEARSEE HARM oughtTURN FROM SIN JANARDANA/asymmetryawareness. KULA DHARMA LONGSTANDING INHERITED DUTIES RITES TRADITIONS PERISH WHOLEFAMILY ADHARMA, socialandritualclaimsattributedARJUNA. ADHARMA→WOMEN FAMILY CORRUPTION→VARNA SANKARA INTERMIX/VRISHNIDESCENDANT/femalebehaviour DISTINCTVARNALINEAGES continued explicitly retained, no modern reframing. INTERMIX→HELL FAMILYDESTROYERS AND FAMILY/ANCESTORSFALL riceballwaterOFFERINGSCEASE affectsdeadandliving. FAULTS FAMILYDESTROYERS→VARNAMIX→JATI SOCIALGROUPDUTIES KULA FAMILYDUTIES UPROOT socialritualorder. WEHAVEHEARD JANARDANA tradition FAMILYDUTYDESTROYED HELLSTAY INDEFINITE/ANIYATAM thiseditionreading duration explicitly not eternal [textprose]. GREAT SIN WEOWN included/self GREED KINGSHIPPLEASURE →OWNKILL samegreedaccusation1.38nowappliedwe. BETTER ARMEDSONS KILL HIM UNARMED UNRESISTING thanfightfamily strongestrefusal. SANJAYA resumes ARJUNA SITS CHAR IOT BATTLEFIELD BOWANDARROWS LETFALL MINDSORROW/actionexpressesrefusal/KRISHNAREPLY2 beginsstillcondition.",
+    "All3 complete Sources retain GITA1 Sanskrit gita-gita revisionc6fce39595445768876ddbb8d1268a9c935e1d2b UNLICENSE/local transcription Unicode ordering corrections/Roman generateddirect DISPLAYEDDEVANAGARI notanotheredition/NO upstream moderntranslations wordmeaningscommentary. TELANG1882 SBE VIII ChapterI publicdomain narrativevocabularycomparison/neworiginalEnglish meaningsandexplanations translatedRu notTelangphrasing. SHRIDHARA BALADEVA Sanskritcommentary1.10 researchproject grammaticalanalysis/INSUFFICIENT vs UNLIMITED APARYAPTAM identifiedExplanation/modernanalysis ONLYthatcomparison. All4URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "  Оригинальное изложение смысла каждого стиха первой главы Гиты\n  с объяснением его контекста.",
+      "after": "  Русский перевод оригинального английского изложения смысла каждого стиха\n  первой главы Гиты с объяснением его контекста.",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Приведённые выше изложения смысла и пояснения написаны заново; они не воспроизводят формулировки Теланга.",
+      "after": "Приведённые выше изложения смысла и пояснения переведены с оригинальных английских текстов, написанных заново; они не воспроизводят формулировки Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "должны прежде всего защищать Бхишму",
+      "after": "должны особо защищать Бхишму",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter1."
+}

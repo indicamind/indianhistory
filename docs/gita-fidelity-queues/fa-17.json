@@ -1,0 +1,104 @@
+{
+  "language": "fa",
+  "chapter": 17,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+  "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-17.md",
+  "translationSha256BeforeCorrections": "aaffb1107dbbb35c6d25389f0c89d00c9d65f00db3e68ebd12a9dfe1a5a57f3e",
+  "reviewedAtSourceCommit": "9b65d154701de01dd69b5b32844dddc8c79b564c",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, method and Source2; EGO rather than only selfishness17.5–6; SUSTAINING rather than merely strengthening17.8; distinct HOT and PUNGENT rather than pungent and unpleasant17.9, and STRONG sensory qualities; correct dakshina transliteration17.13; TWICE-BORN ENTITLED to Vedic initiation rather than merely worthy17.14; SEXUAL CONTINENCE rather than general sexual piety17.14; RECOGNITION rather than fame17.18; DELUDED obstinacy rather than obstinacy misleading someone else17.19; explicit WITHOUT FAITH rather than adjective faithless in introduction/17.28. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain original approved English subject matter, faith-food-sacrifice-austerity-giving-OmTatSat sequence; Arjuna worship without scriptural rules question; all3 qualities; ending ASAT without faith bears NO FRUIT HERE OR HEREAFTER. Tags, both commentary methods, named traditional distinctions and [1–3] kept. No rewriting English or softening source hierarchy.",
+    "17.1–17.7 retain ARJUNA SCRIPTURAL DIRECTIONS SET ASIDE BUT FAITH WORSHIP/WHICH SATTVA RAJAS TAMAS CONDITION, following scripture-authority claim; LORD THREEFOLD EMBODIED faith OWN DISPOSITION SVABHAVA, natureconductqualities applied faith. BHARATA descendant/INNER DISPOSITION PERSON FORMED OF FAITH IS WHAT FAITH IS, SATTVA here inward constitution not only one guna. SATTVIC worship GODS, RAJASIC YAKSHAS RAKSHASAS, TAMASIC DEPARTED SPIRITS HOSTS OF BEINGS; explicitly ranked as Krishna states. DREADFUL AUSTERITIES NOT SCRIPTURE PRESCRIBED/PRETENCE EGO DESIRE ATTACHMENT motives/continuation17.6. SENSELESSLY TORMENT BODY ELEMENTS AND HIM INDWELLING/BOTH INJURIES/DESTRUCTIVE ASURIC RESOLVE, not reducing divinity to psychology or modern judgment. FOOD preference SACRIFICE AUSTERITY GIVING EACH THREEFORMS/HEAR differences/qualities motive manner where specified.",
+    "17.8–17.14 retain all6 food effects LIFE VITALITY STRENGTH HEALTH HAPPINESS SATISFACTION and4 qualities JUICY NOURISHING SUSTAINING PLEASING/sattvic preference. EXCESSIVE applies BITTER SOUR SALTY HOT PUNGENT DRY BURNING; PAIN DISTRESS ILLNESS/RAJASIC desire restless activity. TAMASIC food STOOD TOO LONG LOST TASTE PUTRID STALE/OTHERS LEFTOVERS RITUALLY IMPURE; UCCHISHTA meal leavings/AMEDHYA impure OR unsuitable sacrifice. SATTVIC sacrifice PRESCRIBED RULE NO REWARD EXPECTATION settled thought OUGHT OFFER/BOTH rule and motive required. RAJASIC reward OR display bestBHARATAS/religiousstandingpretence. TAMASIC sacrifice lacks all5 PRESCRIBED PROCEDURE FOOD DISTRIBUTION MANTRAS OFFICIANT GIFTS FAITH/dakshina explanation. BODY austerity HONOUR GODS TWICEBORN TEACHERS WISE/PURITY STRAIGHTFORWARDNESS BRAHMACHARYA NONINJURY; twiceborn BRAHMIN KSHATRIYA VAISHYA classes ENTITLED VEDIC INITIATION retained explicitly/unsoftened/sexual continence/body speech mind sequence.",
+    "17.15–17.22 retain SPEECH NONAGITATING TRUTHFUL PLEASING BENEFICIAL plus REGULAR SACRED RECITATION AND STUDY/all requirements ordinary and religiousspeech; MIND SERENITY GENTLENESS SILENCE SELFRESTRAINT PUREINTENTION, SILENCE thoughtrestraint AND absenceofspeech. THREEFOLD austerity DEEPFAITH DISCIPLINED PEOPLE NOREWARDS SATTVIC/inwardmotive and disciplines. RAJASIC RECOGNITION HONOUR REVERENCE WITH PRETENCE Meaning AND vs Explanation OR retained; UNSTABLE IMPERMANENT/esteemofothers. TAMASIC DELUDED OBSTINACY SELF TORMENT OR DESTROY ANOTHER, enemy destruction motive explicitly condemned. SATTVIC gift OUGHT GIVE NORETURN EXPECTED PROPER PLACE TIME WORTHY RECIPIENT/PATRA fittingqualified allcriteria. RAJASIC repayment reward OR GRUDGING/claimonfruit OR resentmentparting. TAMASIC IMPROPER PLACE AND TIME Meaning vs OR Explanation preserved/UNSUITABLE RECIPIENT NORESPECT CONTEMPT allrequirements.",
+    "17.23–17.28 retain OMTATSAT THREEFOLD BRAHMAN DESIGNATION remembered/ancient BRAHMINS VEDAS SACRIFICES ESTABLISHED THROUGH IT; ORIGIN AUTHORITY VEDIC PRACTICE [3]. OM spoken ALWAYS BEGINS prescribed sacrifice giving austerity among those SPEAK BRAHMAN. TAT THAT spoken LIBERATIONSEEKERS VARIOUS sacrificeausteritygifts NO FRUITS AIM/acts referred BRAHMAN ratherreward/relinquishmentresults. SAT BEING REALITY GOODNESS COMMENDABLE ACTION/PARTHA, third designation extends religiousacts. SAT STEADFASTNESS IN ALL3 and ACTION FOR PURPOSE, continuedpractice/servingacts. WITHOUT FAITH ANY offering gift austerity OR OTHER ACTION ASAT/PARTHA/NO WORTH HEREAFTER OR HERE; Explanation explicitly denies afterdeath andthislife value, FAITH NECESSARY for efficacy alongside observances/motives, not generic positiveintent replacing textual assertion.",
+    "All3 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local corrections/no modern upstream translation-commentary/Unlicense; TELANG1882 SBE VIII ChapterXVII public-domain sequence/terminology, original English Sanskrit-based writing translated Persian not Telang reproduction. Classical Sanskrit commentaries17.23 opening OM THREEFOLD designation relation VEDIC practices checked verse and discussion, exact Bhagavadgita.eu reference. All4 URLs, numerals, citations, metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  معنای تازه و توضیح زمینه‌محور هر بیت دربارهٔ ایمان، خوراک، قربانی، ریاضت، بخشش و «اُم تَت سَت».",
+      "after": "  معنا و توضیح زمینه‌ایِ هر بیت دربارهٔ ایمان، خوراک، قربانی، ریاضت، بخشش و «اُم تَت سَت»،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر بخش **معنا** متن سانسکریت را به فارسی برمی‌گرداند.",
+      "after": "هر بخش **معنا** برگردان فارسیِ ترجمهٔ انگلیسیِ متن سانسکریت را ارائه می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتهٔ اصلی بر پایهٔ سانسکریتِ نمایش‌داده‌شده‌اند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "خودخواهی",
+      "after": "منیت",
+      "occurrences": 3
+    },
+    {
+      "before": "نیروبخش",
+      "after": "قوت‌رسان",
+      "occurrences": 2
+    },
+    {
+      "before": "تند، زننده",
+      "after": "داغ، تند",
+      "occurrences": 2
+    },
+    {
+      "before": "ویژگی‌های حسیِ تند",
+      "after": "ویژگی‌های حسیِ شدید",
+      "occurrences": 1
+    },
+    {
+      "before": "*داکشیکا* (داکشینا)",
+      "after": "*داکشینا*",
+      "occurrences": 1
+    },
+    {
+      "before": "شایستهٔ تشرفِ ودایی‌اند",
+      "after": "حقِ تشرفِ ودایی دارند",
+      "occurrences": 1
+    },
+    {
+      "before": "پرهیزگاریِ جنسی",
+      "after": "خویشتن‌داریِ جنسی",
+      "occurrences": 1
+    },
+    {
+      "before": "شهرت",
+      "after": "شناخته‌شدن",
+      "occurrences": 2
+    },
+    {
+      "before": "لجاجتِ گمراه‌کننده",
+      "after": "لجاجتِ برخاسته از پندارِ نادرست",
+      "occurrences": 2
+    },
+    {
+      "before": "بی‌ایمان",
+      "after": "بدونِ ایمان",
+      "occurrences": 3
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter17."
+}

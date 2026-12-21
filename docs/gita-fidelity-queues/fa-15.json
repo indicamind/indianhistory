@@ -1,0 +1,89 @@
+{
+  "language": "fa",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "5023601163bbed687b044709ce4d7150061fe20bfa8ecbdb8fbb827aaf24afa9",
+  "reviewedAtSourceCommit": "9b65d154701de01dd69b5b32844dddc8c79b564c",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; repair14 malformed IMPERISHABLE compounds without changing PERISHABLE; preserve actual IS REACHED rather than availability15.5, scents resting locations rather than places of peace15.8, discernment spelling15.11, CAUSAL-power spelling15.16, I TAUGHT rather than I learnt15.20, and SOME food-category variation without adding SLIGHT in Source5. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain TREE SUPREME PERSON/everyverse TREE WORLDLY EXISTENCE LIVINGSELF SUPREMEPERSON, INVERTED ASHVATTHA/CUT NONATTACHMENT WEAPON, livingSELF relationHIM/MOVE BODIES/HIS SUN EARTH FOOD MEMORY presence/PERISHABLE IMPERISHABLE SUPREME PERSON DISTINCTION close. Tags and named traditional differences [1–5] retained; no English rewrite.",
+    "15.1–15.6 retain LORD ENDURING ASHVATTHA ROOTS ABOVE BRANCHES BELOW/LEAVES VEDIC HYMNS/KNOW TREE KNOW VEDAS, worldlyexistence/sourceworldaction sacredteaching. BELOW AND ABOVE BRANCHES GUNA NOURISHED/SENSEOBJECTS NEW SHOOTS/FURTHERROOTS HUMANWORLD DOWN/ACTION BINDING, qualitiesenjoymentkarma systemcommandcut. FORM END BEGINNING FIRM FOUNDATION NOT GRASPED HERE/DEEPLY ROOTED/STRONG NONATTACHMENT WEAPON CUT, attachmentsevered stopsworldlyexistence repeatedbirth/nextsoughtgoal. THEN SEEK STATE ARRIVE NO RETURN/PRIMAL PERSON REFUGE/ANCIENT WORLDLY MOVEMENT FROMHIM, detachmentfollowedsource-refuge notmerelytreeeradication. NO PRIDE DELUSION/ATTACHMENT FAULT CONQUERED/CONSTANT SELF/DESIRES TURNEDAWAY/PLEASUREPAIN OPPOSITESFREE/UNDELUDED→IMPERISHABLE STATE, IS REACHED notonlyaccessiblepromise. NO SUN MOON FIRE ILLUMINE/REACH NO RETURN/HIS SUPREME ABODE, destinationbeyondordinarylightsbirth/laterlightssourcedHIM.",
+    "15.7–15.11 retain ETERNAL PORTION HIM→LIVINGSELF BEINGWORLD/DRAWS SENSES MIND SIXTH NATURE, AMSHA portionrelationshipquestion; SHANKARA APPARENT DIVISION LIMITINGCONDITIONS/SUPREMESELF PARTLESS versus RAMANUJA REAL DEPENDENT CONSTITUENT LORD REALITY, bothnotcollapsed [3]. LORD BODY ACQUIRES OR LEAVES BODY/CARRIES THESE SENSES MIND/WIND SCENTS SOURCES restinglocations, sameSELF capacitiesCONTINUE DEATH REBIRTH. FIVE HEARING SIGHT TOUCH TASTE SMELL PLUS MIND/SELF EXPERIENCES OBJECTS, all5andmindnatureinstrument notitselfexperiencer. DELUDED NOT PERCEIVE DEPART REMAIN OR EXPERIENCE WITH GUNAS/KNOWLEDGE-EYE DO PERCEIVE, bodilydeathandexperienceboth. STRIVING YOGINS SEE SELF WITHIN/UNPREPARED SELVES DEFICIENT UNDERSTANDING EVEN STRIVE NO SEE, effortrequirespreparationDISCERNMENT notguaranteedbyeffortalone.",
+    "15.12–15.16 retain SUN WHOLEWORLD LIGHT/MOON FIRE RADIANCE ALL HIS, illumineearthplantfoodpowers. ENTER EARTH HISPOWER SUSTAIN/AS SOMA NOURISHING SAP ALL PLANTS, SOMA understoodMOON inExplanation/earthsupportvegetation DIVINE ACTION [5], no modern scientific reinterpretation. UNIVERSAL FIRE LIVINGBODIES/PRANA APANA VITALBREATHS/FOURFOODS DIGEST, Explanation digestivefire andsuchas CHEW DRINK LICK SUCK modes/traditionalcategorisationvariation [5]. EVERYHEART HE/MEMORY KNOWLEDGE AND DISAPPEARANCE FROMHIM/HIM ALONE ALLVEDA KNOW/MAKER VEDANTA/KNOWER VEDAS, knowingfaculty AND knowledgegoal. TWO PERSONS WORLD PERISHABLE IMPERISHABLE/ALL BEINGS PERISHABLE/UNCHANGEDSTANDING IMPERISHABLE, KSHARA AKSHARA exactidentification DEBATED. SHANKARA SECOND UNMANIFEST CAUSAL POWER versus RAMANUJA BOUND AND LIBERATED SELVES; OTHERS CHANGING BODIES ENDURING EXPERIENCER. All3readings distinguished [4]/nextsupremepersonFURTHERdistinction.",
+    "15.17–15.20 retain HIGHEST PERSON ANOTHER/SUPREME SELF/IMPERISHABLE LORD ENTERS SUSTAINS THREEWORLDS/DISTINCT BOTH perishableimperishable categories notmerged. HE TRANSCENDS PERISHABLE/EVEN HIGHER IMPERISHABLE→WORLD VEDA CELEBRATED SUPREME PERSON/PURUSHOTTAMA, highest3 namedKRISHNA. WHO KNOWS HIM THISWAY UNDELUDED SUPREMEPERSON→KNOW WHOLE/WHOLE BEING WORSHIP/BHARATA, supremacyknowledge complete devotion relationperishableimperishablelivingSELF. HE TAUGHT MOST SECRET TEACHING/SINLESS/UNDERSTAND→TRULY WISE/ACCOMPLISHED WHAT OUGHT/BHARATA, treeworldexistence/nonattachmentrelease/selfrelation/Krishna BOTH CATEGORIES transcendence allgathered.",
+    "All5 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXV public domain sequence/terminology, original English Sanskrit-based prose translated Persian not Telang reproduction. SHANKARA RAMANUJA15.7 AMSHA and livingSELF DIVINE relation differentaccounts. Traditional15.16 PERISHABLE IMPERISHABLE differentidentifications/explanationdistinguishes. Traditional15.13–14 SOMA MOON FOUR FOOD CONSUMPTION MODES/SOME categoryvariation notassertedslight. All6 URLs, citations, numerals, metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  معنای تازه و توضیح زمینه‌محور هر بیت دربارهٔ درخت هستیِ دنیوی، خویشتنِ زنده و شخص برین.",
+      "after": "  معنا و توضیح زمینه‌ایِ هر بیت دربارهٔ درخت هستیِ دنیوی، خویشتنِ زنده و شخص برین،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر بخش **معنا** متن سانسکریت را به فارسی برمی‌گرداند.",
+      "after": "هر بخش **معنا** برگردان فارسیِ ترجمهٔ انگلیسیِ متن سانسکریت را ارائه می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتهٔ اصلی بر پایهٔ سانسکریتِ نمایش‌داده‌شده‌اند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "فناپذیرناپذیر",
+      "after": "فناناپذیر",
+      "occurrences": 14
+    },
+    {
+      "before": "جایگاهِ فناناپذیر در دسترسِ کسانی است که",
+      "after": "کسانی به جایگاهِ فناناپذیر می‌رسند که",
+      "occurrences": 1
+    },
+    {
+      "before": "جایگاهِ آرامشِشان",
+      "after": "جایگاه‌هایشان",
+      "occurrences": 1
+    },
+    {
+      "before": "آمادگی و تمیزِ لازم",
+      "after": "آمادگی و تمییزِ لازم",
+      "occurrences": 1
+    },
+    {
+      "before": "نیروی علیِ ناپدیدار",
+      "after": "نیروی علّیِ ناپدیدار",
+      "occurrences": 1
+    },
+    {
+      "before": "بدین سان این نهانی‌ترین آموزه را آموختم",
+      "after": "بدین سان این نهانی‌ترین آموزه را آموزش دادم",
+      "occurrences": 1
+    },
+    {
+      "before": "با اندکی تفاوت در مقوله‌های به‌کاررفته",
+      "after": "با تفاوت‌هایی در مقوله‌های به‌کاررفته",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter15."
+}

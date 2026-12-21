@@ -1,0 +1,89 @@
+{
+  "language": "fa",
+  "chapter": 14,
+  "versePairs": 27,
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-14.md",
+  "translationSha256BeforeCorrections": "14c4c32c25861a98aaca419dbdd3eb2e250a18ec6999bbbe7e72dea4d44be165",
+  "reviewedAtSourceCommit": "9b65d154701de01dd69b5b32844dddc8c79b564c",
+  "completeProseCompared": true,
+  "comparedVersePairs": 27,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all27 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; repair malformed IMPERISHABLE compound including its nominal form in introduction/14.5/14.27; distinguish CRAVING from GREED in14.7 and14.12 while preserving GREED14.17; BONDAGE rather than religious servitude14.9; AGENT/NONAGENT rather than possible activity/inactivity reading14.19; SELF-DRIVEN UNDERTAKINGS rather than restricting to selfish acts in14.25 Meaning, and ALL UNDERTAKINGS rather than all work in its Explanation. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain THREE STRANDS NATURE/everyverse QUALITIES FREEDOM BEYOND/SATTVA RAJAS TAMAS NATUREBORN BIND IMPERISHABLE EMBODIEDSELF, distinct CONDUCT KNOWLEDGE REBIRTH effects/RELEASE GUNAS/ARJUNA recognisebeyondperson/KRISHNA qualitiesandUNWAVERING DEVOTION HIM answer. Tags and named traditional differences [1–3] retained; no English rewrite or eliminating sattva bondage.",
+    "14.1–14.6 retain LORD AGAIN HIGHEST BEST KNOWLEDGE/ALL SAGES KNOW→SUPREME PERFECTION FROM HERE,3qualitiesbindingandtranscendence/freebirthcreation-distressdissolutionnext. KNOWLEDGE REFUGE/SADHARMYA LIKENESS HIS NATURE→NO BIRTH CREATION/NO DISTRESS DISSOLUTION, LIKENESS notassertedidentity/recurringcosmiccycle release. GREAT BRAHMAN HIS WOMB/HE SEED PLACES/ALL BEINGS BIRTH/BHARATA, generativenaturewomb anddivineseedconjunction. ALL FORMS ALL WOMBS/KUNTISON/GREAT BRAHMAN COMMON WOMB/HE SEEDGIVING FATHER, EVERY BEING despitebirthformdifferences/qualitiesbelongnature. SATTVA RAJAS TAMAS NATUREBORN/BIND IMPERISHABLE EMBODIEDSELF BODY/MIGHTYARMS, imperishability ALONE NOT freedom/happinessknowledge action heedlessnesslazysleep threebonds. SATTVA PURE ILLUMINES DISORDERFREE/YET HAPPINESS KNOWLEDGE ATTACHMENT BINDS/SINLESS, desirableconditionsSTILLbind andmusttranscend, clarityversusrajaspassiontamasignorance.",
+    "14.7–14.14 retain RAJAS PASSION ARISE WITH CRAVING ATTACHMENT/ACTION ATTACHMENT BIND/KUNTISON, activitydesiredresults/greedundertakingrestlessnesscraving signsincrease. TAMAS IGNORANCEBORN/ALL EMBODIED DELUDES/HEEDLESS LAZY SLEEP BIND/BHARATA, concealsknowledgeandneglect versusother2. SATTVA HAPPINESS ATTACH/RAJAS ACTION ATTACH/TAMAS COVERS KNOWLEDGE HEEDLESSNESS ATTACH/BHARATA, all3 BONDAGE rather than religiousservice. Each PREDOMINATES BY OVERCOMING OTHER TWO/BHARATA, all3permutationsandchangingstrength conditions knowledge/desire/activity/ignorance. ALL BODY GATES KNOWLEDGE LIGHT→SATTVA INCREASE, SENSES perceivedobjects/claritydistinguishingnexttwo contrast. GREED OUTWARD ACTIVITY UNDERTAKING WORK RESTLESSNESS CRAVING→RAJAS INCREASE/BEST BHARATAS, GREED acquisition versus CRAVING desiredobjects/restlessness noquiet distinction. TAMAS INCREASE NO LIGHT INACTIVITY HEEDLESS DELUSION/KURU DESCENDANT, ignorancepowersourcedvisiblesigns contrasted sattvaandgunasactivity. DIE SATTVA PREDOMINANT→PURE HIGHESTKNOWER WORLDS, favourable notULTIMATE FREEDOM ALL3 beyond.",
+    "14.15–14.21 retain DIE RAJAS→ACTIONATTACHED PEOPLE BIRTH/DIE TAMAS→DELUDED BIRTHFORMS, futureembodimentANDpresentconduct effects/qualityatdeath subsequentlife. GOOD ACTION PURE SATTVIC FRUIT/RAJAS SUFFERING/TAMAS IGNORANCE, favourablegoodfruit STILLthreefold domain/notliberation. SATTVA KNOWLEDGE/RAJAS GREED/TAMAS HEEDLESSNESS DELUSION IGNORANCE, sourceclarityacquisitionobscuration/nextdestinations. SATTVA UP/RAJAS MIDDLE/LOWEST TAMAS OPERATIONS DOWN, explicitrankeddestinations notsanitised. SEER NO AGENT OTHER THAN GUNAS/KNOW BEYOND THEM→HIS STATE, NATURE agency SELF nonagency/Ch13distinction notmereinaction. BEYOND BODYPRODUCING ALL3→BIRTH DEATH OLDAGE SUFFERINGFREE/IMMORTALITY, wholecosmiccycle release. ARJUNA LORD THREE QUESTIONS SIGNS CONDUCT HOW TRANSCEND/Ch2settledwisdomparallel/qualitiesariseceaseresponsenext.",
+    "14.22–14.27 retain LORD NO HATE ILLUMINATION ACTIVITY DELUSION WHEN ARISE/NO LONG WHEN CEASE/PANDAVA, sattvarajastamas effects ALL3/aversionandlongingfreedom. IMPARTIAL OBSERVER/UNSHAKEN GUNAS/FIRM GUNAS OPERATE, naturemovementsrecognised/selfnoidentification/previousappearance-disappearance linked. EQUAL PLEASURE PAIN/SELF ESTABLISHED/EARTH STONE GOLD SAME/STEADY PLEASANT UNPLEASANT/EQUAL BLAME PERSONAL PRAISE, allpairs/materialvaluesnotdisturb. HONOUR DISHONOUR/FRIEND ENEMY SIDES EQUAL/ALL SELF-DRIVEN UNDERTAKINGS RELINQUISHED Meaning versus ALL UNDERTAKINGS Explanation/desire-driven initiatives bindFRUITS, qualifierpreservedwithoutaddingmoralselfishnessrestriction. SERVE HIM UNWAVERING BHAKTIYOGA→GUNAS BEYOND/FIT BRAHMAN STATE notalreadyachieved/promiseundeviatingdevotion liberatesmortality. HE FOUNDATION IMMORTAL IMPERISHABLE BRAHMAN/ETERNAL DHARMA/COMPLETE HAPPINESS. SHANKARA INNERSELF recognised SUPREMESELF THROUGH KNOWLEDGE versus RAMANUJA LORD BASIS LIBERATEDSTATE HAPPINESS THROUGH UNWAVERING DEVOTION REFUGE, bothreadingsexplain26promise within DIFFERENT liberationaccounts [3], notcollapsed.",
+    "All3 complete Sources retain displayed Devanagari/generated IAST/gita-gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/no modern upstream translations-commentary/Unlicense. TELANG1882 SBE VIII ChapterXIV public domain sequence/terminology, original English Sanskrit-based prose translated Persian not Telang reproduction. SHANKARA RAMANUJA14.27 originalSanskrit DIFFERENT KRISHNA FOUNDATION BRAHMAN AND LIBERATION accounts. All4 URLs, citations, numerals, metadata IDs/sourceHash/textSourceHash unchanged. English and original Sanskrit untouched."
+  ],
+  "corrections": [
+    {
+      "before": "  معنای تازه و توضیح زمینه‌محور هر بیت دربارهٔ کیفیت‌های طبیعت و رهایی فراتر از آنها.",
+      "after": "  معنا و توضیح زمینه‌ایِ هر بیت دربارهٔ کیفیت‌های طبیعت و رهایی فراتر از آنها،\n  ترجمه‌شده از متن‌های اصیلِ تازه‌نوشتهٔ انگلیسی به فارسی.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر بخش **معنا** متن سانسکریت را به فارسی برمی‌گرداند.",
+      "after": "هر بخش **معنا** برگردان فارسیِ ترجمهٔ انگلیسیِ متن سانسکریت را ارائه می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "هر **توضیح** گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "after": "هر **توضیح** ترجمهٔ فارسیِ توضیح انگلیسی است که گفته‌ها، اصطلاحات و استدلال بیت را دنبال می‌کند.",
+      "occurrences": 1
+    },
+    {
+      "before": "معناها و توضیح‌های اینجا نوشتهٔ اصلی بر پایهٔ سانسکریتِ نمایش‌داده‌شده‌اند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "after": "معناها و توضیح‌های اینجا ترجمهٔ فارسیِ نوشته‌های اصیلِ انگلیسی‌اند که بر سانسکریتِ نمایش‌داده‌شده تکیه دارند، نه بازتولیدِ ترجمهٔ تلانگ.",
+      "occurrences": 1
+    },
+    {
+      "before": "فناپذیرناپذیر",
+      "after": "فناناپذیر",
+      "occurrences": 5
+    },
+    {
+      "before": "آزمندی",
+      "after": "ولع",
+      "occurrences": 6
+    },
+    {
+      "before": "تبیینِ بندگی",
+      "after": "تبیینِ دربندبودن",
+      "occurrences": 1
+    },
+    {
+      "before": "هیچ کنشگری جز کیفیت‌ها نبیند",
+      "after": "هیچ فاعلی جز کیفیت‌ها نبیند",
+      "occurrences": 1
+    },
+    {
+      "before": "طبیعت به‌عنوان کنشگر و خویشتن به‌عنوان غیرکنشگر",
+      "after": "طبیعت به‌عنوان فاعل و خویشتن به‌عنوان غیرفاعل",
+      "occurrences": 1
+    },
+    {
+      "before": "همهٔ کارهای برآمده از خودخواهی",
+      "after": "همهٔ اقدام‌های برآمده از انگیزه‌های شخصی",
+      "occurrences": 1
+    },
+    {
+      "before": "شخص همچنین همهٔ کارها را رها کرده",
+      "after": "شخص همچنین همهٔ اقدام‌ها را رها کرده",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter14."
+}

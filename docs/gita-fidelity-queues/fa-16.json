@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "9b65d154701de01dd69b5b32844dddc8c79b564c",
   "completeProseCompared": true,
   "comparedVersePairs": 24,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all24 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; BONDAGE rather than religious servitude in introduction/16.3/16.5; RELINQUISHMENT without an added object restricting it to attachment16.2; DISHONOURABLE conduct rather than extra unpleasant qualification16.2; RESOLVE rather than mere steadiness16.3; EXPECTATIONS rather than general wishes16.12; CONQUEST rather than generic victory16.12; ENJOYER and SUCCESSFUL rather than merely privileged and victorious16.14; remove corrupt unsupported adjective from WEALTHY WELL-BORN boast16.15; and physical EMBODIMENT rather than possible mental visualisation16.19. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all24 full Meaning/Explanation pairs and all2 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; BONDAGE rather than religious servitude in introduction/16.3/16.5; RELINQUISHMENT without an added object restricting it to attachment16.2; DISHONOURABLE conduct rather than extra unpleasant qualification16.2; RESOLVE rather than mere steadiness16.3; EXPECTATIONS rather than general wishes16.12; CONQUEST rather than generic victory16.12; ENJOYER and SUCCESSFUL rather than merely privileged and victorious16.14; remove corrupt unsupported adjective from WEALTHY WELL-BORN boast16.15; and physical EMBODIMENT rather than possible mental visualisation16.19. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain DIVINE DESTRUCTIVE DISPOSITIONS/everyverse CHARACTER DESIRE DESTRUCTIVE CONDUCT DISCERNMENT/KRISHNA divineLIBERATION versusASURIC BONDAGE/beliefs desiresactions/HELL FALL/REPEATED ASURIC WOMB BIRTHS/desireANGER GREED HELL GATES/SCRIPTURE AUTHORITY OUGHT OUGHTNOT. Tags and traditional distinctions [1–2] retained; no English rewrite, theological claims softened or modern excuses added.",
     "16.1–16.6 retain LORD FEARLESSNESS INNERDISPOSITION PURITY KNOWLEDGEYOGA STEADFAST GENEROSITY RESTRAINT SACRIFICE SACREDSTUDY AUSTERITY STRAIGHTFORWARDNESS, Explanation KNOWLEDGE AND YOGA/SENSE restraint/all10/divinebornLIBERATION/listcontinues2verses. NONINJURY TRUTH NOANGER RELINQUISHMENT PEACE NO MALICIOUS FAULTFIND COMPASSION ALLBEINGS NOGREED GENTLENESS SHAME NO RESTLESS FRIVOLITY, shame restraintDISHONOURABLEconduct notmerelydisliked. VIGOUR FORGIVE RESOLVE PURITY NOHOSTILITY NO EXCESS SELFIMPORTANCE/divineBORN/BHARATA, Explanation EXCESSPRIDE/DAIVI SAMPAD divineendowmentcollection andliberationbondagecontrast. PRETENCE ARROGANCE CONCEIT ANGER HARSHNESS IGNORANCE/ASURIC BORN/PARTHA, falseVIRTUE OR RELIGIOUSSTANDING display/exaltself versus divinecharacter. DIVINE LIBERATION/ASURIC HELD TO BONDAGE Meaning qualifier retained/DO NOT GRIEVE DIVINEBORN PANDAVA, futurecontinuedexistencebinding. TWO CREATED BEINGKINDS WORLD DIVINE ASURIC/divineDETAILED/NOW HEAR ASURIC/PARTHA, DEVA ASURA categoriesappliedworld/beliefsconductdestinations.",
     "16.7–16.12 retain ASURIC NOT KNOW WHAT UNDERTAKE WHAT AVOID/NO PURITY PROPERCONDUCT TRUTH, PRAVRITTI NIVRITTI/nodiscernment/observancecharacterfailures/scriptureauthorityclosing. THEY SAY WORLD NO TRUTH FOUNDATION LORD/MUTUAL SEXUALUNION/DESIRE ONLYCAUSE, Explanation MALE FEMALE UNION/godlessworld account ASURIC OUTLOOK ATTRIBUTED KRISHNA notsiteendorsement. HOLD VIEW/SELF LOST SMALL UNDERSTANDING/HARMFUL FIERCE DEEDS/WORLD DESTRUCTION, Explanation ENEMIES WORLD/explicitbelief-violentactioncausalclaim unsoftened. INSATIABLE DESIRE PRETENCE PRIDE INTOXICATION/DELUDED FALSECONVICTIONS/IMPURE COMMITMENTS, source INSATIABLE notmere difficulttosatisfy/observancesandappetites both. IMMEASURABLE ANXIETY UNTIL DEATH/DESIRE ENJOYMENT HIGHEST END/BELIEVE THISALL NOTHING BEYOND, wholelifepleasurepursuit. HUNDREDS EXPECTATION CORDS BIND/INTENT DESIRE ANGER/UNJUST WEALTH FOR ENJOYMENT, wrongfulmeansandacquisitionpurposeexplicit/next FIRSTPERSON BOASTS wealthconquestpowerreligiousdisplay.",
@@ -105,5 +105,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter16."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "75dfeebb3194a5942f6fb0b8f952122ae5f22848c4d7e3ba7f5cc1efb382a315",
+  "correctionsAppliedAtCommitBaseline": "229b8dbc8542627bb2d310f3b3e757ef5572e3ff"
 }

@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "9b65d154701de01dd69b5b32844dddc8c79b564c",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, method and Source2; EGO rather than only selfishness17.5–6; SUSTAINING rather than merely strengthening17.8; distinct HOT and PUNGENT rather than pungent and unpleasant17.9, and STRONG sensory qualities; correct dakshina transliteration17.13; TWICE-BORN ENTITLED to Vedic initiation rather than merely worthy17.14; SEXUAL CONTINENCE rather than general sexual piety17.14; RECOGNITION rather than fame17.18; DELUDED obstinacy rather than obstinacy misleading someone else17.19; explicit WITHOUT FAITH rather than adjective faithless in introduction/17.28. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, method and Source2; EGO rather than only selfishness17.5–6; SUSTAINING rather than merely strengthening17.8; distinct HOT and PUNGENT rather than pungent and unpleasant17.9, and STRONG sensory qualities; correct dakshina transliteration17.13; TWICE-BORN ENTITLED to Vedic initiation rather than merely worthy17.14; SEXUAL CONTINENCE rather than general sexual piety17.14; RECOGNITION rather than fame17.18; DELUDED obstinacy rather than obstinacy misleading someone else17.19; explicit WITHOUT FAITH rather than adjective faithless in introduction/17.28. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain original approved English subject matter, faith-food-sacrifice-austerity-giving-OmTatSat sequence; Arjuna worship without scriptural rules question; all3 qualities; ending ASAT without faith bears NO FRUIT HERE OR HEREAFTER. Tags, both commentary methods, named traditional distinctions and [1–3] kept. No rewriting English or softening source hierarchy.",
     "17.1–17.7 retain ARJUNA SCRIPTURAL DIRECTIONS SET ASIDE BUT FAITH WORSHIP/WHICH SATTVA RAJAS TAMAS CONDITION, following scripture-authority claim; LORD THREEFOLD EMBODIED faith OWN DISPOSITION SVABHAVA, natureconductqualities applied faith. BHARATA descendant/INNER DISPOSITION PERSON FORMED OF FAITH IS WHAT FAITH IS, SATTVA here inward constitution not only one guna. SATTVIC worship GODS, RAJASIC YAKSHAS RAKSHASAS, TAMASIC DEPARTED SPIRITS HOSTS OF BEINGS; explicitly ranked as Krishna states. DREADFUL AUSTERITIES NOT SCRIPTURE PRESCRIBED/PRETENCE EGO DESIRE ATTACHMENT motives/continuation17.6. SENSELESSLY TORMENT BODY ELEMENTS AND HIM INDWELLING/BOTH INJURIES/DESTRUCTIVE ASURIC RESOLVE, not reducing divinity to psychology or modern judgment. FOOD preference SACRIFICE AUSTERITY GIVING EACH THREEFORMS/HEAR differences/qualities motive manner where specified.",
     "17.8–17.14 retain all6 food effects LIFE VITALITY STRENGTH HEALTH HAPPINESS SATISFACTION and4 qualities JUICY NOURISHING SUSTAINING PLEASING/sattvic preference. EXCESSIVE applies BITTER SOUR SALTY HOT PUNGENT DRY BURNING; PAIN DISTRESS ILLNESS/RAJASIC desire restless activity. TAMASIC food STOOD TOO LONG LOST TASTE PUTRID STALE/OTHERS LEFTOVERS RITUALLY IMPURE; UCCHISHTA meal leavings/AMEDHYA impure OR unsuitable sacrifice. SATTVIC sacrifice PRESCRIBED RULE NO REWARD EXPECTATION settled thought OUGHT OFFER/BOTH rule and motive required. RAJASIC reward OR display bestBHARATAS/religiousstandingpretence. TAMASIC sacrifice lacks all5 PRESCRIBED PROCEDURE FOOD DISTRIBUTION MANTRAS OFFICIANT GIFTS FAITH/dakshina explanation. BODY austerity HONOUR GODS TWICEBORN TEACHERS WISE/PURITY STRAIGHTFORWARDNESS BRAHMACHARYA NONINJURY; twiceborn BRAHMIN KSHATRIYA VAISHYA classes ENTITLED VEDIC INITIATION retained explicitly/unsoftened/sexual continence/body speech mind sequence.",
@@ -100,5 +100,8 @@
       "occurrences": 3
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter17."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "feb97c9d36001dd3ca2014e432f0aaf3814fd264636bb124d4bdad0c9cc06040",
+  "correctionsAppliedAtCommitBaseline": "229b8dbc8542627bb2d310f3b3e757ef5572e3ff"
 }

@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "9b65d154701de01dd69b5b32844dddc8c79b564c",
   "completeProseCompared": true,
   "comparedVersePairs": 27,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared complete metadata, introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Proposed corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; repair malformed IMPERISHABLE compound including its nominal form in introduction/14.5/14.27; distinguish CRAVING from GREED in14.7 and14.12 while preserving GREED14.17; BONDAGE rather than religious servitude14.9; AGENT/NONAGENT rather than possible activity/inactivity reading14.19; SELF-DRIVEN UNDERTAKINGS rather than restricting to selfish acts in14.25 Meaning, and ALL UNDERTAKINGS rather than all work in its Explanation. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared complete metadata, introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English. Applied corrections clarify English-intermediary provenance in excerpt, Meaning/Explanation-method and Source2; repair malformed IMPERISHABLE compound including its nominal form in introduction/14.5/14.27; distinguish CRAVING from GREED in14.7 and14.12 while preserving GREED14.17; BONDAGE rather than religious servitude14.9; AGENT/NONAGENT rather than possible activity/inactivity reading14.19; SELF-DRIVEN UNDERTAKINGS rather than restricting to selfish acts in14.25 Meaning, and ALL UNDERTAKINGS rather than all work in its Explanation. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain THREE STRANDS NATURE/everyverse QUALITIES FREEDOM BEYOND/SATTVA RAJAS TAMAS NATUREBORN BIND IMPERISHABLE EMBODIEDSELF, distinct CONDUCT KNOWLEDGE REBIRTH effects/RELEASE GUNAS/ARJUNA recognisebeyondperson/KRISHNA qualitiesandUNWAVERING DEVOTION HIM answer. Tags and named traditional differences [1–3] retained; no English rewrite or eliminating sattva bondage.",
     "14.1–14.6 retain LORD AGAIN HIGHEST BEST KNOWLEDGE/ALL SAGES KNOW→SUPREME PERFECTION FROM HERE,3qualitiesbindingandtranscendence/freebirthcreation-distressdissolutionnext. KNOWLEDGE REFUGE/SADHARMYA LIKENESS HIS NATURE→NO BIRTH CREATION/NO DISTRESS DISSOLUTION, LIKENESS notassertedidentity/recurringcosmiccycle release. GREAT BRAHMAN HIS WOMB/HE SEED PLACES/ALL BEINGS BIRTH/BHARATA, generativenaturewomb anddivineseedconjunction. ALL FORMS ALL WOMBS/KUNTISON/GREAT BRAHMAN COMMON WOMB/HE SEEDGIVING FATHER, EVERY BEING despitebirthformdifferences/qualitiesbelongnature. SATTVA RAJAS TAMAS NATUREBORN/BIND IMPERISHABLE EMBODIEDSELF BODY/MIGHTYARMS, imperishability ALONE NOT freedom/happinessknowledge action heedlessnesslazysleep threebonds. SATTVA PURE ILLUMINES DISORDERFREE/YET HAPPINESS KNOWLEDGE ATTACHMENT BINDS/SINLESS, desirableconditionsSTILLbind andmusttranscend, clarityversusrajaspassiontamasignorance.",
     "14.7–14.14 retain RAJAS PASSION ARISE WITH CRAVING ATTACHMENT/ACTION ATTACHMENT BIND/KUNTISON, activitydesiredresults/greedundertakingrestlessnesscraving signsincrease. TAMAS IGNORANCEBORN/ALL EMBODIED DELUDES/HEEDLESS LAZY SLEEP BIND/BHARATA, concealsknowledgeandneglect versusother2. SATTVA HAPPINESS ATTACH/RAJAS ACTION ATTACH/TAMAS COVERS KNOWLEDGE HEEDLESSNESS ATTACH/BHARATA, all3 BONDAGE rather than religiousservice. Each PREDOMINATES BY OVERCOMING OTHER TWO/BHARATA, all3permutationsandchangingstrength conditions knowledge/desire/activity/ignorance. ALL BODY GATES KNOWLEDGE LIGHT→SATTVA INCREASE, SENSES perceivedobjects/claritydistinguishingnexttwo contrast. GREED OUTWARD ACTIVITY UNDERTAKING WORK RESTLESSNESS CRAVING→RAJAS INCREASE/BEST BHARATAS, GREED acquisition versus CRAVING desiredobjects/restlessness noquiet distinction. TAMAS INCREASE NO LIGHT INACTIVITY HEEDLESS DELUSION/KURU DESCENDANT, ignorancepowersourcedvisiblesigns contrasted sattvaandgunasactivity. DIE SATTVA PREDOMINANT→PURE HIGHESTKNOWER WORLDS, favourable notULTIMATE FREEDOM ALL3 beyond.",
@@ -85,5 +85,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the current full website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Persian Chapter14."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "1479280a42b06b71363c3e79e6136e959035fff9da1d11866a0f85b3bccf24bc",
+  "correctionsAppliedAtCommitBaseline": "229b8dbc8542627bb2d310f3b3e757ef5572e3ff"
 }

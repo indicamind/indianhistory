@@ -1,0 +1,219 @@
+{
+  "language": "ru",
+  "chapter": 8,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-08.md",
+  "translationSha256BeforeCorrections": "0b2f48e9d431d91d7541719d2aac50e66adf12693d41be6f81f313b6fc399bdf",
+  "reviewedAtSourceCommit": "657b58194cd7f748247c7d0caf8f212af400fb86",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–14/15–28. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning-method already explicit. Philosophical SELF rather than Arjuna own biographical person in metadata/introduction8.1/3; PERSON rather than SPIRIT across8.1/4/8–10/22, with grammatical cases and feminine noun agreement kept consistent without changing Krishna identity; disciplined SELVES rather than only MINDS8.2; subtler THAN subtle comparative8.9; explicit CELIBACY8.11; DESTINATION rather than assigned purpose throughout; IMPERISHABLE rather than merely enduring while preserving source-distinct ENDURING bright/dark paths8.26. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain REMEMBRANCE IMPERISHABLE/28 SELF DEATH COSMICCYCLES HIGHESTDESTINATION, ARJUNA BRAHMAN SELF ACTION DIVINE KNOWKRISHNA DEATH, HIM REMEMBER FINALMOMENT STATESAFTERDEATH BRAHMA DAYSNIGHTS, REBIRTHRETURN vsIMPERISHABLEGOAL. Tags/method/namedtraditionaldistinctions [1–3] preserved, no English rewrite or originalSanskrit changes.",
+    "8.1–8.7 retain ARJUNA definitions BRAHMAN ADHYATMA SELFREALITY KARMA ACTION HIGHESTPERSON ADHIBHUTA BEINGDOMAIN ADHIDAIVA DIVINEDOMAIN, personaddress notabstractSpirit; WHO ADHIYAJNA LORDSACRIFICE INBODY HOWPRESENT MADHUSUDANA/howKNOWN DEPARTURE DISCIPLINEDSELVES. KRISHNA BRAHMAN SUPREMEIMPERISHABLE OWN ESSENTIALNATURE ADHYATMA OUTGOING ACT CONDITIONSLIVINGBEINGS EXISTENCE KARMA/VISARGA sendingforthOFFERING productiveSACRIFICIALsense processesbeyondoneimmediatechoice. BEINGDOMAIN PERISHABLE EXISTENCE DIVINEDOMAIN PERSON HIM LORDSACRIFICE BODY BESTEMBODIED, cosmicPersonownpresence relation connectednotdifferentunrelateddepartments. FINAL BODYLEAVING HIM ALONE REMEMBERS→HISSTATE NO DOUBT/MADBHAVA statebeing traditionsdifferpreciserelation retained. WHATEVER DEATHSTATE REMEMBERS THAT REACHED KUNTISON becauseCONTINUALLY FORM ED BYLIFECONTEMPLATION/next ALWAYS HIM REMEMBER AND FIGHT MIND UNDERSTANDING OFFER HIM CERTAIN COME HIM BOTH BATTLE AND DEVOTION commands explicit.",
+    "8.8–8.14 retain REPEATED PRACTICE ABHYASA mindNOOTHERGOAL CONSTANT SUPREMEDIVINEPERSON CONTEMPLATE→THATPERSON PARTHA, sustainedorientationculminationdeath notmultipleends. ANCIENTSEER RULER SUBTLERTHANSUBTLE ALLSUSTAINER FORM BEYONDTHOUGHT SUNLIKE RADIANT BEYONDDARK allattributes andcomparative. DEPARTURE UNWAVERINGMIND DEVOTION YOGAPOWER PRANA PROPER BETWEENBROWS→SUPREMEDIVINEPERSON, physiologicalpositions assertions retained as sourcepractice notmodern instruction expanded. BRIEFLY EXPLAIN IMPERISHABLEGOAL VEDAKNOWERS PROCLAIM STRIVING UNATTACHED ASCETICS ENTER PEOPLE BRAHMACARYA DESIRE/Explanation CELIBACY AND DISCIPLINED SACREDLIFE, commonDESTINATION. ALLSENSEGATEWAYS RESTRAIN MINDHEART PRANAHEAD YOGACONCENTRATED bodilylocations preserved notcollapsedmindonly/continued8.13. OM SINGLE SYLLABLE BRAHMAN HIMREMEMBER DEPART BODYLEFT HIGHESTDESTINATION, soundANDinwarddedication. CONSTANT DAILY HIMREMEMBERS ATTENTION NO OTHEREND EASYREACH PARTHA, accessibility continuingrelationshipbalancesdifficultdeathconcentration no removaldifficulty ofprescribedpractice.",
+    "8.15–8.22 retain HIMATTAIN GREATSOULS SUPREMEFULFILMENT NOREBIRTH IMPERMANENT SUFFERINGABODE rebirth, evenHIGHESTCOSMICWORLD extension. ALLWORLDS TO BRAHMAWORLD RETURN ARJUNA vsHIMREACH KUNTISON NOFURTHERBIRTH; BRAHMA creatorWORLD MEASURABLECOSMICDURATION vs BRAHMAN imperishableREALITY explicit distinction not spellingnormalisation. BRAHMA DAY THOUSANDYUGAS NIGHT THOUSANDYUGAS, EACH YUGA WHOLE FOURAGECYCLE CATURYUGA perSHRIDHARA notsingleage, thousandcyclesEACH day/night recurringend [3]. DAY ALLMANIFEST FORMS fromUNMANIFEST NIGHT SAMEUNMANIFEST DISSOLVE, thissourceWITHINCYCLE vs8.20differentbeyond. SAMEMULTITUDE REPEATED ARISE NIGHTDISSOLVE DAY HELPLESS PARTHA/AVASHA nocontrol appearance governedcycle. BEYONDTHAT ANOTHER ETERNAL UNMANIFEST NOTPERISH WHEN ALLBEINGS PERISH, two usesunmanifest/nothighestgoaltemporaryabsenceforms. UNMANIFEST IMPERISHABLE SAID HIGHESTDESTINATION REACHED NORETURN HIS SUPREMEABODE/DHAMA abodeDOMAIN LUMINOUSPRESENCE alternatives retained. SUPREMEPERSON UNDIVIDEDDEVOTION REACHED PARTHA ALLBEINGS INHIM ALLPERVADEDHIM/ANANYABHAKTI NOSEPARATEHIGHESTEND, metaphysicsanddedication oneargument.",
+    "8.23–8.28 retain TIME OR COURSEDEPARTURE YOGINS NORETURN vs RETURN BESTBHARATAS/KALA TIME upcomingperiods fireSMOKE dayNIGHT lunarFORTNIGHTS sunNORTHSOUTH bothsourcecategories. BRIGHT FIRE LIGHT DAY WAXING BRIGHTFORTNIGHT SIXMONTHS SUNNORTH BRAHMANKNOWERS REACHBRAHMAN/NORETURN8.26 vs DARK SMOKE NIGHT WANING DARKFORTNIGHT SIXMONTHS SUNSOUTH LUNARLIGHT THENRETURN, allsixmonthslunarcourse details preserved. BRIGHTDARK WORLD ENDURINGPATHS not conflating pathswithimperishablegoal, ONE NORETURN OTHER AGAIN RETURN/renewedEMBODIMENT after lunarattainment. KNOW BOTH NOYOGIN DELUDED PARTHA THEREFORE ALLTIMES YOGASTAND ARJUNA/recalls8.7lifelongREMEMBRANCEBATTLE. KNOWTHIS GO BEYOND ALLMERITORIOUS FRUITS VEDAS SACRIFICE AUSTERITIES GIFTS→SUPREMEPRIMORDIALSTATE, respectedreligiousrewards finite vsHIGHEST distinction, changes DESTINATION notonlyenhancedrewardstorewithincycle.",
+    "All3 complete Sources retain displayedDEVANAGARI generatedIAST gita-gita pinnedc6fce39595445768876ddbb8d1268a9c935e1d2b localtranscriptioncorrections/no modernupstreamtranslationscommentary/UNLICENSE. TELANG1882 SBE VIII ChapterVIII publicdomain sequence terminology comparison/originalEnglish Sanskrit-based prose translatedRussian notTelang reproduction. Original Sanskrit8.17 SHRIDHARA explicit YUGA COMPLETE FOURAGES CATURYUGA reference retained. All4URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "  Оригинальное изложение смысла и пояснения ко всем 28 стихам о себе, смерти, космических циклах и высшем назначении.",
+      "after": "  Русский перевод оригинального английского изложения смысла и пояснений\n  ко всем 28 стихам о Я, смерти, космических циклах и высшей цели.",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Приведённые здесь изложения смысла и пояснения представляют собой оригинальный текст на основе отображаемого санскрита, а не воспроизведение перевода Теланга.",
+      "after": "Приведённые здесь изложения смысла и пояснения переведены с оригинальных английских текстов на основе отображаемого санскрита, а не являются воспроизведением перевода Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "о Брахмане, о самом себе",
+      "after": "о Брахмане, о Я",
+      "occurrences": 1
+    },
+    {
+      "before": "действительность, относящаяся к самому себе",
+      "after": "реальность, относящаяся к Я",
+      "occurrences": 1
+    },
+    {
+      "before": "непреходящему, самому себе и действию",
+      "after": "непреходящему, Я и действию",
+      "occurrences": 1
+    },
+    {
+      "before": "природы самого себя",
+      "after": "природы Я",
+      "occurrences": 1
+    },
+    {
+      "before": "высший Дух?",
+      "after": "высшая Личность?",
+      "occurrences": 1
+    },
+    {
+      "before": "высшему Духу",
+      "after": "высшей Личности",
+      "occurrences": 1
+    },
+    {
+      "before": "область божественного — Дух",
+      "after": "область божественного — Личность",
+      "occurrences": 1
+    },
+    {
+      "before": "космического Духа",
+      "after": "космическую Личность",
+      "occurrences": 1
+    },
+    {
+      "before": "созерцающий высшего божественного Духа",
+      "after": "созерцающий высшую божественную Личность",
+      "occurrences": 1
+    },
+    {
+      "before": "достигает этого Духа",
+      "after": "достигает этой Личности",
+      "occurrences": 1
+    },
+    {
+      "before": "Высший Дух —",
+      "after": "Высшая Личность —",
+      "occurrences": 1
+    },
+    {
+      "before": "достигает высшего божественного Духа",
+      "after": "достигает высшей божественной Личности",
+      "occurrences": 2
+    },
+    {
+      "before": "Этот высший Дух достигается",
+      "after": "Эта высшая Личность достигается",
+      "occurrences": 1
+    },
+    {
+      "before": ": тот, внутри кого пребывают существа и кем пронизано всё это.",
+      "after": ": та, внутри кого пребывают существа и кем пронизано всё это.",
+      "occurrences": 1
+    },
+    {
+      "before": "внутри высшего Духа",
+      "after": "внутри высшей Личности",
+      "occurrences": 1
+    },
+    {
+      "before": "пронизан этим Духом",
+      "after": "пронизан этой Личностью",
+      "occurrences": 1
+    },
+    {
+      "before": "те, чьи умы обузданы",
+      "after": "те, кто владеет собой",
+      "occurrences": 1
+    },
+    {
+      "before": "целомудрие и дисциплинированную священную жизнь",
+      "after": "половое воздержание и дисциплинированную священную жизнь",
+      "occurrences": 1
+    },
+    {
+      "before": "Общее назначение объединяет",
+      "after": "Общая цель объединяет",
+      "occurrences": 1
+    },
+    {
+      "before": "высшего назначения",
+      "after": "высшей цели",
+      "occurrences": 1
+    },
+    {
+      "before": "Кришна предлагает назначение за пределами",
+      "after": "Кришна предлагает цель за пределами",
+      "occurrences": 1
+    },
+    {
+      "before": "о высшем назначении",
+      "after": "о высшей цели",
+      "occurrences": 1
+    },
+    {
+      "before": "высшее назначение и высшая обитель",
+      "after": "высшая цель и высшая обитель",
+      "occurrences": 1
+    },
+    {
+      "before": "в назначении, которого достигает",
+      "after": "в цели, которой достигает",
+      "occurrences": 1
+    },
+    {
+      "before": "Лунное назначение, следовательно, отлично",
+      "after": "Достижение лунного света, следовательно, отлично",
+      "occurrences": 1
+    },
+    {
+      "before": "после лунного назначения",
+      "after": "после достижения лунного света",
+      "occurrences": 1
+    },
+    {
+      "before": "изменить назначение ищущего",
+      "after": "изменить конечный удел ищущего",
+      "occurrences": 1
+    },
+    {
+      "before": "Следует памятовать о древнем провидце, правителе, тончайшем из тонкого, поддерживающем всё, чей облик превосходит мысль, сияющем подобно солнцу и пребывающем за пределами тьмы.",
+      "after": "Следует памятовать о древнем провидце, правителе, который тоньше тонкого и поддерживает всё, чей облик превосходит мысль, который сияет подобно солнцу и пребывает за пределами тьмы.",
+      "occurrences": 1
+    },
+    {
+      "before": "непреходящее",
+      "after": "нетленное",
+      "occurrences": 3
+    },
+    {
+      "before": "непреходящей",
+      "after": "нетленной",
+      "occurrences": 2
+    },
+    {
+      "before": "непреходящую",
+      "after": "нетленную",
+      "occurrences": 4
+    },
+    {
+      "before": "непреходящему",
+      "after": "нетленному",
+      "occurrences": 1
+    },
+    {
+      "before": "непреходящего",
+      "after": "нетленного",
+      "occurrences": 2
+    },
+    {
+      "before": "непреходящая",
+      "after": "нетленная",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter8."
+}

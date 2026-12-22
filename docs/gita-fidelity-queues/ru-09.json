@@ -1,0 +1,148 @@
+{
+  "language": "ru",
+  "chapter": 9,
+  "versePairs": 34,
+  "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+  "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-09.md",
+  "translationSha256BeforeCorrections": "978757e4bfda4ec7692511c082c1f05ab79af0552edbe59e57524183230455e0",
+  "reviewedAtSourceCommit": "657b58194cd7f748247c7d0caf8f212af400fb86",
+  "completeProseCompared": true,
+  "comparedVersePairs": 34,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all34 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–12/13–24/25–34. Proposed corrections clarify English-intermediary provenance in excerpt, both methods and Sources2–3; REACH/BREADTH rather than only strength of devotion excerpt; REALISED UNDERSTANDING rather than possible executed-understanding calque9.1; IMPERISHABLE while keeping separate ENDURING relation/peace9.2/31; divine ACTIVE SOURCEHOOD rather than mere priority9.9; grammatical bringing-into-being/sending-forth9.5–8; CLARIFIED BUTTER rather than unspecified purified oil9.16; EXCLUSIVELY DEVOTED TO HIM rather than merely exceptionally devoted9.22; FAITHFUL sacrifice rather than declaring it correctly performed9.23 when source says improper manner; IN TRUTH wording9.23–24; PEACE rather than ambiguous world9.30–31. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain HEARTDEVOTION/34 divinePRESENCE OFFERING REFUGE REACHDEVOTION; ROYAL KNOWLEDGE ROYALSECRET worldRELATION CREATION SACRIFICE GODS differentWORSHIP DESTINATIONS, REFUGE HIM attainment/ARJUNA MIND DEVOTION WORSHIP REVERENCE ALLHIM commands. Tags/namedtraditionaldistinctions [1–3] intact; no English rewrite, originalSanskrit change or modern softening of social and theological claims.",
+    "9.1–9.12 retain ARJUNA FREE RESENTMENT ANASUYU RESENTFULFAULTFIND absent/MOSTSECRET KNOWLEDGE REALISEDUNDERSTANDING→ASHUBHA evilHARM FREED. ROYAL KNOWLEDGE SECRET HIGHESTPURIFIER DIRECTLYREALISABLE DHARMACONFORM VERYEASY PRACTISE IMPERISHABLE, Explanationrelationfulfilment ENDURING notinventingeternalqualifier. NOFAITH DHARMA ENEMYSCORCHER NOTREACHHIM→SAMSARA BIRTHDEATH PATH return, explicitfaithcondition. HIS UNMANIFESTFORM AVYAKTAMURTI WHOLEWORLD PERVADE ALLBEINGS INHIM HE NOTINTHEM; next ANDYET BEINGS NOTINHIM SOVEREIGNYOGA SELF SUPPORTS CREATES THEM NOTSITUATEDINTHEM, BOTH assertions stand withoutforcedreconciliation. GREATWIND EVERYWHERE SPACE REST ALLBEINGS SIMILAR HIM supportmovements. ENDKALPA ALLBEINGS ENTER HISNATURE KUNTISON BEGIN KALPA HE SEND AGAIN/creationdissolution HIS SOURCE both. HISOWN PRAKRITI COMMAND MULTITUDE BEINGS REPEATEDSEND AVASHA POWERLESS NATURESWAY, divinefreedom vs helplesscreatures. ACTIONS NOTBIND DHANANJAYA ASIF UNINVOLVED UNATTACHED, ASIF qualifierpreserved activeSOURCEHOOD notmereprimacy. HIS SUPERVISION NATURE MOVING UNMOVING PRODUCE WORLD TURNS KUNTISON continuingprocessnotonetimeevent. DELUDED HUMANBODY HIM DISREGARD NOHIGHER GREATLORDNATURE recognise/7.24–25. THEIR HOPES ACTION KNOWLEDGE ALL MOGHA FRUITLESS LOSTUNDERSTANDING RAKSHASA ASURA DELUDINGNATURE REFUGE, severecondemnation attributedKrishna unsoftened.",
+    "9.13–9.24 retain GREATSOULS PARTHA DIVINENATURE REFUGE HIM IMPERISHABLE BEINGORIGIN KNOW UNDIVIDED MINDS WORSHIP vspriorfruitless. ALWAYS PRAISE FIRM VOWSTRIVE DEVOTIONBOW CONTINUALLY HIMUNITED, speechintentionactionexpressenduringrelation8remembrance. OTHERS KNOWLEDGESACRIFICE WORSHIP HIM ONE DISTINCT MANY FACES EVERYWHERE unitydistinctionmanifoldness philosophicalaccountsdiffernooneforceddoctrine. ALL SACRIFICIALCONSTITUENTS HIM VEDICRITE SACRIFICE ANCESTOROFFERING HEALING OR SACRIFICIALPLANT MANTRA CLARIFIEDBUTTER FIRE OFFERING, AUSHADHA range PLANTS FOOD MEDICINAL SUBSTANCES ritualcontext retainednotnarrowonebotanicalmeaning. HIM WORLDFATHER MOTHER SUSTAIN GRANDFATHER KNOWLEDGEOBJECT PURIFIER OM RIG SAMA YAJURVEDAS. HIM DESTINATION SUPPORT LORD WITNESS DWELLING REFUGE FRIEND ORIGIN DISSOLUTION ABIDINGGROUND RESTPLACE IMPERISHABLESEED, cosmicandpersonaloneKrishna. HIM HEAT RAIN WITHHOLD RELEASE IMMORTALITY DEATH SAT ASAT BEING NONBEING alsoMANIFEST UNMANIFEST bothsustainingdestructive. THREEVEDAKNOWERS SOMADRINK SINPURIFIED SACRIFICEHIM HEAVENSEEK→INDRAREALM DIVINEPLEASURES, next MERIT EXHAUST HEAVENENJOY END→MORTAL RETURN THREEVEDICRELIGION REWARD DESIRE REPEATED GO COME. EXCLUSIVE HIMCONTEMPLATE WORSHIP ALWAYSSTEADY HE CARRIES YOGAKSHEMA ACQUIRELACKING PRESERVEGAINED, objectexclusivitynotmereintensity. OTHERDEITY DEVOTEES FAITHSACRIFICE HIM ALONE KUNTISON BUT NOTPROPERMANNER AVIDHIPURVAKAM, retain faithfulcondition AND improperperformance notcontradiction. HIM ENJOYER LORD ALLSACRIFICE THEY NOTTRUEKNOW→FALLAWAY CYAVANTI, worshipdifferentdestinations notsameallreligionresult.",
+    "9.25–9.34 retain FOUR worshipdestinationpairs GODS→GODS ANCESTORS→ANCESTORS SPIRITS→SPIRITS HISWORSHIPPERS→HIM. LEAF FLOWER FRUIT WATER DEVOTION HIMACCEPT DISCIPLINED SINCEREGIVER, BHAKTI bothactgiver ASHNAMI literally EAT PARTAKE, simplematerials conditionalnotunqualifiedofferingpromise. WHATEVER DO EAT SACRIFICE GIVE AUSTERITY KUNTISON ALL OFFERHIM ordinaryandritual/recipientKRISHNA. ALLACTOFFER→BONDS GOOD BAD FRUIT BOTH FREED SELF RENUNCIATIONYOGA JOIN LIBERATED COME HIM, renunciation continuingactivity notinaction. EQUAL ALLBEINGS NONEHATEFUL SPECIALLYDEAR YET DEVOTEES INHIM HIMINTHEM BOTH assertions preserved unequalrelationnoterasingequality. EVEN VERYBADCONDUCT UNDIVIDED HIMWORSHIP SHOULD REGARDGOOD RIGHTRESOLVE, decisiveEXCLUSIVEWORSHIP claim notsanitizeoraddmodernqualification; SOON RIGHTEOUS ENDURINGPEACE/DECLARECONFIDENT KUNTISON MYDEVOTEE NOTPERISH promiseensuingconduct notpretendingbadconductnevermatters. PAPAYONI literal SINFULBIRTH WOMEN VAISHYAS SHUDRAS HIMREFUGE HIGHESTDESTINATION/PARTHA. SHANKARA identifiesALL3 as SINFULBIRTH namedgroups; SHRIDHARA LOWBIRTH SEPARATE then VAISHYAS AGRICULTURE WOMEN SHUDRAS VEDICSTUDY EXCLUDED, GROUPINGDIFFERENCE explicit unsoftened [3]. NEXT MERITORIOUSBRAHMINS DEVOTEDROYALSAGES HOWMUCHMORE HIGHERSTANDING thanpriorgroups, sourceRANKING retained notrewrittenegalitarianimplication, WORLD IMPERMANENT UNHAPPY WORSHIP HIM. ARJUNA MINDHIM DEVOTEE SACRIFICE BOW all4HIM/highestEND SELFJOIN→COME HIM/repeated18.65.",
+    "All3 complete Sources retain displayedDEVANAGARI generatedIAST gita-gita pinnedc6fce39595445768876ddbb8d1268a9c935e1d2b localtranscriptioncorrections/no modernupstreamtranslationscommentary/UNLICENSE. TELANG1882 SBE VIII ChapterIX publicdomain sequence terminology comparison/originalEnglish Sanskrit-based prose translatedRussian notTelang reproduction. SHANKARA SHRIDHARA Sanskrit9.32 PAPAYONI namedSOCIALGROUPS interpretations compared; originalauthor DIRECTSANSKRIT consultation/newEnglishExplanation translatedRussian notfreshindependentRussianresearchclaim. All4URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "  Оригинальные переводы смысла и пояснения ко всем 34 стихам о божественном присутствии, подношении, прибежище и силе преданности.",
+      "after": "  Русский перевод оригинальных английских изложений смысла и пояснений\n  ко всем 34 стихам о божественном присутствии, подношении, прибежище и охвате преданности.",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждый раздел **Смысл** передаёт по-русски санскритский текст.",
+      "after": "Каждый раздел **Смысл** передаёт по-русски английский перевод санскритского текста.",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Приведённые здесь изложения смысла и пояснения являются оригинальным текстом, основанным на отображаемом санскрите, а не воспроизведением перевода Теланга.",
+      "after": "Приведённые здесь изложения смысла и пояснения переведены с оригинальных английских текстов, основанных на отображаемом санскрите, а не являются воспроизведением перевода Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "приведённое здесь пояснение написано заново.",
+      "after": "приведённое здесь пояснение переведено с заново написанного английского текста.",
+      "occurrences": 1
+    },
+    {
+      "before": "осуществлённым пониманием",
+      "after": "постигнутым пониманием",
+      "occurrences": 2
+    },
+    {
+      "before": "непреходящий",
+      "after": "нетленный",
+      "occurrences": 4
+    },
+    {
+      "before": "непреходящее",
+      "after": "нетленное",
+      "occurrences": 2
+    },
+    {
+      "before": "непреходящей",
+      "after": "нетленной",
+      "occurrences": 1
+    },
+    {
+      "before": "исполнение которого представлено как вечное",
+      "after": "полное осуществление которого представлено как непреходящее",
+      "occurrences": 1
+    },
+    {
+      "before": "его деятельное первенство",
+      "after": "его деятельную роль источника",
+      "occurrences": 1
+    },
+    {
+      "before": "производит их к бытию",
+      "after": "приводит их к бытию",
+      "occurrences": 1
+    },
+    {
+      "before": "производит существа к бытию",
+      "after": "приводит существ к бытию",
+      "occurrences": 1
+    },
+    {
+      "before": "вновь выпускаю их вперёд",
+      "after": "вновь испускаю их",
+      "occurrences": 1
+    },
+    {
+      "before": "выпускаю вперёд всю",
+      "after": "испускаю всю",
+      "occurrences": 1
+    },
+    {
+      "before": "выпускает вперёд всю",
+      "after": "испускает всю",
+      "occurrences": 1
+    },
+    {
+      "before": "очищенное масло",
+      "after": "топлёное сливочное масло",
+      "occurrences": 1
+    },
+    {
+      "before": "Обещание дано исключительно преданным.",
+      "after": "Обещание дано тем, кто предан ему одному.",
+      "occurrences": 1
+    },
+    {
+      "before": "Их верное жертвоприношение",
+      "after": "Их жертвоприношение с верой",
+      "occurrences": 1
+    },
+    {
+      "before": "в истине",
+      "after": "поистине",
+      "occurrences": 2
+    },
+    {
+      "before": "прочного мира",
+      "after": "прочного покоя",
+      "occurrences": 1
+    },
+    {
+      "before": "непреходящего мира",
+      "after": "непреходящего покоя",
+      "occurrences": 2
+    },
+    {
+      "before": "праведности, мира и сохранения",
+      "after": "праведности, покоя и сохранения",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter9."
+}

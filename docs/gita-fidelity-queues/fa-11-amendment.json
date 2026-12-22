@@ -1,0 +1,37 @@
+{
+  "language": "fa",
+  "chapter": 11,
+  "versePairs": 55,
+  "amendmentVerse": "11.37",
+  "comparisonScope": "Only the complete Meaning and Explanation of11.37 directly compared again against approved English; all other prose inherits the existing SHA-bound full55-pair review. This is not another full chapter comparison.",
+  "completeProseCompared": false,
+  "inheritsPriorFullChapterReview": true,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationFile": "content/translations/fa/articles/bhagavad-gita-chapter-11.md",
+  "translationSha256BeforeCorrections": "9c000df36b4fa40bdbe5ff255f03e93ad470fe7a4ef35748f7faaa82921267c2",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "priorFullReviewLedgerCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "priorFullReviewQueueFile": "docs/gita-fidelity-queues/fa-11.json",
+  "priorFullReviewQueueSha256": "85f8f088ded1d34f4284c185645171dd294bd360daafcf61d1b6cfd1b7fc7e3c",
+  "correctionsApplied": false,
+  "verificationPassed": false,
+  "countedAsNewReview": false,
+  "corrections": [
+    {
+      "before": "که حتی از براهما و نخستین آفریننده بزرگ‌تری؟",
+      "after": "که حتی از براهما بزرگ‌تری و خود نخستین آفریننده‌ای؟",
+      "occurrences": 1
+    },
+    {
+      "before": "کریشنا از براهما و نخستین آفریننده بزرگ‌تر است،",
+      "after": "کریشنا از براهما بزرگ‌تر است و خود نخستین آفریننده است،",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly reread both complete11.37 blocks against unchanged approved English, retaining all other phrases: universal bowing to Krishna, his infinitude/Lordofgods/universe dwellingplace, imperishable/SATandASATandbeyondboth, prioritytocreator/transcendence. Clarify FIRSTCREATOR as KRISHNAS OWN coordinated title, distinct from GREATERTHANBRAHMA, rather than another entity he exceeds. The English conjunction is ambiguous; the intended coordinated predicate is explicit in existing he/ja/kn/ml full-review findings and supported by unchanged local Sanskrit11.37. No English rewriting, no other verse rereview, no new full review counted.",
+    "The two exact replacements affect only the intended11.37 clause in Meaning and Explanation. Replay confirms that the rest of this previously fully compared55-pair chapter remains byte-for-byte unchanged. Source numeric values, URLs, citations, identifiers and hashes retained."
+  ],
+  "nextAction": "Apply with remaining Italian correction batch; commit corrected source first, then verify full current-source website/offline payloads, actual services/search, social previews and installed-reader rendering of this complete verse. Preserve historical edition capstone and record verified amendment separately; required before goal completion."
+}

@@ -1,0 +1,71 @@
+{
+  "language": "it",
+  "chapter": 13,
+  "versePairs": 35,
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-13.md",
+  "translationSha256BeforeCorrections": "985aa7417f5453813653c965ff9a375072caab72adad45500e172a96f41ee975",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "completeProseCompared": true,
+  "comparedVersePairs": 35,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all35 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all35 full Meaning/Explanation pairs in ranges1–12,13–24,25–35 and all3 full Sources against unchanged approved English. Clarify original-English provenance (Meaning method already explicit), Source1 upstream scope, straighten straightforwardness as schiettezza13.8 in both blocks, remove false-friend confina for bounds/limits13.14, replace unnatural permitter13.23 and non-agency13.30 Italian calques without changing claims. All source IDs, numbers, links and citations retained; no other semantic departures found. Queued only, no manuscript applied or new reviewed count.",
+    "Preserve opening Arjuna13.1 counted/35verses versus other editions' Krishna13.1/one-lower references, three question-pairs without assumed identity, fieldBODY and CONSCIOUSknower, Shankara ONE SELF apparent distinctions versus Ramanuja individualselves AND LORD knowing/governingALL13.3, brahma-sutra-pada identification as further interpretive QUESTION not establishedidentity13.5. All great elements/ego/intellect/unmanifest/tenSENSES fiveperception fiveACTION/ONE mind/fiveobjects remainFIELDnotknower; all modifications/awareness/sustainingresolve, every knowledgequality13.8–12 including family/spouse/children/home NONCLINGING, sufferingbirthdeathageillness, devotionHIMundivided/solitude/littlecrowdpleasure, anythingcontraryIGNORANCE intact.",
+    "13.13 retains neitherSATnorASAT and different grammar anadimatparam SUPREMEversusrelationtoKRISHNA as alternatives. All organsEVERYWHERE, sensesFUNCTIONSbutNOsenses, SUPPORTwithoutattachment/EXPERIENCESqualitiesyetFREE, insideoutside/nearf ar/subtle/movingunmoving, undividedASIFdivided/maintainsabsorbsrecreates, lightOFlights/knowledgeKNOWNandGOAL/allHEARTS intact; devotee only BECOMESFIT toHISstate13.19. Nature ANDspirit BEGINNINGLESS/qualitiesfromNATURE, natureproducesbodilyeffectsANDinstruments/spiritEXPERIENCESpleasurepain, qualityATTACHMENTcausesgoodANDbadwombs, titles13.23 ShankaraSUPREMESELF versus RamanujaINDIVIDUALSELF governingbody sensesmind separately retained, knowing ENDSREBIRTH WHATEVERlife13.24.",
+    "13.25–35 preserve three methods meditation/discriminatingknowledge/action ANDhearingworship forothersalso beyonddeath, everymovingandstationarybeing from FIELDKNOWER conjunction, undyingLORD equallyinperishingbeings and noSELFharmthroughSELF explainedIGNORANCE, ALLaction natureALONE/nonactingSELF, separatebeingsrestONE/expandFROMONE→Brahman, imperishabilitybeginninglessqualityfree/noactionNOSTAIN, SPACEsubtlety and ONEsun/ONEknower analogies, eyeofknowledge DIFFERENCEandRELEASEfromnature both. Sources3 retains traditional differing fieldknower views and source project's one-lower numbering, all pinned Sanskrit revision/local corrections/Unlicense/Telang1882XIII originalEnglish not reproduction."
+  ],
+  "corrections": [
+    {
+      "before": "Una resa originale del significato e una spiegazione contestuale di ogni verso",
+      "after": "Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "Le traduzioni e i commenti moderni a monte non sono importati.",
+      "after": "Le traduzioni e i commenti moderni della raccolta di origine non vengono importati.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    },
+    {
+      "before": "rettitudine",
+      "after": "schiettezza",
+      "occurrences": 2
+    },
+    {
+      "before": "Nessun singolo corpo confina la sua presenza.",
+      "after": "Nessun singolo corpo limita la sua presenza.",
+      "occurrences": 1
+    },
+    {
+      "before": "testimone, permettitore, sostenitore",
+      "after": "testimone, colui che permette, sostenitore",
+      "occurrences": 1
+    },
+    {
+      "before": "la non-agenzia del sé",
+      "after": "il fatto che il sé non agisca",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter13."
+}

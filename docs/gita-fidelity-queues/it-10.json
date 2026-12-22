@@ -1,0 +1,84 @@
+{
+  "language": "it",
+  "chapter": 10,
+  "versePairs": 42,
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-10.md",
+  "translationSha256BeforeCorrections": "0bd35729e81382a5bde5bbd0b3dfdf55dd61b1c2664f69bcbc724f4e32eb17b9",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "completeProseCompared": true,
+  "comparedVersePairs": 42,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all42 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, identifiers, whole introduction, all42 complete Meaning/Explanation pairs in ranges1–12,13–24,25–36,37–42, and all3 complete Sources against unchanged approved English. Clarify original-English provenance in excerpt/Explanation method/Sources2 AND3; Meaning method already explicitly names English. Preserve restraint as SELF-CONTROL rather than only moderation10.4, PEOPLE rather than potentially male-only uomini10.27, the procreative sense of generation/Kandarpa in10.28 Meaning and both Explanation references, and clarify that feminine names10.34 concern Sanskrit (Italian perdono is grammatically masculine). No other semantic departures found; all political, punishment and gambling examples and traditional grouping distinctions are preserved. Corrections queued, manuscript unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Metadata/introduction preserve recognisingDIVINESPLENDOURworld42 verses manifestations/recognitionpractice, KrishnaGREATNESS givesUNDERSTANDINGdevotees, Arjuna CONTEMPLATIONFORMS, allGODS/SAGES/ANIMALS/RULERS/NATURALphenomena/WORDS/HUMANQUALITIES includingKINGSHIP/PUNISHMENT/GAMBLING, finalWORLDsupported SINGLEPORTION notexhaustKrishna.10.1 RENEWED highestWORD/DELIGHTlistener/HIS desireFOR ARJUNAWELFARE;10.2 HOSTGODS/GREATSAGES DO NOTKNOWORIGIN becauseHE ORIGINALL priornotonlyhumanlimits;10.3 MORTALS knowUNBORN BEGINNINGLESS GREATLORDWORLDS→NODELUSION ALLWRONGDOINGrelease.10.4–5 ALLUNDERSTANDING/KNOWLEDGE/NODELUSION/PATIENCE/TRUTH/SENSECONTROL/MINDCALM/PLEASURE/PAIN/BECOMING/PASSING/FEAR/FEARLESS plusNONHARM/EQUALITY/CONTENTMENT/AUSTERITY/GIVING/HONOUR/DISHONOUR, BOTHvirtuesANDopposedconditions FROMHIMALONE, sentencecontinues4to5.",
+    "10.6–12 preserve SEVENGREATSAGES/FOURANCIENTONES/MANUS theseWORLDPEOPLEDESCENDANTS bornHISMIND/HISBEING, traditional grouping FOURWITHMANUS ORADDITIONAL PRIMORDIALSAGES bothpossible [3], Source3 Shankara/Vishvanatha examplesnotforcedoneenumeration.10.7 TRULYKNOW VIBHUTI manifestation/YOGA powerSOVEREIGNACTIVITY→UNWAVERING union NODOUBT;10.8 ORIGINEVERYTHING EVERYTHINGPROCEEDS HIM understanding→WISE DEVOTEDworship/bhava AFFECTIVEdisposition;10.9 MINDS ANDLIVES HIM/TEACHEACHOTHER/CONTINUALLY speakCONTENTMENTDELIGHT;10.10 CONTINUALLY DEDICATED/LOVE worship→HIM GIVES BUDDHIYOGA meansCOMETOHIM divineinitiative notwhollyprivateachievement;10.11 HIS COMPASSION DWELLING WITHINTHEIRBEING destroysIGNORANCEBORN DARKNESS viaSHINING KNOWLEDGELAMP, motiveandrecipientretained.10.12 ARJUNA praise SUPREMEBRAHMAN SUPREMEABODE HIGHESTPURIFIER ETERNALDIVINEPERSON PRIMORDIALDEITY UNBORN ALLPERVADING extends13.",
+    "10.13–24 preserve ALLSAGES NAMED NARADA divineSAGE/ASITA/DEVALA/VYASA proclaim plusKRISHNAHIMSELF directtestimony, trustANDcontinuedquestions;10.14 ALLwordstrue KESHAVA GODS/DANAVAS cannotknowmanifestation;10.15 YOUALONE SELFKNOW THROUGHSELF allhighestPERSON/SOURCEBEINGS/LORDBEINGS/GODOFGODS/WORLDLORD addresses, preparesNEXT11divineselfrevelation.10.16 FULLdescription requested yetfiniteLIST onlySELECTEDexamples ofINEXHAUSTIBLEREALITY;10.17 continualcontemplationwhichCONDITIONSFORMS/yoginLORD;10.18 AGAINDETAIL YOGA/MANIFESTATION JANARDANA NOsatietyNECTARLIKEWORDS;10.19 YES CHIEFEXAMPLES onlybecauseNOENDextent.10.20 SELF ALLHEARTS BEGINNING/MIDDLE/END Gudakesha.10.21 ADITYAS VISHNU/LIGHTS SUN/MARUTS MARICHI/NAKSHATRAS MOON, nakshatra STARS ORLUNARMANSIONS preservealternative.10.22 SAMA VEDA/GODS VASAVA INDRA/SENSES MIND/LIVING CONSCIOUSNESS.10.23 RUDRAS SHANKARA=SHIVA/YAKSHA RAKSHASA WEALTHLORD=KUBERA/VASUS FIRE/PEAKEDMOUNTAINS MERU.10.24 HOUSEHOLDPRIESTS CHIEF BRIHASPATI/ARMYCOMMANDERS SKANDA/WATERBODIES OCEAN, notgenericfameorprivateclergyomission.",
+    "10.25–33 preserve GREATSAGES BHRIGU/UTTERANCES SINGLE OM SYLLABLE/SACRIFICES RECITATIONJAPA/IMMOVABLE HIMALAYA;26 ALLTREES ASHVATTHA PIPAL (NEXT15 DIFFERENTCONTEXT)/DIVINESAGES NARADA/GANDHARVAS CHITRARATHA/PERFECTED SAGE KAPILA.27 HORSES UCCHA IHSHRAVAS bornWITH IMMORTALITYNECTAR GodsANDASURAS OCEANCHURN myth, LORDLYELEPHANTS AIRAVATA sameaccount/HUMANBEINGS KING explicitHIGHEST politicalplace.28 WEAPONS THUNDERBOLT/COWS WISHFULFILLINGCOW/KANDARPA PROCREATIVEPOWER DESIRE qualified7.11/SERPENTS VASUKI.29 NAGAS ANANTA/WATERBEINGS VARUNA/ANCESTORS ARYAMAN/RESTRAINERS YAMA, notreplaceancestors withroyals.30 DAITYAS PRAHLADA DEVOTEE bornDAITYALINEAGE/RECKONERS TIME/ANIMALS LION/BIRDS VINATASON GARUDA.31 PURIFIERS WIND/WEAPONBEARERS RAMA/AQUATIC MAKARA identificationVARIES TRADITIONS notforcecrocodilefish/S TREAMS JAHNAVI=GANGA sageJAHNUname.32 CREATIONS BEGINNING END MIDDLE/KNOWLEDGEFIELDS SELFKNOWLEDGE ADHYAT MAVIDYA/DEBATERS REASONEDDISCUSSION VADA truthaim.33 LETTERS SOUND A/COMPOUNDS COORDINATE DVANDVA pairedgroupedterms/INEXHAUSTIBLE TIME/ALLFACING SUSTAINER.",
+    "10.34–42 preserve ALLTAKINGDEATH ANDARISING FUTUREBEINGS, femininePOWERS FAME/PROSPERITY/SPEECH/MEMORY/INTELLIGENCE/STEADFASTNESS/FORGIVENESS allSEVEN feminineSanskritnames/divinePERSONIFICATIONS, noterasefemininequalification.35 SAMAchants BRIHATSAMAN/METRES GAYATRI/MONTHS MARGASHIRSHA/SEASONS FLOWERBEARING SPRING literally, notunsupportedcalendarconversion.36 GAMBLING AMONGDECEIVERS explicitly sourceclaimwithoutapology, BRILLIANCE/VICTORY/RESOLVE/SATTVA GOODNESS OR STRENGTH/VIGOUR all3Explanation possibilities, notremovebadexample.37 VRISHNIS VASUDEVA=KRISHNA/PANDAVAS DHANANJAYA=ARJUNA/SAGES VYASA/INSPIREDPOETS USHANAS, HIMselfANDlistenernamed.38 DISCIPLINERS RODAUTHORITY DANDA PUNISHMENT ORDISCIPLINE/VICTORYSEEKERS SOUNDPOLICY/SECRETS SILENCE/KNOWERS KNOWLEDGE allroles.39 SEED ALLBEINGS NO MOBILE/IMMOBILE WITHOUTHIM SOURCEANDCONTINUEDDEPENDENCE allnotjustcatalogueelite.40 NOEND manifestations ONLYINDICATION EXTENT repeats19 afterFULLrequest.41 DISTINCTIVESPLENDOUR BEAUTY FORCE Meaning andPROSPERITY VIGOROUSPOWER Explanation, PORTION RADIANCE/AMSHA notanyexampleEXHAUSTIVEKRISHNA.42 WHATNEEDALLDETAIL WORLD WHOLE supported SINGLEPORTION HIMREMAINS, worldnotexhaustspower; preparesArjuna NEXT11REQUEST SEE divineFORM.",
+    "All3 complete Sources preserve classicalSanskrit displayedDevanagari/generatedIAST gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/Unlicense/no upstreammoderntranslationscommentaryimport. Telang1882 SBEVIII ChapterX publicdomain sequence/terminologycomparison, originalENGLISHprose translatedItalian notTelangreproduction. ORIGINAL SANSKRIT10.6 Shankara/Vishvanatha illustrate DIFFERENT GROUPINGS FOUR ANCIENTONES/MANUS, classicalreadings notedExplanation ORIGINAL ENGLISHprose translatedItalian. All4 URLs/numbers/citations/chapter IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "Significati originali e spiegazioni contestuali per tutti i 42 versi sulle\n  manifestazioni divine e sulla pratica del riconoscimento.",
+      "after": "Traduzione italiana dei significati originali e delle spiegazioni contestuali inglesi\n  per tutti i 42 versi sulle manifestazioni divine e sulla pratica del riconoscimento.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni qui sono scrittura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni qui traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    },
+    {
+      "before": "la prosa è originale.",
+      "after": "la prosa italiana traduce l’originale inglese.",
+      "occurrences": 1
+    },
+    {
+      "before": "accanto a moderazione, pazienza e veracità",
+      "after": "accanto ad autocontrollo, pazienza e veracità",
+      "occurrences": 1
+    },
+    {
+      "before": "e tra gli uomini, il re.",
+      "after": "e tra gli esseri umani, il re.",
+      "occurrences": 1
+    },
+    {
+      "before": "Sono Kandarpa, il potere di generazione,",
+      "after": "Sono Kandarpa, il potere della procreazione,",
+      "occurrences": 1
+    },
+    {
+      "before": "Forza, abbondanza, generazione e sovranità serpentina",
+      "after": "Forza, abbondanza, procreazione e sovranità serpentina",
+      "occurrences": 1
+    },
+    {
+      "before": "Kandarpa nomina il desiderio nel suo aspetto generativo.",
+      "after": "Kandarpa nomina il desiderio nel suo aspetto procreativo.",
+      "occurrences": 1
+    },
+    {
+      "before": "Queste qualità hanno nomi femminili e personificazioni divine.",
+      "after": "Queste qualità hanno nomi femminili in sanscrito e personificazioni divine.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter10."
+}

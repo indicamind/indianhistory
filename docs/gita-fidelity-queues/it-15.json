@@ -1,0 +1,55 @@
+{
+  "language": "it",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "1f1f3628fa4fd8dc8a6cac2eb4aae0eb897641c02453f6049f72cd81d7b37c45",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Directly compared whole metadata/introduction, all20 complete Meaning/Explanation pairs in ranges1–10,11–20 and all5 entire Sources against unchanged approved English. No substantive verse departures found. Clarify original-English provenance in excerpt/both method blocks/Source2 and upstream collection scope Source1; exact numeric/citation/URL/hash/ID invariants intact. Manuscript unchanged, not counted before correction/source commit/current website-offline verification.",
+    "Preserve ENDURINGtree15.1 rather than stronger immutable, rootsABOVE branchesBELOW/vedicHYMNSleaves, branchesbelowANDabove nourishedQUALITIES/objectsNEWshoots/furtherrootsHUMANWORLD ACTIONbinds, fullFORM/END/BEGINNING/FOUNDATIONnotgrasped, DEEProotedtreeMUSTCUTweaponNONATTACHMENT thenSEEKnoRETURNstate/refugePRIMALPERSONsource, all15.5conditions prideDELUSIONfaultattachment/selfconstant/desireturnedaway/pleasurepainopposites, abodeSUNMOONFIREnone illuminate/NOreturn.15.7 eternalPORTION/amsha precise contrast Shankara apparentdivision LIMITINGconditions PARTLESSself versus Ramanuja REALDEPENDENTconstituentLord, mindSIXTH and sensesFROMNATURE, selfCARRIEScapacities enterANDleavebody/scentWINDsimile, all5sensesANDmind usedbyEXPERIENCER, DELUDEDnotperceive departingremainingexperiencing versus eyeKNOWLEDGE, effortWITHpreparationrequired15.11 preserved.",
+    "15.12–15 ALL worldlyradiancesHIS, ENTERSEARTHsustainsPOWER, SomaMOONplantsSAP, digestiveFIRE pranaANDapana FOURfood modes includingchewingDRINKINGlickingsucking asEXAMPLES notexhaustiveuniversalclassification, everyone'sHEART MEMORYKNOWLEDGEANDTHEIRLOSSfromHIM, HIMaloneVEDASknown/MAKERvedanta/KNOWERvedas.15.16 exact debated identifications Shankara UNMANIFESTCAUSALPOWER for second, Ramanuja BOUNDversusLIBERATEDselves, OTHERcommentators bodies/enduringEXPERIENCER, neither collapsed into one interpretation.15.17 DISTINCTHIGHESTPERSONsupremeSELF imperishableLORD entersSUPPORTSallTHREEworlds,18 KRISHNAselfidentifiesTRANSCENDperishableHIGHERTHANimperishable/WORLDANDVEDAreputation,19 knowsWHOLE/worshipWHOLEBEING undeluded,20 MOSTSECRETunderstandingtrulyWISE/accomplishesALLtobeaccomplished. All5Sources retain originalclassicalSanskritpin/localcorrections/Unlicense/Telang1882XV/15.7amsha differences/15.16 debatedidentities/15.13–14 SomaMOON and VARIATIONinFOODconsumptioncategories, no new interpretation inserted."
+  ],
+  "corrections": [
+    {
+      "before": "Una resa originale del significato e una spiegazione contestuale di ogni verso",
+      "after": "Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Significato** rende il sanscrito in italiano.",
+      "after": "Ogni **Significato** traduce in italiano il significato inglese del sanscrito.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "Le traduzioni e i commenti moderni a monte non vengono importati.",
+      "after": "Le traduzioni e i commenti moderni della raccolta di origine non vengono importati.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter15."
+}

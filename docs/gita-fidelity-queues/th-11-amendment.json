@@ -1,0 +1,37 @@
+{
+  "language": "th",
+  "chapter": 11,
+  "versePairs": 55,
+  "amendmentVerse": "11.37",
+  "comparisonScope": "Only the complete Meaning and Explanation of11.37 directly compared again against approved English; all other prose inherits the existing SHA-bound full55-pair review. This is not another full chapter comparison.",
+  "completeProseCompared": false,
+  "inheritsPriorFullChapterReview": true,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationFile": "content/translations/th/articles/bhagavad-gita-chapter-11.md",
+  "translationSha256BeforeCorrections": "c43a2f314592d47527a9b7f6dd6d40de2be1eeeb4577a47c81405e4014015ed1",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "priorFullReviewLedgerCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "priorFullReviewQueueFile": "docs/gita-fidelity-queues/th-11.json",
+  "priorFullReviewQueueSha256": "ab87534dcad50bac234d30210a2e5cdbd0afb590da2c7977d0ceee562cf7dd0b",
+  "correctionsApplied": false,
+  "verificationPassed": false,
+  "countedAsNewReview": false,
+  "corrections": [
+    {
+      "before": "ผู้ทรงยิ่งใหญ่กว่าแม้กระทั่งพระพรหมและพระผู้สร้างองค์แรก?",
+      "after": "ผู้ทรงยิ่งใหญ่กว่าแม้กระทั่งพระพรหมและทรงเป็นพระผู้สร้างองค์แรก?",
+      "occurrences": 1
+    },
+    {
+      "before": "อรชุนกล่าวว่าพระกฤษณะทรงยิ่งใหญ่กว่าพระพรหมและพระผู้สร้างองค์แรก",
+      "after": "อรชุนกล่าวว่าพระกฤษณะทรงยิ่งใหญ่กว่าพระพรหมและทรงเป็นพระผู้สร้างองค์แรก",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly reread both complete11.37 blocks against unchanged approved English, retaining all other phrases: universal bowing to Krishna, his infinitude/Lordofgods/universe dwellingplace, imperishable/SATandASATandbeyondboth, prioritytocreator/transcendence. Clarify FIRSTCREATOR as KRISHNAS OWN coordinated title, distinct from GREATERTHANBRAHMA, rather than another entity he exceeds. The English conjunction is ambiguous; the intended coordinated predicate is explicit in existing he/ja/kn/ml full-review findings and supported by unchanged local Sanskrit11.37. No English rewriting, no other verse rereview, no new full review counted.",
+    "The two exact replacements affect only the intended11.37 clause in Meaning and Explanation. Replay confirms that the rest of this previously fully compared55-pair chapter remains byte-for-byte unchanged. Source numeric values, URLs, citations, identifiers and hashes retained."
+  ],
+  "nextAction": "Apply with remaining Italian correction batch; commit corrected source first, then verify full current-source website/offline payloads, actual services/search, social previews and installed-reader rendering of this complete verse. Preserve historical edition capstone and record verified amendment separately; required before goal completion."
+}

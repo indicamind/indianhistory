@@ -1,0 +1,50 @@
+{
+  "language": "it",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "a2462d99419626cdc54e3b7ec294873241c45d1d16d0bdb1e0b67b47e328b8b9",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, identifiers, entire introduction, all20 complete Meaning/Explanation pairs in ranges1–10 and11–20, and all3 complete Sources against unchanged approved English. No substantive verse departures found. Clarify original-English provenance in excerpt, Explanation method and Source2; Meaning method already explicitly follows English. State Source1 upstream collection scope in natural Italian. Manuscript unchanged, corrections queued, not counted before correction/source commit/current website and offline verification.",
+    "12.1–5 preserve comparison following universal vision, definite judgement devotees first with highest trust, all8 imperishable/unmanifest attributes, Shankara unmanifestBrahman versus Ramanuja selfDISTINCTfrommatter, sentence continuity3→4, ALLsense-restraint/equalunderstanding/everybeingwelfare and THEYTOOreachHIMalone, greater embodied difficulty twice.6–11 preserve ALLactions surrendered/HIMhighestaim/meditation/UNDIVIDEDyoga and no competing aim, promise HEsoon delivers from birth-deathocean, mind ANDunderstanding/alone/noDoubt, conditional ordered alternatives steady concentration→repeatedpractice→actionFORHIM→allFRUITrelinquishment WITH refuge inHISyoga ANDselfgovernment, not unconditional replacement of disciplines.",
+    "12.12 stated order knowledgeABOVEpractice/meditationABOVEknowledge/fruitrenunciationABOVEmeditation/immediatepeace all retained, with Shankara praise for one UNABLE prior disciplines versus Ramanuja detachedaction PREPARING not-yet-mastered knowledge/meditation separately attributed.13–20 preserve every enumerated quality, compassion/nohate/possession/ego/pleasurepain/forgiveness, content/yogadiscipline/resolve/mindANDunderstanding offeredtoHIM, mutual worlddisturbance and meaningRESENTMENT versus explanationINTOLERANCE as English, expectation-free/pure/capable/impartial/untroubled/ALLundertakings, neitherexultnorhate/grievenorlong/goodANDbad, all enemyfriend/honourdishonour/coldheat/pleasurepain pairs, speechrestraint versus explanatorySILENCE, NOFIXEDABODE not housing insecurity generalisation, devotion/faith/highestaim and EXCEEDINGdearness, nectar-like dharma. All3 Sources preserve pinned Sanskrit revision/local corrections/Unlicense, Telang1882XII sequence terminology/publicdomain, Shankara/Ramanuja12.1–4 and12.12 context, no modern research-site reproduction. All URLs, citations, numbers, sourceHash/textSourceHash and chapter IDs intact."
+  ],
+  "corrections": [
+    {
+      "before": "Una resa originale del significato e una spiegazione contestuale di tutti i",
+      "after": "Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di tutti i",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "Le traduzioni moderne e i commenti a monte non vengono importati.",
+      "after": "Le traduzioni e i commenti moderni della raccolta di origine non vengono importati.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni qui presenti sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter12."
+}

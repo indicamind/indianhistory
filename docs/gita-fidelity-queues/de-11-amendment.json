@@ -1,0 +1,37 @@
+{
+  "language": "de",
+  "chapter": 11,
+  "versePairs": 55,
+  "amendmentVerse": "11.37",
+  "comparisonScope": "Only the complete Meaning and Explanation of11.37 directly compared again against approved English; all other prose inherits the existing SHA-bound full55-pair review. This is not another full chapter comparison.",
+  "completeProseCompared": false,
+  "inheritsPriorFullChapterReview": true,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationFile": "content/translations/de/articles/bhagavad-gita-chapter-11.md",
+  "translationSha256BeforeCorrections": "e71582402843289891a9021d41a1deeff347f61273e8cd8cd6f4896cf13237bf",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "priorFullReviewLedgerCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "priorFullReviewQueueFile": "docs/gita-fidelity-queues/de-11.json",
+  "priorFullReviewQueueSha256": "cfcffacacf1e3cd57d2b6d6b4aff58457f6dd852224453aa41a2a2532052a3b3",
+  "correctionsApplied": false,
+  "verificationPassed": false,
+  "countedAsNewReview": false,
+  "corrections": [
+    {
+      "before": "Warum sollten sie sich nicht vor dir verneigen, großes Selbst, größer selbst als Brahma und der erste Schöpfer?",
+      "after": "Warum sollten sie sich nicht vor dir verneigen, großes Selbst, der du sogar größer als Brahma bist und selbst der erste Schöpfer bist?",
+      "occurrences": 1
+    },
+    {
+      "before": "Arjuna sagt, dass Krishna größer ist als Brahma und der erste Schöpfer,",
+      "after": "Arjuna sagt, dass Krishna größer als Brahma ist und selbst der erste Schöpfer ist,",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly reread both complete11.37 blocks against unchanged approved English, retaining all other phrases: universal bowing to Krishna, his infinitude/Lordofgods/universe dwellingplace, imperishable/SATandASATandbeyondboth, prioritytocreator/transcendence. Clarify FIRSTCREATOR as KRISHNAS OWN coordinated title, distinct from GREATERTHANBRAHMA, rather than another entity he exceeds. The English conjunction is ambiguous; the intended coordinated predicate is explicit in existing he/ja/kn/ml full-review findings and supported by unchanged local Sanskrit11.37. No English rewriting, no other verse rereview, no new full review counted.",
+    "The two exact replacements affect only the intended11.37 clause in Meaning and Explanation. Replay confirms that the rest of this previously fully compared55-pair chapter remains byte-for-byte unchanged. Source numeric values, URLs, citations, identifiers and hashes retained."
+  ],
+  "nextAction": "Apply with remaining Italian correction batch; commit corrected source first, then verify full current-source website/offline payloads, actual services/search, social previews and installed-reader rendering of this complete verse. Preserve historical edition capstone and record verified amendment separately; required before goal completion."
+}

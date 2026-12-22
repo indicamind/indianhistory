@@ -1,0 +1,71 @@
+{
+  "language": "it",
+  "chapter": 17,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+  "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-17.md",
+  "translationSha256BeforeCorrections": "4f4168ef7b679ee7408eeef999e352016ebe0dbce00b2fea73ca5c6d7f9b569c",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared all metadata/introduction, all28 full Meaning/Explanation pairs in ranges1–14,15–28 and all3 complete Sources against unchanged approved English. Clarify English-original provenance excerpt/bothmethods/Source2 and upstream collection scope Source1. Restore practitioners as grammatical bearers of pretence/ego and desire/attachment17.5, sustaining FOOD not human supporters17.8 bothblocks, straightforwardness rather than general rectitude17.14 bothblocks. No other substantive departures found. Manuscript unchanged, queue uncounted until correction/source commit/full current verification; all hashes, IDs, URLs, citations and numbers preserved.",
+    "17.1–7 faithWITHOUTSCRIPTURALobservance threefoldquestion, faithfromSVABHAVA innerconstitution, sattva17.3INNERDISPOSITIONnotonlyonequality, faithmakesperson, sattvagod/rajasYAKSHARAKSHASA/tamasDEPARTEDSPIRITSandHOSTS ranks retained; DREADFULunauthorisedausterities drivenPRETENCEEGOdesireATTACHMENT, insensateBODYELEMENTS ANDKRISHNAindwellingtorment/asuricresolve condemned, notallbodilydisciplinecondemned.8–13 everyfoodbenefit lifespanVITALITYstrengthHEALTHhappinessSATISFACTION andjuicyNOURISHINGsustainingPLEASING, all7EXCESSIVErajastastes→PAINDISTRESSILLNESS attributedKRISHNA, tamasSTOODTOOLONG/tastelessPUTRIDstale/OTHERSLEFTOVERS ANDRITUALIMPURITY, Ucchishta/amedhya unsuitableSACRIFICE retained. Sattvasacrifice RULEANDNOREWARDthoughtOUGHT, rajasREWARDORSHOW, tamas lacksprocedureFOODDISTRIBUTIONmantrasOFFICIANTGIFTSfaith/dakshina retained.",
+    "17.14–22 allBODYworshipgodsTWICEBORNteachersWISE/puritystraightforwardnessBRAHMACHARYAsexualcontinenceNONINJURY, twiceborn BRAHMIN KSHATRIYA VAISHYA entitledVEDICINITIATION explicitwithoutmodernreframing. SPEECHnonagitatingTRUEpleasingBENEFICIAL ANDREGULARRECITATIONandSTUDY, MINDserenityGENTLENESSsilenceSELFRESTRAINTpureINTENTION all retained. Threeausterities deepFAITHdisciplineNOREWARDsattva; recognitionHONOURreverencePRETENCE rajasUNSTABLEIMPERMANENT; deludedobstinacy/selfTORMENTorDESTROYANOTHER tamas unsoftened. Giving sattvaOUGHT/NOEXPECTEDRETURN/PROPERPLACEANDTIME/WORTHYrecipient allnecessary; rajasREPAYMENTorREWARDorGRUDGING, tamasBADPLACE/TIME/UNFITRECIPIENT/DISRESPECTCONTEMPT retained, no dilutionofrecipientqualification.",
+    "17.23–28 all THREEdesignation OM TAT SAT (includinginitialOM), BrahmannotCreatorBrahma, BRAHMINSVEDASANDsacrificesestablishedANCIENTTIMES throughIT, prescribedsacrificeGIVINGausterityALWAYSOMbegins, liberationseekersTATThat/NOFRUITaim/variousactsreferredBRAHMAN, SATbeingREALITYgoodnessCOMMENDABLEaction/steadfastness3disciplinesandactsservingTHEIRPURPOSE, everyofferingGIFTausterityOTHERACTwithoutFAITH=ASAT NOWORTHhereAFTERANDhere. Source3 entire Om17.23/Sanskritclassicalcommentarial discussion retained, pinnedsource/localcorrections/Unlicense/Telang1882XVII originalEnglishnotreproduction unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "Una resa originale del significato e una spiegazione contestuale di ogni verso",
+      "after": "Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Significato** rende il sanscrito in italiano.",
+      "after": "Ogni **Significato** traduce in italiano il significato inglese del sanscrito.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "Le traduzioni e i commenti moderni a monte non vengono importati.",
+      "after": "Le traduzioni e i commenti moderni della raccolta di origine non vengono importati.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    },
+    {
+      "before": "Coloro che praticano terribili austerità non prescritte dalle scritture, unite a finzione ed ego, e spinte dalla forza del desiderio e dell’attaccamento—",
+      "after": "Coloro che praticano terribili austerità non prescritte dalle scritture, uniti a finzione ed ego, e spinti dalla forza del desiderio e dell’attaccamento—",
+      "occurrences": 1
+    },
+    {
+      "before": "sostenitori",
+      "after": "sostanziosi",
+      "occurrences": 2
+    },
+    {
+      "before": "rettitudine",
+      "after": "schiettezza",
+      "occurrences": 2
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter17."
+}

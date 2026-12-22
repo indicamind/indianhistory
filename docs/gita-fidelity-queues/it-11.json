@@ -1,0 +1,120 @@
+{
+  "language": "it",
+  "chapter": 11,
+  "versePairs": 55,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-11.md",
+  "translationSha256BeforeCorrections": "df054a007e8dc32d0e0b369b3cc7b4c502563a097c2c452d35019f1724bcf3d6",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "completeProseCompared": true,
+  "comparedVersePairs": 55,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all55 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, identifiers, whole introduction, all55 complete Meaning/Explanation pairs in ranges1–12,13–24,25–36,37–48,49–55, and all2 complete Sources against unchanged approved English. Clarify Explanation/Source2 original-English provenance (Meaning already explicit), Source1 UPSTREAM collection scope rather than all outside modern texts. Restore SHAPE not general appearance11.5, ASTONISHING not merely splendid11.10, BRIGHTNESS not mental clarity11.12, observer grouping11.21, FIERCE rather than proud fiero radiance11.30, ambidextrous EITHER HAND not both together11.33, KRISHNA HIMSELF first creator rather than another surpassed being in BOTH11.37 blocks, divine FAVOUR not Italian please11.47/48, BEWILDERMENT distinct distress11.49, and entry INTO KRISHNA rather than intransitive passive reversal11.54; retain scorcher-of-foes without escalating it to exterminator. No other semantic departures found. Corrections queued, manuscript unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Metadata/introduction preserve universalFORMvision55 verses, WORLD inKRISHNA divineSPLENDOUR WARRIORDESTRUCTION TIMEITSELF thenGENTLERencounter, DIVINEEYEgranted, DEVO URINGMOUTHS godsWORLDSwarriors, HIMTIME worldDESTROYER commandsARISE KILL ALREADY SLAINBY HIM, Arjunapraise/FORGIVENESS/GENTLERrequest finalUNDIVIDEDDEVOTION.11.1–4 SUPREME INWARDSELF teaching KINDNESS removesDELUSION/adhyatma deepestself, heardCREATIONDESTRUCTION ANDIMPERISHABLEgreatness LOTUSEYES, affirmHISselfdescription BUTwishSEEsovereignAISHVARA, IFHEJUDGES ArjunaABLE LORDYOGA showIMPERISHABLESELF.5–8 HUNDREDS THOUSANDS DIVINE variedCOLOUR ANDSHAPE; ALL ADITYA VASU RUDRA TWOASHVIN MARUT MANY NEVERBEFOREWONDERS; TODAYHISBODY ALLWORLD movingANDunmoving ONEPLACE plusWHATEVERELSEwish Gudakesha; OWN EYE CANNOT, HIMGIVES DIVINEEYE sovereignYOGA BOTHcapacityANDformFROMHIM.",
+    "11.9–18 retain Sanjaya→KING DHRITARASHTRA HariKRISHNA greatYOGAMASTER showsPARTHA SUPREMESOVEREIGNFORM; manyMOUTHS/EYES ASTONISHINGSIGHTS/ORNAMENTS DIVINE RAISEDWEAPONS alreadyforetellterrible; divineGARLANDSGARMENTS/PERFUMES anointed WHOLLYWONDROUS RADIANT INFINITE EVERYDIRECTION, no boundedportrait. THOUSANDSUNS SIMULTANEOUS rise IF MIGHT resemble conditionalcomparison notassertabsoluteequivalence.13 GODGODS BODY ALLWORLD DIVIDEDMANYWAYS yetONEPLACE retainsmultiplicityANDunity, promise7fulfilled.14 DHANANJAYA ARJUNA WONDER HAIRSONEND/HEADBOW/JOINEDHANDS thenHISwords.15 ALLGODS HOSTBEINGS LORD BRAHMA LOTUSSEAT/ALLSAGES DIVINESERPENTS.16 COUNTLESSARMS BELLIES MOUTHS EYES/INFINITEALLSIDES NONEEND MIDDLE BEGINNING UNIVERSALFORMvishvarupa, featuresnotlimits.17 CROWN MACE DISCUS RADIANCE EVERYWHERE difficultLOOK/fireSUNblazing/IMMEASURABLE.18 IMPERISHABLE HIGHESTKNOWABLE REALITY UNIVERSE HIGHESTRESTINGPLACE UNFAILING GUARDIAN ETERNALDHARMA ETERNALPERSON HISunderstanding asserted.",
+    "11.19–30 preserve NO BEGINNING MIDDLE END INFINITEPOWER INNUMERABLEARMS MOON SUN EYES FACEBLAZINGFIRE HEATSUNIVERSE.20 KRISHNAALONE fillsHEAVENEARTHSPACE EVERYDIRECTION THREEWORLDSTREMBLE WONDROUS ANDTERRIBLE.21 GODSHOSTS ENTER HIM/someFEAR JOINHANDSPRAISE GREAT SAGES ANDPERFECTED SIDDHAS SVASTI wellbeing/abundantHYMNS, nothuman-observers-only;22 allRUDRA ADITYA VASU SADHYA VISHVEDEVA TWOASHVIN MARUT HEATDRINKINGANCESTORS uṣmapah offerings PLUS GANDHARVA YAKSHA ASURA PERFECTED allASTONISHED.23 mouthsEYES/ARMS THIGHSFEET/BELLIES/FANGS WORLDSTREMBLE ANDI;24 SKYREACH MANYCOLOURS GAPINGMOUTHS HUGE SHININGEYES INNERSELF shaken NOSTEADINESS NOPEACE VISHNU.25 END-TIMEFIRES FANGS NO DIRECTIONS NORREFUGE LORDGODS UNIVERSEABODE GRACE.26–27 ALL DHRITARASHTRASONS KINGHOSTS BHISHMA DRONA CHARIOTEERSON KARNA ANDOUR OWNWARRIORS bothSIDES→FRIGHTENINGMOUTHS HEADS CRUSHED TEETH, no euphemism.28 MANYRIVERS OCEANALONE convergence then29 MOTHSFIRE repeatedDESTRUCTION,30 ALLWORLDS DEVOURED/LICKED ALLSIDES/FIERCERADIANCES FILLANDSCORCH WHOLEUNIVERSE VISHNU, not merely warriers deaths.",
+    "11.31–40 retain Arjuna WHO TERRIBLEFORM/PRIMALONE homageGRACE DOESNOTUNDERSTAND UNDERTAKING;32 KRISHNA KALA TIME GROWN MIGHTY DESTROYERWORLDS CURRENT DESTRUCTION, EVEN WITHOUT ARJUNA ALL OPPOSINGWARRIORS CEASE.33 THEREFORE ARISE/RENOWN/DEFEAT/ENJOY FLOURISHINGKINGDOM ALREADY SLAIN BYKRISHNA ARJUNA MEREINSTRUMENT, SAVYASACHIN EITHER-HAND BOWSKILL.34 ALLnamed DRONA BHISHMA JAYADRATHA KARNA OTHERHEROES ALREADYSLAIN HIM STRIKEDOWN/NOTTREMBLE/FIGHT PROMISEDVICTORY, teacherandveneratedelderkilling explicit.35 SANJAYA CROWNED ARJUNA tremble JOINHANDS repeatedBOW FEAR FALTERINGVOICE, notspeech-disability.36 WORLDDELIGHTPRAISEDEVOTION/R AKSHASA fleeALLDIRECTIONSFEAR/ALLPERFECTEDS bow FITTING HrishikeshaLORDSENSES.37 FIRSTCREATOR is KRISHNAS OWN TITLE GREATER THAN BRAHMA notanadditionalcomparedentity; verified intended coordinated English predicate against unchanged local Sanskrit11.37 and existing explicit he/ja/kn/ml review findings. INFINITE LORDGODS UNIVERSEABODE IMPERISHABLE SAT/ASAT AND BEYONDBOTH.38 PRIMALGOD ANCIENTPERSON highestRESTING/KNOWER ANDKNOWN SUPREMEABODE ALLUNIVERSE PERVADED BYHIM infiniteFORM.39 ALL VAYU YAMA AGNI VARUNA MOON PRAJAPATI GREATGRANDFATHER/THOUSAND repeatedHOMAGES.40 FRONTBEHIND ALLSIDES ALL-ONE INFINITESTRENGTH IMMEASURABLEMIGHT PERVADESALL THEREFORE ALL, earlierDIRECTIONLOSS becomesworshipwithoutfearalreadyresolved.",
+    "11.41–48 retain FRIEND assumption rashKRISHNA YADAVA FRIEND call UNAW AREGREATNESS BOTH CARELESSNESS ORAFFECTION notdenyaffection;42 ALL DISRESPECT JEST/playREST/SITTING/EATING ALONE ORBEFOREOTHERS UNFAILING IMMEASURABLE FORGIVEALL.43 FATHERWORLD ALLmovingunmoving/VENERABLE GREATESTTEACHER NONE EQUAL THUSNONEGREATER THREEWORLDS INCOMPARABLEPOWER.44 PROSTRATEBODY ASK GRACE/BEARWITHME patience notphysicallycarry, THREECOMPARISONS FATHER SON/FRIEND FRIEND/BELOVED BELOVED, notrewriteintootherrelations.45 BOTHDELIGHT unprecedented ANDFEAR mindshaken SHOWEARLIERFORM GRACE LORDGODS ABODE.46 CROWN MACE DISCUS FOURARMS REQUEST addressesTHOUSANDARM UNIVERSALFORM, distinctcountsretained.47 HISFAVOUR ARJUNA/HIS OWNYOGA SUPREME RADIANT UNIVERSAL INFINITE PRIMAL NOONEELSESEENBEFORE;48 NEITHER VEDICSTUDY ANDSACRIFICE NOR GIFTS RITES SEVEREAUSTERITIES THISFORM HUMANWORLD ANYOTHERTHANYOU KURUHERO, favour/yoga notmerelyritualachievement.",
+    "11.49–55 retain NO DISTRESS ORBEWILDERMENT terribleFORM/FEARFREE GLADHEART SEE AGAIN earlierFORM, KrishnaSAMEspeaker terribleANDaccessible.50 SANJAYA VASUDEVA=KRISHNA OWNGENTLEFORM again comfortsSTILLFRIGHTENEDARJUNA,51 ARJUNA GENTLEHUMANFORMJANARDANA regainsCOMPOSURE NORMALSTATE; preserve sequence FOURARM request46 THENownform50 THENhuman51, do not impose new arm-count explanation.52 THISFORM VERYDIFFICULT EVEN GODS CONTINUALLY LONGFOR sight withinthatsequence,53 NO VEDAS AUSTERITY GIFTS SACRIFICE asArjunasight,54 BUTUNDIVIDEDDEVOTION ANANYABHAKTI HIMONLY enables ALLTHREE KNOWN SEENINTRUTH ENTERED/ENTRYINTOHIM, not reversed divine entry into person.55 ALLFIVE actingFOR HIM/HIMHIGHESTEND/HISDEVOTEE/NOATTACHMENT/HOSTILITY NOBEING→HIM, notanyconditionomitted.",
+    "All2 complete Sources preserve displayedDevanagari/generatedIAST/classicalSanskrit gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/localcorrections/Unlicense/NO modernUPSTREAMcollection translationscommentaryimport; notblanketclaimalloutsideacademicreferencesunused. Telang1882 SBEVIII ChapterXI publicdomain sequence/terminologycomparison, ORIGINAL ENGLISHprose translatedItalian notTelangreproduction. All3 URLs/numbers/citations/chapter IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "Traduzioni moderne e commenti di provenienza esterna non vengono importati.",
+      "after": "Le traduzioni e i commenti moderni della raccolta di origine non vengono importati.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni qui presenti sono stesura originale basata sul sanscrito visualizzato, anziché riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    },
+    {
+      "before": "per colore e aspetto",
+      "after": "per colore e forma",
+      "occurrences": 2
+    },
+    {
+      "before": "molte visioni stupende",
+      "after": "molte visioni sorprendenti",
+      "occurrences": 1
+    },
+    {
+      "before": "persino quella chiarezza come una possibile somiglianza",
+      "after": "persino quella luminosità come una possibile somiglianza",
+      "occurrences": 1
+    },
+    {
+      "before": "Esseri perfezionati, *siddhas*, stanno accanto ai grandi saggi, non soltanto comuni osservatori umani.",
+      "after": "Accanto ai grandi saggi vi sono esseri perfezionati, *siddhas*, anziché soltanto comuni osservatori umani.",
+      "occurrences": 1
+    },
+    {
+      "before": "I tuoi fieri splendori colmano",
+      "after": "I tuoi splendori terribili colmano",
+      "occurrences": 1
+    },
+    {
+      "before": "Il suo fiero splendore colma",
+      "after": "Il suo terribile splendore colma",
+      "occurrences": 1
+    },
+    {
+      "before": "nel maneggiare l’arco con entrambe le mani.",
+      "after": "nel maneggiare l’arco con l’una o l’altra mano.",
+      "occurrences": 1
+    },
+    {
+      "before": "Perché non dovrebbero inchinarsi a te, grande sé, più grande persino di Brahma e del primo creatore?",
+      "after": "Perché non dovrebbero inchinarsi a te, grande sé, che sei più grande persino di Brahma e sei il primo creatore?",
+      "occurrences": 1
+    },
+    {
+      "before": "Arjuna dice che Krishna è più grande di Brahma e del primo creatore,",
+      "after": "Arjuna dice che Krishna è più grande di Brahma ed è il primo creatore,",
+      "occurrences": 1
+    },
+    {
+      "before": "Per favore verso di te, Arjuna,",
+      "after": "Per benevolenza verso di te, Arjuna,",
+      "occurrences": 1
+    },
+    {
+      "before": "per favore verso Arjuna",
+      "after": "per benevolenza verso Arjuna",
+      "occurrences": 1
+    },
+    {
+      "before": "per favore e per il suo stesso yoga.",
+      "after": "per benevolenza e mediante il suo stesso yoga.",
+      "occurrences": 1
+    },
+    {
+      "before": "Non essere afflitto né turbato nel vedere",
+      "after": "Non essere afflitto né confuso nel vedere",
+      "occurrences": 1
+    },
+    {
+      "before": "Ma mediante la devozione indivisa, Arjuna, posso in questo modo essere conosciuto, visto in verità ed entrato, o sterminatore di nemici.",
+      "after": "Ma mediante la devozione indivisa, Arjuna, è possibile in questo modo conoscermi, vedermi in verità ed entrare in me, o tormentatore dei nemici.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter11."
+}

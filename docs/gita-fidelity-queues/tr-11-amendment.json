@@ -1,0 +1,34 @@
+{
+  "language": "tr",
+  "chapter": 11,
+  "versePairs": 55,
+  "amendmentVerse": "11.37",
+  "comparisonScope": "Only the complete Meaning and Explanation of11.37 compared again; inherit the existing SHA-bound full55-pair chapter review elsewhere. Do not count a new full chapter comparison.",
+  "completeProseCompared": false,
+  "inheritsPriorFullChapterReview": true,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationFile": "content/translations/tr/articles/bhagavad-gita-chapter-11.md",
+  "translationSha256BeforeCorrections": "ffb7de2ea29f8cbb6d6997980392cfdb8715e7caf1be820af7d6677f00b26c03",
+  "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "correctionsApplied": false,
+  "verificationPassed": false,
+  "countedAsNewReview": false,
+  "corrections": [
+    {
+      "before": "Ey büyük benlik, Brahma’dan ve ilk yaratıcıdan bile büyük olan senin önünde neden eğilmesinler ki?",
+      "after": "Ey büyük benlik, Brahma’dan bile büyük ve ilk yaratıcı olan senin önünde neden eğilmesinler ki?",
+      "occurrences": 1
+    },
+    {
+      "before": "Arjuna, Krishna’nın Brahma’dan ve ilk yaratıcıdan büyük olduğunu, bu yüzden tüm varlıkların önünde eğilmek için nedeni olduğunu söyler.",
+      "after": "Arjuna, Krishna’nın Brahma’dan büyük ve ilk yaratıcı olduğunu, bu yüzden tüm varlıkların onun önünde eğilmek için nedenleri bulunduğunu söyler.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "The first creator is Krishna himself, who exceeds Brahma; it is not another creator he exceeds. This interpretation is explicit in existing he/ja/kn/ml review findings and supported by the unchanged local Sanskrit11.37.",
+    "Restore the Explanation subject/recipient: all beings have reason to bow before Krishna; the current wording can instead make Krishna bow before all beings. Both complete11.37 blocks were directly reread against approved English. No other verse was compared again here."
+  ],
+  "nextAction": "Apply this targeted amendment with the next Italian correction source batch, preserving the historical Turkish capstone and recording an amendment. Verify the changed full blocks, all current payloads/runtime searches and installed-reader rendering; do not call the full goal complete while the amendment is pending."
+}

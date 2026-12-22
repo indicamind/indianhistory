@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 13: medan dan yang mengetahuinya'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang penjelmaan
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang penjelmaan
   tubuh, pengetahuan, alam dan sang pengetahui.
 scriptureChapterFor: bhagavad-gita
 chapter: 13
@@ -13,11 +13,11 @@ textSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571
 sourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3
 ---
 
-Arjuna bertanya tentang alam, roh, medan, pengetahui medan, pengetahuan dan apa yang perlu diketahui. Krishna mengenal pasti tubuh sebagai medan, menjelaskan unsur-unsurnya serta sifat-sifat yang disebut pengetahuan, dan menghuraikan Brahman, alam, sang pengalami serta pembebasan. Bab ini membezakan kegiatan alam daripada diri yang tidak bertindak mahupun ternoda.
+Arjuna bertanya tentang alam, peribadi, medan, pengetahui medan, pengetahuan dan apa yang perlu diketahui. Krishna mengenal pasti tubuh sebagai medan, menjelaskan unsur-unsurnya serta sifat-sifat yang disebut pengetahuan, dan menghuraikan Brahman, alam, sang pengalami serta pembebasan. Bab ini membezakan kegiatan alam daripada diri yang tidak bertindak mahupun ternoda.
 
 Pembaca ini menomborkan pertanyaan pembukaan Arjuna sebagai **13.1**, menjadikan bab ini mempunyai 35 ayat. Edisi yang menggugurkan atau tidak menomborkan pertanyaan tersebut memulakan jawapan Krishna pada 13.1; oleh itu rujukan ayat selepasnya lebih rendah satu angka berbanding yang digunakan di sini.
 
-Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 13.1
 
@@ -83,11 +83,11 @@ Medan merangkumi lima unsur agung, ego, akal budi, alam yang tidak termanifestas
 
 ### Makna
 
-Keinginan dan kebencian, kesenangan dan kesakitan, himpunan tubuh, kesedaran di dalamnya dan keteguhan yang menampung: inilah medan, yang dihuraikan secara ringkas bersama perubahan-perubahannya.
+Keinginan dan rasa tidak suka, kesenangan dan kesakitan, himpunan tubuh, kesedaran di dalamnya dan keteguhan yang menampung: inilah medan, yang dihuraikan secara ringkas bersama perubahan-perubahannya.
 
 ### Huraian
 
-Keinginan, kebencian, kesenangan dan kesakitan ialah perubahan-perubahan medan. Himpunan tubuh, fungsi kesedarannya dan keteguhan yang menampungnya juga tergolong dalam huraian ini. Dengan itu Krishna memasukkan kehidupan fizikal dan mental ke dalam medan. Keadaan-keadaan yang berubah ini dibezakan daripada pengetahui yang sifatnya sedang dijelaskan oleh bab ini.
+Keinginan, rasa tidak suka, kesenangan dan kesakitan ialah perubahan-perubahan medan. Himpunan tubuh, fungsi kesedarannya dan keteguhan yang menampungnya juga tergolong dalam huraian ini. Dengan itu Krishna memasukkan kehidupan fizikal dan mental ke dalam medan. Keadaan-keadaan yang berubah ini dibezakan daripada pengetahui yang sifatnya sedang dijelaskan oleh bab ini.
 
 ## 13.8
 
@@ -113,7 +113,7 @@ Ketidakterikatan bermaksud berpaling daripada keterikatan pada objek-objek inder
 
 ### Makna
 
-Ketidakterikatan, bebas daripada kebergantungan posesif kepada anak, pasangan, rumah dan seumpamanya, serta fikiran yang sentiasa seimbang apabila peristiwa yang diingini atau tidak diingini berlaku—
+Ketidakterikatan, bebas daripada kelekatan posesif kepada anak, pasangan, rumah dan seumpamanya, serta fikiran yang sentiasa seimbang apabila peristiwa yang diingini atau tidak diingini berlaku—
 
 ### Huraian
 
@@ -123,11 +123,11 @@ Ketidakterikatan yang dituntut meliputi anak, pasangan, rumah dan ikatan yang se
 
 ### Makna
 
-Pengabdian yang tidak berbelah bahagi kepadaku melalui yoga yang tidak terbahagi, kecenderungan kepada tempat-tempat terpencil, dan kurangnya keseronokan dalam perhimpunan sosial yang sesak—
+Pengabdian yang tidak menyimpang kepadaku melalui yoga yang tidak terbahagi, kecenderungan kepada tempat-tempat terpencil, dan kurangnya keseronokan dalam perhimpunan sosial yang sesak—
 
 ### Huraian
 
-Pengabdian yang tidak berbelah bahagi kepada Krishna dimasukkan dalam huraian tentang pengetahuan. Pengabdian itu tidak terbahagi, ditujukan kepadanya tanpa objek lain. Kecenderungan kepada tempat terpencil dan kurangnya keseronokan dalam perhimpunan ramai mengiringinya. Ayat ini menempatkan pengabdian, kesendirian dan penarikan diri daripada orang ramai antara disiplin-disiplin sang pencari.
+Pengabdian yang tidak menyimpang kepada Krishna dimasukkan dalam huraian tentang pengetahuan. Pengabdian itu tidak terbahagi, ditujukan kepadanya tanpa objek lain. Kecenderungan kepada tempat terpencil dan kurangnya keseronokan dalam perhimpunan ramai mengiringinya. Ayat ini menempatkan pengabdian, kesendirian dan penarikan diri daripada orang ramai antara disiplin-disiplin sang pencari.
 
 ## 13.12
 
@@ -137,7 +137,7 @@ Ketekunan dalam pengetahuan tentang diri dan pemahaman terhadap tujuan pengetahu
 
 ### Huraian
 
-Senarai itu berakhir dengan ketekunan dalam pengetahuan tentang diri dan pemahaman terhadap tujuan pengetahuan tentang realiti. Krishna menyebut seluruh senarai yang bermula pada 13.8 sebagai “pengetahuan,” dan menyebut apa yang bertentangan dengannya sebagai kejahilan. Sifat-sifat dan disiplin-disiplin ini dinamakan pengetahuan kerana ia menyediakan dan menampung kesedaran diri serta pembebasannya.
+Senarai itu berakhir dengan ketekunan dalam pengetahuan tentang diri dan pemahaman terhadap tujuan pengetahuan tentang realiti. Krishna menyebut seluruh senarai yang bermula pada 13.8 sebagai “pengetahuan,” dan menyebut apa yang bertentangan dengannya sebagai kejahilan. Sifat-sifat dan disiplin-disiplin ini dinamakan pengetahuan kerana ia menyediakan dan menampung kesedaran akan hakikat diri serta pembebasannya.
 
 ## 13.13
 
@@ -197,7 +197,7 @@ Ia ialah cahaya bahkan bagi segala cahaya dan dikatakan berada di luar kegelapan
 
 ### Huraian
 
-Realiti yang dihuraikan ialah cahaya bagi segala cahaya, melampaui kegelapan. Krishna menamakannya sebagai pengetahuan, objek pengetahuan dan matlamat yang dicapai melalui pengetahuan. Ia bertapak di dalam hati setiap orang. Ayat ini menyatukan sumber penerangan, cara mengetahui dan objek muktamad yang perlu direalisasikan dalam realiti yang sama.
+Realiti yang dihuraikan ialah cahaya bagi segala cahaya, melampaui kegelapan. Krishna menamakannya sebagai pengetahuan, objek pengetahuan dan matlamat yang dicapai melalui pengetahuan. Ia bertapak di dalam hati setiap orang. Ayat ini menyatukan sumber penerangan, cara mengetahui dan objek muktamad yang perlu dikenali hakikatnya dalam realiti yang sama.
 
 ## 13.19
 
@@ -207,7 +207,7 @@ Demikianlah medan, pengetahuan dan apa yang perlu diketahui telah dijelaskan sec
 
 ### Huraian
 
-Krishna menghimpunkan ajaran terdahulu di bawah medan, pengetahuan dan yang dapat diketahui. Medan merangkumi keadaan tubuh dan mental; pengetahuan merangkumi disiplin yang membawa kepada realisasi; yang dapat diketahui ialah realiti yang dihuraikan sebagai Brahman. Pengabdinya yang memahami hal ini menjadi layak mencapai keadaannya. Oleh itu, pengabdian dan pengetahuan digabungkan dalam hasil yang dinyatakan.
+Krishna menghimpunkan ajaran terdahulu di bawah medan, pengetahuan dan yang dapat diketahui. Medan merangkumi keadaan tubuh dan mental; pengetahuan merangkumi disiplin yang membawa kepada kesedaran akan hakikat diri; yang dapat diketahui ialah realiti yang dihuraikan sebagai Brahman. Pengabdinya yang memahami hal ini menjadi layak mencapai keadaannya. Oleh itu, pengabdian dan pengetahuan digabungkan dalam hasil yang dinyatakan.
 
 ## 13.20
 
@@ -237,7 +237,7 @@ Roh, yang berada dalam alam, mengalami sifat-sifat yang lahir daripada alam. Ket
 
 ### Huraian
 
-Roh mengalami sifat-sifat alam melalui kehadirannya dalam alam. Keterikatan kepada sifat-sifat tersebut menyebabkan kelahiran dalam rahim yang baik dan yang jahat. Ayat ini memberikan huraian langsung tentang kelahiran semula: pergaulan dan keterikatan mengikat diri sedar kepada penjelmaan berturut-turut, yang keadaannya berbeza mengikut keterikatan itu. Pengetahuan tentang roh dan alam seterusnya dikatakan menamatkan kelahiran selanjutnya.
+Roh mengalami sifat-sifat alam melalui kehadirannya dalam alam. Keterikatan kepada sifat-sifat tersebut menyebabkan kelahiran dalam rahim yang baik dan yang jahat. Ayat ini memberikan huraian langsung tentang kelahiran semula: perkaitan dan keterikatan mengikat diri sedar kepada penjelmaan berturut-turut, yang keadaannya berbeza mengikut keterikatan itu. Pengetahuan tentang roh dan alam seterusnya dikatakan menamatkan kelahiran selanjutnya.
 
 ## 13.23
 
@@ -267,7 +267,7 @@ Sebahagian melihat diri dalam diri mereka sendiri melalui meditasi, dengan diri;
 
 ### Huraian
 
-Krishna menamakan tiga pendekatan untuk melihat diri: meditasi, pengetahuan pembezaan dan disiplin tindakan. Meditasi melihat diri di dalam batin; *sankhya-yoga* berjalan melalui pengetahuan tentang pembezaan antara diri dan alam; *karma-yoga* berjalan melalui tindakan yang berdisiplin. Ayat ini mengiktiraf semuanya sebagai cara-cara berbeza yang melaluinya diri direalisasikan.
+Krishna menamakan tiga pendekatan untuk melihat diri: meditasi, pengetahuan pembezaan dan disiplin tindakan. Meditasi melihat diri di dalam batin; *sankhya-yoga* berjalan melalui pengetahuan tentang pembezaan antara diri dan alam; *karma-yoga* berjalan melalui tindakan yang berdisiplin. Ayat ini mengiktiraf semuanya sebagai cara-cara berbeza yang melaluinya hakikat diri disedari.
 
 ## 13.26
 
@@ -363,7 +363,7 @@ Satu matahari menerangi seluruh dunia; satu pengetahui menerangi seluruh medan. 
 
 ### Makna
 
-Mereka yang mengetahui, melalui mata pengetahuan, pembezaan antara medan dan pengetahui, serta pelepasan daripada alam makhluk-makhluk, mencapai yang tertinggi.
+Mereka yang mengetahui, melalui mata pengetahuan, pembezaan antara medan dan pengetahui, serta pelepasan daripada prakriti makhluk-makhluk, mencapai yang tertinggi.
 
 ### Huraian
 
@@ -373,6 +373,6 @@ Mereka yang membezakan medan daripada pengetahuinya dan memahami pembebasan dari
 
 1. **Bhagavad Gita, Bab 13, teks Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijananya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan moden dan ulasan dari koleksi asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
 
 3. **Ulasan Sanskrit tradisional tentang medan dan pengetahuinya.** Shankara dan Ramanuja menjelaskan hubungan antara pengetahuan individu dan Tuhan secara berbeza. Bab ini mengekalkan pertanyaan tempatan pada 13.1; projek tersebut menomborkan jawapan pembukaan Krishna sebagai 13.1, satu angka lebih rendah daripada pembaca ini. [Teks Sanskrit dan ulasan Bab 13](https://www.bhagavadgita.eu/en/?cat=12).

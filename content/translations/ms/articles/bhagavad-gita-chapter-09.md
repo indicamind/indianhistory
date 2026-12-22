@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 9: ajaran di teras pengabdian'
 excerpt: >-
-  Makna asli dan huraian bagi kesemua 34 ayat tentang kehadiran ilahi,
+  Terjemahan bahasa Melayu bagi makna dan huraian yang ditulis baharu dalam bahasa Inggeris untuk kesemua 34 ayat tentang kehadiran ilahi,
   persembahan, tempat berlindung dan jangkauan pengabdian.
 scriptureChapterFor: bhagavad-gita
 chapter: 9
@@ -15,27 +15,27 @@ sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 
 Krishna menyebut ajaran ini sebagai pengetahuan diraja dan rahsia diraja. Baginda menggambarkan hubungannya dengan dunia, penciptaan, korban suci dan para dewa, serta membezakan destinasi yang dicapai melalui pelbagai bentuk pemujaan. Baginda menjanjikan pencapaian kepada mereka yang berlindung kepadanya dan memerintahkan Arjuna supaya mengarahkan fikiran, pengabdian, pemujaan dan penghormatan kepadanya.
 
-Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebutkan namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebutkan namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 9.1
 
 ### Makna
 
-Krishna berkata: Kepadamu, yang bebas daripada rasa dengki, akan kujelaskan pengetahuan yang paling rahsia ini bersama kefahaman yang terwujud. Dengan mengetahuinya, engkau akan dibebaskan daripada apa yang memudaratkan.
+Krishna berkata: Kepadamu, yang bebas daripada rasa dendam, akan kujelaskan pengetahuan yang paling rahsia ini bersama kefahaman yang dihayati secara langsung. Dengan mengetahuinya, engkau akan dibebaskan daripada apa yang memudaratkan.
 
 ### Huraian
 
-Krishna menyapa Arjuna sebagai *anasūyu*, seorang yang tidak mencari-cari kesalahan dengan dengki. Kepadanya baginda akan mengajarkan pengetahuan yang paling rahsia bersama kefahaman yang terwujud. Mengetahuinya membawa pembebasan daripada *aśubha*, kejahatan atau apa yang memudaratkan. Janji itu menyatakan hasil ajaran tersebut sebelum Krishna menggambarkan keagungan, kesucian dan sifatnya yang tidak binasa pada ayat berikutnya.
+Krishna menyapa Arjuna sebagai *anasūyu*, seorang yang tidak mencari-cari kesalahan dengan rasa dendam. Kepadanya baginda akan mengajarkan pengetahuan yang paling rahsia bersama kefahaman yang dihayati secara langsung. Mengetahuinya membawa pembebasan daripada *aśubha*, kejahatan atau apa yang memudaratkan. Janji itu menyatakan hasil ajaran tersebut sebelum Krishna menggambarkan keagungan, kesucian dan sifatnya yang tidak binasa pada ayat berikutnya.
 
 ## 9.2
 
 ### Makna
 
-Ini ialah pengetahuan diraja, rahsia diraja, penyuci tertinggi: dapat diwujudkan secara langsung, selaras dengan dharma, amat mudah diamalkan dan tidak binasa.
+Ini ialah pengetahuan diraja, rahsia diraja, penyuci tertinggi: dapat dihayati secara langsung, selaras dengan dharma, amat mudah diamalkan dan tidak binasa.
 
 ### Huraian
 
-Rangkaian huraian ini memuji kedudukan ajaran tersebut serta kemudahannya untuk dicapai. “Diraja” menyampaikan keunggulan dalam kalangan pelbagai jenis pengetahuan dan rahsia. Sifat dapat diwujudkan secara langsung dan kemudahan pengamalan mendahului persembahan biasa serta kegiatan harian yang diterangkan kemudian dalam bab ini. Sifatnya yang tidak binasa turut menjawab pertentangan dengan ganjaran yang terhad: ajaran ini menyentuh hubungan dengan Krishna yang pemenuhannya dikemukakan sebagai berkekalan.
+Rangkaian huraian ini memuji kedudukan ajaran tersebut serta kemudahannya untuk dicapai. “Diraja” menyampaikan keunggulan dalam kalangan pelbagai jenis pengetahuan dan rahsia. Sifat dapat dihayati secara langsung dan kemudahan pengamalan mendahului persembahan biasa serta kegiatan harian yang diterangkan kemudian dalam bab ini. Sifatnya yang tidak binasa turut menjawab pertentangan dengan ganjaran yang terhad: ajaran ini menyentuh hubungan dengan Krishna yang pemenuhannya dikemukakan sebagai berkekalan.
 
 ## 9.3
 
@@ -51,11 +51,11 @@ Mereka yang tanpa keyakinan terhadap dharma ini tidak mencapai Krishna. Sebalikn
 
 ### Makna
 
-Oleh wujudku yang tidak terwujud, seluruh dunia ini diliputi. Segala makhluk berdiam di dalam diriku, namun aku tidak berdiam di dalam mereka.
+Melalui bentukku yang tidak terzahir, seluruh dunia ini diliputi. Segala makhluk berdiam di dalam diriku, namun aku tidak berdiam di dalam mereka.
 
 ### Huraian
 
-Krishna meliputi seluruh dunia melalui wujudnya yang tidak terwujud. Segala makhluk wujud di dalam dirinya, tetapi baginda berkata bahawa baginda tidak wujud di dalam mereka. *Avyakta-mūrti* menggabungkan “tidak terwujud” dengan “wujud”, menggambarkan cara kehadirannya. Kedua-dua pernyataan itu menetapkan hubungan yang tidak seimbang: makhluk bergantung kepadanya, manakala kewujudannya tidak terbatas kepada kewujudan mereka. Ayat berikutnya membawa pernyataan itu lebih jauh.
+Krishna meliputi seluruh dunia melalui bentuknya yang tidak terzahir. Segala makhluk wujud di dalam dirinya, tetapi baginda berkata bahawa baginda tidak wujud di dalam mereka. *Avyakta-mūrti* menggabungkan “tidak terzahir” dengan “bentuk”, menggambarkan cara kehadirannya. Kedua-dua pernyataan itu menetapkan hubungan yang tidak seimbang: makhluk bergantung kepadanya, manakala kewujudannya tidak terbatas kepada kewujudan mereka. Ayat berikutnya membawa pernyataan itu lebih jauh.
 
 ## 9.5
 
@@ -71,17 +71,17 @@ Krishna kini berkata bahawa makhluk tidak berdiam di dalam dirinya, selepas peng
 
 ### Makna
 
-Sebagaimana angin besar, yang bergerak ke mana-mana, sentiasa bersemayam di ruang angkasa, fahamilah bahawa segala makhluk dengan cara yang sama bersemayam di dalam diriku.
+Sebagaimana angin besar, yang bergerak ke mana-mana, sentiasa bersemayam di ruang, fahamilah bahawa segala makhluk dengan cara yang sama bersemayam di dalam diriku.
 
 ### Huraian
 
-Angin besar bergerak ke mana-mana sambil kekal berada di dalam ruang angkasa. Krishna memberitahu Arjuna supaya memahami kewujudan segala makhluk di dalam dirinya melalui perbandingan ini. Pelbagai pergerakan dan perubahan mereka berlaku di dalam satu diri yang menampung mereka. Gambaran ini mengikuti pengisytiharannya bahawa baginda mendatangkan makhluk ke dalam kewujudan dan menyokong mereka tanpa berada di dalam mereka.
+Angin besar bergerak ke mana-mana sambil kekal berada di dalam ruang. Krishna memberitahu Arjuna supaya memahami kewujudan segala makhluk di dalam dirinya melalui perbandingan ini. Pelbagai pergerakan dan perubahan mereka berlaku di dalam satu diri yang menampung mereka. Gambaran ini mengikuti pengisytiharannya bahawa baginda mendatangkan makhluk ke dalam kewujudan dan menyokong mereka tanpa berada di dalam mereka.
 
 ## 9.7
 
 ### Makna
 
-Pada penghujung sesuatu kalpa, segala makhluk memasuki alamku, putera Kunti. Pada permulaan sesuatu kalpa, aku memancarkan mereka semula.
+Pada penghujung sesuatu kalpa, segala makhluk memasuki *prakṛti*-ku, putera Kunti. Pada permulaan sesuatu kalpa, aku memancarkan mereka semula.
 
 ### Huraian
 
@@ -91,7 +91,7 @@ Bab ini menyambung perulangan kosmik yang diterangkan dalam Bab 8, kini dengan m
 
 ### Makna
 
-Dengan menguasai alamku sendiri, aku memancarkan semula berulang kali seluruh himpunan makhluk ini, yang tidak berdaya di bawah kekuasaan alam.
+Dengan menguasai *prakṛti*-ku sendiri, aku memancarkan semula berulang kali seluruh himpunan makhluk ini, yang tidak berdaya di bawah kekuasaan alam.
 
 ### Huraian
 
@@ -115,7 +115,7 @@ Di bawah pengawasanku, alam melahirkan yang bergerak dan yang tidak bergerak. Me
 
 ### Huraian
 
-Huraian ini memberi *prakṛti* peranan yang menghasilkan sambil meletakkan perjalanannya di bawah pengawasan Krishna. Makhluk yang bergerak dan yang tidak bergerak bersama-sama menyatakan keluasan dunia yang terwujud. Kata kerja berputar menyampaikan proses yang berterusan dan bukannya satu tindakan yang selesai sekali gus. Gambaran teologi ini dengan itu menghubungkan proses kejadian alam dengan kedaulatan ilahi sambil mengekalkan pembezaan antara proses dunia dengan diri yang di bawah pengawasannya proses itu berlangsung.
+Huraian ini memberi *prakṛti* peranan yang menghasilkan sambil meletakkan perjalanannya di bawah pengawasan Krishna. Makhluk yang bergerak dan yang tidak bergerak bersama-sama menyatakan keluasan dunia yang terzahir. Kata kerja berputar menyampaikan proses yang berterusan dan bukannya satu tindakan yang selesai sekali gus. Gambaran teologi ini dengan itu menghubungkan proses kejadian alam dengan kedaulatan ilahi sambil mengekalkan pembezaan antara proses dunia dengan diri yang di bawah pengawasannya proses itu berlangsung.
 
 ## 9.11
 
@@ -141,11 +141,11 @@ Harapan, tindakan dan pengetahuan mereka yang mengabaikan Krishna semuanya diseb
 
 ### Makna
 
-Tetapi jiwa-jiwa agung, Partha, yang berlindung pada sifat ilahi dan mengenaliku sebagai asal-usul makhluk yang tidak binasa, memujaku dengan fikiran yang tidak berbelah bahagi.
+Tetapi jiwa-jiwa agung, Partha, yang berlindung pada sifat ilahi dan mengenaliku sebagai asal-usul yang tidak binasa bagi makhluk, memujaku dengan fikiran yang tidak berbelah bahagi.
 
 ### Huraian
 
-Jiwa-jiwa agung berlindung pada sifat ilahi dan mengenali Krishna sebagai asal-usul makhluk yang tidak binasa. Fikiran mereka tidak berbelah bahagi dalam pemujaan kepadanya. Mereka dipertentangkan dengan orang-orang terkeliru pada ayat sebelumnya, yang harapan, perbuatan dan pengetahuannya sia-sia. Pengetahuan tentang sifat Tuhan yang tidak binasa mengiringi pengabdian yang dengannya jiwa-jiwa agung ini memujanya.
+Jiwa-jiwa agung berlindung pada sifat ilahi dan mengenali Krishna sebagai asal-usul yang tidak binasa bagi makhluk. Fikiran mereka tidak berbelah bahagi dalam pemujaan kepadanya. Mereka dipertentangkan dengan orang-orang terkeliru pada ayat sebelumnya, yang harapan, perbuatan dan pengetahuannya sia-sia. Pengetahuan tentang sifat Tuhan yang tidak binasa mengiringi pengabdian yang dengannya jiwa-jiwa agung ini memujanya.
 
 ## 9.14
 
@@ -171,7 +171,7 @@ Bab ini mengakui pelbagai pendekatan renungan melalui bahasa korban pengetahuan.
 
 ### Makna
 
-Akulah upacara Veda dan korban itu; akulah persembahan bagi leluhur serta tumbuhan penyembuh atau persembahan. Akulah mantera, minyak sapi murni, api dan persembahan yang diletakkan di dalamnya.
+Akulah upacara Veda dan korban itu; akulah persembahan bagi leluhur serta tumbuhan penyembuh atau tumbuhan untuk korban. Akulah mantera, minyak sapi murni, api dan persembahan yang diletakkan di dalamnya.
 
 ### Huraian
 
@@ -191,7 +191,7 @@ Krishna menyamakan dirinya dengan bapa, ibu, penampung dan datuk dunia, memberik
 
 ### Makna
 
-Akulah destinasi, penyokong, tuan, saksi, tempat kediaman, tempat berlindung dan sahabat; asal-usul, peleburan, landasan yang kekal, tempat perhentian dan benih yang tidak binasa.
+Akulah destinasi, penyokong, tuan, saksi, tempat kediaman, tempat berlindung dan sahabat; asal-usul, peleburan, landasan yang kekal, tempat berehat dan benih yang tidak binasa.
 
 ### Huraian
 
@@ -205,13 +205,13 @@ Aku memberikan haba; aku menahan hujan dan melepaskannya. Akulah keabadian dan k
 
 ### Huraian
 
-Krishna mengisytiharkan bahawa baginda memberikan haba, menahan hujan dan melepaskannya. Baginda menyamakan dirinya dengan keabadian dan kematian, serta dengan *sat* dan *asat*, ada dan tiada. Pasangan yang kedua itu juga membawa erti terwujud dan tidak terwujud dalam huraian tentang kewujudan kosmik. Kedua-dua kuasa yang menampung dan memusnahkan, serta kedua-dua sisi keadaan berpasangan ini, dirangkum dalam pengisytiharannya.
+Krishna mengisytiharkan bahawa baginda memberikan haba, menahan hujan dan melepaskannya. Baginda menyamakan dirinya dengan keabadian dan kematian, serta dengan *sat* dan *asat*, ada dan tiada. Pasangan yang kedua itu juga membawa erti terzahir dan tidak terzahir dalam huraian tentang kewujudan kosmik. Kedua-dua kuasa yang menampung dan memusnahkan, serta kedua-dua sisi keadaan berpasangan ini, dirangkum dalam pengisytiharannya.
 
 ## 9.20
 
 ### Makna
 
-Mereka yang mengetahui tiga Veda, meminum soma dan disucikan daripada kesalahan memujaku melalui korban serta mencari syurga. Setelah mencapai alam Indra yang penuh jasa, mereka menikmati kesenangan ilahi para dewa di sana.
+Mereka yang mengetahui tiga Veda, meminum soma dan disucikan daripada kesalahan memujaku melalui korban serta mencari syurga. Setelah mencapai alam Indra yang penuh pahala, mereka menikmati kesenangan ilahi para dewa di sana.
 
 ### Huraian
 
@@ -221,11 +221,11 @@ Para pengetahu tiga Veda meminum soma, disucikan daripada kesalahan dan memperse
 
 ### Makna
 
-Setelah menikmati dunia syurgawi yang luas itu, mereka memasuki dunia fana apabila jasa mereka habis. Demikianlah, dengan mengikuti agama tiga Veda dan menginginkan ganjarannya, mereka memperoleh pemergian dan kepulangan yang berulang.
+Setelah menikmati dunia syurgawi yang luas itu, mereka memasuki dunia fana apabila pahala mereka habis. Demikianlah, dengan mengikuti agama tiga Veda dan menginginkan ganjarannya, mereka memperoleh pemergian dan kepulangan yang berulang.
 
 ### Huraian
 
-Kenikmatan syurgawi berlangsung sehingga jasa yang menampungnya habis. Para pemuja itu kemudian kembali ke dunia fana. Mengikuti tiga Veda sambil menginginkan kesenangan yang dijanjikannya dengan itu menghasilkan pemergian dan kepulangan yang berulang. Ganjaran diperoleh dan dihabiskan, selepas itu kewujudan fana bersambung semula. Inilah jalan yang dipertentangkan Krishna dengan pemujaan yang teguh kepadanya semata-mata.
+Kenikmatan syurgawi berlangsung sehingga pahala yang menampungnya habis. Para pemuja itu kemudian kembali ke dunia fana. Mengikuti tiga Veda sambil menginginkan kesenangan yang dijanjikannya dengan itu menghasilkan pemergian dan kepulangan yang berulang. Ganjaran diperoleh dan dihabiskan, selepas itu kewujudan fana bersambung semula. Inilah jalan yang dipertentangkan Krishna dengan pemujaan yang teguh kepadanya semata-mata.
 
 ## 9.22
 
@@ -315,7 +315,7 @@ Walaupun seseorang yang berkelakuan amat buruk memujaku dengan pengabdian yang t
 
 ### Huraian
 
-Malah seseorang yang berkelakuan amat buruk hendaklah dianggap baik jika orang itu memuja Krishna dengan pengabdian yang tidak berbelah bahagi. Sebab yang dinyatakan ialah bahawa tekadnya telah diarahkan dengan betul. Krishna meletakkan pertimbangan penentu ini pada pemujaan eksklusif terhadap dirinya. Ayat berikutnya menambah bahawa pengabdi sedemikian segera menjadi benar dan mencapai kedamaian yang berkekalan.
+Malah seseorang yang berkelakuan amat buruk hendaklah dianggap baik jika orang itu memuja Krishna dengan pengabdian yang tidak berbelah bahagi. Sebab yang dinyatakan ialah bahawa tekadnya telah diarahkan dengan betul. Krishna meletakkan pertimbangan penentu ini pada pemujaan eksklusif terhadap dirinya. Ayat berikutnya menambah bahawa pengabdi sedemikian segera menjadi soleh dan mencapai kedamaian yang berkekalan.
 
 ## 9.31
 
@@ -325,7 +325,7 @@ Orang itu segera menjadi mantap dalam dharma dan mencapai kedamaian yang berkeka
 
 ### Huraian
 
-Pengabdi yang baru diterangkan segera menjadi benar dan mencapai kedamaian yang berkekalan. Krishna kemudian memerintahkan Arjuna supaya mengisytiharkan bahawa pengabdinya tidak binasa. Kedua-dua ayat itu menggabungkan pertimbangan bahawa pelaku kesalahan yang mengabdi secara eksklusif hendaklah dianggap baik dengan janji tentang kebenaran, kedamaian dan pemeliharaan yang menyusul. Jaminan itu dinyatakan sebagai kata Krishna kepada pengabdinya.
+Pengabdi yang baru diterangkan segera menjadi soleh dan mencapai kedamaian yang berkekalan. Krishna kemudian memerintahkan Arjuna supaya mengisytiharkan bahawa pengabdinya tidak binasa. Kedua-dua ayat itu menggabungkan pertimbangan bahawa pelaku kesalahan yang mengabdi secara eksklusif hendaklah dianggap baik dengan janji tentang kesolehan, kedamaian dan pemeliharaan yang menyusul. Jaminan itu dinyatakan sebagai kata Krishna kepada pengabdinya.
 
 ## 9.32
 
@@ -341,11 +341,11 @@ Kerana, Partha, malah mereka yang terlahir dalam kelahiran berdosa, kaum wanita,
 
 ### Makna
 
-Apatah lagi para Brahmin yang berjasa dan para resi diraja yang berbakti! Setelah datang ke dunia yang tidak kekal dan penuh derita ini, pujalah aku.
+Apatah lagi para Brahmin yang berpahala dan para resi diraja yang berbakti! Setelah datang ke dunia yang tidak kekal dan penuh derita ini, pujalah aku.
 
 ### Huraian
 
-Perbandingan itu memberi para Brahmin yang berjasa dan para resi diraja yang berbakti kedudukan yang lebih tinggi daripada kumpulan yang dinamakan pada ayat sebelumnya: jika kumpulan-kumpulan itu dapat mencapai destinasi tertinggi, apatah lagi mereka ini. Krishna kemudian memerintahkan Arjuna supaya memujanya. Sebab yang diberikan ialah keadaan dunia yang telah dimasuki Arjuna—tidak kekal dan penuh derita. Pemujaan ialah arahan langsung yang mengikuti perbandingan bertingkat tersebut.
+Perbandingan itu memberi para Brahmin yang berpahala dan para resi diraja yang berbakti kedudukan yang lebih tinggi daripada kumpulan yang dinamakan pada ayat sebelumnya: jika kumpulan-kumpulan itu dapat mencapai destinasi tertinggi, apatah lagi mereka ini. Krishna kemudian memerintahkan Arjuna supaya memujanya. Sebab yang diberikan ialah keadaan dunia yang telah dimasuki Arjuna—tidak kekal dan penuh derita. Pemujaan ialah arahan langsung yang mengikuti perbandingan bertingkat tersebut.
 
 ## 9.34
 
@@ -361,6 +361,6 @@ Krishna memerintahkan Arjuna supaya mengarahkan fikirannya kepadanya, menjadi pe
 
 1. **Bhagavad Gita, Bab 9, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijananya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan moden dan ulasan daripada sumber hulu tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IX.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IX.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara dan Shridhara, ulasan Sanskrit tentang Bhagavad Gita 9.32.** Huraian mereka tentang *pāpa-yoni* dan kumpulan sosial yang dinamakan dibandingkan dalam catatan pada ayat tersebut. Ulasan Sanskrit klasik dirujuk secara langsung; huraian di sini ditulis baharu. [Ulasan asal](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara dan Shridhara, ulasan Sanskrit tentang Bhagavad Gita 9.32.** Huraian mereka tentang *pāpa-yoni* dan kumpulan sosial yang dinamakan dibandingkan dalam catatan pada ayat tersebut. Ulasan Sanskrit klasik dirujuk secara langsung untuk huraian bahasa Inggeris yang ditulis baharu; huraian bahasa Melayu di sini ialah terjemahannya. [Ulasan asal](https://www.bhagavadgita.eu/en/?p=4005).

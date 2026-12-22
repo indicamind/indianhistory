@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 17: keyakinan, disiplin dan pemberian'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang keyakinan, makanan, korban, pertapaan, pemberian serta Om Tat Sat.
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang keyakinan, makanan, korban, pertapaan, pemberian serta Om Tat Sat.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
 tags:
@@ -14,7 +14,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna bertanya tentang keyakinan mereka yang beribadat tanpa mengikuti peraturan kitab suci. Krishna menghuraikan tiga jenis keyakinan serta mengelaskan ibadat, makanan, korban, pertapaan dan pemberian menurut sattva, rajas dan tamas. Bab ini diakhiri dengan Om Tat Sat serta pengisytiharan bahawa korban, pemberian dan pertapaan yang dilakukan tanpa keyakinan adalah asat dan tidak membuahkan hasil di dunia ini mahupun di akhirat.
 
-Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 17.1
 
@@ -50,11 +50,11 @@ Keyakinan seseorang selaras dengan susunan batinnya. Di sini *sattva* menandakan
 
 ### Makna
 
-Mereka yang berkecenderungan sattvik menyembah para dewa; mereka yang berkecenderungan rajasik menyembah yaksha dan rakshasa; yang lain yang berkecenderungan tamasik menyembah roh orang mati dan himpunan makhluk halus.
+Mereka yang berkecenderungan sattvik menyembah para dewa; mereka yang berkecenderungan rajasik menyembah yaksha dan rakshasa; yang lain yang berkecenderungan tamasik menyembah roh orang mati dan himpunan makhluk.
 
 ### Huraian
 
-Orang sattvik menyembah para dewa. Orang rajasik menyembah yaksha dan rakshasa, manakala orang tamasik menyembah roh orang mati dan himpunan makhluk halus. Krishna menyusun jenis-jenis penyembahan ini menurut tiga sifat tersebut. Objek yang disembah menjadi tanda yang dinyatakan bagi bentuk keyakinan yang sepadan.
+Orang sattvik menyembah para dewa. Orang rajasik menyembah yaksha dan rakshasa, manakala orang tamasik menyembah roh orang mati dan himpunan makhluk. Krishna menyusun jenis-jenis penyembahan ini menurut tiga sifat tersebut. Objek yang disembah menjadi tanda yang dinyatakan bagi bentuk keyakinan yang sepadan.
 
 ## 17.5
 
@@ -90,11 +90,11 @@ Makanan yang digemari, korban, pertapaan dan pemberian masing-masing mempunyai t
 
 ### Makna
 
-Makanan yang menambah usia, daya hidup, kekuatan, kesihatan, kebahagiaan dan kepuasan, serta berair, berkhasiat, menyegarkan dan menyenangkan, digemari oleh mereka yang berkecenderungan sattvik.
+Makanan yang menambah usia, daya hidup, kekuatan, kesihatan, kebahagiaan dan kepuasan, serta berair, berkhasiat, menampung kehidupan dan menyenangkan, digemari oleh mereka yang berkecenderungan sattvik.
 
 ### Huraian
 
-Orang sattvik menggemari makanan yang menambah usia, daya hidup, kekuatan, kesihatan, kebahagiaan dan kepuasan. Makanan ini berair, berkhasiat, menyegarkan dan menyenangkan. Krishna menyatakan sifat-sifat dan juga kesannya. Wataknya yang berkhasiat dan menguatkan sepadan dengan kemurnian dan kesejahteraan yang dikaitkan dengan sattva dalam huraian tentang tiga sifat.
+Orang sattvik menggemari makanan yang menambah usia, daya hidup, kekuatan, kesihatan, kebahagiaan dan kepuasan. Makanan ini berair, berkhasiat, menampung kehidupan dan menyenangkan. Krishna menyatakan sifat-sifat dan juga kesannya. Wataknya yang berkhasiat dan menguatkan sepadan dengan kemurnian dan kesejahteraan yang dikaitkan dengan sattva dalam huraian tentang tiga sifat.
 
 ## 17.9
 
@@ -154,17 +154,17 @@ Menghormati para dewa, golongan dwijati, guru dan orang bijaksana; kesucian, kej
 
 ### Huraian
 
-Pertapaan tubuh merangkumi penghormatan kepada para dewa, golongan dwijati, guru dan orang bijaksana. “Golongan dwijati” menandakan kelas Brahmin, Kshatriya dan Vaishya yang berhak menerima inisiasi Veda. Kesucian, kejujuran, *brahmacharya* atau pengekangan nafsu berahi, dan tidak menyakiti melengkapkan senarai itu. Oleh itu Krishna mentakrifkan disiplin tubuh melalui penyembahan, rasa hormat, kebersihan dan kawalan diri, sebelum beralih kepada disiplin pertuturan dan fikiran.
+Pertapaan tubuh merangkumi penghormatan kepada para dewa, golongan dwijati, guru dan orang bijaksana. “Golongan dwijati” menandakan kelas Brahmin, Kshatriya dan Vaishya yang berhak menerima inisiasi Veda. Kesucian, kejujuran, *brahmacharya* atau pengawalan tingkah laku seksual, dan tidak menyakiti melengkapkan senarai itu. Oleh itu Krishna mentakrifkan disiplin tubuh melalui penyembahan, rasa hormat, kebersihan dan kawalan diri, sebelum beralih kepada disiplin pertuturan dan fikiran.
 
 ## 17.15
 
 ### Makna
 
-Pertuturan yang tidak menimbulkan kegelisahan, yang benar, menyenangkan dan berfaedah, bersama pembacaan dan pengkajian teks suci secara tetap, disebut pertapaan pertuturan.
+Pertuturan yang tidak menimbulkan kegelisahan, yang benar, menyenangkan dan berfaedah, bersama pelafazan dan pengkajian teks suci secara tetap, disebut pertapaan pertuturan.
 
 ### Huraian
 
-Pertapaan pertuturan memerlukan kata-kata yang tidak menggelisahkan serta benar, menyenangkan dan berfaedah. Pembacaan dan pengkajian teks suci secara tetap juga termasuk. Syarat-syarat ini mengawal kedua-dua pertuturan biasa dan penggunaan pertuturan secara keagamaan. Krishna menyebutnya bersama sebagai padanan lisan kepada pertapaan tubuh yang disenaraikan dalam ayat sebelumnya.
+Pertapaan pertuturan memerlukan kata-kata yang tidak menggelisahkan serta benar, menyenangkan dan berfaedah. Pelafazan dan pengkajian teks suci secara tetap juga termasuk. Syarat-syarat ini mengawal kedua-dua pertuturan biasa dan penggunaan pertuturan secara keagamaan. Krishna menyebutnya bersama sebagai padanan lisan kepada pertapaan tubuh yang disenaraikan dalam ayat sebelumnya.
 
 ## 17.16
 
@@ -190,11 +190,11 @@ Tiga pertapaan tubuh, pertuturan dan fikiran adalah sattvik apabila orang yang b
 
 ### Makna
 
-Pertapaan yang diamalkan demi pengiktirafan, penghormatan dan pemujaan, serta dengan kepura-puraan, diisytiharkan di sini sebagai rajasik: ia tidak stabil dan tidak kekal.
+Pertapaan yang diamalkan demi pengiktirafan, penghormatan dan rasa takzim, serta dengan kepura-puraan, diisytiharkan di sini sebagai rajasik: ia tidak stabil dan tidak kekal.
 
 ### Huraian
 
-Pertapaan yang diamalkan untuk memperoleh pengiktirafan, penghormatan atau pemujaan, atau dilakukan dengan kepura-puraan, adalah rajasik. Krishna menyebutnya tidak stabil dan tidak kekal. Ganjaran yang dimaksudkan ialah penghargaan orang lain, berbeza dengan ketiadaan pencarian ganjaran dalam pertapaan sattvik. Pengelasan ini bergantung pada motif tersebut dan pertunjukan yang melaluinya pertapaan itu dilaksanakan.
+Pertapaan yang diamalkan untuk memperoleh pengiktirafan, penghormatan atau rasa takzim, atau dilakukan dengan kepura-puraan, adalah rajasik. Krishna menyebutnya tidak stabil dan tidak kekal. Ganjaran yang dimaksudkan ialah penghargaan orang lain, berbeza dengan ketiadaan pencarian ganjaran dalam pertapaan sattvik. Pengelasan ini bergantung pada motif tersebut dan pertunjukan yang melaluinya pertapaan itu dilaksanakan.
 
 ## 17.19
 
@@ -300,6 +300,6 @@ Persembahan, pemberian, pertapaan dan perbuatan lain yang dilakukan tanpa keyaki
 
 1. **Bhagavad Gita, Bab 17, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijana daripadanya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, bersama pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada sumber asal tidak diimport. [Sumber Sanskrit yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVII.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVII.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
 
 3. **Ulasan Sanskrit klasik mengenai 17.23.** Om pembukaan, sebutan tiga serangkai dan hubungannya dengan amalan Veda disemak berdasarkan ayat Sanskrit serta perbincangan ulasan. [Bhagavadgita.eu, 17.23](https://www.bhagavadgita.eu/en/?p=5307).

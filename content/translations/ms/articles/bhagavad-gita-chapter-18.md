@@ -1,7 +1,7 @@
 ---
-title: 'Bhagavad Gita, Bab 18: pelepasan, kurnia dan keputusan Arjuna'
+title: 'Bhagavad Gita, Bab 18: peninggalan, kurnia dan keputusan Arjuna'
 excerpt: >-
-  Makna asli dan huraian terperinci mengikut konteks bagi kesemua 78 ayat dalam bab penutup Gita.
+  Terjemahan bahasa Melayu bagi makna dan huraian terperinci mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 78 ayat dalam bab penutup Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 18
 tags:
@@ -12,25 +12,25 @@ textSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e
 sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 ---
 
-Krishna membezakan pelepasan daripada penolakan, menjelaskan sebab-sebab tindakan, serta mengelaskan pengetahuan, tindakan dan pelaku melalui guna. Baginda menghuraikan kewajipan empat varna dan pencapaian Brahman, lalu memerintahkan pengabdian serta perlindungan kepada-Nya. Arjuna menyatakan bahawa dia akan patuh. Sanjaya menutup dengan menegaskan keberuntungan dan kemenangan di mana Krishna dan Arjuna yang memegang busur berada.
+Krishna membezakan peninggalan daripada pelepasan, menjelaskan sebab-sebab tindakan, serta mengelaskan pengetahuan, tindakan dan pelaku melalui guna. Baginda menghuraikan kewajipan empat varna dan pencapaian Brahman, lalu memerintahkan pengabdian serta tindakan berlindung kepada-Nya. Arjuna menyatakan bahawa dia akan patuh. Sanjaya menutup dengan menegaskan keberuntungan dan kemenangan di mana Krishna dan Arjuna yang memegang busur berada.
 
-Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 18.1
 
 ### Makna
 
-Arjuna berkata: Hrishikesha yang berlengan perkasa, pemusnah Keshi, aku ingin mengetahui kebenaran tentang pelepasan dan penolakan, masing-masing secara berasingan.
+Arjuna berkata: Hrishikesha yang berlengan perkasa, pemusnah Keshi, aku ingin mengetahui kebenaran tentang peninggalan dan pelepasan, masing-masing secara berasingan.
 
 ### Huraian
 
-Arjuna meminta Krishna membezakan *saṃnyāsa*, pelepasan, daripada *tyāga*, penolakan. Dia mahukan makna bagi setiap satunya dinyatakan secara berasingan. Soalan ini kembali kepada isu utama dialog tersebut: apakah yang perlu ditinggalkan apabila seseorang mencari pembebasan melalui pengetahuan, tindakan dan pengabdian.
+Arjuna meminta Krishna membezakan *saṃnyāsa*, peninggalan, daripada *tyāga*, pelepasan. Dia mahukan makna bagi setiap satunya dinyatakan secara berasingan. Soalan ini kembali kepada isu utama dialog tersebut: apakah yang perlu ditinggalkan apabila seseorang mencari pembebasan melalui pengetahuan, tindakan dan pengabdian.
 
 ## 18.2
 
 ### Makna
 
-Tuhan bersabda: Para terpelajar memahami pelepasan sebagai mengetepikan tindakan yang dilakukan demi hasil yang diingini. Golongan yang bijaksana menghuraikan penolakan sebagai melepaskan buah segala tindakan.
+Tuhan Yang Maha Mulia bersabda: Para terpelajar memahami peninggalan sebagai mengetepikan tindakan yang dilakukan demi hasil yang diingini. Golongan yang bijaksana menghuraikan pelepasan sebagai melepaskan buah segala tindakan.
 
 ### Huraian
 
@@ -40,7 +40,7 @@ Krishna memberikan dua takrifan. *Saṃnyāsa* ialah meninggalkan tindakan yang 
 
 ### Makna
 
-Sesetengah pemikir mengatakan bahawa tindakan harus ditinggalkan kerana ia mengandungi keburukan. Yang lain mengatakan bahawa korban, pemberian dan pertapaan tidak seharusnya ditinggalkan.
+Sesetengah pemikir mengatakan bahawa tindakan harus ditinggalkan kerana ia mengandungi cela. Yang lain mengatakan bahawa korban, pemberian dan pertapaan tidak seharusnya ditinggalkan.
 
 ### Huraian
 
@@ -50,11 +50,11 @@ Krishna melaporkan dua pandangan tentang meninggalkan tindakan. Ada yang mengang
 
 ### Makna
 
-Dengarkanlah keputusan muktamad-Ku tentang penolakan, wahai yang terunggul antara keturunan Bharata. Penolakan, wahai harimau antara manusia, telah dihuraikan sebagai tiga jenis.
+Dengarkanlah keputusan muktamad-Ku tentang pelepasan, wahai yang terunggul antara keturunan Bharata. Pelepasan, wahai harimau antara manusia, telah dihuraikan sebagai tiga jenis.
 
 ### Huraian
 
-Krishna meminta Arjuna mendengar keputusan muktamad-Nya tentang penolakan. Baginda mengumumkan bahawa ia terbahagi kepada tiga jenis. Huraian berikutnya membezakan penolakan tamasik, rajasik dan sattvik berdasarkan khayalan, ketakutan terhadap kesukaran jasmani, dan pelaksanaan kewajipan tanpa keterikatan pada buahnya.
+Krishna meminta Arjuna mendengar keputusan muktamad-Nya tentang pelepasan. Baginda mengumumkan bahawa ia terbahagi kepada tiga jenis. Huraian berikutnya membezakan pelepasan tamasik, rajasik dan sattvik berdasarkan kekeliruan, ketakutan terhadap kesukaran jasmani, dan pelaksanaan kewajipan tanpa keterikatan pada buahnya.
 
 ## 18.5
 
@@ -64,7 +64,7 @@ Korban, pemberian dan pertapaan tidak seharusnya ditinggalkan; semua itu hendakl
 
 ### Huraian
 
-Korban, pemberian dan pertapaan hendaklah dilaksanakan, bukan ditinggalkan. Krishna memberikan kesan penyuciannya sebagai sebab. Ini menjawab perselisihan yang dilaporkan pada 18.3 dengan menegaskan ketiga-tiga amalan ini sebelum menyatakan pada 18.6 penolakan yang patut menyertainya.
+Korban, pemberian dan pertapaan hendaklah dilaksanakan, bukan ditinggalkan. Krishna memberikan kesan penyuciannya sebagai sebab. Ini menjawab perselisihan yang dilaporkan pada 18.3 dengan menegaskan ketiga-tiga amalan ini sebelum menyatakan pada 18.6 pelepasan yang patut menyertainya.
 
 ## 18.6
 
@@ -80,31 +80,31 @@ Korban, pemberian dan pertapaan pun hendaklah dilakukan tanpa keterikatan dan ta
 
 ### Makna
 
-Pelepasan tindakan yang ditetapkan adalah tidak wajar. Meninggalkannya kerana khayalan dihuraikan sebagai tamasik.
+Peninggalan tindakan yang ditetapkan adalah tidak wajar. Meninggalkannya kerana kekeliruan dihuraikan sebagai tamasik.
 
 ### Huraian
 
-Meninggalkan tindakan yang ditetapkan kerana khayalan dipanggil penolakan tamasik. Krishna bersabda bahawa meninggalkan tindakan sedemikian adalah tidak wajar. Huraian ini mengenal pasti kedua-dua perkara yang diketepikan—kewajipan yang ditetapkan—dan motif yang terkhayal yang menjadikan peninggalannya bersifat tamasik.
+Meninggalkan tindakan yang ditetapkan kerana kekeliruan dipanggil pelepasan tamasik. Krishna bersabda bahawa meninggalkan tindakan sedemikian adalah tidak wajar. Huraian ini mengenal pasti kedua-dua perkara yang diketepikan—kewajipan yang ditetapkan—dan motif yang terkeliru yang menjadikan peninggalannya bersifat tamasik.
 
 ## 18.8
 
 ### Makna
 
-Apabila seseorang meninggalkan sesuatu tindakan semata-mata kerana ia menyakitkan, akibat takut akan kesukaran jasmani, orang itu melakukan penolakan rajasik dan tidak memperoleh buah penolakan yang sebenar.
+Apabila seseorang meninggalkan sesuatu tindakan semata-mata kerana ia menyakitkan, akibat takut akan kesukaran jasmani, orang itu melakukan pelepasan rajasik dan tidak memperoleh buah pelepasan yang sebenar.
 
 ### Huraian
 
-Penolakan bersifat rajasik apabila seseorang meninggalkan tindakan kerana ia menyakitkan atau membawa kesukaran jasmani. Krishna bersabda bahawa ini tidak menghasilkan buah penolakan. Ketakutan terhadap penderitaan, bukannya kebebasan daripada keterikatan, yang mendorong keengganan untuk melaksanakan tindakan itu.
+Pelepasan bersifat rajasik apabila seseorang meninggalkan tindakan kerana ia menyakitkan atau membawa kesukaran jasmani. Krishna bersabda bahawa ini tidak menghasilkan buah pelepasan. Ketakutan terhadap penderitaan, bukannya kebebasan daripada keterikatan, yang mendorong keengganan untuk melaksanakan tindakan itu.
 
 ## 18.9
 
 ### Makna
 
-Apabila tindakan yang ditetapkan dilakukan semata-mata kerana ia patut dilakukan, wahai Arjuna, sambil melepaskan keterikatan dan buahnya, penolakan itu dianggap sattvik.
+Apabila tindakan yang ditetapkan dilakukan semata-mata kerana ia patut dilakukan, wahai Arjuna, sambil melepaskan keterikatan dan buahnya, pelepasan itu dianggap sattvik.
 
 ### Huraian
 
-Penolakan sattvik terdiri daripada melaksanakan tindakan yang ditetapkan semata-mata kerana ia patut dilakukan, sambil melepaskan keterikatan dan buahnya. Kewajipan tetap dilaksanakan. Apa yang ditinggalkan ialah keterikatan untuk melakukannya demi diri sendiri dan menuntut hasilnya.
+Pelepasan sattvik terdiri daripada melaksanakan tindakan yang ditetapkan semata-mata kerana ia patut dilakukan, sambil melepaskan keterikatan dan buahnya. Kewajipan tetap dilaksanakan. Apa yang ditinggalkan ialah keterikatan untuk melakukannya demi diri sendiri dan menuntut hasilnya.
 
 ## 18.10
 
@@ -114,27 +114,27 @@ Orang yang menolak yang dipenuhi kejernihan, bijaksana dan bebas daripada keragu
 
 ### Huraian
 
-Orang yang menolak dengan bijaksana, dipenuhi sattva dan bebas daripada keraguan, tidak membenci tindakan yang tidak menyenangkan dan tidak pula melekat pada tindakan yang menyenangkan. Tarikan dan kebencian tidak menentukan kewajipan mana yang diterima. Ini menggambarkan sikap orang yang menolak selepas takrifan penolakan sattvik pada 18.9.
+Orang yang menolak dengan bijaksana, dipenuhi sattva dan bebas daripada keraguan, tidak membenci tindakan yang tidak menyenangkan dan tidak pula melekat pada tindakan yang menyenangkan. Tarikan dan rasa tidak suka tidak menentukan kewajipan mana yang diterima. Ini menggambarkan sikap orang yang melepaskan selepas takrifan pelepasan sattvik pada 18.9.
 
 ## 18.11
 
 ### Makna
 
-Bagi seseorang yang berjasad, adalah mustahil untuk meninggalkan tindakan sepenuhnya. Oleh itu, orang yang melepaskan buah tindakan dipanggil orang yang menolak.
+Bagi seseorang yang berjasad, adalah mustahil untuk meninggalkan tindakan sepenuhnya. Oleh itu, orang yang melepaskan buah tindakan dipanggil orang yang melepaskan.
 
 ### Huraian
 
-Krishna bersabda bahawa seseorang yang berjasad tidak dapat meninggalkan setiap tindakan sepenuhnya. Oleh itu, Baginda memanggil orang yang melepaskan buah tindakan sebagai orang yang menolak. Ayat ini menjadikan pelepasan hasil sebagai titik penentu sementara kegiatan jasmani terus berlangsung.
+Krishna bersabda bahawa seseorang yang berjasad tidak dapat meninggalkan setiap tindakan sepenuhnya. Oleh itu, Baginda memanggil orang yang melepaskan buah tindakan sebagai orang yang melepaskan. Ayat ini menjadikan pelepasan hasil sebagai titik penentu sementara kegiatan jasmani terus berlangsung.
 
 ## 18.12
 
 ### Makna
 
-Buah tindakan ada tiga jenis: tidak diingini, diingini dan bercampur. Selepas mati ia datang kepada mereka yang tidak menolak, tetapi tidak pernah kepada orang yang melepaskan.
+Buah tindakan ada tiga jenis: tidak diingini, diingini dan bercampur. Selepas mati ia datang kepada mereka yang tidak melepaskan, tetapi tidak pernah kepada orang yang melepaskan.
 
 ### Huraian
 
-Tindakan mempunyai tiga jenis buah: tidak diingini, diingini dan bercampur. Krishna bersabda bahawa semua ini datang selepas kematian kepada mereka yang tidak menolak, tetapi tidak pernah kepada orang yang melepaskan. Perbezaan ini menyentuh buah karma selepas kematian, dan menyusuli takrifan penolakan pada 18.11.
+Tindakan mempunyai tiga jenis buah: tidak diingini, diingini dan bercampur. Krishna bersabda bahawa semua ini datang selepas kematian kepada mereka yang tidak melepaskan, tetapi tidak pernah kepada orang yang melepaskan. Perbezaan ini menyentuh buah karma selepas kematian, dan menyusuli takrifan pelepasan pada 18.11.
 
 ## 18.13
 
@@ -154,7 +154,7 @@ Asas tindakan, pelaku, pelbagai alat, pelbagai usaha yang berbeza, dan faktor ke
 
 ### Huraian
 
-Lima sebab itu ialah asas jasmani, pelaku, alat seperti pancaindera, pelbagai usaha termasuk fungsi nafas hayat, dan faktor ketuhanan. *Daiva* dijelaskan dalam ulasan melalui kuasa ketuhanan yang memelihara atau pemerintahan Tuhan. Senarai ini menyediakan penolakan Krishna terhadap Diri semata-mata sebagai satu-satunya sebab tindakan. [3]
+Lima sebab itu ialah asas jasmani, pelaku, alat seperti pancaindera, pelbagai usaha termasuk fungsi nafas hayat, dan faktor ketuhanan. *Daiva* dijelaskan dalam ulasan melalui kuasa ketuhanan yang mengawal atau pemerintahan Tuhan. Senarai ini menyediakan penolakan Krishna terhadap Diri semata-mata sebagai satu-satunya sebab tindakan. [3]
 
 ## 18.15
 
@@ -184,7 +184,7 @@ Orang yang sikapnya bebas daripada tuntutan keakuan dan pemahamannya tidak terno
 
 ### Huraian
 
-Krishna bersabda bahawa orang tanpa tuntutan keakuan dan dengan pemahaman yang tidak ternoda tidak membunuh dan tidak terikat, walaupun ketika membunuh orang-orang ini. Shankara menjelaskannya melalui ketiadaan keagenan mutlak Diri; Ramanuja menjelaskan keagenan individu sebagai bergantung kepada Tuhan yang bersemayam di dalam. Pernyataan ini menyentuh kedua-dua pembunuhan dan ketiadaan ikatan karma. [3]
+Krishna bersabda bahawa orang tanpa tuntutan keakuan dan dengan pemahaman yang tidak ternoda tidak membunuh dan tidak terikat, walaupun ketika membunuh orang-orang ini. Shankara menjelaskannya melalui ketiadaan keagenan Diri pada peringkat hakikat tertinggi; Ramanuja menjelaskan keagenan individu sebagai bergantung kepada Tuhan yang bersemayam di dalam. Pernyataan ini menyentuh kedua-dua pembunuhan dan ketiadaan ikatan karma. [3]
 
 ## 18.18
 
@@ -240,11 +240,11 @@ Pengetahuan tamasik berpaut pada satu perkara terhad seolah-olah ia adalah kesel
 
 ### Makna
 
-Tindakan yang ditetapkan, bebas daripada keterikatan, dilakukan tanpa tarikan atau kebencian oleh seseorang yang tidak mencari buahnya, dipanggil sattvik.
+Tindakan yang ditetapkan, bebas daripada keterikatan, dilakukan tanpa tarikan atau rasa tidak suka oleh seseorang yang tidak mencari buahnya, dipanggil sattvik.
 
 ### Huraian
 
-Tindakan sattvik ialah kewajipan yang ditetapkan yang dilakukan tanpa keterikatan, tarikan, kebencian atau keinginan terhadap buahnya. Krishna menamakan kedua-dua jenis perbuatan dan sikap pelakunya. Ini menerapkan ajaran penolakan terdahulu kepada pengelasan tindakan itu sendiri.
+Tindakan sattvik ialah kewajipan yang ditetapkan yang dilakukan tanpa keterikatan, tarikan, rasa tidak suka atau keinginan terhadap buahnya. Krishna menamakan kedua-dua jenis perbuatan dan sikap pelakunya. Ini menerapkan ajaran pelepasan terdahulu kepada pengelasan tindakan itu sendiri.
 
 ## 18.24
 
@@ -260,31 +260,31 @@ Tindakan rajasik dilakukan demi objek yang diingini atau daripada penegasan diri
 
 ### Makna
 
-Tindakan yang dilakukan kerana khayalan, tanpa mengambil kira akibatnya, kerugian, kecederaan atau keupayaan seseorang, dipanggil tamasik.
+Tindakan yang dilakukan kerana kekeliruan, tanpa mengambil kira akibatnya, kerugian, kecederaan atau keupayaan seseorang, dipanggil tamasik.
 
 ### Huraian
 
-Tindakan tamasik dilakukan dalam khayalan tanpa mempertimbangkan akibatnya, kerugian, kecederaan atau keupayaan pelaku. Krishna menyenaraikan perkara yang gagal dipertimbangkan oleh pelaku sebelum bertindak. Khayalan dan pengabaian kesan usaha ini mengenal pasti tindakan tersebut sebagai tamasik.
+Tindakan tamasik dilakukan dalam kekeliruan tanpa mempertimbangkan akibatnya, kerugian, kecederaan atau keupayaan pelaku. Krishna menyenaraikan perkara yang gagal dipertimbangkan oleh pelaku sebelum bertindak. Kekeliruan dan pengabaian kesan usaha ini mengenal pasti tindakan tersebut sebagai tamasik.
 
 ## 18.26
 
 ### Makna
 
-Pelaku yang bebas daripada keterikatan dan bermegah-megah kerana keakuan, dikurniakan ketabahan dan semangat, serta tidak berubah oleh kejayaan atau kegagalan dipanggil sattvik.
+Pelaku yang bebas daripada keterikatan dan sikap bermegah-megah kerana keakuan, dikurniakan ketabahan dan semangat, serta tidak berubah oleh kejayaan atau kegagalan dipanggil sattvik.
 
 ### Huraian
 
-Pelaku sattvik bebas daripada keterikatan dan bermegah kerana keakuan, bertekun dengan penuh semangat dan kekal tidak berubah oleh kejayaan atau kegagalan. Sifat-sifat ini menggambarkan pelaku, menyusuli pengelasan tindakan pada 18.23–25. Ketidaklekat dan ketenangan fikiran dinyatakan bersama ketabahan dan tenaga.
+Pelaku sattvik bebas daripada keterikatan dan sikap bermegah kerana keakuan, bertekun dengan penuh semangat dan kekal tidak berubah oleh kejayaan atau kegagalan. Sifat-sifat ini menggambarkan pelaku, menyusuli pengelasan tindakan pada 18.23–25. Ketidaklekat dan ketenangan fikiran dinyatakan bersama ketabahan dan tenaga.
 
 ## 18.27
 
 ### Makna
 
-Pelaku yang terikat, mencari buah tindakan, tamak, suka mencederakan dan tidak suci, serta dikuasai kegembiraan dan kesedihan dihuraikan sebagai rajasik.
+Pelaku yang terikat, mencari buah tindakan, tamak, memudaratkan dan tidak suci, serta dikuasai kegembiraan dan kesedihan dihuraikan sebagai rajasik.
 
 ### Huraian
 
-Pelaku rajasik terikat, mencari buahnya, tamak, suka mencederakan dan tidak suci, serta bersilih ganti antara kegembiraan dan kesedihan. Krishna menggabungkan keinginan terhadap hasil dengan sifat-sifat kelakuan dan tindak balas ini. Huraian ini bertentangan dengan pelaku yang tidak terikat dan tenang fikirannya pada 18.26.
+Pelaku rajasik terikat, mencari buahnya, tamak, memudaratkan dan tidak suci, serta bersilih ganti antara kegembiraan dan kesedihan. Krishna menggabungkan keinginan terhadap hasil dengan sifat-sifat kelakuan dan tindak balas ini. Huraian ini bertentangan dengan pelaku yang tidak terikat dan tenang fikirannya pada 18.26.
 
 ## 18.28
 
@@ -400,11 +400,11 @@ Kebahagiaan rajasik timbul daripada sentuhan pancaindera dengan objeknya. Ia men
 
 ### Makna
 
-Kebahagiaan yang mengkhayalkan diri pada permulaan dan sepanjang kelangsungannya, timbul daripada tidur, kemalasan dan kelalaian, dipanggil tamasik.
+Kebahagiaan yang mengelirukan diri pada permulaan dan sepanjang kelangsungannya, timbul daripada tidur, kemalasan dan kelalaian, dipanggil tamasik.
 
 ### Huraian
 
-Kebahagiaan tamasik mengkhayalkan diri dari permulaan dan sepanjang kelangsungannya. Ia timbul daripada tidur, kemalasan dan kelalaian. Krishna melengkapkan pengelasan ini dengan membezakan khayalan yang berterusan ini daripada permulaan dan kesudahan yang berubah-ubah bagi kebahagiaan sattvik dan rajasik.
+Kebahagiaan tamasik mengelirukan diri dari permulaan dan sepanjang kelangsungannya. Ia timbul daripada tidur, kemalasan dan kelalaian. Krishna melengkapkan pengelasan ini dengan membezakan kekeliruan yang berterusan ini daripada permulaan dan kesudahan yang berubah-ubah bagi kebahagiaan sattvik dan rajasik.
 
 ## 18.40
 
@@ -430,21 +430,21 @@ Krishna menamakan brahmin, kshatriya, vaishya dan shudra dan bersabda bahawa kew
 
 ### Makna
 
-Ketenangan, pengekangan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman yang direalisasikan dan kepercayaan pada ajaran suci ialah kerja brahmin yang timbul daripada sifat semula jadi.
+Ketenangan, pengekangan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman melalui pengalaman langsung dan kepercayaan pada ajaran suci ialah kerja brahmin yang timbul daripada sifat semula jadi.
 
 ### Huraian
 
-Kerja brahmin merangkumi ketenangan, pengawalan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman yang direalisasikan dan keyakinan pada ajaran suci. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi brahmin. *Jñāna* dan *vijñāna* membezakan pengetahuan daripada pemahaman yang direalisasikan; *āstikya* menamakan pengakuan terhadap ajaran suci.
+Kerja brahmin merangkumi ketenangan, pengawalan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman melalui pengalaman langsung dan keyakinan pada ajaran suci. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi brahmin. *Jñāna* dan *vijñāna* membezakan pengetahuan daripada pemahaman melalui pengalaman langsung; *āstikya* menamakan pengakuan terhadap ajaran suci.
 
 ## 18.43
 
 ### Makna
 
-Keberanian, semangat, ketabahan, kecekapan, tidak berundur dari medan perang, kemurahan hati dan keupayaan memerintah ialah kerja kshatriya yang timbul daripada sifat semula jadi.
+Keberanian, tenaga, ketabahan, kecekapan, tidak berundur dari medan perang, kemurahan hati dan keupayaan memerintah ialah kerja kshatriya yang timbul daripada sifat semula jadi.
 
 ### Huraian
 
-Kerja kshatriya merangkumi keberanian, semangat, ketabahan, kecekapan, keengganan berundur dari medan perang, kemurahan hati dan keupayaan memerintah. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi kshatriya. Tidak melarikan diri dalam pertempuran merupakan bahagian yang jelas daripada kewajipan varna yang dianggotai Arjuna.
+Kerja kshatriya merangkumi keberanian, tenaga, ketabahan, kecekapan, keengganan berundur dari medan perang, kemurahan hati dan keupayaan memerintah. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi kshatriya. Tidak melarikan diri dalam pertempuran merupakan bahagian yang jelas daripada kewajipan varna yang dianggotai Arjuna.
 
 ## 18.44
 
@@ -500,11 +500,11 @@ Arjuna diberitahu agar tidak meninggalkan kerja yang lahir bersama sifat semula 
 
 ### Makna
 
-Dengan pemahaman yang tidak terikat di mana-mana, menguasai diri dan bebas daripada keinginan, seseorang mencapai melalui pelepasan kesempurnaan tertinggi kebebasan daripada tindakan.
+Dengan pemahaman yang tidak terikat di mana-mana, menguasai diri dan bebas daripada keinginan, seseorang mencapai melalui peninggalan kesempurnaan tertinggi kebebasan daripada tindakan.
 
 ### Huraian
 
-Krishna menghuraikan kesempurnaan tertinggi kebebasan daripada tindakan, yang dicapai melalui pelepasan. Syaratnya ialah pemahaman yang tidak terikat di mana-mana, penguasaan diri dan ketiadaan keinginan. *Naiṣkarmya-siddhi* menamakan kesempurnaan ini, yang membawa kepada huraian berikutnya tentang pencapaian Brahman.
+Krishna menghuraikan kesempurnaan tertinggi kebebasan daripada tindakan, yang dicapai melalui peninggalan. Syaratnya ialah pemahaman yang tidak terikat di mana-mana, penguasaan diri dan ketiadaan keinginan. *Naiṣkarmya-siddhi* menamakan kesempurnaan ini, yang membawa kepada huraian berikutnya tentang pencapaian Brahman.
 
 ## 18.50
 
@@ -514,27 +514,27 @@ Pelajarilah secara ringkas daripada-Ku, wahai putera Kunti, bagaimana orang yang
 
 ### Huraian
 
-Krishna menjanjikan huraian ringkas tentang bagaimana orang yang telah mencapai kesempurnaan memperoleh Brahman. Baginda memanggil ini puncak tertinggi pengetahuan. Tiga ayat berikutnya menggariskan disiplin dan pelepasan yang melaluinya seseorang menjadi layak untuk bertapak dalam Brahman.
+Krishna menjanjikan huraian ringkas tentang bagaimana orang yang telah mencapai kesempurnaan memperoleh Brahman. Baginda memanggil ini puncak tertinggi pengetahuan. Tiga ayat berikutnya menggariskan disiplin dan peninggalan yang melaluinya seseorang menjadi layak untuk bertapak dalam Brahman.
 
 ## 18.51
 
 ### Makna
 
-Dikurniakan pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan mengetepikan tarikan serta kebencian—
+Dikurniakan pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan mengetepikan tarikan serta rasa tidak suka—
 
 ### Huraian
 
-Pengamal mempunyai pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan meninggalkan tarikan serta kebencian. Ini memulakan huraian yang bersambung hingga 18.53. Disiplin yang dinamakan menyentuh pemahaman, pengekangan diri dan penarikan diri daripada objek pancaindera.
+Pengamal mempunyai pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan meninggalkan tarikan serta rasa tidak suka. Ini memulakan huraian yang bersambung hingga 18.53. Disiplin yang dinamakan menyentuh pemahaman, pengekangan diri dan penarikan diri daripada objek pancaindera.
 
 ## 18.52
 
 ### Makna
 
-—sering berada dalam kesunyian, makan sedikit, mengawal pertuturan, jasad dan fikiran, sentiasa tekun pada yoga meditasi dan berpegang teguh pada ketidakbernafsuan—
+—sering berada dalam kesunyian, makan sedikit, mengawal pertuturan, jasad dan fikiran, sentiasa tekun pada yoga meditasi dan berpegang teguh pada ketidakterikatan—
 
 ### Huraian
 
-Pengamal hidup dalam kesunyian, makan sedikit, mengekang pertuturan, jasad dan fikiran, kekal tekun pada meditasi, dan mengamalkan ketidakbernafsuan. Ini ialah syarat kehidupan dan amalan yang ditambahkan pada huraian yang dimulakan pada 18.51. Semua ini meneruskan huraian tentang menjadi layak untuk bertapak dalam Brahman.
+Pengamal hidup dalam kesunyian, makan sedikit, mengekang pertuturan, jasad dan fikiran, kekal tekun pada meditasi, dan mengamalkan ketidakterikatan. Ini ialah syarat kehidupan dan amalan yang ditambahkan pada huraian yang dimulakan pada 18.51. Semua ini meneruskan huraian tentang menjadi layak untuk bertapak dalam Brahman.
 
 ## 18.53
 
@@ -554,17 +554,17 @@ Setelah bertapak dalam Brahman, dengan diri yang jernih dan tenang, seseorang ti
 
 ### Huraian
 
-Orang yang bertapak dalam Brahman berada dalam ketenangan, tidak berduka dan tidak berkeinginan, serta memandang semua makhluk dengan saksama. Krishna bersabda bahawa orang sedemikian mencapai pengabdian tertinggi kepada-Nya. Ayat ini menghubungkan keadaan realisasi Brahman dengan pencapaian pengabdian yang tertinggi.
+Orang yang bertapak dalam Brahman berada dalam ketenangan, tidak berduka dan tidak berkeinginan, serta memandang semua makhluk dengan saksama. Krishna bersabda bahawa orang sedemikian mencapai pengabdian tertinggi kepada-Nya. Ayat ini menghubungkan keadaan kesedaran akan hakikat Brahman dengan pencapaian pengabdian yang tertinggi.
 
 ## 18.55
 
 ### Makna
 
-Melalui pengabdian, seseorang benar-benar mengenali-Ku—siapa Aku dan betapa agungnya Aku. Kemudian, setelah mengenali-Ku dalam kebenaran, seseorang memasuki-Ku sesudah itu.
+Melalui pengabdian, seseorang benar-benar mengenali-Ku—siapa Aku dan betapa agungnya Aku. Kemudian, setelah benar-benar mengenali-Ku, seseorang memasuki-Ku sesudah itu.
 
 ### Huraian
 
-Melalui pengabdian, seseorang mengenali Krishna dalam kebenaran—kedua-dua siapa Baginda dan keagungan-Nya. Setelah mengenali-Nya dengan cara ini, seseorang memasuki-Nya. Ayat ini menyatakan urutan pengabdian, pengetahuan sebenar dan kemasukan ke dalam Krishna, meneruskan janji pengabdian tertinggi pada 18.54.
+Melalui pengabdian, seseorang benar-benar mengenali Krishna—kedua-dua siapa Baginda dan keagungan-Nya. Setelah mengenali-Nya dengan cara ini, seseorang memasuki-Nya. Ayat ini menyatakan urutan pengabdian, pengetahuan sebenar dan kemasukan ke dalam Krishna, meneruskan janji pengabdian tertinggi pada 18.54.
 
 ## 18.56
 
@@ -574,7 +574,7 @@ Walaupun sentiasa melakukan segala tindakan, orang yang berlindung kepada-Ku men
 
 ### Huraian
 
-Krishna bersabda bahawa walaupun seseorang yang terus melakukan segala tindakan mencapai keadaan yang kekal dan tidak binasa dengan berlindung kepada-Nya. Pencapaian itu datang melalui kurnia-Nya. Ini meletakkan perlindungan dan kurnia di tengah-tengah janji sambil mengekalkan pelaksanaan tindakan secara jelas.
+Krishna bersabda bahawa seseorang mencapai keadaan yang kekal dan tidak binasa dengan berlindung kepada-Nya, sekalipun dia terus melakukan segala tindakan. Pencapaian itu datang melalui kurnia-Nya. Ini meletakkan perlindungan dan kurnia di tengah-tengah janji sambil mengekalkan pelaksanaan tindakan secara jelas.
 
 ## 18.57
 
@@ -610,17 +610,17 @@ Krishna menyebut ketetapan penuh keakuan "Aku tidak akan berperang" sebagai sia-
 
 ### Makna
 
-Terikat oleh kerjamu sendiri yang timbul daripada sifat semula jadimu, wahai putera Kunti, engkau akan melakukan walaupun tanpa rela apa yang, kerana khayalan, kini tidak ingin engkau lakukan.
+Terikat oleh kerjamu sendiri yang timbul daripada sifat semula jadimu, wahai putera Kunti, engkau akan melakukan walaupun tanpa rela apa yang, kerana kekeliruan, kini tidak ingin engkau lakukan.
 
 ### Huraian
 
-Arjuna terikat oleh kerja yang timbul daripada sifat semula jadinya sendiri. Krishna bersabda bahawa dia akan melaksanakan, walaupun tanpa rela, apa yang kini ditolaknya kerana khayalan. Ayat ini meneruskan penegasan 18.59 bahawa sifat semula jadinya akan memaksanya untuk berperang.
+Arjuna terikat oleh kerja yang timbul daripada sifat semula jadinya sendiri. Krishna bersabda bahawa dia akan melaksanakan, walaupun tanpa rela, apa yang kini ditolaknya kerana kekeliruan. Ayat ini meneruskan penegasan 18.59 bahawa sifat semula jadinya akan memaksanya untuk berperang.
 
 ## 18.61
 
 ### Makna
 
-Tuhan bersemayam di dalam hati semua makhluk, wahai Arjuna, menyebabkan semua makhluk berputar melalui maya-Nya, seolah-olah dipasang pada suatu jentera.
+Tuhan bersemayam di dalam hati semua makhluk, wahai Arjuna, menyebabkan semua makhluk berputar melalui maya-Nya, dipasang pada suatu jentera.
 
 ### Huraian
 
@@ -674,7 +674,7 @@ Dengan melepaskan semua dharma, berlindunglah kepada-Ku semata-mata. Aku akan me
 
 ### Huraian
 
-Krishna memerintahkan pelepasan semua dharma dan perlindungan kepada-Nya semata-mata, menjanjikan pembebasan daripada segala dosa. Shankara membaca pelepasan itu melalui meninggalkan tindakan dan bertapak dalam pengetahuan tentang Diri. Ramanuja menjelaskan penyerahan keagenan dan buah sambil melaksanakan kewajipan yang dipersembahkan, dan juga meninggalkan upacara penebusan dosa yang membebankan dengan bergantung pada Tuhan. Krishna menutup, "Janganlah berduka." [3]
+Krishna memerintahkan pelepasan semua dharma dan tindakan berlindung kepada-Nya semata-mata, menjanjikan pembebasan daripada segala dosa. Shankara membaca pelepasan itu melalui meninggalkan tindakan dan bertapak dalam pengetahuan tentang Diri. Ramanuja menjelaskan penyerahan keagenan dan buah sambil melaksanakan kewajipan yang dipersembahkan, dan juga meninggalkan upacara penebusan dosa yang membebankan dengan bergantung pada Tuhan. Krishna menutup, "Janganlah berduka." [3]
 
 ## 18.67
 
@@ -700,11 +700,11 @@ Orang yang menjelaskan rahsia tertinggi ini dalam kalangan para penyembah Krishn
 
 ### Makna
 
-Tiada seorang pun antara manusia yang melakukan khidmat yang lebih dikasihi kepada-Ku selain orang itu, dan tiada seorang pun di bumi yang akan lebih dikasihi oleh-Ku.
+Tiada seorang pun antara manusia yang melakukan khidmat yang lebih dikasihi kepada-Ku daripada orang itu, dan tiada seorang pun di bumi yang akan lebih dikasihi oleh-Ku.
 
 ### Huraian
 
-Krishna bersabda bahawa tiada orang yang melakukan khidmat yang lebih dikasihi kepada-Nya selain guru yang dihuraikan pada 18.68, dan tiada seorang pun di bumi yang akan lebih dikasihi-Nya. Perbuatan yang dipuji ialah menjelaskan rahsia tertinggi ini dalam kalangan penyembah-Nya dengan pengabdian.
+Krishna bersabda bahawa tiada orang yang melakukan khidmat yang lebih dikasihi kepada-Nya daripada guru yang dihuraikan pada 18.68, dan tiada seorang pun di bumi yang akan lebih dikasihi-Nya. Perbuatan yang dipuji ialah menjelaskan rahsia tertinggi ini dalam kalangan penyembah-Nya dengan pengabdian.
 
 ## 18.70
 
@@ -720,31 +720,31 @@ Krishna menganggap pembelajaran dialog mengenai dharma ini sebagai penyembahan k
 
 ### Makna
 
-Malah orang yang mendengarnya dengan keyakinan dan tanpa permusuhan, setelah dibebaskan, akan mencapai alam-alam berbahagia bagi mereka yang perbuatannya berjasa.
+Malah orang yang mendengarnya dengan keyakinan dan tanpa permusuhan, setelah dibebaskan, akan mencapai alam-alam berbahagia bagi mereka yang perbuatannya berpahala.
 
 ### Huraian
 
-Malah orang yang mendengar dialog ini dengan keyakinan dan tanpa permusuhan akan dibebaskan dan mencapai alam-alam berbahagia bagi mereka yang melakukan perbuatan berjasa. Krishna memperluas janji itu kepada pendengar. Keyakinan dan ketiadaan sikap mencari kesalahan yang bermusuhan ialah kelayakan yang dinyatakan di sini.
+Malah orang yang mendengar dialog ini dengan keyakinan dan tanpa permusuhan akan dibebaskan dan mencapai alam-alam berbahagia bagi mereka yang melakukan perbuatan berpahala. Krishna memperluas janji itu kepada pendengar. Keyakinan dan ketiadaan sikap mencari kesalahan yang bermusuhan ialah kelayakan yang dinyatakan di sini.
 
 ## 18.72
 
 ### Makna
 
-Wahai Partha, adakah engkau telah mendengar ini dengan perhatian yang tertumpu pada satu titik? Adakah kebingunganmu yang lahir daripada kejahilan telah musnah, wahai Dhananjaya?
+Wahai Partha, adakah engkau telah mendengar ini dengan perhatian yang tertumpu sepenuhnya? Adakah kebingunganmu yang lahir daripada kejahilan telah musnah, wahai Dhananjaya?
 
 ### Huraian
 
-Krishna bertanya sama ada Arjuna telah mendengar dengan perhatian yang tidak berbelah bahagi dan sama ada khayalannya yang lahir daripada kejahilan telah musnah. Soalan ini kembali kepada kekeliruan tentang dharma yang dinyatakan Arjuna pada 2.7. Jawapan Arjuna pada ayat berikutnya menyatakan apa yang telah dicapai oleh ajaran itu.
+Krishna bertanya sama ada Arjuna telah mendengar dengan perhatian yang tidak berbelah bahagi dan sama ada kekeliruannya yang lahir daripada kejahilan telah musnah. Soalan ini kembali kepada kekeliruan tentang dharma yang dinyatakan Arjuna pada 2.7. Jawapan Arjuna pada ayat berikutnya menyatakan apa yang telah dicapai oleh ajaran itu.
 
 ## 18.73
 
 ### Makna
 
-Arjuna berkata: Khayalanku telah lenyap, dan melalui kurnia-Mu aku telah memperoleh kembali ingatan, wahai Achyuta. Aku berdiri teguh, bebas daripada keraguan. Aku akan melakukan apa yang Engkau katakan.
+Arjuna berkata: Kekeliruanku telah lenyap, dan melalui kurnia-Mu aku telah memperoleh kembali ingatan, wahai Achyuta. Aku berdiri teguh, bebas daripada keraguan. Aku akan melakukan apa yang Engkau katakan.
 
 ### Huraian
 
-Arjuna berkata bahawa khayalannya telah musnah, bahawa ingatan telah kembali melalui kurnia Krishna, dan bahawa dia teguh serta bebas daripada keraguan. Dia menyatakan, "Aku akan melakukan apa yang Engkau katakan." Jawapannya membalikkan keengganannya sebelum ini untuk berperang.
+Arjuna berkata bahawa kekeliruannya telah musnah, bahawa ingatan telah kembali melalui kurnia Krishna, dan bahawa dia teguh serta bebas daripada keraguan. Dia menyatakan, "Aku akan melakukan apa yang Engkau katakan." Jawapannya membalikkan keengganannya sebelum ini untuk berperang.
 
 ## 18.74
 
@@ -800,6 +800,6 @@ Sanjaya menyatakan bahawa di mana Krishna, Tuhan yoga, dan Arjuna, pemegang busu
 
 1. **Bhagavad Gita, Bab 18, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijana daripadanya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, bersama pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada sumber asal tidak diimport. [Sumber Sanskrit yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVIII.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVIII.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
 
 3. **Ulasan Sanskrit asal mengenai Bab 18.** Shankara dan Ramanuja memberikan bacaan yang berbeza tentang keagenan, kesatuan yang dilihat melalui pengetahuan, dan pelepasan pada 18.66. Huraian perbandingan mengenal pasti perbezaan tersebut dan bukannya menganggapnya sebagai satu doktrin. [Ulasan Bab 18](https://www.bhagavadgita.eu/en/?cat=7); [lima sebab, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [keagenan, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [pengetahuan, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [perlindungan, 18.66](https://www.bhagavadgita.eu/en/?p=5529).

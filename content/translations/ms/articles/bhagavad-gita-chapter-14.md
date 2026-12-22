@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 14: tiga untaian alam'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang sifat-sifat alam serta kebebasan melampauinya.
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang sifat-sifat alam serta kebebasan melampauinya.
 scriptureChapterFor: bhagavad-gita
 chapter: 14
 tags:
@@ -12,9 +12,9 @@ textSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0
 sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 ---
 
-Krishna menghuraikan bagaimana sattva, rajas dan tamas timbul daripada alam lalu mengikat diri yang berjasad dan tidak binasa itu. Baginda membezakan kesannya dalam kelakuan, pengetahuan dan kelahiran semula, kemudian menjelaskan pembebasan daripada guna. Arjuna bertanya bagaimana mengenali seseorang yang telah melampaui ketiganya. Krishna menjawab dengan sifat-sifat orang tersebut serta pengabdian yang tidak berbelah bahagi kepada-Nya.
+Krishna menghuraikan bagaimana sattva, rajas dan tamas timbul daripada alam lalu mengikat diri yang berjasad dan tidak binasa itu. Baginda membezakan kesannya dalam kelakuan, pengetahuan dan kelahiran semula, kemudian menjelaskan pembebasan daripada guna. Arjuna bertanya bagaimana mengenali seseorang yang telah melampaui ketiganya. Krishna menjawab dengan sifat-sifat orang tersebut serta pengabdian yang tidak goyah kepada-Nya.
 
-Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 14.1
 
@@ -154,7 +154,7 @@ Apabila makhluk yang berjasad mati ketika sattva menguasai, orang itu mencapai a
 
 ### Huraian
 
-Jika sattva menguasai ketika mati, diri yang berjasad mencapai alam-alam murni milik mereka yang mengetahui yang tertinggi. Oleh itu keadaan pada saat kematian menentukan tujuan selepas kematian. Ini merupakan hasil baik daripada sattva, namun janji muktamad bab ini ialah kebebasan daripada kelahiran dan kematian dengan melampaui ketiga-tiga sifat tersebut.
+Jika sattva menguasai ketika mati, diri yang berjasad mencapai alam-alam murni milik mereka yang mengetahui yang tertinggi. Oleh itu keadaan pada saat kematian menentukan destinasi selepas kematian. Ini merupakan hasil baik daripada sattva, namun janji muktamad bab ini ialah kebebasan daripada kelahiran dan kematian dengan melampaui ketiga-tiga sifat tersebut.
 
 ## 14.15
 
@@ -184,17 +184,17 @@ Daripada sattva lahir pengetahuan; daripada rajas lahir ketamakan; dan daripada 
 
 ### Huraian
 
-Pengetahuan timbul daripada sattva, ketamakan daripada rajas, serta kelalaian, delusi dan kejahilan daripada tamas. Kesan-kesan ini mengenal pasti sifat-sifat berbeza yang sedang bertindak. Sattva menerangi, rajas mendorong perolehan, dan tamas mengaburkan pengetahuan. Ayat berikutnya menyatakan tujuan ke atas, di tengah dan ke bawah yang dikaitkan dengan kehidupan di bawah pengaruh masing-masing.
+Pengetahuan timbul daripada sattva, ketamakan daripada rajas, serta kelalaian, delusi dan kejahilan daripada tamas. Kesan-kesan ini mengenal pasti sifat-sifat berbeza yang sedang bertindak. Sattva menerangi, rajas mendorong perolehan, dan tamas mengaburkan pengetahuan. Ayat berikutnya menyatakan destinasi ke atas, di tengah dan ke bawah yang dikaitkan dengan kehidupan di bawah pengaruh masing-masing.
 
 ## 14.18
 
 ### Makna
 
-Mereka yang teguh dalam sattva pergi ke atas; mereka yang berada dalam rajas kekal di tengah; mereka yang hidup dalam kerja tamas yang paling rendah pergi ke bawah.
+Mereka yang teguh dalam sattva pergi ke atas; mereka yang berada dalam rajas kekal di tengah; mereka yang hidup dalam kegiatan tamas yang paling rendah pergi ke bawah.
 
 ### Huraian
 
-Mereka yang teguh dalam sattva naik ke atas; mereka yang dikuasai rajas kekal di tengah; mereka yang hidup dalam kerja tamas yang paling rendah turun ke bawah. Krishna menyusun darjat tujuan yang dihasilkan oleh ketiga-tiga sifat itu. Ini mengikuti ajaran tentang buah serta kelahiran semula yang berbeza, sebelum huraian beralih kepada pembebasan daripada seluruh wilayah kuasanya.
+Mereka yang teguh dalam sattva naik ke atas; mereka yang dikuasai rajas kekal di tengah; mereka yang hidup dalam kegiatan tamas yang paling rendah turun ke bawah. Krishna menyusun darjat destinasi yang dihasilkan oleh ketiga-tiga sifat itu. Ini mengikuti ajaran tentang buah serta kelahiran semula yang berbeza, sebelum huraian beralih kepada pembebasan daripada seluruh wilayah kuasanya.
 
 ## 14.19
 
@@ -234,7 +234,7 @@ Tuhan bersabda: Seseorang yang tidak membenci penerangan, kegiatan atau delusi a
 
 ### Huraian
 
-Orang yang melampaui sifat-sifat itu tidak membenci penjelmaannya apabila ia timbul dan tidak merinduinya apabila ia lenyap. Penerangan menamakan kesan sattva, kegiatan menamakan kesan rajas, dan delusi menamakan kesan tamas. Kebebasan daripada kebencian mahupun kerinduan terhadap ketiganya ialah tanda pertama yang diberikan Krishna tentang pelampauan tersebut.
+Orang yang melampaui sifat-sifat itu tidak membenci penjelmaannya apabila ia timbul dan tidak merinduinya apabila ia lenyap. Penerangan menamakan kesan sattva, kegiatan menamakan kesan rajas, dan delusi menamakan kesan tamas. Kebebasan daripada rasa tidak suka mahupun kerinduan terhadap ketiganya ialah tanda pertama yang diberikan Krishna tentang pelampauan tersebut.
 
 ## 14.23
 
@@ -260,7 +260,7 @@ Orang itu teguh dalam diri dan kekal sama dalam suka serta duka. Tanah, batu dan
 
 ### Makna
 
-Seseorang yang sama dalam kehormatan dan kehinaan, sama terhadap pihak kawan dan lawan, serta telah melepaskan segala usaha yang digerakkan oleh keakuan dikatakan telah melampaui sifat-sifat itu.
+Seseorang yang sama dalam kehormatan dan kehinaan, sama terhadap pihak kawan dan lawan, serta telah melepaskan segala usaha yang dimulakan atas dorongan sendiri dikatakan telah melampaui sifat-sifat itu.
 
 ### Huraian
 
@@ -270,11 +270,11 @@ Kehormatan dan kehinaan, kawan dan lawan, dipandang secara sama. Orang itu juga 
 
 ### Makna
 
-Sesiapa yang berkhidmat kepada-Ku dengan pengabdian yang tidak berbelah bahagi melalui bhakti-yoga melampaui sifat-sifat ini dan menjadi layak bagi keadaan Brahman.
+Sesiapa yang berkhidmat kepada-Ku dengan pengabdian yang tidak goyah melalui bhakti-yoga melampaui sifat-sifat ini dan menjadi layak bagi keadaan Brahman.
 
 ### Huraian
 
-Khidmat yang tidak berbelah bahagi kepada Krishna melalui pengabdian membawa pengamalnya melampaui ketiga-tiga sifat itu dan menjadikannya layak bagi keadaan Brahman. Krishna memberikan hal ini sebagai jalan pelampauan. Pengabdian tersebut mestilah tidak menyimpang; hasil yang dijanjikan ialah kebebasan yang sama daripada sifat-sifat dan kewujudan fana sebagaimana yang dihuraikan dalam ayat-ayat sebelumnya.
+Khidmat yang tidak goyah kepada Krishna melalui pengabdian membawa pengamalnya melampaui ketiga-tiga sifat itu dan menjadikannya layak bagi keadaan Brahman. Krishna memberikan hal ini sebagai jalan pelampauan. Pengabdian tersebut mestilah tidak menyimpang; hasil yang dijanjikan ialah kebebasan yang sama daripada sifat-sifat dan kewujudan fana sebagaimana yang dihuraikan dalam ayat-ayat sebelumnya.
 
 ## 14.27
 
@@ -284,12 +284,12 @@ Kerana Akulah asas bagi Brahman yang abadi dan tidak binasa, bagi dharma yang ke
 
 ### Huraian
 
-Krishna menjelaskan mengapa pengabdian kepada-Nya dapat membawa melampaui sifat-sifat dengan mengenal pasti diri-Nya sebagai asas bagi Brahman, keabadian, dharma yang berkekalan dan kebahagiaan yang sempurna. Shankara mengaitkan asas ini dengan Diri dalaman yang dikenali sebagai Diri tertinggi melalui pengetahuan. Ramanuja menekankan Tuhan sebagai dasar keadaan terbebas dan kebahagiaannya, yang dicapai melalui pengabdian yang tidak berbelah bahagi dan penyerahan diri. Kedua-dua bacaan ini menjelaskan janji pada ayat sebelumnya dalam kerangka masing-masing tentang pembebasan. [3]
+Krishna menjelaskan mengapa pengabdian kepada-Nya dapat membawa melampaui sifat-sifat dengan mengenal pasti diri-Nya sebagai asas bagi Brahman, keabadian, dharma yang berkekalan dan kebahagiaan yang sempurna. Shankara mengaitkan asas ini dengan Diri dalaman yang dikenali sebagai Diri tertinggi melalui pengetahuan. Ramanuja menekankan Tuhan sebagai dasar keadaan terbebas dan kebahagiaannya, yang dicapai melalui pengabdian yang tidak goyah dan tindakan berlindung kepada-Nya. Kedua-dua bacaan ini menjelaskan janji pada ayat sebelumnya dalam kerangka masing-masing tentang pembebasan. [3]
 
 ## Sumber
 
 1. **Bhagavad Gita, Bab 14, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijana daripadanya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, bersama pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada sumber asal tidak diimport. [Sumber Sanskrit yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIV.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIV.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
 
 3. **Shankara dan Ramanuja mengenai 14.27.** Ulasan Sanskrit asal memberikan huraian yang berbeza tentang Krishna sebagai asas Brahman dan pembebasan. [Teks Sanskrit dan ulasan mengenai 14.27](https://www.bhagavadgita.eu/en/?p=4970).

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 16: pembawaan ilahi dan merosakkan'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang watak, keinginan, kelakuan merosakkan dan kebijaksanaan membezakan.
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang watak, keinginan, kelakuan merosakkan dan kebijaksanaan membezakan.
 scriptureChapterFor: bhagavad-gita
 chapter: 16
 tags:
@@ -14,7 +14,7 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna membezakan sifat-sifat ilahi daripada sifat-sifat asura, sambil menyatakan bahawa sifat ilahi membawa kepada pembebasan manakala sifat asura membawa kepada ikatan. Baginda menghuraikan kepercayaan, keinginan dan tindakan golongan asura, kejatuhan mereka ke dalam neraka serta kelahiran semula mereka yang berulang dalam rahim asura. Bab ini berakhir dengan menamakan keinginan, kemarahan dan ketamakan sebagai pintu neraka serta menetapkan kitab suci sebagai autoriti bagi menentukan apa yang patut dan tidak patut dilakukan.
 
-Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
 
 ## 16.1
 
@@ -30,21 +30,21 @@ Sifat-sifat pertama bagi anugerah ilahi ialah ketidakgentaran, kesucian pembawaa
 
 ### Makna
 
-Tidak menyakiti, kebenaran, bebas daripada kemarahan, pelepasan, ketenangan, bebas daripada mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan ketiadaan sikap ringan yang gelisah—
+Tidak menyakiti, kejujuran, bebas daripada kemarahan, pelepasan, ketenangan, bebas daripada mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan ketiadaan sikap ringan yang gelisah—
 
 ### Huraian
 
-Sifat-sifat ilahi merangkumi tidak menyakiti, kebenaran, ketiadaan kemarahan, pelepasan dan ketenangan. Krishna menambah ketiadaan mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan kebebasan daripada sikap ringan yang gelisah. Rasa malu di sini ialah kawalan diri daripada kelakuan yang memalukan. Senarai ini menghuraikan pembawaan dan kelakuan yang tergolong dalam anugerah ilahi.
+Sifat-sifat ilahi merangkumi tidak menyakiti, kejujuran, ketiadaan kemarahan, pelepasan dan ketenangan. Krishna menambah ketiadaan mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan kebebasan daripada sikap ringan yang gelisah. Rasa malu di sini ialah kawalan diri daripada kelakuan yang memalukan. Senarai ini menghuraikan pembawaan dan kelakuan yang tergolong dalam anugerah ilahi.
 
 ## 16.3
 
 ### Makna
 
-Keperkasaan, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada sikap mementingkan diri yang keterlaluan dimiliki oleh seseorang yang lahir dengan anugerah ilahi, wahai Bharata.
+Tenaga, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada sikap menganggap diri terlalu penting dimiliki oleh seseorang yang lahir dengan anugerah ilahi, wahai Bharata.
 
 ### Huraian
 
-Keperkasaan, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada keangkuhan melampau melengkapkan senarai ilahi itu. Istilah *daivi sampad* bermaksud anugerah ilahi atau himpunan sifat-sifat mulia. Krishna mengaitkan sifat-sifat ini dengan mereka yang lahir bersama anugerah tersebut dan seterusnya membandingkan hasil pembebasannya dengan ikatan yang dihasilkan oleh anugerah asura.
+Tenaga, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada keangkuhan melampau melengkapkan senarai ilahi itu. Istilah *daivi sampad* bermaksud anugerah ilahi atau himpunan sifat-sifat. Krishna mengaitkan sifat-sifat ini dengan mereka yang lahir bersama anugerah tersebut dan seterusnya membandingkan hasil pembebasannya dengan ikatan yang dihasilkan oleh anugerah asura.
 
 ## 16.4
 
@@ -74,7 +74,7 @@ Di dunia ini terdapat dua jenis makhluk yang diciptakan, iaitu yang ilahi dan ya
 
 ### Huraian
 
-Krishna membahagikan makhluk ciptaan di dunia ini kepada dua jenis, iaitu ilahi dan asura. Setelah menghuraikan sifat-sifat ilahi, Baginda beralih kepada jenis asura. Perbezaan ini bersumber daripada deva dan asura serta diterapkan di sini kepada jenis makhluk yang terdapat di dunia. Ayat-ayat berikutnya menghuraikan kepercayaan, kelakuan dan pengakhiran golongan asura.
+Krishna membahagikan makhluk ciptaan di dunia ini kepada dua jenis, iaitu ilahi dan asura. Setelah menghuraikan sifat-sifat ilahi, Baginda beralih kepada jenis asura. Perbezaan ini bersumber daripada deva dan asura serta diterapkan di sini kepada jenis makhluk yang terdapat di dunia. Ayat-ayat berikutnya menghuraikan kepercayaan, kelakuan dan destinasi golongan asura.
 
 ## 16.7
 
@@ -84,7 +84,7 @@ Golongan asura tidak memahami apa yang patut dilakukan dan apa yang patut dijauh
 
 ### Huraian
 
-Golongan asura tidak mengetahui *pravritti* dan *nivritti*, iaitu kelakuan yang patut dijalankan dan yang patut dijauhi. Krishna juga menafikan adanya kesucian, kelakuan yang baik dan kebenaran pada diri mereka. Kekurangan kebijaksanaan membezakan itu oleh itu bergabung dengan kegagalan dalam amalan dan watak. Bab ini berakhir dengan mengisytiharkan kitab suci sebagai autoriti untuk menentukan apa yang patut dan tidak patut dilakukan.
+Golongan asura tidak mengetahui *pravritti* dan *nivritti*, iaitu kelakuan yang patut dijalankan dan yang patut dijauhi. Krishna juga menafikan adanya kesucian, kelakuan yang baik dan kejujuran pada diri mereka. Kekurangan kebijaksanaan membezakan itu oleh itu bergabung dengan kegagalan dalam amalan dan watak. Bab ini berakhir dengan mengisytiharkan kitab suci sebagai autoriti untuk menentukan apa yang patut dan tidak patut dilakukan.
 
 ## 16.8
 
@@ -110,11 +110,11 @@ Mereka yang berpegang pada pandangan sebelumnya disebut sebagai sesat dalam diri
 
 ### Makna
 
-Berpaut pada keinginan yang tidak pernah puas, dipenuhi kepura-puraan, keangkuhan dan kemabukan, mereka mengambil pegangan yang palsu melalui khayalan dan bertindak dengan tekad yang tidak suci.
+Berpaut pada keinginan yang tidak pernah puas, dipenuhi kepura-puraan, keangkuhan dan kemabukan, mereka mengambil pegangan yang palsu melalui kekeliruan dan bertindak dengan komitmen yang tidak suci.
 
 ### Huraian
 
-Golongan asura berpaut pada keinginan yang tidak dapat dipuaskan. Kepura-puraan, keangkuhan dan kemabukan menyertainya. Khayalan mendorong mereka merangkul pegangan palsu dan meneruskan tekad yang tidak suci. Krishna menghuraikan nafsu mereka serta kepercayaan dan amalan yang melaluinya mereka melaksanakannya, sambil meneruskan gambaran tentang ketiadaan kebenaran dan kelakuan yang baik dalam diri mereka.
+Golongan asura berpaut pada keinginan yang tidak dapat dipuaskan. Kepura-puraan, keangkuhan dan kemabukan menyertainya. Kekeliruan mendorong mereka merangkul pegangan palsu dan meneruskan komitmen yang tidak suci. Krishna menghuraikan nafsu mereka serta kepercayaan dan amalan yang melaluinya mereka melaksanakannya, sambil meneruskan gambaran tentang ketiadaan kebenaran dan kelakuan yang baik dalam diri mereka.
 
 ## 16.11
 
@@ -164,17 +164,17 @@ Penutur bermegah kerana telah membunuh seorang musuh dan berniat untuk membunuh 
 
 ### Huraian
 
-Kekayaan dan kelahiran mulia menjadi alasan bagi dakwaan bahawa tiada siapa yang setara dengan penutur. Dia juga bermegah bahawa dia akan berkorban, memberi dan bergembira. Krishna menyebut hal ini sebagai kejahilan dan khayalan. Korban dan pemberian dimasukkan dalam cakap besar itu kerana kedua-duanya juga dapat digunakan untuk mengisytiharkan kekayaan dan keunggulan.
+Kekayaan dan kelahiran mulia menjadi alasan bagi dakwaan bahawa tiada siapa yang setara dengan penutur. Dia juga bermegah bahawa dia akan berkorban, memberi dan bergembira. Krishna menyebut hal ini sebagai kejahilan dan kekeliruan. Korban dan pemberian dimasukkan dalam cakap besar itu kerana kedua-duanya juga dapat digunakan untuk mengisytiharkan kekayaan dan keunggulan.
 
 ## 16.16
 
 ### Makna
 
-Dikelirukan oleh banyak fikiran, terperangkap dalam jaring khayalan dan terikat pada kenikmatan keinginan, mereka jatuh ke dalam neraka yang najis.
+Dikelirukan oleh banyak fikiran, terperangkap dalam jaring kekeliruan dan terikat pada kenikmatan keinginan, mereka jatuh ke dalam neraka yang najis.
 
 ### Huraian
 
-Dikelirukan oleh banyak fikiran, terperangkap dalam khayalan dan terikat pada kenikmatan keinginan, orang-orang ini jatuh ke dalam neraka yang najis. Krishna menyatakan neraka sebagai akibat bagi kehidupan asura yang baru dihuraikan. Jaring khayalan, penggandaan keinginan dan keterikatan pada kenikmatan memuncak pada kejatuhan ini.
+Dikelirukan oleh banyak fikiran, terperangkap dalam kekeliruan dan terikat pada kenikmatan keinginan, orang-orang ini jatuh ke dalam neraka yang najis. Krishna menyatakan neraka sebagai akibat bagi kehidupan asura yang baru dihuraikan. Jaring kekeliruan, penggandaan keinginan dan keterikatan pada kenikmatan memuncak pada kejatuhan ini.
 
 ## 16.17
 
@@ -190,11 +190,11 @@ Golongan asura memuji diri sendiri, kekal degil dan mabuk oleh kekayaan serta pe
 
 ### Makna
 
-Bergantung pada keakuan, kekerasan, keangkuhan, keinginan dan kemarahan, orang-orang yang penuh dengki ini membenci-Ku dalam tubuh mereka sendiri dan dalam tubuh orang lain.
+Bergantung pada keakuan, kekuatan, keangkuhan, keinginan dan kemarahan, orang-orang yang menyimpan rasa sakit hati ini membenci-Ku dalam tubuh mereka sendiri dan dalam tubuh orang lain.
 
 ### Huraian
 
-Dengan bergantung pada keakuan, kekerasan, keangkuhan, keinginan dan kemarahan, mereka membenci Krishna yang hadir dalam tubuh mereka sendiri dan dalam tubuh orang lain. Permusuhan mereka oleh itu sampai kepada Tuhan yang bersemayam di dalam. Krishna mengenal pasti kebencian ini, bersama dengki dan kekejaman, sebagai sebab bagi hukuman dan kelahiran semula asura yang berulang seperti yang diisytiharkan dalam ayat-ayat berikutnya.
+Dengan bergantung pada keakuan, kekuatan, keangkuhan, keinginan dan kemarahan, mereka membenci Krishna yang hadir dalam tubuh mereka sendiri dan dalam tubuh orang lain. Permusuhan mereka oleh itu sampai kepada Tuhan yang bersemayam di dalam. Krishna mengenal pasti kebencian ini, bersama rasa sakit hati dan kekejaman, sebagai sebab bagi hukuman dan kelahiran semula asura yang berulang seperti yang diisytiharkan dalam ayat-ayat berikutnya.
 
 ## 16.19
 
@@ -210,11 +210,11 @@ Krishna mengisytiharkan bahawa Baginda berulang kali mencampakkan orang-orang ya
 
 ### Makna
 
-Memasuki kelahiran asura, terkhayal kelahiran demi kelahiran, mereka gagal mencapai-Ku, wahai putera Kunti, lalu menuju ke keadaan yang lebih rendah lagi.
+Memasuki kelahiran asura, terkeliru kelahiran demi kelahiran, mereka gagal mencapai-Ku, wahai putera Kunti, lalu menuju ke keadaan yang lebih rendah lagi.
 
 ### Huraian
 
-Setelah memasuki rahim asura, mereka kekal terkhayal kelahiran demi kelahiran. Mereka gagal mencapai Krishna dan turun ke keadaan yang lebih rendah lagi. Ayat ini meneruskan hukuman yang diumumkan pada ayat sebelumnya: kelahiran asura yang berulang tidak menamatkan khayalan mereka, sebaliknya diikuti oleh kemerosotan yang lebih jauh dan kegagalan yang berterusan untuk mencapai Tuhan.
+Setelah memasuki rahim asura, mereka kekal terkeliru kelahiran demi kelahiran. Mereka gagal mencapai Krishna dan turun ke keadaan yang lebih rendah lagi. Ayat ini meneruskan hukuman yang diumumkan pada ayat sebelumnya: kelahiran asura yang berulang tidak menamatkan kekeliruan mereka, sebaliknya diikuti oleh kemerosotan yang lebih jauh dan kegagalan yang berterusan untuk mencapai Tuhan.
 
 ## 16.21
 
@@ -260,4 +260,4 @@ Kitab suci ialah autoriti untuk menentukan apa yang patut dan tidak patut dilaku
 
 1. **Bhagavad Gita, Bab 16, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijana daripadanya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, bersama pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada sumber asal tidak diimport. [Sumber Sanskrit yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVI.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVI.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).

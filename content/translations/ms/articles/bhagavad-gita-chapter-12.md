@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 12: bakti, amalan dan sifat-sifat seorang penyembah'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi kesemua 20 ayat tentang bakti,
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 20 ayat tentang bakti,
   keupayaan yang berbeza untuk berlatih serta tingkah laku kehidupan yang penuh bakti.
 scriptureChapterFor: bhagavad-gita
 chapter: 12
@@ -15,7 +15,7 @@ sourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1
 
 Arjuna bertanya sama ada para penyembah Krishna ataupun para pemuja realiti yang tidak binasa dan tidak termanifestasi yang paling sempurna dalam yoga. Krishna memberikan pertimbangan-Nya, menghuraikan kesukaran jalan yang tidak termanifestasi, dan membentangkan amalan berturut-turut iaitu penumpuan fikiran, latihan berulang, tindakan yang dipersembahkan dan pelepasan hasil tindakan. Baginda kemudian menyenaraikan sifat-sifat para penyembah yang dikasihi-Nya.
 
-Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 12.1
 
@@ -41,11 +41,11 @@ Krishna menamakan mereka yang menumpukan fikiran mereka kepada-Nya, memuja-Nya s
 
 ### Makna
 
-Mereka yang memuja realiti yang tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak terfikir, tidak berubah, tidak bergerak dan tetap—
+Mereka yang memuja realiti yang tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak dapat difikirkan, tidak berubah, tidak bergerak dan tetap—
 
 ### Huraian
 
-Objek yang dipuja digambarkan sebagai tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak terfikir, tidak berubah, tidak bergerak dan tetap. Shankara mengenal pasti hal ini dengan Brahman yang tidak termanifestasi; Ramanuja membaca petikan ini sebagai perenungan terhadap diri yang terpisah daripada jirim. Ayat ini bersambung pada 12.4 dengan disiplin dan pencapaian para pengamalnya. [3]
+Objek yang dipuja digambarkan sebagai tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak dapat difikirkan, tidak berubah, tidak bergerak dan tetap. Shankara mengenal pasti hal ini dengan Brahman yang tidak termanifestasi; Ramanuja membaca petikan ini sebagai perenungan terhadap diri yang berbeza daripada jirim. Ayat ini bersambung pada 12.4 dengan disiplin dan pencapaian para pengamalnya. [3]
 
 ## 12.4
 
@@ -161,11 +161,11 @@ Penyembah itu sentiasa berpuas hati, berdisiplin dalam yoga, mengawal diri dan t
 
 ### Makna
 
-Orang yang melaluinya dunia tidak terganggu dan yang tidak terganggu oleh dunia, yang bebas daripada kegirangan melampau, kebencian, ketakutan dan kegelisahan, dikasihi oleh-Ku.
+Orang yang melaluinya dunia tidak terganggu dan yang tidak terganggu oleh dunia, yang bebas daripada kegirangan, rasa sakit hati, ketakutan dan kegelisahan, dikasihi oleh-Ku.
 
 ### Huraian
 
-Penyembah itu tidak mengganggu dunia dan tidak diganggu olehnya. Orang sedemikian bebas daripada kegirangan melampau, ketidaktoleransian, ketakutan dan kegelisahan. Krishna berfirman bahawa orang ini dikasihi oleh-Nya. Ayat ini menggambarkan kebebasan daripada gangguan dalam kedua-dua arah: apa yang seseorang timbulkan pada orang lain dan apa yang dialaminya daripada mereka.
+Penyembah itu tidak mengganggu dunia dan tidak diganggu olehnya. Orang sedemikian bebas daripada kegirangan, ketidaktoleransian, ketakutan dan kegelisahan. Krishna berfirman bahawa orang ini dikasihi oleh-Nya. Ayat ini menggambarkan kebebasan daripada gangguan dalam kedua-dua arah: apa yang seseorang timbulkan pada orang lain dan apa yang dialaminya daripada mereka.
 
 ## 12.16
 
@@ -175,17 +175,17 @@ Penyembah yang bebas daripada tuntutan, suci, berkebolehan, tidak berat sebelah 
 
 ### Huraian
 
-Krishna menyebut sebagai dikasihi penyembah yang tanpa pengharapan, suci, berkebolehan, tidak berat sebelah, bebas daripada kesusahan dan telah melepaskan segala usaha. Setiap sifat dinyatakan sebagai sebahagian daripada gambaran yang sama. Pelepasan segala usaha dimasukkan bersama kesucian, kebolehan dan kebebasan daripada tuntutan peribadi.
+Krishna menyebut sebagai dikasihi penyembah yang tidak mengharapkan apa-apa, suci, berkebolehan, tidak berat sebelah, bebas daripada kesusahan dan telah melepaskan segala usaha. Setiap sifat dinyatakan sebagai sebahagian daripada gambaran yang sama. Pelepasan segala usaha dimasukkan bersama kesucian, kebolehan dan kebebasan daripada tuntutan peribadi.
 
 ## 12.17
 
 ### Makna
 
-Orang yang berbakti yang tidak bersorak gembira mahupun membenci, tidak berduka mahupun mengidamkan, dan yang melepaskan baik serta buruk, dikasihi oleh-Ku.
+Orang yang berbakti yang tidak bersukacita mahupun membenci, tidak berduka mahupun mengidamkan, dan yang melepaskan baik serta buruk, dikasihi oleh-Ku.
 
 ### Huraian
 
-Penyembah itu tidak bergembira berlebihan mahupun membenci, tidak berduka mahupun berkeinginan, dan melepaskan baik serta buruk. Krishna berfirman bahawa seseorang dengan sifat-sifat ini dan bakti dikasihi oleh-Nya.
+Penyembah itu tidak bergembira mahupun membenci, tidak berduka mahupun berkeinginan, dan melepaskan baik serta buruk. Krishna berfirman bahawa seseorang dengan sifat-sifat ini dan bakti dikasihi oleh-Nya.
 
 ## 12.18
 
@@ -221,6 +221,6 @@ Krishna memanggil mereka yang mengikut dharma ini, yang digambarkan bagaikan nek
 
 1. **Bhagavad Gita, Bab 12, teks Sanskrit.** Aksara Devanagari yang dipaparkan dan IAST yang dijana mengikut transkripsi Sanskrit klasik dalam koleksi `gita/gita`, semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, berserta pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan moden dan ulasan daripada koleksi asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di atas ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di atas menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 
 3. **Shankara dan Ramanuja, ulasan Sanskrit asli tentang Bab 12.** Pengenalpastian mereka yang berbeza tentang yang tidak termanifestasi dalam 12.1–4 menjadi asas kepada catatan tafsiran pada 12.3; perbandingan amali bab ini dibaca mengikut urutan langsungnya. Terjemahan moden di laman penyelidikan tersebut tidak diterbitkan semula. [Ulasan asli dan teks bab](https://www.bhagavadgita.eu/en/?cat=13); [Ulasan Sanskrit tentang 12.12](https://www.bhagavadgita.eu/en/?p=4718).

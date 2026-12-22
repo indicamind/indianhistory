@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 5: pelepasan dalam tindakan'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi kesemua 29 ayat tentang pelepasan,
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 29 ayat tentang pelepasan,
   pandangan yang saksama dan kebebasan batin.
 scriptureChapterFor: bhagavad-gita
 chapter: 5
@@ -15,7 +15,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna bertanya sama ada pelepasan atau yoga tindakan yang lebih baik. Krishna memuji kedua-duanya tetapi menyebut karma-yoga lebih unggul, kemudian menerangkan pelepasan, ketiadaan sifat pelaku dan kebebasan daripada hasil tindakan. Bab ini menghuraikan pandangan yang saksama, penolakan terhadap keseronokan dalam nikmat deria serta pembebasan dalam Brahman. Bab ini berakhir dengan Krishna memperkenalkan dirinya sebagai penikmat korban dan pertapaan, Tuhan sekalian alam dan sahabat segala makhluk.
 
-Setiap **Makna** menyampaikan terjemahan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
 
 ## 5.1
 
@@ -41,7 +41,7 @@ Krishna mengakui matlamat pembebasan kedua-dua orientasi itu sambil memberikan A
 
 ### Makna
 
-Kenalilah sebagai seorang pelepas yang berterusan orang yang tidak membenci dan tidak juga mendambakan. Bebas daripada tarikan yang bertentangan, orang itu mudah terlepas daripada ikatan, wahai yang berlengan perkasa.
+Kenalilah orang yang tidak membenci dan tidak juga mendambakan sebagai orang yang sentiasa mengamalkan pelepasan. Bebas daripada tarikan yang bertentangan, orang itu mudah terlepas daripada ikatan, wahai yang berlengan perkasa.
 
 ### Huraian
 
@@ -91,7 +91,7 @@ Seorang yogin disucikan, terkawal diri dan menguasai deria-derianya. Ayat ini se
 
 ### Makna
 
-Seorang pengetahui hakikat yang berdisiplin harus memahami: aku tidak melakukan apa-apa sama sekali, walaupun ketika melihat, mendengar, menyentuh, menghidu, makan, berjalan, tidur dan bernafas.
+Seorang yang berdisiplin dan mengetahui hakikat harus memahami: aku tidak melakukan apa-apa sama sekali, walaupun ketika melihat, mendengar, menyentuh, menghidu, makan, berjalan, tidur dan bernafas.
 
 ### Huraian
 
@@ -211,7 +211,7 @@ Mereka yang mantap dalam kesaksamaan mengatasi kelahiran semula di sini, semasa 
 
 ### Makna
 
-Seseorang yang mengenal Brahman dan mantap dalam Brahman tidak harus bersorak apabila menerima perkara yang menyenangkan mahupun terguncang apabila menemui perkara yang tidak menyenangkan, kekal jernih dan teguh dalam kefahaman.
+Seseorang yang mengenal Brahman dan mantap dalam Brahman tidak harus bersuka ria apabila menerima perkara yang menyenangkan mahupun terguncang apabila menemui perkara yang tidak menyenangkan, kekal jernih dan teguh dalam kefahaman.
 
 ### Huraian
 
@@ -225,7 +225,7 @@ Tidak terikat pada sentuhan luar, seseorang menemukan kebahagiaan dalam diri. De
 
 ### Huraian
 
-Orang yang terpisah daripada sentuhan luar menemukan kebahagiaan dalam diri. Penyatuan dengan Brahman melalui yoga membawa kebahagiaan yang tidak binasa. Krishna membezakan kebahagiaan kekal ini dengan keseronokan yang bergantung pada sentuhan deria dan objek.
+Orang yang tidak terikat pada sentuhan luar menemukan kebahagiaan dalam diri. Penyatuan dengan Brahman melalui yoga membawa kebahagiaan yang tidak binasa. Krishna membezakan kebahagiaan kekal ini dengan keseronokan yang bergantung pada sentuhan deria dan objek.
 
 ## 5.22
 
@@ -271,11 +271,11 @@ Keprihatinan terhadap kebaikan segala makhluk tergolong secara langsung dalam hu
 
 ### Makna
 
-Bagi para pelepas yang berusaha dan bebas daripada keinginan serta kemarahan, yang fikirannya terkawal dan yang mengenal diri, pembebasan dalam Brahman dekat di setiap penjuru.
+Bagi para pengamal pelepasan yang berusaha dan bebas daripada keinginan serta kemarahan, yang fikirannya terkawal dan yang mengenal diri, pembebasan dalam Brahman dekat di setiap penjuru.
 
 ### Huraian
 
-Pembebasan dalam Brahman dekat dengan para pelepas yang dihuraikan di sini. Mereka telah membuang keinginan dan kemarahan, mengawal fikiran dan mengenal diri. Krishna mengaitkan pembebasan mereka dengan bentuk-bentuk kawalan dan pengetahuan ini.
+Pembebasan dalam Brahman dekat dengan para pengamal pelepasan yang dihuraikan di sini. Mereka telah membuang keinginan dan kemarahan, mengawal fikiran dan mengenal diri. Krishna mengaitkan pembebasan mereka dengan bentuk-bentuk kawalan dan pengetahuan ini.
 
 ## 5.27
 
@@ -311,4 +311,4 @@ Bab ini berakhir dengan memperkenalkan Krishna secara peribadi dalam tatanan suc
 
 1. **Bhagavad Gita, Bab 5, sumber Sanskrit.** Aksara Devanagari yang dipaparkan dan IAST yang dijana mengikut transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada sumber asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab V.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab V.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).

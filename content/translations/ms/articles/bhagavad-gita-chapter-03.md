@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 3: mengapa tindakan tidak boleh ditinggalkan begitu sahaja'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi semua 43 ayat tentang tindakan, persembahan, tanggungjawab dan nafsu keinginan.
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk semua 43 ayat tentang tindakan, persembahan, tanggungjawab dan nafsu keinginan.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna bertanya mengapa Krishna menggesanya melakukan tindakan yang mengerikan jika pemahaman lebih tinggi daripada tindakan. Krishna menjelaskan kemestian tindakan, korban dan para dewa, teladan yang ditetapkan oleh para pemimpin, serta pelaksanaan kewajipan diri sendiri. Bab ini berakhir dengan mengenal pasti nafsu keinginan dan kemarahan sebagai musuh yang mengaburkan pengetahuan dan mesti ditewaskan.
 
-Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
 
 ## 3.1
 
@@ -40,21 +40,21 @@ Pengulangan rasa “seolah-olah” memberi ruang kepada suatu perbezaan yang bel
 
 ### Makna
 
-Tuhan berkata: Wahai yang tidak bercela, aku telah mengajarkan sebelum ini suatu komitmen dua hala di dunia ini: disiplin pengetahuan bagi golongan yang tajam akal, dan disiplin tindakan bagi para yogin.
+Tuhan berkata: Wahai yang tidak bercela, aku telah mengajarkan sebelum ini suatu komitmen dalam dua bentuk di dunia ini: disiplin pengetahuan bagi mereka yang memiliki daya membezakan, dan disiplin tindakan bagi para yogin.
 
 ### Huraian
 
-Krishna menamakan dua orientasi amalan yang berterusan, menggunakan *niṣṭhā* untuk komitmen yang teguh. *Sāṃkhya* di sini dihubungkan dengan pemahaman yang membezakan, manakala *karma-yoga* menyentuh tindakan yang berdisiplin. Perbezaan antara kedua-duanya menjawab tanggapan Arjuna bahawa setiap pernyataan mesti menetapkan amalan segera yang sama untuk semua orang. Ayat-ayat berikut meneliti persediaan dan kebebasan batin yang tidak dapat dibekalkan oleh penolakan lahiriah semata-mata.
+Krishna menamakan dua orientasi amalan yang berterusan, menggunakan *niṣṭhā* untuk komitmen yang teguh. *Sāṃkhya* di sini dihubungkan dengan pemahaman yang membezakan, manakala *karma-yoga* menyentuh tindakan yang berdisiplin. Perbezaan antara kedua-duanya menjawab tanggapan Arjuna bahawa setiap pernyataan mesti menetapkan amalan segera yang sama untuk semua orang. Ayat-ayat berikut meneliti persediaan dan kebebasan batin yang tidak dapat dibekalkan oleh pelepasan secara lahiriah semata-mata.
 
 ## 3.4
 
 ### Makna
 
-Seseorang tidak mencapai kebebasan daripada tindakan semata-mata dengan membiarkan tindakan tidak dimulakan, dan tidak pula mencapai kesempurnaan hanya melalui penolakan.
+Seseorang tidak mencapai kebebasan daripada tindakan semata-mata dengan membiarkan tindakan tidak dimulakan, dan tidak pula mencapai kesempurnaan hanya melalui pelepasan.
 
 ### Huraian
 
-*Naiṣkarmya* ialah kebebasan daripada tindakan dan kesan-kesannya yang mengikat. Membiarkan kewajipan tidak dilaksanakan tidak menghasilkannya, dan mengambil jalan penolakan tidak dengan sendirinya menghasilkan kesempurnaan. Krishna menolak andaian bahawa menghentikan kegiatan lahiriah sudah memadai untuk pembebasan.
+*Naiṣkarmya* ialah kebebasan daripada tindakan dan kesan-kesannya yang mengikat. Membiarkan kewajipan tidak dilaksanakan tidak menghasilkannya, dan mengambil jalan pelepasan tidak dengan sendirinya menghasilkan kesempurnaan. Krishna menolak andaian bahawa menghentikan kegiatan lahiriah sudah memadai untuk pembebasan.
 
 ## 3.5
 
@@ -340,21 +340,21 @@ Mereka yang mencari-cari kesalahan pada ajaran Krishna dan enggan mengikutinya d
 
 ### Makna
 
-Malah orang yang berpengetahuan pun bertindak mengikut alamnya sendiri. Makhluk mengikut alam; apakah yang akan dicapai oleh penindasan secara paksa?
+Malah orang yang berpengetahuan pun bertindak mengikut sifat semula jadinya sendiri. Makhluk mengikut sifat semula jadi; apakah yang akan dicapai oleh penindasan secara paksa?
 
 ### Huraian
 
-Malah orang yang berpengetahuan bertindak mengikut *prakṛti*, atau alamnya sendiri. Makhluk mengikut alamnya, dan Krishna bertanya apakah yang dapat dicapai oleh pengekangan terhadapnya. Namun ayat berikut memerintahkan penentangan terhadap tarikan dan kebencian, membezakan kuasa alam daripada ketundukan kepada kedua-dua dorongan tersebut.
+Malah orang yang berpengetahuan bertindak mengikut *prakṛti*, atau sifat semula jadinya sendiri. Makhluk mengikut sifat semula jadinya, dan Krishna bertanya apakah yang dapat dicapai oleh pengekangan terhadapnya. Namun ayat berikut memerintahkan penentangan terhadap tarikan dan penolakan, membezakan kuasa sifat semula jadi daripada ketundukan kepada kedua-dua dorongan tersebut.
 
 ## 3.34
 
 ### Makna
 
-Tarikan dan kebencian bertapak dalam hubungan setiap deria dengan objeknya. Janganlah berada di bawah kawalan kedua-duanya, kerana kedua-duanya adalah halangan di jalan seseorang.
+Tarikan dan penolakan bertapak dalam hubungan setiap deria dengan objeknya. Janganlah berada di bawah kawalan kedua-duanya, kerana kedua-duanya adalah halangan di jalan seseorang.
 
 ### Huraian
 
-Tarikan dan kebencian tergolong pada deria dalam hubungannya dengan objek. Krishna memerintahkan seseorang supaya tidak tunduk kepada mana-mana satu daripadanya, menggelarkan kedua-duanya musuh atau halangan di jalan. Kehadiran kedua-duanya dalam kehidupan berjasad dibezakan daripada membiarkan kedua-duanya menguasai tindakan.
+Tarikan dan penolakan tergolong pada deria dalam hubungannya dengan objek. Krishna memerintahkan seseorang supaya tidak tunduk kepada mana-mana satu daripadanya, menggelarkan kedua-duanya musuh atau halangan di jalan. Kehadiran kedua-duanya dalam kehidupan berjasad dibezakan daripada membiarkan kedua-duanya menguasai tindakan.
 
 ## 3.35
 
@@ -400,11 +400,11 @@ Imej-imej ini menunjukkan keupayaan yang tersembunyi, bukannya ketiadaan semata-
 
 ### Makna
 
-Pengetahuan ditutupi oleh musuh tetap bagi orang yang tajam akal ini: nafsu keinginan, yang sukar dipuaskan dan menyala seperti api, putera Kunti.
+Pengetahuan ditutupi oleh musuh tetap bagi orang yang memiliki daya membezakan ini: nafsu keinginan, yang sukar dipuaskan dan menyala seperti api, putera Kunti.
 
 ### Huraian
 
-Imej-imej terdahulu kini menerima rujukan jelasnya: nafsu keinginan menyembunyikan pengetahuan. Api membekalkan aspek kedua metafora itu, kerana menyalakan api dengan bahan bakar boleh meningkatkan tuntutannya terhadap bahan bakar. Malah orang yang tajam akal pun mempunyai sebab untuk kekal berwaspada terhadap cara kerja nafsu keinginan. Ayat ini menjelaskan mengapa pengenalan mesti menjadi disiplin yang berterusan dan bukannya sekadar celik akal yang terasing.
+Imej-imej terdahulu kini menerima rujukan jelasnya: nafsu keinginan menyembunyikan pengetahuan. Api membekalkan aspek kedua metafora itu, kerana menambahkan bahan bakar pada api boleh meningkatkan tuntutannya terhadap bahan bakar. Malah orang yang memiliki daya membezakan pun mempunyai sebab untuk kekal berwaspada terhadap cara kerja nafsu keinginan. Ayat ini menjelaskan mengapa pengenalan mesti menjadi disiplin yang berterusan dan bukannya sekadar celik akal yang terasing.
 
 ## 3.40
 
@@ -450,4 +450,4 @@ Dengan mengetahui diri melampaui pemahaman, Arjuna hendaklah memantapkan diri me
 
 1. **Bhagavad Gita, Bab 3, teks Sanskrit.** Aksara Devanagari yang dipaparkan dan IAST yang dijana mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan moden dan ulasan dari sumber asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab III.** Perbandingan domain awam untuk urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab III.** Perbandingan domain awam untuk urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 8: ingatan dan yang tidak termusnahkan'
 excerpt: >-
-  Makna asli dan huraian bagi kesemua 28 ayat tentang diri, kematian, kitaran
+  Terjemahan bahasa Melayu bagi makna dan huraian yang ditulis baharu dalam bahasa Inggeris untuk kesemua 28 ayat tentang diri, kematian, kitaran
   kosmik dan destinasi tertinggi.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
@@ -15,17 +15,17 @@ sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 
 Arjuna bertanya tentang Brahman, diri, tindakan dan yang ilahi, serta bagaimana Krishna dikenali pada saat kematian. Krishna mengajarkan ingatan kepadanya pada saat terakhir, menghuraikan keadaan yang dicapai selepas kematian, dan membentangkan kitaran kosmik siang dan malam Brahma. Bab ini membezakan kepulangan kepada kelahiran semula daripada pencapaian matlamat yang tidak termusnahkan.
 
-Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebut namanya dibezakan apabila pandangan berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebut namanya dibezakan apabila pandangan berlainan. [1–3]
 
 ## 8.1
 
 ### Makna
 
-Arjuna berkata: Apakah Brahman? Apakah realiti yang berkaitan dengan diri? Apakah tindakan, wahai Pribadi tertinggi? Apakah yang disebut alam makhluk, dan apakah yang disebut alam ilahi?
+Arjuna berkata: Apakah Brahman? Apakah realiti yang berkaitan dengan diri? Apakah tindakan, wahai Peribadi tertinggi? Apakah yang disebut bidang yang berkaitan dengan makhluk, dan apakah yang disebut bidang ilahi?
 
 ### Huraian
 
-Arjuna menanyakan maksud istilah-istilah yang diperkenalkan pada akhir Bab 7. Brahman, *adhyātma* dan *karma* menyentuh yang tidak termusnahkan, diri dan tindakan; *adhibhūta* dan *adhidaiva* menyentuh makhluk dan kuasa ilahi. Dia menyapa Krishna sebagai Pribadi tertinggi sambil bertanya bagaimana istilah-istilah ini harus difahami. Pertanyaannya bersambung dalam ayat berikutnya dengan pengorbanan dan pengetahuan pada saat kematian.
+Arjuna menanyakan maksud istilah-istilah yang diperkenalkan pada akhir Bab 7. Brahman, *adhyātma* dan *karma* menyentuh yang tidak termusnahkan, diri dan tindakan; *adhibhūta* dan *adhidaiva* menyentuh makhluk dan kuasa ilahi. Dia menyapa Krishna sebagai Peribadi tertinggi sambil bertanya bagaimana istilah-istilah ini harus difahami. Pertanyaannya bersambung dalam ayat berikutnya dengan pengorbanan dan pengetahuan pada saat kematian.
 
 ## 8.2
 
@@ -51,11 +51,11 @@ Tiga takrifan diberikan dalam urutan yang padat. Brahman menamakan realiti terti
 
 ### Makna
 
-Alam makhluk ialah kewujudan yang fana; alam ilahi ialah Pribadi itu. Aku sendirilah tuan pengorbanan di dalam tubuh ini, wahai yang terbaik antara makhluk bertubuh.
+Bidang yang berkaitan dengan makhluk ialah kewujudan yang fana; bidang ilahi ialah Peribadi itu. Aku sendirilah tuan pengorbanan di dalam tubuh ini, wahai yang terbaik antara makhluk bertubuh.
 
 ### Huraian
 
-Takrifan yang selebihnya menghubungkan kewujudan yang berubah, Pribadi kosmik dan kehadiran Krishna sendiri. Pernyataan bahawa Krishna ialah *adhiyajña* di dalam tubuh menarik kehidupan pengorbanan ke dalam hubungan ilahi yang sama seperti yang dihuraikan oleh bab sebelumnya di seluruh dunia. Pertanyaan Arjuna tentang alam-alam yang berasingan dijawab melalui penjelasan yang saling berkaitan: apa yang berubah, apa yang mengetuai, dan apa yang menerima atau mendasari pengorbanan semuanya hendaklah difahami bersama.
+Takrifan yang selebihnya menghubungkan kewujudan yang berubah, Peribadi kosmik dan kehadiran Krishna sendiri. Pernyataan bahawa Krishna ialah *adhiyajña* di dalam tubuh menarik kehidupan pengorbanan ke dalam hubungan ilahi yang sama seperti yang dihuraikan oleh bab sebelumnya di seluruh dunia. Pertanyaan Arjuna tentang bidang-bidang yang berasingan dijawab melalui penjelasan yang saling berkaitan: apa yang berubah, apa yang mengetuai, dan apa yang menerima atau mendasari pengorbanan semuanya hendaklah difahami bersama.
 
 ## 8.5
 
@@ -91,7 +91,7 @@ Krishna memerintahkan Arjuna supaya terus mengingatinya dan bertempur. Fikiran d
 
 ### Makna
 
-Melalui fikiran yang disatukan dengan yoga latihan berulang, tanpa pergi ke mana-mana yang lain, orang yang sentiasa merenungkan Pribadi ilahi tertinggi mencapai Pribadi itu, Partha.
+Melalui fikiran yang disatukan dengan yoga latihan berulang, tanpa pergi ke mana-mana yang lain, orang yang sentiasa merenungkan Peribadi ilahi tertinggi mencapai Peribadi itu, Partha.
 
 ### Huraian
 
@@ -105,17 +105,17 @@ Seseorang hendaklah mengingati pelihat purba, penguasa, yang lebih halus daripad
 
 ### Huraian
 
-Pribadi tertinggi ialah pelihat purba dan penguasa, lebih halus daripada benda terkecil dan penopang segala sesuatu. Bentuknya melampaui fikiran, manakala sinarnya dibandingkan dengan matahari dan ditempatkan melampaui kegelapan. Inilah sifat-sifat yang perlu diingati dalam perenungan. Ayat berikutnya menghuraikan bakti, penumpuan dan pengarahan nafas hidup yang mengiringi ingatan itu pada saat kematian.
+Peribadi tertinggi ialah pelihat purba dan penguasa, lebih halus daripada benda terkecil dan penopang segala sesuatu. Bentuknya melampaui fikiran, manakala sinarnya dibandingkan dengan matahari dan ditempatkan melampaui kegelapan. Inilah sifat-sifat yang perlu diingati dalam perenungan. Ayat berikutnya menghuraikan bakti, penumpuan dan pengarahan nafas hidup yang mengiringi ingatan itu pada saat kematian.
 
 ## 8.10
 
 ### Makna
 
-Pada saat pemergian, dengan fikiran yang tidak goyah, disatukan dengan bakti dan kuasa yoga, menempatkan nafas hidup dengan tepat di antara kedua-dua kening, orang itu mencapai Pribadi ilahi tertinggi.
+Pada saat pemergian, dengan fikiran yang tidak goyah, disatukan dengan bakti dan kuasa yoga, menempatkan nafas hidup dengan tepat di antara kedua-dua kening, orang itu mencapai Peribadi ilahi tertinggi.
 
 ### Huraian
 
-Pada saat kematian, pengamal menahan fikiran agar teguh, memelihara bakti dan menggunakan kuasa yoga untuk menempatkan *prāṇa* di antara kedua-dua kening. Krishna berkata bahawa orang ini mencapai Pribadi ilahi tertinggi. Ayat ini memperincikan keadaan fikiran, baktinya dan kedudukan nafas hayat tersebut. Semua ini mengiringi ingatan terhadap sifat-sifat ilahi yang disenaraikan dalam ayat sebelumnya.
+Pada saat kematian, pengamal menahan fikiran agar teguh, memelihara bakti dan menggunakan kuasa yoga untuk menempatkan *prāṇa* di antara kedua-dua kening. Krishna berkata bahawa orang ini mencapai Peribadi ilahi tertinggi. Ayat ini memperincikan keadaan fikiran, baktinya dan kedudukan nafas hayat tersebut. Semua ini mengiringi ingatan terhadap sifat-sifat ilahi yang disenaraikan dalam ayat sebelumnya.
 
 ## 8.11
 
@@ -131,11 +131,11 @@ Krishna mengumumkan matlamat tidak termusnahkan yang diisytiharkan oleh para pen
 
 ### Makna
 
-Dengan menahan semua pintu gerbang, menahan fikiran di dalam hati dan menempatkan nafas hidup seseorang di kepala, dia kekal teguh dalam penumpuan yoga.
+Dengan menahan semua pintu gerbang, menahan fikiran di dalam jantung dan menempatkan nafas hidup seseorang di kepala, dia kekal teguh dalam penumpuan yoga.
 
 ### Huraian
 
-Pengamal menutup pintu-pintu deria, membataskan fikiran di dalam hati dan menempatkan nafas hayat di kepala. Tindakan-tindakan ini memantapkan penumpuan yoga pada saat pemergian. Lokasi pada tubuh itu adalah sebahagian daripada amalan yang dihuraikan: hati menahan fikiran, manakala kepala menahan *prāṇa*. Ayat ini bersambung dengan pengucapan Om dan ingatan kepada Krishna dalam ayat berikutnya.
+Pengamal menutup pintu-pintu deria, membataskan fikiran di dalam jantung dan menempatkan nafas hayat di kepala. Tindakan-tindakan ini memantapkan penumpuan yoga pada saat pemergian. Lokasi pada tubuh itu adalah sebahagian daripada amalan yang dihuraikan: jantung menahan fikiran, manakala kepala menahan *prāṇa*. Ayat ini bersambung dengan pengucapan Om dan ingatan kepada Krishna dalam ayat berikutnya.
 
 ## 8.13
 
@@ -161,11 +161,11 @@ Penekanan beralih daripada penumpuan yang berat pada saat pemergian kepada keter
 
 ### Makna
 
-Setelah mencapaiku, jiwa-jiwa agung yang telah meraih kesempurnaan tertinggi tidak mengalami kelahiran semula, tempat tinggal penderitaan yang fana ini.
+Setelah mencapaiku, jiwa-jiwa agung yang telah meraih kesempurnaan tertinggi tidak mengalami kelahiran semula, tempat tinggal yang fana dan penuh penderitaan ini.
 
 ### Huraian
 
-Mereka yang mencapai Krishna tidak kembali kepada kelahiran. Kelahiran semula dihuraikan sebagai tempat tinggal penderitaan yang fana, dan pembebasan daripadanya ialah kesempurnaan tertinggi yang dicapai oleh jiwa-jiwa agung ini. Perbezaannya adalah antara kelahiran berterusan dengan kejayaan mencapai Krishna. Ayat berikutnya memperluaskannya ke semua alam kosmik, termasuk alam tertinggi Brahma.
+Mereka yang mencapai Krishna tidak kembali kepada kelahiran. Kelahiran semula dihuraikan sebagai tempat tinggal yang fana dan penuh penderitaan, dan pembebasan daripadanya ialah kesempurnaan tertinggi yang dicapai oleh jiwa-jiwa agung ini. Perbezaannya adalah antara kelahiran berterusan dengan kejayaan mencapai Krishna. Ayat berikutnya memperluaskannya ke semua alam kosmik, termasuk alam tertinggi Brahma.
 
 ## 8.16
 
@@ -231,11 +231,11 @@ Istilah-istilah terdahulu dihimpunkan di sekitar matlamat tersebut. Tidak terzah
 
 ### Makna
 
-Pribadi tertinggi itu dicapai melalui bakti yang tidak berbelah bahagi, Partha: dialah yang di dalamnya makhluk berdiam dan olehnya segala ini diliputi.
+Peribadi tertinggi itu dicapai melalui bakti yang tidak berbelah bahagi, Partha: dialah yang di dalamnya makhluk berdiam dan olehnya segala ini diliputi.
 
 ### Huraian
 
-Huraian ini menggabungkan kehadiran yang meliputi segala-galanya dengan pendekatan yang secara jelas bersifat bakti. Makhluk berada di dalam Pribadi tertinggi, dan dunia diliputi oleh Pribadi itu. *Ananyā bhakti* membekalkan orientasi yang sepadan bagi pencari: bakti tanpa matlamat tertinggi yang berasingan. Ayat ini menghubungkan huraian metafizik tentang yang tidak termusnahkan dengan amalan dedikasi, supaya matlamat dan cara mendekatinya kekal sebagai sebahagian daripada satu hujah.
+Huraian ini menggabungkan kehadiran yang meliputi segala-galanya dengan pendekatan yang secara jelas bersifat bakti. Makhluk berada di dalam Peribadi tertinggi, dan dunia diliputi oleh Peribadi itu. *Ananyā bhakti* membekalkan orientasi yang sepadan bagi pencari: bakti tanpa matlamat tertinggi yang berasingan. Ayat ini menghubungkan huraian metafizik tentang yang tidak termusnahkan dengan amalan dedikasi, supaya matlamat dan cara mendekatinya kekal sebagai sebahagian daripada satu hujah.
 
 ## 8.23
 
@@ -301,6 +301,6 @@ Bab ini menutup dengan meletakkan matlamatnya melampaui ganjaran khusus daripada
 
 1. **Bhagavad Gita, Bab 8, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijananya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, bersama pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada sumber asal tidak diimport. [Sumber Sanskrit yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
 
 3. **Ulasan Sanskrit asal tentang 8.17.** Shridhara menjelaskan secara eksplisit istilah *yuga* di sini sebagai satu kitaran lengkap empat zaman (*caturyuga*). [Ayat 8.17 dan ulasan](https://www.bhagavadgita.eu/en/?p=3806).

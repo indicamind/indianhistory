@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 4: pengetahuan yang mengubah tindakan'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi kesemua 42 ayat tentang
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 42 ayat tentang
   penjelmaan ilahi, persembahan dan pengetahuan yang membebaskan.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
@@ -15,7 +15,7 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna menghuraikan pewarisan yoga sejak zaman purba dan penjelmaannya sendiri yang berulang kali untuk melindungi orang baik, membinasakan pelaku kejahatan serta menegakkan dharma. Dia menjelaskan tindakan dan ketidaktindakan, beberapa bentuk korban, serta pengetahuan yang membakar habis karma. Arjuna diperintahkan untuk memperoleh pengetahuan daripada mereka yang telah melihat kebenaran dan memotong keraguannya.
 
-Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dinamakan dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dinamakan dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 4.1
 
@@ -65,13 +65,13 @@ Tuhan berkata: Banyak kelahiranku dan kelahiranmu telah berlalu, Arjuna. Aku men
 
 ### Huraian
 
-Krishna menjawab dalam kerangka huraian bab ini tentang kelahiran yang berulang, sambil mengenal pasti ketakseimbangan dalam pengetahuan. Kedua-dua penutur dan pendengar mempunyai sejarah yang melangkaui kehidupan kini, tetapi Krishna mengingati sejarah itu sepenuhnya. Jawapan ini mula membezakan penjelmaan ilahi daripada kewujudan berjasad yang biasa. Ayat berikutnya menjelaskan bagaimana Krishna dapat berbicara tentang kelahiran sambil turut mendakwa dirinya tidak dilahirkan dan kekal.
+Krishna menjawab dalam kerangka huraian bab ini tentang kelahiran yang berulang, sambil mengenal pasti ketakseimbangan dalam pengetahuan. Kedua-dua penutur dan pendengar mempunyai sejarah yang melangkaui kehidupan kini, tetapi Krishna mengingati sejarah itu sepenuhnya. Jawapan ini mula membezakan penjelmaan ilahi daripada kewujudan berjasad yang biasa. Ayat berikutnya menjelaskan bagaimana Krishna dapat berbicara tentang kelahiran sambil turut mendakwa dirinya tidak dilahirkan dan tidak dapat binasa.
 
 ## 4.6
 
 ### Makna
 
-Walaupun tidak dilahirkan, bersifat kekal dan Tuhan segala makhluk, aku menjelma melalui dayaku sendiri, dengan menguasai sifat asalku sendiri.
+Walaupun tidak dilahirkan, mempunyai kewujudan yang tidak dapat binasa dan merupakan Tuhan segala makhluk, aku menjelma melalui dayaku sendiri, dengan menguasai sifat asalku sendiri.
 
 ### Huraian
 
@@ -175,7 +175,7 @@ Malah orang yang berdaya tilik pun keliru tentang apakah itu tindakan dan apakah
 
 ### Huraian
 
-Krishna mengakui bahawa pemerhatian zahir sahaja tidak menyelesaikan persoalan ini. Gerak jasad, penahanan diri dan keterikatan batin boleh bergabung dalam pelbagai cara. Hal ini menjadikan sifat etika dan rohani sesuatu perbuatan lebih sukar dinilai daripada apa yang kelihatan pada zahirnya. Penjelasan yang dijanjikan menyentuh kefahaman yang melaluinya tindakan berhenti mengikat, bukannya sekadar senarai kegiatan untuk dilakukan atau dielakkan.
+Krishna mengakui bahawa pemerhatian zahir sahaja tidak menyelesaikan persoalan ini. Gerak jasad, menahan diri daripada bertindak dan keterikatan batin boleh bergabung dalam pelbagai cara. Hal ini menjadikan sifat etika dan rohani sesuatu perbuatan lebih sukar dinilai daripada apa yang kelihatan pada zahirnya. Penjelasan yang dijanjikan menyentuh kefahaman yang melaluinya tindakan berhenti mengikat, bukannya sekadar senarai kegiatan untuk dilakukan atau dielakkan.
 
 ## 4.17
 
@@ -225,7 +225,7 @@ Bebas daripada pengharapan, dengan fikiran dan diri yang terkawal serta segala r
 
 ### Huraian
 
-Orang itu telah melepaskan pengharapan dan pemilikan serta meletakkan fikiran dan diri di bawah kawalan. Kegiatan berterusan hanya untuk pemeliharaan jasad. Krishna mengisytiharkan bahawa orang ini tidak menanggung dosa melalui tindakan sedemikian, meneruskan huraian tentang tindakan yang tidak mengikat.
+Orang itu telah melepaskan pengharapan dan harta milik serta meletakkan fikiran dan diri di bawah kawalan. Kegiatan berterusan hanya untuk pemeliharaan jasad. Krishna mengisytiharkan bahawa orang ini tidak menanggung dosa melalui tindakan sedemikian, meneruskan huraian tentang tindakan yang tidak mengikat.
 
 ## 4.22
 
@@ -321,7 +321,7 @@ Sebahagian mengawal makanan mereka dan mempersembahkan nafas hayat ke dalam nafa
 
 ### Makna
 
-Mereka yang menikmati nektar yang berbaki daripada korban mencapai Brahman yang abadi. Bagi orang yang tidak mempersembahkan korban, dunia ini pun tidak dipenuhi; apatah lagi dunia lain, wahai yang terbaik antara kaum Kuru?
+Mereka yang menikmati nektar yang berbaki daripada korban mencapai Brahman yang abadi. Bagi orang yang tidak mempersembahkan korban, dunia ini pun tidak tercapai; apatah lagi dunia lain, wahai yang terbaik antara kaum Kuru?
 
 ### Huraian
 
@@ -441,6 +441,6 @@ Krishna memerintahkan Arjuna supaya memotong keraguan yang lahir daripada kejahi
 
 1. **Bhagavad Gita, Bab 4, sumber Sanskrit.** Aksara Devanagari yang dipaparkan dan transliterasi IAST yang dijana mengikut transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, berserta pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan moden dan ulasan daripada sumber asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IV.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IV.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
 
 3. **Shankara dan Ramanuja, ulasan Sanskrit tentang Bhagavad Gita 4.6.** Huraian mereka membezakan penjelmaan ilahi daripada kelahiran biasa yang dikondisikan oleh karma sambil berbeza pendapat mengenai sifatnya yang tepat. Perbandingan dalam 4.6 adalah berdasarkan ulasan Sanskrit mereka, bukannya penghasilan semula ulasan moden. [Ulasan tradisional](https://www.bhagavadgita.eu/en/?p=3033).

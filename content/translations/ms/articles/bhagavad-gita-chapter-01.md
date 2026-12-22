@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 1: ketika sang pahlawan berhenti'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi setiap ayat dalam bab pembukaan Gita.
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat dalam bab pembukaan Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 1
 tags:
@@ -14,7 +14,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Dhritarashtra bertanya kepada Sanjaya tentang apa yang berlaku apabila kedua-dua angkatan tentera berhimpun di Kurukshetra. Sanjaya menggambarkan pemimpin, susunan tempur dan trompet kulit kerang mereka. Arjuna meminta Krishna menempatkan keretanya di antara kedua-dua angkatan, melihat saudara-mara serta gurunya, lalu enggan bertempur melawan mereka. Ucapannya menyebut dosa membunuh ahli keluarga serta akibatnya terhadap kewajipan keluarga, susur galur varna dan para leluhur. Bab ini berakhir dengan Arjuna meletakkan busurnya dalam kesedihan.
 
-Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 1.1
 
@@ -492,6 +492,6 @@ Sanjaya menyambung penceritaan selepas ucapan Arjuna. Arjuna duduk di dalam kere
 
 1. **Bhagavad Gita, Bab 1, teks Sanskrit.** Pembaca menggunakan transkripsi Sanskrit klasik dalam koleksi `gita/gita`, semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, yang diterbitkan di bawah Unlicense. Sumber tempatan merekodkan pembetulan kesilapan transkripsi serta susunan Unicode. Transliterasi Rumi dijana terus daripada aksara Devanagari yang dipaparkan, bukannya disalin daripada edisi lain. Terjemahan moden, makna perkataan dan ulasan dalam koleksi asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [lesen sumber](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab I.** Terjemahan domain awam yang dirujuk untuk perbandingan dengan naratif serta kosa kata bab ini. Makna dan huraian di atas ditulis baharu; bukan penghasilan semula ungkapan Telang. [Bab I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab I.** Terjemahan domain awam yang dirujuk untuk perbandingan dengan naratif serta kosa kata bab ini. Makna dan huraian di atas menterjemahkan penulisan baharu dalam bahasa Inggeris; bukan penghasilan semula ungkapan Telang. [Bab I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
 
 3. **Shridhara dan Baladeva, ulasan Sanskrit tentang Bhagavad Gita 1.10, yang diterbitkan semula bersama analisis tatabahasa oleh projek penyelidikan Bhagavadgita.** Bacaan mereka berbeza tentang sama ada *aparyāptam* menggambarkan ketidakcukupan atau keluasan yang tidak terbatas. Perbezaan ini dikenal pasti dalam huraian ayat 1.10; analisis moden projek tersebut hanya dirujuk bagi perbandingan itu. [Teks, tatabahasa dan ulasan tradisional](https://www.bhagavadgita.eu/en/?p=310).

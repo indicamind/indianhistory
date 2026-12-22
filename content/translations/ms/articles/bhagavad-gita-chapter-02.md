@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Bab 2: memahami diri dan belajar bertindak'
-excerpt: 'Makna asli dan huraian terperinci mengikut konteks bagi kesemua 72 ayat dalam bab kedua Gita.'
+excerpt: 'Terjemahan bahasa Melayu bagi makna dan huraian terperinci mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 72 ayat dalam bab kedua Gita.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Krishna menegur keengganan Arjuna untuk bertempur dan mengajar bahawa diri itu kekal sedangkan jasad binasa. Kemudian baginda menyeru kewajipan Arjuna sebagai seorang kshatriya dan menyuruhnya bertempur tanpa keterikatan pada untung, rugi, kemenangan atau kekalahan. Bab ini menjelaskan tindakan tanpa keinginan terhadap hasilnya dan berakhir dengan ciri-ciri orang yang kebijaksanaannya teguh.
 
-Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]
 
 ## 2.1
 
@@ -359,11 +359,11 @@ Krishna memberi amaran bahawa orang akan lama memperkatakan kehinaan Arjuna. Bag
 
 ### Makna
 
-Para pahlawan kereta agung akan menyangka engkau berundur daripada pertempuran kerana takut. Mereka yang dahulu sangat menghormatimu akan mula memandang rendah terhadapmu.
+Para pahlawan kereta perang yang agung akan menyangka engkau berundur daripada pertempuran kerana takut. Mereka yang dahulu sangat menghormatimu akan mula memandang rendah terhadapmu.
 
 ### Huraian
 
-Para pahlawan kereta agung akan mentafsir pengunduran Arjuna sebagai ketakutan. Mereka yang dahulu menghormatinya akan berhenti berbuat demikian. Krishna membezakan sebab Arjuna enggan bertempur daripada penilaian yang akan dibuat oleh pahlawan lain terhadap keengganan itu.
+Para pahlawan kereta perang yang agung akan mentafsir pengunduran Arjuna sebagai ketakutan. Mereka yang dahulu menghormatinya akan berhenti berbuat demikian. Krishna membezakan sebab Arjuna enggan bertempur daripada penilaian yang akan dibuat oleh pahlawan lain terhadap keengganan itu.
 
 ## 2.36
 
@@ -639,7 +639,7 @@ Krishna menjejaki urutan yang bermula dengan perhatian berulang. Terus memikirka
 
 ### Makna
 
-Daripada marah datang kebingungan; daripada kebingungan, kekacauan ingatan; daripada ingatan yang kacau, kemusnahan kefahaman. Apabila kefahaman musnah, orang itu kehilangan arah.
+Daripada marah datang kebingungan; daripada kebingungan, kekacauan ingatan; daripada ingatan yang kacau, kemusnahan kefahaman. Apabila kefahaman musnah, orang itu binasa.
 
 ### Huraian
 
@@ -739,6 +739,6 @@ Krishna menyebut ini keadaan yang berlandaskan Brahman. Setelah mencapainya, ses
 
 1. **Bhagavad Gita, Bab 2, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijana daripadanya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada koleksi asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab II.** Terjemahan domain awam untuk perbandingan urutan dan istilah bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukan penghasilan semula terjemahan Telang. [Bab II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab II.** Terjemahan domain awam untuk perbandingan urutan dan istilah bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukan penghasilan semula terjemahan Telang. [Bab II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 
 3. **Shankara dan Ramanuja tentang Bhagavad Gita 2.12, ulasan asal dalam bahasa Sanskrit.** Bacaan mereka yang berbeza terhadap bentuk jamak ayat dikenal pasti dalam huraian 2.12. Projek penyelidikan itu turut menyediakan maklumat tatabahasa yang dirujuk hanya untuk menyemak bentuk Sanskrit tertentu. [Ulasan Sanskrit tentang 2.12](https://www.bhagavadgita.eu/en/?p=702).

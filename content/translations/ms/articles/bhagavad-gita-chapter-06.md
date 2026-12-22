@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 6: melatih fikiran'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi kesemua 47 ayat tentang meditasi, keteguhan, pandangan yang saksama dan bakti.
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 47 ayat tentang meditasi, keteguhan, pandangan yang saksama dan bakti.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -14,17 +14,17 @@ sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 
 Krishna menghuraikan pelepasan ikatan dan yoga, pengawalan diri, persiapan untuk meditasi, postur duduk, kesederhanaan, serta penumpuan fikiran yang berulang pada diri. Arjuna bertanya bagaimana fikiran yang gelisah dapat dikawal dan apa yang berlaku kepada seorang pengamal yang yoganya masih belum sempurna. Krishna menjawab melalui latihan berulang, ketidakterikatan dan kelahiran semula dalam rumah tangga yang baik, lalu mengakhiri dengan menyebut yogin yang beriman dan berbakti kepadanya sebagai yang paling menyatu secara penuh.
 
-Setiap **Makna** menyampaikan terjemahan bahasa Melayu bagi teks Sanskrit. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–4]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–4]
 
 ## 6.1
 
 ### Makna
 
-Tuhan berkata: Seseorang yang melaksanakan tindakan yang wajar dilakukan tanpa bergantung pada hasilnya ialah seorang yang melepaskan keterikatan dan seorang yogin; sekadar meninggalkan api suci atau menghentikan kegiatan tidak menjadikan seseorang demikian.
+Tuhan berkata: Seseorang yang melaksanakan tindakan yang wajar dilakukan tanpa bergantung pada hasilnya ialah seorang pengamal pelepasan dan seorang yogin; sekadar meninggalkan api suci atau menghentikan kegiatan tidak menjadikan seseorang demikian.
 
 ### Huraian
 
-Api suci merujuk kepada tanggungjawab ritual yang berkait dengan kehidupan seorang ketua rumah tangga. Meninggalkannya boleh menandakan perubahan luaran dalam kedudukan keagamaan, tetapi Krishna menjadikan kebebasan daripada kebergantungan pada hasil tindakan sebagai teras perbandingan ini. Ayat ini membawa huraian Bab 5 tentang pelepasan batin ke dalam perbincangan mengenai meditasi. Sifat amalan itu ditentukan oleh apa yang dilepaskan seseorang dari segi keinginan dan keterikatan diri.
+Api suci merujuk kepada tanggungjawab ritual yang berkait dengan kehidupan seorang ketua rumah tangga. Meninggalkannya boleh menandakan perubahan luaran dalam kedudukan keagamaan, tetapi Krishna menjadikan kebebasan daripada kebergantungan pada hasil tindakan sebagai teras perbandingan ini. Ayat ini membawa huraian Bab 5 tentang pelepasan batin ke dalam perbincangan mengenai meditasi. Sifat amalan itu ditentukan oleh apa yang dilepaskan seseorang dari segi keinginan dan cara dia mengenal pasti dirinya.
 
 ## 6.2
 
@@ -114,7 +114,7 @@ Seorang yogin hendaklah sentiasa melatih pengawalan diri di tempat yang sunyi, b
 
 ### Huraian
 
-Yogin itu perlu berlatih secara berterusan dalam pengasingan dan kesendirian. Pengawalan fikiran dan diri, ketiadaan pengharapan serta kebebasan daripada pemilikan ditetapkan bersama kesendirian. Semua ini ialah syarat bagi meditasi yang diperincikan dalam ayat-ayat berikutnya.
+Yogin itu perlu berlatih secara berterusan dalam pengasingan dan kesendirian. Pengawalan fikiran dan diri, ketiadaan pengharapan serta kebebasan daripada harta milik ditetapkan bersama kesendirian. Semua ini ialah syarat bagi meditasi yang diperincikan dalam ayat-ayat berikutnya.
 
 ## 6.11
 
@@ -214,13 +214,13 @@ Dalam keadaan itu fikiran menjadi tenang, terkawal melalui amalan yoga; di situ,
 
 ### Huraian
 
-Fikiran menjadi diam melalui penahanan yogis. Pengamal melihat diri melalui diri dan berpuas hati dalam diri. Klausa-klausa ini menggambarkan keadaan meditasi yang diteruskan hingga 6.23, apabila Krishna menamakan pemisahannya daripada penderitaan sebagai yoga.
+Fikiran menjadi diam melalui pengawalan dalam yoga. Pengamal melihat diri melalui diri dan berpuas hati dalam diri. Klausa-klausa ini menggambarkan keadaan meditasi yang diteruskan hingga 6.23, apabila Krishna menamakan pemisahannya daripada penderitaan sebagai yoga.
 
 ## 6.21
 
 ### Makna
 
-Di situ seseorang mengenal kebahagiaan tertinggi, yang dicapai oleh pemahaman dan melampaui deria; mantap di dalamnya, dia tidak menyimpang daripada kebenaran.
+Di situ seseorang mengenal kebahagiaan tertinggi, yang ditanggapi melalui pemahaman dan melampaui deria; mantap di dalamnya, dia tidak menyimpang daripada kebenaran.
 
 ### Huraian
 
@@ -304,7 +304,7 @@ Diri yang menyatu dengan yoga, memandang ke mana-mana dengan pandangan yang saks
 
 ### Huraian
 
-Skop penglihatan perenungan kini menjadi sejagat. Tafsiran tradisional berbeza tentang metafiziknya: Shankara membaca petikan ini melalui kesatuan hakiki antara diri dan Brahman, manakala Ramanuja menekankan persamaan hakiki antara diri-diri di luar perbezaan jasmaninya. Gerakan langsungnya menuju kepada pandangan yang saksama merentasi semua makhluk, memperluas kesaksamaan yang dihuraikan dalam Bab 5. [3]
+Skop penglihatan perenungan kini menjadi sejagat. Tafsiran tradisional berbeza tentang metafiziknya: Shankara membaca petikan ini dengan memahami diri dan Brahman sebagai satu dan sama, manakala Ramanuja menekankan persamaan hakiki antara diri-diri di luar perbezaan jasmaninya. Gerakan langsungnya menuju kepada pandangan yang saksama merentasi semua makhluk, memperluas kesaksamaan yang dihuraikan dalam Bab 5. [3]
 
 ## 6.30
 
@@ -490,8 +490,8 @@ Bab ini berakhir dengan memberikan huraian tertingginya suatu pusat bakti. Penye
 
 1. **Bhagavad Gita, Bab 6, sumber Sanskrit.** Aksara Devanagari yang dipaparkan dan IAST yang dijana daripadanya mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, bersama pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan huluan moden tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VI.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VI.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
-3. **Shankara dan Ramanuja, ulasan Sanskrit tentang Bhagavad Gita 6.29.** Perbandingan ini menyentuh bacaan bukan dua tentang diri dan Brahman serta bacaan yang berpusat pada kesamaan hakiki antara diri-diri melangkaui perbezaan jasmani. [Ulasan tradisional tentang 6.29](https://www.bhagavadgita.eu/en/?p=3487).
+3. **Shankara dan Ramanuja, ulasan Sanskrit tentang Bhagavad Gita 6.29.** Perbandingan ini menyentuh bacaan yang melihat diri dan Brahman sebagai satu dan sama serta bacaan yang berpusat pada kesamaan hakiki antara diri-diri melangkaui perbezaan jasmani. [Ulasan tradisional tentang 6.29](https://www.bhagavadgita.eu/en/?p=3487).
 
 4. **Ulasan Sanskrit tradisional tentang Bhagavad Gita 6.46.** Shankara, Ramanuja dan para pentafsir lain menjelaskan bentuk-bentuk pengetahuan, tapa dan tindakan yang dibandingkan dengan yoga dalam ayat ini. [Ulasan tentang 6.46](https://www.bhagavadgita.eu/en/?p=3522).

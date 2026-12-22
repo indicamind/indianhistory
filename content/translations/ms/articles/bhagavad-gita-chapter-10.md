@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 10: mengenali keagungan ilahi di dunia'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi kesemua 42 ayat tentang
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 42 ayat tentang
   manifestasi ilahi dan amalan pengenalan.
 scriptureChapterFor: bhagavad-gita
 chapter: 10
@@ -15,7 +15,7 @@ sourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a
 
 Krishna menghuraikan kebesarannya dan kefahaman yang diberikannya kepada para pemujanya. Arjuna bertanya tentang rupa dan manifestasi manakah yang harus direnungkannya. Krishna menamakan contoh-contoh dalam kalangan dewa, resi, haiwan, pemerintah, fenomena alam, kata-kata dan sifat manusia, termasuk pemerintahan beraja, hukuman dan perjudian. Dia mengakhirinya dengan menyatakan bahawa dia menopang seluruh dunia dengan hanya satu bahagian daripada dirinya.
 
-Setiap **Makna** menyampaikan terjemahan bahasa Melayu daripada teks Sanskrit. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dinamakan dibezakan apabila terdapat perbezaan pandangan. [1–3]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dinamakan dibezakan apabila terdapat perbezaan pandangan. [1–3]
 
 ## 10.1
 
@@ -45,7 +45,7 @@ Sesiapa dalam kalangan manusia fana yang mengenaliku sebagai yang tidak dilahirk
 
 ### Huraian
 
-Orang yang mengenali Krishna sebagai tidak dilahirkan, tidak berpermulaan dan Tuhan agung segala dunia dibebaskan daripada khayalan dan segala perbuatan salah. Ketiga-tiga sifat itu membezakannya daripada para dewa dan resi yang asalnya didakwa berpunca daripadanya. Oleh itu, mengenalinya dalam kebenaran mempunyai hasil yang dinyatakan bagi manusia fana: pembebasan daripada dosa-dosa yang mengikat mereka.
+Orang yang mengenali Krishna sebagai tidak dilahirkan, tidak berpermulaan dan Tuhan agung segala dunia dibebaskan daripada khayalan dan segala perbuatan salah. Ketiga-tiga sifat itu membezakannya daripada para dewa dan resi yang asalnya didakwa berpunca daripadanya. Oleh itu, benar-benar mengenalinya mempunyai hasil yang dinyatakan bagi manusia fana: pembebasan daripada dosa-dosa yang mengikat mereka.
 
 ## 10.4
 
@@ -101,7 +101,7 @@ Hubungan antara pengetahuan dan pemujaan dinyatakan secara langsung. Orang-orang
 
 ### Makna
 
-Dengan fikiran yang tertumpu kepadaku dan nyawa yang dibaktikan kepadaku, saling menerangi dan sentiasa berbicara tentangku, mereka menemui kepuasan dan sukacita.
+Dengan fikiran yang tertumpu kepadaku dan kehidupan yang dibaktikan kepadaku, saling menerangi dan sentiasa berbicara tentangku, mereka menemui kepuasan dan sukacita.
 
 ### Huraian
 
@@ -131,7 +131,7 @@ Imej pelita menjadikan pengetahuan sebagai kehadiran yang menerangi dalam kehidu
 
 ### Makna
 
-Arjuna berkata: Engkaulah Brahman yang tertinggi, tempat tinggal yang tertinggi, penyuci yang tertinggi, Pribadi ilahi yang kekal, dewa purba, tidak dilahirkan dan meliputi segalanya—
+Arjuna berkata: Engkaulah Brahman yang tertinggi, tempat tinggal yang tertinggi, penyuci yang tertinggi, Peribadi ilahi yang kekal, dewa purba, tidak dilahirkan dan meliputi segalanya—
 
 ### Huraian
 
@@ -161,7 +161,7 @@ Pengakuan ini menggemakan pernyataan Krishna terdahulu tentang batasan pengetahu
 
 ### Makna
 
-Engkau sendiri mengenali dirimu melalui dirimu sendiri, Pribadi tertinggi, sumber segala makhluk, Tuhan segala makhluk, Dewa segala dewa dan Tuhan dunia.
+Hanya engkau yang mengenali dirimu melalui dirimu sendiri, Peribadi tertinggi, sumber segala makhluk, Tuhan segala makhluk, Dewa segala dewa dan Tuhan dunia.
 
 ### Huraian
 
@@ -171,7 +171,7 @@ Panggilan yang berulang ini menggambarkan Krishna melalui hubungan yang telah di
 
 ### Makna
 
-Engkau harus menghuraikan sepenuhnya manifestasi-manifestasi ilahimu, yang dengannya engkau meliputi dan kekal berada di seluruh dunia ini.
+Engkau harus menghuraikan sepenuhnya manifestasi-manifestasi ilahimu, yang dengannya engkau meliputi dunia-dunia ini dan kekal berada di seluruhnya.
 
 ### Huraian
 
@@ -185,7 +185,7 @@ Bagaimanakah aku dapat mengenalimu, wahai yogin, dengan sentiasa merenungkanmu? 
 
 ### Huraian
 
-Arjuna bertanya bagaimana untuk mengenali Krishna melalui perenungan berterusan dan manifestasi khusus manakah yang harus menjadi objeknya. Dia mahu Krishna menamakan rupa-rupa yang di dalamnya dia harus diingati. Soalan ini membawa kepada senarai para dewa, resi, makhluk, kuasa dan fenomena alam, yang masing-masing dikenal pasti sebagai manifestasi ilahi dalam golongannya.
+Arjuna bertanya bagaimana untuk mengenali Krishna melalui perenungan berterusan dan manifestasi khusus manakah yang harus menjadi objeknya. Dia mahu Krishna menamakan rupa-rupa yang di dalamnya Krishna harus diingati. Soalan ini membawa kepada senarai para dewa, resi, makhluk, kuasa dan fenomena alam, yang masing-masing dikenal pasti sebagai manifestasi ilahi dalam golongannya.
 
 ## 10.18
 
@@ -221,11 +221,11 @@ Manifestasi pertama bersifat dalaman dan sejagat. Krishna dikenal pasti dengan d
 
 ### Makna
 
-Dalam kalangan para Aditya aku ialah Vishnu; dalam kalangan cahaya, matahari yang bersinar terang. Dalam kalangan para Marut aku ialah Marichi, dan dalam kalangan gugusan bintang atau bintang-bintang, akulah bulan.
+Dalam kalangan para Aditya aku ialah Vishnu; dalam kalangan cahaya, matahari yang bersinar terang. Dalam kalangan para Marut aku ialah Marichi, dan dalam kalangan gugusan bintang di laluan bulan atau bintang-bintang, akulah bulan.
 
 ### Huraian
 
-Dalam kalangan para Aditya Krishna menamakan Vishnu, dalam kalangan cahaya matahari yang bersinar terang, dalam kalangan para Marut Marichi, dan dalam kalangan nakṣatra bulan. Nakṣatra merujuk kepada bintang-bintang atau gugusan edar bulan. Setiap kumpulan menerima satu pengenalan bernama dengan Krishna. Ayat ini memulakan senarai terperinci selepas pengisytiharan sejagatnya bahawa dia ialah diri dalam setiap makhluk serta permulaan, pertengahan dan pengakhiran mereka.
+Dalam kalangan para Aditya Krishna menamakan Vishnu, dalam kalangan cahaya matahari yang bersinar terang, dalam kalangan para Marut Marichi, dan dalam kalangan nakṣatra bulan. Nakṣatra merujuk kepada bintang-bintang atau gugusan bintang di laluan bulan. Setiap kumpulan menerima satu pengenalan bernama dengan Krishna. Ayat ini memulakan senarai terperinci selepas pengisytiharan sejagatnya bahawa dia ialah diri dalam setiap makhluk serta permulaan, pertengahan dan pengakhiran mereka.
 
 ## 10.22
 
@@ -261,11 +261,11 @@ Brihaspati dinamakan sebagai pendeta rumah tangga yang terkemuka, Skanda dalam k
 
 ### Makna
 
-Dalam kalangan resi agung aku ialah Bhrigu; dalam kalangan pengucapan, suku kata tunggal Om. Dalam kalangan korban aku ialah korban pengucapan doa; dalam kalangan benda yang tidak bergerak, Himalaya.
+Dalam kalangan resi agung aku ialah Bhrigu; dalam kalangan pengucapan, suku kata tunggal Om. Dalam kalangan korban aku ialah korban pelafazan berulang; dalam kalangan benda yang tidak bergerak, Himalaya.
 
 ### Huraian
 
-Rangkaian ini menghubungkan seorang resi, bunyi suci yang tertumpu, tindakan bakti yang diulang dan banjaran gunung. Japa-yajña meletakkan pengucapan doa dalam bahasa korban, menghubungkan amalan yang mudah dicapai dengan kerangka ritual yang lebih besar. Om memadatkan pengucapan suci ke dalam satu suku kata, manakala Himalaya menyatakan keagungan yang berkekalan melalui tempat. Contoh-contoh ini memberikan perenungan sokongan yang boleh diulang secara dalaman dan dikenali secara luaran.
+Rangkaian ini menghubungkan seorang resi, bunyi suci yang tertumpu, tindakan bakti yang diulang dan banjaran gunung. Japa-yajña meletakkan pelafazan berulang dalam bahasa korban, menghubungkan amalan yang mudah dicapai dengan kerangka ritual yang lebih besar. Om memadatkan pengucapan suci ke dalam satu suku kata, manakala Himalaya menyatakan keagungan yang berkekalan melalui tempat. Contoh-contoh ini memberikan perenungan sokongan yang boleh diulang secara dalaman dan dikenali secara luaran.
 
 ## 10.26
 
@@ -441,6 +441,6 @@ Kesimpulan menghimpunkan senarai itu ke dalam satu pernyataan yang menyeluruh. K
 
 1. **Bhagavad Gita, Bab 10, sumber Sanskrit.** Devanagari yang dipaparkan dan IAST yang dijana mengikuti transkripsi Sanskrit klasik dalam koleksi `gita/gita`, ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan moden dan ulasan dari sumber asal tidak diimport. [Sumber Sanskrit pada semakan yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab X.** Perbandingan domain awam untuk urutan dan istilah bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab X.** Perbandingan domain awam untuk urutan dan istilah bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Ulasan Sanskrit tradisional tentang Bhagavad Gita 10.6.** Shankara dan Vishvanatha menggambarkan pengelompokan yang berbeza bagi “keempat-empat yang purba” dan para Manu. Bacaan klasik mereka dicatat dalam huraian; prosa bahasa Melayu ini ialah terjemahan daripada penulisan asli. [Ulasan Sanskrit asli](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Ulasan Sanskrit tradisional tentang Bhagavad Gita 10.6.** Shankara dan Vishvanatha menggambarkan pengelompokan yang berbeza bagi “keempat-empat yang purba” dan para Manu. Bacaan klasik mereka dicatat dalam huraian; prosa bahasa Melayu ini ialah terjemahan daripada penulisan asli bahasa Inggeris. [Ulasan Sanskrit asli](https://www.bhagavadgita.eu/en/?p=4284).

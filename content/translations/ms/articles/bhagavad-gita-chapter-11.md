@@ -16,7 +16,7 @@ sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 
 Arjuna memohon untuk melihat rupa semesta Krishna dan menerima mata ilahi yang diperlukan untuk menyaksikannya. Dia melihat para dewa, alam-alam, dan para pahlawan memasuki mulut-mulutnya yang melahap. Krishna mengisytiharkan dirinya sebagai Masa, pemusnah dunia, lalu menyuruh Arjuna bangkit dan membunuh para pahlawan yang telah pun dibunuh oleh-Nya. Arjuna memuji Krishna, memohon ampun, dan meminta rupa yang lebih lembut. Bab ini berakhir dengan tuntutan pengabdian yang tidak berbelah bahagi.
 
-Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah, dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah, dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
 
 ## 11.1
 
@@ -132,7 +132,7 @@ Kalungan bunga, pakaian, dan keharuman meluaskan penggambaran melampaui anatomi 
 
 ### Makna
 
-Sekiranya cahaya seribu matahari terbit bersama-sama di langit, barangkali ia menyerupai seri kemuliaan makhluk agung itu.
+Sekiranya cahaya seribu matahari terbit bersama-sama di langit, barangkali ia menyerupai seri kemuliaan entiti agung itu.
 
 ### Huraian
 
@@ -182,21 +182,21 @@ Bahasa tentang banyaknya anggota tubuh bertemu dengan kegagalan untuk menentukan
 
 ### Makna
 
-Aku melihat-Mu bermahkota, memegang cota dan cakra, suatu himpunan cahaya yang bersinar di mana-mana, sukar dipandang, menyala di sekeliling bagaikan api dan matahari, tidak terukur.
+Aku melihat-Mu bermahkota, memegang gada dan cakra, suatu himpunan cahaya yang bersinar di mana-mana, sukar dipandang, menyala di sekeliling bagaikan api dan matahari, tidak terukur.
 
 ### Huraian
 
-Arjuna melihat mahkota, cota, dan cakra di dalam rupa yang tidak terukur itu. Cahayanya bersinar di setiap sisi, seperti terangnya api dan matahari, menjadikannya sukar ditatap. Sifat-sifat ilahi yang biasa dikenali digabungkan dengan kilauan yang melampaui daya tahan. Pernyataan ini meneruskan laporannya tentang rupa yang permulaan, pertengahan, dan pengakhirannya tidak dapat dia temukan.
+Arjuna melihat mahkota, gada, dan cakra di dalam rupa yang tidak terukur itu. Cahayanya bersinar di setiap sisi, seperti terangnya api dan matahari, menjadikannya sukar ditatap. Sifat-sifat ilahi yang biasa dikenali digabungkan dengan kilauan yang melampaui daya tahan. Pernyataan ini meneruskan laporannya tentang rupa yang permulaan, pertengahan, dan pengakhirannya tidak dapat dia temukan.
 
 ## 11.18
 
 ### Makna
 
-Engkaulah yang tidak binasa, hakikat tertinggi yang mesti diketahui. Engkaulah tempat perhentian tertinggi bagi alam semesta ini. Engkaulah penjaga yang tidak pernah gagal bagi dharma yang kekal. Aku memahami-Mu sebagai Peribadi yang kekal.
+Engkaulah yang tidak binasa, hakikat tertinggi yang mesti diketahui. Engkaulah tempat berehat tertinggi bagi alam semesta ini. Engkaulah penjaga yang tidak pernah gagal bagi dharma yang kekal. Aku memahami-Mu sebagai Peribadi yang kekal.
 
 ### Huraian
 
-Arjuna mengenal pasti Krishna sebagai yang tidak binasa, hakikat tertinggi yang mesti diketahui, dan tempat perhentian tertinggi alam semesta. Dia juga menyebut-Nya penjaga dharma yang kekal dan Peribadi yang kekal. Pengisytiharan ini mengenakan nama-nama hakikat mutlak kepada rupa di hadapannya. Arjuna menyatakan hal ini sebagai pemahamannya tentang Dia yang kini dilihatnya.
+Arjuna mengenal pasti Krishna sebagai yang tidak binasa, hakikat tertinggi yang mesti diketahui, dan tempat berehat tertinggi alam semesta. Dia juga menyebut-Nya penjaga dharma yang kekal dan Peribadi yang kekal. Pengisytiharan ini mengenakan nama-nama hakikat mutlak kepada rupa di hadapannya. Arjuna menyatakan hal ini sebagai pemahamannya tentang Dia yang kini dilihatnya.
 
 ## 11.19
 
@@ -312,7 +312,7 @@ Gegat meluru ke dalam nyalaan api yang membakar dan binasa di dalamnya. Arjuna m
 
 ### Makna
 
-Melahap seluruh dunia dengan mulut-mulut yang menyala, Engkau menjilatnya di setiap sisi. Seri-Mu yang ganas memenuhi seluruh alam semesta dengan kilauan dan menghanguskannya, wahai Vishnu.
+Melahap semua dunia dengan mulut-mulut yang menyala, Engkau menjilatnya di setiap sisi. Seri-Mu yang ganas memenuhi seluruh alam semesta dengan kilauan dan menghanguskannya, wahai Vishnu.
 
 ### Huraian
 
@@ -346,7 +346,7 @@ Oleh itu bangkitlah, raihlah kemasyhuran, kalahkan musuh-musuhmu, dan nikmatilah
 
 ### Huraian
 
-Krishna memerintahkan Arjuna supaya bangkit, meraih kemasyhuran, mengalahkan musuh-musuhnya, dan menikmati kerajaan yang makmur. Dia bersabda bahawa Dia telah pun membunuh para lawan dan Arjuna hanyalah menjadi alat-Nya. *Savyasachin* memuji kecekapan Arjuna menggunakan busur dengan kedua-dua belah tangan. Pahlawan yang mahir itu kini diperintahkan untuk menyempurnakan kemenangan yang mangsa-mangsanya oleh Krishna diisytiharkan telah pun terbunuh.
+Krishna memerintahkan Arjuna supaya bangkit, meraih kemasyhuran, mengalahkan musuh-musuhnya, dan menikmati kerajaan yang makmur. Dia bersabda bahawa Dia telah pun membunuh para lawan dan Arjuna hanyalah menjadi alat-Nya. *Savyasachin* memuji kecekapan Arjuna menggunakan busur dengan mana-mana satu daripada kedua-dua tangannya. Pahlawan yang mahir itu kini diperintahkan untuk menyempurnakan kemenangan yang mangsa-mangsanya oleh Krishna diisytiharkan telah pun terbunuh.
 
 ## 11.34
 
@@ -356,7 +356,7 @@ Tumbangkanlah Drona, Bhishma, Jayadratha, Karna, dan para wira pahlawan lain yan
 
 ### Huraian
 
-Krishna menamakan Drona, Bhishma, Jayadratha, dan Karna antara para pahlawan yang mesti ditumbangkan Arjuna. Drona ialah gurunya dan Bhishma orang tuanya yang dihormati. Krishna sekali lagi bersabda bahawa Dia telah pun membunuh mereka. Dia memerintahkan Arjuna mengatasi kegementarannya dan berperang, menjanjikan kemenangan ke atas musuh-musuhnya dalam pertempuran. Nama-nama tersebut merincikan pembunuhan yang dituntut daripadanya.
+Krishna menamakan Drona, Bhishma, Jayadratha, dan Karna antara para pahlawan yang mesti ditumbangkan Arjuna. Drona ialah gurunya dan Bhishma orang yang lebih tua dan dihormatinya. Krishna sekali lagi bersabda bahawa Dia telah pun membunuh mereka. Dia memerintahkan Arjuna mengatasi kegementarannya dan berperang, menjanjikan kemenangan ke atas musuh-musuhnya dalam pertempuran. Nama-nama tersebut merincikan pembunuhan yang dituntut daripadanya.
 
 ## 11.35
 
@@ -382,31 +382,31 @@ Arjuna berkata bahawa kegembiraan dan kebaktian dunia ialah tindak balas yang wa
 
 ### Makna
 
-Mengapa mereka tidak patut tunduk kepada-Mu, wahai diri agung, yang lebih besar daripada Brahma dan pencipta pertama sekalipun? Tuhan para dewa yang tidak terbatas, tempat kediaman alam semesta, Engkaulah yang tidak binasa, kewujudan dan ketiadaan, serta apa yang melampaui kedua-duanya.
+Mengapa mereka tidak patut tunduk kepada-Mu, wahai diri agung, yang lebih besar bahkan daripada Brahma, dan yang merupakan pencipta pertama? Tuhan para dewa yang tidak terbatas, tempat kediaman alam semesta, Engkaulah yang tidak binasa, kewujudan dan ketiadaan, serta apa yang melampaui kedua-duanya.
 
 ### Huraian
 
-Arjuna menyatakan bahawa Krishna lebih besar daripada Brahma dan pencipta pertama, maka semua makhluk mempunyai sebab untuk tunduk di hadapan-Nya. Dia memanggil-Nya tidak terbatas, Tuhan para dewa, dan tempat kediaman alam semesta. Krishna dikenal pasti sebagai yang tidak binasa, sebagai *sat* dan *asat*—kewujudan dan ketiadaan—dan sebagai apa yang terletak di luar kedua-duanya. Pujian ini menegaskan keutamaan-Nya berbanding pencipta dan pelampauan-Nya terhadap pasangan istilah tersebut.
+Arjuna menyatakan bahawa Krishna lebih besar daripada Brahma dan merupakan pencipta pertama, maka semua makhluk mempunyai sebab untuk tunduk di hadapan-Nya. Dia memanggil-Nya tidak terbatas, Tuhan para dewa, dan tempat kediaman alam semesta. Krishna dikenal pasti sebagai yang tidak binasa, sebagai *sat* dan *asat*—kewujudan dan ketiadaan—dan sebagai apa yang terletak di luar kedua-duanya. Pujian ini menegaskan keutamaan-Nya berbanding Brahma sang pencipta dan pelampauan-Nya terhadap pasangan istilah tersebut.
 
 ## 11.38
 
 ### Makna
 
-Engkaulah Dewa yang purba, Peribadi yang silam. Engkaulah tempat perhentian tertinggi bagi alam semesta ini. Engkaulah yang mengetahui dan apa yang mesti diketahui, serta kediaman tertinggi. Oleh-Mu alam semesta ini diresapi, wahai yang tidak terbatas rupa-Nya.
+Engkaulah Dewa yang purba, Peribadi yang silam. Engkaulah tempat berehat tertinggi bagi alam semesta ini. Engkaulah yang mengetahui dan apa yang mesti diketahui, serta kediaman tertinggi. Oleh-Mu alam semesta ini diresapi, wahai yang tidak terbatas rupa-Nya.
 
 ### Huraian
 
-Arjuna memanggil Krishna Dewa yang purba dan Peribadi yang silam, tempat perhentian tertinggi dan kediaman tertinggi alam semesta. Dia mengenal pasti-Nya sebagai kedua-dua yang mengetahui dan apa yang mesti diketahui. Alam semesta diresapi oleh rupa-Nya yang tidak terbatas. Nama-nama ini menggabungkan asal usul, pengetahuan, penyokong, dan destinasi dalam pemerian Arjuna tentang Tuhan yang di hadapan-Nya dia tunduk.
+Arjuna memanggil Krishna Dewa yang purba dan Peribadi yang silam, tempat berehat tertinggi dan kediaman tertinggi alam semesta. Dia mengenal pasti-Nya sebagai kedua-dua yang mengetahui dan apa yang mesti diketahui. Alam semesta diresapi oleh rupa-Nya yang tidak terbatas. Nama-nama ini menggabungkan asal usul, pengetahuan, penyokong, dan destinasi dalam pemerian Arjuna tentang Tuhan yang di hadapan-Nya dia tunduk.
 
 ## 11.39
 
 ### Makna
 
-Engkaulah Vayu, Yama, Agni, Varuna, bulan, Prajapati, dan moyang agung. Sembah hormat, sembah hormat kepada-Mu seribu kali; sekali lagi dan lagi, sembah hormat kepada-Mu.
+Engkaulah Vayu, Yama, Agni, Varuna, bulan, Prajapati, dan moyang lelaki. Sembah hormat, sembah hormat kepada-Mu seribu kali; sekali lagi dan lagi, sembah hormat kepada-Mu.
 
 ### Huraian
 
-Arjuna mengenal pasti Krishna dengan Vayu, Yama, Agni, Varuna, bulan, dan Prajapati. Gelaran moyang agung menempatkan-Nya sebelum para leluhur asal dunia juga. Identiti-identiti ilahi ini diikuti oleh sembah hormat berulang, dipersembahkan seribu kali serta berkali-kali lagi. Banyaknya nama dan penghormatan itu meneruskan pengakuannya terhadap rupa semesta sebagai merangkumi para dewa serta kuasa mereka.
+Arjuna mengenal pasti Krishna dengan Vayu, Yama, Agni, Varuna, bulan, dan Prajapati. Gelaran moyang lelaki menempatkan-Nya sebelum para leluhur asal dunia juga. Identiti-identiti ilahi ini diikuti oleh sembah hormat berulang, dipersembahkan seribu kali serta berkali-kali lagi. Banyaknya nama dan penghormatan itu meneruskan pengakuannya terhadap rupa semesta sebagai merangkumi para dewa serta kuasa mereka.
 
 ## 11.40
 
@@ -442,21 +442,21 @@ Arjuna memohon keampunan atas ketidakhormatan yang ditunjukkan melalui gurauan s
 
 ### Makna
 
-Engkaulah bapa dunia, bagi segala yang bergerak dan yang tidak bergerak. Engkaulah gurunya yang mulia dan terbesar. Tiada yang setara dengan-Mu; bagaimanakah mungkin ada yang lebih besar, di ketiga-tiga dunia, wahai Engkau yang kuasanya tiada tandingan?
+Engkaulah bapa dunia, bagi segala yang bergerak dan yang tidak bergerak. Engkaulah gurunya yang dihormati dan terbesar. Tiada yang setara dengan-Mu; bagaimanakah mungkin ada yang lebih besar, di ketiga-tiga dunia, wahai Engkau yang kuasanya tiada tandingan?
 
 ### Huraian
 
-Arjuna memanggil Krishna bapa bagi semua makhluk yang bergerak dan tidak bergerak serta guru mereka yang terbesar dan paling mulia. Tiada seorang pun di ketiga-tiga dunia yang menyamai-Nya, dan oleh itu tiada yang dapat lebih besar. Pengisytiharan ini memberikan skop semesta kepada kewibawaan dan kuasa-Nya. Hal ini membawa kepada rayuan Arjuna supaya bapa dan guru tertinggi ini mengampuni kemesraannya dahulu.
+Arjuna memanggil Krishna bapa bagi semua makhluk yang bergerak dan tidak bergerak serta guru mereka yang terbesar dan paling dihormati. Tiada seorang pun di ketiga-tiga dunia yang menyamai-Nya, dan oleh itu tiada yang dapat lebih besar. Pengisytiharan ini memberikan skop semesta kepada kewibawaan dan kuasa-Nya. Hal ini membawa kepada rayuan Arjuna supaya bapa dan guru tertinggi ini mengampuni kemesraannya dahulu.
 
 ## 11.44
 
 ### Makna
 
-Oleh itu aku tunduk, merebahkan tubuhku bersujud, dan memohon belas kasihan-Mu, wahai Tuhan yang layak disembah. Sebagaimana seorang bapa bersabar dengan anaknya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya, ya Tuhan, hendaklah Engkau bersabar denganku.
+Oleh itu aku tunduk, merebahkan tubuhku bersujud, dan memohon belas kasihan-Mu, wahai Tuhan yang layak disembah. Sebagaimana seorang bapa bersabar dengan anak lelakinya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya, ya Tuhan, hendaklah Engkau bersabar denganku.
 
 ### Huraian
 
-Arjuna merebahkan tubuhnya bersujud dan memohon agar Krishna bersabar dengannya. Dia memberikan tiga perbandingan bagi keampunan yang dimintanya: seorang bapa dengan anaknya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya. Permohonan itu berkaitan dengan ketidakhormatan melalui kemesraan yang diakui dalam 11.41–42. Arjuna memohon belas kasihan daripada Tuhan yang baru sahaja diisytiharkannya tiada tandingan di ketiga-tiga dunia.
+Arjuna merebahkan tubuhnya bersujud dan memohon agar Krishna bersabar dengannya. Dia memberikan tiga perbandingan bagi keampunan yang dimintanya: seorang bapa dengan anak lelakinya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya. Permohonan itu berkaitan dengan ketidakhormatan melalui kemesraan yang diakui dalam 11.41–42. Arjuna memohon belas kasihan daripada Tuhan yang baru sahaja diisytiharkannya tiada tandingan di ketiga-tiga dunia.
 
 ## 11.45
 
@@ -466,17 +466,17 @@ Aku gembira telah melihat apa yang belum pernah dilihat sebelum ini, namun fikir
 
 ### Huraian
 
-Arjuna menyatakan kedua-dua kegembiraan atas penglihatan yang belum pernah ada sebelum ini dan ketakutan yang menggoncang fikirannya. Dia memohon Krishna memperlihatkan rupa terdahulu dan berbelas kasihan. Tuhan yang sama disapa sebagai Tuhan para dewa dan tempat kediaman alam semesta. Ayat berikutnya merincikan rupa yang ingin dilihat Arjuna: bermahkota, memegang cota dan cakra, dengan empat lengan.
+Arjuna menyatakan kedua-dua kegembiraan atas penglihatan yang belum pernah ada sebelum ini dan ketakutan yang menggoncang fikirannya. Dia memohon Krishna memperlihatkan rupa terdahulu dan berbelas kasihan. Tuhan yang sama disapa sebagai Tuhan para dewa dan tempat kediaman alam semesta. Ayat berikutnya merincikan rupa yang ingin dilihat Arjuna: bermahkota, memegang gada dan cakra, dengan empat lengan.
 
 ## 11.46
 
 ### Makna
 
-Aku ingin melihat-Mu begitu jua, bermahkota, memegang cota dan cakra. Ambillah rupa berlengan empat yang sama itu, wahai yang berlengan seribu, rupa semesta.
+Aku ingin melihat-Mu begitu jua, bermahkota, memegang gada dan cakra. Ambillah rupa berlengan empat yang sama itu, wahai yang berlengan seribu, rupa semesta.
 
 ### Huraian
 
-Arjuna memohon kepada Krishna supaya mengambil rupa berlengan empat yang memakai mahkota serta memegang cota dan cakra. Dia menyapa rupa semesta itu sebagai yang berlengan seribu sambil memohon penampilan khusus ini. Banyaknya lengan daripada penyingkapan yang mengerikan itu sekali gus dipertentangkan dengan empat lengan yang ingin dilihatnya. Permohonannya menyusuli pengakuan bahawa penglihatan semesta telah memenuhinya dengan kegembiraan dan ketakutan.
+Arjuna memohon kepada Krishna supaya mengambil rupa berlengan empat yang memakai mahkota serta memegang gada dan cakra. Dia menyapa rupa semesta itu sebagai yang berlengan seribu sambil memohon penampilan khusus ini. Banyaknya lengan daripada penyingkapan yang mengerikan itu sekali gus dipertentangkan dengan empat lengan yang ingin dilihatnya. Permohonannya menyusuli pengakuan bahawa penglihatan semesta telah memenuhinya dengan kegembiraan dan ketakutan.
 
 ## 11.47
 
@@ -552,11 +552,11 @@ Krishna mengulangi bahawa Veda, tapa, pemberian, dan korban tidak membolehkan se
 
 ### Makna
 
-Namun melalui pengabdian yang tidak berbelah bahagi, wahai Arjuna, dengan cara ini Aku dapat dikenali, dilihat dalam kebenaran, dan dimasuki, wahai pembakar musuh.
+Namun melalui pengabdian yang tidak berbelah bahagi, wahai Arjuna, dengan cara ini Aku dapat dikenali, dilihat dengan sebenar-benarnya, dan dimasuki, wahai pembakar musuh.
 
 ### Huraian
 
-Krishna menyatakan bahawa pengabdian yang tidak berbelah bahagi membolehkan-Nya dikenali, dilihat dalam kebenaran, dan dimasuki. *Ananyā bhakti* bermaksud pengabdian yang ditujukan kepada-Nya tanpa objek lain. Ketiga-tiga perbuatan mengenali, melihat, dan memasuki semuanya termasuk dalam janji tersebut. Ini menyusuli pengecualian pengajian Veda, tapa, pemberian, dan korban sebagai cara memperoleh penglihatan yang telah diterima Arjuna.
+Krishna menyatakan bahawa pengabdian yang tidak berbelah bahagi membolehkan-Nya dikenali, dilihat dengan sebenar-benarnya, dan dimasuki. *Ananyā bhakti* bermaksud pengabdian yang ditujukan kepada-Nya tanpa objek lain. Ketiga-tiga perbuatan mengenali, melihat, dan memasuki semuanya termasuk dalam janji tersebut. Ini menyusuli pengecualian pengajian Veda, tapa, pemberian, dan korban sebagai cara memperoleh penglihatan yang telah diterima Arjuna.
 
 ## 11.55
 
@@ -572,4 +572,4 @@ Krishna menamakan lima syarat bagi orang yang datang kepada-Nya: bertindak demi 
 
 1. **Bhagavad Gita, Bab 11, sumber Sanskrit.** Aksara Devanagari yang dipaparkan dan IAST yang dijana mengikut transkripsi Sanskrit klasik dalam koleksi `gita/gita`, ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden daripada sumber asal tidak diimport. [Sumber Sanskrit yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XI.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XI.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

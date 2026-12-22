@@ -15139,14 +15139,14 @@
     "language": "ms",
     "chapter": 1,
     "completedRanges": [
-      "complete metadata/introduction comparison",
-      "all47 complete Meaning/Explanation pairs",
-      "all3 complete Sources",
-      "SHA-bound correction queue saved"
+      "all18 complete metadata/introduction comparisons",
+      "all701 full Meaning/Explanation pairs",
+      "all18 complete Sources sections",
+      "all298 exact correction operations applied"
     ],
     "remainingRanges": [
-      "apply queued corrections",
-      "commit corrected source first then verify"
+      "commit corrected source first",
+      "verify full current-source website and offline reader before counting"
     ],
     "countedAsReviewed": false,
     "additionalComparedUncountedChapters": [
@@ -15168,7 +15168,11 @@
       17,
       18
     ],
-    "nextUncomparedChapter": null
+    "nextUncomparedChapter": null,
+    "nextUncomparedEdition": {
+      "language": "sw",
+      "chapter": 4
+    }
   },
   "validation": {
     "translationCheck": {
@@ -18010,7 +18014,7 @@
     "reviewedVersePairs": 22432,
     "remainingVersePairs": 1402
   },
-  "validationStatus": "Current checkpoint: all 18 Vietnamese Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `60a99a489b`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 37,712 website searches, 18,856 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Vietnamese chapters. Installed Chrome with networking disabled renders all 701 Vietnamese verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Review totals are 576 manuscripts and 22,432 pairs, leaving 36 manuscripts and 1,402 pairs in Malay and Swahili. Thirty-two of 34 editions are fully verified; the full goal remains active. Next: save and apply the completed Malay correction queues, commit corrected source, then verify. All twelve earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Malay Chapters 1–18 now have complete prose comparisons covering 701 full verse pairs, with all metadata, introductions and Sources. Exact corrections are queued; the manuscripts remain unchanged and uncounted. The full Malay prose comparison is complete; next apply the corrections, commit corrected source, then verify before counting.",
+  "validationStatus": "Current checkpoint: all 18 Vietnamese Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `60a99a489b`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 37,712 website searches, 18,856 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Vietnamese chapters. Installed Chrome with networking disabled renders all 701 Vietnamese verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Review totals are 576 manuscripts and 22,432 pairs, leaving 36 manuscripts and 1,402 pairs in Malay and Swahili. Thirty-two of 34 editions are fully verified; the full goal remains active. All twelve earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Malay Chapters 1–18 now have complete prose comparisons covering all701 full verse pairs, metadata, introductions and Sources. All298 exact correction operations (300 occurrences) have been applied. Corrected source must be committed before full current-source website/offline verification; these18 chapters remain uncounted. Swahili is the remaining edition; Chapters1–3 already have complete task-workspace comparisons, and fresh comparison continues from Chapter4.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -21185,10 +21189,11 @@
       "comparedVersePairs": 47,
       "queueFile": "docs/gita-fidelity-queues/ms-01.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "6ef3da9825e4831fc3519e63f4da4b81d4f2595368b4aa3cc890db45e9968166"
     },
     {
       "language": "ms",
@@ -21198,10 +21203,11 @@
       "comparedVersePairs": 72,
       "queueFile": "docs/gita-fidelity-queues/ms-02.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "2ce24d418b97d6bdaafe40f42ea869f5eef5379451de3daa69e70b03cfde2ff2"
     },
     {
       "language": "ms",
@@ -21211,10 +21217,11 @@
       "comparedVersePairs": 43,
       "queueFile": "docs/gita-fidelity-queues/ms-03.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "2b00d345578efe04047bb6ef1f4e312e02dc5701b4b5c9b1f6bad72a1e711fef"
     },
     {
       "language": "ms",
@@ -21224,10 +21231,11 @@
       "comparedVersePairs": 42,
       "queueFile": "docs/gita-fidelity-queues/ms-04.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "9636013e3632cde2609dc63d61284846d862e847895442d65200c07320c3d67b"
     },
     {
       "language": "ms",
@@ -21237,10 +21245,11 @@
       "comparedVersePairs": 29,
       "queueFile": "docs/gita-fidelity-queues/ms-05.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "0c35979fe5b47107ad2bad6f2c1ee81684b64afe548eb055c94d17f4c78cf985"
     },
     {
       "language": "ms",
@@ -21250,10 +21259,11 @@
       "comparedVersePairs": 47,
       "queueFile": "docs/gita-fidelity-queues/ms-06.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "a8025e74333a43e018bdc46b689ce9a4ed54ddd31fd9d54cda58847dff312c41"
     },
     {
       "language": "ms",
@@ -21263,10 +21273,11 @@
       "comparedVersePairs": 30,
       "queueFile": "docs/gita-fidelity-queues/ms-07.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "f402c58d0ed19601eef34e960d3f26af4e464e0ed0166868575e66c31d7fa50e"
     },
     {
       "language": "ms",
@@ -21276,10 +21287,11 @@
       "comparedVersePairs": 28,
       "queueFile": "docs/gita-fidelity-queues/ms-08.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "2453ef1338ff663df5c2d4eaec8dd78f6c452adf1a70aaf021dd5015ae5a3fd4"
     },
     {
       "language": "ms",
@@ -21289,10 +21301,11 @@
       "comparedVersePairs": 34,
       "queueFile": "docs/gita-fidelity-queues/ms-09.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "a3480bee68875cb08ec0280a6bb8b718cd9b468ae0ad2835ee775673060f1d47"
     },
     {
       "language": "ms",
@@ -21302,10 +21315,11 @@
       "comparedVersePairs": 42,
       "queueFile": "docs/gita-fidelity-queues/ms-10.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "f144c278d69e5d04a9ed0fa7d842cb3dfde45b089375ae9ecca6111ef4002d1d"
     },
     {
       "language": "ms",
@@ -21315,10 +21329,11 @@
       "comparedVersePairs": 55,
       "queueFile": "docs/gita-fidelity-queues/ms-11.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "41210030957d89c28ae48c3b23af78c85e7c93f3fa0a36de5050d65e3fbae529"
     },
     {
       "language": "ms",
@@ -21328,10 +21343,11 @@
       "comparedVersePairs": 20,
       "queueFile": "docs/gita-fidelity-queues/ms-12.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "2ef1d484506fe1f745b2f8ad76ca934a6364353153282c6d1c5eea4ea29bb0f9"
     },
     {
       "language": "ms",
@@ -21341,10 +21357,11 @@
       "comparedVersePairs": 35,
       "queueFile": "docs/gita-fidelity-queues/ms-13.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "a074ee6e16ad9641b19ff9ae9d310ad5ab230be0a06bc41c511eea514a643d12"
     },
     {
       "language": "ms",
@@ -21354,10 +21371,11 @@
       "comparedVersePairs": 27,
       "queueFile": "docs/gita-fidelity-queues/ms-14.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "7bee1e51d2018f6f4301f8daf25ece2e347a966b638e3cea9397bc2dbbec82d0"
     },
     {
       "language": "ms",
@@ -21367,10 +21385,11 @@
       "comparedVersePairs": 20,
       "queueFile": "docs/gita-fidelity-queues/ms-15.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "e050fc065e0fa39d8fa24310659080e704dea2a670e35a82717eda7a91337e7b"
     },
     {
       "language": "ms",
@@ -21380,10 +21399,11 @@
       "comparedVersePairs": 24,
       "queueFile": "docs/gita-fidelity-queues/ms-16.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "218662f43aec98d5e2b24f3a762950a303de45f3fe6a71a23086a56daf9534a7"
     },
     {
       "language": "ms",
@@ -21393,10 +21413,11 @@
       "comparedVersePairs": 28,
       "queueFile": "docs/gita-fidelity-queues/ms-17.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "6829e01664cd1d812735a7cd5aa24c44c4a80e78c0c9c271e2b34bcf6ac6ae79"
     },
     {
       "language": "ms",
@@ -21406,10 +21427,11 @@
       "comparedVersePairs": 78,
       "queueFile": "docs/gita-fidelity-queues/ms-18.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "ffbda4de251b5ce0854ccc23b06edf3088cb0335a25bedc2da0d23bde385eb55"
     }
   ],
   "hebrewEdition": {
@@ -22521,26 +22543,7 @@
     ],
     "comparedVersePairs": 701,
     "verifiedChapters": [],
-    "uncorrectedUnverifiedChapters": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-    ],
+    "uncorrectedUnverifiedChapters": [],
     "pendingVersePairs": 701,
     "countedAsAdditionalReviewedManuscripts": 0,
     "queueFiles": [
@@ -22563,6 +22566,66 @@
       "docs/gita-fidelity-queues/ms-17.json",
       "docs/gita-fidelity-queues/ms-18.json"
     ],
-    "nextAction": "Apply all18 SHA-bound correction queues, commit corrected source first, then perform complete current-source website/offline verification before counting."
+    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the576-manuscript verified checkpoint until all gates pass.",
+    "correctionsApplied": true,
+    "correctedUnverifiedChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "sourceCorrectionOperations": 298,
+    "sourceCorrectionOccurrences": 300
+  },
+  "pendingVerification": {
+    "language": "ms",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "versePairs": 701,
+    "completeProseCompared": true,
+    "wholeEditionProseCompared": true,
+    "correctionsApplied": true,
+    "countedAsReviewed": false,
+    "verificationPassed": false,
+    "sourceCommitBaseline": "345355e6c042c440d0a9fb4596c57fdfcfe8ddbb",
+    "expectedPostVerificationCounts": {
+      "reviewedManuscripts": 594,
+      "remainingManuscripts": 18,
+      "reviewedVersePairs": 23133,
+      "remainingVersePairs": 701
+    },
+    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the576-manuscript verified checkpoint until all gates pass."
   }
 }

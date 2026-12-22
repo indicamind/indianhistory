@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bab 7: mengenal sumber dunia'
 excerpt: >-
-  Makna asli dan huraian mengikut konteks bagi kesemua 30 ayat tentang
+  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 30 ayat tentang
   pengetahuan, alam, dan bakti.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
@@ -15,7 +15,7 @@ sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 
 Krishna menerangkan sifat rendah dan sifat tingginya serta mengenal pasti dirinya sebagai sumber dan penopang dunia. Dia menggambarkan bagaimana guna dan maya mengaburkan pengetahuan tentang dirinya, membezakan mereka yang menolak dan mereka yang mencarinya, serta membincangkan penyembahan tuhan-tuhan lain. Bab ini berakhir dengan mengenal Brahman, perbuatan, dan Krishna pada saat kematian.
 
-Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
+Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]
 
 ## 7.1
 
@@ -41,11 +41,11 @@ Jñāna dan vijñāna menggabungkan pengetahuan dengan kefahaman yang dihayati s
 
 ### Makna
 
-Dalam kalangan ribuan manusia, barangkali seorang berusaha ke arah kesempurnaan; bahkan dalam kalangan mereka yang berusaha dan mencapainya, barangkali seorang mengenalku dalam kebenaran.
+Dalam kalangan ribuan manusia, barangkali seorang berusaha ke arah kesempurnaan; bahkan dalam kalangan mereka yang berusaha dan mencapainya, barangkali seorang benar-benar mengenalku.
 
 ### Huraian
 
-Krishna menggambarkan satu urutan pencapaian yang semakin jarang ditemui. Segelintir manusia berusaha ke arah kesempurnaan, dan bahkan dalam kalangan mereka yang berusaha dan mencapainya, segelintir mengenalnya dalam kebenaran. Pencapaian kerohanian dan pengetahuan sejati tentang Krishna dibezakan. Uraian tentang alam dan keagungan ilahi yang menyusul menyediakan pengetahuan yang kini ditawarkannya kepada Arjuna.
+Krishna menggambarkan satu urutan pencapaian yang semakin jarang ditemui. Segelintir manusia berusaha ke arah kesempurnaan, dan bahkan dalam kalangan mereka yang berusaha dan mencapainya, segelintir benar-benar mengenalnya. Pencapaian kerohanian dan pengetahuan sejati tentang Krishna dibezakan. Uraian tentang alam dan keagungan ilahi yang menyusul menyediakan pengetahuan yang kini ditawarkannya kepada Arjuna.
 
 ## 7.4
 
@@ -91,11 +91,11 @@ Imej benang menjadikan kebergantungan itu kelihatan melalui suatu objek yang bia
 
 ### Makna
 
-Akulah rasa dalam air, putera Kunti, cahaya pada bulan dan matahari, Om dalam semua Veda, bunyi di ruang dan daya keperwiraan manusia pada manusia.
+Akulah rasa dalam air, putera Kunti, cahaya pada bulan dan matahari, Om dalam semua Veda, bunyi di ruang dan daya hidup dalam diri manusia.
 
 ### Huraian
 
-Krishna mengenal pasti dirinya dengan sifat-sifat yang ditemui di seluruh dunia: rasa air, cahaya matahari dan bulan, Om yang suci, bunyi di ruang, dan pauruṣa, daya keperwiraan atau kekuatan manusia. Contoh-contoh ini meletakkan sifat unsur, cahaya cakerawala, ucapan Veda, dan keupayaan manusia di bawah pengisytiharan yang sama. Dia sedang menggambarkan bagaimana kehadirannya ditemui di dalam dunia yang asal dan penopangnya baru sahaja didakwanya sebagai dirinya.
+Krishna mengenal pasti dirinya dengan sifat-sifat yang ditemui di seluruh dunia: rasa air, cahaya matahari dan bulan, Om yang suci, bunyi di ruang, dan pauruṣa, daya hidup manusia atau keperkasaan lelaki. Contoh-contoh ini meletakkan sifat unsur, cahaya cakerawala, ucapan Veda, dan keupayaan manusia di bawah pengisytiharan yang sama. Dia sedang menggambarkan bagaimana kehadirannya ditemui di dalam dunia yang asal dan penopangnya baru sahaja didakwanya sebagai dirinya.
 
 ## 7.9
 
@@ -125,7 +125,7 @@ Akulah kekuatan orang-orang kuat, yang bebas daripada nafsu dan keterikatan. Dal
 
 ### Huraian
 
-Kekuatan yang dikenal pasti dengan Krishna ialah kekuatan yang bebas daripada nafsu dan keterikatan. Pengenalan lanjutannya dengan keinginan dibatasi oleh dharma: dialah keinginan dalam makhluk yang tidak menentangnya. Ayat ini oleh itu menentukan kekuatan dan keinginan mana yang dimaksudkannya. Dharma kekal sebagai ukuran yang mengawal pengenalan kedua, sebagaimana kebebasan daripada kehendak melampau dan keterikatan mengawal yang pertama.
+Kekuatan yang dikenal pasti dengan Krishna ialah kekuatan yang bebas daripada nafsu dan keterikatan. Pengenalan lanjutannya dengan keinginan dibatasi oleh dharma: dialah keinginan dalam makhluk yang tidak menentangnya. Ayat ini oleh itu menentukan kekuatan dan keinginan mana yang dimaksudkannya. Dharma kekal sebagai ukuran yang mengawal pengenalan kedua, sebagaimana kebebasan daripada dambaan dan keterikatan mengawal yang pertama.
 
 ## 7.12
 
@@ -205,7 +205,7 @@ Pada penghujung banyak kelahiran, orang yang berpengetahuan berlindung kepadaku,
 
 ### Huraian
 
-Banyak kelahiran mendahului pengetahuan yang digambarkan di sini. Pada penghujungnya, orang yang berpengetahuan berlindung kepada Krishna dengan kefahaman bahawa Vasudeva ialah segala-galanya. Vasudeva ialah nama Krishna, dan pengisytiharan itu menghimpunkan seluruh dunia di bawah pengenalan tersebut. Krishna menyebut jiwa agung sedemikian amat jarang ditemui, kembali kepada kejarangan mengenalnya dalam kebenaran yang dinyatakan pada permulaan bab ini.
+Banyak kelahiran mendahului pengetahuan yang digambarkan di sini. Pada penghujungnya, orang yang berpengetahuan berlindung kepada Krishna dengan kefahaman bahawa Vasudeva ialah segala-galanya. Vasudeva ialah nama Krishna, dan pengisytiharan itu menghimpunkan seluruh dunia di bawah pengenalan tersebut. Krishna menyebut jiwa agung sedemikian amat jarang ditemui, kembali kepada kejarangan benar-benar mengenalnya yang dinyatakan pada permulaan bab ini.
 
 ## 7.20
 
@@ -251,11 +251,11 @@ Krishna memanggil penyembah-penyembah ini sebagai orang yang sempit kefahamannya
 
 ### Makna
 
-Mereka yang tidak berdaya pembezaan menganggapku, yang tidak ternyata, telah menjadi ternyata, kerana gagal mengenali sifat tinggiku, yang tidak binasa dan tidak terlampaui.
+Mereka yang tidak berdaya pembezaan menganggapku, yang tidak terzahir, telah menjadi terzahir, kerana gagal mengenali sifat tinggiku, yang tidak binasa dan tidak terlampaui.
 
 ### Huraian
 
-Krishna berkata bahawa mereka yang tidak berdaya pembezaan menganggap yang tidak ternyata telah menjadi ternyata. Mereka tidak mengenali sifat tingginya, yang disebutnya tidak binasa dan tidak terlampaui. Pembezaan itu menyangkut hubungan antara penjelmaannya dengan kewujudannya yang kekal. Pelbagai tradisi menjelaskan hubungan itu melalui huraian mereka tentang rupa dan penjelmaan ilahi; ayat berikutnya menambah penyembunyiannya melalui yoga-māyā.
+Krishna berkata bahawa mereka yang tidak berdaya pembezaan menganggap yang tidak terzahir telah menjadi terzahir. Mereka tidak mengenali sifat tingginya, yang disebutnya tidak binasa dan tidak terlampaui. Pembezaan itu menyangkut hubungan antara penjelmaannya dengan kewujudannya yang kekal. Pelbagai tradisi menjelaskan hubungan itu melalui huraian mereka tentang rupa dan penjelmaan ilahi; ayat berikutnya menambah penyembunyiannya melalui yoga-māyā.
 
 ## 7.25
 
@@ -281,11 +281,11 @@ Krishna mendakwa pengetahuan tentang setiap makhluk merentasi masa lalu, masa ki
 
 ### Makna
 
-Melalui kesesatan pasangan yang bertentangan, yang lahir daripada keinginan dan kebencian, semua makhluk memasuki kekeliruan ketika mereka muncul ke dalam kewujudan, keturunan Bharata, pembakar musuh.
+Melalui kesesatan pasangan yang bertentangan, yang lahir daripada keinginan dan penolakan, semua makhluk memasuki kekeliruan ketika mereka muncul ke dalam kewujudan, keturunan Bharata, pembakar musuh.
 
 ### Huraian
 
-Keinginan dan kebencian melahirkan kesesatan pasangan yang bertentangan. Melalui kesesatan itu, semua makhluk jatuh ke dalam kekeliruan apabila mereka memasuki kewujudan. Keseronokan dan kesakitan, serta apa yang diingini dan dibenci, membahagikan pengalaman mereka. Krishna meletakkan kesesatan ini pada permulaan kehidupan berjasad; ayat berikutnya menggambarkan mereka yang perbuatan terpujinya dan kebebasannya daripada kesalahan membolehkan mereka melepaskan diri daripadanya.
+Keinginan dan penolakan melahirkan kesesatan pasangan yang bertentangan. Melalui kesesatan itu, semua makhluk jatuh ke dalam kekeliruan apabila mereka memasuki kewujudan. Keseronokan dan kesakitan, serta apa yang diingini dan tidak disukai, membahagikan pengalaman mereka. Krishna meletakkan kesesatan ini pada permulaan kehidupan berjasad; ayat berikutnya menggambarkan mereka yang perbuatan terpujinya dan kebebasannya daripada kesalahan membolehkan mereka melepaskan diri daripadanya.
 
 ## 7.28
 
@@ -311,14 +311,14 @@ Keinginan untuk pembebasan kini membawa beberapa istilah teknikal ke dalam panda
 
 ### Makna
 
-Mereka yang mengenaliku bersama alam makhluk, kuasa-kuasa ilahi dan korban, mengenaliku dengan fikiran yang terpadu, walaupun pada saat pemergian.
+Mereka yang mengenaliku bersama bidang-bidang yang berkaitan dengan makhluk, kuasa-kuasa ilahi dan korban, mengenaliku dengan fikiran yang terpadu, walaupun pada saat pemergian.
 
 ### Huraian
 
-Pengetahuan tentang Krishna merangkumi adhibhūta, adhidaiva dan adhiyajña: alam makhluk, kuasa-kuasa ilahi dan korban. Mereka yang fikirannya terpadu dalam pengetahuan ini mengenalnya walaupun pada saat kematian. Istilah-istilah ini, bersama dengan Brahman, adhyātma dan karma dalam ayat terdahulu, membawa kepada soalan-soalan Arjuna pada pembukaan Bab 8, tempat Krishna mentakrifkannya.
+Pengetahuan tentang Krishna merangkumi adhibhūta, adhidaiva dan adhiyajña: bidang-bidang yang berkaitan dengan makhluk, kuasa-kuasa ilahi dan korban. Mereka yang fikirannya terpadu dalam pengetahuan ini mengenalnya walaupun pada saat kematian. Istilah-istilah ini, bersama dengan Brahman, adhyātma dan karma dalam ayat terdahulu, membawa kepada soalan-soalan Arjuna pada pembukaan Bab 8, tempat Krishna mentakrifkannya.
 
 ## Sumber
 
 1. **Bhagavad Gita, Bab 7, sumber Sanskrit.** Aksara Devanagari yang dipaparkan dan IAST yang dijana mengikut transkripsi Sanskrit klasik dalam koleksi `gita/gita`, yang ditetapkan pada semakan `c6fce39595445768876ddbb8d1268a9c935e1d2b`, dengan pembetulan transkripsi tempatan yang direkodkan oleh pembaca ini. Terjemahan dan ulasan moden di sumber asal tidak diimport. [Sumber Sanskrit yang ditetapkan](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

@@ -12,7 +12,7 @@
   "translationSha256BeforeCorrections": "ffb7de2ea29f8cbb6d6997980392cfdb8715e7caf1be820af7d6677f00b26c03",
   "reviewedAtSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
   "correctionsApplied": true,
-  "verificationPassed": false,
+  "verificationPassed": true,
   "countedAsNewReview": false,
   "corrections": [
     {
@@ -30,7 +30,10 @@
     "The first creator is Krishna himself, who exceeds Brahma; it is not another creator he exceeds. This interpretation is explicit in existing he/ja/kn/ml review findings and supported by the unchanged local Sanskrit11.37.",
     "Restore the Explanation subject/recipient: all beings have reason to bow before Krishna; the current wording can instead make Krishna bow before all beings. Both complete11.37 blocks were directly reread against approved English. No other verse was compared again here."
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, all generated payloads, actual scripture/search services, social previews, local HTTP and installed-reader rendering. Do not count before verification.",
+  "nextAction": "Targeted11.37 correction committed and verified through complete current-source website/offline builds, full-block runtime search, social previews, full chapter local HTTP and installed-reader rendering. Original full55-pair comparison inherited; no new full chapter comparison counted.",
   "translationSha256AfterCorrections": "0cfd151f0e9b8eb35be2d074d22ecd034d24c98e7e2883be53643c7bbcea4238",
-  "correctionsAppliedAtCommitBaseline": "757c7399eb6318050c046f739c335b1e2f7f1a07"
+  "correctionsAppliedAtCommitBaseline": "757c7399eb6318050c046f739c335b1e2f7f1a07",
+  "verifiedSourceCommit": "0eb9d8d623eb2e17feb98b2578ba1d27d4ff435a",
+  "priorFullReviewRestored": true,
+  "countsAsNewFullChapterComparison": false
 }

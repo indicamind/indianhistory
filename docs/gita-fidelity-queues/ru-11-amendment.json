@@ -15,7 +15,7 @@
   "priorFullReviewQueueFile": "docs/gita-fidelity-queues/ru-11.json",
   "priorFullReviewQueueSha256": "292e6bee088efe5e3d7581dc80d71cbc3b47a7593c2b612382ec8633f9dba43c",
   "correctionsApplied": true,
-  "verificationPassed": false,
+  "verificationPassed": true,
   "countedAsNewReview": false,
   "corrections": [
     {
@@ -33,7 +33,10 @@
     "Directly reread both complete11.37 blocks against unchanged approved English, retaining all other phrases: universal bowing to Krishna, his infinitude/Lordofgods/universe dwellingplace, imperishable/SATandASATandbeyondboth, prioritytocreator/transcendence. Clarify FIRSTCREATOR as KRISHNAS OWN coordinated title, distinct from GREATERTHANBRAHMA, rather than another entity he exceeds. The English conjunction is ambiguous; the intended coordinated predicate is explicit in existing he/ja/kn/ml full-review findings and supported by unchanged local Sanskrit11.37. No English rewriting, no other verse rereview, no new full review counted.",
     "The two exact replacements affect only the intended11.37 clause in Meaning and Explanation. Replay confirms that the rest of this previously fully compared55-pair chapter remains byte-for-byte unchanged. Source numeric values, URLs, citations, identifiers and hashes retained."
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, all generated payloads, actual scripture/search services, social previews, local HTTP and installed-reader rendering. Do not count before verification.",
+  "nextAction": "Targeted11.37 correction committed and verified through complete current-source website/offline builds, full-block runtime search, social previews, full chapter local HTTP and installed-reader rendering. Original full55-pair comparison inherited; no new full chapter comparison counted.",
   "translationSha256AfterCorrections": "04bffbde79225b4a6faf627fa00319de0e10ec6c2f1b9c39bcc5e5d031e193b4",
-  "correctionsAppliedAtCommitBaseline": "757c7399eb6318050c046f739c335b1e2f7f1a07"
+  "correctionsAppliedAtCommitBaseline": "757c7399eb6318050c046f739c335b1e2f7f1a07",
+  "verifiedSourceCommit": "0eb9d8d623eb2e17feb98b2578ba1d27d4ff435a",
+  "priorFullReviewRestored": true,
+  "countsAsNewFullChapterComparison": false
 }

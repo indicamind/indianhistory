@@ -1,0 +1,323 @@
+{
+  "language": "vi",
+  "chapter": 11,
+  "versePairs": 55,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.8",
+    "11.9",
+    "11.10",
+    "11.11",
+    "11.12",
+    "11.13",
+    "11.14",
+    "11.15",
+    "11.16",
+    "11.17",
+    "11.18",
+    "11.19",
+    "11.20",
+    "11.21",
+    "11.22",
+    "11.23",
+    "11.24",
+    "11.25",
+    "11.26",
+    "11.27",
+    "11.28",
+    "11.29",
+    "11.30",
+    "11.31",
+    "11.32",
+    "11.33",
+    "11.34",
+    "11.35",
+    "11.36",
+    "11.37",
+    "11.38",
+    "11.39",
+    "11.40",
+    "11.41",
+    "11.42",
+    "11.43",
+    "11.44",
+    "11.45",
+    "11.46",
+    "11.47",
+    "11.48",
+    "11.49",
+    "11.50",
+    "11.51",
+    "11.52",
+    "11.53",
+    "11.54",
+    "11.55"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationSha256BeforeCorrections": "2e93ca06fea0864eeb2bb9ca86dc0233b24ed174e9a09b904e0e56c22a312b81",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation; Meaning already explicitly follows English and the excerpt does not claim independent original authorship.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên nguyên văn tiếng Phạn đang hiển thị, chứ không phải sự tái tạo bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, chứ không phải sự tái tạo bản dịch của Telang.",
+      "reason": "Preserve English original authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction and11.52–54 undivided devotion",
+      "before": "lòng sùng kính bất phân",
+      "after": "lòng sùng kính chuyên nhất",
+      "reason": "All5contexts describe exclusive undivided devotion, rather than an undefined non-discrimination;54 explicitly says without another object.",
+      "occurrences": 5
+    },
+    {
+      "section": "11.1 Explanation",
+      "before": "diện mạo tối thượng của mình",
+      "after": "diện mạo mang quyền uy chúa tể của mình",
+      "reason": "Sovereign appearance concerns lordly authority, not merely highest rank.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.3 Meaning",
+      "before": "Tuy nhiên, tôi mong muốn được nhìn thấy hình tướng tối thượng của ngài, hỡi Đấng Tối Cao.",
+      "after": "Tuy nhiên, tôi mong muốn được nhìn thấy hình tướng mang quyền uy chúa tể của ngài, hỡi Nhân vị Tối Cao.",
+      "reason": "Distinguish sovereign form from the separate highest-Person address.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.3 Explanation sovereign form",
+      "before": "Arjuna khẳng định Krishna đúng như những gì ngài đã tự tuyên bố, rồi xin được thấy hình tướng tối thượng của ngài.",
+      "after": "Arjuna khẳng định Krishna đúng như những gì ngài đã tự tuyên bố, rồi xin được thấy hình tướng mang quyền uy chúa tể của ngài.",
+      "reason": "Preserve the sovereign attribute, already explained by aisvara.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.3 Explanation highest Person",
+      "before": "Ông gọi ngài là Đấng Tối Cao khi thỉnh cầu",
+      "after": "Ông gọi ngài là Nhân vị Tối Cao khi thỉnh cầu",
+      "reason": "Retain Person rather than only the general honorific highest one.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.5 Explanation",
+      "before": "thỉnh cầu về hình tướng tối thượng",
+      "after": "thỉnh cầu về hình tướng mang quyền uy chúa tể",
+      "reason": "The recalled request concerns sovereign form.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.8 Meaning and Explanation",
+      "before": "yoga tối thượng",
+      "after": "yoga mang quyền uy chúa tể",
+      "reason": "Sovereign yoga concerns lordly power, not a ranking as highest yoga.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.9 Meaning and Explanation",
+      "before": "hình tướng tối thượng tuyệt luân",
+      "after": "hình tướng tối thượng mang quyền uy chúa tể",
+      "reason": "Retain BOTH supreme and sovereign rather than substituting incomparable for sovereign.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.12 Meaning",
+      "before": "thì ánh sáng ấy mới có thể giống với",
+      "after": "thì ánh sáng ấy có thể giống với",
+      "reason": "Preserve a possible resemblance without adding an only-then restriction.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.13 Meaning",
+      "before": "Đấng Chúa tể các vị thần",
+      "after": "Vị Thần của các vị thần",
+      "reason": "Retain God of gods, distinct from the later Lord-of-gods title.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.13 Explanation",
+      "before": "Krishna là Chúa tể các vị thần",
+      "after": "Krishna là Thần của các vị thần",
+      "reason": "Keep God of gods in the explanation as in the English.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.15 Explanation",
+      "before": "các loài rắn thiên cung cấp nội dung cụ thể",
+      "after": "các loài rắn thiên giới cung cấp nội dung cụ thể",
+      "reason": "Make celestial serpents the subject of provide, without an ambiguous broken celestial compound.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.17/11.45/11.46 discus",
+      "before": "đĩa luân xa",
+      "after": "vũ khí hình đĩa",
+      "reason": "All5contexts describe the discus weapon, not a yoga energy-centre chakra.",
+      "occurrences": 5
+    },
+    {
+      "section": "11.18 Meaning and Explanation reality to be known",
+      "before": "thực tại tối thượng đáng được biết đến",
+      "after": "thực tại tối thượng cần được biết đến",
+      "reason": "To be known identifies the object of knowledge rather than its deservingness.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.18 and11.38 Meaning/Explanations resting place",
+      "before": "nơi nương tựa cao nhất",
+      "after": "nơi an trú cao nhất",
+      "reason": "Highest resting place denotes abode/ground rather than merely moral refuge.",
+      "occurrences": 4
+    },
+    {
+      "section": "11.18 Meaning unfailing guardian",
+      "before": "đấng bảo hộ bất biến",
+      "after": "đấng bảo hộ không bao giờ thất bại",
+      "reason": "Unfailing concerns not failing, rather than unchangingness.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.18 Meaning and Explanation eternal Person",
+      "before": "Đấng Vĩnh Cửu",
+      "after": "Nhân vị Vĩnh Cửu",
+      "reason": "Retain the explicit eternal-Person title.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.25/11.37/11.45 Meaning/Explanations dwelling place",
+      "before": "nơi nương tựa của vũ trụ",
+      "after": "nơi cư ngụ của vũ trụ",
+      "reason": "All6contexts say dwelling place, distinct from Arjuna’s request for refuge.",
+      "occurrences": 6
+    },
+    {
+      "section": "11.29 Meaning",
+      "before": "để chịu hủy diệt",
+      "after": "hướng tới sự hủy diệt",
+      "reason": "Toward destruction does not assert a deliberate purpose to be destroyed.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.33 Explanation",
+      "before": "bằng cả hai tay của Arjuna",
+      "after": "bằng tay trái hoặc tay phải của Arjuna",
+      "reason": "Either-hand skill is ambidexterity, not merely using both hands together to draw a bow.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Meaning first creator",
+      "before": "đấng vĩ đại hơn cả Brahma và đấng sáng tạo đầu tiên?",
+      "after": "đấng vĩ đại hơn cả Brahma, đồng thời là đấng sáng tạo đầu tiên?",
+      "reason": "Existing approved pendingReviewFocus defines first creator as Krishna’s coordinated title, not a separate object of comparison.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Explanation first creator",
+      "before": "Krishna vĩ đại hơn Brahma và đấng sáng tạo đầu tiên,",
+      "after": "Krishna vĩ đại hơn Brahma và chính là đấng sáng tạo đầu tiên,",
+      "reason": "Krishna is greater than Brahma AND is himself the first creator; preserve the source intent recorded in pendingReviewFocus.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Explanation creator reference",
+      "before": "tính có trước của ngài so với đấng sáng tạo và",
+      "after": "tính có trước của ngài so với đấng sáng tạo Brahma và",
+      "reason": "Clarify that this creator reference is Brahma, avoiding self-priority after the coordinated first-creator title.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Meaning and Explanation being/non-being",
+      "before": "cái đang có và cái không có",
+      "after": "hữu thể và phi hữu thể",
+      "reason": "Retain the ontological terms rather than narrow being to what is currently present.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.38 Meaning and Explanation ancient Person",
+      "before": "Đấng cổ xưa",
+      "after": "Nhân vị cổ xưa",
+      "reason": "Retain the explicit ancient-Person title.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.42 Meaning and Explanation unfailing one",
+      "before": "đấng bất biến",
+      "after": "đấng không bao giờ thất bại",
+      "reason": "Unfailing is not identical to unchanging.",
+      "occurrences": 2
+    },
+    {
+      "section": "11.42 Explanation",
+      "before": "những hành động thân mật quá trớn ấy",
+      "after": "những hành động thân mật ấy",
+      "reason": "All those acts of familiarity are covered without adding a separate excessive-degree limitation.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.44 Meaning father/son",
+      "before": "người cha bao dung cho con,",
+      "after": "người cha bao dung cho con trai,",
+      "reason": "The comparison explicitly names a son.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.44 Explanation father/son",
+      "before": "người cha với con,",
+      "after": "người cha với con trai,",
+      "reason": "Preserve the son in the repeated comparison.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.46 Meaning take form",
+      "before": "Hãy mang chính hình tướng bốn tay đó đi,",
+      "after": "Hãy hiện ra trong chính hình tướng bốn tay đó,",
+      "reason": "Arjuna requests adopting the form, not carrying that form away.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.53–54 Explanations and54 Meaning seen in truth",
+      "before": "nhìn thấy trong chân lý",
+      "after": "nhìn thấy một cách chân thực",
+      "reason": "In truth qualifies seeing Krishna rather than a location inside truth.",
+      "occurrences": 3
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata, introduction, all55 full Meaning/Explanation pairs in ranges1–14,15–28,29–42 and43–55, and both complete Sources. Exact corrections are authored and unapplied; no verified count advanced. The prior first-creator focus was consulted directly.",
+    "11.1–14 preserve Arjuna’s delusion dispelled through teaching, divine sourcehood/imperishability, the conditional request if Krishna judges him able, hundreds/thousands of varied forms and every named divine host. Sovereign form/yoga is distinguished from merely highest rank and from the highest-Person address. All moving/unmoving worlds gathered in one body, the granted divine eye, Sanjaya’s report to Dhritarashtra, ornaments/weapons/garlands/perfumes, all-facing infinity, the conditional thousand-sun likeness, diversity within unity, and Arjuna’s hair-standing wonder/bowing/joined hands remain.",
+    "11.15–28 retain Brahma on the lotus, sages and celestial serpents, innumerable bodily parts/no beginning-middle-end, crown/mace/discus as weapons, imperishable supreme reality, unfailing guardian and eternal Person. All space/directions, moon/sun eyes, universe-heating radiance, gods/sages/siddhas/heat-drinking ancestors, Arjuna’s fear and loss of peace/direction/refuge remain literal. Drona/Bhishma/Karna as the charioteer’s son, Dhritarashtra’s sons AND Arjuna’s own warriors enter the fanged mouths with HEADS CRUSHED TO PIECES. The river/ocean convergence remains.",
+    "11.29–42 retain the moth/flame destruction without adding a deliberate wish to die, devouring and licking all worlds, the identity/purpose question, TIME grown mighty destroying worlds even without Arjuna, and explicit orders to rise, kill and fight opponents already slain by Krishna. Savyasachin means wielding the bow with either hand. All named enemies, trembling/bowing, world delight/Rakshasa flight/siddha reverence remain.11.37 now queues both coordinated predicates: greater than Brahma AND himself the first creator, as required by pendingReviewFocus; Vietnamese remains on the uncorrected list until application and full verification. Being/non-being, ancient Person, pervasion, gods’ identities and thousandfold homage, and forgiveness for carelessness OR affection in private/public daily life remain.",
+    "11.43–55 preserve unparalleled father/teacher authority, all three forgiveness comparisons including father/SON, delight AND fear, the requested crowned/mace/discus FOUR-armed form versus THOUSAND arms, and Krishna’s favour/own yoga/unique recipient claim. Every excluded practice and the human-world qualification in48 remain, as do reassurance, the gentle HUMAN form, and the contextual sequence of52. WHICH practices cannot secure sight was already correct rather than ALL practices. Undivided devotion is clarified as exclusive, with knowing/seeing in truth/entering him all retained.55’s five conditions, highest aim and hostility toward NO being remain.",
+    "Both Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written transcription corrections, no imported modern upstream translation/commentary,1882VIII/XI public-domain Telang comparison and original English authorship. All3URLs, citations, identifiers, sourceHash and textSourceHash remain unchanged. English commentary and original Sanskrit remain unchanged."
+  ],
+  "comparedVersePairs": 55,
+  "reviewedAtSourceCommit": "5115cea7f792a4225ca41ef4c1b94611a1278b81",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

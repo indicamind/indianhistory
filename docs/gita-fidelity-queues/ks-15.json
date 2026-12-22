@@ -1,0 +1,98 @@
+{
+  "language": "ks",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "a611125b27dccffc1fab5832675c03ce917c44c21f90830e4cbf6b9af5d854f0",
+  "reviewedAtSourceCommit": "69c5086b527efb55e00897c6d914ae45d968798e",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Compared complete metadata/introduction, all20 full Meaning/Explanation pairs in ranges1–10 and11–20 and all5 complete Sources directly against unchanged approved English. Clarify English-source provenance excerpt/Explanation method/Source2; Meaning method already explicit. Restore SENSE OBJECTS15.2 bothblocks and15.9 Meaning rather than purposes/aims of senses, PAIN rather than sorrow15.5 bothblocks, PRECEDING notfollowingverse15.5/17, EXPERIENCER notexperiencedexpert15.9/16, and SEATED15.15 Meaning rather than onlydwelling. No other substantive departures found. Exact SHA-bound corrections queued; source manuscript unchanged and uncounted until application, source commit and current-source website/offline verification. Numbers, URLs, citations, hashes and identifiers retained.",
+    "15.1–6: ENDURINGASHVATTHA invertedROOTSABOVEBRANCHESBELOW/VEDICHYMNLEAVES, KNOWTREEKNOWVEDAS, source of world's spreadingexistence.2 BOTHBELOWABOVEbranches GUNASNOURISHED SENSEOBJECTSNEWSHOOTS notsensorypurposes, FURTHERROOTSBELOWHUMANWORLD ACTIONBINDING.3 FULLFORMBEGINNINGENDFIRMFOUNDATIONnotgraspedHERE, DEEPLYROOTEDmustCUTSTRONGNONATTACHMENTWEAPON, attachmentseverancestopsrepeatedbirth; continued4 THENstateNORETURNseek REFUGEPRIMALPERSONancientWORLDCOURSEsource, detachmentfollowedrefugenotsourceabolished.5 PRID EDELUSIONFREE ATTACHMENTFAULTCONQUERED SELFCONSTANT DESIRESTURNEDAWAY PLEASUREPAINOPPOSITESFREE→UNDELUDEDIMPERISHABLESTATE, preceding4destination.6 NEITHERSUNNOR MOONNORFIREilluminates/NORETURN/HISSUPREMEABODE versusworldordinarylights, laterradianceattributedHIM.",
+    "15.7–11: ETERNALPORTIONHIMbecomesLIVINGSELFWORLDBEINGSdrawsSENSES+MINDSIXTHbelongNATURE. AMSHAportionrelationquestion, SHANKARAapparentDIVISIONLIMITINGCONDITIONS SUPREMESELFPARTLESS versusRAMANUJAREALDEPENDENTCONSTITUENTLORDREALITY distinctaccounts.8 BODYLORDACQUIRESANDLEAVESbodyTAKESSENSESMIND asWINDCARRIESSCENTSfromSOURCES, SAMESELFcontinuityDEATHREBIRTH.9 ALLFIVE HEARINGSIGHTTOUCHTASTESMELL andMIND instruments SENSEOBJECTEXPERIENCE notaimfulfilment, SELFEXPERIENCERusingthem.10 DELUDEDNOTPERCEIVE DEPARTURESTAYEXPERIENCEINASSOCIATIONGUNAS, EYEKNOWLEDGEdoesPERCEIVE.11 STRIVINGYOGISseeSELFwithin, UNPREPAREDSELVESandDEFICIENTUNDERSTANDING doNOTEVENSTRIVING, effortNEEDSPREPARATIONDISCERNMENT noteffortaloneguarantee.",
+    "15.12–15: SUNradianceLIGHTSWHOLEWORLD MOONandFIREradianceALLHIS.13 ENTEREARTHHISPOWERsustainsBEINGS, SOMANOURISHINGSAPBECOMESNOURISHALLPLANTS, ExplanationSOMAUNDERSTOODHEREASMOON specificqualificationintact.14 UNIVERSALFIREWITHINLIVINGBODIES JOINEDPRANAAPANAvitalBREATHS DIGESTFOURFOODKINDS, traditionalMODESCONSUMPTION SUCHASCHEWINGDRINKINGLICKINGSUCKING all4andexamplequalifier, notclaimalltraditionsidenticalcategories.15 SEATEDEVERYONEHEART Meaning versusDWELLS Explanation, FROMHIMMEMORYKNOWLEDGEANDTHEIRDISAPPEARANCE/LOSS allthree, HIMALONEKNOWNthroughALLVEDAS/MAKERVEDANTA/KNOWERVEDAS, notsoftenedlossintoonlypositivelearning.",
+    "15.16–20: TWO personsPERISHABLEALLBEINGS andIMPERISHABLEUNCHANGING, preciseidentificationDEBATED. SHANKARAsecondUNMANIFESTCAUSALPOWER versusRAMANUJABOUNDANDLIBERATEDSELVES versusOTHERSCHANGINGBODIESENDURINGEXPERIENCER, allTHREEaccountsretained separatelynotmerged.17 ANOTHERHIGHESTPERSONDISTINCTBOTH, SUPREMESELFIMPERISHABLELORD ENTERSTHREEWORLDSSUSTAINS, surpassesPRECEDING16two notfollowing18categories.18 KRISHNAHIMSELFTRANSCENDSPERISHABLEHIGHEREVENIMPERISHABLE celebratedWORLDANDVEDA PURUSHOTTAMA, HIGHESTof3.19 UNDELUDEDKNOWHIMTHUS→KNOWWHOLE andWHOLEBEINGWORSHIP, completeDEVOTIONfromKNOWLEDGE notmerelyhonorifictitle.20 MOSTSECRETTEACHING understood→WISEandWHATTOBEACCOMPLISHEDACCOMPLISHED, tree/nonattachment/selfdivinerelationship/supremacyallgathered.",
+    "All5Sources retain all6URLs/citationmarkers, pinned classicalSanskritgita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/generatedIAST/localcorrections/no modernupstreamtranslationscommentaryimports/Unlicense. Telang1882SBEVIIIChapterXV publicdomainsequence/terminologycomparison originalEnglishprosetranslatedKashmiri notreproduction. ORIGINALSANSKRIT SHANKARARAMANUJA15.7 AMSHAdifferentdivineselfrelations; traditional15.16 perishable/imperishableidentificationsdifferandaredistinguished; traditional15.13–14 SOMAMOONFOURFOODMODES withSOMEVARIATIONCATEGORIES expresslyretained."
+  ],
+  "corrections": [
+    {
+      "before": "دنیاوی وجود کِس کُلِس، زِندٕ ذاتَس تہٕ اعلیٰ ترین ہستی متعلق ہر شلوکٕچ نوٚو لؠکھنہٕ آمٕژ معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "دنیاوی وجود کِس کُلِس، زِندٕ ذاتَس تہٕ اعلیٰ ترین ہستی متعلق ہر شلوک خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل نہٕ بلکہ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل تحریر۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "یَتھ حواسَن ہٕنٛدۍ مقصد نَوۍ کونپل چھِ",
+      "after": "یَتھ حسی چیزٕ نَوۍ کونپل چھِ",
+      "occurrences": 1
+    },
+    {
+      "before": "حواسَن ہٕنٛدۍ مقصد چھِ تِمن ہٕنٛدۍ نَوۍ کونپل",
+      "after": "حسی چیزٕ چھِ تِمن ہٕنٛدۍ نَوۍ کونپل",
+      "occurrences": 1
+    },
+    {
+      "before": "حواسَن ہٕنٛدؠن مقصدن ہُنٛد تجربہٕ",
+      "after": "حسی چیزن ہُنٛد تجربہٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "خوشی تہٕ غم ناوٕکؠن ضدن",
+      "after": "خوشی تہٕ دُکھ ناوٕکؠن ضدن",
+      "occurrences": 1
+    },
+    {
+      "before": "خوشی تہٕ غمٕکؠن ضدن",
+      "after": "خوشی تہٕ دُکھٕکؠن ضدن",
+      "occurrences": 1
+    },
+    {
+      "before": "پَتہٕ والِس شلوکَس منٛز اعلان کرنہٕ آمٕتِس منزلَس",
+      "after": "برونٛہہ گُزرمِتِس شلوکَس منٛز اعلان کرنہٕ آمٕتِس منزلَس",
+      "occurrences": 1
+    },
+    {
+      "before": "تِمن استعمال کرن وول تجربہٕ کار چھُ",
+      "after": "تِمن استعمال کرن وول تجربہٕ کرن وول چھُ",
+      "occurrences": 1
+    },
+    {
+      "before": "بہٕ چھُس ہر کٲنٛسہِ ہٕنٛدِس دِلَس منٛز بَسان۔",
+      "after": "بہٕ چھُس ہر کٲنٛسہِ ہٕنٛدِس دِلَس منٛز بیوٚٹھمُت۔",
+      "occurrences": 1
+    },
+    {
+      "before": "پائیدار تجربہٕ کارَس پؠٹھ",
+      "after": "پائیدار تجربہٕ کرن والِس پؠٹھ",
+      "occurrences": 1
+    },
+    {
+      "before": "پَتہٕ والِس شلوکَس منٛز الگ کرنہٕ آمٕتؠن دۄن زمرن",
+      "after": "برونٛہہ گُزرمِتِس شلوکَس منٛز الگ کرنہٕ آمٕتؠن دۄن زمرن",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter15."
+}

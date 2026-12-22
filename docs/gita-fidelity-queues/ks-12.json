@@ -1,0 +1,102 @@
+{
+  "language": "ks",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "2e0cfad9d9069d3969fc488d224ef3821f0c7733cee1a283e0a73775e2f03245",
+  "reviewedAtSourceCommit": "69c5086b527efb55e00897c6d914ae45d968798e",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Compared complete metadata/introduction, all20 full Meaning/Explanation pairs in ranges1–10 and11–20 and all3 complete Sources directly against unchanged approved English. Clarify original English prose translated into Kashmiri in excerpt/Explanation method/Source2. Restore IN ME rather than elliptical possessive MY INSIDE in12.2/7/8/9; deliverance FROM the death-bound ocean rather than merely IN it12.7 in all three clauses; inability rather than failed attempt12.10/11; ABOVE rather than BELOW in ALL THREE comparisons in12.12 Explanation, whose Meaning was already correct; mental possessiveness rather than legal possession12.13 both blocks; ALL UNDERTAKINGS12.16 rather than restricting renunciation to business. No other substantive departures found. Exact SHA-bound corrections queued; source unchanged and uncounted until application, source commit and current-source website/offline verification. All numbers, URLs, citations, hashes and identifiers retained.",
+    "12.1–5: Arjuna compares constantly devoted personal worshippers with worshippers of IMPERISHABLE UNMANIFEST, asking MOST ACCOMPLISHED yoga knowers. Krishna gives a definite judgement: MIND IN HIM, CONSTANT application, HIGHEST faith, most fully joined. ALL EIGHT descriptors of unmanifest are preserved: imperishable, indescribable, unmanifest, ALL-PERVADING, inconceivable, unchanging, unmoving, constant. SHANKARA reads unmanifest BRAHMAN; RAMANUJA the SELF DISTINCT FROM MATTER, separately attributed. Continued4 FULL SENSE restraint, EVERYWHERE equal understanding and ALL BEINGS WELFARE delight→THEY TOO HIM ALONE.5 GREATER difficulty of unmanifest for EMBODIED people repeated twice; not impossible or without attainment.",
+    "12.6–12: ALL ACTIONS surrendered HIM, HIM HIGHEST AIM, meditation HIM, UND IVIDED YOGA ANANYA no other aim; continued7 MINDS ABSORBED HIM→HE SOON DELIVERS FROM death-bound existence OCEAN, cycle birth/death release, not stays within it.8 BOTH MIND AND UNDERSTANDING in HIM ALONE→thereafter dwell HIM ALONE, NO DOUBT.9 IF cannot steady attention THEN ABHYASA repeated practice;10 IF cannot EVEN practice THEN highest concern ACTION FOR HIM→FULFILMENT;11 IF cannot EVEN THAT THEN REFUGE HIS YOGA, SELF GOVERNANCE, FRUITS OF ALL ACTIONS relinquish. These are successive capacity-dependent alternatives, not accusations of failed effort.12 KNOWLEDGE ABOVE PRACTICE, MEDITATION ABOVE KNOWLEDGE, FRUIT RENUNCIATION ABOVE MEDITATION and IMMEDIATE PEACE, all three inverted Explanation comparisons restored. SHANKARA praises relinquishment for one unable preceding disciplines; RAMANUJA detached action prepares knowledge/meditation NOT YET MASTERED. Keep both ranking AND distinct interpretive explanations, not rewrite the English to remove tension.",
+    "12.13–20: NO HATRED ANY BEING, FRIENDLY COMPASSIONATE, no POSSESSIVENESS or EGOISM, equal SUFFERING/HAPPINESS, forgiving; continued14 ALWAYS CONTENT YOGA disciplined SELF GOVERNED FIRM RESOLVE/MIND UNDERSTANDING offered HIM→DEAR.15 BOTH WORLD NOT DISTRESSED BY HIM AND HE NOT DISTRESSED BY WORLD, ELATION/RESENTMENT Meaning versus ELATION/INTOLERANCE Explanation, FEAR/AGITATION free.16 free DEMANDS Meaning/EXPECTATION Explanation, PURE CAPABLE IMPARTIAL UNTROUBLED, ALL UNDERTAKINGS renounced, not just commercial undertakings.17 no EXULT/HATE/GRIEVE/LONG, GOOD AND BAD both relinquished with devotion.18 enemy/FRIEND honour/DISHONOUR cold/HEAT happiness/SUFFERING all FOUR pairs equal, NO ATTACHMENT.19 BLAME/PRAISE equal, RESTRAINED SPEECH Meaning versus SILENCE MAUNI Explanation, whatever comes CONTENT, NO FIXED ABODE ANIKETA, STEADY UNDERSTANDING/DEVOTED, all retained.20 FAITHFULLY life-giving DHARMA as TAUGHT, HIM HIGHEST AIM→EXCEEDINGLY DEAR; nectar-like Explanation and preceding qualities integrated.",
+    "All3Sources retain all5URLs/citationmarkers: gita/gita pinned Sanskrit c6fce39595445768876ddbb8d1268a9c935e1d2b, local corrections/generatedIAST/no modern upstream translations or commentary import/Unlicense. Telang1882 SBEVIII ChapterXII public-domain sequence/terminology comparison with original English prose translated into Kashmiri. ORIGINAL Sanskrit SHANKARA/RAMANUJA Chapter12 differing UNMANIFEST identifications12.1–4 inform12.3, practical comparisons read immediate sequence, modern research-site translations NOT REPRODUCED, specific12.12 commentary link retained."
+  ],
+  "corrections": [
+    {
+      "before": "بھکتی، مشق کرنہٕ خٲطرٕ مختلف صلاحیتن تہٕ بھکتی سٕنٛدِس زندگی گزارنٕکِس طریقَس متعلق تمام 20 شلوکن ہُنٛد اصل معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "بھکتی، مشق کرنہٕ خٲطرٕ مختلف صلاحیتن تہٕ بھکتی سٕنٛدِس زندگی گزارنٕکِس طریقَس متعلق تمام 20 شلوکن خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل تحریر، نہ کہِ تیلنگ سٕنٛدِ ترجمٕچ نقل۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہ کہِ تیلنگ سٕنٛدِ ترجمٕچ نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "میٛانِس اندَر",
+      "after": "مےٚ منٛز",
+      "occurrences": 6
+    },
+    {
+      "before": "مرن والِس وجود کِس سمندرَس منٛز نجات دِنہٕ",
+      "after": "مرن والِس وجود کِس سمندرہٕ نِش نجات دِنہٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "موتَس سۭتۍ جُڑِتھ وجود کِس سمندرَس منٛز نجات دِنہٕ",
+      "after": "موتَس سۭتۍ جُڑِتھ وجود کِس سمندرہٕ نِش نجات دِنہٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "چکرَس نُمائندگی کران یَتھ منٛز یہٕ نجات تِمن آزاد کران چھِ",
+      "after": "چکرَس نُمائندگی کران یَتھ نِش یہٕ نجات تِمن آزاد کران چھِ",
+      "occurrences": 1
+    },
+    {
+      "before": "مشق کرنَس منٛز تہِ ناکام چھُکھ",
+      "after": "مشق کٔرِتھ تہِ ہٮ۪کَکھ نہٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "اگر ژٕ یہِ تہِ کرنَس منٛز ناکام چھُکھ،",
+      "after": "اگر ژٕ یہِ تہِ کٔرِتھ ہٮ۪کَکھ نہٕ،",
+      "occurrences": 1
+    },
+    {
+      "before": "کھۄتہٕ بۄنہٕ کُن",
+      "after": "کھۄتہٕ تھوٚد",
+      "occurrences": 3
+    },
+    {
+      "before": "ملکیت تہٕ انانیتہٕ نِش آزاد",
+      "after": "ملکیت کِس احساسہٕ تہٕ انانیتہٕ نِش آزاد",
+      "occurrences": 1
+    },
+    {
+      "before": "تٔمِس منٛز چھُ نہٕ ملکیت یا انانیت",
+      "after": "تٔمِس منٛز چھُ نہٕ ملکیتُک احساس یا انانیت",
+      "occurrences": 1
+    },
+    {
+      "before": "تمام کاروبار",
+      "after": "تمام شروع کرنہٕ آمٕتۍ کامہٕ",
+      "occurrences": 2
+    },
+    {
+      "before": "کاروبارن ہُنٛد ترک کرُن",
+      "after": "شروع کرنہٕ آمٕتؠن کامن ہُنٛد ترک کرُن",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter12."
+}

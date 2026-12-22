@@ -1,0 +1,97 @@
+{
+  "language": "ks",
+  "chapter": 14,
+  "versePairs": 27,
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-14.md",
+  "translationSha256BeforeCorrections": "edb3cdbe266f2c439bb813f67bf8bf4a8b1e06d834f6cc7db49281468dd08785",
+  "reviewedAtSourceCommit": "69c5086b527efb55e00897c6d914ae45d968798e",
+  "completeProseCompared": true,
+  "comparedVersePairs": 27,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all27 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Compared complete metadata/introduction, all27 full Meaning/Explanation pairs in ranges1–9,10–18,19–27 and all3 complete Sources directly against unchanged approved English. Clarify English provenance in excerpt/Explanation method/Source2. Restore PRECEDING account14.16, PRECEDING chapter14.19, PRECEDING verse14.23, PRECEDING verses14.26 and PREVIOUS verse14.27 rather than later/following; leave actual next-verse references unchanged. Restore LOWEST tamasic operation14.18 bothblocks, PAIN rather than sorrow14.24 bothblocks, SELF-DRIVEN undertakings14.25 rather than selfish campaigns and generic ALL UNDERTAKINGS in its Explanation. No other substantive departures found. Exact SHA-bound corrections queued; manuscript unchanged and uncounted before application, source commit and current-source website/offline verification. Numbers, URLs, citations, hashes and identifiers retained.",
+    "14.1–9: HIGHEST/BESTKNOWLEDGE AGAIN, ALLSAGES reachedSUPREMEPERFECTION, natureTHREEQUALITIES bindIMPERISHABLEembodiedself.2 KNOWLEDGErefuge/SADHARMYA LIKENESSHISNATURE notidentitysubstitution, NOBIRTHCREATION/NODISTRESSDISSOLUTION recurringcosmiccyclefreedom.3 GREATBRAHMAN generativeNATUREWOMB/HIMSEED→ALLBEINGS,4 ALLWOMBSALLFORMS GREATBRAHMANcommonwomb HIMSEEDGIVINGFATHER despitebirthdifferences.5 SATTVARAJASTAMAS NATUREBORNbindIMPERISHABLESELF WITHINBODY, imperishabilityALONEnotfreedom.6 SATTVAPUREILLUMINATINGNODISORDER YET HAPPINESSANDKNOWLEDGEATTACHMENTBIND, stillmusttranscend.7 RAJASPASSIONwithCRAVINGATTACHMENT bindsACTIONattachment/desiresresults.8 TAMASIGNORANCEBORN ALLembodiedDELUSION, bindsHEEDLESSNESSLAZINESSSLEEP.9 respectiveHAPPINESSACTIONHEEDLESSNESS attachments, TAMASCOVERSKNOWLEDGE.",
+    "14.10–18: ALLTHREE alternatelyovercomeotherTWO, nofixedpermanentdomination.11 KNOWLEDGELIGHTALLBODYGATES SENSES→SATTVAINCREASE.12 RAJASGREEDOUTWARDACTIVITYWORKUNDERTAKINGSRESTLESSNESSCRAVING all5signs.13 TAMASNOILLUMINATIONINACTIVITYHEEDLESSNESSDELUSION all4.14 DEATHSATTVA→PUREWORLDShighestKNOWERS, favourableYETnotfinalbeyondallgunasliberation.15 DEATHRAJAS→ACTIONATTACHEDPEOPLE, DEATHTAMAS→DELUDEDBIRTHS withoutnewanimaltaxonomyadded.16 GOODACTIONPURESATTVICFRUIT, RAJASSUFFERING TAMASIGNORANCE, goodactionstillINSIDEthreefoldclassification notliberation.17 SATTVAKNOWLEDGERAJASGREEDTAMASHEEDLESSNESSDELUSIONIGNORANCE all5mappedcorrectly.18 SATTVAUPWARD RAJASMIDDLE TAMASLOWESTOPERATIONDOWNWARD, hierarchy retained, lowestsuperlativeexplicitbothblocks.",
+    "14.19–27: SEERNONEAGENTAPARTGUNAS andKNOWBEYOND→HISSTATE, link PRECEDING13 natureAGENTselfNONAGENT notfuturechapter.20 THREEGUNASBODYPRODUCE/transcend→BIRTHDEATHOLDAGESUFFERINGFREE IMMORTALITY wholecycle.21 ARJUNAALLTHREEQUESTIONS SIGNSCONDUCTHOWTRANSCEND, likeChapter2settledwisdom.22 NOHATEILLUMINATIONACTIVITYDELUSIONwhenARISE/NOLONGwhenCEASE, allTHREEeffectsnotonlypleasantstates.23 IMPARTIALWITNESSUNSHAKEN/GUNASTHEMSELVESOPERATE, notselfidentified, preceding22notfollowing24.24 SELFESTABLISHEDPLEASUREPAIN, EARTHLUMPSTONEGOLD equalmaterialregard, PLEASANTUNPLEASANTsteadiness/BLAMEPERSONALPRAISEequal.25 HONOURDISHONOUR friendENEMYsidesEQUAL ALLSELF-DRIVENUNDERTAKINGSrelinquished, Explanationdesire-drivenINITIATIVESfruitbinding notonlypoliticalcampaigns.26 UNWAVERINGBHAKTIYOGASERVICEHIM→BEYONDGUNAS FITFORBRAHMANSTATE, notunqualifiedimmediateidentity;samefreedomasPRECEDINGverses.27 H IMFOUNDATIONIMMORTALIMPERISHABLEBRAHMAN EVERLASTINGDHARMA COMPLETEHAPPINESS. SHANKARAinnerSELFrecognizedSUPREMESELFthroughKNOWLEDGE versusRAMANUJALORDbasisLIBERATEDSTATEandHAPPINESSthroughUNWAVERINGDEVOTIONREFUGE, bothdistinctexplanationsofPREVIOUS26promise retained.",
+    "All3Sources retain all4URLs/citationmarkers: pinned classicalSanskritgita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/generatedIAST/localcorrections/no modernupstreamtranslationcommentaryimports/Unlicense. Telang1882SBEVIIIChapterXIV publicdomainsequence/terminologycomparison originalEnglishprosetranslatedKashmiri notreproduction. ORIGINALSANSKRITSHANKARARAMANUJA14.27 differKRISHNAFOUNDATIONBRAHMANandLIBERATION accounts, sourceclaimnotmergedorsanitised."
+  ],
+  "corrections": [
+    {
+      "before": "فطرتٕکؠن گُنن تہٕ تِمن نِشہٕ نؠبر آزٲدی متعلق ہر شلوکٕچ نوٚو لؠکھنہٕ آمٕژ معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "فطرتٕکؠن گُنن تہٕ تِمن نِشہٕ نؠبر آزٲدی متعلق ہر شلوک خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل نہٕ بلکہ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل تحریر۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "موت پتٕکؠن نتیجن ہُنٛد پَتہٕ وول بیان",
+      "after": "موت پتٕکؠن نتیجن ہُنٛد برونٛہہ دِنہٕ آمُت بیان",
+      "occurrences": 1
+    },
+    {
+      "before": "تمسٕکِس بۄنِمِس عملَس منٛز",
+      "after": "تمسٕکِس سارِنٕے کھۄتہٕ بۄنِمِس عملَس منٛز",
+      "occurrences": 1
+    },
+    {
+      "before": "تمسٕکؠن بۄنِمؠن عملن منٛز",
+      "after": "تمسٕکؠن سارِنٕے کھۄتہٕ بۄنِمؠن عملن منٛز",
+      "occurrences": 1
+    },
+    {
+      "before": "پَتہٕ والِس بابَس منٛز فاعل طور فطرت",
+      "after": "برونٛہہ گُزرمِتِس بابَس منٛز فاعل طور فطرت",
+      "occurrences": 1
+    },
+    {
+      "before": "یہٕ استقامت چھِ پَتہٕ والِس شلوکَس منٛز",
+      "after": "یہٕ استقامت چھِ برونٛہہ گُزرمِتِس شلوکَس منٛز",
+      "occurrences": 1
+    },
+    {
+      "before": "خوشی تہٕ غمَس منٛز برابر",
+      "after": "خوشی تہٕ دُکھَس منٛز برابر",
+      "occurrences": 2
+    },
+    {
+      "before": "سٲرِنٕے خود غرضانہٕ مہمات ترٲوۍ مٕتۍ چھِ",
+      "after": "پَننؠن خواہشن پؠٹھ مبنی سٲری کامہٕ ترٲوۍ مٕتۍ چھِ",
+      "occurrences": 1
+    },
+    {
+      "before": "شخصَن چھِ سٲری مہمات تہِ ترٲوۍ مٕتۍ",
+      "after": "شخصَن چھِ سٲری شروع کرنہٕ آمٕتۍ کامہٕ تہِ ترٲوۍ مٕتۍ",
+      "occurrences": 1
+    },
+    {
+      "before": "یۄس پَتہٕ والؠن شلوکن منٛز بیان کرنہٕ آمٕژ چھِ",
+      "after": "یۄس برونٛہہ گُزرمِتؠن شلوکن منٛز بیان کرنہٕ آمٕژ چھِ",
+      "occurrences": 1
+    },
+    {
+      "before": "پَتہٕ والِس شلوکٕکِس وعدٕچِس وضاحت کران",
+      "after": "برونٛہہ گُزرمِتِس شلوکٕکِس وعدٕچِس وضاحت کران",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter14."
+}

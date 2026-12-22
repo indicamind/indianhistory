@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 4: la conoscenza che trasforma l’azione'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di tutti i 42
-  versi su manifestazione divina, offerta e conoscenza liberatrice.
+  Una traduzione italiana della resa originale inglese del significato e della spiegazione
+  contestuale di tutti i 42 versi su manifestazione divina, offerta e conoscenza liberatrice.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
 tags:
@@ -15,13 +15,13 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna descrive l’antica trasmissione dello yoga e le proprie ripetute manifestazioni per proteggere i buoni, distruggere i malvagi e ristabilire il dharma. Spiega l’azione e la non-azione, varie forme di sacrificio e la conoscenza che brucia il karma. Arjuna riceve l’istruzione di ottenere la conoscenza da coloro che hanno visto la verità e di recidere il proprio dubbio.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
 
 ## 4.1
 
 ### Significato
 
-Il Signore disse: Ho insegnato questo yoga imperituro a Vivasvan; Vivasvan lo insegnò a Manu, e Manu lo trasmise a Ikshvaku.
+Il Signore disse: Ho insegnato questo yoga duraturo a Vivasvan; Vivasvan lo insegnò a Manu, e Manu lo trasmise a Ikshvaku.
 
 ### Spiegazione
 
@@ -31,7 +31,7 @@ Krishna dice di aver insegnato questo yoga imperituro a Vivasvan, il dio del sol
 
 ### Significato
 
-Ricevuto così per successione, i saggi regali conoscevano questo yoga. Nel lungo corso del tempo, quello yoga andò perduto qui, tormentatore dei nemici.
+I saggi regali conobbero questo yoga, ricevuto in questo modo attraverso la successione. Nel lungo corso del tempo, quello yoga andò perduto qui, tormentatore dei nemici.
 
 ### Spiegazione
 
@@ -71,7 +71,7 @@ Krishna risponde all’interno della trattazione del capitolo sulle nascite ripe
 
 ### Significato
 
-Sebbene non nato, di essere imperituro e Signore delle creature, mi manifesto mediante il mio proprio potere, presiedendo sulla mia stessa natura.
+Sebbene non nato, imperituro nel mio essere e Signore delle creature, mi manifesto mediante il mio proprio potere, presiedendo alla mia stessa natura.
 
 ### Spiegazione
 
@@ -195,7 +195,7 @@ Chi vede inazione nell’azione e azione nell’inazione è saggio tra gli uomin
 
 ### Spiegazione
 
-La persona saggia vede inazione dentro l’azione e azione dentro l’inazione. La distinzione riguarda il vero carattere dell’essere agente anziché la mera presenza o assenza di movimento corporeo. I versi seguenti descrivono il conoscente che continua ad agire pur essendo libero dal desiderio, dall’attaccamento e dagli effetti vincolanti dell’azione.
+La persona saggia vede inazione dentro l’azione e azione dentro l’inazione. La distinzione riguarda il vero carattere dell’essere agente anziché la mera presenza o assenza di movimento corporeo. I versi seguenti descrivono chi conosce e continua ad agire pur essendo libero dal desiderio, dall’attaccamento e dagli effetti vincolanti dell’azione.
 
 ## 4.19
 
@@ -211,7 +211,7 @@ Le imprese del saggio sono libere dai desideri e dalle intenzioni formate intorn
 
 ### Significato
 
-Avendo abbandonato l’attaccamento ai frutti dell’azione, sempre appagato e non dipendendo da alcun sostegno esterno per il compimento, non si fa nulla affatto pur essendo pienamente impegnati nell’azione.
+Avendo abbandonato l’attaccamento ai frutti dell’azione, sempre appagato e non dipendendo da alcun sostegno esterno per il proprio appagamento, non si fa nulla affatto pur essendo pienamente impegnati nell’azione.
 
 ### Spiegazione
 
@@ -241,7 +241,7 @@ Diverse fonti consuete di agitazione vengono riunite: acquisizione, contrasti do
 
 ### Significato
 
-Per colui il cui attaccamento è svanito, che è libero, la cui mente è salda nella conoscenza e che agisce come un’offerta, l’azione si dissolve completamente.
+Per colui il cui attaccamento è svanito, che è libero, la cui mente è salda nella conoscenza e che compie l’azione come un’offerta, l’azione si dissolve completamente.
 
 ### Spiegazione
 
@@ -281,11 +281,11 @@ I sensi stessi vengono offerti nei fuochi del contenimento in un sacrificio. In 
 
 ### Significato
 
-Altri offrono tutte le attività dei sensi e i soffi vitali nel fuoco dell’autocontrollo attraverso lo yoga, acceso dalla conoscenza.
+Altri offrono tutte le attività dei sensi e dei soffi vitali nel fuoco dell’autocontrollo attraverso lo yoga, acceso dalla conoscenza.
 
 ### Spiegazione
 
-Tutte le attività dei sensi e i soffi vitali vengono offerti nel fuoco dell’autocontrollo yogico. La conoscenza accende questo fuoco. Il sacrificio abbraccia insieme le operazioni sensoriali e vitali, anziché un solo senso o un solo oggetto.
+Tutte le attività dei sensi e dei soffi vitali vengono offerti nel fuoco dell’autocontrollo yogico. La conoscenza accende questo fuoco. Il sacrificio abbraccia insieme le operazioni sensoriali e vitali, anziché un solo senso o un solo oggetto.
 
 ## 4.28
 
@@ -301,7 +301,7 @@ I sacrifici qui nominati consistono in beni materiali, austerità, yoga, studio 
 
 ### Significato
 
-Alcuni dediti alla regolazione del respiro offrono *prāṇa* in *apāna*, e altri *apāna* in *prāṇa*, trattenendo in controllo i movimenti di *prāṇa* e *apāna*.
+Alcuni dediti alla regolazione del respiro offrono *prāṇa* in *apāna*, e altri *apāna* in *prāṇa*, tenendo sotto controllo i movimenti di *prāṇa* e *apāna*.
 
 ### Spiegazione
 
@@ -441,6 +441,6 @@ Krishna ordina ad Arjuna di recidere il dubbio nato dall’ignoranza con la spad
 
 1. **Bhagavad Gita, capitolo 4, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni moderne e i commenti della raccolta d’origine non sono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo IV.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti sono stesura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo IV.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
 
 3. **Shankara e Ramanuja, commenti sanscriti a Bhagavad Gita 4.6.** Le loro trattazioni distinguono la manifestazione divina dalla nascita ordinaria condizionata dal karma, pur divergendo sulla sua natura precisa. Il confronto in 4.6 si basa sul loro commento sanscrito, anziché su commenti moderni riprodotti. [Commenti tradizionali](https://www.bhagavadgita.eu/en/?p=3033).

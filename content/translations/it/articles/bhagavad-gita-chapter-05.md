@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 5: la rinuncia nell’azione'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di tutti i 29
-  versi su rinuncia, visione equanime e libertà interiore.
+  Una traduzione italiana della resa originale inglese del significato e della spiegazione
+  contestuale di tutti i 29 versi su rinuncia, visione equanime e libertà interiore.
 scriptureChapterFor: bhagavad-gita
 chapter: 5
 tags:
@@ -15,7 +15,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna chiede se sia migliore la rinuncia o lo yoga dell’azione. Krishna loda entrambi, ma definisce superiore il karma-yoga, poi spiega la rinuncia, il non essere agente e la libertà dai frutti dell’azione. Il capitolo descrive la visione equanime, l’abbandono del compiacimento nei piaceri sensoriali e la liberazione in Brahman. Si conclude con Krishna che si identifica come il fruitore del sacrificio e dell’ascesi, Signore di tutti i mondi e amico di tutti gli esseri.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali nominate sono distinte quando divergono. [1–2]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali nominate sono distinte quando divergono. [1–2]
 
 ## 5.1
 
@@ -105,13 +105,13 @@ Anche mentre parla, lascia andare, prende, apre e chiude gli occhi, il conoscito
 
 ### Spiegazione
 
-Parlare, espellere, afferrare e aprire o chiudere gli occhi completano l’elenco iniziato in 5.8. Il conoscitore comprende queste funzioni come l’operare dei sensi tra i loro oggetti. L’affermazione riguarda il non essere agente del sé durante la continua attività corporea.
+Parlare, espellere gli escrementi, afferrare e aprire o chiudere gli occhi completano l’elenco iniziato in 5.8. Il conoscitore comprende queste funzioni come l’operare dei sensi tra i loro oggetti. L’affermazione riguarda il non essere agente del sé durante la continua attività corporea.
 
 ## 5.10
 
 ### Significato
 
-Chi ripone le azioni in Brahman e agisce dopo aver abbandonato l’attaccamento non è macchiato dal mal fare, proprio come una foglia di loto non è bagnata dall’acqua.
+Chi ripone le azioni in Brahman e agisce dopo aver abbandonato l’attaccamento non è macchiato dalla colpa, proprio come una foglia di loto non è bagnata dall’acqua.
 
 ### Spiegazione
 
@@ -151,7 +151,7 @@ La città dalle nove porte è il corpo: due occhi, due orecchie, due narici, la 
 
 ### Significato
 
-Il signore non crea né l’essere agente né le azioni del mondo, né l’unione dell’azione con il suo frutto. Piuttosto, opera la propria natura condizionata.
+Il signore non crea né l’essere agente né le azioni del mondo, né l’unione dell’azione con il suo frutto. Piuttosto, è la natura condizionata dell’individuo a operare.
 
 ### Spiegazione
 
@@ -245,7 +245,7 @@ Chi sa resistere, qui e prima di lasciare il corpo, all’impeto che sorge dal d
 
 ### Spiegazione
 
-La forza del desiderio e dell’ira deve essere sostenuta qui, prima che il corpo sia lasciato alla morte. La persona che regge questa forza è chiamata yogin e persona felice. Krishna colloca la padronanza richiesta entro la presente vita incarnata.
+Occorre resistere qui alla forza del desiderio e dell’ira, prima che il corpo sia lasciato alla morte. La persona che resiste a questa forza è chiamata yogin e persona felice. Krishna colloca la padronanza richiesta entro la presente vita incarnata.
 
 ## 5.24
 
@@ -311,4 +311,4 @@ Il capitolo si conclude identificando personalmente Krishna entro l’ordine sac
 
 1. **Bhagavad Gita, capitolo 5, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Traduzioni e commenti moderni della fonte originaria non vengono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo V.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni sopra riportati sono stesura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo V.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni sopra riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).

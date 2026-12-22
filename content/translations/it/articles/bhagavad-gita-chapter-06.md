@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 6: addestrare la mente'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di tutti i 47
-  versi su meditazione, saldezza, visione uguale e devozione.
+  Una traduzione italiana della resa originale inglese del significato e della spiegazione
+  contestuale di tutti i 47 versi su meditazione, saldezza, visione uguale e devozione.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -15,7 +15,7 @@ sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 
 Krishna descrive la rinuncia e lo yoga, il dominio di sé, la preparazione alla meditazione, la postura, la moderazione e la concentrazione ripetuta sul sé. Arjuna chiede come possa essere frenata la mente inquieta e che cosa accada a un praticante il cui yoga resti incompiuto. Krishna risponde attraverso la pratica, il distacco e la rinascita in famiglie favorevoli, e conclude chiamando il più pienamente unito lo yogin fedele devoto a lui.
 
-Ogni **Significato** rende il sanscrito in italiano a partire dal testo inglese. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–4]
+Ogni **Significato** rende il sanscrito in italiano a partire dal testo inglese. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–4]
 
 ## 6.1
 
@@ -131,11 +131,11 @@ Il seggio deve essere saldo, in un luogo pulito e né troppo alto né troppo bas
 
 ### Significato
 
-Seduto lì, rendendo la mente unidirezionale e governando le attività della mente e dei sensi, si deve praticare lo yoga per la purificazione interiore.
+Seduto lì, concentrando la mente su un solo punto e governando le attività della mente e dei sensi, si deve praticare lo yoga per la purificazione interiore.
 
 ### Spiegazione
 
-Sul seggio preparato, lo yogin rende la mente unidirezionale e frena le attività della mente e dei sensi. Lo scopo dichiarato è la purificazione del sé. Le istruzioni riguardano sia il raccoglimento dell’attenzione sia il controllo delle facoltà durante lo yoga.
+Sul seggio preparato, lo yogin concentra la mente su un solo punto e frena le attività della mente e dei sensi. Lo scopo dichiarato è la purificazione del sé. Le istruzioni riguardano sia il raccoglimento dell’attenzione sia il controllo delle facoltà durante lo yoga.
 
 ## 6.13
 
@@ -151,7 +151,7 @@ Il corpo, la testa e il collo sono tenuti diritti, allineati e immobili. Lo yogi
 
 ### Significato
 
-Pacificato, libero dalla paura e saldo nel voto di disciplina celibe, governando la mente e dirigendo il pensiero verso di me, lo yogin deve sedere con me come fine supremo.
+Pacificato, libero dalla paura e saldo nel voto di disciplina nella continenza sessuale, governando la mente e dirigendo il pensiero verso di me, lo yogin deve sedere con me come fine supremo.
 
 ### Spiegazione
 
@@ -381,7 +381,7 @@ Krishna giudica lo yoga difficile per la persona priva di autocontrollo. Per la 
 
 ### Significato
 
-Arjuna disse: Che cosa diviene di chi ha fiducia ma perseveranza insufficiente, la cui mente decade dallo yoga prima di raggiungerne la perfezione, Krishna?
+Arjuna disse: Che cosa accade a chi ha fiducia ma perseveranza insufficiente, la cui mente decade dallo yoga prima di raggiungerne la perfezione, Krishna?
 
 ### Spiegazione
 
@@ -411,7 +411,7 @@ Arjuna chiede a Krishna di rimuovere completamente il dubbio e dice che nessun a
 
 ### Significato
 
-Il Signore disse: Partha, non vi è distruzione per quella persona né qui né nell’aldilà. Nessuno che compie ciò che è bene va verso una sorte malvagia, caro amico.
+Il Signore disse: Partha, non vi è distruzione per quella persona né qui né nell’aldilà. Nessuno che compie ciò che è bene va verso una sorte malvagia, o caro.
 
 ### Spiegazione
 
@@ -491,7 +491,7 @@ Il capitolo si chiude dando alla sua descrizione più alta un centro devozionale
 
 1. **Bhagavad Gita, capitolo 6, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Traduzioni e commenti moderni a monte non vengono importati. [Fonte sanscrita nella revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo VI.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti sono stesura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo VI.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
 3. **Shankara e Ramanuja, commenti sanscriti a Bhagavad Gita 6.29.** Il confronto riguarda la lettura non duale del sé e Brahman e la lettura centrata sulla somiglianza essenziale dei sé oltre le differenze incarnate. [Commenti tradizionali a 6.29](https://www.bhagavadgita.eu/en/?p=3487).
 

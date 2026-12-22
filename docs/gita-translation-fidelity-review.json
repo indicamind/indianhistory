@@ -13046,19 +13046,14 @@
   ],
   "nextReview": {
     "language": "it",
-    "chapter": 4,
-    "completedRanges": [
-      "complete metadata/introduction comparison",
-      "all42 complete Meaning/Explanation pairs",
-      "all3 complete Sources",
-      "SHA-bound correction queue saved"
-    ],
+    "chapter": 7,
+    "completedRanges": [],
     "remainingRanges": [
-      "apply queued corrections",
+      "full comparison of metadata, introduction, all30 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
       "commit corrected source first then verify"
     ],
-    "countedAsReviewed": false,
-    "nextUncomparedChapter": 5
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -17771,10 +17766,36 @@
       "comparedVersePairs": 42,
       "queueFile": "docs/gita-fidelity-queues/it-04.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter4."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass."
+    },
+    {
+      "language": "it",
+      "chapter": 5,
+      "versePairs": 29,
+      "completeProseCompared": true,
+      "comparedVersePairs": 29,
+      "queueFile": "docs/gita-fidelity-queues/it-05.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass."
+    },
+    {
+      "language": "it",
+      "chapter": 6,
+      "versePairs": 47,
+      "completeProseCompared": true,
+      "comparedVersePairs": 47,
+      "queueFile": "docs/gita-fidelity-queues/it-06.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass."
     }
   ],
   "hebrewEdition": {
@@ -18125,5 +18146,19 @@
     "fullMeaningAndExplanationOfflineSearches": 1402,
     "normalAndDevModesVerified": true,
     "offlineVerified": true
+  },
+  "pendingVerification": {
+    "language": "it",
+    "chapters": [
+      4,
+      5,
+      6
+    ],
+    "versePairs": 118,
+    "completeProseCompared": true,
+    "correctionsApplied": true,
+    "countedAsReviewed": false,
+    "sourceCommitBaseline": "a44f930792612d159e50d9dd5f00944767db9107",
+    "nextAction": "Commit corrected source first, then verify the complete current app and offline package. Existing507-manuscript checkpoint remains the verified count."
   }
 }

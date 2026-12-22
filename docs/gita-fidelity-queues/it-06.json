@@ -10,7 +10,7 @@
   "completeProseCompared": true,
   "comparedVersePairs": 47,
   "correctionsApplied": true,
-  "countedAsReviewed": false,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all4 complete Sources"
   ],
   "findings": [
-    "Directly compared title, excerpt, tags, identifiers, whole introduction, all47 complete Meaning/Explanation pairs in ranges1–12,13–24,25–36,37–47, and all4 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, Explanation method and Source2; Meaning method already explicitly names English. Make one-pointed attention natural rather than physical unidirectionality in BOTH6.12 blocks; explicitly retain SEXUAL CONTINENCE in celibate discipline6.14 instead of celibe, which can only mean unmarried; repair what-becomes-of question6.37 and remove added friend from dear-one address6.40. No other semantic departures found. Corrections queued, manuscript unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Directly compared title, excerpt, tags, identifiers, whole introduction, all47 complete Meaning/Explanation pairs in ranges1–12,13–24,25–36,37–47, and all4 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, Explanation method and Source2; Meaning method already explicitly names English. Make one-pointed attention natural rather than physical unidirectionality in BOTH6.12 blocks; explicitly retain SEXUAL CONTINENCE in celibate discipline6.14 instead of celibe, which can only mean unmarried; repair what-becomes-of question6.37 and remove added friend from dear-one address6.40. No other semantic departures found. Corrections applied and committed as bb70030eee24b8df5cd776fc4bd07b41c93f36d7; renewed full current-source verification passed at ce6b6b6058195a85e361f9602adb6e50b9062134.",
     "Metadata/introduction preserve training mind47 verses meditation/steadiness/equal vision/DEVOTION, renunciation/yoga/self control/preparation/posture/moderation/repeated self concentration, restless-mind restraint and INCOMPLETE practice fate, practice/DISPASSION/favourable family REBIRTH, faithful KRISHNA-devoted most fully joined.1–4 prescribed action NO dependence fruits true renunciant/yogin not MERELY leaving household SACRED FIRE or stopping activity; sankalpa desired-result intentions relinquishment NECESSARY to yoga; SAME contemplative preparing uses ACTION then ESTABLISHED uses sama STILLNESS not impossible contradictory commands; no attachment to objects OR actions/ALL desire-shaped intentions.",
     "6.5–12 preserve self raises SELF THROUGH SELF/not sink, BOTH friend AND enemy, repeated atman person AND faculties CAN denote, mastered self friend versus unmastered enemy. Peaceful selfmastered PARAMATMAN firmly present in THREE paired bodily/social/emotional experiences cold-heat/pleasure-pain/honour-dishonour. Knowledge AND REALISED understanding satisfaction/equal earth clod-stone-GOLD/senses controlled; ALL9 relationship classes wellwishers/friends/ENEMIES/indifferent/mediators/DISLIKED/relatives/GOOD/WRONGDOERS no partiality. Continual seclusion ALONE/mindSELF governed/no expectation/possessive accumulation Meaning versus possessions Explanation. Clean firm seat NEITHER tooHIGH norLOW, cloth ABOVE skin above KUSHA grass, not substituting materials. On seat ONE-POINTED mind AND allmind/senseACTIVITIES controlled for inward/selfPURIFICATION.",
     "6.13–24 preserve BODY HEAD NECK upright ALIGNED STEADY/immobile/NO lookingaround/gaze NOSETIP, peaceful/noFEAR/firm CELIBATE CONTINENCE vow/brahmacarya ascetic context, thought directed KRISHNA and HIM HIGHEST AIM/mat-para devotional living not posture only. Continual governed mind→peace LIBERATION CULMINATION FOUNDATION KRISHNA. NO excess food NOR NO food, NO excess SLEEP NOR continualWAKE; measured food/RECREATION/ACTION effort/SLEEP/WAKE ALL, yoga DESTROYS suffering. SelfALONE rest thoroughlycontrolledmind no ALL objectlonging. Windless LAMP luminoussteady not EXTINGUISHED, yoga SELF.6.20–23 quiet mind/self seesSELF THROUGHSELF/appagamento, ultimate happiness UNDERSTANDING apprehended BEYOND senses/TRUTH notdepart, no GREATER gain/not shaken EVEN GREAT suffering, yoga VIYOGA separation from sufferingassociation/firm determination/no discouragement. ALL desires from mentalprojective sankalpa renounced WITHOUT EXCEPTION, wholeSENSEgroup allSIDES controlled byMIND.",
@@ -70,8 +70,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
-  "verificationPassed": false,
+  "nextAction": "Complete comparison, corrections/source commit and renewed current committed-source website/offline/package/runtime/search/social/local verification passed.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "4809f4153dc578049f09b736204249cf2ca75e27b177286f3ef31b88667630bf",
-  "correctionsAppliedAtCommitBaseline": "a44f930792612d159e50d9dd5f00944767db9107"
+  "correctionsAppliedAtCommitBaseline": "a44f930792612d159e50d9dd5f00944767db9107",
+  "verifiedSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "commentarySourceCommit": "bb70030eee24b8df5cd776fc4bd07b41c93f36d7"
 }

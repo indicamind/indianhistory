@@ -10,7 +10,7 @@
   "completeProseCompared": true,
   "comparedVersePairs": 42,
   "correctionsApplied": true,
-  "countedAsReviewed": false,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared title, excerpt, tags, identifiers, entire introduction, all42 complete Meaning/Explanation pairs in ranges1–12,13–23,24–33,34–42, and all3 full Sources against unchanged approved English. Corrections restore activities OF the vital breaths in BOTH Meaning/Explanation4.27; clarify action as offering rather than person acting like an offering4.23; disambiguate knower versus acquaintance4.18 and fulfilment as personal contentment4.20; repair dangling received-yoga subject4.2, imperishable being/presiding4.6 and breath-control idiom4.29; preserve enduring Meaning versus imperishable Explanation wording4.1. Also clarify original-English intermediary provenance in excerpt, BOTH methods and Source2. No other departures found. Manuscript unchanged; comparison/corrections queued, NOT counted until correction source commit and current website/offline verification.",
+    "Directly compared title, excerpt, tags, identifiers, entire introduction, all42 complete Meaning/Explanation pairs in ranges1–12,13–23,24–33,34–42, and all3 full Sources against unchanged approved English. Corrections restore activities OF the vital breaths in BOTH Meaning/Explanation4.27; clarify action as offering rather than person acting like an offering4.23; disambiguate knower versus acquaintance4.18 and fulfilment as personal contentment4.20; repair dangling received-yoga subject4.2, imperishable being/presiding4.6 and breath-control idiom4.29; preserve enduring Meaning versus imperishable Explanation wording4.1. Also clarify original-English intermediary provenance in excerpt, BOTH methods and Source2. No other departures found. Corrections applied and committed as bb70030eee24b8df5cd776fc4bd07b41c93f36d7; renewed full current-source verification passed at ce6b6b6058195a85e361f9602adb6e50b9062134.",
     "Title/introduction preserve knowledge transforms action, divine manifestation/offering/liberating knowledge42 verses, ancient yoga transmission/repeated manifestations protect good/DESTROY wrongdoers/establish dharma, action/nonaction/sacrifices/karma burnt/teachers seen truth/doubt cut.1–5 preserve Krishna→Vivasvan sun god→Manu→Ikshvaku divine/royal ancestors, succession royal sages/transmission needs known AND practised/lost long time/renewed instruction, same ancient yoga TODAY because devotee AND friend/supreme secret, chronology later Krishna birth versus earlier Vivasvan/primal teaching, MANY births both Krishna/Arjuna Krishna knows ALL Arjuna not, divine versus ordinary embodiment and unborn claim explained next.",
     "4.6–12 preserve UNBORN/imperishable being/Lord creatures/OWN power presiding OWN nature, atma-maya, Shankara APPARENT embodiment via divine maya versus Ramanuja FREELY CHOSEN manifestation NO loss divine qualities, BOTH unlike ordinary karmically conditioned birth [3]. Whenever dharma decline/adharma rise Krishna brings SELF forth; all3 purposes protection good/destruction wrongdoers/re-establish dharma AGE AFTER AGE. TRULY knows divine birth AND action→no rebirth AFTER body left→Krishna. MANY earlier seekers freed attachment/fear/anger, absorbed/refuge Krishna, knowledge-discipline purification HIS state, jnana-tapas. Corresponding response to approach/everyway HIS path; gods worship for quick HUMAN-world action success distinguished from liberation.",
     "4.13–23 preserve ONE fourfold varna order CREATED Krishna by qualities/actions divisions, Chapter18 FOUR groups/duties/social ordering and divine unchanged NONDOER both; actions no stain/no fruit longing and knower equally unbound; earlier liberation seekers STILL acted/example commands Arjuna act. Even discerning confused action/inaction, agency not bodily motion only; karma/vikarma wrong action/akarma inaction all require understanding, purpose/understanding/consequences. Inaction IN action/action IN inaction, wise/disciplined accomplished all, free desire-driven intentions/fire of knowledge burns binding capacity. Always content/no EXTERNAL support for fulfilment/FULLY ACTING DOES NOTHING nonagency, no expectation/mindSELF control/possessiveness Meaning versus POSSESSIONS Explanation retained4.21, bodily sustenance ONLY no sin. Unsolicited contentment/opposites/envy/success-failure equal while acting unbound.4.23 attachment gone/free/knowledge-established mind/offered ACTION dissolves COMPLETELY binding accumulation not person sacrifice.",
@@ -90,8 +90,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
-  "verificationPassed": false,
+  "nextAction": "Complete comparison, corrections/source commit and renewed current committed-source website/offline/package/runtime/search/social/local verification passed.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "819a5d75bf36088e285c9efc15c67eaa1ae623f585f6fef3c6e3440a4b0386b1",
-  "correctionsAppliedAtCommitBaseline": "a44f930792612d159e50d9dd5f00944767db9107"
+  "correctionsAppliedAtCommitBaseline": "a44f930792612d159e50d9dd5f00944767db9107",
+  "verifiedSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "commentarySourceCommit": "bb70030eee24b8df5cd776fc4bd07b41c93f36d7"
 }

@@ -10,7 +10,7 @@
   "completeProseCompared": true,
   "comparedVersePairs": 29,
   "correctionsApplied": true,
-  "countedAsReviewed": false,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared title, excerpt, tags, identifiers, entire introduction, all29 complete Meaning/Explanation pairs in ranges1–10,11–20,21–29, and all2 full Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, BOTH method statements and Source2; explicitly identify bodily excretion5.9, replace split mal fare with colpa5.10, identify conditioned nature as the individuals rather than invite a divine possessive reading5.14, and make WITHSTANDING desire/anger explicit5.23 where sostenuta could misleadingly mean supporting that force. No other semantic departures found. Corrections queued, manuscript unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Directly compared title, excerpt, tags, identifiers, entire introduction, all29 complete Meaning/Explanation pairs in ranges1–10,11–20,21–29, and all2 full Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, BOTH method statements and Source2; explicitly identify bodily excretion5.9, replace split mal fare with colpa5.10, identify conditioned nature as the individuals rather than invite a divine possessive reading5.14, and make WITHSTANDING desire/anger explicit5.23 where sostenuta could misleadingly mean supporting that force. No other semantic departures found. Corrections applied and committed as bb70030eee24b8df5cd776fc4bd07b41c93f36d7; renewed full current-source verification passed at ce6b6b6058195a85e361f9602adb6e50b9062134.",
     "Title/metadata/introduction preserve renunciation WITHIN action,29 verses/equal vision/inward freedom, Arjuna either renunciation or karma-yoga, BOTH praised but action discipline SUPERIOR, nonagency/fruit freedom/equal sight/no sensory delight/Brahman liberation, Krishna enjoyer sacrifice/austerity/Lord ALL worlds/friend ALL beings.1–6 practical decision after knowledge burns actions/stand yoga, not only both valuable; continual renunciant neither hates nor craves/opposing pulls free/readily released, immature ENTIRE separation versus wise either FIRMLY ESTABLISHED gets BOTH fruit, properly completed required understanding/practice, sthana SAME destination not erasing discipline distinction. Renunciation DIFFICULT without yoga, contemplative yoga-established Brahman BEFORE LONG, preference explicit.",
     "5.7–13 preserve purified/self-governed/senses mastered yogin whose SELF IS SELF ALL BEINGS, acting UNSTAINED.5.8–9 I DO NOTHING despite seeing/hearing/touch/smell/eat/walk/sleep/BREATHE and speak/release/take/eyes open-close, Explanation bodily excretion/grasping and senses among objects, not inactivity or denial of bodily activity.5.10 actions in Brahman/attachment relinquished no wrongdoing stain, lotus IN water without clinging not avoidance, possessiveness psychological not property-only.5.11 ALL BODY/MIND/UNDERSTANDING/SENSES acting for SELF PURIFICATION no private reward. Disciplined fruit relinquishment settled peace versus DESIRE-driven attached undisciplined BONDAGE. Nine-gate BODY two eyes/two ears/two nostrils/mouth/two LOWER openings, MENTAL ALL-actions relinquishment selfgoverned happy NEITHER acts NOR causes.",
     "5.14–20 preserve prabhu lord/sovereign creates NEITHER agency NOR world actions NOR action-fruit connection, conditioned svabhava operates not sovereign self agency. All-pervading takes NEITHER any SIN NOR MERIT, ignorance covers knowledge→beings deluded; knowledge DESTROYS self ignorance and itself illuminates supreme SUN. Four repeated THAT orientations understanding/self/steadfastness/HIGHEST REFUGE, knowledge-cleared faults NO RETURN from rebirth.5.18 full ordered list learned HUMBLE BRAHMIN/COW/ELEPHANT/DOG/PERSON COOKS DOGS, svapaka LOW AND IMPURE position in PRESUPPOSED SOCIAL HIERARCHY not modern euphemism/site endorsement; wise equal sight because Brahman EQUAL FAULTLESS. Equality minds REBIRTH OVERCOME HERE DURING embodied life, ESTABLISHED Brahman.5.20 no pleasant exultation nor unpleasant shaking, clear steady understanding and Chapter2 connection.",
@@ -69,8 +69,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
-  "verificationPassed": false,
+  "nextAction": "Complete comparison, corrections/source commit and renewed current committed-source website/offline/package/runtime/search/social/local verification passed.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "4285b029f372798beaea774ba0b4e0e469df2b72ca1e7f2327119f8074cad3b9",
-  "correctionsAppliedAtCommitBaseline": "a44f930792612d159e50d9dd5f00944767db9107"
+  "correctionsAppliedAtCommitBaseline": "a44f930792612d159e50d9dd5f00944767db9107",
+  "verifiedSourceCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
+  "commentarySourceCommit": "bb70030eee24b8df5cd776fc4bd07b41c93f36d7"
 }

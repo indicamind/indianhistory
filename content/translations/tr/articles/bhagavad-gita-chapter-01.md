@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bölüm 1: savaşçı durduğunda'
 excerpt: >-
-  Gita’nın açılış bölümündeki her dizenin özgün anlam aktarımı
-  ve bağlamına uygun açıklaması.
+  Gita’nın açılış bölümündeki her dize için yazılmış özgün İngilizce anlam aktarımının
+  ve bağlamına uygun açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 1
 tags:
@@ -15,7 +15,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Dhritarashtra, ordular Kurukshetra’da toplandığında neler olduğunu Sanjaya’ya sorar. Sanjaya onların önderlerini, savaş düzenlerini ve deniz kabuğu borularını anlatır. Arjuna, Krishna’dan savaş arabasını iki ordunun arasına yerleştirmesini ister; akrabalarını ve öğretmenlerini görünce onlarla savaşmayı reddeder. Konuşmasında aile üyelerini öldürmenin günahını ve bunun aile görevleri, varna soyları ve atalar üzerindeki sonuçlarını dile getirir. Bölüm, Arjuna’nın keder içinde yayını bırakmasıyla sona erer.
 
-Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 1.1
 
@@ -273,7 +273,7 @@ Krishna, Bhishma’nın, Drona’nın ve diğer hükümdarların önünde durur;
 
 ### Anlam
 
-Partha orada karşısında duran babaları ve büyükbabaları, öğretmenleri, dayıları, kardeşleri, oğulları, torunları ve dostları gördü.
+Partha orada karşısında duran babaları ve büyükbabaları, öğretmenleri, dayıları, kardeşleri, oğulları, erkek torunları ve dostları gördü.
 
 ### Açıklama
 
@@ -353,7 +353,7 @@ Arjuna, kendisinin ve kardeşlerinin krallık ve zevkleri uğurlarına istediği
 
 ### Anlam
 
-Öğretmenler, babalar, oğullar ve büyükbabalar; dayılar, kayınpederler, torunlar, kayınbiraderler ve diğer akrabalar burada.
+Öğretmenler, babalar, oğullar ve büyükbabalar; dayılar, kayınpederler, erkek torunlar, kayınbiraderler ve diğer akrabalar burada.
 
 ### Açıklama
 
@@ -493,6 +493,6 @@ Sanjaya, Arjuna’nın konuşmasından sonra anlatıyı sürdürür. Arjuna, ked
 
 1. **Bhagavad Gita, Bölüm 1, Sanskritçe metin.** Okuyucu, Unlicense altında yayımlanan `gita/gita` derlemesinin `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümündeki klasik Sanskritçe yazıya aktarımı kullanır. Yerel kaynakta yazıya aktarım ve Unicode sıralaması hatalarının düzeltmeleri kaydedilir. Latin harfli aktarım, başka bir baskıdan kopyalanmaz; doğrudan görüntülenen Devanagari’den üretilir. Asıl derlemedeki modern çeviriler, sözcük anlamları ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [kaynak lisansı](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm I.** Bölümün anlatısı ve sözcük dağarcığıyla karşılaştırmak için başvurulan, kamu malı olmuş bir çeviri. Yukarıdaki anlam aktarımları ve açıklamalar yeni yazılmıştır; Telang’ın ifadelerinin yeniden üretimi değildir. [Bölüm I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm I.** Bölümün anlatısı ve sözcük dağarcığıyla karşılaştırmak için başvurulan, kamu malı olmuş bir çeviri. Yukarıdaki anlam aktarımları ve açıklamalar, yeni yazılmış özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın ifadelerinin yeniden üretimi değildir. [Bölüm I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
 
 3. **Shridhara ve Baladeva’nın Bhagavad Gita 1.10’a ilişkin Sanskritçe yorumları; Bhagavadgita araştırma projesi tarafından dil bilgisi çözümlemesiyle birlikte yeniden yayımlanmıştır.** Okumaları, *aparyāptam* sözcüğünün yetersizliği mi yoksa sınırsız genişliği mi anlattığı konusunda ayrılır. Bu fark 1.10’un açıklamasında belirtilir; projenin modern çözümlemesine yalnızca bu karşılaştırma için başvurulur. [Metin, dil bilgisi ve geleneksel yorumlar](https://www.bhagavadgita.eu/en/?p=310).

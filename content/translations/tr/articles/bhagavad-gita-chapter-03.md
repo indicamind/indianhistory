@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bölüm 3: eylemin neden öylece bırakılamayacağı'
 excerpt: >-
-  Eylem, sunu, sorumluluk ve arzu üzerine 43 dizenin tümünün özgün anlam aktarımı ve bağlamsal açıklaması.
+  Eylem, sunu, sorumluluk ve arzu üzerine 43 dizenin tümüne ilişkin özgün İngilizce anlam aktarımının ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna, kavrayış eylemden üstünse Krishna’nın kendisini neden korkunç bir eyleme yönelttiğini sorar. Krishna eylemin kaçınılmazlığını, kurbanı ve tanrıları, önderlerin koyduğu örneği ve kişinin kendi görevini yerine getirmesini açıklar. Bölüm, bilgiyi örten ve alt edilmesi gereken düşmanlar olarak arzu ile öfkeyi belirleyerek sona erer.
 
-Her **Anlam** bölümü Sanskritçeyi Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–2]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–2]
 
 ## 3.1
 
@@ -40,11 +40,11 @@ Yinelenen “gibi” anlamı, Arjuna’nın henüz kavrayamadığı bir ayrıma 
 
 ### Anlam
 
-Rab şöyle dedi: Kusursuz olan, bu dünyada daha önce ikili bir bağlılık öğrettim: ayırt ediciler için bilgi disiplini ve yoginler için eylem disiplini.
+Rab şöyle dedi: Kusursuz olan, bu dünyada daha önce ikili bir bağlılık öğrettim: ayırt etme yetisi olanlar için bilgi disiplini ve yoginler için eylem disiplini.
 
 ### Açıklama
 
-Krishna, yerleşik bir bağlılık için *niṣṭhā* sözcüğünü kullanarak sürekli uygulamanın iki yönelimini adlandırır. Burada *Sāṃkhya* ayırt edici kavrayışla bağlantılıyken, *karma-yoga* disiplinli eylemle ilgilidir. Bunların ayrımı, Arjuna’nın her sözün herkes için aynı acil uygulamayı buyurması gerektiği izlenimine yanıt verir. Sonraki dizeler, yalnızca dışsal vazgeçmenin sağlayamayacağı hazırlığı ve içsel özgürlüğü inceler.
+Krishna, yerleşik bir bağlılık için *niṣṭhā* sözcüğünü kullanarak sürekli uygulamanın iki yönelimini adlandırır. Burada *Sāṃkhya* ayırt edici kavrayışla bağlantılıyken, *karma-yoga* disiplinli eylemle ilgilidir. Bunların ayrımı, Arjuna’nın her sözün herkes için hemen yapılacak aynı uygulamayı buyurması gerektiği izlenimine yanıt verir. Sonraki dizeler, yalnızca dışsal vazgeçmenin sağlayamayacağı hazırlığı ve içsel özgürlüğü inceler.
 
 ## 3.4
 
@@ -94,7 +94,7 @@ Yapman gereken eylemi yerine getir. Eylem, eylemsizlikten daha iyidir; bedensel 
 
 ### Açıklama
 
-*Niyata karma*, buyrulmuş veya zorunlu eylemdir. Krishna, Arjuna’ya bunu yerine getirmesini buyurur ve eylemi eylemsizliğin üstünde tutar. Bedeni sürdürmek bile eylem gerektirir; dolayısıyla tam bir eylemsizlik, bedensel varlığın kendisini engellerdi.
+*Niyata karma*, buyrulmuş veya zorunlu eylemdir. Krishna, Arjuna’ya bunu yerine getirmesini buyurur ve eylemi eylemsizliğin üstünde tutar. Bedeni sürdürmek bile eylem gerektirir; dolayısıyla tam bir eylemsizlik, bedensel yaşamın sürdürülmesini engellerdi.
 
 ## 3.9
 
@@ -180,11 +180,11 @@ Döngü, 3.10–15’te anlatılan kurban düzenidir. Krishna, onu izlemeyen ki�
 
 ### Anlam
 
-Ama özde sevinç duyan, özde hoşnut olan ve yalnızca özde yetinen bir kişi için yapılması gereken hiçbir şey yoktur.
+Ama benlikte sevinç duyan, benlikte hoşnut olan ve yalnızca benlikte yetinen bir kişi için yapılması gereken hiçbir şey yoktur.
 
 ### Açıklama
 
-Krishna, karşılanmamış kişisel bir gereksinimle güdülenen eylemin ötesindeki bir durumu tanır. Dize, bütünlüğünü vurgulamak için özdeki hoşnutluğu yineler. Bu, önceki bölümdeki haz ve ödüle bağımlılıkla bir karşıtlık oluşturur. Ayrıca bir sonraki soruyu da gündeme getirir: özel gereksinimleri olmayan biri başkalarının esenliği ve istikrarı için nasıl hâlâ eylemde bulunabilir?
+Krishna, karşılanmamış kişisel bir gereksinimle güdülenen eylemin ötesindeki bir durumu tanır. Dize, bütünlüğünü vurgulamak için benlikteki hoşnutluğu yineler. Bu, önceki bölümdeki haz ve ödüle bağımlılıkla bir karşıtlık oluşturur. Ayrıca bir sonraki soruyu da gündeme getirir: özel gereksinimleri olmayan biri başkalarının esenliği ve istikrarı için nasıl hâlâ eylemde bulunabilir?
 
 ## 3.18
 
@@ -194,7 +194,7 @@ Böyle bir kişinin eylemle ya da eylemi yapmadan bırakmakla elde edeceği hiç
 
 ### Açıklama
 
-Özde hoşnut olan kişinin, eylemi yerine getirmekle de yapmadan bırakmakla da kazanacağı hiçbir şey yoktur. O kişi için bir amaca ulaşmada başka hiçbir varlığa gerek duyulmaz. Bu, kişisel kazanım için eylemi zorunlu kılacak karşılanmamış herhangi bir amacın yokluğunu betimler.
+Benlikte hoşnut olan kişinin, eylemi yerine getirmekle de yapmadan bırakmakla da kazanacağı hiçbir şey yoktur. O kişi için bir amaca ulaşmada başka hiçbir varlığa gerek duyulmaz. Bu, kişisel kazanım için eylemi zorunlu kılacak karşılanmamış herhangi bir amacın yokluğunu betimler.
 
 ## 3.19
 
@@ -284,7 +284,7 @@ Tüm eylemler doğanın nitelikleri tarafından gerçekleştirilir. Kavrayışı
 
 ### Açıklama
 
-Doğanın *guṇas*’ı tüm eylemleri gerçekleştirir. “Ben” duygusu olan *ahaṃkāra* tarafından yanıltılan kişi, o eylemleri öze yükler ve “Yapan benim” diye düşünür. Krishna eylemi doğaya yerleştirir ve egonun faillik iddiasını bir yanılgı olarak belirler.
+Doğanın *guṇas*’ı tüm eylemleri gerçekleştirir. “Ben” duygusu olan *ahaṃkāra* tarafından yanıltılan kişi, o eylemleri benliğe yükler ve “Yapan benim” diye düşünür. Krishna eylemi doğaya yerleştirir ve egonun faillik iddiasını bir yanılgı olarak belirler.
 
 ## 3.28
 
@@ -294,7 +294,7 @@ Ama nitelikler ve eylemler arasındaki ayrımların gerçeğini bilen kişi, nit
 
 ### Açıklama
 
-Bilen kişi doğanın nitelikleri ile onların eylemlerini ayırt eder. Duyular ve nesneleri bu alana aittir; dolayısıyla etkileşimleri niteliklerin nitelikler üzerinde işlemesi olarak anlaşılır. Bunu bilen kişi, etkinliğe özün kendi yapıp etmesi olarak bağlanmaz.
+Bilen kişi doğanın nitelikleri ile onların eylemlerini ayırt eder. Duyular ve nesneleri bu alana aittir; dolayısıyla etkileşimleri niteliklerin nitelikler üzerinde işlemesi olarak anlaşılır. Bunu bilen kişi, etkinliğe benliğin kendi yapıp etmesi olarak bağlanmaz.
 
 ## 3.29
 
@@ -310,11 +310,11 @@ Doğanın nitelikleri tarafından yanıltılan insanlar, o niteliklerin üretti�
 
 ### Anlam
 
-Zihin öze yönelmiş olarak, beklentiden ve sahiplenmeden özgür bir hâlde tüm eylemleri bana emanet ederek, çalkantı ateşi olmadan savaş.
+Zihin benliğe yönelmiş olarak, beklentiden ve sahiplenmeden özgür bir hâlde tüm eylemleri bana emanet ederek, çalkantı ateşi olmadan savaş.
 
 ### Açıklama
 
-Krishna, Arjuna’ya tüm eylemleri kendisine teslim etmesini ve savaşmasını buyurur. Gereken tutum, dikkat öze yönelmişken beklentiden, sahiplenmeden ve çalkantıdan özgür olmaktır. Eylemi Krishna’ya sunmak ve özü bilmek, savaşa girme buyruğuna eşlik eder.
+Krishna, Arjuna’ya tüm eylemleri kendisine teslim etmesini ve savaşmasını buyurur. Gereken tutum, dikkat benliğe yönelmişken beklentiden, sahiplenmeden ve çalkantıdan özgür olmaktır. Eylemi Krishna’ya sunmak ve benliği bilmek, savaşa girme buyruğuna eşlik eder.
 
 ## 3.31
 
@@ -400,11 +400,11 @@ Dumanın ateşi örtmesi, tozun aynayı örtmesi ve bir zarın cenini sarması g
 
 ### Anlam
 
-Bilgi, ayırt edicilerin bu sürekli düşmanı tarafından örtülmüştür: doyurulması güç olan ve ateş gibi yanan arzu tarafından, Kunti’nin oğlu.
+Bilgi, ayırt etme yetisi olanların bu sürekli düşmanı tarafından örtülmüştür: doyurulması güç olan ve ateş gibi yanan arzu tarafından, Kunti’nin oğlu.
 
 ### Açıklama
 
-Önceki imgeler şimdi açık göndermelerine kavuşur: arzu bilgiyi gizler. Ateş eğretilemenin ikinci bir yönünü sunar; çünkü ateşi beslemek yakıt talebini artırabilir. Bu nedenle ayırt edici bir kişinin bile arzunun işleyişine karşı dikkatli kalmak için nedeni vardır. Dize, farkındalığın neden yalıtılmış bir düşünsel kavrayış olarak kalmak yerine sürekli bir disipline dönüşmesi gerektiğini açıklar.
+Önceki imgeler şimdi açık göndermelerine kavuşur: arzu bilgiyi gizler. Ateş eğretilemenin ikinci bir yönünü sunar; çünkü ateşi beslemek yakıt talebini artırabilir. Bu nedenle ayırt etme yetisi olan bir kişinin bile arzunun işleyişine karşı dikkatli kalmak için nedeni vardır. Dize, farkındalığın neden yalıtılmış bir düşünsel kavrayış olarak kalmak yerine sürekli bir disipline dönüşmesi gerektiğini açıklar.
 
 ## 3.40
 
@@ -414,40 +414,40 @@ Duyuların, zihnin ve kavrayışın onun meskenleri olduğu söylenir. Bunlar ar
 
 ### Açıklama
 
-Duyular, zihin ve kavrayış arzunun meskenleridir. Bunlar aracılığıyla işleyen arzu bilgiyi örter ve bedenlenmiş özü yanıltır. Krishna, 3.41’de duyuların dizginlenmesini buyurmadan önce bu düşmanın kendileri aracılığıyla eylemde bulunduğu yetileri belirler.
+Duyular, zihin ve kavrayış arzunun meskenleridir. Bunlar aracılığıyla işleyen arzu bilgiyi örter ve bedenlenmiş benliği yanıltır. Krishna, 3.41’de duyuların dizginlenmesini buyurmadan önce bu düşmanın kendileri aracılığıyla eylemde bulunduğu yetileri belirler.
 
 ## 3.41
 
 ### Anlam
 
-Bu nedenle, Bharataların en iyisi, önce duyuları yönet ve bilgiyi ve gerçekleşmiş kavrayışı yok eden bu zararlı gücün üstesinden gel.
+Bu nedenle, Bharataların en iyisi, önce duyuları yönet ve bilgiyi ve deneyimle edinilen kavrayışı yok eden bu zararlı gücün üstesinden gel.
 
 ### Açıklama
 
-Krishna, Arjuna’ya önce duyuları dizginlemesini ve ardından arzuyu yok etmesini buyurur. Arzu günahkâr ve hem *jñāna*’nın (bilgi) hem de *vijñāna*’nın (gerçekleşmiş kavrayış) yıkıcısı olarak adlandırılır. Duyular 3.40’ta onun meskenleri arasında adlandırılmıştır ve buyrulan dizginlemenin başlangıç noktasıdır.
+Krishna, Arjuna’ya önce duyuları dizginlemesini ve ardından arzuyu yok etmesini buyurur. Arzu günahkâr ve hem *jñāna*’nın (bilgi) hem de *vijñāna*’nın (deneyimle edinilen kavrayış) yıkıcısı olarak adlandırılır. Duyular 3.40’ta onun meskenleri arasında adlandırılmıştır ve buyrulan dizginlemenin başlangıç noktasıdır.
 
 ## 3.42
 
 ### Anlam
 
-Duyuların yüksek olduğu söylenir; duyulardan yüksek olan zihindir, zihinden yüksek olan kavrayıştır ve kavrayışın ötesinde öz vardır.
+Duyuların yüksek olduğu söylenir; duyulardan yüksek olan zihindir, zihinden yüksek olan kavrayıştır ve kavrayışın ötesinde benlik vardır.
 
 ### Açıklama
 
-Dize yetileri duyulardan zihin ve kavrayış aracılığıyla kavrayışın ötesindeki öze doğru sıralar. Her bir sonraki terim öncekinden daha yüksektir. Özün üstünlüğü, 3.43’teki arzuya egemen olma buyruğunun temelini sağlar.
+Dize yetileri duyulardan zihin ve kavrayış aracılığıyla kavrayışın ötesindeki benliğe doğru sıralar. Her bir sonraki terim öncekinden daha yüksektir. Benliğin üstünlüğü, 3.43’teki arzuya egemen olma buyruğunun temelini sağlar.
 
 ## 3.43
 
 ### Anlam
 
-Böylece özü kavrayışın ötesinde bilerek, öz aracılığıyla özü sağlamlaştır, güçlü kollu, ve arzu biçimine bürünen o çetin düşmanın üstesinden gel.
+Böylece benliği kavrayışın ötesinde bilerek, benlik aracılığıyla benliği sağlamlaştır, güçlü kollu, ve arzu biçimine bürünen o çetin düşmanın üstesinden gel.
 
 ### Açıklama
 
-Özü kavrayışın ötesinde bilerek Arjuna, öz aracılığıyla özü sağlamlaştırmalı ve çetin düşman olan arzuyu öldürmelidir. Yinelenen *ātman*, hem sağlamlaştırılması gereken öze hem de kendisiyle sağlamlaştırılan şeye gönderme yapar. Bölüm, bilgi ve öz-denetim yoluyla arzunun üstesinden gelme buyruğuyla sona erer.
+Benliği kavrayışın ötesinde bilerek Arjuna, benlik aracılığıyla benliği sağlamlaştırmalı ve çetin düşman olan arzuyu öldürmelidir. Yinelenen *ātman*, hem sağlamlaştırılması gereken benliğe hem de onu sağlamlaştırmak için kullanılan benliğe gönderme yapar. Bölüm, bilgi ve öz-denetim yoluyla arzunun üstesinden gelme buyruğuyla sona erer.
 
 ## Kaynaklar
 
 1. **Bhagavad Gita, Bölüm 3, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl kaynaktaki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm III.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün yazımlardır. [Bölüm III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm III.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

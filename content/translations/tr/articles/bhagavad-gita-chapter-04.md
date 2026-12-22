@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bölüm 4: eylemi dönüştüren bilgi'
 excerpt: >-
-  Tanrısal tezahür, sunu ve özgürleştirici bilgi üzerine tüm 42 dizenin özgün anlam aktarımı ve bağlamsal açıklaması.
+  Tanrısal tezahür, sunu ve özgürleştirici bilgi üzerine tüm 42 dize için yazılmış özgün İngilizce anlam aktarımının ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
 tags:
@@ -14,7 +14,7 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna, yoganın kadim aktarımını ve iyileri korumak, kötülük yapanları yok etmek ve dharmayı yeniden kurmak için kendi yinelenen tezahürlerini anlatır. Eylem ve eylemsizliği, çeşitli kurban biçimlerini ve karmayı yakıp tüketen bilgiyi açıklar. Arjuna’ya, hakikati görmüş olanlardan bilgi edinmesi ve kuşkusunu kesip atması buyrulur.
 
-Her **Anlam** bölümü, Sanskritçe metnin Türkçe aktarımını sunar. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 4.1
 
@@ -170,7 +170,7 @@ Bunu bilerek, önceki kurtuluş arayışçıları da eylemde bulundular. Bu yüz
 
 ### Anlam
 
-Ayırt edici olanlar bile eylemin ne olduğu ve eylemsizliğin ne olduğu konusunda şaşkındır. Sana eylemi açıklayacağım; onu bilerek zararlı olandan kurtulacaksın.
+Ayırt etme yetisi olanlar bile eylemin ne olduğu ve eylemsizliğin ne olduğu konusunda şaşkındır. Sana eylemi açıklayacağım; onu bilerek zararlı olandan kurtulacaksın.
 
 ### Açıklama
 
@@ -200,11 +200,11 @@ Bilge kişi eylemin içinde eylemsizliği ve eylemsizliğin içinde eylemi gör�
 
 ### Anlam
 
-Tüm girişimleri arzu güdümlü niyetlerden arınmış olan ve eylemleri bilginin ateşiyle yakılmış olan kişiler, ayırt ediciler tarafından bilge olarak adlandırılır.
+Tüm girişimleri arzu güdümlü niyetlerden arınmış olan ve eylemleri bilginin ateşiyle yakılmış olan kişiler, ayırt etme yetisi olanlar tarafından bilge olarak adlandırılır.
 
 ### Açıklama
 
-Bilgelerin girişimleri arzulardan ve bunların çevresinde biçimlenen niyetlerden arınmıştır. Bilgi, ateşin yakıtı yakması gibi onların eylemlerini yakarak bağlayıcılık güçlerini yok eder. Bunlar, Krishna’nın ayırt edicilerin bilge dediği kişiyi tanımladığı koşullardır.
+Bilgelerin girişimleri arzulardan ve bunların çevresinde biçimlenen niyetlerden arınmıştır. Bilgi, ateşin yakıtı yakması gibi onların eylemlerini yakarak bağlayıcılık güçlerini yok eder. Bunlar, Krishna’nın ayırt etme yetisi olanların bilge dediği kişiyi tanımladığı koşullardır.
 
 ## 4.20
 
@@ -224,7 +224,7 @@ Beklentiden özgür, zihni ve benliği yönetilmiş ve tüm sahipleniciliği ter
 
 ### Açıklama
 
-Kişi beklentiyi ve mülkiyeti bırakmış, zihni ve benliği denetim altına almıştır. Etkinlik yalnızca bedenin bakımı için sürer. Krishna, bağlamayan eylem anlatısını sürdürerek bu kişinin böyle bir eylemle günah işlemediğini bildirir.
+Kişi beklentiyi ve sahip olduğu şeyleri bırakmış, zihni ve benliği denetim altına almıştır. Etkinlik yalnızca bedenin bakımı için sürer. Krishna, bağlamayan eylem anlatısını sürdürerek bu kişinin böyle bir eylemle günah işlemediğini bildirir.
 
 ## 4.22
 
@@ -280,7 +280,7 @@ Bir kurbanda duyuların kendileri öz denetim ateşlerine sunulur. Bir diğerind
 
 ### Anlam
 
-Diğerleri ise duyuların ve yaşam soluklarının tüm etkinliklerini, bilgiyle tutuşturulmuş yoga yoluyla öz denetim ateşine sunar.
+Diğerleri ise duyuların ve yaşam soluklarının tüm etkinliklerini, bilgiyle tutuşturulmuş yogik öz denetim ateşine sunar.
 
 ### Açıklama
 
@@ -290,11 +290,11 @@ Duyuların ve yaşam soluklarının tüm etkinlikleri yogik öz denetim ateşine
 
 ### Anlam
 
-Diğerleri maddi varlıkları, çileciliği ya da yogayı sunar; yine başkaları, sarsılmaz adaklarla çabalayarak öğrenimi ve bilgiyi sunar.
+Diğerleri maddi varlıkları, çileciliği ya da yogayı sunar; yine başkaları, sarsılmaz yeminlerle çabalayarak öğrenimi ve bilgiyi sunar.
 
 ### Açıklama
 
-Burada adlandırılan kurbanlar maddi varlıklar, çilecilik, yoga, kutsal metinlerin incelenmesi ve bilgiden oluşur. Uygulayıcılar, çabalayan ve sarsılmaz adaklar gözeten çilecilerdir. Bu biçimler, Krishna’nın arındırıcı etkisini 4.30’da belirttiği kurbanlar dizelgesine aittir.
+Burada adlandırılan kurbanlar maddi varlıklar, çilecilik, yoga, kutsal metinlerin incelenmesi ve bilgiden oluşur. Uygulayıcılar, çabalayan ve sarsılmaz yeminlerine bağlı kalan çilecilerdir. Bu biçimler, Krishna’nın arındırıcı etkisini 4.30’da belirttiği kurbanlar dizelgesine aittir.
 
 ## 4.29
 
@@ -360,11 +360,11 @@ Arjuna hakikati bilenlere yere kapanma, sorular ve hizmetle yaklaşmalıdır. Bu
 
 ### Anlam
 
-Bunu bilerek bir daha böyle bir karmaşaya düşmeyeceksin, Pandava. Onun aracılığıyla istisnasız tüm varlıkları kendinde ve sonra bende göreceksin.
+Bunu bilerek bir daha böyle bir karmaşaya düşmeyeceksin, Pandava. Onun aracılığıyla istisnasız tüm varlıkları benlikte ve sonra bende göreceksin.
 
 ### Açıklama
 
-Öğretmenlerden alınan bilgi, Arjuna’yı etkileyen yanılgıyı ortadan kaldırır. Onun aracılığıyla tüm varlıkları kendinde ve sonra Krishna’da görecektir. Krishna, yenilenen karmaşadan kurtuluşla birlikte varlıklar, benlik ve kendisi arasındaki ilişkinin bir görüsünü vaat eder.
+Öğretmenlerden alınan bilgi, Arjuna’yı etkileyen yanılgıyı ortadan kaldırır. Onun aracılığıyla tüm varlıkları benlikte ve sonra Krishna’da görecektir. Krishna, yenilenen karmaşadan kurtuluşla birlikte varlıklar, benlik ve kendisi arasındaki ilişkinin bir görüsünü vaat eder.
 
 ## 4.36
 
@@ -384,7 +384,7 @@ Harlı bir ateşin yakıtı küle çevirmesi gibi, Arjuna, bilgi ateşi de tüm 
 
 ### Açıklama
 
-Ateş imgesi 4.19’dan dönüştürücü gücü açıkça belirtilmiş olarak geri döner. Yakıt tüketildikten sonra yakıt olarak işlev görmeyi bırakır; benzer biçimde bilgi de akıl yürütmede eyleme atfedilen bağlayıcı etkililiği yok eder. Dize, bencil sahiplenmeden vazgeçmeyi de içeren, bölüm boyunca geliştirilen kavrayışla ilgilidir. Dili, Krishna’nın pek çok kurban biçimi arasında bilgiye neden böylesine merkezi bir yer verdiğini açıklar.
+Ateş imgesi 4.19’dan dönüştürücü gücü açıkça belirtilmiş olarak geri döner. Yakıt tüketildikten sonra yakıt olarak işlev görmeyi bırakır; benzer biçimde bilgi de akıl yürütmede eyleme atfedilen bağlayıcı etkililiği yok eder. Dize, egoya dayalı sahiplenmeden vazgeçmeyi de içeren, bölüm boyunca geliştirilen kavrayışla ilgilidir. Dili, Krishna’nın pek çok kurban biçimi arasında bilgiye neden böylesine merkezi bir yer verdiğini açıklar.
 
 ## 4.38
 
@@ -440,6 +440,6 @@ Krishna, Arjuna’ya cehaletten doğan kuşkuyu bilgi kılıcıyla kesip atması
 
 1. **Bhagavad Gita, Bölüm 4, Sanskritçe kaynak.** Görüntülenen Devanagari ve ondan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Kaynaktaki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm IV.** Bölümün sırası ve terim dağarcığı için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün yazımlardır. [Bölüm IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm IV.** Bölümün sırası ve terim dağarcığı için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
 
 3. **Shankara ve Ramanuja, Bhagavad Gita 4.6 üzerine Sanskritçe yorumlar.** Anlatımları, tanrısal tezahürü karmayla koşullu sıradan doğumdan ayırırken bunun kesin doğası konusunda ayrılır. 4.6’daki karşılaştırma, yeniden üretilmiş modern bir yoruma değil, onların Sanskritçe yorumlarına dayanmaktadır. [Geleneksel yorumlar](https://www.bhagavadgita.eu/en/?p=3033).

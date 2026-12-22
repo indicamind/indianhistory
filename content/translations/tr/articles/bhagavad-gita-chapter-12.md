@@ -2,8 +2,8 @@
 title: 'Bhagavad Gita, Bölüm 12: adanmışlık, uygulama ve adanmışın nitelikleri'
 excerpt: >-
   Adanmışlık, uygulama için farklı kapasiteler ve adanmış bir yaşamın
-  yürütülmesi üzerine tüm 20 dizenin özgün anlam aktarımı ve bağlamına uygun
-  açıklaması.
+  yürütülmesi üzerine tüm 20 dize için yazılmış özgün İngilizce anlam aktarımının ve bağlamına uygun
+  açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 12
 tags:
@@ -16,7 +16,7 @@ sourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1
 
 Arjuna, yogada en yetkin olanların Krishna’nın adanmışları mı yoksa yok olmaz tezahür etmemişe tapanlar mı olduğunu sorar. Krishna yargısını verir, tezahür etmemiş yolun güçlüğünü anlatır ve yoğunlaşma, yinelenen uygulama, adanmış eylem ve meyvelerden vazgeçişten oluşan ardışık uygulamaları sunar. Ardından kendisine sevgili olan adanmışların niteliklerini sıralar.
 
-Her **Anlam** bölümü, Sanskritçe metni İngilizce metin üzerinden Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metni İngilizce metin üzerinden Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 12.1
 
@@ -32,11 +32,11 @@ Arjuna, yogayı en iyi bilen tapınanların kimler olduğunu sorar: Krishna’ya
 
 ### Anlam
 
-Kutlu Rab şöyle dedi: Zihnini bana koyan, bana sürekli bir adanışla tapan ve en yüksek güvenle donanmış olanlar, benim yargıma göre yogada en tam biçimde birleşmiş olanlardır.
+Kutlu Rab şöyle dedi: Zihnini bana koyan, bana sürekli gayretle tapan ve en yüksek güvenle donanmış olanlar, benim yargıma göre yogada en tam biçimde birleşmiş olanlardır.
 
 ### Açıklama
 
-Krishna, zihnini kendisine bağlayan, kendisine sürekli tapan ve en yüksek inanca sahip olanları yogada en tam biçimde birleşmiş olarak adlandırır. Arjuna’nın karşılaştırmasına kesin bir yanıt verir ve kendi yargısına göre bu adanmışları ilk sıraya koyar. Sürekli adanışları ve inançları bu dizede belirtilen özelliklerdir.
+Krishna, zihnini kendisine bağlayan, kendisine sürekli tapan ve en yüksek inanca sahip olanları yogada en tam biçimde birleşmiş olarak adlandırır. Arjuna’nın karşılaştırmasına kesin bir yanıt verir ve kendi yargısına göre bu adanmışları ilk sıraya koyar. Sürekli gayretleri ve inançları bu dizede belirtilen özelliklerdir.
 
 ## 12.3
 
@@ -56,7 +56,7 @@ Tapınılan nesne yok olmaz, tanımlanamaz, tezahür etmemiş, her şeyi kaplaya
 
 ### Açıklama
 
-Yok olmaya tapanlar tüm duyularını dizginler, her yerde eşit anlayışı sürdürür ve tüm varlıkların iyiliğinden sevinç duyarlar. Krishna, onların da yalnızca kendisine ulaştığını söyler. Bu, 12.3’te başlayan cümleyi tamamlar ve hem gereken davranışı hem de o uygulamanın sonucunu verir.
+Yok olmayana tapanlar tüm duyularını dizginler, her yerde eşit anlayışı sürdürür ve tüm varlıkların iyiliğinden sevinç duyarlar. Krishna, onların da yalnızca kendisine ulaştığını söyler. Bu, 12.3’te başlayan cümleyi tamamlar ve hem gereken davranışı hem de o uygulamanın sonucunu verir.
 
 ## 12.5
 
@@ -72,17 +72,17 @@ Krishna, tezahür etmemiş yolun bedenlenmiş kişiler için daha büyük bir g�
 
 ### Anlam
 
-Fakat tüm eylemleri bana bırakan, beni en yüksek amaçları edinen, benim üzerimde derinleşen ve bana bölünmemiş yoga ile tapanlar—
+Fakat tüm eylemleri bana bırakan, beni en yüksek amaçları edinen, beni tefekkür eden ve bana bölünmemiş yoga ile tapanlar—
 
 ### Açıklama
 
-Krishna, tüm eylemlerini kendisine teslim eden, kendisini en yüksek amaçları sayan, kendisi üzerinde derinleşen ve kendisine bölünmemiş yoga ile tapan adanmışları betimler. *Ananya*, adanmışlıklarını bölen başka bir amacın olmadığını gösterir. Bu adanmışlara verilen söz 12.7’de tamamlanır.
+Krishna, tüm eylemlerini kendisine teslim eden, kendisini en yüksek amaçları sayan, kendisini tefekkür eden ve kendisine bölünmemiş yoga ile tapan adanmışları betimler. *Ananya*, adanmışlıklarını bölen başka bir amacın olmadığını gösterir. Bu adanmışlara verilen söz 12.7’de tamamlanır.
 
 ## 12.7
 
 ### Anlam
 
-—dikkatleri bende yer alan bu kişiler için, ölümlü varoluş okyanusundan kurtarıcıya dönüşürüm hemencecik, Partha.
+—dikkatleri bana yönelmiş bu kişiler için, çok geçmeden ölümlü varoluş okyanusundan kurtarıcı olurum, Partha.
 
 ### Açıklama
 
@@ -182,11 +182,11 @@ Krishna beklentisiz, arı, becerikli, tarafsız, sıkıntıdan özgür ve tüm g
 
 ### Anlam
 
-Ne sevinen ne de nefret eden, ne kederlenen ne de özlem duyan ve iyi ile kötüyü bırakan adanmış kişi bana sevgilidir.
+Ne sevinç taşkınlığına kapılan ne de nefret eden, ne kederlenen ne de özlem duyan ve iyi ile kötüyü bırakan adanmış kişi bana sevgilidir.
 
 ### Açıklama
 
-Adanmış ne sevinç taşkınlığına kapılır ne de nefret eder, ne kederlenir ne de arzular ve iyi ile kötüyü bırakır. Krishna, bu niteliklere ve adanmışlığa sahip bir kişinin kendisine sevgili olduğunu söyler.
+Adanmış ne sevinir ne de nefret eder, ne kederlenir ne de arzular ve iyi ile kötüyü bırakır. Krishna, bu niteliklere ve adanmışlığa sahip bir kişinin kendisine sevgili olduğunu söyler.
 
 ## 12.18
 
@@ -222,6 +222,6 @@ Krishna, nektar benzeri olarak betimlenen bu dharmayı izleyenleri kendisine son
 
 1. **Bhagavad Gita, Bölüm 12, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST aktarımı, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XII.** Bölümün sırası ve terim dağarcığı için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe temel alınarak yazılmış özgün metinlerdir. [Bölüm XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XII.** Bölümün sırası ve terim dağarcığı için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçe temel alınarak yazılmış özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 
 3. **Shankara ve Ramanuja, Bölüm 12 üzerine özgün Sanskritçe yorumlar.** 12.1–4’teki tezahür etmemişe ilişkin karşıt belirlemeleri 12.3’teki yorum notuna kaynaklık eder; bölümün uygulamaya dönük karşılaştırmaları kendi dolaysız sıralamaları içinde okunur. Araştırma sitesindeki modern çeviriler yeniden üretilmez. [Özgün yorumlar ve bölüm metni](https://www.bhagavadgita.eu/en/?cat=13); [12.12 üzerine Sanskritçe yorumlar](https://www.bhagavadgita.eu/en/?p=4718).

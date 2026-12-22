@@ -1,6 +1,6 @@
 ---
-title: 'Bhagavad Gita, Bölüm 2: benliği anlamak ve eylemi öğrenmek'
-excerpt: 'Gita’nın ikinci bölümündeki 72 dizenin tamamının özgün anlam aktarımı ve ayrıntılı bağlamsal açıklaması.'
+title: 'Bhagavad Gita, Bölüm 2: benliği anlamak ve eylemde bulunmayı öğrenmek'
+excerpt: 'Gita’nın ikinci bölümündeki 72 dizenin tamamına ilişkin özgün İngilizce anlam aktarımının ve ayrıntılı bağlamsal açıklamanın Türkçe çevirisi.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Krishna, Arjuna’nın savaşmayı reddedişini azarlar ve bedenler yok olurken benliğin ebedî olduğunu öğretir. Ardından Arjuna’nın bir kshatriya olarak görevine başvurur ve kazanca, kayba, zafere ya da yenilgiye bağlanmadan savaşmasını söyler. Bölüm, meyvelerine arzu duymadan yapılan eylemi açıklar ve bilgeliği yerleşik olan bir kişinin nitelikleriyle sona erer.
 
-Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 2.1
 
@@ -29,11 +29,11 @@ Sanjaya, Arjuna’yı acımayla kaplanmış, gözleri yaşlarla dolu ve zihni ke
 
 ### Anlam
 
-Kutlu Rab şöyle dedi: Arjuna, böyle bir bunalım anında bu şaşkınlık sana nereden geldi? Bu soylulara yakışmaz, gökten uzaklaştırır ve onursuzluk getirir.
+Kutlu Rab şöyle dedi: Arjuna, böyle bir bunalım anında bu şaşkınlık sana nereden geldi? Bu soylulara yakışmaz, cennetten uzaklaştırır ve onursuzluk getirir.
 
 ### Açıklama
 
-Krishna, Arjuna’yı kritik bir anda bu yılgınlığa düştüğü için azarlar. Bunu soylulara yakışmayan, göğe engel olan ve onursuzluğa yol açan bir durum diye niteler. Bu üç niteleme, Arjuna’nın savaşmayı reddettiği hâli kınar. Krishna’nın ilk yanıtı, bu reddedişe bir meydan okumadır.
+Krishna, Arjuna’yı kritik bir anda bu yılgınlığa düştüğü için azarlar. Bunu soylulara yakışmayan, cennete engel olan ve onursuzluğa yol açan bir durum diye niteler. Bu üç niteleme, Arjuna’nın savaşmayı reddettiği hâli kınar. Krishna’nın ilk yanıtı, bu reddedişe bir meydan okumadır.
 
 ## 2.3
 
@@ -53,7 +53,7 @@ Arjuna şöyle dedi: Madhusudana, savaşta Bhishma ve Drona’ya karşı oklarla
 
 ### Açıklama
 
-Arjuna, saygıya değer gördüğü Bhishma ve Drona’ya nasıl ok atabileceğini sorar. Krishna’ya Madhusudana ve düşmanları yok eden diye hitap eder. Soru, karşı orduda büyüğü ve öğretmeni olarak duran bu iki saygın kişiyle savaşmakla ilgilidir.
+Arjuna, tapınılmaya layık gördüğü Bhishma ve Drona’ya nasıl ok atabileceğini sorar. Krishna’ya Madhusudana ve düşmanları yok eden diye hitap eder. Soru, karşı orduda büyüğü ve öğretmeni olarak duran bu iki saygın kişiyle savaşmakla ilgilidir.
 
 ## 2.5
 
@@ -123,7 +123,7 @@ Kutlu Rab şöyle dedi: Kederlenilmemesi gerekenler için kederleniyorsun, yine 
 
 ### Açıklama
 
-Krishna, Arjuna’nın bilgece görünen sözler söylerken kederlenilmemesi gerekenler için kederlendiğini belirtir. Öğrenmiş kişilerin ne yaşayanlar ne de ölüler için kederlendiğini söyler. Ardından gelen açıklama, ebedî benliği ölüme uğrayan bedenden ayırır.
+Krishna, Arjuna’nın bilgece görünen sözler söylerken kederlenilmemesi gerekenler için kederlendiğini belirtir. Bilgili kişilerin ne yaşayanlar ne de ölüler için kederlendiğini söyler. Ardından gelen açıklama, ebedî benliği ölüme uğrayan bedenden ayırır.
 
 ## 2.12
 
@@ -143,7 +143,7 @@ Bedenlenmiş benlik bu bedende çocukluk, gençlik ve yaşlılıktan nasıl geç
 
 ### Açıklama
 
-Bedenlenmiş benlik bedenin çocukluğu, gençliği ve yaşlılığı boyunca kalır ve aynı biçimde başka bir bedene geçer. Krishna yeniden doğuşu tek bir yaşam içindeki bedensel durum değişimlerinin yanına koyar. Ayırt edici kişi bu değişimlerden şaşkına dönmez, çünkü bedenlenmiş benlik bunlar boyunca sürer.
+Bedenlenmiş benlik bedenin çocukluğu, gençliği ve yaşlılığı boyunca kalır ve aynı biçimde başka bir bedene geçer. Krishna yeniden doğuşu tek bir yaşam içindeki bedensel durum değişimlerinin yanına koyar. Ayırt etme yetisi olan kişi bu değişimlerden şaşkına dönmez, çünkü bedenlenmiş benlik bunlar boyunca sürer.
 
 ## 2.14
 
@@ -173,7 +173,7 @@ Gerçek olmayanın kalıcı bir varlığı yoktur; gerçek olan var olmaktan hi�
 
 ### Açıklama
 
-Krishna, gerçek ya da var olan *sat* ile gerçek olmayan ya da var olmayan *asat* arasında ayrım yapar. İlki var olmaktan kesilmez, ikincisinin ise kalıcı bir varlığı yoktur. Gerçeği görenlerin bu ayrımı kavradığını söyler. Çevredeki dizeler bunu yok olmaz benliğe ve yok olur bedenlere uygular.
+Krishna, gerçek ya da var olan *sat* ile gerçek olmayan ya da var olmayan *asat* arasında ayrım yapar. İlki var olmaktan kesilmez, ikincisinin ise kalıcı bir varlığı yoktur. Gerçeği görenlerin bu ayrımı kavradığını söyler. Çevredeki dizeler bunu yok olmaz benliğe ve fani bedenlere uygular.
 
 ## 2.17
 
@@ -329,11 +329,11 @@ Krishna şimdi Arjuna’nın *svadharma*sına, yani bir kshatriya olarak kendi g
 
 ### Anlam
 
-Kendiliğinden karşılarına çıkan bu türden bir savaşla karşılaşan kshatriyalar ne mutludur, Partha: göğe açılan bir kapı.
+Kendiliğinden karşılarına çıkan bu türden bir savaşla karşılaşan kshatriyalar ne mutludur, Partha: cennete açılan bir kapı.
 
 ### Açıklama
 
-Doğru savaş, göğün açık bir kapısına benzetilir. Krishna, aramadan böyle bir savaşla karşılaşan kshatriyaları talihli diye niteler. Gök, 2.31’de betimlenen savaşçı görevini yerine getirme fırsatına bağlı ödül olarak doğrudan adlandırılır.
+Doğru savaş, cennetin açık bir kapısına benzetilir. Krishna, aramadan böyle bir savaşla karşılaşan kshatriyaları talihli diye niteler. Cennet, 2.31’de betimlenen savaşçı görevini yerine getirme fırsatına bağlı ödül olarak doğrudan adlandırılır.
 
 ## 2.33
 
@@ -379,11 +379,11 @@ Krishna, Arjuna’nın düşmanlarının ona hakaret edeceğini ve dövüş yete
 
 ### Anlam
 
-Öldürülürsen göğe erişeceksin; zafer kazanırsan yeryüzünün tadını çıkaracaksın. Öyleyse ayağa kalk, Kunti’nin oğlu, savaşmaya kararlı olarak.
+Öldürülürsen cennete erişeceksin; zafer kazanırsan yeryüzünün tadını çıkaracaksın. Öyleyse ayağa kalk, Kunti’nin oğlu, savaşmaya kararlı olarak.
 
 ### Açıklama
 
-Krishna savaşmanın iki olası sonucunu verir: Arjuna öldürülürse göğe erişecektir; kazanırsa yersel krallığın tadını çıkaracaktır. Ardından savaşmaya kararlı biçimde ayağa kalkmasını söyler. Her iki sonuç da savaşı üstlenmenin gerekçeleri olarak sunulur.
+Krishna savaşmanın iki olası sonucunu verir: Arjuna öldürülürse cennete erişecektir; kazanırsa yersel krallığın tadını çıkaracaktır. Ardından savaşmaya kararlı biçimde ayağa kalkmasını söyler. Her iki sonuç da savaşı üstlenmenin gerekçeleri olarak sunulur.
 
 ## 2.38
 
@@ -439,11 +439,11 @@ Krishna, Veda sözlerinden hoşlanan, süslü sözler söyleyen ve bunların öt
 
 ### Anlam
 
-Arzuyla dolu ve göğe yönelmiş olarak, eylemin meyvesi olarak yeniden doğuş getiren, hazza ve güce götüren pek çok özel ayinden söz ederler.
+Arzuyla dolu ve cennete yönelmiş olarak, eylemin meyvesi olarak yeniden doğuş getiren, hazza ve güce götüren pek çok özel ayinden söz ederler.
 
 ### Açıklama
 
-2.42’de betimlenen konuşmacılar arzuyla doludur ve göğü amaçları sayarlar. Haz ve güç için pek çok özel ayin buyururlar, ancak o eylemlerin meyveleri yeniden doğuma yol açar. Krishna onların ayin vaatlerini arzu, eylem ve yeniden bedenlenmeyle bağlar.
+2.42’de betimlenen konuşmacılar arzuyla doludur ve cenneti amaçları sayarlar. Haz ve güç için pek çok özel ayin buyururlar, ancak o eylemlerin meyveleri yeniden doğuma yol açar. Krishna onların ayin vaatlerini arzu, eylem ve yeniden bedenlenmeyle bağlar.
 
 ## 2.44
 
@@ -533,7 +533,7 @@ Anlayışın yanılsamanın dolanmış çalılığını geçtiğinde, işitilmi�
 
 ### Açıklama
 
-Çalılık imgesi dolanmışlığı aktarır: kişi bir çıkış yolu göremeyinceye dek yönler çoğalır. Onu geçmek, yarışan vaatlerin ve buyrukların gücünü değiştirir. 2.42–46 bağlamında işitilmiş olan, arzu edilen sonuçları elde etme aracı olarak yaklaşılan öğretileri içerir. Amacın daha berrak bir anlayışı belirdiğinde tutkusuzluk gelişir. Dize, söylentilerle oraya buraya çekilmek ile kavrayışta sağlam biçimde yerleşmek arasındaki ayrıma zemin hazırlar.
+Çalılık imgesi dolanmışlığı aktarır: kişi bir çıkış yolu göremeyinceye dek yönler çoğalır. Onu geçmek, yarışan vaatlerin ve buyrukların gücünü değiştirir. 2.42–46 bağlamında işitilmiş olan, arzu edilen sonuçları elde etme aracı olarak yaklaşılan öğretileri içerir. Amacın daha berrak bir anlayışı belirdiğinde tutkusuzluk gelişir. Dize, duyduklarıyla oraya buraya çekilmek ile kavrayışta sağlam biçimde yerleşmek arasındaki ayrıma zemin hazırlar.
 
 ## 2.53
 
@@ -549,7 +549,7 @@ Dağınık işitmeden sağlam anlayışa geçiş burada tamamlanır. Farklı anl
 
 ### Anlam
 
-Arjuna şöyle dedi: Keshava, yoğunlaşmada yerleşmiş, durulmuş bilgeliğe sahip biri nasıl betimlenir? Böyle sağlam zihinli bir kişi nasıl konuşur, oturur ve hareket eder?
+Arjuna şöyle dedi: Keshava, yoğunlaşmada yerleşmiş, yerleşik bilgeliğe sahip biri nasıl betimlenir? Böyle sağlam zihinli bir kişi nasıl konuşur, oturur ve hareket eder?
 
 ### Açıklama
 
@@ -559,7 +559,7 @@ Arjuna tanınabilir özellikler sorarak anlayış anlatımını davranış düny
 
 ### Anlam
 
-Kutlu Rab şöyle dedi: Bir kişi zihinde doğan bütün arzuları bıraktığında, Partha, ve benlikte benlik aracılığıyla hoşnut olduğunda, o kişi durulmuş bilgeliğe sahip biri olarak adlandırılır.
+Kutlu Rab şöyle dedi: Bir kişi zihinde doğan bütün arzuları bıraktığında, Partha, ve benlikte benlik aracılığıyla hoşnut olduğunda, o kişi yerleşik bilgeliğe sahip biri olarak adlandırılır.
 
 ### Açıklama
 
@@ -599,21 +599,21 @@ Kaplumbağa, geri çekme yetisinin bir imgesini sunar. Duyular önlerinde belire
 
 ### Anlam
 
-Perhiz yapan bedenlenmiş bir kişiden duyu nesneleri çekilir, yine de onlara duyulan tat kalır. Yüce gerçeklik görüldüğünde o tat bile son bulur.
+Duyu nesnelerinden uzak duran bedenlenmiş bir kişiden duyu nesneleri çekilir, yine de onlara duyulan tat kalır. Yüce gerçeklik görüldüğünde o tat bile son bulur.
 
 ### Açıklama
 
-Dize, dışsal temastaki bir değişim ile çekimdeki bir değişimi ayırır. Perhiz bir nesneyi doğrudan deneyimden uzaklaştırabilirken ona duyulan içsel lezzeti dokunulmamış bırakabilir. *Rasa*, tat sözcüğü o kalan çekimi canlı kılar. Öğretide, yüce gerçekliğin daha derin bir kavranışı nesnenin sağlamayı vaat ettiği şeyi değiştirir. Bu, sağlam anlayışın önceki anlatımında dizginleme ve bilginin neden birlikte işlediğini açıklar.
+Dize, dışsal temastaki bir değişim ile çekimdeki bir değişimi ayırır. Duyu nesnelerinden uzak durmak bir nesneyi doğrudan deneyimden uzaklaştırabilirken ona duyulan içsel lezzeti dokunulmamış bırakabilir. *Rasa*, tat sözcüğü o kalan çekimi canlı kılar. Öğretide, yüce gerçekliğin daha derin bir kavranışı nesnenin sağlamayı vaat ettiği şeyi değiştirir. Bu, sağlam anlayışın önceki anlatımında dizginleme ve bilginin neden birlikte işlediğini açıklar.
 
 ## 2.60
 
 ### Anlam
 
-Çabalayan ayırt edici bir kişi için bile, Kunti’nin oğlu, taşkın duyular zihni zorla alıp götürebilir.
+Çabalayan ve ayırt etme yetisi olan bir kişi için bile, Kunti’nin oğlu, taşkın duyular zihni zorla alıp götürebilir.
 
 ### Açıklama
 
-Krishna, taşkın duyuların çaba gösteren ayırt edici bir kişinin zihnini bile zorla alıp götürebileceği uyarısında bulunur. Anlayış ve çaba tek başlarına duyuları denetim altına almaz. Uyarı doğrudan 2.61’deki onları dizginleme ve Krishna’ya bağlı kalma buyruğuna götürür.
+Krishna, taşkın duyuların çaba gösteren, ayırt etme yetisi olan bir kişinin zihnini bile zorla alıp götürebileceği uyarısında bulunur. Anlayış ve çaba tek başlarına duyuları denetim altına almaz. Uyarı doğrudan 2.61’deki onları dizginleme ve Krishna’ya bağlı kalma buyruğuna götürür.
 
 ## 2.61
 
@@ -669,11 +669,11 @@ Krishna dinginliğin bütün ıstırabın yıkımını getirdiğini söyler. Din
 
 ### Anlam
 
-Derli toplu olmayan için ne yerleşmiş anlayış vardır ne de sürekli derin düşünme. Derin düşünme olmadan barış yoktur; barış olmadan mutluluk nerede olabilir?
+Derli toplu olmayan için ne yerleşmiş anlayış vardır ne de sürekli derin düşünme. Derin düşünme olmadan huzur yoktur; huzur olmadan mutluluk nerede olabilir?
 
 ### Açıklama
 
-Derli topluluk olmadan ne anlayış ne de sürekli derin düşünme vardır; derin düşünme olmadan barış yoktur. Krishna ardından barışı olmayan biri için nasıl mutluluk olabileceğini sorar. Dize, disiplinli yoğunlaşmayı, anlayışı, derin düşünmeyi, barışı ve mutluluğu birbirine bağlayan bir bağımlılık dizilimi sunar.
+Derli topluluk olmadan ne anlayış ne de sürekli derin düşünme vardır; derin düşünme olmadan huzur yoktur. Krishna ardından huzuru olmayan biri için nasıl mutluluk olabileceğini sorar. Dize, disiplinli yoğunlaşmayı, anlayışı, derin düşünmeyi, huzuru ve mutluluğu birbirine bağlayan bir bağımlılık dizilimi sunar.
 
 ## 2.67
 
@@ -709,21 +709,21 @@ Bütün varlıklar için gece olan şey, kendini denetleyen bilge için uyanıkl
 
 ### Anlam
 
-Suların, dolmakta olduğu hâlde sağlamca yerleşmiş kalan okyanusa girmesi gibi, bütün arzular da böyle bir kişiye girer. O kişi barışa ulaşır; arzulara özlem duyan ulaşmaz.
+Suların, dolmakta olduğu hâlde sağlamca yerleşmiş kalan okyanusa girmesi gibi, bütün arzular da böyle bir kişiye girer. O kişi huzura ulaşır; arzulara özlem duyan ulaşmaz.
 
 ### Açıklama
 
-Irmaklar içine girerken okyanus dolu ve sarsılmaz kalır. Krishna onu, barışını bozmadan arzuların içine girdiği kişiye benzetir. Doyumlarını arzulayan kişi o barışa ulaşmaz. Karşıtlık, duyu nesnelerinin varlığı ortasında bilgeliği sağlam kalan kişinin portresini sürdürür.
+Irmaklar içine girerken okyanus dolu ve sarsılmaz kalır. Krishna onu, huzurunu bozmadan arzuların içine girdiği kişiye benzetir. Doyumlarını arzulayan kişi o huzura ulaşmaz. Karşıtlık, duyu nesnelerinin varlığı ortasında bilgeliği sağlam kalan kişinin portresini sürdürür.
 
 ## 2.71
 
 ### Anlam
 
-Bütün arzuları bırakan, özlem duymadan hareket eden ve sahiplenme ile ben-merkezli hak iddiasından özgür olan kişi barışa ulaşır.
+Bütün arzuları bırakan, özlem duymadan hareket eden ve sahiplenme ile ben-merkezli hak iddiasından özgür olan kişi huzura ulaşır.
 
 ### Açıklama
 
-Krishna bütün arzuları bırakan ve özlem, sahiplenme ya da bencillik olmadan hareket eden kişiyi betimler. “Benimki olmadan” mülkiyet iddiasını yadsır; “ben olmadan” bencil özdeşleşmeyi yadsır. Böyle bir kişi barışa ulaşır. Bu nitelikler, 2.55’te benlikte hoşnutlukla başlayan portreyi tamamlar.
+Krishna bütün arzuları bırakan ve özlem, sahiplenme ya da bencillik olmadan hareket eden kişiyi betimler. “‘Benim’ iddiası olmadan” mülkiyet iddiasını yadsır; “‘ben’ iddiası olmadan” benlikçi özdeşleşmeyi yadsır. Böyle bir kişi huzura ulaşır. Bu nitelikler, 2.55’te benlikte hoşnutlukla başlayan portreyi tamamlar.
 
 ## 2.72
 
@@ -739,6 +739,6 @@ Krishna bunu Brahman’da temellenmiş durum diye adlandırır. Buna ulaşan ki�
 
 1. **Bhagavad Gita, Bölüm 2, Sanskritçe kaynak.** Görüntülenen Devanagari ve bundan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm II.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe temel alınarak yazılmış özgün metinlerdir. [Bölüm II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm II.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçe temel alınarak yazılmış özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 
 3. **Bhagavad Gita 2.12 üzerine Shankara ve Ramanuja, özgün Sanskritçe yorumlar.** Dizenin çoğul diline ilişkin farklı okumaları 2.12’nin açıklamasında belirtilir. Araştırma projesi ayrıca yalnızca belirli Sanskritçe biçimleri denetlemek için başvurulan dil bilgisi bilgisi sağlar. [2.12 üzerine Sanskritçe yorumlar](https://www.bhagavadgita.eu/en/?p=702).

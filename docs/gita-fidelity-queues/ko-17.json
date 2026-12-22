@@ -1,0 +1,149 @@
+{
+  "language": "ko",
+  "chapter": 17,
+  "versePairs": 28,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "17.1",
+    "17.2",
+    "17.3",
+    "17.4",
+    "17.5",
+    "17.6",
+    "17.7",
+    "17.8",
+    "17.9",
+    "17.10",
+    "17.11",
+    "17.12",
+    "17.13",
+    "17.14",
+    "17.15",
+    "17.16",
+    "17.17",
+    "17.18",
+    "17.19",
+    "17.20",
+    "17.21",
+    "17.22",
+    "17.23",
+    "17.24",
+    "17.25",
+    "17.26",
+    "17.27",
+    "17.28"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-17.md",
+  "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+  "translationSha256BeforeCorrections": "8656622418d1f9f410eeb921165271027c32c361aa1db68c5bf333bd8e70f132",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "title",
+      "before": "바가바드 기타, 제17장: 믿음, 고행과 보시",
+      "after": "바가바드 기타, 제17장: 믿음, 수련과 보시",
+      "reason": "The approved title says discipline, broader than austerity alone. Keep austerity in the individual verses where the English says it.",
+      "occurrences": 1
+    },
+    {
+      "section": "excerpt",
+      "before": "새롭게 서술한 의미와 문맥에 따른 해설.",
+      "after": "새롭게 집필한 의미와 문맥에 따른 해설의 한국어 번역.",
+      "reason": "Identify translation of original English commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기의 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 글이다.",
+      "after": "여기의 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Preserve English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction",
+      "before": "이생에서도 내생에서도 아무런 결실을 맺지 못한다는",
+      "after": "이생에서도 사후에도 아무런 결실을 맺지 못한다는",
+      "reason": "Hereafter includes after death, not only a next birth.",
+      "occurrences": 1
+    },
+    {
+      "section": "17.5–6 Meaning and Explanations",
+      "before": "자만",
+      "after": "자아의식",
+      "reason": "Ego is the sense of I, not merely conceit/pride; all3contexts were read against the English.",
+      "occurrences": 3
+    },
+    {
+      "section": "17.10 Meaning and Explanation",
+      "before": "오래 두어 맛을 잃고 썩거나 상한 음식",
+      "after": "너무 오래 놓여 있거나 맛을 잃었거나 썩었거나 신선함을 잃은 음식",
+      "reason": "Retain TOO long and the parallel food categories, without imposing a single causal chain or collapsing merely stale food into putrid/spoiled food.",
+      "occurrences": 2
+    },
+    {
+      "section": "17.14 Meaning and Explanation",
+      "before": "불살생",
+      "after": "해치지 않음",
+      "reason": "Non-injury includes harm short of killing; preserve the broader term already used elsewhere for ahimsa.",
+      "occurrences": 2
+    },
+    {
+      "section": "17.23–24 metaphysical designation",
+      "before": "브라만의 세 가지 지칭",
+      "after": "브라흐만의 세 가지 지칭",
+      "reason": "Brahman is the metaphysical referent; do not change the separate Brahmin caste references in14/23.",
+      "occurrences": 3
+    },
+    {
+      "section": "17.24 Meaning and Explanation",
+      "before": "브라만을 말하는",
+      "after": "브라흐만을 말하는",
+      "reason": "Those speaking OF BRAHMAN are not speaking about the Brahmin caste.",
+      "occurrences": 2
+    },
+    {
+      "section": "17.25 Explanation",
+      "before": "보상이 아니라 브라만에게로 돌린다.",
+      "after": "보상이 아니라 브라흐만에게로 돌린다.",
+      "reason": "Tat refers the acts to Brahman, distinct from both reward and the priestly class.",
+      "occurrences": 1
+    },
+    {
+      "section": "17.28 Meaning",
+      "before": "그것은 내생에서도 이생에서도 아무런 가치가 없다.",
+      "after": "그것은 사후에도 이생에서도 아무런 가치가 없다.",
+      "reason": "Hereafter means after death; the Explanation already explicitly says this.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs1–14/15–28 and all3 full Sources.12exact operations/19occurrences authored and unapplied.",
+    "The title’s broad discipline is not narrowed to austerity.17.1–4 preserve faith without scriptural observance, faith arising from one’s own disposition, sattva as inner constitution in3—not only one of3gunas—and the specific worship objects: sattvic gods, rajasic yakshas/rakshasas, tamasic departed spirits/hosts.5–6retain dreadful unauthorised austerities, pretence/EGO(not merely pride)desireattachment and torment of BOTHthebody’s elements ANDKrishna dwelling within it.",
+    "17.7–13 retain the3classes of food/sacrifice/austerity/giving; sattvic food’s six effects and juicy/nourishing/sustaining/pleasing qualities; excessive7strong qualities and pain/distress/illness for rajasic food; separate long-stood/tasteless/putrid/stale categories and another’s leftovers/ritual impurity for tamasic food.11NOreward with duty and prescribed observance versus12rewardORdisplay;13allmissing procedures, FOODdistribution, MANTRAS,giftsTOOFFICIANTS and FAITH. The gifts’ direction is already correct in Korean.",
+    "17.14–19 preserve body/speech/mind austerities separately.14twiceborn explicitly Brahmin/Kshatriya/Vaishya entitled to Vedic initiation, teacher/wise/god respect/purity/straightforwardness/SEXUALcontinence/NONINJURY(broader than killing, clarified).15truthfulpleasingbeneficialNONAGITATINGspeech and sacredRECITATION/STUDY,16serenitygentlenessSILENCEselfrestraintINTENTIONpurity,17DEEPFAITHandNOreward,18SOCIALrecognitionhonourreverence/pretenceUNSTABLEimpermanent(not personal identity),19DELUDEDobstinacy/selftormentorOTHERdestruction remain.",
+    "17.20–22 retain duty giving with NOreturn, properPLACEandTIME/WORTHYrecipient; repayment/reward/grudging giving; improperoccasion/UNFITrecipient/DISRESPECTandCONTEMPT.23OmTatSat designates BRAHMAN while BRAHMINS/Vedas/sacrifices were established in ancienttimes:6metaphysical spellings corrected selectively, all3actual caste occurrences unchanged.24OMcommencesprescribedacts of those speakingBrahman;25TATmeansTHAT/liberationseekersNOrewardsreferactsBrahman;26SATbeing/realityGOODNESScommendableconduct;27steadfast3practices and actsservingpurpose;28NOFAITH→ASAT/no worthHEREandAFTERDEATH rather than only a nextbirth. All earlier/later references are retained in the correct direction.",
+    "All3Sources retain pinned classical Sanskrit, displayed Devanagari/generated IAST/local corrections and no imported modern upstream translations/commentary. Telang1882VIII/ChapterXVII remains public-domain comparison and original English authorship. Om/threefold designation/Vedic practices are retained in the17.23Sanskrit-commentary reference. All4URLs, citations and source hashes unchanged."
+  ],
+  "comparedVersePairs": 28,
+  "reviewedAtSourceCommit": "f3e2e0445e454a27b1a60d437df41be06f64e47a",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

@@ -1,0 +1,136 @@
+{
+  "language": "vi",
+  "chapter": 5,
+  "versePairs": 29,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9",
+    "5.10",
+    "5.11",
+    "5.12",
+    "5.13",
+    "5.14",
+    "5.15",
+    "5.16",
+    "5.17",
+    "5.18",
+    "5.19",
+    "5.20",
+    "5.21",
+    "5.22",
+    "5.23",
+    "5.24",
+    "5.25",
+    "5.26",
+    "5.27",
+    "5.28",
+    "5.29"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationSha256BeforeCorrections": "283372179a1905b03373cf3f046287fcdebf1e102406f0b48c38bcfd4470105b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh",
+      "reason": "Identify translation of original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn.",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn.",
+      "reason": "Preserve mediation through approved English rather than claim independent direct Sanskrit translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao chép lời dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao chép lời dịch của Telang.",
+      "reason": "Preserve original English authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.8 Meaning",
+      "before": "Người biết thực tại có kỷ luật nên hiểu rằng:",
+      "after": "Người có kỷ luật và biết thực tại nên hiểu rằng:",
+      "reason": "Make discipline unambiguously qualify the knower rather than the adjacent word reality.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.14 Meaning and Explanation",
+      "before": "quyền làm tác nhân",
+      "after": "trạng thái làm tác nhân",
+      "reason": "Agency is the state of being the agent, not a right or entitlement to act.",
+      "occurrences": 2
+    },
+    {
+      "section": "5.16 Meaning and Explanation",
+      "before": "đấng tối cao",
+      "after": "thực tại tối cao",
+      "reason": "The supreme is not restricted to a personal being in this English formulation; the next Explanation explicitly calls it reality.",
+      "occurrences": 2
+    },
+    {
+      "section": "5.17 Explanation and5.22 Meaning/Explanation",
+      "before": "phân biện",
+      "after": "phân định",
+      "reason": "Render discernment with the standard Vietnamese term for distinguishing/judging.",
+      "occurrences": 3
+    },
+    {
+      "section": "5.20 Meaning",
+      "before": "không nên mừng rỡ quá mức",
+      "after": "không nên mừng rỡ",
+      "reason": "Exultation is not restricted to an explicitly excessive degree only.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.21 Explanation",
+      "before": "Người tách rời khỏi các tiếp xúc bên ngoài",
+      "after": "Người không bám víu vào các tiếp xúc bên ngoài",
+      "reason": "Detachment concerns absence of attachment, not physical removal of external contacts; the Meaning already states this correctly.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly read and compared complete metadata/introduction, all29 full Meaning/Explanation pairs1–15/16–29, and both complete Sources. Exact corrections authored and unapplied; no reviewed count advanced.",
+    "5.1–7 retain Arjuna requestDEFINITEchoice afterChapter4, BOTHrenunciationandACTIONleadHIGHESTbutKARMAYOGASUPERIOR, reasonrenunciationhardWITHOUTyoga/actionPREPARESandEXPRESSESfreedom, CONTINUOUSrenouncerNOhateNOcraving, immaturedivideKNOWLEDGEACTIONbutWISEdonot/ESTABLISHEDinEITHERfruitsBOTH/fulfilmentnotblanketequivalence, sameDESTINATION/joinedGOAL,6yoganecessary/BrahmanSOON,7yoginPURIFIEDSELFgovernedSENSEmaster/SELFisSELFofALLbeings/ACTSyetUNSTAINED.",
+    "5.8–15 retain disciplinedKNOWER(notdisciplinedREALITY), IDONOTHINGwhileALLbodilysenseactionsCONTINUE, nineopens-closes/reflex/excretion/grasping,10lotusWATERsettingratherthanUNDERWATER(noKoreanerrorassumed)/placeACTIONSBRAHMAN/NOattachment/NOSIN,11BODYMINDUNDERSTANDINGSENSESallincluded/SELFPURIFICATIONnotprivatereward, disciplinedrelinquishment→PEACEversusundisciplinedDESIREfruit→BONDAGE,13selfgovernedEMBODIEDSELFnotbody/MENTALrenounceALLactions/9gatesexact2eyes2ears2nostrilsMOUTH2lowerholes/NEITHERactsNORcauses,14lordPRABHUsovereignSELFcreatesNEITHERAGENCYnorACTIONSnorFRUITlink/CONDITIONEDNATUREoperates,15ALLpervadingonetakesNEITHERsinNORmerit/IGNORANCEcoversKNOWLEDGEconfusesbeings.",
+    "5.16–22 retain KNOWLEDGE(notignorance)destroysSELFignorance/SUNilluminationofSUPREMErealitywithoutimposedpersonhood,17ALLfourTHATclausesunderstandingSELFsteadfasthighestREFUGE/NORETURNmeaningreleaseREBIRTH/knowledgeFAULTScleared,18LEARNEDHUMBLEBRAHMIN/cowELEPHANTdogDOGCOOKER/listpresupposesLOWIMPUREsocialhierarchyandWISEEQUALvision/no sanitisation,19BrahmanFAULTLESSEQUAL/REBIRTHovercomeHEREDURINGembodiedLIFE,20NOexultonPLEASANT(notonlytooexcessive)NObeshakenUNPLEASANT/steadyunderstanding,21NONATTACHMENTtoCONTACTSnotremoval/selfHAPPINESS/yogaBrahmanENDURINGMeaningversusIMPERISHABLEExplanation,22contactPLEASURESsourcesSUFFERINGbecauseBEGINandEND/discerningNOdelight.",
+    "5.23–29 retain withstandDESIREandANGERHEREBEFOREleavingbodyATDEATH/yoginHAPPY/presentlifeMASTERY,24INWARDhappinessDELIGHTLIGHT/ESTABLISHEDinBrahmanMeaningandBECOMINGBrahmanExplanationdistinctasEnglish,25FAULTSdeclined/doubtCUT/SELFcontrolled/DELIGHTinALLBEINGSWELFAREactiveethicaldimensionandChapter3loka-samgraha,26STRIVINGrenunciantsfreeDESIREANGER/MINDgoverned/SELFknown/liberationNEARALLSIDES,27externalCONTACTSoutside/GAZEBETWEENeyebrows/pranaAPANAbalancedNOSTRILS/continuation28SENSESMINDUNDERSTANDINGcontrolled/LIBERATIONaim/freeDESIREFEARANGER/ALWAYSfree,29KRISHNAPERSONALLYrecipientANDENJOYERsacrificeAUSTERITY/GREATLORDALLWORLDS/FRIENDALLBEINGS→PEACE/nextchaptermeditationdevotionalorientation.",
+    "BothSourcesretain pinnedSanskrit/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslationcommentaryimport,1882VIII/VpublicdomainTelangcomparisonandoriginalEnglishauthorship. All3URLs,citations,identifiersandhashesunchanged."
+  ],
+  "comparedVersePairs": 29,
+  "reviewedAtSourceCommit": "4681cdc39085318e5816b87f0c6ea1fa57b9ca6d",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

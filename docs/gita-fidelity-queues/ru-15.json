@@ -20,7 +20,7 @@
     "all5 complete Sources"
   ],
   "findings": [
-    "Directly compared metadata, whole introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English in full ranges1–10/11–20. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; eternal PORTION rather than tiny particle15.7 without forcing Shankara or Ramanuja; IMPERISHABLE rather than merely enduring in introduction15.5/16–20 and Source4, explicitly preserving ENDURING ashvattha tree15.1; repair present-result verb agreement15.20. Corrections applied; source commit and verification remain.",
+    "Directly compared metadata, whole introduction, all20 full Meaning/Explanation pairs and all5 complete Sources against unchanged approved English in full ranges1–10/11–20. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; eternal PORTION rather than tiny particle15.7 without forcing Shankara or Ramanuja; IMPERISHABLE rather than merely enduring in introduction15.5/16–20 and Source4, explicitly preserving ENDURING ashvattha tree15.1; repair present-result verb agreement15.20. Corrections applied; source committed and current website verification passed.",
     "Metadata/introduction retain TREE SUPREMEPERSON WORLDEXISTENCE LIVINGSELF KrishnaINVERTEDASHVATTHA CUTWEAPONNONATTACHMENT livingSELFRELATION movementBETWEENBODIES HIS SUN EARTH FOOD MEMORY presence then PERISHABLE IMPERISHABLE SUPREMEPERSON distinctions.15.1 ENDURINGTREE rootsABOVE branchesBELOW leavesVEDICHYMNS KNOWTREE KNOWVEDAS rootSOURCE WORLD ACTION SACREDTEACHING.15.2 branchesUPDOWN GUNANOURISH SENSEOBJECTNEWSHOOTS furtherROOTSDOWN HUMANWORLD ACTIONBIND, sensoryENJOYMENTKARMA.15.3 FULLFORM END BEGIN FOUNDATION NOTGRASPED HERE DEEPROOT cutSTRONGWEAPONNONATTACHMENT sentencecontinues4 SEEKSTATENORETURN REFUGEPRIMALPERSON ancientWORLDCOURSE source refugeafterdetachment endsREBIRTH.",
     "15.5–15.10 retain NOPRIDE NODELUSION CONQUERATTACHFAULT CONSTANTSELF DESIRESAWAY OPPOSITESPLEASUREPAIN FREE UNDELUDED IMPERISHABLESTATE allqualifications; NO SUN MOON FIRE illuminate SUPREMEABODE REACHNORETURN distinguishesordinarylightworld. ETERNALPORTIONHIMSELF LIVINGSELF WORLD drawsSENSES MIND SIXTH NATUREBELONG; amshaPORTION relation SHANKARA APPARENTDIVISION LIMITCONDITIONS SUPREMESELF PARTLESS vs RAMANUJA REALDEPENDENTCONSTITUENT LORDREALITY [3], notphysicaltinyfragment. LORDOFBODY ACQUIRESLEAVES takesSENSESMIND WIND CARRIES SCENTS SOURCES sameSELF differentbodies DEATHREBIRTHCONTINUITY. ALLFIVE HEARING SIGHT TOUCH TASTE SMELL PLUS MIND instruments objectEXPERIENCE. DELUDED NOTPERCEIVE DEPARTING REMAINING EXPERIENCING WITHQUALITIES KNOWLEDGEEYE DOES allstates.",
     "15.11–15.15 retain STRIVINGYOGIS perceiveSELF within vs UNPREPAREDSELF DEFICIENTUNDERSTANDING evenSTRIVE NOTPERCEIVE, needPREPARATIONDISCERNMENT noteffortalone. SUN WORLDILLUMINATION MOONFIRE radianceHIS beginSUSTAININGpowers earthplantsdigestion. ENTEREARTH POWER SUSTAINBEINGS becomeSOMA NOURISHINGSAP ALLPLANTS mooninterpretation [5]; UNIVERSALDIGESTIVEFIRE LIVINGBODIES PRANAAPANA VITALBREATHS FOURFOODS consumption examplesCHEW DRINK LICK SUCK/categoriesvariation inSources notassertfixedexhaustiveclassification. EVERYHEART seated MEMORY KNOWLEDGE THEIRDISAPPEARANCE FROMHIM, HIM ALONE ALLVEDAS KNOWABLE VEDANTAMAKER VEDAKNOWER knowingfacultyANDsacredgoal.",
@@ -99,8 +99,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Full comparison, corrections, source commit and current website/generated/search/social-preview/local HTTP verification finished.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "4408d2e73eeffed678f16e8f622ee0ac798f9c4389be358ddb4594ea5497a089",
-  "correctionsAppliedAtCommitBaseline": "e6896580b9218a594f10f99bf97915f1cea22cb2"
+  "correctionsAppliedAtCommitBaseline": "e6896580b9218a594f10f99bf97915f1cea22cb2",
+  "verifiedSourceCommit": "9e53a417c86966f49881739924c329ce9646db27",
+  "commentarySourceCommit": "9e53a417c86966f49881739924c329ce9646db27"
 }

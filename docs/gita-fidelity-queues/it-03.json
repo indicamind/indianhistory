@@ -10,7 +10,7 @@
   "completeProseCompared": true,
   "comparedVersePairs": 43,
   "correctionsApplied": true,
-  "countedAsReviewed": false,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared title, excerpt, tags, identifiers, complete introduction, all43 complete Meaning/Explanation pairs in ranges1–10,11–21,22–32,33–43, and all2 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, BOTH Meaning and Explanation method, Source2; correct ambiguous conoscente (normally acquaintance in Italian) to chi conosce/the person with complete knowledge in3.25/26/28/29; make holding world together natural in3.20 without reducing social-order meaning. No other semantic departures identified. Corrections queued, manuscript unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Directly compared title, excerpt, tags, identifiers, complete introduction, all43 complete Meaning/Explanation pairs in ranges1–10,11–21,22–32,33–43, and all2 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, BOTH Meaning and Explanation method, Source2; correct ambiguous conoscente (normally acquaintance in Italian) to chi conosce/the person with complete knowledge in3.25/26/28/29; make holding world together natural in3.20 without reducing social-order meaning. No other semantic departures identified. Corrections applied and source committed as ac6a7a6c3a30e4f64e0781a46250aed494b15674; current website/offline verification passed.",
     "Title/introduction preserve why action cannot simply be abandoned,43 verses action/offering/responsibility/desire, Arjuna terrible battle versus understanding superiority, inevitability action/sacrifice/gods/leaders example/own duty, desire and anger enemies obscure knowledge/must overcome.1–4 retain Janardana/Keshava war against relatives/teachers, Arjuna inference knowledge implies renunciation, APPARENTLY mixed words SEEM confuse not objective Krishna contradiction, sreyas ultimate good with2.7 connection, twofold nistha knowledge for discerning versus action for yogins, differing practice not one same immediate command for all, naiskarmya freedom action/binding effects not achieved by unbegun duties or outward renunciation alone.",
     "3.5–10 preserve not even moment inactive, without full independence nature gunas compel movement/perception/breath/mind, outward inactivity inadequate; hypocritical mithyacara bodily restraint with mental sense objects condemned, controlled senses/mind/organs unattached action superior, niyata prescribed obligatory action bodily subsistence requires action. Yajna explicitly sacrifice/action binds EXCEPT sacrifice, Krishna commands sacrificial action without attachment not generic charity. Prajapati creates beings WITH sacrifice, flourish and desired things/wish-yielding abundance in divinely established order.",
     "3.11–16 preserve reciprocal gods and worshippers nourishment specifically sacrificial offerings/divine provision, not human mutual help substituted; gods bestow enjoyments after sacrifice, consuming without returning offering THIEF, sacrificial remainder releases sins versus private cooking EATS SIN. Food→beings, rain→food, sacrifice→rain, action→sacrifice causality unsoftened. Action from Brahman/Brahman imperishable, Brahman CAN sacred utterance/revelation OR supreme reality, COMMONLY Veda here supporting prescribed sacrifice. Not following sacrificial cycle sensual life sinful/lives in vain; none modernised away.",
@@ -81,8 +81,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
-  "verificationPassed": false,
+  "nextAction": "Complete prose comparison, source corrections/commit and current website/offline/build/package/runtime/search/social-preview/local HTTP verification passed.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "b12ea41305fab42bada3fe5266516a039b213ab48f9799bb23df12edc43997d1",
-  "correctionsAppliedAtCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd"
+  "correctionsAppliedAtCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd",
+  "verifiedSourceCommit": "ac6a7a6c3a30e4f64e0781a46250aed494b15674",
+  "commentarySourceCommit": "ac6a7a6c3a30e4f64e0781a46250aed494b15674"
 }

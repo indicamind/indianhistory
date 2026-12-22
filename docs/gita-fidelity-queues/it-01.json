@@ -10,7 +10,7 @@
   "completeProseCompared": true,
   "comparedVersePairs": 47,
   "correctionsApplied": true,
-  "countedAsReviewed": false,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared title, excerpt, tags, identifiers, entire introduction, all47 complete Meaning/Explanation pairs in ranges1–6,7–16,17–27,28–37,38–47, and all3 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, Explanation-method and Source2. Disambiguate grandsons from nephews in1.26/34 while retaining male descendants. No other semantic departures found. Corrections queued, manuscripts unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Directly compared title, excerpt, tags, identifiers, entire introduction, all47 complete Meaning/Explanation pairs in ranges1–6,7–16,17–27,28–37,38–47, and all3 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, Explanation-method and Source2. Disambiguate grandsons from nephews in1.26/34 while retaining male descendants. No other semantic departures found. Corrections applied and source committed as ac6a7a6c3a30e4f64e0781a46250aed494b15674; current website/offline verification passed.",
     "Metadata/introduction preserve warrior stops, original meaning/contextual explanation, Dhritarashtra asks Sanjaya, armies at Kurukshetra, leaders/formations/conches, Arjuna chariot between armies, relatives/teachers/refusal, sin of family killing, family duties/varna lineages/ancestors, bow laid down in grief. Meaning-method already explicitly presents English Sanskrit rendering in Italian; named traditional interpretations remain distinct [1–3].",
     "1.1–9 preserve my sons versus sons of Pandu within Kuru family, dharma-field/eager fight; Duryodhana sees formation then approaches Drona; Drupada son Dhrishtadyumna intelligent pupil now opposing commander; great bowmen equal Bhima/Arjuna, Yuyudhana/Virata/Drupada maharatha, Dhrishtaketu/Chekitana/powerful Kashi/Purujit/Kuntibhoja/Shaibya, brave Yudhamanyu/vigorous Uttamaujas/Subhadra son Abhimanyu/Draupadi sons all great chariot warriors. Own leaders/twice-born Brahmin religious initiation, Drona/Bhishma/Karna/victorious Kripa/Ashvatthama/Vikarna/Somadatta son, heroes ready die for Duryodhana with varied weapons/warfare skill.",
     "1.10 retains Meaning insufficient Bhishma-protected ours versus sufficient Bhima-protected theirs. Explanation retains both aparyaptam readings: Shridhara insufficient/unable meet opponent/anxiety; Baladeva unlimited/immeasurable/boast against limited opposing force. Meaning follows first reading; same Sanskrit, difference in communication, subsequent protect-Bhishma instruction compatible with either [2,3]. 1.11 protect Bhishma especially from assigned approaches/shared task.1.12 valiant Kuru elder/grandsire lion roar/conch delights Duryodhana.",
@@ -56,8 +56,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
-  "verificationPassed": false,
+  "nextAction": "Complete prose comparison, source corrections/commit and current website/offline/build/package/runtime/search/social-preview/local HTTP verification passed.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "c2635a6121da7ad295f030ef6415009c6dfdd2076dd3df3aa204417449a258f0",
-  "correctionsAppliedAtCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd"
+  "correctionsAppliedAtCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd",
+  "verifiedSourceCommit": "ac6a7a6c3a30e4f64e0781a46250aed494b15674",
+  "commentarySourceCommit": "ac6a7a6c3a30e4f64e0781a46250aed494b15674"
 }

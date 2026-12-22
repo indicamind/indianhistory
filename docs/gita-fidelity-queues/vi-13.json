@@ -1,0 +1,316 @@
+{
+  "language": "vi",
+  "chapter": 13,
+  "versePairs": 35,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11",
+    "13.12",
+    "13.13",
+    "13.14",
+    "13.15",
+    "13.16",
+    "13.17",
+    "13.18",
+    "13.19",
+    "13.20",
+    "13.21",
+    "13.22",
+    "13.23",
+    "13.24",
+    "13.25",
+    "13.26",
+    "13.27",
+    "13.28",
+    "13.29",
+    "13.30",
+    "13.31",
+    "13.32",
+    "13.33",
+    "13.34",
+    "13.35"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationSha256BeforeCorrections": "84b3bafdb98efb75b0d8ff487fdef56172e319c121f014edcf68642e5d88afcc",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata excerpt",
+      "before": "---\ntitle: 'Bhagavad Gita, Chương 13: cánh đồng và người biết cánh đồng'\nexcerpt: >-\n  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu\n  về sự hiện hữu trong thân xác, tri thức, tự nhiên và người biết.\nscriptureChapterFor: bhagavad-gita\nchapter: 13\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571\nsourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Chương 13: cánh đồng và người biết cánh đồng'\nexcerpt: >-\n  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu\n  về sự hiện hữu trong thân xác, tri thức, tự nhiên và người biết.\nscriptureChapterFor: bhagavad-gita\nchapter: 13\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571\nsourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3\n---",
+      "reason": "Identify translation of original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction",
+      "before": "Arjuna hỏi về tự nhiên, con người, cánh đồng, người biết cánh đồng, tri thức và điều cần được biết. Krishna xác định thân xác là cánh đồng, giải thích các thành phần của nó và những phẩm chất được gọi là tri thức, rồi trình bày về Brahman, tự nhiên, chủ thể kinh nghiệm và sự giải thoát. Chương này phân biệt các hoạt động của tự nhiên với bản ngã không hành động và không bị vấy bẩn.",
+      "after": "Arjuna hỏi về tự nhiên, nhân vị, cánh đồng, người biết cánh đồng, tri thức và điều cần được biết. Krishna xác định thân xác là cánh đồng, giải thích các thành phần của nó và những phẩm chất được gọi là tri thức, rồi trình bày về Brahman, tự nhiên, chủ thể kinh nghiệm và sự giải thoát. Chương này phân biệt các hoạt động của tự nhiên với tự ngã không hành động và không bị vấy bẩn.",
+      "reason": "Preserve English mediation and authorship, philosophical person and self terminology, without changing the35-verse numbering note.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction",
+      "before": "Mỗi mục **Nghĩa** chuyển dịch nguyên văn tiếng Phạn sang tiếng Việt. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]",
+      "reason": "Preserve English mediation and authorship, philosophical person and self terminology, without changing the35-verse numbering note.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.2 Giải thích",
+      "before": "Thân xác là cánh đồng, và bản ngã có ý thức biết thân xác là người biết nó. Các cảm giác, hành động và biến đổi của thân xác thuộc về cái được biết. Sự phân biệt giữa hai điều này cung cấp các thuật ngữ trung tâm của chương: *kshetra*, cánh đồng, và *kshetrajna*, người biết cánh đồng. Krishna sẽ giải thích bản chất và mối quan hệ của chúng.",
+      "after": "Thân xác là cánh đồng, và tự ngã có ý thức biết thân xác là người biết nó. Các cảm giác, hành động và biến đổi của thân xác thuộc về cái được biết. Sự phân biệt giữa hai điều này cung cấp các thuật ngữ trung tâm của chương: *kshetra*, cánh đồng, và *kshetrajna*, người biết cánh đồng. Krishna sẽ giải thích bản chất và mối quan hệ của chúng.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.3 Giải thích",
+      "before": "Krishna tuyên bố chính mình là người biết trong mọi thân xác và gọi tri thức về cánh đồng cùng người biết là tri thức chân thật. Shankara giải thích nhiều người biết như một Bản ngã duy nhất hiện ra khác biệt qua các giới hạn thân xác. Ramanuja phân biệt các bản ngã cá thể với Đức Chúa, Đấng biết và cai quản tất cả. Sự khác biệt nằm ở mối quan hệ giữa người biết cá thể và người biết thiêng liêng. [3]",
+      "after": "Krishna tuyên bố chính mình là người biết trong mọi thân xác và gọi tri thức về cánh đồng cùng người biết là tri thức chân thật. Shankara giải thích nhiều người biết như một Tự ngã duy nhất hiện ra khác biệt qua các giới hạn thân xác. Ramanuja phân biệt các tự ngã cá thể với Đức Chúa, Đấng biết và cai quản tất cả. Sự khác biệt nằm ở mối quan hệ giữa người biết cá thể và người biết thiêng liêng. [3]",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.5 Nghĩa",
+      "before": "Các hiền triết đã ca ngợi điều này theo nhiều cách, riêng rẽ trong nhiều thánh ca khác nhau, và trong những phát biểu được lập luận vững chắc về Brahman.",
+      "after": "Các hiền triết đã ca ngâm về điều này theo nhiều cách, riêng rẽ trong nhiều thánh ca khác nhau, và trong những phát biểu được lập luận vững chắc về Brahman.",
+      "reason": "Sung of describes poetic expression, not an added assertion of praise.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.6 Nghĩa",
+      "before": "Các đại nguyên tố, bản ngã ý thức, trí năng và cái chưa biểu hiện; mười giác quan và một tâm trí; cùng năm đối tượng của các giác quan—",
+      "after": "Các đại nguyên tố, ý thức về cái tôi, trí năng và cái chưa biểu hiện; mười giác quan và một tâm trí; cùng năm đối tượng của các giác quan—",
+      "reason": "The listed constituent is ego/I-sense, distinct from the conscious self that knows the field.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.6 Giải thích",
+      "before": "Cánh đồng bao gồm năm đại nguyên tố, bản ngã ý thức, trí năng, tự nhiên chưa biểu hiện, mười giác quan, tâm trí và năm đối tượng giác quan. Mười giác quan gồm năm năng lực tri giác và năm năng lực hành động. Tâm trí, bản ngã ý thức và trí năng được xếp vào các thành phần của tự nhiên bên cạnh các yếu tố vật chất. Chúng thuộc về cánh đồng được biết, chứ không cấu thành người biết.",
+      "after": "Cánh đồng bao gồm năm đại nguyên tố, ý thức về cái tôi, trí năng, tự nhiên chưa biểu hiện, mười giác quan, tâm trí và năm đối tượng giác quan. Mười giác quan gồm năm năng lực tri giác và năm năng lực hành động. Tâm trí, ý thức về cái tôi và trí năng được xếp vào các thành phần của tự nhiên bên cạnh các yếu tố vật chất. Chúng thuộc về cánh đồng được biết, chứ không cấu thành người biết.",
+      "reason": "The listed constituent is ego/I-sense, distinct from the conscious self that knows the field.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.8 Giải thích",
+      "before": "Krishna mở đầu danh sách những điều ông sẽ gọi là tri thức bằng sự khiêm nhường, chân thành, không làm hại, nhẫn nại và thẳng thắn. Phụng sự bậc thầy, thanh tịnh, vững vàng và tự chủ hoàn tất danh sách trong câu này. Đây là những kỷ luật cần thiết cho tri thức về bản ngã. Đoạn văn coi hạnh kiểm và sự tiết chế của người tầm đạo là một phần của sự chuẩn bị cho tri thức ấy.",
+      "after": "Krishna mở đầu danh sách những điều ông sẽ gọi là tri thức bằng sự khiêm nhường, chân thành, không làm hại, nhẫn nại và thẳng thắn. Phụng sự bậc thầy, thanh tịnh, vững vàng và tự chủ hoàn tất danh sách trong câu này. Đây là những kỷ luật cần thiết cho tri thức về tự ngã. Đoạn văn coi hạnh kiểm và sự tiết chế của người tầm đạo là một phần của sự chuẩn bị cho tri thức ấy.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.9 Nghĩa",
+      "before": "Ly dục đối với các đối tượng giác quan, thoát khỏi ngã mạn, và thường xuyên quán chiếu nỗi khổ cùng giới hạn gắn với sinh, tử, già và bệnh—",
+      "after": "Ly dục đối với các đối tượng giác quan, thoát khỏi ngã chấp, và thường xuyên quán chiếu nỗi khổ cùng giới hạn gắn với sinh, tử, già và bệnh—",
+      "reason": "Egoism concerns the claim of I, broader than pride or conceit.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.9 Giải thích",
+      "before": "Ly dục có nghĩa là quay lưng khỏi sự bám víu vào các đối tượng giác quan; thoát khỏi ngã mạn có nghĩa là từ bỏ sự đòi hỏi của cái “tôi”. Thường xuyên quán chiếu sinh, tử, già và bệnh là nhận ra nỗi khổ vốn có trong sự hiện hữu mang thân xác. Krishna xếp sự nhận thức này vào các điều kiện của tri thức, bên cạnh các kỷ luật được liệt kê trước và sau nó.",
+      "after": "Ly dục có nghĩa là quay lưng khỏi sự bám víu vào các đối tượng giác quan; thoát khỏi ngã chấp có nghĩa là từ bỏ sự đòi hỏi của cái “tôi”. Thường xuyên quán chiếu sinh, tử, già và bệnh là nhận ra nỗi khổ vốn có trong sự hiện hữu mang thân xác. Krishna xếp sự nhận thức này vào các điều kiện của tri thức, bên cạnh các kỷ luật được liệt kê trước và sau nó.",
+      "reason": "Egoism concerns the claim of I, broader than pride or conceit.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.12 Nghĩa",
+      "before": "Sự kiên định trong tri thức về bản ngã và sự thấu suốt mục đích của tri thức về thực tại: tất cả những điều này được tuyên bố là tri thức. Bất cứ điều gì khác thế đều là vô minh.",
+      "after": "Sự kiên định trong tri thức về tự ngã và sự thấu suốt mục đích của tri thức về thực tại: tất cả những điều này được tuyên bố là tri thức. Bất cứ điều gì khác thế đều là vô minh.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.12 Giải thích",
+      "before": "Danh sách khép lại bằng sự kiên định trong tri thức về bản ngã và sự phân định mục đích của tri thức về thực tại. Krishna gọi toàn bộ danh sách bắt đầu từ 13.8 là “tri thức”, và gọi điều trái ngược với nó là vô minh. Những phẩm chất và kỷ luật này được gọi là tri thức vì chúng chuẩn bị và nâng đỡ sự chứng ngộ bản ngã cùng sự giải thoát của nó.",
+      "after": "Danh sách khép lại bằng sự kiên định trong tri thức về tự ngã và sự phân định mục đích của tri thức về thực tại. Krishna gọi toàn bộ danh sách bắt đầu từ 13.8 là “tri thức”, và gọi điều trái ngược với nó là vô minh. Những phẩm chất và kỷ luật này được gọi là tri thức vì chúng chuẩn bị và nâng đỡ sự chứng ngộ tự ngã cùng sự giải thoát của nó.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.19 Nghĩa",
+      "before": "Như vậy cánh đồng, tri thức và điều cần được biết đã được giải thích vắn tắt. Người sùng kính của ta, khi hiểu điều này, trở nên xứng đáng đạt tới trạng thái của ta.",
+      "after": "Như vậy cánh đồng, tri thức và điều cần được biết đã được giải thích vắn tắt. Người sùng kính của ta, khi hiểu điều này, có đủ điều kiện để đạt tới trạng thái của ta.",
+      "reason": "Fit to attain is fitness/readiness, not moral deservingness.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.19 Giải thích",
+      "before": "Krishna gom lời giảng trước đó vào dưới ba mục: cánh đồng, tri thức và điều cần biết. Cánh đồng gồm các điều kiện thân xác và tâm trí; tri thức bao gồm các kỷ luật dẫn tới chứng ngộ; điều cần biết là thực tại được mô tả là Brahman. Người sùng kính của ông hiểu những điều này trở nên xứng đáng đạt tới trạng thái của ông. Do đó lòng sùng kính và tri thức được nối kết trong kết quả đã nêu.",
+      "after": "Krishna gom lời giảng trước đó vào dưới ba mục: cánh đồng, tri thức và điều cần biết. Cánh đồng gồm các điều kiện thân xác và tâm trí; tri thức bao gồm các kỷ luật dẫn tới chứng ngộ; điều cần biết là thực tại được mô tả là Brahman. Người sùng kính của ông hiểu những điều này có đủ điều kiện để đạt tới trạng thái của ông. Do đó lòng sùng kính và tri thức được nối kết trong kết quả đã nêu.",
+      "reason": "Fit to attain is fitness/readiness, not moral deservingness.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.22 Nghĩa",
+      "before": "Tinh thần, an vị trong tự nhiên, kinh nghiệm các phẩm tính sinh ra từ tự nhiên. Sự bám víu vào các phẩm tính ấy là nguyên nhân khiến nó sinh vào các bào thai thuận lợi và bất lợi.",
+      "after": "Tinh thần, an vị trong tự nhiên, kinh nghiệm các phẩm tính sinh ra từ tự nhiên. Sự bám víu vào các phẩm tính ấy là nguyên nhân khiến nó sinh vào các tử cung thuận lợi và bất lợi.",
+      "reason": "Wombs are not embryos; retain favourable/unfavourable in Meaning and good/evil in Explanation, together with the conscious self.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.22 Giải thích",
+      "before": "Tinh thần kinh nghiệm các phẩm tính của tự nhiên thông qua sự hiện diện của nó trong tự nhiên. Sự bám víu vào các phẩm tính ấy gây ra sự sinh ra trong các bào thai tốt và xấu. Câu thơ đưa ra lời giải thích trực tiếp về tái sinh: sự kết hợp và bám víu trói buộc bản ngã có ý thức vào những lần mang thân xác nối tiếp nhau, với các điều kiện khác nhau tùy theo sự bám víu ấy. Tiếp đó, tri thức về tinh thần và tự nhiên được nói là chấm dứt sự sinh ra thêm nữa.",
+      "after": "Tinh thần kinh nghiệm các phẩm tính của tự nhiên thông qua sự hiện diện của nó trong tự nhiên. Sự bám víu vào các phẩm tính ấy gây ra sự sinh ra trong các tử cung thiện và ác. Câu thơ đưa ra lời giải thích trực tiếp về tái sinh: sự kết hợp và bám víu trói buộc tự ngã có ý thức vào những lần mang thân xác nối tiếp nhau, với các điều kiện khác nhau tùy theo sự bám víu ấy. Tiếp đó, tri thức về tinh thần và tự nhiên được nói là chấm dứt sự sinh ra thêm nữa.",
+      "reason": "Wombs are not embryos; retain favourable/unfavourable in Meaning and good/evil in Explanation, together with the conscious self.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.23 Nghĩa",
+      "before": "Tinh thần tối thượng trong thân xác này cũng được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Bản ngã tối thượng.",
+      "after": "Tinh thần tối thượng trong thân xác này cũng được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Tự ngã tối thượng.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.23 Giải thích",
+      "before": "*Puruṣa* hiện diện trong thân xác được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Bản ngã tối thượng. Shankara giải thích các danh hiệu này qua Bản ngã tối thượng. Ramanuja áp dụng chúng cho bản ngã cá thể, siêu vượt và cai quản thân xác, giác quan và tâm trí của mình. Cách đọc của hai vị khác nhau ở chỗ các danh hiệu ấy chỉ định ai. [3]",
+      "after": "*Puruṣa* hiện diện trong thân xác được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Tự ngã tối thượng. Shankara giải thích các danh hiệu này qua Tự ngã tối thượng. Ramanuja áp dụng chúng cho tự ngã cá thể, siêu vượt và cai quản thân xác, giác quan và tâm trí của mình. Cách đọc của hai vị khác nhau ở chỗ các danh hiệu ấy chỉ định ai. [3]",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.25 Nghĩa",
+      "before": "Một số người thấy bản ngã bên trong chính mình qua thiền định, bằng bản ngã; những người khác qua yoga của tri thức phân biệt, và những người khác nữa qua yoga của hành động.",
+      "after": "Một số người thấy tự ngã bên trong chính mình qua thiền định, bằng tự ngã; những người khác qua yoga của tri thức phân biệt, và những người khác nữa qua yoga của hành động.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.25 Giải thích",
+      "before": "Krishna nêu tên ba cách tiếp cận để thấy bản ngã: thiền định, tri thức phân biệt và kỷ luật hành động. Thiền định thấy bản ngã ở bên trong; *sankhya-yoga* tiến hành qua tri thức về sự phân biệt giữa bản ngã và tự nhiên; *karma-yoga* tiến hành qua hành động có kỷ luật. Câu thơ thừa nhận đây là những phương tiện khác nhau mà qua đó bản ngã được chứng ngộ.",
+      "after": "Krishna nêu tên ba cách tiếp cận để thấy tự ngã: thiền định, tri thức phân biệt và kỷ luật hành động. Thiền định thấy tự ngã ở bên trong; *sankhya-yoga* tiến hành qua tri thức về sự phân biệt giữa tự ngã và tự nhiên; *karma-yoga* tiến hành qua hành động có kỷ luật. Câu thơ thừa nhận đây là những phương tiện khác nhau mà qua đó tự ngã được chứng ngộ.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.26 Giải thích",
+      "before": "Những người không thể biết bản ngã qua các cách tiếp cận trên có thể thờ phụng sau khi nghe giáo huấn từ người khác. Lòng tận tụy với điều họ đã nghe cũng được nói là đưa họ vượt qua cái chết. Do đó việc nghe và thờ phụng nhận được một vị trí bên cạnh thiền định, tri thức phân biệt và hành động như phương tiện giải thoát khỏi sự hiện hữu hữu tử lặp đi lặp lại.",
+      "after": "Những người không thể biết tự ngã qua các cách tiếp cận trên có thể thờ phụng sau khi nghe giáo huấn từ người khác. Lòng tận tụy với điều họ đã nghe cũng được nói là đưa họ vượt qua cái chết. Do đó việc nghe và thờ phụng nhận được một vị trí bên cạnh thiền định, tri thức phân biệt và hành động như phương tiện giải thoát khỏi sự hiện hữu hữu tử lặp đi lặp lại.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.28 Giải thích",
+      "before": "Cái thấy chân thật nhận ra vị Chúa tối thượng hiện diện bình đẳng trong mọi chúng sinh. Thân xác của chúng tàn lụi, nhưng vị Chúa an trụ trong chúng không tàn lụi. Sự bình đẳng được mô tả liên quan đến sự hiện diện thiêng liêng bất tử ấy bên trong những chúng sinh có hình hài thân xác và đời sống khác nhau. Tri thức này dẫn sang phần trình bày của câu tiếp theo về việc không làm tổn hại bản ngã.",
+      "after": "Cái thấy chân thật nhận ra vị Chúa tối thượng hiện diện bình đẳng trong mọi chúng sinh. Thân xác của chúng tàn lụi, nhưng vị Chúa an trụ trong chúng không tàn lụi. Sự bình đẳng được mô tả liên quan đến sự hiện diện thiêng liêng bất tử ấy bên trong những chúng sinh có hình hài thân xác và đời sống khác nhau. Tri thức này dẫn sang phần trình bày của câu tiếp theo về việc không làm tổn hại tự ngã.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.29 Nghĩa",
+      "before": "Thấy vị Chúa an lập bình đẳng ở khắp mọi nơi, người ta không làm tổn hại bản ngã qua bản ngã, và nhờ đó đạt tới mục tiêu tối cao.",
+      "after": "Thấy vị Chúa an lập bình đẳng ở khắp mọi nơi, người ta không làm tổn hại tự ngã qua tự ngã, và nhờ đó đạt tới mục tiêu tối cao.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.29 Giải thích",
+      "before": "Thấy vị Chúa hiện diện bình đẳng ở khắp mọi nơi, người biết không còn làm tổn hại bản ngã qua bản ngã và đạt tới mục tiêu tối cao. Sự tự gây tổn hại này liên quan đến vô minh mà qua đó bản ngã bị đồng nhất với những thân xác tàn lụi và bị trói buộc vào sự hiện hữu hữu tử. Cái nhìn bình đẳng về vị Chúa bất hoại loại bỏ sai lầm ấy và dẫn tới giải thoát.",
+      "after": "Thấy vị Chúa hiện diện bình đẳng ở khắp mọi nơi, người biết không còn làm tổn hại tự ngã qua tự ngã và đạt tới mục tiêu tối cao. Sự tự gây tổn hại này liên quan đến vô minh mà qua đó tự ngã bị đồng nhất với những thân xác tàn lụi và bị trói buộc vào sự hiện hữu hữu tử. Cái nhìn bình đẳng về vị Chúa bất hoại loại bỏ sai lầm ấy và dẫn tới giải thoát.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.30 Nghĩa",
+      "before": "Ai thấy mọi hành động chỉ đang được thực hiện bởi tự nhiên, và thấy bản ngã là kẻ không hành động, thì thật sự thấy.",
+      "after": "Ai thấy mọi hành động đều do một mình tự nhiên thực hiện, và thấy tự ngã không phải là tác nhân hành động, thì thật sự thấy.",
+      "reason": "Nature ALONE acts; the self is the non-agent rather than merely an idle person. Preserve non-agency distinctly from inaction.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.30 Giải thích",
+      "before": "Mọi hành động được thực hiện bởi tự nhiên; bản ngã không phải là tác nhân hành động. Krishna gọi sự nhận biết hai sự kiện này là cái thấy chân thật. Hoạt động thân xác, các chức năng giác quan và các quá trình tâm trí thuộc về tự nhiên. Bản ngã có ý thức biết chúng không thực hiện chúng. Sự phân biệt này giữa hoạt động của tự nhiên và tính không hành động của bản ngã giải thích cách tri thức giải phóng bản ngã khỏi trói buộc.",
+      "after": "Mọi hành động được thực hiện bởi tự nhiên; tự ngã không phải là tác nhân hành động. Krishna gọi sự nhận biết hai sự kiện này là cái thấy chân thật. Hoạt động thân xác, các chức năng giác quan và các quá trình tâm trí thuộc về tự nhiên. Tự ngã có ý thức biết chúng không thực hiện chúng. Sự phân biệt này giữa hoạt động của tự nhiên và trạng thái không phải tác nhân hành động của tự ngã giải thích cách tri thức giải phóng tự ngã khỏi trói buộc.",
+      "reason": "Nature ALONE acts; the self is the non-agent rather than merely an idle person. Preserve non-agency distinctly from inaction.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.32 Nghĩa",
+      "before": "Bởi vì nó vô thủy và không có các phẩm tính, Bản ngã tối thượng bất hoại này, tuy hiện diện trong thân xác, không hành động cũng không bị vấy bẩn, con trai bà Kunti.",
+      "after": "Bởi vì nó vô thủy và không có các phẩm tính, Tự ngã tối thượng bất hoại này, tuy hiện diện trong thân xác, không hành động cũng không bị vấy bẩn, con trai bà Kunti.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.32 Giải thích",
+      "before": "Bản ngã tối thượng là bất hoại vì nó không có khởi đầu và không mang bất kỳ phẩm tính nào của tự nhiên. Tuy hiện diện trong một thân xác, nó không hành động cũng không nhận vết nhơ của hành động. Vì vậy hoạt động của thân xác không làm biến đổi hay ô nhiễm bản ngã. Tiếp theo Krishna giải thích mối quan hệ này qua các phép so sánh với không gian và mặt trời.",
+      "after": "Tự ngã tối thượng là bất hoại vì nó không có khởi đầu và không mang bất kỳ phẩm tính nào của tự nhiên. Tuy hiện diện trong một thân xác, nó không hành động cũng không nhận vết nhơ của hành động. Vì vậy hoạt động của thân xác không làm biến đổi hay ô nhiễm tự ngã. Tiếp theo Krishna giải thích mối quan hệ này qua các phép so sánh với không gian và mặt trời.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.33 Nghĩa",
+      "before": "Cũng như không gian, hiện diện khắp nơi, không bị vấy bẩn vì tính vi tế của nó, thì bản ngã, hiện diện khắp thân xác, cũng không bị vấy bẩn.",
+      "after": "Cũng như không gian, hiện diện khắp nơi, không bị vấy bẩn vì tính vi tế của nó, thì tự ngã, hiện diện khắp thân xác, cũng không bị vấy bẩn.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.33 Giải thích",
+      "before": "Không gian thấm khắp mọi vật mà không bị chúng làm vấy bẩn; tính vi tế cho phép nó giữ nguyên không bị tác động. Bản ngã cũng tương tự, thấm khắp thân xác mà không nhận vết nhơ từ các hoạt động của nó. Phép so sánh giải thích sự hiện diện khắp thân xác tương thích thế nào với sự tự do của bản ngã khỏi các biến đổi và hệ quả thuộc về sự hiện hữu trong thân xác.",
+      "after": "Không gian thấm khắp mọi vật mà không bị chúng làm vấy bẩn; tính vi tế cho phép nó giữ nguyên không bị tác động. Tự ngã cũng tương tự, thấm khắp thân xác mà không nhận vết nhơ từ các hoạt động của nó. Phép so sánh giải thích sự hiện diện khắp thân xác tương thích thế nào với sự tự do của tự ngã khỏi các biến đổi và hệ quả thuộc về sự hiện hữu trong thân xác.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.34 Giải thích",
+      "before": "Một mặt trời chiếu sáng toàn bộ thế gian; một người biết chiếu sáng toàn bộ cánh đồng. Thân xác, các giác quan và các năng lực tâm trí được biết qua sự hiện diện của bản ngã có ý thức. Như vậy bản ngã được phân biệt khỏi cánh đồng mà nó làm hiển lộ, giống như mặt trời chiếu sáng được phân biệt khỏi thế gian đón nhận ánh sáng của nó.",
+      "after": "Một mặt trời chiếu sáng toàn bộ thế gian; một người biết chiếu sáng toàn bộ cánh đồng. Thân xác, các giác quan và các năng lực tâm trí được biết qua sự hiện diện của tự ngã có ý thức. Như vậy tự ngã được phân biệt khỏi cánh đồng mà nó làm hiển lộ, giống như mặt trời chiếu sáng được phân biệt khỏi thế gian đón nhận ánh sáng của nó.",
+      "reason": "Preserve self/Supreme Self as distinct from the field’s ego or I-sense; retain the approved English claims and qualifiers.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.35 Nghĩa",
+      "before": "Những ai biết, qua con mắt tri thức, sự phân biệt giữa cánh đồng và người biết, cùng sự giải thoát khỏi tự nhiên của các chúng sinh, sẽ đạt tới đấng tối thượng.",
+      "after": "Những ai biết, qua con mắt tri thức, sự phân biệt giữa cánh đồng và người biết, cùng sự giải thoát khỏi tự nhiên của các chúng sinh, sẽ đạt tới đích tối thượng.",
+      "reason": "Preserve the body/self distinction and the highest goal without restricting the unspecified supreme to a personal deity.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.35 Giải thích",
+      "before": "Những ai phân biệt cánh đồng khỏi người biết nó và hiểu sự giải thoát khỏi tự nhiên sẽ đạt tới đấng tối thượng. “Con mắt tri thức” là sự phân định được giảng dạy xuyên suốt chương này. Đối tượng của nó vừa là sự khác biệt giữa thân xác và bản ngã, vừa là sự giải thoát khỏi sự kết hợp với tự nhiên vốn sinh ra bám víu và tái sinh lặp đi lặp lại.",
+      "after": "Những ai phân biệt cánh đồng khỏi người biết nó và hiểu sự giải thoát khỏi tự nhiên sẽ đạt tới đích tối thượng. “Con mắt tri thức” là sự phân định được giảng dạy xuyên suốt chương này. Đối tượng của nó vừa là sự khác biệt giữa thân xác và tự ngã, vừa là sự giải thoát khỏi sự kết hợp với tự nhiên vốn sinh ra bám víu và tái sinh lặp đi lặp lại.",
+      "reason": "Preserve the body/self distinction and the highest goal without restricting the unspecified supreme to a personal deity.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIII.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn được hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIII.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn được hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction including the numbering note, all35 full Meaning/Explanation pairs1–12,13–24 and25–35, and all3 Sources. Arjuna’s question remains13.1, Krishna’s reply13.2, with external references one lower. Corrections are authored and unapplied; no reviewed count advanced.",
+    "13.1–12 retain the three paired questions, body as field versus conscious knower, and Krishna as knower in every field. Shankara’s one Self appearing distinct through body limits remains separate from Ramanuja’s individual selves and all-knowing/governing Lord. Sacred hymns/reasoned Brahman statements retain the Brahma-Sutras interpretive uncertainty. Every element, ego, understanding, unmanifest, ten senses, mind, five objects and listed modification remains. Self terminology is separated from the ego/I-sense constituent; egoism is not reduced to conceit. All knowledge disciplines, non-injury, sense-object detachment, family attachments, desired/undesired events, exclusive devotion and solitude remain.",
+    "13.13–24 preserve beginningless Brahman, neither being nor non-being, and alternate grammatical readings of anadimat param. Universal organs, sense-functions without senses, freedom from qualities while experiencing them, near/far subtlety, undivided/as-if-divided, sustenance/absorption/origin, light/knowledge/object/goal in every heart remain. Fitness for the devotee is not moral deservingness. Nature and spirit remain beginningless, with nature causing effects/instruments and spirit experiencing pleasure/pain. Wombs are corrected from embryos; favourable/unfavourable in the Meaning and good/evil in the Explanation remain distinct. In23 Shankara’s supreme-Self reading and Ramanuja’s individual-self reading of the titles remain separate. Knowledge ending rebirth however one lives remains explicit.",
+    "13.25–35 preserve meditation, discriminating knowledge, action and hearing/worship as the named approaches; every moving/unmoving being arises from field/knower conjunction. The undying Lord in perishing bodies, no injury to self through self, nature alone as actor and self as non-agent, unity/source of distinct beings, beginningless quality-free supreme Self neither acting nor stained, space/subtlety and sun/illumination analogies, and the eye of knowledge/body-self distinction/liberation from nature all remain. Non-agency is clarified as distinct from mere inaction. The highest goal is not restricted beyond the English formulation.",
+    "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written corrections, no modern upstream translation/commentary import,1882VIII/XIII public-domain Telang comparison and English original authorship. Shankara/Ramanuja distinctions and the external numbering warning remain. All4URLs, citations, identifiers and hashes are unchanged. Exact paragraph replacements avoid overlapping ego/self word operations."
+  ],
+  "comparedVersePairs": 35,
+  "reviewedAtSourceCommit": "810f18565064b49bd0fe5113be467863fc574283",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

@@ -1,0 +1,147 @@
+{
+  "language": "vi",
+  "chapter": 12,
+  "versePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "12.5",
+    "12.6",
+    "12.7",
+    "12.8",
+    "12.9",
+    "12.10",
+    "12.11",
+    "12.12",
+    "12.13",
+    "12.14",
+    "12.15",
+    "12.16",
+    "12.17",
+    "12.18",
+    "12.19",
+    "12.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationSha256BeforeCorrections": "dc11b1eddb8d7bee51cb89b54a6203a14f9f39efbd53dd3035f70e17e5e022a5",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh",
+      "reason": "Identify translation of the original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở trên là biên soạn mới dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở trên là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang.",
+      "reason": "Preserve English original authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction/12.1–5/Sources3 unmanifest",
+      "before": "vô hình",
+      "after": "không hiển lộ",
+      "reason": "All13contexts refer to the unmanifest, not simply invisibility or formlessness; preserve the differing traditional identifications.",
+      "occurrences": 13
+    },
+    {
+      "section": "12.6 Meaning",
+      "before": "Nhưng những ai từ bỏ mọi hành động vào Ta,",
+      "after": "Nhưng những ai phó thác mọi hành động cho Ta,",
+      "reason": "Relinquishing actions into Krishna means surrendering them to him, not ceasing action or putting it inside him.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.7 Meaning",
+      "before": "—vì những người ấy, những người đặt sự chú tâm nơi Ta, Ta sớm trở thành Đấng giải thoát khỏi đại dương sinh tử hữu hạn, hỡi Partha.",
+      "after": "—đối với những người ấy, những người đặt sự chú tâm nơi Ta, Ta sớm trở thành Đấng cứu họ khỏi đại dương sinh tử, hỡi Partha.",
+      "reason": "Krishna delivers THEM; mortal existence is not a claim that the cycle of birth and death has a finite duration.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.7 Explanation",
+      "before": "Krishna hứa sẽ trở thành Đấng giải thoát khỏi đại dương hiện hữu bị trói buộc bởi cái chết.",
+      "after": "Krishna hứa sẽ trở thành Đấng cứu họ khỏi đại dương hiện hữu bị trói buộc bởi cái chết.",
+      "reason": "Make the recipients of deliverance explicit rather than suggest Krishna himself needs liberation.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.13 Meaning and Explanation",
+      "before": "bản ngã",
+      "after": "ngã chấp",
+      "reason": "Egoism is ego-clinging, not the mere existence of a self.",
+      "occurrences": 2
+    },
+    {
+      "section": "12.15 Meaning and Explanation",
+      "before": "sự phấn khích quá độ",
+      "after": "sự phấn khích",
+      "reason": "Elation is not restricted to an explicitly excessive degree only.",
+      "occurrences": 2
+    },
+    {
+      "section": "12.17 Meaning",
+      "before": "không hân hoan quá độ",
+      "after": "không hân hoan",
+      "reason": "Do not qualify the absence of exultation as only excessive exultation.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.17 Explanation",
+      "before": "không vui mừng thái quá",
+      "after": "không vui mừng",
+      "reason": "The Explanation says neither rejoices nor hates, without an added degree restriction.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.19 Explanation silence",
+      "before": "khen ngợi, sự tĩnh lặng, bằng lòng",
+      "after": "khen ngợi, sự im lặng, bằng lòng",
+      "reason": "Silence concerns speech here rather than only inner stillness; the Meaning already correctly says restrained in speech.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.19 Explanation mauni",
+      "before": "*Maunī* nghĩa là trầm lặng",
+      "after": "*Maunī* nghĩa là im lặng",
+      "reason": "Keep the explicit silent gloss rather than a quiet personality.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all20 full Meaning/Explanation pairs1–10 and11–20, and all3 Sources. Corrections are authored and unapplied; no reviewed count advanced.",
+    "12.1–7 retain the devotee/unmanifest comparison and Krishna’s definite preference, highest faith and continual worship. The unmanifest attributes remain complete. Shankara’s unmanifest Brahman and Ramanuja’s self distinct from matter remain separate, with all-sense restraint, equal understanding and all-beings welfare reaching Krishna alone. The greater embodied difficulty, all actions surrendered, no competing aim, and Krishna as the one who soon delivers the devotees from mortal existence remain.",
+    "12.8–12 preserve steady concentration, repeated practice, dedicated action and fruit-relinquishment as successive alternatives according to inability, with self-governance. The ranking in12.12 was ALREADY correct in both parts: knowledge above repeated practice, meditation above knowledge, fruit-relinquishment above meditation, immediate peace. Shankara’s praise for those unable to sustain the preceding disciplines and Ramanuja’s preparation for knowledge/meditation not yet mastered remain distinct.",
+    "12.13–20 preserve no hatred toward ANY being, compassion, no possessiveness/egoism, equal pleasure/pain, forgiveness, contentment, discipline, resolve and dedicated mind/understanding. Both directions of disturbance, all named emotional exclusions without adding only-excessive restrictions, purity/capability/impartiality/all undertakings, good AND bad relinquished, every paired condition, restrained speech versus the explicit silence gloss, no fixed abode, steady understanding, faith, highest aim and exceedingly dear devotees remain.",
+    "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written corrections, no modern upstream translation/commentary import,1882VIII/XII public-domain Telang comparison and English original authorship. The12.1–4 traditional contrast,12.12 sequence, all5URLs, citations, identifiers and hashes remain unchanged."
+  ],
+  "comparedVersePairs": 20,
+  "reviewedAtSourceCommit": "810f18565064b49bd0fe5113be467863fc574283",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

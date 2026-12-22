@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 13: cánh đồng và người biết cánh đồng'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu
   về sự hiện hữu trong thân xác, tri thức, tự nhiên và người biết.
 scriptureChapterFor: bhagavad-gita
 chapter: 13
@@ -13,11 +13,11 @@ textSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571
 sourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3
 ---
 
-Arjuna hỏi về tự nhiên, con người, cánh đồng, người biết cánh đồng, tri thức và điều cần được biết. Krishna xác định thân xác là cánh đồng, giải thích các thành phần của nó và những phẩm chất được gọi là tri thức, rồi trình bày về Brahman, tự nhiên, chủ thể kinh nghiệm và sự giải thoát. Chương này phân biệt các hoạt động của tự nhiên với bản ngã không hành động và không bị vấy bẩn.
+Arjuna hỏi về tự nhiên, nhân vị, cánh đồng, người biết cánh đồng, tri thức và điều cần được biết. Krishna xác định thân xác là cánh đồng, giải thích các thành phần của nó và những phẩm chất được gọi là tri thức, rồi trình bày về Brahman, tự nhiên, chủ thể kinh nghiệm và sự giải thoát. Chương này phân biệt các hoạt động của tự nhiên với tự ngã không hành động và không bị vấy bẩn.
 
 Trình đọc này đánh số câu hỏi mở đầu của Arjuna là **13.1**, khiến chương này gồm 35 câu. Các ấn bản lược bỏ hoặc không đánh số câu hỏi đó sẽ bắt đầu lời đáp của Krishna ở 13.1; vì thế các số câu sau đó của họ thấp hơn một bậc so với cách đánh số ở đây.
 
-Mỗi mục **Nghĩa** chuyển dịch nguyên văn tiếng Phạn sang tiếng Việt. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 13.1
 
@@ -37,7 +37,7 @@ Câu hỏi gom lại ba cặp khái niệm mà không giả định rằng các 
 
 ### Giải thích
 
-Thân xác là cánh đồng, và bản ngã có ý thức biết thân xác là người biết nó. Các cảm giác, hành động và biến đổi của thân xác thuộc về cái được biết. Sự phân biệt giữa hai điều này cung cấp các thuật ngữ trung tâm của chương: *kshetra*, cánh đồng, và *kshetrajna*, người biết cánh đồng. Krishna sẽ giải thích bản chất và mối quan hệ của chúng.
+Thân xác là cánh đồng, và tự ngã có ý thức biết thân xác là người biết nó. Các cảm giác, hành động và biến đổi của thân xác thuộc về cái được biết. Sự phân biệt giữa hai điều này cung cấp các thuật ngữ trung tâm của chương: *kshetra*, cánh đồng, và *kshetrajna*, người biết cánh đồng. Krishna sẽ giải thích bản chất và mối quan hệ của chúng.
 
 ## 13.3
 
@@ -47,7 +47,7 @@ Bharata, hãy biết ta cũng là người biết trong mọi cánh đồng. Tri
 
 ### Giải thích
 
-Krishna tuyên bố chính mình là người biết trong mọi thân xác và gọi tri thức về cánh đồng cùng người biết là tri thức chân thật. Shankara giải thích nhiều người biết như một Bản ngã duy nhất hiện ra khác biệt qua các giới hạn thân xác. Ramanuja phân biệt các bản ngã cá thể với Đức Chúa, Đấng biết và cai quản tất cả. Sự khác biệt nằm ở mối quan hệ giữa người biết cá thể và người biết thiêng liêng. [3]
+Krishna tuyên bố chính mình là người biết trong mọi thân xác và gọi tri thức về cánh đồng cùng người biết là tri thức chân thật. Shankara giải thích nhiều người biết như một Tự ngã duy nhất hiện ra khác biệt qua các giới hạn thân xác. Ramanuja phân biệt các tự ngã cá thể với Đức Chúa, Đấng biết và cai quản tất cả. Sự khác biệt nằm ở mối quan hệ giữa người biết cá thể và người biết thiêng liêng. [3]
 
 ## 13.4
 
@@ -63,7 +63,7 @@ Krishna thông báo điều mình sẽ giải thích: bản chất của cánh �
 
 ### Nghĩa
 
-Các hiền triết đã ca ngợi điều này theo nhiều cách, riêng rẽ trong nhiều thánh ca khác nhau, và trong những phát biểu được lập luận vững chắc về Brahman.
+Các hiền triết đã ca ngâm về điều này theo nhiều cách, riêng rẽ trong nhiều thánh ca khác nhau, và trong những phát biểu được lập luận vững chắc về Brahman.
 
 ### Giải thích
 
@@ -73,11 +73,11 @@ Krishna nói rằng các hiền triết đã giảng dạy về cánh đồng v�
 
 ### Nghĩa
 
-Các đại nguyên tố, bản ngã ý thức, trí năng và cái chưa biểu hiện; mười giác quan và một tâm trí; cùng năm đối tượng của các giác quan—
+Các đại nguyên tố, ý thức về cái tôi, trí năng và cái chưa biểu hiện; mười giác quan và một tâm trí; cùng năm đối tượng của các giác quan—
 
 ### Giải thích
 
-Cánh đồng bao gồm năm đại nguyên tố, bản ngã ý thức, trí năng, tự nhiên chưa biểu hiện, mười giác quan, tâm trí và năm đối tượng giác quan. Mười giác quan gồm năm năng lực tri giác và năm năng lực hành động. Tâm trí, bản ngã ý thức và trí năng được xếp vào các thành phần của tự nhiên bên cạnh các yếu tố vật chất. Chúng thuộc về cánh đồng được biết, chứ không cấu thành người biết.
+Cánh đồng bao gồm năm đại nguyên tố, ý thức về cái tôi, trí năng, tự nhiên chưa biểu hiện, mười giác quan, tâm trí và năm đối tượng giác quan. Mười giác quan gồm năm năng lực tri giác và năm năng lực hành động. Tâm trí, ý thức về cái tôi và trí năng được xếp vào các thành phần của tự nhiên bên cạnh các yếu tố vật chất. Chúng thuộc về cánh đồng được biết, chứ không cấu thành người biết.
 
 ## 13.7
 
@@ -97,17 +97,17 @@ Khiêm nhường, không giả tạo, không làm hại, nhẫn nại, thẳng t
 
 ### Giải thích
 
-Krishna mở đầu danh sách những điều ông sẽ gọi là tri thức bằng sự khiêm nhường, chân thành, không làm hại, nhẫn nại và thẳng thắn. Phụng sự bậc thầy, thanh tịnh, vững vàng và tự chủ hoàn tất danh sách trong câu này. Đây là những kỷ luật cần thiết cho tri thức về bản ngã. Đoạn văn coi hạnh kiểm và sự tiết chế của người tầm đạo là một phần của sự chuẩn bị cho tri thức ấy.
+Krishna mở đầu danh sách những điều ông sẽ gọi là tri thức bằng sự khiêm nhường, chân thành, không làm hại, nhẫn nại và thẳng thắn. Phụng sự bậc thầy, thanh tịnh, vững vàng và tự chủ hoàn tất danh sách trong câu này. Đây là những kỷ luật cần thiết cho tri thức về tự ngã. Đoạn văn coi hạnh kiểm và sự tiết chế của người tầm đạo là một phần của sự chuẩn bị cho tri thức ấy.
 
 ## 13.9
 
 ### Nghĩa
 
-Ly dục đối với các đối tượng giác quan, thoát khỏi ngã mạn, và thường xuyên quán chiếu nỗi khổ cùng giới hạn gắn với sinh, tử, già và bệnh—
+Ly dục đối với các đối tượng giác quan, thoát khỏi ngã chấp, và thường xuyên quán chiếu nỗi khổ cùng giới hạn gắn với sinh, tử, già và bệnh—
 
 ### Giải thích
 
-Ly dục có nghĩa là quay lưng khỏi sự bám víu vào các đối tượng giác quan; thoát khỏi ngã mạn có nghĩa là từ bỏ sự đòi hỏi của cái “tôi”. Thường xuyên quán chiếu sinh, tử, già và bệnh là nhận ra nỗi khổ vốn có trong sự hiện hữu mang thân xác. Krishna xếp sự nhận thức này vào các điều kiện của tri thức, bên cạnh các kỷ luật được liệt kê trước và sau nó.
+Ly dục có nghĩa là quay lưng khỏi sự bám víu vào các đối tượng giác quan; thoát khỏi ngã chấp có nghĩa là từ bỏ sự đòi hỏi của cái “tôi”. Thường xuyên quán chiếu sinh, tử, già và bệnh là nhận ra nỗi khổ vốn có trong sự hiện hữu mang thân xác. Krishna xếp sự nhận thức này vào các điều kiện của tri thức, bên cạnh các kỷ luật được liệt kê trước và sau nó.
 
 ## 13.10
 
@@ -133,11 +133,11 @@ Lòng sùng kính không lay chuyển đối với Krishna được đưa vào t
 
 ### Nghĩa
 
-Sự kiên định trong tri thức về bản ngã và sự thấu suốt mục đích của tri thức về thực tại: tất cả những điều này được tuyên bố là tri thức. Bất cứ điều gì khác thế đều là vô minh.
+Sự kiên định trong tri thức về tự ngã và sự thấu suốt mục đích của tri thức về thực tại: tất cả những điều này được tuyên bố là tri thức. Bất cứ điều gì khác thế đều là vô minh.
 
 ### Giải thích
 
-Danh sách khép lại bằng sự kiên định trong tri thức về bản ngã và sự phân định mục đích của tri thức về thực tại. Krishna gọi toàn bộ danh sách bắt đầu từ 13.8 là “tri thức”, và gọi điều trái ngược với nó là vô minh. Những phẩm chất và kỷ luật này được gọi là tri thức vì chúng chuẩn bị và nâng đỡ sự chứng ngộ bản ngã cùng sự giải thoát của nó.
+Danh sách khép lại bằng sự kiên định trong tri thức về tự ngã và sự phân định mục đích của tri thức về thực tại. Krishna gọi toàn bộ danh sách bắt đầu từ 13.8 là “tri thức”, và gọi điều trái ngược với nó là vô minh. Những phẩm chất và kỷ luật này được gọi là tri thức vì chúng chuẩn bị và nâng đỡ sự chứng ngộ tự ngã cùng sự giải thoát của nó.
 
 ## 13.13
 
@@ -203,11 +203,11 @@ Thực tại được mô tả là ánh sáng của mọi ánh sáng, ở bên k
 
 ### Nghĩa
 
-Như vậy cánh đồng, tri thức và điều cần được biết đã được giải thích vắn tắt. Người sùng kính của ta, khi hiểu điều này, trở nên xứng đáng đạt tới trạng thái của ta.
+Như vậy cánh đồng, tri thức và điều cần được biết đã được giải thích vắn tắt. Người sùng kính của ta, khi hiểu điều này, có đủ điều kiện để đạt tới trạng thái của ta.
 
 ### Giải thích
 
-Krishna gom lời giảng trước đó vào dưới ba mục: cánh đồng, tri thức và điều cần biết. Cánh đồng gồm các điều kiện thân xác và tâm trí; tri thức bao gồm các kỷ luật dẫn tới chứng ngộ; điều cần biết là thực tại được mô tả là Brahman. Người sùng kính của ông hiểu những điều này trở nên xứng đáng đạt tới trạng thái của ông. Do đó lòng sùng kính và tri thức được nối kết trong kết quả đã nêu.
+Krishna gom lời giảng trước đó vào dưới ba mục: cánh đồng, tri thức và điều cần biết. Cánh đồng gồm các điều kiện thân xác và tâm trí; tri thức bao gồm các kỷ luật dẫn tới chứng ngộ; điều cần biết là thực tại được mô tả là Brahman. Người sùng kính của ông hiểu những điều này có đủ điều kiện để đạt tới trạng thái của ông. Do đó lòng sùng kính và tri thức được nối kết trong kết quả đã nêu.
 
 ## 13.20
 
@@ -233,21 +233,21 @@ Tự nhiên tạo ra các kết quả và công cụ của đời sống trong t
 
 ### Nghĩa
 
-Tinh thần, an vị trong tự nhiên, kinh nghiệm các phẩm tính sinh ra từ tự nhiên. Sự bám víu vào các phẩm tính ấy là nguyên nhân khiến nó sinh vào các bào thai thuận lợi và bất lợi.
+Tinh thần, an vị trong tự nhiên, kinh nghiệm các phẩm tính sinh ra từ tự nhiên. Sự bám víu vào các phẩm tính ấy là nguyên nhân khiến nó sinh vào các tử cung thuận lợi và bất lợi.
 
 ### Giải thích
 
-Tinh thần kinh nghiệm các phẩm tính của tự nhiên thông qua sự hiện diện của nó trong tự nhiên. Sự bám víu vào các phẩm tính ấy gây ra sự sinh ra trong các bào thai tốt và xấu. Câu thơ đưa ra lời giải thích trực tiếp về tái sinh: sự kết hợp và bám víu trói buộc bản ngã có ý thức vào những lần mang thân xác nối tiếp nhau, với các điều kiện khác nhau tùy theo sự bám víu ấy. Tiếp đó, tri thức về tinh thần và tự nhiên được nói là chấm dứt sự sinh ra thêm nữa.
+Tinh thần kinh nghiệm các phẩm tính của tự nhiên thông qua sự hiện diện của nó trong tự nhiên. Sự bám víu vào các phẩm tính ấy gây ra sự sinh ra trong các tử cung thiện và ác. Câu thơ đưa ra lời giải thích trực tiếp về tái sinh: sự kết hợp và bám víu trói buộc tự ngã có ý thức vào những lần mang thân xác nối tiếp nhau, với các điều kiện khác nhau tùy theo sự bám víu ấy. Tiếp đó, tri thức về tinh thần và tự nhiên được nói là chấm dứt sự sinh ra thêm nữa.
 
 ## 13.23
 
 ### Nghĩa
 
-Tinh thần tối thượng trong thân xác này cũng được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Bản ngã tối thượng.
+Tinh thần tối thượng trong thân xác này cũng được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Tự ngã tối thượng.
 
 ### Giải thích
 
-*Puruṣa* hiện diện trong thân xác được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Bản ngã tối thượng. Shankara giải thích các danh hiệu này qua Bản ngã tối thượng. Ramanuja áp dụng chúng cho bản ngã cá thể, siêu vượt và cai quản thân xác, giác quan và tâm trí của mình. Cách đọc của hai vị khác nhau ở chỗ các danh hiệu ấy chỉ định ai. [3]
+*Puruṣa* hiện diện trong thân xác được gọi là chứng nhân, đấng cho phép, đấng nâng đỡ, chủ thể kinh nghiệm, vị Chúa vĩ đại và Tự ngã tối thượng. Shankara giải thích các danh hiệu này qua Tự ngã tối thượng. Ramanuja áp dụng chúng cho tự ngã cá thể, siêu vượt và cai quản thân xác, giác quan và tâm trí của mình. Cách đọc của hai vị khác nhau ở chỗ các danh hiệu ấy chỉ định ai. [3]
 
 ## 13.24
 
@@ -263,11 +263,11 @@ Biết tinh thần, tự nhiên và các phẩm tính sẽ chấm dứt tái sin
 
 ### Nghĩa
 
-Một số người thấy bản ngã bên trong chính mình qua thiền định, bằng bản ngã; những người khác qua yoga của tri thức phân biệt, và những người khác nữa qua yoga của hành động.
+Một số người thấy tự ngã bên trong chính mình qua thiền định, bằng tự ngã; những người khác qua yoga của tri thức phân biệt, và những người khác nữa qua yoga của hành động.
 
 ### Giải thích
 
-Krishna nêu tên ba cách tiếp cận để thấy bản ngã: thiền định, tri thức phân biệt và kỷ luật hành động. Thiền định thấy bản ngã ở bên trong; *sankhya-yoga* tiến hành qua tri thức về sự phân biệt giữa bản ngã và tự nhiên; *karma-yoga* tiến hành qua hành động có kỷ luật. Câu thơ thừa nhận đây là những phương tiện khác nhau mà qua đó bản ngã được chứng ngộ.
+Krishna nêu tên ba cách tiếp cận để thấy tự ngã: thiền định, tri thức phân biệt và kỷ luật hành động. Thiền định thấy tự ngã ở bên trong; *sankhya-yoga* tiến hành qua tri thức về sự phân biệt giữa tự ngã và tự nhiên; *karma-yoga* tiến hành qua hành động có kỷ luật. Câu thơ thừa nhận đây là những phương tiện khác nhau mà qua đó tự ngã được chứng ngộ.
 
 ## 13.26
 
@@ -277,7 +277,7 @@ Những người khác, không biết theo những cách này, thờ phụng sau
 
 ### Giải thích
 
-Những người không thể biết bản ngã qua các cách tiếp cận trên có thể thờ phụng sau khi nghe giáo huấn từ người khác. Lòng tận tụy với điều họ đã nghe cũng được nói là đưa họ vượt qua cái chết. Do đó việc nghe và thờ phụng nhận được một vị trí bên cạnh thiền định, tri thức phân biệt và hành động như phương tiện giải thoát khỏi sự hiện hữu hữu tử lặp đi lặp lại.
+Những người không thể biết tự ngã qua các cách tiếp cận trên có thể thờ phụng sau khi nghe giáo huấn từ người khác. Lòng tận tụy với điều họ đã nghe cũng được nói là đưa họ vượt qua cái chết. Do đó việc nghe và thờ phụng nhận được một vị trí bên cạnh thiền định, tri thức phân biệt và hành động như phương tiện giải thoát khỏi sự hiện hữu hữu tử lặp đi lặp lại.
 
 ## 13.27
 
@@ -297,27 +297,27 @@ Ai thấy vị Chúa tối thượng an trụ bình đẳng trong mọi chúng s
 
 ### Giải thích
 
-Cái thấy chân thật nhận ra vị Chúa tối thượng hiện diện bình đẳng trong mọi chúng sinh. Thân xác của chúng tàn lụi, nhưng vị Chúa an trụ trong chúng không tàn lụi. Sự bình đẳng được mô tả liên quan đến sự hiện diện thiêng liêng bất tử ấy bên trong những chúng sinh có hình hài thân xác và đời sống khác nhau. Tri thức này dẫn sang phần trình bày của câu tiếp theo về việc không làm tổn hại bản ngã.
+Cái thấy chân thật nhận ra vị Chúa tối thượng hiện diện bình đẳng trong mọi chúng sinh. Thân xác của chúng tàn lụi, nhưng vị Chúa an trụ trong chúng không tàn lụi. Sự bình đẳng được mô tả liên quan đến sự hiện diện thiêng liêng bất tử ấy bên trong những chúng sinh có hình hài thân xác và đời sống khác nhau. Tri thức này dẫn sang phần trình bày của câu tiếp theo về việc không làm tổn hại tự ngã.
 
 ## 13.29
 
 ### Nghĩa
 
-Thấy vị Chúa an lập bình đẳng ở khắp mọi nơi, người ta không làm tổn hại bản ngã qua bản ngã, và nhờ đó đạt tới mục tiêu tối cao.
+Thấy vị Chúa an lập bình đẳng ở khắp mọi nơi, người ta không làm tổn hại tự ngã qua tự ngã, và nhờ đó đạt tới mục tiêu tối cao.
 
 ### Giải thích
 
-Thấy vị Chúa hiện diện bình đẳng ở khắp mọi nơi, người biết không còn làm tổn hại bản ngã qua bản ngã và đạt tới mục tiêu tối cao. Sự tự gây tổn hại này liên quan đến vô minh mà qua đó bản ngã bị đồng nhất với những thân xác tàn lụi và bị trói buộc vào sự hiện hữu hữu tử. Cái nhìn bình đẳng về vị Chúa bất hoại loại bỏ sai lầm ấy và dẫn tới giải thoát.
+Thấy vị Chúa hiện diện bình đẳng ở khắp mọi nơi, người biết không còn làm tổn hại tự ngã qua tự ngã và đạt tới mục tiêu tối cao. Sự tự gây tổn hại này liên quan đến vô minh mà qua đó tự ngã bị đồng nhất với những thân xác tàn lụi và bị trói buộc vào sự hiện hữu hữu tử. Cái nhìn bình đẳng về vị Chúa bất hoại loại bỏ sai lầm ấy và dẫn tới giải thoát.
 
 ## 13.30
 
 ### Nghĩa
 
-Ai thấy mọi hành động chỉ đang được thực hiện bởi tự nhiên, và thấy bản ngã là kẻ không hành động, thì thật sự thấy.
+Ai thấy mọi hành động đều do một mình tự nhiên thực hiện, và thấy tự ngã không phải là tác nhân hành động, thì thật sự thấy.
 
 ### Giải thích
 
-Mọi hành động được thực hiện bởi tự nhiên; bản ngã không phải là tác nhân hành động. Krishna gọi sự nhận biết hai sự kiện này là cái thấy chân thật. Hoạt động thân xác, các chức năng giác quan và các quá trình tâm trí thuộc về tự nhiên. Bản ngã có ý thức biết chúng không thực hiện chúng. Sự phân biệt này giữa hoạt động của tự nhiên và tính không hành động của bản ngã giải thích cách tri thức giải phóng bản ngã khỏi trói buộc.
+Mọi hành động được thực hiện bởi tự nhiên; tự ngã không phải là tác nhân hành động. Krishna gọi sự nhận biết hai sự kiện này là cái thấy chân thật. Hoạt động thân xác, các chức năng giác quan và các quá trình tâm trí thuộc về tự nhiên. Tự ngã có ý thức biết chúng không thực hiện chúng. Sự phân biệt này giữa hoạt động của tự nhiên và trạng thái không phải tác nhân hành động của tự ngã giải thích cách tri thức giải phóng tự ngã khỏi trói buộc.
 
 ## 13.31
 
@@ -333,21 +333,21 @@ Người biết thấy các chúng sinh riêng biệt an nghỉ trong một th�
 
 ### Nghĩa
 
-Bởi vì nó vô thủy và không có các phẩm tính, Bản ngã tối thượng bất hoại này, tuy hiện diện trong thân xác, không hành động cũng không bị vấy bẩn, con trai bà Kunti.
+Bởi vì nó vô thủy và không có các phẩm tính, Tự ngã tối thượng bất hoại này, tuy hiện diện trong thân xác, không hành động cũng không bị vấy bẩn, con trai bà Kunti.
 
 ### Giải thích
 
-Bản ngã tối thượng là bất hoại vì nó không có khởi đầu và không mang bất kỳ phẩm tính nào của tự nhiên. Tuy hiện diện trong một thân xác, nó không hành động cũng không nhận vết nhơ của hành động. Vì vậy hoạt động của thân xác không làm biến đổi hay ô nhiễm bản ngã. Tiếp theo Krishna giải thích mối quan hệ này qua các phép so sánh với không gian và mặt trời.
+Tự ngã tối thượng là bất hoại vì nó không có khởi đầu và không mang bất kỳ phẩm tính nào của tự nhiên. Tuy hiện diện trong một thân xác, nó không hành động cũng không nhận vết nhơ của hành động. Vì vậy hoạt động của thân xác không làm biến đổi hay ô nhiễm tự ngã. Tiếp theo Krishna giải thích mối quan hệ này qua các phép so sánh với không gian và mặt trời.
 
 ## 13.33
 
 ### Nghĩa
 
-Cũng như không gian, hiện diện khắp nơi, không bị vấy bẩn vì tính vi tế của nó, thì bản ngã, hiện diện khắp thân xác, cũng không bị vấy bẩn.
+Cũng như không gian, hiện diện khắp nơi, không bị vấy bẩn vì tính vi tế của nó, thì tự ngã, hiện diện khắp thân xác, cũng không bị vấy bẩn.
 
 ### Giải thích
 
-Không gian thấm khắp mọi vật mà không bị chúng làm vấy bẩn; tính vi tế cho phép nó giữ nguyên không bị tác động. Bản ngã cũng tương tự, thấm khắp thân xác mà không nhận vết nhơ từ các hoạt động của nó. Phép so sánh giải thích sự hiện diện khắp thân xác tương thích thế nào với sự tự do của bản ngã khỏi các biến đổi và hệ quả thuộc về sự hiện hữu trong thân xác.
+Không gian thấm khắp mọi vật mà không bị chúng làm vấy bẩn; tính vi tế cho phép nó giữ nguyên không bị tác động. Tự ngã cũng tương tự, thấm khắp thân xác mà không nhận vết nhơ từ các hoạt động của nó. Phép so sánh giải thích sự hiện diện khắp thân xác tương thích thế nào với sự tự do của tự ngã khỏi các biến đổi và hệ quả thuộc về sự hiện hữu trong thân xác.
 
 ## 13.34
 
@@ -357,22 +357,22 @@ Bharata, cũng như một mặt trời chiếu sáng toàn bộ thế gian này,
 
 ### Giải thích
 
-Một mặt trời chiếu sáng toàn bộ thế gian; một người biết chiếu sáng toàn bộ cánh đồng. Thân xác, các giác quan và các năng lực tâm trí được biết qua sự hiện diện của bản ngã có ý thức. Như vậy bản ngã được phân biệt khỏi cánh đồng mà nó làm hiển lộ, giống như mặt trời chiếu sáng được phân biệt khỏi thế gian đón nhận ánh sáng của nó.
+Một mặt trời chiếu sáng toàn bộ thế gian; một người biết chiếu sáng toàn bộ cánh đồng. Thân xác, các giác quan và các năng lực tâm trí được biết qua sự hiện diện của tự ngã có ý thức. Như vậy tự ngã được phân biệt khỏi cánh đồng mà nó làm hiển lộ, giống như mặt trời chiếu sáng được phân biệt khỏi thế gian đón nhận ánh sáng của nó.
 
 ## 13.35
 
 ### Nghĩa
 
-Những ai biết, qua con mắt tri thức, sự phân biệt giữa cánh đồng và người biết, cùng sự giải thoát khỏi tự nhiên của các chúng sinh, sẽ đạt tới đấng tối thượng.
+Những ai biết, qua con mắt tri thức, sự phân biệt giữa cánh đồng và người biết, cùng sự giải thoát khỏi tự nhiên của các chúng sinh, sẽ đạt tới đích tối thượng.
 
 ### Giải thích
 
-Những ai phân biệt cánh đồng khỏi người biết nó và hiểu sự giải thoát khỏi tự nhiên sẽ đạt tới đấng tối thượng. “Con mắt tri thức” là sự phân định được giảng dạy xuyên suốt chương này. Đối tượng của nó vừa là sự khác biệt giữa thân xác và bản ngã, vừa là sự giải thoát khỏi sự kết hợp với tự nhiên vốn sinh ra bám víu và tái sinh lặp đi lặp lại.
+Những ai phân biệt cánh đồng khỏi người biết nó và hiểu sự giải thoát khỏi tự nhiên sẽ đạt tới đích tối thượng. “Con mắt tri thức” là sự phân định được giảng dạy xuyên suốt chương này. Đối tượng của nó vừa là sự khác biệt giữa thân xác và tự ngã, vừa là sự giải thoát khỏi sự kết hợp với tự nhiên vốn sinh ra bám víu và tái sinh lặp đi lặp lại.
 
 ## Nguồn
 
 1. **Bhagavad Gita, Chương 13, nguyên văn tiếng Phạn.** Chữ Devanagari được hiển thị và chữ IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, được cố định ở bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa bản chép cục bộ do trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải ở bộ nguồn gốc. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIII.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn được hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIII.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn được hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
 
 3. **Các chú giải tiếng Phạn truyền thống về cánh đồng và người biết nó.** Shankara và Ramanuja giải thích mối quan hệ giữa việc biết của cá thể và Đức Chúa khác nhau. Chương này giữ câu hỏi cục bộ ở 13.1; dự án đó đánh số lời đáp mở đầu của Krishna là 13.1, thấp hơn một bậc so với trình đọc này. [Văn bản tiếng Phạn và các chú giải Chương 13](https://www.bhagavadgita.eu/en/?cat=12).

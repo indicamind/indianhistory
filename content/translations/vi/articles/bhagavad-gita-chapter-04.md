@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 4: tri thức chuyển hóa hành động'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho toàn bộ 42 câu về sự hiển lộ thiêng liêng, lễ hiến tế và tri thức giải thoát.
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho toàn bộ 42 câu về sự hiển lộ thiêng liêng, lễ hiến tế và tri thức giải thoát.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
 tags:
@@ -14,7 +14,7 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna trình bày về sự truyền thừa cổ xưa của yoga và việc Ngài lặp đi lặp lại sự hiển lộ để bảo vệ người thiện, tiêu diệt kẻ làm điều sai trái và thiết lập dharma. Ngài giải thích hành động và không hành động, nhiều hình thức hiến tế khác nhau, cùng tri thức thiêu rụi karma. Arjuna được chỉ dẫn phải nhận tri thức từ những người đã thấy chân lý và chặt đứt mối nghi ngờ của mình.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 4.1
 
@@ -64,7 +64,7 @@ Arjuna đặt một câu hỏi trực tiếp về trình tự thời gian mà Kr
 
 ### Giải thích
 
-Krishna trả lời trong khuôn khổ trình bày của chương về sự tái sinh lặp lại, đồng thời chỉ ra sự bất đối xứng về tri thức. Cả người nói lẫn người nghe đều có một lịch sử trải dài vượt ra ngoài kiếp sống hiện tại, nhưng Krishna nhớ toàn bộ lịch sử đó. Câu trả lời bắt đầu phân biệt sự hiển lộ thiêng liêng với sự tồn tại hữu hình thông thường. Câu tiếp theo giải thích cách Krishna có thể nói về sự ra đời trong khi cũng tự nhận mình không sinh và bất hoại.
+Krishna trả lời trong khuôn khổ trình bày của chương về sự tái sinh lặp lại, đồng thời chỉ ra sự bất đối xứng về tri thức. Cả người nói lẫn người nghe đều có một lịch sử trải dài vượt ra ngoài kiếp sống hiện tại, nhưng Krishna nhớ toàn bộ lịch sử đó. Câu trả lời bắt đầu phân biệt sự hiển lộ thiêng liêng với sự tồn tại mang thân xác thông thường. Câu tiếp theo giải thích cách Krishna có thể nói về sự ra đời trong khi cũng tự nhận mình không sinh và bất hoại.
 
 ## 4.6
 
@@ -174,7 +174,7 @@ Ngay cả những người sáng suốt cũng bối rối về thế nào là h�
 
 ### Giải thích
 
-Krishna thừa nhận rằng chỉ quan sát bên ngoài thôi không giải quyết được vấn đề. Chuyển động thân thể, sự kiềm chế và bám chấp bên trong có thể kết hợp theo những cách khác nhau. Điều này khiến tính chất đạo đức và tâm linh của một hành vi khó đánh giá hơn vẻ bề ngoài của nó gợi ý. Lời giải thích được hứa hẹn liên quan đến sự thông hiểu mà qua đó hành động ngừng trói buộc, chứ không chỉ là một danh sách những việc cần làm hay cần tránh.
+Krishna thừa nhận rằng chỉ quan sát bên ngoài thôi không giải quyết được vấn đề. Chuyển động thân thể, việc kiêng tránh và bám chấp bên trong có thể kết hợp theo những cách khác nhau. Điều này khiến tính chất đạo đức và tâm linh của một hành vi khó đánh giá hơn vẻ bề ngoài của nó gợi ý. Lời giải thích được hứa hẹn liên quan đến sự thông hiểu mà qua đó hành động ngừng trói buộc, chứ không chỉ là một danh sách những việc cần làm hay cần tránh.
 
 ## 4.17
 
@@ -380,11 +380,11 @@ Tri thức được ví như một chiếc bè đưa con người vượt qua m�
 
 ### Nghĩa
 
-Như ngọn lửa bừng cháy biến củi thành tro, Arjuna, ngọn lửa tri thức cũng biến mọi hành động thành tro.
+Như ngọn lửa bừng cháy biến nhiên liệu thành tro, Arjuna, ngọn lửa tri thức cũng biến mọi hành động thành tro.
 
 ### Giải thích
 
-Hình ảnh ngọn lửa trở lại từ 4.19 với sức mạnh chuyển hóa được nói rõ. Củi ngừng hoạt động như nhiên liệu một khi đã bị thiêu rụi; tương tự, tri thức hủy diệt hiệu lực trói buộc được gán cho hành động trong lập luận. Câu thơ liên quan đến sự chứng ngộ được phát triển qua chương, bao gồm việc buông bỏ quyền sở hữu mang tính bản ngã. Ngôn ngữ của nó giải thích vì sao Krishna dành cho tri thức một vị trí trung tâm như vậy giữa nhiều hình thức hiến tế.
+Hình ảnh ngọn lửa trở lại từ 4.19 với sức mạnh chuyển hóa được nói rõ. Nhiên liệu ngừng có tác dụng làm nhiên liệu một khi đã bị thiêu rụi; tương tự, tri thức hủy diệt hiệu lực trói buộc được gán cho hành động trong lập luận. Câu thơ liên quan đến sự chứng ngộ được phát triển qua chương, bao gồm việc buông bỏ quyền sở hữu mang tính bản ngã. Ngôn ngữ của nó giải thích vì sao Krishna dành cho tri thức một vị trí trung tâm như vậy giữa nhiều hình thức hiến tế.
 
 ## 4.38
 
@@ -440,6 +440,6 @@ Krishna truyền lệnh cho Arjuna chém đứt mối nghi ngờ sinh ra từ v�
 
 1. **Bhagavad Gita, Chương 4, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa phiên chép cục bộ được trình đọc này ghi lại. Không nhập các bản dịch hiện đại và chú giải từ bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương IV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải sự tái tạo bản dịch của Telang. [Chương IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương IV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải sự tái tạo bản dịch của Telang. [Chương IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
 
 3. **Shankara và Ramanuja, chú giải tiếng Phạn về Bhagavad Gita 4.6.** Các trình bày của hai vị phân biệt sự hiển lộ thiêng liêng với sự ra đời thông thường chịu sự chi phối của karma trong khi khác nhau về bản chất chính xác của nó. Sự so sánh ở 4.6 dựa trên chú giải tiếng Phạn của hai vị, không phải bản chú giải hiện đại được chép lại. [Các chú giải truyền thống](https://www.bhagavadgita.eu/en/?p=3033).

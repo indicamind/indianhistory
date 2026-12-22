@@ -53,7 +53,7 @@
   "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-03.md",
   "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
   "translationSha256BeforeCorrections": "d286c1021bdaa4756474a775e2c6d88c3206615b8f7d8c97628ed2edd0b5231d",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -139,5 +139,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "46edb579e0c0e6bdd1601aa4954b0a51d8d0ad698b6ca01ec796c4c9057e154c",
+  "correctionsAppliedAtCommitBaseline": "af25b0c41c374d1aa78f3e2bef344f03daa4e291"
 }

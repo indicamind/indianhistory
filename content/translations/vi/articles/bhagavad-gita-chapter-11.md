@@ -11,9 +11,9 @@ textSourceHash: 8ba7fdd31991e1edd3b81a56c4a40f7b8269487eda22614b831b80c5f8b7ea29
 sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 ---
 
-Arjuna xin được nhìn thấy hình tướng vũ trụ của Krishna và được ban cho thiên nhãn cần thiết để chiêm ngưỡng nó. Ông nhìn thấy chư thiên, các thế giới và các chiến binh đi vào những cái miệng đang nuốt chửng của hình tướng ấy. Krishna tuyên bố mình chính là Thời gian, kẻ hủy diệt các thế giới, và bảo Arjuna đứng dậy giết những chiến binh vốn đã bị ngài sát hại. Arjuna ca ngợi Krishna, xin tha thứ và cầu xin một hình tướng dịu dàng hơn. Chương kết thúc bằng yêu cầu về lòng sùng kính bất phân.
+Arjuna xin được nhìn thấy hình tướng vũ trụ của Krishna và được ban cho thiên nhãn cần thiết để chiêm ngưỡng nó. Ông nhìn thấy chư thiên, các thế giới và các chiến binh đi vào những cái miệng đang nuốt chửng của hình tướng ấy. Krishna tuyên bố mình chính là Thời gian, kẻ hủy diệt các thế giới, và bảo Arjuna đứng dậy giết những chiến binh vốn đã bị ngài sát hại. Arjuna ca ngợi Krishna, xin tha thứ và cầu xin một hình tướng dịu dàng hơn. Chương kết thúc bằng yêu cầu về lòng sùng kính chuyên nhất.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
 
 ## 11.1
 
@@ -23,7 +23,7 @@ Arjuna nói: Nhờ giáo lý tối thượng và hướng nội mà ngài đã n
 
 ### Giải thích
 
-Arjuna nói rằng giáo lý bí mật tối thượng về tự ngã đã xua tan nỗi mê lầm của ông. Ông quy sự chỉ dạy ấy cho lòng từ ái của Krishna đối với mình. *Adhyātma* chỉ rõ chủ đề của nó là tự ngã và thực tại sâu xa nhất của nó. Sự thừa nhận này mở đường cho lời cầu xin được thấy hình tướng thiêng liêng: đấng mà lời dạy đã xua tan sự bối rối của ông nay được thỉnh cầu hiển lộ diện mạo tối thượng của mình.
+Arjuna nói rằng giáo lý bí mật tối thượng về tự ngã đã xua tan nỗi mê lầm của ông. Ông quy sự chỉ dạy ấy cho lòng từ ái của Krishna đối với mình. *Adhyātma* chỉ rõ chủ đề của nó là tự ngã và thực tại sâu xa nhất của nó. Sự thừa nhận này mở đường cho lời cầu xin được thấy hình tướng thiêng liêng: đấng mà lời dạy đã xua tan sự bối rối của ông nay được thỉnh cầu hiển lộ diện mạo mang quyền uy chúa tể của mình.
 
 ## 11.2
 
@@ -39,11 +39,11 @@ Hai chủ đề gắn bó với nhau: chúng sinh sinh ra rồi mất đi, trong
 
 ### Nghĩa
 
-Lạy Chúa Tối Cao, ngài đúng như những gì ngài đã tự tuyên bố. Tuy nhiên, tôi mong muốn được nhìn thấy hình tướng tối thượng của ngài, hỡi Đấng Tối Cao.
+Lạy Chúa Tối Cao, ngài đúng như những gì ngài đã tự tuyên bố. Tuy nhiên, tôi mong muốn được nhìn thấy hình tướng mang quyền uy chúa tể của ngài, hỡi Nhân vị Tối Cao.
 
 ### Giải thích
 
-Arjuna khẳng định Krishna đúng như những gì ngài đã tự tuyên bố, rồi xin được thấy hình tướng tối thượng của ngài. *Aiśvara* diễn tả quyền năng làm chủ thiêng liêng và sức mạnh của nó. Arjuna đã nghe về nguồn cội, sự thấm nhuần và các biểu hiện của Krishna; nay ông muốn sự vĩ đại ấy trở nên hữu hình. Ông gọi ngài là Đấng Tối Cao khi thỉnh cầu hình tướng mà trong đó quyền chủ tể của ngài có thể được nhìn thấy.
+Arjuna khẳng định Krishna đúng như những gì ngài đã tự tuyên bố, rồi xin được thấy hình tướng mang quyền uy chúa tể của ngài. *Aiśvara* diễn tả quyền năng làm chủ thiêng liêng và sức mạnh của nó. Arjuna đã nghe về nguồn cội, sự thấm nhuần và các biểu hiện của Krishna; nay ông muốn sự vĩ đại ấy trở nên hữu hình. Ông gọi ngài là Nhân vị Tối Cao khi thỉnh cầu hình tướng mà trong đó quyền chủ tể của ngài có thể được nhìn thấy.
 
 ## 11.4
 
@@ -63,7 +63,7 @@ Arjuna xin Krishna cho thấy tự ngã bất diệt của ngài nếu Krishna x
 
 ### Giải thích
 
-Krishna ra lệnh cho Arjuna nhìn vào hàng trăm, hàng nghìn hình tướng thiêng liêng của ngài. Chúng khác nhau về màu sắc và hình dáng. Lời đáp cho thỉnh cầu về hình tướng tối thượng bắt đầu bằng vô số hình tướng này, mà các câu tiếp theo sẽ lấp đầy bằng những đạo quân chư thiên có tên tuổi và toàn thể thế giới. Arjuna sẽ chiêm ngưỡng nhiều hình tướng ấy nhờ thị lực mà Krishna ban cho.
+Krishna ra lệnh cho Arjuna nhìn vào hàng trăm, hàng nghìn hình tướng thiêng liêng của ngài. Chúng khác nhau về màu sắc và hình dáng. Lời đáp cho thỉnh cầu về hình tướng mang quyền uy chúa tể bắt đầu bằng vô số hình tướng này, mà các câu tiếp theo sẽ lấp đầy bằng những đạo quân chư thiên có tên tuổi và toàn thể thế giới. Arjuna sẽ chiêm ngưỡng nhiều hình tướng ấy nhờ thị lực mà Krishna ban cho.
 
 ## 11.6
 
@@ -89,21 +89,21 @@ Lời hứa mang tính bao trùm toàn diện. Chuyển động và không chuy�
 
 ### Nghĩa
 
-Nhưng ngươi không thể nhìn thấy ta bằng chính đôi mắt này của ngươi. Ta ban cho ngươi một thiên nhãn: hãy chiêm ngưỡng yoga tối thượng của ta.
+Nhưng ngươi không thể nhìn thấy ta bằng chính đôi mắt này của ngươi. Ta ban cho ngươi một thiên nhãn: hãy chiêm ngưỡng yoga mang quyền uy chúa tể của ta.
 
 ### Giải thích
 
-Krishna nói rằng đôi mắt của chính Arjuna không thể nhìn thấy ngài trong hình tướng này. Vì thế ngài ban cho Arjuna một thiên nhãn và bảo ông chiêm ngưỡng yoga tối thượng của ngài. Cả hình tướng lẫn năng lực nhìn thấy nó đều đến từ Krishna. Sự hiển lộ tiếp theo trở nên khả thi nhờ sự ban tặng thiên nhãn này.
+Krishna nói rằng đôi mắt của chính Arjuna không thể nhìn thấy ngài trong hình tướng này. Vì thế ngài ban cho Arjuna một thiên nhãn và bảo ông chiêm ngưỡng yoga mang quyền uy chúa tể của ngài. Cả hình tướng lẫn năng lực nhìn thấy nó đều đến từ Krishna. Sự hiển lộ tiếp theo trở nên khả thi nhờ sự ban tặng thiên nhãn này.
 
 ## 11.9
 
 ### Nghĩa
 
-Sanjaya nói: Sau khi nói như vậy, tâu đức vua, Hari, bậc đại sư của yoga, liền cho Partha thấy hình tướng tối thượng tuyệt luân của ngài.
+Sanjaya nói: Sau khi nói như vậy, tâu đức vua, Hari, bậc đại sư của yoga, liền cho Partha thấy hình tướng tối thượng mang quyền uy chúa tể của ngài.
 
 ### Giải thích
 
-Sanjaya thưa với Dhritarashtra, vị vua mà ông đang thuật lại cuộc đối thoại trên chiến trường. Ông báo cáo rằng Hari, tức Krishna, đã cho Arjuna thấy hình tướng tối thượng tuyệt luân. Cách gọi bậc đại sư của yoga xác định quyền năng mà qua đó Krishna hiển lộ nó. Lời hứa trước đó về thiên nhãn nay được tiếp nối bằng chính sự mặc khải, với những đặc điểm được Sanjaya mô tả trong các câu tiếp theo.
+Sanjaya thưa với Dhritarashtra, vị vua mà ông đang thuật lại cuộc đối thoại trên chiến trường. Ông báo cáo rằng Hari, tức Krishna, đã cho Arjuna thấy hình tướng tối thượng mang quyền uy chúa tể. Cách gọi bậc đại sư của yoga xác định quyền năng mà qua đó Krishna hiển lộ nó. Lời hứa trước đó về thiên nhãn nay được tiếp nối bằng chính sự mặc khải, với những đặc điểm được Sanjaya mô tả trong các câu tiếp theo.
 
 ## 11.10
 
@@ -129,7 +129,7 @@ Vòng hoa, y phục và hương thơm mở rộng mô tả vượt ra ngoài gi�
 
 ### Nghĩa
 
-Nếu ánh sáng của một nghìn mặt trời cùng lúc mọc lên trên bầu trời, thì ánh sáng ấy mới có thể giống với vẻ rực rỡ của đấng vĩ đại kia.
+Nếu ánh sáng của một nghìn mặt trời cùng lúc mọc lên trên bầu trời, thì ánh sáng ấy có thể giống với vẻ rực rỡ của đấng vĩ đại kia.
 
 ### Giải thích
 
@@ -139,11 +139,11 @@ Sanjaya so sánh vẻ rực rỡ của hình tướng vĩ đại với một ngh
 
 ### Nghĩa
 
-Ở đó, trong thân thể của Đấng Chúa tể các vị thần, Pandava bấy giờ nhìn thấy toàn thể thế giới, được phân chia theo nhiều cách, cùng tụ hội tại một nơi.
+Ở đó, trong thân thể của Vị Thần của các vị thần, Pandava bấy giờ nhìn thấy toàn thể thế giới, được phân chia theo nhiều cách, cùng tụ hội tại một nơi.
 
 ### Giải thích
 
-Lời hứa ở câu 11.7 nay được ứng nghiệm. Sự đa dạng vẫn hiện hữu rõ ràng: thế giới vẫn “được phân chia theo nhiều cách”, ngay cả khi được ôm giữ trong một thân thể duy nhất. Vì thế thị kiến bao hàm cả tính đa bội lẫn một sự hợp nhất bao trùm. Việc gọi Krishna là Chúa tể các vị thần đặt ngay cả các đạo quân chư thiên vào trong tổng thể ấy. Cái nhìn của Arjuna nay vươn xa hơn những ví dụ chọn lọc ở Chương 10 để tới toàn thể thế giới mà chúng từng chỉ ra.
+Lời hứa ở câu 11.7 nay được ứng nghiệm. Sự đa dạng vẫn hiện hữu rõ ràng: thế giới vẫn “được phân chia theo nhiều cách”, ngay cả khi được ôm giữ trong một thân thể duy nhất. Vì thế thị kiến bao hàm cả tính đa bội lẫn một sự hợp nhất bao trùm. Việc gọi Krishna là Thần của các vị thần đặt ngay cả các đạo quân chư thiên vào trong tổng thể ấy. Cái nhìn của Arjuna nay vươn xa hơn những ví dụ chọn lọc ở Chương 10 để tới toàn thể thế giới mà chúng từng chỉ ra.
 
 ## 11.14
 
@@ -163,7 +163,7 @@ Arjuna nói: Bên trong thân thể ngài, lạy Thần, tôi thấy tất cả 
 
 ### Giải thích
 
-Arjuna bắt đầu gọi tên những gì mình nhìn thấy, đặt thế giới thần linh và các sinh linh của nó vào bên trong Krishna. Tòa sen của Brahma, các bậc hiền triết và các loài rắn thiên cung cấp nội dung cụ thể cho tường thuật trước đó của Sanjaya về tính đa bội. Danh sách không giới hạn ở đời sống con người hay chiến trường. Bề rộng của nó khiến sự xuất hiện sau đó của từng chiến binh riêng lẻ càng thêm sửng sốt: những con người quen thuộc ấy sẽ được bắt gặp trong chính hình tướng bao trùm tất cả này.
+Arjuna bắt đầu gọi tên những gì mình nhìn thấy, đặt thế giới thần linh và các sinh linh của nó vào bên trong Krishna. Tòa sen của Brahma, các bậc hiền triết và các loài rắn thiên giới cung cấp nội dung cụ thể cho tường thuật trước đó của Sanjaya về tính đa bội. Danh sách không giới hạn ở đời sống con người hay chiến trường. Bề rộng của nó khiến sự xuất hiện sau đó của từng chiến binh riêng lẻ càng thêm sửng sốt: những con người quen thuộc ấy sẽ được bắt gặp trong chính hình tướng bao trùm tất cả này.
 
 ## 11.16
 
@@ -179,21 +179,21 @@ Ngôn ngữ về nhiều bộ phận cơ thể vấp phải sự bất lực tro
 
 ### Nghĩa
 
-Tôi thấy ngài đội vương miện, cầm chùy và đĩa luân xa, một khối hào quang chiếu sáng khắp nơi, khó lòng nhìn thẳng, rực cháy xung quanh như lửa và mặt trời, không thể đo lường.
+Tôi thấy ngài đội vương miện, cầm chùy và vũ khí hình đĩa, một khối hào quang chiếu sáng khắp nơi, khó lòng nhìn thẳng, rực cháy xung quanh như lửa và mặt trời, không thể đo lường.
 
 ### Giải thích
 
-Arjuna nhìn thấy vương miện, chùy và đĩa luân xa bên trong hình tướng không thể đo lường. Hào quang của nó chiếu sáng về mọi phía, như ánh sáng của lửa và mặt trời, khiến thật khó để chiêm ngưỡng. Những biểu tượng thần linh quen thuộc được gắn với ánh sáng chói lòa áp đảo. Lời khẳng định này tiếp nối tường thuật của ông về hình tướng mà ông không thể tìm thấy điểm khởi đầu, phần giữa và điểm cuối.
+Arjuna nhìn thấy vương miện, chùy và vũ khí hình đĩa bên trong hình tướng không thể đo lường. Hào quang của nó chiếu sáng về mọi phía, như ánh sáng của lửa và mặt trời, khiến thật khó để chiêm ngưỡng. Những biểu tượng thần linh quen thuộc được gắn với ánh sáng chói lòa áp đảo. Lời khẳng định này tiếp nối tường thuật của ông về hình tướng mà ông không thể tìm thấy điểm khởi đầu, phần giữa và điểm cuối.
 
 ## 11.18
 
 ### Nghĩa
 
-Ngài là đấng bất diệt, thực tại tối thượng đáng được biết đến. Ngài là nơi nương tựa cao nhất của vũ trụ này. Ngài là đấng bảo hộ bất biến của dharma vĩnh cửu. Tôi hiểu ngài là Đấng Vĩnh Cửu.
+Ngài là đấng bất diệt, thực tại tối thượng cần được biết đến. Ngài là nơi an trú cao nhất của vũ trụ này. Ngài là đấng bảo hộ không bao giờ thất bại của dharma vĩnh cửu. Tôi hiểu ngài là Nhân vị Vĩnh Cửu.
 
 ### Giải thích
 
-Arjuna nhận diện Krishna là đấng bất diệt, thực tại tối thượng đáng được biết đến và nơi nương tựa cao nhất của vũ trụ. Ông cũng gọi ngài là đấng bảo hộ của dharma vĩnh cửu và Đấng Vĩnh Cửu. Những tuyên bố này áp dụng các danh xưng của thực tại tối hậu cho hình tướng trước mặt ông. Arjuna nêu điều này như sự thấu hiểu của mình về đấng mà ông đang nhìn thấy.
+Arjuna nhận diện Krishna là đấng bất diệt, thực tại tối thượng cần được biết đến và nơi an trú cao nhất của vũ trụ. Ông cũng gọi ngài là đấng bảo hộ của dharma vĩnh cửu và Nhân vị Vĩnh Cửu. Những tuyên bố này áp dụng các danh xưng của thực tại tối hậu cho hình tướng trước mặt ông. Arjuna nêu điều này như sự thấu hiểu của mình về đấng mà ông đang nhìn thấy.
 
 ## 11.19
 
@@ -259,11 +259,11 @@ Hình tướng vươn tới bầu trời, rực cháy trong nhiều màu sắc v
 
 ### Nghĩa
 
-Nhìn thấy những cái miệng với hàm nanh khủng khiếp của ngài, giống như ngọn lửa lúc tận thế, tôi không còn biết phương hướng nữa và không tìm thấy nơi nương náu. Xin hãy rủ lòng thương, hỡi Chúa tể các vị thần, nơi nương tựa của vũ trụ.
+Nhìn thấy những cái miệng với hàm nanh khủng khiếp của ngài, giống như ngọn lửa lúc tận thế, tôi không còn biết phương hướng nữa và không tìm thấy nơi nương náu. Xin hãy rủ lòng thương, hỡi Chúa tể các vị thần, nơi cư ngụ của vũ trụ.
 
 ### Giải thích
 
-Những cái miệng có nanh hiện ra như ngọn lửa hủy diệt thế giới lúc tận thế. Arjuna mất hết cảm giác về phương hướng và không tìm thấy sự an ủi hay nơi nương náu nào. Ông cầu xin lòng thương xót từ chính vị Chúa có hình tướng đang làm ông khiếp sợ, gọi ngài là Chúa tể các vị thần và nơi nương tựa của vũ trụ. Lời khẩn cầu bắt nguồn trực tiếp từ cảnh tượng những cái miệng đang nuốt chửng ấy.
+Những cái miệng có nanh hiện ra như ngọn lửa hủy diệt thế giới lúc tận thế. Arjuna mất hết cảm giác về phương hướng và không tìm thấy sự an ủi hay nơi nương náu nào. Ông cầu xin lòng thương xót từ chính vị Chúa có hình tướng đang làm ông khiếp sợ, gọi ngài là Chúa tể các vị thần và nơi cư ngụ của vũ trụ. Lời khẩn cầu bắt nguồn trực tiếp từ cảnh tượng những cái miệng đang nuốt chửng ấy.
 
 ## 11.26
 
@@ -299,7 +299,7 @@ Chuyển động của các chiến binh đi vào miệng Krishna được so s�
 
 ### Nghĩa
 
-Như những con thiêu thân vội vã lao vào ngọn lửa rực cháy để chịu hủy diệt, thì những người này cũng vội vã lao vào miệng ngài để chịu hủy diệt như vậy.
+Như những con thiêu thân vội vã lao vào ngọn lửa rực cháy hướng tới sự hủy diệt, thì những người này cũng vội vã lao vào miệng ngài hướng tới sự hủy diệt như vậy.
 
 ### Giải thích
 
@@ -343,7 +343,7 @@ Vì thế hãy đứng dậy, giành lấy danh tiếng, đánh bại kẻ thù 
 
 ### Giải thích
 
-Krishna ra lệnh cho Arjuna đứng dậy, giành lấy danh tiếng, đánh bại kẻ thù và hưởng một vương quốc thịnh vượng. Ngài nói rằng ngài đã giết chết đối phương rồi và Arjuna chỉ là công cụ của ngài mà thôi. Savyasachin ca ngợi khả năng giương cung bằng cả hai tay của Arjuna. Chiến binh thiện nghệ ấy nay được lệnh hoàn thành chiến thắng mà các nạn nhân của nó được Krishna tuyên bố là đã bị giết sẵn rồi.
+Krishna ra lệnh cho Arjuna đứng dậy, giành lấy danh tiếng, đánh bại kẻ thù và hưởng một vương quốc thịnh vượng. Ngài nói rằng ngài đã giết chết đối phương rồi và Arjuna chỉ là công cụ của ngài mà thôi. Savyasachin ca ngợi khả năng giương cung bằng tay trái hoặc tay phải của Arjuna. Chiến binh thiện nghệ ấy nay được lệnh hoàn thành chiến thắng mà các nạn nhân của nó được Krishna tuyên bố là đã bị giết sẵn rồi.
 
 ## 11.34
 
@@ -379,21 +379,21 @@ Arjuna nói rằng niềm hoan hỉ và lòng sùng kính của thế giới là
 
 ### Nghĩa
 
-Sao họ lại không cúi đầu trước ngài, hỡi đại ngã, đấng vĩ đại hơn cả Brahma và đấng sáng tạo đầu tiên? Hỡi Chúa tể vô tận của chư thiên, nơi nương tựa của vũ trụ, ngài là đấng bất diệt, là cái đang có và cái không có, và là cái vượt lên trên cả hai.
+Sao họ lại không cúi đầu trước ngài, hỡi đại ngã, đấng vĩ đại hơn cả Brahma, đồng thời là đấng sáng tạo đầu tiên? Hỡi Chúa tể vô tận của chư thiên, nơi cư ngụ của vũ trụ, ngài là đấng bất diệt, là hữu thể và phi hữu thể, và là cái vượt lên trên cả hai.
 
 ### Giải thích
 
-Arjuna nói rằng Krishna vĩ đại hơn Brahma và đấng sáng tạo đầu tiên, nên mọi chúng sinh đều có lý do để cúi đầu trước ngài. Ông gọi ngài là vô tận, Chúa tể các vị thần và nơi nương tựa của vũ trụ. Krishna được xác định là đấng bất diệt, là *sat* và *asat*—cái đang có và cái không có—và là cái nằm vượt lên trên cả hai. Lời ca ngợi khẳng định tính có trước của ngài so với đấng sáng tạo và sự siêu việt của ngài đối với cặp khái niệm này.
+Arjuna nói rằng Krishna vĩ đại hơn Brahma và chính là đấng sáng tạo đầu tiên, nên mọi chúng sinh đều có lý do để cúi đầu trước ngài. Ông gọi ngài là vô tận, Chúa tể các vị thần và nơi cư ngụ của vũ trụ. Krishna được xác định là đấng bất diệt, là *sat* và *asat*—hữu thể và phi hữu thể—và là cái nằm vượt lên trên cả hai. Lời ca ngợi khẳng định tính có trước của ngài so với đấng sáng tạo Brahma và sự siêu việt của ngài đối với cặp khái niệm này.
 
 ## 11.38
 
 ### Nghĩa
 
-Ngài là Thần nguyên thủy, Đấng cổ xưa. Ngài là nơi nương tựa cao nhất của vũ trụ này. Ngài là người biết và điều cần biết, và là trú xứ tối thượng. Bởi ngài mà vũ trụ được thấm nhuần, hỡi đấng có hình tướng vô tận.
+Ngài là Thần nguyên thủy, Nhân vị cổ xưa. Ngài là nơi an trú cao nhất của vũ trụ này. Ngài là người biết và điều cần biết, và là trú xứ tối thượng. Bởi ngài mà vũ trụ được thấm nhuần, hỡi đấng có hình tướng vô tận.
 
 ### Giải thích
 
-Arjuna gọi Krishna là Thần nguyên thủy và Đấng cổ xưa, nơi nương tựa cao nhất và trú xứ tối thượng của vũ trụ. Ông xác định ngài là cả người biết lẫn điều cần biết. Vũ trụ được thấm nhuần bởi hình tướng vô tận của ngài. Những danh xưng này kết hợp nguồn cội, tri thức, sự nâng đỡ và đích đến trong tường thuật của Arjuna về vị Thần mà ông cúi đầu trước mặt.
+Arjuna gọi Krishna là Thần nguyên thủy và Nhân vị cổ xưa, nơi an trú cao nhất và trú xứ tối thượng của vũ trụ. Ông xác định ngài là cả người biết lẫn điều cần biết. Vũ trụ được thấm nhuần bởi hình tướng vô tận của ngài. Những danh xưng này kết hợp nguồn cội, tri thức, sự nâng đỡ và đích đến trong tường thuật của Arjuna về vị Thần mà ông cúi đầu trước mặt.
 
 ## 11.39
 
@@ -429,11 +429,11 @@ Thị kiến vũ trụ làm thay đổi hiểu biết của Arjuna về mối qu
 
 ### Nghĩa
 
-Và bất cứ sự bất kính nào tôi đã tỏ ra với ngài khi đùa cợt, lúc vui chơi, nghỉ ngơi, ngồi hay ăn uống, dù một mình hay trước mặt người khác, hỡi đấng bất biến—về tất cả những điều đó tôi xin ngài tha thứ, hỡi đấng không thể đo lường.
+Và bất cứ sự bất kính nào tôi đã tỏ ra với ngài khi đùa cợt, lúc vui chơi, nghỉ ngơi, ngồi hay ăn uống, dù một mình hay trước mặt người khác, hỡi đấng không bao giờ thất bại—về tất cả những điều đó tôi xin ngài tha thứ, hỡi đấng không thể đo lường.
 
 ### Giải thích
 
-Arjuna xin tha thứ cho sự bất kính đã tỏ ra qua việc đùa cợt trong lúc giải trí, nghỉ ngơi, ngồi và ăn uống. Ông bao gồm cả những dịp chỉ có hai người và khi có người khác hiện diện. Lời thú tội tiếp nối tường thuật trước đó về việc gọi Krishna đơn giản là bạn mà không biết sự vĩ đại của ngài. Gọi ngài là đấng bất biến và đấng không thể đo lường, Arjuna xin tha thứ cho tất cả những hành động thân mật quá trớn ấy.
+Arjuna xin tha thứ cho sự bất kính đã tỏ ra qua việc đùa cợt trong lúc giải trí, nghỉ ngơi, ngồi và ăn uống. Ông bao gồm cả những dịp chỉ có hai người và khi có người khác hiện diện. Lời thú tội tiếp nối tường thuật trước đó về việc gọi Krishna đơn giản là bạn mà không biết sự vĩ đại của ngài. Gọi ngài là đấng không bao giờ thất bại và đấng không thể đo lường, Arjuna xin tha thứ cho tất cả những hành động thân mật ấy.
 
 ## 11.43
 
@@ -449,31 +449,31 @@ Arjuna gọi Krishna là cha của mọi chúng sinh chuyển động và không
 
 ### Nghĩa
 
-Vì thế tôi cúi xuống, phủ phục thân mình, và cầu xin ân sủng của ngài, lạy Chúa đáng tôn thờ. Như người cha bao dung cho con, người bạn bao dung cho bạn, và người yêu bao dung cho người mình yêu, lạy Thần, ngài hãy bao dung cho tôi.
+Vì thế tôi cúi xuống, phủ phục thân mình, và cầu xin ân sủng của ngài, lạy Chúa đáng tôn thờ. Như người cha bao dung cho con trai, người bạn bao dung cho bạn, và người yêu bao dung cho người mình yêu, lạy Thần, ngài hãy bao dung cho tôi.
 
 ### Giải thích
 
-Arjuna phủ phục thân mình và xin Krishna bao dung cho ông. Ông đưa ra ba phép so sánh cho sự tha thứ mà mình tìm kiếm: người cha với con, người bạn với bạn, và người yêu với người mình yêu. Lời thỉnh cầu liên quan đến sự bất kính vì quá thân mật đã thú nhận ở các câu 11.41–42. Arjuna cầu xin ân sủng từ vị Chúa mà ông vừa tuyên bố là vô song trong cả ba cõi.
+Arjuna phủ phục thân mình và xin Krishna bao dung cho ông. Ông đưa ra ba phép so sánh cho sự tha thứ mà mình tìm kiếm: người cha với con trai, người bạn với bạn, và người yêu với người mình yêu. Lời thỉnh cầu liên quan đến sự bất kính vì quá thân mật đã thú nhận ở các câu 11.41–42. Arjuna cầu xin ân sủng từ vị Chúa mà ông vừa tuyên bố là vô song trong cả ba cõi.
 
 ## 11.45
 
 ### Nghĩa
 
-Tôi vui sướng vì đã thấy điều chưa từng thấy bao giờ, nhưng tâm trí tôi lại rung chuyển vì sợ hãi. Xin hãy cho tôi thấy hình tướng kia của ngài, lạy Thần; xin hãy rủ lòng thương, hỡi Chúa tể các vị thần, nơi nương tựa của vũ trụ.
+Tôi vui sướng vì đã thấy điều chưa từng thấy bao giờ, nhưng tâm trí tôi lại rung chuyển vì sợ hãi. Xin hãy cho tôi thấy hình tướng kia của ngài, lạy Thần; xin hãy rủ lòng thương, hỡi Chúa tể các vị thần, nơi cư ngụ của vũ trụ.
 
 ### Giải thích
 
-Arjuna tuyên bố cả niềm vui sướng trước thị kiến chưa từng có tiền lệ lẫn nỗi sợ hãi làm rung chuyển tâm trí ông. Ông xin Krishna cho thấy hình tướng trước kia và rủ lòng thương. Chính vị Chúa ấy được gọi là Chúa tể các vị thần và nơi nương tựa của vũ trụ. Câu thơ tiếp theo nêu cụ thể diện mạo mà Arjuna muốn nhìn thấy: đội vương miện, cầm chùy và đĩa luân xa, với bốn cánh tay.
+Arjuna tuyên bố cả niềm vui sướng trước thị kiến chưa từng có tiền lệ lẫn nỗi sợ hãi làm rung chuyển tâm trí ông. Ông xin Krishna cho thấy hình tướng trước kia và rủ lòng thương. Chính vị Chúa ấy được gọi là Chúa tể các vị thần và nơi cư ngụ của vũ trụ. Câu thơ tiếp theo nêu cụ thể diện mạo mà Arjuna muốn nhìn thấy: đội vương miện, cầm chùy và vũ khí hình đĩa, với bốn cánh tay.
 
 ## 11.46
 
 ### Nghĩa
 
-Tôi mong muốn được thấy ngài đúng như vậy, đội vương miện, cầm chùy và đĩa luân xa. Hãy mang chính hình tướng bốn tay đó đi, hỡi đấng nghìn tay, hỡi hình tướng phổ quát.
+Tôi mong muốn được thấy ngài đúng như vậy, đội vương miện, cầm chùy và vũ khí hình đĩa. Hãy hiện ra trong chính hình tướng bốn tay đó, hỡi đấng nghìn tay, hỡi hình tướng phổ quát.
 
 ### Giải thích
 
-Arjuna xin Krishna mang hình tướng bốn tay đội vương miện, cầm chùy và đĩa luân xa. Ông gọi hình tướng phổ quát là đấng nghìn tay khi thỉnh cầu diện mạo cụ thể này. Nhiều cánh tay của sự hiển lộ kinh hoàng do đó được đối chiếu với bốn cánh tay mà ông muốn thấy. Lời thỉnh cầu của ông nối tiếp lời thú nhận rằng thị kiến vũ trụ đã khiến ông tràn ngập cả niềm vui sướng lẫn nỗi sợ hãi.
+Arjuna xin Krishna mang hình tướng bốn tay đội vương miện, cầm chùy và vũ khí hình đĩa. Ông gọi hình tướng phổ quát là đấng nghìn tay khi thỉnh cầu diện mạo cụ thể này. Nhiều cánh tay của sự hiển lộ kinh hoàng do đó được đối chiếu với bốn cánh tay mà ông muốn thấy. Lời thỉnh cầu của ông nối tiếp lời thú nhận rằng thị kiến vũ trụ đã khiến ông tràn ngập cả niềm vui sướng lẫn nỗi sợ hãi.
 
 ## 11.47
 
@@ -533,7 +533,7 @@ Arjuna gọi hình tướng đang ở trước mặt mình là dịu dàng và m
 
 ### Giải thích
 
-Krishna nói rằng hình tướng mà Arjuna đã thấy rất khó chiêm ngưỡng và ngay cả chư thiên cũng hằng mong muốn được nhìn thấy nó. Những lời này được nói ra sau khi trở về diện mạo con người dịu dàng sau thị kiến vũ trụ. “Hình tướng này” do đó được nói đến trong trình tự ấy. Krishna sau đó giải thích những thực hành nào không thể bảo đảm có được cái nhìn như vậy và nêu tên lòng sùng kính bất phân làm phương tiện của nó.
+Krishna nói rằng hình tướng mà Arjuna đã thấy rất khó chiêm ngưỡng và ngay cả chư thiên cũng hằng mong muốn được nhìn thấy nó. Những lời này được nói ra sau khi trở về diện mạo con người dịu dàng sau thị kiến vũ trụ. “Hình tướng này” do đó được nói đến trong trình tự ấy. Krishna sau đó giải thích những thực hành nào không thể bảo đảm có được cái nhìn như vậy và nêu tên lòng sùng kính chuyên nhất làm phương tiện của nó.
 
 ## 11.53
 
@@ -543,17 +543,17 @@ Không phải qua kinh Veda, cũng không phải qua khổ hạnh, bố thí hay
 
 ### Giải thích
 
-Krishna nhắc lại rằng kinh Veda, khổ hạnh, bố thí và tế tự không giúp một người nhìn thấy ngài như Arjuna đã thấy ngài. Chính những thực hành này đã bị loại trừ khỏi tư cách phương tiện ở câu 11.48. Ở đây sự loại trừ dẫn ngay tới tuyên bố rằng lòng sùng kính bất phân giúp nhận biết, nhìn thấy trong chân lý và bước vào trong ngài.
+Krishna nhắc lại rằng kinh Veda, khổ hạnh, bố thí và tế tự không giúp một người nhìn thấy ngài như Arjuna đã thấy ngài. Chính những thực hành này đã bị loại trừ khỏi tư cách phương tiện ở câu 11.48. Ở đây sự loại trừ dẫn ngay tới tuyên bố rằng lòng sùng kính chuyên nhất giúp nhận biết, nhìn thấy một cách chân thực và bước vào trong ngài.
 
 ## 11.54
 
 ### Nghĩa
 
-Nhưng nhờ lòng sùng kính bất phân, Arjuna, ta có thể theo cách này được nhận biết, được nhìn thấy trong chân lý và được bước vào, hỡi kẻ thiêu đốt quân thù.
+Nhưng nhờ lòng sùng kính chuyên nhất, Arjuna, ta có thể theo cách này được nhận biết, được nhìn thấy một cách chân thực và được bước vào, hỡi kẻ thiêu đốt quân thù.
 
 ### Giải thích
 
-Krishna tuyên bố rằng lòng sùng kính bất phân giúp ngài được nhận biết, được nhìn thấy trong chân lý và được bước vào. *Ananyā bhakti* có nghĩa là lòng sùng kính hướng về ngài mà không có đối tượng nào khác. Ba hành động biết, thấy và bước vào đều được bao gồm trong lời hứa. Điều này nối tiếp sự loại trừ việc học Veda, khổ hạnh, bố thí và tế tự với tư cách là phương tiện đạt được cái nhìn mà Arjuna đã nhận được.
+Krishna tuyên bố rằng lòng sùng kính chuyên nhất giúp ngài được nhận biết, được nhìn thấy một cách chân thực và được bước vào. *Ananyā bhakti* có nghĩa là lòng sùng kính hướng về ngài mà không có đối tượng nào khác. Ba hành động biết, thấy và bước vào đều được bao gồm trong lời hứa. Điều này nối tiếp sự loại trừ việc học Veda, khổ hạnh, bố thí và tế tự với tư cách là phương tiện đạt được cái nhìn mà Arjuna đã nhận được.
 
 ## 11.55
 
@@ -569,4 +569,4 @@ Krishna nêu năm điều kiện của người đến với ngài: hành độn
 
 1. **Bhagavad Gita, Chương 11, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, được cố định ở bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, kèm theo các chỉnh sửa phiên chép cục bộ được trình đọc này ghi nhận. Các bản dịch hiện đại và chú giải từ nguồn gốc không được nhập vào. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XI.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên nguyên văn tiếng Phạn đang hiển thị, chứ không phải sự tái tạo bản dịch của Telang. [Chương XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XI.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, chứ không phải sự tái tạo bản dịch của Telang. [Chương XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

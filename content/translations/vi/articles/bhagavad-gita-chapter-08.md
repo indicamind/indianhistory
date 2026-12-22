@@ -1,7 +1,7 @@
 ---
-title: 'Bhagavad Gita, Chương 8: sự tưởng nhớ và Đấng Bất Hoại'
+title: 'Bhagavad Gita, Chương 8: sự tưởng nhớ và thực tại bất hoại'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích được biên soạn mới cho toàn bộ 28 câu về tự ngã,
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích được biên soạn mới bằng tiếng Anh cho toàn bộ 28 câu về tự ngã,
   cái chết, các chu kỳ vũ trụ và đích đến tối cao.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
@@ -13,15 +13,15 @@ textSourceHash: b1a35f91ef9c8992526a0806d55fc4d1b012119fcdb0d3843d31dbcd84ee97a2
 sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 ---
 
-Arjuna hỏi về Brahman, tự ngã, hành động và cõi thần linh, cũng như làm thế nào để biết Krishna vào lúc lâm chung. Krishna dạy việc tưởng nhớ Ngài vào khoảnh khắc cuối cùng, mô tả các trạng thái đạt được sau khi chết, và trình bày chu kỳ vũ trụ gồm ngày và đêm của Brahma. Chương này phân biệt sự quay trở lại tái sinh với việc đạt tới mục tiêu bất hoại.
+Arjuna hỏi về Brahman, tự ngã, hành động và thần linh, cũng như làm thế nào để biết Krishna vào lúc lâm chung. Krishna dạy việc tưởng nhớ Ngài vào khoảnh khắc cuối cùng, mô tả các trạng thái đạt được sau khi chết, và trình bày chu kỳ vũ trụ gồm ngày và đêm của Brahma. Chương này phân biệt sự quay trở lại tái sinh với việc đạt tới mục tiêu bất hoại.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 8.1
 
 ### Nghĩa
 
-Arjuna nói: Brahman là gì? Thực tại thuộc về tự ngã là gì? Hành động là gì, hỡi Đấng Purusha Tối Thượng? Cái gì được gọi là cõi của chúng sinh, và cái gì được gọi là cõi thần linh?
+Arjuna nói: Brahman là gì? Thực tại thuộc về tự ngã là gì? Hành động là gì, hỡi Đấng Purusha Tối Thượng? Cái gì được gọi là lĩnh vực của chúng sinh, và cái gì được gọi là lĩnh vực thần linh?
 
 ### Giải thích
 
@@ -51,11 +51,11 @@ Ba định nghĩa được đưa ra theo một trình tự cô đọng. Brahman 
 
 ### Nghĩa
 
-Cõi của chúng sinh là hiện hữu hay hoại diệt; cõi thần linh là Purusha. Chính Ta là chúa tể của tế lễ ở đây trong thân xác, hỡi người ưu tú nhất trong các chúng sinh mang thân xác.
+Lĩnh vực của chúng sinh là hiện hữu hay hoại diệt; lĩnh vực thần linh là Purusha. Chính Ta là chúa tể của tế lễ ở đây trong thân xác, hỡi người ưu tú nhất trong các chúng sinh mang thân xác.
 
 ### Giải thích
 
-Các định nghĩa còn lại liên kết hiện hữu biến đổi, Purusha vũ trụ và sự hiện diện của chính Krishna. Tuyên bố rằng Krishna là *adhiyajña* trong thân xác kéo đời sống tế lễ vào cùng mối liên hệ thần linh mà chương trước đã mô tả trên khắp thế gian. Những câu hỏi của Arjuna về các cõi riêng biệt được trả lời qua một trình bày liên kết: cái biến đổi, cái chủ trì và cái tiếp nhận hoặc làm nền cho tế lễ đều phải được hiểu cùng nhau.
+Các định nghĩa còn lại liên kết hiện hữu biến đổi, Purusha vũ trụ và sự hiện diện của chính Krishna. Tuyên bố rằng Krishna là *adhiyajña* trong thân xác kéo đời sống tế lễ vào cùng mối liên hệ thần linh mà chương trước đã mô tả trên khắp thế gian. Những câu hỏi của Arjuna về các lĩnh vực riêng biệt được trả lời qua một trình bày liên kết: cái biến đổi, cái chủ trì và cái tiếp nhận hoặc làm nền cho tế lễ đều phải được hiểu cùng nhau.
 
 ## 8.5
 
@@ -101,11 +101,11 @@ Qua một tâm trí gắn kết với yoga của sự thực hành lặp đi l�
 
 ### Nghĩa
 
-Người ta nên tưởng nhớ bậc tiên tri cổ xưa, đấng cai quản, vi tế hơn cái vi tế, đấng nâng đỡ muôn loài, có hình tướng vượt ngoài tư duy, rực rỡ như mặt trời và vượt trên bóng tối.
+Người ta nên tưởng nhớ bậc thấu suốt cổ xưa, đấng cai quản, vi tế hơn cái vi tế, đấng nâng đỡ tất cả, có hình tướng vượt ngoài tư duy, rực rỡ như mặt trời và vượt trên bóng tối.
 
 ### Giải thích
 
-Đấng Purusha tối cao là bậc tiên tri cổ xưa và đấng cai quản, vi tế hơn vật nhỏ nhất và là đấng nâng đỡ muôn loài. Hình tướng của Ngài vượt ngoài tư duy, trong khi ánh rực rỡ của Ngài được ví với mặt trời và đặt vượt trên bóng tối. Đây là những thuộc tính cần được tưởng nhớ trong quán chiếu. Câu tiếp theo mô tả lòng sùng kính, sự tập trung và hướng đi của sinh khí đi kèm với sự tưởng nhớ ấy lúc lâm chung.
+Đấng Purusha tối cao là bậc thấu suốt cổ xưa và đấng cai quản, vi tế hơn vật nhỏ nhất và là đấng nâng đỡ tất cả. Hình tướng của Ngài vượt ngoài tư duy, trong khi ánh rực rỡ của Ngài được ví với mặt trời và đặt vượt trên bóng tối. Đây là những thuộc tính cần được tưởng nhớ trong quán chiếu. Câu tiếp theo mô tả lòng sùng kính, sự tập trung và hướng đi của sinh khí đi kèm với sự tưởng nhớ ấy lúc lâm chung.
 
 ## 8.10
 
@@ -125,7 +125,7 @@ Ta sẽ giải thích vắn tắt mục tiêu bất hoại ấy điều mà nh�
 
 ### Giải thích
 
-Krishna loan báo mục tiêu bất hoại được những người thông hiểu Veda tuyên thuyết và được các nhà khổ hạnh tinh tấn không còn chấp trước bước vào. Đó cũng là mục tiêu khiến người ta thực hành *brahmacarya*, sự tiết dục và đời sống thiêng liêng có kỷ luật. Đích đến chung nối kết những mô tả này về học hỏi và thực hành. Các câu tiếp theo nêu rõ việc chế ngự giác quan, tập trung, điều hướng sinh khí và tụng niệm Om.
+Krishna loan báo mục tiêu bất hoại được những người thông hiểu Veda tuyên thuyết và được các nhà khổ hạnh tinh tấn không còn chấp trước bước vào. Đó cũng là mục tiêu khiến người ta thực hành *brahmacarya*, việc kiêng quan hệ tình dục và đời sống thiêng liêng có kỷ luật. Đích đến chung nối kết những mô tả này về học hỏi và thực hành. Các câu tiếp theo nêu rõ việc chế ngự giác quan, tập trung, điều hướng sinh khí và tụng niệm Om.
 
 ## 8.12
 
@@ -155,7 +155,7 @@ Phát âm Om, một âm tiết chính là Brahman, và tưởng nhớ Ta, bất 
 
 ### Giải thích
 
-Trọng tâm chuyển từ sự tập trung khắt khe lúc ra đi sang khả năng dễ tiếp cận của một mối quan hệ liên tục. Sự tưởng nhớ liên tục được thể hiện qua tính đều đặn hằng ngày, và Krishna nói một cách thân tình về việc Ngài dễ đạt tới đối với một yogin như vậy. Chuyển động này cũng làm rõ các mô tả trước đó: đỉnh cao của chúng mọc lên từ một đời sống sùng kính đã được thiết lập. Ngôn từ của sự gần gũi cân bằng với các mô tả của chương về một thực tại vượt ngoài tư duy thông thường.
+Trọng tâm chuyển từ sự tập trung khắt khe lúc ra đi sang khả năng dễ tiếp cận của một mối quan hệ liên tục. Sự tưởng nhớ liên tục được thể hiện qua tính đều đặn hằng ngày, và Krishna nói về chính Ngài, rằng một yogin như vậy dễ đạt tới Ngài. Chuyển động này cũng làm rõ các mô tả trước đó: đỉnh cao của chúng mọc lên từ một đời sống sùng kính đã được thiết lập. Ngôn từ của sự gần gũi cân bằng với các mô tả của chương về một thực tại vượt ngoài tư duy thông thường.
 
 ## 8.15
 
@@ -301,6 +301,6 @@ Chương khép lại bằng việc đặt mục tiêu của nó vượt lên tr�
 
 1. **Bhagavad Gita, Chương 8, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, cố định ở bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa chép văn bản cục bộ được trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải từ bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương VIII.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao lại bản dịch của Telang. [Chương VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương VIII.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao lại bản dịch của Telang. [Chương VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
 
 3. **Các chú giải tiếng Phạn nguyên bản về câu 8.17.** Shridhara giải thích rõ ràng thuật ngữ *yuga* ở đây là một chu kỳ trọn vẹn gồm bốn thời đại (*caturyuga*). [Câu 8.17 và các chú giải](https://www.bhagavadgita.eu/en/?p=3806).

@@ -65,7 +65,7 @@
   "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-11.md",
   "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
   "translationSha256BeforeCorrections": "2e93ca06fea0864eeb2bb9ca86dc0233b24ed174e9a09b904e0e56c22a312b81",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -319,5 +319,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "193767f23361c300d10d5a0077bbfd86ac6e94ee55b42a8b6505925d248dae06",
+  "correctionsAppliedAtCommitBaseline": "af25b0c41c374d1aa78f3e2bef344f03daa4e291"
 }

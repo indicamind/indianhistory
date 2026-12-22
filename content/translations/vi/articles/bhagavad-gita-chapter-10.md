@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Chương 10: nhận ra vẻ huy hoàng thiêng liêng trong thế gian'
-excerpt: 'Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho toàn bộ 42 câu về các biểu hiện thiêng liêng và sự thực hành nhận biết.'
+excerpt: 'Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho toàn bộ 42 câu về các biểu hiện thiêng liêng và sự thực hành nhận biết.'
 scriptureChapterFor: bhagavad-gita
 chapter: 10
 tags:
@@ -13,7 +13,7 @@ sourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a
 
 Krishna mô tả sự vĩ đại của mình và sự thấu hiểu mà ngài ban cho những người sùng kính. Arjuna hỏi nên chiêm niệm những hình thái và biểu hiện nào. Krishna nêu các ví dụ trong chư thiên, các bậc hiền triết, loài vật, bậc cai trị, hiện tượng tự nhiên, ngôn từ và phẩm chất con người, bao gồm vương quyền, sự trừng phạt và cờ bạc. Ngài kết thúc bằng lời khẳng định rằng ngài nâng đỡ toàn bộ thế gian chỉ bằng một phần duy nhất của chính mình.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 10.1
 
@@ -43,7 +43,7 @@ Trong số những người phàm, ai biết ta là Đấng không sinh, không 
 
 ### Giải thích
 
-Người biết Krishna là Đấng không sinh, vô thủy và Đại Chúa tể của các thế giới thì được giải thoát khỏi mê lầm và mọi điều sai trái. Ba mô tả này phân biệt ngài với chư thiên và các bậc hiền triết mà ngài tuyên bố mình là nguồn gốc. Do đó, biết ngài trong sự thật đem lại một kết quả rõ rệt cho người phàm: được giải thoát khỏi những tội lỗi trói buộc họ.
+Người biết Krishna là Đấng không sinh, vô thủy và Đại Chúa tể của các thế giới thì được giải thoát khỏi mê lầm và mọi điều sai trái. Ba mô tả này phân biệt ngài với chư thiên và các bậc hiền triết mà ngài tuyên bố mình là nguồn gốc. Do đó, việc thực sự biết ngài đem lại một kết quả rõ rệt cho người phàm: được giải thoát khỏi những tội lỗi trói buộc họ.
 
 ## 10.4
 
@@ -83,7 +83,7 @@ Ai biết một cách chân thực biểu hiện và yoga này của ta thì tr�
 
 ### Giải thích
 
-Tri thức chân thực về vibhūti và yoga của Krishna mang lại yoga không lay chuyển cho người biết. Vibhūti chỉ các biểu hiện thiêng liêng của ngài, còn yoga chỉ quyền năng hoặc hoạt động tối thượng của ngài. Biết những điều này có tác dụng được nêu rõ là gắn kết người thực hành một cách vững chắc với ngài. Krishna khép lại tuyên bố bằng cách loại bỏ sự nghi ngờ về kết quả này.
+Tri thức chân thực về vibhūti và yoga của Krishna mang lại yoga không lay chuyển cho người biết. Vibhūti chỉ các biểu hiện thiêng liêng của ngài, còn yoga chỉ quyền năng hoặc hoạt động mang quyền uy chúa tể của ngài. Biết những điều này có tác dụng được nêu rõ là gắn kết người thực hành một cách vững chắc với ngài. Krishna khép lại tuyên bố bằng cách loại bỏ sự nghi ngờ về kết quả này.
 
 ## 10.8
 
@@ -139,7 +139,7 @@ Arjuna bắt đầu một lời khẳng định kéo dài sang câu tiếp theo.
 
 ### Nghĩa
 
-Tất cả các bậc hiền triết đều tuyên xưng ngài như vậy: thiên tiên Narada, Asita, Devala và Vyasa. Chính ngài cũng nói với tôi điều này.
+Tất cả các bậc hiền triết đều tuyên xưng ngài như vậy: bậc hiền triết thần linh Narada, Asita, Devala và Vyasa. Chính ngài cũng nói với tôi điều này.
 
 ### Giải thích
 
@@ -189,7 +189,7 @@ Arjuna hỏi làm thế nào để biết Krishna qua sự chiêm niệm liên t
 
 ### Nghĩa
 
-Hỡi Janardana, hãy kể lại chi tiết cho tôi về yoga và biểu hiện của ngài, vì tôi không thấy chán khi nghe những lời như cam lồ của ngài.
+Hỡi Janardana, hãy kể lại chi tiết cho tôi về yoga và biểu hiện của ngài, vì tôi nghe những lời như cam lồ của ngài mà không bao giờ thấy đủ.
 
 ### Giải thích
 
@@ -219,11 +219,11 @@ Biểu hiện đầu tiên mang tính nội tại và phổ quát. Krishna đư�
 
 ### Nghĩa
 
-Trong các Aditya ta là Vishnu; trong các ánh sáng, là mặt trời rực rỡ. Trong các Marut ta là Marichi, và trong các chòm sao hay vì sao, ta là mặt trăng.
+Trong các Aditya ta là Vishnu; trong các ánh sáng, là mặt trời rực rỡ. Trong các Marut ta là Marichi, và trong các cung của mặt trăng hay các vì sao, ta là mặt trăng.
 
 ### Giải thích
 
-Trong các Aditya, Krishna nêu tên Vishnu; trong các ánh sáng là mặt trời rực rỡ; trong các Marut là Marichi; và trong các nakṣatra là mặt trăng. Nakṣatra chỉ các vì sao hoặc các cung trăng. Mỗi nhóm nhận một sự đồng nhất có nêu tên với Krishna. Câu thơ bắt đầu danh mục chi tiết sau tuyên bố phổ quát rằng ngài là tự ngã trong mọi chúng sinh và là khởi đầu, khoảng giữa và kết thúc của chúng.
+Trong các Aditya, Krishna nêu tên Vishnu; trong các ánh sáng là mặt trời rực rỡ; trong các Marut là Marichi; và trong các nakṣatra là mặt trăng. Nakṣatra chỉ các vì sao hoặc các cung của mặt trăng. Mỗi nhóm nhận một sự đồng nhất có nêu tên với Krishna. Câu thơ bắt đầu danh mục chi tiết sau tuyên bố phổ quát rằng ngài là tự ngã trong mọi chúng sinh và là khởi đầu, khoảng giữa và kết thúc của chúng.
 
 ## 10.22
 
@@ -269,7 +269,7 @@ Chuỗi này liên kết một bậc hiền triết, một âm thanh thiêng li�
 
 ### Nghĩa
 
-Trong mọi loài cây ta là cây ashvattha; trong các thiên tiên, là Narada. Trong các gandharva ta là Chitraratha; trong các bậc thành tựu, là hiền triết Kapila.
+Trong mọi loài cây ta là cây ashvattha; trong các bậc hiền triết thần linh, là Narada. Trong các gandharva ta là Chitraratha; trong các bậc thành tựu, là hiền triết Kapila.
 
 ### Giải thích
 
@@ -283,17 +283,17 @@ Trong các loài ngựa, hãy biết ta là Ucchaihshravas, sinh ra cùng cam l�
 
 ### Giải thích
 
-Ucchaihshravas là con ngựa sinh ra khi chư thiên và các asura khuấy biển sữa tìm cam lồ bất tử. Airavata, được nêu tên trong các voi chúa, thuộc về cùng câu chuyện ấy. Trong loài người, Krishna đồng nhất mình với đức vua. Câu thơ gắn kết những loài vật phi thường này với bậc cai trị giữ vị trí cao nhất trong trật tự chính trị của con người.
+Ucchaihshravas là con ngựa sinh ra khi chư thiên và các asura khuấy biển tìm cam lồ bất tử. Airavata, được nêu tên trong các voi chúa, thuộc về cùng câu chuyện ấy. Trong loài người, Krishna đồng nhất mình với đức vua. Câu thơ gắn kết những loài vật phi thường này với bậc cai trị giữ vị trí cao nhất trong trật tự chính trị của con người.
 
 ## 10.28
 
 ### Nghĩa
 
-Trong các vũ khí ta là lưỡi tầm sét; trong các bò cái, là bò thần ban điều ước. Ta là Kandarpa, sức mạnh sinh sôi, và trong các loài rắn ta là Vasuki.
+Trong các vũ khí ta là tia sét; trong các bò cái, là bò thần ban điều ước. Ta là Kandarpa, sức mạnh sinh sôi, và trong các loài rắn ta là Vasuki.
 
 ### Giải thích
 
-Sức mạnh, sự trù phú, sự sinh sôi và uy quyền loài rắn mang lại những hình thái quyền năng riêng biệt. Lưỡi tầm sét mang sức mạnh chiến trận, bò thần ban điều ước diễn tả sự dồi dào nuôi dưỡng, và Kandarpa gọi tên ham muốn ở khía cạnh sinh sôi của nó. Ví dụ cuối này gợi nhớ sự thừa nhận có điều kiện đối với ham muốn ở câu 7.11. Câu thơ vận hành qua những liên tưởng tôn giáo và thần thoại của các ví dụ, đặt năng lực đặc trưng của chúng vào lời kể của Krishna về biểu hiện thiêng liêng.
+Sức mạnh, sự trù phú, sự sinh sôi và uy quyền loài rắn mang lại những hình thái quyền năng riêng biệt. Tia sét mang sức mạnh chiến trận, bò thần ban điều ước diễn tả sự dồi dào nuôi dưỡng, và Kandarpa gọi tên ham muốn ở khía cạnh sinh sôi của nó. Ví dụ cuối này gợi nhớ sự thừa nhận có điều kiện đối với ham muốn ở câu 7.11. Câu thơ vận hành qua những liên tưởng tôn giáo và thần thoại của các ví dụ, đặt năng lực đặc trưng của chúng vào lời kể của Krishna về biểu hiện thiêng liêng.
 
 ## 10.29
 
@@ -383,7 +383,7 @@ Trong dòng Vrishni ta là Vasudeva; trong các Pandava, là Dhananjaya. Trong c
 
 ### Giải thích
 
-Vasudeva gọi tên Krishna trong dòng Vrishni; Dhananjaya gọi tên Arjuna trong các Pandava. Vyasa được chọn trong các bậc hiền triết, và Ushanas trong các thi nhân được linh cảm. Như vậy Krishna đưa cả bản thân mình lẫn người ngài đang trò chuyện cùng vào danh mục. Bốn cái tên xác định những nhân vật xuất chúng trong các dòng dõi và tầng lớp bậc tiên tri, tiếp tục lời kể về các biểu hiện chủ yếu của ngài.
+Vasudeva gọi tên Krishna trong dòng Vrishni; Dhananjaya gọi tên Arjuna trong các Pandava. Vyasa được chọn trong các bậc hiền triết, và Ushanas trong các thi nhân được linh cảm. Như vậy Krishna đưa cả bản thân mình lẫn người ngài đang trò chuyện cùng vào danh mục. Bốn cái tên xác định những nhân vật xuất chúng trong các dòng dõi và tầng lớp bậc thấu suốt, tiếp tục lời kể về các biểu hiện chủ yếu của ngài.
 
 ## 10.38
 
@@ -439,6 +439,6 @@ Phần kết gom danh mục lại thành một phát biểu bao quát. Sự hi�
 
 1. **Bhagavad Gita, Chương 10, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, được cố định ở bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các hiệu chỉnh bản chép cục bộ được trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải từ bộ nguồn gốc. [Nguồn tiếng Phạn cố định](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương X.** Ấn bản thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên bản tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang. [Chương X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương X.** Ấn bản thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên bản tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang. [Chương X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
 3. **Các chú giải tiếng Phạn truyền thống về Bhagavad Gita 10.6.** Shankara và Vishvanatha minh họa những cách phân nhóm khác nhau đối với “bốn bậc cổ xưa” và các Manu. Các cách đọc cổ điển của họ được ghi chú trong phần giải thích; văn xuôi tiếng Anh là nguyên tác. [Các chú giải tiếng Phạn nguyên bản](https://www.bhagavadgita.eu/en/?p=4284).

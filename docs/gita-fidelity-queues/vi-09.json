@@ -44,7 +44,7 @@
   "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-09.md",
   "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
   "translationSha256BeforeCorrections": "91a36308d2eb1b31a122b43bd8e7bdc0a15a9e8778a665a629942421f23ef582",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -165,5 +165,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "5026fae5e8229ae3aee69057c23e7b8ec2e3e151678ac69bba1f8d195768f2d8",
+  "correctionsAppliedAtCommitBaseline": "af25b0c41c374d1aa78f3e2bef344f03daa4e291"
 }

@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Chương 2: hiểu về tự ngã và học cách hành động'
-excerpt: 'Phần chuyển nghĩa được biên soạn mới và giải thích chi tiết theo bối cảnh cho toàn bộ 72 câu trong chương thứ hai của Gita.'
+excerpt: 'Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích chi tiết theo bối cảnh được biên soạn mới bằng tiếng Anh cho toàn bộ 72 câu trong chương thứ hai của Gita.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Krishna quở trách việc Arjuna từ chối chiến đấu và dạy rằng tự ngã là vĩnh cửu trong khi thân xác tiêu vong. Sau đó Ngài viện đến bổn phận kshatriya của Arjuna và bảo ông chiến đấu mà không chấp trước vào được mất, thắng bại. Chương này giải thích hành động không ham muốn kết quả và khép lại bằng những đặc điểm của người có trí tuệ vững vàng.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 2.1
 
@@ -43,7 +43,7 @@ Krishna quở trách Arjuna vì đã rơi vào sự chán nản này vào thời
 
 ### Giải thích
 
-Krishna bảo Arjuna đừng khuất phục trước *klaibya*, sự thiếu nam tính hay bất lực về sinh lý, và nói rằng điều đó không xứng với ông. Ngài ra lệnh cho ông từ bỏ sự yếu đuối của con tim và đứng lên. Cách gọi “kẻ thiêu rụi quân thù” gợi lại bản lĩnh chiến binh của Arjuna trong khi quở trách sự suy sụp hiện tại của ông.
+Krishna bảo Arjuna đừng khuất phục trước *klaibya*, sự thiếu nam tính hay bất lực, và nói rằng điều đó không xứng với ông. Ngài ra lệnh cho ông từ bỏ sự yếu đuối của con tim và đứng lên. Cách gọi “kẻ thiêu rụi quân thù” gợi lại bản lĩnh chiến binh của Arjuna trong khi quở trách sự suy sụp hiện tại của ông.
 
 ## 2.4
 
@@ -59,7 +59,7 @@ Arjuna hỏi làm sao ông có thể bắn tên vào Bhishma và Drona, những 
 
 ### Nghĩa
 
-Sống ở đời bằng nghề ăn xin còn hơn giết những bậc thầy vĩ đại này. Nếu tôi giết những người thầy ấy, dù các ngài có mưu cầu lợi ích vật chất, thì những lạc thú tôi hưởng cũng sẽ vấy máu các ngài.
+Sống ở đời bằng nghề ăn xin còn hơn giết những bậc thầy vĩ đại này. Nếu tôi giết những người thầy ấy, mặc dù các ngài mưu cầu lợi ích vật chất, thì những lạc thú tôi hưởng cũng sẽ vấy máu các ngài.
 
 ### Giải thích
 
@@ -103,7 +103,7 @@ Sanjaya nói: Sau khi thưa với Hrishikesha như vậy, Gudakesha, kẻ thiêu
 
 ### Giải thích
 
-Sanjaya ghi lại lời của Arjuna: “Tôi sẽ không chiến đấu,” và sự im lặng tiếp theo đó. Gudakesha và kẻ thiêu rụi quân thù là tên gọi Arjuna; Hrishikesha và Govinda là tên gọi Krishna. Dù đã xin được chỉ dạy, Arjuna vẫn ngồi đó trước Krishna với lời từ chối được nêu rõ ràng.
+Sanjaya ghi lại lời của Arjuna: “Tôi sẽ không chiến đấu,” và sự im lặng tiếp theo đó. Gudakesha và kẻ thiêu rụi quân thù là tên gọi Arjuna; Hrishikesha và Govinda là tên gọi Krishna. Sau khi đã xin được chỉ dạy, Arjuna vẫn ngồi đó trước Krishna với lời từ chối được nêu rõ ràng.
 
 ## 2.10
 
@@ -123,7 +123,7 @@ Krishna nói với Arjuna đang sầu muộn trong khi họ vẫn ở giữa hai
 
 ### Giải thích
 
-Krishna nói rằng Arjuna đau buồn cho những người mà ông không nên đau buồn vì họ trong khi nói những lời nghe có vẻ khôn ngoan. Ngài khẳng định bậc hiểu biết không khóc thương cho người sống lẫn người chết. Phần giải thích tiếp theo phân biệt tự ngã vĩnh cửu với thân xác chịu cái chết.
+Krishna nói rằng Arjuna đau buồn cho những người mà ông không nên đau buồn vì họ trong khi nói những lời nghe có vẻ khôn ngoan. Ngài khẳng định bậc hiểu biết không đau buồn cho người sống hay người chết. Phần giải thích tiếp theo phân biệt tự ngã vĩnh cửu với thân xác chịu cái chết.
 
 ## 2.12
 
@@ -159,11 +159,11 @@ Sự tiếp xúc giữa các giác quan và đối tượng của chúng tạo r
 
 ### Nghĩa
 
-Người vững vàng mà những kinh nghiệm này không làm lay chuyển, người giữ được sự bình đẳng trong khổ đau và lạc thú, thì xứng đáng với sự bất tử, bậc tối thắng trong loài người.
+Người vững vàng mà những kinh nghiệm này không làm lay chuyển, người giữ được sự bình đẳng trong khổ đau và lạc thú, thì có đủ điều kiện để đạt sự bất tử, bậc tối thắng trong loài người.
 
 ### Giải thích
 
-Krishna mô tả người kiên định không bị xáo động bởi các tiếp xúc giác quan và giữ tâm bình đẳng trong lạc thú lẫn khổ đau. Người như vậy trở nên xứng đáng với sự bất tử. Nhẫn nại và tâm bình đẳng nhờ đó được nối kết với giải thoát, mục tiêu mà giáo huấn về tự ngã bất diệt hướng tới.
+Krishna mô tả người kiên định không bị xáo động bởi các tiếp xúc giác quan và giữ tâm bình đẳng trong lạc thú lẫn khổ đau. Người như vậy có đủ điều kiện để đạt sự bất tử. Nhẫn nại và tâm bình đẳng nhờ đó được nối kết với giải thoát, mục tiêu mà giáo huấn về tự ngã bất diệt hướng tới.
 
 ## 2.16
 
@@ -263,7 +263,7 @@ Tự ngã được nói là không hiển lộ, vượt ngoài tư duy thông th
 
 ### Giải thích
 
-Tự ngã được mô tả là không hiển lộ, bất khả tư nghị và không biến đổi. Nó không thể được nắm bắt như một đối tượng hữu hình hay biến dịch. Krishna nói rằng biết tự ngã theo cách này sẽ xóa bỏ lý do để đau buồn vì nó. Kết luận tiếp nối lập luận rằng cái chết thể xác để tự ngã không bị hủy diệt.
+Tự ngã được mô tả là không hiển lộ, bất khả tư nghị và không biến đổi. Nó không thể được nắm bắt như một đối tượng hữu hình, đang biến đổi. Krishna nói rằng biết tự ngã theo cách này sẽ xóa bỏ lý do để đau buồn vì nó. Kết luận tiếp nối lập luận rằng cái chết thể xác để tự ngã không bị hủy diệt.
 
 ## 2.26
 
@@ -303,7 +303,7 @@ Một người nhìn thấy tự ngã như điều kỳ diệu; người khác n
 
 ### Giải thích
 
-Tự ngã được nhìn thấy, được mô tả và được nghe nói đến như một điều kỳ diệu. Tuy nhiên việc nghe về nó không nhất thiết mang lại sự thấu hiểu. Krishna phân biệt đặc tính phi thường của tự ngã với những cách khác nhau mà con người tiếp cận lời dạy về nó. Câu tiếp theo kết thúc lập luận bằng cách một lần nữa tuyên bố tự ngã nhập thân là bất khả sát.
+Tự ngã được nhìn thấy, được mô tả và được nghe nói đến như một điều kỳ diệu. Tuy nhiên việc nghe về nó không nhất thiết mang lại sự thấu hiểu. Krishna phân biệt đặc tính phi thường của tự ngã với những cách khác nhau mà con người tiếp cận lời dạy về nó. Câu tiếp theo kết thúc lập luận bằng cách một lần nữa tuyên bố tự ngã nhập thân là không thể bị hủy diệt.
 
 ## 2.30
 
@@ -359,11 +359,11 @@ Krishna cảnh báo rằng người đời sẽ nói về nỗi ô nhục của 
 
 ### Nghĩa
 
-Các đại chiến xa thủ sẽ nghĩ ngươi rút lui khỏi trận chiến vì sợ hãi. Những người từng trọng vọng ngươi sẽ trở nên xem nhẹ ngươi.
+Các chiến binh chiến xa vĩ đại sẽ nghĩ ngươi rút lui khỏi trận chiến vì sợ hãi. Những người từng trọng vọng ngươi sẽ trở nên xem nhẹ ngươi.
 
 ### Giải thích
 
-Các đại chiến xa thủ sẽ hiểu việc rút lui của Arjuna là do sợ hãi. Những người từng quý trọng ông sẽ không còn như vậy nữa. Krishna đặt lý do từ chối chiến đấu của Arjuna tương phản với phán xét mà các chiến binh khác sẽ đưa ra về sự từ chối ấy.
+Các chiến binh chiến xa vĩ đại sẽ hiểu việc rút lui của Arjuna là do sợ hãi. Những người từng quý trọng ông sẽ không còn như vậy nữa. Krishna đặt lý do từ chối chiến đấu của Arjuna tương phản với phán xét mà các chiến binh khác sẽ đưa ra về sự từ chối ấy.
 
 ## 2.36
 
@@ -529,11 +529,11 @@ Bậc trí giả buông bỏ các quả sinh ra từ hành động và được 
 
 ### Nghĩa
 
-Khi sự hiểu biết của ngươi đã vượt qua bụi rậm rối bời của ảo tưởng, ngươi sẽ trở nên dửng dưng đối với những gì đã nghe và những gì còn phải nghe.
+Khi sự hiểu biết của ngươi đã vượt qua bụi rậm rối bời của ảo tưởng, ngươi sẽ không còn ham muốn đối với những gì đã nghe và những gì còn phải nghe.
 
 ### Giải thích
 
-Hình ảnh bụi rậm truyền tải sự vướng mắc: các hướng đi nhân lên cho đến khi con người không thấy lối thoát. Vượt qua nó làm thay đổi sức nặng của những lời hứa và quy định cạnh tranh nhau. Trong bối cảnh 2.42–46, những gì đã nghe bao gồm các lời dạy được tiếp cận như phương tiện để đạt kết quả mong muốn. Sự dửng dưng phát triển khi một sự hiểu biết rõ ràng hơn về mục tiêu đã xuất hiện. Câu này chuẩn bị cho sự phân biệt giữa việc bị kéo đi bởi các lời thuật lại và việc đứng vững chắc trong tuệ giác.
+Hình ảnh bụi rậm truyền tải sự vướng mắc: các hướng đi nhân lên cho đến khi con người không thấy lối thoát. Vượt qua nó làm thay đổi sức nặng của những lời hứa và quy định cạnh tranh nhau. Trong bối cảnh 2.42–46, những gì đã nghe bao gồm các lời dạy được tiếp cận như phương tiện để đạt kết quả mong muốn. Sự buông bỏ ham muốn phát triển khi một sự hiểu biết rõ ràng hơn về mục tiêu đã xuất hiện. Câu này chuẩn bị cho sự phân biệt giữa việc bị kéo đi bởi các lời thuật lại và việc đứng vững chắc trong tuệ giác.
 
 ## 2.53
 
@@ -579,7 +579,7 @@ Bậc hiền triết có trí tuệ vững vàng không bị xáo động bởi 
 
 ### Nghĩa
 
-Người không bám víu vào đâu cả, và không hân hoan quá độ hay oán ghét khi gặp hoàn cảnh thuận lợi và bất lợi, là người có trí tuệ được thiết lập vững chắc.
+Người không bám víu vào đâu cả, và không hân hoan hay oán ghét khi gặp hoàn cảnh thuận lợi và bất lợi, là người có trí tuệ được thiết lập vững chắc.
 
 ### Giải thích
 
@@ -599,11 +599,11 @@ Con rùa cung cấp hình ảnh về khả năng thu rút. Các giác quan khôn
 
 ### Nghĩa
 
-Các đối tượng giác quan lùi xa khỏi người nhập thân biết tiết chế, dù vị ngon đối với chúng vẫn còn. Ngay cả vị ngon ấy cũng chấm dứt khi thực tại cao hơn được nhìn thấy.
+Các đối tượng giác quan lùi xa khỏi người nhập thân kiêng tránh chúng, dù sự ham thích chúng vẫn còn. Ngay cả sự ham thích ấy cũng chấm dứt khi thực tại cao hơn được nhìn thấy.
 
 ### Giải thích
 
-Câu thơ phân biệt sự thay đổi trong tiếp xúc bên ngoài với sự thay đổi trong sức hấp dẫn. Sự tiết chế có thể loại bỏ một đối tượng khỏi kinh nghiệm trực tiếp trong khi vẫn để lại sự thưởng thức nội tâm đối với nó còn nguyên vẹn. Từ *rasa*, vị ngon, làm cho lực kéo còn sót lại đó trở nên sống động. Trong lời dạy này, sự thấu hiểu sâu sắc hơn về thực tại cao hơn làm thay đổi những gì đối tượng hứa hẹn mang lại. Điều này giải thích vì sao sự chế ngự và tri thức cùng vận hành trong phần trình bày trước đó về sự hiểu biết vững vàng.
+Câu thơ phân biệt sự thay đổi trong tiếp xúc bên ngoài với sự thay đổi trong sức hấp dẫn. Việc kiêng tránh có thể loại bỏ một đối tượng khỏi kinh nghiệm trực tiếp trong khi vẫn để lại sự thưởng thức nội tâm đối với nó còn nguyên vẹn. Từ *rasa*, nghĩa là “vị”, làm cho lực kéo còn sót lại đó trở nên sống động. Trong lời dạy này, sự thấu hiểu sâu sắc hơn về thực tại cao hơn làm thay đổi những gì đối tượng hứa hẹn mang lại. Điều này giải thích vì sao sự chế ngự và tri thức cùng vận hành trong phần trình bày trước đó về sự hiểu biết vững vàng.
 
 ## 2.60
 
@@ -719,11 +719,11 @@ Như các dòng nước đổ vào đại dương, vốn đang được lấp đ
 
 ### Nghĩa
 
-Người từ bỏ mọi ham muốn, đi lại không thèm khát, và thoát khỏi tính sở hữu cùng sự nhận vơ lấy cái tôi sẽ đạt tới bình an.
+Người từ bỏ mọi ham muốn, đi lại không thèm khát, và thoát khỏi tính chiếm hữu cùng những đòi hỏi lấy cái tôi làm trung tâm sẽ đạt tới bình an.
 
 ### Giải thích
 
-Krishna mô tả người từ bỏ mọi ham muốn và đi lại không thèm muốn, không sở hữu hay ngã chấp. “Không có của tôi” phủ nhận quyền đòi sở hữu; “không có tôi” phủ nhận sự đồng nhất hóa ích kỷ với bản ngã. Người như vậy đạt tới bình an. Những đặc điểm này hoàn tất bức chân dung bắt đầu ở 2.55 với sự mãn nguyện trong tự ngã.
+Krishna mô tả người từ bỏ mọi ham muốn và đi lại không thèm muốn, không có tính chiếm hữu hay ngã chấp. “Không có của tôi” phủ nhận quyền đòi sở hữu; “không có tôi” phủ nhận sự đồng nhất hóa dựa trên chấp ngã. Người như vậy đạt tới bình an. Những đặc điểm này hoàn tất bức chân dung bắt đầu ở 2.55 với sự mãn nguyện trong tự ngã.
 
 ## 2.72
 
@@ -739,6 +739,6 @@ Krishna gọi đây là trạng thái đặt nền tảng trên Brahman. Khi đ�
 
 1. **Bhagavad Gita, Chương 2, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ sưu tập `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các hiệu đính chép văn bản cục bộ được trình đọc này ghi nhận. Các bản dịch hiện đại và chú giải từ nguồn gốc không được nhập vào. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương II.** Tài liệu đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương II.** Tài liệu đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 
 3. **Shankara và Ramanuja bàn về Bhagavad Gita 2.12, các chú giải tiếng Phạn nguyên bản.** Cách đọc khác nhau của hai vị về lối diễn đạt số nhiều của câu thơ được chỉ rõ trong phần giải thích của câu 2.12. Dự án nghiên cứu cũng cung cấp thông tin ngữ pháp, chỉ được tham khảo để kiểm tra các hình thái tiếng Phạn cụ thể. [Các chú giải tiếng Phạn về 2.12](https://www.bhagavadgita.eu/en/?p=702).

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 16: các phẩm tính thần thánh và hủy diệt'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu
   về tính cách, dục vọng, hành vi hủy diệt và sự phân định.
 scriptureChapterFor: bhagavad-gita
 chapter: 16
@@ -15,7 +15,7 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna phân biệt các phẩm chất thần thánh với các phẩm chất asura, nói rằng phẩm chất thần thánh dẫn đến giải thoát còn phẩm chất asura dẫn đến trói buộc. Ngài mô tả niềm tin, dục vọng và hành động của những người mang tính chất asura, sự sa đọa vào địa ngục và những lần tái sinh lặp đi lặp lại trong thai tạng asura. Chương kết thúc bằng việc gọi tên dục vọng, sân hận và tham lam là các cửa địa ngục và đặt thánh điển làm thẩm quyền cho điều nên làm và điều không nên làm.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
 
 ## 16.1
 
@@ -85,7 +85,7 @@ Người mang tính chất asura không hiểu điều gì nên làm và điều
 
 ### Giải thích
 
-Người mang tính chất asura không biết *pravritti* và *nivritti*, tức hành vi nào nên thực hiện và hành vi nào nên tránh. Krishna cũng phủ nhận ở họ sự thanh sạch, hành vi đúng đắn và chân thật. Do đó sự thiếu phân định của họ đi liền với những khiếm khuyết về tuân thủ lễ nghi và phẩm hạnh. Chương kết thúc bằng việc tuyên bố thánh điển là thẩm quyền để quyết định điều nên làm và không nên làm.
+Người mang tính chất asura không biết *pravritti* và *nivritti*, tức hành vi nào nên thực hiện và hành vi nào nên tránh. Krishna cũng phủ nhận ở họ sự thanh sạch, hành vi đúng đắn và chân thật. Do đó sự thiếu phân định của họ đi liền với những khiếm khuyết trong việc tuân thủ và trong phẩm hạnh. Chương kết thúc bằng việc tuyên bố thánh điển là thẩm quyền để quyết định điều nên làm và không nên làm.
 
 ## 16.8
 
@@ -101,11 +101,11 @@ Người mang tính chất asura nói rằng thế gian thiếu chân lý, nền
 
 ### Nghĩa
 
-Bám lấy quan điểm này, với bản ngã đánh mất và hiểu biết nông cạn, họ xuất hiện như những kẻ gây hại với hành động hung bạo, làm việc để hủy diệt thế gian.
+Bám lấy quan điểm này, với tự ngã bị đánh mất và hiểu biết nông cạn, họ xuất hiện như những kẻ gây hại với hành động hung bạo, làm việc để hủy diệt thế gian.
 
 ### Giải thích
 
-Những người nắm giữ quan điểm vừa nêu được gọi là đánh mất bản ngã và thiếu hụt hiểu biết. Krishna nói họ thực hiện những hành động hung bạo và xuất hiện như kẻ thù của thế gian, làm việc để hủy diệt nó. Câu thơ gắn kết trực tiếp quan điểm asura về sự tồn tại với hành động bạo lực, gây hại và sự hủy diệt thế gian.
+Những người nắm giữ quan điểm vừa nêu được gọi là đánh mất tự ngã và thiếu hụt hiểu biết. Krishna nói họ thực hiện những hành động hung bạo và xuất hiện như kẻ thù của thế gian, làm việc để hủy diệt nó. Câu thơ gắn kết trực tiếp quan điểm asura về sự tồn tại với hành động bạo lực, gây hại và sự hủy diệt thế gian.
 
 ## 16.10
 
@@ -191,11 +191,11 @@ Những người asura tự tôn bản thân, giữ thái độ ngoan cố và s
 
 ### Nghĩa
 
-Dựa vào bản ngã, sức mạnh, sự ngạo mạn, dục vọng và sân hận, những kẻ thù hằn này ghét ta trong chính thân xác của họ và trong thân xác của người khác.
+Dựa vào ngã chấp, sức mạnh, sự ngạo mạn, dục vọng và sân hận, những kẻ thù hằn này ghét ta trong chính thân xác của họ và trong thân xác của người khác.
 
 ### Giải thích
 
-Dựa vào bản ngã, sức mạnh, sự ngạo mạn, dục vọng và sân hận, họ ghét Krishna hiện diện trong chính thân xác của họ và trong thân xác của người khác. Do đó sự thù địch của họ chạm tới Đức Chúa ngự trị bên trong. Krishna xác định lòng căm ghét này, cùng với sự thù hằn và tàn ác, là cơ sở cho sự trừng phạt và những lần tái sinh asura lặp đi lặp lại được tuyên bố trong các câu tiếp theo.
+Dựa vào ngã chấp, sức mạnh, sự ngạo mạn, dục vọng và sân hận, họ ghét Krishna hiện diện trong chính thân xác của họ và trong thân xác của người khác. Do đó sự thù địch của họ chạm tới Đức Chúa ngự trị bên trong. Krishna xác định lòng căm ghét này, cùng với sự thù hằn và tàn ác, là cơ sở cho sự trừng phạt và những lần tái sinh asura lặp đi lặp lại được tuyên bố trong các câu tiếp theo.
 
 ## 16.19
 
@@ -211,11 +211,11 @@ Krishna tuyên bố rằng ngài liên tục ném những kẻ đầy hận thù
 
 ### Nghĩa
 
-Đi vào các kiếp sinh asura, mê muội hết kiếp này đến kiếp khác, họ không đạt tới được ta, con trai của Kunti, rồi đi xuống một cảnh giới còn thấp hơn nữa.
+Đi vào các kiếp sinh asura, mê muội hết kiếp này đến kiếp khác, họ không đạt tới được ta, con trai của Kunti, rồi đi xuống một tình trạng còn thấp hơn nữa.
 
 ### Giải thích
 
-Sau khi đi vào các thai tạng asura, họ vẫn mê muội hết kiếp này đến kiếp khác. Họ không đạt tới được Krishna và sa xuống một cảnh giới còn thấp hơn nữa. Câu thơ tiếp nối sự trừng phạt được loan báo ở câu trước: việc tái sinh asura lặp đi lặp lại không chấm dứt sự mê muội của họ mà tiếp theo là sự đọa lạc sâu hơn và việc tiếp tục không đạt tới Đức Chúa.
+Sau khi đi vào các thai tạng asura, họ vẫn mê muội hết kiếp này đến kiếp khác. Họ không đạt tới được Krishna và sa xuống một tình trạng còn thấp hơn nữa. Câu thơ tiếp nối sự trừng phạt được loan báo ở câu trước: việc tái sinh asura lặp đi lặp lại không chấm dứt sự mê muội của họ mà tiếp theo là sự đọa lạc sâu hơn và việc tiếp tục không đạt tới Đức Chúa.
 
 ## 16.21
 
@@ -261,4 +261,4 @@ Thánh điển là thẩm quyền để xác định điều gì nên làm và �
 
 1. **Bhagavad Gita, Chương 16, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa chép văn bản cục bộ được trình đọc này ghi lại. Các bản dịch hiện đại và chú giải trong bộ nguồn ban đầu không được nhập vào. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [giấy phép nguồn](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVI.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVI.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).

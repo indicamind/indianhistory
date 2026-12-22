@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Chương 5: sự từ bỏ trong hành động'
-excerpt: 'Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho toàn bộ 29 câu về sự từ bỏ, cái nhìn bình đẳng và tự do nội tâm.'
+excerpt: 'Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho toàn bộ 29 câu về sự từ bỏ, cái nhìn bình đẳng và tự do nội tâm.'
 scriptureChapterFor: bhagavad-gita
 chapter: 5
 tags:
@@ -13,7 +13,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna hỏi sự từ bỏ hay yoga hành động cái nào tốt hơn. Krishna ca ngợi cả hai nhưng gọi karma-yoga là ưu việt hơn, rồi giải thích sự từ bỏ, trạng thái không phải tác nhân và sự tự do khỏi quả của hành động. Chương này mô tả cái nhìn bình đẳng, việc từ bỏ niềm vui thích trong các khoái lạc giác quan, và sự giải thoát trong Brahman. Chương kết thúc khi Krishna tự nhận mình là Đấng thụ hưởng lễ tế và khổ hạnh, Chúa tể của mọi thế giới và người bạn của muôn loài.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
 
 ## 5.1
 
@@ -89,7 +89,7 @@ Người thực hành yoga thanh tịnh, tự chế và làm chủ các giác qu
 
 ### Nghĩa
 
-Người biết thực tại có kỷ luật nên hiểu rằng: Ta chẳng làm gì cả, ngay cả khi đang nhìn, nghe, chạm, ngửi, ăn, đi, ngủ và thở.
+Người có kỷ luật và biết thực tại nên hiểu rằng: Ta chẳng làm gì cả, ngay cả khi đang nhìn, nghe, chạm, ngửi, ăn, đi, ngủ và thở.
 
 ### Giải thích
 
@@ -149,11 +149,11 @@ Thành phố chín cổng là thân thể: hai mắt, hai tai, hai lỗ mũi, mi
 
 ### Nghĩa
 
-Đấng chủ tể không tạo ra quyền làm tác nhân, không tạo ra các hành động của thế gian, cũng không tạo ra sự kết nối giữa hành động và quả của nó. Thay vào đó, bản tính bị điều kiện hóa của con người vận hành.
+Đấng chủ tể không tạo ra trạng thái làm tác nhân, không tạo ra các hành động của thế gian, cũng không tạo ra sự kết nối giữa hành động và quả của nó. Thay vào đó, bản tính bị điều kiện hóa của con người vận hành.
 
 ### Giải thích
 
-*Prabhu* nghĩa là chúa tể hoặc người làm chủ. Câu thơ phủ nhận rằng đấng chủ tể này tạo ra quyền làm tác nhân, các hành động hay sự kết nối giữa hành động và quả của chúng. *Svabhāva*, bản tính, mới là thứ vận hành. Sự phân biệt này quy việc tạo sinh hành động cho bản tính chứ không cho tự ngã chủ tể.
+*Prabhu* nghĩa là chúa tể hoặc người làm chủ. Câu thơ phủ nhận rằng đấng chủ tể này tạo ra trạng thái làm tác nhân, các hành động hay sự kết nối giữa hành động và quả của chúng. *Svabhāva*, bản tính, mới là thứ vận hành. Sự phân biệt này quy việc tạo sinh hành động cho bản tính chứ không cho tự ngã chủ tể.
 
 ## 5.15
 
@@ -169,11 +169,11 @@ Thành phố chín cổng là thân thể: hai mắt, hai tai, hai lỗ mũi, mi
 
 ### Nghĩa
 
-Nhưng đối với những ai mà vô minh về tự ngã đã bị tri thức hủy diệt, tri thức ấy chiếu sáng đấng tối cao như mặt trời chiếu rọi.
+Nhưng đối với những ai mà vô minh về tự ngã đã bị tri thức hủy diệt, tri thức ấy chiếu sáng thực tại tối cao như mặt trời chiếu rọi.
 
 ### Giải thích
 
-Khi tri thức hủy diệt vô minh liên quan đến tự ngã, nó làm hiển lộ đấng tối cao như ánh nắng chiếu sáng điều từng bị che khuất. Tri thức là tác nhân của sự chiếu sáng này. Sự tương phản là với 5.15, nơi vô minh che phủ tri thức và làm mê lầm chúng sinh.
+Khi tri thức hủy diệt vô minh liên quan đến tự ngã, nó làm hiển lộ thực tại tối cao như ánh nắng chiếu sáng điều từng bị che khuất. Tri thức là tác nhân của sự chiếu sáng này. Sự tương phản là với 5.15, nơi vô minh che phủ tri thức và làm mê lầm chúng sinh.
 
 ## 5.17
 
@@ -183,7 +183,7 @@ Với trí hiểu biết hướng về điều đó, tự ngã an lập trong đ
 
 ### Giải thích
 
-Chữ “điều đó” lặp đi lặp lại gom nhiều chiều kích của một con người lại với nhau: sự phân biện, căn tính, lòng kiên định và định hướng tối hậu. Trạng thái không quay trở lại được hứa hẹn thuộc về lời giải thích của Gita về sự giải thoát khỏi sinh tử lặp lại. Vai trò thanh lọc của tri thức một lần nữa giữ vị trí trung tâm. Câu thơ mô tả cả một đời sống được tổ chức xoay quanh thực tại được chiếu sáng ở 5.16, chuẩn bị cho lời trình bày về cách một người như thế nhìn các chúng sinh khác.
+Chữ “điều đó” lặp đi lặp lại gom nhiều chiều kích của một con người lại với nhau: sự phân định, căn tính, lòng kiên định và định hướng tối hậu. Trạng thái không quay trở lại được hứa hẹn thuộc về lời giải thích của Gita về sự giải thoát khỏi sinh tử lặp lại. Vai trò thanh lọc của tri thức một lần nữa giữ vị trí trung tâm. Câu thơ mô tả cả một đời sống được tổ chức xoay quanh thực tại được chiếu sáng ở 5.16, chuẩn bị cho lời trình bày về cách một người như thế nhìn các chúng sinh khác.
 
 ## 5.18
 
@@ -209,7 +209,7 @@ Những người an lập trong sự bình đẳng vượt qua tái sinh ngay t�
 
 ### Nghĩa
 
-Người biết Brahman và an lập trong Brahman không nên mừng rỡ quá mức khi nhận được điều dễ chịu cũng không nên nao núng khi gặp điều khó chịu, mà giữ sự sáng suốt và vững vàng trong trí hiểu biết.
+Người biết Brahman và an lập trong Brahman không nên mừng rỡ khi nhận được điều dễ chịu cũng không nên nao núng khi gặp điều khó chịu, mà giữ sự sáng suốt và vững vàng trong trí hiểu biết.
 
 ### Giải thích
 
@@ -223,17 +223,17 @@ Không bám víu vào các tiếp xúc bên ngoài, một người tìm thấy h
 
 ### Giải thích
 
-Người tách rời khỏi các tiếp xúc bên ngoài tìm thấy hạnh phúc trong tự ngã. Sự hợp nhất với Brahman qua yoga mang lại hạnh phúc bất diệt. Krishna đối chiếu hạnh phúc bền lâu này với những khoái lạc phụ thuộc vào sự tiếp xúc giữa giác quan và đối tượng.
+Người không bám víu vào các tiếp xúc bên ngoài tìm thấy hạnh phúc trong tự ngã. Sự hợp nhất với Brahman qua yoga mang lại hạnh phúc bất diệt. Krishna đối chiếu hạnh phúc bền lâu này với những khoái lạc phụ thuộc vào sự tiếp xúc giữa giác quan và đối tượng.
 
 ## 5.22
 
 ### Nghĩa
 
-Những hưởng thụ sinh ra từ tiếp xúc là nguồn gốc của khổ đau, vì chúng có khởi đầu và có kết thúc, hỡi con trai bà Kunti. Người có phân biện không vui thích trong chúng.
+Những hưởng thụ sinh ra từ tiếp xúc là nguồn gốc của khổ đau, vì chúng có khởi đầu và có kết thúc, hỡi con trai bà Kunti. Người có phân định không vui thích trong chúng.
 
 ### Giải thích
 
-Krishna gọi những khoái lạc sinh ra từ tiếp xúc là nguồn gốc của khổ đau bởi chúng bắt đầu rồi chấm dứt. Người trí tuệ không vui thích trong chúng. Câu thơ bác bỏ những khoái lạc này với tư cách đối tượng hưởng thụ của người có phân biện và tiếp tục sự đối chiếu với hạnh phúc bất diệt trong Brahman.
+Krishna gọi những khoái lạc sinh ra từ tiếp xúc là nguồn gốc của khổ đau bởi chúng bắt đầu rồi chấm dứt. Người trí tuệ không vui thích trong chúng. Câu thơ bác bỏ những khoái lạc này với tư cách đối tượng hưởng thụ của người có phân định và tiếp tục sự đối chiếu với hạnh phúc bất diệt trong Brahman.
 
 ## 5.23
 
@@ -309,4 +309,4 @@ Chương kết thúc bằng việc xác định đích thân Krishna trong trậ
 
 1. **Bhagavad Gita, Chương 5, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa chép văn bản cục bộ được trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải từ bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương V.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao chép lời dịch của Telang. [Chương V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương V.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao chép lời dịch của Telang. [Chương V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).

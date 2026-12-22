@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 6: rèn luyện tâm trí'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho toàn bộ 47 câu về thiền định, sự vững vàng, cái nhìn bình đẳng và lòng sùng tín.
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho toàn bộ 47 câu về thiền định, sự vững vàng, cái nhìn bình đẳng và lòng sùng tín.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -12,9 +12,9 @@ textSourceHash: bb6d78d2160a225c585d75467a6e51f77ce491d278abf829ccc05fe011ce05d9
 sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 ---
 
-Krishna trình bày về sự xả ly và yoga, việc chế ngự bản thân, sự chuẩn bị cho thiền định, tư thế, chừng mực, và sự tập trung lặp đi lặp lại vào tự ngã. Arjuna hỏi làm sao có thể kiềm chế tâm trí bất an và điều gì xảy ra với người hành trì mà yoga vẫn chưa viên mãn. Krishna trả lời bằng sự thực hành, ly dục và tái sinh vào những gia đình thuận lợi, rồi kết thúc bằng việc gọi hành giả yoga có lòng tin và tận hiến cho ngài là người kết hợp trọn vẹn nhất.
+Krishna trình bày về sự xả ly và yoga, việc chế ngự bản thân, sự chuẩn bị cho thiền định, tư thế, chừng mực, và sự tập trung lặp đi lặp lại vào tự ngã. Arjuna hỏi làm sao có thể kiềm chế tâm trí bất an và điều gì xảy ra với người hành trì mà yoga vẫn chưa viên mãn. Krishna trả lời bằng sự thực hành, ly dục và tái sinh vào những gia đình thuận lợi, rồi kết thúc bằng việc gọi hành giả yoga có lòng tin và tận hiến cho ngài là người gắn kết trọn vẹn nhất.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–4]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–4]
 
 ## 6.1
 
@@ -90,7 +90,7 @@ Các cặp trải nghiệm bao gồm điều kiện thân thể, cảm giác vui
 
 ### Nghĩa
 
-Hành giả yoga mãn nguyện bởi tri thức và sự thấu hiểu đã chứng nghiệm, vững vàng và làm chủ các giác quan, được gọi là người đã kỷ luật, nhìn cục đất, hòn đá và vàng với cái nhìn ngang bằng.
+Hành giả yoga mãn nguyện bởi tri thức và sự thấu hiểu đã chứng nghiệm, vững vàng và làm chủ các giác quan, được gọi là người có kỷ luật, nhìn cục đất, hòn đá và vàng với cái nhìn ngang bằng.
 
 ### Giải thích
 
@@ -150,7 +150,7 @@ Thân, đầu và cổ được giữ thẳng, ngay hàng và bất động. Hà
 
 ### Nghĩa
 
-An tĩnh, không sợ hãi và vững vàng trong lời nguyện sống đời phạm hạnh, chế ngự tâm trí và hướng ý nghĩ về ta, hành giả yoga nên ngồi với ta làm mục tiêu cao nhất.
+An tĩnh, không sợ hãi và vững vàng trong lời nguyện tuân giữ kỷ luật kiêng quan hệ tình dục, chế ngự tâm trí và hướng ý nghĩ về ta, hành giả yoga nên ngồi với ta làm mục tiêu cao nhất.
 
 ### Giải thích
 
@@ -174,7 +174,7 @@ Yoga không dành cho người ăn quá độ, cũng không dành cho người h
 
 ### Giải thích
 
-Krishna xem xét nhịp điệu của đời sống mang thân xác song hành với thiền định theo nghi thức. Các thái cực trong ăn uống và ngủ nghỉ có thể chống lại sự vững vàng mà việc thực hành đòi hỏi. Cấu trúc đối xứng của câu thơ đặt sự cân bằng vào trung tâm của cuộc bàn luận. Điều này tiếp nối sự nhấn mạnh của chương rằng trầm tư phụ thuộc vào cả một lối sống, chuẩn bị cho phần trình bày tích cực về các thói quen chừng mực ở câu kế tiếp.
+Krishna xem xét nhịp điệu của đời sống mang thân xác song hành với việc thực hành thiền định bài bản. Các thái cực trong ăn uống và ngủ nghỉ có thể chống lại sự vững vàng mà việc thực hành đòi hỏi. Cấu trúc đối xứng của câu thơ đặt sự cân bằng vào trung tâm của cuộc bàn luận. Điều này tiếp nối sự nhấn mạnh của chương rằng trầm tư phụ thuộc vào cả một lối sống, chuẩn bị cho phần trình bày tích cực về các thói quen chừng mực ở câu kế tiếp.
 
 ## 6.17
 
@@ -194,7 +194,7 @@ Khi tâm trí được chế ngự hoàn toàn chỉ an nghỉ nơi tự ngã, t
 
 ### Giải thích
 
-Tâm trí được kiềm chế hoàn toàn và chỉ an trú nơi tự ngã. Người ấy không còn khao khát bất kỳ đối tượng ham muốn nào. Krishna xác định đây là trạng thái kết hợp trong yoga, tiếp theo sự chuẩn bị và hạnh kiểm điều độ đã quy định trước đó.
+Tâm trí được kiềm chế hoàn toàn và chỉ an trú nơi tự ngã. Người ấy không còn khao khát bất kỳ đối tượng ham muốn nào. Krishna xác định đây là trạng thái gắn kết trong yoga, tiếp theo sự chuẩn bị và hạnh kiểm điều độ đã quy định trước đó.
 
 ## 6.19
 
@@ -280,7 +280,7 @@ Bất cứ khi nào tâm trí bất an lang thang, nó phải được kiềm ch
 
 ### Nghĩa
 
-Niềm hạnh phúc cao nhất đến với hành giả yoga này, người có tâm trí an bình, có dục vọng đã lắng dịu, không còn vết nhơ và an trú trong Brahman.
+Niềm hạnh phúc cao nhất đến với hành giả yoga này, người có tâm trí an bình, có đam mê đã lắng dịu, không còn vết nhơ và an trú trong Brahman.
 
 ### Giải thích
 
@@ -300,7 +300,7 @@ Hành giả yoga đã được thanh lọc tiếp tục sự thực hành này d
 
 ### Nghĩa
 
-Tự ngã kết hợp với yoga, nhìn khắp mọi nơi với cái nhìn bình đẳng, thấy tự ngã hiện diện trong mọi chúng sinh và mọi chúng sinh hiện diện trong tự ngã.
+Tự ngã gắn kết với yoga, nhìn khắp mọi nơi với cái nhìn bình đẳng, thấy tự ngã hiện diện trong mọi chúng sinh và mọi chúng sinh hiện diện trong tự ngã.
 
 ### Giải thích
 
@@ -354,7 +354,7 @@ Vì tâm trí rất bất an, hỡi Krishna, dữ dội, mạnh mẽ và bướn
 
 ### Giải thích
 
-Những mô tả chồng chất tạo sức nặng cho nỗi khó khăn của Arjuna. Tâm trí đổi hướng, làm rối loạn ý định, phô trương sức mạnh và cố chấp trong thói quen của nó. Hình ảnh ngọn gió truyền tải một thứ dường như thoát khỏi người đang cố gắng kìm giữ nó. Đây là một phản biện thực tế đối với khả năng trầm tư bền bỉ, và lời đáp của Krishna bắt đầu bằng việc chấp nhận thực tế của khó khăn đó.
+Những mô tả chồng chất tạo sức nặng cho nỗi khó khăn của Arjuna. Tâm trí đổi hướng, làm rối loạn ý định, tác động mạnh mẽ và cố chấp trong thói quen của nó. Hình ảnh ngọn gió truyền tải một thứ dường như thoát khỏi người đang cố gắng kìm giữ nó. Đây là một phản biện thực tế đối với khả năng trầm tư bền bỉ, và lời đáp của Krishna bắt đầu bằng việc chấp nhận thực tế của khó khăn đó.
 
 ## 6.35
 
@@ -410,11 +410,11 @@ Arjuna thỉnh cầu Krishna xua tan hoàn toàn mối nghi ngờ và nói khôn
 
 ### Nghĩa
 
-Đấng Chí Tôn nói: Hỡi Partha, không có sự hủy diệt nào cho người ấy dù ở đời này hay đời sau. Không ai làm điều thiện mà đi về một cõi xấu, hỡi người thân yêu.
+Đấng Chí Tôn nói: Hỡi Partha, không có sự hủy diệt nào cho người ấy dù ở đời này hay đời sau. Không ai làm điều thiện mà đi về một số phận xấu, hỡi người thân yêu.
 
 ### Giải thích
 
-Krishna phủ nhận rằng người hành trì chưa thành công bị hủy diệt ở thế giới này hay đời sau. Không ai làm điều thiện lại đi tới một cõi xấu. Lời bảo đảm này giải đáp nỗi sợ của Arjuna về việc mất cả quả báo của hành động lẫn mục tiêu của yoga.
+Krishna phủ nhận rằng người hành trì chưa thành công bị hủy diệt ở thế giới này hay đời sau. Không ai làm điều thiện lại đi tới một số phận xấu. Lời bảo đảm này giải đáp nỗi sợ của Arjuna về việc mất cả quả báo của hành động lẫn mục tiêu của yoga.
 
 ## 6.41
 
@@ -480,7 +480,7 @@ Krishna ca ngợi yoga qua việc so sánh với một số kỷ luật được
 
 ### Nghĩa
 
-Và trong số tất cả các hành giả yoga, người thờ phụng ta với lòng tin, với tự ngã bên trong đắm mình nơi ta, được ta coi là người kết hợp sâu sắc nhất trong yoga.
+Và trong số tất cả các hành giả yoga, người thờ phụng ta với lòng tin, với tự ngã bên trong đắm mình nơi ta, được ta coi là người gắn kết sâu sắc nhất trong yoga.
 
 ### Giải thích
 
@@ -488,9 +488,9 @@ Chương kết thúc bằng việc trao cho mô tả cao nhất của nó một 
 
 ## Nguồn
 
-1. **Bhagavad Gita, Chương 6, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, kèm theo các chỉnh sửa phiên âm cục bộ được trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải trong bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [giấy phép nguồn](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Chương 6, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, kèm theo các hiệu đính bản chép cục bộ được trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải trong bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [giấy phép nguồn](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương VI.** Tài liệu đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là sáng tác mới dựa trên nguyên văn tiếng Phạn hiển thị, không phải sự tái tạo bản dịch của Telang. [Chương VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương VI.** Tài liệu đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của sáng tác mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, không phải sự tái tạo bản dịch của Telang. [Chương VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
 3. **Shankara và Ramanuja, chú giải tiếng Phạn về Bhagavad Gita 6.29.** Phép đối chiếu liên quan đến cách đọc bất nhị về tự ngã và Brahman, và cách đọc tập trung vào sự tương đồng bản chất của các tự ngã vượt ngoài những khác biệt mang thân xác. [Các chú giải truyền thống về 6.29](https://www.bhagavadgita.eu/en/?p=3487).
 

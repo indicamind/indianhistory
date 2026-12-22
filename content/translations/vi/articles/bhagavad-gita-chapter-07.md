@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 7: nhận biết cội nguồn của thế giới'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh
   cho toàn bộ 30 câu về tri thức, bản tính và lòng sùng kính.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
@@ -15,7 +15,7 @@ sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 
 Krishna giải thích bản tính thấp và bản tính cao của mình, đồng thời xác định bản thân là cội nguồn và điểm tựa của thế giới. Ngài mô tả các guna và maya che lấp sự hiểu biết về Ngài như thế nào, phân biệt giữa những người khước từ và những người tìm kiếm Ngài, và bàn về việc thờ cúng các vị thần khác. Chương kết thúc với việc nhận biết Brahman, hành động và Krishna vào thời điểm lâm chung.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
 
 ## 7.1
 
@@ -41,11 +41,11 @@ Jñāna và vijñāna kết hợp tri thức với sự thấu hiểu đã đư�
 
 ### Nghĩa
 
-Trong hàng nghìn người, có lẽ chỉ một người nỗ lực hướng tới sự hoàn thiện; ngay cả trong số những người nỗ lực và đạt được, có lẽ chỉ một người biết ta trong chân lý.
+Trong hàng nghìn người, có lẽ chỉ một người nỗ lực hướng tới sự hoàn thiện; ngay cả trong số những người nỗ lực và đạt được, có lẽ chỉ một người thực sự biết ta.
 
 ### Giải thích
 
-Krishna mô tả một chuỗi những thành tựu ngày càng hiếm hoi. Rất ít người nỗ lực hướng tới sự hoàn thiện, và ngay cả trong số những người nỗ lực và đạt được, rất ít người biết Ngài trong chân lý. Thành tựu tâm linh và tri thức chân thật về Krishna được phân biệt với nhau. Phần trình bày về bản tính và uy quyền tối thượng thiêng liêng tiếp theo đây chính là tri thức mà Ngài đang trao cho Arjuna.
+Krishna mô tả một chuỗi những thành tựu ngày càng hiếm hoi. Rất ít người nỗ lực hướng tới sự hoàn thiện, và ngay cả trong số những người nỗ lực và đạt được, rất ít người thực sự biết Ngài. Thành tựu tâm linh và tri thức chân thật về Krishna được phân biệt với nhau. Phần trình bày về bản tính và uy quyền tối thượng thiêng liêng tiếp theo đây chính là tri thức mà Ngài đang trao cho Arjuna.
 
 ## 7.4
 
@@ -95,7 +95,7 @@ Ta là vị trong nước, hỡi con trai Kunti, là ánh sáng rực rỡ trong
 
 ### Giải thích
 
-Krishna đồng nhất mình với những phẩm chất hiện diện khắp thế giới: vị của nước, ánh sáng của mặt trời và mặt trăng, âm Om linh thiêng, âm thanh trong không gian và pauruṣa, tức sức mạnh con người hay nam tính. Các ví dụ đặt phẩm chất nguyên tố, ánh sáng thiên thể, lời tụng Veda và năng lực con người dưới cùng một lời tuyên bố. Ngài đang mô tả sự hiện diện của mình được tìm thấy như thế nào ngay trong thế giới mà Ngài vừa khẳng định mình là khởi nguyên và điểm tựa.
+Krishna đồng nhất mình với những phẩm chất hiện diện khắp thế giới: vị của nước, ánh sáng của mặt trời và mặt trăng, âm Om linh thiêng, âm thanh trong không gian và pauruṣa, tức sức mạnh của con người hay sức mạnh nam nhi. Các ví dụ đặt phẩm chất nguyên tố, ánh sáng thiên thể, lời tụng Veda và năng lực con người dưới cùng một lời tuyên bố. Ngài đang mô tả sự hiện diện của mình được tìm thấy như thế nào ngay trong thế giới mà Ngài vừa khẳng định mình là khởi nguyên và điểm tựa.
 
 ## 7.9
 
@@ -145,7 +145,7 @@ Bị mê hoặc bởi ba trạng thái tạo nên từ các guṇa này, toàn b
 
 ### Giải thích
 
-Sattva, rajas và tamas tạo ra những trạng thái mê hoặc toàn bộ thế giới. Các hữu thể không nhận ra Krishna vì bị ba phẩm chất ấy làm cho mê muội. Ngài mô tả mình là đấng vượt lên trên chúng và bất hoại. Sự tương phản nằm giữa những trạng thái biến đổi của bản tính Ngài và Chúa tể nơi chúng phát sinh, đấng mà thế giới không hề biết tới.
+Sattva, rajas và tamas tạo ra những trạng thái mê hoặc toàn bộ thế giới. Các hữu thể không nhận ra Krishna vì bị ba phẩm chất ấy làm cho mê muội. Ngài mô tả mình là đấng vượt lên trên chúng và bất hoại. Sự tương phản nằm giữa những trạng thái biến đổi của bản tính Ngài và Chúa tể mà từ Ngài chúng phát sinh, đấng mà thế giới không hề biết tới.
 
 ## 7.14
 
@@ -205,7 +205,7 @@ Sau nhiều kiếp sống, người có tri thức nương tựa nơi ta, nhận
 
 ### Giải thích
 
-Nhiều kiếp sống diễn ra trước tri thức được mô tả ở đây. Vào cuối những kiếp sống ấy, người hiểu biết nương tựa nơi Krishna với sự thấu hiểu rằng Vasudeva là mọi thứ. Vasudeva là tên của Krishna, và lời tuyên bố gom toàn bộ thế giới vào dưới sự đồng nhất đó. Krishna gọi một đại hồn như vậy là vô cùng hiếm có, quay trở lại với sự hiếm hoi của việc biết Ngài trong chân lý đã nêu ở đầu chương.
+Nhiều kiếp sống diễn ra trước tri thức được mô tả ở đây. Vào cuối những kiếp sống ấy, người hiểu biết nương tựa nơi Krishna với sự thấu hiểu rằng Vasudeva là mọi thứ. Vasudeva là tên của Krishna, và lời tuyên bố gom toàn bộ thế giới vào dưới sự đồng nhất đó. Krishna gọi một đại hồn như vậy là vô cùng hiếm có, quay trở lại với sự hiếm hoi của việc thực sự biết Ngài đã nêu ở đầu chương.
 
 ## 7.20
 
@@ -311,14 +311,14 @@ Khát vọng giải thoát lúc này đưa một số thuật ngữ chuyên môn
 
 ### Nghĩa
 
-Những người biết ta cùng với các cõi của hữu thể, các quyền năng thiêng liêng và lễ tế sẽ biết ta, với tâm trí hợp nhất, ngay cả vào thời điểm ra đi.
+Những người biết ta cùng với các lĩnh vực về hữu thể, về quyền năng thiêng liêng và về lễ tế sẽ biết ta, với tâm trí hợp nhất, ngay cả vào thời điểm ra đi.
 
 ### Giải thích
 
-Tri thức về Krishna bao gồm adhibhūta, adhidaiva và adhiyajña: các cõi của hữu thể, các quyền năng thiêng liêng và lễ tế. Những người có tâm trí hợp nhất trong tri thức này sẽ biết Ngài ngay cả lúc lâm chung. Những thuật ngữ này, cùng với Brahman, adhyātma và karma ở câu trước, dẫn đến các câu hỏi của Arjuna ở phần mở đầu Chương 8, nơi Krishna định nghĩa chúng.
+Tri thức về Krishna bao gồm adhibhūta, adhidaiva và adhiyajña: các lĩnh vực về hữu thể, về quyền năng thiêng liêng và về lễ tế. Những người có tâm trí hợp nhất trong tri thức này sẽ biết Ngài ngay cả lúc lâm chung. Những thuật ngữ này, cùng với Brahman, adhyātma và karma ở câu trước, dẫn đến các câu hỏi của Arjuna ở phần mở đầu Chương 8, nơi Krishna định nghĩa chúng.
 
 ## Nguồn
 
 1. **Bhagavad Gita, Chương 7, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, được cố định ở bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa bản chép cục bộ được trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải từ bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [giấy phép nguồn](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương VII.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương VII.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang. [Chương VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

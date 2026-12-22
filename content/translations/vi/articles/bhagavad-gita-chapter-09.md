@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 9: lời dạy ở trọng tâm của lòng sùng kính'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích mới cho toàn bộ 34 câu về sự hiện diện thiêng liêng,
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích mới bằng tiếng Anh cho toàn bộ 34 câu về sự hiện diện thiêng liêng,
   lễ vật dâng hiến, nơi nương tựa và tầm vóc của lòng sùng kính.
 scriptureChapterFor: bhagavad-gita
 chapter: 9
@@ -15,7 +15,7 @@ sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 
 Krishna gọi lời dạy này là tri thức bậc vương giả và bí mật bậc vương giả. Ngài mô tả mối quan hệ của mình với thế giới, sự sáng tạo, lễ tế và chư thần, đồng thời phân biệt các đích đến đạt được qua những hình thức thờ phượng khác nhau. Ngài hứa ban sự chứng đạt cho những ai nương tựa nơi Ngài và truyền cho Arjuna hướng tâm trí, lòng sùng kính, sự thờ phượng và lòng tôn kính về phía Ngài.
 
-Mỗi mục **Nghĩa** trình bày nguyên văn tiếng Phạn bằng tiếng Việt. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 9.1
 
@@ -31,7 +31,7 @@ Krishna gọi Arjuna là *anasūyu*, người không bới móc oán giận. V�
 
 ### Nghĩa
 
-Đây là tri thức bậc vương giả, bí mật bậc vương giả, đấng thanh lọc tối cao: có thể chứng ngộ trực tiếp, phù hợp với dharma, rất dễ thực hành và bất hoại.
+Đây là tri thức bậc vương giả, bí mật bậc vương giả, phương tiện thanh lọc tối cao: có thể chứng ngộ trực tiếp, phù hợp với dharma, rất dễ thực hành và bất hoại.
 
 ### Giải thích
 
@@ -61,11 +61,11 @@ Krishna thấm nhuần toàn bộ thế giới qua hình tướng chưa hiển l
 
 ### Nghĩa
 
-Ấy thế nhưng các sinh linh không an trú trong ta. Hãy nhìn yoga tối thượng của ta: bản ngã của ta nâng đỡ các sinh linh và đưa chúng vào hiện hữu, trong khi không an vị trong chúng.
+Ấy thế nhưng các sinh linh không an trú trong ta. Hãy nhìn yoga mang quyền uy chúa tể của ta: tự ngã của ta nâng đỡ các sinh linh và đưa chúng vào hiện hữu, trong khi không an vị trong chúng.
 
 ### Giải thích
 
-Krishna nay nói rằng các sinh linh không an trú trong Ngài, tiếp theo lời tuyên bố ở 9.4 rằng chúng có an trú. Ngài gọi Arjuna chiêm ngưỡng yoga tối thượng của Ngài. Bản ngã của Ngài nâng đỡ các sinh linh và tạo sinh ra chúng trong khi vẫn không an vị trong chúng. Cặp tuyên bố đi đôi này mô tả quyền năng của Ngài vừa nâng đỡ thế giới, vừa giữ mình tự do khỏi mối quan hệ cư ngụ được nói về các sinh linh của thế giới.
+Krishna nay nói rằng các sinh linh không an trú trong Ngài, tiếp theo lời tuyên bố ở 9.4 rằng chúng có an trú. Ngài gọi Arjuna chiêm ngưỡng yoga mang quyền uy chúa tể của Ngài. Tự ngã của Ngài nâng đỡ các sinh linh và tạo sinh ra chúng trong khi vẫn không an vị trong chúng. Cặp tuyên bố đi đôi này mô tả quyền năng của Ngài vừa nâng đỡ thế giới, vừa giữ mình tự do khỏi mối quan hệ cư ngụ được nói về các sinh linh của thế giới.
 
 ## 9.6
 
@@ -75,7 +75,7 @@ Như ngọn gió lớn, chuyển động khắp mọi nơi, luôn an nghỉ tron
 
 ### Giải thích
 
-Ngọn gió lớn chuyển động khắp mọi nơi trong khi vẫn ở trong không gian. Krishna bảo Arjuna hiểu sự tồn tại của mọi sinh linh trong Ngài qua phép so sánh này. Nhiều chuyển động và biến đổi của chúng diễn ra bên trong đấng duy nhất nâng đỡ chúng. Hình ảnh này tiếp nối lời tuyên bố của Ngài rằng Ngài đưa các sinh linh vào hiện hữu và nâng đỡ chúng mà không an vị trong chúng.
+Ngọn gió lớn chuyển động khắp mọi nơi trong khi vẫn ở trong không gian. Krishna bảo Arjuna hiểu sự tồn tại của mọi sinh linh trong Ngài qua phép so sánh này. Nhiều chuyển động và biến đổi của chúng diễn ra bên trong đấng nâng đỡ chúng. Hình ảnh này tiếp nối lời tuyên bố của Ngài rằng Ngài đưa các sinh linh vào hiện hữu và nâng đỡ chúng mà không an vị trong chúng.
 
 ## 9.7
 
@@ -115,7 +115,7 @@ Dưới sự giám sát của ta, tự nhiên sinh ra cái chuyển động và 
 
 ### Giải thích
 
-Lời giải thích trao cho *prakṛti* một vai trò sinh sản trong khi đặt sự vận hành của nó dưới sự giám sát của Krishna. Các sinh linh chuyển động và bất động cùng nhau diễn tả bề rộng của thế giới đã hiển lộ. Động từ chỉ sự xoay chuyển truyền đạt một tiến trình tiếp diễn hơn là một hành động đơn lẻ đã hoàn tất. Bức tranh thần học do đó kết nối sự biến thành tự nhiên với chủ quyền thiêng liêng trong khi vẫn giữ sự phân biệt giữa các tiến trình của thế giới và đấng mà dưới sự giám sát của Ngài chúng mở ra.
+Lời giải thích trao cho *prakṛti* một vai trò sinh thành trong khi đặt sự vận hành của nó dưới sự giám sát của Krishna. Các sinh linh chuyển động và bất động cùng nhau diễn tả bề rộng của thế giới đã hiển lộ. Động từ chỉ sự xoay chuyển truyền đạt một tiến trình tiếp diễn hơn là một hành động đơn lẻ đã hoàn tất. Bức tranh thần học do đó kết nối sự biến thành tự nhiên với chủ quyền thiêng liêng trong khi vẫn giữ sự phân biệt giữa các tiến trình của thế giới và đấng mà dưới sự giám sát của Ngài chúng mở ra.
 
 ## 9.11
 
@@ -141,11 +141,11 @@ Hy vọng, hành động và tri thức của những kẻ khinh thường Krish
 
 ### Nghĩa
 
-Nhưng những linh hồn vĩ đại, hỡi Partha, nương tựa vào bản tính thiêng liêng và biết ta là nguồn cội bất hoại của các sinh linh, thờ phượng ta với tâm trí không phân tán.
+Nhưng những linh hồn vĩ đại, hỡi Partha, nương tựa vào bản tính thiêng liêng và biết ta là nguồn cội bất hoại của các sinh linh, thờ phượng ta với tâm trí chuyên nhất.
 
 ### Giải thích
 
-Những linh hồn vĩ đại nương tựa vào bản tính thiêng liêng và biết Krishna là nguồn cội bất hoại của các sinh linh. Tâm trí họ không phân tán khi thờ phượng Ngài. Họ được đối lập với những kẻ mê muội ở câu trước, những người có hy vọng, hành động và tri thức đều vô quả. Tri thức về bản tính bất hoại của Chúa đi cùng với lòng sùng kính mà nhờ đó những linh hồn vĩ đại này thờ phượng Ngài.
+Những linh hồn vĩ đại nương tựa vào bản tính thiêng liêng và biết Krishna là nguồn cội bất hoại của các sinh linh. Tâm trí họ chuyên nhất khi thờ phượng Ngài. Họ được đối lập với những kẻ mê muội ở câu trước, những người có hy vọng, hành động và tri thức đều vô quả. Tri thức về bản tính bất hoại của Chúa đi cùng với lòng sùng kính mà nhờ đó những linh hồn vĩ đại này thờ phượng Ngài.
 
 ## 9.14
 
@@ -181,11 +181,11 @@ Hành vi tế lễ được mở ra thành các thành phần cấu thành của
 
 ### Nghĩa
 
-Ta là cha, mẹ, đấng nâng đỡ và ông nội của thế giới này; ta là điều cần phải biết, đấng thanh lọc, âm Om, và các bộ kinh Rig, Sama và Yajur Veda.
+Ta là cha, mẹ, đấng nâng đỡ và ông của thế giới này; ta là điều cần phải biết, đấng thanh lọc, âm Om, và các bộ kinh Rig, Sama và Yajur Veda.
 
 ### Giải thích
 
-Krishna đồng nhất bản thân với cha, mẹ, đấng nâng đỡ và ông nội của thế giới, nêu lên cả nguồn cội trực tiếp lẫn nguồn cội tổ tiên của sự sống. Ngài cũng là đối tượng của tri thức, đấng thanh lọc và âm Om thiêng liêng. Các bộ kinh Rig, Sama và Yajur Veda cũng được bao gồm trong cùng lời tuyên bố. Nguồn cội, sự nâng đỡ, sự thanh lọc và mặc khải Vệ-đà đều được đồng nhất với Ngài.
+Krishna đồng nhất bản thân với cha, mẹ, đấng nâng đỡ và ông của thế giới, nêu lên cả nguồn cội trực tiếp lẫn nguồn cội tổ tiên của sự sống. Ngài cũng là đối tượng của tri thức, đấng thanh lọc và âm Om thiêng liêng. Các bộ kinh Rig, Sama và Yajur Veda cũng được bao gồm trong cùng lời tuyên bố. Nguồn cội, sự nâng đỡ, sự thanh lọc và mặc khải Vệ-đà đều được đồng nhất với Ngài.
 
 ## 9.18
 
@@ -271,11 +271,11 @@ Sự thờ phượng quyết định đích đến. Những ai tận hiến cho 
 
 ### Nghĩa
 
-Bất cứ ai dâng lên ta một chiếc lá, một bông hoa, một trái cây hay nước với lòng sùng kính: ta đón nhận lễ vật đầy sùng kính ấy từ người có bản ngã được rèn luyện và chân thành.
+Bất cứ ai dâng lên ta một chiếc lá, một bông hoa, một trái cây hay nước với lòng sùng kính: ta đón nhận lễ vật đầy sùng kính ấy từ người có tự ngã được rèn luyện và chân thành.
 
 ### Giải thích
 
-Krishna đón nhận một chiếc lá, bông hoa, trái cây hay nước khi nó được dâng lên với lòng sùng kính bởi một người được rèn luyện và chân thành. *Bhakti* xuất hiện trong phần mô tả cả hành động lẫn người dâng. *Aśnāmi* theo nghĩa đen có nghĩa là “ta ăn” hoặc “ta thưởng thức”, mô tả việc Ngài tiếp nhận lễ vật. Những vật phẩm được nêu tên thật giản dị, trong khi lòng sùng kính và trạng thái của người dâng làm nên phẩm chất cho sự dâng hiến của chúng.
+Krishna đón nhận một chiếc lá, bông hoa, trái cây hay nước khi nó được dâng lên với lòng sùng kính bởi một người được rèn luyện và chân thành. *Bhakti* xuất hiện trong phần mô tả cả hành động lẫn người dâng. *Aśnāmi* theo nghĩa đen có nghĩa là “ta ăn” hoặc “ta thưởng thức”, mô tả việc Ngài tiếp nhận lễ vật. Những vật phẩm được nêu tên thật giản dị, trong khi lòng sùng kính và trạng thái của người dâng là những điều kiện cho việc dâng hiến chúng.
 
 ## 9.27
 
@@ -291,7 +291,7 @@ Mọi hành động phải được biến thành một lễ vật dâng lên Kr
 
 ### Nghĩa
 
-Theo cách này, ngươi sẽ được giải thoát khỏi những trói buộc của hành động mang lại quả thuận và quả nghịch. Hợp nhất bản ngã với yoga của sự từ bỏ, được giải thoát, ngươi sẽ đến với ta.
+Theo cách này, ngươi sẽ được giải thoát khỏi những trói buộc của hành động mang lại quả thuận và quả nghịch. Hợp nhất tự ngã với yoga của sự từ bỏ, được giải thoát, ngươi sẽ đến với ta.
 
 ### Giải thích
 
@@ -311,11 +311,11 @@ Krishna tuyên bố mình bình đẳng đối với mọi sinh linh, không có
 
 ### Nghĩa
 
-Ngay cả nếu một người có hạnh kiểm rất xấu thờ phượng ta với lòng sùng kính không phân tán, người đó cũng nên được coi là người tốt, bởi vì quyết tâm đã được hướng đúng đắn.
+Ngay cả nếu một người có hạnh kiểm rất xấu thờ phượng ta với lòng sùng kính chuyên nhất, người đó cũng nên được coi là người tốt, bởi vì quyết tâm đã được hướng đúng đắn.
 
 ### Giải thích
 
-Ngay cả một người có hạnh kiểm rất xấu cũng phải được coi là người tốt nếu người đó thờ phượng Krishna với lòng sùng kính không phân tán. Lý do được nêu là quyết tâm đã được hướng đúng đắn. Krishna đặt trọng lượng mang tính quyết định này lên sự thờ phượng chuyên nhất dành cho chính Ngài. Câu tiếp theo bổ sung rằng một người sùng kính như vậy sớm trở nên ngay chính và đạt tới sự bình an bền lâu.
+Ngay cả một người có hạnh kiểm rất xấu cũng phải được coi là người tốt nếu người đó thờ phượng Krishna với lòng sùng kính chuyên nhất. Lý do được nêu là quyết tâm đã được hướng đúng đắn. Krishna đặt trọng lượng mang tính quyết định này lên sự thờ phượng chuyên nhất dành cho chính Ngài. Câu tiếp theo bổ sung rằng một người sùng kính như vậy sớm trở nên ngay chính và đạt tới sự bình an bền lâu.
 
 ## 9.31
 
@@ -355,12 +355,12 @@ Hãy đặt tâm trí vào ta, trở thành người sùng kính ta, dâng lễ 
 
 ### Giải thích
 
-Krishna truyền cho Arjuna hướng tâm trí về Ngài, trở thành người sùng kính Ngài, dâng lễ tế cho Ngài và cúi lạy Ngài. Khi bản ngã được gắn kết với Krishna như vậy và lấy Krishna làm mục tiêu cao nhất, Arjuna sẽ đến với Ngài. Tâm trí, sự thờ phượng và sự cung kính thân thể có cùng một đối tượng. Lời hứa khép lại chương này và sẽ được lặp lại ở 18.65.
+Krishna truyền cho Arjuna hướng tâm trí về Ngài, trở thành người sùng kính Ngài, dâng lễ tế cho Ngài và cúi lạy Ngài. Khi tự ngã được gắn kết với Krishna như vậy và lấy Krishna làm mục tiêu cao nhất, Arjuna sẽ đến với Ngài. Tâm trí, sự thờ phượng và sự cung kính thân thể có cùng một đối tượng. Lời hứa khép lại chương này và sẽ được lặp lại ở 18.65.
 
 ## Nguồn
 
 1. **Bhagavad Gita, Chương 9, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, được cố định tại bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa lỗi chép văn bản cục bộ do trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải từ nguồn gốc. [Nguồn tiếng Phạn cố định](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương IX.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên văn bản tiếng Phạn hiển thị, chứ không phải sự tái tạo bản dịch của Telang. [Chương IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương IX.** Bản đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên văn bản tiếng Phạn hiển thị, chứ không phải sự tái tạo bản dịch của Telang. [Chương IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara và Shridhara, các chú giải tiếng Phạn về Bhagavad Gita 9.32.** Giải thích của hai vị về *pāpa-yoni* và các nhóm xã hội được nêu tên được đối chiếu trong ghi chú về câu thơ đó. Các chú giải tiếng Phạn cổ điển được tham khảo trực tiếp; phần giải thích ở đây được biên soạn mới. [Các chú giải gốc](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara và Shridhara, các chú giải tiếng Phạn về Bhagavad Gita 9.32.** Giải thích của hai vị về *pāpa-yoni* và các nhóm xã hội được nêu tên được đối chiếu trong ghi chú về câu thơ đó. Các chú giải tiếng Phạn cổ điển được tham khảo trực tiếp; phần giải thích ở đây là bản dịch tiếng Việt của phần được biên soạn mới bằng tiếng Anh. [Các chú giải gốc](https://www.bhagavadgita.eu/en/?p=4005).

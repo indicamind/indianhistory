@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 18: từ bỏ, ân sủng và quyết định của Arjuna'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích chi tiết theo bối cảnh được biên soạn mới cho
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích chi tiết theo bối cảnh được biên soạn mới bằng tiếng Anh cho
   toàn bộ 78 câu trong chương kết của Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 18
@@ -15,7 +15,7 @@ sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 
 Krishna phân biệt sự xuất ly với sự từ bỏ, giải thích các nguyên nhân của hành động, và phân loại tri thức, hành động cùng tác nhân theo các phẩm chất tự nhiên (guna). Ngài trình bày bổn phận của bốn varna và sự chứng đạt Brahman, rồi truyền dạy lòng sùng kính và sự nương tựa nơi ngài. Arjuna tuyên bố sẽ vâng lời. Sanjaya kết thúc bằng lời khẳng định vận may và chiến thắng ở nơi có Krishna và Arjuna mang cung.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 18.1
 
@@ -185,7 +185,7 @@ Người có tâm thế thoát khỏi sự tự nhận của bản ngã và có 
 
 ### Giải thích
 
-Krishna nói rằng người không có sự tự nhận của bản ngã và có sự hiểu biết không vẩn đục thì không giết cũng không bị trói buộc, ngay cả khi đang giết những người này. Shankara giải thích điều này qua tính phi tác nhân tối hậu của tự ngã; Ramanuja giải thích tác nhân cá nhân là phụ thuộc vào Đức Chúa ngự bên trong. Lời khẳng định liên quan đến cả việc giết chóc lẫn sự vắng mặt của trói buộc nghiệp báo. [3]
+Krishna nói rằng người không có sự tự nhận của bản ngã và có sự hiểu biết không vẩn đục thì không giết cũng không bị trói buộc, ngay cả khi đang giết những người này. Shankara giải thích điều này qua tính phi tác nhân tối hậu của tự ngã; Ramanuja giải thích tính tác nhân của cá nhân là phụ thuộc vào Đức Chúa ngự bên trong. Lời khẳng định liên quan đến cả việc giết chóc lẫn sự vắng mặt của trói buộc nghiệp báo. [3]
 
 ## 18.18
 
@@ -215,7 +215,7 @@ Hãy biết là thuộc sattva thứ tri thức mà nhờ đó người ta thấ
 
 ### Giải thích
 
-Tri thức thuộc sattva thấy một thực tại bất diệt trong mọi chúng sinh, không phân chia giữa những phân tách của chúng. Shankara đọc điều này như một Tự Ngã duy nhất bất phân; Ramanuja đọc nó như bản tính bất diệt chung của các tự ngã cá nhân. Cả hai cách giải thích đều đề cập đến cái nhìn về sự hợp nhất của câu thơ, trong khi khác nhau về bản sắc của các tự ngã. [3]
+Tri thức thuộc sattva thấy một thực tại bất diệt trong mọi chúng sinh, không phân chia giữa những phân tách của chúng. Shankara đọc điều này như một Tự Ngã duy nhất bất phân; Ramanuja đọc nó như bản tính bất diệt chung của các tự ngã cá nhân. Cả hai cách giải thích đều đề cập đến cái nhìn về tính thống nhất của câu thơ, trong khi khác nhau về bản sắc của các tự ngã. [3]
 
 ## 18.21
 
@@ -261,11 +261,11 @@ Hành động thuộc rajas được thực hiện vì các đối tượng mong
 
 ### Nghĩa
 
-Hành động được thực hiện qua mê lầm, không màng đến hậu quả, tổn thất, thương hại hay năng lực của bản thân, được gọi là thuộc tamas.
+Hành động được thực hiện qua mê lầm, không màng đến hậu quả, tổn thất, tổn thương hay năng lực của bản thân, được gọi là thuộc tamas.
 
 ### Giải thích
 
-Hành động thuộc tamas được thực hiện trong mê lầm mà không cân nhắc đến hậu quả, tổn thất, thương hại hay năng lực của tác nhân. Krishna liệt kê những điều người làm không chịu cân nhắc trước khi hành động. Sự mê lầm và sự coi thường tác động của việc làm này xác định hành động là thuộc tamas.
+Hành động thuộc tamas được thực hiện trong mê lầm mà không cân nhắc đến hậu quả, tổn thất, tổn thương hay năng lực của tác nhân. Krishna liệt kê những điều người làm không chịu cân nhắc trước khi hành động. Sự mê lầm và sự coi thường tác động của việc làm này xác định hành động là thuộc tamas.
 
 ## 18.26
 
@@ -361,11 +361,11 @@ Sự kiên trì thuộc rajas bám giữ dharma, khoái lạc và lợi ích v�
 
 ### Nghĩa
 
-Sự kiên trì mà qua đó một người thiếu trí phân biệt không chịu buông bỏ giấc ngủ, nỗi sợ, sầu muộn, chán nản và tự mãn là thuộc tamas, hỡi Partha.
+Sự kiên trì mà qua đó một người thiếu trí phân biệt không chịu buông bỏ giấc ngủ, nỗi sợ, sầu muộn, chán nản và tự phụ là thuộc tamas, hỡi Partha.
 
 ### Giải thích
 
-Sự kiên trì thuộc tamas giữ chặt người thiếu trí phân biệt vào giấc ngủ, nỗi sợ, sầu muộn, chán nản và tự mãn. Người ấy không chịu buông bỏ những trạng thái này. Điều này hoàn tất ba loại kiên trì bằng cách nêu tên những gì nó duy trì và sự thiếu trí phân biệt đi kèm với nó.
+Sự kiên trì thuộc tamas giữ chặt người thiếu trí phân biệt vào giấc ngủ, nỗi sợ, sầu muộn, chán nản và tự phụ. Người ấy không chịu buông bỏ những trạng thái này. Điều này hoàn tất ba loại kiên trì bằng cách nêu tên những gì nó duy trì và sự thiếu trí phân biệt đi kèm với nó.
 
 ## 18.36
 
@@ -451,11 +451,11 @@ Công việc của sát-đế-lợi bao gồm lòng dũng cảm, khí lực, s�
 
 ### Nghĩa
 
-Nông nghiệp, chăn nuôi gia súc và thương mại là công việc của phệ-xá phát sinh từ bản tính. Công việc gồm sự phục vụ cũng tương tự là công việc của thủ-đà-la phát sinh từ bản tính.
+Nông nghiệp, chăm sóc bò và thương mại là công việc của phệ-xá phát sinh từ bản tính. Công việc gồm sự phục vụ cũng tương tự là công việc của thủ-đà-la phát sinh từ bản tính.
 
 ### Giải thích
 
-Krishna giao nông nghiệp, chăn nuôi gia súc và thương mại cho phệ-xá, và công việc gồm sự phục vụ cho thủ-đà-la. Cả hai đều được mô tả là phát sinh từ bản tính tương ứng của họ. Điều này hoàn tất phần trình bày về công việc của bốn varna được giới thiệu ở 18.41.
+Krishna giao nông nghiệp, chăm sóc bò và thương mại cho phệ-xá, và công việc gồm sự phục vụ cho thủ-đà-la. Cả hai đều được mô tả là phát sinh từ bản tính tương ứng của họ. Điều này hoàn tất phần trình bày về công việc của bốn varna được giới thiệu ở 18.41.
 
 ## 18.45
 
@@ -481,7 +481,7 @@ Người ta đạt tới sự viên mãn bằng cách thờ phụng, qua công v
 
 ### Nghĩa
 
-Dharma của chính mình, dù được thực hiện chưa hoàn hảo, vẫn tốt hơn dharma của người khác được thực hiện tốt. Làm công việc do bản tính riêng của mình định đoạt, người ta không mắc phải lỗi lầm.
+Dharma của chính mình, dù được thực hiện chưa hoàn hảo, vẫn tốt hơn dharma của người khác được thực hiện tốt. Làm công việc do bản tính riêng của mình định đoạt, người ta không phạm điều sai trái.
 
 ### Giải thích
 
@@ -515,7 +515,7 @@ Hãy học ngắn gọn từ ta, hỡi con trai của Kunti, cách người đã
 
 ### Giải thích
 
-Krishna hứa một trình bày ngắn gọn về cách người đã đạt tới sự viên mãn đi tới Brahman. Ngài gọi đây là đỉnh cao tối thượng của tri thức. Ba câu tiếp theo nêu ra các kỷ luật và sự xuất ly mà qua đó một người trở nên xứng đáng để an trú trong Brahman.
+Krishna hứa một trình bày ngắn gọn về cách người đã đạt tới sự viên mãn đi tới Brahman. Ngài gọi đây là đỉnh cao tối thượng của tri thức. Ba câu tiếp theo nêu ra các kỷ luật và sự xuất ly mà qua đó một người trở nên đủ điều kiện để an trú trong Brahman.
 
 ## 18.51
 
@@ -531,27 +531,27 @@ Người thực hành có trí hiểu thanh tịnh, chế ngự bản thân qua 
 
 ### Nghĩa
 
-—thường lui tới nơi thanh vắng, ăn uống thanh đạm, chế ngự lời nói, thân xác và tâm trí, luôn chuyên chú vào yoga thiền định và vững vàng giữ lấy sự ly dục—
+—thường lui tới nơi thanh vắng, ăn ít, chế ngự lời nói, thân xác và tâm trí, luôn chuyên chú vào yoga thiền định và vững vàng giữ lấy sự ly dục—
 
 ### Giải thích
 
-Người thực hành sống nơi thanh vắng, ăn uống thanh đạm, kiềm chế lời nói, thân xác và tâm trí, luôn chuyên chú vào thiền định, và giữ lấy sự ly dục. Đây là những điều kiện sống và thực hành được thêm vào mô tả bắt đầu ở 18.51. Chúng tiếp tục phần trình bày về việc trở nên xứng đáng để an trú trong Brahman.
+Người thực hành sống nơi thanh vắng, ăn ít, kiềm chế lời nói, thân xác và tâm trí, luôn chuyên chú vào thiền định, và giữ lấy sự ly dục. Đây là những điều kiện sống và thực hành được thêm vào mô tả bắt đầu ở 18.51. Chúng tiếp tục phần trình bày về việc trở nên đủ điều kiện để an trú trong Brahman.
 
 ## 18.53
 
 ### Nghĩa
 
-—buông xả bản ngã, quyền lực áp đặt, kiêu mạn, ham muốn, giận dữ và tính chiếm hữu, thoát khỏi “của tôi” và bình an, người ấy trở nên xứng đáng để an trú trong Brahman.
+—buông xả ngã chấp, quyền lực áp đặt, kiêu mạn, ham muốn, giận dữ và tính chiếm hữu, thoát khỏi “của tôi” và bình an, người ấy trở nên đủ điều kiện để an trú trong Brahman.
 
 ### Giải thích
 
-Người thực hành từ bỏ bản ngã, quyền lực áp đặt, kiêu mạn, ham muốn, giận dữ và tính chiếm hữu. Thoát khỏi sự đòi hỏi “của tôi” và bình an, một người như vậy trở nên xứng đáng để an trú trong Brahman. Điều này hoàn tất câu văn của 18.51–53.
+Người thực hành từ bỏ ngã chấp, quyền lực áp đặt, kiêu mạn, ham muốn, giận dữ và tính chiếm hữu. Thoát khỏi sự đòi hỏi “của tôi” và bình an, một người như vậy trở nên đủ điều kiện để an trú trong Brahman. Điều này hoàn tất câu văn của 18.51–53.
 
 ## 18.54
 
 ### Nghĩa
 
-An trú trong Brahman, với bản thể trong sáng và thanh thản, người ta không sầu muộn cũng không thèm khát. Bình đẳng đối với mọi chúng sinh, người ta đạt tới lòng sùng kính tối cao đối với ta.
+An trú trong Brahman, với tự ngã trong sáng và thanh thản, người ta không sầu muộn cũng không thèm khát. Bình đẳng đối với mọi chúng sinh, người ta đạt tới lòng sùng kính tối cao đối với ta.
 
 ### Giải thích
 
@@ -561,11 +561,11 @@ Người an trú trong Brahman thì thanh thản, không sầu muộn cũng khô
 
 ### Nghĩa
 
-Nhờ lòng sùng kính, người ta biết ta một cách chân thực—ta là ai và ta vĩ đại nhường nào. Rồi, khi biết ta trong chân lý, người ta bước vào ta ngay sau đó.
+Nhờ lòng sùng kính, người ta biết ta một cách chân thực—ta là ai và ta vĩ đại nhường nào. Rồi, khi biết ta một cách chân thực, người ta bước vào ta sau đó.
 
 ### Giải thích
 
-Nhờ lòng sùng kính, người ta biết Krishna trong chân lý—cả ngài là ai lẫn sự vĩ đại của ngài. Khi đã biết ngài theo cách này, người ta bước vào ngài. Câu thơ nêu một trình tự gồm lòng sùng kính, tri thức chân thực và sự bước vào Krishna, tiếp nối lời hứa về lòng sùng kính tối cao ở 18.54.
+Nhờ lòng sùng kính, người ta thực sự biết Krishna—cả ngài là ai lẫn sự vĩ đại của ngài. Khi đã biết ngài theo cách này, người ta bước vào ngài. Câu thơ nêu một trình tự gồm lòng sùng kính, tri thức chân thực và sự bước vào Krishna, tiếp nối lời hứa về lòng sùng kính tối cao ở 18.54.
 
 ## 18.56
 
@@ -591,27 +591,27 @@ Arjuna được chỉ dẫn phó thác mọi hành động trong tâm trí cho K
 
 ### Nghĩa
 
-Với sự chú tâm của ngươi nơi ta, ngươi sẽ vượt qua mọi khó khăn nhờ ân sủng của ta. Nhưng nếu, do bản ngã, ngươi từ chối lắng nghe, ngươi sẽ bị diệt vong.
+Với sự chú tâm của ngươi nơi ta, ngươi sẽ vượt qua mọi khó khăn nhờ ân sủng của ta. Nhưng nếu, do ngã chấp, ngươi từ chối lắng nghe, ngươi sẽ bị diệt vong.
 
 ### Giải thích
 
-Krishna hứa rằng, với tâm trí đặt nơi ngài, Arjuna sẽ vượt qua mọi khó khăn nhờ ân sủng của ngài. Ngài cũng cảnh báo rằng việc từ chối lắng nghe do bản ngã sẽ mang lại sự hủy diệt. Câu thơ nêu cả hai kết cục: sự giải thoát qua lòng sùng kính và ân sủng, và sự hủy diệt qua sự từ chối đầy bản ngã.
+Krishna hứa rằng, với tâm trí đặt nơi ngài, Arjuna sẽ vượt qua mọi khó khăn nhờ ân sủng của ngài. Ngài cũng cảnh báo rằng việc từ chối lắng nghe do ngã chấp sẽ mang lại sự hủy diệt. Câu thơ nêu cả hai kết cục: sự giải thoát qua lòng sùng kính và ân sủng, và sự hủy diệt qua sự từ chối đầy ngã chấp.
 
 ## 18.59
 
 ### Nghĩa
 
-Nếu, dựa vào bản ngã, ngươi nghĩ: “Ta sẽ không chiến đấu,” thì quyết định ấy của ngươi là vô ích. Bản tính của ngươi sẽ thúc đẩy ngươi.
+Nếu, dựa vào ngã chấp, ngươi nghĩ: “Ta sẽ không chiến đấu,” thì quyết định ấy của ngươi là vô ích. Bản tính của ngươi sẽ thúc đẩy ngươi.
 
 ### Giải thích
 
-Krishna gọi quyết định đầy bản ngã “Ta sẽ không chiến đấu” là vô ích. Bản tính của Arjuna sẽ thúc đẩy chàng hành động. Sự từ chối được nêu ở 2.9 nhờ đó được trả lời trực tiếp: Krishna nói rằng chính bản tính của Arjuna sẽ vượt qua quyết định đó.
+Krishna gọi quyết định đầy ngã chấp “Ta sẽ không chiến đấu” là vô ích. Bản tính của Arjuna sẽ thúc đẩy chàng hành động. Sự từ chối được nêu ở 2.9 nhờ đó được trả lời trực tiếp: Krishna nói rằng chính bản tính của Arjuna sẽ vượt qua quyết định đó.
 
 ## 18.60
 
 ### Nghĩa
 
-Bị trói buộc bởi chính công việc phát sinh từ bản tính của ngươi, hỡi con trai của Kunti, ngươi sẽ làm ngay cả khi không muốn điều mà, qua mê lầm, nay ngươi không muốn làm.
+Bị trói buộc bởi chính công việc phát sinh từ bản tính của ngươi, hỡi con trai của Kunti, ngươi sẽ làm, ngay cả khi không muốn, điều mà, qua mê lầm, nay ngươi không muốn làm.
 
 ### Giải thích
 
@@ -631,11 +631,11 @@ Arjuna bị trói buộc bởi công việc phát sinh từ chính bản tính c
 
 ### Nghĩa
 
-Hãy nương tựa nơi một mình ngài bằng toàn bộ bản thể của ngươi, hỡi hậu duệ của Bharata. Nhờ ân sủng của ngài, ngươi sẽ đạt tới sự bình an tối cao và trạng thái trường tồn.
+Hãy nương tựa nơi một mình ngài bằng toàn bộ con người ngươi, hỡi hậu duệ của Bharata. Nhờ ân sủng của ngài, ngươi sẽ đạt tới sự bình an tối cao và trạng thái trường tồn.
 
 ### Giải thích
 
-Arjuna được bảo hãy nương tựa nơi Đức Chúa ngự bên trong bằng toàn bộ bản thể của mình. Nhờ ân sủng của Đức Chúa, chàng sẽ đạt tới sự bình an tối cao và trạng thái trường tồn. Chỉ dẫn này nối tiếp 18.61, nơi Đức Chúa được mô tả là ngự trong mọi trái tim và điều khiển muôn loài qua maya của ngài.
+Arjuna được bảo hãy nương tựa nơi Đức Chúa ngự bên trong bằng toàn bộ con người mình. Nhờ ân sủng của Đức Chúa, chàng sẽ đạt tới sự bình an tối cao và trạng thái trường tồn. Chỉ dẫn này nối tiếp 18.61, nơi Đức Chúa được mô tả là ngự trong mọi trái tim và điều khiển muôn loài qua maya của ngài.
 
 ## 18.63
 
@@ -671,11 +671,11 @@ Krishna truyền dạy Arjuna giữ tâm trí nơi ngài, trở thành tín đ�
 
 ### Nghĩa
 
-Buông bỏ mọi dharma, hãy nương tựa nơi một mình ta. Ta sẽ giải thoát ngươi khỏi mọi lỗi lầm; đừng sầu muộn.
+Buông bỏ mọi dharma, hãy nương tựa nơi một mình ta. Ta sẽ giải thoát ngươi khỏi mọi điều sai trái; đừng sầu muộn.
 
 ### Giải thích
 
-Krishna truyền dạy việc buông bỏ mọi dharma và nương tựa nơi một mình ngài, hứa hẹn sự giải thoát khỏi mọi tội lỗi. Shankara đọc sự buông bỏ qua việc từ bỏ các hành động và an trú trong tri thức về tự ngã. Ramanuja giải thích sự phó thác quyền tác nhân và quả trong khi thực hiện các bổn phận dâng hiến, và cả việc từ bỏ các nghi lễ sám hối nặng nề để tin cậy vào Đức Chúa. Krishna kết luận: “Đừng sầu muộn.” [3]
+Krishna truyền dạy việc buông bỏ mọi dharma và nương tựa nơi một mình ngài, hứa hẹn sự giải thoát khỏi mọi tội lỗi. Shankara đọc sự buông bỏ qua việc từ bỏ các hành động và an trú trong tri thức về tự ngã. Ramanuja giải thích sự phó thác tính tác nhân và quả trong khi thực hiện các bổn phận dâng hiến, và cả việc từ bỏ các nghi lễ chuộc tội nặng nề để tin cậy vào Đức Chúa. Krishna kết luận: “Đừng sầu muộn.” [3]
 
 ## 18.67
 
@@ -751,7 +751,7 @@ Arjuna nói rằng sự mê lầm của chàng đã bị tiêu diệt, ký ức 
 
 ### Nghĩa
 
-Sanjaya nói: Như vậy tôi đã nghe cuộc đối thoại kỳ diệu này giữa Vasudeva và Partha vĩ đại, khiến lông tóc dựng đứng.
+Sanjaya nói: Như vậy tôi đã nghe cuộc đối thoại kỳ diệu này giữa Vasudeva và Partha có tâm hồn cao cả, khiến lông tóc dựng đứng.
 
 ### Giải thích
 
@@ -801,6 +801,6 @@ Sanjaya tuyên bố rằng nơi nào có Krishna, Chúa tể của yoga, và Arj
 
 1. **Bhagavad Gita, Chương 18, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa chép văn bản cục bộ được trình đọc này ghi lại. Các bản dịch hiện đại và chú giải trong bộ nguồn ban đầu không được nhập vào. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [giấy phép nguồn](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVIII.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVIII.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
 
-3. **Các bản chú giải tiếng Phạn gốc về Chương 18.** Shankara và Ramanuja đưa ra những cách đọc khác nhau về quyền tác nhân, sự hợp nhất được nhận thức qua tri thức, và sự từ bỏ trong 18.66. Các phần giải thích đối chiếu xác định những khác biệt ấy thay vì coi chúng là một học thuyết duy nhất. [Các chú giải Chương 18](https://www.bhagavadgita.eu/en/?cat=7); [năm nguyên nhân, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [quyền tác nhân, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [tri thức, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [sự nương tựa, 18.66](https://www.bhagavadgita.eu/en/?p=5529).
+3. **Các bản chú giải tiếng Phạn gốc về Chương 18.** Shankara và Ramanuja đưa ra những cách đọc khác nhau về tính tác nhân, tính thống nhất được nhận thức qua tri thức, và sự từ bỏ trong 18.66. Các phần giải thích đối chiếu xác định những khác biệt ấy thay vì coi chúng là một học thuyết duy nhất. [Các chú giải Chương 18](https://www.bhagavadgita.eu/en/?cat=7); [năm nguyên nhân, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [tính tác nhân, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [tri thức, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [sự nương tựa, 18.66](https://www.bhagavadgita.eu/en/?p=5529).

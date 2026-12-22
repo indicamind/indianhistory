@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 17: đức tin, kỷ luật và bố thí'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu
   về đức tin, thức ăn, hiến tế, khổ hạnh, bố thí và Om Tat Sat.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
@@ -15,7 +15,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna hỏi về đức tin của những người thờ phụng mà không tuân theo các quy tắc kinh điển. Krishna mô tả ba loại đức tin và phân loại việc thờ phụng, thức ăn, hiến tế, khổ hạnh và bố thí theo sattva, rajas và tamas. Chương này kết thúc với Om Tat Sat và lời tuyên bố rằng hiến tế, bố thí và khổ hạnh được thực hiện không có đức tin là asat và không mang lại kết quả ở đời này hay đời sau.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 17.1
 
@@ -61,11 +61,11 @@ Người sattvic thờ phụng các vị thần. Người rajasic thờ phụng 
 
 ### Nghĩa
 
-Những người thực hành các phép khổ hạnh đáng sợ không được kinh điển quy định, gắn liền với sự giả vờ và bản ngã, và bị thúc đẩy bởi sức mạnh của dục vọng và sự chấp trước—
+Những người thực hành các phép khổ hạnh đáng sợ không được kinh điển quy định, gắn liền với sự giả vờ và cái tôi, và bị thúc đẩy bởi sức mạnh của dục vọng và sự chấp trước—
 
 ### Giải thích
 
-Các phép khổ hạnh bị lên án là những thực hành đáng sợ không được kinh điển quy định. Những người thực hiện chúng bị thúc đẩy bởi sự giả vờ, bản ngã, dục vọng và sự chấp trước. Krishna xác định động cơ của họ trước khi mô tả tác động lên thân thể của chúng ở câu tiếp theo. Những thực hành này được phân biệt với các phép khổ hạnh về thân, lời nói và tâm trí sau đó được định nghĩa là kỷ luật đúng đắn.
+Các phép khổ hạnh bị lên án là những thực hành đáng sợ không được kinh điển quy định. Những người thực hiện chúng bị thúc đẩy bởi sự giả vờ, cái tôi, dục vọng và sự chấp trước. Krishna xác định động cơ của họ trước khi mô tả tác động lên thân thể của chúng ở câu tiếp theo. Những thực hành này được phân biệt với các phép khổ hạnh về thân, lời nói và tâm trí sau đó được định nghĩa là kỷ luật đúng đắn.
 
 ## 17.6
 
@@ -75,7 +75,7 @@ Hành hạ một cách ngu muội tập hợp các yếu tố bên trong thân t
 
 ### Giải thích
 
-Những người thực hành như vậy hành hạ tập hợp các yếu tố của thân thể và chính Krishna đang ngự bên trong nó. Ngài gọi họ là ngu muội và mang quyết tâm kiểu asura. Sự lên án nhắm vào cả phép khổ hạnh không được phép lẫn tổn hại mà nó gây ra cho thân thể và Đức Chúa ngự bên trong. Điều này tiếp nối phần trình bày về sự giả vờ, bản ngã và dục vọng thúc đẩy các thực hành của họ.
+Những người thực hành như vậy hành hạ tập hợp các yếu tố của thân thể và chính Krishna đang ngự bên trong nó. Ngài gọi họ là ngu muội và mang quyết tâm kiểu asura. Sự lên án nhắm vào cả phép khổ hạnh không được phép lẫn tổn hại mà nó gây ra cho thân thể và Đức Chúa ngự bên trong. Điều này tiếp nối phần trình bày về sự giả vờ, cái tôi và dục vọng thúc đẩy các thực hành của họ.
 
 ## 17.7
 
@@ -91,11 +91,11 @@ Thức ăn ưa thích, hiến tế, khổ hạnh và bố thí mỗi thứ đề
 
 ### Nghĩa
 
-Những thức ăn làm tăng tuổi thọ, sinh lực, sức mạnh, sức khỏe, hạnh phúc và sự hài lòng, và có vị ngọt mát, bổ dưỡng, nuôi dưỡng bền vững và dễ chịu, thì được những người có bản tính sattvic yêu thích.
+Những thức ăn làm tăng tuổi thọ, sinh lực, sức mạnh, sức khỏe, hạnh phúc và sự hài lòng, và mọng nước, bổ dưỡng, nuôi dưỡng bền vững và dễ chịu, thì được những người có bản tính sattvic yêu thích.
 
 ### Giải thích
 
-Người sattvic ưa thích những thức ăn làm tăng tuổi thọ, sinh lực, sức mạnh, sức khỏe, hạnh phúc và sự hài lòng. Những thức ăn này ngọt mát, bổ dưỡng, nuôi dưỡng bền vững và dễ chịu. Krishna nêu cả các phẩm chất lẫn tác dụng của chúng. Tính chất bổ dưỡng và tăng cường sức mạnh của chúng tương ứng với sự thanh tịnh và an lạc gắn liền với sattva trong phần trình bày về ba phẩm chất.
+Người sattvic ưa thích những thức ăn làm tăng tuổi thọ, sinh lực, sức mạnh, sức khỏe, hạnh phúc và sự hài lòng. Những thức ăn này mọng nước, bổ dưỡng, nuôi dưỡng bền vững và dễ chịu. Krishna nêu cả các phẩm chất lẫn tác dụng của chúng. Tính chất bổ dưỡng và tăng cường sức mạnh của chúng tương ứng với sự thanh tịnh và an lạc gắn liền với sattva trong phần trình bày về ba phẩm chất.
 
 ## 17.9
 
@@ -171,11 +171,11 @@ Khổ hạnh của lời nói đòi hỏi những lời không gây xao động 
 
 ### Nghĩa
 
-Sự thanh thản của tâm trí, dịu dàng, tĩnh lặng, tự chủ và sự trong sạch của ý định—những điều này được gọi là khổ hạnh của tâm trí.
+Sự thanh thản của tâm trí, dịu dàng, im lặng, tự chủ và sự trong sạch của ý định—những điều này được gọi là khổ hạnh của tâm trí.
 
 ### Giải thích
 
-Khổ hạnh của tâm trí gồm sự thanh thản, dịu dàng, tĩnh lặng, tự chủ và sự trong sạch của ý định. Việc đưa sự tĩnh lặng vào đây nối kết nó với sự điềm tĩnh và kiềm chế tư tưởng cũng như việc không nói lời. Những phẩm tính này hoàn tất phần trình bày ba mặt về khổ hạnh qua thân, lời nói và tâm trí. Câu tiếp theo phân loại việc thực hành chúng theo đức tin và ham muốn kết quả.
+Khổ hạnh của tâm trí gồm sự thanh thản, dịu dàng, im lặng, tự chủ và sự trong sạch của ý định. Việc đưa sự im lặng vào đây nối kết nó với sự điềm tĩnh và kiềm chế tư tưởng cũng như việc không nói lời. Những phẩm tính này hoàn tất phần trình bày ba mặt về khổ hạnh qua thân, lời nói và tâm trí. Câu tiếp theo phân loại việc thực hành chúng theo đức tin và ham muốn kết quả.
 
 ## 17.17
 
@@ -211,7 +211,7 @@ Khổ hạnh thuộc tamas được thực hiện qua sự cố chấp mê muộ
 
 ### Nghĩa
 
-Món quà được trao với ý nghĩ “nó phải được trao”, cho một người không mong đợi sự đền đáp, vào đúng nơi và đúng lúc và cho một người nhận xứng đáng, được xem là thuộc sattva.
+Món quà được trao với ý nghĩ “nó phải được trao”, cho người mà người trao không mong nhận lại sự đền đáp, vào đúng nơi và đúng lúc và cho một người nhận xứng đáng, được xem là thuộc sattva.
 
 ### Giải thích
 
@@ -221,11 +221,11 @@ Một món quà thuộc sattva được trao vì nó phải được trao, khôn
 
 ### Nghĩa
 
-Nhưng món quà được trao vì mục đích đền đáp, với một phần thưởng trong tầm ngắm, hoặc một cách miễn cưỡng, được xem là thuộc rajas.
+Nhưng món quà được trao nhằm được đền đáp, với một phần thưởng trong tầm ngắm, hoặc một cách miễn cưỡng, được xem là thuộc rajas.
 
 ### Giải thích
 
-Một món quà thuộc rajas được trao để đền đáp, vì một phần thưởng mong đợi, hoặc một cách miễn cưỡng. Do đó người trao vẫn giữ một đòi hỏi đối với điều mà món quà sẽ mang lại hoặc lấy làm tiếc khi phải rời bỏ nó. Những động cơ này phân biệt việc bố thí thuộc rajas với món quà trước đó được trao chỉ vì việc trao là cần thiết, không mong đợi đền đáp.
+Một món quà thuộc rajas được trao để được đền đáp, vì một phần thưởng mong đợi, hoặc một cách miễn cưỡng. Do đó người trao vẫn giữ một đòi hỏi đối với điều mà món quà sẽ mang lại hoặc lấy làm tiếc khi phải rời bỏ nó. Những động cơ này phân biệt việc bố thí thuộc rajas với món quà trước đó được trao chỉ vì việc trao là cần thiết, không mong đợi đền đáp.
 
 ## 17.22
 
@@ -301,6 +301,6 @@ Các lễ vật dâng cúng, bố thí, khổ hạnh và các hành động khá
 
 1. **Bhagavad Gita, Chương 17, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa chép văn bản cục bộ được trình đọc này ghi lại. Các bản dịch hiện đại và chú giải trong bộ nguồn ban đầu không được nhập vào. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVII.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVII.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
 
 3. **Các bản chú giải tiếng Phạn cổ điển về 17.23.** Từ Om mở đầu, danh xưng ba phần và mối liên hệ của nó với các thực hành Vệ-đà được kiểm chứng đối chiếu với câu thơ tiếng Phạn và phần thảo luận trong chú giải. [Bhagavadgita.eu, 17.23](https://www.bhagavadgita.eu/en/?p=5307).

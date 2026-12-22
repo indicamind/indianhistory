@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 14: ba phẩm chất của tự nhiên'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu
   về các phẩm chất của tự nhiên và sự tự do vượt lên trên chúng.
 scriptureChapterFor: bhagavad-gita
 chapter: 14
@@ -13,9 +13,9 @@ textSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0
 sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 ---
 
-Krishna mô tả cách sattva, rajas và tamas sinh khởi từ tự nhiên và trói buộc bản thể mang thân xác bất diệt. Ngài phân biệt tác động của chúng trong hành xử, tri thức và tái sinh, rồi giải thích sự giải thoát khỏi các guna. Arjuna hỏi làm sao nhận biết người đã vượt lên trên chúng. Krishna đáp bằng những phẩm tính của người ấy và lòng sùng kính kiên định hướng về ngài.
+Krishna mô tả cách sattva, rajas và tamas sinh khởi từ tự nhiên và trói buộc tự ngã bất diệt đang mang thân xác. Ngài phân biệt tác động của chúng trong hành xử, tri thức và tái sinh, rồi giải thích sự giải thoát khỏi các guna. Arjuna hỏi làm sao nhận biết người đã vượt lên trên chúng. Krishna đáp bằng những phẩm tính của người ấy và lòng sùng kính kiên định hướng về ngài.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 14.1
 
@@ -25,7 +25,7 @@ Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng An
 
 ### Giải thích
 
-Krishna một lần nữa hứa ban tri thức tối cao, nhờ đó các bậc hiền triết đã đạt tới sự toàn hảo tối thượng. Tri thức này liên quan đến ba phẩm chất của tự nhiên, cách chúng trói buộc bản thể mang thân xác và phương thức vượt lên trên chúng. Kết quả được nêu là sự giải thoát, điều mà câu tiếp theo mô tả là thoát khỏi sinh thành khi sáng thế và khổ đau khi vũ trụ hoại diệt.
+Krishna một lần nữa hứa ban tri thức tối cao, nhờ đó các bậc hiền triết đã đạt tới sự toàn hảo tối thượng. Tri thức này liên quan đến ba phẩm chất của tự nhiên, cách chúng trói buộc tự ngã mang thân xác và phương thức vượt lên trên chúng. Kết quả được nêu là sự giải thoát, điều mà câu tiếp theo mô tả là thoát khỏi sinh thành khi sáng thế và khổ đau khi vũ trụ hoại diệt.
 
 ## 14.2
 
@@ -61,11 +61,11 @@ Krishna gọi mình là người cha ban hạt giống của mọi hình thái m
 
 ### Nghĩa
 
-Sattva, rajas và tamas là những phẩm chất sinh ra từ tự nhiên. Chúng trói buộc bản thể mang thân xác bất diệt ở bên trong thân xác, hỡi người tay khỏe.
+Sattva, rajas và tamas là những phẩm chất sinh ra từ tự nhiên. Chúng trói buộc tự ngã bất diệt đang mang thân xác ở bên trong thân xác, hỡi người tay khỏe.
 
 ### Giải thích
 
-Sattva, rajas và tamas là ba phẩm chất sinh ra từ tự nhiên. Chúng trói buộc bản thể bất diệt vào đời sống thân xác. Các câu tiếp theo phân biệt dây trói của chúng: sattva trói buộc qua hạnh phúc và tri thức, rajas qua hành động, và tamas qua sự buông lung, lười biếng và giấc ngủ. Tự thân tính bất diệt của bản thể không giải thoát nó khỏi những bám chấp này.
+Sattva, rajas và tamas là ba phẩm chất sinh ra từ tự nhiên. Chúng trói buộc tự ngã bất diệt vào đời sống thân xác. Các câu tiếp theo phân biệt dây trói của chúng: sattva trói buộc qua hạnh phúc và tri thức, rajas qua hành động, và tamas qua sự buông lung, lười biếng và giấc ngủ. Tự thân tính bất diệt của tự ngã không giải thoát nó khỏi những bám chấp này.
 
 ## 14.6
 
@@ -75,17 +75,17 @@ Trong số đó, sattva, vì sự thuần khiết của nó, soi sáng và khôn
 
 ### Giải thích
 
-Sattva thuần khiết, soi sáng và không có rối loạn. Nó trói buộc qua sự bám chấp vào hạnh phúc và tri thức. Ngay cả những trạng thái đáng mong muốn này cũng giữ bản thể mang thân xác gắn chặt với tự nhiên khi nó bám víu vào chúng. Vì vậy sattva cũng nằm trong số những phẩm chất phải vượt qua, dù sự trong sáng của nó khác với đam mê của rajas và vô minh của tamas.
+Sattva thuần khiết, soi sáng và không có rối loạn. Nó trói buộc qua sự bám chấp vào hạnh phúc và tri thức. Ngay cả những trạng thái đáng mong muốn này cũng giữ tự ngã mang thân xác gắn chặt với tự nhiên khi nó bám víu vào chúng. Vì vậy sattva cũng nằm trong số những phẩm chất phải vượt qua, dù sự trong sáng của nó khác với đam mê của rajas và vô minh của tamas.
 
 ## 14.7
 
 ### Nghĩa
 
-Hãy biết rajas là phẩm chất của đam mê, phát sinh cùng khao khát và bám chấp. Nó trói buộc bản thể mang thân xác qua sự bám chấp vào hành động, hỡi con trai Kunti.
+Hãy biết rajas là phẩm chất của đam mê, phát sinh cùng khao khát và bám chấp. Nó trói buộc tự ngã mang thân xác qua sự bám chấp vào hành động, hỡi con trai Kunti.
 
 ### Giải thích
 
-Rajas mang tính đam mê và phát sinh cùng khao khát và bám chấp. Nó trói buộc bản thể mang thân xác qua sự bám chấp vào hành động. Người chịu ảnh hưởng của nó tìm kiếm hoạt động và các kết quả đáng mong muốn của hoạt động ấy. Đây là phẩm chất gây ra lòng tham, các công cuộc khởi sự, sự bồn chồn và khao khát được liệt kê sau đó như những dấu hiệu của sự gia tăng nơi nó.
+Rajas mang tính đam mê và phát sinh cùng khao khát và bám chấp. Nó trói buộc tự ngã mang thân xác qua sự bám chấp vào hành động. Người chịu ảnh hưởng của nó tìm kiếm hoạt động và các kết quả đáng mong muốn của hoạt động ấy. Đây là phẩm chất gây ra lòng tham, các công cuộc khởi sự, sự bồn chồn và khao khát được liệt kê sau đó như những dấu hiệu của sự gia tăng nơi nó.
 
 ## 14.8
 
@@ -151,11 +151,11 @@ Tamas tăng trưởng tạo ra sự thiếu ánh sáng, không hoạt động, b
 
 ### Nghĩa
 
-Khi người mang thân xác lìa đời trong lúc sattva chiếm ưu thế, người ấy đạt tới các thế giới thuần khiết của những người biết Đấng Tối Cao.
+Khi người mang thân xác lìa đời trong lúc sattva chiếm ưu thế, người ấy đạt tới các thế giới thuần khiết của những người biết thực tại tối cao.
 
 ### Giải thích
 
-Nếu sattva chiếm ưu thế vào lúc chết, bản thể mang thân xác đạt tới các thế giới thuần khiết của những người biết Đấng Tối Cao. Trạng thái lúc chết do đó quyết định cảnh giới sau khi chết. Đây là kết quả thuận lợi của sattva, nhưng lời hứa tối hậu của chương này là sự tự do khỏi sinh tử bằng cách vượt lên trên cả ba phẩm chất.
+Nếu sattva chiếm ưu thế vào lúc chết, tự ngã mang thân xác đạt tới các thế giới thuần khiết của những người biết thực tại tối cao. Trạng thái lúc chết do đó quyết định cảnh giới sau khi chết. Đây là kết quả thuận lợi của sattva, nhưng lời hứa tối hậu của chương này là sự tự do khỏi sinh tử bằng cách vượt lên trên cả ba phẩm chất.
 
 ## 14.15
 
@@ -205,17 +205,17 @@ Khi người thấy nhận ra không có tác nhân nào ngoài các phẩm ch�
 
 ### Giải thích
 
-Người thấy biết rằng chính các phẩm chất thực hiện hành động và bản thể ở bên trên chúng. Tri thức này chấm dứt việc gán hoạt động của tự nhiên cho bản thể và dẫn tới trạng thái của Krishna. Câu thơ nối kết lời giải thích về các phẩm chất với sự phân biệt ở chương trước giữa tự nhiên là tác nhân và bản thể là phi tác nhân.
+Người thấy biết rằng chính các phẩm chất thực hiện hành động và tự ngã ở bên trên chúng. Tri thức này chấm dứt việc gán hoạt động của tự nhiên cho tự ngã và dẫn tới trạng thái của Krishna. Câu thơ nối kết lời giải thích về các phẩm chất với sự phân biệt ở chương trước giữa tự nhiên là tác nhân và tự ngã là phi tác nhân.
 
 ## 14.20
 
 ### Nghĩa
 
-Vượt lên trên ba phẩm chất làm phát sinh thân xác này, bản thể mang thân xác được giải thoát khỏi những khổ đau của sinh, tử và tuổi già, và đạt tới bất tử.
+Vượt lên trên ba phẩm chất làm phát sinh thân xác này, tự ngã mang thân xác được giải thoát khỏi những khổ đau của sinh, tử và tuổi già, và đạt tới bất tử.
 
 ### Giải thích
 
-Ba phẩm chất tạo ra đời sống thân xác. Vượt lên trên chúng giải thoát bản thể mang thân xác khỏi những khổ đau của sinh, tử và tuổi già và mang lại sự bất tử. Krishna nêu sự giải thoát như việc thoát khỏi toàn bộ chu kỳ do các phẩm chất của tự nhiên chi phối. Tiếp theo Arjuna hỏi về các dấu hiệu, hành xử và sự đạt tới của người đã vượt qua bên kia chúng.
+Ba phẩm chất tạo ra đời sống thân xác. Vượt lên trên chúng giải thoát tự ngã mang thân xác khỏi những khổ đau của sinh, tử và tuổi già và mang lại sự bất tử. Krishna nêu sự giải thoát như việc thoát khỏi toàn bộ chu kỳ do các phẩm chất của tự nhiên chi phối. Tiếp theo Arjuna hỏi về các dấu hiệu, hành xử và sự đạt tới của người đã vượt qua bên kia chúng.
 
 ## 14.21
 
@@ -251,17 +251,17 @@ Người ấy giữ mình như một nhân chứng vô tư, không bị các ph�
 
 ### Nghĩa
 
-Người bình đẳng trong sướng và khổ, an trú trong bản thể, xem cục đất, hòn đá và vàng như nhau; vững vàng trước điều dễ chịu và khó chịu, và bình đẳng trong lời chê trách lẫn lời khen ngợi cá nhân—
+Người bình đẳng trong sướng và khổ, an trú trong tự ngã, xem cục đất, hòn đá và vàng như nhau; vững vàng trước điều dễ chịu và khó chịu, và bình đẳng trong lời chê trách lẫn lời khen ngợi cá nhân—
 
 ### Giải thích
 
-Người ấy an trú trong bản thể và giữ bình đẳng trong sướng và khổ. Đất, đá và vàng được xem ngang bằng, cũng như những điều dễ chịu và khó chịu, lời chê trách và lời khen ngợi. Krishna đưa ra những điều này làm dấu hiệu của tự do khỏi các phẩm chất: những khác biệt thông thường về giá trị và trải nghiệm không còn làm xáo trộn sự vững vàng của người ấy.
+Người ấy an trú trong tự ngã và giữ bình đẳng trong sướng và khổ. Đất, đá và vàng được xem ngang bằng, cũng như những điều dễ chịu và khó chịu, lời chê trách và lời khen ngợi. Krishna đưa ra những điều này làm dấu hiệu của tự do khỏi các phẩm chất: những khác biệt thông thường về giá trị và trải nghiệm không còn làm xáo trộn sự vững vàng của người ấy.
 
 ## 14.25
 
 ### Nghĩa
 
-Người bình đẳng trong vinh dự và ô nhục, bình đẳng đối với phe bạn và phe thù, và đã từ bỏ mọi công cuộc khởi sự do tự ngã thúc đẩy được gọi là đã vượt lên trên các phẩm chất.
+Người bình đẳng trong vinh dự và ô nhục, bình đẳng đối với phe bạn và phe thù, và đã từ bỏ mọi công cuộc khởi sự do ý muốn riêng thúc đẩy được gọi là đã vượt lên trên các phẩm chất.
 
 ### Giải thích
 
@@ -285,12 +285,12 @@ Bởi lẽ ta là nền tảng của Brahman bất tử và bất hoại, của 
 
 ### Giải thích
 
-Krishna giải thích vì sao lòng sùng kính hướng về ngài có thể dẫn vượt lên trên các phẩm chất bằng cách tự xác định mình là nền tảng của Brahman, sự bất tử, dharma bền vững và hạnh phúc trọn vẹn. Shankara liên hệ nền tảng này với Bản Thể bên trong được nhận biết là Bản Thể tối cao qua tri thức. Ramanuja nhấn mạnh Đức Chúa là cơ sở của trạng thái giải thoát và hạnh phúc của nó, đạt tới qua lòng sùng kính kiên định và sự nương tựa. Cả hai cách đọc đều giải thích lời hứa của câu trước trong khuôn khổ học thuyết giải thoát riêng của mình. [3]
+Krishna giải thích vì sao lòng sùng kính hướng về ngài có thể dẫn vượt lên trên các phẩm chất bằng cách tự xác định mình là nền tảng của Brahman, sự bất tử, dharma bền vững và hạnh phúc trọn vẹn. Shankara liên hệ nền tảng này với Tự ngã bên trong được nhận biết là Tự ngã tối cao qua tri thức. Ramanuja nhấn mạnh Đức Chúa là cơ sở của trạng thái giải thoát và hạnh phúc của nó, đạt tới qua lòng sùng kính kiên định và sự nương tựa. Cả hai cách đọc đều giải thích lời hứa của câu trước trong khuôn khổ học thuyết giải thoát riêng của mình. [3]
 
 ## Nguồn
 
 1. **Bhagavad Gita, Chương 14, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo từ đó tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa chép văn bản cục bộ được trình đọc này ghi lại. Các bản dịch hiện đại và chú giải trong bộ nguồn ban đầu không được nhập vào. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [giấy phép nguồn](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
 
 3. **Shankara và Ramanuja về 14.27.** Các bản chú giải tiếng Phạn gốc đưa ra những lý giải khác nhau về Krishna với tư cách nền tảng của Brahman và sự giải thoát. [Văn bản tiếng Phạn và các chú giải về 14.27](https://www.bhagavadgita.eu/en/?p=4970).

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 1: khi người chiến binh dừng lại'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh
   cho từng câu trong chương mở đầu của Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 1
@@ -15,7 +15,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Dhritarashtra hỏi Sanjaya chuyện gì đã xảy ra khi các đạo quân tập hợp tại Kurukshetra. Sanjaya mô tả các thủ lĩnh, đội hình và tù và vỏ ốc của họ. Arjuna nhờ Krishna đặt chiến xa của mình giữa hai đạo quân, nhìn thấy thân quyến và thầy của mình rồi từ chối giao chiến với họ. Lời nói của ông nêu tội lỗi của việc giết người trong gia đình và những hậu quả đối với bổn phận gia tộc, các dòng dõi varna và tổ tiên. Chương kết thúc khi Arjuna buông cung trong đau buồn.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 1.1
 
@@ -493,6 +493,6 @@ Sanjaya tiếp tục kể sau lời nói của Arjuna. Arjuna ngồi xuống tro
 
 1. **Bhagavad Gita, Chương 1, nguyên văn tiếng Phạn.** Trình đọc dùng bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, được phát hành theo Unlicense. Nguồn cục bộ ghi lại việc sửa lỗi chép văn bản và thứ tự Unicode. Chuyển tự Latinh được tạo trực tiếp từ chữ Devanagari đang hiển thị, không sao chép từ một ấn bản khác. Không nhập các bản dịch hiện đại, nghĩa từng từ và chú giải trong bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [giấy phép nguồn](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương I.** Bản dịch thuộc phạm vi công cộng được tham khảo để đối chiếu diễn biến và từ ngữ của chương. Các phần nghĩa và giải thích bên trên được biên soạn mới; không tái tạo cách diễn đạt của Telang. [Chương I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương I.** Bản dịch thuộc phạm vi công cộng được tham khảo để đối chiếu diễn biến và từ ngữ của chương. Các phần nghĩa và giải thích bên trên là bản dịch tiếng Việt của những phần được biên soạn mới bằng tiếng Anh; không tái tạo cách diễn đạt của Telang. [Chương I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
 
 3. **Shridhara và Baladeva, chú giải tiếng Phạn về Bhagavad Gita 1.10, được dự án nghiên cứu Bhagavadgita đăng lại kèm phân tích ngữ pháp.** Hai cách đọc khác nhau ở chỗ *aparyāptam* nói đến sự không đầy đủ hay quy mô vô hạn. Sự khác biệt được nêu trong phần giải thích câu 1.10; phân tích hiện đại của dự án chỉ được tham khảo cho sự đối chiếu này. [Văn bản, ngữ pháp và các chú giải truyền thống](https://www.bhagavadgita.eu/en/?p=310).

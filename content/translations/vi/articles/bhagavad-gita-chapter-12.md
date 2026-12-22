@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 12: lòng sùng kính, thực hành và phẩm chất của người sùng kính'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho toàn bộ
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho toàn bộ
   20 câu về lòng sùng kính, những năng lực thực hành khác nhau và nếp sống của
   một đời sống sùng kính.
 scriptureChapterFor: bhagavad-gita
@@ -14,19 +14,19 @@ textSourceHash: ca7621bcd1196190e08586bcfcd3b02cb299d4f902d1c07eb4d303d6849922f2
 sourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1
 ---
 
-Arjuna hỏi liệu những người sùng kính Krishna hay những người tôn thờ thực tại bất hoại vô hình mới là những người thành tựu yoga bậc nhất. Krishna đưa ra phán quyết của mình, mô tả sự khó khăn của con đường vô hình, và trình bày các pháp thực hành nối tiếp nhau gồm tập trung tâm trí, luyện tập lặp lại, hành động hiến dâng và từ bỏ kết quả. Sau đó Ngài liệt kê các phẩm chất của những người sùng kính được Ngài yêu mến.
+Arjuna hỏi liệu những người sùng kính Krishna hay những người tôn thờ thực tại bất hoại không hiển lộ mới là những người thành tựu yoga bậc nhất. Krishna đưa ra phán quyết của mình, mô tả sự khó khăn của con đường không hiển lộ, và trình bày các pháp thực hành nối tiếp nhau gồm tập trung tâm trí, luyện tập lặp lại, hành động hiến dâng và từ bỏ kết quả. Sau đó Ngài liệt kê các phẩm chất của những người sùng kính được Ngài yêu mến.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]
 
 ## 12.1
 
 ### Nghĩa
 
-Arjuna nói: Những người sùng kính luôn gắn kết với Ngài và tôn thờ Ngài, và những người tôn thờ thực tại bất hoại, vô hình: trong số đó ai là những người thấu hiểu yoga thành tựu nhất?
+Arjuna nói: Những người sùng kính luôn gắn kết với Ngài và tôn thờ Ngài, và những người tôn thờ thực tại bất hoại, không hiển lộ: trong số đó ai là những người thấu hiểu yoga thành tựu nhất?
 
 ### Giải thích
 
-Arjuna hỏi những người tôn thờ nào là người thấu hiểu yoga giỏi nhất: những người thường xuyên sùng kính Krishna hay những người tôn thờ cái bất hoại và vô hình. Câu hỏi tiếp nối thị kiến ở Chương 11 và mệnh lệnh phải sùng kính Krishna. Bản chất của đối tượng vô hình được các nhà chú giải truyền thống giải thích khác nhau, như được ghi chú ở 12.3.
+Arjuna hỏi những người tôn thờ nào là người thấu hiểu yoga giỏi nhất: những người thường xuyên sùng kính Krishna hay những người tôn thờ cái bất hoại và không hiển lộ. Câu hỏi tiếp nối thị kiến ở Chương 11 và mệnh lệnh phải sùng kính Krishna. Bản chất của đối tượng không hiển lộ được các nhà chú giải truyền thống giải thích khác nhau, như được ghi chú ở 12.3.
 
 ## 12.2
 
@@ -42,11 +42,11 @@ Krishna chỉ ra những người cố định tâm trí nơi Ngài, tôn thờ 
 
 ### Nghĩa
 
-Những ai tôn thờ thực tại bất hoại, bất khả ngôn thuyết, vô hình, biến mãn khắp nơi, bất khả tư nghì, bất biến, bất động và hằng thường—
+Những ai tôn thờ thực tại bất hoại, bất khả ngôn thuyết, không hiển lộ, biến mãn khắp nơi, bất khả tư nghì, bất biến, bất động và hằng thường—
 
 ### Giải thích
 
-Đối tượng được tôn thờ được mô tả là bất hoại, bất khả ngôn thuyết, vô hình, biến mãn khắp nơi, bất khả tư nghì, bất biến, bất động và hằng thường. Shankara đồng nhất điều này với Brahman vô hình; Ramanuja đọc đoạn văn như sự chiêm nghiệm về tự ngã tách biệt với vật chất. Câu văn tiếp tục ở 12.4 với kỷ luật và sự chứng đạt của người thực hành. [3]
+Đối tượng được tôn thờ được mô tả là bất hoại, bất khả ngôn thuyết, không hiển lộ, biến mãn khắp nơi, bất khả tư nghì, bất biến, bất động và hằng thường. Shankara đồng nhất điều này với Brahman không hiển lộ; Ramanuja đọc đoạn văn như sự chiêm nghiệm về tự ngã tách biệt với vật chất. Câu văn tiếp tục ở 12.4 với kỷ luật và sự chứng đạt của người thực hành. [3]
 
 ## 12.4
 
@@ -62,17 +62,17 @@ Những người tôn thờ cái bất hoại chế ngự mọi giác quan, duy 
 
 ### Nghĩa
 
-Sự khó khăn lớn hơn đối với những ai tâm trí gắn bó với cái vô hình. Đích đến vô hình khó được đạt tới bởi những người mang thân xác.
+Sự khó khăn lớn hơn đối với những ai tâm trí gắn bó với cái không hiển lộ. Đích đến không hiển lộ khó được đạt tới bởi những người mang thân xác.
 
 ### Giải thích
 
-Krishna nói rằng con đường vô hình mang lại khó khăn lớn hơn cho những người mang thân xác. Sự gian nan được nêu hai lần: tâm trí họ gắn bó với cái vô hình, và việc đạt tới đích đến ấy là khó khăn đối với những ai có thân xác. Câu này giải thích sự tương phản với những người sùng kính được khen ngợi là gắn kết trọn vẹn nhất ở 12.2.
+Krishna nói rằng con đường không hiển lộ mang lại khó khăn lớn hơn cho những người mang thân xác. Sự gian nan được nêu hai lần: tâm trí họ gắn bó với cái không hiển lộ, và việc đạt tới đích đến ấy là khó khăn đối với những ai có thân xác. Câu này giải thích sự tương phản với những người sùng kính được khen ngợi là gắn kết trọn vẹn nhất ở 12.2.
 
 ## 12.6
 
 ### Nghĩa
 
-Nhưng những ai từ bỏ mọi hành động vào Ta, lấy Ta làm mục tiêu tối thượng, thiền định về Ta và tôn thờ Ta qua yoga không phân chia—
+Nhưng những ai phó thác mọi hành động cho Ta, lấy Ta làm mục tiêu tối thượng, thiền định về Ta và tôn thờ Ta qua yoga không phân chia—
 
 ### Giải thích
 
@@ -82,11 +82,11 @@ Krishna mô tả những người sùng kính phó thác mọi hành động c�
 
 ### Nghĩa
 
-—vì những người ấy, những người đặt sự chú tâm nơi Ta, Ta sớm trở thành Đấng giải thoát khỏi đại dương sinh tử hữu hạn, hỡi Partha.
+—đối với những người ấy, những người đặt sự chú tâm nơi Ta, Ta sớm trở thành Đấng cứu họ khỏi đại dương sinh tử, hỡi Partha.
 
 ### Giải thích
 
-Đối với những người sùng kính được mô tả ở 12.6, Krishna hứa sẽ trở thành Đấng giải thoát khỏi đại dương hiện hữu bị trói buộc bởi cái chết. Tâm trí họ hòa nhập nơi Ngài, và Ngài nói rằng Ngài sớm cứu độ họ. Đại dương tượng trưng cho vòng luân hồi sinh tử mà sự giải thoát này giúp họ thoát khỏi.
+Đối với những người sùng kính được mô tả ở 12.6, Krishna hứa sẽ trở thành Đấng cứu họ khỏi đại dương hiện hữu bị trói buộc bởi cái chết. Tâm trí họ hòa nhập nơi Ngài, và Ngài nói rằng Ngài sớm cứu độ họ. Đại dương tượng trưng cho vòng luân hồi sinh tử mà sự giải thoát này giúp họ thoát khỏi.
 
 ## 12.8
 
@@ -142,11 +142,11 @@ Krishna xếp tri thức cao hơn luyện tập lặp lại, thiền định cao
 
 ### Nghĩa
 
-Người không ghét bỏ bất kỳ chúng sinh nào, người thân thiện và từ bi, thoát khỏi tính chiếm hữu và bản ngã, quân bình trong khổ đau và hạnh phúc, và hay tha thứ—
+Người không ghét bỏ bất kỳ chúng sinh nào, người thân thiện và từ bi, thoát khỏi tính chiếm hữu và ngã chấp, quân bình trong khổ đau và hạnh phúc, và hay tha thứ—
 
 ### Giải thích
 
-Krishna bắt đầu liệt kê các phẩm chất của người sùng kính được Ngài yêu mến. Một người như vậy không ghét bỏ chúng sinh nào, thân thiện và từ bi, không có tính chiếm hữu hay bản ngã, giữ tâm bình đẳng trong vui và khổ, và biết tha thứ. Phần mô tả tiếp tục ở 12.14, nơi sự tận tụy với Krishna được thêm vào các phẩm chất này.
+Krishna bắt đầu liệt kê các phẩm chất của người sùng kính được Ngài yêu mến. Một người như vậy không ghét bỏ chúng sinh nào, thân thiện và từ bi, không có tính chiếm hữu hay ngã chấp, giữ tâm bình đẳng trong vui và khổ, và biết tha thứ. Phần mô tả tiếp tục ở 12.14, nơi sự tận tụy với Krishna được thêm vào các phẩm chất này.
 
 ## 12.14
 
@@ -162,11 +162,11 @@ Người sùng kính luôn mãn nguyện, có kỷ luật trong yoga, tự chủ
 
 ### Nghĩa
 
-Người mà thế gian không bị phiền lụy bởi họ và họ cũng không bị phiền lụy bởi thế gian, người thoát khỏi sự phấn khích quá độ, oán giận, sợ hãi và xao động, thì được Ta yêu mến.
+Người mà thế gian không bị phiền lụy bởi họ và họ cũng không bị phiền lụy bởi thế gian, người thoát khỏi sự phấn khích, oán giận, sợ hãi và xao động, thì được Ta yêu mến.
 
 ### Giải thích
 
-Người sùng kính không làm thế gian xáo trộn và cũng không bị thế gian làm xáo trộn. Người ấy thoát khỏi sự phấn khích quá độ, thiếu khoan dung, sợ hãi và xao động. Krishna nói rằng người này được Ngài yêu mến. Câu thơ mô tả sự tự do khỏi xáo trộn ở cả hai chiều: điều một người gây ra cho kẻ khác và điều họ trải nghiệm từ kẻ khác.
+Người sùng kính không làm thế gian xáo trộn và cũng không bị thế gian làm xáo trộn. Người ấy thoát khỏi sự phấn khích, thiếu khoan dung, sợ hãi và xao động. Krishna nói rằng người này được Ngài yêu mến. Câu thơ mô tả sự tự do khỏi xáo trộn ở cả hai chiều: điều một người gây ra cho kẻ khác và điều họ trải nghiệm từ kẻ khác.
 
 ## 12.16
 
@@ -182,11 +182,11 @@ Krishna gọi là đáng mến người sùng kính không mong cầu, thanh t�
 
 ### Nghĩa
 
-Người sùng kính không hân hoan quá độ cũng không thù ghét, không sầu muộn cũng không tham muốn, và từ bỏ điều tốt lẫn điều xấu, thì được Ta yêu mến.
+Người sùng kính không hân hoan cũng không thù ghét, không sầu muộn cũng không tham muốn, và từ bỏ điều tốt lẫn điều xấu, thì được Ta yêu mến.
 
 ### Giải thích
 
-Người sùng kính không vui mừng thái quá cũng không thù ghét, không đau buồn cũng không ham muốn, và từ bỏ điều tốt lẫn điều xấu. Krishna nói rằng người có những phẩm chất này cùng lòng sùng kính thì được Ngài yêu mến.
+Người sùng kính không vui mừng cũng không thù ghét, không đau buồn cũng không ham muốn, và từ bỏ điều tốt lẫn điều xấu. Krishna nói rằng người có những phẩm chất này cùng lòng sùng kính thì được Ngài yêu mến.
 
 ## 12.18
 
@@ -206,7 +206,7 @@ Người sùng kính bình đẳng đối với kẻ thù và bạn bè, vinh d�
 
 ### Giải thích
 
-Phần mô tả bổ sung sự bình đẳng trước lời chê bai và khen ngợi, sự tĩnh lặng, bằng lòng với bất cứ điều gì xảy đến, không có nơi cư ngụ cố định, trí hiểu vững vàng và lòng sùng kính. *Maunī* nghĩa là trầm lặng, và *aniketa* mô tả người không có chỗ ở cố định. Krishna kết luận rằng người sùng kính sở hữu những phẩm chất này được Ngài yêu mến.
+Phần mô tả bổ sung sự bình đẳng trước lời chê bai và khen ngợi, sự im lặng, bằng lòng với bất cứ điều gì xảy đến, không có nơi cư ngụ cố định, trí hiểu vững vàng và lòng sùng kính. *Maunī* nghĩa là im lặng, và *aniketa* mô tả người không có chỗ ở cố định. Krishna kết luận rằng người sùng kính sở hữu những phẩm chất này được Ngài yêu mến.
 
 ## 12.20
 
@@ -222,6 +222,6 @@ Krishna gọi những người noi theo pháp này, được mô tả như cam l
 
 1. **Bhagavad Gita, Chương 12, nguyên văn tiếng Phạn.** Chữ Devanagari hiển thị và bản chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các hiệu đính chép văn bản cục bộ do trình đọc này ghi nhận. Không nhập các bản dịch hiện đại và chú giải từ bộ nguồn gốc. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XII.** Tài liệu đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở trên là biên soạn mới dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang. [Chương XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XII.** Tài liệu đối chiếu thuộc phạm vi công cộng cho trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở trên là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang. [Chương XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 
-3. **Shankara và Ramanuja, các chú giải tiếng Phạn nguyên bản về Chương 12.** Cách nhận diện trái ngược nhau của họ về cái vô hình trong 12.1–4 làm cơ sở cho ghi chú diễn giải ở 12.3; các phép so sánh thực hành của chương được đọc theo đúng trình tự trực tiếp của chúng. Không sao chép các bản dịch hiện đại trên trang nghiên cứu. [Chú giải nguyên bản và văn bản chương](https://www.bhagavadgita.eu/en/?cat=13); [Chú giải tiếng Phạn về 12.12](https://www.bhagavadgita.eu/en/?p=4718).
+3. **Shankara và Ramanuja, các chú giải tiếng Phạn nguyên bản về Chương 12.** Cách nhận diện trái ngược nhau của họ về cái không hiển lộ trong 12.1–4 làm cơ sở cho ghi chú diễn giải ở 12.3; các phép so sánh thực hành của chương được đọc theo đúng trình tự trực tiếp của chúng. Không sao chép các bản dịch hiện đại trên trang nghiên cứu. [Chú giải nguyên bản và văn bản chương](https://www.bhagavadgita.eu/en/?cat=13); [Chú giải tiếng Phạn về 12.12](https://www.bhagavadgita.eu/en/?p=4718).

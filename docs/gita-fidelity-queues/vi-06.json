@@ -57,7 +57,7 @@
   "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-06.md",
   "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
   "translationSha256BeforeCorrections": "7fd747c8735ebdbb6869b4edb45792e34c7ec955b79cdb1742b03b378a61b97c",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -157,5 +157,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "0c16b7eb3341dc9fba3288f55c42781b0b06688dbbdeb62cdab9c7f0c9994a08",
+  "correctionsAppliedAtCommitBaseline": "af25b0c41c374d1aa78f3e2bef344f03daa4e291"
 }

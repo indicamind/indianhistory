@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Chương 3: vì sao hành động không thể chỉ đơn giản bị từ bỏ'
 excerpt: >-
-  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho toàn bộ 43 câu về hành động, lễ tế, trách nhiệm và dục vọng.
+  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho toàn bộ 43 câu về hành động, lễ tế, trách nhiệm và dục vọng.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna hỏi vì sao Krishna thúc giục ông bước vào hành động khủng khiếp nếu sự thấu hiểu cao hơn hành động. Krishna giải thích tính tất yếu của hành động, lễ tế và các vị thần, tấm gương do những người dẫn dắt nêu lên, và việc thực hành bổn phận của chính mình. Chương kết thúc bằng việc chỉ ra dục vọng và cơn giận là những kẻ thù che lấp tri thức và phải bị chế ngự.
 
-Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
+Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]
 
 ## 3.1
 
@@ -34,7 +34,7 @@ Những lời dường như pha trộn của ngài có vẻ làm rối loạn s�
 
 ### Giải thích
 
-Ý nghĩa lặp lại của từ “dường như” để mở chỗ cho một sự phân biệt mà Arjuna chưa nắm bắt. Ông xin một đường hướng rõ ràng vì những chỉ dẫn mâu thuẫn nhau khiến ông không thể hành động. Từ *śreyas* của ông liên quan đến điều tốt đẹp tối hậu, tiếp nối câu hỏi ông nêu ra ở 2.7. Vì vậy câu trả lời của Krishna phải giải thích tri thức và hành động liên hệ với nhau như thế nào, đồng thời chỉ ra một lựa chọn trước mắt.
+Ý nghĩa lặp lại của từ “dường như” để mở chỗ cho một sự phân biệt mà Arjuna chưa nắm bắt. Ông xin một đường hướng rõ ràng vì những chỉ dẫn hướng ông theo các đường khác nhau khiến ông không thể hành động. Từ *śreyas* của ông liên quan đến điều tốt đẹp tối hậu, tiếp nối câu hỏi ông nêu ra ở 2.7. Vì vậy câu trả lời của Krishna phải giải thích tri thức và hành động liên hệ với nhau như thế nào, đồng thời chỉ ra một lựa chọn trước mắt.
 
 ## 3.3
 
@@ -160,11 +160,11 @@ Câu thơ nêu ra một chuỗi nhân quả: muôn loài phụ thuộc vào th�
 
 ### Nghĩa
 
-Hãy biết rằng hành động phát sinh từ Brahman, và Brahman phát sinh từ đấng bất diệt. Vì thế Brahman trùm khắp được thiết lập thường hằng trong lễ tế.
+Hãy biết rằng hành động phát sinh từ Brahman, và Brahman phát sinh từ thực tại bất diệt. Vì thế Brahman trùm khắp được thiết lập thường hằng trong lễ tế.
 
 ### Giải thích
 
-*Brahman* có thể chỉ lời thiêng hay mặc khải cũng như thực tại tối cao. Trong chuỗi này, từ ấy thường được hiểu là kinh Veda, tri thức thiêng làm nền tảng cho hành động lễ tế, với nguồn gốc là đấng bất diệt. Do đó chuỗi này nối hoạt động được quy định với nền tảng thiêng liêng của nó. Lễ tế được trình bày như nơi mà trật tự được mặc khải này được thực thi trong thế giới loài người.
+*Brahman* có thể chỉ lời thiêng hay mặc khải cũng như thực tại tối cao. Trong chuỗi này, từ ấy thường được hiểu là kinh Veda, tri thức thiêng làm nền tảng cho hành động lễ tế, với nguồn gốc là thực tại bất diệt. Do đó chuỗi này nối hoạt động được quy định với nền tảng thiêng liêng của nó. Lễ tế được trình bày như nơi mà trật tự được mặc khải này được thực thi trong thế giới loài người.
 
 ## 3.16
 
@@ -380,7 +380,7 @@ Arjuna chuyển từ việc chọn một con đường sang việc hiểu sự t
 
 ### Nghĩa
 
-Đức Chúa nói: Đó là dục vọng, đó là cơn giận, sinh ra từ phẩm tính của sự sôi nổi; ngấu nghiến và gây hại sâu sắc. Hãy biết đây là kẻ thù ở đây.
+Đức Chúa nói: Đó là dục vọng, đó là cơn giận, sinh ra từ phẩm tính đam mê; ngấu nghiến và gây hại sâu sắc. Hãy biết đây là kẻ thù ở đây.
 
 ### Giải thích
 
@@ -404,7 +404,7 @@ Tri thức bị che phủ bởi kẻ thù thường trực này của người b
 
 ### Giải thích
 
-Các hình ảnh trước đó giờ đây nhận được đối tượng chỉ định rõ ràng: dục vọng che giấu tri thức. Lửa cung cấp khía cạnh thứ hai của ẩn dụ, vì nuôi ngọn lửa chỉ làm tăng nhu cầu nhiên liệu của nó. Vì thế ngay cả người biết phân biệt cũng có lý do để luôn cảnh giác trước hoạt động của dục vọng. Câu thơ giải thích vì sao sự nhận biết phải trở thành một kỷ luật liên tục thay vì chỉ dừng lại ở một cái nhìn trí tuệ đơn lẻ.
+Các hình ảnh trước đó giờ đây nhận được đối tượng chỉ định rõ ràng: dục vọng che giấu tri thức. Lửa cung cấp khía cạnh thứ hai của ẩn dụ, vì nuôi ngọn lửa có thể làm tăng nhu cầu nhiên liệu của nó. Vì thế ngay cả người biết phân biệt cũng có lý do để luôn cảnh giác trước hoạt động của dục vọng. Câu thơ giải thích vì sao sự nhận biết phải trở thành một kỷ luật liên tục thay vì chỉ dừng lại ở một cái nhìn trí tuệ đơn lẻ.
 
 ## 3.40
 
@@ -448,6 +448,6 @@ Biết tự ngã vượt lên trên sự thấu hiểu, Arjuna phải làm vữn
 
 ## Nguồn
 
-1. **Bhagavad Gita, Chương 3, nguyên văn tiếng Phạn.** Chữ Devanagari được hiển thị và phần chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, được cố định ở bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các chỉnh sửa phiên âm cục bộ do trình đọc này ghi nhận. Không nhập các bản dịch và chú giải hiện đại từ bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, Chương 3, nguyên văn tiếng Phạn.** Chữ Devanagari được hiển thị và phần chuyển tự IAST được tạo ra tuân theo bản chép tiếng Phạn cổ điển trong bộ `gita/gita`, được cố định ở bản sửa đổi `c6fce39595445768876ddbb8d1268a9c935e1d2b`, cùng các hiệu đính bản chép cục bộ do trình đọc này ghi nhận. Không nhập các bản dịch và chú giải hiện đại từ bộ nguồn ban đầu. [Nguồn tiếng Phạn cố định theo bản sửa đổi](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương III.** Tài liệu đối chiếu thuộc phạm vi công cộng về trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích bên trên là phần viết gốc dựa trên văn bản tiếng Phạn đang hiển thị, chứ không phải sự tái tạo bản dịch của Telang. [Chương III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương III.** Tài liệu đối chiếu thuộc phạm vi công cộng về trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích bên trên là bản dịch tiếng Việt của phần viết gốc bằng tiếng Anh dựa trên văn bản tiếng Phạn đang hiển thị, chứ không phải sự tái tạo bản dịch của Telang. [Chương III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

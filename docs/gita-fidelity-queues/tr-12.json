@@ -1,0 +1,88 @@
+{
+  "language": "tr",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/tr/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "023ae72bc88fbe1eed7bce82515e588986414a4f60341735c0b1bbcbd8426e89",
+  "reviewedAtSourceCommit": "460622dc02678432859897de65b0a33c0addb9d9",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared metadata, complete introduction, all20 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–10/11–20. Proposed corrections clarify English-intermediary provenance in excerpt/Explanation-method/Source2, while Meaning already names English; constant application/effort rather than only devotion12.2; correct the reversed object of worship12.4: yok olmaya means to annihilation, whereas yok olmayana means to the imperishable; explicit meditation/contemplation rather than vague deepening upon someone12.6; SOON rather than diminutive immediate hemencecik and natural become-deliverer grammar12.7; preserve source distinction exult in Meaning versus rejoice in Explanation12.17. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain20verses devotionPRACTICE capacitiesCONDUCT, ARJUNA compareKRISHNADEVOTEES andIMPERISHABLEUNMANIFEST bestYOGA, definiteKRISHNAJUDGMENT unmanifestDIFFICULTY successiveCONCENTRATION REPEATEDPRACTICE DEDICATEDACTION FRUITRELINQUISH thenDEARDEVOTEEQUALITIES.12.1 constantlyJOINED worshipHIM vsIMPERISHABLEUNMANIFESTREALITY follows11visioncommand, commentatorDIFFERENTobject12.3.12.2 MINDFIXEDHIM CONSTANTAPPLICATION HIGHESTTRUST FAITH FIRSTMOSTJOINED definiteanswer notneutral equivalence.12.3 ALLEIGHT IMPERISHABLE INDESCRIBABLE UNMANIFEST ALLPERVADE INCONCEIVABLE UNCHANGING UNMOVING CONSTANT, SHANKARA UNMANIFESTBRAHMAN vs RAMANUJA SELF DISTINCTMATTER [3].12.4 sentencecontinuation ALLSENSESRESTRAIN EQUALUNDERSTAND everywhere DELIGHTALLBEINGSWELFARE THEYTOOREACHHIMALONE, imperative correction to worshipIMPERISHABLE notANNIHILATION.12.5 GREATERDIFFICULTY embodied attachedUNMANIFEST goalDIFFICULT repeatedtwofold comparedwith12.2.",
+    "12.6–12.11 retain ALLACTION surrenderHIM HIMHIGHESTAIM MEDITATEHIM WORSHIP UNDIVIDEDYOGA ananyaNOOTHERDIVIDINGAIM sentencecontinues7 ATTENTIONHIM HE SOON DELIVERS MORTALEXISTENCEOCEAN PARTHA mindabsorbedBIRTHDEATHCYCLE.12.8 MIND HIMALONE UNDERSTANDHIM thereafterDWELLHIMALONE NODOUBT thoughtANDdiscernment.12.9 IFCANNOTsteadyATTENTION DHANANJAYA REPEATEDPRACTICEYOGA abhyasa repeatedMINDTOWARDOBJECT firstalternative.12.10 IFCANNOTeventhis ACTIONFORHIM HIGHESTCONCERN HISSAKEPERFORM→FULFILMENT furthermeans.12.11 IFCANNOTEVENpreceding REFUGEHISYOGA GOVERNSELF RELINQUISHFRUITS ALLACTION everyresultANDselfrestraint.",
+    "12.12 retain KNOWLEDGE BETTER REPEATEDPRACTICE MEDITATION HIGHERKNOWLEDGE FRUITRELINQUISHMENT HIGHERMEDITATION PEACEIMMEDIATE, explicitranking notrewritten. SHANKARA praisesFRUITRENUNCIATION forUNABLE sustainprecedingDISCIPLINES vs RAMANUJA detachedACTION PREPARATION KNOWLEDGEMEDITATION NOTYETMASTERED, bothrankingANDinterpretations [3].12.13–14 HATESNOBEING FRIENDLY COMPASSION NO POSSESSIVE EGO EVEN SUFFERHAPPY FORGIVE thenALWAYSCONTENT YOGADISCIPLINE SELFGOVERN FIRMRESOLVE MINDUNDERSTAND OFFERHIM→DEAR, devotionANDqualities retained.",
+    "12.15–12.20 retain WORLDNOTDISTRESSEDTHROUGHPERSON PERSONNOTDISTRESSEDBYWORLD bothdirections NOELATION RESENTMENT Meaning vs INTOLERANCE Explanation NOFEARAGITATION DEAR, source-distinctwording. FREEDEMANDS/EXPECTATIONS PURE CAPABLE IMPARTIAL UNTROUBLED RENOUNCEALLUNDERTAKINGS notnarrowtobadprojects.17 EXULTnotHATE GRIEVEnotLONG Meaning vsREJOICE DESIRE Explanation bothsourceforms preserved, RELINQUISHGOODANDBAD DEARDEVOTED.18 ENEMYFRIEND HONOURDISHONOUR COLDHEAT HAPPYSUFFER equal NOATTACH sentencecontinues19 BLAMEPRAISE equal RESTRAINEDSPEECH Meaning SILENCE Explanation mauniSILENT CONTENTWHATEVER WITHOUTFIXEDABODE aniketaNOFIXEDDWELLING STEADYUNDERSTANDING DEVOTED→DEAR no erasinghomelessness.20 LIFE GIVINGDHARMA exactlyTAUGHT faithfullyLIVEBY HIMHIGHESTAIM EXCEEDINGLYDEAR, nectarLIKE Explanation FAITH allinstructionsqualitiesgathered.",
+    "All3 full Sources retain pinnedclassicalSanskrit gita-gita c6fce39595445768876ddbb8d1268a9c935e1d2b Devanagari/generatedIAST/localtranscriptioncorrections/no importedupstreammoderntranslationscommentary/Unlicense; TELANG1882 SBEVIII ChapterXII publicdomainsequenceTERMINOLOGYcomparison/originalEnglishSanskritprose translatedTurkish notTelangreproduction. SHANKARA RAMANUJA originalSanskritcontrastingUNMANIFEST12.1–4 inform12.3 immediatePRACTICALSEQUENCE andoriginalSanskrit12.12link, no modernresearchsitetranslations reproduced. All5URLs/numbers/citations/IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "tüm 20 dizenin özgün anlam aktarımı ve bağlamına uygun\n  açıklaması.",
+      "after": "tüm 20 dize için yazılmış özgün İngilizce anlam aktarımının ve bağlamına uygun\n  açıklamanın Türkçe çevirisi.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler.",
+      "after": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir.",
+      "occurrences": 1
+    },
+    {
+      "before": "Buradaki anlam aktarımları ve açıklamalar, Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe temel alınarak yazılmış özgün metinlerdir.",
+      "after": "Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçe temel alınarak yazılmış özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir.",
+      "occurrences": 1
+    },
+    {
+      "before": "bana sürekli bir adanışla tapan",
+      "after": "bana sürekli gayretle tapan",
+      "occurrences": 1
+    },
+    {
+      "before": "Sürekli adanışları ve inançları",
+      "after": "Sürekli gayretleri ve inançları",
+      "occurrences": 1
+    },
+    {
+      "before": "Yok olmaya tapanlar",
+      "after": "Yok olmayana tapanlar",
+      "occurrences": 1
+    },
+    {
+      "before": "benim üzerimde derinleşen",
+      "after": "beni tefekkür eden",
+      "occurrences": 1
+    },
+    {
+      "before": "kendisi üzerinde derinleşen",
+      "after": "kendisini tefekkür eden",
+      "occurrences": 1
+    },
+    {
+      "before": "—dikkatleri bende yer alan bu kişiler için, ölümlü varoluş okyanusundan kurtarıcıya dönüşürüm hemencecik, Partha.",
+      "after": "—dikkatleri bana yönelmiş bu kişiler için, çok geçmeden ölümlü varoluş okyanusundan kurtarıcı olurum, Partha.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ne sevinen ne de nefret eden",
+      "after": "Ne sevinç taşkınlığına kapılan ne de nefret eden",
+      "occurrences": 1
+    },
+    {
+      "before": "Adanmış ne sevinç taşkınlığına kapılır ne de nefret eder",
+      "after": "Adanmış ne sevinir ne de nefret eder",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Turkish Chapter12."
+}

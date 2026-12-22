@@ -1,0 +1,105 @@
+{
+  "language": "ru",
+  "chapter": 10,
+  "versePairs": 42,
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-10.md",
+  "translationSha256BeforeCorrections": "1b526c617623d4ad12f47114ac9d7f0d896c61fcedc0f4303efe4621e95153a3",
+  "reviewedAtSourceCommit": "657b58194cd7f748247c7d0caf8f212af400fb86",
+  "completeProseCompared": true,
+  "comparedVersePairs": 42,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all42 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata, introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–14/15–28/29–42. Proposed corrections clarify English-intermediary provenance in excerpt, Explanation-method and Sources2–3; Meaning-method already names English translation. Remove false claim that Russian prose is original Source3. SINGLE PORTION rather than united part/intensifying to a tiny particle in introduction10.41–42; generic WRONGDOING rather than only atrocious acts10.3; IMPERISHABILITY10.12; RECITATION rather than repetition of unspecified activity10.25; LARGE aquatic creature rather than a value judgment great10.31, preserving uncertain traditional makara identifications. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain RECOGNISE DIVINESPLENDOUR WORLD/42 manifestationsRECOGNITION, HIM GREATNESS UNDERSTANDING GIVES DEVOTEES, ARJUNA FORMS CONTEMPLATE, GODS SAGES ANIMALS RULERS NATURALPHENOMENA WORDS HUMANQUALITIES including KINGSHIP PUNISHMENT GAMBLING explicitly, end WORLD SUSTAIN SINGLEPORTION HIMSELF. Tags/namedtraditionaldistinctions [1–3] intact; no English rewrite or originalSanskrit change.",
+    "10.1–10.7 retain KRISHNA HIGHESTWORD AGAIN MIGHTYARMED LISTEN DELIGHT HIS MOTIVE WELFARE; GODHOSTS GREATSAGES NOT KNOW ORIGIN HE EVERYWAY THEIRORIGIN, dependencebeyondhumanlimits/recognitionnotexhaustion. MORTAL KNOW UNBORN BEGINNINGLESS GREATLORDWORLDS→FREE DELUSION ALL WRONGDOING/Explanation ALLSIN, all3 attributes. COMPLETE10.4–5 list UNDERSTANDING KNOWLEDGE DELUSIONFREE PATIENCE TRUTH SENSECONTROL MINDCALM PLEASURE PAIN BECOME PASSAWAY FEAR FEARLESS NONHARM EQUALITY CONTENTMENT AUSTERITY GIVING HONOUR DISHONOUR/allHIM ALONE, virtuesANDopposedconditions both. SEVEN GREAT SAGES FOURANCIENT MANUS MIND BORN HISBEING WORLD DESCENDANTS; interpretive grouping FOUR WITH MANUS vs ADDITIONAL PRIMORDIALSAGES bothreadings retained [3] rather than forcingonegenealogy. TRULY KNOW VIBHUTI MANIFESTATIONS YOGA POWER SOVEREIGNACTIVITY→UNWAVERINGYOGAJOIN NO DOUBT.",
+    "10.8–10.20 retain HIM ORIGINALL ALLPROCEED WISE KNOW→WORSHIP DEVOTEDBHAVA affectivedisposition; MIND HIM LIFE DEVOTED ENLIGHTEN EACH SPEAK CONTINUALLY SATISFIED DELIGHT; LOVEWORSHIP CONTINUALDEVOTION HE GIVES BUDDHIYOGA→HIM attainable divineinitiative notinsightwithoutdevotion. COMPASSION INDWELL THEIRBEING IGNORANCETIMIR DESTROY KNOWLEDGELAMP. ARJUNA SUPREMEBRAHMAN SUPREMEABODE HIGHESTPURIFIER ETERNAL DIVINEPERSON PRIMORDIALDEITY UNBORN ALLPERVADE/imperishablesourcehighestgoal10.12 then ALLSAGES NARADA ASITA DEVALA VYASA AND HIMSELF TESTIFY, trustnotendingquestions. ALLHISWORDS TRUE KESHAVA GODS DANAVAS NOTKNOW MANIFESTATION LORD. HIM ALONE KNOW SELF THROUGHSELF HIGHESTPERSON BEINGSOURCE BEINGSLORD GODGODS WORLDLORD, nextchaptervisiondivineselfrevelation. FULLY DESCRIBE MANIFESTATIONS WORLDSPERVADE REMAIN/FULLrequestvsnecessarilyselectivelist. HOW CONTINUALCONTEMPLATE KNOW YOGIN WHICH CONDITIONSFORMS THINK LORD/AGAINDETAIL YOGAVIBHUTI JANARDANA NECTARWORDS NO SATIATION. KRISHNA AGREES CHIEFEXAMPLES BESTKURUS NOEND EXTENT, notcompletefiniteinventory. HIM SELF ALLBEING HEARTS GUDAKESHA BEGIN MIDDLE END/universal foundation moreparticularfollowingexamples.",
+    "10.21–10.28 retain ALL NAMEDCLASS identifications: ADITYAS VISHNU/LIGHTS RADIANTSUN/MARUTS MARICHI/NAKSHATRAS MOON starsORlunarmansions alternatives; VEDAS SAMA/GODS VASAVA INDRA/SENSES MIND/LIVINGBEINGS CONSCIOUSNESS, distinguisheddeities ANDordinarylivingfunctions. RUDRAS SHANKARA=SHIVA notcommentator/RICHESLORD KUBERA amongYAKSHAS RAKSHASAS/VASUS FIRE/PEAKEDMOUNTAINS MERU. HOUSEHOLDPRIESTS CHIEF BRIHASPATI PARTHA/ARMYCOMMAND SKANDA/WATERBODIES OCEAN, priestwarcommandnature dimensions. GREATSAGES BHRIGU/UTTERANCES SINGLEOM/SACRIFICES JAPA RECITATION/IMMOVABLE HIMALAYA, inwardrepeatable andoutwardrecognisable. TREES ASHVATTHA PIPAL chapter15laterDIFFERENTCONTEXT/divinesagesNARADA/GANDHARVAS CHITRARATHA/PERFECTED KAPILA, properidentities retained notcollapsedalloneanonymousideal. HORSES UCCHAIHSHRAVAS NECTARIMMORTALITY BORN/GODS ASURAS OCEANCHURN/NOBLEELEPHANTS AIRAVATA SAMEM YTH/PEOPLE KING HIGHESTPOLITICALORDER claim unsoftened. WEAPONS THUNDERBOLT/WISHFULFILLINGCOW/KANDARPA GENERATIVE DESIREPOWER recalls7.11qualifier/SERPENTS VASUKI.",
+    "10.29–10.36 retain NAGAS ANANTA/WATERBEINGS VARUNA/ANCESTORS ARYAMAN/RESTRAINERS YAMA; DAITYAS PRAHLADA DEVOTEE INDAITYALINEAGE/RECKONERS TIME/ANIMALS LION/BIRDS VINATASON GARUDA. PURIFIERS WIND/WEAPONBEARERS RAMA/WATERCREATURES MAKARA VARIABLE TRADITIONAL IDENTIFICATION/GANGA JAHNAVI SAGEJAHNU name, not forcingcrocodileorwhale. CREATIONS BEGIN END MIDDLE ARJUNA/KNOWLEDGEFIELDS ADHYATMAVIDYA SELFKNOW/DEBATERS VADA REASONEDDISCUSSION AIM TRUTH, thoughtanddialogue asdivineexcellence. LETTERS SOUND A/COMPOUNDS DVANDVA COORDINATE preservingpairedgroupstanding/INEXHAUSTIBLETIME/ALLFACING SUSTAINER. DEATH TAKESALL ARISING YETTOBE/FEMININEPOWERS FAME PROSPERITY SPEECH MEMORY INTELLIGENCE STEADFASTNESS FORGIVE, feminineNAMES DIVINEPERSONIFICATIONS notassertingeverywomanhasallqualities. SAMACHANTS BRIHATSAMAN/METRES GAYATRI/MONTH MARGASHIRSHA/SEASONS FLOWERBEARINGSPRING literalcalendar notalteringmonths. DECEIVERS GAMBLING BRILLIANCE BRILLIANT VICTORY RESOLVE SATTVA GOODNESS STRENGTH VIGOUR, GAMBLING AND DECEPTION explicitly manifestations no sanitising.",
+    "10.37–10.42 retain VRISHNI VASUDEVA KRISHNA/PANDAVA DHANANJAYA ARJUNA/SAGES VYASA/INSPIREDPOETS USHANAS, speakerANDlistener included namedclasses. DISCIPLINERS DANDA ROD AUTHORITY PUNISHMENT/VICTORYSEEK SOUND POLICY/SECRETS SILENCE/KNOWERS KNOWLEDGE, punishmentauthoritystrategy kept direct. WHATEVERSEED ALLBEINGS HIM/NO MOVING UNMOVING COULDEXIST WITHOUTHIM ARJUNA/alldependence beyondselectexamples. NOEND DIVINEMANIFESTATIONS ENEMYSCORCHER ACCOUNT ONLYINDICATION extent, not claimexhaustivecatalogue. ANY DISTINCT SPLENDOUR BEAUTY FORCE Meaning vs SPLENDOUR PROSPERITY VIGOROUSPOWER Explanation bothforms retained/AMSHA PORTION HIS RADIANCE, no invented tiny-size qualifier/realcapacitydistinctions notablebutdependent notfullmeasureGod. WHATNEED ALLDETAIL ARJUNA SINGLEPORTION SELF WHOLEWORLD SUPPORT HE REMAINS, exceeds sumexamples/newArjuna nextchaptervisionrequest; singlepart notentireexhaustedworldidentification.",
+    "All3 complete Sources retain displayedDEVANAGARI generatedIAST gita-gita pinnedc6fce39595445768876ddbb8d1268a9c935e1d2b localtranscriptioncorrections/no modernupstreamtranslationscommentary/UNLICENSE. TELANG1882 SBE VIII ChapterX publicdomain sequence terminology comparison/originalEnglish Sanskrit-based prose translatedRussian notTelang reproduction. Classical Sanskrit10.6 SHANKARA VISHVANATHA different FOURANCIENT/MANUS groupings, originalEnglish prose translatedRussian not claimingnewRussianoriginal. All4URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "excerpt: 'Оригинальные переводы смысла и контекстные пояснения для всех 42 стихов о божественных проявлениях и практике узнавания.'",
+      "after": "excerpt: 'Русский перевод оригинальных английских изложений смысла и контекстных пояснений ко всем 42 стихам о божественных проявлениях и практике узнавания.'",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Приведённые здесь изложения смысла и пояснения являются оригинальным текстом, основанным на отображаемом санскрите, а не воспроизведением перевода Теланга.",
+      "after": "Приведённые здесь изложения смысла и пояснения переведены с оригинальных английских текстов, основанных на отображаемом санскрите, а не являются воспроизведением перевода Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "русский текст является оригинальным",
+      "after": "русский текст переведён с оригинального английского текста",
+      "occurrences": 1
+    },
+    {
+      "before": "единой частью себя самого",
+      "after": "одной частью себя самого",
+      "occurrences": 1
+    },
+    {
+      "before": "всякого злодеяния",
+      "after": "всякого неправедного поступка",
+      "occurrences": 2
+    },
+    {
+      "before": "непреходящести",
+      "after": "нетленности",
+      "occurrences": 1
+    },
+    {
+      "before": "из частицы моего сияния",
+      "after": "из части моего сияния",
+      "occurrences": 1
+    },
+    {
+      "before": "*Aṃśa*, «частица»",
+      "after": "*Aṃśa*, «часть»",
+      "occurrences": 1
+    },
+    {
+      "before": "единой частицей себя самого",
+      "after": "одной частью себя самого",
+      "occurrences": 1
+    },
+    {
+      "before": "лишь через частицу его силы",
+      "after": "лишь через часть его силы",
+      "occurrences": 1
+    },
+    {
+      "before": "жертвоприношение повторения",
+      "after": "жертвоприношение повторного произнесения",
+      "occurrences": 1
+    },
+    {
+      "before": "*Japa-yajña* помещает повторение",
+      "after": "*Japa-yajña* помещает повторное произнесение",
+      "occurrences": 1
+    },
+    {
+      "before": "великое водное существо",
+      "after": "крупное водное существо",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter10."
+}

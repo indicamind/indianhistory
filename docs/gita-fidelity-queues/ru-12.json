@@ -1,0 +1,125 @@
+{
+  "language": "ru",
+  "chapter": 12,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-12.md",
+  "translationSha256BeforeCorrections": "7c978303af20df9aa3319f22586f3da9b05c593cfd3b676003aebb5959e777b5",
+  "reviewedAtSourceCommit": "460622dc02678432859897de65b0a33c0addb9d9",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared all metadata, complete introduction, all20 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–10/11–20. Proposed corrections clarify English-intermediary provenance in excerpt/Explanation-method/Source2; imperishable rather than merely enduring in introduction12.1/3/4; surrender actions and meditate rather than placing actions as objects and merely thinking12.6; peace as inner composure rather than ambiguous world12.12; forgiving without added patience12.13; distressed rather than constrained/embarrassed12.15; repair negation grammar12.15/17 and remove invented excessive-rejoicing limitation from12.17 Explanation; equality of disposition rather than ungrammatical equal-to-enemy construction12.18. Proposals unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain20verses DEVOTION capacitiesPRACTICE CONDUCTDEVOTEDLIFE, comparisonKRISHNADEVOTEES vsIMPERISHABLEUNMANIFEST yogaMOSTACCOMPLISHED, definiteJUDGMENT difficultyUNMANIFEST successiveCONCENTRATION REPEATEDPRACTICE DEDICATEDACTION FRUITRELINQUISHMENT then dearDEVOTEEQUALITIES. Tags/methodMeaningEnglishintermediary/namedtraditionaldistinctions [1–3] unchanged. No English rewrite, originalSanskrit/IAST or factualqualifier change.",
+    "12.1–12.5 retain CONSTANTLYJOINEDKRISHNA worshippers vs IMPERISHABLEUNMANIFEST REALITY bestYOGAKNOWERS question follows11visiondevotioncommand; objectsinterpretedDIFFERENTLY notcollapsebothschools. KRISHNA definitejudgment MINDFIXEDHIM CONSTANTAPPLICATION HIGHESTTRUST FAITH MOSTFULLYJOINED first. ALL EIGHT12.3 attributes IMPERISHABLE INDESCRIBABLE UNMANIFEST ALLPERVADING INCONCEIVABLE UNCHANGING UNMOVING CONSTANT. SHANKARA identifiesUNMANIFESTBRAHMAN vsRAMANUJA SELF DISTINCTMATTER [3], sentenceCONTINUES12.4 ALLSENSES RESTRAIN EQUALUNDERSTANDINGEVERYWHERE DELIGHT WELFAREALLBEINGS theyTOOREACHHIMALONE. GREATERDIFFICULTY mindATTACHEDUNMANIFEST andEMBODIED attainmentDIFFICULT statedtwice, comparisonwith12.2 retained.",
+    "12.6–12.11 retain ALLACTIONSSURRENDERHIM HIMHIGHESTGOAL MEDITATEHIM WORSHIPUNDIVIDEDYOGA ananyaNOOTHERDIVIDINGAIM, sentencecontinues12.7 attentionHIM HESOON DELIVERER MORTALEXISTENCEOCEAN PARTHA mindABSORBED birthDEATHCYCLE. MINDHIMALONE UNDERSTANDINGHIM thereafterDWELLHIMALONE NODOUBT includesmindANDdiscernment. IFCANNOTSTEADYATTENTION DHANANJAYA attainHIM ABHYASAYOGA REPEATEDDIRECTINGMINDOBJECT firstALTERNATIVE. IFCANNOTEVENPRACTISE ACTIONFORHIM HIGHESTCONCERN PERFORMHISSAKE FULFILMENT nextmeans. IFCANNOTeventhis REFUGEHISYOGA GOVERNSELF FRUITSOFALLACTIONS RENOUNCE, everyresult selfrestraint bothretained.",
+    "12.12 retain explicitranking KNOWLEDGE ABOVE REPEATEDPRACTICE MEDITATION ABOVE KNOWLEDGE FRUITRELINQUISHMENT ABOVE MEDITATION PEACEIMMEDIATELYFOLLOWS, notrewritehierarchy. SHANKARA praiseFRUITRENUNCIATION forUNABLESUSTAINPRECEDINGDISCIPLINES vs RAMANUJA detachedACTION PREPARATION forKNOWLEDGEMEDITATION notYETMASTERED, literalranking ANDtwoexplanations [3]. 12.13–14 HATESNOBEING FRIENDLY COMPASSION NO POSSESSIVENESS EGOISM EVEN SUFFERINGHAPPINESS FORGIVING then ALWAYS CONTENT YOGADISCIPLINE SELFGOVERN FIRMRESOLVE MINDUNDERSTANDING OFFEREDHIM SUCHDEVOTEE DEAR, ethicalqualitiesANDdedication both notoneomitted.",
+    "12.15–12.17 retain BOTHdirections WORLDnotDISTRESSEDTHROUGHHIM HIMnotDISTRESSED BYWORLD; ELATION RESENTMENT Meaning vs INTOLERANCE Explanation sourcewordings keptdistinct; NOFEARAGITATION DEAR. FREEDEMANDS/EXPECTATIONS PURE CAPABLE IMPARTIAL UNTROUBLED RENOUNCEALLUNDERTAKINGS DEAR, allundertakingsnotnarrowtoselfishonly. NEITHEREXULT NORHATE NEITHERGRIEVE NORLONG, Explanation sourceNEITHERREJOICE NORDESIRE notinventonlyEXCESS; RELINQUISHGOODANDBAD DEARDEVOTED, bothgoodbad keptdirect.",
+    "12.18–12.20 retain EVEN ENEMYFRIEND HONOURDISHONOUR COLDHEAT HAPPINESSSUFFERING NOATTACHMENT sentencecontinues19 BLAMEPRAISE same RESTRAINTSPEECH Meaning vs SILENCE Explanation mauniSILENT, CONTENTWHATEVERCOMES WITHOUTFIXEDABODE aniketaNOFIXEDDWELLING STEADYUNDERSTANDING DEVOTION→DEAR. No erasing absencefixedhome or replacingwithmereinternalattachment. LIFE GIVINGDHARMA exactlyTAUGHT faithfullyFOLLOW withHIMHIGHESTAIM EXCEEDINGLYDEAR, Explanation NECTARLIKE FAITH PASTINSTRUCTIONSQUALITIEScollect intoPRACTICE.",
+    "All3 complete Sources retain pinnedclassical Sanskrit gita-gita c6fce39595445768876ddbb8d1268a9c935e1d2b Devanagari/generatedIAST/localtranscriptioncorrections/no upstreammoderntranslationscommentary/UNLICENSE; TELANG1882 SBEVIII ChapterXII publicdomain sequenceTERMINOLOGYcomparison/originalEnglishSanskritbasedprose translatedRussian notreproduction. SHANKARA RAMANUJA originalSanskritcommentaries contraryUNMANIFESTidentifications12.1–4 inform12.3, immediatepracticalsequence and12.12originalcommentaries, no modernresearchsitetranslations reproduced. All5URLs/numbers/citations/IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "Оригинальное изложение смысла и контекстуальное пояснение всех 20 стихов о",
+      "after": "Русский перевод оригинального английского изложения смысла и контекстуального пояснения всех 20 стихов о",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Приведённые здесь изложения смысла и пояснения представляют собой оригинальный текст, основанный на отображаемом санскрите, а не воспроизведение перевода Теланга.",
+      "after": "Приведённые здесь изложения смысла и пояснения переведены с оригинальных английских текстов, основанных на отображаемом санскрите, а не являются воспроизведением перевода Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "непреходящего",
+      "after": "нетленного",
+      "occurrences": 1
+    },
+    {
+      "before": "непреходящую",
+      "after": "нетленную",
+      "occurrences": 2
+    },
+    {
+      "before": "непреходящее",
+      "after": "нетленное",
+      "occurrences": 2
+    },
+    {
+      "before": "непреходящий",
+      "after": "нетленный",
+      "occurrences": 1
+    },
+    {
+      "before": "полагает все действия в меня",
+      "after": "вверяет мне все действия",
+      "occurrences": 1
+    },
+    {
+      "before": "размышляет обо мне",
+      "after": "созерцает меня",
+      "occurrences": 1
+    },
+    {
+      "before": "размышляют о нём",
+      "after": "созерцают его",
+      "occurrences": 1
+    },
+    {
+      "before": "Мир следует непосредственно за отказом.",
+      "after": "Покой следует непосредственно за отказом.",
+      "occurrences": 1
+    },
+    {
+      "before": "мир непосредственно следует за отказом",
+      "after": "покой непосредственно следует за отказом",
+      "occurrences": 1
+    },
+    {
+      "before": "и терпелив в прощении",
+      "after": "и прощает",
+      "occurrences": 1
+    },
+    {
+      "before": "Тот, от кого мир не испытывает стеснения и кто не испытывает стеснения от мира,",
+      "after": "Тот, кто не вызывает смятения в мире и сам не испытывает смятения от мира,",
+      "occurrences": 1
+    },
+    {
+      "before": "Преданный ни не тревожит мир, ни не тревожится от него.",
+      "after": "Преданный не тревожит мир и не тревожится из-за него.",
+      "occurrences": 1
+    },
+    {
+      "before": "который ни не ликует, ни не ненавидит, ни не скорбит, ни не жаждет",
+      "after": "который не ликует, не ненавидит, не скорбит и не жаждет",
+      "occurrences": 1
+    },
+    {
+      "before": "Преданный ни не радуется чрезмерно, ни не ненавидит, ни не скорбит, ни не желает",
+      "after": "Преданный не радуется, не ненавидит, не скорбит и не желает",
+      "occurrences": 1
+    },
+    {
+      "before": "Преданный равен к врагу и другу, почёту и бесчестию, холоду и жаре, удовольствию и боли и свободен от привязанности.",
+      "after": "Преданный ровно относится к врагу и другу, сохраняет ровность в почёте и бесчестии, холоде и жаре, удовольствии и боли и свободен от привязанности.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter12."
+}

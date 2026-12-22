@@ -1,0 +1,212 @@
+{
+  "language": "ru",
+  "chapter": 18,
+  "versePairs": 78,
+  "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-18.md",
+  "translationSha256BeforeCorrections": "c374143cff021d9d8282bd9ee968b3ba4cf41865e5ed7956f85580fd077ff87f",
+  "reviewedAtSourceCommit": "460622dc02678432859897de65b0a33c0addb9d9",
+  "completeProseCompared": true,
+  "comparedVersePairs": 78,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all78 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared metadata, whole introduction, all78 complete Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–13/14–26/27–39/40–52/53–65/66–78. Proposed corrections clarify English-intermediary provenance excerpt/both methods/Source2; generic relinquishment before the definitions rather than prematurely limiting all forms to fruits in introduction18.1/2/4, preserving explicit fruit-renunciation18.2/6/9–12; learned rather than wise18.2; conclusive rather than merely final sequential analysis18.13; cultivated understanding rather than manners18.16; agency/non-agency rather than action/voluntary inaction18.17/66/Source3; imperishability18.20/56 distinct from abiding18.62; realised understanding18.42; wrongdoing-incurrence collocation18.47; setting ASIDE rather than postponing18.51; actual domineering power rather than merely loveofpower18.53; repair both-who-and-greatness18.55 and divine mechanism/animate-object grammar18.61 while preserving direct mounted image in Meaning and as-though qualifier in Explanation; merit-producing rather than deserved deeds18.71; recovered remembrance18.73; Krishna speaking himself not attributing himself to feminine yoga18.75. Unapplied, source unchanged and uncounted.",
+    "Metadata/introduction retain78 concludingverses RENUNCIATION GRACE ARJUNADECISION, causesACTION knowledgeACTIONAGENT GUNAS FOURVARNADUTIES BRAHMAN DEVOTION REFUGE ARJUNAOBEY SANJAYA fortuneVICTORY KRISHNA BOWBEARINGARJUNA.18.1 MIGHTYARMED HRISHIKESHA KESHIDESTROYER separately SAMNYASA TYAGA truth;18.2 SAMNYASA LAYASIDE DESIREDRESULTACTIONS vsTYAGA FRUITSALLACTIONS notcollapseactionsresults.18.3 SOME actionFAULTY ABANDON vsOTHERS sacrificeGIVINGAUSTERITY NOTABANDON, HEJUDGES4–6. THREEFOLD TYAGA BHARATA TIGERMEN then sacrificeGIVINGAUSTERITY MUSTDO purifyUNDERSTANDING; EVENthose NOATTACHMENT NOCLAIMFRUITS FIRMCONSIDERED PARTHA.18.7 prescribedACTIONABANDON DELUSION TAMASIC UNFITTING;18.8 painfulBODYHARDSHIPFEAR ABANDON RAJASIC NOFRUITTRUErenunciation;18.9 OUGHTDOPRESCRIBED ARJUNA dutiesCARRIEDOUT ATTACHFRUITgivenup SATTVIC.18.10 CLARITY DISCERN NODOUBT neitherHATEdisagreeable norCLINGagreeable noattractionaversiondecision.18.11 EMBODIED CANNOT ALLACTIONCEASE fruitsGIVERUP RENOUNCER bodilyactivitycontinues;18.12 THREEFRUITS UNWANTED WANTED MIXED AFTERDEATH NOTRELINQUISHERS NEVERRENOUNCERS.",
+    "18.13–18.22 retain FIVECAUSES everyACTION CONCLUSIVE SANKHYAan alysis MIGHTYARMED;18.14 BODILYBASIS AGENT INSTRUMENTS SENSES MANYEFFORTS VITALBREATHFUNCTIONS FIFTHDIVINE daiva PRESIDINGPOWERS OR LORDGOVERNANCE [3], preparesnotSOLESELFCAUSE.18.15 BODY SPEECH MIND RIGHT ORWRONG ALLFIVE.18.16 ISOLATEDSELF ALONEAGENT FALSEVIEW UNCULTIVATEDUNDERSTANDING.18.17 NOEGOISTICCLAIM UNSTAINEDUNDERSTANDING EVENKILLINGTHESEPEOPLE NEITHERKILLS NORBOUND literalclaimunsoftened; SHANKARA ULTIMATENONAGENCY vsRAMANUJA INDIVIDUALDEPENDENTAGENCY INDWELLINGLORD [3] nofalseequivalence.18.18 KNOWLEDGE KNOWABLE KNOWER THREEIMPULSES vs INSTRUMENT ACTION AGENT THREECONSTITUTION distinguishesprecedingknowingfromdoing.18.19 knowledgeACTIONAGENT EACH THREEGUNAS then20 SATTVIC ONEIMPERISHABLEREALITY ALLBEINGS UNDIVIDEDINDIVIDED SHANKARA ONEUN DIVIDEDSELF vs RAMANUJA COMMONIMPERISHABLENATURE INDIVIDUALSELVES [3].21 RAJASIC MANYSEPARATEREALITIES EACHSEPARATECONSTITUTION;22 TAMASIC ONE LIMITEDTHING ASWHOLE NOSOUNDREASON NOREALITYGRASP CONFINEDSCOPE.",
+    "18.23–18.32 retain SATTVICACTION PRESCRIBED DUTY NOATTACH ATTRACT AVERT FRUITDESIRE, kindANDperformer; RAJASIC MUCHSTRAIN DESIREDOBJECTS OREGOISTICSELFASSERTION; TAMASIC DELUSION noCONSEQUENCES LOSS INJURY CAPACITY consideration. AGENTS26 SATTVIC NOATTACH EGOBOAST PERSEVERE ENTHUSIASM UNCHANGED SUCCESSFAILURE;27 RAJASIC ATTACHED FRUITSEEK GREED INJURY IMPURE ELATIONGRIEF;28 TAMASIC UNCOLLECTED UNCULTIVATED OBSTINATE DECEIT MALICE LAZY DESPOND ENDLESSDELAY.29 BUDDHI DHRTI eachTHREE fullySEPARATE DHANANJAYA.30 SATTVIC UNDERSTAND ENGAGEWITHDRAW SHOULDNOTSHOULD DANGERSECURITY BONDAGELIBERATE;31 RAJASIC DHARMAADHARMA shouldNOTSHOULD INACCURATE vs32 TAMASIC DARKNESS ADHARMAASDHARMA ALLREVERSED directinversion.",
+    "18.33–18.40 retain SATTVICPERSEVERANCE UNWAVERING YOGA MINDACTIVITY VITALBREATH SENSES HELD; RAJASIC holdsDHARMA PLEASURE MATERIALGAIN withATTACHMENT FRUITSEEK allthreeaims; TAMASIC UNDISCERNING CANNOTLETGO SLEEP FEAR GRIEF DESPONDENCY CONCEIT. THREEHAPPINESS36 PRACTICEDELIGHT ENDSUFFER continues37 SATTVIC POISONFIRST NECTAROUTCOME fromCLARITYSELFUNDERSTAND initialdisciplinehard;38 RAJASIC SENSEOBJECTCONTACT NECTARFIRST POISONEND reverse;39 TAMASIC DELUDESELF BEGIN ANDTHROUGHOUT SLEEP INDOLENCE HEEDLESSNESS, enduringdelusion notimperishability.40 NOBEING ON EARTH OR GODSHEAVEN FREE THREENATUREBORNGUNAS includeshumanDIVINE closesclassifications.",
+    "18.41–18.48 retain FOURNAMEDVARNAS BRAHMIN KSHATRIYA VAISHYA SHUDRA dutiesDIVIDED OWN NATUREBORNGUNAS svabhava enemySCORCHER no replacingassigneddutieswithmodernchoice.42 BRAHMIN CALM SENSERESTRAINT AUSTERITY PURITY PATIENCE STRAIGHT KNOWLEDGE REALISEDUNDERSTAND FAITHSACREDTEACHING JNANA VIJNANA ASTIKYA affirmation.43 KSHATRIYA COURAGE VIGOUR PERSEVERANCE CAPABLE NOTRETREATBATTLE GENEROUS GOVERNCAPACITY ARJUNAVARNA explicit.44 VAISHYA AGRICULTURE CATTLETENDING TRADE SHUDRA SERVICE bothOWNNATURE, no reinterpretationtoeveryoneinterchangeableoccupations.45 OWNRESPECTIVEWORK DEVOTION FULFILMENT afterfourvarnas;46 WORSHIP THROUGHOWNWORK BEINGALLSOURCE ALLPERVADES→FULFILMENT.47 OWN DHARMA IMPERFECT BETTER OTHERWELLPERFORMED NATUREWORK NOWRONGDOING Meaning NOSIN Explanation, sequence41–44/46 retained.48 DO NOTABANDON NATUREBORNWORK EVENFAULTS ALLUNDERTAKINGS FAULT AS FIRE SMOKE, faultsnotreasonabandon.",
+    "18.49–18.57 retain UNDERSTANDINGUNATTACHEDEVERYWHERE SELFGOVERN NOCRAVING RENUNCIATION HIGHESTFREEDOMACTION nai skarmyasiddhi thenBRAHMAN briefCULTMINATIONKNOWLEDGE.51 PURIFIEDUNDERSTAND SELFCONTROL PERSEVERANCE SENSEOBJECTS SOUND relinquish ATTRACTIONAVERSION SETASIDE;52 SOLITUDE EATLIGHT SPEECHBODYMINDGOVERN ALWAYS MEDITATIONYOGA FIRMDISPASSION;53 EGO DOMINEERINGPOWER ARROGANCE DESIRE ANGER POSSESSIVENESS giveup NOMINE PEACE→FITESTABLISHBRAHMAN, all renunciations sentence51–53.54 BRAHMAN SERENE CLEARSELF NEITHERGRIEVE NORCRAVE EQUALALL→SUPREMEDEVOTION;55 DEVOTION→TRULYKNOW WHOHIM HOWGREAT→ENTERHIM allstages.56 EVENALWAYSALLACTIONS PERFORM REFUGEHIM→ETERNALIMPERISHABLESTATE HISGRACE continuingactionexplicit;57 MENTALLYALLACTIONENTRUSTHIM HIMHIGHESTAIM BUDDHIYOGARELY ATTENTIONCONSTANTHIM.",
+    "18.58–18.66 retain ATTENTIONHIM GRACE CROSSALLDIFFICULTIES vs EGOREFUSELISTEN→LOST RUIN, bothoutcomesnotsofteningwarning.59 EGODECISION IWILLNOTFIGHT FUTILE natureIMPELS reverses2.9;60 NATUREBORNOWNWORK BOUND EVENUNWILLINGLY WILLDO NOWDELUSIONREFUSE natureCOMPELSFIGHT.61 LORD ALLHEARTS ALLBEINGS REVOLVE MAYA MOUNTEDMECHANISM, divinegovernance precededcompulsion then62 HIM ALONE REFUGE WHOLEBEING GRACE HIGHESTPEACE ABIDINGSTATE enduringnotimperishableterminology.63 MORESECRETTHANSECRETKNOWLEDGE FULLREFLECT THENACTASCHOOSE directconsiderationchoice despitepreviouscompulsion bothclaimsretained.64 SUPREMEWORD MOSTHIDDEN AGAIN HEDEEPLYDEAR WELFARE.65 MINDHIM DEVOTEE WORSHIP BOW HIM ALONECOME TRUEPROMISE DEAR repeats9.34.66 ALLDHARMAS RELINQUISH HIM ALONEREFUGE ALLWRONGDOING Meaning ALLSINS Explanation LIBERATE DONOTGRIEVE; SHANKARA ABANDONACTIONS ESTABLISHSELFKNOWLEDGE vs RAMANUJA surrenderAGENCYFRUITS CONTINUEDEDICATEDDUTIES AND BURDENSOMEEXPIATORYRITES GIVEUP RELYLORD [3] distinctnotcollapseoneschool.",
+    "18.67–18.78 retain NEVERTRANSMIT FOUR NOAUSTERITY NODEVOTION UNWILLINGLISTEN FAULTFINDHIM restrictionsspecific; TEACH HIGHESTSECRET AMONGDEVOTEES HIGHESTDEVOTION CERTAINCOMEHIM nooneHUMAN dearerSERVICE norEARTHDEARERfuture. STUDYDHARMICDIALOGUE worshipKNOWLEDGESACRIFICE HISJUDGMENT; EVENHEAR TRUST NOHOSTILITY FREED BLESSEDWORLDS MERITORIOUSACTIONS faithabsencehostilefaultfindqualify. QUESTION singleATTENTION DELUSIONIGNORANCEDESTROY DHANANJAYA PARTHA back2.7; ARJUNA DELUSIONGONE GRACE RECOVERREMEMBRANCE ACHYUTA FIRMNODOUBT IWILLDOWHATYOUSAY reversesrefusalfight. SANJAYA DHRITARASHTRA WONDERDIALOGUE VASUDEVA GREATSOULPARTHA HAIRSONEND; VYASAGRACE HEARD SUPREMESECRET YOGA DIRECTKRISHNA LORDYOGA HIMSELFSPEAKING. REPEATEDSACREDDIALOGUEREMEMBRANCE KESHAVA ARJUNA→REPEATEDJOY; HARI WONDROUSUNIVERSALFORM11 rememberedAMAZEMENTJOY. WHEREKRISHNALORDYOGA PARTHABOWBEARER→FORTUNE VICTORY FLOURISH STEADFASTRIGHTPOLICY SANJAYACONVICTION notuniversalunattributedsitefact, ARMEDACTION linkdirect.",
+    "All3 complete Sources retain pinnedclassicalSanskrit gita-gita c6fce39595445768876ddbb8d1268a9c935e1d2b Devanagari/generatedIAST/localtranscriptioncorrections/no importedupstreammoderntranslationscommentary/Unlicense; TELANG1882 SBEVIII ChapterXVIII publicdomainsequenceTERMINOLOGYcomparison/originalEnglishSanskritprose translatedRussian notTelangreproduction. OriginalSanskrit SHANKARA RAMANUJA DISTINCTAGENCY UNITYKNOWLEDGE RELINQUISH18.66 comparisonnotoneDOCTRINE. All8URLs includingfivecauses18.14 agency18.16 knowledge18.20 refuge18.66, allnumbers/citations/IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "Оригинальное изложение смысла и подробное контекстное пояснение всех 78 стихов",
+      "after": "Русский перевод оригинального английского изложения смысла и подробного контекстного пояснения всех 78 стихов",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждый раздел **Смысл** передаёт по-русски санскритский текст.",
+      "after": "Каждый раздел **Смысл** передаёт по-русски английский перевод санскритского текста.",
+      "occurrences": 1
+    },
+    {
+      "before": "Каждое **Пояснение** следует утверждениям, терминам и доводам стиха.",
+      "after": "Каждое **Пояснение** представляет собой русский перевод английского пояснения, следующего утверждениям, терминам и доводам стиха.",
+      "occurrences": 1
+    },
+    {
+      "before": "Приведённые здесь изложения смысла и пояснения написаны заново на основе отображаемого санскрита, а не воспроизводят перевод Теланга.",
+      "after": "Приведённые здесь изложения смысла и пояснения переведены с оригинальных английских текстов, основанных на отображаемом санскрите, а не воспроизводят перевод Теланга.",
+      "occurrences": 1
+    },
+    {
+      "before": "различает отречение и оставление плодов",
+      "after": "различает отречение и оставление",
+      "occurrences": 1
+    },
+    {
+      "before": "об отречении и оставлении плодов",
+      "after": "об отречении и оставлении",
+      "occurrences": 1
+    },
+    {
+      "before": "*tyāga*, оставление плодов",
+      "after": "*tyāga*, оставление",
+      "occurrences": 1
+    },
+    {
+      "before": "Мудрые понимают отречение",
+      "after": "Учёные понимают отречение",
+      "occurrences": 1
+    },
+    {
+      "before": "описывают оставление плодов как отказ",
+      "after": "описывают оставление как отказ",
+      "occurrences": 1
+    },
+    {
+      "before": "об оставлении плодов",
+      "after": "об оставлении",
+      "occurrences": 3
+    },
+    {
+      "before": "Оставление плодов, тигр среди мужей",
+      "after": "Оставление, тигр среди мужей",
+      "occurrences": 1
+    },
+    {
+      "before": "в завершающем разборе санкхьи",
+      "after": "в окончательном разборе санкхьи",
+      "occurrences": 1
+    },
+    {
+      "before": "к санкхье — завершающему учению",
+      "after": "к санкхье — окончательному учению",
+      "occurrences": 1
+    },
+    {
+      "before": "понимание этого человека не было воспитано",
+      "after": "понимание этого человека не было развито",
+      "occurrences": 1
+    },
+    {
+      "before": "невоспитанного понимания",
+      "after": "неразвитого понимания",
+      "occurrences": 1
+    },
+    {
+      "before": "через высшее недеяние «я»",
+      "after": "через отсутствие у «я» роли деятеля на высшем уровне",
+      "occurrences": 1
+    },
+    {
+      "before": "Рамануджа объясняет индивидуальное деяние как зависимое от пребывающего внутри Господа.",
+      "after": "Рамануджа объясняет, что роль индивидуального «я» как деятеля зависит от пребывающего внутри Господа.",
+      "occurrences": 1
+    },
+    {
+      "before": "непреходящую",
+      "after": "нетленную",
+      "occurrences": 3
+    },
+    {
+      "before": "непреходящего состояния",
+      "after": "нетленного состояния",
+      "occurrences": 2
+    },
+    {
+      "before": "постигнутое понимание и доверие",
+      "after": "понимание, обретённое на опыте, и доверие",
+      "occurrences": 1
+    },
+    {
+      "before": "постигнутое понимание и веру",
+      "after": "понимание, обретённое на опыте, и веру",
+      "occurrences": 1
+    },
+    {
+      "before": "постигнутое понимание;",
+      "after": "понимание, обретённое на опыте;",
+      "occurrences": 1
+    },
+    {
+      "before": "не навлекает на себя проступка",
+      "after": "не совершает проступка",
+      "occurrences": 1
+    },
+    {
+      "before": "откладывая влечение и отвращение",
+      "after": "отбрасывая влечение и отвращение",
+      "occurrences": 1
+    },
+    {
+      "before": "властолюбие",
+      "after": "силовое господство",
+      "occurrences": 2
+    },
+    {
+      "before": "как кто он есть, так и его величие",
+      "after": "и то, кто он есть, и его величие",
+      "occurrences": 1
+    },
+    {
+      "before": "заставляя все существа вращаться посредством своей майи, словно посаженных на механизм",
+      "after": "заставляя всех существ, посаженных на механизм, вращаться посредством своей майи",
+      "occurrences": 1
+    },
+    {
+      "before": "пребывающего состояния",
+      "after": "непреходящего состояния",
+      "occurrences": 2
+    },
+    {
+      "before": "вручение деяния и плодов",
+      "after": "отказ от притязания на роль деятеля и на плоды",
+      "occurrences": 1
+    },
+    {
+      "before": "чьи дела заслуженны",
+      "after": "чьи дела приносят заслугу",
+      "occurrences": 1
+    },
+    {
+      "before": "кто совершает заслуженные дела",
+      "after": "кто совершает дела, приносящие заслугу",
+      "occurrences": 1
+    },
+    {
+      "before": "я обрёл память, Ачьюта",
+      "after": "я вновь обрёл память, Ачьюта",
+      "occurrences": 1
+    },
+    {
+      "before": "изрекающего её самого",
+      "after": "который сам её изрекал",
+      "occurrences": 1
+    },
+    {
+      "before": "различные толкования деяния, единства",
+      "after": "различные толкования роли деятеля, единства",
+      "occurrences": 1
+    },
+    {
+      "before": "[деяние, 18.16]",
+      "after": "[роль деятеля, 18.16]",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter18 or the full Russian edition."
+}

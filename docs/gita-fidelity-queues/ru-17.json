@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "460622dc02678432859897de65b0a33c0addb9d9",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared metadata, whole introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–14/15–28. Proposed corrections translate broad title discipline rather than only austerity; clarify English-intermediary provenance excerpt/both methods/Source2; commitment rather than diligence17.1; ranked worship hierarchy rather than neutral distribution17.4; failure to follow sacrificial requirements rather than being free of the requirements17.13; explicit RECITATION not possibly silentreading17.15; SERENITY rather than CLARITY of mind17.16; NO WORTH rather than idiomatically potentially PRICELESS17.28. All proposals unapplied; manuscript unchanged and uncounted.",
+    "Directly compared metadata, whole introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–14/15–28. Applied corrections translate broad title discipline rather than only austerity; clarify English-intermediary provenance excerpt/both methods/Source2; commitment rather than diligence17.1; ranked worship hierarchy rather than neutral distribution17.4; failure to follow sacrificial requirements rather than being free of the requirements17.13; explicit RECITATION not possibly silentreading17.15; SERENITY rather than CLARITY of mind17.16; NO WORTH rather than idiomatically potentially PRICELESS17.28. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain FAITH FOOD SACRIFICE AUSTERITY GIVING OM TAT SAT, ARJUNA asks FAITHFULWORSHIP withoutSCRIPTURALRULES, THREEFAITHS SATTVARAJASTAMAS classifications allpractices, endWITHOUTFAITH ASAT NOFRUITHEREAFTERHERE.17.1 SETASIDESCRIPTURE FAITHWORSHIP conditionwhichGUNA follows16authority;17.2 EMBODIEDFAITH THREE ownDISPOSITION svabhava, notfreeassumption universalanyfaithsame.17.3 FAITHmatchesINNERCONSTITUTION PERSON MADEFAITH whateverFAITH HEIS, sattvahereINNERDISPOSITION notjustoneSATTVICguna.17.4 SATTVIC GODS RAJASIC YAKSHARAKSHASA TAMASIC DEPARTEDSPIRITS BEINGHOSTS explicitlyrankedobjects.",
     "17.5–17.10 retain DREADFULAUSTERITIES UNSCRIPTURAL PRETENCE EGO DESIRE ATTACHFORCE, continuation6 SENSELESS TORMENTBODYELEMENTS ANDINDWELLINGKRISHNA DESTRUCTIVEASURICRESOLVE, condemnauthorisationANDinjury notinferredapproval.17.7 FOOD PREFERENCES SACRIFICE AUSTERITY GIVING EACH THREE modes qualitiesMOTIVESwheregiven.17.8 completeLIFE VITALITY STRENGTH HEALTH HAPPINESS SATISFACTION plusJUICY NOURISH SUSTAIN PLEASE SATTVIC preferred sourceclaims directly.17.9 EXCESSIVELY BITTER SOUR SALTY HOT PUNGENT DRY BURNING RAJASIC→PAIN DISTRESS ILLNESS exactqualifierexcessnotallspiciness.17.10 FOOD TOO LONG TASTELOST PUTRID STALE OTHERLEFTOVERS RITUALLYIMPURE TAMASIC ucchishtaMEALLEAVINGS amedhyaIMPURE UNSUITABLESACRIFICE, physicaldeteriorationANDritualcategories noerasure.",
     "17.11–17.14 retain SATTVICSACRIFICE prescribedRULE NOREWARD MIND OUGHTBE OFFERED BOTHobservanceANDmotiverequired; RAJASICREWARD ORDISPLAY claimsRELIGIOUSSTANDING; TAMASIC lacksALL prescribedPROCEDURE FOODDISTRIBUTION MANTRAS GIFTSOFFICIANTS DAKSHINA FAITH. BODILYAUSTERITY HONOURGODS TWICEBORN TEACHERSWISE PURE STRAIGHT BRAHMACHARYA NONINJURY, twicebornBRAHMIN KSHATRIYA VAISHYA ENTITLEDVEDICINITIATION andexplicitSEXUALCONTINENCE preserveddirect notmodernreframingclasseligibility.",
@@ -95,5 +95,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter17."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "567ae83fdd9fbb3a88f051a6f7fea1f9f40753186f10349e71623cca7e0e3af1",
+  "correctionsAppliedAtCommitBaseline": "e6896580b9218a594f10f99bf97915f1cea22cb2"
 }

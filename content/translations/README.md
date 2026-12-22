@@ -111,13 +111,11 @@ credits, local WebP/JPEG assets and the image viewer also work offline. See the
 
 `persecution-of-hindus` is a separate root theme with its name and description translated into all 33 editions. The published Firuz Shah Tughlaq persecution article belongs to it in every edition. Relevant Ghazni review drafts carry the same theme without being published or translated; the parent series guide supplies their theme listing.
 
-
 ## Veer Savarkar personality draft, 19 November 2026
 
 The new `veer-savarkar` profile has its name, date range, summary and portrait alt text authored in all 33 translation editions. All 576 required site strings remain complete. The detailed English timeline has **85 illustrated bubbles** and **32 numbered source records**, under `content/drafts/articles/veer-savarkar-life-story.md`. Review it at `/personality/veer-savarkar?dev=true&lang=en`.
 
 The narrative, chapter dates, image descriptions and source notes await explicit English approval before translation or publication. They are excluded from normal and localized views and the offline extension; the translated catalogue entry and historical portrait are available independently. The existing 462 approved personality timeline translations remain unchanged. See the [Savarkar review notes](../drafts/savarkar-personality-review.md) for coverage and provenance.
-
 
 ## Indian Scriptures reader, 26 November 2026
 
@@ -141,9 +139,9 @@ After removal of the previous translations, the user explicitly requested transl
 
 The inventory contains all 18 chapters in all 34 translation languages, including freshly authored Hebrew: 612 manuscripts and 23,834 verse meaning/explanation pairs. English and original Sanskrit remain unchanged. Structural completeness does not establish full semantic fidelity.
 
-Current checkpoint: Russian Chapters 8–9 are fully compared, corrected, committed and website-verified, covering all 62 complete verse pairs, metadata, introductions and complete Sources. Source `460622dc02` passed all 309 tests, translation checks, the full committed-source production build, all 612 Gita manuscript checks, all 630 payload comparisons and 22,376 actual searches. Every complete Meaning and Explanation across all 18 Persian/German/Thai/Indonesian/Nepali/Japanese/Hebrew chapters and Russian Chapters 1–9 was searched in normal and dev modes. All 665 Gita social previews and complete corrected Russian Chapters 8–9 local HTTP payloads match. Semantic review covers 477 manuscripts and 18,598 verse pairs; 135 manuscripts and 5,236 pairs remain across 8 unfinished editions. Twenty-six of 34 Gita editions are fully reviewed, with all existing edition capstone commits preserved, including Persian source `7e10adf494`. Next is Russian Chapter 10. The shared all-34-language gate publishes all 18 Gita chapters. English and original Sanskrit/IAST remain unchanged. Independent newer Sanskrit-learning and offline-extension app/interface edits, separate article translations and unapproved drafts remain untouched and excluded from the committed-source verification; the newer working app is not claimed verified. Historical offline evidence retains its earlier boundary after independent extension removal.
+Current checkpoint: Russian Chapters 10–18 are fully compared and corrected, covering all 329 complete verse pairs, metadata, introductions and complete Sources. Their source commit and website checks remain. Semantic review covers 486 manuscripts and 18,927 verse pairs; 126 manuscripts and 4,907 pairs remain across 7 unfinished editions. Previous verification retains 477 manuscripts and 26 fully reviewed Gita editions, including all 18 Persian chapters and Russian Chapters 1–9. Existing edition capstone commits are preserved. Next is Turkish Chapter 1. The shared all-34-language gate publishes all 18 Gita chapters. English and original Sanskrit/IAST remain unchanged. Independent uncommitted application, Sanskrit-learning, offline-extension and separate article work and unrelated drafts are excluded from committed-source verification. Historical offline evidence retains its earlier boundary after independent extension removal.
 
-The current structural audit covers all 612 files and 23,834 verse pairs for source hashes, Sanskrit-source identifiers, verse order, paragraph coverage, citation markers and exact reference URLs. Every required Gita manuscript now exists and compiles. These integrity checks do not prove semantic fidelity of the 135 manuscripts still awaiting complete review.
+The current structural audit covers all 612 files and 23,834 verse pairs for source hashes, Sanskrit-source identifiers, verse order, paragraph coverage, citation markers and exact reference URLs. Every required Gita manuscript now exists and compiles. These integrity checks do not prove semantic fidelity of the 126 manuscripts still awaiting complete review.
 
 The following review history records earlier checkpoints and findings; the current inventory and coverage are stated above.
 
@@ -204,24 +202,6 @@ At the 39-file checkpoint, all 296 unit tests and `npm run check-translations` p
 The next direct-authorship batch adds complete Italian, Indonesian and Malay editions of Chapter 2, with all 72 meaning/explanation pairs in each edition. This adds 216 pairs, bringing the Chapters 1–2 total to 2,199 across 42 files. Review preserves the self/body distinction, the two named interpretations in 2.12, duty and battle, heaven and sin, all action/inaction instructions in 2.47, and the longer discussions of restraint, devotion and steady wisdom. All nine Chapter 2 editions pass the chapter validator. The user subsequently set the endpoint of this goal at Chapter 2: finish its remaining 24 languages, then stop. Chapter 3 and later manuscripts written by other agents have not been edited here.
 
 At this nine-language Chapter 2 checkpoint, all 296 unit tests and `npm run check-translations` passed, and the full root build produced the website and offline extension ZIP. The detailed manuscript audit covers only this thread’s Chapters 1–2 scope: all 42 files and 2,199 verse pairs pass metadata, source-hash, localized-heading, verse-order, paragraph-coverage, citation and source-URL checks. The generated source, web and offline assets retain all 701 Sanskrit/IAST verses, all 18 unchanged approved English chapters, localized Chapter 1 and the pending Chapter 2 gate. Other agents’ later chapters were checked only for compatibility with the existing build validation and presence of released assets. All 34 article/blog/search collections remain complete. The ZIP was separately checked for original verse coverage, released asset coverage, the Chapter 2 gate, disabled outbound source navigation and draft isolation. Existing bundle/style budget warnings remain; no routing or extension-build code was changed by this batch.
-
-Russian Chapter 10: metadata, introduction, all 42 complete Meaning/Explanation pairs and all 3 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-10.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 11: metadata, introduction, all 55 complete Meaning/Explanation pairs and all 2 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-11.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 12: metadata, introduction, all 20 complete Meaning/Explanation pairs and all 3 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-12.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 13: metadata, introduction, all 35 complete Meaning/Explanation pairs and all 3 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-13.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 14: metadata, introduction, all 27 complete Meaning/Explanation pairs and all 3 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-14.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 15: metadata, introduction, all 20 complete Meaning/Explanation pairs and all 5 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-15.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 16: metadata, introduction, all 24 complete Meaning/Explanation pairs and all 2 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-16.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 17: metadata, introduction, all 28 complete Meaning/Explanation pairs and all 3 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-17.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
-
-Russian Chapter 18: metadata, introduction, all 78 complete Meaning/Explanation pairs and all 3 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/ru-18.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
 
 Turkish Chapter 1: metadata, introduction, all 47 complete Meaning/Explanation pairs and all 3 complete Sources are compared in full. SHA-bound proposed corrections are saved in `docs/gita-fidelity-queues/tr-01.json`. The manuscript remains unchanged and uncounted until its corrections are applied, committed and verified.
 

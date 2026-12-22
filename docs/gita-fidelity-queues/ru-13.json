@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "460622dc02678432859897de65b0a33c0addb9d9",
   "completeProseCompared": true,
   "comparedVersePairs": 35,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared metadata, whole introduction including numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–12/13–24/25–35. Proposed corrections clarify English-intermediary provenance in excerpt/both methods/Source2; person rather than specifically human being in introduction; knower identity rather than personality13.4; repeated rather than constant contemplation13.9; lights generally rather than narrowly celestial luminaries13.18; meditation rather than general concentration13.25–26; imperishable rather than merely enduring13.29/32; non-agency rather than voluntary abstention13.30 and broken neither/nor grammar in introduction13.32. Source unchanged, corrections unapplied and uncounted.",
+    "Directly compared metadata, whole introduction including numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–12/13–24/25–35. Applied corrections clarify English-intermediary provenance in excerpt/both methods/Source2; person rather than specifically human being in introduction; knower identity rather than personality13.4; repeated rather than constant contemplation13.9; lights generally rather than narrowly celestial luminaries13.18; meditation rather than general concentration13.25–26; imperishable rather than merely enduring13.29/32; non-agency rather than voluntary abstention13.30 and broken neither/nor grammar in introduction13.32. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain fieldKNOWER embodimentKNOWLEDGE NATURE EXPERIENCER LIBERATION, BODYFIELD constituentsQUALITIESKNOWLEDGE BRAHMAN actionNATURE selfNEITHERACTSNORSTAINED. Explicit localARJUNAQUESTION13.1 makes35VERSES; editionsOMITorUNNUMBERQUESTION KrishnaREPLY13.1 laterreferencesONELOWER, not renumbering local sources. 13.1 THREEPAIRS NATURESPIRIT FIELDKNOWER KNOWLEDGEKNOWABLE notassumingidentical, liberationguide firstanswer13.2. BODYFIELD CONSCIOUSSELFKNOWER bodilySENSATIONS ACTIONSCHANGES known kshetra/kshetrajna.13.3 HIMALSO EVERYFIELD BHARATA knowledgebothtrue; SHANKARA ONESELF appearingmanyBODYLIMITS vs RAMANUJA individualSELVES distinctLORD KNOWSGOVERNSALL [3].13.4 NATURE MODIFICATIONS ORIGINS KNOWERIDENTITY POWERS fullannouncedscope.13.5 SAGES VARIEDSACREDHYMNS FIRMLYREASONEDBRAHMANSTATEMENTS brahma-sutra-pada mayFORMULATIONS identificationBRAHMASUTRAS furtherquestion, inheritedteachingANDargument.",
     "13.6–13.12 retain ALLfieldconstituents FIVEGREATELEMENTS EGO UNDERSTANDING UNMANIFEST TEN SENSES =FIVEPERCEPTION FIVEACTION plusONEMIND FIVEOBJECTS notknower; DESIRE AVERSION PLEASURE PAIN BODILYAGGREGATE AWARENESSWITHINIT SUSTAININGRESOLVE allfieldchanges. HUMILITY NOPRETENCE NONINJURY PATIENCE STRAIGHTFORWARD TEACHERSERVICE PURITY STEADY SELFRESTRAINT; DISPASSIONSENSEOBJECTS NOEGO repeatedBIRTHDEATHOLDAGEILLNESS sufferingLIMITATION recognition conditionsknowledge. NONATTACH CHILDREN SPOUSE HOME anabhishvangaNOINTENSECLING evenDESIREDUNDESIREDEVENTS noterasingfamilydetachment; UNSWERVINGKRISHNADEVOTION UND IVIDED NOOTHEROBJECT SECLUSION LITTLEDELIGHTCROWDEDSOCIALCOMPANY. CONSTANCY SELFKNOWLEDGE INSIGHTPURPOSE REALITYKNOWLEDGE ENTIRELIST13.8KNOWLEDGE otherwiseIGNORANCE preparesrealisationLIBERATION.",
     "13.13–13.19 retain KNOWABLE knowledgeIMMORTALITY BEGINNINGLESSSUPREMEBRAHMAN NEITHER SAT NOR ASAT beingNONBEING termsnotdefinechangingobjects; anadimatparam ALTERNATIVEGRAMMAR supremeBRAHMAN vsrelationKRISHNA noforcingone. HANDS FEET EYES HEADS MOUTHS EARS EVERYWHERE encompassALLWORLD notsinglebody EVERYFIELDKNOWER; appearsEVERYSENSEFUNCTIONS butNO SENSES UNATTACHED SUSTAINALL FREEQUALITIES YETEXPERIENCESQUALITIES simultaneousclaims notnaturebound. OUTSIDEINSIDE ALL movingUNMOVING SUBTLE hardKNOW FARANDVERYNEAR notlocallimit; UNDIVIDED appearsDIVIDED sustainingABSORBING dissolution PRODUCINGrenewedcreation sameREALITY. LIGHTevenLIGHTS BEYONDDARK KNOWLEDGE KNOWABLE KNOWLEDGEGOAL EVERYHEART, notrestrictlighttostars. FIEL DKNOWLEDGEKNOWABLEbriefexplained DEVOTEEUNDERSTANDS fitATTAINHISSTATE knowledgeANDdevotion.",
@@ -131,5 +131,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter13."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "d5863ac20eaaa8234dd09c5329b0d59b2b7368ccf5841e3086c42e3677aff80d",
+  "correctionsAppliedAtCommitBaseline": "e6896580b9218a594f10f99bf97915f1cea22cb2"
 }

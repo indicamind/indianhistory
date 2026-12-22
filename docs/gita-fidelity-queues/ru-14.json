@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "460622dc02678432859897de65b0a33c0addb9d9",
   "completeProseCompared": true,
   "comparedVersePairs": 27,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared metadata, whole introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–14/15–27. Proposed corrections clarify English-intermediary provenance excerpt/both methods/Source2; imperishability rather than mere endurance in embodied-self introduction14.5 and Brahman14.27 Meaning, deliberately preserving ENDURING dharma wording in14.27 Explanation; repair missing negative particles in14.22 Explanation which otherwise says hates and longs; SELF-DRIVEN rather than narrower morally selfish undertakings14.25, and undertakings rather than potentially commercial enterprises. Proposals unapplied; manuscript unchanged and uncounted.",
+    "Directly compared metadata, whole introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–14/15–27. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; imperishability rather than mere endurance in embodied-self introduction14.5 and Brahman14.27 Meaning, deliberately preserving ENDURING dharma wording in14.27 Explanation; repair missing negative particles in14.22 Explanation which otherwise says hates and longs; SELF-DRIVEN rather than narrower morally selfish undertakings14.25, and undertakings rather than potentially commercial enterprises. Corrections applied; source commit and verification remain.",
     "Metadata/introduction retain THREESTRANDSNATURE SATTVA RAJAS TAMAS natureBORN BIND IMPERISHABLEEMBODIEDSELF conductKNOWLEDGEREBIRTH effects RELEASEGUNAS ArjunaRECOGNISEBEYOND qualitiesANSWER UNWAVERINGDEVOTIONHIM.14.1 HIGHESTKNOWLEDGE BEST allSAGES supremePERFECTIONFROMHERE;14.2 REFUGEKNOWLEDGE SADHARMYA LIKENESS HISNATURE notBORN atCREATION notDISTRESSED atDISSOLUTION freedomrecurringcosmicCYCLE.14.3 GREATBRAHMAN MYWOMB HEPLACESSEED ALLBEINGS BORN BHARATA;14.4 ALLFORMS ALLWOMBS KUNTISON commonNATUREWOMB HESEEDGIVINGFATHER universalnotparticularkind.",
     "14.5–14.10 retain THREE NATUREBORN QUALITIES BIND IMPERISHABLEEMBODIEDSELF BODY MIGHTYARMED selfimperishabilityNOTENOUGHFORFREEDOM. SATTVAPURE ILLUMINATING FREEdisorder bindsATTACHMENT HAPPINESSANDKNOWLEDGE SINLESS, eventheseDESIRABLEconditions bonds transcendALLGUNAS notsattvaaloneultimate. RAJAS PASSION arisesCRAVING ATTACHMENT bindsACTION KUNTISON activitydesiredRESULTS; TAMAS IGNORANCEBORN DELUDESALLEMBODIED bindsHEEDLESS LAZINESS SLEEP BHARATA hidesknowledge. SATTVAHAPPINESS RAJASACTION TAMAS COVERKNOWLEDGE HEEDLESS eachobjectbond distinct. ALTERNATEPREDOMINANCE sattvaOVERrajasTamas rajasOVERsattvaTamas tamasOVERsattvaRajas notfixedpersonalitytypes.",
     "14.11–14.18 retain KNOWLEDGELIGHT ALLBODYGATES SENSES→SATTVAINCREASE clarity; RAJAS GREED OUTWARDACTIVITY WORKUNDERTAKING RESTLESS CRAVING; TAMAS NOILLUMINATION INACTIVITY HEEDLESS DELUSION, allsigns. DEATHSATTVA→PUREWORLDS KNOWERSHIGHEST favourableyetnotultimatecyclefreedom; DEATHRAJAS→ACTIONATTACHED birth DEATHTAMAS→DELUDEDBIRTHS, no sanitising afterdeathhierarchy. GOODACTION PURE SATTVICFRUIT RAJASSUFFERING TAMASIGNORANCE evenfavourablewithinqualities. SATTVAKNOWLEDGE RAJASGREED TAMASHEEDLESS DELUSION IGNORANCE; SATTVAUP RAJASMIDDLE LOWESTTAMASDOWN ranksdestinations explicitly before releasewhole.",
@@ -85,5 +85,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter14."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "89d10b1ab173e1ad575caf49f4bf37f8db2ef9efa20e4e1d407de0e541d7057f",
+  "correctionsAppliedAtCommitBaseline": "e6896580b9218a594f10f99bf97915f1cea22cb2"
 }

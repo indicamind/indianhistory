@@ -1,0 +1,257 @@
+{
+  "language": "vi",
+  "chapter": 2,
+  "versePairs": 72,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.17",
+    "2.18",
+    "2.19",
+    "2.20",
+    "2.21",
+    "2.22",
+    "2.23",
+    "2.24",
+    "2.25",
+    "2.26",
+    "2.27",
+    "2.28",
+    "2.29",
+    "2.30",
+    "2.31",
+    "2.32",
+    "2.33",
+    "2.34",
+    "2.35",
+    "2.36",
+    "2.37",
+    "2.38",
+    "2.39",
+    "2.40",
+    "2.41",
+    "2.42",
+    "2.43",
+    "2.44",
+    "2.45",
+    "2.46",
+    "2.47",
+    "2.48",
+    "2.49",
+    "2.50",
+    "2.51",
+    "2.52",
+    "2.53",
+    "2.54",
+    "2.55",
+    "2.56",
+    "2.57",
+    "2.58",
+    "2.59",
+    "2.60",
+    "2.61",
+    "2.62",
+    "2.63",
+    "2.64",
+    "2.65",
+    "2.66",
+    "2.67",
+    "2.68",
+    "2.69",
+    "2.70",
+    "2.71",
+    "2.72"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-02.md",
+  "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+  "translationSha256BeforeCorrections": "fa7cf977a63437375937bb1f9665bb071736ce343a043c71f18c58f30500bc14",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa được biên soạn mới và giải thích chi tiết theo bối cảnh",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích chi tiết theo bối cảnh được biên soạn mới bằng tiếng Anh",
+      "reason": "Identify translation of original English commentary and preserve original authorship of both Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Meaning already explicitly follows English; Explanation should do likewise.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang.",
+      "reason": "Preserve original English authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.3 Explanation",
+      "before": "sự thiếu nam tính hay bất lực về sinh lý",
+      "after": "sự thiếu nam tính hay bất lực",
+      "reason": "Keep unmanliness and impotence without adding a physiological restriction.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.5 Meaning",
+      "before": "dù các ngài có mưu cầu lợi ích vật chất",
+      "after": "mặc dù các ngài mưu cầu lợi ích vật chất",
+      "reason": "Meaning says though they seek; retain the separately conditional even-if formulation in the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.9 Explanation",
+      "before": "Dù đã xin được chỉ dạy, Arjuna vẫn ngồi đó",
+      "after": "Sau khi đã xin được chỉ dạy, Arjuna vẫn ngồi đó",
+      "reason": "Having asked is temporal; do not add an although relation.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.11 Explanation",
+      "before": "không khóc thương cho người sống lẫn người chết",
+      "after": "không đau buồn cho người sống hay người chết",
+      "reason": "Grief is broader than weeping/mourning, and applies to living as well as dead.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.15 Meaning",
+      "before": "thì xứng đáng với sự bất tử",
+      "after": "thì có đủ điều kiện để đạt sự bất tử",
+      "reason": "Fit for immortality denotes fitness, not moral deservingness.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.15 Explanation",
+      "before": "trở nên xứng đáng với sự bất tử",
+      "after": "có đủ điều kiện để đạt sự bất tử",
+      "reason": "Preserve fitness for immortality rather than worthiness.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.25 Explanation",
+      "before": "một đối tượng hữu hình hay biến dịch",
+      "after": "một đối tượng hữu hình, đang biến đổi",
+      "reason": "Visible and changing qualify the same object; do not introduce an alternative.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.29 Explanation",
+      "before": "tự ngã nhập thân là bất khả sát.",
+      "after": "tự ngã nhập thân là không thể bị hủy diệt.",
+      "reason": "Indestructibility is broader than inability to be killed.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.35 Meaning and Explanation",
+      "before": "đại chiến xa thủ",
+      "after": "chiến binh chiến xa vĩ đại",
+      "reason": "These are great chariot-warriors, consistent with Chapter1; avoid an ambiguous charioteer-only rendering.",
+      "occurrences": 2
+    },
+    {
+      "section": "2.52 Meaning",
+      "before": "ngươi sẽ trở nên dửng dưng đối với",
+      "after": "ngươi sẽ không còn ham muốn đối với",
+      "reason": "Dispassion is freedom from desire, not merely an uncaring attitude.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.52 Explanation",
+      "before": "Sự dửng dưng phát triển",
+      "after": "Sự buông bỏ ham muốn phát triển",
+      "reason": "Maintain the account of dispassion and changed attachment to promises.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.57 Meaning",
+      "before": "không hân hoan quá độ hay oán ghét",
+      "after": "không hân hoan hay oán ghét",
+      "reason": "Do not limit absence of exultation to an excessive degree only.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.59 Meaning",
+      "before": "người nhập thân biết tiết chế, dù vị ngon đối với chúng vẫn còn. Ngay cả vị ngon ấy cũng chấm dứt",
+      "after": "người nhập thân kiêng tránh chúng, dù sự ham thích chúng vẫn còn. Ngay cả sự ham thích ấy cũng chấm dứt",
+      "reason": "Abstention is stronger than knowing moderation, and the remaining taste means relish for all sense objects, not just delicious food.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.59 Explanation",
+      "before": "Sự tiết chế có thể loại bỏ một đối tượng",
+      "after": "Việc kiêng tránh có thể loại bỏ một đối tượng",
+      "reason": "Preserve abstinence rather than merely moderation.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.59 Explanation",
+      "before": "Từ *rasa*, vị ngon, làm cho",
+      "after": "Từ *rasa*, nghĩa là “vị”, làm cho",
+      "reason": "Retain the taste metaphor without adding deliciousness to all sensory attraction.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.71 Meaning",
+      "before": "tính sở hữu cùng sự nhận vơ lấy cái tôi",
+      "after": "tính chiếm hữu cùng những đòi hỏi lấy cái tôi làm trung tâm",
+      "reason": "Possessiveness and ego-centred claiming concern an attitude and its claims, not merely ownership or appropriating an I.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.71 Explanation",
+      "before": "không sở hữu hay ngã chấp",
+      "after": "không có tính chiếm hữu hay ngã chấp",
+      "reason": "Absence of possessiveness is not a statement that the person owns no property.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.71 Explanation",
+      "before": "sự đồng nhất hóa ích kỷ với bản ngã",
+      "after": "sự đồng nhất hóa dựa trên chấp ngã",
+      "reason": "Egoistic self-identification is broader than selfishness.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly read and compared complete metadata/introduction, all72 full Meaning/Explanation pairs in ranges1–15/16–30/31–45/46–60/61–72, and all3 complete Sources. Exact corrections authored and unapplied while Korean verification runs; no reviewed count advanced.",
+    "2.1–15 retain compassion/distress/tearfilledTROUBLEDeyes, unmanliness/impotence rebuke without modern softening, revereddronaBhishma/BLOODstainedpleasures, victoryORdefeat dilemma/notwantingLIFEafterkilling, refuge/DISCIPLE/dharmauncertainty, prosperousunrivalledEARTHkingdomANDlordshipGODS insufficient, IwillNOTfight/SILENCE, ASIFsmiling, griefforLIVINGandDEAD,12Shankara pluralitythroughBODIESandONEself versus Ramanuja REALdistinctionLORDandindividualselves, bodyagingandREBIRTH/contactpairsandendurance/fitnessIMMORTALITY.2.5MeaningTHOUGHactualgainseeking versusExplanationEVENIFconditional kept distinct.",
+    "2.16–30 retain sat/asat real/unreal continuity, indestructible allpervading reality, ETERNALadjectives onSELFandPERISHABLEbodies in17–18 (Vietnamese ALREADYcorrect), thereforeFIGHT, bothkillingandbeingkilledDENIEDself, unborneternalANCIENTnotoldbodilyobject, agent/causationquestion, OLDclothes→NEWones analogy,23all4effectsCANNOTaffectself (Vietnamese ALREADYcorrect, noKorean doublenegation assumed), unmanifestinconceivableunchanging,26evenALTERNATIVEsuppositionbirth/death→unavoidability, unmanifest/manifest/unmanifest3stages, wonderseen/spoken/heard yetNOTnecessarilyknown, ALLwarriorsselves andANYbeingnotgrieved. Bodilyobject qualifiers andindestructibility wording clarified.",
+    "2.31–45 retain kshatriya OWNdharmarighteousBATTLEhighest/unsoughtgateHEAVEN, REFUSALitselfSINopposingArjunareasoning, LASTINGdishonour/reputationWORSEthanDEATH, WARRIORSinferFEAR/enemiesinsults, KILLED→HEAVENandWIN→EARTH, alldualpairsEQUALTHENfight/noSIN, Sankhya→YOGAactionbondage, NObeginningLOST/NOCONTRARYresult/smallDharmaagainstGREATfear, singleresolveversusendlessbranches,42–44CONTINUOUScriticismFLOWERYVedicrewardpromises/desireHEAVEN/specialRITES/REBIRTH/enjoymentPOWERobstructconcentration,45VEDAS3GUNAS/transcendOPPOSITES/clarity/acquisitionANDpreservation/SELFestablishment.",
+    "2.46–60 retain BRAHMIN(notBrahman)casteandwell/allaroundwaterbenefits,47ACTIONnotFRUIT/NOfruitMOTIVE/NOinactionATTACHMENT all4instructions, EQUALsuccessfailureYOGA, fruitactionLOWERthanbuddhiyoga/resultsseekersPITIABLE, BOTHGOODandBADkarmicresults/meritcontinuesrebirth, postbirthBONDAGErelease, dispassiontowardHEARDandYETtohear withthicketandcompetingpromises, steadyconcentration, ArjunaasksobservableSPEAKSITMOVE, ALLminddesiresabandoned/selfCONTENTthroughSELF, NOsufferingdisturbance/pleasureCRAVING/attachmentFEARANGER, favourableUNfavourableencounterswithoutEXULTATIONnotonlyEXCESSIVE,58tortoiseWITHDRAWALandlaterENGAGEMENTboth,59ABSTAININGpersonnotbody/nofood-onlytaste butinnerRELISHremainsUNTILhigherseen, turbulentSENSEScanforciblycarryevenSTRIVINGDISCERNINGmind.",
+    "2.61–72 retain KRISHNAHIMSELFhighestaim/alldisciplinedSENSES;62–63FULLattention→attachment→DESIRE→ANGER→delusion→memoryconfusion→understandingRUIN→PERSONLOST chain;64BOTHDISCIPLINEDENGAGEMENTandwithdrawal, serenityandALLsufferingend/quickfirmunderstanding,66dependencecontemplationPEACEhappiness,67MINDfollowsSENSEScarriesWISDOMlikeWINDboat/WATER,68ALLdirectionsrestraint,69nightDAYreversalmeaningordinarysensepreoccupationversusselfKNOWLEDGE,70OCEANremainsfullunmovedwhileWATERSenter/personreceivesDESIRESwithoutdisturbance versusdesiringFULFILMENT,71ALLdesires/longing/POSSESSIVENESSandEGOclaims(notonlyselfishnessORabsenceofproperty),72Brahmanestablished/NOdelusion/EVENatDEATH/BrahmanLIBERATION. Allback/forwardverse references remain correct.",
+    "All3Sources retain pinnedSanskrit/displayedDevanagari/generatedIAST/localcorrections/NOmodernupstreamtranslationcommentaryimport,1882VIII/II publicdomainTelangcomparisonandoriginalEnglishauthorship,2.12ShankaraRamanujaPLURALITYdistinctreadings andgrammaticalinformationONLYforSanskritforms. All4URLs,citations,identifiers,sourceHash/textSourceHash unchanged."
+  ],
+  "comparedVersePairs": 72,
+  "reviewedAtSourceCommit": "9634ca7fd4db6ffcaab377578fc0917b2f8644a4",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

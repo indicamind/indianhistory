@@ -14597,13 +14597,21 @@
   "nextReview": {
     "language": "vi",
     "chapter": 1,
-    "completedRanges": [],
+    "completedRanges": [
+      "complete metadata/introduction comparison",
+      "all47 complete Meaning/Explanation pairs",
+      "all3 complete Sources",
+      "SHA-bound correction queue saved"
+    ],
     "remainingRanges": [
-      "full comparison of metadata, introduction, all47 complete Meaning/Explanation pairs and complete Sources",
-      "correct departures and bind source/translation fingerprints",
+      "apply queued corrections",
       "commit corrected source first then verify"
     ],
-    "countedAsReviewed": false
+    "countedAsReviewed": false,
+    "additionalComparedUncountedChapters": [
+      2
+    ],
+    "nextUncomparedChapter": 3
   },
   "validation": {
     "translationCheck": {
@@ -17440,7 +17448,7 @@
     "reviewedVersePairs": 21731,
     "remainingVersePairs": 2103
   },
-  "validationStatus": "Current checkpoint: all 18 Korean Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `27bf372805`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 34,908 website searches, 17,454 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Korean chapters. Installed Chrome with networking disabled renders all 701 Korean verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Native Chrome reported a teardown-watchdog exit after successful functional checks; its host shutdown is not claimed clean. Review totals are 558 manuscripts and 21,731 pairs, leaving 54 manuscripts and 2,103 pairs in Vietnamese, Malay and Swahili. Thirty-one of 34 editions have complete full prose comparisons; the full goal remains active. Next fresh comparison: Vietnamese Chapter 1. All eleven earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity.",
+  "validationStatus": "Current checkpoint: all 18 Korean Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `27bf372805`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 34,908 website searches, 17,454 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Korean chapters. Installed Chrome with networking disabled renders all 701 Korean verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Native Chrome reported a teardown-watchdog exit after successful functional checks; its host shutdown is not claimed clean. Review totals are 558 manuscripts and 21,731 pairs, leaving 54 manuscripts and 2,103 pairs in Vietnamese, Malay and Swahili. Thirty-one of 34 editions have complete full prose comparisons; the full goal remains active. All eleven earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Vietnamese Chapters 1–2 now have complete prose comparisons covering 119 full verse pairs, with all metadata, introductions and Sources. Exact corrections are queued; the manuscripts remain unchanged and uncounted. Next fresh comparison: Vietnamese Chapter 3.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -20317,6 +20325,32 @@
       "translationSha256AfterCorrections": "34c46bc7bf9a460a9e97f62221e1c62f37d43bab755b1083407cfada165ac116",
       "verifiedSourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
       "commentarySourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32"
+    },
+    {
+      "language": "vi",
+      "chapter": 1,
+      "versePairs": 47,
+      "completeProseCompared": true,
+      "comparedVersePairs": 47,
+      "queueFile": "docs/gita-fidelity-queues/vi-01.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+    },
+    {
+      "language": "vi",
+      "chapter": 2,
+      "versePairs": 72,
+      "completeProseCompared": true,
+      "comparedVersePairs": 72,
+      "queueFile": "docs/gita-fidelity-queues/vi-02.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
     }
   ],
   "hebrewEdition": {
@@ -21300,5 +21334,24 @@
     "fullMeaningAndExplanationOfflineSearches": 1402,
     "normalAndDevModesVerified": true,
     "offlineVerified": true
+  },
+  "vietnameseComparisonProgress": {
+    "completeProseComparedChapters": [
+      1,
+      2
+    ],
+    "comparedVersePairs": 119,
+    "verifiedChapters": [],
+    "uncorrectedUnverifiedChapters": [
+      1,
+      2
+    ],
+    "pendingVersePairs": 119,
+    "countedAsAdditionalReviewedManuscripts": 0,
+    "queueFiles": [
+      "docs/gita-fidelity-queues/vi-01.json",
+      "docs/gita-fidelity-queues/vi-02.json"
+    ],
+    "nextAction": "Continue full Vietnamese prose comparisons; apply SHA-bound corrections, commit source first, then perform complete current-source website/offline verification before counting."
   }
 }

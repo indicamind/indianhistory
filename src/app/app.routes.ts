@@ -31,6 +31,8 @@ export const routes: Routes = [
   { path: 'book-reviews', component: MustReadComponent },
   { path: 'book-reviews/:slug', loadComponent: () => import('./pages/book-review-detail/book-review-detail.component').then(m => m.BookReviewDetailComponent) },
   { path: 'search', component: SearchComponent },
+  { path: 'learn-sanskrit', loadComponent: () => import('./pages/learn-sanskrit/learn-sanskrit.component').then(m => m.LearnSanskritComponent) },
+  { path: 'learn-sanskrit/:lesson', loadComponent: () => import('./pages/learn-sanskrit/learn-sanskrit.component').then(m => m.LearnSanskritComponent) },
   { path: 'scriptures', loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'scriptures/vedas', data: { vedasOverview: true }, loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },
   { path: 'scriptures/vedas/:veda', loadComponent: () => import('./pages/scriptures/scriptures.component').then(m => m.ScripturesComponent) },

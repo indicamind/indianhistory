@@ -8,6 +8,7 @@ tags:
   - Tamil Nadu
   - preuves contestées
 sourceHash: ac76d3efa6775fe175f1d636cd148858f15f989b24ccabe51e212f68df7cce5d
+period: upper-paleolithic
 ---
 
 Au large du Tamil Nadu, des chercheurs ont cartographié des formes inhabituelles sur le fond marin près de Poompuhar, le port historique également connu sous les noms de Puhar ou Kaveripattinam. Certains y voient un immense complexe portuaire établi il y a **11 000 à 15 000 ans**. Si elle était confirmée, l’existence d’un port aussi ancien bouleverserait l’histoire de la navigation et de la vie sédentaire en Asie du Sud.

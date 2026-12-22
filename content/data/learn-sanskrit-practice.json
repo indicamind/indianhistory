@@ -1,0 +1,2416 @@
+{
+  "version": 1,
+  "lessons": {
+    "how-to-learn": {
+      "recall": {
+        "front": "रामः",
+        "back": "rāmaḥ",
+        "note": "Preserve vowel length and the final visarga."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which activity gives stronger evidence of retention?",
+          "options": [
+            "Producing a fresh example later without the key",
+            "Recognizing an answer with the key open",
+            "Copying a table once"
+          ],
+          "answer": 0,
+          "explanation": "Return on a later day and produce a new example. Recognition alone does not demonstrate independent recall."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Transliterate रामः in IAST.",
+          "accepted": [
+            "rāmaḥ"
+          ],
+          "explanation": "रामः is rāmaḥ: long ā and final ḥ both matter."
+        }
+      ]
+    },
+    "vowels": {
+      "recall": {
+        "front": "अ / आ",
+        "back": "a / ā",
+        "note": "A macron marks vowel length, not stress."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which pair distinguishes short and long vowels?",
+          "options": [
+            "e / o",
+            "i / ī",
+            "a / i"
+          ],
+          "answer": 1,
+          "explanation": "I and ī differ in length. E and o are already long in the Classical inventory."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Write the IAST vowel represented by ऋ.",
+          "accepted": [
+            "ṛ"
+          ],
+          "explanation": "ऋ is vocalic ṛ; it is not the consonant r."
+        }
+      ]
+    },
+    "consonants": {
+      "recall": {
+        "front": "क / ख",
+        "back": "ka / kha",
+        "note": "Aspiration is a contrast: preserve the h."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which consonant is aspirated?",
+          "options": [
+            "ka",
+            "ga",
+            "kha"
+          ],
+          "answer": 2,
+          "explanation": "ख kha is aspirated. क ka is its unaspirated voiceless partner."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Transliterate ट as a syllable with its inherent vowel.",
+          "accepted": [
+            "ṭa"
+          ],
+          "explanation": "ट is retroflex ṭa; त is dental ta."
+        }
+      ]
+    },
+    "devanagari": {
+      "recall": {
+        "front": "कि / की",
+        "back": "ki / kī",
+        "note": "The placement of a vowel sign does not change the sound order."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What does a virāma do?",
+          "options": [
+            "Suppresses the inherent vowel",
+            "Makes every vowel long",
+            "Marks a question"
+          ],
+          "answer": 0,
+          "explanation": "The virāma suppresses the consonant’s inherent a, enabling consonant clusters."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Transliterate की.",
+          "accepted": [
+            "kī"
+          ],
+          "explanation": "The sign ी gives long ī after k."
+        }
+      ]
+    },
+    "syllables-and-signs": {
+      "recall": {
+        "front": "ए / ऐ",
+        "back": "e / ai",
+        "note": "Each is a single vowel nucleus in Sanskrit syllable counting."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "How many vowel nuclei are in rāmaḥ?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1,
+          "explanation": "Rā and ma each contain a vowel; final ḥ does not add a syllable."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What is the IAST sign corresponding to visarga?",
+          "accepted": [
+            "ḥ"
+          ],
+          "explanation": "Visarga is written ḥ, distinct from anusvāra ṃ."
+        }
+      ]
+    },
+    "first-sentences": {
+      "recall": {
+        "front": "अहं पठामि।",
+        "back": "ahaṃ paṭhāmi.",
+        "note": "I read. The verb ending marks first-person singular."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which verb matches aham, “I”?",
+          "options": [
+            "paṭhati",
+            "paṭhasi",
+            "paṭhāmi"
+          ],
+          "answer": 2,
+          "explanation": "Paṭhāmi is first-person singular; paṭhasi is second and paṭhati third."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Complete in IAST: saḥ ___. Use paṭh, “read,” present singular.",
+          "accepted": [
+            "paṭhati"
+          ],
+          "explanation": "Saḥ paṭhati means “he reads.”"
+        }
+      ]
+    },
+    "questions-and-conversation": {
+      "recall": {
+        "front": "कुत्र?",
+        "back": "kutra?",
+        "note": "Ask where; distinguish a place question from a person question."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which word asks “where”?",
+          "options": [
+            "kutra",
+            "kaḥ",
+            "kim"
+          ],
+          "answer": 0,
+          "explanation": "Kutra asks about place. Kaḥ asks “who?” in masculine nominative singular."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Write the lesson’s question word meaning “what?” in IAST.",
+          "accepted": [
+            "kim"
+          ],
+          "explanation": "Kim is the neuter interrogative form used for “what?”"
+        }
+      ]
+    },
+    "foundation-assessment": {
+      "recall": {
+        "front": "अ → a; आ → ā",
+        "back": "Keep the contrast.",
+        "note": "A study marker records study, not an independently assessed skill."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is useful evidence for the foundation assessment?",
+          "options": [
+            "Opening all lessons",
+            "Reading a fresh line and explaining its sound distinctions",
+            "Recognizing only memorized examples"
+          ],
+          "answer": 1,
+          "explanation": "Fresh performance tests transfer; page visits do not establish pronunciation or reading skill."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Transliterate नमस्ते in IAST.",
+          "accepted": [
+            "namaste"
+          ],
+          "explanation": "Namaste retains the consonant cluster st and final e."
+        }
+      ]
+    },
+    "cases-and-a-stems": {
+      "recall": {
+        "front": "रामः / रामम्",
+        "back": "rāmaḥ / rāmam",
+        "note": "Nominative singular versus accusative singular of rāma-."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "In rāmaḥ granthaṃ paṭhati, which form is the object?",
+          "options": [
+            "rāmaḥ",
+            "paṭhati",
+            "grantham"
+          ],
+          "answer": 2,
+          "explanation": "Grantham is accusative singular, the text being read."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the accusative singular of rāma- in IAST.",
+          "accepted": [
+            "rāmam"
+          ],
+          "explanation": "Masculine a-stems have accusative singular -am."
+        }
+      ]
+    },
+    "neuters-and-number": {
+      "recall": {
+        "front": "फलम् / फले / फलानि",
+        "back": "phalam / phale / phalāni",
+        "note": "Neuter nominative and accusative share these forms."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form is neuter nominative plural?",
+          "options": [
+            "phalāni",
+            "phalam",
+            "phale"
+          ],
+          "answer": 0,
+          "explanation": "Phalāni is plural; phale is dual and phalam singular."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the nominative dual of phala- in IAST.",
+          "accepted": [
+            "phale"
+          ],
+          "explanation": "The neuter a-stem nominative and accusative dual end in -e."
+        }
+      ]
+    },
+    "feminine-nouns": {
+      "recall": {
+        "front": "सीता / सीताम्",
+        "back": "sītā / sītām",
+        "note": "Ā-stem nominative and accusative singular."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is the instrumental singular of sītā-?",
+          "options": [
+            "sītām",
+            "sītayā",
+            "sītāyāḥ"
+          ],
+          "answer": 1,
+          "explanation": "Sītayā means “by/with Sītā”; the other endings have different case values."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the accusative singular of sītā- in IAST.",
+          "accepted": [
+            "sītām"
+          ],
+          "explanation": "The ā-stem accusative singular ends in -ām."
+        }
+      ]
+    },
+    "present-tense": {
+      "recall": {
+        "front": "पठति / पठतः / पठन्ति",
+        "back": "paṭhati / paṭhataḥ / paṭhanti",
+        "note": "Third-person singular, dual, plural."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which verb agrees with “we” (vayam)?",
+          "options": [
+            "paṭhāmi",
+            "paṭhanti",
+            "paṭhāmaḥ"
+          ],
+          "answer": 2,
+          "explanation": "Vayam takes first-person plural paṭhāmaḥ."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Write the present third-person plural of paṭh in IAST.",
+          "accepted": [
+            "paṭhanti"
+          ],
+          "explanation": "Paṭhanti means “they read.”"
+        }
+      ]
+    },
+    "adjective-agreement": {
+      "recall": {
+        "front": "सुन्दराणि फलानि",
+        "back": "sundarāṇi phalāni",
+        "note": "The adjective agrees in gender, case, and number."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Choose the agreeing adjective in ___ phalāni.",
+          "options": [
+            "sundarāṇi",
+            "sundaraḥ",
+            "sundarī"
+          ],
+          "answer": 0,
+          "explanation": "Phalāni is neuter plural, so the adjective is sundarāṇi."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Complete in IAST: sundaraḥ ___. Use nominative singular bālaka-.",
+          "accepted": [
+            "bālakaḥ"
+          ],
+          "explanation": "Sundaraḥ bālakaḥ has masculine nominative singular agreement."
+        }
+      ]
+    },
+    "case-relationships": {
+      "recall": {
+        "front": "रामेण",
+        "back": "rāmeṇa",
+        "note": "Instrumental singular of rāma-."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which case commonly marks the recipient with “give”?",
+          "options": [
+            "Ablative",
+            "Dative",
+            "Vocative"
+          ],
+          "answer": 1,
+          "explanation": "The dative marks the recipient: give a text to the student."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the case of rāmasya in English.",
+          "accepted": [
+            "genitive"
+          ],
+          "explanation": "Rāmasya is genitive singular, “of Rāma.”"
+        }
+      ]
+    },
+    "connected-prose": {
+      "recall": {
+        "front": "गुरुः शिष्यं पश्यति।",
+        "back": "guruḥ śiṣyaṃ paśyati.",
+        "note": "The teacher sees the student: identify endings before translating."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What should guide your analysis when Sanskrit word order changes?",
+          "options": [
+            "Always treating the first word as subject",
+            "Ignoring the verb",
+            "Case endings and agreement"
+          ],
+          "answer": 2,
+          "explanation": "Endings and agreement preserve relationships across different word orders."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "In guruḥ śiṣyaṃ paśyati, give the subject as an isolated IAST form.",
+          "accepted": [
+            "guruḥ"
+          ],
+          "explanation": "Guruḥ is nominative singular; śiṣyam is accusative singular."
+        }
+      ]
+    },
+    "sentence-assessment": {
+      "recall": {
+        "front": "पठामः",
+        "back": "paṭhāmaḥ",
+        "note": "First-person plural: we read."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is the best way to check an original sentence?",
+          "options": [
+            "Check intended meaning, endings, agreement, and verb",
+            "Count Sanskrit words only",
+            "Copy an answer without explaining it"
+          ],
+          "answer": 0,
+          "explanation": "A sentence must express the intended participants and actions through accurate forms."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Complete in IAST: vayaṃ ___. Use present tense paṭh.",
+          "accepted": [
+            "paṭhāmaḥ"
+          ],
+          "explanation": "First-person plural vayam agrees with paṭhāmaḥ."
+        }
+      ]
+    },
+    "i-and-u-stems": {
+      "recall": {
+        "front": "गुरुणा / गुरोः",
+        "back": "guruṇā / guroḥ",
+        "note": "Instrumental singular versus genitive/ablative singular."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is the genitive singular of guru-?",
+          "options": [
+            "gurum",
+            "guroḥ",
+            "guravaḥ"
+          ],
+          "answer": 1,
+          "explanation": "Guroḥ can be genitive or ablative singular; context resolves the relation."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the instrumental singular of guru- in IAST.",
+          "accepted": [
+            "guruṇā"
+          ],
+          "explanation": "Guruṇā is instrumental singular, with retroflex ṇ."
+        }
+      ]
+    },
+    "r-stems": {
+      "recall": {
+        "front": "पिता / पितरौ",
+        "back": "pitā / pitarau",
+        "note": "The stem is pitṛ-, not pitā-."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What is the dictionary stem behind pitā?",
+          "options": [
+            "pitā-",
+            "pitarau-",
+            "pitṛ-"
+          ],
+          "answer": 2,
+          "explanation": "Pitā is a nominative singular form of the ṛ-stem pitṛ-."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the nominative dual of mātṛ- in IAST.",
+          "accepted": [
+            "mātarau"
+          ],
+          "explanation": "Mātṛ- has nominative dual mātarau, retaining long ā."
+        }
+      ]
+    },
+    "consonant-stems": {
+      "recall": {
+        "front": "राजा → राजन्-",
+        "back": "rājā → rājan-",
+        "note": "Recover a dictionary stem before choosing a paradigm."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What is the stem behind nominative singular rājā?",
+          "options": [
+            "rājan-",
+            "rājā-",
+            "rājām-"
+          ],
+          "answer": 0,
+          "explanation": "Rājan- is a consonant stem with alternations; the nominative is not the dictionary stem."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the nominative singular of nāman- in IAST.",
+          "accepted": [
+            "nāma"
+          ],
+          "explanation": "Neuter nāman- has nominative/accusative singular nāma."
+        }
+      ]
+    },
+    "possessive-and-ant-stems": {
+      "recall": {
+        "front": "भगवान् / भगवती",
+        "back": "bhagavān / bhagavatī",
+        "note": "Masculine nominative singular and feminine formation of bhagavat-."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is the masculine nominative singular of bhagavat-?",
+          "options": [
+            "bhagavatī",
+            "bhagavān",
+            "bhagavataḥ"
+          ],
+          "answer": 1,
+          "explanation": "The masculine nominative singular is bhagavān; do not add an a-stem ending."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the masculine nominative singular of paṭhant- in IAST.",
+          "accepted": [
+            "paṭhan"
+          ],
+          "explanation": "The present participle paṭhant- has masculine nominative singular paṭhan."
+        }
+      ]
+    },
+    "pronouns": {
+      "recall": {
+        "front": "अहम् / माम्",
+        "back": "aham / mām",
+        "note": "First-person nominative and accusative singular."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which pair is first-person nominative and accusative singular?",
+          "options": [
+            "tvam / mām",
+            "aham / tvām",
+            "aham / mām"
+          ],
+          "answer": 2,
+          "explanation": "Aham is “I”; mām is “me.” Tvam and tvām belong to the second person."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the nominative plural pronoun “we” in IAST.",
+          "accepted": [
+            "vayam"
+          ],
+          "explanation": "Vayam is first-person nominative plural."
+        }
+      ]
+    },
+    "numbers-and-time": {
+      "recall": {
+        "front": "द्वौ / द्वे",
+        "back": "dvau / dve",
+        "note": "Two has gender-sensitive dual forms."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Choose “two fruits” in nominative.",
+          "options": [
+            "dve phale",
+            "dvau phalau",
+            "trīṇi phalāni"
+          ],
+          "answer": 0,
+          "explanation": "Neuter “two” is dve, with dual phale. Trīṇi means three."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the neuter nominative form of “three” in IAST.",
+          "accepted": [
+            "trīṇi"
+          ],
+          "explanation": "Trīṇi agrees with neuter nominative/accusative plural nouns."
+        }
+      ]
+    },
+    "comparison-and-adverbs": {
+      "recall": {
+        "front": "शीघ्रम्",
+        "back": "śīghram",
+        "note": "An adjective’s neuter accusative form can function adverbially."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What does śīghram modify in saḥ śīghraṃ gacchati?",
+          "options": [
+            "The gender of saḥ",
+            "The manner of going",
+            "The number of the subject"
+          ],
+          "answer": 1,
+          "explanation": "Here śīghram means “quickly,” modifying the action."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Write the IAST suffix of the comparative formation -tara. Include or omit the leading hyphen.",
+          "accepted": [
+            "-tara",
+            "tara"
+          ],
+          "explanation": "The comparative suffix -tara contrasts with superlative -tama."
+        }
+      ]
+    },
+    "nominal-assessment": {
+      "recall": {
+        "front": "रूप → सम्बन्ध",
+        "back": "Form → relation",
+        "note": "Analyse a case form, then test its role in the whole sentence."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What should you do with an ambiguous ending?",
+          "options": [
+            "Choose the first dictionary gloss",
+            "Assume there can be only one analysis",
+            "List possible analyses and use syntax to decide"
+          ],
+          "answer": 2,
+          "explanation": "A form can express more than one case; agreement and clause relations help decide."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the case of guruṇā in English.",
+          "accepted": [
+            "instrumental"
+          ],
+          "explanation": "Guruṇā is instrumental singular of guru-."
+        }
+      ]
+    },
+    "vowel-sandhi": {
+      "recall": {
+        "front": "अ + इ → ए",
+        "back": "a + i → e",
+        "note": "A guṇa combination at a word boundary."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What is the sandhi result of deva + indraḥ?",
+          "options": [
+            "devendraḥ",
+            "devaindraḥ",
+            "devāndraḥ"
+          ],
+          "answer": 0,
+          "explanation": "Final a and initial i combine as e: devendraḥ."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Combine mahā + ṛṣiḥ in IAST.",
+          "accepted": [
+            "maharṣiḥ"
+          ],
+          "explanation": "Ā + ṛ gives ar here: maharṣiḥ, without a long ā."
+        }
+      ]
+    },
+    "glides-and-protected-vowels": {
+      "recall": {
+        "front": "इ + अ → य् + अ",
+        "back": "i + a → y + a",
+        "note": "A nonmatching following vowel can trigger a glide."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which glide corresponds to i/ī before a different vowel?",
+          "options": [
+            "v",
+            "y",
+            "r"
+          ],
+          "answer": 1,
+          "explanation": "I/ī becomes y in the relevant glide rule; u/ū corresponds to v."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the glide corresponding to u/ū before a different vowel.",
+          "accepted": [
+            "v"
+          ],
+          "explanation": "The glide corresponding to u/ū is v; apply the rule only in its proper environment."
+        }
+      ]
+    },
+    "visarga-sandhi": {
+      "recall": {
+        "front": "रामः + अस्ति → रामोऽस्ति",
+        "back": "rāmaḥ + asti → rāmo ’sti",
+        "note": "The avagraha marks the elided initial a."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What does the avagraha represent in rāmo ’sti?",
+          "options": [
+            "A long vowel",
+            "A new syllable",
+            "An elided initial a"
+          ],
+          "answer": 2,
+          "explanation": "Rāmaḥ + asti yields rāmo ’sti; the avagraha records the missing initial a."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Combine rāmaḥ + gacchati in IAST.",
+          "accepted": [
+            "rāmo gacchati"
+          ],
+          "explanation": "Before voiced g, final aḥ in this environment becomes o."
+        }
+      ]
+    },
+    "consonant-sandhi": {
+      "recall": {
+        "front": "तत् + च → तच्च",
+        "back": "tat + ca → tacca",
+        "note": "Adjacent consonants can change at the boundary."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Choose the continuous form of tat + ca.",
+          "options": [
+            "tacca",
+            "tatca",
+            "tadca"
+          ],
+          "answer": 0,
+          "explanation": "Dental t assimilates before c, yielding tacca."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Combine tat + api in IAST.",
+          "accepted": [
+            "tad api"
+          ],
+          "explanation": "Final t becomes d before a vowel; preserve the word boundary in this written answer."
+        }
+      ]
+    },
+    "internal-sandhi": {
+      "recall": {
+        "front": "रामेण",
+        "back": "rāmeṇa",
+        "note": "The preceding r can condition retroflexion of n within a word."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What changes in the relevant ṇatva rule?",
+          "options": [
+            "Every vowel becomes long",
+            "Dental n becomes retroflex ṇ",
+            "Every s becomes ś"
+          ],
+          "answer": 1,
+          "explanation": "Ṇatva concerns n → ṇ under specified triggers and intervening-sound conditions."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Write the instrumental singular of rāma- in IAST.",
+          "accepted": [
+            "rāmeṇa"
+          ],
+          "explanation": "Rāmeṇa has retroflex ṇ, conditioned by the earlier r."
+        }
+      ]
+    },
+    "segmentation": {
+      "recall": {
+        "front": "रामोऽस्ति → रामः + अस्ति",
+        "back": "rāmo ’sti → rāmaḥ + asti",
+        "note": "Restore boundary changes, then test the resulting syntax."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which segmentation restores rāmo ’sti?",
+          "options": [
+            "rāmo + sti",
+            "rāmā + asti",
+            "rāmaḥ + asti"
+          ],
+          "answer": 2,
+          "explanation": "The continuous form conceals final aḥ and initial a."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What is the traditional term for separating words in a continuous text?",
+          "accepted": [
+            "padaccheda",
+            "pada-cheda"
+          ],
+          "explanation": "Padaccheda restores word boundaries; a proposed split must also make grammatical sense."
+        }
+      ]
+    },
+    "dictionary-work": {
+      "recall": {
+        "front": "पठति → पठ्",
+        "back": "paṭhati → paṭh",
+        "note": "A finite form must be traced to its verbal root."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What should accompany a dictionary gloss in your notes?",
+          "options": [
+            "The form, grammar, and sense that fits this context",
+            "Only the first English word",
+            "An unrelated translation"
+          ],
+          "answer": 0,
+          "explanation": "A dictionary lists possibilities; morphology and context select the relevant sense."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the verbal root behind paṭhati in IAST.",
+          "accepted": [
+            "paṭh",
+            "√paṭh"
+          ],
+          "explanation": "Paṭhati is formed from the root paṭh, “read/recite.”"
+        }
+      ]
+    },
+    "sandhi-assessment": {
+      "recall": {
+        "front": "सन्धि → पदच्छेद",
+        "back": "sandhi → padaccheda",
+        "note": "A plausible split must survive morphology and syntax checks."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "How should you choose between two possible sandhi splits?",
+          "options": [
+            "Always choose the shorter one",
+            "Test both against forms and sentence meaning",
+            "Ignore the surrounding words"
+          ],
+          "answer": 1,
+          "explanation": "A sound rule proposes candidates; grammatical and contextual evidence decides between them."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Restore the first word of rāmo gacchati as an isolated IAST form.",
+          "accepted": [
+            "rāmaḥ"
+          ],
+          "explanation": "Rāmo restores to rāmaḥ before this voiced consonant."
+        }
+      ]
+    },
+    "thematic-classes": {
+      "recall": {
+        "front": "भवति / तुदति",
+        "back": "bhavati / tudati",
+        "note": "Both are thematic presents, with different stem formation."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What characterizes a thematic present stem?",
+          "options": [
+            "An obligatory past augment",
+            "Only middle endings",
+            "An a/ā theme vowel before endings"
+          ],
+          "answer": 2,
+          "explanation": "Thematic presents use an a/ā theme vowel; their root-grade formation varies by class."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the present third-person singular of bhū in IAST.",
+          "accepted": [
+            "bhavati"
+          ],
+          "explanation": "Bhū forms the class-one present stem bhava-."
+        }
+      ]
+    },
+    "middle-verbs": {
+      "recall": {
+        "front": "लभते",
+        "back": "labhate",
+        "note": "Third-person singular middle; “obtains” in this model."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which statement about middle endings is accurate?",
+          "options": [
+            "They do not automatically make a verb passive",
+            "They always mean “is done”",
+            "They only occur in the past"
+          ],
+          "answer": 0,
+          "explanation": "Middle morphology and passive voice must be distinguished by the stem and construction."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the present third-person plural of labh in the middle.",
+          "accepted": [
+            "labhante"
+          ],
+          "explanation": "Labhate, labhete, labhante mark singular, dual, and plural."
+        }
+      ]
+    },
+    "athematic-two-and-three": {
+      "recall": {
+        "front": "अस्ति / स्तः / सन्ति",
+        "back": "asti / staḥ / santi",
+        "note": "Athematic paradigms can alternate stems across persons and numbers."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form is the third-person plural present of as, “be”?",
+          "options": [
+            "asti",
+            "santi",
+            "staḥ"
+          ],
+          "answer": 1,
+          "explanation": "Santi is plural; asti is singular and staḥ dual."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the third-person singular present of dā, “give,” in IAST.",
+          "accepted": [
+            "dadāti"
+          ],
+          "explanation": "Dā has the reduplicated class-three present dadāti."
+        }
+      ]
+    },
+    "athematic-five-seven-eight-nine": {
+      "recall": {
+        "front": "करोति / कुर्वन्ति",
+        "back": "karoti / kurvanti",
+        "note": "Kṛ alternates its present stem; avoid imposing a thematic paradigm."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is the third-person plural present of kṛ?",
+          "options": [
+            "karoti",
+            "karonti",
+            "kurvanti"
+          ],
+          "answer": 2,
+          "explanation": "Kṛ has kurvanti in the third-person plural, not a mechanically extended karoti stem."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the third-person singular present of kṛ in IAST.",
+          "accepted": [
+            "karoti"
+          ],
+          "explanation": "Karoti means “does/makes.”"
+        }
+      ]
+    },
+    "imperative-and-optative": {
+      "recall": {
+        "front": "पठतु / पठेत्",
+        "back": "paṭhatu / paṭhet",
+        "note": "An imperative instruction and an optative possibility or prescription."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form is the third-person singular optative of paṭh?",
+          "options": [
+            "paṭhet",
+            "paṭhati",
+            "apaṭhat"
+          ],
+          "answer": 0,
+          "explanation": "Paṭhet is optative; paṭhati is present indicative and apaṭhat imperfect."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the second-person singular imperative of paṭh in IAST.",
+          "accepted": [
+            "paṭha"
+          ],
+          "explanation": "Paṭha addresses one person: “read!”"
+        }
+      ]
+    },
+    "imperfect": {
+      "recall": {
+        "front": "अपठत्",
+        "back": "apaṭhat",
+        "note": "The augment a- and secondary ending mark this imperfect."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form is the imperfect third-person singular of paṭh?",
+          "options": [
+            "paṭhati",
+            "apaṭhat",
+            "paṭhet"
+          ],
+          "answer": 1,
+          "explanation": "Apaṭhat combines augment a-, present stem paṭha-, and secondary -t."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the imperfect first-person singular of paṭh in IAST.",
+          "accepted": [
+            "apaṭham"
+          ],
+          "explanation": "Apaṭham means “I read” in a past narrative."
+        }
+      ]
+    },
+    "passive": {
+      "recall": {
+        "front": "ग्रन्थः पठ्यते।",
+        "back": "granthaḥ paṭhyate.",
+        "note": "The text is read; the patient is nominative."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form is the present passive of paṭh in the third-person singular?",
+          "options": [
+            "paṭhati",
+            "paṭhāmi",
+            "paṭhyate"
+          ],
+          "answer": 2,
+          "explanation": "The passive stem paṭhya- takes middle endings: paṭhyate."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the case of an expressed agent in the passive rāmeṇa granthaḥ paṭhyate.",
+          "accepted": [
+            "instrumental"
+          ],
+          "explanation": "Rāmeṇa is instrumental singular, the agent; granthaḥ is the nominative patient."
+        }
+      ]
+    },
+    "present-system-assessment": {
+      "recall": {
+        "front": "पठति / पठ्यते",
+        "back": "paṭhati / paṭhyate",
+        "note": "Reading actively and being read are different constructions."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which comparison correctly distinguishes voice?",
+          "options": [
+            "paṭhati: reads; paṭhyate: is read",
+            "paṭhati: is read; paṭhyate: reads",
+            "Both are always passive"
+          ],
+          "answer": 0,
+          "explanation": "Identify both the stem and the participants; middle endings alone are not a passive test."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Convert present paṭhati to imperfect third-person singular.",
+          "accepted": [
+            "apaṭhat"
+          ],
+          "explanation": "The imperfect adds an augment and uses a secondary ending."
+        }
+      ]
+    },
+    "perfect": {
+      "recall": {
+        "front": "जगाम",
+        "back": "jagāma",
+        "note": "A perfect of gam, “went,” with reduplication."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which tense formation does jagāma exemplify?",
+          "options": [
+            "Present",
+            "Perfect",
+            "Simple future"
+          ],
+          "answer": 1,
+          "explanation": "Jagāma is a perfect of gam. Reduplication is a useful clue but does not identify every reduplicated form by itself."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the root of jagāma in IAST.",
+          "accepted": [
+            "gam",
+            "√gam"
+          ],
+          "explanation": "Jagāma is a perfect form of gam, “go.”"
+        }
+      ]
+    },
+    "aorist": {
+      "recall": {
+        "front": "अभूत्",
+        "back": "abhūt",
+        "note": "A root aorist of bhū; compare imperfect abhavat."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is an aorist of bhū?",
+          "options": [
+            "abhavat",
+            "bhavati",
+            "abhūt"
+          ],
+          "answer": 2,
+          "explanation": "Abhūt is the root aorist; abhavat is imperfect and bhavati present."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the root of abhūt in IAST.",
+          "accepted": [
+            "bhū",
+            "√bhū"
+          ],
+          "explanation": "Abhūt is built from bhū, “be/become.”"
+        }
+      ]
+    },
+    "future": {
+      "recall": {
+        "front": "करिष्यति",
+        "back": "kariṣyati",
+        "note": "A simple future of kṛ, “will do.”"
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form is simple future third-person singular?",
+          "options": [
+            "kariṣyati",
+            "karoti",
+            "akarot"
+          ],
+          "answer": 0,
+          "explanation": "Kariṣyati contains the future stem kariṣya-."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the simple future third-person singular of gam in IAST.",
+          "accepted": [
+            "gamiṣyati"
+          ],
+          "explanation": "Gam forms the future gamiṣyati, “will go.”"
+        }
+      ]
+    },
+    "conditional-and-benedictive": {
+      "recall": {
+        "front": "भवेत् / भूयात्",
+        "back": "bhavet / bhūyāt",
+        "note": "Optative and benedictive are distinct formations."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which describes akariṣyat?",
+          "options": [
+            "Ordinary present indicative",
+            "Conditional: augmented future stem with secondary ending",
+            "Unaugmented simple future"
+          ],
+          "answer": 1,
+          "explanation": "Akariṣyat combines a- with kariṣya- and the secondary ending -t."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the benedictive third-person singular of bhū in IAST.",
+          "accepted": [
+            "bhūyāt"
+          ],
+          "explanation": "Bhūyāt expresses a wish; it is distinct from optative bhavet."
+        }
+      ]
+    },
+    "causative": {
+      "recall": {
+        "front": "पाठयति",
+        "back": "pāṭhayati",
+        "note": "A causative of paṭh: causes someone to read or teaches."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What changes in a causative construction?",
+          "options": [
+            "The action always becomes past",
+            "Every participant disappears",
+            "A causer brings about another participant’s action"
+          ],
+          "answer": 2,
+          "explanation": "Causative morphology adds a causative relation; track the causer and the caused action."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the causative third-person singular of paṭh in IAST.",
+          "accepted": [
+            "pāṭhayati"
+          ],
+          "explanation": "Paṭh forms causative pāṭhayati, with long ā."
+        }
+      ]
+    },
+    "desiderative": {
+      "recall": {
+        "front": "जिगमिषति",
+        "back": "jigamiṣati",
+        "note": "A desiderative of gam: wishes to go."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What does jigamiṣati express?",
+          "options": [
+            "A desire to go",
+            "A completed departure",
+            "An order to stay"
+          ],
+          "answer": 0,
+          "explanation": "The desiderative formation expresses desire; distinguish it from future gamiṣyati."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the root underlying jigamiṣati in IAST.",
+          "accepted": [
+            "gam",
+            "√gam"
+          ],
+          "explanation": "Jigamiṣati is the desiderative of gam."
+        }
+      ]
+    },
+    "intensive-and-denominative": {
+      "recall": {
+        "front": "पुत्रीयति",
+        "back": "putrīyati",
+        "note": "A denominative model: desires a son."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What is a denominative verb formed from?",
+          "options": [
+            "Only a past augment",
+            "A nominal base",
+            "A case ending alone"
+          ],
+          "answer": 1,
+          "explanation": "Denominatives are formed from nominal bases; their meanings depend on the formation and lexical usage."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What English grammatical term names a verb formed from a noun or nominal base?",
+          "accepted": [
+            "denominative"
+          ],
+          "explanation": "A denominative derives from a nominal base; do not infer its exact meaning without usage evidence."
+        }
+      ]
+    },
+    "verbal-assessment": {
+      "recall": {
+        "front": "गमिष्यति / जिगमिषति",
+        "back": "gamiṣyati / jigamiṣati",
+        "note": "Will go versus wishes to go."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which translation preserves the desiderative in jigamiṣati?",
+          "options": [
+            "Will certainly go",
+            "Has already gone",
+            "Wishes to go"
+          ],
+          "answer": 2,
+          "explanation": "Desire is not the same as a prediction or completed action."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Identify the voice of paṭhyate in English.",
+          "accepted": [
+            "passive"
+          ],
+          "explanation": "Paṭhyate uses the passive stem paṭhya- with middle endings."
+        }
+      ]
+    },
+    "present-participles": {
+      "recall": {
+        "front": "पठन् / पठन्ती",
+        "back": "paṭhan / paṭhantī",
+        "note": "Masculine nominative singular and feminine of the present participle."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form is the masculine nominative singular of paṭhant-?",
+          "options": [
+            "paṭhan",
+            "paṭhati",
+            "paṭhitam"
+          ],
+          "answer": 0,
+          "explanation": "Paṭhan is participial; paṭhati can be a finite verb and paṭhitam a past participial form."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the feminine of kurvant- in IAST.",
+          "accepted": [
+            "kurvatī"
+          ],
+          "explanation": "Kurvant- has feminine kurvatī, not a mechanically generalized -antī form."
+        }
+      ]
+    },
+    "past-participles": {
+      "recall": {
+        "front": "पठितः / पठितवान्",
+        "back": "paṭhitaḥ / paṭhitavān",
+        "note": "Past passive/resultative versus past active participial formation."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which form describes a masculine singular person who has read?",
+          "options": [
+            "paṭhitavyam",
+            "paṭhitavān",
+            "paṭhati"
+          ],
+          "answer": 1,
+          "explanation": "Paṭhitavān is masculine nominative singular of the -tavat formation."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the feminine corresponding to paṭhitavān in IAST.",
+          "accepted": [
+            "paṭhitavatī"
+          ],
+          "explanation": "The feminine is paṭhitavatī; distinguish it from paṭhitā."
+        }
+      ]
+    },
+    "gerunds-and-infinitives": {
+      "recall": {
+        "front": "पठित्वा / पठितुम्",
+        "back": "paṭhitvā / paṭhitum",
+        "note": "Having read versus to read."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What does paṭhitvā commonly express?",
+          "options": [
+            "A finite plural command",
+            "An adjective agreeing with a noun",
+            "An earlier action by the same agent"
+          ],
+          "answer": 2,
+          "explanation": "The gerund commonly presents a prior action sharing the main action’s agent; examine the whole construction."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the infinitive of paṭh in IAST.",
+          "accepted": [
+            "paṭhitum"
+          ],
+          "explanation": "Paṭhitum means “to read”; paṭhitvā means “having read.”"
+        }
+      ]
+    },
+    "gerundives": {
+      "recall": {
+        "front": "पठितव्यम्",
+        "back": "paṭhitavyam",
+        "note": "To be read; preserve obligation or suitability in context."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which translation preserves a gerundive in granthaḥ paṭhitavyaḥ?",
+          "options": [
+            "The text is to be read",
+            "The text has been read",
+            "The text reads"
+          ],
+          "answer": 0,
+          "explanation": "Paṭhitavyaḥ is a gerundive, not a report that reading is complete."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the masculine nominative singular gerundive of paṭh using -tavya.",
+          "accepted": [
+            "paṭhitavyaḥ"
+          ],
+          "explanation": "Paṭhitavyaḥ agrees with masculine nominative singular granthaḥ."
+        }
+      ]
+    },
+    "absolute-constructions": {
+      "recall": {
+        "front": "रामे गते",
+        "back": "rāme gate",
+        "note": "A locative absolute: when/after Rāma had gone, depending on context."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What case links the two words in rāme gate?",
+          "options": [
+            "Accusative",
+            "Locative",
+            "Dative"
+          ],
+          "answer": 1,
+          "explanation": "Both the nominal participant and participle are locative singular."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the construction in rāme gate in English.",
+          "accepted": [
+            "locative absolute"
+          ],
+          "explanation": "The locative phrase supplies a circumstance with its own participant."
+        }
+      ]
+    },
+    "primary-derivation": {
+      "recall": {
+        "front": "कर्तृ-",
+        "back": "kartṛ-",
+        "note": "An agent noun derived from kṛ."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What is the base of a primary or kṛt derivative?",
+          "options": [
+            "Only an already inflected noun",
+            "An English translation",
+            "A verbal root"
+          ],
+          "answer": 2,
+          "explanation": "Primary derivation attaches kṛt suffixes to verbal roots."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the agent-noun stem “doer” derived from kṛ in IAST.",
+          "accepted": [
+            "kartṛ",
+            "kartṛ-"
+          ],
+          "explanation": "Kartṛ- is an agent noun; kartā is its nominative singular."
+        }
+      ]
+    },
+    "secondary-derivation": {
+      "recall": {
+        "front": "तद्धित",
+        "back": "taddhita",
+        "note": "Secondary derivation works from nominal bases."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What distinguishes secondary derivation here?",
+          "options": [
+            "A nominal base receives a derivational suffix",
+            "A verb receives only a person ending",
+            "A sentence changes word order"
+          ],
+          "answer": 0,
+          "explanation": "Taddhita formations derive from nominal bases and may express relations such as descent or possession."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the Sanskrit technical term for secondary derivational suffixes in IAST.",
+          "accepted": [
+            "taddhita"
+          ],
+          "explanation": "Taddhita contrasts with kṛt, the primary verbal derivational category."
+        }
+      ]
+    },
+    "nonfinite-assessment": {
+      "recall": {
+        "front": "पठित्वा / पठितुम् / पठितव्यम्",
+        "back": "paṭhitvā / paṭhitum / paṭhitavyam",
+        "note": "Gerund, infinitive, and gerundive have distinct functions."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which sequence means “having read,” “to read,” “to be read”?",
+          "options": [
+            "paṭhitum; paṭhitavyam; paṭhitvā",
+            "paṭhitvā; paṭhitum; paṭhitavyam",
+            "paṭhitavyam; paṭhitvā; paṭhitum"
+          ],
+          "answer": 1,
+          "explanation": "Keep temporal sequence, purpose, and obligation distinct."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the nonfinite category of paṭhitum in English.",
+          "accepted": [
+            "infinitive"
+          ],
+          "explanation": "The -tum form paṭhitum is an infinitive."
+        }
+      ]
+    },
+    "relative-clauses": {
+      "recall": {
+        "front": "यः … सः …",
+        "back": "yaḥ … saḥ …",
+        "note": "A relative clause and its correlative; each case follows its own clause."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Must relative and correlative pronouns always have the same case?",
+          "options": [
+            "Yes: they must always be identical",
+            "Neither word has a case",
+            "No: each case follows its role in its own clause"
+          ],
+          "answer": 2,
+          "explanation": "Gender and number normally track the referent; case is determined separately in each clause."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the masculine nominative singular relative pronoun in IAST.",
+          "accepted": [
+            "yaḥ"
+          ],
+          "explanation": "Yaḥ is the masculine nominative singular relative pronoun."
+        }
+      ]
+    },
+    "quotation-and-particles": {
+      "recall": {
+        "front": "इति",
+        "back": "iti",
+        "note": "Marks quoted content or a cited formulation; identify the actual speaker."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What does iti often mark?",
+          "options": [
+            "The boundary of quoted or reported content",
+            "A mandatory past tense",
+            "A feminine plural ending"
+          ],
+          "answer": 0,
+          "explanation": "Iti marks cited content in many constructions; the surrounding verb and discourse identify its function."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Write the indeclinable quotation marker “iti” in Devanagari.",
+          "accepted": [
+            "इति"
+          ],
+          "explanation": "इति corresponds to IAST iti."
+        }
+      ]
+    },
+    "advanced-case-syntax": {
+      "recall": {
+        "front": "रामस्य पुस्तकम्",
+        "back": "rāmasya pustakam",
+        "note": "Case form and semantic relation must both be analysed."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Why can one English preposition be misleading for a Sanskrit case?",
+          "options": [
+            "Every case has exactly one English meaning",
+            "Cases express several relations depending on the construction",
+            "Case has no relation to syntax"
+          ],
+          "answer": 1,
+          "explanation": "Use the governing word, construction, and context rather than a fixed one-word case gloss."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the case commonly used for the point of separation in English.",
+          "accepted": [
+            "ablative"
+          ],
+          "explanation": "The ablative can express separation or source; other uses depend on the construction."
+        }
+      ]
+    },
+    "tatpurusha": {
+      "recall": {
+        "front": "राजपुरुषः",
+        "back": "rājapuruṣaḥ",
+        "note": "A king’s man: a dependent relation inside a compound."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which expansion fits rājapuruṣaḥ as “the king’s man”?",
+          "options": [
+            "rājā ca puruṣaś ca",
+            "rājā puruṣaṃ paśyati",
+            "rājñaḥ puruṣaḥ"
+          ],
+          "answer": 2,
+          "explanation": "The genitive dependence is internal to this tatpuruṣa expansion."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "In the compound rājapuruṣa-, give its final member in IAST.",
+          "accepted": [
+            "puruṣa",
+            "puruṣa-"
+          ],
+          "explanation": "Puruṣa- is the final member and supplies the compound’s ordinary head here."
+        }
+      ]
+    },
+    "karmadharaya-dvigu-dvandva": {
+      "recall": {
+        "front": "रामलक्ष्मणौ",
+        "back": "rāmalakṣmaṇau",
+        "note": "A dual coordinate compound: Rāma and Lakṣmaṇa."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which compound type coordinates members as “and”?",
+          "options": [
+            "Dvandva",
+            "Bahuvrīhi",
+            "Avyayībhāva"
+          ],
+          "answer": 0,
+          "explanation": "A dvandva coordinates members; its number and gender require analysis of the particular compound."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the descriptive compound subtype in nīlotpalam, “blue lotus,” in IAST.",
+          "accepted": [
+            "karmadhāraya"
+          ],
+          "explanation": "Nīlam utpalam is a same-referent descriptive expansion: karmadhāraya."
+        }
+      ]
+    },
+    "bahuvrihi-and-avyayibhava": {
+      "recall": {
+        "front": "पीताम्बरः",
+        "back": "pītāmbaraḥ",
+        "note": "In its possessive use: one whose garment is yellow."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What distinguishes a bahuvrīhi in its possessive use?",
+          "options": [
+            "It always names only its final member",
+            "Its referent lies outside the internal members",
+            "It is always a finite verb"
+          ],
+          "answer": 1,
+          "explanation": "“One whose garment is yellow” describes an external possessor, not merely the garment."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the Sanskrit name of the possessive compound type in IAST.",
+          "accepted": [
+            "bahuvrīhi"
+          ],
+          "explanation": "Bahuvrīhi is an exocentric compound type; context determines the external referent."
+        }
+      ]
+    },
+    "long-compounds": {
+      "recall": {
+        "front": "[ … [ … ] … ]",
+        "back": "Bracket the internal structure.",
+        "note": "A plausible string of glosses is not yet a compound analysis."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What is the best first method for a long compound?",
+          "options": [
+            "Translate each syllable as an independent word",
+            "Ignore agreement with the sentence",
+            "Identify the final member and test nested brackets"
+          ],
+          "answer": 2,
+          "explanation": "Find possible members, bracket internal relations, then test the whole expression in its clause."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What English term names the structural marking with [ ] used to expose nested compounds?",
+          "accepted": [
+            "bracketing",
+            "brackets"
+          ],
+          "explanation": "Bracketing makes the proposed internal dependencies visible and reviewable."
+        }
+      ]
+    },
+    "syntax-assessment": {
+      "recall": {
+        "front": "यः पठति सः जानाति।",
+        "back": "yaḥ paṭhati saḥ jānāti.",
+        "note": "The one who reads knows: track the two clauses."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which is essential when defending a compound analysis?",
+          "options": [
+            "An expansion and a fit with the whole sentence",
+            "A familiar English gloss alone",
+            "The length of the compound alone"
+          ],
+          "answer": 0,
+          "explanation": "A defensible analysis explains both internal relations and the compound’s external syntax."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the correlative matching masculine nominative singular yaḥ in this model.",
+          "accepted": [
+            "saḥ"
+          ],
+          "explanation": "Yaḥ … saḥ … pairs a relative with a demonstrative correlative."
+        }
+      ]
+    },
+    "story-reading": {
+      "recall": {
+        "front": "कथामुख",
+        "back": "kathāmukha",
+        "note": "The opening framework gives context for the narrative."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What should a close narrative reading preserve?",
+          "options": [
+            "Only a general moral",
+            "Who acts, who speaks, and the order of events",
+            "A modern retelling without textual distinctions"
+          ],
+          "answer": 1,
+          "explanation": "Track participants and sequence before drawing a broader interpretation."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What Sanskrit term names word separation before morphological analysis?",
+          "accepted": [
+            "padaccheda"
+          ],
+          "explanation": "Padaccheda is one step; sentence structure and narrative reference still require analysis."
+        }
+      ]
+    },
+    "epic-reading": {
+      "recall": {
+        "front": "वाल्मीकिः",
+        "back": "vālmīkiḥ",
+        "note": "Keep narrator, questioner, and quoted speaker distinct."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Why identify the speaker before interpreting an epic claim?",
+          "options": [
+            "Every line has the same speaker",
+            "Speakers have no effect on interpretation",
+            "A character’s statement is not automatically the narrator’s claim"
+          ],
+          "answer": 2,
+          "explanation": "Attribution is part of fidelity: identify the voice and frame of the passage."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Transliterate वाल्मीकिः in IAST.",
+          "accepted": [
+            "vālmīkiḥ"
+          ],
+          "explanation": "The name retains long ā and ī, and final visarga."
+        }
+      ]
+    },
+    "gita-reading": {
+      "recall": {
+        "front": "कर्मण्येवाधिकारस्ते",
+        "back": "karmaṇy evādhikāras te",
+        "note": "Read Gītā 2.47 within its grammatical and textual context."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which practice makes an interpretation of Gītā 2.47 reviewable?",
+          "options": [
+            "Analyse its actual cases, negations, and clause relations",
+            "Replace it with a remembered slogan",
+            "Merge every commentary into the verse"
+          ],
+          "answer": 0,
+          "explanation": "Start with the Sanskrit wording, then attribute additional commentary to its author."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Restore karmaṇi + eva as a continuous IAST phrase.",
+          "accepted": [
+            "karmaṇy eva"
+          ],
+          "explanation": "Final i becomes y before the different vowel e."
+        }
+      ]
+    },
+    "upanishad-reading": {
+      "recall": {
+        "front": "सत्यं वद। धर्मं चर।",
+        "back": "satyaṃ vada. dharmaṃ cara.",
+        "note": "Preserve the imperative force of these instructions."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What mood is represented by vada in satyaṃ vada?",
+          "options": [
+            "Imperfect",
+            "Imperative",
+            "Perfect"
+          ],
+          "answer": 1,
+          "explanation": "Vada is second-person singular imperative: “speak.”"
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the verbal form meaning “speak!” in satyaṃ vada.",
+          "accepted": [
+            "vada"
+          ],
+          "explanation": "Vada is an instruction; do not turn it into a report of a completed act."
+        }
+      ]
+    },
+    "kavya-reading": {
+      "recall": {
+        "front": "वागर्थाविव",
+        "back": "vāgarthāv iva",
+        "note": "Raghuvaṃśa’s opening compares speech and meaning."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What should guide interpretation of a poetic comparison?",
+          "options": [
+            "A decorative paraphrase ignoring the words",
+            "Assuming every image has one universal meaning",
+            "The grammar and the particular relation expressed"
+          ],
+          "answer": 2,
+          "explanation": "Establish the construction before explaining the literary effect."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What IAST particle marks “like/as” in vāgarthāv iva?",
+          "accepted": [
+            "iva"
+          ],
+          "explanation": "Iva introduces the comparison."
+        }
+      ]
+    },
+    "drama-reading": {
+      "recall": {
+        "front": "प्रस्तावना",
+        "back": "prastāvanā",
+        "note": "A dramatic prologue frames the performance."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Why preserve stage directions and speaker labels?",
+          "options": [
+            "They distinguish action, performance context, and speech",
+            "They are always later errors",
+            "They may be assigned to any speaker"
+          ],
+          "answer": 0,
+          "explanation": "Dramatic meaning depends on who speaks, what happens on stage, and the textual frame."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Transliterate प्रस्तावना, “prologue,” in IAST.",
+          "accepted": [
+            "prastāvanā"
+          ],
+          "explanation": "प्रस्तावना is prastāvanā, the prologue."
+        }
+      ]
+    },
+    "technical-reading": {
+      "recall": {
+        "front": "आसन्नः",
+        "back": "āsannaḥ",
+        "note": "In the studied numerical rule, this marks an approximate value."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What circle ratio results from the lesson’s 62,832 ÷ 20,000?",
+          "options": [
+            "6.2832",
+            "3.1416",
+            "1.5708"
+          ],
+          "answer": 1,
+          "explanation": "The verse gives an approximate circumference for a stated diameter; the decimal ratio is our modern restatement."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "In the studied rule, does viṣkambha refer to radius or diameter?",
+          "accepted": [
+            "diameter"
+          ],
+          "explanation": "The rule uses diameter 20,000; silently replacing it with radius changes the claim."
+        }
+      ]
+    },
+    "reading-assessment": {
+      "recall": {
+        "front": "पाठ → विश्लेषण → अनुवाद",
+        "back": "Text → analysis → translation",
+        "note": "A fluent translation still needs defended Sanskrit evidence."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What should accompany an assisted reading?",
+          "options": [
+            "A claim that no help was used",
+            "Only a numerical speed score",
+            "A record of dictionaries, grammars, and commentaries used"
+          ],
+          "answer": 2,
+          "explanation": "Distinguish independent reading from reference-assisted revision and record both."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What Sanskrit term names the word-separation step of passage analysis?",
+          "accepted": [
+            "padaccheda"
+          ],
+          "explanation": "Padaccheda restores words, which then require morphology and syntax analysis."
+        }
+      ]
+    },
+    "metre": {
+      "recall": {
+        "front": "लघु / गुरु",
+        "back": "laghu / guru",
+        "note": "Light and heavy syllables; consonant clusters also affect weight."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What normally makes a syllable heavy?",
+          "options": [
+            "A long vowel or a short vowel followed by a consonant cluster",
+            "Only a printed stress mark",
+            "Its position at the start of every word"
+          ],
+          "answer": 0,
+          "explanation": "Quantity depends on the vowel and following sounds, with metrical conventions at line boundaries."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the IAST technical term for a light syllable.",
+          "accepted": [
+            "laghu"
+          ],
+          "explanation": "Laghu means light; guru means heavy in metrical analysis."
+        }
+      ]
+    },
+    "vedic": {
+      "recall": {
+        "front": "अग्निम्",
+        "back": "agnim",
+        "note": "Accusative singular in the studied Ṛgvedic opening."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which statement about Vedic accent is accurate?",
+          "options": [
+            "Every long vowel is accented",
+            "Pitch and vowel length are distinct",
+            "All editions use identical accent signs"
+          ],
+          "answer": 1,
+          "explanation": "Use the identified edition’s convention; pitch cannot be derived from vowel length alone."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Name the case of agnim in Ṛgveda 1.1.1 in English.",
+          "accepted": [
+            "accusative"
+          ],
+          "explanation": "Agnim is accusative singular, the object of īḷe, “I praise.”"
+        }
+      ]
+    },
+    "panini": {
+      "recall": {
+        "front": "अष्टाध्यायी",
+        "back": "aṣṭādhyāyī",
+        "note": "Read rules with their definitions, scope, and inherited context."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Why should a Pāṇinian rule not always be read in isolation?",
+          "options": [
+            "Every rule is an independent prose paragraph",
+            "Order and inherited terms never matter",
+            "Its terms and scope may be supplied by surrounding rules"
+          ],
+          "answer": 2,
+          "explanation": "Definitions, anuvṛtti, headings, and rule interaction can supply essential context."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the IAST term for the carry-forward of wording from another rule.",
+          "accepted": [
+            "anuvṛtti"
+          ],
+          "explanation": "Anuvṛtti supplies inherited wording; identify its source rather than silently inventing it."
+        }
+      ]
+    },
+    "commentary": {
+      "recall": {
+        "front": "मूल / व्याख्या",
+        "back": "mūla / vyākhyā",
+        "note": "Separate the base text from its commentator’s explanation."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "How should a commentator’s additional interpretation be presented?",
+          "options": [
+            "Attributed to the commentator",
+            "Silently inserted as wording of the base text",
+            "Removed from every discussion"
+          ],
+          "answer": 0,
+          "explanation": "A commentary can clarify a text while advancing a distinct interpretation."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the IAST term used in this lesson for the base text, distinct from its commentary.",
+          "accepted": [
+            "mūla"
+          ],
+          "explanation": "Mūla identifies the base text; distinguish it from a commentary or translation."
+        }
+      ]
+    },
+    "critical-editions": {
+      "recall": {
+        "front": "पाठभेद",
+        "back": "pāṭhabheda",
+        "note": "Record a variant reading and the witness that supplies it."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What should you do before adopting a variant reading?",
+          "options": [
+            "Choose the most convenient wording silently",
+            "Record its witness and assess grammatical and textual evidence",
+            "Treat every digital typo as an ancient variant"
+          ],
+          "answer": 1,
+          "explanation": "A variant needs traceable evidence; editorial judgement must remain distinguishable from the transmitted wording."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the Sanskrit term for a variant reading in IAST.",
+          "accepted": [
+            "pāṭhabheda"
+          ],
+          "explanation": "Pāṭhabheda means a textual variant; record exactly where it is attested."
+        }
+      ]
+    },
+    "composition-and-dialogue": {
+      "recall": {
+        "front": "वदतु।",
+        "back": "vadatu.",
+        "note": "A third-person singular imperative used in a suitable polite context."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What is useful evidence of improvement in composition?",
+          "options": [
+            "Only a memorized polished paragraph",
+            "The number of decorative compounds",
+            "A draft, corrections with reasons, and a fresh task"
+          ],
+          "answer": 2,
+          "explanation": "Revision should show why an agreement, case, or intended meaning changed."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "Give the second-person singular imperative of vad in IAST.",
+          "accepted": [
+            "vada"
+          ],
+          "explanation": "Vada is the direct singular imperative; choose address forms appropriate to the conversation."
+        }
+      ]
+    },
+    "research-project": {
+      "recall": {
+        "front": "प्रमाण → निष्कर्ष",
+        "back": "Evidence → conclusion",
+        "note": "A bounded question permits a defensible, revisable answer."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "Which research question is more workable?",
+          "options": [
+            "How does one term function in a defined passage?",
+            "Prove all Sanskrit texts agree on everything",
+            "Explain all Sanskrit philosophy at once"
+          ],
+          "answer": 0,
+          "explanation": "A bounded corpus and a testable question create a reviewable endpoint."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What English term names the explanation of a base text that must be attributed separately?",
+          "accepted": [
+            "commentary"
+          ],
+          "explanation": "Distinguish the base text, commentary, and your own interpretation in the evidence ledger."
+        }
+      ]
+    },
+    "final-assessment": {
+      "recall": {
+        "front": "अभ्यास → नवीनं कार्यम्",
+        "back": "Practice → a fresh task",
+        "note": "Course progress is not an accredited proficiency certificate."
+      },
+      "questions": [
+        {
+          "id": "recognize",
+          "kind": "choice",
+          "prompt": "What does the final assessment require beyond a study marker?",
+          "options": [
+            "Only opening all eighty lessons",
+            "Fresh reviewed reading, production, oral work, and source evidence",
+            "Only recalling the quiz options"
+          ],
+          "answer": 1,
+          "explanation": "The portfolio and fresh performance provide evidence that quick-check scores alone cannot supply."
+        },
+        {
+          "id": "recall",
+          "kind": "input",
+          "prompt": "What is the course target total out of 100, alongside at least 65% in every area?",
+          "accepted": [
+            "85",
+            "85/100",
+            "85%"
+          ],
+          "explanation": "The rubric targets at least 85/100, with at least 65% in every area and correction of unresolved central fidelity errors."
+        }
+      ]
+    }
+  }
+}

@@ -7,6 +7,7 @@ tags:
   - outils de pierre
   - Tamil Nadu
 sourceHash: 6d7813237cb551b13d26d9ed013340bcb4c3b6c845ae9dbdf39e1c75e7828ab0
+period: middle-paleolithic
 ---
 
 Attirampakkam est célèbre pour ses outils de pierre vieux de plus d’un million d’années, mais ses dépôts plus récents racontent une histoire tout aussi importante. Il y a environ **385 000 ans**, les fabricants d’outils du site ont commencé à délaisser les grands bifaces et hachereaux acheuléens au profit d’éclats plus petits, préparés avec soin. Cette transition précoce vers le Paléolithique moyen s’est produite bien avant ce que les archéologues imaginaient autrefois en Asie du Sud.

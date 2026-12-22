@@ -30,6 +30,10 @@ export class DevModeService {
   }
 
   private updateFromUrl(): void {
+    if (this.document.location?.protocol === 'chrome-extension:') {
+      this.isDevMode.set(false);
+      return;
+    }
     const search = this.document.location?.search || '';
     const params = new URLSearchParams(search);
     const devParam = params.get('dev');
@@ -57,6 +61,7 @@ export class DevModeService {
   }
 
   setDevMode(enable: boolean): void {
+    if (this.document.location?.protocol === 'chrome-extension:') return;
     try {
       if (enable) {
         sessionStorage.setItem('ih_dev_mode', 'true');

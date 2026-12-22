@@ -7,6 +7,7 @@ tags:
   - herramientas de piedra
   - Tamil Nadu
 sourceHash: 6d7813237cb551b13d26d9ed013340bcb4c3b6c845ae9dbdf39e1c75e7828ab0
+period: middle-paleolithic
 ---
 
 Attirampakkam es conocido por sus herramientas de piedra de más de un millón de años, pero sus depósitos más recientes cuentan una historia igualmente importante. Hace unos **385.000 años**, quienes fabricaban herramientas en el lugar comenzaron a dejar atrás los grandes bifaces y hendedores achelenses para emplear lascas más pequeñas, preparadas deliberadamente. Esta transición temprana hacia el Paleolítico medio ocurrió mucho antes de lo que los arqueólogos esperaban en Asia meridional.

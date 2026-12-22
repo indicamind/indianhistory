@@ -9,6 +9,7 @@ import { PeriodsService } from './services/periods.service';
 import { BlogService } from './services/blog.service';
 import { recommendedBooks } from './data/recommended-books';
 import { BookRecommendationsService } from './services/book-recommendations.service';
+import { LearnSanskritService } from './services/learn-sanskrit.service';
 
 describe('AppComponent', () => {
   let component: AppComponent;
@@ -53,6 +54,7 @@ describe('AppComponent', () => {
         { provide: LocaleService, useValue: mockLocale },
         { provide: PeriodsService, useValue: {} },
         { provide: BlogService, useValue: mockBlogs },
+        { provide: LearnSanskritService, useValue: { available: () => false, course: () => null } },
       ],
     });
 
@@ -83,6 +85,16 @@ describe('AppComponent', () => {
     expect(component.highlightedBook()).toBeNull();
     await (component as any).updateBookPlacement('/article/example');
     expect(component.isScripturePage()).toBeFalsy();
+  });
+
+  it('keeps course navigation and lessons in the full-width reader', async () => {
+    await (component as any).updateBookPlacement('/learn-sanskrit/vowels?dev=true&lang=en');
+    expect(component.isSanskritCoursePage()).toBeTruthy();
+    expect(component.highlightedBook()).toBeNull();
+    await (component as any).updateBookPlacement('/learn-sanskrit');
+    expect(component.isSanskritCoursePage()).toBeTruthy();
+    await (component as any).updateBookPlacement('/article/example');
+    expect(component.isSanskritCoursePage()).toBeFalsy();
   });
 
   it('uses the full-width layout on localized personality routes and restores the sidebar for articles', async () => {

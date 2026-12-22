@@ -11,6 +11,7 @@ const { writeProfiles, writeProfileDrafts } = require('./build-personality-profi
 const { writeThemeStories } = require('./build-theme-stories');
 const { writeScriptures } = require('./build-scriptures');
 const { writeBookReviews } = require('./build-book-reviews');
+const { writeLearnSanskrit } = require('./build-learn-sanskrit');
 const viewCounts = validateSnapshot(JSON.parse(fs.readFileSync(SNAPSHOT_FILE, 'utf8'))).counts;
 const reactions = validateReactions(JSON.parse(fs.readFileSync(REACTIONS_FILE, 'utf8'))).reactions;
 
@@ -20,7 +21,9 @@ const ARTICLE_DRAFTS_DIR = path.join(ROOT, 'content', 'drafts', 'articles');
 const BLOGS_DIR = path.join(ROOT, 'content', 'blogs');
 const BLOG_DRAFTS_DIR = path.join(ROOT, 'content', 'drafts', 'blogs');
 const MEDIA_DIR = path.join(ROOT, 'content', 'media', 'images');
-const OUT_DIR = path.join(ROOT, 'src', 'assets', 'generated');
+const outputArgument = process.argv.find(argument => argument.startsWith('--output='));
+const OUT_DIR = outputArgument ? path.resolve(ROOT, outputArgument.slice('--output='.length)) : path.join(ROOT, 'src', 'assets', 'generated');
+const PUBLISHED_ONLY = process.argv.includes('--published-only');
 const PUBLIC_MEDIA_DIR = path.join(ROOT, 'public', 'assets', 'media', 'images');
 const TRANSLATION_DIR = path.join(ROOT, 'content', 'translations');
 const { LANGUAGES, IN_PROGRESS_LANGUAGES } = require('./translation-languages');
@@ -191,7 +194,7 @@ function buildArticles(directory = CONTENT_DIR) {
     const filePath = path.join(directory, file);
     const raw = fs.readFileSync(filePath, 'utf8');
     const { data, content } = matter(raw);
-    if (data.personalityStoryFor || data.themeStoryFor || data.scriptureChapterFor) return null;
+    if (data.personalityStoryFor || data.themeStoryFor || data.scriptureChapterFor || data.learnSanskritLesson) return null;
     const slug = data.slug || path.basename(file, '.md');
     if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)) throw new Error(`Invalid article slug: ${slug}`);
     const publishedAt = data.publishedAt || new Date().toISOString();
@@ -235,7 +238,7 @@ function build() {
   fs.mkdirSync(CONTENT_DIR, { recursive: true });
   fs.mkdirSync(OUT_DIR, { recursive: true });
   const articles = buildArticles();
-  const articleDrafts = buildArticles(ARTICLE_DRAFTS_DIR);
+  const articleDrafts = PUBLISHED_ONLY ? [] : buildArticles(ARTICLE_DRAFTS_DIR);
   fs.writeFileSync(path.join(OUT_DIR, 'article-drafts.json'), JSON.stringify(
     articleDrafts.map(articleForOutput), null, 2
   ));
@@ -249,7 +252,7 @@ function build() {
 
   writeStories(OUT_DIR, articles);
   writeProfiles(ROOT, OUT_DIR, articles, articles);
-  writeProfileDrafts(ROOT, OUT_DIR, articles);
+  if (!PUBLISHED_ONLY) writeProfileDrafts(ROOT, OUT_DIR, articles);
   writeThemeStories(ROOT, OUT_DIR, articles);
   fs.writeFileSync(
     path.join(OUT_DIR, 'search-index.json'),
@@ -258,12 +261,14 @@ function build() {
 
   const blogs = buildBlogs();
   writeBlogs(OUT_DIR, blogs);
-  const drafts = buildBlogs(BLOG_DRAFTS_DIR).map(post => ({ ...post, draft: true }));
+  const drafts = PUBLISHED_ONLY ? [] : buildBlogs(BLOG_DRAFTS_DIR).map(post => ({ ...post, draft: true }));
   writeBlogs(OUT_DIR, drafts, 'blog-drafts.json');
 
   writeLocalizedContent(articles, blogs);
-  writeScriptures(ROOT, OUT_DIR);
+  writeScriptures(ROOT, OUT_DIR, { includeDrafts: !PUBLISHED_ONLY });
   writeBookReviews(ROOT, OUT_DIR);
+  const sanskrit = writeLearnSanskrit(ROOT, OUT_DIR, { includeDrafts: !PUBLISHED_ONLY });
+  if (sanskrit) console.log(`Learn Sanskrit: ${sanskrit.drafted} drafts, ${sanskrit.approved} approved, ${sanskrit.planned} planned; released: ${sanskrit.released}`);
 
   copyMedia();
 

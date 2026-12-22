@@ -74,10 +74,27 @@ function readBooks(root) {
   });
 }
 function writeJson(file, value) { fs.mkdirSync(path.dirname(file),{recursive:true}); fs.writeFileSync(file,JSON.stringify(value)); }
-function writeScriptures(root, output) {
+function writeScriptures(root, output, { includeDrafts = true } = {}) {
   const snapshotPath = path.join(root, 'content', 'data', 'page-views.json');
   const viewCounts = fs.existsSync(snapshotPath) ? validateSnapshot(JSON.parse(fs.readFileSync(snapshotPath, 'utf8'))).counts : {};
-  const books = readBooks(root), approved = manuscripts(root), drafts = manuscripts(root,true), draftIndex = {};
+  const books = readBooks(root), approved = manuscripts(root), drafts = includeDrafts ? manuscripts(root,true) : [], draftIndex = {};
+  // Validate before replacing any published output: an unfinished private review
+  // must not leave the site's Sanskrit text library half-generated.
+  const chapters = new Map(books.flatMap(book => book.chapters.map(chapter => [`${book.slug}/${chapter.number}`, chapter])));
+  const compiled = new Map(), approvedFiles = new Map();
+  for (const [sources, isDraft] of [[approved, false], [drafts, true]]) {
+    const seen = new Set();
+    for (const source of sources) {
+      const key = `${source.data.scriptureChapterFor}/${source.data.chapter}`;
+      assert(!seen.has(key), isDraft ? 'Duplicate scripture chapter draft' : 'Duplicate approved scripture chapter');
+      seen.add(key);
+      const chapter = chapters.get(key);
+      assert(chapter, 'Commentary points to an unknown scripture chapter');
+      if (isDraft && approvedFiles.has(key)) assert.equal(source.file, approvedFiles.get(key), 'Scripture revisions must retain the approved filename');
+      if (!isDraft) approvedFiles.set(key, source.file);
+      compiled.set(source, compileCommentary(source, chapter));
+    }
+  }
   const base = path.join(output,'scriptures'); fs.rmSync(base,{recursive:true,force:true});
   fs.rmSync(path.join(output,'scripture-drafts'),{recursive:true,force:true});
   for (const language of ['en',...LANGUAGES]) fs.rmSync(path.join(output,language==='en'?'':language,'scripture-commentary'),{recursive:true,force:true});
@@ -90,7 +107,7 @@ function writeScriptures(root, output) {
       const source = sources[0];
       let preview;
       if (source) {
-        const english = compileCommentary(source,chapter);
+        const english = compiled.get(source);
         englishCommentaryChapters.push(chapter.number);
         writeJson(path.join(output,'scripture-commentary',book.slug,`${chapter.number}.json`),english);
         const translations = LANGUAGES.map(language => {
@@ -105,7 +122,7 @@ function writeScriptures(root, output) {
       const draft = drafts.filter(s => s.data.scriptureChapterFor===book.slug && s.data.chapter===chapter.number);
       assert(draft.length<=1,'Duplicate scripture chapter draft');
       assert(!source || !draft[0] || source.file===draft[0].file,'Scripture revisions must retain the approved filename');
-      if (draft[0]) preview={...compileCommentary(draft[0],chapter),draft:true};
+      if (draft[0]) preview={...compiled.get(draft[0]),draft:true};
       if (preview) {
         (draftIndex[book.slug] ||= []).push(chapter.number);
         writeJson(path.join(output,'scripture-drafts',book.slug,`${chapter.number}.json`),preview);

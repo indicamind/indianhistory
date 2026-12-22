@@ -1,0 +1,9 @@
+@if (card(); as current) {
+  <button type="button" class="flashcard" [class.flipped]="flipped()" [attr.aria-label]="t(flipped() ? 'front' : 'flipCard') + ': ' + (flipped() ? current.back + '. ' + current.note : current.front)" [attr.aria-pressed]="flipped()" (click)="flipped.set(!flipped())" (keydown.arrowright)="move(1); $event.preventDefault()" (keydown.arrowleft)="move(-1); $event.preventDefault()">
+    <span class="card-top" aria-hidden="true">✦ <span>{{ t('card') }} {{ index() + 1 }}</span> ✦</span>
+    <span class="card-word notranslate" translate="no" [class.answer]="flipped()" [attr.lang]="flipped() ? null : 'sa'">{{ flipped() ? current.back : current.front }}</span>
+    @if (flipped()) { <span class="card-note">{{ current.note }}</span> }
+    <span class="card-hint"><span aria-hidden="true">↻</span> {{ t(flipped() ? 'front' : 'reveal') }}</span>
+  </button>
+  <div class="card-controls"><button type="button" [attr.aria-label]="t('previousCard')" (click)="move(-1)">←</button><span>{{ index() + 1 }} {{ t('of') }} {{ cards().length }}</span><button type="button" [attr.aria-label]="t('nextCard')" (click)="move(1)">→</button></div>
+}

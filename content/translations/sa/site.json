@@ -1023,5 +1023,21 @@
   "Harivamsha Purana": "हरिवंशपुराणम्",
   "Three-Parva Khila-Purāṇa supplementing the Mahābhārata with the genealogy and life of Śrī Kṛṣṇa.": "महाभारतस्य पूरकत्वेन श्रीकृष्णस्य वंशं जीवनचरितं च वर्णयत् त्रिपर्व खिलपुराणम्।",
   "Vishnudharmottara Purana": "विष्णुधर्मोत्तरपुराणम्",
-  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "चित्रकला-मूर्तिकला-नृत्यविषयकचित्रसूत्रग्रन्थेन प्रसिद्धं त्रिखण्डं विश्वकोशस्वरूपम् उपपुराणम्।"
+  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "चित्रकला-मूर्तिकला-नृत्यविषयकचित्रसूत्रग्रन्थेन प्रसिद्धं त्रिखण्डं विश्वकोशस्वरूपम् उपपुराणम्।",
+  "Learn Sanskrit": "संस्कृतम् अधीयताम्",
+  "Lesson navigation": "पाठसञ्चारः",
+  "Lesson {number}": "पाठः {number}",
+  "Your practice notes": "भवतः अभ्यासटिप्पण्यः",
+  "Notes and study progress are saved on this device.": "टिप्पण्यः अध्ययनप्रगतिश्च अस्मिन् उपकरणे रक्ष्यन्ते।",
+  "Hide answers": "उत्तराणि गोपयतु",
+  "Show answers": "उत्तराणि दर्शयतु",
+  "Studied": "अधीतम्",
+  "Mark as studied": "अधीतमिति चिह्नयतु",
+  "{count} lessons studied": "{count} पाठाः अधीताः",
+  "Continue learning": "अध्ययनम् अनुवर्तयतु",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "अध्ययनप्रगतिः अभ्यासं सूचयति, न प्रमाणितं नैपुण्यम्। अग्रे गमनात् पूर्वं परीक्षाः पूरयतु।",
+  "Search lessons": "पाठान् अन्वेषयतु",
+  "In preparation": "सज्जीक्रियते",
+  "No matching lessons.": "अनुरूपाः पाठाः न सन्ति।",
+  "This browser could not save your study progress or notes.": "अयं ब्राउजर् भवतः अध्ययनप्रगतिं टिप्पण्यो वा रक्षितुं न अशक्नोत्।"
 }

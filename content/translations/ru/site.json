@@ -1021,5 +1021,21 @@
   "Kalika Purana": "Калика-пурана",
   "Kalki Purana": "Калки-пурана",
   "Harivamsha Purana": "Харивамша-пурана",
-  "Vishnudharmottara Purana": "Вишнудхармоттара-пурана"
+  "Vishnudharmottara Purana": "Вишнудхармоттара-пурана",
+  "Learn Sanskrit": "Изучать санскрит",
+  "Lesson navigation": "Навигация по урокам",
+  "Lesson {number}": "Урок {number}",
+  "Your practice notes": "Ваши заметки к упражнениям",
+  "Notes and study progress are saved on this device.": "Заметки и ход изучения сохраняются на этом устройстве.",
+  "Hide answers": "Скрыть ответы",
+  "Show answers": "Показать ответы",
+  "Studied": "Изучено",
+  "Mark as studied": "Отметить как изученное",
+  "{count} lessons studied": "Изучено уроков: {count}",
+  "Continue learning": "Продолжить обучение",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "Ход изучения отражает выполненную практику, а не доказанное владение материалом. Прежде чем двигаться дальше, выполните проверочные задания.",
+  "Search lessons": "Поиск уроков",
+  "In preparation": "В подготовке",
+  "No matching lessons.": "Подходящих уроков нет.",
+  "This browser could not save your study progress or notes.": "Этот браузер не смог сохранить ход изучения или ваши заметки."
 }

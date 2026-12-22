@@ -968,5 +968,21 @@
   "Harivamsha Purana": "Harivaṃśa Purāṇa",
   "Three-Parva Khila-Purāṇa supplementing the Mahābhārata with the genealogy and life of Śrī Kṛṣṇa.": "Khila-Purāṇa ya Parva tatu inayokamilisha Mahābhārata kwa nasaba na maisha ya Śrī Kṛṣṇa.",
   "Vishnudharmottara Purana": "Viṣṇudharmottara Purāṇa",
-  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "Upapurāṇa ya ensaiklopidia ya Khaṇḍa tatu maarufu kwa risala ya Citrasūtra kuhusu uchoraji, uchongaji, na densi."
+  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "Upapurāṇa ya ensaiklopidia ya Khaṇḍa tatu maarufu kwa risala ya Citrasūtra kuhusu uchoraji, uchongaji, na densi.",
+  "Learn Sanskrit": "Jifunze Sanskrit",
+  "Lesson navigation": "Urambazaji wa masomo",
+  "Lesson {number}": "Somo {number}",
+  "Your practice notes": "Maandishi yako ya mazoezi",
+  "Notes and study progress are saved on this device.": "Maandishi na maendeleo ya masomo yanahifadhiwa kwenye kifaa hiki.",
+  "Hide answers": "Ficha majibu",
+  "Show answers": "Onyesha majibu",
+  "Studied": "Limesomwa",
+  "Mark as studied": "Weka alama kuwa limesomwa",
+  "{count} lessons studied": "Masomo {count} yamesomwa",
+  "Continue learning": "Endelea kujifunza",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "Maendeleo ya masomo yanarekodi mazoezi, si umahiri uliothibitishwa. Kamilisha tathmini kabla ya kuendelea.",
+  "Search lessons": "Tafuta masomo",
+  "In preparation": "Linaandaliwa",
+  "No matching lessons.": "Hakuna masomo yanayolingana.",
+  "This browser could not save your study progress or notes.": "Kivinjari hiki hakikuweza kuhifadhi maendeleo ya masomo au maandishi yako."
 }

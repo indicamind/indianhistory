@@ -8,12 +8,19 @@ const ts = require('typescript');
 const { sections: biographySections } = require('./build-personality-profiles');
 const { readSources, readTranslation, translationProblems } = require('./personality-life-translations');
 const scriptures = require('./build-scriptures');
+const sanskrit = require('./build-learn-sanskrit');
 
 const ROOT = path.join(__dirname, '..');
 const { LANGUAGES, IN_PROGRESS_LANGUAGES = new Set() } = require('./translation-languages');
 const SOURCE_FILES = ['src/app/data/periods.ts', 'src/app/data/scriptures.ts', 'src/app/data/vedas.ts'];
 const VISIBLE_FIELDS = new Set(['name', 'range', 'shortDescription', 'description', 'date', 'title', 'summary']);
 const DYNAMIC_COPY = [
+  'Learn Sanskrit', 'Lesson navigation', 'Lesson {number}', 'Your practice notes',
+  'Notes and study progress are saved on this device.', 'Hide answers', 'Show answers',
+  'Studied', 'Mark as studied', '{count} lessons studied', 'Continue learning',
+  'Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.',
+  'Search lessons', 'In preparation', 'No matching lessons.',
+  'This browser could not save your study progress or notes.',
   'Scriptures', 'Indian Scriptures', 'Read the texts', 'Scripture',
   'Krishna teaching Arjuna on their chariot at Kurukshetra.', 'AI-generated illustration · OpenAI',
   'Scriptures, philosophy and other Indian classics, read on this website.',
@@ -214,7 +221,7 @@ function sourceFiles(kind) {
   return fs.readdirSync(directory).filter(name => {
     if (!name.endsWith('.md')) return false;
     const {data} = matter.read(path.join(directory, name));
-    return !data.personalityStoryFor && !data.themeStoryFor && !data.scriptureChapterFor;
+    return !data.personalityStoryFor && !data.themeStoryFor && !data.scriptureChapterFor && !data.learnSanskritLesson;
   });
 }
 
@@ -269,6 +276,8 @@ if (require.main === module) {
   const requirePersonalityStories = process.argv.includes('--require-personality-stories');
   const scriptureBooks = scriptures.readBooks(ROOT);
   const scriptureSources = scriptures.manuscripts(ROOT);
+  const sanskritSources = sanskrit.readLessons(ROOT, 'articles');
+  const requireSanskrit = process.argv.includes('--require-sanskrit-translations');
   for (const language of LANGUAGES) {
     const isProgress = IN_PROGRESS_LANGUAGES.has(language);
     const personalityProblems = personalitySources.flatMap(source => translationProblems(source, readTranslation(ROOT, source, language))
@@ -283,7 +292,14 @@ if (require.main === module) {
       return scriptures.translationProblems(source,translated,chapter).map(p=>`scripture/${source.file}: ${p}`);
     });
     if (scriptureProblems.some(p=>p.endsWith(': missing'))) console.log(`${language}: scripture commentary translations pending; localized commentary remains unpublished`);
+    const sanskritProblems = sanskritSources.flatMap(source => {
+        const file = path.join(ROOT, 'content/translations', language, 'articles', source.file);
+        return sanskrit.translationProblems(source, fs.existsSync(file) ? matter.read(file) : undefined)
+          .map(problem => `learn-sanskrit/${source.file}: ${problem}`);
+      });
+    if (sanskritProblems.some(problem => problem.endsWith(': missing translation'))) console.log(`${language}: Sanskrit lesson translations deferred; localized course remains unpublished`);
     const contentProblems = [...checkContent('articles', language), ...checkContent('blogs', language),
+      ...(requireSanskrit ? sanskritProblems : sanskritProblems.filter(problem => !problem.endsWith(': missing translation'))),
       ...scriptureProblems.filter(p=>!p.endsWith(': missing')),
       ...(requirePersonalityStories ? personalityProblems : personalityProblems.filter(problem => !problem.endsWith(': missing')))];
     if (pendingPersonalities.length) console.log(`${language}: ${pendingPersonalities.length} personality timeline translation(s) pending; incomplete updates remain unpublished`);

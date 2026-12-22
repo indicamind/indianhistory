@@ -1029,5 +1029,21 @@
   "Harivamsha Purana": "หริวงศ์ปุราณะ",
   "Three-Parva Khila-Purāṇa supplementing the Mahābhārata with the genealogy and life of Śrī Kṛṣṇa.": "ขิลปุราณะ 3 บรรพที่เพิ่มเติมจากมหาภารตะ ว่าด้วยวงศ์วานและพระประวัติพระศรีกฤษณะ",
   "Vishnudharmottara Purana": "วิษณุธรรโมตตรปุราณะ",
-  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "อุปปุราณะเชิงสารานุกรม 3 ขัณฑ์ที่มีชื่อเสียงจากคัมภีร์จิตรสูตรว่าด้วยจิตรกรรม ประติมากรรม และนาฏศิลป์"
+  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "อุปปุราณะเชิงสารานุกรม 3 ขัณฑ์ที่มีชื่อเสียงจากคัมภีร์จิตรสูตรว่าด้วยจิตรกรรม ประติมากรรม และนาฏศิลป์",
+  "Learn Sanskrit": "เรียนภาษาสันสกฤต",
+  "Lesson navigation": "การนำทางระหว่างบทเรียน",
+  "Lesson {number}": "บทเรียนที่ {number}",
+  "Your practice notes": "บันทึกการฝึกของคุณ",
+  "Notes and study progress are saved on this device.": "บันทึกและความคืบหน้าการเรียนจะเก็บไว้ในอุปกรณ์นี้",
+  "Hide answers": "ซ่อนคำตอบ",
+  "Show answers": "แสดงคำตอบ",
+  "Studied": "ศึกษาแล้ว",
+  "Mark as studied": "ทำเครื่องหมายว่าศึกษาแล้ว",
+  "{count} lessons studied": "ศึกษาบทเรียนแล้ว {count} บท",
+  "Continue learning": "เรียนต่อ",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "ความคืบหน้าการเรียนบันทึกการฝึก ไม่ใช่หลักฐานยืนยันความเชี่ยวชาญ ทำแบบประเมินให้เสร็จก่อนเรียนขั้นต่อไป",
+  "Search lessons": "ค้นหาบทเรียน",
+  "In preparation": "อยู่ระหว่างจัดเตรียม",
+  "No matching lessons.": "ไม่พบบทเรียนที่ตรงกัน",
+  "This browser could not save your study progress or notes.": "เบราว์เซอร์นี้ไม่สามารถบันทึกความคืบหน้าการเรียนหรือบันทึกของคุณได้"
 }

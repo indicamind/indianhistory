@@ -7,6 +7,7 @@ tags:
   - outils de pierre
   - Tamil Nadu
 sourceHash: 1beb58ecc5909183fd4036410f637f6c8e70809aa9909feec37ea65e08310e9b
+period: lower-paleolithic
 ---
 
 À environ 60 kilomètres au nord-ouest de Chennai, un ruisseau peu profond traverse un paysage de terre rouge et de roche altérée près du village d’Attirampakkam. Le lieu paraît modeste, mais ses sédiments enfouis conservent l’une des plus longues archives de la fabrication ancienne d’outils de pierre en Asie du Sud. Les niveaux les plus anciens datés de façon fiable ont bouleversé la chronologie du Paléolithique indien : des hominines y fabriquaient des outils acheuléens il y a **au moins 1,07 million d’années**, et la meilleure estimation pour les dépôts datés est d’environ **1,51 ± 0,07 million d’années**.

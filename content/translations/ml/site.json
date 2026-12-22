@@ -1021,5 +1021,21 @@
   "Harivamsha Purana": "ഹരിവംശപുരാണം",
   "Three-Parva Khila-Purāṇa supplementing the Mahābhārata with the genealogy and life of Śrī Kṛṣṇa.": "ശ്രീകൃഷ്ണന്റെ വംശാവലിയും ജീവിതകഥയും ഉൾപ്പെടുത്തി മഹാഭാരതത്തിന്റെ അനുബന്ധമായി നിലകൊള്ളുന്ന മൂന്ന് പർവങ്ങളുള്ള ഖില-പുരാണം.",
   "Vishnudharmottara Purana": "വിഷ്ണുധർമ്മോത്തര പുരാണം",
-  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "ചിത്രകല, ശില്പകല, നൃത്തം എന്നിവയെക്കുറിച്ചുള്ള ചിത്രസൂത്രം എന്ന ഗ്രന്ഥത്തിന് പ്രസിദ്ധമായ മൂന്ന് ഖണ്ഡങ്ങളുള്ള വിജ്ഞാനകോശപരമായ ഉപപുരാണം."
+  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "ചിത്രകല, ശില്പകല, നൃത്തം എന്നിവയെക്കുറിച്ചുള്ള ചിത്രസൂത്രം എന്ന ഗ്രന്ഥത്തിന് പ്രസിദ്ധമായ മൂന്ന് ഖണ്ഡങ്ങളുള്ള വിജ്ഞാനകോശപരമായ ഉപപുരാണം.",
+  "Learn Sanskrit": "സംസ്കൃതം പഠിക്കുക",
+  "Lesson navigation": "പാഠങ്ങൾക്കിടയിലെ സഞ്ചാരം",
+  "Lesson {number}": "പാഠം {number}",
+  "Your practice notes": "നിങ്ങളുടെ പരിശീലന കുറിപ്പുകൾ",
+  "Notes and study progress are saved on this device.": "കുറിപ്പുകളും പഠന പുരോഗതിയും ഈ ഉപകരണത്തിൽ സൂക്ഷിക്കുന്നു.",
+  "Hide answers": "ഉത്തരങ്ങൾ മറയ്ക്കുക",
+  "Show answers": "ഉത്തരങ്ങൾ കാണിക്കുക",
+  "Studied": "പഠിച്ചു",
+  "Mark as studied": "പഠിച്ചതായി അടയാളപ്പെടുത്തുക",
+  "{count} lessons studied": "{count} പാഠങ്ങൾ പഠിച്ചു",
+  "Continue learning": "പഠനം തുടരുക",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "പഠന പുരോഗതി പരിശീലനമാണ് രേഖപ്പെടുത്തുന്നത്; തെളിയിക്കപ്പെട്ട പ്രാവീണ്യമല്ല. മുന്നോട്ടു പോകുന്നതിനുമുമ്പ് മൂല്യനിർണയങ്ങൾ പൂർത്തിയാക്കുക.",
+  "Search lessons": "പാഠങ്ങൾ തിരയുക",
+  "In preparation": "തയ്യാറാക്കുന്നു",
+  "No matching lessons.": "പൊരുത്തപ്പെടുന്ന പാഠങ്ങളില്ല.",
+  "This browser could not save your study progress or notes.": "ഈ ബ്രൗസറിന് നിങ്ങളുടെ പഠന പുരോഗതിയോ കുറിപ്പുകളോ സൂക്ഷിക്കാനായില്ല."
 }

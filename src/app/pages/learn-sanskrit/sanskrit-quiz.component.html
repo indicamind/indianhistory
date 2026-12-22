@@ -1,0 +1,43 @@
+@if (questions().length) {
+  @if (done()) {
+    <section class="round-result" aria-live="polite">
+      <div class="result-flower" aria-hidden="true">✦</div>
+      <p class="eyebrow">{{ t('roundTitle') }}</p>
+      <h2 tabindex="-1" id="practice-result"><strong>{{ score() }}</strong> / {{ questions().length }}</h2>
+      <p>{{ t('correctCount') }}</p>
+      <p class="result-note">{{ t('roundIntro') }}</p>
+      <div class="review-links">
+        @for (item of questions(); track item.id; let i = $index) {
+          <button type="button" (click)="selectQuestion(i)" [attr.aria-label]="t('reviewQuestion') + ' ' + (i + 1)" [class.correct]="responses()[item.id]?.correct">
+            <span aria-hidden="true">{{ responses()[item.id]?.correct ? '✓' : '↻' }}</span> {{ i + 1 }}
+          </button>
+        }
+      </div>
+      <div class="result-actions"><button type="button" class="primary" (click)="finished.emit()">{{ t('goApply') }} <span aria-hidden="true">→</span></button><button type="button" class="quiet" (click)="restart()">{{ t('practiceAgain') }}</button></div>
+    </section>
+  } @else { @if (question(); as item) {
+    <section class="quiz-card" [attr.aria-labelledby]="'question-' + lesson().id">
+      <div class="quiz-top"><span>{{ t('question') }} {{ index() + 1 }} {{ t('of') }} {{ questions().length }}</span><div class="question-dots" aria-hidden="true">@for (q of questions(); track q.id; let i = $index) { <i [class.current]="i === index()" [class.checked]="responses()[q.id]"></i> }</div></div>
+      <h2 tabindex="-1" [id]="'question-' + lesson().id">{{ item.prompt }}</h2>
+      @if (item.cue) { <p class="question-cue notranslate" translate="no" lang="sa">{{ item.cue }}</p> }
+      @if (item.kind === 'choice') {
+        <div class="options" role="group" [attr.aria-label]="t('chooseAnswer')">
+          @for (option of item.options; track $index; let i = $index) {
+            <button type="button" class="option" [class.selected]="value() === '' + i" [class.right]="response() && item.answer === i" [class.wrong]="response() && !response()?.correct && value() === '' + i" [attr.aria-pressed]="value() === '' + i" [disabled]="!!response()" (click)="value.set('' + i)"><span class="option-letter" aria-hidden="true">{{ ['A', 'B', 'C', 'D'][i] }}</span><span class="notranslate" translate="no">{{ option }}</span><span class="option-check" aria-hidden="true">{{ response() && item.answer === i ? '✓' : '' }}</span></button>
+          }
+        </div>
+      } @else {
+        <label for="practice-answer">{{ t('typeAnswer') }}</label>
+        <input #answerInput id="practice-answer" type="text" dir="auto" autocomplete="off" autocapitalize="off" spellcheck="false" [placeholder]="t('typeHint')" [value]="value()" [readOnly]="!!response()" (input)="value.set($any($event.target).value)" (keydown.enter)="check()" />
+        <button type="button" class="letter-toggle" [attr.aria-expanded]="lettersOpen()" aria-controls="iast-keyboard" (click)="lettersOpen.set(!lettersOpen())">{{ t('letters') }} <span aria-hidden="true">{{ lettersOpen() ? '−' : '+' }}</span></button>
+        @if (lettersOpen()) { <div id="iast-keyboard" class="letter-keys" role="group" [attr.aria-label]="t('letters')">@for (letter of letters; track letter) {<button type="button" lang="sa" [disabled]="!!response()" [attr.aria-label]="t('insertLetter') + ' ' + letter" (click)="insert(letter)">{{ letter }}</button>}</div> }
+      }
+      @if (response(); as result) {
+        <div class="feedback" [class.retry]="!result.correct" role="status" aria-atomic="true"><h3><span aria-hidden="true">{{ result.correct ? '✓' : '↗' }}</span> {{ t(result.correct ? 'correct' : 'notYet') }}</h3><p>{{ item.explanation }}</p></div>
+        <div class="question-actions"><button type="button" class="primary" (click)="next()">{{ t(index() + 1 === questions().length ? 'finishRound' : 'nextQuestion') }} <span aria-hidden="true">→</span></button>@if (!result.correct) {<button type="button" class="quiet" (click)="retry()">{{ t('tryAgain') }}</button>}</div>
+      } @else {
+        <button type="button" class="primary check" [disabled]="!value().trim()" (click)="check()">{{ t('check') }} <span aria-hidden="true">→</span></button>
+      }
+    </section>
+  }
+} } @else { <p>{{ t('freshPractice') }}</p> }

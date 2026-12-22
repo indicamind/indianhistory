@@ -1021,5 +1021,21 @@
   "Kalika Purana": "Kalika Purana",
   "Kalki Purana": "Kalki Purana",
   "Harivamsha Purana": "Harivamsha Purana",
-  "Vishnudharmottara Purana": "Vishnudharmottara Purana"
+  "Vishnudharmottara Purana": "Vishnudharmottara Purana",
+  "Learn Sanskrit": "Apprendre le sanskrit",
+  "Lesson navigation": "Navigation entre les leçons",
+  "Lesson {number}": "Leçon {number}",
+  "Your practice notes": "Vos notes de pratique",
+  "Notes and study progress are saved on this device.": "Les notes et la progression sont enregistrées sur cet appareil.",
+  "Hide answers": "Masquer les réponses",
+  "Show answers": "Afficher les réponses",
+  "Studied": "Étudiée",
+  "Mark as studied": "Marquer comme étudiée",
+  "{count} lessons studied": "{count} leçons étudiées",
+  "Continue learning": "Poursuivre l’apprentissage",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "La progression consigne la pratique, et non une maîtrise démontrée. Terminez les évaluations avant de poursuivre.",
+  "Search lessons": "Rechercher des leçons",
+  "In preparation": "En préparation",
+  "No matching lessons.": "Aucune leçon correspondante.",
+  "This browser could not save your study progress or notes.": "Ce navigateur n’a pas pu enregistrer votre progression ou vos notes."
 }

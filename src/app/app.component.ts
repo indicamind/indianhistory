@@ -13,6 +13,7 @@ import { DevModeService } from './services/dev-mode.service';
 import { PeriodsService } from './services/periods.service';
 import { BlogService } from './services/blog.service';
 import { contentPath } from './i18n/content-urls';
+import { LearnSanskritService } from './services/learn-sanskrit.service';
 
 @Component({
   selector: 'app-root',
@@ -30,6 +31,7 @@ export class AppComponent implements AfterViewInit {
   private readonly periods = inject(PeriodsService);
   private readonly blogs = inject(BlogService);
   readonly locale = inject(LocaleService);
+  readonly sanskrit = inject(LearnSanskritService);
   readonly showTimeline = computed(() => this.periods.getTopLevel().some(period => this.periods.isVisiblePeriod(period.slug)));
   readonly showThemes = computed(() => this.periods.getThemes().some(theme => this.periods.isVisibleTheme(theme.slug)));
   readonly showEmpires = computed(() => this.periods.getEmpires().some(polity => this.periods.isVisiblePolity(polity.slug)));
@@ -43,6 +45,7 @@ export class AppComponent implements AfterViewInit {
   readonly menuOpen = signal(false);
   readonly isPersonalityPage = signal(false);
   readonly isScripturePage = signal(false);
+  readonly isSanskritCoursePage = signal(false);
   readonly highlightedBook = signal<RecommendedBook | null>(null);
   private readonly storyBookIsbns = signal<string[]>([]);
   readonly displayedBook = computed(() => {
@@ -110,8 +113,9 @@ export class AppComponent implements AfterViewInit {
     const path = contentPath(rawPath)?.path ?? rawPath;
     this.isPersonalityPage.set(/^\/personality\/[^/]+$/.test(path));
     this.isScripturePage.set(/^\/scriptures(?:\/|$)/.test(path));
+    this.isSanskritCoursePage.set(/^\/learn-sanskrit(?:\/|$)/.test(path));
     this.isBookLibrary.set(path === '/books' || path === '/book-reviews' || /^\/book-reviews\/[^/]+$/.test(path));
-    if (this.isScripturePage()) {
+    if (this.isScripturePage() || this.isSanskritCoursePage()) {
       this.highlightedBook.set(null);
       this.storyBookIsbns.set([]);
       return;

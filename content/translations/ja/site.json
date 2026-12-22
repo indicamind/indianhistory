@@ -1021,5 +1021,21 @@
   "Harivamsha Purana": "ハリヴァンシャ・プラーナ",
   "Three-Parva Khila-Purāṇa supplementing the Mahābhārata with the genealogy and life of Śrī Kṛṣṇa.": "『マハーバーラタ』の補遺（キラ）として、シュリー・クリシュナの系譜と生涯を語る全3パルヴァのプラーナ。",
   "Vishnudharmottara Purana": "ヴィシュヌダルモーッタラ・プラーナ",
-  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "絵画・彫刻・舞踊論『チトラスートラ』で知られる全3カンダの百科全書的ウパプラーナ。"
+  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "絵画・彫刻・舞踊論『チトラスートラ』で知られる全3カンダの百科全書的ウパプラーナ。",
+  "Learn Sanskrit": "サンスクリットを学ぶ",
+  "Lesson navigation": "レッスン間の移動",
+  "Lesson {number}": "レッスン {number}",
+  "Your practice notes": "練習ノート",
+  "Notes and study progress are saved on this device.": "ノートと学習の進み具合はこの端末に保存されます。",
+  "Hide answers": "解答を隠す",
+  "Show answers": "解答を表示",
+  "Studied": "学習済み",
+  "Mark as studied": "学習済みにする",
+  "{count} lessons studied": "学習済みのレッスン数：{count}",
+  "Continue learning": "学習を続ける",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "学習の進み具合は練習の記録であり、習熟を証明するものではありません。次に進む前に評価課題を完了してください。",
+  "Search lessons": "レッスンを検索",
+  "In preparation": "準備中",
+  "No matching lessons.": "一致するレッスンはありません。",
+  "This browser could not save your study progress or notes.": "このブラウザーでは学習の進み具合またはノートを保存できませんでした。"
 }

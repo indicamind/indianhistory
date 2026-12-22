@@ -1021,5 +1021,21 @@
   "Harivamsha Purana": "हरिवंश पुराण",
   "Three-Parva Khila-Purāṇa supplementing the Mahābhārata with the genealogy and life of Śrī Kṛṣṇa.": "महाभारतको पूरकका रूपमा तीन पर्वको खिल-पुराण, जसमा श्रीकृष्णको वंश र जीवनचरित वर्णित छ।",
   "Vishnudharmottara Purana": "विष्णुधर्मोत्तर पुराण",
-  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "तीन खण्डको विश्वकोशीय उपपुराण, जुन चित्रकला, मूर्तिकला र नृत्यसम्बन्धी 'चित्रसूत्र' ग्रन्थका लागि प्रसिद्ध छ।"
+  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "तीन खण्डको विश्वकोशीय उपपुराण, जुन चित्रकला, मूर्तिकला र नृत्यसम्बन्धी 'चित्रसूत्र' ग्रन्थका लागि प्रसिद्ध छ।",
+  "Learn Sanskrit": "संस्कृत सिक्नुहोस्",
+  "Lesson navigation": "पाठहरूबीच आवागमन",
+  "Lesson {number}": "पाठ {number}",
+  "Your practice notes": "तपाईंका अभ्यास टिपोटहरू",
+  "Notes and study progress are saved on this device.": "टिपोट र अध्ययनको प्रगति यस उपकरणमा सुरक्षित गरिन्छ।",
+  "Hide answers": "उत्तरहरू लुकाउनुहोस्",
+  "Show answers": "उत्तरहरू देखाउनुहोस्",
+  "Studied": "अध्ययन गरियो",
+  "Mark as studied": "अध्ययन गरेको भनी चिन्ह लगाउनुहोस्",
+  "{count} lessons studied": "{count} पाठ अध्ययन गरियो",
+  "Continue learning": "सिकाइ जारी राख्नुहोस्",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "अध्ययनको प्रगतिले अभ्यासको अभिलेख राख्छ, प्रमाणित दक्षताको होइन। अघि बढ्नुअघि मूल्याङ्कनहरू पूरा गर्नुहोस्।",
+  "Search lessons": "पाठ खोज्नुहोस्",
+  "In preparation": "तयारी हुँदै छ",
+  "No matching lessons.": "मिल्दो पाठ भेटिएन।",
+  "This browser could not save your study progress or notes.": "यस ब्राउजरले तपाईंको अध्ययनको प्रगति वा टिपोटहरू सुरक्षित गर्न सकेन।"
 }

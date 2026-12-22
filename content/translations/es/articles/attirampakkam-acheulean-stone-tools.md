@@ -7,6 +7,7 @@ tags:
   - herramientas de piedra
   - Tamil Nadu
 sourceHash: 1beb58ecc5909183fd4036410f637f6c8e70809aa9909feec37ea65e08310e9b
+period: lower-paleolithic
 ---
 
 A unos 60 kilómetros al noroeste de Chennai, un arroyo poco profundo atraviesa un paisaje de tierra roja y roca erosionada cerca de la aldea de Attirampakkam. El lugar parece modesto, pero sus sedimentos enterrados conservan uno de los registros más extensos de la fabricación temprana de herramientas de piedra en Asia meridional. Los niveles más antiguos fechados con seguridad transformaron la cronología del Paleolítico indio: aquí se fabricaban herramientas achelenses hace **al menos 1,07 millones de años**, y la mejor estimación para los depósitos fechados es de unos **1,51 ± 0,07 millones de años**.

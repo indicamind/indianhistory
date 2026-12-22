@@ -1,0 +1,158 @@
+{
+  "id": "learn-sanskrit",
+  "version": 1,
+  "title": "Learn Sanskrit",
+  "description": "A cumulative course from first sounds to independent reading, composition, and textual analysis.",
+  "modules": [
+    {
+      "id": "sounds-and-first-sentences",
+      "title": "Sounds, script, and first sentences",
+      "outcome": "Read Devanagari, preserve sound contrasts, and understand and produce short present-tense sentences.",
+      "lessons": [
+        ["how-to-learn", "How to study Sanskrit and demonstrate mastery"],
+        ["vowels", "Vowels, length, and IAST"],
+        ["consonants", "The consonant system"],
+        ["devanagari", "Devanagari vowel signs and conjuncts"],
+        ["syllables-and-signs", "Syllables, anusvāra, visarga, and reading aloud"],
+        ["first-sentences", "Your first Sanskrit sentences"],
+        ["questions-and-conversation", "Questions, negation, and a first conversation"],
+        ["foundation-assessment", "Foundation assessment and first reading"]
+      ]
+    },
+    {
+      "id": "sentence-building",
+      "title": "Build complete sentences",
+      "outcome": "Use all eight cases, three numbers, present-tense agreement, and common masculine, feminine, and neuter nouns.",
+      "lessons": [
+        ["cases-and-a-stems", "Cases and the masculine a-stem"],
+        ["neuters-and-number", "Neuter nouns and the dual"],
+        ["feminine-nouns", "Feminine ā-stems and ī-stems"],
+        ["present-tense", "Present verbs in all persons and numbers"],
+        ["adjective-agreement", "Adjectives and agreement"],
+        ["case-relationships", "Tools, recipients, origins, possessions, and places"],
+        ["connected-prose", "Connect sentences into a narrative"],
+        ["sentence-assessment", "Sentence-building assessment"]
+      ]
+    },
+    {
+      "id": "nominals-and-pronouns",
+      "title": "Nominals, pronouns, and numbers",
+      "outcome": "Identify major nominal stem families and use pronouns, numerals, comparison, and dictionary headwords.",
+      "lessons": [
+        ["i-and-u-stems", "i-stems and u-stems"],
+        ["r-stems", "ṛ-stems and kinship words"],
+        ["consonant-stems", "Consonant stems and stem alternation"],
+        ["possessive-and-ant-stems", "Possessive in-stems and ant-stems"],
+        ["pronouns", "Personal, demonstrative, and interrogative pronouns"],
+        ["numbers-and-time", "Numbers, dates, and time"],
+        ["comparison-and-adverbs", "Comparison and adverbs"],
+        ["nominal-assessment", "Nominal-system assessment"]
+      ]
+    },
+    {
+      "id": "sandhi-and-analysis",
+      "title": "Sandhi and word analysis",
+      "outcome": "Join and separate sounds, distinguish competing analyses, and recover dictionary forms from continuous text.",
+      "lessons": [
+        ["vowel-sandhi", "Vowel sandhi: length, guṇa, and vṛddhi"],
+        ["glides-and-protected-vowels", "Glides, e and o, and protected vowels"],
+        ["visarga-sandhi", "Visarga and final r"],
+        ["consonant-sandhi", "Consonant sandhi between words"],
+        ["internal-sandhi", "Internal sandhi and retroflexion"],
+        ["segmentation", "Reverse sandhi without guessing"],
+        ["dictionary-work", "Dictionary and root-dictionary practice"],
+        ["sandhi-assessment", "Sandhi and analysis assessment"]
+      ]
+    },
+    {
+      "id": "present-system",
+      "title": "The present system and ten verb classes",
+      "outcome": "Recognize all ten present classes and use active, middle, passive, imperative, optative, and imperfect forms.",
+      "lessons": [
+        ["thematic-classes", "Roots and thematic classes 1, 4, 6, and 10"],
+        ["middle-verbs", "Middle endings and lexical voice"],
+        ["athematic-two-and-three", "Athematic classes 2 and 3"],
+        ["athematic-five-seven-eight-nine", "Athematic classes 5, 7, 8, and 9"],
+        ["imperative-and-optative", "Commands, wishes, and possibilities"],
+        ["imperfect", "The imperfect and narrative past"],
+        ["passive", "Passive constructions and impersonal expression"],
+        ["present-system-assessment", "Present-system assessment"]
+      ]
+    },
+    {
+      "id": "other-verbal-systems",
+      "title": "Other tenses and derived verbs",
+      "outcome": "Read perfects, aorists, futures, conditionals, and derived conjugations with attention to context and lexical restrictions.",
+      "lessons": [
+        ["perfect", "The reduplicated and periphrastic perfect"],
+        ["aorist", "Aorist families and prohibitions"],
+        ["future", "Simple and periphrastic futures"],
+        ["conditional-and-benedictive", "Conditional and benedictive"],
+        ["causative", "Causatives and changes in argument structure"],
+        ["desiderative", "Desideratives and wanting to act"],
+        ["intensive-and-denominative", "Intensives and denominatives"],
+        ["verbal-assessment", "Complete verbal-system assessment"]
+      ]
+    },
+    {
+      "id": "nonfinite-and-derivation",
+      "title": "Participles and word formation",
+      "outcome": "Read and compose participial clauses and distinguish inflection, primary derivation, and secondary derivation.",
+      "lessons": [
+        ["present-participles", "Present and future participles"],
+        ["past-participles", "Past participles in ta and tavat"],
+        ["gerunds-and-infinitives", "Gerunds and infinitives"],
+        ["gerundives", "Gerundives: duty, fitness, and possibility"],
+        ["absolute-constructions", "Locative and genitive absolute constructions"],
+        ["primary-derivation", "Primary nominal derivation: kṛt"],
+        ["secondary-derivation", "Secondary nominal derivation: taddhita"],
+        ["nonfinite-assessment", "Nonfinite and derivational assessment"]
+      ]
+    },
+    {
+      "id": "syntax-and-compounds",
+      "title": "Complex syntax and compounds",
+      "outcome": "Resolve relative clauses, discourse particles, case idioms, and layered compounds without losing ambiguity.",
+      "lessons": [
+        ["relative-clauses", "Relative and correlative clauses"],
+        ["quotation-and-particles", "Quotation, iti, and discourse particles"],
+        ["advanced-case-syntax", "Case syntax beyond one-word glosses"],
+        ["tatpurusha", "Tatpuruṣa compounds and their expansions"],
+        ["karmadharaya-dvigu-dvandva", "Karmadhāraya, dvigu, and dvandva"],
+        ["bahuvrihi-and-avyayibhava", "Bahuvrīhi and avyayībhāva"],
+        ["long-compounds", "Layered compounds and competing interpretations"],
+        ["syntax-assessment", "Syntax and compound assessment"]
+      ]
+    },
+    {
+      "id": "reading-workshop",
+      "title": "Read across Sanskrit genres",
+      "outcome": "Read sustained passages with a documented analysis, distinguish authorial claims from interpretation, and compare translations.",
+      "lessons": [
+        ["story-reading", "Narrative prose workshop"],
+        ["epic-reading", "Epic verse workshop"],
+        ["gita-reading", "Bhagavad Gītā reading workshop"],
+        ["upanishad-reading", "Upaniṣadic prose workshop"],
+        ["kavya-reading", "Kāvya, imagery, and poetic syntax"],
+        ["drama-reading", "Drama and the boundary between Sanskrit and Prakrit"],
+        ["technical-reading", "Scientific and technical Sanskrit"],
+        ["reading-assessment", "Unseen reading assessment"]
+      ]
+    },
+    {
+      "id": "advanced-practice",
+      "title": "Advanced study and independent practice",
+      "outcome": "Scan metre, begin Vedic and Pāṇinian study, use commentaries and editions critically, and defend an independent reading portfolio.",
+      "lessons": [
+        ["metre", "Metre and quantitative scansion"],
+        ["vedic", "Vedic language, accent, and limits of Classical rules"],
+        ["panini", "How to begin reading Pāṇini"],
+        ["commentary", "Reading a Sanskrit commentary"],
+        ["critical-editions", "Manuscripts, variants, and critical editions"],
+        ["composition-and-dialogue", "Sustained composition and conversation"],
+        ["research-project", "Independent reading and research project"],
+        ["final-assessment", "Final portfolio and advanced proficiency assessment"]
+      ]
+    }
+  ]
+}

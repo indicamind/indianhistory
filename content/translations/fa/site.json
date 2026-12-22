@@ -1029,5 +1029,21 @@
   "Harivamsha Purana": "هاریوامشا پورانا",
   "Three-Parva Khila-Purāṇa supplementing the Mahābhārata with the genealogy and life of Śrī Kṛṣṇa.": "خیلا-پورانای سه‌بخشی که مهاباراتا را با تبارنامه و زندگی شری کریشنا تکمیل می‌کند.",
   "Vishnudharmottara Purana": "ویشنودارموتارا پورانا",
-  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "اوپاپورانای دایره‌المعارفی سه‌بخشی که به خاطر رساله چیتراسوترا درباره نقاشی، مجسمه‌سازی و رقص مشهور است."
+  "Three-Khaṇḍa encyclopedic Upapurāṇa famed for the Citrasūtra treatise on painting, sculpture, and dance.": "اوپاپورانای دایره‌المعارفی سه‌بخشی که به خاطر رساله چیتراسوترا درباره نقاشی، مجسمه‌سازی و رقص مشهور است.",
+  "Learn Sanskrit": "سانسکریت بیاموزید",
+  "Lesson navigation": "پیمایش درس‌ها",
+  "Lesson {number}": "درس {number}",
+  "Your practice notes": "یادداشت‌های تمرینی شما",
+  "Notes and study progress are saved on this device.": "یادداشت‌ها و پیشرفت مطالعه در این دستگاه ذخیره می‌شوند.",
+  "Hide answers": "پنهان کردن پاسخ‌ها",
+  "Show answers": "نمایش پاسخ‌ها",
+  "Studied": "مطالعه شده",
+  "Mark as studied": "علامت‌گذاری به‌عنوان مطالعه‌شده",
+  "{count} lessons studied": "{count} درس مطالعه شده",
+  "Continue learning": "ادامه یادگیری",
+  "Study progress records practice, not demonstrated mastery. Complete the assessments before advancing.": "پیشرفت مطالعه، تمرین را ثبت می‌کند و نشان‌دهنده تسلط اثبات‌شده نیست. پیش از رفتن به مرحله بعد، ارزیابی‌ها را کامل کنید.",
+  "Search lessons": "جست‌وجوی درس‌ها",
+  "In preparation": "در دست تهیه",
+  "No matching lessons.": "هیچ درس مطابقی یافت نشد.",
+  "This browser could not save your study progress or notes.": "این مرورگر نتوانست پیشرفت مطالعه یا یادداشت‌های شما را ذخیره کند."
 }

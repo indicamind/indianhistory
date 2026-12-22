@@ -53,6 +53,34 @@ describe('Scripture text and commentary release',()=>{
   expect(index[0].commentaryChapters).toEqual([]);expect(index[0].englishCommentaryChapters).toEqual([]);expect(JSON.parse(fs.readFileSync(path.join(output,'scripture-drafts/bhagavad-gita/1.json'))).draft).toBeTruthy();
   expect(fs.existsSync(path.join(output,'scripture-commentary'))).toBeFalsy();
  });
+ it('builds the complete published reader without reading invalid private drafts while normal review builds remain strict',()=>{
+  const{source,output}=fixture();
+  write(path.join(root,'content/articles/chapter-one.md'),matter.stringify(source.content,source.data));
+  const draftFile=path.join(root,'content/drafts/articles/chapter-one.md');
+  const invalid=matter.stringify('An unfinished private draft.',source.data);
+  write(draftFile,invalid);
+  assert.throws(()=>writeScriptures(root,output));
+  writeScriptures(root,output,{includeDrafts:false});
+  const index=JSON.parse(fs.readFileSync(path.join(output,'scriptures.json')));
+  expect(index.length).toBe(1);
+  expect(index[0].englishCommentaryChapters).toEqual([1]);
+  expect(JSON.parse(fs.readFileSync(path.join(output,'scripture-drafts.json')))).toEqual({});
+  expect(fs.readFileSync(draftFile,'utf8')).toBe(invalid);
+  expect(fs.existsSync(path.join(output,'scripture-drafts/bhagavad-gita/1.json'))).toBeFalsy();
+ });
+ it('preserves the last valid public library when a later review draft fails validation',()=>{
+  const{source,output}=fixture();
+  write(path.join(root,'content/articles/chapter-one.md'),matter.stringify(source.content,source.data));
+  writeScriptures(root,output);
+  const catalogue=fs.readFileSync(path.join(output,'scriptures.json'),'utf8');
+  const text=fs.readFileSync(path.join(output,'scriptures/bhagavad-gita/1.json'),'utf8');
+  const commentary=fs.readFileSync(path.join(output,'scripture-commentary/bhagavad-gita/1.json'),'utf8');
+  write(path.join(root,'content/drafts/articles/chapter-one.md'),matter.stringify('Unfinished private review.',source.data));
+  assert.throws(()=>writeScriptures(root,output));
+  expect(fs.readFileSync(path.join(output,'scriptures.json'),'utf8')).toBe(catalogue);
+  expect(fs.readFileSync(path.join(output,'scriptures/bhagavad-gita/1.json'),'utf8')).toBe(text);
+  expect(fs.readFileSync(path.join(output,'scripture-commentary/bhagavad-gita/1.json'),'utf8')).toBe(commentary);
+ });
  it('keeps unapproved revisions separate from the published English source',()=>{
   const{source,chapter,output}=fixture();
   write(path.join(root,'content/articles/chapter-one.md'),matter.stringify(source.content,source.data));

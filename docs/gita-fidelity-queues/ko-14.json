@@ -1,0 +1,134 @@
+{
+  "language": "ko",
+  "chapter": 14,
+  "versePairs": 27,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "14.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7",
+    "14.8",
+    "14.9",
+    "14.10",
+    "14.11",
+    "14.12",
+    "14.13",
+    "14.14",
+    "14.15",
+    "14.16",
+    "14.17",
+    "14.18",
+    "14.19",
+    "14.20",
+    "14.21",
+    "14.22",
+    "14.23",
+    "14.24",
+    "14.25",
+    "14.26",
+    "14.27"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationSha256BeforeCorrections": "d4bde726624fa6186016b66f08c3a56e341f50e0689f2c7f1827137fc80f3ffa",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "자연의 성질들과 그것들을 넘어선 해방에 관한 모든 구절에 대해\n  새롭게 서술한 의미와 문맥에 따른 해설.",
+      "after": "자연의 성질들과 그것들을 넘어선 해방에 관한 모든 구절에 대해\n  새롭게 집필한 의미와 문맥에 따른 해설의 한국어 번역.",
+      "reason": "Attribute original commentary as translated into Korean.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute original English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기의 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 글이다.",
+      "after": "여기의 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.3–4/26–27 and Sources3",
+      "before": "브라만",
+      "after": "브라흐만",
+      "reason": "All9read occurrences denote Brahman, not Brahmin. Match the edition’s established spelling without changing any caste references elsewhere.",
+      "occurrences": 9
+    },
+    {
+      "section": "14.7 Meaning",
+      "before": "라자스는 갈망과 집착에서 생겨나는 격정의 성질로 알라.",
+      "after": "라자스는 갈망과 집착과 함께 일어나는 격정의 성질로 알라.",
+      "reason": "Arising WITH craving and attachment does not introduce the stronger FROM-causation; Explanation already correctly says WITH.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.14 Explanation",
+      "before": "세 가지 성질 모두를 넘어섬으로써 삶과 죽음에서 벗어나는 것이다.",
+      "after": "세 가지 성질 모두를 넘어섬으로써 태어남과 죽음에서 벗어나는 것이다.",
+      "reason": "Freedom from BIRTH and death, rather than a broader rejection of life itself.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.25 Meaning",
+      "before": "사욕에서 비롯된 모든 시도를 버린 사람은",
+      "after": "자신이 주도하는 모든 도모를 버린 사람은",
+      "reason": "Self-driven undertakings are not narrowed to morally selfish desires; retain undertakings rather than merely attempts.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.25 Explanation",
+      "before": "또한 그 사람은 모든 시도를 버렸기에",
+      "after": "또한 그 사람은 모든 도모를 버렸기에",
+      "reason": "Undertakings are the initiatives relinquished, consistently with12.16.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.27 Meaning",
+      "before": "불멸하고 썩지 않는",
+      "after": "죽음도 소멸도 없는",
+      "reason": "Retain both IMMORTAL and IMPERISHABLE; do not narrow imperishability to physical rotting.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.26 Explanation",
+      "before": "성질들과 유한한 존재로부터의 바로 그 자유이다.",
+      "after": "성질들과 필멸의 삶으로부터의 바로 그 자유이다.",
+      "reason": "Mortal existence concerns life bound to death, not merely finitude or finite beings.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and directly compared complete metadata/introduction, all27 complete Meaning/Explanation pairs1–14/15–27 and all3 Sources.10exact operations/18occurrences authored and unapplied.",
+    "14.1–5 preserve highest knowledge/liberation, likeness to Krishna’s nature—not an added identity claim—freedom from birth at creation and distress at dissolution, the great Brahman as womb/nature and Krishna as seed-giving father of ALL forms. All9Brahman spellings are clarified, without treating Brahman as a priestly caste. The embodied SELF remains imperishable while the three qualities bind it.",
+    "14.6–13 preserve sattva’s purity/illumination and bonds through happiness AND knowledge, rajas’s passionate action/craving/attachment—with rather than from these in7—and tamas’s ignorance/heedlessness/laziness/sleep. All3 alternate predominances10, knowledge through ALL bodily gates11, every listed sign of rajas12 and tamas13 match. Sattva is still a bond to transcend, not liberation itself.",
+    "14.14–20 retain death destinations: pure worlds for predominant sattva, action-attached birth for rajas, deluded birth for tamas; pure sattvic fruit/suffering/ignorance16; knowledge/greed/heedlessness-delusion-ignorance17; upward/middle/LOWESTtamas downward18. Knowing qualities as agent and SELF beyond them19 leads to HISstate. Passing beyond ALLthree body-producing qualities20 frees from birth, death and age suffering and brings immortality.",
+    "14.21–27 preserve Arjuna’s3questions(signs/conduct/means), neither hatred when any guna arises nor longing when it ceases22, impartial witnessing with qualities recognised as nature’s activity23, equal earth/stone/gold and all pleasure/pain and praise/blame pairs24, honour/dishonour and friend/enemy equality25. SELF-driven undertakings are clarified without restricting them to selfish ones.26unwavering service toHIM through bhakti-yoga leads beyond all3 and fitness forBrahman.27Krishnafoundation of immortal/imperishableBrahman, everlastingdharma and completehappiness remains; Shankara’s inner Self recognised throughknowledge is distinct from Ramanuja’s Lord as basis of liberated state/happiness reached through devotion/refuge. All PRECEDING-versus-FOLLOWING references are already correct and retained.",
+    "All3Sources retain pinned classical Sanskrit, displayed Devanagari/generated IAST/local corrections and no imported modern upstream translations/commentary. Telang1882VIII/ChapterXIV remains public-domain comparison and original English authorship. Shankara/Ramanuja14.27 differing accounts are retained. All4URLs, citations and source hashes unchanged."
+  ],
+  "comparedVersePairs": 27,
+  "reviewedAtSourceCommit": "0780cefe635e776b381af95151da1671a978ab46",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

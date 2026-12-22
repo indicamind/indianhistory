@@ -1,0 +1,131 @@
+{
+  "language": "ko",
+  "chapter": 16,
+  "versePairs": 24,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "16.1",
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6",
+    "16.7",
+    "16.8",
+    "16.9",
+    "16.10",
+    "16.11",
+    "16.12",
+    "16.13",
+    "16.14",
+    "16.15",
+    "16.16",
+    "16.17",
+    "16.18",
+    "16.19",
+    "16.20",
+    "16.21",
+    "16.22",
+    "16.23",
+    "16.24"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationSha256BeforeCorrections": "bbf8ab1697776f8c5d1a5f1927188052782a862472c7f8091e747eff6ec8bae0",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "title",
+      "before": "바가바드 기타, 제16장: 신성한 성품과 아수라적 성품",
+      "after": "바가바드 기타, 제16장: 신성한 성품과 파괴적인 성품",
+      "reason": "Translate the approved English title’s DESTRUCTIVE, while retaining the asuric terminology and its explanation in the body.",
+      "occurrences": 1
+    },
+    {
+      "section": "excerpt",
+      "before": "성품, 욕망, 파괴적 행위, 분별에 관한 모든 구절에 대해 새롭게 서술한 의미와 문맥에 따른 해설.",
+      "after": "성품, 욕망, 파괴적 행위, 분별에 관한 모든 구절에 대해 새롭게 집필한 의미와 문맥에 따른 해설의 한국어 번역.",
+      "reason": "Identify translation of original English commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기의 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 글이다.",
+      "after": "여기의 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.1–5 divine endowment",
+      "before": "신성한 유산",
+      "after": "신성한 성품",
+      "reason": "Endowment here is the given set of character qualities, not an estate or ancestral/cultural inheritance. All born-with statements are preserved.",
+      "occurrences": 9
+    },
+    {
+      "section": "16.3–5 asuric endowment",
+      "before": "아수라적 유산",
+      "after": "아수라적 성품",
+      "reason": "Preserve the collection of asuric qualities without adding an inheritance claim; born with remains unchanged.",
+      "occurrences": 5
+    },
+    {
+      "section": "16.3 Explanation",
+      "before": "이러한 자질들을 그 유산을 지니고 태어난 이들에게",
+      "after": "이러한 자질들을 그 성품을 지니고 태어난 이들에게",
+      "reason": "Keep the antecedent as the endowment of qualities, while explicitly retaining born with it.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.10 Meaning",
+      "before": "불결한 서원을 품고 나아간다.",
+      "after": "불순한 다짐을 품고 나아간다.",
+      "reason": "Impure commitments are not limited to formal religious vows; retain the broader commitments described in the English.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.10 Explanation",
+      "before": "불결한 서원을 따르게 만든다.",
+      "after": "불순한 다짐을 따르게 만든다.",
+      "reason": "Keep the broader commitments together with the beliefs/observances already stated.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.21 Meaning",
+      "before": "자아를 파괴하는 이 지옥으로 이끄는 문이 셋 있으니, 욕망과 분노와 탐욕이다.",
+      "after": "이 지옥으로 이끌고 자아를 파괴하는 문이 셋 있으니, 욕망과 분노와 탐욕이다.",
+      "reason": "The THREE GATES lead to hell AND destroy the self; do not attach self-destruction only to the hell noun.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and directly compared complete metadata/introduction, all24 full Meaning/Explanation pairs1–12/13–24 and both full Sources.10exact operations/22occurrences authored and unapplied.",
+    "The title’s destructive disposition is translated directly while asuric remains in the body. Endowment is clarified as the set of qualities, without adding an estate/ancestral inheritance; every born-with statement remains.16.1–3 retain all listed qualities including straightforwardness, MALICIOUS fault-finding absent, NOgreed rather than reduced greed, shame restraining dishonourable conduct, and freedom from EXCESSIVE self-importance.4pretence as false display of virtue/religious standing, arrogance/anger/harshness/ignorance contrast remain.",
+    "16.5–9 retain divine→liberation/asuric→bondage, Arjuna born divine/no grief, TWOcreated kinds/deva-asura distinction, lack of truth/purity/conduct and lack of knowing what to do/avoid, the attributed asuric claim of NOtruth/NOground/NOLORD and origin through MALE-FEMALESEXUALUNION/desire, and Krishna’s direct link of this outlook with violent/harmful deeds/world destruction. No modern explanation is substituted for those claims.",
+    "16.10–17 preserve insatiable desire, pretence/pride/intoxication, delusion leading to false beliefs and impure commitments(broader than formal vows), anxiety UNTILDEATH/enjoymenthighestend, HUNDREDSexpectations binding/unjustwealthaccumulation, and quoted FIRSTPERSON boasts: wealth/moreacquisition13, killedenemyandWILLKILLOTHERS/LORDenjoyersuccesspowerhappiness14, wealthyNOBLEBIRTH/equalitydenial/religiousdisplay15.16literalIMPUREHELL and17sacrificesINNAMEONLY/pretence/no prescribed observance remain.",
+    "16.18–24 retain hatred of Krishna within OWNandOTHERSbodies, cruelty/resentment leading to punishment, and Krishna HIMSELF repeatedly CASTINGlowesthatefulcruelinauspicioushumans INTOASURICWOMBSwithinSAMSARA19.20birthAFTERbirthdelusion/failuretoattainHIM/furtherLOWERstate remain literal.21DESIREANGERGREED are gates leading to hell AND destructive of self(scope clarified).22abandonment allows beneficial conduct/highestgoal;23rejectscripturefollowdesire→NEITHERperfectionNORhappinessNORhighestgoal;24SCRIPTUREexplicitAUTHORITYwhatshould/shouldnotbedone and ACTaccordingly.",
+    "BothSources retain pinned classical Sanskrit, displayed Devanagari/generated IAST/local corrections and no imported modern upstream translations/commentary. Telang1882VIII/ChapterXVI remains public-domain comparison and English original authorship. All3URLs are retained exactly, including the English source’s chaper-xvi spelling; citations and source hashes unchanged."
+  ],
+  "comparedVersePairs": 24,
+  "reviewedAtSourceCommit": "0780cefe635e776b381af95151da1671a978ab46",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

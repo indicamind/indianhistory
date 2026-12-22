@@ -14078,9 +14078,12 @@
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15,
+      16
     ],
-    "nextUncomparedChapter": 14
+    "nextUncomparedChapter": 17
   },
   "validation": {
     "translationCheck": {
@@ -16921,7 +16924,7 @@
     "reviewedVersePairs": 21030,
     "remainingVersePairs": 2804
   },
-  "validationStatus": "Current checkpoint: all 18 Kashmiri Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `4ea1af06db`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 32,104 website searches, 16,052 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Kashmiri chapters. Installed Chrome with networking disabled renders all 701 Kashmiri verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Native Chrome reported a teardown-watchdog exit after successful functional checks; its host shutdown is not claimed clean. Review totals are 540 manuscripts and 21,030 pairs, leaving 72 manuscripts and 2,804 pairs in Korean, Vietnamese, Malay and Swahili. Thirty of 34 editions have complete full prose comparisons; the full goal remains active. All ten earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Korean Chapters 1–13 now have complete prose comparisons covering 524 full verse pairs, with all metadata, introductions and Sources. Exact corrections are queued; the manuscripts remain unchanged and uncounted. Next fresh comparison: Korean Chapter 14.",
+  "validationStatus": "Current checkpoint: all 18 Kashmiri Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `4ea1af06db`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 32,104 website searches, 16,052 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Kashmiri chapters. Installed Chrome with networking disabled renders all 701 Kashmiri verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Native Chrome reported a teardown-watchdog exit after successful functional checks; its host shutdown is not claimed clean. Review totals are 540 manuscripts and 21,030 pairs, leaving 72 manuscripts and 2,804 pairs in Korean, Vietnamese, Malay and Swahili. Thirty of 34 editions have complete full prose comparisons; the full goal remains active. All ten earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Korean Chapters 1–16 now have complete prose comparisons covering 595 full verse pairs, with all metadata, introductions and Sources. Exact corrections are queued; the manuscripts remain unchanged and uncounted. Next fresh comparison: Korean Chapter 17.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -19678,6 +19681,45 @@
       "countedAsReviewed": false,
       "verificationPassed": false,
       "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+    },
+    {
+      "language": "ko",
+      "chapter": 14,
+      "versePairs": 27,
+      "completeProseCompared": true,
+      "comparedVersePairs": 27,
+      "queueFile": "docs/gita-fidelity-queues/ko-14.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+    },
+    {
+      "language": "ko",
+      "chapter": 15,
+      "versePairs": 20,
+      "completeProseCompared": true,
+      "comparedVersePairs": 20,
+      "queueFile": "docs/gita-fidelity-queues/ko-15.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+    },
+    {
+      "language": "ko",
+      "chapter": 16,
+      "versePairs": 24,
+      "completeProseCompared": true,
+      "comparedVersePairs": 24,
+      "queueFile": "docs/gita-fidelity-queues/ko-16.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": false,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
     }
   ],
   "hebrewEdition": {
@@ -20572,9 +20614,12 @@
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15,
+      16
     ],
-    "comparedVersePairs": 524,
+    "comparedVersePairs": 595,
     "verifiedChapters": [],
     "uncorrectedUnverifiedChapters": [
       1,
@@ -20589,9 +20634,12 @@
       10,
       11,
       12,
-      13
+      13,
+      14,
+      15,
+      16
     ],
-    "pendingVersePairs": 524,
+    "pendingVersePairs": 595,
     "countedAsAdditionalReviewedManuscripts": 0,
     "queueFiles": [
       "docs/gita-fidelity-queues/ko-01.json",
@@ -20606,7 +20654,10 @@
       "docs/gita-fidelity-queues/ko-10.json",
       "docs/gita-fidelity-queues/ko-11.json",
       "docs/gita-fidelity-queues/ko-12.json",
-      "docs/gita-fidelity-queues/ko-13.json"
+      "docs/gita-fidelity-queues/ko-13.json",
+      "docs/gita-fidelity-queues/ko-14.json",
+      "docs/gita-fidelity-queues/ko-15.json",
+      "docs/gita-fidelity-queues/ko-16.json"
     ],
     "nextAction": "Continue full Korean prose comparisons; apply SHA-bound corrections, commit source first, then perform complete current-source website/offline verification before counting."
   }

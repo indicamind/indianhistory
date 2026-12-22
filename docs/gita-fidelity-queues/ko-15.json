@@ -1,0 +1,106 @@
+{
+  "language": "ko",
+  "chapter": 15,
+  "versePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.9",
+    "15.10",
+    "15.11",
+    "15.12",
+    "15.13",
+    "15.14",
+    "15.15",
+    "15.16",
+    "15.17",
+    "15.18",
+    "15.19",
+    "15.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationSha256BeforeCorrections": "3ba48e374fc3431e3a6765be64bbff20545ad90133a0895e226e689877399a06",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "새롭게 서술한 의미와 문맥에 따른 해설.",
+      "after": "새롭게 집필한 의미와 문맥에 따른 해설의 한국어 번역.",
+      "reason": "Identify translation of originally authored English commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute English Explanation while preserving its scope; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기의 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 글이다.",
+      "after": "여기의 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "title/excerpt/introduction/15.4/16–20",
+      "before": "인격",
+      "after": "인격체",
+      "reason": "Person refers to the metaphysical entities or being discussed, not merely personality/character. All16contexts were read; use the same clear form as the Chapter10/11 corrections without changing the competing identifications of purusha.",
+      "occurrences": 16
+    },
+    {
+      "section": "15.2 Meaning",
+      "before": "또 다른 뿌리들이 뻗어 나가 행위를 통해 얽매인다.",
+      "after": "또 다른 뿌리들이 뻗어 나가 행위를 통해 얽어맨다.",
+      "reason": "The roots BIND through action; they are not themselves being bound.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.7 Meaning",
+      "before": "자연에 속한 마음 여섯째로 하는 감각들을",
+      "after": "자연에 속하며 마음을 여섯째로 하는 감각들을",
+      "reason": "Repair the missing object marker and make both modifiers apply to the senses: they belong to nature and include mind as the sixth.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.11 Explanation",
+      "before": "크리슈나는 요긴의 실현된 지각과 그러한 준비 없는 헛된 노력을 구별한다.",
+      "after": "크리슈나는 요긴이 체득한 지각과 그러한 준비 없는 헛된 노력을 구별한다.",
+      "reason": "Realised perception is attained insight, not actualisation/implementation of a perceptual faculty.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and directly compared complete metadata/introduction, all20 full Meaning/Explanation pairs and all5complete Sources. Seven exact operations/22occurrences authored and unapplied.",
+    "15.1–6 preserve the inverted ashvattha with root ABOVE/branches BELOW/Vedic hymns as leaves, guna-nourished branches and sense objects as new shoots, further roots BINDING through action(active direction restored), unknowable full shape/beginning/end/foundation and strong weapon of NONATTACHMENT, then refuge in the primal person/source and no return.5pride/delusion/attachment conquered, SELFconstancy/desiresceased/pleasurePAIN freedom;6sunMOONFIREcannotilluminateHISabode and no return remain.",
+    "15.7–11 preserve eternal PORTION becoming living self, nature’s sensory capacities with MINDasSIXTH(grammar clarified), Shankara’s apparent division through limiting conditions because supreme Self is partless versus Ramanuja’s real dependent constituent, movement between bodies carrying senses/mind like WINDscents, all5perceptioncapacitiesplusMIND and the SELFasEXPERIENCER, deluded failing to see departure/staying/experience versus KNOWLEDGEeye seeing.11effort requires preparation/discernment; realised perception is clarified as attained insight.",
+    "15.12–15 retain light of SUNMOONFIREattributedHIM, earth entering/sustaining and SOMAidentifiedMOONnourishingALLplants, universalDIGESTIVEFIRE/prana-apana/FOURfood modes (chewing,drinking,licking,sucking) and Source5’s qualification that categories vary.15His presence in everyone’s heart, memoryANDknowledgeANDtheirdisappearance, HIMaloneknownthroughALLVEDAS/makerVedanta/knowerVedas match.",
+    "15.16–20 preserve BOTHperishable/imperishable and the THIRDsupremePerson, without merging the readings: Shankara’s unmanifest causal power for the second, Ramanuja’s bound/liberated selves, other commentators’ changing bodies/enduring experiencer.17supremeSelf enters/sustainsTHREEWORLDS and isdistinctfromBOTH,18KRISHNAhigherthanboth/Purushottama/worldANDVEDAtitle,19knowswhole/worshipswithWHOLEBEING,20mostsecretteachingwise/accomplishedall. All16Person references are clarified as entity/being rather than personality while these contrasting accounts remain intact.",
+    "All5Sources retain pinned classical Sanskrit, displayed Devanagari/generated IAST/local corrections and no imported modern upstream translations/commentary; Telang1882VIII/ChapterXV public-domain comparison and English original authorship;15.7amsha relation differences,15.16different identifications and15.13–14Soma/moon plus four consumption modes with variation. All6URLs, citations and source hashes unchanged."
+  ],
+  "comparedVersePairs": 20,
+  "reviewedAtSourceCommit": "0780cefe635e776b381af95151da1671a978ab46",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

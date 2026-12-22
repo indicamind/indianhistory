@@ -1,0 +1,87 @@
+{
+  "language": "tr",
+  "chapter": 14,
+  "versePairs": 27,
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationFile": "content/translations/tr/articles/bhagavad-gita-chapter-14.md",
+  "translationSha256BeforeCorrections": "e7835b8b8d420af780ae8bd6b9c2d092e839106ec4132c7feff2a01aac57ddf8",
+  "reviewedAtSourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
+  "completeProseCompared": true,
+  "comparedVersePairs": 27,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all27 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared metadata, complete introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–9/10–18/19–27. Proposed corrections clarify English-intermediary provenance excerpt/both methods/Source2; CRAVING rather than weak generic desire14.7; deluded beings forms of birth rather than illusory births14.15; release from the WHOLEdomain of gunas rather than confusing all domains14.18; equal REGARD rather than respect toward earth/stone/gold14.24; self-driven initiatives rather than implying the metaphysical Self drives action14.25; EVERLASTINGdharma in Meaning14.27 while preserving ENDURINGdharma in Explanation. Corrections unapplied; manuscript unchanged and uncounted.",
+    "14.1–14.9 retain HIGHESTBESTKNOWLEDGE allSAGESsupremePERFECTION fromHERE liberation;14.2 KNOWLEDGEREFUGE SADHARMYALIKEHISNATURE notidentityclaim noBIRTHCREATION noDISTRESSDISSOLUTION cosmiccycle;14.3 GREATBRAHMAN generativeNATUREWOMB HESEED places ALLBEINGSBIRTH;14.4 ALLWOMBS allFORMS sameNATUREWOMB HIMSEEDFATHER allkindsofbirth.14.5 SATTVARAJASTAMAS NATUREBORNGUNAS bindIMPERISHABLEEMBODIEDSELF body, imperishabilityALONEnotFREEDOM.14.6 SATTVAPURE ILLUMINES DISORDERFREE yetBIND KNOWLEDGEHAPPINESSATTACH evenDESIRABLESTATEStoTRANSCEND;14.7 RAJASPASSION CRAVINGATTACH ACTIONATTACHBIND;14.8 TAMASIGNORANCEBORN DELUDESALLEMBODIED HEEDLESSLAZYSLEEPBIND, obscuresKNOWLEDGENEGLECT;14.9 eachspecificBOND sattvaHAPPINESS rajasACTION tamasKNOWLEDGECOVERHEEDLESS allnotfreedom.",
+    "14.10–14.18 retain allTHREEmutualovercomings alternatelyDOMINATE, signsrecognition.14.11 ALLBODYGATES knowledgeLIGHT SATTVAINCREASE sensesPERCEIVE clarity;14.12 RAJASINCREASE GREED OUTWARDACTIVITY WORKUNDERTAKING RESTLESSCRAVING signs acquisitiondesiredOBJECT noquiet;14.13 TAMASINCREASE noILLUMINATION INACTIVITY HEEDLESSDELUSION allfour contrastslightpassion.14.14 DEATHSATTVADOMINANT→PUREWORLDS KNOWHIGHEST favourableYETbeyondALLultimateGOAL;14.15 DEATHRAJAS→ACTIONATTACHEDbirth DEATHTAMAS→DELUDEDBEINGbirth conditionsfutureconduct.14.16 GOODACTIONPURESATTVIC FRUIT RAJASSUFFER TAMASIGNORANCE goodFRUITstillTRIGUNA domain notliberation;14.17 SATTVAKNOWLEDGE RAJASGREED TAMASHEEDLESSDELUSIONIGNORANCE fullthreegroups.14.18 SATTVAUP RAJASMIDDLE LOWESTTAMASDOWN rankedDESTINATIONSnotsoftened, thenRELEASEWHOLEDOMAIN.",
+    "14.19–14.27 retain NOAGENTBESIDESQUALITIES knowBEYOND→HISSTATE SELF NONAGENT Ch13 natureactivityattributionceases.14.20 BODYPRODUCINGTHREE beyond→FREE BIRTHDEATHOLDAGESUFFERING IMMORTALITY wholeCYCLE.14.21 ARJUNATHREEQUESTIONS SIGNS CONDUCT HOWCROSS likeCh2settledwisdom.14.22 ILLUMINATIONACTIVITYDELUSION noHATEARISING noLONGCEASING allTHREEqualities signs;14.23 impartialWITNESS unSHAKEN standsFIRM knowingGUNASOPERATING notSELFidentity;14.24 PLEASUREPAIN SELFESTABLISHED EARTHSTONEGOLD sameREGARD PLEASANTUNPLEASANT STEADY BLAMEPERSONALPRAISE equal allpairs.14.25 HONOURDISHONOUR FRIENDENEMYSIDES equal, ALLSELFDRIVENUNDERTAKINGS Meaning vs ALLUNDERTAKINGS Explanation retains sourcequalificationdistinction, ExplanationdesireINITIATIVES fruitsBOND.14.26 HIMSERVICE unwaveringBH AKTIYOGA beyondQUALITIES FITBRAHMANSTATE notalreadyidenticalattainmentclaim.14.27 HEFOUNDATION immortalIMPERISHABLEBRAHMAN EVERLASTINGDHARMA COMPLETEHAPPINESS; ExplanationBRAHMAN IMMORTALITY ENDURINGDHARMA COMPLETEHAPPINESS distinctgrammarretained. SHANKARA foundationINNERSELF recognisedSUPREMESELFKNOWLEDGE vs RAMANUJA LORD BASISLIBERATEDSTATEHAPPINESS UNWAVERINGDEVOTIONREFUGE [3], differencesnotmerged.",
+    "All3 complete Sources retain pinnedclassicalSanskrit gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b Devanagari/generatedIAST/localtranscriptioncorrections/no importedmodernupstreamtranslationscommentary/Unlicense. TELANG1882 SBEVIII ChapterXIV publicdomainsequenceTERMINOLOGYcomparison originalEnglishSanskritprose translatedTurkish notTelangreproduction. Source3 SHANKARA RAMANUJA originalSanskrit14.27 differentKRISHNAfoundationBRAHMANLIBERATIONaccounts. All4URLs/numbers/citations/IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "her dizenin özgün anlam aktarımı\n  ve bağlamına uygun açıklaması.",
+      "after": "her dize için yazılmış özgün İngilizce anlam aktarımının\n  ve bağlamsal açıklamanın Türkçe çevirisi.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır.",
+      "after": "Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler.",
+      "after": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir.",
+      "occurrences": 1
+    },
+    {
+      "before": "Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır.",
+      "after": "Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir.",
+      "occurrences": 1
+    },
+    {
+      "before": "Rajas’ı arzu ve bağlılıkla ortaya çıkan",
+      "after": "Rajas’ı şiddetli arzu ve bağlılıkla ortaya çıkan",
+      "occurrences": 1
+    },
+    {
+      "before": "Rajas tutkuludur ve arzu ile bağlılıkla",
+      "after": "Rajas tutkuludur ve şiddetli arzu ile bağlılıkla",
+      "occurrences": 1
+    },
+    {
+      "before": "yanılsamalı doğum biçimlerinde doğar.",
+      "after": "aldanmış varlıklara özgü doğum biçimlerinde doğar.",
+      "occurrences": 1
+    },
+    {
+      "before": "anlatımın tüm alanlarından kurtuluşa dönmesinden",
+      "after": "anlatımın, niteliklerin oluşturduğu alanın bütününden kurtuluşa dönmesinden",
+      "occurrences": 1
+    },
+    {
+      "before": "Toprak, taş ve altın eşit saygı görür",
+      "after": "Toprak, taş ve altına eşit bir bakışla bakılır",
+      "occurrences": 1
+    },
+    {
+      "before": "benlik güdümlü tüm girişimleri",
+      "after": "kendi güdülerinden doğan tüm girişimleri",
+      "occurrences": 1
+    },
+    {
+      "before": "Brahman’ın, kalıcı dharmanın ve tam mutluluğun dayanağı benim.",
+      "after": "Brahman’ın, ebedî dharmanın ve tam mutluluğun dayanağı benim.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Turkish Chapter14."
+}

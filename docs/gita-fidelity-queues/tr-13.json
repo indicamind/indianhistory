@@ -1,0 +1,143 @@
+{
+  "language": "tr",
+  "chapter": 13,
+  "versePairs": 35,
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationFile": "content/translations/tr/articles/bhagavad-gita-chapter-13.md",
+  "translationSha256BeforeCorrections": "d4b2a358143cec1945c127f6f7096d669009927e1d528787160deea58d4e66ff",
+  "reviewedAtSourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
+  "completeProseCompared": true,
+  "comparedVersePairs": 35,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all35 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared metadata, complete introduction including verse-numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–9/10–18/19–27/28–35. Proposed corrections clarify English-intermediary provenance excerpt/both methods/Source2; EGO rather than ambiguous sense of SELF13.6; bodily AGGREGATE rather than integrity13.7; straightforward conduct rather than only truthfulness13.8; egoism as I-claim rather than only moral selfishness13.9; SUPREME superlatives13.13/23/28/32/35; favourable/unfavourable wombs in Meaning13.22 while preserving good/evil wombs in Explanation; MEDITATION rather than generic deep thinking13.25/26; NONAGENCY rather than inactivity13.30. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Metadata/introduction retain bodyFIELD, constituentsKNOWLEDGEQUALITIES, BRAHMAN natureEXPERIENCER liberation, SELF neitherACTNORSTAIN. Numbering explicitly retains ARJUNAQUESTION13.1 =35verses; editions OMIT/UNNUMBER startKRISHNA13.1 andsubsequentreferencesONELOWER, localfirstREPLY13.2.13.1 THREEPAIRS natureSPIRIT fieldKNOWER knowledgeKNOWN withoutidentityassumption.13.2 BODYFIELD consciousSELFKNOWER bodilySENSATIONSACTIONSCHANGESknown notknower.13.3 KRISHNAKNOWER EVERYFIELD trueKNOWLEDGE, SHANKARA oneSELF appearsMANY bodilyLIMITS vs RAMANUJA individualselvesDISTINCTLORD governsKNOWSALL [3] notmerge.13.4 FIELDNATURE CHANGES ORIGINS WHATFROMWHAT knowerIDENTITYPOWERS fullquestions.13.5 SAGES sacredHYMNS reasonedBRAHMAN formulations BRAHMASUTRAPADA canformulations identitywithBRAHMASUTRAS FURTHERINTERPRETIVEQUESTION notassertbookdating.13.6 allFIVEGREATELEMENTS EGO UNDERSTANDING UNMANIFEST TEN SENSES=FIVEPERCEPTION FIVEACTION ONE MIND FIVE OBJECTS entireMENTALINNATURE notknower;13.7 DESIREAVERSION PLEASUREPAIN bodilyAGGREGATE consciousFUNCTION sustainingRESOLVE modificationsFIELD.",
+    "13.8–13.18 retain fullHUMILITY PRETENCEFREE NONINJURY PATIENCE STRAIGHTFORWARD TEACHERSERVICE PURITY STEADY SELFRESTRAINT andknowledgePREPARATION.13.9 senseOBJECTDISPASSION EGOISMFREE repeatedBIRTHDEATHOLDAGEILLNESS SUFFERINGLIMITATION ICLAIMrelinquish.13.10 NOATTACH CHILDRENSPOUSEHOME noPOSSESSIVECLING evenmindDESIREDUNDESIREDEVENTS familyATTACHMENTSandfortune;13.11 H I MEXCLUSIVEDEVOTION UNSWERVING UNDIVIDEDYOGA secludedPLACE liking littledelightSOCIALCROWD, Explanation lackDELIGHTsameassource.13.12 SELFKNOWLEDGECONSTANCY purposeREALITYKNOWLEDGE insight ALLLIST8–12 calledKNOWLEDGE contraryIGNORANCE notacademicfactslist.13.13 KNOWABLE BRAHMAN BEGINNINGLESS supreme IMMORTALITY neitherSATASAT, ANADIMATPARAM grammarreadings SUPREMEvsRELATIONKRISHNA both.13.14 HANDSFEET EYESHEADSMOUTHS EARS EVERYWHERE allWORLDencircle notonebodylimit.13.15 allSENSEFUNCTIONS manifest yetNOSENSES OWN, unattachedSUSTAINALL qualityFREE yetEXPERIENCEQUALITIES allpairedclaims.13.16 INOUT MOVINGUNMOVING SUBTLE difficultKNOW FARNEAR noLOCATIONlimit;13.17 UNDIVIDED AS THOUGH DIVIDED qualifier SUSTAIN ABSORB SOURCE renewableCREATIONsameREALITY divisionsBEINGS.13.18 LIGHTOF LIGHTS BEYONDDARK KNOWLEDGE OBJECT GOAL ALLHEARTS sameilluminatingreality.",
+    "13.19–13.27 retain FIELD KNOWLEDGE KNOWABLE summary DEVOTEE understand FIT HISSTATE no prematureclaimalreadyattained.13.20 BOTHNATURESPIRIT BEGINNINGLESS changesANDGUNAS fromNATURE spiritEXPERIENCER distinctconjunctionbody.13.21 NATURECAUSE EFFECTSINSTRUMENTS bodyFACULTIES, SPIRITCAUSE experiencePLEASUREPAIN no agencyroleswap.13.22 NATURESITUATED SPIRIT experiencesGUNAS ATTACH→birthFAVOURABLEUNFAVOURABLE Meaning vs GOOD EVIL WOMBS Explanation, conditionsaccordingATTACHMENT repeatedbody.13.23 fullWITNESS PERMITTER SUSTAINER EXPERIENCER GREATLORD SUPREMESELF; SHANKARA titlesSUPREMESELF vs RAMANUJA INDIVIDUALSELF superiorGOVERNSBODY SENSEMIND, titlesidentifyDIFFERENTsubjects [3] notsanitizeinterpretiveconflict.13.24 KNOWSPIRITNATUREGUNAS thisway NOREBIRTH HOWEVERLIVING sufficientknowledge asEnglishnotaddethicalqualification.13.25 THREEways SELFSEE withinSELF BYSELF MEDITATION discriminatingSANKHYAKNOWLEDGE ACTIONYOGA distinguishedSELFNATURE.13.26 OTHERSNOTKNOW ways HEARFROMOTHERS WORSHIP devotedHEARD THEYTOOBEYONDDEATH allmeansrelease.13.27 EVERY MOVINGUNMOVING being FIELDKNOWER conjunction universalstationaryincluded.",
+    "13.28–13.35 retain LORDSUPREME EQUALALL undyingINdying trulySEES equalitydivinePRESENCE noterasebodydifferences.13.29 LORDALLEVERYWHERE SELFNOTINJURETHROUGHSELF→HIGHESTGOAL injuryignoranceSELFidentifiedPERISHINGBODIES andmortalBOND.13.30 ALLACTIONS NATUREALONE SELFNONAGENT trueSEES BODY SENSE MENTAL processesnotselfDOER notinactivity.13.31 SEPARATEBEINGS ONE reality rest AND EXPANDTHATALONE→BRAHMAN unitycommonGROUND release.13.32 BEGINNINGLESS QUALITYFREE IMPERISHABLE SUPREMESELF BODY present NEITHERACTNORSTAIN, naturequalitiestotalabsent;13.33 SPACE ALLPERVADE SUBTLE UNSTAINED sameSELFTHROUGHBODY noteffectsofactivities;13.34 ONESUN wholeWORLD ONEKNOWER wholeFIELD BODY SENSE MENTAL knownconsciousPRESENCE distinctILLUMINATORfromFIELD.13.35 knowledgeEYE distinctionFIELDKNOWER AND LIBERATIONFROMNATURE→SUPREME, conjunctionproducesATTACHREBIRTH releasebothobjects.",
+    "All3 full Sources retain pinnedclassicalSanskrit gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b Devanagari/generatedIAST/localtranscriptioncorrections/no importedmodernupstreamtranslationscommentary/Unlicense. TELANG1882 SBEVIII ChapterXIII publicdomainsequenceTERMINOLOGYcomparison originalEnglishSanskritprose translatedTurkish notTelangreproduction. Source3 SHANKARA RAMANUJA fieldKNOWER differingindividualLORDrelations, localQUESTION13.1 andlinkedPROJECTfirstREPLY13.1 oneLOWER preserved. All4URLs/numbers/citations/IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "her dizenin özgün anlam aktarımı\n  ve bağlamına uygun açıklaması.",
+      "after": "her dize için yazılmış özgün İngilizce anlam aktarımının\n  ve bağlamsal açıklamanın Türkçe çevirisi.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Anlam** bölümü, Sanskritçe metni Türkçeye aktarır.",
+      "after": "Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler.",
+      "after": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir.",
+      "occurrences": 1
+    },
+    {
+      "before": "Buradaki anlamlar ve açıklamalar, Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün metinlerdir.",
+      "after": "Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir.",
+      "occurrences": 1
+    },
+    {
+      "before": "benlik duygusunu",
+      "after": "egoyu",
+      "occurrences": 1
+    },
+    {
+      "before": "benlik duygusu",
+      "after": "ego",
+      "occurrences": 2
+    },
+    {
+      "before": "bedensel bütünlük",
+      "after": "bedensel bileşim",
+      "occurrences": 1
+    },
+    {
+      "before": "Bedensel bütünlük",
+      "after": "Bedensel bileşim",
+      "occurrences": 1
+    },
+    {
+      "before": "incitmeme, sabır, doğruluk,",
+      "after": "incitmeme, sabır, açık ve dosdoğru davranış,",
+      "occurrences": 1
+    },
+    {
+      "before": "incitmeme, sabır ve doğrulukla",
+      "after": "incitmeme, sabır ve açık ve dosdoğru davranışla",
+      "occurrences": 1
+    },
+    {
+      "before": "bencillikten özgürlük",
+      "after": "ego duygusundan özgürlük",
+      "occurrences": 2
+    },
+    {
+      "before": "başlangıçsız, yüce Brahman.",
+      "after": "başlangıçsız, en yüce Brahman.",
+      "occurrences": 1
+    },
+    {
+      "before": "Brahman’ı yüce olarak mı",
+      "after": "Brahman’ı en yüce olarak mı",
+      "occurrences": 1
+    },
+    {
+      "before": "onun iyi ve kötü rahimlerde doğmasının",
+      "after": "onun elverişli ve elverişsiz rahimlerde doğmasının",
+      "occurrences": 1
+    },
+    {
+      "before": "Bu bedendeki yüce ruha",
+      "after": "Bu bedendeki en yüce ruha",
+      "occurrences": 1
+    },
+    {
+      "before": "yüce Benlik",
+      "after": "en yüce Benlik",
+      "occurrences": 4
+    },
+    {
+      "before": "Yüce Benlik",
+      "after": "En yüce Benlik",
+      "occurrences": 1
+    },
+    {
+      "before": "derin düşünme",
+      "after": "meditasyon",
+      "occurrences": 3
+    },
+    {
+      "before": "Derin düşünme",
+      "after": "Meditasyon",
+      "occurrences": 1
+    },
+    {
+      "before": "yüce Rab’bi",
+      "after": "en yüce Rab’bi",
+      "occurrences": 2
+    },
+    {
+      "before": "benliğin eylemsizliği arasındaki",
+      "after": "benliğin eyleyen olmaması arasındaki",
+      "occurrences": 1
+    },
+    {
+      "before": "yüce olana",
+      "after": "en yüce olana",
+      "occurrences": 2
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Turkish Chapter13."
+}

@@ -9,7 +9,7 @@
   "reviewedAtSourceCommit": "7a316ce9192b5fb4df4c4bfa54092914f496871e",
   "completeProseCompared": true,
   "comparedVersePairs": 28,
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "reviewedParts": [
     "title",
@@ -123,5 +123,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter17."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "c7a1d2b43364efaf9fa20568238f00bf258595a3f8e9c4067cef09122e01d4f4",
+  "correctionsAppliedAtCommitBaseline": "242684ad90c89af2a971ebf84477e7d8a822a3fc"
 }

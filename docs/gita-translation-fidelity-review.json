@@ -1,7 +1,7 @@
 {
   "objective": "Verify intent and meaning against the approved English in all 18 Gita chapters and all 34 translations, including authoring the newly added Hebrew edition fresh from approved English; correct departures without rewriting English or Sanskrit.",
   "status": "in_progress",
-  "reviewDate": "2026-12-22",
+  "reviewDate": "2026-12-23",
   "scope": {
     "chapters": 18,
     "languages": [
@@ -97,7 +97,7 @@
     "missingManuscripts": [],
     "problems": [],
     "complete": true,
-    "method": "Current compiler/translation-problem checks across612 manuscripts/23,834pairs. Structural integrity does not prove semantic fidelity of54 manuscripts outside the verified ledger."
+    "method": "Current compiler/translation-problem checks across612 manuscripts/23,834pairs. Structural integrity does not prove semantic fidelity of36 manuscripts outside the verified ledger."
   },
   "reviewed": [
     {
@@ -14110,6 +14110,547 @@
       ]
     },
     {
+      "language": "vi",
+      "chapter": 1,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+      "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-01.md",
+      "translationSha256": "207eec6172337e2bb8398df5c0cb1d37ccba50d516bc5b146f6cb9c33f4f9402",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly read and compared complete metadata/introduction, all47 full Meaning/Explanation pairs in ranges1–15/16–31/32–47, and all3 full Sources. Three exact English-authorship/provenance corrections authored; source remains unchanged. This ignored authored record awaits durable queue commit after the Korean verification checkpoint.",
+        "1.1–18 retain Dhritarashtra sons versus Pandu sons/sharedKuru/dharmafield; allnamedopponents/owncommanders/training; twiceborn BrahminDrona initiation; allconchowners/epithets, whiteHORSESPULLingCHARIOT withKrishnaandArjunaSEATED.1.10insufficient-firstreading meansanxiety withShridhara versus unlimitedboast/immeasurablewithBaladeva; protectBhishma compatiblewithEITHER, no mergeddoctrine.",
+        "1.19–31 retain opposingarmyFEAR, Arjuna STILLwillingtofight/monkeybanner/raisedbow, distinct Sanjaya addressKING versusArjuna requestKRISHNA, chariotBETWEENarmies andBEFOREBhishmaDrona, FATHERSincludesfather-generation whilePanduALREADYDEAD, kinONBOTHSIDES, compassion/sorrowfollowedbyALLbodilyeffects andadversesigns.31startsreasonedrefusal afterbodilydistress.",
+        "1.32–39 retain kingship/pleasure/LIFErejection, relativesBEINGtheintendedbeneficiaries riskLIVESandPOSSESSIONS, elderdescendantaffinalrelationships, NOkillingevenIFkilledforthreeworldsMUCHLESSearth, BOTHAGGRESSORSandSINFULtokillrelatives, GREEDblindsOPPONENTS versusOWNawareness.1.40–44literal inheritedfamilyduties/ritesdestroyed→adharma→WOMENcorrupted→VARNAmixing→HELLforfamilyANDdestroyers/ANCESTORSFALLwithoutRICEBALLandWATERofferings, jati/kuladuty distinction andANIYATAMINDEFINITEhellstay allretained withoutsoftening.",
+        "1.45appliesGREEDandGREATsin toWEincludingArjuna;46ARMEDsonsKILLwhileArjunaUNARMEDandUNRESISTINGprefersdeath;47Sanjayaresumesnarration/ArjunasitsINCHARIOTandDROPSbowANDarrowswithgrief, KrishnaREPLYNEXTchapter. Allfullverseproseotherwisefaithful.",
+        "All3Sources retain pinnedSanskritUnlicense/localtranscriptionandUnicodeorderfixes/IASTfromDISPLAYEDDevanagari/NOmodernupstreamtranslationswordmeaningscommentary;1882VIII/I publicdomainTelangcomparison;ShridharaBaladeva1.10distinctreadingsandmodernanalysisONLYforthatcomparison. All4URLs,citations,identifiersandhashesremainunchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 2,
+      "versePairs": 72,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+      "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-02.md",
+      "translationSha256": "a45f8a7294a482f6bb010386d07dbd6c42d0ee1b519e775406e37a79ae940feb",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly read and compared complete metadata/introduction, all72 full Meaning/Explanation pairs in ranges1–15/16–30/31–45/46–60/61–72, and all3 complete Sources. Exact corrections authored and unapplied while Korean verification runs; no reviewed count advanced.",
+        "2.1–15 retain compassion/distress/tearfilledTROUBLEDeyes, unmanliness/impotence rebuke without modern softening, revereddronaBhishma/BLOODstainedpleasures, victoryORdefeat dilemma/notwantingLIFEafterkilling, refuge/DISCIPLE/dharmauncertainty, prosperousunrivalledEARTHkingdomANDlordshipGODS insufficient, IwillNOTfight/SILENCE, ASIFsmiling, griefforLIVINGandDEAD,12Shankara pluralitythroughBODIESandONEself versus Ramanuja REALdistinctionLORDandindividualselves, bodyagingandREBIRTH/contactpairsandendurance/fitnessIMMORTALITY.2.5MeaningTHOUGHactualgainseeking versusExplanationEVENIFconditional kept distinct.",
+        "2.16–30 retain sat/asat real/unreal continuity, indestructible allpervading reality, ETERNALadjectives onSELFandPERISHABLEbodies in17–18 (Vietnamese ALREADYcorrect), thereforeFIGHT, bothkillingandbeingkilledDENIEDself, unborneternalANCIENTnotoldbodilyobject, agent/causationquestion, OLDclothes→NEWones analogy,23all4effectsCANNOTaffectself (Vietnamese ALREADYcorrect, noKorean doublenegation assumed), unmanifestinconceivableunchanging,26evenALTERNATIVEsuppositionbirth/death→unavoidability, unmanifest/manifest/unmanifest3stages, wonderseen/spoken/heard yetNOTnecessarilyknown, ALLwarriorsselves andANYbeingnotgrieved. Bodilyobject qualifiers andindestructibility wording clarified.",
+        "2.31–45 retain kshatriya OWNdharmarighteousBATTLEhighest/unsoughtgateHEAVEN, REFUSALitselfSINopposingArjunareasoning, LASTINGdishonour/reputationWORSEthanDEATH, WARRIORSinferFEAR/enemiesinsults, KILLED→HEAVENandWIN→EARTH, alldualpairsEQUALTHENfight/noSIN, Sankhya→YOGAactionbondage, NObeginningLOST/NOCONTRARYresult/smallDharmaagainstGREATfear, singleresolveversusendlessbranches,42–44CONTINUOUScriticismFLOWERYVedicrewardpromises/desireHEAVEN/specialRITES/REBIRTH/enjoymentPOWERobstructconcentration,45VEDAS3GUNAS/transcendOPPOSITES/clarity/acquisitionANDpreservation/SELFestablishment.",
+        "2.46–60 retain BRAHMIN(notBrahman)casteandwell/allaroundwaterbenefits,47ACTIONnotFRUIT/NOfruitMOTIVE/NOinactionATTACHMENT all4instructions, EQUALsuccessfailureYOGA, fruitactionLOWERthanbuddhiyoga/resultsseekersPITIABLE, BOTHGOODandBADkarmicresults/meritcontinuesrebirth, postbirthBONDAGErelease, dispassiontowardHEARDandYETtohear withthicketandcompetingpromises, steadyconcentration, ArjunaasksobservableSPEAKSITMOVE, ALLminddesiresabandoned/selfCONTENTthroughSELF, NOsufferingdisturbance/pleasureCRAVING/attachmentFEARANGER, favourableUNfavourableencounterswithoutEXULTATIONnotonlyEXCESSIVE,58tortoiseWITHDRAWALandlaterENGAGEMENTboth,59ABSTAININGpersonnotbody/nofood-onlytaste butinnerRELISHremainsUNTILhigherseen, turbulentSENSEScanforciblycarryevenSTRIVINGDISCERNINGmind.",
+        "2.61–72 retain KRISHNAHIMSELFhighestaim/alldisciplinedSENSES;62–63FULLattention→attachment→DESIRE→ANGER→delusion→memoryconfusion→understandingRUIN→PERSONLOST chain;64BOTHDISCIPLINEDENGAGEMENTandwithdrawal, serenityandALLsufferingend/quickfirmunderstanding,66dependencecontemplationPEACEhappiness,67MINDfollowsSENSEScarriesWISDOMlikeWINDboat/WATER,68ALLdirectionsrestraint,69nightDAYreversalmeaningordinarysensepreoccupationversusselfKNOWLEDGE,70OCEANremainsfullunmovedwhileWATERSenter/personreceivesDESIRESwithoutdisturbance versusdesiringFULFILMENT,71ALLdesires/longing/POSSESSIVENESSandEGOclaims(notonlyselfishnessORabsenceofproperty),72Brahmanestablished/NOdelusion/EVENatDEATH/BrahmanLIBERATION. Allback/forwardverse references remain correct.",
+        "All3Sources retain pinnedSanskrit/displayedDevanagari/generatedIAST/localcorrections/NOmodernupstreamtranslationcommentaryimport,1882VIII/II publicdomainTelangcomparisonandoriginalEnglishauthorship,2.12ShankaraRamanujaPLURALITYdistinctreadings andgrammaticalinformationONLYforSanskritforms. All4URLs,citations,identifiers,sourceHash/textSourceHash unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 3,
+      "versePairs": 43,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+      "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-03.md",
+      "translationSha256": "46edb579e0c0e6bdd1601aa4954b0a51d8d0ad698b6ca01ec796c4c9057e154c",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly read and compared complete metadata/introduction, all43 full Meaning/Explanation pairs1–15/16–30/31–43, and both complete Sources. Exact corrections authored and unapplied; no reviewed count advanced.",
+        "3.1–9 retain Arjuna UNDERSTANDINGhigherthanACTIONandDREADFULwaragainstRELATIVES/TEACHERS, apparentmixedwords/doubleSEEMS ratherthanactualcontradiction, shreyas2.7ultimatebenefit, twofoldnishtha KNOWLEDGEfordiscerning/ACTIONforyogins, NOliberationbyUNBEGUNactionsorOUTWARDrenunciationALONE, NOmomentinactionandnatureGUNAS/imperfectindependence, bodilysensesRESTRAINEDbutmindDWELLSonobjectsHYPOCRISY versusMINDgovernsSENSESactionWITHOUTattachmentSUPERIOR; ownprescribedduty/maintainingBODYrequiresaction, actionbindsEXCEPTsacrifice.",
+        "3.10–16 preserve literal PrajapatiCREATESbeingsTOGETHERwithsacrifice/wishfulfilment, HUMANSnourishGODS/GODSnourishHUMANS/HIGHESTgood, enjoyingWITHOUTreturnofferingTHIEF, sacredREMAINDERfoodfreesSIN/cookONLYforSELF=EATSIN, fullBEINGS→FOOD→RAIN→SACRIFICE→ACTION→BRAHMAN→IMPERISHABLE chain. Brahmanmaydenotesacredutterance/revelationORsupremerealityandherecommonlyVEDA; imperishablewordingdoesnotimposepersonhood. RefusingcycleSIN/sensuality/livingINVAlN allretainedwithoutmodernreframing.",
+        "3.17–30 preserve selfALONEsatisfactionNOmandatoryACT/NOprivateendfromACTorOMISSION/NOdependencyonANYbeing; neverthelesscontinualOWNdutyWITHOUTattachment/HIGHESTattainment, JanakaROYALsagesPERFECTIONthroughACTION/worldHOLDING, leadersSTANDARDS/PublicIMItATION, KrishnaNOunattainedNEEDinALL3worldsyetACTS/TIRELESSexample/cessation→WORLDRUIN/sankaraSOCIALandFAMILYecho/CREATURESdestroyed, knowingANDignorantbothACTbutdistinctMOTIVE, DOnotUNSETTLEattachedperformers, ALLactionsNATUREGUNASversusIaloneDOERclaim, sensesANDobjectsQUALITIESuponQUALITIES, completeknowernotdisturbPARTIALknower, surrenderALLactionsKRISHNA/selfattention/NOexpectation/POSSESSIVENESS/agitationandFIGHT.",
+        "3.31–43 preserve FAITHandNORESENTFULfaultfinding/releaseACTIONbonds versusREJECTteaching/KNOWLEDGEmisled/undiscerningRUIN, ownnaturefollowedevenbyKNOWERbutNEXTversestillRESISTSattractionANDaversion, OWNdharmaperformedIMPERFECTLYABOVEanotherWELLperformed/DEATHinOWNbetter/anotherDANGEROUSexplicitKSHATRIYAFIGHTduty. ArjunaUNWILLINGsinASIFforcecompelled, DESIREandANGERbornRAJASrestlessPASSIONnotmerelivelyenthusiasm, consumingharmfulenemy, smokeFIRE/dustMIRROR/membraneEMBRYOandKNOWLEDGEcovered, firefeedingCANincreasefuelneedconditional, SENSESMINDUNDERSTANDINGdwellings, FIRSTrestrainSENSESthenDESTROYdesire/bothjnanaANDvijnanarealisedunderstanding, correctSENSES<MIND<UNDERSTANDING<SELFhierarchy,43SELFsteadiesSELF/knowledgeANDselfmastery/KILLdesire allretained.",
+        "BothSourcesretain pinnedSanskrit/displayedDevanagari/generatedIAST/localWRITTENtranscriptioncorrections/NOmodernupstreamtranslationcommentaryimport,1882VIII/IIIpublicdomainTelangcomparison/originalEnglishauthorship. All3URLs,citations,identifiersandhashesunchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 4,
+      "versePairs": 42,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-04.md",
+      "englishSha256": "4e2cb8fbf72579e9e2d5b55f38ee7fac7e96d4693e433a9184bd198dc1fb9504",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-04.md",
+      "translationSha256": "23e352deb99e5783dccdaf20062bfa914489b4d74a4167be730e96779d9565ff",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly read and compared complete metadata/introduction, all42 full Meaning/Explanation pairs1–14/15–28/29–42, and all3 complete Sources. Exact corrections authored and unapplied; no reviewed count advanced.",
+        "4.1–14 retain VIVASVAN→MANU→IKSHVAKU sun/royaltransmission, ENDURINGMeaning versus IMPERISHABLEExplanation alreadycorrect, royalsages continuity/practice/LOSSandRENEWAL, Arjuna BOTHdevoteeANDfriend/highestsecret, LATERbirthofKrishna/EARLIERofVivasvan, MANYbirthsofBOTHKrishnaandArjuna/allREMEMBEREDbyKrishna/notArjuna, ordinaryEMBODIMENTnotmerelyvisibility,6unbornimperishableLORD/OWNpowerNATURE and Shankara APPARENTembodimentthroughMAYA versus Ramanuja FREELYchosenmanifestationNOlostdivinequalities/BOTHnotordinaryKARMICbirth. DHARMAdecline/ADHARMArise/PROTECTGOOD/DESTROYwrongdoers/RESTOREdharmaAGEafterAGE, trueknowledgebirthACTION→NOREBIRTHafterBODYandCOMETOKRISHNA, disciplineKNOWLEDGEpurification/departedattachmentFEARANGER/devotion/refuge, respondaccordingAPPROACH/EVERYwayfollowsHISpath, quickACTIONsuccessfromGODworshipversusLIBERATION, FOURVARNAorderCREATEDbyKRISHNAaccordingGUNAandKARMAwhileUNCHANGINGNONDOER/Chapter18forwardref, noFRUITlonging→NOstaining/knowerUNBOUND allretained.",
+        "4.15–28 retain earlierliberationseekersCONTINUEDACTION/asexample, outwardmovementABSTENTIONinwardattachmentdistinguished, ACTION/WRONGACTION/INACTION3categories andpurpose/consequences, inactionINACTION/actionININACTION paradox/nonagency, ALLundertakingsfreedesireintentions/knowledgeFIREburnsBONDINGpower, alwaysCONTENT/NOexternaldependence/fullyACTINGyetDOESNOTHING,21MeaningPOSSESSIVENESSversusExplanationPOSSESSIONSasEnglishdistinguishes, NOexpectation/mindANDselfgoverned/bodySUSTENANCEONLY/noSIN, spontaneousACQUISITION/dualcontrasts/envy/successfailure/notBOUNDalthoughACTS,23offeringdissolvesACTIONcompletely/bindingaccumulation,24EVERYsacrificeelementBRAHMANincludinginstrument/SUBSTANCE/AGENT/fire/ACT/destination,25GODSversusBRAHMANfires/list,26SENSESintoRESTRAINTfiresversusOBJECTSintotheSENSEfires,27ALLACTIVITIESofBOTHSENSESandVITALBREATHS/knowledgeKINDLESfire ALREADYcorrect(noKoreanerrorassumed),28MATERIALgoods/AUSTERITY/YOGA/STUDY/KNOWLEDGE/firmVOWs/purify30.",
+        "4.29–42 retain PRANAintoAPANA/APANAintoPRANA/BOTHmovementsrestrained,30foodregulated/BREATHSintobreaths/catalogueALLsacrificeKNOWERS/impuritiesdestroyed,31PARTAKEneCtarMeaningandEATExplanation (notdrink-only)/ETERNALBRAHMAN/NOSACRIFICEevenTHISworldnotfulfilledHOWOTHER,32VEDArevelation/MANYsacrificesALLACTIONorigin/releaseKNOWLEDGE,33KNOWLEDGEsacrificeABOVEMATERIALsacrifice/ALLactionNOEXCEPTIONfulfilmentKNOWLEDGE,34PROSTRATIONSEARCHINGQUESTIONSandsERVICE/teachersSEENTRUTH/submissionANDinquiry,35allBEINGSNOEXCEPTIONinSELFTHENKRISHNA/NOrenewedconfusion,36EVENGREATESTsinnerallSINcrossedRAFTknowledge,37blazingFIREallACTION→ASHES/FUELbroaderthanonlyWOOD/realisationandegoicownership,38GREATESTpurifier/yogaPERFECTED/INSELF/INTIME,39FAITHdedicationSENSEcontrol→knowledgeQUICKsupremePEACEversus40IGNORANTFAITHLESSDOUBTINGPERISH/NOTHISworldNORnextNORhappiness,41selfgovernedPERSON/yogarenouncedACTIONSandknowledgecutsDOUBTS/NOactionBONDS,42IGNORANCEbornHEARTdoubtSWORDknowledge/STANDyoga/RISEbattlecontext allretain.",
+        "All3Sourcesretain pinnedSanskrit/displayedDevanagari/generatedIAST/localWRITTENtranscriptioncorrections/NOmodernupstreamtranslationcommentaryimport,1882VIII/IVpublicdomainTelangcomparison/originalEnglishauthorship,4.6ShankaraRamanujaDISTINCTaccountsfromSANSKRITnotreproducedMODERNcommentary. All4URLs,citations,identifiersandhashesunchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 5,
+      "versePairs": 29,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+      "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-05.md",
+      "translationSha256": "210812198c9293b1c50dc6790b643cec67e27b2281ea1eb78a9e28ffe4509e2b",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly read and compared complete metadata/introduction, all29 full Meaning/Explanation pairs1–15/16–29, and both complete Sources. Exact corrections authored and unapplied; no reviewed count advanced.",
+        "5.1–7 retain Arjuna requestDEFINITEchoice afterChapter4, BOTHrenunciationandACTIONleadHIGHESTbutKARMAYOGASUPERIOR, reasonrenunciationhardWITHOUTyoga/actionPREPARESandEXPRESSESfreedom, CONTINUOUSrenouncerNOhateNOcraving, immaturedivideKNOWLEDGEACTIONbutWISEdonot/ESTABLISHEDinEITHERfruitsBOTH/fulfilmentnotblanketequivalence, sameDESTINATION/joinedGOAL,6yoganecessary/BrahmanSOON,7yoginPURIFIEDSELFgovernedSENSEmaster/SELFisSELFofALLbeings/ACTSyetUNSTAINED.",
+        "5.8–15 retain disciplinedKNOWER(notdisciplinedREALITY), IDONOTHINGwhileALLbodilysenseactionsCONTINUE, nineopens-closes/reflex/excretion/grasping,10lotusWATERsettingratherthanUNDERWATER(noKoreanerrorassumed)/placeACTIONSBRAHMAN/NOattachment/NOSIN,11BODYMINDUNDERSTANDINGSENSESallincluded/SELFPURIFICATIONnotprivatereward, disciplinedrelinquishment→PEACEversusundisciplinedDESIREfruit→BONDAGE,13selfgovernedEMBODIEDSELFnotbody/MENTALrenounceALLactions/9gatesexact2eyes2ears2nostrilsMOUTH2lowerholes/NEITHERactsNORcauses,14lordPRABHUsovereignSELFcreatesNEITHERAGENCYnorACTIONSnorFRUITlink/CONDITIONEDNATUREoperates,15ALLpervadingonetakesNEITHERsinNORmerit/IGNORANCEcoversKNOWLEDGEconfusesbeings.",
+        "5.16–22 retain KNOWLEDGE(notignorance)destroysSELFignorance/SUNilluminationofSUPREMErealitywithoutimposedpersonhood,17ALLfourTHATclausesunderstandingSELFsteadfasthighestREFUGE/NORETURNmeaningreleaseREBIRTH/knowledgeFAULTScleared,18LEARNEDHUMBLEBRAHMIN/cowELEPHANTdogDOGCOOKER/listpresupposesLOWIMPUREsocialhierarchyandWISEEQUALvision/no sanitisation,19BrahmanFAULTLESSEQUAL/REBIRTHovercomeHEREDURINGembodiedLIFE,20NOexultonPLEASANT(notonlytooexcessive)NObeshakenUNPLEASANT/steadyunderstanding,21NONATTACHMENTtoCONTACTSnotremoval/selfHAPPINESS/yogaBrahmanENDURINGMeaningversusIMPERISHABLEExplanation,22contactPLEASURESsourcesSUFFERINGbecauseBEGINandEND/discerningNOdelight.",
+        "5.23–29 retain withstandDESIREandANGERHEREBEFOREleavingbodyATDEATH/yoginHAPPY/presentlifeMASTERY,24INWARDhappinessDELIGHTLIGHT/ESTABLISHEDinBrahmanMeaningandBECOMINGBrahmanExplanationdistinctasEnglish,25FAULTSdeclined/doubtCUT/SELFcontrolled/DELIGHTinALLBEINGSWELFAREactiveethicaldimensionandChapter3loka-samgraha,26STRIVINGrenunciantsfreeDESIREANGER/MINDgoverned/SELFknown/liberationNEARALLSIDES,27externalCONTACTSoutside/GAZEBETWEENeyebrows/pranaAPANAbalancedNOSTRILS/continuation28SENSESMINDUNDERSTANDINGcontrolled/LIBERATIONaim/freeDESIREFEARANGER/ALWAYSfree,29KRISHNAPERSONALLYrecipientANDENJOYERsacrificeAUSTERITY/GREATLORDALLWORLDS/FRIENDALLBEINGS→PEACE/nextchaptermeditationdevotionalorientation.",
+        "BothSourcesretain pinnedSanskrit/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslationcommentaryimport,1882VIII/VpublicdomainTelangcomparisonandoriginalEnglishauthorship. All3URLs,citations,identifiersandhashesunchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 6,
+      "versePairs": 47,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+      "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-06.md",
+      "translationSha256": "0c16b7eb3341dc9fba3288f55c42781b0b06688dbbdeb62cdab9c7f0c9994a08",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared the complete metadata, introduction, all47 full Meaning/Explanation pairs in ranges1–15,16–31 and32–47, and all4 full Sources. Corrections are authored and unapplied; no verified count advanced.",
+        "6.1–15 preserve action without fruit-dependence rather than merely abandoning the householder fire, renunciation/yoga and intention, action as preparation and stillness after establishment, self raising and mastering self, all paired conditions, earth/stone/gold equality and all named social relations. Solitude, possessions, the cloth/skin/kusha seat order, controlled mind/sense activities, upright body/head/neck and gaze at the nose tip remain. The celibate discipline is explicit, with Krishna as highest aim and ground of liberating peace.",
+        "6.16–31 preserve the rejection of both excess and deprivation, moderation in every named activity, the windless lamp’s steadiness rather than extinction, the continuous6.20–23 meditative description, separation from suffering, all desires and senses, gradual stilling and every return of the wandering mind. Rajas is passion rather than only desire. Establishment in Brahman in the Meaning and becoming Brahman in the Explanation remain as English distinguishes. In6.29, Shankara’s identity of self/Brahman and Ramanuja’s essential likeness of selves remain separate. Reciprocal vision of Krishna and worship in unity retain their stated conditions.",
+        "6.32–47 preserve comparison with oneself in others’ happiness/suffering, Arjuna’s wind/restless-mind objection, and Krishna’s agreement followed by practice/dispassion, self-restraint and effort. The failed practitioner’s faith, insufficient perseverance, torn-cloud fear and loss of both supports remain.6.40 denies destruction here and hereafter and promises no evil destiny; Vietnamese doi-sau already covers afterlife, so no next-birth-only correction is assumed. Heavenly merit followed by pure/wealthy birth, or rarer wise-yogin birth, prior-body understanding, even involuntary momentum beyond Vedic ritual, and maturation through many births all remain.",
+        "6.46 retains yoga above austerity, knowledge and ritual action, with Shankara’s scriptural learning distinct from Ramanuja’s knowledge other than self-knowledge.6.47 retains faith, inward absorption and worship of Krishna as the most deeply joined yogin, with all back/forward references intact. Joined in yoga is clarified in all4 affected contexts rather than treated as combining practices.",
+        "All4 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written transcription corrections, no imported modern upstream translation/commentary,1882VIII/VI public-domain Telang comparison and English original authorship.6.29 and6.46 traditional distinctions, all5URLs, citations, identifiers and hashes remain. The English chatper-vi URL typo is retained.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 7,
+      "versePairs": 30,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+      "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-07.md",
+      "translationSha256": "9a2f8f1e0f442205d94e5143e2e1c4b8bd8087ca2527fcee325449d7d978f539",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared the complete metadata, introduction, all30 full Meaning/Explanation pairs in ranges1–15 and16–30, and both complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+        "7.1–7 preserve devotion, refuge and practice as the conditions of complete knowledge; jnana with realised understanding; the rarity of striving, attainment and knowing Krishna in truth; all eight lower-nature constituents, the higher living principle, and both natures belonging to Krishna. Origin and dissolution, the shared dependence of diverse beings, the gems/thread image and nothing higher than Krishna remain explicit.",
+        "7.8–15 preserve every identification with elemental, celestial, Vedic and human qualities; manly vigour remains vigour. Desire is qualified by dharma, and strength by freedom from desire and attachment. All three guna conditions come from Krishna alone; he is not in them, while they are in him. The Lord remains their source, beyond them and imperishable. Maya belongs to him, refuge in him alone crosses it, and the stated lowest/wrongdoing/asuric descriptions and Chapter16 reference remain unsoftened.",
+        "7.16–23 retain all four good-action worshippers and their different motives, the knower’s exclusive devotion and reciprocal dearness, my very self, and the separately noted traditions of unity and enduring distinction. Many births and Vasudeva is all remain. For other gods, desire directs the choice, Krishna steadies faith and alone ordains benefits, yet the rewards are finite and the destinations differ. The small-understanding judgement is retained.",
+        "7.24–30 preserve the unmanifest/manifest distinction, unborn and imperishable higher nature, yoga-maya concealment, Krishna knowing all beings across past/present/future while they do not know him, and the desire/aversion delusion at embodied existence. Meritorious action and wrongdoing’s exhaustion lead to firm worship. Brahman, self and action, and all three domains of beings/divine powers/sacrifice lead explicitly to Chapter8; an integrated mind knows Krishna even at death.",
+        "Both Sources retain the pinned Sanskrit, displayed Devanagari/generated IAST, local transcription corrections, no imported modern upstream translation/commentary, and1882 volumeVIII ChapterVII Telang comparison. The English authorship is clarified. All3URLs, citations, identifiers and hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 8,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-08.md",
+      "translationSha256": "eb05a2ddef49d66c4f81fd2c3f1659bb121d07db58775fe4000ba495c2c5d7d8",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared the complete metadata, introduction, all28 full Meaning/Explanation pairs in ranges1–14 and15–28, and all3 complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+        "8.1–4 retain all questions arising from Chapter7, the highest Person address, embodied lord of sacrifice and knowledge at departure. Brahman is already correctly called the supreme imperishable reality, with essential self-nature and the sending-forth/sacrificial act of karma distinguished. Domains are clarified as fields rather than added cosmological worlds. Purusha remains in the explicit Person passages; the title no longer restricts the imperishable reality to personhood.",
+        "8.5–14 preserve remembrance of Krishna alone at bodily death, the mad-bhava state and named variation in its interpretation, the remembered state shaped by lifelong contemplation, and remembrance AND fighting with mind/understanding offered to Krishna. Repetition, unwavering devotion, prana between the eyebrows, the ancient seer/ruler and sustainer of all, Vedic/ascetic/celibate approaches, heart holding mind versus head holding prana, Om/Brahman and Krishna together, and daily continuous remembrance remain explicit. The heart/head locations were already correct; no Korean location error is assumed.",
+        "8.15–22 retain rebirth as an impermanent abode of suffering, no return after attaining Krishna, and the distinction between the creator Brahma and imperishable Brahman. Each day and night is1000yugas, each yuga here a complete four-age cycle, as Shridhara’s Source3 states. All manifest beings arise and dissolve repeatedly without control. The cyclical unmanifest and the other eternal unmanifest that survives all beings are distinct. Non-return, supreme abode, the dhama meanings, undivided devotion, beings within the supreme Person and all this pervaded by that Person remain.",
+        "8.23–28 retain both time/course descriptions and every paired marker: fire/light/day/bright lunar fortnight/six northern months lead Brahman-knowers to Brahman and non-return; smoke/night/dark fortnight/six southern months lead to lunar light and return. The correct prior/next verse references, enduring paths, freedom from delusion, continual yoga, and surpassing all meritorious Vedic/sacrificial/austerity/giving fruits for the primordial highest state remain. No lunar interval, direction, number, conditional or destination is altered.",
+        "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, local written corrections, no modern upstream translation/commentary import,1882VIII/VIII public-domain Telang comparison and English original authorship. Shridhara’s complete four-age interpretation, all4URLs, citations, identifiers and hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 9,
+      "versePairs": 34,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+      "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-09.md",
+      "translationSha256": "5026fae5e8229ae3aee69057c23e7b8ec2e3e151678ac69bba1f8d195768f2d8",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared the complete metadata, introduction, all34 full Meaning/Explanation pairs in ranges1–12,13–24 and25–34, and all3 complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+        "9.1–12 preserve freedom from resentful fault-finding, secret knowledge with realised understanding, royal supremacy, accessibility, purity and imperishability, and faithless non-attainment/return to samsara. The teaching’s purifier role is distinguished from a personal purifier. All beings in Krishna and yet not in him remain as the paired statements, with his self sustaining/creating without residence. Sovereign yoga, the wind/space image, kalpa withdrawal and re-emergence, helpless nature-bound beings, as-though uninvolved but active sourcehood, supervision of moving/unmoving existence, human appearance/divine Lord, and fruitless hopes/actions/knowledge with rakshasa/asura nature all remain.",
+        "9.13–24 retain imperishable sourcehood and undivided worship, constant praise/vows/bowing, and knowledge-sacrifice through unity/distinction/manifold forms without merging the philosophical readings. Every ritual constituent and divine identification in16–19 remains, including the plant’s medicinal/food/ritual range, father/mother/grandfather, three Vedas, Om, all support/refuge/origin/dissolution terms, heat/rain, immortality/death and sat/asat. Three-Veda soma drinkers attain Indra’s pleasures, then return after merit is consumed. Acquisition/preservation is promised to exclusive worshippers; other-deity faithful sacrifice reaches Krishna but improperly, without knowledge of the enjoyer/Lord and with falling away.",
+        "9.25–31 preserve all four destination/worship correspondences, simple leaf/flower/fruit/water gifts, devotion in act AND giver, disciplined sincerity and the literal eat/partake gloss. Devotion and the giver’s condition qualify the offering as conditions. Every ordinary act, meal, sacrifice, gift and austerity is dedicated; BOTH favourable/unfavourable fruits bind. Equal regard for all beings and mutual dwelling with devotees stand together. Even very bad conduct is regarded as good under undivided exclusive worship, with rightly directed resolve, ensuing dharma/peace and the promise that the devotee does not perish.",
+        "9.32–34 retain sinful birth and all named groups without softening. Shankara groups women/Vaishyas/Shudras under that term; Shridhara separates low birth, names agricultural Vaishyas, and women/Shudras excluded from Vedic study. Their grouping differs, refuge brings the highest destination, and9.33 explicitly ranks meritorious Brahmins and devoted royal sages higher. The impermanent unhappy world and commands of mind, devotion, sacrifice and bowing to Krishna remain, with18.65 as the future repetition.",
+        "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, local written corrections, no imported modern upstream translation/commentary,1882VIII/IX public-domain Telang comparison, and direct Sanskrit comparison of Shankara/Shridhara on9.32. English original authorship is clarified; all4URLs, citations, identifiers and hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 10,
+      "versePairs": 42,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+      "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-10.md",
+      "translationSha256": "04607db3f4a3830cb059ec20a99b43713716cc16cc55395dbb47b8f178ac5752",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared the complete metadata, introduction, all42 full Meaning/Explanation pairs in ranges1–14,15–28 and29–42, and all3 complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+        "10.1–14 preserve delight in listening, Krishna’s motive of welfare, the gods/sages not knowing their own source, unborn/beginningless Lord and release from all sin. Every10.4–5 opposing condition arises from him alone. The seven sages, four ancient ones and Manus retain their alternative traditional groupings rather than one merged reading. Manifestation/yoga, origin of everything, devotees’ continuing lives and mutual instruction, loving buddhi-yoga and compassionate inner illumination all remain. Arjuna’s supreme Brahman/abode/purifier/eternal divine Person titles, named sages’ testimony and limits of gods/danavas remain.",
+        "10.15–28 preserve Krishna alone knowing himself, the request to describe manifestations fully, Arjuna remembering the forms Krishna names, inexhaustible chief examples, and the self in every heart/beginning/middle/end. No satiation is clarified as never enough. All identifications retain their original groups and names: Vishnu/sun/Marichi/moon with lunar mansions; Sama/Vasava/mind/consciousness; Shankara-Shiva/Kubera/fire/Meru; Brihaspati/Skanda/ocean; Bhrigu/Om/recitation/Himalaya; ashvattha/Narada/Chitraratha/Kapila; Ucchaihshravas/Airavata/king; thunderbolt/wish-cow/Kandarpa/Vasuki. Recitation was already correct, rather than memorisation alone. Person is already Nhân vị rather than personality, and the rememberer in17 is already correct.",
+        "10.29–42 preserve Ananta/Varuna/Aryaman/Yama, Prahlada/time/lion/Garuda, wind/Rama/makara/Jahnavi-Ganga and the explicit variation in makara’s identification. Knowledge of self/reasoned discussion, A/dvandva/time/all-facing sustainer, death and arising, and all seven feminine powers with grammatical names and personifications remain. Brihat Saman/Gayatri/Margashirsha/flowering spring, gambling/deception, victory/resolve/sattva’s several senses, Krishna/Arjuna/Vyasa/Ushanas, punishment rod/policy/silence/knowledge remain literal. Seed of every moving/unmoving being, selective examples, splendour/beauty/force and a single portion sustaining the whole world retain all qualifications and back/forward references.",
+        "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written transcription corrections, no imported modern upstream translation/commentary,1882VIII/X public-domain Telang comparison and original English authorship. Shankara/Vishvanatha groupings on10.6, all4URLs, citations, identifiers and hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 11,
+      "versePairs": 55,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+      "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-11.md",
+      "translationSha256": "193767f23361c300d10d5a0077bbfd86ac6e94ee55b42a8b6505925d248dae06",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared the complete metadata, introduction, all55 full Meaning/Explanation pairs in ranges1–14,15–28,29–42 and43–55, and both complete Sources. Exact corrections are authored and unapplied; no verified count advanced. The prior first-creator focus was consulted directly.",
+        "11.1–14 preserve Arjuna’s delusion dispelled through teaching, divine sourcehood/imperishability, the conditional request if Krishna judges him able, hundreds/thousands of varied forms and every named divine host. Sovereign form/yoga is distinguished from merely highest rank and from the highest-Person address. All moving/unmoving worlds gathered in one body, the granted divine eye, Sanjaya’s report to Dhritarashtra, ornaments/weapons/garlands/perfumes, all-facing infinity, the conditional thousand-sun likeness, diversity within unity, and Arjuna’s hair-standing wonder/bowing/joined hands remain.",
+        "11.15–28 retain Brahma on the lotus, sages and celestial serpents, innumerable bodily parts/no beginning-middle-end, crown/mace/discus as weapons, imperishable supreme reality, unfailing guardian and eternal Person. All space/directions, moon/sun eyes, universe-heating radiance, gods/sages/siddhas/heat-drinking ancestors, Arjuna’s fear and loss of peace/direction/refuge remain literal. Drona/Bhishma/Karna as the charioteer’s son, Dhritarashtra’s sons AND Arjuna’s own warriors enter the fanged mouths with HEADS CRUSHED TO PIECES. The river/ocean convergence remains.",
+        "11.29–42 retain the moth/flame destruction without adding a deliberate wish to die, devouring and licking all worlds, the identity/purpose question, TIME grown mighty destroying worlds even without Arjuna, and explicit orders to rise, kill and fight opponents already slain by Krishna. Savyasachin means wielding the bow with either hand. All named enemies, trembling/bowing, world delight/Rakshasa flight/siddha reverence remain.11.37 now queues both coordinated predicates: greater than Brahma AND himself the first creator, as required by pendingReviewFocus; Vietnamese remains on the uncorrected list until application and full verification. Being/non-being, ancient Person, pervasion, gods’ identities and thousandfold homage, and forgiveness for carelessness OR affection in private/public daily life remain.",
+        "11.43–55 preserve unparalleled father/teacher authority, all three forgiveness comparisons including father/SON, delight AND fear, the requested crowned/mace/discus FOUR-armed form versus THOUSAND arms, and Krishna’s favour/own yoga/unique recipient claim. Every excluded practice and the human-world qualification in48 remain, as do reassurance, the gentle HUMAN form, and the contextual sequence of52. WHICH practices cannot secure sight was already correct rather than ALL practices. Undivided devotion is clarified as exclusive, with knowing/seeing in truth/entering him all retained.55’s five conditions, highest aim and hostility toward NO being remain.",
+        "Both Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written transcription corrections, no imported modern upstream translation/commentary,1882VIII/XI public-domain Telang comparison and original English authorship. All3URLs, citations, identifiers, sourceHash and textSourceHash remain unchanged. English commentary and original Sanskrit remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 12,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+      "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-12.md",
+      "translationSha256": "21945bc3b684e7a01a55196d52fb222f1bd23e92cf8269c6485c04f1c5f4f7b1",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, all20 full Meaning/Explanation pairs1–10 and11–20, and all3 Sources. Corrections are authored and unapplied; no reviewed count advanced.",
+        "12.1–7 retain the devotee/unmanifest comparison and Krishna’s definite preference, highest faith and continual worship. The unmanifest attributes remain complete. Shankara’s unmanifest Brahman and Ramanuja’s self distinct from matter remain separate, with all-sense restraint, equal understanding and all-beings welfare reaching Krishna alone. The greater embodied difficulty, all actions surrendered, no competing aim, and Krishna as the one who soon delivers the devotees from mortal existence remain.",
+        "12.8–12 preserve steady concentration, repeated practice, dedicated action and fruit-relinquishment as successive alternatives according to inability, with self-governance. The ranking in12.12 was ALREADY correct in both parts: knowledge above repeated practice, meditation above knowledge, fruit-relinquishment above meditation, immediate peace. Shankara’s praise for those unable to sustain the preceding disciplines and Ramanuja’s preparation for knowledge/meditation not yet mastered remain distinct.",
+        "12.13–20 preserve no hatred toward ANY being, compassion, no possessiveness/egoism, equal pleasure/pain, forgiveness, contentment, discipline, resolve and dedicated mind/understanding. Both directions of disturbance, all named emotional exclusions without adding only-excessive restrictions, purity/capability/impartiality/all undertakings, good AND bad relinquished, every paired condition, restrained speech versus the explicit silence gloss, no fixed abode, steady understanding, faith, highest aim and exceedingly dear devotees remain.",
+        "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written corrections, no modern upstream translation/commentary import,1882VIII/XII public-domain Telang comparison and English original authorship. The12.1–4 traditional contrast,12.12 sequence, all5URLs, citations, identifiers and hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 13,
+      "versePairs": 35,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+      "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-13.md",
+      "translationSha256": "5aa992f945e18209ea33544996e9b8b6597183616194d4ef4428e2b5dbc208d5",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction including the numbering note, all35 full Meaning/Explanation pairs1–12,13–24 and25–35, and all3 Sources. Arjuna’s question remains13.1, Krishna’s reply13.2, with external references one lower. Corrections are authored and unapplied; no reviewed count advanced.",
+        "13.1–12 retain the three paired questions, body as field versus conscious knower, and Krishna as knower in every field. Shankara’s one Self appearing distinct through body limits remains separate from Ramanuja’s individual selves and all-knowing/governing Lord. Sacred hymns/reasoned Brahman statements retain the Brahma-Sutras interpretive uncertainty. Every element, ego, understanding, unmanifest, ten senses, mind, five objects and listed modification remains. Self terminology is separated from the ego/I-sense constituent; egoism is not reduced to conceit. All knowledge disciplines, non-injury, sense-object detachment, family attachments, desired/undesired events, exclusive devotion and solitude remain.",
+        "13.13–24 preserve beginningless Brahman, neither being nor non-being, and alternate grammatical readings of anadimat param. Universal organs, sense-functions without senses, freedom from qualities while experiencing them, near/far subtlety, undivided/as-if-divided, sustenance/absorption/origin, light/knowledge/object/goal in every heart remain. Fitness for the devotee is not moral deservingness. Nature and spirit remain beginningless, with nature causing effects/instruments and spirit experiencing pleasure/pain. Wombs are corrected from embryos; favourable/unfavourable in the Meaning and good/evil in the Explanation remain distinct. In23 Shankara’s supreme-Self reading and Ramanuja’s individual-self reading of the titles remain separate. Knowledge ending rebirth however one lives remains explicit.",
+        "13.25–35 preserve meditation, discriminating knowledge, action and hearing/worship as the named approaches; every moving/unmoving being arises from field/knower conjunction. The undying Lord in perishing bodies, no injury to self through self, nature alone as actor and self as non-agent, unity/source of distinct beings, beginningless quality-free supreme Self neither acting nor stained, space/subtlety and sun/illumination analogies, and the eye of knowledge/body-self distinction/liberation from nature all remain. Non-agency is clarified as distinct from mere inaction. The highest goal is not restricted beyond the English formulation.",
+        "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written corrections, no modern upstream translation/commentary import,1882VIII/XIII public-domain Telang comparison and English original authorship. Shankara/Ramanuja distinctions and the external numbering warning remain. All4URLs, citations, identifiers and hashes are unchanged. Exact paragraph replacements avoid overlapping ego/self word operations.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 14,
+      "versePairs": 27,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+      "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-14.md",
+      "translationSha256": "6133a34bcd1c24e0f2c266c18e3efe1ec51eee4a2f515622433199f1300d2a04",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared metadata, complete introduction, every full Meaning/Explanation14.1–27 in two complete ranges1–14 and15–27, and all3 Sources. Exact corrections remain unapplied and uncounted.",
+        "14.1–5 preserve supreme knowledge, likeness to Krishna’s nature, no birth at creation or distress at dissolution, Nature/great Brahman as WOMB and Krishna as seed-giving FATHER of ALL forms. Imperishability belongs to the embodied SELF, not the body. The title’s three qualities faithfully names the gunas without requiring a literal strands metaphor.",
+        "14.6–13 preserve sattva’s purity/illumination/freedom from disorder AND its binding through happiness/knowledge, rajas arising WITH craving/attachment rather than FROM them, tamas born of ignorance binding through heedlessness/laziness/sleep, all three dominance permutations, all bodily gates and all listed signs of increase. These passages were already otherwise faithful.",
+        "14.14–20 retain pure worlds of knowers of the highest without imposing personhood, rajas birth among action-attached, tamas deluded births, pure sattvic fruit/suffering/ignorance, all upward/middle/downward rankings, qualities as agents versus self as non-agent, Krishna’s state and freedom from BIRTH/death/old age through transcending ALL three qualities. Birth/death wording was already correct.",
+        "14.21–27 preserve all three questions, no hatred/longing toward any arising/ceasing quality, impartial witnessing, every paired condition, earth/stone/gold, all self-driven undertakings, undeviating devotion and fitness for Brahman. Xung hop in14.26 already means suitability rather than moral deservingness. Shankara’s inner Self recognised as supreme Self through knowledge remains distinct from Ramanuja’s Lord as basis of liberated state/happiness through unwavering devotion and refuge.",
+        "All3 Sources retain pinned Sanskrit revision, displayed Devanagari/generated IAST, recorded local corrections, no modern upstream translation/commentary import,1882SBEVIII/XIV Telang public-domain comparison and original English authorship. All4URLs, citations, verse IDs and source hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 15,
+      "versePairs": 20,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+      "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-15.md",
+      "translationSha256": "a40e68c730fce2762c8382435f01e4eba9767a7e095a70a1dad1e2fb5ec8f2a5",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared metadata, complete introduction, all20 full Meaning/Explanation pairs1–10 and11–20, with15.15–18 read again in full after an aggregate-output truncation, and all5 Sources. No semantic coverage is inferred from a compiler or hash check. Corrections remain unapplied and uncounted.",
+        "15.1–6 preserve the enduring inverted ashvattha, roots above/branches below/Vedic-hymn leaves, qualities nourishing branches/sense-object shoots/action-binding secondary roots, ungrasped form/end/beginning/foundation, strong nonattachment weapon, refuge in primal Person/no return, all qualifications and the abode lit by neither sun/moon/fire.15.5 clarifies turned-away desires without changing freedom from pride/delusion/attachment/pleasure-pain.",
+        "15.7–11 preserve eternal portion and mind as SIXTH, Shankara apparent division through limits because supreme Self is PARTLESS versus Ramanuja REAL dependent constituent, sensory capacities gathered from nature and carried through death/rebirth, wind/scents source comparison, all five senses plus mind, ignorance versus eye of knowledge and prepared striving yogis who actually perceive versus unsuccessful unprepared strivers.",
+        "15.12–15 retain the whole-world radiance in sun/moon/fire, earth-entering support, Soma as MOON/plants’ sap, digestive fire with prana/apana and ALLfour food modes chewing/drinking/licking/sucking, presence in EVERY heart, memory/knowledge AND their loss, Krishna ALONE to be known in ALL Vedas, maker of Vedanta/knower of Vedas.",
+        "15.16–20 preserve BOTH perishable/imperishable persons, all beings perishable and unchanged one imperishable; Shankara’s unmanifest causal power versus Ramanuja bound/liberated selves versus changing-bodies/enduring-experiencer readings remain distinct. Highest Person is ANOTHER, supreme Self/imperishable Lord entering and sustaining THREE worlds, above BOTH earlier categories. World AND Veda recognition, Purushottama, undeluded knowledge of the whole/whole-being devotion, most-secret teaching and accomplished purpose remain. Explicit Person terminology avoids treating these philosophical categories as merely honorific deities.",
+        "All5 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST/local corrections/no modern upstream imports, Telang1882VIII/XV public-domain comparison and English original authorship, amsha disagreement,15.16 disputed identities, Soma/four-food traditional discussion. All6URLs, citations, identifiers and source hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 16,
+      "versePairs": 24,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+      "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-16.md",
+      "translationSha256": "131014fa531da59c9914755e07c3ac239d2dabd2d5ad233561041e6d78ca0c2a",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, every full Meaning/Explanation16.1–24 in ranges1–12 and13–24, and both Sources. The source remains unchanged; exact paragraph corrections are unapplied and uncounted.",
+        "16.1–6 retain every divine quality and its result of liberation, every asuric quality and its bondage, the definitions of shame/pretence, reassurance of Arjuna’s divine endowment, and the two kinds of CREATED beings related to devas/asuras. Endowment is rendered figuratively as gia tai and also explicitly defined as the collection of qualities; no change is needed.",
+        "16.7–12 preserve neither purity/proper conduct/truth among asuric people, no knowledge of what to undertake/avoid, their no-truth/no-foundation/no-Lord view and MALE–FEMALE SEXUAL union/desire as origin, fierce deeds and WORLD destruction, insatiable desire/pretence/pride/intoxication/false convictions/impure commitments, immeasurable anxiety UNTIL DEATH, pleasure as highest end and unjust acquisition. Lost self in16.9 is distinguished from relinquishing egoism; observance is not limited to rituals.",
+        "16.13–20 preserve first-person boasts of acquisition, actual enemy KILLING and intent to kill others, claimed lordship/enjoyment/power/happiness, wealthy NOBLE birth/no equal, sacrifice/giving/rejoicing, IMPURE HELL, sacrifice IN NAME ALONE without proper observance, hatred of Krishna in OWN and OTHERS’ bodies, and Krishna HIMSELF continually casting cruel/hateful/inauspicious LOWEST humans into ASURIC WOMBS. Repeated births remain deluded and fail to reach him before an EVEN LOWER CONDITION; this is not restricted to a different realm. No claims are softened or excused.",
+        "16.21–24 preserve desire/anger/greed as THREE gates destroying the self, command to abandon all three, self-benefit/highest goal, denial of ALL THREE perfection/happiness/highest goal when scripture is set aside for desire, and scripture as decisive authority for what should/should not be done with actual prescribed ACTION required.",
+        "Both Sources retain pinned Sanskrit/generated IAST/local transcription corrections/no modern upstream imports, Telang1882SBEVIII/XVI public-domain comparison and original English authorship. All3URLs remain exact, INCLUDING the approved English chaper-xvi spelling; citations/IDs/source hashes unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 17,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-17.md",
+      "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-17.md",
+      "translationSha256": "d59c7040ce72f5ac5760f7bc57d0f1f6c3bae176283894f64a5e7881e2586763",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata/introduction, ALL28 full Meaning/Explanation pairs and all3 Sources. After two aggregate-output truncations, explicitly reread17.8,17.14–16 and17.20–22 in complete untruncated paired blocks. No portion is counted based only on a summary or automated structure check. Corrections are unapplied and uncounted.",
+        "17.1–6 preserve faith WITH disregard of scripture as Arjuna’s question, threefold disposition-based faith, sattva as INNER DISPOSITION rather than only one guna in17.3, person identified with faith, gods versus yakshas/rakshasas versus departed spirits/hosts, dreadful UNPRESCRIBED austerities driven by pretence/ego/desire/attachment, harm to the bodily elements AND indwelling Krishna, senseless/asuric resolve and explicit condemnation.",
+        "17.7–13 preserve the four threefold classifications, ALLsix life/vitality/strength/health/happiness/satisfaction effects and juicy/nourishing/sustaining/pleasing food qualities, ALLseven excessive rajasic food attributes and pain/distress/illness, old/tasteless/putrid/stale/ANOTHER’S leftovers AND ritual impurity with ucchishta/amedhya definitions. Juicy is corrected from added sweet/cooling. Sacrifice distinctions retain prescribed rule/duty/no reward versus reward OR display versus ALLfive missing procedure/food/mantras/dakshina/faith.",
+        "17.14–19 preserve gods/TWICE-BORN/teachers/wise and the explicit Brahmin/Kshatriya/Vaishya Vedic-initiation privilege, purity/straightforwardness/brahmacharya with explicit sexual continence/non-injury, truthful/pleasing/beneficial/non-agitating speech AND regular sacred recitation/study, all mental-austerity qualities with SILENCE related to thought restraint AND speech absence, deep faith/no fruit versus honour/display/instability versus deluded obstinacy/self-torment/intent to DESTROY ANOTHER.",
+        "17.20–22 retain worthy/qualified recipient, proper PLACE AND TIME and duty as conditions of sattvic giving. The giver expects NO RETURN FROM the recipient, while rajasic giving seeks repayment TO the giver, a reward, OR is grudging. Correct the reversed/ambiguous repayment direction in both rajasic blocks and the sattvic Meaning. Tamasic giving retains unfit recipient/improper occasion/disrespect/contempt. Worthy here is explicit in English and is not removed.",
+        "17.23–28 retain opening OM and the complete threefold designation Om Tat Sat, Brahmins/Vedas/sacrifices established in ANCIENT times, Om always beginning prescribed acts, Tat meaning THAT and no fruit for liberation seekers, Sat as BEING/REALITY/GOODNESS/COMMENDABLE action plus steadfast practice and acts serving it. Without faith offerings/gifts/austerity/OTHER acts are ASAT with NO VALUE either HERE or AFTER DEATH; doi sau already means hereafter rather than only a new birth.",
+        "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST/local corrections/no upstream modern imports, Telang1882VIII/XVII public-domain comparison and English original authorship, and17.23 opening Om/threefold designation/Vedic-practice relation. All4URLs, citations, verse IDs and hashes remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
+      "language": "vi",
+      "chapter": 18,
+      "versePairs": 78,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+      "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+      "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-18.md",
+      "translationSha256": "134039eeec5cf9138d730b4256733f1d0be2431e2efa0830f9b1bdfa4761dc53",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared COMPLETE metadata/introduction, ALL78 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–36,37–48,49–60,61–70,71–78, and all3 Sources. Every block was read in full against approved English; structural/hash checks are separate. Exact corrections are unapplied and uncounted.",
+        "18.1–12 preserve sanyasa abandonment of desired-result ACTIONS versus tyaga relinquishment of ALL action FRUITS; reported disagreement versus Krishna’s considered judgement, sacrifice/giving/austerity NOT abandoned and their purifying effects, tamasic delusion versus rajasic bodily-hardship fear versus sattvic prescribed duty/no attachment or fruit, neither hatred of disagreeable nor clinging to agreeable work, embodied impossibility of complete inaction and unwanted/wanted/MIXED fruits AFTER DEATH never for renouncers. All these were already faithful.",
+        "18.13–24 retain ALL FIVE causes bodily basis/agent/instruments/efforts including vital-breath functions/divine fifth, presiding powers versus Lord’s governance, ALL right/wrong body/speech/mind action, rejection of isolated SELF ALONE as agent, literal even KILLING THESE PEOPLE neither kills NOR is bound, Shankara ultimate non-agency versus Ramanuja dependent INDIVIDUAL AGENCY, both threefold impulse and constitution, one imperishable undivided reality with ONEself versus COMMON NATURE of individual selves distinct, rajasic separate realities/tamasic limited fragment and each action classification. Agency is not a legal right, and unity is not merging selves.",
+        "18.25–40 preserve consequences/loss/INJURY/capacity ignored by tamasic action; correct pity mistranslation in BOTH blocks. All agent traits, understanding’s full paired distinctions/rajasic inaccuracy/tamasic inversion, perseverance holding mind/breath/senses versus dharma/pleasure/material gain/fruit versus sleep/fear/grief/despondency/CONCEIT, all happiness poison→nectar/nectar→poison/continuous-delusion contrasts and causes, and NO earthly or heavenly divine being free of the three gunas remain.",
+        "18.41–48 preserve FOUR named varnas and their nature-born guna duties, ALL brahmin traits including sacred-teaching affirmation and knowledge versus realised understanding, ALL kshatriya traits including NOT RETREATING IN BATTLE and governance, vaishya agriculture/CATTLE-tending/trade and shudra SERVICE, fulfilment through OWN respective work as worship of the all-pervading source, OWN imperfect dharma better than ANOTHER well performed/no wrongdoing and faults like smoke covering fire as NO reason to abandon one’s own work. Livestock is narrowed accurately to cattle; no duty or hierarchy is softened.",
+        "18.49–60 retain nonattachment/self-mastery/no craving, highest freedom-from-action attainment through renunciation, Brahman as supreme knowledge culmination, ALL disciplines in51–53 including quantity-light eating and possession/egoism relinquished, fitness rather than moral deservingness, equal ALL beings/supreme devotion, devotion→TRUE knowledge→entry sequence without added immediacy, ALL actions continuing with eternal-imperishable state by GRACE, mental dedication/buddhi-yoga/constant attention, BOTH grace-deliverance and egoistic refusal-DESTRUCTION outcomes, futile I-WILL-NOT-FIGHT and compulsion by OWN nature even UNWILLINGLY.",
+        "18.61–70 preserve indwelling Lord governing ALL beings by maya/mechanism, WHOLE-person refuge in him ALONE/grace/highest peace/abiding state, full reflection THEN act as you CHOOSE, most-secret word because Arjuna DEAR, all final devotion commands and TRUE promise, ALL dharmas relinquished/Krishna ALONE/ALL wrongdoing removed/do not grieve. Shankara abandonment of actions/self-knowledge versus Ramanuja surrendered agency/fruit WITH dedicated duties AND burdensome EXPIATORY rites abandoned remain distinct. ALL FOUR forbidden recipients, devotee teaching/certain attainment/dearest service and study as knowledge-sacrifice remain.",
+        "18.71–78 preserve listener’s faith/no hostility/blessed merit-worlds, BOTH attention and ignorance-delusion questions, Arjuna’s GRACE-restored remembrance/firm doubt-free obedience REVERSING refusal to fight, Sanjaya speaking to Dhritarashtra/GOOSEFLESH and names, GREAT-SOULED Partha, VYASA’S grace/direct Krishna speech/YOGA’S LORD, repeated joy at SACRED dialogue and amazement at HARI’S universal form, and final fortune/VICTORY/flourishing/steadfast RIGHT POLICY where Krishna and BOW-BEARING Arjuna act. All final78verse IDs are intact.",
+        "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST/recorded corrections/no upstream modern imports, Telang1882VIII/XVIII public-domain comparison and original English authorship. Source3 names distinct agency/unity/18.66 readings and ALLfive commentary links. All8URLs, citations, verse identifiers, textSourceHash and sourceHash remain unchanged.",
+        "The preceding findings record comparison-phase corrections. All exact corrections were subsequently applied and committed; full current-source website/offline/installed-reader verification passed."
+      ],
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
+    },
+    {
       "language": "zh",
       "chapter": 1,
       "versePairs": 47,
@@ -14595,56 +15136,30 @@
     }
   ],
   "nextReview": {
-    "language": "vi",
+    "language": "ms",
     "chapter": 1,
     "completedRanges": [
-      "all18 complete metadata/introduction comparisons",
-      "all701 full Meaning/Explanation pairs",
-      "all18 complete Sources sections",
-      "all292 exact correction operations applied"
+      "complete Malay Chapter1 metadata/introduction, all47 full Meaning/Explanation pairs and complete Sources compared in task workspace"
     ],
     "remainingRanges": [
-      "commit corrected source first",
-      "verify full current-source website and offline reader before counting"
+      "save all18 completed Malay comparison queues durably",
+      "apply SHA-bound exact corrections",
+      "commit corrected source first then verify"
     ],
-    "countedAsReviewed": false,
-    "additionalComparedUncountedChapters": [
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-    ],
-    "nextUncomparedChapter": null,
-    "nextUncomparedEdition": {
-      "language": "ms",
-      "chapter": 1
-    }
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
       "command": "npm run check-translations",
       "exitCode": 0,
       "result": "passed",
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "scope": "Complete current committed source; all18 Gita chapters publish in all34 translation languages without English Gita fallback. Other scripture/course/personality completeness gates retained."
     },
     "build": {
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
-      "commentarySourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
-      "method": "Entire current committed-source archive27bf372805; zero working overlays. All206 app files,540 unchanged verified manuscripts and18 fully compared/corrected Korean chapters701pairs. All11 historical edition capstones and6 verified amendments preserved. All committed publications/drafts included; original397 unrelated untracked inputs and independent34141 generated/data changes excluded and preserved. Normal npm run build must include automatic offline packaging.",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "method": "Entire current committed-source archive at the exact current Vietnamese source commit; zero working overlays. All206 app files,558 unchanged verified manuscripts and18 fully compared/corrected Vietnamese chapters701pairs. All12 historical edition capstones and6 verified amendments preserved. All committed publications/drafts included; original397 unrelated untracked inputs and independent34141 generated/data changes excluded and preserved. Normal npm run build must include automatic offline packaging.",
       "applicationSourceFilesMatched": 206,
       "applicationSourceSha256": {
         "angular.json": "6796f55fdfa446dad4b6640c955280fceb9c9b7e7d6662e6febf0821bcfd9d61",
@@ -14857,7 +15372,7 @@
       "workingInputSha256": {},
       "noUncommittedInputOverlays": true,
       "noUncommittedApplicationOverlays": true,
-      "applicationCommitMatchingCapturedFiles": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "applicationCommitMatchingCapturedFiles": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "applicationFingerprintsMatchVerifiedSourceCommit": true,
       "currentApplicationMatchesVerifiedSource": true,
       "excludedUntrackedDraftInputs": 323,
@@ -14872,7 +15387,7 @@
           "command": "npm run build",
           "exitCode": 0,
           "result": "passed including automatic offline packaging",
-          "log": "build-ko-whole-edition.log"
+          "log": "build-vi-whole-edition.log"
         }
       ],
       "shareGeneration": {
@@ -14902,35 +15417,35 @@
       "exitCode": 0,
       "tests": 343,
       "failures": 0,
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "method": "Full suite in the complete committed-source archive, including current published English Sanskrit course tests."
     },
     "generatedAssetComparison": {
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "manuscriptsChecked": 612,
       "versePairsChecked": 23834,
       "missing": [],
       "originalVerses": 701,
       "published": 630,
-      "reviewedFingerprints": 540,
+      "reviewedFingerprints": 558,
       "applicationFiles": 206,
       "editions": 35,
       "packages": 3,
       "indexSha256": "aa79360a3316978c14e240fa92179ba7b7d3d6e7567d8a18c877b387b6b018f3",
       "passed": true,
       "provesSemanticFidelity": false,
-      "reviewedFingerprintsBeforeVerification": 540,
-      "reviewedFingerprintsAfterVerification": 558,
-      "newKoreanManuscriptsChecked": 18
+      "reviewedFingerprintsBeforeVerification": 558,
+      "reviewedFingerprintsAfterVerification": 576,
+      "newVietnameseManuscriptsChecked": 18
     },
     "runtimeServices": {
       "result": "passed",
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "configurations": 70,
       "chapterCases": 1260,
       "verseIdentifiers": 49070,
       "verseLookups": 1260,
-      "searches": 34908,
+      "searches": 37712,
       "hebrewFullBlockSearches": 2804,
       "japaneseFullBlockSearches": 2804,
       "nepaliFullBlockSearches": 2804,
@@ -14943,19 +15458,20 @@
       "italianFullBlockSearches": 2804,
       "kashmiriFullBlockSearches": 2804,
       "koreanFullBlockSearches": 2804,
+      "vietnameseFullBlockSearches": 2804,
       "available": 1260,
       "withheld": 0,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual current TypeScript scripture/search services, full expanded catalogue,35 editions normal/dev; full701-pair Meaning/Explanation searches in he/ja/ne/id/th/de/fa/ru/tr/it/ks/ko. All18 Gita chapters available without fallback."
+      "method": "Actual current TypeScript scripture/search services, full expanded catalogue,35 editions normal/dev; full701-pair Meaning/Explanation searches in he/ja/ne/id/th/de/fa/ru/tr/it/ks/ko/vi. All18 Gita chapters available without fallback."
     },
     "offlineZip": {
       "result": "passed",
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "command": "Normal root build automatic offline packaging, unzip -tq, whole ZIP byte comparison and installed Chrome",
-      "zipSha256": "b25ad1a3b6664b6772c9cfdafdbe80d2bc013b2b838f5b8dfcfd986e944ac51e",
+      "zipSha256": "0c084df6054c1f1d89c6e05395d41bac827ab84799053ec29c1002fba23e2043",
       "unpackedFilesMatched": 5633,
-      "manifestSha256": "3938cc28729ab5ec0286274cd03b02d3cf7d046275ddbd2353f564b2e6fa0b99",
+      "manifestSha256": "b66d6a19748e03041d904de7a50d5bc91433c648a6cf29e4f7c6fbd4b8ee0146",
       "inventory": {
         "editions": [
           {
@@ -15180,7 +15696,7 @@
     },
     "sourcePreservation": {
       "result": "passed",
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "comparisonCommit": "bbd6da0c5e",
       "approvedEnglishChaptersUnchanged": 18,
       "originalRawSanskritUnchanged": true,
@@ -15188,7 +15704,7 @@
       "originalDisplayComparisonCommit": "477f6499ae"
     },
     "buildDiffAudit": {
-      "method": "All206 current application sources,540 unchanged reviewed fingerprints and18 corrected Korean chapter fingerprints match. All630 Gita payloads across3 asset trees and all701 original Sanskrit/IAST match. Stage only18 corrected commentary JSON files and18 metadata/title blocks; preserve independent working frames/bundles/shared index and previous full offline output.",
+      "method": "All206 current application sources,558 unchanged reviewed fingerprints and18 corrected Vietnamese chapter fingerprints match. All630 Gita payloads across3 asset trees and all701 original Sanskrit/IAST match. Stage only18 corrected commentary JSON files and the changed metadata/title blocks; preserve independent working frames/bundles/shared index and previous full offline output.",
       "copiedCommentaryFiles": 18,
       "copiedGeneratedFiles": 18,
       "publishedPayloadSha256": {
@@ -15220,7 +15736,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/1.json": "5f26848ff10eaf47071c7a5499db60d94aa9b09f48d1a47e0f2b617f822925e4",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/1.json": "1eab07c24ef6b43cd5df6ca52a9745e31ec403548aac7f644a46f786d5b495fc",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/1.json": "1a014289e7ccd3b8b84ff3ad0124a8591da884ef537c6032c9cb931df3164c32",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/1.json": "52a25161f1988ee462a3250b79b026293e5f47c5d082bfce0e2194e2fe7b23b0",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/1.json": "d94a1dda7f36180287dccd42c037092c89d71e0bcb494a60e95b2c0491e46c4a",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/1.json": "79613bc8dd7bf4340000cb6190309a7a60b8ad8fd714cdf008bccfb42cfcc8b8",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/1.json": "2ab270ee8a2e468c7184dbcc75e8ea83c8668938df9f284e556782762ba4f5a8",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/1.json": "c84a7ad96c0d7284788385b05408f07d18785abcfc0d54e5c04fa20cef0cefda",
@@ -15255,7 +15771,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/2.json": "d461ae2b06908f46afacdff442a4407cdc82bfbac8b4bad18d726756cec7d94d",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/2.json": "569f999a617ec1ed897a62018a121271f284b10c4e7a61cb8ae75db8217e26f6",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/2.json": "e1a9581ef41def41917d9f603c5b15fda1c8080babf56c01725dee8652d46e7e",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/2.json": "1e96e78adb86ed0dc086e704d95307d1bcfbae3d1f8ddfcc41bde2455ae910ec",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/2.json": "d57c0e25bba258d42b0cabc083d5f63acc59c78c0dc23d6294b0a22703110ad1",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/2.json": "1365a65af65a9c84cb5379b01d70e006acbebf4c0f48cbd23ead215f2d42658a",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/2.json": "0823d2961fee21c846a7d9688735062a49b2de1c59484ead7bdcf6e73013cbb9",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/2.json": "d5762692cc2ff8298a7d6652ff3c2a954913bf69a0b44bb13f730114bffbdad0",
@@ -15290,7 +15806,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/3.json": "675f1329cbe9430d18be5f0f6d359775c6991fec665fe64b55db1a04c84d200d",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/3.json": "97561a22d3af101a6b9639f41abb2069f1fcc65da31cb1add6a2a9fa1610fd4c",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/3.json": "2ecea21520e46eeed41d0c77d0bbbcc2dfc0f9914841aee454ba58b28058af6d",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/3.json": "e54457e100f70f467d0af60bff2518ec54d3b9906c1aa578afd25e422aec033c",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/3.json": "2dc1707c020b047215276609eadfef2c3802cfd84bd203ae6c40efd8b40d0527",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/3.json": "e6a0100712930c764764f3c03792e7932cf0dc00411961e22eac6820dd769a88",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/3.json": "949b47995ddef27d13435385fa3bb61070ca3b4f7e8a91396ebf38ac0e678e82",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/3.json": "6302cf94deed12b5c3ef982308057eb6160746df4c3d889201475d2bbce32a36",
@@ -15325,7 +15841,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/4.json": "25c1ec7527ff113fb026c2d747c265e51bc92f6769ddf2e5f4546b2d1aa9c987",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/4.json": "047f4dfd1db384e08e2c920ebf8b1e5bb83217ca16f693d30aa7fcfa9840391a",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/4.json": "ab13876aa301f833c675943034f43d84bf10576eb7aa12397b1ff365e0b8b120",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/4.json": "4ef071d8e7a7c6b76380358480af3c524554cf745c2e0343b3133b5d7702b372",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/4.json": "f9ca62f08efbbe957d34d2ff8a5749347db9e345a96a703534369b7872830d0a",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/4.json": "ed289a74b51956f98f7482e13d179a1104c5d3bd2be52cadaae8ba1fadffbda7",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/4.json": "31f72ba3089d76b4f4cfc7239127852600effa2237b3c701dffa07851cf4b49e",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/4.json": "6e16bc535eccd35d0980b9d0b0cc7bc075f4bb3a624668f4951f849fd7b69bf2",
@@ -15360,7 +15876,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/5.json": "61b536c647c4f976f23659af591ad35ddb1d195a4b39fceb7e28a274222b661b",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/5.json": "e7cfbb2b832740f32248bd049b7018885dd06b943521011868fe651c415fc19c",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/5.json": "5390a5fa7c2f1bbdda3aae48319035e5ce30beadb8bb1d28549e8501e31a9a56",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/5.json": "e7002d35fabf0e15b2dfc6ee7113d82dd1c39cfe1167e1dee86ecad18342a11e",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/5.json": "9c364766d3faca39934ea872e0c35b8dc552787c743bc7d5aaca157cdb99bd79",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/5.json": "0197bfca8c7e32647714db91647acb9e453233cab4c1fb9e934c3d10564bc214",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/5.json": "0cbbac40d55212f317af8272dc97ba9b9ecb002705e437bcd46d16d37aa0cd96",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/5.json": "4e944a88bb47f37c59c7591260bd2373b6d8c61c567e777486f95868de79e205",
@@ -15395,7 +15911,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/6.json": "c73dd5b6e98adbb551765fa178c8c2b4f5f8f76f420380bea2277d6927fa2f0f",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/6.json": "d298f548269785a0eae2ac044a11c47ffc05d3e4f54c36f4544a1b04c27e69a5",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/6.json": "15d3b4be647a5bbf1ec3076669c0573d7d901d8a0d86362cea7db0f79d979cbe",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/6.json": "da333d884c0dcb3d19982027ebca4af4d2d79f12b782235ac9a08735f17b8b8a",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/6.json": "50993bc425aca5804abd32742350bb49d3adeb88e7ad49978d77369972ed9f9f",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/6.json": "69caf9d88988b3e01b4998323e1a297874bdc8eb93eeaaedaaa466f64eba9df6",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/6.json": "fe58103682e1c449c3ae14d30c503c438fe938e485f866bc12c624d074b683de",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/6.json": "1fef17556dd04976df18d9838325f1333f791ec7a4825cd92e509e62bd567af4",
@@ -15430,7 +15946,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/7.json": "dedfeaa5dcf192ab40288e65ede20f6c7dd5b6f3af23da3125443fac996ba4f7",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/7.json": "a0d6da819f41819545f6aa4323b6ce9f85ac5a374960abb135c1c2c5cb3e0d10",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/7.json": "0a5e5c82b46b01ed2e2dee42a3ae75eb4755fbe47d88eaab0e7ff5b61c8e05e3",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/7.json": "818dd4d240c0a652e3540f69eeea3a03208388f375b55cfc53ba6717cf36738f",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/7.json": "3290224ac85268bd5fb79184308335871cd31298ad3a5c4b6aa5ee8b258ec4de",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/7.json": "3cf667f9f32ff4f898aaf5e569f238b6e6a9a10368921b4113367e960ee940aa",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/7.json": "6f9f7c4ad02fa789c46f8272c12818a1c7dc2c78752d02a0b092782885647980",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/7.json": "7faa1eb83436bbaf73296e17b0fe8b34b6bd90c83b0d39b3eb405be9004c71cb",
@@ -15465,7 +15981,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/8.json": "a706df92d6586195f3be133af9931c03f3577ef5c7664a455ed204d62e33599c",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/8.json": "8ce2abc620518b09c8cc07da3e37cf4a47faaf74a37cacb38ce1276672148c16",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/8.json": "4efd73c888b14b92a6c5ac042f23174d0a724d5ea12e48b7c50f0d1c3f3099d8",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/8.json": "26a47fd696bb8ae80c52414b37076dc87ffd4a6e9350f8ce0a65fa4428063c2c",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/8.json": "19a4c7b4c872114aa98e24a86b2b7ba36105ef7e666c1aead074400ab23798db",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/8.json": "4fc36af538385547741ec3e5044554998e8caee6e8f58964ceb42ed4a315f01c",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/8.json": "b671b5991b51a2cae27e30df4f75f677fa62527eb7afa941ce84e4e1a5012df7",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/8.json": "01b3d1a73527191442be688f7bfe03e14f46f1a1fbe363aff33b412636f083d2",
@@ -15500,7 +16016,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/9.json": "13c25176861fa0403f18867d1b14c9ea85c3039e51ebf65307917af1a8d297e4",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/9.json": "5ca24a00686c8200031c2120bd2e9e3fdcbdc9f90af4f66f394c606e352f549a",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/9.json": "d299e078f1d62cce73e113f1aab43a276976b56864cbdd1859fabfa7c223a37d",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/9.json": "b4c3fd46602090926459d753438355e3c19fe72e49fb8f4b1b1d1f1d2a31e01e",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/9.json": "b68907ed5a370bf2e341b109e2f32dbc697cd0008e091ce5f6fac5da09dc4fcc",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/9.json": "2275243f5db22e2d2af66830327820a012e5e7d24e4434e1007c63578eb42edf",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/9.json": "711bbce1e2214840a9f606b254b8cd33889dccc020aea3c3279d283b7bc597fe",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/9.json": "81c2c23a918d915c372d04132c2b6736a83a9a28a0769facc565d4b4e532fc42",
@@ -15535,7 +16051,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/10.json": "fb85bc6b9af355f1da60ac7baf1a7715f9ba1446d55d8e35805bfa818bfe9fe0",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/10.json": "e04bf429548d51b349d5af35843731964dc2af8fbc68b050ddcf5cf98e72afb9",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/10.json": "c371a5f94266fdd668d6677b10283e22ca96fd0ed1e1938f0a9892ab9a37c3c0",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/10.json": "56d162b87c1cfb5967fcc40432cad2bd3fb83fb7cc2be73e6f50a9d3e96381f5",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/10.json": "b8d0a30a3ce8bcef35ef7ddc0c5b4f0d1ed224b90b3bad383c0b5d3ebdf58c68",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/10.json": "9e22fd372dfc092b06d0716f5a5f9e67586755afc3071f4533dfb623fc726e32",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/10.json": "3082b31c354e5669c8d46e35767793eac6ca2e23bccce3de6e4f2b43befbf2e6",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/10.json": "eda0f53360eebb4f1d5f2204abd91810606510c1866771a0a3a9ae043c0904fb",
@@ -15570,7 +16086,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/11.json": "2faf09e6497c41e704988dce4a454f84ea03b2801765f00af9e1947d800e3ae2",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/11.json": "d8d08cfa19c75a8db15d8b85d60593c3665899fa86a9eff1912e511deb6e20aa",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/11.json": "4fd4c5e1282fe9ca25262d1022e22bf1d8ff42a198d64ec1e966949185eb40f3",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/11.json": "79ef4ec04489fffb78472cda6457ae9264c6e962e9c2e8b7f3a936949270f7c6",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/11.json": "c0adf4e7403880a6f9a5ec1903afba848a966f2cc3d257a718556c1bdf4e8044",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/11.json": "18a0b7c7057a9006f48fbddc32fe86812b5e16ad682ef4884565e89a6db51eec",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/11.json": "b2af081a7a81625c00c32f49455b43eca50cca74f039c09dcbc560858e528496",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/11.json": "c345f9b0cec5d46d56f5ffbbfb56f550236bc951f7ca12c26510e6d725533c9f",
@@ -15605,7 +16121,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/12.json": "15ae24b35a774a7e870f29da3124017bddd04205fa412aa8e564b1d2fd1182cd",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/12.json": "1c71b91c1af7e3da821d1f641e7e7dcffd3f47d682a7ed26dfecb2d3b516f3ed",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/12.json": "43fb92e28035a366b0f5ca807b60e04371889ce31cfe59145f3113f46e999b72",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/12.json": "bef318c84083fda8e7069be3a75366e9496c5d80f7e877253dba86ded495c961",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/12.json": "ab2dbd0bfa8b434899405c744c420a42847c030761e9c819e42f34f4e8e059f5",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/12.json": "f622df9c43f717c2e9262555bbff16257bc5165b021cb480bdac98ebe6a4ba55",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/12.json": "0ebd9b620658cd38af8bc02f1d30d579b9f111f4d09aac1ab39456fb9166fdcf",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/12.json": "547f54ae23e1e3a670de4c5a9ba0bb891f9cf41224081641999389ed80fe9cb3",
@@ -15640,7 +16156,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/13.json": "b4e132d29d18b51ebac966bdc417c85ec9f692f42bb9d05a1aa812c35801635e",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/13.json": "f0606bf8a07d473a73b33afd63e2287f40130618e2eb73b5beda254328a217c9",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/13.json": "db4ff288ac5ad4c79fea415e9ae8657285c7b3b9d35a4a34b6ba81d535bf706a",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/13.json": "6ca9069583874ebf8b2cda3c6deef1591a2e1d2fa4913b669c0fcd03edba63bf",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/13.json": "2e21357c612c295e4a8a7fac9f53f8611585ddb49b1d9470f86a7f165718d9db",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/13.json": "199a341adcc241837f043bd4ee8c8e7e4084cf122743d50e7ed43f32ca7a71ca",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/13.json": "250458ac046080bf4e733fc60ed501da18346309171999f87737156d0274a4bc",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/13.json": "3d271f081cfec2ada8bbbfea2097d447c9490677bbed3bbb9b5ff9f48652a2cb",
@@ -15675,7 +16191,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/14.json": "7a927c576ccf341a194c661a5603e3610430dc278a69e8fffa1246ec74e53acb",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/14.json": "0049d08e3db5c19705b6f14fc58690a2839c7e11bd840edaa3d9708c4628b6b6",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/14.json": "6998fb2e2249e56b0dfa21c5d38537663dbf140f4aaba14f8a49d455c8655262",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/14.json": "74d0d4b958e7828204c8660bc79040c3003dbf146eab5127effb0f75edd0ac18",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/14.json": "aee64cf499bf0a9f073619971dd69c6dc2a8e0d2d100b6b4fce1f9e214b8e089",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/14.json": "d4c78eb843dc401dc023f2d535930513a80d2e144e534f3a35c171687537acd2",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/14.json": "df416836bead0cc186e4073fa850a9301c70018f25904939cf998067eb84b7c7",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/14.json": "55e95ea447845a223db8d545ffdf1ca597dfaf4fabeb77effbee8537d2dc0683",
@@ -15710,7 +16226,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/15.json": "e41b48b8f1a3c503805d62d399de2a3015052bd091115e2011c4a995e4cdf735",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/15.json": "34a1a1c7f2883d7ca2e6913650d1bad1245114c26d2ec708199e8ddd50d3ed92",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/15.json": "27a7a26df3653edb1ef3605d7b69d198789a224f45f327d6dcbcf1c5b525463b",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/15.json": "e5b466394e71c49369ecdfadc529a7e3d623bc203362668d9e870ac1a716cb86",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/15.json": "68b689e5c3b7d4f2950b6a4af8e2e7f8c8ab77c4cd01b32c53b041fe2481c71a",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/15.json": "d335a1fdfbb6f69330e154b219fccb2d428de303ee272341cc71629e0681c893",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/15.json": "6224b8712343af40ba98daa28902f928e2ae68878084fe60d0cf0309923e6100",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/15.json": "b058ea09f5bb0a09e815a6eb24a109181a3fd8f9857aa7ab915287720759a972",
@@ -15745,7 +16261,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/16.json": "59b9e7283e904e0bf5fe90360442a606bff3bb8b19996179b0d19f6e4082e9d8",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/16.json": "2f7bc4a24462ac6ad1b6c89c3a069eebca81b4ee117d4d47af54601170517219",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/16.json": "56d756ccdd8112c008f38463b4d6c039dd5db528377a38af955d82347056935d",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/16.json": "ae134aa72de95486d744682adee90223431304ea1692cd70b4a0cd71521132cb",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/16.json": "191907df1cf1f8ec706175286282ee58483c9b576b72b4090c8fb1a75faee626",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/16.json": "cf23bdc93484ff534cd8edbf2b9b53ad2848c6a97b483c10836d84dead30b0ae",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/16.json": "698b36582bd1537bb1a5aff10217f85e4b263b70bd53a342c1f4638ae608f2c3",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/16.json": "97347b2693b69c78ac5caba06b8729c9d50c8aca2252b578d748f21c52343592",
@@ -15780,7 +16296,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/17.json": "cc2e7b6a1c9463a185ee4241a0b9a6a2fcfb74e8c945ca5971609604e5bd96e1",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/17.json": "771b68291c2ff7be650fea0400ba491c603ddf976fc71c35322f8dbae326b8d3",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/17.json": "ae6a8150155fb13c29c92e145cc4b4af5a1b0d8847557e109251b63d624653f0",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/17.json": "bc03f6a997317a58643ed6b6030f445af120bf9ad1b497b9c77151d930a4b1e4",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/17.json": "96d78fb8d868ef9b42e73cf29559412a7f123051fa79a3af74e08bdb9458f894",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/17.json": "48b23bf3a2e73a4e0ae57ef6ff857c0ff1f41fb481d4dd3a380947a038065b2a",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/17.json": "f2d3f1b33a87cabd49dae78ab064b0027aa5cd58b7ba723f14b0bd07e976ebe5",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/17.json": "a3a8d0019dbd21a64b707c9847b052113309859de4421fb7ec3caf7a6acb3a53",
@@ -15815,7 +16331,7 @@
         "dist/hello-world/browser/assets/generated/ru/scripture-commentary/bhagavad-gita/18.json": "32cee1c4e1d56dcd151c8cd6c4ac593a7f1ba3d711365c4100d5f314260f1610",
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/18.json": "48e8415bb892c68170c75c2035fedbc22235b20e9172c54dcb48cea17b998ac9",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/18.json": "2571bc2c99013c69710c45f22d79071a6578e3eacebb8c55aabc4f957d7d496e",
-        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/18.json": "ba642440a240f63a7109fe0a73c016a4fa5a9ad0727545315e23f7476eb5f9fd",
+        "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/18.json": "b0015a00b6cfa6c9281c18d87f4e741d3f0011cc655692ddee74a774a794b6b4",
         "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/18.json": "a06800a1307c5d415c25ffa025d12308f6406fe795a306dcea775c52dc111c37",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/18.json": "e8a4f380a2954dc029c0f2cd4a8995f2938516299366a5d9ae75eb6b746158b0",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/18.json": "0b6ac7fb5e905206bd54df05d9a60a29283e73a57cad2fb3af2d968c19ffb007",
@@ -15827,18 +16343,18 @@
       "snapshotScriptureIndexSha256": "aa79360a3316978c14e240fa92179ba7b7d3d6e7567d8a18c877b387b6b018f3",
       "committedSharedIndexSha256": "2b513e2699395c0357aee2c874228cc5322c0b3444e1944204f8c8cac897cf2e",
       "sharedIndexPreserved": true,
-      "verifiedAssetSourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "verifiedAssetSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "rootPublishedPayloadsMatchVerifiedSnapshot": true,
       "offlineGitaPayloadsMatched": 630,
-      "refreshedSocialPreviewPages": 18
+      "refreshedSocialPreviewPages": 17
     },
     "localServer": {
       "result": "passed",
       "passed": true,
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "url": "http://127.0.0.1:4301",
       "languages": [
-        "ko",
+        "vi",
         "id",
         "th",
         "de",
@@ -15848,126 +16364,126 @@
       ],
       "results": [
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 1,
           "status": 200,
           "versePairs": 47,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 2,
           "status": 200,
           "versePairs": 72,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 3,
           "status": 200,
           "versePairs": 43,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 4,
           "status": 200,
           "versePairs": 42,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 5,
           "status": 200,
           "versePairs": 29,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 6,
           "status": 200,
           "versePairs": 47,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 7,
           "status": 200,
           "versePairs": 30,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 8,
           "status": 200,
           "versePairs": 28,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 9,
           "status": 200,
           "versePairs": 34,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 10,
           "status": 200,
           "versePairs": 42,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 11,
           "status": 200,
           "versePairs": 55,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 12,
           "status": 200,
           "versePairs": 20,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 13,
           "status": 200,
           "versePairs": 35,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 14,
           "status": 200,
           "versePairs": 27,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 15,
           "status": 200,
           "versePairs": 20,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 16,
           "status": 200,
           "versePairs": 24,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 17,
           "status": 200,
           "versePairs": 28,
           "completePayloadMatched": true
         },
         {
-          "language": "ko",
+          "language": "vi",
           "chapter": 18,
           "status": 200,
           "versePairs": 78,
@@ -16023,17 +16539,17 @@
     },
     "socialPreviewComparison": {
       "passed": true,
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "pagesChecked": 665,
       "chapterPagesChecked": 630,
       "bookPagesChecked": 35,
-      "changedPages": 18,
-      "updatedPages": 18,
+      "changedPages": 17,
+      "updatedPages": 17,
       "createdPages": 0,
-      "staleTitleOrDescriptionPages": 18,
+      "staleTitleOrDescriptionPages": 17,
       "applicationFramesPreserved": 665,
       "workingFramesPreserved": 665,
-      "workingMetadataUpdatedPages": 18,
+      "workingMetadataUpdatedPages": 17,
       "all35EditionAlternatesChecked": true,
       "titlesDescriptionsCanonicalLanguagesImagesAndLocalBundlesChecked": true,
       "metadataBlocksMatchVerifiedBuild": true,
@@ -16573,24 +17089,24 @@
         "dist/hello-world/browser/ko/scriptures/bhagavad-gita/17/index.html": "98051d0ac948c936c72016e2f072c4514e0c7d8d7989ee69b13f0e96aeb9cf0e",
         "dist/hello-world/browser/ko/scriptures/bhagavad-gita/18/index.html": "cbf6af40c251b4638cf15e400cf5db394e2cfd739f99638f8367a5c73cd21ce6",
         "dist/hello-world/browser/vi/scriptures/bhagavad-gita/index.html": "b72d8c194c87f6d57a144229541e4254775dfe02dd23360c18a3c476c198bee2",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/1/index.html": "4c263cffc5c8e274c5db43cba98e32cf0243aca438d17e5bb95ca0e74d9c86a2",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/2/index.html": "2d276244acc761e2bdcfb4b1bf7e661aac0794f9f0e5e0b9cb753f7d1191b018",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/3/index.html": "411e4b7a0ef359f95f434a949c101faf6ed01537d8dae5ddfa71ea50791831eb",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/4/index.html": "dcee0095e6705cf5ad95c3c7840ba3e763ba17e54a8d70156b9689bc7496898f",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/5/index.html": "10bbedaf50b5e3b26e778c03c3dbfc15535a5f3ff9b4aa48d9f09b828f1a9a0f",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/6/index.html": "267f84f4a502b0c72336b8db1e0d12e67cee8a0ac152b7bfa5bdab0be07b8b8f",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/7/index.html": "54c21a1239c0be45426cdc267c8358fcd782c35286be11dd4679bf8b158424d8",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/8/index.html": "76935e52004efb53fc835d40972101a568e3c624d7adc80f96db8fa1697f17f6",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/9/index.html": "2fcac3ec3cb656f5723d43c7e5df7f997acf265768231f89167a42c6d4105416",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/10/index.html": "7815bd624cac8e64ce275115053a2ac07a5c6d3a5107eb39e0a5b4dac6561ff1",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/1/index.html": "74f53ca575df825790e38db414167fea9d65f7fb887dd79b61e6b370802194f2",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/2/index.html": "86b6f11d9cc8cc0eb59c8cd34c69396ba774904c67ed081e63b1f51e60c8f96f",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/3/index.html": "8d93d3e0693775f33f53f451633f7db3d19c870a90f5c5fc1c462ec4dde5a0a2",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/4/index.html": "32611e90978971be5bd7a481b958ecc57c061f0747af8d62cc9f38b54887d735",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/5/index.html": "56502c0a44773fc02aac694c87117d4bf0482b60436ef5105786881d8279280d",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/6/index.html": "4ad518a0ccbf667d0dfe430f923962ce1c5768650da047de1d3c3c0e781b403b",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/7/index.html": "c08590cfbc6bc1fc4f4ebc8b276f2e0bc525f7095adab02c6333f6a14419ea95",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/8/index.html": "320fb51c7474662668caedce71b72edcc30c596497fc76efc6dbafe0d1eead2a",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/9/index.html": "0622fae1df5ae44b107e5483196739bd416493600eeba6173ee35723a5db8615",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/10/index.html": "2ca42ebdc8c841087893592d3b4d6ddf2170759ea56272b3949a8d577a01d551",
         "dist/hello-world/browser/vi/scriptures/bhagavad-gita/11/index.html": "66d084a08f107e725a9f10d856c174b080e3da8253b1d1546dfb2d44d8d3d349",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/12/index.html": "be27b8e490592046fdc98fb4471cf0de00192d7825c62017a8a3e16707f3b438",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/13/index.html": "643d5b2ca07b933ac471075566cee46d3a993ec04ac123c5b04144c17c9776d2",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/14/index.html": "7ea9aaa4fc23a49450014657bcc20768c651bcaa8ad669949de1811402c80499",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/15/index.html": "8aeda02db71fbaf848b9fb1a555cbb6e8579cd07c8899e22878f5f117f392ec9",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/16/index.html": "f4f72a8fdfe8341abbfc94159ca73902fa83b0124848aba9aaa745b8c3368f9e",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/17/index.html": "8adb8bd5b027e15192a16fbd95e763cfbb412ad397d33e6edbcd2e50b80efecf",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/18/index.html": "db3030d6e109f0dbd14b38e9c230fd630d3d85b61a4266b0805b35cf130fb39b",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/12/index.html": "ac3c64e1d46a1e26b95295deda07d7a0680ced6b8e7a5d87d45472ecc275540b",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/13/index.html": "17170d79d97cb3e41963b4d81337cf8f7328e27c785e3a8937259498b2af8b5d",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/14/index.html": "8190d2f18201801b5e3b7ce1ca84425ecf49fa4bfcfa33d157aeff3b69cb6c31",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/15/index.html": "33919a534613159700315a9097cb4933e81625e6e3cb6a91324ab32f38d89842",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/16/index.html": "36dfda3d8d132f08f90b76cad505d61af4a0dc69afe1595e9bbb30e7a412af4b",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/17/index.html": "ef608789697976de50ed540623e81ae2df49791fddff273fe1b608520a5e6a6e",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/18/index.html": "3daa672c5f46333b51c95086bf7359d9d83696b04b00038e8c6c3f7931c67f40",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/index.html": "04823a9bc9a26b9be313a0fb932b748f4dc212bf28a9ce92916bdc0360baafbd",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/1/index.html": "94b682aa7b6aaee412ab417446457fc7ccad783f6c173cede43994b010d1cbde",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/2/index.html": "52f3e35305d83532667ff83283df6eebfeafcb73a560ec7aae7c86533d989708",
@@ -17240,24 +17756,24 @@
         "dist/hello-world/browser/ko/scriptures/bhagavad-gita/17/index.html": "e36e4a57f274849e8ba2f3b312202df92cd34f5c2bbd5bd1153d301b5aaf632e",
         "dist/hello-world/browser/ko/scriptures/bhagavad-gita/18/index.html": "6d3c291ef94925bd833239266455f6f191d4a163a13b515baf35505cc3822193",
         "dist/hello-world/browser/vi/scriptures/bhagavad-gita/index.html": "652570cc820e81fdc78b1eef7aa554c666d64aa46c5083703b051a7dfe553526",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/1/index.html": "efa8440c9eea1b074dbcc6d157046f657afa52ea393cbbfd06df6aa5bdc4fc54",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/2/index.html": "4dcf70519364233a3352bd5b1eea8d6ca7e3ab8ac7d78a9709e593d5af64ebda",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/3/index.html": "fe3667ba9025c9879c241c5ddbb6d5a2088bd0259356c8229ca2297b26727ff0",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/4/index.html": "ae7a14a1ad1b4bfe3172268452cdc93e2a9eb7e427c37ed0796688f9c16358dc",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/5/index.html": "b4cd3d34d26880492a1c18040986709df79fcd8c4b5697406a3fc9fe2dde1fc8",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/6/index.html": "48132cf081f7a9ddd8087c07bc6f25a6b05803f1f162b0d0faef3b6f430fda56",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/7/index.html": "34726ece147a390704628d329ea93398de1290a88eec8283bcaf72450fa20def",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/8/index.html": "78bae5f37a76c57ad5eaead1b224eb86e965ec49d67f60c25304160f4865e58f",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/9/index.html": "5487e9746ca58c40cf38b93245fe6102f59e34c0bcccfc9d69c286b4d7523c0e",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/10/index.html": "07b3556f9349f36680623019293b299c010402596b4daee06ad8d453a707a4ab",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/1/index.html": "49aeef22f506f0e718b6bf2ae875f5335d3df587d27394c6c7e86b3a87c43db0",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/2/index.html": "07eabbdda93d8a4a90515d098959a1bd4c492f275eb4e6617160c1aa72f69bd3",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/3/index.html": "76bcf3e00e162bd8f1a28cca4332975aec1db103c18a6228f17f4791658b8f57",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/4/index.html": "7292a9937606e15a62873e76e2889723a925c9decd108c935804adc1f6a43e37",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/5/index.html": "137ca74c2a81fc58247c89112898aaa47fa83779ff912650d3bf3a8a7c45bef3",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/6/index.html": "d26f690502b6979fa3f6b39080679876901e267a1f0e7c4d6c3ec9a44030d019",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/7/index.html": "6a50e9d155cb311edaaf4359afc236a6a356b26a2bd82e3ab7085d60aac03d42",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/8/index.html": "7a517cc02770d33775df3b0659ba50ea18fca535e71ba7ca74a540307d15fe22",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/9/index.html": "37c30e091f0d9358d7009177d795c7ff1d57663232b0bb318e6271c1cfea60ae",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/10/index.html": "1d577ffed7a525674080ec427466bf4b1c713ef64827c4fa79941dacb29124c0",
         "dist/hello-world/browser/vi/scriptures/bhagavad-gita/11/index.html": "b8a5e9feb2e32b03989bd2b815599b363d46e98d5f6b79ba644249c582dcd522",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/12/index.html": "54afd9850e6600e9229f79d4d2af4cd54ce907a2063bc701e48e5c2793a4a04a",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/13/index.html": "0d2df5f52920fb0a53e1fd20a621ee203e0fb3f95aa83914477734542d3e5c12",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/14/index.html": "0013b66f2f1ca381177c058a75b0d38b7a79d23c121ea1e440792790a2268d06",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/15/index.html": "e6fc71152727c067d9d558bd47f224957a4af10e8453a458a3948f3c469a6449",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/16/index.html": "43d6122c4dd60c1312a29066eb337b9d9a2579b4077860c9105fa0fbd1c77d19",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/17/index.html": "d7576e4b8beaf4e686e2d619aeb6d1195ba1ec2274aadbacb8f19d46a2ced3f2",
-        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/18/index.html": "ecbbe8bbd14a0f4ec9bbaede222f90e2035edbd5b8af734cef51e03c13b54744",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/12/index.html": "fdc8b5523039c0db8eee2537fcc2c3ba3c79337f5840364509ee9941ac354029",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/13/index.html": "d8cbf0fbc37c1b927dd838491e71079e5bd737437fc1057c171394886ace8642",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/14/index.html": "1dbc557721fd6758788efb75e8dc8390101e8e0e895b45c416ccdf79af78e56f",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/15/index.html": "2fbf13ee5448ef36b80673030c61d2907b462dd5fc101defd91bd8a8819c03d5",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/16/index.html": "bdc62829bdc1a039829b86506616ab5d0e46edb38a538ca70a340adb0cd5540e",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/17/index.html": "3c1965cf613fbf3dbe66f7338fd961ba53f2708aeae691e58a347dfb83e2ce88",
+        "dist/hello-world/browser/vi/scriptures/bhagavad-gita/18/index.html": "0f45ebf78af254a214e68b00f250984ffff751c7a8b1023f3a74aaa8c8ef8c10",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/index.html": "28f8d1ac11b009b93af19d0e1e6cdf5bbfff0fe7a269804687f83ecae2127ebf",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/1/index.html": "d8ad71f313ae99d870579e6dc8afcd4a46f520e05f34664a4c27800d63fbea2b",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/2/index.html": "2262044de81e6243b201dbeb8fcf9a2ff4d1a792205710e677af424b6d271e08",
@@ -17378,12 +17894,12 @@
     },
     "offlineRuntimeServices": {
       "result": "passed",
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "configurations": 35,
       "chapterCases": 630,
       "verseIdentifiers": 24535,
       "verseLookups": 630,
-      "searches": 17454,
+      "searches": 18856,
       "hebrewFullBlockSearches": 1402,
       "japaneseFullBlockSearches": 1402,
       "nepaliFullBlockSearches": 1402,
@@ -17396,11 +17912,12 @@
       "italianFullBlockSearches": 1402,
       "kashmiriFullBlockSearches": 1402,
       "koreanFullBlockSearches": 1402,
+      "vietnameseFullBlockSearches": 1402,
       "available": 630,
       "withheld": 0,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual current services over complete offline package in35 normal-mode editions; full701-pair Meaning/Explanation searches in all twelve recent completed editions. Installed browser confirms offline dev mode disabled."
+      "method": "Actual current services over complete offline package in35 normal-mode editions; full701-pair Meaning/Explanation searches in all thirteen recent completed editions. Installed browser confirms offline dev mode disabled."
     },
     "offlineEvidenceBeforeRestoration": {
       "result": "not run",
@@ -17408,15 +17925,15 @@
     },
     "installedOfflineBrowser": {
       "passed": true,
-      "sourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+      "sourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
       "browser": "Chrome/159.0.8154.6",
-      "installedExtensionId": "ecolcblkjmedjpbchgpgabkoneeoidmk",
+      "installedExtensionId": "gdfldlpkkllghibhhjlbolgaeembghhb",
       "networkDisabledBeforeReaderExecution": true,
       "actualToolbarAction": true,
       "normalNewTabPreserved": true,
       "installationOpenedNoReader": true,
       "editions": 35,
-      "koreanBatchChapters": [
+      "vietnameseBatchChapters": [
         1,
         2,
         3,
@@ -17436,9 +17953,9 @@
         17,
         18
       ],
-      "koreanBatchCompletePairsRendered": 701,
-      "koreanFullEditionCompletePairsRendered": 701,
-      "allKoreanVerseAnchorsVerified": true,
+      "vietnameseBatchCompletePairsRendered": 701,
+      "vietnameseFullEditionCompletePairsRendered": 701,
+      "allVietnameseVerseAnchorsVerified": true,
       "targetedAmendedLanguages": [
         "id",
         "th",
@@ -17457,18 +17974,21 @@
       "failedResources": 0,
       "pageErrors": 0,
       "functionalDriverExitCode": 0,
-      "nativeChromeProcessExitCode": 2,
-      "nativeShutdownClean": false,
-      "nativeShutdownNote": "Teardown watchdog expired after all functional assertions, screenshot and passed result completed. macOS CVDisplayLink failures were logged. Native browser shutdown is not claimed clean."
+      "nativeChromeProcessExitCode": 0,
+      "nativeShutdownClean": true,
+      "nativeShutdownNote": "Functional driver and native Chrome process both exited0 after all passed assertions and screenshot.",
+      "screenshotVisuallyReviewed": true,
+      "screenshotFile": "offline-vi-18-76-vi-whole-edition.png",
+      "screenshotSha256": "474396e17f591b70f8797b90d5b33a27f0ca674934ef96c94bf86f7d9d3c3535"
     }
   },
   "completion": {
-    "reviewedManuscripts": 558,
-    "remainingManuscripts": 54,
-    "reviewedVersePairs": 21731,
-    "remainingVersePairs": 2103
+    "reviewedManuscripts": 576,
+    "remainingManuscripts": 36,
+    "reviewedVersePairs": 22432,
+    "remainingVersePairs": 1402
   },
-  "validationStatus": "Current checkpoint: all 18 Korean Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `27bf372805`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 34,908 website searches, 17,454 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Korean chapters. Installed Chrome with networking disabled renders all 701 Korean verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Native Chrome reported a teardown-watchdog exit after successful functional checks; its host shutdown is not claimed clean. Review totals are 558 manuscripts and 21,731 pairs, leaving 54 manuscripts and 2,103 pairs in Vietnamese, Malay and Swahili. Thirty-one of 34 editions are fully verified; the full goal remains active. All eleven earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Vietnamese Chapters 1–18 now have complete prose comparisons covering all701 full verse pairs, metadata, introductions and Sources. All292 exact correction operations (355 occurrences) have been applied. Corrected source must be committed before full current-source website/offline verification; these18 chapters remain uncounted. The next unstarted edition is Malay, beginning with Chapter1.",
+  "validationStatus": "Current checkpoint: all 18 Vietnamese Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `60a99a489b`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 37,712 website searches, 18,856 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Vietnamese chapters. Installed Chrome with networking disabled renders all 701 Vietnamese verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Review totals are 576 manuscripts and 22,432 pairs, leaving 36 manuscripts and 1,402 pairs in Malay and Swahili. Thirty-two of 34 editions are fully verified; the full goal remains active. Next: save and apply the completed Malay correction queues, commit corrected source, then verify. All twelve earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -17504,10 +18024,10 @@
         "tr",
         "it",
         "ks",
-        "ko"
+        "ko",
+        "vi"
       ],
       "remainingLanguages": [
-        "vi",
         "ms",
         "sw"
       ],
@@ -17517,7 +18037,8 @@
       "nepaliEvidence": "Both11.37 Meaning and Explanation corrected in the full55-pair Nepali11 comparison; corrected source committed at 855880c50f53607600b806428127878c2642dc04 and current website/generated/search/social/local HTTP verification passed.",
       "amendmentEvidence": "Six targeted corrections inherit full prior chapter comparisons, preserve historical edition capstones, and pass renewed full current-source verification at 0eb9d8d623eb2e17feb98b2578ba1d27d4ff435a. Italian11 corrected within its complete55-pair comparison.",
       "kashmiriWholeChapterEvidence": "Kashmiri11.37 corrected within its complete55-pair chapter comparison; all18 Kashmiri chapters701pairs committed and verified at 4ea1af06dbd69821f803903f5b8256fa03b3a491. Historical six targeted amendments remain unchanged.",
-      "koreanWholeChapterEvidence": "Korean11.37 corrected within its complete55-pair chapter comparison; all18 Korean chapters701pairs committed and verified at 27bf372805d5a5c77a10e6d629cba327962c9a32. Historical six targeted amendments remain unchanged."
+      "koreanWholeChapterEvidence": "Korean11.37 corrected within its complete55-pair chapter comparison; all18 Korean chapters701pairs committed and verified at 27bf372805d5a5c77a10e6d629cba327962c9a32. Historical six targeted amendments remain unchanged.",
+      "vietnameseWholeChapterEvidence": "Vietnamese11.37 corrected within its complete55-pair chapter comparison; all18 Vietnamese chapters701pairs committed and verified at 60a99a489b8a034b1e62c1d4883fc8b48b678b18. Historical six targeted amendments remain unchanged."
     }
   ],
   "scopeExpansion": {
@@ -20355,10 +20876,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-01.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "207eec6172337e2bb8398df5c0cb1d37ccba50d516bc5b146f6cb9c33f4f9402"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "207eec6172337e2bb8398df5c0cb1d37ccba50d516bc5b146f6cb9c33f4f9402",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20369,10 +20892,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-02.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "a45f8a7294a482f6bb010386d07dbd6c42d0ee1b519e775406e37a79ae940feb"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "a45f8a7294a482f6bb010386d07dbd6c42d0ee1b519e775406e37a79ae940feb",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20383,10 +20908,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-03.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "46edb579e0c0e6bdd1601aa4954b0a51d8d0ad698b6ca01ec796c4c9057e154c"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "46edb579e0c0e6bdd1601aa4954b0a51d8d0ad698b6ca01ec796c4c9057e154c",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20397,10 +20924,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-04.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "23e352deb99e5783dccdaf20062bfa914489b4d74a4167be730e96779d9565ff"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "23e352deb99e5783dccdaf20062bfa914489b4d74a4167be730e96779d9565ff",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20411,10 +20940,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-05.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "210812198c9293b1c50dc6790b643cec67e27b2281ea1eb78a9e28ffe4509e2b"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "210812198c9293b1c50dc6790b643cec67e27b2281ea1eb78a9e28ffe4509e2b",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20425,10 +20956,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-06.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "0c16b7eb3341dc9fba3288f55c42781b0b06688dbbdeb62cdab9c7f0c9994a08"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "0c16b7eb3341dc9fba3288f55c42781b0b06688dbbdeb62cdab9c7f0c9994a08",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20439,10 +20972,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-07.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "9a2f8f1e0f442205d94e5143e2e1c4b8bd8087ca2527fcee325449d7d978f539"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "9a2f8f1e0f442205d94e5143e2e1c4b8bd8087ca2527fcee325449d7d978f539",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20453,10 +20988,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-08.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "eb05a2ddef49d66c4f81fd2c3f1659bb121d07db58775fe4000ba495c2c5d7d8"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "eb05a2ddef49d66c4f81fd2c3f1659bb121d07db58775fe4000ba495c2c5d7d8",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20467,10 +21004,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-09.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "5026fae5e8229ae3aee69057c23e7b8ec2e3e151678ac69bba1f8d195768f2d8"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "5026fae5e8229ae3aee69057c23e7b8ec2e3e151678ac69bba1f8d195768f2d8",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20481,10 +21020,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-10.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "04607db3f4a3830cb059ec20a99b43713716cc16cc55395dbb47b8f178ac5752"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "04607db3f4a3830cb059ec20a99b43713716cc16cc55395dbb47b8f178ac5752",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20495,10 +21036,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-11.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "193767f23361c300d10d5a0077bbfd86ac6e94ee55b42a8b6505925d248dae06"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "193767f23361c300d10d5a0077bbfd86ac6e94ee55b42a8b6505925d248dae06",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20509,10 +21052,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-12.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "21945bc3b684e7a01a55196d52fb222f1bd23e92cf8269c6485c04f1c5f4f7b1"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "21945bc3b684e7a01a55196d52fb222f1bd23e92cf8269c6485c04f1c5f4f7b1",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20523,10 +21068,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-13.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "5aa992f945e18209ea33544996e9b8b6597183616194d4ef4428e2b5dbc208d5"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "5aa992f945e18209ea33544996e9b8b6597183616194d4ef4428e2b5dbc208d5",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20537,10 +21084,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-14.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "6133a34bcd1c24e0f2c266c18e3efe1ec51eee4a2f515622433199f1300d2a04"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "6133a34bcd1c24e0f2c266c18e3efe1ec51eee4a2f515622433199f1300d2a04",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20551,10 +21100,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-15.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "a40e68c730fce2762c8382435f01e4eba9767a7e095a70a1dad1e2fb5ec8f2a5"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "a40e68c730fce2762c8382435f01e4eba9767a7e095a70a1dad1e2fb5ec8f2a5",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20565,10 +21116,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-16.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "131014fa531da59c9914755e07c3ac239d2dabd2d5ad233561041e6d78ca0c2a"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "131014fa531da59c9914755e07c3ac239d2dabd2d5ad233561041e6d78ca0c2a",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20579,10 +21132,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-17.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "d59c7040ce72f5ac5760f7bc57d0f1f6c3bae176283894f64a5e7881e2586763"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "d59c7040ce72f5ac5760f7bc57d0f1f6c3bae176283894f64a5e7881e2586763",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     },
     {
       "language": "vi",
@@ -20593,10 +21148,12 @@
       "queueFile": "docs/gita-fidelity-queues/vi-18.json",
       "queueFileAvailable": true,
       "correctionsApplied": true,
-      "countedAsReviewed": false,
-      "verificationPassed": false,
-      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-      "translationSha256AfterCorrections": "134039eeec5cf9138d730b4256733f1d0be2431e2efa0830f9b1bdfa4761dc53"
+      "countedAsReviewed": true,
+      "verificationPassed": true,
+      "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+      "translationSha256AfterCorrections": "134039eeec5cf9138d730b4256733f1d0be2431e2efa0830f9b1bdfa4761dc53",
+      "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+      "commentarySourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18"
     }
   ],
   "hebrewEdition": {
@@ -21302,7 +21859,7 @@
     }
   ],
   "lastCompletedFidelityBatch": {
-    "language": "ko",
+    "language": "vi",
     "chapters": [
       1,
       2,
@@ -21329,15 +21886,15 @@
     "correctionsApplied": true,
     "countedAsReviewed": true,
     "verificationPassed": true,
-    "sourceCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a",
+    "sourceCommitBaseline": "af25b0c41c374d1aa78f3e2bef344f03daa4e291",
     "expectedPostVerificationCounts": {
-      "reviewedManuscripts": 558,
-      "remainingManuscripts": 54,
-      "reviewedVersePairs": 21731,
-      "remainingVersePairs": 2103
+      "reviewedManuscripts": 576,
+      "remainingManuscripts": 36,
+      "reviewedVersePairs": 22432,
+      "remainingVersePairs": 1402
     },
-    "nextAction": "Continue the full fidelity goal with Vietnamese, Malay and Swahili.",
-    "verifiedSourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+    "nextAction": "Continue the full fidelity goal with Malay and Swahili.",
+    "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
     "newlyCompletedManuscripts": 18
   },
   "italianEdition": {
@@ -21603,10 +22160,29 @@
       18
     ],
     "comparedVersePairs": 701,
-    "verifiedChapters": [],
+    "verifiedChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
     "uncorrectedUnverifiedChapters": [],
-    "pendingVersePairs": 701,
-    "countedAsAdditionalReviewedManuscripts": 0,
+    "pendingVersePairs": 0,
+    "countedAsAdditionalReviewedManuscripts": 18,
     "queueFiles": [
       "docs/gita-fidelity-queues/vi-01.json",
       "docs/gita-fidelity-queues/vi-02.json",
@@ -21627,34 +22203,16 @@
       "docs/gita-fidelity-queues/vi-17.json",
       "docs/gita-fidelity-queues/vi-18.json"
     ],
-    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the558-manuscript verified checkpoint until all gates pass.",
+    "nextAction": "Save the completed Malay comparison queues, apply corrections, commit source first, then verify.",
     "correctionsApplied": true,
-    "correctedUnverifiedChapters": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-    ],
     "sourceCorrectionOperations": 292,
-    "sourceCorrectionOccurrences": 355
+    "sourceCorrectionOccurrences": 355,
+    "wholeEditionVerified": true
   },
-  "pendingVerification": {
-    "language": "vi",
-    "chapters": [
+  "vietnameseEdition": {
+    "scope": "All18 Vietnamese Bhagavad Gita commentary chapters.",
+    "proseComparisonComplete": true,
+    "reviewedChapters": [
       1,
       2,
       3,
@@ -21674,19 +22232,14 @@
       17,
       18
     ],
-    "versePairs": 701,
-    "completeProseCompared": true,
-    "wholeEditionProseCompared": true,
-    "correctionsApplied": true,
-    "countedAsReviewed": false,
-    "verificationPassed": false,
-    "sourceCommitBaseline": "af25b0c41c374d1aa78f3e2bef344f03daa4e291",
-    "expectedPostVerificationCounts": {
-      "reviewedManuscripts": 576,
-      "remainingManuscripts": 36,
-      "reviewedVersePairs": 22432,
-      "remainingVersePairs": 1402
-    },
-    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the558-manuscript verified checkpoint until all gates pass."
+    "reviewedVersePairs": 701,
+    "wholeEditionComplete": true,
+    "countsAsNewLanguageRelease": false,
+    "verificationStatus": "All18 complete Vietnamese chapters/701Meaning–Explanation pairs fully compared and corrected. Current committed-source website and automatic offline builds, all701-pair full-block searches in website normal/dev and offline modes, installed Chrome with networking disabled, all665 Gita social previews and all18 Vietnamese local HTTP payloads passed. No English Gita commentary fallback. Native Chrome shutdown status is recorded separately in installedOfflineBrowser.",
+    "verifiedSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+    "fullMeaningAndExplanationSearches": 2804,
+    "fullMeaningAndExplanationOfflineSearches": 1402,
+    "normalAndDevModesVerified": true,
+    "offlineVerified": true
   }
 }

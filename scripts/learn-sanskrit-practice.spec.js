@@ -25,8 +25,9 @@ describe('Sanskrit Studio practice content', () => {
   });
   it('separates guided teaching, open tasks, mastery, and final sources without losing reference content', () => {
     for(const id of ids){
-      const source=matter.read(path.join(repo,`content/drafts/articles/learn-sanskrit-${id}.md`));
-      const lesson=compileLesson(source,id,true);
+      const source=matter.read(path.join(repo,`content/articles/learn-sanskrit-${id}.md`));
+      const lesson=compileLesson(source,id);
+      expect(lesson.draft).toBeFalsy();
       expect(lesson.exploreHtml.includes('<h2>Practice</h2>')).toBeFalsy();
       expect(lesson.practiceHtml.length>100).toBeTruthy();
       expect(lesson.masteryHtml.length>100).toBeTruthy();

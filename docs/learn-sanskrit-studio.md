@@ -1,8 +1,8 @@
-# Sanskrit Studio — English preview
+# Sanskrit Studio — English course
 
-The current UI goal is an engaging, interactive English course preview. The user explicitly authorized changes to the course and deferred translations. This is separate from approval and publication of the English lesson manuscripts.
+The user authorized enabling the English course in normal navigation on 22 December 2026. All 80 English manuscripts are published without changes to their text. Translations remain deferred.
 
-Preview: http://127.0.0.1:4225/learn-sanskrit?dev=true&lang=en
+Course: `/learn-sanskrit?lang=en` (no dev flag required).
 
 ## Reader experience
 
@@ -22,7 +22,7 @@ Preview: http://127.0.0.1:4225/learn-sanskrit?dev=true&lang=en
 
 `content/data/learn-sanskrit-ui.json` holds the course-specific English interface dictionary. `content/data/learn-sanskrit-practice.json` holds 80 recall cards and 160 checks. These are emitted inside the dedicated course asset; private exercises are not imported into JavaScript or copied into an independent public practice asset.
 
-English manuscripts remain in `content/drafts/articles/`. Public and localized course assets remain `null` until their existing release conditions pass. Normal mode, non-English review mode, and the offline reader cannot access English drafts. A future localized release additionally requires all interface strings and a complete translated practice bank whose `sourceHash` matches SHA-256 of the serialized English bank. No translations were authored for this UI goal.
+English manuscripts are in `content/articles/`. The complete approved English course is emitted for normal website navigation and the offline reader. Localized course assets remain `null` until every translation passes its completeness gate. Future unapproved revisions remain isolated in English dev mode. A future localized release additionally requires all interface strings and a complete translated practice bank whose `sourceHash` matches SHA-256 of the serialized English bank. No translations were authored for this UI goal.
 
 ## Verification — 22 December 2026
 
@@ -34,4 +34,14 @@ English manuscripts remain in `content/drafts/articles/`. Public and localized c
 - The full `npm run build` passes, including share-page generation and automatic offline packaging. The reader directory and ZIP contain 35 editions, 176 scripture works, 687 chapters, and 667 referenced images. Draft course content is excluded.
 - Installed Chrome verification uses the actual toolbar action in an isolated profile. With networking disabled, article reading and decoded images pass in all 35 editions with zero HTTP(S) requests, failed resources, or page errors. English drafts remain inaccessible even with the dev query. ZIP compressed-data integrity passes.
 
-The earlier Dhanurveda draft-validation blocker is no longer present in the workspace. That manuscript was not edited for this UI task. The current full root build, final production compile, and automatic offline package all pass.
+The preview milestone’s full build and offline checks above predate English publication.
+
+## English publication verification
+
+- The user explicitly enabled English publication. All 80 manuscripts were moved byte-for-byte into `content/articles/`, preserving the hashes used for saved study progress. No lesson prose or translations changed.
+- Normal English navigation from Bhagavad Gītā chapter 8 exposes the course without a dev flag. All 80 normal-mode lesson routes and both shared book placements pass browser checks; practice, notes, answers, and mobile layouts also pass. Localized courses remain gated.
+- All 343 tests pass in both the working tree and an isolated checkout of the committed sources plus this publication change. Translation checks pass with Sanskrit translations explicitly deferred.
+- The isolated checkout passes the complete `npm run build`, including production compilation, share-page generation, and automatic offline packaging. Its website and offline reader/ZIP were copied to the normal build output paths.
+- The ordinary working-tree build stops on the unrelated, untracked `content/drafts/articles/nirukta-chapter-09.md`: its `textSourceHash` is truncated and does not match the canonical chapter. That draft was preserved. It is absent from the isolated commit checkout and is not part of this publication commit.
+
+- The installed extension opens through its actual toolbar action and exposes the English course from the Gītā reader. All 80 lessons, decoded book images, representative choice/typed practice, saved notes and study progress, and mobile navigation pass with networking disabled. There are zero HTTP(S) requests, failed resources, or page errors. ZIP compressed-data integrity also passes.

@@ -1,0 +1,59 @@
+{
+  "language": "ks",
+  "chapter": 1,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+  "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-01.md",
+  "translationSha256BeforeCorrections": "857ec39910b32d51dba68c05d88bf865faf0fce733e194d97550139091916370",
+  "reviewedAtSourceCommit": "1cc9cb4db1a84ea526dc6d5e1c3a93f2e431f146",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, identifiers, whole introduction, all47 complete Meaning/Explanation pairs in ranges1–10,11–20,21–30,31–40,41–47 and all3 complete Sources against unchanged approved English. Clarify original-English provenance in excerpt/Explanation method/Source2; Meaning method already explicitly follows English. Restore white horses DRAWING the chariot rather than a slipping/ascending verb1.14 in both blocks, and explicitly SEATED in its Meaning. No other substantive departures found. Only exact corrections queued; manuscript unchanged, uncounted until applied/source committed/current website and offline verification. All numbers, citations, source URLs, identifiers and hashes intact.",
+    "1.1–10 retain MYSONS versus PANDUSSONS despite sharedKURUfamily, KurukshetraDHARMAFIELD/eagerFIGHT and kingDhritarashtra→Sanjaya, Duryodhana→TEACHERDRONA respondingopposingformation, YOURINTELLIGENTpupil DRUPADASON DHRISHTADYUMNA arrangedOTHERside. All namedwarriors/epithets correctly retained including YuyudhanaVirataDrupada/BhimaArjuna comparison, DhrishtaketuChekitanaKashiPurujitKuntibhojaShaibya, YudhamanyuUttamaujasSubhadraSONAbhimanyuDraupadiSONS ALLgreatCHARIOTwarriors, twicebornDRONA BRAHMINreligiousINITIATION, ownsideDronaBhishmaKarnaKripaBATTLEvictoryAshvatthamaVikarnaSomadattason, manyheroesDIEREADYFORMYSAKE weaponsSKILL.1.10 Meaning OURBhishmaprotectedINSUFFICIENT versus THEIRBhimaprotectedSUFFICIENT; Explanation TWOdistinct readings insufficiencyANXIETY (Shridhara) versus UNLIMITEDBOAST (Baladevaimmeasurable), firstreadingchosenMeaning, SAME SANSKRIT and nextPROTECTBHISHMA fitsEITHER, no conflation.",
+    "1.11–20 ALLassignedAPPROACHpositions sharedPROTECTBHISHMA, valiantKURUELDERGRANDSIRE lionROARCONCH delightsDURYODHANA, thencollective conchesKETTLEDRUMSsmallDRUMSHORNSuproar, KrishnaMadhavaandPanduSONARJUNA divineCONCHES whitehorsedrawnGREATchariot, allconchOWNERS exact PanchajanyaHrishikesha/DevadattaDhananjaya/PaundraBhimaVrikodara; AnantavijayaYudhisthiraKUNTISONKING/SughoshaNakula/ManipushpakaSahadeva ALL5BROTHERS, KashiShikhandiDhrishtadyumnaVirataSatyakiUNDEFEATED plusDrupadaDraupadiSONSSubhadraSONALLindividualCONCH. LORDOFEARTH SanjayaaddressesDHRITARASHTRA notArjuna→Krishna, skyEARTHsound fearTORNHEARTScourageofDHRITARASHTRApeople, MONKEYEMBLEMbowRAISED clashBEGINNING whileARJUNA stillpreparedFIGHT retained.",
+    "1.21–30 speakerboundaries KING=Dhritarashtra Sanjaya narration versus ACHYUTAHRISHIKESHAKrishna Arjuna request CHARIOTBETWEENARMIES, SEEwhoMUSTFIGHT/desirePLEASEILLMINDEDDURYODHANA explicitlyARJUNAenemyassessment notsite judgement, GudakeshaArjuna requestcarriedout/descendantBHARATAking, BhishmaDRONAotherRULERSstop/KURUSsharedLINEAGE, everykin category fathersGRANDFATHERSteachersMATERNALunclesbrothersSONSgrandsonsFRIENDS/fathersinlawWELLWISHERS BOTHARMIES preserved, FATHERSincludesGENERATION andPANDUALREADYDEAD explicit, recognition→COMPASSIONandSORROW, ownPEOPLEEAGERFIGHT andsentence28→29, all FOURbodilysymptoms LIMBSWEAKmouthDRYbodyTREMBLEhairSTAND followed GANDIVASLIPS/SKINBURNS/CANNOTSTEADY/MINDREELS exact.",
+    "1.31–39 ADVERSESIGNS/NOgoodKILLRELATIVES, rejectsVICTORYKINGSHIPenjoymentsEVENLIFE BECAUSE thoseFORWHOMdesired standRISKINGLIVESPOSSESSIONS, allrelativesincludingELDERSDESCENDANTSMARRIAGERELATIONS, refusalEVENIFTHEYKILLHIM notTHREEWORLDSsovereigntyMUCHLESSEARTH, DHRITARASHTRASONSAGGRESSORS ANDtheirKILLINGSIN bothaffirmed36–37, OPPONENTGREEDblindtofamilyDESTRUCTIONandBETRAYFRIENDS contrastedOWN awareness soTURNFROMSIN39, not negated or reconciled into modern defenceofwar.40–47 retain allauthor-attributed historicalclaims: longstandingKULADHARMAinheritedDUTIESRITESTRADITIONS destroyed→ADHARMAwholefamily→WOMENCORRUPTED→VARNAMIXTURE linkedDISTINCTLINEAGES, HELLforDESTROYERSANDFAMILY/ANCESTORSFALL riceBALLSANDWATERofferingsCEASE affectsDEADANDLIVING, JATIDHARMA socialGROUPversusKULADHARMAfamily distinctions/socialRITUALorderuprooted, HEARDTRADITION and explicit ANIYATAM=INDEFINITE noteternalstayHELL44, OWNWEGREEDincludingARJUNAgreatSIN45, prefersARMEDSONSkillHIMUNARMEDUNRESISTING overFIGHT46, finalSanjayanarration ArjunaSITS/BOWANDARROWSLETfall sorrow/refusalACTION/KrishnareplyChapter2 retained unsoftened.",
+    "All3 Sources preserve gita/gita classicalSanskrit revisionc6fce39595445768876ddbb8d1268a9c935e1d2b, Unlicense/localtranscriptionANDUnicodeorderingcorrections, RomanDIRECTfromDISPLAYEDDevanagari nototheredition; NOmodernUPSTREAMtranslation/wordmeaning/commentary imported. Telang1882SBEVIII ChapterI PUBLICDOMAIN narrative/vocabulary comparison, originalEnglishprosetranslatedKashmiri notTelangphrase reproduction. ShridharaBaladeva1.10 grammarINSUFFICIENTversusUNLIMITED and modernprojectanalysisONLYTHATcomparison scope intact. All4URLs and citationmarkers unchanged.",
+    "Lexical cross-check only, not a translation service: William Jackson Elmslie, A Vocabulary of the Kashmiri Language, English Pull=lamun and Kashmiri khasun=ascend, supports native لَمُن for the chariot being drawn1.14. https://kashmirasitis.com/wp-content/uploads/2020/08/Kashmiri-Dictionary-by-W.J.Elmslie-1.pdf#page=61 ; #page=153. The full prose comparison and authored correction remain Codex work; no external verse translation imported."
+  ],
+  "corrections": [
+    {
+      "before": "گیتا کِس گۄڈنِکِس بابَس منٛز ہر شلوکٕچ نوٚو لؠکھنہٕ آمٕژ معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "گیتا کِس گۄڈنِکِس بابَس منٛز ہر شلوکٕکِس اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہؠرِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ نوٚو لؠکھنہٕ آمٕژ؛ یِم چھِ نہٕ تیلنگ سٕنٛدؠن لفظن ہٕنٛز نقل۔",
+      "after": "ہؠرِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ نوٚو لؠکھنہٕ آمٕتِس انٛگریٖزی متنُک کٲشُر ترجمہٕ؛ یِم چھِ نہٕ تیلنگ سٕنٛدؠن لفظن ہٕنٛز نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "سُفؠد گھوٚڑن سۭتۍ کھسنہٕ یوان",
+      "after": "سُفؠد گھوٚڑن سۭتۍ لَمنہٕ یوان",
+      "occurrences": 2
+    },
+    {
+      "before": "بٔڈِس رتھَس منٛز آسن،",
+      "after": "بٔڈِس رتھَس منٛز بؠہِتھ آسن،",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter1."
+}

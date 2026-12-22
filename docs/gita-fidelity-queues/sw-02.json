@@ -1,0 +1,322 @@
+{
+  "language": "sw",
+  "chapter": 2,
+  "versePairs": 72,
+  "comparedVersePairs": 72,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "2.1",
+    "2.2",
+    "2.3",
+    "2.4",
+    "2.5",
+    "2.6",
+    "2.7",
+    "2.8",
+    "2.9",
+    "2.10",
+    "2.11",
+    "2.12",
+    "2.13",
+    "2.14",
+    "2.15",
+    "2.16",
+    "2.17",
+    "2.18",
+    "2.19",
+    "2.20",
+    "2.21",
+    "2.22",
+    "2.23",
+    "2.24",
+    "2.25",
+    "2.26",
+    "2.27",
+    "2.28",
+    "2.29",
+    "2.30",
+    "2.31",
+    "2.32",
+    "2.33",
+    "2.34",
+    "2.35",
+    "2.36",
+    "2.37",
+    "2.38",
+    "2.39",
+    "2.40",
+    "2.41",
+    "2.42",
+    "2.43",
+    "2.44",
+    "2.45",
+    "2.46",
+    "2.47",
+    "2.48",
+    "2.49",
+    "2.50",
+    "2.51",
+    "2.52",
+    "2.53",
+    "2.54",
+    "2.55",
+    "2.56",
+    "2.57",
+    "2.58",
+    "2.59",
+    "2.60",
+    "2.61",
+    "2.62",
+    "2.63",
+    "2.64",
+    "2.65",
+    "2.66",
+    "2.67",
+    "2.68",
+    "2.69",
+    "2.70",
+    "2.71",
+    "2.72"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-02.md",
+  "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+  "translationSha256BeforeCorrections": "e15f111f50df0cf1a9834acfd30c424b41983673fded198197f580dab49cf208",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 2: kuielewa nafsi na kujifunza kutenda'\nexcerpt: 'Tafsiri asilia ya maana na maelezo ya kina katika muktadha wake kwa aya zote 72 za sura ya pili ya Gita.'\nscriptureChapterFor: bhagavad-gita\nchapter: 2\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: f65370cd8b082e81b653778d9ba4bc558ff45dacec2de9dfb8a941a2216ac4fe\nsourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 2: kuielewa nafsi na kujifunza kutenda'\nexcerpt: 'Tafsiri ya Kiswahili ya maana na maelezo ya kina ya Kiingereza yaliyoandikwa upya katika muktadha wake kwa aya zote 72 za sura ya pili ya Gita.'\nscriptureChapterFor: bhagavad-gita\nchapter: 2\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: f65370cd8b082e81b653778d9ba4bc558ff45dacec2de9dfb8a941a2216ac4fe\nsourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89\n---",
+      "reason": "Identify originally authored English prose and its Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "after": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "reason": "Attribute the English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.5 Maana",
+      "before": "Ingekuwa bora kuishi hapa kwa kuombaomba kuliko kuwaua walimu hawa wakuu. Kama ningewaua walimu hawa, hata kama wanatafuta faida ya kidunia, raha ambazo ningezifurahia zingekuwa zimetiwa doa na damu yao.",
+      "after": "Ingekuwa bora kuishi hapa kwa kuombaomba kuliko kuwaua walimu hawa wakuu. Kama ningewaua walimu hawa, ingawa wanatafuta faida ya kidunia, raha ambazo ningezifurahia zingekuwa zimetiwa doa na damu yao.",
+      "reason": "2.5 Meaning says even though they seek material gain; keep the Explanation’s distinct hypothetical even if unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.16 Maana",
+      "before": "Kisicho halisi hakina uwepo unaodumu; kilicho halisi hakikomi kamwe kuwepo. Wale wanaoona ukweli wameutambua mpaka kati yake.",
+      "after": "Kisicho halisi hakina uwepo unaodumu; kilicho halisi hakikomi kamwe kuwepo. Wale wanaoona ukweli wameutambua mpaka kati ya hivyo viwili.",
+      "reason": "2.16 the boundary is between the real and unreal, not a singular referent.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.24 Maelezo",
+      "before": "Krishna anarudia kinga ya nafsi dhidi ya kukatwa, kuchomwa, kuloweshwa na kukaushwa, kisha anaiita ya milele, iliyoenea kila mahali, imara, isiyotikisika na ya kudumu daima. Maelezo haya yanatofautisha nafsi na miili inayobadilika na kuangamia. Kudumu kwake ndiko msingi wa agizo lake kwamba Arjuna asiiombolezee.",
+      "after": "Krishna anarudia kinga ya nafsi dhidi ya kukatwa, kuchomwa, kuloweshwa na kukaushwa, kisha anaiita ya milele, iliyoenea kila mahali, imara, isiyosogea na ya kudumu daima. Maelezo haya yanatofautisha nafsi na miili inayobadilika na kuangamia. Kudumu kwake ndiko msingi wa agizo lake kwamba Arjuna asiiombolezee.",
+      "reason": "2.24 Explanation distinguishes stable from unmoving rather than restating steadiness twice.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.28 Maana",
+      "before": "Viumbe havionekani mwanzoni mwao, vinaonekana katikati yao, na havionekani tena mwishoni mwao, mzao wa Bharata. Kuna sababu gani ya kuomboleza katika hili?",
+      "after": "Viumbe huwa katika hali isiyodhihirika mwanzoni mwao, hudhihirika katikati ya kuwepo kwao, na hurudi katika hali isiyodhihirika mwishoni mwao, mzao wa Bharata. Kuna sababu gani ya kuomboleza katika hili?",
+      "reason": "2.28 unmanifest/manifest is not restricted to optical invisibility/visibility.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.28 Maelezo",
+      "before": "Viumbe havionekani kabla ya kutokea kwao, vinaonekana katika kipindi cha katikati, na havionekani tena kipindi hicho kinapoisha. Krishna anauliza kuna sababu gani ya maombolezo katika mfuatano huu. Uwepo wa kimwili unaoonekana unawasilishwa kama hatua ya katikati kati ya hali mbili zisizoonekana.",
+      "after": "Viumbe huwa katika hali isiyodhihirika kabla ya kutokea kwao, hudhihirika katika kipindi cha katikati, na huwa tena katika hali isiyodhihirika kipindi hicho kinapoisha. Krishna anauliza kuna sababu gani ya maombolezo katika mfuatano huu. Uwepo wa kimwili unaoonekana unawasilishwa kama hatua ya katikati kati ya hali mbili zisizodhihirika.",
+      "reason": "2.28 retain unmanifest/manifest in the Explanation while preserving the sequence. 2.28 the final comparison likewise names unmanifest conditions, not only unseen ones.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.29 Maana",
+      "before": "Mtu mmoja anaiona nafsi kama ajabu; mwingine anaisema kama ajabu; mwingine anaisikia kama ajabu. Mtu anaweza kuisikia na bado asiijue kweli.",
+      "after": "Mtu mmoja anaiona nafsi kama ajabu; mwingine anaisema kama ajabu; mwingine anasikia habari zake kama ajabu. Mtu anaweza kusikia habari zake na bado asiijue kweli.",
+      "reason": "2.29 hearing ABOUT the self does not assert hearing the self as an audible object.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.29 Maelezo",
+      "before": "Nafsi inaonekana, inaelezwa na inasikika kama ajabu. Hata hivyo kuisikia hakuletei lazima uelewa. Krishna anatofautisha sifa ya kipekee ya nafsi na njia mbalimbali ambazo watu hukutana na mafundisho yake. Aya inayofuata inahitimisha hoja kwa kutangaza tena kuwa nafsi iliyo mwilini haiwezi kuuawa.",
+      "after": "Nafsi inaonekana na kuelezwa kama ajabu, na habari zake husikiwa kama ajabu. Hata hivyo kusikia habari zake hakuleti lazima uelewa. Krishna anatofautisha sifa ya kipekee ya nafsi na njia mbalimbali ambazo watu hukutana na mafundisho yake. Aya inayofuata inahitimisha hoja kwa kutangaza tena kuwa nafsi iliyo mwilini haiwezi kuharibiwa.",
+      "reason": "2.29 preserve hearing about the self in both Explanation sentences. 2.29 Explanation says indestructible, broader than merely incapable of being killed. The next verse’s explicit killing terminology remains unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.43 Maana",
+      "before": "Wakiwa wamejaa tamaa na wamelenga mbingu, wanazungumza juu ya ibada nyingi maalum zinazoleta kuzaliwa upya kama tunda la tendo na kuelekeza kwenye anasa na mamlaka.",
+      "after": "Wakiwa wamejaa tamaa na wamelenga mbingu, wanazungumza juu ya ibada nyingi maalum zinazoleta kuzaliwa upya kama tunda la tendo na kuelekeza kwenye starehe na mamlaka.",
+      "reason": "2.43/44 enjoyment is not restricted to luxury or excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.43 Maelezo",
+      "before": "Wazungumzaji walioelezwa katika 2.42 wamejaa tamaa na wanaona mbingu kama lengo lao. Wanaagiza ibada nyingi maalum kwa ajili ya anasa na mamlaka, lakini matunda ya matendo hayo yanaongoza kwenye kuzaliwa kwingine. Krishna anaunganisha ahadi zao za kiibada na tamaa, tendo na kurudi mwilini upya.",
+      "after": "Wazungumzaji walioelezwa katika 2.42 wamejaa tamaa na wanaona mbingu kama lengo lao. Wanaagiza ibada nyingi maalum kwa ajili ya starehe na mamlaka, lakini matunda ya matendo hayo yanaongoza kwenye kuzaliwa kwingine. Krishna anaunganisha ahadi zao za kiibada na tamaa, tendo na kurudi mwilini upya.",
+      "reason": "2.43/44 enjoyment is not restricted to luxury or excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.44 Maana",
+      "before": "Kwa wale walioshikamana na anasa na mamlaka, ambao akili zao zimechukuliwa na maneno kama hayo, ufahamu thabiti hauimariki katika mkusanyiko wa akili.",
+      "after": "Kwa wale walioshikamana na starehe na mamlaka, ambao akili zao zimechukuliwa na maneno kama hayo, ufahamu thabiti hauimariki katika mkusanyiko wa akili.",
+      "reason": "2.43/44 enjoyment is not restricted to luxury or excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.44 Maelezo",
+      "before": "Kushikamana na anasa na mamlaka kunazuia ufahamu thabiti kuimarika katika mkusanyiko wa akili. Akili za watu hawa zimechukuliwa na ahadi za kupambwa zilizoelezwa hivi punde. Aya hii inakamilisha sentensi ya 2.42–44 kwa kueleza jinsi tamaa ya zawadi za kiibada inavyozuia nidhamu anayofundisha Krishna.",
+      "after": "Kushikamana na starehe na mamlaka kunazuia ufahamu thabiti kuimarika katika mkusanyiko wa akili. Akili za watu hawa zimechukuliwa na ahadi za kupambwa zilizoelezwa hivi punde. Aya hii inakamilisha sentensi ya 2.42–44 kwa kueleza jinsi tamaa ya zawadi za kiibada inavyozuia nidhamu anayofundisha Krishna.",
+      "reason": "2.43/44 enjoyment is not restricted to luxury or excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.46 Maelezo",
+      "before": "Kisima hukidhi mahitaji maalumu, lakini maji yanapokuwa mengi kila upande matumizi yake yanatimizwa ndani ya wingi huo. Krishna analinganisha hili na manufaa ya Veda zote kwa brahmin mwenye ufahamu. Ulinganisho huu unaweka maarifa ya kina juu ya utegemezi wa faida tofauti zilizoelezwa katika ahadi za kiibada zilizotangulia.",
+      "after": "Kisima hukidhi mahitaji maalumu, lakini maji yanapokuwa mengi kila upande matumizi yake yanatimizwa ndani ya wingi huo. Krishna analinganisha hili na manufaa ya Veda zote kwa brahmin mwenye ufahamu. Ulinganisho huu unaweka maarifa yanayojumuisha mambo yote yanayohusika juu ya utegemezi wa faida tofauti zilizoelezwa katika ahadi za kiibada zilizotangulia.",
+      "reason": "2.46 comprehensive knowledge concerns encompassing scope rather than depth alone, contrasted with separate benefits.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.50 Maelezo",
+      "before": "“Ustadi” unafafanuliwa na maelezo yaliyotangulia kuhusu ufahamu, kushikamana na uhuru kutokana na utumwa. Ni uwezo wa kushiriki katika tendo bila kufungwa kupitia kuyatwaa matokeo yake. Kutajwa kwa matokeo mema na mabaya kunajumuisha wema na uovu, kwa sababu hata zawadi zinazotamaniwa za karma zinaweza kuendeleza mzunguko wa kuzaliwa. Aya hii inalipa tendo nafasi ndani ya ukombozi kwa kueleza jinsi uhusiano wake na mtendaji unavyoweza kubadilishwa.",
+      "after": "“Ustadi” unafafanuliwa na maelezo yaliyotangulia kuhusu ufahamu, kushikamana na uhuru kutokana na utumwa. Ni uwezo wa kushiriki katika tendo bila kufungwa kupitia kuyatwaa matokeo yake. Kutajwa kwa matokeo mema na mabaya kunajumuisha thawabu za matendo mema pamoja na makosa, kwa sababu hata zawadi zinazotamaniwa za karma zinaweza kuendeleza mzunguko wa kuzaliwa. Aya hii inalipa tendo nafasi ndani ya ukombozi kwa kueleza jinsi uhusiano wake na mtendaji unavyoweza kubadilishwa.",
+      "reason": "2.50 religious merit as well as wrongdoing, rather than only abstract moral goodness and evil.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.52 Maana",
+      "before": "Ufahamu wako utakapovuka kichaka kilichosongamana cha udanganyifu, utakuwa huna shauku kwa yale yaliyosikika na yale yanayobaki kusikika.",
+      "after": "Ufahamu wako utakapovuka kichaka kilichosongamana cha upotovu wa ufahamu, utakuwa huna shauku kwa yale yaliyosikika na yale yanayobaki kusikika.",
+      "reason": "2.52 delusion is mistaken understanding, without requiring deliberate deception.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.54 Maelezo",
+      "before": "Arjuna anauliza sifa zinazotambulika, akileta maelezo ya ufahamu katika ulimwengu wa mwenendo. Maswali yake yanachanganya maelezo ya mtu na shughuli ambazo maisha huchunguzwa nazo kwa kawaida. Jibu litapita nje ya mikao ya nje kwenda kwenye tamaa, uthabiti wa kihisia, kujizuia kwa hisia na uhusiano na mali. Hii inafanya sehemu iliyobaki ya sura kuwa picha ya ufahamu wenye nidhamu unaodhihirishwa katika kuishi.",
+      "after": "Arjuna anauliza sifa zinazotambulika, akileta maelezo ya ufahamu katika ulimwengu wa mwenendo. Maswali yake yanachanganya maelezo ya mtu na shughuli ambazo maisha huchunguzwa nazo kwa kawaida. Jibu litapita nje ya mikao ya nje kwenda kwenye tamaa, uthabiti wa kihisia, udhibiti wa hisia na uhusiano na mali. Hii inafanya sehemu iliyobaki ya sura kuwa picha ya ufahamu wenye nidhamu unaodhihirishwa katika kuishi.",
+      "reason": "2.54/62/68 sense-restraint governs the senses rather than suggesting restraint performed by means of feelings.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.57 Maelezo",
+      "before": "Mtu mwenye hekima iliyoimarika hashikamani na chochote na hakaribishi yaliyo mazuri wala hachukii yaliyo mabaya. Kukutana na bahati njema na mbaya kunaendelea, lakini hakuzalishi tena furaha kupita kiasi na chuki. Hii inatumia usawa wa 2.56 kwa yale anayokutana nayo mtu.",
+      "after": "Mtu mwenye hekima iliyoimarika hashikamani na chochote na hakaribishi yaliyo mazuri wala hachukii yaliyo mabaya. Kukutana na bahati njema na mbaya kunaendelea, lakini hakuzalishi tena furaha na kutopenda. Hii inatumia usawa wa 2.56 kwa yale anayokutana nayo mtu.",
+      "reason": "2.57 unqualified rejoicing and broader aversion; remove excessive-only restriction and avoid restricting aversion to hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.61 Maana",
+      "before": "Baada ya kuzizuia zote, mtu anapaswa kubaki amekusanyika, akinifanya mimi kuwa lengo la juu zaidi. Hekima imeimarika kwa uthabiti kwa yule ambaye hisia zake ziko chini ya udhibiti.",
+      "after": "Baada ya kuzizuia zote, mtu anapaswa kubaki akiwa ametuliza na kukusanya akili yake, akinifanya mimi kuwa lengo la juu zaidi. Hekima imeimarika kwa uthabiti kwa yule ambaye hisia zake ziko chini ya udhibiti.",
+      "reason": "2.61 collected means mental collectedness rather than a person physically assembled.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.62 Maelezo",
+      "before": "Krishna anafuata mfuatano unaoanza na umakini unaorudiwa. Kufikiria sana kitu kunakifanya kiwe muhimu zaidi kwa utimilifu unaofikiriwa; kushikamana kisha kunakuwa dai la kukipata au kukishikilia. Hasira huzuka ndani ya mwendo huo dai linapokutana na kikwazo. Aya hii inaeleza mwenendo ambao kupitia huo umakini unaweza kuwa utumwa. Pia inaonyesha kwa nini aya zilizotangulia ziliweka kujizuia kwa hisia na ufahamu mahali pake kabla ya wakati wa tendo la wazi.",
+      "after": "Krishna anafuata mfuatano unaoanza na umakini unaorudiwa. Kufikiria sana kitu kunakifanya kiwe muhimu zaidi kwa utimilifu unaofikiriwa; kushikamana kisha kunakuwa dai la kukipata au kukishikilia. Hasira huzuka ndani ya mwendo huo dai linapokutana na kikwazo. Aya hii inaeleza mwenendo ambao kupitia huo umakini unaweza kuwa utumwa. Pia inaonyesha kwa nini aya zilizotangulia ziliweka udhibiti wa hisia na ufahamu mahali pake kabla ya wakati wa tendo la wazi.",
+      "reason": "2.54/62/68 sense-restraint governs the senses rather than suggesting restraint performed by means of feelings.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.63 Maelezo",
+      "before": "Hasira huzalisha udanganyifu; udanganyifu huvuruga kumbukumbu; kupoteza kumbukumbu huharibu ufahamu; na ufahamu unapoharibiwa, mtu huangamia. Hii inakamilisha mfuatano ulioanza katika 2.62 kwa kuvizingatia vitu vya hisia. Krishna anafuatilia jinsi kushikamana na tamaa vinavyoongoza, kupitia hasira, kwenye uharibifu wa uwezo unaoongoza mwenendo.",
+      "after": "Hasira huzalisha upotovu wa ufahamu; upotovu huo huvuruga kumbukumbu; kupoteza kumbukumbu huharibu ufahamu; na ufahamu unapoharibiwa, mtu huangamia. Hii inakamilisha mfuatano ulioanza katika 2.62 kwa kuvizingatia vitu vya hisia. Krishna anafuatilia jinsi kushikamana na tamaa vinavyoongoza, kupitia hasira, kwenye uharibifu wa uwezo unaoongoza mwenendo.",
+      "reason": "2.63 delusion disrupts memory, without introducing a deliberate deceiver.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.64 Maana",
+      "before": "Lakini mtu mwenye nidhamu anayesogea miongoni mwa vitu vya hisia, akiwa na hisia zinazoongozwa na nafsi na akiwa huru kutokana na mvuto na chuki, hufikia utulivu.",
+      "after": "Lakini mtu mwenye nidhamu anayesogea miongoni mwa vitu vya hisia, akiwa na hisia zinazoongozwa na nafsi na akiwa huru kutokana na mvuto na kutopenda, hufikia utulivu.",
+      "reason": "2.64/65 aversion is broader than hatred; preserve actual hate where the English says hate.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.64 Maelezo",
+      "before": "Picha sasa inajumuisha kusogea miongoni mwa vitu badala ya kujiondoa pekee. Badiliko la kuamua ni kwamba mvuto na chuki hazitawali tena mkutano huo. Hisia zinafanya kazi ndani ya mwelekeo wenye nidhamu, zikiruhusu hali ya *prasāda*: uwazi, utulivu au ukimya wa moyo. Hii inakamilisha taswira ya kobe katika 2.58. Sura inaeleza uwezo unaohitajika kwa maisha ambayo wakati mwingine yanapaswa kuondoa umakini na wakati mwingine kushughulika na kile ambacho ulimwengu unaleta.",
+      "after": "Picha sasa inajumuisha kusogea miongoni mwa vitu badala ya kujiondoa pekee. Badiliko la kuamua ni kwamba mvuto na kutopenda hazitawali tena mkutano huo. Hisia zinafanya kazi ndani ya mwelekeo wenye nidhamu, zikiruhusu hali ya *prasāda*: uwazi, utulivu au ukimya wa moyo. Hii inakamilisha taswira ya kobe katika 2.58. Sura inaeleza uwezo unaohitajika kwa maisha ambayo wakati mwingine yanapaswa kuondoa umakini na wakati mwingine kushughulika na kile ambacho ulimwengu unaleta.",
+      "reason": "2.64/65 aversion is broader than hatred; preserve actual hate where the English says hate.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.65 Maelezo",
+      "before": "Krishna anasema kwamba utulivu huleta uharibifu wa mateso yote. Katika akili tulivu, ufahamu huimarika kwa uthabiti upesi. Aya hii inaeleza matokeo ya mwendo wenye nidhamu miongoni mwa vitu vya hisia ulioelezwa katika 2.64: uhuru kutokana na mvuto na chuki unaongoza kwenye utulivu na uthabiti wa ufahamu.",
+      "after": "Krishna anasema kwamba utulivu huleta uharibifu wa mateso yote. Katika akili tulivu, ufahamu huimarika kwa uthabiti upesi. Aya hii inaeleza matokeo ya mwendo wenye nidhamu miongoni mwa vitu vya hisia ulioelezwa katika 2.64: uhuru kutokana na mvuto na kutopenda unaongoza kwenye utulivu na uthabiti wa ufahamu.",
+      "reason": "2.64/65 aversion is broader than hatred; preserve actual hate where the English says hate.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.66 Maana",
+      "before": "Kwa yule asiyejimudu hakuna ufahamu uliotulia, na hakuna tafakuri endelevu. Bila tafakuri hakuna amani; bila amani, furaha inawezaje kuwepo?",
+      "after": "Kwa yule ambaye akili yake haijakusanywa hakuna ufahamu uliotulia, na hakuna tafakuri endelevu. Bila tafakuri hakuna amani; bila amani, furaha inawezaje kuwepo?",
+      "reason": "2.66 uncollected describes mental concentration rather than inability to manage oneself generally.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.66 Maelezo",
+      "before": "Bila kujimudu hakuna ufahamu wala tafakuri endelevu; bila tafakuri hakuna amani. Kisha Krishna anauliza ni vipi kungekuwa na furaha kwa mtu asiye na amani. Aya hii inatoa mfuatano wa utegemezi unaounganisha mkusanyiko wenye nidhamu, ufahamu, tafakuri, amani na furaha.",
+      "after": "Bila mkusanyiko wa akili hakuna ufahamu wala tafakuri endelevu; bila tafakuri hakuna amani. Kisha Krishna anauliza ni vipi kungekuwa na furaha kwa mtu asiye na amani. Aya hii inatoa mfuatano wa utegemezi unaounganisha mkusanyiko wenye nidhamu, ufahamu, tafakuri, amani na furaha.",
+      "reason": "2.66 preserve collectedness as the first dependency before contemplation, peace and happiness.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.68 Maelezo",
+      "before": "Krishna anakusanya pamoja mifano ya msukosuko, kujiondoa na kuongoza usukani. “Kila upande” inajibu pande nyingi ambazo umakini unaweza kukamatwa. Msemo unaorudiwa kuhusu hekima iliyoimarika unarudi kwenye swali la Arjuna katika 2.54, ukikipa kujizuia kwa hisia nafasi wazi ndani ya jibu. Jina la heshima “mwenye mikono yenye nguvu” pia linakumbusha nguvu ya kawaida ya Arjuna, ilhali nidhamu inayojadiliwa sasa inadai uthabiti unaolingana katika kutawala umakini.",
+      "after": "Krishna anakusanya pamoja mifano ya msukosuko, kujiondoa na kuongoza usukani. “Kila upande” inajibu pande nyingi ambazo umakini unaweza kukamatwa. Msemo unaorudiwa kuhusu hekima iliyoimarika unarudi kwenye swali la Arjuna katika 2.54, ukikipa udhibiti wa hisia nafasi wazi ndani ya jibu. Jina la heshima “mwenye mikono yenye nguvu” pia linakumbusha nguvu ya kawaida ya Arjuna, ilhali nidhamu inayojadiliwa sasa inadai uthabiti unaolingana katika kutawala umakini.",
+      "reason": "2.54/62/68 sense-restraint governs the senses rather than suggesting restraint performed by means of feelings.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.71 Maana",
+      "before": "Mtu anayeacha tamaa zote, anayesogea bila shauku ya kutamani, na aliye huru kutokana na umiliki na kudai kwa ubinafsi hufikia amani.",
+      "after": "Mtu anayeacha tamaa zote, anayesogea bila shauku ya kutamani, na aliye huru kutokana na kushikilia kwamba vitu ni vyake na madai yanayojikita katika \"mimi\" hufikia amani.",
+      "reason": "2.71 possessiveness is a disposition rather than property ownership; ego-centred claiming is not merely selfishness.",
+      "occurrences": 1
+    },
+    {
+      "section": "2.71 Maelezo",
+      "before": "Krishna anamweleza yule anayeacha tamaa zote na kusogea bila hamu ya kutamani, umiliki au ubinafsi. “Bila changu” kunakanusha dai la umiliki; “bila mimi” kunakanusha kujitambulisha kwa ubinafsi. Mtu kama huyo hufikia amani. Sifa hizi zinakamilisha picha iliyoanza katika 2.55 kwa kuridhika katika nafsi.",
+      "after": "Krishna anamweleza yule anayeacha tamaa zote na kusogea bila hamu ya kutamani, kushikilia kwamba vitu ni vyake au kujikita katika \"mimi\". “Bila changu” kunakanusha dai la umiliki; “bila mimi” kunakanusha kujitambulisha kwa kujikita katika \"mimi\". Mtu kama huyo hufikia amani. Sifa hizi zinakamilisha picha iliyoanza katika 2.55 kwa kuridhika katika nafsi.",
+      "reason": "2.71 distinguish possessiveness from ownership and egoistic self-identification from selfish behaviour, retaining the two mine/I glosses.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya II.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya II.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared ALL metadata/introduction, all72 complete Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–36,37–48,49–60,61–72 and all3 fullSources. Exact nonoverlapping paragraph corrections held unapplied in the task workspace. English and Swahili sources unchanged and uncounted.",
+    "2.1–12 preserve Sanjaya/Madhusudana COMPASSIONDISTRESSTEARS transition, blessedLORD andallTHREErebukes NOBLEunworthy/HEAVENobstacle/DISHONOUR, literalUNMANLINESSIMPOTENCE/klaibya/pettyHEARTweakness/STANDscorcherENEMIES withoutmodernsoftening oraddeddiagnosis, BHISHMADRONA reverence Meaning/WORTHYWORSHIP Explanation ALREADYcorrect, BEGGINGbetterthanTEACHERKILLING/BLOODSTAINEDpleasures andMeaningACTUALeventhoughWORLDLYGAIN vsExplanationHYPOTHETICALevenif distinctionrestored, BOTHVICTORYDEFEATuncertainty/DhritarashtraSONS kill→NOWISHLIVE, OWNnatureFAINTHEARTED/dharmaCONFUSED/DECISIVEtrulyGOOD/DISCIPLEandREFUGE, EVENprosperousUNRIVALLEDearthKINGDOMorLORDSHIPGODS noSORROWremoval, EXPLICITWILLNOTFIGHT/SILENCE andALLGudakeshaHrishikeshaGovindaspeakeridentities, ASIFSMILINGnotplainlaugh/face, WISE neitherLIVINGNORDEADgrieve/SELFETERNALbodyDIES, NEVERnonexistenceKRISHNAARJUNARULERS/NONEceasehereafter/Shankara bodilyPLURALITYbutONEself versusRamanuja REALSELF-LORDdistinction. Bothcommentarypositions preserved.",
+    "2.13–24 retain CHILDHOODYOUTHOLDAGE selfpersistsTHENANOTHERBODY/steadynotBEWILDERED, SENSEOBJECTcontacts/COLDHEATPLEASUREPAIN/COMEGOIMPERMANENT/ENDURE, EVENPAINPLEASURE/FITIMMORTALITY notrestrictmoralworthiness, unrealNOENDURINGBEING/realNEVERCEASES/SEERSTRUTHboundaryTWOterms, INDESTRUCTIBLEALLPERVADINGgenericREALITYnotforcedPerson/NONEdestroy, ETERNALINDESTRUCTIBLEIMMEASURABLEEMBODIEDself bodiesEND/THEREFOREFIGHT, BOTHkillerANDkilledviewsFAILSELFunderstanding/NEITHERKILLSNORISKILLED, NEVERBORNNEVERDIES/HAVINGEXISTEDnotthenCEASE/UNBORN ETERNA LENDURINGANCIENT/notphysicaloldobject/bodyKILLEDselfNOT, knowingSELF allFOURqualities→HOWKILLORCAUSEKILL?, wornCLOTHES discardedNEWonesworn analogyBODYREPLACEMENTCONTINUITY, ALLWEAPONSCUTFIREBURNWATERWETWINDDRYnegated, ETERNALALLPERVADINGSTABLEUNMOVINGEVERLASTING withEunmovingclarified distinctfromsteadiness.",
+    "2.25–36 retain UNMANIFESTINCONCEIVABLEUNCHANGING/notVISIBLECHANGINGobject BOTHnotOR/knowingNOGRIEVE, alternativeCONTINUOUSBIRTHDEATHsuppositionevenTHENnotgrieve, BORN→DEATHCERTAIN/DEAD→BIRTHCERTAIN/UNAVOIDABLE, beginningUNMANIFESTmiddleMANIFESTendUNMANIFEST restoredratherthanonlyopticalinvisibility/visibleBODILYmiddlestageretained, SEE/SPEAK/HEARABOUTSELF allWONDER/hearingABOUTnotguaranteeKNOWLEDGE/hearitselfnotauditoryobject/lastEINDESTRUCTIBLEnotmerelycannotkilled,2.30 ALLBODYindwellingselfCANNOTKILLED/NOGRIEVEANYbeing, OWN KSHATRIYADHARMA/NOWAVER/HIGHESTRIGHTEOUSBATTLE, UNSOUGHTbattle/openHEAVENGATE/blessedfortunateKSHATRIYA, REFUSErighteousbattle→OWNDUTYHONOURabandoned/SINcontraryArjuna’sfightSINclaim, LASTINGdishonour EexplicitLONGTIME notclaimedeternal/ESTEEMEDDISGRACEWORSEDEATH, GREATCHARIOTWARRIORS bothparts alreadycorrect/FEARwithdrawal/HIGHESTEEM→LIGHTREGARD, UNSPEAKABLEinsultsbelittleABILITY/WHATMOREPAINFUL rhetorical allretained.",
+    "2.37–48 retain KILLEDHEAVEN vsVICTORIOUSEARTH/st andDETERMINEDFIGHT/bothreasons, exactTHREEpairsPLEASUREPAINGAINLOSSVICTORYDEFEATequal→BATTLE/NOWRONGDOING, SANKHYAselfunderstanding→YOGAdiscipline/JOINEDunderstandingCASTOFFACTIONBONDAGE, NObeginningLOST/NOcontrarysetback/EVENLITTLEdharmaGREATFEARprotection, RESOLUTEONEAIM vsIRRESOLUTEMANYBRANCHENDLESS, withoutDISCERNMENT/FLOWERYVEDICpronouncements/NOTHINGBEYOND/continuation42–44, DESIREFILLED/HEAVENAIM/MANYspecificRITES/REBIRTHkarmicFRUIT/ENJOYMENTPOWER (remove luxury-onlynarrowing), attachedENJOYMENTPOWER/MINDSCARRIEDaway/concentrationNOTESTABLISHED, VEDASthreeGUNAS/BEYOND/OPPOSITEpairsFREE/CLARITYsteady/NOacquisitionPRESERVATIONanxiety/SELFestablished, WELLwherewaterALLSIDES/VEDASALLusefulnessUNDERSTANDINGBRAHMIN/comprehensiveSCOPEratherthandepthalone, ALLFOUR2.47 ACTIONALONE/NEVERFRUIT/noFRUITMOTIVE/NOINACTIONATTACHMENT, YOGAestablishedperformACTIONrelinquishATTACHMENT/SUCCESSFAILUREEQUAL/THISYOGA. Allwarrior/ritualclaims literal.",
+    "2.49–60 retain FRUITSEEKINGactionFARLOWERthanBUDDHIYOGA/REFUGEunderstanding/RESULTMOTIVEPITIABLE, BOTHGOODBADKARMICresultsleftHERE/YOGASKILLACTIONS andappropriationBONDAGE/RELIGIOUSMERITaswellWRONGDOING evenGOODrewardsBIRTHcycle, WISEunderstandingFRUITrelease/BIRTHBONDfreedom/AFFLICTIONBEYOND, DELUSIONthicketnotrequireddeception/HEARDandTOBEHEARDdispassion/ritual42–46context, bewilderingHEARING→UNMOVINGSTEADYCONCENTRATION→YOGA andobservableSPEAKSITMOVE, ArjunaASKSrecognisableSIGN S/conductnotonlypostures/desiresEMOTIONALSTEADINESS/SENSERESTRAINT(notrestraintbyfeelings)/POSSESSIONSrelation, ALLMINDDESIRESabandon/CONTENTINSELFTHROUGHSELF BOTHalreadycorrect, SUFFERINGnotSHAKEN/PLEASUREnotCRAVE/NOATTACHFEARANGER, NOCLINGANYWHERE/NEITHEREXULTNORHATEfavourableUNFAVOURABLE/EunqualifiedREJOICINGnotonlyEXCESSIVE/AVERSIONbroaderthanHATE, TORTOISEallSIDESwithdraw/sensesnotforcedalwaysOUTWARD/attentionindependenceimmediatestimulus/WITHDRAWALANDENGAGEMENT, ABSTAININGembodiedpersonobjectsRECEDEyetTASTEREMAINS/RASAr elishnotrestrictedfood/ONLYHIGHERREALITYsightremoveseventaste, EVENdiscerningSTRIVING turbulenceSENSESCANFORCIBLYcarryMIND/understandingEFFORTnotaloneenough/control+KrishnaDEVOTION. No mere-subset check substituted for these fullparagraphs.",
+    "2.61–72 retain ALLsensesRESTRAINED/MENTALLYCOLLECTEDnotphysicalassembly/MEHIGHESTAIM/controlledSENSESfirmWISDOM andDEVOTIONalreadypresent/notonlylaterchapters, exactcausalATTENDOBJECT→ATTACHMENT→DESIRE→ANGER withOBSTACLEtodem and/attentionBONDAGE, ANGER→DELUSION→MEMORYconfusion→UNDERSTANDINGRUIN→PERSONLOST/perishesEalreadyexplicit/notonlylosesdirection, DISCIPLINEDengagementSENSEOBJECTS governedSELF/freeATTRACTIONAVERSION broaderthanHATRED/TRANQUILLITY/PRASADACLARITYCALMSERENITY/WITHDRAWALcomplement, ALLSUFFERINGENDS/understandingCLEARmindSOONFIRM/AVERSIONfreedomSERENITY, UNCOLLECTEDmentalCONCENTRATIONratherthanundefinedselfinability→NOUNDERSTANDINGNOR sustainedCONTEMPLATION→NOPEACE→HOWHAPPINESS, MINDfollowsWANDERINGSENSEScarriesWISDOMlikeWINDWATERBOAT/STEERINGnotnewobject, EVERY SIDErestraint/ALLattentiondirections/repeatedWISDOMsign/ARJUNAmightyARMpowercorrespondingdiscipline, NIGHTALLbeingsWAKESELFRESTRAINED versusBEINGSWAKE=NIGHTSAGE/SELFKNOWLEDGEvsordinarySENSEpreoccupation, OCEANFULLyetUNMOVED/watersALLDESIRESENTERbutPEACE vsDESIREFULFILMENTSEEKERnoPEACE, ALLDESIRESabandon/NOCRAVING/POSSESSIVENESSdispositionnotabolitionPROPERTY/EGOCENTREDclaimnotmereSELFISHNESS/withoutMINEandIglosses retained, BRAHMANGROUNDEDstate/NOLONGERDELUDED/REMAINevenDEATH→BRAHMANLIBERATION. Allclaims and conditions preserved.",
+    "All3 fullSources preserve pinnedrevision/Devanagari-generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterII/publicdomaincomparison/Englishoriginalauthorship/nonreproduction, ORIGINALSANSKRIT ShankaraRamanuja differentPLURAL2.12readings/researchGRAMMARONLYSPECIFICSANSKRITFORMS. AllURLs/digits/citationmarkers/sourceHash/textSourceHash/metadataidentifiers/IDs unchanged. No translation API, applied correction, application edit, Gitcommit or release claim."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

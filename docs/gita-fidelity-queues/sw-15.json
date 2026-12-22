@@ -1,0 +1,275 @@
+{
+  "language": "sw",
+  "chapter": 15,
+  "versePairs": 20,
+  "comparedVersePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.9",
+    "15.10",
+    "15.11",
+    "15.12",
+    "15.13",
+    "15.14",
+    "15.15",
+    "15.16",
+    "15.17",
+    "15.18",
+    "15.19",
+    "15.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationSha256BeforeCorrections": "b09201042e105d2d4176271c66ee3a436de521869330fa96e19ff30c8415988a",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 15: mti na mtu mkuu'\nexcerpt: 'Maana asilia na maelezo ya kimuktadha ya kila aya kuhusu mti wa maisha ya kidunia, nafsi iliyomo mwilini na mtu mkuu.'\nscriptureChapterFor: bhagavad-gita\nchapter: 15\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9\nsourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 15: mti na Mtu aliye juu kabisa'\nexcerpt: 'Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa kila aya kuhusu mti wa maisha ya kidunia, nafsi hai na Mtu aliye juu kabisa.'\nscriptureChapterFor: bhagavad-gita\nchapter: 15\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9\nsourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026\n---",
+      "reason": "Excerpt: original English prose and its Swahili translation. Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title. Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna anaeleza maisha ya kidunia kama mti wa ashvattha uliopinduliwa chini juu na anaamuru ukatwe kwa silaha ya kutoshikamana. Anaeleza uhusiano wa nafsi iliyomo mwilini na yeye, kuhama kwake kati ya miili, na uwepo wake katika jua, dunia, chakula na kumbukumbu. Sura hii inahitimisha kwa kutofautisha kati ya kinachoangamia, kisichoangamia na Mtu mkuu.",
+      "after": "Krishna anaeleza maisha ya kidunia kama mti wa ashvattha uliopinduliwa chini juu na anaamuru ukatwe kwa silaha ya kutoshikamana. Anaeleza uhusiano wa nafsi hai na yeye, kuhama kwake kati ya miili, na uwepo wake katika jua, dunia, chakula na kumbukumbu. Sura hii inahitimisha kwa kutofautisha kati ya kinachoangamia, kisichoangamia na Mtu aliye juu kabisa.",
+      "reason": "Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title. Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–5]",
+      "after": "Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–5]",
+      "reason": "Introduction: attribute both original English blocks rather than independent Swahili authorship from Sanskrit.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.3 Maana",
+      "before": "Umbo lake halishikiki hapa kwa namna hii, wala mwisho wake, mwanzo wake au msingi wake imara. Baada ya kuukata mti huu wa ashvattha wenye mizizi mirefu kwa silaha yenye nguvu ya kutoshikamana—",
+      "after": "Umbo lake halishikiki hapa kwa namna hii, wala mwisho wake, mwanzo wake au msingi wake imara. Baada ya kuukata mti huu wa ashvattha wenye mizizi iliyojikita kwa kina kwa silaha yenye nguvu ya kutoshikamana—",
+      "reason": "15.3 deeply rooted, not merely long roots; the Explanation already gives depth correctly.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.4 Maana",
+      "before": "Kisha mtu anapaswa kutafuta hali ile ambayo wale wanaofika huko hawarudi, akimkimbilia mtu wa kwanza ambaye kutokana naye mwendo huu wa kale umeenea.",
+      "after": "Kisha mtu anapaswa kutafuta hali ile ambayo wale wanaofika huko hawarudi, akimkimbilia Mtu wa kwanza ambaye kutokana naye mwendo huu wa kale umeenea.",
+      "reason": "15.4 primal Person is the divine source, not an unnamed ordinary first human.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.4 Maelezo",
+      "before": "Baada ya kuukata mti, mtafutaji lazima atafute hali ambayo hakuna kurudi kutoka kwayo. Mtafutaji anamkimbilia mtu wa kwanza ambaye kutokana naye mkondo wa kale wa maisha ya kidunia ulitoka. Kwa hivyo kujitenga na mti kunafuatiwa na kumkimbilia chanzo chake. Kufikia chanzo hicho kunakomesha kurudi katika kuzaliwa upya kunakojirudia.",
+      "after": "Baada ya kuukata mti, mtafutaji lazima atafute hali ambayo hakuna kurudi kutoka kwayo. Mtafutaji anamkimbilia Mtu wa kwanza ambaye kutokana naye mkondo wa kale wa maisha ya kidunia ulitoka. Kwa hivyo kujitenga na mti kunafuatiwa na kumkimbilia chanzo chake. Kufikia chanzo hicho kunakomesha kurudi katika kuzaliwa upya kunakojirudia.",
+      "reason": "15.4 primal Person is the divine source, not an unnamed ordinary first human.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.5 Maana",
+      "before": "Wakiwa huru kutokana na kiburi na udanganyifu, wakiwa wameshinda kosa la mshikamano, wakiwa imara katika nafsi, huku tamaa zikiwa zimegeuzwa mbali na wakiwa huru kutokana na vinyume vinavyoitwa raha na maumivu, wasiodanganyika wanafikia hali ile isiyoangamia.",
+      "after": "Wakiwa huru kutokana na kiburi na upotovu wa ufahamu, wakiwa wameshinda kosa la mshikamano, wakiwa imara katika nafsi, huku tamaa zikiwa zimegeuzwa mbali na wakiwa huru kutokana na vinyume vinavyoitwa raha na maumivu, wenye ufahamu usiopotoka wanafikia hali ile isiyoangamia.",
+      "reason": "15.5/19 delusion concerns mistaken understanding rather than requiring deliberate fraud. 15.5 undeluded, rather than specifically not deceived by another person.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.5 Maelezo",
+      "before": "Hali isiyoangamia inafikiwa na wale walio huru kutokana na kiburi na udanganyifu, walioshinda mshikamano, walio imara katika nafsi na waliojiepusha na tamaa. Uhuru kutokana na vinyume vya raha na maumivu unakamilisha maelezo haya. Hizi ndizo sifa za wale wanaokata mshikamano wa kidunia na kufikia lengo lililotangazwa katika aya iliyotangulia.",
+      "after": "Hali isiyoangamia inafikiwa na wale walio huru kutokana na kiburi na upotovu wa ufahamu, walioshinda mshikamano, walio imara katika nafsi na waliojiepusha na tamaa. Uhuru kutokana na vinyume vya raha na maumivu unakamilisha maelezo haya. Hizi ndizo sifa za wale wanaokata mshikamano wa kidunia na kufikia lengo lililotangazwa katika aya iliyotangulia.",
+      "reason": "15.5/19 delusion concerns mistaken understanding rather than requiring deliberate fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.6 Maana",
+      "before": "Jua haliangazi huko, wala mwezi wala moto. Baada ya kufika huko, mtu harudi: hayo ndiyo makazi yangu makuu.",
+      "after": "Jua haliangazi huko, wala mwezi wala moto. Baada ya kufika huko, mtu harudi: hayo ndiyo makazi yangu yaliyo juu kabisa.",
+      "reason": "15.6 supreme abode rather than merely principal quarters.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.6 Maelezo",
+      "before": "Makazi makuu ya Krishna hayaangazwi na jua, mwezi wala moto. Wale wanaoyafikia hawarudi. Aya hii inatofautisha makazi haya na ulimwengu unaotegemea vyanzo vya kawaida vya mwanga na inayatambulisha kama lengo lililo nje ya kuzaliwa upya kunakojirudia. Baadaye katika sura hii mwangaza wa mianga hiyo ya kidunia unahusishwa na Krishna mwenyewe.",
+      "after": "Makazi ya Krishna yaliyo juu kabisa hayaangazwi na jua, mwezi wala moto. Wale wanaoyafikia hawarudi. Aya hii inatofautisha makazi haya na ulimwengu unaotegemea vyanzo vya kawaida vya mwanga na inayatambulisha kama lengo lililo nje ya kuzaliwa upya kunakojirudia. Baadaye katika sura hii mwangaza wa mianga hiyo ya kidunia unahusishwa na Krishna mwenyewe.",
+      "reason": "15.6 Explanation retains the same supreme abode.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.7 Maana",
+      "before": "Sehemu yangu ya milele inakuwa nafsi iliyomo mwilini katika ulimwengu wa viumbe na inajivutia hisi, pamoja na akili ikiwa ya sita, ambazo ni za maumbile.",
+      "after": "Sehemu yangu ya milele inakuwa nafsi hai katika ulimwengu wa viumbe na inajivutia hisi, pamoja na akili ikiwa ya sita, ambazo ni za maumbile.",
+      "reason": "Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.7 Maelezo",
+      "before": "Neno *amsha*, “sehemu,” linaunganisha nafsi iliyomo mwilini kwa karibu na Krishna huku likizua swali kuhusu jinsi uhusiano huo unavyopaswa kueleweka. Shankara anaeleza mgawanyiko unaoonekana kupitia masharti yenye mipaka, kwa kuwa Nafsi kuu haina sehemu; Ramanuja anasoma nafsi iliyomo mwilini kama sehemu halisi na tegemezi ya uhalisia wa Bwana. Kisha aya hii inaeleza kuhusika kimwili kupitia kukusanywa kwa uwezo wa hisi na akili kutoka katika maumbile. [3]",
+      "after": "Neno *amsha*, “sehemu,” linaunganisha nafsi hai kwa karibu na Krishna huku likizua swali kuhusu jinsi uhusiano huo unavyopaswa kueleweka. Shankara anaeleza mgawanyiko unaoonekana kupitia masharti yenye mipaka, kwa kuwa Nafsi kuu haina sehemu; Ramanuja anasoma nafsi hai kama sehemu halisi na tegemezi ya uhalisia wa Bwana. Kisha aya hii inaeleza kuhusika kimwili kupitia kukusanywa kwa uwezo wa hisi na akili kutoka katika maumbile. [3]",
+      "reason": "Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.8 Maana",
+      "before": "Wakati bwana wa mwili anapopata mwili na anapoondoka, anachukua hivi pamoja naye, kama upepo unavyobeba harufu kutoka mahali pake pa kupumzikia.",
+      "after": "Wakati bwana wa mwili anapopata mwili na anapoondoka, anachukua hivi pamoja naye, kama upepo unavyobeba harufu kutoka mahali harufu hizo zinapokaa.",
+      "reason": "15.8 scents are carried from THEIR resting places, not from the wind’s resting place.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.9 Maana",
+      "before": "Akisimama katika kusikia, kuona, kugusa, kuonja na kunusa, na pia katika akili, huyu nafsi iliyomo mwilini hupitia uzoefu wa vitu vya hisi.",
+      "after": "Ikisimama katika kusikia, kuona, kugusa, kuonja na kunusa, na pia katika akili, nafsi hii hai hupitia uzoefu wa vitu vya hisi.",
+      "reason": "Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3. 15.9 consistent agreement with the self rather than a separately introduced person. 15.9 correct agreement while retaining the living self.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.10 Maana",
+      "before": "Waliodanganyika hawaitambui ikiondoka, ikibaki au ikipitia uzoefu kwa kushirikiana na sifa. Wale wenye jicho la maarifa wanaitambua.",
+      "after": "Wenye ufahamu uliopotoka hawaitambui ikiondoka, ikibaki au ikipitia uzoefu kwa kushirikiana na sifa. Wale wenye jicho la maarifa wanaitambua.",
+      "reason": "15.10 deluded people have mistaken understanding; not necessarily victims of deliberate deception.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.10 Maelezo",
+      "before": "Waliodanganyika hushindwa kuitambua nafsi inapoondoka mwilini, inapobaki ndani yake au inapopitia vitu kupitia sifa. Wale walio na jicho la maarifa wanaitambua katika hali hizi. Tofauti hii inahusu ujuzi wa nafsi iliyomo mwilini na shughuli zake, ikiwemo kuondoka kwake wakati wa kifo na kuhusiana kwake na uzoefu wa kimwili.",
+      "after": "Wenye ufahamu uliopotoka hushindwa kuitambua nafsi inapoondoka mwilini, inapobaki ndani yake au inapopitia vitu kupitia sifa. Wale walio na jicho la maarifa wanaitambua katika hali hizi. Tofauti hii inahusu ujuzi wa nafsi hai na shughuli zake, ikiwemo kuondoka kwake wakati wa kifo na kuhusiana kwake na uzoefu wa kimwili.",
+      "reason": "15.10 deluded people have mistaken understanding; not necessarily victims of deliberate deception. Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.11 Maelezo",
+      "before": "Wanaojitahidi katika yoga wanaiona nafsi ikiwa imara ndani yao wenyewe. Wale ambao nafsi zao hazijaandaliwa na ambao ufahamu wao una upungufu hawaioni, hata wanapojitahidi. Kwa hivyo juhudi lazima iambatane na maandalizi na utambuzi unaohitajika kwa ajili ya kujijua nafsi. Krishna anatofautisha utambuzi uliotimia wa myogi na juhudi zisizofanikiwa bila maandalizi hayo.",
+      "after": "Wanaojitahidi katika yoga wanaiona nafsi ikiwa imara ndani yao wenyewe. Wale ambao nafsi zao hazijaandaliwa na ambao ufahamu wao una upungufu hawaioni, hata wanapojitahidi. Kwa hivyo juhudi lazima iambatane na maandalizi na utambuzi unaohitajika kwa ajili ya kujijua nafsi. Krishna anatofautisha utambuzi wa moja kwa moja wa myogi na juhudi zisizofanikiwa bila maandalizi hayo.",
+      "reason": "15.11 realised perception rather than something merely fulfilled.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.12 Maelezo",
+      "before": "Mwanga uliomo katika jua, mwezi na moto ni mwangaza wa Krishna. Kauli hii inahusisha mwangaza wa ulimwengu na yeye. Inafuata maelezo ya nafsi iliyomo mwilini na kuanza mfululizo unaomtambulisha Krishna na nguvu zinazodumisha uwepo wa kimwili: mwanga, msaada wa dunia, kulishwa kwa mimea na umeng'enyaji wa chakula.",
+      "after": "Mwanga uliomo katika jua, mwezi na moto ni mwangaza wa Krishna. Kauli hii inahusisha mwangaza wa ulimwengu na yeye. Inafuata maelezo ya nafsi hai na kuanza mfululizo unaomtambulisha Krishna na nguvu zinazodumisha uwepo wa kimwili: mwanga, msaada wa dunia, kulishwa kwa mimea na umeng'enyaji wa chakula.",
+      "reason": "Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.13 Maelezo",
+      "before": "Krishna anaingia duniani na kudumisha viumbe kupitia nguvu yake. Kama Soma, anayeeleweka hapa kama mwezi, analisha mimea yote kupitia utomvu wake. Aya hii inahusisha msaada wa dunia na lishe ya mimea na tendo la kimungu. Hizi ni miongoni mwa namna ambazo Krishna anatangaza uwepo wake ndani ya ulimwengu. [5]",
+      "after": "Krishna anaingia duniani na kudumisha viumbe kupitia nguvu yake. Kama Soma, anayeeleweka hapa kama mwezi, analisha mimea yote kupitia utomvu wa mimea hiyo. Aya hii inahusisha msaada wa dunia na lishe ya mimea na tendo la kimungu. Hizi ni miongoni mwa namna ambazo Krishna anatangaza uwepo wake ndani ya ulimwengu. [5]",
+      "reason": "15.13 their sap refers to the plants, rather than requiring Krishna’s own sap.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.15 Maana",
+      "before": "Nimeketi moyoni mwa kila mtu. Kutoka kwangu hutoka kumbukumbu, maarifa na kutoweka kwake. Mimi pekee ndiye ninayepaswa kujulikana kupitia Veda zote; mimi ndiye mtengenezaji wa Vedanta na mjuzi wa Veda.",
+      "after": "Nimeketi moyoni mwa kila mtu. Kutoka kwangu hutoka kumbukumbu, maarifa na kutoweka kwa vyote viwili. Mimi pekee ndiye ninayepaswa kujulikana kupitia Veda zote; mimi ndiye mtengenezaji wa Vedanta na mjuzi wa Veda.",
+      "reason": "15.15 disappearance of BOTH memory and knowledge.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.15 Maelezo",
+      "before": "Krishna anakaa moyoni mwa kila mtu na ndiye chanzo cha kumbukumbu, maarifa na kupotea kwake. Pia anajitangaza kuwa lengo linalopaswa kujulikana kupitia kila Veda, mtengenezaji wa Vedanta na mjuzi wa Veda. Aya hii inahusisha uwezo wa kujua na lengo la maarifa matakatifu na yeye.",
+      "after": "Krishna anakaa moyoni mwa kila mtu na ndiye chanzo cha kumbukumbu, maarifa na kupotea kwa vyote viwili. Pia anajitangaza kuwa lengo linalopaswa kujulikana kupitia kila Veda, mtengenezaji wa Vedanta na mjuzi wa Veda. Aya hii inahusisha uwezo wa kujua na lengo la maarifa matakatifu na yeye.",
+      "reason": "15.15 Explanation retains the loss of both named faculties.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.16 Maelezo",
+      "before": "Tofauti hii inakusanya kuwepo kunakobadilika na kanuni ya kudumu katika istilahi mbili, *kshara* na *akshara*. Utambuzi wao kamili unajadiliwa. Shankara anasoma neno la pili hapa kupitia nguvu ya kisababishi isiyoonekana, ilhali Ramanuja anaelewa tofauti hiyo kupitia nafsi zilizofungwa na zilizokombolewa; wafafanuzi wengine wanasisitiza miili inayobadilika na mwenye kupitia uzoefu anayedumu. Aya inayofuata inamleta mtu mkuu, hivyo jozi hii hutumika kama msingi wa utofautishaji zaidi. [4]",
+      "after": "Tofauti hii inakusanya kuwepo kunakobadilika na kanuni ya kudumu katika istilahi mbili, *kshara* na *akshara*. Utambuzi wao kamili unajadiliwa. Shankara anasoma neno la pili hapa kupitia nguvu ya kisababishi isiyodhihirika, ilhali Ramanuja anaelewa tofauti hiyo kupitia nafsi zilizofungwa na zilizokombolewa; wafafanuzi wengine wanasisitiza miili inayobadilika na mwenye kupitia uzoefu anayedumu. Aya inayofuata inamleta Mtu aliye juu kabisa, hivyo jozi hii hutumika kama msingi wa utofautishaji zaidi. [4]",
+      "reason": "Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title. 15.16 Shankara unmanifest causal power rather than mere optical invisibility.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.17 Maana",
+      "before": "Lakini mtu wa juu kabisa ni mwingine, anayeitwa Nafsi kuu: Bwana asiyeangamia anayeingia katika ulimwengu tatu na kuzidumisha.",
+      "after": "Lakini mtu wa juu kabisa ni mwingine, anayeitwa Nafsi kuu: Bwana asiyeangamia anayeingia katika malimwengu matatu na kuyadumisha.",
+      "reason": "15.17 THREEWORLDS plural, not an ungrammatical singular-world expression. 15.17 sustain the three worlds with the same plural-world agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.17 Maelezo",
+      "before": "Mtu wa juu kabisa ni tofauti na anayeangamia na asiyeangamia. Krishna anamwita Nafsi kuu na Bwana asiyeangamia, anayeingia na kudumisha ulimwengu tatu. Kwa hivyo mtu wa juu kabisa ndiye tegemeo la ulimwengu na anapita makundi mawili yaliyotofautishwa katika aya iliyotangulia.",
+      "after": "Mtu wa juu kabisa ni tofauti na anayeangamia na asiyeangamia. Krishna anamwita Nafsi kuu na Bwana asiyeangamia, anayeingia na kudumisha malimwengu matatu. Kwa hivyo mtu wa juu kabisa ndiye tegemeo la ulimwengu na anapita makundi mawili yaliyotofautishwa katika aya iliyotangulia.",
+      "reason": "15.17 THREEWORLDS plural, not an ungrammatical singular-world expression.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.18 Maana",
+      "before": "Kwa sababu ninampita anayeangamia na niko juu hata kuliko asiyeangamia, ninasherehekewa ulimwenguni na katika Veda kama mtu mkuu.",
+      "after": "Kwa sababu ninampita anayeangamia na niko juu hata kuliko asiyeangamia, ninasherehekewa ulimwenguni na katika Veda kama Mtu aliye juu kabisa.",
+      "reason": "Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.18 Maelezo",
+      "before": "Krishna anajitambulisha kama mtu mkuu, *Purushottama*, kwa sababu anampita anayeangamia na yuko juu hata kuliko asiyeangamia. Anatangaza kuwa cheo hiki kinatambuliwa ulimwenguni na katika Veda. Aya hii inakamilisha tofauti kati ya anayeangamia, asiyeangamia na mtu mkuu kwa kumtaja Krishna kuwa mkuu zaidi kati ya hao watatu.",
+      "after": "Krishna anajitambulisha kama Mtu aliye juu kabisa, *Purushottama*, kwa sababu anampita anayeangamia na yuko juu hata kuliko asiyeangamia. Anatangaza kuwa cheo hiki kinatambuliwa ulimwenguni na katika Veda. Aya hii inakamilisha tofauti kati ya anayeangamia, asiyeangamia na Mtu aliye juu kabisa kwa kumtaja Krishna kuwa mkuu zaidi kati ya hao watatu.",
+      "reason": "Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.19 Maana",
+      "before": "Yeyote anayenijua kwa namna hii, akiwa huru kutokana na udanganyifu, kama mtu mkuu, anajua yote na ananiabudu kwa ukamilifu wa nafsi yake, Bharata.",
+      "after": "Yeyote anayenijua kwa namna hii, akiwa huru kutokana na upotovu wa ufahamu, kama Mtu aliye juu kabisa, anajua yote na ananiabudu kwa ukamilifu wa nafsi yake, Bharata.",
+      "reason": "Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title. 15.5/19 delusion concerns mistaken understanding rather than requiring deliberate fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.19 Maelezo",
+      "before": "Mtu asiyedanganyika anayemjua Krishna kama mtu mkuu anasemwa kuwa anajua yote na anamwabudu kwa ukamilifu wa nafsi yake. Ujuzi wa ukuu wa Krishna unaongoza moja kwa moja kwenye ibada kamili. Haya ni matokeo ya kuelewa uhusiano wake na ulimwengu unaoangamia, kanuni isiyoangamia na nafsi iliyomo mwilini.",
+      "after": "Mtu mwenye ufahamu usiopotoka anayemjua Krishna kama Mtu aliye juu kabisa anasemwa kuwa anajua yote na anamwabudu kwa ukamilifu wa nafsi yake. Ujuzi wa ukuu wa Krishna unaongoza moja kwa moja kwenye ibada kamili. Haya ni matokeo ya kuelewa uhusiano wake na ulimwengu unaoangamia, kanuni isiyoangamia na nafsi hai.",
+      "reason": "Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title. 15.5 undeluded, rather than specifically not deceived by another person. 15.19 the undeluded knower, not merely someone who has not been tricked. Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.20 Maelezo",
+      "before": "Krishna analiita hili fundisho la siri kuu zaidi. Kulielewa kunamfanya mtu awe mwenye hekima na kunatimiza kile kinachopaswa kukamilishwa. Fundisho hili linajumuisha mti wa maisha ya kidunia, kuachiliwa kupitia kutoshikamana, uhusiano wa nafsi iliyomo mwilini na Krishna na ukuu wake juu ya kinachoangamia na kisichoangamia. Ujuzi wa mtu mkuu unakamilisha mafundisho ya sura hii.",
+      "after": "Krishna analiita hili fundisho la siri kuu zaidi. Kulielewa kunamfanya mtu awe mwenye hekima na kunatimiza kile kinachopaswa kukamilishwa. Fundisho hili linajumuisha mti wa maisha ya kidunia, kuachiliwa kupitia kutoshikamana, uhusiano wa nafsi hai na Krishna na ukuu wake juu ya kinachoangamia na kisichoangamia. Ujuzi wa Mtu aliye juu kabisa unakamilisha mafundisho ya sura hii.",
+      "reason": "Title/excerpt/15.16/18/19/20 supreme Person rather than a merely great person; explicit philosophical Person terminology retained. Introduction: same explicit supreme Person title. Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).",
+      "reason": "Source2: original English writing and displayed Sanskrit basis, without reproducing Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "3. **Shankara na Ramanuja kuhusu 15.7.** Ufafanuzi wao asilia wa Kisanskriti unaeleza neno *amsha* na uhusiano kati ya nafsi iliyomo mwilini na uungu kwa njia tofauti. [Maandishi ya Kisanskriti na ufafanuzi kuhusu 15.7](https://www.bhagavadgita.eu/en/?p=5062).",
+      "after": "3. **Shankara na Ramanuja kuhusu 15.7.** Ufafanuzi wao asilia wa Kisanskriti unaeleza neno *amsha* na uhusiano kati ya nafsi hai na uungu kwa njia tofauti. [Maandishi ya Kisanskriti na ufafanuzi kuhusu 15.7](https://www.bhagavadgita.eu/en/?p=5062).",
+      "reason": "Living self is broader than an explicitly embodied self; preserve the source term across prose and Source3.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/title/excerpt/tags/introduction, ALL20 COMPLETE Meaning/Explanation pairs in untruncated ranges1–10 and11–20, and all5 full Sources. Exact SHA-bound paragraph operations held unapplied; no manuscript/application edits and no claim of completed Swahili verification.",
+    "15.1–6 retain ENDURINGASHVATTHA rootsABOVEbranchesBELOW/VEDICHYMNLEAVES/KNOWTREEKNOWVEDAS/sourcemetaphor,15.2 BELOWANDABOVEBRANCHES nourishedTHREEQUALITIES SENSEOBJECTNEWSHOOTS/FURTHERROOTSHUMANWORLD ACTIONBINDING complete,15.3 FORMENDBEGINNINGFIRMFOUNDATIONNOTGRASPED/DEEProotsnotonlylongroots/STRONGWEAPONNONATTACHMENT mandatoryCUT andrebirthattachmentsever,15.4 THENNONRETURNSTATE seekREFUGEPRIMALPERSONFROMWHOMnotlocativewhere/ANCIENTWORLDCOURSE/sourceattainmentENDSREBIRTH,15.5 ALLPRID EDELUSIONFREE ATTACHMENTFAULTCONQUER SELFCONSTANTDESIRESAWAY PLEASUREPAINOPPOSITESFREE UNDELUDED→IMPERISHABLESTATE/noassumedfraud,15.6 NOSUNNOMOONNOFIREilluminates/NORETURN/MYSUPREMEABODEnotquartersordinary/contrastworldlight laterdivinesource. Allconditionsandmetaphysicalclaimsretained.",
+    "15.7–11 retain ETERNALPORTIONMYSELF→LIVINGSELF(worldBEINGS) notaddedrestrictiononlyembodied/RamanujarealDEPENDENTCONSTITUENT vsShankaraAPPARENTDIVISIONLIMITINGCONDITIONS/PARTLESSSUPREMESELF bothdifferenttraditionalreadings preserved;SENSESplusMINDSIXTHFROMNATURE allcounts,15.8 LORDOFBODYACQUIRESandDEPARTSBODY carriesTHESEsensorymindcapacities likeWINDcarryingSCENTSFROMTHEIRRESTINGPLACES notwindrestingplace/EcontinuityDEATHREBIRTH,15.9 allFIVEHEARINGSIGHTTOUCHTASTESMELL plusMINDobjectsEXPERIENCED/sensorycapacitiescarrybetweenbodies/SEL FEXPERIENCERdistincttools,15.10 DELUDEDfailPERCEIVE departingREMAININGEXPERIENCINGwithQUALITIES versusKNOWLEDGEEYESEES allstates notonlydeath,15.11STRIVINGYOGINSSEEWITHIN versusUNPREPAREDandDEFICIENTUNDERSTANDING evenSTRIVINGDO NOTSEE/effortANDPREPARATION realisationnotfulfilledperception. No forcedpersonalinterpretation oflivingSELF.",
+    "15.12–16 retain SUNRADIANCElightsWHOLEWORLD MOONFIREalsoMINE andsequenceLIGHTEARTHPLANTSDIGESTION,15.13 ENTEREARTHSUPPORTBEINGSPOWER BECOMESOMANOURISHINGSAP ALLPLANTS/SOMA=MOON explicitnotgenericbeverageandTHEIRPLANTSAPreferent,15.14 UNIVERSALFIRE livingBODIESJOINEDPRANAAPANAvitalbreaths FOURFOODKINDS/allFOURmodesCHEWDRINKLICKS UCK correctalready/noomittedsucking ormodernnutritionalcategories/source5 notesVARIATION,15.15 SEATEDEVERYHEART fromME MEMORYKNOWLEDGEBOTHLOSS notonlyknowledge/VEDASALLMEALONEKNOWABLE VEDANTAMAKER andVEDAKNOWER allroles,15.16 TWO PERSONSPERISHABLEIMPERISHABLE ALLBEINGSPERISHABLE UNCHANGINGoneIMPERISHABLE/titlePersonvalidinSwahilifor philosophicalbeingnotnecessarilyordinaryhuman;ShankaraUNMANIFESTCAUSALPOWER notmerelyINVISIBLE vsRamanujaBOUNDLIBERATEDSELVES vsOTHERSCHANGINGBODIESENDURINGEXPERIENCER allthreeinterpretations andfurtherdistinctionnextverse. Notrewrittentoharmonisecontradictoryidentifications.",
+    "15.17–20 retain HIGHESTPERSONANOTHER DISTINCTFROMBOTHPERISHABLEIMPERISHABLE/SUPREMESELF IMPERISHABLELORDENTERSANDSUSTAINSTHREEWORLDS explicitplural/not2worldsorsingleworld,15.18 IT RANSCENDPERISHABLE HIGHEREVENIMPERISHABLE thereforeWORLDandVEDARECOGNISEPURUSHOTTAMASUPREMEPERSONnotmerelygreatperson/three-waydistinctionwithKrishnaHIGHEST nothumanhistoricalking,15.19 KNOWMEAS SUCH UNDELUDED KNOWWHOLE WORSHIPWHOLEBEING bothcompleteknowledgeanddevotion/source-radiance-groundlivingSELFrelations preserved,15.20 MOSTSECRETTEACHING SINLESS KNOW→WISEACCOMPLISHEDALLTOACCOMPLISH/BHARATA/globalinstructiontreeNONATTACHMENT LIVINGSELFRELATIONSUPREMACYcomplete. No softenedmetaphysics,omittedcondition,changednumber ordoctrinalalternative.",
+    "All5 Sources retain pinnedSanskritrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/noMODERNupstreamtranslationcommentaryimports/Unlicense,Telang1882SBEVIIIChapterXVpublicdomaincomparison/originalENGLISHauthorshipnonreproduction,ShankaraRamanuja15.7 AMSHAdifferentLIVINGSELFDIVINErelation,traditional15.16 differentPERISHABLEIMPERISHABLEidentifications,and15.13–14 SOMAMOON plusFOURFOODCONSUMPTIONMODESwithcategoryVARIATIONS. All sourceURLs/citations/digits/sourceHash/textSourceHash/IDs andmetadataidentifiersunchanged. Wordingdirectlyauthored/reviewedfromEnglish withouttranslationAPIorbrowsertranslationservice; correctionsunapplied."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

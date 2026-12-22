@@ -1,0 +1,229 @@
+{
+  "language": "sw",
+  "chapter": 7,
+  "versePairs": 30,
+  "comparedVersePairs": 30,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10",
+    "7.11",
+    "7.12",
+    "7.13",
+    "7.14",
+    "7.15",
+    "7.16",
+    "7.17",
+    "7.18",
+    "7.19",
+    "7.20",
+    "7.21",
+    "7.22",
+    "7.23",
+    "7.24",
+    "7.25",
+    "7.26",
+    "7.27",
+    "7.28",
+    "7.29",
+    "7.30"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-07.md",
+  "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+  "translationSha256BeforeCorrections": "fadd92c296a9c7342839e6bb127ab7064767af76866425c6f45969f34ba0d71a",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 7: kumjua chanzo cha ulimwengu'\nexcerpt: >-\n  Maana asilia na maelezo ya kimuktadha kwa aya zote 30 kuhusu maarifa,\n  asili, na ibada.\nscriptureChapterFor: bhagavad-gita\nchapter: 7\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 48e133b1a6d74d172ae104a06719d79d4cbfc5feee4c1a266fa4226a66029188\nsourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 7: kujua chanzo cha ulimwengu'\nexcerpt: >-\n  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 30 kuhusu maarifa,\n  asili, na ibada.\nscriptureChapterFor: bhagavad-gita\nchapter: 7\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 48e133b1a6d74d172ae104a06719d79d4cbfc5feee4c1a266fa4226a66029188\nsourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac\n---",
+      "reason": "The title’s source is a broad noun; use neutral knowing rather than imposing animate agreement. Identify English original authorship and Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna anaeleza asili zake za chini na za juu na kujitambulisha kama chanzo na tegemezo la ulimwengu. Anaeleza jinsi guna na maya zinavyoficha maarifa kumhusu, anatofautisha wale wanaokataa na wale wanaomtafuta, na anajadili ibada ya miungu mingine. Sura inamalizika kwa kumjua Brahman, matendo, na Krishna wakati wa kifo.",
+      "after": "Krishna anaeleza asili zake za chini na za juu na kujitambulisha kama chanzo na tegemezo la ulimwengu. Anaeleza jinsi guna na maya zinavyoficha maarifa kumhusu, anatofautisha wale wanaokataa na wale wanaomtafuta, na anajadili ibada ya miungu mingine. Sura inamalizika kwa kujua Brahman, matendo, na Krishna wakati wa kifo.",
+      "reason": "The mixed list includes actions and broad Brahman as well as Krishna; avoid imposing animate agreement on every item.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "after": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "reason": "Attribute the English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.2 Maana",
+      "before": "Nitakueleza maarifa haya pamoja na ufahamu uliotimizwa, kikamilifu. Baada ya kuyajua, hakuna kingine chochote kinachobaki hapa cha kujulikana.",
+      "after": "Nitakueleza maarifa haya pamoja na ufahamu unaotokana na uzoefu wa moja kwa moja, kikamilifu. Baada ya kuyajua, hakuna kingine chochote kinachobaki hapa cha kujulikana.",
+      "reason": "7.2 realised understanding is experiential rather than understanding made fulfilled.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.2 Maelezo",
+      "before": "Jñāna na vijñāna huunganisha maarifa na ufahamu wake uliotimizwa au uliopambanuliwa kikamilifu. Krishna anaahidi kufundisha vyote viwili kikamilifu. Tamko kwamba hakuna kingine kinachobaki kujulikana linayapa maarifa haya nafasi ya juu zaidi: kumjua Krishna kunajumuisha kuelewa chanzo cha ulimwengu na viumbe vilivyomo. Maelezo yanayofuata ya asili zake mbili yanaanza kufafanua upeo wa madai hayo.",
+      "after": "Jñāna na vijñāna huunganisha maarifa na ufahamu wake unaotokana na uzoefu wa moja kwa moja au uliopambanuliwa kikamilifu. Krishna anaahidi kufundisha vyote viwili kikamilifu. Tamko kwamba hakuna kingine kinachobaki kujulikana linayapa maarifa haya nafasi ya juu zaidi: kumjua Krishna kunajumuisha kuelewa chanzo cha ulimwengu na viumbe vilivyomo. Maelezo yanayofuata ya asili zake mbili yanaanza kufafanua upeo wa madai hayo.",
+      "reason": "7.2 preserve the Explanation’s realised OR fully discriminated understanding distinction.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.3 Maana",
+      "before": "Miongoni mwa maelfu ya watu, labda mmoja hujitahidi kufikia ukamilifu; hata miongoni mwa wale wanaojitahidi na kufikia, labda mmoja hunijua katika kweli.",
+      "after": "Miongoni mwa maelfu ya watu, labda mmoja hujitahidi kufikia ukamilifu; hata miongoni mwa wale wanaojitahidi na kufikia, labda mmoja hunijua kweli.",
+      "reason": "7.3 in truth qualifies knowing rather than a location within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.3 Maelezo",
+      "before": "Krishna anaeleza mfululizo wa mafanikio yanayozidi kuwa adimu. Watu wachache hujitahidi kufikia ukamilifu, na hata miongoni mwa wale wanaojitahidi na kufikia, wachache humjua katika kweli. Mafanikio ya kiroho na maarifa ya kweli ya Krishna yanatofautishwa. Maelezo ya asili na ukuu wa kimungu yanayofuata yanatoa maarifa ambayo sasa anampa Arjuna.",
+      "after": "Krishna anaeleza mfululizo wa mafanikio yanayozidi kuwa adimu. Watu wachache hujitahidi kufikia ukamilifu, na hata miongoni mwa wale wanaojitahidi na kufikia, wachache humjua kweli. Mafanikio ya kiroho na maarifa ya kweli ya Krishna yanatofautishwa. Maelezo ya asili na ukuu wa kimungu yanayofuata yanatoa maarifa ambayo sasa anampa Arjuna.",
+      "reason": "7.3 retain true knowing in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.4 Maelezo",
+      "before": "Prakṛti, asili ya Krishna, imegawanywa katika sehemu nane. Tano ni vipengele vikuu: ardhi, maji, moto, hewa na nafasi. Vingine vitatu ni akili, ufahamu unaopambanua na ubinafsi, hisia ya “mimi.” Utendaji wa kiakili na kujitambulisha binafsi hivyo ni vya asili ileile kama ulimwengu wa vipengele. Krishna anaiita hii asili yake ya chini katika aya inayofuata.",
+      "after": "Prakṛti, asili ya Krishna, imegawanywa katika sehemu nane. Tano ni vipengele vikuu: ardhi, maji, moto, hewa na nafasi. Vingine vitatu ni akili, ufahamu unaopambanua na ego, hisia ya “mimi.” Utendaji wa kiakili na kujitambulisha binafsi hivyo ni vya asili ileile kama ulimwengu wa vipengele. Krishna anaiita hii asili yake ya chini katika aya inayofuata.",
+      "reason": "7.4 ego is the sense of I, rather than selfish conduct alone; retain its explicit Swahili definition and punctuation.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.10 Maana",
+      "before": "Nijue kama mbegu ya milele ya viumbe vyote, Partha. Mimi ni ufahamu wa wenye akili na fahari ya wenye fahari.",
+      "after": "Nijue kama mbegu ya milele ya viumbe vyote, Partha. Mimi ni ufahamu wa wenye akili na utukufu ya wenye utukufu.",
+      "reason": "7.10 splendour and the splendid are not restricted to pride or proud people.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.10 Maelezo",
+      "before": "Krishna anajiita mbegu ya milele ya kila kiumbe. Mbegu inaonyesha nguvu ambayo kwayo viumbe vinachipuka, huku “ya milele” ikitofautisha chanzo hiki na viumbe vinavyoangamia inavyozalisha. Pia anajitambulisha na akili ndani ya wenye akili na fahari ndani ya wenye fahari. Kuwapo kwa viumbe na nguvu zao zilizopambanuliwa vyote vinahusishwa naye.",
+      "after": "Krishna anajiita mbegu ya milele ya kila kiumbe. Mbegu inaonyesha nguvu ambayo kwayo viumbe vinachipuka, huku “ya milele” ikitofautisha chanzo hiki na viumbe vinavyoangamia inavyozalisha. Pia anajitambulisha na akili ndani ya wenye akili na utukufu ndani ya wenye utukufu. Kuwapo kwa viumbe na nguvu zao za pekee vyote vinahusishwa naye.",
+      "reason": "7.10 splendour and the splendid are not restricted to pride or proud people. 7.10 distinguished powers are distinctive/excellent powers rather than powers merely discriminated or analysed.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.16 Maana",
+      "before": "Aina nne za watu wanaotenda mema huniabudu, Arjuna: mwenye dhiki, mtafutaji wa maarifa, mtafutaji wa faida ya kimwili na mwenye maarifa, bora wa Wabharata.",
+      "after": "Aina nne za watu wanaotenda mema huniabudu, Arjuna: mwenye dhiki, mtafutaji wa maarifa, mtafutaji wa faida ya kidunia na mwenye maarifa, bora wa Wabharata.",
+      "reason": "7.16 material benefit is worldly benefit, rather than only bodily or physical benefit.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.18 Maelezo",
+      "before": "Aina zote nne za waabudu zinaitwa tukufu, lakini Krishna anamtambulisha mwenye maarifa kama nafsi yake mwenyewe. Nafsi iliyounganishwa ya mwenye maarifa imeimarika ndani ya Krishna pekee kama marudio yasiyopitwa. “Nafsi yangu mwenyewe” imeeleweka kupitia maelezo tofauti ya umoja na utofauti wa kudumu kati ya Bwana na mwenye maarifa. Aya hii inampa mwenye maarifa hadhi iliyo juu ya aina nyingine tatu za waabudu.",
+      "after": "Aina zote nne za waabudu zinaitwa tukufu, lakini Krishna anamtambulisha mwenye maarifa kama nafsi yake mwenyewe. Nafsi iliyounganishwa ya mwenye maarifa imeimarika ndani ya Krishna pekee kama lengo lisilopitwa. “Nafsi yangu mwenyewe” imeeleweka kupitia maelezo tofauti ya umoja na utofauti wa kudumu kati ya Bwana na mwenye maarifa. Aya hii inampa mwenye maarifa hadhi iliyo juu ya aina nyingine tatu za waabudu.",
+      "reason": "7.18 unsurpassed destination is the attainment sought, rather than repetitions.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.19 Maana",
+      "before": "Mwishoni mwa vizazi vingi, mtu mwenye maarifa huchukua kimbilio kwangu, akitambua, “Vasudeva ni vyote.” Nafsi kuu kama hiyo ni adimu sana.",
+      "after": "Baada ya kuzaliwa mara nyingi, mtu mwenye maarifa huchukua kimbilio kwangu, akitambua, “Vasudeva ni vyote.” Nafsi kuu kama hiyo ni adimu sana.",
+      "reason": "7.19 many births concerns successive births of the person, not many family generations.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.19 Maelezo",
+      "before": "Vizazi vingi vinatangulia maarifa yanayoelezwa hapa. Mwishoni mwake, mwenye maarifa huchukua kimbilio kwa Krishna akiwa na ufahamu kwamba Vasudeva ni kila kitu. Vasudeva ni jina la Krishna, na tamko hilo linakusanya ulimwengu wote chini ya utambulisho huo. Krishna anaiita nafsi kuu kama hiyo kuwa adimu sana, akirejelea uadimu wa kumjua katika kweli uliotajwa mwanzoni mwa sura.",
+      "after": "Kuzaliwa mara nyingi kunatangulia maarifa yanayoelezwa hapa. Mwishoni mwa kuzaliwa huko, mwenye maarifa huchukua kimbilio kwa Krishna akiwa na ufahamu kwamba Vasudeva ni kila kitu. Vasudeva ni jina la Krishna, na tamko hilo linakusanya ulimwengu wote chini ya utambulisho huo. Krishna anaiita nafsi kuu kama hiyo kuwa adimu sana, akirejelea uadimu wa kumjua kweli uliotajwa mwanzoni mwa sura.",
+      "reason": "7.19 final reference to7.3 likewise concerns true knowing. 7.19 retain many births, not generations, throughout the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.23 Maelezo",
+      "before": "Krishna anawaita waabudu hawa watu wenye ufahamu mdogo na zawadi zao kuwa na kikomo. Marudio yao yanalingana na ibada yao: wale wanaoabudu miungu huifikia miungu hiyo, huku waabudu wa Krishna wakimfikia yeye. Hii inafuata uthibitisho wake kwamba yeye pekee huamuru faida zinazopatikana kupitia miungu mingine. Sehemu hii inatofautisha matokeo yao yenye kikomo na kumfikia Krishna mwenyewe.",
+      "after": "Krishna anawaita waabudu hawa watu wenye ufahamu mdogo na zawadi zao kuwa na kikomo. Wanachokifikia kinalingana na ibada yao: wale wanaoabudu miungu huifikia miungu hiyo, huku waabudu wa Krishna wakimfikia yeye. Hii inafuata uthibitisho wake kwamba yeye pekee huamuru faida zinazopatikana kupitia miungu mingine. Sehemu hii inatofautisha matokeo yao yenye kikomo na kumfikia Krishna mwenyewe.",
+      "reason": "7.23 the destination actually reached corresponds to worship; avoid a term suggesting repetitions.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.26 Maelezo",
+      "before": "Krishna anadai maarifa ya kila kiumbe katika wakati uliopita, uliopo na ujao. Dhidi ya maarifa haya ya kina anasema kuwa hakuna anayemjua. Tofauti hii inaendeleza tamko lililotangulia kwamba yoga-māyā inaficha asili yake isiyozaliwa na isiyoharibika kutoka kwa ulimwengu uliodanganyika. Maarifa hutiririka kutoka kwa Bwana kwenda kwa viumbe vyote, huku viumbe hivyo visipomtambua yule anayevijua.",
+      "after": "Krishna anadai maarifa ya kila kiumbe katika wakati uliopita, uliopo na ujao. Dhidi ya maarifa haya yanayojumuisha vyote anasema kuwa hakuna anayemjua. Tofauti hii inaendeleza tamko lililotangulia kwamba yoga-māyā inaficha asili yake isiyozaliwa na isiyoharibika kutoka kwa ulimwengu uliodanganyika. Maarifa hutiririka kutoka kwa Bwana kwenda kwa viumbe vyote, huku viumbe hivyo visipomtambua yule anayevijua.",
+      "reason": "7.26 comprehensive scope concerns all beings across past/present/future rather than depth alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.27 Maana",
+      "before": "Kupitia udanganyifu wa vinyume, uliozaliwa na tamaa na chuki, viumbe vyote huingia katika mkanganyiko wakati wa kuja kwao katika uwepo, kizazi cha Bharata, mteketezaji wa maadui.",
+      "after": "Kupitia upotovu wa ufahamu wa vinyume, uliozaliwa na tamaa na kutopenda, viumbe vyote huingia katika mkanganyiko wakati wa kuja kwao katika uwepo, mzao wa Bharata, mteketezaji wa maadui.",
+      "reason": "7.27 aversion is broader than hatred. 7.27 descendant addresses Arjuna individually rather than an entire generation. 7.27/28 delusion is mistaken understanding, without requiring deliberate deception.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.27 Maelezo",
+      "before": "Tamaa na chuki huzalisha udanganyifu wa vinyume. Kupitia udanganyifu huo, viumbe vyote huanguka katika mkanganyiko vinapokuja katika uwepo. Raha na maumivu, na kile kinachotamaniwa na kinachochukiwa, hugawanya uzoefu wao. Krishna anaweka udanganyifu huu mwanzoni mwa maisha yenye mwili; aya inayofuata inaeleza wale ambao matendo yao mema na uhuru wao kutoka kwa makosa vinawawezesha kuuepuka.",
+      "after": "Tamaa na kutopenda huzalisha upotovu wa ufahamu wa vinyume. Kupitia upotovu wa ufahamu huo, viumbe vyote huanguka katika mkanganyiko vinapokuja katika uwepo. Raha na maumivu, na kile kinachotamaniwa na kisichopendwa, hugawanya uzoefu wao. Krishna anaweka upotovu wa ufahamu huu mwanzoni mwa maisha yenye mwili; aya inayofuata inaeleza wale ambao matendo yao yenye thawabu na uhuru wao kutoka kwa makosa vinawawezesha kuuepuka.",
+      "reason": "7.27 preserve broader aversion in the Explanation. 7.27 desired and disliked does not restrict dislike to hatred. 7.27/28 delusion is mistaken understanding, without requiring deliberate deception. 7.27 merit is religious/karmic merit, rather than only a general good quality.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.28 Maana",
+      "before": "Lakini watu wenye matendo mema ambao makosa yao yamefika mwisho, wakiwa huru kutoka kwa udanganyifu wa vinyume, huniabudu kwa azimio thabiti.",
+      "after": "Lakini watu wenye matendo yenye thawabu ambao makosa yao yamefika mwisho, wakiwa huru kutoka kwa upotovu wa ufahamu wa vinyume, huniabudu kwa azimio thabiti.",
+      "reason": "7.27/28 delusion is mistaken understanding, without requiring deliberate deception. 7.28 Meaning retains meritorious action as a stated qualification.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.28 Maelezo",
+      "before": "Wale ambao wametenda matendo mema na ambao makosa yao yameisha wamewekwa huru kutoka kwa udanganyifu wa vinyume. Kisha humwabudu Krishna kwa nadhiri thabiti. Aya hii inaunganisha moja kwa moja kuisha kwa makosa, kuachiliwa kutoka kwa udanganyifu na ibada thabiti. Inatoa upande wa pili wa watenda mabaya walioelezwa katika 7.15, ambao maarifa yao yamechukuliwa na māyā na ambao hawachukui kimbilio kwake.",
+      "after": "Wale ambao wametenda matendo yenye thawabu na ambao makosa yao yameisha wamewekwa huru kutoka kwa upotovu wa ufahamu wa vinyume. Kisha humwabudu Krishna kwa nadhiri thabiti. Aya hii inaunganisha moja kwa moja kuisha kwa makosa, kuachiliwa kutoka kwa upotovu wa ufahamu na ibada thabiti. Inatoa upande wa pili wa watenda mabaya walioelezwa katika 7.15, ambao maarifa yao yamechukuliwa na māyā na ambao hawachukui kimbilio kwake.",
+      "reason": "7.27/28 delusion is mistaken understanding, without requiring deliberate deception. 7.28 Explanation retains the same meritorious-action qualification.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.29 Maana",
+      "before": "Wale wanaojitahidi kupata uhuru kutoka kwa uzee na kifo, wakichukua kimbilio kwangu, huja kumjua Brahman, uhalisia wote wa nafsi na tendo kwa ukamilifu wake.",
+      "after": "Wale wanaojitahidi kupata uhuru kutoka kwa uzee na kifo, wakichukua kimbilio kwangu, huja kuijua Brahman, uhalisia wote wa nafsi na tendo kwa ukamilifu wake.",
+      "reason": "7.29 preserve broad Brahman rather than force an animate Person.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.29 Maelezo",
+      "before": "Shauku ya ukombozi sasa inaleta istilahi kadhaa za kitaalamu mbele. Brahman, adhyātma na karma zinataja nyanja za uhalisia ambazo mtafutaji lazima azielewe. Sura inawasilisha kimbilio katika Krishna kama msingi wa uchunguzi huu wa kina. Uzee na kifo vinaunganisha lengo lake na udhaifu wa uwepo wenye mwili, huku upana wa maarifa yaliyoahidiwa ukiandaa ombi la Arjuna la ufafanuzi sahihi zaidi katika sura inayofuata.",
+      "after": "Shauku ya ukombozi sasa inaleta istilahi kadhaa za kitaalamu mbele. Brahman, adhyātma na karma zinataja nyanja za uhalisia ambazo mtafutaji lazima azielewe. Sura inawasilisha kimbilio katika Krishna kama msingi wa uchunguzi huu wa mambo yote hayo. Uzee na kifo vinaunganisha lengo lake na udhaifu wa uwepo wenye mwili, huku upana wa maarifa yaliyoahidiwa ukiandaa ombi la Arjuna la ufafanuzi sahihi zaidi katika sura inayofuata.",
+      "reason": "7.29 comprehensive inquiry concerns all the named dimensions, not merely depth.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).\n",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL30 full Meaning/Explanation pairs in untruncated ranges1–15 and16–30 and both completeSources. Exact nonoverlapping paragraph corrections held unapplied in the task workspace during Malay committed-source verification. English and Swahili source unchanged and uncounted.",
+    "Full introduction preserves LOWERHIGHERNATURE/SOURCEANDSUPPORTWORLD/gunamayaKNOWLEDGEOBSCURATION/refusersSEEKERS/OTHERGODSworship andBRAHMANACTIONKRISHNAatDEATH.7.1–7 retain MINDATTACHEDME/YOGAPRACTICE/REFUGEME/HEAR→FULLNODOUBTknow/Partha andDEVOTIONDISCIPLINEconditions,7.2 KNOWLEDGEandREALISEDexperientialORFULLYDISCRIMINATEDunderstanding notmadefulfilled/BOTHcompletelytaught/NOTHINGFURTHERremainsKNOWN/sourceWORLDANDBEINGS/twoNATURESscope,7.3 THOUSANDS/PERHAPSoneSTRIVESPERFECTION/EVENSTRIVEANDATTAIN PERHAPSoneKNOWSMETRULYnotlocativeintruth/spiritualACCOMPLISHMENTdistinguishedfromTRUEKrishnaKNOWLEDGE,7.4 EXACTEIGHT earthWATERFIREAIRSPACE MINDUNDERSTANDINGEGO=Isensenotselfishness-only/FIVEgreatELEMENTS+THREEmentalcomponents/mentalSELFIDENTIFICATIONpartNATUREnotoutsideit,7.5 THISLOWER versusANOTHERHIGHERlivingPRINCIPLE/JIVABHUTA/sustainsWORLD/BOTHMINE/unionMENTALMATERIALwithLIVINGSELF createsBEINGS,7.6 ALLBEINGSfromTHESETWO/KRISHNAORIGINandDISSOLUTIONWHOLEWORLD/prabhavaPRALAYAcosmic scale/SHAREDdependencevariedFORMS,7.7 NOTHINGWHATSOEVERHIGHER/ALLGEMCLUSTERSonTHREAD/multipleGEMSnecklacesupport/IMMANENCEandSUPREMACY ratherthanonlydistantdeity.",
+    "7.8–15 retain waterTASTE/SUNMOONRADIANCE/OMALLVEDAS/SOUNDSPACE/HUMANVIGOURM andHUMANORMANLYVIGOUR E ALREADYfaithfulnotmartialheroism-only, PUREearthFRAGRANCE/fireBRILLIANCE/LIFEALLBEINGS/AUSTERITYactualtapaspractice/elementallivingSPIRITUALEFFORTallunified, ETERNALSEEDALLbeings/unperishingSOURCEvsperishingPRODUCTS/UNDERSTANDINGINTELLIGENT/SPLENDOURSPLENDIDnotpride-only/distinguishedPOWER Snotmereanalysedpowers,7.11 STRONGSTRENGTHfreeDESIREATTACHMENT versusDESIRENONCONFLICTDHARMAqualifiednotALLdesireapproved/FIRSTandSECONDqualificationdifferent,7.12 ALLSATTVARAJASTAMAS conditionsFROMMEALONE yetNOTINTHEM/THEYINME/asymmetrySOURCE notEXHAUSTED/presenceTRANSCENDENCE,7.13 WHOLEWORLDdeludedTHREEqualities/notRECOGNISEME/BEYONDandIMPERISHABLE/ E actualLORDFROMWHOM alreadycorrectnotWHERE,7.14 MYDIVINEMAYAcomposedTHREEGUNAS/DIFFICULTCROSS/REFUGEMEALONEcrosses/MYPOWERexplicit,7.15 WRONGDOERSDELUDEDLOWESTHUMANS/mayaKNOWLEDGETAKEN/asuricDISPOSITION/N OREFUGE/sourceCONDEMNATIONSdirect/Chapter16follows. No modern excuse or narrowing of philosophical claims.",
+    "7.16–23 retain EXACTFOURGOODACTIONrighteousWORSHIPPERS distressedRELIEF/KNOWLEDGESEEKER/materialWORLDLYBENEFITnotbody-only/KNOWERalreadyunderstands/ALLWORSHIP/KNOWERHIGHEST,7.17 ALWAYSMEjoined/MEALONEDEVOTION/MEEXCEEDINGLYDEARtoKNOWER andKNOWERDEARME reciprocal/UNDIVIDEDnotonlyundistracted/KNOWLEDGELOVEjoined/KNOWERseeksKRISHNAHIMSELFnotrewards,7.18 ALLNOBLE/KNOWERMYVERYSELF/notego/SELFintegrated/MEALONEUNSURPASSEDGOAL actualdestinationnotrepetitions/differentUNITYversusENDURINGDISTINCTIONLORDKNOWER interpretationsretained,7.19 MANYBIRTHSnotfamilyGENERATIONS→KNOWLEDGEREFUGE/realiseVASUDEVAALL/Krishnaname/WHOLEWORLDunderidentity/VERYRAREGREATSOUL andTRUEKNOWING7.3recall,7.20 PARTICULARDESIRES carryUNDERSTANDINGtoOTHERDEITIES/respectiveOBSERVANCES/OWNNATURE/governchoiceobject/FINITEbenefits,7.21 WHICHEVERformFAITHWORSHIP/ KRISHNAsteadiesTHATfaith evenOTHERDEITYworship/DEVOTEEchoosesFORM,7.22 firmFAITH→WORSHIPform→DESIREDOBJECTSfromITyetbenefitsordainedKRISHNAALONE/BOTHFAITHRESULTdependHIM/ultimateGIVER,7.23 SMALLUNDERSTANDINGworshippers/FINITEFRUITS/GODWORSHIPPERS→GODS/MYDEVOTEES→ME/reachedDESTINATIONnotrepetition tiedWORSHIP. Hierarchy/exclusive devotion preservedwithoutreinterpretation.",
+    "7.24–30 retain withoutDISCERNMENT/unmanifestME regardedMANIFEST/HIGHERNATUREunknown/IMPERISHABLEUNSURPASSED/distincttraditionsDIVINEFORMEMBODIMENT relation andYOGAMAYAconcealment,7.25 NOTrevealedEVERYONE/YOGAMAYAVEIL/DELUDEDWORLDnotrecogniseUNBORNIMPERISHABLE/realityNOTequallyEVIDENT,7.26 ALLPASTPRESENTFUTUREBEINGSKNOWNME/NOBODYKNOWSME/comprehensiveALLscope notmereDEPTH/KNOWLEDGELORD→BEINGSnotreversed,7.27 DESIREAVERSIONbroaderthanHATRED→DELU SIONopposites notrequiredintentionalDECEPTION/ALLBEINGSatCOMINGEXISTENCECONFUSION/PLEASUREPAIN andDESIREDDISLIKEDnotonlyHATED/descendantINDIVIDUALArjuna/scorcherFOES,7.28 MERITORIOUSactionsreligiousTHAWABU/wrongdoingENDED→FREEDELU SION→FIRMWORSHIPresolveMnadhiriVOWS E/EXHAUSTIONwrongdoingnotonlylessened/COUNTERPART7.15nonrefugers,7.29 OLDAGEANDDEATHFREEDOMseekers/REFUGEME→BRAHMAN/WHOLESELFREALITY/ENTIREACTION/ADHYATMAKARMAtechnicalterms/comprehensiveALLnamedDIMENSIONS notonlydepth andnextchapterPRECISEdefinitions,7.30 THREEtechnicalDOMAINS applyBEINGS/DIVINEPOWERS/SACRIFICE alreadyclear nyanja za notaddedworlds/MEknownwithINTEGRATEDMIND EVENDEPARTURE/DEATHtime/ADHIBHUTA ADHIDAIVA ADHIYAJNA plusBrahmanadhyatmakarma leadChapter8questions. Preserve all quantities,negations,agentsanddoctrinaldistinctions.",
+    "BothfullSources preserve pinnedrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterVII/publicdomaincomparison/Englishoriginalauthorship/nonreproduction. All URLs/digits/citationmarkers/sourceHash/textSourceHash/metadataidentifiers/IDs unchanged. No translation API, sourceapplication, applicationedit, Gitcommit or releaseclaim."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

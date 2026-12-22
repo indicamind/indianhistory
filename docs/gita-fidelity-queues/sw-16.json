@@ -1,0 +1,202 @@
+{
+  "language": "sw",
+  "chapter": 16,
+  "versePairs": 24,
+  "comparedVersePairs": 24,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "16.1",
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6",
+    "16.7",
+    "16.8",
+    "16.9",
+    "16.10",
+    "16.11",
+    "16.12",
+    "16.13",
+    "16.14",
+    "16.15",
+    "16.16",
+    "16.17",
+    "16.18",
+    "16.19",
+    "16.20",
+    "16.21",
+    "16.22",
+    "16.23",
+    "16.24"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationSha256BeforeCorrections": "c265519c8fe84458e129d967f49bf74da39396c45bce965880a8977d206d2724",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 16: mielekeo ya kimungu na ya uharibifu'\nexcerpt: 'Ufafanuzi asilia wa maana na maelezo ya kila aya katika muktadha wake kuhusu tabia, tamaa, mwenendo wa uharibifu na utambuzi.'\nscriptureChapterFor: bhagavad-gita\nchapter: 16\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 88c1d60eb2a57190f11cdb4301c93f22cf9f2ae544607979b8cf48bc60eb8c68\nsourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 16: mielekeo ya kimungu na ya uharibifu'\nexcerpt: 'Tafsiri ya Kiswahili ya maana na maelezo ya Kiingereza yaliyoandikwa upya kwa kila aya katika muktadha wake kuhusu tabia, tamaa, mwenendo wa uharibifu na utambuzi.'\nscriptureChapterFor: bhagavad-gita\nchapter: 16\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 88c1d60eb2a57190f11cdb4301c93f22cf9f2ae544607979b8cf48bc60eb8c68\nsourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9\n---",
+      "reason": "Excerpt: English original prose and its Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna anatofautisha sifa za kimungu na za kiasura, akisema kwamba za kimungu huongoza kwenye ukombozi na za kiasura huongoza kwenye kifungo. Anaeleza imani, tamaa na matendo ya watu wa kiasura, kuanguka kwao jehanamu na kuzaliwa kwao mara kwa mara katika matumbo ya kiasura. Sura inamalizika kwa kutaja tamaa, hasira na ulafi kuwa malango ya jehanamu na kuyafanya maandiko kuwa mamlaka ya kile kinachopaswa na kisichopaswa kufanywa.",
+      "after": "Krishna anatofautisha sifa za kimungu na za kiasura, akisema kwamba za kimungu huongoza kwenye ukombozi na za kiasura huongoza kwenye kifungo. Anaeleza imani, tamaa na matendo ya watu wa kiasura, kuanguka kwao jehanamu na kuzaliwa kwao mara kwa mara katika matumbo ya uzazi ya kiasura. Sura inamalizika kwa kutaja tamaa, hasira na ulafi kuwa malango ya jehanamu na kuyafanya maandiko kuwa mamlaka ya kile kinachopaswa na kisichopaswa kufanywa.",
+      "reason": "Introduction/16.19/20 rebirth is in asuric WOMBS rather than undifferentiated bellies.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "after": "Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "reason": "Introduction: explicit original English basis for both blocks rather than fresh independent Swahili commentary from Sanskrit.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.2 Maana",
+      "before": "Kutodhuru, ukweli, uhuru kutokana na hasira, kuachilia, amani, kutotafuta makosa kwa chuki, huruma kwa viumbe, kutokuwa na ulafi, upole, haya na kutokuwa na wepesi usiotulia—",
+      "after": "Kutodhuru, ukweli, uhuru kutokana na hasira, kuachilia, amani, kutotafuta makosa kwa chuki, huruma kwa viumbe, kutokuwa na ulafi, upole, haya na kutokuwa na vitendo visivyo na uzito vya kutotulia—",
+      "reason": "16.2 absence of restless frivolity rather than mere lightness, speed or agility.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.2 Maelezo",
+      "before": "Sifa za kimungu zinajumuisha kutodhuru, ukweli, kutokuwa na hasira, kuachilia na amani. Krishna anaongeza kutotafuta makosa kwa chuki, huruma kwa viumbe, kutokuwa na ulafi, upole, haya na uhuru kutokana na wepesi usiotulia. Haya hapa ni kizuizi dhidi ya mwenendo usio wa heshima. Orodha inaeleza mielekeo na mwenendo wa hazina ya kimungu.",
+      "after": "Sifa za kimungu zinajumuisha kutodhuru, ukweli, kutokuwa na hasira, kuachilia na amani. Krishna anaongeza kutotafuta makosa kwa chuki, huruma kwa viumbe, kutokuwa na ulafi, upole, haya na uhuru kutokana na vitendo visivyo na uzito vya kutotulia. Haya hapa ni kizuizi dhidi ya mwenendo usio wa heshima. Orodha inaeleza mielekeo na mwenendo wa hazina ya kimungu.",
+      "reason": "16.2 Explanation retains the same frivolous restless conduct.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.7 Maelezo",
+      "before": "Watu wa kiasura hawajui *pravritti* na *nivritti*, ni mwenendo upi unapaswa kufuatwa na upi unapaswa kuepukwa. Krishna pia anakanusha kuwa wana usafi, mwenendo unaofaa na ukweli. Ukosefu wao wa utambuzi kwa hiyo umeunganishwa na kushindwa katika maadhimisho na tabia. Sura inamalizika kwa kutangaza maandiko kuwa mamlaka ya kuamua kile kinachopaswa na kisichopaswa kufanywa.",
+      "after": "Watu wa kiasura hawajui *pravritti* na *nivritti*, ni mwenendo upi unapaswa kufuatwa na upi unapaswa kuepukwa. Krishna pia anakanusha kuwa wana usafi, mwenendo unaofaa na ukweli. Ukosefu wao wa utambuzi kwa hiyo umeunganishwa na kushindwa katika matendo ya kidini na tabia. Sura inamalizika kwa kutangaza maandiko kuwa mamlaka ya kuamua kile kinachopaswa na kisichopaswa kufanywa.",
+      "reason": "16.7/10/17 observance includes religious practice and conduct rather than commemorative celebrations alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.10 Maana",
+      "before": "Wakishikamana na tamaa isiyoshiba, wakiwa wamejaa unafiki, kiburi na ulevi, wanachukua misimamo ya uongo kupitia udanganyifu na kuendelea na ahadi zisizo safi.",
+      "after": "Wakishikamana na tamaa isiyoshiba, wakiwa wamejaa unafiki, kiburi na ulevi, wanachukua misimamo ya uongo kupitia upotovu wa ufahamu na kuendelea na mifumo michafu ya kujitoa kwa matendo.",
+      "reason": "16.10/15/16/20 delusion is mistaken understanding rather than requiring intentional fraud. 16.10 impure commitments concern adopted practices and dedication rather than mere promises.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.10 Maelezo",
+      "before": "Watu wa kiasura wanashikamana na tamaa isiyoweza kutoshelezwa. Unafiki, kiburi na ulevi vinaambatana nayo. Udanganyifu huwaongoza kushikilia misimamo ya uongo na kufuata ahadi zisizo safi. Krishna anaeleza hamu zao pamoja na imani na maadhimisho wanayotumia kuzitekeleza, akiendeleza maelezo ya ukosefu wao wa ukweli na mwenendo unaofaa.",
+      "after": "Watu wa kiasura wanashikamana na tamaa isiyoweza kutoshelezwa. Unafiki, kiburi na ulevi vinaambatana nayo. Upotovu wa ufahamu huwaongoza kushikilia misimamo ya uongo na kufuata mifumo michafu ya kujitoa kwa matendo. Krishna anaeleza hamu zao pamoja na imani na matendo ya kidini wanayotumia kuzitekeleza, akiendeleza maelezo ya ukosefu wao wa ukweli na mwenendo unaofaa.",
+      "reason": "16.7/10/17 observance includes religious practice and conduct rather than commemorative celebrations alone. 16.10 Explanation retains the same delusion rather than deliberate deception. 16.10 impure commitments concern adopted practices and dedication rather than mere promises.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.15 Maelezo",
+      "before": "Utajiri na uzazi bora vinakuwa msingi wa dai kwamba hakuna aliye sawa na mzungumzaji. Pia anajigamba kuwa atatoa dhabihu, atatoa na atafurahi. Krishna anaita hili ujinga na udanganyifu. Dhabihu na kutoa vinajumuishwa katika majigambo kwa sababu navyo vinaweza kutumika kutangaza utajiri na ukuu.",
+      "after": "Utajiri na uzazi bora vinakuwa msingi wa dai kwamba hakuna aliye sawa na mzungumzaji. Pia anajigamba kuwa atatoa dhabihu, atatoa na atafurahi. Krishna anaita hili ujinga na upotovu wa ufahamu. Dhabihu na kutoa vinajumuishwa katika majigambo kwa sababu navyo vinaweza kutumika kutangaza utajiri na ukuu.",
+      "reason": "16.10/15/16/20 delusion is mistaken understanding rather than requiring intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.16 Maana",
+      "before": "Wakichanganyikiwa na mawazo mengi, wakifungiwa katika wavu wa udanganyifu na kushikamana na starehe ya tamaa, wanaanguka katika jehanamu chafu.",
+      "after": "Wakichanganyikiwa na mawazo mengi, wakifungiwa katika wavu wa upotovu wa ufahamu na kushikamana na starehe ya tamaa, wanaanguka katika jehanamu chafu.",
+      "reason": "16.10/15/16/20 delusion is mistaken understanding rather than requiring intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.16 Maelezo",
+      "before": "Wakichanganyikiwa na mawazo mengi, wakiwa wamenaswa katika udanganyifu na kushikamana na starehe ya tamaa, watu hawa wanaanguka katika jehanamu chafu. Krishna anataja jehanamu kuwa tokeo la maisha ya kiasura yaliyokwisha elezwa. Wavu wa udanganyifu, kuongezeka kwa tamaa na kushikamana na starehe vinakamilika katika kuanguka huku.",
+      "after": "Wakichanganyikiwa na mawazo mengi, wakiwa wamenaswa katika upotovu wa ufahamu na kushikamana na starehe ya tamaa, watu hawa wanaanguka katika jehanamu chafu. Krishna anataja jehanamu kuwa tokeo la maisha ya kiasura yaliyokwisha elezwa. Wavu wa upotovu wa ufahamu, kuongezeka kwa tamaa na kushikamana na starehe vinakamilika katika kuanguka huku.",
+      "reason": "16.10/15/16/20 delusion is mistaken understanding rather than requiring intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.17 Maana",
+      "before": "Wakijitukuza, wakiwa wagumu, na kulewa kwa mali na heshima, wanafanya dhabihu kwa jina tu, kwa unafiki na bila maadhimisho yanayofaa.",
+      "after": "Wakijitukuza, wakiwa wagumu, na kulewa kwa mali na heshima, wanafanya dhabihu kwa jina tu, kwa unafiki na bila matendo ya kidini yanayofaa.",
+      "reason": "16.7/10/17 observance includes religious practice and conduct rather than commemorative celebrations alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.17 Maelezo",
+      "before": "Watu wa kiasura wanajitukuza, wanabaki wakaidi na wamelewa kwa mali na heshima. Dhabihu zao ni dhabihu kwa jina tu, zinazofanywa kwa maonyesho na bila maadhimisho yaliyoagizwa. Krishna anatofautisha dai la kutoa dhabihu na utekelezaji unaofaa. Matendo yao ya kidini yanaongozwa na kiburi na unafiki uleule ulioelezwa miongoni mwa sifa zao nyingine.",
+      "after": "Watu wa kiasura wanajitukuza, wanabaki wakaidi na wamelewa kwa mali na heshima. Dhabihu zao ni dhabihu kwa jina tu, zinazofanywa kwa maonyesho na bila matendo ya kidini yaliyoagizwa. Krishna anatofautisha dai la kutoa dhabihu na utekelezaji unaofaa. Matendo yao ya kidini yanaongozwa na kiburi na unafiki uleule ulioelezwa miongoni mwa sifa zao nyingine.",
+      "reason": "16.7/10/17 observance includes religious practice and conduct rather than commemorative celebrations alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.18 Maana",
+      "before": "Wakitegemea ubinafsi, nguvu, kiburi, tamaa na hasira, watu hawa wenye chuki wananichukia katika miili yao wenyewe na katika miili ya wengine.",
+      "after": "Wakitegemea hisia ya mimi, nguvu, kiburi, tamaa na hasira, watu hawa wenye kinyongo wananichukia katika miili yao wenyewe na katika miili ya wengine.",
+      "reason": "16.18 egoism concerns I-sense rather than selfishness alone. 16.18 resentful people then actually hate Krishna; keep resentment and hatred distinct.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.18 Maelezo",
+      "before": "Wakitegemea ubinafsi, nguvu, kiburi, tamaa na hasira, wanamchukia Krishna aliyepo katika miili yao wenyewe na katika miili ya wengine. Uadui wao kwa hiyo unamfikia Bwana akaaye ndani. Krishna anaitambua chuki hii, pamoja na kinyongo na ukatili, kuwa msingi wa adhabu na kuzaliwa kwa kiasura mara kwa mara kunakotangazwa katika aya zinazofuata.",
+      "after": "Wakitegemea hisia ya mimi, nguvu, kiburi, tamaa na hasira, wanamchukia Krishna aliyepo katika miili yao wenyewe na katika miili ya wengine. Uadui wao kwa hiyo unamfikia Bwana akaaye ndani. Krishna anaitambua chuki hii, pamoja na kinyongo na ukatili, kuwa msingi wa adhabu na kuzaliwa kwa kiasura mara kwa mara kunakotangazwa katika aya zinazofuata.",
+      "reason": "16.18 egoism concerns I-sense rather than selfishness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.19 Maana",
+      "before": "Watu hao wenye chuki, wakatili, wasio na baraka, wa chini kabisa miongoni mwa wanadamu, ninawatupa daima ndani ya mzunguko wa kuwepo katika matumbo ya kiasura.",
+      "after": "Watu hao wenye chuki, wakatili, wasio wa heri, wa chini kabisa miongoni mwa wanadamu, ninawatupa daima ndani ya mzunguko wa kuwepo katika matumbo ya uzazi ya kiasura.",
+      "reason": "16.19 inauspicious rather than merely lacking a divine blessing; retain the lowest-human condemnation. Introduction/16.19/20 rebirth is in asuric WOMBS rather than undifferentiated bellies.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.19 Maelezo",
+      "before": "Krishna anatangaza kwamba anawatupa mara kwa mara watu hawa wenye chuki, wakatili na wasio na baraka katika matumbo ya kiasura ndani ya samsara. Anawaita wa chini kabisa miongoni mwa wanadamu. Aya hii inahusisha waziwazi adhabu yao na kuzaliwa kwao mara kwa mara naye. Ukatili na chuki yao huongoza kwenye kuendelea kuwepo mwilini miongoni mwa viumbe vya aina ileile ya kiasura.",
+      "after": "Krishna anatangaza kwamba anawatupa mara kwa mara watu hawa wenye chuki, wakatili na wasio wa heri katika matumbo ya uzazi ya kiasura ndani ya samsara. Anawaita wa chini kabisa miongoni mwa wanadamu. Aya hii inahusisha waziwazi adhabu yao na kuzaliwa kwao mara kwa mara naye. Ukatili na chuki yao huongoza kwenye kuendelea kuwepo mwilini miongoni mwa viumbe vya aina ileile ya kiasura.",
+      "reason": "16.19 inauspicious rather than merely lacking a divine blessing; retain the lowest-human condemnation. Introduction/16.19/20 rebirth is in asuric WOMBS rather than undifferentiated bellies.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.20 Maana",
+      "before": "Wakiingia katika uzazi wa kiasura, wakiwa wamedanganyika kizazi baada ya kizazi, wanashindwa kunifikia, mwana wa Kunti, na kisha wanakwenda katika hali ya chini zaidi.",
+      "after": "Wakiingia katika uzazi wa kiasura, wakiwa wenye ufahamu uliopotoka kuzaliwa baada ya kuzaliwa, wanashindwa kunifikia, mwana wa Kunti, na kisha wanakwenda katika hali ya chini zaidi.",
+      "reason": "16.20 birth after birth concerns the same beings’ rebirths rather than family generations. 16.20 deluded through successive births rather than necessarily victims of deliberate deception.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.20 Maelezo",
+      "before": "Baada ya kuingia katika matumbo ya kiasura, wanabaki wamedanganyika kizazi baada ya kizazi. Wanashindwa kumfikia Krishna na wanashuka katika hali ya chini zaidi. Aya hii inaendeleza adhabu iliyotangazwa katika aya iliyotangulia: kuzaliwa kwa kiasura mara kwa mara hakukomeshi udanganyifu wao bali kunafuatiwa na kushuka zaidi na kuendelea kushindwa kumfikia Bwana.",
+      "after": "Baada ya kuingia katika matumbo ya uzazi ya kiasura, wanabaki wenye ufahamu uliopotoka kuzaliwa baada ya kuzaliwa. Wanashindwa kumfikia Krishna na wanashuka katika hali ya chini zaidi. Aya hii inaendeleza adhabu iliyotangazwa katika aya iliyotangulia: kuzaliwa kwa kiasura mara kwa mara hakukomeshi upotovu wa ufahamu wao bali kunafuatiwa na kushuka zaidi na kuendelea kushindwa kumfikia Bwana.",
+      "reason": "16.10/15/16/20 delusion is mistaken understanding rather than requiring intentional fraud. Introduction/16.19/20 rebirth is in asuric WOMBS rather than undifferentiated bellies. 16.20 birth after birth concerns the same beings’ rebirths rather than family generations. 16.20 deluded through successive births rather than necessarily victims of deliberate deception.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVI.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVI.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).\n",
+      "reason": "Source2: original English authorship, displayed Sanskrit and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/title/excerpt/tags/introduction, EVERY full Meaning/Explanation for all24 verses in untruncated paired ranges1–12 and13–24, and BOTH complete Sources. SHA-bound exact paragraph corrections held unapplied in task workspace; manuscript source unchanged and not counted fully verified.",
+    "16.1–6 retain FULLDIVINElist across1–3:FEARLESSINNERPURITYKNOWLEDGEYOGASTEADYGENEROSITYRESTRAINTSACRIFICESACREDSTUDYAUSTERITYSTRAIGHTFORWARDNESS/NONINJURYTRUTHNOANG ERRELINQUISHMENTPEACENOMALICIOUSFAULTFINDCOMPASSIONNOGREEDGENTLENESSSHAME(absenceDISHONOURABLECONDUCT)NORESTLESSFRIVOLITYnotphysicalagility/VIGOURFORGIVERESOLVEPURITYNOHOSTILITYNOEXCESSIVESELFIMPORTANCE;sourceEXCESSIVE14.3 pridequalifierkeptnotblanketremoved.16.4 ALLASURICPRETENCEARROGANCESELFCONCEITANGERHARSHNESSIGNORANCE/pretencefalseVIRTUEorRELIGIOUSstanding/exaltSELF vsdivine sincerityHUMILITY notsoftened,16.5 divineLIBERATIONasuricBONDAGE/ARJUNABORNDIVINE DONOTGRIEVE,16.6 TWOcreatedkindsthisWORLD DIVINEASURIC priorDIVINEDETAILED thenASURIC/DEVAASURA theologicalcategories noethicalrewriting.",
+    "16.7–12 retain doNOTKNOWWHATT UNDERTAKEvsAVOID/NO PURITYPROPERCONDUCTTRUTH sourcecategoricalcondemnation andobservancebroaderthancommemorativecelebration,16.8 actualQUOTEWORLDNO TRUTHFOUNDATIONLORD/MALEFEMALESEXUALUNION DESIREONLYCAUSE/GODLESSaccount attributedASURICnotassertedasneutralanalysis/noaddedmodernscientificapology,16.9 LOSTSELVESSMALLUNDERSTANDINGFIERCEHARMFULDEEDS ENEMIESWORL DDESTROY explicitlylinkedasuricview notsanitised,16.10 INSATIABLEDESIRE PRETENCEPRIDEINTOXICATIONFALSECONVICTIONSDELU SION notintentionalfraud/IMPURECOMMITMENTSpracticedreligiousdedicationnotjustpromises/beliefandobservance preserved,16.11 IMMEASURABLEANXIETIES UNTILDEATH ENJOYDESIREHIGHESTENDTHISALL/notmerestresswithnoafterlifeclaim,16.12 HUNDREDSCORDSEXPECTATION DESIREANGER UNJUSTWEALTHACQUISITIONforENJOYMENT/allwrongfulmeansandaim explicit.",
+    "16.13–18 retain FIRSTPERSONboastsTODAYGAINTHISWILLGETTHATWISHMINEWEALTHMOREMINE futureacquisition/presentwealth noaddedself-denialclaim,16.14 I KILLEDENEMYWILLKILLOTHERS LORDENJOYERSUCCESSFULPOWERFULHAPPY allboastpredicates actualsuccessfulmafanikiofaithfulhere notspiritualattainmentmisrendering,16.15 WEALTHYNOBLEBIRTHNO EQUAL I WILLSACRIFICEGIVEREJOICE/BEWILDEREDIGNORANCE/ritualactsboastRELIGIOUSDISPLAY noexcuse,16.16 MANYTHOUGHTSCONFUSEDNETDELU SION ENJOYDESIREATTACHED→IMPUREHELL literalpunishmentnotpsychologicalmetaphor,16.17 SELFGLORIFYRIGIDINTOXICATEWEALTHHONOUR SACRIFICESNAMEONLYPRETENCEWITHOUTPROPERPRESCRIBEDOBSERVANCES notmerenocelebrations,16.18 EG OISMSENSEI FORCEARROGANCEDESIREANGER RESENTFULnotHATE-only followedactualHATEKRISHNAinOWNANDOTHERBODIES allconditions/INDWELLINGLORDresentmentCRUELTYgroundsPUNISHMENT/repeatedASURICBIRTH. No textualcondemnationsoftenedormodernised.",
+    "16.19–24 retain HATEFULCRUELINAUSPICIOUS(notmerelyunblessed)LOWESTHUMANS/I KRISHNACONTINUALLYCASTSAMSARAASURICWOMBS explicitdivinePUNISHMENTnotautomaticnaturealone,16.20 ASURICBIRTH DELUDED BIRTHAFTERBIRTH notfamilygenerations/NOREACHME andEVENLOWERCONDITION/furtherDEGRADATIONnotfinitepurificationpromise,16.21 EXACTTHREEHELLGATESSELFDESTROY DESIREANGERGREED thereforeABANDONALLTHREE actualhellandselfdestructionretain,16.22 FREEtheseTHREEDARKNESSGATES SELFGOODACT→HIGHESTGOAL reverseasuricdescent,16.23 SCRIPTURERULEDISCARD DESIREIMPULSEACT→NONEPERFECTIONHAPPINESSHIGHESTGOAL allthreeDENIED notweakened,16.24 SCRIPTUREAUTHORITY SHOULDANDSHOULDNOTDO KNOWPRESCRIBEDACTANDDOITHERE/CH17faithwithoutscripturedirectionquestion transition. No omitted listmember, qualifier, causalclaim, deity, punishment orauthorialdistinction.",
+    "BothfullSources retain pinnedSanskritrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/noMODERNupstreamtranslationscommentaries/Unlicense,Telang1882SBEVIIIChapterXVIpublicdomaincomparison/originalENGLISHauthorshipandnonreproduction. ExactSource2 URLchaper-xvi retainedasapproved ratherthanunrequestedlinkrewrite. Every URL/digit/citationmarker/sourceHash/textSourceHash/ID/metadataidentifierunchanged. DirectauthorshipandreviewfromEnglish withouttranslationAPIorbrowsertranslationservice. Correctionsunappliedanduncounted."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

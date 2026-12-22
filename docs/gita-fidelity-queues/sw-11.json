@@ -1,0 +1,346 @@
+{
+  "language": "sw",
+  "chapter": 11,
+  "versePairs": 55,
+  "comparedVersePairs": 55,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.8",
+    "11.9",
+    "11.10",
+    "11.11",
+    "11.12",
+    "11.13",
+    "11.14",
+    "11.15",
+    "11.16",
+    "11.17",
+    "11.18",
+    "11.19",
+    "11.20",
+    "11.21",
+    "11.22",
+    "11.23",
+    "11.24",
+    "11.25",
+    "11.26",
+    "11.27",
+    "11.28",
+    "11.29",
+    "11.30",
+    "11.31",
+    "11.32",
+    "11.33",
+    "11.34",
+    "11.35",
+    "11.36",
+    "11.37",
+    "11.38",
+    "11.39",
+    "11.40",
+    "11.41",
+    "11.42",
+    "11.43",
+    "11.44",
+    "11.45",
+    "11.46",
+    "11.47",
+    "11.48",
+    "11.49",
+    "11.50",
+    "11.51",
+    "11.52",
+    "11.53",
+    "11.54",
+    "11.55"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationSha256BeforeCorrections": "bfe2e42366187e3dc5763b2986a7c2ba131ea5008ddcba2dd7e24b815282834c",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "after": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "reason": "Introduction: explicitly attribute the English Explanation; Meaning already follows the English.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.1 Maana",
+      "before": "Arjuna alisema: Kupitia fundisho kuu la ndani ulilolinena kwa wema wako kwangu, udanganyifu wangu huu umeondoka.",
+      "after": "Arjuna alisema: Kupitia fundisho kuu la ndani ulilolinena kwa wema wako kwangu, upotovu wa ufahamu wangu huu umeondoka.",
+      "reason": "11.1 delusion concerns mistaken understanding rather than requiring intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.1 Maelezo",
+      "before": "Arjuna anasema kwamba fundisho kuu la siri kuhusu nafsi limeondoa udanganyifu wake. Anahusisha mafundisho hayo na wema wa Krishna kwake. *Adhyātma* inataja mada yake kuwa nafsi na uhalisia wake wa ndani kabisa. Kukiri huku kunatambulisha ombi lake la kuona umbo la kimungu: yule ambaye fundisho lake limeondoa mkanganyiko wake sasa anaombwa kufunua mwonekano wake wa enzi kuu.",
+      "after": "Arjuna anasema kwamba fundisho kuu la siri kuhusu nafsi limeondoa upotovu wa ufahamu wake. Anahusisha mafundisho hayo na wema wa Krishna kwake. *Adhyātma* inataja mada yake kuwa nafsi na uhalisia wake wa ndani kabisa. Kukiri huku kunatambulisha ombi lake la kuona umbo la kimungu: yule ambaye fundisho lake limeondoa mkanganyiko wake sasa anaombwa kufunua mwonekano wake wa enzi kuu.",
+      "reason": "11.1 delusion concerns mistaken understanding rather than requiring intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.6 Maana",
+      "before": "Tazama Waaditya, Wavasau, Warudra, Waashvin wawili na Wamarut. Tazama maajabu mengi ambayo hayajawahi kuonekana kabla, ewe mzao wa Bharata.",
+      "after": "Tazama Waaditya, Wavasu, Warudra, Waashvin wawili na Wamarut. Tazama maajabu mengi ambayo hayajawahi kuonekana kabla, ewe mzao wa Bharata.",
+      "reason": "11.6/22 keep the Vasus name consistent with the preceding chapter; remove the extraneous vowel.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.6 Maelezo",
+      "before": "Haya ni makundi yenye majina ndani ya ulimwengu wa kimungu uliorithiwa, kadhaa tayari yamekutana kati ya maonyesho ya Sura ya 10. Waaditya, Wavasau, Warudra, pacha Waashvin na Wamarut sasa wanapaswa kuonekana pamoja. “Hayajawahi kuonekana kabla” kunafanya ufunuo huo kuwa mpya kwa Arjuna ingawa majina ya kimungu yanajulikana. Maono yanakusanya makundi matakatifu yanayojulikana katika jumla isiyowahi kutokea, yakijiandaa kwa kujumuisha zaidi viumbe wa duniani na uwanja wa mapigano.",
+      "after": "Haya ni makundi yenye majina ndani ya ulimwengu wa kimungu uliorithiwa, kadhaa tayari yamekutana kati ya maonyesho ya Sura ya 10. Waaditya, Wavasu, Warudra, pacha Waashvin na Wamarut sasa wanapaswa kuonekana pamoja. “Hayajawahi kuonekana kabla” kunafanya ufunuo huo kuwa mpya kwa Arjuna ingawa majina ya kimungu yanajulikana. Maono yanakusanya makundi matakatifu yanayojulikana katika jumla isiyowahi kutokea, yakijiandaa kwa kujumuisha zaidi viumbe wa duniani na uwanja wa mapigano.",
+      "reason": "11.6/22 keep the Vasus name consistent with the preceding chapter; remove the extraneous vowel.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.7 Maana",
+      "before": "Tazama hapa leo, ndani ya mwili wangu na kukusanyika mahali pamoja, ulimwengu wote pamoja na vyote vinavyotembea na visivyotembea, na chochote kingine unachotamani kuona, Gudakesha.",
+      "after": "Tazama hapa leo, ndani ya mwili wangu na kukusanyika mahali pamoja, ulimwengu wote pamoja na vyote vinavyosogea na visivyosogea, na chochote kingine unachotamani kuona, Gudakesha.",
+      "reason": "11.7/43 moving/unmoving includes more than walking creatures.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.7 Maelezo",
+      "before": "Ahadi ni ya kina na kamilifu. Vinavyotembea na visivyotembea vinajumuisha viumbe hai na ulimwengu unaoonekana umetulia; hakuna chochote kilicho nje ya mwili wa kimungu unaofunuliwa hapa. Kukusanya kila kitu “mahali pamoja” kunapindua uzoefu wa kawaida wa maeneo yaliyotengana na utazamaji wa mfuatano. Rejeleo la chochote kingine ambacho Arjuna anatamani kuona linaacha nafasi kwa swali la kibinafsi ambalo hivi karibuni litamtawala: uhalisia huu wa ulimwengu wote unamaanisha nini kwa wapiganaji waliosimama mbele yake.",
+      "after": "Ahadi ni ya kina na kamilifu. Vinavyosogea na visivyosogea vinajumuisha viumbe hai na ulimwengu unaoonekana umetulia; hakuna chochote kilicho nje ya mwili wa kimungu unaofunuliwa hapa. Kukusanya kila kitu “mahali pamoja” kunapindua uzoefu wa kawaida wa maeneo yaliyotengana na utazamaji wa mfuatano. Rejeleo la chochote kingine ambacho Arjuna anatamani kuona linaacha nafasi kwa swali la kibinafsi ambalo hivi karibuni litamtawala: uhalisia huu wa ulimwengu wote unamaanisha nini kwa wapiganaji waliosimama mbele yake.",
+      "reason": "11.7 Explanation retains the same unrestricted moving/unmoving scope.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.10 Maelezo",
+      "before": "Maelezo ya kwanza yanakusanya maelezo ya kina badala ya kufafanua mipaka ya sura. Vinywa na macho yanaongezeka maradufu, ilhali mapambo na silaha zilizoinuliwa zinachanganya utukufu na nguvu. Silaha zipo tangu mwanzo, zikitangulia upande wa kutisha ambao baadaye unamlemea Arjuna. Katika hatua hii msisitizo wa Sanjaya unabaki kwenye mshangao: umbo linakusanya ishara za ukuu wa kimungu kwa idadi inayoshinda matarajio ya kawaida ya sura ya mwili mmoja.",
+      "after": "Maelezo ya kwanza yanakusanya maelezo ya kina badala ya kufafanua mipaka ya sura. Vinywa na macho yanaongezeka kwa wingi, ilhali mapambo na silaha zilizoinuliwa zinachanganya utukufu na nguvu. Silaha zipo tangu mwanzo, zikitangulia upande wa kutisha ambao baadaye unamlemea Arjuna. Katika hatua hii msisitizo wa Sanjaya unabaki kwenye mshangao: umbo linakusanya ishara za ukuu wa kimungu kwa idadi inayoshinda matarajio ya kawaida ya sura ya mwili mmoja.",
+      "reason": "11.10 multiply does not specify exactly doubling.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.11 Maana",
+      "before": "Lilivaa taji za maua na mavazi ya kimungu, lilipakwa manukato ya kimungu, na lilikuwa la ajabu kabisa, lenye kung'aa, lisilo na kikomo na linaloelekea kila upande.",
+      "after": "Lilivaa mashada ya maua na mavazi ya kimungu, lilipakwa manukato ya kimungu, na lilikuwa la ajabu kabisa, lenye kung'aa, lisilo na kikomo na linaloelekea kila upande.",
+      "reason": "11.11/12 flower garlands are not restricted to floral crowns.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.11 Maelezo",
+      "before": "Taji za maua, mavazi na harufu nzuri vinapanua maelezo zaidi ya umbile la mwili na silaha hadi kwenye lugha ya ibada ya uwepo wa kimungu. Kuelekea kila upande kunamaanisha kuwa umbo haliwezi kufungwa kwa upande ambao mtazamaji analikaribia. “Lisilo na kikomo” vivyo hivyo linazuia sifa zilizokusanywa zisigeuke kuwa picha yenye mipaka. Utajiri wa hisia unatoa njia za kuwazia ufunuo huo, ilhali maneno ya mwisho yanazidi kuendelea kupita taswira yoyote ya kawaida iliyoundwa kutokana nayo.",
+      "after": "Mashada ya maua, mavazi na harufu nzuri vinapanua maelezo zaidi ya umbile la mwili na silaha hadi kwenye lugha ya ibada ya uwepo wa kimungu. Kuelekea kila upande kunamaanisha kuwa umbo haliwezi kufungwa kwa upande ambao mtazamaji analikaribia. “Lisilo na kikomo” vivyo hivyo linazuia sifa zilizokusanywa zisigeuke kuwa picha yenye mipaka. Utajiri wa hisia unatoa njia za kuwazia ufunuo huo, ilhali maneno ya mwisho yanazidi kuendelea kupita taswira yoyote ya kawaida iliyoundwa kutokana nayo.",
+      "reason": "11.11 Explanation preserves garlands rather than restricting the adornment to crowns.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.12 Maelezo",
+      "before": "Sanjaya analinganisha utukufu wa umbo hilo kuu na jua elfu moja yanayochomoza kwa wakati mmoja angani. Ulinganisho huo unaeleza mwangaza mkubwa sana wa maono hayo, na muundo wake wa masharti unawasilisha hata mwangaza huo kama mfanano unaowezekana tu. Unafuata maelezo ya mapambo ya kimungu, taji za maua na silaha na unatangulia maono ya Arjuna ya ulimwengu wote uliokusanywa ndani ya mwili wa kimungu.",
+      "after": "Sanjaya analinganisha utukufu wa umbo hilo kuu na jua elfu moja yanayochomoza kwa wakati mmoja angani. Ulinganisho huo unaeleza mwangaza mkubwa sana wa maono hayo, na muundo wake wa masharti unawasilisha hata mwangaza huo kama mfanano unaowezekana tu. Unafuata maelezo ya mapambo ya kimungu, mashada ya maua na silaha na unatangulia maono ya Arjuna ya ulimwengu wote uliokusanywa ndani ya mwili wa kimungu.",
+      "reason": "11.11/12 flower garlands are not restricted to floral crowns.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.16 Maelezo",
+      "before": "Lugha ya viungo vingi vya mwili inakutana na kushindwa kupata mpaka au kitovu chochote. Arjuna anaweza kueleza sifa, lakini hawezi kubaini mwanzo, katikati au mwisho ambao ungefanya umbo hilo liweze kudhibitiwa kama kitu cha kawaida. “Umbo la ulimwengu wote,” *viśvarūpa*, linataja ufunuo huu wa kina. Kurudia kwake “ninaona” kunawasilisha ukaribu wa papo hapo, ilhali kushindwa kwake kupata mipaka kunaonyesha jinsi maono hayo yanavyopita kabisa masharti ya kuona kwa kawaida.",
+      "after": "Lugha ya viungo vingi vya mwili inakutana na kushindwa kupata mpaka au kitovu chochote. Arjuna anaweza kueleza sifa, lakini hawezi kubaini mwanzo, katikati au mwisho ambao ungefanya umbo hilo liweze kudhibitiwa kama kitu cha kawaida. “Umbo la ulimwengu wote,” *viśvarūpa*, linataja ufunuo huu unaojumuisha yote. Kurudia kwake “ninaona” kunawasilisha ukaribu wa papo hapo, ilhali kushindwa kwake kupata mipaka kunaonyesha jinsi maono hayo yanavyopita kabisa masharti ya kuona kwa kawaida.",
+      "reason": "11.16 comprehensive disclosure concerns encompassing extent rather than depth alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.17 Maelezo",
+      "before": "Arjuna anaona taji, rungu na kisahani ndani ya umbo lisilopimika. Mwangaza wake unang'aa kila upande, kama mwanga mkali wa moto na jua, na kufanya liwe gumu kutazamwa. Sifa za kimungu zinazojulikana zimeunganishwa na mng'ao unaoshinda uwezo. Kauli hii inaendeleza maelezo yake ya umbo ambalo mwanzo, katikati na mwisho wake ameshindwa kuupata.",
+      "after": "Arjuna anaona taji, rungu na kisahani cha kivita ndani ya umbo lisilopimika. Mwangaza wake unang'aa kila upande, kama mwanga mkali wa moto na jua, na kufanya liwe gumu kutazamwa. Sifa za kimungu zinazojulikana zimeunganishwa na mng'ao unaoshinda uwezo. Kauli hii inaendeleza maelezo yake ya umbo ambalo mwanzo, katikati na mwisho wake ameshindwa kuupata.",
+      "reason": "11.17 discus is the weapon rather than a domestic plate; Meaning already explicit.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.22 Maana",
+      "before": "Warudra, Waaditya, Wavasau, Wasadhya, Wavishvedeva, Waashvin wawili, Wamarut na mababu wanywao joto, na makundi ya Wagandharva, Wayaksha, Waasura na viumbe wakamilifu wote wanakutazama kwa mshangao.",
+      "after": "Warudra, Waaditya, Wavasu, Wasadhya, Wavishvedeva, Waashvin wawili, Wamarut na mababu wanywao joto, na makundi ya Wagandharva, Wayaksha, Waasura na viumbe wakamilifu wote wanakutazama kwa mshangao.",
+      "reason": "11.6/22 keep the Vasus name consistent with the preceding chapter; remove the extraneous vowel.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.22 Maelezo",
+      "before": "Arjuna anaorodhesha makundi ya miungu na viumbe wa mbinguni wanaomtazama Krishna kwa mshangao. Yanajumuisha Warudra, Waaditya, Wavasau, Wasadhya, Wavishvedeva, Waashvin na Wamarut, pamoja na Wagandharva, Wayaksha, Waasura na viumbe wakamilifu. *Uṣmapāḥ*, “wanywa-joto,” linataja mababu wanaopokea matoleo. Makundi haya yote yanasimama ndani ya tukio hilo na kushuhudia umbo la ulimwengu wote.",
+      "after": "Arjuna anaorodhesha makundi ya miungu na viumbe wa mbinguni wanaomtazama Krishna kwa mshangao. Yanajumuisha Warudra, Waaditya, Wavasu, Wasadhya, Wavishvedeva, Waashvin na Wamarut, pamoja na Wagandharva, Wayaksha, Waasura na viumbe wakamilifu. *Uṣmapāḥ*, “wanywa-joto,” linataja mababu wanaopokea matoleo. Makundi haya yote yanasimama ndani ya tukio hilo na kushuhudia umbo la ulimwengu wote.",
+      "reason": "11.6/22 keep the Vasus name consistent with the preceding chapter; remove the extraneous vowel.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.27 Maana",
+      "before": "Wanakimbilia ndani ya vinywa vyako vya kutisha, vyenye hofu kwa meno makali. Baadhi wanaonekana wamenaswa kati ya meno yako, vichwa vyao vikiwa vimepondwa vipande vipande.",
+      "after": "Wanakimbilia ndani ya vinywa vyako vya kutisha, vyenye meno makali ya kutisha. Baadhi wanaonekana wamenaswa kati ya meno yako, vichwa vyao vikiwa vimepondwa vipande vipande.",
+      "reason": "11.27 the fanged mouths are terrible rather than themselves experiencing fear.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.32 Maana",
+      "before": "Bwana mwenye heri alisema: Mimi ni Wakati, niliyekuwa mkuu, mharibu wa malimwengu, nikijishughulisha hapa kuyaleta malimwengu mwishoni. Hata bila wewe, wapiganaji hawa wote waliosimama katika safu za upinzani watakoma kuwepo.",
+      "after": "Bwana mwenye heri alisema: Mimi ni Wakati, niliyekua mwenye nguvu nyingi, mharibu wa malimwengu, nikijishughulisha hapa kuyaleta malimwengu mwishoni. Hata bila wewe, wapiganaji hawa wote waliosimama katika safu za upinzani watakoma kuwepo.",
+      "reason": "11.32 grown mighty rather than merely having been great in the past.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.32 Maelezo",
+      "before": "Krishna anajitambulisha kama *Kāla*, Wakati, aliyekuwa mkuu na mharibu wa malimwengu. Anasema kuwa shughuli yake ya sasa ni maangamizi yao. Wapiganaji wote katika safu za upinzani watakoma kuwepo hata bila tendo la Arjuna. Hili linajibu swali kuhusu kusudi la umbo la kutisha na linatangulia amri kuwa Arjuna ainuke na kushiriki katika mauaji ambayo tayari yamekamilishwa na Krishna.",
+      "after": "Krishna anajitambulisha kama *Kāla*, Wakati, aliyekua mwenye nguvu nyingi na mharibu wa malimwengu. Anasema kuwa shughuli yake ya sasa ni maangamizi yao. Wapiganaji wote katika safu za upinzani watakoma kuwepo hata bila tendo la Arjuna. Hili linajibu swali kuhusu kusudi la umbo la kutisha na linatangulia amri kuwa Arjuna ainuke na kushiriki katika mauaji ambayo tayari yamekamilishwa na Krishna.",
+      "reason": "11.32 Explanation retains the growth-to-might distinction and actual world destruction.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Maana",
+      "before": "Kwa nini wasikuinamie, nafsi kuu, mkuu hata kuliko Brahma na muumba wa kwanza? Bwana wa miungu usiye na kikomo, makao ya ulimwengu, wewe ndiwe usiyeharibika, uwepo na kutokuwepo, na kilicho nje ya hivyo viwili.",
+      "after": "Kwa nini wasikuinamie, nafsi kuu, mkuu hata kuliko Brahma, wewe uliye muumba wa kwanza? Bwana wa miungu usiye na kikomo, makao ya ulimwengu, wewe ndiwe usiyeharibika, uwepo na kutokuwepo, na kilicho nje ya hivyo viwili.",
+      "reason": "11.37 first creator is Krishna’s coordinated title, not another being to whom Krishna is compared.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Maelezo",
+      "before": "Arjuna anasema kuwa Krishna ni mkuu kuliko Brahma na muumba wa kwanza, hivyo viumbe vyote vina sababu ya kuinama mbele yake. Anamwita asiye na kikomo, Bwana wa miungu na makao ya ulimwengu. Krishna anatambulishwa kuwa asiyeharibika, kama *sat* na *asat*—uwepo na kutokuwepo—na kama kilicho nje ya vyote viwili. Sifa hiyo inasisitiza utangulizi wake kwa muumba na kuvuka kwake maneno hayo mawili yanayooana.",
+      "after": "Arjuna anasema kuwa Krishna ni mkuu kuliko Brahma na ndiye muumba wa kwanza, hivyo viumbe vyote vina sababu ya kuinama mbele yake. Anamwita asiye na kikomo, Bwana wa miungu na makao ya ulimwengu. Krishna anatambulishwa kuwa asiyeharibika, kama *sat* na *asat*—uwepo na kutokuwepo—na kama kilicho nje ya vyote viwili. Sifa hiyo inasisitiza kutangulia kwake kabla ya Brahma muumba na kuvuka kwake maneno hayo mawili yanayooana.",
+      "reason": "11.37 Explanation explicitly coordinates greater-than-Brahma and being the first creator as Krishna’s own descriptions. 11.37 priority concerns precedence; name Brahma in the final creator reference to avoid comparing Krishna with himself.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.38 Maana",
+      "before": "Wewe ndiwe Mungu wa kwanza, Mtu wa kale. Wewe ndiwe mahali pa juu kabisa pa kupumzika pa ulimwengu huu. Wewe ndiwe mjuaji na kinachopaswa kujulikana, na makao makuu. Nawe ulimwengu umeenezwa, ewe usiye na kikomo kwa umbo.",
+      "after": "Wewe ndiwe Mungu wa kwanza, Mtu wa kale. Wewe ndiwe mahali pa juu kabisa pa kupumzika pa ulimwengu huu. Wewe ndiwe mjuaji na kinachopaswa kujulikana, na makao yaliyo juu kabisa. Umeenea katika ulimwengu wote, ewe usiye na kikomo kwa umbo.",
+      "reason": "11.38 supreme abode rather than a headquarters in both blocks. 11.38 Krishna pervades the universe rather than expanding it.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.38 Maelezo",
+      "before": "Arjuna anamwita Krishna Mungu wa kwanza na Mtu wa kale, mahali pa juu kabisa pa kupumzika na makao makuu ya ulimwengu. Anamtambulisha kuwa mjuaji na kinachopaswa kujulikana. Ulimwengu umeenezwa na umbo lake lisilo na kikomo. Majina haya yanaunganisha chanzo, maarifa, mhimili na hatima katika maelezo ya Arjuna ya Mungu ambaye anainama mbele yake.",
+      "after": "Arjuna anamwita Krishna Mungu wa kwanza na Mtu wa kale, mahali pa juu kabisa pa kupumzika na makao yaliyo juu kabisa ya ulimwengu. Anamtambulisha kuwa mjuaji na kinachopaswa kujulikana. Umbo lake lisilo na kikomo limeenea katika ulimwengu wote. Majina haya yanaunganisha chanzo, maarifa, mhimili na hatima katika maelezo ya Arjuna ya Mungu ambaye anainama mbele yake.",
+      "reason": "11.38 supreme abode rather than a headquarters in both blocks. 11.38 Explanation retains pervasion by the infinite form.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.39 Maana",
+      "before": "Wewe ndiwe Vayu, Yama, Agni, Varuna, mwezi, Prajapati na babu mkuu wa kale. Heshima, heshima kwako mara elfu; tena na tena, heshima kwako.",
+      "after": "Wewe ndiwe Vayu, Yama, Agni, Varuna, mwezi, Prajapati na baba wa babu. Heshima, heshima kwako mara elfu; tena na tena, heshima kwako.",
+      "reason": "11.39 great-grandfather specifies the ancestral generation rather than merely an ancient grandfather.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.39 Maelezo",
+      "before": "Arjuna anamtambulisha Krishna na Vayu, Yama, Agni, Varuna, mwezi na Prajapati. Babu mkuu wa kale kunamweka kabla ya waanzilishi wa ulimwengu pia. Utambulisho huu wa kimungu unafuatwa na heshima inayorudiwa, ikitolewa mara elfu na tena na tena. Majina mengi na salamu za heshima vinaendeleza utambuzi wake wa umbo la ulimwengu wote kama linalojumuisha miungu na nguvu zao.",
+      "after": "Arjuna anamtambulisha Krishna na Vayu, Yama, Agni, Varuna, mwezi na Prajapati. Baba wa babu kunamweka kabla ya waanzilishi wa ulimwengu pia. Utambulisho huu wa kimungu unafuatwa na heshima inayorudiwa, ikitolewa mara elfu na tena na tena. Majina mengi na salamu za heshima vinaendeleza utambuzi wake wa umbo la ulimwengu wote kama linalojumuisha miungu na nguvu zao.",
+      "reason": "11.39 Explanation keeps the same ancestral-generation title and precedence to progenitors.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.40 Maana",
+      "before": "Heshima kwako mbele na nyuma; heshima kwako kila upande, wewe uliye vyote. Usiye na kikomo katika nguvu na usiyepimika katika uwezo, unaeneza kila kitu, na kwa hiyo wewe ndiwe kila kitu.",
+      "after": "Heshima kwako mbele na nyuma; heshima kwako kila upande, wewe uliye vyote. Usiye na kikomo katika nguvu na usiyepimika katika uwezo, umeenea katika kila kitu, na kwa hiyo wewe ndiwe kila kitu.",
+      "reason": "11.40 all-pervasion rather than causing everything to spread or expand.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.40 Maelezo",
+      "before": "Pande za dunia zinajitokeza tena kama fursa za heshima. Hapo awali Arjuna alipoteza mwelekeo mbele ya vinywa vya kutisha; sasa anainama kila upande kwa sababu hakuna upande ulio nje ya uwepo anaouhutubia. Kueneza kunamwongoza kwenye tamko “wewe ndiwe kila kitu,” kukiendeleza lugha ya sura ya utambulisho wa kina. Aya inageuza kutowezekana kwa kupata mtazamo wa nje kuwa aina ya ibada, bila bado kuondoa hofu yake ya maono hayo.",
+      "after": "Pande za dunia zinajitokeza tena kama fursa za heshima. Hapo awali Arjuna alipoteza mwelekeo mbele ya vinywa vya kutisha; sasa anainama kila upande kwa sababu hakuna upande ulio nje ya uwepo anaouhutubia. Kuenea kwake katika vyote kunamwongoza kwenye tamko “wewe ndiwe kila kitu,” kukiendeleza lugha ya sura ya utambulisho unaojumuisha yote. Aya inageuza kutowezekana kwa kupata mtazamo wa nje kuwa aina ya ibada, bila bado kuondoa hofu yake ya maono hayo.",
+      "reason": "11.40 Explanation draws the universal identity claim from pervasion, not spreading things outward. 11.40 comprehensive identity concerns all-encompassing scope, not depth alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.43 Maana",
+      "before": "Wewe ndiwe baba wa ulimwengu, wa vyote vinavyotembea na visivyotembea. Wewe ndiwe mwalimu wake anayeheshimiwa na mkuu kuliko wote. Hakuna aliye sawa nawe; basi ni vipi yeyote angekuwa mkuu zaidi, katika malimwengu matatu, wewe mwenye nguvu isiyolinganishika?",
+      "after": "Wewe ndiwe baba wa ulimwengu, wa vyote vinavyosogea na visivyosogea. Wewe ndiwe mwalimu wake anayeheshimiwa na mkuu kuliko wote. Hakuna aliye sawa nawe; basi ni vipi yeyote angekuwa mkuu zaidi, katika malimwengu matatu, wewe mwenye nguvu isiyolinganishika?",
+      "reason": "11.7/43 moving/unmoving includes more than walking creatures.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.43 Maelezo",
+      "before": "Arjuna anamwita Krishna baba wa viumbe vyote vinavyotembea na visivyotembea na mwalimu wao mkuu na anayeheshimiwa zaidi. Hakuna yeyote katika malimwengu matatu aliye sawa naye, na hakuna yeyote anayeweza kwa hiyo kuwa mkuu zaidi. Tamko hili linatoa upeo wa ulimwengu wote kwa mamlaka na nguvu zake. Linaongoza kwenye ombi la Arjuna kwamba baba na mwalimu huyu mkuu asamehe mazoea yake ya zamani.",
+      "after": "Arjuna anamwita Krishna baba wa viumbe vyote vinavyosogea na visivyosogea na mwalimu wao mkuu na anayeheshimiwa zaidi. Hakuna yeyote katika malimwengu matatu aliye sawa naye, na hakuna yeyote anayeweza kwa hiyo kuwa mkuu zaidi. Tamko hili linatoa upeo wa ulimwengu wote kwa mamlaka na nguvu zake. Linaongoza kwenye ombi la Arjuna kwamba baba na mwalimu huyu mkuu asamehe mazoea yake ya zamani.",
+      "reason": "11.7/43 moving/unmoving includes more than walking creatures.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.44 Maana",
+      "before": "Kwa hiyo ninainama chini, nikisujudu kwa mwili wangu, na kuomba neema yako, Bwana anayestahili kuabudiwa. Kama baba anavyovumilia mwanawe, rafiki na rafikiye, na mpenzi na mpenziwe, Mungu, unapaswa kunivumilia.",
+      "after": "Kwa hiyo ninainama chini, nikisujudu kwa mwili wangu, na kuomba neema yako, Bwana anayestahili kuabudiwa. Kama baba anavyovumilia mwanawe wa kiume, rafiki na rafikiye, na mpenzi na mpenziwe, Mungu, unapaswa kunivumilia.",
+      "reason": "11.44 father and SON comparison explicitly retains the son rather than a gender-neutral child.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.44 Maelezo",
+      "before": "Arjuna anasujudu kwa mwili wake na kumwomba Krishna amvumilie. Anatoa mifano mitatu ya ulinganisho kwa msamaha anaoutafuta: baba kwa mwanawe, rafiki kwa rafikiye, na mpenzi kwa mpenziwe. Ombi linahusu ukosefu wa heshima kupitia mazoea uliokiriwa katika 11.41–42. Arjuna anaomba neema kutoka kwa Bwana ambaye amemtaja hivi punde kuwa hana kifani katika malimwengu matatu.",
+      "after": "Arjuna anasujudu kwa mwili wake na kumwomba Krishna amvumilie. Anatoa mifano mitatu ya ulinganisho kwa msamaha anaoutafuta: baba kwa mwanawe wa kiume, rafiki kwa rafikiye, na mpenzi kwa mpenziwe. Ombi linahusu ukosefu wa heshima kupitia mazoea uliokiriwa katika 11.41–42. Arjuna anaomba neema kutoka kwa Bwana ambaye amemtaja hivi punde kuwa hana kifani katika malimwengu matatu.",
+      "reason": "11.44 Explanation retains the same explicit son alongside the two other relational comparisons.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.45 Maelezo",
+      "before": "Arjuna anatangaza furaha kwa maono yasiyowahi kutokea na hofu inayotikisa akili yake. Anamwomba Krishna amwonyeshe umbo la awali na awe na neema. Bwana yuleyule anaitwa Bwana wa miungu na makao ya ulimwengu. Aya inayofuata inabainisha mwonekano anaotaka Arjuna kuuona: umevaa taji, umebeba rungu na kisahani, ukiwa na mikono minne.",
+      "after": "Arjuna anatangaza furaha kwa maono yasiyowahi kutokea na hofu inayotikisa akili yake. Anamwomba Krishna amwonyeshe umbo la awali na awe na neema. Bwana yuleyule anaitwa Bwana wa miungu na makao ya ulimwengu. Aya inayofuata inabainisha mwonekano anaotaka Arjuna kuuona: umevaa taji, umebeba rungu na kisahani cha kivita, ukiwa na mikono minne.",
+      "reason": "11.45 the requested discus is the weapon, not a domestic plate.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.46 Maana",
+      "before": "Natamani kukuona vivyo hivyo, umevaa taji, umeshika rungu na kisahani. Chukua umbo lilelile lenye mikono minne, ewe mwenye mikono elfu, umbo la ulimwengu wote.",
+      "after": "Natamani kukuona vivyo hivyo, umevaa taji, umeshika rungu na kisahani cha kivita. Chukua umbo lilelile lenye mikono minne, ewe mwenye mikono elfu, umbo la ulimwengu wote.",
+      "reason": "11.46 keep the same weapon in the four-armed request.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.46 Maelezo",
+      "before": "Arjuna anamwomba Krishna achukue umbo lenye mikono minne lililovaa taji, rungu na kisahani. Analiita umbo la ulimwengu wote mwenye mikono elfu huku akiomba mwonekano huu maalumu. Mikono mingi ya ufunuo wa kutisha kwa hivyo inalinganishwa na mikono minne anayotamani kuiona. Ombi lake linafuata kukiri kwamba maono ya ulimwengu wote yamemjaza furaha na hofu.",
+      "after": "Arjuna anamwomba Krishna achukue umbo lenye mikono minne lililovaa taji na kubeba rungu na kisahani cha kivita. Analiita umbo la ulimwengu wote mwenye mikono elfu huku akiomba mwonekano huu maalumu. Mikono mingi ya ufunuo wa kutisha kwa hivyo inalinganishwa na mikono minne anayotamani kuiona. Ombi lake linafuata kukiri kwamba maono ya ulimwengu wote yamemjaza furaha na hofu.",
+      "reason": "11.46 the form wears the crown and bears the mace and discus, rather than wearing all three.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.54 Maana",
+      "before": "Lakini kupitia ibada isiyogawanyika, Arjuna, kwa njia hii ninaweza kujulikana, kuonekana katika kweli na kuingiwa, mchoma maadui.",
+      "after": "Lakini kupitia ibada isiyogawanyika, Arjuna, kwa njia hii ninaweza kujulikana, kuonekana kwa hakika na kuingiwa, mchoma maadui.",
+      "reason": "11.54 seen in truth qualifies true seeing, rather than a place within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.54 Maelezo",
+      "before": "Krishna anasema kuwa ibada isiyogawanyika inamwezesha kujulikana, kuonekana katika kweli na kuingiwa. *Ananyā bhakti* inamaanisha ibada iliyoelekezwa kwake bila lengo lingine. Matendo matatu ya kujua, kuona na kuingia yote yamejumuishwa katika ahadi hiyo. Hili linafuata kuondolewa kwa mafunzo ya Veda, kujinyima, zawadi na dhabihu kama njia za kupata maono aliyopokea Arjuna.",
+      "after": "Krishna anasema kuwa ibada isiyogawanyika inamwezesha kujulikana, kuonekana kwa hakika na kuingiwa. *Ananyā bhakti* inamaanisha ibada iliyoelekezwa kwake bila lengo lingine. Matendo matatu ya kujua, kuona na kuingia yote yamejumuishwa katika ahadi hiyo. Hili linafuata kuondolewa kwa mafunzo ya Veda, kujinyima, zawadi na dhabihu kama njia za kupata maono aliyopokea Arjuna.",
+      "reason": "11.54 seen in truth qualifies true seeing, rather than a place within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XI.** Ulinganisho wa milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo yaliyo hapa ni uandishi wa asili unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XI.** Ulinganisho wa milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo yaliyo hapa yanatafsiri uandishi wa asili wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).\n",
+      "reason": "Source2: original English prose based on displayed Sanskrit, without reproducing Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared ALL55 complete Meaning/Explanation pairs in untruncated ranges1–14,15–28,29–42,43–55, the full metadata/title/excerpt/tags/introduction, and BOTH complete Sources. Exact SHA-bound paragraph corrections held unapplied while Malay committed-source website/offline verification proceeds. English/SW source files remain unchanged; no semantic review counted complete solely from compiler or hashes.",
+    "11.37 standing focus resolved in BOTH full blocks: KrishnaGREATERTHANBRAHMA andKRISHNAFIRSTCREATOR are coordinated descriptions, notgreaterthanaseparatefirstcreator; finalcreatorreferenceexplicitBRAHMA toavoidselfcomparison. FullversealsoINFINITE LORDGODS UNIVERSEDWELLING IMPERISHABLE SATASAT BEINGNONBEING ANDBEYONDBOTH preserved. Precedence correctedfrommerelyINTRODUCTION. This is one correction within full55paircomparison, not a substitute for it.",
+    "11.1–14 retain ArjunaSUPREMEINWARDSECRETSEL FteachingKINDNESS→DELU SIONGONE notdeliberatedeceit,11.2ARISINGPASSINGBEINGS andIMPERISHABLEGREATNESS/7–10preparation/LOTUSEYEDpersonaladdress alreadyyungiyungivalidlotususage notinventbotanicalspecies,11.3 SOVEREIGNFORMdivinelordshipandPOWER notmeresupremacy/HIGHESTPERSON explicitMtuvalidnotforcedgenericrealityashuman,11.4 IFABLEKrishnaJUDGEMENT+MASTER YOGA→IMPERISHABLESELF/divineEYEnotordinarysight,11.5HUNDREDSandTHOUSANDSdivineFORMSallCOLOURSHAPES,11.6 ALLADITYAVASURUDRATWINASHVINMARUT andNEVERSEENWONDERS,11.7 HERE TODAYBODYONEPLACEWHOLEWORLDALLMOVINGUNMOVINGnotonlywalkers/WHATEVERELSEdesired,11.8 OWN E YECANNOT/divineEYEgift/SOVEREIGNYOGA,11.9 SANJAYAtoKINGDHRITARASHTRA/HARIKRISHNAGREATYOGAMASTER showsPARTHASUPREMESOVEREIGNFORM,11.10 MANYMOUTHEYEWONDERSORNAMENTSDIVINEWEAPONSRAISED/multiplynotexactDOUBLE,11.11 DIVINEGARLANDSGARMENTSPERFUMESwhollyWONDROUSRADIANTINFINITEALLFACING/garlandsnotonlyfloralcrowns,11.12 THOUSANDSUNSSIMULTANEOUS CONDITIONALMIGHTresemble alreadycorrectnotcertainty,11.13 MANYDIVIDEDWHOLEWORLD ONEBODYONEPLACE/BOTHmultiplicityandUNITY,11.14WONDERBODYHAIRstandingHEADBOWHANDJOINED/DhananjayaArjuna/speakertransition retained.",
+    "11.15–28 retain ALLGODSBEINGHOSTS BRAHMALOTUSSEATALLSAGESDIVINESERPENTS,11.16 COUNTLESSARMBELLYMOUTHEYE END MIDDLE BEGINNING NONE/allSIDEINFINITEFORM/comprehensiveNOTONLYDEPTH,11.17 CROWN MACEandDISCUSweaponnotenergychakraorplate/RADIANTMASSALLSIDE hardLOOK FIRE SUN IMMEASURABLE,11.18 IMPERISHABLESUPREMEREALITYKNOWABLEHIGHESTRESTINGPLACE UNFAILINGDHARMAGUARDIANETERNALPERSON/asiyeshindwaalreadydoesnotclaimunchanging,11.19 NO BEGINMIDDLEEND INFINITEPOWERINNUMERABLEARMS MOONSUNEYESFACEFIREHEATUNIVERSE,11.20 HEAVENEARTHSPACE EVERYDIRECTION YOUALONE/THREEWORLDSTREMBLE/GREATSELF,11.21 GODHOSTS ENTER SOMEFEARHANDJOINEDPRAISE GREATSAGESPERFECTEDSIDDHAS SVASTIWELLBEING ABUNDANTHYMNS allreactions,11.22 entireRUDRAADITYAVASUSADHYAVISHVEDEVATWINASHVINMARUTHEATDRINKINGANCESTORSGANDHARVAYAKSHAASURAPERFECTED list/ushmapahancestralOFFERING complete,11.23 mouthsEYESARMS THIGHSFEET BELLIESFANGS worldsANDITREMBLE,11.24 SKYTOUCHMANYCOLOU ROPENMOUTHLARGESHININGEYES INNERSELFSHAKENNO STEADINESSORPEACE/VISHNU,11.25 WORL DENDTIMEFIREFANGMOUTHS NO DIRECTIONS NOREFUG E→GRACELORDGODSUNIVERSEDWELLING,11.26 ALLDHRITARASHTRASONS KINGHOSTS BHISHMADRONAKARNACHARIOTEERSON andOWNsideCHIEFS destructionnotenemy-only/SENTENCECONTINUES,11.27 actualHEADSCRUSHEDTO PIECES betweenTEETH BOTHblocks alreadycomplete/notsoftened andmouthsTERRIBLEnotFEARFULthemselves,11.28RIVERSONLYOCEAN heroHUMANWORLD/CONVERGENCEFORCEdirection retained.",
+    "11.29–42 retain MOTHFLAMEDEST R UCTION repeatedWARRIORDEATHnotmerechange,11.30 ALLWORLDSDEVOUREDLICKEDALLSIDESFIERCERADIANCEFILLSANDSCORCHESUNIVERSE/VISHNU,11.31 WHOTERRIBLEFORM HOMAGEGRACE PRIMALDESIREKNOW UNDERTAKINGunknown,11.32 TIMEGROWNMIGHTYnotjustWASGREAT/DESTROYWORLDSnow/ALLopposingWARRIORSCEASE evenWITHOUTARJUNA literal,11.33 ARISE WINRENOWN DEFEATENEMIES ENJOYPROSPEROUSKINGDOM ALREADYSLAINBYME MERELYINSTRUMENT S A VYASACHIN EITHERHANDupindekwamkonowowote ALREADYcorrectnotbothhandssimultaneously,11.34 explicitSTRIKEDOWNDRONABHISHMAJAYADRATHAKARNAotherHEROESALREADYSLAIN/DONOTTREMBLEFIGHTVICTORY/teacherandvenerableELDER killingsretained,11.35 crownedARJUNATREMBLEHANDJOINBOWAGAINFEARFALTERVOICE/SANJAYAnarration,11.36 FITTINGWORLDDELIGHTDEVOTION RAKSHASAFLEEALLDIRECTIONS SIDDHAALLBOW/H RISHIKESHASENSELORD,11.38 PRIMALGODANCIENTPERSON HIGHESTRESTSUPREMEABODE(notheadquarters) KNOWERANDKNOWABLE/PERVADEUNIVERSEnotexpansion,11.39 ALLVAYUYAMAAGNIVARUNAMOONPRAJAPATI GREATGRANDFATHER(notjustancientgrandfather)/THOUSANDANDAGAINhomage,11.40 FRONTBACKALLDIRECTIONS YOUALLINFINITESTRENGTHIMMEASURABLEMIGHT PERVADEALLTHEREFOREALL/comprehensiveidentitynotmereDEPTH,11.41 FRIENDKRISHNAYADAVAFRIENDrashspeechUNAWAREGREATNESSCARELESSNESSORAFFECTION/notdenyaffection,11.42 JESTPLAYRESTSITMEAL ALONEANDOTHERS alloccasions UNFAILINGIMMEASURABLEFORGIVE retained.",
+    "11.43–55 retain FATHERALLMOVINGUNMOVING GREATESTVENERABLETEACHER NONEEQUALsoNONEGREATERTHREEWORLDS INCOMPARABLEPOWER,11.44 BODILYPROSTRATIONGRACEWORSHIPFUL LORD THREEcomparisonsFATHERwithSONexplicitmale notgenericchild/FRIENDFRIEND/BELOVEDBELOVED noomittedrelation,11.45 BOTHDELIGHTNEVERSEENandMINDFEAR/SAMEEARLIERFORM request,11.46 CROWN worn MACEandDISCUSborne FOURARMS notwearallthree/THOUSANDARMSuniversaladdress/TAKEFORMnormaladoptalreadyvalidnotcarryaway,11.47 OWN YOGAFAVOURSUPREMEFORMRADIANTUNIVERSALINFINITEPRIMAL NONEOTHERTHANYOUeverseen explicitnotweakened,11.48 VEDICSTUDY SACRIFICE GIFTSRITESSEVEREAUSTERITIES notmeans/HUMANWORLDOTHERTHANYOU EalreadyclearlyspecifiesTHOSEPRACTICESnotallpracticeexcluded,11.49 NODISTRESSBEWILDERMENT/TERRIBLEFORM acknowledged FEARFREEGLADHEART→SAMEFORMagain,11.50 SANJAYAVASUDEVAownFORMAGAIN GENTLEcomfortfrightenedARJUNA,11.51 ARJUNAGENTLEHUMANform BOTHblocks explicit/COMPOSURENORMALSTATEnotinventdifferentappearance,11.52 HARDSEE EVEN GODSCONTINUALLONG/sequenceexplicitfollowinggentlehumanappearance/WHICHPRACTICEScannotsecurealreadycorrectni matendoyapi/noWHETHERerror,11.53 VEDASAUSTERITYGIFTSSACRIFICE noneenablesTHISsightnotgeneralban,11.54 UND IVIDEDEXCLUSIVEDEVOTION onlyKRISHNAwithoutOTHERobject alreadyexplicit/ananyabhakti/KNOWSEENTRULYENTERallTHREE/trueSEEINGnotlocativeintruth,11.55 ALLFIVE ACTFORME/HIGHESTEND/DEVOTEE/NONATTACHED/NOHOSTILITYANYBEING→COMETOME. No omittedcondition, bow, killing, historicrelation, quantifier, qualifier ordoctrinaldistinction.",
+    "BOTH fullSources retain pinnedSanskritrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/noMODERNupstreamtranslationcommentaryimports/Unlicense,Telang1882SBEVIIIChapterXIpublicdomaincomparisonandoriginalENGLISHauthorship/nonreproduction. AllmanuscriptURLs/digits/citationmarkers/IDs/sourceHash/textSourceHash/metadataidentifiersunchanged. WordingdirectlyauthoredandreviewedfromEnglish; no translationAPIorbrowsertranslationservice. Correctionsheldunapplied, SWeditionnotfullyverified."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

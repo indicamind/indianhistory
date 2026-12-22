@@ -1,0 +1,264 @@
+{
+  "language": "sw",
+  "chapter": 3,
+  "versePairs": 43,
+  "comparedVersePairs": 43,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10",
+    "3.11",
+    "3.12",
+    "3.13",
+    "3.14",
+    "3.15",
+    "3.16",
+    "3.17",
+    "3.18",
+    "3.19",
+    "3.20",
+    "3.21",
+    "3.22",
+    "3.23",
+    "3.24",
+    "3.25",
+    "3.26",
+    "3.27",
+    "3.28",
+    "3.29",
+    "3.30",
+    "3.31",
+    "3.32",
+    "3.33",
+    "3.34",
+    "3.35",
+    "3.36",
+    "3.37",
+    "3.38",
+    "3.39",
+    "3.40",
+    "3.41",
+    "3.42",
+    "3.43"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-03.md",
+  "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+  "translationSha256BeforeCorrections": "e1aab176aa8046a19cc01adfafffd020b08aa43dbce7362de0b22c1c83699175",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 3: kwa nini tendo haliwezi kuachwa tu'\nexcerpt: >-\n  Ufafanuzi asilia wa maana na maelezo ya kimuktadha ya aya zote 43 kuhusu tendo, sadaka, uwajibikaji na tamaa.\nscriptureChapterFor: bhagavad-gita\nchapter: 3\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: eaa7667bcb4df68bcc31d2c66207f70d61eea8e596759e50061d1460aa8c715e\nsourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 3: kwa nini tendo haliwezi kuachwa tu'\nexcerpt: >-\n  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 43 kuhusu tendo, sadaka, uwajibikaji na tamaa.\nscriptureChapterFor: bhagavad-gita\nchapter: 3\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: eaa7667bcb4df68bcc31d2c66207f70d61eea8e596759e50061d1460aa8c715e\nsourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45\n---",
+      "reason": "Identify originally authored English prose and its Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "after": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "reason": "Attribute the English Explanation; Meaning already follows English explicitly.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.3 Maana",
+      "before": "Bwana alisema: Ewe usiye na lawama, hapo awali nilifundisha ahadi ya namna mbili katika ulimwengu huu: nidhamu ya maarifa kwa wenye utambuzi, na nidhamu ya tendo kwa wayogi.",
+      "after": "Bwana alisema: Ewe usiye na lawama, hapo awali nilifundisha kujitolea kwa namna mbili katika ulimwengu huu: nidhamu ya maarifa kwa wenye utambuzi, na nidhamu ya tendo kwa wayogi.",
+      "reason": "3.3 a twofold settled commitment to practice is not merely a promise.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.3 Maelezo",
+      "before": "Krishna anataja mielekeo miwili ya mazoezi endelevu, akitumia *niṣṭhā* kwa ahadi thabiti. *Sāṃkhya* hapa inahusiana na ufahamu unaopambanua, ilhali *karma-yoga* inahusu tendo lenye nidhamu. Tofauti yao inajibu hisia ya Arjuna kwamba kila kauli lazima iagize zoezi lilelile la papo hapo kwa kila mtu. Aya zinazofuata zinachunguza maandalizi na uhuru wa ndani ambao kuacha kwa nje pekee hakuwezi kuleta.",
+      "after": "Krishna anataja mielekeo miwili ya mazoezi endelevu, akitumia *niṣṭhā* kwa kujitolea kwa uthabiti. *Sāṃkhya* hapa inahusiana na ufahamu unaopambanua, ilhali *karma-yoga* inahusu tendo lenye nidhamu. Tofauti yao inajibu hisia ya Arjuna kwamba kila kauli lazima iagize zoezi lilelile la papo hapo kwa kila mtu. Aya zinazofuata zinachunguza maandalizi na uhuru wa ndani ambao kuacha kwa nje pekee hakuwezi kuleta.",
+      "reason": "3.3 nishtha denotes sustained commitment rather than a promise.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.4 Maana",
+      "before": "Mtu hafikii uhuru kutoka kwa tendo kwa kuyaacha tu matendo bila kuanzishwa, wala hafikii ukamilifu kwa kuacha tu.",
+      "after": "Mtu hafikii uhuru kutoka kwa tendo kwa kuyaacha tu matendo bila kuanzishwa, wala hafikii ukamilifu kwa kuacha matendo tu.",
+      "reason": "3.4 clarify renunciation of action rather than an unspecified act of leaving.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.4 Maelezo",
+      "before": "*Naiṣkarmya* ni uhuru kutoka kwa tendo na athari zake zinazofunga. Kuacha wajibu bila kufanywa hakuzalishi uhuru huo, na kuchukua maisha ya kuacha hakuzalishi ukamilifu kwa vyenyewe. Krishna anakataa dhana kwamba kusitisha shughuli za nje kunatosha kwa ukombozi.",
+      "after": "*Naiṣkarmya* ni uhuru kutoka kwa tendo na athari zake zinazofunga. Kuacha wajibu bila kufanywa hakuzalishi uhuru huo, na kuchukua msimamo wa kuacha matendo hakuzalishi ukamilifu kwenyewe. Krishna anakataa dhana kwamba kusitisha shughuli za nje kunatosha kwa ukombozi.",
+      "reason": "3.4 taking up renunciation is not an unspecified life of leaving; retain the claim that this alone does not produce perfection.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.6 Maelezo",
+      "before": "*Mithyācāra* maana yake ni mwenendo wa uongo au unafiki. Mtu huyo anazuia viungo vya mwili huku akiendelea kuwaza akilini anasa ambazo viungo hivyo vingeweza kupata. Krishna analaani mgawanyiko huu kati ya kujizuia kwa nje na kushikamana kwa ndani.",
+      "after": "*Mithyācāra* maana yake ni mwenendo wa uongo au unafiki. Mtu huyo anazuia viungo vya mwili huku akiendelea kuwaza akilini starehe ambazo viungo hivyo vingeweza kupata. Krishna analaani mgawanyiko huu kati ya kujizuia kwa nje na kushikamana kwa ndani.",
+      "reason": "3.6/16 pleasures and sensual enjoyment are not restricted to luxurious excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.7 Maelezo",
+      "before": "Krishna anamweka mtu anayedhibiti hisia na kutekeleza tendo bila kushikamana juu ya mnafiki anayejizuia wa 3.6. Viungo vinaendelea kutenda chini ya utawala wa akili. Kuacha kushikamana kunaambatana na utekelezaji wa tendo badala ya mwonekano tu wa kujizuia.",
+      "after": "Krishna anamweka mtu anayedhibiti hisia na kutekeleza tendo bila kushikamana juu ya mnafiki anayeacha matendo wa 3.6. Viungo vinaendelea kutenda chini ya utawala wa akili. Kuacha kushikamana kunaambatana na utekelezaji wa tendo badala ya mwonekano tu wa kujizuia.",
+      "reason": "3.7 hypocritical renunciant leaves outward action rather than being described only as self-restrained.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.12 Maelezo",
+      "before": "Miungu hutoa starehe zinazotamaniwa baada ya kulishwa kupitia sadaka. Mtu anayefurahia zawadi hizo bila kutoa chochote kwa kurudisha kwa miungu anaitwa mwizi. Mashtaka yanahusu kuzuia malipo ya sadaka yanayostahili kwa watoaji wa kimungu.",
+      "after": "Miungu hutoa starehe zinazotamaniwa baada ya kulishwa kupitia sadaka. Mtu anayetumia zawadi hizo bila kutoa chochote kwa kurudisha kwa miungu anaitwa mwizi. Mashtaka yanahusu kuzuia malipo ya sadaka yanayostahili kwa watoaji wa kimungu.",
+      "reason": "3.6/16 pleasures and sensual enjoyment are not restricted to luxurious excess. 3.12 Explanation consumes the gifts, rather than merely enjoying them.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.15 Maana",
+      "before": "Jua kuwa tendo hutokana na Brahman, na Brahman hutokana na kile kisichoharibika. Kwa hiyo Brahman anayeenea kila mahali amewekwa daima katika sadaka.",
+      "after": "Jua kuwa tendo hutokana na Brahman, na Brahman hutokana na kile kisichoharibika. Kwa hiyo Brahman inayoenea kila mahali imewekwa daima katika sadaka.",
+      "reason": "3.15 Brahman can denote Veda or sacred utterance; avoid forcing the broad reality into an animate Person through agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.16 Maelezo",
+      "before": "Mzunguko ni mpangilio wa sadaka ulioelezwa katika 3.10–15. Krishna anamwita mtu asiyefuata mpangilio huo mwenye dhambi, aliyejitoa kwa anasa za hisia na anayeishi bure. Kukataa kushiriki katika sadaka kunalaaniwa pamoja na maisha yanayoelekezwa kwenye starehe za hisia.",
+      "after": "Mzunguko ni mpangilio wa sadaka ulioelezwa katika 3.10–15. Krishna anamwita mtu asiyefuata mpangilio huo mwenye dhambi, aliyejitoa kwa starehe za hisia na anayeishi bure. Kukataa kushiriki katika sadaka kunalaaniwa pamoja na maisha yanayoelekezwa kwenye starehe za hisia.",
+      "reason": "3.6/16 pleasures and sensual enjoyment are not restricted to luxurious excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.24 Maelezo",
+      "before": "Krishna anasema malimwengu yangeangamia ikiwa angesitisha kutenda. Angekuwa chanzo cha *saṅkara*, machafuko au mchanganyiko, na angewaharibu viumbe hawa. Istilahi hii inarudia kuporomoka kwa mpangilio wa kijamii na kifamilia alikokuwa akiogopa Arjuna katika Sura ya 1. Krishna anahusisha kuhifadhiwa kwa malimwengu na tendo lake endelevu.",
+      "after": "Krishna anasema malimwengu yangeangamia ikiwa angesitisha kutenda. Angekuwa chanzo cha *saṅkara*, machafuko au mchanganyiko, na angewaangamiza viumbe hawa. Istilahi hii inarudia kuporomoka kwa mpangilio wa kijamii na kifamilia alikokuwa akiogopa Arjuna katika Sura ya 1. Krishna anahusisha kuhifadhiwa kwa malimwengu na tendo lake endelevu.",
+      "reason": "3.24 Explanation explicitly says destroy these creatures, not merely damage them; retain the Meaning’s separately milder bring harm.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.26 Maelezo",
+      "before": "Mtu mwenye hekima anaambiwa asiwavuruge watu wanaobaki wameshikamana na tendo. Badala yake, mtu mwenye hekima anapaswa kutekeleza matendo kwa nidhamu na kuwahimiza watekeleze yao. Krishna anafanya kuhifadhi ahadi yao ya kutenda kuwa sehemu ya mwenendo wa mjuzi.",
+      "after": "Mtu mwenye hekima anaambiwa asiwavuruge watu wanaobaki wameshikamana na tendo. Badala yake, mtu mwenye hekima anapaswa kutekeleza matendo kwa nidhamu na kuwahimiza watekeleze yao. Krishna anafanya kudumisha kujitolea kwao kutenda kuwa sehemu ya mwenendo wa mjuzi.",
+      "reason": "3.26 commitment to action is ongoing dedication rather than a promise.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.27 Maana",
+      "before": "Matendo yote yanafanywa na sifa za asili. Mtu ambaye ufahamu wake umevurugwa na ubinafsi hufikiri: Mimi peke yangu ndiye mtendaji.",
+      "after": "Matendo yote yanafanywa na sifa za asili. Mtu ambaye ufahamu wake umevurugwa na kujikita katika \"mimi\" hufikiri: Mimi peke yangu ndiye mtendaji.",
+      "reason": "3.27 ego is the I-sense, rather than merely selfishness.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.27 Maelezo",
+      "before": "*Guṇa* za asili hufanya matendo yote. Mtu aliyedanganywa na *ahaṃkāra*, hisia ya “mimi,” anahusisha matendo hayo na nafsi na kufikiri “Mimi ndiye mtendaji.” Krishna anaweka tendo katika asili na kubainisha dai la ubinafsi la kuwa mtendaji kama kosa.",
+      "after": "*Guṇa* za asili hufanya matendo yote. Mtu aliyedanganywa na *ahaṃkāra*, hisia ya “mimi,” anahusisha matendo hayo na nafsi na kufikiri “Mimi ndiye mtendaji.” Krishna anaweka tendo katika asili na kubainisha dai la kujikita katika \"mimi\" la kuwa mtendaji kama kosa.",
+      "reason": "3.27 the ego’s agency claim concerns I-am-the-doer, not merely self-interested conduct.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.30 Maana",
+      "before": "Ukikabidhi matendo yote kwangu, akili ikiwa imeelekezwa kwenye nafsi, huru kutokana na matarajio na umiliki, pigana bila homa ya msukosuko.",
+      "after": "Ukikabidhi matendo yote kwangu, akili ikiwa imeelekezwa kwenye nafsi, huru kutokana na matarajio na kushikilia kwamba vitu ni vyako, pigana bila homa ya msukosuko.",
+      "reason": "3.30 possessiveness is a disposition rather than absence of property ownership.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.30 Maelezo",
+      "before": "Krishna anamwamuru Arjuna asalimishe matendo yote kwake na apigane. Mwelekeo unaohitajika ni uhuru kutokana na matarajio, umiliki na msukosuko, huku umakini ukielekezwa kwenye nafsi. Kutoa tendo kwa Krishna na kuijua nafsi vinaambatana na amri ya kuingia vitani.",
+      "after": "Krishna anamwamuru Arjuna asalimishe matendo yote kwake na apigane. Mwelekeo unaohitajika ni uhuru kutokana na matarajio, kushikilia kwamba vitu ni vyake na msukosuko, huku umakini ukielekezwa kwenye nafsi. Kutoa tendo kwa Krishna na kuijua nafsi vinaambatana na amri ya kuingia vitani.",
+      "reason": "3.30 retain possessiveness in the Explanation rather than ownership itself.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.31 Maana",
+      "before": "Watu wanaofuata daima fundisho langu hili, kwa imani na bila kutafuta makosa kwa chuki, pia wanawekwa huru kutokana na vifungo vya tendo.",
+      "after": "Watu wanaofuata daima fundisho langu hili, kwa imani na bila kutafuta makosa kwa kinyongo, pia wanawekwa huru kutokana na vifungo vya tendo.",
+      "reason": "3.31 resentful fault-finding rather than necessarily hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.33 Maelezo",
+      "before": "Hata mtu mwenye maarifa hutenda kulingana na *prakṛti* yake mwenyewe, au asili yake. Viumbe hufuata asili yao, na Krishna anauliza kile ambacho kuzuia kunaweza kufanikisha dhidi yake. Hata hivyo aya inayofuata inaamuru kupinga mvuto na chuki, ikitofautisha nguvu ya asili na kujisalimisha kwa misukumo hiyo miwili.",
+      "after": "Hata mtu mwenye maarifa hutenda kulingana na *prakṛti* yake mwenyewe, au asili yake. Viumbe hufuata asili yao, na Krishna anauliza kile ambacho kuzuia kunaweza kufanikisha dhidi yake. Hata hivyo aya inayofuata inaamuru kupinga mvuto na kutopenda, ikitofautisha nguvu ya asili na kujisalimisha kwa misukumo hiyo miwili.",
+      "reason": "3.33 aversion is broader than hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.34 Maana",
+      "before": "Mvuto na chuki vimewekwa katika uhusiano wa kila hisia na vitu vyake. Usiingie chini ya udhibiti wao, kwani ni vikwazo katika njia ya mtu.",
+      "after": "Mvuto na kutopenda vimewekwa katika uhusiano wa kila hisia na vitu vyake. Usiingie chini ya udhibiti wao, kwani ni vikwazo katika njia ya mtu.",
+      "reason": "3.34 retain broader aversion in both Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.34 Maelezo",
+      "before": "Mvuto na chuki ni vya hisia katika uhusiano wao na vitu. Krishna anamwamuru mtu asijisalimishe kwa lolote kati ya hayo mawili, akiyaita maadui au vikwazo njiani. Kuwepo kwao katika maisha yenye mwili kunatofautishwa na kuwaruhusu watawale tendo.",
+      "after": "Mvuto na kutopenda ni vya hisia katika uhusiano wao na vitu. Krishna anamwamuru mtu asijisalimishe kwa lolote kati ya hayo mawili, akiyaita maadui au vikwazo njiani. Kuwepo kwao katika maisha yenye mwili kunatofautishwa na kuwaruhusu watawale tendo.",
+      "reason": "3.34 retain broader aversion in both Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.36 Maelezo",
+      "before": "Arjuna anahama kutoka kuchagua njia hadi kuelewa kushindwa kwa kujiongoza. Mtu anaweza kujua kile kinachopaswa kufanywa na bado akahisi shinikizo linalobeba mwenendo wake kwingine. Kauli yake “kana kwamba amelazimishwa” inanasa pengo hilo kati ya nia na utekelezaji. Jibu la Krishna litabainisha tamaa na hasira ndani ya uzoefu wa mtu mwenyewe, na kuzifanya kuwa shabaha zinazofuata za umakini wenye nidhamu.",
+      "after": "Arjuna anahama kutoka kuchagua njia hadi kuelewa kushindwa kwa kujiongoza. Mtu anaweza kujua kile kinachopaswa kufanywa na bado akahisi shinikizo linalobeba mwenendo wake kwingine. Kauli yake “kana kwamba amelazimishwa” instarehe pengo hilo kati ya nia na utekelezaji. Jibu la Krishna litabainisha tamaa na hasira ndani ya uzoefu wa mtu mwenyewe, na kuzifanya kuwa shabaha zinazofuata za umakini wenye nidhamu.",
+      "reason": "3.6/16 pleasures and sensual enjoyment are not restricted to luxurious excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.39 Maelezo",
+      "before": "Picha za awali sasa zinapata rejeleo lake la wazi: tamaa inaficha maarifa. Moto unatoa kipengele cha pili cha sitiari, kwani kulisha moto kunaweza kuongeza hitaji lake la kuni. Hata mtu mwenye utambuzi kwa hiyo ana sababu ya kubaki mwangalifu kwa utendaji wa tamaa. Aya inaeleza kwa nini utambuzi lazima uwe nidhamu endelevu badala ya kubaki ufahamu wa kiakili uliotengwa.",
+      "after": "Picha za awali sasa zinapata rejeleo lake la wazi: tamaa inaficha maarifa. Moto unatoa kipengele cha pili cha sitiari, kwani kulisha moto kunaweza kuongeza hitaji lake la nyenzo za kuendeleza mwako. Hata mtu mwenye utambuzi kwa hiyo ana sababu ya kubaki mwangalifu kwa utendaji wa tamaa. Aya inaeleza kwa nini utambuzi lazima uwe nidhamu endelevu badala ya kubaki ufahamu wa kiakili uliotengwa.",
+      "reason": "3.39 fuel is not restricted to wood. Feeding an existing fire and the conditional CAN increase are already correct and remain unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.41 Maana",
+      "before": "Kwa hiyo, bora wa Wabharata, kwanza tawala hisia na ushinde nguvu hii yenye kudhuru, inayoharibu maarifa na ufahamu uliotimizwa.",
+      "after": "Kwa hiyo, bora wa Wabharata, kwanza tawala hisia na ushinde nguvu hii yenye kudhuru, inayoharibu maarifa na ufahamu unaotokana na uzoefu wa moja kwa moja.",
+      "reason": "3.41 realised understanding is experiential understanding rather than understanding made fulfilled.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.41 Maelezo",
+      "before": "Krishna anamwamuru Arjuna kwanza azuie hisia kisha aangamize tamaa. Inaitwa yenye dhambi na yenye kuharibu vyote *jñāna*, maarifa, na *vijñāna*, ufahamu uliotimizwa. Hisia zilitajwa miongoni mwa makao yake katika 3.40 na ni mahali pa kuanzia pa kuzuia kulikoamriwa.",
+      "after": "Krishna anamwamuru Arjuna kwanza azuie hisia kisha aangamize tamaa. Inaitwa yenye dhambi na yenye kuharibu vyote *jñāna*, maarifa, na *vijñāna*, ufahamu unaotokana na uzoefu wa moja kwa moja. Hisia zilitajwa miongoni mwa makao yake katika 3.40 na ni mahali pa kuanzia pa kuzuia kulikoamriwa.",
+      "reason": "3.41 realised understanding is experiential understanding rather than understanding made fulfilled.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya III.** Ulinganisho ulio katika milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya III.** Ulinganisho ulio katika milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).\n",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL43 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–36,37–43, and both fullSources. Exact nonoverlapping paragraph corrections held unapplied in the task workspace. English and Swahili source unchanged and uncounted.",
+    "3.1–8 preserve understandingHIGHERthanACTION/dreadfulKINTEACHERbattle/Arjuna’sinferenceRENUNCIATION questioned,3.2 BOTHapparentlySEEM mixedwords/seemsCONFUSE/noactualcontradictionasserted/DECISIVEONEcourseSHREYAS ultimateGOOD/2.7return, TWO FOLDcommitmentnotpromise/ni s htha sustainedPRACTICE/discriminatingSANKHYA versusACTIONYOGA/yogins/NOeveryoneSAMEimmediatepractice/outwardRENUNCIATIONALONEinsufficient, NAISHKARMYA noncommencementNOTactionfreedom/norRENUNCIATIONALONEPERFECTION withoutaddingformalmonasticrequirement, NEVERmomentINACTION/ALLcompelledNATUREGUNASwithoutFULLINDEPENDENCE/bodyPERCEPTIONBREATHmindprocesses, ORGANSrestraintBUTMENTALsenseobjects/specificHYPOCRISYmithyachara notgenericunskillfulness, MINDgovernsSENSES/ACTIONORGANSperformUNATTACHED→SUPERIORtoHYPOCRITICALRENUNCIANT, PRESCRIBEDOBLIGATORYownACTION>INACTION/evenBODILYSUSTENANCEcannotwithoutACTION. Sense and mental processes remain distinguished.",
+    "3.9–16 retain EXCEPTSACRIFICIALACTION worldBOUND/COMMANDactforthatpurposeNONATTACHED/YAJNAactualsacrifice, PRAJAPATI LORDCREATUREScreatedBEINGSWITHSACRIFICE/THROUGHTHISFLOURISH/wishyieldsdesiredthings/divineCREATIONORDER, HUMANSnourishGODS/GODSnourishHUMANS BOTHdirections/RECIPROCAL→HIGHESTGOOD specificallynotgenericecology, GODSnourishedSACRIFICE→DESIREDENJOYMENTS/CONSUMERnotRETURNoffering=THIEF/dueSACRIFICIALRETURN, GOODpeopleeatSACRIFICIALREMAINDER FREEDFAULTS versusCOOKONLYSELF eatWRONGDOING/SIN literal, BEINGSFOOD/FOODRAIN/RAINSACRIFICE/SACRIFICEACTION causalchainincludingRAINFALL producedSACRIFICE allunaltered, ACTIONfromBRAHMAN/BRAHMANfromIMPERISHABLE/ALLPERVADINGBRAHMANcontinuallySACRIFICE withBrahmanSACREDUTTERANCEREVELATIONorSUPREMEREALITY/usuallyVEDA here notforcedanimatePerson, REFUSEcycle→SINFUL/SENSEENJOYMENTONLY/LIVESINVAIN/condemnationliteral andpleasuresnotluxury-only.",
+    "3.17–26 retain THREEselfDELIGHTSATISFACTIONCONTENTMENT/SELFALONE/NOTHINGmustDONE/noUNMETprivateNEED yetwelfareOTHERSquestion, NOper sonalENDfromACTIONOROMISSION/NOBEINGdependence/privatePURPOSE, ALWAYSownDUTYACTIONwithoutATTACHMENT→HIGHESTgenericnotforcedPerson/continueddutyANDfruitNONATTACHMENT, JANAKAotherROYALSAGES PERFECTIONthroughACTIONITSELF/LOKASAMGRAHAholdWORLDtogether/orderothersFOLLOW, LEADERexampleWHATEVERconduct/STANDARDworldfollows/publicCHOICES honourEFFORTIMITATION includingwithdrawalnotneutral, KRISHNANOUNATTAINEDinTHREEWORLDS/NODUTYSELFneverthelessACTS, IFnotTIRELESSACTIONpeopleFOLLOWALLEVERYWAY/modelCONSEQUENCES/teacherRESPONSIBILITY, WORLDSPERISH/KRISHNAcauseDISORDERINTERMIXTUREsankara/CREATURESDESTROYED Eexplicit notmereharm/Mbringharmseparatelyretained/familySOCIALorderChapter1echo, ignorantACTATTACHED/knowerACTUNATTACHEDWORLDHOLDING/BOTHcontinueactions/DIFFERENTpurpose, WISEnotUNSETTLEactionATTACHED/wiseOWNdiscipline encourageTHEIRactions/commitmentnotpromise. All hierarchy and cosmic/social destruction claims retained.",
+    "3.27–36 retain ALLACTIONSbyNATUREGUNAS/EGOCONFUSEDIaloneDOER notselfishness-only/aha mkara explicitI-sense/ERRONEOUSagencyclaim, KNOWERtruthQUALITIESACTIONSdistinction/QUALITIESactQUALITIES/SENSESOBJECTSthisFIELD/NOclaimSELFdoing/NONATTACHED, NATUREGUNA deludedATTACHGUNAACTIONS/COMPLETEknowerNOTDISTURB partialknowers/3.26prohibitionrepeat, ALLactionsENTRUSTME/MINDSELFdirected/NOEXPECTATION/POSSESSIVENESSnotownership/FEVERAGITATIONabsence/FIGHTcommand, CONSTANTfollowMYteaching/TRUST/NORESENTFULFAULTFIND→ALSOACTIONBONDAGEfreedom, FAULTFINDandDO NOTFOLLOW→ALLKNOWLEDGEdeluded/NODISCERNMENT/RUINED allliteral, EVENKNOWEROWNNATURE/prakriti/BEINGSFOLLOW/WHATforceSUPPRESSION accomplish andnextversecommandscounteringATTRACTIONAVERSION ratherthanHATREDonly, EACHsenseOBJECTrelationTWOimpulses/NOCONTROLeither/ENEMIESOBSTACLESpath andpresenceDISTINCTfromSUBMISSION, OWNIMPERFECTDHARMA>OTHERWELLperformed/OWNDHARMA DEATHBETTER/OTHERDANGER/ARJUNAKSHATRIYAFIGHT explicit, wrongdoingEVENUNWILLING/ASIFcompelledFORCE/notunqualifiedcausalnecessity/INTENTIONperformancegap anddesireANGERobjectsDISCIPLINE.",
+    "3.37–43 retain DESIREANDANGERfromRAJASpassion/restlessIMPELLINGnature/CONSUMINGDEEPLYHARMFUL/ENEMYHERE/possessionGRATIFICATION/frustrationCANanger, SMOKEFIRE/DUSTMIRROR/EMBRYOCOVERING all3/KNOWLEDGEsuppressednotabsent/OBSTRUCTIONremovalpractice, CONSTANTENEMYDISCERNINGKNOWLEDGEcovered/INSATIABLEFIRE/feedingEXISTINGfire CANincreaseFUELdemandnotonlyWOOD/recognitionCONTINUINGdisciplinenotisolatedINTELLECTUALinsight, SENSESMINDUNDERSTANDING allDWELLINGPLACES/desirethroughTHOSEcoversKNOWLEDGE/confusesEMBODIEDSELF, FIRSTSENSERESTRAINT thenDESTROYdesire/sinfulHARMFULdestroyerBOTHJNANAKNOWLEDGEandVIJNANAREALISEDexperientialUNDERSTANDINGnotmadefulfilled, exactHIERARCHYsenses<MIND<UNDERSTANDING<SELF/SELFBEYOND notcollapsingmindwithunderstanding, KNOWSELFBEYOND/STEADYSELFTHROUGHSELF/mightyARM/OVERCOMEdesireENEMY/MrepeatedATMANbothSELFsteadiedandMEANSselfsteadies/EKILLDESIREliteral retained. No API or proxy source substituted for these complete paragraphs.",
+    "BothfullSources retain pinnedSanskritrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterIII/publicdomaincomparison/Englishoriginalauthorship/nonreproduction. All URLs/digits/citationmarkers/sourceHash/textSourceHash/metadataidentifiers/IDs unchanged. Authoredqueue only; no source application, translation API, application edit, Gitcommit or release claim."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

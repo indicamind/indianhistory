@@ -1,0 +1,375 @@
+{
+  "language": "sw",
+  "chapter": 13,
+  "versePairs": 35,
+  "comparedVersePairs": 35,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11",
+    "13.12",
+    "13.13",
+    "13.14",
+    "13.15",
+    "13.16",
+    "13.17",
+    "13.18",
+    "13.19",
+    "13.20",
+    "13.21",
+    "13.22",
+    "13.23",
+    "13.24",
+    "13.25",
+    "13.26",
+    "13.27",
+    "13.28",
+    "13.29",
+    "13.30",
+    "13.31",
+    "13.32",
+    "13.33",
+    "13.34",
+    "13.35"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationSha256BeforeCorrections": "1a62f707146bfc984dbaf5020842ed4949ba55bbf67a91fae85f65c64144860d",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 13: uwanja na anayeujua'\nexcerpt: >-\n  Maana asilia na maelezo ya kimuktadha ya kila aya kuhusu kuwepo mwilini,\n  maarifa, asili na mjuaji.\nscriptureChapterFor: bhagavad-gita\nchapter: 13\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571\nsourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 13: uwanja na anayeujua'\nexcerpt: >-\n  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa kila aya kuhusu kuwepo mwilini,\n  maarifa, asili na mjuaji.\nscriptureChapterFor: bhagavad-gita\nchapter: 13\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571\nsourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3\n---",
+      "reason": "Excerpt: original English meanings/explanations and their Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Arjuna anauliza kuhusu asili, nafsi ya kiroho, uwanja, mjuaji wa uwanja, maarifa na kile kinachopaswa kujulikana. Krishna anautambulisha mwili kama uwanja, anaeleza vipengele vyake na sifa zinazoitwa maarifa, na anamfafanua Brahman, asili, mzoefu na ukombozi. Sura hii inatofautisha shughuli za asili na nafsi ambayo haitendi wala haichafuliwi.",
+      "after": "Arjuna anauliza kuhusu asili, nafsi ya kiroho, uwanja, mjuaji wa uwanja, maarifa na kile kinachopaswa kujulikana. Krishna anautambulisha mwili kama uwanja, anaeleza vipengele vyake na sifa zinazoitwa maarifa, na anaifafanua Brahman, asili, anayepata uzoefu na ukombozi. Sura hii inatofautisha shughuli za asili na nafsi ambayo haitendi wala haichafuliwi.",
+      "reason": "Introduction: Brahman remains broad reality; explicit personal Lord passages remain distinct. Introduction/13.1/20/21/23 experiencer is the one having experience rather than merely an experienced expert.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha Kisanskriti kwa Kiswahili. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "after": "Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "reason": "Introduction: retain English provenance for both blocks rather than claiming fresh independent Swahili commentary from Sanskrit.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.1 Maelezo",
+      "before": "Swali hili linakusanya jozi tatu bila kudhani kuwa washiriki wake ni sawa. Asili na roho zinahusu masharti ya uzoefu na mzoefu; uwanja na mjuaji hufanya uhusiano huo uwe rahisi kuchunguzwa; maarifa na kitu chake cha kujulikana huuliza jinsi uelewa unavyowezekana. Arjuna anaulizia tofauti zinazoweza kuongoza kwenye ukombozi. Katika toleo hili swali lake linatoa aya ya ufunguzi, hivyo jibu la kwanza la Krishna linafuata kama 13.2.",
+      "after": "Swali hili linakusanya jozi tatu bila kudhani kuwa washiriki wake ni sawa. Asili na roho zinahusu masharti ya uzoefu na anayepata uzoefu; uwanja na mjuaji hufanya uhusiano huo uwe rahisi kuchunguzwa; maarifa na kitu chake cha kujulikana huuliza jinsi uelewa unavyowezekana. Arjuna anaulizia tofauti zinazoweza kuongoza kwenye ukombozi. Katika toleo hili swali lake linatoa aya ya ufunguzi, hivyo jibu la kwanza la Krishna linafuata kama 13.2.",
+      "reason": "Introduction/13.1/20/21/23 experiencer is the one having experience rather than merely an experienced expert.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.3 Maelezo",
+      "before": "Krishna anajitangaza kuwa mjuaji katika kila mwili na anaita maarifa ya uwanja na mjuaji kuwa maarifa ya kweli. Shankara anaeleza wajuaji wengi kama Nafsi moja inayoonekana tofauti kupitia mipaka ya mwili. Ramanuja anatofautisha nafsi binafsi na Bwana, anayewajua na kuwaongoza wote. Tofauti hiyo inahusu uhusiano kati ya mjuaji binafsi na mjuaji wa kiungu. [3]",
+      "after": "Krishna anajitangaza kuwa mjuaji katika kila mwili na anaita maarifa ya uwanja na mjuaji kuwa maarifa ya kweli. Shankara anaeleza wajuaji wengi kama Nafsi moja inayoonekana tofauti kupitia mipaka ya mwili. Ramanuja anatofautisha nafsi binafsi na Bwana, anayewajua na kuwatawala wote. Tofauti hiyo inahusu uhusiano kati ya mjuaji binafsi na mjuaji wa kiungu. [3]",
+      "reason": "13.3 Ramanuja Lord governs the individual selves, rather than merely guiding them.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.5 Maana",
+      "before": "Wenye hekima wameimba kuhusu hili kwa njia nyingi, mbalimbali katika nyimbo takatifu za kawaida, na katika kauli zenye hoja thabiti kuhusu Brahman.",
+      "after": "Wenye hekima wameimba kuhusu hili kwa njia nyingi, kando kando katika nyimbo takatifu mbalimbali, na katika kauli zenye hoja thabiti kuhusu Brahman.",
+      "reason": "13.5 separately in various sacred hymns, not ordinary or usual sacred hymns.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.6 Maana",
+      "before": "Vipengele vikuu, ubinafsi, akili ya ufahamu na kisichodhihirika; hisia kumi na akili moja; na vitu vitano vya hisia—",
+      "after": "Vipengele vikuu, hisia ya mimi, akili ya ufahamu na kisichodhihirika; hisia kumi na akili moja; na vitu vitano vya hisia—",
+      "reason": "13.6/9 ego and egoism concern the I-sense rather than selfishness alone; Explanation13.9 already retains the explicit I-claim.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.6 Maelezo",
+      "before": "Uwanja unajumuisha vipengele vitano vikuu, ubinafsi, akili ya ufahamu, asili isiyodhihirika, hisia kumi, akili na vitu vitano vya hisia. Hisia kumi zinajumuisha uwezo tano wa utambuzi na uwezo tano wa utendaji. Akili, ubinafsi na akili ya ufahamu vimejumuishwa miongoni mwa vipengele vya asili pamoja na vipengele vya kimwili. Vyote ni vya uwanja unaojulikana, badala ya kumfanya mjuaji.",
+      "after": "Uwanja unajumuisha vipengele vitano vikuu, hisia ya mimi, akili ya ufahamu, asili isiyodhihirika, hisia kumi, akili na vitu vitano vya hisia. Hisia kumi zinajumuisha uwezo tano wa utambuzi na uwezo tano wa utendaji. Akili, hisia ya mimi na akili ya ufahamu vimejumuishwa miongoni mwa vipengele vya asili pamoja na vipengele vya kimwili. Vyote ni vya uwanja unaojulikana, badala ya kumfanya mjuaji.",
+      "reason": "13.6/9 ego and egoism concern the I-sense rather than selfishness alone; Explanation13.9 already retains the explicit I-claim.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.7 Maana",
+      "before": "Tamaa na chuki, raha na maumivu, mkusanyiko wa mwili, fahamu ndani yake na uthabiti unaodumisha: huu ndio uwanja, ukielezwa kwa ufupi pamoja na mabadiliko yake.",
+      "after": "Tamaa na kutopenda, raha na maumivu, mkusanyiko wa mwili, fahamu ndani yake na uthabiti unaodumisha: huu ndio uwanja, ukielezwa kwa ufupi pamoja na mabadiliko yake.",
+      "reason": "13.7 aversion is broader than hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.7 Maelezo",
+      "before": "Tamaa, chuki, raha na maumivu ni mabadiliko ya uwanja. Mkusanyiko wa mwili, utendaji wake wa fahamu na uthabiti unaoudumisha pia ni sehemu ya maelezo haya. Hivyo Krishna anajumuisha maisha ya kimwili na kiakili katika uwanja. Hali hizi zinazobadilika zinatofautishwa na mjuaji ambaye asili yake sura hii inaeleza.",
+      "after": "Tamaa, kutopenda, raha na maumivu ni mabadiliko ya uwanja. Mkusanyiko wa mwili, utendaji wake wa fahamu na uthabiti unaoudumisha pia ni sehemu ya maelezo haya. Hivyo Krishna anajumuisha maisha ya kimwili na kiakili katika uwanja. Hali hizi zinazobadilika zinatofautishwa na mjuaji ambaye asili yake sura hii inaeleza.",
+      "reason": "13.7 Explanation retains the same broader aversion sense.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.8 Maelezo",
+      "before": "Krishna anaanza orodha atakayoiita maarifa kwa unyenyekevu, ukweli, kutodhuru, subira na unyoofu. Kumtumikia mwalimu, usafi, uthabiti na kujidhibiti vinakamilisha orodha ya aya hii. Haya ni maadili ya nidhamu yanayohitajika kwa maarifa ya nafsi. Sehemu hii inachukulia mwenendo na kujizuia kwa mtafutaji kama sehemu ya maandalizi ya maarifa hayo.",
+      "after": "Krishna anaanza orodha atakayoiita maarifa kwa unyenyekevu, unyoofu wa moyo, kutodhuru, subira na unyoofu. Kumtumikia mwalimu, usafi, uthabiti na kujidhibiti vinakamilisha orodha ya aya hii. Haya ni maadili ya nidhamu yanayohitajika kwa maarifa ya nafsi. Sehemu hii inachukulia mwenendo na kujizuia kwa mtafutaji kama sehemu ya maandalizi ya maarifa hayo.",
+      "reason": "13.8 sincerity is an attitude of candour rather than factual truth alone; separate straightforwardness retained.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.9 Maana",
+      "before": "Kutoshikamana na vitu vya hisia, uhuru kutokana na ubinafsi, na kutafakari mara kwa mara mateso na mipaka iliyomo katika kuzaliwa, kifo, uzee na ugonjwa—",
+      "after": "Kutoshikamana na vitu vya hisia, uhuru kutokana na hisia ya mimi, na kutafakari mara kwa mara mateso na mipaka iliyomo katika kuzaliwa, kifo, uzee na ugonjwa—",
+      "reason": "13.6/9 ego and egoism concern the I-sense rather than selfishness alone; Explanation13.9 already retains the explicit I-claim.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.9 Maelezo",
+      "before": "Kutoshikamana kunamaanisha kugeuka mbali na kushikamana na vitu vya hisia; uhuru kutokana na ubinafsi unamaanisha kuacha dai la “mimi.” Kutafakari mara kwa mara kuzaliwa, kifo, uzee na ugonjwa kunatambua mateso yaliyomo katika kuwepo ndani ya mwili. Krishna anajumuisha utambuzi huu miongoni mwa masharti ya maarifa, pamoja na nidhamu zilizoorodheshwa kabla na baada yake.",
+      "after": "Kutoshikamana kunamaanisha kugeuka mbali na kushikamana na vitu vya hisia; uhuru kutokana na hisia ya mimi unamaanisha kuacha dai la “mimi.” Kutafakari mara kwa mara kuzaliwa, kifo, uzee na ugonjwa kunatambua mateso yaliyomo katika kuwepo ndani ya mwili. Krishna anajumuisha utambuzi huu miongoni mwa masharti ya maarifa, pamoja na nidhamu zilizoorodheshwa kabla na baada yake.",
+      "reason": "13.6/9 ego and egoism concern the I-sense rather than selfishness alone; Explanation13.9 already retains the explicit I-claim.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.10 Maelezo",
+      "before": "Kutoshikamana kunakohitajika kunapanuka hadi kwa watoto, mwenzi, nyumba na mahusiano yanayofanana. *Anabhishvanga* inaashiria uhuru kutokana na kushikamana kwao kwa nguvu. Krishna pia anahitaji akili iliyo sawa wakati matukio yanayotamanika au yasiyotamanika yanapotokea. Kwa pamoja, sifa hizi zinaeleza uhuru kutokana na vifungo vya kifamilia na mabadiliko ya bahati ambavyo vinginevyo humfunga mtu katika maisha ya mwili.",
+      "after": "Kutoshikamana kunakohitajika kunapanuka hadi kwa watoto, mwenzi, nyumba na mahusiano yanayofanana. *Anabhishvanga* inaashiria uhuru kutokana na kushikamana nao kwa nguvu. Krishna pia anahitaji akili iliyo sawa wakati matukio yanayotamanika au yasiyotamanika yanapotokea. Kwa pamoja, sifa hizi zinaeleza uhuru kutokana na vifungo vya kifamilia na mabadiliko ya bahati ambavyo vinginevyo humfunga mtu katika maisha ya mwili.",
+      "reason": "13.10 intense clinging TO the children/spouse/home, not clinging performed BY them.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.12 Maana",
+      "before": "Uthabiti katika maarifa ya nafsi na ufahamu wa kusudi la maarifa ya ukweli: haya yote yanatangazwa kuwa maarifa. Chochote kilicho kinyume chake ni ujinga.",
+      "after": "Uthabiti katika maarifa ya nafsi na ufahamu wa kusudi la maarifa ya uhalisia: haya yote yanatangazwa kuwa maarifa. Chochote kilicho kinyume chake ni ujinga.",
+      "reason": "13.12 knowledge of reality rather than truth alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.12 Maelezo",
+      "before": "Orodha inaisha na uthabiti katika maarifa ya nafsi na utambuzi wa kusudi la maarifa ya ukweli. Krishna anaita orodha yote inayoanza katika 13.8 “maarifa,” na anaita kilicho kinyume chake ujinga. Sifa na nidhamu hizi zinaitwa maarifa kwa sababu zinaandaa na kudumisha utambuzi wa nafsi na ukombozi wake.",
+      "after": "Orodha inaisha na uthabiti katika maarifa ya nafsi na utambuzi wa kusudi la maarifa ya uhalisia. Krishna anaita orodha yote inayoanza katika 13.8 “maarifa,” na anaita kilicho kinyume chake ujinga. Sifa na nidhamu hizi zinaitwa maarifa kwa sababu zinaandaa na kudumisha utambuzi wa nafsi na ukombozi wake.",
+      "reason": "13.12 knowledge of reality rather than truth alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.13 Maana",
+      "before": "Nitaeleza kile kinachopaswa kujulikana, ambacho kwa kukijua mtu hufikia kutokufa: Brahman asiye na mwanzo na aliye mkuu, anayesemwa kuwa si kuwepo wala kutokuwepo.",
+      "after": "Nitaeleza kile kinachopaswa kujulikana, ambacho kwa kukijua mtu hufikia kutokufa: Brahman isiyo na mwanzo na iliyo kuu, inayosemwa kuwa si kuwepo wala kutokuwepo.",
+      "reason": "13.13 supreme beginningless Brahman remains broad reality rather than being forced into a personal entity by agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.13 Maelezo",
+      "before": "Maarifa ya Brahman yanasemekana kuleta kutokufa. Brahman hana mwanzo na anaelezwa kuwa si *sat* wala *asat*, kuwepo wala kutokuwepo. Istilahi hizo haziwezi kumfafanua kama zinavyofafanua vitu vinavyobadilika. Usemi *anadimat param* pia unakubali usomaji tofauti wa kisarufi, kuhusu kama kifungu hiki kinamwita Brahman kuwa mkuu au kinaeleza uhusiano wake na Krishna.",
+      "after": "Maarifa ya Brahman yanasemekana kuleta kutokufa. Brahman haina mwanzo na inaelezwa kuwa si *sat* wala *asat*, kuwepo wala kutokuwepo. Istilahi hizo haziwezi kuifafanua kama zinavyofafanua vitu vinavyobadilika. Usemi *anadimat param* pia unakubali usomaji tofauti wa kisarufi, kuhusu kama kifungu hiki kinaiita Brahman kuwa kuu au kinaeleza uhusiano wake na Krishna.",
+      "reason": "13.13 maintain broad Brahman and BOTH alternative grammatical readings of anadimat param without importing an exclusive personal reading.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.14 Maana",
+      "before": "Akiwa na mikono na miguu kila mahali, akiwa na macho, vichwa na midomo kila mahali, akiwa na masikio kila mahali, anasimama akizunguka kila kitu ulimwenguni.",
+      "after": "Ikiwa na mikono na miguu kila mahali, ikiwa na macho, vichwa na midomo kila mahali, ikiwa na masikio kila mahali, inasimama ikijumuisha kila kitu ulimwenguni.",
+      "reason": "13.14 neutral knowable reality encompasses everything rather than moving in a circle around it.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.14 Maelezo",
+      "before": "Ukweli unaoelezwa una mikono, miguu, macho, vichwa, midomo na masikio kila mahali na unazunguka ulimwengu wote. Hakuna mwili mmoja unaoweka mipaka kwa uwepo wake. Viungo vingi vya mwili ambavyo kupitia hivyo viumbe hutenda na kutambua vimejumuishwa katika maelezo haya ya ulimwengu mzima ya Brahman, yakiendeleza tangazo kwamba Krishna ni mjuaji katika kila uwanja.",
+      "after": "Uhalisia unaoelezwa una mikono, miguu, macho, vichwa, midomo na masikio kila mahali na unajumuisha ulimwengu wote. Hakuna mwili mmoja unaoweka mipaka kwa uwepo wake. Viungo vingi vya mwili ambavyo kupitia hivyo viumbe hutenda na kutambua vimejumuishwa katika maelezo haya ya ulimwengu mzima ya Brahman, yakiendeleza tangazo kwamba Krishna ni mjuaji katika kila uwanja.",
+      "reason": "13.14 reality rather than truth alone; encompassing rather than circling, all six organs and no single confining body retained.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.15 Maana",
+      "before": "Anaonekana kupitia utendaji wa kila hisia, ilhali hana hisia zote; akiwa hashikamani, anadumisha kila kitu; akiwa hana sifa za asili, hata hivyo anapitia sifa hizo.",
+      "after": "Inadhihirika kupitia utendaji wa kila hisi, ilhali haina hisi zozote; bila kushikamana, inategemeza kila kitu; ikiwa haina sifa za asili, hata hivyo inazipitia sifa hizo.",
+      "reason": "13.15 free of ALL senses means possessing NONE, rather than not possessing all of them. Retain broad neutral Brahman, manifestation through sense functions, nonattachment and experience of qualities despite freedom from them.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.15 Maelezo",
+      "before": "Brahman anadhihirika kupitia utendaji wa kila hisia ilhali yeye mwenyewe hana hisia. Anadumisha viumbe vyote bila kushikamana na anapitia sifa za asili akiwa bado huru nazo. Madai haya yenye jozi yanatofautisha ukweli wenye fahamu unaodumisha na viungo vya mwili na sifa ambazo kupitia hivyo unakutwa. Uwepo wake katika asili haumweki chini ya mipaka ya asili.",
+      "after": "Brahman inadhihirika kupitia utendaji wa kila hisi ilhali yenyewe haina hisi. Inategemeza viumbe vyote bila kushikamana na inazipitia sifa za asili ikiwa bado huru nazo. Madai haya yenye jozi yanatofautisha uhalisia wenye fahamu unaotegemeza na viungo vya mwili na sifa ambazo kupitia hivyo unakutwa. Uwepo wake katika asili hauufanyi uhalisia huo uwe chini ya mipaka ya asili.",
+      "reason": "13.15 broad conscious reality not necessarily a personal deity; retain all paired claims, senses rather than emotions and immunity to nature’s limitations.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.16 Maana",
+      "before": "Yuko nje na ndani ya viumbe vyote, vinavyotembea na visivyotembea. Kwa sababu ya uhalisia wake mwembamba ni vigumu kumjua; yuko mbali na pia yuko karibu sana.",
+      "after": "Uko nje na ndani ya viumbe vyote, vinavyosogea na visivyosogea. Kwa sababu ni vigumu kuutambua kwa hisi, ni vigumu kuujua; uko mbali na pia karibu sana.",
+      "reason": "13.16 subtlety concerns difficulty of ordinary perception, not merely physical thinness; knowable reality neutral and moving/unmoving broader than walking.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.16 Maelezo",
+      "before": "Ukweli unaoweza kujulikana uko ndani na nje ya viumbe vyote na unajumuisha kuwepo kunakotembea na kusikotembea. Ni mwembamba mno kuweza kushikwa kupitia utambuzi wa kawaida. Unaitwa mbali kwa sababu ni vigumu kuujua, na karibu kwa sababu upo ndani ya viumbe vyenyewe. Uwepo wake haujafungwa na mahali fulani maalumu.",
+      "after": "Uhalisia unaoweza kujulikana uko ndani na nje ya viumbe vyote na unajumuisha kuwepo kunakosogea na kusikosogea. Ni mgumu mno kutambuliwa kiasi kwamba hauwezi kufahamika kupitia hisi za kawaida. Unaitwa mbali kwa sababu ni vigumu kuujua, na karibu kwa sababu upo ndani ya viumbe vyenyewe. Uwepo wake haujafungwa na mahali fulani maalumu.",
+      "reason": "13.16 broad knowable reality, moving/unmoving rather than walking, subtlety beyond ordinary perception and distinct reasons for far/near retained.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.17 Maana",
+      "before": "Bila kugawanyika, anasimama ndani ya viumbe kana kwamba amegawanyika. Anapaswa kujulikana kama mdumishaji wa viumbe, mchukuaji wao na chanzo cha kutokea kwao.",
+      "after": "Bila kugawanyika, unasimama ndani ya viumbe kana kwamba umegawanyika. Unapaswa kujulikana kama unaovitegemeza viumbe, unaovikusanya tena ndani yake na chanzo cha kutokea kwao.",
+      "reason": "13.17 undivided reality only AS THOUGH divided; sustainer, absorber and source retain neutral agreement and absorption within itself rather than merely taking creatures away.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.17 Maelezo",
+      "before": "Brahman anabaki bila kugawanyika ingawa anaonekana kugawanyika miongoni mwa viumbe tofauti. Anawadumisha, anawachukua wakati wa kutoweka na kuwatoa wanapoibuka tena. Aya hii inahusisha utunzaji, uharibifu na uumbaji upya wa ulimwengu na ukweli uleule. Migawanyiko ni ya viumbe ambamo ukweli huo usiogawanyika upo.",
+      "after": "Brahman inabaki bila kugawanyika ingawa inaonekana kugawanyika miongoni mwa viumbe tofauti. Inavitegemeza, inavikusanya tena ndani yake wakati wa kutoweka na kuvitoa vinapoibuka tena. Aya hii inahusisha utunzaji, uharibifu na uumbaji upya wa ulimwengu na uhalisia uleule. Migawanyiko ni ya viumbe ambamo uhalisia huo usiogawanyika upo.",
+      "reason": "13.17 preserve broad Brahman and maintenance/dissolution absorption/renewed creation, with actual divisions belonging to beings rather than the reality.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.18 Maana",
+      "before": "Yeye ni nuru hata ya nuru zote na anasemekana kuwa nje ya giza. Yeye ni maarifa, kinachojulikana na kinachofikiwa kupitia maarifa, akiwa ameimarika katika moyo wa kila mtu.",
+      "after": "Huo ni nuru hata ya nuru zote na unasemekana kuwa ng'ambo ya giza. Huo ni maarifa, kinachojulikana na kinachofikiwa kupitia maarifa, ukiwa umeimarika katika moyo wa kila mtu.",
+      "reason": "13.18 light of lights, beyond darkness, knowledge/known/goal and every heart all refer to the same broad reality, without requiring a personal entity.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.18 Maelezo",
+      "before": "Ukweli unaoelezwa ni nuru ya nuru zote, ng’ambo ya giza. Krishna anauita maarifa, kitu cha maarifa na lengo linalofikiwa kupitia maarifa. Umeimarika katika moyo wa kila mtu. Aya hii inaunganisha chanzo cha mwanga, njia ya kujua na kitu kikuu cha kutambuliwa katika ukweli uleule.",
+      "after": "Uhalisia unaoelezwa ni nuru ya nuru zote, ng’ambo ya giza. Krishna anauita maarifa, kitu cha maarifa na lengo linalofikiwa kupitia maarifa. Umeimarika katika moyo wa kila mtu. Aya hii inaunganisha chanzo cha mwanga, njia ya kujua na kitu kikuu cha kutambuliwa katika uhalisia uleule.",
+      "reason": "13.18 described reality rather than merely truth. 13.18 all three aspects belong to the same reality.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.19 Maelezo",
+      "before": "Krishna anakusanya mafundisho yaliyotangulia chini ya uwanja, maarifa na kinachojulikana. Uwanja unajumuisha hali za kimwili na kiakili; maarifa yanajumuisha nidhamu zinazoongoza kwenye utambuzi; kinachojulikana ni ukweli ulioelezwa kama Brahman. Mcha wake anayeelewa haya anakuwa anastahili kufikia hali yake. Kwa hivyo ibada na maarifa vimeunganishwa katika matokeo yaliyotajwa.",
+      "after": "Krishna anakusanya mafundisho yaliyotangulia chini ya uwanja, maarifa na kinachojulikana. Uwanja unajumuisha hali za kimwili na kiakili; maarifa yanajumuisha nidhamu zinazoongoza kwenye utambuzi; kinachojulikana ni uhalisia ulioelezwa kama Brahman. Mcha wake anayeelewa haya anakuwa anastahili kufikia hali yake. Kwa hivyo ibada na maarifa vimeunganishwa katika matokeo yaliyotajwa.",
+      "reason": "13.19 knowable is reality described as Brahman.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.20 Maelezo",
+      "before": "Asili na roho, *prakriti* na *purusha*, vyote viwili vinatangazwa kutokuwa na mwanzo. Asili ni chanzo cha mabadiliko na sifa zinazoamua uzoefu wa kimwili. Roho ni mzoefu mwenye fahamu aliyetofautishwa na mabadiliko hayo. Muungano wao unaeleza kuwepo katika mwili, na aya zinazofuata zinaeleza majukumu yao mtawalia katika tendo, uzoefu na kuzaliwa upya.",
+      "after": "Asili na roho, *prakriti* na *purusha*, vyote viwili vinatangazwa kutokuwa na mwanzo. Asili ni chanzo cha mabadiliko na sifa zinazoamua uzoefu wa kimwili. Roho ni anayepata uzoefu mwenye fahamu aliyetofautishwa na mabadiliko hayo. Muungano wao unaeleza kuwepo katika mwili, na aya zinazofuata zinaeleza majukumu yao mtawalia katika tendo, uzoefu na kuzaliwa upya.",
+      "reason": "Introduction/13.1/20/21/23 experiencer is the one having experience rather than merely an experienced expert.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.21 Maelezo",
+      "before": "Asili inazalisha matokeo na vifaa vya maisha ya mwili, ikiwemo mwili na nguvu zake. Roho ni mzoefu wa raha na maumivu. Krishna anagawia asili na roho majukumu haya tofauti: moja hutoa masharti na utendaji, ilhali nyingine hupitia kile kinachotokea kupitia hivyo. Aya inayofuata inaeleza jinsi uzoefu huu unavyokuwa kifungo.",
+      "after": "Asili inazalisha matokeo na vifaa vya maisha ya mwili, ikiwemo mwili na uwezo wake. Roho ni anayepata uzoefu wa raha na maumivu. Krishna anagawia asili na roho majukumu haya tofauti: moja hutoa masharti na utendaji, ilhali nyingine hupitia kile kinachotokea kupitia hivyo. Aya inayofuata inaeleza jinsi uzoefu huu unavyokuwa kifungo.",
+      "reason": "Introduction/13.1/20/21/23 experiencer is the one having experience rather than merely an experienced expert. 13.21 faculties are capacities rather than strength alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.22 Maana",
+      "before": "Roho, ikiwa katika asili, hupitia sifa zilizozaliwa na asili. Kushikamana na sifa hizo ndiyo sababu ya kuzaliwa kwake katika matumbo mema na mabaya.",
+      "after": "Roho, ikiwa katika asili, hupitia sifa zilizozaliwa na asili. Kushikamana na sifa hizo ndiyo sababu ya kuzaliwa kwake katika matumbo ya uzazi mema na mabaya.",
+      "reason": "13.22 births in favourable/good and unfavourable/evil WOMBS, not undifferentiated bellies.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.22 Maelezo",
+      "before": "Roho hupitia sifa za asili kupitia uwepo wake katika asili. Kushikamana na sifa hizo husababisha kuzaliwa katika matumbo mema na maovu. Aya hii inatoa maelezo ya moja kwa moja kuhusu kuzaliwa upya: ushirika na ushikamanifu huifunga nafsi yenye fahamu kwenye maumbo yanayofuatana ya mwili, ambayo hali zake hutofautiana kulingana na ushikamanifu huo. Maarifa ya roho na asili baadaye yanasemekana kukomesha kuzaliwa zaidi.",
+      "after": "Roho hupitia sifa za asili kupitia uwepo wake katika asili. Kushikamana na sifa hizo husababisha kuzaliwa katika matumbo ya uzazi mema na maovu. Aya hii inatoa maelezo ya moja kwa moja kuhusu kuzaliwa upya: ushirika na ushikamanifu huifunga nafsi yenye fahamu kwenye maumbo yanayofuatana ya mwili, ambayo hali zake hutofautiana kulingana na ushikamanifu huo. Maarifa ya roho na asili baadaye yanasemekana kukomesha kuzaliwa zaidi.",
+      "reason": "13.22 births in favourable/good and unfavourable/evil WOMBS, not undifferentiated bellies.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.23 Maana",
+      "before": "Roho kuu katika mwili huu pia inaitwa shahidi, mwenye kuruhusu, mdumishaji, mzoefu, Bwana mkuu na Nafsi kuu.",
+      "after": "Roho kuu katika mwili huu pia inaitwa shahidi, mwenye kuruhusu, mdumishaji, anayepata uzoefu, Bwana mkuu na Nafsi kuu.",
+      "reason": "Introduction/13.1/20/21/23 experiencer is the one having experience rather than merely an experienced expert.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.23 Maelezo",
+      "before": "*Puruṣa* aliye katika mwili anaitwa shahidi, mruhusu, mdumishaji, mzoefu, Bwana mkuu na Nafsi kuu. Shankara anaeleza majina haya kupitia Nafsi kuu. Ramanuja anayatumia kwa nafsi binafsi, iliyo juu ya na inayoongoza mwili, hisia na akili yake. Usomaji wao unatofautiana kuhusu ni nani majina hayo yanamtambulisha. [3]",
+      "after": "*Puruṣa* aliye katika mwili anaitwa shahidi, mruhusu, mdumishaji, anayepata uzoefu, Bwana mkuu na Nafsi kuu. Shankara anaeleza majina haya kupitia Nafsi kuu. Ramanuja anayatumia kwa nafsi binafsi, iliyo juu ya na inayotawala mwili, hisia na akili yake. Usomaji wao unatofautiana kuhusu ni nani majina hayo yanamtambulisha. [3]",
+      "reason": "Introduction/13.1/20/21/23 experiencer is the one having experience rather than merely an experienced expert. 13.23 Ramanuja individual self governs its body, senses and mind rather than merely guiding them.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.27 Maana",
+      "before": "Kiumbe chochote kinachotokea kuwepo, kinachotembea au kisichotembea, jua kwamba kinatokana na muungano wa uwanja na mjuaji wa uwanja, bora wa Wabharata.",
+      "after": "Kiumbe chochote kinachotokea kuwepo, kinachosogea au kisichosogea, jua kwamba kinatokana na muungano wa uwanja na mjuaji wa uwanja, bora wa Wabharata.",
+      "reason": "13.27 moving/unmoving includes more than walkers/nonwalkers; stationary beings explicit in the Explanation preserved.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.27 Maelezo",
+      "before": "Kila kiumbe, kinachotembea au kisichotembea, hutokea kupitia muungano wa uwanja na mjuaji. Uwanja hutoa hali za kimwili na kiakili; mjuaji ni kanuni yenye fahamu inayohusishwa nazo. Krishna anatumia tofauti hii kwa ujumla, ikijumuisha viumbe vinavyoainishwa kama visivyosogea na vile vinavyosogea. Kuwepo kwao mwilini kunategemea muungano huu.",
+      "after": "Kila kiumbe, kinachosogea au kisichosogea, hutokea kupitia muungano wa uwanja na mjuaji. Uwanja hutoa hali za kimwili na kiakili; mjuaji ni kanuni yenye fahamu inayohusishwa nazo. Krishna anatumia tofauti hii kwa ujumla, ikijumuisha viumbe vinavyoainishwa kama visivyosogea na vile vinavyosogea. Kuwepo kwao mwilini kunategemea muungano huu.",
+      "reason": "13.27 moving/unmoving includes more than walkers/nonwalkers; stationary beings explicit in the Explanation preserved.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.31 Maana",
+      "before": "Mtu anapoona kuwepo tofauti kwa viumbe kukiegemea katika kimoja, na kupanuka kwao kutoka hicho pekee, ndipo anapomfikia Brahman.",
+      "after": "Mtu anapoona kuwepo tofauti kwa viumbe kukiegemea katika kimoja, na kupanuka kwao kutoka hicho pekee, ndipo anapoifikia Brahman.",
+      "reason": "13.31 broad Brahman attainment rather than forced personal agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.31 Maelezo",
+      "before": "Mjuaji huona viumbe vilivyotengana vikiegemea katika ukweli mmoja na kupanuka kutoka kwake. Kuona umoja huu na udhihirisho wake kunasemekana kuwa kumfikia Brahman. Aya hii inarudia maelezo ya ukweli usiogawanyika uliopo miongoni mwa viumbe vilivyogawanyika, sasa ikitaja matokeo ya ukombozi ya kujua msingi wao wa pamoja.",
+      "after": "Mjuaji huona viumbe vilivyotengana vikiegemea katika uhalisia mmoja na kupanuka kutoka kwake. Kuona umoja huu na udhihirisho wake kunasemekana kuwa kuifikia Brahman. Aya hii inarudia maelezo ya uhalisia usiogawanyika uliopo miongoni mwa viumbe vilivyogawanyika, sasa ikitaja matokeo ya ukombozi ya kujua msingi wao wa pamoja.",
+      "reason": "13.31 Explanation retains broad Brahman as the same undivided reality. 13.31 one reality rather than one truth proposition. 13.31 undivided reality rather than truth alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.32 Maana",
+      "before": "Kwa sababu hana mwanzo na hana sifa za asili, Nafsi hii kuu isiyoangamia, ingawa ipo mwilini, haitendi wala haichafuliwi, mwana wa Kunti.",
+      "after": "Kwa sababu haina mwanzo na haina sifa za asili, Nafsi hii kuu isiyoangamia, ingawa ipo mwilini, haitendi wala haichafuliwi, mwana wa Kunti.",
+      "reason": "13.32 supreme Self already neutral in the remaining sentence; retain consistent broad agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.33 Maana",
+      "before": "Kama vile anga, lililopo kila mahali, halichafuliwi kwa sababu ya wembamba wake, vivyo hivyo nafsi, iliyopo katika mwili wote, haichafuliwi.",
+      "after": "Kama vile anga, lililopo kila mahali, halichafuliwi kwa sababu ya hali yake isiyoshikika, vivyo hivyo nafsi, iliyopo katika mwili wote, haichafuliwi.",
+      "reason": "13.33 space subtlety concerns its intangible character rather than physical thinness.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.33 Maelezo",
+      "before": "Anga hupenya vitu bila kuchafuliwa navyo; wembamba wake unaliwezesha kubaki bila kuathiriwa. Nafsi vivyo hivyo hupenya mwili bila kupokea doa la shughuli zake. Mfano huu unaeleza jinsi uwepo katika mwili wote unavyopatana na uhuru wa nafsi kutokana na mabadiliko na matokeo yaliyo ya kuwepo mwilini.",
+      "after": "Anga hupenya vitu bila kuchafuliwa navyo; hali yake isiyoshikika inaliwezesha kubaki bila kuathiriwa. Nafsi vivyo hivyo hupenya mwili bila kupokea doa la shughuli zake. Mfano huu unaeleza jinsi uwepo katika mwili wote unavyopatana na uhuru wa nafsi kutokana na mabadiliko na matokeo yaliyo ya kuwepo mwilini.",
+      "reason": "13.33 Explanation retains the same subtle intangible character and absence of stain.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XIII.** Ulinganisho ulio katika milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XIII.** Ulinganisho ulio katika milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).",
+      "reason": "Source2: English original writing based on displayed Sanskrit rather than reproducing Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared all35 COMPLETE Meaning/Explanation pairs in untruncated paired ranges1–12,13–24,25–35, complete metadata/title/excerpt/tags/BOTH full introductory paragraphs plus method paragraph, and all3 full Sources. SHA-bound exact paragraph corrections held unapplied; manuscript source unchanged and not counted fully verified. All numeric identifiers preserved including local13.1/35verses and source-project13.1 numbering distinction.",
+    "13.1–7 retain THREEdistinctPAIRS natureSPIRIT FIELDKNOWER KNOWLEDGEKNOWN/noassumedidentity;EXPERIENCERnotexperiencedexpert,13.2 BODYFIELD consciousSELFKNOWER bodilySENSATIONSACTIONCHANGEknown notknower,13.3 KNOWMEalsoEACHFIELD/KNOWLEDGEbothterms;ShankaraONESEL FAPPEARINGDIFFERENTbodilyLIMITS vsRamanujaINDIVIDUALSEL VESdistinctLORDwhoKNOWSGOVERNSnotonlyguidesall,13.4 BRIEFwhatFIELDIS LIKE CHANGESWHATFROMWHAT WHO KNOWERandPOWERSallquestions andphysicalSENSEMENTALfaculties,13.5 MANYWAYSSEPARATELYVARIOUSSACREDHYMNSnotordinaryhymns/FIRMLYREASONEDBRAHMANFORMULATIONS andbrahmasutrapada/BRAHMASUTRASidentificationFURTHERINTERPRETIVEQUESTION notassertedidentity,13.6 allGREATELEMENTS EG OIsensenotselfishness UNDERSTANDING UNMANIFEST TENsensesONE MIND FIVEobjects/tenFIVEPERCEPTIONFIVEACTION/mentalpartofFIELDnotKNOWER allcounts/categories,13.7 DESIREAVERSIONnotonlyHATE PLEASUREPAIN BODYAGGREGATE AWARENESS SUSTAININGRESOLVE modificationsnotSELF retained.",
+    "13.8–12 retain FULLQUALITIESlists HUMILITYNO PRETENCE/NONINJURYPATIENCESTRAIGHTFORWARDNESS TEACHERATTENDANCESERVICE PURITYSTEADINESSSELFRESTRAINT/sinceritynotfacttruth-only,13.9 SENSEOBJECTDISPASSION EG OISMIsenseexplicitIclaim notselfishness-only/REPEATEDBIRTHDEATHOLDAGEILLNESS SUFFERINGANDLIMITATION literal,13.10 NONATTACHMENT POSSESSIVECLINGtoCHILDRENSPOUSEHOME notclingingBYthem/CONSTANTEVENMINDDESIREDUNDESIRED allconditions,13.11 UNSWERVINGME UND IVIDEDYOGA withNOOTHEROBJECTalreadyexplicit/SECLUDEDPLACES littleDELIGHTCROWDEDSOCIALGATHERINGS (MlittlevsEnodelightdifferencealreadypreserved),13.12 CONSTANTSELFKNOWLEDGE INSIGHT PURPOSEKNOWLEDGEREALITY notmeretruth/FULLLIST13.8 onwardcalledKNOWLEDGE OTHERWISEIGNORANCE,preparationandsustainedSELFREALISATIONANDLIBERATION allretained.",
+    "13.13–19 retain KNOWABLE→IMMORTALITY BEGINNINGLESSSUPREMEBRAHMAN NEITHERBEINGNORN ONBEING/notobjectdefinition/ANADIMATPARAMTWOgrammaticalreadings supremestatusorRELATIONTOKRISHNA notharmonised.13.14–18 genericBROADREALITY agreementratherthanforcing animatePERSON whilekeepingexplicitLORDpassageselsewherepersonal/ALLHAND FEETEYEHEADMOUTH EAREVERYWHERE andENCOMPASSnotcircling/singleBODYdoesNOTconfine,13.15 EVERYsenseFUNCTIONyetNOSENSESATALL notmerelylacksALLcollectively/UNATTACHEDSUPPORTALL/FREEGUNASYETEXPERIENCESGUNAS bothpairedclaims/withoutnatureLIMITATIONS,13.16 OUTSIDEINSIDEALLmovingUNMOVING notonlywalking/SUBTLETYdifficultyordinaryperception notphysicalTHINNESS/FARbecausehardKNOW NEARbecauseWITHINBEINGS/nofixedPLACE,13.17 UNDIVIDEDASIFDIVIDED notactualpartition/SUSTAINABSORBatDISSOLUTIONandSOURCEEMERGENCErenewedCREATION/divisionbelongsBEINGSnotREALITY,13.18 LIGHTEVENLIGHTSBEYONDDARKNESS KNOWLEDGEKNOWNandGOALreachedKNOWLEDGE ESTABLISHED EVERYHEART allaspectsandmeansgoaljoined,13.19 FIELDKNOWLEDGEKNOWNBRIEF UNDERSTANDDEVOTEE FITMY STATE (eligibilitynotguaranteedinstantattainment)/devotionANDknowledge.",
+    "13.20–27 retain BOTHNATURESPIRITBEGINNINGLESS/NATURESOURCEchangesGUNAS/SPIRITCONSCIOUSEXPERIENCERnotmerelyexpert/CONJUNCTIONembodiment,13.21 naturePRODUCESEFFECTSINSTRUMENTSbodyFACULTIESnotstrengthonly/SPIRITEXPERIENCESPLEASUREPAIN rolesdistinct,13.22 SPIRITINNATUREexperiencesnatureQUALITIES ATTACHMENTcauseBIRTHFAVOURABLEUNFAVOURABLEWOMBS literalEGOODANDEVIL unsanitised/notmerebellies/SUCCESSIVEEMBODIMENTSattachmentdistinctconditions,13.23 ALLSIX titlesWITNESSPERMITTERSUSTAINEREXPERIENCERGREATLORDSUPREMESELF;ShankaraSUPREMESELF vsRamanujaINDIVIDUALSELFsuperiortoGOVERNBODY SENSEMIND notonlyguide/BOTHDIFFERENTIDENTIFICATIONSexact,13.24 KNOWSPIRITNATUREGUNAS→NOREBIRTHHOWEVERLIVING unqualifiedpromise notaddedmoralitycaveat,13.25 THREEwaysMEDITATIONBYSELF SELFwithin/KNO WLEDGEDISCRIMINATION/ACTIONYOGA allnotonephilosophymonopoly,13.26 OTHERSunableTHESEwaysHEARfromOTHERSWORSHIP→THEYTOOBEYONDDEATH/hearingdevotionnotdismissedaslesser,13.27 ANYMOVINGUNMOVINGarisesCONJUNCTIONFIELDKNOWER/UNIVERSALincludesSTATIONARY andconsciousprinciple notonlywalkers.",
+    "13.28–35 retain explicitSUPREMELORD PERSONaldistinctbroadBRAHMANpassages/ALLBEINGSEQUALABIDING UNDYINGWITHINDYING→TRUESEEINGnotlocativeintruth,13.29 EQUALEVERYWHERELORD→notINJURESEL FTHROUGHSELF→HIGHESTGOAL/ignorantIDENTIFICATIONWITHPERISHINGBODIES asselfharm explanation preserved,13.30 ALLACTIONNATUREALONE SELFNONAGENT trueSEEING/bodySENSEMENTALfunctionsNATUREnotconsciousSELF,13.31 SEPARATEBEINGSRESTINONEandEXPANDFROMTHATALONE→ATTAINBRAHMAN broadnotpersonalagreement/UNDIVIDEDREALITYCOMMON GROUND,13.32 BEGINNINGLESSWITHOUTGUNASIMPERISHABLESUPREMESELF PRESENTBODY NEITHERACTSNORSTAINED/noactioncontamination notmereinactivebody,13.33 ALLPERVADINGS PACESUBTLEINTANGIBLE notphysicalthinness/UNSTAINED soSELFALLBODYunstainedbyACTIVITY distinctfrombodilyCONSEQUENCES,13.34 ONESUNWHOLEWORLD ONEKNOWERWHOLEFIELD/SELFCONSCIOUSPRESENCEilluminatesBODY SENSEMENTALfaculties/sunWORLDdistinction,13.35 KNOWLEDGEEYEdiscriminatesFIELDKNOWER andRELEASEFROMBEINGNATURE→SUPREME broadkilichokikuu notforcedPERSON/notonlyfirstdifferencewithoutliberation. No omittedcategory,number,qualifier,doctrinalalternativeor rebirthclaim.",
+    "All3 fullSources preserve displayedDevanagari/generatedIAST/pinnedrevision/localtranscriptioncorrections/noMODERNupstreamtranslationscommentary/Unlicense,1882TelangSBEVIIIChapterXIIIpublicdomaincomparison/originalENGLISHwritingnotreproduction,andShankaraRamanujaoriginalSanskritdifferentINDIVIDUALKNOWING/LORDrelation/LOCALopeningArjuna13.1→35verses vsREFERENC EPROJECTKrishna13.1 oneLOWER thanreader. AllsourceURLs/digits/citations/sourceHash/textSourceHash/IDs/metadataidentifiersunchanged. WordingdirectlyauthoredandreviewedfromEnglish; notranslationAPIorbrowsertranslationservice. Correctionsheldunapplied anduncounted."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

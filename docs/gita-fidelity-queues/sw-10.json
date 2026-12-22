@@ -1,0 +1,255 @@
+{
+  "language": "sw",
+  "chapter": 10,
+  "versePairs": 42,
+  "comparedVersePairs": 42,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5",
+    "10.6",
+    "10.7",
+    "10.8",
+    "10.9",
+    "10.10",
+    "10.11",
+    "10.12",
+    "10.13",
+    "10.14",
+    "10.15",
+    "10.16",
+    "10.17",
+    "10.18",
+    "10.19",
+    "10.20",
+    "10.21",
+    "10.22",
+    "10.23",
+    "10.24",
+    "10.25",
+    "10.26",
+    "10.27",
+    "10.28",
+    "10.29",
+    "10.30",
+    "10.31",
+    "10.32",
+    "10.33",
+    "10.34",
+    "10.35",
+    "10.36",
+    "10.37",
+    "10.38",
+    "10.39",
+    "10.40",
+    "10.41",
+    "10.42"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationSha256BeforeCorrections": "494e5142092c6db5f69928eea95af85a0fd20a069fd7438c1faf0e0109c84724",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 10: kutambua fahari ya kiungu duniani'\nexcerpt: >-\n  Maana asilia na maelezo ya kimuktadha kwa aya zote 42 kuhusu udhihirisho\n  wa kiungu na mazoezi ya utambuzi.\nscriptureChapterFor: bhagavad-gita\nchapter: 10\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: e68cb7292f7ceb3d8242addb5dd05582aa736653eeb274e6b99ba3df7982c8e1\nsourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 10: kutambua utukufu wa kiungu duniani'\nexcerpt: >-\n  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 42 kuhusu udhihirisho\n  wa kiungu na mazoezi ya utambuzi.\nscriptureChapterFor: bhagavad-gita\nchapter: 10\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: e68cb7292f7ceb3d8242addb5dd05582aa736653eeb274e6b99ba3df7982c8e1\nsourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a\n---",
+      "reason": "Title: divine splendour rather than pride alone. Attribute the original English meanings and contextual explanations and their Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila **Maana** inawasilisha maandishi ya Kisanskriti kwa Kiswahili. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya husika. Tafsiri za kimapokeo zilizotajwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "after": "Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya husika. Tafsiri za kimapokeo zilizotajwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "reason": "Preserve English provenance for both blocks rather than claiming independent fresh Swahili authorship from Sanskrit.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.2 Maelezo",
+      "before": "Hata viumbe wanaohusishwa na maarifa ya kipekee wamo ndani ya utegemezi anaoueleza Krishna. Kutoweza kwao kujua asili yake kunatokana na utangulizi wake kama chanzo chao. Dai hili linavuka mipaka ya kibinadamu, likipa nguvu ya kiteolojia orodha inayokuja ya miungu na wahenga. Udhihirisho wa Krishna unaweza kutambuliwa miongoni mwao ilhali uhalisia wake unabaki kuwa kabla ya kuwepo na uwezo wa mshiriki yeyote mahususi.",
+      "after": "Hata viumbe wanaohusishwa na maarifa ya kipekee wamo ndani ya utegemezi anaoueleza Krishna. Kutoweza kwao kujua asili yake kunatokana na kutangulia kwake kama chanzo chao. Dai hili linavuka mipaka ya kibinadamu, likipa nguvu ya kiteolojia orodha inayokuja ya miungu na wahenga. Udhihirisho wa Krishna unaweza kutambuliwa miongoni mwao ilhali uhalisia wake unabaki kuwa kabla ya kuwepo na uwezo wa mshiriki yeyote mahususi.",
+      "reason": "10.2 priority as their source concerns being prior, rather than an introduction.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.3 Maana",
+      "before": "Yeyote miongoni mwa wanadamu wanaokufa anayenijua mimi kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa walimwengu, yuko huru na udanganyifu na ameachiliwa kutoka kwa makosa yote.",
+      "after": "Yeyote miongoni mwa wanadamu wanaokufa anayenijua mimi kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa malimwengu, yuko huru na upotovu wa ufahamu na ameachiliwa kutoka kwa makosa yote.",
+      "reason": "10.3/16 worlds are cosmic worlds, not their inhabitants. 10.3 delusion concerns mistaken understanding; protect actual deception in10.36.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.3 Maelezo",
+      "before": "Mtu anayemjua Krishna kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa walimwengu anawekwa huru na udanganyifu na makosa yote. Maelezo hayo matatu yanamtofautisha na miungu na wahenga ambao anadai kuwa asili yao. Kwa hiyo, kumjua katika kweli kuna matokeo yaliyotajwa kwa wanadamu wanaokufa: kuachiliwa kutoka kwa dhambi zinazowafunga.",
+      "after": "Mtu anayemjua Krishna kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa malimwengu anawekwa huru na upotovu wa ufahamu na makosa yote. Maelezo hayo matatu yanamtofautisha na miungu na wahenga ambao anadai kuwa asili yao. Kwa hiyo, kumjua kwa hakika kuna matokeo yaliyotajwa kwa wanadamu wanaokufa: kuachiliwa kutoka kwa dhambi zinazowafunga.",
+      "reason": "10.3/16 worlds are cosmic worlds, not their inhabitants. 10.3 delusion concerns mistaken understanding; protect actual deception in10.36. 10.3 knowing in truth rather than a locative within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.4 Maana",
+      "before": "Ufahamu, maarifa, uhuru kutokana na udanganyifu, subira, ukweli, udhibiti wa hisi, utulivu wa akili, raha, maumivu, kutokea, kupita, hofu na kutokuwa na hofu—",
+      "after": "Ufahamu, maarifa, uhuru kutokana na upotovu wa ufahamu, subira, ukweli, udhibiti wa hisi, utulivu wa akili, raha, maumivu, kutokea, kupita, hofu na kutokuwa na hofu—",
+      "reason": "10.4 delusion concerns mistaken understanding, while10.36 actual deception remains unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.4 Maelezo",
+      "before": "Orodha hii inaendelea katika aya inayofuata. Ufahamu, maarifa na uhuru kutokana na udanganyifu vinaonekana pamoja na kujizuia, subira na ukweli; raha, maumivu, kuzaliwa, kifo, hofu na kutokuwa na hofu vimejumuishwa pia. Vyote vinapokea sifa moja katika 10.5: hali hizi mbalimbali za viumbe hutoka kwa Krishna pekee. Anadai kuwa chanzo chao katika maumbo yao yanayopingana.",
+      "after": "Orodha hii inaendelea katika aya inayofuata. Ufahamu, maarifa na uhuru kutokana na upotovu wa ufahamu vinaonekana pamoja na kujizuia, subira na ukweli; raha, maumivu, kuzaliwa, kifo, hofu na kutokuwa na hofu vimejumuishwa pia. Vyote vinapokea sifa moja katika 10.5: hali hizi mbalimbali za viumbe hutoka kwa Krishna pekee. Anadai kuwa chanzo chao katika maumbo yao yanayopingana.",
+      "reason": "10.4 delusion concerns mistaken understanding, while10.36 actual deception remains unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.9 Maana",
+      "before": "Akili zao zikielekezwa kwangu na maisha yao yakijitolea kwangu, wakielimishana na kuzungumza nami daima kunihusu mimi, wanapata kuridhika na furaha.",
+      "after": "Akili zao zikielekezwa kwangu na maisha yao yakijitolea kwangu, wakielimishana na kuzungumza daima kunihusu mimi, wanapata kuridhika na furaha.",
+      "reason": "10.9 they continually speak ABOUT Krishna; do not add that they are speaking WITH him.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.12 Maana",
+      "before": "Arjuna alisema: Wewe ndiwe Brahman mkuu, makao makuu, mtakasaji mkuu, Mtu wa kiungu wa milele, mungu wa awali, asiyezaliwa na anayeenea kote—",
+      "after": "Arjuna alisema: Wewe ndiwe Brahman mkuu, makao yaliyo juu kabisa, mtakasaji mkuu, Mtu wa kiungu wa milele, mungu wa awali, asiyezaliwa na anayeenea kote—",
+      "reason": "10.12 supreme abode rather than a headquarters.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.15 Maelezo",
+      "before": "Anuani zinazorudiwa zinamweleza Krishna kupitia mahusiano yaliyokwisha kujengwa katika sura hii. Uchanzo, ubwana na ukuu juu ya viumbe vya kiungu vinaungana na dai la kujijua mwenyewe. Maneno ya Arjuna yanakiri kikomo cha uchunguzi wa kawaida huku yakimwomba mzungumzaji ajifunue mwenyewe. Hoja hii ni muhimu kwa simulizi: mafundisho zaidi na maono ya Sura ya 11 yatatokea kupitia tendo la ufunuo wa kiungu wa nafsi yake.",
+      "after": "Majina ya kumwita yanayorudiwa zinamweleza Krishna kupitia mahusiano yaliyokwisha kujengwa katika sura hii. Uchanzo, ubwana na ukuu juu ya viumbe vya kiungu vinaungana na dai la kujijua mwenyewe. Maneno ya Arjuna yanakiri kikomo cha uchunguzi wa kawaida huku yakimwomba mzungumzaji ajifunue mwenyewe. Hoja hii ni muhimu kwa simulizi: mafundisho zaidi na maono ya Sura ya 11 yatatokea kupitia tendo la ufunuo wa kiungu wa nafsi yake.",
+      "reason": "10.15 repeated forms of address are divine vocatives, not postal addresses.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.16 Maana",
+      "before": "Unapaswa kueleza kikamilifu udhihirisho wako wa kiungu, ambao kwao unaenea na kubaki katika walimwengu hawa wote.",
+      "after": "Unapaswa kueleza kikamilifu udhihirisho wako wa kiungu, ambao kwao unaenea na kubaki katika malimwengu hawa wote.",
+      "reason": "10.3/16 worlds are cosmic worlds, not their inhabitants.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.16 Maelezo",
+      "before": "Arjuna anaomba maumbo mengi ambayo kupitia kwayo uwepo huo mkuu unaweza kutafakariwa. Ombi linahusu jinsi Krishna anavyoenea katika walimwengu, likitoa mwelekeo halisi kwa madai ya awali ya kidhahania kuhusu kuwa chanzo. “Kikamilifu” linaonyesha ukubwa wa hamu ya Arjuna kusikia, ilhali Krishna atafafanua hivi karibuni kwamba orodha yoyote inayosemwa lazima iwe ya kuchagua. Mvutano kati ya uhalisia usioisha na maelezo yenye kikomo unaunda orodha ya sura hii.",
+      "after": "Arjuna anaomba maumbo mengi ambayo kupitia kwayo uwepo huo unaoenea kotekote unaweza kutafakariwa. Ombi linahusu jinsi Krishna anavyoenea katika malimwengu, likitoa mwelekeo halisi kwa madai ya awali ya kidhahania kuhusu kuwa chanzo. “Kikamilifu” linaonyesha ukubwa wa hamu ya Arjuna kusikia, ilhali Krishna atafafanua hivi karibuni kwamba orodha yoyote inayosemwa lazima iwe ya kuchagua. Mvutano kati ya uhalisia usioisha na maelezo yenye kikomo unaunda orodha ya sura hii.",
+      "reason": "10.3/16 worlds are cosmic worlds, not their inhabitants. 10.16 comprehensive presence concerns extent through the worlds rather than supremacy alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.21 Maana",
+      "before": "Miongoni mwa Waaditya mimi ni Vishnu; miongoni mwa mianga, jua liangazalo. Miongoni mwa Wamarut mimi ni Marichi, na miongoni mwa makundi ya nyota au nyota, mwezi.",
+      "after": "Miongoni mwa Waaditya mimi ni Vishnu; miongoni mwa mianga, jua liangazalo. Miongoni mwa Wamarut mimi ni Marichi, na miongoni mwa vituo vya mwezi au nyota, mwezi.",
+      "reason": "10.21 lunar mansions rather than generic constellations; the Explanation already gives the proper lunar sense.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.26 Maelezo",
+      "before": "Mti na watu watatu mashuhuri wanaleta pamoja mandhari takatifu, uwezo wa kuona mbali, sanaa ya mbinguni na maarifa kamilifu. Ashvattha, unaojulikana kama mti wa pipal, utakuwa taswira kuu ya Sura ya 15 katika muktadha tofauti. Hapa ni udhihirisho mmoja uliochaguliwa miongoni mwa miti. Mifano iliyotajwa ya aya hii inahifadhi utambulisho wake mahususi huku ikihudumia lengo la pamoja la kuelekeza umakini kwa Krishna kupitia kile kinachoheshimiwa au kufanikiwa kwa njia ya kipekee.",
+      "after": "Mti na watu watatu mashuhuri wanaleta pamoja mandhari takatifu, uwezo wa kuona mambo ya kiroho, sanaa ya mbinguni na maarifa kamilifu. Ashvattha, unaojulikana kama mti wa pipal, utakuwa taswira kuu ya Sura ya 15 katika muktadha tofauti. Hapa ni udhihirisho mmoja uliochaguliwa miongoni mwa miti. Mifano iliyotajwa ya aya hii inahifadhi utambulisho wake mahususi huku ikihudumia lengo la pamoja la kuelekeza umakini kwa Krishna kupitia kile kinachoheshimiwa au kufanikiwa kwa njia ya kipekee.",
+      "reason": "10.26 seership is spiritual vision rather than only literal distance or future foresight.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.32 Maana",
+      "before": "Wa viumbe vyote mimi ni mwanzo, mwisho na katikati, Arjuna. Miongoni mwa nyanja za maarifa mimi ni maarifa ya nafsi; miongoni mwa wale wanaojadiliana, mimi ni mjadala wenye mantiki.",
+      "after": "Kwa kila uumbaji mimi ni mwanzo, mwisho na katikati, Arjuna. Miongoni mwa nyanja za maarifa mimi ni maarifa ya nafsi; miongoni mwa wale wanaojadiliana, mimi ni mjadala wenye mantiki.",
+      "reason": "10.32 creations include the entire created order rather than only living creatures.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.33 Maelezo",
+      "before": "Lugha inakuwa uwanja wa tafakari kupitia sauti yake ya msingi na maumbo yake ya muunganiko. Neno ambatano la usawa, dvandva, huunganisha maneno huku likihifadhi hadhi yao ya pamoja au ya kikundi. Kisha aya inahama kutoka muundo wa kilugha kwenda kwa wakati usioisha na tegemeo linaloelekea kila upande. Upeo huu ni wa makusudi: utamkaji wa usemi na hali zinazozunguka za kuwepo vyote vinaweza kuelekeza fikira kuelekea uwepo unaotegemeza anaoueleza Krishna.",
+      "after": "Lugha inakuwa uwanja wa tafakari kupitia sauti yake ya msingi na maumbo yake ya muunganiko. Neno ambatano la usawa, dvandva, huunganisha maneno huku likihifadhi hadhi yao ya jozi au ya kikundi. Kisha aya inahama kutoka muundo wa kilugha kwenda kwa wakati usioisha na tegemeo linaloelekea kila upande. Upeo huu ni wa makusudi: utamkaji wa usemi na hali zinazozunguka za kuwepo vyote vinaweza kuelekeza fikira kuelekea uwepo unaotegemeza anaoueleza Krishna.",
+      "reason": "10.33 dvandva preserves paired or grouped standing, not merely being together.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.34 Maelezo",
+      "before": "Krishna anajitambulisha na kifo kinachochukua kila kitu na na kutokea kwa viumbe ambao bado hawajazaliwa. Miongoni mwa nguvu za kike anataja sifa, ustawi, usemi, kumbukumbu, akili, uthabiti na msamaha. Sifa hizi zina majina ya kike na uwasilishaji wa kiungu. Tamko hilo linajumuisha mwisho na mwanzo wa uhai pamoja na nguvu mashuhuri zilizotajwa katika nusu ya pili ya aya.",
+      "after": "Krishna anajitambulisha na kifo kinachochukua kila kitu na na kutokea kwa viumbe ambao bado hawajazaliwa. Miongoni mwa nguvu za kike anataja sifa, ustawi, usemi, kumbukumbu, akili, uthabiti na msamaha. Sifa hizi zina majina ya kike na uwakilishi kama nafsi za kiungu. Tamko hilo linajumuisha mwisho na mwanzo wa uhai pamoja na nguvu mashuhuri zilizotajwa katika nusu ya pili ya aya.",
+      "reason": "10.34 divine personifications rather than merely a divine presentation; retain all seven feminine powers.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.38 Maana",
+      "before": "Miongoni mwa wale wanaotia nidhamu mimi ni fimbo ya mamlaka; miongoni mwa wanaotafuta ushindi, sera thabiti. Miongoni mwa siri mimi ni ukimya, na miongoni mwa wajuzi, maarifa.",
+      "after": "Miongoni mwa wale wanaotia nidhamu mimi ni fimbo ya mamlaka; miongoni mwa wanaotafuta ushindi, sera yenye busara. Miongoni mwa siri mimi ni ukimya, na miongoni mwa wajuzi, maarifa.",
+      "reason": "10.38 sound policy concerns well-judged policy rather than firmness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.39 Maana",
+      "before": "Chochote kilicho mbegu ya viumbe vyote, mimi ndiye hicho, Arjuna. Hakuna kiumbe kinachotembea au kisichotembea kinachoweza kuwepo bila mimi.",
+      "after": "Chochote kilicho mbegu ya viumbe vyote, mimi ndiye hicho, Arjuna. Hakuna kiumbe kinachosogea au kisichosogea kinachoweza kuwepo bila mimi.",
+      "reason": "10.39 moving/unmoving is broader than walking/nonwalking, and includes the full created world.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.39 Maelezo",
+      "before": "Krishna anajiita mbegu ya viumbe vyote na kusema kwamba hakuna kiumbe kinachotembea au kisichotembea kinachoweza kuwepo bila yeye. Tamko hili linaenea katika ulimwengu wote baada ya udhihirisho mahususi uliotajwa hivi punde. Mbegu inamtaja kama chanzo chao, huku “bila mimi” ikieleza utegemezi wao endelevu. Kila kiumbe kimejumuishwa katika uhusiano huu, zaidi ya mifano bora iliyotajwa mmoja mmoja.",
+      "after": "Krishna anajiita mbegu ya viumbe vyote na kusema kwamba hakuna kiumbe kinachosogea au kisichosogea kinachoweza kuwepo bila yeye. Tamko hili linaenea katika ulimwengu wote baada ya udhihirisho mahususi uliotajwa hivi punde. Mbegu inamtaja kama chanzo chao, huku “bila mimi” ikieleza utegemezi wao endelevu. Kila kiumbe kimejumuishwa katika uhusiano huu, zaidi ya mifano bora iliyotajwa mmoja mmoja.",
+      "reason": "10.39 moving/unmoving is broader than walking/nonwalking, and includes the full created world.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.40 Maelezo",
+      "before": "Krishna anasema kwamba udhihirisho wake wa kiungu hauna mwisho. Maelezo yaliyotolewa hivi punde ni ishara tu ya upana wake, yakirudia kizuizi cha 10.19. Arjuna aliomba maelezo kamili; Krishna ametaja udhihirisho mkuu na sasa anaeleza kutokwisha kwake. Aya inayofuata inatoa kanuni inayojumuisha viumbe vingine vinavyotambulika kwa fahari, ustawi au nguvu.",
+      "after": "Krishna anasema kwamba udhihirisho wake wa kiungu hauna mwisho. Maelezo yaliyotolewa hivi punde ni ishara tu ya upana wake, yakirudia kizuizi cha 10.19. Arjuna aliomba maelezo kamili; Krishna ametaja udhihirisho mkuu na sasa anaeleza kutokwisha kwake. Aya inayofuata inatoa kanuni inayojumuisha viumbe vingine vinavyotambulika kwa utukufu, ustawi au nguvu.",
+      "reason": "10.40 distinguished splendour rather than pride alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.41 Maana",
+      "before": "Kiumbe chochote chenye fahari, uzuri au nguvu ya kipekee, elewa kwamba kitu hicho chenyewe hutoka katika sehemu ya mng’ao wangu.",
+      "after": "Kiumbe chochote chenye utukufu wa kipekee, uzuri au nguvu, elewa kwamba kitu hicho chenyewe hutoka katika sehemu ya mng’ao wangu.",
+      "reason": "10.41 distinctive splendour belongs to the same universal recognition rule, not pride.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.41 Maelezo",
+      "before": "Uteuzi wa mifano unakuwa kanuni pana zaidi ya tafakari. Fahari, ustawi na nguvu imara vinaweza kuelekeza umakini kuelekea mng’ao ambao vinatokana nao. Aṃśa, “sehemu,” inaupa uhusiano huo lugha ya ushiriki bila kugeuza mfano wowote mmoja kuwa kipimo kinachomaliza uhalisia wa Krishna. Dai hilo pia linaweka tofauti halisi za uwezo duniani zikionekana: umaarufu wao unaweza kuhudumia utambuzi huku utegemezi wao ukibaki kuwa wa msingi.",
+      "after": "Uteuzi wa mifano unakuwa kanuni pana zaidi ya tafakari. Utukufu, ustawi na nguvu imara vinaweza kuelekeza umakini kuelekea mng’ao ambao vinatokana nao. Aṃśa, “sehemu,” inaupa uhusiano huo lugha ya ushiriki bila kugeuza mfano wowote mmoja kuwa kipimo kinachomaliza uhalisia wa Krishna. Dai hilo pia linaweka tofauti halisi za uwezo duniani zikionekana: kujipambanua kwao kunaweza kuhudumia utambuzi huku utegemezi wao ukibaki kuwa wa msingi.",
+      "reason": "10.41 Explanation preserves splendour alongside prosperity and vigorous power. 10.41 prominence of distinguishing capacities rather than celebrity or fame alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya X.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya X.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).",
+      "reason": "Source2: original English writing from the displayed Sanskrit, not a reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "3. **Ufafanuzi wa kimapokeo wa Kisanskriti kuhusu Bhagavad Gita 10.6.** Shankara na Vishvanatha wanaonyesha mipangilio tofauti ya “wale wanne wa kale” na akina Manu. Usomaji wao wa kimapokeo umeelezwa katika maelezo; nathari ya Kiswahili ni tafsiri ya maandishi asilia. [Ufafanuzi asilia wa Kisanskriti](https://www.bhagavadgita.eu/en/?p=4284).\n",
+      "after": "3. **Ufafanuzi wa kimapokeo wa Kisanskriti kuhusu Bhagavad Gita 10.6.** Shankara na Vishvanatha wanaonyesha mipangilio tofauti ya “wale wanne wa kale” na akina Manu. Usomaji wao wa kimapokeo umeelezwa katika maelezo; nathari ya Kiswahili ni tafsiri ya maandishi asilia ya Kiingereza. [Ufafanuzi asilia wa Kisanskriti](https://www.bhagavadgita.eu/en/?p=4284).\n",
+      "reason": "Source3: explicitly retain the English original prose attribution already partly acknowledged.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata/title/excerpt/tags/introduction, EVERY full Meaning and Explanation for all42 verses in untruncated paired ranges1–14,15–28,29–42, and all3 complete Sources. Exact paragraph corrections held unapplied in the ignored task workspace while Malay current-source verification proceeds; no manuscript or application edits and not counted as reviewed.",
+    "10.1–10 retain HEARONCEMOREHIGHESTWORD/mightyARM/DELIGHTlistener andWELFAREmotive,10.2 BOTHGODHOSTSANDGREATSAGES doNOTknowORIGIN becauseKrishnaSOURCEIN EVERYWAY/priorityBEFOREnotintroduction,10.3 UNBORNBEGINNINGLESSGREATLORDWORLDS(notinhabitants)/DELU SIONnotintentionalfraud/ALLWRONGDOING release.10.4–5 ALLtwoverselistconditions:UNDERSTANDINGKNOWLEDGENODELUSIONPATIENCETRUTHFULNESS SENSECONTROLMENTALCALM PLEASUREPAINBECOMINGPASSINGFEARFEARLESSNESS NONHARM EQUALITYCONTENTMENTAUSTERITYGIVINGHONOURDISHONOUR fromMEALONE andopposingexperiences.10.6 SEVENgreatsages FOURANCIENT MANUS mentalBIRTHendowedBEING/descendants andBOTHtraditionalGROUPINGS fourthancientattachedMANUSorSEPARATEprimordialsages notharmonised/Source3.10.7 TRUEKNOW manifestationandYOGA→UNWAVERINGYOGA/NODOUBT,10.8 AL LORIGINandallPROCEED/recognition→DEVOTEDdispositionBHAVAaffective alreadycorrect,10.9 MINDandLIVESnotlifebreathonly/ENLIGHTENEACHOTHER/TALKABOUTKRISHNA notaddedtalkWITH/contentmentDELIGHT,10.10 LOVINGcontinuousdedicationgiftBUDDHIYOG A→REACHME/practiceANDDIVINEINITIATIVE retained.",
+    "10.11–20 retain COMPASSIONDWELLWITHINTHEIROWNBEING→destroyIGNORANC EDARKNESSwithKNOWLEDGELAMP notmerelyexternalhelp,10.12 ArjunaSUPREMEBRAHMAN SUPREMEABODE(notheadquarters) HIGHESTPURIFIER ETERNALDIVINEPERSONPRIMORDIALDEITYUNBORNALLPERVADING complete/explicitPersonMtuvalidnotgenericforcedhumanbody,10.13 allSAGES NARADAASITADEVALAVYASAandYOUYOURSELFtestimony/provenance noaddedimmortality,10.14 EVERYTEACHINGacceptedTRUE/GODSANDDANAVASneitherknowMANIFESTATION/extentofINQUIRYnotliteraldepthonly.10.15 YOUALONEKNOWYOURSELFTHROUGHYOURSELF/HIGHESTPERSONSOURCEBEINGSLORDBEINGSGODOFGODSLORDWORLD/callingTITLESnotpostaladdresses,10.16 FULLmanifestationsPERVADEANDREMAINALLWORLDS/comprehensiveEXTENT/selectiveFINITElistvsINEXHAUSTIBLE,10.17 CONTINUALLYCONTEMPLATE/WHICHCONDITIONSandFORMS/M knowsquestionerE passiveREMEMBEREDalreadyfaithful nofalsepronounerror,10.18 NEVER SATEDsishibi ALREADYcorrectnotmereneverBORED/NECTARwordDELIGHT,10.19 CHIEFexamplesBESTKURUS andEXTENTNOEND notpromisefulllist,10.20 SELFHEARTSALLBEINGS BEGINNINGMIDDLEEND allthree/INWARDUNIVERSAL notonlyselectelite.",
+    "10.21–30 retain eachnamedIDENTITYandCATEGORY:ADITYAVISHNULIGHTSUNMARUTMARICHILUNARMANSIONorSTARS MOON (Mcorrectedfromgenericconstellation,Ealreadyvituovyamwezi),VEDASAMAGODSINDRASENSEMINDLIVINGCONSCIOUSNESS/RUDRASHANKARASHIVA/YAKSHARAKSHASAKUBERA/VASUFIREPEAKMOUNTAINMERU/HOUSEHOLDPRIESTBRIHASPATIARMYCOMMANDSKANDABODYWATEROCEAN/GREATSAGEBHRIGUUTTERANCEONE OM/JAPASACRIFICERECITATIONHIMALAY Aimmovable/treeASHVATTHA/divineSAGENARADAgandharvaCHITRARATHAperfectedKAPILA seershipnotonlyfutureseeing/ASHVATTHApipal15preview/HORSEUCCHAIHSHRAVASNECTARimmortalityGODASURAoceanCHURNING/lordELEPHANTAIRAVATA/PEOPLEKINGliteralhighestHUMANPOLITICALORDER notdemocratised/WEAPONTHUNDERBOLT WISHFULFILLINGCOW KANDARPA GENERATIONDESIRE qualified7.11/SERPENTVASUKI/NAGAANANTA WATERBEINGVARUNA ANCESTORARYAMANRESTRAINERYAMA/DAITYAPRAHLADA RECKONERTIMEANIMALLIONBIRDGARUDAVINATASON/D AITYAdevoteelineage allretained. No omittedexample orreligious-categorysubstitution.",
+    "10.31–42 retain PURIFIERWINDWEAPONBEARERRAMAWATERMAKARARIVERGANGAJAHNAVI/JahnuandtraditionalMAKARAIDvaries noforcedspecies,10.32 CREATIONSbroaderthanlivingbeings BEGINNINGENDMIDDLE/SELFKNOWLEDGEamongFIELDS/REASONEDDEBATE truthaim,10.33 LETTER A DVANDVACOORDINATECOMPOUNDpairedandGROUPEDnotmerejoining/INEXHAUSTIBLETIMEALLFACE SUSTAINER,10.34 DEATHTAKESALLandARISINGYETTOBEBORN/allSEVENFEMININEpowersFAMEPROSPERITYSPEECHMEMORYINTELLIGENCESTEADFASTNESSFORGIVENESS/grammaticalfeminineANDDIVINEPERSONIFICATIONS notgenericpresentation,10.35 SAMA BRIHATSAMAN METREGAYATRI MONTHMARGASHIRSHA SEASONFLOWERBEARINGSPRING allnames exact,10.36 GAMBLINGamongDECEIVERS explicitlyretainedactualudanganyifunotdelusionreplacement/BRILLIANCEBRILLIANTVICTORYRESOLVEGOODNESSSTRENGTHVIGOURsattvaallretained,10.37 VRISHNIVASUDEVAKRISHNAPANDAVADHANANJAYAARJUNASAGEVYASAIN SPIREDPOETUSHANAS bothspeakerlistenerintheirownclasses,10.38 RODOFAUTHORITYpunishmentdiscipline/SOUNDPOLICYwisdomnotonlyfirmness/SECRET SILENCE KNOWER KNOWLEDGE unsanitised,10.39 SEEDALLBEINGS NOMOVINGORUNMOVINGcanBEWITHOUTME notonlywalkers,10.40 divineMANIFESTATIONSNOEND sampleONLY/10.19qualification,10.41 DISTINCTIVESPLENDOURBEAUTYFORCE→PORTIONMYRADIANCE/AMSHAparticipationnotexhaustivemeasure/realCAPACITYDISTINCTIONSnotfamealone,10.42 SINGLEPORTIONSELFsupportsWHOLEWORLD/I REMAIN/whydetailedknowledge/setsCH11vision. No count,name,condition,politicalhierarchy,doctrinaldistinction ortextualqualifierlost.",
+    "All3 fullSources preserve pinnedrevisionc6fce39595445768876ddbb8d1268a9c935e1d2b/displayedDevanagari/generatedIAST/localcorrections/noMODERNupstreamtranslationscommentaries/Unlicense,Telang1882SBEVIIIChapterXpublicdomaincomparison/ENGLISHoriginalnonreproduction,andShankaraVishvanatha10.6 competingGROUPINGS originalSanskritcommentaries/newENGLISHprose. All sourceURLs/citationmarkers/digits/sourceHash/textSourceHash/chapterIDs/metadataidentifiers unchanged. Authoredandre vieweddirectlywithouttranslationAPIorbrowsertranslationservice; exactSHA-boundoperationsunapplied."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

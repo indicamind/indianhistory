@@ -1,0 +1,225 @@
+{
+  "language": "sw",
+  "chapter": 12,
+  "versePairs": 20,
+  "comparedVersePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "12.5",
+    "12.6",
+    "12.7",
+    "12.8",
+    "12.9",
+    "12.10",
+    "12.11",
+    "12.12",
+    "12.13",
+    "12.14",
+    "12.15",
+    "12.16",
+    "12.17",
+    "12.18",
+    "12.19",
+    "12.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationSha256BeforeCorrections": "e59ab69d3f0c01e707a331dabca6425436194920a21299610b4747e29e18b0c4",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 12: ibada, mazoezi na sifa za mja'\nexcerpt: >-\n  Ufafanuzi asilia wa maana na maelezo ya kimuktadha ya aya zote 20 kuhusu\n  ibada, uwezo tofauti wa kufanya mazoezi na mwenendo wa maisha ya ibada.\nscriptureChapterFor: bhagavad-gita\nchapter: 12\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: ca7621bcd1196190e08586bcfcd3b02cb299d4f902d1c07eb4d303d6849922f2\nsourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 12: ibada, mazoezi na sifa za mja'\nexcerpt: >-\n  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 20 kuhusu\n  ibada, uwezo tofauti wa kufanya mazoezi na mwenendo wa maisha ya ibada.\nscriptureChapterFor: bhagavad-gita\nchapter: 12\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: ca7621bcd1196190e08586bcfcd3b02cb299d4f902d1c07eb4d303d6849922f2\nsourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1\n---",
+      "reason": "Excerpt: identify original English prose and Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Arjuna anauliza kama waja wa Krishna au waabudu wa uhalisia usioweza kuharibika na usioonekana ndio waliokamilika zaidi katika yoga. Krishna anatoa uamuzi wake, anaeleza ugumu wa njia isiyoonekana, na anawasilisha mazoezi yanayofuatana ya umakini, mazoezi ya kurudiarudia, matendo yaliyotolewa kwake na kuacha matunda ya matendo. Kisha anaorodhesha sifa za waja anaowapenda.",
+      "after": "Arjuna anauliza kama waja wa Krishna au waabudu wa uhalisia usioweza kuharibika na usiodhihirika ndio waliokamilika zaidi katika yoga. Krishna anatoa uamuzi wake, anaeleza ugumu wa njia isiyodhihirika, na anawasilisha mazoezi yanayofuatana ya umakini, mazoezi ya kurudiarudia, matendo yaliyotolewa kwake na kuacha matunda ya matendo. Kisha anaorodhesha sifa za waja anaowapenda.",
+      "reason": "Introduction/12.1/3 unmanifest is not merely optically invisible. Introduction/12.5 unmanifest path rather than one optically unseen.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "after": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "reason": "Introduction: English Explanation provenance; Meaning already explicitly translates the English.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.1 Maana",
+      "before": "Arjuna alisema: Wale waja wanaobaki wameungana nawe daima na kukuabudu wewe, na wale wanaoabudu uhalisia usioweza kuharibika na usioonekana: ni wepi kati yao walio wajuzi waliokamilika zaidi wa yoga?",
+      "after": "Arjuna alisema: Wale waja wanaobaki wameungana nawe daima na kukuabudu wewe, na wale wanaoabudu uhalisia usioweza kuharibika na usiodhihirika: ni wepi kati yao walio wajuzi waliokamilika zaidi wa yoga?",
+      "reason": "Introduction/12.1/3 unmanifest is not merely optically invisible.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.1 Maelezo",
+      "before": "Arjuna anauliza ni waabudu wepi walio wajuzi bora wa yoga: wale wanaojitoa daima kwa Krishna au wale wanaoabudu uhalisia usioweza kuharibika na usioonekana. Swali hili linafuata maono ya Sura ya 11 na amri ya kujitoa kwa Krishna. Utambulisho wa kitu hicho kisichoonekana unaelezwa kwa namna tofauti na wafafanuzi wa kimapokeo, kama ilivyobainishwa katika 12.3.",
+      "after": "Arjuna anauliza ni waabudu wepi walio wajuzi bora wa yoga: wale wanaojitoa daima kwa Krishna au wale wanaoabudu uhalisia usioweza kuharibika na usiodhihirika. Swali hili linafuata maono ya Sura ya 11 na amri ya kujitoa kwa Krishna. Utambulisho wa kitu hicho kisichodhihirika unaelezwa kwa namna tofauti na wafafanuzi wa kimapokeo, kama ilivyobainishwa katika 12.3.",
+      "reason": "Introduction/12.1/3 unmanifest is not merely optically invisible. 12.1/5/Source3 retain the ontological unmanifest condition rather than invisibility alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.3 Maana",
+      "before": "Wale wanaoabudu uhalisia usioweza kuharibika, usioweza kuelezewa, usioonekana, unaoenea kila mahali, usioweza kufikirika, usiobadilika, usiotikisika na ulio thabiti—",
+      "after": "Wale wanaoabudu uhalisia usioweza kuharibika, usioweza kuelezewa, usiodhihirika, unaoenea kila mahali, usioweza kufikirika, usiobadilika, usiosogea na ulio thabiti—",
+      "reason": "Introduction/12.1/3 unmanifest is not merely optically invisible. 12.3 unmoving rather than merely unshaken.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.3 Maelezo",
+      "before": "Kitu kinachoabudiwa kinaelezwa kuwa hakiwezi kuharibika, hakiwezi kuelezewa, hakionekani, kinaenea kila mahali, hakiwezi kufikirika, hakibadiliki, hakitikisiki na ni thabiti. Shankara anakitambulisha hiki na Brahman asiyeonekana; Ramanuja anasoma kifungu hiki kama tafakuri ya nafsi iliyotengwa na maada. Sentensi inaendelea katika 12.4 ikieleza nidhamu na mafanikio ya wafuasi hao. [3]",
+      "after": "Kitu kinachoabudiwa kinaelezwa kuwa hakiwezi kuharibika, hakiwezi kuelezewa, hakijadhihirika, kinaenea kila mahali, hakiwezi kufikirika, hakibadiliki, hakisogei na ni thabiti. Shankara anakitambulisha hiki na Brahman isiyodhihirika; Ramanuja anasoma kifungu hiki kama tafakuri ya nafsi iliyo tofauti na maada. Sentensi inaendelea katika 12.4 ikieleza nidhamu ya wafuasi hao na kufikia kwao lengo. [3]",
+      "reason": "Introduction/12.5 unmanifest path rather than one optically unseen. 12.3 Explanation likewise concerns an unmanifest object. 12.3 Shankara unmanifest Brahman is broad reality, not forced into a personal being by agreement. 12.3 Explanation retains the same immobility distinct from being unchanging. 12.3 Ramanuja self distinct from matter rather than physically separated from it. 12.3 attainment of the stated goal rather than general success.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.5 Maana",
+      "before": "Ugumu ni mkubwa zaidi kwa wale ambao akili zao zimeshikamana na kisichoonekana. Lengo lisiloonekana hufikiwa kwa shida na watu wenye miili.",
+      "after": "Ugumu ni mkubwa zaidi kwa wale ambao akili zao zimeshikamana na kisichodhihirika. Lengo lisilodhihirika hufikiwa kwa shida na watu wenye miili.",
+      "reason": "12.1/5/Source3 retain the ontological unmanifest condition rather than invisibility alone. 12.5 unmanifest goal rather than only an invisible goal.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.5 Maelezo",
+      "before": "Krishna anasema kuwa njia isiyoonekana ina ugumu mkubwa zaidi kwa watu wenye miili. Shida hiyo inatajwa mara mbili: akili zao zimeshikamana na kisichoonekana, na kufikia lengo hilo ni vigumu kwa wale walio na miili. Aya hii inaeleza tofauti na waja waliosifiwa kuwa wameungana kikamilifu zaidi katika 12.2.",
+      "after": "Krishna anasema kuwa njia isiyodhihirika ina ugumu mkubwa zaidi kwa watu wenye miili. Shida hiyo inatajwa mara mbili: akili zao zimeshikamana na kisichodhihirika, na kufikia lengo hilo ni vigumu kwa wale walio na miili. Aya hii inaeleza tofauti na waja waliosifiwa kuwa wameungana kikamilifu zaidi katika 12.2.",
+      "reason": "12.1/5/Source3 retain the ontological unmanifest condition rather than invisibility alone. Introduction/12.5 unmanifest path rather than one optically unseen.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.7 Maana",
+      "before": "—kwa ajili yao, ambao umakini wao umewekwa kwangu, mimi huwa mwokozi wa haraka kutoka katika bahari ya uhai wa kifo, ewe Partha.",
+      "after": "—kwa ajili yao, ambao umakini wao umewekwa kwangu, hivi karibuni mimi huwa mwokozi wao kutoka katika bahari ya maisha yanayokabiliwa na kifo, ewe Partha.",
+      "reason": "12.7 Krishna soon becomes their deliverer from mortal existence; not merely a quick deliverer or life of death.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.8 Maana",
+      "before": "Weka akili yako kwangu peke yangu; imarisha uelewa wako kwangu. Baada ya hapo utakaa ndani yangu peke yangu: juu ya hili hakuna shaka.",
+      "after": "Weka akili yako kwangu peke yangu; imarisha uelewa wako kwangu. Baada ya hapo utakaa ndani yangu mimi pekee: juu ya hili hakuna shaka.",
+      "reason": "12.8 me alone qualifies the dwelling object rather than saying that Arjuna will dwell alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.8 Maelezo",
+      "before": "Krishna anamwamuru Arjuna kuweka akili na uelewa wake kwake peke yake. Anaahidi kuwa baada ya hapo Arjuna atakaa ndani yake, akiongeza kuwa hakuna shaka juu ya hili. Kuweka fikra na utambuzi kwa Krishna kunawasilishwa kama zoezi linaloleta mafanikio hayo.",
+      "after": "Krishna anamwamuru Arjuna kuweka akili na uelewa wake kwake peke yake. Anaahidi kuwa baada ya hapo Arjuna atakaa ndani yake, akiongeza kuwa hakuna shaka juu ya hili. Kuweka fikra na utambuzi kwa Krishna kunawasilishwa kama zoezi linaloleta kufikia huko.",
+      "reason": "12.8 retain the specific promised attainment of dwelling in Krishna.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.12 Maana",
+      "before": "Maarifa ni bora kuliko mazoezi ya kurudiarudia; tafakuri ni ya juu kuliko maarifa; kuacha matunda ya matendo ni kwa juu kuliko tafakuri. Amani hufuata mara moja kutokana na kuacha.",
+      "after": "Maarifa ni bora kuliko mazoezi ya kurudiarudia; tafakuri ni ya juu kuliko maarifa; kuacha matunda ya matendo ni kwa kiwango cha juu kuliko tafakuri. Amani hufuata mara moja kutokana na kuacha.",
+      "reason": "12.12 correct the grammatical ranking phrase without changing its stated order.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.12 Maelezo",
+      "before": "Krishna anapanga maarifa juu ya mazoezi ya kurudiarudia, tafakuri juu ya maarifa, na kuacha matunda ya matendo juu ya tafakuri; amani hufuata mara moja baada ya kuacha. Shankara anasoma hili kama sifa ya kuacha matunda kwa mtu asiyeweza kudumisha nidhamu zilizotangulia. Ramanuja anaeleza tendo lisilo na mshikamano kuwa maandalizi ya maarifa na tafakuri ambazo bado hazijazoelewa. Mpangilio uliotajwa na maelezo haya tofauti ya mfuatano wake vyote vimehifadhiwa. [3]",
+      "after": "Krishna anapanga maarifa juu ya mazoezi ya kurudiarudia, tafakuri juu ya maarifa, na kuacha matunda ya matendo juu ya tafakuri; amani hufuata mara moja baada ya kuacha. Shankara anasoma hili kama sifa ya kuacha matunda kwa mtu asiyeweza kudumisha nidhamu zilizotangulia. Ramanuja anaeleza tendo lisilo na mshikamano kuwa maandalizi ya maarifa na tafakuri ambazo mtu bado hajazimudu. Mpangilio uliotajwa na maelezo haya tofauti ya mfuatano wake vyote vimehifadhiwa. [3]",
+      "reason": "12.12 not yet mastered rather than merely not accustomed to.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.13 Maana",
+      "before": "Yule asiyemchukia kiumbe yeyote, aliye rafiki na mwenye huruma, asiye na umiliki wala ubinafsi, aliye sawa katika mateso na furaha, na mwenye kusamehe—",
+      "after": "Yule asiyemchukia kiumbe yeyote, aliye rafiki na mwenye huruma, asiye na tabia ya kudai vitu kuwa vyake wala hisia ya mimi, aliye sawa katika mateso na furaha, na mwenye kusamehe—",
+      "reason": "12.13 possessiveness and egoism concern mine-making and I-sense rather than property ownership and selfishness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.13 Maelezo",
+      "before": "Krishna anaanza kuorodhesha sifa za mja anayependwa naye. Mtu kama huyo hamchukii kiumbe yeyote, ni rafiki na mwenye huruma, hana umiliki wala ubinafsi, hubaki sawa katika raha na maumivu, na ni mwenye kusamehe. Maelezo yanaendelea katika 12.14, ambapo kujitoa kwa Krishna kunaongezwa kwenye sifa hizi.",
+      "after": "Krishna anaanza kuorodhesha sifa za mja anayependwa naye. Mtu kama huyo hamchukii kiumbe yeyote, ni rafiki na mwenye huruma, hana tabia ya kudai vitu kuwa vyake wala hisia ya mimi, hubaki sawa katika raha na maumivu, na ni mwenye kusamehe. Maelezo yanaendelea katika 12.14, ambapo kujitoa kwa Krishna kunaongezwa kwenye sifa hizi.",
+      "reason": "12.13 Explanation preserves the same two attitudes without demanding material propertylessness.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.15 Maana",
+      "before": "Yule ambaye kupitia kwake ulimwengu hautaabiki na yeye hataabiki na ulimwengu, aliye huru kutokana na furaha ya kupindukia, chuki, hofu na msukosuko, anapendwa nami.",
+      "after": "Yule ambaye kupitia kwake ulimwengu hautaabiki na yeye hataabiki na ulimwengu, aliye huru kutokana na shangwe, kinyongo, hofu na msukosuko, anapendwa nami.",
+      "reason": "12.15 elation is not restricted to excessive happiness and resentment is not only hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.15 Maelezo",
+      "before": "Mja hausumbui ulimwengu wala hasumbuliwi nao. Mtu kama huyo yuko huru kutokana na msisimko wa kupindukia, kutovumilia, hofu na msukosuko. Krishna anasema kuwa mtu huyu anapendwa naye. Aya hii inaeleza uhuru kutokana na usumbufu katika pande zote mbili: kile mtu anachosababisha kwa wengine na kile anachopata kutoka kwao.",
+      "after": "Mja hausumbui ulimwengu wala hasumbuliwi nao. Mtu kama huyo yuko huru kutokana na shangwe, kutovumilia, hofu na msukosuko. Krishna anasema kuwa mtu huyu anapendwa naye. Aya hii inaeleza uhuru kutokana na usumbufu katika pande zote mbili: kile mtu anachosababisha kwa wengine na kile anachopata kutoka kwao.",
+      "reason": "12.15 Explanation likewise retains elation without adding an excessive-only condition; its separate intolerance term stays intact.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.16 Maana",
+      "before": "Mja asiye na madai, msafi, mwenye uwezo, asiye na upendeleo na asiyefadhaika, na anayeacha shughuli zote za kuanzisha mambo, anapendwa nami.",
+      "after": "Mja asiye na madai, msafi, mwenye uwezo, asiye na upendeleo na asiyefadhaika, na anayeachilia shughuli zote, anapendwa nami.",
+      "reason": "12.16 all undertakings, not only the stage of initiating them.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.16 Maelezo",
+      "before": "Krishna anamwita mpendwa mja asiye na matarajio, msafi, mwenye uwezo, asiye na upendeleo, asiye na dhiki na aliyeacha shughuli zote za kuanzisha mambo. Kila sifa inatajwa kama sehemu ya maelezo yaleyale. Kuacha shughuli kunajumuishwa pamoja na usafi, uwezo na uhuru kutokana na madai binafsi.",
+      "after": "Krishna anamwita mpendwa mja asiye na matarajio, msafi, mwenye uwezo, asiye na upendeleo, asiye na dhiki na aliyeachilia shughuli zote. Kila sifa inatajwa kama sehemu ya maelezo yaleyale. Kuacha shughuli kunajumuishwa pamoja na usafi, uwezo na uhuru kutokana na madai binafsi.",
+      "reason": "12.16 Explanation retains renunciation of all undertakings.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.17 Maana",
+      "before": "Mja asiyeshangilia kupita kiasi wala kuchukia, asiyehuzunika wala kutamani, na anayeacha mema na mabaya, anapendwa nami.",
+      "after": "Mja asiyeshangilia wala kuchukia, asiyehuzunika wala kutamani, na anayeacha mema na mabaya, anapendwa nami.",
+      "reason": "12.17 neither exults has no excessive-only qualification.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.17 Maelezo",
+      "before": "Mja hafurahii kupita kiasi wala hachukii, hahuzuniki wala hatamani, na huacha mema na mabaya. Krishna anasema kuwa mtu mwenye sifa hizi na ibada anapendwa naye.",
+      "after": "Mja hafurahii wala hachukii, hahuzuniki wala hatamani, na huacha mema na mabaya. Krishna anasema kuwa mtu mwenye sifa hizi na ibada anapendwa naye.",
+      "reason": "12.17 Explanation neither rejoices likewise has no excessive-only qualification; protect exceedingly dear in12.20.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XII.** Ulinganisho ulio katika milki ya umma kwa mfuatano na msamiati wa sura. Maana na maelezo yaliyo juu ni maandishi asilia yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XII.** Ulinganisho ulio katika milki ya umma kwa mfuatano na msamiati wa sura. Maana na maelezo yaliyo juu yanatafsiri maandishi asilia ya Kiingereza yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).",
+      "reason": "Source2: retain original English authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "3. **Shankara na Ramanuja, ufafanuzi asilia wa Kisanskriti kuhusu Sura ya 12.** Utambulisho wao unaotofautiana kuhusu kisichoonekana katika 12.1–4 unatoa taarifa kwa maelezo ya tafsiri katika 12.3; ulinganisho wa kivitendo wa sura unasomwa katika mfuatano wake wa moja kwa moja. Tafsiri za kisasa kwenye tovuti ya utafiti hazinakiliwi. [Ufafanuzi asilia na maandishi ya sura](https://www.bhagavadgita.eu/en/?cat=13); [Ufafanuzi wa Kisanskriti kuhusu 12.12](https://www.bhagavadgita.eu/en/?p=4718).\n",
+      "after": "3. **Shankara na Ramanuja, ufafanuzi asilia wa Kisanskriti kuhusu Sura ya 12.** Utambulisho wao unaotofautiana kuhusu kisichodhihirika katika 12.1–4 unatoa taarifa kwa maelezo ya tafsiri katika 12.3; ulinganisho wa kivitendo wa sura unasomwa katika mfuatano wake wa moja kwa moja. Tafsiri za kisasa kwenye tovuti ya utafiti hazinakiliwi. [Ufafanuzi asilia na maandishi ya sura](https://www.bhagavadgita.eu/en/?cat=13); [Ufafanuzi wa Kisanskriti kuhusu 12.12](https://www.bhagavadgita.eu/en/?p=4718).\n",
+      "reason": "12.1/5/Source3 retain the ontological unmanifest condition rather than invisibility alone.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared full metadata/title/excerpt/tags/introduction, EVERY full Meaning/Explanation pair1–20 in untruncated ranges1–10 and11–20, and all3 complete Sources. Exact nonoverlapping paragraph corrections held unapplied. No Swahili source edited or counted fully verified while Malay source27b2b13925 verification runs.",
+    "12.1–5 retain ArjunaQUESTIONWHICHBESTACCOMPLISHEDYOGAKNOWERS CONSTANTDEVOTIONKRISHNAversusIMPERISHABLEUNMANIFEST broadREALITY ratherthanmerelyopticallyinvisible;12.2 definiteKrishnaJUDGEMENTDEVOTEESFIRST/mindINME constantAPPLICATIONHIGHESTTRUST mostFULLYJOINED allcriteria.12.3 ALL EIGHTqualifiers IMPERISHABLEINDESCRIBABLEUNMANIFESTALLPERVADINGINCONCEIVABLEUNCHANGINGUNMOVINGCONSTANT/noUNSHAKEN-onlyreplacementforunmoving;ShankaraUNMANIFESTBRAHMAN versusRamanujaSELF DISTINCTFROMMATTER(notphysicalseparation) BOTHopposedidentificationsretained/Source3 notharmonised.12.4 ALLSENSESfullyRESTRAINED EQUALUNDERSTANDINGEVERYWHERE DELIGHTALLBEINGSWELFARE→THEYTOOMEALONE allconditions andinclusiveattainment.12.5 GREATERDIFFICULTYunmanifestpathspecificallyEMBODIEDPEOPLE bothclauses/repeatedhardshipnotdropped.",
+    "12.6–12 retain ALLACTIONS surrenderedINME HIGHESTAIM MEDITATE WORSHIP UND IVIDEDYOGA/ananyaNOOTHEROBJECT explicitlyexclusivealreadycorrect;12.7 attentionINME→SOONBECOMEDELIVERERfromOCEANMORTALDEATHBOUNDexistence (Mcorrectedfromquickdeliverer/lifeofdeath) andSAMSARAbirthdeath metaphor,12.8 BOTHMINDANDUNDERSTANDINGinMEALONE→THEREAFTERDWELLMEALONE/NODOUBT notpersondwellingalone,12.9 IFcannotSTEADYCONCENTRATION→REPEATEDPRACTICE toATTAINME/firstalternative,12.10 IFunableEVENPRACTICE→ACTIONFORMEhighestCONCERN→FULFILMENT/secondalternative notworldlysuccess,12.11 IFcannotEVENTHAT→REFUGEMYYOGA SELF GOVERNED ALLACTIONFRUITRENOUNCED notabandonactionitself/ALLresults+selfrestraint both,12.12 exactRANKKNOWLEDGE>PRACTICE/MEDITATION>KNOWLEDGE/FRUITRENUNCIATION>MEDITATION/PEACEIMMEDIATELY follows preserved;ShankaraPRAISEFRUITRENUNCIATIONforUNABLEPRECEDINGDISCIPLINES versusRamanujaDETACHEDACTIONPREPARATIONknowledgeandmeditationNOTYETMASTERED (notmerelyunaccustomed) bothtraditionalreadingsandsource-ranking retained notflattened.",
+    "12.13–20 retain HATENOBEING FRIENDLYCOMPASSIONATE POSSESSIVENESSattitudenotPROPERTYOWNERSHIP/EG OISMIsensenotselfishnessonly/EVENSUFFERINGHAPPINESS FORGIVING then12.14 ALWAYS CONTENT YOGADISCIPLINE SELFGOVERNED FIR MRESOLVE MINDUNDERSTANDINGOFFEREDME→DEAR/refraingiftallconditions.12.15 WORLDNOTDISTRESSEDTHROUGHPERSON andPERSONNOTDISTRESSEDBYWORLD BOTHdirections/ELATIONRESENTMENTversusEINTOLERANCE FEARAGITATION separatelypreserved/noaddedexcessive-onlycondition.12.16 FREEDEMANDS/EnoEXPECTATION PURE CAPABLE IMPARTIALUNTROUBLEDRENOUNCEALLUNDERTAKINGS notonlystartingnewones;literalALL retained.12.17 NEITHEREXULTN ORHATE NEITHERGRIEVENORLONG RENOUNCEGOODANDBAD/noaddedexcessive-onlyjoyrestriction.12.18 ALLpairsENEMYFRIEND HONOURDISHONOUR COLDHEAT HAPPINESSSUFFERING NONATTACHED and12.19 BLAMEPRAISE restrainedSPEECH vsEsilent/CONTENTWHATEVERCOMES NOFIXEDABODE STEADYUNDERSTANDINGDEVOTION;maunisilentandaniketanofixeddwelling alreadyfaithful notsofterstable-homeattachment.12.20 ALLDEVOTEESFAITHFULLYliveLIFEGIVINGDHARMAasTAUGHT KRISHNAHIGHESTAIM EXCEEDINGLYDEAR/NECTARLIKE E;protectedkupitakiasi herebecauseactualEnglishEXCEEDINGLY unlikenarrowed12.17rejoicing. No omittedcondition,ranking,qualifier,doctrinaldifferenceor softenedrenunciation.",
+    "All3 Sources preserve pinnedSanskritrevision/generatedIAST/localtranscriptioncorrections/noMODERNupstreamtranslationcommentaryimports/Unlicense,Telang1882SBEVIIIChapterXIIpublicdomaincomparison/originalENGLISHwritingnonreproduction,andDIRECTShankaraRamanujaoriginalSanskritsources12.1–4/12.3and12.12/reference-siteMODERNtranslationnotcopied. All sourceURLs/digits/citations/sourceHash/textSourceHash/IDs andmetadataidentifiers unchanged. DirectauthorshipandreviewfromEnglish only; no translationAPIorbrowsertranslationservice. Sourceunchanged; exactqueuesunapplied andnotcountedasreviewed."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

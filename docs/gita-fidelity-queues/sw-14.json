@@ -1,0 +1,212 @@
+{
+  "language": "sw",
+  "chapter": 14,
+  "versePairs": 27,
+  "comparedVersePairs": 27,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "14.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7",
+    "14.8",
+    "14.9",
+    "14.10",
+    "14.11",
+    "14.12",
+    "14.13",
+    "14.14",
+    "14.15",
+    "14.16",
+    "14.17",
+    "14.18",
+    "14.19",
+    "14.20",
+    "14.21",
+    "14.22",
+    "14.23",
+    "14.24",
+    "14.25",
+    "14.26",
+    "14.27"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationSha256BeforeCorrections": "3c3f326f9f13ea5721051a7e67f837338636477efe15d8e4a5575b5d7bc0ef1a",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 14: nyuzi tatu za maumbile'\nexcerpt: >-\n  Ufafanuzi asilia wa maana na maelezo ya kila aya katika muktadha wake\n  kuhusu sifa za maumbile na uhuru wa kuzivuka.\nscriptureChapterFor: bhagavad-gita\nchapter: 14\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0\nsourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 14: nyuzi tatu za maumbile'\nexcerpt: >-\n  Tafsiri ya Kiswahili ya maana na maelezo ya Kiingereza yaliyoandikwa upya kwa kila aya katika muktadha wake\n  kuhusu sifa za maumbile na uhuru wa kuzivuka.\nscriptureChapterFor: bhagavad-gita\nchapter: 14\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0\nsourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d\n---",
+      "reason": "Excerpt: original English meaning/contextual explanation and their Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "after": "Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "reason": "Introduction: both blocks follow original English prose, rather than claiming independent Swahili commentary from Sanskrit.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.3 Maana",
+      "before": "Brahman mkuu ni tumbo langu la uzazi; ndani yake ninaweka mbegu. Kutokana na hilo hutokea kuzaliwa kwa viumbe vyote, Bharata.",
+      "after": "Brahman kuu ni tumbo langu la uzazi; ndani yake ninaweka mbegu. Kutokana na hilo hutokea kuzaliwa kwa viumbe vyote, Bharata.",
+      "reason": "14.3/4 the great Brahman is the generative nature/womb, not forced into a personal entity by agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.3 Maelezo",
+      "before": "“Brahman mkuu” ni maumbile yanayozaa, ambamo Krishna anaweka mbegu ya viumbe. Maumbile ni tumbo la uzazi, ilhali Krishna anaanzisha uzalishaji wa uhai uliomo mwilini ndani yake. Viumbe vyote hutokana na muungano huu. Aya inayofuata inapanua maelezo hayo hayo kwa kila umbo linalotokana na kila aina ya tumbo la uzazi.",
+      "after": "“Brahman kuu” ni maumbile yanayozaa, ambamo Krishna anaweka mbegu ya viumbe. Maumbile ni tumbo la uzazi, ilhali Krishna anaanzisha uzalishaji wa uhai uliomo mwilini ndani yake. Viumbe vyote hutokana na muungano huu. Aya inayofuata inapanua maelezo hayo hayo kwa kila umbo linalotokana na kila aina ya tumbo la uzazi.",
+      "reason": "14.3/4 the great Brahman is the generative nature/womb, not forced into a personal entity by agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.4 Maana",
+      "before": "Maumbo yoyote yanayojitokeza katika matumbo yote ya uzazi, mwana wa Kunti, Brahman mkuu ni tumbo lao la uzazi, na mimi ni baba anayetoa mbegu.",
+      "after": "Maumbo yoyote yanayojitokeza katika matumbo yote ya uzazi, mwana wa Kunti, Brahman kuu ni tumbo lao la uzazi, na mimi ni baba anayetoa mbegu.",
+      "reason": "14.3/4 the great Brahman is the generative nature/womb, not forced into a personal entity by agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.4 Maelezo",
+      "before": "Krishna anajiita baba mtoa mbegu wa maumbo yote yaliyo mwilini, na Brahman mkuu kuwa tumbo lao la pamoja. Kauli hii inajumuisha kila aina ya kiumbe, licha ya tofauti katika namna zao za kuzaliwa. Maumbile hutoa tumbo la uzazi wanakojitokeza; Krishna hutoa mbegu. Sifa tatu zinazoelezwa baadaye ni za maumbile hayo.",
+      "after": "Krishna anajiita baba mtoa mbegu wa maumbo yote yaliyo mwilini, na Brahman kuu kuwa tumbo lao la pamoja. Kauli hii inajumuisha kila aina ya kiumbe, licha ya tofauti katika namna zao za kuzaliwa. Maumbile hutoa tumbo la uzazi wanakojitokeza; Krishna hutoa mbegu. Sifa tatu zinazoelezwa baadaye ni za maumbile hayo.",
+      "reason": "14.3/4 the great Brahman is the generative nature/womb, not forced into a personal entity by agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.5 Maelezo",
+      "before": "Sattva, rajas na tamas ni sifa tatu zilizozaliwa na maumbile. Zinaifunga nafsi isiyoangamia kwenye uwepo wa kimwili. Aya zinazofuata zinatofautisha vifungo vyake: sattva hufunga kupitia furaha na maarifa, rajas kupitia tendo, na tamas kupitia uzembe, uvivu na usingizi. Kutokuangamia kwa nafsi pekee hakuiweki huru kutokana na mshikamano huu.",
+      "after": "Sattva, rajas na tamas ni sifa tatu zilizozaliwa na maumbile. Zinaifunga nafsi isiyoangamia kwenye uwepo wa kimwili. Aya zinazofuata zinatofautisha vifungo vya sifa hizo: sattva hufunga kupitia furaha na maarifa, rajas kupitia tendo, na tamas kupitia uzembe, uvivu na usingizi. Kutokuangamia kwa nafsi pekee hakuiweki huru kutokana na mshikamano huu.",
+      "reason": "14.5 their bonds refers to the three qualities whose distinct bonds are then listed.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.13 Maana",
+      "before": "Kukosekana kwa mwanga, kutotenda, uzembe na udanganyifu huzuka tamas inapoongezeka, mzao wa Kuru.",
+      "after": "Kukosekana kwa mwanga, kutotenda, uzembe na upotovu wa ufahamu huzuka tamas inapoongezeka, mzao wa Kuru.",
+      "reason": "14.13/17/22 delusion concerns mistaken understanding, not necessarily intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.13 Maelezo",
+      "before": "Tamas iliyoongezeka hutoa kukosekana kwa mwanga, kutotenda, uzembe na udanganyifu. Ishara hizi zinatokana na asili yake katika ujinga na nguvu yake ya kuficha maarifa. Zinatofautiana na mwanga wa sattva na shughuli zisizotulia za rajas. Krishna anazitaja kama athari zinazoonekana ambazo kupitia kwazo utawala wa tamas unaweza kutambuliwa.",
+      "after": "Tamas iliyoongezeka hutoa kukosekana kwa mwanga, kutotenda, uzembe na upotovu wa ufahamu. Ishara hizi zinatokana na asili yake katika ujinga na nguvu yake ya kuficha maarifa. Zinatofautiana na mwanga wa sattva na shughuli zisizotulia za rajas. Krishna anazitaja kama athari zinazoonekana ambazo kupitia kwazo utawala wa tamas unaweza kutambuliwa.",
+      "reason": "14.13/17/22 delusion concerns mistaken understanding, not necessarily intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.14 Maana",
+      "before": "Mwenye mwili anapokufa wakati sattva inatawala, mtu huyo hufikia ulimwengu safi wa wale wanaojua kilicho juu kabisa.",
+      "after": "Mwenye mwili anapokufa wakati sattva inatawala, mtu huyo hufikia malimwengu safi ya wale wanaojua kilicho juu kabisa.",
+      "reason": "14.14 pure WORLDS is plural in both complete blocks, rather than one pure world.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.14 Maelezo",
+      "before": "Ikiwa sattva inatawala wakati wa kifo, nafsi iliyomo mwilini hufikia ulimwengu safi wa wale wanaojua kilicho juu kabisa. Hivyo hali wakati wa kifo huamua mahali pa kwenda baada ya kifo. Hili ni tokeo zuri la sattva, lakini ahadi kuu ya sura hii ni uhuru kutokana na kuzaliwa na kifo kwa kuzivuka sifa zote tatu.",
+      "after": "Ikiwa sattva inatawala wakati wa kifo, nafsi iliyomo mwilini hufikia malimwengu safi ya wale wanaojua kilicho juu kabisa. Hivyo hali wakati wa kifo huamua mahali pa kwenda baada ya kifo. Hili ni tokeo zuri la sattva, lakini ahadi kuu ya sura hii ni uhuru kutokana na kuzaliwa na kifo kwa kuzivuka sifa zote tatu.",
+      "reason": "14.14 pure WORLDS is plural in both complete blocks, rather than one pure world.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.15 Maana",
+      "before": "Akifa katika rajas, mtu huzaliwa miongoni mwa wale walioshikamana na tendo; akifa katika tamas, mtu huzaliwa katika aina za kuzaliwa zilizopotoka.",
+      "after": "Akifa katika rajas, mtu huzaliwa miongoni mwa wale walioshikamana na tendo; akifa katika tamas, mtu huzaliwa katika aina za kuzaliwa zenye ufahamu uliopotoka.",
+      "reason": "14.15 deluded forms of birth concerns mistaken understanding rather than moral deviance alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.15 Maelezo",
+      "before": "Kifo chini ya utawala wa rajas huongoza kwenye kuzaliwa miongoni mwa wale walioshikamana na tendo. Kifo chini ya tamas huongoza kwenye kuzaliwa miongoni mwa viumbe waliopotoka. Kwa hiyo sifa hizo huamua miili inayofuata pamoja na mwenendo katika maisha ya sasa. Krishna anaunganisha sifa inayotawala wakati wa kifo na aina ya maisha yanayofuata.",
+      "after": "Kifo chini ya utawala wa rajas huongoza kwenye kuzaliwa miongoni mwa wale walioshikamana na tendo. Kifo chini ya tamas huongoza kwenye kuzaliwa miongoni mwa viumbe wenye ufahamu uliopotoka. Kwa hiyo sifa hizo huamua miili inayofuata pamoja na mwenendo katika maisha ya sasa. Krishna anaunganisha sifa inayotawala wakati wa kifo na aina ya maisha yanayofuata.",
+      "reason": "14.15 Explanation retains the same delusion rather than moral deviance alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.17 Maana",
+      "before": "Kutoka kwa sattva huja maarifa; kutoka kwa rajas huja ulafi; na kutoka kwa tamas huja uzembe, udanganyifu na ujinga.",
+      "after": "Kutoka kwa sattva huja maarifa; kutoka kwa rajas huja ulafi; na kutoka kwa tamas huja uzembe, upotovu wa ufahamu na ujinga.",
+      "reason": "14.13/17/22 delusion concerns mistaken understanding, not necessarily intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.17 Maelezo",
+      "before": "Maarifa hutokana na sattva, ulafi kutoka kwa rajas, na uzembe, udanganyifu na ujinga kutoka kwa tamas. Athari hizi hutambulisha sifa mbalimbali zinazofanya kazi. Sattva huangaza, rajas husukuma kujikusanyia, na tamas huficha maarifa. Aya inayofuata inaeleza hatima za juu, kati na chini zinazohusiana na maisha chini ya ushawishi wake mtawalia.",
+      "after": "Maarifa hutokana na sattva, ulafi kutoka kwa rajas, na uzembe, upotovu wa ufahamu na ujinga kutoka kwa tamas. Athari hizi hutambulisha sifa mbalimbali zinazofanya kazi. Sattva huangaza, rajas husukuma kujikusanyia, na tamas huficha maarifa. Aya inayofuata inaeleza hatima za juu, kati na chini zinazohusiana na maisha chini ya ushawishi wake mtawalia.",
+      "reason": "14.13/17/22 delusion concerns mistaken understanding, not necessarily intentional fraud.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.20 Maelezo",
+      "before": "Sifa hizo tatu huzalisha uwepo wa kimwili. Kuzivuka huiweka huru nafsi iliyomo mwilini kutokana na mateso ya kuzaliwa, kifo na uzee na kuleta kutokufa. Krishna anaeleza ukombozi kama kuachiliwa kutoka katika mzunguko mzima unaotawaliwa na sifa za maumbile. Arjuna anafuata kwa kuuliza kuhusu ishara, mwenendo na mafanikio ya yule aliyevuka sifa hizo.",
+      "after": "Sifa hizo tatu huzalisha uwepo wa kimwili. Kuzivuka huiweka huru nafsi iliyomo mwilini kutokana na mateso ya kuzaliwa, kifo na uzee na kuleta kutokufa. Krishna anaeleza ukombozi kama kuachiliwa kutoka katika mzunguko mzima unaotawaliwa na sifa za maumbile. Arjuna anafuata kwa kuuliza kuhusu ishara na mwenendo wa yule aliyevuka sifa hizo, na kufikia kwake hali hiyo.",
+      "reason": "14.20 attainment of transcendence rather than general or worldly success.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.22 Maana",
+      "before": "Bwana alisema: Yule asiyekuchukia mwanga, shughuli wala udanganyifu vinapozuka, na asiyevitamani vinapokoma, Pandava—",
+      "after": "Bwana alisema: Yule asiyechukia mwanga, shughuli wala upotovu wa ufahamu vinapozuka, na asiyevitamani vinapokoma, Pandava—",
+      "reason": "14.13/17/22 delusion concerns mistaken understanding, not necessarily intentional fraud. 14.22 the hated object is illumination, not an added second-person you.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.22 Maelezo",
+      "before": "Mtu aliye juu ya sifa hizo hachukii dhihirisho lake linapozuka wala halitamani linapotoweka. Mwanga hutaja athari ya sattva, shughuli hutaja athari ya rajas, na udanganyifu hutaja athari ya tamas. Uhuru kutokana na chuki na tamaa kuelekea sifa zote tatu ndiyo ishara ya kwanza ambayo Krishna anatoa ya kuzivuka.",
+      "after": "Mtu aliye juu ya sifa hizo hachukii madhihirisho ya sifa hizo yanapozuka wala hayatamani yanapotoweka. Mwanga hutaja athari ya sattva, shughuli hutaja athari ya rajas, na upotovu wa ufahamu hutaja athari ya tamas. Uhuru kutokana na kutopenda na tamaa kuelekea sifa zote tatu ndiyo ishara ya kwanza ambayo Krishna anatoa ya kuzivuka.",
+      "reason": "14.13/17/22 delusion concerns mistaken understanding, not necessarily intentional fraud. 14.22 their manifestations are plural and refer to all three qualities; retain the absence of both hatred and longing. 14.22 Explanation aversion is broader than hatred; the Meaning’s actual hate remains unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.25 Maana",
+      "before": "Yule aliye sawa katika heshima na fedheha, aliye sawa kuelekea pande za rafiki na adui, na aliyeacha mipango yote inayoongozwa na ubinafsi husemwa kuwa amezivuka sifa hizo.",
+      "after": "Yule aliye sawa katika heshima na fedheha, aliye sawa kuelekea pande za rafiki na adui, na aliyeachilia shughuli zote zinazoendeshwa na msukumo wake mwenyewe husemwa kuwa amezivuka sifa hizo.",
+      "reason": "14.25 all self-driven undertakings, not merely selfish plans; the Explanation separately retains desire-driven initiatives.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.25 Maelezo",
+      "before": "Heshima na fedheha, rafiki na adui, huchukuliwa kwa usawa. Mtu huyo pia ameacha mipango yote na kwa hiyo husemwa kuwa amezivuka sifa hizo. Kuacha huko kunahusu hatua zinazoendeshwa na tamaa ambazo hulifunga tendo kwenye matunda yake. Aya hii inakamilisha maelezo ya mwenendo kabla Krishna hajaeleza njia ya kuzivuka kupitia ibada.",
+      "after": "Heshima na fedheha, rafiki na adui, huchukuliwa kwa usawa. Mtu huyo pia ameachilia shughuli zote na kwa hiyo husemwa kuwa amezivuka sifa hizo. Kuacha huko kunahusu hatua zinazoendeshwa na tamaa ambazo hulifunga tendo kwenye matunda yake. Aya hii inakamilisha maelezo ya mwenendo kabla Krishna hajaeleza njia ya kuzivuka kupitia ibada.",
+      "reason": "14.25 all undertakings concern activities undertaken rather than plans alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XIV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XIV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).",
+      "reason": "Source2: English original writing from the displayed Sanskrit, not a reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/title/excerpt/tags/introduction, EVERY full Meaning/Explanation for all27 verses in untruncated ranges1–14 and15–27, and all3 full Sources. Exact nonoverlapping paragraph corrections held unapplied in ignored task workspace; manuscript sources unchanged and not counted fully verified.",
+    "14.1–6 retain HIGHESTBESTKNOWLEDGEALLSAGESSUPREMEPERFECTION/fromHERE andLIBERATION,14.2 refugeKNOWLEDGE→SADHARMYALI KENESSnotassertedidentity/NOBIRTHCREATIONandNODISTRESSDISSOLUTION cosmicrecurrence complete,14.3 GREATBRAHMAN generativeNATUREWOMB notforcedpersonalentity/KRISHNAPLACESSEED→ALLBEINGS,14.4 EVERYFORMALLWOMBScommonWOMB andKRISHNASEEDGIVINGFATHER distinctroles/bodyvariety andGUNASfromNATURE,14.5 exactlyTHREESATTVARAJASTAMAS natureBORN IMPERISHABLEEMBODIEDSELFboundinBODY/threeDISTINCTBONDSnotambiguoussingleits/imperishabilityALONEdoesNOTrelease,14.6 PUREILLUMINATINGNODISORDER sattva bindsATTACHMENTHAPPINESSANDKNOWLEDGE evenDESIRABLECONDITIONSmusttranscend/contrastRAJASPASSIONnotonlycraving/TAMASIGNORANCE.",
+    "14.7–14 retain RAJASPASSIONCRAVINGATTACHMENT→ACTIONATTACHMENT/greedworkrestlesscraving E,14.8 TAMASIGNORANCEBORNDELU DESALLEMBODIED→HEEDLESSNESSLAZINESSSLEEP allthree notcombined/literalobscurationneglect,14.9 SATTVAHAPPINESSRAJASACTIONTAMASKNOWLEDGECOVERHEEDLESSNESS allobjectsbind nofreedomclaimforhappiness,14.10 allTHREEalternatePREDOMINANCEeachovercomingothertwo complete,14.11 ALLBODYGATES/SENSES LIGHTKNOWLEDGE sattvaINCREASE/CLARITYperceptionunderstanding,14.12 GREEDOUTWARDACTIVITYUNDERTAKINGWORKSRESTLESSCRAVING allFIVE/greedacquisitionnotfoodonlyalreadyEclear,14.13 LACKILLUMINATIONINACTIVITYHEEDLESSNESSDELU SION notintentionalfraud/KURUdescendant,14.14 DEATHSATTVAPREDOMINANT→PUREWORLDSpluralnotoneworld/KNOWHIGHESTbroadnotaddedPERSON/AFTERDEATHdestinationdistinctFINALliberationfromallTHREE.",
+    "14.15–21 retain DEATHRAJAS→BIRTHACTIONATTACHED/DEATHTAMAS→DELUDEDFORMSnotmeremorallydeviantbeings/successiveBODIESnotonlypresentconduct,14.16 GOODACTIONPURESATTVICFRUIT RAJASSUFFERING TAMASIGNORANCE/al lfruitsincludinggoodWITHINqualitiesnotliberation,14.17 SATTVAKNOWLEDGE RAJASGREED TAMASHEEDLESSNESSDELU SIONIGNORANCE allthreeeffectsnotfraudrequired,14.18 SATTVAUP RAJASMIDDLE LOWESTTAMASDOWN literalrankedafterlifedestinationsnotsoftened,14.19 SEERmwonajialreadycorrectnotfutureprophet/N OAGENTBESIDESGUNAS/KNOWBEYONDGUNAS→MYSTATE/naturenotSELFagent,14.20THREEBODYORIGINqualitiesPASSED→FREESUFFERINGBIRTHDEATHOLDAGE IMMORTALITY complete/noaddedillnessfourthlist/14.21 ArjunaTHREEquestionsSIGNSCONDUCTHOWCROSS over/CH2comparison. Attainmentreferscrossingratherthanworldlysuccess.",
+    "14.22–27 retain NOHATE illuminationACTIVITYDELUSIONwhenARISE andNOLONGwhenCEASE allthreequalitymanifestationsplural/objectilluminationnotaddedhateYOU,14.22EAVERSIONbroaderhate butMactualHATEkept/Eendsfirstsign notonlysign,14.23 IMPARTIALOBSERVER UN SHA KEN FIRMGUNASOPERATING/SELFnotidentified withNATUREactivity/nofalseunchangingreplacement,14.24 EQUALPLEASUREPAIN SELFESTABLISHED EARTHLUMPSTONEGOLD alike PLEASANTUNPLEASANT BLAMEPERSONALPRAISE allpairs,14.25 HONOURDISHONOUR FRIENDENEMY SIDES equal ALLSELFDRIVENUNDERTAKINGSrelinquished notonlyselfishPLANS/E ALLundertakings andDESIREDRIVENinitiatives bindFRUITS retainedliteral,14.26 UNWAVERINGDEVOTIONALSERVICEBHAKTIYOGA→BEYONDGUNASandFITBRAHMANSTATE notimmediateidentityguarantee/UNDEVIATINGrequired,14.27 IFOUNDATIONIMMORTALIMPERISHABLEBRAHMAN EVERLASTINGDHARMA COMPLETEHAPPINESS allfour/SHANKARAINNERSELFrecognisedSUPREMESELFthroughKNOWLEDGE vsRAMANUJALORDBASISLIBERATEDSTATEHAPPINESSUNWAVERINGDEVOTIONREFUGE BOTHdistinctexplanationsALREADYfaithful/nochange. No omittedcondition,quantifier,doctrinaldistinction,afterlifeclaim orrankedcomparison.",
+    "All3 fullSources preserve displayedDevanagari/generatedIAST/pinnedrevision/localtranscriptioncorrections/noMODERNupstreamtranslationcommentaryimports/Unlicense,1882TelangSBEVIIIChapterXIVpublicdomaincomparison/originalENGLISHauthorshipnonreproduction,andDIRECToriginalSanskritShankaraRamanuja14.27differentfoundationBRAHMANLIBERATION accounts. All sourceURLs/digits/citationmarkers/sourceHash/textSourceHash/verseIDs/metadataidentifiers unchanged. DirectauthorshipandreviewfromEnglish only, no translationAPIorbrowsertranslationservice. Exactqueuesunapplied anduncounted."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

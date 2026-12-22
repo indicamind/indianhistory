@@ -1,0 +1,741 @@
+{
+  "language": "sw",
+  "chapter": 18,
+  "versePairs": 78,
+  "comparedVersePairs": 78,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "18.1",
+    "18.2",
+    "18.3",
+    "18.4",
+    "18.5",
+    "18.6",
+    "18.7",
+    "18.8",
+    "18.9",
+    "18.10",
+    "18.11",
+    "18.12",
+    "18.13",
+    "18.14",
+    "18.15",
+    "18.16",
+    "18.17",
+    "18.18",
+    "18.19",
+    "18.20",
+    "18.21",
+    "18.22",
+    "18.23",
+    "18.24",
+    "18.25",
+    "18.26",
+    "18.27",
+    "18.28",
+    "18.29",
+    "18.30",
+    "18.31",
+    "18.32",
+    "18.33",
+    "18.34",
+    "18.35",
+    "18.36",
+    "18.37",
+    "18.38",
+    "18.39",
+    "18.40",
+    "18.41",
+    "18.42",
+    "18.43",
+    "18.44",
+    "18.45",
+    "18.46",
+    "18.47",
+    "18.48",
+    "18.49",
+    "18.50",
+    "18.51",
+    "18.52",
+    "18.53",
+    "18.54",
+    "18.55",
+    "18.56",
+    "18.57",
+    "18.58",
+    "18.59",
+    "18.60",
+    "18.61",
+    "18.62",
+    "18.63",
+    "18.64",
+    "18.65",
+    "18.66",
+    "18.67",
+    "18.68",
+    "18.69",
+    "18.70",
+    "18.71",
+    "18.72",
+    "18.73",
+    "18.74",
+    "18.75",
+    "18.76",
+    "18.77",
+    "18.78"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-18.md",
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "translationSha256BeforeCorrections": "3c2d3f538163b371bb5196b7636aebfbda2c815e87cad8f18f383859c8f57dea",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 18: kujinyima, neema na uamuzi wa Arjuna'\nexcerpt: 'Maana asilia na maelezo ya kina katika muktadha wake kwa aya zote 78 za sura ya mwisho ya Gita.'\nscriptureChapterFor: bhagavad-gita\nchapter: 18\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e\nsourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 18: kuacha matendo, neema na uamuzi wa Arjuna'\nexcerpt: 'Tafsiri ya Kiswahili ya maana na maelezo ya kina ya Kiingereza yaliyoandikwa upya katika muktadha wake kwa aya zote 78 za sura ya mwisho ya Gita.'\nscriptureChapterFor: bhagavad-gita\nchapter: 18\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e\nsourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464\n---",
+      "reason": "Title: renunciation is distinct from austerity. Excerpt: original English meanings/explanations and their Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna anatofautisha kujinyima (saṃnyāsa) na kuachilia (tyāga), anaeleza visababishi vya tendo, na anaainisha maarifa, tendo na mtendaji kupitia gunas. Anaweka bayana wajibu wa varna nne na kufikiwa kwa Brahman, kisha anaamuru ibada na kukimbilia kwake. Arjuna anatangaza kuwa atatii. Sanjaya anahitimisha kwa kuthibitisha neema ya mafanikio na ushindi mahali ambapo Krishna na Arjuna mwenye upinde wapo.",
+      "after": "Krishna anatofautisha kuacha matendo (saṃnyāsa) na kuachilia (tyāga), anaeleza visababishi vya tendo, na anaainisha maarifa, tendo na mtendaji kupitia gunas. Anaweka bayana wajibu wa varna nne na kufikiwa kwa Brahman, kisha anaamuru ibada na kukimbilia kwake. Arjuna anatangaza kuwa atatii. Sanjaya anahitimisha kwa kuthibitisha bahati njema na ushindi mahali ambapo Krishna na Arjuna mwenye upinde wapo.",
+      "reason": "Introduction: renunciation and relinquishment remain distinct, with the Sanskrit terms retained. Introduction: fortune rather than an added grace-of-success claim;18.78 already translates fortune correctly.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "after": "Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]",
+      "reason": "Both blocks follow original English prose rather than claiming independent Swahili authorship from Sanskrit.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.1 Maana",
+      "before": "Arjuna alisema: Ee Hrishikesha mwenye mikono yenye nguvu, mwangamizaji wa Keshi, nataka kujua ukweli wa kujinyima na kuachilia, kila kimoja kwa upekee wake.",
+      "after": "Arjuna alisema: Ee Hrishikesha mwenye mikono yenye nguvu, mwangamizaji wa Keshi, nataka kujua ukweli wa kuacha matendo na kuachilia, kila kimoja kwa upekee wake.",
+      "reason": "18.1 distinguish renunciation of actions from relinquishment, rather than conflating renunciation with austerity.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.1 Maelezo",
+      "before": "Arjuna anamwomba Krishna kutofautisha *saṃnyāsa*, kujinyima, na *tyāga*, kuachilia. Anataka maana ya kila kimoja itajwe kando. Swali hili linarudi kwenye suala kuu la mazungumzo: ni nini kinachopaswa kuachwa mtu anapotafuta ukombozi kupitia maarifa, tendo na ibada.",
+      "after": "Arjuna anamwomba Krishna kutofautisha *saṃnyāsa*, kuacha matendo, na *tyāga*, kuachilia. Anataka maana ya kila kimoja itajwe kando. Swali hili linarudi kwenye suala kuu la mazungumzo: ni nini kinachopaswa kuachwa mtu anapotafuta ukombozi kupitia maarifa, tendo na ibada.",
+      "reason": "18.1 retain the same distinct definition of samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.2 Maana",
+      "before": "Bwana Mbarikiwa alisema: Wenye elimu wanaelewa kujinyima kama kuweka kando matendo yanayofanywa kwa ajili ya matokeo yanayotamaniwa. Wenye busara wanaeleza kuachilia kama kuacha matunda ya matendo yote.",
+      "after": "Bwana Mbarikiwa alisema: Wenye elimu wanaelewa kuacha matendo kama kuweka kando matendo yanayofanywa kwa ajili ya matokeo yanayotamaniwa. Wenye busara wanaeleza kuachilia kama kuacha matunda ya matendo yote.",
+      "reason": "18.2 samnyasa is laying aside actions for desired results, not self-denial or austerity.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.2 Maelezo",
+      "before": "Krishna anatoa ufafanuzi wawili. *Saṃnyāsa* ni kuacha matendo yanayofanywa ili kupata matokeo yanayotamaniwa; *tyāga* ni kuachilia matunda ya matendo yote. Ufafanuzi wa kwanza unahusu kuacha matendo fulani, ilhali wa pili unahusu kuacha matokeo yake.",
+      "after": "Krishna anatoa ufafanuzi wa aina mbili. *Saṃnyāsa* ni kuacha matendo yanayofanywa ili kupata matokeo yanayotamaniwa; *tyāga* ni kuachilia matunda ya matendo yote. Ufafanuzi wa kwanza unahusu kuacha matendo fulani, ilhali wa pili unahusu kuacha matokeo yake.",
+      "reason": "18.2 correct number agreement while preserving both distinct definitions.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.3 Maana",
+      "before": "Baadhi ya watu wenye fikra wanasema kuwa tendo linapaswa kuachwa kwa sababu lina kasoro. Wengine wanasema kuwa sadaka, kutoa na kujizuia havipaswi kuachwa.",
+      "after": "Baadhi ya watu wenye fikra wanasema kuwa tendo linapaswa kuachwa kwa sababu lina kasoro. Wengine wanasema kuwa sadaka, kutoa na kujinyima havipaswi kuachwa.",
+      "reason": "18.3–6 actual austerity is distinct from mere self-restraint and from renunciation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.3 Maelezo",
+      "before": "Krishna anaripoti maoni mawili kuhusu kuacha tendo. Baadhi wanaona tendo lina kasoro na kwa hiyo linapaswa kuachwa; wengine wanasema sadaka, kutoa na kujizuia lazima viendelee. Uamuzi wake mwenyewe unafuata katika 18.4–6, ambapo anabakiza desturi hizi na kuagiza kuachilia mshikamano na matunda yake.",
+      "after": "Krishna anaripoti maoni mawili kuhusu kuacha tendo. Baadhi wanaona tendo lina kasoro na kwa hiyo linapaswa kuachwa; wengine wanasema sadaka, kutoa na kujinyima lazima viendelee. Uamuzi wake mwenyewe unafuata katika 18.4–6, ambapo anabakiza desturi hizi na kuagiza kuachilia mshikamano na matunda yake.",
+      "reason": "18.3–6 actual austerity is distinct from mere self-restraint and from renunciation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.4 Maana",
+      "before": "Sikia uamuzi wangu thabiti kuhusu kuachilia, ee bora wa Wabharata. Kuachilia, ee simba miongoni mwa watu, kumeelezwa kuwa kwa aina tatu.",
+      "after": "Sikia uamuzi wangu thabiti kuhusu kuachilia, ee bora wa Wabharata. Kuachilia, ee chui milia miongoni mwa watu, kumeelezwa kuwa kwa aina tatu.",
+      "reason": "18.4 tiger among men, not lion. General TUKI lexical reference consulted; no external Gita translation imported.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.4 Maelezo",
+      "before": "Krishna anamwomba Arjuna asikie uamuzi wake thabiti kuhusu kuachilia. Anatangaza kuwa ni kwa aina tatu. Maelezo yanayofuata yanatofautisha kuachilia kwa tamas, rajas na sattva kulingana na udanganyifu, hofu ya shida ya mwili, na kutekeleza wajibu bila mshikamano na tunda lake.",
+      "after": "Krishna anamwomba Arjuna asikie uamuzi wake thabiti kuhusu kuachilia. Anatangaza kuwa ni kwa aina tatu. Maelezo yanayofuata yanatofautisha kuachilia kwa tamas, rajas na sattva kulingana na upotovu wa ufahamu, hofu ya shida ya mwili, na kutekeleza wajibu bila mshikamano na tunda lake.",
+      "reason": "18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.5 Maana",
+      "before": "Sadaka, kutoa na kujizuia havipaswi kuachwa; vinapaswa kutekelezwa. Sadaka, kutoa na kujizuia ni vyenye kutakasa kwa wale wanaoelewa.",
+      "after": "Sadaka, kutoa na kujinyima havipaswi kuachwa; vinapaswa kutekelezwa. Sadaka, kutoa na kujinyima ni vyenye kutakasa kwa wale wanaoelewa.",
+      "reason": "18.3–6 actual austerity is distinct from mere self-restraint and from renunciation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.5 Maelezo",
+      "before": "Sadaka, kutoa na kujizuia vinapaswa kutekelezwa, si kuachwa. Krishna anatoa athari yake ya kutakasa kama sababu. Hili linajibu kutokubaliana kulikoripotiwa katika 18.3 kwa kuthibitisha desturi hizi tatu kabla ya kubainisha katika 18.6 kuachilia kunakopaswa kuandamana nazo.",
+      "after": "Sadaka, kutoa na kujinyima vinapaswa kutekelezwa, si kuachwa. Krishna anatoa athari yake ya kutakasa kama sababu. Hili linajibu kutokubaliana kulikoripotiwa katika 18.3 kwa kuthibitisha desturi hizi tatu kabla ya kubainisha katika 18.6 kuachilia kunakopaswa kuandamana nazo.",
+      "reason": "18.3–6 actual austerity is distinct from mere self-restraint and from renunciation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.6 Maelezo",
+      "before": "Hata sadaka, kutoa na kujizuia vinapaswa kufanywa bila mshikamano na bila kudai matunda yake. Krishna anaeleza hili kama uamuzi wake thabiti. Kwa hiyo kuendelea kwake na kuacha mshikamano vinaagizwa kwa pamoja.",
+      "after": "Hata sadaka, kutoa na kujinyima vinapaswa kufanywa bila mshikamano na bila kudai matunda yake. Krishna anaeleza hili kama uamuzi wake thabiti. Kwa hiyo kuendelea kwake na kuacha mshikamano vinaagizwa kwa pamoja.",
+      "reason": "18.3–6 actual austerity is distinct from mere self-restraint and from renunciation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.7 Maana",
+      "before": "Kujinyima tendo lililoagizwa hakufai. Kuliacha kupitia udanganyifu kunaelezwa kuwa ni kwa tamas.",
+      "after": "Kuacha tendo lililoagizwa hakufai. Kuliacha kupitia upotovu wa ufahamu kunaelezwa kuwa ni kwa tamas.",
+      "reason": "18.7 renunciation here is abandonment of prescribed action, not abstinent self-denial. 18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.7 Maelezo",
+      "before": "Kuacha tendo lililoagizwa kupitia udanganyifu kunaitwa kuachilia kwa tamas. Krishna anasema kuwa kuacha tendo kama hilo hakufai. Maelezo hayo yanabainisha vyote viwili: kinachowekwa kando—wajibu ulioagizwa—na nia iliyodanganyika inayofanya kuachwa kwake kuwe kwa tamas.",
+      "after": "Kuacha tendo lililoagizwa kupitia upotovu wa ufahamu kunaitwa kuachilia kwa tamas. Krishna anasema kuwa kuacha tendo kama hilo hakufai. Maelezo hayo yanabainisha vyote viwili: kinachowekwa kando—wajibu ulioagizwa—na nia yenye upotovu wa ufahamu inayofanya kuachwa kwake kuwe kwa tamas.",
+      "reason": "18.7 deluded motivation does not require intentional deception. 18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.10 Maelezo",
+      "before": "Mtu mwenye busara anayeachilia, aliyejaa sattva na asiye na shaka, hachukii tendo lisilopendeza wala hashikamani na tendo linalopendeza. Mvuto na chuki haviamui ni wajibu upi unaokubaliwa. Hili linaeleza mwelekeo wa mtu anayeachilia baada ya ufafanuzi wa kuachilia kwa sattva katika 18.9.",
+      "after": "Mtu mwenye busara anayeachilia, aliyejaa sattva na asiye na shaka, hachukii tendo lisilopendeza wala hashikamani na tendo linalopendeza. Mvuto na kutopenda haviamui ni wajibu upi unaokubaliwa. Hili linaeleza mwelekeo wa mtu anayeachilia baada ya ufafanuzi wa kuachilia kwa sattva katika 18.9.",
+      "reason": "18.10 aversion is broader than hatred; the separate actual hate predicates stay intact.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.12 Maana",
+      "before": "Tunda la tendo ni la aina tatu: lisilotamaniwa, linalotamaniwa na mchanganyiko. Baada ya kifo huwajia wale ambao hawajaachilia, lakini kamwe haliwajii wanaojinyima.",
+      "after": "Tunda la tendo ni la aina tatu: lisilotamaniwa, linalotamaniwa na mchanganyiko. Baada ya kifo huwajia wale ambao hawajaachilia, lakini kamwe haliwajii wanaoachilia.",
+      "reason": "18.12 renouncers are defined here by relinquishment of fruits, not mere austerity.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.12 Maelezo",
+      "before": "Tendo lina aina tatu za tunda: lisilotamaniwa, linalotamaniwa na mchanganyiko. Krishna anasema haya huja baada ya kifo kwa wale ambao hawajaachilia, lakini kamwe si kwa wanaojinyima. Tofauti hii inahusu matunda ya karma baada ya kifo, na inafuata ufafanuzi wa kuachilia katika 18.11.",
+      "after": "Tendo lina aina tatu za tunda: lisilotamaniwa, linalotamaniwa na mchanganyiko. Krishna anasema haya huja baada ya kifo kwa wale ambao hawajaachilia, lakini kamwe si kwa wanaoachilia. Tofauti hii inahusu matunda ya karma baada ya kifo, na inafuata ufafanuzi wa kuachilia katika 18.11.",
+      "reason": "18.12 renouncers are defined here by relinquishment of fruits, not mere austerity.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.13 Maana",
+      "before": "Jifunze kutoka kwangu, ee mwenye mikono yenye nguvu, visababishi hivi vitano vilivyotangazwa katika uchambuzi wa mwisho wa Sankhya kwa ajili ya kukamilika kwa kila tendo.",
+      "after": "Jifunze kutoka kwangu, ee mwenye mikono yenye nguvu, visababishi hivi vitano vilivyotangazwa katika uchambuzi wa Sankhya wenye hitimisho thabiti kwa ajili ya kukamilika kwa kila tendo.",
+      "reason": "18.13 conclusive analysis rather than merely the last analysis in time.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.13 Maelezo",
+      "before": "Krishna anatanguliza visababishi vitano ambavyo kupitia kwake kila tendo hukamilishwa. Anahusisha uchambuzi huu na Sankhya, maelezo ya mwisho ya tendo na visababishi vyake. Mambo hayo matano yanatajwa katika 18.14 na kisha yanatumika kwa matendo ya mwili, usemi na akili.",
+      "after": "Krishna anatanguliza visababishi vitano ambavyo kupitia kwake kila tendo hukamilishwa. Anahusisha uchambuzi huu na Sankhya, maelezo yenye hitimisho thabiti kuhusu tendo na visababishi vyake. Mambo hayo matano yanatajwa katika 18.14 na kisha yanatumika kwa matendo ya mwili, usemi na akili.",
+      "reason": "18.13 conclusive account rather than a chronological last account.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.15 Maana",
+      "before": "Tendo lolote analoanza mtu kupitia mwili, usemi au akili, liwe la haki au kinyume chake, hivi vitano ndivyo visababishi vyake.",
+      "after": "Tendo lolote analofanya mtu kupitia mwili, usemi au akili, liwe la haki au kinyume chake, hivi vitano ndivyo visababishi vyake.",
+      "reason": "18.15 every action undertaken, not only its initiation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.15 Maelezo",
+      "before": "Visababishi vitano vinahusu kila tendo linaloanzishwa kupitia mwili, usemi au akili, liwe la haki au lisilo la haki. Uainishaji huu unajumuisha matendo ya kiakili na ya kimazungumzo pamoja na matendo ya kimwili. Krishna anawasilisha usababishaji huohuo wa pande tano kwa yote hayo.",
+      "after": "Visababishi vitano vinahusu kila tendo linalofanywa kupitia mwili, usemi au akili, liwe la haki au lisilo la haki. Uainishaji huu unajumuisha matendo ya kiakili na ya kimazungumzo pamoja na matendo ya kimwili. Krishna anawasilisha usababishaji huohuo wa pande tano kwa yote hayo.",
+      "reason": "18.15 all bodily, verbal and mental action, not just starting it.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.16 Maana",
+      "before": "Kwa kuwa hivi ndivyo ilivyo, yule anayeiona nafsi iliyotengwa pekee kama mtendaji haoni kwa kweli, kwa sababu uelewa wa mtu huyo haujalelewa.",
+      "after": "Kwa kuwa hivi ndivyo ilivyo, yule anayeiona nafsi iliyotengwa pekee kama mtendaji haoni kwa kweli, kwa sababu uelewa wa mtu huyo haujakuzwa.",
+      "reason": "18.16 understanding not cultivated rather than a literal claim about upbringing.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.16 Maelezo",
+      "before": "Baada ya kutaja visababishi vitano, Krishna anakataa mtazamo kuwa nafsi iliyotengwa pekee ndiyo mtendaji. Anahusisha mtazamo huo na uelewa ambao haujalelewa na anasema kuwa mtu kama huyo haoni kwa kweli. Kosa ni kuhusisha tendo na nafsi pekee.",
+      "after": "Baada ya kutaja visababishi vitano, Krishna anakataa mtazamo kuwa nafsi iliyotengwa pekee ndiyo mtendaji. Anahusisha mtazamo huo na uelewa ambao haujakuzwa na anasema kuwa mtu kama huyo haoni kwa kweli. Kosa ni kuhusisha tendo na nafsi pekee.",
+      "reason": "18.16 understanding not cultivated rather than a literal claim about upbringing.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.17 Maana",
+      "before": "Yule ambaye mwelekeo wake hauna madai ya ubinafsi na ambaye uelewa wake haujatiwa doa, hata akiwaua watu hawa, haui wala hafungwi.",
+      "after": "Yule ambaye mwelekeo wake hauna madai ya “mimi” na ambaye uelewa wake haujatiwa doa, hata akiwaua watu hawa, haui wala hafungwi.",
+      "reason": "18.17 egoistic claiming concerns the I-claim, not selfishness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.17 Maelezo",
+      "before": "Krishna anasema kuwa mtu asiye na madai ya ubinafsi na mwenye uelewa usio na doa haui wala hafungwi, hata anapowaua watu hawa. Shankara anaeleza hili kupitia kutokuwa na utendaji kwa mwisho kwa nafsi; Ramanuja anaeleza utendaji wa mtu binafsi kama unaotegemea Bwana anayekaa ndani. Kauli hii inahusu kuua na kutokuwepo kwa kifungo cha karma. [3]",
+      "after": "Krishna anasema kuwa mtu asiye na madai ya “mimi” na mwenye uelewa usio na doa haui wala hafungwi, hata anapowaua watu hawa. Shankara anaeleza hili kupitia nafsi kutokuwa mtendaji katika uhalisia wa mwisho; Ramanuja anaeleza kuwa mtendaji kwa mtu binafsi kama hali inayotegemea Bwana anayekaa ndani. Kauli hii inahusu kuua na kutokuwepo kwa kifungo cha karma. [3]",
+      "reason": "18.17 egoistic claiming concerns the I-claim, not selfishness alone. 18.17 Shankara ultimate non-agency rather than merely non-performance. 18.17 Ramanuja individual agency dependent on the indwelling Lord remains distinct from Shankara ultimate non-agency.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.23 Maana",
+      "before": "Tendo lililoagizwa, lisilo na mshikamano, linalofanywa bila mvuto au chuki na mtu asiyetafuta tunda lake, linaitwa la sattva.",
+      "after": "Tendo lililoagizwa, lisilo na mshikamano, linalofanywa bila mvuto au kutopenda na mtu asiyetafuta tunda lake, linaitwa la sattva.",
+      "reason": "18.23 aversion is broader than hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.23 Maelezo",
+      "before": "Tendo la sattva ni wajibu ulioagizwa unaofanywa bila mshikamano, mvuto, chuki au tamaa ya tunda lake. Krishna anataja aina ya tendo na mwelekeo wa mtekelezaji wake. Hili linatumia mafundisho yaliyotangulia ya kuachilia kwa uainishaji wa tendo lenyewe.",
+      "after": "Tendo la sattva ni wajibu ulioagizwa unaofanywa bila mshikamano, mvuto, kutopenda au tamaa ya tunda lake. Krishna anataja aina ya tendo na mwelekeo wa mtekelezaji wake. Hili linatumia mafundisho yaliyotangulia ya kuachilia kwa uainishaji wa tendo lenyewe.",
+      "reason": "18.23 Explanation retains the same broader aversion.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.24 Maana",
+      "before": "Tendo linalofanywa kwa juhudi kubwa na mtu anayetafuta vitu vinavyotamaniwa, au anayetenda kwa kujidai kwa ubinafsi, linaitwa la rajas.",
+      "after": "Tendo linalofanywa kwa jitihada nyingi zenye kuchosha na mtu anayetafuta vitu vinavyotamaniwa, au anayetenda kwa kujidai kwa msisitizo wa “mimi”, linaitwa la rajas.",
+      "reason": "18.24 much strain rather than undifferentiated effort. 18.24 egoistic self-assertion concerns the agent asserting I rather than selfishness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.24 Maelezo",
+      "before": "Tendo la rajas hufanywa kwa ajili ya vitu vinavyotamaniwa au kutokana na kujidai kwa ubinafsi na huhusisha juhudi kubwa. Utekelezaji wake wa kuchosha unahusishwa na tamaa au madai ya mtendaji ya \"Mimi.\" Sifa hizi zinalitofautisha na tendo lililoagizwa, lisilo na mshikamano la 18.23.",
+      "after": "Tendo la rajas hufanywa kwa ajili ya vitu vinavyotamaniwa au kutokana na kujidai kwa msisitizo wa “mimi” na huhusisha juhudi kubwa. Utekelezaji wake wa kuchosha unahusishwa na tamaa au madai ya mtendaji ya \"Mimi.\" Sifa hizi zinalitofautisha na tendo lililoagizwa, lisilo na mshikamano la 18.23.",
+      "reason": "18.24 egoistic self-assertion concerns the agent asserting I rather than selfishness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.25 Maana",
+      "before": "Tendo linaloanzishwa kupitia udanganyifu, bila kujali matokeo yake, hasara, jeraha au uwezo wa mtu, linaitwa la tamas.",
+      "after": "Tendo linalofanywa kupitia upotovu wa ufahamu, bila kujali matokeo yake, hasara, madhara au uwezo wa mtu, linaitwa la tamas.",
+      "reason": "18.25 action undertaken is not limited to initiating it. 18.25 injury includes harm beyond a physical wound. 18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.25 Maelezo",
+      "before": "Tendo la tamas huanzishwa katika udanganyifu bila kuzingatia matokeo yake, hasara, jeraha au uwezo wa mtendaji. Krishna anaorodhesha kile ambacho mtendaji anashindwa kukizingatia kabla ya kutenda. Udanganyifu na kutojali huku kwa athari za shughuli kunatambulisha tendo hilo kuwa la tamas.",
+      "after": "Tendo la tamas hufanywa katika upotovu wa ufahamu bila kuzingatia matokeo yake, hasara, madhara au uwezo wa mtendaji. Krishna anaorodhesha kile ambacho mtendaji anashindwa kukizingatia kabla ya kutenda. Upotovu wa ufahamu na kutojali huku kwa athari za shughuli kunatambulisha tendo hilo kuwa la tamas.",
+      "reason": "18.25 retain the whole act rather than only its start. 18.25 injury includes harm beyond a physical wound. 18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28. 18.25/73 same delusion sense, without changing actual deceit in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.26 Maana",
+      "before": "Mtendaji asiye na mshikamano na kujigamba kwa ubinafsi, aliyejaliwa uvumilivu na shauku, na asiyebadilika kwa mafanikio au kushindwa anaitwa wa sattva.",
+      "after": "Mtendaji asiye na mshikamano na kujigamba kwa kusisitiza “mimi”, aliyejaliwa uthabiti wa kuendelea na shauku, na asiyebadilika kwa mafanikio au kushindwa anaitwa wa sattva.",
+      "reason": "18.26 egoistic boasting concerns I-assertion rather than selfishness alone. 18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.26 Maelezo",
+      "before": "Mtendaji wa sattva hana mshikamano wala kujigamba kwa ubinafsi, anavumilia kwa shauku na habadiliki kwa mafanikio au kushindwa. Sifa hizi zinamweleza mtendaji, zikifuata uainishaji wa tendo katika 18.23–25. Kutoshikamana na utulivu wa akili vinatajwa pamoja na uvumilivu na nguvu.",
+      "after": "Mtendaji wa sattva hana mshikamano wala kujigamba kwa kusisitiza “mimi”, anaendelea na jitihada kwa shauku na habadiliki kwa mafanikio au kushindwa. Sifa hizi zinamweleza mtendaji, zikifuata uainishaji wa tendo katika 18.23–25. Kutoshikamana na utulivu wa akili vinatajwa pamoja na uthabiti wa kuendelea na nguvu.",
+      "reason": "18.26 egoistic boasting concerns I-assertion rather than selfishness alone. 18.26 perseveres with enthusiasm, not merely patiently endures. 18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.27 Maana",
+      "before": "Mtendaji aliye na mshikamano, anayetafuta tunda la tendo, mwenye tamaa, mwenye kuumiza na mchafu, na aliye chini ya furaha kupita kiasi na huzuni anaelezwa kuwa wa rajas.",
+      "after": "Mtendaji aliye na mshikamano, anayetafuta tunda la tendo, mwenye ulafi, mwenye kuumiza na mchafu, na aliye chini ya shangwe na huzuni anaelezwa kuwa wa rajas.",
+      "reason": "18.27 elation has no added excessive-only restriction. 18.27 greedy rather than merely having desire.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.27 Maelezo",
+      "before": "Mtendaji wa rajas ana mshikamano, hutafuta tunda, ana tamaa, huumiza na ni mchafu, na hubadilika kati ya furaha kupita kiasi na huzuni. Krishna anaunganisha tamaa ya matokeo na sifa hizi za mwenendo na mwitikio. Maelezo haya yanatofautiana na mtendaji asiye na mshikamano na mwenye akili iliyotulia wa 18.26.",
+      "after": "Mtendaji wa rajas ana mshikamano, hutafuta tunda, ana ulafi, huumiza na ni mchafu, na hubadilika kati ya shangwe na huzuni. Krishna anaunganisha tamaa ya matokeo na sifa hizi za mwenendo na mwitikio. Maelezo haya yanatofautiana na mtendaji asiye na mshikamano na mwenye akili iliyotulia wa 18.26.",
+      "reason": "18.27 elation has no added excessive-only restriction. 18.27 same greedy disposition distinct from seeking the fruit.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.28 Maana",
+      "before": "Mtendaji asiyejikusanya, asiyelewa, mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na anayeahirisha bila kikomo anaitwa wa tamas.",
+      "after": "Mtendaji asiye na utulivu wa akili, asiyesitawishwa, mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na anayeahirisha bila kikomo anaitwa wa tamas.",
+      "reason": "18.28 uncollected and uncultivated concern mental composure and development, not physical gathering or inability to understand.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.28 Maelezo",
+      "before": "Mtendaji wa tamas hajikusanyi, hajalelewa, ni mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na mwenye tabia ya kuahirisha bila kikomo. Krishna anaorodhesha hizi kama sifa za mtendaji. Hili linakamilisha uainishaji wa aina tatu wa watendaji ulioanzishwa katika 18.26.",
+      "after": "Mtendaji wa tamas hana utulivu wa akili, hajasitawishwa, ni mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na mwenye tabia ya kuahirisha bila kikomo. Krishna anaorodhesha hizi kama sifa za mtendaji. Hili linakamilisha uainishaji wa aina tatu wa watendaji ulioanzishwa katika 18.26.",
+      "reason": "18.28 retain the same two qualities; actual deceitful, malicious, lazy, despondent and postponing predicates remain unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.29 Maana",
+      "before": "Sikia sasa tofauti ya aina tatu ya uelewa na uvumilivu kulingana na gunas, ikielezwa kikamilifu na kwa kutengwa, ee Dhananjaya.",
+      "after": "Sikia sasa tofauti ya aina tatu ya uelewa na uthabiti wa kuendelea kulingana na gunas, kila kimoja kikielezwa kikamilifu na kando, ee Dhananjaya.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42. 18.29 fully and separately explained, not physical separation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.29 Maelezo",
+      "before": "Krishna anageukia *buddhi*, uelewa au utambuzi, na *dhṛti*, uvumilivu. Kila kimoja kinapaswa kuelezwa kando katika namna zake za sattva, rajas na tamas. Aya tatu zinazofuata zinaainisha uelewa, zikifuatiwa na aya tatu zinazoainisha uvumilivu.",
+      "after": "Krishna anageukia *buddhi*, uelewa au utambuzi, na *dhṛti*, uthabiti wa kuendelea. Kila kimoja kinapaswa kuelezwa kando katika namna zake za sattva, rajas na tamas. Aya tatu zinazofuata zinaainisha uelewa, zikifuatiwa na aya tatu zinazoainisha uthabiti wa kuendelea.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.30 Maelezo",
+      "before": "Uelewa wa sattva hutofautisha kujihusisha na kujiondoa, kinachopaswa kufanywa na kisichopaswa, hatari na usalama, na kifungo na ukombozi. Haya ndiyo malengo unayoyajua kwa usahihi. Aya hii inafafanua utambuzi kwa uwezo wake wa kutambua tofauti hizi katika mwenendo na mafanikio.",
+      "after": "Uelewa wa sattva hutofautisha kujihusisha na kujiondoa, kinachopaswa kufanywa na kisichopaswa, hatari na usalama, na kifungo na ukombozi. Haya ndiyo malengo unayoyajua kwa usahihi. Aya hii inafafanua utambuzi kwa uwezo wake wa kutambua tofauti hizi katika mwenendo na kufikia lengo.",
+      "reason": "18.30 attainment concerns the stated spiritual goal rather than general success.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.33 Maana",
+      "before": "Uvumilivu usioyumba ambao kwao mtu hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kupitia yoga ni wa sattva, ee Partha.",
+      "after": "Uthabiti wa kuendelea usioyumba ambao kwao mtu hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kupitia yoga ni wa sattva, ee Partha.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.33 Maelezo",
+      "before": "Uvumilivu wa sattva hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kwa uthabiti kupitia yoga isiyoyumba. Lengo la uvumilivu ni nidhamu yake endelevu. Hili linaanza maelezo ya aina tatu ya *dhṛti*, likifuata aina tatu za uelewa.",
+      "after": "Uthabiti wa kuendelea wa sattva hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kwa uthabiti kupitia yoga isiyoyumba. Lengo la uthabiti wa kuendelea ni nidhamu yake endelevu. Hili linaanza maelezo ya aina tatu ya *dhṛti*, likifuata aina tatu za uelewa.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.34 Maana",
+      "before": "Uvumilivu ambao kupitia kwake mtu hushikilia dharma, raha na faida ya mali, huku akiwa na mshikamano na kutafuta matunda yake, ni wa rajas, ee Arjuna.",
+      "after": "Uthabiti wa kuendelea ambao kupitia kwake mtu hushikilia dharma, raha na faida ya mali, huku akiwa na mshikamano na kutafuta matunda yake, ni wa rajas, ee Arjuna.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.34 Maelezo",
+      "before": "Uvumilivu wa rajas hushikilia dharma, raha na faida ya mali huku ukibaki na mshikamano na kutamani matunda yake. Malengo matatu yanatajwa moja kwa moja, na mshikamano na matokeo yake huamua uainishaji. Hili linatofautiana na nidhamu ya yogi isiyoyumba ya 18.33.",
+      "after": "Uthabiti wa kuendelea wa rajas hushikilia dharma, raha na faida ya mali huku ukibaki na mshikamano na kutamani matunda yake. Malengo matatu yanatajwa moja kwa moja, na mshikamano na matokeo yake huamua uainishaji. Hili linatofautiana na nidhamu ya yogi isiyoyumba ya 18.33.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.35 Maana",
+      "before": "Uvumilivu ambao kwao mtu asiye na utambuzi haachi usingizi, hofu, huzuni, kukata tamaa na majivuno ni wa tamas, ee Partha.",
+      "after": "Uthabiti wa kuendelea ambao kwao mtu asiye na utambuzi haachi usingizi, hofu, huzuni, kukata tamaa na majivuno ni wa tamas, ee Partha.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.35 Maelezo",
+      "before": "Uvumilivu wa tamas humfanya mtu asiye na utambuzi abaki ameshikilia usingizi, hofu, huzuni, kukata tamaa na majivuno. Mtu huyo haachi hali hizi. Hili linakamilisha aina tatu za uvumilivu kwa kutaja kile unachokidumisha na ukosefu wa utambuzi unaoandamana nacho.",
+      "after": "Uthabiti wa kuendelea wa tamas humfanya mtu asiye na utambuzi abaki ameshikilia usingizi, hofu, huzuni, kukata tamaa na majivuno. Mtu huyo haachi hali hizi. Hili linakamilisha aina tatu za uthabiti wa kuendelea kwa kutaja kile unachokidumisha na ukosefu wa utambuzi unaoandamana nacho.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.39 Maana",
+      "before": "Furaha inayoidanganya nafsi vyote viwili mwanzoni na katika kuendelea kwake, ikitokana na usingizi, uvivu na kutojali, inaitwa ya tamas.",
+      "after": "Furaha inayoipotosha nafsi vyote viwili mwanzoni na katika kuendelea kwake, ikitokana na usingizi, uvivu na kutojali, inaitwa ya tamas.",
+      "reason": "18.39 happiness deludes the self rather than requiring intentional deception.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.39 Maelezo",
+      "before": "Furaha ya tamas huidanganya nafsi tangu mwanzo na katika kuendelea kwake kote. Inatokana na usingizi, uvivu na kutojali. Krishna anakamilisha uainishaji kwa kutofautisha udanganyifu huu wa kudumu na mianzo na matokeo yanayobadilika ya furaha ya sattva na rajas.",
+      "after": "Furaha ya tamas huipotosha nafsi tangu mwanzo na katika kuendelea kwake kote. Inatokana na usingizi, uvivu na kutojali. Krishna anakamilisha uainishaji kwa kutofautisha upotovu wa ufahamu huu wa kudumu na mianzo na matokeo yanayobadilika ya furaha ya sattva na rajas.",
+      "reason": "18.39 same deluding effect throughout its continuation. 18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.40 Maelezo",
+      "before": "Hakuna kiumbe duniani au miongoni mwa miungu mbinguni kilicho huru kutokana na gunas tatu zilizozaliwa na maumbile. Kauli hii inajumuisha viumbe vya kibinadamu na vya kimungu sawia. Inafunga uainishaji uliotangulia wa maarifa, tendo, watendaji, uelewa, uvumilivu na furaha kabla Krishna hajaeleza wajibu wa varna nne.",
+      "after": "Hakuna kiumbe duniani au miongoni mwa miungu mbinguni kilicho huru kutokana na gunas tatu zilizozaliwa na maumbile. Kauli hii inajumuisha viumbe vya kibinadamu na vya kimungu sawia. Inafunga uainishaji uliotangulia wa maarifa, tendo, watendaji, uelewa, uthabiti wa kuendelea na furaha kabla Krishna hajaeleza wajibu wa varna nne.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.42 Maana",
+      "before": "Utulivu, kujizuia kwa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa uliotimizwa na imani katika mafundisho matakatifu ni kazi ya brahmini inayotokana na asili.",
+      "after": "Utulivu, kujizuia kwa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa unaotokana na utambuzi wa moja kwa moja na imani katika mafundisho matakatifu ni kazi ya brahmini inayotokana na asili.",
+      "reason": "18.42 realised understanding rather than something merely fulfilled.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.42 Maelezo",
+      "before": "Kazi ya brahmini inajumuisha utulivu, udhibiti wa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa uliotimizwa na imani katika mafundisho matakatifu. Krishna anaeleza haya kuwa yanatokana na asili ya brahmini. *Jñāna* na *vijñāna* vinatofautisha maarifa na uelewa uliotimizwa; *āstikya* inataja uthibitisho wa mafundisho matakatifu.",
+      "after": "Kazi ya brahmini inajumuisha utulivu, udhibiti wa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa unaotokana na utambuzi wa moja kwa moja na imani katika mafundisho matakatifu. Krishna anaeleza haya kuwa yanatokana na asili ya brahmini. *Jñāna* na *vijñāna* vinatofautisha maarifa na uelewa unaotokana na utambuzi wa moja kwa moja; *āstikya* inataja uthibitisho wa mafundisho matakatifu.",
+      "reason": "18.42 both vijnana occurrences retain realised understanding and its distinction from jnana.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.43 Maana",
+      "before": "Ujasiri, nguvu, uvumilivu, uwezo, kutokurudi nyuma vitani, ukarimu na uwezo wa kutawala ni kazi ya kshatriya inayotokana na asili.",
+      "after": "Ujasiri, nguvu, uthabiti wa kuendelea, uwezo, kutokurudi nyuma vitani, ukarimu na uwezo wa kutawala ni kazi ya kshatriya inayotokana na asili.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.43 Maelezo",
+      "before": "Kazi ya kshatriya inajumuisha ujasiri, nguvu, uvumilivu, uwezo, kukataa kurudi nyuma vitani, ukarimu na uwezo wa kutawala. Krishna anaeleza haya kuwa yanatokana na asili ya kshatriya. Kutokukimbia vitani ni sehemu bayana ya wajibu wa varna ambayo Arjuna ni wa kundi lake.",
+      "after": "Kazi ya kshatriya inajumuisha ujasiri, nguvu, uthabiti wa kuendelea, uwezo, kukataa kurudi nyuma vitani, ukarimu na uwezo wa kutawala. Krishna anaeleza haya kuwa yanatokana na asili ya kshatriya. Kutokukimbia vitani ni sehemu bayana ya wajibu wa varna ambayo Arjuna ni wa kundi lake.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.45 Maana",
+      "before": "Kwa kujitoa kwa kazi yao wenyewe husika, mtu hufikia ukamilifu. Sikia jinsi yule aliyejizatiti kwa kazi yake mwenyewe anavyofikia ukamilifu.",
+      "after": "Kwa kujitoa kwa kazi yake mwenyewe husika, mtu hufikia ukamilifu. Sikia jinsi yule aliyejizatiti kwa kazi yake mwenyewe anavyofikia ukamilifu.",
+      "reason": "18.45 consistent singular person agreement for the respective own work.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.46 Maana",
+      "before": "Kwa kumwabudu kupitia kazi yake mwenyewe yule ambaye viumbe vyote vinatoka kwake na ambaye haya yote yameenezwa naye, mtu hufikia ukamilifu.",
+      "after": "Kwa kumwabudu kupitia kazi yake mwenyewe yule ambaye viumbe vyote vinatoka kwake na ambaye ameenea katika haya yote, mtu hufikia ukamilifu.",
+      "reason": "18.46 divine pervasion rather than spreading or expanding the world.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.46 Maelezo",
+      "before": "Mtu hufikia ukamilifu kwa kumwabudu, kupitia kazi yake mwenyewe, yule ambaye viumbe vyote vinatoka kwake na ambaye haya yote yameenezwa naye. Hivyo kazi inafanywa kuwa njia ya ibada. Aya hii inaeleza mafanikio yaliyoahidiwa kwa wale waliojitoa kwa wajibu wao husika katika 18.45.",
+      "after": "Mtu hufikia ukamilifu kwa kumwabudu, kupitia kazi yake mwenyewe, yule ambaye viumbe vyote vinatoka kwake na ambaye ameenea katika haya yote. Hivyo kazi inafanywa kuwa njia ya ibada. Aya hii inaeleza kufikia ukamilifu kulikoahidiwa kwa wale waliojitoa kwa wajibu wao husika katika 18.45.",
+      "reason": "18.46 divine pervasion rather than spreading or expanding the world. 18.46 fulfilment promised through own duties rather than generic success.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.49 Maana",
+      "before": "Akiwa na uelewa usio na mshikamano popote, akijitawala mwenyewe na akiwa huru kutokana na tamaa, mtu hufikia kupitia kujinyima ukamilifu wa juu kabisa wa uhuru kutokana na tendo.",
+      "after": "Akiwa na uelewa usio na mshikamano popote, akijitawala mwenyewe na akiwa huru kutokana na tamaa, mtu hufikia kupitia kuacha matendo ukamilifu wa juu kabisa wa uhuru kutokana na tendo.",
+      "reason": "18.49 renunciation rather than austerity; the earlier18.2 definition specifies actions for desired results.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.49 Maelezo",
+      "before": "Krishna anaeleza ukamilifu wa juu kabisa wa uhuru kutokana na tendo, unaofikiwa kupitia kujinyima. Masharti yake ni uelewa usio na mshikamano popote, kujidhibiti na kutokuwepo kwa tamaa. *Naiṣkarmya-siddhi* inataja ukamilifu huu, unaoongoza kwenye maelezo yanayofuata ya kumfikia Brahman.",
+      "after": "Krishna anaeleza ukamilifu wa juu kabisa wa uhuru kutokana na tendo, unaofikiwa kupitia kuacha matendo. Masharti yake ni uelewa usio na mshikamano popote, kujidhibiti na kutokuwepo kwa tamaa. *Naiṣkarmya-siddhi* inataja ukamilifu huu, unaoongoza kwenye maelezo yanayofuata ya kuifikia Brahman.",
+      "reason": "18.49 renunciation rather than austerity; the earlier18.2 definition specifies actions for desired results. 18.49/50 attainment of broad Brahman rather than forcing a personal entity by animate agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.50 Maana",
+      "before": "Jifunze kwa ufupi kutoka kwangu, ee mwana wa Kunti, jinsi yule aliyefikia ukamilifu anavyomfikia Brahman, kilele kikuu cha maarifa.",
+      "after": "Jifunze kwa ufupi kutoka kwangu, ee mwana wa Kunti, jinsi yule aliyefikia ukamilifu anavyoifikia Brahman, kilele kikuu cha maarifa.",
+      "reason": "18.49/50 attainment of broad Brahman rather than forcing a personal entity by animate agreement.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.50 Maelezo",
+      "before": "Krishna anaahidi maelezo mafupi ya jinsi yule aliyefikia ukamilifu anavyomfikia Brahman. Anaita hili kilele kikuu cha maarifa. Aya tatu zinazofuata zinaweka bayana nidhamu na kujinyima ambavyo kupitia kwake mtu anakuwa tayari kutulia katika Brahman.",
+      "after": "Krishna anaahidi maelezo mafupi ya jinsi yule aliyefikia ukamilifu anavyoifikia Brahman. Anaita hili kilele kikuu cha maarifa. Aya tatu zinazofuata zinaweka bayana nidhamu na mambo yanayoachwa ambayo kupitia kwake mtu anakuwa tayari kuimarika katika Brahman.",
+      "reason": "18.50 disciplines and renunciations are not collapsed into austerities. 18.49/50 attainment of broad Brahman rather than forcing a personal entity by animate agreement. 18.50/52/53 establishment in Brahman rather than merely becoming calm or resting.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.51 Maana",
+      "before": "Akiwa amejaliwa uelewa uliotakaswa, akijitawala kupitia uvumilivu, akiachilia vitu vya milango ya fahamu kama vile sauti, na kuweka kando mvuto na chuki—",
+      "after": "Akiwa amejaliwa uelewa uliotakaswa, akijitawala kupitia uthabiti wa kuendelea, akiachilia vitu vya milango ya fahamu kama vile sauti, na kuweka kando mvuto na kutopenda—",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42. 18.51 aversion rather than hatred alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.51 Maelezo",
+      "before": "Mtekelezaji ana uelewa uliotakaswa, anaitawala nafsi kupitia uvumilivu, anaacha vitu vya milango ya fahamu kama vile sauti, na anaachilia mvuto na chuki. Hili linaanza maelezo yanayoendelea hadi 18.53. Nidhamu zilizotajwa zinahusu uelewa, kujizuia na kujiondoa kutoka kwa vitu vya milango ya fahamu.",
+      "after": "Mtekelezaji ana uelewa uliotakaswa, anaitawala nafsi kupitia uthabiti wa kuendelea, anaacha vitu vya milango ya fahamu kama vile sauti, na anaachilia mvuto na kutopenda. Hili linaanza maelezo yanayoendelea hadi 18.53. Nidhamu zilizotajwa zinahusu uelewa, kujizuia na kujiondoa kutoka kwa vitu vya milango ya fahamu.",
+      "reason": "18.26/29/33–35/40/43/51 perseverance is steadfast persistence rather than patience alone; protect actual patience in18.42. 18.51 aversion rather than hatred alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.52 Maana",
+      "before": "—akikaa katika upweke, akila kidogo, akitawala usemi, mwili na akili, akijikita daima katika yoga ya kutafakari na kushika kwa uthabiti kutokuwa na tamaa—",
+      "after": "—akikaa katika upweke, akila kidogo, akitawala usemi, mwili na akili, akijikita daima katika yoga ya kutafakari na kuchukua kwa uthabiti hali ya kutoshikamana—",
+      "reason": "18.52 dispassion involves nonattachment rather than absence of desire alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.52 Maelezo",
+      "before": "Mtekelezaji anaishi katika upweke, anakula kidogo, anazuia usemi, mwili na akili, anabaki amejitoa kwa kutafakari, na anashika kutokuwa na tamaa. Haya ni masharti ya maisha na mazoezi yaliyoongezwa kwenye maelezo yaliyoanzishwa katika 18.51. Yanaendeleza maelezo ya kuwa tayari kutulia katika Brahman.",
+      "after": "Mtekelezaji anaishi katika upweke, anakula kidogo, anazuia usemi, mwili na akili, anabaki amejitoa kwa kutafakari, na anachukua hali ya kutoshikamana. Haya ni masharti ya maisha na mazoezi yaliyoongezwa kwenye maelezo yaliyoanzishwa katika 18.51. Yanaendeleza maelezo ya kuwa tayari kuimarika katika Brahman.",
+      "reason": "18.52 same dispassion as a practice, distinct from merely not craving. 18.50/52/53 establishment in Brahman rather than merely becoming calm or resting.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.53 Maana",
+      "before": "—akiachilia ubinafsi, nguvu ya kutawala, kiburi, tamaa, hasira na umiliki, akiwa huru kutokana na \"yangu\" na akiwa na amani, mtu anakuwa tayari kutulia katika Brahman.",
+      "after": "—akiachilia hisia ya “mimi”, nguvu ya kutawala kwa mabavu, kiburi, tamaa, hasira na tabia ya kudai vitu kuwa vyake, akiwa huru kutokana na \"yangu\" na akiwa na amani, mtu anakuwa tayari kuimarika katika Brahman.",
+      "reason": "18.53 egoism concerns the I-sense rather than selfishness alone. 18.53 domineering power is distinct from the positively prescribed capacity to govern in18.43. 18.53 possessiveness is an attitude rather than property ownership. 18.50/52/53 establishment in Brahman rather than merely becoming calm or resting.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.53 Maelezo",
+      "before": "Mtekelezaji anaacha ubinafsi, nguvu ya kutawala, kiburi, tamaa, hasira na umiliki. Akiwa huru kutokana na dai la \"yangu\" na akiwa na amani, mtu kama huyo anakuwa tayari kutulia katika Brahman. Hili linakamilisha sentensi ya 18.51–53.",
+      "after": "Mtekelezaji anaacha hisia ya “mimi”, nguvu ya kutawala kwa mabavu, kiburi, tamaa, hasira na tabia ya kudai vitu kuwa vyake. Akiwa huru kutokana na dai la \"yangu\" na akiwa na amani, mtu kama huyo anakuwa tayari kuimarika katika Brahman. Hili linakamilisha sentensi ya 18.51–53.",
+      "reason": "18.53 egoism concerns the I-sense rather than selfishness alone. 18.53 domineering power is distinct from the positively prescribed capacity to govern in18.43. 18.53 possessiveness is an attitude rather than property ownership. 18.50/52/53 establishment in Brahman rather than merely becoming calm or resting.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.54 Maana",
+      "before": "Akiwa ametulia katika Brahman, mwenye nafsi safi na tulivu, mtu hahuzuniki wala hatamani. Akiwa sawa kwa viumbe vyote, hufikia ibada kuu kwangu.",
+      "after": "Akiwa ameimarika katika Brahman, mwenye nafsi yenye uwazi na utulivu, mtu hahuzuniki wala hatamani. Akiwa sawa kwa viumbe vyote, hufikia ibada kuu kwangu.",
+      "reason": "18.54 clear and serene self rather than adding purification in place of clarity. 18.54 established in Brahman rather than only calm there.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.54 Maelezo",
+      "before": "Yule aliyetulia katika Brahman ni mtulivu, hahuzuniki wala hatamani, na anawatendea viumbe vyote kwa usawa. Krishna anasema kuwa mtu kama huyo hufikia ibada kuu kwake. Aya hii inaunganisha hali ya utambuzi wa Brahman na kufikiwa kwa ibada ya juu kabisa.",
+      "after": "Yule aliyeimarika katika Brahman ni mtulivu, hahuzuniki wala hatamani, na anawaona viumbe vyote kwa usawa. Krishna anasema kuwa mtu kama huyo hufikia ibada kuu kwake. Aya hii inaunganisha hali ya utambuzi wa Brahman na kufikiwa kwa ibada ya juu kabisa.",
+      "reason": "18.54 regards all beings equally rather than adding a requirement for identical treatment. 18.54 same establishment sense in the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.55 Maana",
+      "before": "Kupitia ibada, mtu hunijua kwa kweli—mimi ni nani na mimi ni mkuu kiasi gani. Kisha, akinijua katika ukweli, huingia ndani yangu baada ya hapo.",
+      "after": "Kupitia ibada, mtu hunijua kwa kweli—mimi ni nani na mimi ni mkuu kiasi gani. Kisha, akinijua kwa hakika, huingia ndani yangu baada ya hapo.",
+      "reason": "18.55 in truth qualifies knowing, rather than a location within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.55 Maelezo",
+      "before": "Kupitia ibada, mtu humjua Krishna katika ukweli—yeye ni nani na ukuu wake. Baada ya kumjua kwa njia hii, huingia ndani yake. Aya hii inataja mfuatano wa ibada, maarifa ya kweli na kuingia ndani ya Krishna, ikiendeleza ahadi ya ibada kuu katika 18.54.",
+      "after": "Kupitia ibada, mtu humjua Krishna kwa hakika—yeye ni nani na ukuu wake. Baada ya kumjua kwa njia hii, huingia ndani yake. Aya hii inataja mfuatano wa ibada, maarifa ya kweli na kuingia ndani ya Krishna, ikiendeleza ahadi ya ibada kuu katika 18.54.",
+      "reason": "18.55 in truth qualifies knowing, rather than a location within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.56 Maelezo",
+      "before": "Krishna anasema kuwa hata mtu anayeendelea kufanya matendo yote hufikia hali ya milele, isiyoangamia kwa kukimbilia kwake. Mafanikio hayo huja kupitia neema yake. Hili linaweka kukimbilia na neema katikati ya ahadi huku likibakiza bayana utekelezaji wa tendo.",
+      "after": "Krishna anasema kuwa hata mtu anayeendelea kufanya matendo yote hufikia hali ya milele, isiyoangamia kwa kukimbilia kwake. Kufikia hali hiyo kunatokana na neema yake. Hili linaweka kukimbilia na neema katikati ya ahadi huku likibakiza bayana utekelezaji wa tendo.",
+      "reason": "18.56 attainment of the eternal imperishable state rather than general success.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.58 Maana",
+      "before": "Ukiwa na umakini wako kwangu, utavuka magumu yote kupitia neema yangu. Lakini ikiwa, kupitia ubinafsi, utakataa kusikiliza, utapotea.",
+      "after": "Ukiwa na umakini wako kwangu, utavuka magumu yote kupitia neema yangu. Lakini ikiwa, kwa kutanguliza hisia ya “mimi”, utakataa kusikiliza, utapotea.",
+      "reason": "18.58 egoistic refusal concerns I-sense rather than selfishness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.58 Maelezo",
+      "before": "Krishna anaahidi kuwa, akili ikiwa imeelekezwa kwake, Arjuna atavuka magumu yote kupitia neema yake. Pia anaonya kuwa kukataa kusikiliza kupitia ubinafsi kutaleta maangamizi. Aya hii inataja matokeo yote mawili: ukombozi kupitia ibada na neema, na uharibifu kupitia kukataa kwa ubinafsi.",
+      "after": "Krishna anaahidi kuwa, akili ikiwa imeelekezwa kwake, Arjuna atavuka magumu yote kupitia neema yake. Pia anaonya kuwa kukataa kusikiliza kwa kutanguliza hisia ya “mimi” kutaleta maangamizi. Aya hii inataja matokeo yote mawili: ukombozi kupitia ibada na neema, na uharibifu kupitia kukataa kwa kutanguliza “mimi”.",
+      "reason": "18.58 egoistic refusal concerns I-sense rather than selfishness alone. 18.58 preserve egoistic refusal and the literal destruction outcome.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.59 Maana",
+      "before": "Ikiwa, ukitegemea ubinafsi, unafikiri, \"Sitapigana,\" azimio lako hilo ni bure. Asili yako itakusukuma.",
+      "after": "Ikiwa, ukitegemea hisia ya “mimi”, unafikiri, \"Sitapigana,\" azimio lako hilo ni bure. Asili yako itakusukuma.",
+      "reason": "18.59 reliance on egoism rather than selfishness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.59 Maelezo",
+      "before": "Krishna anaita azimio la ubinafsi \"Sitapigana\" kuwa ni bure. Asili ya Arjuna itamsukuma kutenda. Kukataa kulikotajwa katika 2.9 kunajibiwa moja kwa moja hivi: Krishna anasema kuwa asili ya Arjuna mwenyewe itashinda uamuzi huo.",
+      "after": "Krishna anaita azimio linalotokana na hisia ya “mimi” \"Sitapigana\" kuwa ni bure. Asili ya Arjuna itamsukuma kutenda. Kukataa kulikotajwa katika 2.9 kunajibiwa moja kwa moja hivi: Krishna anasema kuwa asili ya Arjuna mwenyewe itashinda uamuzi huo.",
+      "reason": "18.59 same egoistic resolution not to fight.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.60 Maana",
+      "before": "Ukifungwa na kazi yako mwenyewe inayotokana na asili yako, ee mwana wa Kunti, utafanya hata bila kupenda kile ambacho, kupitia udanganyifu, sasa hutaki kufanya.",
+      "after": "Ukifungwa na kazi yako mwenyewe inayotokana na asili yako, ee mwana wa Kunti, utafanya hata bila kupenda kile ambacho, kupitia upotovu wa ufahamu, sasa hutaki kufanya.",
+      "reason": "18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.60 Maelezo",
+      "before": "Arjuna amefungwa na kazi inayotokana na asili yake mwenyewe. Krishna anasema kuwa atafanya, hata bila kupenda, kile ambacho sasa anakikataa kupitia udanganyifu. Aya hii inaendeleza dai la 18.59 kuwa asili yake itamlazimisha kupigana.",
+      "after": "Arjuna amefungwa na kazi inayotokana na asili yake mwenyewe. Krishna anasema kuwa atafanya, hata bila kupenda, kile ambacho sasa anakikataa kupitia upotovu wa ufahamu. Aya hii inaendeleza dai la 18.59 kuwa asili yake itamlazimisha kupigana.",
+      "reason": "18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.62 Maana",
+      "before": "Kimbilia kwake pekee kwa nafsi yako yote, ee mzawa wa Bharata. Kupitia neema yake, utafikia amani kuu na hali ya kudumu.",
+      "after": "Kimbilia kwake pekee kwa nafsi yako yote, ee mzao wa Bharata. Kupitia neema yake, utafikia amani kuu na hali ya kudumu.",
+      "reason": "18.62 individual descendant rather than native inhabitant.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.66 Maelezo",
+      "before": "Krishna anaamuru kuachilia dharma zote na kukimbilia kwake pekee, akiahidi ukombozi kutoka kwa dhambi zote. Shankara anasoma kuachilia huko kupitia kuacha matendo na kutulia katika maarifa ya nafsi. Ramanuja anaeleza kusalimisha utendaji na matunda huku ukitekeleza wajibu uliowekwa wakfu, na pia kuacha ibada nzito za malipizi kwa kumtegemea Bwana. Krishna anahitimisha, \"Usihuzunike.\" [3]",
+      "after": "Krishna anaamuru kuachilia dharma zote na kukimbilia kwake pekee, akiahidi ukombozi kutoka kwa dhambi zote. Shankara anasoma kuachilia huko kupitia kuacha matendo na kuimarika katika maarifa ya nafsi. Ramanuja anaeleza kusalimisha hali ya kuwa mtendaji pamoja na matunda huku ukitekeleza wajibu uliowekwa wakfu, na pia kuacha ibada nzito za malipizi kwa kumtegemea Bwana. Krishna anahitimisha, \"Usihuzunike.\" [3]",
+      "reason": "18.66 Ramanuja surrender of agency/doerhood and fruits while performing dedicated duties, not surrender of performance itself. 18.66 Shankara establishment in self-knowledge rather than mere calm.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.71 Maana",
+      "before": "Hata mtu anayeyasikia kwa imani na bila uadui, akiwa amekombolewa, atafikia ulimwengu uliobarikiwa wa wale ambao matendo yao yana stahili.",
+      "after": "Hata mtu anayeyasikia kwa imani na bila uadui, akiwa amekombolewa, atafikia malimwengu yaliyobarikiwa wa wale ambao matendo yao yana thawabu.",
+      "reason": "18.71 blessed WORLDS is plural in both blocks. 18.71 deeds possess religious merit rather than merely deservingness.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.71 Maelezo",
+      "before": "Hata yule anayesikia mazungumzo haya kwa imani na bila uadui atakombolewa na kufikia ulimwengu uliobarikiwa wa wale wanaofanya matendo yenye stahili. Krishna anapanua ahadi hiyo kwa msikilizaji. Imani na kutokuwepo kwa utafutaji wa makosa wa kiuadui ndivyo sifa zinazotajwa hapa.",
+      "after": "Hata yule anayesikia mazungumzo haya kwa imani na bila uadui atakombolewa na kufikia malimwengu yaliyobarikiwa wa wale wanaofanya matendo yenye thawabu. Krishna anapanua ahadi hiyo kwa msikilizaji. Imani na kutokuwepo kwa utafutaji wa makosa wa kiuadui ndivyo sifa zinazotajwa hapa.",
+      "reason": "18.71 blessed WORLDS is plural in both blocks. 18.71 same meritorious religious deeds in the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.72 Maana",
+      "before": "Ee Partha, je, umesikia haya kwa umakini uliolenga nukta moja? Je, mshangao wako uliozaliwa na ujinga umeangamizwa, ee Dhananjaya?",
+      "after": "Ee Partha, je, umesikia haya kwa umakini uliolenga nukta moja? Je, mkanganyiko wako uliozaliwa na ujinga umeangamizwa, ee Dhananjaya?",
+      "reason": "18.72 bewilderment born of ignorance, not amazement or wonder.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.72 Maelezo",
+      "before": "Krishna anauliza ikiwa Arjuna amesikiliza kwa umakini usiogawanyika na ikiwa udanganyifu wake uliozaliwa na ujinga umeangamizwa. Swali hili linarudi kwenye mkanganyiko kuhusu dharma ambao Arjuna aliutangaza katika 2.7. Jibu la Arjuna katika aya inayofuata linaeleza kile ambacho mafundisho yametimiza.",
+      "after": "Krishna anauliza ikiwa Arjuna amesikiliza kwa umakini usiogawanyika na ikiwa upotovu wa ufahamu wake uliozaliwa na ujinga umeangamizwa. Swali hili linarudi kwenye mkanganyiko kuhusu dharma ambao Arjuna aliutangaza katika 2.7. Jibu la Arjuna katika aya inayofuata linaeleza kile ambacho mafundisho yametimiza.",
+      "reason": "18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.73 Maana",
+      "before": "Arjuna alisema: Udanganyifu wangu umeondoka, na kupitia neema yako nimepata tena kumbukumbu, ee Achyuta. Ninasimama imara, huru kutokana na shaka. Nitafanya unalosema.",
+      "after": "Arjuna alisema: Upotovu wa ufahamu wangu umeondoka, na kupitia neema yako nimepata tena kumbukumbu, ee Achyuta. Ninasimama imara, huru kutokana na shaka. Nitafanya unalosema.",
+      "reason": "18.25/73 same delusion sense, without changing actual deceit in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.73 Maelezo",
+      "before": "Arjuna anasema kuwa udanganyifu wake umeangamizwa, kuwa kumbukumbu imerudi kupitia neema ya Krishna, na kuwa yuko imara na huru kutokana na shaka. Anatangaza, \"Nitafanya unalosema.\" Jibu lake linageuza kukataa kwake kwa awali kupigana.",
+      "after": "Arjuna anasema kuwa upotovu wa ufahamu wake umeangamizwa, kuwa kumbukumbu imerudi kupitia neema ya Krishna, na kuwa yuko imara na huru kutokana na shaka. Anatangaza, \"Nitafanya unalosema.\" Jibu lake linageuza kukataa kwake kwa awali kupigana.",
+      "reason": "18.4/7/25/39/60/72/73 delusion concerns mistaken understanding, not deliberate deception; preserve actual deceitful in18.28.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVIII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVIII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).",
+      "reason": "Source2: original English writing, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "3. **Fafanuzi asilia za Kisanskriti kuhusu Sura ya 18.** Shankara na Ramanuja wanatoa usomaji tofauti wa utendaji, umoja unaoonekana kupitia maarifa, na kuachilia katika 18.66. Maelezo ya ulinganisho yanabainisha tofauti hizo badala ya kuzichukulia kama fundisho moja. [Fafanuzi za Sura ya 18](https://www.bhagavadgita.eu/en/?cat=7); [visababishi vitano, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [utendaji, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [maarifa, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [kukimbilia, 18.66](https://www.bhagavadgita.eu/en/?p=5529).\n",
+      "after": "3. **Fafanuzi asilia za Kisanskriti kuhusu Sura ya 18.** Shankara na Ramanuja wanatoa usomaji tofauti wa kuwa mtendaji, umoja unaoonekana kupitia maarifa, na kuachilia katika 18.66. Maelezo ya ulinganisho yanabainisha tofauti hizo badala ya kuzichukulia kama fundisho moja. [Fafanuzi za Sura ya 18](https://www.bhagavadgita.eu/en/?cat=7); [visababishi vitano, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [kuwa mtendaji, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [maarifa, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [kukimbilia, 18.66](https://www.bhagavadgita.eu/en/?p=5529).\n",
+      "reason": "Source3 agency means doerhood, not merely performance. Source3 agency link label; exact source URL retained.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared ALL78 FULL Meaning/Explanation pairs in untruncated paired ranges1–13,14–26,27–39,40–52,53–65,66–78, complete metadata/title/excerpt/tags/introduction and all3 full Sources. Exact nonoverlapping paragraph corrections held unapplied. English and Swahili manuscript sources unchanged; no compiler/hash test substituted for semantic review and no chapter counted fully verified yet.",
+    "18.1–13 preserve SAMNYASArenunciation distinctTYAGArelinquishment;samnyasalayingasideACTIONSUNDERTAKENFORDESIREDRESULTS vsTYAGAALLACTIONFRUITS notconflatedwithAUSTERITY/Englishdefinitionsbothseparate.18.3 reportsTWOVIEWS actionFAULTSABANDON vsSACRIFICEGIVINGAUSTERITYCONTINUE;18.4 THREEFOLDsettledjudgement TIGERAMONGMEN notlion;18.5–6 ALLTHREEpurifyingpracticesPERFORMNOTABANDON yetATTACHMENTFRUITSrelinquish together,actualAUSTERITYnotonlyselfrestraint.18.7 PRESCRIBEDACTIONABANDONMENTNOTFITTING/DELU SIONTAMASIC,18.8 painfulBODILYHARDSHIPfearRAJASIC/NOFRUITTRUErelinquishment,18.9 OUGHTDOPRESCRIBEDACTION WITHOUTATTACHMENTFRUIT SATTVIC dutycontinues,18.10 CLARITYDISCERNMENTNODOUBT NOHATEDISAGREEABLE NOCLINGAGREEABLE/AVERSIONbroaderthanHATEinE,18.11 EMBODIEDCANNOTABANDONALLACTS→FRUITRELINQUISHERrenouncer,18.12 ALLTHREEUNWANTEDWANTEDMIXEDFRUITS AFTERDEATH onlyNONRELINQUISHED NEVERRENOUNCERS notmereascetics,18.13 EXACTFIVECAUSES conclusiveSANKHYA notchronologicalLASTanalysis.",
+    "18.14–26 retain ALLFIVE BODYBASISAGENTVARIOUSINSTRUMENTSVARIOUSEFFORTS inclVITALBREATHFUNCTIONS DIVINEFIFTH/DAIVA divinePRESIDINGPOWERS ORLORDGOVERNANCE bothnotflattened,18.15 EVERYBODY SPEECHMIND act RIGHTOROPPOSITE allfivecauses/notjuststartingact,18.16 ISOLATEDSELFALONEAGENTrejected UNCULTIVATEDUNDERSTANDING→NOTTRUESEEING,18.17 NOEG OICICLAIM UNSTAINEDUNDERSTANDING evenACTUALLYKILLINGTHESEPEOPLE NEITHERKILLSNORBOUND actualwarclaimunsanitised;ShankaraULTIMATENONAGENCY vsRamanujaINDIVIDUALAGENCYDEPENDENTINDWELLINGLORD BOTHdistinctnotcollapsedperformance.18.18 KNOWLEDGEKNOWNKNOWER tripleIMPULSE vsINSTRUMENTACTIONAGENT tripleCONSTITUTION distinct,18.19 EACHKNOWLEDGEACTIONAGENTTHREEGUNAS,18.20 SATTVICONEIMPERISHABLEREALITYALLBEINGSUNDIVIDEDamidDIVISIONS/ShankaraONESELF vsRamanujaCOMMONIMPERISHABLENATUREINDIVIDUALSELVES BOTHalreadyfaithful;18.21 RAJASICMANYDISTINCTSEPARATEREALITIES,18.22 TAMASICLIMITEDFRAGMENTASWHOLE NOSOUNDREASON NOGRASPREALITYFINITESCOPE allcriteria.18.23 PRESCRIBEDUNATTACHED NOATTRACTIONAVERSION NOFRUITDESIRE,18.24 DESIREDOBJECTSORICLAIM withMUCHSTRAIN notplainunqualifiedeffort,18.25 DELUSION andDISREGARDCONSEQUENCELOSSINJURYbroadnotwoundonly CAPACITY allfour,18.26 AGENTNOATTACHMENTNOEGOBOAST PERSISTENCEENTHUSIASM SUCCESSFAILUREUNCHANGED notjustpatience.",
+    "18.27–39 retain RAJASICAGENTATTACHEDFRUITSEEKERGREEDYnotmeredesire INJURIOUSIMPURE ELATIONSORROW/noexcessive-onlyrestriction,18.28 ALL EIGHTUNCOLLECTEDMENTALCOMPOSURE UNCULTIVATEDdevelopment OBSTINATE DECEITFUL(actualfraudretained)MALICIOUSLAZYDESPONDENTENDLESSDELAY,18.29 EACHBUDDHIUNDERSTANDINGDHRITIPERSEVERANCE THREEFORMSFULLSEPARATE notphysicalseparation.18.30 SATTVICcorrectENGAGEMENTWITHDRAWAL SHOULDNOTDO DANGERSECURITY BONDAGELIBERATION fourpairs,18.31 RAJASICINACCURATEdharmaadharmashouldnotdo versus18.32 TAMASICACTUALREVERSALALLadharmaASdharmaDARKNESS bothdifferenterrorlevels retained.18.33 unwaveringPERSISTENCE holdsALLACTIVITIESMINDVITALBREATHSSENSESthroughYOGA notonlypatientendurance;18.34 RAJASICDHRITI holdsDHARMAPLEASUREMATERIALGAIN attachedFRUITS;18.35 TAMASICUNDISCERNING WILLNOTLETSLEEPFEARGRIEFDESPONDENCYCONCEITGO allfive/norewriteasvirtuouspatience.18.36 THREEHAPPINESSlearnDELIGHTPRACTICE ENDSUFFERING,18.37 SATTVICPOISONFIRSTNECTARRESULT SELFUNDERSTANDINGCLARITY,18.38 RAJASICSENSEOBJECTCONTACTNECTARFIRSTPOISONRESULT exactreversal,18.39 TAMASICDELU DINGSELFBOTHBEGINNINGCONTINUATION fromSLEEPLAZINESSHEEDLESSNESS allthree/notonlystartorend.",
+    "18.40–52 retain NOBEINGEARTHORGODSHEAVENFREEALLTHREEGUNAS allhuman/divine universally/THENFOURVARNADUTIES.18.41 BRAHMINKSHATRIYAVAISHYASHUDRA GUNASOWNNATURESVABHAVA divisionsliteralnotmodernised,18.42 BRAHMIN allNINECALMSENSECONTROL AUSTERITYPURITYPATIENCE(protecteduvumilivu hereunlikeperseverance)STRAIGHTFORWARDKNOWLEDGEREALISEDUNDERSTANDINGnotfulfilled SACREDTEACHINGTRUST/JNANAVIJNANAASTIKYA distinct,18.43 KSHATRIYA allSEVENCOURAGEVIGOURPERSEVERANCECAPABILITY NOTRETREATBATTLEGENEROSITYGOVERNINGABILITY literalassignedroleandArjunabattleobligation,18.44 VAISHYAAGRICULTURECATTLETENDINGTRADE SHUDRASERVICE bothOWNNATURE/workassignmentnotapologeticreframe,18.45 respectiveOWNWORKDEVOTED→FULFILMENT,18.46 WORSHIPthroughOWNWORK beingFROMWHOMALL andHEPERVADESALL notworldexpansion/fulfilmentnotgenericsuccess,18.47 OWNDHARMAIMPERFECTBETTEROTHERWELL/DONATUREWORKNOSIN literalcomparison,18.48 BORNOWNNATUREWORKFAULTSNOTABANDON/ALLundertakingsFAULTcoverFIRE SMOKE,18.49 EVERYWHEREUNATTACHEDUNDERSTANDING SELFMASTERYNOCRAVING RENUNCIATION(notAUSTERITY)→HIGHESTNAISHKARMYAFULFILMENT notmereinactivity,18.50 FULFILLED→BRAHMANsupremeKNOWLEDGECULMINATION broadnotforcedpersonalagreement/nextdisciplinesRENUNCIATIONSnotascetic-only,18.51 PURIFIEDUNDERSTANDING SELFCONTROLTHROUGHPERSISTENCE SOUNDothersenseOBJECTSgivenup ATTRACTIONAVERSION,18.52 SOLITUDE LIGHTEATING SPEECHBODYMINDgoverned ALWAYSMEDITATIONFIRMDISPASSIONnonattachmentnotdesireabsenceonly allconditions.",
+    "18.53–65 retain SIXEG OISMIsense DOMINEERINGPOWERnotordinarygoverningability ARROGANCEDESIREANGER POSSESSIVENESSattitudenotmaterialproperty/freeMINEPEACE→FITESTABLISHBRAHMAN notalreadyestablishednorjustresting,18.54 ESTABLISHEDBRAHMAN CLEARandSERENEselfnotreplaceclaritywithpurity NOGRIEFN OCRA VING EQUALREGARDALLnotrequireidenticalacts→SUPREMEDEVOTION,18.55 DEVOTION→TRUEKNOWWHOANDGREATNESS→THENENTERME inTRUTHqualifiesknowingnotlocative,18.56 EVENALWAYSALLACTIONSCONTINUE REFUGEME GRACE→ETERNALIMPERISHABLESTATE notgenericworldlysuccess,18.57 MENTALLYALLACTIONSTRUSTME HIGHESTAIMBUDDHIYOGAATTENTIONCONSTANT allcommands,18.58 ATTENTIONMEGRACEALLDIFFICULTIESCROSS vsEGOREFUSAL→LOSTRUINDESTRUCTION bothliteraloutcomes,18.59 I WILLNOTFIGHT EGORESOLUTIONFUTILE OWN NATUREIMPELS/2.9refusalanswer,18.60 OWNWORKOWNNATUREBOUND evenUNWILLINGwillDO whatDELU SIONNOWREFUSES noaddedvoluntarinesscaveat,18.61 LORDALLHEARTS ALLBEINGSREVOLVEMAYA MOUNTEDMECHANISM/MdirectmountedvsEASIFalreadyfaithful notworldasmeresubjectiveillusion,18.62 HIMALONE WHOLEBEING REFUGEDESCENDANTBHARATA GRACEHIGHESTPEACEABIDINGSTATE,18.63 KNOWLEDGEMORESECRETSECRET REFLECTFULL THENACTASCHOOSE juxtapositionwithnaturecompulsionnotrewritten,18.64 DEEPLYDEARsupremeMOSTSECRETWORDforYOURGOOD,18.65 FOURMINDDEVOTEEWORSHIPBOW COME MEALONETRUEPROMISEDEAR/repeat9.34. No doctrinaltensionharmonised.",
+    "18.66–78 retain ALLDHARMASRELINQUISH MEALONEREFUGE I LIBERATEALLWRONGDOINGDONOTGRIEVE;Mwrongdoing/EALLSINSdistinctionpreserved/ShankaraABANDONACTIONS ESTABLISHSELFKNOWLEDGE vsRamanujaSURRENDERAGENCYFRUITSWHILEDEDICATEDDUTIESCONTINUE plusABANDONBURDENSOMEEXPIATORYRITES RELYONLORD BOTHreadingsnotflattened/Source3.18.67 actualAUSTERITYkujinyima protected/FOURTRANSMISSIONBANS NOAUSTERITY NODEVOTION UNWILLINGLISTEN FINDSFAULTME NEVERTEACH noomittedorsoftenedban,18.68 HIGHESTSECRETAMONGDEVOTEES HIGHESTDEVOTION→CERTAINCOME notgenericunqualifiedteachingreward,18.69 NONEHUMANSDEARERSERVICENOEARTHWILLBEDEARER teacherbothpresentfuture,18.70 STUDYDHARMICDIALOGUEK RISHNAJUDGEMENT→KNOWLEDGESACRIFICEWORSHIP,18.71 EVENHEARFAITHNOHOSTILITY FREE→BLESSEDWORLDSpluralnotone/RELIGIOUSMERITORIOUSDEEDSnotgenerald eservingness andlistenerqualifiersboth,18.72 SINGLEPOINTATTENTIONQUESTION IGNORANCEBORNBEWILDERMENTnotAMAZEMENTdestroyed/2.7dharmaCONFUSION,18.73 ARJUNADELU SIONGONEGRACEREMEMBRANCE FIRMNODOUBTWILLDOYOURSAY reversesearlierbattleREFUSAL,18.74 SANJAYADHRITARASHTRAframe WONDROUSDIALOGUEVASUDEVAPARTHAHAIRSTAND,18.75 VYASAGRACE DIRECTKRISHNAHIMSELFLORDYOGASECRET transmissionallnames,18.76 REPEATEDREMEMBRANCESACRETDIALOGUE REPEATEDJOY,18.77 REPEATEDHARIEXCEEDINGWONDROUSUNIVERSALFORMCH11AMAZEMENTRENEWEDJOY (actualamazementmshangao retainedhereunlike72bewilderment),18.78 KRISHNALORDYOGAPARTHABOWPRESENT→FORTUNEVICTORYFLOURISHINGSTEADFASTRIGHTPOLICY SANJAYACONVICTION/ArjunaARMEDACTIONliteral. All historicalduties, killings, punishments, hierarchy, sourcequalifiers andtheologicaldifferencespreserved.",
+    "All3 complete Sources retain pinnedSanskritrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/noMODERNupstreamtranslationcommentaryimports/Unlicense,Telang1882SBEVIIIChapterXVIIIpublicdomaincomparison/originalENGLISHauthorshipnonreproduction,originalShankaraRamanujaSanskritdistinctAGENCY UNITYKNOWLEDGEand18.66relinquishment/readingsnotONEdoctrine/exactchapterURLandfive18.14/16/20/66referenceURLs. General tiger word sense checked only in TUKI UniversityofDarEsSalaam dictionary https://swahili-dictionary.com/english-swahili/tiger_tiger (striped big cat); manuscript wording authored directly from supplied English, no external Gita translation/commentary copied and no translation API/browser translation used. Every manuscript URL/digit/citation/sourceHash/textSourceHash/verseID/metadataidentifier unchanged. Correctionsheldunapplied; sourceunchanged andnotcountedasverified."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

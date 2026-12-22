@@ -1,0 +1,242 @@
+{
+  "language": "sw",
+  "chapter": 5,
+  "versePairs": 29,
+  "comparedVersePairs": 29,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9",
+    "5.10",
+    "5.11",
+    "5.12",
+    "5.13",
+    "5.14",
+    "5.15",
+    "5.16",
+    "5.17",
+    "5.18",
+    "5.19",
+    "5.20",
+    "5.21",
+    "5.22",
+    "5.23",
+    "5.24",
+    "5.25",
+    "5.26",
+    "5.27",
+    "5.28",
+    "5.29"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "translationFile": "content/translations/sw/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationSha256BeforeCorrections": "9800c9b068942e38c3859275e41e4751db04002a1083bff9e4ed4f5995e8fa01",
+  "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Sura ya 5: kujinyima ndani ya matendo'\nexcerpt: >-\n  Maana asilia na maelezo ya kimuktadha ya aya zote 29 kuhusu kujinyima,\n  mtazamo sawa na uhuru wa ndani.\nscriptureChapterFor: bhagavad-gita\nchapter: 5\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: be91a622f3603e49e937763a545a66c30e327139597c525b33c0ffd7692f5296\nsourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Sura ya 5: kuachilia ndani ya matendo'\nexcerpt: >-\n  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 29 kuhusu kuachilia,\n  mtazamo sawa na uhuru wa ndani.\nscriptureChapterFor: bhagavad-gita\nchapter: 5\ntags:\n  - Bhagavad Gita\n  - Kisanskriti\n  - Falsafa\ntextSourceHash: be91a622f3603e49e937763a545a66c30e327139597c525b33c0ffd7692f5296\nsourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091\n---",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29. Identify original English prose and its Swahili translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Arjuna anauliza kama kujinyima au yoga ya matendo ni bora zaidi. Krishna anaisifu yote miwili lakini anaiita karma-yoga kuwa bora zaidi, kisha anaeleza kujinyima, kutokuwa mtendaji na uhuru kutokana na matunda ya matendo. Sura hii inaeleza mtazamo sawa, kuachana na furaha katika anasa za hisi, na ukombozi ndani ya Brahman. Inahitimisha Krishna akijitambulisha kama mfurahiaji wa dhabihu na kujinyima kwa juhudi, Bwana wa malimwengu yote na rafiki wa viumbe vyote.",
+      "after": "Arjuna anauliza kama kuachilia au yoga ya matendo ni bora zaidi. Krishna anaisifu yote miwili lakini anaiita karma-yoga kuwa bora zaidi, kisha anaeleza kuachilia, kutokuwa mtendaji na uhuru kutokana na matunda ya matendo. Sura hii inaeleza mtazamo sawa, kuachana na furaha katika starehe za hisi, na ukombozi ndani ya Brahman. Inahitimisha Krishna akijitambulisha kama mfurahiaji wa dhabihu na kujinyima kwa juhudi, Bwana wa malimwengu yote na rafiki wa viumbe vyote.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29. Sensory pleasures and contact-born enjoyments are not restricted to luxury or excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "after": "Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]",
+      "reason": "Meaning follows approved English rather than an independent direct Sanskrit rendition. Attribute the translated English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.1 Maana",
+      "before": "Arjuna alisema: Krishna, unasifu kujinyima kwa matendo na pia yoga. Niambie kwa yakini ni ipi kati ya hizi mbili iliyo bora zaidi.",
+      "after": "Arjuna alisema: Krishna, unasifu kuachilia kwa matendo na pia yoga. Niambie kwa yakini ni ipi kati ya hizi mbili iliyo bora zaidi.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.1 Maelezo",
+      "before": "Swali hili linarudi katika umbo lililolenga zaidi baada ya Sura ya 4. Arjuna amesikia kwamba maarifa huteketeza matendo na kwamba anapaswa kuinuka katika yoga, hivyo anauliza tena jinsi kujinyima na shughuli zenye nidhamu vinavyopatana. Anatafuta uamuzi wa kivitendo, si tu kukubaliana kwamba vyote viwili vina thamani. Jibu la sura hii litafafanua kile kinachoachwa mtu anapotenda kwa uelewa.",
+      "after": "Swali hili linarudi katika umbo lililolenga zaidi baada ya Sura ya 4. Arjuna amesikia kwamba maarifa huteketeza matendo na kwamba anapaswa kuinuka katika yoga, hivyo anauliza tena jinsi kuachilia na shughuli zenye nidhamu vinavyopatana. Anatafuta uamuzi wa kivitendo, si tu kukubaliana kwamba vyote viwili vina thamani. Jibu la sura hii litafafanua kile kinachoachwa mtu anapotenda kwa uelewa.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.2 Maana",
+      "before": "Bwana alisema: Kujinyima na nidhamu ya matendo vyote viwili huongoza kwenye wema mkuu. Hata hivyo, kati ya hivi viwili, nidhamu ya matendo ni bora kuliko kujinyima matendo.",
+      "after": "Bwana alisema: Kuachilia na nidhamu ya matendo vyote viwili huongoza kwenye wema mkuu. Hata hivyo, kati ya hivi viwili, nidhamu ya matendo ni bora kuliko kuachilia matendo.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.2 Maelezo",
+      "before": "Krishna anakiri lengo la ukombozi la mielekeo yote miwili huku akimpa Arjuna chaguo dhahiri. Aya zinazofuata zinaeleza sababu: uhuru wa ndani unaofaa kujinyima ni mgumu kuuthibitisha bila nidhamu, ilhali matendo yanaweza kuandaa na kudhihirisha uhuru huo. Kwa hiyo, ulinganisho huo ni sehemu ya mazungumzo kuhusu mazoezi halisi ya kiroho, yakiwemo masharti ambayo mtu anaweza kuyatekeleza vyema.",
+      "after": "Krishna anakiri lengo la ukombozi la mielekeo yote miwili huku akimpa Arjuna chaguo dhahiri. Aya zinazofuata zinaeleza sababu: uhuru wa ndani unaofaa kuachilia ni mgumu kuuimarisha bila nidhamu, ilhali matendo yanaweza kuandaa na kudhihirisha uhuru huo. Kwa hiyo, ulinganisho huo ni sehemu ya mazungumzo kuhusu mazoezi halisi ya kiroho, yakiwemo masharti ambayo mtu anaweza kuyatekeleza vyema.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29. 5.2 inner freedom is difficult to establish without discipline, rather than merely difficult to prove.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.3 Maana",
+      "before": "Mtambue kama mwenye kujinyima daima mtu ambaye hachukii wala hatamani. Akiwa huru kutokana na mvutano wa pande zinazopingana, mtu huyo huachiliwa kwa urahisi kutoka kifungoni, ewe mwenye mikono yenye nguvu.",
+      "after": "Mtambue kama mwenye kuachilia daima mtu ambaye hachukii wala hatamani. Akiwa huru kutokana na mvutano wa pande zinazopingana, mtu huyo huachiliwa kwa urahisi kutoka kifungoni, ewe mwenye mikono yenye nguvu.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.3 Maelezo",
+      "before": "Kujinyima sasa kunatambuliwa kupitia uhusiano wa mtu na mvuto na chuki. Maelezo haya yanawezesha kutambua kuacha mambo ndani ya maisha yenye shughuli. Mtu haitaji tena kupanga mwenendo wake ili kupata yanayopendeza na kuondoa yasiyopendeza. Uhuru huu kutokana na mvutano wa pande zinazopingana hutoa msingi wa ndani kwa dai kwamba matendo yenye nidhamu yanaweza kuongoza kuelekea wema mkuu uleule.",
+      "after": "Kuachilia sasa kunatambuliwa kupitia uhusiano wa mtu na mvuto na kutopenda. Maelezo haya yanawezesha kutambua kuacha mambo ndani ya maisha yenye shughuli. Mtu haitaji tena kupanga mwenendo wake ili kupata yanayopendeza na kuondoa yasiyopendeza. Uhuru huu kutokana na mvutano wa pande zinazopingana hutoa msingi wa ndani kwa dai kwamba matendo yenye nidhamu yanaweza kuongoza kuelekea wema mkuu uleule.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29. 5.3 aversion is broader than hatred; the Meaning’s actual neither-hates statement remains literal.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.5 Maelezo",
+      "before": "Krishna anarudia kuunganika huko kupitia neno *sthāna*, hali au kikomo kinachofikiwa. Matendo yaliyoongozwa na nidhamu ya yoga na utafutaji wa maarifa vinaletwa pamoja kupitia utimilifu huo. Katika mtiririko wa sura hii, jambo hili linatatua dhana ya Arjuna kwamba kusifu kimoja lazima kudhalilishe kingine. Aya inayofuata inarudi kwenye maandalizi yanayowezesha kujinyima kwa kweli.",
+      "after": "Krishna anarudia kuunganika huko kupitia neno *sthāna*, hali au lengo linalofikiwa. Matendo yaliyoongozwa na nidhamu ya yoga na utafutaji wa maarifa vinaletwa pamoja kupitia utimilifu huo. Katika mtiririko wa sura hii, jambo hili linatatua dhana ya Arjuna kwamba kusifu kimoja lazima kudhalilishe kingine. Aya inayofuata inarudi kwenye maandalizi yanayowezesha kuachilia kwa kweli.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29. 5.5 sthana is a state or destination, rather than merely a limit.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.6 Maana",
+      "before": "Kujinyima ni kugumu kufikiwa bila yoga, ewe mwenye mikono yenye nguvu. Mtafakari aliyeunganishwa na yoga humfikia Brahman muda si mrefu.",
+      "after": "Kuachilia ni kugumu kufikiwa bila yoga, ewe mwenye mikono yenye nguvu. Mtafakari aliyeunganishwa na yoga huifikia Brahman muda si mrefu.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29. 5.6 preserve broad Brahman rather than force the reality into an animate Person.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.6 Maelezo",
+      "before": "Kujinyima ni kugumu kufikiwa bila yoga. Mtafakari aliyesimama imara katika yoga humfikia Brahman muda si mrefu. Hii inatoa sababu ya upendeleo uliotajwa katika 5.2: nidhamu ya yoga inahitajika kwa ajili ya mafanikio yanayotafutwa kupitia kujinyima.",
+      "after": "Kuachilia ni kugumu kufikiwa bila yoga. Mtafakari aliyesimama imara katika yoga huifikia Brahman muda si mrefu. Hii inatoa sababu ya upendeleo uliotajwa katika 5.2: nidhamu ya yoga inahitajika kwa ajili ya mafanikio yanayotafutwa kupitia kuachilia.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29. 5.6 preserve broad Brahman rather than force the reality into an animate Person.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.10 Maelezo",
+      "before": "Taswira ya yungiyungi inaonyesha kugusana bila kushikamana. Jani linabaki katika mazingira yake ya maji, ilhali maji hayashikamani nalo kwa njia ya kawaida. Vivyo hivyo, mtekelezaji anatenda huku akitoa shughuli kwa Brahman na kuacha umiliki. Sitiari hii inatoa umbo linaloonekana kwa hoja ya sura hii kwamba mtu anaweza kuishi katika uhuru wa kiroho kupitia uhusiano uliobadilika na matendo.",
+      "after": "Taswira ya yungiyungi inaonyesha kugusana bila kushikamana. Jani linabaki katika mazingira yake ya maji, ilhali maji hayashikamani nalo kwa njia ya kawaida. Vivyo hivyo, mtekelezaji anatenda huku akitoa shughuli kwa Brahman na kuacha tabia ya kushikilia kwamba vitu ni vyake. Sitiari hii inatoa umbo linaloonekana kwa hoja ya sura hii kwamba mtu anaweza kuishi katika uhuru wa kiroho kupitia uhusiano uliobadilika na matendo.",
+      "reason": "5.10 possessiveness is a disposition rather than absence of property ownership. Lotus watery setting/contact without clinging already faithful.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.15 Maelezo",
+      "before": "Yule aeneaye kote hachukui dhambi wala wema wa mtu yeyote. Ujinga hufunika maarifa, na viumbe hudanganywa na kifuniko hiki. Aya hii inataja kutokuwepo kwa uchukuaji wa matendo mema na mabaya, na inautambulisha ujinga kama chanzo cha kuchanganyikiwa kwa viumbe.",
+      "after": "Yule aeneaye kote hachukui dhambi wala thawabu ya matendo mema ya mtu yeyote. Ujinga hufunika maarifa, na viumbe hudanganywa na kifuniko hiki. Aya hii inataja kutokuwepo kwa uchukuaji wa matendo mema na mabaya, na inautambulisha ujinga kama chanzo cha kuchanganyikiwa kwa viumbe.",
+      "reason": "5.15 religious merit is distinct from moral goodness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.18 Maelezo",
+      "before": "Mifano inaanzia kwa Brahmin msomi na mnyenyekevu hadi wanyama na mpishi wa mbwa, *śvapāka*. Mpishi wa mbwa anashika nafasi ya chini na najisi katika daraja la kijamii linalodhaniwa na orodha hiyo. Wenye hekima huona kwa usawa kuvuka tofauti hizi kwa sababu, kama 5.19 inavyosema, Brahman ni sawa na hana dosari.",
+      "after": "Mifano inaanzia kwa Brahmin msomi na mnyenyekevu hadi wanyama na mpishi wa mbwa, *śvapāka*. Mpishi wa mbwa anashika nafasi ya chini na najisi katika daraja la kijamii linalodhaniwa na orodha hiyo. Wenye hekima huona kwa usawa kuvuka tofauti hizi kwa sababu, kama 5.19 inavyosema, Brahman ni sawa na haina dosari.",
+      "reason": "5.18 preserve broad faultless Brahman without imposing animate personhood.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.19 Maana",
+      "before": "Wale ambao akili zao zinatulia katika usawa wameshinda mzunguko wa kuwako hapa hapa. Brahman hana dosari na ni sawa; kwa hiyo wamesimama imara katika Brahman.",
+      "after": "Wale ambao akili zao zinatulia katika usawa wameshinda mzunguko wa kuwako hapa hapa. Brahman haina dosari na ni sawa; kwa hiyo wamesimama imara katika Brahman.",
+      "reason": "5.19 Meaning retains the same broad Brahman.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.19 Maelezo",
+      "before": "Wale waliosimama imara katika usawa hushinda kuzaliwa upya hapa, wakati wa maisha yao ya kimwili. Krishna anatoa kutokuwa na dosari na usawa wa Brahman kama sababu: akili zao zinatulia katika usawa, nao wamesimama imara katika Brahman yuleyule. Mtazamo sawa wa 5.18 hivyo umeunganishwa moja kwa moja na ukombozi.",
+      "after": "Wale waliosimama imara katika usawa hushinda kuzaliwa upya hapa, wakati wa maisha yao ya kimwili. Krishna anatoa kutokuwa na dosari na usawa wa Brahman kama sababu: akili zao zinatulia katika usawa, nao wamesimama imara katika Brahman ileile. Mtazamo sawa wa 5.18 hivyo umeunganishwa moja kwa moja na ukombozi.",
+      "reason": "5.19 Explanation’s same Brahman need not be restricted to an animate Person.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.20 Maana",
+      "before": "Anayemjua Brahman na kusimama imara katika Brahman hapaswi kufurahia kupita kiasi anapopokea yanayopendeza wala kutikisika anapokutana na yasiyopendeza, akibaki wazi na thabiti katika uelewa.",
+      "after": "Anayeijua Brahman na kusimama imara katika Brahman hapaswi kushangilia anapopokea yanayopendeza wala kutikisika anapokutana na yasiyopendeza, akibaki wazi na thabiti katika uelewa.",
+      "reason": "5.20 preserve knowing Brahman without imposing animate personhood. 5.20 neither exult has no added excessive-only limitation.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.21 Maelezo",
+      "before": "Mtu aliyejitenga na miguso ya nje hupata furaha ndani ya nafsi. Muungano na Brahman kupitia yoga huleta furaha isiyoharibika. Krishna anatofautisha furaha hii idumuyo na anasa zinazotegemea mguso wa hisi na vitu.",
+      "after": "Mtu asiyeshikamana na miguso ya nje hupata furaha ndani ya nafsi. Muungano na Brahman kupitia yoga huleta furaha isiyoharibika. Krishna anatofautisha furaha hii idumuyo na starehe zinazotegemea mguso wa hisi na vitu.",
+      "reason": "5.21 detachment is non-attachment, not removal of external contact. Keep actual exclusion of contact at5.27 unchanged. Sensory pleasures and contact-born enjoyments are not restricted to luxury or excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.22 Maelezo",
+      "before": "Krishna anaziita anasa zinazozaliwa na mguso vyanzo vya mateso kwa sababu zinaanza na kuisha. Mtu mwenye hekima hafurahii ndani yake. Aya hii inakataa anasa hizi kama lengo la starehe ya mtu mwenye utambuzi na inaendeleza utofautishaji na furaha isiyoharibika ndani ya Brahman.",
+      "after": "Krishna anaziita starehe zinazozaliwa na mguso vyanzo vya mateso kwa sababu zinaanza na kuisha. Mtu mwenye hekima hafurahii ndani yake. Aya hii inakataa starehe hizi kama lengo la starehe ya mtu mwenye utambuzi na inaendeleza utofautishaji na furaha isiyoharibika ndani ya Brahman.",
+      "reason": "Sensory pleasures and contact-born enjoyments are not restricted to luxury or excess.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.24 Maelezo",
+      "before": "Yogin hupata furaha, starehe na nuru ndani. Kwa kuwa Brahman, mtu huyo hufikia *brahma-nirvāṇa*, ukombozi ndani ya Brahman. Msisitizo unaorudiwa juu ya kile kilicho ndani unatambulisha chanzo cha furaha na mwangaza wa yogin huyo.",
+      "after": "Yogin hupata furaha, starehe na nuru ndani. Akiwa amekuwa Brahman, mtu huyo hufikia *brahma-nirvāṇa*, ukombozi ndani ya Brahman. Msisitizo unaorudiwa juu ya kile kilicho ndani unatambulisha chanzo cha furaha na mwangaza wa yogin huyo.",
+      "reason": "Sensory pleasures and contact-born enjoyments are not restricted to luxury or excess. 5.24 Explanation explicitly says becoming Brahman, distinct from the Meaning’s established in Brahman.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.26 Maana",
+      "before": "Kwa wenye kujinyima wanaojitahidi ambao wako huru kutokana na tamaa na hasira, ambao akili zao zinatawaliwa na wanaojua nafsi, ukombozi ndani ya Brahman uko karibu kila upande.",
+      "after": "Kwa wenye kuachilia wanaojitahidi ambao wako huru kutokana na tamaa na hasira, ambao akili zao zinatawaliwa na wanaojua nafsi, ukombozi ndani ya Brahman uko karibu kila upande.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.26 Maelezo",
+      "before": "Ukombozi ndani ya Brahman uko karibu na wenye kujinyima wanaoelezwa hapa. Wametupilia mbali tamaa na hasira, wamedhibiti akili na wameijua nafsi. Krishna anahusisha ukombozi wao na aina hizi za kujizuia na maarifa.",
+      "after": "Ukombozi ndani ya Brahman uko karibu na wenye kuachilia wanaoelezwa hapa. Wametupilia mbali tamaa na hasira, wamedhibiti akili na wameijua nafsi. Krishna anahusisha ukombozi wao na aina hizi za kujizuia na maarifa.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.29 Maelezo",
+      "before": "Sura inahitimisha kwa kumtambulisha Krishna kibinafsi ndani ya mpangilio mtakatifu ilioueleza. Yeye ndiye ambaye matoleo yanaelekezwa kwake, Bwana wa malimwengu na rafiki wa viumbe. Majukumu haya yanaleta pamoja ibada, enzi kuu ya ulimwengu na uangalizi. Ahadi ya mwisho ya amani hivyo inaunganisha maarifa na kujinyima na uhusiano na Krishna, ikiandaa mwelekeo wa ibada ndani ya fundisho la kutafakari la sura inayofuata.",
+      "after": "Sura inahitimisha kwa kumtambulisha Krishna kibinafsi ndani ya mpangilio mtakatifu ilioueleza. Yeye ndiye ambaye matoleo yanaelekezwa kwake, Bwana wa malimwengu na rafiki wa viumbe. Majukumu haya yanaleta pamoja ibada, enzi kuu ya ulimwengu na uangalizi. Ahadi ya mwisho ya amani hivyo inaunganisha maarifa na kuachilia na uhusiano na Krishna, ikiandaa mwelekeo wa ibada ndani ya fundisho la kutafakari la sura inayofuata.",
+      "reason": "Renunciation is relinquishing/letting go, rather than identifying it with austerity. Retain actual austerity/kujinyima kwa juhudi in the introduction and5.29.",
+      "occurrences": 1
+    },
+    {
+      "section": "Vyanzo",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya V.** Ulinganisho ulio katika milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia kulingana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya V.** Ulinganisho ulio katika milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza kulingana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).\n",
+      "reason": "Keep English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL29 full Meaning/Explanation pairs in untruncated ranges1–15 and16–29, and both completeSources. Exact nonoverlapping paragraph corrections held unapplied in the task workspace. English and Swahili source unchanged; not counted verified.",
+    "Full metadata/introduction preserves renunciationWITHINACTION/ArjunaWHICHBETTER/twoorientationsBOTHpraisedKARMAYOGASUPERIOR/NONDOERSHIP/FRUITFREEDOM/EQUALVISION/abandonDELIGHTsensoryPLEASURES/LIBERATIONBRAHMAN andKRISHNARECIPIENTENJOYERSACRIFICEAUSTERITY/LORDALLWORLDS/FRIENDALLBEINGS. Renunciation wording clarified as lettinggo ratherthanconfusingitwithAUSTERITY; actualausterityphrases inintroand5.29 retained.5.1–6 retain RENUNCIATIONACTIONSandYOGA/DECISIVEBETTERone/practicalDECISIONnotmerelyBOTHVALUABLE, BOTHHIGHESTGOODbutACTIONYOGA BETTER/INNERFREEDOMdifficultESTABLISHnotPROVEwithoutdiscipline/actionPREPAREandEXPRESS, CONTINUALRENUNCIANTneitherHATESNORCRAVES/freeOPPOSINGPULLS readilyRELEASED/HIGHESTGOODactiveLIFE andATTRACTIONAVERSION nothatredonly, IMMATUREclaimENTIRELYSEPARATE ways WISEnot/ESTABLISHEDEITHER→BOTHFRUIT/realPRACTICEneeded, SAMEDESTINATIONknowledgeYOGAfollowers/TRULYSEESgoalJOINED andsth anaSTATEDESTINATIONnotlimitonly, RENUNCIATIONdifficultWITHOUTYOGA/YOGAJOINEDcontemplative→BRAHMANBEFORELONG genericnotforcedPerson.",
+    "5.7–15 retain YOGAJOINEDINWARDPURITYSELFCONTROLMASTERsenses/SELF=SELFALLBEINGS/EVENACTINGUNSTAINED,5.8 DISCIPLINEDKNOWERofREALITY (grammaralreadyqualifiesknowernotreality)/I DONOTHING evenSEEHEARTOUCHSMELL EATWALKSLEEPBREATHE,5.9 SPEAKRELEASETAKEEYEOPENSHUT/ExplanationEXCRETIONGRASPING/sensesoperateOBJECTS/SELFNONAGENCY andongoingBODILYactivity, ACTSBRAHMAN/attachmentRELEASE/NOWRONGDOINGSTAIN/LOTUSLEAFWATERnotwet/ACTUALWATERYSETTING andCONTACTwithoutCLINGING alreadycorrect/possessivenessnotpropertyownership, BODYMINDUNDERSTANDINGSENSESALLinstrumentsselfPURIFICATION/actionnotoutsidePRACTICE/privateREWARDcontrast, DISCIPLINEDfruitRELEASE→SETTLEDPEACE vsUNDISCIPLINEDDESIREFRUITATTACH→BOUND, MENTALLYALLACTIONrelease/SELFgovernedEMBODIEDone/CITYNINEGATES/all2eyes2ears2nostrilsMOUTH2lower/N EITHERACTNORCAUSE, lordPRABHU NEITHERAGENCY NORACTION NORactionFRUITjoiningcreates/CONDITIONEDOWNNATUREoperates/agencyalreadyabilityofdoingnotlegalright, ALLPERVADINGONEtakesNEITHERWRONGDOINGNORGOODACTION/E SINandMERITnotonlymoralgoodness/IGNORANCEcoversKNOWLEDGEcausesDELUSION/NOappropriationallgoodEVIL. No unsupported biophysical or political explanation added.",
+    "5.16–24 retain SELFIGNORANCEdestroyedKNOWLEDGE→SUPREMEilluminationlikeSUN/KNOWLEDGEAGENT/genericSUPREMEnotPerson, understandingTHAT/SELFTHAT/STEADFASTTHAT/HIGHESTREFUGETHAT→NORETURN/KNOWLEDGECLEAREDFAULTS/repeatedTHATwholelifeintegration, exactLEARNEDHUMBLEBRAHMIN/COWELEPHANTDOG/DOGCOOKER equals andshvapakaLOWIMPUREsocialHIERARCHYliteralnotmodernexcuse,5.19 EQUALITYmindovercomeBECOMINGHERE/REBIRTHwithinEMBODIEDLIFE/BRAHMANFAULTLESSEQUAL/ESTABLISHEDINBRAHMAN notchangePersonhood,5.20 BRAHMANKNOWERestablished/NEITHEREXULT(notexcess-only)NORSHAKEN/PLEASANTUNPLEASANT/understandingCLEARSTEADY/stablewisdom2parallel,5.21 NONATTACHMENTtoexternalCONTACTS notcontactREMOVAL/SELFhappiness/yogaBRAHMANjoin/enduringM vsimperishableE happinessdistinction retained,5.22 CONTACTBORNENJOYMENTS SOURCES SUFFERING becauseBEGINEND/DISCERNINGnotDELIGHT (notluxury-only),5.23 HEREBEFOREBODYDEATH withstandDESIREANGERSURGE/YOGINDISCIPLINED/HAPPY/presentEMBODIEDmastery,5.24 INNERHAPPINESSINNERDELIGHTINNERLIGHT/YOGIN andMESTABLISHEDBRAHMAN versusEBECOMINGBRAHMANexplicit/thenBRAHMANIRVANALIBERATION. All metaphysical and social claims preserved.",
+    "5.25–29 retain SEERSFAULTSDIMINISHED notnecessarilyeliminated/DOUBTSCUT/SEL FGOVERNED/ALLBEINGSWELFAREDELIGHT→BRAHMANLIBERATION/ACTIVEETHICALdimensionequalvision/LOKASAMGRAHA3continuity, STRIVINGRENUNCIANTS freeDESIREANGER/MINDSCONTROL/KNOWSELF/NEAREVERYSIDE liberation notforcedformalmonasticmembership,5.27 actualEXTERNALCONTACTSEXCLUDED (unlike5.21nonattachment)/GAZEBETWEEN EYEBROWS/pranaAPANA equalmovementsWITHINNOSTRILS/physicalandsensorydiscipline/continuation5.28, sensesMINDUNDERSTANDINGALLgoverned/LIBERATIONAIM/freeDESIREFEARANGER/ALWAYSFREE/finalsentenceconditions, KRISHNArecipientANDENJOYER sacrificesANDactualAUSTERITIES/ALLWORLDSLORD/ALLBEINGSFRIEND/KNOW→PEACE/personalSACREDORDER/cosmicSOVEREIGNTYCARE/renunciationandKNOWLEDGE linkedRELATIONKRISHNA/nextmeditationDEVOTIONorientation. No removal or softening of the explicit disciplines.",
+    "BothfullSources preserve pinnedrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterV/publicdomaincomparison/Englishoriginalauthorship/nonreproduction. All URLs/digits/citationmarkers/sourceHash/textSourceHash/metadataidentifiers/IDs unchanged. Exact sourcedifferences retained ratherthanassumeearlier-languageerrors. No translation API, sourceapplication, applicationedit, Gitcommit or releaseclaim."
+  ],
+  "reviewedAtSourceCommit": "11e500243431d0535e62921bc48cb6dbbe26db17",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

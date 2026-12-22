@@ -1,0 +1,408 @@
+{
+  "language": "ko",
+  "chapter": 11,
+  "versePairs": 55,
+  "completeProseCompared": true,
+  "metadataAndIntroductionCompared": true,
+  "comparedVerseIds": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.8",
+    "11.9",
+    "11.10",
+    "11.11",
+    "11.12",
+    "11.13",
+    "11.14",
+    "11.15",
+    "11.16",
+    "11.17",
+    "11.18",
+    "11.19",
+    "11.20",
+    "11.21",
+    "11.22",
+    "11.23",
+    "11.24",
+    "11.25",
+    "11.26",
+    "11.27",
+    "11.28",
+    "11.29",
+    "11.30",
+    "11.31",
+    "11.32",
+    "11.33",
+    "11.34",
+    "11.35",
+    "11.36",
+    "11.37",
+    "11.38",
+    "11.39",
+    "11.40",
+    "11.41",
+    "11.42",
+    "11.43",
+    "11.44",
+    "11.45",
+    "11.46",
+    "11.47",
+    "11.48",
+    "11.49",
+    "11.50",
+    "11.51",
+    "11.52",
+    "11.53",
+    "11.54",
+    "11.55"
+  ],
+  "remainingRange": null,
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationSha256BeforeCorrections": "133c7c5cb3ed160f74e7a8ef26835f74e6823abda1e005eed625176c6ad7aa4e",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "title",
+      "before": "바가바드 기타, 제11장: 우주적 형상의 현현",
+      "after": "바가바드 기타, 제11장: 우주적 형상을 보다",
+      "reason": "Keep seeing the universal form as the title’s focus, rather than repeating manifestation from the preceding chapter.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction",
+      "before": "이미 자신이 죽인 전사들을 일어나 치라고 아르주나에게 명한다.",
+      "after": "이미 자신이 죽인 전사들을 일어나 죽이라고 아르주나에게 명한다.",
+      "reason": "The source explicitly commands KILL, not only strike/attack. Keep divine prior slaying and Arjuna’s commanded killing distinct.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction",
+      "before": "이 장은 오직 한결같은 헌신의 요구로 마무리된다.",
+      "after": "이 장은 나뉘지 않는 헌신의 요구로 마무리된다.",
+      "reason": "Undivided devotion is not only constancy; the source does not add ONLY to the list of requirements.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute the original English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.3 Meaning",
+      "before": "그럼에도 지고한 인격이시여",
+      "after": "그럼에도 지고한 인격체이시여",
+      "reason": "Highest Person denotes the being addressed, not personality.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.3 Explanation",
+      "before": "그를 지고한 인격으로 부른다.",
+      "after": "그를 지고한 인격체로 부른다.",
+      "reason": "Retain Person rather than an abstract personality.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.4 Explanation",
+      "before": "이 요청은 환영을 받아들일 아르주나의 역량을",
+      "after": "이 요청은 그 광경을 받아들일 아르주나의 역량을",
+      "reason": "Use a neutral account of the vision rather than a word suggesting phantom/illusion absent from the source.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.6 Explanation",
+      "before": "이 환영은 이미 알려진 성스러운 범주들을",
+      "after": "이 광경은 이미 알려진 성스러운 범주들을",
+      "reason": "Describe what is seen without adding an illusory status.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.12 Explanation",
+      "before": "이 비유는 환상의 어마어마한 빛남을 전하며",
+      "after": "이 비유는 그 광경의 어마어마한 빛남을 전하며",
+      "reason": "The source describes the vision’s brilliance, not fantasy/hallucination.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.13 Explanation",
+      "before": "따라서 이 환영은 다수성과",
+      "after": "따라서 이 광경은 다수성과",
+      "reason": "Keep both multiplicity and unity in the scene, without adding an illusory qualifier.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.18 Meaning and Explanation",
+      "before": "영원한 인격",
+      "after": "영원한 인격체",
+      "occurrences": 2,
+      "reason": "The eternal Person is the being identified with Krishna, not an abstract personality."
+    },
+    {
+      "section": "11.21 Explanation",
+      "before": "이 환영의 더 넓은 영향의 일부임을",
+      "after": "이 광경의 더 넓은 영향의 일부임을",
+      "occurrences": 1,
+      "reason": "Describe the wider effect of the vision without adding illusory status."
+    },
+    {
+      "section": "11.26 Meaning",
+      "before": "그리고 마부 아달 카르나와 함께",
+      "after": "그리고 마부의 아들 카르나와 함께",
+      "occurrences": 1,
+      "reason": "Restore charioteer’s SON and repair the misspelled Korean 아달."
+    },
+    {
+      "section": "11.27 Explanation",
+      "before": "이 환영은 비슈마, 드로나, 카르나",
+      "after": "이 광경은 비슈마, 드로나, 카르나",
+      "occurrences": 1,
+      "reason": "The text describes what is seen, not a declaration that the deaths are an illusion."
+    },
+    {
+      "section": "11.32 Explanation",
+      "before": "이는 무서운 형상의 목적에 대한 물음에 답하며, 이미 크리슈나에 의해 죽임당한 이들을 치는 일에 아르주나가 일어나 가담하라는 명령에 앞선다.",
+      "after": "이는 무서운 형상의 목적에 대한 물음에 답하며, 아르주나가 일어나 크리슈나가 이미 완수한 살육에 가담하라는 명령에 앞선다.",
+      "occurrences": 1,
+      "reason": "Explicit killing already accomplished is to be participated in; do not reduce the act to striking people."
+    },
+    {
+      "section": "11.33 Explanation",
+      "before": "사뱌사친은 양손으로 모두 활을 다룰 줄 아는 아르주나의 기량을 기리는 호칭이다.",
+      "after": "사뱌사친은 어느 손으로든 활을 다룰 줄 아는 아르주나의 기량을 기리는 호칭이다.",
+      "occurrences": 1,
+      "reason": "EITHER hand is ambidextrous bow skill, not merely using both hands at once in ordinary archery."
+    },
+    {
+      "section": "11.37 Meaning",
+      "before": "위대한 자아이시여, 브라흐마와 최초의 창조주보다도 더 위대하신 당신께 그들이 어찌 절하지 않겠습니까?",
+      "after": "위대한 자아이시여, 브라흐마보다도 더 위대하시며 최초의 창조주이신 당신께 그들이 어찌 절하지 않겠습니까?",
+      "occurrences": 1,
+      "reason": "The approved goal’s explicit11.37 focus identifies Krishna HIMSELF as FIRST CREATOR, coordinated with being greater than Brahma; not a separate creator he exceeds."
+    },
+    {
+      "section": "11.37 Explanation",
+      "before": "아르주나는 크리슈나가 브라흐마와 최초의 창조주보다 위대하므로 모든 존재에게 그 앞에 절할 이유가 있다고 말한다.",
+      "after": "아르주나는 크리슈나가 브라흐마보다 위대하며 최초의 창조주이므로 모든 존재에게 그 앞에 절할 이유가 있다고 말한다.",
+      "occurrences": 1,
+      "reason": "Clarify the coordinated predicates rather than two objects of comparison. Preserve all beings bowing BEFORE KRISHNA."
+    },
+    {
+      "section": "11.38 Meaning and Explanation",
+      "before": "옛 인격",
+      "after": "태고의 인격체",
+      "occurrences": 2,
+      "reason": "Ancient Person is the primordial being, not an old/former personality."
+    },
+    {
+      "section": "11.38 Meaning",
+      "before": "무한한 형상을 지니신 당신에 의해 우주가 편만되어 있습니다.",
+      "after": "무한한 형상을 지니신 당신이 우주 전체에 두루 퍼져 계십니다.",
+      "occurrences": 1,
+      "reason": "Make the direction of divine pervasion explicit: Krishna is throughout the universe, with no suggestion that the universe itself is being dispersed."
+    },
+    {
+      "section": "11.38 Explanation",
+      "before": "우주는 그의 무한한 형상으로 편만되어 있다.",
+      "after": "그의 무한한 형상이 우주 전체에 두루 퍼져 있다.",
+      "occurrences": 1,
+      "reason": "Keep the infinite form pervading the whole universe clearly stated."
+    },
+    {
+      "section": "11.40 Meaning",
+      "before": "당신께서는 모든 것을 편만하시며 그러므로 모든 것이십니다.",
+      "after": "당신께서는 모든 것에 편만하시며 그러므로 모든 것이십니다.",
+      "occurrences": 1,
+      "reason": "Use the locative complement of pervasion, rather than a transitive construction that can suggest spreading the things themselves."
+    },
+    {
+      "section": "11.40 Explanation",
+      "before": "아직 환영에 대한 그의 두려움을",
+      "after": "아직 그 광경에 대한 그의 두려움을",
+      "occurrences": 1,
+      "reason": "Describe fear of what is seen without adding an illusory-status claim."
+    },
+    {
+      "section": "11.41 Explanation",
+      "before": "우주적 환영은 크리슈나와의 일상적 관계에 대한",
+      "after": "우주적 형상을 본 광경은 크리슈나와의 일상적 관계에 대한",
+      "occurrences": 1,
+      "reason": "Retain the universal vision without phantom/illusion wording."
+    },
+    {
+      "section": "11.45 Explanation",
+      "before": "아르주나는 전례 없는 환영에 대한 기쁨과",
+      "after": "아르주나는 전례 없는 광경에 대한 기쁨과",
+      "occurrences": 1,
+      "reason": "Retain simultaneous delight and fear at the unprecedented scene, without implying it is illusory."
+    },
+    {
+      "section": "11.46 Explanation",
+      "before": "그의 요청은 우주적 환영이 자신에게 기쁨과 두려움을 동시에 안겨 주었다는 고백에 뒤따른다.",
+      "after": "그의 요청은 우주적 형상을 본 일이 자신에게 기쁨과 두려움을 동시에 안겨 주었다는 고백에 뒤따른다.",
+      "occurrences": 1,
+      "reason": "Retain the effect of seeing the form without adding an illusory label."
+    },
+    {
+      "section": "11.48 Explanation",
+      "before": "이 진술은 그 환영이 호의와 자신의 요가를 통해 아르주나에게 주어졌다는 선언을 이어 간다.",
+      "after": "이 진술은 그 광경이 호의와 자신의 요가를 통해 아르주나에게 주어졌다는 선언을 이어 간다.",
+      "occurrences": 1,
+      "reason": "Describe the vision given by favour/yoga neutrally."
+    },
+    {
+      "section": "11.50 Explanation",
+      "before": "그는 우주적 환영 뒤에 여전히 두려워하는 아르주나를 위로한다.",
+      "after": "그는 우주적 형상을 보고 여전히 두려워하는 아르주나를 위로한다.",
+      "occurrences": 1,
+      "reason": "Arjuna has seen the universal form and remains afraid; no phantom/illusion judgement is added."
+    },
+    {
+      "section": "11.51 Explanation",
+      "before": "아르주나는 이제 눈앞에 있는 형상을 온화하고 인간적이라 부른다.",
+      "after": "아르주나는 이제 눈앞에 있는 형상을 온화한 인간의 형상이라 부른다.",
+      "occurrences": 1,
+      "reason": "Human describes the form, not merely humane temperament."
+    },
+    {
+      "section": "11.52 Explanation",
+      "before": "이 말은 우주적 환영 뒤에 온화한 인간의 모습으로 돌아온 맥락에서 발화된다.",
+      "after": "이 말은 우주적 형상이 드러난 뒤 온화한 인간의 모습으로 돌아온 맥락에서 발화된다.",
+      "occurrences": 1,
+      "reason": "Keep the sequence after the universal vision, without implying a phantom or misassigning who sees and who returns to human form."
+    },
+    {
+      "section": "11.52 Explanation",
+      "before": "크리슈나는 이어서 어떤 수행으로도 그러한 시현을 보장할 수 없는지 설명하고, 오직 한결같은 헌신을 그 방편으로 든다.",
+      "after": "크리슈나는 이어서 그러한 시현을 보장할 수 없는 수행들을 설명하고, 나뉘지 않는 헌신을 그 방편으로 든다.",
+      "occurrences": 1,
+      "reason": "Identify WHICH practices cannot secure the sight, not ALL practices. Undivided devotion is distinct from constancy."
+    },
+    {
+      "section": "11.53 Explanation",
+      "before": "여기서 그 배제는 곧바로 오직 한결같은 헌신만이 그를 참되게 알고 보고 그 안으로 들어감을 가능하게 한다는 선언으로 이어진다.",
+      "after": "여기서 그 배제는 곧바로 나뉘지 않는 헌신이 그를 참되게 알고 보고 그 안으로 들어감을 가능하게 한다는 선언으로 이어진다.",
+      "occurrences": 1,
+      "reason": "Retain undivided devotion and all three acts of knowing/seeing/entering him, rather than only steadfastness."
+    },
+    {
+      "section": "11.54 Meaning",
+      "before": "그러나 아르주나여, 적들을 불태우는 자여, 오직 한결같은 헌신을 통해서만 나는 이렇게 알려지고, 참되게 보이며, 들어가질 수 있다.",
+      "after": "그러나 아르주나여, 적들을 불태우는 자여, 나뉘지 않는 헌신을 통해 나를 이렇게 알고, 참되게 보며, 내 안으로 들어갈 수 있다.",
+      "occurrences": 1,
+      "reason": "Restore undivided devotion and intelligible entry INTO KRISHNA, alongside knowing/seeing HIM; the prior intransitive double passive did not express this clearly."
+    },
+    {
+      "section": "11.54 Explanation",
+      "before": "크리슈나는 한결같은 헌신을 통해 자신이 알려지고 참되게 보이며 들어가질 수 있다고 말한다.",
+      "after": "크리슈나는 나뉘지 않는 헌신을 지닌 사람이 그를 알고 참되게 보며 그의 안으로 들어갈 수 있다고 말한다.",
+      "occurrences": 1,
+      "reason": "Make the devotee the agent of all three acts and Krishna their object/destination; preserve the following definition of ananya as without another object."
+    },
+    {
+      "section": "11.55 Explanation",
+      "before": "그를 향한 봉사와 한결같은 목표, 무집착과 적의 없음이라는 이 결합에",
+      "after": "그를 향한 봉사, 그만을 최고의 목표로 삼음, 무집착, 적의 없음이라는 이 결합에",
+      "occurrences": 1,
+      "reason": "Exclusive aim takes HIM ALONE as the highest end, not merely a consistent goal."
+    },
+    {
+      "section": "Sources2",
+      "before": "여기 실린 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어를 바탕으로 새롭게 집필한 것이다.",
+      "after": "여기 실린 의미와 해설은 화면에 표시된 산스크리트어를 바탕으로 새롭게 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "occurrences": 1,
+      "reason": "Preserve original English authorship, displayed Sanskrit basis and non-reproduction of Telang."
+    }
+  ],
+  "findings": [
+    "Read and directly compared complete title/excerpt/tags/identifiers/introduction, all55 full Meaning/Explanation pairs in ranges1–15/16–30/31–45/46–55, and both complete Sources.36exact correction operations/38occurrences authored and unapplied; no verified count advance.",
+    "Intro must retain the explicit command to KILL already-divinely-slain warriors. Undivided devotion is distinct from unwavering constancy. Vision references are rendered neutrally as the scene seen, without adding fantasy/illusion as a claim.",
+    "11.1–4 preserve removal of Arjuna’s delusion by Krishna’s compassionate teaching,7–10background/lottuseyed relationship and sovereign form, capacity judged byKrishna. Person means entity addressed.11.5–8hundreds/thousandsvariedcolours/forms,allnameddivinehosts andtwinsAshvins,ALLmovingunmovingworldONEPLACEHISBODY andWHATEVERelseArjuna wishes,ordinaryeyeCANNOT/divineeyeGRANTED allpresent.",
+    "11.9speakerSanjaya→DhritarashtranotArjuna, Hari=Krishna/Yogamaster;10manymouthsEYESornamentsWEAPONSfirstpresentanticipatedterror;11garlandsclothesperfumesUNLIMITEDALLDIRECTIONS,12THOUSANDsunsconditionalMIGHTresemble(nohistoricalatomicbombaddition),13ALLWORLDdiverseONEBODY/GODOFGODS,14bodilyWONDERhairraisedbowhandsjoin,15BrahmaLOTUSsagesdivineSERPENTSnotmerelybattlefield preserved.",
+    "Read and compared full11.16–30. Added exact corrections for the eternal Person/entity, neutral vision descriptions21/27, and the malformed charioteer’s son phrase26.",
+    "11.16countlessARMSbelliesMOUTHSeyesALLSIDES/NOendMIDDLEbeginning;17crownMACEdiscusimmeasurableradiance;18imperishableREALITYhighestREST/dharmaeternalGUARDIAN/eternalPERSON;19SUNMOONeyesFACEFIREheatsUNIVERSE;20HEALONEspaceHEAVENEARTHALLdirections/THREEworldsTERROR;21godsENTERsomeAFRAIDhandspraise/siddhasSAGESsvastiWELLBEING;22ALL12namedheavenlyhostsincludingASURASandHEATDRINKINGANCESTORS offerings correct.",
+    "11.23MANYmouthsEYESTHIGHSfeetbelliesFANGS/WORLDSANDARJUNAtremble,24SKYcoloursGAPINGmouths/EYESfearnosteadinessPEACE/VISHNUaddress,25FANGEDmouthsENDTIMEFIRES/DIRECTIONSLOST/NOrefuge/graceLORDGODSuniverseABODE;26ALLDhritarashtrasonsKINGSBHISHMADRONA/charioteerSONKARNAandOWNchiefwarriors→27rushedMOUTHS/HEADSCRUSHEDBETWEENTEETH(allviolentdetailsretained);28RIVERScurrentsOCEANALONE analogy versus29MOTHSFIREexplicitDESTRUCTIONtwice;30ALLWORLDsDEVOURlickEVERYSIDE/SCORCHuniverseVISHNU notonlyenemyarmy preserved.",
+    "Read and compared full11.31–45. Confirmed11.37’s first-creator error in BOTH blocks against the explicit existing ledger focus: first creator is Krishna, coordinated with greater than Brahma. No English rewrite is required or made. Bowing by ALLBEINGSbeforeKRISHNA remains correct.",
+    "31identity/purposequestiondespiteimperishablepraise;32TIMEgrownMIGHTYDESTROYworlds/opponentsDEADevenWITHOUTARJUNA,33ARISErenownDEFEATprosperKINGDOM/HIMalreadySLAINArjunaONLYINSTRUMENT/EITHERhandambidextrousclarified,34NAMEDDRONABHISHMAJAYADRATHAKARNAexplicitKILL/overcometremblingFIGHTWIN,35SanjayaCROWNEDArjunaFEARfalteringbowrepeated,36WORLDjoydevotionRAKSHASAfleeSIDDHAsbow/HrishikeshaLORDsenses,37BrahmaandFIRSTCREATORrelationcorrected/BOTHsat-asatANDbeyondboth otherwiseintact,38PRIMALGODANCIENTPERSON/KNOWERANDKNOWN/supremeABODEworldpervasionclarified,39ALLgodsVAYUYAMAAGNIvarunaMOONPRAJAPATI/GREATGRANDFATHERbeforeprogenitors/thousandREPEATEDsalutations,40frontBEHINDallSIDESinfinitepowerPERVADESthereforeEVERYTHING,41FRIENDKrishnaYadavanamesrashCARELESSNESSORAFFECTIONnotdenyinglove,42jestrecreationRESTSITTINGEATING/ALONEOTHERSdisrespectforgive,43fatherALLmovingUNMOVINGgreatestTEACHERnoneEQUALsogreaterIMPOSSIBLETHREEworlds,44THREEforgivenessanalogiesFATHERsonFRIENDfriendBELOVEDbeloved/bodyPROSTRATION,45delightANDfearrequestEARLIERform sameLordGODSUNIVERSEdwelling allpreserved.",
+    "Read and compared full11.46–55 and both Sources.46CROWNMACEDISCUSFOURARMSrequested versusTHOUSANDARMSuniversal retained;47favourHISOWNYOGAformRADIANTUNIVERSALINFINITEPRIMALandNOONEOTHERTHANARJUNAseenbefore;48VEDAstudySACRIFICEgiftsRITESSEVEREausteritycannotPRODUCEsight/favourYOGA notallpracticesexcluded;49DISTRESSandBEWILDERMENTreassurance fearfreeGLADbeholdsameearlierFORM,50SanjayaVASUDEVAownformGENTLEcomfortAFRAIDArjuna,51gentleHUMANformrestoresCOMPOSURE(normalstate)/fourarmedrequestsequenceleftunresolvedasEnglish;52godsALWAYSdesiresightTHISFORMwithsequencecontext/noALLpracticesclaim,53fourmethodsexcluded and54UNDIVIDEDDEVOTION enablesKNOWSEEENTERHIMallthreefixedclearagents/objects/ananyaOTHEROBJECTNONE;55allFIVEconditionsACTFORHIM/HIMHIGHESTend/DEVOTED/NOattachment/NOhostilityANYbeing,exclusiveAIMclarified notmerelyconstancy.",
+    "BothSources preserve the pinned classical Sanskrit revision, displayed Devanagari/generated IAST/local corrections and no imported modern upstream translations/commentary. Telang1882SBEVIII/ChapterXIpublicdomainsequenceandterminology comparison remains original English prose translated into Korean, not reproduction of Telang. All3URLs, citation markers, identifiers and English source hashes unchanged. The virtual correction pass retains all55verseIDs and exactURLs and introduces no source-file changes."
+  ],
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.8",
+    "11.9",
+    "11.10",
+    "11.11",
+    "11.12",
+    "11.13",
+    "11.14",
+    "11.15",
+    "11.16",
+    "11.17",
+    "11.18",
+    "11.19",
+    "11.20",
+    "11.21",
+    "11.22",
+    "11.23",
+    "11.24",
+    "11.25",
+    "11.26",
+    "11.27",
+    "11.28",
+    "11.29",
+    "11.30",
+    "11.31",
+    "11.32",
+    "11.33",
+    "11.34",
+    "11.35",
+    "11.36",
+    "11.37",
+    "11.38",
+    "11.39",
+    "11.40",
+    "11.41",
+    "11.42",
+    "11.43",
+    "11.44",
+    "11.45",
+    "11.46",
+    "11.47",
+    "11.48",
+    "11.49",
+    "11.50",
+    "11.51",
+    "11.52",
+    "11.53",
+    "11.54",
+    "11.55"
+  ],
+  "comparedVersePairs": 55,
+  "reviewedAtSourceCommit": "ac19118c212a162f7876d65bd5cfccbb69d06b60",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

@@ -1,0 +1,99 @@
+{
+  "language": "ks",
+  "chapter": 3,
+  "versePairs": 43,
+  "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+  "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-03.md",
+  "translationSha256BeforeCorrections": "4e7455e8cb6ab2db18fa14e7ca5f8af46b088f06148eeb2c93ca0f7fe03a3ff0",
+  "reviewedAtSourceCommit": "0d6de9ae7be03f47e21c48264b3a4f2868854bd6",
+  "completeProseCompared": true,
+  "comparedVersePairs": 43,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all43 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete title/excerpt/tags/identifiers/introduction, all43 full Meaning/Explanation pairs in ranges1–11,12–22,23–33,34–43 and both complete Sources against unchanged approved English. Clarify English-original provenance excerpt/Explanation method/Source2; Meaning method already explicit. Make understanding HIGHERTHANACTION explicit3.1, MIXED/MUDDLEDnotmerelysimilar words while retaining APPARENTLYandSEEMS3.2, GOODpeople3.13 and WELLperformed3.35 with clear appropriate Kashmiri words, remove extraALL quantifier before faults3.13, POSSESSIVENESSasownershipsense not literal propertyownership relinquishment3.30 bothblocks, EMBODIEDperson/self not merelyPHYSICALperson/self3.40, and REALISEDUNDERSTANDING distinctfrom scholarlyresearch/confirmation3.41 bothblocks. No other substantive departures found. Manuscript unchanged, exact SHA-bound corrections queued, not counted before source correction/commit and current-source website/offline verification. All numericvalues/URLs/citations/sourceHash/textSourceHash/chapterIDs unchanged.",
+    "3.1–8 Arjuna asks why dreadfulWARRELATIVESTEACHERS ifknowledgeSUPERIOR, takespraiseasrenunciation butquestionunresolved;2 APPARENTmixed/SEEMSconfusingbothhedges leavesroomfornotyetgraspeddifference, ONEDECISIVEcourseSHREYASultimategood linked2.7,3 TWOSETTLEDCOMMITMENTS nistha/discriminatingSANKHYAKNOWLEDGE versusYOGINACTION discipline notonepracticeALL,4 nofreedommerelyUNBEGUNACTIONS norperfectionRENUNCIATIONALONE/nai skarmya bindingeffects,5 NOONEevenMOMENTactionless EVERYONEbyNATUREQUALITIES withoutFULLINDEPENDENCE, embodiedMOVEMENTPERCEPTIONBREATHMINDprocesses notonlyintentionalbattle,6 organsRESTRAINwhileMINDobjectsDWELLS falseconductHYPOCRISY condemned,7 MINDgovernedsenses/ACTIONorgans/noATTACHMENT superiorhypocrite notunconditionalallactionhigherknowledge,8 PRESCRIBEDOBLIGATORYdutyBETTERINACTION/bodyMAINTENANCEitselfrequiresACTION retained.",
+    "3.9–16 SACRIFICE/yajnaEXCEPTIONtoACTIONBONDAGE, KUNTISONactFORTHATPURPOSEnoATTACHMENT, PRAJAPATIcreatesBEINGS TOGETHERWITHSACRIFICE beginning/flourishDESIRESyield/divineCREATIONorder, HUMANSworshippersNOURISHGODS throughSACRIFICE andGODSNOURISHHUMANS inreturn→HIGHESTGOOD notgenericinterhumanmutualaid,12 consumeGIFTSwithoutreturnOFFERING=THIEF/OWEDsacrificialreturn,13 GOODpeopleSACRIFICIALREMAINDER→FAULTS/SINSfree versusCOOKONLYFORSELF=EATSINITSELF/purificationnotmodernsecularcharity,14 beingsFOOD/foodRAIN/rainSACRIFICE/sacrificeACTION causalclaimsretainedunsoftened,15 ACTIONfromBRAHMAN/BRAHMANfromIMPERISHABLE/allPERVADINGBrahmancontinuallySACRIFICE, BrahmancanSACREDUTTERANCEREVELATIONorSUPREMEREALITY andHERECOMMONLYVEDA groundingritual notCreatorBrahma,16 failsFOLLOWthisSETCYCLE wrongfulSENSEenjoymentVAIN/sacrificeREFUSALcondemned.",
+    "3.17–26 selfDELIGHT/selfSATISFIED/selfALONECONTENT noMUSTDO repeatedCOMPLETEFULFILMENT beyondunmetPRIVATEneed,18 nothingGAINfromACTIONOROMISSION/nodependANYBEINGforPRIVATEend,19 THEREFOREALWAYSoughtACTION noATTACHMENT→HIGHEST,20 JANAKAotherROYALSAGESperfectACTIONITSELF andLOKASAMGRAHAWORLDHELD together/prescribeddutiesorder,21 LEADINGpersonconductIMPACTexample/actionORwithdrawal followers learnstandards/effortHONOURimitation,22 KRISHNANOTHINGrequiredTHREEWORLDS/NOUNATTAINEDneededYETACTS,23 conditionalIFTIRELESSACTIONceasedothersFOLLOWALLEVERYWAY/divineexampleVISIBLETEACHERresponsibility,24 noACTION→WORLDSRUIN/disorderSANKARAintermixtureANDCREATUREDESTRUCTION echoesChapter1 familySOCIALORDER,25 attachedIGNORANTactversusKNOWERunattachedWORLDMAINTAIN bothcontinueACTION,26 wiseMUSTNOTunsettleATTACHEDothers insteadDISCIPLINEDACTencouragethemTHEIRacts/preservecommitment allretained.",
+    "3.27–35 ALLactionNATUREGUNAS egoAHAMKARAconfusion attributesSELF/I ALONEdoer Meaning versus I doerExplanation preciselyretained,28 knowingdistinctionsQUALITIESACTIONS/qualitiesOPERATEUPONqualities SENSESANDOBJECTSfield→notATTACHEDasSELFdoing,29 WHOLEknowerNOTDISTURBPARTIALknowers same26prohibition,30 ALLACTIONSENTRUSTKRISHNA mindSELF freeEXPECTATION/POSSESSIVENESSmentalclaimnotphysicalownership/FIGHTnoAGITATIONfever andoffering/knowledgealongbattleCOMMAND,31 CONTINUALLYFOLLOWwithTRUST/noRESENTFULfaultfinding→ACTIONBONDRELEASE acceptancePRACTICEsurrenderALL,32 FAULTFIND ANDNOTFOLLOW deludedALLKNOWLEDGE discernmentLACK/RUIN oppositeoutcome,33 EVENKNOWLEDGEownNATURE/ALLBEINGSfollownature whatFORCEFULSUPPRESSION achieves, Explanation neverthelessNEXTresistATTRACTIONAVERSION keepsnaturepowerdistinctfromsubmission,34 EACHsenseOBJECTS attractionAVERSION presence butDO NOTSUBMITeither PATHENEMIESobstacles,35 OWNIMPERFECTDHARMA BETTERANOTHERWELL/EVENDEATHOWNBETTER/OTHERDUTYDANGERnotfearalone andexplicitARJUNAKSHATRIYAFIGHT no modernreplacement.",
+    "3.36–43 Arjuna wrongDOINGEVENUNWILLING ASIFFORCED notunqualifiedexternalcompulsion, intentionPERFORMANCEgap/newobjectdesireANGER,37 DESIREITISANGER fromPASSIONRAJAS consumingDEEPLYHARMFUL ENEMYinside notexternalothers, frustrationCANturnanger/satisfactionALONEnotsettleinsatiability,38 all3coverings SMOKEFIREdustMIRRORcoverEMBRYOmembrane capacityOBSCUREDnotABSENT/nextverseKNOWLEDGE pluspurificationPRACTICEremoveOBSTRUCTION,39 CONSTANTENEMYofDISCERNING desireHARDSATISFYFIRE feedingCANfuelDEMAND more, recogniseCONTINUINGDISCIPLINE notisolatedINTELLECT,40 SENSESMINDUNDERSTANDINGdwelling desireTHROUGHTHEMcoverKNOWLEDGEdeludesEMBODIEDSELF,41 FIRSTSENSERESTRAINTthenOVERCOME Meaning/DESTROYExplanation desireSINFULdestructiveBOTHJNANAknowledgeANDVIJNANA realisedunderstanding,42 ordered senses<MIND<UNDERSTANDING<SELFeachsuccessivehigher,43 KNOWSELFBEYONDbuddhiSTEADYSELFTHROUGHSELF difficultENEMYDESIRE overcomeandkillfiguratively, repeatedATMANgovernedandgoverningbothroles explicit. No softened battle commands, sin claims or divinely maintained sacrificial/social order.",
+    "BothSourcesretain gita/gita pinnedrevisionc6fce39595445768876ddbb8d1268a9c935e1d2b/classicalSanskrit/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernUPSTREAMtranslationcommentaryimport/Unlicense andTelang1882SBEVIIIChapterIII publicdomainsequenceTERMINOLOGY/originalEnglishprosetranslatedKashmirinotTelangreproduction. Lexicallookup only: clearjan=good/well is attested in KNN BasicReader https://koshur.org/pdf/BasicReader.pdf#page=45 ; no external verse translations, translationAPI or browsertranslation used. All3manuscriptURLs andcitations retained."
+  ],
+  "corrections": [
+    {
+      "before": "عملہِ، یگیہَس، ذمہٕ داری تہٕ خواہشہِ پؠٹھ تمام 43 شلوکن ہٕنٛز اصل معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "عملہِ، یگیہَس، ذمہٕ داری تہٕ خواہشہِ پؠٹھ تمام 43 شلوکن خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ آمٕتِس سنسکرتَس پؠٹھ مبنی اصل تحریر، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ آمٕتِس سنسکرتَس پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "عملہِ پؠٹھ سَمَجھ ہٕنٛز تعریف کرنہٕ پتہٕ",
+      "after": "عملہِ خۄتہٕ سَمَجھ بہتر ؤنِتھ اَمِچ تعریف کرنہٕ پتہٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "تُہنٛدۍ بظاہر مِلِتھ جُلِتھ لفظ",
+      "after": "تُہنٛدۍ بظاہر گڈمڈ لفظ",
+      "occurrences": 1
+    },
+    {
+      "before": "رٔتھ لوٗکھ",
+      "after": "نیک لوٗکھ",
+      "occurrences": 1
+    },
+    {
+      "before": "تمام عیبن نِش آزاد گژھان چھِ۔",
+      "after": "عیبن نِش آزاد گژھان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "توقع تہٕ ملکیتہٕ نِش آزاد گٔژھِتھ",
+      "after": "توقع تہٕ ملکیت کِس احساسہٕ نِش آزاد گٔژھِتھ",
+      "occurrences": 1
+    },
+    {
+      "before": "مطلوبہ مزاج چھُ توقع، ملکیت تہٕ بے چینی نِش آزادی",
+      "after": "مطلوبہ مزاج چھُ توقع، ملکیت کِس احساسہٕ تہٕ بے چینی نِش آزادی",
+      "occurrences": 1
+    },
+    {
+      "before": "کنہِ بیٚیِس کِس رٔتھ پٲٹھۍ ادا کرنہٕ آمٕتِس دھرمَس خۄتہٕ",
+      "after": "کنہِ بیٚیِس کِس جان پٲٹھۍ ادا کرنہٕ آمٕتِس دھرمَس خۄتہٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "جسمٲنی شخصَس الجھاوان۔",
+      "after": "جسم دھاری شخصَس الجھاوان۔",
+      "occurrences": 1
+    },
+    {
+      "before": "جسمٲنی ذاتَس فریب دیوان۔",
+      "after": "جسم دھاری ذاتَس فریب دیوان۔",
+      "occurrences": 1
+    },
+    {
+      "before": "محقق سَمَجھ",
+      "after": "تجربہٕ سۭتۍ حٲصل کرنہٕ آمٕژ سَمَجھ",
+      "occurrences": 2
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter3."
+}

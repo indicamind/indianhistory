@@ -1,0 +1,257 @@
+{
+  "language": "ko",
+  "chapter": 18,
+  "versePairs": 78,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "18.1",
+    "18.2",
+    "18.3",
+    "18.4",
+    "18.5",
+    "18.6",
+    "18.7",
+    "18.8",
+    "18.9",
+    "18.10",
+    "18.11",
+    "18.12",
+    "18.13",
+    "18.14",
+    "18.15",
+    "18.16",
+    "18.17",
+    "18.18",
+    "18.19",
+    "18.20",
+    "18.21",
+    "18.22",
+    "18.23",
+    "18.24",
+    "18.25",
+    "18.26",
+    "18.27",
+    "18.28",
+    "18.29",
+    "18.30",
+    "18.31",
+    "18.32",
+    "18.33",
+    "18.34",
+    "18.35",
+    "18.36",
+    "18.37",
+    "18.38",
+    "18.39",
+    "18.40",
+    "18.41",
+    "18.42",
+    "18.43",
+    "18.44",
+    "18.45",
+    "18.46",
+    "18.47",
+    "18.48",
+    "18.49",
+    "18.50",
+    "18.51",
+    "18.52",
+    "18.53",
+    "18.54",
+    "18.55",
+    "18.56",
+    "18.57",
+    "18.58",
+    "18.59",
+    "18.60",
+    "18.61",
+    "18.62",
+    "18.63",
+    "18.64",
+    "18.65",
+    "18.66",
+    "18.67",
+    "18.68",
+    "18.69",
+    "18.70",
+    "18.71",
+    "18.72",
+    "18.73",
+    "18.74",
+    "18.75",
+    "18.76",
+    "18.77",
+    "18.78"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-18.md",
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "translationSha256BeforeCorrections": "a861524878d81ad4c44851bcb4e89cf8f842ca07194dbe4692d8bfab8a966a54",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "새롭게 서술한 의미와 상세한 문맥적 해설.",
+      "after": "새롭게 집필한 의미와 상세한 문맥적 해설의 한국어 번역.",
+      "reason": "Identify the translation of original English commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute the English Explanation; the Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기의 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 글이다.",
+      "after": "여기의 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 새로 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Preserve original English authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.24 Meaning",
+      "before": "원하는 대상을 구하는 이가 큰 애씀을 들여 행하거나 자아의식적 자기주장으로 행하는 행위는 라자스적이라 불린다.",
+      "after": "원하는 대상을 구하거나 자아의식적 자기주장을 하는 이가 큰 애씀을 들여 행하는 행위는 라자스적이라 불린다.",
+      "reason": "Great strain qualifies the action under either motive, not only desire for objects.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.25 Explanation",
+      "before": "미혹과 사업의 결과에 대한 이러한 무시가",
+      "after": "미혹과 시작한 행위의 결과에 대한 이러한 무시가",
+      "reason": "Undertaking is an action here, not a commercial enterprise.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.44 Meaning and Explanation",
+      "before": "목축",
+      "after": "소를 돌보는 일",
+      "reason": "Cattle-tending specifies cattle; do not broaden it to all livestock farming.",
+      "occurrences": 2
+    },
+    {
+      "section": "18.48 Meaning and Explanation",
+      "before": "모든 시도",
+      "after": "착수하는 모든 일",
+      "reason": "Undertaking includes the work carried out, not merely an attempt.",
+      "occurrences": 2
+    },
+    {
+      "section": "18.52 Meaning",
+      "before": "고요한 곳에 자주 머물고",
+      "after": "홀로 있는 곳에 자주 머물고",
+      "reason": "Solitude is being alone, not only quiet surroundings.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.52 Explanation",
+      "before": "고요한 곳에 살고",
+      "after": "홀로 살고",
+      "reason": "Preserve solitude rather than merely quiet surroundings.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.53 Meaning and Explanation",
+      "before": "거만한 힘",
+      "after": "남을 억누르는 힘",
+      "reason": "Domineering power concerns dominating others, distinct from the separately named arrogance.",
+      "occurrences": 2
+    },
+    {
+      "section": "18.54 Explanation",
+      "before": "브라만 실현의 상태",
+      "after": "브라흐만을 깨달은 상태",
+      "reason": "Realisation means insight/attainment, not bringing Brahman into existence.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.55 Meaning",
+      "before": "나를 진리 안에서 알고 나서",
+      "after": "나를 진실로 알고 나서",
+      "reason": "In truth qualifies knowing Krishna, rather than a location within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.55 Explanation",
+      "before": "사람은 크리슈나를 진리 안에서",
+      "after": "사람은 크리슈나를 진실로",
+      "reason": "Translate knowing in truth directly.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.55 Explanation",
+      "before": "그를 이렇게 안 뒤에 사람 안으로 들어간다.",
+      "after": "그를 이렇게 안 뒤에 사람은 그분 안으로 들어간다.",
+      "reason": "The person enters Krishna; the current sentence instead says entering a person and loses the proper recipient.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.56 Meaning and Explanation",
+      "before": "영원하고 썩지 않는 상태",
+      "after": "영원하고 소멸하지 않는 상태",
+      "reason": "Imperishable is broader than not rotting.",
+      "occurrences": 2
+    },
+    {
+      "section": "18.61 Meaning",
+      "before": "기계 장치 위에 올려진 듯이 자신의 마야를 통해 모든 존재를 회전시키신다.",
+      "after": "기계 장치 위에 올려진 모든 존재를 자신의 마야를 통해 회전시키신다.",
+      "reason": "The Meaning states mounted upon a mechanism directly; keep the explicit as-though comparison only in the Explanation where English has it.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction and18.78 Meaning and Explanation",
+      "before": "번영",
+      "after": "행운",
+      "reason": "Preserve fortune distinctly from the separately listed flourishing.",
+      "occurrences": 3
+    },
+    {
+      "section": "introduction and18.49–54 metaphysical Brahman",
+      "before": "브라만 도달",
+      "after": "브라흐만 도달",
+      "reason": "Brahman is the metaphysical referent, distinct from the actual Brahmin caste references in41–42.",
+      "occurrences": 2
+    },
+    {
+      "section": "introduction and18.49–54 metaphysical Brahman",
+      "before": "브라만에 도달",
+      "after": "브라흐만에 도달",
+      "reason": "Brahman is the metaphysical referent, distinct from the actual Brahmin caste references in41–42.",
+      "occurrences": 2
+    },
+    {
+      "section": "introduction and18.49–54 metaphysical Brahman",
+      "before": "브라만 안에 확립",
+      "after": "브라흐만 안에 확립",
+      "reason": "Brahman is the metaphysical referent, distinct from the actual Brahmin caste references in41–42.",
+      "occurrences": 6
+    }
+  ],
+  "findings": [
+    "Read and directly compared complete metadata/introduction, all78 full Meaning/Explanation pairs in ranges1–15/16–30/31–45/46–60/61–78, and all3 complete Sources. Exact corrections are authored and unapplied.",
+    "18.1–15 retain the distinct definitions of samnyasa/tyaga, desired-result actions versus ALL-action fruits, the two reported views, three kinds of relinquishment, continued prescribed duty/sacrifice/giving/austerity, absence of attachment and fruit claims, disagreeable/agreeable action, embodied impossibility of total inaction, AFTERDEATH threefold fruits, and all5 causes with divine presiding powers OR Lord governance; body/speech/mind RIGHTandWRONG all remain.",
+    "18.16–30 retain the rejection of the isolated self as SOLEagent, literal killing while neither killing NORbeingbound, Shankara ultimate nonagency versus Ramanuja dependent individual agency, knowing/object/knower versus instrument/action/agent; imperishable UNDIVIDEDreality for Shankara ONESELF versus Ramanuja COMMONnature of distinctselves; rajasic plurality and tamasic fragment, allmotives/consequences/loss/injury/capacity, allqualities of3agents, engagement/withdrawal and duty/prohibition/danger/security/bondage/liberation pairs. Great strain applies under BOTHrajasicmotives, and undertaking is not narrowed to a business.",
+    "18.31–45 retain inaccurate discrimination versus tamasic REVERSAL, yoga holding mind/breath/senseACTIVITIES, dharma/pleasure/materialgain WITHattachment, tamasic sleep/fear/grief/despondency/CONCEIT, sattvic poisonTHENnectar versus rajasic nectarTHENpoison and tamasic delusion throughout, and NOearthlyORdivinebeing beyond3gunas. Explicit4varna duties arise from THEIRNATURE: Brahmin sacredknowledge/trust, Kshatriya NOTRETREATINGinBATTLE/governance, Vaishya AGRICULTURE/CATTLE/TRADING and Shudra SERVICE; no modern reframing. All5 actual Brahmin caste mentions are deliberately retained while metaphysical Brahman is distinguished.",
+    "18.46–60 retain worship through OWNwork of the being FROMWHOMall arise and BYWHOMallpervaded, imperfectOWNdharma above wellperformedANOTHER, nature-bornworknotabandoneddespitefaults, smoke/fire, nonactionfulfilment, Brahmanattainment,51–53 continuous disciplines/relinquishments. Solitude is beingalone, domination distinct from arrogance, Brahmanrealisation meansinsight, and55the PERSONentersKRISHNA (corrected mistaken recipient), through DEVOTION→trueKNOWLEDGE→entry. Grace/refuge explicitly coexist with ALLactions; highestaim/attention/buddhiyoga, egoisticrefusalRUIN, futileNOFIGHT decision and even UNWILLINGfightcompulsion remain.",
+    "18.61–73 retain LordINALLHEARTS/maya/MECHANISM, WHOLEbeingrefugeINHIMALONE, grace/supremepeace/abidingstate, actASYOUCHOOSEAFTERfullreflection, Krishna dear-friend promise, mind/devotion/worship/bowing/HIMALONE, ALLDHARMASrenounced and liberationfromALLsins.18.66 Shankara abandonsactions/establishesselfknowledge versus Ramanuja surrendersagency/fruits WHILEperforming dedicatedduties AND abandonsburdensomeexpiatoryrites relyingLord; all distinct. Four transmission prohibitions, devoteeteacher rewards, studyknowledge-sacrifice/listenerfaithNOhostility, undividedattention/ignorancegone, Arjuna grace/remembrance/doubtfree/IWILLDOYOURWORDS remain.",
+    "18.74–78 remain Sanjaya’s OWNreporttoDhritarashtra, hishair-standingwonder, VyasaGRACEenablingdirecthearingKRISHNAHIMSELF, repeatedJOYfromremembereddialogueANDChapter11form, and HISfinalCONVICTION that fortune/victory/flourishing/steadfastrightpolicy accompanyKrishnaandBOWBEARINGArjuna. Fortune is distinct from flourishing, not collapsed into two synonymous prosperity terms.",
+    "All3Sources preserve pinned Sanskrit/displayed Devanagari/generated IAST/localcorrections/noimportofmodernupstreamtranslationscommentary,1882VIII/XVIII publicdomainTelangcomparison and originalEnglishauthorship, and named distinctagency/unity/18.66commentarytraditions. All8URLs, citationmarkers,sourceHash/textSourceHash andidentifiersremainunchanged."
+  ],
+  "comparedVersePairs": 78,
+  "reviewedAtSourceCommit": "b8d1aa18e66bcd536a98975dc543bfedabfb58d3",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

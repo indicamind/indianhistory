@@ -20,7 +20,7 @@
     "all5 complete Sources"
   ],
   "findings": [
-    "Directly compared metadata, full introduction, all20 complete Meaning and Explanation pairs, and all5 complete Sources against unchanged approved English in full ranges1–10/11–20. Applied corrections clarify English-intermediary provenance in excerpt, both methods and Source2; abode rather than an upper floor or tier15.6; realised perception15.11; and the major reversal15.18 in both Meaning and Explanation, where the source says higher even than the IMPERISHABLE but Turkish repeats higher than the PERISHABLE. Corrections applied; source commit and verification remain.",
+    "Directly compared metadata, full introduction, all20 complete Meaning and Explanation pairs, and all5 complete Sources against unchanged approved English in full ranges1–10/11–20. Applied corrections clarify English-intermediary provenance in excerpt, both methods and Source2; abode rather than an upper floor or tier15.6; realised perception15.11; and the major reversal15.18 in both Meaning and Explanation, where the source says higher even than the IMPERISHABLE but Turkish repeats higher than the PERISHABLE. Corrections applied; source committed and current website/offline verification passed.",
     "15.1–6 preserve enduring rather than eternal ashvattha, roots above and branches below, Vedic hymn leaves and the Veda-knowing claim. Branches extend above and below, gunas nourish them, sense objects are shoots, and further roots bind through action in the human world. The tree's full form, end, beginning and foundation cannot be grasped; the strong nonattachment weapon must nevertheless cut it. Refuge in the primal person follows cutting and leads to no return. All qualifications remain in15.5: pride and delusion absent, attachment conquered, constancy in the self, desires turned away, pleasure/pain opposites transcended. The supreme abode needs neither sun, moon nor fire and entails no return, distinguished from ordinary illuminated worlds.",
     "15.7–11 preserve the eternal portion becoming the living self, mind as the sixth sense, and all capacities drawn from nature. Shankara's apparent division through limiting conditions of the partless supreme Self remains distinct from Ramanuja's real dependent constituent of the Lord [3]. The self transports senses and mind between bodies like wind carrying scents; all five perception capacities plus mind remain listed. Deluded people fail to perceive departure, remaining or experience associated with qualities; the eye of knowledge perceives them. Striving yogins perceive the inner self, while striving alone without preparation and discernment fails.",
     "15.12–15 preserve Krishna's radiance in sun, moon and fire; entering earth to sustain beings; Soma identified here with the moon and nourishment of ALL plants through sap; universal digestive fire with both prana and apana and FOUR food types. Chewing, drinking, licking and sucking remain examples rather than an exclusive universal taxonomy, and Sources5 retains variation [5]. Krishna sits in every heart and is the source of memory, knowledge AND their loss. The text retains all-Veda knowability, maker of Vedanta and knower of the Vedas.",
@@ -74,8 +74,10 @@
       "occurrences": 2
     }
   ],
-  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
-  "verificationPassed": false,
+  "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "58d5d4b294aa2d14e5a6ebee73ad8501f6b1c065fe18a8722aea5dd589b629c5",
-  "correctionsAppliedAtCommitBaseline": "4b8b02c37b8d74a44991a56deebfd2f47c2c0feb"
+  "correctionsAppliedAtCommitBaseline": "4b8b02c37b8d74a44991a56deebfd2f47c2c0feb",
+  "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
+  "commentarySourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
 }

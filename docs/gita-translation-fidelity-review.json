@@ -97,7 +97,7 @@
     "missingManuscripts": [],
     "problems": [],
     "complete": true,
-    "method": "Current translationProblems and compileCommentary across all612 Gita translations, approved English and original Sanskrit. Structural completeness does not prove semantic fidelity of the116 outstanding manuscripts."
+    "method": "Current compiler and translation-problem checks across612 manuscripts/23834 pairs. Structural checks do not prove semantic fidelity of108 remaining manuscripts."
   },
   "reviewed": [
     {
@@ -11820,7 +11820,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared metadata, complete introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–11/12–22/23–33/34–42. Applied corrections clarify English-intermediary provenance excerpt/Explanation method/Sources2–3; introduction catalogue scope; HIGHEST superlatives10.1/12/15; ancestry relative clause applies to all named progenitors10.6; agreement10.9/12/22/33; SAME devotees with BOTH dedication and loving worship10.10; recitation rather than unspecific repetition10.25; QUALIFIED rather than registered recognition of desire10.28; grammatical COORDINATE compound rather than administrative coordination10.33; powers arise FROMRADIANCE rather than a confused reflexive source and EXHAUSTIVE rather than consumer measure10.41. Corrections applied; source commit and verification remain.",
+        "Directly compared metadata, complete introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–11/12–22/23–33/34–42. Applied corrections clarify English-intermediary provenance excerpt/Explanation method/Sources2–3; introduction catalogue scope; HIGHEST superlatives10.1/12/15; ancestry relative clause applies to all named progenitors10.6; agreement10.9/12/22/33; SAME devotees with BOTH dedication and loving worship10.10; recitation rather than unspecific repetition10.25; QUALIFIED rather than registered recognition of desire10.28; grammatical COORDINATE compound rather than administrative coordination10.33; powers arise FROMRADIANCE rather than a confused reflexive source and EXHAUSTIVE rather than consumer measure10.41. Corrections applied; source committed and current website/offline verification passed.",
         "10.1–10.11 retain HIGHESTWORD delightedLISTENING welfareMOTIVE; GODSHOSTSGREATSAGES NOHISORIGINknowledge becauseHETHEIRORIGIN allways;10.3 UNBORN BEGINNINGLESS LORDWORLDS→NODELUSION ALLWRONGDOINGFREED Meaning vs SINSBIND Explanation.10.4 fullunderstanding KNOWLEDGE delusionFREE patienceTRUTH senseCONTROL mindCALM pleasurePAIN becomingPASSING fearFEARLESS and10.5 NONHARM EQUALITY CONTENTMENT AUSTERITYGIVING HONOURDISHONOUR allHIMALONESOURCE bothvirtuesopposedexperiences.10.6 SEVENGREATSAGES FOURANCIENTONES MANUS mindBORN HISBEING, differentTRADITIONGROUPING FOUR canattachMANUS orADDITIONALPRIMORDIALSAGES [3] notflattened.10.7 VIBHUTI manifestations YOGA sovereignPOWER trueKNOW→UNWAVERINGYOGA NODOUBT.10.8 SOURCEALL allPROCEEDHIM wiseUNDERSTAND→DEVOTION BHAVA affectivedisposition.10.9 MINDLIFEtowardHIM mutualENLIGHTEN continualSPEECH satisfactionDELIGHT.10.10 LOVINGCONTINUALDEVOTEES receiveBUDDHIYOGA GIFT H E→COMEHIM practiceANDDIVINEINITIATIVE.10.11 COMPASSION WITHINTHEIRBEING IGNORANCEDARKNESSDESTROY shiningKNOWLEDGELAMP personalillumination.",
         "10.12–10.22 retain SUPREMEBRAHMAN ABODE HIGHESTPURIFIER ETERNALDIVINEPERSON PRIMORDIALDEITY UNBORN ALLPERVADING, fromWARRIORCHARIOTEER toDIVINEREALITY.10.13 NARADA ASITA DEVALA VYASA ALLSAGES testimony ANDHISSELFinstruction trustQUESTIONboth.10.14 ALLTRUE KESHAVA GODSDANAVAS notknowMANIFESTATION limitscosmicBEINGS.10.15 H EALONEKNOWSELFTHROUGHSELF highestPERSON sourceBEINGS LORDBEINGS GODGODS LORDWORLD selfrevelationnextCh11.10.16 FULLmanifestationrequest worldsPERVADE REMAIN FINITELISTvsINEXHAUSTIBLEreality.10.17 CONTINUALcontemplate HOWKNOW WHICHPARTICULARFORMS;10.18 AGAINDETAIL YOGAandMANIFESTATION NECTARLIKEWORDS NEVERsatiated.10.19 CHIEFEXAMPLES ONLY becauseNOENDEXTENT.10.20 SELF ALLBEINGSHEARTS BEGINMIDDLEEND universalinwardfirst;10.21 ADITYA VISHNU LIGHTS SUN MARUT MARICHI NAKSHATRA lunarMANSIONSORSTARS MOON fullclassdistinction.10.22 SAMA VEDA VASAVAINDRA sensesMIND livingCONSCIOUSNESS ordinaryfunctionsANDdistinguishedfigures.",
         "10.23–10.33 retain RUDRASHANKARASHIVA YAKSHARAKSHASA WEALTHLORDKUBERA VASUFIRE PEAKMOUNTAINMERU.10.24 HOUSEHOLDPRIESTBRIHASPATI CHIEF ARMYCOMMANDERSKANDA WATERBODYOCEAN.10.25 GREATSAGEBHRIGU SINGLEOM UTTERANCE JAPArecitationSACRIFICE IMMOBILEHIMALAYA;10.26 ALLTREEASHVATTHAPIPAL DIVINESAGENARADA GANDHARVACHITRARATHA perfectedKAPILA, futureCh15TREEdifferentcontext.10.27 HORSEUCCHAIHSHRAVAS nectarIMMORTALITYBORN oceanCHURNgodsASURAS, LORDLYELEPHANTAIRAVATA sameaccount andHUMANKING highestPOLITICALrank direct.10.28 WEAPONTHUNDERBOLT WISHCOW KANDARPAgenerationDESIRE qualified7.11 VASUKISERPENT.10.29 NAGAANANTA WATERBEINGVARUNA ANCESTORARYAMAN restrainerYAMA notconflatesnagaandserpentgroups.10.30 DAITYAPRAHLADA devoteeLINEAGE TIMEreckoners LIONanimal VINATASON GARUDABIRD.10.31 PURIFIERWIND WEAPONBEARERRAMA MAKARAWATERCREATURE IDvariestraditional notdeclareonlycrocodile GANGAJAHNAVI sageJAHNU.10.32 CREATIONBEGINENDMIDDLE SELFKNOWLEDGE ADHYATMAVIDYA VA DA reasonedDISCUSSIONtruthaim ownDIALOGUE included.10.33 LETTERA DVANDVA coordinateTERMS pairedGROUPEDstanding inexhaustibleTIME allFACESSUSTAINER.",
@@ -11847,7 +11847,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared full metadata, complete introduction, all55 full Meaning/Explanation pairs and both complete Sources against unchanged approved English in full ranges1–11/12–22/23–33/34–44/45–55. Applied corrections clarify English-intermediary provenance Explanation method/Source2, retaining already explicit Meaning method; kindness shown rather than felt; SUPREME superlatives11.1/3/47; IMPERISHABLE rather than INEXHAUSTIBLE11.2/4/18/31/37; IMMEASURABLE rather than excessive/unmeasured11.17/19/40/42; RESTINGPLACE rather than only support11.18/38; perfectedbeings alongside sages not a confused comparison with ordinary humans11.21; FANGS rather than MOLARS11.23/25/27; explicit innerSELF11.24 while retaining innerBEING Explanation; warriors caught between YOUR teeth rather than their own11.27; perfectedhosts bow TOYOU11.36; grammar11.37; thinkingoffriend rather than implying falsely imagined friendship11.41; third-person Arjuna in narration11.47. Corrections applied; source commit and verification remain.",
+        "Directly compared full metadata, complete introduction, all55 full Meaning/Explanation pairs and both complete Sources against unchanged approved English in full ranges1–11/12–22/23–33/34–44/45–55. Applied corrections clarify English-intermediary provenance Explanation method/Source2, retaining already explicit Meaning method; kindness shown rather than felt; SUPREME superlatives11.1/3/47; IMPERISHABLE rather than INEXHAUSTIBLE11.2/4/18/31/37; IMMEASURABLE rather than excessive/unmeasured11.17/19/40/42; RESTINGPLACE rather than only support11.18/38; perfectedbeings alongside sages not a confused comparison with ordinary humans11.21; FANGS rather than MOLARS11.23/25/27; explicit innerSELF11.24 while retaining innerBEING Explanation; warriors caught between YOUR teeth rather than their own11.27; perfectedhosts bow TOYOU11.36; grammar11.37; thinkingoffriend rather than implying falsely imagined friendship11.41; third-person Arjuna in narration11.47. Corrections applied; source committed and current website/offline verification passed.",
         "11.1–11.11 retain supremeINWARDSELFteaching KINDNESS delusionGONE requestVISION; ARISEPASSBEINGS imperishableGREATNESS lotusEYE7–10preparation;11.3 affirmsHISSELFrevelation sovereignFORM highestPERSON aiSHVARALORDSHIPPOWER;11.4 IFHECONSIDERSARJUNAABLE MASTER YOGA showIMPERISHABLESELF decisionLORD;11.5 HUNDREDSTHOUSANDS divineCOLOURSHAPES;11.6 ADITYAVASURUDRA TWOASHVIN MARUT neverbeforeWONDERS knowncategoriesunprecedentedwhole;11.7 ENTIREMOVINGUNMOVING WORLD ONEPLACE BODY plusWHATEVERWISH Gudakesha includesbattlequestion;11.8 CANNOTOWN EYE DIVINEEYE GIFT formANDcapacityFROMKRISHNA;11.9 SANJAYADHRITARASHTRA HARI greatYOGAMASTER showedPARTHA SUPREMESOVEREIGNFORM;11.10 MANYMOUTHEYES astonishingSIGHTS ORNAMENTS raisedDIVINEWEAPONS destructionpresentfromstart;11.11 divineGARLANDGARMENT perfumeANOINT radiantINFINITE ALLDIRECTIONS no boundedportrait.",
         "11.12–11.22 retain CONDITIONAL THOUSANDSUNS simultaneousRADIANCE MIGHTRESEMBLE notassertactualthousandsunexplosion;11.13 ENTIREWORLD MANYDIVIDED yetONEPLACE GODGODSBODY diversityANDUNITY;11.14 DHANANJAYA WONDER HAIRSTAND HEADBOW JOINEDHANDS;11.15 ALLGODS HOSTS BRAHMALOTUS ALLSAGES DIVINESERPENTS beyondhumansbattle;11.16 COUNTLESS ARMSBELLIES MOUTHEYES INFINITEALLSIDES NOBEGINMIDDLEEND VISVARUPA boundariesunfindable;11.17 CROWN MACE DISCUS radiantMASS SUNFIRE allaround difficultLOOK IMMEASURABLE;11.18 IMPERISHABLE supremeKNOWABLE universeHIGHESTRESTPLACE UNFAILING ET ERNALDHARMAGUARD ETERNALPERSON;11.19 NOBEGINMIDDLEEND infinitePOWER countlessARMS SUNMOONEYES blazingFIRE FACE radianceUNIVERSEHEAT.11.20 HEALONE SPACEHEAVENEARTH EVERYDIRECTION WONDERFULTERRIBLE→THREEWORLDSTREMBLE;11.21 godsENTER someFEARPRAISE HANDSJOINED GREATSAGESPERFECTED SVASTIWELLBEING abundantHYMNS;11.22 allRUDRAADITYAVASUSADHYAVISHVEDEVA TWOASHVINMARUT HEATDRINKINGANCESTORS GANDHARVAYAKSHAASURASIDDHA astonishedGAZE, USHMAPAH receivesOFFERINGS.",
         "11.23–11.33 retain allMOUTHEYES ARMS THIGHSFEET BELLIES terribleFANGS WORLDANDARJUNA FEAR;11.24 SKYTOUCH MANYCOLOURS GAPINGMOUTHS enormousSHININGEYES INNERSELFshaken neitherSTEADINESSPEACE VISHNU;11.25 ENDTIMEFIRES FANGEDMOUTHS DIRECTIONSLOST NOREFUGE graceLORDGODS UNIVERSERESTPLACE.11.26 allDHRITARASHTRASONS KINGHOSTS BHISHMADRONAKARNA CHARIOTEERSON ANDOWNSIDECHIEFS destructionnotonlyenemy;11.27 RUSHFANGEDMOUTHS BETWEENYOURTEETH HEADSCRUSHEDTOPIECES graphicdetailpreserved;11.28 MANYRIVERS OCEANALONE humanHEROES blazingMOUTHS;11.29 MOTHS HURRYFLAME DESTROY bothsimileandapplicationREPEATDEATH notsoftened;11.30 ALLWORLDS DEVOUR LICKALLSIDES fierceRADIANCE fillsSCORCHUNIVERSE VISHNU;11.31 WHOTERRIBLEFORM highestGOD PRIMAL undertak ingUNKNOWN HOMAGEGRACE inquirywithinreverence;11.32 HEISTIME grownMIGHTY WORLDDESTROYER NOWDESTRUCTION OPPOSINGWARRIORS WITHOUTARJUNA CEASEBEING;11.33 RISE RENOWN ENEMIESDEFEAT prosperousKINGDOM ALREADYHESLAIN merelyINSTRUMENT SAVYASACHIN BOWEITHERHAND, notbothhandsambiguity.",
@@ -11902,7 +11902,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared metadata, complete introduction including verse-numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–9/10–18/19–27/28–35. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; EGO rather than ambiguous sense of SELF13.6; bodily AGGREGATE rather than integrity13.7; straightforward conduct rather than only truthfulness13.8; egoism as I-claim rather than only moral selfishness13.9; SUPREME superlatives13.13/23/28/32/35; favourable/unfavourable wombs in Meaning13.22 while preserving good/evil wombs in Explanation; MEDITATION rather than generic deep thinking13.25/26; NONAGENCY rather than inactivity13.30. Corrections applied; source commit and verification remain.",
+        "Directly compared metadata, complete introduction including verse-numbering note, all35 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–9/10–18/19–27/28–35. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; EGO rather than ambiguous sense of SELF13.6; bodily AGGREGATE rather than integrity13.7; straightforward conduct rather than only truthfulness13.8; egoism as I-claim rather than only moral selfishness13.9; SUPREME superlatives13.13/23/28/32/35; favourable/unfavourable wombs in Meaning13.22 while preserving good/evil wombs in Explanation; MEDITATION rather than generic deep thinking13.25/26; NONAGENCY rather than inactivity13.30. Corrections applied; source committed and current website/offline verification passed.",
         "Metadata/introduction retain bodyFIELD, constituentsKNOWLEDGEQUALITIES, BRAHMAN natureEXPERIENCER liberation, SELF neitherACTNORSTAIN. Numbering explicitly retains ARJUNAQUESTION13.1 =35verses; editions OMIT/UNNUMBER startKRISHNA13.1 andsubsequentreferencesONELOWER, localfirstREPLY13.2.13.1 THREEPAIRS natureSPIRIT fieldKNOWER knowledgeKNOWN withoutidentityassumption.13.2 BODYFIELD consciousSELFKNOWER bodilySENSATIONSACTIONSCHANGESknown notknower.13.3 KRISHNAKNOWER EVERYFIELD trueKNOWLEDGE, SHANKARA oneSELF appearsMANY bodilyLIMITS vs RAMANUJA individualselvesDISTINCTLORD governsKNOWSALL [3] notmerge.13.4 FIELDNATURE CHANGES ORIGINS WHATFROMWHAT knowerIDENTITYPOWERS fullquestions.13.5 SAGES sacredHYMNS reasonedBRAHMAN formulations BRAHMASUTRAPADA canformulations identitywithBRAHMASUTRAS FURTHERINTERPRETIVEQUESTION notassertbookdating.13.6 allFIVEGREATELEMENTS EGO UNDERSTANDING UNMANIFEST TEN SENSES=FIVEPERCEPTION FIVEACTION ONE MIND FIVE OBJECTS entireMENTALINNATURE notknower;13.7 DESIREAVERSION PLEASUREPAIN bodilyAGGREGATE consciousFUNCTION sustainingRESOLVE modificationsFIELD.",
         "13.8–13.18 retain fullHUMILITY PRETENCEFREE NONINJURY PATIENCE STRAIGHTFORWARD TEACHERSERVICE PURITY STEADY SELFRESTRAINT andknowledgePREPARATION.13.9 senseOBJECTDISPASSION EGOISMFREE repeatedBIRTHDEATHOLDAGEILLNESS SUFFERINGLIMITATION ICLAIMrelinquish.13.10 NOATTACH CHILDRENSPOUSEHOME noPOSSESSIVECLING evenmindDESIREDUNDESIREDEVENTS familyATTACHMENTSandfortune;13.11 H I MEXCLUSIVEDEVOTION UNSWERVING UNDIVIDEDYOGA secludedPLACE liking littledelightSOCIALCROWD, Explanation lackDELIGHTsameassource.13.12 SELFKNOWLEDGECONSTANCY purposeREALITYKNOWLEDGE insight ALLLIST8–12 calledKNOWLEDGE contraryIGNORANCE notacademicfactslist.13.13 KNOWABLE BRAHMAN BEGINNINGLESS supreme IMMORTALITY neitherSATASAT, ANADIMATPARAM grammarreadings SUPREMEvsRELATIONKRISHNA both.13.14 HANDSFEET EYESHEADSMOUTHS EARS EVERYWHERE allWORLDencircle notonebodylimit.13.15 allSENSEFUNCTIONS manifest yetNOSENSES OWN, unattachedSUSTAINALL qualityFREE yetEXPERIENCEQUALITIES allpairedclaims.13.16 INOUT MOVINGUNMOVING SUBTLE difficultKNOW FARNEAR noLOCATIONlimit;13.17 UNDIVIDED AS THOUGH DIVIDED qualifier SUSTAIN ABSORB SOURCE renewableCREATIONsameREALITY divisionsBEINGS.13.18 LIGHTOF LIGHTS BEYONDDARK KNOWLEDGE OBJECT GOAL ALLHEARTS sameilluminatingreality.",
         "13.19–13.27 retain FIELD KNOWLEDGE KNOWABLE summary DEVOTEE understand FIT HISSTATE no prematureclaimalreadyattained.13.20 BOTHNATURESPIRIT BEGINNINGLESS changesANDGUNAS fromNATURE spiritEXPERIENCER distinctconjunctionbody.13.21 NATURECAUSE EFFECTSINSTRUMENTS bodyFACULTIES, SPIRITCAUSE experiencePLEASUREPAIN no agencyroleswap.13.22 NATURESITUATED SPIRIT experiencesGUNAS ATTACH→birthFAVOURABLEUNFAVOURABLE Meaning vs GOOD EVIL WOMBS Explanation, conditionsaccordingATTACHMENT repeatedbody.13.23 fullWITNESS PERMITTER SUSTAINER EXPERIENCER GREATLORD SUPREMESELF; SHANKARA titlesSUPREMESELF vs RAMANUJA INDIVIDUALSELF superiorGOVERNSBODY SENSEMIND, titlesidentifyDIFFERENTsubjects [3] notsanitizeinterpretiveconflict.13.24 KNOWSPIRITNATUREGUNAS thisway NOREBIRTH HOWEVERLIVING sufficientknowledge asEnglishnotaddethicalqualification.13.25 THREEways SELFSEE withinSELF BYSELF MEDITATION discriminatingSANKHYAKNOWLEDGE ACTIONYOGA distinguishedSELFNATURE.13.26 OTHERSNOTKNOW ways HEARFROMOTHERS WORSHIP devotedHEARD THEYTOOBEYONDDEATH allmeansrelease.13.27 EVERY MOVINGUNMOVING being FIELDKNOWER conjunction universalstationaryincluded.",
@@ -11929,7 +11929,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared metadata, complete introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–9/10–18/19–27. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; CRAVING rather than weak generic desire14.7; deluded beings forms of birth rather than illusory births14.15; release from the WHOLEdomain of gunas rather than confusing all domains14.18; equal REGARD rather than respect toward earth/stone/gold14.24; self-driven initiatives rather than implying the metaphysical Self drives action14.25; EVERLASTINGdharma in Meaning14.27 while preserving ENDURINGdharma in Explanation. Corrections applied; source commit and verification remain.",
+        "Directly compared metadata, complete introduction, all27 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–9/10–18/19–27. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; CRAVING rather than weak generic desire14.7; deluded beings forms of birth rather than illusory births14.15; release from the WHOLEdomain of gunas rather than confusing all domains14.18; equal REGARD rather than respect toward earth/stone/gold14.24; self-driven initiatives rather than implying the metaphysical Self drives action14.25; EVERLASTINGdharma in Meaning14.27 while preserving ENDURINGdharma in Explanation. Corrections applied; source committed and current website/offline verification passed.",
         "14.1–14.9 retain HIGHESTBESTKNOWLEDGE allSAGESsupremePERFECTION fromHERE liberation;14.2 KNOWLEDGEREFUGE SADHARMYALIKEHISNATURE notidentityclaim noBIRTHCREATION noDISTRESSDISSOLUTION cosmiccycle;14.3 GREATBRAHMAN generativeNATUREWOMB HESEED places ALLBEINGSBIRTH;14.4 ALLWOMBS allFORMS sameNATUREWOMB HIMSEEDFATHER allkindsofbirth.14.5 SATTVARAJASTAMAS NATUREBORNGUNAS bindIMPERISHABLEEMBODIEDSELF body, imperishabilityALONEnotFREEDOM.14.6 SATTVAPURE ILLUMINES DISORDERFREE yetBIND KNOWLEDGEHAPPINESSATTACH evenDESIRABLESTATEStoTRANSCEND;14.7 RAJASPASSION CRAVINGATTACH ACTIONATTACHBIND;14.8 TAMASIGNORANCEBORN DELUDESALLEMBODIED HEEDLESSLAZYSLEEPBIND, obscuresKNOWLEDGENEGLECT;14.9 eachspecificBOND sattvaHAPPINESS rajasACTION tamasKNOWLEDGECOVERHEEDLESS allnotfreedom.",
         "14.10–14.18 retain allTHREEmutualovercomings alternatelyDOMINATE, signsrecognition.14.11 ALLBODYGATES knowledgeLIGHT SATTVAINCREASE sensesPERCEIVE clarity;14.12 RAJASINCREASE GREED OUTWARDACTIVITY WORKUNDERTAKING RESTLESSCRAVING signs acquisitiondesiredOBJECT noquiet;14.13 TAMASINCREASE noILLUMINATION INACTIVITY HEEDLESSDELUSION allfour contrastslightpassion.14.14 DEATHSATTVADOMINANT→PUREWORLDS KNOWHIGHEST favourableYETbeyondALLultimateGOAL;14.15 DEATHRAJAS→ACTIONATTACHEDbirth DEATHTAMAS→DELUDEDBEINGbirth conditionsfutureconduct.14.16 GOODACTIONPURESATTVIC FRUIT RAJASSUFFER TAMASIGNORANCE goodFRUITstillTRIGUNA domain notliberation;14.17 SATTVAKNOWLEDGE RAJASGREED TAMASHEEDLESSDELUSIONIGNORANCE fullthreegroups.14.18 SATTVAUP RAJASMIDDLE LOWESTTAMASDOWN rankedDESTINATIONSnotsoftened, thenRELEASEWHOLEDOMAIN.",
         "14.19–14.27 retain NOAGENTBESIDESQUALITIES knowBEYOND→HISSTATE SELF NONAGENT Ch13 natureactivityattributionceases.14.20 BODYPRODUCINGTHREE beyond→FREE BIRTHDEATHOLDAGESUFFERING IMMORTALITY wholeCYCLE.14.21 ARJUNATHREEQUESTIONS SIGNS CONDUCT HOWCROSS likeCh2settledwisdom.14.22 ILLUMINATIONACTIVITYDELUSION noHATEARISING noLONGCEASING allTHREEqualities signs;14.23 impartialWITNESS unSHAKEN standsFIRM knowingGUNASOPERATING notSELFidentity;14.24 PLEASUREPAIN SELFESTABLISHED EARTHSTONEGOLD sameREGARD PLEASANTUNPLEASANT STEADY BLAMEPERSONALPRAISE equal allpairs.14.25 HONOURDISHONOUR FRIENDENEMYSIDES equal, ALLSELFDRIVENUNDERTAKINGS Meaning vs ALLUNDERTAKINGS Explanation retains sourcequalificationdistinction, ExplanationdesireINITIATIVES fruitsBOND.14.26 HIMSERVICE unwaveringBH AKTIYOGA beyondQUALITIES FITBRAHMANSTATE notalreadyidenticalattainmentclaim.14.27 HEFOUNDATION immortalIMPERISHABLEBRAHMAN EVERLASTINGDHARMA COMPLETEHAPPINESS; ExplanationBRAHMAN IMMORTALITY ENDURINGDHARMA COMPLETEHAPPINESS distinctgrammarretained. SHANKARA foundationINNERSELF recognisedSUPREMESELFKNOWLEDGE vs RAMANUJA LORD BASISLIBERATEDSTATEHAPPINESS UNWAVERINGDEVOTIONREFUGE [3], differencesnotmerged.",
@@ -11955,7 +11955,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared metadata, full introduction, all20 complete Meaning and Explanation pairs, and all5 complete Sources against unchanged approved English in full ranges1–10/11–20. Applied corrections clarify English-intermediary provenance in excerpt, both methods and Source2; abode rather than an upper floor or tier15.6; realised perception15.11; and the major reversal15.18 in both Meaning and Explanation, where the source says higher even than the IMPERISHABLE but Turkish repeats higher than the PERISHABLE. Corrections applied; source commit and verification remain.",
+        "Directly compared metadata, full introduction, all20 complete Meaning and Explanation pairs, and all5 complete Sources against unchanged approved English in full ranges1–10/11–20. Applied corrections clarify English-intermediary provenance in excerpt, both methods and Source2; abode rather than an upper floor or tier15.6; realised perception15.11; and the major reversal15.18 in both Meaning and Explanation, where the source says higher even than the IMPERISHABLE but Turkish repeats higher than the PERISHABLE. Corrections applied; source committed and current website/offline verification passed.",
         "15.1–6 preserve enduring rather than eternal ashvattha, roots above and branches below, Vedic hymn leaves and the Veda-knowing claim. Branches extend above and below, gunas nourish them, sense objects are shoots, and further roots bind through action in the human world. The tree's full form, end, beginning and foundation cannot be grasped; the strong nonattachment weapon must nevertheless cut it. Refuge in the primal person follows cutting and leads to no return. All qualifications remain in15.5: pride and delusion absent, attachment conquered, constancy in the self, desires turned away, pleasure/pain opposites transcended. The supreme abode needs neither sun, moon nor fire and entails no return, distinguished from ordinary illuminated worlds.",
         "15.7–11 preserve the eternal portion becoming the living self, mind as the sixth sense, and all capacities drawn from nature. Shankara's apparent division through limiting conditions of the partless supreme Self remains distinct from Ramanuja's real dependent constituent of the Lord [3]. The self transports senses and mind between bodies like wind carrying scents; all five perception capacities plus mind remain listed. Deluded people fail to perceive departure, remaining or experience associated with qualities; the eye of knowledge perceives them. Striving yogins perceive the inner self, while striving alone without preparation and discernment fails.",
         "15.12–15 preserve Krishna's radiance in sun, moon and fire; entering earth to sustain beings; Soma identified here with the moon and nourishment of ALL plants through sap; universal digestive fire with both prana and apana and FOUR food types. Chewing, drinking, licking and sucking remain examples rather than an exclusive universal taxonomy, and Sources5 retains variation [5]. Krishna sits in every heart and is the source of memory, knowledge AND their loss. The text retains all-Veda knowability, maker of Vedanta and knower of the Vedas.",
@@ -11982,7 +11982,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared metadata, complete introduction, all24 full Meaning/Explanation pairs and both complete Sources against unchanged approved English in full ranges1–12/13–24. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; restraint rather than merely moderation and straightforward conduct distinct from truthfulness16.1; what to avoid rather than ambiguous why16.7; agents performing fierce deeds16.9; immeasurable rather than merely excessive anxiety16.11; cords binding expectations16.12; action versus abstention rather than ambiguous without restricting action16.24. Corrections applied; source commit and verification remain.",
+        "Directly compared metadata, complete introduction, all24 full Meaning/Explanation pairs and both complete Sources against unchanged approved English in full ranges1–12/13–24. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; restraint rather than merely moderation and straightforward conduct distinct from truthfulness16.1; what to avoid rather than ambiguous why16.7; agents performing fierce deeds16.9; immeasurable rather than merely excessive anxiety16.11; cords binding expectations16.12; action versus abstention rather than ambiguous without restricting action16.24. Corrections applied; source committed and current website/offline verification passed.",
         "16.1–6 retain every divine quality in the full three-verse list: fearlessness, inward purity, knowledge/yoga steadfastness, giving, restraint, sacrifice, sacred study, austerity, straightforwardness; noninjury, truthfulness, no anger, relinquishment, peace, no malicious fault-finding, compassion, no greed, gentleness, shame and no restless frivolity; vigour, forgiveness, resolve, purity, no hostility and no excessive self-importance. Shame remains restraint against dishonourable conduct. The opposing six asuric qualities retain pretence, arrogance, self-conceit, anger, harshness and ignorance, with pretence explicitly false virtue/religious display. Divine liberation and asuric bondage remain opposed; Arjuna is assured he was born divine. The two kinds of created beings are attributed to Krishna's devas/asuras classification.",
         "16.7–12 retain asuric failure to know what to undertake/avoid, no purity, proper conduct or truth. Their stated view denies world truth, foundation and Lord, attributes origin to male/female SEXUAL union, and makes desire its cause; the site reports this as Krishna's account of the asuric view. Lost selves, small understanding, fierce harmful actions and destruction of the world remain directly connected without softening. Insatiable desire, pretence, pride, intoxication, deluded false convictions and impure commitments remain. Anxiety lasts UNTIL DEATH; desired enjoyment is their highest end and all they believe exists. HUNDREDS of expectation cords, desire/anger and UNJUST wealth accumulation retain both motive and wrongful means.",
         "16.13–18 retain first-person boasts of present acquisition, future wishes and increased wealth; enemy ALREADY KILLED and intent to KILL OTHERS; self-claimed lordship, enjoyership, success, power and happiness. Wealth AND NOBLE BIRTH support the claimed lack of equals; sacrifice, giving and rejoicing are boasted about. Delusion net, many confused thoughts and desire-enjoyment attachment lead to IMPURE HELL as explicitly stated consequence. Name-only sacrifices, obstinacy, religious pretence, lack of prescribed observance and wealth/honour intoxication remain. Egoism, force, arrogance, desire and anger accompany HATRED OF KRISHNA within BOTH their own bodies and others' bodies, reaching the indwelling Lord.",
@@ -12009,7 +12009,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared metadata, complete introduction, all28 full Meaning/Explanation pairs and all3 full Sources against unchanged approved English in full ranges1–10/11–20/21–28. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; EGO rather than metaphysical SELF17.5–6 and grammar assigning pretence/ego/desire to the practitioners; JUICY rather than concentrated/substantive foods17.8; gifts TO officiants17.13; straightforwardness distinct from truthfulness17.14; mental composure rather than dignified demeanour17.16; unstable rather than indecisive austerity17.18; faith absent rather than implying a disappearance event17.28. Corrections applied; source commit and verification remain.",
+        "Directly compared metadata, complete introduction, all28 full Meaning/Explanation pairs and all3 full Sources against unchanged approved English in full ranges1–10/11–20/21–28. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; EGO rather than metaphysical SELF17.5–6 and grammar assigning pretence/ego/desire to the practitioners; JUICY rather than concentrated/substantive foods17.8; gifts TO officiants17.13; straightforwardness distinct from truthfulness17.14; mental composure rather than dignified demeanour17.16; unstable rather than indecisive austerity17.18; faith absent rather than implying a disappearance event17.28. Corrections applied; source committed and current website/offline verification passed.",
         "17.1–7 preserve the question of faithful worship WITHOUT scriptural directions and all three guna possibilities. Faith comes from svabhava, the person's own constitution; sattva17.3 means inward disposition, not only the sattvic guna. A person is made of their faith. Sattvic worship of GODS, rajasic YAKSHAS/RAKSHASAS, and tamasic DEPARTED SPIRITS/HOSTS remain ranked. Dreadful UNPRESCRIBED austerities motivated by pretence, EGO, desire and attachment torment bodily elements AND KRISHNA INDWELLING, and are explicitly condemned as senseless/asuric. Food, sacrifice, austerity and giving each have three forms; classification uses qualities and, where stated, motive and performance.",
         "17.8–13 preserve all six food effects, life/vitality/strength/health/happiness/satisfaction, and four sattvic qualities, JUICY/nourishing/sustaining/pleasing. Rajasic food remains EXCESSIVELY bitter/sour/salty/hot/pungent/dry/burning and produces pain/distress/illness as Krishna's stated classification. Tamasic food retains too-long standing, lost taste, putrid/stale, ANOTHER'S LEFTOVERS and RITUAL IMPURITY; ucchishta and amedhya preserve meal leavings and sacrifice unsuitability. Sattvic sacrifice needs BOTH prescribed rule and no fruit expectation, done because it OUGHT to be offered. Rajasic sacrifice seeks reward OR display. Tamasic sacrifice lacks procedure, FOOD DISTRIBUTION, MANTRAS, gifts TO officiants/dakshina and FAITH; none omitted.",
         "17.14–19 retain bodily honour to gods, TWICE-BORN, teachers and wise; twice-born explicitly Brahmin/Kshatriya/Vaishya classes entitled to Vedic initiation, not a modern general spirituality label. Purity, straightforwardness, brahmacharya SEXUAL CONTINENCE and noninjury stay intact. Speech austerity includes nonagitation, truth, pleasantness, benefit AND regular sacred recitation/study. Mind austerity includes serenity, gentleness, SILENCE, restraint and pure intention; silence includes composure/thought restraint as well as not speaking. ALL THREE are sattvic with DEEP FAITH, disciplined practitioners and no reward. Rajasic recognition/honour/reverence/pretence remains unstable and impermanent, with the source's AND in Meaning and OR in Explanation preserved. Tamasic deluded obstinacy, self-torment OR destroying another/enemy are directly condemned.",
@@ -12037,7 +12037,7 @@
         "complete Sources"
       ],
       "findings": [
-        "Directly compared metadata, complete introduction, all78 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–10/11–20/21–30/31–40/41–50/51–60/61–70/71–78. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; Blessed Lord18.2; agreement18.4/35/36; discerning rather than merely distinctive renouncer18.10; EGO-BASED claims/assertion/boasting/refusal rather than only morally selfish conduct18.17/24/26/53/58/59; NONAGENCY rather than inactivity18.17; elation18.27; engagement/withdrawal as action/abstention18.30; heavenly domain rather than physical sky18.40; straightforwardness and experiential realised understanding18.42; craving18.49/54; frequenting solitude18.52; REALISATION rather than producing Brahman18.54; source's literal mounted-upon-mechanism wording in Meaning18.61 while retaining AS THOUGH in Explanation; most-secret grammar18.63/64; revealed rather than explained form18.77. Corrections applied; source commit and verification remain.",
+        "Directly compared metadata, complete introduction, all78 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–10/11–20/21–30/31–40/41–50/51–60/61–70/71–78. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; Blessed Lord18.2; agreement18.4/35/36; discerning rather than merely distinctive renouncer18.10; EGO-BASED claims/assertion/boasting/refusal rather than only morally selfish conduct18.17/24/26/53/58/59; NONAGENCY rather than inactivity18.17; elation18.27; engagement/withdrawal as action/abstention18.30; heavenly domain rather than physical sky18.40; straightforwardness and experiential realised understanding18.42; craving18.49/54; frequenting solitude18.52; REALISATION rather than producing Brahman18.54; source's literal mounted-upon-mechanism wording in Meaning18.61 while retaining AS THOUGH in Explanation; most-secret grammar18.63/64; revealed rather than explained form18.77. Corrections applied; source committed and current website/offline verification passed.",
         "18.1–12 preserve all epithets and DISTINCT samnyasa/tyaga definitions: abandoning DESIRED-RESULT actions versus fruits of ALL actions. Two reported abandonment views remain separate from Krishna's own verdict. Sacrifice/giving/austerity MUST CONTINUE because purifying, but even these need attachment/fruit relinquishment. Prescribed action abandoned through DELUSION is tamasic; abandonment from PAIN/BODILY-HARDSHIP FEAR is rajasic and yields no relinquishment fruit; DUTY simply because it OUGHT to be done without attachment/fruit is sattvic. Discerning clarity and freedom from doubt entail neither hating disagreeable nor clinging to agreeable work. EMBODIED people cannot abandon ALL ACTION completely; fruit relinquishment defines the renouncer. Unwanted/wanted/mixed karma fruits come AFTER DEATH to nonrelinquishers and NEVER to renouncers.",
         "18.13–22 preserve all FIVE causes in Sankhya: bodily basis, AGENT, instruments including senses, varied efforts including vital breaths, and DIVINE FACTOR fifth. Daiva remains explained through presiding divine powers OR Lord's governance [3]. Every bodily/verbal/mental act, RIGHT OR WRONG, has those causes. Isolated SELF ALONE as sole agent is the uncultivated error.18.17 explicitly retains KILLING THESE PEOPLE yet neither killing nor bondage for ego-free unstained understanding; Shankara's ultimate SELF NONAGENCY stays distinct from Ramanuja's individual agency DEPENDENT ON INDWELLING LORD [3], with no softening or new ethical restriction. Knowledge/object/knower are the action IMPULSE, distinct from instrument/act/agent as action CONSTITUTION. Sattvic knowledge sees ONE IMPERISHABLE UNDIVIDED reality; Shankara's one Self differs from Ramanuja's COMMON IMPERISHABLE NATURE of individual selves [3]. Rajasic knowledge sees separately constituted realities; tamasic fixation on ONE FRAGMENT AS WHOLE lacks sound reason, reality grasp and scope.",
         "18.23–32 preserve prescribed unattached sattvic action without attraction/aversion or fruit desire; rajasic DESIRED OBJECTS OR EGO ASSERTION with GREAT STRAIN; tamasic delusion ignoring CONSEQUENCES, LOSS, INJURY and CAPACITY. Sattvic agent retains no attachment/ego boasting, perseverance/enthusiasm and success/failure equality. Rajasic agent retains attachment, fruit seeking, greed, injury, impurity and elation/grief. All EIGHT tamasic-agent qualities remain, uncollected, uncultivated, obstinate, deceitful, malicious, lazy, despondent and endless delay. Understanding and perseverance are separately threefold. Sattvic understanding correctly distinguishes action/withdrawal, ought/ought-not, danger/security and bondage/liberation; rajasic discernment is INACCURATE, while tamasic darkness REVERSES adharma/dharma and all things.",
@@ -12966,29 +12966,34 @@
     "translationCheck": {
       "command": "npm run check-translations",
       "result": "passed",
-      "scope": "Current app and all34 configured languages; separate Gita manuscript and release-gate audit passes for all18 chapters."
+      "scope": "Current206-file app, configured34 translations and all18 Gita shared release gates."
     },
     "build": {
-      "command": "npm run build",
-      "result": "passed",
-      "sourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
-      "method": "Complete committed-source archive of the Turkish5–9 corrections, with no working overlays. Full normal production lifecycle includes metadata fetches, image optimization, content generation, Angular and social previews. Independent Sanskrit-learning and offline-extension app/interface edits, lesson drafts, separate article translations and unrelated helper work are preserved and excluded. The newer uncommitted app is not claimed verified.",
-      "applicationSourceFilesMatched": 175,
+      "sourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
+      "commentarySourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
+      "method": "Complete current committed-source archive including Sanskrit Studio and restored offline support08905b9ed9. All206 app sources match; no overlays. Independent working website output, two fetched metadata files and unapproved untracked drafts are preserved and excluded. Full normal npm build must include automatic offline packaging.",
+      "applicationSourceFilesMatched": 206,
       "applicationSourceSha256": {
-        "angular.json": "704628bc088c296d420e2e0b0f6d85d7195c6399f074bab24f9bed6976abc365",
+        "angular.json": "6796f55fdfa446dad4b6640c955280fceb9c9b7e7d6662e6febf0821bcfd9d61",
+        "chrome-extension/background.js": "aff2ffc86726274a6848a8f070f269204c5a59150f3f9a23927b316388eb85c9",
+        "chrome-extension/manifest.json": "1279052953cd11a4f5134715d46e5582ee3be8bcb6f29fdaeee5d8216a65bbca",
         "package-lock.json": "d55fc12ea65378cf8b1b66c8b07ed91f871b5520fc62006aa86e0924810d09a3",
-        "package.json": "f39995f81f0ec1416b5178bd410515ffcc6de6ccabe0dacafe0fc4371fea1b79",
+        "package.json": "d48e412be52c7260c7bc1a531c491842668bfead9a17b935a9555c74ac8fba96",
         "scripts/article-book-placement.js": "d39ecd5c984b8b67983049f441ae80218f0655f71e1dfd617a18a4c3f21448d4",
         "scripts/article-book-placement.spec.js": "211c9088294097814471386658a7fdd9a2136191f46a3a6cd54ed8fec7d85e96",
         "scripts/ashoka-image-credits.py": "777365dd65904ab3fb7a01979089bde1fa05ed976d0da35d60036f6597cd3ab8",
         "scripts/build-ashoka-translations.js": "236d903f52dd55bba01ad799f60f014b6a98847ebe7e60bc9ada6e198bef257e",
         "scripts/build-book-reviews.js": "de378c9f124507e5a30004df12e746e20fe000cc20eac4af843abf175e2e3433",
-        "scripts/build-content.js": "26306700e172564df63105d54041634aea8446db0d2edb46a6c7a235e7e1dd4b",
+        "scripts/build-content.js": "6b73eee84a3ad61b7637dd25816daaf055bedbd274fbe367645a9b0c55a5a9cc",
+        "scripts/build-learn-sanskrit.js": "0288891713a21277fe18aae005a7d6d70836c5f1baca7933f3e7e1938d7376af",
+        "scripts/build-learn-sanskrit.spec.js": "2448d2e56bfd5211eca4fe14e8fb075638d90cb42722bba0f596d80bc7b74f20",
+        "scripts/build-offline-extension.js": "fee907e7b16fafc233b6eac37ef30541ba493cb090ef423f45ebad1a614bee46",
+        "scripts/build-offline-extension.spec.js": "7d8ab1d89c101566f77e62c2c7389e2838a603e11ef4cd2306e0aee29790ef29",
         "scripts/build-personality-profiles.js": "7ba56ac84eafdd21aae3fc783923e028fe5f2474b8b9fcaae9e24f2c493e8d1b",
-        "scripts/build-scriptures.js": "23e7b54af90f6e076868ad9b4072a788840780a0a0ec84b583ccb6dde0065f02",
-        "scripts/build-scriptures.spec.js": "63620116efe46aa830b720426bb8f45c73544abb8b3a847ee8140a680ed7919b",
+        "scripts/build-scriptures.js": "59cd5c846e57fc80ec16a854520ec37d768f3f4b08be85be8c0fb886d91632d3",
+        "scripts/build-scriptures.spec.js": "a0976b7e8c7e8f122497ede421a685ad6908c797d94fa7c51851c351a59ad855",
         "scripts/build-theme-stories.js": "374d21300bdc9dcd23099b9ebc4c2cbf6e4c6217192d944938cfc6b3fe57cd51",
-        "scripts/check-translations.js": "35e0feba9f93637418c737f2b8e64813832076d4ceba19be6f4e1a3682a31972",
+        "scripts/check-translations.js": "cbaace9dc6e081b99a7f0fb992c684107b74fadb3c2e70370806d2fcd9a5015b",
         "scripts/fetch-article-reactions.js": "bac2f6f33394274c9db095d28ab683635b1f7f0a3d46c2ca029c468a693f7ee5",
         "scripts/fetch-article-reactions.spec.js": "bdb9f9912438a576f264fd0b8329dc4575f3b3d137e3b196ca5a93597ddcffa6",
         "scripts/fetch-view-counts.js": "cf623fa624891274e89f9d182fdc62b395391b1c5046e1dfdd9d4fbb25d2759b",
@@ -12996,6 +13001,9 @@
         "scripts/generate-ashoka-draft.py": "4b95bddb901dbbd555b82d81165b7ed4a993305b0deec357cd1e29c3bc03890f",
         "scripts/generate-share-pages.js": "b3a259e30f0d323c531cc6137c7f079e6225fa41bc2b59fd4d4413484d02a0ac",
         "scripts/generate-share-pages.spec.js": "378182bff1496a7287a690e79deef43cae148dce7a98c98c97f2b64af7ddd27e",
+        "scripts/learn-sanskrit-memberships.spec.js": "699a174a249e247b8fe334083aa0e1ac4a435ed9983af3b813d2b815bae8c816",
+        "scripts/learn-sanskrit-practice.js": "0c33dd3a4bf16341ac0fa78db9514b18d73257b45ee2198001fe02ca219d55d4",
+        "scripts/learn-sanskrit-practice.spec.js": "3f28ce64be0f57a552011dc6e7bd6b7604b87493a37335a262d4e17d1e2f4eb8",
         "scripts/optimize-images.js": "bcf9b8fc4afef04085b92011f8e159f111fcf2600b35cfcd75dbafed775183b4",
         "scripts/parse-ashoka-source.py": "9e069bdd3db84ea58ccbb6c46e77556dc2a9003f72515708103ab1d0ba77f502",
         "scripts/personality-life-translations.js": "b03b017d218a47ba45612f4dc1205f5bb4bca74692a69322b83b728eb145f79e",
@@ -13011,11 +13019,11 @@
         "scripts/translation-languages.js": "1255116ac4654d21702645d22de5c1cf7cbc9804a5a2868bcce91f30f7206ed0",
         "scripts/validate-timeline.js": "f23e77b633463f9d2ab88813b6e2dc297546f9cf1ca4de6b739fdd1b03bc69ec",
         "src/app/app.component.css": "8e9a034194922b7c4e9a81a26c4db58182a2a34a98bacaad68281379faa486ae",
-        "src/app/app.component.html": "2455b802747f69faeee13829a57e31d1e91f443fba0defe5e84b8a7af8fcf67b",
-        "src/app/app.component.spec.ts": "02910ca50a4be2692e7f0784b869557b5060302c4974e4a0c64067e72d1da357",
-        "src/app/app.component.ts": "f0a22159f2e27d918f59947ae18b6493807e4fa3701a65391f2fa019e1cf1ec5",
-        "src/app/app.config.ts": "9ab0f3a7a702eeb5a92f133f2f59076e619d263360e316336bf54c4d3f349c34",
-        "src/app/app.routes.ts": "193be7227109e260dccbc57823ab05158032c97b66c6bcc5980a7bf896a2f3d4",
+        "src/app/app.component.html": "a05f915cabff3a3e5a810cfbe6b1bd018a8c5d279feacbfc30919e5ca54e9d3a",
+        "src/app/app.component.spec.ts": "cc0312c8fff663d72e537e44fb728a628c629c27df1b05b43466a0cf36ea5485",
+        "src/app/app.component.ts": "957ee1e31c730c1d438d4167f22e03a1ed963a8185dedd02b34551ea8eedb375",
+        "src/app/app.config.ts": "ef64420e603022a27c8be67d950a8f13ac678cc427d4e4ec6de94c7b4facb48f",
+        "src/app/app.routes.ts": "59bf59563196624844bd5ac534fc957a1684f5ac2562f36e596f3658a8951b97",
         "src/app/components/article-reactions/article-reactions.component.css": "bad279f640de89268d482cd7f7692560c8ff36671b08f9e997209fa750c5fa57",
         "src/app/components/article-reactions/article-reactions.component.html": "86328fdc28404c81ce8d10ca071ec9b1b1eadfaef30f3851a118d9af007041e0",
         "src/app/components/article-reactions/article-reactions.component.ts": "95c229e05149c8f1247e7fdd99e8921d2f0703ed92c128724b485ebad6ea593f",
@@ -13064,9 +13072,10 @@
         "src/app/directives/webp-fallback.directive.spec.ts": "eff433524d824f0c90605fd783edfe2d180290e2a747a8639808b728f6060c09",
         "src/app/directives/webp-fallback.directive.ts": "48f6ecd0079ba384793693c1911599ec49e23f5c49f839497d8eb453d7ded6db",
         "src/app/i18n/available-languages.generated.ts": "95d00a9cb586943f101707ba6664acb709f14609c5121259b04ecfe948b88ea3",
-        "src/app/i18n/content-urls.ts": "31adc78cce364db49b7b1874ecd1ed5df72c278312ca1dbd364070706bf7df00",
+        "src/app/i18n/content-urls.ts": "a698ef4a6fd33a8a5c9d003b1d7849e8d3043f68373ecc38e323bbda6315ae09",
         "src/app/i18n/languages.spec.ts": "2216f7dd97d2da0dff5f4f3784b5c1af6c7af43b7202b3d85bee15b6717423cc",
         "src/app/i18n/languages.ts": "3f71b3c2f1609d260e3a00b30bfc2dd780b38bcbb4d76a2cfb40cca481e68d5c",
+        "src/app/i18n/learn-sanskrit-urls.spec.ts": "2749d626077230a6049e8ef8a30e734847f5c27316fb0e4ff2732c4460ba3ced",
         "src/app/i18n/locale.service.spec.ts": "212c73e8633dcda231248f94ec4b5779c61321dfc6a6b4acbd6b5c61c98ceb88",
         "src/app/i18n/locale.service.ts": "4d0a8854c82756ebfebd19a0af0a1f87c631ab91c2482a862be337bf817204c6",
         "src/app/i18n/localized-url-serializer.spec.ts": "f436caad357311af6e90687f49f8f544d1e73b288eaa69ee62b02bed27f9874a",
@@ -13075,6 +13084,7 @@
         "src/app/models/article.model.ts": "98384028db7b27d4661a294f902d5ef3cdd91d72bbb6fb0a8877b0eb0f7c4bb0",
         "src/app/models/blog.model.ts": "ee590028f9ed312a3bc6fcebacb3b40d6728980e54651e5e91ba1a5b51f3c349",
         "src/app/models/book.model.ts": "9157663006e946f840cb05c50ea5cbedab33dde67b267bccb18477af8d6eb772",
+        "src/app/models/learn-sanskrit.model.ts": "47b2bae9c68c81a7c874fc530c7dacf87b97fec89b45ba490ec7e3252317677e",
         "src/app/models/section-membership.model.ts": "c1cf026a0330a11b02b5b9d8c27cda17f8d3080a3271db70923f2c08a1fbc9b9",
         "src/app/pages/article-detail/article-detail.component.css": "ff371785cfb10e772529bf8b65974038c34ee84c152d4660bc037368278c3fe4",
         "src/app/pages/article-detail/article-detail.component.html": "725c3566d2b55f5ec209d1e4e907ec656c2478f97da71b477657a03502f9f51f",
@@ -13095,6 +13105,20 @@
         "src/app/pages/home/home.component.html": "0627538ac7c9b41e5aa3a8ea65020a37651c9fbf76218a3e4c539fe4342f0c0f",
         "src/app/pages/home/home.component.spec.ts": "7adab85f5a58b4918aa569dcf177fd121f360f8240a0aec4451f9dfd8f21ef9b",
         "src/app/pages/home/home.component.ts": "e33fabc7a4c179a603c8e1fa10424d39981cd9eee47e6c2ee7c9686a101a5a28",
+        "src/app/pages/learn-sanskrit/learn-sanskrit.cards.css": "38ac7e422a64da9f3a20fd659d523d6c931aced489188913c26caa56e2401e75",
+        "src/app/pages/learn-sanskrit/learn-sanskrit.component.css": "986a63bf684fc9ba50e9b74c862588d195041324e5186a13ac16acb128d24057",
+        "src/app/pages/learn-sanskrit/learn-sanskrit.component.html": "bccb0302a5d36f7a84127d9c3b0cfa16c780711e11bf9384ac4ae45bb391b013",
+        "src/app/pages/learn-sanskrit/learn-sanskrit.component.ts": "208d97d6bd226ea7ebe6c47951a435153453e5df81eacfd6e2a7081dec162169",
+        "src/app/pages/learn-sanskrit/learn-sanskrit.lesson.css": "ca4d35cd01c5376a2f0df4f5d364dc9e21837fbda6e6fa75411de222aeb662ca",
+        "src/app/pages/learn-sanskrit/learn-sanskrit.responsive.css": "edad26cd57a78dcd8af279f68b30935e114c5a2e02ef8cf24110e2627ac7b40e",
+        "src/app/pages/learn-sanskrit/sanskrit-flashcards.component.css": "df7ff295dbd0f11de33cce2f6a1a519e135c29e2eed9c7462550c0a203d04f63",
+        "src/app/pages/learn-sanskrit/sanskrit-flashcards.component.html": "d3d281d25fc86c949a7e1a51eaa9cca44232c44dc7c00a480f846692fbd0e011",
+        "src/app/pages/learn-sanskrit/sanskrit-flashcards.component.ts": "f38209d0706abd2aa4e33d1365a4135ffd6260b5003ab9f182238d6deb5d9378",
+        "src/app/pages/learn-sanskrit/sanskrit-practice.spec.ts": "36c9346fe88a8eb67475ed6c42282419cc41e620703c44e25e45b633411c7a50",
+        "src/app/pages/learn-sanskrit/sanskrit-practice.ts": "4bc0153d26fda914b4897144565f4989bf149121bb57348f5d8234674f65fd25",
+        "src/app/pages/learn-sanskrit/sanskrit-quiz.component.css": "82ae16104bf0ce0613d1aaee645fe0c3f6006b2cab54f7a08963a2190abce156",
+        "src/app/pages/learn-sanskrit/sanskrit-quiz.component.html": "a9384e8ac7f5d8c9375965535cc12791a1f9081f6f4852b3798b8a6e1306097c",
+        "src/app/pages/learn-sanskrit/sanskrit-quiz.component.ts": "560db0bb055015938defc930fc3711ebf3c0851fefdf99dfba21f2849d45a23d",
         "src/app/pages/period-detail/period-detail.component.css": "6ad8ada970da1e05f831a56c16f60bfab221b9ceb4e69b15776226ccb27c0069",
         "src/app/pages/period-detail/period-detail.component.html": "7bb901809685c00d552ac3db0d366c154894b7fcae163aa23a4d2df15a3e2c2a",
         "src/app/pages/period-detail/period-detail.component.spec.ts": "fe83e4b59cf18ece1e5b72b6950b88ebc4244b0629dfe5fdc09003023942e495",
@@ -13120,9 +13144,11 @@
         "src/app/services/book-recommendations.service.ts": "fafc81c23c8017a71c95e6c853f38db8ac66b27f6b5182f50f97c59c6b5b5934",
         "src/app/services/book-reviews.service.spec.ts": "1e2331e2e460962bade4f27c82ef3ba5571523f5bf645474b964b52448ce67fa",
         "src/app/services/book-reviews.service.ts": "247df919d2841bda7a31e48c410cecb10212d72c30af79ce8ebe3a2c6f0ed856",
-        "src/app/services/dev-mode.service.spec.ts": "c77abedaf106da1ec61008e88c28cc5e248dbbf8fd9416c5ebb70ff4203f1e6a",
-        "src/app/services/dev-mode.service.ts": "8350ef83d343b46e6da5ffa52738bc0fd985f329ca8f6741dea04f49a0b5a0cc",
+        "src/app/services/dev-mode.service.spec.ts": "7b840cfb7094379a3a3c2c2c9d3bb2d6b76d3eef03049a16a4ff894d2bdba80e",
+        "src/app/services/dev-mode.service.ts": "4b9faf207312d0b71e62e38ac794c04f0f1d94a9ace179ce62697be3e3bc7bb3",
         "src/app/services/firebase-client.ts": "5e016608e22485fa3da090ac0d6cc7550c58a72b42bdd094914891f2fc6d6709",
+        "src/app/services/learn-sanskrit.service.spec.ts": "ce13cc520ac93756e540049ac67a1c10af2ee375047a88ecc52c1b47e2fe9b0f",
+        "src/app/services/learn-sanskrit.service.ts": "e16370f170a842435b9e7c71c90ff63e8ecc183542379c8542ed100e0a033fce",
         "src/app/services/page-view-client.ts": "a8b0ea61f21e763e7cecc6c6785c67bd4b1b454018592870e37bc57fd41565c2",
         "src/app/services/page-view.service.spec.ts": "f722e155685335a9e04dadb1f7563079e188bcfb67ec3477a94d4afb30722c9c",
         "src/app/services/page-view.service.ts": "c6a653c335f7eafdfca52be3cd70f6b34039dd3c91b6b7dc362f7daa031df29a",
@@ -13147,280 +13173,46 @@
         "src/app/utils/personality-biography.spec.ts": "2c59529b2b24037756e80821f48461276d84daaf6c177eae2e9880bd5b4937ac",
         "src/index.html": "2a63a15329a8924d054e0542361d0f5a4363db3c8c3351e430dc5c2460ae093b",
         "src/main.ts": "ee1725c0012f7a6aa11e208d85cec03886530774381c2ad7a7ecf8bc8fcddd8a",
+        "src/offline/disabled-clients.ts": "4dc3155d5f02213625907d5d00044b25877db475385bb77a8d2654267da8a5af",
+        "src/offline/firebase.config.ts": "636d8bca1b74c05735bfd5815e769885bfd45982c5548d6fe48d3f7ebdbb5934",
+        "src/offline/index.html": "acce078442fc26066cc3a366ba7e0e31cdc786c3832bee4a094455d41c681dbe",
+        "src/offline/main.ts": "c13d83b29e158a341c0c30e50538f6d294ac55a5850af461ef540747ee346c29",
         "src/styles.css": "ed2918ed8d2de5d6346873f15b7952fa3e3e05f18c39c330db260700e3017cb1",
         "tsconfig.app.json": "bf05bd4746bfaf10d13952f5c1fd868b603edc3b3543121825d7431fcb09a241",
         "tsconfig.json": "f88ab782788a0ee32d04c10e89e276c00deb9228b5d21a9e4086932c56e9b5c1"
       },
       "workingInputSha256": {},
       "noUncommittedInputOverlays": true,
-      "includes": [
-        "production website",
-        "content and search assets",
-        "share preview routes"
+      "noUncommittedApplicationOverlays": true,
+      "applicationCommitMatchingCapturedFiles": "6706038de04eca229a0eae776fcd79b1314ff83b",
+      "applicationFingerprintsMatchVerifiedSourceCommit": true,
+      "currentApplicationMatchesVerifiedSource": true,
+      "excludedUntrackedDraftInputs": 323,
+      "excludedUntrackedHelperInputs": 151,
+      "excludedIndependentCodeAndReviewInputs": [],
+      "independentSourceTrackedInputsExcluded": [
+        "content/data/article-reactions.json",
+        "content/data/page-views.json"
       ],
-      "warnings": "Existing Angular bundle/style budget warnings, including the independent scripture-card stylesheet.",
-      "applicationCommitMatchingCapturedFiles": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
+      "independentGeneratedTrackedInputsExcluded": 34140,
       "attempts": [
         {
           "command": "npm run build",
-          "result": "passed with network access required by existing metadata-fetch steps",
-          "log": "build-496-committed.log"
+          "result": "passed including root postbuild automatic offline packaging",
+          "log": "build-504-committed.log"
         }
       ],
-      "commentarySourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
-      "noUncommittedApplicationOverlays": true,
-      "uncommittedEnglishDraftInputs": 0,
-      "excludedUntrackedHelperInputs": 10155,
-      "excludedUntrackedDraftInputs": 403,
       "shareGeneration": {
         "entries": 50,
         "languages": 35,
         "routes": 33635,
         "jpegImages": 50
       },
-      "applicationFingerprintsMatchVerifiedSourceCommit": true,
-      "currentUncommittedApplicationMatchesVerifiedSource": false,
-      "excludedIndependentCodeAndReviewInputs": [
-        "chrome-extension/README.md",
-        "chrome-extension/background.js",
-        "chrome-extension/manifest.json",
-        "content/data/learn-sanskrit-curriculum.json",
-        "content/data/learn-sanskrit-practice.json",
-        "content/data/learn-sanskrit-ui.json",
-        "content/drafts/learn-sanskrit-review.md",
-        "docs/learn-sanskrit-progress.md",
-        "docs/learn-sanskrit-studio.md",
-        "scripts/build-learn-sanskrit.js",
-        "scripts/build-learn-sanskrit.spec.js",
-        "scripts/build-offline-extension.js",
-        "scripts/build-offline-extension.spec.js",
-        "scripts/learn-sanskrit-memberships.spec.js",
-        "scripts/learn-sanskrit-practice.js",
-        "scripts/learn-sanskrit-practice.spec.js",
-        "src/app/i18n/learn-sanskrit-urls.spec.ts",
-        "src/app/models/learn-sanskrit.model.ts",
-        "src/app/pages/learn-sanskrit/learn-sanskrit.cards.css",
-        "src/app/pages/learn-sanskrit/learn-sanskrit.component.css",
-        "src/app/pages/learn-sanskrit/learn-sanskrit.component.html",
-        "src/app/pages/learn-sanskrit/learn-sanskrit.component.ts",
-        "src/app/pages/learn-sanskrit/learn-sanskrit.lesson.css",
-        "src/app/pages/learn-sanskrit/learn-sanskrit.responsive.css",
-        "src/app/pages/learn-sanskrit/sanskrit-flashcards.component.css",
-        "src/app/pages/learn-sanskrit/sanskrit-flashcards.component.html",
-        "src/app/pages/learn-sanskrit/sanskrit-flashcards.component.ts",
-        "src/app/pages/learn-sanskrit/sanskrit-practice.spec.ts",
-        "src/app/pages/learn-sanskrit/sanskrit-practice.ts",
-        "src/app/pages/learn-sanskrit/sanskrit-quiz.component.css",
-        "src/app/pages/learn-sanskrit/sanskrit-quiz.component.html",
-        "src/app/pages/learn-sanskrit/sanskrit-quiz.component.ts",
-        "src/app/services/learn-sanskrit.service.spec.ts",
-        "src/app/services/learn-sanskrit.service.ts",
-        "src/offline/disabled-clients.ts",
-        "src/offline/firebase.config.ts",
-        "src/offline/index.html",
-        "src/offline/main.ts"
-      ],
-      "independentTrackedInputsExcluded": [
-        ".gitignore",
-        "angular.json",
-        "content/data/article-reactions.json",
-        "content/data/page-views.json",
-        "content/translations/ar/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/ar/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/ar/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/ar/site.json",
-        "content/translations/bn/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/bn/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/bn/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/bn/site.json",
-        "content/translations/de/site.json",
-        "content/translations/es/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/es/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/es/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/es/site.json",
-        "content/translations/fa/site.json",
-        "content/translations/fil/site.json",
-        "content/translations/fr/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/fr/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/fr/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/fr/site.json",
-        "content/translations/gu/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/gu/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/gu/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/gu/site.json",
-        "content/translations/he/site.json",
-        "content/translations/hi/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/hi/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/hi/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/hi/site.json",
-        "content/translations/id/site.json",
-        "content/translations/it/site.json",
-        "content/translations/ja/site.json",
-        "content/translations/kn/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/kn/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/kn/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/kn/site.json",
-        "content/translations/ko/site.json",
-        "content/translations/ks/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/ks/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/ks/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/ks/site.json",
-        "content/translations/ml/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/ml/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/ml/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/ml/site.json",
-        "content/translations/mr/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/mr/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/mr/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/mr/site.json",
-        "content/translations/ms/site.json",
-        "content/translations/ne/site.json",
-        "content/translations/or/site.json",
-        "content/translations/pa/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/pa/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/pa/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/pa/site.json",
-        "content/translations/pt/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/pt/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/pt/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/pt/site.json",
-        "content/translations/ru/site.json",
-        "content/translations/sa/site.json",
-        "content/translations/si/site.json",
-        "content/translations/sw/site.json",
-        "content/translations/ta/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/ta/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/ta/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/ta/site.json",
-        "content/translations/te/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/te/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/te/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/te/site.json",
-        "content/translations/th/site.json",
-        "content/translations/tr/site.json",
-        "content/translations/ur/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/ur/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/ur/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/ur/site.json",
-        "content/translations/vi/site.json",
-        "content/translations/zh/articles/attirampakkam-acheulean-stone-tools.md",
-        "content/translations/zh/articles/attirampakkam-middle-palaeolithic-tools.md",
-        "content/translations/zh/articles/poompuhar-15000-year-old-port-claim.md",
-        "content/translations/zh/site.json",
-        "package.json",
-        "scripts/build-content.js",
-        "scripts/build-scriptures.js",
-        "scripts/build-scriptures.spec.js",
-        "scripts/check-translations.js",
-        "src/app/app.component.html",
-        "src/app/app.component.spec.ts",
-        "src/app/app.component.ts",
-        "src/app/app.config.ts",
-        "src/app/app.routes.ts",
-        "src/app/i18n/content-urls.ts",
-        "src/app/services/dev-mode.service.spec.ts",
-        "src/app/services/dev-mode.service.ts"
-      ],
-      "independentTrackedObservedSha256": {
-        ".gitignore": "23c4012a5291b502775bee38c49abdcae57be07a8a79042148716457710c2245",
-        "angular.json": "6796f55fdfa446dad4b6640c955280fceb9c9b7e7d6662e6febf0821bcfd9d61",
-        "content/data/article-reactions.json": "4b0f9e756d9786f5322fd63bd3cba142b3d94277975bc86257ac4cd7153d29e5",
-        "content/data/page-views.json": "0aaeb6aac3b8ba19f8d508642f98797d9dfcf9113cd1d58b09ea890f9b5c6441",
-        "content/translations/ar/articles/attirampakkam-acheulean-stone-tools.md": "b58e062301297e2d7db6da307022019b1d580a4601b043c212880992b7a4fdcd",
-        "content/translations/ar/articles/attirampakkam-middle-palaeolithic-tools.md": "34e840b4a4390a270c3751aeef92a6e1332ace11606cc3bf7d6b379205122f42",
-        "content/translations/ar/articles/poompuhar-15000-year-old-port-claim.md": "e841e8e085cffebbf88a20e6cf9f707bf736ef2ca485078b8d2215c12366f2fc",
-        "content/translations/ar/site.json": "a610499aa05c2cd0a4b93466e7edfd58258d6f24d193499161c1485d2df72454",
-        "content/translations/bn/articles/attirampakkam-acheulean-stone-tools.md": "fbfda3a68bddcef28e8f6a3dfdb3bafb5db3e42a70344a1218f9786652f46eda",
-        "content/translations/bn/articles/attirampakkam-middle-palaeolithic-tools.md": "6cd66714d4f178d8cd2664f1bcdcbf0d56b3c0eba38b5fe7e58d641f21dd519f",
-        "content/translations/bn/articles/poompuhar-15000-year-old-port-claim.md": "3c35f2be564074b8084ae63cebe69995a6c685fe8d39d7a69527ff518f045804",
-        "content/translations/bn/site.json": "e538f586d54b0e69fdf3ca0f923e99a182eb5fd35e8da864f2b7288bd6265eb4",
-        "content/translations/de/site.json": "584976f6b1962f8a3b2c2252a4b0b4612904d8da538f7cc9ff4da76001716b73",
-        "content/translations/es/articles/attirampakkam-acheulean-stone-tools.md": "b997db23219dacda9b332e2c9f8bc70ad93b392eee6e2fb92373c298bbe721ba",
-        "content/translations/es/articles/attirampakkam-middle-palaeolithic-tools.md": "56ed09aa9bd7af9588a8118685ff28d92d1e8b445aa7882986e9f1033ba16be3",
-        "content/translations/es/articles/poompuhar-15000-year-old-port-claim.md": "7ad31afeae2d2d72edf54ded4e62775b9cf4406d52f76c9c1ec21ea14bc8609b",
-        "content/translations/es/site.json": "533bbe2884f4ec7c6567a895ebaa00be96e1b8d86a5e72fde44705d3b4389c85",
-        "content/translations/fa/site.json": "b9d31b477a9f5145cbeb7fc7faee6383b5567a25e9a063d7be39b66bcd642f04",
-        "content/translations/fil/site.json": "838685f474ab1a53051f826a8fa623b5a574aa36a71120a60306030e05bd826f",
-        "content/translations/fr/articles/attirampakkam-acheulean-stone-tools.md": "652ca98f79d02572036c22b5e92a741f91e309af170a79d9165eff8651b3aa8a",
-        "content/translations/fr/articles/attirampakkam-middle-palaeolithic-tools.md": "863601243be841a05daf35896e8bef2eb86f5df348ecefd81275e4daf61a42aa",
-        "content/translations/fr/articles/poompuhar-15000-year-old-port-claim.md": "e6865636d4a25f68bf09d85d1ede1617714ca730bbbd591fc398e7e74fd3c256",
-        "content/translations/fr/site.json": "0ddf767302cf72931d69172e8e0aac6358f5173e4c1dda62b22ea9a681261c47",
-        "content/translations/gu/articles/attirampakkam-acheulean-stone-tools.md": "8413eba414500f811901f1453330a113c7d186abf2d23826a8189595b40dbe57",
-        "content/translations/gu/articles/attirampakkam-middle-palaeolithic-tools.md": "f92b357d24969e54f247f6268fea9a9926b58bf846cc53e3cbaba6394dd55f32",
-        "content/translations/gu/articles/poompuhar-15000-year-old-port-claim.md": "0fe8d5e64ace76641b32e60a8f8cbb70a4f99f17624ca2fabfb8f3a3dcafc37e",
-        "content/translations/gu/site.json": "339b7aa82c8b7c73d5166d34c4bced9b2c52e9f882839bbe5b2c68a53ea0f88a",
-        "content/translations/he/site.json": "0efc19cb55f7956480fdf1d1656f8c756c9b2b467c42c61364024fb3891edd5c",
-        "content/translations/hi/articles/attirampakkam-acheulean-stone-tools.md": "2ba1071587c6b68a0c83667eaf0e9288ed6481a7e9c269efbcce8e5f5e398bf9",
-        "content/translations/hi/articles/attirampakkam-middle-palaeolithic-tools.md": "f3cbbafd28a75864659bf50a6f5e8829b4769f84931f3ac4906cc8db5e67a5df",
-        "content/translations/hi/articles/poompuhar-15000-year-old-port-claim.md": "b9bcd4db5a3678334a4a3f2e06220d19ad247b52328cc73f25d3fa8e136a1495",
-        "content/translations/hi/site.json": "94d52166fb76784c94511eb99fba6e372bff9dc5b3badb86ba90d6e44b80ff67",
-        "content/translations/id/site.json": "76ab13ab42ab2af2ab4ea50b2721ad0a27d591fd07bad1f5cfea3263abbcd802",
-        "content/translations/it/site.json": "7d22b1a48d56e41a7382fc674017fdab8791f4c82117b80071061b7f0cc0ee32",
-        "content/translations/ja/site.json": "4052db3e24ade9631dbebd57e47644e25bb512e357429bc48b7e0e642a23c451",
-        "content/translations/kn/articles/attirampakkam-acheulean-stone-tools.md": "7c1441edc8d32aaf0a8c868b56913ab0753c36538675809a2ecedcd8b7ab62fe",
-        "content/translations/kn/articles/attirampakkam-middle-palaeolithic-tools.md": "85fee418fef8e1c8612ffecd0dab4a9d63339ecbf7a72f94bf039137093f1c24",
-        "content/translations/kn/articles/poompuhar-15000-year-old-port-claim.md": "3e3a8f5af5661fb67cba3801819f7f46f1943e191b34e42fece16c053687c10b",
-        "content/translations/kn/site.json": "5c35561afd7baf2d9e929431de8278966015738b8fedb638a217a468a2255bb2",
-        "content/translations/ko/site.json": "9fb7a2682dbabe864e81ff9a495d24a579280092a6f8b7caa8bbdb72599189e2",
-        "content/translations/ks/articles/attirampakkam-acheulean-stone-tools.md": "4909dadb351c67b36bdd5fa7469e4f3504dbd1b0bc53f3c10e0921e76840f4a3",
-        "content/translations/ks/articles/attirampakkam-middle-palaeolithic-tools.md": "d906834d8a5791fcef132050ab04ef84d752e4ab08c7ea2dafee2e4a2059656e",
-        "content/translations/ks/articles/poompuhar-15000-year-old-port-claim.md": "260cf40fdffcf1963df1c27f97a3958829ae1d53d17bd2fb48d7b5eb6d677263",
-        "content/translations/ks/site.json": "872fb9bae0fa4770ca1c3b85d6d528719eb240c2bb2fd8e74d4d7182a66a7402",
-        "content/translations/ml/articles/attirampakkam-acheulean-stone-tools.md": "9e4f968d1bdb853cb36f5a1036144a6fccf47ea2b726386c6c1d68b31d1558b7",
-        "content/translations/ml/articles/attirampakkam-middle-palaeolithic-tools.md": "830baa5917b0b9b650fe304e4405d19c0779e0baa9c7373e9af9a0fc9e05f949",
-        "content/translations/ml/articles/poompuhar-15000-year-old-port-claim.md": "bd3652a34c6f1a24f2ea3ee6475eb1d9fb41cc1239fcc7296795303049cd345b",
-        "content/translations/ml/site.json": "0b498bf4ac585a9640f3c5e24db79686d794d37535ea1467458f9627146d3184",
-        "content/translations/mr/articles/attirampakkam-acheulean-stone-tools.md": "43b633211c8b1b142e3f658d6f1fdbe9bbcf8b6308e0e26bc19453c3cebf2100",
-        "content/translations/mr/articles/attirampakkam-middle-palaeolithic-tools.md": "1bddafeec2eb4cdb1603ce1e4804931c929a60a055b09975cd654dd1c4fa08b8",
-        "content/translations/mr/articles/poompuhar-15000-year-old-port-claim.md": "d068776a6626fc7bf7aa3aa167406ed14c368eef8b891250516da56fd67d5a5a",
-        "content/translations/mr/site.json": "10737e4124caab74f347bb107204fd1cc32033064a6db82e85079891ebae9dd4",
-        "content/translations/ms/site.json": "7cfef3f010c29ed8fffc0f5edfed3996482dfde2b7cbb2cfcdb8d3e2827e0b94",
-        "content/translations/ne/site.json": "fce377633420f04cefefd8bb5900f7f8642a26a6fb59036f9f7db174e0fb9d16",
-        "content/translations/or/site.json": "0ec4c7e9425a0c41a6111194d0ea6b69b42498f749f373783062473f7c01cbe1",
-        "content/translations/pa/articles/attirampakkam-acheulean-stone-tools.md": "0e97ac9a0bdda0e2b5de585b1985cedc0d7ada06b01378e2fba8f5835c93e689",
-        "content/translations/pa/articles/attirampakkam-middle-palaeolithic-tools.md": "bdc657853c62ce914a64ae4d44043d1703bbd031e9c37f1915d0b15b51e3dbd8",
-        "content/translations/pa/articles/poompuhar-15000-year-old-port-claim.md": "779f82bc3cb03cf4a51fdb28fb66af3a9d2422c4c528938899759700f443061a",
-        "content/translations/pa/site.json": "630fb065b9544868ca2758938668194e7f441b5c88e0f7d257071476eb2d1e29",
-        "content/translations/pt/articles/attirampakkam-acheulean-stone-tools.md": "ec893599fa0714145895a05a324eb8d735af0c2d2f9d9ec20b3df91d85067647",
-        "content/translations/pt/articles/attirampakkam-middle-palaeolithic-tools.md": "a8f63b10cdfe2f0e3762d7339cbadaea29f03efb402891816ab67a9a52926443",
-        "content/translations/pt/articles/poompuhar-15000-year-old-port-claim.md": "66cf2cd5f4f32ee0131fc0e27468ff94978b55ab315a7cfc2def4363533557fa",
-        "content/translations/pt/site.json": "7d791184cf845e998efdb727126e0e0bccc70280bfaa4185e3bef57712d7ee12",
-        "content/translations/ru/site.json": "2d9d68acf648f99e0433f8c93aebe2ad5aa8b131080f906f47c895f2a595a2e9",
-        "content/translations/sa/site.json": "445c7e715ee1542939aca6adebfd4b9b7ddfcda9117ef6a09044278dd788e3c1",
-        "content/translations/si/site.json": "5f95ae90e4515aa78de2069ad6eedb8a471d56cce5d7ba9a67fe5cc85461040a",
-        "content/translations/sw/site.json": "5e0e1219a19fed6f961ad4b0c23f9270e0ca6ca8932fa82085f565f72d846f09",
-        "content/translations/ta/articles/attirampakkam-acheulean-stone-tools.md": "895a14e08ddb014beb213747258512f02077f19539ee7414033de744030a3aa7",
-        "content/translations/ta/articles/attirampakkam-middle-palaeolithic-tools.md": "c9efc0d3f09229fe226cdb6a8384960fd73b80b172ed0db84361ef12cc45a77d",
-        "content/translations/ta/articles/poompuhar-15000-year-old-port-claim.md": "b273b49f184387fdf01ae10606e26e62687f8ecc203434a836afbe349ef9c543",
-        "content/translations/ta/site.json": "96bcd89f7ee6d39bbdccd97c5ca3710d16b42e5c854cd4418c2a751ed48be678",
-        "content/translations/te/articles/attirampakkam-acheulean-stone-tools.md": "185d8238a15142a118b2f5049f12ebcad380a50015a0242ecd56543eaa5d6cdd",
-        "content/translations/te/articles/attirampakkam-middle-palaeolithic-tools.md": "c0c738f2e6939fae5e9b081549209551887266a4ba9bd1cf8f5341241279a194",
-        "content/translations/te/articles/poompuhar-15000-year-old-port-claim.md": "41d8f00106b934d073b17a2826363c13eae1fca86baf8847585f509ebf4cf8f5",
-        "content/translations/te/site.json": "a1073c75e19720bcc55dc4f59e29dc4598f90a934d42cdc2691eda98c4a90e9b",
-        "content/translations/th/site.json": "9d36be73bbbc277c03d4102f6028c25c6ffb99f0f69ad673b7cdb638e5df49a8",
-        "content/translations/tr/site.json": "91dfb43757fcb5746c2f4920292abe0ab9e16e4ae616ffe6d11bdd260276a905",
-        "content/translations/ur/articles/attirampakkam-acheulean-stone-tools.md": "73c86a9890070e0aca880fe6458e7e71b83b0460303e96ef5013607787b7aa24",
-        "content/translations/ur/articles/attirampakkam-middle-palaeolithic-tools.md": "5c141c4de5efc6d70c134128ed06e7e1ea33de0e661bdd05f24cc285fca8cb12",
-        "content/translations/ur/articles/poompuhar-15000-year-old-port-claim.md": "0de5d788fe9c2fb8c6e1f2a52d0efa3578427d0d4e606730ee9b7cf5a47e24d7",
-        "content/translations/ur/site.json": "e648ce1ea2a4e3da04c1ff2fdd3d5622758059457fbd64176322e0a5cfb30481",
-        "content/translations/vi/site.json": "9bc7b25ada1f08b249363d04a3096f3f4974b771ee5d5f914bb3edcab60cbc95",
-        "content/translations/zh/articles/attirampakkam-acheulean-stone-tools.md": "a7690d08b51f89a9648df2444a41f57cfde146f30aa95240b1849edefd03b7f7",
-        "content/translations/zh/articles/attirampakkam-middle-palaeolithic-tools.md": "318295cc7237c828c588fbe1bdb9d0c6bb982bad1d11362c2b89f5209380efb2",
-        "content/translations/zh/articles/poompuhar-15000-year-old-port-claim.md": "25845d693f35104550a0332f403e3161adc371cb91029e6c6b7f2ae9b1d9d657",
-        "content/translations/zh/site.json": "88ec191296badc2ee5417ca3152e17cd1939af3c6731ac34d35fd4ee7200e44f",
-        "package.json": "d48e412be52c7260c7bc1a531c491842668bfead9a17b935a9555c74ac8fba96",
-        "scripts/build-content.js": "6b73eee84a3ad61b7637dd25816daaf055bedbd274fbe367645a9b0c55a5a9cc",
-        "scripts/build-scriptures.js": "59cd5c846e57fc80ec16a854520ec37d768f3f4b08be85be8c0fb886d91632d3",
-        "scripts/build-scriptures.spec.js": "a0976b7e8c7e8f122497ede421a685ad6908c797d94fa7c51851c351a59ad855",
-        "scripts/check-translations.js": "cbaace9dc6e081b99a7f0fb992c684107b74fadb3c2e70370806d2fcd9a5015b",
-        "src/app/app.component.html": "a05f915cabff3a3e5a810cfbe6b1bd018a8c5d279feacbfc30919e5ca54e9d3a",
-        "src/app/app.component.spec.ts": "cc0312c8fff663d72e537e44fb728a628c629c27df1b05b43466a0cf36ea5485",
-        "src/app/app.component.ts": "957ee1e31c730c1d438d4167f22e03a1ed963a8185dedd02b34551ea8eedb375",
-        "src/app/app.config.ts": "ef64420e603022a27c8be67d950a8f13ac678cc427d4e4ec6de94c7b4facb48f",
-        "src/app/app.routes.ts": "59bf59563196624844bd5ac534fc957a1684f5ac2562f36e596f3658a8951b97",
-        "src/app/i18n/content-urls.ts": "a698ef4a6fd33a8a5c9d003b1d7849e8d3043f68373ecc38e323bbda6315ae09",
-        "src/app/services/dev-mode.service.spec.ts": "7b840cfb7094379a3a3c2c2c9d3bb2d6b76d3eef03049a16a4ff894d2bdba80e",
-        "src/app/services/dev-mode.service.ts": "4b9faf207312d0b71e62e38ac794c04f0f1d94a9ace179ce62697be3e3bc7bb3"
+      "offlinePackage": {
+        "editions": 35,
+        "scriptures": 176,
+        "chapters": 687,
+        "referencedImages": 667
       },
       "independentDraftShaAdvances": [
         {
@@ -13429,54 +13221,27 @@
           "observedSha256": "69f381c8a7db579e927bbe2d6f75ecaa7709dc14e60e85847beaa82a0d152d61",
           "reason": "Independent unpublished draft changed before this batch; preserved and excluded."
         }
-      ],
-      "independentInputsObservedAfterBuild": {
-        "paths": [
-          "content/data/learn-sanskrit-practice.json",
-          "scripts/learn-sanskrit-practice.js",
-          "scripts/learn-sanskrit-practice.spec.js",
-          "src/app/pages/learn-sanskrit/learn-sanskrit.cards.css",
-          "src/app/pages/learn-sanskrit/learn-sanskrit.lesson.css",
-          "src/app/pages/learn-sanskrit/learn-sanskrit.responsive.css",
-          "src/app/pages/learn-sanskrit/sanskrit-practice.spec.ts"
-        ],
-        "scope": "New untracked Sanskrit-learning work observed after the build. Preserved, excluded and not claimed verified."
-      },
-      "concurrentGeneratedOutputAudit": {
-        "trackedFilesPreservedAndExcluded": 34140,
-        "untrackedFilesExcluded": 409,
-        "observedSha256ManifestDigest": "28894a85037b9beef234e057e05106948369e7d6af1ce707fcb8fbc015c5760a",
-        "method": "A separate root build regenerated website output after this source commit. Its files and frames are preserved; only this batch commentary and independently staged metadata hunks may enter this checkpoint. The snapshot remains a full committed-source archive with no overlays.",
-        "committedPreviewFramesPreserved": true
-      },
-      "independentCommitAfterVerifiedSource": {
-        "commit": "08905b9ed92ab38fada0358a478e97cb6695b33c",
-        "sourceFiles": 215,
-        "applicationFilesChanged": 14,
-        "method": "Independent Sanskrit Studio/offline implementation committed after the verified Turkish source. Verification remains bound to 075d8670d4; no claim to verify the newer application in this checkpoint."
-      },
-      "newerApplicationSourceIsOutsideThisVerification": true
+      ]
     },
     "unitTests": {
       "command": "npm test",
       "result": "passed",
-      "tests": 309,
+      "tests": 343,
       "failures": 0,
-      "sourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
-      "regressionCoverage": "Current full suite, including the independent scripture corpus/navigation additions and existing Gita social-preview localization coverage.",
-      "method": "Full suite run inside the same committed-source archive; independent working app edits excluded."
+      "sourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
+      "method": "Full suite inside the same206-file committed-source archive, including current Sanskrit Studio and restored offline build support."
     },
     "generatedAssetComparison": {
-      "sourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
+      "sourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
       "manuscriptsChecked": 612,
       "versePairsChecked": 23834,
       "missing": [],
       "originalVerses": 701,
       "published": 630,
-      "reviewedFingerprints": 496,
-      "applicationFiles": 175,
+      "reviewedFingerprints": 504,
+      "applicationFiles": 206,
       "editions": 35,
-      "packages": 2,
+      "packages": 3,
       "indexSha256": "aa79360a3316978c14e240fa92179ba7b7d3d6e7567d8a18c877b387b6b018f3",
       "passed": true,
       "provesSemanticFidelity": false
@@ -13487,7 +13252,7 @@
       "chapterCases": 1260,
       "verseIdentifiers": 49070,
       "verseLookups": 1260,
-      "searches": 25260,
+      "searches": 26496,
       "hebrewFullBlockSearches": 2804,
       "japaneseFullBlockSearches": 2804,
       "nepaliFullBlockSearches": 2804,
@@ -13496,16 +13261,239 @@
       "germanFullBlockSearches": 2804,
       "persianFullBlockSearches": 2804,
       "russianFullBlockSearches": 2804,
-      "turkishFullBlockSearches": 1568,
+      "turkishFullBlockSearches": 2804,
       "available": 1260,
       "withheld": 0,
       "passed": true,
       "provesSemanticFidelity": false,
-      "method": "Actual current TypeScript scripture/search services and production assets across all35 Gita editions, normal/dev modes. Every complete Meaning and Explanation across all701 Nepali/Japanese/Hebrew pairs per edition and all701 Indonesian Chapters1–18 pairs searched separately in both modes. Every complete Meaning and Explanation in all701 Thai Chapters1–18 pairs and all701 German Chapters1–18 pairs also searched in both modes. Every complete Meaning and Explanation in all701 Persian Chapters1–18 pairs also searched in both modes. Every complete Meaning and Explanation in all701 Russian Chapters1–18 pairs also searched in both modes. Every complete Meaning and Explanation across all392 Turkish Chapters1–9/12 pairs also searched in both modes. All18 chapters available without commentary fallback. This does not assert semantic review of other scripture books."
+      "method": "Actual current TypeScript scripture/search services over the full expanded scripture catalogue for35 editions in website normal/dev modes. All701 complete Meaning and Explanation pairs in each of Hebrew/Japanese/Nepali/Indonesian/Thai/German/Persian/Russian/Turkish searched separately in both modes. Every Gita chapter is available without English fallback. This does not establish semantic review of other books."
     },
     "offlineZip": {
-      "result": "not run",
-      "reason": "The independent application commit bbd6da0c5e removed extension sources and the build lifecycle. Historical offline evidence is recorded separately and is not renewed."
+      "result": "passed",
+      "command": "Full npm run build automatic offline packaging, unzip -tq, installed Chrome verification",
+      "sourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
+      "zipSha256": "282e83db4a26368a9f23ba7faeefb9ad9a4066e129c98cc57b4f5318ea978f06",
+      "unpackedFilesMatched": 5633,
+      "manifestSha256": "cad13cc7c36d5a8efcf3f6ce58eeff783fd18d6526ac9ca96ec6ba93410aec40",
+      "inventory": {
+        "editions": [
+          {
+            "language": "en",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ar",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "bn",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "de",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "es",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "fa",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "fil",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "fr",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "gu",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "he",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "hi",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "id",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "it",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ja",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "kn",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ko",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ks",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ml",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "mr",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ms",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ne",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "or",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "pa",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "pt",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ru",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "sa",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "si",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "sw",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ta",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "te",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "th",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "tr",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "ur",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "vi",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          },
+          {
+            "language": "zh",
+            "articles": 48,
+            "blogs": 2,
+            "search": 48
+          }
+        ],
+        "scriptures": 176,
+        "chapters": 687,
+        "images": 667,
+        "files": 5632
+      },
+      "previousOutputPreservedInBackup": true
     },
     "sourcePreservation": {
       "command": "git diff --exit-code bbd6da0c5e -- content/scriptures/bhagavad-gita.json 'content/articles/bhagavad-gita-chapter-*.md'",
@@ -13514,9 +13502,9 @@
       "originalSanskritChanged": false
     },
     "buildDiffAudit": {
-      "method": "Every verified-source application fingerprint, all496 reviewed raw fingerprints and all630 Gita payloads matched the committed-source build. Original701 Sanskrit/IAST also matched pre-expansion477f6499ae. Only Turkish5–9 commentary JSON and marked social metadata/title blocks copied. Existing bundles, app frames and shared index preserved; independent working app/interface edits excluded. A parallel root build regenerated other output; that output is preserved and excluded. Only verified commentary JSON and metadata/title blocks staged into existing committed frames enter this checkpoint. Working app frames, bundles and shared index from the separate build remain uncommitted and are not claimed verified as this source.",
-      "copiedCommentaryFiles": 5,
-      "copiedGeneratedFiles": 5,
+      "method": "All206 current app sources,504 reviewed manuscript fingerprints and all630 Gita payloads match the verified committed-source website and offline builds. Original701 Sanskrit/IAST additionally match pre-expansion477f6499ae. Eight commentary JSON files and seven metadata/title blocks are committed. Independent working website frames/bundles and shared index are preserved; metadata is staged into existing committed frames. The complete freshly verified offline package and ZIP replace the prior generated package, retained in a task backup.",
+      "copiedCommentaryFiles": 8,
+      "copiedGeneratedFiles": 8,
       "publishedPayloadSha256": {
         "dist/hello-world/browser/assets/generated/scripture-commentary/bhagavad-gita/1.json": "5256a0c5d169882286c5803ec0b6ff8e6df21f86d60b1d7b8163ad16f7dbc7b7",
         "dist/hello-world/browser/assets/generated/hi/scripture-commentary/bhagavad-gita/1.json": "50d6ff409170d404bd2305d1ab1e404c783bfa25e8cb18db3ba6864421bb3055",
@@ -13862,7 +13850,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/10.json": "b235d8a09a37f26b76a59fff5ba8f4782fdd9a42f4efa1513d81bef8c82d84ba",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/10.json": "ceab1a75dbdb593e918a7c59760985cd921627c784921f2c193646853e1b67d8",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/10.json": "56d162b87c1cfb5967fcc40432cad2bd3fb83fb7cc2be73e6f50a9d3e96381f5",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/10.json": "402efffe90c7fa5623aa6cd3e3ee0340d57a30c7545407c0804fa6c991a5c57c",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/10.json": "9e22fd372dfc092b06d0716f5a5f9e67586755afc3071f4533dfb623fc726e32",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/10.json": "9f48b918861b67c2f8ffd388dfda292ea15bbf9f0d2ccc276b6417f7081263a8",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/10.json": "eda0f53360eebb4f1d5f2204abd91810606510c1866771a0a3a9ae043c0904fb",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/10.json": "3d645535adf69088289355086b200d75ca3d13dc27839d9602e592f013a9dc26",
@@ -13897,7 +13885,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/11.json": "b1c858843413821894ae1a70cc8b59364b0b9d228bf0cd8305587b4946b41a03",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/11.json": "aa87e50fdfc14737a5f56863d52edd84ff3435c67b6ce184a8691ae0610dbbd5",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/11.json": "79ef4ec04489fffb78472cda6457ae9264c6e962e9c2e8b7f3a936949270f7c6",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/11.json": "26b795b9be3ebcf25779326aeb3e8299819661ad10643d73acebc9456d500b6a",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/11.json": "64362789e291274e0d1ae56b45ce890e0545bf48fab2b8c4e7f6256d36b35197",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/11.json": "5db530900efec511a3ea6f566c132de14677ee01273bd307c2e7377ba2128f19",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/11.json": "c345f9b0cec5d46d56f5ffbbfb56f550236bc951f7ca12c26510e6d725533c9f",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/11.json": "bf4ec0b69c739fd15164934de83b0936a1827664641cdb300210dc2d87666677",
@@ -13967,7 +13955,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/13.json": "15e34e0118ee7017d99b82703bbc7a2bed72ee9647673d6b481de1e11a4469aa",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/13.json": "4862449ef1ecef6133b1fa19b9ae8092c305ff916ee04c502def25fcaab8de7b",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/13.json": "6ca9069583874ebf8b2cda3c6deef1591a2e1d2fa4913b669c0fcd03edba63bf",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/13.json": "1741012eecd8c8697e8b57184184c4a83a95ecda5e15896f18e78c1384838c42",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/13.json": "199a341adcc241837f043bd4ee8c8e7e4084cf122743d50e7ed43f32ca7a71ca",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/13.json": "1d29df53a93f52710327748e247ba76b2b2c3666095037ab258fa5422f5f1322",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/13.json": "3d271f081cfec2ada8bbbfea2097d447c9490677bbed3bbb9b5ff9f48652a2cb",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/13.json": "2bd7555b880a3db5751483f5f2981239ea142db19a0986b98e4c4353bafd98f1",
@@ -14002,7 +13990,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/14.json": "4c08f222ece5994e12c6635eef9dbb94e2fdd59aec5375ebcabcc3496ba7b974",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/14.json": "6bf8287eb3d566f9a2e9fb1bdaab20f8c52b1981286996c98537634831e9fe6f",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/14.json": "74d0d4b958e7828204c8660bc79040c3003dbf146eab5127effb0f75edd0ac18",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/14.json": "ce5f59f669e601aa3fafab53b5a6980001c5277d9907e6638eaf52bcddf705ca",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/14.json": "d4c78eb843dc401dc023f2d535930513a80d2e144e534f3a35c171687537acd2",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/14.json": "5443cba57c59be95f24ca23a344edba3dea7da0e3521b77b097692af797263cc",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/14.json": "55e95ea447845a223db8d545ffdf1ca597dfaf4fabeb77effbee8537d2dc0683",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/14.json": "86a39feb37061e75dd7515e77a9438da13a4a453eadd158646bcc2c19036dfcb",
@@ -14037,7 +14025,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/15.json": "b0b39a796aadba790f8e4e8b7ddb2bb16475f6448bcca60158dd40db533763d7",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/15.json": "7a81d6d9b0aaf9da252533619ebc237b3c3ac8b907effb36bda105baa60bba1a",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/15.json": "e5b466394e71c49369ecdfadc529a7e3d623bc203362668d9e870ac1a716cb86",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/15.json": "b1f69d2485c3301d6701a7536b5279547dc30c3fa750f6a994c48a0e52a3c53b",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/15.json": "d335a1fdfbb6f69330e154b219fccb2d428de303ee272341cc71629e0681c893",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/15.json": "659f3a589b1d6660dabba7d6ea9a5fd10886306e1802e53561697834345fe04f",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/15.json": "b058ea09f5bb0a09e815a6eb24a109181a3fd8f9857aa7ab915287720759a972",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/15.json": "f820e80dd7e6dafbd51fd4133d6f7cf73d0839759f2eb5124ef5f642b48caab0",
@@ -14072,7 +14060,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/16.json": "1b96c218d0c46fcc40a0da1af762a4cc866d085a83756b172236de434ead6cf7",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/16.json": "a2fa886708fd3ba0aae17f549230629eb5a91c7bbc7ed7e15624a24fa055eb21",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/16.json": "ae134aa72de95486d744682adee90223431304ea1692cd70b4a0cd71521132cb",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/16.json": "f38ae93f43d02672e764614666dadf9b7428c31baf366da2d999542d2ac7c38b",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/16.json": "cf23bdc93484ff534cd8edbf2b9b53ad2848c6a97b483c10836d84dead30b0ae",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/16.json": "738a4f0ab997c1fe0d156e58065eae51a607a55c24eddfd135d2374175b22bc0",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/16.json": "97347b2693b69c78ac5caba06b8729c9d50c8aca2252b578d748f21c52343592",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/16.json": "a1c7be6539e89f356a10187e9f1241a0c7c162b299b312003adc322807775c95",
@@ -14107,7 +14095,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/17.json": "b67243312b5cac8e69c23c6c5363ecb5cbe3e27100cc80ed2ab445745eeea55a",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/17.json": "9737cb5881d838690c7413b359b8804a005263b1a95e253e89868ba342150893",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/17.json": "bc03f6a997317a58643ed6b6030f445af120bf9ad1b497b9c77151d930a4b1e4",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/17.json": "e8ca94a13a6eb033f9a8c2aac953dd145c4c63555102abde671315ef2b3f8ed0",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/17.json": "48b23bf3a2e73a4e0ae57ef6ff857c0ff1f41fb481d4dd3a380947a038065b2a",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/17.json": "fd9b54000a33d349cce9a257fa041628cbe0bb89a5e3519412c8ab8e156e1c15",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/17.json": "a3a8d0019dbd21a64b707c9847b052113309859de4421fb7ec3caf7a6acb3a53",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/17.json": "5dde3d28d332b9c042afef2b8e480dcf88ad8ac90fe0bc50c847ef9cde4a05f4",
@@ -14142,7 +14130,7 @@
         "dist/hello-world/browser/assets/generated/ks/scripture-commentary/bhagavad-gita/18.json": "057331ea724fae26df8b0a18c85f4a6f2e1f8b2440d50936893a7d548ab47119",
         "dist/hello-world/browser/assets/generated/ko/scripture-commentary/bhagavad-gita/18.json": "66fe5905540fa95d39bd028b44c718b870b7191d1b78b182e4bab793bf1fb003",
         "dist/hello-world/browser/assets/generated/vi/scripture-commentary/bhagavad-gita/18.json": "ba642440a240f63a7109fe0a73c016a4fa5a9ad0727545315e23f7476eb5f9fd",
-        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/18.json": "54c92a2585684bdf1b0efd03b11ed04af1233f2a13f023272cf19a7d71ae13b0",
+        "dist/hello-world/browser/assets/generated/tr/scripture-commentary/bhagavad-gita/18.json": "a06800a1307c5d415c25ffa025d12308f6406fe795a306dcea775c52dc111c37",
         "dist/hello-world/browser/assets/generated/it/scripture-commentary/bhagavad-gita/18.json": "92c469971a35fbd745838a6e2b5a677ba70fcef61a363f0b90d0009cd5b7d4db",
         "dist/hello-world/browser/assets/generated/ms/scripture-commentary/bhagavad-gita/18.json": "0b6ac7fb5e905206bd54df05d9a60a29283e73a57cad2fb3af2d968c19ffb007",
         "dist/hello-world/browser/assets/generated/sw/scripture-commentary/bhagavad-gita/18.json": "45d8ccec5a0a54a094c4f2e2fdacecc36e02d33eae27a8e47a7456d4006023fb",
@@ -14151,11 +14139,12 @@
       },
       "generatedWorkingScriptureIndexSha256": "aa79360a3316978c14e240fa92179ba7b7d3d6e7567d8a18c877b387b6b018f3",
       "snapshotScriptureIndexSha256": "aa79360a3316978c14e240fa92179ba7b7d3d6e7567d8a18c877b387b6b018f3",
+      "committedSharedIndexSha256": "2b513e2699395c0357aee2c874228cc5322c0b3444e1944204f8c8cac897cf2e",
       "sharedIndexPreserved": true,
-      "verifiedAssetSourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
+      "verifiedAssetSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
       "rootPublishedPayloadsMatchVerifiedSnapshot": true,
-      "refreshedSocialPreviewPages": 5,
-      "committedSharedIndexSha256": "2b513e2699395c0357aee2c874228cc5322c0b3444e1944204f8c8cac897cf2e"
+      "offlineGitaPayloadsMatched": 630,
+      "refreshedSocialPreviewPages": 7
     },
     "localServer": {
       "result": "passed",
@@ -14164,6 +14153,34 @@
         "tr"
       ],
       "results": [
+        {
+          "language": "tr",
+          "chapter": 1,
+          "status": 200,
+          "versePairs": 47,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 2,
+          "status": 200,
+          "versePairs": 72,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 3,
+          "status": 200,
+          "versePairs": 43,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 4,
+          "status": 200,
+          "versePairs": 42,
+          "completePayloadMatched": true
+        },
         {
           "language": "tr",
           "chapter": 5,
@@ -14198,6 +14215,69 @@
           "status": 200,
           "versePairs": 34,
           "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 10,
+          "status": 200,
+          "versePairs": 42,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 11,
+          "status": 200,
+          "versePairs": 55,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 12,
+          "status": 200,
+          "versePairs": 20,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 13,
+          "status": 200,
+          "versePairs": 35,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 14,
+          "status": 200,
+          "versePairs": 27,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 15,
+          "status": 200,
+          "versePairs": 20,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 16,
+          "status": 200,
+          "versePairs": 24,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 17,
+          "status": 200,
+          "versePairs": 28,
+          "completePayloadMatched": true
+        },
+        {
+          "language": "tr",
+          "chapter": 18,
+          "status": 200,
+          "versePairs": 78,
+          "completePayloadMatched": true
         }
       ],
       "passed": true
@@ -14208,17 +14288,17 @@
     },
     "socialPreviewComparison": {
       "passed": true,
-      "sourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
+      "sourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
       "pagesChecked": 665,
       "chapterPagesChecked": 630,
       "bookPagesChecked": 35,
-      "changedPages": 5,
-      "updatedPages": 5,
+      "changedPages": 7,
+      "updatedPages": 7,
       "createdPages": 0,
-      "staleTitleOrDescriptionPages": 5,
+      "staleTitleOrDescriptionPages": 7,
       "applicationFramesPreserved": 665,
       "workingFramesPreserved": 665,
-      "workingMetadataUpdatedPages": 0,
+      "workingMetadataUpdatedPages": 7,
       "all35EditionAlternatesChecked": true,
       "titlesDescriptionsCanonicalLanguagesImagesAndLocalBundlesChecked": true,
       "metadataBlocksMatchVerifiedBuild": true,
@@ -14786,15 +14866,15 @@
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/7/index.html": "6be795287590b5106742e037057a4b8f716d3f7ce7ea8f82f0724542eab34e10",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/8/index.html": "43f10e04551c33a6f00fd0a5507f2fb7a68ece54dc74f97049b38119a618e13b",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/9/index.html": "d03a4b78a5bc6b338b27be12243e70d31b68c8a331df4dc0d651e75c108033f2",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/10/index.html": "b4217ac68f4f75bf76208560742aa25ab17c52671532f8be0da9ba51a527ee38",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/10/index.html": "625cdd1312abcdae07f863dd76f57e9c70ee8346d110ae171bc3cec900b8af11",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/11/index.html": "6d0355f816b0a99e86cb33265f6eb753d5c4cff6db3382ffb1d439df33b61e96",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/12/index.html": "c06870f69efea43f2bb93b6dff8f783447d8a046cac82b330140078c8d7158e3",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/13/index.html": "077a6e47c3704f6b42792f0bf368c421dcd60607c593f6940d50a9d4fdc269e4",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/14/index.html": "202deabc01a57354708bd896c110734f424f6150d48ae1a298aaa9c6e417742a",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/15/index.html": "bcf028a1f330e23d187f85ab09f838b7c34b75b383725ce211249e35067eb53f",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/16/index.html": "6b7047872fce9eb7fdfc48abf805398ed9318deabab444f0bf80508097a04243",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/17/index.html": "8853f6f4056d8e6327f524356d344349c090e48b06e90dbf4bdec11981b33e0b",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/18/index.html": "1b19c9b7fd0e93b1e7aef0abca66c2b57f51a11da0d9fa5d23134fc0778e2ce8",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/13/index.html": "d407b4721293c93b1a851c6409948f006b80db2b3f2d969c3855a1e2fdc0fe41",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/14/index.html": "0ea539ea2660fdf618a22cf33c8a1e6aaebfec79895a6787cac97e5631606c81",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/15/index.html": "2bc76d6a63e2d8d73aa019a0415aed956d82dfa2b5eaa7a18d4656c04d727169",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/16/index.html": "60846735b4e256ca6b3f8fb1b4daaa244e762d2187ba7a083ee7aa69322b66eb",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/17/index.html": "f89a0a227b85fd4584b314c1239ef9337d0d3cc2078e69a8201fd36288e04de2",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/18/index.html": "fcbafb2af9b2e8eaba613c47bef8774e919c1a41076f3602d6c78d9fb9375154",
         "dist/hello-world/browser/it/scriptures/bhagavad-gita/index.html": "7371ac527ba3549094b93a34be431af11a097132e5d5e46c715cca644b4ed3fe",
         "dist/hello-world/browser/it/scriptures/bhagavad-gita/1/index.html": "b0b4ae5cafc1df419e442d4ccc8cc09792e487e9930a9ec3b2bac1b8928364ed",
         "dist/hello-world/browser/it/scriptures/bhagavad-gita/2/index.html": "bcb2635834491b9b9d7fca46d33e8f6f7f758a176ff3897ae530fb70212cda6d",
@@ -15453,15 +15533,15 @@
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/7/index.html": "340a9e1d6496df7bf5f08bbeceb0ec26f54557d805137df5c4c3dc8714292636",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/8/index.html": "4caec35ed05aeda8732bf83dea39eafd391b2fc3735a9595de0dfffda62b668c",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/9/index.html": "83767a0828a58a44b2c8cac0c3f6769779a9f7cb199ea739fea542786a3d53a5",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/10/index.html": "4065346b7a76dec2b79c0c47642d3d329bf2552a4e898623045a30139a299bde",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/10/index.html": "de18133759f2d0eb71e77afecdd64bbdd2ae5baddc47bb695119492d2a9d2502",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/11/index.html": "9858cfbb19432e89e20496c2f008021f610d024adb54dc8eb31ec01494e809f0",
         "dist/hello-world/browser/tr/scriptures/bhagavad-gita/12/index.html": "2beabc3816f07b6406f2b1967effbb3ab9f47d78719c46291d1b41f70e0be212",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/13/index.html": "570f5f1996f30699447549bc96347805c2fcf9d7cf403f050c39cef7ac138ec4",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/14/index.html": "2e0e3c898de0b5f2c3901142cd50967367c38c50fb5fc4e2951f817fc2674459",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/15/index.html": "28cd7dbfbcc02018832efe42d3af2f4b9998f1a0982cc7575a5eb7baf70d1cce",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/16/index.html": "ce4952e68e3e081efa54658fab18b27d73e941de41732042a53ad65dbeca4046",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/17/index.html": "791453134d41d4e483cdd35cba77e9aa7fcc7c651bd4465c404624e1041e5488",
-        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/18/index.html": "06051cbd369d8c25ea56b733e9d6cb9bcfbe2c800548a98bc684210eac1f84bb",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/13/index.html": "c85d4fbc4075adba9e7e48a76c604819aa9df3f963dad8f95faf028dd64ce042",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/14/index.html": "f979e01a85696dca951f41422d5a6abd6038fe682219e906fa8ce68f4c59f217",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/15/index.html": "3dfdbc33379dd68b564fbed6b6d2272668564aa6ee4ecaea819f66f21d3f9765",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/16/index.html": "cf5281d0bfdc9349a2a236f4339470fd6c449a37fe0c9435006e5ca18e6976b2",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/17/index.html": "9dd52cb5507863d4aa999106f68a1c59657ac2e8b3cbd9815e0a13d4dbadac69",
+        "dist/hello-world/browser/tr/scriptures/bhagavad-gita/18/index.html": "d44aa2b09d796cfa8f3bb80937f962d77dc70052f450adca1522e1ed742bb83a",
         "dist/hello-world/browser/it/scriptures/bhagavad-gita/index.html": "fc67fd16ff9ffb43de99597df33e040e217f217d94cba432a905d2e01c2d3d33",
         "dist/hello-world/browser/it/scriptures/bhagavad-gita/1/index.html": "a7d293d2d4a4ec83218d023812b7a1d105b7d6bdef80081881335db1d2b1e425",
         "dist/hello-world/browser/it/scriptures/bhagavad-gita/2/index.html": "e4e6007776ffa8e4b499e3e07eedec3cd599243598a86e659b34696d5841c007",
@@ -15559,8 +15639,53 @@
         "dist/hello-world/browser/he/scriptures/bhagavad-gita/18/index.html": "edcc5813883e4f4d87bec281767e681d8d4b5b09a561399559bcf50de2fbeb21"
       },
       "stagingMethod": "Only verified title and metadata blocks inserted into existing committed frames. Parallel working frames and bundles preserved and excluded from the commit.",
+      "result": "passed"
+    },
+    "offlineRuntimeServices": {
       "result": "passed",
-      "finding": "All630 Gita chapter and35 book previews checked for localized title/description, canonical URL, reciprocal35-edition alternates, locale/direction, actual image bytes and existing local script/style references. Only marked metadata/title blocks refreshed, preserving app frames."
+      "configurations": 35,
+      "chapterCases": 630,
+      "verseIdentifiers": 24535,
+      "verseLookups": 630,
+      "searches": 13248,
+      "hebrewFullBlockSearches": 1402,
+      "japaneseFullBlockSearches": 1402,
+      "nepaliFullBlockSearches": 1402,
+      "indonesianFullBlockSearches": 1402,
+      "thaiFullBlockSearches": 1402,
+      "germanFullBlockSearches": 1402,
+      "persianFullBlockSearches": 1402,
+      "russianFullBlockSearches": 1402,
+      "turkishFullBlockSearches": 1402,
+      "available": 630,
+      "withheld": 0,
+      "passed": true,
+      "provesSemanticFidelity": false,
+      "method": "Same actual current services over the fully packaged expanded catalogue in offline normal mode;35 configurations,630 Gita chapter cases,24535 original identifiers,13248 searches, including1402 full-block searches for every recent complete edition. Offline dev mode is disabled in the installed browser."
+    },
+    "offlineEvidenceBeforeRestoration": {
+      "result": "not run",
+      "reason": "The independent application commit bbd6da0c5e removed extension sources and the build lifecycle. Historical offline evidence is recorded separately and is not renewed."
+    },
+    "installedOfflineBrowser": {
+      "passed": true,
+      "sourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
+      "browser": "Chrome/159.0.8154.6",
+      "installedExtensionId": "mmjifehbdpfpfmgjaghiedpkjdojjcal",
+      "networkDisabledBeforeReaderExecution": true,
+      "actualToolbarAction": true,
+      "normalNewTabPreserved": true,
+      "installationOpenedNoReader": true,
+      "editions": 35,
+      "completeMeaningExplanationPairsRendered": 74,
+      "localizedArticles": 35,
+      "decodedLocalImages": 910,
+      "actualSearchAndNavigation": true,
+      "actualLanguageSwitchAndRtl": true,
+      "offlineDevQueryDisabled": true,
+      "httpRequests": 0,
+      "failedResources": 0,
+      "pageErrors": 0
     }
   },
   "completion": {
@@ -15569,7 +15694,7 @@
     "reviewedVersePairs": 19628,
     "remainingVersePairs": 4206
   },
-  "validationStatus": "All18 Turkish chapters fully compared and corrected. Final batch Chapters10–11 and13–18 covers309 complete pairs, metadata, introductions and full Sources. Manual review covers504/612 manuscripts and19628/23834 pairs;108 manuscripts and4206 pairs remain across6 other editions. Source commit and current website/offline verification remain. Previous verification retains496 manuscripts and27 complete Gita editions. All prior edition capstones are immutable, including Russian9e53a417c8. The current app includes committed Sanskrit Studio/offline support08905b9ed9 and must be verified from a complete new source archive with206 app files, no overlays. Independent generated output, metadata fetch edits and unapproved drafts are preserved. English and original701 Sanskrit/IAST remain unchanged. Next is Italian Chapter1. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "All18 Turkish chapters and701 full Meaning/Explanation pairs fully compared, corrected, committed and verified. Final309-pair batch source6706038de0 passes343 tests, translation checks, full current206-file website build and automatic offline package, all612 structural checks, all630 Gita payloads across three asset trees,26496 website searches and13248 offline searches, all665 social previews and all18 Turkish local HTTP payloads. Installed Chrome159 uses the actual toolbar action with networking disabled:35 editions, localized article/image reading, search/navigation, language switching/RTL, draft dev-query disabled, zero HTTP requests, resource failures or page errors.28/34 Gita editions complete;504/612 manuscripts and19628/23834 pairs reviewed.108 manuscripts and4206 pairs remain across6 other editions. Prior edition capstone commits are unchanged. English and original701 Sanskrit/IAST are unchanged. Independent working website output, two fetched metadata edits and unapproved drafts are preserved. Current offline evidence is renewed after committed restoration08905b9ed9. Next is Italian Chapter1. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -17481,8 +17606,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/tr-10.json",
       "queueFileAvailable": true,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
-      "verificationPassed": false
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     },
     {
       "language": "tr",
@@ -17494,8 +17620,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/tr-11.json",
       "queueFileAvailable": true,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
-      "verificationPassed": false
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     },
     {
       "language": "tr",
@@ -17507,8 +17634,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/tr-13.json",
       "queueFileAvailable": true,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
-      "verificationPassed": false
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     },
     {
       "language": "tr",
@@ -17520,8 +17648,9 @@
       "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/tr-14.json",
       "queueFileAvailable": true,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
-      "verificationPassed": false
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verificationPassed": true,
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     },
     {
       "language": "tr",
@@ -17533,8 +17662,9 @@
       "queueFileAvailable": true,
       "correctionsApplied": true,
       "countedAsReviewed": true,
-      "verificationPassed": false,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify."
+      "verificationPassed": true,
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     },
     {
       "language": "tr",
@@ -17546,8 +17676,9 @@
       "queueFileAvailable": true,
       "correctionsApplied": true,
       "countedAsReviewed": true,
-      "verificationPassed": false,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify."
+      "verificationPassed": true,
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     },
     {
       "language": "tr",
@@ -17559,8 +17690,9 @@
       "queueFileAvailable": true,
       "correctionsApplied": true,
       "countedAsReviewed": true,
-      "verificationPassed": false,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify."
+      "verificationPassed": true,
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     },
     {
       "language": "tr",
@@ -17572,8 +17704,9 @@
       "queueFileAvailable": true,
       "correctionsApplied": true,
       "countedAsReviewed": true,
-      "verificationPassed": false,
-      "nextAction": "Full comparison and corrections complete; commit source first then verify."
+      "verificationPassed": true,
+      "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
+      "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
     }
   ],
   "hebrewEdition": {
@@ -17916,8 +18049,13 @@
       18
     ],
     "reviewedVersePairs": 701,
-    "wholeEditionComplete": false,
+    "wholeEditionComplete": true,
     "countsAsNewLanguageRelease": false,
-    "verificationStatus": "All18 chapters compared and corrected; commit source first, then verify the complete current website and restored offline build before claiming the full edition verified."
+    "verificationStatus": "All18 Turkish chapters and701 complete Meaning/Explanation pairs fully compared/corrected and verified through the current committed-source website and offline builds, full-block searches in website normal/dev and offline modes, installed Chrome with networking disabled, all Gita social previews and all18 Turkish local HTTP payloads. No English commentary fallback.",
+    "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b",
+    "fullMeaningAndExplanationSearches": 2804,
+    "fullMeaningAndExplanationOfflineSearches": 1402,
+    "normalAndDevModesVerified": true,
+    "offlineVerified": true
   }
 }

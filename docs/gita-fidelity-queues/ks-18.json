@@ -1,0 +1,117 @@
+{
+  "language": "ks",
+  "chapter": 18,
+  "versePairs": 78,
+  "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-18.md",
+  "translationSha256BeforeCorrections": "c3aee7fde35a0e4c4e83f8d01cd314c98d84ae1dd92a1604631caec71ede72e0",
+  "reviewedAtSourceCommit": "7a316ce9192b5fb4df4c4bfa54092914f496871e",
+  "completeProseCompared": true,
+  "comparedVersePairs": 78,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all78 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Compared complete title/excerpt/tags/identifiers, full introduction, all78 complete Meaning/Explanation pairs in ranges1–10,11–20,21–30,31–40,41–50,51–60,61–69,70–78 and all3 complete Sources directly against unchanged approved English. Clarify original English prose translated into Kashmiri in excerpt/Explanation method/Source2; Meaning already explicit. Restore thoughtful rather than worried18.3; mental fastening rather than seizing property18.22; egoistic assertion rather than display18.24; cessation rather than possible extreme of suffering18.36; cattle rather than all livestock18.44; divine being PERVADES all rather than SPREADS OUT everything18.46; self-control rather than autonomy18.49; IN ME rather than possessive MY INSIDE18.55–58/65–67; AGAINST ONES WILL rather than merely half-hearted18.60; UNWILLING to hear rather than unready18.67; bewilderment not astonishment18.72; remembered VISION not faculty of eyesight18.77. No other substantive departures found. Exact SHA-bound corrections queued; manuscript unchanged and uncounted until application, source commit and current-source website/offline verification. All numbers, URLs, citations, hashes and identifiers retained.",
+    "18.1–10: ARJUNA separate RENUNCIATIONANDRELINQUISHMENT, mightyarmedHRISHIKESHADestroyerKESHI addresses. SANNYASA desire-result ACTIONS abandonment versusTYAGA ALLACTIONFRUITS relinquishment, no collapse. Some THOUGHTFUL not worried people sayactionfaultyabandon, others SACRIFICEGIVINGAUSTERITY mustcontinue; KRISHNAsettled THREEFOLDjudgement. All3 PURIFYunderstanders MUSTPRACTISE whileattachmentFRUITFREE. TAMASICprescribeddutyabandonedDELUSION notfitting; RAJASICpainFEARBODILYHARDSHIP→noTRUEFRUIT; SATTVICdutyOUGHTDONE noattachmentFRUIT, actioncontinues.10 discerningsattviclearDOUBTFREE neitherHATEUNPLEASANTNORCLINGPLEASANT duty notgovernedattractionaversion.",
+    "18.11–20: EMBODIEDcannotCOMPLETELYabandonALLaction, FRUITSrelinquishdefinesrenouncer. THREEFRUITSwantedunwantedMIXED AFTERDEATHnonrelinquishers NEVERrenouncers. FIVECAUSES conclusiveSANKHYA EVERYACT: BODYBASIS AGENT VARIOUSINSTRUMENTS DIFFERENTEFFORTS includingVITALBREATHFUNCTIONS DIVINEFACTORFIFTH; DAIVA presidingdivinepowersORLORDgovernance. ALLBODYWORDS MIND RIGHTORWRONG same5causes. ISOLATEDSELFALONEasAGENT errorUNCULTIVATEDunderstanding, notunqualifieddenydependentindividualagency.17 NOEGOISTICCLAIMING UNSTAINEDUNDERSTANDING evenKILLINGPEOPLE NEITHERKILLSNORBOUND, SHANKARAultimatenonagency versusRAMANUJAdependentindividualagencyindwellingLORD distinctreadings unsoftened.18 KNOWLEDGEKNOWNKNOWER THREEIMPULSE versusINSTRUMENTACTAGENT THREECONSTITUTION, knowingprecedesperformance.19 EACHknowledgeactionagentTHREEFOLDgunadistinctions.20 SATTVICSINGLEIMPERISHABLEREALITYALLBEINGS UNDIVIDEDAMIDDIVISIONS; SHANKARAONEUN DIVIDEDSELF versusRAMANUJACOMMONIMPERISHABLENATUREINDIVIDUALSELVES, differIDENTITY notsame doctrine.",
+    "18.21–30: RAJASknowledgeMANYSEPARATEREALITIES opposed20unity; TAMASlimitedFRAGMENTASWHOLE N OSOUNDREASONNOREALITYGRASP LIMITEDSCOPE, fastensmentalattachmentnotpropertyseizure. SATTVICACTIONPRESCRIBED NOATTACHMENTATTRACTIONAVERSIONFRUITDESIRE; RAJASSTRAINdesiredobjectsOREGOASSERTION notmerepublicdisplay; TAMASDELUDED NOCONSEQUENCESLOSSINJURYCAPACITYconsideration all4. SATTVICAGENTATTACHMENTEGOBOASTFREE PERSEVERANCEENTHUSIASM SUCCES SFAILUREUNCHANGED. RAJASAGENTATTACHEDFRUITSEEKINGGREEDYINJURIOUSIMPURE ELATIONGRIEF; TAMASALL8 uncollectedUNCULTIVATEDOBSTINATEDECEITFULMALICIOUSLAZYDESPONDENTENDLESSDELAY.29 buddhiUNDERSTANDINGdhritiPERSEVERANCEeach3 separatelyfully, next3plus3.30 SATTVICALL4pairs ENGAGEWITHDRAW SHOULDNOTSHOULD DANGERSECURITY BONDAGELIBERATION.",
+    "18.31–40: RAJASINACCURATEdharmaadharma/shouldshouldnot versusTAMASDARKNESSINVERTSADHARMADHARMA ALLTHINGSREVERSED, notsameclassification. SATTVICPERSEVERANCEUNWAVERINGYOGA HOLDSACTIVITIESMINDVITALBREATHSSENSES; RAJASDHARMAPLEASUREMATERIALGAINattachedFRUIT; TAMASUNdiscerningSLEEPFEARGRIEFDESPONDENCYCONCEIT all5NOTLETGO.36 THREEHAPPINESS throughPRACTICEdelightandENDSUFFERING, notmaximum suffering;37 SATTVAPOISONFIRSTNECTAROUTCOME SELFUNDERSTANDINGCLARITY;38 RAJASSENSEOBJECTCONTACTNECTARFIRSTPOISONOUTCOME reversal;39 TAMASBEGINANDCONTINUATIONDELUDED SLEEPLAZINESSHEEDLESSNESS, all3.40 NO EARTHBEING ORHEAVENGOD freeNATURETHREEGUNAS, allhumanANDdivine, closes6classificationsbeforevarnas.",
+    "18.41–50: FOURBRAHMINKSHATRIYAVAISHYASHUDRA dutiesOWNNATUREGUNAS, notmodernpersonalityreplacement.42 ALL9 BrahminCALMSENSERESTRAINTAUSTERITYPURITYPATIENCESTRAIGHTFORWARDKNOWLEDGEREALISEDEXPERIENTIALUNDERSTANDINGFAITHSACREDTEACHING, JNANAVIJNANAandASTIKYAdistinctions.43 KSHATRIYACOURAGEVIGOURPERSEVERANCECAPABILITYNOTRETREATBATTLEGENEROSITYGOVERNABILITY, Arjunaownvarnawarobligationexplicit.44 VAISHYAAGRICULTURECATTLETENDINGTRADE, notalllivestock; SHUDRASERVICEWORK bothNATUREBORN.45 OWNRESPECTIVEWORKDEVOTION→FULFILMENT tiedFOURVARNAcontext then46 WORSHIPTHROUGHOWNWORK BEINGORIGINOFTHEM/PERVADESALL notspreadsoutworld,46link45kept.47 OWNIMPERFECTDHARMABETTEROTHERWELLPERFORMED, OWN NATUREWORKN OSIN, references41–44and46 exact.48 NAT UREBORNWORKNOABANDONEVENFAULTS/EVERYUNDERTAKINGFAULTCOVEREDlikeFIRESMOKE, notfaultproofwork.49 EVERYWHEREUNATTACHEDUNDERSTANDING SELFCONTROLNOTPOLITICALAUTONOMY NOCRAVING RENUNCIATION→HIGHESTNAISHKARMYASIDDHIFREEDOMACTION;50 fulfilment→BRAHMAN SUPREMEKNOWLEDGECULMINATION next3disciplinespreparation, noinstantallworkequalsliberation.",
+    "18.51–60: PURIFIEDUNDERSTANDING/PERSEVERANCESELFCONTROL/SENSEOBJECTSsuchasSOUND/NOATTRACTIONAVERSION, continued52 SOLITUDE LIGHTEATING ALLSPEECHBODYMINDCONTROL ALWAYS MEDITATIONYOGA FIRMDISPASSION, continued53 EGO DOMINEERINGPOWER ARROGANCE DESIRE ANGER POSSESSIVENESS release/NO MINE/PEACE→FITESTABLISHBRAHMAN, notalreadyallliberated.54 ESTABLISHEDBRAHMANclearSERENE NO GRIEF CRAVING/EQUALALLBEINGS→HIGHESTDEVOTIONHIM.55 DEVOTION→TRUTHKNOWHIM WHOANDHOWGREAT→ENTERHIM, directioncorrectnotdivineentersperson.56 EVENCONTINUESALLACTION/REFUGEHIM→ETERNALIMPERISHABLESTATEHISGRACE, noinactionconditionadded.57 MENTALLYALLACTSHIM/HIMHIGHESTAIM/BUDDHIYOGA/CONSTANTATTENTIONHIM,58 HISGRACEALLDIFFICULTIESCROSS BUTEGOREFUSELISTEN→RUIN, BOTHoutcomesunsoftened.59 EGO I WILLNOTFIGHT futile NATUREIMPELS/refusal2.9overcome;60 BOUNDOWNNATUREWORK WILLDOEVENAGAINSTWILL whatDELUSIONNOWrefuses, compulsionexplicitnotmerelyreluctance.",
+    "18.61–69: LORDHEARTEVERYBEING/ALLBEINGSREVOLVEHISMAYA mountedMECHANISM Meaning versusASIFmechanismExplanation, divinegovernancefollowsnaturecompulsion.62 HIMALONEWHOLEBEINGREFUGE HISGRACE→HIGHESTPEACEABIDINGSTATE, indwellingLord61.63 KNOWLEDGEMORESECRETTHANSECRET FULLREFLECT THENACTASCHOOSE, noforcedresolutionoftensionwithcompulsion.64 AGAIN SUPREME MOSTHIDDENword becauseARJUNADEEPLYDEAR andHISGOOD, final2commands.65 MINDME MYDEVOTEE WORSHIPME BOWME FOURinstructions/HIMALONECOME TRUEPROMISEbecauseDEAR, repeats9.34.66 ALLDHARMASRELINQUISH/HIMALONEREFUGE/HERELEASEALLSINS/NOGRIEVE, SHANKARAABANDONACTIONS+SELFKNOWLEDGE versusRAMANUJAAGENCYFRUITS surrenderWHILEDEDICATEDDUTIES ANDABANDONBURDENSOMEEXPIATORYRITESinLORDreliance BOTHpartsofhisreadingretained, notmerge1doctrine.67 NEVERTEACHFOURcategories N OAUSTERITYNODEVOTIONUNWILLINGLISTENFAULTFINDHIM, restoreunwillingnotmerelyunprepared;68 TEACHHIGHESTSECRETAMONGHISDEVOTEES withHIGHESTDEVOTION→CERTAINHIM, recipientrestrictioncontextretained;69 NONEHUMANSDEARERSERVICEandNONEEARTHWILLDEARER, teacher68 notgenericallteachers.",
+    "18.70–78: STUDYTHISDHARMICDIALOGUEBETWEENUS→KNOWLEDGESACRIFICEWORSHIP inHISJUDGEMENT;71 EVENHEARFAITHNOHOSTILITY→FREEDBLESSEDWORLDSMERITORIOUSDOERS, hostilefaultfindingabsenceexplicitqualification.72 SINGLEPOINTATTENTIONheard? IGNORANCEBOR NBEWILDERMENTdestroyed? linkArjuna2.7dharmaCONFUSION notmereastonishment.73 ARJUNADELUSIONGONE REMEMBRANCERECOVEREDYOURGRACE ACHYUTA FIRMNODOUBT WILLDOYOUSAY reversesNOFIGHT.74 SANJAYAtoDHRITARASHTRA resumes WONDROUSdialogueVASUDEVAKRISHNA PARTHAARJUNA HAIRSONEND.75 VYASASGRACEenabledDIRECTHEARINGFROMKRISHNAHIMSELFSPEAKING LORDYOGA, notconfusewithKrishnagraceArjuna73.76 KINGADDRESS SANJAYAownREPEATEDJOYatREMEMBEREDWONDROUSSACREDDIALOGUE KESHAVAKRISHNAARJUNA.77 SAME SANJAYAownREPEATEDJOYandGREATAMAZEMENT atREMEMBEREDHARIFORM11, AMAZEMENTherecorrectkeptdistinctBEWILDERMENT72, rememberedVISIONnoteyesightfaculty.78 WHEREKRISHNALORDYOGA ANDPARTHABOWBEARER FORTUNEVICTORYFLOURISHINGSTEADFASTRIGHTPOLICY, SANJAYASOWNCONVICTION linksDIVINEPRESENCEANDARMEDACTION, notArjunaorKrishnaspeech.",
+    "All3Sources retain all8URLs andcitationmarkers: pinnedclassicalSanskritgita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/localtranscriptioncorrections/generatedIAST/no modernupstreamtranslationcommentaryimports/Unlicense; Telang1882SBEVIIIChapterXVIII publicdomainsequence/terminologycomparison originalEnglishprosetranslatedKashmiri notreproduction; ORIGINALSANSKRITSHANKARARAMANUJA differentAGENCY UNITYSELFIDENTITYand18.66RELINQUISHMENTreadings notonedoctrine, specificFIVECAUSES18.14/AGENCY18.16/KNOWLEDGE18.20/REFUGE18.66 andchapterlinksallretained."
+  ],
+  "corrections": [
+    {
+      "before": "گیتا کِس اختتامی بابَس منٛز سارِنٕے 78 شلوکن ہُنٛد نوٚو لؠکھنہٕ آمُت معنی تہٕ تفصیلی سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "گیتا کِس اختتامی بابَس منٛز سارِنٕے 78 شلوکن خٲطرٕ اصل انٛگریٖزی معنی تہٕ تفصیلی سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل نہٕ بلکہ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل تحریر۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "کینٛہہ فکر مند لوٗکھ",
+      "after": "کینٛہہ غور و فکر کرن والۍ لوٗکھ",
+      "occurrences": 1
+    },
+    {
+      "before": "تامسک علم چھُ اَکِس محدود چیٖزَس پؠٹھ یِتھ کٔنۍ قبضہٕ کران",
+      "after": "تامسک علم چھُ اَکِس محدود چیٖزَس سۭتۍ یِتھ کٔنۍ چمٹان",
+      "occurrences": 1
+    },
+    {
+      "before": "انا پرستانہ خود نمائی",
+      "after": "انا پرستانہ دعویٰ",
+      "occurrences": 2
+    },
+    {
+      "before": "تکلیف کِس انتہاس تام",
+      "after": "تکلیف کِس خاتمہٕ تام",
+      "occurrences": 2
+    },
+    {
+      "before": "مویشی پالُن",
+      "after": "گٲو تہٕ دانٛد پالُن",
+      "occurrences": 2
+    },
+    {
+      "before": "تہٕ یٔمِس ذریعہٕ یہِ سٲرٕے چیٖز پھیلاونہٕ آمُت چھُ",
+      "after": "تہٕ یُس اَتھ سارِسٕے منٛز محیط چھُ",
+      "occurrences": 2
+    },
+    {
+      "before": "خود مختار تہٕ خواہش نِشہٕ آزاد",
+      "after": "پانَس پؠٹھ قابو تھاوِتھ تہٕ خواہش نِشہٕ آزاد",
+      "occurrences": 1
+    },
+    {
+      "before": "میونہِ منٛز",
+      "after": "مےٚ منٛز",
+      "occurrences": 7
+    },
+    {
+      "before": "بے دلی سۭتۍ تہِ",
+      "after": "پَننِس مرضی خلاف تہِ",
+      "occurrences": 2
+    },
+    {
+      "before": "بوزنہٕ خٲطرٕ تیار نہٕ آسِہِ",
+      "after": "بوزُن نہٕ یژھان آسِہِ",
+      "occurrences": 1
+    },
+    {
+      "before": "بوزنہٕ خٲطرٕ تیار نہٕ چھِ",
+      "after": "بوزُن چھِ نہٕ یژھان",
+      "occurrences": 1
+    },
+    {
+      "before": "چٲنۍ جہالت منٛزٕ پٲدٕ گومٕژ حیرانی",
+      "after": "چٲنۍ جہالت منٛزٕ پٲدٕ گومٕژ الجھن",
+      "occurrences": 1
+    },
+    {
+      "before": "یاد کرنہٕ آمٕژ بصارت",
+      "after": "یاد کرنہٕ آمُت درشن",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter18."
+}

@@ -1,0 +1,82 @@
+{
+  "language": "ks",
+  "chapter": 16,
+  "versePairs": 24,
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-16.md",
+  "translationSha256BeforeCorrections": "615be1378bf1b3d54658db0de6c87df8e2d4389cdd0b7eef5b1c2053f5ee86ea",
+  "reviewedAtSourceCommit": "7a316ce9192b5fb4df4c4bfa54092914f496871e",
+  "completeProseCompared": true,
+  "comparedVersePairs": 24,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all24 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared the complete title, excerpt, tags, identifiers, introduction, all24 full Meaning/Explanation pairs in ranges1–8,9–16,17–24, and both complete Sources against unchanged approved English. Restore the title's descriptive DESTRUCTIVE disposition rather than only its Sanskrit label. Clarify original English prose translated into Kashmiri in excerpt/Explanation method/Source2. Restore STRAIGHTFORWARDNESS rather than simplicity16.1 bothblocks; MALICIOUS fault-finding rather than suspicion16.2 bothblocks; ABSENCE of greed rather than reduced greed16.2 bothblocks; delusion LEADS rather than COMPELS16.10; bewilderment rather than astonishment16.15. No other substantive departures found. Exact SHA-bound corrections queued; manuscript unchanged and uncounted until source application, source commit and current-source website/offline verification. Numbers, URLs, citations, hashes and identifiers retained.",
+    "16.1–8: Full divine lists retain FEARLESSNESS, INNER PURITY, KNOWLEDGE-YOGA STEADFASTNESS, GENEROSITY, RESTRAINT, SACRIFICE, SACRED STUDY, AUSTERITY, STRAIGHTFORWARDNESS; NONINJURY, TRUTH, NO ANGER, RELINQUISHMENT, PEACE, NO MALICIOUS FAULT-FINDING, COMPASSION, NO GREED, GENTLENESS, SHAME and NO RESTLESS FRIVOLITY; VIGOUR, FORGIVENESS, RESOLVE, PURITY, NO HOSTILITY and NO EXCESSIVE SELF-IMPORTANCE. Shame explicitly restrains dishonourable conduct. ASURIC list keeps PRETENCE, ARROGANCE, CONCEIT, ANGER, HARSHNESS, IGNORANCE, pretence as false virtue/religious display. Divine leads LIBERATION, asuric BONDAGE; Arjuna DIVINE BORN, DO NOT GRIEVE. TWO KINDS created beings applied to the world from devas/asuras, not modern personality reframing. Asuric fail PRAVRITTI/NIVRITTI, neither PURITY nor RIGHT CONDUCT nor TRUTH.16.8 NO TRUTH/FOUNDATION/LORD, origin MALE-FEMALE SEXUAL UNION with DESIRE cause is explicitly THEIR CLAIM, not author endorsement or a softened account.",
+    "16.9–16: Adherents of that view LOST SELF/SMALL UNDERSTANDING, fierce HARMFUL deeds/WORLD ENEMIES working DESTRUCTION, violent conduct explicitly linked to outlook. INSATIABLE DESIRE, PRETENCE, PRIDE, INTOXICATION; DELUSION leads false convictions and IMPURE COMMITMENTS, not an added claim of irresistible compulsion. IMMEASURABLE anxiety UNTIL DEATH, ENJOYMENT HIGHEST END/THIS ALL; HUNDREDS CORDS expectations, DESIRE AND ANGER, WEALTH UNJUSTLY acquired for enjoyment, both purpose and wrongful means retained. Quoted FIRST-PERSON boasts16.13–15: gained today/future wish/more wealth, ENEMY KILLED and OTHERS WILL KILL, SELF LORD/ENJOYER/SUCCESSFUL/POWERFUL/HAPPY, WEALTHY/NOBLE BIRTH/NONE EQUAL/SACRIFICE/GIVE/REJOICE. Ignorance/bewilderment is Krishna's judgement on those boasts, not a ban on all giving. MANY THOUGHTS/DELUSION NET/DESIRE ENJOYMENT attachment→IMPURE HELL literally, not metaphorical distress substituted.",
+    "16.17–24: SELF GLORIFYING/RIGID/WEALTH HONOUR INTOXICATED, SACRIFICE IN NAME ALONE/PRETENCE/NO PRESCRIBED OBSERVANCE. EGOISM FORCE ARROGANCE DESIRE ANGER, RESENTFUL HATE KRISHNA IN OWN AND OTHER BODIES, cruelty/resentment grounds for punishment.16.19 HE HIMSELF CONTINUALLY CASTS HATEFUL CRUEL INAUSPICIOUS LOWEST HUMANS INTO ASURIC WOMBS in SAMSARA; agency and repeated births unsanitised.16.20 BIRTH AFTER BIRTH DELUDED/FAIL HIM/EVEN LOWER STATE, further degradation not automatic purification. THREE HELL GATES DESTROY SELF: DESIRE ANGER GREED, ABANDON ALL THREE; free them→ACT SELF GOOD→HIGHEST GOAL.16.23 disregard SCRIPTURE follow DESIRE→NEITHER PERFECTION NOR HAPPINESS NOR HIGHEST GOAL, all three denied outcomes.16.24 SCRIPTURE AUTHORITY SHOULD/SHOULD NOT, KNOW prescribed ACTION THEN ACT HERE; next Arjuna question faith-worship without scriptural directions retained. No modern excuse or softening of historical claims.",
+    "Both Sources retain all3URLs/citations, pinned classical Sanskrit gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b, generatedIAST/local corrections/no modern upstream translations/commentary imports/Unlicense; Telang1882 SBEVIII ChapterXVI public-domain sequence/terminology comparison, original English prose translated into Kashmiri rather than Telang reproduction."
+  ],
+  "corrections": [
+    {
+      "before": "بھگوت گیتا، باب 16: الٰہی تہٕ اسوری مزاج",
+      "after": "بھگوت گیتا، باب 16: الٰہی تہٕ تباہ کن مزاج",
+      "occurrences": 1
+    },
+    {
+      "before": "کردار، خواہش، تباہ کن طرزِ عمل تہٕ تمیز متعلق ہر شلوکٕچ نوٚو لؠکھنہٕ آمٕژ معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "کردار، خواہش، تباہ کن طرزِ عمل تہٕ تمیز متعلق ہر شلوک خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل نہٕ بلکہ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل تحریر۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والہِ سنسکرت پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "سادگی",
+      "after": "راست بازی",
+      "occurrences": 2
+    },
+    {
+      "before": "بدگمانی تہٕ عیب جوئی نِشہٕ آزٲدی",
+      "after": "بدنیتی وٲلِس عیب جوئی نِشہٕ آزٲدی",
+      "occurrences": 1
+    },
+    {
+      "before": "بدگمانی وٲلِس عیب جوئی",
+      "after": "بدنیتی وٲلِس عیب جوئی",
+      "occurrences": 1
+    },
+    {
+      "before": "لالچٕچ کمی",
+      "after": "لالچٕچ غیر موجودگی",
+      "occurrences": 2
+    },
+    {
+      "before": "دھوکہٕ چھُ تِمن جھوٹہٕ عقیدٕ پکرنَس تہٕ ناپاک عہدن پؠٹھ عمل کرنَس پؠٹھ مجبور کران۔",
+      "after": "دھوکہٕ چھُ تِمن جھوٹہٕ عقیدٕ پکرنَس تہٕ ناپاک عہدن پؠٹھ عمل کرنَس کُن نِوان۔",
+      "occurrences": 1
+    },
+    {
+      "before": "جہالت سۭتۍ حیران گٔمٕتۍ",
+      "after": "جہالت سۭتۍ الجھنَس منٛز پٔمٕتۍ",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter16."
+}

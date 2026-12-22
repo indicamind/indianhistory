@@ -1,0 +1,197 @@
+{
+  "language": "vi",
+  "chapter": 14,
+  "versePairs": 27,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "14.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7",
+    "14.8",
+    "14.9",
+    "14.10",
+    "14.11",
+    "14.12",
+    "14.13",
+    "14.14",
+    "14.15",
+    "14.16",
+    "14.17",
+    "14.18",
+    "14.19",
+    "14.20",
+    "14.21",
+    "14.22",
+    "14.23",
+    "14.24",
+    "14.25",
+    "14.26",
+    "14.27"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationSha256BeforeCorrections": "63dd3f8bfa1653efad1afb74fffc033a53396860d4eb35f8286bf6acdb348adb",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Chương 14: ba phẩm chất của tự nhiên'\nexcerpt: >-\n  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu\n  về các phẩm chất của tự nhiên và sự tự do vượt lên trên chúng.\nscriptureChapterFor: bhagavad-gita\nchapter: 14\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0\nsourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Chương 14: ba phẩm chất của tự nhiên'\nexcerpt: >-\n  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu\n  về các phẩm chất của tự nhiên và sự tự do vượt lên trên chúng.\nscriptureChapterFor: bhagavad-gita\nchapter: 14\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0\nsourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d\n---",
+      "reason": "Attribute the excerpt to the original English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna mô tả cách sattva, rajas và tamas sinh khởi từ tự nhiên và trói buộc bản thể mang thân xác bất diệt. Ngài phân biệt tác động của chúng trong hành xử, tri thức và tái sinh, rồi giải thích sự giải thoát khỏi các guna. Arjuna hỏi làm sao nhận biết người đã vượt lên trên chúng. Krishna đáp bằng những phẩm tính của người ấy và lòng sùng kính kiên định hướng về ngài.",
+      "after": "Krishna mô tả cách sattva, rajas và tamas sinh khởi từ tự nhiên và trói buộc tự ngã bất diệt đang mang thân xác. Ngài phân biệt tác động của chúng trong hành xử, tri thức và tái sinh, rồi giải thích sự giải thoát khỏi các guna. Arjuna hỏi làm sao nhận biết người đã vượt lên trên chúng. Krishna đáp bằng những phẩm tính của người ấy và lòng sùng kính kiên định hướng về ngài.",
+      "reason": "Imperishability qualifies the embodied SELF, not its body. Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–3]",
+      "reason": "Identify the translated English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.1 Giải thích",
+      "before": "Krishna một lần nữa hứa ban tri thức tối cao, nhờ đó các bậc hiền triết đã đạt tới sự toàn hảo tối thượng. Tri thức này liên quan đến ba phẩm chất của tự nhiên, cách chúng trói buộc bản thể mang thân xác và phương thức vượt lên trên chúng. Kết quả được nêu là sự giải thoát, điều mà câu tiếp theo mô tả là thoát khỏi sinh thành khi sáng thế và khổ đau khi vũ trụ hoại diệt.",
+      "after": "Krishna một lần nữa hứa ban tri thức tối cao, nhờ đó các bậc hiền triết đã đạt tới sự toàn hảo tối thượng. Tri thức này liên quan đến ba phẩm chất của tự nhiên, cách chúng trói buộc tự ngã mang thân xác và phương thức vượt lên trên chúng. Kết quả được nêu là sự giải thoát, điều mà câu tiếp theo mô tả là thoát khỏi sinh thành khi sáng thế và khổ đau khi vũ trụ hoại diệt.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.5 Nghĩa",
+      "before": "Sattva, rajas và tamas là những phẩm chất sinh ra từ tự nhiên. Chúng trói buộc bản thể mang thân xác bất diệt ở bên trong thân xác, hỡi người tay khỏe.",
+      "after": "Sattva, rajas và tamas là những phẩm chất sinh ra từ tự nhiên. Chúng trói buộc tự ngã bất diệt đang mang thân xác ở bên trong thân xác, hỡi người tay khỏe.",
+      "reason": "Imperishability qualifies the embodied SELF, not its body. Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.5 Giải thích",
+      "before": "Sattva, rajas và tamas là ba phẩm chất sinh ra từ tự nhiên. Chúng trói buộc bản thể bất diệt vào đời sống thân xác. Các câu tiếp theo phân biệt dây trói của chúng: sattva trói buộc qua hạnh phúc và tri thức, rajas qua hành động, và tamas qua sự buông lung, lười biếng và giấc ngủ. Tự thân tính bất diệt của bản thể không giải thoát nó khỏi những bám chấp này.",
+      "after": "Sattva, rajas và tamas là ba phẩm chất sinh ra từ tự nhiên. Chúng trói buộc tự ngã bất diệt vào đời sống thân xác. Các câu tiếp theo phân biệt dây trói của chúng: sattva trói buộc qua hạnh phúc và tri thức, rajas qua hành động, và tamas qua sự buông lung, lười biếng và giấc ngủ. Tự thân tính bất diệt của tự ngã không giải thoát nó khỏi những bám chấp này.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.6 Giải thích",
+      "before": "Sattva thuần khiết, soi sáng và không có rối loạn. Nó trói buộc qua sự bám chấp vào hạnh phúc và tri thức. Ngay cả những trạng thái đáng mong muốn này cũng giữ bản thể mang thân xác gắn chặt với tự nhiên khi nó bám víu vào chúng. Vì vậy sattva cũng nằm trong số những phẩm chất phải vượt qua, dù sự trong sáng của nó khác với đam mê của rajas và vô minh của tamas.",
+      "after": "Sattva thuần khiết, soi sáng và không có rối loạn. Nó trói buộc qua sự bám chấp vào hạnh phúc và tri thức. Ngay cả những trạng thái đáng mong muốn này cũng giữ tự ngã mang thân xác gắn chặt với tự nhiên khi nó bám víu vào chúng. Vì vậy sattva cũng nằm trong số những phẩm chất phải vượt qua, dù sự trong sáng của nó khác với đam mê của rajas và vô minh của tamas.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.7 Nghĩa",
+      "before": "Hãy biết rajas là phẩm chất của đam mê, phát sinh cùng khao khát và bám chấp. Nó trói buộc bản thể mang thân xác qua sự bám chấp vào hành động, hỡi con trai Kunti.",
+      "after": "Hãy biết rajas là phẩm chất của đam mê, phát sinh cùng khao khát và bám chấp. Nó trói buộc tự ngã mang thân xác qua sự bám chấp vào hành động, hỡi con trai Kunti.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.7 Giải thích",
+      "before": "Rajas mang tính đam mê và phát sinh cùng khao khát và bám chấp. Nó trói buộc bản thể mang thân xác qua sự bám chấp vào hành động. Người chịu ảnh hưởng của nó tìm kiếm hoạt động và các kết quả đáng mong muốn của hoạt động ấy. Đây là phẩm chất gây ra lòng tham, các công cuộc khởi sự, sự bồn chồn và khao khát được liệt kê sau đó như những dấu hiệu của sự gia tăng nơi nó.",
+      "after": "Rajas mang tính đam mê và phát sinh cùng khao khát và bám chấp. Nó trói buộc tự ngã mang thân xác qua sự bám chấp vào hành động. Người chịu ảnh hưởng của nó tìm kiếm hoạt động và các kết quả đáng mong muốn của hoạt động ấy. Đây là phẩm chất gây ra lòng tham, các công cuộc khởi sự, sự bồn chồn và khao khát được liệt kê sau đó như những dấu hiệu của sự gia tăng nơi nó.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.14 Nghĩa",
+      "before": "Khi người mang thân xác lìa đời trong lúc sattva chiếm ưu thế, người ấy đạt tới các thế giới thuần khiết của những người biết Đấng Tối Cao.",
+      "after": "Khi người mang thân xác lìa đời trong lúc sattva chiếm ưu thế, người ấy đạt tới các thế giới thuần khiết của những người biết thực tại tối cao.",
+      "reason": "Those who know the highest is not narrowed to knowledge of a personal deity.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.14 Giải thích",
+      "before": "Nếu sattva chiếm ưu thế vào lúc chết, bản thể mang thân xác đạt tới các thế giới thuần khiết của những người biết Đấng Tối Cao. Trạng thái lúc chết do đó quyết định cảnh giới sau khi chết. Đây là kết quả thuận lợi của sattva, nhưng lời hứa tối hậu của chương này là sự tự do khỏi sinh tử bằng cách vượt lên trên cả ba phẩm chất.",
+      "after": "Nếu sattva chiếm ưu thế vào lúc chết, tự ngã mang thân xác đạt tới các thế giới thuần khiết của những người biết thực tại tối cao. Trạng thái lúc chết do đó quyết định cảnh giới sau khi chết. Đây là kết quả thuận lợi của sattva, nhưng lời hứa tối hậu của chương này là sự tự do khỏi sinh tử bằng cách vượt lên trên cả ba phẩm chất.",
+      "reason": "Render self distinctly from a generic essence or being. Those who know the highest is not narrowed to knowledge of a personal deity.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.19 Giải thích",
+      "before": "Người thấy biết rằng chính các phẩm chất thực hiện hành động và bản thể ở bên trên chúng. Tri thức này chấm dứt việc gán hoạt động của tự nhiên cho bản thể và dẫn tới trạng thái của Krishna. Câu thơ nối kết lời giải thích về các phẩm chất với sự phân biệt ở chương trước giữa tự nhiên là tác nhân và bản thể là phi tác nhân.",
+      "after": "Người thấy biết rằng chính các phẩm chất thực hiện hành động và tự ngã ở bên trên chúng. Tri thức này chấm dứt việc gán hoạt động của tự nhiên cho tự ngã và dẫn tới trạng thái của Krishna. Câu thơ nối kết lời giải thích về các phẩm chất với sự phân biệt ở chương trước giữa tự nhiên là tác nhân và tự ngã là phi tác nhân.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.20 Nghĩa",
+      "before": "Vượt lên trên ba phẩm chất làm phát sinh thân xác này, bản thể mang thân xác được giải thoát khỏi những khổ đau của sinh, tử và tuổi già, và đạt tới bất tử.",
+      "after": "Vượt lên trên ba phẩm chất làm phát sinh thân xác này, tự ngã mang thân xác được giải thoát khỏi những khổ đau của sinh, tử và tuổi già, và đạt tới bất tử.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.20 Giải thích",
+      "before": "Ba phẩm chất tạo ra đời sống thân xác. Vượt lên trên chúng giải thoát bản thể mang thân xác khỏi những khổ đau của sinh, tử và tuổi già và mang lại sự bất tử. Krishna nêu sự giải thoát như việc thoát khỏi toàn bộ chu kỳ do các phẩm chất của tự nhiên chi phối. Tiếp theo Arjuna hỏi về các dấu hiệu, hành xử và sự đạt tới của người đã vượt qua bên kia chúng.",
+      "after": "Ba phẩm chất tạo ra đời sống thân xác. Vượt lên trên chúng giải thoát tự ngã mang thân xác khỏi những khổ đau của sinh, tử và tuổi già và mang lại sự bất tử. Krishna nêu sự giải thoát như việc thoát khỏi toàn bộ chu kỳ do các phẩm chất của tự nhiên chi phối. Tiếp theo Arjuna hỏi về các dấu hiệu, hành xử và sự đạt tới của người đã vượt qua bên kia chúng.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.24 Nghĩa",
+      "before": "Người bình đẳng trong sướng và khổ, an trú trong bản thể, xem cục đất, hòn đá và vàng như nhau; vững vàng trước điều dễ chịu và khó chịu, và bình đẳng trong lời chê trách lẫn lời khen ngợi cá nhân—",
+      "after": "Người bình đẳng trong sướng và khổ, an trú trong tự ngã, xem cục đất, hòn đá và vàng như nhau; vững vàng trước điều dễ chịu và khó chịu, và bình đẳng trong lời chê trách lẫn lời khen ngợi cá nhân—",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.24 Giải thích",
+      "before": "Người ấy an trú trong bản thể và giữ bình đẳng trong sướng và khổ. Đất, đá và vàng được xem ngang bằng, cũng như những điều dễ chịu và khó chịu, lời chê trách và lời khen ngợi. Krishna đưa ra những điều này làm dấu hiệu của tự do khỏi các phẩm chất: những khác biệt thông thường về giá trị và trải nghiệm không còn làm xáo trộn sự vững vàng của người ấy.",
+      "after": "Người ấy an trú trong tự ngã và giữ bình đẳng trong sướng và khổ. Đất, đá và vàng được xem ngang bằng, cũng như những điều dễ chịu và khó chịu, lời chê trách và lời khen ngợi. Krishna đưa ra những điều này làm dấu hiệu của tự do khỏi các phẩm chất: những khác biệt thông thường về giá trị và trải nghiệm không còn làm xáo trộn sự vững vàng của người ấy.",
+      "reason": "Render self distinctly from a generic essence or being.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.25 Nghĩa",
+      "before": "Người bình đẳng trong vinh dự và ô nhục, bình đẳng đối với phe bạn và phe thù, và đã từ bỏ mọi công cuộc khởi sự do tự ngã thúc đẩy được gọi là đã vượt lên trên các phẩm chất.",
+      "after": "Người bình đẳng trong vinh dự và ô nhục, bình đẳng đối với phe bạn và phe thù, và đã từ bỏ mọi công cuộc khởi sự do ý muốn riêng thúc đẩy được gọi là đã vượt lên trên các phẩm chất.",
+      "reason": "Self-driven undertakings concern personal motivation, not action by the transcendent Self.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.27 Giải thích",
+      "before": "Krishna giải thích vì sao lòng sùng kính hướng về ngài có thể dẫn vượt lên trên các phẩm chất bằng cách tự xác định mình là nền tảng của Brahman, sự bất tử, dharma bền vững và hạnh phúc trọn vẹn. Shankara liên hệ nền tảng này với Bản Thể bên trong được nhận biết là Bản Thể tối cao qua tri thức. Ramanuja nhấn mạnh Đức Chúa là cơ sở của trạng thái giải thoát và hạnh phúc của nó, đạt tới qua lòng sùng kính kiên định và sự nương tựa. Cả hai cách đọc đều giải thích lời hứa của câu trước trong khuôn khổ học thuyết giải thoát riêng của mình. [3]",
+      "after": "Krishna giải thích vì sao lòng sùng kính hướng về ngài có thể dẫn vượt lên trên các phẩm chất bằng cách tự xác định mình là nền tảng của Brahman, sự bất tử, dharma bền vững và hạnh phúc trọn vẹn. Shankara liên hệ nền tảng này với Tự ngã bên trong được nhận biết là Tự ngã tối cao qua tri thức. Ramanuja nhấn mạnh Đức Chúa là cơ sở của trạng thái giải thoát và hạnh phúc của nó, đạt tới qua lòng sùng kính kiên định và sự nương tựa. Cả hai cách đọc đều giải thích lời hứa của câu trước trong khuôn khổ học thuyết giải thoát riêng của mình. [3]",
+      "reason": "Keep the inner Self and supreme Self in Shankara’s14.27 interpretation.",
+      "occurrences": 1
+    },
+    {
+      "section": "Nguồn",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XIV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared metadata, complete introduction, every full Meaning/Explanation14.1–27 in two complete ranges1–14 and15–27, and all3 Sources. Exact corrections remain unapplied and uncounted.",
+    "14.1–5 preserve supreme knowledge, likeness to Krishna’s nature, no birth at creation or distress at dissolution, Nature/great Brahman as WOMB and Krishna as seed-giving FATHER of ALL forms. Imperishability belongs to the embodied SELF, not the body. The title’s three qualities faithfully names the gunas without requiring a literal strands metaphor.",
+    "14.6–13 preserve sattva’s purity/illumination/freedom from disorder AND its binding through happiness/knowledge, rajas arising WITH craving/attachment rather than FROM them, tamas born of ignorance binding through heedlessness/laziness/sleep, all three dominance permutations, all bodily gates and all listed signs of increase. These passages were already otherwise faithful.",
+    "14.14–20 retain pure worlds of knowers of the highest without imposing personhood, rajas birth among action-attached, tamas deluded births, pure sattvic fruit/suffering/ignorance, all upward/middle/downward rankings, qualities as agents versus self as non-agent, Krishna’s state and freedom from BIRTH/death/old age through transcending ALL three qualities. Birth/death wording was already correct.",
+    "14.21–27 preserve all three questions, no hatred/longing toward any arising/ceasing quality, impartial witnessing, every paired condition, earth/stone/gold, all self-driven undertakings, undeviating devotion and fitness for Brahman. Xung hop in14.26 already means suitability rather than moral deservingness. Shankara’s inner Self recognised as supreme Self through knowledge remains distinct from Ramanuja’s Lord as basis of liberated state/happiness through unwavering devotion and refuge.",
+    "All3 Sources retain pinned Sanskrit revision, displayed Devanagari/generated IAST, recorded local corrections, no modern upstream translation/commentary import,1882SBEVIII/XIV Telang public-domain comparison and original English authorship. All4URLs, citations, verse IDs and source hashes remain unchanged."
+  ],
+  "comparedVersePairs": 27,
+  "reviewedAtSourceCommit": "31ea4798ee66fed3db38b9154458acb44035d63c",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

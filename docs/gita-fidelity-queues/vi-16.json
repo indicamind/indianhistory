@@ -1,0 +1,131 @@
+{
+  "language": "vi",
+  "chapter": 16,
+  "versePairs": 24,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "16.1",
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6",
+    "16.7",
+    "16.8",
+    "16.9",
+    "16.10",
+    "16.11",
+    "16.12",
+    "16.13",
+    "16.14",
+    "16.15",
+    "16.16",
+    "16.17",
+    "16.18",
+    "16.19",
+    "16.20",
+    "16.21",
+    "16.22",
+    "16.23",
+    "16.24"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationSha256BeforeCorrections": "b7aa201af177d51b1729be633b108993835c271f3a13f36a741c411edd0e5e61",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Chương 16: các phẩm tính thần thánh và hủy diệt'\nexcerpt: >-\n  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu\n  về tính cách, dục vọng, hành vi hủy diệt và sự phân định.\nscriptureChapterFor: bhagavad-gita\nchapter: 16\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 88c1d60eb2a57190f11cdb4301c93f22cf9f2ae544607979b8cf48bc60eb8c68\nsourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Chương 16: các phẩm tính thần thánh và hủy diệt'\nexcerpt: >-\n  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu\n  về tính cách, dục vọng, hành vi hủy diệt và sự phân định.\nscriptureChapterFor: bhagavad-gita\nchapter: 16\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 88c1d60eb2a57190f11cdb4301c93f22cf9f2ae544607979b8cf48bc60eb8c68\nsourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9\n---",
+      "reason": "Attribute the excerpt to the original English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–2]",
+      "reason": "Identify the translated English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.7 Giải thích",
+      "before": "Người mang tính chất asura không biết *pravritti* và *nivritti*, tức hành vi nào nên thực hiện và hành vi nào nên tránh. Krishna cũng phủ nhận ở họ sự thanh sạch, hành vi đúng đắn và chân thật. Do đó sự thiếu phân định của họ đi liền với những khiếm khuyết về tuân thủ lễ nghi và phẩm hạnh. Chương kết thúc bằng việc tuyên bố thánh điển là thẩm quyền để quyết định điều nên làm và không nên làm.",
+      "after": "Người mang tính chất asura không biết *pravritti* và *nivritti*, tức hành vi nào nên thực hiện và hành vi nào nên tránh. Krishna cũng phủ nhận ở họ sự thanh sạch, hành vi đúng đắn và chân thật. Do đó sự thiếu phân định của họ đi liền với những khiếm khuyết trong việc tuân thủ và trong phẩm hạnh. Chương kết thúc bằng việc tuyên bố thánh điển là thẩm quyền để quyết định điều nên làm và không nên làm.",
+      "reason": "16.7 observance is not restricted to ritual observance alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.9 Nghĩa",
+      "before": "Bám lấy quan điểm này, với bản ngã đánh mất và hiểu biết nông cạn, họ xuất hiện như những kẻ gây hại với hành động hung bạo, làm việc để hủy diệt thế gian.",
+      "after": "Bám lấy quan điểm này, với tự ngã bị đánh mất và hiểu biết nông cạn, họ xuất hiện như những kẻ gây hại với hành động hung bạo, làm việc để hủy diệt thế gian.",
+      "reason": "16.9 speaks of lost selves, not the absence of egoism as in liberation.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.9 Giải thích",
+      "before": "Những người nắm giữ quan điểm vừa nêu được gọi là đánh mất bản ngã và thiếu hụt hiểu biết. Krishna nói họ thực hiện những hành động hung bạo và xuất hiện như kẻ thù của thế gian, làm việc để hủy diệt nó. Câu thơ gắn kết trực tiếp quan điểm asura về sự tồn tại với hành động bạo lực, gây hại và sự hủy diệt thế gian.",
+      "after": "Những người nắm giữ quan điểm vừa nêu được gọi là đánh mất tự ngã và thiếu hụt hiểu biết. Krishna nói họ thực hiện những hành động hung bạo và xuất hiện như kẻ thù của thế gian, làm việc để hủy diệt nó. Câu thơ gắn kết trực tiếp quan điểm asura về sự tồn tại với hành động bạo lực, gây hại và sự hủy diệt thế gian.",
+      "reason": "Retain lost self distinctly from loss of the ego.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.18 Nghĩa",
+      "before": "Dựa vào bản ngã, sức mạnh, sự ngạo mạn, dục vọng và sân hận, những kẻ thù hằn này ghét ta trong chính thân xác của họ và trong thân xác của người khác.",
+      "after": "Dựa vào ngã chấp, sức mạnh, sự ngạo mạn, dục vọng và sân hận, những kẻ thù hằn này ghét ta trong chính thân xác của họ và trong thân xác của người khác.",
+      "reason": "16.18 condemns egoism, not the existence of a self.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.18 Giải thích",
+      "before": "Dựa vào bản ngã, sức mạnh, sự ngạo mạn, dục vọng và sân hận, họ ghét Krishna hiện diện trong chính thân xác của họ và trong thân xác của người khác. Do đó sự thù địch của họ chạm tới Đức Chúa ngự trị bên trong. Krishna xác định lòng căm ghét này, cùng với sự thù hằn và tàn ác, là cơ sở cho sự trừng phạt và những lần tái sinh asura lặp đi lặp lại được tuyên bố trong các câu tiếp theo.",
+      "after": "Dựa vào ngã chấp, sức mạnh, sự ngạo mạn, dục vọng và sân hận, họ ghét Krishna hiện diện trong chính thân xác của họ và trong thân xác của người khác. Do đó sự thù địch của họ chạm tới Đức Chúa ngự trị bên trong. Krishna xác định lòng căm ghét này, cùng với sự thù hằn và tàn ác, là cơ sở cho sự trừng phạt và những lần tái sinh asura lặp đi lặp lại được tuyên bố trong các câu tiếp theo.",
+      "reason": "16.18 condemns egoism, not the existence of a self.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.20 Nghĩa",
+      "before": "Đi vào các kiếp sinh asura, mê muội hết kiếp này đến kiếp khác, họ không đạt tới được ta, con trai của Kunti, rồi đi xuống một cảnh giới còn thấp hơn nữa.",
+      "after": "Đi vào các kiếp sinh asura, mê muội hết kiếp này đến kiếp khác, họ không đạt tới được ta, con trai của Kunti, rồi đi xuống một tình trạng còn thấp hơn nữa.",
+      "reason": "16.20 an even lower condition is not narrowed to a separate cosmological realm.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.20 Giải thích",
+      "before": "Sau khi đi vào các thai tạng asura, họ vẫn mê muội hết kiếp này đến kiếp khác. Họ không đạt tới được Krishna và sa xuống một cảnh giới còn thấp hơn nữa. Câu thơ tiếp nối sự trừng phạt được loan báo ở câu trước: việc tái sinh asura lặp đi lặp lại không chấm dứt sự mê muội của họ mà tiếp theo là sự đọa lạc sâu hơn và việc tiếp tục không đạt tới Đức Chúa.",
+      "after": "Sau khi đi vào các thai tạng asura, họ vẫn mê muội hết kiếp này đến kiếp khác. Họ không đạt tới được Krishna và sa xuống một tình trạng còn thấp hơn nữa. Câu thơ tiếp nối sự trừng phạt được loan báo ở câu trước: việc tái sinh asura lặp đi lặp lại không chấm dứt sự mê muội của họ mà tiếp theo là sự đọa lạc sâu hơn và việc tiếp tục không đạt tới Đức Chúa.",
+      "reason": "16.20 an even lower condition is not narrowed to a separate cosmological realm.",
+      "occurrences": 1
+    },
+    {
+      "section": "Nguồn",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVI.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XVI.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).\n",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, every full Meaning/Explanation16.1–24 in ranges1–12 and13–24, and both Sources. The source remains unchanged; exact paragraph corrections are unapplied and uncounted.",
+    "16.1–6 retain every divine quality and its result of liberation, every asuric quality and its bondage, the definitions of shame/pretence, reassurance of Arjuna’s divine endowment, and the two kinds of CREATED beings related to devas/asuras. Endowment is rendered figuratively as gia tai and also explicitly defined as the collection of qualities; no change is needed.",
+    "16.7–12 preserve neither purity/proper conduct/truth among asuric people, no knowledge of what to undertake/avoid, their no-truth/no-foundation/no-Lord view and MALE–FEMALE SEXUAL union/desire as origin, fierce deeds and WORLD destruction, insatiable desire/pretence/pride/intoxication/false convictions/impure commitments, immeasurable anxiety UNTIL DEATH, pleasure as highest end and unjust acquisition. Lost self in16.9 is distinguished from relinquishing egoism; observance is not limited to rituals.",
+    "16.13–20 preserve first-person boasts of acquisition, actual enemy KILLING and intent to kill others, claimed lordship/enjoyment/power/happiness, wealthy NOBLE birth/no equal, sacrifice/giving/rejoicing, IMPURE HELL, sacrifice IN NAME ALONE without proper observance, hatred of Krishna in OWN and OTHERS’ bodies, and Krishna HIMSELF continually casting cruel/hateful/inauspicious LOWEST humans into ASURIC WOMBS. Repeated births remain deluded and fail to reach him before an EVEN LOWER CONDITION; this is not restricted to a different realm. No claims are softened or excused.",
+    "16.21–24 preserve desire/anger/greed as THREE gates destroying the self, command to abandon all three, self-benefit/highest goal, denial of ALL THREE perfection/happiness/highest goal when scripture is set aside for desire, and scripture as decisive authority for what should/should not be done with actual prescribed ACTION required.",
+    "Both Sources retain pinned Sanskrit/generated IAST/local transcription corrections/no modern upstream imports, Telang1882SBEVIII/XVI public-domain comparison and original English authorship. All3URLs remain exact, INCLUDING the approved English chaper-xvi spelling; citations/IDs/source hashes unchanged."
+  ],
+  "comparedVersePairs": 24,
+  "reviewedAtSourceCommit": "31ea4798ee66fed3db38b9154458acb44035d63c",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

@@ -1,0 +1,246 @@
+{
+  "language": "vi",
+  "chapter": 15,
+  "versePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.9",
+    "15.10",
+    "15.11",
+    "15.12",
+    "15.13",
+    "15.14",
+    "15.15",
+    "15.16",
+    "15.17",
+    "15.18",
+    "15.19",
+    "15.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationSha256BeforeCorrections": "21d2d10f8694482bb3de1b157bfb50877da913811541a8378bdd1066fcc6ec67",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Chương 15: cái cây và đấng tối thượng'\nexcerpt: >-\n  Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới cho từng câu\n  về cái cây của sự tồn tại thế gian, bản thể sống và đấng tối thượng.\nscriptureChapterFor: bhagavad-gita\nchapter: 15\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9\nsourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Chương 15: cái cây và nhân vị tối thượng'\nexcerpt: >-\n  Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh cho từng câu\n  về cái cây của sự tồn tại thế gian, tự ngã sống và nhân vị tối thượng.\nscriptureChapterFor: bhagavad-gita\nchapter: 15\ntags:\n  - Bhagavad Gita\n  - Tiếng Phạn\n  - Triết học\ntextSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9\nsourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026\n---",
+      "reason": "Attribute the excerpt to the original English writing. Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Keep the explicit philosophical Person/Purushottama category throughout the threefold distinction.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna mô tả sự tồn tại thế gian như một cây ashvattha mọc ngược và truyền lệnh chặt bỏ nó bằng vũ khí của sự không chấp trước. Ngài giải thích mối liên hệ của bản thể sống với ngài, sự di chuyển của nó giữa các thân xác, và sự hiện diện của ngài trong mặt trời, trái đất, thức ăn và ký ức. Chương kết thúc bằng việc phân biệt cái hữu hoại, cái bất hoại và Đấng tối thượng.",
+      "after": "Krishna mô tả sự tồn tại thế gian như một cây ashvattha mọc ngược và truyền lệnh chặt bỏ nó bằng vũ khí của sự không chấp trước. Ngài giải thích mối liên hệ của tự ngã sống với ngài, sự di chuyển của nó giữa các thân xác, và sự hiện diện của ngài trong mặt trời, trái đất, thức ăn và ký ức. Chương kết thúc bằng việc phân biệt cái hữu hoại, cái bất hoại và Nhân vị tối thượng.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Keep the explicit supreme Person in the introduction.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–5]",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn. Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó. Những cách giải thích truyền thống được gắn với các nhà chú giải nêu đích danh được phân biệt khi có bất đồng. [1–5]",
+      "reason": "Identify the translated English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.4 Nghĩa",
+      "before": "Khi ấy người ta nên tìm kiếm trạng thái mà những ai đạt tới sẽ không quay trở lại, nương tựa vào đấng nguyên thủy từ ngài mà chuyển động cổ xưa này đã lan tỏa ra.",
+      "after": "Khi ấy người ta nên tìm kiếm trạng thái mà những ai đạt tới sẽ không quay trở lại, nương tựa vào nhân vị nguyên thủy từ ngài mà chuyển động cổ xưa này đã lan tỏa ra.",
+      "reason": "Keep the primal Person as the source of worldly movement.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.4 Giải thích",
+      "before": "Sau khi chặt bỏ cái cây, người tầm đạo phải tìm ra trạng thái mà từ đó không còn quay trở lại. Người tầm đạo nương tựa vào đấng nguyên thủy từ ngài mà dòng chảy cổ xưa của sự tồn tại thế gian đã phát xuất. Như vậy, sự tách rời khỏi cái cây được tiếp nối bằng việc nương tựa vào nguồn gốc của nó. Đạt tới nguồn gốc đó sẽ chấm dứt việc quay trở lại sự tái sinh lặp đi lặp lại.",
+      "after": "Sau khi chặt bỏ cái cây, người tầm đạo phải tìm ra trạng thái mà từ đó không còn quay trở lại. Người tầm đạo nương tựa vào nhân vị nguyên thủy từ ngài mà dòng chảy cổ xưa của sự tồn tại thế gian đã phát xuất. Như vậy, sự tách rời khỏi cái cây được tiếp nối bằng việc nương tựa vào nguồn gốc của nó. Đạt tới nguồn gốc đó sẽ chấm dứt việc quay trở lại sự tái sinh lặp đi lặp lại.",
+      "reason": "Keep the primal Person as the source of worldly movement.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.5 Nghĩa",
+      "before": "Thoát khỏi kiêu mạn và ảo tưởng, đã chiến thắng lỗi lầm của sự chấp trước, kiên định trong bản thể, với các dục vọng quay lưng đi và giải thoát khỏi những cặp đối lập gọi là sướng và khổ, những người không bị mê lầm đạt tới trạng thái bất hoại ấy.",
+      "after": "Thoát khỏi kiêu mạn và ảo tưởng, đã chiến thắng lỗi lầm của sự chấp trước, kiên định trong tự ngã, đã từ bỏ các dục vọng và giải thoát khỏi những cặp đối lập gọi là sướng và khổ, những người không bị mê lầm đạt tới trạng thái bất hoại ấy.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. 15.5 describes those whose desires are turned away, not desires themselves turning their backs.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.5 Giải thích",
+      "before": "Trạng thái bất hoại được đạt tới bởi những người thoát khỏi kiêu mạn và ảo tưởng, chiến thắng sự chấp trước, kiên định trong bản thể và quay lưng lại với các dục vọng. Sự giải thoát khỏi các cặp đối lập của sướng và khổ hoàn thiện phần mô tả này. Đây là những phẩm tính của những người cắt đứt sự bám víu thế gian và đạt tới đích đến được loan báo trong câu trước.",
+      "after": "Trạng thái bất hoại được đạt tới bởi những người thoát khỏi kiêu mạn và ảo tưởng, chiến thắng sự chấp trước, kiên định trong tự ngã và quay lưng lại với các dục vọng. Sự giải thoát khỏi các cặp đối lập của sướng và khổ hoàn thiện phần mô tả này. Đây là những phẩm tính của những người cắt đứt sự bám víu thế gian và đạt tới đích đến được loan báo trong câu trước.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.7 Nghĩa",
+      "before": "Một phần vĩnh cửu của chính ta trở thành bản thể sống trong thế giới chúng sinh và kéo về phía mình các giác quan, với tâm trí là thứ sáu, vốn thuộc về tự nhiên.",
+      "after": "Một phần vĩnh cửu của chính ta trở thành tự ngã sống trong thế giới chúng sinh và kéo về phía mình các giác quan, với tâm trí là thứ sáu, vốn thuộc về tự nhiên.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.7 Giải thích",
+      "before": "Từ *amsha*, “một phần”, gắn kết mật thiết bản thể sống với Krishna đồng thời đặt ra câu hỏi về cách hiểu mối quan hệ đó. Shankara giải thích sự phân chia biểu kiến thông qua các điều kiện giới hạn, bởi lẽ Bản Thể tối cao không có bộ phận; Ramanuja đọc bản thể sống như một thành phần có thật và phụ thuộc của thực tại Đức Chúa. Câu thơ sau đó mô tả sự tham dự mang thân xác thông qua việc thu thập các năng lực giác quan và tâm trí từ tự nhiên. [3]",
+      "after": "Từ *amsha*, “một phần”, gắn kết mật thiết tự ngã sống với Krishna đồng thời đặt ra câu hỏi về cách hiểu mối quan hệ đó. Shankara giải thích sự phân chia biểu kiến thông qua các điều kiện giới hạn, bởi lẽ Tự ngã tối cao không có bộ phận; Ramanuja đọc tự ngã sống như một thành phần có thật và phụ thuộc của thực tại Đức Chúa. Câu thơ sau đó mô tả sự tham dự mang thân xác thông qua việc thu thập các năng lực giác quan và tâm trí từ tự nhiên. [3]",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Render supreme Self distinctly from an impersonal generic essence.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.8 Giải thích",
+      "before": "Bản thể sống mang theo các giác quan và tâm trí khi nó đi vào và rời khỏi một thân xác. Krishna ví điều này với gió mang hương thơm rời khỏi nguồn của chúng. Cùng một bản thể ấy đi qua giữa các thân xác trong khi vẫn giữ lại các năng lực này. Phép so sánh giải thích tính liên tục của chủ thể trải nghiệm mang thân xác qua cái chết và sự tái sinh.",
+      "after": "Bản thể sống mang theo các giác quan và tâm trí khi nó đi vào và rời khỏi một thân xác. Krishna ví điều này với gió mang hương thơm rời khỏi nguồn của chúng. Cùng một tự ngã ấy đi qua giữa các thân xác trong khi vẫn giữ lại các năng lực này. Phép so sánh giải thích tính liên tục của chủ thể trải nghiệm mang thân xác qua cái chết và sự tái sinh.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.9 Nghĩa",
+      "before": "An trú nơi thính giác, thị giác, xúc giác, vị giác và khứu giác, và cả trong tâm trí, bản thể sống này trải nghiệm các đối tượng giác quan.",
+      "after": "An trú nơi thính giác, thị giác, xúc giác, vị giác và khứu giác, và cả trong tâm trí, tự ngã sống này trải nghiệm các đối tượng giác quan.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.9 Giải thích",
+      "before": "Bản thể sống trải nghiệm các đối tượng thông qua thính giác, thị giác, xúc giác, vị giác và khứu giác, với tâm trí cũng đóng vai trò là công cụ của nó. Đây là những năng lực mà nó rút ra từ tự nhiên và mang theo giữa các thân xác. Chức năng của chúng giải thích cho sự hưởng thụ và nhận thức mang thân xác, trong khi bản thể là chủ thể trải nghiệm sử dụng chúng.",
+      "after": "Bản thể sống trải nghiệm các đối tượng thông qua thính giác, thị giác, xúc giác, vị giác và khứu giác, với tâm trí cũng đóng vai trò là công cụ của nó. Đây là những năng lực mà nó rút ra từ tự nhiên và mang theo giữa các thân xác. Chức năng của chúng giải thích cho sự hưởng thụ và nhận thức mang thân xác, trong khi tự ngã là chủ thể trải nghiệm sử dụng chúng.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.10 Giải thích",
+      "before": "Những kẻ mê lầm không thể nhận thấy bản thể khi nó rời khỏi một thân xác, ở lại trong đó hay trải nghiệm các đối tượng thông qua các phẩm chất. Những người sở hữu con mắt tri thức nhận thấy nó trong các trạng thái này. Sự phân biệt này liên quan đến tri thức về bản thể sống và các hoạt động của nó, bao gồm sự ra đi của nó lúc lâm chung và mối liên hệ của nó với trải nghiệm mang thân xác.",
+      "after": "Những kẻ mê lầm không thể nhận thấy tự ngã khi nó rời khỏi một thân xác, ở lại trong đó hay trải nghiệm các đối tượng thông qua các phẩm chất. Những người sở hữu con mắt tri thức nhận thấy nó trong các trạng thái này. Sự phân biệt này liên quan đến tri thức về tự ngã sống và các hoạt động của nó, bao gồm sự ra đi của nó lúc lâm chung và mối liên hệ của nó với trải nghiệm mang thân xác.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.11 Nghĩa",
+      "before": "Các hành giả yoga nỗ lực nhận thấy nó an lập ngay trong chính mình. Những người có bản thể chưa được chuẩn bị và thiếu thốn sự hiểu biết thì không nhận thấy nó, ngay cả khi họ nỗ lực.",
+      "after": "Các hành giả yoga đang nỗ lực thì nhận thấy nó an lập ngay trong chính mình. Những người có tự ngã chưa được chuẩn bị và thiếu thốn sự hiểu biết thì không nhận thấy nó, ngay cả khi họ nỗ lực.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Striving yogis DO perceive it; distinguish this from merely trying to perceive it.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.11 Giải thích",
+      "before": "Các hành giả yoga nỗ lực nhìn thấy bản thể an lập ngay trong chính mình. Những người có bản thể chưa được chuẩn bị và sự hiểu biết khiếm khuyết thì không nhìn thấy nó, ngay cả khi họ nỗ lực. Do đó, nỗ lực phải đi kèm với sự chuẩn bị và khả năng phân biệt cần thiết cho sự tự tri. Krishna phân biệt nhận thức đã chứng ngộ của hành giả yoga với nỗ lực bất thành khi thiếu sự chuẩn bị đó.",
+      "after": "Các hành giả yoga đang nỗ lực thì nhìn thấy tự ngã an lập ngay trong chính mình. Những người có tự ngã chưa được chuẩn bị và sự hiểu biết khiếm khuyết thì không nhìn thấy nó, ngay cả khi họ nỗ lực. Do đó, nỗ lực phải đi kèm với sự chuẩn bị và khả năng phân biệt cần thiết cho sự tự tri. Krishna phân biệt nhận thức đã chứng ngộ của hành giả yoga với nỗ lực bất thành khi thiếu sự chuẩn bị đó.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. The prepared striving yogis perceive the self; the following contrast concerns unsuccessful effort without preparation.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.12 Giải thích",
+      "before": "Ánh sáng trong mặt trời, mặt trăng và lửa là ánh sáng rực rỡ của Krishna. Lời khẳng định này quy sự chiếu sáng của thế gian cho ngài. Nó tiếp nối phần trình bày về bản thể sống và mở đầu một chuỗi câu xác định Krishna với các năng lực duy trì sự tồn tại mang thân xác: ánh sáng, sự nâng đỡ của trái đất, sự nuôi dưỡng cây cối và sự tiêu hóa thức ăn.",
+      "after": "Ánh sáng trong mặt trời, mặt trăng và lửa là ánh sáng rực rỡ của Krishna. Lời khẳng định này quy sự chiếu sáng của thế gian cho ngài. Nó tiếp nối phần trình bày về tự ngã sống và mở đầu một chuỗi câu xác định Krishna với các năng lực duy trì sự tồn tại mang thân xác: ánh sáng, sự nâng đỡ của trái đất, sự nuôi dưỡng cây cối và sự tiêu hóa thức ăn.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.16 Nghĩa",
+      "before": "Trong thế gian có hai đấng này, cái hữu hoại và cái bất hoại. Mọi chúng sinh là cái hữu hoại; đấng đứng vững bất biến được gọi là cái bất hoại.",
+      "after": "Trong thế gian có hai nhân vị này, cái hữu hoại và cái bất hoại. Mọi chúng sinh là cái hữu hoại; nhân vị đứng vững bất biến được gọi là cái bất hoại.",
+      "reason": "The two persons are philosophical categories that include all beings, not two deities. Retain the imperishable person category in15.16.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.16 Giải thích",
+      "before": "Sự phân biệt này gom sự tồn tại biến đổi và một nguyên lý trường tồn vào hai thuật ngữ, *kshara* và *akshara*. Việc xác định chính xác chúng là vấn đề gây tranh luận. Shankara đọc thuật ngữ thứ hai ở đây thông qua năng lực nhân quả chưa biểu lộ, trong khi Ramanuja hiểu sự tương phản này thông qua các bản thể bị trói buộc và đã giải thoát; các nhà chú giải khác nhấn mạnh các thân xác biến đổi và chủ thể trải nghiệm trường tồn. Câu tiếp theo giới thiệu đấng tối thượng, vì vậy cặp đôi này đóng vai trò là cơ sở cho một sự phân biệt sâu hơn. [4]",
+      "after": "Sự phân biệt này gom sự tồn tại biến đổi và một nguyên lý trường tồn vào hai thuật ngữ, *kshara* và *akshara*. Việc xác định chính xác chúng là vấn đề gây tranh luận. Shankara đọc thuật ngữ thứ hai ở đây thông qua năng lực nhân quả chưa biểu lộ, trong khi Ramanuja hiểu sự tương phản này thông qua các tự ngã bị trói buộc và đã giải thoát; các nhà chú giải khác nhấn mạnh các thân xác biến đổi và chủ thể trải nghiệm trường tồn. Câu tiếp theo giới thiệu nhân vị tối thượng, vì vậy cặp đôi này đóng vai trò là cơ sở cho một sự phân biệt sâu hơn. [4]",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Keep the explicit philosophical Person/Purushottama category throughout the threefold distinction.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.17 Nghĩa",
+      "before": "Nhưng đấng cao cả nhất là một đấng khác, được gọi là Bản Thể tối cao: Đức Chúa bất hoại, đấng đi vào ba thế giới và nâng đỡ chúng.",
+      "after": "Nhưng nhân vị cao nhất là một nhân vị khác, được gọi là Tự ngã tối cao: Đức Chúa bất hoại, đấng đi vào ba thế giới và nâng đỡ chúng.",
+      "reason": "Render supreme Self distinctly from an impersonal generic essence. Keep highest Person explicit rather than only a general honorific. The highest Person is another Person, distinct from both earlier categories.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.17 Giải thích",
+      "before": "Đấng cao cả nhất tách biệt khỏi cả cái hữu hoại lẫn cái bất hoại. Krishna gọi ngài là Bản Thể tối cao và Đức Chúa bất hoại, đấng đi vào và nâng đỡ ba thế giới. Do đó, đấng cao cả nhất là chỗ dựa của thế gian và vượt lên trên hai phạm trù được phân biệt trong câu trước.",
+      "after": "Nhân vị cao nhất tách biệt khỏi cả cái hữu hoại lẫn cái bất hoại. Krishna gọi ngài là Tự ngã tối cao và Đức Chúa bất hoại, đấng đi vào và nâng đỡ ba thế giới. Do đó, nhân vị cao nhất là chỗ dựa của thế gian và vượt lên trên hai phạm trù được phân biệt trong câu trước.",
+      "reason": "Render supreme Self distinctly from an impersonal generic essence. Keep highest Person explicit rather than only a general honorific. Keep highest Person explicit in15.17 Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.18 Nghĩa",
+      "before": "Bởi vì ta siêu vượt cái hữu hoại và còn cao hơn cả cái bất hoại, nên ta được tôn vinh trong thế gian và trong kinh Veda là đấng tối thượng.",
+      "after": "Bởi vì ta siêu vượt cái hữu hoại và còn cao hơn cả cái bất hoại, nên ta được tôn vinh trong thế gian và trong kinh Veda là nhân vị tối thượng.",
+      "reason": "Keep the explicit philosophical Person/Purushottama category throughout the threefold distinction.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.18 Giải thích",
+      "before": "Krishna tự xác định mình là đấng tối thượng, *Purushottama*, bởi vì ngài siêu vượt cái hữu hoại và còn cao hơn cả cái bất hoại. Ngài tuyên bố danh hiệu này được công nhận trong thế gian và trong kinh Veda. Câu thơ hoàn tất sự phân biệt giữa cái hữu hoại, cái bất hoại và đấng tối thượng bằng cách gọi tên Krishna là đấng cao cả nhất trong cả ba.",
+      "after": "Krishna tự xác định mình là nhân vị tối thượng, *Purushottama*, bởi vì ngài siêu vượt cái hữu hoại và còn cao hơn cả cái bất hoại. Ngài tuyên bố danh hiệu này được công nhận trong thế gian và trong kinh Veda. Câu thơ hoàn tất sự phân biệt giữa cái hữu hoại, cái bất hoại và nhân vị tối thượng bằng cách gọi tên Krishna là nhân vị cao nhất trong cả ba.",
+      "reason": "Keep the explicit philosophical Person/Purushottama category throughout the threefold distinction. Keep highest Person explicit rather than only a general honorific.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.19 Nghĩa",
+      "before": "Ai biết ta theo cách này, thoát khỏi ảo tưởng, là đấng tối thượng, thì người ấy biết tất cả và thờ phụng ta bằng toàn thể bản thể của mình, hỡi Bharata.",
+      "after": "Ai biết ta theo cách này, thoát khỏi ảo tưởng, là nhân vị tối thượng, thì người ấy biết tất cả và thờ phụng ta bằng toàn bộ con người mình, hỡi Bharata.",
+      "reason": "Whole of their being denotes complete personal devotion, not only the philosophical self. Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Keep the explicit philosophical Person/Purushottama category throughout the threefold distinction.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.19 Giải thích",
+      "before": "Người không bị mê lầm biết Krishna là đấng tối thượng được nói là biết tất cả và thờ phụng ngài bằng toàn thể bản thể của mình. Tri thức về sự tối thượng của Krishna dẫn trực tiếp đến lòng sùng kính trọn vẹn. Đây là kết quả của việc thấu hiểu mối liên hệ của ngài với thế giới hữu hoại, nguyên lý bất hoại và bản thể sống.",
+      "after": "Người không bị mê lầm biết Krishna là nhân vị tối thượng được nói là biết tất cả và thờ phụng ngài bằng toàn bộ con người mình. Tri thức về sự tối thượng của Krishna dẫn trực tiếp đến lòng sùng kính trọn vẹn. Đây là kết quả của việc thấu hiểu mối liên hệ của ngài với thế giới hữu hoại, nguyên lý bất hoại và tự ngã sống.",
+      "reason": "Whole of their being denotes complete personal devotion, not only the philosophical self. Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Keep the explicit philosophical Person/Purushottama category throughout the threefold distinction.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.20 Giải thích",
+      "before": "Krishna gọi đây là giáo lý bí mật nhất. Hiểu được nó khiến một người trở nên sáng suốt và hoàn tất những gì cần phải hoàn thành. Giáo lý này bao gồm cái cây của sự tồn tại thế gian, sự giải thoát qua lòng không chấp trước, mối liên hệ của bản thể sống với Krishna và sự tối thượng của ngài vượt trên cái hữu hoại và cái bất hoại. Tri thức về đấng tối thượng hoàn thiện lời chỉ dạy của chương này.",
+      "after": "Krishna gọi đây là giáo lý bí mật nhất. Hiểu được nó khiến một người trở nên sáng suốt và hoàn tất những gì cần phải hoàn thành. Giáo lý này bao gồm cái cây của sự tồn tại thế gian, sự giải thoát qua lòng không chấp trước, mối liên hệ của tự ngã sống với Krishna và sự tối thượng của ngài vượt trên cái hữu hoại và cái bất hoại. Tri thức về nhân vị tối thượng hoàn thiện lời chỉ dạy của chương này.",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast. Keep the explicit philosophical Person/Purushottama category throughout the threefold distinction.",
+      "occurrences": 1
+    },
+    {
+      "section": "Nguồn",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, tập VIII (1882), Chương XV.** Bản dịch thuộc phạm vi công cộng để đối chiếu trình tự và thuật ngữ của chương. Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của phần biên soạn mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn đang hiển thị, không phải bản tái tạo lời dịch của Telang. [Chương XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Nguồn",
+      "before": "3. **Shankara và Ramanuja về 15.7.** Các bản chú giải tiếng Phạn gốc của họ giải thích từ *amsha* và mối liên hệ giữa bản thể sống với đấng thiêng liêng theo những cách khác nhau. [Văn bản tiếng Phạn và các chú giải về 15.7](https://www.bhagavadgita.eu/en/?p=5062).",
+      "after": "3. **Shankara và Ramanuja về 15.7.** Các bản chú giải tiếng Phạn gốc của họ giải thích từ *amsha* và mối liên hệ giữa tự ngã sống với đấng thiêng liêng theo những cách khác nhau. [Văn bản tiếng Phạn và các chú giải về 15.7](https://www.bhagavadgita.eu/en/?p=5062).",
+      "reason": "Distinguish the living/enduring self from generic essence; retain the bound/liberated selves contrast.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared metadata, complete introduction, all20 full Meaning/Explanation pairs1–10 and11–20, with15.15–18 read again in full after an aggregate-output truncation, and all5 Sources. No semantic coverage is inferred from a compiler or hash check. Corrections remain unapplied and uncounted.",
+    "15.1–6 preserve the enduring inverted ashvattha, roots above/branches below/Vedic-hymn leaves, qualities nourishing branches/sense-object shoots/action-binding secondary roots, ungrasped form/end/beginning/foundation, strong nonattachment weapon, refuge in primal Person/no return, all qualifications and the abode lit by neither sun/moon/fire.15.5 clarifies turned-away desires without changing freedom from pride/delusion/attachment/pleasure-pain.",
+    "15.7–11 preserve eternal portion and mind as SIXTH, Shankara apparent division through limits because supreme Self is PARTLESS versus Ramanuja REAL dependent constituent, sensory capacities gathered from nature and carried through death/rebirth, wind/scents source comparison, all five senses plus mind, ignorance versus eye of knowledge and prepared striving yogis who actually perceive versus unsuccessful unprepared strivers.",
+    "15.12–15 retain the whole-world radiance in sun/moon/fire, earth-entering support, Soma as MOON/plants’ sap, digestive fire with prana/apana and ALLfour food modes chewing/drinking/licking/sucking, presence in EVERY heart, memory/knowledge AND their loss, Krishna ALONE to be known in ALL Vedas, maker of Vedanta/knower of Vedas.",
+    "15.16–20 preserve BOTH perishable/imperishable persons, all beings perishable and unchanged one imperishable; Shankara’s unmanifest causal power versus Ramanuja bound/liberated selves versus changing-bodies/enduring-experiencer readings remain distinct. Highest Person is ANOTHER, supreme Self/imperishable Lord entering and sustaining THREE worlds, above BOTH earlier categories. World AND Veda recognition, Purushottama, undeluded knowledge of the whole/whole-being devotion, most-secret teaching and accomplished purpose remain. Explicit Person terminology avoids treating these philosophical categories as merely honorific deities.",
+    "All5 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST/local corrections/no modern upstream imports, Telang1882VIII/XV public-domain comparison and English original authorship, amsha disagreement,15.16 disputed identities, Soma/four-food traditional discussion. All6URLs, citations, identifiers and source hashes remain unchanged."
+  ],
+  "comparedVersePairs": 20,
+  "reviewedAtSourceCommit": "31ea4798ee66fed3db38b9154458acb44035d63c",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

@@ -10,7 +10,7 @@
   "completeProseCompared": true,
   "comparedVersePairs": 20,
   "correctionsApplied": true,
-  "countedAsReviewed": false,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -98,8 +98,10 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
-  "verificationPassed": false,
+  "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
+  "verificationPassed": true,
   "translationSha256AfterCorrections": "1d63924431fc9686f3c7a1e042c153473ad16478bbf166ada0486518f9de22b5",
-  "correctionsAppliedAtCommitBaseline": "242684ad90c89af2a971ebf84477e7d8a822a3fc"
+  "correctionsAppliedAtCommitBaseline": "242684ad90c89af2a971ebf84477e7d8a822a3fc",
+  "verifiedSourceCommit": "4ea1af06dbd69821f803903f5b8256fa03b3a491",
+  "commentarySourceCommit": "4ea1af06dbd69821f803903f5b8256fa03b3a491"
 }

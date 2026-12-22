@@ -58,8 +58,8 @@
   "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
   "translationSha256BeforeCorrections": "efd6b3444ecfd168a9b2dc8cfe998c9f0b557e8c2c8182b7031e138af084c7da",
   "correctionsApplied": true,
-  "countedAsReviewed": false,
-  "verificationPassed": false,
+  "countedAsReviewed": true,
+  "verificationPassed": true,
   "corrections": [
     {
       "section": "excerpt",
@@ -90,7 +90,7 @@
     "Arjuna’s claims about women’s corruption, varna intermixture, ancestor offerings, family/social duties and hell1.40–44 are preserved literally and attributed to Arjuna. Aniyatam remains an indefinite duration rather than eternal.",
     "Three original source URLs, pinned revision, Unlicense,1882/VIII/I references and exclusion of upstream modern translations all retained. Three precise provenance clarifications are authored but unapplied. No other semantic departures found."
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
   "comparedVersePairs": 47,
   "reviewedAtSourceCommit": "4ea1af06dbd69821f803903f5b8256fa03b3a491",
   "reviewedParts": [
@@ -102,5 +102,7 @@
     "complete Sources"
   ],
   "translationSha256AfterCorrections": "c4cd678e058c1a8579f861cf9159695d548bcb814740c76babcc3954db4bd589",
-  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a"
+  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a",
+  "verifiedSourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32",
+  "commentarySourceCommit": "27bf372805d5a5c77a10e6d629cba327962c9a32"
 }

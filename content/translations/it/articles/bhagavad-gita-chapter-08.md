@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 8: il ricordo e l’imperituro'
 excerpt: >-
-  Significati originali e spiegazioni per tutti i 28 versi sul sé, la morte, i
-  cicli cosmici e la destinazione suprema.
+  Traduzione italiana dei significati e delle spiegazioni originali inglesi per tutti i 28
+  versi sul sé, la morte, i cicli cosmici e la destinazione suprema.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
 tags:
@@ -15,7 +15,7 @@ sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 
 Arjuna chiede di Brahman, del sé, dell’azione e del divino, e di come Krishna sia conosciuto al momento della morte. Krishna insegna il ricordo di lui nell’istante finale, descrive gli stati raggiunti dopo la morte ed espone il ciclo cosmico dei giorni e delle notti di Brahma. Il capitolo distingue il ritorno alla rinascita dal conseguimento della meta imperitura.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati sono distinte quando divergono. [1–3]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati sono distinte quando divergono. [1–3]
 
 ## 8.1
 
@@ -41,7 +41,7 @@ La seconda domanda riporta i termini alla pratica incarnata. Arjuna vuole sapere
 
 ### Significato
 
-Krishna disse: Brahman è il supremo imperituro. La propria natura essenziale è chiamata *adhyātma*. L’atto emesso che porta all’esistenza le condizioni degli esseri viventi è chiamato *karma*.
+Krishna disse: Brahman è il supremo imperituro. La propria natura essenziale è chiamata *adhyātma*. L’atto di emissione che porta all’esistenza le condizioni degli esseri viventi è chiamato *karma*.
 
 ### Spiegazione
 
@@ -51,7 +51,7 @@ Tre definizioni sono fornite in una sequenza compatta. Brahman designa la realt�
 
 ### Significato
 
-Il dominio degli esseri è l’esistenza peritura; il dominio divino è la Persona. Io stesso sono il signore del sacrificio qui nel corpo, il migliore degli esseri incarnati.
+Il dominio degli esseri è l’esistenza peritura; il dominio divino è la Persona. Io stesso sono il signore del sacrificio qui nel corpo, o migliore degli esseri incarnati.
 
 ### Spiegazione
 
@@ -85,7 +85,7 @@ Perciò ricordami in ogni momento e combatti. Con la mente e l’intelletto offe
 
 ### Spiegazione
 
-Krishna comanda ad Arjuna sia di ricordarlo continuamente sia di combattere. La mente e l’intelletto devono essere offerti a Krishna mentre si intraprende la battaglia. Il risultato promette di raggiungerlo con certezza. L’istruzione applica direttamente l’insegnamento sul ricordo alla morte alla situazione presente di Arjuna: egli deve combattere con le proprie facoltà interiori dedicate a Krishna.
+Krishna comanda ad Arjuna sia di ricordarlo continuamente sia di combattere. La mente e l’intelletto devono essere offerti a Krishna mentre si intraprende la battaglia. Il risultato promesso è raggiungerlo con certezza. L’istruzione applica direttamente l’insegnamento sul ricordo alla morte alla situazione presente di Arjuna: egli deve combattere con le proprie facoltà interiori dedicate a Krishna.
 
 ## 8.8
 
@@ -111,7 +111,7 @@ La Persona suprema è l’antico veggente e reggitore, più sottile della cosa p
 
 ### Significato
 
-Alla dipartita, con mente incrollabile, unito alla devozione e alla potenza dello yoga, ponendo rettamente il soffio vitale tra le sopracciglia, quella persona raggiunge la Persona divina suprema.
+Alla dipartita, con mente incrollabile, unita alla devozione e alla potenza dello yoga, ponendo rettamente il soffio vitale tra le sopracciglia, quella persona raggiunge la Persona divina suprema.
 
 ### Spiegazione
 
@@ -121,11 +121,11 @@ Alla morte il praticante mantiene salda la mente, serba la devozione e usa la po
 
 ### Significato
 
-Spiegherò brevemente quella meta imperitura che i conoscitori dei Veda proclamano, nella quale entrano gli asceti zelanti liberi dall’attaccamento, e desiderando la quale gli uomini praticano il *brahmacarya*.
+Spiegherò brevemente quella meta imperitura che i conoscitori dei Veda proclamano, nella quale entrano gli asceti zelanti liberi dall’attaccamento, e desiderando la quale le persone praticano il *brahmacarya*.
 
 ### Spiegazione
 
-Krishna annuncia la meta imperitura proclamata dai conoscitori dei Veda e raggiunta dagli asceti zelanti liberi dall’attaccamento. È anche la meta per la quale si pratica il *brahmacarya*, il celibato e la vita sacra disciplinata. La destinazione comune unisce queste descrizioni di sapere e pratica. I versi seguenti specificano il controllo dei sensi, la concentrazione, la direzione del soffio vitale e la pronuncia di Om.
+Krishna annuncia la meta imperitura proclamata dai conoscitori dei Veda e raggiunta dagli asceti zelanti liberi dall’attaccamento. È anche la meta per la quale si pratica il *brahmacarya*, la continenza sessuale e la vita sacra disciplinata. La destinazione comune unisce queste descrizioni di sapere e pratica. I versi seguenti specificano il controllo dei sensi, la concentrazione, la direzione del soffio vitale e la pronuncia di Om.
 
 ## 8.12
 
@@ -301,6 +301,6 @@ Il capitolo si chiude ponendo la propria meta oltre le ricompense particolari di
 
 1. **Bhagavad Gita, capitolo 8, fonte sanscrita.** Il devanagari visualizzato e lo IAST da esso generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Traduzioni e commenti moderni a monte non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo VIII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati sono di stesura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo VIII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
 
 3. **Commenti sanscriti originali su 8.17.** Shridhara spiega esplicitamente qui il termine *yuga* come un ciclo completo di quattro ere (*caturyuga*). [Verso 8.17 e commenti](https://www.bhagavadgita.eu/en/?p=3806).

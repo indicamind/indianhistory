@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 9: l’insegnamento al cuore della devozione'
 excerpt: >-
-  Significati e spiegazioni originali per tutti i 34 versi sulla presenza divina,
-  l’offerta, il rifugio e la portata della devozione.
+  Traduzione italiana dei significati e delle spiegazioni originali inglesi per tutti i 34
+  versi sulla presenza divina, l’offerta, il rifugio e la portata della devozione.
 scriptureChapterFor: bhagavad-gita
 chapter: 9
 tags:
@@ -15,7 +15,7 @@ sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 
 Krishna chiama questo insegnamento conoscenza regale e segreto regale. Descrive il proprio rapporto con il mondo, la creazione, il sacrificio e gli dèi, e distingue le destinazioni raggiunte attraverso diverse forme di culto. Promette che quanti prendono rifugio in lui lo raggiungeranno e ordina ad Arjuna di rivolgere a lui la mente, la devozione, l’adorazione e la riverenza.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
 
 ## 9.1
 
@@ -25,7 +25,7 @@ Krishna disse: A te, che sei libero dal risentimento, spiegherò questa conoscen
 
 ### Spiegazione
 
-Krishna si rivolge ad Arjuna come *anasūyu*, colui che è privo di biasimo nato dal risentimento. A lui insegnerà la conoscenza segretissima insieme alla sua comprensione realizzata. Conoscerla porta liberazione da *aśubha*, il male o ciò che è nocivo. La promessa enuncia il risultato dell’insegnamento prima che Krishna ne descriva la supremazia, la purezza e il carattere imperituro nel verso successivo.
+Krishna si rivolge ad Arjuna come *anasūyu*, colui che non cerca difetti per risentimento. A lui insegnerà la conoscenza segretissima insieme alla sua comprensione realizzata. Conoscerla porta liberazione da *aśubha*, il male o ciò che è nocivo. La promessa enuncia il risultato dell’insegnamento prima che Krishna ne descriva la supremazia, la purezza e il carattere imperituro nel verso successivo.
 
 ## 9.2
 
@@ -101,11 +101,11 @@ Krishna prende il comando della propria *prakṛti* ed emette ripetutamente l’
 
 ### Significato
 
-Queste azioni non mi legano, Dhananjaya. Rimango come non coinvolto, distaccato da tali azioni.
+Queste azioni non mi legano, Dhananjaya. Rimango come se non fossi coinvolto, distaccato da tali azioni.
 
 ### Spiegazione
 
-La creazione del mondo è chiamata azione, eppure Krishna dice che essa non produce alcun legame vincolante per lui. L’espressione «come non coinvolto» è importante: il verso ha appena affermato il suo essere fonte attiva e ora descrive la sua libertà al suo interno. Questo esempio divino sviluppa la dottrina della Gita sull’agire senza servitù. Attività estesa e libertà interiore possono essere considerate insieme quando si esamina il rapporto dell’attaccamento.
+La creazione del mondo è chiamata azione, eppure Krishna dice che essa non produce alcun attaccamento vincolante per lui. L’espressione «come se» è importante: il verso ha appena affermato il suo essere fonte attiva e ora descrive la sua libertà al suo interno. Questo esempio divino sviluppa la dottrina della Gita sull’agire senza servitù. Attività estesa e libertà interiore possono essere considerate insieme quando si esamina il rapporto dell’attaccamento.
 
 ## 9.10
 
@@ -121,11 +121,11 @@ Il resoconto assegna a *prakṛti* un ruolo produttivo mentre colloca il suo ope
 
 ### Significato
 
-Gli illusi mi disprezzano quando assumo un corpo umano, incapaci di riconoscere la mia natura superiore quale grande Signore degli esseri.
+Gli illusi non mi tengono in considerazione quando assumo un corpo umano, incapaci di riconoscere la mia natura superiore quale grande Signore degli esseri.
 
 ### Spiegazione
 
-Krishna dice che gli illusi lo disprezzano perché ha assunto un corpo umano. Non giungono a conoscere la sua natura superiore quale grande Signore degli esseri. L’apparenza umana e la signoria divina appartengono al medesimo parlante. Il loro errore è vedere la prima senza riconoscere la seconda, come Krishna aveva già affermato in 7.24–25.
+Krishna dice che gli illusi non lo tengono in considerazione perché ha assunto un corpo umano. Non giungono a conoscere la sua natura superiore quale grande Signore degli esseri. L’apparenza umana e la signoria divina appartengono al medesimo parlante. Il loro errore è vedere la prima senza riconoscere la seconda, come Krishna aveva già affermato in 7.24–25.
 
 ## 9.12
 
@@ -135,7 +135,7 @@ Le loro speranze, azioni e conoscenza sono vane; privi di chiara comprensione, h
 
 ### Spiegazione
 
-Le speranze, le azioni e la conoscenza di quanti disprezzano Krishna sono tutte chiamate *mogha*, vane. La loro comprensione è perduta ed essi hanno adottato la natura ingannevole dei rakshasa e degli asura. Queste sono le conseguenze che Krishna assegna al loro mancato riconoscimento di lui. Il verso successivo li contrappone alle grandi anime che prendono rifugio nella natura divina e lo adorano.
+Le speranze, le azioni e la conoscenza di quanti non tengono in considerazione Krishna sono tutte chiamate *mogha*, vane. La loro comprensione è perduta ed essi hanno adottato la natura ingannevole dei rakshasa e degli asura. Queste sono le conseguenze che Krishna assegna al loro mancato riconoscimento di lui. Il verso successivo li contrappone alle grandi anime che prendono rifugio nella natura divina e lo adorano.
 
 ## 9.13
 
@@ -161,7 +161,7 @@ Diverse attività danno forma concreta alla devozione appena descritta. Lode, sf
 
 ### Significato
 
-Altri mi adorano attraverso il sacrificio della conoscenza, avvicinandomi come uno, come distinto e in molti modi come colui i cui volti sono ovunque.
+Altri mi adorano attraverso il sacrificio della conoscenza, avvicinandosi a me come uno, come distinto e in molti modi come colui i cui volti sono ovunque.
 
 ### Spiegazione
 
@@ -231,11 +231,11 @@ Il godimento celeste dura finché il merito che lo sostiene non si esaurisce. Gl
 
 ### Significato
 
-Quanti contemplano me solo e mi adorano, sempre saldi nella loro dedizione: io porto la loro acquisizione e preservazione.
+Quanti contemplano me solo e mi adorano, sempre saldi nella loro dedizione: io mi faccio carico della loro acquisizione e preservazione.
 
 ### Spiegazione
 
-*Yoga-kṣema* significa acquisizione e preservazione: ottenere ciò che manca e custodire ciò che è stato ottenuto. Krishna dice che egli stesso porta questa cura per quanti contemplano e adorano continuamente lui solo. La promessa è rivolta a quanti gli sono esclusivamente devoti. Segue il resoconto delle ricompense celesti che si esauriscono e impongono il ritorno all’esistenza mortale.
+*Yoga-kṣema* significa acquisizione e preservazione: ottenere ciò che manca e custodire ciò che è stato ottenuto. Krishna dice che egli stesso si fa carico di questa cura per quanti contemplano e adorano continuamente lui solo. La promessa è rivolta a quanti gli sono esclusivamente devoti. Segue il resoconto delle ricompense celesti che si esauriscono e impongono il ritorno all’esistenza mortale.
 
 ## 9.23
 
@@ -275,7 +275,7 @@ Chiunque mi offra una foglia, un fiore, un frutto o dell’acqua con devozione: 
 
 ### Spiegazione
 
-Krishna accetta una foglia, un fiore, un frutto o dell’acqua quando sono offerti con devozione da una persona disciplinata e sincera. *Bhakti* ricorre nella descrizione sia dell’atto sia di chi lo compie. *Aśnāmi* significa letteralmente «mangio» o «partecipo», descrivendo la sua accoglienza dell’offerta. I materiali nominati sono semplici, mentre la devozione e la condizione di chi dona ne qualificano la presentazione.
+Krishna accetta una foglia, un fiore, un frutto o dell’acqua quando sono offerti con devozione da una persona disciplinata e sincera. *Bhakti* ricorre nella descrizione sia dell’atto sia di chi lo compie. *Aśnāmi* significa letteralmente «mangio» o «consumo», descrivendo la sua accoglienza dell’offerta. I materiali nominati sono semplici, mentre la devozione e la condizione di chi dona ne qualificano la presentazione.
 
 ## 9.27
 
@@ -361,6 +361,6 @@ Krishna ordina ad Arjuna di rivolgere la mente a lui, diventare suo devoto, sacr
 
 1. **La Bhagavad Gita, capitolo 9, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni moderne e i commenti originari non vengono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo IX.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo IX.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara e Shridhara, commenti sanscriti a Bhagavad Gita 9.32.** Le loro spiegazioni di *pāpa-yoni* e dei gruppi sociali nominati sono confrontate nella nota a quel verso. I commenti sanscriti classici sono consultati direttamente; la spiegazione in italiano qui presentata è di nuova stesura. [Commenti originali](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara e Shridhara, commenti sanscriti a Bhagavad Gita 9.32.** Le loro spiegazioni di *pāpa-yoni* e dei gruppi sociali nominati sono confrontate nella nota a quel verso. I commenti sanscriti classici sono consultati direttamente; la spiegazione italiana qui presentata traduce il testo inglese di nuova stesura. [Commenti originali](https://www.bhagavadgita.eu/en/?p=4005).

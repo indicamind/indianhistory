@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, capitolo 12: devozione, pratica e qualità del devoto'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di tutti i
+  Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di tutti i
   20 versi sulla devozione, sulle diverse capacità di pratica e sulla condotta
   di una vita devota.
 scriptureChapterFor: bhagavad-gita
@@ -16,7 +16,7 @@ sourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1
 
 Arjuna chiede se i più compiuti nello yoga siano i devoti di Krishna oppure coloro che adorano l’imperituro non manifestato. Krishna esprime il proprio giudizio, descrive la difficoltà della via del non manifestato e presenta pratiche successive di concentrazione, pratica ripetuta, azione dedicata e rinuncia ai frutti. Elenca poi le qualità dei devoti che gli sono cari.
 
-Ogni **Significato** rende il sanscrito in italiano a partire dal testo inglese. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
+Ogni **Significato** rende il sanscrito in italiano a partire dal testo inglese. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
 
 ## 12.1
 
@@ -220,8 +220,8 @@ Krishna dice sommamente cari coloro che seguono questo dharma, descritto come si
 
 ## Fonti
 
-1. **La Bhagavad Gita, capitolo 12, testo sanscrito.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni moderne e i commenti a monte non vengono importati. [Fonte sanscrita nella revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **La Bhagavad Gita, capitolo 12, testo sanscrito.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita nella revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 
 3. **Shankara e Ramanuja, commenti sanscriti originali sul capitolo 12.** Le loro contrapposte identificazioni del non manifestato in 12.1–4 informano la nota interpretativa in 12.3; i confronti pratici del capitolo sono letti nella loro sequenza immediata. Le traduzioni moderne del sito di ricerca non vengono riprodotte. [Commenti originali e testo del capitolo](https://www.bhagavadgita.eu/en/?cat=13); [Commenti sanscriti su 12.12](https://www.bhagavadgita.eu/en/?p=4718).

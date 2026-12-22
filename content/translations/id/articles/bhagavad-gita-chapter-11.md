@@ -382,11 +382,11 @@ Arjuna berkata bahwa sukacita dan bakti dunia merupakan tanggapan yang patut ata
 
 ### Makna
 
-Mengapa mereka tidak bersujud kepada-Mu, wahai diri agung, yang bahkan lebih besar daripada Brahma dan pencipta pertama? Tuhan para dewa yang tak terbatas, tempat tinggal alam semesta, Engkaulah yang tak binasa, ada dan tiada, serta apa yang melampaui keduanya.
+Mengapa mereka tidak bersujud kepada-Mu, wahai diri agung, yang bahkan lebih besar daripada Brahma dan merupakan pencipta pertama? Tuhan para dewa yang tak terbatas, tempat tinggal alam semesta, Engkaulah yang tak binasa, ada dan tiada, serta apa yang melampaui keduanya.
 
 ### Penjelasan
 
-Arjuna menyatakan bahwa Krishna lebih besar daripada Brahma dan pencipta pertama, sehingga semua makhluk beralasan untuk bersujud di hadapan-Nya. Ia menyebut-Nya tak terbatas, Tuhan para dewa, dan tempat tinggal alam semesta. Krishna diidentifikasi sebagai yang tak binasa, sebagai *sat* dan *asat*—ada dan tiada—serta apa yang berada di luar keduanya. Pujian itu menegaskan keutamaan-Nya atas sang pencipta dan pelampauan-Nya atas pasangan istilah tersebut.
+Arjuna menyatakan bahwa Krishna lebih besar daripada Brahma dan merupakan pencipta pertama, sehingga semua makhluk beralasan untuk bersujud di hadapan-Nya. Ia menyebut-Nya tak terbatas, Tuhan para dewa, dan tempat tinggal alam semesta. Krishna diidentifikasi sebagai yang tak binasa, sebagai *sat* dan *asat*—ada dan tiada—serta apa yang berada di luar keduanya. Pujian itu menegaskan keutamaan-Nya atas sang pencipta dan pelampauan-Nya atas pasangan istilah tersebut.
 
 ## 11.38
 

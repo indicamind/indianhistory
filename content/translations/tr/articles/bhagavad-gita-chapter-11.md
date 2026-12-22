@@ -380,11 +380,11 @@ Arjuna, dünyanın sevincinin ve adanmışlığının Krishna’nın övgüsüne
 
 ### Anlam
 
-Ey büyük benlik, Brahma’dan ve ilk yaratıcıdan bile büyük olan senin önünde neden eğilmesinler ki? Ey tanrıların sonsuz Rabbi, ey evrenin meskeni, sen yok olmaz olansın, varlık ve yokluksun ve onların ötesinde olansın.
+Ey büyük benlik, Brahma’dan bile büyük ve ilk yaratıcı olan senin önünde neden eğilmesinler ki? Ey tanrıların sonsuz Rabbi, ey evrenin meskeni, sen yok olmaz olansın, varlık ve yokluksun ve onların ötesinde olansın.
 
 ### Açıklama
 
-Arjuna, Krishna’nın Brahma’dan ve ilk yaratıcıdan büyük olduğunu, bu yüzden tüm varlıkların önünde eğilmek için nedeni olduğunu söyler. Onu sonsuz, tanrıların Rabbi ve evrenin meskeni olarak adlandırır. Krishna yok olmaz olan, *sat* ve *asat*—varlık ve yokluk—ve her ikisinin ötesinde olan olarak tanımlanır. Övgü, onun yaratıcıya olan önceliğini ve bu ikili terimleri aşmasını vurgular.
+Arjuna, Krishna’nın Brahma’dan büyük ve ilk yaratıcı olduğunu, bu yüzden tüm varlıkların onun önünde eğilmek için nedenleri bulunduğunu söyler. Onu sonsuz, tanrıların Rabbi ve evrenin meskeni olarak adlandırır. Krishna yok olmaz olan, *sat* ve *asat*—varlık ve yokluk—ve her ikisinin ötesinde olan olarak tanımlanır. Övgü, onun yaratıcıya olan önceliğini ve bu ikili terimleri aşmasını vurgular.
 
 ## 11.38
 

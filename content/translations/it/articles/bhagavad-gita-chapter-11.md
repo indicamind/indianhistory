@@ -15,7 +15,7 @@ sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 
 Arjuna chiede di vedere la forma universale di Krishna e riceve l’occhio divino necessario per contemplarla. Vede dei, mondi e guerrieri entrare nelle sue bocche divoratrici. Krishna si dichiara il Tempo, distruttore dei mondi, e dice ad Arjuna di alzarsi e uccidere i guerrieri già abbattuti da lui. Arjuna loda Krishna, chiede perdono e domanda una forma più mite. Il capitolo si conclude con la richiesta di una devozione indivisa.
 
-Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–2]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–2]
 
 ## 11.1
 
@@ -61,11 +61,11 @@ Arjuna chiede a Krishna di mostrargli il suo sé imperituro qualora Krishna lo r
 
 ### Significato
 
-Il Signore beato disse: Guarda, Partha, le mie forme a centinaia e a migliaia, divine e variegate per colore e aspetto.
+Il Signore beato disse: Guarda, Partha, le mie forme a centinaia e a migliaia, divine e variegate per colore e forma.
 
 ### Spiegazione
 
-Krishna ordina ad Arjuna di guardare le sue forme divine a centinaia e a migliaia. Esse differiscono per colore e aspetto. La risposta alla richiesta della sua forma sovrana comincia con questa moltitudine, che i versi seguenti riempiono di schiere divine nominate e del mondo intero. Arjuna deve contemplare queste molteplici forme mediante la vista che Krishna concede.
+Krishna ordina ad Arjuna di guardare le sue forme divine a centinaia e a migliaia. Esse differiscono per colore e forma. La risposta alla richiesta della sua forma sovrana comincia con questa moltitudine, che i versi seguenti riempiono di schiere divine nominate e del mondo intero. Arjuna deve contemplare queste molteplici forme mediante la vista che Krishna concede.
 
 ## 11.6
 
@@ -111,7 +111,7 @@ Sanjaya si rivolge a Dhritarashtra, il re al quale narra il dialogo del campo di
 
 ### Significato
 
-Aveva molte bocche e molti occhi, molte visioni stupende, molti ornamenti divini e molte armi divine levate.
+Aveva molte bocche e molti occhi, molte visioni sorprendenti, molti ornamenti divini e molte armi divine levate.
 
 ### Spiegazione
 
@@ -135,7 +135,7 @@ Se lo splendore di mille soli sorgesse insieme nel cielo, potrebbe somigliare al
 
 ### Spiegazione
 
-Sanjaya paragona lo splendore della grande forma a mille soli che sorgono simultaneamente nel cielo. Il paragone trasmette l’immensa luminosità della visione, e la sua formulazione condizionale presenta persino quella chiarezza come una possibile somiglianza. Segue la descrizione di ornamenti, ghirlande e armi divine e precede la vista da parte di Arjuna del mondo intero raccolto nel corpo divino.
+Sanjaya paragona lo splendore della grande forma a mille soli che sorgono simultaneamente nel cielo. Il paragone trasmette l’immensa luminosità della visione, e la sua formulazione condizionale presenta persino quella luminosità come una possibile somiglianza. Segue la descrizione di ornamenti, ghirlande e armi divine e precede la vista da parte di Arjuna del mondo intero raccolto nel corpo divino.
 
 ## 11.13
 
@@ -225,7 +225,7 @@ Queste schiere di dei stanno entrando in te. Alcuni, impauriti, ti lodano a mani
 
 ### Spiegazione
 
-Diversi esseri rispondono mediante l’ingresso, il timore, la preghiera e la lode. Il grido *svasti* invoca benessere, conferendo alla scena cosmica una voce cerimoniale proprio mentre l’angoscia vi si diffonde. Esseri perfezionati, *siddhas*, stanno accanto ai grandi saggi, non soltanto comuni osservatori umani. Le loro reazioni mostrano che il turbamento di Arjuna fa parte dell’effetto più ampio della visione: le schiere divine stesse incontrano la forma universale con un misto di riverenza e apprensione.
+Diversi esseri rispondono mediante l’ingresso, il timore, la preghiera e la lode. Il grido *svasti* invoca benessere, conferendo alla scena cosmica una voce cerimoniale proprio mentre l’angoscia vi si diffonde. Accanto ai grandi saggi vi sono esseri perfezionati, *siddhas*, anziché soltanto comuni osservatori umani. Le loro reazioni mostrano che il turbamento di Arjuna fa parte dell’effetto più ampio della visione: le schiere divine stesse incontrano la forma universale con un misto di riverenza e apprensione.
 
 ## 11.22
 
@@ -311,11 +311,11 @@ Le falene si lanciano in una fiamma ardente e vi periscono. Arjuna vede la stess
 
 ### Significato
 
-Divorando tutti i mondi con bocche fiammeggianti, li lecchi da ogni lato. I tuoi fieri splendori colmano l’intero universo di lucentezza e lo bruciano, Vishnu.
+Divorando tutti i mondi con bocche fiammeggianti, li lecchi da ogni lato. I tuoi splendori terribili colmano l’intero universo di lucentezza e lo bruciano, Vishnu.
 
 ### Spiegazione
 
-Le bocche fiammeggianti di Krishna divorano tutti i mondi, leccandoli da ogni lato. Il suo fiero splendore colma e brucia l’universo. Arjuna si rivolge di nuovo a lui come Vishnu nel descrivere questa distruzione. La vista si sposta oltre i guerrieri che entrano nelle bocche fino al consumo di tutti i mondi, conducendo alla sua domanda sull’identità e lo scopo della forma terribile.
+Le bocche fiammeggianti di Krishna divorano tutti i mondi, leccandoli da ogni lato. Il suo terribile splendore colma e brucia l’universo. Arjuna si rivolge di nuovo a lui come Vishnu nel descrivere questa distruzione. La vista si sposta oltre i guerrieri che entrano nelle bocche fino al consumo di tutti i mondi, conducendo alla sua domanda sull’identità e lo scopo della forma terribile.
 
 ## 11.31
 
@@ -345,7 +345,7 @@ Perciò alzati, conquista fama, sconfiggi i tuoi nemici e godi di un regno fiore
 
 ### Spiegazione
 
-Krishna ordina ad Arjuna di alzarsi, conquistare fama, sconfiggere i nemici e godere di un regno prospero. Dice di aver già abbattuto gli avversari e che Arjuna dev’essere soltanto il suo strumento. Savyasachin loda l’abilità di Arjuna nel maneggiare l’arco con entrambe le mani. A quel guerriero esperto viene ora ordinato di compiere la vittoria le cui vittime Krishna dichiara già uccise.
+Krishna ordina ad Arjuna di alzarsi, conquistare fama, sconfiggere i nemici e godere di un regno prospero. Dice di aver già abbattuto gli avversari e che Arjuna dev’essere soltanto il suo strumento. Savyasachin loda l’abilità di Arjuna nel maneggiare l’arco con l’una o l’altra mano. A quel guerriero esperto viene ora ordinato di compiere la vittoria le cui vittime Krishna dichiara già uccise.
 
 ## 11.34
 
@@ -381,11 +381,11 @@ Arjuna dice che il diletto e la devozione del mondo sono risposte giuste alla lo
 
 ### Significato
 
-Perché non dovrebbero inchinarsi a te, grande sé, più grande persino di Brahma e del primo creatore? Infinito Signore degli dei, dimora dell’universo, tu sei l’imperituro, l’essere e il non-essere, e ciò che è oltre entrambi.
+Perché non dovrebbero inchinarsi a te, grande sé, che sei più grande persino di Brahma e sei il primo creatore? Infinito Signore degli dei, dimora dell’universo, tu sei l’imperituro, l’essere e il non-essere, e ciò che è oltre entrambi.
 
 ### Spiegazione
 
-Arjuna dice che Krishna è più grande di Brahma e del primo creatore, sicché tutti gli esseri hanno ragione di inchinarsi davanti a lui. Lo chiama infinito, Signore degli dei e dimora dell’universo. Krishna è identificato come l’imperituro, come *sat* e *asat* — essere e non-essere — e come ciò che sta oltre entrambi. La lode afferma la sua priorità rispetto al creatore e la sua trascendenza rispetto a questi termini accoppiati.
+Arjuna dice che Krishna è più grande di Brahma ed è il primo creatore, sicché tutti gli esseri hanno ragione di inchinarsi davanti a lui. Lo chiama infinito, Signore degli dei e dimora dell’universo. Krishna è identificato come l’imperituro, come *sat* e *asat* — essere e non-essere — e come ciò che sta oltre entrambi. La lode afferma la sua priorità rispetto al creatore e la sua trascendenza rispetto a questi termini accoppiati.
 
 ## 11.38
 
@@ -481,11 +481,11 @@ Arjuna chiede a Krishna di assumere la forma a quattro braccia recante corona, m
 
 ### Significato
 
-Il Signore beato disse: Per favore verso di te, Arjuna, ti ho mostrato mediante il mio stesso yoga questa forma suprema, radiosa, universale, infinita e primordiale, che nessun altro oltre te ha visto prima.
+Il Signore beato disse: Per benevolenza verso di te, Arjuna, ti ho mostrato mediante il mio stesso yoga questa forma suprema, radiosa, universale, infinita e primordiale, che nessun altro oltre te ha visto prima.
 
 ### Spiegazione
 
-Krishna dice di aver mostrato la forma suprema per favore verso Arjuna e mediante il proprio yoga. La nomina radiosa, universale, infinita e primordiale. Nessun altro oltre Arjuna l’ha vista prima. Il verso attribuisce la rivelazione al potere e alla grazia di Krishna e afferma la posizione eccezionale del suo destinatario.
+Krishna dice di aver mostrato la forma suprema per benevolenza verso Arjuna e mediante il proprio yoga. La nomina radiosa, universale, infinita e primordiale. Nessun altro oltre Arjuna l’ha vista prima. Il verso attribuisce la rivelazione al potere e alla grazia di Krishna e afferma la posizione eccezionale del suo destinatario.
 
 ## 11.48
 
@@ -495,13 +495,13 @@ Né mediante lo studio vedico e il sacrificio, né mediante doni, riti o severe 
 
 ### Spiegazione
 
-Il sapere vedico, il sacrificio, i doni, i riti e le severe austerità non possono produrre la vista di questa forma che Arjuna ha ricevuto. Krishna dice che nessun altro nel mondo umano può vederlo in questo modo mediante tali pratiche. L’affermazione prosegue la sua dichiarazione che la visione è stata data ad Arjuna per favore e per il suo stesso yoga.
+Il sapere vedico, il sacrificio, i doni, i riti e le severe austerità non possono produrre la vista di questa forma che Arjuna ha ricevuto. Krishna dice che nessun altro nel mondo umano può vederlo in questo modo mediante tali pratiche. L’affermazione prosegue la sua dichiarazione che la visione è stata data ad Arjuna per benevolenza e mediante il suo stesso yoga.
 
 ## 11.49
 
 ### Significato
 
-Non essere afflitto né turbato nel vedere questa mia forma terribile. Libero dal timore e con cuore lieto, contempla di nuovo quella medesima forma mia.
+Non essere afflitto né confuso nel vedere questa mia forma terribile. Libero dal timore e con cuore lieto, contempla di nuovo quella medesima forma mia.
 
 ### Spiegazione
 
@@ -551,7 +551,7 @@ Krishna ripete che i Veda, le austerità, i doni e il sacrificio non consentono 
 
 ### Significato
 
-Ma mediante la devozione indivisa, Arjuna, posso in questo modo essere conosciuto, visto in verità ed entrato, o sterminatore di nemici.
+Ma mediante la devozione indivisa, Arjuna, è possibile in questo modo conoscermi, vedermi in verità ed entrare in me, o tormentatore dei nemici.
 
 ### Spiegazione
 
@@ -569,6 +569,6 @@ Krishna nomina cinque condizioni della persona che viene a lui: agire per lui, p
 
 ## Fonti
 
-1. **Bhagavad Gita, capitolo 11, fonte sanscrita.** Il devanagari visualizzato e la sua traslitterazione IAST generata seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Traduzioni moderne e commenti di provenienza esterna non vengono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capitolo 11, fonte sanscrita.** Il devanagari visualizzato e la sua traslitterazione IAST generata seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XI.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti sono stesura originale basata sul sanscrito visualizzato, anziché riproduzione della traduzione di Telang. [Capitolo XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XI.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

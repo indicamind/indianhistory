@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 7: conoscere la fonte del mondo'
 excerpt: >-
-  Significati originali e spiegazioni contestuali per tutti i 30 versi su
-  conoscenza, natura e devozione.
+  Traduzione italiana dei significati originali e delle spiegazioni contestuali inglesi
+  per tutti i 30 versi su conoscenza, natura e devozione.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
 tags:
@@ -15,17 +15,17 @@ sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 
 Krishna spiega le proprie nature inferiore e superiore e si identifica come la fonte e il sostegno del mondo. Descrive come i guna e maya oscurino la conoscenza di lui, distingue coloro che lo rifiutano da coloro che lo cercano e tratta il culto di altri dèi. Il capitolo si conclude con la conoscenza di Brahman, dell’azione e di Krishna al momento della morte.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali nominate vengono distinte quando divergono. [1–2]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali nominate vengono distinte quando divergono. [1–2]
 
 ## 7.1
 
 ### Significato
 
-Krishna disse: Con la mente rivolta a me, praticando lo yoga e prendendo rifugio in me, ascolta come mi conoscerai pienamente e senza dubbio, Partha.
+Krishna disse: Con la mente legata a me, praticando lo yoga e prendendo rifugio in me, ascolta come mi conoscerai pienamente e senza dubbio, Partha.
 
 ### Spiegazione
 
-Krishna chiede ad Arjuna di rivolgere la mente a lui, prendere rifugio in lui e praticare lo yoga. Queste sono le condizioni alle quali promette una conoscenza completa e priva di dubbi di sé stesso. L’insegnamento che segue riguarda la sua natura, la sua relazione con il mondo e il culto mediante il quale viene raggiunto. L’ascolto è unito alla devozione e alla disciplina comandate in apertura.
+Krishna chiede ad Arjuna di legare la mente a lui, prendere rifugio in lui e praticare lo yoga. Queste sono le condizioni alle quali promette una conoscenza completa e priva di dubbi di sé stesso. L’insegnamento che segue riguarda la sua natura, la sua relazione con il mondo e il culto mediante il quale viene raggiunto. L’ascolto è unito alla devozione e alla disciplina comandate in apertura.
 
 ## 7.2
 
@@ -185,7 +185,7 @@ Tra loro eccelle il conoscitore, sempre unito a me e devoto a me soltanto. Io so
 
 ### Spiegazione
 
-La distinzione del conoscitore risiede nella costanza e nella devozione indivisa. Conoscenza e amore sono uniti anziché assegnati a vie spirituali prive di relazione: comprendere Krishna plasma l’attaccamento a lui, e Krishna parla di una reciproca preziosità. Ciò dà espressione personale al precedente linguaggio del capitolo su fonte e sostegno. Il conoscitore cerca Krishna stesso come fine, piuttosto che soltanto qualcosa che Krishna possa fornire.
+La distinzione del conoscitore risiede nella costanza e nella devozione indivisa. Conoscenza e amore sono uniti anziché assegnati a vie spirituali prive di relazione: comprendere Krishna plasma l’attaccamento a lui, e Krishna parla di un affetto reciproco. Ciò dà espressione personale al precedente linguaggio del capitolo su fonte e sostegno. Il conoscitore cerca Krishna stesso come fine, piuttosto che soltanto qualcosa che Krishna possa fornire.
 
 ## 7.18
 
@@ -311,14 +311,14 @@ Il desiderio di liberazione porta ora in vista diversi termini tecnici. *Brahman
 
 ### Significato
 
-Coloro che mi conoscono insieme ai domini degli esseri, ai poteri divini e al sacrificio mi conoscono, con la mente integrata, persino al momento della dipartita.
+Coloro che mi conoscono insieme ai domini degli esseri, dei poteri divini e del sacrificio mi conoscono, con la mente integrata, persino al momento della dipartita.
 
 ### Spiegazione
 
-La conoscenza di Krishna include *adhibhūta*, *adhidaiva* e *adhiyajña*: i domini degli esseri, i poteri divini e il sacrificio. Coloro le cui menti sono integrate in questa conoscenza lo conoscono persino alla morte. Questi termini, insieme a *Brahman*, *adhyātma* e *karma* nel verso precedente, conducono alle domande di Arjuna all’apertura del capitolo 8, dove Krishna li definisce.
+La conoscenza di Krishna include *adhibhūta*, *adhidaiva* e *adhiyajña*: i domini degli esseri, dei poteri divini e del sacrificio. Coloro le cui menti sono integrate in questa conoscenza lo conoscono persino alla morte. Questi termini, insieme a *Brahman*, *adhyātma* e *karma* nel verso precedente, conducono alle domande di Arjuna all’apertura del capitolo 8, dove Krishna li definisce.
 
 ## Fonti
 
-1. **Bhagavad Gita, capitolo 7, fonte sanscrita.** Il devanagari visualizzato e il suo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Traduzioni moderne e commenti di origine esterna non sono importati. [Fonte sanscrita nella revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capitolo 7, fonte sanscrita.** Il devanagari visualizzato e il suo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita nella revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo VII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti sono scrittura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo VII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui presenti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

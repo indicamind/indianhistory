@@ -381,11 +381,11 @@ Arjuna sagt, die Freude und Hingabe der Welt seien angemessene Antworten auf Kri
 
 ### Bedeutung
 
-Warum sollten sie sich nicht vor dir verneigen, großes Selbst, größer selbst als Brahma und der erste Schöpfer? Unendlicher Herr der Götter, Wohnstätte des Weltalls, du bist das Unvergängliche, Sein und Nichtsein und was jenseits von beiden ist.
+Warum sollten sie sich nicht vor dir verneigen, großes Selbst, der du sogar größer als Brahma bist und selbst der erste Schöpfer bist? Unendlicher Herr der Götter, Wohnstätte des Weltalls, du bist das Unvergängliche, Sein und Nichtsein und was jenseits von beiden ist.
 
 ### Erklärung
 
-Arjuna sagt, dass Krishna größer ist als Brahma und der erste Schöpfer, sodass alle Wesen Grund haben, sich vor ihm zu verneigen. Er nennt ihn unendlich, Herr der Götter und Wohnstätte des Weltalls. Krishna wird als das Unvergängliche bestimmt, als *sat* und *asat* — Sein und Nichtsein — und als das, was jenseits von beiden liegt. Der Lobpreis behauptet seinen Vorrang vor dem Schöpfer und seine Transzendenz gegenüber diesen Begriffspaaren.
+Arjuna sagt, dass Krishna größer als Brahma ist und selbst der erste Schöpfer ist, sodass alle Wesen Grund haben, sich vor ihm zu verneigen. Er nennt ihn unendlich, Herr der Götter und Wohnstätte des Weltalls. Krishna wird als das Unvergängliche bestimmt, als *sat* und *asat* — Sein und Nichtsein — und als das, was jenseits von beiden liegt. Der Lobpreis behauptet seinen Vorrang vor dem Schöpfer und seine Transzendenz gegenüber diesen Begriffspaaren.
 
 ## 11.38
 

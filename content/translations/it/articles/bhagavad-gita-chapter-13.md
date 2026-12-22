@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, capitolo 13: il campo e colui che lo conosce'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di ogni verso
+  Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso
   su incarnazione, conoscenza, natura e il conoscitore.
 scriptureChapterFor: bhagavad-gita
 chapter: 13
@@ -17,7 +17,7 @@ Arjuna chiede informazioni sulla natura, sulla persona, sul campo, sul conoscito
 
 Questo lettore numera la domanda iniziale di Arjuna come **13.1**, rendendo questo un capitolo di 35 versi. Le edizioni che omettono quella domanda o la lasciano senza numero iniziano la risposta di Krishna al 13.1; i loro riferimenti successivi ai versi sono quindi inferiori di un’unità rispetto a quelli usati qui.
 
-Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
 
 ## 13.1
 
@@ -93,11 +93,11 @@ Desiderio, avversione, piacere e dolore sono modificazioni del campo. L’aggreg
 
 ### Significato
 
-Umiltà, assenza di finzione, non violenza, pazienza, rettitudine, servizio presso un maestro, purezza, fermezza e padronanza di sé—
+Umiltà, assenza di finzione, non violenza, pazienza, schiettezza, servizio presso un maestro, purezza, fermezza e padronanza di sé—
 
 ### Spiegazione
 
-Krishna comincia l’elenco che chiamerà conoscenza con umiltà, sincerità, non violenza, pazienza e rettitudine. Il servizio a un maestro, la purezza, la fermezza e la padronanza di sé completano l’elenco di questo verso. Queste sono discipline richieste per la conoscenza del sé. Il passo tratta la condotta e il ritegno del ricercatore come parte della preparazione a quella conoscenza.
+Krishna comincia l’elenco che chiamerà conoscenza con umiltà, sincerità, non violenza, pazienza e schiettezza. Il servizio a un maestro, la purezza, la fermezza e la padronanza di sé completano l’elenco di questo verso. Queste sono discipline richieste per la conoscenza del sé. Il passo tratta la condotta e il ritegno del ricercatore come parte della preparazione a quella conoscenza.
 
 ## 13.9
 
@@ -157,7 +157,7 @@ Con mani e piedi ovunque, con occhi, teste e bocche ovunque, con orecchie ovunqu
 
 ### Spiegazione
 
-La realtà descritta ha mani, piedi, occhi, teste, bocche e orecchie ovunque e abbraccia il mondo intero. Nessun singolo corpo confina la sua presenza. I molti organi corporei attraverso i quali gli esseri agiscono e percepiscono sono inclusi in questa descrizione universale di Brahman, continuando la dichiarazione che Krishna è il conoscitore in ogni campo.
+La realtà descritta ha mani, piedi, occhi, teste, bocche e orecchie ovunque e abbraccia il mondo intero. Nessun singolo corpo limita la sua presenza. I molti organi corporei attraverso i quali gli esseri agiscono e percepiscono sono inclusi in questa descrizione universale di Brahman, continuando la dichiarazione che Krishna è il conoscitore in ogni campo.
 
 ## 13.15
 
@@ -247,7 +247,7 @@ Lo spirito supremo in questo corpo è anche chiamato il testimone, colui che per
 
 ### Spiegazione
 
-Il puruṣa presente nel corpo è chiamato testimone, permettitore, sostenitore, sperimentatore, grande Signore e Sé supremo. Shankara spiega questi titoli attraverso il Sé supremo. Ramanuja li applica al sé individuale, superiore al proprio corpo, ai sensi e alla mente e che li governa. Le loro letture divergono su chi i titoli identifichino. [3]
+Il puruṣa presente nel corpo è chiamato testimone, colui che permette, sostenitore, sperimentatore, grande Signore e Sé supremo. Shankara spiega questi titoli attraverso il Sé supremo. Ramanuja li applica al sé individuale, superiore al proprio corpo, ai sensi e alla mente e che li governa. Le loro letture divergono su chi i titoli identifichino. [3]
 
 ## 13.24
 
@@ -317,7 +317,7 @@ Chiunque veda tutte le azioni compiute dalla sola natura, e veda il sé come il 
 
 ### Spiegazione
 
-Ogni azione è compiuta dalla natura; il sé non è un agente. Krishna chiama il riconoscimento di questi due fatti vero vedere. L’attività corporea, le funzioni sensoriali e i processi mentali appartengono alla natura. Il sé cosciente che li conosce non li compie. Questa distinzione tra l’attività della natura e la non-agenzia del sé spiega come la conoscenza liberi il sé dal legame.
+Ogni azione è compiuta dalla natura; il sé non è un agente. Krishna chiama il riconoscimento di questi due fatti vero vedere. L’attività corporea, le funzioni sensoriali e i processi mentali appartengono alla natura. Il sé cosciente che li conosce non li compie. Questa distinzione tra l’attività della natura e il fatto che il sé non agisca spiega come la conoscenza liberi il sé dal legame.
 
 ## 13.31
 
@@ -371,8 +371,8 @@ Coloro che discernono il campo dal suo conoscitore e comprendono la liberazione 
 
 ## Fonti
 
-1. **La Bhagavad Gita, capitolo 13, fonte sanscrita.** Il devanagari visualizzato e il suo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni a monte non sono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **La Bhagavad Gita, capitolo 13, fonte sanscrita.** Il devanagari visualizzato e il suo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XIII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XIII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
 
 3. **Commenti sanscriti tradizionali sul campo e sul suo conoscitore.** Shankara e Ramanuja spiegano diversamente la relazione tra il conoscere individuale e il Signore. Questo capitolo mantiene la domanda locale al 13.1; il progetto numera la risposta di apertura di Krishna 13.1, un’unità più in basso rispetto a questo lettore. [Testo sanscrito e commenti del capitolo 13](https://www.bhagavadgita.eu/en/?cat=12).

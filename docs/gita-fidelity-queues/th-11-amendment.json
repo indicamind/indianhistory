@@ -14,7 +14,7 @@
   "priorFullReviewLedgerCommit": "ce6b6b6058195a85e361f9602adb6e50b9062134",
   "priorFullReviewQueueFile": "docs/gita-fidelity-queues/th-11.json",
   "priorFullReviewQueueSha256": "ab87534dcad50bac234d30210a2e5cdbd0afb590da2c7977d0ceee562cf7dd0b",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "verificationPassed": false,
   "countedAsNewReview": false,
   "corrections": [
@@ -33,5 +33,7 @@
     "Directly reread both complete11.37 blocks against unchanged approved English, retaining all other phrases: universal bowing to Krishna, his infinitude/Lordofgods/universe dwellingplace, imperishable/SATandASATandbeyondboth, prioritytocreator/transcendence. Clarify FIRSTCREATOR as KRISHNAS OWN coordinated title, distinct from GREATERTHANBRAHMA, rather than another entity he exceeds. The English conjunction is ambiguous; the intended coordinated predicate is explicit in existing he/ja/kn/ml full-review findings and supported by unchanged local Sanskrit11.37. No English rewriting, no other verse rereview, no new full review counted.",
     "The two exact replacements affect only the intended11.37 clause in Meaning and Explanation. Replay confirms that the rest of this previously fully compared55-pair chapter remains byte-for-byte unchanged. Source numeric values, URLs, citations, identifiers and hashes retained."
   ],
-  "nextAction": "Apply with remaining Italian correction batch; commit corrected source first, then verify full current-source website/offline payloads, actual services/search, social previews and installed-reader rendering of this complete verse. Preserve historical edition capstone and record verified amendment separately; required before goal completion."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, all generated payloads, actual scripture/search services, social previews, local HTTP and installed-reader rendering. Do not count before verification.",
+  "translationSha256AfterCorrections": "f80c8098402ae26b0c6a616ce9233e06ded340757a00b6383b7eb043f00c0588",
+  "correctionsAppliedAtCommitBaseline": "757c7399eb6318050c046f739c335b1e2f7f1a07"
 }

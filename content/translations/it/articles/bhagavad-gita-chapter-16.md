@@ -1,7 +1,7 @@
 ---
-title: 'Bhagavad Gita, capitolo 16: le disposizioni divine e asuriche'
+title: 'Bhagavad Gita, capitolo 16: le disposizioni divine e distruttive'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di ogni verso
+  Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso
   su carattere, desiderio, condotta distruttiva e discernimento.
 scriptureChapterFor: bhagavad-gita
 chapter: 16
@@ -15,17 +15,17 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna distingue le qualità divine da quelle asuriche, affermando che le prime conducono alla liberazione e le seconde alla schiavitù. Descrive le convinzioni, i desideri e le azioni delle persone asuriche, la loro caduta nell’inferno e le loro ripetute nascite in grembi asurici. Il capitolo si conclude indicando il desiderio, l’ira e l’avidità come porte dell’inferno e stabilendo le scritture come autorità per ciò che si deve e non si deve fare.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–2]
+Ogni **Significato** traduce in italiano il significato inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–2]
 
 ## 16.1
 
 ### Significato
 
-Il Signore disse: Assenza di paura, purezza della disposizione interiore, fermezza nello yoga della conoscenza, generosità, padronanza di sé, sacrificio, studio sacro, austerità e rettitudine—
+Il Signore disse: Assenza di paura, purezza della disposizione interiore, fermezza nello yoga della conoscenza, generosità, padronanza di sé, sacrificio, studio sacro, austerità e schiettezza—
 
 ### Spiegazione
 
-Le prime qualità della dote divina sono l’assenza di paura, la purezza della disposizione interiore e la fermezza nella conoscenza e nello yoga. Krishna nomina poi la generosità, il controllo dei sensi, il sacrificio, lo studio sacro, l’austerità e la rettitudine. Queste sono le qualità di coloro che sono nati con la dote divina, il cui risultato è la liberazione. L’elenco prosegue nei due versi successivi.
+Le prime qualità della dote divina sono l’assenza di paura, la purezza della disposizione interiore e la fermezza nella conoscenza e nello yoga. Krishna nomina poi la generosità, il controllo dei sensi, il sacrificio, lo studio sacro, l’austerità e la schiettezza. Queste sono le qualità di coloro che sono nati con la dote divina, il cui risultato è la liberazione. L’elenco prosegue nei due versi successivi.
 
 ## 16.2
 
@@ -101,7 +101,7 @@ Le persone asuriche affermano che il mondo è privo di verità, di fondamento e 
 
 ### Significato
 
-Attenendosi a questa visione, con il sé perduto e l’intelletto meschino, sorgono come persone dannose dalle azioni feroci, che operano per la distruzione del mondo.
+Attenendosi a questa visione, con il sé perduto e l’intelletto limitato, sorgono come persone dannose dalle azioni feroci, che operano per la distruzione del mondo.
 
 ### Spiegazione
 
@@ -151,17 +151,17 @@ Il discorso citato esprime possesso e acquisizione pianificata: questo è stato 
 
 ### Significato
 
-«Quel nemico è stato ucciso da me, e ne ucciderò altri ancora. Io sono il signore, il fruitore; sono riuscito, potente e felice.»
+«Quel nemico è stato ucciso da me, e ne ucciderò altri ancora. Io sono il signore, il fruitore; ho successo, sono potente e felice.»
 
 ### Spiegazione
 
-Chi parla si vanta di aver ucciso un nemico e intende ucciderne altri. Poi si dichiara signore, fruitore, riuscito, potente e felice. Uccidere gli avversari e rivendicare la signoria appartengono alla stessa dichiarazione di superiorità. Krishna cita queste parole come ulteriori espressioni dell’orgoglio e dell’ignoranza della persona asurica.
+Chi parla si vanta di aver ucciso un nemico e intende ucciderne altri. Poi si dichiara signore e fruitore, una persona di successo, potente e felice. Uccidere gli avversari e rivendicare la signoria appartengono alla stessa dichiarazione di superiorità. Krishna cita queste parole come ulteriori espressioni dell’orgoglio e dell’ignoranza della persona asurica.
 
 ## 16.15
 
 ### Significato
 
-«Sono ricco e di nobile nascita; chi altri è pari a me? Sacrificherò, donerò, gioirò.» Così sono travolti dall’ignoranza.
+«Sono ricco e di nobile nascita; chi altri è pari a me? Sacrificherò, donerò, gioirò.» Così sono confusi dall’ignoranza.
 
 ### Spiegazione
 
@@ -231,7 +231,7 @@ Desiderio, ira e avidità sono le tre porte dell’inferno, e Krishna le definis
 
 ### Significato
 
-Liberato da queste tre porte delle tenebre, o figlio di Kunti, una persona agisce per il bene del sé e così raggiunge la meta suprema.
+Liberata da queste tre porte delle tenebre, o figlio di Kunti, una persona agisce per il bene del sé e così raggiunge la meta suprema.
 
 ### Spiegazione
 
@@ -259,6 +259,6 @@ La scrittura è l’autorità per determinare ciò che si deve e non si deve far
 
 ## Fonti
 
-1. **Bhagavad Gita, capitolo 16, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni a monte non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capitolo 16, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XVI.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XVI.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).

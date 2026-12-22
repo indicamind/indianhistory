@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, capitolo 18: rinuncia, grazia e la decisione di Arjuna'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di tutti i 78 versi
+  Una traduzione dei significati originali inglesi e delle spiegazioni contestuali dettagliate di tutti i 78 versi
   del capitolo conclusivo della Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 18
@@ -15,13 +15,13 @@ sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 
 Krishna distingue la rinuncia dall’abbandono, spiega le cause dell’azione e classifica la conoscenza, l’azione e l’agente attraverso i guna. Espone i doveri dei quattro varna e il raggiungimento di Brahman, poi comanda la devozione e il rifugio in lui. Arjuna dichiara che obbedirà. Sanjaya conclude affermando la fortuna e la vittoria laddove sono presenti Krishna e Arjuna armato d’arco.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–3]
+Ogni **Significato** traduce in italiano il significato inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–3]
 
 ## 18.1
 
 ### Significato
 
-Arjuna disse: Hrishikesha dalle forti braccia, distruttore di Keshi, desidero conoscere la verità della rinuncia e dell’abbandono, ciascuna distintamente.
+Arjuna disse: Hrishikesha dalle forti braccia, distruttore di Keshi, desidero conoscere la verità della rinuncia e dell’abbandono, distintamente per ciascuno.
 
 ### Spiegazione
 
@@ -31,7 +31,7 @@ Arjuna chiede a Krishna di distinguere *saṃnyāsa*, la rinuncia, da *tyāga*, 
 
 ### Significato
 
-Il Signore disse: I dotti intendono la rinuncia come il deporre le azioni intraprese per risultati desiderati. I saggi descrivono l’abbandono come il lasciare andare i frutti di tutte le azioni.
+Il Beato Signore disse: I dotti intendono la rinuncia come il deporre le azioni intraprese per risultati desiderati. I saggi descrivono l’abbandono come il lasciare andare i frutti di tutte le azioni.
 
 ### Spiegazione
 
@@ -81,11 +81,11 @@ Anche il sacrificio, il dono e l’ascesi devono essere compiuti senza attaccame
 
 ### Significato
 
-La rinuncia all’azione prescritta non è conveniente. Abbandonarla per illusione è descritto come tamasico.
+La rinuncia all’azione prescritta non è appropriata. Abbandonarla per illusione è descritto come tamasico.
 
 ### Spiegazione
 
-Lasciare l’azione prescritta per illusione è chiamato abbandono tamasico. Krishna afferma che abbandonare tale azione non è conveniente. La descrizione identifica sia ciò che viene lasciato da parte—il dovere prescritto—sia il movente illusorio che rende tamasico il suo abbandono.
+Lasciare l’azione prescritta per illusione è chiamato abbandono tamasico. Krishna afferma che abbandonare tale azione non è appropriato. La descrizione identifica sia ciò che viene lasciato da parte—il dovere prescritto—sia il movente illusorio che rende tamasico il suo abbandono.
 
 ## 18.8
 
@@ -111,7 +111,7 @@ L’abbandono sattvico consiste nel compiere l’azione prescritta semplicemente
 
 ### Significato
 
-La persona che abbandona, colma di chiarezza, discernimento e priva di dubbi, né odia l’azione sgradevole né si attacca all’azione gradevole.
+La persona che abbandona, colma di chiarezza, dotata di discernimento e priva di dubbi, né odia l’azione sgradevole né si attacca all’azione gradevole.
 
 ### Spiegazione
 
@@ -185,7 +185,7 @@ Colui la cui disposizione è priva di rivendicazione egoistica e la cui comprens
 
 ### Spiegazione
 
-Krishna afferma che chi è privo di rivendicazione egoistica e ha una comprensione incontaminata né uccide né resta legato, anche mentre uccide questa gente. Shankara spiega ciò mediante l’ultima non-agenzia del sé; Ramanuja spiega l’agenzia individuale come dipendente dal Signore che dimora interiormente. L’affermazione riguarda sia l’uccidere sia l’assenza di legame karmico. [3]
+Krishna afferma che chi è privo di rivendicazione egoistica e ha una comprensione incontaminata né uccide né resta legato, anche mentre uccide questa gente. Shankara spiega ciò attraverso il non agire del sé sul piano ultimo; Ramanuja spiega l’agire individuale come dipendente dal Signore che dimora interiormente. L’affermazione riguarda sia l’uccidere sia l’assenza di legame karmico. [3]
 
 ## 18.18
 
@@ -421,7 +421,7 @@ Nessun essere sulla terra o tra gli dèi in cielo è libero dai tre guna nati da
 
 ### Significato
 
-I doveri dei brahmani, degli kshatriya, dei vaishya e degli shudra sono suddivisi secondo i guna che sorgono dalla loro stessa natura, o bruciatore dei nemici.
+I doveri dei brahmani, degli kshatriya, dei vaishya e degli shudra sono suddivisi secondo i guna che sorgono dalla loro stessa natura, o tormentatore dei nemici.
 
 ### Spiegazione
 
@@ -431,11 +431,11 @@ Krishna nomina brahmani, kshatriya, vaishya e shudra e dice che i loro doveri so
 
 ### Significato
 
-Calma, controllo dei sensi, ascesi, purezza, pazienza, rettitudine, conoscenza, comprensione realizzata e fiducia nell’insegnamento sacro sono il lavoro del brahmano che sorge dalla sua natura.
+Calma, controllo dei sensi, ascesi, purezza, pazienza, schiettezza, conoscenza, comprensione realizzata e fiducia nell’insegnamento sacro sono il lavoro del brahmano che sorge dalla sua natura.
 
 ### Spiegazione
 
-Il lavoro del brahmano comprende calma, controllo dei sensi, ascesi, purezza, pazienza, rettitudine, conoscenza, comprensione realizzata e fede nell’insegnamento sacro. Krishna descrive queste qualità come sorgenti dalla natura del brahmano. *Jñāna* e *vijñāna* distinguono la conoscenza dalla comprensione realizzata; *āstikya* nomina l’affermazione dell’insegnamento sacro.
+Il lavoro del brahmano comprende calma, controllo dei sensi, ascesi, purezza, pazienza, schiettezza, conoscenza, comprensione realizzata e fede nell’insegnamento sacro. Krishna descrive queste qualità come sorgenti dalla natura del brahmano. *Jñāna* e *vijñāna* distinguono la conoscenza dalla comprensione realizzata; *āstikya* nomina l’affermazione dell’insegnamento sacro.
 
 ## 18.43
 
@@ -585,7 +585,7 @@ Affidando mentalmente tutte le azioni a me, prendendomi come scopo supremo e app
 
 ### Spiegazione
 
-Arjuna è istruito ad affidare mentalmente tutte le azioni a Krishna, fare di Krishna il suo scopo supremo, appoggiarsi al buddhi-yoga e mantenere costantemente la mente in lui. Dedica dell’azione, comprensione disciplinata e attenzione sostenuta sono date insieme. La rassicurazione e l’avvertimento che seguono riguardano questa istruzione.
+Arjuna è istruito ad affidare mentalmente tutte le azioni a Krishna, fare di Krishna il suo scopo supremo, appoggiarsi al buddhi-yoga e mantenere costantemente la mente in lui. La dedizione dell’azione a Krishna, la comprensione disciplinata e l’attenzione costante vengono indicate insieme. La rassicurazione e l’avvertimento che seguono riguardano questa istruzione.
 
 ## 18.58
 
@@ -675,7 +675,7 @@ Abbandonando tutti i dharma, prendi rifugio in me solo. Io ti libererò da ogni 
 
 ### Spiegazione
 
-Krishna comanda l’abbandono di tutti i dharma e il rifugio in lui solo, promettendo la liberazione da tutti i peccati. Shankara legge l’abbandono attraverso la rinuncia alle azioni e lo stabilirsi nella conoscenza del sé. Ramanuja spiega la resa dell’agenzia e dei frutti pur compiendo i doveri dedicati, e anche l’abbandono di gravosi riti espiatori affidandosi al Signore. Krishna conclude: «Non affliggerti». [3]
+Krishna comanda l’abbandono di tutti i dharma e il rifugio in lui solo, promettendo la liberazione da tutti i peccati. Shankara legge l’abbandono attraverso la rinuncia alle azioni e lo stabilirsi nella conoscenza del sé. Ramanuja spiega la rinuncia al ruolo di agente e ai frutti pur compiendo i doveri dedicati, e anche l’abbandono di gravosi riti espiatori affidandosi al Signore. Krishna conclude: «Non affliggerti». [3]
 
 ## 18.67
 
@@ -775,7 +775,7 @@ O re, mentre ricordo più e più volte questo meraviglioso, sacro dialogo tra Ke
 
 ### Spiegazione
 
-Sanjaya dice al re di gioire ripetutamente mentre ricorda il meraviglioso, sacro dialogo tra Krishna e Arjuna. Keshava nomina Krishna. Il ricordo ripetuto delle loro parole porta la gioia ripetuta descritta nel verso.
+Sanjaya riferisce al re la propria gioia ripetuta mentre ricorda il meraviglioso, sacro dialogo tra Krishna e Arjuna. Keshava nomina Krishna. Il ricordo ripetuto delle loro parole porta la gioia ripetuta descritta nel verso.
 
 ## 18.77
 
@@ -799,8 +799,8 @@ Sanjaya dichiara che laddove sono presenti Krishna, Signore dello yoga, e Arjuna
 
 ## Fonti
 
-1. **Bhagavad Gita, capitolo 18, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni a monte non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capitolo 18, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XVIII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XVIII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
 
-3. **Commenti sanscriti originali sul capitolo 18.** Shankara e Ramanuja offrono letture diverse dell’agenzia, dell’unità percepita attraverso la conoscenza e dell’abbandono in 18.66. Le spiegazioni comparative identificano tali differenze anziché trattarle come un’unica dottrina. [Commenti al capitolo 18](https://www.bhagavadgita.eu/en/?cat=7); [cinque cause, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [agenzia, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [conoscenza, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [rifugio, 18.66](https://www.bhagavadgita.eu/en/?p=5529).
+3. **Commenti sanscriti originali sul capitolo 18.** Shankara e Ramanuja offrono letture diverse del ruolo di agente, dell’unità percepita attraverso la conoscenza e dell’abbandono in 18.66. Le spiegazioni comparative identificano tali differenze anziché trattarle come un’unica dottrina. [Commenti al capitolo 18](https://www.bhagavadgita.eu/en/?cat=7); [cinque cause, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [ruolo di agente, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [conoscenza, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [rifugio, 18.66](https://www.bhagavadgita.eu/en/?p=5529).

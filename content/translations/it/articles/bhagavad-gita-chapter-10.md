@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 10: riconoscere lo splendore divino nel mondo'
 excerpt: >-
-  Significati originali e spiegazioni contestuali per tutti i 42 versi sulle
-  manifestazioni divine e sulla pratica del riconoscimento.
+  Traduzione italiana dei significati originali e delle spiegazioni contestuali inglesi
+  per tutti i 42 versi sulle manifestazioni divine e sulla pratica del riconoscimento.
 scriptureChapterFor: bhagavad-gita
 chapter: 10
 tags:
@@ -15,7 +15,7 @@ sourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a
 
 Krishna descrive la propria grandezza e la comprensione che dona ai suoi devoti. Arjuna chiede quali forme e manifestazioni debba contemplare. Krishna nomina esempi tra dèi, saggi, animali, sovrani, fenomeni naturali, parole e qualità umane, inclusi la regalità, la punizione e il gioco d’azzardo. Conclude dicendo che sostiene il mondo intero con una sola porzione di sé stesso.
 
-Ogni **Significato** rende il sanscrito in italiano attraverso l’inglese. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite per nome vengono distinte quando divergono. [1–3]
+Ogni **Significato** rende il sanscrito in italiano attraverso l’inglese. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite per nome vengono distinte quando divergono. [1–3]
 
 ## 10.1
 
@@ -55,7 +55,7 @@ Comprensione, conoscenza, assenza di illusione, pazienza, veracità, controllo d
 
 ### Spiegazione
 
-Questo elenco prosegue nel verso seguente. Comprensione, conoscenza e assenza di illusione compaiono accanto a moderazione, pazienza e veracità; sono inclusi anche piacere, dolore, nascita, morte, timore e assenza di timore. Tutti ricevono lo stesso predicato in 10.5: queste varie condizioni degli esseri sorgono da Krishna soltanto. Egli afferma di essere la loro fonte attraverso le loro forme opposte.
+Questo elenco prosegue nel verso seguente. Comprensione, conoscenza e assenza di illusione compaiono accanto ad autocontrollo, pazienza e veracità; sono inclusi anche piacere, dolore, nascita, morte, timore e assenza di timore. Tutti ricevono lo stesso predicato in 10.5: queste varie condizioni degli esseri sorgono da Krishna soltanto. Egli afferma di essere la loro fonte attraverso le loro forme opposte.
 
 ## 10.5
 
@@ -281,7 +281,7 @@ Un albero e tre figure distinte riuniscono paesaggio sacro, veggenza, arte celes
 
 ### Significato
 
-Tra i cavalli, conoscimi come Ucchaihshravas, nato con il nettare dell’immortalità; tra gli elefanti signorili, Airavata; e tra gli uomini, il re.
+Tra i cavalli, conoscimi come Ucchaihshravas, nato con il nettare dell’immortalità; tra gli elefanti signorili, Airavata; e tra gli esseri umani, il re.
 
 ### Spiegazione
 
@@ -291,11 +291,11 @@ Ucchaihshravas è il cavallo nato quando gli dèi e gli asura zangolarono l’oc
 
 ### Significato
 
-Tra le armi sono il fulmine; tra le vacche, la vacca che esaudisce i desideri. Sono Kandarpa, il potere di generazione, e tra i serpenti sono Vasuki.
+Tra le armi sono il fulmine; tra le vacche, la vacca che esaudisce i desideri. Sono Kandarpa, il potere della procreazione, e tra i serpenti sono Vasuki.
 
 ### Spiegazione
 
-Forza, abbondanza, generazione e sovranità serpentina forniscono forme distinte di potere. Il fulmine reca forza marziale, la vacca che esaudisce i desideri esprime abbondanza che sostiene e Kandarpa nomina il desiderio nel suo aspetto generativo. Quest’ultimo esempio richiama il riconoscimento qualificato del desiderio nel verso 7.11. Il verso opera attraverso le associazioni religiose e mitiche dei suoi esempi, collocando le loro capacità caratteristiche nel resoconto di Krishna sulla manifestazione divina.
+Forza, abbondanza, procreazione e sovranità serpentina forniscono forme distinte di potere. Il fulmine reca forza marziale, la vacca che esaudisce i desideri esprime abbondanza che sostiene e Kandarpa nomina il desiderio nel suo aspetto procreativo. Quest’ultimo esempio richiama il riconoscimento qualificato del desiderio nel verso 7.11. Il verso opera attraverso le associazioni religiose e mitiche dei suoi esempi, collocando le loro capacità caratteristiche nel resoconto di Krishna sulla manifestazione divina.
 
 ## 10.29
 
@@ -355,7 +355,7 @@ Sono la morte, che tutto porta via, e il sorgere di coloro che ancora hanno da v
 
 ### Spiegazione
 
-Krishna si identifica con la morte che tutto prende e con il sorgere degli esseri ancora da nascere. Tra i poteri femminili nomina fama, prosperità, parola, memoria, intelligenza, fermezza e perdono. Queste qualità hanno nomi femminili e personificazioni divine. La dichiarazione include sia la fine e l’inizio della vita sia i poteri distinti nominati nella seconda metà del verso.
+Krishna si identifica con la morte che tutto prende e con il sorgere degli esseri ancora da nascere. Tra i poteri femminili nomina fama, prosperità, parola, memoria, intelligenza, fermezza e perdono. Queste qualità hanno nomi femminili in sanscrito e personificazioni divine. La dichiarazione include sia la fine e l’inizio della vita sia i poteri distinti nominati nella seconda metà del verso.
 
 ## 10.35
 
@@ -441,6 +441,6 @@ La conclusione raccoglie il catalogo in un’unica affermazione complessiva. La 
 
 1. **Bhagavad Gita, capitolo 10, fonte sanscrita.** Il devanagari visualizzato e il suo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Traduzioni e commenti moderni a monte non sono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo X.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui sono scrittura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo X.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Commenti sanscriti tradizionali a Bhagavad Gita 10.6.** Shankara e Vishvanatha illustrano diversi raggruppamenti dei «quattro antichi» e dei Manu. Le loro letture classiche sono annotate nella spiegazione; la prosa è originale. [Commenti sanscriti originali](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Commenti sanscriti tradizionali a Bhagavad Gita 10.6.** Shankara e Vishvanatha illustrano diversi raggruppamenti dei «quattro antichi» e dei Manu. Le loro letture classiche sono annotate nella spiegazione; la prosa italiana traduce l’originale inglese. [Commenti sanscriti originali](https://www.bhagavadgita.eu/en/?p=4284).

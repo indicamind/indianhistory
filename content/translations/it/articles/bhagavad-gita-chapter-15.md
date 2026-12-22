@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, capitolo 15: l’albero e la persona suprema'
-excerpt: 'Una resa originale del significato e una spiegazione contestuale di ogni verso sull’albero dell’esistenza mondana, sul sé vivente e sulla persona suprema.'
+excerpt: 'Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso sull’albero dell’esistenza mondana, sul sé vivente e sulla persona suprema.'
 scriptureChapterFor: bhagavad-gita
 chapter: 15
 tags:
@@ -13,7 +13,7 @@ sourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026
 
 Krishna descrive l’esistenza mondana come un albero di ashvattha capovolto e ordina di reciderlo con l’arma del non attaccamento. Spiega la relazione del sé vivente con lui, il suo passaggio tra i corpi e la sua presenza nel sole, nella terra, nel cibo e nella memoria. Il capitolo si conclude distinguendo il perituro, l’imperituro e la Persona suprema.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–5]
+Ogni **Significato** traduce in italiano il significato inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–5]
 
 ## 15.1
 
@@ -217,9 +217,9 @@ Krishna chiama questo l’insegnamento segretissimo. Comprenderlo rende una pers
 
 ## Fonti
 
-1. **Bhagavad Gita, capitolo 15, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni a monte non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capitolo 15, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XV.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XV.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
 
 3. **Shankara e Ramanuja su 15.7.** I loro commenti sanscriti originali spiegano la parola *amsha* e la relazione tra il sé vivente e il divino in modi diversi. [Testo sanscrito e commenti su 15.7](https://www.bhagavadgita.eu/en/?p=5062).
 

@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, capitolo 14: le tre qualità della natura'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di ogni verso
+  Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso
   sulle qualità della natura e sulla libertà oltre di esse.
 scriptureChapterFor: bhagavad-gita
 chapter: 14
@@ -15,7 +15,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna descrive come sattva, rajas e tamas sorgano dalla natura e leghino l’imperituro sé incarnato. Distingue i loro effetti nella condotta, nella conoscenza e nella rinascita, poi spiega la liberazione dai guna. Arjuna chiede come riconoscere chi è andato oltre di essi. Krishna risponde con le qualità di quella persona e con la devozione incrollabile verso di lui.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–3]
+Ogni **Significato** traduce in italiano il significato inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–3]
 
 ## 14.1
 
@@ -65,7 +65,7 @@ Sattva, rajas e tamas sono le qualità nate dalla natura. Esse legano l’imperi
 
 ### Spiegazione
 
-Sattva, rajas e tamas sono le tre qualità nate dalla natura. Esse legano il sé imperituro all’esistenza corporea. I versi seguenti distinguono i loro legami: sattva lega attraverso la felicità e la conoscenza, rajas attraverso l’azione, e tamas attraverso la negligenza, la pigrizia e il sonno. L’imperituro essere del sé non lo libera di per sé da questi attaccamenti.
+Sattva, rajas e tamas sono le tre qualità nate dalla natura. Esse legano il sé imperituro all’esistenza corporea. I versi seguenti distinguono i loro legami: sattva lega attraverso la felicità e la conoscenza, rajas attraverso l’azione, e tamas attraverso la negligenza, la pigrizia e il sonno. Il fatto che il sé sia imperituro non lo libera di per sé da questi attaccamenti.
 
 ## 14.6
 
@@ -161,7 +161,7 @@ Se sattva predomina al momento della morte, il sé incarnato raggiunge i mondi p
 
 ### Significato
 
-Morendo in rajas, si nasce tra coloro che sono attaccati all’azione; morendo in tamas, si nasce in forme di nascita illuse.
+Morendo in rajas, si nasce tra coloro che sono attaccati all’azione; morendo in tamas, si nasce in forme di nascita segnate dall’illusione.
 
 ### Spiegazione
 
@@ -289,8 +289,8 @@ Krishna spiega perché la devozione verso di lui possa condurre oltre le qualit�
 
 ## Fonti
 
-1. **Bhagavad Gita, capitolo 14, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni a monte non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capitolo 14, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XIV.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XIV.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
 
 3. **Shankara e Ramanuja su 14.27.** I commenti sanscriti originali forniscono spiegazioni diverse di Krishna come fondamento di Brahman e della liberazione. [Testo sanscrito e commenti su 14.27](https://www.bhagavadgita.eu/en/?p=4970).

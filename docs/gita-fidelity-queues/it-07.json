@@ -9,7 +9,7 @@
   "reviewedAtSourceCommit": "bb70030eee24b8df5cd776fc4bd07b41c93f36d7",
   "completeProseCompared": true,
   "comparedVersePairs": 30,
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "reviewedParts": [
     "title",
@@ -79,5 +79,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting it Chapter7."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, all generated payloads, actual scripture/search services, social previews, local HTTP and installed-reader rendering. Do not count before verification.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "ff91ddc3ae11412ee83213a9d41ee53a4961f8387151c8e7a2ab0285bdd252aa",
+  "correctionsAppliedAtCommitBaseline": "757c7399eb6318050c046f739c335b1e2f7f1a07"
 }

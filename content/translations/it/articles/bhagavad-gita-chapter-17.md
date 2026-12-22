@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, capitolo 17: fede, disciplina e dono'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di ogni verso
+  Una traduzione dei significati originali inglesi e delle spiegazioni contestuali di ogni verso
   su fede, cibo, sacrificio, austerità, dono e Om Tat Sat.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
@@ -15,7 +15,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna chiede quale sia la fede di coloro che compiono il culto senza seguire le regole scritturali. Krishna descrive tre tipi di fede e classifica il culto, il cibo, il sacrificio, l’austerità e il dono secondo sattva, rajas e tamas. Il capitolo si conclude con Om Tat Sat e con la dichiarazione che il sacrificio, i doni e le austerità compiuti senza fede sono asat e non portano alcun frutto né qui né nell’aldilà.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–3]
+Ogni **Significato** traduce in italiano il significato inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori nominati vengono distinte quando divergono. [1–3]
 
 ## 17.1
 
@@ -61,7 +61,7 @@ Le persone sattviche adorano gli dèi. Le persone rajasiche adorano gli yaksha e
 
 ### Significato
 
-Coloro che praticano terribili austerità non prescritte dalle scritture, unite a finzione ed ego, e spinte dalla forza del desiderio e dell’attaccamento—
+Coloro che praticano terribili austerità non prescritte dalle scritture, uniti a finzione ed ego, e spinti dalla forza del desiderio e dell’attaccamento—
 
 ### Spiegazione
 
@@ -91,11 +91,11 @@ Il cibo preferito, il sacrificio, l’austerità e il dono hanno ciascuno tre fo
 
 ### Significato
 
-I cibi che accrescono la vita, la vitalità, la forza, la salute, la felicità e la soddisfazione, e che sono succosi, nutrienti, sostenitori e gradevoli, sono cari a coloro che hanno disposizione sattvica.
+I cibi che accrescono la vita, la vitalità, la forza, la salute, la felicità e la soddisfazione, e che sono succosi, nutrienti, sostanziosi e gradevoli, sono cari a coloro che hanno disposizione sattvica.
 
 ### Spiegazione
 
-Le persone sattviche preferiscono cibi che accrescono la vita, la vitalità, la forza, la salute, la felicità e la soddisfazione. Questi cibi sono succosi, nutrienti, sostenitori e gradevoli. Krishna ne indica sia le qualità sia gli effetti. Il loro carattere nutriente e fortificante corrisponde alla purezza e al benessere associati a sattva nella trattazione delle tre qualità.
+Le persone sattviche preferiscono cibi che accrescono la vita, la vitalità, la forza, la salute, la felicità e la soddisfazione. Questi cibi sono succosi, nutrienti, sostanziosi e gradevoli. Krishna ne indica sia le qualità sia gli effetti. Il loro carattere nutriente e fortificante corrisponde alla purezza e al benessere associati a sattva nella trattazione delle tre qualità.
 
 ## 17.9
 
@@ -151,11 +151,11 @@ Un sacrificio tamasico manca della procedura prescritta, della distribuzione di 
 
 ### Significato
 
-Onorare gli dèi, i nati due volte, i maestri e i saggi; purezza, rettitudine, brahmacharya e non-violenza—queste sono chiamate austerità del corpo.
+Onorare gli dèi, i nati due volte, i maestri e i saggi; purezza, schiettezza, brahmacharya e non-violenza—queste sono chiamate austerità del corpo.
 
 ### Spiegazione
 
-L’austerità corporea comprende l’onorare gli dèi, i nati due volte, i maestri e i saggi. “Nati due volte” denota le classi dei Brahmana, Kshatriya e Vaishya ammesse all’iniziazione vedica. Purezza, rettitudine, *brahmacharya* o continenza sessuale e non-violenza completano l’elenco. Krishna definisce così la disciplina corporea attraverso culto, rispetto, pulizia e ritegno, prima di passare alle discipline della parola e della mente.
+L’austerità corporea comprende l’onorare gli dèi, i nati due volte, i maestri e i saggi. “Nati due volte” denota le classi dei Brahmana, Kshatriya e Vaishya ammesse all’iniziazione vedica. Purezza, schiettezza, *brahmacharya* o continenza sessuale e non-violenza completano l’elenco. Krishna definisce così la disciplina corporea attraverso culto, rispetto, pulizia e ritegno, prima di passare alle discipline della parola e della mente.
 
 ## 17.15
 
@@ -299,8 +299,8 @@ Offerte, doni, austerità e altri atti compiuti senza fede sono chiamati asat. K
 
 ## Fonti
 
-1. **Bhagavad Gita, capitolo 17, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni a monte non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
+1. **Bhagavad Gita, capitolo 17, fonte sanscrita.** Il devanagari visualizzato e il relativo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta di origine non vengono importati. [Fonte sanscrita fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XVII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati sono testi originali basati sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo XVII.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
 
 3. **Commenti sanscriti classici su 17.23.** L’Om iniziale, la triplice designazione e la sua relazione con le pratiche vediche sono verificati sul verso sanscrito e sulla discussione dei commentatori. [Bhagavadgita.eu, 17.23](https://www.bhagavadgita.eu/en/?p=5307).

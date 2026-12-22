@@ -38,7 +38,7 @@
   "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-08.md",
   "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
   "translationSha256BeforeCorrections": "2fb912bf6cf251da3bcd98a20175c6ac058a83d4841c36cb440e4c9699e658d4",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -130,5 +130,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "2b5939ecd244f62a36079bed64da6ba1c00c262646a08a2df773f3f031dedf5d",
+  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a"
 }

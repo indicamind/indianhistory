@@ -38,7 +38,7 @@
   "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-17.md",
   "englishSha256": "14f228da274523bd1e932deb61bdfa963559672b98fc97865dd16cce4fad6be5",
   "translationSha256BeforeCorrections": "8656622418d1f9f410eeb921165271027c32c361aa1db68c5bf333bd8e70f132",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -145,5 +145,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "fd972dae7c67cb92993d2f62aa4413554059f3e2610b08206af8b5b3d11928be",
+  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a"
 }

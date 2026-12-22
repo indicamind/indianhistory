@@ -14056,14 +14056,14 @@
     "language": "ko",
     "chapter": 1,
     "completedRanges": [
-      "complete metadata/introduction comparison",
-      "all47 complete Meaning/Explanation pairs",
-      "all3 complete Sources",
-      "SHA-bound correction queue saved"
+      "all18 complete metadata/introduction comparisons",
+      "all701 full Meaning/Explanation pairs",
+      "all18 complete Sources sections",
+      "all217 exact correction operations applied"
     ],
     "remainingRanges": [
-      "apply queued corrections",
-      "commit corrected source first then verify"
+      "commit corrected source first",
+      "verify full current-source website and offline reader before counting"
     ],
     "countedAsReviewed": false,
     "additionalComparedUncountedChapters": [
@@ -14085,7 +14085,11 @@
       17,
       18
     ],
-    "nextUncomparedChapter": null
+    "nextUncomparedChapter": null,
+    "nextUncomparedEdition": {
+      "language": "vi",
+      "chapter": 1
+    }
   },
   "validation": {
     "translationCheck": {
@@ -16926,7 +16930,7 @@
     "reviewedVersePairs": 21030,
     "remainingVersePairs": 2804
   },
-  "validationStatus": "Current checkpoint: all 18 Kashmiri Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `4ea1af06db`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 32,104 website searches, 16,052 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Kashmiri chapters. Installed Chrome with networking disabled renders all 701 Kashmiri verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Native Chrome reported a teardown-watchdog exit after successful functional checks; its host shutdown is not claimed clean. Review totals are 540 manuscripts and 21,030 pairs, leaving 72 manuscripts and 2,804 pairs in Korean, Vietnamese, Malay and Swahili. Thirty of 34 editions have complete full prose comparisons; the full goal remains active. All ten earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Korean Chapters 1–18 now have complete prose comparisons covering 701 full verse pairs, with all metadata, introductions and Sources. Exact corrections are queued; the manuscripts remain unchanged and uncounted. The full Korean prose comparison is complete; next apply the corrections, commit corrected source, then verify before counting.",
+  "validationStatus": "Current checkpoint: all 18 Kashmiri Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `4ea1af06db`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 32,104 website searches, 16,052 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Kashmiri chapters. Installed Chrome with networking disabled renders all 701 Kashmiri verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Native Chrome reported a teardown-watchdog exit after successful functional checks; its host shutdown is not claimed clean. Review totals are 540 manuscripts and 21,030 pairs, leaving 72 manuscripts and 2,804 pairs in Korean, Vietnamese, Malay and Swahili. Thirty of 34 editions have complete full prose comparisons; the full goal remains active. All ten earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Korean Chapters 1–18 now have complete prose comparisons covering all701 full verse pairs, metadata, introductions and Sources. All217 exact correction operations (277 occurrences) have been applied. Corrected source must be committed before full current-source website/offline verification; these18 chapters remain uncounted. The next unstarted edition is Vietnamese, beginning with Chapter1.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -19523,10 +19527,11 @@
       "comparedVersePairs": 47,
       "queueFile": "docs/gita-fidelity-queues/ko-01.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "c4cd678e058c1a8579f861cf9159695d548bcb814740c76babcc3954db4bd589"
     },
     {
       "language": "ko",
@@ -19536,10 +19541,11 @@
       "comparedVersePairs": 72,
       "queueFile": "docs/gita-fidelity-queues/ko-02.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "aadfc5c807f1b1c8344752f807516843b2b4c0fdb2197519c05c9e4fb3a86e43"
     },
     {
       "language": "ko",
@@ -19549,10 +19555,11 @@
       "comparedVersePairs": 43,
       "queueFile": "docs/gita-fidelity-queues/ko-03.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "88656f550c490a8814083f27c91ae5ad803ac21f617d935812d83578776463e8"
     },
     {
       "language": "ko",
@@ -19562,10 +19569,11 @@
       "comparedVersePairs": 42,
       "queueFile": "docs/gita-fidelity-queues/ko-04.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "db1d81ca24fc4cfa737b0e09a342cd49dcd7513b6cb45c690a492b08eb27b503"
     },
     {
       "language": "ko",
@@ -19575,10 +19583,11 @@
       "comparedVersePairs": 29,
       "queueFile": "docs/gita-fidelity-queues/ko-05.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "4b524e76159c5109eb2c6bf4de7ae152b4a98ee8cad48d9743997a41eef899d3"
     },
     {
       "language": "ko",
@@ -19588,10 +19597,11 @@
       "comparedVersePairs": 47,
       "queueFile": "docs/gita-fidelity-queues/ko-06.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "4b4b3643a8f84ed5619fee986f33ddd978e3948bb5a7ef7593a6dda618c56543"
     },
     {
       "language": "ko",
@@ -19601,10 +19611,11 @@
       "comparedVersePairs": 30,
       "queueFile": "docs/gita-fidelity-queues/ko-07.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "082f8eeb180dfac9e88f6ea6ca5125c00fbb99bb9caa465be42504568d47a271"
     },
     {
       "language": "ko",
@@ -19614,10 +19625,11 @@
       "comparedVersePairs": 28,
       "queueFile": "docs/gita-fidelity-queues/ko-08.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "2b5939ecd244f62a36079bed64da6ba1c00c262646a08a2df773f3f031dedf5d"
     },
     {
       "language": "ko",
@@ -19627,10 +19639,11 @@
       "comparedVersePairs": 34,
       "queueFile": "docs/gita-fidelity-queues/ko-09.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "3f8775fc7716a9471581241a1da9024e8fa9bd01cfa9026982e52926d3e4f415"
     },
     {
       "language": "ko",
@@ -19640,10 +19653,11 @@
       "comparedVersePairs": 42,
       "queueFile": "docs/gita-fidelity-queues/ko-10.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "0efba9c3f9afb4f2647ff26938b52edf86e692c65ec787a12e157f269a8888cd"
     },
     {
       "language": "ko",
@@ -19653,10 +19667,11 @@
       "comparedVersePairs": 55,
       "queueFile": "docs/gita-fidelity-queues/ko-11.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "b4e45cc61857fe261c6767dd49e9ed27788ae10e1eb0781ae13c80793998bfae"
     },
     {
       "language": "ko",
@@ -19666,10 +19681,11 @@
       "comparedVersePairs": 20,
       "queueFile": "docs/gita-fidelity-queues/ko-12.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "93ade623800aaccd24caa591b9e86f7e5725bbf64d31d17d10beb4182e02f926"
     },
     {
       "language": "ko",
@@ -19679,10 +19695,11 @@
       "comparedVersePairs": 35,
       "queueFile": "docs/gita-fidelity-queues/ko-13.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "6dfa25a729f7a9f88f2823a8582dd749ec2925daf0bae46d57857242870c1f2e"
     },
     {
       "language": "ko",
@@ -19692,10 +19709,11 @@
       "comparedVersePairs": 27,
       "queueFile": "docs/gita-fidelity-queues/ko-14.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "796cddd99fdc2c7ae44c41e1f9abb50849ec54ed544881fb39d2a468ee3a0c8c"
     },
     {
       "language": "ko",
@@ -19705,10 +19723,11 @@
       "comparedVersePairs": 20,
       "queueFile": "docs/gita-fidelity-queues/ko-15.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "22282f8642559335bb6bf5bf844cfc7286833a1fdf2f3946651948f69edbdf21"
     },
     {
       "language": "ko",
@@ -19718,10 +19737,11 @@
       "comparedVersePairs": 24,
       "queueFile": "docs/gita-fidelity-queues/ko-16.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "618a3e7d368c23733c5b4227d9ab777423065bb8723b64b6eb544782925e4937"
     },
     {
       "language": "ko",
@@ -19731,10 +19751,11 @@
       "comparedVersePairs": 28,
       "queueFile": "docs/gita-fidelity-queues/ko-17.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "fd972dae7c67cb92993d2f62aa4413554059f3e2610b08206af8b5b3d11928be"
     },
     {
       "language": "ko",
@@ -19744,10 +19765,11 @@
       "comparedVersePairs": 78,
       "queueFile": "docs/gita-fidelity-queues/ko-18.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "34c46bc7bf9a460a9e97f62221e1c62f37d43bab755b1083407cfada165ac116"
     }
   ],
   "hebrewEdition": {
@@ -20651,26 +20673,7 @@
     ],
     "comparedVersePairs": 701,
     "verifiedChapters": [],
-    "uncorrectedUnverifiedChapters": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-    ],
+    "uncorrectedUnverifiedChapters": [],
     "pendingVersePairs": 701,
     "countedAsAdditionalReviewedManuscripts": 0,
     "queueFiles": [
@@ -20693,6 +20696,66 @@
       "docs/gita-fidelity-queues/ko-17.json",
       "docs/gita-fidelity-queues/ko-18.json"
     ],
-    "nextAction": "Apply all18 SHA-bound correction queues, commit corrected source first, then perform complete current-source website/offline verification before counting."
+    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the540-manuscript verified checkpoint until all gates pass.",
+    "correctionsApplied": true,
+    "correctedUnverifiedChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "sourceCorrectionOperations": 217,
+    "sourceCorrectionOccurrences": 277
+  },
+  "pendingVerification": {
+    "language": "ko",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "versePairs": 701,
+    "completeProseCompared": true,
+    "wholeEditionProseCompared": true,
+    "correctionsApplied": true,
+    "countedAsReviewed": false,
+    "verificationPassed": false,
+    "sourceCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a",
+    "expectedPostVerificationCounts": {
+      "reviewedManuscripts": 558,
+      "remainingManuscripts": 54,
+      "reviewedVersePairs": 21731,
+      "remainingVersePairs": 2103
+    },
+    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the540-manuscript verified checkpoint until all gates pass."
   }
 }

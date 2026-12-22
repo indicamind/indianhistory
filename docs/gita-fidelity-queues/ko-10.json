@@ -52,7 +52,7 @@
   "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-10.md",
   "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
   "translationSha256BeforeCorrections": "119aac73e4eb1ec5fa8822e60a42e3eca9d51384ca2a11bc25f57ce70d0744b4",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -207,5 +207,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "0efba9c3f9afb4f2647ff26938b52edf86e692c65ec787a12e157f269a8888cd",
+  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a"
 }

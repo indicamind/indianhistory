@@ -88,7 +88,7 @@
   "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-18.md",
   "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
   "translationSha256BeforeCorrections": "a861524878d81ad4c44851bcb4e89cf8f842ca07194dbe4692d8bfab8a966a54",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -253,5 +253,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "34c46bc7bf9a460a9e97f62221e1c62f37d43bab755b1083407cfada165ac116",
+  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a"
 }

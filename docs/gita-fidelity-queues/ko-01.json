@@ -57,7 +57,7 @@
   "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-01.md",
   "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
   "translationSha256BeforeCorrections": "efd6b3444ecfd168a9b2dc8cfe998c9f0b557e8c2c8182b7031e138af084c7da",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -90,7 +90,7 @@
     "Arjuna’s claims about women’s corruption, varna intermixture, ancestor offerings, family/social duties and hell1.40–44 are preserved literally and attributed to Arjuna. Aniyatam remains an indefinite duration rather than eternal.",
     "Three original source URLs, pinned revision, Unlicense,1882/VIII/I references and exclusion of upstream modern translations all retained. Three precise provenance clarifications are authored but unapplied. No other semantic departures found."
   ],
-  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting.",
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
   "comparedVersePairs": 47,
   "reviewedAtSourceCommit": "4ea1af06dbd69821f803903f5b8256fa03b3a491",
   "reviewedParts": [
@@ -100,5 +100,7 @@
     "complete introduction",
     "every full Meaning/Explanation pair",
     "complete Sources"
-  ]
+  ],
+  "translationSha256AfterCorrections": "c4cd678e058c1a8579f861cf9159695d548bcb814740c76babcc3954db4bd589",
+  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a"
 }

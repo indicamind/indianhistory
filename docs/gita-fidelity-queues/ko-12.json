@@ -30,7 +30,7 @@
   "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-12.md",
   "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
   "translationSha256BeforeCorrections": "c738baeb502576bdba07e5e05a471eceeae1a3a3511ff2433e6a26c0135b0437",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -74,5 +74,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "93ade623800aaccd24caa591b9e86f7e5725bbf64d31d17d10beb4182e02f926",
+  "correctionsAppliedAtCommitBaseline": "ee623fbdf91fa0fef68644bd1eed0a56ff49562a"
 }

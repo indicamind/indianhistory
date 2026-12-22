@@ -1,0 +1,81 @@
+{
+  "language": "tr",
+  "chapter": 15,
+  "versePairs": 20,
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationFile": "content/translations/tr/articles/bhagavad-gita-chapter-15.md",
+  "translationSha256BeforeCorrections": "858473d108d3f483811de4f8ff9a8d63aa89df70189010dab40a7bea95417655",
+  "reviewedAtSourceCommit": "4b8b02c37b8d74a44991a56deebfd2f47c2c0feb",
+  "completeProseCompared": true,
+  "comparedVersePairs": 20,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all20 complete Meaning/Explanation pairs",
+    "all5 complete Sources"
+  ],
+  "findings": [
+    "Directly compared metadata, full introduction, all20 complete Meaning and Explanation pairs, and all5 complete Sources against unchanged approved English in full ranges1–10/11–20. Applied corrections clarify English-intermediary provenance in excerpt, both methods and Source2; abode rather than an upper floor or tier15.6; realised perception15.11; and the major reversal15.18 in both Meaning and Explanation, where the source says higher even than the IMPERISHABLE but Turkish repeats higher than the PERISHABLE. Corrections applied; source commit and verification remain.",
+    "15.1–6 preserve enduring rather than eternal ashvattha, roots above and branches below, Vedic hymn leaves and the Veda-knowing claim. Branches extend above and below, gunas nourish them, sense objects are shoots, and further roots bind through action in the human world. The tree's full form, end, beginning and foundation cannot be grasped; the strong nonattachment weapon must nevertheless cut it. Refuge in the primal person follows cutting and leads to no return. All qualifications remain in15.5: pride and delusion absent, attachment conquered, constancy in the self, desires turned away, pleasure/pain opposites transcended. The supreme abode needs neither sun, moon nor fire and entails no return, distinguished from ordinary illuminated worlds.",
+    "15.7–11 preserve the eternal portion becoming the living self, mind as the sixth sense, and all capacities drawn from nature. Shankara's apparent division through limiting conditions of the partless supreme Self remains distinct from Ramanuja's real dependent constituent of the Lord [3]. The self transports senses and mind between bodies like wind carrying scents; all five perception capacities plus mind remain listed. Deluded people fail to perceive departure, remaining or experience associated with qualities; the eye of knowledge perceives them. Striving yogins perceive the inner self, while striving alone without preparation and discernment fails.",
+    "15.12–15 preserve Krishna's radiance in sun, moon and fire; entering earth to sustain beings; Soma identified here with the moon and nourishment of ALL plants through sap; universal digestive fire with both prana and apana and FOUR food types. Chewing, drinking, licking and sucking remain examples rather than an exclusive universal taxonomy, and Sources5 retains variation [5]. Krishna sits in every heart and is the source of memory, knowledge AND their loss. The text retains all-Veda knowability, maker of Vedanta and knower of the Vedas.",
+    "15.16–20 preserve the perishable as all beings and imperishable as the one standing unchanged. The identification is disputed: Shankara's unmanifest causal power, Ramanuja's bound/liberated selves, and other commentators' changing bodies/enduring experiencer stay distinct [4]. The highest person is ANOTHER, beyond BOTH categories, the supreme Self sustaining THREE worlds.15.18 must therefore explicitly say transcends the perishable and is higher EVEN THAN THE IMPERISHABLE, naming Krishna Purushottama; both erroneous Turkish repetitions are queued for correction. Undeluded knowledge of this supreme person entails knowing the whole and whole-being worship. Most secret teaching, wisdom and accomplishing what must be accomplished remain intact.",
+    "All5 Sources retain pinned Sanskrit revision c6fce39595445768876ddbb8d1268a9c935e1d2b, local transcription corrections, generated IAST, exclusion of upstream modern translations/commentary and Unlicense. Telang1882 SBEVIII ChapterXV remains a public-domain terminology/sequence comparison, not reproduced prose; English originals are translated into Turkish. Original Sanskrit comparisons15.7,15.16 and15.13–14 retain their specific distinctions. All6 URLs, numbers, citations, identifiers, sourceHash and textSourceHash are unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "her dizenin özgün anlam aktarımı\n  ve bağlamına uygun açıklaması.",
+      "after": "her dize için yazılmış özgün İngilizce anlam aktarımının\n  ve bağlamsal açıklamanın Türkçe çevirisi.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır.",
+      "after": "Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler.",
+      "after": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir.",
+      "occurrences": 1
+    },
+    {
+      "before": "Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır.",
+      "after": "Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir.",
+      "occurrences": 1
+    },
+    {
+      "before": "en yüce katım",
+      "after": "en yüce meskenim",
+      "occurrences": 1
+    },
+    {
+      "before": "en yüce katı",
+      "after": "en yüce meskeni",
+      "occurrences": 1
+    },
+    {
+      "before": "bu katı sıradan ışık",
+      "after": "bu meskeni sıradan ışık",
+      "occurrences": 1
+    },
+    {
+      "before": "yoginin gerçekleşmiş algısını",
+      "after": "yoginin idrakle kazandığı algıyı",
+      "occurrences": 1
+    },
+    {
+      "before": "yok olandan bile daha yüce",
+      "after": "yok olmayandan bile daha yüce",
+      "occurrences": 2
+    }
+  ],
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "58d5d4b294aa2d14e5a6ebee73ad8501f6b1c065fe18a8722aea5dd589b629c5",
+  "correctionsAppliedAtCommitBaseline": "4b8b02c37b8d74a44991a56deebfd2f47c2c0feb"
+}

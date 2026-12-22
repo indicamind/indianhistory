@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bölüm 17: inanç, disiplin ve bağış'
 excerpt: >-
-  İnanç, besin, kurban, çile, bağış ve Om Tat Sat üzerine her dizenin özgün anlam aktarımı
-  ve bağlamına uygun açıklaması.
+  İnanç, besin, kurban, çile, bağış ve Om Tat Sat üzerine her dize için yazılmış özgün İngilizce anlam aktarımının
+  ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 17
 tags:
@@ -15,7 +15,7 @@ sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 
 Arjuna, kutsal metin kurallarına uymadan ibadet edenlerin inancını sorar. Krishna üç tür inancı betimler; ibadet, besin, kurban, çile ve bağışı sattva, rajas ve tamas’a göre sınıflandırır. Bölüm, Om Tat Sat ile ve inanç olmaksızın yapılan kurban, bağış ve çilelerin asat olduğu ve ne burada ne de öte dünyada meyve verdiği bildirimiyle sona erer.
 
-Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 17.1
 
@@ -61,11 +61,11 @@ Sattvik insanlar tanrılara ibadet eder. Rajasik insanlar yakşalara ve rakşasa
 
 ### Anlam
 
-Kutsal metin tarafından öngörülmeyen, gösteriş ve benlikle birleşmiş, arzu ve bağlılık gücüyle yönlendirilen korkunç çileler uygulayan o kimseler—
+Kutsal metnin öngörmediği korkunç çileler uygulayan, gösteriş ve egoyla birleşmiş, arzu ve bağlılığın gücüyle yönlendirilen o kimseler—
 
 ### Açıklama
 
-Kınanan çileler, kutsal metin tarafından öngörülmeyen korkunç uygulamalardır. Bunları yerine getirenler gösteriş, benlik, arzu ve bağlılık tarafından yönlendirilir. Krishna, izleyen dizede bunların bedensel etkilerini betimlemeden önce güdülerini belirler. Bu uygulamalar, daha sonra doğru disiplin olarak tanımlanan bedensel, sözlü ve zihinsel çilelerden ayırt edilir.
+Kınanan çileler, kutsal metin tarafından öngörülmeyen korkunç uygulamalardır. Bunları yerine getirenler gösteriş, ego, arzu ve bağlılık tarafından yönlendirilir. Krishna, izleyen dizede bunların bedensel etkilerini betimlemeden önce güdülerini belirler. Bu uygulamalar, daha sonra doğru disiplin olarak tanımlanan bedensel, sözlü ve zihinsel çilelerden ayırt edilir.
 
 ## 17.6
 
@@ -75,7 +75,7 @@ Bedendeki öğeler topluluğuna ve bedenin içinde oturan bana da akılsızca ez
 
 ### Açıklama
 
-Böyle uygulayıcılar bedenin öğeler topluluğuna ve onun içinde oturan Krishna’nın kendisine eziyet eder. Onları akılsız ve asurik kararlılığa sahip olarak adlandırır. Kınama hem yetkisiz çileye hem de bunun bedene ve içeride oturan Rab’be verdiği zarara ilişkindir. Bu, uygulamalarını güdüleyen gösteriş, benlik ve arzu anlatımını izler.
+Böyle uygulayıcılar bedenin öğeler topluluğuna ve onun içinde oturan Krishna’nın kendisine eziyet eder. Onları akılsız ve asurik kararlılığa sahip olarak adlandırır. Kınama hem yetkisiz çileye hem de bunun bedene ve içeride oturan Rab’be verdiği zarara ilişkindir. Bu, uygulamalarını güdüleyen gösteriş, ego ve arzu anlatımını izler.
 
 ## 17.7
 
@@ -91,11 +91,11 @@ Tercih edilen besin, kurban, çile ve bağışın her biri sattva, rajas ve tama
 
 ### Anlam
 
-Yaşamı, canlılığı, gücü, sağlığı, mutluluğu ve hoşnutluğu artıran; özlü, besleyici, destekleyici ve hoşa giden besinler sattvik yaradılışa sahip olanlarca sevilir.
+Yaşamı, canlılığı, gücü, sağlığı, mutluluğu ve hoşnutluğu artıran; sulu, besleyici, destekleyici ve hoşa giden besinler sattvik yaradılışa sahip olanlarca sevilir.
 
 ### Açıklama
 
-Sattvik insanlar yaşamı, canlılığı, gücü, sağlığı, mutluluğu ve hoşnutluğu artıran besinleri tercih eder. Bu besinler özlü, besleyici, destekleyici ve hoşa gidendir. Krishna hem niteliklerini hem de etkilerini verir. Bunların besleyici ve güçlendirici niteliği, üç nitelik anlatımında sattva ile ilişkilendirilen arılık ve esenliğe karşılık gelir.
+Sattvik insanlar yaşamı, canlılığı, gücü, sağlığı, mutluluğu ve hoşnutluğu artıran besinleri tercih eder. Bu besinler sulu, besleyici, destekleyici ve hoşa gidendir. Krishna hem niteliklerini hem de etkilerini verir. Bunların besleyici ve güçlendirici niteliği, üç nitelik anlatımında sattva ile ilişkilendirilen arılık ve esenliğe karşılık gelir.
 
 ## 17.9
 
@@ -145,17 +145,17 @@ Fakat ödülü gözetilerek ya da gösteriş uğruna sunulan kurban rajasiktir. 
 
 ### Açıklama
 
-Tamasik bir kurbanda öngörülen yöntem, besin dağıtımı, mantralar, görevlilere armağanlar ve inanç eksiktir. Besin dağıtımı ve görevlilerin armağanları olan *dakshina*, doğru kurbanın belirtilen parçalarıdır. Bunların eksikliği, kutsal okuma ve inanç yokluğuyla birlikte sıralanır. Krishna bu gereklilikleri eksik olan kurbanı tamasik olarak sınıflandırır.
+Tamasik bir kurbanda öngörülen yöntem, besin dağıtımı, mantralar, görevlilere armağanlar ve inanç eksiktir. Besin dağıtımı ve görevlilere verilen armağanlar olan *dakshina*, doğru kurbanın belirtilen parçalarıdır. Bunların eksikliği, kutsal okuma ve inanç yokluğuyla birlikte sıralanır. Krishna bu gereklilikleri eksik olan kurbanı tamasik olarak sınıflandırır.
 
 ## 17.14
 
 ### Anlam
 
-Tanrıları, iki kez doğmuşları, öğretmenleri ve bilgeleri onurlandırmak; arılık, doğruluk, brahmacharya ve zarar vermeme—bunlar bedenin çilesi olarak adlandırılır.
+Tanrıları, iki kez doğmuşları, öğretmenleri ve bilgeleri onurlandırmak; arılık, açık ve dosdoğru davranış, brahmacharya ve zarar vermeme—bunlar bedenin çilesi olarak adlandırılır.
 
 ### Açıklama
 
-Bedensel çile tanrıları, iki kez doğmuşları, öğretmenleri ve bilgeleri onurlandırmayı içerir. “İki kez doğmuş”, Vedik giriş törenine hak kazanan Brahmin, Kşatriya ve Vaişya sınıflarını ifade eder. Arılık, doğruluk, *brahmacharya* ya da cinsel perhiz ve zarar vermeme listeyi tamamlar. Böylece Krishna, söz ve zihin disiplinlerine geçmeden önce bedensel disiplini ibadet, saygı, temizlik ve ölçülülük üzerinden tanımlar.
+Bedensel çile tanrıları, iki kez doğmuşları, öğretmenleri ve bilgeleri onurlandırmayı içerir. “İki kez doğmuş”, Vedik giriş törenine hak kazanan Brahmin, Kşatriya ve Vaişya sınıflarını ifade eder. Arılık, açık ve dosdoğru davranış, *brahmacharya* ya da cinsel perhiz ve zarar vermeme listeyi tamamlar. Böylece Krishna, söz ve zihin disiplinlerine geçmeden önce bedensel disiplini ibadet, saygı, temizlik ve ölçülülük üzerinden tanımlar.
 
 ## 17.15
 
@@ -175,7 +175,7 @@ Zihnin dinginliği, yumuşaklık, sessizlik, özdenetim ve niyetin arılığı�
 
 ### Açıklama
 
-Zihinsel çile dinginlik, yumuşaklık, sessizlik, özdenetim ve niyetin arılığından oluşur. Sessizliğin buraya dahil edilmesi, onu sözün yokluğunun yanı sıra ağırbaşlılık ve düşüncenin dizginlenmesiyle de ilişkilendirir. Bu nitelikler beden, söz ve zihin yoluyla çilenin üçlü anlatımını tamamlar. Sonraki dize bunların uygulanmasını inanca ve sonuç arzusuna göre sınıflandırır.
+Zihinsel çile dinginlik, yumuşaklık, sessizlik, özdenetim ve niyetin arılığından oluşur. Sessizliğin buraya dahil edilmesi, onu sözün yokluğunun yanı sıra zihinsel sükûnet ve düşüncenin dizginlenmesiyle de ilişkilendirir. Bu nitelikler beden, söz ve zihin yoluyla çilenin üçlü anlatımını tamamlar. Sonraki dize bunların uygulanmasını inanca ve sonuç arzusuna göre sınıflandırır.
 
 ## 17.17
 
@@ -191,11 +191,11 @@ Beden, söz ve zihnin üç çilesi, disiplinli kimseler bunları derin bir inan�
 
 ### Anlam
 
-Tanınma, onur ve saygı görmek için ve gösterişle uygulanan çilenin burada rajasik olduğu bildirilir: o kararsız ve geçicidir.
+Tanınma, onur ve saygı görmek için ve gösterişle uygulanan çilenin burada rajasik olduğu bildirilir: o istikrarsız ve geçicidir.
 
 ### Açıklama
 
-Tanınma, onur ya da saygı elde etmek için uygulanan veya gösterişle yapılan çile rajasiktir. Krishna onu kararsız ve geçici olarak adlandırır. Amaçlanan ödül, sattvik çiledeki ödül aramama durumunun aksine başkalarının saygısıdır. Sınıflandırma bu güdülere ve çilenin aracılığıyla yapıldığı gösterişe dayanır.
+Tanınma, onur ya da saygı elde etmek için uygulanan veya gösterişle yapılan çile rajasiktir. Krishna onu istikrarsız ve geçici olarak adlandırır. Amaçlanan ödül, sattvik çiledeki ödül aramama durumunun aksine başkalarının saygısıdır. Sınıflandırma bu güdülere ve çilenin aracılığıyla yapıldığı gösterişe dayanır.
 
 ## 17.19
 
@@ -295,12 +295,12 @@ Kurban, çile ve bağıştaki kararlılık Sat olarak adlandırılır. Bunların
 
 ### Açıklama
 
-İnanç olmaksızın yapılan sunular, bağışlar, çileler ve diğer eylemler asat olarak adlandırılır. Krishna bunların hem ölümden sonra hem de bu yaşamda değerini reddeder. Bu nedenle inanç, daha önce ayırt edilen uymalar ve güdülerle birlikte bu eylemlerin etkinliği için bir gerekliliktir. Bölüm, o inanç yok olduğunda dinsel edime ne olduğunu bildirerek sona erer.
+İnanç olmaksızın yapılan sunular, bağışlar, çileler ve diğer eylemler asat olarak adlandırılır. Krishna bunların hem ölümden sonra hem de bu yaşamda değerini reddeder. Bu nedenle inanç, daha önce ayırt edilen uymalar ve güdülerle birlikte bu eylemlerin etkinliği için bir gerekliliktir. Bölüm, o inanç bulunmadığında dinsel edime ne olduğunu bildirerek sona erer.
 
 ## Kaynaklar
 
 1. **Bhagavad Gita, Bölüm 17, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST aktarımı, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XVII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır. [Bölüm XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XVII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
 
 3. **17.23 üzerine klasik Sanskritçe yorumlar.** Başlangıçtaki Om, üçlü adlandırma ve bunun Vedik uygulamalarla ilişkisi Sanskritçe dize ve yorum tartışmasıyla karşılaştırılarak doğrulanmıştır. [Bhagavadgita.eu, 17.23](https://www.bhagavadgita.eu/en/?p=5307).

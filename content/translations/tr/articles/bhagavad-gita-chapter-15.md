@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bölüm 15: ağaç ve en yüce kişi'
 excerpt: >-
-  Dünyevi varoluş ağacı, yaşayan benlik ve en yüce kişi hakkındaki her dizenin özgün anlam aktarımı
-  ve bağlamına uygun açıklaması.
+  Dünyevi varoluş ağacı, yaşayan benlik ve en yüce kişi hakkındaki her dize için yazılmış özgün İngilizce anlam aktarımının
+  ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 15
 tags:
@@ -15,7 +15,7 @@ sourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026
 
 Krishna, dünyevi varoluşu ters dönmüş bir ashvattha ağacı olarak betimler ve onun bağlanmama silahıyla kesilmesini buyurur. Yaşayan benliğin kendisiyle ilişkisini, bedenler arasındaki geçişini ve kendisinin güneşteki, topraktaki, besindeki ve bellekteki varlığını açıklar. Bölüm; yok olanı, yok olmayanı ve en yüce Kişi’yi birbirinden ayırarak sona erer.
 
-Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–5]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–5]
 
 ## 15.1
 
@@ -71,11 +71,11 @@ Yok olmayan duruma kibir ve yanılsamadan arınmış, bağlanmayı yenmiş, benl
 
 ### Anlam
 
-Ne güneş aydınlatır orayı, ne ay ne de ateş. Oraya ulaşan geri dönmez: benim en yüce katım orasıdır.
+Ne güneş aydınlatır orayı, ne ay ne de ateş. Oraya ulaşan geri dönmez: benim en yüce meskenim orasıdır.
 
 ### Açıklama
 
-Krishna’nın en yüce katı ne güneş, ne ay ne de ateş tarafından aydınlatılır. Oraya ulaşanlar geri dönmez. Dize, bu katı sıradan ışık kaynaklarına bağımlı dünyadan ayırır ve onu yinelenen doğumun ötesindeki hedef olarak tanımlar. Bölüm daha sonra dünyevi ışıkların parlaklığını Krishna’nın kendisine atfeder.
+Krishna’nın en yüce meskeni ne güneş, ne ay ne de ateş tarafından aydınlatılır. Oraya ulaşanlar geri dönmez. Dize, bu meskeni sıradan ışık kaynaklarına bağımlı dünyadan ayırır ve onu yinelenen doğumun ötesindeki hedef olarak tanımlar. Bölüm daha sonra dünyevi ışıkların parlaklığını Krishna’nın kendisine atfeder.
 
 ## 15.7
 
@@ -125,7 +125,7 @@ Yanılsama içindekiler, benlik bir bedenden ayrıldığında, orada kaldığın
 
 ### Açıklama
 
-Çaba gösteren yogiler benliği kendi içlerinde yerleşik olarak görürler. Benlikleri hazırlanmamış ve anlayışları yetersiz olanlar ise çaba gösterseler bile onu görmezler. Bu nedenle çabaya, öz-bilgi için gereken hazırlık ve ayırt etme gücü eşlik etmelidir. Krishna, yoginin gerçekleşmiş algısını bu hazırlıktan yoksun başarısız çabadan ayırır.
+Çaba gösteren yogiler benliği kendi içlerinde yerleşik olarak görürler. Benlikleri hazırlanmamış ve anlayışları yetersiz olanlar ise çaba gösterseler bile onu görmezler. Bu nedenle çabaya, öz-bilgi için gereken hazırlık ve ayırt etme gücü eşlik etmelidir. Krishna, yoginin idrakle kazandığı algıyı bu hazırlıktan yoksun başarısız çabadan ayırır.
 
 ## 15.12
 
@@ -191,11 +191,11 @@ En yüksek kişi hem yok olandan hem de yok olmayandan ayrıdır. Krishna onu, �
 
 ### Anlam
 
-Yok olanı aştığım ve yok olandan bile daha yüce olduğum için dünyada ve Veda’da en yüce kişi olarak övülürüm.
+Yok olanı aştığım ve yok olmayandan bile daha yüce olduğum için dünyada ve Veda’da en yüce kişi olarak övülürüm.
 
 ### Açıklama
 
-Krishna, yok olanı aştığı ve yok olandan bile daha yüce olduğu için kendisini en yüce kişi, *Purushottama* olarak tanımlar. Bu unvanın dünyada ve Veda’da tanındığını bildirir. Dize, Krishna’yı üçünün en yükseği olarak adlandırarak yok olan, yok olmayan ve en yüce kişi arasındaki ayrımı tamamlar.
+Krishna, yok olanı aştığı ve yok olmayandan bile daha yüce olduğu için kendisini en yüce kişi, *Purushottama* olarak tanımlar. Bu unvanın dünyada ve Veda’da tanındığını bildirir. Dize, Krishna’yı üçünün en yükseği olarak adlandırarak yok olan, yok olmayan ve en yüce kişi arasındaki ayrımı tamamlar.
 
 ## 15.19
 
@@ -221,7 +221,7 @@ Krishna buna en gizli öğreti der. Onu anlamak kişiyi bilge kılar ve yapılma
 
 1. **Bhagavad Gita, Bölüm 15, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST aktarımı, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XV.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır. [Bölüm XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XV.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).
 
 3. **15.7 üzerine Shankara ve Ramanuja.** Özgün Sanskritçe yorumları, *amsha* sözcüğünü ve yaşayan benlik ile ilahi arasındaki ilişkiyi farklı şekillerde açıklar. [15.7 üzerine Sanskritçe metin ve yorumlar](https://www.bhagavadgita.eu/en/?p=5062).
 

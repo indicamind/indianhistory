@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "075d8670d43a6cba3e87e0950e5d8183205ef79b",
   "completeProseCompared": true,
   "comparedVersePairs": 42,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all3 complete Sources"
   ],
   "findings": [
-    "Directly compared metadata, complete introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–11/12–22/23–33/34–42. Proposed corrections clarify English-intermediary provenance excerpt/Explanation method/Sources2–3; introduction catalogue scope; HIGHEST superlatives10.1/12/15; ancestry relative clause applies to all named progenitors10.6; agreement10.9/12/22/33; SAME devotees with BOTH dedication and loving worship10.10; recitation rather than unspecific repetition10.25; QUALIFIED rather than registered recognition of desire10.28; grammatical COORDINATE compound rather than administrative coordination10.33; powers arise FROMRADIANCE rather than a confused reflexive source and EXHAUSTIVE rather than consumer measure10.41. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared metadata, complete introduction, all42 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–11/12–22/23–33/34–42. Applied corrections clarify English-intermediary provenance excerpt/Explanation method/Sources2–3; introduction catalogue scope; HIGHEST superlatives10.1/12/15; ancestry relative clause applies to all named progenitors10.6; agreement10.9/12/22/33; SAME devotees with BOTH dedication and loving worship10.10; recitation rather than unspecific repetition10.25; QUALIFIED rather than registered recognition of desire10.28; grammatical COORDINATE compound rather than administrative coordination10.33; powers arise FROMRADIANCE rather than a confused reflexive source and EXHAUSTIVE rather than consumer measure10.41. Corrections applied; source commit and verification remain.",
     "10.1–10.11 retain HIGHESTWORD delightedLISTENING welfareMOTIVE; GODSHOSTSGREATSAGES NOHISORIGINknowledge becauseHETHEIRORIGIN allways;10.3 UNBORN BEGINNINGLESS LORDWORLDS→NODELUSION ALLWRONGDOINGFREED Meaning vs SINSBIND Explanation.10.4 fullunderstanding KNOWLEDGE delusionFREE patienceTRUTH senseCONTROL mindCALM pleasurePAIN becomingPASSING fearFEARLESS and10.5 NONHARM EQUALITY CONTENTMENT AUSTERITYGIVING HONOURDISHONOUR allHIMALONESOURCE bothvirtuesopposedexperiences.10.6 SEVENGREATSAGES FOURANCIENTONES MANUS mindBORN HISBEING, differentTRADITIONGROUPING FOUR canattachMANUS orADDITIONALPRIMORDIALSAGES [3] notflattened.10.7 VIBHUTI manifestations YOGA sovereignPOWER trueKNOW→UNWAVERINGYOGA NODOUBT.10.8 SOURCEALL allPROCEEDHIM wiseUNDERSTAND→DEVOTION BHAVA affectivedisposition.10.9 MINDLIFEtowardHIM mutualENLIGHTEN continualSPEECH satisfactionDELIGHT.10.10 LOVINGCONTINUALDEVOTEES receiveBUDDHIYOGA GIFT H E→COMEHIM practiceANDDIVINEINITIATIVE.10.11 COMPASSION WITHINTHEIRBEING IGNORANCEDARKNESSDESTROY shiningKNOWLEDGELAMP personalillumination.",
     "10.12–10.22 retain SUPREMEBRAHMAN ABODE HIGHESTPURIFIER ETERNALDIVINEPERSON PRIMORDIALDEITY UNBORN ALLPERVADING, fromWARRIORCHARIOTEER toDIVINEREALITY.10.13 NARADA ASITA DEVALA VYASA ALLSAGES testimony ANDHISSELFinstruction trustQUESTIONboth.10.14 ALLTRUE KESHAVA GODSDANAVAS notknowMANIFESTATION limitscosmicBEINGS.10.15 H EALONEKNOWSELFTHROUGHSELF highestPERSON sourceBEINGS LORDBEINGS GODGODS LORDWORLD selfrevelationnextCh11.10.16 FULLmanifestationrequest worldsPERVADE REMAIN FINITELISTvsINEXHAUSTIBLEreality.10.17 CONTINUALcontemplate HOWKNOW WHICHPARTICULARFORMS;10.18 AGAINDETAIL YOGAandMANIFESTATION NECTARLIKEWORDS NEVERsatiated.10.19 CHIEFEXAMPLES ONLY becauseNOENDEXTENT.10.20 SELF ALLBEINGSHEARTS BEGINMIDDLEEND universalinwardfirst;10.21 ADITYA VISHNU LIGHTS SUN MARUT MARICHI NAKSHATRA lunarMANSIONSORSTARS MOON fullclassdistinction.10.22 SAMA VEDA VASAVAINDRA sensesMIND livingCONSCIOUSNESS ordinaryfunctionsANDdistinguishedfigures.",
     "10.23–10.33 retain RUDRASHANKARASHIVA YAKSHARAKSHASA WEALTHLORDKUBERA VASUFIRE PEAKMOUNTAINMERU.10.24 HOUSEHOLDPRIESTBRIHASPATI CHIEF ARMYCOMMANDERSKANDA WATERBODYOCEAN.10.25 GREATSAGEBHRIGU SINGLEOM UTTERANCE JAPArecitationSACRIFICE IMMOBILEHIMALAYA;10.26 ALLTREEASHVATTHAPIPAL DIVINESAGENARADA GANDHARVACHITRARATHA perfectedKAPILA, futureCh15TREEdifferentcontext.10.27 HORSEUCCHAIHSHRAVAS nectarIMMORTALITYBORN oceanCHURNgodsASURAS, LORDLYELEPHANTAIRAVATA sameaccount andHUMANKING highestPOLITICALrank direct.10.28 WEAPONTHUNDERBOLT WISHCOW KANDARPAgenerationDESIRE qualified7.11 VASUKISERPENT.10.29 NAGAANANTA WATERBEINGVARUNA ANCESTORARYAMAN restrainerYAMA notconflatesnagaandserpentgroups.10.30 DAITYAPRAHLADA devoteeLINEAGE TIMEreckoners LIONanimal VINATASON GARUDABIRD.10.31 PURIFIERWIND WEAPONBEARERRAMA MAKARAWATERCREATURE IDvariestraditional notdeclareonlycrocodile GANGAJAHNAVI sageJAHNU.10.32 CREATIONBEGINENDMIDDLE SELFKNOWLEDGE ADHYATMAVIDYA VA DA reasonedDISCUSSIONtruthaim ownDIALOGUE included.10.33 LETTERA DVANDVA coordinateTERMS pairedGROUPEDstanding inexhaustibleTIME allFACESSUSTAINER.",
@@ -134,5 +134,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Turkish Chapter10."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "d28444cf77baf4bcb92999fd1e84f39adef791cef0b53e3ccd355ccea61a2b4d",
+  "correctionsAppliedAtCommitBaseline": "4b8b02c37b8d74a44991a56deebfd2f47c2c0feb"
 }

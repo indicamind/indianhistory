@@ -14,33 +14,33 @@ sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 
 Arjuna, Krishna’nın evrensel biçimini görmeyi ister ve onu görebilmek için gereken ilahi gözü alır. Tanrıların, dünyaların ve savaşçıların onun yutan ağızlarına girdiğini görür. Krishna kendisini dünyaların yok edicisi Zaman olarak ilan eder ve Arjuna’ya kalkıp kendisi tarafından zaten öldürülmüş olan savaşçıları öldürmesini söyler. Arjuna, Krishna’yı över, bağışlanma diler ve daha yumuşak bir biçim ister. Bölüm, bölünmemiş adanmışlık şartıyla sona erer.
 
-Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–2]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–2]
 
 ## 11.1
 
 ### Anlam
 
-Arjuna şöyle dedi: Bana duyduğun iyilikten ötürü söylediğin bu yüce, içsel öğreti sayesinde bendeki bu yanılsama yok oldu.
+Arjuna şöyle dedi: Bana gösterdiğin iyilikten ötürü söylediğin bu en yüce, içsel öğreti sayesinde bendeki bu yanılsama yok oldu.
 
 ### Açıklama
 
-Arjuna, benliğe ilişkin yüce gizli öğretinin yanılsamasını giderdiğini söyler. Bu öğretiyi Krishna’nın kendisine duyduğu iyiliğe bağlar. *Adhyātma*, öğretinin konusunu, yani benliği ve onun en derin gerçekliğini adlandırır. Bu kabul, ilahi biçimi görme isteğine giriş niteliğindedir: öğretisi şaşkınlığını dağıtan kişiden şimdi egemen görünümünü açığa çıkarması istenir.
+Arjuna, benliğe ilişkin en yüce gizli öğretinin yanılsamasını giderdiğini söyler. Bu öğretiyi Krishna’nın kendisine gösterdiği iyiliğe bağlar. *Adhyātma*, öğretinin konusunu, yani benliği ve onun en derin gerçekliğini adlandırır. Bu kabul, ilahi biçimi görme isteğine giriş niteliğindedir: öğretisi şaşkınlığını dağıtan kişiden şimdi egemen görünümünü açığa çıkarması istenir.
 
 ## 11.2
 
 ### Anlam
 
-Çünkü senden varlıkların ortaya çıkışını ve yok oluşunu ayrıntılı biçimde dinledim, ey nilüfer gözlü, ayrıca senin tükenmez büyüklüğünü de.
+Çünkü senden varlıkların ortaya çıkışını ve yok oluşunu ayrıntılı biçimde dinledim, ey nilüfer gözlü, ayrıca senin yok olmaz büyüklüğünü de.
 
 ### Açıklama
 
-Bu iki konu birbirine aittir: varlıklar ortaya çıkar ve kaybolur, oysa dayandıkları ilahi büyüklük tükenmez olarak tanımlanır. 7–10. bölümler bu ilişkiyi doğa, kozmik döngüler ve özel tezahürler üzerinden açıklamıştır. Arjuna ilgisiz bir gösteri istemek yerine bu hazırlığı anımsar. “Nilüfer gözlü” biçimindeki sevgi dolu hitap da evrensel bir görüm isteğinin içinden doğduğu kişisel ilişkiyi korur.
+Bu iki konu birbirine aittir: varlıklar ortaya çıkar ve kaybolur, oysa dayandıkları ilahi büyüklük yok olmaz olarak tanımlanır. 7–10. bölümler bu ilişkiyi doğa, kozmik döngüler ve özel tezahürler üzerinden açıklamıştır. Arjuna ilgisiz bir gösteri istemek yerine bu hazırlığı anımsar. “Nilüfer gözlü” biçimindeki sevgi dolu hitap da evrensel bir görüm isteğinin içinden doğduğu kişisel ilişkiyi korur.
 
 ## 11.3
 
 ### Anlam
 
-Yüce Rab, sen kendini nasıl bildirdiysen öylesin. Yine de senin egemen biçimini görmek istiyorum, ey en yüce Kişi.
+En yüce Rab, sen kendini nasıl bildirdiysen öylesin. Yine de senin egemen biçimini görmek istiyorum, ey en yüce Kişi.
 
 ### Açıklama
 
@@ -50,11 +50,11 @@ Arjuna, Krishna’nın kendini bildirdiği gibi olduğunu onaylar, ardından ege
 
 ### Anlam
 
-Eğer onu görmeye muktedir olduğumu düşünüyorsan, Rab, o hâlde, ey yoga ustası, bana tükenmez benliğini göster.
+Eğer onu görmeye muktedir olduğumu düşünüyorsan, Rab, o hâlde, ey yoga ustası, bana yok olmaz benliğini göster.
 
 ### Açıklama
 
-Arjuna, Krishna’dan kendisini görmeye muktedir sayıyorsa tükenmez benliğini göstermesini ister. Karar, yoga ustası olarak hitap edilen Rab’be bırakılır. İstek, Arjuna’nın görümü alma kapasitesini Krishna’nın yargısı ve gücüyle ilişkilendirir. Krishna, biçimin kendisi aracılığıyla görülebileceği ilahi bir göz bağışlayarak yanıt verecektir.
+Arjuna, Krishna’dan kendisini görmeye muktedir sayıyorsa yok olmaz benliğini göstermesini ister. Karar, yoga ustası olarak hitap edilen Rab’be bırakılır. İstek, Arjuna’nın görümü alma kapasitesini Krishna’nın yargısı ve gücüyle ilişkilendirir. Krishna, biçimin kendisi aracılığıyla görülebileceği ilahi bir göz bağışlayarak yanıt verecektir.
 
 ## 11.5
 
@@ -180,21 +180,21 @@ Pek çok bedensel uzuv dili, herhangi bir sınır ya da merkez belirleyememe dur
 
 ### Anlam
 
-Seni taçlı, gürz ve disk taşıyan, her yerde parlayan bir parlaklık kütlesi, bakması güç, ateş ve güneş gibi her yandan alevlenen, ölçüsüz olarak görüyorum.
+Seni taçlı, gürz ve disk taşıyan, her yerde parlayan bir parlaklık kütlesi, bakması güç, ateş ve güneş gibi her yandan alevlenen, ölçülemez olarak görüyorum.
 
 ### Açıklama
 
-Arjuna ölçüsüz biçimin içinde bir taç, gürz ve disk görür. Parlaklığı ateş ve güneşin ışığı gibi her yandan parlar ve ona bakmayı güçleştirir. Tanıdık ilahi nitelikler bunaltıcı bir parlaklıkla birleşir. Bu söz, başlangıcını, ortasını ve sonunu bulamadığı biçime dair anlatımını sürdürür.
+Arjuna ölçülemez biçimin içinde bir taç, gürz ve disk görür. Parlaklığı ateş ve güneşin ışığı gibi her yandan parlar ve ona bakmayı güçleştirir. Tanıdık ilahi nitelikler bunaltıcı bir parlaklıkla birleşir. Bu söz, başlangıcını, ortasını ve sonunu bulamadığı biçime dair anlatımını sürdürür.
 
 ## 11.18
 
 ### Anlam
 
-Sen tükenmez olansın, bilinmesi gereken en yüce gerçekliksin. Sen bu evrenin en yüksek dayanağısın. Sen ebedî dharmanın şaşmaz koruyucususun. Senin ebedî Kişi olduğunu anlıyorum.
+Sen yok olmaz olansın, bilinmesi gereken en yüce gerçekliksin. Sen bu evrenin en yüce dinlenme yerisin. Sen ebedî dharmanın şaşmaz koruyucususun. Senin ebedî Kişi olduğunu anlıyorum.
 
 ### Açıklama
 
-Arjuna, Krishna’yı tükenmez olan, bilinmesi gereken en yüce gerçeklik ve evrenin en yüksek dayanağı olarak tanımlar. Ayrıca onu ebedî dharmanın koruyucusu ve ebedî Kişi olarak adlandırır. Bu bildirimler, nihai gerçekliğin adlarını önündeki biçime uygular. Arjuna bunu şimdi gördüğü kişiye dair kendi kavrayışı olarak ifade eder.
+Arjuna, Krishna’yı yok olmaz olan, bilinmesi gereken en yüce gerçeklik ve evrenin en yüce dinlenme yeri olarak tanımlar. Ayrıca onu ebedî dharmanın koruyucusu ve ebedî Kişi olarak adlandırır. Bu bildirimler, nihai gerçekliğin adlarını önündeki biçime uygular. Arjuna bunu şimdi gördüğü kişiye dair kendi kavrayışı olarak ifade eder.
 
 ## 11.19
 
@@ -204,7 +204,7 @@ Seni başlangıcı, ortası ve sonu olmayan, sonsuz güçte ve sayısız kollu, 
 
 ### Açıklama
 
-Arjuna başlangıcı, ortası ve sonu olmayan, sonsuz güce ve sayısız kola sahip bir biçim görür. Güneş ve ay onun gözleridir ve yüzü ateş gibi parlar. Parlaklığı tüm evreni ısıtır. Bu kozmik özellikler ölçüsüz biçimin anlatımını sürdürürken, yanan yüz ve sıcaklık daha sonra betimlenen dehşet ve yıkıma yol açar.
+Arjuna başlangıcı, ortası ve sonu olmayan, sonsuz güce ve sayısız kola sahip bir biçim görür. Güneş ve ay onun gözleridir ve yüzü ateş gibi parlar. Parlaklığı tüm evreni ısıtır. Bu kozmik özellikler ölçülemez biçimin anlatımını sürdürürken, yanan yüz ve sıcaklık daha sonra betimlenen dehşet ve yıkıma yol açar.
 
 ## 11.20
 
@@ -224,7 +224,7 @@ Bu tanrı toplulukları sana giriyor. Bazıları korku içinde, ellerini kavuşt
 
 ### Açıklama
 
-Farklı varlıklar içeri girme, korku, dua ve övgüyle tepki verir. *Svasti* haykırışı esenlik dileyerek, kaygı yayılırken bile kozmik sahneye törensel bir ses kazandırır. Yetkinliğe ermiş varlıklar, *siddhas*, yalnızca sıradan insan gözlemciler değil, büyük bilgelerin yanında dururlar. Tepkileri, Arjuna’nın zorlanmasının görümün daha geniş etkisinin bir parçası olduğunu gösterir: ilahi toplulukların kendileri bile evrensel biçimi saygı ve ürpertinin karışımıyla karşılar.
+Farklı varlıklar içeri girme, korku, dua ve övgüyle tepki verir. *Svasti* haykırışı esenlik dileyerek, kaygı yayılırken bile kozmik sahneye törensel bir ses kazandırır. Yetkinliğe ermiş varlıklar, *siddhas*, büyük bilgelerin yanında durur; sahnede yalnızca sıradan insan gözlemciler bulunmaz. Tepkileri, Arjuna’nın zorlanmasının görümün daha geniş etkisinin bir parçası olduğunu gösterir: ilahi toplulukların kendileri bile evrensel biçimi saygı ve ürpertinin karışımıyla karşılar.
 
 ## 11.22
 
@@ -240,17 +240,17 @@ Arjuna, Krishna’ya hayretle bakan ilahi ve göksel toplulukları sıralar. Bun
 
 ### Anlam
 
-Pek çok ağzı ve gözü, pek çok kolu, uyluğu ve ayağı, pek çok karnı ve korkunç dişleri olan bu engin biçimini görünce, ey güçlü kollu, dünyalar titriyor, ben de öyle.
+Pek çok ağzı ve gözü, pek çok kolu, uyluğu ve ayağı, pek çok karnı ve korkunç sivri dişleri olan bu engin biçimini görünce, ey güçlü kollu, dünyalar titriyor, ben de öyle.
 
 ### Açıklama
 
-Engin biçimin korkunç azı dişleriyle birlikte pek çok ağzı, gözü, kolu, uyluğu, ayağı ve karnı vardır. Arjuna dünyaların onun görünümüyle titrediğini ve kendisinin de titrediğini söyler. Azı dişleri, sonraki betimlemelere egemen olacak yıkıcı özelliği ekler. Kendi korkusu dünyaların korkusuyla birlikte dile getirilir.
+Engin biçimin korkunç sivri dişleriyle birlikte pek çok ağzı, gözü, kolu, uyluğu, ayağı ve karnı vardır. Arjuna dünyaların onun görünümüyle titrediğini ve kendisinin de titrediğini söyler. Sivri dişleri, sonraki betimlemelere egemen olacak yıkıcı özelliği ekler. Kendi korkusu dünyaların korkusuyla birlikte dile getirilir.
 
 ## 11.24
 
 ### Anlam
 
-Göğe değdiğini, pek çok renkle parladığını, açık ağızlarını ve kocaman parlayan gözlerini görünce, iç varlığım sarsıldı. Ne sebat bulabiliyorum ne de huzur, ey Vishnu.
+Göğe değdiğini, pek çok renkle parladığını, açık ağızlarını ve kocaman parlayan gözlerini görünce, içsel benliğim sarsıldı. Ne sebat bulabiliyorum ne de huzur, ey Vishnu.
 
 ### Açıklama
 
@@ -260,11 +260,11 @@ Biçim göğe ulaşır, pek çok renkle parlar, kocaman parlayan gözlere ve aç
 
 ### Anlam
 
-Zaman sonundaki ateşler gibi korkunç dişli ağızlarını görünce artık yönleri bilmiyorum ve sığınak bulamıyorum. Merhamet et, ey tanrıların Rabbi, ey evrenin meskeni.
+Zaman sonundaki ateşler gibi korkunç sivri dişli ağızlarını görünce artık yönleri bilmiyorum ve sığınak bulamıyorum. Merhamet et, ey tanrıların Rabbi, ey evrenin meskeni.
 
 ### Açıklama
 
-Dişli ağızlar, zamanın sonunda dünyayı yok eden ateşler gibi görünür. Arjuna yön duygusunu yitirir ve ne teselli ne de sığınak bulur. Biçimi kendisini dehşete düşüren Rab’den merhamet diler; onu tanrıların Rabbi ve evrenin meskeni olarak adlandırır. Yakarma doğrudan o yutan ağızların görülmesinden doğar.
+Sivri dişli ağızlar, zamanın sonunda dünyayı yok eden ateşler gibi görünür. Arjuna yön duygusunu yitirir ve ne teselli ne de sığınak bulur. Biçimi kendisini dehşete düşüren Rab’den merhamet diler; onu tanrıların Rabbi ve evrenin meskeni olarak adlandırır. Yakarma doğrudan o yutan ağızların görülmesinden doğar.
 
 ## 11.26
 
@@ -280,11 +280,11 @@ Kozmik sahne doğrudan savaş alanına dönüşür. Arjuna, aralarında Bhishma 
 
 ### Anlam
 
-Dişleriyle korkunç, ürkütücü ağızlarına doğru hızla atılıyorlar. Bazılarının dişlerinin arasına sıkışmış, başlarının paramparça olduğu görülüyor.
+Sivri dişleriyle korkunç, ürkütücü ağızlarına doğru hızla atılıyorlar. Bazılarının senin dişlerinin arasına sıkıştığı, başlarının paramparça olduğu görülüyor.
 
 ### Açıklama
 
-11.26’da adları anılan savaşçılar Krishna’nın dişli ağızlarına hızla atılır. Bazıları başları paramparça olmuş hâlde dişlerin arasına sıkışmıştır. Görüm, Bhishma, Drona, Karna, Dhritarashtra’nın oğulları ve Arjuna’nın kendi tarafındaki savaşçıların ölümlerini gösterir. Bu tanınabilir kişiler, Arjuna’nın betimlemekte olduğu yıkıcı ilahi biçimin içine girer.
+11.26’da adları anılan savaşçılar Krishna’nın sivri dişli ağızlarına hızla atılır. Bazıları başları paramparça olmuş hâlde dişlerin arasına sıkışmıştır. Görüm, Bhishma, Drona, Karna, Dhritarashtra’nın oğulları ve Arjuna’nın kendi tarafındaki savaşçıların ölümlerini gösterir. Bu tanınabilir kişiler, Arjuna’nın betimlemekte olduğu yıkıcı ilahi biçimin içine girer.
 
 ## 11.28
 
@@ -324,7 +324,7 @@ Bu korkunç biçimde kim olduğunu söyle bana. Sana saygı olsun, en yüce Tanr
 
 ### Açıklama
 
-Arjuna’nın sorusu eylem üzerinden kimlikle ilgilidir: bu biçim ne yapmaktadır ve hangi ereğe yöneliktir? Krishna’yı tükenmez gerçeklik olarak zaten övmüştür, ancak bu tanıma yutan gösteriyi açıklamamıştır. İsteğe saygı ve merhamet yakarısı eşlik eder; bu da sorgulamanın saygı içinde sürdüğünü gösterir. Anlamadığını doğrudan kabul etmesi, yıkıcı gücün zaman olarak adlandırıldığı Krishna’nın ünlü yanıtına zemin hazırlar.
+Arjuna’nın sorusu eylem üzerinden kimlikle ilgilidir: bu biçim ne yapmaktadır ve hangi ereğe yöneliktir? Krishna’yı yok olmaz gerçeklik olarak zaten övmüştür, ancak bu tanıma yutan gösteriyi açıklamamıştır. İsteğe saygı ve merhamet yakarısı eşlik eder; bu da sorgulamanın saygı içinde sürdüğünü gösterir. Anlamadığını doğrudan kabul etmesi, yıkıcı gücün zaman olarak adlandırıldığı Krishna’nın ünlü yanıtına zemin hazırlar.
 
 ## 11.32
 
@@ -370,7 +370,7 @@ Arjuna, Krishna’nın bildirimini ve buyruğunu duyunca titrer. Elleri kavuştu
 
 ### Anlam
 
-Arjuna şöyle dedi: Senin övgünle dünyanın sevinmesi ve adanmışlık kazanması, dehşete kapılan Rakshasa’ların her yöne kaçması ve yetkinliğe ermiş varlıkların tüm topluluklarının önünde eğilmesi yerindedir, ey Hrishikesha.
+Arjuna şöyle dedi: Senin övgünle dünyanın sevinmesi ve adanmışlık kazanması, dehşete kapılan Rakshasa’ların her yöne kaçması ve yetkinliğe ermiş varlıkların tüm topluluklarının senin önünde eğilmesi yerindedir, ey Hrishikesha.
 
 ### Açıklama
 
@@ -380,21 +380,21 @@ Arjuna, dünyanın sevincinin ve adanmışlığının Krishna’nın övgüsüne
 
 ### Anlam
 
-Neden önünde eğilmesinler ki, ey büyük benlik, Brahma’dan ve ilk yaratıcıdan bile büyük olan senin? Ey tanrıların sonsuz Rabbi, ey evrenin meskeni, sen tükenmez olansın, varlık ve yokluksun ve onların ötesinde olansın.
+Ey büyük benlik, Brahma’dan ve ilk yaratıcıdan bile büyük olan senin önünde neden eğilmesinler ki? Ey tanrıların sonsuz Rabbi, ey evrenin meskeni, sen yok olmaz olansın, varlık ve yokluksun ve onların ötesinde olansın.
 
 ### Açıklama
 
-Arjuna, Krishna’nın Brahma’dan ve ilk yaratıcıdan büyük olduğunu, bu yüzden tüm varlıkların önünde eğilmek için nedeni olduğunu söyler. Onu sonsuz, tanrıların Rabbi ve evrenin meskeni olarak adlandırır. Krishna tükenmez olan, *sat* ve *asat*—varlık ve yokluk—ve her ikisinin ötesinde olan olarak tanımlanır. Övgü, onun yaratıcıya olan önceliğini ve bu ikili terimleri aşmasını vurgular.
+Arjuna, Krishna’nın Brahma’dan ve ilk yaratıcıdan büyük olduğunu, bu yüzden tüm varlıkların önünde eğilmek için nedeni olduğunu söyler. Onu sonsuz, tanrıların Rabbi ve evrenin meskeni olarak adlandırır. Krishna yok olmaz olan, *sat* ve *asat*—varlık ve yokluk—ve her ikisinin ötesinde olan olarak tanımlanır. Övgü, onun yaratıcıya olan önceliğini ve bu ikili terimleri aşmasını vurgular.
 
 ## 11.38
 
 ### Anlam
 
-Sen ilksel Tanrısın, kadim Kişisin. Sen bu evrenin en yüksek dayanağısın. Sen bilensin ve bilinmesi gerekensin, ve en yüce meskensin. Evren seninle kaplanmıştır, ey biçimce sonsuz olan.
+Sen ilksel Tanrısın, kadim Kişisin. Sen bu evrenin en yüce dinlenme yerisin. Sen bilensin ve bilinmesi gerekensin, ve en yüce meskensin. Evren seninle kaplanmıştır, ey biçimce sonsuz olan.
 
 ### Açıklama
 
-Arjuna, Krishna’yı ilksel Tanrı ve kadim Kişi, evrenin en yüksek dayanağı ve en yüce meskeni olarak adlandırır. Onu hem bilen hem de bilinmesi gereken olarak tanımlar. Evren onun sonsuz biçimiyle kaplanmıştır. Bu adlar, Arjuna’nın önünde eğildiği Tanrı’ya dair anlatımında köken, bilgi, destek ve varış yerini bir araya getirir.
+Arjuna, Krishna’yı ilksel Tanrı ve kadim Kişi, evrenin en yüce dinlenme yeri ve en yüce meskeni olarak adlandırır. Onu hem bilen hem de bilinmesi gereken olarak tanımlar. Evren onun sonsuz biçimiyle kaplanmıştır. Bu adlar, Arjuna’nın önünde eğildiği Tanrı’ya dair anlatımında köken, bilgi, destek ve varış yerini bir araya getirir.
 
 ## 11.39
 
@@ -410,7 +410,7 @@ Arjuna, Krishna’yı Vayu, Yama, Agni, Varuna, ay ve Prajapati ile özdeşleşt
 
 ### Anlam
 
-Önünden ve arkandan sana saygı olsun; her yandan sana saygı olsun, ey her şey olan sen. Güçte sonsuz ve kudrette ölçüsüz, her şeyi kaplarsın ve bu nedenle her şeysin.
+Önünden ve arkandan sana saygı olsun; her yandan sana saygı olsun, ey her şey olan sen. Güçte sonsuz ve kudrette ölçülemez, her şeyi kaplarsın ve bu nedenle her şeysin.
 
 ### Açıklama
 
@@ -420,7 +420,7 @@ Yönler saygı vesilesi olarak yeniden ortaya çıkar. Daha önce Arjuna korkun�
 
 ### Anlam
 
-Seni bir dost sanarak, bu büyüklüğünden habersizce, dikkatsizlikten ya da sevgiden ötürü düşüncesizce “Krishna”, “Yadava”, “dostum” dedim—
+Seni bir dost olarak düşünerek, bu büyüklüğünden habersizce, dikkatsizlikten ya da sevgiden ötürü düşüncesizce “Krishna”, “Yadava”, “dostum” dedim—
 
 ### Açıklama
 
@@ -430,11 +430,11 @@ Evrensel görüm, Arjuna’nın Krishna ile olan sıradan ilişkisine dair anlay
 
 ### Anlam
 
-Ve oyun oynarken, dinlenirken, otururken ya da yemek yerken, ister yalnızken ister başkalarının önünde, şaka yollu sana gösterdiğim her türlü saygısızlık için, ey şaşmaz olan—hepsi için bağışlamanı diliyorum, ey ölçüsüz olan.
+Ve oyun oynarken, dinlenirken, otururken ya da yemek yerken, ister yalnızken ister başkalarının önünde, şaka yollu sana gösterdiğim her türlü saygısızlık için, ey şaşmaz olan—hepsi için bağışlamanı diliyorum, ey ölçülemez olan.
 
 ### Açıklama
 
-Arjuna eğlenirken, dinlenirken, otururken ve yemek yerken şaka yoluyla gösterdiği saygısızlık için bağışlanma diler. Yalnız oldukları ve başkalarının bulunduğu durumları kapsar. İtiraf, büyüklüğünü bilmeden Krishna’ya yalnızca dost diye hitap etmeye dair önceki anlatımı sürdürür. Ona şaşmaz ve ölçüsüz diye seslenen Arjuna, tüm o teklifsiz davranışlar için af diler.
+Arjuna eğlenirken, dinlenirken, otururken ve yemek yerken şaka yoluyla gösterdiği saygısızlık için bağışlanma diler. Yalnız oldukları ve başkalarının bulunduğu durumları kapsar. İtiraf, büyüklüğünü bilmeden Krishna’ya yalnızca dost diye hitap etmeye dair önceki anlatımı sürdürür. Ona şaşmaz ve ölçülemez diye seslenen Arjuna, tüm o teklifsiz davranışlar için af diler.
 
 ## 11.43
 
@@ -480,11 +480,11 @@ Arjuna, Krishna’dan taç, gürz ve disk taşıyan dört kollu biçime bürünm
 
 ### Anlam
 
-Kutlu Rab şöyle dedi: Sana olan lütfumdan ötürü, Arjuna, kendi yogam aracılığıyla sana bu yüce, parlak, evrensel, sonsuz ve ilksel biçimi gösterdim; senden başka hiç kimse bunu daha önce görmemiştir.
+Kutlu Rab şöyle dedi: Sana olan lütfumdan ötürü, Arjuna, kendi yogam aracılığıyla sana bu en yüce, parlak, evrensel, sonsuz ve ilksel biçimi gösterdim; senden başka hiç kimse bunu daha önce görmemiştir.
 
 ### Açıklama
 
-Krishna bu yüce biçimi Arjuna’ya olan lütfundan ötürü ve kendi yogası aracılığıyla gösterdiğini söyler. Onu parlak, evrensel, sonsuz ve ilksel olarak adlandırır. Senden başka hiç kimse onu daha önce görmemiştir. Dize, vahyi Krishna’nın gücüne ve lütfuna bağlar ve alıcısının istisnai konumunu belirtir.
+Krishna bu en yüce biçimi Arjuna’ya olan lütfundan ötürü ve kendi yogası aracılığıyla gösterdiğini söyler. Onu parlak, evrensel, sonsuz ve ilksel olarak adlandırır. Arjuna’dan başka hiç kimse onu daha önce görmemiştir. Dize, vahyi Krishna’nın gücüne ve lütfuna bağlar ve alıcısının istisnai konumunu belirtir.
 
 ## 11.48
 
@@ -570,4 +570,4 @@ Krishna kendisine gelen kişinin beş koşulunu sayar: onun için eylemde bulunm
 
 1. **Bhagavad Gita, Bölüm 11, Sanskritçe kaynak.** Görüntülenen Devanagari ve ondan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `gita/gita` derlemesinin `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş klasik Sanskritçe yazıya aktarımını izler. Üst kaynaktaki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XI.** Bölümün akışı ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün metinlerdir. [Bölüm XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XI.** Bölümün akışı ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

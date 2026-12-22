@@ -1,0 +1,96 @@
+{
+  "language": "tr",
+  "chapter": 16,
+  "versePairs": 24,
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationFile": "content/translations/tr/articles/bhagavad-gita-chapter-16.md",
+  "translationSha256BeforeCorrections": "07d0b307fb4e3a8b28c70cbe20d81325f1951cd60b2df53f2e7715c253a53493",
+  "reviewedAtSourceCommit": "4b8b02c37b8d74a44991a56deebfd2f47c2c0feb",
+  "completeProseCompared": true,
+  "comparedVersePairs": 24,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all24 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared metadata, complete introduction, all24 full Meaning/Explanation pairs and both complete Sources against unchanged approved English in full ranges1–12/13–24. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; restraint rather than merely moderation and straightforward conduct distinct from truthfulness16.1; what to avoid rather than ambiguous why16.7; agents performing fierce deeds16.9; immeasurable rather than merely excessive anxiety16.11; cords binding expectations16.12; action versus abstention rather than ambiguous without restricting action16.24. Corrections applied; source commit and verification remain.",
+    "16.1–6 retain every divine quality in the full three-verse list: fearlessness, inward purity, knowledge/yoga steadfastness, giving, restraint, sacrifice, sacred study, austerity, straightforwardness; noninjury, truthfulness, no anger, relinquishment, peace, no malicious fault-finding, compassion, no greed, gentleness, shame and no restless frivolity; vigour, forgiveness, resolve, purity, no hostility and no excessive self-importance. Shame remains restraint against dishonourable conduct. The opposing six asuric qualities retain pretence, arrogance, self-conceit, anger, harshness and ignorance, with pretence explicitly false virtue/religious display. Divine liberation and asuric bondage remain opposed; Arjuna is assured he was born divine. The two kinds of created beings are attributed to Krishna's devas/asuras classification.",
+    "16.7–12 retain asuric failure to know what to undertake/avoid, no purity, proper conduct or truth. Their stated view denies world truth, foundation and Lord, attributes origin to male/female SEXUAL union, and makes desire its cause; the site reports this as Krishna's account of the asuric view. Lost selves, small understanding, fierce harmful actions and destruction of the world remain directly connected without softening. Insatiable desire, pretence, pride, intoxication, deluded false convictions and impure commitments remain. Anxiety lasts UNTIL DEATH; desired enjoyment is their highest end and all they believe exists. HUNDREDS of expectation cords, desire/anger and UNJUST wealth accumulation retain both motive and wrongful means.",
+    "16.13–18 retain first-person boasts of present acquisition, future wishes and increased wealth; enemy ALREADY KILLED and intent to KILL OTHERS; self-claimed lordship, enjoyership, success, power and happiness. Wealth AND NOBLE BIRTH support the claimed lack of equals; sacrifice, giving and rejoicing are boasted about. Delusion net, many confused thoughts and desire-enjoyment attachment lead to IMPURE HELL as explicitly stated consequence. Name-only sacrifices, obstinacy, religious pretence, lack of prescribed observance and wealth/honour intoxication remain. Egoism, force, arrogance, desire and anger accompany HATRED OF KRISHNA within BOTH their own bodies and others' bodies, reaching the indwelling Lord.",
+    "16.19–24 retain Krishna's own explicit agency: he repeatedly casts hateful, cruel, inauspicious people, called LOWEST HUMAN BEINGS, into ASURIC WOMBS within samsara. Repeated births do not end their delusion, fail to attain him and lead to an EVEN LOWER condition. Desire, anger and greed remain the THREE SELF-DESTROYING HELL GATES, all to be abandoned; freedom from them permits self-beneficial action and highest attainment. Ignoring scripture to follow desire denies ALL THREE outcomes, perfection, happiness and highest goal. Scripture is the AUTHORITY for ought/ought-not action, followed by knowing prescribed action AND performing it here; the next chapter's question about faithful worship outside scriptural rule remains connected.",
+    "Both full Sources preserve pinned Sanskrit c6fce39595445768876ddbb8d1268a9c935e1d2b, Devanagari/generated IAST, local transcription corrections, no imported modern upstream prose and Unlicense. Telang1882 SBEVIII ChapterXVI remains a public-domain comparison; original English commentary is translated into Turkish, not a reproduction of Telang. All3 URLs, including existing chaper-xvi spelling, numbers, citations, identifiers, sourceHash and textSourceHash are unchanged. No named traditional interpretation passage was invented where this chapter has none."
+  ],
+  "corrections": [
+    {
+      "before": "her dizenin özgün anlam aktarımı\n  ve bağlamına uygun açıklaması.",
+      "after": "her dize için yazılmış özgün İngilizce anlam aktarımının\n  ve bağlamsal açıklamanın Türkçe çevirisi.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır.",
+      "after": "Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır.",
+      "occurrences": 1
+    },
+    {
+      "before": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler.",
+      "after": "Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir.",
+      "occurrences": 1
+    },
+    {
+      "before": "Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır.",
+      "after": "Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir.",
+      "occurrences": 1
+    },
+    {
+      "before": "cömertlik, ölçülülük, kurban",
+      "after": "cömertlik, özdenetim, kurban",
+      "occurrences": 1
+    },
+    {
+      "before": "çile ve doğruluk—",
+      "after": "çile ve açık, dosdoğru davranış—",
+      "occurrences": 1
+    },
+    {
+      "before": "çileyi ve doğruluğu sayar",
+      "after": "çileyi ve açık, dosdoğru davranışı sayar",
+      "occurrences": 1
+    },
+    {
+      "before": "neyin yapılması ve neden kaçınılması gerektiğini",
+      "after": "neyin yapılması ve nelerden kaçınılması gerektiğini",
+      "occurrences": 1
+    },
+    {
+      "before": "şiddetli eylemlerin zararlı kişileri olarak",
+      "after": "şiddetli eylemlerde bulunan zararlı kişiler olarak",
+      "occurrences": 1
+    },
+    {
+      "before": "ölçüsüz",
+      "after": "ölçülemez",
+      "occurrences": 2
+    },
+    {
+      "before": "Yüzlerce beklenti onları bağlar gibi sarar.",
+      "after": "Yüzlerce beklenti onları ipler gibi bağlar.",
+      "occurrences": 1
+    },
+    {
+      "before": "asuriklerin eylemi kısıtlamadan ayırt edememelerine",
+      "after": "asuriklerin eylem ile geri durma arasındaki ayrımı yapamamalarına",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "f34be1c763ee96ba6e1d4c73d453f09fc16035f4c260cc44073f5c862a456afd",
+  "correctionsAppliedAtCommitBaseline": "4b8b02c37b8d74a44991a56deebfd2f47c2c0feb"
+}

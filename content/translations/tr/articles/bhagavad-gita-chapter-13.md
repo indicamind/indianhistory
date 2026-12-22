@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bölüm 13: alan ve onu bilen'
 excerpt: >-
-  Bedenlenme, bilgi, doğa ve bilen hakkındaki her dizenin özgün anlam aktarımı
-  ve bağlamına uygun açıklaması.
+  Bedenlenme, bilgi, doğa ve bilen hakkındaki her dize için yazılmış özgün İngilizce anlam aktarımının
+  ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 13
 tags:
@@ -17,7 +17,7 @@ Arjuna doğayı, kişiyi, alanı, alanı bileni, bilgiyi ve bilinecek olanı sor
 
 Bu okuyucu Arjuna’nın açılış sorusunu **13.1** olarak numaralandırır ve böylece bu bölümü 35 dizelik bir bölüm hâline getirir. Bu soruyu çıkaran veya numarasız bırakan baskılar Krishna’nın yanıtını 13.1’den başlatır; bu nedenle sonraki dize göndermeleri burada kullanılanlardan bir eksik olur.
 
-Her **Anlam** bölümü, Sanskritçe metni Türkçeye aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 13.1
 
@@ -73,41 +73,41 @@ Krishna, bilgelerin alanı ve onun bilenini kutsal ilahiler ve Brahman’a dair 
 
 ### Anlam
 
-Büyük öğeler, benlik duygusu, kavrayış ve tezahür etmemiş olan; on duyu ve bir zihin; ve duyuların beş nesnesi—
+Büyük öğeler, ego, kavrayış ve tezahür etmemiş olan; on duyu ve bir zihin; ve duyuların beş nesnesi—
 
 ### Açıklama
 
-Alan; beş büyük öğeyi, benlik duygusunu, kavrayışı, tezahür etmemiş doğayı, on duyuyu, zihni ve beş duyu nesnesini içerir. On duyu beş algılama yetisi ile beş eylem yetisinden oluşur. Zihin, benlik duygusu ve kavrayış, fiziksel öğelerle birlikte doğanın bileşenleri arasında sayılır. Bunlar bileni oluşturmaktan ziyade bilinen alana aittir.
+Alan; beş büyük öğeyi, egoyu, kavrayışı, tezahür etmemiş doğayı, on duyuyu, zihni ve beş duyu nesnesini içerir. On duyu beş algılama yetisi ile beş eylem yetisinden oluşur. Zihin, ego ve kavrayış, fiziksel öğelerle birlikte doğanın bileşenleri arasında sayılır. Bunlar bileni oluşturmaktan ziyade bilinen alana aittir.
 
 ## 13.7
 
 ### Anlam
 
-Arzu ve tiksinti, haz ve acı, bedensel bütünlük, onun içindeki farkındalık ve ayakta tutan kararlılık: değişimleriyle birlikte kısaca anlatılan alan budur.
+Arzu ve tiksinti, haz ve acı, bedensel bileşim, onun içindeki farkındalık ve ayakta tutan kararlılık: değişimleriyle birlikte kısaca anlatılan alan budur.
 
 ### Açıklama
 
-Arzu, tiksinti, haz ve acı alanın değişimleridir. Bedensel bütünlük, onun bilinçli işleyişi ve onu sürdüren kararlılık da bu tanıma aittir. Krishna böylece bedensel ve zihinsel yaşamı alana dâhil eder. Bu değişen koşullar, bölümün doğasını açıkladığı bilenden ayrılır.
+Arzu, tiksinti, haz ve acı alanın değişimleridir. Bedensel bileşim, onun bilinçli işleyişi ve onu sürdüren kararlılık da bu tanıma aittir. Krishna böylece bedensel ve zihinsel yaşamı alana dâhil eder. Bu değişen koşullar, bölümün doğasını açıkladığı bilenden ayrılır.
 
 ## 13.8
 
 ### Anlam
 
-Alçakgönüllülük, gösterişten uzaklık, incitmeme, sabır, doğruluk, bir öğretmene hizmet, arılık, sebat ve özdenetim—
+Alçakgönüllülük, gösterişten uzaklık, incitmeme, sabır, açık ve dosdoğru davranış, bir öğretmene hizmet, arılık, sebat ve özdenetim—
 
 ### Açıklama
 
-Krishna bilgi diye adlandıracağı listeye alçakgönüllülük, içtenlik, incitmeme, sabır ve doğrulukla başlar. Bir öğretmene hizmet, arılık, sebat ve özdenetim bu dizenin listesini tamamlar. Bunlar benliğin bilgisi için gereken disiplinlerdir. Metin, arayanın davranışını ve denetimini bu bilgiye hazırlığın bir parçası olarak ele alır.
+Krishna bilgi diye adlandıracağı listeye alçakgönüllülük, içtenlik, incitmeme, sabır ve açık ve dosdoğru davranışla başlar. Bir öğretmene hizmet, arılık, sebat ve özdenetim bu dizenin listesini tamamlar. Bunlar benliğin bilgisi için gereken disiplinlerdir. Metin, arayanın davranışını ve denetimini bu bilgiye hazırlığın bir parçası olarak ele alır.
 
 ## 13.9
 
 ### Anlam
 
-Duyu nesnelerine karşı tutkusuzluk, bencillikten özgürlük ve doğum, ölüm, yaşlılık ve hastalıkta bulunan acı ile sınırlılık üzerinde tekrar tekrar düşünme—
+Duyu nesnelerine karşı tutkusuzluk, ego duygusundan özgürlük ve doğum, ölüm, yaşlılık ve hastalıkta bulunan acı ile sınırlılık üzerinde tekrar tekrar düşünme—
 
 ### Açıklama
 
-Tutkusuzluk, duyu nesnelerine bağlılıktan yüz çevirmek anlamına gelir; bencillikten özgürlük ise “ben” iddiasını bırakmaktır. Doğum, ölüm, yaşlılık ve hastalığın tekrar tekrar tefekkür edilmesi, bedenlenmiş varoluşun ayrılmaz parçası olan acıyı tanır. Krishna bu tanımayı, kendisinden önce ve sonra sıralanan disiplinlerle birlikte bilginin koşulları arasına katar.
+Tutkusuzluk, duyu nesnelerine bağlılıktan yüz çevirmek anlamına gelir; ego duygusundan özgürlük ise “ben” iddiasını bırakmaktır. Doğum, ölüm, yaşlılık ve hastalığın tekrar tekrar tefekkür edilmesi, bedenlenmiş varoluşun ayrılmaz parçası olan acıyı tanır. Krishna bu tanımayı, kendisinden önce ve sonra sıralanan disiplinlerle birlikte bilginin koşulları arasına katar.
 
 ## 13.10
 
@@ -143,11 +143,11 @@ Liste, benlik bilgisinde sebat ve gerçekliğin bilgisinin amacını ayırt etme
 
 ### Anlam
 
-Bilinmesi gerekeni anlatacağım; onu bilen ölümsüzlüğe ulaşır: ne varlık ne de yokluk olarak sözü edilen, başlangıçsız, yüce Brahman.
+Bilinmesi gerekeni anlatacağım; onu bilen ölümsüzlüğe ulaşır: ne varlık ne de yokluk olarak sözü edilen, başlangıçsız, en yüce Brahman.
 
 ### Açıklama
 
-Brahman’ın bilgisinin ölümsüzlük getirdiği söylenir. Brahman başlangıçsızdır ve ne *sat* ne de *asat*, yani ne varlık ne de yokluk olarak tanımlanır. Bu terimler onu değişen nesneleri tanımladıkları gibi tanımlayamazlar. *anadimat param* ifadesi de metnin Brahman’ı yüce olarak mı adlandırdığı yoksa onun Krishna ile ilişkisini mi anlattığı konusunda farklı dil bilgisi okumalarına açıktır.
+Brahman’ın bilgisinin ölümsüzlük getirdiği söylenir. Brahman başlangıçsızdır ve ne *sat* ne de *asat*, yani ne varlık ne de yokluk olarak tanımlanır. Bu terimler onu değişen nesneleri tanımladıkları gibi tanımlayamazlar. *anadimat param* ifadesi de metnin Brahman’ı en yüce olarak mı adlandırdığı yoksa onun Krishna ile ilişkisini mi anlattığı konusunda farklı dil bilgisi okumalarına açıktır.
 
 ## 13.14
 
@@ -233,7 +233,7 @@ Doğa, beden ve yetileri dâhil olmak üzere bedenlenmiş yaşamın etkilerini v
 
 ### Anlam
 
-Doğada bulunan ruh, doğadan doğan nitelikleri deneyimler. Bu niteliklere bağlılık, onun iyi ve kötü rahimlerde doğmasının nedenidir.
+Doğada bulunan ruh, doğadan doğan nitelikleri deneyimler. Bu niteliklere bağlılık, onun elverişli ve elverişsiz rahimlerde doğmasının nedenidir.
 
 ### Açıklama
 
@@ -243,11 +243,11 @@ Ruh, doğadaki varlığı aracılığıyla doğanın niteliklerini deneyimler. B
 
 ### Anlam
 
-Bu bedendeki yüce ruha ayrıca tanık, izin veren, ayakta tutan, deneyimleyen, büyük Rab ve yüce Benlik de denir.
+Bu bedendeki en yüce ruha ayrıca tanık, izin veren, ayakta tutan, deneyimleyen, büyük Rab ve en yüce Benlik de denir.
 
 ### Açıklama
 
-Bedende bulunan puruṣa; tanık, izin veren, ayakta tutan, deneyimleyen, büyük Rab ve yüce Benlik olarak adlandırılır. Shankara bu unvanları yüce Benlik üzerinden açıklar. Ramanuja ise bunları bedeninden, duyularından ve zihninden üstün olan ve onları yöneten bireysel benliğe uygular. Okumaları bu unvanların kimi belirttiği konusunda ayrılır. [3]
+Bedende bulunan puruṣa; tanık, izin veren, ayakta tutan, deneyimleyen, büyük Rab ve en yüce Benlik olarak adlandırılır. Shankara bu unvanları en yüce Benlik üzerinden açıklar. Ramanuja ise bunları bedeninden, duyularından ve zihninden üstün olan ve onları yöneten bireysel benliğe uygular. Okumaları bu unvanların kimi belirttiği konusunda ayrılır. [3]
 
 ## 13.24
 
@@ -263,11 +263,11 @@ Ruhu, doğayı ve nitelikleri bilmek, bilenin yaşam biçimi ne olursa olsun yen
 
 ### Anlam
 
-Kimileri derin düşünme yoluyla, benlikle kendi içlerinde benliği görürler; kimileri ayırt edici bilgi yogasıyla, kimileri de eylem yogasıyla.
+Kimileri meditasyon yoluyla, benlikle kendi içlerinde benliği görürler; kimileri ayırt edici bilgi yogasıyla, kimileri de eylem yogasıyla.
 
 ### Açıklama
 
-Krishna benliği görmek için üç yaklaşım adlandırır: derin düşünme, ayırt edici bilgi ve eylem disiplini. Derin düşünme benliği içeride görür; *sankhya-yoga* benlik ile doğa arasındaki ayrımın bilgisiyle ilerler; *karma-yoga* ise disiplinli eylemle ilerler. Dize bunları benliğin idrak edildiği farklı araçlar olarak tanır.
+Krishna benliği görmek için üç yaklaşım adlandırır: meditasyon, ayırt edici bilgi ve eylem disiplini. Meditasyon benliği içeride görür; *sankhya-yoga* benlik ile doğa arasındaki ayrımın bilgisiyle ilerler; *karma-yoga* ise disiplinli eylemle ilerler. Dize bunları benliğin idrak edildiği farklı araçlar olarak tanır.
 
 ## 13.26
 
@@ -277,7 +277,7 @@ Bu yollarla bilmeyen başkaları ise başkalarından işittikten sonra tapınır
 
 ### Açıklama
 
-Önceki yaklaşımlarla benliği bilemeyenler, öğretiyi başkalarından işittikten sonra tapınabilirler. İşittiklerine adanmanın onları da ölümün ötesine geçirdiği söylenir. Böylece işitme ve tapınma, tekrarlanan ölümlü varoluştan kurtuluş araçları olarak derin düşünme, ayırt edici bilgi ve eylemin yanında yer alır.
+Önceki yaklaşımlarla benliği bilemeyenler, öğretiyi başkalarından işittikten sonra tapınabilirler. İşittiklerine adanmanın onları da ölümün ötesine geçirdiği söylenir. Böylece işitme ve tapınma, tekrarlanan ölümlü varoluştan kurtuluş araçları olarak meditasyon, ayırt edici bilgi ve eylemin yanında yer alır.
 
 ## 13.27
 
@@ -293,11 +293,11 @@ Hareket eden veya etmeyen her varlık, alan ile bilenin birleşmesi yoluyla orta
 
 ### Anlam
 
-Ölenlerin içinde ölmeyeni, tüm varlıklarda eşit biçimde ikamet eden yüce Rab’bi gören kimse, gerçekten görür.
+Ölenlerin içinde ölmeyeni, tüm varlıklarda eşit biçimde ikamet eden en yüce Rab’bi gören kimse, gerçekten görür.
 
 ### Açıklama
 
-Gerçek görme, tüm varlıklarda eşit biçimde bulunan yüce Rab’bi tanır. Onların bedenleri yok olur, fakat içlerinde ikamet eden Rab yok olmaz. Anlatılan eşitlik, bedensel biçimleri ve yaşamları farklı olan varlıkların içindeki o ölümsüz ilahi varlıkla ilgilidir. Bu bilgi, sonraki dizenin benliğe zarar vermekten özgürlük anlatımına geçer.
+Gerçek görme, tüm varlıklarda eşit biçimde bulunan en yüce Rab’bi tanır. Onların bedenleri yok olur, fakat içlerinde ikamet eden Rab yok olmaz. Anlatılan eşitlik, bedensel biçimleri ve yaşamları farklı olan varlıkların içindeki o ölümsüz ilahi varlıkla ilgilidir. Bu bilgi, sonraki dizenin benliğe zarar vermekten özgürlük anlatımına geçer.
 
 ## 13.29
 
@@ -317,7 +317,7 @@ Tüm eylemlerin yalnızca doğa tarafından yapıldığını ve benliğin eylemd
 
 ### Açıklama
 
-Tüm eylemler doğa tarafından yapılır; benlik bir eyleyen değildir. Krishna bu iki gerçeğin tanınmasını gerçek görme olarak adlandırır. Bedensel etkinlik, duyusal işlevler ve zihinsel süreçler doğaya aittir. Onları bilen bilinçli benlik onları yapmaz. Doğanın etkinliği ile benliğin eylemsizliği arasındaki bu ayrım, bilginin benliği bağdan nasıl kurtardığını açıklar.
+Tüm eylemler doğa tarafından yapılır; benlik bir eyleyen değildir. Krishna bu iki gerçeğin tanınmasını gerçek görme olarak adlandırır. Bedensel etkinlik, duyusal işlevler ve zihinsel süreçler doğaya aittir. Onları bilen bilinçli benlik onları yapmaz. Doğanın etkinliği ile benliğin eyleyen olmaması arasındaki bu ayrım, bilginin benliği bağdan nasıl kurtardığını açıklar.
 
 ## 13.31
 
@@ -333,11 +333,11 @@ Bilen, ayrı varlıkları bir tek gerçeklikte dinlenirken ve ondan yayılırken
 
 ### Anlam
 
-Başlangıçsız ve niteliksiz olduğu için bu bozulmaz yüce Benlik, bedende bulunduğu hâlde ne eylemde bulunur ne de kirlenir, Kunti’nin oğlu.
+Başlangıçsız ve niteliksiz olduğu için bu bozulmaz en yüce Benlik, bedende bulunduğu hâlde ne eylemde bulunur ne de kirlenir, Kunti’nin oğlu.
 
 ### Açıklama
 
-Yüce Benlik bozulmazdır çünkü başlangıcı yoktur ve doğanın niteliklerinin hiçbirine sahip değildir. Bir bedende bulunmasına karşın ne eylemde bulunur ne de eylemin kirini alır. Bu nedenle bedenin etkinliği benliği değiştirmez veya kirletmez. Krishna bundan sonra bu ilişkiyi uzay ve güneş karşılaştırmalarıyla açıklar.
+En yüce Benlik bozulmazdır çünkü başlangıcı yoktur ve doğanın niteliklerinin hiçbirine sahip değildir. Bir bedende bulunmasına karşın ne eylemde bulunur ne de eylemin kirini alır. Bu nedenle bedenin etkinliği benliği değiştirmez veya kirletmez. Krishna bundan sonra bu ilişkiyi uzay ve güneş karşılaştırmalarıyla açıklar.
 
 ## 13.33
 
@@ -363,16 +363,16 @@ Tek bir güneş tüm dünyayı aydınlatır; tek bir bilen tüm alanı aydınlat
 
 ### Anlam
 
-Bilgi gözüyle alan ile bilen arasındaki ayrımı ve varlıkların doğasından kurtuluşu bilenler, yüce olana ulaşırlar.
+Bilgi gözüyle alan ile bilen arasındaki ayrımı ve varlıkların doğasından kurtuluşu bilenler, en yüce olana ulaşırlar.
 
 ### Açıklama
 
-Alanı bileninden ayırt edenler ve doğadan kurtuluşu anlayanlar yüce olana ulaşırlar. “Bilgi gözü”, bölüm boyunca öğretilen ayırt ediştir. Onun nesnesi hem beden ile benlik arasındaki fark hem de bağlılık ve tekrarlanan doğum üreten doğayla birliktelikten kurtuluştur.
+Alanı bileninden ayırt edenler ve doğadan kurtuluşu anlayanlar en yüce olana ulaşırlar. “Bilgi gözü”, bölüm boyunca öğretilen ayırt ediştir. Onun nesnesi hem beden ile benlik arasındaki fark hem de bağlılık ve tekrarlanan doğum üreten doğayla birliktelikten kurtuluştur.
 
 ## Kaynaklar
 
 1. **Bhagavad Gita, Bölüm 13, Sanskritçe kaynak.** Görüntülenen Devanagari ve bundan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl kaynaktaki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XIII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün metinlerdir. [Bölüm XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XIII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).
 
 3. **Alan ve bileni üzerine geleneksel Sanskritçe yorumlar.** Shankara ve Ramanuja, bireysel bilme ile Rab arasındaki ilişkiyi farklı biçimlerde açıklarlar. Bu bölüm yerel soruyu 13.1’de tutar; proje Krishna’nın açılış yanıtını 13.1 olarak numaralandırır, yani bu okuyucudan bir eksiktir. [Bölüm 13 Sanskritçe metin ve yorumlar](https://www.bhagavadgita.eu/en/?cat=12).

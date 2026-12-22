@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bölüm 14: doğanın üç ipliği'
 excerpt: >-
-  Doğanın nitelikleri ve onların ötesindeki özgürlük üzerine her dizenin özgün anlam aktarımı
-  ve bağlamına uygun açıklaması.
+  Doğanın nitelikleri ve onların ötesindeki özgürlük üzerine her dize için yazılmış özgün İngilizce anlam aktarımının
+  ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 14
 tags:
@@ -15,7 +15,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna, sattva, rajas ve tamas’ın doğadan nasıl ortaya çıktığını ve yok olmayan bedenlenmiş benliği nasıl bağladığını anlatır. Bunların davranış, bilgi ve yeniden doğuştaki etkilerini ayırt eder, ardından gunalardan kurtuluşu açıklar. Arjuna, onların ötesine geçmiş birinin nasıl tanınacağını sorar. Krishna ise o kişinin nitelikleriyle ve kendisine sarsılmaz bağlılıkla yanıt verir.
 
-Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 14.1
 
@@ -81,11 +81,11 @@ Sattva arı, aydınlatıcı ve bozukluktan uzaktır. Mutluluğa ve bilgiye bağl
 
 ### Anlam
 
-Rajas’ı arzu ve bağlılıkla ortaya çıkan tutku niteliği olarak bil. Bedenlenmiş benliği eyleme bağlılık yoluyla bağlar, Kunti’nin oğlu.
+Rajas’ı şiddetli arzu ve bağlılıkla ortaya çıkan tutku niteliği olarak bil. Bedenlenmiş benliği eyleme bağlılık yoluyla bağlar, Kunti’nin oğlu.
 
 ### Açıklama
 
-Rajas tutkuludur ve arzu ile bağlılıkla ortaya çıkar. Bedenlenmiş benliği eyleme bağlılık yoluyla bağlar. Etkisi altındaki kişi etkinliği ve onun arzulanan sonuçlarını arar. İleride artışının belirtileri olarak sıralanan açgözlülük, girişimler, huzursuzluk ve şiddetli arzudan sorumlu nitelik budur.
+Rajas tutkuludur ve şiddetli arzu ile bağlılıkla ortaya çıkar. Bedenlenmiş benliği eyleme bağlılık yoluyla bağlar. Etkisi altındaki kişi etkinliği ve onun arzulanan sonuçlarını arar. İleride artışının belirtileri olarak sıralanan açgözlülük, girişimler, huzursuzluk ve şiddetli arzudan sorumlu nitelik budur.
 
 ## 14.8
 
@@ -161,7 +161,7 @@ Bedenlenmiş olan sattva baskınken öldüğünde, o kişi en yüceyi bilenlerin
 
 ### Anlam
 
-Rajas içinde ölen eyleme bağlı olanlar arasında doğar; tamas içinde ölen yanılsamalı doğum biçimlerinde doğar.
+Rajas içinde ölen eyleme bağlı olanlar arasında doğar; tamas içinde ölen aldanmış varlıklara özgü doğum biçimlerinde doğar.
 
 ### Açıklama
 
@@ -195,7 +195,7 @@ Sattva’da yerleşik olanlar yukarı gider; rajas’ta olanlar ortada kalır; t
 
 ### Açıklama
 
-Sattva’da yerleşik olanlar yükselir; rajas’ın yönettikleri ortada kalır; tamas’ın en aşağı işleyişlerinde yaşayanlar alçalır. Krishna üç niteliğin ürettiği varış yerlerini sıralar. Bu, anlatımın tüm alanlarından kurtuluşa dönmesinden önce, farklı meyveler ve yeniden doğuşlar hakkındaki öğretiyi izler.
+Sattva’da yerleşik olanlar yükselir; rajas’ın yönettikleri ortada kalır; tamas’ın en aşağı işleyişlerinde yaşayanlar alçalır. Krishna üç niteliğin ürettiği varış yerlerini sıralar. Bu, anlatımın, niteliklerin oluşturduğu alanın bütününden kurtuluşa dönmesinden önce, farklı meyveler ve yeniden doğuşlar hakkındaki öğretiyi izler.
 
 ## 14.19
 
@@ -255,13 +255,13 @@ Haz ve acıda eşit olan, benlikte yerleşik, bir toprak parçasını, bir taş�
 
 ### Açıklama
 
-Kişi benlikte yerleşiktir ve haz ile acıda eşit kalır. Toprak, taş ve altın eşit saygı görür; hoş ve nahoş şeyler, kınama ve övgü de öyledir. Krishna bunları niteliklerden özgürlüğün belirtileri olarak verir: değer ve deneyimdeki alışılmış farklar artık kişinin kararlılığını bozmaz.
+Kişi benlikte yerleşiktir ve haz ile acıda eşit kalır. Toprak, taş ve altına eşit bir bakışla bakılır; hoş ve nahoş şeyler, kınama ve övgü de öyledir. Krishna bunları niteliklerden özgürlüğün belirtileri olarak verir: değer ve deneyimdeki alışılmış farklar artık kişinin kararlılığını bozmaz.
 
 ## 14.25
 
 ### Anlam
 
-Onur ve onursuzlukta eşit olan, dost ve düşman taraflarına karşı eşit olan ve benlik güdümlü tüm girişimleri bırakmış kişinin niteliklerin ötesine geçtiği söylenir.
+Onur ve onursuzlukta eşit olan, dost ve düşman taraflarına karşı eşit olan ve kendi güdülerinden doğan tüm girişimleri bırakmış kişinin niteliklerin ötesine geçtiği söylenir.
 
 ### Açıklama
 
@@ -281,7 +281,7 @@ Bağlılık yoluyla Krishna’ya sarsılmaz hizmet, uygulayıcıyı üç niteli�
 
 ### Anlam
 
-Çünkü ölümsüz ve yok olmayan Brahman’ın, kalıcı dharmanın ve tam mutluluğun dayanağı benim.
+Çünkü ölümsüz ve yok olmayan Brahman’ın, ebedî dharmanın ve tam mutluluğun dayanağı benim.
 
 ### Açıklama
 
@@ -291,6 +291,6 @@ Krishna, kendisine bağlılığın neden niteliklerin ötesine götürebileceği
 
 1. **Bhagavad Gita, Bölüm 14, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST aktarımı, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XIV.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır. [Bölüm XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XIV.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
 
 3. **14.27 üzerine Shankara ve Ramanuja.** Özgün Sanskritçe yorumlar, Krishna’nın Brahman’ın ve kurtuluşun dayanağı oluşuna dair farklı açıklamalar sunar. [14.27 üzerine Sanskritçe metin ve yorumlar](https://www.bhagavadgita.eu/en/?p=4970).

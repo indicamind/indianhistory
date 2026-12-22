@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bölüm 18: feragat, lütuf ve Arjuna’nın kararı'
 excerpt: >-
-  Gita’nın sonuç bölümündeki 78 dizenin tamamının özgün anlam aktarımı ve ayrıntılı bağlamsal
-  açıklaması.
+  Gita’nın sonuç bölümündeki 78 dizenin tamamı için yazılmış özgün İngilizce anlam aktarımının ve ayrıntılı bağlamsal
+  açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 18
 tags:
@@ -15,7 +15,7 @@ sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 
 Krishna, feragati (saṃnyāsa) bırakıştan (tyāga) ayırt eder, eylemin nedenlerini açıklar ve bilgiyi, eylemi ve eyleyeni gunalar aracılığıyla sınıflandırır. Dört varnanın görevlerini ve Brahman’a erişimi ortaya koyar, ardından kendisine bağlılık ve sığınma buyurur. Arjuna itaat edeceğini bildirir. Sanjaya, Krishna ile yay taşıyan Arjuna’nın bulunduğu yerde talihin ve zaferin var olduğunu onaylayarak bölümü kapatır.
 
-Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 18.1
 
@@ -31,7 +31,7 @@ Arjuna, Krishna’dan *saṃnyāsa* (feragat) ile *tyāga* (bırakış) arasınd
 
 ### Anlam
 
-Rab şöyle dedi: Bilginler feragati, arzulanan sonuçlar için girişilen eylemleri bir kenara bırakmak olarak anlar. Ayırt etme gücüne sahip olanlar ise bırakışı, tüm eylemlerin meyvelerinden vazgeçmek olarak tanımlar.
+Kutlu Rab şöyle dedi: Bilginler feragati, arzulanan sonuçlar için girişilen eylemleri bir kenara bırakmak olarak anlar. Ayırt etme gücüne sahip olanlar ise bırakışı, tüm eylemlerin meyvelerinden vazgeçmek olarak tanımlar.
 
 ### Açıklama
 
@@ -51,7 +51,7 @@ Krishna, eylemi terk etme konusundaki iki görüşü aktarır. Bazıları eylemi
 
 ### Anlam
 
-Bırakış hakkındaki kesin hükmümü dinle, Bharataların en önde gelenı. İnsanlar arasında kaplan, bırakışın üç türlü olduğu söylenmiştir.
+Bırakış hakkındaki kesin hükmümü dinle, Bharataların en önde geleni. İnsanlar arasında kaplan, bırakışın üç türlü olduğu söylenmiştir.
 
 ### Açıklama
 
@@ -115,7 +115,7 @@ Berraklıkla dolu, ayırt etme gücüne sahip ve kuşkudan arınmış olan bıra
 
 ### Açıklama
 
-Sattva ile dolu ve kuşkudan arınmış ayırt edici feragat ehli, ne hoş olmayan eylemden nefret eder ne de hoş olana bağlanır. Hangi görevin kabul edileceğini çekim ve tiksinti belirlemez. Bu, 18.9’daki sattvik bırakış tanımından sonra bırakan kişinin tutumunu betimler.
+Sattva ile dolu ve kuşkudan arınmış ayırt etme gücüne sahip feragat ehli, ne hoş olmayan eylemden nefret eder ne de hoş olana bağlanır. Hangi görevin kabul edileceğini çekim ve tiksinti belirlemez. Bu, 18.9’daki sattvik bırakış tanımından sonra bırakan kişinin tutumunu betimler.
 
 ## 18.11
 
@@ -181,11 +181,11 @@ Beş nedeni saydıktan sonra Krishna, yalıtılmış benliğin tek başına eyle
 
 ### Anlam
 
-Eğilimi bencil sahiplenmeden arınmış ve anlayışı lekelenmemiş olan kişi, bu insanları öldürse bile ne öldürür ne de bağlanır.
+Eğilimi egoya dayalı sahiplenmeden arınmış ve anlayışı lekelenmemiş olan kişi, bu insanları öldürse bile ne öldürür ne de bağlanır.
 
 ### Açıklama
 
-Krishna, bencil sahiplenmeden arınmış ve lekelenmemiş bir anlayışa sahip olanın, bu insanları öldürürken bile ne öldürdüğünü ne de bağlandığını söyler. Shankara bunu benliğin nihai eylemsizliğiyle açıklar; Ramanuja ise bireysel eyleyiciliği içte oturan Rab’be bağımlı kılar. Bu ifade hem öldürme hem de karmik bağlanmanın yokluğu ile ilgilidir. [3]
+Krishna, egoya dayalı sahiplenmeden arınmış ve lekelenmemiş bir anlayışa sahip olanın, bu insanları öldürürken bile ne öldürdüğünü ne de bağlandığını söyler. Shankara bunu benliğin nihai olarak eyleyen olmamasıyla açıklar; Ramanuja ise bireysel eyleyiciliği içte oturan Rab’be bağımlı kılar. Bu ifade hem öldürme hem de karmik bağlanmanın yokluğu ile ilgilidir. [3]
 
 ## 18.18
 
@@ -251,11 +251,11 @@ Sattvik eylem, bağlılık, çekim, tiksinti veya meyve arzusu olmaksızın yeri
 
 ### Anlam
 
-Arzulanan nesneleri isteyen bir kimse tarafından ya da bencil kendini öne sürmeyle, büyük bir zorlanmayla yerine getirilen eyleme rajasik denir.
+Arzulanan nesneleri isteyen bir kimse tarafından ya da egoya dayalı kendini öne sürmeyle, büyük bir zorlanmayla yerine getirilen eyleme rajasik denir.
 
 ### Açıklama
 
-Rajasik eylem, arzulanan nesneler için veya bencil kendini öne sürmeden dolayı yapılır ve büyük çaba içerir. Bu yorucu icra, arzuya ya da eyleyenin "ben" iddiasına bağlıdır. Bu özellikler onu 18.23’teki buyrulmuş, bağlılıktan arınmış eylemden ayırır.
+Rajasik eylem, arzulanan nesneler için veya egoya dayalı kendini öne sürmeden dolayı yapılır ve büyük çaba içerir. Bu yorucu icra, arzuya ya da eyleyenin "ben" iddiasına bağlıdır. Bu özellikler onu 18.23’teki buyrulmuş, bağlılıktan arınmış eylemden ayırır.
 
 ## 18.25
 
@@ -271,21 +271,21 @@ Tamasik eyleme, sonuçları, kaybı, zararı veya eyleyenin kapasitesi düşün�
 
 ### Anlam
 
-Bağlılıktan ve bencil övünmeden arınmış, sebat ve coşkuyla donanmış, başarı ya da başarısızlıktan etkilenmeyen eyleyene sattvik denir.
+Bağlılıktan ve egoya dayalı övünmeden arınmış, sebat ve coşkuyla donanmış, başarı ya da başarısızlıktan etkilenmeyen eyleyene sattvik denir.
 
 ### Açıklama
 
-Sattvik bir eyleyen, bağlılıktan ve bencil övünmeden uzaktır, coşkuyla sebat eder ve başarı ya da başarısızlıkla değişmez. Bu nitelikler, 18.23–25’teki eylem sınıflandırmasının ardından eyleyeni betimler. Bağlanmama ve dinginlik, sebat ve enerjiyle birlikte anılır.
+Sattvik bir eyleyen, bağlılıktan ve egoya dayalı övünmeden uzaktır, coşkuyla sebat eder ve başarı ya da başarısızlıkla değişmez. Bu nitelikler, 18.23–25’teki eylem sınıflandırmasının ardından eyleyeni betimler. Bağlanmama ve dinginlik, sebat ve enerjiyle birlikte anılır.
 
 ## 18.27
 
 ### Anlam
 
-Bağlı olan, eylemin meyvesini arayan, açgözlü, zarar verici ve saf olmayan, sevinç ve kedere kapılan eyleyen rajasik olarak tanımlanır.
+Bağlı olan, eylemin meyvesini arayan, açgözlü, zarar verici ve saf olmayan, coşkun sevinç ve kedere kapılan eyleyen rajasik olarak tanımlanır.
 
 ### Açıklama
 
-Rajasik bir eyleyen bağlıdır, meyveyi arar, açgözlüdür, zarar vericidir, saf değildir ve sevinç ile keder arasında gidip gelir. Krishna sonuçlara yönelik arzuyu bu davranış ve tepki nitelikleriyle birleştirir. Bu betimleme, 18.26’daki bağlanmamış ve dengeli eyleyenle karşıtlık oluşturur.
+Rajasik bir eyleyen bağlıdır, meyveyi arar, açgözlüdür, zarar vericidir, saf değildir ve coşkun sevinç ile keder arasında gidip gelir. Krishna sonuçlara yönelik arzuyu bu davranış ve tepki nitelikleriyle birleştirir. Bu betimleme, 18.26’daki bağlanmamış ve dengeli eyleyenle karşıtlık oluşturur.
 
 ## 18.28
 
@@ -311,11 +311,11 @@ Krishna, *buddhi* (anlayış veya ayırt etme) ve *dhṛti* (sebat) konularına 
 
 ### Anlam
 
-Girişimi ve geri çekilmeyi, yapılması gerekeni ve yapılmaması gerekeni, tehlikeyi ve güvenliği, bağlanmayı ve kurtuluşu bilen anlayış sattviktir, Partha.
+Eyleme geçmeyi ve eylemden geri durmayı, yapılması gerekeni ve yapılmaması gerekeni, tehlikeyi ve güvenliği, bağlanmayı ve kurtuluşu bilen anlayış sattviktir, Partha.
 
 ### Açıklama
 
-Sattvik anlayış girişimi geri çekilmeden, yapılması gerekeni yapılmaması gerekenden, tehlikeyi güvenlikten ve bağlanmayı kurtuluştan ayırt eder. Bunlar onun doğru bildiği nesnelerdir. Dize, ayırt etmeyi davranış ve erişimdeki bu farkları tanıma yetisiyle tanımlar.
+Sattvik anlayış eyleme geçmeyi eylemden geri durmadan, yapılması gerekeni yapılmaması gerekenden, tehlikeyi güvenlikten ve bağlanmayı kurtuluştan ayırt eder. Bunlar onun doğru bildiği nesnelerdir. Dize, ayırt etmeyi davranış ve erişimdeki bu farkları tanıma yetisiyle tanımlar.
 
 ## 18.31
 
@@ -361,17 +361,17 @@ Rajasik sebat, bağlı kalarak ve meyvelerini arzulayarak dharmaya, hazza ve mad
 
 ### Anlam
 
-Ayırt etme gücünden yoksun bir kimsenin uykuyu, korkuyu, kederi, yılgınlığı ve kibiri bırakmadığı sebat tamasiktir, Partha.
+Ayırt etme gücünden yoksun bir kimsenin uykuyu, korkuyu, kederi, yılgınlığı ve kibri bırakmadığı sebat tamasiktir, Partha.
 
 ### Açıklama
 
-Tamasik sebat, ayırt etme gücünden yoksun bir kişiyi uykuya, korkuya, kedere, yılgınlığa ve kibire bağlı tutar. Kişi bu durumları elden bırakmaz. Bu, sürdürdüğü şeyleri ve buna eşlik eden ayırt etme yoksunluğunu adlandırarak üç sebat türünü tamamlar.
+Tamasik sebat, ayırt etme gücünden yoksun bir kişiyi uykuya, korkuya, kedere, yılgınlığa ve kibre bağlı tutar. Kişi bu durumları elden bırakmaz. Bu, sürdürdüğü şeyleri ve buna eşlik eden ayırt etme yoksunluğunu adlandırarak üç sebat türünü tamamlar.
 
 ## 18.36
 
 ### Anlam
 
-Şimdi Bharataların en önde gelenı, üç tür mutluluğu benden dinle: alıştırma yoluyla kişinin haz duymaya vardığı ve acının sonuna ulaştığı mutluluk—
+Şimdi Bharataların en önde geleni, üç tür mutluluğu benden dinle: alıştırma yoluyla kişinin haz duymaya vardığı ve acının sonuna ulaştığı mutluluk—
 
 ### Açıklama
 
@@ -411,11 +411,11 @@ Tamasik mutluluk, benliği başlangıcından itibaren ve sürdürülüşü boyun
 
 ### Anlam
 
-Yeryüzünde ya da gökteki tanrılar arasında, doğadan doğan bu üç gunadan özgür hiçbir varlık yoktur.
+Yeryüzünde ya da göksel âlemdeki tanrılar arasında, doğadan doğan bu üç gunadan özgür hiçbir varlık yoktur.
 
 ### Açıklama
 
-Yeryüzünde ya da gökteki tanrılar arasında hiçbir varlık doğadan doğan bu üç gunadan özgür değildir. Bu ifade hem insanları hem de ilahi varlıkları kapsar. Krishna dört varnanın görevlerini betimlemeden önce, bilgi, eylem, eyleyenler, anlayış, sebat ve mutlulukla ilgili önceki sınıflandırmayı kapatır.
+Yeryüzünde ya da göksel âlemdeki tanrılar arasında hiçbir varlık doğadan doğan bu üç gunadan özgür değildir. Bu ifade hem insanları hem de ilahi varlıkları kapsar. Krishna dört varnanın görevlerini betimlemeden önce, bilgi, eylem, eyleyenler, anlayış, sebat ve mutlulukla ilgili önceki sınıflandırmayı kapatır.
 
 ## 18.41
 
@@ -431,11 +431,11 @@ Krishna brahminleri, kshatriyaları, vaishyaları ve shudraları adlandırır ve
 
 ### Anlam
 
-Dinginlik, duyu denetimi, çile, arılık, sabır, doğruluk, bilgi, gerçekleşmiş kavrayış ve kutsal öğretime güven, brahminin doğasından doğan işidir.
+Dinginlik, duyu denetimi, çile, arılık, sabır, açık ve dosdoğru davranış, bilgi, deneyimle kavranmış anlayış ve kutsal öğretime güven, brahminin doğasından doğan işidir.
 
 ### Açıklama
 
-Brahminin işi dinginlik, duyuların denetimi, çile, arılık, sabır, doğruluk, bilgi, gerçekleşmiş kavrayış ve kutsal öğretime inancı içerir. Krishna bunları brahminin doğasından doğan nitelikler olarak betimler. *Jñāna* ve *vijñāna*, bilgiyi gerçekleşmiş kavrayıştan ayırır; *āstikya* ise kutsal öğretimin onaylanmasını adlandırır.
+Brahminin işi dinginlik, duyuların denetimi, çile, arılık, sabır, açık ve dosdoğru davranış, bilgi, deneyimle kavranmış anlayış ve kutsal öğretime inancı içerir. Krishna bunları brahminin doğasından doğan nitelikler olarak betimler. *Jñāna* ve *vijñāna*, bilgiyi deneyimle kavranmış anlayıştan ayırır; *āstikya* ise kutsal öğretimin onaylanmasını adlandırır.
 
 ## 18.43
 
@@ -501,11 +501,11 @@ Arjuna’ya, kusurları olsa bile doğasıyla birlikte doğan işi terk etmemesi
 
 ### Anlam
 
-Her yerde bağlanmamış bir anlayışla, özdenetimli ve arzudan arınmış olarak kişi, feragat yoluyla eylemden özgürlüğün en yüksek yetkinliğine erişir.
+Her yerde bağlanmamış bir anlayışla, özdenetimli ve şiddetli arzudan arınmış olarak kişi, feragat yoluyla eylemden özgürlüğün en yüksek yetkinliğine erişir.
 
 ### Açıklama
 
-Krishna, feragat yoluyla erişilen eylemden özgürlüğün en yüksek yetkinliğini betimler. Koşulları her yerde bağlanmamış anlayış, özdenetim ve arzunun yokluğudur. *Naiṣkarmya-siddhi* bu yetkinliği adlandırır ve bu da Brahman’a erişim hakkındaki sonraki açıklamaya yol açar.
+Krishna, feragat yoluyla erişilen eylemden özgürlüğün en yüksek yetkinliğini betimler. Koşulları her yerde bağlanmamış anlayış, özdenetim ve şiddetli arzunun yokluğudur. *Naiṣkarmya-siddhi* bu yetkinliği adlandırır ve bu da Brahman’a erişim hakkındaki sonraki açıklamaya yol açar.
 
 ## 18.50
 
@@ -531,7 +531,7 @@ Uygulayıcı arınmış bir anlayışa sahiptir, benliği sebatla yönetir, ses 
 
 ### Anlam
 
-—tenhada yaşayan, az yiyen, sözü, bedeni ve zihni yöneten, her zaman meditasyon yogasına yönelmiş ve tutkusuzluğu sağlamca benimseyen—
+—sık sık tenhaya çekilen, az yiyen, sözü, bedeni ve zihni yöneten, her zaman meditasyon yogasına yönelmiş ve tutkusuzluğu sağlamca benimseyen—
 
 ### Açıklama
 
@@ -541,21 +541,21 @@ Uygulayıcı tenhada yaşar, az yer, sözü, bedeni ve zihni dizginler, meditasy
 
 ### Anlam
 
-—bencilliği, zorba gücü, kibri, arzuyu, öfkeyi ve sahiplenmeciliği bırakan, "benim" duygusundan arınmış ve huzur içinde olan kişi, Brahman’da yerleşmeye uygun hale gelir.
+—ego duygusunu, zorba gücü, kibri, arzuyu, öfkeyi ve sahiplenmeciliği bırakan, "benim" duygusundan arınmış ve huzur içinde olan kişi, Brahman’da yerleşmeye uygun hale gelir.
 
 ### Açıklama
 
-Uygulayıcı bencilliği, zorba gücü, kibri, arzuyu, öfkeyi ve sahiplenmeciliği bırakır. "Benim" iddiasından arınmış ve huzur içinde olan böyle bir kişi Brahman’da yerleşmeye uygun hale gelir. Bu, 18.51–53 cümlesini tamamlar.
+Uygulayıcı ego duygusunu, zorba gücü, kibri, arzuyu, öfkeyi ve sahiplenmeciliği bırakır. "Benim" iddiasından arınmış ve huzur içinde olan böyle bir kişi Brahman’da yerleşmeye uygun hale gelir. Bu, 18.51–53 cümlesini tamamlar.
 
 ## 18.54
 
 ### Anlam
 
-Brahman’da yerleşmiş, berrak ve dingin bir benlikle kişi ne kederlenir ne de arzular. Tüm varlıklara karşı eşit olarak, bana yönelik en yüce bağlılığa erişir.
+Brahman’da yerleşmiş, berrak ve dingin bir benlikle kişi ne kederlenir ne de şiddetli arzu duyar. Tüm varlıklara karşı eşit olarak, bana yönelik en yüce bağlılığa erişir.
 
 ### Açıklama
 
-Brahman’da yerleşmiş olan kişi dingindir, ne kederlenir ne de arzular ve tüm varlıklara eşit bakar. Krishna böyle bir kişinin kendisine yönelik en yüce bağlılığa eriştiğini söyler. Dize, Brahman’ı gerçekleştirme durumunu en yüksek bağlılığa erişimle birleştirir.
+Brahman’da yerleşmiş olan kişi dingindir, ne kederlenir ne de arzular ve tüm varlıklara eşit bakar. Krishna böyle bir kişinin kendisine yönelik en yüce bağlılığa eriştiğini söyler. Dize, Brahman’ı idrak etme durumunu en yüksek bağlılığa erişimle birleştirir.
 
 ## 18.55
 
@@ -591,21 +591,21 @@ Arjuna’ya tüm eylemleri zihnen Krishna’ya teslim etmesi, Krishna’yı en y
 
 ### Anlam
 
-Dikkatin bendeyken, lütfumla tüm güçlükleri aşacaksın. Fakat bencillikle dinlemeyi reddedersen, mahvolacaksın.
+Dikkatin bendeyken, lütfumla tüm güçlükleri aşacaksın. Fakat egoya dayanarak dinlemeyi reddedersen, mahvolacaksın.
 
 ### Açıklama
 
-Krishna, zihin kendisine sabitlendiğinde Arjuna’nın kendi lütfuyla tüm güçlükleri aşacağını vadeder. Ayrıca bencillikle dinlemeyi reddetmenin yıkım getireceği uyarısında bulunur. Dize her iki sonucu da belirtir: bağlılık ve lütuf yoluyla kurtuluş ile bencil ret yoluyla yıkım.
+Krishna, zihin kendisine sabitlendiğinde Arjuna’nın kendi lütfuyla tüm güçlükleri aşacağını vadeder. Ayrıca egoya dayanarak dinlemeyi reddetmenin yıkım getireceği uyarısında bulunur. Dize her iki sonucu da belirtir: bağlılık ve lütuf yoluyla kurtuluş ile egoya dayalı ret yoluyla yıkım.
 
 ## 18.59
 
 ### Anlam
 
-Bencilliğe dayanarak "Savaşmayacağım" diye düşünürsen, senin o kararın boştur. Doğan seni sürükleyecektir.
+Egoya dayanarak "Savaşmayacağım" diye düşünürsen, senin o kararın boştur. Doğan seni sürükleyecektir.
 
 ### Açıklama
 
-Krishna "Savaşmayacağım" şeklindeki bencil kararı boş olarak niteler. Arjuna’nın doğası onu eyleme sürükleyecektir. 2.9’da belirtilen ret böylece doğrudan yanıtlanır: Krishna, Arjuna’nın kendi doğasının o kararı aşacağını söyler.
+Krishna "Savaşmayacağım" şeklindeki egoya dayalı kararı boş olarak niteler. Arjuna’nın doğası onu eyleme sürükleyecektir. 2.9’da belirtilen ret böylece doğrudan yanıtlanır: Krishna, Arjuna’nın kendi doğasının o kararı aşacağını söyler.
 
 ## 18.60
 
@@ -621,7 +621,7 @@ Arjuna kendi doğasından doğan işle bağlıdır. Krishna onun yanılgı yüz�
 
 ### Anlam
 
-Rab tüm varlıkların kalbinde oturur, Arjuna, bir düzeneğin üzerine yerleştirilmiş gibi tüm varlıkları mayasıyla döndürerek.
+Rab tüm varlıkların kalbinde oturur, Arjuna, bir düzeneğin üzerine yerleştirilmiş tüm varlıkları mayasıyla döndürerek.
 
 ### Açıklama
 
@@ -645,7 +645,7 @@ Böylece sana gizliden daha gizli bilgiyi açıkladım. Onun üzerinde tam olara
 
 ### Açıklama
 
-Krishna sırdan daha sır olan bilgiyi açıkladığını söyler ve Arjuna’ya bunun üzerinde tam olarak düşünmesini söyler. Ardından "Dilediğin gibi davran" der. Dize, eylem kararından önce öğretinin gözden geçirilmesini doğrudan ister.
+Krishna gizliden daha gizli olan bilgiyi açıkladığını söyler ve Arjuna’ya bunun üzerinde tam olarak düşünmesini söyler. Ardından "Dilediğin gibi davran" der. Dize, eylem kararından önce öğretinin gözden geçirilmesini doğrudan ister.
 
 ## 18.64
 
@@ -655,7 +655,7 @@ Hepsinin en gizlisi olan en yüce sözümü bir kez daha dinle. Bana derinden se
 
 ### Açıklama
 
-Krishna, Arjuna’dan en yüce ve en sır sözünü bir kez daha dinlemesini ister. Bunu söyleme nedenini belirtir: Arjuna ona derinden sevgilidir ve öğreti onun iyiliği içindir. Sonraki iki dize bağlılık ve sığınmaya ilişkin son buyrukları içerir.
+Krishna, Arjuna’dan en yüce ve en gizli sözünü bir kez daha dinlemesini ister. Bunu söyleme nedenini belirtir: Arjuna ona derinden sevgilidir ve öğreti onun iyiliği içindir. Sonraki iki dize bağlılık ve sığınmaya ilişkin son buyrukları içerir.
 
 ## 18.65
 
@@ -785,7 +785,7 @@ Ve Hari’nin o son derece harika biçimini tekrar tekrar anımsadıkça şaşk�
 
 ### Açıklama
 
-Sanjaya ayrıca Hari’nin son derece harika biçimini de tekrar tekrar anımsar. Bu, 11. Bölümde açıklanan evrensel biçimi anımsatır. Anının kendisini büyük bir şaşkınlık ve yenilenmiş sevinçle doldurduğunu söyleyerek, anımsanan görümü 18.76’daki anımsanan diyaloğa ekler.
+Sanjaya ayrıca Hari’nin son derece harika biçimini de tekrar tekrar anımsar. Bu, 11. Bölümde açığa çıkarılan evrensel biçimi anımsatır. Anının kendisini büyük bir şaşkınlık ve yenilenmiş sevinçle doldurduğunu söyleyerek, anımsanan görümü 18.76’daki anımsanan diyaloğa ekler.
 
 ## 18.78
 
@@ -801,6 +801,6 @@ Sanjaya, yoganın Rabbi Krishna ile yay taşıyan Arjuna’nın bulunduğu yerde
 
 1. **Bhagavad Gita, Bölüm 18, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST aktarımı, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XVIII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır. [Bölüm XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XVIII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
 
 3. **Bölüm 18 üzerine özgün Sanskritçe yorumlar.** Shankara ve Ramanuja, eyleyicilik, bilgi yoluyla algılanan birlik ve 18.66’daki bırakış üzerine farklı okumalar sunar. Karşılaştırmalı açıklamalar bunları tek bir öğreti olarak ele almak yerine bu farkları belirtir. [Bölüm 18 yorumları](https://www.bhagavadgita.eu/en/?cat=7); [beş neden, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [eyleyicilik, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [bilgi, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [sığınma, 18.66](https://www.bhagavadgita.eu/en/?p=5529).

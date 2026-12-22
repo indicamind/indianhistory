@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, Bölüm 16: tanrısal ve yıkıcı yaradılışlar'
 excerpt: >-
-  Karakter, arzu, yıkıcı davranış ve ayırt etme gücü üzerine her dizenin özgün anlam aktarımı
-  ve bağlamına uygun açıklaması.
+  Karakter, arzu, yıkıcı davranış ve ayırt etme gücü üzerine her dize için yazılmış özgün İngilizce anlam aktarımının
+  ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 16
 tags:
@@ -15,17 +15,17 @@ sourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9
 
 Krishna, tanrısal nitelikleri asurik niteliklerden ayırarak tanrısal olanın kurtuluşa, asurik olanın ise bağlanmaya götürdüğünü söyler. Asurik insanların inançlarını, arzularını ve eylemlerini, cehenneme düşüşlerini ve asurik rahimlerdeki yinelenen doğuşlarını anlatır. Bölüm, arzu, öfke ve açgözlülüğü cehennemin kapıları olarak adlandırarak ve neyin yapılması, neyin yapılmaması gerektiği konusunda kutsal metni otorite kılarak sona erer.
 
-Her **Anlam** bölümü, Sanskritçe metni Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–2]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–2]
 
 ## 16.1
 
 ### Anlam
 
-Rab şöyle dedi: Korkusuzluk, içsel yaradılışın saflığı, bilgi yogasında sebat, cömertlik, ölçülülük, kurban, kutsal metin çalışması, çile ve doğruluk—
+Rab şöyle dedi: Korkusuzluk, içsel yaradılışın saflığı, bilgi yogasında sebat, cömertlik, özdenetim, kurban, kutsal metin çalışması, çile ve açık, dosdoğru davranış—
 
 ### Açıklama
 
-Tanrısal donanımın ilk nitelikleri korkusuzluk, içsel yaradılışın saflığı ve bilgi ile yogada sebattır. Krishna ardından vermeyi, duyuları dizginlemeyi, kurbanı, kutsal metin çalışmasını, çileyi ve doğruluğu sayar. Bunlar, sonucu kurtuluş olan tanrısal donanımla doğmuş kişilerin nitelikleridir. Liste sonraki iki dizede de devam eder.
+Tanrısal donanımın ilk nitelikleri korkusuzluk, içsel yaradılışın saflığı ve bilgi ile yogada sebattır. Krishna ardından vermeyi, duyuları dizginlemeyi, kurbanı, kutsal metin çalışmasını, çileyi ve açık, dosdoğru davranışı sayar. Bunlar, sonucu kurtuluş olan tanrısal donanımla doğmuş kişilerin nitelikleridir. Liste sonraki iki dizede de devam eder.
 
 ## 16.2
 
@@ -81,7 +81,7 @@ Krishna bu dünyadaki yaratılmış varlıkları tanrısal ve asurik olmak üzer
 
 ### Anlam
 
-Asurik insanlar neyin yapılması ve neden kaçınılması gerektiğini anlamazlar. Onlarda ne saflık, ne doğru davranış ne de doğruluk bulunur.
+Asurik insanlar neyin yapılması ve nelerden kaçınılması gerektiğini anlamazlar. Onlarda ne saflık, ne doğru davranış ne de doğruluk bulunur.
 
 ### Açıklama
 
@@ -101,7 +101,7 @@ Asurik insanlar dünyanın doğruluktan, dayanaktan ve bir Rab’den yoksun oldu
 
 ### Anlam
 
-Bu görüşe sarılarak, benlikleri yitik ve anlayışları kıt halde, dünyanın yıkımı için çalışan, şiddetli eylemlerin zararlı kişileri olarak ortaya çıkarlar.
+Bu görüşe sarılarak, benlikleri yitik ve anlayışları kıt halde, dünyanın yıkımı için çalışan, şiddetli eylemlerde bulunan zararlı kişiler olarak ortaya çıkarlar.
 
 ### Açıklama
 
@@ -121,11 +121,11 @@ Asurik insanlar tatmin edilemeyen arzuya sarılırlar. Gösteriş, gurur ve sarh
 
 ### Anlam
 
-Kendilerini ölüme dek süren ölçüsüz kaygıya teslim ederek, arzuların tadını çıkarmayı en yüce amaç sayarak, her şeyin bundan ibaret olduğuna inanırlar.
+Kendilerini ölüme dek süren ölçülemez kaygıya teslim ederek, arzuların tadını çıkarmayı en yüce amaç sayarak, her şeyin bundan ibaret olduğuna inanırlar.
 
 ### Açıklama
 
-Kaygıları ölçüsüzdür ve ölüme dek sürer. Arzuların tadını çıkarmayı en yüce amaç kabul eder ve bunun ötesinde hiçbir şey bulunmadığına inanırlar. Böylece haz arayışı tüm yaşam süreçlerini doldurur. Sonraki dize, bu arayışa eşlik eden beklentileri, öfkeyi ve haksız birikimi betimler.
+Kaygıları ölçülemezdür ve ölüme dek sürer. Arzuların tadını çıkarmayı en yüce amaç kabul eder ve bunun ötesinde hiçbir şey bulunmadığına inanırlar. Böylece haz arayışı tüm yaşam süreçlerini doldurur. Sonraki dize, bu arayışa eşlik eden beklentileri, öfkeyi ve haksız birikimi betimler.
 
 ## 16.12
 
@@ -135,7 +135,7 @@ Yüzlerce beklenti bağıyla bağlanmış, arzu ve öfkeye adanmış olarak, arz
 
 ### Açıklama
 
-Yüzlerce beklenti onları bağlar gibi sarar. Arzu ve öfkeye adanmış halde, arzularını tatmin edebilmek için haksız yollarla servet biriktirirler. Krishna edinimin amacı kadar haksız yöntemlerini de açıkça adlandırır. Sonraki dizeler onların servet, fetih, güç ve dinsel gösteriş hakkındaki övünmelerini aktarır.
+Yüzlerce beklenti onları ipler gibi bağlar. Arzu ve öfkeye adanmış halde, arzularını tatmin edebilmek için haksız yollarla servet biriktirirler. Krishna edinimin amacı kadar haksız yöntemlerini de açıkça adlandırır. Sonraki dizeler onların servet, fetih, güç ve dinsel gösteriş hakkındaki övünmelerini aktarır.
 
 ## 16.13
 
@@ -255,10 +255,10 @@ Bu nedenle neyin yapılması ve neyin yapılmaması gerektiğini belirlemede kut
 
 ### Açıklama
 
-Neyin yapılması ve neyin yapılmaması gerektiğini belirlemede otorite kutsal metindir. Krishna, Arjuna’ya kutsal metnin öngördüğü eylemi bilmesini ve onu yerine getirmesini öğütler. Bölüm böylece, asuriklerin eylemi kısıtlamadan ayırt edememelerine yanıt olarak doğrudan bir davranış kuralıyla kapanır. Arjuna’nın bir sonraki sorusu, inançla ama kutsal metin yönlendirmelerine uymadan yapılan tapınmayla ilgilidir.
+Neyin yapılması ve neyin yapılmaması gerektiğini belirlemede otorite kutsal metindir. Krishna, Arjuna’ya kutsal metnin öngördüğü eylemi bilmesini ve onu yerine getirmesini öğütler. Bölüm böylece, asuriklerin eylem ile geri durma arasındaki ayrımı yapamamalarına yanıt olarak doğrudan bir davranış kuralıyla kapanır. Arjuna’nın bir sonraki sorusu, inançla ama kutsal metin yönlendirmelerine uymadan yapılan tapınmayla ilgilidir.
 
 ## Kaynaklar
 
 1. **Bhagavad Gita, Bölüm 16, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST aktarımı, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XVI.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe metne dayanan özgün yazımlardır. [Bölüm XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm XVI.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).

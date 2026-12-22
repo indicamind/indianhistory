@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Bölüm 10: dünyadaki ilahi ihtişamı tanımak'
-excerpt: 'İlahi tezahürler ve tanıma pratiği üzerine 42 dizenin tamamı için özgün anlamlar ve bağlamsal açıklamalar.'
+excerpt: 'İlahi tezahürler ve tanıma pratiği üzerine 42 dizenin tamamı için yazılmış özgün İngilizce anlamların ve bağlamsal açıklamaların Türkçe çevirisi.'
 scriptureChapterFor: bhagavad-gita
 chapter: 10
 tags:
@@ -11,15 +11,15 @@ textSourceHash: e68cb7292f7ceb3d8242addb5dd05582aa736653eeb274e6b99ba3df7982c8e1
 sourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a
 ---
 
-Krishna büyüklüğünü ve adanmışlarına verdiği anlayışı anlatır. Arjuna hangi biçimler ve tezahürler üzerine derinlemesine düşünmesi gerektiğini sorar. Krishna tanrılar, bilgeler, hayvanlar, hükümdarlar, doğa olayları, sözcükler ve krallık, cezalandırma ve kumar da dâhil olmak üzere insan nitelikleri arasından örnekler sayar. Tüm dünyayı kendisinin tek bir parçasıyla ayakta tuttuğunu söyleyerek bitirir.
+Krishna büyüklüğünü ve adanmışlarına verdiği anlayışı anlatır. Arjuna hangi biçimler ve tezahürler üzerine derinlemesine düşünmesi gerektiğini sorar. Krishna; tanrılar, bilgeler, hayvanlar, hükümdarlar, doğa olayları, sözcükler ve insan nitelikleri arasından örnekler sayar; krallık, cezalandırma ve kumar da bunlara dâhildir. Tüm dünyayı kendisinin tek bir parçasıyla ayakta tuttuğunu söyleyerek bitirir.
 
-Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 10.1
 
 ### Anlam
 
-Krishna şöyle dedi: Yüce sözümü bir kez daha dinle, güçlü kollu. Sevinçle dinlediğin için, senin iyiliğini dileyerek seninle konuşacağım.
+Krishna şöyle dedi: En yüce sözümü bir kez daha dinle, güçlü kollu. Sevinçle dinlediğin için, senin iyiliğini dileyerek seninle konuşacağım.
 
 ### Açıklama
 
@@ -69,7 +69,7 @@ Zarar vermeme, eşitlik, kanaat, çilecilik, verme, onur ve onursuzluk listeyi t
 
 ### Anlam
 
-Yedi büyük bilge, dört kadim kişi ve bu dünyanın insanlarının soylarından geldiği Manular, benim zihnimden doğdular ve benim varlığımla donatıldılar.
+Bu dünyanın insanlarının ataları olan yedi büyük bilge, dört kadim kişi ve Manular, benim zihnimden doğdular ve benim varlığımla donatıldılar.
 
 ### Açıklama
 
@@ -103,13 +103,13 @@ Zihinleri bana yönelmiş ve yaşamları bana adanmış olarak, birbirlerini ayd
 
 ### Açıklama
 
-Adanmışlar zihinlerini ve yaşamlarını Krishna’ya yöneltirler. Birbirlerine onun hakkında öğretir ve sürekli ondan söz ederek bunda doyum ve sevinç bulurlar. Dize, 10.8’de adı geçen bilge tapınanların etkinliklerini belirler. Her şeyin Krishna’dan çıktığına dair bilgileri, sürekli bir söyleşi, öğretim ve onda duyulan sevinçle eşlik edilir.
+Adanmışlar zihinlerini ve yaşamlarını Krishna’ya yöneltirler. Birbirlerine onun hakkında öğretir ve sürekli ondan söz ederek bunda doyum ve sevinç bulurlar. Dize, 10.8’de adı geçen bilge tapınanların etkinliklerini belirler. Her şeyin Krishna’dan çıktığına dair bilgilerine, süregiden söyleşi, öğretim ve onda duyulan sevinç eşlik eder.
 
 ## 10.10
 
 ### Anlam
 
-Sürekli adanmış olanlara ve bana sevgiyle tapınanlara, kendisi aracılığıyla bana geldikleri anlayış yogasını veririm.
+Sürekli adanmış olup bana sevgiyle tapınanlara, kendisi aracılığıyla bana geldikleri anlayış yogasını veririm.
 
 ### Açıklama
 
@@ -129,7 +129,7 @@ Kandil imgesi, bilgiyi adanmışın yaşamının içinde aydınlatıcı bir varl
 
 ### Anlam
 
-Arjuna şöyle dedi: Sen yüce Brahman’sın, yüce meskensın, en yüksek arındırıcısın, ebedi ilahi Kişi’sin, kadim tanrısın, doğmamış ve her şeye nüfuz edensin—
+Arjuna şöyle dedi: Sen en yüce Brahman’sın, en yüce meskensin, en yüksek arındırıcısın, ebedi ilahi Kişi’sin, kadim tanrısın, doğmamış ve her şeye nüfuz edensin—
 
 ### Açıklama
 
@@ -159,7 +159,7 @@ Bu kabul, Krishna’nın tanrısal ve bilge bilgisinin sınırlarına dair önce
 
 ### Anlam
 
-Yalnızca sen kendini kendin aracılığıyla bilirsin, ey yüce Kişi, varlıkların kaynağı, varlıkların Rabbi, tanrıların Tanrısı ve dünyanın Rabbi.
+Yalnızca sen kendini kendin aracılığıyla bilirsin, ey en yüce Kişi, varlıkların kaynağı, varlıkların Rabbi, tanrıların Tanrısı ve dünyanın Rabbi.
 
 ### Açıklama
 
@@ -229,7 +229,7 @@ Krishna Adityalar arasında Vishnu’yu, ışıklar arasında parlayan güneşi,
 
 ### Anlam
 
-Vedalar arasında Sama Veda’yım; tanrılar arasında Vasava, Indra. Duyular arasında zihinim ve canlı varlıklar arasında bilinçim.
+Vedalar arasında Sama Veda’yım; tanrılar arasında Vasava, Indra. Duyular arasında zihnim ve canlı varlıklar arasında bilincim.
 
 ### Açıklama
 
@@ -259,11 +259,11 @@ Brihaspati en önde gelen aile rahibi, Skanda komutanlar arasında ve okyanus su
 
 ### Anlam
 
-Büyük bilgeler arasında Bhrigu’yum; sözler arasında tek hece Om. Kurbanlar arasında yineleme kurbanıyım; kıpırdamaz şeyler arasında Himalaya.
+Büyük bilgeler arasında Bhrigu’yum; sözler arasında tek hece Om. Kurbanlar arasında kutsal sözleri tekrarlama kurbanıyım; kıpırdamaz şeyler arasında Himalaya.
 
 ### Açıklama
 
-Bu sıralama bir bilgeyi, yoğunlaşmış bir kutsal sesi, yinelenen bir adanmışlık eylemini ve bir sıradağı birbirine bağlar. *Japa-yajña*, yinelemeyi kurban dilinin içine yerleştirerek erişilebilir bir pratiği daha geniş törensel çerçeveye bağlar. Om kutsal sözü tek hecede yoğunlaştırırken, Himalaya yer aracılığıyla kalıcı görkemi ifade eder. Örnekler, düşünmeye hem içsel olarak yinelenebilir hem de dışsal olarak tanınabilir dayanaklar sunar.
+Bu sıralama bir bilgeyi, yoğunlaşmış bir kutsal sesi, yinelenen bir adanmışlık eylemini ve bir sıradağı birbirine bağlar. *Japa-yajña*, kutsal sözleri tekrarlamayı kurban dilinin içine yerleştirerek erişilebilir bir pratiği daha geniş törensel çerçeveye bağlar. Om kutsal sözü tek hecede yoğunlaştırırken, Himalaya yer aracılığıyla kalıcı görkemi ifade eder. Örnekler, düşünmeye hem içsel olarak yinelenebilir hem de dışsal olarak tanınabilir dayanaklar sunar.
 
 ## 10.26
 
@@ -293,7 +293,7 @@ Silahlar arasında yıldırımım; inekler arasında dilekleri yerine getiren in
 
 ### Açıklama
 
-Güç, bolluk, üreme ve yılan egemenliği farklı kudret biçimleri sunar. Yıldırım savaş gücünü taşır, dilekleri yerine getiren inek besleyici bolluğu ifade eder ve Kandarpa üretici yönüyle arzuyu adlandırır. Bu son örnek 7.11’deki dizede arzunun kayıtlı tanınışını anımsatır. Dize, örneklerinin dinsel ve mitsel çağrışımları üzerinden işleyerek onların karakteristik yetilerini Krishna’nın ilahi tezahür anlatımına yerleştirir.
+Güç, bolluk, üreme ve yılan egemenliği farklı kudret biçimleri sunar. Yıldırım savaş gücünü taşır, dilekleri yerine getiren inek besleyici bolluğu ifade eder ve Kandarpa üretici yönüyle arzuyu adlandırır. Bu son örnek 7.11’deki dizede arzunun koşula bağlı olarak tanınışını anımsatır. Dize, örneklerinin dinsel ve mitsel çağrışımları üzerinden işleyerek onların karakteristik yetilerini Krishna’nın ilahi tezahür anlatımına yerleştirir.
 
 ## 10.29
 
@@ -339,11 +339,11 @@ Dize varoluşun bütün seyrine döner, ardından iki anlayış biçimini belirl
 
 ### Anlam
 
-Harfler arasında A sesiyim; bileşik sözcükler arasında eşgüdümlü bileşik. Tükenmez zamanım ve yüzleri her yerde olan dayanakım.
+Harfler arasında A sesiyim; bileşik sözcükler arasında eş düzeyli öğelerden oluşan bileşik. Tükenmez zamanım ve yüzleri her yerde olan dayanağım.
 
 ### Açıklama
 
-Dil, en temel sesi ve birleşme biçimleri aracılığıyla bir düşünme alanına dönüşür. Eşgüdümlü bileşik, *dvandva*, terimleri eşleşmiş ya da gruplanmış konumlarını koruyarak birleştirir. Ardından dize dilsel yapıdan tükenmez zamana ve her yöne bakan desteğe geçer. Bu genişlik kasıtlıdır: hem sözün boğumlanması hem de varoluşun kapsayıcı koşulları, düşünceyi Krishna’nın betimlediği ayakta tutucu varlığa yöneltebilir.
+Dil, en temel sesi ve birleşme biçimleri aracılığıyla bir düşünme alanına dönüşür. Eş düzeyli öğelerden oluşan bileşik, *dvandva*, terimleri eşleşmiş ya da gruplanmış konumlarını koruyarak birleştirir. Ardından dize dilsel yapıdan tükenmez zamana ve her yöne bakan desteğe geçer. Bu genişlik kasıtlıdır: hem sözün boğumlanması hem de varoluşun kapsayıcı koşulları, düşünceyi Krishna’nın betimlediği ayakta tutucu varlığa yöneltebilir.
 
 ## 10.34
 
@@ -423,7 +423,7 @@ Hangi varlığın ayırt edici bir ihtişamı, güzelliği ya da kudreti varsa, 
 
 ### Açıklama
 
-Örnek seçimi daha geniş bir düşünme kuralına dönüşür. İhtişam, refah ve dinç kudret, dikkati kendilerinden doğdukları parıltıya yöneltebilir. *Aṃśa*, “parça”, tekil hiçbir örneği Krishna’nın tüketici bir ölçüsüne dönüştürmeden, ilişkiye bir pay alma dili kazandırır. Bu iddia, dünyanın yetilerdeki gerçek ayrımlarını da görünür kılar: onların belirginliği tanımaya hizmet edebilirken bağımlılıkları temel olarak kalır.
+Örnek seçimi daha geniş bir düşünme kuralına dönüşür. İhtişam, refah ve dinç kudret, dikkati bunların doğduğu parıltıya yöneltebilir. *Aṃśa*, “parça”, tekil hiçbir örneği Krishna’yı bütünüyle kapsayan bir ölçüye dönüştürmeden, ilişkiye bir pay alma dili kazandırır. Bu iddia, dünyanın yetilerdeki gerçek ayrımlarını da görünür kılar: onların belirginliği tanımaya hizmet edebilirken bağımlılıkları temel olarak kalır.
 
 ## 10.42
 
@@ -439,6 +439,6 @@ Sonuç, listeyi tek bir kapsayıcı ifadede toplar. Krishna’nın ayakta tutucu
 
 1. **Bhagavad Gita, Bölüm 10, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte, `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm X.** Bölümün sıralaması ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün yazımlardır. [Bölüm X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm X.** Bölümün sıralaması ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Bhagavad Gita 10.6 üzerine geleneksel Sanskritçe yorumlar.** Shankara ve Vishvanatha, “dört kadim kişi” ve Manular için farklı gruplamaları örnekler. Klasik okumaları açıklamada belirtilmiştir; Türkçe metin özgündür. [Özgün Sanskritçe yorumlar](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Bhagavad Gita 10.6 üzerine geleneksel Sanskritçe yorumlar.** Shankara ve Vishvanatha, “dört kadim kişi” ve Manular için farklı gruplamaları örnekler. Klasik okumaları açıklamada belirtilmiştir; özgün İngilizce metin Türkçeye çevrilmiştir. [Özgün Sanskritçe yorumlar](https://www.bhagavadgita.eu/en/?p=4284).

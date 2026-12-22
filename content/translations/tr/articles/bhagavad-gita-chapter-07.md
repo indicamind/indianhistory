@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bölüm 7: dünyanın kaynağını bilmek'
 excerpt: >-
-  Bilgi, doğa ve bağlılık üzerine 30 dizenin tamamı için özgün anlamlar ve bağlamsal açıklamalar.
+  Bilgi, doğa ve bağlılık üzerine 30 dizenin tamamı için yazılmış özgün İngilizce anlamların ve bağlamsal açıklamaların Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
 tags:
@@ -14,7 +14,7 @@ sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 
 Krishna aşağı ve yüksek doğalarını açıklar ve kendisini dünyanın kaynağı ve dayanağı olarak tanıtır. Gunaların ve mayanın kendisini bilmeyi nasıl örttüğünü anlatır, kendisini reddedenlerle arayanları ayırt eder ve başka tanrılara tapınmayı ele alır. Bölüm, ölüm anında Brahman’ı, eylemi ve Krishna’yı bilmekle sona erer.
 
-Her **Anlam** bölümü Sanskritçe metni aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–2]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumlar farklılaştığında bu ayrımlar gösterilir. [1–2]
 
 ## 7.1
 
@@ -30,11 +30,11 @@ Krishna, Arjuna’dan zihnini kendisine bağlamasını, kendisine sığınmasın
 
 ### Anlam
 
-Sana bu bilgiyi, gerçekleşmiş kavrayışla birlikte eksiksiz olarak açıklayacağım. Bunu bildikten sonra burada bilinecek başka hiçbir şey kalmaz.
+Sana bu bilgiyi, deneyimle kavranmış anlayışla birlikte eksiksiz olarak açıklayacağım. Bunu bildikten sonra burada bilinecek başka hiçbir şey kalmaz.
 
 ### Açıklama
 
-*Jñāna* ve *vijñāna*, bilgiyi onun gerçekleşmiş ya da bütünüyle ayırt edilmiş kavrayışıyla birleştirir. Krishna her ikisini de eksiksiz biçimde öğretmeyi vadeder. Bilinecek başka hiçbir şey kalmadığı bildirisi bu bilgiye en yüksek yeri verir: Krishna’yı bilmek, dünyanın ve içindeki varlıkların kaynağını anlamayı içerir. İki doğasına ilişkin sonraki anlatım bu iddianın kapsamını açıklamaya başlar.
+*Jñāna* ve *vijñāna*, bilgiyi onun deneyimle kavranmış ya da bütünüyle ayırt edilmiş anlayışıyla birleştirir. Krishna her ikisini de eksiksiz biçimde öğretmeyi vadeder. Bilinecek başka hiçbir şey kalmadığı bildirisi bu bilgiye en yüksek yeri verir: Krishna’yı bilmek, dünyanın ve içindeki varlıkların kaynağını anlamayı içerir. İki doğasına ilişkin sonraki anlatım bu iddianın kapsamını açıklamaya başlar.
 
 ## 7.3
 
@@ -94,7 +94,7 @@ Sudaki tat benim, Kunti’nin oğlu; ay ve güneşteki ışıltı, bütün Vedal
 
 ### Açıklama
 
-Krishna kendisini dünya boyunca bulunan niteliklerle özdeşleştirir: suyun tadı, güneş ve ayın ışığı, kutsal Om, uzaydaki ses ve *pauruṣa*, yani insani ya da yiğitçe güç. Örnekler öğesel nitelikleri, göksel ışıltıyı, Veda sözünü ve insani yetiyi aynı bildiri altında toplar. Az önce kaynağı ve dayanağı olduğunu ileri sürdüğü dünyanın içinde varlığının nasıl bulunduğunu anlatmaktadır.
+Krishna kendisini dünya boyunca bulunan niteliklerle özdeşleştirir: suyun tadı, güneş ve ayın ışığı, kutsal Om, uzaydaki ses ve *pauruṣa*, yani insani ya da erkekçe güç. Örnekler öğesel nitelikleri, göksel ışıltıyı, Veda sözünü ve insani yetiyi aynı bildiri altında toplar. Az önce kaynağı ve dayanağı olduğunu ileri sürdüğü dünyanın içinde varlığının nasıl bulunduğunu anlatmaktadır.
 
 ## 7.9
 
@@ -120,7 +120,7 @@ Krishna kendisini her varlığın ebedi tohumu olarak adlandırır. Tohum, varl�
 
 ### Anlam
 
-Arzu ve bağlılıktan arınmış güçlülerin gücü benim. Varlıklarda dharmayla çatışmayan arzu benim, Bharataların en iyisi.
+Güçlülerin arzu ve bağlılıktan arınmış gücü benim. Varlıklarda dharmayla çatışmayan arzu benim, Bharataların en iyisi.
 
 ### Açıklama
 
@@ -190,11 +190,11 @@ Bilenin ayırt edici özelliği süreklilik ve bölünmemiş bağlılıktır. Bi
 
 ### Anlam
 
-Bunların hepsi soyludur, ancak ben bileni kendi özüm olarak görürüm. Benliği bütünleşmiş o kişi, aşılmaz hedef olarak yalnızca bende kalır.
+Bunların hepsi soyludur, ancak ben bileni kendi benliğim olarak görürüm. Benliği bütünleşmiş o kişi, en üstün hedef olarak yalnızca bende kalır.
 
 ### Açıklama
 
-Dört tür bağlının hepsi soylu olarak adlandırılır, ancak Krishna bileni kendi özüyle özdeşleştirir. Bilenin bütünleşmiş benliği aşılmaz varış noktası olarak yalnızca Krishna’da yerleşiktir. “Kendi özüm” ifadesi, Rab ile bilen arasındaki birlik ve süren ayrım üzerine farklı anlatımlar aracılığıyla anlaşılmıştır. Dize bilene diğer üç bağlı türünün ötesinde bir konum verir.
+Dört tür bağlının hepsi soylu olarak adlandırılır, ancak Krishna bileni kendi benliğiyle özdeşleştirir. Bilenin bütünleşmiş benliği en üstün varış noktası olarak yalnızca Krishna’da yerleşiktir. “Kendi benliğim” ifadesi, Rab ile bilen arasındaki birlik ve süren ayrım üzerine farklı anlatımlar aracılığıyla anlaşılmıştır. Dize bilene diğer üç bağlı türünün ötesinde bir konum verir.
 
 ## 7.19
 
@@ -250,21 +250,21 @@ Krishna bu tapınanları kıt kavrayışlı insanlar ve ödüllerini de sonlu ol
 
 ### Anlam
 
-Ayırt etme gücü olmayanlar, görünür olmayan beni görünür olmuş sanırlar; yok olmaz ve aşılmaz olan yüksek doğamı bilemezler.
+Ayırt etme gücü olmayanlar, tezahür etmemiş olan beni tezahür etmiş sanırlar; yok olmaz ve en üstün olan yüksek doğamı bilemezler.
 
 ### Açıklama
 
-Krishna ayırt etme gücü olmayanların görünür olmayanı görünür olmuş saydıklarını söyler. Yok olmaz ve aşılmaz olarak adlandırdığı yüksek doğasını bilmezler. Ayrım onun görünürlüğü ile süren varlığı arasındaki ilişkiye dairdir. Farklı gelenekler bu ilişkiyi ilahi biçim ve bedenleşme anlatımları üzerinden açıklar; sonraki dize onun *yoga-māyā* aracılığıyla gizlenmesini ekler.
+Krishna ayırt etme gücü olmayanların tezahür etmemiş olanı tezahür etmiş saydıklarını söyler. Yok olmaz ve en üstün olarak adlandırdığı yüksek doğasını bilmezler. Ayrım onun tezahürü ile süregelen varlığı arasındaki ilişkiye dairdir. Farklı gelenekler bu ilişkiyi ilahi biçim ve bedenleşme anlatımları üzerinden açıklar; sonraki dize onun *yoga-māyā* aracılığıyla gizlenmesini ekler.
 
 ## 7.25
 
 ### Anlam
 
-*Yoga-māyā* ile örtülü olduğumdan herkese açık değilim. Bu aldanmış dünya beni doğmamış ve yok olmaz olarak tanımaz.
+*Yoga-māyā* ile örtülü olduğumdan herkese açığa vurulmuş değilim. Bu aldanmış dünya beni doğmamış ve yok olmaz olarak tanımaz.
 
 ### Açıklama
 
-Tanıma, yalnızca Krishna orada bulunduğu için kendiliğinden gerçekleşmez. *Yoga-māyā*, onun varlığının sıradan kavrayıştan gizli kalabileceği gücü betimler. “Doğmamış” ve “yok olmaz” terimleri önceki dizedeki hatalı görünürlük anlatımını yanıtlar. Pasaj açığa çıkarma ile gizlemeyi bir arada tutar: Krishna kendisini tanıtmak için konuşur, aynı zamanda aynı gerçekliğin neden her gözlemciye eşit derecede açık olmadığını anlatır.
+Tanıma, yalnızca Krishna orada bulunduğu için kendiliğinden gerçekleşmez. *Yoga-māyā*, onun varlığının sıradan kavrayıştan gizli kalabileceği gücü betimler. “Doğmamış” ve “yok olmaz” terimleri önceki dizedeki hatalı tezahür anlatımını yanıtlar. Pasaj açığa çıkarma ile gizlemeyi bir arada tutar: Krishna kendisini tanıtmak için konuşur, aynı zamanda aynı gerçekliğin neden her gözlemciye eşit derecede açık olmadığını anlatır.
 
 ## 7.26
 
@@ -294,7 +294,7 @@ Fakat kötülükleri sona ermiş erdemli eylem sahipleri, karşıtlıklar yanıl
 
 ### Açıklama
 
-Erdemli eylemlerde bulunmuş ve kötülükleri sona ermiş olanlar karşıtlıklar yanılsamasından kurtulurlar. Ardından sarsılmaz adaklarla Krishna’ya tapınırlar. Dize kötülüğün tükenmesini, yanılsamadan kurtuluşu ve kararlı tapınmayı doğrudan birbirine bağlar. Bilgileri maya tarafından götürülen ve kendisine sığınmayan, 7.15’te betimlenen kötülük yapanların karşılığını verir.
+Erdemli eylemlerde bulunmuş ve kötülükleri sona ermiş olanlar karşıtlıklar yanılsamasından kurtulurlar. Ardından sarsılmaz yeminlerle Krishna’ya tapınırlar. Dize kötülüğün tükenmesini, yanılsamadan kurtuluşu ve kararlı tapınmayı doğrudan birbirine bağlar. Bilgileri maya tarafından götürülen ve kendisine sığınmayan, 7.15’te betimlenen kötülük yapanların karşılığını verir.
 
 ## 7.29
 
@@ -320,4 +320,4 @@ Krishna’yı bilmek *adhibhūta*, *adhidaiva* ve *adhiyajña*yı içerir: varl�
 
 1. **Bhagavad Gita, Bölüm 7, Sanskritçe metin.** Görüntülenen Devanagari ve bundan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Kaynaktaki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm VII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma kaynağı. Buradaki anlamlar ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün metinlerdir. [Bölüm VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm VII.** Bölümün sırası ve terimleri için kamu malı karşılaştırma kaynağı. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

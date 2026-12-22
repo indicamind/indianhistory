@@ -2,7 +2,7 @@
 title: 'Bhagavad Gita, Bölüm 5: eylem içinde feragat'
 excerpt: >-
   Feragat, eşit bakış ve içsel özgürlük üzerine tüm 29 dizenin
-  özgün anlam aktarımı ve bağlamsal açıklaması.
+  özgün İngilizce anlam aktarımının ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 5
 tags:
@@ -15,7 +15,7 @@ sourceHash: 5bcaedf80bfa9c3b6daf825d953ec321860aee3068dc166ef6a16bc12b303091
 
 Arjuna, feragatin mi yoksa eylem yogasının mı daha iyi olduğunu sorar. Krishna ikisini de över ama karma-yogayı üstün sayar; ardından feragati, eyleyen-olmamayı ve eylemin meyvelerinden özgürleşmeyi açıklar. Bölüm eşit bakışı, duyusal hazlardan tat almayı bırakmayı ve Brahman’da kurtuluşu anlatır. Krishna’nın kendisini kurban ve çilelerin tadıcısı, tüm dünyaların Rabbi ve tüm varlıkların dostu olarak tanıtmasıyla sona erer.
 
-Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–2]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–2]
 
 ## 5.1
 
@@ -231,11 +231,11 @@ Dış temaslardan kopmuş kişi mutluluğu benlikte bulur. Yoga aracılığıyla
 
 ### Anlam
 
-Temastan doğan hazlar acı kaynaklarıdır, çünkü bir başlangıçları ve bir sonları vardır, Kunti’nin oğlu. Ayırt edici kişi bunlardan tat almaz.
+Temastan doğan hazlar acı kaynaklarıdır, çünkü bir başlangıçları ve bir sonları vardır, Kunti’nin oğlu. Ayırt etme yetisi olan kişi bunlardan tat almaz.
 
 ### Açıklama
 
-Krishna temastan doğan hazları, başlayıp bittikleri için acı kaynakları olarak adlandırır. Bilge kişi bunlardan tat almaz. Dize, bu hazları ayırt edici kişinin keyif nesnesi olarak reddeder ve Brahman’daki tükenmez mutlulukla karşıtlığı sürdürür.
+Krishna temastan doğan hazları, başlayıp bittikleri için acı kaynakları olarak adlandırır. Bilge kişi bunlardan tat almaz. Dize, bu hazları ayırt etme yetisi olan kişinin keyif nesnesi olarak reddeder ve Brahman’daki tükenmez mutlulukla karşıtlığı sürdürür.
 
 ## 5.23
 
@@ -311,4 +311,4 @@ Bölüm, Krishna’nın kendisini betimlediği kutsal düzen içinde kişisel ol
 
 1. **Bhagavad Gita, Bölüm 5, Sanskritçe kaynak.** Görüntülenen Devanagari ve bundan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl kaynaktaki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm V.** Bölümün sırası ve terimleri için kamu malı karşılaştırma kaynağı. Buradaki anlamlar ve açıklamalar Telang’ın çevirisinin bir yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün bir yazımdır. [Bölüm V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm V.** Bölümün sırası ve terimleri için kamu malı karşılaştırma kaynağı. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm V](https://sacred-texts.com/book/the-bhagavadgita/chapter-v).

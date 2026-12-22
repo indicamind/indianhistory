@@ -9,8 +9,8 @@
   "reviewedAtSourceCommit": "f4c97c2ea75e96e31889a1d8eabe3e1da197abc0",
   "completeProseCompared": true,
   "comparedVersePairs": 30,
-  "correctionsApplied": false,
-  "countedAsReviewed": false,
+  "correctionsApplied": true,
+  "countedAsReviewed": true,
   "reviewedParts": [
     "title",
     "excerpt",
@@ -20,7 +20,7 @@
     "all2 complete Sources"
   ],
   "findings": [
-    "Directly compared full metadata, introduction, all30 complete Meaning/Explanation pairs and both full Sources against unchanged approved English in full ranges1–10/11–20/21–30. Proposed corrections clarify English-intermediary provenance excerpt/both methods/Source2; experiential realised understanding7.2; manly rather than merely brave vigour7.8; desire-free qualifies STRENGTH rather than STRONGPEOPLE7.11; explicit SELF rather than only ESSENCE7.18; UNSURPASSED rather than UNCROSSABLE goal/nature7.18/24; manifestation rather than merely optical visibility7.24/25; revelation rather than accessibility7.25; firm VOWS rather than ambiguous votive offerings7.28. Corrections unapplied; manuscript unchanged and uncounted.",
+    "Directly compared full metadata, introduction, all30 complete Meaning/Explanation pairs and both full Sources against unchanged approved English in full ranges1–10/11–20/21–30. Applied corrections clarify English-intermediary provenance excerpt/both methods/Source2; experiential realised understanding7.2; manly rather than merely brave vigour7.8; desire-free qualifies STRENGTH rather than STRONGPEOPLE7.11; explicit SELF rather than only ESSENCE7.18; UNSURPASSED rather than UNCROSSABLE goal/nature7.18/24; manifestation rather than merely optical visibility7.24/25; revelation rather than accessibility7.25; firm VOWS rather than ambiguous votive offerings7.28. Corrections applied; source commit and verification remain.",
     "7.1–7.10 retain mindATTACHEDHIM refugeHIM yogaPRACTISE→FULLDOUBTLESSKNOWHIM, jnanaVIJNANA bothCOMPLETE nothingLEFTKNOWN.7.3 PERHAPSoneTHOUSANDS strive andPERHAPSoneATTAINERS knowsTRULY, rarityNOTabsolute impossibility.7.4 ALL8 earth water fire air space mind discerningUNDERSTANDING EGOsenseI lowerNATURE includesMENTALnotmerelyphysical.7.5 higherLIVINGprinciple jivabhuta sustainsWORLD BOTHHIS;7.6 ALLBEINGSfromBOTH sourceANDdissolution HIM prabhavaPRALAYA cosmic.7.7 NOTHINGHIGHER HIM allGEMTHREAD dependenceIMMANENCESUPREMACY multiplicityretained.7.8 ALLqualities watertaste moonsunRADIANCE OMALLVEDAS SPACE sound humanORmanlyVIGOUR.7.9 pureEARTHFRAGRANCE FIREbrilliance LIFEALLBEINGS TAPASascetics consciousSPIRITUALeffort.7.10 ETERNALSEED vsPERISHINGPRODUCEDBEINGS intelligentUNDERSTANDING splendourSPLENDID allpowersHIM.",
     "7.11–7.20 retain strengthDESIREATTACHFREE anddesireONLYNOTCONFLICTDHARMA, notallunqualifieddesiredivine.7.12 allSATTVARAJASTAMAS statesFROMHIMALONE yetHENOTINTHEM THEYINHIM asymmetry dependenceNOTEXHAUSTBEING presenceTRANSCENDENCE.7.13 ENTIREWORLD gunaDELUSION notknowHIM BEYONDIMPERISHABLE.7.14 HISDIVINEMAYA gunacomposed DIFFICULTCROSS refugeHIMALONE→CROSS, myPOWERonlyREFUGE preserved.7.15 WRONGDOERS DELUDED LOWESTHUMANS knowledgeMAYAREMOVED ASURICdisposition NOREFUGE directunsanitized;7.16 ALL4 righteousWORSHIPPERS distressed knowledgeseeker MATERIALBENEFITseeker KNOWER, meaningsspecific.7.17 KNOWEREXCELS CONSTANTEXCLUSIVEDEVOTION reciprocalDEARNESS notgenericlovetheology.7.18 ALLNOBLE yetKNOWERHISVERYSELF integratedSELF HIMONLY unsurpassedGOAL multipletraditionsUNITYvsENDURINGDISTINCTION explicitlynotmerged.7.19 MANYBIRTHSEND VASUDEVAISALL refugeeHIM VERYRARE greatSOUL.7.20 DESIRESunderstandingTAKEN→OTHERDEITIES OWNNATURE respectiveOBSERVANCES chosengodandrite tieddesiredOBJECT, upcomingFINITEresultsnotunqualifiedequivalence.",
     "7.21–7.30 retain ANYCHOSENFORM faithHESTEADIES, devoteeCHOICE yetKRISHNAFIRMFAITHGIVER.7.22 faithWORSHIPchosenFORM desirableRESULTS FROMIT BUT HIMALONEORDAINS benefits ultimateGIVER.7.23 SMALLUNDERSTANDING FINITEFRUITS godworshippersTOGODS HISDEVOTEESTOHIM notsameattainment.7.24 withoutDISCERNMENT supposeUNMANIFESTBECOMEMANIFEST failHIGHERNATURE IMPERISHABLEUNSURPASSED divineFORMEMBODIMENT relation notmerelyvisibility.7.25 YOGAMAYAVEIL notREVEALEDTOALL deludedWORLD notknowUNBORNIMPERISHABLE revelationCONCEALMENT both.7.26 knowsALLBEINGS PASTPRESENTFUTURE yetNONEKNOWHIM contrastunchanged.7.27 ALLBEINGS COMINGINTOEXISTENCE desireAVERSION oppositesDELUSION painPLEASURE desiredDISLIKED beginningembodiedlife;7.28 MERITORIOUSACTION wrongdoingEXHAUSTED freeOPPOSITESDELUSION FIRMvowWORSHIP contrast15.7.29 OLDAGEDEATHFREEDOM striveREFUGEHIM BRAHMAN WHOLESELFREALITY ALLKARMA know, technicalADHYATMA.7.30 beings/divinepowers/sacrifice ADHIBHUTA ADHIDAIVA ADHIYAJNA INTEGRATEDMIND knowHIMEVENDEATH preparesCh8definitions.",
@@ -133,5 +133,8 @@
       "occurrences": 1
     }
   ],
-  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Turkish Chapter7."
+  "nextAction": "Commit corrected source first, then verify full current website build, generated assets, actual scripture/search services, social previews and local HTTP.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "93e6da2b9bbc24737017571501395a0e910ca663d16f87e7e1edf94e01f7a39b",
+  "correctionsAppliedAtCommitBaseline": "cf09f07b6e87a113b9a7b727a5bbe68e0f7fa6cd"
 }

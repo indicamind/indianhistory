@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bölüm 9: adanmışlığın kalbindeki öğreti'
 excerpt: >-
-  Tanrısal mevcudiyet, sunu, sığınma ve adanmışlığın erişimi üzerine 34 dizenin tamamı için özgün anlamlar ve açıklamalar.
+  Tanrısal mevcudiyet, sunu, sığınma ve adanmışlığın erişimi üzerine 34 dizenin tamamı için yazılmış özgün İngilizce anlamların ve açıklamaların Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 9
 tags:
@@ -12,29 +12,29 @@ textSourceHash: d52bafc3c0e59b9240baeb1c5ffd27ad54b0688595e3c0fd17c822d2b08259c3
 sourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd
 ---
 
-Krishna bu öğretiyi kraliyet bilgisi ve kraliyet sırrı olarak adlandırır. Dünya, yaratılış, kurban ve tanrılarla olan ilişkisini anlatır; farklı tapınma biçimleriyle ulaşılan varış yerlerini birbirinden ayırır. Kendisine sığınanlara ulaşma sözü verir ve Arjuna’ya zihnini, adanmışlığını, tapınmasını ve saygısını kendisine yöneltmesini buyurur.
+Krishna bu öğretiyi kraliyet bilgisi ve kraliyet sırrı olarak adlandırır. Dünya, yaratılış, kurban ve tanrılarla olan ilişkisini anlatır; farklı tapınma biçimleriyle ulaşılan varış yerlerini birbirinden ayırır. Kendisine sığınanların kendisine ulaşacağını vaat eder ve Arjuna’ya zihnini, adanmışlığını, tapınmasını ve saygısını kendisine yöneltmesini buyurur.
 
-Her **Anlam** bölümü, Sanskritçe metni Türkçeye aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 9.1
 
 ### Anlam
 
-Krishna şöyle dedi: Hasetten uzak olan sana, bu en gizli bilgiyi gerçekleşmiş kavrayışla birlikte açıklayacağım. Bunu bilerek zararlı olandan kurtulacaksın.
+Krishna şöyle dedi: Hınçtan uzak olan sana, bu en gizli bilgiyi deneyimle kavranmış anlayışla birlikte açıklayacağım. Bunu bilerek zararlı olandan kurtulacaksın.
 
 ### Açıklama
 
-Krishna, Arjuna’ya hasetle kusur aramayan anlamında *anasūyu* diye seslenir. Ona en gizli bilgiyi, gerçekleşmiş kavrayışıyla birlikte öğretecektir. Bunu bilmek, *aśubha*dan —yani kötülükten veya zararlı olandan— kurtuluş getirir. Bu söz, Krishna’nın bir sonraki dizede öğretinin üstünlüğünü, arılığını ve yok olmaz niteliğini anlatmasından önce öğretinin sonucunu bildirir.
+Krishna, Arjuna’ya hınçla kusur aramayan anlamında *anasūyu* diye seslenir. Ona en gizli bilgiyi, deneyimle kavranmış anlayışıyla birlikte öğretecektir. Bunu bilmek, *aśubha*dan —yani kötülükten veya zararlı olandan— kurtuluş getirir. Bu söz, Krishna’nın bir sonraki dizede öğretinin üstünlüğünü, arılığını ve yok olmaz niteliğini anlatmasından önce öğretinin sonucunu bildirir.
 
 ## 9.2
 
 ### Anlam
 
-Bu kraliyet bilgisidir, kraliyet sırrıdır, en yüce arındırıcıdır: doğrudan kavranabilir, dharmaya uygundur, uygulanması çok kolaydır ve yok olmazdır.
+Bu kraliyet bilgisidir, kraliyet sırrıdır, en yüce arındırıcıdır: doğrudan deneyimle kavranabilir, dharmaya uygundur, uygulanması çok kolaydır ve yok olmazdır.
 
 ### Açıklama
 
-Bu nitelikler dizisi, öğretinin hem yüceliğini hem de erişilebilirliğini över. “Kraliyet”, bilgi ve sır türleri arasındaki üstünlüğü ifade eder. Doğrudan kavranabilirlik ve uygulama kolaylığı, bölümün ilerleyen kısımlarında anlatılan sıradan sunuların ve günlük eylemlerin habercisidir. Yok olmaz niteliği de sonlu ödüllerle yapılan karşıtlığa yanıt verir: öğreti, tamamlanması kalıcı olarak sunulan Krishna ile bir ilişkiye dairdir.
+Bu nitelikler dizisi, öğretinin hem yüceliğini hem de erişilebilirliğini över. “Kraliyet”, bilgi ve sır türleri arasındaki üstünlüğü ifade eder. Doğrudan deneyimle kavranabilirlik ve uygulama kolaylığı, bölümün ilerleyen kısımlarında anlatılan sıradan sunuların ve günlük eylemlerin habercisidir. Yok olmaz niteliği de sonlu ödüllerle yapılan karşıtlığa yanıt verir: öğreti, tamamlanması kalıcı olarak sunulan Krishna ile bir ilişkiye dairdir.
 
 ## 9.3
 
@@ -50,21 +50,21 @@ Bu dharmaya inancı olmayanlar Krishna’ya ulaşamazlar. Bunun yerine, yinelene
 
 ### Anlam
 
-Görünmeyen biçimimle bütün bu dünya kaplanmıştır. Bütün varlıklar bende bulunur, yine de ben onlarda bulunmam.
+Tezahür etmemiş biçimimle bütün bu dünya kaplanmıştır. Bütün varlıklar bende bulunur, yine de ben onlarda bulunmam.
 
 ### Açıklama
 
-Krishna, görünmeyen biçimiyle bütün dünyayı kaplar. Bütün varlıklar onda vardır, fakat o onlarda olmadığını söyler. *Avyakta-mūrti* bileşimi “görünmeyen” ile “biçim”i bir araya getirerek mevcudiyetinin tarzını betimler. İki ifade eşit olmayan bir ilişki kurar: varlıklar ona bağımlıdır, onun varlığı ise onlarınkiyle sınırlı değildir. Bir sonraki dize bu ifadeyi daha ileri taşır.
+Krishna, tezahür etmemiş biçimiyle bütün dünyayı kaplar. Bütün varlıklar onda vardır, fakat o onlarda olmadığını söyler. *Avyakta-mūrti* bileşimi “tezahür etmemiş” ile “biçim”i bir araya getirerek mevcudiyetinin tarzını betimler. İki ifade eşit olmayan bir ilişki kurar: varlıklar ona bağımlıdır, onun varlığı ise onlarınkiyle sınırlı değildir. Bir sonraki dize bu ifadeyi daha ileri taşır.
 
 ## 9.5
 
 ### Anlam
 
-Ve yine de varlıklar bende bulunmaz. Hükümdar yogamı gör: benim özüm varlıkları ayakta tutar ve onları varlığa getirir, fakat onlarda yerleşik değildir.
+Ve yine de varlıklar bende bulunmaz. Hükümran yogamı gör: benim benliğim varlıkları ayakta tutar ve onları varlığa getirir, fakat onlarda yerleşik değildir.
 
 ### Açıklama
 
-Krishna şimdi, 9.4’te varlıkların kendisinde bulunduğunu bildirmesinin ardından, onların kendisinde bulunmadığını söyler. Arjuna’yı hükümdar yogasına bakmaya çağırır. Özü varlıkları destekler ve üretir, ancak onlarda yerleşmiş hâlde kalmaz. Bu eşli bildirimler, onun hem dünyayı ayakta tutma hem de dünyanın varlıkları için söylenen barınma ilişkisinden özgür kalma gücünü betimler.
+Krishna şimdi, 9.4’te varlıkların kendisinde bulunduğunu bildirmesinin ardından, onların kendisinde bulunmadığını söyler. Arjuna’yı hükümran yogasına bakmaya çağırır. Benliği varlıkları destekler ve üretir, ancak onlarda yerleşmiş hâlde kalmaz. Bu eşli bildirimler, onun hem dünyayı ayakta tutma hem de dünyanın varlıkları için söylenen barınma ilişkisinden özgür kalma gücünü betimler.
 
 ## 9.6
 
@@ -134,7 +134,7 @@ Umutları, eylemleri ve bilgileri sonuçsuzdur; açık bir kavrayıştan yoksun 
 
 ### Açıklama
 
-Krishna’yı küçümseyenlerin umutları, eylemleri ve bilgileri hep *mogha*, yani sonuçsuz olarak adlandırılır. Kavrayışları yitmiştir ve rakshasaların ile asuraların aldatıcı doğasını benimsemişlerdir. Bunlar Krishna’nın, kendisini tanıyamamalarına bağladığı sonuçlardır. Bir sonraki dize onları, tanrısal doğaya sığınan ve kendisine tapınan büyük ruhlarla karşılaştırır.
+Krishna’yı küçümseyenlerin umutları, eylemleri ve bilgileri hep *mogha*, yani sonuçsuz olarak adlandırılır. Kavrayışları yitmiştir ve rakshasaların ve asuraların aldatıcı doğasını benimsemişlerdir. Bunlar Krishna’nın, kendisini tanıyamamalarına bağladığı sonuçlardır. Bir sonraki dize onları, tanrısal doğaya sığınan ve kendisine tapınan büyük ruhlarla karşılaştırır.
 
 ## 9.13
 
@@ -150,11 +150,11 @@ Büyük ruhlar tanrısal doğaya sığınır ve Krishna’yı varlıkların yok 
 
 ### Anlam
 
-Beni her zaman överek, sağlam adaklarla çabalayarak ve adanmışlıkla bana eğilerek, benimle sürekli birleşmiş hâlde bana tapınırlar.
+Beni her zaman överek, sağlam yeminlerle çabalayarak ve adanmışlıkla bana eğilerek, benimle sürekli birleşmiş hâlde bana tapınırlar.
 
 ### Açıklama
 
-Çeşitli etkinlikler, az önce betimlenen adanmışlığa somut bir biçim verir. Övgü, çaba, adaklar ve bedensel saygı; söz, niyet ve eylem yoluyla kalıcı bir ilişkiyi ifade eder. Süreklilik üzerindeki yinelenen vurgu, bu uygulamaları 8. Bölüm’de öğretilen anımsamayla birleştirir. Dizenin çizdiği tablo etkindir: adanma, dikkati tekrar tekrar tapınmanın tanrısal nesnesine döndüren yaşam biçimleri aracılığıyla sürdürülür.
+Çeşitli etkinlikler, az önce betimlenen adanmışlığa somut bir biçim verir. Övgü, çaba, yeminler ve bedensel saygı; söz, niyet ve eylem yoluyla kalıcı bir ilişkiyi ifade eder. Süreklilik üzerindeki yinelenen vurgu, bu uygulamaları 8. Bölüm’de öğretilen anımsamayla birleştirir. Dizenin çizdiği tablo etkindir: adanma, dikkati tekrar tekrar tapınmanın tanrısal nesnesine döndüren yaşam biçimleri aracılığıyla sürdürülür.
 
 ## 9.15
 
@@ -270,11 +270,11 @@ Tapınma varış yerini belirler. Tanrılara adananlar tanrılara ulaşır, atal
 
 ### Anlam
 
-Her kim bana adanmışlıkla bir yaprak, bir çiçek, bir meyve ya da su sunarsa: özü disiplinli ve içten olan bir kişiden gelen o adanmış sunuyu kabul ederim.
+Her kim bana adanmışlıkla bir yaprak, bir çiçek, bir meyve ya da su sunarsa: benliği disiplinli ve içten olan bir kişiden gelen o adanmış sunuyu kabul ederim.
 
 ### Açıklama
 
-Krishna, disiplinli ve içten bir kişi tarafından adanmışlıkla sunulduğunda bir yaprağı, çiçeği, meyveyi veya suyu kabul eder. *Bhakti*, hem eylemin hem de verenin betimlenmesinde yer alır. *Aśnāmi* sözcüğü tam anlamıyla “yerim” veya “tadarım” anlamına gelir ve onun sunuyu kabul edişini betimler. Adlandırılan malzemeler basittir, ancak adanmışlık ve verenin durumu onların sunuluşuna değer katar.
+Krishna, disiplinli ve içten bir kişi tarafından adanmışlıkla sunulduğunda bir yaprağı, çiçeği, meyveyi veya suyu kabul eder. *Bhakti*, hem eylemin hem de verenin betimlenmesinde yer alır. *Aśnāmi* sözcüğü tam anlamıyla “yerim” veya “tadarım” anlamına gelir ve onun sunuyu kabul edişini betimler. Adlandırılan malzemeler basittir, ancak adanmışlık ve verenin durumu onların sunuluşunun koşullarını belirler.
 
 ## 9.27
 
@@ -290,7 +290,7 @@ Her eylem Krishna’ya bir sunu hâline getirilmelidir. Buyruk; kurban, verme ve
 
 ### Anlam
 
-Bu şekilde olumlu ve olumsuz meyveler doğuran eylem bağlarından kurtulacaksın. Özünü feragat yogasına bağlayarak, özgürleşmiş hâlde bana geleceksin.
+Bu şekilde olumlu ve olumsuz meyveler doğuran eylem bağlarından kurtulacaksın. Benliğini feragat yogasına bağlayarak, özgürleşmiş hâlde bana geleceksin.
 
 ### Açıklama
 
@@ -324,7 +324,7 @@ O kişi yakında dharmada yerleşir ve kalıcı huzura ulaşır. Güvenle ilan e
 
 ### Açıklama
 
-Az önce betimlenen adanmış yakında erdemli olur ve kalıcı huzura ulaşır. Krishna ardından Arjuna’ya, kendi adanmışının yok olmadığını ilan etmesini buyurur. Bu iki dize, yalnızca kendisine adanmış bir suçlunun iyi sayılması gerektiği yargısını, ardından gelecek erdem, huzur ve korunma vaadiyle birleştirir. Güvence, Krishna’nın adanmışına verdiği söz olarak bildirilir.
+Az önce betimlenen adanmış yakında erdemli olur ve kalıcı huzura ulaşır. Krishna ardından Arjuna’ya, kendi adanmışının yok olmadığını ilan etmesini buyurur. Bu iki dize, yalnızca kendisine adanmış, yanlış işler yapan bir kişinin iyi sayılması gerektiği yargısını, ardından gelecek erdem, huzur ve korunma vaadiyle birleştirir. Güvence, Krishna’nın adanmışına verdiği söz olarak bildirilir.
 
 ## 9.32
 
@@ -354,12 +354,12 @@ Zihnini bana ver, benim adanmışım ol, bana kurban sun ve bana eğil. Kendini 
 
 ### Açıklama
 
-Krishna, Arjuna’ya zihnini kendisine yöneltmesini, adanmışı olmasını, kendisine kurban sunmasını ve kendisine eğilmesini buyurur. Öz böylece Krishna’ya bağlandığında ve Krishna en yüce amaç olarak alındığında, Arjuna ona gelecektir. Zihin, tapınma ve bedensel saygı aynı nesneye sahiptir. Bu vaat bölümü sonlandırır ve 18.65’te tekrarlanacaktır.
+Krishna, Arjuna’ya zihnini kendisine yöneltmesini, adanmışı olmasını, kendisine kurban sunmasını ve kendisine eğilmesini buyurur. Benlik böylece Krishna’ya bağlandığında ve Krishna en yüce amaç olarak alındığında, Arjuna ona gelecektir. Zihin, tapınma ve bedensel saygı aynı nesneye sahiptir. Bu vaat bölümü sonlandırır ve 18.65’te tekrarlanacaktır.
 
 ## Kaynaklar
 
 1. **Bhagavad Gita, Bölüm 9, Sanskritçe kaynak.** Görüntülenen Devanagari ve bundan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl kaynaktaki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm IX.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün yazımlardır. [Bölüm IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm IX.** Bölümün sırası ve terimleri için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).
 
-3. **Shankara ve Shridhara, Bhagavad Gita 9.32 üzerine Sanskritçe yorumlar.** *Pāpa-yoni* ve adlandırılan toplumsal gruplar hakkındaki açıklamaları o dizeye ilişkin notta karşılaştırılır. Klasik Sanskritçe yorumlara doğrudan başvurulmuştur; buradaki Türkçe açıklama yeni yazılmıştır. [Özgün yorumlar](https://www.bhagavadgita.eu/en/?p=4005).
+3. **Shankara ve Shridhara, Bhagavad Gita 9.32 üzerine Sanskritçe yorumlar.** *Pāpa-yoni* ve adlandırılan toplumsal gruplar hakkındaki açıklamaları o dizeye ilişkin notta karşılaştırılır. Klasik Sanskritçe yorumlara doğrudan başvurulmuştur; buradaki özgün İngilizce açıklama yeni yazılmış ve Türkçeye çevrilmiştir. [Özgün yorumlar](https://www.bhagavadgita.eu/en/?p=4005).

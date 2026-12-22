@@ -2,7 +2,7 @@
 title: 'Bhagavad Gita, Bölüm 6: zihni eğitmek'
 excerpt: >-
   Meditasyon, sebat, eşit görüş ve adanmışlık üzerine tüm 47 dizenin
-  özgün anlam aktarımı ve bağlamsal açıklaması.
+  özgün İngilizce anlam aktarımının ve bağlamsal açıklamanın Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -15,7 +15,7 @@ sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 
 Krishna feragati ve yogayı, özdenetimi, meditasyon hazırlığını, oturuşu, ölçülülüğü ve benlik üzerinde yinelenen yoğunlaşmayı anlatır. Arjuna huzursuz zihnin nasıl dizginlenebileceğini ve yogası yarım kalan bir uygulayıcının başına ne geleceğini sorar. Krishna alıştırma, tutkudan arınma ve elverişli hanelerde yeniden doğuşla yanıt verir; bölümü kendisine adanmış inançlı yogini en tam biçimde birleşmiş kişi olarak nitelendirerek bitirir.
 
-Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–4]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–4]
 
 ## 6.1
 
@@ -65,7 +65,7 @@ Kişi benliği benlik aracılığıyla yükseltmeli ve benliğin aşağı çökm
 
 ### Açıklama
 
-Krishna kişiye benliği benlik aracılığıyla yükseltmesini ve düşmesine izin vermemesini buyurur. Yinelenen *ātman* sözcüğü hem kişiyi hem de özdenetimin uygulandığı yetileri adlandırabilir. Benlik, bu yükselişe yardımcı olup olmamasına göre hem dost hem de düşman olarak adlandırılır.
+Krishna kişiye benliği benlik aracılığıyla yükseltmesini ve düşmesine izin vermemesini buyurur. Yinelenen *ātman* sözcüğü hem kişiyi hem de özdenetimin uygulandığı yetileri adlandırabilir. Benlik, bu yükselişe yardımcı olmasına ya da onu engellemesine göre hem dost hem de düşman olarak adlandırılır.
 
 ## 6.6
 
@@ -91,11 +91,11 @@ Eşleştirilmiş deneyimler bedensel durumları, hissedilen haz ve acıyı ve to
 
 ### Anlam
 
-Bilgi ve gerçekleşmiş anlayışla doyum bulmuş, sarsılmaz ve duyulara hâkim olan yogine disiplinli denir; o bir toprak parçasını, bir taşı ve altını eşit bakışla görür.
+Bilgi ve deneyimle kavranmış anlayışla doyum bulmuş, sarsılmaz ve duyulara hâkim olan yogine disiplinli denir; o bir toprak parçasını, bir taşı ve altını eşit bakışla görür.
 
 ### Açıklama
 
-Bilgi ve gerçekleşmiş anlayış bu yogini doyurur. Sarsılmazlık ve duyular üzerindeki hâkimiyete toprak, taş ve altına yönelik eşit bakış eşlik eder. Bunların farklı maddi değerleri yogada yerleşmiş kişinin dengesini bozmaz.
+Bilgi ve deneyimle kavranmış anlayış bu yogini doyurur. Sarsılmazlık ve duyular üzerindeki hâkimiyete toprak, taş ve altına yönelik eşit bakış eşlik eder. Bunların farklı maddi değerleri yogada yerleşmiş kişinin dengesini bozmaz.
 
 ## 6.9
 
@@ -151,11 +151,11 @@ Beden, baş ve boyun dik, hizalı ve hareketsiz tutulur. Yogin bakışını burn
 
 ### Anlam
 
-Huzurlu, korkudan arınmış ve iffetli disiplin adağında kararlı olan yogin, zihni yönetip düşünceyi bana yönelterek beni en yüce amaç edinerek oturmalıdır.
+Huzurlu, korkudan arınmış ve cinsel perhiz disiplini yeminine sıkı sıkıya bağlı olan yogin, zihni yönetip düşünceyi bana yönelterek beni en yüce amaç edinerek oturmalıdır.
 
 ### Açıklama
 
-*Brahmacarya* adağı, parçaya davranışın tefekkürü desteklediği çileci bir bağlam kazandırır. Huzur ve korkusuzluk, zihnin Krishna’ya yöneltilmesine eşlik eder. *Mat-para* deyimi bu yönelimi açık kılar: uygulama en yüce amaç olarak onun üzerinde merkezlenir. Böylece oturuş ve yoğunlaşma, bir yaşam biçimi ve adanmışlık bağlılığıyla birleşir.
+Cinsel perhiz disiplini olan *brahmacarya* yemini, parçaya davranışın tefekkürü desteklediği çileci bir bağlam kazandırır. Huzur ve korkusuzluk, zihnin Krishna’ya yöneltilmesine eşlik eder. *Mat-para* deyimi bu yönelimi açık kılar: uygulama en yüce amaç olarak onun üzerinde merkezlenir. Böylece oturuş ve yoğunlaşma, bir yaşam biçimi ve adanmışlık bağlılığıyla birleşir.
 
 ## 6.15
 
@@ -175,17 +175,17 @@ Yoga ne aşırı yiyen ne de hiç yemeyen içindir, Arjuna; ne de aşırı uykuy
 
 ### Açıklama
 
-Krishna düzenli meditasyonun yanında bedenli yaşamın ritmini de gözetir. Yeme ve uykudaki aşırılıklar uygulamanın gerektirdiği sarsılmazlığa karşı çalışabilir. Dizenin eşli yapısı dengeyi tartışmanın merkezine yerleştirir. Bu, bölümün tefekkürün bütüncül bir yaşam biçimine dayandığı vurgusunu sürdürür ve bir sonraki dizede ölçülü alışkanlıkların olumlu anlatımını hazırlar.
+Krishna belirli usullere göre yapılan meditasyonun yanında bedenli yaşamın ritmini de gözetir. Yeme ve uykudaki aşırılıklar uygulamanın gerektirdiği sarsılmazlığa karşı çalışabilir. Dizenin eşli yapısı dengeyi tartışmanın merkezine yerleştirir. Bu, bölümün tefekkürün bütüncül bir yaşam biçimine dayandığı vurgusunu sürdürür ve bir sonraki dizede ölçülü alışkanlıkların olumlu anlatımını hazırlar.
 
 ## 6.17
 
 ### Anlam
 
-Yiyeceği ve dinlenmesi ölçülü, eylemlerdeki çabası ölçülü, uykusu ve uyanıklığı ölçülü olan kişi için yoga acıyı yok edici olur.
+Yiyeceği, dinlenmesi ve eğlenmesi ölçülü, eylemlerdeki çabası ölçülü, uykusu ve uyanıklığı ölçülü olan kişi için yoga acıyı yok edici olur.
 
 ### Açıklama
 
-*Yukta* düzenlenmiş ya da ölçülü anlamına gelir. Yiyecek, dinlenme, eylem, uyku ve uyanıklık tümüyle ölçülü olmalıdır. Bu ölçüyü gözeten kişi için yoga acıyı yok eder. Bu, 6.16’daki aşırılık ve yoksunluk reddinin karşılığı olan olumlu kuralı verir.
+*Yukta* düzenlenmiş ya da ölçülü anlamına gelir. Yiyecek, dinlenme ve eğlenme, eylem, uyku ve uyanıklık tümüyle ölçülü olmalıdır. Bu ölçüyü gözeten kişi için yoga acıyı yok eder. Bu, 6.16’daki aşırılık ve yoksunluk reddinin karşılığı olan olumlu kuralı verir.
 
 ## 6.18
 
@@ -261,7 +261,7 @@ Zihinsel tasarımlardan doğan tüm arzuları eksiksiz biçimde bırakarak, kiş
 
 ### Anlam
 
-Yavaş yavaş, kararlılıkla sağlam tutulan anlayış aracılığıyla dinginleşilmelidir. Zihni benlikte yerleştirerek başka hiçbir şey düşünmeyi bırakmalıdır.
+Yavaş yavaş, kararlılıkla sağlam tutulan anlayış aracılığıyla dinginleşilmelidir. Zihni benlikte yerleştirerek başka herhangi bir şeyi düşünmekten vazgeçmelidir.
 
 ### Açıklama
 
@@ -335,7 +335,7 @@ Mutluluğu ve acıyı her yerde benlikle kıyaslayarak eşit bakışla gören ki
 
 ### Açıklama
 
-*Ātmaupamya* kendiyle kıyaslama anlamına gelir. Yogin diğer varlıkların mutluluğunu ve acısını kendininki gibi görür ve onlara her yerde eşit bakar. Krishna bu kişiyi en yüce yogin olarak sıralar.
+*Ātmaupamya* kendiyle kıyaslama anlamına gelir. Yogin diğer varlıkların mutluluğunu ve acısını kendisininki gibi görür ve onlara her yerde eşit bakar. Krishna bu kişiyi en yüce yogin olarak sıralar.
 
 ## 6.33
 
@@ -365,7 +365,7 @@ Rab şöyle dedi: Kuşkusuz, güçlü kollu, zihin huzursuz ve yönetilmesi gü�
 
 ### Açıklama
 
-Krishna iki tamamlayıcı aracı belirtmeden önce onaylayarak yanıt verir. *Abhyāsa* yinelenen alıştırmadır; *vairāgya* ise dikkati çeken şeye bağlılığı gevşetmekle ilgilidir. Biri geri dönme yetisini geliştirir; diğeri rekabet eden isteğin gücünü azaltır. Birlikte disiplin anlatımını daha kesin kılar, 6.26’daki yinelenen geri dönüşü bölümün başlarında anlatılan vazgeçişle bağlarlar.
+Krishna iki tamamlayıcı aracı belirtmeden önce onaylayarak yanıt verir. *Abhyāsa* yinelenen alıştırmadır; *vairāgya* ise dikkati başka yöne çeken şeye bağlılığı gevşetmekle ilgilidir. Biri geri dönme yetisini geliştirir; diğeri rekabet eden isteğin gücünü azaltır. Birlikte disiplin anlatımını daha kesin kılar, 6.26’daki yinelenen geri dönüşü bölümün başlarında anlatılan vazgeçişle bağlarlar.
 
 ## 6.36
 
@@ -475,23 +475,23 @@ Yogin çile uygulayanlardan üstündür, bilgi sahiplerinden üstün sayılır v
 
 ### Açıklama
 
-Krishna yogayı kabul görmüş çeşitli disiplinlerle karşılaştırarak över. Yorumcular karşılaştırılan bilgiyi belirler: Shankara burada kutsal metin öğrenimini tanımlar, Ramanuja ise benlik bilgisinden başka bir bilgiyi betimler. Bu nedenle karşılaştırma, vurguyu bölümde geliştirilen gerçekleşmiş anlayışa taşır. Amacı, hazırlığı ve tamamlanışı az önce açıklanan uygulamaya Arjuna’yı teşvik etmektir. [4]
+Krishna yogayı kabul görmüş çeşitli disiplinlerle karşılaştırarak över. Yorumcular karşılaştırılan bilgiyi belirler: Shankara burada kutsal metin öğrenimini tanımlar, Ramanuja ise benlik bilgisinden başka bir bilgiyi betimler. Bu nedenle karşılaştırma, vurguyu bölümde geliştirilen deneyimle kavranmış anlayışa taşır. Amacı, hazırlığı ve tamamlanışı az önce açıklanan uygulamaya Arjuna’yı teşvik etmektir. [4]
 
 ## 6.47
 
 ### Anlam
 
-Ve tüm yoginler arasında, içsel benliği bende soğurulmuş olarak bana güvenle tapınan kişi benim tarafımdan yogada en derinden birleşmiş sayılır.
+Ve tüm yoginler arasında, içsel benliği bana dalmış olarak bana güvenle tapınan kişi benim tarafımdan yogada en derinden birleşmiş sayılır.
 
 ### Açıklama
 
-Bölüm, en yüksek betimlemesine adanmışlık merkezli bir yön vererek kapanır. Meditasyon yoluyla geliştirilen içsel soğurulma Krishna’ya yöneltilir ve güven dolu tapınmayla dile getirilir. Bu, 6.14’teki onu en yüce amaç edinerek oturma yönergesini ve 6.30–31’deki evrensel görüşü anımsatır. Ayrıca Krishna’nın nasıl bilineceğini daha ayrıntılı açıkladığı Bölüm 7’ye doğal bir geçiş açar.
+Bölüm, en yüksek betimlemesine adanmışlık merkezli bir yön vererek kapanır. Meditasyon yoluyla geliştirilen içsel yoğunlaşma Krishna’ya yöneltilir ve güven dolu tapınmayla dile getirilir. Bu, 6.14’teki onu en yüce amaç edinerek oturma yönergesini ve 6.30–31’deki evrensel görüşü anımsatır. Ayrıca Krishna’nın nasıl bilineceğini daha ayrıntılı açıkladığı Bölüm 7’ye doğal bir geçiş açar.
 
 ## Kaynaklar
 
 1. **Bhagavad Gita, Bölüm 6, Sanskritçe kaynak.** Görüntülenen Devanagari ve ondan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Modern üst kaynak çevirileri ve yorumları içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm VI.** Bölümün dizilişi ve terimleri için kamu malı karşılaştırma kaynağı. Buradaki anlam aktarımları ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçeye dayanan özgün yazımlardır. [Bölüm VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm VI.** Bölümün dizilişi ve terimleri için kamu malı karşılaştırma kaynağı. Buradaki anlam aktarımları ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
 3. **Shankara ve Ramanuja, Bhagavad Gita 6.29 üzerine Sanskritçe yorumlar.** Karşılaştırma, benlik ile Brahman’ın ikiliksiz okuması ile bedenli farkların ötesinde benliklerin özsel benzerliğine odaklanan okuma arasındadır. [6.29 üzerine geleneksel yorumlar](https://www.bhagavadgita.eu/en/?p=3487).
 

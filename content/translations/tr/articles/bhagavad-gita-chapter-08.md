@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Bölüm 8: anımsama ve bozulmaz olan'
 excerpt: >-
-  Benlik, ölüm, kozmik döngüler ve en yüce varış yeri üzerine 28 dizenin tamamı için özgün anlamlar ve açıklamalar.
+  Benlik, ölüm, kozmik döngüler ve en yüce varış yeri üzerine 28 dizenin tamamı için yazılmış özgün İngilizce anlamların ve açıklamaların Türkçe çevirisi.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
 tags:
@@ -14,7 +14,7 @@ sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 
 Arjuna Brahman’ı, benliği, eylemi, ilahî olanı ve ölüm anında Krishna’nın nasıl bilineceğini sorar. Krishna son anda kendisini anımsamayı öğretir, ölümden sonra ulaşılan hâlleri anlatır ve Brahma’nın günleri ile gecelerinin kozmik döngüsünü ortaya koyar. Bölüm, yeniden doğuma dönüş ile bozulmaz amaca erişme arasında ayrım yapar.
 
-Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izler. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
+Her **Anlam** bölümü, Sanskritçe metnin İngilizce çevirisini Türkçe olarak aktarır. Her **Açıklama**, dizenin ifadelerini, terimlerini ve akıl yürütmesini izleyen İngilizce açıklamanın Türkçe çevirisidir. Adları belirtilen geleneksel yorumcuların yorumları farklılaştığında bu ayrımlar gösterilir. [1–3]
 
 ## 8.1
 
@@ -40,7 +40,7 @@ Burada, bu bedende kurbanın efendisi kimdir ve nasıl mevcuttur, Madhusudana? A
 
 ### Anlam
 
-Krishna şöyle dedi: Brahman en yüce bozulmaz olandır. Kişinin kendi öz doğasına *adhyātma* denir. Canlı varlıkların koşullarını varlığa getiren dışa dönük edime *karma* denir.
+Krishna şöyle dedi: Brahman en yüce bozulmaz olandır. Kişinin kendi öz doğasına *adhyātma* denir. Canlı varlıkların koşullarını varlığa getiren dışa salma edimine *karma* denir.
 
 ### Açıklama
 
@@ -124,7 +124,7 @@ Vedalar’ı bilenlerin ilan ettiği, bağlılıktan kurtulmuş çabalayan çile
 
 ### Açıklama
 
-Krishna, Vedalar’ı bilenlerin ilan ettiği ve bağlılıktan kurtulmuş çabalayan çilecilerin girdiği bozulmaz amacı duyurur. Bu aynı zamanda insanların kendisi için *brahmacarya*, yani iffet ve disiplinli kutsal yaşam uyguladığı amaçtır. Ortak varış yeri, öğrenim ve uygulamaya ilişkin bu betimlemeleri birleştirir. İzleyen dizeler duyuların denetimini, yoğunlaşmayı, yaşam soluğunun yönlendirilmesini ve Om’un söylenmesini belirtir.
+Krishna, Vedalar’ı bilenlerin ilan ettiği ve bağlılıktan kurtulmuş çabalayan çilecilerin girdiği bozulmaz amacı duyurur. Bu aynı zamanda insanların kendisi için *brahmacarya*, yani cinsel perhiz ve disiplinli kutsal yaşam uyguladığı amaçtır. Ortak varış yeri, öğrenim ve uygulamaya ilişkin bu betimlemeleri birleştirir. İzleyen dizeler duyuların denetimini, yoğunlaşmayı, yaşam soluğunun yönlendirilmesini ve Om’un söylenmesini belirtir.
 
 ## 8.12
 
@@ -150,7 +150,7 @@ Ses ve anımsama bir araya getirilir. Om Brahman’la özdeşleştirilirken içs
 
 ### Anlam
 
-Dikkati başka hiçbir sona yönelmeden beni sürekli ve her gün anımsayan yogin için ben kolay ulaşılırım, Partha.
+Dikkati başka hiçbir amaca yönelmeden beni sürekli ve her gün anımsayan yogin için ben kolay ulaşılırım, Partha.
 
 ### Açıklama
 
@@ -190,11 +190,11 @@ Brahma’nın günü ve gecesi her biri bin *yuga* sürer. Burada kullanılan he
 
 ### Anlam
 
-Günün gelişiyle bütün belirgin biçimler belirgin olmayandan doğar. Gecenin gelişiyle tam da belirgin olmayan denen o koşul içinde çözülürler.
+Günün gelişiyle bütün tezahür etmiş biçimler tezahür etmemiş olandan doğar. Gecenin gelişiyle tam da tezahür etmemiş olan denen o koşul içinde çözülürler.
 
 ### Açıklama
 
-Brahma’nın günü başladığında bütün belirgin varlıklar belirgin olmayandan doğar. Gecesinin başlangıcında aynı belirgin olmayan koşul içinde çözülürler. Bu ardıllık dünyanın yinelenen ortaya çıkışını ve geri çekilişini betimler. Bu belirgin olmayan kaynak döngünün içinde yer alır; 8.20 dizesi bütün varlıklar yok olduğunda kalan başka bir belirgin olmayan gerçekliği ayırt edecektir.
+Brahma’nın günü başladığında bütün tezahür etmiş varlıklar tezahür etmemiş olandan doğar. Gecesinin başlangıcında aynı tezahür etmemiş olan koşul içinde çözülürler. Bu ardıllık dünyanın yinelenen ortaya çıkışını ve geri çekilişini betimler. Bu tezahür etmemiş olan kaynak döngünün içinde yer alır; 8.20 dizesi bütün varlıklar yok olduğunda kalan başka bir tezahür etmemiş olan gerçekliği ayırt edecektir.
 
 ## 8.19
 
@@ -210,21 +210,21 @@ Aynı varlıklar topluluğu Brahma’nın günü ve gecesiyle tekrar tekrar orta
 
 ### Anlam
 
-O belirgin olmayanın ötesinde başka bir gerçeklik vardır; ebedî ve belirgin olmayan, bütün varlıklar yok olduğunda yok olmayan.
+O tezahür etmemiş olanın ötesinde başka bir gerçeklik vardır; ebedî ve tezahür etmemiş olan, bütün varlıklar yok olduğunda yok olmayan.
 
 ### Açıklama
 
-Karşıtlık “belirgin olmayan”ın iki kullanımı üzerine kuruludur. Bir koşul görünür ayrımdan yoksun olabilir ve yine de ortaya çıkış ve çözülüş döngüsüne ait olabilir. Burada tanıtılan gerçeklik, o bütün döngünün varlıkları geçip gittiğinde kalıcı olmasıyla ayırt edilir. Bu ayrım, en yüce amacın biçimlerin geçici bir yokluğuyla karıştırılmasını önler. Onun kalıcılığı, dönüşten kurtuluşa dair önceki vaade içerik kazandırır.
+Karşıtlık “tezahür etmemiş olan”ın iki kullanımı üzerine kuruludur. Bir koşul görünür ayrımdan yoksun olabilir ve yine de ortaya çıkış ve çözülüş döngüsüne ait olabilir. Burada tanıtılan gerçeklik, o bütün döngünün varlıkları geçip gittiğinde kalıcı olmasıyla ayırt edilir. Bu ayrım, en yüce amacın biçimlerin geçici bir yokluğuyla karıştırılmasını önler. Onun kalıcılığı, dönüşten kurtuluşa dair önceki vaade içerik kazandırır.
 
 ## 8.21
 
 ### Anlam
 
-Ona belirgin olmayan ve bozulmaz denir; en yüce varış yeri olduğu söylenir. Ona ulaştıktan sonra insanlar geri dönmezler. Benim en yüce meskenim odur.
+Ona tezahür etmemiş olan ve bozulmaz denir; en yüce varış yeri olduğu söylenir. Ona ulaştıktan sonra insanlar geri dönmezler. Benim en yüce meskenim odur.
 
 ### Açıklama
 
-Önceki terimler amacın etrafında toplanır. Belirgin olmayan, bozulmaz, en yüce varış yeri ve Krishna’nın en yüce meskeni, yinelenen doğumun ötesinde bir yetkinliği betimler. *Dhāma* mesken, alan ya da ışıklı mevcudiyet anlamı taşıyabilir ve dizenin temel kaygısı ulaşılan şeyin kalıcılığıdır. Kapanıştaki özdeşleştirme, kozmik koşullara dair tartışmayı bölümün öğretisini yapılandıran Krishna ile kişisel ilişkiye geri getirir.
+Önceki terimler amacın etrafında toplanır. Tezahür etmemiş olan, bozulmaz, en yüce varış yeri ve Krishna’nın en yüce meskeni, yinelenen doğumun ötesinde bir yetkinliği betimler. *Dhāma* mesken, alan ya da ışıklı mevcudiyet anlamı taşıyabilir ve dizenin temel kaygısı ulaşılan şeyin kalıcılığıdır. Kapanıştaki özdeşleştirme, kozmik koşullara dair tartışmayı bölümün öğretisini yapılandıran Krishna ile kişisel ilişkiye geri getirir.
 
 ## 8.22
 
@@ -234,7 +234,7 @@ O en yüce Kişi’ye bölünmemiş adanmışlık yoluyla ulaşılır, Partha: v
 
 ### Açıklama
 
-Betimleme her şeyi kuşatan bir mevcudiyeti açıkça adanmışlığa dayalı bir yaklaşımla birleştirir. Varlıklar en yüce Kişi’nin içindedir ve dünya o Kişi tarafından kaplanmıştır. *Ananyā bhakti* arayıcının buna karşılık gelen yönelimini sağlar: ayrı bir en yüce sonu olmayan adanmışlık. Dize, bozulmaz olana dair metafizik açıklamayı adama uygulamasıyla bağlar; böylece amaç ve ona yaklaşma yolu tek bir akıl yürütmenin parçası olarak kalır.
+Betimleme her şeyi kuşatan bir mevcudiyeti açıkça adanmışlığa dayalı bir yaklaşımla birleştirir. Varlıklar en yüce Kişi’nin içindedir ve dünya o Kişi tarafından kaplanmıştır. *Ananyā bhakti* arayıcının buna karşılık gelen yönelimini sağlar: ayrı bir en yüce amacı olmayan adanmışlık. Dize, bozulmaz olana dair metafizik açıklamayı adama uygulamasıyla bağlar; böylece amaç ve ona yaklaşma yolu tek bir akıl yürütmenin parçası olarak kalır.
 
 ## 8.23
 
@@ -300,6 +300,6 @@ Bölüm, amacını saygı duyulan dinsel uygulamaların tikel ödüllerinin öte
 
 1. **Bhagavad Gita, Bölüm 8, Sanskritçe metin.** Görüntülenen Devanagari ve ondan üretilen IAST, bu okuyucu tarafından kaydedilen yerel yazıya aktarım düzeltmeleriyle birlikte `c6fce39595445768876ddbb8d1268a9c935e1d2b` sürümüne sabitlenmiş `gita/gita` derlemesindeki klasik Sanskritçe yazıya aktarımı izler. Asıl derlemedeki modern çeviriler ve yorumlar içe aktarılmaz. [Sabitlenmiş Sanskritçe kaynak](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm VIII.** Bölümün sırası ve terminolojisi için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar Telang’ın çevirisinin yeniden üretimi değil, görüntülenen Sanskritçe temel alınarak yazılmış özgün metinlerdir. [Bölüm VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, cilt VIII (1882), Bölüm VIII.** Bölümün sırası ve terminolojisi için kamu malı karşılaştırma. Buradaki anlamlar ve açıklamalar, görüntülenen Sanskritçeye dayanan özgün İngilizce metinlerden Türkçeye çevrilmiştir; Telang’ın çevirisinin yeniden üretimi değildir. [Bölüm VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
 
 3. **8.17 üzerine özgün Sanskritçe yorumlar.** Shridhara burada *yuga* terimini açıkça dört çağdan oluşan tam bir döngü (*caturyuga*) olarak açıklar. [8.17 dizesi ve yorumlar](https://www.bhagavadgita.eu/en/?p=3806).

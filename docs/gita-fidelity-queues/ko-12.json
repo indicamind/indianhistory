@@ -1,0 +1,78 @@
+{
+  "language": "ko",
+  "chapter": 12,
+  "versePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "12.5",
+    "12.6",
+    "12.7",
+    "12.8",
+    "12.9",
+    "12.10",
+    "12.11",
+    "12.12",
+    "12.13",
+    "12.14",
+    "12.15",
+    "12.16",
+    "12.17",
+    "12.18",
+    "12.19",
+    "12.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationSha256BeforeCorrections": "c738baeb502576bdba07e5e05a471eceeae1a3a3511ff2433e6a26c0135b0437",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "헌신과 수행을 위한 서로 다른 역량, 그리고 헌신적인 삶의 행실에 관한 20개 구절 모두의 본래 의미와 문맥에 따른 해설.",
+      "after": "헌신, 수행을 위한 서로 다른 역량, 헌신적인 삶의 행실에 관한 20개 구절 모두에 대해 새롭게 집필한 의미와 문맥에 따른 해설의 한국어 번역.",
+      "reason": "Retain three parallel subjects and original English composition translated into Korean; 본래 can suggest an inherent original meaning rather than newly authored commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute original English Explanation while preserving its scope. Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기의 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 표시된 산스크리트어를 바탕으로 새롭게 집필한 것이다.",
+      "after": "여기의 의미와 해설은 표시된 산스크리트어를 바탕으로 새롭게 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Retain original English authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and directly compared the full title/excerpt/tags/identifiers/introduction, all20 complete Meaning/Explanation pairs and all3 complete Sources against current English. Three exact provenance/coordination corrections authored and unapplied; no other substantive departures found.",
+    "12.1–5 preserve Krishna worshippers versus imperishable/unmanifest worshippers, Krishna’s definite preference2, all8attributes3 and sentence continuation4(all senses restrained, equal understanding, ALL beings’ welfare, THEYTOOreachingHIMALONE), greater difficulty for EMBODIEDpeople5. Shankara’s unmanifest BRAHMAN remains distinct from Ramanuja’s SELFapartfromMATTER interpretation3.",
+    "12.6–11 retain surrender of ALLactions, HIMhighestaim, meditation and UNDIDIVIDEDyoga/nootheraim6; rescue FROMocean7, MINDandUNDERSTANDINGinHIMALONE8; successive alternatives given for INABILITY rather than moral failure: steady concentration→repeatedpractice9→dedicatedaction10→ALLfruitsrenouncedwithselfrestraint11.",
+    "All three rankings in12.12 are ALREADY correct in both Korean blocks: knowledge ABOVE repeated practice; meditation ABOVE knowledge; fruit-renunciation ABOVE meditation. Peace follows IMMEDIATELY from renunciation. Shankara’s praise for one unable to maintain preceding disciplines is separate from Ramanuja’s detached-action preparation for knowledge/meditation not yet mastered. No ranking reversal like the Kashmiri case was assumed or introduced.",
+    "12.13–20 preserve no hatred ANYbeing/friendlinessCOMPASSION/mentalpossessivenessEGOCLINGING/even sufferinghappiness/FORGIVENESS;14constantcontentment/yoga/selfcontrolRESOLVE/MINDandUNDERSTANDINGofferedHIM;15non-disturbance BOTHdirections and elationRESENTMENT/ExpINTOLERANCEfearagitation distinction;16ALLundertakings renounced—not narrowed to business or selfish projects;17neitherexultHATEGRIEVEDESIRE/goodBADrenunciation;18allFOURpaired conditions ENEMYfriend/HONOURdishonour/COLDheat/HAPPINESSsuffering with detachment;19blamePRAISE/Meaningrestrainedspeech versusExpsilence/whatevercomescontentment/NOFIXEDABODE/steadyunderstanding;20faithfullyfollowinglife-giving/nectarlikeDHARMA/HIMHIGHESTaimexceedinglyDEAR.",
+    "All3Sources retain pinned classical Sanskrit/displayed Devanagari/generated IAST/local corrections/no imported modern upstream translations or commentary. Telang1882VIII/ChapterXII remains public-domain sequence/terminology comparison and original English authorship; Shankara/Ramanuja12.1–4 and12.12 differences/sequence are preserved and modern research-site translations are not reproduced. All5URLs, citation markers and source hashes unchanged."
+  ],
+  "comparedVersePairs": 20,
+  "reviewedAtSourceCommit": "39e53611692b2b4c96e9daeb77484fe1e6c9a99a",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

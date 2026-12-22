@@ -1,0 +1,220 @@
+{
+  "language": "ko",
+  "chapter": 13,
+  "versePairs": 35,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11",
+    "13.12",
+    "13.13",
+    "13.14",
+    "13.15",
+    "13.16",
+    "13.17",
+    "13.18",
+    "13.19",
+    "13.20",
+    "13.21",
+    "13.22",
+    "13.23",
+    "13.24",
+    "13.25",
+    "13.26",
+    "13.27",
+    "13.28",
+    "13.29",
+    "13.30",
+    "13.31",
+    "13.32",
+    "13.33",
+    "13.34",
+    "13.35"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationSha256BeforeCorrections": "da4005f1122187304ea393dd2300674da880ecf7f84bb4edcade40cf91287409",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "구현된 존재, 앎, 자연, 그리고 아는 자에 관한 모든 구절의 의미와\n  문맥에 따른 해설을 새롭게 서술한다.",
+      "after": "몸을 지님, 앎, 자연, 그리고 아는 자에 관한 모든 구절에 대해 새롭게 집필한\n  의미와 문맥에 따른 해설의 한국어 번역.",
+      "reason": "Embodiment concerns having a body, not implementation. Identify translation of original English commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute English Explanation while retaining its scope; Meaning already follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기 실린 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어를 바탕으로 새롭게 집필한 것이다.",
+      "after": "여기 실린 의미와 해설은 화면에 표시된 산스크리트어를 바탕으로 새롭게 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Preserve English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.6 Meaning",
+      "before": "거대한 원소들",
+      "after": "대원소들",
+      "reason": "The great elements are the philosophical elements, not physically huge chemical elements; use the term already present in Korean7.4.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.6 Explanation",
+      "before": "다섯 가지 거대한 원소",
+      "after": "다섯 가지 대원소",
+      "reason": "Keep the established five great elements terminology.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.9 Explanation",
+      "before": "태어남, 죽음, 늙음, 질병을 거듭 숙고하는 것은 구현된 존재에 본래 깃든 고통을 인식하는 것이다.",
+      "after": "태어남, 죽음, 늙음, 질병을 거듭 숙고하는 것은 몸을 지닌 삶에 본래 깃든 고통을 인식하는 것이다.",
+      "reason": "Embodied existence is life with a body, not an implemented or actualised entity.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.10 Explanation",
+      "before": "이 자질들은 함께, 그렇지 않으면 사람을 구현된 삶에 묶어 두는 가족에 대한 집착과 운명의 기복으로부터의 자유를 묘사한다.",
+      "after": "이 자질들은 함께, 그렇지 않으면 육신을 지닌 삶에 사람을 묶어 두는 가족에 대한 집착과 운명의 기복으로부터의 자유를 묘사한다.",
+      "reason": "Retain bodily life, rather than implementation, as what attachment binds one to.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.12 Explanation",
+      "before": "자아의 실현과 해탈을 준비하고 지탱하기 때문이다.",
+      "after": "자아에 대한 깨달음과 해탈을 준비하고 지탱하기 때문이다.",
+      "reason": "Realisation is knowing the self, not creating or actualising it or fulfilling personal potential.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.10 Meaning",
+      "before": "바람직하거나 바람직하지 않은 일이 일어날 때",
+      "after": "바라는 일이거나 바라지 않는 일이 일어날 때",
+      "reason": "Desired/undesired concerns what is wanted, not only what is normatively desirable/undesirable.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.10 Explanation",
+      "before": "바람직한 일이든 바람직하지 않은 일이든 일어날 때",
+      "after": "바라는 일이든 바라지 않는 일이든 일어날 때",
+      "reason": "Retain the contrast between wanted and unwanted events.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.18 Explanation",
+      "before": "그리고 실현되어야 할 궁극의 대상을 같은 실재 안에서 하나로 묶는다.",
+      "after": "그리고 깨달아 알아야 할 궁극의 대상을 같은 실재 안에서 하나로 묶는다.",
+      "reason": "The ultimate object is to be realised/known, not brought into existence.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.19 Explanation",
+      "before": "앎은 실현으로 이끄는 수련들을 포함하며",
+      "after": "앎은 깨달음으로 이끄는 수련들을 포함하며",
+      "reason": "Realisation is cognitive/spiritual insight, not actualisation.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.20 Explanation",
+      "before": "구현된 경험을 규정하는 성질들의 근원이다.",
+      "after": "몸을 지닌 상태에서의 경험을 규정하는 성질들의 근원이다.",
+      "reason": "Retain embodied experience.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.20 Explanation",
+      "before": "둘의 결합이 구현된 존재를 설명하며",
+      "after": "둘의 결합이 몸을 지닌 존재를 설명하며",
+      "reason": "Their conjunction explains embodiment, not implementation.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.21 Explanation",
+      "before": "자연은 몸과 그 기능들을 포함하여 구현된 삶의 결과와 도구를 만들어 낸다.",
+      "after": "자연은 몸과 그 기능들을 포함하여 몸을 지닌 삶의 결과와 도구를 만들어 낸다.",
+      "reason": "Nature supplies effects and instruments of embodied life.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.22 Explanation",
+      "before": "결합과 집착이 의식 있는 자아를 잇따른 구현에 묶어 두며",
+      "after": "결합과 집착이 의식 있는 자아를 거듭 몸을 지니는 삶에 묶어 두며",
+      "reason": "Successive embodiments are repeated lives with bodies, not successive implementations.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.24 Explanation",
+      "before": "자연의 성질들에 대한 영혼의 집착이 반복되는 구현을 일으키며",
+      "after": "자연의 성질들에 대한 영혼의 집착이 반복해서 몸을 지니게 하며",
+      "reason": "Attachment causes repeated embodiment; retain this causal direction.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.25 Explanation",
+      "before": "이 구절은 이것들을 자아가 실현되는 서로 다른 수단으로 인정한다.",
+      "after": "이 구절은 이것들을 자아를 깨닫는 서로 다른 수단으로 인정한다.",
+      "reason": "The three approaches realise/know the self rather than create it.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.27 Explanation",
+      "before": "그들의 구현은 이 결합에 달려 있다.",
+      "after": "그들이 몸을 지니는 것은 이 결합에 달려 있다.",
+      "reason": "Embodiment depends on field/knower conjunction.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.29 Explanation",
+      "before": "자아를 멸하는 몸과 동일시하여",
+      "after": "자아를 소멸하는 몸과 동일시하여",
+      "reason": "Make clear that the BODIES perish, rather than a body destroying the imperishable self.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.33 Explanation",
+      "before": "구현된 존재에 속한 변화와 결과들로부터",
+      "after": "몸을 지닌 삶에 속한 변화와 결과들로부터",
+      "reason": "Bodily existence, not implementation, bears the changes and consequences from which the self is free.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and directly compared all metadata, the complete introduction including the numbering note, all35 full Meaning/Explanation pairs1–17/18–35 and all3 complete Sources.21exact corrections are authored and unapplied.",
+    "The35-verse numbering is preserved: Arjuna’s opening question is13.1 and Krishna’s reply13.2. Editions omitting or not numbering the question have later references one LOWER. All identifiers and citations retain this edition’s numbering.",
+    "13.1–7 preserve three pairs without equating them, body as FIELD and conscious self as KNOWER, Krishna as knower in EVERYfield3, Shankara’s one Self appearing through bodily limits versus Ramanuja’s individual selves distinguished from Lord, the field’s constituents and changes, and the five great elements/ten capacities(one set perceptual, one active)/one mind/five objects. Brahma-sutra-pada5 remains an interpretive question rather than a settled identification with the Brahma Sutras.",
+    "13.8–19 retain all disciplines called knowledge: humility, sincerity, non-injury, patience, straightforwardness, teacher service, purity, steadiness, self-control; dispassion/I-clinging relinquished/birth-death-age-disease suffering; family possessiveness and wanted/unwanted events; both unswerving AND undivided devotion plus solitude; constancy in self-knowledge and its purpose. Realisation is clarified as insight, not actualisation.13.13beginninglessBrahman/sat-asat and anadimat param grammar alternatives stay distinct.14all organs everywhere,15sense-functions without senses/unattached sustainer/freequalitiesyetexperiences,16insideoutside/farNEAR/subtle,17UNDIVIDEDasTHOUGHdivided(notindivisible),18lightoflights/knowledge-object-goal/hearts,19devoteefitHISstate all remain.",
+    "13.20–27 distinguish nature as source of modifications/qualities from spirit as EXPERIENCER, not expert. Nature supplies body/faculties; attachment to qualities causes rebirth. Meaning22uses good/bad births while Explanation retains moral good/evil wombs.23Shankara’s supreme Self reading is separate from Ramanuja’s individual self governing body/senses/mind.24knowledgeendsrebirthHOWEVERoneLIVES;25meditation/self-through-self, discriminating knowledge and action are three approaches;26hearing-and-worshippersTOObeyonddeath;27ALLmoving/unmoving beings arise from field/knower conjunction. Embodiment is clarified throughout as having a body.",
+    "13.28–35 preserve undying Lord equally in dying beings, self-injury through ignorance/body identification—not destruction of the self by bodies—29, ALLactionnatureALONE/non-agentSELF30, one reality and beings’ expansion31, beginninglessquality-freeSELFdoesNOTACTorSTAIN32, space/subtlety comparison33, one SUN/oneKNOWERilluminateswholeFIELD34, eye of KNOWLEDGE/discernment/releasefromnature35.",
+    "All3Sources preserve pinned classical Sanskrit, displayed Devanagari/generated IAST/local corrections and no imported modern upstream translations/commentary. Telang1882VIII/ChapterXIII remains public-domain comparison and original English authorship. The final Source keeps Shankara/Ramanuja differences and the external project’s reply13.1 versus this reader13.2 explicitly one lower. All4URLs and source hashes unchanged."
+  ],
+  "comparedVersePairs": 35,
+  "reviewedAtSourceCommit": "39e53611692b2b4c96e9daeb77484fe1e6c9a99a",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

@@ -15,17 +15,17 @@ sourceHash: 25a42a055c0167284d209aaac8840dc4e1bd350ff1c310b38ee59c4594af0699
 
 Arjuna anaomba kuona umbo la ulimwengu wote la Krishna na anapokea jicho la kimungu linalohitajika kuliona. Anaona miungu, malimwengu na wapiganaji wakiingia katika vinywa vyake vinavyomeza. Krishna anajitangaza kuwa Wakati, mharibu wa malimwengu, na anamwambia Arjuna ainuke na kuwaua wapiganaji ambao tayari wameuawa naye. Arjuna anamsifu Krishna, anaomba msamaha na anaomba umbo la upole zaidi. Sura inahitimishwa kwa sharti la ibada isiyogawanyika.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]
 
 ## 11.1
 
 ### Maana
 
-Arjuna alisema: Kupitia fundisho kuu la ndani ulilolinena kwa wema wako kwangu, udanganyifu wangu huu umeondoka.
+Arjuna alisema: Kupitia fundisho kuu la ndani ulilolinena kwa wema wako kwangu, upotovu wa ufahamu wangu huu umeondoka.
 
 ### Maelezo
 
-Arjuna anasema kwamba fundisho kuu la siri kuhusu nafsi limeondoa udanganyifu wake. Anahusisha mafundisho hayo na wema wa Krishna kwake. *Adhyātma* inataja mada yake kuwa nafsi na uhalisia wake wa ndani kabisa. Kukiri huku kunatambulisha ombi lake la kuona umbo la kimungu: yule ambaye fundisho lake limeondoa mkanganyiko wake sasa anaombwa kufunua mwonekano wake wa enzi kuu.
+Arjuna anasema kwamba fundisho kuu la siri kuhusu nafsi limeondoa upotovu wa ufahamu wake. Anahusisha mafundisho hayo na wema wa Krishna kwake. *Adhyātma* inataja mada yake kuwa nafsi na uhalisia wake wa ndani kabisa. Kukiri huku kunatambulisha ombi lake la kuona umbo la kimungu: yule ambaye fundisho lake limeondoa mkanganyiko wake sasa anaombwa kufunua mwonekano wake wa enzi kuu.
 
 ## 11.2
 
@@ -71,21 +71,21 @@ Krishna anamwamuru Arjuna kutazama maumbo yake ya kimungu kwa mamia na maelfu. Y
 
 ### Maana
 
-Tazama Waaditya, Wavasau, Warudra, Waashvin wawili na Wamarut. Tazama maajabu mengi ambayo hayajawahi kuonekana kabla, ewe mzao wa Bharata.
+Tazama Waaditya, Wavasu, Warudra, Waashvin wawili na Wamarut. Tazama maajabu mengi ambayo hayajawahi kuonekana kabla, ewe mzao wa Bharata.
 
 ### Maelezo
 
-Haya ni makundi yenye majina ndani ya ulimwengu wa kimungu uliorithiwa, kadhaa tayari yamekutana kati ya maonyesho ya Sura ya 10. Waaditya, Wavasau, Warudra, pacha Waashvin na Wamarut sasa wanapaswa kuonekana pamoja. “Hayajawahi kuonekana kabla” kunafanya ufunuo huo kuwa mpya kwa Arjuna ingawa majina ya kimungu yanajulikana. Maono yanakusanya makundi matakatifu yanayojulikana katika jumla isiyowahi kutokea, yakijiandaa kwa kujumuisha zaidi viumbe wa duniani na uwanja wa mapigano.
+Haya ni makundi yenye majina ndani ya ulimwengu wa kimungu uliorithiwa, kadhaa tayari yamekutana kati ya maonyesho ya Sura ya 10. Waaditya, Wavasu, Warudra, pacha Waashvin na Wamarut sasa wanapaswa kuonekana pamoja. “Hayajawahi kuonekana kabla” kunafanya ufunuo huo kuwa mpya kwa Arjuna ingawa majina ya kimungu yanajulikana. Maono yanakusanya makundi matakatifu yanayojulikana katika jumla isiyowahi kutokea, yakijiandaa kwa kujumuisha zaidi viumbe wa duniani na uwanja wa mapigano.
 
 ## 11.7
 
 ### Maana
 
-Tazama hapa leo, ndani ya mwili wangu na kukusanyika mahali pamoja, ulimwengu wote pamoja na vyote vinavyotembea na visivyotembea, na chochote kingine unachotamani kuona, Gudakesha.
+Tazama hapa leo, ndani ya mwili wangu na kukusanyika mahali pamoja, ulimwengu wote pamoja na vyote vinavyosogea na visivyosogea, na chochote kingine unachotamani kuona, Gudakesha.
 
 ### Maelezo
 
-Ahadi ni ya kina na kamilifu. Vinavyotembea na visivyotembea vinajumuisha viumbe hai na ulimwengu unaoonekana umetulia; hakuna chochote kilicho nje ya mwili wa kimungu unaofunuliwa hapa. Kukusanya kila kitu “mahali pamoja” kunapindua uzoefu wa kawaida wa maeneo yaliyotengana na utazamaji wa mfuatano. Rejeleo la chochote kingine ambacho Arjuna anatamani kuona linaacha nafasi kwa swali la kibinafsi ambalo hivi karibuni litamtawala: uhalisia huu wa ulimwengu wote unamaanisha nini kwa wapiganaji waliosimama mbele yake.
+Ahadi ni ya kina na kamilifu. Vinavyosogea na visivyosogea vinajumuisha viumbe hai na ulimwengu unaoonekana umetulia; hakuna chochote kilicho nje ya mwili wa kimungu unaofunuliwa hapa. Kukusanya kila kitu “mahali pamoja” kunapindua uzoefu wa kawaida wa maeneo yaliyotengana na utazamaji wa mfuatano. Rejeleo la chochote kingine ambacho Arjuna anatamani kuona linaacha nafasi kwa swali la kibinafsi ambalo hivi karibuni litamtawala: uhalisia huu wa ulimwengu wote unamaanisha nini kwa wapiganaji waliosimama mbele yake.
 
 ## 11.8
 
@@ -115,17 +115,17 @@ Lilikuwa na vinywa vingi na macho mengi, maono mengi ya kushangaza, mapambo meng
 
 ### Maelezo
 
-Maelezo ya kwanza yanakusanya maelezo ya kina badala ya kufafanua mipaka ya sura. Vinywa na macho yanaongezeka maradufu, ilhali mapambo na silaha zilizoinuliwa zinachanganya utukufu na nguvu. Silaha zipo tangu mwanzo, zikitangulia upande wa kutisha ambao baadaye unamlemea Arjuna. Katika hatua hii msisitizo wa Sanjaya unabaki kwenye mshangao: umbo linakusanya ishara za ukuu wa kimungu kwa idadi inayoshinda matarajio ya kawaida ya sura ya mwili mmoja.
+Maelezo ya kwanza yanakusanya maelezo ya kina badala ya kufafanua mipaka ya sura. Vinywa na macho yanaongezeka kwa wingi, ilhali mapambo na silaha zilizoinuliwa zinachanganya utukufu na nguvu. Silaha zipo tangu mwanzo, zikitangulia upande wa kutisha ambao baadaye unamlemea Arjuna. Katika hatua hii msisitizo wa Sanjaya unabaki kwenye mshangao: umbo linakusanya ishara za ukuu wa kimungu kwa idadi inayoshinda matarajio ya kawaida ya sura ya mwili mmoja.
 
 ## 11.11
 
 ### Maana
 
-Lilivaa taji za maua na mavazi ya kimungu, lilipakwa manukato ya kimungu, na lilikuwa la ajabu kabisa, lenye kung'aa, lisilo na kikomo na linaloelekea kila upande.
+Lilivaa mashada ya maua na mavazi ya kimungu, lilipakwa manukato ya kimungu, na lilikuwa la ajabu kabisa, lenye kung'aa, lisilo na kikomo na linaloelekea kila upande.
 
 ### Maelezo
 
-Taji za maua, mavazi na harufu nzuri vinapanua maelezo zaidi ya umbile la mwili na silaha hadi kwenye lugha ya ibada ya uwepo wa kimungu. Kuelekea kila upande kunamaanisha kuwa umbo haliwezi kufungwa kwa upande ambao mtazamaji analikaribia. “Lisilo na kikomo” vivyo hivyo linazuia sifa zilizokusanywa zisigeuke kuwa picha yenye mipaka. Utajiri wa hisia unatoa njia za kuwazia ufunuo huo, ilhali maneno ya mwisho yanazidi kuendelea kupita taswira yoyote ya kawaida iliyoundwa kutokana nayo.
+Mashada ya maua, mavazi na harufu nzuri vinapanua maelezo zaidi ya umbile la mwili na silaha hadi kwenye lugha ya ibada ya uwepo wa kimungu. Kuelekea kila upande kunamaanisha kuwa umbo haliwezi kufungwa kwa upande ambao mtazamaji analikaribia. “Lisilo na kikomo” vivyo hivyo linazuia sifa zilizokusanywa zisigeuke kuwa picha yenye mipaka. Utajiri wa hisia unatoa njia za kuwazia ufunuo huo, ilhali maneno ya mwisho yanazidi kuendelea kupita taswira yoyote ya kawaida iliyoundwa kutokana nayo.
 
 ## 11.12
 
@@ -135,7 +135,7 @@ Ikiwa mwangaza wa jua elfu moja ungechomoza pamoja angani, labda ungefanana na u
 
 ### Maelezo
 
-Sanjaya analinganisha utukufu wa umbo hilo kuu na jua elfu moja yanayochomoza kwa wakati mmoja angani. Ulinganisho huo unaeleza mwangaza mkubwa sana wa maono hayo, na muundo wake wa masharti unawasilisha hata mwangaza huo kama mfanano unaowezekana tu. Unafuata maelezo ya mapambo ya kimungu, taji za maua na silaha na unatangulia maono ya Arjuna ya ulimwengu wote uliokusanywa ndani ya mwili wa kimungu.
+Sanjaya analinganisha utukufu wa umbo hilo kuu na jua elfu moja yanayochomoza kwa wakati mmoja angani. Ulinganisho huo unaeleza mwangaza mkubwa sana wa maono hayo, na muundo wake wa masharti unawasilisha hata mwangaza huo kama mfanano unaowezekana tu. Unafuata maelezo ya mapambo ya kimungu, mashada ya maua na silaha na unatangulia maono ya Arjuna ya ulimwengu wote uliokusanywa ndani ya mwili wa kimungu.
 
 ## 11.13
 
@@ -175,7 +175,7 @@ Ninakuona ukiwa na mikono, matumbo, vinywa na macho yasiyohesabika, usio na kiko
 
 ### Maelezo
 
-Lugha ya viungo vingi vya mwili inakutana na kushindwa kupata mpaka au kitovu chochote. Arjuna anaweza kueleza sifa, lakini hawezi kubaini mwanzo, katikati au mwisho ambao ungefanya umbo hilo liweze kudhibitiwa kama kitu cha kawaida. “Umbo la ulimwengu wote,” *viśvarūpa*, linataja ufunuo huu wa kina. Kurudia kwake “ninaona” kunawasilisha ukaribu wa papo hapo, ilhali kushindwa kwake kupata mipaka kunaonyesha jinsi maono hayo yanavyopita kabisa masharti ya kuona kwa kawaida.
+Lugha ya viungo vingi vya mwili inakutana na kushindwa kupata mpaka au kitovu chochote. Arjuna anaweza kueleza sifa, lakini hawezi kubaini mwanzo, katikati au mwisho ambao ungefanya umbo hilo liweze kudhibitiwa kama kitu cha kawaida. “Umbo la ulimwengu wote,” *viśvarūpa*, linataja ufunuo huu unaojumuisha yote. Kurudia kwake “ninaona” kunawasilisha ukaribu wa papo hapo, ilhali kushindwa kwake kupata mipaka kunaonyesha jinsi maono hayo yanavyopita kabisa masharti ya kuona kwa kawaida.
 
 ## 11.17
 
@@ -185,7 +185,7 @@ Ninakuona umevaa taji, umebeba rungu na kisahani cha kivita, rundo la mwangaza u
 
 ### Maelezo
 
-Arjuna anaona taji, rungu na kisahani ndani ya umbo lisilopimika. Mwangaza wake unang'aa kila upande, kama mwanga mkali wa moto na jua, na kufanya liwe gumu kutazamwa. Sifa za kimungu zinazojulikana zimeunganishwa na mng'ao unaoshinda uwezo. Kauli hii inaendeleza maelezo yake ya umbo ambalo mwanzo, katikati na mwisho wake ameshindwa kuupata.
+Arjuna anaona taji, rungu na kisahani cha kivita ndani ya umbo lisilopimika. Mwangaza wake unang'aa kila upande, kama mwanga mkali wa moto na jua, na kufanya liwe gumu kutazamwa. Sifa za kimungu zinazojulikana zimeunganishwa na mng'ao unaoshinda uwezo. Kauli hii inaendeleza maelezo yake ya umbo ambalo mwanzo, katikati na mwisho wake ameshindwa kuupata.
 
 ## 11.18
 
@@ -231,11 +231,11 @@ Viumbe tofauti wanaitikia kupitia kuingia, hofu, sala na sifa. Kilio cha *svasti
 
 ### Maana
 
-Warudra, Waaditya, Wavasau, Wasadhya, Wavishvedeva, Waashvin wawili, Wamarut na mababu wanywao joto, na makundi ya Wagandharva, Wayaksha, Waasura na viumbe wakamilifu wote wanakutazama kwa mshangao.
+Warudra, Waaditya, Wavasu, Wasadhya, Wavishvedeva, Waashvin wawili, Wamarut na mababu wanywao joto, na makundi ya Wagandharva, Wayaksha, Waasura na viumbe wakamilifu wote wanakutazama kwa mshangao.
 
 ### Maelezo
 
-Arjuna anaorodhesha makundi ya miungu na viumbe wa mbinguni wanaomtazama Krishna kwa mshangao. Yanajumuisha Warudra, Waaditya, Wavasau, Wasadhya, Wavishvedeva, Waashvin na Wamarut, pamoja na Wagandharva, Wayaksha, Waasura na viumbe wakamilifu. *Uṣmapāḥ*, “wanywa-joto,” linataja mababu wanaopokea matoleo. Makundi haya yote yanasimama ndani ya tukio hilo na kushuhudia umbo la ulimwengu wote.
+Arjuna anaorodhesha makundi ya miungu na viumbe wa mbinguni wanaomtazama Krishna kwa mshangao. Yanajumuisha Warudra, Waaditya, Wavasu, Wasadhya, Wavishvedeva, Waashvin na Wamarut, pamoja na Wagandharva, Wayaksha, Waasura na viumbe wakamilifu. *Uṣmapāḥ*, “wanywa-joto,” linataja mababu wanaopokea matoleo. Makundi haya yote yanasimama ndani ya tukio hilo na kushuhudia umbo la ulimwengu wote.
 
 ## 11.23
 
@@ -281,7 +281,7 @@ Tukio la kiulimwengu linakuwa uwanja wa mapigano uliopo papo hapo. Arjuna anataj
 
 ### Maana
 
-Wanakimbilia ndani ya vinywa vyako vya kutisha, vyenye hofu kwa meno makali. Baadhi wanaonekana wamenaswa kati ya meno yako, vichwa vyao vikiwa vimepondwa vipande vipande.
+Wanakimbilia ndani ya vinywa vyako vya kutisha, vyenye meno makali ya kutisha. Baadhi wanaonekana wamenaswa kati ya meno yako, vichwa vyao vikiwa vimepondwa vipande vipande.
 
 ### Maelezo
 
@@ -331,11 +331,11 @@ Swali la Arjuna linahusu utambulisho kupitia tendo: umbo hili linafanya nini, na
 
 ### Maana
 
-Bwana mwenye heri alisema: Mimi ni Wakati, niliyekuwa mkuu, mharibu wa malimwengu, nikijishughulisha hapa kuyaleta malimwengu mwishoni. Hata bila wewe, wapiganaji hawa wote waliosimama katika safu za upinzani watakoma kuwepo.
+Bwana mwenye heri alisema: Mimi ni Wakati, niliyekua mwenye nguvu nyingi, mharibu wa malimwengu, nikijishughulisha hapa kuyaleta malimwengu mwishoni. Hata bila wewe, wapiganaji hawa wote waliosimama katika safu za upinzani watakoma kuwepo.
 
 ### Maelezo
 
-Krishna anajitambulisha kama *Kāla*, Wakati, aliyekuwa mkuu na mharibu wa malimwengu. Anasema kuwa shughuli yake ya sasa ni maangamizi yao. Wapiganaji wote katika safu za upinzani watakoma kuwepo hata bila tendo la Arjuna. Hili linajibu swali kuhusu kusudi la umbo la kutisha na linatangulia amri kuwa Arjuna ainuke na kushiriki katika mauaji ambayo tayari yamekamilishwa na Krishna.
+Krishna anajitambulisha kama *Kāla*, Wakati, aliyekua mwenye nguvu nyingi na mharibu wa malimwengu. Anasema kuwa shughuli yake ya sasa ni maangamizi yao. Wapiganaji wote katika safu za upinzani watakoma kuwepo hata bila tendo la Arjuna. Hili linajibu swali kuhusu kusudi la umbo la kutisha na linatangulia amri kuwa Arjuna ainuke na kushiriki katika mauaji ambayo tayari yamekamilishwa na Krishna.
 
 ## 11.33
 
@@ -381,41 +381,41 @@ Arjuna anasema kuwa furaha na ibada ya ulimwengu ni miitikio inayofaa kwa sifa z
 
 ### Maana
 
-Kwa nini wasikuinamie, nafsi kuu, mkuu hata kuliko Brahma na muumba wa kwanza? Bwana wa miungu usiye na kikomo, makao ya ulimwengu, wewe ndiwe usiyeharibika, uwepo na kutokuwepo, na kilicho nje ya hivyo viwili.
+Kwa nini wasikuinamie, nafsi kuu, mkuu hata kuliko Brahma, wewe uliye muumba wa kwanza? Bwana wa miungu usiye na kikomo, makao ya ulimwengu, wewe ndiwe usiyeharibika, uwepo na kutokuwepo, na kilicho nje ya hivyo viwili.
 
 ### Maelezo
 
-Arjuna anasema kuwa Krishna ni mkuu kuliko Brahma na muumba wa kwanza, hivyo viumbe vyote vina sababu ya kuinama mbele yake. Anamwita asiye na kikomo, Bwana wa miungu na makao ya ulimwengu. Krishna anatambulishwa kuwa asiyeharibika, kama *sat* na *asat*—uwepo na kutokuwepo—na kama kilicho nje ya vyote viwili. Sifa hiyo inasisitiza utangulizi wake kwa muumba na kuvuka kwake maneno hayo mawili yanayooana.
+Arjuna anasema kuwa Krishna ni mkuu kuliko Brahma na ndiye muumba wa kwanza, hivyo viumbe vyote vina sababu ya kuinama mbele yake. Anamwita asiye na kikomo, Bwana wa miungu na makao ya ulimwengu. Krishna anatambulishwa kuwa asiyeharibika, kama *sat* na *asat*—uwepo na kutokuwepo—na kama kilicho nje ya vyote viwili. Sifa hiyo inasisitiza kutangulia kwake kabla ya Brahma muumba na kuvuka kwake maneno hayo mawili yanayooana.
 
 ## 11.38
 
 ### Maana
 
-Wewe ndiwe Mungu wa kwanza, Mtu wa kale. Wewe ndiwe mahali pa juu kabisa pa kupumzika pa ulimwengu huu. Wewe ndiwe mjuaji na kinachopaswa kujulikana, na makao makuu. Nawe ulimwengu umeenezwa, ewe usiye na kikomo kwa umbo.
+Wewe ndiwe Mungu wa kwanza, Mtu wa kale. Wewe ndiwe mahali pa juu kabisa pa kupumzika pa ulimwengu huu. Wewe ndiwe mjuaji na kinachopaswa kujulikana, na makao yaliyo juu kabisa. Umeenea katika ulimwengu wote, ewe usiye na kikomo kwa umbo.
 
 ### Maelezo
 
-Arjuna anamwita Krishna Mungu wa kwanza na Mtu wa kale, mahali pa juu kabisa pa kupumzika na makao makuu ya ulimwengu. Anamtambulisha kuwa mjuaji na kinachopaswa kujulikana. Ulimwengu umeenezwa na umbo lake lisilo na kikomo. Majina haya yanaunganisha chanzo, maarifa, mhimili na hatima katika maelezo ya Arjuna ya Mungu ambaye anainama mbele yake.
+Arjuna anamwita Krishna Mungu wa kwanza na Mtu wa kale, mahali pa juu kabisa pa kupumzika na makao yaliyo juu kabisa ya ulimwengu. Anamtambulisha kuwa mjuaji na kinachopaswa kujulikana. Umbo lake lisilo na kikomo limeenea katika ulimwengu wote. Majina haya yanaunganisha chanzo, maarifa, mhimili na hatima katika maelezo ya Arjuna ya Mungu ambaye anainama mbele yake.
 
 ## 11.39
 
 ### Maana
 
-Wewe ndiwe Vayu, Yama, Agni, Varuna, mwezi, Prajapati na babu mkuu wa kale. Heshima, heshima kwako mara elfu; tena na tena, heshima kwako.
+Wewe ndiwe Vayu, Yama, Agni, Varuna, mwezi, Prajapati na baba wa babu. Heshima, heshima kwako mara elfu; tena na tena, heshima kwako.
 
 ### Maelezo
 
-Arjuna anamtambulisha Krishna na Vayu, Yama, Agni, Varuna, mwezi na Prajapati. Babu mkuu wa kale kunamweka kabla ya waanzilishi wa ulimwengu pia. Utambulisho huu wa kimungu unafuatwa na heshima inayorudiwa, ikitolewa mara elfu na tena na tena. Majina mengi na salamu za heshima vinaendeleza utambuzi wake wa umbo la ulimwengu wote kama linalojumuisha miungu na nguvu zao.
+Arjuna anamtambulisha Krishna na Vayu, Yama, Agni, Varuna, mwezi na Prajapati. Baba wa babu kunamweka kabla ya waanzilishi wa ulimwengu pia. Utambulisho huu wa kimungu unafuatwa na heshima inayorudiwa, ikitolewa mara elfu na tena na tena. Majina mengi na salamu za heshima vinaendeleza utambuzi wake wa umbo la ulimwengu wote kama linalojumuisha miungu na nguvu zao.
 
 ## 11.40
 
 ### Maana
 
-Heshima kwako mbele na nyuma; heshima kwako kila upande, wewe uliye vyote. Usiye na kikomo katika nguvu na usiyepimika katika uwezo, unaeneza kila kitu, na kwa hiyo wewe ndiwe kila kitu.
+Heshima kwako mbele na nyuma; heshima kwako kila upande, wewe uliye vyote. Usiye na kikomo katika nguvu na usiyepimika katika uwezo, umeenea katika kila kitu, na kwa hiyo wewe ndiwe kila kitu.
 
 ### Maelezo
 
-Pande za dunia zinajitokeza tena kama fursa za heshima. Hapo awali Arjuna alipoteza mwelekeo mbele ya vinywa vya kutisha; sasa anainama kila upande kwa sababu hakuna upande ulio nje ya uwepo anaouhutubia. Kueneza kunamwongoza kwenye tamko “wewe ndiwe kila kitu,” kukiendeleza lugha ya sura ya utambulisho wa kina. Aya inageuza kutowezekana kwa kupata mtazamo wa nje kuwa aina ya ibada, bila bado kuondoa hofu yake ya maono hayo.
+Pande za dunia zinajitokeza tena kama fursa za heshima. Hapo awali Arjuna alipoteza mwelekeo mbele ya vinywa vya kutisha; sasa anainama kila upande kwa sababu hakuna upande ulio nje ya uwepo anaouhutubia. Kuenea kwake katika vyote kunamwongoza kwenye tamko “wewe ndiwe kila kitu,” kukiendeleza lugha ya sura ya utambulisho unaojumuisha yote. Aya inageuza kutowezekana kwa kupata mtazamo wa nje kuwa aina ya ibada, bila bado kuondoa hofu yake ya maono hayo.
 
 ## 11.41
 
@@ -441,21 +441,21 @@ Arjuna anaomba msamaha kwa ukosefu wa heshima ulioonyeshwa kupitia utani wakati 
 
 ### Maana
 
-Wewe ndiwe baba wa ulimwengu, wa vyote vinavyotembea na visivyotembea. Wewe ndiwe mwalimu wake anayeheshimiwa na mkuu kuliko wote. Hakuna aliye sawa nawe; basi ni vipi yeyote angekuwa mkuu zaidi, katika malimwengu matatu, wewe mwenye nguvu isiyolinganishika?
+Wewe ndiwe baba wa ulimwengu, wa vyote vinavyosogea na visivyosogea. Wewe ndiwe mwalimu wake anayeheshimiwa na mkuu kuliko wote. Hakuna aliye sawa nawe; basi ni vipi yeyote angekuwa mkuu zaidi, katika malimwengu matatu, wewe mwenye nguvu isiyolinganishika?
 
 ### Maelezo
 
-Arjuna anamwita Krishna baba wa viumbe vyote vinavyotembea na visivyotembea na mwalimu wao mkuu na anayeheshimiwa zaidi. Hakuna yeyote katika malimwengu matatu aliye sawa naye, na hakuna yeyote anayeweza kwa hiyo kuwa mkuu zaidi. Tamko hili linatoa upeo wa ulimwengu wote kwa mamlaka na nguvu zake. Linaongoza kwenye ombi la Arjuna kwamba baba na mwalimu huyu mkuu asamehe mazoea yake ya zamani.
+Arjuna anamwita Krishna baba wa viumbe vyote vinavyosogea na visivyosogea na mwalimu wao mkuu na anayeheshimiwa zaidi. Hakuna yeyote katika malimwengu matatu aliye sawa naye, na hakuna yeyote anayeweza kwa hiyo kuwa mkuu zaidi. Tamko hili linatoa upeo wa ulimwengu wote kwa mamlaka na nguvu zake. Linaongoza kwenye ombi la Arjuna kwamba baba na mwalimu huyu mkuu asamehe mazoea yake ya zamani.
 
 ## 11.44
 
 ### Maana
 
-Kwa hiyo ninainama chini, nikisujudu kwa mwili wangu, na kuomba neema yako, Bwana anayestahili kuabudiwa. Kama baba anavyovumilia mwanawe, rafiki na rafikiye, na mpenzi na mpenziwe, Mungu, unapaswa kunivumilia.
+Kwa hiyo ninainama chini, nikisujudu kwa mwili wangu, na kuomba neema yako, Bwana anayestahili kuabudiwa. Kama baba anavyovumilia mwanawe wa kiume, rafiki na rafikiye, na mpenzi na mpenziwe, Mungu, unapaswa kunivumilia.
 
 ### Maelezo
 
-Arjuna anasujudu kwa mwili wake na kumwomba Krishna amvumilie. Anatoa mifano mitatu ya ulinganisho kwa msamaha anaoutafuta: baba kwa mwanawe, rafiki kwa rafikiye, na mpenzi kwa mpenziwe. Ombi linahusu ukosefu wa heshima kupitia mazoea uliokiriwa katika 11.41–42. Arjuna anaomba neema kutoka kwa Bwana ambaye amemtaja hivi punde kuwa hana kifani katika malimwengu matatu.
+Arjuna anasujudu kwa mwili wake na kumwomba Krishna amvumilie. Anatoa mifano mitatu ya ulinganisho kwa msamaha anaoutafuta: baba kwa mwanawe wa kiume, rafiki kwa rafikiye, na mpenzi kwa mpenziwe. Ombi linahusu ukosefu wa heshima kupitia mazoea uliokiriwa katika 11.41–42. Arjuna anaomba neema kutoka kwa Bwana ambaye amemtaja hivi punde kuwa hana kifani katika malimwengu matatu.
 
 ## 11.45
 
@@ -465,17 +465,17 @@ Nimefurahi kuona kile ambacho hakijawahi kuonekana kabla, lakini akili yangu ime
 
 ### Maelezo
 
-Arjuna anatangaza furaha kwa maono yasiyowahi kutokea na hofu inayotikisa akili yake. Anamwomba Krishna amwonyeshe umbo la awali na awe na neema. Bwana yuleyule anaitwa Bwana wa miungu na makao ya ulimwengu. Aya inayofuata inabainisha mwonekano anaotaka Arjuna kuuona: umevaa taji, umebeba rungu na kisahani, ukiwa na mikono minne.
+Arjuna anatangaza furaha kwa maono yasiyowahi kutokea na hofu inayotikisa akili yake. Anamwomba Krishna amwonyeshe umbo la awali na awe na neema. Bwana yuleyule anaitwa Bwana wa miungu na makao ya ulimwengu. Aya inayofuata inabainisha mwonekano anaotaka Arjuna kuuona: umevaa taji, umebeba rungu na kisahani cha kivita, ukiwa na mikono minne.
 
 ## 11.46
 
 ### Maana
 
-Natamani kukuona vivyo hivyo, umevaa taji, umeshika rungu na kisahani. Chukua umbo lilelile lenye mikono minne, ewe mwenye mikono elfu, umbo la ulimwengu wote.
+Natamani kukuona vivyo hivyo, umevaa taji, umeshika rungu na kisahani cha kivita. Chukua umbo lilelile lenye mikono minne, ewe mwenye mikono elfu, umbo la ulimwengu wote.
 
 ### Maelezo
 
-Arjuna anamwomba Krishna achukue umbo lenye mikono minne lililovaa taji, rungu na kisahani. Analiita umbo la ulimwengu wote mwenye mikono elfu huku akiomba mwonekano huu maalumu. Mikono mingi ya ufunuo wa kutisha kwa hivyo inalinganishwa na mikono minne anayotamani kuiona. Ombi lake linafuata kukiri kwamba maono ya ulimwengu wote yamemjaza furaha na hofu.
+Arjuna anamwomba Krishna achukue umbo lenye mikono minne lililovaa taji na kubeba rungu na kisahani cha kivita. Analiita umbo la ulimwengu wote mwenye mikono elfu huku akiomba mwonekano huu maalumu. Mikono mingi ya ufunuo wa kutisha kwa hivyo inalinganishwa na mikono minne anayotamani kuiona. Ombi lake linafuata kukiri kwamba maono ya ulimwengu wote yamemjaza furaha na hofu.
 
 ## 11.47
 
@@ -551,11 +551,11 @@ Krishna anarudia kuwa Veda, kujinyima, zawadi na dhabihu havimwezeshi mtu kumwon
 
 ### Maana
 
-Lakini kupitia ibada isiyogawanyika, Arjuna, kwa njia hii ninaweza kujulikana, kuonekana katika kweli na kuingiwa, mchoma maadui.
+Lakini kupitia ibada isiyogawanyika, Arjuna, kwa njia hii ninaweza kujulikana, kuonekana kwa hakika na kuingiwa, mchoma maadui.
 
 ### Maelezo
 
-Krishna anasema kuwa ibada isiyogawanyika inamwezesha kujulikana, kuonekana katika kweli na kuingiwa. *Ananyā bhakti* inamaanisha ibada iliyoelekezwa kwake bila lengo lingine. Matendo matatu ya kujua, kuona na kuingia yote yamejumuishwa katika ahadi hiyo. Hili linafuata kuondolewa kwa mafunzo ya Veda, kujinyima, zawadi na dhabihu kama njia za kupata maono aliyopokea Arjuna.
+Krishna anasema kuwa ibada isiyogawanyika inamwezesha kujulikana, kuonekana kwa hakika na kuingiwa. *Ananyā bhakti* inamaanisha ibada iliyoelekezwa kwake bila lengo lingine. Matendo matatu ya kujua, kuona na kuingia yote yamejumuishwa katika ahadi hiyo. Hili linafuata kuondolewa kwa mafunzo ya Veda, kujinyima, zawadi na dhabihu kama njia za kupata maono aliyopokea Arjuna.
 
 ## 11.55
 
@@ -571,4 +571,4 @@ Krishna anataja masharti matano ya mtu anayekuja kwake: kutenda kwa ajili yake, 
 
 1. **Bhagavad Gita, Sura ya 11, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST iliyozalishwa vinafuata unakili wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliowekwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unakili wa ndani yaliyorekodiwa na kisomaji hiki. Tafsiri na ufafanuzi wa kisasa wa chanzo cha asili haziingizwi. [Chanzo cha Kisanskriti kilichowekwa](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XI.** Ulinganisho wa milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo yaliyo hapa ni uandishi wa asili unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XI.** Ulinganisho wa milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo yaliyo hapa yanatafsiri uandishi wa asili wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).

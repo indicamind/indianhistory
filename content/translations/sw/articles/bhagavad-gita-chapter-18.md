@@ -1,6 +1,6 @@
 ---
-title: 'Bhagavad Gita, Sura ya 18: kujinyima, neema na uamuzi wa Arjuna'
-excerpt: 'Maana asilia na maelezo ya kina katika muktadha wake kwa aya zote 78 za sura ya mwisho ya Gita.'
+title: 'Bhagavad Gita, Sura ya 18: kuacha matendo, neema na uamuzi wa Arjuna'
+excerpt: 'Tafsiri ya Kiswahili ya maana na maelezo ya kina ya Kiingereza yaliyoandikwa upya katika muktadha wake kwa aya zote 78 za sura ya mwisho ya Gita.'
 scriptureChapterFor: bhagavad-gita
 chapter: 18
 tags:
@@ -11,59 +11,59 @@ textSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e
 sourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464
 ---
 
-Krishna anatofautisha kujinyima (saṃnyāsa) na kuachilia (tyāga), anaeleza visababishi vya tendo, na anaainisha maarifa, tendo na mtendaji kupitia gunas. Anaweka bayana wajibu wa varna nne na kufikiwa kwa Brahman, kisha anaamuru ibada na kukimbilia kwake. Arjuna anatangaza kuwa atatii. Sanjaya anahitimisha kwa kuthibitisha neema ya mafanikio na ushindi mahali ambapo Krishna na Arjuna mwenye upinde wapo.
+Krishna anatofautisha kuacha matendo (saṃnyāsa) na kuachilia (tyāga), anaeleza visababishi vya tendo, na anaainisha maarifa, tendo na mtendaji kupitia gunas. Anaweka bayana wajibu wa varna nne na kufikiwa kwa Brahman, kisha anaamuru ibada na kukimbilia kwake. Arjuna anatangaza kuwa atatii. Sanjaya anahitimisha kwa kuthibitisha bahati njema na ushindi mahali ambapo Krishna na Arjuna mwenye upinde wapo.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 18.1
 
 ### Maana
 
-Arjuna alisema: Ee Hrishikesha mwenye mikono yenye nguvu, mwangamizaji wa Keshi, nataka kujua ukweli wa kujinyima na kuachilia, kila kimoja kwa upekee wake.
+Arjuna alisema: Ee Hrishikesha mwenye mikono yenye nguvu, mwangamizaji wa Keshi, nataka kujua ukweli wa kuacha matendo na kuachilia, kila kimoja kwa upekee wake.
 
 ### Maelezo
 
-Arjuna anamwomba Krishna kutofautisha *saṃnyāsa*, kujinyima, na *tyāga*, kuachilia. Anataka maana ya kila kimoja itajwe kando. Swali hili linarudi kwenye suala kuu la mazungumzo: ni nini kinachopaswa kuachwa mtu anapotafuta ukombozi kupitia maarifa, tendo na ibada.
+Arjuna anamwomba Krishna kutofautisha *saṃnyāsa*, kuacha matendo, na *tyāga*, kuachilia. Anataka maana ya kila kimoja itajwe kando. Swali hili linarudi kwenye suala kuu la mazungumzo: ni nini kinachopaswa kuachwa mtu anapotafuta ukombozi kupitia maarifa, tendo na ibada.
 
 ## 18.2
 
 ### Maana
 
-Bwana Mbarikiwa alisema: Wenye elimu wanaelewa kujinyima kama kuweka kando matendo yanayofanywa kwa ajili ya matokeo yanayotamaniwa. Wenye busara wanaeleza kuachilia kama kuacha matunda ya matendo yote.
+Bwana Mbarikiwa alisema: Wenye elimu wanaelewa kuacha matendo kama kuweka kando matendo yanayofanywa kwa ajili ya matokeo yanayotamaniwa. Wenye busara wanaeleza kuachilia kama kuacha matunda ya matendo yote.
 
 ### Maelezo
 
-Krishna anatoa ufafanuzi wawili. *Saṃnyāsa* ni kuacha matendo yanayofanywa ili kupata matokeo yanayotamaniwa; *tyāga* ni kuachilia matunda ya matendo yote. Ufafanuzi wa kwanza unahusu kuacha matendo fulani, ilhali wa pili unahusu kuacha matokeo yake.
+Krishna anatoa ufafanuzi wa aina mbili. *Saṃnyāsa* ni kuacha matendo yanayofanywa ili kupata matokeo yanayotamaniwa; *tyāga* ni kuachilia matunda ya matendo yote. Ufafanuzi wa kwanza unahusu kuacha matendo fulani, ilhali wa pili unahusu kuacha matokeo yake.
 
 ## 18.3
 
 ### Maana
 
-Baadhi ya watu wenye fikra wanasema kuwa tendo linapaswa kuachwa kwa sababu lina kasoro. Wengine wanasema kuwa sadaka, kutoa na kujizuia havipaswi kuachwa.
+Baadhi ya watu wenye fikra wanasema kuwa tendo linapaswa kuachwa kwa sababu lina kasoro. Wengine wanasema kuwa sadaka, kutoa na kujinyima havipaswi kuachwa.
 
 ### Maelezo
 
-Krishna anaripoti maoni mawili kuhusu kuacha tendo. Baadhi wanaona tendo lina kasoro na kwa hiyo linapaswa kuachwa; wengine wanasema sadaka, kutoa na kujizuia lazima viendelee. Uamuzi wake mwenyewe unafuata katika 18.4–6, ambapo anabakiza desturi hizi na kuagiza kuachilia mshikamano na matunda yake.
+Krishna anaripoti maoni mawili kuhusu kuacha tendo. Baadhi wanaona tendo lina kasoro na kwa hiyo linapaswa kuachwa; wengine wanasema sadaka, kutoa na kujinyima lazima viendelee. Uamuzi wake mwenyewe unafuata katika 18.4–6, ambapo anabakiza desturi hizi na kuagiza kuachilia mshikamano na matunda yake.
 
 ## 18.4
 
 ### Maana
 
-Sikia uamuzi wangu thabiti kuhusu kuachilia, ee bora wa Wabharata. Kuachilia, ee simba miongoni mwa watu, kumeelezwa kuwa kwa aina tatu.
+Sikia uamuzi wangu thabiti kuhusu kuachilia, ee bora wa Wabharata. Kuachilia, ee chui milia miongoni mwa watu, kumeelezwa kuwa kwa aina tatu.
 
 ### Maelezo
 
-Krishna anamwomba Arjuna asikie uamuzi wake thabiti kuhusu kuachilia. Anatangaza kuwa ni kwa aina tatu. Maelezo yanayofuata yanatofautisha kuachilia kwa tamas, rajas na sattva kulingana na udanganyifu, hofu ya shida ya mwili, na kutekeleza wajibu bila mshikamano na tunda lake.
+Krishna anamwomba Arjuna asikie uamuzi wake thabiti kuhusu kuachilia. Anatangaza kuwa ni kwa aina tatu. Maelezo yanayofuata yanatofautisha kuachilia kwa tamas, rajas na sattva kulingana na upotovu wa ufahamu, hofu ya shida ya mwili, na kutekeleza wajibu bila mshikamano na tunda lake.
 
 ## 18.5
 
 ### Maana
 
-Sadaka, kutoa na kujizuia havipaswi kuachwa; vinapaswa kutekelezwa. Sadaka, kutoa na kujizuia ni vyenye kutakasa kwa wale wanaoelewa.
+Sadaka, kutoa na kujinyima havipaswi kuachwa; vinapaswa kutekelezwa. Sadaka, kutoa na kujinyima ni vyenye kutakasa kwa wale wanaoelewa.
 
 ### Maelezo
 
-Sadaka, kutoa na kujizuia vinapaswa kutekelezwa, si kuachwa. Krishna anatoa athari yake ya kutakasa kama sababu. Hili linajibu kutokubaliana kulikoripotiwa katika 18.3 kwa kuthibitisha desturi hizi tatu kabla ya kubainisha katika 18.6 kuachilia kunakopaswa kuandamana nazo.
+Sadaka, kutoa na kujinyima vinapaswa kutekelezwa, si kuachwa. Krishna anatoa athari yake ya kutakasa kama sababu. Hili linajibu kutokubaliana kulikoripotiwa katika 18.3 kwa kuthibitisha desturi hizi tatu kabla ya kubainisha katika 18.6 kuachilia kunakopaswa kuandamana nazo.
 
 ## 18.6
 
@@ -73,17 +73,17 @@ Hata matendo haya yanapaswa kufanywa huku mtu akiacha mshikamano na matunda yake
 
 ### Maelezo
 
-Hata sadaka, kutoa na kujizuia vinapaswa kufanywa bila mshikamano na bila kudai matunda yake. Krishna anaeleza hili kama uamuzi wake thabiti. Kwa hiyo kuendelea kwake na kuacha mshikamano vinaagizwa kwa pamoja.
+Hata sadaka, kutoa na kujinyima vinapaswa kufanywa bila mshikamano na bila kudai matunda yake. Krishna anaeleza hili kama uamuzi wake thabiti. Kwa hiyo kuendelea kwake na kuacha mshikamano vinaagizwa kwa pamoja.
 
 ## 18.7
 
 ### Maana
 
-Kujinyima tendo lililoagizwa hakufai. Kuliacha kupitia udanganyifu kunaelezwa kuwa ni kwa tamas.
+Kuacha tendo lililoagizwa hakufai. Kuliacha kupitia upotovu wa ufahamu kunaelezwa kuwa ni kwa tamas.
 
 ### Maelezo
 
-Kuacha tendo lililoagizwa kupitia udanganyifu kunaitwa kuachilia kwa tamas. Krishna anasema kuwa kuacha tendo kama hilo hakufai. Maelezo hayo yanabainisha vyote viwili: kinachowekwa kando—wajibu ulioagizwa—na nia iliyodanganyika inayofanya kuachwa kwake kuwe kwa tamas.
+Kuacha tendo lililoagizwa kupitia upotovu wa ufahamu kunaitwa kuachilia kwa tamas. Krishna anasema kuwa kuacha tendo kama hilo hakufai. Maelezo hayo yanabainisha vyote viwili: kinachowekwa kando—wajibu ulioagizwa—na nia yenye upotovu wa ufahamu inayofanya kuachwa kwake kuwe kwa tamas.
 
 ## 18.8
 
@@ -113,7 +113,7 @@ Mtu anayeachilia ambaye amejaa uwazi, mwenye busara na asiye na shaka hachukii t
 
 ### Maelezo
 
-Mtu mwenye busara anayeachilia, aliyejaa sattva na asiye na shaka, hachukii tendo lisilopendeza wala hashikamani na tendo linalopendeza. Mvuto na chuki haviamui ni wajibu upi unaokubaliwa. Hili linaeleza mwelekeo wa mtu anayeachilia baada ya ufafanuzi wa kuachilia kwa sattva katika 18.9.
+Mtu mwenye busara anayeachilia, aliyejaa sattva na asiye na shaka, hachukii tendo lisilopendeza wala hashikamani na tendo linalopendeza. Mvuto na kutopenda haviamui ni wajibu upi unaokubaliwa. Hili linaeleza mwelekeo wa mtu anayeachilia baada ya ufafanuzi wa kuachilia kwa sattva katika 18.9.
 
 ## 18.11
 
@@ -129,21 +129,21 @@ Krishna anasema kuwa mtu aliye mwilini hawezi kuacha kila tendo kabisa. Kwa hiyo
 
 ### Maana
 
-Tunda la tendo ni la aina tatu: lisilotamaniwa, linalotamaniwa na mchanganyiko. Baada ya kifo huwajia wale ambao hawajaachilia, lakini kamwe haliwajii wanaojinyima.
+Tunda la tendo ni la aina tatu: lisilotamaniwa, linalotamaniwa na mchanganyiko. Baada ya kifo huwajia wale ambao hawajaachilia, lakini kamwe haliwajii wanaoachilia.
 
 ### Maelezo
 
-Tendo lina aina tatu za tunda: lisilotamaniwa, linalotamaniwa na mchanganyiko. Krishna anasema haya huja baada ya kifo kwa wale ambao hawajaachilia, lakini kamwe si kwa wanaojinyima. Tofauti hii inahusu matunda ya karma baada ya kifo, na inafuata ufafanuzi wa kuachilia katika 18.11.
+Tendo lina aina tatu za tunda: lisilotamaniwa, linalotamaniwa na mchanganyiko. Krishna anasema haya huja baada ya kifo kwa wale ambao hawajaachilia, lakini kamwe si kwa wanaoachilia. Tofauti hii inahusu matunda ya karma baada ya kifo, na inafuata ufafanuzi wa kuachilia katika 18.11.
 
 ## 18.13
 
 ### Maana
 
-Jifunze kutoka kwangu, ee mwenye mikono yenye nguvu, visababishi hivi vitano vilivyotangazwa katika uchambuzi wa mwisho wa Sankhya kwa ajili ya kukamilika kwa kila tendo.
+Jifunze kutoka kwangu, ee mwenye mikono yenye nguvu, visababishi hivi vitano vilivyotangazwa katika uchambuzi wa Sankhya wenye hitimisho thabiti kwa ajili ya kukamilika kwa kila tendo.
 
 ### Maelezo
 
-Krishna anatanguliza visababishi vitano ambavyo kupitia kwake kila tendo hukamilishwa. Anahusisha uchambuzi huu na Sankhya, maelezo ya mwisho ya tendo na visababishi vyake. Mambo hayo matano yanatajwa katika 18.14 na kisha yanatumika kwa matendo ya mwili, usemi na akili.
+Krishna anatanguliza visababishi vitano ambavyo kupitia kwake kila tendo hukamilishwa. Anahusisha uchambuzi huu na Sankhya, maelezo yenye hitimisho thabiti kuhusu tendo na visababishi vyake. Mambo hayo matano yanatajwa katika 18.14 na kisha yanatumika kwa matendo ya mwili, usemi na akili.
 
 ## 18.14
 
@@ -159,31 +159,31 @@ Visababishi vitano ni msingi wa kimwili, mtendaji, vyombo kama vile milango ya f
 
 ### Maana
 
-Tendo lolote analoanza mtu kupitia mwili, usemi au akili, liwe la haki au kinyume chake, hivi vitano ndivyo visababishi vyake.
+Tendo lolote analofanya mtu kupitia mwili, usemi au akili, liwe la haki au kinyume chake, hivi vitano ndivyo visababishi vyake.
 
 ### Maelezo
 
-Visababishi vitano vinahusu kila tendo linaloanzishwa kupitia mwili, usemi au akili, liwe la haki au lisilo la haki. Uainishaji huu unajumuisha matendo ya kiakili na ya kimazungumzo pamoja na matendo ya kimwili. Krishna anawasilisha usababishaji huohuo wa pande tano kwa yote hayo.
+Visababishi vitano vinahusu kila tendo linalofanywa kupitia mwili, usemi au akili, liwe la haki au lisilo la haki. Uainishaji huu unajumuisha matendo ya kiakili na ya kimazungumzo pamoja na matendo ya kimwili. Krishna anawasilisha usababishaji huohuo wa pande tano kwa yote hayo.
 
 ## 18.16
 
 ### Maana
 
-Kwa kuwa hivi ndivyo ilivyo, yule anayeiona nafsi iliyotengwa pekee kama mtendaji haoni kwa kweli, kwa sababu uelewa wa mtu huyo haujalelewa.
+Kwa kuwa hivi ndivyo ilivyo, yule anayeiona nafsi iliyotengwa pekee kama mtendaji haoni kwa kweli, kwa sababu uelewa wa mtu huyo haujakuzwa.
 
 ### Maelezo
 
-Baada ya kutaja visababishi vitano, Krishna anakataa mtazamo kuwa nafsi iliyotengwa pekee ndiyo mtendaji. Anahusisha mtazamo huo na uelewa ambao haujalelewa na anasema kuwa mtu kama huyo haoni kwa kweli. Kosa ni kuhusisha tendo na nafsi pekee.
+Baada ya kutaja visababishi vitano, Krishna anakataa mtazamo kuwa nafsi iliyotengwa pekee ndiyo mtendaji. Anahusisha mtazamo huo na uelewa ambao haujakuzwa na anasema kuwa mtu kama huyo haoni kwa kweli. Kosa ni kuhusisha tendo na nafsi pekee.
 
 ## 18.17
 
 ### Maana
 
-Yule ambaye mwelekeo wake hauna madai ya ubinafsi na ambaye uelewa wake haujatiwa doa, hata akiwaua watu hawa, haui wala hafungwi.
+Yule ambaye mwelekeo wake hauna madai ya “mimi” na ambaye uelewa wake haujatiwa doa, hata akiwaua watu hawa, haui wala hafungwi.
 
 ### Maelezo
 
-Krishna anasema kuwa mtu asiye na madai ya ubinafsi na mwenye uelewa usio na doa haui wala hafungwi, hata anapowaua watu hawa. Shankara anaeleza hili kupitia kutokuwa na utendaji kwa mwisho kwa nafsi; Ramanuja anaeleza utendaji wa mtu binafsi kama unaotegemea Bwana anayekaa ndani. Kauli hii inahusu kuua na kutokuwepo kwa kifungo cha karma. [3]
+Krishna anasema kuwa mtu asiye na madai ya “mimi” na mwenye uelewa usio na doa haui wala hafungwi, hata anapowaua watu hawa. Shankara anaeleza hili kupitia nafsi kutokuwa mtendaji katika uhalisia wa mwisho; Ramanuja anaeleza kuwa mtendaji kwa mtu binafsi kama hali inayotegemea Bwana anayekaa ndani. Kauli hii inahusu kuua na kutokuwepo kwa kifungo cha karma. [3]
 
 ## 18.18
 
@@ -239,71 +239,71 @@ Maarifa ya tamas yanashikilia kitu kimoja chenye mipaka kana kwamba ndicho chote
 
 ### Maana
 
-Tendo lililoagizwa, lisilo na mshikamano, linalofanywa bila mvuto au chuki na mtu asiyetafuta tunda lake, linaitwa la sattva.
+Tendo lililoagizwa, lisilo na mshikamano, linalofanywa bila mvuto au kutopenda na mtu asiyetafuta tunda lake, linaitwa la sattva.
 
 ### Maelezo
 
-Tendo la sattva ni wajibu ulioagizwa unaofanywa bila mshikamano, mvuto, chuki au tamaa ya tunda lake. Krishna anataja aina ya tendo na mwelekeo wa mtekelezaji wake. Hili linatumia mafundisho yaliyotangulia ya kuachilia kwa uainishaji wa tendo lenyewe.
+Tendo la sattva ni wajibu ulioagizwa unaofanywa bila mshikamano, mvuto, kutopenda au tamaa ya tunda lake. Krishna anataja aina ya tendo na mwelekeo wa mtekelezaji wake. Hili linatumia mafundisho yaliyotangulia ya kuachilia kwa uainishaji wa tendo lenyewe.
 
 ## 18.24
 
 ### Maana
 
-Tendo linalofanywa kwa juhudi kubwa na mtu anayetafuta vitu vinavyotamaniwa, au anayetenda kwa kujidai kwa ubinafsi, linaitwa la rajas.
+Tendo linalofanywa kwa jitihada nyingi zenye kuchosha na mtu anayetafuta vitu vinavyotamaniwa, au anayetenda kwa kujidai kwa msisitizo wa “mimi”, linaitwa la rajas.
 
 ### Maelezo
 
-Tendo la rajas hufanywa kwa ajili ya vitu vinavyotamaniwa au kutokana na kujidai kwa ubinafsi na huhusisha juhudi kubwa. Utekelezaji wake wa kuchosha unahusishwa na tamaa au madai ya mtendaji ya "Mimi." Sifa hizi zinalitofautisha na tendo lililoagizwa, lisilo na mshikamano la 18.23.
+Tendo la rajas hufanywa kwa ajili ya vitu vinavyotamaniwa au kutokana na kujidai kwa msisitizo wa “mimi” na huhusisha juhudi kubwa. Utekelezaji wake wa kuchosha unahusishwa na tamaa au madai ya mtendaji ya "Mimi." Sifa hizi zinalitofautisha na tendo lililoagizwa, lisilo na mshikamano la 18.23.
 
 ## 18.25
 
 ### Maana
 
-Tendo linaloanzishwa kupitia udanganyifu, bila kujali matokeo yake, hasara, jeraha au uwezo wa mtu, linaitwa la tamas.
+Tendo linalofanywa kupitia upotovu wa ufahamu, bila kujali matokeo yake, hasara, madhara au uwezo wa mtu, linaitwa la tamas.
 
 ### Maelezo
 
-Tendo la tamas huanzishwa katika udanganyifu bila kuzingatia matokeo yake, hasara, jeraha au uwezo wa mtendaji. Krishna anaorodhesha kile ambacho mtendaji anashindwa kukizingatia kabla ya kutenda. Udanganyifu na kutojali huku kwa athari za shughuli kunatambulisha tendo hilo kuwa la tamas.
+Tendo la tamas hufanywa katika upotovu wa ufahamu bila kuzingatia matokeo yake, hasara, madhara au uwezo wa mtendaji. Krishna anaorodhesha kile ambacho mtendaji anashindwa kukizingatia kabla ya kutenda. Upotovu wa ufahamu na kutojali huku kwa athari za shughuli kunatambulisha tendo hilo kuwa la tamas.
 
 ## 18.26
 
 ### Maana
 
-Mtendaji asiye na mshikamano na kujigamba kwa ubinafsi, aliyejaliwa uvumilivu na shauku, na asiyebadilika kwa mafanikio au kushindwa anaitwa wa sattva.
+Mtendaji asiye na mshikamano na kujigamba kwa kusisitiza “mimi”, aliyejaliwa uthabiti wa kuendelea na shauku, na asiyebadilika kwa mafanikio au kushindwa anaitwa wa sattva.
 
 ### Maelezo
 
-Mtendaji wa sattva hana mshikamano wala kujigamba kwa ubinafsi, anavumilia kwa shauku na habadiliki kwa mafanikio au kushindwa. Sifa hizi zinamweleza mtendaji, zikifuata uainishaji wa tendo katika 18.23–25. Kutoshikamana na utulivu wa akili vinatajwa pamoja na uvumilivu na nguvu.
+Mtendaji wa sattva hana mshikamano wala kujigamba kwa kusisitiza “mimi”, anaendelea na jitihada kwa shauku na habadiliki kwa mafanikio au kushindwa. Sifa hizi zinamweleza mtendaji, zikifuata uainishaji wa tendo katika 18.23–25. Kutoshikamana na utulivu wa akili vinatajwa pamoja na uthabiti wa kuendelea na nguvu.
 
 ## 18.27
 
 ### Maana
 
-Mtendaji aliye na mshikamano, anayetafuta tunda la tendo, mwenye tamaa, mwenye kuumiza na mchafu, na aliye chini ya furaha kupita kiasi na huzuni anaelezwa kuwa wa rajas.
+Mtendaji aliye na mshikamano, anayetafuta tunda la tendo, mwenye ulafi, mwenye kuumiza na mchafu, na aliye chini ya shangwe na huzuni anaelezwa kuwa wa rajas.
 
 ### Maelezo
 
-Mtendaji wa rajas ana mshikamano, hutafuta tunda, ana tamaa, huumiza na ni mchafu, na hubadilika kati ya furaha kupita kiasi na huzuni. Krishna anaunganisha tamaa ya matokeo na sifa hizi za mwenendo na mwitikio. Maelezo haya yanatofautiana na mtendaji asiye na mshikamano na mwenye akili iliyotulia wa 18.26.
+Mtendaji wa rajas ana mshikamano, hutafuta tunda, ana ulafi, huumiza na ni mchafu, na hubadilika kati ya shangwe na huzuni. Krishna anaunganisha tamaa ya matokeo na sifa hizi za mwenendo na mwitikio. Maelezo haya yanatofautiana na mtendaji asiye na mshikamano na mwenye akili iliyotulia wa 18.26.
 
 ## 18.28
 
 ### Maana
 
-Mtendaji asiyejikusanya, asiyelewa, mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na anayeahirisha bila kikomo anaitwa wa tamas.
+Mtendaji asiye na utulivu wa akili, asiyesitawishwa, mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na anayeahirisha bila kikomo anaitwa wa tamas.
 
 ### Maelezo
 
-Mtendaji wa tamas hajikusanyi, hajalelewa, ni mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na mwenye tabia ya kuahirisha bila kikomo. Krishna anaorodhesha hizi kama sifa za mtendaji. Hili linakamilisha uainishaji wa aina tatu wa watendaji ulioanzishwa katika 18.26.
+Mtendaji wa tamas hana utulivu wa akili, hajasitawishwa, ni mkaidi, mdanganyifu, mwenye nia mbaya, mvivu, mwenye kukata tamaa na mwenye tabia ya kuahirisha bila kikomo. Krishna anaorodhesha hizi kama sifa za mtendaji. Hili linakamilisha uainishaji wa aina tatu wa watendaji ulioanzishwa katika 18.26.
 
 ## 18.29
 
 ### Maana
 
-Sikia sasa tofauti ya aina tatu ya uelewa na uvumilivu kulingana na gunas, ikielezwa kikamilifu na kwa kutengwa, ee Dhananjaya.
+Sikia sasa tofauti ya aina tatu ya uelewa na uthabiti wa kuendelea kulingana na gunas, kila kimoja kikielezwa kikamilifu na kando, ee Dhananjaya.
 
 ### Maelezo
 
-Krishna anageukia *buddhi*, uelewa au utambuzi, na *dhṛti*, uvumilivu. Kila kimoja kinapaswa kuelezwa kando katika namna zake za sattva, rajas na tamas. Aya tatu zinazofuata zinaainisha uelewa, zikifuatiwa na aya tatu zinazoainisha uvumilivu.
+Krishna anageukia *buddhi*, uelewa au utambuzi, na *dhṛti*, uthabiti wa kuendelea. Kila kimoja kinapaswa kuelezwa kando katika namna zake za sattva, rajas na tamas. Aya tatu zinazofuata zinaainisha uelewa, zikifuatiwa na aya tatu zinazoainisha uthabiti wa kuendelea.
 
 ## 18.30
 
@@ -313,7 +313,7 @@ Uelewa unaojua kujihusisha na kujiondoa, kinachopaswa kufanywa na kisichopaswa k
 
 ### Maelezo
 
-Uelewa wa sattva hutofautisha kujihusisha na kujiondoa, kinachopaswa kufanywa na kisichopaswa, hatari na usalama, na kifungo na ukombozi. Haya ndiyo malengo unayoyajua kwa usahihi. Aya hii inafafanua utambuzi kwa uwezo wake wa kutambua tofauti hizi katika mwenendo na mafanikio.
+Uelewa wa sattva hutofautisha kujihusisha na kujiondoa, kinachopaswa kufanywa na kisichopaswa, hatari na usalama, na kifungo na ukombozi. Haya ndiyo malengo unayoyajua kwa usahihi. Aya hii inafafanua utambuzi kwa uwezo wake wa kutambua tofauti hizi katika mwenendo na kufikia lengo.
 
 ## 18.31
 
@@ -339,31 +339,31 @@ Uelewa wa tamas umefunikwa na giza na huchukua adharma kuwa dharma. Huona vitu k
 
 ### Maana
 
-Uvumilivu usioyumba ambao kwao mtu hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kupitia yoga ni wa sattva, ee Partha.
+Uthabiti wa kuendelea usioyumba ambao kwao mtu hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kupitia yoga ni wa sattva, ee Partha.
 
 ### Maelezo
 
-Uvumilivu wa sattva hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kwa uthabiti kupitia yoga isiyoyumba. Lengo la uvumilivu ni nidhamu yake endelevu. Hili linaanza maelezo ya aina tatu ya *dhṛti*, likifuata aina tatu za uelewa.
+Uthabiti wa kuendelea wa sattva hushikilia shughuli za akili, pumzi za uhai na milango ya fahamu kwa uthabiti kupitia yoga isiyoyumba. Lengo la uthabiti wa kuendelea ni nidhamu yake endelevu. Hili linaanza maelezo ya aina tatu ya *dhṛti*, likifuata aina tatu za uelewa.
 
 ## 18.34
 
 ### Maana
 
-Uvumilivu ambao kupitia kwake mtu hushikilia dharma, raha na faida ya mali, huku akiwa na mshikamano na kutafuta matunda yake, ni wa rajas, ee Arjuna.
+Uthabiti wa kuendelea ambao kupitia kwake mtu hushikilia dharma, raha na faida ya mali, huku akiwa na mshikamano na kutafuta matunda yake, ni wa rajas, ee Arjuna.
 
 ### Maelezo
 
-Uvumilivu wa rajas hushikilia dharma, raha na faida ya mali huku ukibaki na mshikamano na kutamani matunda yake. Malengo matatu yanatajwa moja kwa moja, na mshikamano na matokeo yake huamua uainishaji. Hili linatofautiana na nidhamu ya yogi isiyoyumba ya 18.33.
+Uthabiti wa kuendelea wa rajas hushikilia dharma, raha na faida ya mali huku ukibaki na mshikamano na kutamani matunda yake. Malengo matatu yanatajwa moja kwa moja, na mshikamano na matokeo yake huamua uainishaji. Hili linatofautiana na nidhamu ya yogi isiyoyumba ya 18.33.
 
 ## 18.35
 
 ### Maana
 
-Uvumilivu ambao kwao mtu asiye na utambuzi haachi usingizi, hofu, huzuni, kukata tamaa na majivuno ni wa tamas, ee Partha.
+Uthabiti wa kuendelea ambao kwao mtu asiye na utambuzi haachi usingizi, hofu, huzuni, kukata tamaa na majivuno ni wa tamas, ee Partha.
 
 ### Maelezo
 
-Uvumilivu wa tamas humfanya mtu asiye na utambuzi abaki ameshikilia usingizi, hofu, huzuni, kukata tamaa na majivuno. Mtu huyo haachi hali hizi. Hili linakamilisha aina tatu za uvumilivu kwa kutaja kile unachokidumisha na ukosefu wa utambuzi unaoandamana nacho.
+Uthabiti wa kuendelea wa tamas humfanya mtu asiye na utambuzi abaki ameshikilia usingizi, hofu, huzuni, kukata tamaa na majivuno. Mtu huyo haachi hali hizi. Hili linakamilisha aina tatu za uthabiti wa kuendelea kwa kutaja kile unachokidumisha na ukosefu wa utambuzi unaoandamana nacho.
 
 ## 18.36
 
@@ -399,11 +399,11 @@ Furaha ya rajas inatokana na mguso wa milango ya fahamu na vitu vyake. Ni tamu k
 
 ### Maana
 
-Furaha inayoidanganya nafsi vyote viwili mwanzoni na katika kuendelea kwake, ikitokana na usingizi, uvivu na kutojali, inaitwa ya tamas.
+Furaha inayoipotosha nafsi vyote viwili mwanzoni na katika kuendelea kwake, ikitokana na usingizi, uvivu na kutojali, inaitwa ya tamas.
 
 ### Maelezo
 
-Furaha ya tamas huidanganya nafsi tangu mwanzo na katika kuendelea kwake kote. Inatokana na usingizi, uvivu na kutojali. Krishna anakamilisha uainishaji kwa kutofautisha udanganyifu huu wa kudumu na mianzo na matokeo yanayobadilika ya furaha ya sattva na rajas.
+Furaha ya tamas huipotosha nafsi tangu mwanzo na katika kuendelea kwake kote. Inatokana na usingizi, uvivu na kutojali. Krishna anakamilisha uainishaji kwa kutofautisha upotovu wa ufahamu huu wa kudumu na mianzo na matokeo yanayobadilika ya furaha ya sattva na rajas.
 
 ## 18.40
 
@@ -413,7 +413,7 @@ Hakuna kiumbe duniani, au tena miongoni mwa miungu mbinguni, kilicho huru kutoka
 
 ### Maelezo
 
-Hakuna kiumbe duniani au miongoni mwa miungu mbinguni kilicho huru kutokana na gunas tatu zilizozaliwa na maumbile. Kauli hii inajumuisha viumbe vya kibinadamu na vya kimungu sawia. Inafunga uainishaji uliotangulia wa maarifa, tendo, watendaji, uelewa, uvumilivu na furaha kabla Krishna hajaeleza wajibu wa varna nne.
+Hakuna kiumbe duniani au miongoni mwa miungu mbinguni kilicho huru kutokana na gunas tatu zilizozaliwa na maumbile. Kauli hii inajumuisha viumbe vya kibinadamu na vya kimungu sawia. Inafunga uainishaji uliotangulia wa maarifa, tendo, watendaji, uelewa, uthabiti wa kuendelea na furaha kabla Krishna hajaeleza wajibu wa varna nne.
 
 ## 18.41
 
@@ -429,21 +429,21 @@ Krishna anataja mabrahmini, wakshatriya, wavaishya na washudra na anasema kuwa w
 
 ### Maana
 
-Utulivu, kujizuia kwa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa uliotimizwa na imani katika mafundisho matakatifu ni kazi ya brahmini inayotokana na asili.
+Utulivu, kujizuia kwa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa unaotokana na utambuzi wa moja kwa moja na imani katika mafundisho matakatifu ni kazi ya brahmini inayotokana na asili.
 
 ### Maelezo
 
-Kazi ya brahmini inajumuisha utulivu, udhibiti wa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa uliotimizwa na imani katika mafundisho matakatifu. Krishna anaeleza haya kuwa yanatokana na asili ya brahmini. *Jñāna* na *vijñāna* vinatofautisha maarifa na uelewa uliotimizwa; *āstikya* inataja uthibitisho wa mafundisho matakatifu.
+Kazi ya brahmini inajumuisha utulivu, udhibiti wa milango ya fahamu, kujinyima, usafi, uvumilivu, unyoofu, maarifa, uelewa unaotokana na utambuzi wa moja kwa moja na imani katika mafundisho matakatifu. Krishna anaeleza haya kuwa yanatokana na asili ya brahmini. *Jñāna* na *vijñāna* vinatofautisha maarifa na uelewa unaotokana na utambuzi wa moja kwa moja; *āstikya* inataja uthibitisho wa mafundisho matakatifu.
 
 ## 18.43
 
 ### Maana
 
-Ujasiri, nguvu, uvumilivu, uwezo, kutokurudi nyuma vitani, ukarimu na uwezo wa kutawala ni kazi ya kshatriya inayotokana na asili.
+Ujasiri, nguvu, uthabiti wa kuendelea, uwezo, kutokurudi nyuma vitani, ukarimu na uwezo wa kutawala ni kazi ya kshatriya inayotokana na asili.
 
 ### Maelezo
 
-Kazi ya kshatriya inajumuisha ujasiri, nguvu, uvumilivu, uwezo, kukataa kurudi nyuma vitani, ukarimu na uwezo wa kutawala. Krishna anaeleza haya kuwa yanatokana na asili ya kshatriya. Kutokukimbia vitani ni sehemu bayana ya wajibu wa varna ambayo Arjuna ni wa kundi lake.
+Kazi ya kshatriya inajumuisha ujasiri, nguvu, uthabiti wa kuendelea, uwezo, kukataa kurudi nyuma vitani, ukarimu na uwezo wa kutawala. Krishna anaeleza haya kuwa yanatokana na asili ya kshatriya. Kutokukimbia vitani ni sehemu bayana ya wajibu wa varna ambayo Arjuna ni wa kundi lake.
 
 ## 18.44
 
@@ -459,7 +459,7 @@ Krishna anapangia kilimo, ufugaji wa ng'ombe na biashara kwa vaishya, na kazi in
 
 ### Maana
 
-Kwa kujitoa kwa kazi yao wenyewe husika, mtu hufikia ukamilifu. Sikia jinsi yule aliyejizatiti kwa kazi yake mwenyewe anavyofikia ukamilifu.
+Kwa kujitoa kwa kazi yake mwenyewe husika, mtu hufikia ukamilifu. Sikia jinsi yule aliyejizatiti kwa kazi yake mwenyewe anavyofikia ukamilifu.
 
 ### Maelezo
 
@@ -469,11 +469,11 @@ Kujitoa kwa kazi ya mtu mwenyewe huleta ukamilifu. Kauli hii inafuata orodha ya 
 
 ### Maana
 
-Kwa kumwabudu kupitia kazi yake mwenyewe yule ambaye viumbe vyote vinatoka kwake na ambaye haya yote yameenezwa naye, mtu hufikia ukamilifu.
+Kwa kumwabudu kupitia kazi yake mwenyewe yule ambaye viumbe vyote vinatoka kwake na ambaye ameenea katika haya yote, mtu hufikia ukamilifu.
 
 ### Maelezo
 
-Mtu hufikia ukamilifu kwa kumwabudu, kupitia kazi yake mwenyewe, yule ambaye viumbe vyote vinatoka kwake na ambaye haya yote yameenezwa naye. Hivyo kazi inafanywa kuwa njia ya ibada. Aya hii inaeleza mafanikio yaliyoahidiwa kwa wale waliojitoa kwa wajibu wao husika katika 18.45.
+Mtu hufikia ukamilifu kwa kumwabudu, kupitia kazi yake mwenyewe, yule ambaye viumbe vyote vinatoka kwake na ambaye ameenea katika haya yote. Hivyo kazi inafanywa kuwa njia ya ibada. Aya hii inaeleza kufikia ukamilifu kulikoahidiwa kwa wale waliojitoa kwa wajibu wao husika katika 18.45.
 
 ## 18.47
 
@@ -499,71 +499,71 @@ Arjuna anaambiwa asiache kazi iliyozaliwa na asili yake, hata inapokuwa na kasor
 
 ### Maana
 
-Akiwa na uelewa usio na mshikamano popote, akijitawala mwenyewe na akiwa huru kutokana na tamaa, mtu hufikia kupitia kujinyima ukamilifu wa juu kabisa wa uhuru kutokana na tendo.
+Akiwa na uelewa usio na mshikamano popote, akijitawala mwenyewe na akiwa huru kutokana na tamaa, mtu hufikia kupitia kuacha matendo ukamilifu wa juu kabisa wa uhuru kutokana na tendo.
 
 ### Maelezo
 
-Krishna anaeleza ukamilifu wa juu kabisa wa uhuru kutokana na tendo, unaofikiwa kupitia kujinyima. Masharti yake ni uelewa usio na mshikamano popote, kujidhibiti na kutokuwepo kwa tamaa. *Naiṣkarmya-siddhi* inataja ukamilifu huu, unaoongoza kwenye maelezo yanayofuata ya kumfikia Brahman.
+Krishna anaeleza ukamilifu wa juu kabisa wa uhuru kutokana na tendo, unaofikiwa kupitia kuacha matendo. Masharti yake ni uelewa usio na mshikamano popote, kujidhibiti na kutokuwepo kwa tamaa. *Naiṣkarmya-siddhi* inataja ukamilifu huu, unaoongoza kwenye maelezo yanayofuata ya kuifikia Brahman.
 
 ## 18.50
 
 ### Maana
 
-Jifunze kwa ufupi kutoka kwangu, ee mwana wa Kunti, jinsi yule aliyefikia ukamilifu anavyomfikia Brahman, kilele kikuu cha maarifa.
+Jifunze kwa ufupi kutoka kwangu, ee mwana wa Kunti, jinsi yule aliyefikia ukamilifu anavyoifikia Brahman, kilele kikuu cha maarifa.
 
 ### Maelezo
 
-Krishna anaahidi maelezo mafupi ya jinsi yule aliyefikia ukamilifu anavyomfikia Brahman. Anaita hili kilele kikuu cha maarifa. Aya tatu zinazofuata zinaweka bayana nidhamu na kujinyima ambavyo kupitia kwake mtu anakuwa tayari kutulia katika Brahman.
+Krishna anaahidi maelezo mafupi ya jinsi yule aliyefikia ukamilifu anavyoifikia Brahman. Anaita hili kilele kikuu cha maarifa. Aya tatu zinazofuata zinaweka bayana nidhamu na mambo yanayoachwa ambayo kupitia kwake mtu anakuwa tayari kuimarika katika Brahman.
 
 ## 18.51
 
 ### Maana
 
-Akiwa amejaliwa uelewa uliotakaswa, akijitawala kupitia uvumilivu, akiachilia vitu vya milango ya fahamu kama vile sauti, na kuweka kando mvuto na chuki—
+Akiwa amejaliwa uelewa uliotakaswa, akijitawala kupitia uthabiti wa kuendelea, akiachilia vitu vya milango ya fahamu kama vile sauti, na kuweka kando mvuto na kutopenda—
 
 ### Maelezo
 
-Mtekelezaji ana uelewa uliotakaswa, anaitawala nafsi kupitia uvumilivu, anaacha vitu vya milango ya fahamu kama vile sauti, na anaachilia mvuto na chuki. Hili linaanza maelezo yanayoendelea hadi 18.53. Nidhamu zilizotajwa zinahusu uelewa, kujizuia na kujiondoa kutoka kwa vitu vya milango ya fahamu.
+Mtekelezaji ana uelewa uliotakaswa, anaitawala nafsi kupitia uthabiti wa kuendelea, anaacha vitu vya milango ya fahamu kama vile sauti, na anaachilia mvuto na kutopenda. Hili linaanza maelezo yanayoendelea hadi 18.53. Nidhamu zilizotajwa zinahusu uelewa, kujizuia na kujiondoa kutoka kwa vitu vya milango ya fahamu.
 
 ## 18.52
 
 ### Maana
 
-—akikaa katika upweke, akila kidogo, akitawala usemi, mwili na akili, akijikita daima katika yoga ya kutafakari na kushika kwa uthabiti kutokuwa na tamaa—
+—akikaa katika upweke, akila kidogo, akitawala usemi, mwili na akili, akijikita daima katika yoga ya kutafakari na kuchukua kwa uthabiti hali ya kutoshikamana—
 
 ### Maelezo
 
-Mtekelezaji anaishi katika upweke, anakula kidogo, anazuia usemi, mwili na akili, anabaki amejitoa kwa kutafakari, na anashika kutokuwa na tamaa. Haya ni masharti ya maisha na mazoezi yaliyoongezwa kwenye maelezo yaliyoanzishwa katika 18.51. Yanaendeleza maelezo ya kuwa tayari kutulia katika Brahman.
+Mtekelezaji anaishi katika upweke, anakula kidogo, anazuia usemi, mwili na akili, anabaki amejitoa kwa kutafakari, na anachukua hali ya kutoshikamana. Haya ni masharti ya maisha na mazoezi yaliyoongezwa kwenye maelezo yaliyoanzishwa katika 18.51. Yanaendeleza maelezo ya kuwa tayari kuimarika katika Brahman.
 
 ## 18.53
 
 ### Maana
 
-—akiachilia ubinafsi, nguvu ya kutawala, kiburi, tamaa, hasira na umiliki, akiwa huru kutokana na "yangu" na akiwa na amani, mtu anakuwa tayari kutulia katika Brahman.
+—akiachilia hisia ya “mimi”, nguvu ya kutawala kwa mabavu, kiburi, tamaa, hasira na tabia ya kudai vitu kuwa vyake, akiwa huru kutokana na "yangu" na akiwa na amani, mtu anakuwa tayari kuimarika katika Brahman.
 
 ### Maelezo
 
-Mtekelezaji anaacha ubinafsi, nguvu ya kutawala, kiburi, tamaa, hasira na umiliki. Akiwa huru kutokana na dai la "yangu" na akiwa na amani, mtu kama huyo anakuwa tayari kutulia katika Brahman. Hili linakamilisha sentensi ya 18.51–53.
+Mtekelezaji anaacha hisia ya “mimi”, nguvu ya kutawala kwa mabavu, kiburi, tamaa, hasira na tabia ya kudai vitu kuwa vyake. Akiwa huru kutokana na dai la "yangu" na akiwa na amani, mtu kama huyo anakuwa tayari kuimarika katika Brahman. Hili linakamilisha sentensi ya 18.51–53.
 
 ## 18.54
 
 ### Maana
 
-Akiwa ametulia katika Brahman, mwenye nafsi safi na tulivu, mtu hahuzuniki wala hatamani. Akiwa sawa kwa viumbe vyote, hufikia ibada kuu kwangu.
+Akiwa ameimarika katika Brahman, mwenye nafsi yenye uwazi na utulivu, mtu hahuzuniki wala hatamani. Akiwa sawa kwa viumbe vyote, hufikia ibada kuu kwangu.
 
 ### Maelezo
 
-Yule aliyetulia katika Brahman ni mtulivu, hahuzuniki wala hatamani, na anawatendea viumbe vyote kwa usawa. Krishna anasema kuwa mtu kama huyo hufikia ibada kuu kwake. Aya hii inaunganisha hali ya utambuzi wa Brahman na kufikiwa kwa ibada ya juu kabisa.
+Yule aliyeimarika katika Brahman ni mtulivu, hahuzuniki wala hatamani, na anawaona viumbe vyote kwa usawa. Krishna anasema kuwa mtu kama huyo hufikia ibada kuu kwake. Aya hii inaunganisha hali ya utambuzi wa Brahman na kufikiwa kwa ibada ya juu kabisa.
 
 ## 18.55
 
 ### Maana
 
-Kupitia ibada, mtu hunijua kwa kweli—mimi ni nani na mimi ni mkuu kiasi gani. Kisha, akinijua katika ukweli, huingia ndani yangu baada ya hapo.
+Kupitia ibada, mtu hunijua kwa kweli—mimi ni nani na mimi ni mkuu kiasi gani. Kisha, akinijua kwa hakika, huingia ndani yangu baada ya hapo.
 
 ### Maelezo
 
-Kupitia ibada, mtu humjua Krishna katika ukweli—yeye ni nani na ukuu wake. Baada ya kumjua kwa njia hii, huingia ndani yake. Aya hii inataja mfuatano wa ibada, maarifa ya kweli na kuingia ndani ya Krishna, ikiendeleza ahadi ya ibada kuu katika 18.54.
+Kupitia ibada, mtu humjua Krishna kwa hakika—yeye ni nani na ukuu wake. Baada ya kumjua kwa njia hii, huingia ndani yake. Aya hii inataja mfuatano wa ibada, maarifa ya kweli na kuingia ndani ya Krishna, ikiendeleza ahadi ya ibada kuu katika 18.54.
 
 ## 18.56
 
@@ -573,7 +573,7 @@ Hata akiwa anafanya matendo yote daima, yule anayekimbilia kwangu hufikia hali y
 
 ### Maelezo
 
-Krishna anasema kuwa hata mtu anayeendelea kufanya matendo yote hufikia hali ya milele, isiyoangamia kwa kukimbilia kwake. Mafanikio hayo huja kupitia neema yake. Hili linaweka kukimbilia na neema katikati ya ahadi huku likibakiza bayana utekelezaji wa tendo.
+Krishna anasema kuwa hata mtu anayeendelea kufanya matendo yote hufikia hali ya milele, isiyoangamia kwa kukimbilia kwake. Kufikia hali hiyo kunatokana na neema yake. Hili linaweka kukimbilia na neema katikati ya ahadi huku likibakiza bayana utekelezaji wa tendo.
 
 ## 18.57
 
@@ -589,31 +589,31 @@ Arjuna anaagizwa kusalimisha matendo yote kiakili kwa Krishna, kumfanya Krishna 
 
 ### Maana
 
-Ukiwa na umakini wako kwangu, utavuka magumu yote kupitia neema yangu. Lakini ikiwa, kupitia ubinafsi, utakataa kusikiliza, utapotea.
+Ukiwa na umakini wako kwangu, utavuka magumu yote kupitia neema yangu. Lakini ikiwa, kwa kutanguliza hisia ya “mimi”, utakataa kusikiliza, utapotea.
 
 ### Maelezo
 
-Krishna anaahidi kuwa, akili ikiwa imeelekezwa kwake, Arjuna atavuka magumu yote kupitia neema yake. Pia anaonya kuwa kukataa kusikiliza kupitia ubinafsi kutaleta maangamizi. Aya hii inataja matokeo yote mawili: ukombozi kupitia ibada na neema, na uharibifu kupitia kukataa kwa ubinafsi.
+Krishna anaahidi kuwa, akili ikiwa imeelekezwa kwake, Arjuna atavuka magumu yote kupitia neema yake. Pia anaonya kuwa kukataa kusikiliza kwa kutanguliza hisia ya “mimi” kutaleta maangamizi. Aya hii inataja matokeo yote mawili: ukombozi kupitia ibada na neema, na uharibifu kupitia kukataa kwa kutanguliza “mimi”.
 
 ## 18.59
 
 ### Maana
 
-Ikiwa, ukitegemea ubinafsi, unafikiri, "Sitapigana," azimio lako hilo ni bure. Asili yako itakusukuma.
+Ikiwa, ukitegemea hisia ya “mimi”, unafikiri, "Sitapigana," azimio lako hilo ni bure. Asili yako itakusukuma.
 
 ### Maelezo
 
-Krishna anaita azimio la ubinafsi "Sitapigana" kuwa ni bure. Asili ya Arjuna itamsukuma kutenda. Kukataa kulikotajwa katika 2.9 kunajibiwa moja kwa moja hivi: Krishna anasema kuwa asili ya Arjuna mwenyewe itashinda uamuzi huo.
+Krishna anaita azimio linalotokana na hisia ya “mimi” "Sitapigana" kuwa ni bure. Asili ya Arjuna itamsukuma kutenda. Kukataa kulikotajwa katika 2.9 kunajibiwa moja kwa moja hivi: Krishna anasema kuwa asili ya Arjuna mwenyewe itashinda uamuzi huo.
 
 ## 18.60
 
 ### Maana
 
-Ukifungwa na kazi yako mwenyewe inayotokana na asili yako, ee mwana wa Kunti, utafanya hata bila kupenda kile ambacho, kupitia udanganyifu, sasa hutaki kufanya.
+Ukifungwa na kazi yako mwenyewe inayotokana na asili yako, ee mwana wa Kunti, utafanya hata bila kupenda kile ambacho, kupitia upotovu wa ufahamu, sasa hutaki kufanya.
 
 ### Maelezo
 
-Arjuna amefungwa na kazi inayotokana na asili yake mwenyewe. Krishna anasema kuwa atafanya, hata bila kupenda, kile ambacho sasa anakikataa kupitia udanganyifu. Aya hii inaendeleza dai la 18.59 kuwa asili yake itamlazimisha kupigana.
+Arjuna amefungwa na kazi inayotokana na asili yake mwenyewe. Krishna anasema kuwa atafanya, hata bila kupenda, kile ambacho sasa anakikataa kupitia upotovu wa ufahamu. Aya hii inaendeleza dai la 18.59 kuwa asili yake itamlazimisha kupigana.
 
 ## 18.61
 
@@ -629,7 +629,7 @@ Bwana anakaa moyoni mwa kila kiumbe na huvizungusha viumbe kupitia maya yake kan
 
 ### Maana
 
-Kimbilia kwake pekee kwa nafsi yako yote, ee mzawa wa Bharata. Kupitia neema yake, utafikia amani kuu na hali ya kudumu.
+Kimbilia kwake pekee kwa nafsi yako yote, ee mzao wa Bharata. Kupitia neema yake, utafikia amani kuu na hali ya kudumu.
 
 ### Maelezo
 
@@ -673,7 +673,7 @@ Ukiachilia dharma zote, kimbilia kwangu pekee. Nitakukomboa kutoka kwa makosa yo
 
 ### Maelezo
 
-Krishna anaamuru kuachilia dharma zote na kukimbilia kwake pekee, akiahidi ukombozi kutoka kwa dhambi zote. Shankara anasoma kuachilia huko kupitia kuacha matendo na kutulia katika maarifa ya nafsi. Ramanuja anaeleza kusalimisha utendaji na matunda huku ukitekeleza wajibu uliowekwa wakfu, na pia kuacha ibada nzito za malipizi kwa kumtegemea Bwana. Krishna anahitimisha, "Usihuzunike." [3]
+Krishna anaamuru kuachilia dharma zote na kukimbilia kwake pekee, akiahidi ukombozi kutoka kwa dhambi zote. Shankara anasoma kuachilia huko kupitia kuacha matendo na kuimarika katika maarifa ya nafsi. Ramanuja anaeleza kusalimisha hali ya kuwa mtendaji pamoja na matunda huku ukitekeleza wajibu uliowekwa wakfu, na pia kuacha ibada nzito za malipizi kwa kumtegemea Bwana. Krishna anahitimisha, "Usihuzunike." [3]
 
 ## 18.67
 
@@ -719,31 +719,31 @@ Krishna anachukulia kusoma mazungumzo haya kuhusu dharma kuwa ni kumwabudu kupit
 
 ### Maana
 
-Hata mtu anayeyasikia kwa imani na bila uadui, akiwa amekombolewa, atafikia ulimwengu uliobarikiwa wa wale ambao matendo yao yana stahili.
+Hata mtu anayeyasikia kwa imani na bila uadui, akiwa amekombolewa, atafikia malimwengu yaliyobarikiwa wa wale ambao matendo yao yana thawabu.
 
 ### Maelezo
 
-Hata yule anayesikia mazungumzo haya kwa imani na bila uadui atakombolewa na kufikia ulimwengu uliobarikiwa wa wale wanaofanya matendo yenye stahili. Krishna anapanua ahadi hiyo kwa msikilizaji. Imani na kutokuwepo kwa utafutaji wa makosa wa kiuadui ndivyo sifa zinazotajwa hapa.
+Hata yule anayesikia mazungumzo haya kwa imani na bila uadui atakombolewa na kufikia malimwengu yaliyobarikiwa wa wale wanaofanya matendo yenye thawabu. Krishna anapanua ahadi hiyo kwa msikilizaji. Imani na kutokuwepo kwa utafutaji wa makosa wa kiuadui ndivyo sifa zinazotajwa hapa.
 
 ## 18.72
 
 ### Maana
 
-Ee Partha, je, umesikia haya kwa umakini uliolenga nukta moja? Je, mshangao wako uliozaliwa na ujinga umeangamizwa, ee Dhananjaya?
+Ee Partha, je, umesikia haya kwa umakini uliolenga nukta moja? Je, mkanganyiko wako uliozaliwa na ujinga umeangamizwa, ee Dhananjaya?
 
 ### Maelezo
 
-Krishna anauliza ikiwa Arjuna amesikiliza kwa umakini usiogawanyika na ikiwa udanganyifu wake uliozaliwa na ujinga umeangamizwa. Swali hili linarudi kwenye mkanganyiko kuhusu dharma ambao Arjuna aliutangaza katika 2.7. Jibu la Arjuna katika aya inayofuata linaeleza kile ambacho mafundisho yametimiza.
+Krishna anauliza ikiwa Arjuna amesikiliza kwa umakini usiogawanyika na ikiwa upotovu wa ufahamu wake uliozaliwa na ujinga umeangamizwa. Swali hili linarudi kwenye mkanganyiko kuhusu dharma ambao Arjuna aliutangaza katika 2.7. Jibu la Arjuna katika aya inayofuata linaeleza kile ambacho mafundisho yametimiza.
 
 ## 18.73
 
 ### Maana
 
-Arjuna alisema: Udanganyifu wangu umeondoka, na kupitia neema yako nimepata tena kumbukumbu, ee Achyuta. Ninasimama imara, huru kutokana na shaka. Nitafanya unalosema.
+Arjuna alisema: Upotovu wa ufahamu wangu umeondoka, na kupitia neema yako nimepata tena kumbukumbu, ee Achyuta. Ninasimama imara, huru kutokana na shaka. Nitafanya unalosema.
 
 ### Maelezo
 
-Arjuna anasema kuwa udanganyifu wake umeangamizwa, kuwa kumbukumbu imerudi kupitia neema ya Krishna, na kuwa yuko imara na huru kutokana na shaka. Anatangaza, "Nitafanya unalosema." Jibu lake linageuza kukataa kwake kwa awali kupigana.
+Arjuna anasema kuwa upotovu wa ufahamu wake umeangamizwa, kuwa kumbukumbu imerudi kupitia neema ya Krishna, na kuwa yuko imara na huru kutokana na shaka. Anatangaza, "Nitafanya unalosema." Jibu lake linageuza kukataa kwake kwa awali kupigana.
 
 ## 18.74
 
@@ -799,6 +799,6 @@ Sanjaya anatangaza kuwa mahali ambapo Krishna, Bwana wa yoga, na Arjuna, mshika 
 
 1. **Bhagavad Gita, Sura ya 18, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST yake iliyozalishwa hufuata unukuzi wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliowekwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya ndani ya unukuzi yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi kutoka chanzo cha asili haziingizwi. [Chanzo cha Kisanskriti kilichofungwa](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVIII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVIII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).
 
-3. **Fafanuzi asilia za Kisanskriti kuhusu Sura ya 18.** Shankara na Ramanuja wanatoa usomaji tofauti wa utendaji, umoja unaoonekana kupitia maarifa, na kuachilia katika 18.66. Maelezo ya ulinganisho yanabainisha tofauti hizo badala ya kuzichukulia kama fundisho moja. [Fafanuzi za Sura ya 18](https://www.bhagavadgita.eu/en/?cat=7); [visababishi vitano, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [utendaji, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [maarifa, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [kukimbilia, 18.66](https://www.bhagavadgita.eu/en/?p=5529).
+3. **Fafanuzi asilia za Kisanskriti kuhusu Sura ya 18.** Shankara na Ramanuja wanatoa usomaji tofauti wa kuwa mtendaji, umoja unaoonekana kupitia maarifa, na kuachilia katika 18.66. Maelezo ya ulinganisho yanabainisha tofauti hizo badala ya kuzichukulia kama fundisho moja. [Fafanuzi za Sura ya 18](https://www.bhagavadgita.eu/en/?cat=7); [visababishi vitano, 18.14](https://www.bhagavadgita.eu/en/?p=5416); [kuwa mtendaji, 18.16](https://www.bhagavadgita.eu/en/?p=5420); [maarifa, 18.20](https://www.bhagavadgita.eu/en/?p=5428); [kukimbilia, 18.66](https://www.bhagavadgita.eu/en/?p=5529).

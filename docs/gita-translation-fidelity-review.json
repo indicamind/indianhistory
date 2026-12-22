@@ -15686,14 +15686,14 @@
     "language": "sw",
     "chapter": 1,
     "completedRanges": [
-      "complete metadata/introduction comparison",
-      "all47 complete Meaning/Explanation pairs",
-      "all3 complete Sources",
-      "SHA-bound correction queue saved"
+      "all18 complete metadata/introduction comparisons",
+      "all701 full Meaning/Explanation pairs",
+      "all18 complete Sources sections",
+      "all537 exact correction operations applied"
     ],
     "remainingRanges": [
-      "apply queued corrections",
-      "commit corrected source first then verify"
+      "commit corrected source first",
+      "verify full current-source website and offline reader before counting"
     ],
     "countedAsReviewed": false,
     "additionalComparedUncountedChapters": [
@@ -15715,7 +15715,8 @@
       17,
       18
     ],
-    "nextUncomparedChapter": null
+    "nextUncomparedChapter": null,
+    "nextUncomparedEdition": null
   },
   "validation": {
     "translationCheck": {
@@ -18572,7 +18573,7 @@
     "reviewedVersePairs": 23133,
     "remainingVersePairs": 701
   },
-  "validationStatus": "Current checkpoint: all 18 Malay Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `27b2b13925`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 40,516 website searches, 20,258 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Malay chapters. Installed Chrome with networking disabled renders all 701 Malay verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Review totals are 594 manuscripts and 23,133 pairs, leaving 18 manuscripts and 701 pairs in Swahili. Thirty-three of 34 editions are fully verified; the full goal remains active. Next: complete the remaining Swahili comparisons, save and apply all exact corrections, commit corrected source, then verify. All thirteen earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Swahili Chapters 1–18 now have complete prose comparisons covering 701 full verse pairs, with all metadata, introductions and Sources. Exact corrections are queued; the manuscripts remain unchanged and uncounted. The full Swahili prose comparison is complete; next apply the corrections, commit corrected source, then verify before counting.",
+  "validationStatus": "Current checkpoint: all 18 Malay Gita chapters and 701 complete Meaning–Explanation pairs are fully compared, corrected and verified; source corrections are committed at `27b2b13925`. All 343 unit tests, translation checks, the normal website build and automatic offline package pass. Checks cover all 612 manuscript structures, 630 Gita payloads in three asset trees, 40,516 website searches, 20,258 offline searches, 665 social previews and 24 local HTTP payloads including all 18 Malay chapters. Installed Chrome with networking disabled renders all 701 Malay verse pairs, six previously amended first-creator verses, all 35 editions and 35 localized articles with 910 decoded images; search, navigation, language switching, toolbar entry and normal new-tab behavior pass with zero HTTP requests, resource failures or page errors. Review totals are 594 manuscripts and 23,133 pairs, leaving 18 manuscripts and 701 pairs in Swahili. Thirty-three of 34 editions are fully verified; the full goal remains active. All thirteen earlier edition capstones, six verified amendments, approved English, original Sanskrit/IAST and unrelated workspace inputs are preserved. Automated checks do not prove semantic fidelity. Swahili Chapters 1–18 now have complete prose comparisons covering all701 full verse pairs, metadata, introductions and Sources. All537 exact correction operations (537 occurrences) have been applied. Corrected source must be committed before full current-source website/offline verification; these18 chapters remain uncounted. All34 translation editions have complete prose comparisons; the remaining Swahili edition must pass full current-source verification before the goal can be audited for completion.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -22036,10 +22037,11 @@
       "comparedVersePairs": 47,
       "queueFile": "docs/gita-fidelity-queues/sw-01.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "66a17e920ed3287beb26f1ab15aff62a84db589e60137499757f2cf0890fa1b9"
     },
     {
       "language": "sw",
@@ -22049,10 +22051,11 @@
       "comparedVersePairs": 72,
       "queueFile": "docs/gita-fidelity-queues/sw-02.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "c1f000a74fd25fac5ee8ace07051e23bf2574468d600165e52eaeac41200941c"
     },
     {
       "language": "sw",
@@ -22062,10 +22065,11 @@
       "comparedVersePairs": 43,
       "queueFile": "docs/gita-fidelity-queues/sw-03.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "ef8afd0d1f3d675f997e970ee95f247672f65e9147db4c94e61a81ae6dc4c0d6"
     },
     {
       "language": "sw",
@@ -22075,10 +22079,11 @@
       "comparedVersePairs": 42,
       "queueFile": "docs/gita-fidelity-queues/sw-04.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "b82327b1e572dc7db1250cc606fc7a6aa0e7a31581b5f4532f150c1609ec7523"
     },
     {
       "language": "sw",
@@ -22088,10 +22093,11 @@
       "comparedVersePairs": 29,
       "queueFile": "docs/gita-fidelity-queues/sw-05.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "fe84aa0e0679bb0816f7c6565a5ba6710b8b533c08f3c9d96b992b1c85e20f9a"
     },
     {
       "language": "sw",
@@ -22101,10 +22107,11 @@
       "comparedVersePairs": 47,
       "queueFile": "docs/gita-fidelity-queues/sw-06.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "a2e245bd360904027c457202d051f4984c0701a1bd73f987228c47ced933d7c4"
     },
     {
       "language": "sw",
@@ -22114,10 +22121,11 @@
       "comparedVersePairs": 30,
       "queueFile": "docs/gita-fidelity-queues/sw-07.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "d9a729e996ddd8bae89dca902edd09e72d2a967dae79e5225e619b474d551ca7"
     },
     {
       "language": "sw",
@@ -22127,10 +22135,11 @@
       "comparedVersePairs": 28,
       "queueFile": "docs/gita-fidelity-queues/sw-08.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "d63429ce891434b5d888201aa247128a30aa39c48cc13e924d996e1534665dfc"
     },
     {
       "language": "sw",
@@ -22140,10 +22149,11 @@
       "comparedVersePairs": 34,
       "queueFile": "docs/gita-fidelity-queues/sw-09.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "318d44801eb58cdbfd394e76201f0c627bdecd5f00310da0d1ca2028214ef374"
     },
     {
       "language": "sw",
@@ -22153,10 +22163,11 @@
       "comparedVersePairs": 42,
       "queueFile": "docs/gita-fidelity-queues/sw-10.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "51935c122f3fdccadabb55f3764f1bc45ce28c28c4af2fe0bc353038b23ea153"
     },
     {
       "language": "sw",
@@ -22166,10 +22177,11 @@
       "comparedVersePairs": 55,
       "queueFile": "docs/gita-fidelity-queues/sw-11.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "c7cb856d8f200047731da249280eb4c24047bcd28a89198f43f7fc22d4df67e7"
     },
     {
       "language": "sw",
@@ -22179,10 +22191,11 @@
       "comparedVersePairs": 20,
       "queueFile": "docs/gita-fidelity-queues/sw-12.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "29d3a7752dc1fe0833411f6c603c841e27cb572876d8fb9b86c477075c2c45c4"
     },
     {
       "language": "sw",
@@ -22192,10 +22205,11 @@
       "comparedVersePairs": 35,
       "queueFile": "docs/gita-fidelity-queues/sw-13.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "86a5e8bf151154044bfb5fcf825afff203859f96ddee413afcbab91c6724fc19"
     },
     {
       "language": "sw",
@@ -22205,10 +22219,11 @@
       "comparedVersePairs": 27,
       "queueFile": "docs/gita-fidelity-queues/sw-14.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "e4668bd724f51407ae779f5d1c096c436716dc5f7cd53a91f23c77998e8f7563"
     },
     {
       "language": "sw",
@@ -22218,10 +22233,11 @@
       "comparedVersePairs": 20,
       "queueFile": "docs/gita-fidelity-queues/sw-15.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "4e82c7c31faec83d3ec4b6dacc6a66e92d984743090b4850e55e2a6b6aa0d401"
     },
     {
       "language": "sw",
@@ -22231,10 +22247,11 @@
       "comparedVersePairs": 24,
       "queueFile": "docs/gita-fidelity-queues/sw-16.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "ecb61dd7d52842454cfc066f0fec0ca58ade983cce1bb83ee749997a2352965c"
     },
     {
       "language": "sw",
@@ -22244,10 +22261,11 @@
       "comparedVersePairs": 28,
       "queueFile": "docs/gita-fidelity-queues/sw-17.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "99a27478069ee9f35f3a8c0d1fa7b16bdb2bcf12f77ca3408eed2be21cc074e5"
     },
     {
       "language": "sw",
@@ -22257,10 +22275,11 @@
       "comparedVersePairs": 78,
       "queueFile": "docs/gita-fidelity-queues/sw-18.json",
       "queueFileAvailable": true,
-      "correctionsApplied": false,
+      "correctionsApplied": true,
       "countedAsReviewed": false,
       "verificationPassed": false,
-      "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+      "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+      "translationSha256AfterCorrections": "edd5b901079e8221b66aea1dea0c67ea2e182c02ee6358fb1c7c7c89c11d5465"
     }
   ],
   "hebrewEdition": {
@@ -23476,26 +23495,7 @@
     ],
     "comparedVersePairs": 701,
     "verifiedChapters": [],
-    "uncorrectedUnverifiedChapters": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15,
-      16,
-      17,
-      18
-    ],
+    "uncorrectedUnverifiedChapters": [],
     "pendingVersePairs": 701,
     "countedAsAdditionalReviewedManuscripts": 0,
     "queueFiles": [
@@ -23518,6 +23518,66 @@
       "docs/gita-fidelity-queues/sw-17.json",
       "docs/gita-fidelity-queues/sw-18.json"
     ],
-    "nextAction": "Apply all18 SHA-bound correction queues, commit corrected source first, then perform complete current-source website/offline verification before counting."
+    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the594-manuscript verified checkpoint until all gates pass.",
+    "correctionsApplied": true,
+    "correctedUnverifiedChapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "sourceCorrectionOperations": 537,
+    "sourceCorrectionOccurrences": 537
+  },
+  "pendingVerification": {
+    "language": "sw",
+    "chapters": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "versePairs": 701,
+    "completeProseCompared": true,
+    "wholeEditionProseCompared": true,
+    "correctionsApplied": true,
+    "countedAsReviewed": false,
+    "verificationPassed": false,
+    "sourceCommitBaseline": "38ccee24d6aabfb8df60bd30ddfdf7a7340e14d8",
+    "expectedPostVerificationCounts": {
+      "reviewedManuscripts": 612,
+      "remainingManuscripts": 0,
+      "reviewedVersePairs": 23834,
+      "remainingVersePairs": 0
+    },
+    "nextAction": "Commit corrected source first, then run the complete current committed-source website/offline verification. Retain the594-manuscript verified checkpoint until all gates pass."
   }
 }

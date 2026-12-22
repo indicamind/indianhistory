@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Sura ya 1: shujaa anaposimama'
 excerpt: >-
-  Ufafanuzi asilia wa maana na maelezo ya kila aya katika muktadha wake
+  Tafsiri ya Kiswahili ya maana na maelezo ya Kiingereza yaliyoandikwa upya kwa kila aya katika muktadha wake
   katika sura ya mwanzo ya Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 1
@@ -15,7 +15,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Dhritarashtra anamwuliza Sanjaya kilichotokea majeshi yalipokusanyika Kurukshetra. Sanjaya anaeleza viongozi wao, mipangilio yao ya kivita na baragumu zao za maganda ya konokono. Arjuna anamwomba Krishna aliweke gari lake la vita katikati ya majeshi mawili, anawaona jamaa na walimu wake, kisha anakataa kupigana nao. Hotuba yake inataja dhambi ya kuua wanafamilia na matokeo yake kwa wajibu wa familia, nasaba za varna na mababu. Sura inaisha Arjuna akiweka chini upinde wake akiwa amezidiwa na huzuni.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 1.1
 
@@ -177,7 +177,7 @@ Mfalme Yudhishthira, mwana wa Kunti, alipuliza Anantavijaya; Nakula na Sahadeva 
 
 ### Maelezo
 
-Yudhishthira anapuliza Anantavijaya, Nakula anapuliza Sughosha, na Sahadeva anapuliza Manipushpaka. Yudhishthira anatambulishwa kama mfalme na mwana wa Kunti. Bhima na Arjuna wakiwa wametajwa katika aya iliyotangulia, sasa baragumu za ndugu wote watano wa Pandava zimetambulishwa.
+Yudhishthira anapuliza Anantavijaya, Nakula anapuliza Sughosha, na Sahadeva anapuliza Manipushpaka. Yudhishthira anatambulishwa kama mfalme na mwana wa Kunti. Bhima na Arjuna wakiwa wametajwa katika aya iliyotangulia, sasa baragumu za ndugu wa kiume wote watano wa Pandava zimetambulishwa.
 
 ## 1.17
 
@@ -273,7 +273,7 @@ Krishna anasimama mbele ya Bhishma, Drona na watawala wengine, kisha anamwambia 
 
 ### Maana
 
-Hapo Partha aliwaona baba na babu, walimu, wajomba wa upande wa mama, ndugu, wana, wajukuu na marafiki wamesimama mbele yake.
+Hapo Partha aliwaona baba na babu, walimu, wajomba wa upande wa mama, ndugu wa kiume, wana, wajukuu na marafiki wamesimama mbele yake.
 
 ### Maelezo
 
@@ -347,7 +347,7 @@ Wale ambao kwa ajili yao tulitamani ufalme, starehe na raha wamesimama hapa vita
 
 ### Maelezo
 
-Arjuna anasema kwamba watu ambao yeye na ndugu zake walitamani ufalme na starehe kwa ajili yao wameweka maisha na mali zao hatarini. Ushindi ungehitaji kupigana na watu hao hao. Hili linajibu swali la 1.32 kwa kuunganisha thamani ya ufalme na jamaa waliopo uwanjani.
+Arjuna anasema kwamba watu ambao yeye na ndugu zake wa kiume walitamani ufalme na starehe kwa ajili yao wameweka maisha na mali zao hatarini. Ushindi ungehitaji kupigana na watu hao hao. Hili linajibu swali la 1.32 kwa kuunganisha thamani ya ufalme na jamaa waliopo uwanjani.
 
 ## 1.34
 
@@ -397,7 +397,7 @@ Hata kama watu hawa, akili zao zikiwa zimezidiwa na tamaa, hawaoni kosa la kuang
 
 ### Maelezo
 
-Arjuna anasema kwamba tamaa imeupofusha upande mwingine usione kosa la kuangamiza familia na kuwasaliti marafiki. Sentensi yake inaendelea katika aya inayofuata. Anatofautisha kutoweza kwao kuziona dhambi hizi na ufahamu wa upande wake mwenyewe kuhusu yatakayosababishwa na kuiangamiza familia.
+Arjuna anasema kwamba tamaa imeupofusha upande mwingine usione kosa la kuangamiza familia na kuwasaliti marafiki. Sentensi yake inaendelea katika aya inayofuata. Anatofautisha kutokuziona kwao dhambi hizi na ufahamu wa upande wake mwenyewe kuhusu yatakayosababishwa na kuiangamiza familia.
 
 ## 1.39
 
@@ -493,6 +493,6 @@ Sanjaya anarudia kusimulia baada ya hotuba ya Arjuna. Arjuna anaketi ndani ya ga
 
 1. **Bhagavad Gita, Sura ya 1, maandishi ya Kisanskriti.** Kisomaji kinatumia maandishi ya Kisanskriti cha kale yaliyonakiliwa katika mkusanyiko wa `gita/gita`, marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, yaliyotolewa chini ya Unlicense. Chanzo cha ndani kinarekodi masahihisho ya makosa ya unakili na mpangilio wa Unicode. Unukuzi kwa herufi za Kilatini unazalishwa moja kwa moja kutoka Devanagari inayoonyeshwa, badala ya kunakiliwa kutoka toleo tofauti. Tafsiri za kisasa, maana za maneno na ufafanuzi katika mkusanyiko wa asili haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [leseni ya chanzo](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya I.** Tafsiri iliyo katika milki ya umma iliyorejelewa ili kulinganisha simulizi na msamiati wa sura hii. Maana na maelezo yaliyo juu yameandikwa upya; hayarudii maneno ya Telang. [Sura ya I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya I.** Tafsiri iliyo katika milki ya umma iliyorejelewa ili kulinganisha simulizi na msamiati wa sura hii. Maana na maelezo yaliyo juu yanatafsiri maandishi mapya ya Kiingereza; hayarudii maneno ya Telang. [Sura ya I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
 
 3. **Shridhara na Baladeva, ufafanuzi wa Kisanskriti kuhusu Bhagavad Gita 1.10, uliochapishwa tena pamoja na uchambuzi wa sarufi na mradi wa utafiti wa Bhagavadgita.** Usomaji wao unatofautiana kuhusu kama *aparyāptam* inaeleza kutotosha au ukubwa usio na kikomo. Tofauti hii imebainishwa katika maelezo ya aya ya 1.10; uchambuzi wa kisasa wa mradi huu unarejelewa kwa ulinganisho huo pekee. [Maandishi, sarufi na ufafanuzi wa kimapokeo](https://www.bhagavadgita.eu/en/?p=310).

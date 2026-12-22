@@ -1,7 +1,7 @@
 ---
-title: 'Bhagavad Gita, Sura ya 7: kumjua chanzo cha ulimwengu'
+title: 'Bhagavad Gita, Sura ya 7: kujua chanzo cha ulimwengu'
 excerpt: >-
-  Maana asilia na maelezo ya kimuktadha kwa aya zote 30 kuhusu maarifa,
+  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 30 kuhusu maarifa,
   asili, na ibada.
 scriptureChapterFor: bhagavad-gita
 chapter: 7
@@ -13,9 +13,9 @@ textSourceHash: 48e133b1a6d74d172ae104a06719d79d4cbfc5feee4c1a266fa4226a66029188
 sourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac
 ---
 
-Krishna anaeleza asili zake za chini na za juu na kujitambulisha kama chanzo na tegemezo la ulimwengu. Anaeleza jinsi guna na maya zinavyoficha maarifa kumhusu, anatofautisha wale wanaokataa na wale wanaomtafuta, na anajadili ibada ya miungu mingine. Sura inamalizika kwa kumjua Brahman, matendo, na Krishna wakati wa kifo.
+Krishna anaeleza asili zake za chini na za juu na kujitambulisha kama chanzo na tegemezo la ulimwengu. Anaeleza jinsi guna na maya zinavyoficha maarifa kumhusu, anatofautisha wale wanaokataa na wale wanaomtafuta, na anajadili ibada ya miungu mingine. Sura inamalizika kwa kujua Brahman, matendo, na Krishna wakati wa kifo.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]
 
 ## 7.1
 
@@ -31,21 +31,21 @@ Krishna anamwomba Arjuna aunganishe akili yake kwake, achukue kimbilio kwake na 
 
 ### Maana
 
-Nitakueleza maarifa haya pamoja na ufahamu uliotimizwa, kikamilifu. Baada ya kuyajua, hakuna kingine chochote kinachobaki hapa cha kujulikana.
+Nitakueleza maarifa haya pamoja na ufahamu unaotokana na uzoefu wa moja kwa moja, kikamilifu. Baada ya kuyajua, hakuna kingine chochote kinachobaki hapa cha kujulikana.
 
 ### Maelezo
 
-Jñāna na vijñāna huunganisha maarifa na ufahamu wake uliotimizwa au uliopambanuliwa kikamilifu. Krishna anaahidi kufundisha vyote viwili kikamilifu. Tamko kwamba hakuna kingine kinachobaki kujulikana linayapa maarifa haya nafasi ya juu zaidi: kumjua Krishna kunajumuisha kuelewa chanzo cha ulimwengu na viumbe vilivyomo. Maelezo yanayofuata ya asili zake mbili yanaanza kufafanua upeo wa madai hayo.
+Jñāna na vijñāna huunganisha maarifa na ufahamu wake unaotokana na uzoefu wa moja kwa moja au uliopambanuliwa kikamilifu. Krishna anaahidi kufundisha vyote viwili kikamilifu. Tamko kwamba hakuna kingine kinachobaki kujulikana linayapa maarifa haya nafasi ya juu zaidi: kumjua Krishna kunajumuisha kuelewa chanzo cha ulimwengu na viumbe vilivyomo. Maelezo yanayofuata ya asili zake mbili yanaanza kufafanua upeo wa madai hayo.
 
 ## 7.3
 
 ### Maana
 
-Miongoni mwa maelfu ya watu, labda mmoja hujitahidi kufikia ukamilifu; hata miongoni mwa wale wanaojitahidi na kufikia, labda mmoja hunijua katika kweli.
+Miongoni mwa maelfu ya watu, labda mmoja hujitahidi kufikia ukamilifu; hata miongoni mwa wale wanaojitahidi na kufikia, labda mmoja hunijua kweli.
 
 ### Maelezo
 
-Krishna anaeleza mfululizo wa mafanikio yanayozidi kuwa adimu. Watu wachache hujitahidi kufikia ukamilifu, na hata miongoni mwa wale wanaojitahidi na kufikia, wachache humjua katika kweli. Mafanikio ya kiroho na maarifa ya kweli ya Krishna yanatofautishwa. Maelezo ya asili na ukuu wa kimungu yanayofuata yanatoa maarifa ambayo sasa anampa Arjuna.
+Krishna anaeleza mfululizo wa mafanikio yanayozidi kuwa adimu. Watu wachache hujitahidi kufikia ukamilifu, na hata miongoni mwa wale wanaojitahidi na kufikia, wachache humjua kweli. Mafanikio ya kiroho na maarifa ya kweli ya Krishna yanatofautishwa. Maelezo ya asili na ukuu wa kimungu yanayofuata yanatoa maarifa ambayo sasa anampa Arjuna.
 
 ## 7.4
 
@@ -55,7 +55,7 @@ Ardhi, maji, moto, hewa, nafasi, akili, ufahamu na hisia ya “mimi”: hii ndiy
 
 ### Maelezo
 
-Prakṛti, asili ya Krishna, imegawanywa katika sehemu nane. Tano ni vipengele vikuu: ardhi, maji, moto, hewa na nafasi. Vingine vitatu ni akili, ufahamu unaopambanua na ubinafsi, hisia ya “mimi.” Utendaji wa kiakili na kujitambulisha binafsi hivyo ni vya asili ileile kama ulimwengu wa vipengele. Krishna anaiita hii asili yake ya chini katika aya inayofuata.
+Prakṛti, asili ya Krishna, imegawanywa katika sehemu nane. Tano ni vipengele vikuu: ardhi, maji, moto, hewa na nafasi. Vingine vitatu ni akili, ufahamu unaopambanua na ego, hisia ya “mimi.” Utendaji wa kiakili na kujitambulisha binafsi hivyo ni vya asili ileile kama ulimwengu wa vipengele. Krishna anaiita hii asili yake ya chini katika aya inayofuata.
 
 ## 7.5
 
@@ -111,11 +111,11 @@ Mifano inaunganisha ulimwengu wa vipengele, uwepo ulio hai na juhudi ya kiroho y
 
 ### Maana
 
-Nijue kama mbegu ya milele ya viumbe vyote, Partha. Mimi ni ufahamu wa wenye akili na fahari ya wenye fahari.
+Nijue kama mbegu ya milele ya viumbe vyote, Partha. Mimi ni ufahamu wa wenye akili na utukufu ya wenye utukufu.
 
 ### Maelezo
 
-Krishna anajiita mbegu ya milele ya kila kiumbe. Mbegu inaonyesha nguvu ambayo kwayo viumbe vinachipuka, huku “ya milele” ikitofautisha chanzo hiki na viumbe vinavyoangamia inavyozalisha. Pia anajitambulisha na akili ndani ya wenye akili na fahari ndani ya wenye fahari. Kuwapo kwa viumbe na nguvu zao zilizopambanuliwa vyote vinahusishwa naye.
+Krishna anajiita mbegu ya milele ya kila kiumbe. Mbegu inaonyesha nguvu ambayo kwayo viumbe vinachipuka, huku “ya milele” ikitofautisha chanzo hiki na viumbe vinavyoangamia inavyozalisha. Pia anajitambulisha na akili ndani ya wenye akili na utukufu ndani ya wenye utukufu. Kuwapo kwa viumbe na nguvu zao za pekee vyote vinahusishwa naye.
 
 ## 7.11
 
@@ -171,7 +171,7 @@ Krishna anawataja wale wasiochukua kimbilio kwake kama watenda mabaya, watu wali
 
 ### Maana
 
-Aina nne za watu wanaotenda mema huniabudu, Arjuna: mwenye dhiki, mtafutaji wa maarifa, mtafutaji wa faida ya kimwili na mwenye maarifa, bora wa Wabharata.
+Aina nne za watu wanaotenda mema huniabudu, Arjuna: mwenye dhiki, mtafutaji wa maarifa, mtafutaji wa faida ya kidunia na mwenye maarifa, bora wa Wabharata.
 
 ### Maelezo
 
@@ -195,17 +195,17 @@ Wote hawa ni watukufu, lakini ninamchukulia mwenye maarifa kama nafsi yangu mwen
 
 ### Maelezo
 
-Aina zote nne za waabudu zinaitwa tukufu, lakini Krishna anamtambulisha mwenye maarifa kama nafsi yake mwenyewe. Nafsi iliyounganishwa ya mwenye maarifa imeimarika ndani ya Krishna pekee kama marudio yasiyopitwa. “Nafsi yangu mwenyewe” imeeleweka kupitia maelezo tofauti ya umoja na utofauti wa kudumu kati ya Bwana na mwenye maarifa. Aya hii inampa mwenye maarifa hadhi iliyo juu ya aina nyingine tatu za waabudu.
+Aina zote nne za waabudu zinaitwa tukufu, lakini Krishna anamtambulisha mwenye maarifa kama nafsi yake mwenyewe. Nafsi iliyounganishwa ya mwenye maarifa imeimarika ndani ya Krishna pekee kama lengo lisilopitwa. “Nafsi yangu mwenyewe” imeeleweka kupitia maelezo tofauti ya umoja na utofauti wa kudumu kati ya Bwana na mwenye maarifa. Aya hii inampa mwenye maarifa hadhi iliyo juu ya aina nyingine tatu za waabudu.
 
 ## 7.19
 
 ### Maana
 
-Mwishoni mwa vizazi vingi, mtu mwenye maarifa huchukua kimbilio kwangu, akitambua, “Vasudeva ni vyote.” Nafsi kuu kama hiyo ni adimu sana.
+Baada ya kuzaliwa mara nyingi, mtu mwenye maarifa huchukua kimbilio kwangu, akitambua, “Vasudeva ni vyote.” Nafsi kuu kama hiyo ni adimu sana.
 
 ### Maelezo
 
-Vizazi vingi vinatangulia maarifa yanayoelezwa hapa. Mwishoni mwake, mwenye maarifa huchukua kimbilio kwa Krishna akiwa na ufahamu kwamba Vasudeva ni kila kitu. Vasudeva ni jina la Krishna, na tamko hilo linakusanya ulimwengu wote chini ya utambulisho huo. Krishna anaiita nafsi kuu kama hiyo kuwa adimu sana, akirejelea uadimu wa kumjua katika kweli uliotajwa mwanzoni mwa sura.
+Kuzaliwa mara nyingi kunatangulia maarifa yanayoelezwa hapa. Mwishoni mwa kuzaliwa huko, mwenye maarifa huchukua kimbilio kwa Krishna akiwa na ufahamu kwamba Vasudeva ni kila kitu. Vasudeva ni jina la Krishna, na tamko hilo linakusanya ulimwengu wote chini ya utambulisho huo. Krishna anaiita nafsi kuu kama hiyo kuwa adimu sana, akirejelea uadimu wa kumjua kweli uliotajwa mwanzoni mwa sura.
 
 ## 7.20
 
@@ -245,7 +245,7 @@ Lakini tunda la watu hao wenye ufahamu mdogo lina kikomo. Waabudu wa miungu huen
 
 ### Maelezo
 
-Krishna anawaita waabudu hawa watu wenye ufahamu mdogo na zawadi zao kuwa na kikomo. Marudio yao yanalingana na ibada yao: wale wanaoabudu miungu huifikia miungu hiyo, huku waabudu wa Krishna wakimfikia yeye. Hii inafuata uthibitisho wake kwamba yeye pekee huamuru faida zinazopatikana kupitia miungu mingine. Sehemu hii inatofautisha matokeo yao yenye kikomo na kumfikia Krishna mwenyewe.
+Krishna anawaita waabudu hawa watu wenye ufahamu mdogo na zawadi zao kuwa na kikomo. Wanachokifikia kinalingana na ibada yao: wale wanaoabudu miungu huifikia miungu hiyo, huku waabudu wa Krishna wakimfikia yeye. Hii inafuata uthibitisho wake kwamba yeye pekee huamuru faida zinazopatikana kupitia miungu mingine. Sehemu hii inatofautisha matokeo yao yenye kikomo na kumfikia Krishna mwenyewe.
 
 ## 7.24
 
@@ -275,37 +275,37 @@ Ninawajua viumbe waliopita, wale waliopo sasa na wale ambao bado hawajaja, Arjun
 
 ### Maelezo
 
-Krishna anadai maarifa ya kila kiumbe katika wakati uliopita, uliopo na ujao. Dhidi ya maarifa haya ya kina anasema kuwa hakuna anayemjua. Tofauti hii inaendeleza tamko lililotangulia kwamba yoga-māyā inaficha asili yake isiyozaliwa na isiyoharibika kutoka kwa ulimwengu uliodanganyika. Maarifa hutiririka kutoka kwa Bwana kwenda kwa viumbe vyote, huku viumbe hivyo visipomtambua yule anayevijua.
+Krishna anadai maarifa ya kila kiumbe katika wakati uliopita, uliopo na ujao. Dhidi ya maarifa haya yanayojumuisha vyote anasema kuwa hakuna anayemjua. Tofauti hii inaendeleza tamko lililotangulia kwamba yoga-māyā inaficha asili yake isiyozaliwa na isiyoharibika kutoka kwa ulimwengu uliodanganyika. Maarifa hutiririka kutoka kwa Bwana kwenda kwa viumbe vyote, huku viumbe hivyo visipomtambua yule anayevijua.
 
 ## 7.27
 
 ### Maana
 
-Kupitia udanganyifu wa vinyume, uliozaliwa na tamaa na chuki, viumbe vyote huingia katika mkanganyiko wakati wa kuja kwao katika uwepo, kizazi cha Bharata, mteketezaji wa maadui.
+Kupitia upotovu wa ufahamu wa vinyume, uliozaliwa na tamaa na kutopenda, viumbe vyote huingia katika mkanganyiko wakati wa kuja kwao katika uwepo, mzao wa Bharata, mteketezaji wa maadui.
 
 ### Maelezo
 
-Tamaa na chuki huzalisha udanganyifu wa vinyume. Kupitia udanganyifu huo, viumbe vyote huanguka katika mkanganyiko vinapokuja katika uwepo. Raha na maumivu, na kile kinachotamaniwa na kinachochukiwa, hugawanya uzoefu wao. Krishna anaweka udanganyifu huu mwanzoni mwa maisha yenye mwili; aya inayofuata inaeleza wale ambao matendo yao mema na uhuru wao kutoka kwa makosa vinawawezesha kuuepuka.
+Tamaa na kutopenda huzalisha upotovu wa ufahamu wa vinyume. Kupitia upotovu wa ufahamu huo, viumbe vyote huanguka katika mkanganyiko vinapokuja katika uwepo. Raha na maumivu, na kile kinachotamaniwa na kisichopendwa, hugawanya uzoefu wao. Krishna anaweka upotovu wa ufahamu huu mwanzoni mwa maisha yenye mwili; aya inayofuata inaeleza wale ambao matendo yao yenye thawabu na uhuru wao kutoka kwa makosa vinawawezesha kuuepuka.
 
 ## 7.28
 
 ### Maana
 
-Lakini watu wenye matendo mema ambao makosa yao yamefika mwisho, wakiwa huru kutoka kwa udanganyifu wa vinyume, huniabudu kwa azimio thabiti.
+Lakini watu wenye matendo yenye thawabu ambao makosa yao yamefika mwisho, wakiwa huru kutoka kwa upotovu wa ufahamu wa vinyume, huniabudu kwa azimio thabiti.
 
 ### Maelezo
 
-Wale ambao wametenda matendo mema na ambao makosa yao yameisha wamewekwa huru kutoka kwa udanganyifu wa vinyume. Kisha humwabudu Krishna kwa nadhiri thabiti. Aya hii inaunganisha moja kwa moja kuisha kwa makosa, kuachiliwa kutoka kwa udanganyifu na ibada thabiti. Inatoa upande wa pili wa watenda mabaya walioelezwa katika 7.15, ambao maarifa yao yamechukuliwa na māyā na ambao hawachukui kimbilio kwake.
+Wale ambao wametenda matendo yenye thawabu na ambao makosa yao yameisha wamewekwa huru kutoka kwa upotovu wa ufahamu wa vinyume. Kisha humwabudu Krishna kwa nadhiri thabiti. Aya hii inaunganisha moja kwa moja kuisha kwa makosa, kuachiliwa kutoka kwa upotovu wa ufahamu na ibada thabiti. Inatoa upande wa pili wa watenda mabaya walioelezwa katika 7.15, ambao maarifa yao yamechukuliwa na māyā na ambao hawachukui kimbilio kwake.
 
 ## 7.29
 
 ### Maana
 
-Wale wanaojitahidi kupata uhuru kutoka kwa uzee na kifo, wakichukua kimbilio kwangu, huja kumjua Brahman, uhalisia wote wa nafsi na tendo kwa ukamilifu wake.
+Wale wanaojitahidi kupata uhuru kutoka kwa uzee na kifo, wakichukua kimbilio kwangu, huja kuijua Brahman, uhalisia wote wa nafsi na tendo kwa ukamilifu wake.
 
 ### Maelezo
 
-Shauku ya ukombozi sasa inaleta istilahi kadhaa za kitaalamu mbele. Brahman, adhyātma na karma zinataja nyanja za uhalisia ambazo mtafutaji lazima azielewe. Sura inawasilisha kimbilio katika Krishna kama msingi wa uchunguzi huu wa kina. Uzee na kifo vinaunganisha lengo lake na udhaifu wa uwepo wenye mwili, huku upana wa maarifa yaliyoahidiwa ukiandaa ombi la Arjuna la ufafanuzi sahihi zaidi katika sura inayofuata.
+Shauku ya ukombozi sasa inaleta istilahi kadhaa za kitaalamu mbele. Brahman, adhyātma na karma zinataja nyanja za uhalisia ambazo mtafutaji lazima azielewe. Sura inawasilisha kimbilio katika Krishna kama msingi wa uchunguzi huu wa mambo yote hayo. Uzee na kifo vinaunganisha lengo lake na udhaifu wa uwepo wenye mwili, huku upana wa maarifa yaliyoahidiwa ukiandaa ombi la Arjuna la ufafanuzi sahihi zaidi katika sura inayofuata.
 
 ## 7.30
 
@@ -321,4 +321,4 @@ Maarifa ya Krishna yanajumuisha adhibhūta, adhidaiva na adhiyajña: nyanja za v
 
 1. **Bhagavad Gita, Sura ya 7, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST inayozalishwa zinafuata unukuzi wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliofungwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unukuzi wa ndani yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi wa chanzo cha asili haziingizwi. [Chanzo cha Kisanskriti kilichofungwa](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).

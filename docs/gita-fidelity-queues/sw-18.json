@@ -90,7 +90,7 @@
   "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
   "translationSha256BeforeCorrections": "3c2d3f538163b371bb5196b7636aebfbda2c815e87cad8f18f383859c8f57dea",
   "comparedAtSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
-  "correctionsApplied": false,
+  "correctionsApplied": true,
   "countedAsReviewed": false,
   "verificationPassed": false,
   "corrections": [
@@ -737,5 +737,7 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Continue any remaining Swahili full prose comparisons, apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "translationSha256AfterCorrections": "edd5b901079e8221b66aea1dea0c67ea2e182c02ee6358fb1c7c7c89c11d5465",
+  "correctionsAppliedAtCommitBaseline": "38ccee24d6aabfb8df60bd30ddfdf7a7340e14d8"
 }

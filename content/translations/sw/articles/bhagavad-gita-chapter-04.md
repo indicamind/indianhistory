@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Sura ya 4: maarifa yanayobadilisha matendo'
 excerpt: >-
-  Maana asilia na maelezo ya kimuktadha ya aya zote 42 kuhusu kudhihiri kwa
+  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 42 kuhusu kudhihiri kwa
   kiungu, sadaka na maarifa yanayoweka huru.
 scriptureChapterFor: bhagavad-gita
 chapter: 4
@@ -15,17 +15,17 @@ sourceHash: 91a158c0d2cd6862bc85b9fb1b3c494eaa505485e585979d65089d845bac8c34
 
 Krishna anaeleza upokezaji wa kale wa yoga na kudhihiri kwake mwenyewe mara kwa mara ili kuwalinda wema, kuwaangamiza watenda maovu na kusimamisha dharma. Anaeleza tendo na kutotenda, aina mbalimbali za sadaka, na maarifa yanayochoma karma. Arjuna anaagizwa kupata maarifa kutoka kwa wale walioiona kweli na kukata shaka yake.
 
-Kila **Maana** inatafsiri maandishi ya Kisanskriti kwa Kiswahili. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zilizotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zilizotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 4.1
 
 ### Maana
 
-Bwana alisema: Nilimfundisha Vivasvan yoga hii isiyoharibika; Vivasvan alimfundisha Manu, na Manu akamwambia Ikshvaku.
+Bwana alisema: Nilimfundisha Vivasvan yoga hii inayodumu; Vivasvan alimfundisha Manu, na Manu akamwambia Ikshvaku.
 
 ### Maelezo
 
-Krishna anasema alimfundisha Vivasvan, mungu wa jua, yoga hii isiyoweza kuangamizwa. Vivasvan aliipokeza kwa Manu, na Manu kwa Ikshvaku. Kwa hivyo fundisho hili linafuatiliwa kupitia mababu wa kiungu na wa kifalme kabla ya kufundishwa tena kwa Arjuna.
+Krishna anasema alimfundisha Vivasvan, mungu wa jua, yoga hii isiyoangamia. Vivasvan aliipokeza kwa Manu, na Manu kwa Ikshvaku. Kwa hivyo fundisho hili linafuatiliwa kupitia mababu wa kiungu na wa kifalme kabla ya kufundishwa tena kwa Arjuna.
 
 ## 4.2
 
@@ -41,11 +41,11 @@ Ilipokelewa kwa mfuatano kwa njia hii, wahenga wa kifalme waliijua yoga hii. Kat
 
 ### Maana
 
-Yoga hiyo hiyo ya kale nimekufundisha wewe leo, kwa sababu wewe ni mfuasi wangu mwaminifu na rafiki yangu; hii ni siri kuu.
+Yoga hiyo hiyo ya kale nimekufundisha wewe leo, kwa sababu wewe ni mwabudu wangu na rafiki yangu; hii ni siri kuu.
 
 ### Maelezo
 
-Krishna anamfundisha Arjuna yoga hiyo hiyo ya kale kwa sababu Arjuna ni mfuasi wake mwaminifu na rafiki yake. Anaiita siri kuu kuliko zote. Aya inabainisha uhusiano wao kama sababu ya Arjuna kupokea fundisho lililokuwa limepotea kutoka katika mfuatano wa upokezaji.
+Krishna anamfundisha Arjuna yoga hiyo hiyo ya kale kwa sababu Arjuna ni mwabudu wake na rafiki yake. Anaiita siri kuu kuliko zote. Aya inabainisha uhusiano wao kama sababu ya Arjuna kupokea fundisho lililokuwa limepotea kutoka katika mfuatano wa upokezaji.
 
 ## 4.4
 
@@ -71,7 +71,7 @@ Krishna anajibu ndani ya maelezo ya sura kuhusu kuzaliwa kunakorudiwa, huku akib
 
 ### Maana
 
-Ingawa sijazaliwa, nina asili isiyoharibika na ni Bwana wa viumbe, najidhihirisha kupitia nguvu yangu mwenyewe, nikisimamia asili yangu mwenyewe.
+Ingawa sijazaliwa, nina uwepo usioangamia na ni Bwana wa viumbe, najidhihirisha kupitia nguvu yangu mwenyewe, nikisimamia asili yangu mwenyewe.
 
 ### Maelezo
 
@@ -81,7 +81,7 @@ Aya inaweka uhuru wa kiungu sambamba na kudhihiri ulimwenguni. *Ātma-māyā* in
 
 ### Maana
 
-Wakati wowote dharma inapopungua na adharma inapoinuka, uzao wa Bharata, ndipo ninapojidhihirisha mwenyewe.
+Wakati wowote dharma inapopungua na adharma inapoinuka, mzao wa Bharata, ndipo ninapojidhihirisha mwenyewe.
 
 ### Maelezo
 
@@ -175,7 +175,7 @@ Hata wenye busara wamechanganyikiwa kuhusu tendo ni nini na kutotenda ni nini. N
 
 ### Maelezo
 
-Krishna anakiri kwamba uchunguzi wa nje pekee hauamalizi suala hili. Mwendo wa mwili, kujizuia na kushikamana kwa ndani vinaweza kuungana kwa njia tofauti. Hili linafanya tabia ya kimaadili na kiroho ya tendo kuwa ngumu zaidi kuhukumu kuliko mwonekano wake unavyoonyesha. Maelezo yaliyoahidiwa yanahusu uelewa ambao kupitia kwake tendo huacha kufunga, badala ya kuwa tu orodha ya shughuli za kufanya au kuepuka.
+Krishna anakiri kwamba uchunguzi wa nje pekee hauamalizi suala hili. Mwendo wa mwili, kujiepusha na kutenda na kushikamana kwa ndani vinaweza kuungana kwa njia tofauti. Hili linafanya tabia ya kimaadili na kiroho ya tendo kuwa ngumu zaidi kuhukumu kuliko mwonekano wake unavyoonyesha. Maelezo yaliyoahidiwa yanahusu uelewa ambao kupitia kwake tendo huacha kufunga, badala ya kuwa tu orodha ya shughuli za kufanya au kuepuka.
 
 ## 4.17
 
@@ -205,7 +205,7 @@ Wale ambao shughuli zao zote ziko huru na nia zinazoendeshwa na tamaa, na ambao 
 
 ### Maelezo
 
-Shughuli za wenye hekima ziko huru na tamaa na nia zilizoundwa kuzizunguka. Maarifa yanachoma matendo yao kama moto unavyochoma kuni, yakiharibu uwezo wake wa kufunga. Haya ndiyo masharti ambayo kwayo Krishna anamtambua mtu ambaye wenye busara humwita mwenye hekima.
+Shughuli za wenye hekima ziko huru na tamaa na nia zilizoundwa kuzizunguka. Maarifa yanachoma matendo yao kama moto unavyochoma nyenzo za kuendeleza mwako, yakiharibu uwezo wake wa kufunga. Haya ndiyo masharti ambayo kwayo Krishna anamtambua mtu ambaye wenye busara humwita mwenye hekima.
 
 ## 4.20
 
@@ -221,7 +221,7 @@ Mtu huyo ameachilia kushikamana na matunda ya tendo, anaridhika daima na hategem
 
 ### Maana
 
-Akiwa huru na matarajio, akili na nafsi zikiwa zimetawaliwa na umiliki wote ukiwa umeachwa, mtu hapati kosa anapofanya tu yale yanayotunza maisha ya mwili.
+Akiwa huru na matarajio, akili na nafsi zikiwa zimetawaliwa na tabia yote ya kushikilia kwamba vitu ni vyake ikiwa imeachwa, mtu hapati kosa anapofanya tu yale yanayotunza maisha ya mwili.
 
 ### Maelezo
 
@@ -241,7 +241,7 @@ Vyanzo kadhaa vinavyojulikana vya msukosuko vinaletwa pamoja: kupata, tofauti ze
 
 ### Maana
 
-Kwa yule ambaye kushikamana kwake kumeondoka, aliye huru, ambaye akili yake imethibitika katika maarifa na anayetenda kama sadaka, tendo huyeyuka kabisa.
+Kwa yule ambaye kushikamana kwake kumeondoka, aliye huru, ambaye akili yake imeimarika katika maarifa na anayetenda kama sadaka, tendo huyeyuka kabisa.
 
 ### Maelezo
 
@@ -255,7 +255,7 @@ Chombo cha sadaka ni Brahman; sadaka ni Brahman; hutolewa na Brahman katika moto
 
 ### Maelezo
 
-Kila kipengele cha sadaka kinatambuliwa kuwa Brahman: chombo cha kutolea, kitu kinachotolewa, mtendaji, moto na tendo lenyewe. Mtu aliyezama katika tendo kama Brahman anamfikia Brahman. Hii ndiyo maono ya sadaka yanayoelezwa kupitia maarifa.
+Kila kipengele cha sadaka kinatambuliwa kuwa Brahman: chombo cha kutolea, kitu kinachotolewa, mtendaji, moto na tendo lenyewe. Mtu aliyezama katika tendo kama Brahman huifikia Brahman. Hii ndiyo maono ya sadaka yanayoelezwa kupitia maarifa.
 
 ## 4.25
 
@@ -321,17 +321,17 @@ Baadhi hudhibiti chakula chao na kutoa pumzi za uhai katika pumzi za uhai. Krish
 
 ### Maana
 
-Wale wanaoshiriki nektari inayobaki kutokana na sadaka hufikia Brahman wa milele. Kwa asiyetoa sadaka, hata ulimwengu huu hautimizwi; basi itakuwaje mwingine, mbora wa Wakuru?
+Wale wanaokula nektari inayobaki kutokana na sadaka hufikia Brahman ya milele. Kwa asiyetoa sadaka, hata ulimwengu huu hautimizwi; basi itakuwaje mwingine, mbora wa Wakuru?
 
 ### Maelezo
 
-Wale wanaokula nektari inayobaki baada ya sadaka humfikia Brahman wa milele. Krishna anamnyima hata ulimwengu huu mtu asiyefanya sadaka na anauliza jinsi mtu kama huyo angeweza kufikia ulimwengu mwingine. Sadaka inaonyeshwa kuwa muhimu kwa mafanikio ya kidunia na ya ulimwengu mwingine.
+Wale wanaokula nektari inayobaki baada ya sadaka huifikia Brahman ya milele. Krishna anamnyima hata ulimwengu huu mtu asiyefanya sadaka na anauliza jinsi mtu kama huyo angeweza kufikia ulimwengu mwingine. Sadaka inaonyeshwa kuwa muhimu kwa mafanikio ya kidunia na ya ulimwengu mwingine.
 
 ## 4.32
 
 ### Maana
 
-Hivyo aina nyingi za sadaka zimeenezwa katika ufunuo mtakatifu. Zijueni zote kuwa zinatokana na tendo; kwa kuzielewa namna hii, utawekwa huru.
+Hivyo aina nyingi za sadaka zimeenezwa katika ufunuo mtakatifu. Zijue zote kuwa zinatokana na tendo; kwa kuzielewa namna hii, utawekwa huru.
 
 ### Maelezo
 
@@ -365,7 +365,7 @@ Ukijua hili, hutaanguka tena katika mkanganyiko kama huo, Pandava. Kupitia kwalo
 
 ### Maelezo
 
-Maarifa yanayopokelewa kutoka kwa walimu yanaondoa udanganyifu unaomtesa Arjuna. Kupitia kwayo ataona viumbe vyote ndani ya nafsi na kisha ndani ya Krishna. Krishna anaahidi maono ya uhusiano kati ya viumbe, nafsi na yeye mwenyewe, pamoja na uhuru kutokana na mkanganyiko unaojirudia.
+Maarifa yanayopokelewa kutoka kwa walimu yanaondoa upotovu wa ufahamu unaomtesa Arjuna. Kupitia kwayo ataona viumbe vyote ndani ya nafsi na kisha ndani ya Krishna. Krishna anaahidi maono ya uhusiano kati ya viumbe, nafsi na yeye mwenyewe, pamoja na uhuru kutokana na mkanganyiko unaojirudia.
 
 ## 4.36
 
@@ -381,11 +381,11 @@ Maarifa yanalinganishwa na chelezo kinachombeba mtu kuvuka dhambi zote. Krishna 
 
 ### Maana
 
-Kama moto uwakao unavyogeuza kuni kuwa majivu, Arjuna, ndivyo moto wa maarifa unavyogeuza matendo yote kuwa majivu.
+Kama moto uwakao unavyogeuza nyenzo za kuendeleza mwako kuwa majivu, Arjuna, ndivyo moto wa maarifa unavyogeuza matendo yote kuwa majivu.
 
 ### Maelezo
 
-Taswira ya moto inarudi kutoka 4.19 ikiwa na nguvu yake ya kubadilisha ikitajwa wazi. Kuni huacha kufanya kazi kama kuni mara zinapoteketezwa; vivyo hivyo, maarifa huharibu uwezo wa kufunga unaohusishwa na tendo katika hoja hii. Aya inahusu utambuzi unaoendelezwa katika sura nzima, ikiwa ni pamoja na kuachilia umiliki wa kibinafsi. Lugha yake inaeleza ni kwa nini Krishna anapa maarifa nafasi kuu miongoni mwa aina nyingi za sadaka.
+Taswira ya moto inarudi kutoka 4.19 ikiwa na nguvu yake ya kubadilisha ikitajwa wazi. Nyenzo za kuendeleza mwako huacha kufanya kazi kama nyenzo za mwako mara zinapoteketezwa; vivyo hivyo, maarifa huharibu uwezo wa kufunga unaohusishwa na tendo katika hoja hii. Aya inahusu utambuzi unaoendelezwa katika sura nzima, ikiwa ni pamoja na kuachilia madai ya umiliki yanayojikita katika "mimi". Lugha yake inaeleza ni kwa nini Krishna anapa maarifa nafasi kuu miongoni mwa aina nyingi za sadaka.
 
 ## 4.38
 
@@ -431,7 +431,7 @@ Matendo hayamfungi mtu ambaye ameyaacha kupitia yoga, amekata shaka kwa maarifa 
 
 ### Maana
 
-Kwa hiyo kata, kwa upanga wa maarifa, shaka hii moyoni mwako iliyotokana na ujinga. Simama katika yoga na uinuke, uzao wa Bharata.
+Kwa hiyo kata, kwa upanga wa maarifa, shaka hii moyoni mwako iliyotokana na ujinga. Simama katika yoga na uinuke, mzao wa Bharata.
 
 ### Maelezo
 
@@ -441,6 +441,6 @@ Krishna anamwamuru Arjuna akate shaka iliyozaliwa na ujinga kwa upanga wa maarif
 
 1. **Bhagavad Gita, Sura ya 4, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na unukuzi wake wa IAST uliozalishwa vinafuata maandishi ya Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, yaliyofungwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya ndani ya unukuzi yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi wa chanzo cha awali haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya IV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya IV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya IV](https://sacred-texts.com/book/the-bhagavadgita/chapter-iv).
 
 3. **Shankara na Ramanuja, ufafanuzi wa Kisanskriti kuhusu Bhagavad Gita 4.6.** Maelezo yao yanatofautisha kudhihiri kwa kiungu na kuzaliwa kwa kawaida kunakoshurutishwa na karma huku yakitofautiana kuhusu asili yake halisi. Ulinganisho katika 4.6 unategemea ufafanuzi wao wa Kisanskriti, badala ya kurudia ufafanuzi wa kisasa. [Ufafanuzi wa kimapokeo](https://www.bhagavadgita.eu/en/?p=3033).

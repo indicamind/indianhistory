@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Sura ya 12: ibada, mazoezi na sifa za mja'
 excerpt: >-
-  Ufafanuzi asilia wa maana na maelezo ya kimuktadha ya aya zote 20 kuhusu
+  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 20 kuhusu
   ibada, uwezo tofauti wa kufanya mazoezi na mwenendo wa maisha ya ibada.
 scriptureChapterFor: bhagavad-gita
 chapter: 12
@@ -13,19 +13,19 @@ textSourceHash: ca7621bcd1196190e08586bcfcd3b02cb299d4f902d1c07eb4d303d6849922f2
 sourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1
 ---
 
-Arjuna anauliza kama waja wa Krishna au waabudu wa uhalisia usioweza kuharibika na usioonekana ndio waliokamilika zaidi katika yoga. Krishna anatoa uamuzi wake, anaeleza ugumu wa njia isiyoonekana, na anawasilisha mazoezi yanayofuatana ya umakini, mazoezi ya kurudiarudia, matendo yaliyotolewa kwake na kuacha matunda ya matendo. Kisha anaorodhesha sifa za waja anaowapenda.
+Arjuna anauliza kama waja wa Krishna au waabudu wa uhalisia usioweza kuharibika na usiodhihirika ndio waliokamilika zaidi katika yoga. Krishna anatoa uamuzi wake, anaeleza ugumu wa njia isiyodhihirika, na anawasilisha mazoezi yanayofuatana ya umakini, mazoezi ya kurudiarudia, matendo yaliyotolewa kwake na kuacha matunda ya matendo. Kisha anaorodhesha sifa za waja anaowapenda.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 12.1
 
 ### Maana
 
-Arjuna alisema: Wale waja wanaobaki wameungana nawe daima na kukuabudu wewe, na wale wanaoabudu uhalisia usioweza kuharibika na usioonekana: ni wepi kati yao walio wajuzi waliokamilika zaidi wa yoga?
+Arjuna alisema: Wale waja wanaobaki wameungana nawe daima na kukuabudu wewe, na wale wanaoabudu uhalisia usioweza kuharibika na usiodhihirika: ni wepi kati yao walio wajuzi waliokamilika zaidi wa yoga?
 
 ### Maelezo
 
-Arjuna anauliza ni waabudu wepi walio wajuzi bora wa yoga: wale wanaojitoa daima kwa Krishna au wale wanaoabudu uhalisia usioweza kuharibika na usioonekana. Swali hili linafuata maono ya Sura ya 11 na amri ya kujitoa kwa Krishna. Utambulisho wa kitu hicho kisichoonekana unaelezwa kwa namna tofauti na wafafanuzi wa kimapokeo, kama ilivyobainishwa katika 12.3.
+Arjuna anauliza ni waabudu wepi walio wajuzi bora wa yoga: wale wanaojitoa daima kwa Krishna au wale wanaoabudu uhalisia usioweza kuharibika na usiodhihirika. Swali hili linafuata maono ya Sura ya 11 na amri ya kujitoa kwa Krishna. Utambulisho wa kitu hicho kisichodhihirika unaelezwa kwa namna tofauti na wafafanuzi wa kimapokeo, kama ilivyobainishwa katika 12.3.
 
 ## 12.2
 
@@ -41,11 +41,11 @@ Krishna anawataja wale wanaoweka akili zao kwake, wanaomwabudu mfululizo na weny
 
 ### Maana
 
-Wale wanaoabudu uhalisia usioweza kuharibika, usioweza kuelezewa, usioonekana, unaoenea kila mahali, usioweza kufikirika, usiobadilika, usiotikisika na ulio thabiti—
+Wale wanaoabudu uhalisia usioweza kuharibika, usioweza kuelezewa, usiodhihirika, unaoenea kila mahali, usioweza kufikirika, usiobadilika, usiosogea na ulio thabiti—
 
 ### Maelezo
 
-Kitu kinachoabudiwa kinaelezwa kuwa hakiwezi kuharibika, hakiwezi kuelezewa, hakionekani, kinaenea kila mahali, hakiwezi kufikirika, hakibadiliki, hakitikisiki na ni thabiti. Shankara anakitambulisha hiki na Brahman asiyeonekana; Ramanuja anasoma kifungu hiki kama tafakuri ya nafsi iliyotengwa na maada. Sentensi inaendelea katika 12.4 ikieleza nidhamu na mafanikio ya wafuasi hao. [3]
+Kitu kinachoabudiwa kinaelezwa kuwa hakiwezi kuharibika, hakiwezi kuelezewa, hakijadhihirika, kinaenea kila mahali, hakiwezi kufikirika, hakibadiliki, hakisogei na ni thabiti. Shankara anakitambulisha hiki na Brahman isiyodhihirika; Ramanuja anasoma kifungu hiki kama tafakuri ya nafsi iliyo tofauti na maada. Sentensi inaendelea katika 12.4 ikieleza nidhamu ya wafuasi hao na kufikia kwao lengo. [3]
 
 ## 12.4
 
@@ -61,11 +61,11 @@ Wale wanaoabudu kisichoharibika wanadhibiti milango yao yote ya fahamu, wanadumi
 
 ### Maana
 
-Ugumu ni mkubwa zaidi kwa wale ambao akili zao zimeshikamana na kisichoonekana. Lengo lisiloonekana hufikiwa kwa shida na watu wenye miili.
+Ugumu ni mkubwa zaidi kwa wale ambao akili zao zimeshikamana na kisichodhihirika. Lengo lisilodhihirika hufikiwa kwa shida na watu wenye miili.
 
 ### Maelezo
 
-Krishna anasema kuwa njia isiyoonekana ina ugumu mkubwa zaidi kwa watu wenye miili. Shida hiyo inatajwa mara mbili: akili zao zimeshikamana na kisichoonekana, na kufikia lengo hilo ni vigumu kwa wale walio na miili. Aya hii inaeleza tofauti na waja waliosifiwa kuwa wameungana kikamilifu zaidi katika 12.2.
+Krishna anasema kuwa njia isiyodhihirika ina ugumu mkubwa zaidi kwa watu wenye miili. Shida hiyo inatajwa mara mbili: akili zao zimeshikamana na kisichodhihirika, na kufikia lengo hilo ni vigumu kwa wale walio na miili. Aya hii inaeleza tofauti na waja waliosifiwa kuwa wameungana kikamilifu zaidi katika 12.2.
 
 ## 12.6
 
@@ -81,7 +81,7 @@ Krishna anawaeleza waja wanaokabidhi matendo yao yote kwake, wanaomchukulia kuwa
 
 ### Maana
 
-—kwa ajili yao, ambao umakini wao umewekwa kwangu, mimi huwa mwokozi wa haraka kutoka katika bahari ya uhai wa kifo, ewe Partha.
+—kwa ajili yao, ambao umakini wao umewekwa kwangu, hivi karibuni mimi huwa mwokozi wao kutoka katika bahari ya maisha yanayokabiliwa na kifo, ewe Partha.
 
 ### Maelezo
 
@@ -91,11 +91,11 @@ Kwa waja walioelezwa katika 12.6, Krishna anaahidi kuwa mwokozi kutoka katika ba
 
 ### Maana
 
-Weka akili yako kwangu peke yangu; imarisha uelewa wako kwangu. Baada ya hapo utakaa ndani yangu peke yangu: juu ya hili hakuna shaka.
+Weka akili yako kwangu peke yangu; imarisha uelewa wako kwangu. Baada ya hapo utakaa ndani yangu mimi pekee: juu ya hili hakuna shaka.
 
 ### Maelezo
 
-Krishna anamwamuru Arjuna kuweka akili na uelewa wake kwake peke yake. Anaahidi kuwa baada ya hapo Arjuna atakaa ndani yake, akiongeza kuwa hakuna shaka juu ya hili. Kuweka fikra na utambuzi kwa Krishna kunawasilishwa kama zoezi linaloleta mafanikio hayo.
+Krishna anamwamuru Arjuna kuweka akili na uelewa wake kwake peke yake. Anaahidi kuwa baada ya hapo Arjuna atakaa ndani yake, akiongeza kuwa hakuna shaka juu ya hili. Kuweka fikra na utambuzi kwa Krishna kunawasilishwa kama zoezi linaloleta kufikia huko.
 
 ## 12.9
 
@@ -131,21 +131,21 @@ Kama Arjuna hawezi kutekeleza hata maagizo yaliyotangulia, anapaswa kukimbilia k
 
 ### Maana
 
-Maarifa ni bora kuliko mazoezi ya kurudiarudia; tafakuri ni ya juu kuliko maarifa; kuacha matunda ya matendo ni kwa juu kuliko tafakuri. Amani hufuata mara moja kutokana na kuacha.
+Maarifa ni bora kuliko mazoezi ya kurudiarudia; tafakuri ni ya juu kuliko maarifa; kuacha matunda ya matendo ni kwa kiwango cha juu kuliko tafakuri. Amani hufuata mara moja kutokana na kuacha.
 
 ### Maelezo
 
-Krishna anapanga maarifa juu ya mazoezi ya kurudiarudia, tafakuri juu ya maarifa, na kuacha matunda ya matendo juu ya tafakuri; amani hufuata mara moja baada ya kuacha. Shankara anasoma hili kama sifa ya kuacha matunda kwa mtu asiyeweza kudumisha nidhamu zilizotangulia. Ramanuja anaeleza tendo lisilo na mshikamano kuwa maandalizi ya maarifa na tafakuri ambazo bado hazijazoelewa. Mpangilio uliotajwa na maelezo haya tofauti ya mfuatano wake vyote vimehifadhiwa. [3]
+Krishna anapanga maarifa juu ya mazoezi ya kurudiarudia, tafakuri juu ya maarifa, na kuacha matunda ya matendo juu ya tafakuri; amani hufuata mara moja baada ya kuacha. Shankara anasoma hili kama sifa ya kuacha matunda kwa mtu asiyeweza kudumisha nidhamu zilizotangulia. Ramanuja anaeleza tendo lisilo na mshikamano kuwa maandalizi ya maarifa na tafakuri ambazo mtu bado hajazimudu. Mpangilio uliotajwa na maelezo haya tofauti ya mfuatano wake vyote vimehifadhiwa. [3]
 
 ## 12.13
 
 ### Maana
 
-Yule asiyemchukia kiumbe yeyote, aliye rafiki na mwenye huruma, asiye na umiliki wala ubinafsi, aliye sawa katika mateso na furaha, na mwenye kusamehe—
+Yule asiyemchukia kiumbe yeyote, aliye rafiki na mwenye huruma, asiye na tabia ya kudai vitu kuwa vyake wala hisia ya mimi, aliye sawa katika mateso na furaha, na mwenye kusamehe—
 
 ### Maelezo
 
-Krishna anaanza kuorodhesha sifa za mja anayependwa naye. Mtu kama huyo hamchukii kiumbe yeyote, ni rafiki na mwenye huruma, hana umiliki wala ubinafsi, hubaki sawa katika raha na maumivu, na ni mwenye kusamehe. Maelezo yanaendelea katika 12.14, ambapo kujitoa kwa Krishna kunaongezwa kwenye sifa hizi.
+Krishna anaanza kuorodhesha sifa za mja anayependwa naye. Mtu kama huyo hamchukii kiumbe yeyote, ni rafiki na mwenye huruma, hana tabia ya kudai vitu kuwa vyake wala hisia ya mimi, hubaki sawa katika raha na maumivu, na ni mwenye kusamehe. Maelezo yanaendelea katika 12.14, ambapo kujitoa kwa Krishna kunaongezwa kwenye sifa hizi.
 
 ## 12.14
 
@@ -161,31 +161,31 @@ Mja ameridhika daima, ana nidhamu katika yoga, anajidhibiti na ni thabiti katika
 
 ### Maana
 
-Yule ambaye kupitia kwake ulimwengu hautaabiki na yeye hataabiki na ulimwengu, aliye huru kutokana na furaha ya kupindukia, chuki, hofu na msukosuko, anapendwa nami.
+Yule ambaye kupitia kwake ulimwengu hautaabiki na yeye hataabiki na ulimwengu, aliye huru kutokana na shangwe, kinyongo, hofu na msukosuko, anapendwa nami.
 
 ### Maelezo
 
-Mja hausumbui ulimwengu wala hasumbuliwi nao. Mtu kama huyo yuko huru kutokana na msisimko wa kupindukia, kutovumilia, hofu na msukosuko. Krishna anasema kuwa mtu huyu anapendwa naye. Aya hii inaeleza uhuru kutokana na usumbufu katika pande zote mbili: kile mtu anachosababisha kwa wengine na kile anachopata kutoka kwao.
+Mja hausumbui ulimwengu wala hasumbuliwi nao. Mtu kama huyo yuko huru kutokana na shangwe, kutovumilia, hofu na msukosuko. Krishna anasema kuwa mtu huyu anapendwa naye. Aya hii inaeleza uhuru kutokana na usumbufu katika pande zote mbili: kile mtu anachosababisha kwa wengine na kile anachopata kutoka kwao.
 
 ## 12.16
 
 ### Maana
 
-Mja asiye na madai, msafi, mwenye uwezo, asiye na upendeleo na asiyefadhaika, na anayeacha shughuli zote za kuanzisha mambo, anapendwa nami.
+Mja asiye na madai, msafi, mwenye uwezo, asiye na upendeleo na asiyefadhaika, na anayeachilia shughuli zote, anapendwa nami.
 
 ### Maelezo
 
-Krishna anamwita mpendwa mja asiye na matarajio, msafi, mwenye uwezo, asiye na upendeleo, asiye na dhiki na aliyeacha shughuli zote za kuanzisha mambo. Kila sifa inatajwa kama sehemu ya maelezo yaleyale. Kuacha shughuli kunajumuishwa pamoja na usafi, uwezo na uhuru kutokana na madai binafsi.
+Krishna anamwita mpendwa mja asiye na matarajio, msafi, mwenye uwezo, asiye na upendeleo, asiye na dhiki na aliyeachilia shughuli zote. Kila sifa inatajwa kama sehemu ya maelezo yaleyale. Kuacha shughuli kunajumuishwa pamoja na usafi, uwezo na uhuru kutokana na madai binafsi.
 
 ## 12.17
 
 ### Maana
 
-Mja asiyeshangilia kupita kiasi wala kuchukia, asiyehuzunika wala kutamani, na anayeacha mema na mabaya, anapendwa nami.
+Mja asiyeshangilia wala kuchukia, asiyehuzunika wala kutamani, na anayeacha mema na mabaya, anapendwa nami.
 
 ### Maelezo
 
-Mja hafurahii kupita kiasi wala hachukii, hahuzuniki wala hatamani, na huacha mema na mabaya. Krishna anasema kuwa mtu mwenye sifa hizi na ibada anapendwa naye.
+Mja hafurahii wala hachukii, hahuzuniki wala hatamani, na huacha mema na mabaya. Krishna anasema kuwa mtu mwenye sifa hizi na ibada anapendwa naye.
 
 ## 12.18
 
@@ -221,6 +221,6 @@ Krishna anawaita wale wanaofuata dharma hii, iliyoelezwa kama mfano wa nekta, ku
 
 1. **Bhagavad Gita, Sura ya 12, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST yake iliyozalishwa zinafuata unakili wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unakili wa ndani yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa za chanzo cha awali na ufafanuzi haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XII.** Ulinganisho ulio katika milki ya umma kwa mfuatano na msamiati wa sura. Maana na maelezo yaliyo juu ni maandishi asilia yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XII.** Ulinganisho ulio katika milki ya umma kwa mfuatano na msamiati wa sura. Maana na maelezo yaliyo juu yanatafsiri maandishi asilia ya Kiingereza yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).
 
-3. **Shankara na Ramanuja, ufafanuzi asilia wa Kisanskriti kuhusu Sura ya 12.** Utambulisho wao unaotofautiana kuhusu kisichoonekana katika 12.1–4 unatoa taarifa kwa maelezo ya tafsiri katika 12.3; ulinganisho wa kivitendo wa sura unasomwa katika mfuatano wake wa moja kwa moja. Tafsiri za kisasa kwenye tovuti ya utafiti hazinakiliwi. [Ufafanuzi asilia na maandishi ya sura](https://www.bhagavadgita.eu/en/?cat=13); [Ufafanuzi wa Kisanskriti kuhusu 12.12](https://www.bhagavadgita.eu/en/?p=4718).
+3. **Shankara na Ramanuja, ufafanuzi asilia wa Kisanskriti kuhusu Sura ya 12.** Utambulisho wao unaotofautiana kuhusu kisichodhihirika katika 12.1–4 unatoa taarifa kwa maelezo ya tafsiri katika 12.3; ulinganisho wa kivitendo wa sura unasomwa katika mfuatano wake wa moja kwa moja. Tafsiri za kisasa kwenye tovuti ya utafiti hazinakiliwi. [Ufafanuzi asilia na maandishi ya sura](https://www.bhagavadgita.eu/en/?cat=13); [Ufafanuzi wa Kisanskriti kuhusu 12.12](https://www.bhagavadgita.eu/en/?p=4718).

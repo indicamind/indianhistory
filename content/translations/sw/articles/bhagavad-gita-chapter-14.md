@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Sura ya 14: nyuzi tatu za maumbile'
 excerpt: >-
-  Ufafanuzi asilia wa maana na maelezo ya kila aya katika muktadha wake
+  Tafsiri ya Kiswahili ya maana na maelezo ya Kiingereza yaliyoandikwa upya kwa kila aya katika muktadha wake
   kuhusu sifa za maumbile na uhuru wa kuzivuka.
 scriptureChapterFor: bhagavad-gita
 chapter: 14
@@ -15,7 +15,7 @@ sourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d
 
 Krishna anaeleza jinsi sattva, rajas na tamas zinavyotokana na maumbile na kuifunga nafsi iliyomo mwilini isiyoangamia. Anatofautisha athari zake katika mwenendo, maarifa na kuzaliwa upya, kisha anaeleza kuachiliwa kutoka kwa gunas. Arjuna anauliza jinsi ya kumtambua yule aliyevuka sifa hizo. Krishna anajibu kwa kutaja sifa za mtu huyo na ibada isiyoyumba kwake.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 14.1
 
@@ -41,21 +41,21 @@ Wale wanaotegemea maarifa haya wanafikia *sadharmya*, kufanana na asili ya Krish
 
 ### Maana
 
-Brahman mkuu ni tumbo langu la uzazi; ndani yake ninaweka mbegu. Kutokana na hilo hutokea kuzaliwa kwa viumbe vyote, Bharata.
+Brahman kuu ni tumbo langu la uzazi; ndani yake ninaweka mbegu. Kutokana na hilo hutokea kuzaliwa kwa viumbe vyote, Bharata.
 
 ### Maelezo
 
-“Brahman mkuu” ni maumbile yanayozaa, ambamo Krishna anaweka mbegu ya viumbe. Maumbile ni tumbo la uzazi, ilhali Krishna anaanzisha uzalishaji wa uhai uliomo mwilini ndani yake. Viumbe vyote hutokana na muungano huu. Aya inayofuata inapanua maelezo hayo hayo kwa kila umbo linalotokana na kila aina ya tumbo la uzazi.
+“Brahman kuu” ni maumbile yanayozaa, ambamo Krishna anaweka mbegu ya viumbe. Maumbile ni tumbo la uzazi, ilhali Krishna anaanzisha uzalishaji wa uhai uliomo mwilini ndani yake. Viumbe vyote hutokana na muungano huu. Aya inayofuata inapanua maelezo hayo hayo kwa kila umbo linalotokana na kila aina ya tumbo la uzazi.
 
 ## 14.4
 
 ### Maana
 
-Maumbo yoyote yanayojitokeza katika matumbo yote ya uzazi, mwana wa Kunti, Brahman mkuu ni tumbo lao la uzazi, na mimi ni baba anayetoa mbegu.
+Maumbo yoyote yanayojitokeza katika matumbo yote ya uzazi, mwana wa Kunti, Brahman kuu ni tumbo lao la uzazi, na mimi ni baba anayetoa mbegu.
 
 ### Maelezo
 
-Krishna anajiita baba mtoa mbegu wa maumbo yote yaliyo mwilini, na Brahman mkuu kuwa tumbo lao la pamoja. Kauli hii inajumuisha kila aina ya kiumbe, licha ya tofauti katika namna zao za kuzaliwa. Maumbile hutoa tumbo la uzazi wanakojitokeza; Krishna hutoa mbegu. Sifa tatu zinazoelezwa baadaye ni za maumbile hayo.
+Krishna anajiita baba mtoa mbegu wa maumbo yote yaliyo mwilini, na Brahman kuu kuwa tumbo lao la pamoja. Kauli hii inajumuisha kila aina ya kiumbe, licha ya tofauti katika namna zao za kuzaliwa. Maumbile hutoa tumbo la uzazi wanakojitokeza; Krishna hutoa mbegu. Sifa tatu zinazoelezwa baadaye ni za maumbile hayo.
 
 ## 14.5
 
@@ -65,7 +65,7 @@ Sattva, rajas na tamas ni sifa zilizozaliwa na maumbile. Zinafunga nafsi iliyomo
 
 ### Maelezo
 
-Sattva, rajas na tamas ni sifa tatu zilizozaliwa na maumbile. Zinaifunga nafsi isiyoangamia kwenye uwepo wa kimwili. Aya zinazofuata zinatofautisha vifungo vyake: sattva hufunga kupitia furaha na maarifa, rajas kupitia tendo, na tamas kupitia uzembe, uvivu na usingizi. Kutokuangamia kwa nafsi pekee hakuiweki huru kutokana na mshikamano huu.
+Sattva, rajas na tamas ni sifa tatu zilizozaliwa na maumbile. Zinaifunga nafsi isiyoangamia kwenye uwepo wa kimwili. Aya zinazofuata zinatofautisha vifungo vya sifa hizo: sattva hufunga kupitia furaha na maarifa, rajas kupitia tendo, na tamas kupitia uzembe, uvivu na usingizi. Kutokuangamia kwa nafsi pekee hakuiweki huru kutokana na mshikamano huu.
 
 ## 14.6
 
@@ -141,31 +141,31 @@ Rajas iliyoongezeka hutoa ulafi, shughuli, kuanzisha kazi, kutotulia na tamaa. I
 
 ### Maana
 
-Kukosekana kwa mwanga, kutotenda, uzembe na udanganyifu huzuka tamas inapoongezeka, mzao wa Kuru.
+Kukosekana kwa mwanga, kutotenda, uzembe na upotovu wa ufahamu huzuka tamas inapoongezeka, mzao wa Kuru.
 
 ### Maelezo
 
-Tamas iliyoongezeka hutoa kukosekana kwa mwanga, kutotenda, uzembe na udanganyifu. Ishara hizi zinatokana na asili yake katika ujinga na nguvu yake ya kuficha maarifa. Zinatofautiana na mwanga wa sattva na shughuli zisizotulia za rajas. Krishna anazitaja kama athari zinazoonekana ambazo kupitia kwazo utawala wa tamas unaweza kutambuliwa.
+Tamas iliyoongezeka hutoa kukosekana kwa mwanga, kutotenda, uzembe na upotovu wa ufahamu. Ishara hizi zinatokana na asili yake katika ujinga na nguvu yake ya kuficha maarifa. Zinatofautiana na mwanga wa sattva na shughuli zisizotulia za rajas. Krishna anazitaja kama athari zinazoonekana ambazo kupitia kwazo utawala wa tamas unaweza kutambuliwa.
 
 ## 14.14
 
 ### Maana
 
-Mwenye mwili anapokufa wakati sattva inatawala, mtu huyo hufikia ulimwengu safi wa wale wanaojua kilicho juu kabisa.
+Mwenye mwili anapokufa wakati sattva inatawala, mtu huyo hufikia malimwengu safi ya wale wanaojua kilicho juu kabisa.
 
 ### Maelezo
 
-Ikiwa sattva inatawala wakati wa kifo, nafsi iliyomo mwilini hufikia ulimwengu safi wa wale wanaojua kilicho juu kabisa. Hivyo hali wakati wa kifo huamua mahali pa kwenda baada ya kifo. Hili ni tokeo zuri la sattva, lakini ahadi kuu ya sura hii ni uhuru kutokana na kuzaliwa na kifo kwa kuzivuka sifa zote tatu.
+Ikiwa sattva inatawala wakati wa kifo, nafsi iliyomo mwilini hufikia malimwengu safi ya wale wanaojua kilicho juu kabisa. Hivyo hali wakati wa kifo huamua mahali pa kwenda baada ya kifo. Hili ni tokeo zuri la sattva, lakini ahadi kuu ya sura hii ni uhuru kutokana na kuzaliwa na kifo kwa kuzivuka sifa zote tatu.
 
 ## 14.15
 
 ### Maana
 
-Akifa katika rajas, mtu huzaliwa miongoni mwa wale walioshikamana na tendo; akifa katika tamas, mtu huzaliwa katika aina za kuzaliwa zilizopotoka.
+Akifa katika rajas, mtu huzaliwa miongoni mwa wale walioshikamana na tendo; akifa katika tamas, mtu huzaliwa katika aina za kuzaliwa zenye ufahamu uliopotoka.
 
 ### Maelezo
 
-Kifo chini ya utawala wa rajas huongoza kwenye kuzaliwa miongoni mwa wale walioshikamana na tendo. Kifo chini ya tamas huongoza kwenye kuzaliwa miongoni mwa viumbe waliopotoka. Kwa hiyo sifa hizo huamua miili inayofuata pamoja na mwenendo katika maisha ya sasa. Krishna anaunganisha sifa inayotawala wakati wa kifo na aina ya maisha yanayofuata.
+Kifo chini ya utawala wa rajas huongoza kwenye kuzaliwa miongoni mwa wale walioshikamana na tendo. Kifo chini ya tamas huongoza kwenye kuzaliwa miongoni mwa viumbe wenye ufahamu uliopotoka. Kwa hiyo sifa hizo huamua miili inayofuata pamoja na mwenendo katika maisha ya sasa. Krishna anaunganisha sifa inayotawala wakati wa kifo na aina ya maisha yanayofuata.
 
 ## 14.16
 
@@ -181,11 +181,11 @@ Tendo jema hutoa tunda safi la kisattva. Rajas hutoa mateso, na tamas hutoa ujin
 
 ### Maana
 
-Kutoka kwa sattva huja maarifa; kutoka kwa rajas huja ulafi; na kutoka kwa tamas huja uzembe, udanganyifu na ujinga.
+Kutoka kwa sattva huja maarifa; kutoka kwa rajas huja ulafi; na kutoka kwa tamas huja uzembe, upotovu wa ufahamu na ujinga.
 
 ### Maelezo
 
-Maarifa hutokana na sattva, ulafi kutoka kwa rajas, na uzembe, udanganyifu na ujinga kutoka kwa tamas. Athari hizi hutambulisha sifa mbalimbali zinazofanya kazi. Sattva huangaza, rajas husukuma kujikusanyia, na tamas huficha maarifa. Aya inayofuata inaeleza hatima za juu, kati na chini zinazohusiana na maisha chini ya ushawishi wake mtawalia.
+Maarifa hutokana na sattva, ulafi kutoka kwa rajas, na uzembe, upotovu wa ufahamu na ujinga kutoka kwa tamas. Athari hizi hutambulisha sifa mbalimbali zinazofanya kazi. Sattva huangaza, rajas husukuma kujikusanyia, na tamas huficha maarifa. Aya inayofuata inaeleza hatima za juu, kati na chini zinazohusiana na maisha chini ya ushawishi wake mtawalia.
 
 ## 14.18
 
@@ -215,7 +215,7 @@ Kwa kuzivuka sifa hizi tatu zinazoleta mwili, nafsi iliyomo mwilini huachiliwa k
 
 ### Maelezo
 
-Sifa hizo tatu huzalisha uwepo wa kimwili. Kuzivuka huiweka huru nafsi iliyomo mwilini kutokana na mateso ya kuzaliwa, kifo na uzee na kuleta kutokufa. Krishna anaeleza ukombozi kama kuachiliwa kutoka katika mzunguko mzima unaotawaliwa na sifa za maumbile. Arjuna anafuata kwa kuuliza kuhusu ishara, mwenendo na mafanikio ya yule aliyevuka sifa hizo.
+Sifa hizo tatu huzalisha uwepo wa kimwili. Kuzivuka huiweka huru nafsi iliyomo mwilini kutokana na mateso ya kuzaliwa, kifo na uzee na kuleta kutokufa. Krishna anaeleza ukombozi kama kuachiliwa kutoka katika mzunguko mzima unaotawaliwa na sifa za maumbile. Arjuna anafuata kwa kuuliza kuhusu ishara na mwenendo wa yule aliyevuka sifa hizo, na kufikia kwake hali hiyo.
 
 ## 14.21
 
@@ -231,11 +231,11 @@ Arjuna anauliza maswali matatu kuhusu mtu aliyevuka sifa hizo: ni ishara zipi zi
 
 ### Maana
 
-Bwana alisema: Yule asiyekuchukia mwanga, shughuli wala udanganyifu vinapozuka, na asiyevitamani vinapokoma, Pandava—
+Bwana alisema: Yule asiyechukia mwanga, shughuli wala upotovu wa ufahamu vinapozuka, na asiyevitamani vinapokoma, Pandava—
 
 ### Maelezo
 
-Mtu aliye juu ya sifa hizo hachukii dhihirisho lake linapozuka wala halitamani linapotoweka. Mwanga hutaja athari ya sattva, shughuli hutaja athari ya rajas, na udanganyifu hutaja athari ya tamas. Uhuru kutokana na chuki na tamaa kuelekea sifa zote tatu ndiyo ishara ya kwanza ambayo Krishna anatoa ya kuzivuka.
+Mtu aliye juu ya sifa hizo hachukii madhihirisho ya sifa hizo yanapozuka wala hayatamani yanapotoweka. Mwanga hutaja athari ya sattva, shughuli hutaja athari ya rajas, na upotovu wa ufahamu hutaja athari ya tamas. Uhuru kutokana na kutopenda na tamaa kuelekea sifa zote tatu ndiyo ishara ya kwanza ambayo Krishna anatoa ya kuzivuka.
 
 ## 14.23
 
@@ -261,11 +261,11 @@ Mtu huyo ameimarika katika nafsi na hubaki sawa katika raha na maumivu. Udongo, 
 
 ### Maana
 
-Yule aliye sawa katika heshima na fedheha, aliye sawa kuelekea pande za rafiki na adui, na aliyeacha mipango yote inayoongozwa na ubinafsi husemwa kuwa amezivuka sifa hizo.
+Yule aliye sawa katika heshima na fedheha, aliye sawa kuelekea pande za rafiki na adui, na aliyeachilia shughuli zote zinazoendeshwa na msukumo wake mwenyewe husemwa kuwa amezivuka sifa hizo.
 
 ### Maelezo
 
-Heshima na fedheha, rafiki na adui, huchukuliwa kwa usawa. Mtu huyo pia ameacha mipango yote na kwa hiyo husemwa kuwa amezivuka sifa hizo. Kuacha huko kunahusu hatua zinazoendeshwa na tamaa ambazo hulifunga tendo kwenye matunda yake. Aya hii inakamilisha maelezo ya mwenendo kabla Krishna hajaeleza njia ya kuzivuka kupitia ibada.
+Heshima na fedheha, rafiki na adui, huchukuliwa kwa usawa. Mtu huyo pia ameachilia shughuli zote na kwa hiyo husemwa kuwa amezivuka sifa hizo. Kuacha huko kunahusu hatua zinazoendeshwa na tamaa ambazo hulifunga tendo kwenye matunda yake. Aya hii inakamilisha maelezo ya mwenendo kabla Krishna hajaeleza njia ya kuzivuka kupitia ibada.
 
 ## 14.26
 
@@ -291,6 +291,6 @@ Krishna anaeleza kwa nini ibada kwake inaweza kuongoza kuvuka sifa hizo kwa kuji
 
 1. **Bhagavad Gita, Sura ya 14, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST yake iliyozalishwa hufuata unukuzi wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliowekwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya ndani ya unukuzi yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi kutoka chanzo cha asili haziingizwi. [Chanzo cha Kisanskriti kilichofungwa](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XIV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XIV.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).
 
 3. **Shankara na Ramanuja kuhusu 14.27.** Ufafanuzi asilia wa Kisanskriti unatoa maelezo tofauti kuhusu Krishna kama msingi wa Brahman na ukombozi. [Maandishi ya Kisanskriti na ufafanuzi kuhusu 14.27](https://www.bhagavadgita.eu/en/?p=4970).

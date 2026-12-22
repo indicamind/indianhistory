@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Sura ya 17: imani, nidhamu na utoaji'
-excerpt: 'Ufafanuzi asilia wa maana na maelezo ya kila aya katika muktadha wake kuhusu imani, chakula, dhabihu, kujinyima, utoaji na Om Tat Sat.'
+excerpt: 'Tafsiri ya Kiswahili ya maana na maelezo ya Kiingereza yaliyoandikwa upya kwa kila aya katika muktadha wake kuhusu imani, chakula, dhabihu, kujinyima, utoaji na Om Tat Sat.'
 scriptureChapterFor: bhagavad-gita
 chapter: 17
 tags:
@@ -11,9 +11,9 @@ textSourceHash: ee82a9c19928f0666982ac3ea580e0c5be6852efb7e1b0e0eebc762377cae716
 sourceHash: 141a4df74c493d2c84ea0fd45bff289b5191cddb4a7eec5e2a6f6b0f5d6b10ea
 ---
 
-Arjuna anauliza kuhusu imani ya wale wanaoabudu bila kufuata kanuni za maandiko matakatifu. Krishna anaeleza aina tatu za imani na kuainisha ibada, chakula, dhabihu, kujinyima na utoaji kulingana na sattva, rajas na tamas. Sura inahitimisha kwa Om Tat Sat na kwa tangazo kwamba dhabihu, zawadi na kujinyima vinavyofanywa bila imani ni asat na havizai matunda hapa wala baadaye.
+Arjuna anauliza kuhusu imani ya wale wanaoabudu bila kufuata kanuni za maandiko matakatifu. Krishna anaeleza aina tatu za imani na kuainisha ibada, chakula, dhabihu, kujinyima na utoaji kulingana na sattva, rajas na tamas. Sura inahitimisha kwa Om Tat Sat na kwa tangazo kwamba dhabihu, zawadi na kujinyima vinavyofanywa bila imani ni asat na havizai matunda hapa wala baada ya kifo.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 17.1
 
@@ -39,7 +39,7 @@ Imani imegawanywa katika namna za kisattvic, kirajasic na kitamasic. Inatokana n
 
 ### Maana
 
-Imani ya kila mtu inalingana na tabia yake ya ndani, uzao wa Bharata. Mtu ameumbwa kwa imani: vyovyote ilivyo imani yake, ndivyo alivyo.
+Imani ya kila mtu inalingana na tabia yake ya ndani, mzao wa Bharata. Mtu ameumbwa kwa imani: vyovyote ilivyo imani yake, ndivyo alivyo.
 
 ### Maelezo
 
@@ -59,11 +59,11 @@ Watu wa kisattvic huabudu miungu. Watu wa kirajasic huabudu yaksha na rakshasa, 
 
 ### Maana
 
-Wale watu wanaofanya kujinyima kwa kutisha ambako hakukuagizwa na maandiko matakatifu, kukiambatana na unafiki na ubinafsi, na wakiongozwa na nguvu ya tamaa na kushikilia—
+Wale watu wanaofanya kujinyima kwa kutisha ambako hakukuagizwa na maandiko matakatifu, kukiambatana na unafiki na hisia ya mimi, na wakiongozwa na nguvu ya tamaa na kushikilia—
 
 ### Maelezo
 
-Kujinyima kunakolaaniwa ni mazoea ya kutisha ambayo hayakuagizwa na maandiko matakatifu. Wale wanaoyafanya wanaongozwa na unafiki, ubinafsi, tamaa na kushikilia. Krishna anabainisha nia zao kabla ya kueleza athari zake mwilini katika aya inayofuata. Mazoea haya yanatofautishwa na kujinyima kwa mwili, maneno na akili ambako baadaye kunaelezwa kuwa nidhamu sahihi.
+Kujinyima kunakolaaniwa ni mazoea ya kutisha ambayo hayakuagizwa na maandiko matakatifu. Wale wanaoyafanya wanaongozwa na unafiki, hisia ya mimi, tamaa na kushikilia. Krishna anabainisha nia zao kabla ya kueleza athari zake mwilini katika aya inayofuata. Mazoea haya yanatofautishwa na kujinyima kwa mwili, maneno na akili ambako baadaye kunaelezwa kuwa nidhamu sahihi.
 
 ## 17.6
 
@@ -73,7 +73,7 @@ Wakitesa bila akili mkusanyiko wa elementi ndani ya mwili, na mimi pia ninayekaa
 
 ### Maelezo
 
-Watendaji hao wanatesa mkusanyiko wa elementi za mwili na Krishna mwenyewe anayekaa ndani yake. Anawaita wasio na akili na wenye azimio la kiasuric. Lawama hii inahusu kujinyima kusikoruhusiwa na madhara yake kwa mwili na Bwana anayekaa ndani. Inafuata maelezo ya unafiki, ubinafsi na tamaa zinazochochea mazoea yao.
+Watendaji hao wanatesa mkusanyiko wa elementi za mwili na Krishna mwenyewe anayekaa ndani yake. Anawaita wasio na akili na wenye azimio la kiasuric. Lawama hii inahusu kujinyima kusikoruhusiwa na madhara yake kwa mwili na Bwana anayekaa ndani. Inafuata maelezo ya unafiki, hisia ya mimi na tamaa zinazochochea mazoea yao.
 
 ## 17.7
 
@@ -99,21 +99,21 @@ Watu wa kisattvic hupendelea vyakula vinavyoongeza uhai, nguvu za uhai, nguvu, a
 
 ### Maana
 
-Vyakula vilivyo vichungu kupita kiasi, vichachu, vyenye chumvi nyingi, vikali, vyenye kuwasha, vikavu na vinavyochoma hupendwa na wale wenye tabia ya kirajasic; huleta maumivu, dhiki na maradhi.
+Vyakula vilivyo na viwango vya kupita kiasi vya uchungu, uchachu, chumvi, joto, ukali, ukavu na hali ya kuchoma hupendwa na wale wenye tabia ya kirajasic; huleta maumivu, dhiki na maradhi.
 
 ### Maelezo
 
-Watu wa kirajasic hupendelea vyakula vilivyo vichungu kupita kiasi, vichachu, vyenye chumvi nyingi, vikali, vyenye kuwasha, vikavu na vinavyochoma. Krishna anasema vyakula hivi husababisha maumivu, dhiki na maradhi. Aya hii inataja sifa zake kali za hisia pamoja na athari zake mbaya. Hii ni ainisho la chakula linalohusishwa na rajas, sifa yenye shauku inayotambulika kwa tamaa na harakati zisizotulia.
+Watu wa kirajasic hupendelea vyakula vilivyo na viwango vya kupita kiasi vya uchungu, uchachu, chumvi, joto, ukali, ukavu na hali ya kuchoma. Krishna anasema vyakula hivi husababisha maumivu, dhiki na maradhi. Aya hii inataja sifa zake kali za hisia pamoja na athari zake mbaya. Hii ni ainisho la chakula linalohusishwa na rajas, sifa yenye shauku inayotambulika kwa tamaa na harakati zisizotulia.
 
 ## 17.10
 
 ### Maana
 
-Chakula kilichokaa muda mrefu sana, kilichopoteza ladha, kilichooza au kuchacha, pamoja na mabaki ya mwingine na chakula kisicho safi kiibada, ni kipenzi kwa wale wenye tabia ya kitamasic.
+Chakula kilichokaa muda mrefu sana, kilichopoteza ladha, kilichooza au kilichochakaa, pamoja na mabaki ya mwingine na chakula kisicho safi kiibada, ni kipenzi kwa wale wenye tabia ya kitamasic.
 
 ### Maelezo
 
-Watu wa kitamasic hupendelea chakula kilichokaa muda mrefu sana, kilichopoteza ladha, kilichooza au kuchacha, pamoja na mabaki na chakula kisicho safi kiibada. *Ucchishta* inamaanisha mabaki ya mlo, na *amedhya* kile kisicho safi au kisichofaa kwa dhabihu. Krishna anajumuisha chakula kilichoharibika na makundi haya yasiyo safi katika ainisho la kitamasic.
+Watu wa kitamasic hupendelea chakula kilichokaa muda mrefu sana, kilichopoteza ladha, kilichooza au kilichochakaa, pamoja na mabaki na chakula kisicho safi kiibada. *Ucchishta* inamaanisha mabaki ya mlo, na *amedhya* kile kisicho safi au kisichofaa kwa dhabihu. Krishna anajumuisha chakula kilichoharibika na makundi haya yasiyo safi katika ainisho la kitamasic.
 
 ## 17.11
 
@@ -139,11 +139,11 @@ Dhabihu inayofanywa kwa ajili ya malipo yake au kwa kujionyesha ni ya kirajasic.
 
 ### Maana
 
-Dhabihu isiyo na utaratibu uliowekwa, ugawaji wa chakula, mantra, zawadi kwa wahudumu wake na imani huitwa ya kitamasic.
+Dhabihu isiyo na utaratibu uliowekwa, ugawaji wa chakula, mantra, zawadi kwa waendeshaji wa ibada wake na imani huitwa ya kitamasic.
 
 ### Maelezo
 
-Dhabihu ya kitamasic haina utaratibu uliowekwa, ugawaji wa chakula, mantra, zawadi kwa wahudumu na imani. Ugawaji wa chakula na *dakshina*, zawadi za wahudumu, ni sehemu maalum za dhabihu sahihi. Kuachwa kwake kunatajwa pamoja na kukosekana kwa usomaji mtakatifu na imani. Krishna anaainisha dhabihu inayokosa mahitaji haya kuwa ya kitamasic.
+Dhabihu ya kitamasic haina utaratibu uliowekwa, ugawaji wa chakula, mantra, zawadi kwa waendeshaji wa ibada na imani. Ugawaji wa chakula na *dakshina*, zawadi za waendeshaji wa ibada, ni sehemu maalum za dhabihu sahihi. Kuachwa kwake kunatajwa pamoja na kukosekana kwa utamkaji mtakatifu na imani. Krishna anaainisha dhabihu inayokosa mahitaji haya kuwa ya kitamasic.
 
 ## 17.14
 
@@ -159,11 +159,11 @@ Kujinyima kwa mwili kunajumuisha kuheshimu miungu, waliozaliwa mara mbili, walim
 
 ### Maana
 
-Maneno yasiyosababisha msukosuko, yaliyo ya kweli, ya kupendeza na yenye manufaa, pamoja na usomaji wa kawaida na kujifunza maandiko matakatifu, huitwa kujinyima kwa maneno.
+Maneno yasiyosababisha msukosuko, yaliyo ya kweli, ya kupendeza na yenye manufaa, pamoja na utamkaji wa mara kwa mara na kujifunza maandiko matakatifu, huitwa kujinyima kwa maneno.
 
 ### Maelezo
 
-Kujinyima kwa maneno kunahitaji maneno yasiyosisimua vibaya na yaliyo ya kweli, ya kupendeza na yenye manufaa. Usomaji wa kawaida na kujifunza maandiko matakatifu pia vimejumuishwa. Mahitaji haya yanaongoza uzungumzaji wa kawaida na matumizi ya kidini ya maneno. Krishna anayataja pamoja kama upande wa maneno unaolingana na kujinyima kwa mwili kulikoorodheshwa katika aya iliyotangulia.
+Kujinyima kwa maneno kunahitaji maneno yasiyosisimua vibaya na yaliyo ya kweli, ya kupendeza na yenye manufaa. Utamkaji wa mara kwa mara na kujifunza maandiko matakatifu pia vimejumuishwa. Mahitaji haya yanaongoza uzungumzaji wa kawaida na matumizi ya kidini ya maneno. Krishna anayataja pamoja kama upande wa maneno unaolingana na kujinyima kwa mwili kulikoorodheshwa katika aya iliyotangulia.
 
 ## 17.16
 
@@ -189,21 +189,21 @@ Kujinyima kutatu kwa mwili, maneno na akili ni kwa kisattvic pale watu wenye nid
 
 ### Maana
 
-Kujinyima kunakofanywa kwa ajili ya kutambuliwa, heshima na taadhima, na kwa unafiki, kunatangazwa hapa kuwa kwa kirajasic: hakuna uthabiti na ni kwa muda mfupi.
+Kujinyima kunakofanywa kwa ajili ya kutambuliwa, heshima na taadhima, na kwa unafiki, kunatangazwa hapa kuwa kwa kirajasic: ni kusiko na uthabiti na kusiko kwa kudumu.
 
 ### Maelezo
 
-Kujinyima kunakofanywa ili kupata kutambuliwa, heshima au taadhima, au kunakofanywa kwa unafiki, ni kwa kirajasic. Krishna anakuita kusiko na uthabiti na kwa muda mfupi. Malipo yanayokusudiwa ni heshima ya wengine, kinyume na kutotafuta malipo katika kujinyima kwa kisattvic. Ainisho hili linategemea nia hizi na maonyesho ambapo kujinyima kunafanywa.
+Kujinyima kunakofanywa ili kupata kutambuliwa, heshima au taadhima, au kunakofanywa kwa unafiki, ni kwa kirajasic. Krishna anakuita kusiko na uthabiti na kusiko kwa kudumu. Malipo yanayokusudiwa ni heshima ya wengine, kinyume na kutotafuta malipo katika kujinyima kwa kisattvic. Ainisho hili linategemea nia hizi na maonyesho ambapo kujinyima kunafanywa.
 
 ## 17.19
 
 ### Maana
 
-Kujinyima kunakofanywa kwa ukaidi uliopotea, kupitia kujitesa au kwa lengo la kumwangamiza mwingine, huitwa kwa kitamasic.
+Kujinyima kunakofanywa kwa ukaidi unaotokana na upotovu wa ufahamu, kupitia kujitesa au kwa lengo la kumwangamiza mwingine, huitwa kwa kitamasic.
 
 ### Maelezo
 
-Kujinyima kwa kitamasic hufanywa kwa ukaidi uliopotea, kujitesa mwenyewe au nia ya kumwangamiza mwingine. Krishna analaani mateso ya kujiletea mwenyewe na kujinyima kunakolenga uangamizaji wa adui. Malengo haya yanakutofautisha na nidhamu zilizowekwa za mwili, maneno na akili. Pia yanakumbusha mazoea ya kutisha yasiyoruhusiwa yaliyolaaniwa mwanzoni mwa sura.
+Kujinyima kwa kitamasic hufanywa kwa ukaidi unaotokana na upotovu wa ufahamu, kujitesa mwenyewe au nia ya kumwangamiza mwingine. Krishna analaani mateso ya kujiletea mwenyewe na kujinyima kunakolenga uangamizaji wa adui. Malengo haya yanakutofautisha na nidhamu zilizowekwa za mwili, maneno na akili. Pia yanakumbusha mazoea ya kutisha yasiyoruhusiwa yaliyolaaniwa mwanzoni mwa sura.
 
 ## 17.20
 
@@ -219,11 +219,11 @@ Zawadi ya kisattvic hutolewa kwa sababu inapaswa kutolewa, bila kutarajia malipo
 
 ### Maana
 
-Lakini zawadi inayotolewa kwa ajili ya kulipwa, kwa kutazamia malipo, au kwa shingo upande, huhesabiwa kuwa ya kirajasic.
+Lakini zawadi inayotolewa kwa kutarajia kurudishiwa kitu, kwa kutazamia thawabu, au kwa shingo upande, huhesabiwa kuwa ya kirajasic.
 
 ### Maelezo
 
-Zawadi ya kirajasic hutolewa kwa ajili ya kulipwa, kwa malipo yanayotarajiwa, au kwa shingo upande. Hivyo mtoaji hubaki na dai juu ya kile ambacho zawadi itazalisha au huchukia kuiachia. Nia hizi hutofautisha utoaji wa kirajasic na zawadi iliyotangulia iliyotolewa tu kwa sababu kutoa kunahitajika, bila kutarajia malipo.
+Zawadi ya kirajasic hutolewa kwa kutarajia kurudishiwa kitu, kwa thawabu zinazotarajiwa, au kwa shingo upande. Hivyo mtoaji hubaki na dai juu ya kile ambacho zawadi itazalisha au huachana nayo akiwa na kinyongo. Nia hizi hutofautisha utoaji wa kirajasic na zawadi iliyotangulia iliyotolewa tu kwa sababu kutoa kunahitajika, bila kutarajia malipo.
 
 ## 17.22
 
@@ -283,13 +283,13 @@ Uthabiti katika dhabihu, kujinyima na utoaji pia huitwa “Sat,” na tendo lina
 
 ### Maelezo
 
-Uthabiti katika dhabihu, kujinyima na utoaji huitwa Sat. Matendo yanayoelekezwa kwenye kusudi lake pia hupewa jina hilo. Kwa hivyo istilahi hii inatumika kwa kudumisha mazoea haya na kwa matendo yanayoyahudumia. Krishna anapanua maana zilizotangulia za kuwepo, wema na mwenendo unaostahili kusifiwa katika utendaji endelevu wa nidhamu tatu za kidini.
+Uthabiti katika dhabihu, kujinyima na utoaji huitwa Sat. Matendo yanayoelekezwa kwenye kusudi la matendo hayo pia hupewa jina hilo. Kwa hivyo istilahi hii inatumika kwa kudumisha mazoea haya na kwa matendo yanayoyahudumia. Krishna anapanua maana zilizotangulia za kuwepo, wema na mwenendo unaostahili kusifiwa katika utendaji endelevu wa nidhamu tatu za kidini.
 
 ## 17.28
 
 ### Maana
 
-Chochote kinachotolewa, kinachopewa, kinachofanywa kama kujinyima au vinginevyo kinachofanywa bila imani huitwa “asat,” Partha. Hakina thamani baadaye wala hapa.
+Chochote kinachotolewa sadaka, kinachotolewa zawadi, kinachofanywa kama kujinyima au vinginevyo kinachofanywa bila imani huitwa “asat,” Partha. Hakina thamani baada ya kifo wala hapa.
 
 ### Maelezo
 
@@ -299,6 +299,6 @@ Sadaka, zawadi, kujinyima na matendo mengine yanayofanywa bila imani huitwa asat
 
 1. **Bhagavad Gita, Sura ya 17, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST yake iliyozalishwa hufuata unukuzi wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliowekwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya ndani ya unukuzi yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi kutoka chanzo cha asili haziingizwi. [Chanzo cha Kisanskriti kilichofungwa](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni uandishi asilia unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya XVII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri uandishi asilia wa Kiingereza unaotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya XVII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xvii).
 
 3. **Ufafanuzi wa kimapokeo wa Kisanskriti kuhusu 17.23.** Om ya ufunguzi, jina la sehemu tatu na uhusiano wake na mazoea ya Kiveda vimehakikiwa dhidi ya aya ya Kisanskriti na mjadala wa ufafanuzi. [Bhagavadgita.eu, 17.23](https://www.bhagavadgita.eu/en/?p=5307).

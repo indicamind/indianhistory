@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Sura ya 3: kwa nini tendo haliwezi kuachwa tu'
 excerpt: >-
-  Ufafanuzi asilia wa maana na maelezo ya kimuktadha ya aya zote 43 kuhusu tendo, sadaka, uwajibikaji na tamaa.
+  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 43 kuhusu tendo, sadaka, uwajibikaji na tamaa.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -14,7 +14,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna anauliza kwa nini Krishna anamsukuma kwenye tendo la kutisha ikiwa ufahamu ni bora kuliko tendo. Krishna anaeleza ulazima wa tendo, sadaka na miungu, mfano unaowekwa na viongozi, na utekelezaji wa wajibu wa mtu mwenyewe. Sura inaisha kwa kubainisha tamaa na hasira kuwa maadui wanaofunika maarifa na ambao lazima washindwe.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–2]
 
 ## 3.1
 
@@ -40,21 +40,21 @@ Kujirudia kwa maana ya “kuonekana” kunaacha nafasi kwa tofauti ambayo Arjuna
 
 ### Maana
 
-Bwana alisema: Ewe usiye na lawama, hapo awali nilifundisha ahadi ya namna mbili katika ulimwengu huu: nidhamu ya maarifa kwa wenye utambuzi, na nidhamu ya tendo kwa wayogi.
+Bwana alisema: Ewe usiye na lawama, hapo awali nilifundisha kujitolea kwa namna mbili katika ulimwengu huu: nidhamu ya maarifa kwa wenye utambuzi, na nidhamu ya tendo kwa wayogi.
 
 ### Maelezo
 
-Krishna anataja mielekeo miwili ya mazoezi endelevu, akitumia *niṣṭhā* kwa ahadi thabiti. *Sāṃkhya* hapa inahusiana na ufahamu unaopambanua, ilhali *karma-yoga* inahusu tendo lenye nidhamu. Tofauti yao inajibu hisia ya Arjuna kwamba kila kauli lazima iagize zoezi lilelile la papo hapo kwa kila mtu. Aya zinazofuata zinachunguza maandalizi na uhuru wa ndani ambao kuacha kwa nje pekee hakuwezi kuleta.
+Krishna anataja mielekeo miwili ya mazoezi endelevu, akitumia *niṣṭhā* kwa kujitolea kwa uthabiti. *Sāṃkhya* hapa inahusiana na ufahamu unaopambanua, ilhali *karma-yoga* inahusu tendo lenye nidhamu. Tofauti yao inajibu hisia ya Arjuna kwamba kila kauli lazima iagize zoezi lilelile la papo hapo kwa kila mtu. Aya zinazofuata zinachunguza maandalizi na uhuru wa ndani ambao kuacha kwa nje pekee hakuwezi kuleta.
 
 ## 3.4
 
 ### Maana
 
-Mtu hafikii uhuru kutoka kwa tendo kwa kuyaacha tu matendo bila kuanzishwa, wala hafikii ukamilifu kwa kuacha tu.
+Mtu hafikii uhuru kutoka kwa tendo kwa kuyaacha tu matendo bila kuanzishwa, wala hafikii ukamilifu kwa kuacha matendo tu.
 
 ### Maelezo
 
-*Naiṣkarmya* ni uhuru kutoka kwa tendo na athari zake zinazofunga. Kuacha wajibu bila kufanywa hakuzalishi uhuru huo, na kuchukua maisha ya kuacha hakuzalishi ukamilifu kwa vyenyewe. Krishna anakataa dhana kwamba kusitisha shughuli za nje kunatosha kwa ukombozi.
+*Naiṣkarmya* ni uhuru kutoka kwa tendo na athari zake zinazofunga. Kuacha wajibu bila kufanywa hakuzalishi uhuru huo, na kuchukua msimamo wa kuacha matendo hakuzalishi ukamilifu kwenyewe. Krishna anakataa dhana kwamba kusitisha shughuli za nje kunatosha kwa ukombozi.
 
 ## 3.5
 
@@ -74,7 +74,7 @@ Yule anayezuia viungo vya tendo lakini akaendelea kukumbuka vitu vya hisia akili
 
 ### Maelezo
 
-*Mithyācāra* maana yake ni mwenendo wa uongo au unafiki. Mtu huyo anazuia viungo vya mwili huku akiendelea kuwaza akilini anasa ambazo viungo hivyo vingeweza kupata. Krishna analaani mgawanyiko huu kati ya kujizuia kwa nje na kushikamana kwa ndani.
+*Mithyācāra* maana yake ni mwenendo wa uongo au unafiki. Mtu huyo anazuia viungo vya mwili huku akiendelea kuwaza akilini starehe ambazo viungo hivyo vingeweza kupata. Krishna analaani mgawanyiko huu kati ya kujizuia kwa nje na kushikamana kwa ndani.
 
 ## 3.7
 
@@ -84,7 +84,7 @@ Lakini yule anayetawala hisia kwa akili na kuanza nidhamu ya tendo kupitia viung
 
 ### Maelezo
 
-Krishna anamweka mtu anayedhibiti hisia na kutekeleza tendo bila kushikamana juu ya mnafiki anayejizuia wa 3.6. Viungo vinaendelea kutenda chini ya utawala wa akili. Kuacha kushikamana kunaambatana na utekelezaji wa tendo badala ya mwonekano tu wa kujizuia.
+Krishna anamweka mtu anayedhibiti hisia na kutekeleza tendo bila kushikamana juu ya mnafiki anayeacha matendo wa 3.6. Viungo vinaendelea kutenda chini ya utawala wa akili. Kuacha kushikamana kunaambatana na utekelezaji wa tendo badala ya mwonekano tu wa kujizuia.
 
 ## 3.8
 
@@ -134,7 +134,7 @@ Miungu, waliolishwa na sadaka, watawapa starehe mnazotamani. Yeyote anayefurahia
 
 ### Maelezo
 
-Miungu hutoa starehe zinazotamaniwa baada ya kulishwa kupitia sadaka. Mtu anayefurahia zawadi hizo bila kutoa chochote kwa kurudisha kwa miungu anaitwa mwizi. Mashtaka yanahusu kuzuia malipo ya sadaka yanayostahili kwa watoaji wa kimungu.
+Miungu hutoa starehe zinazotamaniwa baada ya kulishwa kupitia sadaka. Mtu anayetumia zawadi hizo bila kutoa chochote kwa kurudisha kwa miungu anaitwa mwizi. Mashtaka yanahusu kuzuia malipo ya sadaka yanayostahili kwa watoaji wa kimungu.
 
 ## 3.13
 
@@ -160,7 +160,7 @@ Aya inaweka mfuatano wa kisababishi: viumbe vinategemea chakula, chakula kinateg
 
 ### Maana
 
-Jua kuwa tendo hutokana na Brahman, na Brahman hutokana na kile kisichoharibika. Kwa hiyo Brahman anayeenea kila mahali amewekwa daima katika sadaka.
+Jua kuwa tendo hutokana na Brahman, na Brahman hutokana na kile kisichoharibika. Kwa hiyo Brahman inayoenea kila mahali imewekwa daima katika sadaka.
 
 ### Maelezo
 
@@ -174,7 +174,7 @@ Yule asiyefuata mzunguko uliowekwa mwendo namna hii, bali anaishi vibaya na kufu
 
 ### Maelezo
 
-Mzunguko ni mpangilio wa sadaka ulioelezwa katika 3.10–15. Krishna anamwita mtu asiyefuata mpangilio huo mwenye dhambi, aliyejitoa kwa anasa za hisia na anayeishi bure. Kukataa kushiriki katika sadaka kunalaaniwa pamoja na maisha yanayoelekezwa kwenye starehe za hisia.
+Mzunguko ni mpangilio wa sadaka ulioelezwa katika 3.10–15. Krishna anamwita mtu asiyefuata mpangilio huo mwenye dhambi, aliyejitoa kwa starehe za hisia na anayeishi bure. Kukataa kushiriki katika sadaka kunalaaniwa pamoja na maisha yanayoelekezwa kwenye starehe za hisia.
 
 ## 3.17
 
@@ -254,7 +254,7 @@ Kama singetenda, malimwengu haya yangeanguka katika uharibifu. Ningesababisha ma
 
 ### Maelezo
 
-Krishna anasema malimwengu yangeangamia ikiwa angesitisha kutenda. Angekuwa chanzo cha *saṅkara*, machafuko au mchanganyiko, na angewaharibu viumbe hawa. Istilahi hii inarudia kuporomoka kwa mpangilio wa kijamii na kifamilia alikokuwa akiogopa Arjuna katika Sura ya 1. Krishna anahusisha kuhifadhiwa kwa malimwengu na tendo lake endelevu.
+Krishna anasema malimwengu yangeangamia ikiwa angesitisha kutenda. Angekuwa chanzo cha *saṅkara*, machafuko au mchanganyiko, na angewaangamiza viumbe hawa. Istilahi hii inarudia kuporomoka kwa mpangilio wa kijamii na kifamilia alikokuwa akiogopa Arjuna katika Sura ya 1. Krishna anahusisha kuhifadhiwa kwa malimwengu na tendo lake endelevu.
 
 ## 3.25
 
@@ -274,17 +274,17 @@ Mtu mwenye hekima hapaswi kuvuruga ufahamu wa watu walioshikamana na tendo. Akit
 
 ### Maelezo
 
-Mtu mwenye hekima anaambiwa asiwavuruge watu wanaobaki wameshikamana na tendo. Badala yake, mtu mwenye hekima anapaswa kutekeleza matendo kwa nidhamu na kuwahimiza watekeleze yao. Krishna anafanya kuhifadhi ahadi yao ya kutenda kuwa sehemu ya mwenendo wa mjuzi.
+Mtu mwenye hekima anaambiwa asiwavuruge watu wanaobaki wameshikamana na tendo. Badala yake, mtu mwenye hekima anapaswa kutekeleza matendo kwa nidhamu na kuwahimiza watekeleze yao. Krishna anafanya kudumisha kujitolea kwao kutenda kuwa sehemu ya mwenendo wa mjuzi.
 
 ## 3.27
 
 ### Maana
 
-Matendo yote yanafanywa na sifa za asili. Mtu ambaye ufahamu wake umevurugwa na ubinafsi hufikiri: Mimi peke yangu ndiye mtendaji.
+Matendo yote yanafanywa na sifa za asili. Mtu ambaye ufahamu wake umevurugwa na kujikita katika "mimi" hufikiri: Mimi peke yangu ndiye mtendaji.
 
 ### Maelezo
 
-*Guṇa* za asili hufanya matendo yote. Mtu aliyedanganywa na *ahaṃkāra*, hisia ya “mimi,” anahusisha matendo hayo na nafsi na kufikiri “Mimi ndiye mtendaji.” Krishna anaweka tendo katika asili na kubainisha dai la ubinafsi la kuwa mtendaji kama kosa.
+*Guṇa* za asili hufanya matendo yote. Mtu aliyedanganywa na *ahaṃkāra*, hisia ya “mimi,” anahusisha matendo hayo na nafsi na kufikiri “Mimi ndiye mtendaji.” Krishna anaweka tendo katika asili na kubainisha dai la kujikita katika "mimi" la kuwa mtendaji kama kosa.
 
 ## 3.28
 
@@ -310,17 +310,17 @@ Watu waliodanganywa na sifa za asili hujishikamanisha na matendo ambayo sifa hiz
 
 ### Maana
 
-Ukikabidhi matendo yote kwangu, akili ikiwa imeelekezwa kwenye nafsi, huru kutokana na matarajio na umiliki, pigana bila homa ya msukosuko.
+Ukikabidhi matendo yote kwangu, akili ikiwa imeelekezwa kwenye nafsi, huru kutokana na matarajio na kushikilia kwamba vitu ni vyako, pigana bila homa ya msukosuko.
 
 ### Maelezo
 
-Krishna anamwamuru Arjuna asalimishe matendo yote kwake na apigane. Mwelekeo unaohitajika ni uhuru kutokana na matarajio, umiliki na msukosuko, huku umakini ukielekezwa kwenye nafsi. Kutoa tendo kwa Krishna na kuijua nafsi vinaambatana na amri ya kuingia vitani.
+Krishna anamwamuru Arjuna asalimishe matendo yote kwake na apigane. Mwelekeo unaohitajika ni uhuru kutokana na matarajio, kushikilia kwamba vitu ni vyake na msukosuko, huku umakini ukielekezwa kwenye nafsi. Kutoa tendo kwa Krishna na kuijua nafsi vinaambatana na amri ya kuingia vitani.
 
 ## 3.31
 
 ### Maana
 
-Watu wanaofuata daima fundisho langu hili, kwa imani na bila kutafuta makosa kwa chuki, pia wanawekwa huru kutokana na vifungo vya tendo.
+Watu wanaofuata daima fundisho langu hili, kwa imani na bila kutafuta makosa kwa kinyongo, pia wanawekwa huru kutokana na vifungo vya tendo.
 
 ### Maelezo
 
@@ -344,17 +344,17 @@ Hata mtu mwenye maarifa hutenda kulingana na asili yake mwenyewe. Viumbe hufuata
 
 ### Maelezo
 
-Hata mtu mwenye maarifa hutenda kulingana na *prakṛti* yake mwenyewe, au asili yake. Viumbe hufuata asili yao, na Krishna anauliza kile ambacho kuzuia kunaweza kufanikisha dhidi yake. Hata hivyo aya inayofuata inaamuru kupinga mvuto na chuki, ikitofautisha nguvu ya asili na kujisalimisha kwa misukumo hiyo miwili.
+Hata mtu mwenye maarifa hutenda kulingana na *prakṛti* yake mwenyewe, au asili yake. Viumbe hufuata asili yao, na Krishna anauliza kile ambacho kuzuia kunaweza kufanikisha dhidi yake. Hata hivyo aya inayofuata inaamuru kupinga mvuto na kutopenda, ikitofautisha nguvu ya asili na kujisalimisha kwa misukumo hiyo miwili.
 
 ## 3.34
 
 ### Maana
 
-Mvuto na chuki vimewekwa katika uhusiano wa kila hisia na vitu vyake. Usiingie chini ya udhibiti wao, kwani ni vikwazo katika njia ya mtu.
+Mvuto na kutopenda vimewekwa katika uhusiano wa kila hisia na vitu vyake. Usiingie chini ya udhibiti wao, kwani ni vikwazo katika njia ya mtu.
 
 ### Maelezo
 
-Mvuto na chuki ni vya hisia katika uhusiano wao na vitu. Krishna anamwamuru mtu asijisalimishe kwa lolote kati ya hayo mawili, akiyaita maadui au vikwazo njiani. Kuwepo kwao katika maisha yenye mwili kunatofautishwa na kuwaruhusu watawale tendo.
+Mvuto na kutopenda ni vya hisia katika uhusiano wao na vitu. Krishna anamwamuru mtu asijisalimishe kwa lolote kati ya hayo mawili, akiyaita maadui au vikwazo njiani. Kuwepo kwao katika maisha yenye mwili kunatofautishwa na kuwaruhusu watawale tendo.
 
 ## 3.35
 
@@ -374,7 +374,7 @@ Arjuna alisema: Basi ni nini kinachomsukuma mtu kufanya uovu, hata bila kutaka, 
 
 ### Maelezo
 
-Arjuna anahama kutoka kuchagua njia hadi kuelewa kushindwa kwa kujiongoza. Mtu anaweza kujua kile kinachopaswa kufanywa na bado akahisi shinikizo linalobeba mwenendo wake kwingine. Kauli yake “kana kwamba amelazimishwa” inanasa pengo hilo kati ya nia na utekelezaji. Jibu la Krishna litabainisha tamaa na hasira ndani ya uzoefu wa mtu mwenyewe, na kuzifanya kuwa shabaha zinazofuata za umakini wenye nidhamu.
+Arjuna anahama kutoka kuchagua njia hadi kuelewa kushindwa kwa kujiongoza. Mtu anaweza kujua kile kinachopaswa kufanywa na bado akahisi shinikizo linalobeba mwenendo wake kwingine. Kauli yake “kana kwamba amelazimishwa” instarehe pengo hilo kati ya nia na utekelezaji. Jibu la Krishna litabainisha tamaa na hasira ndani ya uzoefu wa mtu mwenyewe, na kuzifanya kuwa shabaha zinazofuata za umakini wenye nidhamu.
 
 ## 3.37
 
@@ -404,7 +404,7 @@ Maarifa yanafunikwa na adui huyu wa kudumu wa mwenye utambuzi: tamaa, ambayo ni 
 
 ### Maelezo
 
-Picha za awali sasa zinapata rejeleo lake la wazi: tamaa inaficha maarifa. Moto unatoa kipengele cha pili cha sitiari, kwani kulisha moto kunaweza kuongeza hitaji lake la kuni. Hata mtu mwenye utambuzi kwa hiyo ana sababu ya kubaki mwangalifu kwa utendaji wa tamaa. Aya inaeleza kwa nini utambuzi lazima uwe nidhamu endelevu badala ya kubaki ufahamu wa kiakili uliotengwa.
+Picha za awali sasa zinapata rejeleo lake la wazi: tamaa inaficha maarifa. Moto unatoa kipengele cha pili cha sitiari, kwani kulisha moto kunaweza kuongeza hitaji lake la nyenzo za kuendeleza mwako. Hata mtu mwenye utambuzi kwa hiyo ana sababu ya kubaki mwangalifu kwa utendaji wa tamaa. Aya inaeleza kwa nini utambuzi lazima uwe nidhamu endelevu badala ya kubaki ufahamu wa kiakili uliotengwa.
 
 ## 3.40
 
@@ -420,11 +420,11 @@ Hisia, akili na ufahamu ni makao ya tamaa. Ikifanya kazi kupitia hivyo, tamaa in
 
 ### Maana
 
-Kwa hiyo, bora wa Wabharata, kwanza tawala hisia na ushinde nguvu hii yenye kudhuru, inayoharibu maarifa na ufahamu uliotimizwa.
+Kwa hiyo, bora wa Wabharata, kwanza tawala hisia na ushinde nguvu hii yenye kudhuru, inayoharibu maarifa na ufahamu unaotokana na uzoefu wa moja kwa moja.
 
 ### Maelezo
 
-Krishna anamwamuru Arjuna kwanza azuie hisia kisha aangamize tamaa. Inaitwa yenye dhambi na yenye kuharibu vyote *jñāna*, maarifa, na *vijñāna*, ufahamu uliotimizwa. Hisia zilitajwa miongoni mwa makao yake katika 3.40 na ni mahali pa kuanzia pa kuzuia kulikoamriwa.
+Krishna anamwamuru Arjuna kwanza azuie hisia kisha aangamize tamaa. Inaitwa yenye dhambi na yenye kuharibu vyote *jñāna*, maarifa, na *vijñāna*, ufahamu unaotokana na uzoefu wa moja kwa moja. Hisia zilitajwa miongoni mwa makao yake katika 3.40 na ni mahali pa kuanzia pa kuzuia kulikoamriwa.
 
 ## 3.42
 
@@ -450,4 +450,4 @@ Akijua nafsi kuwa juu ya ufahamu, Arjuna anapaswa kuimarisha nafsi kupitia nafsi
 
 1. **Bhagavad Gita, Sura ya 3, maandishi ya Kisanskriti.** Devanagari inayoonyeshwa na IAST yake iliyozalishwa hufuata unakili wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliowekwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unakili ya ndani yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi wa mkusanyiko wa asili haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya III.** Ulinganisho ulio katika milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya III.** Ulinganisho ulio katika milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

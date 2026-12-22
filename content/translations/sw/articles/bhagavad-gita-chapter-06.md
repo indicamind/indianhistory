@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Sura ya 6: kuifunza akili'
 excerpt: >-
-  Maana asilia na maelezo ya kimuktadha ya aya zote 47 kuhusu kutafakari, uthabiti, mtazamo sawia na ibada.
+  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 47 kuhusu kutafakari, uthabiti, mtazamo sawia na ibada.
 scriptureChapterFor: bhagavad-gita
 chapter: 6
 tags:
@@ -12,19 +12,19 @@ textSourceHash: bb6d78d2160a225c585d75467a6e51f77ce491d278abf829ccc05fe011ce05d9
 sourceHash: c4a3e53e9a8514079f7008b588e97aade2e832218b64af468ce3499be042ad18
 ---
 
-Krishna anaeleza kuacha tamaa na yoga, kujidhibiti, maandalizi ya kutafakari, mkao, kiasi, na mkazo wa akili unaorudiwa juu ya nafsi. Arjuna anauliza jinsi akili isiyotulia inavyoweza kudhibitiwa na nini kinampata mtekelezaji ambaye yoga yake haijakamilika. Krishna anajibu kupitia mazoezi ya kurudia, kutojishikamanisha na kuzaliwa upya katika familia bora, kisha anamalizia kwa kumwita yogin mwaminifu aliyejitoa kwake kuwa ndiye aliyeunganishwa kikamilifu zaidi.
+Krishna anaeleza kuachilia na yoga, kujidhibiti, maandalizi ya kutafakari, mkao, kiasi, na mkusanyiko wa akili unaorudiwa juu ya nafsi. Arjuna anauliza jinsi akili isiyotulia inavyoweza kudhibitiwa na nini kinampata mtekelezaji ambaye yoga yake haijakamilika. Krishna anajibu kupitia mazoezi ya kurudia, kutojishikamanisha na kuzaliwa upya katika familia bora, kisha anamalizia kwa kumwita yogin mwaminifu aliyejitoa kwake kuwa ndiye aliyeunganishwa kikamilifu zaidi.
 
-Kila **Maana** inawasilisha kwa Kiswahili tafsiri ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–4]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–4]
 
 ## 6.1
 
 ### Maana
 
-Bwana alisema: Mtu anayefanya tendo linalopaswa kufanywa bila kutegemea matunda yake ni mwenye kuacha dunia na ni yogin; kuacha tu moto mtakatifu au kusitisha shughuli hakumfanyi mtu kuwa hivyo.
+Bwana alisema: Mtu anayefanya tendo linalopaswa kufanywa bila kutegemea matunda yake ni mwenye kuachilia na ni yogin; kuacha tu moto mtakatifu au kusitisha shughuli hakumfanyi mtu kuwa hivyo.
 
 ### Maelezo
 
-Moto mtakatifu unarejelea wajibu wa kiibada unaohusishwa na maisha ya mwenye nyumba. Kuuacha kunaweza kuashiria mabadiliko ya nje ya hali ya kidini, lakini Krishna anaweka uhuru kutoka kwa utegemezi wa matunda kuwa kiini cha ulinganisho huu. Aya hii inaendeleza maelezo ya Sura ya 5 kuhusu kuacha kwa ndani hadi kwenye mjadala wa kutafakari. Tabia ya mazoezi inathibitishwa kupitia kile ambacho mtu anaachana nacho katika tamaa na kujitambulisha.
+Moto mtakatifu unarejelea wajibu wa kiibada unaohusishwa na maisha ya mwenye nyumba. Kuuacha kunaweza kuashiria mabadiliko ya nje ya hali ya kidini, lakini Krishna anaweka uhuru kutoka kwa utegemezi wa matunda kuwa kiini cha ulinganisho huu. Aya hii inaendeleza maelezo ya Sura ya 5 kuhusu kuacha kwa ndani hadi kwenye mjadala wa kutafakari. Tabia ya mazoezi inabainishwa kupitia kile ambacho mtu anaachana nacho katika tamaa na kujitambulisha.
 
 ## 6.2
 
@@ -44,17 +44,17 @@ Kwa mtafakari anayetaka kupanda kuelekea yoga, tendo linasemwa kuwa njia. Kwa mt
 
 ### Maelezo
 
-Aya hii inatofautisha maandalizi na uimarishaji. Tendo linaweza kumtakasa na kumfunza mtu anayeanza, ilhali *śama*, kutulia au utulivu, lina nafasi kuu pindi mkazo wa akili unapokomaa. Rejeleo la “mtu huyo huyo” linaonyesha maendeleo ndani ya maisha ya mazoezi. Hili linasaidia kueleza kwa nini Krishna anaweza kusifu nidhamu ya vitendo kisha akageukia hali ya kujitenga na tafakari endelevu.
+Aya hii inatofautisha maandalizi na uimarishaji. Tendo linaweza kumtakasa na kumfunza mtu anayeanza, ilhali *śama*, kutulia au utulivu, lina nafasi kuu pindi mkusanyiko wa akili unapokomaa. Rejeleo la “mtu huyo huyo” linaonyesha maendeleo ndani ya maisha ya mazoezi. Hili linasaidia kueleza kwa nini Krishna anaweza kusifu nidhamu ya vitendo kisha akageukia hali ya kujitenga na tafakari endelevu.
 
 ## 6.4
 
 ### Maana
 
-Mtu asiposhikamanishwa na vitu vya hisia wala na matendo, na akiwa ameacha nia zilizoundwa na tamaa, basi anasemwa kuwa ameimarika katika yoga.
+Mtu asiposhikamana na vitu vya hisia wala na matendo, na akiwa ameacha nia zilizoundwa na tamaa, basi anasemwa kuwa ameimarika katika yoga.
 
 ### Maelezo
 
-Mtu aliyeimarika katika yoga hashikamanishwi na vitu vya hisia wala na matendo na ameacha nia zote zilizoundwa na tamaa. Krishna anatoa aina hizi za kutojishikamanisha kuwa alama za kufikia lengo. Hili linafafanua hali ambayo kwake utulivu ndio njia katika 6.3.
+Mtu aliyeimarika katika yoga hashikamani na vitu vya hisia wala na matendo na ameacha nia zote zilizoundwa na tamaa. Krishna anatoa aina hizi za kutojishikamanisha kuwa alama za kufikia lengo. Hili linafafanua hali ambayo kwake utulivu ndio njia katika 6.3.
 
 ## 6.5
 
@@ -74,7 +74,7 @@ Kwa yule aliyeishinda nafsi kupitia nafsi, nafsi ni rafiki. Lakini kwa asiye na 
 
 ### Maelezo
 
-Nafsi ni rafiki kwa mtu aliyeishinda na adui kwa mtu ambaye hajaishinda. Hili linaeleza maelezo mawili katika 6.5. Umiliki wa nafsi huamua kama inatumikia mafanikio ya mtu au inapinga.
+Nafsi ni rafiki kwa mtu aliyeishinda na adui kwa mtu ambaye hajaishinda. Hili linaeleza maelezo mawili katika 6.5. Udhibiti wa nafsi huamua kama inatumikia mafanikio ya mtu au inapinga.
 
 ## 6.7
 
@@ -90,17 +90,17 @@ Jozi hizo za uzoefu zinajumuisha hali za mwili, furaha na mateso yanayohisiwa, n
 
 ### Maana
 
-Yogin aliyeridhika na ujuzi na uelewa uliotimizwa, thabiti na mshindi wa hisia, anaitwa mwenye nidhamu, akiona donge la udongo, jiwe na dhahabu kwa mtazamo sawa.
+Yogin aliyeridhika na ujuzi na uelewa unaotokana na uzoefu wa moja kwa moja, thabiti na mshindi wa hisia, anaitwa mwenye nidhamu, akiona donge la udongo, jiwe na dhahabu kwa mtazamo sawa.
 
 ### Maelezo
 
-Ujuzi na uelewa uliotimizwa vinamridhisha yogin huyu. Uthabiti na umiliki wa hisia vinaambatana na mtazamo sawia kwa udongo, jiwe na dhahabu. Thamani zake tofauti za kimaada hazitikisi usawa wa akili ya mtu aliyeimarika katika yoga.
+Ujuzi na uelewa unaotokana na uzoefu wa moja kwa moja vinamridhisha yogin huyu. Uthabiti na udhibiti wa hisia vinaambatana na mtazamo sawia kwa udongo, jiwe na dhahabu. Thamani zake tofauti za kimaada hazitikisi usawa wa akili ya mtu aliyeimarika katika yoga.
 
 ## 6.9
 
 ### Maana
 
-Yule ambaye uelewa wake ni sawia kwa watakia mema, marafiki, maadui, wasiojali, wapatanishi, wanaochukiwa, jamaa, wema na watenda mabaya anatukuka kwa namna ya pekee.
+Yule ambaye uelewa wake ni sawia kwa watakia mema, marafiki, maadui, wasiojali, wapatanishi, wasiopendwa, jamaa, wema na watenda mabaya anatukuka kwa namna ya pekee.
 
 ### Maelezo
 
@@ -110,7 +110,7 @@ Krishna anampa heshima ya pekee mtu ambaye uelewa wake ni sawia kwa kila kundi l
 
 ### Maana
 
-Yogin anapaswa kufanya mazoezi ya kujidhibiti daima mahali pa faragha, peke yake, akili na nafsi zikiwa zimetawaliwa, akiwa huru na matarajio na mkusanyiko wa mali.
+Yogin anapaswa kufanya mazoezi ya kujidhibiti daima mahali pa faragha, peke yake, akili na nafsi zikiwa zimetawaliwa, akiwa huru na matarajio na ukusanyaji wa mali kwa kujishikamanisha nayo.
 
 ### Maelezo
 
@@ -150,11 +150,11 @@ Mwili, kichwa na shingo vinashikiliwa wima, sawa na bila kutikisika. Yogin anael
 
 ### Maana
 
-Akiwa na amani, huru na woga na imara katika nadhiri ya nidhamu ya useja, akidhibiti akili na kuelekeza fikira kwangu, yogin anapaswa kuketi akinifanya mimi kuwa lengo kuu zaidi.
+Akiwa na amani, huru na woga na imara katika nadhiri ya nidhamu ya kujiepusha na ngono, akidhibiti akili na kuelekeza fikira kwangu, yogin anapaswa kuketi akinifanya mimi kuwa lengo kuu zaidi.
 
 ### Maelezo
 
-Nadhiri ya *brahmacarya* inapa kifungu hiki muktadha wa kijitawa ambao ndani yake mwenendo unasaidia tafakari. Amani na uhuru kutoka kwa woga vinaambatana na kuelekeza akili kwa Krishna. Msemo *mat-para* unafanya mwelekeo huo uwe wazi: mazoezi yamejikita kwake kama lengo kuu zaidi. Mkao na mkazo wa akili kwa hiyo vinaunganishwa na namna ya kuishi na ahadi ya ibada.
+Nadhiri ya *brahmacarya* inapa kifungu hiki muktadha wa kijitawa ambao ndani yake mwenendo unasaidia tafakari. Amani na uhuru kutoka kwa woga vinaambatana na kuelekeza akili kwa Krishna. Msemo *mat-para* unafanya mwelekeo huo uwe wazi: mazoezi yamejikita kwake kama lengo kuu zaidi. Mkao na mkusanyiko wa akili kwa hiyo vinaunganishwa na namna ya kuishi na kujitolea kwa ibada.
 
 ## 6.15
 
@@ -184,7 +184,7 @@ Kwa yule ambaye chakula chake na burudani yake vina kiasi, ambaye juhudi yake ka
 
 ### Maelezo
 
-*Yukta* ina maana ya kuratibiwa au kuwa na kiasi. Chakula, burudani, tendo, kulala na kuamka vyote vinapaswa kuratibiwa. Kwa mtu anayezingatia kipimo hiki, yoga huangamiza mateso. Hili linatoa kanuni chanya inayolingana na kukataliwa kwa kupindukia na kunyimwa kupita kiasi katika 6.16.
+*Yukta* ina maana ya kudhibitiwa au kuwa na kiasi. Chakula, burudani, tendo, kulala na kuamka vyote vinapaswa kudhibitiwa. Kwa mtu anayezingatia kipimo hiki, yoga huangamiza mateso. Hili linatoa kanuni chanya inayolingana na kukataliwa kwa kupindukia na kunyimwa katika 6.16.
 
 ## 6.18
 
@@ -214,7 +214,7 @@ Katika hali hiyo akili hutulia, ikidhibitiwa kupitia mazoezi ya yoga; hapo, kwa 
 
 ### Maelezo
 
-Akili hutulia kupitia udhibiti wa kiyogi. Mtekelezaji huiona nafsi kupitia nafsi na huridhika katika nafsi. Vipengele hivi vinaeleza hali ya kutafakari inayoendelezwa hadi 6.23, ambapo Krishna anataja kutengana kwake na mateso kuwa yoga.
+Akili hutulia kupitia udhibiti katika yoga. Mtekelezaji huiona nafsi kupitia nafsi na huridhika katika nafsi. Vipengele hivi vinaeleza hali ya kutafakari inayoendelezwa hadi 6.23, ambapo Krishna anataja kutengana kwake na mateso kuwa yoga.
 
 ## 6.21
 
@@ -240,11 +240,11 @@ Baada ya kufikia hali hii, yogin haoni mafanikio mengine yoyote kuwa makubwa zai
 
 ### Maana
 
-Jua ya kwamba kutengana na ushirika wa mateso ndiko kunakoitwa yoga. Yoga hii inapaswa kufanyiwa mazoezi kwa azimio na akili isiyokata tamaa.
+Jua ya kwamba kutengana na kuungana na mateso ndiko kunakoitwa yoga. Yoga hii inapaswa kufanyiwa mazoezi kwa azimio na akili isiyokata tamaa.
 
 ### Maelezo
 
-Krishna anafafanua yoga kuwa kutengana, *viyoga*, na ushirika wa mateso. Hili linakamilisha maelezo ya mafanikio katika 6.20–22. Mazoezi yanapaswa kufanywa kwa azimio thabiti na akili isiyovunjika moyo.
+Krishna anafafanua yoga kuwa kutengana, *viyoga*, na kuungana na mateso. Hili linakamilisha maelezo ya mafanikio katika 6.20–22. Mazoezi yanapaswa kufanywa kwa azimio thabiti na akili isiyovunjika moyo.
 
 ## 6.24
 
@@ -304,7 +304,7 @@ Nafsi iliyounganishwa na yoga, ikitazama kila mahali kwa mtazamo sawia, huiona n
 
 ### Maelezo
 
-Upeo wa maono ya tafakari sasa unakuwa wa ulimwengu wote. Tafsiri za kimapokeo zinatofautiana kuhusu falsafa yake ya kimetafizikia: Shankara anasoma kifungu hiki kupitia utambulisho mmoja wa nafsi na Brahman, ilhali Ramanuja anasisitiza mfanano wa kimsingi wa nafsi mbalimbali mbali na tofauti zake za kimwili. Mwelekeo wa moja kwa moja unaelekea kwenye mtazamo sawia kwa viumbe vyote, ukipanua usawa ulioelezwa katika Sura ya 5. [3]
+Upeo wa maono ya tafakari sasa unakuwa wa ulimwengu wote. Tafsiri za kimapokeo zinatofautiana kuhusu falsafa yake ya kimetafizikia: Shankara anasoma kifungu hiki kwa kuichukulia nafsi na Brahman kuwa kitu kilekile, ilhali Ramanuja anasisitiza mfanano wa kimsingi wa nafsi mbalimbali mbali na tofauti zake za kimwili. Mwelekeo wa moja kwa moja unaelekea kwenye mtazamo sawia kwa viumbe vyote, ukipanua usawa ulioelezwa katika Sura ya 5. [3]
 
 ## 6.30
 
@@ -380,11 +380,11 @@ Krishna anaona yoga kuwa ngumu kwa mtu asiye na udhibiti wa nafsi. Kwa mtu anaye
 
 ### Maana
 
-Arjuna alisema: Nini huwa hatima ya mtu aliye na imani lakini asiye na uvumilivu wa kutosha, ambaye akili yake huanguka mbali na yoga kabla ya kufikia ukamilifu wake, Krishna?
+Arjuna alisema: Nini huwa hatima ya mtu aliye na imani lakini asiye na juhudi endelevu za kutosha, ambaye akili yake huanguka mbali na yoga kabla ya kufikia ukamilifu wake, Krishna?
 
 ### Maelezo
 
-Arjuna anauliza kuhusu hatima ya mtu aliye na imani lakini anashindwa kuvumilia. Akili hugeuka mbali na yoga kabla ukamilifu haujafikiwa. Swali lake linahusu kinachotokea baada ya mazoezi haya ambayo hayajakamilika, jambo ambalo Krishna analijibu kupitia maelezo ya stahili na kuzaliwa upya.
+Arjuna anauliza kuhusu hatima ya mtu aliye na imani lakini anashindwa kuendelea kwa uthabiti. Akili hugeuka mbali na yoga kabla ukamilifu haujafikiwa. Swali lake linahusu kinachotokea baada ya mazoezi haya ambayo hayajakamilika, jambo ambalo Krishna analijibu kupitia maelezo ya thawabu za matendo mema na kuzaliwa upya.
 
 ## 6.38
 
@@ -404,7 +404,7 @@ Krishna, unapaswa kuondoa shaka yangu hii kabisa, kwani hakuna mtu mwingine yeyo
 
 ### Maelezo
 
-Arjuna anamwomba Krishna aondoe shaka hiyo kabisa na kusema hakuna mtu mwingine anayeweza kufanya hivyo. Shaka hiyo ni hatima ya mtekelezaji asiyefanikiwa iliyoulizwa katika 6.37–38. Jibu la Krishna linahusu majaaliwa ya mtu huyo hapa duniani, katika malimwengu mengine na katika maisha yajayo.
+Arjuna anamwomba Krishna aondoe shaka hiyo kabisa na kusema hakuna mtu mwingine anayeweza kufanya hivyo. Shaka hiyo ni hatima ya mtekelezaji asiyefanikiwa iliyoulizwa katika 6.37–38. Jibu la Krishna linahusu majaaliwa ya mtu huyo hapa duniani, katika malimwengu mengine na katika kuzaliwa upya siku zijazo.
 
 ## 6.40
 
@@ -414,17 +414,17 @@ Bwana alisema: Partha, hakuna maangamizi kwa mtu huyo hapa wala ahera. Hakuna mt
 
 ### Maelezo
 
-Krishna anakanusha kuwa mtekelezaji ambaye hajafanikiwa anaangamizwa katika ulimwengu huu au baadaye. Hakuna mtu atendaye mema afikiaye hatima mbaya. Uhakikisho huu unajibu hofu ya Arjuna ya kupoteza matunda ya matendo na lengo la yoga.
+Krishna anakanusha kuwa mtekelezaji ambaye hajafanikiwa anaangamizwa katika ulimwengu huu au baada ya kifo. Hakuna mtu atendaye mema afikiaye hatima mbaya. Uhakikisho huu unajibu hofu ya Arjuna ya kupoteza matunda ya matendo na lengo la yoga.
 
 ## 6.41
 
 ### Maana
 
-Baada ya kufikia malimwengu ya wale wanaotenda kwa ustahili na kuishi huko kwa zama ndefu, yule aliyeshindwa katika yoga huzaliwa katika nyumba safi na yenye ufanisi.
+Baada ya kufikia malimwengu ya wale wanaofanya matendo yenye thawabu na kuishi huko kwa zama ndefu, yule aliyeshindwa katika yoga huzaliwa katika familia safi na yenye ustawi.
 
 ### Maelezo
 
-Yogin ambaye hajafanikiwa kwanza hufikia malimwengu yaliyopatikana kwa matendo yenye stahili na hukaa huko kwa muda mrefu. Baada ya makazi hayo, mtu huyo huzaliwa upya katika nyumba safi na tajiri. Krishna anaeleza thawabu ya kimbingu ikifuatiwa na kuzaliwa kwa binadamu katika mazingira bora.
+Yogin ambaye hajafanikiwa kwanza hufikia malimwengu yaliyopatikana kwa matendo yenye thawabu na hukaa huko kwa muda mrefu. Baada ya makazi hayo, mtu huyo huzaliwa upya katika familia safi na tajiri. Krishna anaeleza thawabu ya kimbingu ikifuatiwa na kuzaliwa kwa binadamu katika mazingira bora.
 
 ## 6.42
 
@@ -434,7 +434,7 @@ Au mtu kama huyo huzaliwa katika familia ya mayogin wenye hekima. Kuzaliwa kwa n
 
 ### Maelezo
 
-Kuzaliwa kwingine kulikotajwa ni katika familia ya mayogin wenye hekima. Krishna anatangaza kuzaliwa huku kuwa adimu zaidi kuliko nyumba safi na yenye ufanisi iliyoelezwa katika 6.41. Kunamweka mtekelezaji aliyezaliwa upya miongoni mwa watu ambao tayari wana ujuzi wa kiyogi.
+Kuzaliwa kwingine kulikotajwa ni katika familia ya mayogin wenye hekima. Krishna anatangaza kuzaliwa huku kuwa adimu zaidi kuliko familia safi na yenye ustawi iliyoelezwa katika 6.41. Kunamweka mtekelezaji aliyezaliwa upya miongoni mwa watu ambao tayari wana ujuzi wa kiyogi.
 
 ## 6.43
 
@@ -460,11 +460,11 @@ Mazoezi kutoka maisha yaliyopita humvuta mtu huyo mbele, hata bila hiari. Krishn
 
 ### Maana
 
-Lakini yogin anayejitahidi kwa bidii, aliyetakaswa na makosa na kuletwa kwenye ukomavu kupitia kuzaliwa mara nyingi, ndipo hufikia kituo cha juu kabisa.
+Lakini yogin anayejitahidi kwa bidii, aliyetakaswa kwa kuondolewa makosa na kuletwa kwenye ukomavu kupitia kuzaliwa mara nyingi, ndipo hufikia lengo kuu kabisa.
 
 ### Maelezo
 
-Yogin anayejitahidi, aliyetakaswa na dhambi na aliyefikia ukomavu kupitia kuzaliwa mara nyingi hufikia kituo cha juu kabisa. Krishna anaeleza ukamilishaji kupitia kuzaliwa tena na tena pamoja na juhudi za mtekelezaji. Haya ni matokeo ya mwisho ya safari iliyoendelezwa upya baada ya kushindwa hapo awali.
+Yogin anayejitahidi, aliyetakaswa kwa kuondolewa dhambi na aliyefikia ukomavu kupitia kuzaliwa mara nyingi hufikia lengo kuu kabisa. Krishna anaeleza ukamilishaji kupitia kuzaliwa tena na tena pamoja na juhudi za mtekelezaji. Haya ni matokeo ya mwisho ya safari iliyoendelezwa upya baada ya kushindwa hapo awali.
 
 ## 6.46
 
@@ -474,7 +474,7 @@ Yogin ni mkuu kuliko wanaofanya mazoezi ya kujinyima, anahesabiwa kuwa mkuu kuli
 
 ### Maelezo
 
-Krishna anaisifu yoga kwa kuilinganisha na taaluma kadhaa zinazotambulika. Wafafanuzi wanabainisha ujuzi unaolinganishwa: Shankara anatambulisha elimu ya maandiko matakatifu hapa, ilhali Ramanuja anaeleza ujuzi mwingine mbali na ujuzi wa nafsi. Ulinganisho huo kwa hiyo unaleta msisitizo kwenye uelewa uliotimizwa ulioendelezwa katika sura hii. Kusudi lake ni kumtia moyo Arjuna kuelekea mazoezi ambayo maandalizi na utimilifu wake ndiyo kwanza yameelezwa. [4]
+Krishna anaisifu yoga kwa kuilinganisha na taaluma kadhaa zinazotambulika. Wafafanuzi wanabainisha ujuzi unaolinganishwa: Shankara anatambulisha elimu ya maandiko matakatifu hapa, ilhali Ramanuja anaeleza ujuzi mwingine mbali na ujuzi wa nafsi. Ulinganisho huo kwa hiyo unaleta msisitizo kwenye uelewa unaotokana na uzoefu wa moja kwa moja ulioendelezwa katika sura hii. Kusudi lake ni kumtia moyo Arjuna kuelekea mazoezi ambayo maandalizi na utimilifu wake ndiyo kwanza yameelezwa. [4]
 
 ## 6.47
 
@@ -490,7 +490,7 @@ Sura inafungwa kwa kuupa ufafanuzi wake wa juu kabisa kiini cha ibada. Kuzama kw
 
 1. **Bhagavad Gita, Sura ya 6, chanzo cha Kisanskriti.** Maandishi ya Devanagari yanayoonyeshwa na IAST yake inayozalishwa yanafuata unakili wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, yakifungwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unakili ya ndani yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi kutoka chanzo asilia haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VI.** Ulinganisho ulio katika milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo yaliyo hapa ni maandishi asilia yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VI.** Ulinganisho ulio katika milki ya umma kwa mfuatano na istilahi za sura hii. Maana na maelezo yaliyo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya VI](https://sacred-texts.com/book/the-bhagavadgita/chatper-vi).
 
 3. **Shankara na Ramanuja, ufafanuzi wa Kisanskriti kuhusu Bhagavad Gita 6.29.** Ulinganisho unahusu usomaji usio wa uwili wa nafsi na Brahman pamoja na usomaji unaolenga mfanano wa kimsingi wa nafsi mbalimbali zaidi ya tofauti za kimwili. [Ufafanuzi wa kimapokeo kuhusu 6.29](https://www.bhagavadgita.eu/en/?p=3487).
 

@@ -1,7 +1,7 @@
 ---
-title: 'Bhagavad Gita, Sura ya 10: kutambua fahari ya kiungu duniani'
+title: 'Bhagavad Gita, Sura ya 10: kutambua utukufu wa kiungu duniani'
 excerpt: >-
-  Maana asilia na maelezo ya kimuktadha kwa aya zote 42 kuhusu udhihirisho
+  Tafsiri ya Kiswahili ya maana na maelezo ya kimuktadha ya Kiingereza yaliyoandikwa upya kwa aya zote 42 kuhusu udhihirisho
   wa kiungu na mazoezi ya utambuzi.
 scriptureChapterFor: bhagavad-gita
 chapter: 10
@@ -15,7 +15,7 @@ sourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a
 
 Krishna anaeleza ukuu wake na ufahamu anaowapa waja wake. Arjuna anauliza ni maumbo na udhihirisho upi anaopaswa kuutafakari. Krishna anataja mifano miongoni mwa miungu, wahenga, wanyama, watawala, matukio ya kimaumbile, maneno na sifa za kibinadamu, ikiwemo ufalme, adhabu na kamari. Anamalizia kwa kusema kwamba anaushikilia ulimwengu wote kwa sehemu moja tu ya nafsi yake.
 
-Kila **Maana** inawasilisha maandishi ya Kisanskriti kwa Kiswahili. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya husika. Tafsiri za kimapokeo zilizotajwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inatafsiri maana ya Kiingereza inayowasilisha maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya husika. Tafsiri za kimapokeo zilizotajwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 10.1
 
@@ -35,27 +35,27 @@ Makundi ya miungu na wahenga wakuu hawajui asili yangu, kwani kwa kila namna mim
 
 ### Maelezo
 
-Hata viumbe wanaohusishwa na maarifa ya kipekee wamo ndani ya utegemezi anaoueleza Krishna. Kutoweza kwao kujua asili yake kunatokana na utangulizi wake kama chanzo chao. Dai hili linavuka mipaka ya kibinadamu, likipa nguvu ya kiteolojia orodha inayokuja ya miungu na wahenga. Udhihirisho wa Krishna unaweza kutambuliwa miongoni mwao ilhali uhalisia wake unabaki kuwa kabla ya kuwepo na uwezo wa mshiriki yeyote mahususi.
+Hata viumbe wanaohusishwa na maarifa ya kipekee wamo ndani ya utegemezi anaoueleza Krishna. Kutoweza kwao kujua asili yake kunatokana na kutangulia kwake kama chanzo chao. Dai hili linavuka mipaka ya kibinadamu, likipa nguvu ya kiteolojia orodha inayokuja ya miungu na wahenga. Udhihirisho wa Krishna unaweza kutambuliwa miongoni mwao ilhali uhalisia wake unabaki kuwa kabla ya kuwepo na uwezo wa mshiriki yeyote mahususi.
 
 ## 10.3
 
 ### Maana
 
-Yeyote miongoni mwa wanadamu wanaokufa anayenijua mimi kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa walimwengu, yuko huru na udanganyifu na ameachiliwa kutoka kwa makosa yote.
+Yeyote miongoni mwa wanadamu wanaokufa anayenijua mimi kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa malimwengu, yuko huru na upotovu wa ufahamu na ameachiliwa kutoka kwa makosa yote.
 
 ### Maelezo
 
-Mtu anayemjua Krishna kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa walimwengu anawekwa huru na udanganyifu na makosa yote. Maelezo hayo matatu yanamtofautisha na miungu na wahenga ambao anadai kuwa asili yao. Kwa hiyo, kumjua katika kweli kuna matokeo yaliyotajwa kwa wanadamu wanaokufa: kuachiliwa kutoka kwa dhambi zinazowafunga.
+Mtu anayemjua Krishna kama asiyezaliwa, asiye na mwanzo na Bwana mkuu wa malimwengu anawekwa huru na upotovu wa ufahamu na makosa yote. Maelezo hayo matatu yanamtofautisha na miungu na wahenga ambao anadai kuwa asili yao. Kwa hiyo, kumjua kwa hakika kuna matokeo yaliyotajwa kwa wanadamu wanaokufa: kuachiliwa kutoka kwa dhambi zinazowafunga.
 
 ## 10.4
 
 ### Maana
 
-Ufahamu, maarifa, uhuru kutokana na udanganyifu, subira, ukweli, udhibiti wa hisi, utulivu wa akili, raha, maumivu, kutokea, kupita, hofu na kutokuwa na hofu—
+Ufahamu, maarifa, uhuru kutokana na upotovu wa ufahamu, subira, ukweli, udhibiti wa hisi, utulivu wa akili, raha, maumivu, kutokea, kupita, hofu na kutokuwa na hofu—
 
 ### Maelezo
 
-Orodha hii inaendelea katika aya inayofuata. Ufahamu, maarifa na uhuru kutokana na udanganyifu vinaonekana pamoja na kujizuia, subira na ukweli; raha, maumivu, kuzaliwa, kifo, hofu na kutokuwa na hofu vimejumuishwa pia. Vyote vinapokea sifa moja katika 10.5: hali hizi mbalimbali za viumbe hutoka kwa Krishna pekee. Anadai kuwa chanzo chao katika maumbo yao yanayopingana.
+Orodha hii inaendelea katika aya inayofuata. Ufahamu, maarifa na uhuru kutokana na upotovu wa ufahamu vinaonekana pamoja na kujizuia, subira na ukweli; raha, maumivu, kuzaliwa, kifo, hofu na kutokuwa na hofu vimejumuishwa pia. Vyote vinapokea sifa moja katika 10.5: hali hizi mbalimbali za viumbe hutoka kwa Krishna pekee. Anadai kuwa chanzo chao katika maumbo yao yanayopingana.
 
 ## 10.5
 
@@ -101,7 +101,7 @@ Uhusiano kati ya maarifa na ibada unaelezwa moja kwa moja. Wenye hekima wanamtam
 
 ### Maana
 
-Akili zao zikielekezwa kwangu na maisha yao yakijitolea kwangu, wakielimishana na kuzungumza nami daima kunihusu mimi, wanapata kuridhika na furaha.
+Akili zao zikielekezwa kwangu na maisha yao yakijitolea kwangu, wakielimishana na kuzungumza daima kunihusu mimi, wanapata kuridhika na furaha.
 
 ### Maelezo
 
@@ -131,7 +131,7 @@ Taswira ya taa inafanya maarifa kuwa uwepo unaoangaza ndani ya maisha ya mja. Kr
 
 ### Maana
 
-Arjuna alisema: Wewe ndiwe Brahman mkuu, makao makuu, mtakasaji mkuu, Mtu wa kiungu wa milele, mungu wa awali, asiyezaliwa na anayeenea kote—
+Arjuna alisema: Wewe ndiwe Brahman mkuu, makao yaliyo juu kabisa, mtakasaji mkuu, Mtu wa kiungu wa milele, mungu wa awali, asiyezaliwa na anayeenea kote—
 
 ### Maelezo
 
@@ -165,17 +165,17 @@ Wewe pekee unajijua mwenyewe kupitia wewe mwenyewe, Mtu mkuu, chanzo cha viumbe,
 
 ### Maelezo
 
-Anuani zinazorudiwa zinamweleza Krishna kupitia mahusiano yaliyokwisha kujengwa katika sura hii. Uchanzo, ubwana na ukuu juu ya viumbe vya kiungu vinaungana na dai la kujijua mwenyewe. Maneno ya Arjuna yanakiri kikomo cha uchunguzi wa kawaida huku yakimwomba mzungumzaji ajifunue mwenyewe. Hoja hii ni muhimu kwa simulizi: mafundisho zaidi na maono ya Sura ya 11 yatatokea kupitia tendo la ufunuo wa kiungu wa nafsi yake.
+Majina ya kumwita yanayorudiwa zinamweleza Krishna kupitia mahusiano yaliyokwisha kujengwa katika sura hii. Uchanzo, ubwana na ukuu juu ya viumbe vya kiungu vinaungana na dai la kujijua mwenyewe. Maneno ya Arjuna yanakiri kikomo cha uchunguzi wa kawaida huku yakimwomba mzungumzaji ajifunue mwenyewe. Hoja hii ni muhimu kwa simulizi: mafundisho zaidi na maono ya Sura ya 11 yatatokea kupitia tendo la ufunuo wa kiungu wa nafsi yake.
 
 ## 10.16
 
 ### Maana
 
-Unapaswa kueleza kikamilifu udhihirisho wako wa kiungu, ambao kwao unaenea na kubaki katika walimwengu hawa wote.
+Unapaswa kueleza kikamilifu udhihirisho wako wa kiungu, ambao kwao unaenea na kubaki katika malimwengu hawa wote.
 
 ### Maelezo
 
-Arjuna anaomba maumbo mengi ambayo kupitia kwayo uwepo huo mkuu unaweza kutafakariwa. Ombi linahusu jinsi Krishna anavyoenea katika walimwengu, likitoa mwelekeo halisi kwa madai ya awali ya kidhahania kuhusu kuwa chanzo. “Kikamilifu” linaonyesha ukubwa wa hamu ya Arjuna kusikia, ilhali Krishna atafafanua hivi karibuni kwamba orodha yoyote inayosemwa lazima iwe ya kuchagua. Mvutano kati ya uhalisia usioisha na maelezo yenye kikomo unaunda orodha ya sura hii.
+Arjuna anaomba maumbo mengi ambayo kupitia kwayo uwepo huo unaoenea kotekote unaweza kutafakariwa. Ombi linahusu jinsi Krishna anavyoenea katika malimwengu, likitoa mwelekeo halisi kwa madai ya awali ya kidhahania kuhusu kuwa chanzo. “Kikamilifu” linaonyesha ukubwa wa hamu ya Arjuna kusikia, ilhali Krishna atafafanua hivi karibuni kwamba orodha yoyote inayosemwa lazima iwe ya kuchagua. Mvutano kati ya uhalisia usioisha na maelezo yenye kikomo unaunda orodha ya sura hii.
 
 ## 10.17
 
@@ -221,7 +221,7 @@ Udhihirisho wa kwanza ni wa ndani na wa ulimwengu wote. Krishna anatambulishwa n
 
 ### Maana
 
-Miongoni mwa Waaditya mimi ni Vishnu; miongoni mwa mianga, jua liangazalo. Miongoni mwa Wamarut mimi ni Marichi, na miongoni mwa makundi ya nyota au nyota, mwezi.
+Miongoni mwa Waaditya mimi ni Vishnu; miongoni mwa mianga, jua liangazalo. Miongoni mwa Wamarut mimi ni Marichi, na miongoni mwa vituo vya mwezi au nyota, mwezi.
 
 ### Maelezo
 
@@ -275,7 +275,7 @@ Miongoni mwa miti yote mimi ni ashvattha; miongoni mwa wahenga wa kiungu, Narada
 
 ### Maelezo
 
-Mti na watu watatu mashuhuri wanaleta pamoja mandhari takatifu, uwezo wa kuona mbali, sanaa ya mbinguni na maarifa kamilifu. Ashvattha, unaojulikana kama mti wa pipal, utakuwa taswira kuu ya Sura ya 15 katika muktadha tofauti. Hapa ni udhihirisho mmoja uliochaguliwa miongoni mwa miti. Mifano iliyotajwa ya aya hii inahifadhi utambulisho wake mahususi huku ikihudumia lengo la pamoja la kuelekeza umakini kwa Krishna kupitia kile kinachoheshimiwa au kufanikiwa kwa njia ya kipekee.
+Mti na watu watatu mashuhuri wanaleta pamoja mandhari takatifu, uwezo wa kuona mambo ya kiroho, sanaa ya mbinguni na maarifa kamilifu. Ashvattha, unaojulikana kama mti wa pipal, utakuwa taswira kuu ya Sura ya 15 katika muktadha tofauti. Hapa ni udhihirisho mmoja uliochaguliwa miongoni mwa miti. Mifano iliyotajwa ya aya hii inahifadhi utambulisho wake mahususi huku ikihudumia lengo la pamoja la kuelekeza umakini kwa Krishna kupitia kile kinachoheshimiwa au kufanikiwa kwa njia ya kipekee.
 
 ## 10.27
 
@@ -331,7 +331,7 @@ Krishna anajitambulisha na upepo miongoni mwa watakasaji, Rama miongoni mwa wabe
 
 ### Maana
 
-Wa viumbe vyote mimi ni mwanzo, mwisho na katikati, Arjuna. Miongoni mwa nyanja za maarifa mimi ni maarifa ya nafsi; miongoni mwa wale wanaojadiliana, mimi ni mjadala wenye mantiki.
+Kwa kila uumbaji mimi ni mwanzo, mwisho na katikati, Arjuna. Miongoni mwa nyanja za maarifa mimi ni maarifa ya nafsi; miongoni mwa wale wanaojadiliana, mimi ni mjadala wenye mantiki.
 
 ### Maelezo
 
@@ -345,7 +345,7 @@ Miongoni mwa herufi mimi ni sauti A; miongoni mwa maneno ambatano, neno ambatano
 
 ### Maelezo
 
-Lugha inakuwa uwanja wa tafakari kupitia sauti yake ya msingi na maumbo yake ya muunganiko. Neno ambatano la usawa, dvandva, huunganisha maneno huku likihifadhi hadhi yao ya pamoja au ya kikundi. Kisha aya inahama kutoka muundo wa kilugha kwenda kwa wakati usioisha na tegemeo linaloelekea kila upande. Upeo huu ni wa makusudi: utamkaji wa usemi na hali zinazozunguka za kuwepo vyote vinaweza kuelekeza fikira kuelekea uwepo unaotegemeza anaoueleza Krishna.
+Lugha inakuwa uwanja wa tafakari kupitia sauti yake ya msingi na maumbo yake ya muunganiko. Neno ambatano la usawa, dvandva, huunganisha maneno huku likihifadhi hadhi yao ya jozi au ya kikundi. Kisha aya inahama kutoka muundo wa kilugha kwenda kwa wakati usioisha na tegemeo linaloelekea kila upande. Upeo huu ni wa makusudi: utamkaji wa usemi na hali zinazozunguka za kuwepo vyote vinaweza kuelekeza fikira kuelekea uwepo unaotegemeza anaoueleza Krishna.
 
 ## 10.34
 
@@ -355,7 +355,7 @@ Mimi ni kifo, kinachochukua kila kitu, na kutokea kwa wale ambao bado hawajakuwe
 
 ### Maelezo
 
-Krishna anajitambulisha na kifo kinachochukua kila kitu na na kutokea kwa viumbe ambao bado hawajazaliwa. Miongoni mwa nguvu za kike anataja sifa, ustawi, usemi, kumbukumbu, akili, uthabiti na msamaha. Sifa hizi zina majina ya kike na uwasilishaji wa kiungu. Tamko hilo linajumuisha mwisho na mwanzo wa uhai pamoja na nguvu mashuhuri zilizotajwa katika nusu ya pili ya aya.
+Krishna anajitambulisha na kifo kinachochukua kila kitu na na kutokea kwa viumbe ambao bado hawajazaliwa. Miongoni mwa nguvu za kike anataja sifa, ustawi, usemi, kumbukumbu, akili, uthabiti na msamaha. Sifa hizi zina majina ya kike na uwakilishi kama nafsi za kiungu. Tamko hilo linajumuisha mwisho na mwanzo wa uhai pamoja na nguvu mashuhuri zilizotajwa katika nusu ya pili ya aya.
 
 ## 10.35
 
@@ -391,7 +391,7 @@ Vasudeva linamtaja Krishna miongoni mwa Wavrishni; Dhananjaya linamtaja Arjuna m
 
 ### Maana
 
-Miongoni mwa wale wanaotia nidhamu mimi ni fimbo ya mamlaka; miongoni mwa wanaotafuta ushindi, sera thabiti. Miongoni mwa siri mimi ni ukimya, na miongoni mwa wajuzi, maarifa.
+Miongoni mwa wale wanaotia nidhamu mimi ni fimbo ya mamlaka; miongoni mwa wanaotafuta ushindi, sera yenye busara. Miongoni mwa siri mimi ni ukimya, na miongoni mwa wajuzi, maarifa.
 
 ### Maelezo
 
@@ -401,11 +401,11 @@ Fimbo, daṇḍa, ni chombo cha adhabu au nidhamu. Krishna anajitambulisha nayo 
 
 ### Maana
 
-Chochote kilicho mbegu ya viumbe vyote, mimi ndiye hicho, Arjuna. Hakuna kiumbe kinachotembea au kisichotembea kinachoweza kuwepo bila mimi.
+Chochote kilicho mbegu ya viumbe vyote, mimi ndiye hicho, Arjuna. Hakuna kiumbe kinachosogea au kisichosogea kinachoweza kuwepo bila mimi.
 
 ### Maelezo
 
-Krishna anajiita mbegu ya viumbe vyote na kusema kwamba hakuna kiumbe kinachotembea au kisichotembea kinachoweza kuwepo bila yeye. Tamko hili linaenea katika ulimwengu wote baada ya udhihirisho mahususi uliotajwa hivi punde. Mbegu inamtaja kama chanzo chao, huku “bila mimi” ikieleza utegemezi wao endelevu. Kila kiumbe kimejumuishwa katika uhusiano huu, zaidi ya mifano bora iliyotajwa mmoja mmoja.
+Krishna anajiita mbegu ya viumbe vyote na kusema kwamba hakuna kiumbe kinachosogea au kisichosogea kinachoweza kuwepo bila yeye. Tamko hili linaenea katika ulimwengu wote baada ya udhihirisho mahususi uliotajwa hivi punde. Mbegu inamtaja kama chanzo chao, huku “bila mimi” ikieleza utegemezi wao endelevu. Kila kiumbe kimejumuishwa katika uhusiano huu, zaidi ya mifano bora iliyotajwa mmoja mmoja.
 
 ## 10.40
 
@@ -415,17 +415,17 @@ Hakuna mwisho kwa udhihirisho wangu wa kiungu, ewe mchomaji wa maadui. Maelezo h
 
 ### Maelezo
 
-Krishna anasema kwamba udhihirisho wake wa kiungu hauna mwisho. Maelezo yaliyotolewa hivi punde ni ishara tu ya upana wake, yakirudia kizuizi cha 10.19. Arjuna aliomba maelezo kamili; Krishna ametaja udhihirisho mkuu na sasa anaeleza kutokwisha kwake. Aya inayofuata inatoa kanuni inayojumuisha viumbe vingine vinavyotambulika kwa fahari, ustawi au nguvu.
+Krishna anasema kwamba udhihirisho wake wa kiungu hauna mwisho. Maelezo yaliyotolewa hivi punde ni ishara tu ya upana wake, yakirudia kizuizi cha 10.19. Arjuna aliomba maelezo kamili; Krishna ametaja udhihirisho mkuu na sasa anaeleza kutokwisha kwake. Aya inayofuata inatoa kanuni inayojumuisha viumbe vingine vinavyotambulika kwa utukufu, ustawi au nguvu.
 
 ## 10.41
 
 ### Maana
 
-Kiumbe chochote chenye fahari, uzuri au nguvu ya kipekee, elewa kwamba kitu hicho chenyewe hutoka katika sehemu ya mng’ao wangu.
+Kiumbe chochote chenye utukufu wa kipekee, uzuri au nguvu, elewa kwamba kitu hicho chenyewe hutoka katika sehemu ya mng’ao wangu.
 
 ### Maelezo
 
-Uteuzi wa mifano unakuwa kanuni pana zaidi ya tafakari. Fahari, ustawi na nguvu imara vinaweza kuelekeza umakini kuelekea mng’ao ambao vinatokana nao. Aṃśa, “sehemu,” inaupa uhusiano huo lugha ya ushiriki bila kugeuza mfano wowote mmoja kuwa kipimo kinachomaliza uhalisia wa Krishna. Dai hilo pia linaweka tofauti halisi za uwezo duniani zikionekana: umaarufu wao unaweza kuhudumia utambuzi huku utegemezi wao ukibaki kuwa wa msingi.
+Uteuzi wa mifano unakuwa kanuni pana zaidi ya tafakari. Utukufu, ustawi na nguvu imara vinaweza kuelekeza umakini kuelekea mng’ao ambao vinatokana nao. Aṃśa, “sehemu,” inaupa uhusiano huo lugha ya ushiriki bila kugeuza mfano wowote mmoja kuwa kipimo kinachomaliza uhalisia wa Krishna. Dai hilo pia linaweka tofauti halisi za uwezo duniani zikionekana: kujipambanua kwao kunaweza kuhudumia utambuzi huku utegemezi wao ukibaki kuwa wa msingi.
 
 ## 10.42
 
@@ -441,6 +441,6 @@ Hitimisho linakusanya orodha hiyo katika kauli moja pana. Uwepo wa Krishna unaos
 
 1. **Bhagavad Gita, Sura ya 10, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST inayozalishwa vinafuata unukuzi wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliofungwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unukuzi wa ndani yaliyorekodiwa na kisomaji hiki. Tafsiri za kisasa na ufafanuzi wa chanzo asili haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya X.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya X.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotegemea Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).
 
-3. **Ufafanuzi wa kimapokeo wa Kisanskriti kuhusu Bhagavad Gita 10.6.** Shankara na Vishvanatha wanaonyesha mipangilio tofauti ya “wale wanne wa kale” na akina Manu. Usomaji wao wa kimapokeo umeelezwa katika maelezo; nathari ya Kiswahili ni tafsiri ya maandishi asilia. [Ufafanuzi asilia wa Kisanskriti](https://www.bhagavadgita.eu/en/?p=4284).
+3. **Ufafanuzi wa kimapokeo wa Kisanskriti kuhusu Bhagavad Gita 10.6.** Shankara na Vishvanatha wanaonyesha mipangilio tofauti ya “wale wanne wa kale” na akina Manu. Usomaji wao wa kimapokeo umeelezwa katika maelezo; nathari ya Kiswahili ni tafsiri ya maandishi asilia ya Kiingereza. [Ufafanuzi asilia wa Kisanskriti](https://www.bhagavadgita.eu/en/?p=4284).

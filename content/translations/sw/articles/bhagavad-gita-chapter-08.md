@@ -1,7 +1,7 @@
 ---
 title: 'Bhagavad Gita, Sura ya 8: ukumbusho na kisichoharibika'
 excerpt: >-
-  Maana asilia na maelezo ya aya zote 28 kuhusu nafsi, kifo, mizunguko ya
+  Tafsiri ya Kiswahili ya maana na maelezo ya Kiingereza yaliyoandikwa upya kwa aya zote 28 kuhusu nafsi, kifo, mizunguko ya
   ulimwengu na hatima ya juu kabisa.
 scriptureChapterFor: bhagavad-gita
 chapter: 8
@@ -13,9 +13,9 @@ textSourceHash: b1a35f91ef9c8992526a0806d55fc4d1b012119fcdb0d3843d31dbcd84ee97a2
 sourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607
 ---
 
-Arjuna anauliza kuhusu Brahman, nafsi, tendo na uungu, na jinsi Krishna anavyojulikana wakati wa kifo. Krishna anafundisha kumkumbuka yeye katika dakika ya mwisho, anaeleza hali zinazofikiwa baada ya kifo, na anaweka bayana mzunguko wa kiulimwengu wa mchana na usiku wa Brahma. Sura hii inatofautisha kurudi kwenye kuzaliwa upya na kufikia lengo lisiloharibika.
+Arjuna anauliza kuhusu Brahman, nafsi, tendo na uungu, na jinsi Krishna anavyojulikana wakati wa kifo. Krishna anafundisha kumkumbuka yeye katika wakati wa mwisho, anaeleza hali zinazofikiwa baada ya kifo, na anaweka bayana mzunguko wa kiulimwengu wa mchana na usiku wa Brahma. Sura hii inatofautisha kurudi kwenye kuzaliwa upya na kufikia lengo lisiloharibika.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zilizotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zilizotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 8.1
 
@@ -31,17 +31,17 @@ Arjuna anauliza maana ya istilahi zilizotambulishwa mwishoni mwa Sura ya 7. Brah
 
 ### Maana
 
-Ni nani bwana wa dhabihu hapa katika mwili huu, na anakuwapo vipi, Madhusudana? Unajulikanaje wakati wa kuondoka na wale ambao nafsi zao zimedhibitiwa?
+Ni nani bwana wa dhabihu hapa katika mwili huu, na anakuwapo vipi, Madhusudana? Ni kwa namna gani wale ambao nafsi zao zimedhibitiwa wanakujua wakati wa kuondoka?
 
 ### Maelezo
 
-Swali la pili linarejesha istilahi hizo kwenye mazoezi ya mwili. Arjuna anataka kujua jinsi dhabihu na uwepo wa kiungu vinavyohusu mwili ambao mtu anaishi ndani yake kweli. Swali la mwisho linashughulikia uhakikisho wa sura iliyotangulia kuhusu kumjua Krishna wakati wa kifo. Kwa hiyo mazungumzo yanauliza vyote viwili: uhalisia huo ni nini na uelewa wake unawezaje kubaki wenye ufanisi chini ya shinikizo la kuondoka.
+Swali la pili linarejesha istilahi hizo kwenye mazoezi katika maisha ya mwili. Arjuna anataka kujua jinsi dhabihu na uwepo wa kiungu vinavyohusu mwili ambao mtu anaishi ndani yake kweli. Swali la mwisho linashughulikia uhakikisho wa sura iliyotangulia kuhusu kumjua Krishna wakati wa kifo. Kwa hiyo mazungumzo yanauliza vyote viwili: uhalisia huo ni nini na uelewa wake unawezaje kubaki wenye ufanisi chini ya shinikizo la kuondoka.
 
 ## 8.3
 
 ### Maana
 
-Krishna alisema: Brahman ndiye mkuu kabisa asiyeweza kuharibika. Asili halisi ya mtu mwenyewe inaitwa *adhyātma*. Tendo la kutuma nje linaloleta hali za viumbe hai kuwepo linaitwa *karma*.
+Krishna alisema: Brahman ni uhalisia mkuu kabisa usioharibika. Asili halisi ya mtu mwenyewe inaitwa *adhyātma*. Tendo la kutuma nje linaloleta hali za viumbe hai kuwepo linaitwa *karma*.
 
 ### Maelezo
 
@@ -61,7 +61,7 @@ Ufafanuzi uliobaki unaunganisha kuwepo kunakobadilika, Mtu wa kiulimwengu na uwe
 
 ### Maana
 
-Yeyote anayeondoka katika dakika ya mwisho, akiuacha mwili huku akinikumbuka mimi pekee, anafikia hali yangu. Kuhusu hili hakuna shaka.
+Yeyote anayeondoka katika wakati wa mwisho, akiuacha mwili huku akinikumbuka mimi pekee, anafikia hali yangu. Kuhusu hili hakuna shaka.
 
 ### Maelezo
 
@@ -71,11 +71,11 @@ Krishna anaahidi hali yake mwenyewe kwa yeyote anayemkumbuka yeye pekee anapouac
 
 ### Maana
 
-Hali yoyote anayoikumbuka mtu anapouacha mwili mwishoni, hali hiyohiyo ndiyo inayofikiwa, mwana wa Kunti, kwa sababu mtu huyo ameumbwa nayo daima.
+Hali yoyote anayoikumbuka mtu anapouacha mwili mwishoni, hali hiyohiyo ndiyo inayofikiwa, mwana wa Kunti, kwa sababu mtu huyo amejengeka kwa kuizingatia daima.
 
 ### Maelezo
 
-Hali inayokumbukwa wakati wa kifo huamua hali inayofikiwa baada ya kuondoka. Krishna anaeleza hili kupitia kukaa kwa mtu daima katika hali hiyo maishani. Kukumbuka wakati wa kifo kwa hivyo kunaunganishwa na tafakari ya kimazoea. Kanuni hii inatoa sababu ya amri yake inayofuata: Arjuna anapaswa kumkumbuka Krishna wakati wote, akielekeza akili na ufahamu kwenye hatima atakayofikia.
+Hali inayokumbukwa wakati wa kifo huamua hali inayofikiwa baada ya kuondoka. Krishna anaeleza hili kupitia kuitafakari hali hiyo daima maishani. Kukumbuka wakati wa kifo kwa hivyo kunaunganishwa na tafakari ya kimazoea. Kanuni hii inatoa sababu ya amri yake inayofuata: Arjuna anapaswa kumkumbuka Krishna wakati wote, akielekeza akili na ufahamu kwenye hatima atakayofikia.
 
 ## 8.7
 
@@ -101,11 +101,11 @@ Kupitia akili iliyounganishwa na yoga ya mazoezi ya kurudiarudia, bila kwenda kw
 
 ### Maana
 
-Mtu anapaswa kumkumbuka mwonaji wa kale, mtawala, aliye mnyororo zaidi kuliko kilicho kinyororo, mtegemezaji wa vyote, ambaye umbo lake linapita fikira, anayeng’aa kama jua na aliye nje ya giza.
+Mtu anapaswa kumkumbuka mwonaji wa kale, mtawala, aliye mgumu zaidi kutambuliwa kuliko kilicho kigumu kutambuliwa, mtegemezaji wa vyote, ambaye umbo lake linapita fikira, anayeng’aa kama jua na aliye nje ya giza.
 
 ### Maelezo
 
-Mtu mkuu kabisa ni mwonaji wa kale na mtawala, mnyororo zaidi kuliko kitu kidogo kabisa na mtegemezaji wa vyote. Umbo lake linapita fikira, huku mwangaza wake ukifananishwa na jua na kuwekwa nje ya giza. Hizi ndizo sifa za kukumbukwa katika tafakari. Aya inayofuata inaeleza ibada, umakini na uelekezaji wa pumzi ya uhai unaoambatana na ukumbusho huo wakati wa kifo.
+Mtu mkuu kabisa ni mwonaji wa kale na mtawala, aliye mgumu zaidi kutambuliwa hata kuliko kitu kidogo kabisa na mtegemezaji wa vyote. Umbo lake linapita fikira, huku mwangaza wake ukifananishwa na jua na kuwekwa nje ya giza. Hizi ndizo sifa za kukumbukwa katika tafakari. Aya inayofuata inaeleza ibada, umakini na uelekezaji wa pumzi ya uhai unaoambatana na ukumbusho huo wakati wa kifo.
 
 ## 8.10
 
@@ -125,17 +125,17 @@ Nitaeleza kwa ufupi lengo lile lisiloharibika ambalo wajuzi wa Veda hutangaza, a
 
 ### Maelezo
 
-Krishna anatangaza lengo lisiloharibika linalotangazwa na wajuzi wa Veda na kuingiwa na watawa wanaojitahidi wasio na mshikamano. Pia ni lengo ambalo watu hutekeleza *brahmacarya*, useja na maisha matakatifu yenye nidhamu. Hatima ya pamoja inaunganisha maelezo haya ya kujifunza na mazoezi. Aya zinazofuata zinabainisha udhibiti wa hisi, umakini, uelekezaji wa pumzi ya uhai na utamkaji wa Om.
+Krishna anatangaza lengo lisiloharibika linalotangazwa na wajuzi wa Veda na kuingiwa na watawa wanaojitahidi wasio na mshikamano. Pia ni lengo ambalo watu hutekeleza *brahmacarya*, kujiepusha na ngono na maisha matakatifu yenye nidhamu. Hatima ya pamoja inaunganisha maelezo haya ya kujifunza na mazoezi. Aya zinazofuata zinabainisha udhibiti wa hisi, umakini, uelekezaji wa pumzi ya uhai na utamkaji wa Om.
 
 ## 8.12
 
 ### Maana
 
-Akizuia milango yote, akishikilia akili ndani ya moyo na kuweka pumzi ya uhai kichwani, mtu hubaki imara katika mkusanyiko wa kiyoga.
+Akizuia milango yote, akishikilia akili ndani ya moyo na kuweka pumzi ya uhai kichwani, mtu hubaki imara katika mkusanyiko wa akili katika yoga.
 
 ### Maelezo
 
-Mwanamafunzo hufunga milango ya hisi, hufunga akili ndani ya moyo na huweka pumzi ya uhai kichwani. Matendo haya huimarisha mkusanyiko wa kiyoga wakati wa kuondoka. Maeneo hayo ya mwili ni sehemu ya mazoezi yanayoelezwa: moyo hushikilia akili, huku kichwa kikishikilia *prāṇa*. Sentensi inaendelea na utamkaji wa Om na kumkumbuka Krishna katika aya inayofuata.
+Mwanamafunzo hufunga milango ya hisi, hufunga akili ndani ya moyo na huweka pumzi ya uhai kichwani. Matendo haya huimarisha mkusanyiko wa akili katika yoga wakati wa kuondoka. Maeneo hayo ya mwili ni sehemu ya mazoezi yanayoelezwa: moyo hushikilia akili, huku kichwa kikishikilia *prāṇa*. Sentensi inaendelea na utamkaji wa Om na kumkumbuka Krishna katika aya inayofuata.
 
 ## 8.13
 
@@ -145,7 +145,7 @@ Akitamka Om, silabi moja ambayo ni Brahman, na akinikumbuka mimi, yeyote anayeon
 
 ### Maelezo
 
-Sauti na ukumbusho vinaunganishwa pamoja. Om inatambuliwa kuwa Brahman, huku mwelekeo wa ndani ukibaki umeelekezwa kwa Krishna. Kwa hiyo usomaji una nafasi yake ndani ya tendo lililounganishwa la kukumbuka na kujitoa. Aya inakusanya ufafanuzi kutoka mwanzo wa sura katika mazoezi yaliyolengwa: uhalisia usioharibika, uwepo wa kiungu katika maisha ya mwili na mwelekeo wa mwisho wa mtafutaji vinawasilishwa kama vinavyohusiana pamoja.
+Sauti na ukumbusho vinaunganishwa pamoja. Om inatambuliwa kuwa Brahman, huku mwelekeo wa ndani ukibaki umeelekezwa kwa Krishna. Kwa hiyo utamkaji una nafasi yake ndani ya tendo lililounganishwa la kukumbuka na kujitoa. Aya inakusanya ufafanuzi kutoka mwanzo wa sura katika mazoezi yaliyolengwa: uhalisia usioharibika, uwepo wa kiungu katika maisha ya mwili na mwelekeo wa mwisho wa mtafutaji vinawasilishwa kama vinavyohusiana pamoja.
 
 ## 8.14
 
@@ -165,17 +165,17 @@ Wakiwa wamenifikia mimi, roho kuu ambazo zimepata utimilifu mkuu hazipati kuzali
 
 ### Maelezo
 
-Wale wanaomfikia Krishna hawarudi kwenye kuzaliwa. Kuzaliwa upya kunaelezwa kama makao ya muda ya mateso, na ukombozi kutoka kwayo ni utimilifu mkuu unaopatikana na roho hizi kuu. Tofauti ni kati ya kuzaliwa kunakoendelea na kumfikia Krishna. Aya inayofuata inapanua hili kwa ulimwengu wote wa kiulimwengu, ikiwa ni pamoja na ulimwengu wa juu kabisa wa Brahma.
+Wale wanaomfikia Krishna hawarudi kwenye kuzaliwa. Kuzaliwa upya kunaelezwa kama makao ya muda ya mateso, na ukombozi kutoka kwayo ni utimilifu mkuu unaopatikana na roho hizi kuu. Tofauti ni kati ya kuzaliwa kunakoendelea na kumfikia Krishna. Aya inayofuata inapanua hili kwa malimwengu yote ya kiulimwengu, ikiwa ni pamoja na ulimwengu wa juu kabisa wa Brahma.
 
 ## 8.16
 
 ### Maana
 
-Ulimwengu wote, hadi ulimwengu wa Brahma, unakabiliwa na kurudi, Arjuna. Lakini baada ya kunifikia mimi, mwana wa Kunti, hakuna kuzaliwa tena.
+Malimwengu yote, hadi ulimwengu wa Brahma, yanakabiliwa na kurudi, Arjuna. Lakini baada ya kunifikia mimi, mwana wa Kunti, hakuna kuzaliwa tena.
 
 ### Maelezo
 
-Hata ulimwengu wa juu kabisa uliotajwa katika mpangilio wa kiulimwengu unabaki ndani ya marudio. Brahma hapa ni muumba anayehusishwa na ulimwengu na muda wa kiulimwengu unaopimika, ilhali Brahman katika ufafanuzi wa ufunguzi ilitaja uhalisia usioharibika. Kuweka wazi tofauti hiyo kunaeleza mlinganisho huo. Krishna anatoa hatima iliyo nje ya safu nzima ya ulimwengu uliopangwa, badala ya kukaa muda mrefu tu kwenye kilele cha safu hiyo.
+Hata ulimwengu wa juu kabisa uliotajwa katika mpangilio wa kiulimwengu unabaki ndani ya marudio. Brahma hapa ni muumba anayehusishwa na ulimwengu na muda wa kiulimwengu unaopimika, ilhali Brahman katika ufafanuzi wa ufunguzi ilitaja uhalisia usioharibika. Kuweka wazi tofauti hiyo kunaeleza mlinganisho huo. Krishna anatoa hatima iliyo nje ya safu nzima ya malimwengu yaliyopangwa, badala ya kukaa muda mrefu tu kwenye kilele cha safu hiyo.
 
 ## 8.17
 
@@ -191,11 +191,11 @@ Mchana na usiku wa Brahma kila mmoja hudumu *yuga* elfu moja. Katika hesabu inay
 
 ### Maana
 
-Kwa kuja kwa mchana, maumbo yote yaliyo dhahiri hutokea kutoka kwa kisicho dhahiri. Kwa kuja kwa usiku, huyeyuka katika hali hiyohiyo inayoitwa isiyo dhahiri.
+Kwa kuja kwa mchana, maumbo yote yaliyodhihirika hutokea kutoka kwa kisichodhihirika. Kwa kuja kwa usiku, huyeyuka katika hali hiyohiyo inayoitwa isiyodhihirika.
 
 ### Maelezo
 
-Viumbe vyote vilivyo dhahiri hutokea kutoka kwa kisicho dhahiri mchana wa Brahma unapoanza. Mwanzoni mwa usiku wake, huyeyuka katika hali ileile isiyo dhahiri. Mbadilishano huu unaeleza kutokea na kujiondoa kwa ulimwengu kunakorudiwa. Chanzo hiki kisicho dhahiri kimo ndani ya mzunguko; aya ya 8.20 itatofautisha uhalisia mwingine usio dhahiri ambao hubaki viumbe vyote vinapoangamia.
+Viumbe vyote vilivyodhihirika hutokea kutoka kwa kisichodhihirika mchana wa Brahma unapoanza. Mwanzoni mwa usiku wake, huyeyuka katika hali ileile isiyodhihirika. Mbadilishano huu unaeleza kutokea na kujiondoa kwa ulimwengu kunakorudiwa. Chanzo hiki kisichodhihirika kimo ndani ya mzunguko; aya ya 8.20 itatofautisha uhalisia mwingine usiodhihirika ambao hubaki viumbe vyote vinapoangamia.
 
 ## 8.19
 
@@ -211,31 +211,31 @@ Kundi hilohilo la viumbe hujitokeza na kuyeyuka tena na tena pamoja na mchana na
 
 ### Maana
 
-Nje ya hicho kisicho dhahiri kuna uhalisia mwingine, wa milele na usio dhahiri, ambao hauangamii viumbe vyote vinapoangamia.
+Nje ya hicho kisichodhihirika kuna uhalisia mwingine, wa milele na usiodhihirika, ambao hauangamii viumbe vyote vinapoangamia.
 
 ### Maelezo
 
-Tofauti hiyo inategemea matumizi mawili ya “kisicho dhahiri.” Hali inaweza kukosa upambanuzi unaoonekana na bado ikawa ndani ya mzunguko wa kujitokeza na kuyeyuka. Uhalisia unaotambulishwa hapa unatofautishwa kwa kudumu viumbe vya mzunguko huo wote vinapotoweka. Tofauti hii inazuia lengo la juu kabisa lisichanganywe na kutokuwepo kwa muda kwa maumbo. Kudumu kwake kunatoa maana halisi kwa ahadi ya awali ya uhuru kutoka kwa kurudi.
+Tofauti hiyo inategemea matumizi mawili ya “kisichodhihirika.” Hali inaweza kukosa upambanuzi unaoonekana na bado ikawa ndani ya mzunguko wa kujitokeza na kuyeyuka. Uhalisia unaotambulishwa hapa unatofautishwa kwa kudumu viumbe vya mzunguko huo wote vinapotoweka. Tofauti hii inazuia lengo la juu kabisa lisichanganywe na kutokuwepo kwa muda kwa maumbo. Kudumu kwake kunatoa maana halisi kwa ahadi ya awali ya uhuru kutoka kwa kurudi.
 
 ## 8.21
 
 ### Maana
 
-Unaitwa usio dhahiri na usioharibika; unasemwa kuwa hatima ya juu kabisa. Wakiufikia, watu hawarudi. Hapo ndipo makao yangu makuu kabisa.
+Unaitwa usiodhihirika na usioharibika; unasemwa kuwa hatima ya juu kabisa. Wakiufikia, watu hawarudi. Hapo ndipo makao yangu makuu kabisa.
 
 ### Maelezo
 
-Istilahi za awali zinakusanywa kuzunguka lengo hilo. Usio dhahiri, usioharibika, hatima ya juu kabisa na makao makuu kabisa ya Krishna vinaeleza utimilifu ulio nje ya kuzaliwa kunakorudiwa. *Dhāma* inaweza kumaanisha makao, ufalme au uwepo wenye mwangaza, na hoja kuu ya aya ni kudumu kwa kile kinachofikiwa. Utambulisho wake wa mwisho unarudisha mjadala wa hali za kiulimwengu kwenye uhusiano binafsi na Krishna unaounda muundo wa mafundisho ya sura hii.
+Istilahi za awali zinakusanywa kuzunguka lengo hilo. Usiodhihirika, usioharibika, hatima ya juu kabisa na makao makuu kabisa ya Krishna vinaeleza utimilifu ulio nje ya kuzaliwa kunakorudiwa. *Dhāma* inaweza kumaanisha makao, eneo au uwepo wenye mwangaza, na hoja kuu ya aya ni kudumu kwa kile kinachofikiwa. Utambulisho wake wa mwisho unarudisha mjadala wa hali za kiulimwengu kwenye uhusiano binafsi na Krishna unaounda muundo wa mafundisho ya sura hii.
 
 ## 8.22
 
 ### Maana
 
-Mtu huyo mkuu kabisa hufikiwa kupitia ibada isiyogawanyika, Partha: yule ambaye ndani yake viumbe hukaa na ambaye kupitia kwake vyote hivi vimeenea.
+Mtu huyo mkuu kabisa hufikiwa kupitia ibada isiyogawanyika, Partha: yule ambaye ndani yake viumbe hukaa na ambaye ameenea katika vyote hivi.
 
 ### Maelezo
 
-Maelezo yanachanganya uwepo unaojumuisha vyote na mbinu ya wazi ya kiibada. Viumbe vimo ndani ya Mtu mkuu kabisa, na ulimwengu umeenezwa na Mtu huyo. *Ananyā bhakti* hutoa mwelekeo unaolingana wa mtafutaji: ibada isiyo na lengo lingine la juu kabisa lililotengwa. Aya inaunganisha maelezo ya kimetafizikia kuhusu kisichoharibika na mazoezi ya kujitoa, ili lengo na njia ya kulikaribia vibaki sehemu ya hoja moja.
+Maelezo yanachanganya uwepo unaojumuisha vyote na mbinu ya wazi ya kiibada. Viumbe vimo ndani ya Mtu mkuu kabisa, na Mtu huyo ameenea katika ulimwengu wote. *Ananyā bhakti* hutoa mwelekeo unaolingana wa mtafutaji: ibada isiyo na lengo lingine la juu kabisa lililotengwa. Aya inaunganisha maelezo ya kimetafizikia kuhusu kisichoharibika na mazoezi ya kujitoa, ili lengo na njia ya kulikaribia vibaki sehemu ya hoja moja.
 
 ## 8.23
 
@@ -245,27 +245,27 @@ Nitaeleza wakati au njia ya kuondoka ambayo kwayo wayogi huenda kwenye kutokurud
 
 ### Maelezo
 
-Krishna anatangaza kuondoka kuwili kwa matokeo tofauti: moja huongoza kwenye kutokurudi na lingine kwenye kuzaliwa upya. *Kāla* maana yake ni wakati na inatambulisha vipindi vilivyotajwa katika aya mbili zinazofuata. Maelezo yanajumuisha moto au moshi, mchana au usiku, nusu mwezi angavu au giza na mwendo wa jua kuelekea kaskazini au kusini. Tofauti yao ni hatima inayofikiwa na yogin anayeondoka.
+Krishna anatangaza kuondoka kuwili kwa matokeo tofauti: moja huongoza kwenye kutokurudi na lingine kwenye kuzaliwa upya. *Kāla* maana yake ni wakati na inatambulisha vipindi vilivyotajwa katika aya mbili zinazofuata. Maelezo yanajumuisha moto au moshi, mchana au usiku, vipindi vya nusu mwezi vya mwangaza au giza na mwendo wa jua kuelekea kaskazini au kusini. Tofauti yao ni hatima inayofikiwa na yogin anayeondoka.
 
 ## 8.24
 
 ### Maana
 
-Moto, mwanga, mchana, nusu mwezi angavu na miezi sita ya mwendo wa jua kuelekea kaskazini: kwa kuondoka kupitia njia hiyo, wale wanaomjua Brahman humfikia Brahman.
+Moto, mwanga, mchana, kipindi cha nusu mwezi chenye mwangaza na miezi sita ya mwendo wa jua kuelekea kaskazini: kwa kuondoka kupitia njia hiyo, wale wanaoijua Brahman huifikia Brahman.
 
 ### Maelezo
 
-Njia angavu inajumuisha moto, mwanga, mchana, nusu mwezi angavu na miezi sita ya mwendo wa jua kuelekea kaskazini. Wale wanaomjua Brahman huondoka kupitia njia hii na humfikia Brahman. Matokeo yake ni kutokurudi, kama muhtasari katika 8.26 unavyoweka wazi. Njia ya giza inayolingana nayo huongoza kwenye mwanga wa mwezi na kurudi baadaye.
+Njia angavu inajumuisha moto, mwanga, mchana, kipindi cha nusu mwezi chenye mwangaza na miezi sita ya mwendo wa jua kuelekea kaskazini. Wale wanaoijua Brahman huondoka kupitia njia hii na huifikia Brahman. Matokeo yake ni kutokurudi, kama muhtasari katika 8.26 unavyoweka wazi. Njia ya giza inayolingana nayo huongoza kwenye mwanga wa mwezi na kurudi baadaye.
 
 ## 8.25
 
 ### Maana
 
-Moshi, usiku, nusu mwezi wa giza na miezi sita ya mwendo wa jua kuelekea kusini: kwa kuondoka kupitia njia hiyo, yogin hufikia mwanga wa mwezi na kurudi.
+Moshi, usiku, kipindi cha nusu mwezi chenye giza na miezi sita ya mwendo wa jua kuelekea kusini: kwa kuondoka kupitia njia hiyo, yogin hufikia mwanga wa mwezi na kurudi.
 
 ### Maelezo
 
-Njia ya giza inajumuisha moshi, usiku, nusu mwezi wa giza na miezi sita ya mwendo wa jua kuelekea kusini. Yogin anayeondoka kupitia njia hii hufikia mwanga wa mwezi kisha hurudi. Kwa hiyo hatima ya mwezi ni tofauti na kufikiwa kwa Brahman kulikoelezwa katika aya iliyotangulia. Sura inalinganisha njia hizo mbili kwa matokeo yake: kurudi na kutokurudi.
+Njia ya giza inajumuisha moshi, usiku, kipindi cha nusu mwezi chenye giza na miezi sita ya mwendo wa jua kuelekea kusini. Yogin anayeondoka kupitia njia hii hufikia mwanga wa mwezi kisha hurudi. Kwa hiyo hatima ya mwezi ni tofauti na kufikiwa kwa Brahman kulikoelezwa katika aya iliyotangulia. Sura inalinganisha njia hizo mbili kwa matokeo yake: kurudi na kutokurudi.
 
 ## 8.26
 
@@ -275,7 +275,7 @@ Njia hizi angavu na za giza zinachukuliwa kuwa njia za kudumu za ulimwengu. Kupi
 
 ### Maelezo
 
-Njia angavu na ya giza zinaitwa njia za kudumu za ulimwengu. Njia angavu huongoza zaidi ya kurudi; njia ya giza hurudisha kwenye kuwepo katika mwili baada ya hatima ya mwezi. Krishna anaeleza tofauti hiyo kama matokeo ya kila kuondoka. Kisha anamwambia Arjuna kwamba kujua zote mbili huondoa udanganyifu na anamwamuru abaki imara katika yoga.
+Njia angavu na ya giza zinaitwa njia za kudumu za ulimwengu. Njia angavu huongoza zaidi ya kurudi; njia ya giza hurudisha kwenye kuwepo katika mwili baada ya hatima ya mwezi. Krishna anaeleza tofauti hiyo kama matokeo ya kila kuondoka. Kisha anamwambia Arjuna kwamba kujua zote mbili huondoa upotovu wa ufahamu na anamwamuru abaki imara katika yoga.
 
 ## 8.27
 
@@ -285,22 +285,22 @@ Kwa kujua njia hizi mbili, hakuna yogin anayedanganyika, Partha. Kwa hiyo baki i
 
 ### Maelezo
 
-Maarifa ya njia hizo mbili huondoa udanganyifu wa yogin kuhusu kuondoka na matokeo yake. Kwa hiyo Krishna anamwamuru Arjuna abaki imara katika yoga wakati wote. Hili linarudi kwenye ukumbusho wa daima ulioamriwa katika 8.7. Maelezo ya njia angavu na ya giza yanaisha na amri inayoongoza mazoezi ya Arjuna maishani mwote.
+Maarifa ya njia hizo mbili huondoa upotovu wa ufahamu wa yogin kuhusu kuondoka na matokeo yake. Kwa hiyo Krishna anamwamuru Arjuna abaki imara katika yoga wakati wote. Hili linarudi kwenye ukumbusho wa daima ulioamriwa katika 8.7. Maelezo ya njia angavu na ya giza yanaisha na amri inayoongoza mazoezi ya Arjuna maishani mwote.
 
 ## 8.28
 
 ### Maana
 
-Kwa kujua hili, yogin huvuka matunda yote ya stahili yaliyoahidiwa kupitia Veda, dhabihu, kujinyima na sadaka, na hufikia hali ya juu kabisa, ya asili.
+Kwa kujua hili, yogin huvuka matunda yote ya thawabu yaliyoahidiwa kupitia Veda, dhabihu, kujinyima na sadaka, na hufikia hali ya juu kabisa, ya asili.
 
 ### Maelezo
 
-Sura inafunga kwa kuweka lengo lake zaidi ya thawabu mahususi za matendo ya kidini yanayoheshimiwa. Kujifunza Veda, dhabihu, kujinyima na kutoa sadaka kunaweza kuwa na matokeo yenye stahili, lakini matokeo hayo yanatofautishwa na hali ya juu kabisa. Aya inakamilisha mwendo ulioanza na ufafanuzi wa Arjuna: kumwelewa Krishna, tendo na kisichoharibika kunakusudiwa kubadilisha hatima ya mtafutaji, badala ya kuongeza tu akiba ya manufaa yanayotafutwa ndani ya kuwepo kunakorudiwa.
+Sura inafunga kwa kuweka lengo lake zaidi ya thawabu mahususi za matendo ya kidini yanayoheshimiwa. Kujifunza Veda, dhabihu, kujinyima na kutoa sadaka kunaweza kuwa na matokeo yenye thawabu, lakini matokeo hayo yanatofautishwa na hali ya juu kabisa. Aya inakamilisha mwendo ulioanza na ufafanuzi wa Arjuna: kumwelewa Krishna, tendo na kisichoharibika kunakusudiwa kubadilisha hatima ya mtafutaji, badala ya kuongeza tu akiba ya manufaa yanayotafutwa ndani ya kuwepo kunakorudiwa.
 
 ## Vyanzo
 
 1. **Bhagavad Gita, Sura ya 8, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na IAST inayozalishwa nayo zinafuata unakili wa Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliowekwa kwenye marekebisho `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya unakili ya ndani yaliyorekodiwa na kisomaji hiki. Tafsiri na ufafanuzi wa kisasa kutoka chanzo cha asili haziingizwi. [Chanzo cha Kisanskriti kilichowekwa](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VIII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya VIII.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kurudia tafsiri ya Telang. [Sura ya VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).
 
 3. **Ufafanuzi asilia wa Kisanskriti kuhusu 8.17.** Shridhara anaeleza waziwazi istilahi *yuga* hapa kama mzunguko kamili wa enzi nne (*caturyuga*). [Aya ya 8.17 na ufafanuzi](https://www.bhagavadgita.eu/en/?p=3806).

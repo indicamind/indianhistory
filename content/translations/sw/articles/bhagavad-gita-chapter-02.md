@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, Sura ya 2: kuielewa nafsi na kujifunza kutenda'
-excerpt: 'Tafsiri asilia ya maana na maelezo ya kina katika muktadha wake kwa aya zote 72 za sura ya pili ya Gita.'
+excerpt: 'Tafsiri ya Kiswahili ya maana na maelezo ya kina ya Kiingereza yaliyoandikwa upya katika muktadha wake kwa aya zote 72 za sura ya pili ya Gita.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Krishna anamkemea Arjuna kwa kukataa kupigana na anafundisha kuwa nafsi ni ya milele ilhali miili inaangamia. Kisha anarejelea wajibu wa Arjuna kama kshatriya na kumwambia apigane bila kushikamana na faida, hasara, ushindi au kushindwa. Sura hii inaeleza kutenda bila kutamani matunda yake na inahitimisha kwa sifa za mtu ambaye hekima yake imetulia.
 
-Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila **Maelezo** yanafuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
+Kila sehemu ya **Maana** inawasilisha kwa Kiswahili tafsiri ya Kiingereza ya maandishi ya Kisanskriti. Kila sehemu ya **Maelezo** inatafsiri maelezo ya Kiingereza yanayofuata kauli, istilahi na hoja za aya. Tafsiri za kimapokeo zinazohusishwa na wafafanuzi waliotajwa kwa majina zinatofautishwa pale zinapohitilafiana. [1–3]
 
 ## 2.1
 
@@ -59,7 +59,7 @@ Arjuna anauliza atawezaje kuwapiga mishale Bhishma na Drona, anaowaona wanastahi
 
 ### Maana
 
-Ingekuwa bora kuishi hapa kwa kuombaomba kuliko kuwaua walimu hawa wakuu. Kama ningewaua walimu hawa, hata kama wanatafuta faida ya kidunia, raha ambazo ningezifurahia zingekuwa zimetiwa doa na damu yao.
+Ingekuwa bora kuishi hapa kwa kuombaomba kuliko kuwaua walimu hawa wakuu. Kama ningewaua walimu hawa, ingawa wanatafuta faida ya kidunia, raha ambazo ningezifurahia zingekuwa zimetiwa doa na damu yao.
 
 ### Maelezo
 
@@ -169,7 +169,7 @@ Krishna anamweleza mtu thabiti ambaye hayumbishwi na migusano ya hisia na anabak
 
 ### Maana
 
-Kisicho halisi hakina uwepo unaodumu; kilicho halisi hakikomi kamwe kuwepo. Wale wanaoona ukweli wameutambua mpaka kati yake.
+Kisicho halisi hakina uwepo unaodumu; kilicho halisi hakikomi kamwe kuwepo. Wale wanaoona ukweli wameutambua mpaka kati ya hivyo viwili.
 
 ### Maelezo
 
@@ -253,7 +253,7 @@ Nafsi haiwezi kukatwa, kuchomwa, kuloweshwa au kukaushwa. Ni ya milele, imeenea 
 
 ### Maelezo
 
-Krishna anarudia kinga ya nafsi dhidi ya kukatwa, kuchomwa, kuloweshwa na kukaushwa, kisha anaiita ya milele, iliyoenea kila mahali, imara, isiyotikisika na ya kudumu daima. Maelezo haya yanatofautisha nafsi na miili inayobadilika na kuangamia. Kudumu kwake ndiko msingi wa agizo lake kwamba Arjuna asiiombolezee.
+Krishna anarudia kinga ya nafsi dhidi ya kukatwa, kuchomwa, kuloweshwa na kukaushwa, kisha anaiita ya milele, iliyoenea kila mahali, imara, isiyosogea na ya kudumu daima. Maelezo haya yanatofautisha nafsi na miili inayobadilika na kuangamia. Kudumu kwake ndiko msingi wa agizo lake kwamba Arjuna asiiombolezee.
 
 ## 2.25
 
@@ -289,21 +289,21 @@ Kwa yule aliyezaliwa, kifo ni hakika; kwa yule aliyekufa, kuzaliwa ni hakika. Kr
 
 ### Maana
 
-Viumbe havionekani mwanzoni mwao, vinaonekana katikati yao, na havionekani tena mwishoni mwao, mzao wa Bharata. Kuna sababu gani ya kuomboleza katika hili?
+Viumbe huwa katika hali isiyodhihirika mwanzoni mwao, hudhihirika katikati ya kuwepo kwao, na hurudi katika hali isiyodhihirika mwishoni mwao, mzao wa Bharata. Kuna sababu gani ya kuomboleza katika hili?
 
 ### Maelezo
 
-Viumbe havionekani kabla ya kutokea kwao, vinaonekana katika kipindi cha katikati, na havionekani tena kipindi hicho kinapoisha. Krishna anauliza kuna sababu gani ya maombolezo katika mfuatano huu. Uwepo wa kimwili unaoonekana unawasilishwa kama hatua ya katikati kati ya hali mbili zisizoonekana.
+Viumbe huwa katika hali isiyodhihirika kabla ya kutokea kwao, hudhihirika katika kipindi cha katikati, na huwa tena katika hali isiyodhihirika kipindi hicho kinapoisha. Krishna anauliza kuna sababu gani ya maombolezo katika mfuatano huu. Uwepo wa kimwili unaoonekana unawasilishwa kama hatua ya katikati kati ya hali mbili zisizodhihirika.
 
 ## 2.29
 
 ### Maana
 
-Mtu mmoja anaiona nafsi kama ajabu; mwingine anaisema kama ajabu; mwingine anaisikia kama ajabu. Mtu anaweza kuisikia na bado asiijue kweli.
+Mtu mmoja anaiona nafsi kama ajabu; mwingine anaisema kama ajabu; mwingine anasikia habari zake kama ajabu. Mtu anaweza kusikia habari zake na bado asiijue kweli.
 
 ### Maelezo
 
-Nafsi inaonekana, inaelezwa na inasikika kama ajabu. Hata hivyo kuisikia hakuletei lazima uelewa. Krishna anatofautisha sifa ya kipekee ya nafsi na njia mbalimbali ambazo watu hukutana na mafundisho yake. Aya inayofuata inahitimisha hoja kwa kutangaza tena kuwa nafsi iliyo mwilini haiwezi kuuawa.
+Nafsi inaonekana na kuelezwa kama ajabu, na habari zake husikiwa kama ajabu. Hata hivyo kusikia habari zake hakuleti lazima uelewa. Krishna anatofautisha sifa ya kipekee ya nafsi na njia mbalimbali ambazo watu hukutana na mafundisho yake. Aya inayofuata inahitimisha hoja kwa kutangaza tena kuwa nafsi iliyo mwilini haiwezi kuharibiwa.
 
 ## 2.30
 
@@ -439,21 +439,21 @@ Krishna anawakosoa wale wanaofurahia matamko ya Veda, wanaosema maneno ya kupamb
 
 ### Maana
 
-Wakiwa wamejaa tamaa na wamelenga mbingu, wanazungumza juu ya ibada nyingi maalum zinazoleta kuzaliwa upya kama tunda la tendo na kuelekeza kwenye anasa na mamlaka.
+Wakiwa wamejaa tamaa na wamelenga mbingu, wanazungumza juu ya ibada nyingi maalum zinazoleta kuzaliwa upya kama tunda la tendo na kuelekeza kwenye starehe na mamlaka.
 
 ### Maelezo
 
-Wazungumzaji walioelezwa katika 2.42 wamejaa tamaa na wanaona mbingu kama lengo lao. Wanaagiza ibada nyingi maalum kwa ajili ya anasa na mamlaka, lakini matunda ya matendo hayo yanaongoza kwenye kuzaliwa kwingine. Krishna anaunganisha ahadi zao za kiibada na tamaa, tendo na kurudi mwilini upya.
+Wazungumzaji walioelezwa katika 2.42 wamejaa tamaa na wanaona mbingu kama lengo lao. Wanaagiza ibada nyingi maalum kwa ajili ya starehe na mamlaka, lakini matunda ya matendo hayo yanaongoza kwenye kuzaliwa kwingine. Krishna anaunganisha ahadi zao za kiibada na tamaa, tendo na kurudi mwilini upya.
 
 ## 2.44
 
 ### Maana
 
-Kwa wale walioshikamana na anasa na mamlaka, ambao akili zao zimechukuliwa na maneno kama hayo, ufahamu thabiti hauimariki katika mkusanyiko wa akili.
+Kwa wale walioshikamana na starehe na mamlaka, ambao akili zao zimechukuliwa na maneno kama hayo, ufahamu thabiti hauimariki katika mkusanyiko wa akili.
 
 ### Maelezo
 
-Kushikamana na anasa na mamlaka kunazuia ufahamu thabiti kuimarika katika mkusanyiko wa akili. Akili za watu hawa zimechukuliwa na ahadi za kupambwa zilizoelezwa hivi punde. Aya hii inakamilisha sentensi ya 2.42–44 kwa kueleza jinsi tamaa ya zawadi za kiibada inavyozuia nidhamu anayofundisha Krishna.
+Kushikamana na starehe na mamlaka kunazuia ufahamu thabiti kuimarika katika mkusanyiko wa akili. Akili za watu hawa zimechukuliwa na ahadi za kupambwa zilizoelezwa hivi punde. Aya hii inakamilisha sentensi ya 2.42–44 kwa kueleza jinsi tamaa ya zawadi za kiibada inavyozuia nidhamu anayofundisha Krishna.
 
 ## 2.45
 
@@ -473,7 +473,7 @@ Kwa brahmin anayeelewa, Veda zote zina manufaa ya kisima wakati maji yanapopatik
 
 ### Maelezo
 
-Kisima hukidhi mahitaji maalumu, lakini maji yanapokuwa mengi kila upande matumizi yake yanatimizwa ndani ya wingi huo. Krishna analinganisha hili na manufaa ya Veda zote kwa brahmin mwenye ufahamu. Ulinganisho huu unaweka maarifa ya kina juu ya utegemezi wa faida tofauti zilizoelezwa katika ahadi za kiibada zilizotangulia.
+Kisima hukidhi mahitaji maalumu, lakini maji yanapokuwa mengi kila upande matumizi yake yanatimizwa ndani ya wingi huo. Krishna analinganisha hili na manufaa ya Veda zote kwa brahmin mwenye ufahamu. Ulinganisho huu unaweka maarifa yanayojumuisha mambo yote yanayohusika juu ya utegemezi wa faida tofauti zilizoelezwa katika ahadi za kiibada zilizotangulia.
 
 ## 2.47
 
@@ -513,7 +513,7 @@ Aliyeunganishwa na ufahamu huacha nyuma matokeo mema na mabaya ya karma hapa. Kw
 
 ### Maelezo
 
-“Ustadi” unafafanuliwa na maelezo yaliyotangulia kuhusu ufahamu, kushikamana na uhuru kutokana na utumwa. Ni uwezo wa kushiriki katika tendo bila kufungwa kupitia kuyatwaa matokeo yake. Kutajwa kwa matokeo mema na mabaya kunajumuisha wema na uovu, kwa sababu hata zawadi zinazotamaniwa za karma zinaweza kuendeleza mzunguko wa kuzaliwa. Aya hii inalipa tendo nafasi ndani ya ukombozi kwa kueleza jinsi uhusiano wake na mtendaji unavyoweza kubadilishwa.
+“Ustadi” unafafanuliwa na maelezo yaliyotangulia kuhusu ufahamu, kushikamana na uhuru kutokana na utumwa. Ni uwezo wa kushiriki katika tendo bila kufungwa kupitia kuyatwaa matokeo yake. Kutajwa kwa matokeo mema na mabaya kunajumuisha thawabu za matendo mema pamoja na makosa, kwa sababu hata zawadi zinazotamaniwa za karma zinaweza kuendeleza mzunguko wa kuzaliwa. Aya hii inalipa tendo nafasi ndani ya ukombozi kwa kueleza jinsi uhusiano wake na mtendaji unavyoweza kubadilishwa.
 
 ## 2.51
 
@@ -529,7 +529,7 @@ Wenye hekima huacha matunda yanayozaliwa na tendo na wanaachiliwa huru kutokana 
 
 ### Maana
 
-Ufahamu wako utakapovuka kichaka kilichosongamana cha udanganyifu, utakuwa huna shauku kwa yale yaliyosikika na yale yanayobaki kusikika.
+Ufahamu wako utakapovuka kichaka kilichosongamana cha upotovu wa ufahamu, utakuwa huna shauku kwa yale yaliyosikika na yale yanayobaki kusikika.
 
 ### Maelezo
 
@@ -553,7 +553,7 @@ Arjuna alisema: Keshava, mtu mwenye hekima iliyotulia, aliyeimarika katika mkusa
 
 ### Maelezo
 
-Arjuna anauliza sifa zinazotambulika, akileta maelezo ya ufahamu katika ulimwengu wa mwenendo. Maswali yake yanachanganya maelezo ya mtu na shughuli ambazo maisha huchunguzwa nazo kwa kawaida. Jibu litapita nje ya mikao ya nje kwenda kwenye tamaa, uthabiti wa kihisia, kujizuia kwa hisia na uhusiano na mali. Hii inafanya sehemu iliyobaki ya sura kuwa picha ya ufahamu wenye nidhamu unaodhihirishwa katika kuishi.
+Arjuna anauliza sifa zinazotambulika, akileta maelezo ya ufahamu katika ulimwengu wa mwenendo. Maswali yake yanachanganya maelezo ya mtu na shughuli ambazo maisha huchunguzwa nazo kwa kawaida. Jibu litapita nje ya mikao ya nje kwenda kwenye tamaa, uthabiti wa kihisia, udhibiti wa hisia na uhusiano na mali. Hii inafanya sehemu iliyobaki ya sura kuwa picha ya ufahamu wenye nidhamu unaodhihirishwa katika kuishi.
 
 ## 2.55
 
@@ -583,7 +583,7 @@ Asiyeng’ang’ania popote, na ambaye hashangilii wala hachukii anapokutana na 
 
 ### Maelezo
 
-Mtu mwenye hekima iliyoimarika hashikamani na chochote na hakaribishi yaliyo mazuri wala hachukii yaliyo mabaya. Kukutana na bahati njema na mbaya kunaendelea, lakini hakuzalishi tena furaha kupita kiasi na chuki. Hii inatumia usawa wa 2.56 kwa yale anayokutana nayo mtu.
+Mtu mwenye hekima iliyoimarika hashikamani na chochote na hakaribishi yaliyo mazuri wala hachukii yaliyo mabaya. Kukutana na bahati njema na mbaya kunaendelea, lakini hakuzalishi tena furaha na kutopenda. Hii inatumia usawa wa 2.56 kwa yale anayokutana nayo mtu.
 
 ## 2.58
 
@@ -619,7 +619,7 @@ Krishna anaonya kwamba hisia zenye msukosuko zinaweza kuibeba kwa nguvu hata aki
 
 ### Maana
 
-Baada ya kuzizuia zote, mtu anapaswa kubaki amekusanyika, akinifanya mimi kuwa lengo la juu zaidi. Hekima imeimarika kwa uthabiti kwa yule ambaye hisia zake ziko chini ya udhibiti.
+Baada ya kuzizuia zote, mtu anapaswa kubaki akiwa ametuliza na kukusanya akili yake, akinifanya mimi kuwa lengo la juu zaidi. Hekima imeimarika kwa uthabiti kwa yule ambaye hisia zake ziko chini ya udhibiti.
 
 ### Maelezo
 
@@ -633,7 +633,7 @@ Mtu anapovizingatia vitu vya hisia, kushikamana navyo kunazuka. Kutoka kwa kushi
 
 ### Maelezo
 
-Krishna anafuata mfuatano unaoanza na umakini unaorudiwa. Kufikiria sana kitu kunakifanya kiwe muhimu zaidi kwa utimilifu unaofikiriwa; kushikamana kisha kunakuwa dai la kukipata au kukishikilia. Hasira huzuka ndani ya mwendo huo dai linapokutana na kikwazo. Aya hii inaeleza mwenendo ambao kupitia huo umakini unaweza kuwa utumwa. Pia inaonyesha kwa nini aya zilizotangulia ziliweka kujizuia kwa hisia na ufahamu mahali pake kabla ya wakati wa tendo la wazi.
+Krishna anafuata mfuatano unaoanza na umakini unaorudiwa. Kufikiria sana kitu kunakifanya kiwe muhimu zaidi kwa utimilifu unaofikiriwa; kushikamana kisha kunakuwa dai la kukipata au kukishikilia. Hasira huzuka ndani ya mwendo huo dai linapokutana na kikwazo. Aya hii inaeleza mwenendo ambao kupitia huo umakini unaweza kuwa utumwa. Pia inaonyesha kwa nini aya zilizotangulia ziliweka udhibiti wa hisia na ufahamu mahali pake kabla ya wakati wa tendo la wazi.
 
 ## 2.63
 
@@ -643,17 +643,17 @@ Kutoka kwa hasira kunakuja kuchanganyikiwa; kutoka kwa kuchanganyikiwa, mvurugik
 
 ### Maelezo
 
-Hasira huzalisha udanganyifu; udanganyifu huvuruga kumbukumbu; kupoteza kumbukumbu huharibu ufahamu; na ufahamu unapoharibiwa, mtu huangamia. Hii inakamilisha mfuatano ulioanza katika 2.62 kwa kuvizingatia vitu vya hisia. Krishna anafuatilia jinsi kushikamana na tamaa vinavyoongoza, kupitia hasira, kwenye uharibifu wa uwezo unaoongoza mwenendo.
+Hasira huzalisha upotovu wa ufahamu; upotovu huo huvuruga kumbukumbu; kupoteza kumbukumbu huharibu ufahamu; na ufahamu unapoharibiwa, mtu huangamia. Hii inakamilisha mfuatano ulioanza katika 2.62 kwa kuvizingatia vitu vya hisia. Krishna anafuatilia jinsi kushikamana na tamaa vinavyoongoza, kupitia hasira, kwenye uharibifu wa uwezo unaoongoza mwenendo.
 
 ## 2.64
 
 ### Maana
 
-Lakini mtu mwenye nidhamu anayesogea miongoni mwa vitu vya hisia, akiwa na hisia zinazoongozwa na nafsi na akiwa huru kutokana na mvuto na chuki, hufikia utulivu.
+Lakini mtu mwenye nidhamu anayesogea miongoni mwa vitu vya hisia, akiwa na hisia zinazoongozwa na nafsi na akiwa huru kutokana na mvuto na kutopenda, hufikia utulivu.
 
 ### Maelezo
 
-Picha sasa inajumuisha kusogea miongoni mwa vitu badala ya kujiondoa pekee. Badiliko la kuamua ni kwamba mvuto na chuki hazitawali tena mkutano huo. Hisia zinafanya kazi ndani ya mwelekeo wenye nidhamu, zikiruhusu hali ya *prasāda*: uwazi, utulivu au ukimya wa moyo. Hii inakamilisha taswira ya kobe katika 2.58. Sura inaeleza uwezo unaohitajika kwa maisha ambayo wakati mwingine yanapaswa kuondoa umakini na wakati mwingine kushughulika na kile ambacho ulimwengu unaleta.
+Picha sasa inajumuisha kusogea miongoni mwa vitu badala ya kujiondoa pekee. Badiliko la kuamua ni kwamba mvuto na kutopenda hazitawali tena mkutano huo. Hisia zinafanya kazi ndani ya mwelekeo wenye nidhamu, zikiruhusu hali ya *prasāda*: uwazi, utulivu au ukimya wa moyo. Hii inakamilisha taswira ya kobe katika 2.58. Sura inaeleza uwezo unaohitajika kwa maisha ambayo wakati mwingine yanapaswa kuondoa umakini na wakati mwingine kushughulika na kile ambacho ulimwengu unaleta.
 
 ## 2.65
 
@@ -663,17 +663,17 @@ Katika utulivu huo, mwisho wa mateso yote ya mtu huyu hutokea, kwani ufahamu wa 
 
 ### Maelezo
 
-Krishna anasema kwamba utulivu huleta uharibifu wa mateso yote. Katika akili tulivu, ufahamu huimarika kwa uthabiti upesi. Aya hii inaeleza matokeo ya mwendo wenye nidhamu miongoni mwa vitu vya hisia ulioelezwa katika 2.64: uhuru kutokana na mvuto na chuki unaongoza kwenye utulivu na uthabiti wa ufahamu.
+Krishna anasema kwamba utulivu huleta uharibifu wa mateso yote. Katika akili tulivu, ufahamu huimarika kwa uthabiti upesi. Aya hii inaeleza matokeo ya mwendo wenye nidhamu miongoni mwa vitu vya hisia ulioelezwa katika 2.64: uhuru kutokana na mvuto na kutopenda unaongoza kwenye utulivu na uthabiti wa ufahamu.
 
 ## 2.66
 
 ### Maana
 
-Kwa yule asiyejimudu hakuna ufahamu uliotulia, na hakuna tafakuri endelevu. Bila tafakuri hakuna amani; bila amani, furaha inawezaje kuwepo?
+Kwa yule ambaye akili yake haijakusanywa hakuna ufahamu uliotulia, na hakuna tafakuri endelevu. Bila tafakuri hakuna amani; bila amani, furaha inawezaje kuwepo?
 
 ### Maelezo
 
-Bila kujimudu hakuna ufahamu wala tafakuri endelevu; bila tafakuri hakuna amani. Kisha Krishna anauliza ni vipi kungekuwa na furaha kwa mtu asiye na amani. Aya hii inatoa mfuatano wa utegemezi unaounganisha mkusanyiko wenye nidhamu, ufahamu, tafakuri, amani na furaha.
+Bila mkusanyiko wa akili hakuna ufahamu wala tafakuri endelevu; bila tafakuri hakuna amani. Kisha Krishna anauliza ni vipi kungekuwa na furaha kwa mtu asiye na amani. Aya hii inatoa mfuatano wa utegemezi unaounganisha mkusanyiko wenye nidhamu, ufahamu, tafakuri, amani na furaha.
 
 ## 2.67
 
@@ -693,7 +693,7 @@ Kwa hivyo, mwenye mikono yenye nguvu, mtu ambaye hisia zake zimezuiwa kila upand
 
 ### Maelezo
 
-Krishna anakusanya pamoja mifano ya msukosuko, kujiondoa na kuongoza usukani. “Kila upande” inajibu pande nyingi ambazo umakini unaweza kukamatwa. Msemo unaorudiwa kuhusu hekima iliyoimarika unarudi kwenye swali la Arjuna katika 2.54, ukikipa kujizuia kwa hisia nafasi wazi ndani ya jibu. Jina la heshima “mwenye mikono yenye nguvu” pia linakumbusha nguvu ya kawaida ya Arjuna, ilhali nidhamu inayojadiliwa sasa inadai uthabiti unaolingana katika kutawala umakini.
+Krishna anakusanya pamoja mifano ya msukosuko, kujiondoa na kuongoza usukani. “Kila upande” inajibu pande nyingi ambazo umakini unaweza kukamatwa. Msemo unaorudiwa kuhusu hekima iliyoimarika unarudi kwenye swali la Arjuna katika 2.54, ukikipa udhibiti wa hisia nafasi wazi ndani ya jibu. Jina la heshima “mwenye mikono yenye nguvu” pia linakumbusha nguvu ya kawaida ya Arjuna, ilhali nidhamu inayojadiliwa sasa inadai uthabiti unaolingana katika kutawala umakini.
 
 ## 2.69
 
@@ -719,11 +719,11 @@ Bahari inabaki imejaa na bila kutikisika huku mito ikiingia ndani yake. Krishna 
 
 ### Maana
 
-Mtu anayeacha tamaa zote, anayesogea bila shauku ya kutamani, na aliye huru kutokana na umiliki na kudai kwa ubinafsi hufikia amani.
+Mtu anayeacha tamaa zote, anayesogea bila shauku ya kutamani, na aliye huru kutokana na kushikilia kwamba vitu ni vyake na madai yanayojikita katika "mimi" hufikia amani.
 
 ### Maelezo
 
-Krishna anamweleza yule anayeacha tamaa zote na kusogea bila hamu ya kutamani, umiliki au ubinafsi. “Bila changu” kunakanusha dai la umiliki; “bila mimi” kunakanusha kujitambulisha kwa ubinafsi. Mtu kama huyo hufikia amani. Sifa hizi zinakamilisha picha iliyoanza katika 2.55 kwa kuridhika katika nafsi.
+Krishna anamweleza yule anayeacha tamaa zote na kusogea bila hamu ya kutamani, kushikilia kwamba vitu ni vyake au kujikita katika "mimi". “Bila changu” kunakanusha dai la umiliki; “bila mimi” kunakanusha kujitambulisha kwa kujikita katika "mimi". Mtu kama huyo hufikia amani. Sifa hizi zinakamilisha picha iliyoanza katika 2.55 kwa kuridhika katika nafsi.
 
 ## 2.72
 
@@ -739,6 +739,6 @@ Krishna anaiita hii hali iliyojengwa juu ya Brahman. Akiwa ameifikia, mtu hadang
 
 1. **Bhagavad Gita, Sura ya 2, chanzo cha Kisanskriti.** Devanagari inayoonyeshwa na unukuzi wake wa IAST uliotolewa vinafuata nakala ya Kisanskriti cha kale katika mkusanyiko wa `gita/gita`, uliorekebishwa kwa toleo `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pamoja na masahihisho ya ndani ya unukuzi yaliyorekodiwa na kisomaji hiki. Tafsiri na ufafanuzi wa kisasa kutoka chanzo cha awali haziingizwi. [Chanzo cha Kisanskriti kilichofungwa kwenye marekebisho maalumu](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya II.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa ni maandishi asilia yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, juzuu ya VIII (1882), Sura ya II.** Ulinganisho wa milki ya umma kwa mpangilio na istilahi za sura hii. Maana na maelezo hapa yanatafsiri maandishi asilia ya Kiingereza yanayotokana na Kisanskriti kinachoonyeshwa, badala ya kunakili tafsiri ya Telang. [Sura ya II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 
 3. **Shankara na Ramanuja kuhusu Bhagavad Gita 2.12, ufafanuzi wa awali wa Kisanskriti.** Usomaji wao tofauti kuhusu lugha ya wingi ya aya hii umebainishwa katika maelezo ya 2.12. Mradi wa utafiti pia hutoa maelezo ya sarufi, yanayorejelewa tu ili kukagua maumbo mahususi ya Kisanskriti. [Ufafanuzi wa Kisanskriti kuhusu 2.12](https://www.bhagavadgita.eu/en/?p=702).

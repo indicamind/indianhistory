@@ -1,0 +1,143 @@
+{
+  "language": "ks",
+  "chapter": 10,
+  "versePairs": 42,
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-10.md",
+  "translationSha256BeforeCorrections": "4bb2546d212df41dae66e4c605f46c893f5c4a08ed4def65e14e5f48098bfe8d",
+  "reviewedAtSourceCommit": "2fd9dc80d141e4dff827039220508aee57817894",
+  "completeProseCompared": true,
+  "comparedVersePairs": 42,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all42 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all42 full Meaning/Explanation pairs in ranges1–10,11–20,21–30,31–42 and all3 complete Sources against unchanged approved English. Clarify English-source provenance excerpt/Explanation method/Source2; Meaning method andSource3 already explicitEnglish. Restore FROMMYMIND10.6 rather than inmy mind, WITHINTHEIROWNBEING10.11 rather than ambiguousHISownbeing, PERVADES10.16 bothblocks rather than merelydwells, VASAVAIndra10.22 distinguishVASU, SINGLESYLLABLEnotletter10.25 bothblocks and Meaning sacrificeOFRECITATIONnotunexplainedSanskritterm, NECTAROFIMMORTALITY10.27 bothblocks, descriptiveTHUNDERBOLTandWISHFULFILLINGCOW10.28 bothblocks, GENERATIONrather than genericcreativity10.28, thoseWHORESTRAIN10.29 rather than thosewithselfrestraint, COORDINATECOMPOUND10.33 rather than twosidedcompound, GOODNESS10.36 MeaningnotunexplainedSATTVA. Preserve Sanskritnames alongside translated descriptions. No other substantive departures found. Source unchanged; exact SHA-bound corrections queued and uncounted before correction/source commit/current-source website/offline verification. Numbers, URLs, citations, hashes and identifiers retained.",
+    "10.1–10 HIGHESTWORDonceMORE becauseArjunaDELIGHTlistens/HISWELFAREmotive.2 GODHOSTSGREATSAGESNOKNOWHISORIGIN becauseHEIN EVERYWAYTHEIRORIGIN, evenexceptionalbeingsprioritysource.3 MORTALknowsUNBORNBEGINNINGLESSGREATLORDWORLDS→DELUSIONANDALLWRONGDOINGFREE, all3qualifications.4 COMPLETE14itemlistUNDERSTANDINGKNOWLEDGENODELUSIONPATIENCETRUTHSENSECONTROLMENTALCALMPLEASUREPAINBECOMINGPASSINGFEARFEARLESSNESS continued5.5 NONHARM EQUALITYCONTENTMENTAUSTERITYGIVINGHONOURDISHONOUR ALLconditionsHIMALONE includingopposedexperiencesnotonlyvirtues.6 SEVENGREATSAGESFOURANCIENTONESMANUS worlddescendants bornFROMHISMIND/endowedHISBEING, traditionalFOURcanconnectMANUSORadditionalPRIMORDIALSAGEGROUP separatelyretained noforcedconsensus;Source3ShankaraVishvanatha.7 trueVIBHUTIdivinemanifestationYOGAsovereignpower/activityKNOW→UNWAVERINGYOGANODOUBT.8 ALLORIGINHIM/ALLPROCEEDSHIM wiseKNOWthereforeDEVOTIONBHAVAaffect.9 MINDANDLIFEHIM/ENLIGHTENEACHOTHERCONTINUALSPEECH→CONTENTMENTDELIGHT, dialogueandjoynotonlysilentmeditation.10 CONTINUOUSDEDICATIONLOVEWORSHIP→HISGIFTBUDDHIYOGAUNDERSTANDING→COMEHIM, practiceANDdivineinitiative.",
+    "10.11–20 COMPASSIONdwellsWITHINTHEIROWNBEING notwithinHisown, KNOWLEDGESHININGLAMPdestroysIGNORANCEBORNdarkness, innerilluminationdevoteecontext.12 ARJUNAaffirmsSUPREMEBRAHMANSUPREMEABODEHIGHESTPURIFIERE TERNALDIVINEPERSONPRIMORDIALDEITYUNBORNALLPERVADING, continued13.13 ALLSAGEStestifyNARADAASITADEVALAVYASAandHEHIMSELFSAYS, inheritedauthorityANDdirectinstructiontrustcontinuesinquiry.14 EVERYTHINGHEsaystrue/NEITHERGODSNORDANAVASknowMANIFESTATION.15 HEALONEKNOWSHIMSELFBYHIMSELF highestPERSONBEINGSOURCEBEINGLORDGODGODSWORLDLORD, ordinaryobservationlimit→SELFREVELATION11.16 FULLdescriptionmanifestations PERVADINGANDREMAININGWORLDS, fullrequestversusselectiveresponselater.17 CONTINUALcontemplationHOWKNOW/WHICHPARTICULARFORMS, cataloguewithinclasses.18 AGAINDETAILYOGAMANIFESTATIONNEVERsatiatedNECTARLIKEWORDS, trustknowledgeaffectalllinked1.19 YESCHIEFEXAMPLESONLYbecauseEXTENTNOEND notexhaustiveclaim.20 SELFALLBEINGSHEARTS BEGINNINGMIDDLEEND all3 temporalstages, universalinnerbeforeparticularcatalogue.",
+    "10.21–30 ADITYASVISHNU/LIGHTSRADIANTSUN/MARUTSMARICHI/NAKSHATRAstarsORlunarmansionsMOON, definitionsnotflattened.22 VEDASSAMA/GODSVASAVAINDRA/SENSESMIND/LIVINGBEINGSCONSCIOUSNESS, properVASAVAkeptdistinctVASUS23.23 RUDRASSHANKARASHIVA/YAKSHARAKSHASASWEALTHLORDKUBERA/VASUSFIRE/PEAKEDMOUNTAINSMERU all4.24 HOUSEHOLDPRIESTSCHIEFBRIHASPATI/ARMYCOMMANDERSSKANDA/WATERBODIESOCEAN, priesthoodwarcommandvastness.25 GREAT SAGESBHRIGU/UTTERANCESSINGLESYLLABLEOM/SACRIFICESRECITATION/IMMOVABLEHIMALAYA, JAPAYAJNAExplanationglossalreadyrecitation, oneSYLLABLEnotoneletterrestored.26 ALLTREESASHVATTHApipal/DEVINESAGESNARADA/GANDHARVASCHITRARATHA/PERFECTEDKAPILA, Chapter15treefuturecontextdifferent.27 HORSESU CCHAIHSHRAVASbornWITHNECTARIMMORTALITY godsANDasurasOCEANCHURN/lordlyELEPHANTSAIRAVATAsameaccount/PEOPLEKINGhighestpoliticalrank unsoftened.28 WEAPONSTHUNDERBOLTVAJRA/COWSWISHFULFILLINGKAMADHENU/KANDARPAREPRODUCTIVEGENERATIONdesire aspect/SERPENTSVASUKI, names retainedbutdescriptionsrestored;7.11dharmicdesirequalifierreference.29 NAGASANANTA/WATERBEINGSVARUNA/ANCESTORSARYAMAN/RESTRAINERSYAMA notselfcontrolledascetics.30 DAITYASPRAHLADA/TIMERECKONERS/ANIMALSLION/BIRDSVINATASON GARUDA, devoteedaityalineage retained.",
+    "10.31–42 PURIFIERSWIND/WEAPONBEARERSRAMA/AQUATICMAKARA/RIVERSJAHNAVIGANGA, MAKARAidentificationVARIEStraditional notfixedmoderncrocodileassertion/JAHNUnameassociation.32 CREATIONSBEGINENDMIDDLE/KNOWLEDGESELF/DEBATERSREASONEDDISCUSSIONVADA aimedTRUTH, includesdialogue.33 LETTERSAsound/COMPOUNDSCOORDINATEDVANDVA preservepairedORgroupedstatusnotmerelytwosided/INEXHAUSTIBLETIME/ALLFACINGSUSTAINER.34 DEATHTAKESALLandARISINGYETTOBE plusFEMININE7 FAMEPROSPERITYSPEECHMEMORYINTELLIGENCESTEADFASTNESSFORGIVENESS, feminineNAMESANDPERSONIFICATIONSnotjustwomenstereotypes.35 SAMACHANTSBRIHATSAMAN/METRESGAYATRI/MONTHSMARGASHIRSHA/SEASONSFLOWERBEARINGSPRING all4andliteralflower-bearing.36 DECEIVERSGAMBLINGexplicitunsanitised/BRILLIANTBRILLIANCE VICTORYRESOLVE GOODNESSORSTRENGTH, SATTVAExplanationallGOODNESSSTRENGTHVIGOUR.37 VRISHNISVASUDEVAKRISHNA/PANDAVASDHANANJAYAARJUNA/SAGESVYASA/INSPIREDPOETSUSHANAS, speakerANDaddresseebothincluded.38 DISCIPLINERSAUTHORITYRODDANDApunishment/VICTORYSEEKERSSOUNDPOLICY/SECRETSSILENCE/KNOWERSKNOWLEDGE, stateauthoritynotsoftened.39 ALLBEINGSSEEDHIM/NOMOVINGORUNMOVINGWITHOUTHIM universaldependencebeyondlistedexcellence.40 NOENDMANIFESTATIONS/ONLYINDICATIONextent19qualificationnotexhaustive.41 WHATEVERSPLENDOURBEAUTYFORCEMeaning versusSPLENDOURPROSPERITYVIGOURExplanation BOTHpreserved distinctions/PORTIONRADIANCE noexampleexhaustsHIM.42 WHATNEEDDETAIL HEWITHSINGLEPORTIONSUPPORTSWHOLEWORLDANDREMAINS, nextArjunaWISHSEEworldholdingFORM11.",
+    "All3Sources retain all4URLs/citations/pinnedclassicalSanskrit gita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/localcorrections/generatedIAST/no modernupstreamtranslationcommentaryimports/Unlicense. Telang1882SBEVIIIChapterX publicdomainsequence/terminologycomparison original English prose translated into Kashmiri notreproduction. TraditionalSanskrit10.6 SHANKARAVISHVANATHA differFOURANCIENTONESandMANUSgrouping originalEnglishproseexplicitretained. No unsupportedlexicalreplacementfornativeARMwordNAR10.1 or uncertainancestrallineageword10.6."
+  ],
+  "corrections": [
+    {
+      "before": "الوہی مظاہرن تہٕ پَژھان کرنہٕ کِس عملَس پؠٹھ سٲرِنٕے 42 شلوکن ہٕنٛز اصل معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "الوہی مظاہرن تہٕ پَژھان کرنہٕ کِس عملَس پؠٹھ سٲرِنٕے 42 شلوکن خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ تیلنگ سٕنٛدِس ترجمَس نقل کرنہٕ بجایہِ ہاونہٕ یِنہٕ واجنہِ سنسکرت پؠٹھ مبنی اصل تحریر۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ واجنہِ سنسکرت پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "مؠونِس ذہنَس منٛز زایہِ،",
+      "after": "مؠونِس ذہنَس پؠٹھہٕ زایہِ،",
+      "occurrences": 1
+    },
+    {
+      "before": "پَننِس وجودَس اندر روزان، بہٕ چھُس علم",
+      "after": "تِہنٛدِس پَننِس وجودَس اندر روزان، بہٕ چھُس علم",
+      "occurrences": 1
+    },
+    {
+      "before": "یِمن ذٔریعہٕ تُہۍ یِمن عالمَن منٛز وَسِتھ روزان چھِو۔",
+      "after": "یِمن ذٔریعہٕ تُہۍ یِمن عالمَن منٛز محیط تہٕ موجود روزان چھِو۔",
+      "occurrences": 1
+    },
+    {
+      "before": "کرشن کِتھ پٲٹھۍ عالمَن منٛز وَسِتھ چھُ",
+      "after": "کرشن کِتھ پٲٹھۍ عالمَن منٛز محیط چھُ",
+      "occurrences": 1
+    },
+    {
+      "before": "دیوتاہن منٛز واسو، اِندر۔",
+      "after": "دیوتاہن منٛز واسَوَ، اِندر۔",
+      "occurrences": 1
+    },
+    {
+      "before": "اَکھ حرفی اوم",
+      "after": "اَکھ ہجا وول اوم",
+      "occurrences": 1
+    },
+    {
+      "before": "اَکہِ حرفَس منٛز سمیٹان",
+      "after": "اَکہِ ہجاس منٛز سمیٹان",
+      "occurrences": 1
+    },
+    {
+      "before": "یگیَن منٛز چھُس بہٕ جپ یگیہ",
+      "after": "یگیَن منٛز چھُس بہٕ وِردُک یگیہ",
+      "occurrences": 1
+    },
+    {
+      "before": "مےٚ امرتَس سۭتۍ زامُت",
+      "after": "مےٚ لافانیت کِس امرتَس سۭتۍ زامُت",
+      "occurrences": 1
+    },
+    {
+      "before": "دیوتاہَو تہٕ اسرَو امرت خٲطرٕ",
+      "after": "دیوتاہَو تہٕ اسرَو لافانیت کِس امرت خٲطرٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "ہتھیارن منٛز چھُس بہٕ وجر؛ گٲون منٛز کامدھینو۔",
+      "after": "ہتھیارن منٛز چھُس بہٕ وجر، یعنی بجلی ہُنٛد ہتھیار؛ گٲون منٛز کامدھینو، یعنی مُرادٕ پوٗرٕ کرن واجنِہ گاو۔",
+      "occurrences": 1
+    },
+    {
+      "before": "وجر چھُ جنگی طاقت تھاوان، کامدھینو چھِ پرورش کرن واجنہِ فراوانی ظاہر کران،",
+      "after": "بجلی ہُنٛد ہتھیار وجر چھُ جنگی طاقت تھاوان، مُرادٕ پوٗرٕ کرن واجنِہ گاو کامدھینو چھِ پرورش کرن واجنہِ فراوانی ظاہر کران،",
+      "occurrences": 1
+    },
+    {
+      "before": "بہٕ چھُس تخلیقی طاقت کندرپ،",
+      "after": "بہٕ چھُس نسل پیدا کرنٕچ طاقت کندرپ،",
+      "occurrences": 1
+    },
+    {
+      "before": "طاقت، فراوانی، تخلیق تہٕ سرپ حاکمیت",
+      "after": "طاقت، فراوانی، نسل پیدا کرُن تہٕ سرپ حاکمیت",
+      "occurrences": 1
+    },
+    {
+      "before": "پَننِس تخلیقی پہلوَس منٛز خواہش",
+      "after": "پَننِس نسل پیدا کرن والِس پہلوَس منٛز خواہش",
+      "occurrences": 1
+    },
+    {
+      "before": "ضبط تھاون والؠن",
+      "after": "روکن والؠن",
+      "occurrences": 2
+    },
+    {
+      "before": "آب، پِترن تہٕ ضبطٕچ طاقت",
+      "after": "آب، پِترن تہٕ روکنٕچ طاقت",
+      "occurrences": 1
+    },
+    {
+      "before": "دو طرفہٕ مرکب",
+      "after": "عطفی مرکب",
+      "occurrences": 2
+    },
+    {
+      "before": "تِہُنٛد ستو یا طاقت",
+      "after": "تِہُنٛد نیکی یا طاقت",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter10."
+}

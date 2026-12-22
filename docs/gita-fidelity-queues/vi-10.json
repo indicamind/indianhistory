@@ -1,0 +1,169 @@
+{
+  "language": "vi",
+  "chapter": 10,
+  "versePairs": 42,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5",
+    "10.6",
+    "10.7",
+    "10.8",
+    "10.9",
+    "10.10",
+    "10.11",
+    "10.12",
+    "10.13",
+    "10.14",
+    "10.15",
+    "10.16",
+    "10.17",
+    "10.18",
+    "10.19",
+    "10.20",
+    "10.21",
+    "10.22",
+    "10.23",
+    "10.24",
+    "10.25",
+    "10.26",
+    "10.27",
+    "10.28",
+    "10.29",
+    "10.30",
+    "10.31",
+    "10.32",
+    "10.33",
+    "10.34",
+    "10.35",
+    "10.36",
+    "10.37",
+    "10.38",
+    "10.39",
+    "10.40",
+    "10.41",
+    "10.42"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationSha256BeforeCorrections": "f99bc1f07fdf545205bc06f6a5a33ec90fb069d313beedd44b978a95226fa03a",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh",
+      "reason": "Identify translation of original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên bản tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên bản tiếng Phạn hiển thị, chứ không phải bản sao lại bản dịch của Telang.",
+      "reason": "Retain English original authorship, Sanskrit basis and non-reproduction of Telang; Source3 already explicitly attributes original English prose.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.3 Explanation",
+      "before": "Do đó, biết ngài trong sự thật đem lại",
+      "after": "Do đó, việc thực sự biết ngài đem lại",
+      "reason": "In truth qualifies knowing Krishna rather than locating him inside truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.7 Explanation",
+      "before": "quyền năng hoặc hoạt động tối thượng của ngài",
+      "after": "quyền năng hoặc hoạt động mang quyền uy chúa tể của ngài",
+      "reason": "Sovereign activity concerns lordly authority, not merely highest rank.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.13 and10.26 Meaning",
+      "before": "thiên tiên",
+      "after": "bậc hiền triết thần linh",
+      "reason": "Divine sages are sages, rather than an added category of celestial immortals.",
+      "occurrences": 2
+    },
+    {
+      "section": "10.18 Meaning",
+      "before": "vì tôi không thấy chán khi nghe những lời như cam lồ của ngài.",
+      "after": "vì tôi nghe những lời như cam lồ của ngài mà không bao giờ thấy đủ.",
+      "reason": "No satiation means never enough, not merely absence of boredom.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.21 Meaning",
+      "before": "trong các chòm sao hay vì sao",
+      "after": "trong các cung của mặt trăng hay các vì sao",
+      "reason": "Retain LUNAR mansions rather than only unspecified constellations.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.21 Explanation",
+      "before": "các vì sao hoặc các cung trăng",
+      "after": "các vì sao hoặc các cung của mặt trăng",
+      "reason": "Keep lunar mansions as lunar divisions rather than a mythic moon palace.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.27 Explanation",
+      "before": "khuấy biển sữa tìm cam lồ",
+      "after": "khuấy biển tìm cam lồ",
+      "reason": "The approved English says ocean without the added milk qualification.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.28 Meaning",
+      "before": "lưỡi tầm sét",
+      "after": "tia sét",
+      "reason": "Correct the malformed thunderbolt wording without adding an unsupported blade.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.28 Explanation",
+      "before": "Lưỡi tầm sét",
+      "after": "Tia sét",
+      "reason": "Retain thunderbolt consistently in the explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.37 Explanation",
+      "before": "bậc tiên tri",
+      "after": "bậc thấu suốt",
+      "reason": "Seers are not specifically defined here as predictors of the future.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata, introduction, all42 full Meaning/Explanation pairs in ranges1–14,15–28 and29–42, and all3 complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+    "10.1–14 preserve delight in listening, Krishna’s motive of welfare, the gods/sages not knowing their own source, unborn/beginningless Lord and release from all sin. Every10.4–5 opposing condition arises from him alone. The seven sages, four ancient ones and Manus retain their alternative traditional groupings rather than one merged reading. Manifestation/yoga, origin of everything, devotees’ continuing lives and mutual instruction, loving buddhi-yoga and compassionate inner illumination all remain. Arjuna’s supreme Brahman/abode/purifier/eternal divine Person titles, named sages’ testimony and limits of gods/danavas remain.",
+    "10.15–28 preserve Krishna alone knowing himself, the request to describe manifestations fully, Arjuna remembering the forms Krishna names, inexhaustible chief examples, and the self in every heart/beginning/middle/end. No satiation is clarified as never enough. All identifications retain their original groups and names: Vishnu/sun/Marichi/moon with lunar mansions; Sama/Vasava/mind/consciousness; Shankara-Shiva/Kubera/fire/Meru; Brihaspati/Skanda/ocean; Bhrigu/Om/recitation/Himalaya; ashvattha/Narada/Chitraratha/Kapila; Ucchaihshravas/Airavata/king; thunderbolt/wish-cow/Kandarpa/Vasuki. Recitation was already correct, rather than memorisation alone. Person is already Nhân vị rather than personality, and the rememberer in17 is already correct.",
+    "10.29–42 preserve Ananta/Varuna/Aryaman/Yama, Prahlada/time/lion/Garuda, wind/Rama/makara/Jahnavi-Ganga and the explicit variation in makara’s identification. Knowledge of self/reasoned discussion, A/dvandva/time/all-facing sustainer, death and arising, and all seven feminine powers with grammatical names and personifications remain. Brihat Saman/Gayatri/Margashirsha/flowering spring, gambling/deception, victory/resolve/sattva’s several senses, Krishna/Arjuna/Vyasa/Ushanas, punishment rod/policy/silence/knowledge remain literal. Seed of every moving/unmoving being, selective examples, splendour/beauty/force and a single portion sustaining the whole world retain all qualifications and back/forward references.",
+    "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written transcription corrections, no imported modern upstream translation/commentary,1882VIII/X public-domain Telang comparison and original English authorship. Shankara/Vishvanatha groupings on10.6, all4URLs, citations, identifiers and hashes remain unchanged."
+  ],
+  "comparedVersePairs": 42,
+  "reviewedAtSourceCommit": "bd96622a8180edf8975bd4ce69e8ae511f6eab82",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

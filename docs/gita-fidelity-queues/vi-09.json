@@ -1,0 +1,169 @@
+{
+  "language": "vi",
+  "chapter": 9,
+  "versePairs": 34,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7",
+    "9.8",
+    "9.9",
+    "9.10",
+    "9.11",
+    "9.12",
+    "9.13",
+    "9.14",
+    "9.15",
+    "9.16",
+    "9.17",
+    "9.18",
+    "9.19",
+    "9.20",
+    "9.21",
+    "9.22",
+    "9.23",
+    "9.24",
+    "9.25",
+    "9.26",
+    "9.27",
+    "9.28",
+    "9.29",
+    "9.30",
+    "9.31",
+    "9.32",
+    "9.33",
+    "9.34"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-09.md",
+  "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+  "translationSha256BeforeCorrections": "91a36308d2eb1b31a122b43bd8e7bdc0a15a9e8778a665a629942421f23ef582",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa và giải thích mới",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích mới bằng tiếng Anh",
+      "reason": "Identify translation of the original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "Mỗi mục **Nghĩa** trình bày nguyên văn tiếng Phạn bằng tiếng Việt.",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn.",
+      "reason": "Retain mediation through approved English rather than claim independent direct Sanskrit translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên văn bản tiếng Phạn hiển thị, chứ không phải sự tái tạo bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên văn bản tiếng Phạn hiển thị, chứ không phải sự tái tạo bản dịch của Telang.",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources3",
+      "before": "phần giải thích ở đây được biên soạn mới.",
+      "after": "phần giải thích ở đây là bản dịch tiếng Việt của phần được biên soạn mới bằng tiếng Anh.",
+      "reason": "Preserve the explicit newly written English authorship of the comparative explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.2 Meaning",
+      "before": "đấng thanh lọc tối cao",
+      "after": "phương tiện thanh lọc tối cao",
+      "reason": "The purifier here is the teaching, not an added personal deity; retain the distinct personal purifier identification in9.17.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.5 Meaning and Explanation",
+      "before": "yoga tối thượng",
+      "after": "yoga mang quyền uy chúa tể",
+      "reason": "Sovereign yoga concerns lordly power, not merely a ranking as the highest yoga.",
+      "occurrences": 2
+    },
+    {
+      "section": "9.5/9.26/9.28/9.34 self",
+      "before": "bản ngã",
+      "after": "tự ngã",
+      "reason": "These4contexts translate self, not ego; distinguish atman from the ego terminology used earlier.",
+      "occurrences": 4
+    },
+    {
+      "section": "9.5 Explanation self",
+      "before": "Bản ngã",
+      "after": "Tự ngã",
+      "reason": "The Lord’s self is not an egoistic agency claim.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.6 Explanation",
+      "before": "đấng duy nhất nâng đỡ chúng",
+      "after": "đấng nâng đỡ chúng",
+      "reason": "The one who sustains them does not add ONLY one to this statement.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.10 Explanation",
+      "before": "vai trò sinh sản",
+      "after": "vai trò sinh thành",
+      "reason": "Productive creation is broader than biological reproduction.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.13 and9.30 Meaning/Explanations",
+      "before": "không phân tán",
+      "after": "chuyên nhất",
+      "reason": "All4contexts concern undivided mind/devotion, not merely an absence of distraction;9.30 explicitly explains exclusive worship.",
+      "occurrences": 4
+    },
+    {
+      "section": "9.17 Meaning and Explanation",
+      "before": "ông nội",
+      "after": "ông",
+      "reason": "The English grandfather does not specify the paternal line.",
+      "occurrences": 2
+    },
+    {
+      "section": "9.26 Explanation",
+      "before": "lòng sùng kính và trạng thái của người dâng làm nên phẩm chất cho sự dâng hiến của chúng.",
+      "after": "lòng sùng kính và trạng thái của người dâng là những điều kiện cho việc dâng hiến chúng.",
+      "reason": "These qualify the presentation as conditions, rather than simply confer a praiseworthy quality.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata, introduction, all34 full Meaning/Explanation pairs in ranges1–12,13–24 and25–34, and all3 complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+    "9.1–12 preserve freedom from resentful fault-finding, secret knowledge with realised understanding, royal supremacy, accessibility, purity and imperishability, and faithless non-attainment/return to samsara. The teaching’s purifier role is distinguished from a personal purifier. All beings in Krishna and yet not in him remain as the paired statements, with his self sustaining/creating without residence. Sovereign yoga, the wind/space image, kalpa withdrawal and re-emergence, helpless nature-bound beings, as-though uninvolved but active sourcehood, supervision of moving/unmoving existence, human appearance/divine Lord, and fruitless hopes/actions/knowledge with rakshasa/asura nature all remain.",
+    "9.13–24 retain imperishable sourcehood and undivided worship, constant praise/vows/bowing, and knowledge-sacrifice through unity/distinction/manifold forms without merging the philosophical readings. Every ritual constituent and divine identification in16–19 remains, including the plant’s medicinal/food/ritual range, father/mother/grandfather, three Vedas, Om, all support/refuge/origin/dissolution terms, heat/rain, immortality/death and sat/asat. Three-Veda soma drinkers attain Indra’s pleasures, then return after merit is consumed. Acquisition/preservation is promised to exclusive worshippers; other-deity faithful sacrifice reaches Krishna but improperly, without knowledge of the enjoyer/Lord and with falling away.",
+    "9.25–31 preserve all four destination/worship correspondences, simple leaf/flower/fruit/water gifts, devotion in act AND giver, disciplined sincerity and the literal eat/partake gloss. Devotion and the giver’s condition qualify the offering as conditions. Every ordinary act, meal, sacrifice, gift and austerity is dedicated; BOTH favourable/unfavourable fruits bind. Equal regard for all beings and mutual dwelling with devotees stand together. Even very bad conduct is regarded as good under undivided exclusive worship, with rightly directed resolve, ensuing dharma/peace and the promise that the devotee does not perish.",
+    "9.32–34 retain sinful birth and all named groups without softening. Shankara groups women/Vaishyas/Shudras under that term; Shridhara separates low birth, names agricultural Vaishyas, and women/Shudras excluded from Vedic study. Their grouping differs, refuge brings the highest destination, and9.33 explicitly ranks meritorious Brahmins and devoted royal sages higher. The impermanent unhappy world and commands of mind, devotion, sacrifice and bowing to Krishna remain, with18.65 as the future repetition.",
+    "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, local written corrections, no imported modern upstream translation/commentary,1882VIII/IX public-domain Telang comparison, and direct Sanskrit comparison of Shankara/Shridhara on9.32. English original authorship is clarified; all4URLs, citations, identifiers and hashes remain unchanged."
+  ],
+  "comparedVersePairs": 34,
+  "reviewedAtSourceCommit": "bd96622a8180edf8975bd4ce69e8ae511f6eab82",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

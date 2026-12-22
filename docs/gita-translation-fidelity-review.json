@@ -9008,6 +9008,61 @@
       ]
     },
     {
+      "language": "ru",
+      "chapter": 8,
+      "versePairs": 28,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+      "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+      "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-08.md",
+      "translationSha256": "a59207587e874369e7ae75728d9c3835476b1ee7c35fa35364da20761742f960",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata, introduction, all28 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–14/15–28. Applied corrections clarify English-intermediary provenance in excerpt, Explanation-method and Source2; Meaning-method already explicit. Philosophical SELF rather than Arjuna own biographical person in metadata/introduction8.1/3; PERSON rather than SPIRIT across8.1/4/8–10/22, with grammatical cases and feminine noun agreement kept consistent without changing Krishna identity; disciplined SELVES rather than only MINDS8.2; subtler THAN subtle comparative8.9; explicit CELIBACY8.11; DESTINATION rather than assigned purpose throughout; IMPERISHABLE rather than merely enduring while preserving source-distinct ENDURING bright/dark paths8.26. Corrections applied; source commit and verification remain.",
+        "Metadata/introduction retain REMEMBRANCE IMPERISHABLE/28 SELF DEATH COSMICCYCLES HIGHESTDESTINATION, ARJUNA BRAHMAN SELF ACTION DIVINE KNOWKRISHNA DEATH, HIM REMEMBER FINALMOMENT STATESAFTERDEATH BRAHMA DAYSNIGHTS, REBIRTHRETURN vsIMPERISHABLEGOAL. Tags/method/namedtraditionaldistinctions [1–3] preserved, no English rewrite or originalSanskrit changes.",
+        "8.1–8.7 retain ARJUNA definitions BRAHMAN ADHYATMA SELFREALITY KARMA ACTION HIGHESTPERSON ADHIBHUTA BEINGDOMAIN ADHIDAIVA DIVINEDOMAIN, personaddress notabstractSpirit; WHO ADHIYAJNA LORDSACRIFICE INBODY HOWPRESENT MADHUSUDANA/howKNOWN DEPARTURE DISCIPLINEDSELVES. KRISHNA BRAHMAN SUPREMEIMPERISHABLE OWN ESSENTIALNATURE ADHYATMA OUTGOING ACT CONDITIONSLIVINGBEINGS EXISTENCE KARMA/VISARGA sendingforthOFFERING productiveSACRIFICIALsense processesbeyondoneimmediatechoice. BEINGDOMAIN PERISHABLE EXISTENCE DIVINEDOMAIN PERSON HIM LORDSACRIFICE BODY BESTEMBODIED, cosmicPersonownpresence relation connectednotdifferentunrelateddepartments. FINAL BODYLEAVING HIM ALONE REMEMBERS→HISSTATE NO DOUBT/MADBHAVA statebeing traditionsdifferpreciserelation retained. WHATEVER DEATHSTATE REMEMBERS THAT REACHED KUNTISON becauseCONTINUALLY FORM ED BYLIFECONTEMPLATION/next ALWAYS HIM REMEMBER AND FIGHT MIND UNDERSTANDING OFFER HIM CERTAIN COME HIM BOTH BATTLE AND DEVOTION commands explicit.",
+        "8.8–8.14 retain REPEATED PRACTICE ABHYASA mindNOOTHERGOAL CONSTANT SUPREMEDIVINEPERSON CONTEMPLATE→THATPERSON PARTHA, sustainedorientationculminationdeath notmultipleends. ANCIENTSEER RULER SUBTLERTHANSUBTLE ALLSUSTAINER FORM BEYONDTHOUGHT SUNLIKE RADIANT BEYONDDARK allattributes andcomparative. DEPARTURE UNWAVERINGMIND DEVOTION YOGAPOWER PRANA PROPER BETWEENBROWS→SUPREMEDIVINEPERSON, physiologicalpositions assertions retained as sourcepractice notmodern instruction expanded. BRIEFLY EXPLAIN IMPERISHABLEGOAL VEDAKNOWERS PROCLAIM STRIVING UNATTACHED ASCETICS ENTER PEOPLE BRAHMACARYA DESIRE/Explanation CELIBACY AND DISCIPLINED SACREDLIFE, commonDESTINATION. ALLSENSEGATEWAYS RESTRAIN MINDHEART PRANAHEAD YOGACONCENTRATED bodilylocations preserved notcollapsedmindonly/continued8.13. OM SINGLE SYLLABLE BRAHMAN HIMREMEMBER DEPART BODYLEFT HIGHESTDESTINATION, soundANDinwarddedication. CONSTANT DAILY HIMREMEMBERS ATTENTION NO OTHEREND EASYREACH PARTHA, accessibility continuingrelationshipbalancesdifficultdeathconcentration no removaldifficulty ofprescribedpractice.",
+        "8.15–8.22 retain HIMATTAIN GREATSOULS SUPREMEFULFILMENT NOREBIRTH IMPERMANENT SUFFERINGABODE rebirth, evenHIGHESTCOSMICWORLD extension. ALLWORLDS TO BRAHMAWORLD RETURN ARJUNA vsHIMREACH KUNTISON NOFURTHERBIRTH; BRAHMA creatorWORLD MEASURABLECOSMICDURATION vs BRAHMAN imperishableREALITY explicit distinction not spellingnormalisation. BRAHMA DAY THOUSANDYUGAS NIGHT THOUSANDYUGAS, EACH YUGA WHOLE FOURAGECYCLE CATURYUGA perSHRIDHARA notsingleage, thousandcyclesEACH day/night recurringend [3]. DAY ALLMANIFEST FORMS fromUNMANIFEST NIGHT SAMEUNMANIFEST DISSOLVE, thissourceWITHINCYCLE vs8.20differentbeyond. SAMEMULTITUDE REPEATED ARISE NIGHTDISSOLVE DAY HELPLESS PARTHA/AVASHA nocontrol appearance governedcycle. BEYONDTHAT ANOTHER ETERNAL UNMANIFEST NOTPERISH WHEN ALLBEINGS PERISH, two usesunmanifest/nothighestgoaltemporaryabsenceforms. UNMANIFEST IMPERISHABLE SAID HIGHESTDESTINATION REACHED NORETURN HIS SUPREMEABODE/DHAMA abodeDOMAIN LUMINOUSPRESENCE alternatives retained. SUPREMEPERSON UNDIVIDEDDEVOTION REACHED PARTHA ALLBEINGS INHIM ALLPERVADEDHIM/ANANYABHAKTI NOSEPARATEHIGHESTEND, metaphysicsanddedication oneargument.",
+        "8.23–8.28 retain TIME OR COURSEDEPARTURE YOGINS NORETURN vs RETURN BESTBHARATAS/KALA TIME upcomingperiods fireSMOKE dayNIGHT lunarFORTNIGHTS sunNORTHSOUTH bothsourcecategories. BRIGHT FIRE LIGHT DAY WAXING BRIGHTFORTNIGHT SIXMONTHS SUNNORTH BRAHMANKNOWERS REACHBRAHMAN/NORETURN8.26 vs DARK SMOKE NIGHT WANING DARKFORTNIGHT SIXMONTHS SUNSOUTH LUNARLIGHT THENRETURN, allsixmonthslunarcourse details preserved. BRIGHTDARK WORLD ENDURINGPATHS not conflating pathswithimperishablegoal, ONE NORETURN OTHER AGAIN RETURN/renewedEMBODIMENT after lunarattainment. KNOW BOTH NOYOGIN DELUDED PARTHA THEREFORE ALLTIMES YOGASTAND ARJUNA/recalls8.7lifelongREMEMBRANCEBATTLE. KNOWTHIS GO BEYOND ALLMERITORIOUS FRUITS VEDAS SACRIFICE AUSTERITIES GIFTS→SUPREMEPRIMORDIALSTATE, respectedreligiousrewards finite vsHIGHEST distinction, changes DESTINATION notonlyenhancedrewardstorewithincycle.",
+        "All3 complete Sources retain displayedDEVANAGARI generatedIAST gita-gita pinnedc6fce39595445768876ddbb8d1268a9c935e1d2b localtranscriptioncorrections/no modernupstreamtranslationscommentary/UNLICENSE. TELANG1882 SBE VIII ChapterVIII publicdomain sequence terminology comparison/originalEnglish Sanskrit-based prose translatedRussian notTelang reproduction. Original Sanskrit8.17 SHRIDHARA explicit YUGA COMPLETE FOURAGES CATURYUGA reference retained. All4URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+      ]
+    },
+    {
+      "language": "ru",
+      "chapter": 9,
+      "versePairs": 34,
+      "coverage": "complete prose comparison",
+      "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+      "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+      "translationFile": "content/translations/ru/articles/bhagavad-gita-chapter-09.md",
+      "translationSha256": "70f0292c30fcaf6d5bcb593c1cb1733042ef7cea051db3c54cfddf3fb260c615",
+      "reviewedParts": [
+        "title",
+        "excerpt",
+        "tags",
+        "introduction",
+        "every verse meaning",
+        "every verse explanation",
+        "complete Sources"
+      ],
+      "findings": [
+        "Directly compared complete metadata, introduction, all34 full Meaning/Explanation pairs and all3 complete Sources against unchanged approved English in full ranges1–12/13–24/25–34. Applied corrections clarify English-intermediary provenance in excerpt, both methods and Sources2–3; REACH/BREADTH rather than only strength of devotion excerpt; REALISED UNDERSTANDING rather than possible executed-understanding calque9.1; IMPERISHABLE while keeping separate ENDURING relation/peace9.2/31; divine ACTIVE SOURCEHOOD rather than mere priority9.9; grammatical bringing-into-being/sending-forth9.5–8; CLARIFIED BUTTER rather than unspecified purified oil9.16; EXCLUSIVELY DEVOTED TO HIM rather than merely exceptionally devoted9.22; FAITHFUL sacrifice rather than declaring it correctly performed9.23 when source says improper manner; IN TRUTH wording9.23–24; PEACE rather than ambiguous world9.30–31. Corrections applied; source commit and verification remain.",
+        "Metadata/introduction retain HEARTDEVOTION/34 divinePRESENCE OFFERING REFUGE REACHDEVOTION; ROYAL KNOWLEDGE ROYALSECRET worldRELATION CREATION SACRIFICE GODS differentWORSHIP DESTINATIONS, REFUGE HIM attainment/ARJUNA MIND DEVOTION WORSHIP REVERENCE ALLHIM commands. Tags/namedtraditionaldistinctions [1–3] intact; no English rewrite, originalSanskrit change or modern softening of social and theological claims.",
+        "9.1–9.12 retain ARJUNA FREE RESENTMENT ANASUYU RESENTFULFAULTFIND absent/MOSTSECRET KNOWLEDGE REALISEDUNDERSTANDING→ASHUBHA evilHARM FREED. ROYAL KNOWLEDGE SECRET HIGHESTPURIFIER DIRECTLYREALISABLE DHARMACONFORM VERYEASY PRACTISE IMPERISHABLE, Explanationrelationfulfilment ENDURING notinventingeternalqualifier. NOFAITH DHARMA ENEMYSCORCHER NOTREACHHIM→SAMSARA BIRTHDEATH PATH return, explicitfaithcondition. HIS UNMANIFESTFORM AVYAKTAMURTI WHOLEWORLD PERVADE ALLBEINGS INHIM HE NOTINTHEM; next ANDYET BEINGS NOTINHIM SOVEREIGNYOGA SELF SUPPORTS CREATES THEM NOTSITUATEDINTHEM, BOTH assertions stand withoutforcedreconciliation. GREATWIND EVERYWHERE SPACE REST ALLBEINGS SIMILAR HIM supportmovements. ENDKALPA ALLBEINGS ENTER HISNATURE KUNTISON BEGIN KALPA HE SEND AGAIN/creationdissolution HIS SOURCE both. HISOWN PRAKRITI COMMAND MULTITUDE BEINGS REPEATEDSEND AVASHA POWERLESS NATURESWAY, divinefreedom vs helplesscreatures. ACTIONS NOTBIND DHANANJAYA ASIF UNINVOLVED UNATTACHED, ASIF qualifierpreserved activeSOURCEHOOD notmereprimacy. HIS SUPERVISION NATURE MOVING UNMOVING PRODUCE WORLD TURNS KUNTISON continuingprocessnotonetimeevent. DELUDED HUMANBODY HIM DISREGARD NOHIGHER GREATLORDNATURE recognise/7.24–25. THEIR HOPES ACTION KNOWLEDGE ALL MOGHA FRUITLESS LOSTUNDERSTANDING RAKSHASA ASURA DELUDINGNATURE REFUGE, severecondemnation attributedKrishna unsoftened.",
+        "9.13–9.24 retain GREATSOULS PARTHA DIVINENATURE REFUGE HIM IMPERISHABLE BEINGORIGIN KNOW UNDIVIDED MINDS WORSHIP vspriorfruitless. ALWAYS PRAISE FIRM VOWSTRIVE DEVOTIONBOW CONTINUALLY HIMUNITED, speechintentionactionexpressenduringrelation8remembrance. OTHERS KNOWLEDGESACRIFICE WORSHIP HIM ONE DISTINCT MANY FACES EVERYWHERE unitydistinctionmanifoldness philosophicalaccountsdiffernooneforceddoctrine. ALL SACRIFICIALCONSTITUENTS HIM VEDICRITE SACRIFICE ANCESTOROFFERING HEALING OR SACRIFICIALPLANT MANTRA CLARIFIEDBUTTER FIRE OFFERING, AUSHADHA range PLANTS FOOD MEDICINAL SUBSTANCES ritualcontext retainednotnarrowonebotanicalmeaning. HIM WORLDFATHER MOTHER SUSTAIN GRANDFATHER KNOWLEDGEOBJECT PURIFIER OM RIG SAMA YAJURVEDAS. HIM DESTINATION SUPPORT LORD WITNESS DWELLING REFUGE FRIEND ORIGIN DISSOLUTION ABIDINGGROUND RESTPLACE IMPERISHABLESEED, cosmicandpersonaloneKrishna. HIM HEAT RAIN WITHHOLD RELEASE IMMORTALITY DEATH SAT ASAT BEING NONBEING alsoMANIFEST UNMANIFEST bothsustainingdestructive. THREEVEDAKNOWERS SOMADRINK SINPURIFIED SACRIFICEHIM HEAVENSEEK→INDRAREALM DIVINEPLEASURES, next MERIT EXHAUST HEAVENENJOY END→MORTAL RETURN THREEVEDICRELIGION REWARD DESIRE REPEATED GO COME. EXCLUSIVE HIMCONTEMPLATE WORSHIP ALWAYSSTEADY HE CARRIES YOGAKSHEMA ACQUIRELACKING PRESERVEGAINED, objectexclusivitynotmereintensity. OTHERDEITY DEVOTEES FAITHSACRIFICE HIM ALONE KUNTISON BUT NOTPROPERMANNER AVIDHIPURVAKAM, retain faithfulcondition AND improperperformance notcontradiction. HIM ENJOYER LORD ALLSACRIFICE THEY NOTTRUEKNOW→FALLAWAY CYAVANTI, worshipdifferentdestinations notsameallreligionresult.",
+        "9.25–9.34 retain FOUR worshipdestinationpairs GODS→GODS ANCESTORS→ANCESTORS SPIRITS→SPIRITS HISWORSHIPPERS→HIM. LEAF FLOWER FRUIT WATER DEVOTION HIMACCEPT DISCIPLINED SINCEREGIVER, BHAKTI bothactgiver ASHNAMI literally EAT PARTAKE, simplematerials conditionalnotunqualifiedofferingpromise. WHATEVER DO EAT SACRIFICE GIVE AUSTERITY KUNTISON ALL OFFERHIM ordinaryandritual/recipientKRISHNA. ALLACTOFFER→BONDS GOOD BAD FRUIT BOTH FREED SELF RENUNCIATIONYOGA JOIN LIBERATED COME HIM, renunciation continuingactivity notinaction. EQUAL ALLBEINGS NONEHATEFUL SPECIALLYDEAR YET DEVOTEES INHIM HIMINTHEM BOTH assertions preserved unequalrelationnoterasingequality. EVEN VERYBADCONDUCT UNDIVIDED HIMWORSHIP SHOULD REGARDGOOD RIGHTRESOLVE, decisiveEXCLUSIVEWORSHIP claim notsanitizeoraddmodernqualification; SOON RIGHTEOUS ENDURINGPEACE/DECLARECONFIDENT KUNTISON MYDEVOTEE NOTPERISH promiseensuingconduct notpretendingbadconductnevermatters. PAPAYONI literal SINFULBIRTH WOMEN VAISHYAS SHUDRAS HIMREFUGE HIGHESTDESTINATION/PARTHA. SHANKARA identifiesALL3 as SINFULBIRTH namedgroups; SHRIDHARA LOWBIRTH SEPARATE then VAISHYAS AGRICULTURE WOMEN SHUDRAS VEDICSTUDY EXCLUDED, GROUPINGDIFFERENCE explicit unsoftened [3]. NEXT MERITORIOUSBRAHMINS DEVOTEDROYALSAGES HOWMUCHMORE HIGHERSTANDING thanpriorgroups, sourceRANKING retained notrewrittenegalitarianimplication, WORLD IMPERMANENT UNHAPPY WORSHIP HIM. ARJUNA MINDHIM DEVOTEE SACRIFICE BOW all4HIM/highestEND SELFJOIN→COME HIM/repeated18.65.",
+        "All3 complete Sources retain displayedDEVANAGARI generatedIAST gita-gita pinnedc6fce39595445768876ddbb8d1268a9c935e1d2b localtranscriptioncorrections/no modernupstreamtranslationscommentary/UNLICENSE. TELANG1882 SBE VIII ChapterIX publicdomain sequence terminology comparison/originalEnglish Sanskrit-based prose translatedRussian notTelang reproduction. SHANKARA SHRIDHARA Sanskrit9.32 PAPAYONI namedSOCIALGROUPS interpretations compared; originalauthor DIRECTSANSKRIT consultation/newEnglishExplanation translatedRussian notfreshindependentRussianresearchclaim. All4URLs, numerals, citations, IDs/sourceHash/textSourceHash unchanged."
+      ]
+    },
+    {
       "language": "sa",
       "chapter": 1,
       "versePairs": 47,
@@ -12149,20 +12204,14 @@
   ],
   "nextReview": {
     "language": "ru",
-    "chapter": 8,
-    "completedRanges": [
-      "metadata",
-      "complete introduction",
-      "all28 complete Meaning/Explanation pairs",
-      "all3 complete Sources"
-    ],
+    "chapter": 10,
+    "completedRanges": [],
     "remainingRanges": [
-      "review and apply the 37 proposed correction operations in ru-08.json",
-      "commit corrected source first",
-      "verify build, generated assets, scripture/search services, social previews and local HTTP before counting Russian Chapter 8"
+      "full comparison of metadata, introduction, all42 complete Meaning/Explanation pairs and complete Sources",
+      "correct departures and bind source/translation fingerprints",
+      "commit corrected source first then verify"
     ],
-    "countedAsReviewed": false,
-    "progressFile": "docs/gita-fidelity-queues/ru-08.json"
+    "countedAsReviewed": false
   },
   "validation": {
     "translationCheck": {
@@ -13898,12 +13947,12 @@
     }
   },
   "completion": {
-    "reviewedManuscripts": 475,
-    "remainingManuscripts": 137,
-    "reviewedVersePairs": 18536,
-    "remainingVersePairs": 5298
+    "reviewedManuscripts": 477,
+    "remainingManuscripts": 135,
+    "reviewedVersePairs": 18598,
+    "remainingVersePairs": 5236
   },
-  "validationStatus": "Russian Chapters6–7 fully compared/corrected and verified after source commit657b58194c: metadata, introductions, all77 complete Meaning/Explanation pairs and complete Sources. Passed309 tests, translation checks, full committed-source production build, all612-manuscript structural audit, all630 Gita payload comparisons and22128 actual searches, including2804 EACH full Meaning/Explanation searches across all18 Persian/German/Thai/Indonesian/Nepali/Japanese/Hebrew chapters and1240 across all310 Russian1–7 pairs in normal/dev modes. Original701 Sanskrit/IAST unchanged against pre-expansion477f6499ae. All475 reviewed fingerprints match, covering18536/23834 pairs;137 manuscripts and5298 pairs remain across8 unfinished editions. All665 Gita social previews and complete corrected Russian6–7 local HTTP payloads match.26 of34 Gita editions fully reviewed; all existing edition capstone commits, including Persian7e10adf494, preserved. Next is Russian Chapter8. Full verification covers committed-source657b58194c; independent newer Sanskrit-learning app/interface edits and unapproved drafts are preserved and excluded, and the newer working app is not claimed verified. Historical offline evidence is not renewed after independent extension removal. Automated checks do not establish semantic fidelity.",
+  "validationStatus": "Russian Chapters8–9 fully compared/corrected: metadata, introductions, all62 complete Meaning/Explanation pairs and complete Sources. Source commit and website checks remain. Semantic review covers477/612 manuscripts and18598/23834 pairs;135 manuscripts and5236 pairs remain across8 unfinished editions. Previous website verification retains475 manuscripts and26 fully reviewed Gita editions, including all18 Persian chapters and Russian1–7. All existing edition capstone commits are preserved. Next is Russian Chapter10. Approved English and original Sanskrit/IAST unchanged. Independent uncommitted Sanskrit-learning app work and unrelated drafts are excluded from the committed-source verification; the newer working app is not claimed verified. Automated checks do not establish semantic fidelity.",
   "pendingReviewFocus": [
     {
       "verse": "11.37",
@@ -15517,11 +15566,12 @@
       "versePairs": 28,
       "completeProseCompared": true,
       "comparedVersePairs": 28,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/ru-08.json",
       "queueFileAvailable": true,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter8."
+      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
+      "verificationPassed": false
     },
     {
       "language": "ru",
@@ -15529,11 +15579,12 @@
       "versePairs": 34,
       "completeProseCompared": true,
       "comparedVersePairs": 34,
-      "correctionsApplied": false,
-      "countedAsReviewed": false,
+      "correctionsApplied": true,
+      "countedAsReviewed": true,
       "queueFile": "docs/gita-fidelity-queues/ru-09.json",
       "queueFileAvailable": true,
-      "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify full current committed-source website build, generated assets, actual scripture/search services, social previews and local HTTP before counting Russian Chapter9."
+      "nextAction": "Full comparison and corrections complete; commit source first then verify.",
+      "verificationPassed": false
     }
   ],
   "hebrewEdition": {

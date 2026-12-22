@@ -1,0 +1,173 @@
+{
+  "language": "ms",
+  "chapter": 3,
+  "versePairs": 43,
+  "comparedVersePairs": 43,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "3.1",
+    "3.2",
+    "3.3",
+    "3.4",
+    "3.5",
+    "3.6",
+    "3.7",
+    "3.8",
+    "3.9",
+    "3.10",
+    "3.11",
+    "3.12",
+    "3.13",
+    "3.14",
+    "3.15",
+    "3.16",
+    "3.17",
+    "3.18",
+    "3.19",
+    "3.20",
+    "3.21",
+    "3.22",
+    "3.23",
+    "3.24",
+    "3.25",
+    "3.26",
+    "3.27",
+    "3.28",
+    "3.29",
+    "3.30",
+    "3.31",
+    "3.32",
+    "3.33",
+    "3.34",
+    "3.35",
+    "3.36",
+    "3.37",
+    "3.38",
+    "3.39",
+    "3.40",
+    "3.41",
+    "3.42",
+    "3.43"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-03.md",
+  "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+  "translationSha256BeforeCorrections": "6395ba2ef6b159a5f0fa0f4a9387d692cd84ad51fd5c2c1dbef04111d1b257ee",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 3: mengapa tindakan tidak boleh ditinggalkan begitu sahaja'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi semua 43 ayat tentang tindakan, persembahan, tanggungjawab dan nafsu keinginan.\nscriptureChapterFor: bhagavad-gita\nchapter: 3\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: eaa7667bcb4df68bcc31d2c66207f70d61eea8e596759e50061d1460aa8c715e\nsourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 3: mengapa tindakan tidak boleh ditinggalkan begitu sahaja'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk semua 43 ayat tentang tindakan, persembahan, tanggungjawab dan nafsu keinginan.\nscriptureChapterFor: bhagavad-gita\nchapter: 3\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: eaa7667bcb4df68bcc31d2c66207f70d61eea8e596759e50061d1460aa8c715e\nsourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45\n---",
+      "reason": "Identify the Malay translation of originally authored English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "reason": "Meaning follows the approved English rendition, not an independent Malay translation directly from Sanskrit. Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.3 Makna",
+      "before": "Tuhan berkata: Wahai yang tidak bercela, aku telah mengajarkan sebelum ini suatu komitmen dua hala di dunia ini: disiplin pengetahuan bagi golongan yang tajam akal, dan disiplin tindakan bagi para yogin.",
+      "after": "Tuhan berkata: Wahai yang tidak bercela, aku telah mengajarkan sebelum ini suatu komitmen dalam dua bentuk di dunia ini: disiplin pengetahuan bagi mereka yang memiliki daya membezakan, dan disiplin tindakan bagi para yogin.",
+      "reason": "Twofold means two forms of commitment, not a bilateral or two-way commitment. 3.3 discerning is discriminating understanding rather than quick intelligence alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.3 Huraian",
+      "before": "Krishna menamakan dua orientasi amalan yang berterusan, menggunakan *niṣṭhā* untuk komitmen yang teguh. *Sāṃkhya* di sini dihubungkan dengan pemahaman yang membezakan, manakala *karma-yoga* menyentuh tindakan yang berdisiplin. Perbezaan antara kedua-duanya menjawab tanggapan Arjuna bahawa setiap pernyataan mesti menetapkan amalan segera yang sama untuk semua orang. Ayat-ayat berikut meneliti persediaan dan kebebasan batin yang tidak dapat dibekalkan oleh penolakan lahiriah semata-mata.",
+      "after": "Krishna menamakan dua orientasi amalan yang berterusan, menggunakan *niṣṭhā* untuk komitmen yang teguh. *Sāṃkhya* di sini dihubungkan dengan pemahaman yang membezakan, manakala *karma-yoga* menyentuh tindakan yang berdisiplin. Perbezaan antara kedua-duanya menjawab tanggapan Arjuna bahawa setiap pernyataan mesti menetapkan amalan segera yang sama untuk semua orang. Ayat-ayat berikut meneliti persediaan dan kebebasan batin yang tidak dapat dibekalkan oleh pelepasan secara lahiriah semata-mata.",
+      "reason": "3.3 outward renunciation is relinquishment rather than an unspecified rejection.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.4 Makna",
+      "before": "Seseorang tidak mencapai kebebasan daripada tindakan semata-mata dengan membiarkan tindakan tidak dimulakan, dan tidak pula mencapai kesempurnaan hanya melalui penolakan.",
+      "after": "Seseorang tidak mencapai kebebasan daripada tindakan semata-mata dengan membiarkan tindakan tidak dimulakan, dan tidak pula mencapai kesempurnaan hanya melalui pelepasan.",
+      "reason": "3.4 keep renunciation distinct from generic rejection.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.4 Huraian",
+      "before": "*Naiṣkarmya* ialah kebebasan daripada tindakan dan kesan-kesannya yang mengikat. Membiarkan kewajipan tidak dilaksanakan tidak menghasilkannya, dan mengambil jalan penolakan tidak dengan sendirinya menghasilkan kesempurnaan. Krishna menolak andaian bahawa menghentikan kegiatan lahiriah sudah memadai untuk pembebasan.",
+      "after": "*Naiṣkarmya* ialah kebebasan daripada tindakan dan kesan-kesannya yang mengikat. Membiarkan kewajipan tidak dilaksanakan tidak menghasilkannya, dan mengambil jalan pelepasan tidak dengan sendirinya menghasilkan kesempurnaan. Krishna menolak andaian bahawa menghentikan kegiatan lahiriah sudah memadai untuk pembebasan.",
+      "reason": "Keep taking up renunciation in3.4 Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.33 Makna",
+      "before": "Malah orang yang berpengetahuan pun bertindak mengikut alamnya sendiri. Makhluk mengikut alam; apakah yang akan dicapai oleh penindasan secara paksa?",
+      "after": "Malah orang yang berpengetahuan pun bertindak mengikut sifat semula jadinya sendiri. Makhluk mengikut sifat semula jadi; apakah yang akan dicapai oleh penindasan secara paksa?",
+      "reason": "3.33 own nature is intrinsic nature rather than one’s external world or surroundings. Retain nature as the disposition followed, not a surrounding world.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.33 Huraian",
+      "before": "Malah orang yang berpengetahuan bertindak mengikut *prakṛti*, atau alamnya sendiri. Makhluk mengikut alamnya, dan Krishna bertanya apakah yang dapat dicapai oleh pengekangan terhadapnya. Namun ayat berikut memerintahkan penentangan terhadap tarikan dan kebencian, membezakan kuasa alam daripada ketundukan kepada kedua-dua dorongan tersebut.",
+      "after": "Malah orang yang berpengetahuan bertindak mengikut *prakṛti*, atau sifat semula jadinya sendiri. Makhluk mengikut sifat semula jadinya, dan Krishna bertanya apakah yang dapat dicapai oleh pengekangan terhadapnya. Namun ayat berikut memerintahkan penentangan terhadap tarikan dan penolakan, membezakan kuasa sifat semula jadi daripada ketundukan kepada kedua-dua dorongan tersebut.",
+      "reason": "3.33 own nature is intrinsic nature rather than one’s external world or surroundings. Beings follow their own nature. Keep the distinction between nature’s power and submission to attraction/aversion. 3.33 aversion includes repulsion rather than only intense hatred; consistent with Chapter2 terminology.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.34 Makna",
+      "before": "Tarikan dan kebencian bertapak dalam hubungan setiap deria dengan objeknya. Janganlah berada di bawah kawalan kedua-duanya, kerana kedua-duanya adalah halangan di jalan seseorang.",
+      "after": "Tarikan dan penolakan bertapak dalam hubungan setiap deria dengan objeknya. Janganlah berada di bawah kawalan kedua-duanya, kerana kedua-duanya adalah halangan di jalan seseorang.",
+      "reason": "3.34 retain attraction and aversion in both parts without restricting the second to intense hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.34 Huraian",
+      "before": "Tarikan dan kebencian tergolong pada deria dalam hubungannya dengan objek. Krishna memerintahkan seseorang supaya tidak tunduk kepada mana-mana satu daripadanya, menggelarkan kedua-duanya musuh atau halangan di jalan. Kehadiran kedua-duanya dalam kehidupan berjasad dibezakan daripada membiarkan kedua-duanya menguasai tindakan.",
+      "after": "Tarikan dan penolakan tergolong pada deria dalam hubungannya dengan objek. Krishna memerintahkan seseorang supaya tidak tunduk kepada mana-mana satu daripadanya, menggelarkan kedua-duanya musuh atau halangan di jalan. Kehadiran kedua-duanya dalam kehidupan berjasad dibezakan daripada membiarkan kedua-duanya menguasai tindakan.",
+      "reason": "3.34 retain attraction and aversion in both parts without restricting the second to intense hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.39 Makna",
+      "before": "Pengetahuan ditutupi oleh musuh tetap bagi orang yang tajam akal ini: nafsu keinginan, yang sukar dipuaskan dan menyala seperti api, putera Kunti.",
+      "after": "Pengetahuan ditutupi oleh musuh tetap bagi orang yang memiliki daya membezakan ini: nafsu keinginan, yang sukar dipuaskan dan menyala seperti api, putera Kunti.",
+      "reason": "3.39 the discerning are not merely the quick-witted.",
+      "occurrences": 1
+    },
+    {
+      "section": "3.39 Huraian",
+      "before": "Imej-imej terdahulu kini menerima rujukan jelasnya: nafsu keinginan menyembunyikan pengetahuan. Api membekalkan aspek kedua metafora itu, kerana menyalakan api dengan bahan bakar boleh meningkatkan tuntutannya terhadap bahan bakar. Malah orang yang tajam akal pun mempunyai sebab untuk kekal berwaspada terhadap cara kerja nafsu keinginan. Ayat ini menjelaskan mengapa pengenalan mesti menjadi disiplin yang berterusan dan bukannya sekadar celik akal yang terasing.",
+      "after": "Imej-imej terdahulu kini menerima rujukan jelasnya: nafsu keinginan menyembunyikan pengetahuan. Api membekalkan aspek kedua metafora itu, kerana menambahkan bahan bakar pada api boleh meningkatkan tuntutannya terhadap bahan bakar. Malah orang yang memiliki daya membezakan pun mempunyai sebab untuk kekal berwaspada terhadap cara kerja nafsu keinginan. Ayat ini menjelaskan mengapa pengenalan mesti menjadi disiplin yang berterusan dan bukannya sekadar celik akal yang terasing.",
+      "reason": "3.39 the discerning are not merely the quick-witted. 3.39 feeding an existing fire is not only initially lighting it. Preserve CAN increase and fuel broader than wood.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab III.** Perbandingan domain awam untuk urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab III.** Perbandingan domain awam untuk urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).\n",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL43 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–36,37–43 and both complete Sources. Authored exact nonoverlapping paragraph corrections are held in the task workspace until the Vietnamese verified checkpoint; Malay source unchanged and uncounted.",
+    "3.1–8 retain knowledge/action puzzle, battle against KIN/TEACHERS, APPARENT mixture/SEEMING confusion rather than actual contradiction, sreyas/2.7, TWO forms of commitment not bilateral, discerning philosophical understanding not merely quick intelligence, both disciplines’ recipients, no freedom/perfection through unbegun activity/outward renunciation ALONE, nature’s gunas forcing ALL embodied movement/perception/breath/mind activity, HYPOCRISY of outward restraint/inward sense-object attachment versus SUPERIOR disciplined action, prescribed obligatory duty and even bodily subsistence requiring action.",
+    "3.9–16 preserve literal SACRIFICE as exception to action-bondage, Prajapati creating beings TOGETHER WITH sacrifice, desired-flourishing provision, GODS and humans nourishing EACH OTHER through offerings/divine gifts, thief charge for nonreturn, sacrificial REMAINDER purifying sins versus private-only cooking EATING SIN, exact beings→FOOD→RAIN→SACRIFICE→ACTION causal sequence, action→Brahman→IMPERISHABLE source with Brahman also sacred utterance/revelation/VEDA and supreme REALITY rather than imposed personhood, and sinful sensual nonparticipation living IN VAIN. None of the ritual claims is secularised or softened.",
+    "3.17–26 preserve self-delight/satisfaction/contentment ALONE/no obligatory action, no private gain by performing OR omitting/no dependent creature, ALWAYS duty/unattached reaching HIGHEST, Janaka/royal sages ACTION attaining perfection/worldholding, respected person’s PUBLIC EXAMPLE and learnedpatterns, Krishna NOTHING lacking in ALLTHREEWORLDS yet tireless activity, stopped action causing worlds’ RUIN/sankara disorder OR INTERMIXTURE/creatures DESTROYED with Chapter1 echo, knowledgeable action for world order versus attached action for fruit, and not UNSETTLING less-prepared people’s commitment while exemplifying disciplined action.",
+    "3.27–36 preserve ALLactions by natural qualities versus ego’s IALONEdo claim, qualitiesactingONqualities including senses/objects/self-identificationreleased, wholeknower notdisturbpartialknower, ALLactions surrenderedtoKrishna/self-directed attention/noexpectation/noMINE/noagitation thereforeFIGHT, faithful practice/nofaultfinding→release versus rejecting teaching→ALLknowledge delusion/no discernment/RUIN.3.33 OWNNATURE corrected from surroundings-like alamnya, yet nature’s power does NOT require submission to attraction/aversion. Bothimpulses arepath-obstacles. OWNimperfectdharma betterthanANOTHER’ssuccessful, evenDEATHinownduty BETTER/otherdutyDANGEROUS and ArjunaKSHATRIYAFIGHT remain explicit. Wrongdoing EVENUNWILLING/asifFORCED/intention-performancegap retained.",
+    "3.37–43 retain DESIRE and ANGER from passionateRAJAS/restlessimpellingnature, frustration CAN becomeanger, consuming/harmfulENEMY concealingknowledge and commandingfromWITHIN. All THREE images fireSMOKE/mirrorDUST/embryoMEMBRANE concern capacityOBSCURED notabsent.3.39 feedfire notmerelyignite, CAN increase demandforFUEL remainsconditional/notwood-only. Discerning notjustIQ; desire’s SENSES/MIND/UNDERSTANDING dwellingplaces, FIRSTsensecontrol thenDESTROY sinful desire/BOTHjnana ANDvijnana, senses<mind<understanding<SELF, selfTHROUGHselfsteadied and KILL desire repeatedatmanroles allpreserved.",
+    "Both Sources preserve pinned Sanskrit/displayed Devanagari/generated IAST/local transcriptioncorrections/no upstreammoderntranslation-commentary imports,1882TelangSBEVIII/III public-domain sequence/terminologycomparison and originalEnglishauthorship. All3URLs/citations/IDs/textSourceHash/sourceHash unchanged."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

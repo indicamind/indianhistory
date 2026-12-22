@@ -1,0 +1,173 @@
+{
+  "language": "ms",
+  "chapter": 7,
+  "versePairs": 30,
+  "comparedVersePairs": 30,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10",
+    "7.11",
+    "7.12",
+    "7.13",
+    "7.14",
+    "7.15",
+    "7.16",
+    "7.17",
+    "7.18",
+    "7.19",
+    "7.20",
+    "7.21",
+    "7.22",
+    "7.23",
+    "7.24",
+    "7.25",
+    "7.26",
+    "7.27",
+    "7.28",
+    "7.29",
+    "7.30"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-07.md",
+  "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+  "translationSha256BeforeCorrections": "63757d04f63f68fee28a0c0598625cde4d53896089f416d5310b9a15e95404ab",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 7: mengenal sumber dunia'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi kesemua 30 ayat tentang\n  pengetahuan, alam, dan bakti.\nscriptureChapterFor: bhagavad-gita\nchapter: 7\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 48e133b1a6d74d172ae104a06719d79d4cbfc5feee4c1a266fa4226a66029188\nsourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 7: mengenal sumber dunia'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 30 ayat tentang\n  pengetahuan, alam, dan bakti.\nscriptureChapterFor: bhagavad-gita\nchapter: 7\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 48e133b1a6d74d172ae104a06719d79d4cbfc5feee4c1a266fa4226a66029188\nsourceHash: bd3d451da8bfb16fef9f815dfaa7fe1a445380f6698d6bfbffebd992db59b1ac\n---",
+      "reason": "Identify the translated original English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "reason": "Meaning follows approved English, not an independent direct-from-Sanskrit translation. Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.3 Makna",
+      "before": "Dalam kalangan ribuan manusia, barangkali seorang berusaha ke arah kesempurnaan; bahkan dalam kalangan mereka yang berusaha dan mencapainya, barangkali seorang mengenalku dalam kebenaran.",
+      "after": "Dalam kalangan ribuan manusia, barangkali seorang berusaha ke arah kesempurnaan; bahkan dalam kalangan mereka yang berusaha dan mencapainya, barangkali seorang benar-benar mengenalku.",
+      "reason": "7.3 in truth qualifies knowing; it is not a location within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.3 Huraian",
+      "before": "Krishna menggambarkan satu urutan pencapaian yang semakin jarang ditemui. Segelintir manusia berusaha ke arah kesempurnaan, dan bahkan dalam kalangan mereka yang berusaha dan mencapainya, segelintir mengenalnya dalam kebenaran. Pencapaian kerohanian dan pengetahuan sejati tentang Krishna dibezakan. Uraian tentang alam dan keagungan ilahi yang menyusul menyediakan pengetahuan yang kini ditawarkannya kepada Arjuna.",
+      "after": "Krishna menggambarkan satu urutan pencapaian yang semakin jarang ditemui. Segelintir manusia berusaha ke arah kesempurnaan, dan bahkan dalam kalangan mereka yang berusaha dan mencapainya, segelintir benar-benar mengenalnya. Pencapaian kerohanian dan pengetahuan sejati tentang Krishna dibezakan. Uraian tentang alam dan keagungan ilahi yang menyusul menyediakan pengetahuan yang kini ditawarkannya kepada Arjuna.",
+      "reason": "Keep true knowledge in7.3 and7.19 Explanations.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.8 Makna",
+      "before": "Akulah rasa dalam air, putera Kunti, cahaya pada bulan dan matahari, Om dalam semua Veda, bunyi di ruang dan daya keperwiraan manusia pada manusia.",
+      "after": "Akulah rasa dalam air, putera Kunti, cahaya pada bulan dan matahari, Om dalam semua Veda, bunyi di ruang dan daya hidup dalam diri manusia.",
+      "reason": "7.8 human vigour is not restricted to heroic or martial prowess.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.8 Huraian",
+      "before": "Krishna mengenal pasti dirinya dengan sifat-sifat yang ditemui di seluruh dunia: rasa air, cahaya matahari dan bulan, Om yang suci, bunyi di ruang, dan pauruṣa, daya keperwiraan atau kekuatan manusia. Contoh-contoh ini meletakkan sifat unsur, cahaya cakerawala, ucapan Veda, dan keupayaan manusia di bawah pengisytiharan yang sama. Dia sedang menggambarkan bagaimana kehadirannya ditemui di dalam dunia yang asal dan penopangnya baru sahaja didakwanya sebagai dirinya.",
+      "after": "Krishna mengenal pasti dirinya dengan sifat-sifat yang ditemui di seluruh dunia: rasa air, cahaya matahari dan bulan, Om yang suci, bunyi di ruang, dan pauruṣa, daya hidup manusia atau keperkasaan lelaki. Contoh-contoh ini meletakkan sifat unsur, cahaya cakerawala, ucapan Veda, dan keupayaan manusia di bawah pengisytiharan yang sama. Dia sedang menggambarkan bagaimana kehadirannya ditemui di dalam dunia yang asal dan penopangnya baru sahaja didakwanya sebagai dirinya.",
+      "reason": "Keep BOTH human and manly vigour rather than heroism versus generic strength.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.11 Huraian",
+      "before": "Kekuatan yang dikenal pasti dengan Krishna ialah kekuatan yang bebas daripada nafsu dan keterikatan. Pengenalan lanjutannya dengan keinginan dibatasi oleh dharma: dialah keinginan dalam makhluk yang tidak menentangnya. Ayat ini oleh itu menentukan kekuatan dan keinginan mana yang dimaksudkannya. Dharma kekal sebagai ukuran yang mengawal pengenalan kedua, sebagaimana kebebasan daripada kehendak melampau dan keterikatan mengawal yang pertama.",
+      "after": "Kekuatan yang dikenal pasti dengan Krishna ialah kekuatan yang bebas daripada nafsu dan keterikatan. Pengenalan lanjutannya dengan keinginan dibatasi oleh dharma: dialah keinginan dalam makhluk yang tidak menentangnya. Ayat ini oleh itu menentukan kekuatan dan keinginan mana yang dimaksudkannya. Dharma kekal sebagai ukuran yang mengawal pengenalan kedua, sebagaimana kebebasan daripada dambaan dan keterikatan mengawal yang pertama.",
+      "reason": "7.11 freedom from craving is not restricted to desires explicitly judged excessive.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.19 Huraian",
+      "before": "Banyak kelahiran mendahului pengetahuan yang digambarkan di sini. Pada penghujungnya, orang yang berpengetahuan berlindung kepada Krishna dengan kefahaman bahawa Vasudeva ialah segala-galanya. Vasudeva ialah nama Krishna, dan pengisytiharan itu menghimpunkan seluruh dunia di bawah pengenalan tersebut. Krishna menyebut jiwa agung sedemikian amat jarang ditemui, kembali kepada kejarangan mengenalnya dalam kebenaran yang dinyatakan pada permulaan bab ini.",
+      "after": "Banyak kelahiran mendahului pengetahuan yang digambarkan di sini. Pada penghujungnya, orang yang berpengetahuan berlindung kepada Krishna dengan kefahaman bahawa Vasudeva ialah segala-galanya. Vasudeva ialah nama Krishna, dan pengisytiharan itu menghimpunkan seluruh dunia di bawah pengenalan tersebut. Krishna menyebut jiwa agung sedemikian amat jarang ditemui, kembali kepada kejarangan benar-benar mengenalnya yang dinyatakan pada permulaan bab ini.",
+      "reason": "Keep true knowledge in7.3 and7.19 Explanations.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.24 Makna",
+      "before": "Mereka yang tidak berdaya pembezaan menganggapku, yang tidak ternyata, telah menjadi ternyata, kerana gagal mengenali sifat tinggiku, yang tidak binasa dan tidak terlampaui.",
+      "after": "Mereka yang tidak berdaya pembezaan menganggapku, yang tidak terzahir, telah menjadi terzahir, kerana gagal mengenali sifat tinggiku, yang tidak binasa dan tidak terlampaui.",
+      "reason": "7.24 the unmanifest is not only the unproven or unobvious; keep the technical unmanifest/manifest distinction. Keep manifest consistent in both7.24 parts.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.24 Huraian",
+      "before": "Krishna berkata bahawa mereka yang tidak berdaya pembezaan menganggap yang tidak ternyata telah menjadi ternyata. Mereka tidak mengenali sifat tingginya, yang disebutnya tidak binasa dan tidak terlampaui. Pembezaan itu menyangkut hubungan antara penjelmaannya dengan kewujudannya yang kekal. Pelbagai tradisi menjelaskan hubungan itu melalui huraian mereka tentang rupa dan penjelmaan ilahi; ayat berikutnya menambah penyembunyiannya melalui yoga-māyā.",
+      "after": "Krishna berkata bahawa mereka yang tidak berdaya pembezaan menganggap yang tidak terzahir telah menjadi terzahir. Mereka tidak mengenali sifat tingginya, yang disebutnya tidak binasa dan tidak terlampaui. Pembezaan itu menyangkut hubungan antara penjelmaannya dengan kewujudannya yang kekal. Pelbagai tradisi menjelaskan hubungan itu melalui huraian mereka tentang rupa dan penjelmaan ilahi; ayat berikutnya menambah penyembunyiannya melalui yoga-māyā.",
+      "reason": "7.24 the unmanifest is not only the unproven or unobvious; keep the technical unmanifest/manifest distinction. Keep manifest consistent in both7.24 parts.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.27 Makna",
+      "before": "Melalui kesesatan pasangan yang bertentangan, yang lahir daripada keinginan dan kebencian, semua makhluk memasuki kekeliruan ketika mereka muncul ke dalam kewujudan, keturunan Bharata, pembakar musuh.",
+      "after": "Melalui kesesatan pasangan yang bertentangan, yang lahir daripada keinginan dan penolakan, semua makhluk memasuki kekeliruan ketika mereka muncul ke dalam kewujudan, keturunan Bharata, pembakar musuh.",
+      "reason": "7.27 aversion includes repulsion rather than only intense hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.27 Huraian",
+      "before": "Keinginan dan kebencian melahirkan kesesatan pasangan yang bertentangan. Melalui kesesatan itu, semua makhluk jatuh ke dalam kekeliruan apabila mereka memasuki kewujudan. Keseronokan dan kesakitan, serta apa yang diingini dan dibenci, membahagikan pengalaman mereka. Krishna meletakkan kesesatan ini pada permulaan kehidupan berjasad; ayat berikutnya menggambarkan mereka yang perbuatan terpujinya dan kebebasannya daripada kesalahan membolehkan mereka melepaskan diri daripadanya.",
+      "after": "Keinginan dan penolakan melahirkan kesesatan pasangan yang bertentangan. Melalui kesesatan itu, semua makhluk jatuh ke dalam kekeliruan apabila mereka memasuki kewujudan. Keseronokan dan kesakitan, serta apa yang diingini dan tidak disukai, membahagikan pengalaman mereka. Krishna meletakkan kesesatan ini pada permulaan kehidupan berjasad; ayat berikutnya menggambarkan mereka yang perbuatan terpujinya dan kebebasannya daripada kesalahan membolehkan mereka melepaskan diri daripadanya.",
+      "reason": "Keep desire and aversion in7.27 Explanation. Disliked does not require hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.30 Makna",
+      "before": "Mereka yang mengenaliku bersama alam makhluk, kuasa-kuasa ilahi dan korban, mengenaliku dengan fikiran yang terpadu, walaupun pada saat pemergian.",
+      "after": "Mereka yang mengenaliku bersama bidang-bidang yang berkaitan dengan makhluk, kuasa-kuasa ilahi dan korban, mengenaliku dengan fikiran yang terpadu, walaupun pada saat pemergian.",
+      "reason": "7.30 ALLthree technical domains are concerned with beings/divine powers/sacrifice, not an added single cosmological realm of beings.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.30 Huraian",
+      "before": "Pengetahuan tentang Krishna merangkumi adhibhūta, adhidaiva dan adhiyajña: alam makhluk, kuasa-kuasa ilahi dan korban. Mereka yang fikirannya terpadu dalam pengetahuan ini mengenalnya walaupun pada saat kematian. Istilah-istilah ini, bersama dengan Brahman, adhyātma dan karma dalam ayat terdahulu, membawa kepada soalan-soalan Arjuna pada pembukaan Bab 8, tempat Krishna mentakrifkannya.",
+      "after": "Pengetahuan tentang Krishna merangkumi adhibhūta, adhidaiva dan adhiyajña: bidang-bidang yang berkaitan dengan makhluk, kuasa-kuasa ilahi dan korban. Mereka yang fikirannya terpadu dalam pengetahuan ini mengenalnya walaupun pada saat kematian. Istilah-istilah ini, bersama dengan Brahman, adhyātma dan karma dalam ayat terdahulu, membawa kepada soalan-soalan Arjuna pada pembukaan Bab 8, tempat Krishna mentakrifkannya.",
+      "reason": "7.30 ALLthree technical domains are concerned with beings/divine powers/sacrifice, not an added single cosmological realm of beings.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VII](https://sacred-texts.com/book/the-bhagavadgita/chapter-vii).\n",
+      "reason": "Keep original English authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL30 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–30 and both complete Sources. Exact nonoverlapping paragraph corrections held unapplied in task workspace while Vietnamese normal build finishes. Source unchanged; no reviewed counts advanced.",
+    "7.1–7 retain mindATTACHEDKrishna/YOGApractice/REFUGE/fullyDOUBTLESSknowledge, BOTHjnana ANDvijnana COMPLETE/nothingFURTHERknown, THOUSANDS/PERHAPSoneSTRIVES andEVENATTAINERS rarelyTRUEknowledge versusordinaryaccomplishment. AllEIGHTlowernature facets EARTHWATERFIREAIRSPACE/MINDUNDERSTANDINGEGO, FIVEgreatELEMENTS plusTHREEmental, mentalSELFidentificationbelongsnature, HIGHER LIVINGjivabhutaprinciple SUSTAINSWORLD/BOTHNATUREShis/uniongivingBEINGS, ALLworldORIGIN ANDCOSMICDISSOLUTION/ultimateGROUND, NOTHINGHIGHER andGEMS MULTIPLE onSUPPORTTHREAD/immanenceANDsupremacy retained. In truth corrected from locative phrasing to genuinely knowing.",
+    "7.8–14 preserve WATERTASTE/MOONSUNlight/OM ALLVEDAS/SOUNDspace/HUMANvigour with HUMANORMANLY gloss rather than only HEROISM, EARTHPUREfragrance/FIREbrilliance/LIFEALLbeings/TAPASpractitioners, ETERNALSEEDALLbeings versusPERISHINGproducts/intelligenceandsplendour, strengthFREEdesireATTACHMENT versusDESIREnotOPPOSEDHARMA (noextra only-excessive restriction on craving), ALLguna states fromKrishnaALONE yet HE NOT IN THEM/THEY INHIM asymmetricdependence/transcendence, ALLWORLDdeluded/beyondALLTHREE/IMPERISHABLELORD FROMWHOM notWHERE statesarise. DivineMAYA madeALLTHREE/difficultCROSS/MYpower/REFUGE MEALONE asmeans retained.",
+    "7.15–23 preserve WRONGDOERS DELUDED LOWESTHUMANS/MAYAknowledgeSTOLEN/ASURICnature REFUSAL andChapter16pointer, FOURGOODworshippers distressed/KNOWLEDGESEEKER/MATERIALBENEFITseeker/KNOWER, ALLgoodyetKNOWERhighest/ALWAYSunited/MEALONEdevotion/RECIPROCALdearness, UND IVIDEDdevotion notmereundistractedattention, knowerseeksKRISHNAHIMSELF notmererewards, ALLNOBLE yetKNOWER MYVERYSELF/integrated/MEALONEunsurpassedgoal with UNITY versus ENDURINGDISTINCTIONinterpretations bothretained, MANYBIRTHS→VASUDEVAISALL/RAREGREATSOUL/TRUEknowledge, particularDESIREScarryunderstanding toOTHERDEITIES/OWNnature/respectiveOBSERVANCES, KrishnaMAKESfaithFIRM tochosenFORM/ordainsBENEFITS MEALONE, SMALLunderstanding/FINITErewards/OTHERGODSattained versusKrishnadevoteesREACHHIM. No hierarchy or exclusivity softened.",
+    "7.24–30 preserve UNMANIFESTregardedasBECOMEMANIFEST byundiscerning/UNKNOWNHIGHERnatureIMPERISHABLEUNSURPASSED, variousDIVINEFORM/EMBODIMENTinterpretations/yogaMAYAconcealment, NOTREVEALEDtoEVERYONE andUNBORNimperishable identity/knowledgeNOTAUTOMATIC/disclosureANDconcealment, ALLbeings PASTPRESENTFUTUREknown yetNONEknowsKrishna, ALLbeings atCOMINGINTOEXISTENCE deludedbyDESIREAVERSION/opposites desiredDISLIKED/pleasurePAIN (notrestrictedtohatred), MERITORIOUSaction/WRONGDOINGENDED→delusionFREE/FIRMWORSHIP opposite7.15wrongdoers, REFUGEseekingfreedomOLDAGEDEATH→Brahman/WHOLEselfreality/ALLaction, ALLTHREE technicalDOMAINSbeings/DIVINEPOWERS/SACRIFICE andINTEGRATEDmind knowingKrishna EVENDEATH, ALLSIXtechnicalterms leadingChapter8questions/definitions.7.30 avoids adding a cosmological realm and preserves domains across all three.",
+    "Both Sources preserve pinnedSanskrit/displayedDevanagari/generatedIAST/localcorrections/no modernupstreamtranslation-commentary imports,1882TelangSBEVIII/VII public-domaincomparison/Englishoriginalauthorship. All3URLs/citations/IDs/textSourceHash/sourceHash unchanged. Corrections remain unapplied and uncounted."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

@@ -1,0 +1,178 @@
+{
+  "language": "ms",
+  "chapter": 10,
+  "versePairs": 42,
+  "comparedVersePairs": 42,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "10.1",
+    "10.2",
+    "10.3",
+    "10.4",
+    "10.5",
+    "10.6",
+    "10.7",
+    "10.8",
+    "10.9",
+    "10.10",
+    "10.11",
+    "10.12",
+    "10.13",
+    "10.14",
+    "10.15",
+    "10.16",
+    "10.17",
+    "10.18",
+    "10.19",
+    "10.20",
+    "10.21",
+    "10.22",
+    "10.23",
+    "10.24",
+    "10.25",
+    "10.26",
+    "10.27",
+    "10.28",
+    "10.29",
+    "10.30",
+    "10.31",
+    "10.32",
+    "10.33",
+    "10.34",
+    "10.35",
+    "10.36",
+    "10.37",
+    "10.38",
+    "10.39",
+    "10.40",
+    "10.41",
+    "10.42"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-10.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-10.md",
+  "englishSha256": "01d4007f6e03452751852029037fbd0e7d3ae6dd5665a8b08ebab7583551d50c",
+  "translationSha256BeforeCorrections": "a60bf00b6702f18cbafbbb2e7e0d85db3e3b16eeefa67c9d52ce9bedf0020406",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 10: mengenali keagungan ilahi di dunia'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi kesemua 42 ayat tentang\n  manifestasi ilahi dan amalan pengenalan.\nscriptureChapterFor: bhagavad-gita\nchapter: 10\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: e68cb7292f7ceb3d8242addb5dd05582aa736653eeb274e6b99ba3df7982c8e1\nsourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 10: mengenali keagungan ilahi di dunia'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 42 ayat tentang\n  manifestasi ilahi dan amalan pengenalan.\nscriptureChapterFor: bhagavad-gita\nchapter: 10\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: e68cb7292f7ceb3d8242addb5dd05582aa736653eeb274e6b99ba3df7982c8e1\nsourceHash: a9fd5be332a9437e01425bcc5af75779adf91c3874254c04f7dcee8339ec3e0a\n---",
+      "reason": "Identify translation of originally authored English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan terjemahan bahasa Melayu daripada teks Sanskrit. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dinamakan dibezakan apabila terdapat perbezaan pandangan. [1–3]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dinamakan dibezakan apabila terdapat perbezaan pandangan. [1–3]",
+      "reason": "Meaning follows approved English rather than an independent direct-from-Sanskrit Malay rendition. Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.3 Huraian",
+      "before": "Orang yang mengenali Krishna sebagai tidak dilahirkan, tidak berpermulaan dan Tuhan agung segala dunia dibebaskan daripada khayalan dan segala perbuatan salah. Ketiga-tiga sifat itu membezakannya daripada para dewa dan resi yang asalnya didakwa berpunca daripadanya. Oleh itu, mengenalinya dalam kebenaran mempunyai hasil yang dinyatakan bagi manusia fana: pembebasan daripada dosa-dosa yang mengikat mereka.",
+      "after": "Orang yang mengenali Krishna sebagai tidak dilahirkan, tidak berpermulaan dan Tuhan agung segala dunia dibebaskan daripada khayalan dan segala perbuatan salah. Ketiga-tiga sifat itu membezakannya daripada para dewa dan resi yang asalnya didakwa berpunca daripadanya. Oleh itu, benar-benar mengenalinya mempunyai hasil yang dinyatakan bagi manusia fana: pembebasan daripada dosa-dosa yang mengikat mereka.",
+      "reason": "10.3 in truth qualifies knowing rather than a location within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.9 Makna",
+      "before": "Dengan fikiran yang tertumpu kepadaku dan nyawa yang dibaktikan kepadaku, saling menerangi dan sentiasa berbicara tentangku, mereka menemui kepuasan dan sukacita.",
+      "after": "Dengan fikiran yang tertumpu kepadaku dan kehidupan yang dibaktikan kepadaku, saling menerangi dan sentiasa berbicara tentangku, mereka menemui kepuasan dan sukacita.",
+      "reason": "10.9 lives includes the whole ongoing life devoted to Krishna, not merely vital force or surrendering life in death.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.12 Makna",
+      "before": "Arjuna berkata: Engkaulah Brahman yang tertinggi, tempat tinggal yang tertinggi, penyuci yang tertinggi, Pribadi ilahi yang kekal, dewa purba, tidak dilahirkan dan meliputi segalanya—",
+      "after": "Arjuna berkata: Engkaulah Brahman yang tertinggi, tempat tinggal yang tertinggi, penyuci yang tertinggi, Peribadi ilahi yang kekal, dewa purba, tidak dilahirkan dan meliputi segalanya—",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person titles.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.15 Makna",
+      "before": "Engkau sendiri mengenali dirimu melalui dirimu sendiri, Pribadi tertinggi, sumber segala makhluk, Tuhan segala makhluk, Dewa segala dewa dan Tuhan dunia.",
+      "after": "Hanya engkau yang mengenali dirimu melalui dirimu sendiri, Peribadi tertinggi, sumber segala makhluk, Tuhan segala makhluk, Dewa segala dewa dan Tuhan dunia.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person titles. 10.15 YOU ALONE know yourself through yourself, not merely you yourself.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.16 Makna",
+      "before": "Engkau harus menghuraikan sepenuhnya manifestasi-manifestasi ilahimu, yang dengannya engkau meliputi dan kekal berada di seluruh dunia ini.",
+      "after": "Engkau harus menghuraikan sepenuhnya manifestasi-manifestasi ilahimu, yang dengannya engkau meliputi dunia-dunia ini dan kekal berada di seluruhnya.",
+      "reason": "10.16 preserve THESE WORLDS plural and pervasion throughout, rather than restrict the statement to this singular world.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.17 Huraian",
+      "before": "Arjuna bertanya bagaimana untuk mengenali Krishna melalui perenungan berterusan dan manifestasi khusus manakah yang harus menjadi objeknya. Dia mahu Krishna menamakan rupa-rupa yang di dalamnya dia harus diingati. Soalan ini membawa kepada senarai para dewa, resi, makhluk, kuasa dan fenomena alam, yang masing-masing dikenal pasti sebagai manifestasi ilahi dalam golongannya.",
+      "after": "Arjuna bertanya bagaimana untuk mengenali Krishna melalui perenungan berterusan dan manifestasi khusus manakah yang harus menjadi objeknya. Dia mahu Krishna menamakan rupa-rupa yang di dalamnya Krishna harus diingati. Soalan ini membawa kepada senarai para dewa, resi, makhluk, kuasa dan fenomena alam, yang masing-masing dikenal pasti sebagai manifestasi ilahi dalam golongannya.",
+      "reason": "10.17 Krishna is the remembered object; Arjuna asks how to contemplate him. Remove ambiguous dia that could refer back to Arjuna.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.21 Makna",
+      "before": "Dalam kalangan para Aditya aku ialah Vishnu; dalam kalangan cahaya, matahari yang bersinar terang. Dalam kalangan para Marut aku ialah Marichi, dan dalam kalangan gugusan bintang atau bintang-bintang, akulah bulan.",
+      "after": "Dalam kalangan para Aditya aku ialah Vishnu; dalam kalangan cahaya, matahari yang bersinar terang. Dalam kalangan para Marut aku ialah Marichi, dan dalam kalangan gugusan bintang di laluan bulan atau bintang-bintang, akulah bulan.",
+      "reason": "10.21 retain the LUNAR scope of the mansions rather than only generic constellations.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.21 Huraian",
+      "before": "Dalam kalangan para Aditya Krishna menamakan Vishnu, dalam kalangan cahaya matahari yang bersinar terang, dalam kalangan para Marut Marichi, dan dalam kalangan nakṣatra bulan. Nakṣatra merujuk kepada bintang-bintang atau gugusan edar bulan. Setiap kumpulan menerima satu pengenalan bernama dengan Krishna. Ayat ini memulakan senarai terperinci selepas pengisytiharan sejagatnya bahawa dia ialah diri dalam setiap makhluk serta permulaan, pertengahan dan pengakhiran mereka.",
+      "after": "Dalam kalangan para Aditya Krishna menamakan Vishnu, dalam kalangan cahaya matahari yang bersinar terang, dalam kalangan para Marut Marichi, dan dalam kalangan nakṣatra bulan. Nakṣatra merujuk kepada bintang-bintang atau gugusan bintang di laluan bulan. Setiap kumpulan menerima satu pengenalan bernama dengan Krishna. Ayat ini memulakan senarai terperinci selepas pengisytiharan sejagatnya bahawa dia ialah diri dalam setiap makhluk serta permulaan, pertengahan dan pengakhiran mereka.",
+      "reason": "Clarify the lunar star-group/station reference in the nakshatra explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.25 Makna",
+      "before": "Dalam kalangan resi agung aku ialah Bhrigu; dalam kalangan pengucapan, suku kata tunggal Om. Dalam kalangan korban aku ialah korban pengucapan doa; dalam kalangan benda yang tidak bergerak, Himalaya.",
+      "after": "Dalam kalangan resi agung aku ialah Bhrigu; dalam kalangan pengucapan, suku kata tunggal Om. Dalam kalangan korban aku ialah korban pelafazan berulang; dalam kalangan benda yang tidak bergerak, Himalaya.",
+      "reason": "10.25 sacrifice of RECITATION is not restricted to uttering petitions/prayers. Repetition is explicit in the English Explanation and japa context.",
+      "occurrences": 1
+    },
+    {
+      "section": "10.25 Huraian",
+      "before": "Rangkaian ini menghubungkan seorang resi, bunyi suci yang tertumpu, tindakan bakti yang diulang dan banjaran gunung. Japa-yajña meletakkan pengucapan doa dalam bahasa korban, menghubungkan amalan yang mudah dicapai dengan kerangka ritual yang lebih besar. Om memadatkan pengucapan suci ke dalam satu suku kata, manakala Himalaya menyatakan keagungan yang berkekalan melalui tempat. Contoh-contoh ini memberikan perenungan sokongan yang boleh diulang secara dalaman dan dikenali secara luaran.",
+      "after": "Rangkaian ini menghubungkan seorang resi, bunyi suci yang tertumpu, tindakan bakti yang diulang dan banjaran gunung. Japa-yajña meletakkan pelafazan berulang dalam bahasa korban, menghubungkan amalan yang mudah dicapai dengan kerangka ritual yang lebih besar. Om memadatkan pengucapan suci ke dalam satu suku kata, manakala Himalaya menyatakan keagungan yang berkekalan melalui tempat. Contoh-contoh ini memberikan perenungan sokongan yang boleh diulang secara dalaman dan dikenali secara luaran.",
+      "reason": "10.25 sacrifice of RECITATION is not restricted to uttering petitions/prayers. Repetition is explicit in the English Explanation and japa context.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab X.** Perbandingan domain awam untuk urutan dan istilah bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab X.** Perbandingan domain awam untuk urutan dan istilah bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab X](https://sacred-texts.com/book/the-bhagavadgita/chapter-x).",
+      "reason": "Keep English original authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "3. **Ulasan Sanskrit tradisional tentang Bhagavad Gita 10.6.** Shankara dan Vishvanatha menggambarkan pengelompokan yang berbeza bagi “keempat-empat yang purba” dan para Manu. Bacaan klasik mereka dicatat dalam huraian; prosa bahasa Melayu ini ialah terjemahan daripada penulisan asli. [Ulasan Sanskrit asli](https://www.bhagavadgita.eu/en/?p=4284).\n",
+      "after": "3. **Ulasan Sanskrit tradisional tentang Bhagavad Gita 10.6.** Shankara dan Vishvanatha menggambarkan pengelompokan yang berbeza bagi “keempat-empat yang purba” dan para Manu. Bacaan klasik mereka dicatat dalam huraian; prosa bahasa Melayu ini ialah terjemahan daripada penulisan asli bahasa Inggeris. [Ulasan Sanskrit asli](https://www.bhagavadgita.eu/en/?p=4284).\n",
+      "reason": "Source3 original prose is ENGLISH, not the Sanskrit commentaries themselves; retain the existing Malay-as-translation acknowledgement.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL42 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–36,37–42 and all3 complete Sources. The earlier partial1–24 status is superseded by this complete comparison. Exact corrections held unapplied in task workspace while Vietnamese current-source runtime/browser verification completes; Malay source unchanged and uncounted.",
+    "10.1–12 preserve renewedHIGHESTword/ArjunaDELIGHT/KrishnaWELFAREmotive, GODHOSTS ANDGREATSAGES notknowingORIGIN becauseKrishnaSOURCEALL/PRIORtopowers, MORTALS knowUNBORNBEGINNINGLESS GREATLORDworlds→noDELUSION/ALLwrongdoingfreedom/TRUEknowingnotlocative, ALLunderstandingKNOWLEDGEclarity/patienceTRUTHsenseCONTROLmindCALMpleasurePAINbecomingPASSINGfearFEARLESS andnonharmEQUALITYcontentmentAUSTERITYgivingHONOURDISHONOUR oppositesALLfromMEALONE. SEVENsages/FOURancientones/MANUS/MINDborn/myBEING anddifferentGROUPINGS fourancients withMANUS orADDITIONALprimordialsages, TRUEvibhutiyogaKNOWLEDGE→UNWAVERINGyoga/NODOUBT/sovereignACTIVITYalreadycorrect, originEVERYTHING/WISEdevoteddisposition, MINDSANDLIVESdevoted/mutualINSTRUCTION/CONTINUALconversationSATISFACTIONJOY, LOVINGcontinualdevotees GIVENbuddhiyoga notindependentinsight, COMPASSION/withinBEING/IGNORANCEdarkness DESTROYED KNOWLEDGELAMP/intimateSETTING actuallypresentinEnglish, ArjunaSUPREMEBRAHMAN/ABODE/PURIFIER/ETERNALDIVINEPERSON/PRIMORDIALDEITY/UNBORNALLPERVADING titles allremain.",
+    "10.13–24 retain divineSAGE Narada notaddedimmortal/AsitaDEVALAVYASA testimonyANDKrishnaSELFword/TRUST ANDinquiry, GODS ANDDANAVAS doNOTknowmanifestation, YOUALONE knowSELFTHROUGHSELF/HIGHESTPERSON/SOURCE/LORDbeings/GODOFGODS/LORDWORLD andChapter11SELFREVELATION, FULLmanifestationdescription/PERVADEANDREMAINtheseWORLD SPLURAL/inexhaustiblereality versusfinitelist, ARJUNAmustCONTEMPLATEKRISHNA/particularFORMS andcorrectREMEMBEREDobject, NO SATIATION hearingNECTARwords alreadycorrectnotmerelyNOboredom, CHIEFEXAMPLESbecauseNOENDEXTENT, SELFHEARTSALLbeings/BEGINNINGMIDDLEEND andinnerdwelling(hati figurativehere unlikeexplicitbodylocation8.12), ADITYAVISHNU/LIGHTSUN/MARUTMARICHI/LUNARMANSIONSorSTARS→MOON (lunar scopeclarified), SAMAVED A/VASAVAINDRA/MINDSENSES/CONSCIOUSNESSLIVING, RUDRASHANKARA=SHIVA/YAKSHARAKSHASAKUBERA/VASUFIRE/PEAKEDMOUNTAINMERU, HOUSEHOLDPRIEST BRIHASPATI/COMMANDERSKANDA/WATERBODIESOCEAN allidentitiesandclasseshonoured.",
+    "10.25–36 preserve BHRIGU/GREATSAGES/SINGLEOM/RECITATIONSACRIFICE/JAPA repetitiveaccessibility/HIMALAYA immovable (recitation broadened beyond onlyprayerutterance), ASHVATTHAPIPAL/tree versusChapter15context/NARADADIVINESAGE/CHITRARATHAGANDHARVA/KAPILAPERFECTED, UCCHAIHSHRAVAS withIMMORTALNECTAR/godsASURAOCEANchurning/AIRAVATA sameaccount (noaddedMILKocean inMalay)/HUMANKINGhighestPOLITICALORDER, THUNDERBOLT/fulfillingCOW/KANDARPA generationDESIREqualified7.11/VASUKIserpent/ANANTANAGA/VARUNAWATERBEINGS/ARYAMANANCESTORS/YAMARESTRAINERS, PRAHLADADAITYA devoteelineage/TIMERECKONERS/LIONANIMALS/GARUDAVINATASONbirds, WINDPURIFIER/RAMAWEAPONS/MAKARAvariabletraditionalidentification/JAHNUassociatedGANGA, CREATIONBEGINENDMIDDLE/SELFKNOWLEDGE/REASONEDTRUTH discussionnotmerelyargumentvictory, ALETTER/DVANDVAcoordinatecompound preservespairedterms/INEXHAUSTIBLETIME/ALLFACEDsupport, DEATHtakesALL/YETTOBORNarising andALLSEVENFEMININEPOWERS(namesandDIVINEPERSONIFICATIONS) alreadycorrectnotordinarywomenonly, BRIHATSAMAN/GAYATRIMETRE/MARGASHIRSHAMONTH/FLOWERBORNSPRING, GAMBLINGAMONGDECEIVERS explicit/BRILLIANCEVICTORYRESOLVE/SATTVAGOODNESSSTRENGTHVIGOUR. No ethical reframing of gambling/deception/kingship added.",
+    "10.37–42 preserve VRISHNIVASUDEVA=Krishna/PANDAVADHANANJAYA=Arjuna/VYASASAGES/USHANASinspiredPOETS/includesSPEAKERandLISTENER, RODda nda ACTUALPUNISHMENTordiscipline/AUTHORITY/SOUNDPOLICY VICTORYseekers/SECRETS SILENCE/KNOWERSKNOWLEDGE, SEEDALLbeings/NONE MOVINGorUNMOVING existsWITHOUTKrishna/CONTINUINGdependence, NOENDmanifestations/INDICATIONONLY/chiefexamplesrepeatednotFULLenumeration, ALLdistinctsplendourBEAUTYFORCE/PROSPERITYpower fromPORTIONRADIANCE preservingrealindividualdifferences andNOTEXHAUSTINGKrishna, SINGLEPORTIONofSELF sustainsWHOLEWORLD/remains/doesnotneedallDETAILS andnextrequestUNIVERSALFORM. No cosmic or political claim softened.",
+    "All3 Sources retain pinnedSanskrit/displayedDevanagari/generatedIAST/localcorrections/no modernupstreamtranslation-commentary imports,1882TelangSBEVIII/X public-domaincomparison/Englishoriginalauthorship, namedSHANKARA andVISHVANATHA different10.6 groupings/fourancientsMANUS/MalayproseexplicitlytranslationofORIGINALENGLISHnotSanskritcommentaryverbatim. All4URLs/citations/IDs/textSourceHash/sourceHash unchanged; exact corrections unapplied and uncounted."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

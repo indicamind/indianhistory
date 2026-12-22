@@ -1,0 +1,205 @@
+{
+  "language": "ms",
+  "chapter": 15,
+  "versePairs": 20,
+  "comparedVersePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "15.1",
+    "15.2",
+    "15.3",
+    "15.4",
+    "15.5",
+    "15.6",
+    "15.7",
+    "15.8",
+    "15.9",
+    "15.10",
+    "15.11",
+    "15.12",
+    "15.13",
+    "15.14",
+    "15.15",
+    "15.16",
+    "15.17",
+    "15.18",
+    "15.19",
+    "15.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-15.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-15.md",
+  "englishSha256": "79ff379f7c7da0eae78487fd1383e3e1ca1eee9d7dda8e93d9364d6a50e9d9c2",
+  "translationSha256BeforeCorrections": "38c15ea2d95869b5c7c4afeaa77864128bd5751418f4e1f691db0345d4b0da69",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 15: pohon dan insan tertinggi'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang pohon kewujudan duniawi, diri yang hidup dan insan tertinggi.\nscriptureChapterFor: bhagavad-gita\nchapter: 15\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9\nsourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 15: pohon dan peribadi tertinggi'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang pohon kewujudan duniawi, diri yang hidup dan peribadi tertinggi.\nscriptureChapterFor: bhagavad-gita\nchapter: 15\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 0e743da59e6d29db13731de4b32728208fcacbf1bce3008101e5345c3efe2dc9\nsourceHash: 51ee7c92af735c8e74ee2647a47544f5f6098feb31a81f1cdc1b65fa48e6b026\n---",
+      "reason": "Identify originally authored English prose and Malay translation. Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna menghuraikan kewujudan duniawi sebagai pohon ashvattha yang terbalik dan memerintahkan agar ia ditebang dengan senjata ketidakterikatan. Baginda menjelaskan hubungan diri yang hidup dengan-Nya, pergerakannya antara jasad, serta kehadiran-Nya dalam matahari, bumi, makanan dan ingatan. Bab ini diakhiri dengan membezakan yang fana, yang kekal dan Insan tertinggi.",
+      "after": "Krishna menghuraikan kewujudan duniawi sebagai pohon ashvattha yang terbalik dan memerintahkan agar ia ditebang dengan senjata ketidakterikatan. Baginda menjelaskan hubungan diri yang hidup dengan-Nya, pergerakannya antara jasad, serta kehadiran-Nya dalam matahari, bumi, makanan dan ingatan. Bab ini diakhiri dengan membezakan yang fana, yang tidak binasa dan Peribadi tertinggi.",
+      "reason": "Retain the explicit divine Person title without restricting it to a human. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–5]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–5]",
+      "reason": "Meaning translates approved English, rather than an independent direct-from-Sanskrit Malay rendition. Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.1 Makna",
+      "before": "Tuhan bersabda: Mereka menyebut tentang pohon ashvattha yang kekal berterusan dengan akarnya di atas dan dahan-dahannya di bawah, yang daunnya ialah gita-gita Veda. Sesiapa yang mengetahui pohon ini mengetahui Veda.",
+      "after": "Tuhan bersabda: Mereka menyebut tentang pohon ashvattha yang berterusan dengan akarnya di atas dan dahan-dahannya di bawah, yang daunnya ialah gita-gita Veda. Sesiapa yang mengetahui pohon ini mengetahui Veda.",
+      "reason": "15.1 enduring need not assert an eternally indestructible tree; the following command explicitly cuts it. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.4 Makna",
+      "before": "Seseorang itu hendaklah kemudian mencari keadaan yang daripadanya mereka yang tiba tidak lagi kembali, dengan berlindung kepada insan asal yang daripadanya pergerakan purba ini telah tersebar.",
+      "after": "Seseorang itu hendaklah kemudian mencari keadaan yang daripadanya mereka yang tiba tidak lagi kembali, dengan berlindung kepada peribadi asal yang daripadanya pergerakan purba ini telah tersebar.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.4 Huraian",
+      "before": "Setelah menebang pohon itu, pencari kebenaran mesti mencari keadaan yang tiada pengembalian daripadanya. Pencari berlindung kepada insan asal yang daripadanya perjalanan purba kewujudan duniawi terpancar. Ketidakterikatan daripada pohon itu diikuti oleh perlindungan kepada sumbernya. Pencapaian sumber tersebut mengakhiri pengembalian kepada kelahiran berulang.",
+      "after": "Setelah menebang pohon itu, pencari kebenaran mesti mencari keadaan yang tiada pengembalian daripadanya. Pencari berlindung kepada peribadi asal yang daripadanya perjalanan purba kewujudan duniawi terpancar. Ketidakterikatan daripada pohon itu diikuti oleh perlindungan kepada sumbernya. Pencapaian sumber tersebut mengakhiri pengembalian kepada kelahiran berulang.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.5 Makna",
+      "before": "Bebas daripada keangkuhan dan khayalan, setelah menakluki cacat keterikatan, tetap teguh dalam diri, dengan keinginan yang dipalingkan dan bebas daripada pasangan berlawanan yang disebut suka dan duka, mereka yang tidak terkhayal mencapai keadaan yang tidak binasa itu.",
+      "after": "Bebas daripada keangkuhan dan kekeliruan, setelah menakluki cacat keterikatan, tetap teguh dalam diri, dengan keinginan yang dipalingkan dan bebas daripada pasangan berlawanan yang disebut suka dan duka, mereka yang tidak terkeliru mencapai keadaan yang tidak binasa itu.",
+      "reason": "Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above. 15.5/19 delusion concerns false understanding rather than imagination alone. 15.5/10/19 deluded people lack true understanding, rather than necessarily daydreaming or being entranced.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.5 Huraian",
+      "before": "Keadaan yang tidak binasa itu dicapai oleh mereka yang bebas daripada keangkuhan dan khayalan, menang atas keterikatan, tetap teguh dalam diri dan berpaling daripada keinginan. Kebebasan daripada pasangan berlawanan suka dan duka melengkapkan huraian ini. Inilah kelayakan mereka yang memutuskan keterikatan duniawi dan mencapai destinasi yang diumumkan dalam ayat sebelumnya.",
+      "after": "Keadaan yang tidak binasa itu dicapai oleh mereka yang bebas daripada keangkuhan dan kekeliruan, menang atas keterikatan, tetap teguh dalam diri dan berpaling daripada keinginan. Kebebasan daripada pasangan berlawanan suka dan duka melengkapkan huraian ini. Inilah kelayakan mereka yang memutuskan keterikatan duniawi dan mencapai destinasi yang diumumkan dalam ayat sebelumnya.",
+      "reason": "Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above. 15.5/19 delusion concerns false understanding rather than imagination alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.10 Makna",
+      "before": "Mereka yang terkhayal tidak melihatnya ketika ia berangkat, tinggal atau mengalami sambil bersekutu dengan sifat-sifat alam. Mereka yang mempunyai mata pengetahuan melihatnya.",
+      "after": "Mereka yang terkeliru tidak melihatnya ketika ia berangkat, tinggal atau mengalami sambil bersekutu dengan sifat-sifat alam. Mereka yang mempunyai mata pengetahuan melihatnya.",
+      "reason": "15.5/10/19 deluded people lack true understanding, rather than necessarily daydreaming or being entranced.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.10 Huraian",
+      "before": "Mereka yang terkhayal gagal melihat diri ketika ia meninggalkan jasad, tinggal di dalamnya atau mengalami objek melalui sifat-sifat alam. Mereka yang memiliki mata pengetahuan melihatnya dalam keadaan-keadaan ini. Perbezaan itu berkaitan dengan pengetahuan tentang diri yang hidup dan kegiatannya, termasuk pemergiannya ketika mati serta kaitannya dengan pengalaman berjasad.",
+      "after": "Mereka yang terkeliru gagal melihat diri ketika ia meninggalkan jasad, tinggal di dalamnya atau mengalami objek melalui sifat-sifat alam. Mereka yang memiliki mata pengetahuan melihatnya dalam keadaan-keadaan ini. Perbezaan itu berkaitan dengan pengetahuan tentang diri yang hidup dan kegiatannya, termasuk pemergiannya ketika mati serta kaitannya dengan pengalaman berjasad.",
+      "reason": "15.5/10/19 deluded people lack true understanding, rather than necessarily daydreaming or being entranced.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.16 Makna",
+      "before": "Terdapat dua insan ini di dunia, yang fana dan yang kekal. Semua makhluk ialah yang fana; yang berdiri tidak berubah disebut yang kekal.",
+      "after": "Terdapat dua peribadi ini di dunia, yang fana dan yang tidak binasa. Semua makhluk ialah yang fana; yang berdiri tidak berubah disebut yang tidak binasa.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.16 Huraian",
+      "before": "Perbezaan ini menghimpunkan kewujudan yang berubah dan prinsip yang berkekalan kepada dua istilah, *kshara* dan *akshara*. Pengenalpastian tepatnya diperdebatkan. Shankara membaca yang kedua di sini melalui kuasa penyebab yang tidak termanifestasi, manakala Ramanuja memahami pertentangan ini melalui diri yang terikat dan diri yang terbebas; pentafsir lain menekankan jasad yang berubah dan pengalam yang berkekalan. Ayat berikutnya memperkenalkan insan tertinggi, maka pasangan ini menjadi asas bagi perbezaan selanjutnya. [4]",
+      "after": "Perbezaan ini menghimpunkan kewujudan yang berubah dan prinsip yang berkekalan kepada dua istilah, *kshara* dan *akshara*. Pengenalpastian tepatnya diperdebatkan. Shankara membaca yang kedua di sini melalui kuasa penyebab yang tidak termanifestasi, manakala Ramanuja memahami pertentangan ini melalui diri yang terikat dan diri yang terbebas; pentafsir lain menekankan jasad yang berubah dan pengalam yang berkekalan. Ayat berikutnya memperkenalkan peribadi tertinggi, maka pasangan ini menjadi asas bagi perbezaan selanjutnya. [4]",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.17 Makna",
+      "before": "Tetapi insan yang tertinggi ialah yang lain, yang disebut Diri tertinggi: Tuhan yang tidak binasa yang memasuki tiga dunia dan menampungnya.",
+      "after": "Tetapi peribadi yang tertinggi ialah yang lain, yang disebut Diri tertinggi: Tuhan yang tidak binasa yang memasuki tiga dunia dan menampungnya.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.17 Huraian",
+      "before": "Insan yang tertinggi berbeza daripada kedua-dua yang fana dan yang kekal. Krishna menamakannya Diri tertinggi dan Tuhan yang tidak binasa, yang memasuki dan menampung tiga dunia. Oleh itu, insan yang tertinggi ialah penyokong dunia dan melampaui dua kategori yang dibezakan dalam ayat sebelumnya.",
+      "after": "Peribadi yang tertinggi berbeza daripada kedua-dua yang fana dan yang tidak binasa. Krishna menamakannya Diri tertinggi dan Tuhan yang tidak binasa, yang memasuki dan menampung tiga dunia. Oleh itu, peribadi yang tertinggi ialah penyokong dunia dan melampaui dua kategori yang dibezakan dalam ayat sebelumnya.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. Retain the explicit divine Person title without restricting it to a human. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.18 Makna",
+      "before": "Kerana Aku melampaui yang fana dan lebih tinggi bahkan daripada yang kekal, Aku dimasyhurkan di dunia dan dalam Veda sebagai insan tertinggi.",
+      "after": "Kerana Aku melampaui yang fana dan lebih tinggi bahkan daripada yang tidak binasa, Aku dimasyhurkan di dunia dan dalam Veda sebagai peribadi tertinggi.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.18 Huraian",
+      "before": "Krishna mengenal pasti diri-Nya sebagai insan tertinggi, *Purushottama*, kerana Baginda melampaui yang fana dan lebih tinggi bahkan daripada yang kekal. Baginda mengisytiharkan gelaran ini diakui di dunia dan dalam Veda. Ayat ini melengkapkan perbezaan antara yang fana, yang kekal dan insan tertinggi dengan menamakan Krishna sebagai yang tertinggi antara ketiganya.",
+      "after": "Krishna mengenal pasti diri-Nya sebagai peribadi tertinggi, *Purushottama*, kerana Baginda melampaui yang fana dan lebih tinggi bahkan daripada yang tidak binasa. Baginda mengisytiharkan gelaran ini diakui di dunia dan dalam Veda. Ayat ini melengkapkan perbezaan antara yang fana, yang tidak binasa dan peribadi tertinggi dengan menamakan Krishna sebagai yang tertinggi antara ketiganya.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.19 Makna",
+      "before": "Sesiapa yang mengenali-Ku sedemikian rupa, bebas daripada khayalan, sebagai insan tertinggi, mengetahui keseluruhannya dan menyembah-Ku dengan seluruh kewujudannya, Bharata.",
+      "after": "Sesiapa yang mengenali-Ku sedemikian rupa, bebas daripada kekeliruan, sebagai peribadi tertinggi, mengetahui keseluruhannya dan menyembah-Ku dengan seluruh kewujudannya, Bharata.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. 15.5/19 delusion concerns false understanding rather than imagination alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.19 Huraian",
+      "before": "Orang yang tidak terkhayal yang mengenali Krishna sebagai insan tertinggi dikatakan mengetahui keseluruhannya dan menyembah-Nya dengan seluruh kewujudannya. Pengetahuan tentang keunggulan Krishna membawa secara langsung kepada pengabdian yang sempurna. Inilah hasil daripada memahami hubungan-Nya dengan dunia yang fana, prinsip yang kekal dan diri yang hidup.",
+      "after": "Orang yang tidak terkeliru yang mengenali Krishna sebagai peribadi tertinggi dikatakan mengetahui keseluruhannya dan menyembah-Nya dengan seluruh kewujudannya. Pengetahuan tentang keunggulan Krishna membawa secara langsung kepada pengabdian yang sempurna. Inilah hasil daripada memahami hubungan-Nya dengan dunia yang fana, prinsip yang tidak binasa dan diri yang hidup.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above. 15.5/10/19 deluded people lack true understanding, rather than necessarily daydreaming or being entranced.",
+      "occurrences": 1
+    },
+    {
+      "section": "15.20 Huraian",
+      "before": "Krishna menyebut ini sebagai ajaran yang paling rahsia. Memahaminya menjadikan seseorang bijaksana dan memenuhi apa yang harus disempurnakan. Ajaran ini merangkumi pohon kewujudan duniawi, pembebasan melalui ketidakterikatan, hubungan diri yang hidup dengan Krishna serta keunggulan-Nya atas yang fana dan yang kekal. Pengetahuan tentang insan tertinggi melengkapkan pengajaran bab ini.",
+      "after": "Krishna menyebut ini sebagai ajaran yang paling rahsia. Memahaminya menjadikan seseorang bijaksana dan memenuhi apa yang harus disempurnakan. Ajaran ini merangkumi pohon kewujudan duniawi, pembebasan melalui ketidakterikatan, hubungan diri yang hidup dengan Krishna serta keunggulan-Nya atas yang fana dan yang tidak binasa. Pengetahuan tentang peribadi tertinggi melengkapkan pengajaran bab ini.",
+      "reason": "Primal/supreme person and the two persons in15.16 are not restricted to humans; insan would impose that restriction. Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XV.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XV.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xv).",
+      "reason": "Retain English original authorship and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "4. **Ulasan Sanskrit tradisional mengenai 15.16.** Pengenalpastian tentang yang fana dan yang kekal berbeza merentas ulasan-ulasan tersebut; perbandingan dalam huraian membezakan bacaan-bacaan itu. [Teks Sanskrit dan ulasan mengenai 15.16](https://www.bhagavadgita.eu/en/?p=5080).",
+      "after": "4. **Ulasan Sanskrit tradisional mengenai 15.16.** Pengenalpastian tentang yang fana dan yang tidak binasa berbeza merentas ulasan-ulasan tersebut; perbandingan dalam huraian membezakan bacaan-bacaan itu. [Teks Sanskrit dan ulasan mengenai 15.16](https://www.bhagavadgita.eu/en/?p=5080).",
+      "reason": "Retain imperishability in the perishable/imperishable distinction, rather than substituting permanence or eternality. Applies also to the introduction and Source4; the enduring tree was handled separately above.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL20 full Meaning/Explanation pairs in untruncated ranges1–10 and11–20, and all5 full Sources. Exact nonoverlapping paragraph corrections held unapplied; original source files unchanged. No verified advancement.",
+    "15.1–6 retain invertedASHVATTHA/rootABOVEbranchesBELOW/VEDICHYMNleaves/knowerTREEknowsVEDAS/ROOTSOURCE/worldACTIONsacredTEACHING, ENDURINGtreewithoutaddedETERNALindestructibility, branchesBOTHbelowABOVE/GUNAnourished/SENSEOBJECTnewshoots/FURTHERROOTSbelow/HUMANWORLD/KARMICbinding, FORMEND BEGINNINGFIRMFOUNDATIONungraspedHERE/deepROOTScutSTRONGWEAPONNONATTACHMENT notphysicallifedenial/continued15.4 seekNORETURNstate/REFUGEPRIMALPERSON nothuman-only/SOURCEancientCOURSE notaddedcosmicrealm, PRIDEDELUSIONfreedom/faultATTACHMENTconquered/SELFconstant/desiresturned/PLEASUREPAINoppositesfreedom/UNDELUDED reachIMPERISHABLEstate, SUNMOONFIRE allNOTilluminate/MYSUPREMEABODE/attainNORETURN notordinarylightworld. Delusion clarified as mistaken understanding, not imagination alone.",
+    "15.7–11 retain ETERNALPORTIONMYSELF→LIVINGSELF/worldBEINGS/DRAWSsensesMINDsixth/NATUREconstituents, amshaINTIMATErelationshipwithdistinctShankara APPARENTdivisionLIMITINGconditionsbecauseSUPREMESELFPARTLESS versusRamanuja REALDEPENDENTconstituentLORDreality, LORDofBODYacquiresDEPARTS/carriesALLsensesMIND/WINDscentsfromRESTINGPLACES/sourcecontinuityDEATHREBIRTH, ALLfivehearSEEtouchTASTEsmellandMIND instrument/selfEXPERIENCER, DELUDEDfailperceiveDEPARTING/REMAINING/EXPERIENCINGwithQUALITIES/KNOWLEDGEEYEdoesPERCEIVE, STRIVINGyogiswithinSELF versusUNPREPAREDSELFandLACKINGUNDERSTANDING doNOTperceiveEVENSTRIVING/preparationDISCERNMENTrequired. No transfer of unrelated errors from other languages.",
+    "15.12–15 retain WORLDLIGHTSUN/MOON/FIREallMYRADIANCE, ENTEREARTHsustainBEINGSMYPOWER/SOMAidentifiedMOON/FULLNOURISHINGSAP/ALLPLANTS, universalFIREwithinBODIES/pranaAPANA VITALBREATHS/FOURFOODS withEXAMPLESc hewingDRINKINGLICKINGSUCKING/notexclusivecategoryclaim, EVERYONEheart/seated/ MEMORYKNOWLEDGE ANDTHEIRLOSSfromME/M EALONEknownthroughALLVEDAS/MAKERVEDANTA/KNOWERVEDAS andknowingFACULTY+SACREDGOAL. Figurative heart remains hati. All explicit food and cosmic sustaining claims preserved.",
+    "15.16–20 retain TWO PERSONSnotonlyhumans/PERISHABLE=ALLBEINGS versusIMPERISHABLE=UNCHANGINGone, exact kshara-aksharadebate ShankaraUNMANIFESTCAUSALPOWER/Ramanuja BOUNDLIBERATEDselves/OTHERcommentatorsCHANGINGBODIES+ENDURINGEXPERIENCER, THIRD HIGHESTPERSONdistinctBOTH/supremeSELF/IMPERISHABLELORD entersANDsustainsTHREEWORLDS, KrishnaTRANSCENDSPERISHABLE andHIGHEREVENTHANIMPERISHABLE notmerelyunchanging/eternal, titlePURUSHOTTAMAcelebratedWORLDANDVEDA/HIGHEST3, UNDELUDEDknowsKRISHNAsupremePERSON→KNOWSWHOLE+worshipWHOLEBEING notpartialdevotion, MOSTSECRETteaching/SINLESSaddress/understandingTRULYWISE/ALLtoaccomplishACCOMPLISHED. Imperishable terminology corrected consistently in metadata, full prose and Source4.",
+    "All5 fullSources preserve pinnedSanskritrevision/Devanagari-generatedIAST/localcorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterXV/publicdomaincomparison/Englishoriginalauthorship/nonreproduction, ShankaraRamanuja differingamsha15.7/individu alDIVINErelation, DIFFERENTcommentaryidentificationsPERISHABLEIMPERISHABLE15.16,15.13–14 SOMAMOON andFOURFOODconsumptionMODES withsomeCATEGORYVARIATION. All URLs, digits, citations, sourceHash/textSourceHash andIDs preserved. No application edits, source application, translation API, Gitcommit or release claim."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

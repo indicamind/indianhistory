@@ -1,0 +1,269 @@
+{
+  "language": "ms",
+  "chapter": 11,
+  "versePairs": 55,
+  "comparedVersePairs": 55,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "11.1",
+    "11.2",
+    "11.3",
+    "11.4",
+    "11.5",
+    "11.6",
+    "11.7",
+    "11.8",
+    "11.9",
+    "11.10",
+    "11.11",
+    "11.12",
+    "11.13",
+    "11.14",
+    "11.15",
+    "11.16",
+    "11.17",
+    "11.18",
+    "11.19",
+    "11.20",
+    "11.21",
+    "11.22",
+    "11.23",
+    "11.24",
+    "11.25",
+    "11.26",
+    "11.27",
+    "11.28",
+    "11.29",
+    "11.30",
+    "11.31",
+    "11.32",
+    "11.33",
+    "11.34",
+    "11.35",
+    "11.36",
+    "11.37",
+    "11.38",
+    "11.39",
+    "11.40",
+    "11.41",
+    "11.42",
+    "11.43",
+    "11.44",
+    "11.45",
+    "11.46",
+    "11.47",
+    "11.48",
+    "11.49",
+    "11.50",
+    "11.51",
+    "11.52",
+    "11.53",
+    "11.54",
+    "11.55"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-11.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-11.md",
+  "englishSha256": "0181058311462e9e6d82c3b22bd012fe0442787d40b22c7a6a2720cba2f1b417",
+  "translationSha256BeforeCorrections": "ba0deeebf52efd29324f0ca4e48628f169e951a24183b35a276df4336972f09c",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah, dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah, dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "reason": "Attribute the translated English Explanation; the Meaning method already identifies English and the narrative excerpt needs no authorship edit.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.12 Makna",
+      "before": "Sekiranya cahaya seribu matahari terbit bersama-sama di langit, barangkali ia menyerupai seri kemuliaan makhluk agung itu.",
+      "after": "Sekiranya cahaya seribu matahari terbit bersama-sama di langit, barangkali ia menyerupai seri kemuliaan entiti agung itu.",
+      "reason": "11.12 great being does not classify the divine being as a created creature.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.17 Makna",
+      "before": "Aku melihat-Mu bermahkota, memegang cota dan cakra, suatu himpunan cahaya yang bersinar di mana-mana, sukar dipandang, menyala di sekeliling bagaikan api dan matahari, tidak terukur.",
+      "after": "Aku melihat-Mu bermahkota, memegang gada dan cakra, suatu himpunan cahaya yang bersinar di mana-mana, sukar dipandang, menyala di sekeliling bagaikan api dan matahari, tidak terukur.",
+      "reason": "11.17/45/46 retain the mace rather than the narrower baton.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.17 Huraian",
+      "before": "Arjuna melihat mahkota, cota, dan cakra di dalam rupa yang tidak terukur itu. Cahayanya bersinar di setiap sisi, seperti terangnya api dan matahari, menjadikannya sukar ditatap. Sifat-sifat ilahi yang biasa dikenali digabungkan dengan kilauan yang melampaui daya tahan. Pernyataan ini meneruskan laporannya tentang rupa yang permulaan, pertengahan, dan pengakhirannya tidak dapat dia temukan.",
+      "after": "Arjuna melihat mahkota, gada, dan cakra di dalam rupa yang tidak terukur itu. Cahayanya bersinar di setiap sisi, seperti terangnya api dan matahari, menjadikannya sukar ditatap. Sifat-sifat ilahi yang biasa dikenali digabungkan dengan kilauan yang melampaui daya tahan. Pernyataan ini meneruskan laporannya tentang rupa yang permulaan, pertengahan, dan pengakhirannya tidak dapat dia temukan.",
+      "reason": "11.17/45/46 retain the mace rather than the narrower baton.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.18 Makna",
+      "before": "Engkaulah yang tidak binasa, hakikat tertinggi yang mesti diketahui. Engkaulah tempat perhentian tertinggi bagi alam semesta ini. Engkaulah penjaga yang tidak pernah gagal bagi dharma yang kekal. Aku memahami-Mu sebagai Peribadi yang kekal.",
+      "after": "Engkaulah yang tidak binasa, hakikat tertinggi yang mesti diketahui. Engkaulah tempat berehat tertinggi bagi alam semesta ini. Engkaulah penjaga yang tidak pernah gagal bagi dharma yang kekal. Aku memahami-Mu sebagai Peribadi yang kekal.",
+      "reason": "11.18/38 retain the highest resting place rather than merely a stopping place, consistently with 9.18.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.18 Huraian",
+      "before": "Arjuna mengenal pasti Krishna sebagai yang tidak binasa, hakikat tertinggi yang mesti diketahui, dan tempat perhentian tertinggi alam semesta. Dia juga menyebut-Nya penjaga dharma yang kekal dan Peribadi yang kekal. Pengisytiharan ini mengenakan nama-nama hakikat mutlak kepada rupa di hadapannya. Arjuna menyatakan hal ini sebagai pemahamannya tentang Dia yang kini dilihatnya.",
+      "after": "Arjuna mengenal pasti Krishna sebagai yang tidak binasa, hakikat tertinggi yang mesti diketahui, dan tempat berehat tertinggi alam semesta. Dia juga menyebut-Nya penjaga dharma yang kekal dan Peribadi yang kekal. Pengisytiharan ini mengenakan nama-nama hakikat mutlak kepada rupa di hadapannya. Arjuna menyatakan hal ini sebagai pemahamannya tentang Dia yang kini dilihatnya.",
+      "reason": "11.18/38 retain the highest resting place rather than merely a stopping place, consistently with 9.18.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.30 Makna",
+      "before": "Melahap seluruh dunia dengan mulut-mulut yang menyala, Engkau menjilatnya di setiap sisi. Seri-Mu yang ganas memenuhi seluruh alam semesta dengan kilauan dan menghanguskannya, wahai Vishnu.",
+      "after": "Melahap semua dunia dengan mulut-mulut yang menyala, Engkau menjilatnya di setiap sisi. Seri-Mu yang ganas memenuhi seluruh alam semesta dengan kilauan dan menghanguskannya, wahai Vishnu.",
+      "reason": "11.30 all worlds rather than merely the entirety of one world; the Explanation already has semua dunia.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.33 Huraian",
+      "before": "Krishna memerintahkan Arjuna supaya bangkit, meraih kemasyhuran, mengalahkan musuh-musuhnya, dan menikmati kerajaan yang makmur. Dia bersabda bahawa Dia telah pun membunuh para lawan dan Arjuna hanyalah menjadi alat-Nya. *Savyasachin* memuji kecekapan Arjuna menggunakan busur dengan kedua-dua belah tangan. Pahlawan yang mahir itu kini diperintahkan untuk menyempurnakan kemenangan yang mangsa-mangsanya oleh Krishna diisytiharkan telah pun terbunuh.",
+      "after": "Krishna memerintahkan Arjuna supaya bangkit, meraih kemasyhuran, mengalahkan musuh-musuhnya, dan menikmati kerajaan yang makmur. Dia bersabda bahawa Dia telah pun membunuh para lawan dan Arjuna hanyalah menjadi alat-Nya. *Savyasachin* memuji kecekapan Arjuna menggunakan busur dengan mana-mana satu daripada kedua-dua tangannya. Pahlawan yang mahir itu kini diperintahkan untuk menyempurnakan kemenangan yang mangsa-mangsanya oleh Krishna diisytiharkan telah pun terbunuh.",
+      "reason": "11.33 either hand separately, rather than a bow wielded with both hands together.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.34 Huraian",
+      "before": "Krishna menamakan Drona, Bhishma, Jayadratha, dan Karna antara para pahlawan yang mesti ditumbangkan Arjuna. Drona ialah gurunya dan Bhishma orang tuanya yang dihormati. Krishna sekali lagi bersabda bahawa Dia telah pun membunuh mereka. Dia memerintahkan Arjuna mengatasi kegementarannya dan berperang, menjanjikan kemenangan ke atas musuh-musuhnya dalam pertempuran. Nama-nama tersebut merincikan pembunuhan yang dituntut daripadanya.",
+      "after": "Krishna menamakan Drona, Bhishma, Jayadratha, dan Karna antara para pahlawan yang mesti ditumbangkan Arjuna. Drona ialah gurunya dan Bhishma orang yang lebih tua dan dihormatinya. Krishna sekali lagi bersabda bahawa Dia telah pun membunuh mereka. Dia memerintahkan Arjuna mengatasi kegementarannya dan berperang, menjanjikan kemenangan ke atas musuh-musuhnya dalam pertempuran. Nama-nama tersebut merincikan pembunuhan yang dituntut daripadanya.",
+      "reason": "11.34 revered elder is not a claim that Bhishma is Arjuna’s parent.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Makna",
+      "before": "Mengapa mereka tidak patut tunduk kepada-Mu, wahai diri agung, yang lebih besar daripada Brahma dan pencipta pertama sekalipun? Tuhan para dewa yang tidak terbatas, tempat kediaman alam semesta, Engkaulah yang tidak binasa, kewujudan dan ketiadaan, serta apa yang melampaui kedua-duanya.",
+      "after": "Mengapa mereka tidak patut tunduk kepada-Mu, wahai diri agung, yang lebih besar bahkan daripada Brahma, dan yang merupakan pencipta pertama? Tuhan para dewa yang tidak terbatas, tempat kediaman alam semesta, Engkaulah yang tidak binasa, kewujudan dan ketiadaan, serta apa yang melampaui kedua-duanya.",
+      "reason": "11.37 first creator is a coordinated title of Krishna; the comparison is with Brahma alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.37 Huraian",
+      "before": "Arjuna menyatakan bahawa Krishna lebih besar daripada Brahma dan pencipta pertama, maka semua makhluk mempunyai sebab untuk tunduk di hadapan-Nya. Dia memanggil-Nya tidak terbatas, Tuhan para dewa, dan tempat kediaman alam semesta. Krishna dikenal pasti sebagai yang tidak binasa, sebagai *sat* dan *asat*—kewujudan dan ketiadaan—dan sebagai apa yang terletak di luar kedua-duanya. Pujian ini menegaskan keutamaan-Nya berbanding pencipta dan pelampauan-Nya terhadap pasangan istilah tersebut.",
+      "after": "Arjuna menyatakan bahawa Krishna lebih besar daripada Brahma dan merupakan pencipta pertama, maka semua makhluk mempunyai sebab untuk tunduk di hadapan-Nya. Dia memanggil-Nya tidak terbatas, Tuhan para dewa, dan tempat kediaman alam semesta. Krishna dikenal pasti sebagai yang tidak binasa, sebagai *sat* dan *asat*—kewujudan dan ketiadaan—dan sebagai apa yang terletak di luar kedua-duanya. Pujian ini menegaskan keutamaan-Nya berbanding Brahma sang pencipta dan pelampauan-Nya terhadap pasangan istilah tersebut.",
+      "reason": "11.37 Explanation must likewise predicate first creator of Krishna rather than compare him against a separate first creator. Name Brahma as the comparative creator, avoiding a self-comparison with Krishna’s own first-creator title.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.38 Makna",
+      "before": "Engkaulah Dewa yang purba, Peribadi yang silam. Engkaulah tempat perhentian tertinggi bagi alam semesta ini. Engkaulah yang mengetahui dan apa yang mesti diketahui, serta kediaman tertinggi. Oleh-Mu alam semesta ini diresapi, wahai yang tidak terbatas rupa-Nya.",
+      "after": "Engkaulah Dewa yang purba, Peribadi yang silam. Engkaulah tempat berehat tertinggi bagi alam semesta ini. Engkaulah yang mengetahui dan apa yang mesti diketahui, serta kediaman tertinggi. Oleh-Mu alam semesta ini diresapi, wahai yang tidak terbatas rupa-Nya.",
+      "reason": "11.18/38 retain the highest resting place rather than merely a stopping place, consistently with 9.18.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.38 Huraian",
+      "before": "Arjuna memanggil Krishna Dewa yang purba dan Peribadi yang silam, tempat perhentian tertinggi dan kediaman tertinggi alam semesta. Dia mengenal pasti-Nya sebagai kedua-dua yang mengetahui dan apa yang mesti diketahui. Alam semesta diresapi oleh rupa-Nya yang tidak terbatas. Nama-nama ini menggabungkan asal usul, pengetahuan, penyokong, dan destinasi dalam pemerian Arjuna tentang Tuhan yang di hadapan-Nya dia tunduk.",
+      "after": "Arjuna memanggil Krishna Dewa yang purba dan Peribadi yang silam, tempat berehat tertinggi dan kediaman tertinggi alam semesta. Dia mengenal pasti-Nya sebagai kedua-dua yang mengetahui dan apa yang mesti diketahui. Alam semesta diresapi oleh rupa-Nya yang tidak terbatas. Nama-nama ini menggabungkan asal usul, pengetahuan, penyokong, dan destinasi dalam pemerian Arjuna tentang Tuhan yang di hadapan-Nya dia tunduk.",
+      "reason": "11.18/38 retain the highest resting place rather than merely a stopping place, consistently with 9.18.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.39 Makna",
+      "before": "Engkaulah Vayu, Yama, Agni, Varuna, bulan, Prajapati, dan moyang agung. Sembah hormat, sembah hormat kepada-Mu seribu kali; sekali lagi dan lagi, sembah hormat kepada-Mu.",
+      "after": "Engkaulah Vayu, Yama, Agni, Varuna, bulan, Prajapati, dan moyang lelaki. Sembah hormat, sembah hormat kepada-Mu seribu kali; sekali lagi dan lagi, sembah hormat kepada-Mu.",
+      "reason": "11.39 great-grandfather expresses a generational relationship rather than an additional claim of greatness; the Explanation’s priority to progenitors remains unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.39 Huraian",
+      "before": "Arjuna mengenal pasti Krishna dengan Vayu, Yama, Agni, Varuna, bulan, dan Prajapati. Gelaran moyang agung menempatkan-Nya sebelum para leluhur asal dunia juga. Identiti-identiti ilahi ini diikuti oleh sembah hormat berulang, dipersembahkan seribu kali serta berkali-kali lagi. Banyaknya nama dan penghormatan itu meneruskan pengakuannya terhadap rupa semesta sebagai merangkumi para dewa serta kuasa mereka.",
+      "after": "Arjuna mengenal pasti Krishna dengan Vayu, Yama, Agni, Varuna, bulan, dan Prajapati. Gelaran moyang lelaki menempatkan-Nya sebelum para leluhur asal dunia juga. Identiti-identiti ilahi ini diikuti oleh sembah hormat berulang, dipersembahkan seribu kali serta berkali-kali lagi. Banyaknya nama dan penghormatan itu meneruskan pengakuannya terhadap rupa semesta sebagai merangkumi para dewa serta kuasa mereka.",
+      "reason": "11.39 great-grandfather expresses a generational relationship rather than an additional claim of greatness; the Explanation’s priority to progenitors remains unchanged.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.43 Makna",
+      "before": "Engkaulah bapa dunia, bagi segala yang bergerak dan yang tidak bergerak. Engkaulah gurunya yang mulia dan terbesar. Tiada yang setara dengan-Mu; bagaimanakah mungkin ada yang lebih besar, di ketiga-tiga dunia, wahai Engkau yang kuasanya tiada tandingan?",
+      "after": "Engkaulah bapa dunia, bagi segala yang bergerak dan yang tidak bergerak. Engkaulah gurunya yang dihormati dan terbesar. Tiada yang setara dengan-Mu; bagaimanakah mungkin ada yang lebih besar, di ketiga-tiga dunia, wahai Engkau yang kuasanya tiada tandingan?",
+      "reason": "11.43 venerable teacher denotes reverence rather than only nobility.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.43 Huraian",
+      "before": "Arjuna memanggil Krishna bapa bagi semua makhluk yang bergerak dan tidak bergerak serta guru mereka yang terbesar dan paling mulia. Tiada seorang pun di ketiga-tiga dunia yang menyamai-Nya, dan oleh itu tiada yang dapat lebih besar. Pengisytiharan ini memberikan skop semesta kepada kewibawaan dan kuasa-Nya. Hal ini membawa kepada rayuan Arjuna supaya bapa dan guru tertinggi ini mengampuni kemesraannya dahulu.",
+      "after": "Arjuna memanggil Krishna bapa bagi semua makhluk yang bergerak dan tidak bergerak serta guru mereka yang terbesar dan paling dihormati. Tiada seorang pun di ketiga-tiga dunia yang menyamai-Nya, dan oleh itu tiada yang dapat lebih besar. Pengisytiharan ini memberikan skop semesta kepada kewibawaan dan kuasa-Nya. Hal ini membawa kepada rayuan Arjuna supaya bapa dan guru tertinggi ini mengampuni kemesraannya dahulu.",
+      "reason": "11.43 retain the Explanation’s superlative most venerable.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.44 Makna",
+      "before": "Oleh itu aku tunduk, merebahkan tubuhku bersujud, dan memohon belas kasihan-Mu, wahai Tuhan yang layak disembah. Sebagaimana seorang bapa bersabar dengan anaknya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya, ya Tuhan, hendaklah Engkau bersabar denganku.",
+      "after": "Oleh itu aku tunduk, merebahkan tubuhku bersujud, dan memohon belas kasihan-Mu, wahai Tuhan yang layak disembah. Sebagaimana seorang bapa bersabar dengan anak lelakinya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya, ya Tuhan, hendaklah Engkau bersabar denganku.",
+      "reason": "11.44 explicitly preserve the son in the father/son comparison.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.44 Huraian",
+      "before": "Arjuna merebahkan tubuhnya bersujud dan memohon agar Krishna bersabar dengannya. Dia memberikan tiga perbandingan bagi keampunan yang dimintanya: seorang bapa dengan anaknya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya. Permohonan itu berkaitan dengan ketidakhormatan melalui kemesraan yang diakui dalam 11.41–42. Arjuna memohon belas kasihan daripada Tuhan yang baru sahaja diisytiharkannya tiada tandingan di ketiga-tiga dunia.",
+      "after": "Arjuna merebahkan tubuhnya bersujud dan memohon agar Krishna bersabar dengannya. Dia memberikan tiga perbandingan bagi keampunan yang dimintanya: seorang bapa dengan anak lelakinya, seorang sahabat dengan sahabatnya, dan seorang kekasih dengan kekasihnya. Permohonan itu berkaitan dengan ketidakhormatan melalui kemesraan yang diakui dalam 11.41–42. Arjuna memohon belas kasihan daripada Tuhan yang baru sahaja diisytiharkannya tiada tandingan di ketiga-tiga dunia.",
+      "reason": "11.44 preserve son in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.45 Huraian",
+      "before": "Arjuna menyatakan kedua-dua kegembiraan atas penglihatan yang belum pernah ada sebelum ini dan ketakutan yang menggoncang fikirannya. Dia memohon Krishna memperlihatkan rupa terdahulu dan berbelas kasihan. Tuhan yang sama disapa sebagai Tuhan para dewa dan tempat kediaman alam semesta. Ayat berikutnya merincikan rupa yang ingin dilihat Arjuna: bermahkota, memegang cota dan cakra, dengan empat lengan.",
+      "after": "Arjuna menyatakan kedua-dua kegembiraan atas penglihatan yang belum pernah ada sebelum ini dan ketakutan yang menggoncang fikirannya. Dia memohon Krishna memperlihatkan rupa terdahulu dan berbelas kasihan. Tuhan yang sama disapa sebagai Tuhan para dewa dan tempat kediaman alam semesta. Ayat berikutnya merincikan rupa yang ingin dilihat Arjuna: bermahkota, memegang gada dan cakra, dengan empat lengan.",
+      "reason": "11.17/45/46 retain the mace rather than the narrower baton.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.46 Makna",
+      "before": "Aku ingin melihat-Mu begitu jua, bermahkota, memegang cota dan cakra. Ambillah rupa berlengan empat yang sama itu, wahai yang berlengan seribu, rupa semesta.",
+      "after": "Aku ingin melihat-Mu begitu jua, bermahkota, memegang gada dan cakra. Ambillah rupa berlengan empat yang sama itu, wahai yang berlengan seribu, rupa semesta.",
+      "reason": "11.17/45/46 retain the mace rather than the narrower baton.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.46 Huraian",
+      "before": "Arjuna memohon kepada Krishna supaya mengambil rupa berlengan empat yang memakai mahkota serta memegang cota dan cakra. Dia menyapa rupa semesta itu sebagai yang berlengan seribu sambil memohon penampilan khusus ini. Banyaknya lengan daripada penyingkapan yang mengerikan itu sekali gus dipertentangkan dengan empat lengan yang ingin dilihatnya. Permohonannya menyusuli pengakuan bahawa penglihatan semesta telah memenuhinya dengan kegembiraan dan ketakutan.",
+      "after": "Arjuna memohon kepada Krishna supaya mengambil rupa berlengan empat yang memakai mahkota serta memegang gada dan cakra. Dia menyapa rupa semesta itu sebagai yang berlengan seribu sambil memohon penampilan khusus ini. Banyaknya lengan daripada penyingkapan yang mengerikan itu sekali gus dipertentangkan dengan empat lengan yang ingin dilihatnya. Permohonannya menyusuli pengakuan bahawa penglihatan semesta telah memenuhinya dengan kegembiraan dan ketakutan.",
+      "reason": "11.17/45/46 retain the mace rather than the narrower baton.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.54 Makna",
+      "before": "Namun melalui pengabdian yang tidak berbelah bahagi, wahai Arjuna, dengan cara ini Aku dapat dikenali, dilihat dalam kebenaran, dan dimasuki, wahai pembakar musuh.",
+      "after": "Namun melalui pengabdian yang tidak berbelah bahagi, wahai Arjuna, dengan cara ini Aku dapat dikenali, dilihat dengan sebenar-benarnya, dan dimasuki, wahai pembakar musuh.",
+      "reason": "11.54 in truth qualifies seeing rather than locating the sight within truth; retain all three acts of knowing, seeing and entering.",
+      "occurrences": 1
+    },
+    {
+      "section": "11.54 Huraian",
+      "before": "Krishna menyatakan bahawa pengabdian yang tidak berbelah bahagi membolehkan-Nya dikenali, dilihat dalam kebenaran, dan dimasuki. *Ananyā bhakti* bermaksud pengabdian yang ditujukan kepada-Nya tanpa objek lain. Ketiga-tiga perbuatan mengenali, melihat, dan memasuki semuanya termasuk dalam janji tersebut. Ini menyusuli pengecualian pengajian Veda, tapa, pemberian, dan korban sebagai cara memperoleh penglihatan yang telah diterima Arjuna.",
+      "after": "Krishna menyatakan bahawa pengabdian yang tidak berbelah bahagi membolehkan-Nya dikenali, dilihat dengan sebenar-benarnya, dan dimasuki. *Ananyā bhakti* bermaksud pengabdian yang ditujukan kepada-Nya tanpa objek lain. Ketiga-tiga perbuatan mengenali, melihat, dan memasuki semuanya termasuk dalam janji tersebut. Ini menyusuli pengecualian pengajian Veda, tapa, pemberian, dan korban sebagai cara memperoleh penglihatan yang telah diterima Arjuna.",
+      "reason": "11.54 in truth qualifies seeing rather than locating the sight within truth; retain all three acts of knowing, seeing and entering.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XI.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XI.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XI](https://sacred-texts.com/book/the-bhagavadgita/chapter-xi).\n",
+      "reason": "Identify the original English authorship while retaining the displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared ALL metadata/introduction, all55 complete Meaning/Explanation pairs in untruncated paired ranges1–10,11–20,21–32,33–44,45–55, and both complete Sources. The earlier partial1–10 status is superseded. Exact nonoverlapping paragraph corrections remain unapplied in the task workspace while Vietnamese final runtime checks finish. Malay source unchanged; not counted as verified.",
+    "11.1–10 retains Arjuna’s delusion removed by highest spiritual explanation, origin/dissolution and inexhaustible greatness, declaredSELF versusrequestDIRECTSIGHT, conditional ifABLE andLORDofYOGA, sovereign form/power ALREADY explicit berdaulat/kedaulatan, hundreds/thousands/colors/shapes, allAditya/Vasu/Rudra/Ashvin/Marut hosts, universe moving/unmoving together ONEPLACE andWHATEVERELSE, ownordinaryEYES insufficient DIVINEEYEgift, Sanjaya’s Hari andgreatLORDyoga transition, innumerable mouths/eyes/wonders/ornaments/RAISEDweapons. Peribadi already standard Malay; no unnecessary replacement.",
+    "11.11–22 preserves divinegarlands/garments/perfumes, facingALLdirections/infinitybeyondboundedportrait, CONDITIONAL THOUSANDSUNS andPOSSIBLElikeness rather than certain equivalence, universe ONEBODY/ONEPLACE yetMANYdivisions, Arjuna’s bodilyhair/headbow/joinedhands, BrahmaLOTUS/sages/divineserpents, countlesslymanyarmsbelliesmouthseyes/NObeginningmiddleend, crown/MACE/DISCUS andimmeasurable FIRE/SUNradiance, IMPERISHABLE REALITYnotforcedPerson while explicitETERNALPERSON retained, UNFAILINGguardian ALREADYcorrect notmerelyunchanging, highestRESTINGplace, MOON/SUNeyes/alluniverseHEAT, THRE EworldsFEAR, ALLhosts entering/afraidpraise/wellbeingcry/siddhas, ALLnamedgroups including TWOAshvins and HEATDRINKINGANCESTORS receivingsacrificialofferings. Cakra already a valid weapon term in Malay; do not copy Vietnamese energy-centre mistranslation into this review.",
+    "11.23–34 preserves worldsfear ANDArjunaownfear, allbodyparts/FANGS, skytouching colors/GAPINGmouths/ENORMOUSeyes/innerbeingSHAKEN/NEITHERsteadinessNORpeace, ENDTIMEfires/LOSTDIRECTIONS/NOrefuge andGRACEplea, DhritarashtraALLSONS/kings/Bhishma/Drona/KarnaCHARIOTEERSON ANDOWNchiefwarriors, someHEADSCRUSHEDtoPIECES inBOTHblocks alreadyliteral, RIVERSforce+convergence vsMOTHSdeath/destruction repeated, ALLWORLDSdevoured/scorched, primalknowingquery/undertakingnotunderstood, TIMEGROWNMIGHTY WORLDSDESTROYER/allopposingwarriors ceaseEVENWITHOUTARJUNA, ariseRENOWN/DEFEAT/enjoyPROSPEROUSKINGDOM/ALREADYSLAIN/instrumentONLY andeitherHANDSEPARATELY, namedFOURwarriors/TEACHER/REVER EDELDERnotparent/DONOTTREMBLE/FIGHT/PROMISEDVICTORY. Killing/time/destruction claims unsoftened.",
+    "11.35–44 preserves crownedArjuna’s shaking/joinedhands/REPEATEDbow/FALTERINGvoice, fittingWORLDdelightdevotion/RakshasasFEARFLEE ALLDIRECTIONS/siddhasBOW, CURRENTpendingfocus read:11.37 FIRSTCREATORisKRISHNA’s title coordinatedwith GREATERTHANBRAHMA, notasecondcomparand; correctedBOTHblocksandnamedBrahmafinalcomparativecreator. IMPERISHABLE/sat-asatBEINGNONBEING/BEYONDBOTH retained, PRIMALGOD/ANCIENTPERSON/KNOWERandKNOWN/ABODE/PERVASION, allVayuYamaAgniVarunaMOONPrajapati/greatGRANDFATHERgenerationaltitle/THOUSANDhomages andagainagain, frontBEHINDALLdirections/INFINITESTRENGTH/immeasurablemight/EVERYTHINGidentity, FRIENDKrishnaYadava rashnames/CARELESSNESSORAFFECTION/unfinishedsentence, ALLjest/playrestsitmeal situations/ALONEorbeforeOTHERS/UNFAILINGnotmerelyunchanging/forgivenessALL, FATHERmovingunmoving/VENERABLEGREATESTTEACHER/NONEequalorGREATERinthreeworlds, PROSTRATION andTHREEcomparisons FATHERSONexplicit/FRIENDFRIEND/BELOVEDBELOVED/worshipworthyLORD/grace allretained.",
+    "11.45–55 preserves BOTHunprecedentedDELIGHT andFEAR, SAMEearlierform/wishFOURARMS withCROWNMACE DISCUS versusTHOUSANDARMS universalform, favourOWNYOGA/revelationNOTSEENBYOTHER, VEDICstudySACRIFICEGIFTSRITESSEVEREAUSTERITIES insufficient with HUMANWORLDandOTHERTHANYOU qualifiers, distressBEWILDERMENTbothnegated/FREEFEAR/GLADHEART/renewedsight, VasudevaOWNFORMAGAIN/GENTLEcomfort,11.51 HUMANform ALREADYliteral/normalstatecomposure restored,11.52 godsCONTINUALLYlongforthisform/WHICHpracticescannotsecure alreadycorrect,11.53 exclusionrepeated,11.54 UNDIVIDEDexclusiveDEVOTIONnotmereundistractedattention andALLTHREE knowing/TRUEseeing/ENTERING retained withseerqualifiercorrected,11.55 ALLFIVEconditions actFORME/highestEND/devotion/nonattachment/NOHOSTILITYtowardANYbeing andcombinedpromise. No automatic transfer of errors from earlier languages.",
+    "BothfullSources retain Sanskrit pinnedrevision/gener atedIAST/localcorrections/no modernupstreamtranslation-commentary imports/Unlicense, Telang1882SBEVIII ChapterXI publicdomaincomparison andEnglishoriginalauthorship/nonreproduction. All URLs, numbers, sourceHash/textSourceHash andIDs unchanged. English/rawSanskrit unchanged. Authored queue only; no applied corrections, ledger advancement, release claim or Git commit yet."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

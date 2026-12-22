@@ -1,0 +1,188 @@
+{
+  "language": "ms",
+  "chapter": 16,
+  "versePairs": 24,
+  "comparedVersePairs": 24,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "16.1",
+    "16.2",
+    "16.3",
+    "16.4",
+    "16.5",
+    "16.6",
+    "16.7",
+    "16.8",
+    "16.9",
+    "16.10",
+    "16.11",
+    "16.12",
+    "16.13",
+    "16.14",
+    "16.15",
+    "16.16",
+    "16.17",
+    "16.18",
+    "16.19",
+    "16.20",
+    "16.21",
+    "16.22",
+    "16.23",
+    "16.24"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-16.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-16.md",
+  "englishSha256": "7904388ff711ef830790fc71e83f8b7c45d3801bd7d371e84455324c38c24e48",
+  "translationSha256BeforeCorrections": "d7740f0ecfd418d3f460d7647a2f7bf058ad2d7746d11cd47c41f12123d4c6cd",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 16: pembawaan ilahi dan merosakkan'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang watak, keinginan, kelakuan merosakkan dan kebijaksanaan membezakan.\nscriptureChapterFor: bhagavad-gita\nchapter: 16\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 88c1d60eb2a57190f11cdb4301c93f22cf9f2ae544607979b8cf48bc60eb8c68\nsourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 16: pembawaan ilahi dan merosakkan'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang watak, keinginan, kelakuan merosakkan dan kebijaksanaan membezakan.\nscriptureChapterFor: bhagavad-gita\nchapter: 16\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 88c1d60eb2a57190f11cdb4301c93f22cf9f2ae544607979b8cf48bc60eb8c68\nsourceHash: 7ef5042b642aee0578c9892545b1fa3868b4149effad6b2aebb4cf2cee347eb9\n---",
+      "reason": "Identify originally authored English writing and its Malay translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–2]",
+      "reason": "Meaning follows approved English rather than an independent direct Sanskrit rendition. Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.2 Makna",
+      "before": "Tidak menyakiti, kebenaran, bebas daripada kemarahan, pelepasan, ketenangan, bebas daripada mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan ketiadaan sikap ringan yang gelisah—",
+      "after": "Tidak menyakiti, kejujuran, bebas daripada kemarahan, pelepasan, ketenangan, bebas daripada mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan ketiadaan sikap ringan yang gelisah—",
+      "reason": "16.2 truthfulness is a disposition to tell truth rather than abstract truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.2 Huraian",
+      "before": "Sifat-sifat ilahi merangkumi tidak menyakiti, kebenaran, ketiadaan kemarahan, pelepasan dan ketenangan. Krishna menambah ketiadaan mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan kebebasan daripada sikap ringan yang gelisah. Rasa malu di sini ialah kawalan diri daripada kelakuan yang memalukan. Senarai ini menghuraikan pembawaan dan kelakuan yang tergolong dalam anugerah ilahi.",
+      "after": "Sifat-sifat ilahi merangkumi tidak menyakiti, kejujuran, ketiadaan kemarahan, pelepasan dan ketenangan. Krishna menambah ketiadaan mencari kesalahan dengan niat jahat, belas kasihan terhadap makhluk, ketiadaan ketamakan, kelembutan, rasa malu dan kebebasan daripada sikap ringan yang gelisah. Rasa malu di sini ialah kawalan diri daripada kelakuan yang memalukan. Senarai ini menghuraikan pembawaan dan kelakuan yang tergolong dalam anugerah ilahi.",
+      "reason": "16.2 retain truthfulness in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.3 Makna",
+      "before": "Keperkasaan, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada sikap mementingkan diri yang keterlaluan dimiliki oleh seseorang yang lahir dengan anugerah ilahi, wahai Bharata.",
+      "after": "Tenaga, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada sikap menganggap diri terlalu penting dimiliki oleh seseorang yang lahir dengan anugerah ilahi, wahai Bharata.",
+      "reason": "16.3 vigour is not limited to martial prowess. 16.3 excessive self-importance differs from selfishness.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.3 Huraian",
+      "before": "Keperkasaan, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada keangkuhan melampau melengkapkan senarai ilahi itu. Istilah *daivi sampad* bermaksud anugerah ilahi atau himpunan sifat-sifat mulia. Krishna mengaitkan sifat-sifat ini dengan mereka yang lahir bersama anugerah tersebut dan seterusnya membandingkan hasil pembebasannya dengan ikatan yang dihasilkan oleh anugerah asura.",
+      "after": "Tenaga, kemaafan, ketabahan, kesucian, ketiadaan permusuhan dan kebebasan daripada keangkuhan melampau melengkapkan senarai ilahi itu. Istilah *daivi sampad* bermaksud anugerah ilahi atau himpunan sifat-sifat. Krishna mengaitkan sifat-sifat ini dengan mereka yang lahir bersama anugerah tersebut dan seterusnya membandingkan hasil pembebasannya dengan ikatan yang dihasilkan oleh anugerah asura.",
+      "reason": "16.3 vigour is not limited to martial prowess. 16.3 collection of qualities is the gloss; the divine character is already separately explicit.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.6 Huraian",
+      "before": "Krishna membahagikan makhluk ciptaan di dunia ini kepada dua jenis, iaitu ilahi dan asura. Setelah menghuraikan sifat-sifat ilahi, Baginda beralih kepada jenis asura. Perbezaan ini bersumber daripada deva dan asura serta diterapkan di sini kepada jenis makhluk yang terdapat di dunia. Ayat-ayat berikutnya menghuraikan kepercayaan, kelakuan dan pengakhiran golongan asura.",
+      "after": "Krishna membahagikan makhluk ciptaan di dunia ini kepada dua jenis, iaitu ilahi dan asura. Setelah menghuraikan sifat-sifat ilahi, Baginda beralih kepada jenis asura. Perbezaan ini bersumber daripada deva dan asura serta diterapkan di sini kepada jenis makhluk yang terdapat di dunia. Ayat-ayat berikutnya menghuraikan kepercayaan, kelakuan dan destinasi golongan asura.",
+      "reason": "16.6 destinations include the stated afterlife destinations, rather than merely the end of their lives.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.7 Huraian",
+      "before": "Golongan asura tidak mengetahui *pravritti* dan *nivritti*, iaitu kelakuan yang patut dijalankan dan yang patut dijauhi. Krishna juga menafikan adanya kesucian, kelakuan yang baik dan kebenaran pada diri mereka. Kekurangan kebijaksanaan membezakan itu oleh itu bergabung dengan kegagalan dalam amalan dan watak. Bab ini berakhir dengan mengisytiharkan kitab suci sebagai autoriti untuk menentukan apa yang patut dan tidak patut dilakukan.",
+      "after": "Golongan asura tidak mengetahui *pravritti* dan *nivritti*, iaitu kelakuan yang patut dijalankan dan yang patut dijauhi. Krishna juga menafikan adanya kesucian, kelakuan yang baik dan kejujuran pada diri mereka. Kekurangan kebijaksanaan membezakan itu oleh itu bergabung dengan kegagalan dalam amalan dan watak. Bab ini berakhir dengan mengisytiharkan kitab suci sebagai autoriti untuk menentukan apa yang patut dan tidak patut dilakukan.",
+      "reason": "16.7 Explanation says truthfulness; retain truth where the Meaning explicitly says truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.10 Makna",
+      "before": "Berpaut pada keinginan yang tidak pernah puas, dipenuhi kepura-puraan, keangkuhan dan kemabukan, mereka mengambil pegangan yang palsu melalui khayalan dan bertindak dengan tekad yang tidak suci.",
+      "after": "Berpaut pada keinginan yang tidak pernah puas, dipenuhi kepura-puraan, keangkuhan dan kemabukan, mereka mengambil pegangan yang palsu melalui kekeliruan dan bertindak dengan komitmen yang tidak suci.",
+      "reason": "16.10 impure commitments/observances are not only a strength of resolve. 16.10/15/16/20 delusion concerns mistaken understanding rather than imagination alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.10 Huraian",
+      "before": "Golongan asura berpaut pada keinginan yang tidak dapat dipuaskan. Kepura-puraan, keangkuhan dan kemabukan menyertainya. Khayalan mendorong mereka merangkul pegangan palsu dan meneruskan tekad yang tidak suci. Krishna menghuraikan nafsu mereka serta kepercayaan dan amalan yang melaluinya mereka melaksanakannya, sambil meneruskan gambaran tentang ketiadaan kebenaran dan kelakuan yang baik dalam diri mereka.",
+      "after": "Golongan asura berpaut pada keinginan yang tidak dapat dipuaskan. Kepura-puraan, keangkuhan dan kemabukan menyertainya. Kekeliruan mendorong mereka merangkul pegangan palsu dan meneruskan komitmen yang tidak suci. Krishna menghuraikan nafsu mereka serta kepercayaan dan amalan yang melaluinya mereka melaksanakannya, sambil meneruskan gambaran tentang ketiadaan kebenaran dan kelakuan yang baik dalam diri mereka.",
+      "reason": "16.10 impure commitments/observances are not only a strength of resolve. 16.10 retain delusion as mistaken understanding at the start of the Explanation sentence.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.15 Huraian",
+      "before": "Kekayaan dan kelahiran mulia menjadi alasan bagi dakwaan bahawa tiada siapa yang setara dengan penutur. Dia juga bermegah bahawa dia akan berkorban, memberi dan bergembira. Krishna menyebut hal ini sebagai kejahilan dan khayalan. Korban dan pemberian dimasukkan dalam cakap besar itu kerana kedua-duanya juga dapat digunakan untuk mengisytiharkan kekayaan dan keunggulan.",
+      "after": "Kekayaan dan kelahiran mulia menjadi alasan bagi dakwaan bahawa tiada siapa yang setara dengan penutur. Dia juga bermegah bahawa dia akan berkorban, memberi dan bergembira. Krishna menyebut hal ini sebagai kejahilan dan kekeliruan. Korban dan pemberian dimasukkan dalam cakap besar itu kerana kedua-duanya juga dapat digunakan untuk mengisytiharkan kekayaan dan keunggulan.",
+      "reason": "16.10/15/16/20 delusion concerns mistaken understanding rather than imagination alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.16 Makna",
+      "before": "Dikelirukan oleh banyak fikiran, terperangkap dalam jaring khayalan dan terikat pada kenikmatan keinginan, mereka jatuh ke dalam neraka yang najis.",
+      "after": "Dikelirukan oleh banyak fikiran, terperangkap dalam jaring kekeliruan dan terikat pada kenikmatan keinginan, mereka jatuh ke dalam neraka yang najis.",
+      "reason": "16.10/15/16/20 delusion concerns mistaken understanding rather than imagination alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.16 Huraian",
+      "before": "Dikelirukan oleh banyak fikiran, terperangkap dalam khayalan dan terikat pada kenikmatan keinginan, orang-orang ini jatuh ke dalam neraka yang najis. Krishna menyatakan neraka sebagai akibat bagi kehidupan asura yang baru dihuraikan. Jaring khayalan, penggandaan keinginan dan keterikatan pada kenikmatan memuncak pada kejatuhan ini.",
+      "after": "Dikelirukan oleh banyak fikiran, terperangkap dalam kekeliruan dan terikat pada kenikmatan keinginan, orang-orang ini jatuh ke dalam neraka yang najis. Krishna menyatakan neraka sebagai akibat bagi kehidupan asura yang baru dihuraikan. Jaring kekeliruan, penggandaan keinginan dan keterikatan pada kenikmatan memuncak pada kejatuhan ini.",
+      "reason": "16.10/15/16/20 delusion concerns mistaken understanding rather than imagination alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.18 Makna",
+      "before": "Bergantung pada keakuan, kekerasan, keangkuhan, keinginan dan kemarahan, orang-orang yang penuh dengki ini membenci-Ku dalam tubuh mereka sendiri dan dalam tubuh orang lain.",
+      "after": "Bergantung pada keakuan, kekuatan, keangkuhan, keinginan dan kemarahan, orang-orang yang menyimpan rasa sakit hati ini membenci-Ku dalam tubuh mereka sendiri dan dalam tubuh orang lain.",
+      "reason": "16.18 force is not restricted to violence or harshness; the other verses’ explicit violent actions remain literal. 16.18 resentful is not restricted to envy.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.18 Huraian",
+      "before": "Dengan bergantung pada keakuan, kekerasan, keangkuhan, keinginan dan kemarahan, mereka membenci Krishna yang hadir dalam tubuh mereka sendiri dan dalam tubuh orang lain. Permusuhan mereka oleh itu sampai kepada Tuhan yang bersemayam di dalam. Krishna mengenal pasti kebencian ini, bersama dengki dan kekejaman, sebagai sebab bagi hukuman dan kelahiran semula asura yang berulang seperti yang diisytiharkan dalam ayat-ayat berikutnya.",
+      "after": "Dengan bergantung pada keakuan, kekuatan, keangkuhan, keinginan dan kemarahan, mereka membenci Krishna yang hadir dalam tubuh mereka sendiri dan dalam tubuh orang lain. Permusuhan mereka oleh itu sampai kepada Tuhan yang bersemayam di dalam. Krishna mengenal pasti kebencian ini, bersama rasa sakit hati dan kekejaman, sebagai sebab bagi hukuman dan kelahiran semula asura yang berulang seperti yang diisytiharkan dalam ayat-ayat berikutnya.",
+      "reason": "16.18 force is not restricted to violence or harshness; the other verses’ explicit violent actions remain literal. 16.18 retain resentment alongside cruelty in the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.20 Makna",
+      "before": "Memasuki kelahiran asura, terkhayal kelahiran demi kelahiran, mereka gagal mencapai-Ku, wahai putera Kunti, lalu menuju ke keadaan yang lebih rendah lagi.",
+      "after": "Memasuki kelahiran asura, terkeliru kelahiran demi kelahiran, mereka gagal mencapai-Ku, wahai putera Kunti, lalu menuju ke keadaan yang lebih rendah lagi.",
+      "reason": "16.20 repeated delusion is not a claim of repeated daydreaming or trance.",
+      "occurrences": 1
+    },
+    {
+      "section": "16.20 Huraian",
+      "before": "Setelah memasuki rahim asura, mereka kekal terkhayal kelahiran demi kelahiran. Mereka gagal mencapai Krishna dan turun ke keadaan yang lebih rendah lagi. Ayat ini meneruskan hukuman yang diumumkan pada ayat sebelumnya: kelahiran asura yang berulang tidak menamatkan khayalan mereka, sebaliknya diikuti oleh kemerosotan yang lebih jauh dan kegagalan yang berterusan untuk mencapai Tuhan.",
+      "after": "Setelah memasuki rahim asura, mereka kekal terkeliru kelahiran demi kelahiran. Mereka gagal mencapai Krishna dan turun ke keadaan yang lebih rendah lagi. Ayat ini meneruskan hukuman yang diumumkan pada ayat sebelumnya: kelahiran asura yang berulang tidak menamatkan kekeliruan mereka, sebaliknya diikuti oleh kemerosotan yang lebih jauh dan kegagalan yang berterusan untuk mencapai Tuhan.",
+      "reason": "16.10/15/16/20 delusion concerns mistaken understanding rather than imagination alone. 16.20 repeated delusion is not a claim of repeated daydreaming or trance.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVI.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).\n",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVI.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVI](https://sacred-texts.com/book/the-bhagavadgita/chaper-xvi).\n",
+      "reason": "Retain English original authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL24 full Meaning/Explanation pairs in untruncated ranges1–12 and13–24, and both complete Sources. Exact paragraph corrections held unapplied; English and Malay source unchanged and uncounted.",
+    "Full introduction preserves divineLIBERATION/asuricBONDAGE, asuricBELIEFSDESIRESACTIONS/HELLfall/REPEATEDasuricWOMBbirths, THREEhellGATES desireANGERGREED, SCRIPTUREAUTHORITYshouldANDshouldNOT.16.1–5 retain fearlessnessINNERPURITY/STEADFASTknowledgeYOGA/GIVINGsenseRESTRAINT/SACRIFICE/SACREDSTUDYAUSTERITYstraightforwardness, allNONINJURY/TRUTHFULNESSnotabstracttruth/NOANGER/RELINQUISHMENT/PEACE/NOmaliciousFAULTFINDING/COMPASSIONallbeings/NOGREED/GENTLENESS/SHAMErestraintagainstDISHONOUR/NOrestlessFRIVOLITY, VIGOURnotmartialprowessonly/FORGIVENESSRESOLVEPURITYNOHOSTILITY/excessiveSELFIMPORTANCEnotselfishness, daivisampadGLOSSendowmentCOLLECTIONqualities, asuricPRETENCEARROGANCESELFCONCEITANGERHARSHNESSIGNORANCE andFALSEreligiousvirtue/display distinguished, divineLIBERATIONasuricHELDleadBONDAGE/DO NOTGRIEVE/ARJUNABORNDIVINE. No moral reframing.",
+    "16.6–12 retain TWOcreatedBEINGkinds divineASURIC/devaasura basis/notmerepersonalitylabels/nowHEARasuricBELIEFSCONDUCTDESTINATIONS, shouldUNDERTAKEversusAVOID/NEITHERPURITYPROPERCONDUCTTRUTH/truthfulnessExplanation/SCRIPTUREfinalauthority, literalGODLESSworldclaim NOtruthNOfoundationNOLORD/SEXUALUNIONmaleFEMALE/DESIREONLY rhetoricalCAUSE andKrishna’s attributionofclaimASURIC, LOSTSELVES/SMALLunderstanding/FIERCEharmfulVIOLENTdeeds/WORLDDESTRUCTION/enemiesWORLD, INSATIABLEDESIRE/pretencePRIDEINTOXICATION/FALSECONVICTIONSthroughDELUSION/IMPURECOMMITMENTSratherthanresolvealone/observances+BELIEFS, IMMEASURABLEanxietyUNTILDEATH/ENJOYMENTDESIREHIGHESTEND/THISALL nothingBEYOND, HUNDREDexpectationCORDS/desireANDANGER/UNJUSTwealthaccumulation andPURPOSEenjoyment. Literalsexual/materialist/violentclaims retained without excuse.",
+    "16.13–20 retain firstpersonquotedboasts TODAYGAINED/FUTUREwish/THISwealthMINEandMOREfuture, ENEMYALREADYKILLEDandOTHERSWILLKILL/LORDENJOYERsuccessfulPOWERFULHAPPY, WEALTHYandNOBLEBIRTH/NONEEQUAL/SACRIFICEGIVEREJOICE/ignorancebewilderment/religiousdisplayforSUPERIORITY, MANYthoughtsCONFUSED/NETDELUSION/ENJOYMENTattachment/IM PUREHELL literalnotmerebadmentalstate, SELFGLORIFYRIGID/WEALTHHONOURINTOXICATE/sacrificesNAMEONLY/PRETENCE/NOproperPRESCRIBEDobservance, EGOISM/FORCEgenericnotnecessarilyviolence/ARROGANCEDESIREANGER/RESENTMENTnotenvy-only/HATEKRISHNAinOWNANDOTHERSBODIES/punishmentGROUND, HATEFULCRUELINAUSPICIOUS/LOWESTHUMANS/KRISHNAhimselfCONTINUALLYCASTSintoASURICWOMBSwithinSAMSARA, BIRTHAFTERBIRTHDELUDED/FAILREACHME/EVENLOWERCONDITION andPUNISHMENTunsoftened. Delusion wording concerns mistakenunderstanding, not imagination or trance alone.",
+    "16.21–24 retain EXACTTHREEgatesHELL/SELFDESTRUCTION desireANGERGREED/COMMANDABANDONall3/insatiableenjoymentHOSTILITYUNJUSTaccumulation causes, freedTHREEGATESDARKNESS→actGOODSELF→HIGHESTGOAL, SCRIP TURALinstructionSETASIDE/desireIMPULSESfollowed→NEITHERPERFECTIONNORHAPPINESSNORHIGHESTGOAL all3denied, SCRIPTUREAUTHORITYdeterminesBOTHshouldSHOULDNOT/KNOWprescribedACTION/ACTHERE/contrastASURICfailureACTIONRESTRAINT andnextquestionFAITHFULworshipwithoutSCRIPTURALdirections. No moderation-only qualification or omission of hell/destruction/punishment.",
+    "BothfullSources preserve pinnedSanskritrevision/displayedDevanagari/generatedIAST/localcorrections/NOmodernupstreamtranslation-commentary imports/Unlicense and1882TelangSBEVIII ChapterXVI/publicdomaincomparison/Englishoriginalauthorship/nonreproduction. Preserve English’s exact chaper-xvi URL spelling; all URLs/digits/citationmarkers/sourceHash/textSourceHash/metadataidentifiers andverseIDs unchanged. Authoredqueue only; no translation API, application edit, source application, Gitcommit or release claim."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

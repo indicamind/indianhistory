@@ -1,0 +1,185 @@
+{
+  "language": "ms",
+  "chapter": 8,
+  "versePairs": 28,
+  "comparedVersePairs": 28,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7",
+    "8.8",
+    "8.9",
+    "8.10",
+    "8.11",
+    "8.12",
+    "8.13",
+    "8.14",
+    "8.15",
+    "8.16",
+    "8.17",
+    "8.18",
+    "8.19",
+    "8.20",
+    "8.21",
+    "8.22",
+    "8.23",
+    "8.24",
+    "8.25",
+    "8.26",
+    "8.27",
+    "8.28"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationSha256BeforeCorrections": "085fe55777093004697962d86322e24cf01967548e6c36803ecd11a8afc956fb",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 8: ingatan dan yang tidak termusnahkan'\nexcerpt: >-\n  Makna asli dan huraian bagi kesemua 28 ayat tentang diri, kematian, kitaran\n  kosmik dan destinasi tertinggi.\nscriptureChapterFor: bhagavad-gita\nchapter: 8\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: b1a35f91ef9c8992526a0806d55fc4d1b012119fcdb0d3843d31dbcd84ee97a2\nsourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 8: ingatan dan yang tidak termusnahkan'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian yang ditulis baharu dalam bahasa Inggeris untuk kesemua 28 ayat tentang diri, kematian, kitaran\n  kosmik dan destinasi tertinggi.\nscriptureChapterFor: bhagavad-gita\nchapter: 8\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: b1a35f91ef9c8992526a0806d55fc4d1b012119fcdb0d3843d31dbcd84ee97a2\nsourceHash: a684b0fad0a76f32d6142469a008e3d48a9e856a118c0904eaa477b7c2b95607\n---",
+      "reason": "Identify translation of original English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebut namanya dibezakan apabila pandangan berlainan. [1–3]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebut namanya dibezakan apabila pandangan berlainan. [1–3]",
+      "reason": "Meaning follows approved English, not an independently authored Malay translation directly from Sanskrit. Attribute English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.1 Makna",
+      "before": "Arjuna berkata: Apakah Brahman? Apakah realiti yang berkaitan dengan diri? Apakah tindakan, wahai Pribadi tertinggi? Apakah yang disebut alam makhluk, dan apakah yang disebut alam ilahi?",
+      "after": "Arjuna berkata: Apakah Brahman? Apakah realiti yang berkaitan dengan diri? Apakah tindakan, wahai Peribadi tertinggi? Apakah yang disebut bidang yang berkaitan dengan makhluk, dan apakah yang disebut bidang ilahi?",
+      "reason": "8.1 the technical domains are categories of being/divine power, not added cosmological realms. Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.1 Huraian",
+      "before": "Arjuna menanyakan maksud istilah-istilah yang diperkenalkan pada akhir Bab 7. Brahman, *adhyātma* dan *karma* menyentuh yang tidak termusnahkan, diri dan tindakan; *adhibhūta* dan *adhidaiva* menyentuh makhluk dan kuasa ilahi. Dia menyapa Krishna sebagai Pribadi tertinggi sambil bertanya bagaimana istilah-istilah ini harus difahami. Pertanyaannya bersambung dalam ayat berikutnya dengan pengorbanan dan pengetahuan pada saat kematian.",
+      "after": "Arjuna menanyakan maksud istilah-istilah yang diperkenalkan pada akhir Bab 7. Brahman, *adhyātma* dan *karma* menyentuh yang tidak termusnahkan, diri dan tindakan; *adhibhūta* dan *adhidaiva* menyentuh makhluk dan kuasa ilahi. Dia menyapa Krishna sebagai Peribadi tertinggi sambil bertanya bagaimana istilah-istilah ini harus difahami. Pertanyaannya bersambung dalam ayat berikutnya dengan pengorbanan dan pengetahuan pada saat kematian.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.4 Makna",
+      "before": "Alam makhluk ialah kewujudan yang fana; alam ilahi ialah Pribadi itu. Aku sendirilah tuan pengorbanan di dalam tubuh ini, wahai yang terbaik antara makhluk bertubuh.",
+      "after": "Bidang yang berkaitan dengan makhluk ialah kewujudan yang fana; bidang ilahi ialah Peribadi itu. Aku sendirilah tuan pengorbanan di dalam tubuh ini, wahai yang terbaik antara makhluk bertubuh.",
+      "reason": "8.4 preserve the domain definitions rather than call a divine world identical to the Person. Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.4 Huraian",
+      "before": "Takrifan yang selebihnya menghubungkan kewujudan yang berubah, Pribadi kosmik dan kehadiran Krishna sendiri. Pernyataan bahawa Krishna ialah *adhiyajña* di dalam tubuh menarik kehidupan pengorbanan ke dalam hubungan ilahi yang sama seperti yang dihuraikan oleh bab sebelumnya di seluruh dunia. Pertanyaan Arjuna tentang alam-alam yang berasingan dijawab melalui penjelasan yang saling berkaitan: apa yang berubah, apa yang mengetuai, dan apa yang menerima atau mendasari pengorbanan semuanya hendaklah difahami bersama.",
+      "after": "Takrifan yang selebihnya menghubungkan kewujudan yang berubah, Peribadi kosmik dan kehadiran Krishna sendiri. Pernyataan bahawa Krishna ialah *adhiyajña* di dalam tubuh menarik kehidupan pengorbanan ke dalam hubungan ilahi yang sama seperti yang dihuraikan oleh bab sebelumnya di seluruh dunia. Pertanyaan Arjuna tentang bidang-bidang yang berasingan dijawab melalui penjelasan yang saling berkaitan: apa yang berubah, apa yang mengetuai, dan apa yang menerima atau mendasari pengorbanan semuanya hendaklah difahami bersama.",
+      "reason": "The separate domains are technical categories, not necessarily separate worlds. Retain real cosmic worlds elsewhere. Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.8 Makna",
+      "before": "Melalui fikiran yang disatukan dengan yoga latihan berulang, tanpa pergi ke mana-mana yang lain, orang yang sentiasa merenungkan Pribadi ilahi tertinggi mencapai Pribadi itu, Partha.",
+      "after": "Melalui fikiran yang disatukan dengan yoga latihan berulang, tanpa pergi ke mana-mana yang lain, orang yang sentiasa merenungkan Peribadi ilahi tertinggi mencapai Peribadi itu, Partha.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.9 Huraian",
+      "before": "Pribadi tertinggi ialah pelihat purba dan penguasa, lebih halus daripada benda terkecil dan penopang segala sesuatu. Bentuknya melampaui fikiran, manakala sinarnya dibandingkan dengan matahari dan ditempatkan melampaui kegelapan. Inilah sifat-sifat yang perlu diingati dalam perenungan. Ayat berikutnya menghuraikan bakti, penumpuan dan pengarahan nafas hidup yang mengiringi ingatan itu pada saat kematian.",
+      "after": "Peribadi tertinggi ialah pelihat purba dan penguasa, lebih halus daripada benda terkecil dan penopang segala sesuatu. Bentuknya melampaui fikiran, manakala sinarnya dibandingkan dengan matahari dan ditempatkan melampaui kegelapan. Inilah sifat-sifat yang perlu diingati dalam perenungan. Ayat berikutnya menghuraikan bakti, penumpuan dan pengarahan nafas hidup yang mengiringi ingatan itu pada saat kematian.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.10 Makna",
+      "before": "Pada saat pemergian, dengan fikiran yang tidak goyah, disatukan dengan bakti dan kuasa yoga, menempatkan nafas hidup dengan tepat di antara kedua-dua kening, orang itu mencapai Pribadi ilahi tertinggi.",
+      "after": "Pada saat pemergian, dengan fikiran yang tidak goyah, disatukan dengan bakti dan kuasa yoga, menempatkan nafas hidup dengan tepat di antara kedua-dua kening, orang itu mencapai Peribadi ilahi tertinggi.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.10 Huraian",
+      "before": "Pada saat kematian, pengamal menahan fikiran agar teguh, memelihara bakti dan menggunakan kuasa yoga untuk menempatkan *prāṇa* di antara kedua-dua kening. Krishna berkata bahawa orang ini mencapai Pribadi ilahi tertinggi. Ayat ini memperincikan keadaan fikiran, baktinya dan kedudukan nafas hayat tersebut. Semua ini mengiringi ingatan terhadap sifat-sifat ilahi yang disenaraikan dalam ayat sebelumnya.",
+      "after": "Pada saat kematian, pengamal menahan fikiran agar teguh, memelihara bakti dan menggunakan kuasa yoga untuk menempatkan *prāṇa* di antara kedua-dua kening. Krishna berkata bahawa orang ini mencapai Peribadi ilahi tertinggi. Ayat ini memperincikan keadaan fikiran, baktinya dan kedudukan nafas hayat tersebut. Semua ini mengiringi ingatan terhadap sifat-sifat ilahi yang disenaraikan dalam ayat sebelumnya.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.12 Makna",
+      "before": "Dengan menahan semua pintu gerbang, menahan fikiran di dalam hati dan menempatkan nafas hidup seseorang di kepala, dia kekal teguh dalam penumpuan yoga.",
+      "after": "Dengan menahan semua pintu gerbang, menahan fikiran di dalam jantung dan menempatkan nafas hidup seseorang di kepala, dia kekal teguh dalam penumpuan yoga.",
+      "reason": "8.12 explicitly specifies a bodily HEART location paired with the HEAD; jantung avoids ambiguity with the anatomical liver while leaving general heart idioms untouched.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.12 Huraian",
+      "before": "Pengamal menutup pintu-pintu deria, membataskan fikiran di dalam hati dan menempatkan nafas hayat di kepala. Tindakan-tindakan ini memantapkan penumpuan yoga pada saat pemergian. Lokasi pada tubuh itu adalah sebahagian daripada amalan yang dihuraikan: hati menahan fikiran, manakala kepala menahan *prāṇa*. Ayat ini bersambung dengan pengucapan Om dan ingatan kepada Krishna dalam ayat berikutnya.",
+      "after": "Pengamal menutup pintu-pintu deria, membataskan fikiran di dalam jantung dan menempatkan nafas hayat di kepala. Tindakan-tindakan ini memantapkan penumpuan yoga pada saat pemergian. Lokasi pada tubuh itu adalah sebahagian daripada amalan yang dihuraikan: jantung menahan fikiran, manakala kepala menahan *prāṇa*. Ayat ini bersambung dengan pengucapan Om dan ingatan kepada Krishna dalam ayat berikutnya.",
+      "reason": "8.12 explicitly specifies a bodily HEART location paired with the HEAD; jantung avoids ambiguity with the anatomical liver while leaving general heart idioms untouched. Keep mind in the heart versus prana in the head in the explicit bodily-location explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.15 Makna",
+      "before": "Setelah mencapaiku, jiwa-jiwa agung yang telah meraih kesempurnaan tertinggi tidak mengalami kelahiran semula, tempat tinggal penderitaan yang fana ini.",
+      "after": "Setelah mencapaiku, jiwa-jiwa agung yang telah meraih kesempurnaan tertinggi tidak mengalami kelahiran semula, tempat tinggal yang fana dan penuh penderitaan ini.",
+      "reason": "8.15 impermanence qualifies the ABODE of suffering, not only the suffering itself.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.15 Huraian",
+      "before": "Mereka yang mencapai Krishna tidak kembali kepada kelahiran. Kelahiran semula dihuraikan sebagai tempat tinggal penderitaan yang fana, dan pembebasan daripadanya ialah kesempurnaan tertinggi yang dicapai oleh jiwa-jiwa agung ini. Perbezaannya adalah antara kelahiran berterusan dengan kejayaan mencapai Krishna. Ayat berikutnya memperluaskannya ke semua alam kosmik, termasuk alam tertinggi Brahma.",
+      "after": "Mereka yang mencapai Krishna tidak kembali kepada kelahiran. Kelahiran semula dihuraikan sebagai tempat tinggal yang fana dan penuh penderitaan, dan pembebasan daripadanya ialah kesempurnaan tertinggi yang dicapai oleh jiwa-jiwa agung ini. Perbezaannya adalah antara kelahiran berterusan dengan kejayaan mencapai Krishna. Ayat berikutnya memperluaskannya ke semua alam kosmik, termasuk alam tertinggi Brahma.",
+      "reason": "8.15 impermanence qualifies the ABODE of suffering, not only the suffering itself.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.22 Makna",
+      "before": "Pribadi tertinggi itu dicapai melalui bakti yang tidak berbelah bahagi, Partha: dialah yang di dalamnya makhluk berdiam dan olehnya segala ini diliputi.",
+      "after": "Peribadi tertinggi itu dicapai melalui bakti yang tidak berbelah bahagi, Partha: dialah yang di dalamnya makhluk berdiam dan olehnya segala ini diliputi.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.22 Huraian",
+      "before": "Huraian ini menggabungkan kehadiran yang meliputi segala-galanya dengan pendekatan yang secara jelas bersifat bakti. Makhluk berada di dalam Pribadi tertinggi, dan dunia diliputi oleh Pribadi itu. *Ananyā bhakti* membekalkan orientasi yang sepadan bagi pencari: bakti tanpa matlamat tertinggi yang berasingan. Ayat ini menghubungkan huraian metafizik tentang yang tidak termusnahkan dengan amalan dedikasi, supaya matlamat dan cara mendekatinya kekal sebagai sebahagian daripada satu hujah.",
+      "after": "Huraian ini menggabungkan kehadiran yang meliputi segala-galanya dengan pendekatan yang secara jelas bersifat bakti. Makhluk berada di dalam Peribadi tertinggi, dan dunia diliputi oleh Peribadi itu. *Ananyā bhakti* membekalkan orientasi yang sepadan bagi pencari: bakti tanpa matlamat tertinggi yang berasingan. Ayat ini menghubungkan huraian metafizik tentang yang tidak termusnahkan dengan amalan dedikasi, supaya matlamat dan cara mendekatinya kekal sebagai sebahagian daripada satu hujah.",
+      "reason": "Use standard Malay spelling for the explicit philosophical Person; do not impose personhood on generic imperishable-reality passages.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab VIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab VIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-viii).",
+      "reason": "Keep English original authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL28 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–28 and all3 complete Sources. Exact paragraph corrections held unapplied in task workspace while Vietnamese offline packaging finishes. No Malay source mutation or reviewed count advanced.",
+    "8.1–4 preserve ALLsix technical questions fromChapter7, Brahman supremeIMPERISHABLEreality withoutimposedpersonhood/OWNessentialnature adhyatma/outgoingOFFERINGproductiveACTbringingBEINGconditionsintoexistence karma/visarga beyondonepersonchoice, adhibhuta PERISHABLEexistence/adhidaiva PERSON/adhiyajna KrishnaHIMSELF inTHISBODY/lordSACRIFICE, howKrishnaKNOWNatDEPARTUREbyDISCIPLINEDselves. TechnicalDOMAINS corrected from added realm/world interpretations. Explicit Person rendered Peribadi in standard Malay rather than Indonesian-form Pribadi; generic imperishable passages stay broad.",
+    "8.5–14 preserve FINALMOMENTbodyLEAVING/MEALONEremembered/MYSTATE/noDOUBT withtraditionalrelationdifferences, WHATEVERstate remembered reached becauseLIFELONGhabitformation, ALWAYSREMEMBER ANDFIGHT withMINDandUNDERSTANDINGoffered/CERTAINattainment, repeatedpractice sustainedNOWHEREELSE attention/supremeDIVINEPERSON, ANCIENTSEERnotfutureprophet/RULER/subtlest/SUSTAINERALLnotonlyliving/THOUGHTsurpassingFORM/SUNradiance/BEYONDdarkness, unwaveringmind/DEVOTION/YOGAforce/BREATHBETWEENBROWS, VEDAknowers/STRIVINGunattachedASCETICS/sameIMPERISHABLEgoal/brahmacarya EXPLICITsexualABSTINENCE andsacredDISCIPLINEalreadycorrect, ALLSENSEgateways/HEARTMINDversusHEADPRANA locations (jantung clarifies physical heart; general figurative heart idioms elsewhere unchanged), SINGLEsyllableOM=BRAHMAN plusMEremembered/LEAVINGbody→HIGHESTdestination, CONSTANTDAILYremembrance/NOOTHERaim/easyACCESS/personalclosenessbalancedwithtranscendence.",
+    "8.15–22 preserve GREATSOUL supremeFULFILMENT/noREBIRTH andIMPERMANENTABODEofsuffering (scope clarified in BOTHblocks), ALLWORLDSeventhroughBRAHMAworld RETURN yetKRISHNAattainmentNONEWBIRTH, CREATORBrahma withMEASURABLEcosmicduration explicitlydistinguishedfromIMPERISHABLEBrahman, THOUSANDYUGAS EACHDAY ANDNIGHT/oneYUGA=COMPLETEFOURAGECYCLE/ANOTHERTHOUSANDnight andShridharasource, ALLmanifestforms dayARISEfromcyclicUNMANIFEST/nightDISSOLVE SAMEcondition, SAMEmultitudeREPEATED helplessAVA SHA births/dissolutions governednotindependent, SECONDUNMANIFESTETERNALreality BEYONDcyclicunmanifest doesNOTPERISHwhenALLbeingsPERISH, NOTtemporaryabsenceofforms, UNMANIFESTIMPERISHABLEhighestDESTINATION/NORETURN/MYSUPREMEABODE anddhama ABODEDOMAINLUMINOUSPRESENCEgloss (cosmic realm gloss valid here, not globally removed), SUPREMEPERSONbeingsWITHIN/allPERVADED/UNDIVIDEDDEVOTION noSEPARATEhighestEND. Thousandfouragecycles and Brahma/Brahman distinction were already faithful.",
+    "8.23–28 preserve TWOdepartureCOURSES versusTIME/kala, FIRELIGHTDAY BRIGHTLUNARFORTNIGHT SIXMONTHS NORTH→BRAHMAN/NORETURN versus SMOKENIGHT DARKFORTNIGHT SIXMONTHSSOUTH→LUNARLIGHT THENRETURN, continuingWORLDpaths/nonreturnversusrebirth AFTERlunarstay, KNOWboth noDELUSION thereforeALWAYSYOGA/continuousremembrance8.7, ALLmeritoriousVEDA/SACRIFICE/AUSTERITY/GIFT rewards surpassed bySUPREMEPRIMORDIALSTATE/knowledge changesDESTINATION ratherthanmerelyincreasing benefitsWITHINrecurringexistence. No cosmic hierarchy or postmortem result softened.",
+    "All3 Sources preserve pinnedSanskrit/displayedDevanagari/generatedIAST/localtranscriptioncorrections/no modernupstreamtranslation-commentary imports,1882TelangSBEVIII/VIII public-domaincomparison/Englishoriginalauthorship, Shridharayuga=COMPLETEFOURAGECYCLE/caturyuga explicit. All4URLs/citations/IDs/textSourceHash/sourceHash unchanged; corrections remain unapplied and uncounted."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

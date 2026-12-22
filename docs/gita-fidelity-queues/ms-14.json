@@ -1,0 +1,156 @@
+{
+  "language": "ms",
+  "chapter": 14,
+  "versePairs": 27,
+  "comparedVersePairs": 27,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "14.1",
+    "14.2",
+    "14.3",
+    "14.4",
+    "14.5",
+    "14.6",
+    "14.7",
+    "14.8",
+    "14.9",
+    "14.10",
+    "14.11",
+    "14.12",
+    "14.13",
+    "14.14",
+    "14.15",
+    "14.16",
+    "14.17",
+    "14.18",
+    "14.19",
+    "14.20",
+    "14.21",
+    "14.22",
+    "14.23",
+    "14.24",
+    "14.25",
+    "14.26",
+    "14.27"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-14.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-14.md",
+  "englishSha256": "02204feca52d343b146f19802af9ec78aea64862557d8511211e06b6c584a644",
+  "translationSha256BeforeCorrections": "f0b022f521b03b741f5671b4941afd73c8ec6c971be30ff042b88aaada1d2797",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 14: tiga untaian alam'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang sifat-sifat alam serta kebebasan melampauinya.\nscriptureChapterFor: bhagavad-gita\nchapter: 14\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0\nsourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 14: tiga untaian alam'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang sifat-sifat alam serta kebebasan melampauinya.\nscriptureChapterFor: bhagavad-gita\nchapter: 14\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 5f68245b4179c44645a51c423213cd582b8399f2609008c546fe41f39c595da0\nsourceHash: 509666903891f61767ede8faf62c804135bfa801eca4303f0919402b60a7d45d\n---",
+      "reason": "Identify English original authorship and Malay translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna menghuraikan bagaimana sattva, rajas dan tamas timbul daripada alam lalu mengikat diri yang berjasad dan tidak binasa itu. Baginda membezakan kesannya dalam kelakuan, pengetahuan dan kelahiran semula, kemudian menjelaskan pembebasan daripada guna. Arjuna bertanya bagaimana mengenali seseorang yang telah melampaui ketiganya. Krishna menjawab dengan sifat-sifat orang tersebut serta pengabdian yang tidak berbelah bahagi kepada-Nya.",
+      "after": "Krishna menghuraikan bagaimana sattva, rajas dan tamas timbul daripada alam lalu mengikat diri yang berjasad dan tidak binasa itu. Baginda membezakan kesannya dalam kelakuan, pengetahuan dan kelahiran semula, kemudian menjelaskan pembebasan daripada guna. Arjuna bertanya bagaimana mengenali seseorang yang telah melampaui ketiganya. Krishna menjawab dengan sifat-sifat orang tersebut serta pengabdian yang tidak goyah kepada-Nya.",
+      "reason": "Introduction/14.26/14.27 unwavering devotion concerns steadiness, rather than only an undivided object.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "reason": "Meaning follows approved English rather than an independent direct-from-Sanskrit Malay rendition. Attribute the translated English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.14 Huraian",
+      "before": "Jika sattva menguasai ketika mati, diri yang berjasad mencapai alam-alam murni milik mereka yang mengetahui yang tertinggi. Oleh itu keadaan pada saat kematian menentukan tujuan selepas kematian. Ini merupakan hasil baik daripada sattva, namun janji muktamad bab ini ialah kebebasan daripada kelahiran dan kematian dengan melampaui ketiga-tiga sifat tersebut.",
+      "after": "Jika sattva menguasai ketika mati, diri yang berjasad mencapai alam-alam murni milik mereka yang mengetahui yang tertinggi. Oleh itu keadaan pada saat kematian menentukan destinasi selepas kematian. Ini merupakan hasil baik daripada sattva, namun janji muktamad bab ini ialah kebebasan daripada kelahiran dan kematian dengan melampaui ketiga-tiga sifat tersebut.",
+      "reason": "14.14 destination after death, rather than its purpose.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.17 Huraian",
+      "before": "Pengetahuan timbul daripada sattva, ketamakan daripada rajas, serta kelalaian, delusi dan kejahilan daripada tamas. Kesan-kesan ini mengenal pasti sifat-sifat berbeza yang sedang bertindak. Sattva menerangi, rajas mendorong perolehan, dan tamas mengaburkan pengetahuan. Ayat berikutnya menyatakan tujuan ke atas, di tengah dan ke bawah yang dikaitkan dengan kehidupan di bawah pengaruh masing-masing.",
+      "after": "Pengetahuan timbul daripada sattva, ketamakan daripada rajas, serta kelalaian, delusi dan kejahilan daripada tamas. Kesan-kesan ini mengenal pasti sifat-sifat berbeza yang sedang bertindak. Sattva menerangi, rajas mendorong perolehan, dan tamas mengaburkan pengetahuan. Ayat berikutnya menyatakan destinasi ke atas, di tengah dan ke bawah yang dikaitkan dengan kehidupan di bawah pengaruh masing-masing.",
+      "reason": "14.17 upward/middle/downward destinations rather than purposes.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.18 Makna",
+      "before": "Mereka yang teguh dalam sattva pergi ke atas; mereka yang berada dalam rajas kekal di tengah; mereka yang hidup dalam kerja tamas yang paling rendah pergi ke bawah.",
+      "after": "Mereka yang teguh dalam sattva pergi ke atas; mereka yang berada dalam rajas kekal di tengah; mereka yang hidup dalam kegiatan tamas yang paling rendah pergi ke bawah.",
+      "reason": "14.18 lowest operations of tamas rather than a particular occupation or job.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.18 Huraian",
+      "before": "Mereka yang teguh dalam sattva naik ke atas; mereka yang dikuasai rajas kekal di tengah; mereka yang hidup dalam kerja tamas yang paling rendah turun ke bawah. Krishna menyusun darjat tujuan yang dihasilkan oleh ketiga-tiga sifat itu. Ini mengikuti ajaran tentang buah serta kelahiran semula yang berbeza, sebelum huraian beralih kepada pembebasan daripada seluruh wilayah kuasanya.",
+      "after": "Mereka yang teguh dalam sattva naik ke atas; mereka yang dikuasai rajas kekal di tengah; mereka yang hidup dalam kegiatan tamas yang paling rendah turun ke bawah. Krishna menyusun darjat destinasi yang dihasilkan oleh ketiga-tiga sifat itu. Ini mengikuti ajaran tentang buah serta kelahiran semula yang berbeza, sebelum huraian beralih kepada pembebasan daripada seluruh wilayah kuasanya.",
+      "reason": "14.18 lowest operations of tamas rather than a particular occupation or job. 14.18 preserve the ranking of destinations.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.22 Huraian",
+      "before": "Orang yang melampaui sifat-sifat itu tidak membenci penjelmaannya apabila ia timbul dan tidak merinduinya apabila ia lenyap. Penerangan menamakan kesan sattva, kegiatan menamakan kesan rajas, dan delusi menamakan kesan tamas. Kebebasan daripada kebencian mahupun kerinduan terhadap ketiganya ialah tanda pertama yang diberikan Krishna tentang pelampauan tersebut.",
+      "after": "Orang yang melampaui sifat-sifat itu tidak membenci penjelmaannya apabila ia timbul dan tidak merinduinya apabila ia lenyap. Penerangan menamakan kesan sattva, kegiatan menamakan kesan rajas, dan delusi menamakan kesan tamas. Kebebasan daripada rasa tidak suka mahupun kerinduan terhadap ketiganya ialah tanda pertama yang diberikan Krishna tentang pelampauan tersebut.",
+      "reason": "14.22 summary aversion is broader than hatred; retain literal hate where the preceding English says hate.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.25 Makna",
+      "before": "Seseorang yang sama dalam kehormatan dan kehinaan, sama terhadap pihak kawan dan lawan, serta telah melepaskan segala usaha yang digerakkan oleh keakuan dikatakan telah melampaui sifat-sifat itu.",
+      "after": "Seseorang yang sama dalam kehormatan dan kehinaan, sama terhadap pihak kawan dan lawan, serta telah melepaskan segala usaha yang dimulakan atas dorongan sendiri dikatakan telah melampaui sifat-sifat itu.",
+      "reason": "14.25 self-driven initiatives are not limited to egoism; retain the Explanation’s explicit desire-driven interpretation.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.26 Makna",
+      "before": "Sesiapa yang berkhidmat kepada-Ku dengan pengabdian yang tidak berbelah bahagi melalui bhakti-yoga melampaui sifat-sifat ini dan menjadi layak bagi keadaan Brahman.",
+      "after": "Sesiapa yang berkhidmat kepada-Ku dengan pengabdian yang tidak goyah melalui bhakti-yoga melampaui sifat-sifat ini dan menjadi layak bagi keadaan Brahman.",
+      "reason": "Introduction/14.26/14.27 unwavering devotion concerns steadiness, rather than only an undivided object.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.26 Huraian",
+      "before": "Khidmat yang tidak berbelah bahagi kepada Krishna melalui pengabdian membawa pengamalnya melampaui ketiga-tiga sifat itu dan menjadikannya layak bagi keadaan Brahman. Krishna memberikan hal ini sebagai jalan pelampauan. Pengabdian tersebut mestilah tidak menyimpang; hasil yang dijanjikan ialah kebebasan yang sama daripada sifat-sifat dan kewujudan fana sebagaimana yang dihuraikan dalam ayat-ayat sebelumnya.",
+      "after": "Khidmat yang tidak goyah kepada Krishna melalui pengabdian membawa pengamalnya melampaui ketiga-tiga sifat itu dan menjadikannya layak bagi keadaan Brahman. Krishna memberikan hal ini sebagai jalan pelampauan. Pengabdian tersebut mestilah tidak menyimpang; hasil yang dijanjikan ialah kebebasan yang sama daripada sifat-sifat dan kewujudan fana sebagaimana yang dihuraikan dalam ayat-ayat sebelumnya.",
+      "reason": "14.26 unwavering service retains the same steadiness as the undeviating devotion already explicit later in the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "14.27 Huraian",
+      "before": "Krishna menjelaskan mengapa pengabdian kepada-Nya dapat membawa melampaui sifat-sifat dengan mengenal pasti diri-Nya sebagai asas bagi Brahman, keabadian, dharma yang berkekalan dan kebahagiaan yang sempurna. Shankara mengaitkan asas ini dengan Diri dalaman yang dikenali sebagai Diri tertinggi melalui pengetahuan. Ramanuja menekankan Tuhan sebagai dasar keadaan terbebas dan kebahagiaannya, yang dicapai melalui pengabdian yang tidak berbelah bahagi dan penyerahan diri. Kedua-dua bacaan ini menjelaskan janji pada ayat sebelumnya dalam kerangka masing-masing tentang pembebasan. [3]",
+      "after": "Krishna menjelaskan mengapa pengabdian kepada-Nya dapat membawa melampaui sifat-sifat dengan mengenal pasti diri-Nya sebagai asas bagi Brahman, keabadian, dharma yang berkekalan dan kebahagiaan yang sempurna. Shankara mengaitkan asas ini dengan Diri dalaman yang dikenali sebagai Diri tertinggi melalui pengetahuan. Ramanuja menekankan Tuhan sebagai dasar keadaan terbebas dan kebahagiaannya, yang dicapai melalui pengabdian yang tidak goyah dan tindakan berlindung kepada-Nya. Kedua-dua bacaan ini menjelaskan janji pada ayat sebelumnya dalam kerangka masing-masing tentang pembebasan. [3]",
+      "reason": "Introduction/14.26/14.27 unwavering devotion concerns steadiness, rather than only an undivided object. 14.27 Ramanuja’s refuge is explicit rather than replaced by the different act of surrender.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIV.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIV.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIV](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiv).",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL27 full Meaning/Explanation pairs in untruncated ranges1–14 and15–27, and all3 complete Sources. Exact paragraph corrections held unapplied; English/Malay source unchanged and uncounted pending application, source commit and full verification.",
+    "14.1–5 retain AGAINHIGHEST/BESTknowledge/ALLsages supremePERFECTIONFROMHERE, threeQUALITIESBIND embodiedIMPERISHABLEself andknowledgeLIBERATION/cosmiccreationDISSOLUTION, REFUGEknowledge/LIKENESSsadharmya notidentitywithKrishna/NO birthatcreation orDISTRESSatdissolution/RECURRINGcosmiccycle, GREATBRAHMAN womb/MYseed/ALLBEINGS conjunction andALLFORMS inALLWOMBS/FATHERSEEDGIVER versusNATUREWOMB, ALLTHREE sattvarajastamas NATUREBORN/IMPERISHABLEEMBODIEDSELF withinBODY boundnotautomaticallyfree. Cosmic parentage not metaphorically softened.",
+    "14.6–14 retain sattvaPURITY/ILLUMINATION/FREEDISORDER yetBINDStoHAPPINESSANDKNOWLEDGE andMUSTTRANSCEND evenDESIRABLEstates, rajasPASSIONdistinctcraving/ATTACHMENT toACTION notsexualdesire-only, tamasIGNORANCEBORN/ALLembodiedDELUDES/HEEDLESSNESSLAZINESSSLEEP/KNOWLEDGEOBSCURATION, ALLthreeattachmentobjects HAPPINESSACTIONHEEDLESSNESS, exactALL3 cyclicalPREDOMINANCE combinations, knowledgeLIGHTthroughALLBODYGATES senses/clearperceptionUNDERSTANDING, rajasGREED/outwardACTIVITY/undertakingWORK/RESTLESSNESS/CRAVING anddifferentacquisitiondesiredobjectsquiet effects, tamasLACKILLUMINATION/INACTIVITY/HEEDLESSNESS/DELUSION, DEATHwhenSATTVApredominant→PUREWORLDS ofHIGHESTKNOWERS (destinationnotpurpose) favourablebutULTIMATEfreedomBEYONDALL3. No hierarchy sanitized.",
+    "14.15–21 retain deathRAJAS→ACTIONATTACHEDbirth versusTAMAS→DELUDEDforms/beings, BOTHpresentconductANDsuccessiveembodiments, GOODactionPURESATTVICfruit/RAJASSUFFERING/TAMASIGNORANCE/favourablefruitSTILLBOUND, SATTVAKNOWLEDGE/RAJASGREED/TAMASHEEDLESSDELUSIONIGNORANCE andrankedAFTERLIFEdestinationsnotpurposes, SATTVAUP/RAJASMIDDLE/LOWESTTAMASDOWN withoperationsnotjobs, SEER NOAGENTapartQUALITIES/knowsBEYOND/attainMYstate andSELFNONAGENCY/natureACTION distinction, BODYborn3qualities/crossing freesBIRTHDEATHOLDAGEsuffering/IMMORTALITY/WHOLEcycle, ArjunaALLTHREEquestions SIGNSCONDUCTMEANS andChapter2parallel. Seer already pelihat, not future-predicting prophet.",
+    "14.22–27 retain NOHATE illuminationACTIVITYDELUSIONwhenARISE andNOLONGINGwhenCEASE/ALLTHREE response nonattachment (summaryAVERSIONbroaderthanHATRED), IMPARTIALOBSERVER/unshaken/FIRMqualitiesOPERATING/naturemovements/SELFnotidentified, pleasurePAINEQUAL/SELFestablished/EARTHSTONEGOLDalike/pleasantUNPLEASANT/blamePERSONALpraise andallvalueEXPERIENCEdistinctions noDISTURBANCE, HONOURDISHONOUR/FRIENDENEMYsides/allSELFDRIVENundertakingsrelinquished notonlyegoism/Edesire-drivenBONDAGE explanatoryscope, bhaktiSERVICE/UNWAVERINGdevotionnotmerelyundivided/mustUNDEVIATE/crossALL3/becomeFITforBRAHMANstate, FOUNDATION ofIMMORTALIMPERISHABLEBRAHMAN/EVERLASTINGDHARMA/COMPLETEHAPPINESS, Shankara innerSELFrecognisedSUPREMESELFthroughKNOWLEDGE versusRamanuja LORDbasisLIBERATEDSTATEandHAPPINESS throughUNWAVERINGDEVOTIONandREFUGEexplicit (notreplacebysurrender). Distinct commentators preserved.",
+    "All3 completeSources preserve pinnedSanskritrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterXIV publicdomaincomparison/Englishoriginalauthorship/nonreproduction, originalSanskritShankaraRamanuja DIFFERENTaccounts14.27 KrishnaFOUNDATIONBRAHMANandLIBERATION. All URLs, digits, citations, IDs, sourceHash/textSourceHash unchanged; no application edit or release claim."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

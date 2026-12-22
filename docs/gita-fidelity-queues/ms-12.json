@@ -1,0 +1,127 @@
+{
+  "language": "ms",
+  "chapter": 12,
+  "versePairs": 20,
+  "comparedVersePairs": 20,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "12.1",
+    "12.2",
+    "12.3",
+    "12.4",
+    "12.5",
+    "12.6",
+    "12.7",
+    "12.8",
+    "12.9",
+    "12.10",
+    "12.11",
+    "12.12",
+    "12.13",
+    "12.14",
+    "12.15",
+    "12.16",
+    "12.17",
+    "12.18",
+    "12.19",
+    "12.20"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-12.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-12.md",
+  "englishSha256": "8b310be51db6d3793503707a37689ae38b268eef078bcb0d4bfc97d0aa833c41",
+  "translationSha256BeforeCorrections": "be63122d4374663d68b407f0bdb8564072d90f61c09ba333c8aaa9511fb64df7",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 12: bakti, amalan dan sifat-sifat seorang penyembah'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi kesemua 20 ayat tentang bakti,\n  keupayaan yang berbeza untuk berlatih serta tingkah laku kehidupan yang penuh bakti.\nscriptureChapterFor: bhagavad-gita\nchapter: 12\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: ca7621bcd1196190e08586bcfcd3b02cb299d4f902d1c07eb4d303d6849922f2\nsourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 12: bakti, amalan dan sifat-sifat seorang penyembah'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 20 ayat tentang bakti,\n  keupayaan yang berbeza untuk berlatih serta tingkah laku kehidupan yang penuh bakti.\nscriptureChapterFor: bhagavad-gita\nchapter: 12\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: ca7621bcd1196190e08586bcfcd3b02cb299d4f902d1c07eb4d303d6849922f2\nsourceHash: 89d4503adc2c11e1e6584fa59a206be89cd17dd3de229c3eccbd98de052848e1\n---",
+      "reason": "Identify the original English prose and Malay translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "reason": "Attribute the English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.3 Makna",
+      "before": "Mereka yang memuja realiti yang tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak terfikir, tidak berubah, tidak bergerak dan tetap—",
+      "after": "Mereka yang memuja realiti yang tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak dapat difikirkan, tidak berubah, tidak bergerak dan tetap—",
+      "reason": "12.3 inconceivable means unable to be conceived, rather than simply not thought of.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.3 Huraian",
+      "before": "Objek yang dipuja digambarkan sebagai tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak terfikir, tidak berubah, tidak bergerak dan tetap. Shankara mengenal pasti hal ini dengan Brahman yang tidak termanifestasi; Ramanuja membaca petikan ini sebagai perenungan terhadap diri yang terpisah daripada jirim. Ayat ini bersambung pada 12.4 dengan disiplin dan pencapaian para pengamalnya. [3]",
+      "after": "Objek yang dipuja digambarkan sebagai tidak binasa, tidak terperi, tidak termanifestasi, meliputi segala-galanya, tidak dapat difikirkan, tidak berubah, tidak bergerak dan tetap. Shankara mengenal pasti hal ini dengan Brahman yang tidak termanifestasi; Ramanuja membaca petikan ini sebagai perenungan terhadap diri yang berbeza daripada jirim. Ayat ini bersambung pada 12.4 dengan disiplin dan pencapaian para pengamalnya. [3]",
+      "reason": "12.3 inconceivable means unable to be conceived, rather than simply not thought of. 12.3 Ramanuja distinguishes the self from matter, without adding a claim that the self has already separated from matter.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.15 Makna",
+      "before": "Orang yang melaluinya dunia tidak terganggu dan yang tidak terganggu oleh dunia, yang bebas daripada kegirangan melampau, kebencian, ketakutan dan kegelisahan, dikasihi oleh-Ku.",
+      "after": "Orang yang melaluinya dunia tidak terganggu dan yang tidak terganggu oleh dunia, yang bebas daripada kegirangan, rasa sakit hati, ketakutan dan kegelisahan, dikasihi oleh-Ku.",
+      "reason": "12.15 elation is unqualified; do not restrict the freedom to supposedly excessive elation. 12.15 Meaning resentment differs from generic hatred; retain the Explanation’s distinct intolerance wording.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.15 Huraian",
+      "before": "Penyembah itu tidak mengganggu dunia dan tidak diganggu olehnya. Orang sedemikian bebas daripada kegirangan melampau, ketidaktoleransian, ketakutan dan kegelisahan. Krishna berfirman bahawa orang ini dikasihi oleh-Nya. Ayat ini menggambarkan kebebasan daripada gangguan dalam kedua-dua arah: apa yang seseorang timbulkan pada orang lain dan apa yang dialaminya daripada mereka.",
+      "after": "Penyembah itu tidak mengganggu dunia dan tidak diganggu olehnya. Orang sedemikian bebas daripada kegirangan, ketidaktoleransian, ketakutan dan kegelisahan. Krishna berfirman bahawa orang ini dikasihi oleh-Nya. Ayat ini menggambarkan kebebasan daripada gangguan dalam kedua-dua arah: apa yang seseorang timbulkan pada orang lain dan apa yang dialaminya daripada mereka.",
+      "reason": "12.15 elation is unqualified; do not restrict the freedom to supposedly excessive elation.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.16 Huraian",
+      "before": "Krishna menyebut sebagai dikasihi penyembah yang tanpa pengharapan, suci, berkebolehan, tidak berat sebelah, bebas daripada kesusahan dan telah melepaskan segala usaha. Setiap sifat dinyatakan sebagai sebahagian daripada gambaran yang sama. Pelepasan segala usaha dimasukkan bersama kesucian, kebolehan dan kebebasan daripada tuntutan peribadi.",
+      "after": "Krishna menyebut sebagai dikasihi penyembah yang tidak mengharapkan apa-apa, suci, berkebolehan, tidak berat sebelah, bebas daripada kesusahan dan telah melepaskan segala usaha. Setiap sifat dinyatakan sebagai sebahagian daripada gambaran yang sama. Pelepasan segala usaha dimasukkan bersama kesucian, kebolehan dan kebebasan daripada tuntutan peribadi.",
+      "reason": "12.16 without expectation describes absence of demands, rather than hopelessness.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.17 Makna",
+      "before": "Orang yang berbakti yang tidak bersorak gembira mahupun membenci, tidak berduka mahupun mengidamkan, dan yang melepaskan baik serta buruk, dikasihi oleh-Ku.",
+      "after": "Orang yang berbakti yang tidak bersukacita mahupun membenci, tidak berduka mahupun mengidamkan, dan yang melepaskan baik serta buruk, dikasihi oleh-Ku.",
+      "reason": "12.17 exultation is not restricted to vocal cheering.",
+      "occurrences": 1
+    },
+    {
+      "section": "12.17 Huraian",
+      "before": "Penyembah itu tidak bergembira berlebihan mahupun membenci, tidak berduka mahupun berkeinginan, dan melepaskan baik serta buruk. Krishna berfirman bahawa seseorang dengan sifat-sifat ini dan bakti dikasihi oleh-Nya.",
+      "after": "Penyembah itu tidak bergembira mahupun membenci, tidak berduka mahupun berkeinginan, dan melepaskan baik serta buruk. Krishna berfirman bahawa seseorang dengan sifat-sifat ini dan bakti dikasihi oleh-Nya.",
+      "reason": "12.17 Explanation rejoicing has no added excessive-only qualification.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di atas ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di atas menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xii).",
+      "reason": "Preserve English original authorship and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata, introduction, all20 full Meaning and Explanation pairs in untruncated ranges1–10 and11–20, and all3 complete Sources. Exact paragraph corrections remain unapplied in the task workspace while Vietnamese final verification completes. English and Malay source files unchanged; no verified count advancement.",
+    "12.1–5 retain CONSTANTjoining/worshipKrishna versusIMPERISHABLEUNMANIFESTREALITY without forcing the latter into a Person, MOSTACCOMPLISHED yoga question, highestTRUST/CONSTANTapplication andKrishna’s explicitJUDGEMENT/favoureddevotees, allEIGHTattributes imperishable/indescribable/unmanifest/ALLPERVADING/inconceivable/unchanging/UNMOVING/CONSTANT, ShankaraUNMANIFESTBRAHMAN versusRamanujaSELFdistinctMATTER, continuationinto12.4/FULLsenseRESTRAINT/evenunderstandingEVERYWHERE/ALLbeingsWELFARE/theyTOOreachMEALONE, GREATERdifficulty embodiedpeople statedTWICE andspecificcontrast12.2. Inconceivability and distinctionfrommatter clarified without merging commentator positions.",
+    "12.6–12 retain ALLactionsSURRENDERED/highestAIM/MEDITATE/WORSHIP/UNDIVIDEDyoga withNOOTHERaim dividingdevotion, continuationinto12.7/SOONdeliverer/oceanMORTALdeathboundexistence/cycleBIRTHDEATH, mindANDunderstandingMEALONE/THEREAFTERdwell/NODOUBT, IFUNABLE steadyattention thenREPEATEDpractice, IFEVENUNABLEpractice thenactionFORME/fulfilment, IFEVENUNABLE dedicatedaction thenrefugeMYyoga/SELFCONTROL/relinquishFRUITSofALLactions, exact12.12 KNOWLEDGE>REPEATEDpractice/MEDITATION>KNOWLEDGE/FRUITRENUNCIATION>MEDITATION/IMMEDIATEPEACE. Shankara praise forsomeoneUNABLE precedingdisciplines versusRamanuja detachedactionPREPARATIONforknowledgeandmeditationNOTYETmastered retained alongwithstatedranking. No harmonizing rewrite.",
+    "12.13–20 retain NOHATREDtowardANYbeing/friendlyCOMPASSION/POSSESSIVENESSandEGOISMnotmerelackofproperty/EVENsufferinghappiness/FORGIVING, continuation12.14/ALWAYScontent/YOGAdiscipline/SELFgoverned/FIRMresolve/MINDANDUNDERSTANDINGoffered/dearREFRAIN, reciprocal worldNOTDISTRESSEDbydevotee ANDdevoteeNOTDISTRESSEDb yworld, freedomELATION/RESENTMENT Meaning versusINTOLERANCE Explanation/FEAR/AGITATIONwithoutaddedexcessive-onlyrestriction, freeDEMANDS/EXPECTATIONnotdespair/pureCAPABLEimpartialUN TROUBLED/ALLUNDERTAKINGSrenounced,12.17 NEITHEREXULTNORHATE/NEITHERGRIEVENORLONG/relinquishGOODANDBAD (removevocal-onlyandexcessive-onlyrestrictions), EQUALenemyFRIEND/honourDISHONOUR/coldHEAT/happinessSUFFERING/nonattachment/continuationinto12.19/BLAMEPRAISE/speechRESTRAINTwithsilenc egloss/WHATEVERcomes/NOFIXEDABODE/STEADYunderstanding/DEVOTION, finalLIFEGIVINGnectarDHARMAasTAUGHT/FAITH/highestAIM/exceedinglyDEAR. No ethical or ascetic claim softened.",
+    "All3 fullSources preserve pinnedSanskritrevision/Devanagari-generatedIAST/localtranscriptioncorrections/no modernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterXII publicdomaincomparison/Englishoriginalauthorship/nonreproduction, ShankaraRamanuja distinctunmanifest12.1–4 identifications and12.3note/immediatesequence ofpractice comparisons/modernresearchtranslationsNOTreproduced. AllURLs, numbers, citationmarkers, sourceHash/textSourceHash andverseIDs preserved. No translation API, application edit, source application, Gitcommit or release claim."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

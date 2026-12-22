@@ -1,0 +1,179 @@
+{
+  "language": "ms",
+  "chapter": 13,
+  "versePairs": 35,
+  "comparedVersePairs": 35,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4",
+    "13.5",
+    "13.6",
+    "13.7",
+    "13.8",
+    "13.9",
+    "13.10",
+    "13.11",
+    "13.12",
+    "13.13",
+    "13.14",
+    "13.15",
+    "13.16",
+    "13.17",
+    "13.18",
+    "13.19",
+    "13.20",
+    "13.21",
+    "13.22",
+    "13.23",
+    "13.24",
+    "13.25",
+    "13.26",
+    "13.27",
+    "13.28",
+    "13.29",
+    "13.30",
+    "13.31",
+    "13.32",
+    "13.33",
+    "13.34",
+    "13.35"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-13.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-13.md",
+  "englishSha256": "9c9311b46c992d58e9b5ef1e3e3d40de1e5a2f84559e0971734ba4e78531e4ad",
+  "translationSha256BeforeCorrections": "31cf99108cbd9a721b88bbb5cd4a438ffbdc68909ca43a66fab1f1d11b5c633d",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 13: medan dan yang mengetahuinya'\nexcerpt: >-\n  Makna asli dan huraian mengikut konteks bagi setiap ayat tentang penjelmaan\n  tubuh, pengetahuan, alam dan sang pengetahui.\nscriptureChapterFor: bhagavad-gita\nchapter: 13\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571\nsourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 13: medan dan yang mengetahuinya'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk setiap ayat tentang penjelmaan\n  tubuh, pengetahuan, alam dan sang pengetahui.\nscriptureChapterFor: bhagavad-gita\nchapter: 13\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 8f2c225ae03abaceddd1b6bdfb1f4a0241d6df6e458fd4f1981214944f291571\nsourceHash: 64108f1f1b09eff7a8af88528b0a638ae631f0330bcc19e6b8b8057b115ccee3\n---",
+      "reason": "Attribute the original English writing and its Malay translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Arjuna bertanya tentang alam, roh, medan, pengetahui medan, pengetahuan dan apa yang perlu diketahui. Krishna mengenal pasti tubuh sebagai medan, menjelaskan unsur-unsurnya serta sifat-sifat yang disebut pengetahuan, dan menghuraikan Brahman, alam, sang pengalami serta pembebasan. Bab ini membezakan kegiatan alam daripada diri yang tidak bertindak mahupun ternoda.",
+      "after": "Arjuna bertanya tentang alam, peribadi, medan, pengetahui medan, pengetahuan dan apa yang perlu diketahui. Krishna mengenal pasti tubuh sebagai medan, menjelaskan unsur-unsurnya serta sifat-sifat yang disebut pengetahuan, dan menghuraikan Brahman, alam, sang pengalami serta pembebasan. Bab ini membezakan kegiatan alam daripada diri yang tidak bertindak mahupun ternoda.",
+      "reason": "The introduction says person; retain spirit/roh where the English verse itself says spirit.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "reason": "Meaning translates approved English rather than an independently authored direct Sanskrit rendition. Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.7 Makna",
+      "before": "Keinginan dan kebencian, kesenangan dan kesakitan, himpunan tubuh, kesedaran di dalamnya dan keteguhan yang menampung: inilah medan, yang dihuraikan secara ringkas bersama perubahan-perubahannya.",
+      "after": "Keinginan dan rasa tidak suka, kesenangan dan kesakitan, himpunan tubuh, kesedaran di dalamnya dan keteguhan yang menampung: inilah medan, yang dihuraikan secara ringkas bersama perubahan-perubahannya.",
+      "reason": "13.7 aversion is not restricted to intense hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.7 Huraian",
+      "before": "Keinginan, kebencian, kesenangan dan kesakitan ialah perubahan-perubahan medan. Himpunan tubuh, fungsi kesedarannya dan keteguhan yang menampungnya juga tergolong dalam huraian ini. Dengan itu Krishna memasukkan kehidupan fizikal dan mental ke dalam medan. Keadaan-keadaan yang berubah ini dibezakan daripada pengetahui yang sifatnya sedang dijelaskan oleh bab ini.",
+      "after": "Keinginan, rasa tidak suka, kesenangan dan kesakitan ialah perubahan-perubahan medan. Himpunan tubuh, fungsi kesedarannya dan keteguhan yang menampungnya juga tergolong dalam huraian ini. Dengan itu Krishna memasukkan kehidupan fizikal dan mental ke dalam medan. Keadaan-keadaan yang berubah ini dibezakan daripada pengetahui yang sifatnya sedang dijelaskan oleh bab ini.",
+      "reason": "13.7 retain the broader aversion in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.10 Makna",
+      "before": "Ketidakterikatan, bebas daripada kebergantungan posesif kepada anak, pasangan, rumah dan seumpamanya, serta fikiran yang sentiasa seimbang apabila peristiwa yang diingini atau tidak diingini berlaku—",
+      "after": "Ketidakterikatan, bebas daripada kelekatan posesif kepada anak, pasangan, rumah dan seumpamanya, serta fikiran yang sentiasa seimbang apabila peristiwa yang diingini atau tidak diingini berlaku—",
+      "reason": "13.10 possessive clinging is attachment, rather than necessarily dependence on the family or home.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.11 Makna",
+      "before": "Pengabdian yang tidak berbelah bahagi kepadaku melalui yoga yang tidak terbahagi, kecenderungan kepada tempat-tempat terpencil, dan kurangnya keseronokan dalam perhimpunan sosial yang sesak—",
+      "after": "Pengabdian yang tidak menyimpang kepadaku melalui yoga yang tidak terbahagi, kecenderungan kepada tempat-tempat terpencil, dan kurangnya keseronokan dalam perhimpunan sosial yang sesak—",
+      "reason": "13.11 unswerving qualifies devotion; the following yoga independently remains undivided.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.11 Huraian",
+      "before": "Pengabdian yang tidak berbelah bahagi kepada Krishna dimasukkan dalam huraian tentang pengetahuan. Pengabdian itu tidak terbahagi, ditujukan kepadanya tanpa objek lain. Kecenderungan kepada tempat terpencil dan kurangnya keseronokan dalam perhimpunan ramai mengiringinya. Ayat ini menempatkan pengabdian, kesendirian dan penarikan diri daripada orang ramai antara disiplin-disiplin sang pencari.",
+      "after": "Pengabdian yang tidak menyimpang kepada Krishna dimasukkan dalam huraian tentang pengetahuan. Pengabdian itu tidak terbahagi, ditujukan kepadanya tanpa objek lain. Kecenderungan kepada tempat terpencil dan kurangnya keseronokan dalam perhimpunan ramai mengiringinya. Ayat ini menempatkan pengabdian, kesendirian dan penarikan diri daripada orang ramai antara disiplin-disiplin sang pencari.",
+      "reason": "13.11 preserve unswerving devotion alongside its separately stated exclusive, undivided object.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.12 Huraian",
+      "before": "Senarai itu berakhir dengan ketekunan dalam pengetahuan tentang diri dan pemahaman terhadap tujuan pengetahuan tentang realiti. Krishna menyebut seluruh senarai yang bermula pada 13.8 sebagai “pengetahuan,” dan menyebut apa yang bertentangan dengannya sebagai kejahilan. Sifat-sifat dan disiplin-disiplin ini dinamakan pengetahuan kerana ia menyediakan dan menampung kesedaran diri serta pembebasannya.",
+      "after": "Senarai itu berakhir dengan ketekunan dalam pengetahuan tentang diri dan pemahaman terhadap tujuan pengetahuan tentang realiti. Krishna menyebut seluruh senarai yang bermula pada 13.8 sebagai “pengetahuan,” dan menyebut apa yang bertentangan dengannya sebagai kejahilan. Sifat-sifat dan disiplin-disiplin ini dinamakan pengetahuan kerana ia menyediakan dan menampung kesedaran akan hakikat diri serta pembebasannya.",
+      "reason": "13.12 realisation of the self means awareness of its reality, rather than ordinary self-consciousness alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.18 Huraian",
+      "before": "Realiti yang dihuraikan ialah cahaya bagi segala cahaya, melampaui kegelapan. Krishna menamakannya sebagai pengetahuan, objek pengetahuan dan matlamat yang dicapai melalui pengetahuan. Ia bertapak di dalam hati setiap orang. Ayat ini menyatukan sumber penerangan, cara mengetahui dan objek muktamad yang perlu direalisasikan dalam realiti yang sama.",
+      "after": "Realiti yang dihuraikan ialah cahaya bagi segala cahaya, melampaui kegelapan. Krishna menamakannya sebagai pengetahuan, objek pengetahuan dan matlamat yang dicapai melalui pengetahuan. Ia bertapak di dalam hati setiap orang. Ayat ini menyatukan sumber penerangan, cara mengetahui dan objek muktamad yang perlu dikenali hakikatnya dalam realiti yang sama.",
+      "reason": "13.18 realised means apprehended, rather than making an object actual.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.19 Huraian",
+      "before": "Krishna menghimpunkan ajaran terdahulu di bawah medan, pengetahuan dan yang dapat diketahui. Medan merangkumi keadaan tubuh dan mental; pengetahuan merangkumi disiplin yang membawa kepada realisasi; yang dapat diketahui ialah realiti yang dihuraikan sebagai Brahman. Pengabdinya yang memahami hal ini menjadi layak mencapai keadaannya. Oleh itu, pengabdian dan pengetahuan digabungkan dalam hasil yang dinyatakan.",
+      "after": "Krishna menghimpunkan ajaran terdahulu di bawah medan, pengetahuan dan yang dapat diketahui. Medan merangkumi keadaan tubuh dan mental; pengetahuan merangkumi disiplin yang membawa kepada kesedaran akan hakikat diri; yang dapat diketahui ialah realiti yang dihuraikan sebagai Brahman. Pengabdinya yang memahami hal ini menjadi layak mencapai keadaannya. Oleh itu, pengabdian dan pengetahuan digabungkan dalam hasil yang dinyatakan.",
+      "reason": "13.19 realisation is knowing the self, not producing a reality.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.22 Huraian",
+      "before": "Roh mengalami sifat-sifat alam melalui kehadirannya dalam alam. Keterikatan kepada sifat-sifat tersebut menyebabkan kelahiran dalam rahim yang baik dan yang jahat. Ayat ini memberikan huraian langsung tentang kelahiran semula: pergaulan dan keterikatan mengikat diri sedar kepada penjelmaan berturut-turut, yang keadaannya berbeza mengikut keterikatan itu. Pengetahuan tentang roh dan alam seterusnya dikatakan menamatkan kelahiran selanjutnya.",
+      "after": "Roh mengalami sifat-sifat alam melalui kehadirannya dalam alam. Keterikatan kepada sifat-sifat tersebut menyebabkan kelahiran dalam rahim yang baik dan yang jahat. Ayat ini memberikan huraian langsung tentang kelahiran semula: perkaitan dan keterikatan mengikat diri sedar kepada penjelmaan berturut-turut, yang keadaannya berbeza mengikut keterikatan itu. Pengetahuan tentang roh dan alam seterusnya dikatakan menamatkan kelahiran selanjutnya.",
+      "reason": "13.22 association with qualities is not restricted to social intercourse.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.25 Huraian",
+      "before": "Krishna menamakan tiga pendekatan untuk melihat diri: meditasi, pengetahuan pembezaan dan disiplin tindakan. Meditasi melihat diri di dalam batin; *sankhya-yoga* berjalan melalui pengetahuan tentang pembezaan antara diri dan alam; *karma-yoga* berjalan melalui tindakan yang berdisiplin. Ayat ini mengiktiraf semuanya sebagai cara-cara berbeza yang melaluinya diri direalisasikan.",
+      "after": "Krishna menamakan tiga pendekatan untuk melihat diri: meditasi, pengetahuan pembezaan dan disiplin tindakan. Meditasi melihat diri di dalam batin; *sankhya-yoga* berjalan melalui pengetahuan tentang pembezaan antara diri dan alam; *karma-yoga* berjalan melalui tindakan yang berdisiplin. Ayat ini mengiktiraf semuanya sebagai cara-cara berbeza yang melaluinya hakikat diri disedari.",
+      "reason": "13.25 realising the self is recognition, not bringing the self into existence.",
+      "occurrences": 1
+    },
+    {
+      "section": "13.35 Makna",
+      "before": "Mereka yang mengetahui, melalui mata pengetahuan, pembezaan antara medan dan pengetahui, serta pelepasan daripada alam makhluk-makhluk, mencapai yang tertinggi.",
+      "after": "Mereka yang mengetahui, melalui mata pengetahuan, pembezaan antara medan dan pengetahui, serta pelepasan daripada prakriti makhluk-makhluk, mencapai yang tertinggi.",
+      "reason": "13.35 nature of beings refers to prakriti, not an added realm inhabited by beings; prakriti is already explicitly defined at13.20.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XIII.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xiii).",
+      "reason": "Retain English original authorship and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL35 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–35, and all3 complete Sources. Source English and Malay unchanged; exact nonoverlapping paragraph corrections held unapplied. No verified count or release advancement.",
+    "Complete introduction preserves BODYfield/constituents/knowledgequalities/BRAHMAN/nature/EXPERIENCER/liberation/natureACTS versusSELFNEITHERACTSNORSTAINED. Intro PERSON retained distinctly from verse SPIRIT. Explicit openingArjuna13.1/count35/othereditionsOMITorUNNUMBERquestion/Krishna13.1/ALLlaterreferencesONELOWER allcorrect unchanged.13.1 threePAIRS notassumedIDENTICAL/experienceconditionsEXPERIENCER/fieldKNOWER/knowledgeOBJECT/distinctionsLIBERATION;13.2 bodyFIELD/consciousSELFknower/ALLsensationsactionsCHANGESknown;13.3 KrishnaALSOEVERYFIELD/knowledgeDEFINITION/Shankara ONESELFappearingdistinctBODYlimits versusRamanuja REALindividualselvesDISTINCTfromLord whoknowsGOVERNSall;13.4 briefNATURECHANGESORIGINS/WHATarisesFROMWHAT/KNOWERidentityPOWERS;13.5 SAGESMANYways/SEPARATEhymns/REASONEDBRAHMANformulations andBrahmaSutrasidentification expresslyFURTHERinterpretivequestion. No commentator position collapsed.",
+    "13.6–12 retain FIVEgreatelements/EGO/UNDERSTANDING/UNMANIFEST/TENsenses(5perception5action)/ONE MIND/FIVEobjects, mentalfacultiesNATUREnotKNOWER; DESIREandAVERSIONbroaderthanHATRED/pleasurePAIN/BODILYaggregate/CONSCIOUSfunction/SUSTAININGresolve/FIELDwithMODIFICATIONS; ALLhumilityNOpretence/NONINJURY/patienceSTRAIGHTFORWARD/serviceTEACHER/PURITYsteadinessSELFRESTRAINT, dispassionSENSEobjects/NOEGOclaimI/REPEATEDbirthDEATHoldageDISEASE sufferingLIMITATIONS, NONATTACHMENT/possessiveCLINGINGnotdependence toCHILDRENSPOUSEHOME/etc/DESIREDorUNDESIRED SAMEevenmind; UNSWERVINGDEVOTION separatelyUNDIVIDEDyoga/NOOTHEROBJECT/secludedplaces/LITTLEdelightCROWDEDSOCIALgatherings, CONSTANCYselfKNOWLEDGE/insightPURPOSEknowledgeREALITY/WHOLElistKNOWLEDGE/contraryIGNORANCE/preparationANDsustainingrealisation+LIBERATION. No moderation-only or modern ethical qualification added.",
+    "13.13–19 retain KNOWABLEknowledgeIMMORTALITY/BEGINNINGLESSSUPREMEBRAHMAN/NEITHERsatNORasat notchangingobjectdefinition andDIFFERENTanadimatparamgrammaticalreadings/SUPREMEBRAHMANorRELATIONtoKrishna, ALLhandsFEETeyesHEADSmouthsEARS EVERYWHERE/encompassWHOLEWORLD/noSINGLEBODYlimit; senseFUNCTIONS yetNOSENSES/sustainsALLyetUNATTACHED/experiencesQUALITIESyetFREE, OUTSIDEandINSIDEALL/movingUNMOVING/SUBTLEdifficult/FARandVERYNEAR, UNDIVIDEDASIFdivided/sustainerABSORBERsourceRENEWAL, LIGHTevenLIGHTS/BEYONDDARKNESS/KNOWLEDGE+OBJECT+GOAL/EVERYONEheart andrealisationAPPREHENSIONnotactualproduction, briefFIELDKNOWLEDGEKNOWABLEsummary/devoteeUNDERSTANDS becomesFITtoattainMYstate. Generic reality not forcibly made a Person; figurative heart remains hati, not copied anatomical8.12 fix.",
+    "13.20–27 retain BOTHNATUREANDSPIRITBEGINNINGLESS/prakritiPURUSHA/changesQUALITIESfromNATURE/conjunctionembodiment, NATUREcauseEFFECTSANDINSTRUMENTS versusSPIRITPLEASUREPAINEXPERIENCER, SPIRITinNATURE/QUALITIESattachmentcausesFAVOURABLEUNFAVOURABLEwombs Meaning andGOOD EVILwombs Explanation/associationnotonlysocialintercourse/repeatedEMBODIMENT/knowledgeENDSbirth, ALLsix13.23titles witnessPERMITTERsustainerEXPERIENCERgreatLORDsupremeSELF/Shankara SUPREMESELF versusRamanuja INDIVIDUALSELF superiorGOVERNSBODY SENSESMIND explicitlydistinguished,13.24 knowingSPIRITNATUREQUALITIES endsbirthWHATEVERmannerofLIFE/knowledgeSUFFICIENT noaddedconductcondition, THREE13.25approaches MEDITATIONbySELFwithinSELF/discriminatingKNOWLEDGEofSELF-NATURE distinction/ACTIONdiscipline (realisationrecognitionnotcreation), OTHERShearingTHENworship/DEVOTIONtowhatHEARD/theyTOObeyondDEATH, ALLbeingsMOVINGorUNMOVING FIELDKNOWERconjunction appliesUNIVERSALLY.",
+    "13.28–35 retain supremeLORDEQUALinALL/UNDYINGinDYING/TRULYSEES alreadycorrectnotlocativeintruth, LORD EVERYWHERE/noSELFHARMthroughSELF/ignoranceBODILYidentification/mortalBONDAGE/errorREMOVAL/HIGHESTGOAL, ALLACTIONSbyNATUREALONE/SELFNONAGENT andbodilysensoryMENTALoperations versusconsciousKNOWER/NOselfperformance, SEPARATEbeings RESTONE/EXPANSIONfromTHATALONE/attainBRAHMAN/undividedrealityDIVIDEDbeingsCOMMONground, BEGINNINGLESSGUNAFREE IMPERISHABLESUPREMESELF/PRESENTBODYyetNEITHERACTSNORSTAINED andSPACEcomparisonSUBTLETYALLPERVADINGUNSTAINED, ONEsun WHOLEworld/ONEknower WHOLEfield/illuminationKNOWINGnotcollapseidentity, EYEKNOWLEDGE distinguishesFIELDKNOWER andreleasefromNATUREofBEINGS (prakriti notaddedrealmofbeings)/CONJUNCTIONcausesATTACHMENTANDREPEATEDBIRTH/reachSUPREMEgenericnotaddedPerson.",
+    "All3 fullSources retain pinnedrevision/Devanagari-generatedIAST/localcorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterXIII/publicdomaincomparison/Englishoriginalauthorship/nonreproduction, ShankaraRamanuja DIFFERENTindividualknowing-LORDrelation/local13.1question versusresearchprojectKrishna13.1 ONELOWER. All URLs, citationmarkers, numbers, metadataidentifiers and sourceHash/textSourceHash unchanged. Authoredqueue only; no translationservice, source application or Gitcommit."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

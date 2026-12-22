@@ -1,0 +1,545 @@
+{
+  "language": "ms",
+  "chapter": 18,
+  "versePairs": 78,
+  "comparedVersePairs": 78,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "18.1",
+    "18.2",
+    "18.3",
+    "18.4",
+    "18.5",
+    "18.6",
+    "18.7",
+    "18.8",
+    "18.9",
+    "18.10",
+    "18.11",
+    "18.12",
+    "18.13",
+    "18.14",
+    "18.15",
+    "18.16",
+    "18.17",
+    "18.18",
+    "18.19",
+    "18.20",
+    "18.21",
+    "18.22",
+    "18.23",
+    "18.24",
+    "18.25",
+    "18.26",
+    "18.27",
+    "18.28",
+    "18.29",
+    "18.30",
+    "18.31",
+    "18.32",
+    "18.33",
+    "18.34",
+    "18.35",
+    "18.36",
+    "18.37",
+    "18.38",
+    "18.39",
+    "18.40",
+    "18.41",
+    "18.42",
+    "18.43",
+    "18.44",
+    "18.45",
+    "18.46",
+    "18.47",
+    "18.48",
+    "18.49",
+    "18.50",
+    "18.51",
+    "18.52",
+    "18.53",
+    "18.54",
+    "18.55",
+    "18.56",
+    "18.57",
+    "18.58",
+    "18.59",
+    "18.60",
+    "18.61",
+    "18.62",
+    "18.63",
+    "18.64",
+    "18.65",
+    "18.66",
+    "18.67",
+    "18.68",
+    "18.69",
+    "18.70",
+    "18.71",
+    "18.72",
+    "18.73",
+    "18.74",
+    "18.75",
+    "18.76",
+    "18.77",
+    "18.78"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-18.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-18.md",
+  "englishSha256": "ddb8d31d122bd73a1114fb371685edc55d56697d81a5a7f7af10d4f6cc23cff7",
+  "translationSha256BeforeCorrections": "71f51b8f59a15e61bd165cf15b3a58ebf7f1a4e779450d5a8f4721d42c789c82",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 18: pelepasan, kurnia dan keputusan Arjuna'\nexcerpt: >-\n  Makna asli dan huraian terperinci mengikut konteks bagi kesemua 78 ayat dalam bab penutup Gita.\nscriptureChapterFor: bhagavad-gita\nchapter: 18\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e\nsourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 18: peninggalan, kurnia dan keputusan Arjuna'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian terperinci mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 78 ayat dalam bab penutup Gita.\nscriptureChapterFor: bhagavad-gita\nchapter: 18\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: 457d8668f25a9fe9e1e6a47feb3956a7ed7eb974421805384f298187588fd46e\nsourceHash: ca47e895d5f99ebcaea88b365abba7772a1066d39dc35c2ee06584daf91b2464\n---",
+      "reason": "Use peninggalan for renunciation and pelepasan for relinquishment, keeping the two terms distinct in this chapter. Identify original English authorship and Malay translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Krishna membezakan pelepasan daripada penolakan, menjelaskan sebab-sebab tindakan, serta mengelaskan pengetahuan, tindakan dan pelaku melalui guna. Baginda menghuraikan kewajipan empat varna dan pencapaian Brahman, lalu memerintahkan pengabdian serta perlindungan kepada-Nya. Arjuna menyatakan bahawa dia akan patuh. Sanjaya menutup dengan menegaskan keberuntungan dan kemenangan di mana Krishna dan Arjuna yang memegang busur berada.",
+      "after": "Krishna membezakan peninggalan daripada pelepasan, menjelaskan sebab-sebab tindakan, serta mengelaskan pengetahuan, tindakan dan pelaku melalui guna. Baginda menghuraikan kewajipan empat varna dan pencapaian Brahman, lalu memerintahkan pengabdian serta tindakan berlindung kepada-Nya. Arjuna menyatakan bahawa dia akan patuh. Sanjaya menutup dengan menegaskan keberuntungan dan kemenangan di mana Krishna dan Arjuna yang memegang busur berada.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. Introduction distinguishes renunciation from relinquishment; the definitions identify their different objects. Introduction/18.66 command taking refuge in Krishna, rather than offering protection to him.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan terjemahan teks Sanskrit ke dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang dikaitkan dengan pentafsir yang disebut namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "reason": "Meaning follows approved English rather than an independent direct Sanskrit rendition. Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.1 Makna",
+      "before": "Arjuna berkata: Hrishikesha yang berlengan perkasa, pemusnah Keshi, aku ingin mengetahui kebenaran tentang pelepasan dan penolakan, masing-masing secara berasingan.",
+      "after": "Arjuna berkata: Hrishikesha yang berlengan perkasa, pemusnah Keshi, aku ingin mengetahui kebenaran tentang peninggalan dan pelepasan, masing-masing secara berasingan.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. 18.1 retain two distinct terms in Arjuna’s question.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.1 Huraian",
+      "before": "Arjuna meminta Krishna membezakan *saṃnyāsa*, pelepasan, daripada *tyāga*, penolakan. Dia mahukan makna bagi setiap satunya dinyatakan secara berasingan. Soalan ini kembali kepada isu utama dialog tersebut: apakah yang perlu ditinggalkan apabila seseorang mencari pembebasan melalui pengetahuan, tindakan dan pengabdian.",
+      "after": "Arjuna meminta Krishna membezakan *saṃnyāsa*, peninggalan, daripada *tyāga*, pelepasan. Dia mahukan makna bagi setiap satunya dinyatakan secara berasingan. Soalan ini kembali kepada isu utama dialog tersebut: apakah yang perlu ditinggalkan apabila seseorang mencari pembebasan melalui pengetahuan, tindakan dan pengabdian.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. 18.1 explicitly bind renunciation/peninggalan to samnyasa while tyaga remains relinquishment/pelepasan.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.2 Makna",
+      "before": "Tuhan bersabda: Para terpelajar memahami pelepasan sebagai mengetepikan tindakan yang dilakukan demi hasil yang diingini. Golongan yang bijaksana menghuraikan penolakan sebagai melepaskan buah segala tindakan.",
+      "after": "Tuhan Yang Maha Mulia bersabda: Para terpelajar memahami peninggalan sebagai mengetepikan tindakan yang dilakukan demi hasil yang diingini. Golongan yang bijaksana menghuraikan pelepasan sebagai melepaskan buah segala tindakan.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. 18.2 renunciation abandons actions undertaken for desired results; relinquishment abandons fruits of all actions. 18.2 retain the Blessed qualifier in the speaker title.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.3 Makna",
+      "before": "Sesetengah pemikir mengatakan bahawa tindakan harus ditinggalkan kerana ia mengandungi keburukan. Yang lain mengatakan bahawa korban, pemberian dan pertapaan tidak seharusnya ditinggalkan.",
+      "after": "Sesetengah pemikir mengatakan bahawa tindakan harus ditinggalkan kerana ia mengandungi cela. Yang lain mengatakan bahawa korban, pemberian dan pertapaan tidak seharusnya ditinggalkan.",
+      "reason": "18.3 action carries faults; do not restrict this to moral evil.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.4 Makna",
+      "before": "Dengarkanlah keputusan muktamad-Ku tentang penolakan, wahai yang terunggul antara keturunan Bharata. Penolakan, wahai harimau antara manusia, telah dihuraikan sebagai tiga jenis.",
+      "after": "Dengarkanlah keputusan muktamad-Ku tentang pelepasan, wahai yang terunggul antara keturunan Bharata. Pelepasan, wahai harimau antara manusia, telah dihuraikan sebagai tiga jenis.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.4 Huraian",
+      "before": "Krishna meminta Arjuna mendengar keputusan muktamad-Nya tentang penolakan. Baginda mengumumkan bahawa ia terbahagi kepada tiga jenis. Huraian berikutnya membezakan penolakan tamasik, rajasik dan sattvik berdasarkan khayalan, ketakutan terhadap kesukaran jasmani, dan pelaksanaan kewajipan tanpa keterikatan pada buahnya.",
+      "after": "Krishna meminta Arjuna mendengar keputusan muktamad-Nya tentang pelepasan. Baginda mengumumkan bahawa ia terbahagi kepada tiga jenis. Huraian berikutnya membezakan pelepasan tamasik, rajasik dan sattvik berdasarkan kekeliruan, ketakutan terhadap kesukaran jasmani, dan pelaksanaan kewajipan tanpa keterikatan pada buahnya.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.5 Huraian",
+      "before": "Korban, pemberian dan pertapaan hendaklah dilaksanakan, bukan ditinggalkan. Krishna memberikan kesan penyuciannya sebagai sebab. Ini menjawab perselisihan yang dilaporkan pada 18.3 dengan menegaskan ketiga-tiga amalan ini sebelum menyatakan pada 18.6 penolakan yang patut menyertainya.",
+      "after": "Korban, pemberian dan pertapaan hendaklah dilaksanakan, bukan ditinggalkan. Krishna memberikan kesan penyuciannya sebagai sebab. Ini menjawab perselisihan yang dilaporkan pada 18.3 dengan menegaskan ketiga-tiga amalan ini sebelum menyatakan pada 18.6 pelepasan yang patut menyertainya.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.7 Makna",
+      "before": "Pelepasan tindakan yang ditetapkan adalah tidak wajar. Meninggalkannya kerana khayalan dihuraikan sebagai tamasik.",
+      "after": "Peninggalan tindakan yang ditetapkan adalah tidak wajar. Meninggalkannya kerana kekeliruan dihuraikan sebagai tamasik.",
+      "reason": "18.7 renunciation concerns leaving prescribed actions, not relinquishment of their fruits. Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.7 Huraian",
+      "before": "Meninggalkan tindakan yang ditetapkan kerana khayalan dipanggil penolakan tamasik. Krishna bersabda bahawa meninggalkan tindakan sedemikian adalah tidak wajar. Huraian ini mengenal pasti kedua-dua perkara yang diketepikan—kewajipan yang ditetapkan—dan motif yang terkhayal yang menjadikan peninggalannya bersifat tamasik.",
+      "after": "Meninggalkan tindakan yang ditetapkan kerana kekeliruan dipanggil pelepasan tamasik. Krishna bersabda bahawa meninggalkan tindakan sedemikian adalah tidak wajar. Huraian ini mengenal pasti kedua-dua perkara yang diketepikan—kewajipan yang ditetapkan—dan motif yang terkeliru yang menjadikan peninggalannya bersifat tamasik.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects. 18.7 deluded motive is mistaken understanding rather than trance.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.8 Makna",
+      "before": "Apabila seseorang meninggalkan sesuatu tindakan semata-mata kerana ia menyakitkan, akibat takut akan kesukaran jasmani, orang itu melakukan penolakan rajasik dan tidak memperoleh buah penolakan yang sebenar.",
+      "after": "Apabila seseorang meninggalkan sesuatu tindakan semata-mata kerana ia menyakitkan, akibat takut akan kesukaran jasmani, orang itu melakukan pelepasan rajasik dan tidak memperoleh buah pelepasan yang sebenar.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.8 Huraian",
+      "before": "Penolakan bersifat rajasik apabila seseorang meninggalkan tindakan kerana ia menyakitkan atau membawa kesukaran jasmani. Krishna bersabda bahawa ini tidak menghasilkan buah penolakan. Ketakutan terhadap penderitaan, bukannya kebebasan daripada keterikatan, yang mendorong keengganan untuk melaksanakan tindakan itu.",
+      "after": "Pelepasan bersifat rajasik apabila seseorang meninggalkan tindakan kerana ia menyakitkan atau membawa kesukaran jasmani. Krishna bersabda bahawa ini tidak menghasilkan buah pelepasan. Ketakutan terhadap penderitaan, bukannya kebebasan daripada keterikatan, yang mendorong keengganan untuk melaksanakan tindakan itu.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.9 Makna",
+      "before": "Apabila tindakan yang ditetapkan dilakukan semata-mata kerana ia patut dilakukan, wahai Arjuna, sambil melepaskan keterikatan dan buahnya, penolakan itu dianggap sattvik.",
+      "after": "Apabila tindakan yang ditetapkan dilakukan semata-mata kerana ia patut dilakukan, wahai Arjuna, sambil melepaskan keterikatan dan buahnya, pelepasan itu dianggap sattvik.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.9 Huraian",
+      "before": "Penolakan sattvik terdiri daripada melaksanakan tindakan yang ditetapkan semata-mata kerana ia patut dilakukan, sambil melepaskan keterikatan dan buahnya. Kewajipan tetap dilaksanakan. Apa yang ditinggalkan ialah keterikatan untuk melakukannya demi diri sendiri dan menuntut hasilnya.",
+      "after": "Pelepasan sattvik terdiri daripada melaksanakan tindakan yang ditetapkan semata-mata kerana ia patut dilakukan, sambil melepaskan keterikatan dan buahnya. Kewajipan tetap dilaksanakan. Apa yang ditinggalkan ialah keterikatan untuk melakukannya demi diri sendiri dan menuntut hasilnya.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.10 Huraian",
+      "before": "Orang yang menolak dengan bijaksana, dipenuhi sattva dan bebas daripada keraguan, tidak membenci tindakan yang tidak menyenangkan dan tidak pula melekat pada tindakan yang menyenangkan. Tarikan dan kebencian tidak menentukan kewajipan mana yang diterima. Ini menggambarkan sikap orang yang menolak selepas takrifan penolakan sattvik pada 18.9.",
+      "after": "Orang yang menolak dengan bijaksana, dipenuhi sattva dan bebas daripada keraguan, tidak membenci tindakan yang tidak menyenangkan dan tidak pula melekat pada tindakan yang menyenangkan. Tarikan dan rasa tidak suka tidak menentukan kewajipan mana yang diterima. Ini menggambarkan sikap orang yang melepaskan selepas takrifan pelepasan sattvik pada 18.9.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. 18.10 attraction/aversion is broader than attraction/hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.11 Makna",
+      "before": "Bagi seseorang yang berjasad, adalah mustahil untuk meninggalkan tindakan sepenuhnya. Oleh itu, orang yang melepaskan buah tindakan dipanggil orang yang menolak.",
+      "after": "Bagi seseorang yang berjasad, adalah mustahil untuk meninggalkan tindakan sepenuhnya. Oleh itu, orang yang melepaskan buah tindakan dipanggil orang yang melepaskan.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.11 Huraian",
+      "before": "Krishna bersabda bahawa seseorang yang berjasad tidak dapat meninggalkan setiap tindakan sepenuhnya. Oleh itu, Baginda memanggil orang yang melepaskan buah tindakan sebagai orang yang menolak. Ayat ini menjadikan pelepasan hasil sebagai titik penentu sementara kegiatan jasmani terus berlangsung.",
+      "after": "Krishna bersabda bahawa seseorang yang berjasad tidak dapat meninggalkan setiap tindakan sepenuhnya. Oleh itu, Baginda memanggil orang yang melepaskan buah tindakan sebagai orang yang melepaskan. Ayat ini menjadikan pelepasan hasil sebagai titik penentu sementara kegiatan jasmani terus berlangsung.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.12 Makna",
+      "before": "Buah tindakan ada tiga jenis: tidak diingini, diingini dan bercampur. Selepas mati ia datang kepada mereka yang tidak menolak, tetapi tidak pernah kepada orang yang melepaskan.",
+      "after": "Buah tindakan ada tiga jenis: tidak diingini, diingini dan bercampur. Selepas mati ia datang kepada mereka yang tidak melepaskan, tetapi tidak pernah kepada orang yang melepaskan.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.12 Huraian",
+      "before": "Tindakan mempunyai tiga jenis buah: tidak diingini, diingini dan bercampur. Krishna bersabda bahawa semua ini datang selepas kematian kepada mereka yang tidak menolak, tetapi tidak pernah kepada orang yang melepaskan. Perbezaan ini menyentuh buah karma selepas kematian, dan menyusuli takrifan penolakan pada 18.11.",
+      "after": "Tindakan mempunyai tiga jenis buah: tidak diingini, diingini dan bercampur. Krishna bersabda bahawa semua ini datang selepas kematian kepada mereka yang tidak melepaskan, tetapi tidak pernah kepada orang yang melepaskan. Perbezaan ini menyentuh buah karma selepas kematian, dan menyusuli takrifan pelepasan pada 18.11.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.14 Huraian",
+      "before": "Lima sebab itu ialah asas jasmani, pelaku, alat seperti pancaindera, pelbagai usaha termasuk fungsi nafas hayat, dan faktor ketuhanan. *Daiva* dijelaskan dalam ulasan melalui kuasa ketuhanan yang memelihara atau pemerintahan Tuhan. Senarai ini menyediakan penolakan Krishna terhadap Diri semata-mata sebagai satu-satunya sebab tindakan. [3]",
+      "after": "Lima sebab itu ialah asas jasmani, pelaku, alat seperti pancaindera, pelbagai usaha termasuk fungsi nafas hayat, dan faktor ketuhanan. *Daiva* dijelaskan dalam ulasan melalui kuasa ketuhanan yang mengawal atau pemerintahan Tuhan. Senarai ini menyediakan penolakan Krishna terhadap Diri semata-mata sebagai satu-satunya sebab tindakan. [3]",
+      "reason": "18.14 presiding divine powers govern rather than merely nourish or sustain.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.17 Huraian",
+      "before": "Krishna bersabda bahawa orang tanpa tuntutan keakuan dan dengan pemahaman yang tidak ternoda tidak membunuh dan tidak terikat, walaupun ketika membunuh orang-orang ini. Shankara menjelaskannya melalui ketiadaan keagenan mutlak Diri; Ramanuja menjelaskan keagenan individu sebagai bergantung kepada Tuhan yang bersemayam di dalam. Pernyataan ini menyentuh kedua-dua pembunuhan dan ketiadaan ikatan karma. [3]",
+      "after": "Krishna bersabda bahawa orang tanpa tuntutan keakuan dan dengan pemahaman yang tidak ternoda tidak membunuh dan tidak terikat, walaupun ketika membunuh orang-orang ini. Shankara menjelaskannya melalui ketiadaan keagenan Diri pada peringkat hakikat tertinggi; Ramanuja menjelaskan keagenan individu sebagai bergantung kepada Tuhan yang bersemayam di dalam. Pernyataan ini menyentuh kedua-dua pembunuhan dan ketiadaan ikatan karma. [3]",
+      "reason": "18.17 Shankara asserts ultimate non-agency, not merely absence of absolute agency while leaving a lesser agency at the same level.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.23 Makna",
+      "before": "Tindakan yang ditetapkan, bebas daripada keterikatan, dilakukan tanpa tarikan atau kebencian oleh seseorang yang tidak mencari buahnya, dipanggil sattvik.",
+      "after": "Tindakan yang ditetapkan, bebas daripada keterikatan, dilakukan tanpa tarikan atau rasa tidak suka oleh seseorang yang tidak mencari buahnya, dipanggil sattvik.",
+      "reason": "18.23 Meaning aversion is not restricted to hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.23 Huraian",
+      "before": "Tindakan sattvik ialah kewajipan yang ditetapkan yang dilakukan tanpa keterikatan, tarikan, kebencian atau keinginan terhadap buahnya. Krishna menamakan kedua-dua jenis perbuatan dan sikap pelakunya. Ini menerapkan ajaran penolakan terdahulu kepada pengelasan tindakan itu sendiri.",
+      "after": "Tindakan sattvik ialah kewajipan yang ditetapkan yang dilakukan tanpa keterikatan, tarikan, rasa tidak suka atau keinginan terhadap buahnya. Krishna menamakan kedua-dua jenis perbuatan dan sikap pelakunya. Ini menerapkan ajaran pelepasan terdahulu kepada pengelasan tindakan itu sendiri.",
+      "reason": "Relinquishment and its practitioners release rather than refuse. Preserve literal rejection/refusal elsewhere; the first definitions separately distinguish samnyasa and tyaga. 18.23 Explanation retains the same broader aversion.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.25 Makna",
+      "before": "Tindakan yang dilakukan kerana khayalan, tanpa mengambil kira akibatnya, kerugian, kecederaan atau keupayaan seseorang, dipanggil tamasik.",
+      "after": "Tindakan yang dilakukan kerana kekeliruan, tanpa mengambil kira akibatnya, kerugian, kecederaan atau keupayaan seseorang, dipanggil tamasik.",
+      "reason": "Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.25 Huraian",
+      "before": "Tindakan tamasik dilakukan dalam khayalan tanpa mempertimbangkan akibatnya, kerugian, kecederaan atau keupayaan pelaku. Krishna menyenaraikan perkara yang gagal dipertimbangkan oleh pelaku sebelum bertindak. Khayalan dan pengabaian kesan usaha ini mengenal pasti tindakan tersebut sebagai tamasik.",
+      "after": "Tindakan tamasik dilakukan dalam kekeliruan tanpa mempertimbangkan akibatnya, kerugian, kecederaan atau keupayaan pelaku. Krishna menyenaraikan perkara yang gagal dipertimbangkan oleh pelaku sebelum bertindak. Kekeliruan dan pengabaian kesan usaha ini mengenal pasti tindakan tersebut sebagai tamasik.",
+      "reason": "Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects. Retain mistaken understanding at sentence openings.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.26 Makna",
+      "before": "Pelaku yang bebas daripada keterikatan dan bermegah-megah kerana keakuan, dikurniakan ketabahan dan semangat, serta tidak berubah oleh kejayaan atau kegagalan dipanggil sattvik.",
+      "after": "Pelaku yang bebas daripada keterikatan dan sikap bermegah-megah kerana keakuan, dikurniakan ketabahan dan semangat, serta tidak berubah oleh kejayaan atau kegagalan dipanggil sattvik.",
+      "reason": "18.26 make freedom from BOTH attachment and egoistic boasting explicit, avoiding a positive verb asserting boasting.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.26 Huraian",
+      "before": "Pelaku sattvik bebas daripada keterikatan dan bermegah kerana keakuan, bertekun dengan penuh semangat dan kekal tidak berubah oleh kejayaan atau kegagalan. Sifat-sifat ini menggambarkan pelaku, menyusuli pengelasan tindakan pada 18.23–25. Ketidaklekat dan ketenangan fikiran dinyatakan bersama ketabahan dan tenaga.",
+      "after": "Pelaku sattvik bebas daripada keterikatan dan sikap bermegah kerana keakuan, bertekun dengan penuh semangat dan kekal tidak berubah oleh kejayaan atau kegagalan. Sifat-sifat ini menggambarkan pelaku, menyusuli pengelasan tindakan pada 18.23–25. Ketidaklekat dan ketenangan fikiran dinyatakan bersama ketabahan dan tenaga.",
+      "reason": "18.26 retain freedom from boasting in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.27 Makna",
+      "before": "Pelaku yang terikat, mencari buah tindakan, tamak, suka mencederakan dan tidak suci, serta dikuasai kegembiraan dan kesedihan dihuraikan sebagai rajasik.",
+      "after": "Pelaku yang terikat, mencari buah tindakan, tamak, memudaratkan dan tidak suci, serta dikuasai kegembiraan dan kesedihan dihuraikan sebagai rajasik.",
+      "reason": "18.27 injurious describes causing harm, without additionally claiming enjoyment of inflicting physical injury.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.27 Huraian",
+      "before": "Pelaku rajasik terikat, mencari buahnya, tamak, suka mencederakan dan tidak suci, serta bersilih ganti antara kegembiraan dan kesedihan. Krishna menggabungkan keinginan terhadap hasil dengan sifat-sifat kelakuan dan tindak balas ini. Huraian ini bertentangan dengan pelaku yang tidak terikat dan tenang fikirannya pada 18.26.",
+      "after": "Pelaku rajasik terikat, mencari buahnya, tamak, memudaratkan dan tidak suci, serta bersilih ganti antara kegembiraan dan kesedihan. Krishna menggabungkan keinginan terhadap hasil dengan sifat-sifat kelakuan dan tindak balas ini. Huraian ini bertentangan dengan pelaku yang tidak terikat dan tenang fikirannya pada 18.26.",
+      "reason": "18.27 injurious describes causing harm, without additionally claiming enjoyment of inflicting physical injury.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.39 Makna",
+      "before": "Kebahagiaan yang mengkhayalkan diri pada permulaan dan sepanjang kelangsungannya, timbul daripada tidur, kemalasan dan kelalaian, dipanggil tamasik.",
+      "after": "Kebahagiaan yang mengelirukan diri pada permulaan dan sepanjang kelangsungannya, timbul daripada tidur, kemalasan dan kelalaian, dipanggil tamasik.",
+      "reason": "18.39 tamasic happiness deludes rather than necessarily causing imagination or intoxication.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.39 Huraian",
+      "before": "Kebahagiaan tamasik mengkhayalkan diri dari permulaan dan sepanjang kelangsungannya. Ia timbul daripada tidur, kemalasan dan kelalaian. Krishna melengkapkan pengelasan ini dengan membezakan khayalan yang berterusan ini daripada permulaan dan kesudahan yang berubah-ubah bagi kebahagiaan sattvik dan rajasik.",
+      "after": "Kebahagiaan tamasik mengelirukan diri dari permulaan dan sepanjang kelangsungannya. Ia timbul daripada tidur, kemalasan dan kelalaian. Krishna melengkapkan pengelasan ini dengan membezakan kekeliruan yang berterusan ini daripada permulaan dan kesudahan yang berubah-ubah bagi kebahagiaan sattvik dan rajasik.",
+      "reason": "Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects. 18.39 tamasic happiness deludes rather than necessarily causing imagination or intoxication.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.42 Makna",
+      "before": "Ketenangan, pengekangan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman yang direalisasikan dan kepercayaan pada ajaran suci ialah kerja brahmin yang timbul daripada sifat semula jadi.",
+      "after": "Ketenangan, pengekangan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman melalui pengalaman langsung dan kepercayaan pada ajaran suci ialah kerja brahmin yang timbul daripada sifat semula jadi.",
+      "reason": "18.42 realised understanding is experiential understanding, not understanding made actual.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.42 Huraian",
+      "before": "Kerja brahmin merangkumi ketenangan, pengawalan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman yang direalisasikan dan keyakinan pada ajaran suci. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi brahmin. *Jñāna* dan *vijñāna* membezakan pengetahuan daripada pemahaman yang direalisasikan; *āstikya* menamakan pengakuan terhadap ajaran suci.",
+      "after": "Kerja brahmin merangkumi ketenangan, pengawalan pancaindera, pertapaan, kesucian, kesabaran, kelurusan, pengetahuan, pemahaman melalui pengalaman langsung dan keyakinan pada ajaran suci. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi brahmin. *Jñāna* dan *vijñāna* membezakan pengetahuan daripada pemahaman melalui pengalaman langsung; *āstikya* menamakan pengakuan terhadap ajaran suci.",
+      "reason": "18.42 realised understanding is experiential understanding, not understanding made actual.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.43 Makna",
+      "before": "Keberanian, semangat, ketabahan, kecekapan, tidak berundur dari medan perang, kemurahan hati dan keupayaan memerintah ialah kerja kshatriya yang timbul daripada sifat semula jadi.",
+      "after": "Keberanian, tenaga, ketabahan, kecekapan, tidak berundur dari medan perang, kemurahan hati dan keupayaan memerintah ialah kerja kshatriya yang timbul daripada sifat semula jadi.",
+      "reason": "18.43 vigour is energy rather than enthusiasm alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.43 Huraian",
+      "before": "Kerja kshatriya merangkumi keberanian, semangat, ketabahan, kecekapan, keengganan berundur dari medan perang, kemurahan hati dan keupayaan memerintah. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi kshatriya. Tidak melarikan diri dalam pertempuran merupakan bahagian yang jelas daripada kewajipan varna yang dianggotai Arjuna.",
+      "after": "Kerja kshatriya merangkumi keberanian, tenaga, ketabahan, kecekapan, keengganan berundur dari medan perang, kemurahan hati dan keupayaan memerintah. Krishna menghuraikan semua ini sebagai timbul daripada sifat semula jadi kshatriya. Tidak melarikan diri dalam pertempuran merupakan bahagian yang jelas daripada kewajipan varna yang dianggotai Arjuna.",
+      "reason": "18.43 retain vigour in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.49 Makna",
+      "before": "Dengan pemahaman yang tidak terikat di mana-mana, menguasai diri dan bebas daripada keinginan, seseorang mencapai melalui pelepasan kesempurnaan tertinggi kebebasan daripada tindakan.",
+      "after": "Dengan pemahaman yang tidak terikat di mana-mana, menguasai diri dan bebas daripada keinginan, seseorang mencapai melalui peninggalan kesempurnaan tertinggi kebebasan daripada tindakan.",
+      "reason": "18.49 renunciation is distinct from the relinquishment terminology of the first definitions.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.49 Huraian",
+      "before": "Krishna menghuraikan kesempurnaan tertinggi kebebasan daripada tindakan, yang dicapai melalui pelepasan. Syaratnya ialah pemahaman yang tidak terikat di mana-mana, penguasaan diri dan ketiadaan keinginan. *Naiṣkarmya-siddhi* menamakan kesempurnaan ini, yang membawa kepada huraian berikutnya tentang pencapaian Brahman.",
+      "after": "Krishna menghuraikan kesempurnaan tertinggi kebebasan daripada tindakan, yang dicapai melalui peninggalan. Syaratnya ialah pemahaman yang tidak terikat di mana-mana, penguasaan diri dan ketiadaan keinginan. *Naiṣkarmya-siddhi* menamakan kesempurnaan ini, yang membawa kepada huraian berikutnya tentang pencapaian Brahman.",
+      "reason": "18.49 renunciation is distinct from the relinquishment terminology of the first definitions.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.50 Huraian",
+      "before": "Krishna menjanjikan huraian ringkas tentang bagaimana orang yang telah mencapai kesempurnaan memperoleh Brahman. Baginda memanggil ini puncak tertinggi pengetahuan. Tiga ayat berikutnya menggariskan disiplin dan pelepasan yang melaluinya seseorang menjadi layak untuk bertapak dalam Brahman.",
+      "after": "Krishna menjanjikan huraian ringkas tentang bagaimana orang yang telah mencapai kesempurnaan memperoleh Brahman. Baginda memanggil ini puncak tertinggi pengetahuan. Tiga ayat berikutnya menggariskan disiplin dan peninggalan yang melaluinya seseorang menjadi layak untuk bertapak dalam Brahman.",
+      "reason": "18.50 retain renunciations alongside disciplines.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.51 Makna",
+      "before": "Dikurniakan pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan mengetepikan tarikan serta kebencian—",
+      "after": "Dikurniakan pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan mengetepikan tarikan serta rasa tidak suka—",
+      "reason": "18.51 attraction and aversion remain distinct from an additional claim about hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.51 Huraian",
+      "before": "Pengamal mempunyai pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan meninggalkan tarikan serta kebencian. Ini memulakan huraian yang bersambung hingga 18.53. Disiplin yang dinamakan menyentuh pemahaman, pengekangan diri dan penarikan diri daripada objek pancaindera.",
+      "after": "Pengamal mempunyai pemahaman yang disucikan, menguasai diri melalui ketabahan, melepaskan objek pancaindera seperti bunyi, dan meninggalkan tarikan serta rasa tidak suka. Ini memulakan huraian yang bersambung hingga 18.53. Disiplin yang dinamakan menyentuh pemahaman, pengekangan diri dan penarikan diri daripada objek pancaindera.",
+      "reason": "18.51 attraction and aversion remain distinct from an additional claim about hatred.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.52 Makna",
+      "before": "—sering berada dalam kesunyian, makan sedikit, mengawal pertuturan, jasad dan fikiran, sentiasa tekun pada yoga meditasi dan berpegang teguh pada ketidakbernafsuan—",
+      "after": "—sering berada dalam kesunyian, makan sedikit, mengawal pertuturan, jasad dan fikiran, sentiasa tekun pada yoga meditasi dan berpegang teguh pada ketidakterikatan—",
+      "reason": "18.52 dispassion is broad detachment rather than mere absence of appetite or sexual desire.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.52 Huraian",
+      "before": "Pengamal hidup dalam kesunyian, makan sedikit, mengekang pertuturan, jasad dan fikiran, kekal tekun pada meditasi, dan mengamalkan ketidakbernafsuan. Ini ialah syarat kehidupan dan amalan yang ditambahkan pada huraian yang dimulakan pada 18.51. Semua ini meneruskan huraian tentang menjadi layak untuk bertapak dalam Brahman.",
+      "after": "Pengamal hidup dalam kesunyian, makan sedikit, mengekang pertuturan, jasad dan fikiran, kekal tekun pada meditasi, dan mengamalkan ketidakterikatan. Ini ialah syarat kehidupan dan amalan yang ditambahkan pada huraian yang dimulakan pada 18.51. Semua ini meneruskan huraian tentang menjadi layak untuk bertapak dalam Brahman.",
+      "reason": "18.52 dispassion is broad detachment rather than mere absence of appetite or sexual desire.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.54 Huraian",
+      "before": "Orang yang bertapak dalam Brahman berada dalam ketenangan, tidak berduka dan tidak berkeinginan, serta memandang semua makhluk dengan saksama. Krishna bersabda bahawa orang sedemikian mencapai pengabdian tertinggi kepada-Nya. Ayat ini menghubungkan keadaan realisasi Brahman dengan pencapaian pengabdian yang tertinggi.",
+      "after": "Orang yang bertapak dalam Brahman berada dalam ketenangan, tidak berduka dan tidak berkeinginan, serta memandang semua makhluk dengan saksama. Krishna bersabda bahawa orang sedemikian mencapai pengabdian tertinggi kepada-Nya. Ayat ini menghubungkan keadaan kesedaran akan hakikat Brahman dengan pencapaian pengabdian yang tertinggi.",
+      "reason": "18.54 realisation of Brahman is recognition rather than producing Brahman.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.55 Makna",
+      "before": "Melalui pengabdian, seseorang benar-benar mengenali-Ku—siapa Aku dan betapa agungnya Aku. Kemudian, setelah mengenali-Ku dalam kebenaran, seseorang memasuki-Ku sesudah itu.",
+      "after": "Melalui pengabdian, seseorang benar-benar mengenali-Ku—siapa Aku dan betapa agungnya Aku. Kemudian, setelah benar-benar mengenali-Ku, seseorang memasuki-Ku sesudah itu.",
+      "reason": "18.55 in truth qualifies knowing rather than a location within truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.55 Huraian",
+      "before": "Melalui pengabdian, seseorang mengenali Krishna dalam kebenaran—kedua-dua siapa Baginda dan keagungan-Nya. Setelah mengenali-Nya dengan cara ini, seseorang memasuki-Nya. Ayat ini menyatakan urutan pengabdian, pengetahuan sebenar dan kemasukan ke dalam Krishna, meneruskan janji pengabdian tertinggi pada 18.54.",
+      "after": "Melalui pengabdian, seseorang benar-benar mengenali Krishna—kedua-dua siapa Baginda dan keagungan-Nya. Setelah mengenali-Nya dengan cara ini, seseorang memasuki-Nya. Ayat ini menyatakan urutan pengabdian, pengetahuan sebenar dan kemasukan ke dalam Krishna, meneruskan janji pengabdian tertinggi pada 18.54.",
+      "reason": "18.55 retain true knowing in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.56 Huraian",
+      "before": "Krishna bersabda bahawa walaupun seseorang yang terus melakukan segala tindakan mencapai keadaan yang kekal dan tidak binasa dengan berlindung kepada-Nya. Pencapaian itu datang melalui kurnia-Nya. Ini meletakkan perlindungan dan kurnia di tengah-tengah janji sambil mengekalkan pelaksanaan tindakan secara jelas.",
+      "after": "Krishna bersabda bahawa seseorang mencapai keadaan yang kekal dan tidak binasa dengan berlindung kepada-Nya, sekalipun dia terus melakukan segala tindakan. Pencapaian itu datang melalui kurnia-Nya. Ini meletakkan perlindungan dan kurnia di tengah-tengah janji sambil mengekalkan pelaksanaan tindakan secara jelas.",
+      "reason": "18.56 retain the complete concession: attainment through refuge even while continuing all actions.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.60 Makna",
+      "before": "Terikat oleh kerjamu sendiri yang timbul daripada sifat semula jadimu, wahai putera Kunti, engkau akan melakukan walaupun tanpa rela apa yang, kerana khayalan, kini tidak ingin engkau lakukan.",
+      "after": "Terikat oleh kerjamu sendiri yang timbul daripada sifat semula jadimu, wahai putera Kunti, engkau akan melakukan walaupun tanpa rela apa yang, kerana kekeliruan, kini tidak ingin engkau lakukan.",
+      "reason": "Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.60 Huraian",
+      "before": "Arjuna terikat oleh kerja yang timbul daripada sifat semula jadinya sendiri. Krishna bersabda bahawa dia akan melaksanakan, walaupun tanpa rela, apa yang kini ditolaknya kerana khayalan. Ayat ini meneruskan penegasan 18.59 bahawa sifat semula jadinya akan memaksanya untuk berperang.",
+      "after": "Arjuna terikat oleh kerja yang timbul daripada sifat semula jadinya sendiri. Krishna bersabda bahawa dia akan melaksanakan, walaupun tanpa rela, apa yang kini ditolaknya kerana kekeliruan. Ayat ini meneruskan penegasan 18.59 bahawa sifat semula jadinya akan memaksanya untuk berperang.",
+      "reason": "Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.61 Makna",
+      "before": "Tuhan bersemayam di dalam hati semua makhluk, wahai Arjuna, menyebabkan semua makhluk berputar melalui maya-Nya, seolah-olah dipasang pada suatu jentera.",
+      "after": "Tuhan bersemayam di dalam hati semua makhluk, wahai Arjuna, menyebabkan semua makhluk berputar melalui maya-Nya, dipasang pada suatu jentera.",
+      "reason": "18.61 Meaning states mounted upon a mechanism; retain as-though only where the English Explanation itself uses the simile.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.66 Huraian",
+      "before": "Krishna memerintahkan pelepasan semua dharma dan perlindungan kepada-Nya semata-mata, menjanjikan pembebasan daripada segala dosa. Shankara membaca pelepasan itu melalui meninggalkan tindakan dan bertapak dalam pengetahuan tentang Diri. Ramanuja menjelaskan penyerahan keagenan dan buah sambil melaksanakan kewajipan yang dipersembahkan, dan juga meninggalkan upacara penebusan dosa yang membebankan dengan bergantung pada Tuhan. Krishna menutup, \"Janganlah berduka.\" [3]",
+      "after": "Krishna memerintahkan pelepasan semua dharma dan tindakan berlindung kepada-Nya semata-mata, menjanjikan pembebasan daripada segala dosa. Shankara membaca pelepasan itu melalui meninggalkan tindakan dan bertapak dalam pengetahuan tentang Diri. Ramanuja menjelaskan penyerahan keagenan dan buah sambil melaksanakan kewajipan yang dipersembahkan, dan juga meninggalkan upacara penebusan dosa yang membebankan dengan bergantung pada Tuhan. Krishna menutup, \"Janganlah berduka.\" [3]",
+      "reason": "Introduction/18.66 command taking refuge in Krishna, rather than offering protection to him.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.69 Makna",
+      "before": "Tiada seorang pun antara manusia yang melakukan khidmat yang lebih dikasihi kepada-Ku selain orang itu, dan tiada seorang pun di bumi yang akan lebih dikasihi oleh-Ku.",
+      "after": "Tiada seorang pun antara manusia yang melakukan khidmat yang lebih dikasihi kepada-Ku daripada orang itu, dan tiada seorang pun di bumi yang akan lebih dikasihi oleh-Ku.",
+      "reason": "18.69 no service DEARER THAN that person’s: retain the comparison rather than excepting him from a general assertion.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.69 Huraian",
+      "before": "Krishna bersabda bahawa tiada orang yang melakukan khidmat yang lebih dikasihi kepada-Nya selain guru yang dihuraikan pada 18.68, dan tiada seorang pun di bumi yang akan lebih dikasihi-Nya. Perbuatan yang dipuji ialah menjelaskan rahsia tertinggi ini dalam kalangan penyembah-Nya dengan pengabdian.",
+      "after": "Krishna bersabda bahawa tiada orang yang melakukan khidmat yang lebih dikasihi kepada-Nya daripada guru yang dihuraikan pada 18.68, dan tiada seorang pun di bumi yang akan lebih dikasihi-Nya. Perbuatan yang dipuji ialah menjelaskan rahsia tertinggi ini dalam kalangan penyembah-Nya dengan pengabdian.",
+      "reason": "18.69 retain the Explanation’s comparative dearer-than-teacher relation.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.71 Makna",
+      "before": "Malah orang yang mendengarnya dengan keyakinan dan tanpa permusuhan, setelah dibebaskan, akan mencapai alam-alam berbahagia bagi mereka yang perbuatannya berjasa.",
+      "after": "Malah orang yang mendengarnya dengan keyakinan dan tanpa permusuhan, setelah dibebaskan, akan mencapai alam-alam berbahagia bagi mereka yang perbuatannya berpahala.",
+      "reason": "18.71 meritorious deeds carry karmic merit rather than necessarily rendering worldly service.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.71 Huraian",
+      "before": "Malah orang yang mendengar dialog ini dengan keyakinan dan tanpa permusuhan akan dibebaskan dan mencapai alam-alam berbahagia bagi mereka yang melakukan perbuatan berjasa. Krishna memperluas janji itu kepada pendengar. Keyakinan dan ketiadaan sikap mencari kesalahan yang bermusuhan ialah kelayakan yang dinyatakan di sini.",
+      "after": "Malah orang yang mendengar dialog ini dengan keyakinan dan tanpa permusuhan akan dibebaskan dan mencapai alam-alam berbahagia bagi mereka yang melakukan perbuatan berpahala. Krishna memperluas janji itu kepada pendengar. Keyakinan dan ketiadaan sikap mencari kesalahan yang bermusuhan ialah kelayakan yang dinyatakan di sini.",
+      "reason": "18.71 retain religious merit in the Explanation as well.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.72 Makna",
+      "before": "Wahai Partha, adakah engkau telah mendengar ini dengan perhatian yang tertumpu pada satu titik? Adakah kebingunganmu yang lahir daripada kejahilan telah musnah, wahai Dhananjaya?",
+      "after": "Wahai Partha, adakah engkau telah mendengar ini dengan perhatian yang tertumpu sepenuhnya? Adakah kebingunganmu yang lahir daripada kejahilan telah musnah, wahai Dhananjaya?",
+      "reason": "18.72 single-pointed attention is concentrated attention, without adding a physical geometric point as its object.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.72 Huraian",
+      "before": "Krishna bertanya sama ada Arjuna telah mendengar dengan perhatian yang tidak berbelah bahagi dan sama ada khayalannya yang lahir daripada kejahilan telah musnah. Soalan ini kembali kepada kekeliruan tentang dharma yang dinyatakan Arjuna pada 2.7. Jawapan Arjuna pada ayat berikutnya menyatakan apa yang telah dicapai oleh ajaran itu.",
+      "after": "Krishna bertanya sama ada Arjuna telah mendengar dengan perhatian yang tidak berbelah bahagi dan sama ada kekeliruannya yang lahir daripada kejahilan telah musnah. Soalan ini kembali kepada kekeliruan tentang dharma yang dinyatakan Arjuna pada 2.7. Jawapan Arjuna pada ayat berikutnya menyatakan apa yang telah dicapai oleh ajaran itu.",
+      "reason": "Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.73 Makna",
+      "before": "Arjuna berkata: Khayalanku telah lenyap, dan melalui kurnia-Mu aku telah memperoleh kembali ingatan, wahai Achyuta. Aku berdiri teguh, bebas daripada keraguan. Aku akan melakukan apa yang Engkau katakan.",
+      "after": "Arjuna berkata: Kekeliruanku telah lenyap, dan melalui kurnia-Mu aku telah memperoleh kembali ingatan, wahai Achyuta. Aku berdiri teguh, bebas daripada keraguan. Aku akan melakukan apa yang Engkau katakan.",
+      "reason": "Retain mistaken understanding at sentence openings.",
+      "occurrences": 1
+    },
+    {
+      "section": "18.73 Huraian",
+      "before": "Arjuna berkata bahawa khayalannya telah musnah, bahawa ingatan telah kembali melalui kurnia Krishna, dan bahawa dia teguh serta bebas daripada keraguan. Dia menyatakan, \"Aku akan melakukan apa yang Engkau katakan.\" Jawapannya membalikkan keengganannya sebelum ini untuk berperang.",
+      "after": "Arjuna berkata bahawa kekeliruannya telah musnah, bahawa ingatan telah kembali melalui kurnia Krishna, dan bahawa dia teguh serta bebas daripada keraguan. Dia menyatakan, \"Aku akan melakukan apa yang Engkau katakan.\" Jawapannya membalikkan keengganannya sebelum ini untuk berperang.",
+      "reason": "Delusion means mistaken understanding, not imagination alone; applies to18.4/7/25/39/60/72/73 and retains all stated epistemic and karmic effects.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVIII.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab XVIII.** Perbandingan domain awam bagi urutan serta peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab XVIII](https://sacred-texts.com/book/the-bhagavadgita/chapter-xviii).",
+      "reason": "Keep English original authorship and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL78 full Meaning/Explanation pairs in untruncated ranges1–13,14–26,27–39,40–52,53–65,66–78, and all3 full Sources. Exact nonoverlapping paragraph corrections held unapplied. English and Malay source unchanged; not counted verified pending application, source commit and full verification.",
+    "Full introduction preserves RENUNCIATION versusRELINQUISHMENT/causesACTION/KNOWLEDGEACTIONAGENTclassifiedGUNAS/FOURVARNAduties/BRAHMANattainment/DEVOTIONREFUGE/ArjunaWILLOBEY/SanjayaFORTUNEVICTORYKrishnaBOWBEARERArjuna.18.1–12 preserve mightyarmedHRISHIKESHA/KESHI destroyer/TRUTHofEACHDISTINCTLY, samnyasa abandonmentDESIREDRESULTACTIONS versus tyaga releaseFRUITSofALLACTIONS (Malay penolakan/refusal corrected to pelepasan/release; samnyasa distinguished as peninggalan), TWOthoughtfulviewsFAULTSvsSACRIFICEGIVINGAUSTERITYcontinue, SETTLEDjudgementTHREEtypes withFULLspeakeraddressees, THESETHREEactsPURIFYandSHOULDBEPRACTISED/NONATTACHMENTFRUITrelinquishEVENTHESE/firmCONSIDEREDjudgement, PRESCRIBEDactionabandonmentNOTFITTING/tamasicDELUSION versusRAJASICFEARbodilyHARDSHIPdoesNOTgaintruefruit versusSATTVICDUTYsimplyOUGHTDONE/attachmentFRUITrelinquished, discerningCLARITYNODOUBT/noHATEdisagreeable/noCLINGagreeable, EMBODIEDimpossibleALLACTIONabandon/fruitRELEASEdefinesrenouncer, THREEAFTERDEATHfruitsUNWANTEDWANTEDMIXED onlyNONRELINQUISHED/NEVERRENOUNCERS. Actual rejection/refusals18.14/58/59 explicitly excluded from doctrinal word replacement.",
+    "18.13–26 retain FIVECAUSESconclusiveSANKHYA/EVERYACTION, BASISAGENTINSTRUMENTSEFFORTSDIVINEFIFTH/bodilySENSES+VITALBREATHS/presidingPOWERSorLORDGOVERNANCE notonlysustenance, EVERYACTIONBODY SPEECHMIND RIGHTORWRONGsameFIVE, isolatedSELFALONEagencyrejected/UNCULTIVATEDunderstanding/NOTTRULYSEE, evenKILLINGthesePEOPLE NEITHERKILLSNORBOUND ifNOEGOCLAIM/UNSTAINEDunderstanding withShankara ULTIMATENONAGENCY versusRamanuja INDIVIDUALAGENCYdependentINDWELLINGLORD (notcollapse), THREEimpulsesKNOWLEDGEOBJECTKNOWER versusTHREEconstitutionINSTRUMENTACTIONAGENT, EACHknowledgeACTIONAGENTTHREEgunatypes,18.20 ONEIMPERISHABLErealityALLbeings/UNDIVIDEDwithinAPPARENTdivisions/Shankara ONESELF versusRamanuja COMMONimperishablenatureofREALindividualselves,18.21 MANYSEPARATErealities/18.22 FRAGMENTasWHOLE/NOREASON/NOREALITYGRASP/LIMITEDSCOPE, SATTVICprescribedNONATTACHMENT/NOattractionorAVERSIONbroaderthanHATE/NOf ruit, RAJASICDESIREDOBJECTSorEGOassertion/MUCHSTRAIN, TAMASICDELUSIONdisregardCONSEQUENCESLOSSINJURYCAPACITY, SATTVICAGENTfreeBOTHattachmentANDegoBOASTING/ENDURANCEENTHUSIASM/UNCHANGEDsuccessFAILURE.",
+    "18.27–39 retain RAJASICAGENTattachedFRUITGREEDINJURIOUS(notaddedlikingtohurt)IMPURE/elationSORROW, TAMASICAGENTuncollectedUNCULTIVATEDOBSTINATEDECEITMALICELAZYDESPONDENTENDLESSDELAY, separateFULLTHREEFOLDunderstandingPERSEVERANCE, SATTVICknowsENGAGEMENTWITHDRAWAL/SHOULDSHOULDNOT/DANGERSECURITY/BONDAGELIBERATION, RAJASICINACCURATEdharmaADHARMA andprescribedPROHIBITED versusTAMASICREVERSEDdharmaADHARMA/ALLthingsDARKNESS, SATTVICunwaveringyogaHOLDSmentalVITALBREATHS SENSEactivity, RAJASIC dharmaPLEASUREMATERIALGAINheldATTACHEDFRUITseeking, TAMASICUNDISCERNING sleepFEARGRIEFDESPONDENCYCONCEIT heldnotletgo, THREEhappiness/practiceDELIGHTandENDSUFFERING/continued36–37, SATTVICPOISONfirstNECTARendSELFUNDERSTANDINGCLARITY versusRAJASICSENSEOBJECTCONTACTNECTARfirstPOISONend versusTAMASICSLEEPINDOLENCEHEEDLESSNESSdeludesBEGINNINGANDCONTINUATION. No moderation-only or moral-excess qualification added.",
+    "18.40–52 retain NOEARTHBEINGandNOHEAVENDEITYfree3NATUREGUNAS, FOURVARNAdutiesOWNNATUREgunaSVABHAVA andALLbrahminNINE calmSENSERESTRAINTAUSTERITYPURITYPATIENCESTRAIGHTFORWARDKNOWLEDGEREALISEDexperientialUNDERSTANDINGSACREDFAITH withjnanavijnanaandastikya distinctions, ALLkshatriyaSEVEN COURAGEVIGOURPERSEVERANCECAPABILITY/BATTLENORETREAT/GIVING/GOVERNING andArjuna’svarna explicit, vaishyaAGRICULTURECATTLETENDINGTRADE versusSHUDRASERVICE literalwithoutmodernreframe, OWNRESPECTIVEWORKdevotionFULFILMENT andWORSHIPthroughWORK/LORDFROMWHOMallbeingsBYWHOMALLPERVADED, OWNIMPERFECTDHARMA>OTHERWELLPERFORMED/OWNNATUREWORKNOWRONGDOINGSIN/duties41–44context, DO NOTABANDONinnateWORK evenFAULTS/EVERYundertakingFAULT likeSMOKEFIRE, RENUNCIATIONhighestACTIONFREEDOM/NONATTACHEDUNDERSTANDINGEVERYWHERE/SELFCONTROL/NOCRAVING, briefFULFILMENT→BRAHMAN supremeKNOWLEDGECULMINATION, PUREUNDERSTANDING/PERSEVERANCESELFCONTROL/SENSEOBJECTSsuchSOUNDreleased/ATTRACTIONAVERSION, SOLITUDE/LIGHTEATING/SPEECHBODYMINDCONTROL/ALWAYSMEDITATION/firmDISPASSIONbroaderthansexualappetitelack.",
+    "18.53–65 retain releaseEGOISM/DOMINEERINGPOWER/ARROGANCEDESIREANGER/POSSESSIVENESSnotpropertyalone/NOMINE/PEACE/FITnotalreadyestablishedBRAHMAN, BRAHMANestablishedCLEAR SERENE/noGRIEVENOCRAVE/ALLBEINGSEQUAL→SUPREMEDEVOTION andrealisationKNOWINGnotproduction, DEVOTION→TRUEKNOWING WHOandHOWGREAT→ENTER thereafter (removeintruthlocative), EVENALLACTIONSCONTINUE refugeGRACE→ETERNALIMPERISHABLESTATE withconcessionscopeclarified, MENTALLYentrustALLactions/HIGHESTAIM/BUDDHIYOGA/CONSTANTattention, GRACEcrossALLDIFFICULTIES versusEGOREFUSALHEAR→RUINDESTRUCTION literal, I WILLNOTFIGHT resolutionFUTILE/NATUREWILLIMPEL/2.9refusalanswered, OWN NATUREBORNACTIONBOND compelsevenUNWILLINGfighting/DELUSIONcurrentrefusal, LORDEVERYHEART/mayaCAUSESALLREVOLVE/MOUNTEDMECHANISM Meaning versusASIFMOUNTED Explanation retained withoutsofteningMeaning, HIM ALONE/WHOLEBEINGREFUGE/GRACE/HIGHESTPEACEABIDINGSTATE, REFLECTFULLY thenACTASCHOOSE, ONCEMOREMOSTHIDDENSUPREMEWORD/becauseDEEPLYDEAR/FORYOURGOOD, MINDME/DEVOTEEME/WORSHIPME/BOWME/fourCOMMANDS/MEALONE/TRUEPROMISE/DEAR/9.34parallel.",
+    "18.66–78 retain ALLDHARMASrelinquished/MEALONEREFUGE/ALLWRONGDOINGliberation/DONOTGRIEVE, Shankara ACTIONABANDONMENT+SELFKNOWLEDGE versusRamanuja AGENCYFRUITSsurrender whileDEDICATEDDUTYCONTINUES ANDburdensomeEXPIATORYRITESabandon inLORDreliance, FOURteachingPROHIBITEDrecipientgroups NOAUSTERITYNODEVOTIONUNWILLINGLISTENFAULTFINDME, explainsHIGHESTSECRETamongMYDEVOTEES/SUPREMEDEVOTION→CERTAINME, NONEserviceDEARERTHANteacher/NONEEARTHfutureDEARER withcomparisonnotexception, STUDYdharmicDIALOGUEMYJUDGEMENT KNOWLEDGESACRIFICEworship, EVENHEARwithTRUSTNOHOSTILITY→FREED/BLESSEDWORLDSMERITORIOUSreligiousdeedsnotmereservice/hostileFAULTFINDINGabsent, SINGLEPOINTEDATTENTIONnoaddedphysicalPOINT/IGNORANCEBORNdelusionDESTROYEDquestion/2.7return, ArjunaDELUSIONGONE/REMEMBRANCEGRACE/ACHYUTA/FIRMNODOUBT/I WILLDOWHATYOUSAY reversesfightREFUSAL, SanjayaDhritarashtraREPORT/WONDROUSdialogueVasudevaGREATSOULPartha/HAIRSTAND, VYASAGRACE/DIRECTKrishnaLORDYOGAselfSPEAKER, repeatedSACREDDIALOGUEremembranceREPEATEDJOY/Kingaddress/KeshavaKrishna, HariEXCEEDINGWONDROUSUNIVERSALform11/repeatedAMAZEMENTJOY, closingKrishnaLORDYOGA+ArjunaBOWBEARER→FORTUNEVICTORYFLOURISHINGSTEADFAST RIGHTPOLICY/SANJAYACONVICTION/ARMEDACTION retained.",
+    "All3 fullSources preserve pinnedSanskritrevision/displayedDevanagari/generatedIAST/localtranscriptioncorrections/NOmodernupstreamtranslation-commentary imports/Unlicense,1882TelangSBEVIII ChapterXVIII/publicdomaincomparison/Englishoriginalauthorship/nonreproduction, ShankaraRamanuja DISTINCTAGENCY/KNOWLEDGEUNITY/18.66RELINQUISHMENT andexplicitNOTONE doctrine. All5 commentarylinks pluspinnedsource/license/Telang exactURLs unchanged; all digits/citationmarkers/metadataidentifiers/sourceHash/textSourceHash/verseIDs preserved. No application source edits, translation API, applied correction, Gitcommit or release claim."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

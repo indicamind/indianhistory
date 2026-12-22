@@ -1,0 +1,130 @@
+{
+  "language": "ms",
+  "chapter": 5,
+  "versePairs": 29,
+  "comparedVersePairs": 29,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9",
+    "5.10",
+    "5.11",
+    "5.12",
+    "5.13",
+    "5.14",
+    "5.15",
+    "5.16",
+    "5.17",
+    "5.18",
+    "5.19",
+    "5.20",
+    "5.21",
+    "5.22",
+    "5.23",
+    "5.24",
+    "5.25",
+    "5.26",
+    "5.27",
+    "5.28",
+    "5.29"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationSha256BeforeCorrections": "bc9146b611f22baef1583a65e542abaa3058940800a80cc9ded59a2054e2889c",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Makna asli dan huraian mengikut konteks bagi kesemua 29 ayat",
+      "after": "Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 29 ayat",
+      "reason": "Identify translation of original English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction Meaning",
+      "before": "Setiap **Makna** menyampaikan terjemahan teks Sanskrit dalam bahasa Melayu.",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu.",
+      "reason": "Meaning follows the approved English rendition rather than independent direct translation from Sanskrit.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction Explanation",
+      "before": "Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut.",
+      "after": "Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut.",
+      "reason": "Attribute the English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Makna dan huraian di sini ialah penulisan asli berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang.",
+      "after": "Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan teks Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang.",
+      "reason": "Keep English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.3 Meaning",
+      "before": "Kenalilah sebagai seorang pelepas yang berterusan orang yang tidak membenci dan tidak juga mendambakan.",
+      "after": "Kenalilah orang yang tidak membenci dan tidak juga mendambakan sebagai orang yang sentiasa mengamalkan pelepasan.",
+      "reason": "Continual renunciant is someone continually practising renunciation, not the unclear standalone releaser noun; retain no hatred/no craving and an active-life definition.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.8 Meaning",
+      "before": "Seorang pengetahui hakikat yang berdisiplin harus memahami:",
+      "after": "Seorang yang berdisiplin dan mengetahui hakikat harus memahami:",
+      "reason": "Discipline qualifies the knower, not the reality being known.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.20 Meaning",
+      "before": "tidak harus bersorak apabila menerima",
+      "after": "tidak harus bersuka ria apabila menerima",
+      "reason": "Exultation is not limited to vocal cheering.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.21 Explanation",
+      "before": "Orang yang terpisah daripada sentuhan luar",
+      "after": "Orang yang tidak terikat pada sentuhan luar",
+      "reason": "Detachment concerns nonattachment rather than removal of all contact; the Meaning was already correct. Preserve actual exclusion of contacts in5.27.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.26 Meaning and Explanation",
+      "before": "para pelepas",
+      "after": "para pengamal pelepasan",
+      "reason": "Name renunciants as practitioners of renunciation without imposing formal monk status or suggesting releasers of another object.",
+      "occurrences": 2
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL29 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–29, and both complete Sources. Exact corrections authored unapplied in task workspace during Vietnamese build; no Malay manuscript or reviewed total changed.",
+    "5.1–7 preserve BOTH paths highestgood yet ACTIONdiscipline SUPERIOR definite preference, practicaldecision notmerelyequalvalue, genuineestablishedpractice of EITHERyieldsBOTHfruits, sharedGOAL withoutdismissingotherpath, yogaNECESSARYforrenunciation/reachesBrahmanSOON, renunciant asneitherHATE norCRAVE/freeopposingpulls withinACTIVElife, yoginpurified/SELFgoverned/SENSEmaster/SELFofALLbeings/unstained WHILEACTING. Renunciant labels clarified without introducing formal monastic status; joined/established yoga was already correctly connected rather than merely combining practices.",
+    "5.8–15 preserve disciplined KNOWERofREALITY (scope clarified), literal IDONOTHING amidALL seeing/hearing/touch/smell/eat/walk/sleep/BREATH andspeech/EXCRETION/grasp/eyesOPEN-CLOSE, sensesOPERATEamongobjects/nonagencydespitebodilyactivity, Brahmanactionofferings/nonattachment/LOTUS notWET whileSTILLINWATERYSETTING, ALLfourbody/mind/understanding/senses purificationpurpose/nofruit, disciplinedpeace versusundisciplinedDESIREfruitBONDAGE, MENTALALLactionrenunciation/selfgovernedEMBODIEDone happilyinBODY NINEGATES/allninelisted/neitheractNORcauseaction.5.14 lord/sovereignSELF createsNEITHERagencyNORactionsNORfruitconnection; CONDITIONEDownnatureoperates, keagenan alreadyAGENCYnotlegalright. ALLpervadingone appropriatesNEITHERwrongNORgood/sinNORmerit, ignoranceCOVERSknowledgemisleadsBEINGS.",
+    "5.16–22 preserve KNOWLEDGE as illuminatingagent/SUN/supremebroadreality notforcedpersonalbeing, fourfoldTHAT orientation/noRETURNthroughBIRTHrelease/knowledgepurifies, exact EQUALVISION learnedHUMBLEBRAHMIN/COW/ELEPHANT/DOG/DOGCOOKER; dogcooker LOWandIMPUREsocialhierarchy explicit/nosoftening, equalFAULTLESSBrahman/rebirthOVERCOMEHERE embodiedlife, noEXULT (notonlyvocalcheering)/norUNSETTLED/clearsteadyunderstanding, externalcontactNONATTACHMENT notcontactremoval, SELFhappiness/Brahmanyogaunion/ENDURINGimperishablehappiness contrasted with contact-bornBEGIN-ENDpleasures asSUFFERINGsources/notdiscerners’delight.",
+    "5.23–29 preserve DESIREandANGER surgeendured HERE BEFORELEAVINGBODYatDEATH/yoginHAPPY, INWARDhappiness/delight/LIGHT, establishedBrahmanMeaning versusBECOMINGBrahmanExplanation/brahmanirvana, seersFAULTSdiminished/DOUBTScut/SELFcontrolled andALLBEINGSWELFARE/activeethicalequalvision/worldholding, STRIVINGrenunciants freeDESIREANGER/mindgoverned/SELFknown/liberationNEAREVERYside, actualEXCLUSIONexternalcontacts in5.27 distinct from5.21nonattachment, gazeBETWEENeyebrows/pranaAPANAbalancedINNOSTRILS, ALLsensesMINDunderstanding controlled/liberationAIM/noDESIRE FEAR ANGER/ALWAYSfree, KrishnaPERSONALLY recipientANDenjoyerSACRIFICES AUSTERITIES/GREATLORDofALLWORLDS/FRIENDofALLBEINGS/PEACE. Allconditions andsequence retained.",
+    "Both Sources retain pinned Sanskrit/displayedDevanagari/generatedIAST/localtranscriptioncorrections/no upstreammoderntranslation-commentary imports,Telang1882SBEVIII/V public-domain comparison and Englishoriginalauthorship. All3URLs/citations/IDs/textSourceHash/sourceHash unchanged.9exactoperations10occurrences queued; no source mutation."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

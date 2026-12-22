@@ -1,0 +1,162 @@
+{
+  "language": "ms",
+  "chapter": 6,
+  "versePairs": 47,
+  "comparedVersePairs": 47,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7",
+    "6.8",
+    "6.9",
+    "6.10",
+    "6.11",
+    "6.12",
+    "6.13",
+    "6.14",
+    "6.15",
+    "6.16",
+    "6.17",
+    "6.18",
+    "6.19",
+    "6.20",
+    "6.21",
+    "6.22",
+    "6.23",
+    "6.24",
+    "6.25",
+    "6.26",
+    "6.27",
+    "6.28",
+    "6.29",
+    "6.30",
+    "6.31",
+    "6.32",
+    "6.33",
+    "6.34",
+    "6.35",
+    "6.36",
+    "6.37",
+    "6.38",
+    "6.39",
+    "6.40",
+    "6.41",
+    "6.42",
+    "6.43",
+    "6.44",
+    "6.45",
+    "6.46",
+    "6.47"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-06.md",
+  "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+  "translationSha256BeforeCorrections": "abba9b36cf86d1c05299b9d6d64ab5ad2f544e01455c1747e24f84e5eb822012",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Makna asli dan huraian mengikut konteks bagi kesemua 47 ayat",
+      "after": "Terjemahan bahasa Melayu bagi makna dan huraian mengikut konteks yang ditulis baharu dalam bahasa Inggeris untuk kesemua 47 ayat",
+      "reason": "Identify the Malay translation of originally authored English.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction Meaning",
+      "before": "Setiap **Makna** menyampaikan terjemahan bahasa Melayu bagi teks Sanskrit.",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu.",
+      "reason": "Meaning follows approved English rather than independently claiming direct-from-Sanskrit Malay authorship.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction Explanation",
+      "before": "Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut.",
+      "after": "Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut.",
+      "reason": "Attribute the translated English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang.",
+      "after": "Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang.",
+      "reason": "Keep original English authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.1 Meaning",
+      "before": "ialah seorang yang melepaskan keterikatan dan seorang yogin;",
+      "after": "ialah seorang pengamal pelepasan dan seorang yogin;",
+      "reason": "Retain renunciant as the stated designation, not merely an added explanatory definition of one who abandons attachment.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.1 Explanation",
+      "before": "Sifat amalan itu ditentukan oleh apa yang dilepaskan seseorang dari segi keinginan dan keterikatan diri.",
+      "after": "Sifat amalan itu ditentukan oleh apa yang dilepaskan seseorang dari segi keinginan dan cara dia mengenal pasti dirinya.",
+      "reason": "Identification concerns how someone identifies themself, not only self-attachment.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.10 Explanation",
+      "before": "serta kebebasan daripada pemilikan ditetapkan",
+      "after": "serta kebebasan daripada harta milik ditetapkan",
+      "reason": "Explanation says freedom from possessions rather than only abstract ownership; retain the distinct possessive-accumulation wording in Meaning.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.20 Explanation",
+      "before": "Fikiran menjadi diam melalui penahanan yogis.",
+      "after": "Fikiran menjadi diam melalui pengawalan dalam yoga.",
+      "reason": "Make yogic restraint explicit rather than the ambiguous adjectival/plural yogis form.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.21 Meaning",
+      "before": "yang dicapai oleh pemahaman dan melampaui deria",
+      "after": "yang ditanggapi melalui pemahaman dan melampaui deria",
+      "reason": "Happiness is APPREHENDED by understanding, not merely a goal attained through intellectual effort.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.29 Explanation",
+      "before": "Shankara membaca petikan ini melalui kesatuan hakiki antara diri dan Brahman,",
+      "after": "Shankara membaca petikan ini dengan memahami diri dan Brahman sebagai satu dan sama,",
+      "reason": "Shankara’s reading is IDENTITY of self and Brahman, not only unity or essential likeness; keep Ramanuja’s essential likeness of individual selves distinct.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources3",
+      "before": "bacaan bukan dua tentang diri dan Brahman",
+      "after": "bacaan yang melihat diri dan Brahman sebagai satu dan sama",
+      "reason": "State the nondual self/Brahman reading clearly while retaining the contrasting essential-similarity reading.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL47 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–36,37–47 and all4 complete Sources. Exact corrections authored unapplied in the task workspace while the Vietnamese committed-source build runs. No Malay source or reviewed count changed.",
+    "6.1–12 preserve actualRENUNCIANT andYOGIN designation for prescribedACTIONwithoutFRUITdependence, SACREDFIRE/householderritual duties and outwardstatuschange NOTSUFFICIENT, desire-shapedINTENTIONS necessaryrelinquishment, beginningACTION versusestablishedSTILLNESS forSAMEperson, BOTHsenseobjects ANDactions nonattachment, SELFTHROUGHSELFraised/friendENEMY accordingselfmastery, supremeSELF amidALLTHREE coldheat/pleasurepain/honourdishonour pairs, knowledgeANDrealisedunderstanding/earthSTONEGOLD equal, ALLNINE socialclasses includingenemies/mediators/sinners, CONTINUALpractice SECLUDEDALONE/mindSELFgoverned/noexpectation/possessiveaccumulation versus possessions, CLEANFIRMseat NEITHERhighNORlow with CLOTHABOVESKIN aboveKUSHAGRASS, onepointmind/ALLmindandsenseactivitiesrestrained/SELFpurification.6.1 identification is not only selfattachment and6.10 possessions not only legalownership.",
+    "6.13–24 preserve bodyHEADNECK uprightALIGNEDMOTIONLESS, NOSETIP gaze/nootherdirections, actualCELIBATEVOW explicit as selibat andASCETICcontext/not merelygeneralmoderation, KrishnaHIGHESTaim/devotionalwayofliving, continualcontrol→peaceCULMINATINGLIBERATIONbasedINhim, overeating ORNOFOOD/excesssleep ORcontinuouswakefulness allnegative, measuredFOODRECREATIONACTION sleepWAKE→sufferingDESTROYED, SELFALONE/noALLdesiredobjects, LAMPwindlesssteadyLIGHT NOTEXTINCTION, stillmind/SELFTHROUGHSELFseen/contentment, happinessAPPREHENDEDbyUNDERSTANDING BEYONDSENSES/notdepartTRUTH, noGREATERgain/unshakenEVENSEVEREsuffering, viyoga/separationfromassociationwithsuffering/RESOLVEundiscouragedmind, ALLmentalprojectiondesires WITHOUTEXCEPTION/ALLsenses EVERYside. Formalmeditation was already formal, not an added ritual.",
+    "6.25–36 preserve gradualstillness/FIRMresolve-supportedunderstanding/NOOTHERthought, EVERYwanderingdeparture mindRETURNED whateverobject, PASSIONrajas quieted/mindpeaceful/SINFREE/becomeBrahman/higherhappiness, continuingpurifiedpractice/LIMITLESScontactBrahman,6.29 ALLbeingsinSELF/SELFallbeings anddistinct SHANKARA IDENTITY(selfBrahmanONEANDSAME) versusRAMANUJA ESSENTIALLIKENESS ofindividualselves beyondBODILYdifferences, reciprocalNEVERloseKrishnaEVERYwhere, worshiphimPRESENTALLbeings/UNITY/abidehim WHATEVERlifeaction, selfCOMPARISON otherhappinessSUFFERING/HIGHESTyogin, Arjuna’srealrestlessmind practicalOBJECTION/WINDcomparison/forceandobstinacy, KrishnaAGREESdifficulty thenABHYASA repeatedRETURN plusVAIRAGYA looseningpull; selfcontrolledSTRIVING/rightMEANS attain versusuncontrolledDIFFICULT. Menyatu in yoga already expresses joining/union rather than merely combining practices; no change is inferred from Vietnamese wording.",
+    "6.37–47 preserve FAITH butinsufficientPERSEVERANCE/fallBEFOREPERFECTION, fearloseBOTH worldlyVEDICFRUIT andYOGAattainment/TORNCLOUD/NOsupport/Brahmanpathconfusion, KrishnaONLYresolveCOMPLETEdoubt, NOdestructionHERE orHEREAFTER/noEVILdestiny forGOODdoer, FIRSTmeritWORLDS/LONGAGES THENpureWEALTHYhumanhousehold ORRARER wiseYOGINFAMILY, previousBODYunderstandingREGAINED/acrossDEATH/rebirth/RESUMEDstriving, previouspracticepull EVENINVOLUNTARY andEVEN seekerBEYONDVEDICWORD andritualDOMAIN, MANYbirthMATURED purifiedstriving/HIGHESTdestination, yogaHIGHERthanausterity/knowledge/RITUALaction with SHANKARAscripturallearning versusRAMANUJAknowled geOTHERTHANselfknowledge distinct/thereforeBECOMEYOGIN, final faithWORSHIP/inwardSELFabsorbedKrishna/MOSTDEEPLYjoined andChapter7transition. Hereafter Malay alam nanti/sesudahnya already includes afterlife and the separate meritworlds THENrebirth; not narrowed to only next birth. Evil destiny is not narrowed to one cosmological realm.",
+    "All4 Sources preserve pinnedSanskrit/displayedDevanagari/generatedIAST/localtranscriptioncorrections/no modernupstreamtranslation-commentary imports,1882TelangSBEVIII/VI public-domaincomparison/Englishoriginalauthorship,6.29 NONDUALidentity versus ESSENTIALSIMILARITY,6.46Shankara/Ramanuja/otherinterpretations ofknowledge/austerity/actioncomparison. All5URLs retained EXACTLY including approved English chatper-vi spelling; citations/IDs/textSourceHash/sourceHash unchanged.11exactoperations11occurrences queued; source remains unchanged."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

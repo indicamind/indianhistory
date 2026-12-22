@@ -1,0 +1,262 @@
+{
+  "language": "ms",
+  "chapter": 9,
+  "versePairs": 34,
+  "comparedVersePairs": 34,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7",
+    "9.8",
+    "9.9",
+    "9.10",
+    "9.11",
+    "9.12",
+    "9.13",
+    "9.14",
+    "9.15",
+    "9.16",
+    "9.17",
+    "9.18",
+    "9.19",
+    "9.20",
+    "9.21",
+    "9.22",
+    "9.23",
+    "9.24",
+    "9.25",
+    "9.26",
+    "9.27",
+    "9.28",
+    "9.29",
+    "9.30",
+    "9.31",
+    "9.32",
+    "9.33",
+    "9.34"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+  "translationFile": "content/translations/ms/articles/bhagavad-gita-chapter-09.md",
+  "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+  "translationSha256BeforeCorrections": "1ac7155d11acceb8f6f7784d6928a18013aca02df6fc1f9b072feb611a378e99",
+  "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "metadata",
+      "before": "---\ntitle: 'Bhagavad Gita, Bab 9: ajaran di teras pengabdian'\nexcerpt: >-\n  Makna asli dan huraian bagi kesemua 34 ayat tentang kehadiran ilahi,\n  persembahan, tempat berlindung dan jangkauan pengabdian.\nscriptureChapterFor: bhagavad-gita\nchapter: 9\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: d52bafc3c0e59b9240baeb1c5ffd27ad54b0688595e3c0fd17c822d2b08259c3\nsourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd\n---",
+      "after": "---\ntitle: 'Bhagavad Gita, Bab 9: ajaran di teras pengabdian'\nexcerpt: >-\n  Terjemahan bahasa Melayu bagi makna dan huraian yang ditulis baharu dalam bahasa Inggeris untuk kesemua 34 ayat tentang kehadiran ilahi,\n  persembahan, tempat berlindung dan jangkauan pengabdian.\nscriptureChapterFor: bhagavad-gita\nchapter: 9\ntags:\n  - Bhagavad Gita\n  - Sanskrit\n  - Falsafah\ntextSourceHash: d52bafc3c0e59b9240baeb1c5ffd27ad54b0688595e3c0fd17c822d2b08259c3\nsourceHash: a3ae43943f8183596548ef7fa27164572b7389f23d0d6bb9c5a6954b85b58dcd\n---",
+      "reason": "Attribute translation of original English writing.",
+      "occurrences": 1
+    },
+    {
+      "section": "metadata",
+      "before": "Setiap **Makna** menyampaikan teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebutkan namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "after": "Setiap **Makna** menyampaikan terjemahan bahasa Inggeris bagi teks Sanskrit dalam bahasa Melayu. Setiap **Huraian** menterjemahkan huraian bahasa Inggeris yang mengikuti pernyataan, istilah dan hujah ayat tersebut. Tafsiran tradisional yang disebutkan namanya dibezakan apabila pandangan mereka berlainan. [1–3]",
+      "reason": "Meaning follows approved English rather than an independent direct-from-Sanskrit Malay rendition. Attribute English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.1 Makna",
+      "before": "Krishna berkata: Kepadamu, yang bebas daripada rasa dengki, akan kujelaskan pengetahuan yang paling rahsia ini bersama kefahaman yang terwujud. Dengan mengetahuinya, engkau akan dibebaskan daripada apa yang memudaratkan.",
+      "after": "Krishna berkata: Kepadamu, yang bebas daripada rasa dendam, akan kujelaskan pengetahuan yang paling rahsia ini bersama kefahaman yang dihayati secara langsung. Dengan mengetahuinya, engkau akan dibebaskan daripada apa yang memudaratkan.",
+      "reason": "9.1 resentment is not restricted to envy. 9.1 realised understanding is experiential comprehension, not understanding made to exist.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.1 Huraian",
+      "before": "Krishna menyapa Arjuna sebagai *anasūyu*, seorang yang tidak mencari-cari kesalahan dengan dengki. Kepadanya baginda akan mengajarkan pengetahuan yang paling rahsia bersama kefahaman yang terwujud. Mengetahuinya membawa pembebasan daripada *aśubha*, kejahatan atau apa yang memudaratkan. Janji itu menyatakan hasil ajaran tersebut sebelum Krishna menggambarkan keagungan, kesucian dan sifatnya yang tidak binasa pada ayat berikutnya.",
+      "after": "Krishna menyapa Arjuna sebagai *anasūyu*, seorang yang tidak mencari-cari kesalahan dengan rasa dendam. Kepadanya baginda akan mengajarkan pengetahuan yang paling rahsia bersama kefahaman yang dihayati secara langsung. Mengetahuinya membawa pembebasan daripada *aśubha*, kejahatan atau apa yang memudaratkan. Janji itu menyatakan hasil ajaran tersebut sebelum Krishna menggambarkan keagungan, kesucian dan sifatnya yang tidak binasa pada ayat berikutnya.",
+      "reason": "9.1 resentment is not restricted to envy. Retain resentful fault-finding rather than only envious fault-finding. 9.1 realised understanding is experiential comprehension, not understanding made to exist.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.2 Makna",
+      "before": "Ini ialah pengetahuan diraja, rahsia diraja, penyuci tertinggi: dapat diwujudkan secara langsung, selaras dengan dharma, amat mudah diamalkan dan tidak binasa.",
+      "after": "Ini ialah pengetahuan diraja, rahsia diraja, penyuci tertinggi: dapat dihayati secara langsung, selaras dengan dharma, amat mudah diamalkan dan tidak binasa.",
+      "reason": "9.2 directly realisable means directly experienced/realised, not a teaching physically brought into existence.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.2 Huraian",
+      "before": "Rangkaian huraian ini memuji kedudukan ajaran tersebut serta kemudahannya untuk dicapai. “Diraja” menyampaikan keunggulan dalam kalangan pelbagai jenis pengetahuan dan rahsia. Sifat dapat diwujudkan secara langsung dan kemudahan pengamalan mendahului persembahan biasa serta kegiatan harian yang diterangkan kemudian dalam bab ini. Sifatnya yang tidak binasa turut menjawab pertentangan dengan ganjaran yang terhad: ajaran ini menyentuh hubungan dengan Krishna yang pemenuhannya dikemukakan sebagai berkekalan.",
+      "after": "Rangkaian huraian ini memuji kedudukan ajaran tersebut serta kemudahannya untuk dicapai. “Diraja” menyampaikan keunggulan dalam kalangan pelbagai jenis pengetahuan dan rahsia. Sifat dapat dihayati secara langsung dan kemudahan pengamalan mendahului persembahan biasa serta kegiatan harian yang diterangkan kemudian dalam bab ini. Sifatnya yang tidak binasa turut menjawab pertentangan dengan ganjaran yang terhad: ajaran ini menyentuh hubungan dengan Krishna yang pemenuhannya dikemukakan sebagai berkekalan.",
+      "reason": "9.2 directly realisable means directly experienced/realised, not a teaching physically brought into existence.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.4 Makna",
+      "before": "Oleh wujudku yang tidak terwujud, seluruh dunia ini diliputi. Segala makhluk berdiam di dalam diriku, namun aku tidak berdiam di dalam mereka.",
+      "after": "Melalui bentukku yang tidak terzahir, seluruh dunia ini diliputi. Segala makhluk berdiam di dalam diriku, namun aku tidak berdiam di dalam mereka.",
+      "reason": "9.4 unmanifest FORM is not non-existence; preserve the English combination of unmanifest and form.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.4 Huraian",
+      "before": "Krishna meliputi seluruh dunia melalui wujudnya yang tidak terwujud. Segala makhluk wujud di dalam dirinya, tetapi baginda berkata bahawa baginda tidak wujud di dalam mereka. *Avyakta-mūrti* menggabungkan “tidak terwujud” dengan “wujud”, menggambarkan cara kehadirannya. Kedua-dua pernyataan itu menetapkan hubungan yang tidak seimbang: makhluk bergantung kepadanya, manakala kewujudannya tidak terbatas kepada kewujudan mereka. Ayat berikutnya membawa pernyataan itu lebih jauh.",
+      "after": "Krishna meliputi seluruh dunia melalui bentuknya yang tidak terzahir. Segala makhluk wujud di dalam dirinya, tetapi baginda berkata bahawa baginda tidak wujud di dalam mereka. *Avyakta-mūrti* menggabungkan “tidak terzahir” dengan “bentuk”, menggambarkan cara kehadirannya. Kedua-dua pernyataan itu menetapkan hubungan yang tidak seimbang: makhluk bergantung kepadanya, manakala kewujudannya tidak terbatas kepada kewujudan mereka. Ayat berikutnya membawa pernyataan itu lebih jauh.",
+      "reason": "Keep unmanifest form in the Explanation while retaining wujud where the English actually means existence. The avyakta-murti gloss explicitly pairs unmanifest with form, not non-existence with existence.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.6 Makna",
+      "before": "Sebagaimana angin besar, yang bergerak ke mana-mana, sentiasa bersemayam di ruang angkasa, fahamilah bahawa segala makhluk dengan cara yang sama bersemayam di dalam diriku.",
+      "after": "Sebagaimana angin besar, yang bergerak ke mana-mana, sentiasa bersemayam di ruang, fahamilah bahawa segala makhluk dengan cara yang sama bersemayam di dalam diriku.",
+      "reason": "9.6 space is not restricted to outer space; wind moves within space.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.6 Huraian",
+      "before": "Angin besar bergerak ke mana-mana sambil kekal berada di dalam ruang angkasa. Krishna memberitahu Arjuna supaya memahami kewujudan segala makhluk di dalam dirinya melalui perbandingan ini. Pelbagai pergerakan dan perubahan mereka berlaku di dalam satu diri yang menampung mereka. Gambaran ini mengikuti pengisytiharannya bahawa baginda mendatangkan makhluk ke dalam kewujudan dan menyokong mereka tanpa berada di dalam mereka.",
+      "after": "Angin besar bergerak ke mana-mana sambil kekal berada di dalam ruang. Krishna memberitahu Arjuna supaya memahami kewujudan segala makhluk di dalam dirinya melalui perbandingan ini. Pelbagai pergerakan dan perubahan mereka berlaku di dalam satu diri yang menampung mereka. Gambaran ini mengikuti pengisytiharannya bahawa baginda mendatangkan makhluk ke dalam kewujudan dan menyokong mereka tanpa berada di dalam mereka.",
+      "reason": "9.6 space is not restricted to outer space; wind moves within space.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.7 Makna",
+      "before": "Pada penghujung sesuatu kalpa, segala makhluk memasuki alamku, putera Kunti. Pada permulaan sesuatu kalpa, aku memancarkan mereka semula.",
+      "after": "Pada penghujung sesuatu kalpa, segala makhluk memasuki *prakṛti*-ku, putera Kunti. Pada permulaan sesuatu kalpa, aku memancarkan mereka semula.",
+      "reason": "9.7 my nature is the prakriti already named in the English Explanation, not a separate personal heavenly realm.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.8 Makna",
+      "before": "Dengan menguasai alamku sendiri, aku memancarkan semula berulang kali seluruh himpunan makhluk ini, yang tidak berdaya di bawah kekuasaan alam.",
+      "after": "Dengan menguasai *prakṛti*-ku sendiri, aku memancarkan semula berulang kali seluruh himpunan makhluk ini, yang tidak berdaya di bawah kekuasaan alam.",
+      "reason": "9.8 retain command of OWN nature/Prakriti; the Explanation already names it explicitly.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.10 Huraian",
+      "before": "Huraian ini memberi *prakṛti* peranan yang menghasilkan sambil meletakkan perjalanannya di bawah pengawasan Krishna. Makhluk yang bergerak dan yang tidak bergerak bersama-sama menyatakan keluasan dunia yang terwujud. Kata kerja berputar menyampaikan proses yang berterusan dan bukannya satu tindakan yang selesai sekali gus. Gambaran teologi ini dengan itu menghubungkan proses kejadian alam dengan kedaulatan ilahi sambil mengekalkan pembezaan antara proses dunia dengan diri yang di bawah pengawasannya proses itu berlangsung.",
+      "after": "Huraian ini memberi *prakṛti* peranan yang menghasilkan sambil meletakkan perjalanannya di bawah pengawasan Krishna. Makhluk yang bergerak dan yang tidak bergerak bersama-sama menyatakan keluasan dunia yang terzahir. Kata kerja berputar menyampaikan proses yang berterusan dan bukannya satu tindakan yang selesai sekali gus. Gambaran teologi ini dengan itu menghubungkan proses kejadian alam dengan kedaulatan ilahi sambil mengekalkan pembezaan antara proses dunia dengan diri yang di bawah pengawasannya proses itu berlangsung.",
+      "reason": "9.10 manifested world: distinguish manifestation from mere existence.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.13 Makna",
+      "before": "Tetapi jiwa-jiwa agung, Partha, yang berlindung pada sifat ilahi dan mengenaliku sebagai asal-usul makhluk yang tidak binasa, memujaku dengan fikiran yang tidak berbelah bahagi.",
+      "after": "Tetapi jiwa-jiwa agung, Partha, yang berlindung pada sifat ilahi dan mengenaliku sebagai asal-usul yang tidak binasa bagi makhluk, memujaku dengan fikiran yang tidak berbelah bahagi.",
+      "reason": "9.13 imperishability qualifies Krishna as ORIGIN, not the perishing beings that originate from him.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.13 Huraian",
+      "before": "Jiwa-jiwa agung berlindung pada sifat ilahi dan mengenali Krishna sebagai asal-usul makhluk yang tidak binasa. Fikiran mereka tidak berbelah bahagi dalam pemujaan kepadanya. Mereka dipertentangkan dengan orang-orang terkeliru pada ayat sebelumnya, yang harapan, perbuatan dan pengetahuannya sia-sia. Pengetahuan tentang sifat Tuhan yang tidak binasa mengiringi pengabdian yang dengannya jiwa-jiwa agung ini memujanya.",
+      "after": "Jiwa-jiwa agung berlindung pada sifat ilahi dan mengenali Krishna sebagai asal-usul yang tidak binasa bagi makhluk. Fikiran mereka tidak berbelah bahagi dalam pemujaan kepadanya. Mereka dipertentangkan dengan orang-orang terkeliru pada ayat sebelumnya, yang harapan, perbuatan dan pengetahuannya sia-sia. Pengetahuan tentang sifat Tuhan yang tidak binasa mengiringi pengabdian yang dengannya jiwa-jiwa agung ini memujanya.",
+      "reason": "9.13 imperishability qualifies Krishna as ORIGIN, not the perishing beings that originate from him.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.16 Makna",
+      "before": "Akulah upacara Veda dan korban itu; akulah persembahan bagi leluhur serta tumbuhan penyembuh atau persembahan. Akulah mantera, minyak sapi murni, api dan persembahan yang diletakkan di dalamnya.",
+      "after": "Akulah upacara Veda dan korban itu; akulah persembahan bagi leluhur serta tumbuhan penyembuh atau tumbuhan untuk korban. Akulah mantera, minyak sapi murni, api dan persembahan yang diletakkan di dalamnya.",
+      "reason": "9.16 the second alternative is also a PLANT used in sacrifice, not an unrestricted generic offering.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.18 Makna",
+      "before": "Akulah destinasi, penyokong, tuan, saksi, tempat kediaman, tempat berlindung dan sahabat; asal-usul, peleburan, landasan yang kekal, tempat perhentian dan benih yang tidak binasa.",
+      "after": "Akulah destinasi, penyokong, tuan, saksi, tempat kediaman, tempat berlindung dan sahabat; asal-usul, peleburan, landasan yang kekal, tempat berehat dan benih yang tidak binasa.",
+      "reason": "9.18 resting place remains distinct from merely stopping or a temporary waystation.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.19 Huraian",
+      "before": "Krishna mengisytiharkan bahawa baginda memberikan haba, menahan hujan dan melepaskannya. Baginda menyamakan dirinya dengan keabadian dan kematian, serta dengan *sat* dan *asat*, ada dan tiada. Pasangan yang kedua itu juga membawa erti terwujud dan tidak terwujud dalam huraian tentang kewujudan kosmik. Kedua-dua kuasa yang menampung dan memusnahkan, serta kedua-dua sisi keadaan berpasangan ini, dirangkum dalam pengisytiharannya.",
+      "after": "Krishna mengisytiharkan bahawa baginda memberikan haba, menahan hujan dan melepaskannya. Baginda menyamakan dirinya dengan keabadian dan kematian, serta dengan *sat* dan *asat*, ada dan tiada. Pasangan yang kedua itu juga membawa erti terzahir dan tidak terzahir dalam huraian tentang kewujudan kosmik. Kedua-dua kuasa yang menampung dan memusnahkan, serta kedua-dua sisi keadaan berpasangan ini, dirangkum dalam pengisytiharannya.",
+      "reason": "9.19 preserve the additional manifest/unmanifest senses separately from the already stated existence/non-existence pair.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.20 Makna",
+      "before": "Mereka yang mengetahui tiga Veda, meminum soma dan disucikan daripada kesalahan memujaku melalui korban serta mencari syurga. Setelah mencapai alam Indra yang penuh jasa, mereka menikmati kesenangan ilahi para dewa di sana.",
+      "after": "Mereka yang mengetahui tiga Veda, meminum soma dan disucikan daripada kesalahan memujaku melalui korban serta mencari syurga. Setelah mencapai alam Indra yang penuh pahala, mereka menikmati kesenangan ilahi para dewa di sana.",
+      "reason": "9.20 the realm is characterised by spiritual merit, not secular services.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.21 Makna",
+      "before": "Setelah menikmati dunia syurgawi yang luas itu, mereka memasuki dunia fana apabila jasa mereka habis. Demikianlah, dengan mengikuti agama tiga Veda dan menginginkan ganjarannya, mereka memperoleh pemergian dan kepulangan yang berulang.",
+      "after": "Setelah menikmati dunia syurgawi yang luas itu, mereka memasuki dunia fana apabila pahala mereka habis. Demikianlah, dengan mengikuti agama tiga Veda dan menginginkan ganjarannya, mereka memperoleh pemergian dan kepulangan yang berulang.",
+      "reason": "9.21 karmic merit is exhausted; the performed services themselves do not literally run out.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.21 Huraian",
+      "before": "Kenikmatan syurgawi berlangsung sehingga jasa yang menampungnya habis. Para pemuja itu kemudian kembali ke dunia fana. Mengikuti tiga Veda sambil menginginkan kesenangan yang dijanjikannya dengan itu menghasilkan pemergian dan kepulangan yang berulang. Ganjaran diperoleh dan dihabiskan, selepas itu kewujudan fana bersambung semula. Inilah jalan yang dipertentangkan Krishna dengan pemujaan yang teguh kepadanya semata-mata.",
+      "after": "Kenikmatan syurgawi berlangsung sehingga pahala yang menampungnya habis. Para pemuja itu kemudian kembali ke dunia fana. Mengikuti tiga Veda sambil menginginkan kesenangan yang dijanjikannya dengan itu menghasilkan pemergian dan kepulangan yang berulang. Ganjaran diperoleh dan dihabiskan, selepas itu kewujudan fana bersambung semula. Inilah jalan yang dipertentangkan Krishna dengan pemujaan yang teguh kepadanya semata-mata.",
+      "reason": "Keep the merit supporting heavenly reward finite in the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.30 Huraian",
+      "before": "Malah seseorang yang berkelakuan amat buruk hendaklah dianggap baik jika orang itu memuja Krishna dengan pengabdian yang tidak berbelah bahagi. Sebab yang dinyatakan ialah bahawa tekadnya telah diarahkan dengan betul. Krishna meletakkan pertimbangan penentu ini pada pemujaan eksklusif terhadap dirinya. Ayat berikutnya menambah bahawa pengabdi sedemikian segera menjadi benar dan mencapai kedamaian yang berkekalan.",
+      "after": "Malah seseorang yang berkelakuan amat buruk hendaklah dianggap baik jika orang itu memuja Krishna dengan pengabdian yang tidak berbelah bahagi. Sebab yang dinyatakan ialah bahawa tekadnya telah diarahkan dengan betul. Krishna meletakkan pertimbangan penentu ini pada pemujaan eksklusif terhadap dirinya. Ayat berikutnya menambah bahawa pengabdi sedemikian segera menjadi soleh dan mencapai kedamaian yang berkekalan.",
+      "reason": "9.30–31 becomes righteous is moral righteousness, not becoming true.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.31 Huraian",
+      "before": "Pengabdi yang baru diterangkan segera menjadi benar dan mencapai kedamaian yang berkekalan. Krishna kemudian memerintahkan Arjuna supaya mengisytiharkan bahawa pengabdinya tidak binasa. Kedua-dua ayat itu menggabungkan pertimbangan bahawa pelaku kesalahan yang mengabdi secara eksklusif hendaklah dianggap baik dengan janji tentang kebenaran, kedamaian dan pemeliharaan yang menyusul. Jaminan itu dinyatakan sebagai kata Krishna kepada pengabdinya.",
+      "after": "Pengabdi yang baru diterangkan segera menjadi soleh dan mencapai kedamaian yang berkekalan. Krishna kemudian memerintahkan Arjuna supaya mengisytiharkan bahawa pengabdinya tidak binasa. Kedua-dua ayat itu menggabungkan pertimbangan bahawa pelaku kesalahan yang mengabdi secara eksklusif hendaklah dianggap baik dengan janji tentang kesolehan, kedamaian dan pemeliharaan yang menyusul. Jaminan itu dinyatakan sebagai kata Krishna kepada pengabdinya.",
+      "reason": "9.30–31 becomes righteous is moral righteousness, not becoming true. 9.31 ensuing righteousness is distinct from truthfulness or truth as a metaphysical category.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.33 Makna",
+      "before": "Apatah lagi para Brahmin yang berjasa dan para resi diraja yang berbakti! Setelah datang ke dunia yang tidak kekal dan penuh derita ini, pujalah aku.",
+      "after": "Apatah lagi para Brahmin yang berpahala dan para resi diraja yang berbakti! Setelah datang ke dunia yang tidak kekal dan penuh derita ini, pujalah aku.",
+      "reason": "9.33 meritorious Brahmins concerns religious merit, not only having rendered services; retain the explicit higher standing.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.33 Huraian",
+      "before": "Perbandingan itu memberi para Brahmin yang berjasa dan para resi diraja yang berbakti kedudukan yang lebih tinggi daripada kumpulan yang dinamakan pada ayat sebelumnya: jika kumpulan-kumpulan itu dapat mencapai destinasi tertinggi, apatah lagi mereka ini. Krishna kemudian memerintahkan Arjuna supaya memujanya. Sebab yang diberikan ialah keadaan dunia yang telah dimasuki Arjuna—tidak kekal dan penuh derita. Pemujaan ialah arahan langsung yang mengikuti perbandingan bertingkat tersebut.",
+      "after": "Perbandingan itu memberi para Brahmin yang berpahala dan para resi diraja yang berbakti kedudukan yang lebih tinggi daripada kumpulan yang dinamakan pada ayat sebelumnya: jika kumpulan-kumpulan itu dapat mencapai destinasi tertinggi, apatah lagi mereka ini. Krishna kemudian memerintahkan Arjuna supaya memujanya. Sebab yang diberikan ialah keadaan dunia yang telah dimasuki Arjuna—tidak kekal dan penuh derita. Pemujaan ialah arahan langsung yang mengikuti perbandingan bertingkat tersebut.",
+      "reason": "9.33 meritorious Brahmins concerns religious merit, not only having rendered services; retain the explicit higher standing.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IX.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini ialah penulisan asli berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).",
+      "after": "2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, jilid VIII (1882), Bab IX.** Perbandingan domain awam bagi urutan dan peristilahan bab ini. Makna dan huraian di sini menterjemahkan penulisan asli dalam bahasa Inggeris berdasarkan Sanskrit yang dipaparkan, bukannya penghasilan semula terjemahan Telang. [Bab IX](https://sacred-texts.com/book/the-bhagavadgita/chapter-ix).",
+      "reason": "Keep original English authorship/Sanskrit basis/non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sumber",
+      "before": "3. **Shankara dan Shridhara, ulasan Sanskrit tentang Bhagavad Gita 9.32.** Huraian mereka tentang *pāpa-yoni* dan kumpulan sosial yang dinamakan dibandingkan dalam catatan pada ayat tersebut. Ulasan Sanskrit klasik dirujuk secara langsung; huraian di sini ditulis baharu. [Ulasan asal](https://www.bhagavadgita.eu/en/?p=4005).\n",
+      "after": "3. **Shankara dan Shridhara, ulasan Sanskrit tentang Bhagavad Gita 9.32.** Huraian mereka tentang *pāpa-yoni* dan kumpulan sosial yang dinamakan dibandingkan dalam catatan pada ayat tersebut. Ulasan Sanskrit klasik dirujuk secara langsung untuk huraian bahasa Inggeris yang ditulis baharu; huraian bahasa Melayu di sini ialah terjemahannya. [Ulasan asal](https://www.bhagavadgita.eu/en/?p=4005).\n",
+      "reason": "Source3 direct Sanskrit consultation belongs to original English authorship; Malay translates that newly written Explanation.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, ALL34 full Meaning/Explanation pairs in untruncated ranges1–12,13–24,25–34 including both full9.32 paragraphs, and all3 Sources. Exact paragraph corrections authored unapplied in task workspace while Vietnamese full build finishes. No Malay source or reviewed count changed.",
+    "9.1–6 preserve recipientFREEresentment/notfaultfinding (notonlyENVY), MOSTsecretKNOWLEDGE PLUSREALISEDunderstanding (experience, notphysicalexistence), harmfulEVILrelease, ROYALpreeminence/HIGHESTPURIFIERteaching ratherthanforcedpersonalpurifier/DI RECTREALISABILITY/dharma/EASYpractice/IMPERISHABLE, NOFAITH→NOTREACHKrishna→repeatedBIRTHDEATH, UNMANIFESTFORMnotNONEXISTENCE/allworldPERVADED/ALLbeingsINHIM butHENOTINTHEM, THENbeingsNOTINHIM/sovereignYOGA/SELFsustainsPRODUCESbeingswhileUNESTABLISHEDinthe m/pairedclaims preserved, WINDmovesALLwaysrestinginSPACE/generalspace notouterspaceonly. Existing Lordly yoga daulat already preserves sovereignty.",
+    "9.7–15 retain KALPAEND ALLbeingsENTERMYNATURE/Prakriti (English Explanation already names it)/KALPABEGINsendforthAGAIN, OWNPrakriticontrolled/repeatedALLmultitude/POWERLESSunderNATURE/LORDversusbeingsdistinction, CREATIONactionNOTBIND/asTHOUGHuninvolved notactualnonagentinvolvementdenied/noATTACHMENT, naturePRODUCTIVE underSUPERVISION/movingANDunmoving/CONTINUINGturning notsinglefinishedact, HUMANBODYappearance/GREATLORDsameSPEAKER/unrecognisedHIGHERnature, ALLhopesACTSknowledgeFRUITLESS/MOGHA/lostunderstanding/deludingRAKSHASAASURAnature versusGREATSOULdivinenature/IMPERISHABLEORIGIN notimperishablecreatedbeings/UNDIVIDEDMINDS worship, praiseSTRIVINGFIRMVOWS/BOWDEVOTION/CONTINUALLYUNITED, KNOWLEDGEsacrifice ONENESSDISTINCTIONMANYforms/FACESEVERYWHERE andmultipletraditionalexplanations. No ritual or cosmological claims secularised.",
+    "9.16–24 preserve VEDICRITE/SACRIFICE/ANCESTRALOFFERING/HEALINGORSACRIFICIALPLANT (both alternatives plants)/MANTRAGHEEFIREACTOFOFFERING andausadhaPLANTFOODMEDICINAL range, FATHERMOTHER SUSTAINERGRANDFATHER with noaddedpaternalrestriction/KNOWABLEPERSONALPURIFIER/OM/RIGSAMAYAJUR, ALLsource-relationalnames includingDWELLINGREFUGEFRIEND andRESTINGPLACE/IMPERISHABLESEED, HEAT/RAINHELD ANDRELEASED/IMMORTALITYDEATH/SATASAT beingNONbeing withadditionalMANIFESTUNMANIFESTgloss separatelyretained, THREEVEDAknowers/SOMA/purification/SACRIFICE seekingHEAVEN→INDRArealm/GODpleasures/FINITEKARMICMERIT exhausted→MORTALworld/goCOMINGAGAIN, MEALONEcontinualcontemplationEXCLUSIVEworship→KrishnaCARRIES acquisitionPRESERVATION/acquiringLACKING preservingGAINED, OTHERDEITYfaithSACRIFICE MEALONE YETIMPROPER/avidhipurvakam/notknowingTRUEENJOYERandLORD→FALLAWAY. Both limited-reward hierarchy and improper-worship judgement explicit.",
+    "9.25–31 preserve FOURworshipDESTINATIONS gods/ANCESTORS/SPIRITS/ME, ALLFOURsimpleofferingmaterials LEAFFLOWERFRUITWATER/devotionACTANDGIVER/disciplinedSINCEREself/ASNAMI literallyEATPARTAKE andgivercondition notmoralworthiness, WHATEVERDO EATOFFER GIVE AUSTERITY asMEoffering/dailyactionCONTINUES, releaseBOTHfavourableUNfavourablefruitBONDS/yogarenunciation→ME, EQUALALLbeings/noneHATEFUL orSPECIALLYDEAR YET devoteeMUTUALINDWELLING bothclaimskept, EVENVERYBADCONDUCT withUNDIVIDEDdevotion shouldbeGOOD becauseRIGHTRESOLVE thenSOONRIGHTEOUS (not merelyTRUE)/ENDURINGPEACE/PROCLAIMDEVOTEENOTPERISH. No sanitising the exclusivity or the conditional weight of devotion.",
+    "9.32–34 preserve literal SINFULBIRTH/womenVAISHYASHUDRAS/HIGHESTdestination/refuge. SHANKARA groupswomenVaishyaShudra asSIN FULBIRTH; SHRIDHARA LOWBIRTHseparate THENagriculturalVAISHYAS andwomenSHUDRAS EXCLUDEDVEDICSTUDY, differingLISTGROUPING/notcollapsed.9.33 MERITORIOUSBRAHMINS/DEVOTEDROYALSAGES EXPLICITHIGHERstanding/HOWMUCHMORE/impermanentUNHAPPYworld/WORSHIPcommand remain. No qualification is softened or excused. FinalMINDDEVOTION SACRIFICEBOW/selfUNITED/KrishnaHIGHESTEND/CERTAINarrival and18.65repeat retain sameobjectforMINDWORSHIPBODILYHOMAGE.",
+    "All3 Sources retain pinnedSanskrit/displayedDevanagari/generatedIAST/localtranscriptioncorrections/no modernupstreamtranslation-commentary imports,1882TelangSBEVIII/IX public-domaincomparison/Englishoriginalauthorship, ShankaraShridhara9.32 SanskritcommentariesDIRECTLYconsulted forNEWoriginalENGLISHExplanation/Malayastranslation. All4URLs/citations/IDs/textSourceHash/sourceHash unchanged; exact corrections remain unapplied and uncounted."
+  ],
+  "reviewedAtSourceCommit": "91e79b6995baffbc0295fadd42654a5e682162bc",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "All18 Malay full prose comparisons are complete; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

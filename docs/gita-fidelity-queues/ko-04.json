@@ -1,0 +1,163 @@
+{
+  "language": "ko",
+  "chapter": 4,
+  "versePairs": 42,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "4.1",
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "4.8",
+    "4.9",
+    "4.10",
+    "4.11",
+    "4.12",
+    "4.13",
+    "4.14",
+    "4.15",
+    "4.16",
+    "4.17",
+    "4.18",
+    "4.19",
+    "4.20",
+    "4.21",
+    "4.22",
+    "4.23",
+    "4.24",
+    "4.25",
+    "4.26",
+    "4.27",
+    "4.28",
+    "4.29",
+    "4.30",
+    "4.31",
+    "4.32",
+    "4.33",
+    "4.34",
+    "4.35",
+    "4.36",
+    "4.37",
+    "4.38",
+    "4.39",
+    "4.40",
+    "4.41",
+    "4.42"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-04.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-04.md",
+  "englishSha256": "4e2cb8fbf72579e9e2d5b55f38ee7fac7e96d4693e433a9184bd198dc1fb9504",
+  "translationSha256BeforeCorrections": "7b4dc35bcc974bb4048cf4599958db04b8b34cd7022421d055253d78630d61fa",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "4.1 Meaning",
+      "before": "나는 이 영원한 요가를 비바스바트에게 가르쳤고",
+      "after": "나는 이 오래 지속되는 요가를 비바스바트에게 가르쳤고",
+      "reason": "Meaning says enduring; retain the Explanation’s separately explicit imperishable without strengthening the Meaning to eternal.",
+      "occurrences": 1
+    },
+    {
+      "section": "4.10 Meaning",
+      "before": "많은 이들이 앎의 고행으로 정화되어 나의 상태에 도달하였다.",
+      "after": "많은 이들이 앎의 수련으로 정화되어 나의 상태에 도달하였다.",
+      "reason": "Discipline of knowledge is broader than ascetic austerity; the chapter separately names austerity28.",
+      "occurrences": 1
+    },
+    {
+      "section": "4.10 Explanation",
+      "before": "*Jñāna-tapas*는 앎에 정화하는 고행의 성격을 부여한다.",
+      "after": "*Jñāna-tapas*는 앎에 정화하는 수련의 성격을 부여한다.",
+      "reason": "Keep knowledge’s purifying discipline rather than narrowing it to austerity.",
+      "occurrences": 1
+    },
+    {
+      "section": "4.11 Meaning",
+      "before": "파르타여, 모든 길에서 사람들은 나의 길을 따른다.",
+      "after": "파르타여, 모든 방식으로 사람들은 나의 길을 따른다.",
+      "reason": "In every WAY concerns manners of approach; retain the separate metaphor MY PATH rather than merging both into paths.",
+      "occurrences": 1
+    },
+    {
+      "section": "4.11 Explanation",
+      "before": "그는 또한 사람들이 모든 길에서 자신의 길을 따른다고 선언한다.",
+      "after": "그는 또한 사람들이 모든 방식으로 자신의 길을 따른다고 선언한다.",
+      "reason": "Retain every WAY versus MY PATH distinction without adding a claim about every separate religious path.",
+      "occurrences": 1
+    },
+    {
+      "section": "4.27 Meaning",
+      "before": "다른 이들은 감각들의 모든 활동과 생명의 호흡들을, 앎으로 불을 지핀 요가의 자제라는 불 속에 바친다.",
+      "after": "다른 이들은 감각과 생명의 호흡 양쪽의 모든 활동을, 앎으로 불을 지핀 요가의 자제라는 불 속에 바친다.",
+      "reason": "Offer ALL ACTIVITIES of BOTH senses and vital breaths, not activities of senses plus breaths themselves;30 separately offers breaths into breaths.",
+      "occurrences": 1
+    },
+    {
+      "section": "4.27 Explanation",
+      "before": "감각들의 모든 활동과 생기는 요가적 자제의 불 속에 바쳐진다.",
+      "after": "감각과 생기 양쪽의 모든 활동이 요가적 자제의 불 속에 바쳐진다.",
+      "reason": "Restore scope of all activities over BOTH coordinated senses and breaths.",
+      "occurrences": 1
+    },
+    {
+      "section": "4.31 Meaning",
+      "before": "제사에서 남은 감로를 마시는 이들은 영원한 브라흐만에 도달한다.",
+      "after": "제사에서 남은 감로를 먹는 이들은 영원한 브라흐만에 도달한다.",
+      "reason": "Use consume/eat as the Explanation does, rather than adding that nectar is specifically drunk.",
+      "occurrences": 1
+    },
+    {
+      "section": "excerpt",
+      "before": "신적 현현, 희생 제사, 해방하는 앎에 관한 42개 구절 전체의 새로운 의미 서술과 맥락에 따른 해설.",
+      "after": "신적 현현, 희생 제사, 해방하는 앎에 관한 42개 구절 전체에 대해 새롭게 집필한 의미와 맥락에 따른 해설의 한국어 번역.",
+      "reason": "Identify translation of original commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "각 **의미** 항목은 산스크리트어를 한국어로 전한다.",
+      "after": "각 **의미** 항목은 산스크리트어의 영어 번역을 한국어로 전한다.",
+      "reason": "Retain English mediation rather than claiming direct Sanskrit translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute Explanation to English without changing its described scope.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기 실린 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어에 기초하여 새롭게 집필한 것이다.",
+      "after": "여기 실린 의미와 해설은 화면에 표시된 산스크리트어에 기초하여 새롭게 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Preserve English original authorship, displayed Sanskrit basis, non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and compared complete title/excerpt/tags/metadata/introduction, all42 full Meaning/Explanation pairs in ranges1–14,15–28,29–42, and all3 Sources against current English. Twelve exact wording/provenance corrections authored/unapplied.",
+    "4.1 Meaning enduring distinguished from Explanation imperishable; Vivasvan→Manu→Ikshvaku transmission, royal sages and interruption2, devoteeANDfriend3, Arjuna chronologicalquestion4/repeatedbirthsasymmetricmemory5 intact.4.6Shankara apparentembodimentthroughdivinemaya versusRamanujafreechosenmanifestationpreservingdivinequalities BOTHnotordinarykarmicbirth; all3purposesincludingDESTROYWRONGDOERS8/ageAFTERage unchanged.9liberationnorenewedbirth/arrivalKRISHNA,10knowledgeDISCIPLINE notnarrowausterity,11everyWAY versusMYpath wording clarified;12quickgodworshipsuccessdifferentfromliberation,13FOURVARNAScreatedKRISHNA/qualitiesactions and18duties plusCREATORNONDOER unchanged.",
+    "4.14–24 nofruitdesire→nonbindingknowledgeofHISfreedom, earlierseekersACT15, action/wrongaction/inaction17 difficultethicsnotmerevisibleactivity,18seesINACTIONinACTION ANDreverse, desires/intentionsburnedcapacityBIND19, fullyactiveyetDOESNOTHING20, MeaningmentalPOSSESSIVENESS versusExplanationPOSSESSIONS21 retained,22envy/successfailureevenness,23offeringnonprivateachievement/bindingaccumulation,24ALLsacrificialelementsBRAHMAN includinginstrumentagentact intact.",
+    "4.25–33 cataloguegods/Brahman25, sensesINrestraintfires versusobjectsINsensefires26, ALLACTIVITIES ofBOTHsensesANDbreaths27 corrected distinctlyfromBREATHSinBREATHS30;28goods/austerity/yoga/studyknowledge allnames,29prana→apanaANDreverse movementsrestrained,31consumeNECTARremainder/eternalBrahman/NOSACRIFICEdeniesevenTHISworldthenOTHER,32sacrificesALLarisefromACTION releaseKNOWLEDGE,33knowledgeSACRIFICEhighermaterial/ALLactioncompletedKNOWLEDGE retained.",
+    "4.34prostration/inquiry/service BOTHsubmissionANDquestions,35ALLbeingsSELFthenKRISHNA/noconfusion,36EVENIFgreatestsinner,37burningALLactionbindingefficacy/egoicownership,38knowledgewithinSELFinduecourse (Korean idiom 때가되면 not an explicit predetermined appointment),39faithdedicationsensecontrolTHENknowledgequickpeace,40faithlessDOUBTINGpersonperishes neitherworldnorhappinessliteral,41yogarenunciation+knowledgecutdoubtselfmastery,42swordKNOWLEDGEcutignoranceborndoubt/standyogaRISEbattlefield allpreserved.",
+    "All3Sources preserve pinnedclassicalrevision/displayedDevanagari→IAST/localcorrections/noimportedmodernupstreamtranslationsorcommentary; Telang1882VIIIChapterIVpublicdomainsequence/terminology comparison and EnglishoriginalnotTelangphrasing; Shankara/Ramanuja4.6 Sanskritcommentary comparisonnotmoderncommentaryreproduction. All4URLs,sourcehashes,citations unchanged."
+  ],
+  "comparedVersePairs": 42,
+  "reviewedAtSourceCommit": "6049dc9702f298ab3c3297a0bfcf60d332bcf157",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

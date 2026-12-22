@@ -1,0 +1,129 @@
+{
+  "language": "ko",
+  "chapter": 5,
+  "versePairs": 29,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "5.1",
+    "5.2",
+    "5.3",
+    "5.4",
+    "5.5",
+    "5.6",
+    "5.7",
+    "5.8",
+    "5.9",
+    "5.10",
+    "5.11",
+    "5.12",
+    "5.13",
+    "5.14",
+    "5.15",
+    "5.16",
+    "5.17",
+    "5.18",
+    "5.19",
+    "5.20",
+    "5.21",
+    "5.22",
+    "5.23",
+    "5.24",
+    "5.25",
+    "5.26",
+    "5.27",
+    "5.28",
+    "5.29"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationSha256BeforeCorrections": "980f133328e4f43bd89c64e22c4b1942d28176226366054eed1cb65596a4a206",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "5.8 Meaning",
+      "before": "수련된 실재의 앎을 지닌 자는",
+      "after": "수련을 갖추고 실재를 아는 자는",
+      "reason": "Disciplined qualifies the KNOWER, not reality or knowledge as the Korean modifier placement suggests.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.10 Explanation",
+      "before": "잎은 물속 환경에 머물면서도 물은 보통의 방식처럼 잎에 붙지 않는다.",
+      "after": "잎은 물이 있는 환경에 머물면서도 물은 보통의 방식처럼 잎에 붙지 않는다.",
+      "reason": "Watery setting does not assert the lotus leaf is underwater; keep the contact-without-clinging image.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.13 Meaning",
+      "before": "마음으로 모든 행위를 버리고 스스로를 다스리는 육신을 지닌 자는 아홉 문이 있는 성에서 행복하게 머물며, 행위하지도 행위하게 하지도 않는다.",
+      "after": "육신을 지니고 스스로를 다스리는 자는 마음으로 모든 행위를 버리고 아홉 문이 있는 성에서 행복하게 머물며, 행위하지도 행위하게 하지도 않는다.",
+      "reason": "Self-governance qualifies the embodied PERSON, rather than a self-governing body possessed by the person.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.13 Explanation",
+      "before": "스스로를 다스리는 육신을 지닌 자아는 마음으로 모든 행위를 포기한 뒤 그곳에서 행복하게 머문다.",
+      "after": "육신을 지니고 스스로를 다스리는 자아는 마음으로 모든 행위를 포기한 뒤 그곳에서 행복하게 머문다.",
+      "reason": "Attach self-governance to the SELF, not to the BODY.",
+      "occurrences": 1
+    },
+    {
+      "section": "5.21 Explanation",
+      "before": "외부 접촉에서 벗어난 사람은 자아 안에서 행복을 찾는다.",
+      "after": "외부 접촉에 대한 집착에서 벗어난 사람은 자아 안에서 행복을 찾는다.",
+      "reason": "Detached from contacts concerns freedom from attachment, not necessarily removal of all contact; keep the Meaning’s explicit unattached sense.",
+      "occurrences": 1
+    },
+    {
+      "section": "excerpt",
+      "before": "포기, 평등한 시선, 내면의 자유를 다룬 29개 구절 전체에 대한 독창적인 의미와 문맥적 해설.",
+      "after": "포기, 평등한 시선, 내면의 자유를 다룬 29개 구절 전체에 대해 새롭게 집필한 의미와 문맥적 해설의 한국어 번역.",
+      "reason": "Attribute original English commentary as translated into Korean.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "각 **의미** 항목은 산스크리트어를 한국어로 전한다.",
+      "after": "각 **의미** 항목은 산스크리트어의 영어 번역을 한국어로 전한다.",
+      "reason": "Preserve English mediation rather than a direct Sanskrit-to-Korean authorship claim.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute Explanation translation to English, preserving described scope.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "위의 의미와 해설은 표시된 산스크리트어를 바탕으로 새롭게 집필한 것이며, 텔랑의 번역을 재현한 것이 아니다.",
+      "after": "위의 의미와 해설은 표시된 산스크리트어를 바탕으로 새롭게 집필한 영어 원문을 한국어로 옮긴 것이며, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Preserve English original writing, displayed Sanskrit basis, and explicit non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read and directly compared full title/excerpt/tags/identifiers/introduction, all29 full Meaning/Explanation pairs in ranges1–15/16–29, and both complete Sources against current English. Nine exact wording/provenance corrections authored and unapplied; chapter uncounted pending corrected-source commit and verification.",
+    "5.1–7 practicalchoice Arjuna/knowledgeburnactionandRISEyoga4 linked, BOTHhighestgoodbutACTIONdisciplineSUPERIOR2, renunciantneitherHATECRAVE3,immatureentireseparation4 vsestablishedEITHERgainBOTHfruit andSHAREDDESTINATION5, yogaNEEDEDforrenunciation6, OWNSELFisSELFofALLbeings7 notmerelyLIKE preserved.",
+    "5.8–15 disciplinescopeKNOWER8 corrected; allbodilyactivitylist andI DO NOTHING preserved including9excretion/eyes,lotusleafCONTACTnotUNDERWATER10 corrected;11bodyMINDunderstandingANDsensesTHEMSELVES notONLYsenses/SELFpurification;12rel=nofruitPEACE versusDESIREattachmentBONDS;13self-governedPERSONnotbody corrected inbothblocks,NINEgates exact2eyes2ears2nostrilsmouth2loweropenings/mentalrenunciationNEITHERactsNORcauses;14lordcreatesNEITHERagencyNORactionsNORfruitlink/natureOPERATES/sovereignSELF and15ALLPERVADINGtakesNEITHERsinNORmerit/ignoranceCAUSEconfusion—notapprovalgoodorbad—correct.",
+    "5.16–22 knowledgeDESTROYSignoranceILLUMINATESsupreme,sunagency16, repeatedTHATunderstandingSELFsteadfastrefuge17—notYOUR—andNORETURNreleasebirth intact;18learnedHUMBLEBRAHMINcowELEPHANTdogDOGCOOKERlowliteralIMPUREpresupposedhierarchy preserved,19EQUALITY/BrahmanfaultlessliberationHEREduringEMBODIEDlife,20pleasant/unpleasanteventscontinuewithoutshake,21unattachedCONTACTSnottotalremoval clarified,22contactpleasuresBEGINENDcausesSUFFERING/rejectdelight retained.",
+    "5.23mustWITHSTANDdesireangerBEFOREDEATHpresentlife,24MeaningESTABLISHEDBrahman versusExpBECOMINGBrahman distinct,25ALLbeingWELFAREethicaldimension/lokasamgraha3 intact,26renunciantsrestraintSELFknowledge/surroundingliberation,27externalcontactOUT/gazeBETWEENeyebrows/pranaapanamovementsNOSTRILS balanced and28COMPLETESsentence(sensesmindunderstanding,liberationgoal,nodesireFEARanger) ALWAYSfree,29KRISHNArecipientENJOYERsacrificesausterity,LORDALLWORLDS/FRIENDALLBEINGS allroles/sacredorderdevotionnextchapter retained.",
+    "BothSources preserve pinnedrevision/displayedDevanagari→generatedIAST/localcorrections/noimportedupstreammoderntranslationscommentary, Telang1882SBEVIIIChapterVpublicdomainsequence/terminology comparison, originalEnglishwritingnotreproduction. All3URLs,citations,identifiers/sourcehashes intact."
+  ],
+  "comparedVersePairs": 29,
+  "reviewedAtSourceCommit": "6049dc9702f298ab3c3297a0bfcf60d332bcf157",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

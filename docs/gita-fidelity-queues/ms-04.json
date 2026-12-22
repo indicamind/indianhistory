@@ -55,8 +55,8 @@
   "translationSha256BeforeCorrections": "40d00d60a19686f2c073942e9fbfc6ca6928c21669f6c77e16f7b01658eb69c8",
   "comparedAtSourceCommit": "60a99a489b8a034b1e62c1d4883fc8b48b678b18",
   "correctionsApplied": true,
-  "countedAsReviewed": false,
-  "verificationPassed": false,
+  "countedAsReviewed": true,
+  "verificationPassed": true,
   "corrections": [
     {
       "section": "excerpt",
@@ -139,7 +139,9 @@
     "every full Meaning/Explanation pair",
     "complete Sources"
   ],
-  "nextAction": "Commit corrected source first, then verify the complete current committed-source website/offline build, generated assets, scripture/search services, social previews, local HTTP and the installed extension with networking disabled. Do not count until all checks pass.",
+  "nextAction": "Complete full prose comparison, exact source corrections and commit, current-source website/offline/package/search/social/local verification and installed-reader checks passed.",
   "translationSha256AfterCorrections": "9636013e3632cde2609dc63d61284846d862e847895442d65200c07320c3d67b",
-  "correctionsAppliedAtCommitBaseline": "345355e6c042c440d0a9fb4596c57fdfcfe8ddbb"
+  "correctionsAppliedAtCommitBaseline": "345355e6c042c440d0a9fb4596c57fdfcfe8ddbb",
+  "verifiedSourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b",
+  "commentarySourceCommit": "27b2b13925212ffdebf05f6154850e8ad510833b"
 }

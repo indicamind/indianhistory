@@ -1,0 +1,64 @@
+{
+  "language": "ks",
+  "chapter": 6,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+  "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-06.md",
+  "translationSha256BeforeCorrections": "1236d1d0983b7b0f5371f2a656c31e126c35c359d2ea378cd14e3dd741846ac7",
+  "reviewedAtSourceCommit": "9964ad8320deabae2cdc43b9a35d4970fa14a6df",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all4 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all47 full Meaning/Explanation pairs in ranges1–10,11–20,21–30,31–40,41–47, and all4 complete Sources against unchanged approved English. Clarify original English prose translated into Kashmiri in excerpt/Explanation method/Source2; Meaning method already explicit. Restore turbulent mind6.34 as causing turmoil rather than making noise; make HEREAFTER6.40 explicitly afterdeath in both blocks rather than merely later. No other substantive departures found. Exact corrections queued, source manuscript unchanged and uncounted before correction/source commit/current-source website/offline verification. All numeric values, source URLs, citationmarkers, hashes and identifiers retained.",
+    "6.1–10 REQUIREDaction noFRUITdependence definesRENUNCIANTYOGIN, merelyNOsacredFIREorNOACTIVITYinsufficient;HOUSEHOLDERritualobligation andinwardrenunciationChapter5 retained.2 RENUNCIATION=YOGA, NOONEyoginwithoutdesire-shapedSANKALPArelinquishment necessary.3 BEGINNINGcontemplativeACTIONmeans versus SAMEPERSONESTABLISHEDSTILLNESSmeans, developmentnotcontradictoryorders.4 NEITHERsenseOBJECTSnorACTIONSattachment, ALLintentionsfree.5 SELFraiseBYSELF/noSELFsink/SELFALONEFRIENDANDENEMY, repeatedATMAN personandfaculties;6 masterydecides.7 coldHEATpleasurePAINhonourDISHONOUR all3pairs/stablePARAMATMANpeace.8 KNOWLEDGEANDrealisedUNDERSTANDING alreadycorrectexperientialKashmiri (notresearch), sensesgoverned EARTHLUMPSTONEGOLD equaldespitematerialvalue.9 ALL9classes wellwishersfriendsenemiesindifferentmediatorsdislikedrelativesgoodwrongdoers, equalitynotpartiality.10 CONTINUALSECLUDEDALONE mindANDselfgoverned noEXPECTATIONPOSSESSIVEACCUMULATION, Explanation actualPOSSESSIONS retained.",
+    "6.11–20 seatCLEANFIRMneitherTOOHIGHnorTOOLOW, CLOTHaboveSKINandKUSHAGRASSBELOW, noaddedmaterialoromittedskin.12 seat/mindONEPOINTED/MINDANDSENSEactivitygoverned/SELFpurify.13 BODYHEADNECK uprightALIGNEDSTILL gazeTIPOFNOSE notLOOKAROUND, noteyebrowgazefromChapter5.14 CELIBATEBRAHMACARYAvow explicitSEXUALABSTINENCE, peacefulFEARFREE/MINDtowardKRISHNA/HIMHIGHESTAIM, asceticconductANDdevotion.15 CONTINUOUScontrol→PEACEculminatingLIBERATION/restsINHIM.16 rejectsEXCESSEATINGANDNOEATING/EXCESSSLEEPANDCONTINUOUSWAKE;17 measuredFOODRECREATIONEFFORTSLEEPWAKEALL→YOGA destroysSUFFERING.18 entirelygovernedmind SELFALONE ALLdesiredobjectsLONGINGFREE.19 WINDLESSLAMPnotFLICKER, LUMINOUSSTABILITYratherthanEXTINCTION Explanationretained.20 yogarestraintQUIETmind/SELFSEENBYSELF/SELFSATISFACTION continued23.",
+    "6.21–30 ULTIMATEhappiness UNDERSTANDINGGRASPEDBEYONDSENSES/establishedNODEPARTTRUTH, recognitionstable.22 NOOTHERGAINGREATER/EVENSEVERESUFFERINGnotSHAKE.23 YOGA separationVIYOGOfromSUFFERINGassociation/DETERMINATIONUNDISCOURAGEDmind.24 ALLdesires mentalSANKALPAprojections NOEXCEPTION/restrainENTIRESENSEGROUPONEVERYSIDE.25 GRADUALLYunderstandingheldRESOLVE, mindSELF noOTHERTHOUGHT, progressiveOUTWARDthoughtCESSATION.26 EVERYwanderingdepartureWHATEVERobject RESTRAINRETURNSELFCONTROL.27 peacefulmind quietRAJAS/sinfree, ESTABLISHEDBRAHMAN Meaning versusBECOMEBRAHMAN Explanation distinctionretained.28 CONTINUOUSpurifiedFAULTSfallen→READILYLIMITLESSBRAHMANCONTACT happiness/BRAHMASAMSPARSHA.29 SELFALLBEINGSandALLBEINGSSELF/equalvisionEVERYWHERE, SHANKARAidentitySELFBRAHMAN versusRAMANUJAessentialLIKENESSselvesapartembodieddifferences separatelyattributed ratherthanmerged.30 KRISHNAEVERYWHERE/ALLINHIM/BOTHNEVERLOSESIGHTreciprocity, continuingDIVINEPRESENCEworld.",
+    "6.31–40 worshipKRISHNAinALLbeings UNITYestablished ABIDESINHIMhoweverLIVESANDACTS;32 SELFcomparisonATMAUPAMYA happinessSUFFERINGothersASOWN/EVERYWHEREequal/HIGHESTYOGIN.33 ARJUNAobjection restlessmindcannotSUSTAINequality;34 all4restlessTURBULENTPOWERFULOBSTINATE andWINDcontrolDIFFICULTY, practicalobjectionacceptednext.35 KRISHNAWITHOUTDOUBTagrees, ABHYASArepetition ANDVAIRAGYAdispassion complementaryRETURNcapacityandREDUCEcompetingattachment, link26.36 WITHOUTSELFCONTROLdifficult, WITHSELFCONTROLANDSTRIVINGpropermeanspossible, bothconditionsretained.37 FAITHBUTINSUFFICIENTPERSEVERANCE/mindfallsBEFOREperfection, unfinishedpracticenotlackfaith.38 BOTHworldlyVEDICACTIONFRUITANDYOGAGOALlostfeared/TORNCLOUDUNSUPPORTED/BRAHMANpathbewildered.39 COMPLETEDOUBTREMOVALKRISHNAONLY.40 LORDNOdestructionHEREORHEREAFTER/GOODDOERNOEVILDESTINY assurance, explicitafterdeathrestoredwithoutnewclaims.",
+    "6.41–47 fallenYOGIN firstMERITORIOUSWORLDSLONGAGES thenPUREPROSPEROUSHOUSEHOLD;42 ORWISEYOGINFAMILYEVENRARER notcollapsedintofirst;43 PREVIOUSBODYunderstandingREGAINED/deathcrossing/RESUMESSTRIVING;44 PRIORPRACTICEdrawsevenINVOLUNTARILY, EVENYOGAKNOWLEDGESEEKERbeyondSHABDABRAHMANVEDICWORDANDRITUALsphere;45 EARNESTEFFORTpurificationMANYBIRTHSmaturity→HIGHESTDESTINATION notonebirthguarantee.46 YOGINHIGHERausterity/knowledge/ritualperformers→BECOMEYOGIN, SHANKARAscripturallearning versusRAMANUJAknowOTHERTHANSELF separatelyspecified; experientialunderstanding emphasis.47 AMONGALLYOGINSfaithworshipME INNERSELFABSORBEDME isMOSTFULLYJOINED, personalDEVOTIONALcentre recalls14and30–31andpreparesChapter7. BRAHMANnotCreatorBrahma.",
+    "All4Sources retain all5URLs andcitations: pinned gita/gita Sanskrit c6fce39595445768876ddbb8d1268a9c935e1d2b/generatedIAST/localcorrections/NOmodernupstreamproseimport/Unlicense; Telang1882SBEVIIIChapterVI publicdomain sequence/terminology original English prose translated into Kashmiri notTelangreproduction; SHANKARARAMANUJA6.29 nondualSELF/BRAHMANidentity versusessentialselveslikenessbeyondembodiment; traditional6.46 commentaries specify KNOWLEDGEAUSTERITYACTION forms comparedwithYOGA."
+  ],
+  "corrections": [
+    {
+      "before": "دھیان، ثابت قدمی، برابر نظرِ تہٕ بھکتی پؠٹھ تمام 47 شلوکن ہُنٛد اصلی معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "دھیان، ثابت قدمی، برابر نظرِ تہٕ بھکتی پؠٹھ تمام 47 شلوکن خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "یِتھۍ کۍ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والِس سنسکرتَس پؠٹھ مبنی اصلی تحریر، تیلنگ سٕنٛدِس ترجمٕچ نقل نہٕ۔",
+      "after": "یِتھۍ کۍ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والِس سنسکرتَس پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، تیلنگ سٕنٛدِس ترجمٕچ نقل نہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "من چھُ بے قرار، شور مچاوان، طاقتور تہٕ ضدی۔",
+      "after": "من چھُ بے قرار، ہلچل مچاوان، طاقتور تہٕ ضدی۔",
+      "occurrences": 1
+    },
+    {
+      "before": "تٔمِس شخصَس چھِ نہٕ یِتھ تباہی تہٕ نہٕ پتہٕ۔",
+      "after": "تٔمِس شخصَس چھِ نہٕ یِتھ تباہی تہٕ نہٕ مرنہٕ پتہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ناکام سادھک چھُ یِتھ عالَمَس منٛز یا پتہٕ تباہ گژھان۔",
+      "after": "ناکام سادھک چھُ یِتھ عالَمَس منٛز یا مرنہٕ پتہٕ تباہ گژھان۔",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter6."
+}

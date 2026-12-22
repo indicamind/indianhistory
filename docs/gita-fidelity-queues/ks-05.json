@@ -1,0 +1,83 @@
+{
+  "language": "ks",
+  "chapter": 5,
+  "versePairs": 29,
+  "englishFile": "content/articles/bhagavad-gita-chapter-05.md",
+  "englishSha256": "386849bc9fc2f1a579206b22e8ffb91986ce73c7d90376e08e642940fd98dbf0",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-05.md",
+  "translationSha256BeforeCorrections": "6529fa8712461949cdb6ff72a7dfa154797327bc2822c92fc5e8bd9592000dee",
+  "reviewedAtSourceCommit": "9964ad8320deabae2cdc43b9a35d4970fa14a6df",
+  "completeProseCompared": true,
+  "comparedVersePairs": 29,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all29 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title/excerpt/tags/identifiers, complete introduction, all29 full Meaning/Explanation pairs and both complete Sources against unchanged approved English. Ranges1–10 and11–20 were read previously; reread21–25 and26–29 in full after an earlier21–29 output overflow, which was not counted. Clarify original English prose translated into Kashmiri in excerpt/Explanation method/Source2; Meaning method already explicit. Restore THAT inner freedom5.2 and THAT condition5.7 instead of second-person YOUR; explicit EXCRETION in5.9 Explanation while retaining broader RELEASING Meaning; SENSESTHEMSELVES rather than ONLYSENSES5.11; takeson/appropriates wrongdoing or goodaction5.15 rather than APPROVES; ENDURING5.21 Meaning while preserving IMPERISHABLE Explanation. Exact corrections queued, manuscript unchanged and uncounted before source application/commit/current-source verification. No other substantive departures found.",
+    "5.1–7 Arjuna asks decisive practical comparison renunciation versus yogic action; BOTH highestgood yet KARMA-YOGA SUPERIOR, action prepares/expresses innerfreedom and outright renunciation hard without discipline. NeitherHATEnorCRAVE continualrenouncer freedOPPOSITES readily; unlearned separateSANKHYAYOGA but establishedpractice EITHER obtains BOTHfruit, sameSTATEgoal notidentity everypractice. Renunciation difficultWITHOUTYOGA, contemplativejoinedBRAHMANSOON. Purified/masteredself/conqueredsenses SELFofALLBEINGS, ACTINGyetUNSTAINED. Deictic THAT conditions retained without newreaderaddress.",
+    "5.8–13 Knower sees HEARINGTOUCHSMELL EATINGWALKINGSLEEPBREATH all8 Meaning, six-example Explanation follows English rather than expanding it. Speaking/releasing/grasping/openingCLOSINGEYES: sensesoperateONobjects, nondoership notphysicalinaction.10 Brahmanoffering/attachmentreleaseLOTUSLEAFuntouchedwater despite surrounded/contact, notliteralremovalbody.11 BODYMINDUNDERSTANDINGSENSES instruments SELFpurification noattachment/discipline separateprivatefruit.12 Disciplined relinquishfruit→settledPEACE versus undisciplinedDESIREattachment→BOUND.13 MENTALLYALLactionsrenounce, governedEMBODIEDself happyNINEGATEScity twoeyes/twoears/twonostrils/mouth/twoloweropenings; neitherACTS NORCAUSESaction.",
+    "5.14–20 LORDdoesNOTcreate agency/ACTIONS/fruitconnection, individualCONDITIONEDNATURE explicit Meaning andSVABHAVA Explanation, notunqualifiedcreator.15 allpervading takes neitherSINnorMERIT anyperson, IGNORANCEcoversKNOWLEDGE→beingsDELUSION, nonappropriation rather than approval/disapproval.16 KNOWLEDGE illuminatesSUPREMEasSUN nottheinverse.17 understandingTHAT/selfTHAT/establishedTHAT/THAThighestrefuge, KNOWLEDGEpurifiesfaults/NORETURNrebirth.18 learnedHUMBLEBRAHMIN COWELEPHANTDOGDOGCOOKER, traditionalLOWANDIMPURErank explicitlypreserved, equalvision beyondembodieddifferences notmodernsanitisation.19 mentalEQUALITY→rebirthconqueredHEREINLIFE, BRAHMANFAULTLESSSAME andestablishedinHIM.20 noexultpleasant/noshakenunpleasant, clearSTEADYunderstanding/BRAHMANKNOWER, experiencescontinue but responsetransformed.",
+    "5.21–29 EXTERNALCONTACTSattachmentfree SELFHAPPINESS, yogaSELFjoinedBRAHMAN ENDURINGMeaning versusIMPERISHABLEExplanation.22 sensoryenjoyments SUFFERINGSOURCES becauseBEGINEND, discerningdoesNOTDELIGHT.23 withstandDESIREANGERsurge HEREBEFOREBODYDEATH, masterywithinpresentEMBODIEDlife, notendorsementpassion.24 INNERHAPPINESSDELIGHTLIGHT, ESTABLISHEDBRAHMAN Meaning versusBECOMINGBRAHMAN Explanation retained both;BRAHMANIRVANA.25 diminishedFAULTS/divideddoubtsCUT/selfgoverned andALLBEINGSWELFAREdelight; activeethicaldimension equalvision/Chapter3LOKASAMGRAHA.26 strivingRENUNCIANTS desireANGERfree/mindgoverned/SELFKNOW liberationNEARONEVERYSIDE.27 contactsOUTSIDE gazeBETWEENEYEBROWS PRANAAPANAmovementsEQUALWITHINNOSTRILS, sentenc ecompleted28 sageALLSENSESMINDUNDERSTANDINGgoverns/liberationaim/desireFEARANGERfree/ALWAYSFREE.29 KRISHNArecipientANDenjoyer SACRIFICESANDAUSTERITIES/greatLORDALLWORLDS/FRIENDALLBEINGS→PEACE; worshipcosmicsovereigntyCARE, personalrelationshippreparesnextmeditationdevotion. No conflation BrahmanwithCreatorBrahma.",
+    "Both Sources retain all3URLs/citationmarkers/pinnedSanskrit c6fce39595445768876ddbb8d1268a9c935e1d2b/localUnicodecorrections/generatedIAST/NOmodernupstreamtranslationsorcommentaryimport/Unlicense; Telang1882SBEVIIIChapterV publicdomain sequence/terminology comparison, original English prose translated into Kashmiri notTelangreproduction. Numbers/hashes/identifiers unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "سنیاس، برابر نظرِ تہٕ اندرٕکِس آزادی پؠٹھ تمام 29 شلوکن ہُنٛد اصلی معنی تہٕ سیاق و سباقَس سۭتۍ تشریح۔",
+      "after": "سنیاس، برابر نظرِ تہٕ اندرٕکِس آزادی پؠٹھ تمام 29 شلوکن خٲطرٕ اصل انٛگریٖزی معنی تہٕ سیاق و سباقَس سۭتۍ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "یِتھ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ تیلنگ سٕنٛدِس ترجمٕچ نقل کرنہٕ بجایہِ ہاونہٕ یِنہٕ والہِ سنسکرتَس پؠٹھ مبنی اصلی تحریر۔",
+      "after": "یِتھ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ یِنہٕ والہِ سنسکرتَس پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمٕچ نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "عمل ہیکہِ تۄہہِ آزادی تیار تہٕ ظاہر کٔرِتھ",
+      "after": "عمل ہیکہِ سۄ آزادی تیار تہٕ ظاہر کٔرِتھ",
+      "occurrences": 1
+    },
+    {
+      "before": "یِم اوصاف چھِ تۄہہِ حالت بیان کران",
+      "after": "یِم اوصاف چھِ سۄ حالت بیان کران",
+      "occurrences": 1
+    },
+    {
+      "before": "بولُن، اخراج، رَٹُن",
+      "after": "بولُن، فضلات ہُنٛد اخراج، رَٹُن",
+      "occurrences": 1
+    },
+    {
+      "before": "جسم، من، عقل تہٕ صرف حواسن ذٔریعہٕ",
+      "after": "جسم، من، عقل تہٕ خود حواسن ذٔریعہٕ",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر جایہِ محیط ذات چھِ نہٕ کُنہِ سُنٛد گناہ قبول کران تہٕ نہٕ کُنہِ سُنٛد نیک عمل۔",
+      "after": "ہر جایہِ محیط ذات چھِ نہٕ کُنہِ سُنٛد گناہ پَنَس پؠٹھ ہؠوان تہٕ نہٕ کُنہِ سُنٛد نیک عمل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "یہٕ شلوک چھُ نیک و بد عمل قبول نہٕ کرُن بیان کران",
+      "after": "یہٕ شلوک چھُ نیک و بد عمل پَنَس پؠٹھ نہٕ ہؠنُک بیان کران",
+      "occurrences": 1
+    },
+    {
+      "before": "چھُ سہ شخص لازوال خوشی ہُنٛد تجربہٕ کران۔",
+      "after": "چھُ سہ شخص پائیدار خوشی ہُنٛد تجربہٕ کران۔",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter5."
+}

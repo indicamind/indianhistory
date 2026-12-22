@@ -1,0 +1,77 @@
+{
+  "language": "ks",
+  "chapter": 8,
+  "versePairs": 28,
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationFile": "content/translations/ks/articles/bhagavad-gita-chapter-08.md",
+  "translationSha256BeforeCorrections": "dea03ef60875cdc8cce12e3039f6f479881c6c60c454eab5272b65a1163a06c7",
+  "reviewedAtSourceCommit": "9964ad8320deabae2cdc43b9a35d4970fa14a6df",
+  "completeProseCompared": true,
+  "comparedVersePairs": 28,
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all28 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared complete title/excerpt/tags/identifiers/introduction, all28 full Meaning/Explanation pairs in ranges1–10,11–20,21–28 and all3 complete Sources against unchanged approved English. Clarify English-source provenance excerpt/bothmethods/Source2. Restore8.3 BEYONDindividualimmediatechoice rather than BELOW;8.13 OMtheSINGLESYLLABLE rather than singleword;8.17 andSource3 FOURAGES within the completeYUGAcycle, distinguishing the counted cycles from constituent ages;8.22 worldPERVADEDBYsupremePerson rather than worldSPREADbyhim bothblocks. No other substantive departures found. Exact SHA-bound corrections queued only; manuscripts unchanged and uncounted before source correction/commit/current-source website/offline verification. All numbers, source URLs, citationmarkers, hashes and chapterIDs retained.",
+    "8.1–10 ARJUNAasks BRAHMANADHYATMAKARMAADHIBHUTAADHIDAIVA andhighestPERSONaddress;2 ADHIYAJNAWHO/HOWHEREINBODY/KNOWNATDEPARTUREbyDISCIPLINEDselves, connects7assurance.3 KRISHNAdefines SUPREMEIMPERISHABLEBRAHMAN/OWNESSENTIALNATUREADHYATMA/OUTGOINGcreativeofferingACTKARMAcausesBEINGCONDITIONS, VISARGAsacrificialproductive, processesbeyondindividualchoice notbelow.4 PERISHABLEEXISTENCEbeingsdomain/PERSONdivinedomain/HEHIMSELFsacrificelordINBODY allconnected.5 FINALMOMENTBODYleaveREMEMBERMEALONE→HISSTATE NODOUBT, MADBHAVA traditionsDIFFERpreciserelation notsingleconsensusasserted.6 WHATEVERstateFINALREMEMBER→THATSAMEstate becauseLIFELONGhabitualformation notrandomlastthoughtunrelatedlife.7 ALWAYSREMEMBERANDFIGHT bothcommands/ MINDUNDERSTANDINGofferedHIM→CERTAINcomeHIM, battleunsoftened.8 ABHYASArepeatedpractice mindNOWHEREELSE continuousSUPREMEDIVINEPERSONcontemplation→HIM, sustainednotcompetingaims.9 ANCIENTSEERRULER/subtlestALLSUSTAINER/formBEYONDTHOUGHT/SUNRADIANCEBEYONDDARKNESS.10 DEATHUNWAVERINGMIND DEVOTIONYOGAPOWER PRANAPROPERLYBETWEENBROWS→SUPREMEDIVINEPERSON allconditions.",
+    "8.11–20 IMPERISHABLEgoal VEDAKNOWERSproclaim/ATTACHMENTFREEstrivingASCETICSenter/BRAHMACARYAdesiregoal, ExplanationCELIBACYANDdiscipline both.12 ALLsensoryGATESrestrain/MINDHEART/PRANAHEAD, distinctbodilylocations, continued13 OMITTERANCESINGLESYLLABLEBRAHMAN+REMEMBERME+BODYleave→HIGHESTDESTINATION.14 CONSTANTDAILYNOOTHERENDremembrance→HIMEASYTOREACH, lifelongdevotionexplainsdemandingdeathconcentration.15 HIMATTAINgreatsoulsSUPREMEFULFILMENTNOREBIRTH impermanentSUFFERINGABODE unsoftened.16 ALLWORLDSUPTOBRAHMALOKAreturn/HIMNOREBIRTH; explicitCreatorBRAHMAmeasurablecosmicduration versusopeningBRAHMANimperishable kept distinct, notsameword.17 THOUSANDYUGASDAYANDTHOUSANDNIGHT, EACHyugahereCOMPLETEFOURAGECYCLE, notthousandindividualages/modernarithmeticadded; SHR IDHARA qualifierretained.18 ALLmanifestformsFROMUNMANIFESTDAY/NIGHTDISSOLVEINTOSAMEUNMANIFEST, sourceinsidecycle noteternalhighest.19 SAMEMULTITUDEREPEATEDemergence/dissolution HELPLESSAVASHA cosmiccourse, notfreechoice.20 ANOTHERUNMANIFESTBEYONDthefirstETERNALNO PERISHWHENALLperish, twosensesunmanifest/tempabsenceformsnotliberation.",
+    "8.21–28 UNMANIFESTIMPERISHABLEHIGHESTDESTINATIONreachedNORETURN/HISSUPREMEABODE, DHAMAabodedomainLUMINOUSPRESENCE multiplelexicalsenses intact.22 UNDIVIDEDDEVOTIONsupremePersonattained/BEINGSWITHINHIMandHEPERVADESWORLD, ANANYABHAKTInoseparatehighestend.23 TWOtimeorCOURSEdepartures RETURNvsNONRETURN, KALAtime nextperiodsnotmoderntravelinterpretation.24 FIRELIGHTDAYBRIGHTLUNARFORTNIGHTandSIXMONTHSSUNNORTH→BRAHMANKNOWERSreachBRAHMAN/NORETURN26.25 SMOKENIGHTDARKFORTNIGHTSIXMONTHSSUNSOUTH→LUNARLIGHTTHENRETURN notliberation; northern/southerncoursesandresultsnotreversed.26 BOTHworldENDURINGPATHS, oneNORETURNotherRETURNembodiedafterlunar.27 KNOWBOTHNODELUSION→ESTABLISHEDYOGAALLTIMES, link7rememberfight lifelongpractice.28 ALLMERITORIOUSFRUITS VEDASSACRIFICESAUSTERITIESGIFTSsurpassed→SUPREMEPRIMORDIALSTATE, ordinaryrewardversusdestinationdistinction preserved notdenialritualefficacy.",
+    "All3Sources retain all4URLs/citations: pinned classicalSanskritgita/gita c6fce39595445768876ddbb8d1268a9c935e1d2b/generatedIAST/localcorrections/no modernupstreamtranslationcommentaryimport/Unlicense; Telang1882SBEVIIIChapterVIII publicdomainsequence/terminology comparison notprosecopied, original English prose translated into Kashmiri; ORIGINALSANSKRIT8.17 SHR IDHARAexplicitYUGAhereCOMPLETEFOURAGECYCLE CATURYUGA notalltraditionsanycontextclaim. Publishedbibliographic titlesunchanged."
+  ],
+  "corrections": [
+    {
+      "before": "نفس، موت، کائناتی چکرن تہٕ سارِنٕے خۄتہٕ بٔڈِس منزلَس پؠٹھ تمام 28 شلوکن ہٕنٛز اصل معنی تہٕ تشریح۔",
+      "after": "نفس، موت، کائناتی چکرن تہٕ سارِنٕے خۄتہٕ بٔڈِس منزلَس پؠٹھ تمام 28 شلوکن خٲطرٕ اصل انٛگریٖزی معنی تہٕ تشریحِ ہُنٛد کٲشُر ترجمہٕ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **معنی** چھِ سنسکرتُک کٲشِرِس منٛز ترجمہٕ پیش کران۔",
+      "after": "ہر **معنی** چھِ سنسکرت کِس انٛگریٖزی ترجمَس کٲشِرؠن لفظن منٛز پیش کران۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ہر **تشریح** چھِ شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان۔",
+      "after": "ہر **تشریح** چھِ اَتھ انٛگریٖزی تشریحِ ہُنٛد کٲشُر ترجمہٕ یۄس شلوکٕکؠن بیانن، لفظن تہٕ دلیل پَتہٕ پکان چھِ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ آمٕژِ سنسکرت پؠٹھ مبنی اصل تحریر، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "after": "ییتہِ دِنہٕ آمٕژ معنی تہٕ تشریح چھِ ہاونہٕ آمٕژِ سنسکرت پؠٹھ مبنی اصل انٛگریٖزی تحریرُک کٲشُر ترجمہٕ، نہٕ زِ تیلنگ سٕنٛدِس ترجمَس ہٕنٛز نقل۔",
+      "occurrences": 1
+    },
+    {
+      "before": "اَکِس فردٕکِس فوری انتخابہٕ خۄتہٕ بۄنہٕ،",
+      "after": "اَکِس فردٕکِس فوری انتخابہٕ نشہِ پَر،",
+      "occurrences": 1
+    },
+    {
+      "before": "اوم، سہ واحد لفظ یُس برہم چھُ،",
+      "after": "اوم، سہ واحد ہجا یُس برہم چھُ،",
+      "occurrences": 1
+    },
+    {
+      "before": "ژۄن یُگَن ہُنٛد اَکھ مکمل چکر",
+      "after": "ژۄن زمانن ہُنٛد اَکھ مکمل چکر",
+      "occurrences": 2
+    },
+    {
+      "before": "تہٕ یٔمِس دٔسۍ یہِ سٲرِے پھیلِتھ چھِ۔",
+      "after": "تہٕ یُس اَتھ سارِسٕے منٛز محیط چھُ۔",
+      "occurrences": 1
+    },
+    {
+      "before": "تہٕ دنیا چھِ تَتھ پُرشَس دٔسۍ پھیلِتھ۔",
+      "after": "تہٕ سہ پُرش چھُ سٲرِسٕے دنیاہَس منٛز محیط۔",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Apply SHA-bound corrections, commit corrected source first, then verify the full current committed-source build, generated assets, actual scripture/search services, social previews and local HTTP before counting ks Chapter8."
+}

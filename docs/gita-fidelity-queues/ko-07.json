@@ -1,0 +1,129 @@
+{
+  "language": "ko",
+  "chapter": 7,
+  "versePairs": 30,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10",
+    "7.11",
+    "7.12",
+    "7.13",
+    "7.14",
+    "7.15",
+    "7.16",
+    "7.17",
+    "7.18",
+    "7.19",
+    "7.20",
+    "7.21",
+    "7.22",
+    "7.23",
+    "7.24",
+    "7.25",
+    "7.26",
+    "7.27",
+    "7.28",
+    "7.29",
+    "7.30"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-07.md",
+  "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+  "translationSha256BeforeCorrections": "b0644a9dc9f4b8fb35eb55aa7daf3310cd94e4ee60562726325a6ae4cbd2804d",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "7.10 Meaning",
+      "before": "나는 지혜로운 자들의 이해력이요, 빛나는 자들의 광채이다.",
+      "after": "나는 총명한 자들의 이해력이요, 빛나는 자들의 광채이다.",
+      "reason": "Intelligent is distinct from wise; retain intellectual capacity rather than introducing wisdom.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.10 Explanation",
+      "before": "그는 또한 지혜로운 자 안의 지성과 빛나는 자 안의 광채와 자신을 동일시한다.",
+      "after": "그는 또한 총명한 자 안의 지성과 빛나는 자 안의 광채와 자신을 동일시한다.",
+      "reason": "Retain the English intelligent/intelligence pairing.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.13 Explanation",
+      "before": "대조는 그의 본성의 변화하는 상태들과, 그것들이 비롯되지만 세상이 알지 못하는 주님 사이에 놓여 있다.",
+      "after": "대조는 그의 본성의 변화하는 상태들과, 그 상태들이 비롯되는 근원이면서 세상이 알지 못하는 주님 사이에 놓여 있다.",
+      "reason": "Restore FROM WHOM the states arise; the earlier Korean clause omitted the source relation while retaining only arise/but.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.30 Meaning",
+      "before": "존재들의 영역과 신적인 힘들과 제사와 함께 나를 아는 자들은 통합된 마음으로 떠나는 때에도 나를 안다.",
+      "after": "존재들, 신적인 힘들, 제사 각각의 영역과 함께 나를 아는 자들은 통합된 마음으로 떠나는 때에도 나를 안다.",
+      "reason": "Domains applies to all three coordinated technical categories, not beings alone.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.30 Explanation",
+      "before": "곧 존재들의 영역과 신적인 힘들과 제사가 포함된다.",
+      "after": "곧 존재들, 신적인 힘들, 제사 각각의 영역이 포함된다.",
+      "reason": "Preserve all three technical domains corresponding to adhibhuta, adhidaiva, adhiyajna.",
+      "occurrences": 1
+    },
+    {
+      "section": "excerpt",
+      "before": "지식, 본성, 헌신을 다룬 30개 구절 모두를 새롭게 옮긴 의미와\n  문맥에 따른 해설.",
+      "after": "지식, 본성, 헌신을 다룬 30개 구절 모두에 대해 새롭게 집필한 의미와\n  문맥에 따른 해설의 한국어 번역.",
+      "reason": "Identify translation of original commentary rather than a new Korean commentary.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "각 **의미** 항목은 산스크리트어를 한국어로 전한다.",
+      "after": "각 **의미** 항목은 산스크리트어의 영어 번역을 한국어로 전한다.",
+      "reason": "Preserve English mediation instead of claiming direct Sanskrit translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute original English Explanation, preserving scope.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "위의 의미와 해설은 텔랑의 번역을 재현한 것이 아니라 화면에 표시된 산스크리트어에 바탕을 둔 독자적인 집필이다.",
+      "after": "위의 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 독자적으로 집필한 영어 원문을 한국어로 옮긴 것으로, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Retain independent English authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly read/compared title/excerpt/tags/identifiers/entire introduction, all30 complete Meaning/Explanation pairs1–15/16–30 and both complete Sources against current approved English. Nine exact corrections authored/unapplied; no verified count advance.",
+    "7.1YOURmindattachedKRISHNA notHISmind, yoga/refuge/listeningconditionscompleteKNOWLEDGE,2knowledgeANDREALISEDdiscriminatedunderstanding,3rareSTRIVEandATTAINvstrueKNOWHIM,4eightaspectsALLfiveelementsplusMINDunderstandingI-sense withSELFIDENTIFICATIONnotselfknowledge,5higherlivingprinciple/lowerbothHIS/unionsupport,6TWOnaturessourceallbeings/HIMoriginDISSOLUTION/prabhavanotprabhu,7GEMSnotpearls/threadIMMANENCEANDSUPREMACY,8waterTASTE/sunmoonlight/OM/soundSPACE/manlyvigourliteral,9earthFRAGRANCEfireHEATlifeALLausteritypractitioners,10eternalseed andINTELLIGENTdistinctfromWISEcorrected,11STRENGTHwithoutdesireattachment/desireONLYnotAGAINSTDHARMA,12FROMMEALONE/asymmetryNOTINTHEMtheyINME,13sourceLordrelationclarified,14MYmayagunas/refugeMEALONE,15wrongdoersDELUDEDLOWESTpeopleASURIC16futurechapter literalunchanged.",
+    "7.16all4GOODACTworshippers distressedINQUIRERmaterialbenefitKNOWER correctlylisted;17KNOWERBESTconstancyEXCLUSIVEdevotionRECIPROCALdearness,18ALLnobleknowerMYVERYSELF(notLIKESELF)withdifferentunityandenduringdistinctionaccountskept,19MANYbirthsendVasudevaALLrareSOUL,20particularDESIRES→OTHERdeitiesobservances/naturedirected,21HEsteadiesTHEIRfaithform,22ultimateHIMordainsBENEFIT,23smallunderstandingFINITErewards/godworshippersGODSdevoteesHIMwithoutmodernpluralisticreinterpretation retained.",
+    "7.24UNMANIFEST→manifestmisconception/HIGHERnatureIMPERISHABLEUNSURPASSEDtraditionsdiffer,25NOTEVERYONEratherthanNONE/yogamayahidingUNBORN,26HISpastpresentfutureALLknowledgeversusbeingsNOTKNOWHIM,27desireaversionoppositesALLbeingsATBIRTHdeluded,28merit/wrongdoingEXHAUSTED→freedelusionFIRMworshipcontrast15,29oldagedeathliberationREFUGE/BrahmanwholeSELF/ACTIONentirety,30technicalDOMAINSofALLthree beings/divinepowers/sacrifice correctedbothblocks,integratedmindEVENDEATH/8definitions preview preserved.",
+    "BothSources preserve pinnedclassicalrevision/IASTgenerateddisplay/localcorrections/noimportedmodernupstreamtranslationsorcommentary; Telang1882VIIIChapterVIIpublicdomainsequenceandterminologycomparison and originalEnglishnotTelangphrasing clarified. All3URLs/metadatahashes/citationmarkers unchanged."
+  ],
+  "comparedVersePairs": 30,
+  "reviewedAtSourceCommit": "b302e4faca282860d59f2a1abea9e7c29cad5079",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

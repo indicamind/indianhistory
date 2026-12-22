@@ -1,0 +1,134 @@
+{
+  "language": "ko",
+  "chapter": 8,
+  "versePairs": 28,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7",
+    "8.8",
+    "8.9",
+    "8.10",
+    "8.11",
+    "8.12",
+    "8.13",
+    "8.14",
+    "8.15",
+    "8.16",
+    "8.17",
+    "8.18",
+    "8.19",
+    "8.20",
+    "8.21",
+    "8.22",
+    "8.23",
+    "8.24",
+    "8.25",
+    "8.26",
+    "8.27",
+    "8.28"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationSha256BeforeCorrections": "2fb912bf6cf251da3bcd98a20175c6ac058a83d4841c36cb440e4c9699e658d4",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "8.3 Meaning",
+      "before": "브라흐만은 최고의 불멸자다.",
+      "after": "브라흐만은 지고한 불멸의 실재다.",
+      "reason": "Supreme imperishable is reality, as its Explanation states; do not add a specifically immortal person with 불멸자.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.3 Meaning",
+      "before": "자기 자신의 본질적 성품은 *adhyātma*라 불린다.",
+      "after": "자기 자신의 본질적 본성은 *adhyātma*라 불린다.",
+      "reason": "Essential nature concerns ontological self, not a moral character/disposition.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.12 Meaning",
+      "before": "마음을 가슴 안에 붙들며",
+      "after": "마음을 심장 안에 붙들며",
+      "reason": "English explicitly locates mind within the HEART; preserve this bodily location rather than broadening it to chest.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.12 Explanation",
+      "before": "마음을 가슴 안에 가두며",
+      "after": "마음을 심장 안에 가두며",
+      "reason": "Preserve specified heart location in the account of this practice.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.12 Explanation",
+      "before": "가슴은 마음을 붙들고, 머리는 *prāṇa*를 붙든다.",
+      "after": "심장은 마음을 붙들고, 머리는 *prāṇa*를 붙든다.",
+      "reason": "The source contrasts HEART holding mind and HEAD holding prana; retain both named locations.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.15 Meaning and Explanation",
+      "before": "무상한 고통의 거처",
+      "after": "고통의 무상한 거처",
+      "reason": "Impermanent qualifies the ABODE/rebirth, not only the suffering; keep modifier scope explicit.",
+      "occurrences": 2
+    },
+    {
+      "section": "excerpt",
+      "before": "자아, 죽음, 우주의 순환, 최고의 목적지에 관한 28개 구절 전체의\n  독창적인 의미와 해설.",
+      "after": "자아, 죽음, 우주의 순환, 최고의 목적지에 관한 28개 구절 전체에 대해\n  독자적으로 집필한 의미와 해설의 한국어 번역.",
+      "reason": "Identify original commentary translated into Korean.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "각 **의미** 항목은 산스크리트어를 한국어로 전한다.",
+      "after": "각 **의미** 항목은 산스크리트어의 영어 번역을 한국어로 전한다.",
+      "reason": "Retain English mediation, not direct Sanskrit-to-Korean authorship.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute original English Explanation without changing scope.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기 실린 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 새롭게 집필한 것이며 텔랑의 번역을 재현한 것이 아니다.",
+      "after": "여기 실린 의미와 해설은 화면에 표시된 산스크리트어에 바탕을 두고 새롭게 집필한 영어 원문을 한국어로 옮긴 것이며 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Preserve original English authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared complete metadata/introduction, all28 full Meaning/Explanation pairs1–14/15–28, and all3 complete Sources. Ten exact correction operations/11occurrences authored/unapplied; no verified-count advance.",
+    "8.1–4 alltechnicaldefinitions andPerson/Brahman distinction,3BrahmanSUPREMEIMPERISHABLEREALITYnotnecessarilyimmortalPERSON andadhyatmaESSENTIALnature notmoralcharacter clarified;visargaoutgoingsacrificialgenerativeaction BEYONDindividualimmediatechoice right;4domainbeingsPERISHABLEexistence/divinePERSON/KRISHNAlordSACRIFICEinBODY retained.5deathrememberHIMALONE→HISSTATE/madbhava traditionsdiffer,6whateverstateREMEMBEREDcontinuallyFORMEDperson→SAMEstate7thereforeREMEMBERANDFIGHT/HIMcertain,8practiceundividedconcentrationdivinePERSON,9ancientseerRULERsubtleALLSUSTAINERformBEYONDTHOUGHTsunDARKNESS,10atDEATHvitalbreathBROWs,11VedaKNOWERSASCETICSandliteralCELIBACYbrahmacarya goal,12heartmindversusHEADprana locationsclarifiednotbroadCHEST,13OMONESYLLABLEBRAHMANnotword/rememberKRISHNA,14DAILYlifedevotion sourceofdeathremembrance retained.",
+    "8.15IMPERMANENTABODEofsuffering modifiesrebirth notmerelysuffering clarifiedbothblocks;16ALLworldsINCLUDINGBrahmaHIGHESTsubjectRETURN versusHIMNOREBIRTH, creatorBRAHMAversusimperishableBRAHMANexplicitlydistinct,17DAYANDNIGHT EACH1000YUGAS EACHYUGAcompleteFOURAGES cyclecorrectnot4000independentcycles;18unmanifestcyclicsourcethen20ANOTHERunmanifestETERNAL realitydoesNOTperishwhenALLBEINGSdo,19SAMEbeingshelplessariseatDAYdissolveatNIGHT,21UNMANIFESTIMPERISHABLEHIGHESTDESTINATION/NOreturnHISabode/Dhamaseveralglosses,22allBEINGSDWELLINPERSONandALLPERVADEDbyHIM—notworldspreadBYHIM—andEXCLUSIVEdevotion retained.",
+    "8.23–27 twodeparturetimesCOURSES returns/nonreturn, brightfireLIGHTDAYwaxingFORTNIGHT/NORTHsixmonths→BRAHMAN noRETURN versusdarkSMOKENIGHTwaningFORTNIGHT/SOUTHsixmonths→LUNARLIGHTthenRETURN,26enduringPATHS/27knowledgenodelusionCONTINUALyoga and8.7lifelongpractice reference unchanged;28BEYONDALLmeritfruitsVEDAsacrificeausterityGIFTS→SUPREMEPRIMORDIALstate notsimplymorebenefits retained.",
+    "All3Sources preserve classicalpinnedrevision/displayedDevanagari→generatedIAST/localcorrections/noimportedmodernupstreamtranslationscommentary; Telang1882SBEVIII/ChapterVIIIpublicdomainsequence/terminology and originalEnglishprovenance clarified; Shridhara8.17explicitYUGAcompleteFOURAGEScaturyuga. All4URLs,citations,identifiers/hashes unchanged."
+  ],
+  "comparedVersePairs": 28,
+  "reviewedAtSourceCommit": "b302e4faca282860d59f2a1abea9e7c29cad5079",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

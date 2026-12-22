@@ -1,0 +1,154 @@
+{
+  "language": "ko",
+  "chapter": 9,
+  "versePairs": 34,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "9.1",
+    "9.2",
+    "9.3",
+    "9.4",
+    "9.5",
+    "9.6",
+    "9.7",
+    "9.8",
+    "9.9",
+    "9.10",
+    "9.11",
+    "9.12",
+    "9.13",
+    "9.14",
+    "9.15",
+    "9.16",
+    "9.17",
+    "9.18",
+    "9.19",
+    "9.20",
+    "9.21",
+    "9.22",
+    "9.23",
+    "9.24",
+    "9.25",
+    "9.26",
+    "9.27",
+    "9.28",
+    "9.29",
+    "9.30",
+    "9.31",
+    "9.32",
+    "9.33",
+    "9.34"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-09.md",
+  "translationFile": "content/translations/ko/articles/bhagavad-gita-chapter-09.md",
+  "englishSha256": "cddd27a6b29f4947a8089d05409b3756cae1da720a488ae9d8661ff601829f4f",
+  "translationSha256BeforeCorrections": "ddbde309fccc37e40bbec5092b2a9992bfef801c211e9b0ff2293f47dc591655",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "9.1 Explanation",
+      "before": "크리슈나는 아르주나를 원망하며 흠을 잡지 않는 사람이라는 뜻의 *anasūyu*라고 부른다.",
+      "after": "크리슈나는 아르주나를 원망 섞인 흠잡기가 없는 사람이라는 뜻의 *anasūyu*라고 부른다.",
+      "reason": "Negate RESENTFUL FAULT-FINDING together; the prior connective can say he resents while not finding fault.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.6 Explanation",
+      "before": "그들을 지탱하는 유일한 이 안에서",
+      "after": "그들을 지탱하는 그 존재 안에서",
+      "reason": "The ONE who sustains is a definite referent, not an added ONLY/unique-sustainer assertion.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.10 Explanation",
+      "before": "세계의 과정과 그 과정을 감독하는 유일자 사이의 구별",
+      "after": "세계의 과정과 그 과정을 감독하는 존재 사이의 구별",
+      "reason": "The ONE under whose supervision is not an extra claim that no other supervisor exists.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.13 Meaning",
+      "before": "흔들림 없는 마음으로 나를 경배한다.",
+      "after": "나뉘지 않는 마음으로 나를 경배한다.",
+      "reason": "Undivided minds concerns no divided object of worship, not only steadiness; Explanation already explicitly retains undividedness.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.16 Meaning",
+      "before": "나는 조상에게 바치는 공물이며 치유하거나 제사에 쓰는 풀이다.",
+      "after": "나는 조상에게 바치는 공물이며 치유에 쓰이거나 제사에 쓰이는 식물이다.",
+      "reason": "Plant is broader than grass/herb; retain the broad botanical referent rather than narrowing auṣadha.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.26 Explanation",
+      "before": "헌신과 바치는 이의 상태가 그 봉헌을 가치 있게 한다.",
+      "after": "헌신과 바치는 이의 상태가 그 봉헌의 조건을 이룬다.",
+      "reason": "The source identifies qualifying conditions of presentation, rather than a new claim about conferring worth.",
+      "occurrences": 1
+    },
+    {
+      "section": "9.30 Meaning and Explanation",
+      "before": "흔들리지 않는 헌신으로",
+      "after": "나뉘지 않는 헌신으로",
+      "reason": "Undivided devotion is exclusive devotion, not only unwavering constancy; following sentence explicitly says exclusive worship.",
+      "occurrences": 2
+    },
+    {
+      "section": "excerpt",
+      "before": "34개 구절 전체의 새로운 의미와 해설.",
+      "after": "34개 구절 전체에 대해 새롭게 집필한 의미와 해설의 한국어 번역.",
+      "reason": "Identify original commentary translated into Korean.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "각 **의미** 항목은 산스크리트어를 한국어로 옮긴다.",
+      "after": "각 **의미** 항목은 산스크리트어의 영어 번역을 한국어로 옮긴다.",
+      "reason": "Retain English mediation rather than direct Sanskrit translation claim.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따른다.",
+      "after": "각 **해설**은 구절이 말하는 내용과 용어, 논증을 따르는 영어 해설을 한국어로 옮긴 것이다.",
+      "reason": "Attribute original English Explanation while preserving described scope.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "여기 실린 의미와 해설은 표시된 산스크리트어에 기초해 새롭게 집필한 것이며, 텔랑의 번역을 재현한 것이 아니다.",
+      "after": "여기 실린 의미와 해설은 표시된 산스크리트어에 기초해 새롭게 집필한 영어 원문을 한국어로 옮긴 것이며, 텔랑의 번역을 재현한 것이 아니다.",
+      "reason": "Preserve original English authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources3",
+      "before": "고전 산스크리트어 주석들은 직접 참고했으며, 여기 실린 해설은 새롭게 작성되었다.",
+      "after": "고전 산스크리트어 주석들은 직접 참고했으며, 여기 실린 해설은 새롭게 작성한 영어 해설의 한국어 번역이다.",
+      "reason": "English source explicitly attributes the newly authored Explanation to English; do not claim new Korean composition from classical commentaries.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Read/compared complete title/excerpt/tags/identifiers/introduction, all34 full Meaning/Explanation pairs1–17/18–34, and all3 full Sources against current English. Twelve exact corrections/13occurrences authored/unapplied; no manuscript counted verified.",
+    "9.1resentfulFAULT-FINDING negatedtogether clarified;knowledgeWITHREALISEDunderstanding/aśubhaevilHARMcorrect,2ROYALpreeminenceexplicit/realisationeasypracticeDHARMAimperishable,3faithlacknotattain/rebirthdeath literal,4UNMANIFESTFORMpervadesALL/beingsINHIMnotHIMINTHEM,5thenBEINGSNOTINHIM paradoxretained/sovereignyoga/HISSELFsupportsPRODUCESnotinthem,6windSPACEallbeingsHIM/definitetheONE notextraONLYclarified,7kalpaENDenterHISnatureBEGINHIMsendsforth,8HIMcommandsprakriti versusbeingsHELPLESS,9asIFuninvolvednotmerelyinactive/sourcehoodACTIONnonbinding,10naturemovingUNMOVINGunderHISsupervision/definiteONE notextraUNIQUEclarified,11humanBODYdisregardHIGHERLORD/nocontrastbetween2people,12wrongdoershopesACTIONknowledgeFRUITLESS/rakshasaASURAliteral,13UNDIVIDEDnotmerelysteadycorrected,14ALLpraisefirmVOWSBOWdevotionCONTINUITY,15knowledgeSACRIFICEoneDISTINCTMANY/faceseverywhere/interpretationsdiffer,16allriteANCESTORofferingPLANT(notnarrowgrass)mantrabutterFIREoffering,17fatherMOTHERsupportGRANDFATHER/knowablepurifierOM/RigSAMAYAJUR retained.",
+    "9.18ALL12roles source/support/refugefriend/originDISSOLUTIONgroundRESTimperishableseed,19HIMheatWITHHOLDANDRELEASErain/IMMORTALITYANDDEATH/BEINGNONBEINGmanifestunmanifest,20threeVEDAsSOMAandMERITpurifiedsacrificeHIMseekHEAVEN/Indrarealmthen21MERITEXHAUSTEDreturnMORTAL repeatedcominggoingvsHIMALONE,22exclusiveMEALONEworship/HECARRIESacquisitionANDpreservation exact,23OTHERgodsfaithsacrificeHIMONLYbutIMPROPERMODEavidhipurvakam/24ALLsacrificeENJOYERANDLORD/NOTKNOWHIMthereforeFALL,25fourdestinationsGODSANCESTORSSPIRITSandHIM,26leafFLOWERFRUITWATER/devotionBOTHactandgiver/ashnamiEATorpartake/qualifyingCONDITIONSnotworthinessclarified,27WHATEVERALLactseatinggivingAUSTERITYofferHIM/28BOTHfavourableUNfavourablefruitsBONDAGErelease,29EQUALnonehatefuldearANDmutualINDEVOTEES unchanged.",
+    "9.30BADCONDUCTworshipEXCLUSIVE(notonlysteady)shouldREGARDGOOD becauseRESOLVERIGHTLYDIRECTED correctedbothblocks;31SOONRIGHTEOUS/lastingPEACEproclaimDEVOTEENEVERPERISH promise(notmoderndismissalofwrongdoing).9.32literalSINFULBIRTH/womenVAISHYASHUDRA highestdestinationREFUGE preserved. Shankaraidentifiesthosegroupsasinfulbirth versusShridharaLOWBIRTHseparate thenAGRICULTUREVaishyas/WOMENSHUDRASexcludedVEDASTUDY remainsfullydistinct.9.33meritoriousBRAHMINS/devotedROYALSAGESHIGHERthanpreviousgroups/IMPERMANENTUNHAPPYworldthenWORSHIP preservedwithoutmodernsoftening.9.34ALLfourcommandsMINDdevoteeSACRIFICEBOW/sameobjectHISSELFhighestEND→attainHIM/18.65repeat intact.",
+    "All3Sources preserve pinnedclassicalrevision/IASTdisplaygenerated/localcorrections/noimportedmodernupstreamtranslationscommentary, Telang1882VIIIChapterIXpublicdomainsequence/terminology/originalEnglishnotTelangphrasing, Shankara/Shridhara9.32classicalSanskritDIRECTreference andNEWENGLISHexplanation renderedKorean. All4URLs,citations,Englishmetadatahashes and identifiers unchanged."
+  ],
+  "comparedVersePairs": 34,
+  "reviewedAtSourceCommit": "b302e4faca282860d59f2a1abea9e7c29cad5079",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Korean full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

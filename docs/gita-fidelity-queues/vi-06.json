@@ -1,0 +1,161 @@
+{
+  "language": "vi",
+  "chapter": 6,
+  "versePairs": 47,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "6.1",
+    "6.2",
+    "6.3",
+    "6.4",
+    "6.5",
+    "6.6",
+    "6.7",
+    "6.8",
+    "6.9",
+    "6.10",
+    "6.11",
+    "6.12",
+    "6.13",
+    "6.14",
+    "6.15",
+    "6.16",
+    "6.17",
+    "6.18",
+    "6.19",
+    "6.20",
+    "6.21",
+    "6.22",
+    "6.23",
+    "6.24",
+    "6.25",
+    "6.26",
+    "6.27",
+    "6.28",
+    "6.29",
+    "6.30",
+    "6.31",
+    "6.32",
+    "6.33",
+    "6.34",
+    "6.35",
+    "6.36",
+    "6.37",
+    "6.38",
+    "6.39",
+    "6.40",
+    "6.41",
+    "6.42",
+    "6.43",
+    "6.44",
+    "6.45",
+    "6.46",
+    "6.47"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-06.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-06.md",
+  "englishSha256": "5927126a6287d8cb01c1727edffa01451589d182f3d8ade2beb6ace7c5a59ad4",
+  "translationSha256BeforeCorrections": "7fd747c8735ebdbb6869b4edb45792e34c7ec955b79cdb1742b03b378a61b97c",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh",
+      "reason": "Identify the translation of original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation; Meaning already explicitly follows English.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources1",
+      "before": "các chỉnh sửa phiên âm cục bộ",
+      "after": "các hiệu đính bản chép cục bộ",
+      "reason": "Transcription corrections concern the written Sanskrit source, distinct from phonetic transcription/transliteration.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là sáng tác mới dựa trên nguyên văn tiếng Phạn hiển thị, không phải sự tái tạo bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của sáng tác mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, không phải sự tái tạo bản dịch của Telang.",
+      "reason": "Retain English original authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.8 Meaning",
+      "before": "được gọi là người đã kỷ luật",
+      "after": "được gọi là người có kỷ luật",
+      "reason": "Disciplined qualifies the person; the current transitive wording lacks its object.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.14 Meaning",
+      "before": "lời nguyện sống đời phạm hạnh",
+      "after": "lời nguyện tuân giữ kỷ luật kiêng quan hệ tình dục",
+      "reason": "Preserve explicitly celibate discipline, not merely general purity of conduct; retain the brahmacarya term in the Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.16 Explanation",
+      "before": "song hành với thiền định theo nghi thức",
+      "after": "song hành với việc thực hành thiền định bài bản",
+      "reason": "Formal meditation means its structured practice here; do not add ritual observance.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.27 Meaning",
+      "before": "có dục vọng đã lắng dịu",
+      "after": "có đam mê đã lắng dịu",
+      "reason": "Passion denotes rajas, broader than desire alone; the Explanation explicitly retains rajas.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.34 Explanation",
+      "before": "phô trương sức mạnh",
+      "after": "tác động mạnh mẽ",
+      "reason": "The mind exerts force, rather than boasting of or displaying power.",
+      "occurrences": 1
+    },
+    {
+      "section": "6.40 Meaning and Explanation",
+      "before": "một cõi xấu",
+      "after": "một số phận xấu",
+      "reason": "An evil destiny is not restricted to a particular realm.",
+      "occurrences": 2
+    },
+    {
+      "section": "introduction and6.18/6.29/6.47 joined in yoga",
+      "before": "kết hợp",
+      "after": "gắn kết",
+      "reason": "All4 reviewed contexts describe being joined in yoga rather than combining things or practices.",
+      "occurrences": 4
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata, introduction, all47 full Meaning/Explanation pairs in ranges1–15,16–31 and32–47, and all4 full Sources. Corrections are authored and unapplied; no verified count advanced.",
+    "6.1–15 preserve action without fruit-dependence rather than merely abandoning the householder fire, renunciation/yoga and intention, action as preparation and stillness after establishment, self raising and mastering self, all paired conditions, earth/stone/gold equality and all named social relations. Solitude, possessions, the cloth/skin/kusha seat order, controlled mind/sense activities, upright body/head/neck and gaze at the nose tip remain. The celibate discipline is explicit, with Krishna as highest aim and ground of liberating peace.",
+    "6.16–31 preserve the rejection of both excess and deprivation, moderation in every named activity, the windless lamp’s steadiness rather than extinction, the continuous6.20–23 meditative description, separation from suffering, all desires and senses, gradual stilling and every return of the wandering mind. Rajas is passion rather than only desire. Establishment in Brahman in the Meaning and becoming Brahman in the Explanation remain as English distinguishes. In6.29, Shankara’s identity of self/Brahman and Ramanuja’s essential likeness of selves remain separate. Reciprocal vision of Krishna and worship in unity retain their stated conditions.",
+    "6.32–47 preserve comparison with oneself in others’ happiness/suffering, Arjuna’s wind/restless-mind objection, and Krishna’s agreement followed by practice/dispassion, self-restraint and effort. The failed practitioner’s faith, insufficient perseverance, torn-cloud fear and loss of both supports remain.6.40 denies destruction here and hereafter and promises no evil destiny; Vietnamese doi-sau already covers afterlife, so no next-birth-only correction is assumed. Heavenly merit followed by pure/wealthy birth, or rarer wise-yogin birth, prior-body understanding, even involuntary momentum beyond Vedic ritual, and maturation through many births all remain.",
+    "6.46 retains yoga above austerity, knowledge and ritual action, with Shankara’s scriptural learning distinct from Ramanuja’s knowledge other than self-knowledge.6.47 retains faith, inward absorption and worship of Krishna as the most deeply joined yogin, with all back/forward references intact. Joined in yoga is clarified in all4 affected contexts rather than treated as combining practices.",
+    "All4 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, written transcription corrections, no imported modern upstream translation/commentary,1882VIII/VI public-domain Telang comparison and English original authorship.6.29 and6.46 traditional distinctions, all5URLs, citations, identifiers and hashes remain. The English chatper-vi URL typo is retained."
+  ],
+  "comparedVersePairs": 47,
+  "reviewedAtSourceCommit": "9952e0ad3671fbdd10e5fb0327e909bd1870d274",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

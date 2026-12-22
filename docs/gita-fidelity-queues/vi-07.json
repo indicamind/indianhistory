@@ -1,0 +1,130 @@
+{
+  "language": "vi",
+  "chapter": 7,
+  "versePairs": 30,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "7.1",
+    "7.2",
+    "7.3",
+    "7.4",
+    "7.5",
+    "7.6",
+    "7.7",
+    "7.8",
+    "7.9",
+    "7.10",
+    "7.11",
+    "7.12",
+    "7.13",
+    "7.14",
+    "7.15",
+    "7.16",
+    "7.17",
+    "7.18",
+    "7.19",
+    "7.20",
+    "7.21",
+    "7.22",
+    "7.23",
+    "7.24",
+    "7.25",
+    "7.26",
+    "7.27",
+    "7.28",
+    "7.29",
+    "7.30"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-07.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-07.md",
+  "englishSha256": "29928eaaaf09f65c3c5a56dad6faa7a5c2e7fda07f17267c35193aaf94679c04",
+  "translationSha256BeforeCorrections": "dc8918b498e9f7d13759b8fe2ef7ca3467de19e9ed6a5817ca4bb8948965fa09",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích theo bối cảnh được biên soạn mới bằng tiếng Anh",
+      "reason": "Identify translation of the original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn.",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn.",
+      "reason": "Retain mediation through approved English rather than claim independent direct Sanskrit translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là bài viết gốc dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết gốc bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, chứ không phải bản sao chép lại bản dịch của Telang.",
+      "reason": "Preserve English original authorship, Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.3 Meaning",
+      "before": "biết ta trong chân lý",
+      "after": "thực sự biết ta",
+      "reason": "In truth qualifies knowing Krishna, not a location inside truth.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.3 and7.19 Explanations",
+      "before": "biết Ngài trong chân lý",
+      "after": "thực sự biết Ngài",
+      "reason": "Translate knowing in truth directly in both references to the rarity of true knowledge.",
+      "occurrences": 2
+    },
+    {
+      "section": "7.8 Explanation",
+      "before": "pauruṣa, tức sức mạnh con người hay nam tính",
+      "after": "pauruṣa, tức sức mạnh của con người hay sức mạnh nam nhi",
+      "reason": "The alternative is manly vigour, not masculinity without its qualifying vigour.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.13 Explanation",
+      "before": "Chúa tể nơi chúng phát sinh",
+      "after": "Chúa tể mà từ Ngài chúng phát sinh",
+      "reason": "Retain FROM WHOM the changing conditions arise, rather than merely the place where they arise.",
+      "occurrences": 1
+    },
+    {
+      "section": "7.30 Meaning and Explanation",
+      "before": "các cõi của hữu thể, các quyền năng thiêng liêng và lễ tế",
+      "after": "các lĩnh vực về hữu thể, về quyền năng thiêng liêng và về lễ tế",
+      "reason": "Domains are conceptual fields here, not added cosmological realms; the qualifier applies to all three technical categories.",
+      "occurrences": 2
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata, introduction, all30 full Meaning/Explanation pairs in ranges1–15 and16–30, and both complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+    "7.1–7 preserve devotion, refuge and practice as the conditions of complete knowledge; jnana with realised understanding; the rarity of striving, attainment and knowing Krishna in truth; all eight lower-nature constituents, the higher living principle, and both natures belonging to Krishna. Origin and dissolution, the shared dependence of diverse beings, the gems/thread image and nothing higher than Krishna remain explicit.",
+    "7.8–15 preserve every identification with elemental, celestial, Vedic and human qualities; manly vigour remains vigour. Desire is qualified by dharma, and strength by freedom from desire and attachment. All three guna conditions come from Krishna alone; he is not in them, while they are in him. The Lord remains their source, beyond them and imperishable. Maya belongs to him, refuge in him alone crosses it, and the stated lowest/wrongdoing/asuric descriptions and Chapter16 reference remain unsoftened.",
+    "7.16–23 retain all four good-action worshippers and their different motives, the knower’s exclusive devotion and reciprocal dearness, my very self, and the separately noted traditions of unity and enduring distinction. Many births and Vasudeva is all remain. For other gods, desire directs the choice, Krishna steadies faith and alone ordains benefits, yet the rewards are finite and the destinations differ. The small-understanding judgement is retained.",
+    "7.24–30 preserve the unmanifest/manifest distinction, unborn and imperishable higher nature, yoga-maya concealment, Krishna knowing all beings across past/present/future while they do not know him, and the desire/aversion delusion at embodied existence. Meritorious action and wrongdoing’s exhaustion lead to firm worship. Brahman, self and action, and all three domains of beings/divine powers/sacrifice lead explicitly to Chapter8; an integrated mind knows Krishna even at death.",
+    "Both Sources retain the pinned Sanskrit, displayed Devanagari/generated IAST, local transcription corrections, no imported modern upstream translation/commentary, and1882 volumeVIII ChapterVII Telang comparison. The English authorship is clarified. All3URLs, citations, identifiers and hashes remain unchanged."
+  ],
+  "comparedVersePairs": 30,
+  "reviewedAtSourceCommit": "9952e0ad3671fbdd10e5fb0327e909bd1870d274",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

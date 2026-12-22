@@ -1,0 +1,156 @@
+{
+  "language": "vi",
+  "chapter": 8,
+  "versePairs": 28,
+  "completeProseCompared": true,
+  "metadataIntroductionAndSourcesCompared": true,
+  "completeVerseIdsCompared": [
+    "8.1",
+    "8.2",
+    "8.3",
+    "8.4",
+    "8.5",
+    "8.6",
+    "8.7",
+    "8.8",
+    "8.9",
+    "8.10",
+    "8.11",
+    "8.12",
+    "8.13",
+    "8.14",
+    "8.15",
+    "8.16",
+    "8.17",
+    "8.18",
+    "8.19",
+    "8.20",
+    "8.21",
+    "8.22",
+    "8.23",
+    "8.24",
+    "8.25",
+    "8.26",
+    "8.27",
+    "8.28"
+  ],
+  "englishFile": "content/articles/bhagavad-gita-chapter-08.md",
+  "translationFile": "content/translations/vi/articles/bhagavad-gita-chapter-08.md",
+  "englishSha256": "2fdeb9845709e64d432bb8e19a8ce72960820f0507790fdf45a235b9890deb86",
+  "translationSha256BeforeCorrections": "9036ade7af1dc5e5c5a194533e19648922310306f258285ad5681c1b6b9a8ae4",
+  "correctionsApplied": false,
+  "countedAsReviewed": false,
+  "verificationPassed": false,
+  "corrections": [
+    {
+      "section": "title",
+      "before": "sự tưởng nhớ và Đấng Bất Hoại",
+      "after": "sự tưởng nhớ và thực tại bất hoại",
+      "reason": "The imperishable is not restricted to a personal being;8.3 and8.20 explicitly speak of reality. Keep the explicit supreme-Person passages separate.",
+      "occurrences": 1
+    },
+    {
+      "section": "excerpt",
+      "before": "Phần chuyển nghĩa và giải thích được biên soạn mới",
+      "after": "Bản dịch tiếng Việt của phần chuyển nghĩa và giải thích được biên soạn mới bằng tiếng Anh",
+      "reason": "Identify translation of the original English Meaning and Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introduction",
+      "before": "hành động và cõi thần linh",
+      "after": "hành động và thần linh",
+      "reason": "The divine is not restricted to an added cosmological realm.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionMeaning",
+      "before": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt nguyên văn tiếng Phạn.",
+      "after": "Mỗi mục **Nghĩa** trình bày bằng tiếng Việt bản dịch tiếng Anh của nguyên văn tiếng Phạn.",
+      "reason": "Retain mediation through approved English rather than claim independent direct Sanskrit translation.",
+      "occurrences": 1
+    },
+    {
+      "section": "introductionExplanation",
+      "before": "Mỗi phần **Giải thích** đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "after": "Mỗi phần **Giải thích** là bản dịch tiếng Việt của phần giải thích tiếng Anh đi theo những điều câu thơ nói, các thuật ngữ và lập luận của nó.",
+      "reason": "Attribute English Explanation.",
+      "occurrences": 1
+    },
+    {
+      "section": "Sources2",
+      "before": "Các phần nghĩa và giải thích ở đây là bài viết mới dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao lại bản dịch của Telang.",
+      "after": "Các phần nghĩa và giải thích ở đây là bản dịch tiếng Việt của bài viết mới bằng tiếng Anh dựa trên nguyên văn tiếng Phạn hiển thị, không phải bản sao lại bản dịch của Telang.",
+      "reason": "Retain English original authorship, displayed Sanskrit basis and non-reproduction of Telang.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.1 Meaning",
+      "before": "Cái gì được gọi là cõi của chúng sinh, và cái gì được gọi là cõi thần linh?",
+      "after": "Cái gì được gọi là lĩnh vực của chúng sinh, và cái gì được gọi là lĩnh vực thần linh?",
+      "reason": "The technical domains are fields concerning beings and the divine, not asserted cosmological realms.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.4 Meaning",
+      "before": "Cõi của chúng sinh là hiện hữu hay hoại diệt; cõi thần linh là Purusha.",
+      "after": "Lĩnh vực của chúng sinh là hiện hữu hay hoại diệt; lĩnh vực thần linh là Purusha.",
+      "reason": "Keep the domain definitions aligned with the question, without inserting worlds.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.4 Explanation",
+      "before": "các cõi riêng biệt",
+      "after": "các lĩnh vực riêng biệt",
+      "reason": "These are separate domains being defined, not separate cosmological realms.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.9 Meaning and Explanation",
+      "before": "bậc tiên tri cổ xưa",
+      "after": "bậc thấu suốt cổ xưa",
+      "reason": "Seer does not specifically assert prediction of the future.",
+      "occurrences": 2
+    },
+    {
+      "section": "8.9 Meaning and Explanation",
+      "before": "đấng nâng đỡ muôn loài",
+      "after": "đấng nâng đỡ tất cả",
+      "reason": "Sustainer of all is not restricted to living beings alone.",
+      "occurrences": 2
+    },
+    {
+      "section": "8.11 Explanation",
+      "before": "*brahmacarya*, sự tiết dục và đời sống thiêng liêng có kỷ luật",
+      "after": "*brahmacarya*, việc kiêng quan hệ tình dục và đời sống thiêng liêng có kỷ luật",
+      "reason": "Make celibacy explicit rather than leave possible mere moderation of sexual desire.",
+      "occurrences": 1
+    },
+    {
+      "section": "8.14 Explanation",
+      "before": "Krishna nói một cách thân tình về việc Ngài dễ đạt tới đối với một yogin như vậy.",
+      "after": "Krishna nói về chính Ngài, rằng một yogin như vậy dễ đạt tới Ngài.",
+      "reason": "Personally concerns his own personal statement; do not add an intimate tone absent from the English.",
+      "occurrences": 1
+    }
+  ],
+  "findings": [
+    "Directly compared the complete metadata, introduction, all28 full Meaning/Explanation pairs in ranges1–14 and15–28, and all3 complete Sources. Corrections are authored and unapplied; no verified count advanced.",
+    "8.1–4 retain all questions arising from Chapter7, the highest Person address, embodied lord of sacrifice and knowledge at departure. Brahman is already correctly called the supreme imperishable reality, with essential self-nature and the sending-forth/sacrificial act of karma distinguished. Domains are clarified as fields rather than added cosmological worlds. Purusha remains in the explicit Person passages; the title no longer restricts the imperishable reality to personhood.",
+    "8.5–14 preserve remembrance of Krishna alone at bodily death, the mad-bhava state and named variation in its interpretation, the remembered state shaped by lifelong contemplation, and remembrance AND fighting with mind/understanding offered to Krishna. Repetition, unwavering devotion, prana between the eyebrows, the ancient seer/ruler and sustainer of all, Vedic/ascetic/celibate approaches, heart holding mind versus head holding prana, Om/Brahman and Krishna together, and daily continuous remembrance remain explicit. The heart/head locations were already correct; no Korean location error is assumed.",
+    "8.15–22 retain rebirth as an impermanent abode of suffering, no return after attaining Krishna, and the distinction between the creator Brahma and imperishable Brahman. Each day and night is1000yugas, each yuga here a complete four-age cycle, as Shridhara’s Source3 states. All manifest beings arise and dissolve repeatedly without control. The cyclical unmanifest and the other eternal unmanifest that survives all beings are distinct. Non-return, supreme abode, the dhama meanings, undivided devotion, beings within the supreme Person and all this pervaded by that Person remain.",
+    "8.23–28 retain both time/course descriptions and every paired marker: fire/light/day/bright lunar fortnight/six northern months lead Brahman-knowers to Brahman and non-return; smoke/night/dark fortnight/six southern months lead to lunar light and return. The correct prior/next verse references, enduring paths, freedom from delusion, continual yoga, and surpassing all meritorious Vedic/sacrificial/austerity/giving fruits for the primordial highest state remain. No lunar interval, direction, number, conditional or destination is altered.",
+    "All3 Sources retain pinned Sanskrit/displayed Devanagari/generated IAST, local written corrections, no modern upstream translation/commentary import,1882VIII/VIII public-domain Telang comparison and English original authorship. Shridhara’s complete four-age interpretation, all4URLs, citations, identifiers and hashes remain unchanged."
+  ],
+  "comparedVersePairs": 28,
+  "reviewedAtSourceCommit": "9952e0ad3671fbdd10e5fb0327e909bd1870d274",
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "every full Meaning/Explanation pair",
+    "complete Sources"
+  ],
+  "nextAction": "Continue Vietnamese full prose comparisons; apply exact corrections and commit source first, then complete full current-source website/offline verification before counting."
+}

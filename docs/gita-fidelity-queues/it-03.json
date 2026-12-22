@@ -1,0 +1,88 @@
+{
+  "language": "it",
+  "chapter": 3,
+  "versePairs": 43,
+  "englishFile": "content/articles/bhagavad-gita-chapter-03.md",
+  "englishSha256": "5d94e38151ee8d903a452322885e7510cb4816e0ed71f084282ce6e02eb5bcb9",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-03.md",
+  "translationSha256BeforeCorrections": "566c839c3845813cb2f889086fe48ecc680ebc75ac4755d4c5c9925a1f62cea1",
+  "reviewedAtSourceCommit": "49b7ddb6ab0def55227caef0ae599c685cb00acd",
+  "completeProseCompared": true,
+  "comparedVersePairs": 43,
+  "correctionsApplied": true,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all43 complete Meaning/Explanation pairs",
+    "all2 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, identifiers, complete introduction, all43 complete Meaning/Explanation pairs in ranges1–10,11–21,22–32,33–43, and all2 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, BOTH Meaning and Explanation method, Source2; correct ambiguous conoscente (normally acquaintance in Italian) to chi conosce/the person with complete knowledge in3.25/26/28/29; make holding world together natural in3.20 without reducing social-order meaning. No other semantic departures identified. Corrections queued, manuscript unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Title/introduction preserve why action cannot simply be abandoned,43 verses action/offering/responsibility/desire, Arjuna terrible battle versus understanding superiority, inevitability action/sacrifice/gods/leaders example/own duty, desire and anger enemies obscure knowledge/must overcome.1–4 retain Janardana/Keshava war against relatives/teachers, Arjuna inference knowledge implies renunciation, APPARENTLY mixed words SEEM confuse not objective Krishna contradiction, sreyas ultimate good with2.7 connection, twofold nistha knowledge for discerning versus action for yogins, differing practice not one same immediate command for all, naiskarmya freedom action/binding effects not achieved by unbegun duties or outward renunciation alone.",
+    "3.5–10 preserve not even moment inactive, without full independence nature gunas compel movement/perception/breath/mind, outward inactivity inadequate; hypocritical mithyacara bodily restraint with mental sense objects condemned, controlled senses/mind/organs unattached action superior, niyata prescribed obligatory action bodily subsistence requires action. Yajna explicitly sacrifice/action binds EXCEPT sacrifice, Krishna commands sacrificial action without attachment not generic charity. Prajapati creates beings WITH sacrifice, flourish and desired things/wish-yielding abundance in divinely established order.",
+    "3.11–16 preserve reciprocal gods and worshippers nourishment specifically sacrificial offerings/divine provision, not human mutual help substituted; gods bestow enjoyments after sacrifice, consuming without returning offering THIEF, sacrificial remainder releases sins versus private cooking EATS SIN. Food→beings, rain→food, sacrifice→rain, action→sacrifice causality unsoftened. Action from Brahman/Brahman imperishable, Brahman CAN sacred utterance/revelation OR supreme reality, COMMONLY Veda here supporting prescribed sacrifice. Not following sacrificial cycle sensual life sinful/lives in vain; none modernised away.",
+    "3.17–24 preserve self-delighting/satisfied/content completeness nothing must do/no private gain performing or omitting/no dependence on another for private end; yet ALWAYS prescribed action without attachment highest attainment. Janaka/royal sages perfection THROUGH ACTION, loka-samgraha holding world together/order/social example, leading person standard followed even without formal teaching/Arjuna public consequences. Krishna no missing attainment/duty in THREE worlds yet acts, tirelessly divine example others imitate, ceasing would ruin worlds/sankara disorder OR intermixture/destroy creatures, Chapter1 social-family-order echo retained.",
+    "3.25–32 preserve ignorant attached action versus knower unattached world-maintenance purpose, action continues for BOTH; wise should not unsettle attached actors but disciplined example encourage their actions. ALL actions nature gunas, ahamkara deluded I alone doer/error of attributing to self, knower qualities/action distinctions senses/objects qualities acting on qualities no self-owned agency attachment. COMPLETE knower not disturb PARTIAL knowledge parallels3.26. ALL actions entrusted Krishna/self-directed mind/no expectation/possessiveness/agitation FIGHT, not renunciation of battle. Continual trusted/faithful no resentful fault-finding followers released from action bonds including surrender Krishna; fault-finders/nonfollowers condemned knowledge-deluded/no discernment/ruined.",
+    "3.33–43 preserve even knowledgeable follows own prakrti, question forceful repression followed nevertheless command resist attraction/aversion; their presence differs from allowing control. Own prescribed svadharma IMPERFECT better another WELLperformed, even death own better, another dangerous, Arjuna KSHATRIYA FIGHT explicit. Arjuna wrongdoing EVEN unwilling AS THOUGH force captures intention/conduct gap. Desire AND anger born rajas passion related, frustration CAN anger, consuming/insatiable harmful enemy INNER obscures understanding. Smoke/fire dust/mirror membrane/embryo conceal capacity not absence; following verse knowledge is covered, desire constant enemy discerning, fire feeding CAN increase fuel demand so ongoing discipline. Senses/mind/understanding dwelling places conceal knowledge/delude embodied, FIRST senses restrain then desire destroy, sinful/jnana and vijnana realised understanding both ruined. Hierarchy senses<mind<understanding<self, repeated atman both steadied AND means, self through self/kill difficult desire enemy by knowledge/self-mastery.",
+    "All2 complete Sources preserve displayed Devanagari/generated IAST classical gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/Unlicense, no modern upstream translations/commentary. Telang1882 SBEVIII ChapterIII public-domain sequence/terminology comparison, original English prose based on displayed Sanskrit translated Italian not reproduced Telang. All3 URLs/numbers/citations/chapter IDs/sourceHash/textSourceHash unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "Una resa originale del significato e una spiegazione contestuale di tutti i 43 versi\n  su azione, offerta, responsabilità e desiderio.",
+      "after": "Una traduzione italiana della resa originale inglese del significato e della spiegazione\n  contestuale di tutti i 43 versi su azione, offerta, responsabilità e desiderio.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Significato** rende il sanscrito in italiano.",
+      "after": "Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni sopra riportati sono scrittura originale basata sul sanscrito visualizzato, piuttosto che una riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni sopra riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    },
+    {
+      "before": "Anche tu devi agire tenendo presente la tenuta insieme del mondo.",
+      "after": "Anche tu devi agire avendo di mira il mantenimento della coesione del mondo.",
+      "occurrences": 1
+    },
+    {
+      "before": "Il conoscente deve compiere l’azione",
+      "after": "Chi conosce deve compiere l’azione",
+      "occurrences": 1
+    },
+    {
+      "before": "lo scopo del conoscente",
+      "after": "lo scopo di chi conosce",
+      "occurrences": 1
+    },
+    {
+      "before": "parte della condotta del conoscente.",
+      "after": "parte della condotta di chi conosce.",
+      "occurrences": 1
+    },
+    {
+      "before": "Il conoscente distingue",
+      "after": "Chi conosce distingue",
+      "occurrences": 1
+    },
+    {
+      "before": "Krishna dice al conoscente completo",
+      "after": "Krishna dice a chi possiede una conoscenza completa",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "b12ea41305fab42bada3fe5266516a039b213ab48f9799bb23df12edc43997d1",
+  "correctionsAppliedAtCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd"
+}

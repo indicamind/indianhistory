@@ -1,0 +1,63 @@
+{
+  "language": "it",
+  "chapter": 1,
+  "versePairs": 47,
+  "englishFile": "content/articles/bhagavad-gita-chapter-01.md",
+  "englishSha256": "d125e3e6451c1727d98e95b1e4baaf1a3a0356e27cf84c8cc1b173900c05fb22",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-01.md",
+  "translationSha256BeforeCorrections": "581ee2de505756344d45c89a6a41d0c6bf12275b366ef4a694d22ccecd85c551",
+  "reviewedAtSourceCommit": "49b7ddb6ab0def55227caef0ae599c685cb00acd",
+  "completeProseCompared": true,
+  "comparedVersePairs": 47,
+  "correctionsApplied": true,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all47 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, identifiers, entire introduction, all47 complete Meaning/Explanation pairs in ranges1–6,7–16,17–27,28–37,38–47, and all3 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, Explanation-method and Source2. Disambiguate grandsons from nephews in1.26/34 while retaining male descendants. No other semantic departures found. Corrections queued, manuscripts unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Metadata/introduction preserve warrior stops, original meaning/contextual explanation, Dhritarashtra asks Sanjaya, armies at Kurukshetra, leaders/formations/conches, Arjuna chariot between armies, relatives/teachers/refusal, sin of family killing, family duties/varna lineages/ancestors, bow laid down in grief. Meaning-method already explicitly presents English Sanskrit rendering in Italian; named traditional interpretations remain distinct [1–3].",
+    "1.1–9 preserve my sons versus sons of Pandu within Kuru family, dharma-field/eager fight; Duryodhana sees formation then approaches Drona; Drupada son Dhrishtadyumna intelligent pupil now opposing commander; great bowmen equal Bhima/Arjuna, Yuyudhana/Virata/Drupada maharatha, Dhrishtaketu/Chekitana/powerful Kashi/Purujit/Kuntibhoja/Shaibya, brave Yudhamanyu/vigorous Uttamaujas/Subhadra son Abhimanyu/Draupadi sons all great chariot warriors. Own leaders/twice-born Brahmin religious initiation, Drona/Bhishma/Karna/victorious Kripa/Ashvatthama/Vikarna/Somadatta son, heroes ready die for Duryodhana with varied weapons/warfare skill.",
+    "1.10 retains Meaning insufficient Bhishma-protected ours versus sufficient Bhima-protected theirs. Explanation retains both aparyaptam readings: Shridhara insufficient/unable meet opponent/anxiety; Baladeva unlimited/immeasurable/boast against limited opposing force. Meaning follows first reading; same Sanskrit, difference in communication, subsequent protect-Bhishma instruction compatible with either [2,3]. 1.11 protect Bhishma especially from assigned approaches/shared task.1.12 valiant Kuru elder/grandsire lion roar/conch delights Duryodhana.",
+    "1.13–24 preserve collective conches/kettledrums/smaller drums/horns/uproar; Krishna Madhava/Arjuna Pandu son white-horse great chariot/divine conches, Hrishikesha Panchajanya/Dhananjaya Devadatta/Vrikodara Bhima Paundra; Yudhishthira Kunti son/king Anantavijaya, Nakula Sughosha/Sahadeva Manipushpaka; Kashi great archer/Shikhandi great chariot warrior/Dhrishtadyumna/Virata/undefeated Satyaki/Drupada/Draupadi sons/mighty-armed Subhadra son. Sanjaya addresses earth lord Dhritarashtra. Sky-earth sound tears courage/hearts of opponent. Monkey-banner Arjuna raises bow at weapons-clash beginning, still fight-ready. Speaker transition Sanjaya O king then Arjuna to Krishna Hrishikesha/Achyuta, chariot between armies to inspect fighters and ill-minded Duryodhana supporters. Gudakesha request/Hrishikesha executes, Bharata descendant addresses Dhritarashtra.",
+    "1.25–37 preserve Bhishma/Drona/other rulers, Partha sees Kurus/shared lineage; fathers includes father-generation men not dead Pandu, grandfathers/teachers/maternal uncles/brothers/sons/grandsons/friends, fathers-in-law/well-wishers BOTH armies. Compassion/sorrow/eager relatives, four bodily symptoms then Gandiva slipping/burning skin/unsteady/mind SEEMS reel. Adverse signs Keshava/no good killing relatives; no victory/kingship/pleasures, kingdom/enjoyment/even life Govinda, rewards for same people now lives/possessions at risk. Teachers/elders/descendants/in-laws, refusal even if killed/even three-world sovereignty/much less earth. Aggressors AND relatives, sin versus joy Janardana, therefore no killing own relatives/no happiness Madhava.",
+    "1.38–47 preserve opponents greed-blinded fail see family destruction/friend betrayal whereas our side sees consequences. Longstanding kula-dharma inherited duties/rites/traditions perish, adharma whole family; women corrupted leading varna-sankara/intermixture, distinct varna lineages and women conduct as Arjuna argument without softening or site endorsement. Hell for destroyers/family, ancestors fall without rice-ball/water offerings, lost descendants rites affect dead and living. Jati-dharma social-group duties versus kula-dharma family duties uprooted inherited social/ritual order.1.44 heard tradition, aniyatam INDEFINITE hell stay, not changed to eternal or fixed finite duration.1.45 our own greed/kingship pleasures/great sin including Arjuna, not enemy-only.1.46 better killed by armed Dhritarashtra sons unarmed/unresisting.1.47 Sanjaya, sits battlefield chariot/bow and arrows fall/mind grief, Krishna reply Chapter2 still same condition.",
+    "All3 complete Sources preserve classical Sanskrit gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/Unlicense, local transcription AND Unicode ordering corrections, Roman directly displayed Devanagari not another edition, no upstream modern translations/word meanings/commentary. Telang1882 SBEVIII ChapterI public-domain narrative/vocabulary comparison, original prose newly authored in English translated Italian not copied Telang. Shridhara/Baladeva Sanskrit1.10 with project grammatical analysis, insufficiency versus unlimited extent identified in Explanation, project modern analysis ONLY this comparison. All4 URLs, sourceHash/textSourceHash, numbers, citations, chapter identifiers unchanged."
+  ],
+  "corrections": [
+    {
+      "before": "Una resa originale del significato e una spiegazione contestuale di ogni verso\n  del capitolo iniziale della Gita.",
+      "after": "Una traduzione italiana della resa originale inglese del significato e della spiegazione\n  contestuale di ogni verso del capitolo iniziale della Gita.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni sopra riportati sono di nuova stesura; non riproducono le formulazioni di Telang.",
+      "after": "I significati e le spiegazioni sopra riportati traducono in italiano i testi originali inglesi di nuova stesura; non riproducono le formulazioni di Telang.",
+      "occurrences": 1
+    },
+    {
+      "before": "fratelli, figli, nipoti e amici.",
+      "after": "fratelli, figli, nipoti maschi (figli dei figli) e amici.",
+      "occurrences": 1
+    },
+    {
+      "before": "zii materni, suoceri, nipoti, cognati e altri parenti",
+      "after": "zii materni, suoceri, nipoti maschi (figli dei figli), cognati e altri parenti",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "c2635a6121da7ad295f030ef6415009c6dfdd2076dd3df3aa204417449a258f0",
+  "correctionsAppliedAtCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd"
+}

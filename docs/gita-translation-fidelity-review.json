@@ -12953,10 +12953,10 @@
   ],
   "nextReview": {
     "language": "it",
-    "chapter": 1,
+    "chapter": 4,
     "completedRanges": [],
     "remainingRanges": [
-      "full comparison of metadata, introduction, all47 complete Meaning/Explanation pairs and complete Sources",
+      "full comparison of metadata, introduction, all42 complete Meaning/Explanation pairs and complete Sources",
       "correct departures and bind source/translation fingerprints",
       "commit corrected source first then verify"
     ],
@@ -17707,6 +17707,45 @@
       "verificationPassed": true,
       "nextAction": "Complete comparison, corrections, source commit and current website/offline/package/search/social-preview/local HTTP verification passed.",
       "verifiedSourceCommit": "6706038de04eca229a0eae776fcd79b1314ff83b"
+    },
+    {
+      "language": "it",
+      "chapter": 1,
+      "versePairs": 47,
+      "completeProseCompared": true,
+      "comparedVersePairs": 47,
+      "queueFile": "docs/gita-fidelity-queues/it-01.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass."
+    },
+    {
+      "language": "it",
+      "chapter": 2,
+      "versePairs": 72,
+      "completeProseCompared": true,
+      "comparedVersePairs": 72,
+      "queueFile": "docs/gita-fidelity-queues/it-02.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass."
+    },
+    {
+      "language": "it",
+      "chapter": 3,
+      "versePairs": 43,
+      "completeProseCompared": true,
+      "comparedVersePairs": 43,
+      "queueFile": "docs/gita-fidelity-queues/it-03.json",
+      "queueFileAvailable": true,
+      "correctionsApplied": true,
+      "countedAsReviewed": false,
+      "verificationPassed": false,
+      "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass."
     }
   ],
   "hebrewEdition": {
@@ -18057,5 +18096,19 @@
     "fullMeaningAndExplanationOfflineSearches": 1402,
     "normalAndDevModesVerified": true,
     "offlineVerified": true
+  },
+  "pendingVerification": {
+    "language": "it",
+    "chapters": [
+      1,
+      2,
+      3
+    ],
+    "versePairs": 162,
+    "completeProseCompared": true,
+    "correctionsApplied": true,
+    "countedAsReviewed": false,
+    "sourceCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd",
+    "nextAction": "Commit corrected source first, then verify the complete current app and offline package. Existing504-manuscript checkpoint remains the verified count."
   }
 }

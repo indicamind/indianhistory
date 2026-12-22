@@ -1,6 +1,6 @@
 ---
 title: 'Bhagavad Gita, capitolo 2: comprendere il Sé e imparare ad agire'
-excerpt: 'Una resa originale del significato e una spiegazione contestuale dettagliata di tutti i 72 versi del secondo capitolo della Gita.'
+excerpt: 'Una traduzione italiana della resa originale inglese del significato e della spiegazione contestuale dettagliata di tutti i 72 versi del secondo capitolo della Gita.'
 scriptureChapterFor: bhagavad-gita
 chapter: 2
 tags:
@@ -13,7 +13,7 @@ sourceHash: 44c0bf357f44fedc48be5e86f20c9c8c71f5508477f72a1fb4a571bd5d81bc89
 
 Krishna rimprovera ad Arjuna il suo rifiuto di combattere e insegna che il Sé è eterno mentre i corpi periscono. Poi si appella al dovere di Arjuna come kshatriya e gli dice di combattere senza attaccamento al guadagno, alla perdita, alla vittoria o alla sconfitta. Il capitolo spiega l’azione senza desiderio dei suoi frutti e si conclude con le caratteristiche di una persona la cui saggezza è salda.
 
-Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
 
 ## 2.1
 
@@ -739,6 +739,6 @@ Krishna lo chiama lo stato fondato nel Brahman. Dopo averlo raggiunto, una perso
 
 1. **Bhagavad Gita, capitolo 2, fonte sanscrita.** Il devanagari visualizzato e l’IAST generato da esso seguono la trascrizione sanscrita classica della raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Le traduzioni e i commenti moderni della raccolta originale non vengono importati. [Fonte sanscrita alla revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo II.** Traduzione di pubblico dominio consultata per confrontare la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui proposti sono una scrittura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang. [Capitolo II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo II.** Traduzione di pubblico dominio consultata per confrontare la sequenza e la terminologia del capitolo. I significati e le spiegazioni qui proposti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo II](https://sacred-texts.com/book/the-bhagavadgita/chapter-ii).
 
 3. **Shankara e Ramanuja su Bhagavad Gita 2.12, commenti originali in sanscrito.** Le loro diverse letture del linguaggio plurale del verso sono indicate nella spiegazione di 2.12. Il progetto di ricerca fornisce anche informazioni grammaticali, consultate soltanto per verificare forme sanscrite specifiche. [Commenti sanscriti a 2.12](https://www.bhagavadgita.eu/en/?p=702).

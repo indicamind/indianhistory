@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 1: quando il guerriero si ferma'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di ogni verso
-  del capitolo iniziale della Gita.
+  Una traduzione italiana della resa originale inglese del significato e della spiegazione
+  contestuale di ogni verso del capitolo iniziale della Gita.
 scriptureChapterFor: bhagavad-gita
 chapter: 1
 tags:
@@ -15,7 +15,7 @@ sourceHash: 7d5ae614ccff6d09e88a0c963d5aad98c2db44dfe841805cdbec7badc5c8cfbb
 
 Dhritarashtra chiede a Sanjaya che cosa sia accaduto quando gli eserciti si sono radunati a Kurukshetra. Sanjaya descrive i loro capi, le formazioni e le conchiglie da guerra. Arjuna chiede a Krishna di collocare il suo carro fra gli eserciti, vede i propri parenti e maestri e si rifiuta di combatterli. Il suo discorso menziona il peccato di uccidere i membri della famiglia e le conseguenze per i doveri familiari, le stirpi dei varna e gli antenati. Il capitolo termina con Arjuna che depone l’arco, sopraffatto dal dolore.
 
-Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali attribuite a commentatori identificati per nome vengono distinte quando divergono. [1–3]
 
 ## 1.1
 
@@ -273,7 +273,7 @@ Krishna si ferma davanti a Bhishma, Drona e agli altri sovrani, poi invita Arjun
 
 ### Significato
 
-Lì Partha vide davanti a sé padri e nonni, maestri, zii materni, fratelli, figli, nipoti e amici.
+Lì Partha vide davanti a sé padri e nonni, maestri, zii materni, fratelli, figli, nipoti maschi (figli dei figli) e amici.
 
 ### Spiegazione
 
@@ -353,7 +353,7 @@ Arjuna dice che le persone per le quali lui e i suoi fratelli desideravano il po
 
 ### Significato
 
-Maestri, padri, figli e nonni; zii materni, suoceri, nipoti, cognati e altri parenti sono qui.
+Maestri, padri, figli e nonni; zii materni, suoceri, nipoti maschi (figli dei figli), cognati e altri parenti sono qui.
 
 ### Spiegazione
 
@@ -493,6 +493,6 @@ Sanjaya riprende la narrazione dopo il discorso di Arjuna. Arjuna si siede nel c
 
 1. **La Bhagavad Gita, capitolo 1, testo sanscrito.** Il lettore usa la trascrizione del sanscrito classico nella raccolta `gita/gita`, revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, pubblicata sotto Unlicense. La fonte locale registra le correzioni agli errori di trascrizione e di ordinamento Unicode. La traslitterazione latina viene generata direttamente dal devanagari visualizzato, anziché copiata da un’altra edizione. Le traduzioni moderne, i significati delle parole e i commenti della raccolta originaria non vengono importati. [Fonte sanscrita nella revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [licenza della fonte](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo I.** Traduzione di pubblico dominio consultata per il confronto con la narrazione e il lessico del capitolo. I significati e le spiegazioni sopra riportati sono di nuova stesura; non riproducono le formulazioni di Telang. [Capitolo I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo I.** Traduzione di pubblico dominio consultata per il confronto con la narrazione e il lessico del capitolo. I significati e le spiegazioni sopra riportati traducono in italiano i testi originali inglesi di nuova stesura; non riproducono le formulazioni di Telang. [Capitolo I](https://sacred-texts.com/hin/sbe08/sbe0803.htm).
 
 3. **Shridhara e Baladeva, commenti sanscriti a Bhagavad Gita 1.10, riprodotti con analisi grammaticale dal progetto di ricerca Bhagavadgita.** Le loro letture divergono sul fatto che *aparyāptam* indichi insufficienza o estensione illimitata. Questa differenza è segnalata nella spiegazione del verso 1.10; l’analisi moderna del progetto viene consultata soltanto per questo confronto. [Testo, grammatica e commenti tradizionali](https://www.bhagavadgita.eu/en/?p=310).

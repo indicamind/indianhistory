@@ -1,8 +1,8 @@
 ---
 title: 'Bhagavad Gita, capitolo 3: perché l’azione non può essere semplicemente abbandonata'
 excerpt: >-
-  Una resa originale del significato e una spiegazione contestuale di tutti i 43 versi
-  su azione, offerta, responsabilità e desiderio.
+  Una traduzione italiana della resa originale inglese del significato e della spiegazione
+  contestuale di tutti i 43 versi su azione, offerta, responsabilità e desiderio.
 scriptureChapterFor: bhagavad-gita
 chapter: 3
 tags:
@@ -15,7 +15,7 @@ sourceHash: 55c4d4f38e8431fe03a371ccca967a80227f6e9da97e1f883b6b64ae6ca64c45
 
 Arjuna chiede perché Krishna lo spinga verso un’azione terribile se la comprensione è superiore all’azione. Krishna spiega l’inevitabilità dell’azione, il sacrificio e gli dèi, l’esempio dato dai capi e il compimento del proprio dovere. Il capitolo si conclude identificando il desiderio e l’ira come nemici che oscurano la conoscenza e devono essere vinti.
 
-Ogni **Significato** rende il sanscrito in italiano. Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali nominate sono distinte quando divergono. [1–2]
+Ogni **Significato** presenta in italiano la traduzione inglese del sanscrito. Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso. Le interpretazioni tradizionali nominate sono distinte quando divergono. [1–2]
 
 ## 3.1
 
@@ -211,7 +211,7 @@ Krishna ordina ad Arjuna di compiere l’azione che dev’essere fatta, sempre e
 
 ### Significato
 
-Janaka e altri raggiunsero la perfezione mediante l’azione stessa. Anche tu devi agire tenendo presente la tenuta insieme del mondo.
+Janaka e altri raggiunsero la perfezione mediante l’azione stessa. Anche tu devi agire avendo di mira il mantenimento della coesione del mondo.
 
 ### Spiegazione
 
@@ -265,7 +265,7 @@ Come coloro che sono privi di comprensione agiscono con attaccamento, Bharata, c
 
 ### Spiegazione
 
-Coloro che sono privi di conoscenza compiono l’azione per attaccamento. Il conoscente deve compiere l’azione senza attaccamento, intendendo mantenere il mondo. Krishna prescrive l’azione continua per entrambi, distinguendo lo scopo del conoscente dal desiderio di risultati della persona attaccata.
+Coloro che sono privi di conoscenza compiono l’azione per attaccamento. Chi conosce deve compiere l’azione senza attaccamento, intendendo mantenere il mondo. Krishna prescrive l’azione continua per entrambi, distinguendo lo scopo di chi conosce dal desiderio di risultati della persona attaccata.
 
 ## 3.26
 
@@ -275,7 +275,7 @@ La persona saggia non deve turbare la comprensione delle persone attaccate all�
 
 ### Spiegazione
 
-Alla persona saggia viene detto di non turbare coloro che rimangono attaccati all’azione. Invece, la persona saggia deve compiere azioni con disciplina e incoraggiarli a compiere le loro. Krishna fa della preservazione del loro impegno verso l’azione parte della condotta del conoscente.
+Alla persona saggia viene detto di non turbare coloro che rimangono attaccati all’azione. Invece, la persona saggia deve compiere azioni con disciplina e incoraggiarli a compiere le loro. Krishna fa della preservazione del loro impegno verso l’azione parte della condotta di chi conosce.
 
 ## 3.27
 
@@ -295,7 +295,7 @@ Ma chi conosce la verità sulle distinzioni di qualità e azioni comprende che l
 
 ### Spiegazione
 
-Il conoscente distingue le qualità della natura e le loro azioni. I sensi e i loro oggetti appartengono a questo campo, sicché la loro interazione è compresa come qualità che agiscono su qualità. Sapendo ciò, la persona non si attacca all’attività come se fosse opera propria del sé.
+Chi conosce distingue le qualità della natura e le loro azioni. I sensi e i loro oggetti appartengono a questo campo, sicché la loro interazione è compresa come qualità che agiscono su qualità. Sapendo ciò, la persona non si attacca all’attività come se fosse opera propria del sé.
 
 ## 3.29
 
@@ -305,7 +305,7 @@ Coloro che sono confusi dalle qualità della natura si attaccano alle azioni di 
 
 ### Spiegazione
 
-Le persone ingannate dalle qualità della natura si attaccano alle azioni che quelle qualità producono. Krishna dice al conoscente completo di non turbare queste persone, la cui conoscenza è incompleta. Ciò ripete il divieto di 3.26 di sconvolgere coloro che sono ancora impegnati nell’azione.
+Le persone ingannate dalle qualità della natura si attaccano alle azioni che quelle qualità producono. Krishna dice a chi possiede una conoscenza completa di non turbare queste persone, la cui conoscenza è incompleta. Ciò ripete il divieto di 3.26 di sconvolgere coloro che sono ancora impegnati nell’azione.
 
 ## 3.30
 
@@ -451,4 +451,4 @@ Sapendo che il sé è oltre la comprensione, Arjuna deve rendere saldo il sé me
 
 1. **Bhagavad Gita, capitolo 3, fonte sanscrita.** Il devanagari visualizzato e il suo IAST generato seguono la trascrizione del sanscrito classico nella raccolta `gita/gita`, fissata alla revisione `c6fce39595445768876ddbb8d1268a9c935e1d2b`, con le correzioni locali di trascrizione registrate da questo lettore. Traduzioni e commenti moderni della fonte originaria non vengono importati. [Fonte sanscrita nella revisione fissata](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json); [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE).
 
-2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo III.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni sopra riportati sono scrittura originale basata sul sanscrito visualizzato, piuttosto che una riproduzione della traduzione di Telang. [Capitolo III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).
+2. **Kashinath Trimbak Telang, *The Bhagavadgîtâ*, Sacred Books of the East, volume VIII (1882), capitolo III.** Confronto di pubblico dominio per la sequenza e la terminologia del capitolo. I significati e le spiegazioni sopra riportati traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang. [Capitolo III](https://sacred-texts.com/book/the-bhagavadgita/chapter-iii).

@@ -1,0 +1,53 @@
+{
+  "language": "it",
+  "chapter": 2,
+  "versePairs": 72,
+  "englishFile": "content/articles/bhagavad-gita-chapter-02.md",
+  "englishSha256": "44e239438fba9a32c854a943b52f8e3d503a20f8dd05446a87203bffcf134d1b",
+  "translationFile": "content/translations/it/articles/bhagavad-gita-chapter-02.md",
+  "translationSha256BeforeCorrections": "aca99629275a5539ef2fe2fcdc76e09ed355809db20b9bbb1d5af77c77c403d5",
+  "reviewedAtSourceCommit": "49b7ddb6ab0def55227caef0ae599c685cb00acd",
+  "completeProseCompared": true,
+  "comparedVersePairs": 72,
+  "correctionsApplied": true,
+  "countedAsReviewed": false,
+  "reviewedParts": [
+    "title",
+    "excerpt",
+    "tags",
+    "complete introduction",
+    "all72 complete Meaning/Explanation pairs",
+    "all3 complete Sources"
+  ],
+  "findings": [
+    "Directly compared title, excerpt, tags, identifiers, complete introduction, all72 complete Meaning/Explanation pairs in ranges1–12,13–24,25–36,37–48,49–60,61–72 and all3 complete Sources against unchanged approved English. Clarify original-English intermediary provenance in excerpt, Explanation-method and Source2; Meaning-method already explicitly presents English Sanskrit rendering in Italian. No other semantic departures identified. Corrections queued, manuscript unchanged, not counted until correction/source commit/current website and offline verification.",
+    "Title/introduction preserve understanding self/learning act, rebuke refusal, eternal self/perishable bodies, kshatriya duty/fight without gain-loss-victory-defeat attachment, no fruit desire and steady wisdom.1–10 preserve compassion/distress/tears, unworthy noble/heaven obstacle/dishonour, klaibya unmanliness or impotence and petty weakness/stand enemy-scorcher, revered Bhishma/Drona, begging better than teachers killed EVEN IF material gain, blood-stained pleasures; cannot decide victory/defeat, no wish live after relatives killed, faintheartedness/dharma confusion/decisive good/disciple/refuge, no unrivalled prosperous kingdom OR gods sovereignty removes grief, explicit will not fight/silence, Gudakesha Arjuna/Hrishikesha Govinda Krishna, between armies AS IF smiling.",
+    "2.11–24 preserve wise grieve neither dead nor living, words SOUND wise in Explanation; continuity Krishna/Arjuna/rulers both sides and bodily death not self annihilation IN THIS TEACHING.2.12 Shankara distinct bodies/unity self versus Ramanuja REAL Lord-individual-self distinction, both enduring existence [3]. Childhood-youth-oldage and another body/rebirth, sense contacts impermanent cold-heat-pleasure-pain/endure, equanimity fit immortality/liberation. Sat real enduring versus asat unreal no enduring being, all-pervading indestructible, eternal immeasurable embodied self versus bodies end therefore FIGHT. Self neither kills nor is killed, unborn/eternal/ancient not old bodily object, knowing self how kill/cause kill, worn garments/body continuity, weapons/fire/water/wind cannot alter self, eternal/all-pervading/stable/immovable/everlasting.",
+    "2.25–38 preserve unmanifest/beyond thought/unchanging no grief; EVEN alternative continually born/dies no grief, birth-death reciprocal unavoidable, unmanifest-manifest-unmanifest, wonder seeing/speaking/hearing yet hearing may not yield knowledge, all embodied selves indestructible. Svadharma kshatriya nothing higher righteous battle, UNSOUGHT battle open heaven gate, refusing own duty/honour incurs sin (opposes Arjuna killing-sin argument), lasting dishonour worse than death for honoured man, great chariot warriors misread refusal as fear, enemy insults ability/pain. Killed→heaven victorious→earth/stand resolved fight; equanimity all3 pairs pleasure-pain/gain-loss/victory-defeat then battle incurs no sin.",
+    "2.39–48 preserve Sankhya prior self-understanding versus yoga discipline/action no fruit attachment/bondage cast off, no lost beginning or adverse result/even little dharma great fear protection, one settled aim versus endless branches, Vedic flowery promises/desire/heaven/rites/enjoyment/power/further birth obstruct concentration. Vedas three gunas/go beyond/opposites-free/clarity/no acquiring-preserving anxiety/self-established; well amid all-round water compares comprehensive Veda understanding for brahmin, not absolute uselessness.2.47 FOUR instructions: action sphere not fruits/no fruit motive/no inaction attachment, relinquishment not reason cease acting.2.48 action in yoga/relinquish attachment/success-failure equality yoga.",
+    "2.49–60 preserve fruit-seeking action lower than buddhi-yoga/results motive pitiable, yoga skill defined freedom from appropriation and both good/bad karmic results including merit, desirable rewards CAN continue rebirth, fruit renunciation liberation beyond affliction. Thicket delusion/heard and unheard promises/dispassion, settled concentration yoga after scattered hearing, Arjuna ordinary conduct question speak-sit-move and wider desire/emotion/senses/possessions. All mind desires relinquished/content self through self, suffering not shaken/no pleasure craving/attachment-fear-anger absent, favourable/unfavourable no exultation/aversion, tortoise withdraws senses PLUS later disciplined engagement, abstinence leaves rasa taste until higher reality seen, turbulent senses CAN forcibly carry even discerning striving mind, understanding/effort alone insufficient.",
+    "2.61–72 preserve Krishna highest aim/devotion already early discipline; attention→attachment→desire→anger when demand obstructed, anger→delusion→memory confusion/loss→understanding ruin→person lost/perishes, conduct faculty. Disciplined moving among objects FREE attraction/aversion yields prasada clarity/calm/serenity complements tortoise; serenity ends ALL suffering/understanding SOON established; no collectedness→no understanding/contemplation→no peace→no happiness; wandering senses followed mind carries wisdom like wind boat, restraint preserves guidance while changing world. Every-side restraint/mighty-armed attention-governance, night/wake reversal sage self-knowledge versus ordinary sense preoccupation, full unmoved ocean receives rivers/desires not wish fulfilment, all desires abandoned/no craving/no mine-ownership/no I-ego claim/peace. Brahman-grounded state no further delusion, remaining EVEN at death liberation Brahman, steady understanding/desirelessness culmination.",
+    "All3 complete Sources preserve displayed Devanagari/generated IAST classical gita/gita pinned c6fce39595445768876ddbb8d1268a9c935e1d2b/local transcription corrections/Unlicense, no modern upstream translations/commentary; Telang1882 SBEVIII ChapterII public-domain sequence/terminology comparison, original English prose based on displayed Sanskrit translated Italian not Telang reproduction. Shankara/Ramanuja ORIGINAL Sanskrit2.12 plural-language difference explicitly identified, research grammar ONLY specific Sanskrit form checks. All4 URLs, numbers/citations/chapter IDs/sourceHash/textSourceHash intact."
+  ],
+  "corrections": [
+    {
+      "before": "Una resa originale del significato e una spiegazione contestuale dettagliata di tutti i 72 versi del secondo capitolo della Gita.",
+      "after": "Una traduzione italiana della resa originale inglese del significato e della spiegazione contestuale dettagliata di tutti i 72 versi del secondo capitolo della Gita.",
+      "occurrences": 1
+    },
+    {
+      "before": "Ogni **Spiegazione** segue le affermazioni, i termini e l’argomentazione del verso.",
+      "after": "Ogni **Spiegazione** traduce in italiano la spiegazione inglese che segue le affermazioni, i termini e l’argomentazione del verso.",
+      "occurrences": 1
+    },
+    {
+      "before": "I significati e le spiegazioni qui proposti sono una scrittura originale basata sul sanscrito visualizzato, anziché una riproduzione della traduzione di Telang.",
+      "after": "I significati e le spiegazioni qui proposti traducono in italiano i testi originali inglesi basati sul sanscrito visualizzato, anziché riprodurre la traduzione di Telang.",
+      "occurrences": 1
+    }
+  ],
+  "nextAction": "Commit corrected Italian source first, then verify complete current committed-source website/offline build, generated assets, actual scripture/search services, social previews and local HTTP. Do not count until those checks pass.",
+  "verificationPassed": false,
+  "translationSha256AfterCorrections": "6503c9ce0f1eb20f86a112b524ce21b30465f0bac199a940a5e8c534733dc622",
+  "correctionsAppliedAtCommitBaseline": "49b7ddb6ab0def55227caef0ae599c685cb00acd"
+}

@@ -10,3 +10,7 @@
 .gita-illustration{margin:0 0 2rem}.gita-illustration picture{display:block}.gita-illustration img{display:block;width:100%;height:auto;border-radius:1rem}.gita-illustration figcaption{margin-top:.5rem;color:var(--muted);font-size:.75rem;line-height:1.6}
 .scripture-recommendation{display:block;margin-bottom:2rem}
 .chapter-book-recommendation{margin-bottom:.5rem}
+
+.part-index details{border-bottom:1px solid var(--border)}
+.part-index summary{cursor:pointer;padding:1rem 0;line-height:1.7}
+.part-index .chapter-index{grid-template-columns:repeat(auto-fill,minmax(min(100%,10rem),1fr));margin:0 0 1rem}

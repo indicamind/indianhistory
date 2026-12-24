@@ -13,7 +13,7 @@ function manuscripts(root, draft = false) {
   const directory = path.join(root, 'content', ...(draft ? ['drafts'] : []), 'articles');
   return fs.existsSync(directory) ? fs.readdirSync(directory).filter(f => f.endsWith('.md')).map(file => ({file, ...matter.read(path.join(directory, file))})).filter(s => s.data.scriptureChapterFor) : [];
 }
-function compileCommentary(source, chapter) {
+function compileCommentary(source, chapter, { draft = false } = {}) {
   assert(source.data.scriptureChapterFor === chapter.book && source.data.chapter === chapter.number, 'Scripture chapter metadata changed');
   assert.equal(source.data.textSourceHash, chapter.textSourceHash, 'Scripture Sanskrit source changed; commentary needs review');
   assert(source.data.title?.trim() && source.data.excerpt?.trim(), 'Scripture commentary needs title and excerpt');
@@ -26,8 +26,13 @@ function compileCommentary(source, chapter) {
   flush();
   const introHtml = marked.parser(blocks.shift().tokens);
   const sources = blocks.pop();
-  assert(sources && !/^\d+\.\d+$/.test(sources.heading), 'Scripture commentary needs final Sources');
-  assert.equal(blocks.length, chapter.verses.length, 'Scripture commentary must explain every verse in this chapter');
+  assert(sources && !/^\d+(?:\.\d+)+$/.test(sources.heading), 'Scripture commentary needs final Sources');
+  const end = source.data.draftThroughVerse;
+  if (end !== undefined) {
+    assert(draft && Number.isInteger(end) && end > 0 && end < chapter.verses.length,
+      'Only a draft can cover part of a chapter');
+  }
+  assert.equal(blocks.length, end ?? chapter.verses.length, 'Scripture commentary must explain every verse in this chapter');
   const verses = blocks.map((block, i) => {
     assert.equal(block.heading, chapter.verses[i].id, 'Scripture verse identifier or order changed');
     const sections = []; let tokens = [];
@@ -62,14 +67,21 @@ function readBooks(root) {
   return fs.readdirSync(directory).filter(f => f.endsWith('.json')).map(file => {
     const book = JSON.parse(fs.readFileSync(path.join(directory,file),'utf8'));
     assert(/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(book.slug));
+    const references = new Set();
     book.chapters = book.chapters.map((chapter, i) => {
       assert.equal(chapter.number,i+1, 'Missing scripture chapter');
-      return {book:book.slug,number:chapter.number,title:chapter.title,transliteration:toIAST(chapter.title),textSourceHash:hash(JSON.stringify(chapter)),verses:chapter.verses.map((v,j) => {
+      const {reference} = chapter;
+      if (reference !== undefined) {
+        assert(/^[1-9]\d*\.[1-9]\d*$/.test(reference) && !references.has(reference), 'Invalid or duplicate scripture reference');
+        references.add(reference);
+      }
+      return {book:book.slug,number:chapter.number,reference,title:chapter.title,transliteration:toIAST(chapter.title),textSourceHash:hash(JSON.stringify(chapter)),verses:chapter.verses.map((v,j) => {
         assert.equal(v.number,j+1,'Missing or duplicate scripture verse');
         const sanskrit = v.text.normalize('NFC').replace(/।{2}/g,'॥').replace(/[0-9]/g,n=>'०१२३४५६७८९'[Number(n)]); assert(/[\u0900-\u097f]/.test(sanskrit));
-        return {id:`${chapter.number}.${v.number}`,number:v.number,sanskrit,transliteration:toIAST(sanskrit)};
+        return {id:`${reference ?? chapter.number}.${v.number}`,number:v.number,sanskrit,transliteration:toIAST(sanskrit)};
       })};
     });
+    if (references.size) assert.equal(references.size,book.chapters.length,'Missing scripture reference');
     return book;
   });
 }
@@ -92,7 +104,7 @@ function writeScriptures(root, output, { includeDrafts = true } = {}) {
       assert(chapter, 'Commentary points to an unknown scripture chapter');
       if (isDraft && approvedFiles.has(key)) assert.equal(source.file, approvedFiles.get(key), 'Scripture revisions must retain the approved filename');
       if (!isDraft) approvedFiles.set(key, source.file);
-      compiled.set(source, compileCommentary(source, chapter));
+      compiled.set(source, compileCommentary(source, chapter, {draft:isDraft}));
     }
   }
   const base = path.join(output,'scriptures'); fs.rmSync(base,{recursive:true,force:true});
@@ -100,8 +112,18 @@ function writeScriptures(root, output, { includeDrafts = true } = {}) {
   for (const language of ['en',...LANGUAGES]) fs.rmSync(path.join(output,language==='en'?'':language,'scripture-commentary'),{recursive:true,force:true});
   const index = books.map(book => {
     const commentaryChapters = [], englishCommentaryChapters = [];
-    for (const chapter of book.chapters) {
-      writeJson(path.join(base,book.slug,`${chapter.number}.json`),chapter);
+    // Batch short adhyayas so a whole-epic search does not issue thousands of requests.
+    const batchSize = 24;
+    for (const [index,chapter] of book.chapters.entries()) {
+      if (chapter.reference) {
+        if (index % batchSize === 0) {
+          const batch = book.chapters.slice(index,index+batchSize);
+          for (const entry of batch) entry.batch = chapter.number;
+          writeJson(path.join(base,book.slug,`batch-${chapter.number}.json`),batch);
+        }
+      } else {
+        writeJson(path.join(base,book.slug,`${chapter.number}.json`),chapter);
+      }
       const sources = approved.filter(s => s.data.scriptureChapterFor===book.slug && s.data.chapter===chapter.number);
       assert(sources.length<=1,'Duplicate approved scripture chapter');
       const source = sources[0];

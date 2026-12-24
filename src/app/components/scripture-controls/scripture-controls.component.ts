@@ -1,4 +1,4 @@
-import { AfterRenderRef, Component, DestroyRef, ElementRef, HostListener, Injector, afterNextRender, inject, input, output, signal, viewChild } from '@angular/core';
+import { AfterRenderRef, Component, computed, DestroyRef, ElementRef, HostListener, Injector, afterNextRender, inject, input, output, signal, viewChild } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { LocaleService } from '../../i18n/locale.service';
 import { ScriptureBook, ScriptureChapter } from '../../services/scriptures.service';
@@ -10,6 +10,7 @@ export class ScriptureControlsComponent {
   private readonly injector=inject(Injector);
   readonly book=input.required<ScriptureBook>();
   readonly chapter=input.required<ScriptureChapter>();
+  readonly part=computed(()=>this.book().parts?.find(p=>p.number===this.chapter().reference?.split('.')[0]));
   readonly activeVerse=input.required<number>();
   readonly chapterChange=output<string>();
   readonly verseChange=output<number>();

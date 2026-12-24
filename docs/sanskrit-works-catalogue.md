@@ -1,12 +1,43 @@
 # Sanskrit works to consider for the Scriptures reader
 
-This list contains **321 candidates** beyond the 178 entries in the [current scripture collection](../content/scriptures/). It includes sacred texts, commentaries and distinct recensions, followed by literature and technical works in keeping with the reader’s coverage of Kalidasa, fables and mathematics. It is a selection from multiple traditions. No single list covers every Sanskrit manuscript.
+This tracker covers **one work in progress and 320 other candidates**. The [scripture collection](../content/scriptures/) now includes the Mahābhārata. It includes sacred texts, commentaries and distinct recensions, followed by literature and technical works in keeping with the reader’s coverage of Kalidasa, fables and mathematics. It is a selection from multiple traditions. No single list covers every Sanskrit manuscript.
 
-## Where to start
+## Work in progress
+
+**Mahābhārata** · [Sanskrit source in the repository](../content/scriptures/mahabharata.json) · [English draft](../content/drafts/articles/mahabharata-chapter-01.md) · [Source and numbering notes](../content/scriptures/README.md#mahabharata)
+
+- [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
+- [x] Draft the opening of the Ādi Parva, 1.1.1–1.1.62, in English. Preview at `/scriptures/mahabharata/1?dev=true&lang=en`.
+- [ ] **Resume at 1.1.63.** Finish the opening chapter through reader passage 300. Check unclear readings against a second Sanskrit witness before English approval.
+- [ ] Continue the original English translation through the remaining chapters of the Ādi Parva and then parvas 2–18. Keep the English in review until approved.
+- [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
+- [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
+
+| Parva | Chapters included | Unresolved chapter numbers | English draft |
+| --- | ---: | --- | --- |
+| 1. Ādi | 260 | — | 1.1.1–1.1.62 |
+| 2. Sabhā | 103 | — | Pending |
+| 3. Āraṇyaka | 315 | — | Pending |
+| 4. Virāṭa | 78 | — | Pending |
+| 5. Udyoga | 196 | — | Pending |
+| 6. Bhīṣma | 122 | — | Pending |
+| 7. Droṇa | 203 | — | Pending |
+| 8. Karṇa | 98 | 45, 78, 99 | Pending |
+| 9. Śalya | 65 | 11 | Pending |
+| 10. Sauptika | 18 | — | Pending |
+| 11. Strī | 27 | — | Pending |
+| 12. Śānti | 370 | 188, 189, 190, 227, 290 | Pending |
+| 13. Anuśāsana | 274 | — | Pending |
+| 14. Āśvamedhika | 118 | — | Pending |
+| 15. Āśramavāsika | 41 | — | Pending |
+| 16. Mausala | 9 | — | Pending |
+| 17. Mahāprasthānika | 3 | — | Pending |
+| 18. Svargārohaṇa | 6 | — | Pending |
+
+## Suggested next works
 
 | Work | Why it fits |
 | --- | --- |
-| [Mahābhārata](https://sa.wikisource.org/wiki/महाभारतम्) | Add the 18 main books with parvan and chapter navigation. Reuse links to the Gita and the Harivaṃśa supplement. |
 | [Hitopadeśa](https://gretil.sub.uni-goettingen.de/gretil.html#NarHito) | A natural companion to the Panchatantra for readers comparing how the same fable teaches a different lesson. |
 | [Kumārasambhava](https://gretil.sub.uni-goettingen.de/gretil.html#Kavya) and [Meghadūta](https://gretil.sub.uni-goettingen.de/gretil.html#Kavya) | Follow Raghuvamsa with another epic poem and a short messenger poem by Kalidasa. |
 | [Yogasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Yoga) and [Sāṃkhyakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#Samkhya) | Short, numbered foundations for a philosophy collection. |
@@ -18,9 +49,9 @@ This list contains **321 candidates** beyond the 178 entries in the [current scr
 
 Follow a title to its catalogue entry, text, or collection listing. The main index is the University of Göttingen’s [GRETIL Sanskrit catalogue](https://gretil.sub.uni-goettingen.de/gretil.html#Sanskrit). Other links lead to [Sanskrit Wikisource](https://sa.wikisource.org/), the [Vedic Heritage Portal](https://vedicheritage.gov.in/vedangas/kalpa/) and [Muktabodha](https://muktabodha.org/new-e-texts-of-saiva-siddhanta-manuscripts-in-the-muktabodha-digital-library/). For Buddhist works, also consult the [Digital Sanskrit Buddhist Canon](https://www.dsbcproject.org/canon-text/list/64).
 
-Each line counts one candidate. A commentary, alternate recension or anthology can overlap another entry. Compare the actual text and numbering before adding it. Some links point to partial editions, fragments or texts in Buddhist Hybrid Sanskrit. Check completeness, edition attribution and reuse terms before importing any transcription.
+Each line counts one work, including the Mahābhārata now in progress. A commentary, alternate recension or anthology can overlap another entry. Compare the actual text and numbering before adding it. Some links point to partial editions, fragments or texts in Buddhist Hybrid Sanskrit. Check completeness, edition attribution and reuse terms before importing any transcription.
 
-| Collection | Candidates |
+| Collection | Works |
 | --- | ---: |
 | [Vedic recensions, ritual and interpretation](#collection-1) | 40 |
 | [Epic, Purāṇa and devotional traditions](#collection-2) | 76 |
@@ -90,7 +121,7 @@ Each line counts one candidate. A commentary, alternate recension or anthology c
 
 ### Epic and supplementary narratives
 
-- [Mahābhārata](https://sa.wikisource.org/wiki/महाभारतम्) — Plan all 18 parvans. Cross-link the existing Bhagavad Gita and keep the Harivaṃśa supplement distinct.
+- [Mahābhārata](https://sa.wikisource.org/wiki/महाभारतम्) — [In progress](#work-in-progress).
 - [Narasiṃha Purāṇa](https://gretil.sub.uni-goettingen.de/gretil.html#NarsiP)
 - [Gaṇeśa Purāṇa](https://sa.wikisource.org/wiki/गणेशपुराणम्)
 - [Viṣṇudharma](https://gretil.sub.uni-goettingen.de/gretil.html#Vdha) — Distinguish from the Viṣṇudharmottara Purāṇa.

@@ -239,7 +239,7 @@ async function generateSharePages(options = {}) {
             const candidate = readJson(`${prefix}scripture-commentary/${book.slug}/${chapter.number}.json`);
             if (!candidate.draft && !candidate.preview) commentary = candidate;
           }
-          const chapterLabel = translate('Chapter {number}').replace('{number}', new Intl.NumberFormat(language).format(chapter.number));
+          const chapterLabel = translate('Chapter {number}').replace('{number}', chapter.reference || new Intl.NumberFormat(language).format(chapter.number));
           writeScripturePage(`scriptures/${book.slug}/${chapter.number}`,
             commentary?.title || `${name} · ${chapterLabel}`, commentary?.excerpt || description);
         }

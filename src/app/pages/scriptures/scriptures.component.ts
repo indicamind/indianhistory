@@ -132,6 +132,11 @@ export class ScripturesComponent {
   readonly search=viewChild(ScriptureSearchComponent);
   readonly searchQuery=signal('');
   private readonly verseFilter=signal<Set<string>|null>(null);
+  readonly expandedPart=signal<number|null>(null);
+  togglePart(first: number, open: boolean): void {
+    if (open) this.expandedPart.set(first);
+    else if (this.expandedPart()===first) this.expandedPart.set(null);
+  }
   readonly visibleVerses=computed(()=>this.chapter()?.verses.filter(verse=>!this.verseFilter() || this.verseFilter()!.has(verse.id))??[]);
   private generation=0;
   private fragment: string|null=null;
@@ -348,7 +353,11 @@ export class ScripturesComponent {
       }
     });
   }
-  anchor(id: string): string { return 'verse-'+id.replace('.','-'); }
+  anchor(id: string): string {
+    // URLs and saved progress use the sequential chapter key even in multi-part works.
+    const parts=id.split('.');
+    return 'verse-'+(parts.length===3 ? this.chapter()?.number+'-'+parts[2] : parts.join('-'));
+  }
   private formatPercent(completed: number, total: number): { percent: number; percentLabel: string } {
     if (completed <= 0 || total <= 0) return { percent: 0, percentLabel: '0' };
     const raw = (completed / total) * 100;
@@ -357,13 +366,14 @@ export class ScripturesComponent {
     const rounded = Math.min(100, Math.round(raw));
     return { percent: rounded, percentLabel: String(rounded) };
   }
-  savedProgress(book: ScriptureBook): { chapter: number; verse: number; completedVerses: number; totalVerses: number; percent: number } | undefined {
+  savedProgress(book: ScriptureBook): { chapter: number; reference?: string; verse: number; completedVerses: number; totalVerses: number; percent: number } | undefined {
     const saved = this.progress.read(book);
     if (!saved) return undefined;
     const prior = book.chapters.filter(c => c.number < saved.chapter).reduce((sum, c) => sum + c.verseCount, 0);
     const completedVerses = prior + saved.verse;
     const totalVerses = book.verseCount || 1;
-    return { ...saved, completedVerses, totalVerses, percent: Math.round((completedVerses / totalVerses) * 100) };
+    const reference=book.chapters[saved.chapter-1]?.reference;
+    return { ...saved, ...(reference ? {reference} : {}), completedVerses, totalVerses, percent: Math.round((completedVerses / totalVerses) * 100) };
   }
   aggregateProgress(books: readonly ScriptureBook[]): { completedVerses: number; totalVerses: number; percent: number; percentLabel: string; startedBooks: number; completedBooks: number; totalBooks: number } {
     let completedVerses = 0;

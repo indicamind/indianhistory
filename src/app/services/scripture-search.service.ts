@@ -31,10 +31,10 @@ export class ScriptureSearchService {
     const element=this.document.createElement('div');element.innerHTML=html;
     return (element.textContent??'').replace(/\s+/g,' ').trim();
   }
-  private index(): Promise<IndexedVerse[]> {
-    const key=this.key();let index=this.indexes.get(key);
+  private index(slug?: string): Promise<IndexedVerse[]> {
+    const key=this.key()+'/'+(slug??'');let index=this.indexes.get(key);
     if(!index){
-      index=this.scriptures.getBooks().then(books=>Promise.all(books.flatMap(book=>book.chapters.map(async summary=>{
+      index=this.scriptures.getBooks().then(books=>Promise.all(books.filter(book=>!slug || book.slug===slug).flatMap(book=>book.chapters.map(async summary=>{
         const chapter=await this.scriptures.getChapter(book,summary.number);
         if(!chapter)return [];
         return chapter.verses.map(verse=>{
@@ -51,17 +51,18 @@ export class ScriptureSearchService {
   }
   async search(query: string,book?: string): Promise<ScriptureVerseHit[]> {
     const q=normalizeScriptureQuery(query);if(!q)return [];
-    const key=this.key(),entries=await this.index();
+    const key=this.key(),entries=await this.index(book);
     if(key!==this.key())return this.search(query,book);
-    const reference=/^(\d+)\s*[.:]\s*(\d+)$/.exec(q);
+    const reference=/^\d+(?:\s*[.:]\s*\d+){1,2}$/.test(q)
+      ? q.split(/[.:]/).map(Number).join('.') : undefined;
     const terms=q.split(' '),hits:ScriptureVerseHit[]=[];
     for(const entry of entries){
-      if(book && entry.book!==book)continue;
+      if(reference && entry.id!==reference)continue;
       const commentary=entry.draft&&!this.allowDrafts()?'':entry.commentary;
       const sections=[{text:entry.sanskrit,language:'sa',draft:false},{text:entry.transliteration,language:'sa-Latn',draft:false},
         {text:commentary,language:this.locale.language,draft:entry.draft}];
       const full=normalizeScriptureQuery(sections.map(section=>section.text).join(' '));
-      if(reference ? entry.id!==`${Number(reference[1])}.${Number(reference[2])}` : !terms.every(term=>full.includes(term)))continue;
+      if(!reference && !terms.every(term=>full.includes(term)))continue;
       const section=reference?sections[0]:sections.find(section=>terms.every(term=>normalizeScriptureQuery(section.text).includes(term)))
         ??sections.find(section=>terms.some(term=>normalizeScriptureQuery(section.text).includes(term)))!;
       const plain=section.text.replace(/\s+/g,' '),normalized=normalizeScriptureQuery(plain);

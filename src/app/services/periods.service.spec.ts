@@ -54,6 +54,13 @@ describe('PeriodsService', () => {
     expect((await service.searchAll('गीता')).some(hit=>hit.kind==='scripture')).toBeTruthy();
   });
 
+  it('finds the Mahabharata by its Sanskrit and English titles', async () => {
+    for (const query of ['Mahabharata', 'Mahābhārata', 'Mahabharat', 'महाभारतम्']) {
+      const hits = await service.searchAll(query);
+      expect(hits.some(hit => hit.kind === 'scripture' && hit.routerLink?.[1] === 'mahabharata')).toBeTruthy();
+    }
+  });
+
   it('finds the Panchatantra reader by its Sanskrit and English titles', async () => {
     for (const query of ['Panchatantra', 'Pañcatantra', 'पञ्चतन्त्रम्', 'पंचतंत्र']) {
       const hit = (await service.searchAll(query)).find(item => item.kind === 'scripture');

@@ -24,6 +24,20 @@ describe('Search within scriptures',()=>{
     expect((await search.search('अर्जुन'))[0].id).toBe('1.1');expect((await search.search('karma'))[0].id).toBe('2.47');
     expect(requested).toEqual([1,2]);
   });
+  it('resolves three-part references without loading other works or changing the saved chapter key',async()=>{
+    const books=[{slug:'other',chapters:[{number:1}]},{slug:'mahabharata',chapters:[{number:261}]}];
+    const service={getBooks:async()=>books,getChapter:async(book:any,number:number)=>{
+      expect(book.slug).toBe('mahabharata');
+      return {number,verses:[{id:'2.1.3',number:3,sanskrit:'सभा',transliteration:'sabhā'}]};
+    }};
+    const injector=Injector.create({providers:[{provide:DOCUMENT,useValue:{}},{provide:ScripturesService,useValue:service},
+      {provide:LocaleService,useValue:{language:'en',translate:(s:string)=>s}},{provide:DevModeService,useValue:{isDevMode:signal(false)}}]});
+    const search=runInInjectionContext(injector,()=>new ScriptureSearchService());
+    const [hit]=await search.search('२.१.३','mahabharata');
+    expect(hit.id).toBe('2.1.3');
+    expect(search.result(hit).fragment).toBe('verse-261-3');
+    expect(await search.search('2.1.30','mahabharata')).toEqual([]);
+  });
   it('accepts IAST with or without accents and native-digit chapter/verse references',async()=>{
     const{search}=setup();expect((await search.search('uvaca'))[0].id).toBe('1.1');expect((await search.search('uvāca'))[0].id).toBe('1.1');
     expect((await search.search('२:४७'))[0].id).toBe('2.47');expect((await search.search('٢.٤٧'))[0].id).toBe('2.47');

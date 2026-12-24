@@ -8,8 +8,24 @@ import type { LanguageCode } from '../i18n/languages';
 import { DevModeService } from './dev-mode.service';
 
 export interface ScriptureVerse { id: string; number: number; sanskrit: string; transliteration: string; }
-export interface ScriptureChapterSummary { book: string; number: number; title: string; displayTitle?: string; displayTitleLanguage?: LanguageCode; transliteration: string; verseCount: number; }
+export interface ScriptureChapterSummary { reference?: string; batch?: number; book: string; number: number; title: string; displayTitle?: string; displayTitleLanguage?: LanguageCode; transliteration: string; verseCount: number; }
+export interface ScripturePart {
+  number: string;
+  first: ScriptureChapterSummary;
+  chapters: ScriptureChapterSummary[];
+}
+function groupChapters(chapters: ScriptureChapterSummary[]): ScripturePart[] | undefined {
+  if (!chapters[0]?.reference) return undefined;
+  const parts: ScripturePart[]=[];
+  for (const chapter of chapters) {
+    const number=chapter.reference!.split('.')[0];
+    if (parts.at(-1)?.number!==number) parts.push({number,first:chapter,chapters:[]});
+    parts.at(-1)!.chapters.push(chapter);
+  }
+  return parts;
+}
 export interface ScriptureBook {
+  parts?: ScripturePart[];
   slug: string; name: string; shortDescription: string; originalTitle: string;
   categories?: readonly string[];
   collection?: 'ramayana' | 'upanishads' | 'puranas';
@@ -36,12 +52,13 @@ export class ScripturesService {
   private readonly devMode = inject(DevModeService);
   private index?: Promise<ScriptureBook[]>;
   private drafts?: Promise<Record<string, number[]>>;
+  private batches = new Map<string, Promise<ScriptureChapter[]>>();
   private chapters = new Map<string, Promise<ScriptureChapter>>();
   async getBooks(): Promise<ScriptureBook[]> {
     this.index ??= firstValueFrom(this.http.get<ScriptureBook[]>(this.locale.generatedAssetsBase+'scriptures.json'))
       .then(books => books.flatMap(book => {
         const metadata = scriptureBooks.find(item => item.slug===book.slug);
-        return metadata ? [{...book,name:this.locale.translate(metadata.name),categories:metadata.categories,collection:metadata.collection,veda:metadata.veda,vedicLayer:metadata.vedicLayer,shakha:metadata.shakha ? this.locale.translate(metadata.shakha) : undefined,shortDescription:this.locale.translate(metadata.shortDescription),shareImage:metadata.shareImage,imageAlt:metadata.imageAlt,editionNote:this.locale.translate(book.editionNote),chapters:book.chapters.map(chapter=>{
+        return metadata ? [{...book,parts:groupChapters(book.chapters),name:this.locale.translate(metadata.name),categories:metadata.categories,collection:metadata.collection,veda:metadata.veda,vedicLayer:metadata.vedicLayer,shakha:metadata.shakha ? this.locale.translate(metadata.shakha) : undefined,shortDescription:this.locale.translate(metadata.shortDescription),shareImage:metadata.shareImage,imageAlt:metadata.imageAlt,editionNote:this.locale.translate(book.editionNote),chapters:book.chapters.map(chapter=>{
           const english = metadata.englishChapterTitles[chapter.number - 1];
           const translated = english && this.locale.translate(english);
           // Keep the original Sanskrit where no localized heading is available.
@@ -58,8 +75,24 @@ export class ScripturesService {
     const key=book.slug+'/'+number;
     let request=this.chapters.get(key);
     if (!request) {
-      request=firstValueFrom(this.http.get<ScriptureChapter>(this.locale.generatedAssetsBase+'scriptures/'+key+'.json'))
-        .catch(error => {this.chapters.delete(key);throw error;});
+      const base=this.locale.generatedAssetsBase+'scriptures/';
+      if (summary.batch) {
+        const batchKey=book.slug+'/batch-'+summary.batch;
+        let batch=this.batches.get(batchKey);
+        if (!batch) {
+          batch=firstValueFrom(this.http.get<ScriptureChapter[]>(base+batchKey+'.json'))
+            .catch(error=>{this.batches.delete(batchKey);throw error;});
+          this.batches.set(batchKey,batch);
+        }
+        request=batch.then(items=>{
+          const item=items.find(c=>c.number===number);
+          if (!item) throw new Error('Missing scripture chapter '+key);
+          return item;
+        });
+      } else {
+        request=firstValueFrom(this.http.get<ScriptureChapter>(base+key+'.json'));
+      }
+      request=request.catch(error => {this.chapters.delete(key);throw error;});
       this.chapters.set(key,request);
     }
     const chapter=await request;

@@ -10,6 +10,16 @@ This edition has 701 numbered verses, including Arjuna’s question at 13.1; Cha
 
 The small discovery catalogue is `src/app/data/scriptures.ts`. Library listings, navigation, site search and chapter fetching share it. Chapter bodies are emitted by `scripts/build-scriptures.js` as separate local JSON assets. A reader loads the index and chosen chapter, not the entire work.
 
+## Mahabharata
+
+`mahabharata.json` adapts the [Sanskrit Wikisource Mahabharata](https://sa.wikisource.org/wiki/महाभारतम्) from the 1 December 2026 Sanskrit Wikisource pages-articles dump. Credit goes to Sanskrit Wikisource contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The adaptation retains this license. Append each chapter’s `revision` value to `https://sa.wikisource.org/w/index.php?oldid=` to inspect the source and its contributors.
+
+The 18 parvas contain 2,306 chapter texts in this import. The [work tracker](../../docs/sanskrit-works-catalogue.md#work-in-progress) records the next translation passage and the unresolved chapters. The snapshot lacks 8.99, 12.188, 12.190 and 12.227. Page 12.290 has no body. Pages 8.45, 8.78, 9.11 and 12.189 reproduce 8.31, 8.79, 9.10 and 12.191 respectively. Separate lettered supplement pages are outside the main sequence. No material from another recension has been substituted.
+
+The transcription removes navigation, chapter summaries, source tables, footnotes and colophons, normalizes punctuation and spacing, and joins speaker labels to their passages. Bracketed ellipses mark damaged text. The source still contains transcription errors and inconsistent numbering. A passage can be a prose section or a verse. The visible reference gives the Wikisource parva and chapter followed by the reader’s sequential passage number. When the source row number differs, `sourceNumber` records it in the source JSON. Compare the Sanskrit itself when citing another edition.
+
+Routes and progress records use a continuous chapter number. Keep these identifiers stable when filling gaps. The build groups up to 24 chapters per asset for search. Commentary manuscripts use the full visible reference, such as `## 1.1.15`. A partial English draft must set `draftThroughVerse` to its last consecutive passage and include a meaning and an explanation for every passage from 1 through that number. Remove the field once the chapter is complete. A partial draft cannot be published.
+
 ## Panchatantra
 
 `panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.

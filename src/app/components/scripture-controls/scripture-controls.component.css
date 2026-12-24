@@ -16,3 +16,6 @@
   .reading-position progress{display:block;width:100%;height:2px}
   .verse-popover{inset-inline-end:1rem;inset-block-start:calc(100% + .25rem)}
 }
+
+.part-select{grid-column:1/-1;max-width:100%}
+.part-select select{max-width:100%}

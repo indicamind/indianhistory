@@ -1,0 +1,1486 @@
+---
+title: "Samaveda Samhita — Chapter 7"
+excerpt: >-
+  English translation and explanation of the Grāmageyagāna alphabetical index
+  (sāmānukramaṇikā) for the Kauthuma Sāmaveda, recording all 1,404 melody
+  entries keyed to Sātavalekara's 1942 Aundh edition.
+scriptureChapterFor: "samaveda-samhita"
+chapter: 7
+tags:
+  - Scriptures
+  - Samaveda Samhita
+textSourceHash: "dc022e442277cc42106c00a222c5f957ab839c32e374f0737178182cc4c03424"
+---
+
+The *Grāmageyagāna* ("chants to be sung in the village") is the primary *gāna* (melody-book) of the Kauthuma *śākhā* of the *Sāmaveda*, setting melodies to the *Āgneya*, *Aindra*, and *Pavamāna* verses of the *Pūrvārcika*—with the exception of the *Āraṇyaka* verses reserved for forest (*araṇya*) transmission.
+
+In this Sanskrit Wikisource edition, Chapter 7 (*Grāmageyasya Sūcī*) preserves the *Grāmageya Sāmānukramaṇikā*—the alphabetical index of *Grāmageya* melodies prepared for Śrīpāda Dāmodara Sātavalekara's 1942 (Vikrama Saṃvat 1999) Svādhyāya Maṇḍala edition printed at Aundh. Each **Meaning** translates the Sanskrit or Hindi entry and reproduces the indexed *sāman* entries in IAST without external links, and each **Explanation** clarifies the edition metadata, numbering convention, and *Sāmaveda* liturgical structure. [1]
+
+## 7.1
+
+### Meaning
+
+*Grāmageya* Index of Sāmans (*Grāmageyaḥ Sāmānukramaṇikā*).
+
+### Explanation
+
+This title identifies the chapter as an *anukramaṇikā* (systematic index or concordance) of the *sāman* melodies belonging to the *Grāmageyagāna*—the first and largest *gāna* collection of the Kauthuma *Sāmaveda*, traditionally learned and chanted within settled village (*grāma*) precincts, in contrast to the esoteric *Āraṇyakagāna* taught outside the village.
+
+## 7.2
+
+### Meaning
+
+Belonging to the Kauthuma *śākhā* (recension) of the *Sāmaveda*.
+
+### Explanation
+
+The *Sāmaveda* survives in three principal recensions (*śākhās*): *Kauthuma*, *Rāṇāyanīya*, and *Jaiminīya* (*Talavakāra*). The *Kauthuma śākhā* is the most widely transmitted recension in northern and western India, and this index pertains specifically to the *Kauthuma* text and melody numbering.
+
+## 7.3
+
+### Meaning
+
+(V. Śrī. Sātavalekara, Svādhyāya Maṇḍala, Aundh [Aundhanagaram], 1942 CE / Vikrama Saṃvat 1999).
+
+### Explanation
+
+This bibliographic line identifies the printed source edition indexed here: the Kauthuma *Sāmaveda* edited by Pandit Śrīpāda Dāmodara Sātavalekara (here cited as *Va. Śrī. Sātavalekara*) and published by the Svādhyāya Maṇḍala in Aundh in 1942 CE (Vikrama Saṃvat 1999).
+
+## 7.4
+
+### Meaning
+
+The first number is the sāman number; the second number is the page number. For example, sāman number 328 (beginning *pra vo mahe*) is to be consulted.
+
+### Explanation
+
+This Sanskrit rubric explains how to read every pair of numerals in the index (`<sāman number>/<page number>`). The sample citation—sāman 328, *pra vo mahe* (corresponding to *Pūrvārcika* / *Grāmageya* entries opening with *pra vo mahe matayas*)—illustrates the dual lookup by canonical melody number and printed page in Sātavalekara's Aundh volume.
+
+## 7.5
+
+### Meaning
+
+Alphabetical index of *Grāmageya-gāna* sāmans (1,404 entries; each line gives the *sāman* name in IAST followed by `sāman number/page number`, with occasional parenthetical alternate names or opening *ṛc* words):
+
+- aṃkateḥ 488/232
+- aṃkuśa 328/143
+- aṃgirasaḥ 420/193
+- aṃgirasaḥ 425/196
+- aṃgirasaḥ 514/249
+- aṃgirasaḥ 514/250
+- aṃgirasaḥ 516/252
+- aṃgirasaḥ 518/255
+- aṃgirasaḥ 525/260
+- aṃgirasaḥ 555/281
+- aṃgirasāṃ goṣṭhaḥ 512/247
+- aṃgirasāṃ vratopohaḥ 528/263
+- aṃhomucaḥ 426/196
+- akūpāraḥ 552/279
+- akṣayyam 460/209
+- agastyasya yamike 525/261
+- agniḥ 517/253
+- agniḥ 9/8
+- agni 465/212
+- agni 465/213
+- agni 472/223
+- agni 508/239
+- agni 523/258
+- agni 67/32
+- agni 80/37
+- agni 82/38
+- agni vaiśvānara 364/161
+- agnervāmrāṇi 246/101
+- agnervaiśvānarasya 514/249
+- aṅkati 488/232
+- aṅgirasaḥ 512/246
+- acchatrāsadasyavam 375/168
+- acchidram 512/244
+- ajamāyu 308/131
+- ajigaḥ 467/214
+- ajita 170/75
+- ajīgartiḥ 301/128
+- añjataḥ 564/288
+- añjigasya 260/109
+- atyarddaḥ 448/205
+- atri 250/103
+- atri 284121
+- atri 371/165
+- atri 470/221
+- atri 542/271
+- atharvā 331/144
+- adārasṛt 132/57
+- aditiḥ 300/128
+- adhyarddheḍaṃ 470/221
+- adhyardheḍaṃ 155/vaitahavyam 66
+- anukrośam 381/171
+- anupade 566/290
+- anuśloka 440/202
+- anūpa 10/8
+- andhīguḥ 545/273
+- apāṃ sāma 544/272
+- apāṃnidhi 151/65
+- apāmīvam 397/181
+- apāmīvam 561/286
+- apsarasaṃ 151/65
+- abhayaṃkaram 200/83
+- abhayaṅkaram 274/117
+- abhikrandam 561/286
+- abhinidhanaṃ 261/110
+- abhirasaḥ 467/215
+- abhivrajantā 584/305
+- abhīkaḥ 411/187
+- abhīpādasya 231/91
+- abhīvartam 236/94
+- abhīvartau 239/97
+- abhīvartau 523/258
+- abhīvāsasam 512/246
+- abhīśu 20985
+- abhīśu 512/245
+- abhīṣu 411/188
+- abhrātavyaṃ 399/182
+- amahīyuḥ 232/91
+- amahīyu 341/149
+- amahīyu 467/216
+- ayāsomīyam 507/239
+- ayāsya 509/240
+- ayāsya 511/241
+- ayāsya 511/242
+- ayāsya 511/242
+- aruṇa 190/80
+- arkaḥ 198/83
+- arkapuṣpe 565/289
+- arkau 233/92
+- arddhaveyaḥ 327/143
+- ardha 230/91
+- avabhṛthasāma 465/213
+- aśvaḥ 116/50
+- aśvaḥ 434/200
+- aśvaḥ 513/248
+- aśvaḥ 580/300
+- aśvaḥ 580/301
+- aśva 515/250
+- aśva 68/32
+- aśvinoḥ 287/123
+- aśvinoḥ 304/130
+- aśvinoḥ sāma 172/75
+- aśvinoḥ sāma 174/76
+- aśvinau 418/192
+- aṣṭādaṃṣṭra 343/151
+- asaṃgaṃ 19/12
+- asitaḥ 107/47
+- asita 197/82
+- asita 93/42
+- āṃgirasaṃ 165/71
+- āṃgirasam 165/72
+- āṃgirasam 520/256
+- āṃgirasasya 183/78
+- āṃgirasasya rajeḥ 475/226
+- āṃgirasāṃ 195/82
+- āṃgirasāni 516/252
+- āṃgirase 555/281
+- ākūpāraṃ 345/153
+- ākūpāram 552/279
+- ākūpāre 167/73
+- ākṣāraṃ 394180
+- ākṣāram 391/178
+- ākṣīlaṃ 268/113
+- āgneyaṃ 3/3
+- āgneyaṃ 514/249
+- āgneya 472/223
+- āgneyam 472/223
+- āgneyam 508/239
+- āgneyam 84/39
+- āgneyāni 517/253
+- āgneye 45/22
+- āṅgirasa 78/37
+- āṅgirasam 92/41
+- āṅgirasāni 550/277
+- ājamāyavam 308/131
+- ājigam 467/214
+- ājigam 468/217
+- ājitī 170/75
+- ājīgartam 301/128
+- āñjiga 62/29
+- āñjigasya 260/109
+- ātithya 147/63
+- ātithyam 101/45
+- ātithye 179/77
+- ātīṣādīye 572/296
+- ātram 542/271
+- ātrāṇi 250/103
+- ātrāṇi 251/104
+- ātre 284/121
+- ātreya 88/40
+- ādityaḥ 522/257
+- ādityaḥ 565/289
+- ādityam 102/45
+- ādityāḥ 436/200
+- ānūpe 277/118
+- āndhīgavam 545/273
+- āpaḥ 544/272
+- āpadāsam 511/241
+- āpālavaiṇave 167/73
+- ābharadvasave 127/55
+- ābhare 405/184
+- ābhare 437/201
+- ābhīkam 467/215
+- ābhīke 187
+- ābhīśavam 209/85
+- ābhīśave 512/245
+- ābhīṣave 411/188
+- āmahīyavam 232/91
+- āmahīyavam 341/149
+- āmahīyavam 467/216
+- āyāsya 509/240
+- āyāsyam 511/241
+- āyāsyam 511/242
+- āyuḥ sāma 43/21
+- āyu 395/180
+- āruṇasya 190/80
+- ārūḍhavadāṅgirasam 92/41
+- ārṣabha 161/70
+- ārṣabhāṇi 142/61
+- ārṣeyam 27/14
+- āśam 513/248
+- āśīle 282/120
+- āśubhārgavam 469/219
+- āśvaṃ 116/50
+- āśva 68/32
+- āśvasūkti 122/53
+- āśvāni 269/114
+- āśvāni 513/248
+- āśve 434/200
+- āṣkāraṇidhanaṃ 547/275
+- āṣkāraṇidhanam kāṇvam 261/110
+- āṣṭādaṃṣṭra 343/151
+- āsaṃgaḥ 19/12
+- āsitaṃ 197/82
+- āsita 93/42
+- iṭanvān 117/50
+- iḍaṃ 184/79
+- iḍaṃ 547/274
+- iḍā 470/221
+- iḍānāṃ saṃkṣāraḥ 119/52
+- idhmavāhaḥ 133/58
+- indraḥ 536/267
+- indra 333/145
+- indra 90/41
+- indravajre 326/142
+- indravāyū 483/229
+- indrasāma 472/222
+- indrasāmanī 469/219
+- indrasāmanī 518/254
+- indrasāmanī 570/294
+- indrasāmāni 518/255
+- indrasomau 531/264
+- indrasomau 557/283
+- indrasomau 557/284
+- indrasomau 557/284
+- indrasomau 561/286
+- indrasomau 571/295
+- indrasomau 578/299
+- indrasya 200/83
+- indrasya 200/83
+- indrasya 290/124
+- indrasya kṣurapavi 211/86
+- indrasya priyāṇi 372/166
+- indrasya yaśa 248/102
+- indrasyapriyāṇi 271/115
+- indrasyāpāmīvam 561/286
+- indrasyābhayaṃkaram 274/117
+- indrāṇī 121/52
+- indrāṇī 130/56
+- indrāṇī 292/125
+- indrāṇī 467/215
+- indrāṇī 467/216
+- indrāṇyāḥ 203/84
+- indrāṇyāssāma 292/125
+- indrāsomau 469/219
+- indro maruttvān 380/171
+- iśiraḥ 238/96
+- iṣaḥ 135/58
+- iṣaḥ 455/207
+- iṣaḥ 505/238
+- iṣaḥ 531/264
+- iṣa 466/214
+- iṣiraḥ 567/290
+- iṣiraḥ 579/299
+- iṣira 406/185
+- iṣovṛdhīyam 472/222
+- iṣṭāhotrīyaṃ 151/65
+- ihavadaidhmavāham 133/58
+- ihavaddaivodāsam159/ 69
+- ihavadvāmadevyaṃ 22/13
+- ihavadvāmadevyam 155/66
+- īnidhanaṃ 115/50
+- īśvaraḥ 513/248
+- ukthaḥ 296/127
+- uktha 374/168
+- ukthyāmahīyavam 232/91
+- ukṣṇoraṃdhraḥ 390/177
+- ukṣṇorandhraḥ 517/252
+- ukṣṇorandhraḥ 517/253
+- uttarayāmam 23/13
+- utsedhaḥ 420/193
+- utsedhaḥ 514/249
+- udalaḥ 231/91
+- udvaṃśa 446/204
+- udvaṃśīyam 342/150
+- udvat 511/242
+- udvāṃśaṃ 446/204
+- upagu 145/62
+- upahavau 35/17
+- ubhayata stobham 42/21
+- urukṣaya 315/134
+- urorāṅgirasaḥ 38/19
+- uśanā 486/231
+- uśanā 489/232
+- uśanā 5/5
+- uśanā 523/258
+- uṣasaḥ 356/158
+- uṣasam 367/163
+- uṣasassāma 178/77
+- uṣasassāma 303/129
+- uṣasassāma 451/206
+- uṣā 140/60
+- uṣā 216/87
+- uṣā 219/88
+- uṣā 303/129
+- uṣā 421/194
+- uṣā 423/195
+- uṣā 451/206
+- ūrṇāyu 476/226
+- ūrdhvasadmā 545/273
+- ūrdhveḍaṃ tvāṣṭrīsāma 547/274
+- ṛk 369/163
+- ṛtuṣāma 221/88
+- ṛtusāma 321/139
+- ṛtusāmanī 64/30
+- ṛṣabhaḥ 467/215
+- ṛṣipramāṇapadagaṇite 327/143
+- evayāmarutaḥ 462/210
+- aiṭata 117/50
+- aiḍaṃ 350/156
+- aiḍaṃ 87/40
+- aiḍaṃ saindhukṣitam 12
+- aiḍaṃkāvam 554/280
+- aiḍaṃkautsam 162/ 70
+- aiḍamāyāsyam 511/242
+- aiḍamaukṣṇorandhram 517/253
+- aiḍayāmam 559/285
+- aiḍasauparṇaṃ 125/54
+- aiṇave160/ 69
+- aitavāddhravyam 59/28
+- aidhmavāhāni 133/58
+- aindrāṇi 272/115
+- aiṣam 135/58
+- aiṣam 455/207
+- aiṣam 466/214
+- aiṣam 505/238
+- aiṣam 531/264
+- aiṣirāṇi 406/185
+- aiṣirāṇi 567/290
+- aiṣirāṇi 579/299
+- aiṣire 238/96
+- okonidhanaṃ vaitahavyam155/ 66
+- aukṣaṃ 140/60
+- aukṣṇoraṃdhrāṇi 517/252
+- aukṣṇorandhrāṇi 390/177
+- audalasya 231/91
+- audale 160/69
+- audvaṃśīyam 342/150
+- aupagave 145/62
+- aurukṣaye 315/134
+- aurṇāyave 476/226
+- aurdhva sadmanam 230/91
+- aurdhvasadmanam 545/273
+- aurvaḥ 18/11
+- auśanam 486/231
+- auśanam 5/5
+- auśanam 523/259
+- auśanāni 523/258
+- auśane 489/232
+- auṣasam 140/60
+- auṣasam 216/87
+- auṣasam 219/88
+- auṣasam 423/195
+- kakubha 389/176
+- kakṣivān 139/60
+- kakṣīvān 564/288
+- kaṇvabṛhad 245/100
+- kaṇvarathantaram 511/242
+- karṇaśravā 569/293
+- karṇaśravā 580/300
+- kavaṣa 275/117
+- kavaṣa 438/201
+- kaviḥ 554/280
+- kaviḥ 554/280
+- kaviḥ 554/281
+- kavi 32/16
+- kaśyapaḥ 413/189
+- kaśyapaḥ 512/247
+- kaśyapa 361/160
+- kaśyapasya śobhanam 539/268
+- kākṣīvatam 139/60
+- kākṣīvatāni 564/288
+- kāṇva 348/155
+- kāṇva 53/25
+- kāṇvam 261/110
+- kāṇve157/ 67
+- kārṇaśravasa 569/293
+- kārṇaśravasam 50/24
+- kārṇaśravasāni 580/300
+- kārtayaśaṃ 265/112
+- kārtayaśasam 545/273
+- kārtaveśaṃ 265/112
+- kārtaveśasya 482/229
+- kārttayaśam 36/18
+- kārttaveśam 36/18
+- kārṣṇe 491/233
+- kālakākrandau 527/262
+- kāleyaṃ 237/95
+- kāvam 32/16
+- kāvam 554/280
+- kāvaṣāṇi 438/201
+- kāvaṣe 275/117
+- kāśītam 184/79
+- kāśīttottaram 33/16
+- kāśyapa 77/36
+- kāśyapam 224/89
+- kāśyapam 361/160
+- kutīpāda 340/149
+- kutsaḥ 554/280 abhi priyāṇi pavate
+- kutsa 144/62 pra samrājaṃ carṣaṇīnāṃ
+- kutsa 381/172 indra suteṣu someṣu
+- kutsa 76/36 iḍāmagne purudaṃsaṃ saniṃ goḥ
+- kutsasyādhirathīyāni 533/265 pra senānī śūro agrā
+- kumuda 280/119
+- kumuda 85/39
+- kulmabarhi 352/157
+- kulmalabarhiḥ 581/302
+- kulmalabarhi 240/98
+- kṛtayaśā 265/112
+- kṛtayaśā 545/273
+- kṛtaveśaḥ 482/229
+- kṛṣṇaḥ 491/233
+- kautsaṃ (saumitraṃ vā) 206/85 sunīthoghā
+- kautsaṃ (yāmaṃ vā) 65/31 idaṃ ta ekā paraḥ
+- kautsaṃ svāraṃ 162 ya indra camaseṣu vā
+- kautse pāñcavāje vā dāśavāje vā dve 162/70 yāhīndrā camaseṣu
+- kautsam 218/88 ṛjunītī no varuṇaḥ
+- kautsam 223/89 atīhimānyuṣā
+- kautsam 227/90 āyāhi upa naḥ sutam
+- kautsam(krauśam) 381/172 indra suteṣu someṣu
+- kautsam 76/36 iḍāmagne purudaṃsaṃ
+- kautse dve 214/87 ā va indraṃ kriviṃ yathā, ataścidindra na upāyāhi
+- kaumuda 280/119
+- kaumuda 85/39
+- kaumbhya 481/228
+- kaulmabarhi 352/157
+- kaulmalabarhi 240/98
+- kaulmalabarhiṣa 581/302
+- kratu vāsiṣṭham 259/109
+- krīḍā 485/230
+- kruṅa 546/273
+- kruṅa 548/276
+- kruṅa 549/277
+- krośam 381/171
+- krauñcaṃ 165/72
+- krauñcam 549/277
+- krauñcāni 546/273
+- krauñce 548/276
+- kṣurapavi 211/86
+- kṣurapavi 323/140
+- kṣullaka 237/95
+- kṣullaka 471/222
+- gaṃbhīram 468/218
+- gaṇita 327/143
+- gara 124/53
+- gāthinam 47/23
+- gādham 41/20
+- gāyatrapārśvam 584/304
+- gāyatram 1
+- gārāṇi 124/53
+- gārtsamadam 294/126
+- giri 411/188
+- guṅgoḥ 247/101
+- gūddaḥ 512/247
+- gūrdam 448/205
+- gūrddaḥ 448/205
+- gūrddaḥ 512/247
+- gṛtsamadaḥ 314/134
+- gṛtsamadaḥ 410/187
+- gṛtsamada 294/126
+- gṛtsamada 345/153
+- gṛtsamadasya 337/147
+- gṛtsamadasya 551/278
+- goaśvīyaṃ 154/65
+- gotamaḥ 525/261
+- gotama 344/152
+- godhā sāma 176/77
+- gopavanam 29/15
+- gorāṃgirasa 458/208
+- goṣṭhaḥ 512/247
+- gau 458/208
+- gauṅgavam 247/101
+- gautamam 112/48
+- gautamam 344/152
+- gautamam 42/21
+- gautamasya bhadraṃ 173/76
+- gaurāṅgirasaḥ 426/196
+- gaurāṅgirasa 34/16
+- gaurīvitaṃ 156/67
+- gaurīvitaṃ 168/74
+- gaurīvitam 123/53
+- gaurīvitam 318/137
+- gaurīvite 167/73
+- gaurīvite 283/121
+- gaurīvite 285/122
+- gaurīvite158/ 68
+- gauśṛṃge 238/96
+- gauṣūkti 122/53
+- ghṛtaścunnidhanaṃ 165/72
+- ghṛtācī 78/37
+- citrā 415/190
+- cyavanaḥ 473224
+- cyāvanaṃ 183/78
+- cyāvanāni 473/224
+- chidram 512/244
+- janitre 484/230
+- janitre 527/262
+- jamadagni 239/97
+- jamadagneḥ śilpe 468/217
+- jarābodhīyaṃ 15/10
+- jarābodhīye 15/10
+- jānasyābhīvartau 523/258
+- jñāna 572/295
+- taṃtraṃ 557/284
+- tantrātantre 525/261
+- tanvaḥ 128/55
+- tanvaḥ119/ 51
+- taranta 500/237
+- tātam 333/145
+- tānve 128/55
+- tāraṇaṃ 204/84
+- tārkṣya 332/145
+- tiraści 346/154
+- tiraścī 511/242
+- tubhaḥ 207/85
+- turaśravā 298127
+- toda 97/43
+- taubham 207/85
+- tauraśravasam 298/127
+- trasadasyu 375/168
+- trāsadasyave 375/168
+- trikakubha 389/176
+- triṇidhanam 511/242
+- trita 384/173
+- trita 417/191
+- triśoka 370/164
+- triṣṭubauśanam 523/259
+- trīṇidhanamāgneyaṃ 514/249
+- traikakubhāni 389/176
+- traitāni 384/173
+- traitāni 417/191
+- traiśokaṃ 370/164
+- tvaṣṭā 101/45
+- tvaṣṭā 147/63
+- tvaṣṭā 175/76
+- tvaṣṭā 201/83
+- tvaṣṭā 440/202
+- tvaṣṭā 547/274
+- tvaṣṭā 94/42
+- tvaṣṭurātithye 179/77
+- tvāṣṭrī 201/83
+- tvāṣṭrī 299/128
+- tvāṣṭrī 547/275
+- tvāṣṭrī 94/42
+- tvāṣṭrī sāma 175/76
+- tvāṣṭrīsāma 547/275
+- tvāṣṭrīsāma 547/275
+- tvāṣṭrīsāmanī 547/274
+- tvāṣṭryāssāma 299/128
+- tveṣa 83/38
+- dakṣaṇidhanam 141/60
+- dadhikrā 358/159
+- daśaspatiḥ 538/268
+- daśaspatiḥ 540/269
+- dasaśirā 558/284
+- dārḍhacyutāni 503/237
+- dāvasunidhanam 119/51
+- dāśavāje 162/70
+- dāśaspatyāni 540/269
+- dāśaspatye 538/268
+- dāsa śirasī 558/284
+- divodāsaḥ 159/69
+- divodāsa 382/172
+- divodāsa 392/178
+- dīrghatamā 398/181
+- dīrghatamā 97/43
+- dīrghāyuṣyam 395/180
+- dṛḍhacyuti 503/237
+- devāḥ 555/281
+- devā 535/266
+- devānāṃruci 368/163
+- devānīka 111/48
+- dairghaśravase 44/22
+- daivarājam 46/23
+- daivātithaṃ 164/71
+- daivodāsam 51/25
+- daivodāsāni 392/178
+- daivodāse 382/172
+- dohaḥ sāma 60/28
+- dohasāmanī 467/216
+- dohīyasāma 467/216
+- dyāvāpṛthivī 546/273
+- dyutaḥ 572/296
+- dyutāna 324/141
+- dyumnāni 269/114
+- dyautāne 324/141
+- dyaute 264/112
+- dyaute 572/296
+- draviṇam 55/27
+- dvinidhanaṃ 511/242
+- dvirabhyastaṃ 547/275
+- dvirabhyastamākūpāram 552/279
+- dvihiṃkāraṃ 514/249
+- dvaigate 264/112
+- dhanam 450/206
+- dhanasāma 430/199
+- dharma 429/198
+- dharmasāma 450/206
+- dhānākaḥ 237/95
+- dhāma 429/198
+- dhuraḥ 447/204
+- dhurāsākamaśvam 193/81
+- dhuroḥsāmanī 168/73
+- dhūpaṃ 103/45
+- dhṛṣataḥ 335/146
+- dhṛṣataḥ mārutasya 132/57
+- dhṛṣato mārutasya 257/107
+- dhṛṣṇu 413/189
+- dhenuṣāma 403/183
+- nakulaḥ 545/272
+- nānadam 352/157
+- nārmedham 36/18
+- nāvikam 236/94
+- nikam 433/200
+- nikrīḍam 485/230
+- nidhanaṃ 261/110
+- nidhanaṃ 350/156
+- nidhanaṃ 355/158
+- nidhanaṃ 514/249
+- nidhanakāmaṃ 152/65
+- nidhanakāmam 20/12
+- nidhanakāmam 270/114
+- nipātithi 279/119
+- nipātithi 297/127
+- niyanāni 390/177
+- niveṣṭvaḥ 119/51
+- niṣedhaḥ 420/194
+- niṣedhaḥ 425/196
+- niṣedhaḥ 514/250
+- niṣedhaḥ 555/282
+- nihavaḥ 313/133
+- naipātitham 297/127
+- naipātithe 279/119
+- naudhasam 236/94
+- paktha 110/48
+- paktham 408/186
+- pajra 288/123
+- patha 81/38
+- pada 327/143
+- padāntanidhanaṃ 350/156
+- pade 566/289
+- parkaḥ 1/2
+- pavitram 436/200
+- pavitram 522/257
+- paṣṭavāḍ 471/222
+- paṣṭhavāḍ 192/81
+- pāñcavāje 162/70
+- pātha 81/38
+- pāravave 167/73
+- pārtha 316/135
+- pāṣṭhauhe 192/81
+- pāṣṭhauhe 471/222
+- pitaraḥ 415/190
+- purīṣam 331/144
+- puruhanmā 243/99
+- puruhanmā 273/116
+- pūrīṣam 312/133
+- pūṣā 136/59
+- pūṣā 148/64
+- pūṣā 180/78
+- pūṣā 202/84
+- pūṣā 210/86
+- pūṣā 422/194
+- pūṣā 546/273
+- pūṣā 75/35
+- pṛśni 37/18
+- pṛśni 37/19
+- pṛṣṭham 239/97
+- pṛṣṭham 518/255
+- pṛṣṭham 520/256
+- pṛṣṭhāni 269/114
+- paiḍvasya 134/58
+- pailvasya 134/58
+- paurumadga 39/19
+- paurumīḍham 49/24
+- pauruhanmanam 243/99
+- pauruhanmanam 273/116
+- pauṣam 136/59
+- pauṣam 180/78
+- pauṣam 202/84
+- pauṣam 210/86
+- pauṣam 422/194
+- pauṣam 75/35
+- pauṣe 148/64
+- pauṣkalam 566/290
+- prakarṣaḥ 313/133
+- prakarṣā 273/116
+- prakrīḍā 485/230
+- prajāpatiḥ 430/198
+- prajāpatiḥ 433/199
+- prajāpatiḥ 433/200
+- prajāpatiḥ 512/247
+- prajāpatiḥ 554/281
+- prajāpatiḥ 566/290
+- prajāpati 440/202
+- prajāpateḥ 152/65
+- prajāpateḥ 236/94
+- prajāpateḥ 256/107
+- prajāpaternidhanakāmam 270/114
+- prajāpatermahoviśīye 291/125
+- pratīcīneḍam kāśītam 184/79
+- pratodaḥ 512/247
+- pramaṃhiṣṭhīyaṃ 107/46
+- pramaṃhiṣṭhīyam 107/47
+- prayasvat 459/209
+- prayasvam 391/178
+- prarādhasam 385/174
+- pravadbhārgavaṃ 557/284
+- pravargyasāma 465/213
+- prahita 98/44
+- prahitau 283/121
+- prākarṣaṃ 243/99
+- prākarṣam 273/116
+- prākarṣam 313/133
+- prācīnaṃ 248/102
+- prājāpatyam 470/221
+- prājāpatye 474/225
+- prājāpatye 571/295
+- prāsāha 79/37
+- priya 344/152
+- priya 372/166
+- priyamedhā 166/72
+- priyamedhā 309/131
+- priyamedhā 362/161
+- priyāṇi 271/115
+- preṃkhau 545/272
+- praiyamedham 362/161
+- praiyamedhāni 166/72
+- plavaḥ 511/243
+- bakaḥ 428/197
+- babhruḥ 481/228
+- babhru 467/215
+- barhiṣyam 1/2
+- bākāni 428/197
+- bābhrave 467/215
+- bārhaduktham 296/127
+- bārhaduktham 374/168
+- bārhaduktham 48/24
+- bārhadukthe 225/89
+- bārhadgirāṇi 411/188
+- bārhaspatyam 56/27
+- bṛhatkam 401/182
+- bṛhatsauram 3/3
+- bṛhadāgneyam 3/3
+- bṛhadukthaḥ 296/127
+- bṛhadgiriḥ 411/188
+- bṛhadbhāradvājaṃ 3/3
+- bṛhaspati 465/213
+- brahmaṇaspatiḥ 565/289
+- bhagaḥ 236/94
+- bhagaḥ 431/199
+- bhagaḥ 546/273
+- bhadraṃ 173/76
+- bhara 437/201
+- bharadvājaḥ 108/47
+- bharadvājaḥ 496/235
+- bharadvājaṃ 510/240
+- bharadvājaḥ 512/245
+- bharadvājaḥ 577/298
+- bharadvājaḥ 582/303
+- bharadvājasyārkau 233/92
+- bharadvājo 463/211
+- bhāgam 236/94
+- bhāgam 431/199
+- bhāradvājaṃ 245/100
+- bhāradvājaṃ 3/3
+- bhāradvājaṃ 357/158
+- bhāradvājaṃ 510/240
+- bhāradvājaṃ 577/298
+- bhāradvāja 329/144
+- bhāradvājam 189/80
+- bhāradvājam 217/87
+- bhāradvājam 454/207
+- bhāradvājam 496/235
+- bhāradvājāni 142/61
+- bhāradvāje 465/212
+- bhāradvāje 512/245
+- bhāsam 470/220
+- bhāsam 470/221
+- bhṛguḥ 17/11
+- bhṛgu 469/219
+- bhṛgu 557/284
+- bhṛṣṭimataḥ 327/143
+- bhrātṛvyaṃ 399/182
+- maṇḍu 511/241
+- maṇḍu 511/242
+- maṇḍu 512/246
+- mada 337/147
+- mada 410/187
+- madhucchandā 302/129
+- madhucchandā 444/203
+- madhucchandā 532/265
+- madhuścunnidhanaṃ 355/158
+- manasa 387/175
+- manājyaṃ 34/16
+- manājye 45/23
+- manu 54/26
+- manu 96/43
+- marāye 72/34
+- marutaḥ 401/182
+- marutaḥ 433/199
+- marutaḥ 433/200
+- marutaḥ 485/230
+- marutaḥ 560/286
+- marutāṃ preṅkham 570/294
+- marutāṃ saṃveśīyam 137/59
+- marutāṃdhenuḥ 563/287
+- marutāndhenuḥ 560/286
+- marutvāntsomaḥ 522/257
+- marudvāyū 474/225
+- mahāgaurīvitaṃ 168/74
+- mahārauravam 512/247
+- mahāvātsapraḥ 317/137
+- mahāvāmadevyaṃ 169/74
+- mahāvaiśvāmitra 343/151
+- mahāvaiśvāmitram 347/154
+- mahāvaiṣṭaṃbham 261/110
+- mahāsāvetasa 371/165
+- mahośairīṣa 371/166
+- māṇḍavaṃ 512/247
+- māṇḍava 40/20
+- māṇḍavam 511/241
+- māṇḍavam 511/242
+- māṇḍave 512/246
+- mādhucchandasam 302/129
+- mādhucchandasam 444/203
+- mādhucchandasam 532/265
+- mādhucchāndasaṃ 165/72
+- mādhuchandasaṃ 165/71
+- mānavam 96/43
+- mānavādya 54/26
+- mārutaṃ 16/10
+- mārutam 16/10
+- mārutam 359/159
+- mārutam 359/160
+- mārutam 386/175
+- mārutam 445/204
+- mārutasya 132/57
+- mārutasya 257/107
+- mārutasya 335/146
+- mārgīyavaṃ 115/49
+- mārgīyavaṃ 115/50
+- mitrāvaruṇayoḥ saṃyojanam 220/88
+- mṛgayu 115/49
+- mṛgayu 115/50
+- medhātithaṃ 164/71
+- medhātithi 242/99
+- maidhātithaṃ 242/99
+- maukṣam 141/60
+- yajñaturo 461/210
+- yajñasārathi 66/31 imaṃ stomamṃ arhate
+- yajñāyajñīyam 35/17
+- yadvāhiṣṭhīye 86/39
+- yamaḥ 409/186 svādoritthā viṣūvataḥ
+- yamaḥ 415/190 akṣannamīmadanta hyava
+- yamaḥ 416/191 upoṣu śṛṇuhī giro
+- yamaḥ 557/284 pro ayāsīdindurindrasya
+- yamaḥ 559/285 vṛṣā matīnāṃ pavate
+- yamaḥ 562/287 asāvi somo aruṣā vṛṣā
+- yama 320/138 nāke suparṇamupayat
+- yama 394/180 ya indra somapātamo
+- yama 487/231 upoṣu jātamapturaṃ
+- yamasya 198/83 indramid gāthino bṛhat
+- yamike 525/261
+- yava 402/183
+- yaśa 248102
+- yaśāṃsi 576/297
+- yājñaturam 461/210
+- yāmaṃ 65/31 idaṃ ta ekaṃ para u ta ekaṃ
+- yāmaṃ 92/41 ita eta udāruhan
+- yāmam 194/82 uttvā mandantu somāḥ
+- yāmam 23/13 agne mṛḍa mahām̐ asi
+- yāmam 320/138 nāke suparṇamupayat
+- yāmam 394/180 ya indra somapātamo
+- yāmam 409/186 svādoritthā viṣūvato
+- yāmam 416/191 upoṣu śṛṇuhī giro
+- yāmam 557/284 pro ayāsīdindurindrasya
+- yāmam 83/38 tveṣaste dhūma ṛṇvati
+- yāmāni 487/231 upoṣu jātamapturaṃ
+- yāmāni 559/285 vṛṣā matīnāṃ pavate
+- yāmāni 562/287 asāvi somo aruṣā vṛṣā
+- yāme 415/190 akṣannamīmadanta
+- yuktasruk 249/103
+- yuktāśva 469/220
+- yudhājit 511/244
+- yūpa 57/27
+- yoninī 314/134
+- yauktasrucam 249/103
+- yauktāśva 469/220
+- yauktāśvāni 269/114
+- yaudhājayam 511/244
+- raja 475/226
+- rathantaram 511/242
+- randhraḥ 517/252
+- rayi 150/64
+- rayiṣṭha 351/156
+- rayiṣṭham 512/245
+- rākṣoghnaṃ 114/49
+- rākṣoghnam 104/46
+- rākṣoghnam 25/14
+- rākṣoghnam 95/42
+- rāji 475/226
+- rātisāma 453/207
+- rādhasa 385/174
+- ruci 368/163
+- ruru 511/244
+- ruru 512/247
+- revat 460/209
+- revatyaḥ 153/65
+- raivatam 160/69
+- rohitakūlīye 129/56
+- raudraṃ 69/33
+- raudra 115/49
+- rauravam 511/244
+- luśaḥ 418/192
+- luśaḥ 424/195
+- luśaḥ 557/283
+- luśa 237/95
+- lomanī 582/303
+- lauśam 418/192
+- lauśam 424/195
+- lauśe 237/95
+- lauśe 557/283
+- vajra 326/142
+- vatsaḥ 8/7
+- vatsaḥ 7/7
+- vatsaprī 317/136
+- vatsaprī 317/137
+- vamri 166/72
+- varāhaḥ 524/259
+- varuṇaḥ 528/263
+- varuṇa 378/170
+- varuṇasāmāni 255/106
+- varuṇānī 366/162
+- vaṣaṭkāranidhanam 256/107
+- vasiṣṭhaḥ 484/230
+- vasiṣṭhaḥ 511/241
+- vasiṣṭhaḥ 527/262
+- vasiṣṭhaḥ 528/263
+- vasiṣṭhaḥ 543/271
+- vasiṣṭhaḥ 547/275
+- vasiṣṭhaḥ 547/275
+- vasiṣṭhaḥ 547/276
+- vasiṣṭhaḥ 556/283
+- vasiṣṭhaṃ 566/289
+- vasiṣṭhaḥ 578/298
+- vasiṣṭha 313/133
+- vasiṣṭha 344/152
+- vasiṣṭha 526/261
+- vasiṣṭhasya 288/123
+- vasiṣṭhasyajanitre 241/98
+- vasiṣṭho 511/243
+- vasuroci 30/15
+- vasuroci 32/16
+- vāk 537/267
+- vāksomau 537/267
+- vāṅnidhanaṃ 427/197
+- vācaḥsāma 442/203
+- vācaḥsāmāni 580/301
+- vācassāma 281/120
+- vācassāma 295/126
+- vācassāmanī 169/74
+- vācassāmanī 537/267
+- vācassāmanī 570/293
+- vājajitī 554/280
+- vājajit 457/208
+- vājajit 517/253
+- vājadāvaryaḥ 153/65
+- vājabhṛd 108/47
+- vājasani 554/280
+- vājasanī 524/259
+- vājināṃ 432/199
+- vājināṃ 435/200
+- vātsa 558/284
+- vātsaprāṇi 317/136
+- vādhrāśva 161/70
+- vādhryaśva 10/8
+- vādhryaśve 277/118
+- vāmadevaḥ 545/272
+- vāmadevyaṃ 17175
+- vāmadevyaṃ 69/33
+- vāmadevyam 286/122
+- vāmadevyam 360/160
+- vāmram 268/113
+- vāmram 62/29
+- vāmrāṇi 166/72
+- vāmrāṇi 246/101
+- vāmrāṇi 254/105
+- vāmre 259/108
+- vāmre 282/120
+- vāyorabhikrandam 561/286
+- vāyorabhidaḥ 561/286
+- vāyya 421/194
+- vāravaṃtīyaṃ 17/11
+- vāravaṃtīyaṃ 17/11
+- vāravantīyam 322/139
+- vārāhāṇi 524/259
+- vārkajambham 103/45
+- vārtraghnam 494/234
+- vārtraghnam 6/6
+- vārtrāturam 334/146
+- vārśāṇi 498/235
+- vārṣaṃdhare 144/62
+- vārṣāharam 497/235
+- vāsaḥ 18/11
+- vāsiṣṭham 259/109
+- vāsiṣṭham 543/271
+- vāsiṣṭham 547/275
+- vāsiṣṭham 547/275
+- vāsiṣṭham 547/276
+- vāsiṣṭham 556/283
+- vāsiṣṭham 578/298
+- vāsiṣṭham 578/299
+- vāsiṣṭhāni 251/104
+- vāsiṣṭhāni 269/114
+- vāsiṣṭhāni 272/115
+- vāsiṣṭhāni 526/261
+- vāsukraṃ 74/35
+- vāsukre 283/121
+- vāstoṣpati 275/117
+- vikam 433/199
+- vikalpamārutam 386/175
+- vidanvām̐ 319/138
+- vidanvān 475/225
+- vidāvasu 40/20
+- vidharma 430/198
+- virūpaḥ 553/279
+- virūpaḥ 557/284
+- vilambasauparṇaṃ 125/54
+- vivartta 371/165
+- viśāla 525/260
+- viśoviśīyaṃ 87/40
+- viśravasaḥ 258/108
+- viśvajyoti 534/266
+- viśvamanā 2/3
+- viśvamanā 387/175
+- viśvāmitraḥ 448/205
+- viśvāmitraḥ 512/244
+- viśvāmitra 338/148
+- viśvāmitra 343/151
+- viśvāmitra 347/154
+- viśvāmitra 349155
+- viśvedevāḥ 526/261
+- viśvedevāḥ 527/262
+- viśvedevā 299/128
+- viśvedevā 311/132
+- viśvedevā 417/191
+- viśvedevā 518/254
+- viśvedevā 542/271
+- viṣamāni 463/211
+- viṣṭaṃbhaḥ 471/221
+- viṣṭaṃbhaḥ 471/222
+- viṣṇu 457/208
+- viṣṇu 516/251
+- viṣṇoḥ 222/89
+- viṣpardhasassāma 58/28
+- vīṃkam 160/69
+- vīṅka 345/153
+- vīṅkam 57/27
+- vītahavya 188/80
+- vṛkajambha 103/45
+- vṛtratura 334/146
+- vṛśaḥ 498/235
+- vṛśauśanaṃ 523/258
+- vṛṣaṃdharaḥ 144/62
+- vṛṣakam 263/111
+- vṛṣakam 504/238
+- vṛṣakāṇi 479/227
+- vṛṣabhāḥ 581/302
+- vṛṣāhari 497/235
+- veṇu 160/69
+- veṇu 512/246
+- veṇu 525/260
+- veṇorviśāle 525/260
+- vetasa 371/165
+- vaikhānasa 62/29
+- vaikhānasam 243/99
+- vaiṇavam 512/246
+- vaiṇave 160/69
+- vaitahavyam 155/66
+- vaitahavyam 188/80
+- vaidanvatam 319/138
+- vaidanvatāni 475/225
+- vaidhṛta vāsiṣṭham 556/283
+- vaiyaśvam 290/124
+- vaiyaśvam 529/263
+- vaiyaśvāni 269/114
+- vairāja 398/181
+- vairūpa 310/132
+- vairūpa 340/149
+- vairūpa 373/167
+- vairūpam 196/82
+- vairūpam 205/84
+- vairūpam 278/118
+- vairūpam 380/171
+- vairūpam 553/279
+- vairūpiṇi 272/115
+- vairūpe 499/236
+- vaiśvajyotiṣaṃ 70/33
+- vaiśvajyotiṣāṇi 534/266
+- vaiśvadeva 469/219
+- vaiśvadeva 472/223
+- vaiśvadeva 472/223
+- vaiśvadevam 311/132
+- vaiśvadevam 330/144
+- vaiśvadevam 493/233
+- vaiśvadeve 277/118
+- vaiśvadeve 518/254
+- vaiśvamanasam 12/9
+- vaiśvamanasam 26/14
+- vaiśvamanasam 387/175
+- vaiśvānaraḥ 514/249
+- vaiśvānara 364/161
+- vaiśvānara 484/230
+- vaiśvānara 67/32
+- vaiśvānara 80/37
+- vaiśvāmitraṃ 14/10
+- vaiśvāmitram 14/10
+- vaiśvāmitram 349/155
+- vaiṣṭaṃbhaḥ 261/110
+- vaiṣṭaṃbha 471/222
+- vaiṣṭhambhe 471/221
+- vaiṣṇave 516/251
+- vyañjataḥ 564/288
+- vyaśva 529/263
+- śaṃmada 483/229
+- śakala 126/54
+- śakti 143/61
+- śakti156/ 66
+- śaṅku 581/302
+- śaraṇam 266/113
+- śarupravetasaṃ 125/54
+- śarupravetasaṃ 125/54
+- śarkaraḥ 400/182
+- śākapūtam 353/157
+- śākapūti 365/162
+- śākalam 126/54
+- śāktyaṃ156/ 67
+- śāktya 143/61
+- śāktyāni 156/ 66
+- śākrāṇi 269/114
+- śākvaravarṇam160/ 69
+- śāmmade 483/229
+- śāmya 447/204
+- śāyyāti 120/52
+- śārkare 400/182
+- śārṅgāṇi 564/288
+- śikhaṇḍi 342/149
+- śikhaṇḍī 187/80
+- śikhaṇḍī 343/150
+- śikhaṇḍī 371/164
+- śira 558/284
+- śirīṣa 371/166
+- śilpa 468/217
+- śiśu 467/216
+- śiśu 473/224
+- śītoṣmaḥ 583/304
+- śukti 568/292
+- śukraṃ 74/35
+- śuklam 239/97
+- śuddhāśuddhīyam 350/156
+- śunaḥśepaḥ 17/11
+- śunaḥśepa 183/78
+- śunaḥśepa 7/7
+- śundhyu 396/180
+- śṛṅge 238/96
+- śaikhaṇḍinaṃ 371/164
+- śaikhaṇḍinam 187/80
+- śaikhaṇḍinam 343/150
+- śaikhaṇḍine 342/149
+- śaigavāni 473/224
+- śaitoṣmāṇi 583/304
+- śairīṣam 5/5
+- śaiśave 467/216
+- śobhanam 539/268
+- śauktāni 568/292
+- śauklam 239/97
+- śaunaḥśepam 183/78
+- śaunaḥśepam 7/7
+- śaulkāni 269/114
+- śnābham 13/9
+- śnuṣṭa 13/9
+- śnuṣṭiḥ 541/270
+- śnuṣṭī 262/111
+- śnauṣṭāni 541/270
+- śnauṣṭīgavam 262/111
+- śnauṣṭīyam 13/9
+- śnauṣṭhīgavam 35/17
+- śyāvāśvaṃ 204/84
+- śyāvāśva 149/64
+- śyāvāśva 98/44
+- śyāvāśvam 506/239
+- śyāvāśvam 545/273
+- śyāvāśvam 63/30
+- śyāvāśve 186/79
+- śyenaḥ 73/35
+- śyenam 379/170
+- śyenasomaḥ 473/224
+- śyaitam 235/93
+- śravasaḥ 258/108
+- śrāyantīyam 267/113
+- śruta 208/85
+- śrutakakṣa 118/51
+- śrutakakṣā158/ 68
+- śrutarvā 89/40
+- śrutarṣi 4/4
+- śrudhye 99/44
+- śrautakakṣa 118/51
+- śrautakakṣam158/ 68
+- śrautam 208/85
+- śrautarṣam 4/4
+- śrautavarṇam 89/40
+- śloka 439/202
+- saṃkrama 427/196
+- saṃkrīḍam 485/230
+- saṃkrośāstrayaḥ 525/260
+- saṃjaye 419/193
+- saṃyojanam 220/88
+- saṃvargaḥ 113/49
+- saṃvarta 182/78
+- saṃvarta 393/179
+- saṃveśīyam 404/184
+- saṃveśīyam 413/189
+- saṃveśīyam 413/190
+- saṃśānāni 258/108
+- saṃśravasaḥ 258/108
+- saṃhitam 468/218
+- saṃhitam 468/218
+- satyam 244/100
+- satyaśravasaḥ 258/108
+- satyaśravasaḥ 421/194
+- satrāsāhīye 170/75
+- sadaḥ 100/44
+- sadoviśīyaṃ 511/243
+- sadma 545/273
+- sadmanam 230/91
+- santani 584/305
+- sannati 235/93
+- sapham 111/48
+- saphe 578/299
+- samañjataḥ 564/288
+- samantam 61/29
+- samīcīnaṃ 248/102
+- samudrapraiyamedham 309/131
+- sampā 529/263
+- sampā vaiyaśvam 529/263
+- savitā 339/148
+- savitā 435/200
+- savitussāma 177/77
+- savitussāma 464/212
+- sahasrabāhavīyam 131/56
+- sahasrāyutīye 291/125
+- sahodairghatamasam 398/181
+- sāṃvargam 11/9
+- sāṃvargam 6/6
+- sāṃvarte 182/78
+- sāṃvarte 393/179
+- sākamaśvaḥ 6/6
+- sākamaśvam 193/81
+- sātyam 244/100
+- sādantīyam 581/302
+- sādhiḥ 112/48
+- sādhyaṃ 112/48
+- sādhyā 468/218
+- sādhram 248/102
+- sāntanike 449/205
+- sānnate 235/93
+- sāma 369/164
+- sāmarājam 555/282
+- sāmarāje 555/282
+- sāmasurasī 525/260
+- sāmudram 18/11
+- sāmudre 18/11
+- sāvitrāṇi 339/148
+- sāvetasa 371/165
+- sāhaviṣam 427/197
+- sindhukṣita 161/70
+- sindhuṣāma 152/65
+- sindhuṣāma 197/82
+- simānānniṣedhaḥ 555/282
+- sīdantīye 407/185
+- sujñāne 572/295
+- sutaṃrayiṣṭhīye 150/64
+- suparṇa 317/136
+- subhari 109/47
+- subhari 293/126
+- subhari 377/169
+- subhari 408/186
+- subhari 477/227
+- sumitra 388/175
+- sumitra159/ 68
+- sumedhā 163/71
+- sumnāni 269/114
+- suyavasaḥ 402/183
+- surasaḥ 525/260
+- surādhasam 385/174
+- surūpe 468/217
+- suhaviḥ 427/197
+- sūyavasaḥ 402/183
+- sūryaḥ 525/260
+- sūryaḥ 525/261
+- sūryaḥ 529/263
+- sūryaḥ 534/266
+- sūryaḥ 542/271
+- sūryaḥ 8/268
+- sūryavarcasa 327/143
+- sūryavarccā 30/15
+- sūryasāma 276/117
+- sūryasāma 493/233
+- sūryasomendrāḥ 540/269
+- saindhukṣitam 21/12
+- somaḥ 422/194
+- somaḥ 512/247
+- somaḥ 525/260
+- somaḥ 525/261
+- somaḥ 532/265
+- somaḥ 543/271
+- somaḥ 545/272
+- somaḥ 553/279
+- somaḥ 555/281
+- somaḥ 558/284
+- soma 376/169
+- soma sāmāni 515/250
+- somakratavīyam 512/247
+- somakratu 105/46
+- somapūṣā 154/65
+- somavaiśvainarau 484/230
+- somaśyenau 562/287
+- somasāma 28/15
+- somasāma 307/131
+- somasāma 325/141
+- somasāma 470/220
+- somasāma 470/221
+- somasāma 490/232
+- somasāma 492/233
+- somasāma 501/237
+- somasāma 511/241
+- somasāma 513/248
+- somasāma 519/256
+- somasāma 521/257
+- somasāma 549/277
+- somasāmanī 469/218
+- somasāmanī 530/264
+- somasāmāni 269/114
+- somasāmāni 495/234
+- somasāmāni 549/276
+- somasāmāni 573/296
+- somasāmāni 582/303
+- somasāmāni 584/305
+- somasūryau 554/280
+- somasūryau 554/280
+- somasūryau 554/280
+- somasūryau 554/280
+- somasūryau 554/281
+- somāśvau 515/250
+- somedham 163/71
+- somendrau 489/232
+- somendrau 510/240
+- somendrau 540/269
+- somendrau 547/274
+- somendrau 547/275
+- somendrau 547/275
+- somendrau 547/276
+- somendrau 559/285
+- somendrau 578/299
+- saukratavam 52/25
+- sauparṇaṃ 125/54
+- sauparṇaṃ 2/3
+- sauparṇa 317/136
+- saubharaṃ 190/80
+- saubhara 110/48
+- saubharam 293/126
+- saubharam 377/169
+- saubharāṇi 109/47
+- saubhare 289/124
+- saubhare 408/186
+- saubhare 477/227
+- saumāpauṣaṃ 154/65
+- saumitraṃ 185/79
+- saumitram 206/85
+- saumitrāṇi 388/175
+- saumitre 199/83
+- saumitre 212/86
+- saumitre159/ 68
+- sauyavasāni 402/183
+- sauram 3/3
+- sauryam 30/15
+- sauhaviṣāṇi 427/197
+- syumaraśmi 323/140
+- syūmaraśmi 323/140
+- syaumaraśme 323/140
+- sruk 249/103
+- svaḥpṛṣṭhamāṃgirasam 518/255
+- svaḥpṛṣṭhamāṃgirasam 520/256
+- svapasaḥ 260/109
+- svarnidhanaṃ 427/197
+- svavāsinī 511/243
+- svāra 555/282
+- svāra kautsam 162/70
+- svārakāvam 554/281
+- svārasauparṇaṃ 125/54
+- svārājyam 412/189
+- harasī 22/13
+- harasī dve 44/22
+- harivarṇa 383/173
+- hariśrīnidhanam 195/82
+- havirdhāne 100/45
+- haviṣkṛt 138/59
+- haviṣmān 138/59
+- hārāyaṇāni 253/105
+- hārivarṇāni 383/173
+- hāviṣkṛte 138/59
+- hāviṣmate 138/59
+- hiṃkāraṃ 514/249
+- hikam 423/199
+
+### Explanation
+
+This comprehensive alphabetical *sāmānukramaṇikā* lists 1,404 named *Grāmageya* chants from *aṃkateḥ* (`488/232`) to *hikam* (`423/199`). In *Sāmavedic* tradition, a single *ṛc* stanza of the *Pūrvārcika* frequently carries several distinct named melodies (*sāmans*, such as *Gāyatra*, *Rathantara*, *Bṛhat*, *Vāmadevya*, *Āṅgirasa*, or *Āyāsya*), named after seers (*ṛṣis*), deities, meters, or melodic features (*nidhana*, *iḍā*, *stobha*). Variants like `kautsaṃ (saumitraṃ vā)` ("*Kautsa*, or *Saumitra*") and `kautsaṃ (yāmaṃ vā)` mark alternative traditional melody names for the same stanza; Wikisource links on *āyāsyam* and *aiḍamāyāsyam* are rendered here as plain text without external URLs, and minor source print quirks (such as `atri 284121`, lacking the slash between sāman 284 and page 121) are preserved faithfully.
+
+## 7.6
+
+### Meaning
+
+Please note: the first number is the sāman number, and the second number is the page number.
+
+### Explanation
+
+This concluding Hindi editorial note (*kṛpayā dhyāna deṃ*) repeats the Sanskrit numbering instruction of `7.4` for readers consulting the index.
+
+## Sources
+
+1. **Samaveda Samhita (Kauthuma Śākhā), Sanskrit text.** Sanskrit Wikisource edition, licensed under CC BY-SA 4.0. [Sanskrit Wikisource](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83/%E0%A4%95%E0%A5%8C%E0%A4%A5%E0%A5%81%E0%A4%AE%E0%A5%80%E0%A4%AF%E0%A4%BE/%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -1,0 +1,1002 @@
+---
+title: "Samaveda Samhita — Chapter 9"
+excerpt: >-
+  English translation and explanation of the Ūhagāna alphabetical index
+  (anukramaṇikā), mapping adapted Soma-liturgy sāmans to their parvan, section,
+  base Uttarārcika ṛc triplets, and page numbers.
+scriptureChapterFor: "samaveda-samhita"
+chapter: 9
+tags:
+  - Scriptures
+  - Samaveda Samhita
+textSourceHash: "848fcacd5553108bd1a4a5c0683c7082b56a9313a81e13525b678a40edba822a"
+---
+
+The *Ūhagāna* ("adapted chant-book") takes the melodies learned in the *Grāmageyagāna* and adapts (*ūha*) them to the multi-verse triplets (*tṛcas*) and *pragāthas* of the *Uttarārcika* as actually chanted by the *Udgātṛ* priests during *śrauta* Soma sacrifices.
+
+In this Sanskrit Wikisource edition, Chapter 9 (*Ūhagānasya Sūcī*) preserves the complete alphabetical index (*akārādi-krameṇa anukramaṇikā*) of the *Ūhagāna* across four entries: an introductory title (`9.1`) and three tabular index blocks (`9.2`–`9.4`). Each **Meaning** translates the Sanskrit headings and reproduces the indexed entries in IAST without external links, and each **Explanation** clarifies the four-column layout, *parvan* abbreviations (*daśa.*, *saṃva.*, *ekā.*, *ahī.*, *satra.*, *prāya.*, *kṣudra.*), and ritual role. [1]
+
+## 9.1
+
+### Meaning
+
+Now begins the alphabetical index of the *Ūha* sāmans (*Atha ūha-sāmnām akārādi-krameṇa anukramaṇikā*).
+
+### Explanation
+
+The phrase *akārādi-krameṇa anukramaṇikā* means "an index arranged in alphabetical order beginning with the vowel *a*." This opening heading introduces the tabular concordance of *Ūhagāna* melodies that follows in `9.2`–`9.4`.
+
+## 9.2
+
+### Meaning
+
+**Columns:** Sāman Name | Parvan–Viṃśa–Sāman | Base *Ṛc* Verses | Page Number
+
+- agnestriṇidhanam daśa. 5-8. somauṣvāṇaḥ anūpego 98
+- ,, saṃva 2.14 prahinvānaḥ 239
+- ,, ahī. 4.15 śrīṇantogo 442
+- ,. satra. 4.3 anūpego 514
+- aṅgirasāṃgoṣṭhaḥ daśa. 6.6 mṛjyamānaḥ punānovā 121
+- satra. 4.5 punānovā 515
+- aṅgirasāsaṃkrośaḥ daśa. 3.17 tisrovācaḥ somaṃgāvaḥ evānaḥ 59
+- acchidram daśa. 9.12 abhisomā taratsamudra 166
+- ,, satra. 4.8 prahinvānaḥ 516
+- adārasṛk daśa. 9.14 pavamānasya pavamānaḥ pavamāna 189
+- ,, saṃva. 3.2 pavasvada saṃdevaiḥ pavamāna 244
+- ,, ahī. 3.4 uccāte sanad enāvi 419
+- adhyarddheḍasomasāma saṃva. 8.8 yastemadaḥ jaghnirvṛ saṃmiśloa 301
+- ,, satra. 6.2 asāvya śubhrama ādīma 529
+- abhinidhanaṃ kāvam daśa. 7.8 vayaṃghatvā svarantitvā kaṇvebhirdhṛ 143
+- ,, satra 2.17 āmandrairindra vṛtrakhādaḥ gambhīrāṃ u 495
+- ,, prāya. 1.7 utsodevaḥ 540
+- kṣudra. 5.2 adarśigātu yasmādrejanta pradaivodāsaḥ 603
+- ,, ,, 5.3 ātvāsahasra ātvārathehi pibātvasyagi 603
+- abhīvartaḥ daśa. 11.16 udutyemadhu kaṇvāiva 215
+- ,, saṃva. 1.6 mācidanyadvi 226
+- ,, ,, 1.14 taṃvodasma avakrakṣiṇam 216
+- ,, ,, 2.7 abhipravaḥ śatānīkeva 236
+- ,, ,, 2.15 ātvāsahasram ātvārathe pibātvasya 240
+- ,, ,, 3.7 yorājācarṣa indraṃtaṃśumbha 247
+- . ,, 3.18 tvamindrayaśāḥ tamutvānūnam 254
+- ,, ,, 4.8 pibāsutasya bhūyāmatesu 262
+- ,, ,, 4.13 prasomadeva 264
+- ,, ,, 4.14 utsodevaḥ 264
+- ,, 4.16 abhisomāsaḥ 265
+- ,, ,, 4.18 paridhīṃrati 265
+- ,, ,, 5.3 mandrayāyāti 267
+
+### Explanation
+
+The opening line of `9.2` defines the four columns of the *Ūhagāna* concordance: (1) *sāmanāma* (name of the melody), (2) *parva-viṃśaḥ-sāma* (liturgical *parvan* abbreviation followed by *prapāṭhaka/viṃśa* and *sāman* number), (3) *ādhārabhūtā ṛcaḥ* (the incipits of the base *Uttarārcika* verses on which the melody is sung), and (4) *pṛṣṭhasaṃkhyā* (page number). The *parvan* abbreviations denote the seven ritual divisions of the *Ūhagāna*: *daśa.* (*Daśarātra-parva*), *saṃva.* (*Saṃvatsara-parva*), *ekā.* (*Ekāha-parva*), *ahī.* (*Ahīna-parva*), *satra.* (*Satra-parva*), *prāya.* (*Prāyaścitta-parva*), and *kṣudra.* (*Kṣudra-parva*). Ditto marks (`,,`, `,.`) repeat the sāman name or *parvan* from the preceding line. This first block covers entries from *agnestriṇidhanam* through *abhīvartaḥ* (*saṃva.* 5.3).
+
+## 9.3
+
+### Meaning
+
+Continuation of the alphabetical index of *Ūhagāna* sāmans (457 entries, from *abhīvartaḥ* through *pramaṃhiṣṭhīyam*; `dra` indicates a cross-reference "see", and `,,` or `,'` indicates ditto from the preceding line):
+
+- abhīvartaḥ saṃva 5.8 pavamānasya 269
+- ,, ,, 5.13 punānassoma duhānaūdhaḥ 221
+- ,, 6.6 vayaṃghatvā svarantitvā kaṇvebhirdhṛṣṇu 287
+- ,, ekā 4.6 śagdhyūṣu pauroaśva 353
+- 6.8 tvamindrapra anuteśuṣmam 385
+- ayāsomīyam kṣudra 4.14 etamutyam samindreṇota sanobhagāya 579
+- arkapuṣpam daśa. 10.3 parītoṣiṃ nūnaṃpunāna 163
+- ,' ekā. 7.3 induraśvaḥ 388
+- ,, satra 5.14 tavāhaṃsoma tavāhaṃnaktaṃ 526
+- satra. 6.17 punānassoma duhānaūdhaḥ 245
+- arkapuṣpottaram satra. 6.8 mṛjyamāṇaḥ punānovāre 531
+- 6.19 yaojiṣṭhaḥ 536
+- ākūpāram daśa. 2.4 ātūnaindra vidyāhitvā nahitvāśūra 25
+- ,, 11.3 parityaṃharya dviryatpañca indrāyasoma 204
+- ,, ahī. 3.16 prasunvānāya ājāmiratke savīrodakṣa 433
+- ,, ahī. 4.21 pavasyavāja tvāṃrihanti tvaṃdyāṃcama 445
+- ,, ,, 5.8 purojitīvaḥ yodhārayā taṃduroṣam 448
+- ,, kṣudra 3.13 suṣvāṇāsaḥ 590
+- ākṣāram daśa. 2.16 pavateharyate 36
+- ahī. 1.17 indramaccha ayaṃbharāya asyedindraḥ 416
+- ājigam daśa. 11.9 uccātejāta sanaindrāya enāviśvāni 209
+- ,, ekā. 4.18 vṛṣāpavasva taṃtvādhartāra ayācittaḥ 355
+- ātīṣādīyam daśa. 4.17 somaḥpunānaḥ dhībhirmṛjanti asarjikala 83
+- ātreyam ahī. 5.10 pavasvavāja tvāṃrihṛnti tvaṃdyāṃca 449
+- 0 ,, 7.17 purojitīvaḥ yodhārayā taṃduroṣam 470
+- ānidhanaṃtvāṣṭrī satra. 6.13 purojitīvaḥ yodhārayā taṃduroṣam 533
+- ānūpaṃvādhryaśvam daśa. 5.6 somauṣvāṇaḥ anūpegomān 97
+- ānūpaṃvādhryaśvam saṃva 3.15 abhisomāsaḥ taratsamudram 251
+- ,, ekā. 6.11 purojitīvaḥ yodhārayā taṃduroṣam 379
+- ahī 4.14 parītoṣi nūnaṃpunānaḥ 442
+- āndhīgavam daśa. 1 .12 purojitī yodhārayā taṃduroṣam 15
+- ,, ,, 11.19 paryūṣupradha ajījanohi anuhitvā 217
+- saṃva 2.20 sutāsomadhu indurindrāya sahasradhāraḥ 243
+- ekā. 3.9 viśoviśaḥ yaṃjanāsaḥ panyāṃsam 340
+- , ekā. 5.16 abhīnovāja vayaṃteasya parisyasvānaḥ 369
+- 6.2 parityaṃharya dviryatpañca indrāyasoma 373
+- āndhīgavam ahī. 4. 17 somāḥpavante tepūtāsaḥ suṣvāṇāsaḥ 443
+- ,, 4.20 pavasvavāja tvāṃrihanti tvaṃdyāṃca 444
+- ,, prāya. 3. 8 pavasyasoma 562
+- ābhīkam daśa. 11. 10 uttvātejāta sanaindrāya enāviśvāni 209
+- , satra 4.15 prasomāsaḥ abhidroṇāni sutāindrāya 518
+- ābhīśavādyam daśa. 10. 6 parītoṣiñca nūnaṃpunānaḥ 194
+- ābhīśavottaram daśa. 4. 10 tavāhaṃsoma tavāhaṃnaktam 76
+- ,, saṃva. 3.4 parītoṣiñca nūnaṃpunānaḥ 245
+- ,, ahī. 4.4 punānassoma duhānaūdhaḥ 437
+- ,, ,, 6. 3 abhisomāsaḥ taratsamudram 453
+- āmahīyavam daśa. 1. 1 uccātejāta sanaindrāya enāviśvāni 4
+- ,, saṃva. 1. 1 vṛṣāpavasva taṃtvādhartā ayācittaḥ 225
+- ,, , 7.3 asyapratnā ayaṃsūryai ayaṃviśvāni 289
+- ekā. 2.4 indrāyendo 320
+- ' ', 2.16 uttebṛhantaḥ upatvājuhva mandraṃhotāram 331
+- ,, 5. 8 pavamānasya pavamānora pavamānasya 361
+- , 8 .7 pratnaṃpīyūṣam 399
+- āyāsyam see aiḍamāyāsyam, triṇidhanamāyāsyam
+- ārṣabham daśa. 2. 5 abhitvāpūrva mātvāmūrā ihatvāgopa 26
+- āśubhārgavam daśa. 8.1 adhvaryoa tavatyaindo divaḥpīyū 161
+- , ekā. 3. 20 prasomāsomada 348
+- ,, 4.11 prasomāsovi abhidroṇāni sutāindrāya 353
+- , ahī. 1. 19 asyapratnā ayaṃsūryaḥ ayaṃviśvāni 417
+- satra. 3. 11 uccātejāta sanaindrāya enāviśvāni 508
+- āśvam daśa. 2. 11 abhidroṇāni 34
+- saṃva. 1. 12 prasomāsaḥ abhidroṇāni sutāindrāya 229
+- āśvasūktam daśa. 10. 11 tvaṃsomāsi tvaṃsutomadi tvaṃsuṣvāṇaḥ 198
+- saṃva. 4.4 indrāyendo taṃtvāviprā rasaṃtemitraḥ 258
+- ekā. 7. 10 indramacchasu 390
+- satra. 5.4 yastemadaḥ jaghnirvṛtram saṃmiśloa 522
+- , ,, 6.20 svādiṣṭhayā 536
+- āsitādyam daśa. 11. 1 parityaṃharya dviryatpañca indrāyasoma 203
+- , saṃva. 6.4 yaojiṣṭhaḥ 277
+- ,, ekā. 4.20 ayaṃpūṣārayiḥ samupriyāa yaojiṣṭhaḥ 357
+- āsitādyam ahī. 2. 16 indrāyendo taṃsakhāyaḥ parityaṃharya 425
+- ,, kṣudra. 2. 17 imamindra nakiṣṭvadra indrāyanūnam 583
+- āsitottaram ahī. 8.2 parityaṃharya 472
+- āṣkāraṇidhanaṃ kāṇvam daśa. 3.16 prahinvānaḥ 59
+- ,, ahī. 7.11 punānassoma duhānaūdhaḥ 467
+- ,, satra 2. 2 abhisomāsaḥ taratsamudram 485
+- ,, ,, 2. 9 kaīṃveda dānāmṛgaḥ yaugrassan 482
+- , prāya. 1. 9 taṃvodasma dyukṣaṃsudānum 543
+- āṣṭādaṃṣṭraṃpūrvam daśa. 3.12 indraṃviśvā sakhyetadva pūrvīrindrasya 52
+- ,, ahī. 1. 2 ātvāviśa vivyakthama arantaindra 408
+- āṣṭādaṃṣṭrottaram daśa. 4. 9 tavāhaṃsoma tavāhaṃnaktam 75
+- ,, saṃva. 2.11 indraṃviśvā sakhyetai pūrvīrindra 238
+- ,, ekā. 5.18 parītoṣi nūnaṃpunānaḥ 371
+- ,, ,, 6. 2 abhisomāsaḥ 453
+- iḍānāṃsaṃkṣāraḥ daśa. 9.19 pavamānasyaji pavamānorathī pavamānavyaśnu 190
+- ,, ekā 1. 5 pavasvamadhu 312
+- ,, ahī 3. 5 uccātejāta sanaindrāya enāviśvānya 429
+- ,, satra 4.10 hinvantisū pavamāna āpavamāna 516
+- idāvāsiṣṭham saṃva. 7.16 utsodevohi 297
+- ,, ahī. 6. 5 vayamenamidā vṛkaścidasya 454
+- indrasya yaśaḥ satra. 2.14 tvamindrayaśāḥ tamutvānūna 490
+- indrasyāpāmīvam kṣudra. 5.18 proayāsīt pravodhiyaḥ ānassoma 601
+- iṣovṛṣīyam daśa. 5.19 indrāyendo taṃtvāviprāḥ rasaṃtemi 117
+- ihavaddaivodāsam daśa 2. 2 ayaṃtaindra śācigośā yasteśṛṅgabhū 24
+- ihavadvāmadevyam daśa. 6. 7 etamutyam samindreṇa sanobhagāya 121
+- ,, kṣudra. 3.19 taṃtvāviprāḥ 593
+- īnidhanamārgīyavam satra 5.17 paripriyādi sasūnurmāta praprakṣayāya 527
+- ukthyāmahīyavam daśa. 3.11 evāhyasivī evārātistu moṣubrahmeva 51
+- ,, saṃva. 2.10 abhrātṛvyaḥ nakīrevantam 237
+- utsedhaḥ daśa. 11.11 punānassoma duhānaūdhaḥ 210
+- ,, saṃva. 6.10 tavāhaṃsoma tavāhaṃnaktam 279
+- , ekā. 5. 3 abhisomāsaḥ taratsamudram 359
+- ,, ,, 6.20 parītoṣi nūnaṃpunānaḥ 386
+- ,, 6.21 śrīṇantogo 386
+- ,, ,, 7.15 pibāsuta bhūyāmate 393
+- , , 8.11 pratnaṃpīyū ādīṃkeci adhayadime 400
+- udvatprājāpatyam prāya. 1. 1 pratnaṃsadha 539
+- udvadbhārgavam daśa. 8.14 dhartādivaḥ śūronaṣata indrasyasoma 167
+- kṣudra 4. 4 śiśuṃjajñā ṛṣimanāḥ camūṣacchayenaḥ 559
+- udvaṃśaputram daśa. 6.20 pravaindrāya arcantyarkam upaprakṣe 134
+- udvaṃśīyam daśa 11. 8 gāyantitvā yatsānoḥsā yuṃkṣvāhike 208
+- ,, satra. 3. 1 ātvāviśa vivyakthama araṃtaindra 492
+- ,, ,, 3. 2 indrasuteṣu saprathamebhyo tamāhuvevā 492
+- ubhayataḥ stobhaṃgautamam daśa. 3.15 abhisomāsaḥ taratsamudram 58
+- ,, satra. 6.11 punānassoma duhānaūdhaḥ 532
+- ūrdhveḍaṃtvāṣṭrī saṃva. 3.10 purojitī yodhārayā taṃduroṣam 248
+- ,, ahī. 5. 2 sutāsoma indurindrā sahasradhāraḥ 445
+- , , 7. 8 parityaṃha dviryapañca indrāyaso 466
+- ṛṣabhaḥ pavamānaḥ daśa. 9.20 pavamānasya pavamānorathī pavamānasya 191
+- , ekā. 5. 1 uccātejāta sanaindrāya enāviśvā 358
+- , ,, 6.19 asyapratnā ayaṃsūryai ayaṃviśvā 385
+- satra. 1.19 vṛṣāpavasva taṃtvādhartāra ayācittaḥ 483
+- aiṭatam daśa. 8.4 adhvaryoadri tavatyaindo divaḥpīyūṣa 162
+- , ahī. 2. 2 asyapratnām ayaṃsūryaḥ ayaṃviśvāni 418
+- satra. 5. 7 uccātejā sanaindrāya enāviśvā 523
+- aiḍaṃkāvam saṃva. 6. 2 abhipriyāṇi ṛtasyaji avadyutānaḥka 276
+- aiḍaṃkautsam daśa. 9.4 abhīnovāja vayaṃteasya parisyasvā 174
+- , ahī. 2.17 indrāyasoma taṃsakhāyaḥpu parityaṃharya 426
+- ,, satra. 5. 5 ayaṃpūṣā samupriyā yaojiṣṭhaḥ 522
+- ,, prāya. 1.20 svādiṣṭhayā rakṣohāvi varivodhāta 547
+- ,, kṣudra 1. 4 sanaindrā 565
+- aiḍaṃkrauñcam daśa 6.17 somāḥpavante tepūtāsaḥ suṣvāṇāsaḥ 130
+- aiḍamāyāsyam daśa. 2.20 punānassoma duhānaūdhaḥ 442
+- ,, saṃva. 2. 4 parītoṣi nūnaṃpunānaḥ 235
+- ekā. 1. 16 indramaccha 317
+- ,, ,, 1. 17 purojitī yodhārayā taṃduroṣam 318
+- aiḍamaukṣṇorandhram daśa. 6. 3 mṛjyamānaḥ punānovāre 119
+- aiḍaṃ māṇḍavam saṃva. 8. 9 adabdhassu 301
+- aiḍaṃ yāmam saṃva. 6. 9 vṛṣāmatīnāṃ manīṣibhiḥpa ayaṃpunānaḥ 277
+- ,, ahī. 8.4 asāviso parjanyaḥpi kavirvedha 473
+- aiḍaṃsauparṇam daśa. 7. 2 vṛṣāpavasva taṃtvādhartāra ayācittaḥ 140
+- ,, ekā. 7.18 uccātejā sanaindrā enāviśvā 394
+- , ,, 8. 8 indramabhijā 399
+- , ahī. 6.13 adhvaryo tavatyaindo divaḥpīyū 458
+- satra 1. 4 pavamānasyaji pavamānorathī pavamānavya 478
+- , ,, 4 6 prasomāsaḥ abhidroṇāni sutāindrāya 518
+- aidhmavāham daśa 11. 6 ādhāyea bṛhannididhma ayuddhait 206
+- ,, saṃva. 4 9 parisvānogi tvaṃviprastvam tveviśvesajo 262
+- ,, satra 1. 3 yajiṣṭhaṃtvā apāṃnapātam 477
+- aiṣiram daśa. 9. 1 abhidyumnam āvacyasva 172
+- okonidhanam sava. 1.18 ājāmiratke 233
+- ,, satra. 6. 6 ajījanohi 530
+- aukṣṇorandhram daśa. 6. 2 mṛjyamānaḥ punānovāre 118
+- audalam daśa 9. 8 abhīnovāja vayaṃteasya parisyasvā 175
+- ,, saṃva. 1.19 savīrodakṣa 233
+- ,, ekā. 1. 3 purojitī yodhārayā taṃduroṣa 312
+- ,, ,, 4 3 prasunvānā ājāmira savīrodakṣa 349
+- aupagavam ekā. 2. 1 indramaccha ayaṃbharāya asyedindraḥ 319
+- aurukṣayam satra. 4.21 prasunvānā ājāmira savīrodakṣa 520
+- aurṇāyavādyama saṃva 3 . 8 paripriyā sasūnurmā praprakṣayāya 248
+- aurṇāyavottaram daśa 4.15 paripriyā sasūnurmā praprakṣayāya 81
+- aurdhvasadmanam daśa 2. 3 ayantaindra śācigośā yasteśṛṅgaḥ 24
+- auśanam daśa. 1. 4 pratudrava svāyudhaḥpa ṛṣirvipraḥ 7
+- ,, daśa. 9.11 preṣṭhaṃvoati kavimivapra tvaṃyaviṣṭha 178
+- ,, ekā. 2.20 inorājan kṛṣṇāṃyadenīm bhadrobhadrayā 333
+- ,, ahī. 8. 5 ājāgṛviḥ sapunānaḥ savarddhitā 473
+- ,, satra. 2. 4 sākamukṣaḥ saṃmātṛbhiḥ utaprapi 486
+- ,, ,, 3 . 8 abodhyagniḥ abodhihotā yadīṃgaṇasya 505
+- ,, ,, 3. 9 idaṃśreṣṭham ruśadvatsā samānoadhvā 506
+- ,, ,, 3. 10 ābhātyagniḥ nasaṃskṛtam utāyātam 507
+- ,, ,, 5.10 tisrovācaḥ abhibrahmīḥ rāyassamu 524
+- kaṇvabṛhatā kṣudraḥ 1. 17 tvāmiddhihavā satvaṃnaścitra 570
+- ,, ,, 1.18 tvaṃhyehicera tvaṃpurūsaha 571
+- ,, ,, 2. 8 punānassoma duhānaūdhaḥ 579
+- ,, ,, 2. 9 ayaṃpūṣārayiḥ samupriyāa yaojiṣṭhastam 579
+- ,, kṣudra. 3. 8 yajñāyajñāvaḥ ūrjonapātam 588
+- kaṇvarathantaram daśa. 7. 4 punānasso duhānaūdhaḥ 140
+- ,, ekā. 5.19 abhitvāśū natvāvān 372
+- ,, satra. 3. 8 parītoṣi nūnaṃpunānaḥ 512
+- ,, 4.14 pavamānā 517
+- ,, ,, 6. 7 mṛjyamānaḥ 530
+- ,, (kakubuttarā) kṣudra. 1. 1 abhitvāśūra natvāvāṃa 565
+- kaṇvasthantaram ,, 1 .16 abhitvāpūrva asyedindraḥ 570
+- , ,, 2. 6 prasomadeva āharyatoa 578
+- ,, ,, 2. 7 prasunvānā ājāmira savīroda 578
+- ,, ,, 3. 7 devoyodra taṃhotāram 587
+- kākṣīvatam daśa. 8.19 pavasvadeva pavamānani apaghnanpava 171
+- ,, ekā. 6. 9 yastemadaḥ jaghnirvṛtram saṃmiśloa 378
+- ,, satra. 1.15 svādiṣṭhayāma rakṣohāvi varivodhāta 482
+- kāṇvam daśa. 1 .20 vayamutvāta naghemanyadā icchantide 22
+- kārṇaśravasam daśa. 6.13 taṃvassakhāyaḥ saṃvatsaiva ayaṃdakṣāya 127
+- kārtayaśam daśa. 7.14 purojitīvaḥ yodhārayā taṃduroṣam 147
+- ,, satra. 1.10 abhīnovāja vayaṃteasya parisyasvānaḥ 480
+- kāleyam daśa 1. 7 tarobhirvaḥ nayaṃdudhrā 10
+- ,, saṃva. 4.15 pratnaṃsadhastha 265
+- ,, ,, 4.17 matsarāsoma 265
+- ,, ,, 4.19 duhānaūdhaḥ 266
+- ,, ,, 5. 4 somodugdhā 267
+- ,, ,, 5. 9 vṛṣoarci 269
+- 7. 4 parītoṣi 289 ,,
+- ekā. 1.13 punānasso duhānaūdhaḥ 316
+- ,, ,, 2. 5 pavasvamadhu yasyatepī 320
+- ,, 3. 3 acchāmaḥśī agniṃsūnum 336
+- ,, ,, 5.11 yasyāyaṃvi turaṇyavobha 366
+- ,, prāya. 1. 3 indraṃviśvā sakhyetadva pūrvīrindra 539
+- ,, ,, 1. 8 eṣabrahmā tvāmicchava visrutayoya 542
+- ,, ,, 1.10 vayamutvāa upatvākarma 543
+- ,, ,, 1.16 matsyapāyi ānastegantu tvaṃhiśūraḥ 54
+- ,, ,, 1.18 ātvāratham tuviśuṣma yasyatemahi 546
+- ,, ,, 2. 4 indrāyāhidhi indrāyāhici indrāyāhitu 549
+- ,, ,, 2. 5 gāyantitvā yatsānoḥsā yukṣvāhike 549
+- kāvam daśa. 1.13 abhipriyā ṛtasyaji avadyutā 15
+- ,, saṃva. 1.10 proayāsīt pravodhiyaḥ ānassoma 228
+- ,, ,, 6.16 dhartādivaḥ śūronadhatta indrasyaso 281
+- ,, ,, 7-11 sūryasyeva upomatiḥpṛ ukṣāmimeti 295
+- ,, ekā. 3.12 samiddhamagnim tvāṃdūtamagne vibhūṣannagne 342
+- ,, ,, 5.17 añjatevyañja vipaściteṣa agregorājā 370
+- ,, ,, 6. 3 pavitraṃtevi tapoṣpavi arūrucadu 374
+- , satra. 3.15 janasyago tvāmagnea yajñasyake 510
+- kāvam satra. 3.16 etāutyāu udapaptanna arcantinā 510
+- ,, ,, 3.17 abodhyagniḥ abodhiho yadīṃgaṇasya 512
+- kāśītam saṃva. 1.16 pavateharya 231
+- ,, ,, 4.11 taṃvassakhā 263
+- kutsasyādhīrathīyam kṣudra. 4. 6 prakāvyamu prahaṃsāsaḥ sayojate 596
+- kaulmalabarhiṣam daśa. 10. 2 parītoṣi nūnaṃpunānaḥ 192
+- ,, ekā. 3.19 tvaṃhyehicera tvaṃpurūsaha 347
+- ,, satra. 1.21 punānasso duhānaū 484
+- kautsam daśa. 2.10 indrasute saprathamevyo tamuhuvevā 30
+- kratuvāsiṣṭham daśa. 10.7 śrīṇantogo 194
+- krośam daśa. 5.12 prāṇāśi upatritasya trīṇitrita 102
+- ,, ahī. 4.11 somaḥpunānaḥ dhībhirmṛja asarjikala 440
+- krauñcam daśa. 5.20 indrāyendo taṃtvāviprāḥ rasaṃtemitraḥ 117
+- krauñcātram daśa. 9. 6 abhīnovāja vayaṃteasya parisyasvānaḥ 174
+- ,, ahī. 2.19 indrāyasoma taṃsakhāyaḥpu parityaṃharya 426
+- ,, ,, 3.17 ayaṃpūṣā samupriyāa yaojiṣṭhaḥ 434
+- ,, ,, 5.1 somāḥpavante tepūtāsaḥ suṣvāṇāsaḥ 445
+- ,, ,, 7. 3 purojitīvaḥ yodhārayāpā taṃduroṣam 463
+- ', kṣudra. 3. 2 endrayāhi atrāvine ātvāgrāvā 586
+- kṣullakakāleyam ahīna 6. 6 purojitīvaḥ yodhārayā taṃduroṣam 455
+- kṣullakavaiṣṭambham daśa. 3. 13 uccātejāta sanaindrā enāviśvā 53
+- ,, saṃva 2.16 tisrovācaḥ abhibrahmīḥ rāyassamu 241
+- ,, ,, 5.20 svādiṣṭhayāma rakṣohāviśva varivodhātamaḥ 275
+- gatanidhanabābhravam daśa. 9.18 pavamānasyaji pavamānora pavamānavya 190
+- gāyatrapārśvam daśa. 8. 8 abhisomāsaḥ taratsamudram 164
+- ,, ekāha 2. 3 ayārucāhariṇyā 319
+- ,, ahī. 2. 9 moṣutvāvā imehitebrahma 421
+- gāram daśa. 2. 6 idaṃvaso nṛbhirdhautaḥ taṃteyavam 26
+- gūrdaḥ daśa. 6.19 agnetvaṃnaḥ vasuragniḥ taṃtvāśoci 132
+- gorāṅgirasam kṣudraḥ 4.13 punānoa āyonimā nūnorayim 599
+- gauṅgavam daśa. 7. 5 punānassoma duhānaūdhaḥ 141
+- ,, sava. 5.18 abhisomā taratsamu 274
+- ,, ,, 7.10 prasomade 297
+- ,, ekā. 3.17 prasomade āharyataḥ 349
+- ,, ahī. 6.17 tavāhaṃso tavāhaṃna 460
+- gautamam daśa. 2.18 prasunvānā 37
+- saṃva. 6. 1 ājāmira 275
+- ekā. 4.13 prasunvānā ājāmira savīroda 354
+- ahī. 7.4 purojitīva yodhārayāpā taṃduroṣamabhī 464
+- gautamasyamanājvam satra. 2.18 yathāgauraḥ mandantutvā 496
+- gaurīvitama daśa. 2.17 prasunvānā 37
+- 3. 8 ayaṃpūṣā 49
+- 4 .3 sutāsoma indurindrā sahasradhāraḥ 64
+- 5. 2 indrajuṣa indrajaṭhara indrasturā 87
+- 5.13 pavasvavāja tvāṃrihanti tvaṃdyāṃcama 103
+- 6.14 somāḥpavante tepūtāsaḥ suṣvāṇāsaḥ 128
+- 7.13 purojitī yodhārayā taṃduroṣam 147
+- 9. 3 abhīnovāja vayanteasya parisyasvānaḥ 173
+- 10.12 parityaṃha dviryatpañca indrāyaso 202
+- 11.14 ājāgṛvi sapunānau savarddhitāva 213
+- saṃva. 1.17 prasunvā ājāmira savīrodakṣa 232
+- 2. 9 ayaṃpūṣā samupriyā yaojiṣṭhaḥ 237
+- ahī. 5.12 pratyasmaipi emenaṃpra yadīsute 449
+- satra. 1. 1 viśoviśaḥ 477
+- 4.12 utsodevaḥ 517
+- 6. 5 paryūṣupradha 530
+- prāya. 3. 5 baṇmahāa baṭsūrya 561
+- ' 3. 6 kimittevi tatteadyaśi vaṣaṭtevi 561
+- kṣudra. 3. 3 imamindra nakiṣṭvadrathī indrāyanū 586
+- 3. 4 asāviso ātiṣṭhad indramiddharī 586
+- 3. 5 gāyantitvā yatsānossā yuṃkṣvāhikeśi 587
+- 3. 6 endrayāhi atrāvinemi ātvāgrāvā 587
+- gośṛṅgam kṣudra. 4.10 ājāgṛviḥ sapunānaḥ savaddhitā 597
+- gauṣūktam saṃva. 3.19 asāvyaṃśuḥ śubhramandhaḥ ādīmaśvam 255
+- ekā. 5. 2 uccātejātam sanaindrāya enāviśvāni 358
+- ,, 7. 9 svādiṣṭhayā 390
+- ahī. 4. 7 parisvānaḥ tvaṃviprastvam tveviśvesa 439
+- 5.11 paripriyā 449
+- satra. 6. 9 vṛṣāpavasva taṃtvādhartā ayācittaḥ 531
+- ghṛtaścunnidhanam daśa. 2. 7 idaṃhyanvo yasteanu prateaśnotu 27
+- cyāvanam daśa. 5.11 abhidyumnam āvacyasya 101
+- ekā. 7. 4 pavasvamadhu 388
+- janitram saṃva. 5. 1 somaḥpavate brahmādevānāṃ prāvīvipat 266
+- janitrādyam saṃva. 7.14 paridhīm̐ra 296
+- ,, ,, 8. 3 indrakratum mānoajñā 299
+- ,, ekā. 7. 5 taṃvodasma dyukṣaṃsuvā 388
+- ,, ahī. 1. 9 abhisomā taratsamu 413
+- ,, satra. 2.13 yorājāca indraṃtam 490
+- janitrottaram ekā. 7. 6 purojitī yodhārayā taṃduroṣam 389
+- ahī. 1.10 taṃvodasma dyukṣaṃsudānum 413
+- jamedagnerabhīvartaḥ satra. 2.16 pibāsuta bhūyāmate 491
+- jarābodhīyama daśa. 7.16 yesomāsaḥ yaārjīkeṣu tenovṛṣṭim 149
+- ,, saṃva. 1. 7 yastemadaḥ jaghnirvṛtram saṃmiśloa 227
+- ,, ,, 8.10 asyapratnām ayaṃsūryaḥ ayaṃviśvā 302
+- ,, ekā. 1.18 parisvānaḥ tvaṃviprastvam tveviśvesa 318
+- ,, ,, 2.10 svādiṣṭhayā rakṣohāvi varivodhāta 325
+- 2.15 mandraṃhotā 331
+- ,, ,, 3.14 uccātejāta sanaindrā enāviśvā 344
+- ,, ,, 3.15 iṣaṃtokāya 344
+- , ahī. 1. 5 jarābodha sanomahaḥ sarevām̐i 411
+- ,, ,, 1.11 indramaccha ayaṃbharāya asyedindraḥ 414
+- , ,, 1.12 prasomāsaḥ abhidroṇā sutāindrā 414
+- ,, ,, 5.16 namastea kuvitsunaḥ mānoagne 451
+- , satra. 1. 8 pavamāno pavamānara pavamānasya 479
+- ,, ,, 3. 3 pratiṣyasū aśvevaci utasaravā 499
+- ,, ,, 3. 4 eṣouṣā yādasrāsi vacyantevām 500
+- ,, kṣudra. 5. 1 pravājyakṣāḥ savājyakṣāḥ prasomayā 602
+- jāgataṃ varuṇasāma kṣudra. 4. 2 jyotiryajña abhikrandan agresindhu 594
+- tṛtīyaṃ krauñcam daśa. 3. 9 ayaṃpūṣā samūpriyā yaojiṣṭhaḥ 49
+- ,, saṃva 1. 9 purojitī yodhārayā taṃduroṣam 228
+- tairaścyam daśa. 4. 7 śrudhīhavam yastaindra tamuṣṭuvāma 68
+- trāsadasyavam ekā. 6. 14 purojitī yodhārayā taṃduroṣam 380
+- ,, satra 6. 3 pavasvavāja tvāṃrihanti tvaṃdyāṃcamahi 529
+- triṇidhanamāyāsyam daśa. 3. 1 punānasso duhānama 43
+- sava. 2. 5 śrīṇantogo 235
+- ,, 4. 6 mṛjyamānaḥ punānovā 259
+- triṣṭupśyāvāśvam kṣudra. 3.16 somaḥpavate brahmādevānām prāvīvipadvā 591
+- traikakubham daśa. 1 1. 7 yaekaidvi yaściddhitvā kadāmartama 207
+- , prāya. 1. 5 tvamaṅgapraśa māterādhāṃsi 540
+- traitam daśa 9. 2 prāṇāśiśuḥ upatritasya trīṇitrita 172
+- ,, ahī. 7. 2 gomannaindo sanoharīṇāma sanemitvam 463
+- traiśokam daśa. 4.13 viśvāḥpṛta nemiṃnamanti samurebhāsaḥ 79
+- tryantaṃ tvāṣṭrī daśa. 4. 4 sutāsoma indurindrā sahasradhāraḥ 65
+- satra. 4. 9 abhīnovāja 516
+- tvāṣṭrī ahī. 6. 1 pavasvadakṣa sadevaiśśo pavamānadhi 453
+- dakṣaṇidhanamaukṣam daśa 7.10 yastemadaḥ jaghnirvṛtram saṃmiśloa 145
+- ,, ekā. 6. 4 svādiṣṭhayā rakṣohāvi varivodhāta 374
+- dārḍhyacyutam ahī. 5.13 indrāyendo taṃtvāviprāḥ rasaṃtemitraḥ 450
+- dāvasunidhanam daśa. 10.13 tvaṃsomāsidhā tvaṃsutomadi tvaṃsuṣvāṇaḥ 199
+- ,, ahī. 3. 10 parisvānaḥ tyaviprastvam tveviśvesajo 431
+- ,, satra. 5. 3 yastemadaḥ jaghnirvṛtram saṃmiśloa 521
+- dāśaspatyam daśa. 5.15 indurvājī adhadhārayā abhivratāni 105
+- dīrgham daśa. 6.12 sasunveya yasyataindra 126
+- dairghaśravasama daśa. 10. 4 parītoṣi nūnaṃpunānaḥ 163
+- saṃva. 1. 4 pratnaṃsadha 226
+- , ekā. 2. 7 tvesomapra abhyabhihi ajījanoa 323
+- 2.17 pāhinoagne 332
+- ,, ,, 4. 5 yoviśvāda aśvaṃnagīrbhiḥ 350
+- ,, ,, 4.16 punānasso duhānaū 355
+- , ahī. 2. 5 abhisomā taratsamu 420
+- ,, prāya. 2.21 yajñāyajñā ūrjonapā 557
+- daivātitham daśa. 2. 8 ātvetāniṣī purūtamaṃpu sadhānoyo 28
+- daivodāsam saṃva. 2.19 sakhāyaā samīvatsam punātādakṣa 242
+- , ,, 3. 11 prāṇāśiśuḥ upatritasya trīṇitrita 256
+- , ekā. 6.10 indramaccha ayaṃbharāya asyedindraḥ 378
+- ,, ahī. 5.14 prasunvānā 450
+- dyautānam ekā. 2. 8 athāhīndra vārṇatvāyavyā yuñjantiharī 323
+- prāya. 3. 9 utsodevaḥ 562
+- dvitīyakrauñcam prāya. 2. 1 sakhāyodī 547
+- dvirabhyāsaṃ tvāṣṭrī saṃva 5. 6 pavasvavāja tvāṃrihanti tvaṃdyāṃcamahi 268
+- ,, ahī. 4. 2 sutāsomadhu indurindrā sahasradhāraḥpa 436
+- ,, satra. 6.12 purojitīvaḥ yodhārayā taṃduroṣam 532
+- ,, kṣudra. 3. 1 gāyantitvā yatsānossā yuṃkṣvāhikeśi 585
+- dvirabhyāsaṃlauśam saṃva. 4 .2 asāvisomaḥ parjanyaḥpitā kavirvedhasyā 257
+- , ,, 5. 7 govitpavasva tvaṃnṛcakṣāḥ īśānaimā 268
+- dvirabhyastamākūpāram ahī. 8. 3 indrāyasoma 473
+- kṣudra. 1. 6 purojitī yodhārayā taṃduroṣam 566
+- dvihiṃkāravāmadevyam daśa. 8 .7 abhisomā taratsamudram 163
+- ahī 2. 6 prahinvānaṛ 420
+- ,, ,, 6. 7 tvamindrayaśā tamutvānūnam 456
+- satra. 4.17 prasomadeva āharyatoa 518
+- ,, ,, 6.15 punānasso duhānaū 534
+- dvaigatam daśa. 8.10 abhisomā taratsamudram 165
+- ahī 5. 6 parītoṣi nūnaṃpunānaḥ 447
+- ,, ,, 6.16 tavāhaṃso tavāhaṃ na 459
+- satra 1.12 prasomadeva āharyatoa 481
+- ,, ,, 6.16 punānasso duhānaū 534
+- dharma daśa. 9 .9 pavasvaso śukraṃ pava divodhartā 176
+- dhurāsākamaśvam daśa 8 .5 adhvaryoa tavatyai divaṃ pīyū 163
+- ahī 1. 8 pavasvamadhu 413
+- , ,, 2. 3 asyapratnā ayaṃsūryaḥ ayaṃviśvāni 419
+- satra 5. 8 ucjātejā sanaindrā enāviśvāni 523
+- nānadam daśa. 418 purojitī yodhārayā taṃduroṣam 83
+- ekā. 1. 1 pratyasmaipi emenaṃpra yadīsute 307
+- nārmedham daśa. 1.17 adhāhīndra vārṇatvāya yūñjantiha 19
+- ' prāya. 2. 3 indraṃviśvā sakhyetai pūrvīrindra 548
+- nidhanakāmam daśa. 4. 8 pavasvadakṣa saṃdevaiśśo pavamānadhi 74
+- niṣedhaḥ daśa. 11.13 punānasso duhānaūdhaḥ 211
+- saṃva. 6.15 induraśvaḥ 281
+- ekā 2. 2 śrāyantaiva 319
+- “ ,, 5 6 purojito yodhārayā taṃduroṣama 360
+- “ 7. 2 ayaṃpūṣā samupriyāḥ graojiṣṭhaḥ 387
+- “ 7.16 pibāsuta bhūyāmate 393
+- “ ahī. 4. 8 somā tvapava tepūtāsaḥ suṣvāṇāsaḥ 443
+- “ , 7.12 abhīnovāja vayanteasya parisyasvānaḥ 468
+- nihavam daśa 10.19 parityaharya dviryapañca indrāyasoma 202
+- saṃva 8.12 viśvedevāḥ 302
+- naipātitham daśa 8.15 yadindraprā yadvārumeru 168
+- “ kṣudraḥ 5. 4 ajāyā acchāhitvā 604
+- “ ,, 5. 5 indramiddeva indromahnā 604
+- “ ,, 5. 6 baṇmahām̐a baṭsūrya 605
+- naudhasam daśa. 1. 6 taṃvodasma dyukṣaṃsudānum 9
+- saṃva. 7. 1 indrakratu mānoajñātā 288
+- ekā. 3. 2 agnaāyāhi acchāhitvā 335
+- satra. 2. 5 imāutvā ayaṃsahasra 486
+- ,, (kakubuttaram) prāya. 1.17 taṃvodasma dyukṣasudā 545
+- kṣudra. 1. 2 induraśvaḥ 565
+- ,, ,, 1. 5 utsodevaḥ 566
+- ,, ,, 1. 9 purojitī 567
+- ,, (śyaitam) ,, 1.10 taṃvodasma dyukṣasudānum 567
+- pajram saṃva. 1.13 prasomadeva āharyatoa 229
+- padanidhanaśuddhāśuddhīyam daśa. 9. 5 abhīnovāja vayaṃteasya parisyasvānaḥ 174
+- saṃva. 7.18 prasomadeva 297
+- ekā. 7. 8 taṃvodasma dyukṣasudā 390
+- ahī. 2.18 indrāyaso tasakhāyaḥ parityaha 426
+- ,, ,, 5. 3 purojitī yodhārayā taṃduroṣam 446
+- satra. 1.17 prasunvānā ājāmira savīrodakṣa 483
+- kṣudra. 3.12 tvaṃdyāṃcama 590
+- pārtham daśa. 5.14 pavasvavā tvāṃrihanti tvaṃdyāṃcama 104
+- saṃva. 1. 5 prakāvyamu prahaṃsāsaḥ sayojate 226
+- ,, ,, 2. 6 vṛṣāśoṇaḥ rasāyya pa evāpavasva 235
+- ,, ,, 5.14 abhivāyūm abhivastrā abhīnovā 272
+- ,, ,, 6.12 śiśurjajñā ṛṣimanāyaḥ camūṣacchaye 280
+- ,, ,, 7. 5 ayaṃsomaha saīṃrathona śuṣmīśarddhaḥ 292
+- ekā. 5. 9 sākamukṣaḥ saṃmātṛbhiḥ utapreṣipya 361
+- pāṣṭhauham daśa. 3.20 tisrovācaḥ abhibrahmīḥ rāyassamu 63
+- pūrvayāmam kṣudra. 4.11 punānoa āyonima nūnorayim 598
+- pūrvavāravantīyam kṣudra. 3.15 aśvaṃnatvāvā saghānassūnuḥ sanodūrāt 590
+- pūrvavāsiṣṭham saṃva. 3. 6 asyapreṣā bhadrāvastrā samupriyaḥ 246
+- ahī. 7.18 śiśuṃjajñā ṛṣimanāḥ camūṣacchyenaḥ 470
+- kṣudra. 4.16 dhartādivaḥ śūronadha indrasyaso 600
+- pṛṣṭham daśa. 10. 1 parītoṣi nūnaṃpunānaḥ 191
+- ahī. 6.12 pibāsutasya bhūyāmatesu 458
+- satra. 1.20 punānasso duhānaū 484
+- paurumadgam daśa 3.14 abhisomā taratsamudram 57
+- ahī. 7.10 punānasso dūhānaū 467
+- paurumīḍham saṃva. 7.12 pavamānā 296
+- paurumīḍham saṃva. 7.19 indrakratum mānoajñā 29
+- satra. 2.19 tvamaṅgapra māterādhāṃsi 497
+- pauruhanmanam daśa. 8. 9 abhisomā taratsamudram 164
+- ahī. 2. 8 prahinvānaḥ 421
+- ', 5. 7 śrīṇantogo 448
+- ,, 6.15 tavāhaṃso tavāhaṃnaktam 459
+- satra. 1.13 prasomadeva āharyatoa 481
+- pauṣkalam daśa. 1.10 indramaccha ayaṃbharāya asyedindraḥ 13
+- saṃva. 6.18 sakhāyaā samīvatsam punātādakṣa 287
+- saṃva. 7. 2 pavateharya 289
+- ', 8. 2 prāṇāśiśu upatritasya trīṇitrita 299
+- ekā. 3. 6 agnevāja 338
+- satra. 2. 6 gomannaindo sanoharīṇām sanemitvam 427
+- prāya. 1.15 upaśikṣā 545
+- 1.19 paripradha 547
+- pratīcīneḍaṃkāśītam daśa. 10.14 tvaṃsomāsi tvaṃsutomadi tvaṃsuṣvāṇā 199
+- ekā. 8.18 pavasvama yasyatepī 404
+- ahī. 3.11 parisvānaḥ tvaṃviprastvam tveviśvesa 431
+- satra. 4.11 upoṣujāta tamidvardhantu arṣānisso 516
+- pratodam ahī. 6.11 śrīṇantogo 457
+- pramaṃhiṣṭhīyam daśa. 4. 5 pramaṃhiṣṭhā āvaṃsate 66
+
+### Explanation
+
+Verse `9.3` continues the four-column *Ūhagāna* index from *abhīvartaḥ* (*saṃva.* 5.8) through *pramaṃhiṣṭhīyam* (*daśa.* 4.5). Entries such as *āyāsyam* cross-reference compound variants (*aiḍamāyāsyam* and *triṇidhanamāyāsyam*, distinguished by whether the chant concludes with an *iḍā* or a threefold *nidhana* finale); Wikisource URLs attached to those cross-references are stripped here so no external links appear before the final Sources section.
+
+## 9.4
+
+### Meaning
+
+Conclusion of the alphabetical index of *Ūhagāna* sāmans (449 entries, from *pravadbhārgavam* onward; `,,` or `",` indicates ditto from the preceding line):
+
+- pravadbhārgavam daśa. 7. 7 proayāsīt pravodhiyaḥ ānassoma 142
+- kṣudra. 4 .3 prakāvyamu prahaṃsāsaḥ sayojate 594
+- plavaḥ daśa. 7.12 sakhāyaā samīvatsam punātādakṣa 146
+- saṃva. 1. 3 utsodevaḥ 225
+- bārhaduktham daśa. 8.13 prahinvānaḥ 166
+- saṃva 8. 7 parītoṣi nūnaṃpunā 301
+- satra. 1. 7 punānasso duhānaū 479
+- 5.15 tavāṃhaso tavāhana 526
+- bṛhatkam daśa. 1.6 tvaṃhya3ṅga yenānavagvā 82
+- bṛhadāgneyam saṃva. 5.17 purojitī yodhārayā taṃduroṣam 274
+- ahī. 6.10 agniṃnaraḥ tamagniṃ preddhoagne 457
+- bṛhadbhāradvājam ahī. 4.10 paripriyā sasūnuḥ praprakṣayāya 440
+- bharadvājasyapṛśni daśa. 4.14 yorājā carṣa iṃdraṃtaṃśumbha 80
+- saṃva 3. 3 parītoṣi 245
+- ', 6.11 duhānavabhraūdha 279
+- bharadvājasyapṛśni ahī. 3. 6 parītoṣiṃ nūnaṃpunānaḥ 430
+- ,, ,, 3. 7 śrīṇantogo 430
+- ,, ,, 4. 3 punānasso duhānaū 436
+- satra. 4. 1 tavāhaṃsoma 514
+- bhāradvājam saṃva. 7.15 abhisomā 296
+- ,, ,, 8 .5 indrakratum mānoajñātā 300
+- satra. 2.12 ātvāsaha ātvārathe pibātvasya 490
+- bhāsam daśa. 8.18 pavasvadeva pavamānati apaghnanpa 171
+- ahī. 2.12 yastemadaḥ jaghnirvṛtra saṃmiśloa 423
+- satra. 1.16 svādiṣṭhayā rakṣohāvi varivodhā 482
+- madhuścunnidhanam daśa. 6.15 somāḥ pavaṃte pūtāsaḥ suṣvāṇāsaḥ 129
+- saṃva. 5.15 purojitī yodhārayā taṃduroṣam 273
+- satra. 6.18 ayaṃpūṣā samupriyā yaojiṣṭhaḥ 535
+- marāyam kṣudra. 2. 3 pibāsoma yastemadaḥ bodhāsume 575
+- ,, ,, 2.4 śrudhīhavam nategiraḥ bhūrihite 577
+- ,, ,, 2.14 tavāhaṃso tavāhaṃnaktam 582
+- ,, ,, 2.15 purojitī yodhārayā taṃduroṣam 582
+- ,, ,, 3.11 agniṃnaraḥ tamagnima preddhoagne 589
+- marutāṃdhenu saṃva. 4.12 trirasmai sabhakṣamā teasyasa 263
+- ,, 5.11 jyotiryajña abhikranda agresindhū 270
+- mahāvaiśvāmitram daśa. 5.18 asāviso ātiṣṭhadavṛ indramiddha 109
+- prāya. 2.20 yajñāyajñā ūrjona 557
+- kṣudra. 2.20 purāṃbhinduḥ tvaṃbalasya indramīśāna 584
+- mahāvaiṣṭambham daśa. 3.18 vayaṃghatvā svarantitvā kaṇvebhirdhṛṣṇo 61
+- saṃva. 6.17 indrakratum mānoajñā 286
+- ekā. 1.12 punānasso duhānaū 315
+- kṣudra. 1.19 yaddyāvai āpaprātha 571
+- ,, ,, 1.20 yadindrayā śikṣeyami 573
+- ,, ,, 2.10 abhisomā taratsamudram 580
+- ,, ,, 2.11 sutāsomadhu indurindrā sahasradhāraḥ 580
+- māṇḍavam satra. 5.16 tavāhaṃso tavāhaṃna 527
+- mādhucchandasam daśa. 3.4 tvāmidāhyaḥ matsvāsu 46
+- saṃva. 2. 3 parītoṣi 234
+- satra. 3.20 punānasso 513
+- mānavādyam saṃva. 7.13 mandrayāyāti 296
+- ,, ,, 8. 1 indrakratum mānoajñā 298
+- satra. 2.10 abhisomā taratsamudram 489
+- mānavādyam satra. 2.11 śagdhyūṣu pauroaśvaḥ 489
+- mānavottaram daśa. 5. 5 somauṣvā anūpego 96
+- ,, saṃva. 3.14 abhisomā taratsamu 251
+- ,, ahī. 4.13 parītoṣi nūnaṃpunā 441
+- satra. 2. 8 tvāmidāhyaḥ matsvāsu 488
+- mārutam daśa. 9.13 purāṃbhinduḥ tvaṃvalasya indramīśāna 179
+- ,, ekā. 2. 9 endumi upoharo nahyaṅgaḥ 324
+- mārgīyavam daśa. 8. 2 adhvaryoa tavatyaindo divaṃ pīyūṣa 161
+- ,, ahī. 1. 6 tadvogāya naghāvasu kuvitsasya 411
+- , ,, 1.20 asyapratnā ayaṃsūryai ayaṃviśvāni 417
+- ,, satra. 1.11 prasomāsaḥ abhidroṇā sutāindrā 480
+- 4. 2 apsāindrā 514
+- 4. 6 taṃtvādharttāram 515
+- ,, ,, 6.14 uccātejāta sanaindrāya enāviśvā 533
+- , kṣudra. 3.20 rasantemitraḥ 593
+- maithātitham daśa. 11.15 mācidanyat avakrakṣiṇam 214
+- ,, saṃva. 8. 6 abhisomāsaḥ taratsamudram 300
+- ,, ekā, 7. 7 punānasso duhānaū 389
+- yajñasārathi ahī, 7. 5 proayāsīt pravodhiyaḥ ānassoma 464
+- yajñāyajñīyam daśa. 1.15 yajñāyajñāvaḥ ūrjonapātam 16
+- ,, ,, 11.12 punānassoma duhānaūdhaḥ 210
+- , saṃva 5.16 purojitīvaḥ yodhārayā taṃduroṣam 273
+- , ekā. 2.12 devovodra tehotārama 326
+- ,, ,, 2.13 adarśigā yasmādreja pradaivodāsaḥ 326
+- , ,, 3.10 viśoviśaḥ yaṃjanāsaḥ panyāṃsaṃjā 381
+- , ,, 3.11 samiddhamagni tvāṃdūtamagne vibhūṣannagne 341
+- ,, 4. 4 pradaivodāsamprayasmādreja adarśigātu 349
+- , ahī. 2.21 indrāyaso taṃsakhāyaḥ parityaṃharya 427
+- , 3. 1 pavitraṃte tapoṣpavi arūrucat 428
+- , 3.13 ayaṃpūṣā samupriyā yaojiṣṭhaḥ 432
+- , 3.15 dhartādivaḥ śūronadhatta indrasyasoma 433
+- , ,, 5.15 abhipriyāṇi ṛtasyajihvā avadyutānaḥ 450
+- , ahī 5.17 vṛṣāmatī manīṣibhiḥ ayaṃpunānaḥ 451
+- , ,, 6. 9 pavasvavā tvāṃrihanti tyaṃdyāṃcama 456
+- , ,, 7. 9 parityaṃharya dviryapañca indrāyaso 466
+- 0 ,, 7.14 abhīnovā vayaṃtea parisyasvā 469
+- yajñāyajñīyam satra. 413 ājāgṛviḥ sapunānaḥ savarddhitā 517
+- prāya. 1.1 1 upāsmaigā abhitema sanaḥpava 544
+- ,, ,, 1.12 davidyuta hinvānohe ṛdhakso 544
+- ,, ,, 1.13 pavamāna acchākośa acchāsamu 544
+- ,, ,, 3. 3 purojitī yodhārayā taṃduroṣam 558
+- kṣudra. 3.10 somaṃpavate brahmādevā prāvīvipat 589
+- 3.14 somāḥpavante tepūtāsaḥ suṣvāṇāsaḥ 590
+- yadvāhiṣṭhīyottaram daśa. 10.20 parityaṃha dviryapañca indrāyaso 203
+- saṃva. 7. 9 induraśvaḥ 294
+- ahī. 3.14 ayaṃpūṣā samupriyā yaojiṣṭhaḥ 432
+- yāmam daśa. 3.10 vṛṣāmatī manīṣibhiḥ ayaṃpunānaḥ 50
+- yāmottaram kṣudra. 4.12 punānoa āyonima nūnorayim 598
+- yauktasrucam ekā. 4.12 indramidde indromahnā 354
+- satra. 6. 1 somauṣvā anūpego 528
+- yauktāśvam daśa. 2.19 vṛṣāpava taṃtvādhartā ayācittaḥ 42
+- yauktāśvottaram saṃva. 2. 2 vṛṣāpava taṃtvādhartā ayācittaḥ 234
+- yaudhājayam daśa. 1. 3 punānasso duhānaūdhaḥ 6
+- ,, ,, 2.13 prasomadeva āharyatoa 35
+- saṃva 3. 5 śrīṇantogo 245
+- ,, 0 5.19 prahinvānaḥ 275
+- ekā. 1. 6 pratnaṃpīyū ādīṃkeci adhayadi 313
+- ,, ,, 2. 6 tvesomapratha abhyabhihi ajījanoa 322
+- ,, ,, 2.19 pāhinoa pāhiviśva 332
+- ,, ,, 8. 2 tavāhaṃso tavāhaṃnaktam 396
+- ,, (ākṣārāntam) ahī. 1.15 prasomadeva āharyataḥ 415
+- ,, ,, 5. 5 parītoṣi nūnaṃpunā 447
+- rayiṣṭham daśa. 9. 7 abhīnovā vayaṃtea parisyasvā 175
+- saṃva. 4. 1 pavasvavā tvāṃrihanti tvaṃdyāṃcama 256
+- ahī. 2.20 indrāyaso taṃsakhāyaḥ parityaṃha 427
+- rohitakūlīyam daśa. 7. 3 vṛṣāpava taṃtvādhartā ayācittaḥ 140
+- ahī. 1.14 prasomāsaḥ abhidroṇā sutāindrā 415
+- ,, ,, 6.14 adhvaryoa tavatyaindo divaḥpīyū 58
+- satra. 1. 5 pavamānasya pavamānora pavamānovya 478
+- rohitakūlīyottaram daśa. 11.17 indramaccha ayaṃbharā asyedindraḥ 216
+- rauravam daśa. 1. 2 punānasso duhānaūdhaḥ 5
+- ,, ,, 3.19 taraṇiri naduṣṭutiḥ 62
+- saṃva. 2.13 abhisomā taratsamudram 239
+- rauravam sava. 8.1 1 parītoṣi nūnaṃpunānaḥ 302
+- ekā. 2.16 pāhinoa pāhiviśva 331
+- lauśādyam saṃva. 3.11 proayāsī pravodhiyaḥ ānassoma 249
+- ,, ,, 5. 2 prataāśvi ubhayata paviśvādhomā 266
+- varuṇasāma daśa. 6.5 mṛjyamānaḥ punānovāre 120
+- ekā. 6. 8 parītoṣi nūnaṃpunānaḥ 378
+- ,, 7.19 punānasso duhānaūdhaḥ 394
+- vaṣaṭkāranidhanam ekā. 1.20 punānasso 318
+- ,, 316 abhitvāpū asyedindraḥ 344
+- 8.16 utsodevaḥ 403
+- prāya. 3. 2 pavasvavāja 558
+- prāya. 3.4 vidhuṃvadrāṇam śākmanāśā ebhirdadevu 559
+- vasiṣṭhapriyam daśa. 5. 1 imamindra nakiṣṭvadrathī indrāya 86
+- kṣudra. 2.19 yadindraci yanmanyase yattedikṣu 584
+- vāṅnidhanakrauñcam daśa. 6.16 somā pavante tepūtāsaḥ suṣvāṇāsaḥ 129
+- ' satra. 6.4 parityaṃha dviryapañca indrāyasoma 530
+- kṣudraḥ 1.14 taṃvodasma dyukṣaṃsudā 569
+- ', 1.15 abhipravaḥ śatānīkeva 569
+- vāṅnidhanaṃsauhaviṣam daśa. 11.20 paripradhanva evāmṛtāya indrasteso 218
+- vācassāma daśa. 4 .1 āsotāpa 63
+- ahī. 2.17 āsotāpa sahasradhā 241
+- ahī. 2.14 abhidyumnam āvacyasva 424
+- vājajit daśa. 11.21 sūryasyeva upomatiḥ ukṣāmimeti 219
+- ahī. 8 .6 paripradha evāmṛtā indrasteso 474
+- vājajitpūrvam daśa. 6. 4 mṛjyamānaḥ punānovāre 120
+- vājadāvaryaḥ daśa. 6. 1 indrāyendo tasmāviprāḥ rasaṃtemitraḥ 118
+- ekā. 5. 7 paripradhanva evāmṛtāya indrasteso 360
+- vātsam daśa. 7.17 ātevatsaḥ purutrāhi samatsvagnim 150
+- vātsapram daśa. 4.19 soma pavate brahmādevānām prāvīvipadvā 84
+- kṣudra 3. 9 purojitī yodhārayā taṃduroṣam 588
+- vātsaprādyam kṣudra. 4 .9 akrāntsa matsivāyu mahattatsomaḥ 597
+- vāmadevyam daśa. 1. 5 kayānaści kastvāsatyaḥ abhīṣuṇaḥ 8
+- ,, ,, 11.22 agniraḥ tamagni preddhoagne 220
+- saṃva. 7. 8 paryūṣupra ajījanohni anuhitvā 294
+- ekā. 1. 7 śiśuṃjajñā ṛṣimanāḥ camūṣacchayenaḥ 314
+- ,, 3. 1 kayāteagne dāśemakasya adhāhitvam 334
+- vāmadevyam ekā 8. 3 revatīrnaḥ ādatvāvān āyaddduvaḥ 396
+- ' ahī 3.18 kastamindra maghonaḥ sma 43
+- , 4. 6 edumadhoḥ indrasthātaḥ tavovājā 438
+- prāya. 2.11 evāvoa sayojate 553
+- , 2.12 pratyuada udusriyāḥ 553
+- 2.13 imāuvām yuvaṃcitram 554
+- ' ,, 2.18 agnejuṣasya juṣṭohidūtaḥ 556
+- vāmram daśa. 5. 7 somauṣvā anūpego 97
+- saṃva. 3.16 abhisamā taratsamu 252
+- ' ahī 4.12 parītoṣi nūnaṃpunā 441
+- vāyorabhikrandaḥ kṣudra. 4.19 dhartādivaḥ śūronadhatta indrasyasoma 601
+- vāravantīyam daśa. 6. 8 revatīnaḥ āghatvāvā āyadduvaḥ 122
+- saṃva. 7.10 paripradhanva evāmṛtāya ānasteso 295
+- ekā. 1.15 tarobhirvaḥ nayaṃdudhrā 317
+- ,, 3.33 upatvājāma yasyatridhā padaṃdevasya 343
+- , 5. 4 parisvānaḥ tvaṃviprastvam tveviśvesa 359
+- , 6. 6 tvaṃnaścitra parṣitokam 377
+- ,, 6.17 aśvaṃnatvā saghānassū sanodūrāt 384
+- 7.11 yajñāyajñāvaḥ urjonapā 391
+- , 7.12 ehyūṣu yatrakvaca nahitepūrtaṃ 391
+- ,, 7.13 taṃtemada yenajyoto tadadyacitta 432
+- ,, 7.94 śrudhīhavam yastaindra tamuṣṭavāma 392
+- ,, ,, 8.18 sumanmāvasvīḥ surūpavṛṣa nīvaśīrṣāṇi 402
+- ahī. 1. 7 idaṃviṣṇuḥ trīṇipadā viṣṇo karmā 412
+- ,, 4. 8 prāṇāśiśuḥ upatritasya trīṇitritasya 439
+- ' prāya. 2. 8 enāvoagniṃ sayojataa 551
+- ' 2. 9 pratyuada udusriyāḥ 552
+- ,, 2.10 imāuvām yuvaṃcitram 552
+- ,, ,, 2.17 agneviva juṣṭohidūtaḥ 556
+- kṣudra 1.12 abhitvāśū natvāvāṃa 568
+- ,, 1-13 tyāmiddhi satvaṃnaści 568
+- ,, 2. 5 revāṃidre ukathaṃ cana mānaindra 577
+- 2.16 indrāyendro taṃtvāvipraḥ rasaṃtemitraḥ 582
+- vārāham ahī. 6.19 prakāvyaṃsu prahaṃhāsaḥ sayojate 461
+- kṣudra 4.15 proaghāso prabodhiyaḥ ānassom 599
+- vārtraturam kṣudra 4. 1 ayāpavā utanaenā mahīmeasya 593
+- vārśam daśa. 5. 4 arṣāsoma apsāindrā iṣaṃtokāya 95
+- ' ahī. 6. 8 prāṇāśiśuḥ upatritasya trīṇitrita 456
+- vāśam ahī. 6.20 kaīṃveda dānāmṛgaḥ yaugrassan 462
+- satra. 2. 3 punānasso duhānaūdhaḥ 486
+- ', 2. 7 ubhayaṃśṛṇa taṃhisvarāja 487
+- vāsiṣṭhamādyam ahī. 7. 7 śiśuṃjajñā ṛṣimanāḥ camūṣacchaye 465
+- 8. 1 akrāntsamu matsivāyu mahattatso 472
+- kṣudra. 4.17 asāviso parjanyaḥ pi kavirvedhasya 600
+- vāsiṣṭhamāsitam daśa. 8.20 pavasyadeva pavamānani apaghnanpava 171
+- ' ahī. 2.13 yastemadaḥ jaghnirvṛtra saṃmiśloa 423
+- vāsiṣṭhottaram daśa. 3. 2 vṛṣāśoṇaḥ rasāyyaṃpa evāpavasva 44
+- saṃva. 4 .7 sākamukṣaḥ saṃmātṛbhiḥ utaprapipyaḥ 260
+- ', 5.10 ayāpavā utanaenā mahīmea 269
+- ahī. 4. 5 ayaṃsoma saīṃrathaḥ śuṣmīśarddhaḥ 437
+- vidharma daśa. 11. 4 pavasvasoma pratesotāraḥ śiśuṃjajñā 205
+- vilambasauparṇam daśa 8. 6 adhvaryoa tavatyaindo divaḥ pīyūṣa 163
+- ahī. 2. 4 asyapratnā ayaṃsūryaḥ ayaṃviśvāni 419
+- satra. 5. 9 uccātejā sanaindrā enāviśvā 524
+- viśoviśīyam daśa. 9.10 hinvantisū pavamānaśca āpavamāna 177
+- ekā. 6. 5 yajñāyajñāvaḥ ūrjonapātam 375
+- ', 7. 1 indramaccha ayaṃbharāya asyedindraḥ 387
+- ahī. 3. 2 viśoviśaḥ yaṃjanāsaḥ panyāṃsaṃjā 428
+- vīṅkam daśa. 7.19 yadindraci yanmanyase yattedikṣupra 152
+- vaikhanaṃsomasāma ekā. 8. 6 purojitī yodhārayā taṃduroṣam 399
+- vaikhānasam daśa. 7. 9 nakiṣṭaṃka aṣāḍhamugra 144
+- ahī. 1 .18 abhipriyā ṛtasyaji avadyutānaḥ 416
+- vaitahavyam daśa. 1.18 pāntamāvaḥ puruhūtam indrainnaḥ 20
+- ekā. 6.12 purojitī yodhārayā taṃduroṣam 379
+- vaidanvatacaturtham daśa. 6.11 parisvānaḥ tvaṃviprastvam tveviśveta 125
+- vaidanvatatṛtīyam daśa. 6. 9 parisvānaḥ tvaṃvipraḥ tveviśve 124
+- vaidanyatādyam daśa 6.10 parisvānaḥ tvaṃvipraḥ tveviśve 125
+- vaidhṛtavāsiṣṭham satra. 3.14 abhipriyā ṛtasyaji avadyutānaḥ 509
+- vaiyaśvam daśa. 8.16 ubhayaṃśṛṇa taṃhisvarā 169
+- ,, 10. 5 ṣarītoṣi punānovāre 193
+- ekā. 8.15 punānassoma 403
+- vairūpam daśa. 7.20 adhvaryo tavatyaindo divaḥpīyū 160
+- saṃva 2.12 uccātejāta sanaindrāya enāviśvā 239
+- vairūpam satra. 5.11 tisrovācaḥ abhibrahmīḥ rāyatsamū 524
+- vaiśvajyotiṣamadhyamam satra. 3. 7 pratudrava svāyudhāpa ṛṣirvipraḥ 502
+- vaiśvajyotiṣamuttamam kṣudra. 4. 8 akrāntsamu matsivāyu mahattatsomaḥ 596
+- vaiśvajyotiṣādyam kṣudra. 4. 7 śiśuṃjajñā ṛṣimanāḥ camūṣacchaye 596
+- vaiśvamanasam daśa. 10.17 pavasvadeva tavadrapsāḥ ānassutā 201
+- vaiśvāmitram satra. 4.19 prasunvānā ājāmira savīrodakṣa 519
+- vaiṣṇavādyam satra. 5.19 somauṣvā anūpego 528
+- vaiṣṇavottaram satra. 5.20 somauṣvā 528
+- śaṅku daśa. 3. 6 pavasvamadhu 48
+- , saṃva 2. 8 pavasvamadhu yasyatepī 236
+- , ekā. 4.18 tvaṃhya3ṅgadai yenānavagvā 356
+- ,, satra. 2. 1 eṣasyadhā yausriyā 485
+- śākalam daśa 5. 3 arṣāsoma apsāindrā iṣaṃtokāya 95
+- ,, satra. 6.10 vṛṣāpavasva taṃtvādhartāra ayācittaḥ 531
+- śāktyam daśa. 1. 19 pravaindrā śaṃseduktham tvaṃnaindra 27
+- śākvaravarṇam ekā. 1.10 uccātejā sanaindrā enāviśvā 315
+- , ,, 1. 19 iṣaṃtokāya 318
+- śāmmadam daśa. 10.12 tvaṃsomāsi tvaṃsutomadi tvaṃsuṣvāṇaḥ 198
+- , ahī. 3. 9 parisvānaḥ tvaṃviprastvam tveviśvesa 431
+- ,, satra. 5. 2 yastemadaḥ jaghnirvṛtra saṃmiśloa 521
+- śārkaram daśa. 7.11 eṣasyadhā yausriyā 145
+- śārṅgam ahī. 7.20 dhartādivaḥ śūronadhatta indrasyaso 471
+- śuddhāśuddhīyam saṃva. 3.12 etonvindram indraśuddhona indraśuddhohi 250
+- ,, satra. 5.18 purojitī yodhārayā taṃduroṣam 527
+- śaikhaṇḍinam kṣudra. 3.17 prataāśvi ubhayataḥ viśvādhāmā 591
+- śaiśavam daśa. 5. 9 yatsomacitra vṛṣāpunānaḥ yuvaṃhisthaḥ 98
+- ,, satra. 4.18 svādiṣṭhayā rakṣohāvi varivodhā 519
+- śauktam daśa. 4. 2 sakhāyaā 64
+- ,, ahī. 2.15 sakhāyaā samīvatsaṃna punātādakṣa 424
+- śnauṣṭham daśa. 6.18 ayāpavā utanaenā mahīmeasya 131
+- śyāvāśvam daśa 1. 11 purojitī yodhārayā taṃduroṣam 14
+- ,, ,, 11. 18 paryūṣupra ajījanohi anuhitvā 216
+- ekā. 3. 8 viśoviśaḥ 340
+- , ,, 4. 2 prasunvānāya 349
+- ,, ,, 4.10 ayaṃpūṣārayiḥ samupriyāa yaojiṣṭhaḥ 352
+- ,, 5.19 abhīnovāja vayanteasya parisyasvānaḥ 369
+- śyāvāśvam ekā. 6. 1 parityaṃharya dviryapañca indrāyasoma 373
+- ,, ahī. 4.16 somāḥpavante tepūtāsaḥ suṣvāṇāsaḥ 442
+- ,, ,, 4.19 pavasvavāja tvāṃrihantiṣī tvaṃdyāṃcamahi 444
+- satra. 5.13 sutāsomadhu indurindrāya sahasradhāraḥ 525
+- śyenaḥ kṣudra. 3.18 govitpava tvaṃnṛcakṣāḥ īśānāimā 592
+- śvetam daśa. 3 .3 abhipravaḥ śatānīkeva 45
+- saṃva. 6.19 indrakratuṃna mānoajñātā 287
+- ,, ekā. 1. 2 ānoviśvāsu tvaṃdātāprathama 311
+- ,, ,, 1. 4 svādoritthā tāasyapṛśa tāasyanamasā 312
+- ,, ,, 5.10 imāutvā ayaṃsahasra 366
+- ,, ,, 8.12 tadidāsa vāvṛdhānaḥ tvekratumapi 401
+- ,, kṣudra. 1. 3 induraśvaḥ 565
+- ,, ,, 1. 7 purojitī 566
+- 1. 8 utsodevaḥ 567
+- śyaitanaudhasam ,, 1.11 abhipravaḥ śatānī 567
+- śrāyantīyam daśa. 10. 9 śrāyantaiva alarṣirā 196
+- ,, prāya. 3. 7 pavasvavā 562
+- ,, kṣudra. 5. 7 acchānaḥ agnisūnum 605
+- śrudhyam daśa. 11. 5 upoṣujā tamidvardhantu arṣānasso 205
+- , saṃva. 6. 14 prāṇāśiśuḥ 280
+- , ,, 6.20 indramaccha ayaṃbharāya asyedindraḥ 288
+- , ,, 7.20 taṃvassakhāyaḥ 298
+- ,, ,, 8. 4 somaḥ punāna dhībhirmṛja asarjikala 299
+- ,, ekā. 2.11 nadaṃvaoda 325
+- ,, ,, 3. 7 agnevāja saīdhānaḥ kṣaporājan 339
+- ,, ,, 5. 5 prāṇāśiśuḥ upatritasya trīṇitrita 360
+- ,, ,, 5.14 gomannai sanoharī sanemitva 368
+- , satra. 1. 2 taṃvassakhā saṃvatsai ayaṃdakṣā 477
+- ,, ,, 3. 5 uṣastacci uṣoadyeha yuṃkṣvāhivā 500
+- ,, ,, 3. 6 aśvināva ehadevāḥ yāvitthā 501
+- ,, ,, 3.13 pavasvadeva tavadrapsā ānassutā 509
+- ,, prāya. 2.14 enāvoa sayojate 554
+- ,, ,, 2.15 pratyuada udusriyāḥ 554
+- ,, ,, 2.16 imāuvām yuvaṃcitram 555
+- ,, ,, 2.19 agneviva juṣṭohidūtaḥ 556
+- śrautakakṣam daśa. 2. 1 indrāyamadvane yasminviśvā trikadrukeṣu 23
+- ,, ahī 1. 1 panyaṃpanyama ehaharī pātāvṛtrahā 407
+- sañjayam daśa. 5.16 āteagnei āteagneṛ obhesuśca 106
+- satrāsāhīyam daśa. 4.12 punānoa āyonima nūnorayim 77
+- saṃva. 2.11 agniṃvova ayaṃyathā ayaṃviśvā 229
+- ' ', 5.12 uccātejā sanaindrā enāviśvā 270
+- ' ', 6. 9 asyapratnām ayaṃsūryaḥ ayaṃviśvāni 278
+- ' ', 7. 7 pavasvamadhu yasyatepītvā 293
+- ekā. 4. 1 pradhanvāsovi 348
+- 6.15 agnetvaṃnaḥ vasuragniḥ taṃtvāśoci 381
+- . 8. 4 tyamuvassa yudhmaṃsanta śikṣāṇai 397
+- 8. 9 vasurucaḥ 400
+- ' 8.17 yastemadaḥ jaghnirvṛtra samiśloa 404
+- ahī. 4. 9 pavasvadakṣa saṃdevaiśśo pavamānadhi 440
+- satra. 2.15 agnirmūrdhā īśiṣevāryahi udagneśucayaḥ 491
+- ' ,, 3.12 tvaṃhya3ṅgadai yenānavagvā 508
+- prāya. 1. 6 varivodhāta 540
+- sadoviśīyam ekā. 5.20 ānoviśvā tvaṃvātāpratha 372
+- 6.16 abhisomā taratsamu 381
+- ' ', 8.10 adhayadime 400
+- santani daśa. 5.10 asāvyaṃśuḥ śubhramandhaḥ ādīmaśvaṃna 100
+- 7. 1 vṛṣāpavasva taṃtyādhartā ayācittaḥ 139
+- saṃva. 3.13 arṣāsoma apsāindrā iṣaṃtokāya 250
+- ekā. 2. 7 abhisomā taratsamudram 420
+- ahī. 2.10 astāvima samindrorā 422
+- , satra. 1. 6 pavamānasya pavamānora pavamānasya 478
+- ', 4. 4 indromadā asihivīra yadudīrate 514
+- ,, 8. 7 vayaṃghatvāsu svarantitvā kaṇvebhirdhṛṣṇo 515
+- sapham daśa. 1. 9 pavasvamadhu yasyatepī 12
+- ', 2.15 ayāpavasva 36
+- saṃva. 6.13 abhidyumnam 280
+- ekā. 1. 9 paripratha 315
+- ', 3. 5 bhadrānoa 338
+- 5.13 āsotāpa sahasradhā 367
+- prāya. 1 . 2 upaśikṣā 539
+- ', 1 .14 sasunveyaḥ 545
+- samantam daśa 10.10 yataindra tvaṃhirādha 197
+- saṃva. 1. 2 punānasso duhānaū 225
+- samantam sava. 4. 5 mṛjyamānassu punānovāre 259
+- ,, 6. 3 parotoṣi nūnaṃpunā 276
+- ,, ekā. 2.18 pāhiviśva 332
+- 7.18 duhānaū 394
+- ,, ,, 8. 1 tavāhaṃso tavāhaṃna 395
+- ,, ahī. 7.15 imaṃstomam bharāmedhmam śakematvā 469
+- sampā saṃva 3.17 abhitriṣu śūragrāmaḥ urugavyu 253
+- ,, ,, 5. 5 indurvājī adhadhārayā abhivratā 267
+- saṃhitam daśa. 1. 8 svādiṣṭhayā rakṣohāvi varivodhā 11
+- 2.14 prasomāsaḥ 35
+- ,, saṃva. 6. 7 tisrovā abhibrahmī rāyassamu 278
+- ,, ,, 7 .6 parisvānaḥ tvaṃviprastvam tveviśvesa 293
+- ,, ekā. 3. 4 adābhyaṃ pu abhiprayāṃsi sāhvānviśvā 337
+- , ,, 4 9 yastemadaḥ jaghnirvṛtra saṃmiśloa 352
+- ,, ,, 5.12 pavamānoa pavamānarasa pavamānasyate 337
+- ,, prāya. 3. 1 acikradadvṛṣā girastai taṃtvāmadā 558
+- sahodairghatamasam kṣudra. 2. 1 pibāsoma yastemadaḥ bodhāsume 574
+- ,, ,, 2 .2 śrudhīhava nategiraḥ bhūrihite 574
+- ,, ,, ' 2.12 tavāhaṃso tavāhaṃna 581
+- ,, , 2.13 purojitī yodhārayā taṃduroṣam 581
+- sākamaśvam daśa. 1. 15 ehyūṣuva yatrakvacate nahitepūrta 17
+- ,, prāya. 2. 6 āyaṃpuram abhidvija ayaṃsahotā 550
+- ,, , 2. 7 agnetamadya adhāhyagne ebhirnoa 551
+- sādhyam saṃva 4 3 yajiṣṭhaṃtvā apāṃnapātam 258
+- sādhram daśa. 11. 2 parityaṃha dviryapañca indrāyaso 204
+- saṃva. 1.20 prasunvā ājāmira savīroda 233
+- ,, ahī. 5. 9 purojitī yodhārayā taṃduroṣa 448
+- ,, ,, 7.13 abhīnovā vayaṃteasya parisyasvā 468
+- ,, satra. 5.12 sutāsoma indurindrā sahasradhāraḥ 525
+- sāptamikamāyāsyam daśa. 7. 6 punānasso duhānaū 141
+- , ahī. 6.18 tavāhaṃso tavāhaṃnaktam 460
+- sāmarājam daśa. 10. 8 asāviso parjanyaḥpi kavirvedha 195
+- ,, kṣudra. 4. 5 akrāntsa matsivā mahattatso 595
+- sāmarājaṃsvāram saṃva 3 1 pavitraṃte tapoṣpavi arūrucadu 244
+- sāṃvarttam daśa. 9.12 endranoga abhihisa tvaṃhiśaśva 178
+- simānāṃniṣedhaḥ kṣudra. 4.20 asāviso parjanyaḥpi kavirvedhasyāḥ 602
+- sujñānam daśa. 3. 7 indramaccha 48
+- sujñānam saṃva. 1. 8 indramaccha ayaṃbharāya asyedindraḥ 227
+- ,, 1. 15 pavateharya 230
+- ,, 2.18 sakhāyaā samīvatsaṃna punātādakṣa 242
+- ,, 3. 9 somaḥ punānaḥ dhībhirmṛja asarjika 248
+- ,, 3. 20 prāṇāśiśuḥ upatrita trīṇitrita 255
+- ', 4.11 taṃvastakhā 263
+- ekā. 4.19 pavasvadevavī tavadrapsā ānassutā 357
+- surūpādyam daśa. 8. 17 pavasvadevaā pavamānani apaghnanpa 170
+- ahī. 2.11 yastemadaḥ jaghnirvṛtra saṃmiśloa 423
+- surūpottaram daśa. 9. 15 pavamānasya pavamānora pavamānavya 189
+- ekā. 4.17 yastemadaḥ jaghnirvṛtra saṃmiśloa 356
+- ,, 8. 13 rakṣohāvi 401
+- ahī. 1. 3 parisvānaḥ tvaṃviprastvam tveviśvesa 409
+- ', 3 .3 uccātejā sanaindrā enāviśvā 429
+- satra. 1. 18 vṛṣāpava taṃtvādhartā ayācittaḥ 483
+- saindhukṣitam daśa. 4. 20 agnivovṛ ayaṃyathā ayaṃviśvā 85
+- ekā. 6. 7 uccātejā sanaindrā enāviśvā 377
+- saindhukṣitamaṃḍam daśa 9.17 pavamānasya pavamānora pavamānavya 190
+- ahī 3. 19 tisrovācaḥ ābhibrahmī rāyassamu 435
+- ', 5.4 asāvyaṃśu śubhamandha; ādīmaśvam 446
+- ahī. 7. 1 pavasvadeva pavamānani apaghnanya 463
+- somasāma daśa. 2. 12 sutāindrā 34
+- ahī. 1. 13 prasomāsaḥ abhidroṇā sutāindrā 414
+- somasāma( satsandasyam) ekā. 6. 13 purojito yodhārayā taṃduroṣa 380
+- ahī. 7. 16 punānasso duhānaū 469
+- sauparṇaṃ 201
+- saubharam daśa 7. 8 vayamutvā upatvākarma 18
+- ekā. 1 . 14 śrāyantaha alarṣirā 316
+- ,, 8. 5 tavatyadi tavadyauri tvāṃ viṣṇurvṛ 398
+- ahī. 5.18 taṃgūrdhayā vibhūtirā 452
+- satra. 3. 19 taṃtemadam yenajyotī tadadyāci 513
+- prāya. 1. 4 taṃvodasma dyukṣaṃsudā 539
+- ', 2. 2 evāhyasi evārātiḥ moṣubrahme 548
+- saumitram daśa. 5. 17 indrāyasā tvamindrā viājam 108
+- daśa. 8. 3 adhvaryoa tavatyaindo divaḥpīyū 162
+- ahī. 2. 1 asyapratnā ayaṃ sūryaḥ ayaṃ viśvā 418
+- ,, 5.20 enāviśvā 452
+- satra. 5. 6 uccātejā sanaindrā enāviśvā 522
+- saumedham daśa. 2. 9 yogeyoge anupratnā āghāgama 29
+- sauśravasam daśa. 7.19 tvaṃnaindrā tvaṃhinaḥ tvāṃśuṣmi 151
+- satra. 1. 9 pavamānoa pavamānara pavamānasya 479
+- sauhaviṣam daśa. 7.15 pravājya savājya prasomayā 148
+- sraugmatam ahī. 7. 6 āteagne, āteagne, obhesuścandra 465
+- svaḥpṛṣṭham daśa. 4.11 tavāhaṃso tavāhaṃ na 76
+- ahī. 6. 4 prahinvānaḥ 454
+- svarṇidhanaṃ sauhaviṣam ahī. 1.4 paripradha evāmṛtā indrasteso 409
+- svāraṃ kautsam ahī. 7.19 abhīnovā, vayaṃtea, parisyasvā 471
+- satra. 4.20 prasunvānā ājāmira savīrova 519
+- svāraṃtvāṣṭrī saṃva. 6. 8 sahasradhā 278
+- ahī. 4 1 sutāsoma indurindrā sahasradhāraḥ 435
+- kṣudra. 2.18 asāviso ātiṣṭha indramiddharī 583
+- svāraṃsauparṇam daśa. 10. 16 tvaṃhya3ṅga yenānavagvā 200
+- ekā. 1. 8 kayānaści kastvāsatyaḥ abhīṣuṇaḥ 314
+- ', 1. 10 uccātejā sanaindrā enāviśvā 315
+- ,, 4.15 vṛṣāpava taṃtvādhartā ayācittaḥ 355
+- ahī. 1. 16 uddhedabhi navayonava sanaindraḥ 416
+- hariśrīnidhanam daśa. 9.16 pavamānasya pavamānora pavamānasya 189
+- satra. 5. 1 vṛṣāpava taṃtvādhartā ayācittaḥ 520
+- hārāyaṇam daśa. 8.11 abhisomā taratsamudra 165
+- ekā. 3.18 śagdhyūṣuśa pauroaśvasya 347
+- satra. 1.14 prasomade āharyatoa 482
+- hārivarṇam daśa. 4. 6 taṃtemadam yenajyotī tadadyacitta 67
+- hāviṣkṛtam daśa. 10.15 tvasomāsi tvaṃsutoma tvaṃsuṣvāṇaḥ 200
+- ekā. 4 7 svādiṣṭhayā rakṣohāvi varivodhā 351
+- ahī. 3.12 parisvānaḥ tvaṃviprastvam tveviśvesa 432
+- hāviṣmatam daśa. 3. 5 yastemadaḥ jaghnirvṛtra saṃmiśloa 47
+- saṃva. 2. 1 vṛṣāpava taṃtvādhartā ayācittaḥ 234
+- ekā. 4. 8 asyapratnā ayaṃsūryaḥ ayaṃviśvā 352
+- ahī. 3. 8 parisvānaḥ tvaṃviprastvam tveviśve 431
+
+### Explanation
+
+Verse `9.4` completes the alphabetical *Ūhagāna* concordance from *pravadbhārgavam* (*daśa.* 7.7) to the final *ahī.* 3.8 entry (`p. 431`). Together, `9.2`–`9.4` enable a chanters' student or scholar to locate every ritual adaptation of a *Grāmageya* melody across the *Daśarātra*, *Saṃvatsara*, *Ekāha*, *Ahīna*, *Sattra*, *Prāyaścitta*, and *Kṣudra* liturgies along with its underlying *Uttarārcika* triplets (*tṛcas*).
+
+## Sources
+
+1. **Samaveda Samhita (Kauthuma Śākhā), Sanskrit text.** Sanskrit Wikisource edition, licensed under CC BY-SA 4.0. [Sanskrit Wikisource](https://sa.wikisource.org/wiki/%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%B5%E0%A5%87%E0%A4%A6%E0%A4%83/%E0%A4%95%E0%A5%8C%E0%A4%A5%E0%A5%81%E0%A4%AE%E0%A5%80%E0%A4%AF%E0%A4%BE/%E0%A4%B8%E0%A4%82%E0%A4%B9%E0%A4%BF%E0%A4%A4%E0%A4%BE); [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

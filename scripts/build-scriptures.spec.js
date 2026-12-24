@@ -27,15 +27,47 @@ describe('Scripture text and commentary release',()=>{
   for(const chapter of book.chapters)for(const verse of chapter.verses)expect(verse.transliteration).toBe(toIAST(verse.sanskrit));
   expect(book.chapters[0].verses[20].sanskrit.indexOf('अर्जुन उवाच')).toBeGreaterThan(book.chapters[0].verses[20].sanskrit.indexOf('हृषीकेशं'));
  });
- it('requires a contiguous prefix for staged drafts and a complete chapter for publication',()=>{
+ it('distinguishes approved excerpts from draft prefixes and requires an explicit boundary',()=>{
   const {chapter,source}=fixture();
   chapter.verses.push({...chapter.verses[0],number:2,id:'1.2'});
   source.data.draftThroughVerse=1;
   expect(compileCommentary(source,chapter,{draft:true}).verses.length).toBe(1);
-  assert.throws(()=>compileCommentary(source,chapter),/Only a draft/);
+  assert.throws(()=>compileCommentary(source,chapter),/draft verse limit/);
   assert.throws(()=>compileCommentary({...source,content:source.content.replace('## 1.1','## 1.2')},chapter,{draft:true}),/identifier/);
   delete source.data.draftThroughVerse;
   assert.throws(()=>compileCommentary(source,chapter,{draft:true}),/every verse/);
+  assert.throws(()=>compileCommentary(source,chapter),/every verse/);
+  source.data.publishedThroughVerse=1;
+  expect(compileCommentary(source,chapter).verses.length).toBe(1);
+  assert.throws(()=>compileCommentary(source,chapter,{draft:true}),/draftThroughVerse/);
+  assert.throws(()=>compileCommentary({...source,content:source.content.replace('## 1.1','## 1.2')},chapter),/identifier/);
+  for(const end of [0,-1,1.5,2,3,null]) {
+   source.data.publishedThroughVerse=end;
+   assert.throws(()=>compileCommentary(source,chapter),/boundary/);
+  }
+ });
+ it('publishes the approved opening while a longer review draft stays private',()=>{
+  const {source,output}=fixture();
+  const file=path.join(root,'content/scriptures/bhagavad-gita.json');
+  const book=JSON.parse(fs.readFileSync(file));
+  book.chapters[0].verses.push({number:2,text:'धर्मः'},{number:3,text:'अर्जुनः'});
+  write(file,JSON.stringify(book));
+  source.data.textSourceHash=readBooks(root)[0].chapters[0].textSourceHash;
+  const approved={...source.data,publishedThroughVerse:1};
+  const longer=source.content.replace('## Sources','## 1.2\n\n### Meaning\n\nDuty.\n\n### Explanation\n\nIn review.\n\n## Sources');
+  write(path.join(root,'content/articles/chapter-one.md'),matter.stringify(source.content,approved));
+  write(path.join(root,'content/drafts/articles/chapter-one.md'),matter.stringify(longer,{...source.data,draftThroughVerse:2}));
+  const read=file=>JSON.parse(fs.readFileSync(path.join(output,file)));
+  writeScriptures(root,output);
+  expect(read('scripture-commentary/bhagavad-gita/1.json').verses.length).toBe(1);
+  expect(read('scripture-drafts/bhagavad-gita/1.json').verses.length).toBe(2);
+  writeScriptures(root,output,{includeDrafts:false});
+  expect(read('scriptures.json')[0].englishCommentaryChapters).toEqual([1]);
+  expect(read('scriptures/bhagavad-gita/1.json').verses.length).toBe(3);
+  expect(read('scripture-commentary/bhagavad-gita/1.json').verses.length).toBe(1);
+  expect(read('scripture-drafts.json')).toEqual({});
+  const translated={data:{...approved,publishedThroughVerse:2},content:longer};
+  expect(translationProblems({data:approved,content:source.content},translated,readBooks(root)[0].chapters[0])).toContain('verse range changed');
  });
  it('preserves parva and adhyaya references across Mahabharata chapter batches',()=>{
   const text=JSON.parse(fs.readFileSync(path.join(repo,'content/scriptures/mahabharata.json'),'utf8'));
@@ -55,8 +87,8 @@ describe('Scripture text and commentary release',()=>{
   const first=JSON.parse(fs.readFileSync(path.join(output,'scriptures/mahabharata/batch-1.json')))[0];
   expect(first.verses[14].id).toBe('1.1.15');
   expect(first.verses[14].sanskrit).toContain('सौतिरुवाच');
-  const draft=matter.read(path.join(repo,'content/drafts/articles/mahabharata-chapter-01.md'));
-  expect(compileCommentary(draft,first,{draft:true}).verses.length).toBe(draft.data.draftThroughVerse);
+  const approved=matter.read(path.join(repo,'content/articles/mahabharata-chapter-01.md'));
+  expect(compileCommentary(approved,first).verses.length).toBe(approved.data.publishedThroughVerse ?? first.verses.length);
  });
  it('keeps the Panchatantra frame, prose and five books in reading order',()=>{
   const {chapters}=readBooks(repo).find(book=>book.slug==='panchatantra');

@@ -3,7 +3,7 @@ title: "Mahabharata — Sauti in the Forest of Naimisha"
 excerpt: "The sages ask a traveller where he has been. His reply takes them from a king’s snake sacrifice to the battlefield of the Kurus and back to the first light of creation."
 scriptureChapterFor: mahabharata
 chapter: 1
-draftThroughVerse: 62
+publishedThroughVerse: 62
 tags: [Scriptures, Mahabharata, Adi Parva, Vyasa]
 textSourceHash: f4b4ebf54b443693bb899bbfaa4d29e6c598720639211a2531aae3a8c50b5b22
 ---

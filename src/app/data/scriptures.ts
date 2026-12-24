@@ -52,8 +52,8 @@ export const scriptureBooks: readonly ScriptureCatalogEntry[] = [{
   searchAliases: ['Mahābhārata', 'Mahabharat', 'महाभारत', 'Mahabharatam'],
   categories: ['Epic Poetry', 'Religious / Spiritual'],
   shortDescription: 'The Pandavas and Kauravas fight for the Kuru throne. The war at Kurukshetra tests the limits of duty and kinship.',
-  shareImage: 'assets/media/images/bhagavad-gita-krishna-arjuna.jpg',
-  imageAlt: 'Krishna teaching Arjuna on their chariot at Kurukshetra.',
+  shareImage: 'assets/media/images/mahabharata-kurukshetra.jpg',
+  imageAlt: 'A war elephant and two armies facing each other at Kurukshetra.',
   originalTitle: 'महाभारतम्',
   englishChapterTitles: [],
 }, {

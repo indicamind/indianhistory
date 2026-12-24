@@ -1,19 +1,19 @@
 # Sanskrit works to consider for the Scriptures reader
 
-This tracker covers **one work in progress and 320 other candidates**. The [scripture collection](../content/scriptures/) now includes the Mahābhārata. It includes sacred texts, commentaries and distinct recensions, followed by literature and technical works in keeping with the reader’s coverage of Kalidasa, fables and mathematics. It is a selection from multiple traditions. No single list covers every Sanskrit manuscript.
+The catalogue lists **321 works**, including the Mahābhārata, now in the [scripture collection](../content/scriptures/). It includes sacred texts, commentaries and distinct recensions, followed by literature and technical works in keeping with the reader’s coverage of Kalidasa, fables and mathematics. It is a selection from multiple traditions. No single list covers every Sanskrit manuscript.
 
 ## Work in progress
 
-**Mahābhārata** · [Sanskrit source in the repository](../content/scriptures/mahabharata.json) · [English draft](../content/drafts/articles/mahabharata-chapter-01.md) · [Source and numbering notes](../content/scriptures/README.md#mahabharata)
+**Mahābhārata** · [Sanskrit source in the repository](../content/scriptures/mahabharata.json) · [English translation](../content/articles/mahabharata-chapter-01.md) · [Source and numbering notes](../content/scriptures/README.md#mahabharata)
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
-- [x] Draft the opening of the Ādi Parva, 1.1.1–1.1.62, in English. Preview at `/scriptures/mahabharata/1?dev=true&lang=en`.
-- [ ] **Resume at 1.1.63.** Finish the opening chapter through reader passage 300. Check unclear readings against a second Sanskrit witness before English approval.
+- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.1.62. Read it at `/scriptures/mahabharata/1?lang=en`.
+- [ ] **Resume at 1.1.63.** Finish the opening chapter through reader passage 300. Check unclear readings against a second Sanskrit witness as work continues.
 - [ ] Continue the original English translation through the remaining chapters of the Ādi Parva and then parvas 2–18. Keep the English in review until approved.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
 
-| Parva | Chapters included | Unresolved chapter numbers | English draft |
+| Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
 | 1. Ādi | 260 | — | 1.1.1–1.1.62 |
 | 2. Sabhā | 103 | — | Pending |
@@ -33,6 +33,18 @@ This tracker covers **one work in progress and 320 other candidates**. The [scri
 | 16. Mausala | 9 | — | Pending |
 | 17. Mahāprasthānika | 3 | — | Pending |
 | 18. Svargārohaṇa | 6 | — | Pending |
+
+## English translations in the Ramayana collection
+
+| Work | English available | Next step |
+| --- | --- | --- |
+| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | The first sarga of Bālakāṇḍa, 1.1.1–1.1.100, has a new English translation and notes. Read at `/scriptures/valmiki-ramayana/1?lang=en`. | **Resume at 1.2.1**, reader passage 1.101. Continue in a review copy through all 2,265 passages of the first kāṇḍa. The seven kāṇḍas contain 23,592 passages. |
+| [Tulsidas Ramcharitmanas](../content/articles/ramcharitmanas-chapter-01.md) · Awadhi | The English translation covers all 2,247 passages in the seven kāṇḍas of this edition. Read at `/scriptures/ramcharitmanas/1?lang=en` and choose a kāṇḍa. | All seven kāṇḍas are available. Passage counts and source hashes have been checked. |
+
+## Other completed English translations
+
+- [Panchatantra](../content/articles/panchatantra-chapter-01.md) covers the frame story and five tantras in 2,131 passages.
+- [Raghuvamsa](../content/articles/raghuvamsa-chapter-01.md) covers all 19 cantos in 1,570 verses.
 
 ## Suggested next works
 

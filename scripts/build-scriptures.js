@@ -27,10 +27,13 @@ function compileCommentary(source, chapter, { draft = false } = {}) {
   const introHtml = marked.parser(blocks.shift().tokens);
   const sources = blocks.pop();
   assert(sources && !/^\d+(?:\.\d+)+$/.test(sources.heading), 'Scripture commentary needs final Sources');
-  const end = source.data.draftThroughVerse;
+  // An approved excerpt and a work-in-progress prefix must be explicitly distinguished.
+  const { draftThroughVerse, publishedThroughVerse } = source.data;
+  assert(draft || draftThroughVerse === undefined, 'A draft verse limit cannot be published');
+  assert(!draft || publishedThroughVerse === undefined, 'Use draftThroughVerse for a partial review draft');
+  const end = draft ? draftThroughVerse : publishedThroughVerse;
   if (end !== undefined) {
-    assert(draft && Number.isInteger(end) && end > 0 && end < chapter.verses.length,
-      'Only a draft can cover part of a chapter');
+    assert(Number.isInteger(end) && end > 0 && end < chapter.verses.length, 'Invalid scripture excerpt boundary');
   }
   assert.equal(blocks.length, end ?? chapter.verses.length, 'Scripture commentary must explain every verse in this chapter');
   const verses = blocks.map((block, i) => {
@@ -51,6 +54,7 @@ function translationProblems(source, translation, chapter) {
   if (!translation) return ['missing'];
   const problems = [];
   if (translation.data.sourceHash !== sourceHash(source)) problems.push('stale');
+  if (translation.data.publishedThroughVerse !== source.data.publishedThroughVerse) problems.push('verse range changed');
   if (translation.content.trim() === source.content.trim()) problems.push('English content copied');
   if (translation.data.title === source.data.title && translation.data.excerpt === source.data.excerpt) problems.push('untranslated metadata');
   if (JSON.stringify(translation.data.tags || []) !== JSON.stringify(source.data.tags || []) && (translation.data.tags || []).length !== (source.data.tags || []).length) problems.push('tags changed');

@@ -18,7 +18,9 @@ The 18 parvas contain 2,306 chapter texts in this import. The [work tracker](../
 
 The transcription removes navigation, chapter summaries, source tables, footnotes and colophons, normalizes punctuation and spacing, and joins speaker labels to their passages. Bracketed ellipses mark damaged text. The source still contains transcription errors and inconsistent numbering. A passage can be a prose section or a verse. The visible reference gives the Wikisource parva and chapter followed by the reader’s sequential passage number. When the source row number differs, `sourceNumber` records it in the source JSON. Compare the Sanskrit itself when citing another edition.
 
-Routes and progress records use a continuous chapter number. Keep these identifiers stable when filling gaps. The build groups up to 24 chapters per asset for search. Commentary manuscripts use the full visible reference, such as `## 1.1.15`. A partial English draft must set `draftThroughVerse` to its last consecutive passage and include a meaning and an explanation for every passage from 1 through that number. Remove the field once the chapter is complete. A partial draft cannot be published.
+Routes and progress records use a continuous chapter number. Keep these identifiers stable when filling gaps. The build groups up to 24 chapters per asset for search. Commentary manuscripts use the full visible reference, such as `## 1.1.15`. A partial English draft uses `draftThroughVerse` to mark its last consecutive passage. On explicit approval of an excerpt, move the manuscript to `content/articles/` and change that field to `publishedThroughVerse`. Both forms require a meaning and an explanation for every passage from 1 through the stated limit. The original text remains visible beyond the limit. Remove the field once the chapter is complete.
+
+To extend an approved excerpt, copy it to `content/drafts/articles/` with the same filename and use `draftThroughVerse` in that copy. The normal reader keeps the approved excerpt while English dev mode shows the longer draft. Localized releases must match the approved source range.
 
 ## Panchatantra
 
@@ -32,7 +34,13 @@ Chapter 1 contains the Kathāmukha. Chapters 2 through 6 contain the five tantra
 
 The reader follows the primary numbering, omits starred and lettered variants, collapses duplicate text in cantos 8 and 11 and prints 9.65 once. The comparison restores verses 4.52, 16.14 and 16.15, the exchanged endings of 1.90 and 1.91, and missing or repeated lines elsewhere. Spacing, punctuation, damaged characters and transcription errors have been corrected. IAST is derived from the displayed text.
 
-The English drafts for both works are under `content/drafts/articles/`. Use the chapter routes `/scriptures/panchatantra/1?dev=true&lang=en` and `/scriptures/raghuvamsa/1?dev=true&lang=en` for review. The [catalogue of further Sanskrit works](../../docs/sanskrit-works-catalogue.md) records possible additions and overlaps with current texts.
+The English translations of all six Panchatantra chapters and all nineteen Raghuvamsa cantos are under `content/articles/`. Read them at `/scriptures/panchatantra/1?lang=en` and `/scriptures/raghuvamsa/1?lang=en`. The [catalogue of further Sanskrit works](../../docs/sanskrit-works-catalogue.md) records possible additions and overlaps with current texts.
+
+## Ramayana collection
+
+The English translation of Valmiki’s opening sarga, Bala Kanda 1.1.1–1.1.100, appears in `valmiki-ramayana-chapter-01.md`. The reader treats an entire kanda as one chapter. The next verse, 1.2.1, has reader ID `1.101`. Keep the Devanagari text’s printed sarga and verse numbers intact.
+
+All seven `ramcharitmanas-chapter-*.md` manuscripts cover the Awadhi text of Tulsidas in this collection. Each numbered passage can contain several lines or stanzas. The seven chapters contain 760, 664, 98, 61, 121, 273 and 270 passages respectively.
 
 ## English commentary workflow
 

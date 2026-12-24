@@ -45,6 +45,7 @@ const DYNAMIC_COPY = [
   'Categories', 'Religious / Spiritual', 'Vedas', 'Mathematics', 'Astronomy',
   'Fables', 'A monkey offers a jamun fruit to a crocodile.',
   'Some chapters are missing. References give the book, chapter and passage.',
+  'A war elephant and two armies facing each other at Kurukshetra.',
   'Parva', 'Epic Poetry', 'King Dilipa offers grass to the cow Nandini.',
   'The reader numbers prose passages and verses together. The Sanskrit text retains the original verse numbers.',
   'The Frame Story', 'The Loss of Friends', 'Gaining Friends', 'Crows and Owls',

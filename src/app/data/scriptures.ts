@@ -3,6 +3,7 @@ import { VedaId, VedicLayer } from './vedas';
 export interface ScriptureCatalogEntry {
   slug: string;
   name: string;
+  searchAliases?: readonly string[];
   categories: readonly string[];
   collection?: 'ramayana' | 'upanishads' | 'puranas';
   veda?: VedaId;
@@ -45,6 +46,33 @@ export const scriptureBooks: readonly ScriptureCatalogEntry[] = [{
     'The Distinction Between the Three Kinds of Faith',
     'The Yoga of Liberation and Renunciation',
   ],
+}, {
+  slug: 'panchatantra',
+  name: 'Panchatantra',
+  searchAliases: ['Pañcatantra', 'पंचतंत्र'],
+  categories: ['Fables'],
+  shortDescription: 'Vishnu Sharma teaches three princes about friendship, rivalry and sound judgment through animal fables.',
+  shareImage: 'assets/media/images/panchatantra-monkey-crocodile.jpg',
+  imageAlt: 'A monkey offers a jamun fruit to a crocodile.',
+  originalTitle: 'पञ्चतन्त्रम्',
+  englishChapterTitles: [
+    'The Frame Story',
+    'The Loss of Friends',
+    'Gaining Friends',
+    'Crows and Owls',
+    'Losing What Was Gained',
+    'Acting Without Thinking',
+  ],
+}, {
+  slug: 'raghuvamsa',
+  name: 'Raghuvamsa',
+  searchAliases: ['Raghuvaṃśa', 'Raghuvansha', 'Raghuvamsha', 'Raghuvansham', 'Raghuvamsham', 'Raghvamsa', 'रघुवंश'],
+  categories: ['Epic Poetry'],
+  shortDescription: 'Kalidasa’s epic poem traces the kings of Raghu’s dynasty from Dilipa to Agnivarna.',
+  shareImage: 'assets/media/images/raghuvamsa-dilipa-nandini.jpg',
+  imageAlt: 'King Dilipa offers grass to the cow Nandini.',
+  originalTitle: 'रघुवंशम्',
+  englishChapterTitles: [],
 }, {
   slug: 'brahmasphutasiddhanta',
   name: 'Brahmasphutasiddhanta',

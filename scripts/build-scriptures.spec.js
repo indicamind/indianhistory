@@ -27,6 +27,33 @@ describe('Scripture text and commentary release',()=>{
   for(const chapter of book.chapters)for(const verse of chapter.verses)expect(verse.transliteration).toBe(toIAST(verse.sanskrit));
   expect(book.chapters[0].verses[20].sanskrit.indexOf('अर्जुन उवाच')).toBeGreaterThan(book.chapters[0].verses[20].sanskrit.indexOf('हृषीकेशं'));
  });
+ it('keeps the Panchatantra frame, prose and five books in reading order',()=>{
+  const {chapters}=readBooks(repo).find(book=>book.slug==='panchatantra');
+  expect(chapters.map(c=>c.transliteration)).toEqual([
+    'kathāmukham','mitrabhedaḥ','mitrasamprāptiḥ','kākolūkīyam','labdhapraṇāśam','aparīkṣitakārakam',
+  ]);
+  expect(chapters.map(c=>c.verses.length)).toEqual([19,801,344,445,247,275]);
+  expect(chapters[0].verses.map(v=>v.sanskrit).join(' ')).toContain('विष्णुशर्मा');
+  expect(chapters[4].verses.map(v=>v.sanskrit).join(' ')).toContain('रक्तमुखो');
+  expect(chapters[5].verses.at(-1).sanskrit).toContain('समाप्तं चेदं पञ्चतन्त्रकं');
+  for(const chapter of chapters)for(const verse of chapter.verses){
+    assert(!/सम्पाद्यताम्|टिप्पणी|पञ्च_|�|[a-zA-Z]/.test(verse.sanskrit));
+    expect(verse.transliteration).toBe(toIAST(verse.sanskrit));
+  }
+ });
+ it('keeps all nineteen Raghuvamsa cantos and their verse references in sequence',()=>{
+  const {chapters}=readBooks(repo).find(book=>book.slug==='raghuvamsa');
+  expect(chapters.map(c=>c.verses.length)).toEqual([95,75,70,88,76,86,71,95,82,87,93,104,79,87,103,88,81,53,57]);
+  expect(chapters[0].verses[0].sanskrit).toContain('वागर्थाविव');
+  expect(chapters[0].verses[89].sanskrit).toContain('सायं');
+  expect(chapters[3].verses[51].sanskrit).toContain('असह्यविक्रमः');
+  expect(chapters[15].verses[13].sanskrit).toContain('क्रीडामयूरा');
+  expect(chapters[15].verses[14].sanskrit).toContain('सोपानमार्गेषु');
+  for(const chapter of chapters)for(const verse of chapter.verses){
+    assert(!/ॐ|्ऽ|�|[a-zA-Zë*]/.test(verse.sanskrit));
+    expect(verse.transliteration.endsWith('|| '+verse.id+' ||')).toBeTruthy();
+  }
+ });
  it('retains the Sanskrit words restored during the complete chapter review',()=>{
   const chapters=readBooks(repo).find(b=>b.slug==='bhagavad-gita').chapters;
   const verse=(chapter,number)=>chapters[chapter-1].verses[number-1];

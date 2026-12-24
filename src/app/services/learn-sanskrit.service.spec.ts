@@ -7,7 +7,7 @@ import { DevModeService } from './dev-mode.service';
 import { LearnSanskritService } from './learn-sanskrit.service';
 
 describe('Sanskrit reader draft visibility and request lifetime', () => {
-  function fixture(language = 'en', dev = false, offline = false) {
+  function fixture(language = 'en', dev = false) {
     const mode = signal(dev);
     const events = new Subject<NavigationEnd>();
     const calls: string[] = [];
@@ -17,7 +17,7 @@ describe('Sanskrit reader draft visibility and request lifetime', () => {
         calls.push(url);
         const response = new Subject<any>(); requests.set(url, response); return response;
       } } },
-      { provide: LocaleService, useValue: { language, offline, generatedAssetsBase: '/assets/generated/' } },
+      { provide: LocaleService, useValue: { language, generatedAssetsBase: '/assets/generated/' } },
       { provide: DevModeService, useValue: { isDevMode: mode } },
       { provide: Router, useValue: { events } },
     ] });
@@ -28,7 +28,6 @@ describe('Sanskrit reader draft visibility and request lifetime', () => {
     expect(fixture('en', true).calls).toEqual(['/assets/generated/learn-sanskrit-drafts.json']);
     expect(fixture('en', false).calls).toEqual(['/assets/generated/learn-sanskrit.json']);
     expect(fixture('hi', true).calls).toEqual(['/assets/generated/hi/learn-sanskrit.json']);
-    expect(fixture('en', true, true).calls).toEqual(['/assets/generated/learn-sanskrit.json']);
   });
   it('does not revive a draft response after leaving dev mode and avoids redundant lesson requests', async () => {
     const { reader, calls, requests, mode, navigate } = fixture('en', true);

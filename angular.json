@@ -81,61 +81,6 @@
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
-            },
-            "offline": {
-              "browser": "src/offline/main.ts",
-              "index": {
-                "input": "src/offline/index.html",
-                "output": "newtab.html"
-              },
-              "outputPath": "chrome-extension/.build/app",
-              "outputHashing": "all",
-              "sourceMap": false,
-              "optimization": {
-                "scripts": true,
-                "styles": {
-                  "minify": true,
-                  "inlineCritical": false
-                },
-                "fonts": false
-              },
-              "assets": [
-                {
-                  "glob": "**/*",
-                  "input": "public"
-                },
-                {
-                  "glob": "**/*",
-                  "input": "src/assets",
-                  "output": "/assets",
-                  "ignore": [
-                    "generated/**"
-                  ]
-                },
-                {
-                  "glob": "**/*",
-                  "input": "chrome-extension/.build/generated",
-                  "output": "/assets/generated",
-                  "ignore": [
-                    "**/*draft*",
-                    "**/*draft*/**"
-                  ]
-                }
-              ],
-              "fileReplacements": [
-                {
-                  "replace": "src/app/config/firebase.config.ts",
-                  "with": "src/offline/firebase.config.ts"
-                },
-                {
-                  "replace": "src/app/services/page-view-client.ts",
-                  "with": "src/offline/disabled-clients.ts"
-                },
-                {
-                  "replace": "src/app/services/article-reaction-client.ts",
-                  "with": "src/offline/disabled-clients.ts"
-                }
-              ]
             }
           },
           "defaultConfiguration": "production"

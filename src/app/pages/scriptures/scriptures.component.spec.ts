@@ -24,7 +24,7 @@ describe('Scripture verse navigation',()=>{
     const injector=Injector.create({providers:[
       {provide:DOCUMENT,useValue:doc},{provide:DestroyRef,useValue:{onDestroy:()=>()=>{}}},
       {provide:ViewportScroller,useValue:{scrollToAnchor:(id:string)=>anchors.push(id)}},
-      {provide:LocaleService,useValue:{language:'en',offline:false}},
+      {provide:LocaleService,useValue:{language:'en'}},
       {provide:DevModeService,useValue:{isDevMode:signal(false)}},
       {provide:ScripturesService,useValue:dataService},
       ScriptureProgressService,

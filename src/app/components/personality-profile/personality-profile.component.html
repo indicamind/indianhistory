@@ -60,10 +60,10 @@
         @if (story.imageCredits?.length || profile()?.image) {
           <div class="chapter-prose story-image-credits"><h3>{{ locale.translate('Image credits') }}</h3><ol>
             @if (profile()?.image; as image) {
-              <li>@if (locale.offline) { {{ image.alt }} } @else { <a [href]="image.sourceUrl" target="_blank" rel="noopener noreferrer">{{ image.alt }}</a> } · {{ image.author }} · @if (!locale.offline && image.licenseUrl) { <a [href]="image.licenseUrl" target="_blank" rel="noopener noreferrer">{{ image.license }}</a> } @else { {{ image.license }} }</li>
+              <li><a [href]="image.sourceUrl" target="_blank" rel="noopener noreferrer">{{ image.alt }}</a> · {{ image.author }} · @if (image.licenseUrl) { <a [href]="image.licenseUrl" target="_blank" rel="noopener noreferrer">{{ image.license }}</a> } @else { {{ image.license }} }</li>
             }
             @for (credit of story.imageCredits || []; track credit.file) {
-              <li>@if (locale.offline) { {{ credit.caption }} } @else { <a [href]="credit.sourceUrl" target="_blank" rel="noopener noreferrer">{{ credit.caption }}</a> } · {{ credit.author }} · @if (!locale.offline && credit.licenseUrl) { <a [href]="credit.licenseUrl" target="_blank" rel="noopener noreferrer">{{ credit.license }}</a> } @else { {{ credit.license === 'Public domain' ? locale.translate('Public domain') : credit.license }} } @if (credit.modifications) { · {{ locale.translate(credit.modifications) }} }</li>
+              <li><a [href]="credit.sourceUrl" target="_blank" rel="noopener noreferrer">{{ credit.caption }}</a> · {{ credit.author }} · @if (credit.licenseUrl) { <a [href]="credit.licenseUrl" target="_blank" rel="noopener noreferrer">{{ credit.license }}</a> } @else { {{ credit.license === 'Public domain' ? locale.translate('Public domain') : credit.license }} } @if (credit.modifications) { · {{ locale.translate(credit.modifications) }} }</li>
             }
           </ol></div>
         }
@@ -113,8 +113,8 @@
       <h2 id="profile-sources-title">{{ locale.translate('Sources') }}</h2>
       <ul>
         @if (details.article; as article) { <li><a [routerLink]="['/article', article.slug]" [queryParams]="articleParams()" queryParamsHandling="replace">{{ article.title }}</a></li> }
-        @for (source of details.sources; track source.url) { <li>@if (locale.offline) { <span>{{ source.author }}</span> } @else { <a [href]="source.url" target="_blank" rel="noopener noreferrer">{{ source.author }} ↗</a> }</li> }
-        @if (details.image; as image) { <li>{{ image.author }} · @if (!locale.offline && image.licenseUrl) { <a [href]="image.licenseUrl" target="_blank" rel="noopener noreferrer">{{ image.license }}</a> } @else { <span>{{ image.license }}</span> } · @if (locale.offline) { <span>{{ locale.translate('Image credits') }}</span> } @else { <a [href]="image.sourceUrl" target="_blank" rel="noopener noreferrer">{{ locale.translate('Image credits') }} ↗</a> }</li> }
+        @for (source of details.sources; track source.url) { <li><a [href]="source.url" target="_blank" rel="noopener noreferrer">{{ source.author }} ↗</a></li> }
+        @if (details.image; as image) { <li>{{ image.author }} · @if (image.licenseUrl) { <a [href]="image.licenseUrl" target="_blank" rel="noopener noreferrer">{{ image.license }}</a> } @else { <span>{{ image.license }}</span> } · <a [href]="image.sourceUrl" target="_blank" rel="noopener noreferrer">{{ locale.translate('Image credits') }} ↗</a></li> }
       </ul>
     </footer>
     }

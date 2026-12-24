@@ -54,6 +54,20 @@ describe('PeriodsService', () => {
     expect((await service.searchAll('गीता')).some(hit=>hit.kind==='scripture')).toBeTruthy();
   });
 
+  it('finds the Panchatantra reader by its Sanskrit and English titles', async () => {
+    for (const query of ['Panchatantra', 'Pañcatantra', 'पञ्चतन्त्रम्', 'पंचतंत्र']) {
+      const hit = (await service.searchAll(query)).find(item => item.kind === 'scripture');
+      expect(hit?.routerLink).toEqual(['/scriptures', 'panchatantra']);
+    }
+  });
+
+  it('finds Raghuvamsa by its Sanskrit title and alternate romanizations', async () => {
+    for (const query of ['Raghuvamsa', 'Raghuvaṃśa', 'Raghuvansham', 'रघुवंशम्', 'Raghvamsa']) {
+      const hit = (await service.searchAll(query)).find(item => item.kind === 'scripture');
+      expect(hit?.routerLink).toEqual(['/scriptures', 'raghuvamsa']);
+    }
+  });
+
   it('aggregates subtheme articles and blogs into their parent without duplicates or sibling memberships', async () => {
     const article = { slug: 'nazi-record', title: 'Nazi record', themes: ['antisemitism', 'national-socialist-antisemitism'], tags: [] } as any;
     const blog = { slug: 'soviet-record', themes: ['international-socialist-antisemitism'], tags: [] } as any;

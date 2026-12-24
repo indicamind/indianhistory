@@ -61,7 +61,7 @@ export class SearchComponent implements OnInit {
   readonly results = signal<SearchResult[]>([]);
   readonly filteredResults = computed(() => this.results().filter(result =>
     (this.devMode.isDevMode() || result.kind !== 'book' || !result.affiliatePending)
-    && (!result.draft || (this.devMode.isDevMode() && this.locale.language==='en' && !this.locale.offline)) && this.matchesFilter(result)
+    && (!result.draft || (this.devMode.isDevMode() && this.locale.language==='en')) && this.matchesFilter(result)
   ));
   readonly loading = signal(true);
   readonly searched = signal(false);

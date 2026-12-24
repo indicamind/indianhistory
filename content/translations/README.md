@@ -46,7 +46,7 @@ The civilizational roots post belongs to `indus-valley` and `indigenous-aryanism
 
 ## Colonization theme timeline awaiting English approval
 
-The revised 140-bubble English timeline is under `content/drafts/articles/colonization-of-india-timeline.md` and can be reviewed at `/theme/colonization-of-india?lang=en&dev=true`. Its `themeStoryFor` metadata identifies an inline theme narrative, rather than a standalone article. It is excluded from normal views, translated previews and the offline extension. English approval must precede complete translations of the narrative, chapter dates, image captions, alt text and sources into all 33 editions. Theme stories use the same source and chapter hash checks and all-language release gate as personality timelines. See `content/drafts/colonization-theme-review.md` for scope and verification.
+The revised 140-bubble English timeline is under `content/drafts/articles/colonization-of-india-timeline.md` and can be reviewed at `/theme/colonization-of-india?lang=en&dev=true`. Its `themeStoryFor` metadata identifies an inline theme narrative, rather than a standalone article. It is excluded from normal views and translated previews. English approval must precede complete translations of the narrative, chapter dates, image captions, alt text and sources into all 33 editions. Theme stories use the same source and chapter hash checks and all-language release gate as personality timelines. See `content/drafts/colonization-theme-review.md` for scope and verification.
 
 ## Personality life timelines approved on 2026-11-12
 
@@ -70,9 +70,7 @@ English chapter dates, qualifiers, identifiers and article memberships.
 
 Each timeline is published only after **all 33 translations** pass its shared
 validation. While a timeline is incomplete, approved English and complete localized translations can
-be reviewed with `?dev=true&lang=<code>` on the personality page. Pending dev previews
-are excluded from the offline extension in every language; the released original
-versions are included. Unapproved English
+be reviewed with `?dev=true&lang=<code>` on the personality page. Unapproved English
 rewrites still follow the separate draft approval workflow.
 
 `npm run check-translations` validates existing translations and reports missing
@@ -115,13 +113,13 @@ credits, local WebP/JPEG assets and the image viewer also work offline. See the
 
 The new `veer-savarkar` profile has its name, date range, summary and portrait alt text authored in all 33 translation editions. All 576 required site strings remain complete. The detailed English timeline has **85 illustrated bubbles** and **32 numbered source records**, under `content/drafts/articles/veer-savarkar-life-story.md`. Review it at `/personality/veer-savarkar?dev=true&lang=en`.
 
-The narrative, chapter dates, image descriptions and source notes await explicit English approval before translation or publication. They are excluded from normal and localized views and the offline extension; the translated catalogue entry and historical portrait are available independently. The existing 462 approved personality timeline translations remain unchanged. See the [Savarkar review notes](../drafts/savarkar-personality-review.md) for coverage and provenance.
+The narrative, chapter dates, image descriptions and source notes await explicit English approval before translation or publication. They are excluded from normal and localized views; the translated catalogue entry and historical portrait are available independently. The existing 462 approved personality timeline translations remain unchanged. See the [Savarkar review notes](../drafts/savarkar-personality-review.md) for coverage and provenance.
 
 ## Indian Scriptures reader, 26 November 2026
 
 The `/scriptures` library starts with the Bhagavad Gita. Its complete 18-chapter Sanskrit source and directly generated IAST transliteration are available independently of commentary. The selected source includes Arjuna’s opening question as 13.1 and therefore has 701 numbered verses; the edition note is localized and displayed in Sources. All 30 new library, reader, search and source-interface strings are directly authored in all 33 translation editions, bringing required site strings to 576. Original Sanskrit and its transliteration remain unchanged when the site language changes.
 
-Following the user’s choice to complete English Chapters 2–18 before translating, all 18 chapters now have original English meanings and detailed explanations for all 701 numbered verses. The user explicitly approved the complete English text on 26 November 2026. The approved manuscripts are `content/articles/bhagavad-gita-chapter-01.md` through `bhagavad-gita-chapter-18.md`, moved unchanged from drafts and identified by `scriptureChapterFor` and `chapter`. At the user’s subsequent request, English is published independently at `/scriptures/bhagavad-gita/<chapter>?lang=en` in normal web and offline readers. Translated views retain the complete source text and localized preparation note until the translation gate passes. This is not a release of translated commentary.
+Following the user’s choice to complete English Chapters 2–18 before translating, all 18 chapters now have original English meanings and detailed explanations for all 701 numbered verses. The user explicitly approved the complete English text on 26 November 2026. The approved manuscripts are `content/articles/bhagavad-gita-chapter-01.md` through `bhagavad-gita-chapter-18.md`, moved unchanged from drafts and identified by `scriptureChapterFor` and `chapter`. At the user’s subsequent request, English is published independently at `/scriptures/bhagavad-gita/<chapter>?lang=en` in the web reader. Translated views retain the complete source text and localized preparation note until the translation gate passes. This is not a release of translated commentary.
 
 The user approved the direct-explanation revision on 26 November 2026 and requested removal of the existing non-English Gita commentary. All 77 translation files were deleted; the revised English is the published source. Do not restart Gita commentary translation without a new request. Other translated articles, blogs and interface dictionaries remain unchanged.
 
@@ -131,7 +129,7 @@ See [source and authoring notes](../scriptures/README.md) and [the complete Engl
 
 The Gita reading interface now uses flowing verse cards with previous/next arrows on their left and right edges, touch swipes, and a chapter/verse progress bar. Its four additional navigation strings are authored in all 33 translation editions (580 required site strings). Sanskrit, IAST and the English commentary text remain unchanged.
 
-The Gita reader now has a direct verse grid and full-text verse search across all 18 chapters. The shared site search links to exact verses too. Search covers Devanagari, IAST (with or without diacritics), verse references and available commentary in the selected language; approved English commentary is searchable in normal English web and offline readers; unfinished translations remain gated. The four new search labels are authored in all 33 translation editions; the obsolete “Go to verse” label is no longer required, bringing the current interface gate to 583 strings.
+The Gita reader now has a direct verse grid and full-text verse search across all 18 chapters. The shared site search links to exact verses too. Search covers Devanagari, IAST (with or without diacritics), verse references and available commentary in the selected language; approved English commentary is searchable in the English web reader; unfinished translations remain gated. The four new search labels are authored in all 33 translation editions; the obsolete “Go to verse” label is no longer required, bringing the current interface gate to 583 strings.
 
 ## Gita commentary translation progress
 

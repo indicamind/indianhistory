@@ -122,7 +122,7 @@ export class ScripturesComponent {
   readonly chapterBooks=computed(()=>gitaBooksForSlot((this.chapter()?.number??1)-1));
   readonly commentary=computed(()=>{
     const text=this.chapter()?.commentary;
-    return text && (text.draft || text.preview) && (!this.devMode.isDevMode() || this.locale.offline || this.locale.language!=='en') ? undefined : text;
+    return text && (text.draft || text.preview) && (!this.devMode.isDevMode() || this.locale.language!=='en') ? undefined : text;
   });
   readonly loading=signal(true);
   readonly failed=signal(false);

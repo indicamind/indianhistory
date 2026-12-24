@@ -69,13 +69,13 @@ export class BlogDetailComponent implements OnInit {
       }) : undefined;
       this.backRoute.set(section?.route || ['/blogs']);
       this.backText.set(section ? `${this.locale.translate('← Back to')} ${section.name}` : this.locale.translate('← Back to blogs'));
-      const html = post ? localizeContentLinks(post.html, this.locale.language, post.draft, this.locale.basePath, this.locale.offline) : null;
+      const html = post ? localizeContentLinks(post.html, this.locale.language, post.draft, this.locale.basePath) : null;
       this.html.set(html ? this.sanitizer.bypassSecurityTrustHtml(this.imageButtons(html)) : null);
       if (post) {
         const offsets = post.bookInsertionOffsets ?? [post.html.length, post.html.length];
         const boundaries = [0, ...offsets, post.html.length];
         this.htmlParts.set(boundaries.slice(1).map((end, index) => this.sanitizer.bypassSecurityTrustHtml(this.imageButtons(
-          localizeContentLinks(post.html.slice(boundaries[index], end), this.locale.language, post.draft, this.locale.basePath, this.locale.offline)
+          localizeContentLinks(post.html.slice(boundaries[index], end), this.locale.language, post.draft, this.locale.basePath)
         ))));
       } else {
         this.htmlParts.set([]);

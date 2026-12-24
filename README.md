@@ -36,25 +36,6 @@ npm run build
 
 This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
 
-Every `npm run build` also creates the complete **offline Chrome extension**,
-automatically through `postbuild`. Clicking its toolbar icon opens the bundled
-reader in a tab; Chrome's normal new-tab page stays unchanged.
-
-- `chrome-extension/dist/india-history-new-tab/` — loadable extension.
-- `chrome-extension/dist/india-history-new-tab.zip` — packaged extension.
-
-The extension bundles the application, all published articles and blogs in
-every released language, search indexes, book metadata, and images. It reads
-from its own installed files and makes no HTTP(S) requests. Ads, remote font
-loading, analytics, backend clients, and outbound link navigation are excluded.
-Unpublished drafts are not included. A content change reaches the offline reader
-when a rebuilt extension is installed or reloaded; deploying the website does
-not change an already installed offline package.
-
-See [Chrome extension setup](chrome-extension/README.md) for installation and
-standalone builds. Keep this automatic offline package in the build lifecycle.
-
-
 Article feedback uses App Check protected Firebase functions and build-time totals;
 see [article reactions](docs/article-reactions.md) for storage, local previews,
 retrieval, and deployment details.
@@ -99,8 +80,7 @@ optional related article slugs. The build writes these separately to
 page with `?dev=true&lang=en`, without creating a separate biography route.
 Bubble IDs remain stable when rewriting or adding moments. Article links return
 readers to the originating bubble. Keep historical uncertainty and source
-citations in the short writeups; never truncate or clamp them in the UI. The
-installed offline reader excludes unapproved stories.
+citations in the short writeups; never truncate or clamp them in the UI.
 
 ## Running unit tests
 

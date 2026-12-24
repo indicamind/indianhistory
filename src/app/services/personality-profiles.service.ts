@@ -52,7 +52,7 @@ export class PersonalityProfilesService {
       `${this.locale.generatedAssetsBase}${language}personality-profiles.json`
     )).catch(error => { this.request = undefined; throw error; });
     const profile = (await this.request)[slug];
-    if (!profile || !this.devMode.isDevMode() || this.locale.offline) return profile;
+    if (!profile || !this.devMode.isDevMode()) return profile;
     this.draftRequest ??= firstValueFrom(this.http.get<Record<string, PersonalityLifeStory>>(
       `${this.locale.generatedAssetsBase}${language}personality-story-drafts.json`
     )).catch(() => ({}));

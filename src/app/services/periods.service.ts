@@ -461,7 +461,7 @@ export class PeriodsService {
 
     for (const book of scriptureBooks) {
       const name = this.locale.translate(book.name), description = this.locale.translate(book.shortDescription);
-      if (`${book.slug} ${book.name} ${book.originalTitle} ${name} ${description}`.toLowerCase().includes(q)) results.push({
+      if ([book.slug, book.name, book.originalTitle, name, description, ...(book.searchAliases ?? [])].join(' ').toLowerCase().includes(q)) results.push({
         kind: 'scripture', slug: book.slug, title: name, excerpt: description,
         routerLink: ['/scriptures', book.slug], kindLabel: this.locale.translate('Scripture'),
         queryParams: {lang: this.locale.language},

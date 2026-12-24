@@ -6,11 +6,11 @@ import { LocaleService } from '../i18n/locale.service';
 import { DevModeService } from './dev-mode.service';
 
 describe('Personality story approval gate', () => {
-  function setup(language = 'en', dev = false, offline = false) {
+  function setup(language = 'en', dev = false) {
     const requested: string[] = [];
     const mode = signal(dev);
     const injector = Injector.create({providers: [
-      {provide: LocaleService, useValue: {language, offline, generatedAssetsBase: '/assets/generated/'}},
+      {provide: LocaleService, useValue: {language, generatedAssetsBase: '/assets/generated/'}},
       {provide: DevModeService, useValue: {isDevMode: mode}},
       {provide: HttpClient, useValue: {get: (url: string) => {
         requested.push(url);
@@ -49,9 +49,4 @@ describe('Personality story approval gate', () => {
     expect(requested).toEqual(['/assets/generated/fr/personality-profiles.json', '/assets/generated/fr/personality-story-drafts.json']);
   });
 
-  it('does not load review drafts in the offline extension even when dev mode is requested', async () => {
-    const {service, requested} = setup('en', true, true);
-    expect((await service.get('ashoka'))?.story).toBeUndefined();
-    expect(requested).toEqual(['/assets/generated/personality-profiles.json']);
-  });
 });

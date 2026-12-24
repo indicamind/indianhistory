@@ -25,7 +25,7 @@ export class ScriptureSearchService {
   private readonly dev=inject(DevModeService);
   private readonly document=inject(DOCUMENT);
   private readonly indexes=new Map<string,Promise<IndexedVerse[]>>();
-  private allowDrafts(): boolean {return this.locale.language==='en' && !this.locale.offline && this.dev.isDevMode();}
+  private allowDrafts(): boolean {return this.locale.language==='en' && this.dev.isDevMode();}
   private key(): string {return this.allowDrafts()?'review':'published';}
   private text(html: string): string {
     const element=this.document.createElement('div');element.innerHTML=html;

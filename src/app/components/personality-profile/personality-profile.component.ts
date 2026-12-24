@@ -34,7 +34,7 @@ export class PersonalityProfileComponent implements OnChanges {
     const profile = this.kind === 'theme' ? this.profileOverride
       : await this.profiles.get(this.personality.slug).catch(() => undefined);
     if (profile?.story) {
-      const html = (source: string) => localizeContentLinks(source, this.locale.language, !!profile.story?.draft, this.locale.basePath, this.locale.offline);
+      const html = (source: string) => localizeContentLinks(source, this.locale.language, !!profile.story?.draft, this.locale.basePath);
       profile.story = { ...profile.story, introHtml: html(profile.story.introHtml), sourcesHtml: html(profile.story.sourcesHtml),
         chapters: profile.story.chapters.map(chapter => ({ ...chapter, html: html(chapter.html) })) };
     }

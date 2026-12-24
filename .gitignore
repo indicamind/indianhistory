@@ -32,8 +32,6 @@ yarn-error.log
 
 # Miscellaneous
 /.angular/cache
-/chrome-extension/.build/
-/chrome-extension/dist/
 .sass-cache/
 /connect.lock
 /coverage

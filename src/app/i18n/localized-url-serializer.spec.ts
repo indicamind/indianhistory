@@ -14,13 +14,12 @@ describe('Localized content URLs', () => {
     expect(installed.serialize(installed.parse('/article/ashoka-edicts?lang=hi'))).toBe('/hi/article/ashoka-edicts');
   });
 
-  it('preserves scripture chapters and verse anchors through language switching, including offline', () => {
+  it('preserves scripture chapters and verse anchors through language switching', () => {
     for (const {code} of LANGUAGES) {
       const prefix=code==='en'?'':'/'+code;
       const url=`${prefix}/scriptures/bhagavad-gita/2?dev=true#verse-2-47`;
       expect(serializer.serialize(serializer.parse(url))).toBe(url);
       expect(languageAtLocation(new URL('https://example.com'+url))).toBe(code);
-      expect(languageAtLocation(new URL('chrome-extension://reader/newtab.html#'+url))).toBe(code);
     }
     expect(localizedContentUrl('/scriptures/bhagavad-gita/2#verse-2-47','te')).toBe('/te/scriptures/bhagavad-gita/2#verse-2-47');
     expect(localizedContentUrl('/scriptures','hi')).toBe('/hi/scriptures');
@@ -64,19 +63,5 @@ describe('Localized content URLs', () => {
     expect(localizeContentLinks(html, 'hi', false, '/history/')).toContain('href="/history/hi/article/ashoka-edicts#sources"');
   });
 
-  it('detects offline language prefixes and queries independently of the new-tab filename', () => {
-    expect(languageAtLocation(new URL('chrome-extension://reader/newtab.html?lang=en#/ar/article/ashoka-edicts'))).toBe('ar');
-    expect(languageAtLocation(new URL('chrome-extension://reader/newtab.html#/search?lang=hi&q=Ashoka'))).toBe('hi');
-    expect(languageAtLocation(new URL('chrome-extension://reader/newtab.html?lang=ta#/books'))).toBe('ta');
-    expect(languageAtLocation(new URL('chrome-extension://reader/newtab.html'))).toBe('en');
-  });
 
-  it('keeps offline Markdown navigation in the bundled new-tab document', () => {
-    const html = '<a href="/article/ashoka-edicts#sources">Guide</a> <a href="/theme/islamic-conquest-of-india">Theme</a> <a href="https://example.com/source">Source</a> <a href="/assets/image.jpg">Image</a>';
-    const offline = localizeContentLinks(html, 'hi', false, '/', true);
-    expect(offline).toContain('href="/newtab.html?lang=hi#/hi/article/ashoka-edicts#sources"');
-    expect(offline).toContain('href="/newtab.html?lang=hi#/theme/islamic-conquest-of-india?lang=hi"');
-    expect(offline).toContain('href="https://example.com/source"');
-    expect(offline).toContain('href="/assets/image.jpg"');
-  });
 });

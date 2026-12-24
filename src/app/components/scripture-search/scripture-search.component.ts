@@ -17,7 +17,7 @@ export class ScriptureSearchComponent {
   readonly failed=signal(false);
   private readonly hits=signal<ScriptureVerseHit[]>([]);
   readonly limit=signal(20);
-  readonly results=computed(()=>this.hits().filter(hit=>!hit.draft || (this.dev.isDevMode()&&this.locale.language==='en'&&!this.locale.offline)));
+  readonly results=computed(()=>this.hits().filter(hit=>!hit.draft || (this.dev.isDevMode()&&this.locale.language==='en')));
   private generation=0;
   constructor(){
     effect(cleanup=>{

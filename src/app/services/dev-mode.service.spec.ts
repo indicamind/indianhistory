@@ -57,19 +57,6 @@ describe('DevModeService', () => {
     expect(service.isDevMode()).toBeFalsy();
   });
 
-  it('keeps the offline reader in published mode despite URL, storage, and console requests', () => {
-    mockDocument.location.protocol = 'chrome-extension:';
-    mockDocument.location.search = '?dev=true';
-    sessionStorage.setItem('ih_dev_mode', 'true');
-    let navigated = false;
-    mockRouter.navigate = () => { navigated = true; return Promise.resolve(true); };
-    service = createService();
-    expect(service.isDevMode()).toBeFalsy();
-    mockWindow.setDevMode(true);
-    expect(service.isDevMode()).toBeFalsy();
-    expect(navigated).toBeFalsy();
-    sessionStorage.removeItem('ih_dev_mode');
-  });
 
   it('should update dev mode and navigate with query parameters when setDevMode is called', () => {
     let navigatedOptions: any = null;

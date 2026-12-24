@@ -96,7 +96,7 @@ export class LearnSanskritComponent {
   }
 
   t(key: string): string { return this.copy()[key] ?? ''; }
-  html(value?: string): string { return localizeContentLinks(value ?? '', this.locale.language, !!this.service.course()?.draft, this.locale.basePath, this.locale.offline); }
+  html(value?: string): string { return localizeContentLinks(value ?? '', this.locale.language, !!this.service.course()?.draft, this.locale.basePath); }
   private normalize(value: string): string { return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').trim().toLowerCase().replace(/[-–—]/g, ' '); }
   isStudied(lesson: SanskritLesson): boolean { return !!lesson.sourceHash && this.studied()[lesson.id] === lesson.sourceHash; }
   isExpanded(id: string): boolean { return !!this.query().trim() || (this.expanded()[id] ?? id === this.resumeModule()?.id); }

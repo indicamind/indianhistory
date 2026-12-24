@@ -30,9 +30,7 @@
         }
         <p class="review-summary">{{ review()!.summary }}</p>
         @if (book()!.affiliateUrl || book()!.amazonUrl) {
-          @if (!locale.offline) {
-            <a class="btn btn-primary" [href]="book()!.affiliateUrl || book()!.amazonUrl" target="_blank" [attr.rel]="book()!.affiliateUrl ? 'sponsored noopener' : 'noopener'">{{ locale.translate('View on Amazon.in') }} →</a>
-          }
+          <a class="btn btn-primary" [href]="book()!.affiliateUrl || book()!.amazonUrl" target="_blank" [attr.rel]="book()!.affiliateUrl ? 'sponsored noopener' : 'noopener'">{{ locale.translate('View on Amazon.in') }} →</a>
         }
       </div>
     </header>

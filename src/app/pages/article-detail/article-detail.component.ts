@@ -130,13 +130,13 @@ export class ArticleDetailComponent implements OnInit {
     ) ? null : loaded;
     this.article.set(found);
     this.html.set(
-      found ? this.sanitizer.bypassSecurityTrustHtml(localizeContentLinks(found.html, this.locale.language, !!found.draft, this.locale.basePath, this.locale.offline)) : null
+      found ? this.sanitizer.bypassSecurityTrustHtml(localizeContentLinks(found.html, this.locale.language, !!found.draft, this.locale.basePath)) : null
     );
     if (found) {
       const offsets = found.bookInsertionOffsets ?? [found.html.length, found.html.length];
       const boundaries = [0, ...offsets, found.html.length];
       this.htmlParts.set(boundaries.slice(1).map((end, index) => this.sanitizer.bypassSecurityTrustHtml(
-        localizeContentLinks(found.html.slice(boundaries[index], end), this.locale.language, !!found.draft, this.locale.basePath, this.locale.offline)
+        localizeContentLinks(found.html.slice(boundaries[index], end), this.locale.language, !!found.draft, this.locale.basePath)
       )));
     } else {
       this.htmlParts.set([]);

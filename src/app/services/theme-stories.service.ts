@@ -26,7 +26,7 @@ export class ThemeStoriesService {
 
   async get(slug: string): Promise<PersonalityProfile | undefined> {
     const released = (await this.load('theme-stories'))[slug];
-    if (!this.dev.isDevMode() || this.locale.offline) return released;
+    if (!this.dev.isDevMode()) return released;
     const preview = (await this.load('theme-story-drafts'))[slug];
     return preview?.story && (!preview.story.draft || this.locale.language === 'en') ? preview : released;
   }

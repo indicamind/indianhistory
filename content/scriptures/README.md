@@ -8,7 +8,21 @@ The source records its upstream SHA-256 and each local correction. These include
 
 This edition has 701 numbered verses, including Arjuna’s question at 13.1; Chapter 13 consequently has 35 verses. This convention is retained and explained in the reader’s Sources. Other editions omit or leave that opening question unnumbered. Do not silently shift verse numbers when comparing commentaries.
 
-The small discovery catalogue is `src/app/data/scriptures.ts`. Library listings, navigation, site search and chapter fetching share it. Chapter bodies are emitted by `scripts/build-scriptures.js` as separate local JSON assets. A reader loads the index and chosen chapter, not the entire work. The offline package contains every chapter.
+The small discovery catalogue is `src/app/data/scriptures.ts`. Library listings, navigation, site search and chapter fetching share it. Chapter bodies are emitted by `scripts/build-scriptures.js` as separate local JSON assets. A reader loads the index and chosen chapter, not the entire work.
+
+## Panchatantra
+
+`panchatantra.json` combines the [Sanskrit Wikisource transcription](https://sa.wikisource.org/wiki/पञ्चतन्त्रम्) by Sanskrit Wikisource contributors, under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Its `revisions` map records the 25 source pages in reading order. To inspect a revision, append its number to `https://sa.wikisource.org/w/index.php?oldid=`.
+
+Chapter 1 contains the Kathāmukha. Chapters 2 through 6 contain the five tantras. The reader assigns sequential passage IDs to prose and verse together for navigation, bookmarks and search. Numbers printed in the Sanskrit belong to the transcription, including its gaps and repeated numbers. The adaptation removes wiki navigation, illustrations, editorial cross-references and markup, normalizes spacing and danda punctuation, and drops the repeated `पञ्च_` prefix from verse references. The transliteration follows the displayed Sanskrit.
+
+## Raghuvamsa
+
+`raghuvamsa.json` contains the 19 cantos of Kalidasa’s poem in 1,570 numbered verses. It adapts the [Sanskrit Wikisource text](https://sa.wikisource.org/wiki/रघुवंशम्) and the [edition with Mallinatha’s Sanjivini](https://sa.wikisource.org/wiki/रघुवंशम्_(सञ्जीविनीव्याख्यासमेतम्)) by Sanskrit Wikisource contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The revision map pairs the two source pages for each canto. The second edition supplies readings for the poem. The commentary itself is excluded.
+
+The reader follows the primary numbering, omits starred and lettered variants, collapses duplicate text in cantos 8 and 11 and prints 9.65 once. The comparison restores verses 4.52, 16.14 and 16.15, the exchanged endings of 1.90 and 1.91, and missing or repeated lines elsewhere. Spacing, punctuation, damaged characters and transcription errors have been corrected. IAST is derived from the displayed text.
+
+The English drafts for both works are under `content/drafts/articles/`. Use the chapter routes `/scriptures/panchatantra/1?dev=true&lang=en` and `/scriptures/raghuvamsa/1?dev=true&lang=en` for review. The [catalogue of further Sanskrit works](../../docs/sanskrit-works-catalogue.md) records possible additions and overlaps with current texts.
 
 ## English commentary workflow
 
@@ -24,6 +38,6 @@ Explanations should stay close to the verse’s stated meaning, terms and argume
 
 On explicit English approval, move the source to `content/articles/`. For subsequently requested translations, author the complete text in `content/translations/<language>/articles/` using the same filename. Retain identifiers, `chapter`, `textSourceHash`, verse headings, citations and source URLs. Set `sourceHash` to SHA-256 of `JSON.stringify({title, excerpt, body: content.trim()})` from the approved English source. Translate all prose and metadata, including the two section headings.
 
-Approved English commentary is published immediately in normal English web and offline readers. `englishCommentaryChapters` records its availability independently of `commentaryChapters`, which retains the existing gate requiring all 33 valid translations before localized commentary is released. Pending localized pages do not fetch or fall back to English explanations. Unapproved drafts can shadow the published English only in English web dev mode; a revision never replaces the public approved source until approved. The offline build bundles the released English, removes draft indices and commentary draft files, and disables outbound source navigation.
+Approved English commentary is published immediately in the English web reader. `englishCommentaryChapters` records its availability independently of `commentaryChapters`, which retains the existing gate requiring all 33 valid translations before localized commentary is released. Pending localized pages do not fetch or fall back to English explanations. Unapproved drafts can shadow the published English only in English web dev mode; a revision never replaces the public approved source until approved.
 
-Use `npm test`, `npm run check-translations` and the full root `npm run build`. Changes to routing or extension packaging require an installed-extension check in an isolated browser profile with networking disabled. Verify original text, IAST, chapter and verse navigation, language changes, draft isolation, and sources in both web and offline readers.
+Use `npm test`, `npm run check-translations` and the full root `npm run build`. Verify original text, IAST, chapter and verse navigation, language changes, draft isolation, and sources in the web reader.

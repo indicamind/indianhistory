@@ -26,7 +26,7 @@ export class LearnSanskritService {
   }
 
   async load(): Promise<void> {
-    const draft = this.dev.isDevMode() && this.locale.language === 'en' && !this.locale.offline;
+    const draft = this.dev.isDevMode() && this.locale.language === 'en';
     if (draft === this.draftMode && !this.failed()) return;
     this.draftMode = draft;
     const generation = ++this.generation;

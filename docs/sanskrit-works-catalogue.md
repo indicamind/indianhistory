@@ -34,6 +34,22 @@ The catalogue lists **321 works**, including the Mahābhārata, now in the [scri
 | 17. Mahāprasthānika | 3 | — | Pending |
 | 18. Svargārohaṇa | 6 | — | Pending |
 
+## English translations in the four Vedas
+
+The [reader catalogue](../src/app/data/scriptures.ts) groups 30 works under the Rigveda, Yajurveda, Samaveda and Atharvaveda. All 30 have English readings available without dev mode. Across those works, 13,822 of 37,315 indexed entries have English meanings and explanations. These counts include headings, fragments and editorial references. A single entry can also contain many verses. The separate Vedāṅga and Upaveda collections are outside these counts.
+
+| Work | English entries | Next passage |
+| --- | ---: | --- |
+| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 110 of 10,552 | Maṇḍala 1, hymn 12, verse 1 (reader entry 1.111). Continue through maṇḍala 10. |
+| [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-01.md) | 505 of 5,619 | Book 2. Books 1 and 15–17 are available. Finish books 2–14 and 18–20. Check the verse boundaries in book 11, currently stored as one entry. |
+| [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-06.md) | 386 of 2,686 | Section 7, the first of 34 remaining sections. |
+| [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 134 of 5,771 | Reader entry 1.135, the reference for section 3. Preserve the parallel recension references. |
+| Other 26 works | 12,687 of 12,687 | Audit source completeness before describing any edition as a complete Sanskrit text. |
+
+- [x] Move the completed English readings for the four Vedas out of preview. Check the Sanskrit source hashes and the order of entries.
+- [ ] Translate the remaining 23,493 indexed entries in the four works above.
+- [ ] Obtain the underlying Sanskrit where the import contains only a contents list or excerpts. For example, the [Maitrāyaṇī Saṃhitā](../content/scriptures/maitrayani-samhita.json) has just 54 section headings. The [Śatapatha Brāhmaṇa](../content/scriptures/shatapatha-brahmana.json) also preserves an index. Retain source attribution and existing references when expanding these texts, then translate the new passages.
+
 ## English translations in the Ramayana collection
 
 | Work | English available | Next step |

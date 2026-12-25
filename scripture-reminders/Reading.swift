@@ -1,4 +1,44 @@
+import CoreGraphics
 import Foundation
+
+// AppKit uses bottom-left origins for both the panel and screen rectangles.
+struct PanelLayout {
+    static let compactSize = CGSize(width: 232, height: 46)
+    static let minimum = CGSize(width: 400, height: 340)
+    static let border: CGFloat = 7
+
+    static func fit(_ size: CGSize, at frame: CGRect, in screen: CGRect) -> CGRect {
+        let width = min(size.width, screen.width), height = min(size.height, screen.height)
+        return CGRect(x: max(screen.minX, min(frame.maxX, screen.maxX) - width),
+                      y: max(screen.minY, min(frame.maxY, screen.maxY) - height),
+                      width: width, height: height)
+    }
+
+    struct Resize {
+        let frame: CGRect
+        let start: CGPoint
+        let left, right, top, bottom: Bool
+
+        init?(_ frame: CGRect, at point: CGPoint) {
+            self.frame = frame
+            start = point
+            left = point.x <= frame.minX + border
+            right = point.x >= frame.maxX - border
+            bottom = point.y <= frame.minY + border
+            top = point.y >= frame.maxY - border
+            if !(left || right || top || bottom) { return nil }
+        }
+
+        func target(_ point: CGPoint, in screen: CGRect) -> CGRect {
+            let dx = point.x - start.x, dy = point.y - start.y
+            let x0 = left ? min(frame.maxX - minimum.width, max(screen.minX, frame.minX + dx)) : frame.minX
+            let x1 = right ? max(frame.minX + minimum.width, min(screen.maxX, frame.maxX + dx)) : frame.maxX
+            let y0 = bottom ? min(frame.maxY - minimum.height, max(screen.minY, frame.minY + dy)) : frame.minY
+            let y1 = top ? max(frame.minY + minimum.height, min(screen.maxY, frame.maxY + dy)) : frame.maxY
+            return CGRect(x: x0, y: y0, width: x1 - x0, height: y1 - y0)
+        }
+    }
+}
 
 struct WordMeaning: Decodable {
     let text, roman, meaning: String

@@ -21,7 +21,9 @@ The original text is always visible. Transliteration, English translation, word 
 | Snooze | Show the same pending passage after 5, 10, 15, 30 or 60 active minutes. |
 | Repeat book | Restart at the beginning after the final passage. With repeat disabled, reminders stop at the end of the book. |
 
-Drag anywhere on the panel to move it, including the text and buttons. Hold Shift while dragging to select text. Scroll with the trackpad or mouse wheel.
+Drag an edge or corner to resize the panel. To move it, drag an empty space such as the gap between the title and the buttons. The pointer changes to an open hand over a movable area. Drag directly over the passage to select text. Scroll with the trackpad or mouse wheel.
+
+Click **−** to minimize the panel to a floating rectangle. Drag the empty space between the title and the expand button to move it. Click the diagonal arrows to restore the panel to its previous size at the new location. Minimizing keeps the passage open and pauses the reminder countdown. It also preserves unsaved settings.
 
 The timer waits while a panel is open and pauses during quiet hours, screen lock, sleep or a user switch. Quiet hours use local time and can cross midnight. Locking the screen hides a pending passage without marking it read. The app keeps one reading session active per macOS user.
 

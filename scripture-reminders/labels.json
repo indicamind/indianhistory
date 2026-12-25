@@ -41,7 +41,9 @@
     "Drag to move": "खिसकाने के लिए खींचें",
     "Passages with English": "अंग्रेज़ी अनुवाद वाले अंश",
     "Word meanings": "शब्दार्थ",
-    "Words matched": "मिले हुए शब्द"
+    "Words matched": "मिले हुए शब्द",
+    "Minimize": "छोटा करें",
+    "Restore": "मूल आकार में लौटाएँ"
   },
   "bn": {
     "Scripture Reminders": "গ্রন্থ পাঠের স্মারক",
@@ -85,7 +87,9 @@
     "Drag to move": "সরাতে টানুন",
     "Passages with English": "ইংরেজি অনুবাদসহ অংশ",
     "Word meanings": "শব্দার্থ",
-    "Words matched": "মিল পাওয়া শব্দ"
+    "Words matched": "মিল পাওয়া শব্দ",
+    "Minimize": "ছোট করুন",
+    "Restore": "আগের আকারে ফেরান"
   },
   "ta": {
     "Scripture Reminders": "நூல் வாசிப்பு நினைவூட்டல்",
@@ -129,7 +133,9 @@
     "Drag to move": "நகர்த்த இழுக்கவும்",
     "Passages with English": "ஆங்கில மொழிபெயர்ப்புள்ள பகுதிகள்",
     "Word meanings": "சொற்பொருள்",
-    "Words matched": "பொருந்திய சொற்கள்"
+    "Words matched": "பொருந்திய சொற்கள்",
+    "Minimize": "சிறிதாக்கு",
+    "Restore": "முந்தைய அளவுக்கு மீட்டமை"
   },
   "te": {
     "Scripture Reminders": "గ్రంథ పఠన గుర్తింపులు",
@@ -173,7 +179,9 @@
     "Drag to move": "తరలించడానికి లాగండి",
     "Passages with English": "ఆంగ్ల అనువాదం ఉన్న భాగాలు",
     "Word meanings": "పదాల అర్థాలు",
-    "Words matched": "సరిపోలిన పదాలు"
+    "Words matched": "సరిపోలిన పదాలు",
+    "Minimize": "చిన్నదిగా చేయండి",
+    "Restore": "మునుపటి పరిమాణానికి మార్చండి"
   },
   "mr": {
     "Scripture Reminders": "ग्रंथवाचन स्मरण",
@@ -217,7 +225,9 @@
     "Drag to move": "हलवण्यासाठी ओढा",
     "Passages with English": "इंग्रजी अनुवाद असलेले उतारे",
     "Word meanings": "शब्दार्थ",
-    "Words matched": "जुळलेले शब्द"
+    "Words matched": "जुळलेले शब्द",
+    "Minimize": "लहान करा",
+    "Restore": "मूळ आकारात आणा"
   },
   "ur": {
     "Scripture Reminders": "مطالعے کی یاد دہانی",
@@ -261,7 +271,9 @@
     "Drag to move": "منتقل کرنے کے لیے کھینچیں",
     "Passages with English": "انگریزی ترجمے والے اقتباسات",
     "Word meanings": "الفاظ کے معنی",
-    "Words matched": "ملنے والے الفاظ"
+    "Words matched": "ملنے والے الفاظ",
+    "Minimize": "چھوٹا کریں",
+    "Restore": "پچھلا سائز بحال کریں"
   },
   "gu": {
     "Scripture Reminders": "ગ્રંથ વાંચન સ્મરણ",
@@ -305,7 +317,9 @@
     "Drag to move": "ખસેડવા માટે ખેંચો",
     "Passages with English": "અંગ્રેજી અનુવાદ ધરાવતા અંશો",
     "Word meanings": "શબ્દાર્થ",
-    "Words matched": "મેળ ખાતા શબ્દો"
+    "Words matched": "મેળ ખાતા શબ્દો",
+    "Minimize": "નાનું કરો",
+    "Restore": "મૂળ કદમાં પાછું લાવો"
   },
   "kn": {
     "Scripture Reminders": "ಗ್ರಂಥ ಓದಿನ ಜ್ಞಾಪನೆ",
@@ -349,7 +363,9 @@
     "Drag to move": "ಸರಿಸಲು ಎಳೆಯಿರಿ",
     "Passages with English": "ಇಂಗ್ಲಿಷ್ ಅನುವಾದವಿರುವ ಭಾಗಗಳು",
     "Word meanings": "ಪದಗಳ ಅರ್ಥ",
-    "Words matched": "ಹೊಂದಿದ ಪದಗಳು"
+    "Words matched": "ಹೊಂದಿದ ಪದಗಳು",
+    "Minimize": "ಚಿಕ್ಕದಾಗಿಸಿ",
+    "Restore": "ಹಿಂದಿನ ಗಾತ್ರಕ್ಕೆ ಮರಳಿಸಿ"
   },
   "ml": {
     "Scripture Reminders": "ഗ്രന്ഥവായന ഓർമ്മപ്പെടുത്തൽ",
@@ -393,7 +409,9 @@
     "Drag to move": "നീക്കാൻ വലിക്കുക",
     "Passages with English": "ഇംഗ്ലീഷ് പരിഭാഷയുള്ള ഭാഗങ്ങൾ",
     "Word meanings": "വാക്കുകളുടെ അർത്ഥം",
-    "Words matched": "പൊരുത്തപ്പെട്ട വാക്കുകൾ"
+    "Words matched": "പൊരുത്തപ്പെട്ട വാക്കുകൾ",
+    "Minimize": "ചെറുതാക്കുക",
+    "Restore": "പഴയ വലുപ്പത്തിലാക്കുക"
   },
   "pa": {
     "Scripture Reminders": "ਗ੍ਰੰਥ ਪੜ੍ਹਨ ਦੀ ਯਾਦ",
@@ -437,7 +455,9 @@
     "Drag to move": "ਹਿਲਾਉਣ ਲਈ ਖਿੱਚੋ",
     "Passages with English": "ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਵਾਲੇ ਅੰਸ਼",
     "Word meanings": "ਸ਼ਬਦਾਂ ਦੇ ਅਰਥ",
-    "Words matched": "ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ"
+    "Words matched": "ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ",
+    "Minimize": "ਛੋਟਾ ਕਰੋ",
+    "Restore": "ਪਹਿਲੇ ਆਕਾਰ ਵਿੱਚ ਲਿਆਓ"
   },
   "or": {
     "Scripture Reminders": "ଗ୍ରନ୍ଥ ପଠନ ସ୍ମାରକ",
@@ -481,7 +501,9 @@
     "Drag to move": "ଘୁଞ୍ଚାଇବାକୁ ଟାଣନ୍ତୁ",
     "Passages with English": "ଇଂରାଜୀ ଅନୁବାଦ ଥିବା ଅଂଶ",
     "Word meanings": "ଶବ୍ଦାର୍ଥ",
-    "Words matched": "ମେଳ ଖାଇଥିବା ଶବ୍ଦ"
+    "Words matched": "ମେଳ ଖାଇଥିବା ଶବ୍ଦ",
+    "Minimize": "ଛୋଟ କରନ୍ତୁ",
+    "Restore": "ପୂର୍ବ ଆକାରକୁ ଫେରାନ୍ତୁ"
   },
   "sa": {
     "Scripture Reminders": "ग्रन्थपठनस्मारणम्",
@@ -525,7 +547,9 @@
     "Drag to move": "स्थानान्तरणाय आकर्षयतु",
     "Passages with English": "आङ्ग्लानुवादयुक्ताः अंशाः",
     "Word meanings": "शब्दार्थाः",
-    "Words matched": "लब्धाः शब्दाः"
+    "Words matched": "लब्धाः शब्दाः",
+    "Minimize": "लघु कुरुत",
+    "Restore": "पूर्वपरिमाणं पुनः स्थापयत"
   },
   "ne": {
     "Scripture Reminders": "ग्रन्थ पठन सम्झना",
@@ -569,7 +593,9 @@
     "Drag to move": "सार्न तान्नुहोस्",
     "Passages with English": "अङ्ग्रेजी अनुवाद भएका अंशहरू",
     "Word meanings": "शब्दार्थ",
-    "Words matched": "मिलेका शब्दहरू"
+    "Words matched": "मिलेका शब्दहरू",
+    "Minimize": "सानो बनाउनुहोस्",
+    "Restore": "पहिलेको आकारमा फर्काउनुहोस्"
   },
   "si": {
     "Scripture Reminders": "ග්‍රන්ථ කියවීමේ සිහිකැඳවීම්",
@@ -613,7 +639,9 @@
     "Drag to move": "ගෙන යාමට අදින්න",
     "Passages with English": "ඉංග්‍රීසි පරිවර්තනය සහිත කොටස්",
     "Word meanings": "වචනවල අර්ථ",
-    "Words matched": "ගැළපුණු වචන"
+    "Words matched": "ගැළපුණු වචන",
+    "Minimize": "කුඩා කරන්න",
+    "Restore": "පෙර ප්‍රමාණයට ගෙන එන්න"
   },
   "ks": {
     "Scripture Reminders": "کتاب پَرُن یاد دِیُن",
@@ -657,7 +685,9 @@
     "Drag to move": "جایہٕ بدلٲونہٕ خٲطرٕ ژھارِو",
     "Passages with English": "اَنٛگریٖزی ترجمہٕ والۍ حِصہٕ",
     "Word meanings": "لفظن ہُنٛد مطلب",
-    "Words matched": "میٚل کھین وٲلۍ لفظ"
+    "Words matched": "میٚل کھین وٲلۍ لفظ",
+    "Minimize": "لۄکُٹ کٔرِو",
+    "Restore": "گۄڈنِک حجم بحال کٔرِو"
   },
   "es": {
     "Scripture Reminders": "Recordatorios de lectura",
@@ -701,7 +731,9 @@
     "Drag to move": "Arrastra para mover",
     "Passages with English": "Pasajes traducidos al inglés",
     "Word meanings": "Significado de las palabras",
-    "Words matched": "Palabras encontradas"
+    "Words matched": "Palabras encontradas",
+    "Minimize": "Minimizar",
+    "Restore": "Restaurar"
   },
   "fr": {
     "Scripture Reminders": "Rappels de lecture",
@@ -745,7 +777,9 @@
     "Drag to move": "Faire glisser pour déplacer",
     "Passages with English": "Passages traduits en anglais",
     "Word meanings": "Sens des mots",
-    "Words matched": "Mots trouvés"
+    "Words matched": "Mots trouvés",
+    "Minimize": "Réduire",
+    "Restore": "Restaurer"
   },
   "de": {
     "Scripture Reminders": "Leseerinnerungen",
@@ -789,7 +823,9 @@
     "Drag to move": "Zum Verschieben ziehen",
     "Passages with English": "Passagen mit englischer Übersetzung",
     "Word meanings": "Wortbedeutungen",
-    "Words matched": "Gefundene Wörter"
+    "Words matched": "Gefundene Wörter",
+    "Minimize": "Minimieren",
+    "Restore": "Wiederherstellen"
   },
   "pt": {
     "Scripture Reminders": "Lembretes de leitura",
@@ -833,7 +869,9 @@
     "Drag to move": "Arraste para mover",
     "Passages with English": "Trechos com tradução em inglês",
     "Word meanings": "Significado das palavras",
-    "Words matched": "Palavras encontradas"
+    "Words matched": "Palavras encontradas",
+    "Minimize": "Minimizar",
+    "Restore": "Restaurar"
   },
   "ru": {
     "Scripture Reminders": "Напоминания о чтении",
@@ -877,7 +915,9 @@
     "Drag to move": "Перетащите для перемещения",
     "Passages with English": "Отрывки с английским переводом",
     "Word meanings": "Значения слов",
-    "Words matched": "Найдено слов"
+    "Words matched": "Найдено слов",
+    "Minimize": "Свернуть",
+    "Restore": "Восстановить"
   },
   "ar": {
     "Scripture Reminders": "تذكيرات القراءة",
@@ -921,7 +961,9 @@
     "Drag to move": "اسحب للنقل",
     "Passages with English": "مقاطع مترجمة إلى الإنجليزية",
     "Word meanings": "معاني الكلمات",
-    "Words matched": "الكلمات المطابقة"
+    "Words matched": "الكلمات المطابقة",
+    "Minimize": "تصغير",
+    "Restore": "استعادة الحجم"
   },
   "fa": {
     "Scripture Reminders": "یادآور مطالعه",
@@ -965,7 +1007,9 @@
     "Drag to move": "برای جابه‌جایی بکشید",
     "Passages with English": "بخش‌های دارای ترجمهٔ انگلیسی",
     "Word meanings": "معنی واژه‌ها",
-    "Words matched": "واژه‌های یافت‌شده"
+    "Words matched": "واژه‌های یافت‌شده",
+    "Minimize": "کوچک کردن",
+    "Restore": "بازگرداندن اندازه"
   },
   "he": {
     "Scripture Reminders": "תזכורות לקריאה",
@@ -1009,7 +1053,9 @@
     "Drag to move": "גרירה להזזה",
     "Passages with English": "קטעים עם תרגום לאנגלית",
     "Word meanings": "פירושי מילים",
-    "Words matched": "מילים שנמצאו"
+    "Words matched": "מילים שנמצאו",
+    "Minimize": "מזעור",
+    "Restore": "שחזור הגודל"
   },
   "zh": {
     "Scripture Reminders": "经典阅读提醒",
@@ -1053,7 +1099,9 @@
     "Drag to move": "拖动以移动",
     "Passages with English": "含英文翻译的段落",
     "Word meanings": "词义",
-    "Words matched": "已匹配的词"
+    "Words matched": "已匹配的词",
+    "Minimize": "最小化",
+    "Restore": "还原"
   },
   "ja": {
     "Scripture Reminders": "経典の読書リマインダー",
@@ -1097,7 +1145,9 @@
     "Drag to move": "ドラッグして移動",
     "Passages with English": "英訳のある箇所",
     "Word meanings": "語句の意味",
-    "Words matched": "一致した語句"
+    "Words matched": "一致した語句",
+    "Minimize": "最小化",
+    "Restore": "元のサイズに戻す"
   },
   "th": {
     "Scripture Reminders": "เตือนอ่านคัมภีร์",
@@ -1141,7 +1191,9 @@
     "Drag to move": "ลากเพื่อย้าย",
     "Passages with English": "ตอนที่มีคำแปลภาษาอังกฤษ",
     "Word meanings": "ความหมายของคำ",
-    "Words matched": "คำที่พบ"
+    "Words matched": "คำที่พบ",
+    "Minimize": "ย่อหน้าต่าง",
+    "Restore": "คืนขนาดเดิม"
   },
   "id": {
     "Scripture Reminders": "Pengingat membaca kitab",
@@ -1185,7 +1237,9 @@
     "Drag to move": "Seret untuk memindahkan",
     "Passages with English": "Bagian dengan terjemahan bahasa Inggris",
     "Word meanings": "Arti kata",
-    "Words matched": "Kata yang ditemukan"
+    "Words matched": "Kata yang ditemukan",
+    "Minimize": "Perkecil",
+    "Restore": "Kembalikan ukuran"
   },
   "ko": {
     "Scripture Reminders": "경전 읽기 알림",
@@ -1229,7 +1283,9 @@
     "Drag to move": "드래그하여 이동",
     "Passages with English": "영어 번역이 있는 구절",
     "Word meanings": "단어 뜻",
-    "Words matched": "일치하는 단어"
+    "Words matched": "일치하는 단어",
+    "Minimize": "최소화",
+    "Restore": "이전 크기로 복원"
   },
   "vi": {
     "Scripture Reminders": "Nhắc đọc kinh sách",
@@ -1273,7 +1329,9 @@
     "Drag to move": "Kéo để di chuyển",
     "Passages with English": "Đoạn có bản dịch tiếng Anh",
     "Word meanings": "Nghĩa của từ",
-    "Words matched": "Từ tìm thấy"
+    "Words matched": "Từ tìm thấy",
+    "Minimize": "Thu nhỏ",
+    "Restore": "Khôi phục kích thước"
   },
   "tr": {
     "Scripture Reminders": "Okuma hatırlatıcıları",
@@ -1317,7 +1375,9 @@
     "Drag to move": "Taşımak için sürükleyin",
     "Passages with English": "İngilizce çevirisi olan bölümler",
     "Word meanings": "Sözcük anlamları",
-    "Words matched": "Eşleşen sözcükler"
+    "Words matched": "Eşleşen sözcükler",
+    "Minimize": "Küçült",
+    "Restore": "Önceki boyuta döndür"
   },
   "it": {
     "Scripture Reminders": "Promemoria di lettura",
@@ -1361,7 +1421,9 @@
     "Drag to move": "Trascina per spostare",
     "Passages with English": "Passi tradotti in inglese",
     "Word meanings": "Significato delle parole",
-    "Words matched": "Parole trovate"
+    "Words matched": "Parole trovate",
+    "Minimize": "Riduci a icona",
+    "Restore": "Ripristina"
   },
   "ms": {
     "Scripture Reminders": "Peringatan membaca kitab",
@@ -1405,7 +1467,9 @@
     "Drag to move": "Seret untuk mengalihkan",
     "Passages with English": "Petikan dengan terjemahan bahasa Inggeris",
     "Word meanings": "Makna perkataan",
-    "Words matched": "Perkataan yang sepadan"
+    "Words matched": "Perkataan yang sepadan",
+    "Minimize": "Kecilkan",
+    "Restore": "Pulihkan saiz"
   },
   "sw": {
     "Scripture Reminders": "Vikumbusho vya kusoma",
@@ -1449,7 +1513,9 @@
     "Drag to move": "Buruta ili kusogeza",
     "Passages with English": "Vifungu vilivyotafsiriwa kwa Kiingereza",
     "Word meanings": "Maana za maneno",
-    "Words matched": "Maneno yaliyopatikana"
+    "Words matched": "Maneno yaliyopatikana",
+    "Minimize": "Punguza ukubwa",
+    "Restore": "Rudisha ukubwa wa awali"
   },
   "fil": {
     "Scripture Reminders": "Mga paalala sa pagbabasa",
@@ -1493,6 +1559,8 @@
     "Drag to move": "I-drag upang ilipat",
     "Passages with English": "Mga siping may salin sa Ingles",
     "Word meanings": "Kahulugan ng mga salita",
-    "Words matched": "Mga salitang natagpuan"
+    "Words matched": "Mga salitang natagpuan",
+    "Minimize": "Paliitin",
+    "Restore": "Ibalik sa dating laki"
   }
 }

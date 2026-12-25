@@ -1,8 +1,24 @@
+import CoreGraphics
 import Foundation
 
 @main
 enum ReadingTests {
     static func main() throws {
+        let screen = CGRect(x: -1200, y: 30, width: 1200, height: 870)
+        let frame = CGRect(x: -600, y: 200, width: 510, height: 610)
+        let small = PanelLayout.fit(PanelLayout.compactSize, at: frame, in: screen)
+        precondition(small.maxX == frame.maxX && small.maxY == frame.maxY)
+        precondition(PanelLayout.fit(frame.size, at: small, in: screen) == frame)
+        let moved = CGRect(origin: screen.origin, size: small.size)
+        precondition(PanelLayout.fit(frame.size, at: moved, in: screen).origin == screen.origin)
+        precondition(PanelLayout.Resize(frame, at: CGPoint(x: frame.midX, y: frame.midY)) == nil)
+        let edge = PanelLayout.Resize(frame, at: CGPoint(x: frame.maxX - 2, y: frame.midY))!
+        let wider = edge.target(CGPoint(x: 300, y: 20), in: screen)
+        precondition(wider.origin == frame.origin && wider.maxX == screen.maxX && wider.height == frame.height)
+        let corner = PanelLayout.Resize(frame, at: frame.origin)!
+        let smaller = corner.target(CGPoint(x: -100, y: 800), in: screen)
+        precondition(smaller.size == PanelLayout.minimum && smaller.maxX == frame.maxX && smaller.maxY == frame.maxY)
+
         let fire = WordMeaning(text: "अग्निम्", roman: "agnim", meaning: "Agni")
         let praise = WordMeaning(text: "ईळे", roman: "īḷe", meaning: "I praise")
         let glossary = Glossary(sanskrit: ["अग्निमीळे": [fire, praise]], awadhi: [:])
@@ -44,6 +60,6 @@ enum ReadingTests {
         precondition(!clock.tick(now: 2, enabled: false))
         precondition(!clock.tick(now: 500, enabled: true))
         precondition(clock.tick(now: 501, enabled: true))
-        print("Navigation, per-book progress, changed sources, quiet hours and countdown passed.")
+        print("Panel geometry, word meanings, navigation, bookmarks, quiet hours and countdown passed.")
     }
 }

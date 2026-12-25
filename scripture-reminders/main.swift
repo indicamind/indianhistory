@@ -12,32 +12,35 @@ func unlocked() -> Bool {
 
 final class ReadingPanel: NSPanel {
     override var canBecomeKey: Bool { true }
+    private var resize: PanelLayout.Resize?
+    private var expandedSize: CGSize?
+    var compact: Bool { expandedSize != nil }
+    private var visibleArea: NSRect {
+        screen?.visibleFrame ?? NSScreen.main?.visibleFrame ?? frame
+    }
 
-    // Wait for click or drag before handing the press to SwiftUI. Otherwise
-    // buttons and selectable text can capture the drag before the window does.
-    private var press: NSEvent?
-    private var dragging = false
+    func setCompact(_ small: Bool) {
+        guard small != compact, let bodyView = contentView as? PanelBody else { return }
+        let size = small ? PanelLayout.compactSize : (expandedSize ?? frame.size)
+        expandedSize = small ? frame.size : nil
+        if small { makeFirstResponder(nil) }
+        bodyView.compact = small
+        setFrame(PanelLayout.fit(size, at: frame, in: visibleArea), display: true)
+        invalidateCursorRects(for: bodyView)
+    }
 
     override func sendEvent(_ event: NSEvent) {
+        // Reserve the outer rim for resizing. All interior events go straight
+        // to their SwiftUI control, selectable text or empty drag area.
         switch event.type {
         case .leftMouseDown:
-            dragging = false
-            press = event.modifierFlags.contains(.shift) ? nil : event
-            if press != nil { return }
+            resize = compact ? nil : PanelLayout.Resize(frame, at: convertPoint(toScreen: event.locationInWindow))
+            if resize != nil { return }
         case .leftMouseDragged, .leftMouseUp:
-            guard let down = press else { break }
-            let anchor = down.locationInWindow
-            let dx = event.locationInWindow.x - anchor.x
-            let dy = event.locationInWindow.y - anchor.y
-            if hypot(dx, dy) >= 4 { dragging = true }
-            if event.type == .leftMouseUp { press = nil }
-            if dragging {
-                setFrameOrigin(NSPoint(x: frame.minX + dx, y: frame.minY + dy))
-            } else if event.type == .leftMouseUp {
-                // Native controls can enter a tracking loop during mouseDown.
-                NSApp.postEvent(event, atStart: true)
-                super.sendEvent(down)
-            }
+            guard let resize else { break }
+            let pointer = convertPoint(toScreen: event.locationInWindow)
+            setFrame(resize.target(pointer, in: visibleArea), display: true)
+            if event.type == .leftMouseUp { self.resize = nil }
             return
         default: break
         }
@@ -48,9 +51,114 @@ final class ReadingPanel: NSPanel {
     override func cancelOperation(_ sender: Any?) {}
 }
 
-// The panel stays nonactivating, even when another app has keyboard focus.
-final class PanelContent: NSHostingView<AnyView> {
+final class PanelContent<Content: View>: NSHostingView<Content> {
     override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
+}
+
+// Keep the expanded host at its current size while hidden so scroll position
+// and unsaved settings survive a round trip through the compact view.
+final class PanelBody: NSView {
+    private let expandedView: NSView
+    private let compactView: NSView
+
+    var compact = false {
+        didSet {
+            expandedView.isHidden = compact
+            compactView.isHidden = !compact
+            needsLayout = true
+        }
+    }
+
+    init(reader: Reader) {
+        expandedView = PanelContent(rootView: ReaderView(reader: reader))
+        compactView = PanelContent(rootView: CompactView(reader: reader))
+        super.init(frame: .zero)
+        addSubview(expandedView)
+        compactView.isHidden = true
+        addSubview(compactView)
+    }
+
+    required init?(coder: NSCoder) { nil }
+
+    override func layout() {
+        super.layout()
+        (compact ? compactView : expandedView).frame = bounds
+    }
+
+    override func resetCursorRects() {
+        super.resetCursorRects()
+        guard !compact else { return }
+        let b = PanelLayout.border, w = bounds.width, h = bounds.height
+        for x in [CGFloat.zero, w - b] {
+            addCursorRect(NSRect(x: x, y: b, width: b, height: h - 2*b), cursor: .resizeLeftRight)
+        }
+        for y in [CGFloat.zero, h - b] {
+            addCursorRect(NSRect(x: b, y: y, width: w - 2*b, height: b), cursor: .resizeUpDown)
+            for x in [CGFloat.zero, w - b] {
+                let cursor: NSCursor
+                if #available(macOS 15, *) {
+                    cursor = .frameResize(position: y == 0 ? (x == 0 ? .bottomLeft : .bottomRight)
+                                                           : (x == 0 ? .topLeft : .topRight), directions: .all)
+                } else { cursor = .crosshair }
+                addCursorRect(NSRect(x: x, y: y, width: b, height: b), cursor: cursor)
+            }
+        }
+    }
+}
+
+// Install only in unused layout space, never over a label or control.
+struct DragSpace: NSViewRepresentable {
+    final class Surface: NSView {
+        override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
+        override func mouseDown(with event: NSEvent) { window?.performDrag(with: event) }
+        override func resetCursorRects() { addCursorRect(bounds, cursor: .openHand) }
+    }
+    func makeNSView(context: Context) -> Surface {
+        let view = Surface()
+        view.toolTip = label("Drag to move")
+        return view
+    }
+    func updateNSView(_ view: Surface, context: Context) {}
+}
+
+// A taller panel can leave space below the last line. Only that surplus
+// space is a drag surface, leaving the scrollable content interactive.
+struct PanelScroll<Content: View>: View {
+    @ViewBuilder var content: Content
+    var body: some View {
+        GeometryReader { area in
+            ScrollView {
+                VStack(spacing: 0) {
+                    content
+                    Spacer(minLength: 0).frame(maxWidth: .infinity).overlay(DragSpace())
+                }.frame(minHeight: area.size.height)
+            }.padding(.horizontal, 15) // Keep scroll bars clear of both drag margins.
+        }
+    }
+}
+
+struct CompactView: View {
+    @ObservedObject var reader: Reader
+    var body: some View {
+        HStack(spacing: 8) {
+            Image(systemName: "book.closed.fill").foregroundStyle(.orange)
+            VStack(alignment: .leading, spacing: 1) {
+                Text(reader.book.name).font(.callout.bold()).lineLimit(1)
+                Text(reader.configuring ? label("Settings") : reader.verse?.id ?? "")
+                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+            }
+            DragSpace().frame(minWidth: 42).layoutPriority(-1)
+            Button(action: reader.restore) {
+                Image(systemName: "arrow.up.left.and.arrow.down.right")
+                    .frame(width: 26, height: 28).contentShape(Rectangle())
+            }.buttonStyle(.plain).help(label("Restore")).accessibilityLabel(label("Restore"))
+        }
+        .padding(.horizontal, 12)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color(nsColor: .windowBackgroundColor))
+        .clipShape(RoundedRectangle(cornerRadius: 10))
+        .overlay(RoundedRectangle(cornerRadius: 10).stroke(.secondary.opacity(0.3)))
+    }
 }
 
 final class Reader: NSObject, ObservableObject {
@@ -102,9 +210,7 @@ final class Reader: NSObject, ObservableObject {
         panel.collectionBehavior = [.canJoinAllSpaces,.fullScreenAuxiliary,.ignoresCycle]
         let area = NSScreen.main?.visibleFrame ?? NSRect(x: 0, y: 0, width: 900, height: 700)
         let size = NSSize(width: min(510, area.width-28), height: min(610, area.height-28))
-        let content = PanelContent(rootView: AnyView(ReaderView(reader: self)
-            .frame(width: size.width, height: size.height)))
-        panel.contentView = content
+        panel.contentView = PanelBody(reader: self)
         panel.setFrame(NSRect(x: area.maxX-size.width-14, y: area.maxY-size.height-14,
                               width: size.width, height: size.height), display: true)
         item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
@@ -152,7 +258,9 @@ final class Reader: NSObject, ObservableObject {
         }
         if active && retry {
             retry = false
-            if configuring { settings() } else { clock.seconds = 0 }
+            if panel.compact { panel.orderFrontRegardless() }
+            else if configuring { settings() }
+            else { clock.seconds = 0 }
         }
         let enabled = active && !panel.isVisible && !prefs.paused && !quiet && !finished
         if clock.tick(now: ProcessInfo.processInfo.systemUptime, enabled: enabled) { show() }
@@ -160,8 +268,12 @@ final class Reader: NSObject, ObservableObject {
             quiet ? label("Quiet hours") : panel.isVisible ? label("Reading") : "\(Int(ceil(clock.seconds / 60))) " + label("min"))
     }
 
+    func minimize() { panel.setCompact(true) }
+    func restore() { panel.setCompact(false) }
+
     @objc func settings() {
         guard unlocked() else { return }
+        restore()
         configuring = true
         panel.makeKeyAndOrderFront(nil)
     }
@@ -176,6 +288,7 @@ final class Reader: NSObject, ObservableObject {
 
     @objc func show() {
         guard unlocked() else { return }
+        restore()
         guard let pending = prefs.resume(book), !finished else { settings(); return }
         display(pending)
     }
@@ -233,13 +346,14 @@ struct ReaderView: View {
         VStack(spacing: 0) {
             HStack {
                 HStack {
-                    Image(systemName: "line.3.horizontal")
                     Text(label("Scripture Reminders")).font(.caption.bold()).tracking(1.5)
-                    Spacer()
+                    DragSpace().frame(minWidth: 28, minHeight: 32, maxHeight: 32).layoutPriority(-1)
                     if reader.prefs.paused { Text(label("Paused")).font(.caption) }
                 }
-                .padding(.vertical, 16)
-                .help(label("Drag to move"))
+                .frame(height: 46)
+                Button(action: reader.minimize) {
+                    Image(systemName: "minus").frame(width: 22, height: 22).contentShape(Rectangle())
+                }.help(label("Minimize")).accessibilityLabel(label("Minimize"))
                 if !reader.configuring {
                     Button(action: reader.settings) { Image(systemName: "slider.horizontal.3") }
                         .help(label("Settings"))
@@ -263,6 +377,12 @@ struct ReaderView: View {
             }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .overlay(alignment: .leading) {
+            DragSpace().frame(width: 8).padding([.leading, .vertical], PanelLayout.border)
+        }
+        .overlay(alignment: .trailing) {
+            DragSpace().frame(width: 8).padding([.trailing, .vertical], PanelLayout.border)
+        }
         .background(Color(nsColor: .windowBackgroundColor))
         .clipShape(RoundedRectangle(cornerRadius: 17))
         .overlay(RoundedRectangle(cornerRadius: 17).stroke(.secondary.opacity(0.3)))
@@ -279,16 +399,17 @@ struct PassageView: View {
         let prefs = reader.prefs
         let size = CGFloat(prefs.size)
         VStack(alignment: .leading, spacing: 8) {
-            Text(b.name).font(.system(size: 23, weight: .semibold, design: .serif))
+            Text(b.name).font(.system(size: 23, weight: .semibold, design: .serif)).lineLimit(2)
             Text(b.chapters[p.chapter].title).lineLimit(2).foregroundStyle(.secondary)
             HStack {
                 Text((reader.reviewing ? label("Review") + "  ·  " : "") + verse.id).bold()
-                Spacer()
+                Spacer().frame(height: 16).overlay(DragSpace())
                 Text("\(b.offset(p) + 1) / \(b.total)").monospacedDigit()
             }.font(.callout)
             ProgressView(value: Double(b.offset(p) + 1), total: Double(b.total))
         }.padding(18)
-        ScrollView {
+        .overlay(alignment: .top) { DragSpace().frame(height: 16) }
+        PanelScroll {
             VStack(alignment: .leading, spacing: 16) {
                 Text(verse.text).font(.system(size: size)).lineSpacing(6)
                 if prefs.roman {
@@ -333,7 +454,7 @@ struct PassageView: View {
                 }
             }
             .textSelection(.enabled).frame(maxWidth: .infinity, alignment: .leading)
-            .padding(.horizontal, 20).padding(.bottom, 16)
+            .padding(.horizontal, 5).padding(.bottom, 16)
         }
         Divider()
         HStack {
@@ -343,7 +464,7 @@ struct PassageView: View {
                     Button("\(minutes) " + label("min")) { reader.dismiss(after: minutes) }
                 }
             }.fixedSize()
-            Spacer()
+            Spacer().frame(height: 26).overlay(DragSpace())
             Button(label("Done")) { reader.advance(immediate: false) }
             Button(reader.reviewing ? label("Return") : b.next(p) == nil && !prefs.repeatBook ? label("Finish") : label("Next")) {
                 reader.advance(immediate: true)
@@ -377,7 +498,7 @@ struct SettingsView: View {
     }
 
     var body: some View {
-        ScrollView {
+        PanelScroll {
             VStack(alignment: .leading, spacing: 12) {
                 TextField(label("Search scriptures"), text: $search)
                     .textFieldStyle(.roundedBorder)
@@ -413,7 +534,7 @@ struct SettingsView: View {
                             Text("\(i + 1) / \(book.chapters.count)").tag(i)
                         }
                     }.fixedSize()
-                    Spacer()
+                    Spacer().frame(height: 20).overlay(DragSpace())
                     Text(label("Verse"))
                     TextField("1", text: $entry).frame(width: 68)
                     Text("/ \(ch.count)").monospacedDigit()
@@ -423,7 +544,7 @@ struct SettingsView: View {
                 Divider()
                 HStack {
                     Stepper(label("Interval") + " \(prefs.interval) " + label("min"), value: $prefs.interval, in: 1...240)
-                    Spacer()
+                    Spacer().frame(height: 20).overlay(DragSpace())
                     Stepper(label("Text size") + " \(prefs.size)", value: $prefs.size, in: 14...36)
                 }
                 HStack {
@@ -449,12 +570,12 @@ struct SettingsView: View {
                 HStack {
                     Button(label("Beginning")) { start = Position(); entry = "1" }
                     Button(label("Resume")) { select(book) }.disabled(prefs.resume(book) == nil)
-                    Spacer()
+                    Spacer().frame(height: 26).overlay(DragSpace())
                     Button(label("Save and read")) { reader.apply(prefs, book, target) }
                         .buttonStyle(.borderedProminent)
                         .disabled(!book.contains(target) || !search.isEmpty || (prefs.quiet && prefs.from == prefs.until))
                 }
-            }.padding(18)
+            }.padding(.horizontal, 3).padding(.vertical, 18)
         }.onAppear { select(reader.book) }
     }
 }

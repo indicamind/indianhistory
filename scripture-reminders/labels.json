@@ -44,7 +44,8 @@
     "Words matched": "मिले हुए शब्द",
     "Minimize": "छोटा करें",
     "Restore": "मूल आकार में लौटाएँ",
-    "Back": "वापस"
+    "Back": "वापस",
+    "Reminder interval after closing": "बंद करने के बाद अगले स्मरण तक का समय"
   },
   "bn": {
     "Scripture Reminders": "গ্রন্থ পাঠের স্মারক",
@@ -91,7 +92,8 @@
     "Words matched": "মিল পাওয়া শব্দ",
     "Minimize": "ছোট করুন",
     "Restore": "আগের আকারে ফেরান",
-    "Back": "ফিরে যান"
+    "Back": "ফিরে যান",
+    "Reminder interval after closing": "বন্ধ করার পর পরবর্তী স্মারক পর্যন্ত সময়"
   },
   "ta": {
     "Scripture Reminders": "நூல் வாசிப்பு நினைவூட்டல்",
@@ -138,7 +140,8 @@
     "Words matched": "பொருந்திய சொற்கள்",
     "Minimize": "சிறிதாக்கு",
     "Restore": "முந்தைய அளவுக்கு மீட்டமை",
-    "Back": "பின்செல்"
+    "Back": "பின்செல்",
+    "Reminder interval after closing": "மூடிய பின் அடுத்த நினைவூட்டலுக்கான இடைவெளி"
   },
   "te": {
     "Scripture Reminders": "గ్రంథ పఠన గుర్తింపులు",
@@ -185,7 +188,8 @@
     "Words matched": "సరిపోలిన పదాలు",
     "Minimize": "చిన్నదిగా చేయండి",
     "Restore": "మునుపటి పరిమాణానికి మార్చండి",
-    "Back": "వెనక్కి"
+    "Back": "వెనక్కి",
+    "Reminder interval after closing": "మూసివేసిన తర్వాత తదుపరి రిమైండర్ వరకు సమయం"
   },
   "mr": {
     "Scripture Reminders": "ग्रंथवाचन स्मरण",
@@ -232,7 +236,8 @@
     "Words matched": "जुळलेले शब्द",
     "Minimize": "लहान करा",
     "Restore": "मूळ आकारात आणा",
-    "Back": "मागे"
+    "Back": "मागे",
+    "Reminder interval after closing": "बंद केल्यानंतर पुढील स्मरणापर्यंतचा वेळ"
   },
   "ur": {
     "Scripture Reminders": "مطالعے کی یاد دہانی",
@@ -279,7 +284,8 @@
     "Words matched": "ملنے والے الفاظ",
     "Minimize": "چھوٹا کریں",
     "Restore": "پچھلا سائز بحال کریں",
-    "Back": "واپس"
+    "Back": "واپس",
+    "Reminder interval after closing": "بند کرنے کے بعد اگلی یاد دہانی تک کا وقت"
   },
   "gu": {
     "Scripture Reminders": "ગ્રંથ વાંચન સ્મરણ",
@@ -326,7 +332,8 @@
     "Words matched": "મેળ ખાતા શબ્દો",
     "Minimize": "નાનું કરો",
     "Restore": "મૂળ કદમાં પાછું લાવો",
-    "Back": "પાછા જાઓ"
+    "Back": "પાછા જાઓ",
+    "Reminder interval after closing": "બંધ કર્યા પછી આગલા સ્મરણપત્ર સુધીનો સમય"
   },
   "kn": {
     "Scripture Reminders": "ಗ್ರಂಥ ಓದಿನ ಜ್ಞಾಪನೆ",
@@ -373,7 +380,8 @@
     "Words matched": "ಹೊಂದಿದ ಪದಗಳು",
     "Minimize": "ಚಿಕ್ಕದಾಗಿಸಿ",
     "Restore": "ಹಿಂದಿನ ಗಾತ್ರಕ್ಕೆ ಮರಳಿಸಿ",
-    "Back": "ಹಿಂದೆ"
+    "Back": "ಹಿಂದೆ",
+    "Reminder interval after closing": "ಮುಚ್ಚಿದ ನಂತರ ಮುಂದಿನ ಜ್ಞಾಪನೆಯವರೆಗಿನ ಸಮಯ"
   },
   "ml": {
     "Scripture Reminders": "ഗ്രന്ഥവായന ഓർമ്മപ്പെടുത്തൽ",
@@ -420,7 +428,8 @@
     "Words matched": "പൊരുത്തപ്പെട്ട വാക്കുകൾ",
     "Minimize": "ചെറുതാക്കുക",
     "Restore": "പഴയ വലുപ്പത്തിലാക്കുക",
-    "Back": "തിരികെ"
+    "Back": "തിരികെ",
+    "Reminder interval after closing": "അടച്ച ശേഷം അടുത്ത ഓർമ്മപ്പെടുത്തൽ വരെയുള്ള സമയം"
   },
   "pa": {
     "Scripture Reminders": "ਗ੍ਰੰਥ ਪੜ੍ਹਨ ਦੀ ਯਾਦ",
@@ -467,7 +476,8 @@
     "Words matched": "ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ",
     "Minimize": "ਛੋਟਾ ਕਰੋ",
     "Restore": "ਪਹਿਲੇ ਆਕਾਰ ਵਿੱਚ ਲਿਆਓ",
-    "Back": "ਪਿੱਛੇ"
+    "Back": "ਪਿੱਛੇ",
+    "Reminder interval after closing": "ਬੰਦ ਕਰਨ ਤੋਂ ਬਾਅਦ ਅਗਲੀ ਯਾਦ ਤੱਕ ਦਾ ਸਮਾਂ"
   },
   "or": {
     "Scripture Reminders": "ଗ୍ରନ୍ଥ ପଠନ ସ୍ମାରକ",
@@ -514,7 +524,8 @@
     "Words matched": "ମେଳ ଖାଇଥିବା ଶବ୍ଦ",
     "Minimize": "ଛୋଟ କରନ୍ତୁ",
     "Restore": "ପୂର୍ବ ଆକାରକୁ ଫେରାନ୍ତୁ",
-    "Back": "ପଛକୁ"
+    "Back": "ପଛକୁ",
+    "Reminder interval after closing": "ବନ୍ଦ କରିବା ପରେ ପରବର୍ତ୍ତୀ ସ୍ମାରକ ପର୍ଯ୍ୟନ୍ତ ସମୟ"
   },
   "sa": {
     "Scripture Reminders": "ग्रन्थपठनस्मारणम्",
@@ -561,7 +572,8 @@
     "Words matched": "लब्धाः शब्दाः",
     "Minimize": "लघु कुरुत",
     "Restore": "पूर्वपरिमाणं पुनः स्थापयत",
-    "Back": "प्रतिगच्छतु"
+    "Back": "प्रतिगच्छतु",
+    "Reminder interval after closing": "पिधानानन्तरम् अग्रिमस्मारणपर्यन्तं कालः"
   },
   "ne": {
     "Scripture Reminders": "ग्रन्थ पठन सम्झना",
@@ -608,7 +620,8 @@
     "Words matched": "मिलेका शब्दहरू",
     "Minimize": "सानो बनाउनुहोस्",
     "Restore": "पहिलेको आकारमा फर्काउनुहोस्",
-    "Back": "पछाडि"
+    "Back": "पछाडि",
+    "Reminder interval after closing": "बन्द गरेपछि अर्को सम्झनासम्मको समय"
   },
   "si": {
     "Scripture Reminders": "ග්‍රන්ථ කියවීමේ සිහිකැඳවීම්",
@@ -655,7 +668,8 @@
     "Words matched": "ගැළපුණු වචන",
     "Minimize": "කුඩා කරන්න",
     "Restore": "පෙර ප්‍රමාණයට ගෙන එන්න",
-    "Back": "ආපසු"
+    "Back": "ආපසු",
+    "Reminder interval after closing": "වැසූ පසු මීළඟ සිහිකැඳවීම දක්වා කාලය"
   },
   "ks": {
     "Scripture Reminders": "کتاب پَرُن یاد دِیُن",
@@ -702,7 +716,8 @@
     "Words matched": "میٚل کھین وٲلۍ لفظ",
     "Minimize": "لۄکُٹ کٔرِو",
     "Restore": "گۄڈنِک حجم بحال کٔرِو",
-    "Back": "واپس"
+    "Back": "واپس",
+    "Reminder interval after closing": "بند کرنہٕ پتہٕ بیاکھ یاد دہانی تام وَقْت"
   },
   "es": {
     "Scripture Reminders": "Recordatorios de lectura",
@@ -749,7 +764,8 @@
     "Words matched": "Palabras encontradas",
     "Minimize": "Minimizar",
     "Restore": "Restaurar",
-    "Back": "Volver"
+    "Back": "Volver",
+    "Reminder interval after closing": "Tiempo hasta el próximo recordatorio tras cerrar"
   },
   "fr": {
     "Scripture Reminders": "Rappels de lecture",
@@ -796,7 +812,8 @@
     "Words matched": "Mots trouvés",
     "Minimize": "Réduire",
     "Restore": "Restaurer",
-    "Back": "Retour"
+    "Back": "Retour",
+    "Reminder interval after closing": "Délai avant le prochain rappel après fermeture"
   },
   "de": {
     "Scripture Reminders": "Leseerinnerungen",
@@ -843,7 +860,8 @@
     "Words matched": "Gefundene Wörter",
     "Minimize": "Minimieren",
     "Restore": "Wiederherstellen",
-    "Back": "Zurück"
+    "Back": "Zurück",
+    "Reminder interval after closing": "Zeit bis zur nächsten Erinnerung nach dem Schließen"
   },
   "pt": {
     "Scripture Reminders": "Lembretes de leitura",
@@ -890,7 +908,8 @@
     "Words matched": "Palavras encontradas",
     "Minimize": "Minimizar",
     "Restore": "Restaurar",
-    "Back": "Voltar"
+    "Back": "Voltar",
+    "Reminder interval after closing": "Tempo até o próximo lembrete após fechar"
   },
   "ru": {
     "Scripture Reminders": "Напоминания о чтении",
@@ -937,7 +956,8 @@
     "Words matched": "Найдено слов",
     "Minimize": "Свернуть",
     "Restore": "Восстановить",
-    "Back": "Назад"
+    "Back": "Назад",
+    "Reminder interval after closing": "Время до следующего напоминания после закрытия"
   },
   "ar": {
     "Scripture Reminders": "تذكيرات القراءة",
@@ -984,7 +1004,8 @@
     "Words matched": "الكلمات المطابقة",
     "Minimize": "تصغير",
     "Restore": "استعادة الحجم",
-    "Back": "رجوع"
+    "Back": "رجوع",
+    "Reminder interval after closing": "المدة حتى التذكير التالي بعد الإغلاق"
   },
   "fa": {
     "Scripture Reminders": "یادآور مطالعه",
@@ -1031,7 +1052,8 @@
     "Words matched": "واژه‌های یافت‌شده",
     "Minimize": "کوچک کردن",
     "Restore": "بازگرداندن اندازه",
-    "Back": "بازگشت"
+    "Back": "بازگشت",
+    "Reminder interval after closing": "زمان تا یادآوری بعدی پس از بستن"
   },
   "he": {
     "Scripture Reminders": "תזכורות לקריאה",
@@ -1078,7 +1100,8 @@
     "Words matched": "מילים שנמצאו",
     "Minimize": "מזעור",
     "Restore": "שחזור הגודל",
-    "Back": "חזרה"
+    "Back": "חזרה",
+    "Reminder interval after closing": "הזמן עד לתזכורת הבאה לאחר הסגירה"
   },
   "zh": {
     "Scripture Reminders": "经典阅读提醒",
@@ -1125,7 +1148,8 @@
     "Words matched": "已匹配的词",
     "Minimize": "最小化",
     "Restore": "还原",
-    "Back": "返回"
+    "Back": "返回",
+    "Reminder interval after closing": "关闭后到下次提醒的间隔"
   },
   "ja": {
     "Scripture Reminders": "経典の読書リマインダー",
@@ -1172,7 +1196,8 @@
     "Words matched": "一致した語句",
     "Minimize": "最小化",
     "Restore": "元のサイズに戻す",
-    "Back": "戻る"
+    "Back": "戻る",
+    "Reminder interval after closing": "閉じてから次の通知までの時間"
   },
   "th": {
     "Scripture Reminders": "เตือนอ่านคัมภีร์",
@@ -1219,7 +1244,8 @@
     "Words matched": "คำที่พบ",
     "Minimize": "ย่อหน้าต่าง",
     "Restore": "คืนขนาดเดิม",
-    "Back": "ย้อนกลับ"
+    "Back": "ย้อนกลับ",
+    "Reminder interval after closing": "ระยะเวลาจากการปิดจนถึงการเตือนครั้งถัดไป"
   },
   "id": {
     "Scripture Reminders": "Pengingat membaca kitab",
@@ -1266,7 +1292,8 @@
     "Words matched": "Kata yang ditemukan",
     "Minimize": "Perkecil",
     "Restore": "Kembalikan ukuran",
-    "Back": "Kembali"
+    "Back": "Kembali",
+    "Reminder interval after closing": "Waktu hingga pengingat berikutnya setelah ditutup"
   },
   "ko": {
     "Scripture Reminders": "경전 읽기 알림",
@@ -1313,7 +1340,8 @@
     "Words matched": "일치하는 단어",
     "Minimize": "최소화",
     "Restore": "이전 크기로 복원",
-    "Back": "뒤로"
+    "Back": "뒤로",
+    "Reminder interval after closing": "닫은 후 다음 알림까지의 시간"
   },
   "vi": {
     "Scripture Reminders": "Nhắc đọc kinh sách",
@@ -1360,7 +1388,8 @@
     "Words matched": "Từ tìm thấy",
     "Minimize": "Thu nhỏ",
     "Restore": "Khôi phục kích thước",
-    "Back": "Quay lại"
+    "Back": "Quay lại",
+    "Reminder interval after closing": "Thời gian từ khi đóng đến lần nhắc tiếp theo"
   },
   "tr": {
     "Scripture Reminders": "Okuma hatırlatıcıları",
@@ -1407,7 +1436,8 @@
     "Words matched": "Eşleşen sözcükler",
     "Minimize": "Küçült",
     "Restore": "Önceki boyuta döndür",
-    "Back": "Geri"
+    "Back": "Geri",
+    "Reminder interval after closing": "Kapattıktan sonra bir sonraki hatırlatmaya kadar geçen süre"
   },
   "it": {
     "Scripture Reminders": "Promemoria di lettura",
@@ -1454,7 +1484,8 @@
     "Words matched": "Parole trovate",
     "Minimize": "Riduci a icona",
     "Restore": "Ripristina",
-    "Back": "Indietro"
+    "Back": "Indietro",
+    "Reminder interval after closing": "Tempo fino al prossimo promemoria dopo la chiusura"
   },
   "ms": {
     "Scripture Reminders": "Peringatan membaca kitab",
@@ -1501,7 +1532,8 @@
     "Words matched": "Perkataan yang sepadan",
     "Minimize": "Kecilkan",
     "Restore": "Pulihkan saiz",
-    "Back": "Kembali"
+    "Back": "Kembali",
+    "Reminder interval after closing": "Tempoh hingga peringatan seterusnya selepas ditutup"
   },
   "sw": {
     "Scripture Reminders": "Vikumbusho vya kusoma",
@@ -1548,7 +1580,8 @@
     "Words matched": "Maneno yaliyopatikana",
     "Minimize": "Punguza ukubwa",
     "Restore": "Rudisha ukubwa wa awali",
-    "Back": "Rudi"
+    "Back": "Rudi",
+    "Reminder interval after closing": "Muda wa kusubiri kikumbusho kinachofuata baada ya kufunga"
   },
   "fil": {
     "Scripture Reminders": "Mga paalala sa pagbabasa",
@@ -1595,6 +1628,7 @@
     "Words matched": "Mga salitang natagpuan",
     "Minimize": "Paliitin",
     "Restore": "Ibalik sa dating laki",
-    "Back": "Bumalik"
+    "Back": "Bumalik",
+    "Reminder interval after closing": "Oras bago ang susunod na paalala pagkatapos isara"
   }
 }

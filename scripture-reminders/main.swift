@@ -403,6 +403,32 @@ final class Reader: NSObject, ObservableObject {
     }
 }
 
+struct ReminderIntervalControl: View {
+    @ObservedObject var reader: Reader
+
+    var body: some View {
+        let duration = "\(reader.prefs.interval) " + label("min")
+        let title = label("Reminder interval after closing")
+        let minutes = Binding<Int>(get: { reader.prefs.interval }, set: { value in
+            guard value != reader.prefs.interval else { return }
+            var changes = reader.prefs
+            changes.interval = value
+            reader.save(changes)
+        })
+        HStack(spacing: 5) {
+            Image(systemName: "timer").accessibilityHidden(true)
+            Text(duration).font(.caption.monospacedDigit()).accessibilityHidden(true)
+            Stepper(title, value: minutes, in: Preferences.reminderMinutes)
+                .labelsHidden().controlSize(.small)
+                .accessibilityValue(duration)
+        }
+        .fixedSize()
+        .padding(.horizontal, 7).frame(height: 26)
+        .background(.secondary.opacity(0.10), in: RoundedRectangle(cornerRadius: 7))
+        .help(title + " · " + duration)
+    }
+}
+
 struct TextSizeControls: View {
     @ObservedObject var reader: Reader
 
@@ -448,13 +474,23 @@ struct ReaderView: View {
                     }.help(label("Back")).accessibilityLabel(label("Back"))
                 }
                 HStack {
-                    Text(label("Scripture Reminders")).font(.caption.bold()).tracking(1.5)
-                        .lineLimit(1).minimumScaleFactor(0.8)
+                    if #available(macOS 13, *) {
+                        ViewThatFits(in: .horizontal) {
+                            Text(label("Scripture Reminders")).font(.caption.bold()).tracking(1.5).fixedSize()
+                            Image(systemName: "book.closed").accessibilityLabel(label("Scripture Reminders"))
+                        }
+                    } else {
+                        Text(label("Scripture Reminders")).font(.caption.bold()).lineLimit(1)
+                    }
                     DragSpace().frame(minWidth: 28, minHeight: 32, maxHeight: 32).layoutPriority(-1)
-                    if reader.prefs.paused { Text(label("Paused")).font(.caption) }
+                    if reader.prefs.paused {
+                        Text(label("Paused")).font(.caption).lineLimit(1)
+                            .minimumScaleFactor(0.8).layoutPriority(1)
+                    }
                 }
                 .frame(height: 46)
                 if !reader.configuring && reader.verse != nil {
+                    ReminderIntervalControl(reader: reader)
                     TextSizeControls(reader: reader)
                 }
                 Button(action: reader.minimize) {
@@ -664,7 +700,7 @@ struct SettingsView: View {
                 Text(label("Passages with English") + "  ·  \(ch.translated) / \(ch.count)").font(.caption)
                 Divider()
                 HStack {
-                    Stepper(label("Interval") + " \(prefs.interval) " + label("min"), value: $prefs.interval, in: 1...240)
+                    Stepper(label("Interval") + " \(prefs.interval) " + label("min"), value: $prefs.interval, in: Preferences.reminderMinutes)
                     Spacer().frame(height: 20).overlay(DragSpace())
                     Stepper(label("Text size") + " \(prefs.size)", value: $prefs.size, in: Preferences.textSizes)
                 }

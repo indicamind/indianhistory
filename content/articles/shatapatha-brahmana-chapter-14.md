@@ -9,12 +9,15 @@ chapter: 14
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 1399b49c8532c130960de7ab1cff78039b6d512522c42793580ad1523c1c3629
+publishedThroughVerse: 9
+textSourceHash: "df48094984b1b4865598817722c5d219b42f3eb682fc601fb8b09e34d2a0ab34"
 ---
 
 *Kāṇḍa* 14 is the concluding book of the Mādhyandina *Śatapatha Brāhmaṇa* (traditionally called the *Āraṇyaka Kāṇḍa*), comprising nine *adhyāyas*. Its first three chapters expound the *Pravargya*—the esoteric heating of the clay *mahāvīra* vessel filled with milk and ghee as an emblem of the Sun—while its last six chapters (*Adhyāyas* 4–9) constitute the *Bṛhadāraṇyaka Upaniṣad*.
 
 Each **Meaning** translates the Sanskrit index entry directly into English, and each **Explanation** identifies the corresponding section of *Kāṇḍa* 14 (where leading asterisks represent wiki list bullets from the Wikisource index). [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 14.1
 

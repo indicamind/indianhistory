@@ -10,6 +10,17 @@ This edition has 701 numbered verses, including Arjuna’s question at 13.1; Cha
 
 The small discovery catalogue is `src/app/data/scriptures.ts`. Library listings, navigation, site search and chapter fetching share it. Chapter bodies are emitted by `scripts/build-scriptures.js` as separate local JSON assets. A reader loads the index and chosen chapter, not the entire work.
 
+## Vedic editions
+
+The [Maitrāyaṇī Saṃhitā](https://sa.wikisource.org/wiki/कृष्णयजुर्वेदः/मैत्रायणीसंहिता) and [Śatapatha Brāhmaṇa](https://sa.wikisource.org/wiki/शतपथब्राह्मणम्) use the Sanskrit Wikisource transcriptions under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The reader keeps each book's original index entries first so their existing links and English notes stay attached. The newly transcribed passages follow in reading order. Their printed references identify the source sections independently of the reader's sequential IDs.
+
+- The four Maitrāyaṇī books contain 54 index entries followed in their respective books by 654 readings from the 54 prapāṭhaka pages. Section 2.13 repeats the printed reference 2.13.5. Keep both passages distinct.
+- The fourteen Śatapatha books contain 101 index entries and 7,621 readings. The import follows the numbered paragraphs where present. Some short brāhmaṇas have one reference for the whole text. The duplicate link to 4.4.5 is counted once. In 1.4.4 the numbered text is used for the passage also printed with accents.
+- The import removes web navigation and editorial links, normalizes whitespace and converts reference digits to Devanagari. The source transcriptions still have uncertain readings and irregular numbers. These are reader entry counts, not a claim that the editions preserve every traditional verse.
+- [Atharvaveda, Śaunaka recension](https://sa.wikisource.org/wiki/शौनकसंहिता_(सस्वरा)) book 11 previously occupied a single entry. Its 312 entries preserve the original characters and order apart from intervening whitespace. Double daṇḍas separate the metrical passages. The prose at 11.69–124 follows single daṇḍas and the source's bracketed subdivisions. Braced group numbers stay with the preceding text.
+
+See the [translation tracker](../../docs/sanskrit-works-catalogue.md#english-translations-in-the-four-vedas) for the current English boundaries.
+
 ## Mahabharata
 
 `mahabharata.json` adapts the [Sanskrit Wikisource Mahabharata](https://sa.wikisource.org/wiki/महाभारतम्) from the 1 December 2026 Sanskrit Wikisource pages-articles dump. Credit goes to Sanskrit Wikisource contributors under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The adaptation retains this license. Append each chapter’s `revision` value to `https://sa.wikisource.org/w/index.php?oldid=` to inspect the source and its contributors.

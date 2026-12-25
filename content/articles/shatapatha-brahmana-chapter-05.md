@@ -9,12 +9,15 @@ chapter: 5
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 06e4c310a5b0aa434c2cf77447fe6f54e025bb87b4a3509bad6e7fcabb807d3b
+publishedThroughVerse: 6
+textSourceHash: "fb2d779db7e92fae61702bf5767fcc789896290a846abbc98dcf9d3b955facb9"
 ---
 
 *Kāṇḍa* 5 of the Mādhyandina *Śatapatha Brāhmaṇa* is titled the *Sava Kāṇḍa* and consists of five *adhyāyas*. It expounds two major royal and status-conferring Soma sacrifices: the *Vājapeya* ("drink of strength," featuring a ritual chariot race and ascent of the sacrificial post) and the *Rājasūya* (the royal consecration ceremony).
 
 Each **Meaning** translates the Sanskrit section title or chapter entry directly into English, and each **Explanation** outlines its scope within *Kāṇḍa* 5. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 5.1
 

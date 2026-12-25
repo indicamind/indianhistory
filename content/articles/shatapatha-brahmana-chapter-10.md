@@ -9,12 +9,15 @@ chapter: 10
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 9cb8ad4a910d05b4ae094cdbce8cd166687b3611e333197bbaaca4c25be11be6
+publishedThroughVerse: 7
+textSourceHash: "4c7240947cdcf0a65f4a229faceb9946d64bd9098560220dd95b5693ef06ef5e"
 ---
 
 *Kāṇḍa* 10 of the Mādhyandina *Śatapatha Brāhmaṇa* is called the *Agnirahasyakāṇḍa* ("Section on the Mystery of the Fire") and consists of six *adhyāyas*. Closing the Śāṇḍilya group (*Kāṇḍas* 6–10), it shifts from physical brick-laying to the cosmological, temporal, and contemplative meaning of the fire-altar—identifying Agni with the Year, the Sun, *Prāṇa*, *Puruṣa*, and the immortal Self—and culminates in the famous *Śāṇḍilyavidyā* in *Adhyāya* 6.
 
 Each **Meaning** translates the Sanskrit index entry directly into English, and each **Explanation** summarizes the corresponding *adhyāya* of *Kāṇḍa* 10. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 10.1
 

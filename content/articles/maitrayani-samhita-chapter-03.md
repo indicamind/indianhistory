@@ -9,12 +9,15 @@ chapter: 3
 tags:
   - Scriptures
   - Maitrayani Samhita
-textSourceHash: 0ae2b2fbd5d65e8a1e7e2685737227d507495283fedd24299458551f38745572
+publishedThroughVerse: 16
+textSourceHash: "7ec55d1129fa567b36722150fdbc5fe2e9ee81a7d1faa5ca65b5889ef9422ffd"
 ---
 
 Kāṇḍa 3 of the *Maitrāyaṇī Saṃhitā* supplies the *brāhmaṇa* prose expositions corresponding to the fire-altar and Soma mantras, followed by the liturgy of the *Sautrāmaṇī* and the *Aśvamedha* (horse sacrifice).
 
 In this Sanskrit Wikisource edition, the sixteen *Prapāṭhaka* headings preserve the traditional sub-titles (*pratīka*-based section names) for the *Agniciti-Brāhmaṇa*, the *Adhvarādīnāṃ Trayāṇāṃ Vidhiḥ* (rules for the Soma sacrifice, animal sacrifice, and *dīkṣā* complex), the *Sautrāmaṇī*, and the five *Aśvamedha* sections. Each **Meaning** translates the Sanskrit heading directly, and each **Explanation** explains its ritual reference. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 3.1
 

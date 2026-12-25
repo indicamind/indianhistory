@@ -9,12 +9,15 @@ chapter: 4
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: eef1e58652ce1852a663d6c9787f409e361e7163f13ec8d9105dd22df7bd3e41
+publishedThroughVerse: 6
+textSourceHash: "9ffaa15d59b474e1238f4193b1cb17823dafb8ee288f33f63cb2dceaf7334841"
 ---
 
 *Kāṇḍa* 4 of the Mādhyandina *Śatapatha Brāhmaṇa* (traditionally known as the *Grahakāṇḍa*) continues the exposition of the Soma sacrifice begun in *Kāṇḍa* 3. Across six *adhyāyas*, it covers the morning, midday, and evening Soma pressings (*savanas*), the drawing of the ritual cups (*grahas*), the concluding *avabhṛtha* purification bath, and the extended multi-day Soma sessions (*sattras* and *ahīnas*).
 
 Each **Meaning** translates the Sanskrit chapter heading directly into English, and each **Explanation** notes the corresponding stage of *Kāṇḍa* 4. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 4.1
 

@@ -59,7 +59,7 @@ export const VEDA_HUBS: readonly VedaHub[] = [
     name: 'Atharvaveda',
     originalTitle: 'अथर्ववेदः',
     shareImage: 'assets/media/images/veda-atharvaveda.jpg',
-    shortDescription: 'Śaunaka Saṃhitā (20 Kāṇḍas, 5,619 mantras), Gopatha Brāhmaṇa, and the Muṇḍaka, Praśna, and Māṇḍūkya Upaniṣads.',
+    shortDescription: 'Śaunaka Saṃhitā (20 Kāṇḍas), Gopatha Brāhmaṇa, and the Muṇḍaka, Praśna, and Māṇḍūkya Upaniṣads.',
     traditionNote: 'Śaunaka & Pippalāda Śākhās · Brahman tradition',
   },
   {

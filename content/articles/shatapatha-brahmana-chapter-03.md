@@ -9,12 +9,15 @@ chapter: 3
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 1e42111e84633c0f8a7ca02e78bea36f726c63c1bb81a424ce26918d2a8f25a7
+publishedThroughVerse: 10
+textSourceHash: "4cfcae4e3ef90b120b3bdc91cb09d469873f6c5a669f25ec789ab7703384ae90"
 ---
 
 *Kāṇḍa* 3 of the Mādhyandina *Śatapatha Brāhmaṇa* is known as the *Adhvarakāṇḍa* and marks the transition from the *haviryajña* grain and milk offerings to the elaborate *Somayāga* (Soma sacrifice). Organized into nine *adhyāyas*, this book follows the preliminary consecration of the sacrificer, the purchase and ceremonial procession of the Soma stalks, the construction of the Soma halls and altars, and the animal sacrifice preceding the pressing day.
 
 Each **Meaning** translates the Sanskrit title or chapter entry directly into English, and each **Explanation** identifies its place in the sequence of *Kāṇḍa* 3. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 3.1
 

@@ -36,19 +36,22 @@ The catalogue lists **321 works**, including the Mahābhārata, now in the [scri
 
 ## English translations in the four Vedas
 
-The [reader catalogue](../src/app/data/scriptures.ts) groups 30 works under the Rigveda, Yajurveda, Samaveda and Atharvaveda. All 30 have English readings available without dev mode. Across those works, 13,822 of 37,315 indexed entries have English meanings and explanations. These counts include headings, fragments and editorial references. A single entry can also contain many verses. The separate Vedāṅga and Upaveda collections are outside these counts.
+Of the 45,901 indexed entries in the 30 works under the four Vedas, **15,687 have original English readings and 30,214 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Next passage |
 | --- | ---: | --- |
-| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 110 of 10,552 | Maṇḍala 1, hymn 12, verse 1 (reader entry 1.111). Continue through maṇḍala 10. |
-| [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-01.md) | 505 of 5,619 | Book 2. Books 1 and 15–17 are available. Finish books 2–14 and 18–20. Check the verse boundaries in book 11, currently stored as one entry. |
-| [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-06.md) | 386 of 2,686 | Section 7, the first of 34 remaining sections. |
-| [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 134 of 5,771 | Reader entry 1.135, the reference for section 3. Preserve the parallel recension references. |
-| Other 26 works | 12,687 of 12,687 | Audit source completeness before describing any edition as a complete Sanskrit text. |
+| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 350 of 10,552 | Maṇḍala 1, hymn 31, verse 1 (reader entry 1.351). Continue through maṇḍala 10. |
+| [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-11.md) | 1,252 of 5,930 | Book 4. Books 1–3, 11 and 15–17 are available. Finish 4–10, 12–14 and 18–20. |
+| [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-09.md) | 679 of 2,686 | Section 10. Continue through section 40. |
+| [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 646 of 5,771 | Reader entry 1.647, the reference for section 5. Preserve the parallel recension references. |
+| [Maitrāyaṇī Saṃhitā](../content/articles/maitrayani-samhita-chapter-01.md) | 70 of 708 | Begin at 1.2.4 (reader entry 1.28). All four indexes and the first 16 recitations have English. |
+| [Śatapatha Brāhmaṇa](../content/articles/shatapatha-brahmana-chapter-01.md) | 158 of 7,722 | Begin at 1.1.4.1 (reader entry 1.68). All fourteen indexes and the first three brāhmaṇas have English. |
+| Other 24 works | 12,532 of 12,532 | Check source completeness before describing any edition as a complete Sanskrit text. |
 
-- [x] Move the completed English readings for the four Vedas out of preview. Check the Sanskrit source hashes and the order of entries.
-- [ ] Translate the remaining 23,493 indexed entries in the four works above.
-- [ ] Obtain the underlying Sanskrit where the import contains only a contents list or excerpts. For example, the [Maitrāyaṇī Saṃhitā](../content/scriptures/maitrayani-samhita.json) has just 54 section headings. The [Śatapatha Brāhmaṇa](../content/scriptures/shatapatha-brahmana.json) also preserves an index. Retain source attribution and existing references when expanding these texts, then translate the new passages.
+- [x] Make the available English readings accessible without dev mode.
+- [x] Split Atharvaveda book 11 into 312 entries and translate all ten hymns.
+- [x] Add 654 Sanskrit readings from the Maitrāyaṇī Saṃhitā and 7,621 from the Śatapatha Brāhmaṇa after the existing indexes. See [source and numbering notes](../content/scriptures/README.md#vedic-editions).
+- [ ] Continue translating directly from Sanskrit at the six boundaries above. Check the printed numbering and any damaged readings as each section is translated.
 
 ## English translations in the Ramayana collection
 

@@ -9,12 +9,15 @@ chapter: 4
 tags:
   - Scriptures
   - Maitrayani Samhita
-textSourceHash: 42e9aa6da86540ea4c645917750e5509853a8bf516d4a1da0976874ee47b1bdf
+publishedThroughVerse: 14
+textSourceHash: "23d3b9b13d23fb59f61019336622cd84c3a222faa6f9cd68612fce8fedb24223"
 ---
 
 Kāṇḍa 4 is the concluding book of the *Maitrāyaṇī Saṃhitā*, serving in large part as a *khila* (supplementary) book of *brāhmaṇa* expositions and *Hotṛ* verses complementing the earlier *kāṇḍas*.
 
 In this Sanskrit Wikisource edition, Kāṇḍa 4 is indexed by fourteen *Prapāṭhaka* headings: the *Puroḍāśa-Brāhmaṇa*, the *Gonāmika* rites, two *prapāṭhakas* of *Rājasūya-Brāhmaṇa*, four *prapāṭhakas* continuing the *Soma* ritual exposition (*Adhvarādīnāṃ Trayāṇāṃ Vidhiḥ*), the *Pravargya*, and five *prapāṭhakas* of *Yājyānuvākyā* verses. Each **Meaning** translates the Sanskrit heading directly, and each **Explanation** explains its ritual role. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 4.1
 

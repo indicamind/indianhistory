@@ -9,12 +9,15 @@ chapter: 2
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 24932e30ea801ee2c52090661c0ef58c57f8d67b7b209e840936ac10e9b310ec
+publishedThroughVerse: 7
+textSourceHash: "4e4e2b7867d099b6fd74ed409861063554786f606bf0bbc0b018d0e21f7801c5"
 ---
 
 *Kāṇḍa* 2 of the Mādhyandina *Śatapatha Brāhmaṇa* is traditionally named the *Ekapādikākāṇḍa* and comprises six *adhyāyas*. Whereas *Kāṇḍa* 1 expounds the fortnightly New and Full Moon sacrifices, *Kāṇḍa* 2 explains the establishment of the sacred domestic and sacrificial fires (*Agnyādhāna*), the daily morning and evening milk oblation (*Agnihotra*), the ancestor offering (*Piṇḍapitṛyajña*), the first-fruits rite (*Āgrayaṇa*), and the four-monthly seasonal sacrifices (*Cāturmāsyāni*).
 
 Each **Meaning** translates the Sanskrit heading or chapter marker directly into English, and each **Explanation** outlines its place in the six-chapter structure of *Kāṇḍa* 2. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 2.1
 

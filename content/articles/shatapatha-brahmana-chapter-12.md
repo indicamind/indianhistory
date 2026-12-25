@@ -9,12 +9,15 @@ chapter: 12
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 8139717cb91ed6ad02b073fa3269a19ca33a09a78815f1522dba909082aa6005
+publishedThroughVerse: 10
+textSourceHash: "d5157dffad37b51f58b60e6311d19c0b070a3844750d2ecd721db29b3ee1f468"
 ---
 
 *Kāṇḍa* 12 of the Mādhyandina *Śatapatha Brāhmaṇa* is designated in the Wikisource index as the *Sautrāmaṇyubhayakāṇḍa* (also known traditionally as the *Madhyamakāṇḍa*). Across nine *adhyāyas*, it covers the year-long *gavāmayana* Soma session, expiatory rites (*prāyaścittas*) for ritual mishaps during the *Agnihotra* and Soma sacrifices, the *Sautrāmaṇī* ritual (in both its *Kaukilī* and *Caraka* forms), and funerary rites in connection with the sacred fires.
 
 Each **Meaning** translates the Sanskrit index entry directly into English, and each **Explanation** describes its role in *Kāṇḍa* 12. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 12.1
 

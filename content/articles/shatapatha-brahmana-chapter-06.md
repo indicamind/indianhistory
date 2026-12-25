@@ -9,12 +9,15 @@ chapter: 6
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: b70ce200f4b90ef1ecaabfae2ff1c47be2efa6babff799cb3f9006221a10d619
+publishedThroughVerse: 3
+textSourceHash: "89b1996ed2be9ac6d528859e1a1498b8f1324a0420f75536644c35291b4b0e65"
 ---
 
 With *Kāṇḍa* 6, the *Śatapatha Brāhmaṇa* enters its central *Agnicayana* books (*Kāṇḍas* 6–9), which are traditionally associated with the authority of Śāṇḍilya rather than Yājñavalkya. *Kāṇḍa* 6 opens with cosmological creation from Prajāpati and details the ritual fashioning and consecration of the *ukhā* (clay fire-pan) in which the sacred fire is carried for a year before the brick altar is built.
 
 Each **Meaning** translates the Sanskrit index entries directly into English, and each **Explanation** clarifies the ritual subject and chapter division of *Kāṇḍa* 6. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 6.1
 

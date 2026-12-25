@@ -418,7 +418,7 @@ export const scriptureBooks: readonly ScriptureCatalogEntry[] = [{
   veda: 'atharvaveda',
   vedicLayer: 'Saṃhitā',
   shakha: 'Śaunaka Śākhā',
-  shortDescription: 'Twenty Kāṇḍas and 5,619 mantras covering healing, cosmology, Pṛthivī Sūkta, and statecraft.',
+  shortDescription: 'Twenty Kāṇḍas covering healing, cosmology, Pṛthivī Sūkta, and statecraft.',
   shareImage: 'assets/media/images/vedic-samhita.jpg',
   originalTitle: 'अथर्ववेदसंहिता',
   englishChapterTitles: [],

@@ -9,12 +9,15 @@ chapter: 9
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: e67621118bab8e30edb1c02ae98112345e682c064b86816483006de5a9a7821f
+publishedThroughVerse: 7
+textSourceHash: "cea6ba6ced61a2e18e48c6dc99f035dad8701fbedfbb537dd4936e2051d795df"
 ---
 
 *Kāṇḍa* 9 of the Mādhyandina *Śatapatha Brāhmaṇa* is called the *Sañciti Kāṇḍa* and brings the ritual construction of the *Agnicayana* altar to completion across five *adhyāyas*. It covers the *Śatarudriya* oblations, the anointing and consecration of the piled altar, the bringing forward of the sacred fire onto the completed *uttaravedi*, the *Vasordhārā* ("stream of wealth") continuous butter libation, and the *Vājaprasavīya* and *Agniyukti* rites.
 
 Each **Meaning** translates the Sanskrit entry directly into English, and each **Explanation** clarifies the chapter sequence and the archival cross-reference preserved at the end of the Wikisource index entry. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 9.1
 

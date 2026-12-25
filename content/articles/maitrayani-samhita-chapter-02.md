@@ -9,12 +9,15 @@ chapter: 2
 tags:
   - Scriptures
   - Maitrayani Samhita
-textSourceHash: 290087d42cf67055b2b0b89ee34c5e21f2660f1639adac7bb37f1a3a7f16bbad
+publishedThroughVerse: 13
+textSourceHash: "15de0c24d649f69b42bd870c6a799f8b317efd271913df505b7e6e2688f6a61b"
 ---
 
 Kāṇḍa 2 of the *Maitrāyaṇī Saṃhitā* moves from the obligatory periodic sacrifices of Kāṇḍa 1 to optional rites (*kāmya*), royal consecration, and the mantras of the great brick fire-altar (*Agnicayana*).
 
-In this Sanskrit Wikisource edition, the chapter consists of the thirteen *Prapāṭhaka* headings of Kāṇḍa 2: four *prapāṭhakas* of optional *iṣṭi* offerings, one of optional animal sacrifices, the *Rājasūya* royal consecration mantras, and seven *prapāṭhakas* devoted to *Agniciti* (the piling of the fire altar). Each **Meaning** translates the Sanskrit heading directly, and each **Explanation** describes its ritual scope. [1]
+In this Sanskrit Wikisource edition, the chapter opens with the thirteen *Prapāṭhaka* headings of Kāṇḍa 2: four *prapāṭhakas* of optional *iṣṭi* offerings, one of optional animal sacrifices, the *Rājasūya* royal consecration mantras, and seven *prapāṭhakas* devoted to *Agniciti* (the piling of the fire altar). Each **Meaning** translates the Sanskrit heading directly, and each **Explanation** describes its ritual scope. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 2.1
 

@@ -9,12 +9,15 @@ chapter: 7
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 858bee4063c6881f277d9f4997b51e438dac0e06076fcf375f501ae8f8cdd240
+publishedThroughVerse: 6
+textSourceHash: "95fb3eb290bb4a73e95cf1c4099e2440a4bd46e5ef8b914b5de185d9a7ae860e"
 ---
 
 *Kāṇḍa* 7 of the Mādhyandina *Śatapatha Brāhmaṇa* continues the *Agnicayana* exposition across five *adhyāyas*. Beginning with the construction of the *Gārhapatya* hearth and the purification and ploughing of the altar ground (*kṣetra*), it moves through the laying of the golden man (*hiraṇyapuruṣa*), the lotus leaf, the tortoise, and the bricks of the first altar layer (*prathamā citi*).
 
 Each **Meaning** translates the Sanskrit section title or chapter entry directly into English, and each **Explanation** locates its subject within *Kāṇḍa* 7. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 7.1
 

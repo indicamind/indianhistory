@@ -9,12 +9,15 @@ chapter: 11
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 8c4bd3e9ddffaef028ae3e908ff76bc2ed6655ad695e813a8e0558f201dc6f21
+publishedThroughVerse: 9
+textSourceHash: "160931d07719d0c205feb75c7dc2f38171478869f1a5e76070686b23e7bea9e1"
 ---
 
 *Kāṇḍa* 11 of the Mādhyandina *Śatapatha Brāhmaṇa* is called the *Aṣṭādhyāyī Kāṇḍa* ("Eight-Chapter Section") and is also known as the *Saṅgraha* ("Compendium"). Comprising eight *adhyāyas*, it gathers supplementary explanations on the New and Full Moon sacrifices, the *Agnihotra*, the *Pañcamahāyajñas* (five great daily sacrifices), the *Upanayana* (student initiation), Vedic study (*svādhyāya*), and notable legends including Purūravas and Urvaśī and Bhr̥gu's vision of the other world.
 
 Each **Meaning** translates the Sanskrit index entry directly into English, and each **Explanation** outlines the place of that entry in *Kāṇḍa* 11. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 11.1
 

@@ -9,12 +9,15 @@ chapter: 8
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: dfc164fa7693b3d79d1b2a7f41c21f1ad881c8ff156d6faa2f0af1fd679546a8
+publishedThroughVerse: 2
+textSourceHash: "744a1e6e1f6ba550174960cf2d420bc7ce94836ee8619ce284fc3799ed223b49"
 ---
 
 *Kāṇḍa* 8 of the Mādhyandina *Śatapatha Brāhmaṇa* is called the *Citi Kāṇḍa* ("Section on the Altar Layers") and comprises seven *adhyāyas*. Following the first layer laid at the end of *Kāṇḍa* 7, *Kāṇḍa* 8 expounds the construction and cosmological symbolism of the second, third, fourth, and fifth brick layers (*citayaḥ*) of the falcon-shaped *Agnicayana* fire-altar.
 
 Each **Meaning** translates the Sanskrit index entry directly into English, and each **Explanation** explains the title and the seven-chapter layout of *Kāṇḍa* 8. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 8.1
 

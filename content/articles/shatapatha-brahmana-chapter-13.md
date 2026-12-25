@@ -9,12 +9,15 @@ chapter: 13
 tags:
   - Scriptures
   - Shatapatha Brahmana
-textSourceHash: 5d902af49b342c176bce706a64bf638adc6645884779ae155c3c3bef73c5c751
+publishedThroughVerse: 9
+textSourceHash: "7805336f3f4c9c9669a7f3a7d7bcf82517c6f8fe3766e0488191d8e78818c2c9"
 ---
 
 *Kāṇḍa* 13 of the Mādhyandina *Śatapatha Brāhmaṇa* is called the *Aśvamedhakāṇḍa* ("Section on the Horse Sacrifice") and comprises eight *adhyāyas*. In addition to the year-long *Aśvamedha* performed by a sovereign king, it expounds the *Puruṣamedha* (symbolic human sacrifice), the *Sarvamedha* (universal sacrifice), the *Pitṛmedha* (ancestral funerary monument rite), and the *Pravargya* preliminary rules.
 
 Each **Meaning** translates the Sanskrit index entry directly into English, and each **Explanation** outlines the subject of each *adhyāya* within *Kāṇḍa* 13. [1]
+
+The English notes cover the opening index. The Sanskrit passages follow the index in source order, with their own reference numbers.
 
 ## 13.1
 

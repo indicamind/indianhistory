@@ -5,6 +5,19 @@ const {createHash} = require('node:crypto');
 const {parseFragment} = require('parse5');
 const {readBooks, manuscripts, compileCommentary} = require('../scripts/build-scriptures');
 const {scriptureCatalogue} = require('../scripts/generate-share-pages');
+const {toIAST} = require('../scripts/sanskrit-transliteration');
+
+function compileWords(dictionary) {
+  return Object.fromEntries(Object.entries(dictionary).map(([form, value]) => {
+    const parts = Array.isArray(value) ? value : [form];
+    if (!parts.length) throw Error('Empty word split for ' + form);
+    return [form, parts.map(text => {
+      const meaning = dictionary[text];
+      if (typeof meaning !== 'string' || !meaning.trim()) throw Error('Missing word meaning for ' + text);
+      return {text, roman:toIAST(text), meaning};
+    })];
+  }));
+}
 
 function plainText(html) {
   function visit(node) {
@@ -19,6 +32,10 @@ function plainText(html) {
 function build(root, destination) {
   fs.mkdirSync(destination, {recursive:true});
   fs.copyFileSync(path.join(root,'scripture-reminders/labels.json'),path.join(destination,'labels.json'));
+  const words = JSON.parse(fs.readFileSync(path.join(root,'scripture-reminders/word-meanings.json'),'utf8'));
+  fs.writeFileSync(path.join(destination,'words.json'), JSON.stringify({
+    sanskrit:compileWords(words.sanskrit), awadhi:compileWords(words.awadhi)
+  }));
   const catalogue = new Map(scriptureCatalogue(root).map(b => [b.slug,b]));
   const sources = new Map();
   for (const doc of manuscripts(root)) {
@@ -54,7 +71,8 @@ function build(root, destination) {
 
 function snapshot(root,cache) {
   const files = ['src/app/data/scriptures.ts','scripts/generate-share-pages.js','scripts/build-scriptures.js',
-    'scripts/sanskrit-transliteration.js','scripture-reminders/library.cjs','scripture-reminders/labels.json','package-lock.json'];
+    'scripts/sanskrit-transliteration.js','scripture-reminders/library.cjs','scripture-reminders/labels.json',
+    'scripture-reminders/word-meanings.json','package-lock.json'];
   for (const dir of ['content/scriptures','content/articles']) {
     files.push(...fs.readdirSync(path.join(root,dir)).sort().map(f=>dir+'/'+f));
   }

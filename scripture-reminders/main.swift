@@ -12,8 +12,45 @@ func unlocked() -> Bool {
 
 final class ReadingPanel: NSPanel {
     override var canBecomeKey: Bool { true }
+
+    // Wait for click or drag before handing the press to SwiftUI. Otherwise
+    // buttons and selectable text can capture the drag before the window does.
+    private var press: NSEvent?
+    private var dragging = false
+
+    override func sendEvent(_ event: NSEvent) {
+        switch event.type {
+        case .leftMouseDown:
+            dragging = false
+            press = event.modifierFlags.contains(.shift) ? nil : event
+            if press != nil { return }
+        case .leftMouseDragged, .leftMouseUp:
+            guard let down = press else { break }
+            let anchor = down.locationInWindow
+            let dx = event.locationInWindow.x - anchor.x
+            let dy = event.locationInWindow.y - anchor.y
+            if hypot(dx, dy) >= 4 { dragging = true }
+            if event.type == .leftMouseUp { press = nil }
+            if dragging {
+                setFrameOrigin(NSPoint(x: frame.minX + dx, y: frame.minY + dy))
+            } else if event.type == .leftMouseUp {
+                // Native controls can enter a tracking loop during mouseDown.
+                NSApp.postEvent(event, atStart: true)
+                super.sendEvent(down)
+            }
+            return
+        default: break
+        }
+        super.sendEvent(event)
+    }
+
     // Esc should not silently count a reading or hide a pending passage.
     override func cancelOperation(_ sender: Any?) {}
+}
+
+// The panel stays nonactivating, even when another app has keyboard focus.
+final class PanelContent: NSHostingView<AnyView> {
+    override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
 }
 
 final class Reader: NSObject, ObservableObject {
@@ -56,7 +93,8 @@ final class Reader: NSObject, ObservableObject {
                              backing: .buffered, defer: false)
         panel.isFloatingPanel = true
         panel.hidesOnDeactivate = false
-        panel.isMovableByWindowBackground = true
+        panel.isMovable = true
+        panel.isMovableByWindowBackground = false
         panel.hasShadow = true
         panel.backgroundColor = .clear
         panel.isOpaque = false
@@ -64,7 +102,9 @@ final class Reader: NSObject, ObservableObject {
         panel.collectionBehavior = [.canJoinAllSpaces,.fullScreenAuxiliary,.ignoresCycle]
         let area = NSScreen.main?.visibleFrame ?? NSRect(x: 0, y: 0, width: 900, height: 700)
         let size = NSSize(width: min(510, area.width-28), height: min(610, area.height-28))
-        panel.contentView = NSHostingView(rootView: ReaderView(reader: self).frame(width: size.width, height: size.height))
+        let content = PanelContent(rootView: AnyView(ReaderView(reader: self)
+            .frame(width: size.width, height: size.height)))
+        panel.contentView = content
         panel.setFrame(NSRect(x: area.maxX-size.width-14, y: area.maxY-size.height-14,
                               width: size.width, height: size.height), display: true)
         item = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
@@ -192,10 +232,14 @@ struct ReaderView: View {
     var body: some View {
         VStack(spacing: 0) {
             HStack {
-                Image(systemName: "book")
-                Text(label("Scripture Reminders")).font(.caption.bold()).tracking(1.5)
-                Spacer()
-                if reader.prefs.paused { Text(label("Paused")).font(.caption) }
+                HStack {
+                    Image(systemName: "line.3.horizontal")
+                    Text(label("Scripture Reminders")).font(.caption.bold()).tracking(1.5)
+                    Spacer()
+                    if reader.prefs.paused { Text(label("Paused")).font(.caption) }
+                }
+                .padding(.vertical, 16)
+                .help(label("Drag to move"))
                 if !reader.configuring {
                     Button(action: reader.settings) { Image(systemName: "slider.horizontal.3") }
                         .help(label("Settings"))
@@ -206,7 +250,7 @@ struct ReaderView: View {
                 } label: { Image(systemName: "xmark") }
                 .help(reader.configuring || reader.reviewing ? label("Close") : label("Mark read and close"))
             }
-            .foregroundStyle(.secondary).buttonStyle(.plain).padding(18)
+            .foregroundStyle(.secondary).buttonStyle(.plain).padding(.horizontal, 18)
             Divider()
             if !reader.error.isEmpty {
                 Text(reader.error).foregroundStyle(.red).padding()
@@ -253,6 +297,30 @@ struct PassageView: View {
                 if prefs.english, let meaning = verse.meaning {
                     Divider()
                     Text(meaning).font(.system(size: size * 0.86, design: .serif)).lineSpacing(4)
+                }
+                if prefs.showWords {
+                    let matches = reader.library.glossary.lookup(verse.text, book: b.slug)
+                    Divider()
+                    HStack {
+                        Text(label("Word meanings")).bold()
+                        Spacer()
+                        Text(label("Words matched") + " · \(matches.matched) / \(matches.total)")
+                            .font(.caption).foregroundStyle(.secondary)
+                    }
+                    LazyVStack(alignment: .leading, spacing: 8) {
+                        ForEach(matches.words.indices, id: \.self) { i in
+                            let word = matches.words[i]
+                            HStack(alignment: .firstTextBaseline, spacing: 12) {
+                                VStack(alignment: .leading) {
+                                    Text(word.text).font(.system(size: size * 0.9))
+                                    if prefs.roman {
+                                        Text(word.roman).italic().foregroundStyle(.secondary)
+                                    }
+                                }.frame(maxWidth: .infinity, alignment: .leading)
+                                Text(word.meaning).frame(maxWidth: .infinity, alignment: .leading)
+                            }.font(.system(size: size * 0.8))
+                        }
+                    }
                 }
                 if prefs.notes, let note = verse.explanation {
                     Text(note).font(.system(size: size * 0.75)).foregroundStyle(.secondary).lineSpacing(3)
@@ -351,7 +419,7 @@ struct SettingsView: View {
                     Text("/ \(ch.count)").monospacedDigit()
                 }
                 Text(ch.title).lineLimit(1).foregroundStyle(.secondary)
-                Text(label("English") + "  ·  \(ch.translated) / \(ch.count)").font(.caption)
+                Text(label("Passages with English") + "  ·  \(ch.translated) / \(ch.count)").font(.caption)
                 Divider()
                 HStack {
                     Stepper(label("Interval") + " \(prefs.interval) " + label("min"), value: $prefs.interval, in: 1...240)
@@ -363,6 +431,7 @@ struct SettingsView: View {
                     Toggle(label("English"), isOn: $prefs.english)
                     Toggle(label("Explanations"), isOn: $prefs.notes)
                 }
+                Toggle(label("Word meanings"), isOn: $prefs.showWords)
                 Toggle(label("Repeat book"), isOn: $prefs.repeatBook)
                 HStack {
                     Toggle(label("Quiet hours"), isOn: $prefs.quiet)

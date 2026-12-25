@@ -1,5 +1,39 @@
 import Foundation
 
+struct WordMeaning: Decodable {
+    let text, roman, meaning: String
+}
+
+struct Glossary: Decodable {
+    let sanskrit, awadhi: [String: [WordMeaning]]
+
+    func lookup(_ text: String, book: String) -> (words: [WordMeaning], matched: Int, total: Int) {
+        let dictionary = book == "ramcharitmanas" ? awadhi : sanskrit
+        var words = [WordMeaning]()
+        var token = ""
+        var total = 0, matched = 0
+        func flush() {
+            guard !token.isEmpty else { return }
+            total += 1
+            if let parts = dictionary[token] {
+                words.append(contentsOf: parts)
+                matched += 1
+            }
+            token = ""
+        }
+        for scalar in text.precomposedStringWithCanonicalMapping.unicodeScalars {
+            switch scalar.value {
+            // Ignore Vedic accents and invisible joiners within a word.
+            case 0x951...0x957, 0x1CD0...0x1CFF, 0xA8E0...0xA8FF, 0x200B...0x200D: continue
+            case 0x900...0x963: token.unicodeScalars.append(scalar)
+            default: flush()
+            }
+        }
+        flush()
+        return (words, matched, total)
+    }
+}
+
 struct Verse: Decodable {
     let id, text, roman: String
     let meaning, explanation: String?
@@ -54,6 +88,12 @@ struct Preferences: Codable {
     var size = 21
     var roman = false
     var english = true
+    // Older saved preferences have no word-meanings key.
+    private var wordMeanings: Bool?
+    var showWords: Bool {
+        get { wordMeanings ?? true }
+        set { wordMeanings = newValue }
+    }
     var notes = false
     var paused = false
     var repeatBook = true
@@ -105,9 +145,11 @@ struct Countdown {
 struct Library {
     let root: URL
     let books: [Book]
+    let glossary: Glossary
 
     init(_ url: URL) throws {
         root = url
+        glossary = try JSONDecoder().decode(Glossary.self, from: Data(contentsOf: url.appendingPathComponent("words.json")))
         books = try JSONDecoder().decode([Book].self, from: Data(contentsOf: url.appendingPathComponent("index.json")))
         guard !books.isEmpty, books.allSatisfy({ !$0.chapters.isEmpty && $0.chapters.allSatisfy { $0.count > 0 } })
         else { throw CocoaError(.fileReadCorruptFile) }

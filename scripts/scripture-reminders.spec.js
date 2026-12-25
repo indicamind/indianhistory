@@ -33,9 +33,17 @@ describe('Scripture Reminders', () => {
       add('first');
       write('src/app/data/scriptures.ts','export const scriptureBooks = [];');
       write('scripture-reminders/labels.json','{}');
+      write('scripture-reminders/word-meanings.json',JSON.stringify({
+        sanskrit:{'चैव':['च','एव'],'च':'and','एव':'indeed'}, awadhi:{'जो':'who'}
+      }));
       write('content/drafts/articles/first.md','---\nscriptureChapterFor: first\nchapter: 1\n---\nPRIVATE');
       const output = path.join(root,'scripture-reminders');
       assert.equal(build(root,output)[0].chapters[0].translated,0);
+      const words = JSON.parse(fs.readFileSync(path.join(output,'words.json'),'utf8'));
+      assert.deepEqual(words.sanskrit['चैव'], [
+        {text:'च',roman:'ca',meaning:'and'}, {text:'एव',roman:'eva',meaning:'indeed'}
+      ]);
+      assert.equal(words.awadhi['जो'][0].meaning,'who');
       add('added-later');
       const hash = createHash('sha256').update(JSON.stringify(chapter)).digest('hex');
       write('content/articles/first.md', [

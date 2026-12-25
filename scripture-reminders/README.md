@@ -9,7 +9,9 @@ This macOS menu-bar app reads the scriptures in this repository. It shows a floa
 3. Set the text size, reminder interval (1–240 minutes) and quiet hours. Select **Save and read** to open the passage. When paused, you can still read manually.
 4. Open the book icon in the menu bar to read now, change settings, pause, resume or quit.
 
-The original text is always visible. Transliteration, English translation and explanations can each be enabled separately. The settings show how many entries in the selected chapter have English. Untranslated passages retain their place in the sequence.
+The original text is always visible. Transliteration, English translation, word meanings and explanations can each be enabled separately. The settings show how many entries in the selected chapter have English. Untranslated passages retain their place in the sequence.
+
+**Word meanings** is on by default. It shows English glosses in reading order, even for passages without a full translation. **Words matched** counts written forms found in the offline glossary. Some joined forms expand into several rows. Coverage is partial, and a word may have several possible senses. Enable **Transliteration** to see each matched word in Roman script.
 
 | Control | Effect |
 | --- | --- |
@@ -19,9 +21,13 @@ The original text is always visible. Transliteration, English translation and ex
 | Snooze | Show the same pending passage after 5, 10, 15, 30 or 60 active minutes. |
 | Repeat book | Restart at the beginning after the final passage. With repeat disabled, reminders stop at the end of the book. |
 
-Drag the panel by the header. The timer waits while a panel is open and pauses during quiet hours, screen lock, sleep or a user switch. Quiet hours use local time and can cross midnight. Locking the screen hides a pending passage without marking it read. The app keeps one reading session active per macOS user.
+Drag anywhere on the panel to move it, including the text and buttons. Hold Shift while dragging to select text. Scroll with the trackpad or mouse wheel.
+
+The timer waits while a panel is open and pauses during quiet hours, screen lock, sleep or a user switch. Quiet hours use local time and can cross midnight. Locking the screen hides a pending passage without marking it read. The app keeps one reading session active per macOS user.
 
 ## Data and updates
+
+`word-meanings.json` contains original English glosses for Sanskrit and a separate table for the Awadhi Ramcharitmanas, including its Sanskrit invocations. Enter a written form without Vedic accents and provide either its meaning or an ordered array of forms with their own meanings. The reader skips unknown forms.
 
 The launcher discovers every book in `content/scriptures` and reads names and search aliases from `src/app/data/scriptures.ts`. It uses the site's chapter parser, transliteration and published commentary compiler. Only English in `content/articles` is included. An excerpt ends at its published boundary. The text sources, credits and licenses are recorded in each scripture JSON file.
 

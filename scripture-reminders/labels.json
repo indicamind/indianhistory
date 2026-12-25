@@ -37,7 +37,11 @@
     "Beginning": "आरंभ",
     "Save and read": "सहेजें और पढ़ें",
     "Could not save": "सहेज नहीं सके",
-    "min": "मिनट"
+    "min": "मिनट",
+    "Drag to move": "खिसकाने के लिए खींचें",
+    "Passages with English": "अंग्रेज़ी अनुवाद वाले अंश",
+    "Word meanings": "शब्दार्थ",
+    "Words matched": "मिले हुए शब्द"
   },
   "bn": {
     "Scripture Reminders": "গ্রন্থ পাঠের স্মারক",
@@ -77,7 +81,11 @@
     "Beginning": "শুরু",
     "Save and read": "সংরক্ষণ করে পড়ুন",
     "Could not save": "সংরক্ষণ করা যায়নি",
-    "min": "মিনিট"
+    "min": "মিনিট",
+    "Drag to move": "সরাতে টানুন",
+    "Passages with English": "ইংরেজি অনুবাদসহ অংশ",
+    "Word meanings": "শব্দার্থ",
+    "Words matched": "মিল পাওয়া শব্দ"
   },
   "ta": {
     "Scripture Reminders": "நூல் வாசிப்பு நினைவூட்டல்",
@@ -117,7 +125,11 @@
     "Beginning": "ஆரம்பம்",
     "Save and read": "சேமித்துப் படி",
     "Could not save": "சேமிக்க இயலவில்லை",
-    "min": "நிமி"
+    "min": "நிமி",
+    "Drag to move": "நகர்த்த இழுக்கவும்",
+    "Passages with English": "ஆங்கில மொழிபெயர்ப்புள்ள பகுதிகள்",
+    "Word meanings": "சொற்பொருள்",
+    "Words matched": "பொருந்திய சொற்கள்"
   },
   "te": {
     "Scripture Reminders": "గ్రంథ పఠన గుర్తింపులు",
@@ -157,7 +169,11 @@
     "Beginning": "మొదలు",
     "Save and read": "భద్రపరచి చదవండి",
     "Could not save": "భద్రపరచలేకపోయాం",
-    "min": "నిమి"
+    "min": "నిమి",
+    "Drag to move": "తరలించడానికి లాగండి",
+    "Passages with English": "ఆంగ్ల అనువాదం ఉన్న భాగాలు",
+    "Word meanings": "పదాల అర్థాలు",
+    "Words matched": "సరిపోలిన పదాలు"
   },
   "mr": {
     "Scripture Reminders": "ग्रंथवाचन स्मरण",
@@ -197,7 +213,11 @@
     "Beginning": "सुरुवात",
     "Save and read": "जतन करा आणि वाचा",
     "Could not save": "जतन करता आले नाही",
-    "min": "मि."
+    "min": "मि.",
+    "Drag to move": "हलवण्यासाठी ओढा",
+    "Passages with English": "इंग्रजी अनुवाद असलेले उतारे",
+    "Word meanings": "शब्दार्थ",
+    "Words matched": "जुळलेले शब्द"
   },
   "ur": {
     "Scripture Reminders": "مطالعے کی یاد دہانی",
@@ -237,7 +257,11 @@
     "Beginning": "آغاز",
     "Save and read": "محفوظ کر کے پڑھیں",
     "Could not save": "محفوظ نہیں ہو سکا",
-    "min": "منٹ"
+    "min": "منٹ",
+    "Drag to move": "منتقل کرنے کے لیے کھینچیں",
+    "Passages with English": "انگریزی ترجمے والے اقتباسات",
+    "Word meanings": "الفاظ کے معنی",
+    "Words matched": "ملنے والے الفاظ"
   },
   "gu": {
     "Scripture Reminders": "ગ્રંથ વાંચન સ્મરણ",
@@ -277,7 +301,11 @@
     "Beginning": "શરૂઆત",
     "Save and read": "સાચવો અને વાંચો",
     "Could not save": "સાચવી શકાયું નથી",
-    "min": "મિનિટ"
+    "min": "મિનિટ",
+    "Drag to move": "ખસેડવા માટે ખેંચો",
+    "Passages with English": "અંગ્રેજી અનુવાદ ધરાવતા અંશો",
+    "Word meanings": "શબ્દાર્થ",
+    "Words matched": "મેળ ખાતા શબ્દો"
   },
   "kn": {
     "Scripture Reminders": "ಗ್ರಂಥ ಓದಿನ ಜ್ಞಾಪನೆ",
@@ -317,7 +345,11 @@
     "Beginning": "ಆರಂಭ",
     "Save and read": "ಉಳಿಸಿ ಓದಿ",
     "Could not save": "ಉಳಿಸಲು ಆಗಲಿಲ್ಲ",
-    "min": "ನಿಮಿಷ"
+    "min": "ನಿಮಿಷ",
+    "Drag to move": "ಸರಿಸಲು ಎಳೆಯಿರಿ",
+    "Passages with English": "ಇಂಗ್ಲಿಷ್ ಅನುವಾದವಿರುವ ಭಾಗಗಳು",
+    "Word meanings": "ಪದಗಳ ಅರ್ಥ",
+    "Words matched": "ಹೊಂದಿದ ಪದಗಳು"
   },
   "ml": {
     "Scripture Reminders": "ഗ്രന്ഥവായന ഓർമ്മപ്പെടുത്തൽ",
@@ -357,7 +389,11 @@
     "Beginning": "തുടക്കം",
     "Save and read": "സൂക്ഷിച്ച് വായിക്കുക",
     "Could not save": "സൂക്ഷിക്കാനായില്ല",
-    "min": "മിനിറ്റ്"
+    "min": "മിനിറ്റ്",
+    "Drag to move": "നീക്കാൻ വലിക്കുക",
+    "Passages with English": "ഇംഗ്ലീഷ് പരിഭാഷയുള്ള ഭാഗങ്ങൾ",
+    "Word meanings": "വാക്കുകളുടെ അർത്ഥം",
+    "Words matched": "പൊരുത്തപ്പെട്ട വാക്കുകൾ"
   },
   "pa": {
     "Scripture Reminders": "ਗ੍ਰੰਥ ਪੜ੍ਹਨ ਦੀ ਯਾਦ",
@@ -397,7 +433,11 @@
     "Beginning": "ਸ਼ੁਰੂ",
     "Save and read": "ਸੰਭਾਲੋ ਤੇ ਪੜ੍ਹੋ",
     "Could not save": "ਸੰਭਾਲਿਆ ਨਹੀਂ ਗਿਆ",
-    "min": "ਮਿੰਟ"
+    "min": "ਮਿੰਟ",
+    "Drag to move": "ਹਿਲਾਉਣ ਲਈ ਖਿੱਚੋ",
+    "Passages with English": "ਅੰਗਰੇਜ਼ੀ ਅਨੁਵਾਦ ਵਾਲੇ ਅੰਸ਼",
+    "Word meanings": "ਸ਼ਬਦਾਂ ਦੇ ਅਰਥ",
+    "Words matched": "ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ"
   },
   "or": {
     "Scripture Reminders": "ଗ୍ରନ୍ଥ ପଠନ ସ୍ମାରକ",
@@ -437,7 +477,11 @@
     "Beginning": "ଆରମ୍ଭ",
     "Save and read": "ସଞ୍ଚି ପଢ଼ନ୍ତୁ",
     "Could not save": "ସଞ୍ଚି ହେଲା ନାହିଁ",
-    "min": "ମିନିଟ୍"
+    "min": "ମିନିଟ୍",
+    "Drag to move": "ଘୁଞ୍ଚାଇବାକୁ ଟାଣନ୍ତୁ",
+    "Passages with English": "ଇଂରାଜୀ ଅନୁବାଦ ଥିବା ଅଂଶ",
+    "Word meanings": "ଶବ୍ଦାର୍ଥ",
+    "Words matched": "ମେଳ ଖାଇଥିବା ଶବ୍ଦ"
   },
   "sa": {
     "Scripture Reminders": "ग्रन्थपठनस्मारणम्",
@@ -477,7 +521,11 @@
     "Beginning": "आदिः",
     "Save and read": "सङ्गृह्य पठतु",
     "Could not save": "सङ्ग्रहो न सिद्धः",
-    "min": "निमेषाः"
+    "min": "निमेषाः",
+    "Drag to move": "स्थानान्तरणाय आकर्षयतु",
+    "Passages with English": "आङ्ग्लानुवादयुक्ताः अंशाः",
+    "Word meanings": "शब्दार्थाः",
+    "Words matched": "लब्धाः शब्दाः"
   },
   "ne": {
     "Scripture Reminders": "ग्रन्थ पठन सम्झना",
@@ -517,7 +565,11 @@
     "Beginning": "सुरु",
     "Save and read": "सुरक्षित गरी पढ्नुहोस्",
     "Could not save": "सुरक्षित गर्न सकिएन",
-    "min": "मिनेट"
+    "min": "मिनेट",
+    "Drag to move": "सार्न तान्नुहोस्",
+    "Passages with English": "अङ्ग्रेजी अनुवाद भएका अंशहरू",
+    "Word meanings": "शब्दार्थ",
+    "Words matched": "मिलेका शब्दहरू"
   },
   "si": {
     "Scripture Reminders": "ග්‍රන්ථ කියවීමේ සිහිකැඳවීම්",
@@ -557,7 +609,11 @@
     "Beginning": "මුල",
     "Save and read": "සුරැක කියවන්න",
     "Could not save": "සුරැකිය නොහැක",
-    "min": "මිනිත්තු"
+    "min": "මිනිත්තු",
+    "Drag to move": "ගෙන යාමට අදින්න",
+    "Passages with English": "ඉංග්‍රීසි පරිවර්තනය සහිත කොටස්",
+    "Word meanings": "වචනවල අර්ථ",
+    "Words matched": "ගැළපුණු වචන"
   },
   "ks": {
     "Scripture Reminders": "کتاب پَرُن یاد دِیُن",
@@ -597,7 +653,11 @@
     "Beginning": "شروع",
     "Save and read": "محفوظ کٔرِتھ پَریو",
     "Could not save": "محفوظ گٔو نہٕ",
-    "min": "مِنٹ"
+    "min": "مِنٹ",
+    "Drag to move": "جایہٕ بدلٲونہٕ خٲطرٕ ژھارِو",
+    "Passages with English": "اَنٛگریٖزی ترجمہٕ والۍ حِصہٕ",
+    "Word meanings": "لفظن ہُنٛد مطلب",
+    "Words matched": "میٚل کھین وٲلۍ لفظ"
   },
   "es": {
     "Scripture Reminders": "Recordatorios de lectura",
@@ -637,7 +697,11 @@
     "Beginning": "Inicio",
     "Save and read": "Guardar y leer",
     "Could not save": "No se pudo guardar",
-    "min": "min"
+    "min": "min",
+    "Drag to move": "Arrastra para mover",
+    "Passages with English": "Pasajes traducidos al inglés",
+    "Word meanings": "Significado de las palabras",
+    "Words matched": "Palabras encontradas"
   },
   "fr": {
     "Scripture Reminders": "Rappels de lecture",
@@ -677,7 +741,11 @@
     "Beginning": "Début",
     "Save and read": "Enregistrer et lire",
     "Could not save": "Échec de l’enregistrement",
-    "min": "min"
+    "min": "min",
+    "Drag to move": "Faire glisser pour déplacer",
+    "Passages with English": "Passages traduits en anglais",
+    "Word meanings": "Sens des mots",
+    "Words matched": "Mots trouvés"
   },
   "de": {
     "Scripture Reminders": "Leseerinnerungen",
@@ -717,7 +785,11 @@
     "Beginning": "Anfang",
     "Save and read": "Speichern und lesen",
     "Could not save": "Speichern fehlgeschlagen",
-    "min": "Min."
+    "min": "Min.",
+    "Drag to move": "Zum Verschieben ziehen",
+    "Passages with English": "Passagen mit englischer Übersetzung",
+    "Word meanings": "Wortbedeutungen",
+    "Words matched": "Gefundene Wörter"
   },
   "pt": {
     "Scripture Reminders": "Lembretes de leitura",
@@ -757,7 +829,11 @@
     "Beginning": "Início",
     "Save and read": "Salvar e ler",
     "Could not save": "Não foi possível salvar",
-    "min": "min"
+    "min": "min",
+    "Drag to move": "Arraste para mover",
+    "Passages with English": "Trechos com tradução em inglês",
+    "Word meanings": "Significado das palavras",
+    "Words matched": "Palavras encontradas"
   },
   "ru": {
     "Scripture Reminders": "Напоминания о чтении",
@@ -797,7 +873,11 @@
     "Beginning": "Начало",
     "Save and read": "Сохранить и читать",
     "Could not save": "Не удалось сохранить",
-    "min": "мин"
+    "min": "мин",
+    "Drag to move": "Перетащите для перемещения",
+    "Passages with English": "Отрывки с английским переводом",
+    "Word meanings": "Значения слов",
+    "Words matched": "Найдено слов"
   },
   "ar": {
     "Scripture Reminders": "تذكيرات القراءة",
@@ -837,7 +917,11 @@
     "Beginning": "البداية",
     "Save and read": "حفظ وقراءة",
     "Could not save": "تعذر الحفظ",
-    "min": "دقيقة"
+    "min": "دقيقة",
+    "Drag to move": "اسحب للنقل",
+    "Passages with English": "مقاطع مترجمة إلى الإنجليزية",
+    "Word meanings": "معاني الكلمات",
+    "Words matched": "الكلمات المطابقة"
   },
   "fa": {
     "Scripture Reminders": "یادآور مطالعه",
@@ -877,7 +961,11 @@
     "Beginning": "آغاز",
     "Save and read": "ذخیره و خواندن",
     "Could not save": "ذخیره نشد",
-    "min": "دقیقه"
+    "min": "دقیقه",
+    "Drag to move": "برای جابه‌جایی بکشید",
+    "Passages with English": "بخش‌های دارای ترجمهٔ انگلیسی",
+    "Word meanings": "معنی واژه‌ها",
+    "Words matched": "واژه‌های یافت‌شده"
   },
   "he": {
     "Scripture Reminders": "תזכורות לקריאה",
@@ -917,7 +1005,11 @@
     "Beginning": "התחלה",
     "Save and read": "שמירה וקריאה",
     "Could not save": "השמירה נכשלה",
-    "min": "דק׳"
+    "min": "דק׳",
+    "Drag to move": "גרירה להזזה",
+    "Passages with English": "קטעים עם תרגום לאנגלית",
+    "Word meanings": "פירושי מילים",
+    "Words matched": "מילים שנמצאו"
   },
   "zh": {
     "Scripture Reminders": "经典阅读提醒",
@@ -957,7 +1049,11 @@
     "Beginning": "开头",
     "Save and read": "保存并阅读",
     "Could not save": "无法保存",
-    "min": "分钟"
+    "min": "分钟",
+    "Drag to move": "拖动以移动",
+    "Passages with English": "含英文翻译的段落",
+    "Word meanings": "词义",
+    "Words matched": "已匹配的词"
   },
   "ja": {
     "Scripture Reminders": "経典の読書リマインダー",
@@ -997,7 +1093,11 @@
     "Beginning": "冒頭",
     "Save and read": "保存して読む",
     "Could not save": "保存できませんでした",
-    "min": "分"
+    "min": "分",
+    "Drag to move": "ドラッグして移動",
+    "Passages with English": "英訳のある箇所",
+    "Word meanings": "語句の意味",
+    "Words matched": "一致した語句"
   },
   "th": {
     "Scripture Reminders": "เตือนอ่านคัมภีร์",
@@ -1037,7 +1137,11 @@
     "Beginning": "เริ่มต้น",
     "Save and read": "บันทึกและอ่าน",
     "Could not save": "บันทึกไม่ได้",
-    "min": "นาที"
+    "min": "นาที",
+    "Drag to move": "ลากเพื่อย้าย",
+    "Passages with English": "ตอนที่มีคำแปลภาษาอังกฤษ",
+    "Word meanings": "ความหมายของคำ",
+    "Words matched": "คำที่พบ"
   },
   "id": {
     "Scripture Reminders": "Pengingat membaca kitab",
@@ -1077,7 +1181,11 @@
     "Beginning": "Awal",
     "Save and read": "Simpan dan baca",
     "Could not save": "Gagal menyimpan",
-    "min": "mnt"
+    "min": "mnt",
+    "Drag to move": "Seret untuk memindahkan",
+    "Passages with English": "Bagian dengan terjemahan bahasa Inggris",
+    "Word meanings": "Arti kata",
+    "Words matched": "Kata yang ditemukan"
   },
   "ko": {
     "Scripture Reminders": "경전 읽기 알림",
@@ -1117,7 +1225,11 @@
     "Beginning": "처음",
     "Save and read": "저장 후 읽기",
     "Could not save": "저장할 수 없음",
-    "min": "분"
+    "min": "분",
+    "Drag to move": "드래그하여 이동",
+    "Passages with English": "영어 번역이 있는 구절",
+    "Word meanings": "단어 뜻",
+    "Words matched": "일치하는 단어"
   },
   "vi": {
     "Scripture Reminders": "Nhắc đọc kinh sách",
@@ -1157,7 +1269,11 @@
     "Beginning": "Đầu sách",
     "Save and read": "Lưu và đọc",
     "Could not save": "Không thể lưu",
-    "min": "phút"
+    "min": "phút",
+    "Drag to move": "Kéo để di chuyển",
+    "Passages with English": "Đoạn có bản dịch tiếng Anh",
+    "Word meanings": "Nghĩa của từ",
+    "Words matched": "Từ tìm thấy"
   },
   "tr": {
     "Scripture Reminders": "Okuma hatırlatıcıları",
@@ -1197,7 +1313,11 @@
     "Beginning": "Başa dön",
     "Save and read": "Kaydet ve oku",
     "Could not save": "Kaydedilemedi",
-    "min": "dk"
+    "min": "dk",
+    "Drag to move": "Taşımak için sürükleyin",
+    "Passages with English": "İngilizce çevirisi olan bölümler",
+    "Word meanings": "Sözcük anlamları",
+    "Words matched": "Eşleşen sözcükler"
   },
   "it": {
     "Scripture Reminders": "Promemoria di lettura",
@@ -1237,7 +1357,11 @@
     "Beginning": "Inizio",
     "Save and read": "Salva e leggi",
     "Could not save": "Salvataggio non riuscito",
-    "min": "min"
+    "min": "min",
+    "Drag to move": "Trascina per spostare",
+    "Passages with English": "Passi tradotti in inglese",
+    "Word meanings": "Significato delle parole",
+    "Words matched": "Parole trovate"
   },
   "ms": {
     "Scripture Reminders": "Peringatan membaca kitab",
@@ -1277,7 +1401,11 @@
     "Beginning": "Awal",
     "Save and read": "Simpan dan baca",
     "Could not save": "Gagal menyimpan",
-    "min": "min"
+    "min": "min",
+    "Drag to move": "Seret untuk mengalihkan",
+    "Passages with English": "Petikan dengan terjemahan bahasa Inggeris",
+    "Word meanings": "Makna perkataan",
+    "Words matched": "Perkataan yang sepadan"
   },
   "sw": {
     "Scripture Reminders": "Vikumbusho vya kusoma",
@@ -1317,7 +1445,11 @@
     "Beginning": "Mwanzo",
     "Save and read": "Hifadhi na usome",
     "Could not save": "Imeshindikana kuhifadhi",
-    "min": "dak"
+    "min": "dak",
+    "Drag to move": "Buruta ili kusogeza",
+    "Passages with English": "Vifungu vilivyotafsiriwa kwa Kiingereza",
+    "Word meanings": "Maana za maneno",
+    "Words matched": "Maneno yaliyopatikana"
   },
   "fil": {
     "Scripture Reminders": "Mga paalala sa pagbabasa",
@@ -1357,6 +1489,10 @@
     "Beginning": "Simula",
     "Save and read": "I-save at basahin",
     "Could not save": "Hindi ma-save",
-    "min": "min"
+    "min": "min",
+    "Drag to move": "I-drag upang ilipat",
+    "Passages with English": "Mga siping may salin sa Ingles",
+    "Word meanings": "Kahulugan ng mga salita",
+    "Words matched": "Mga salitang natagpuan"
   }
 }

@@ -19,6 +19,20 @@ enum ReadingTests {
         let smaller = corner.target(CGPoint(x: -100, y: 800), in: screen)
         precondition(smaller.size == PanelLayout.minimum && smaller.maxX == frame.maxX && smaller.maxY == frame.maxY)
 
+        // A scrolled passage with a wrapped line and a two-column glossary.
+        let viewport = CGRect(x: 0, y: 120, width: 400, height: 180)
+        let lines = [CGRect(x: 0, y: 110, width: 380, height: 25),
+                     CGRect(x: 0, y: 135, width: 160, height: 25),
+                     CGRect(x: 5, y: 175, width: 50, height: 20),
+                     CGRect(x: 205, y: 177, width: 85, height: 20)]
+        let gaps = PanelLayout.gaps(in: viewport, excluding: lines)
+        func draggable(_ x: CGFloat, _ y: CGFloat) -> Bool {
+            gaps.contains { $0.contains(CGPoint(x: x, y: y)) }
+        }
+        precondition(!draggable(300, 128) && draggable(300, 145) && draggable(60, 168))
+        precondition(!draggable(25, 180) && draggable(175, 180) && !draggable(215, 180))
+        precondition(gaps.allSatisfy { viewport.contains($0) })
+
         let fire = WordMeaning(text: "अग्निम्", roman: "agnim", meaning: "Agni")
         let praise = WordMeaning(text: "ईळे", roman: "īḷe", meaning: "I praise")
         let glossary = Glossary(sanskrit: ["अग्निमीळे": [fire, praise]], awadhi: [:])

@@ -7,6 +7,25 @@ struct PanelLayout {
     static let minimum = CGSize(width: 400, height: 340)
     static let border: CGFloat = 7
 
+    // Split the visible area around text lines so the open-hand cursor and
+    // the draggable regions stay out of both columns of the glossary.
+    static func gaps(in area: CGRect, excluding lines: [CGRect]) -> [CGRect] {
+        var gaps = [area]
+        for line in lines where line.intersects(area) {
+            gaps = gaps.flatMap { gap -> [CGRect] in
+                let cut = gap.intersection(line)
+                guard !cut.isEmpty else { return [gap] }
+                return [
+                    CGRect(x: gap.minX, y: gap.minY, width: gap.width, height: cut.minY - gap.minY),
+                    CGRect(x: gap.minX, y: cut.maxY, width: gap.width, height: gap.maxY - cut.maxY),
+                    CGRect(x: gap.minX, y: cut.minY, width: cut.minX - gap.minX, height: cut.height),
+                    CGRect(x: cut.maxX, y: cut.minY, width: gap.maxX - cut.maxX, height: cut.height)
+                ].filter { !$0.isEmpty }
+            }
+        }
+        return gaps
+    }
+
     static func fit(_ size: CGSize, at frame: CGRect, in screen: CGRect) -> CGRect {
         let width = min(size.width, screen.width), height = min(size.height, screen.height)
         return CGRect(x: max(screen.minX, min(frame.maxX, screen.maxX) - width),

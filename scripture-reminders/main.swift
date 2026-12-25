@@ -106,19 +106,61 @@ final class PanelBody: NSView {
     }
 }
 
-// Install only in unused layout space, never over a label or control.
+// Use in empty spaces or text-only areas with the rendered lines excluded.
 struct DragSpace: NSViewRepresentable {
+    var lines: [CGRect] = []
+
     final class Surface: NSView {
+        var lines: [CGRect] = []
+        override var isFlipped: Bool { true }
+        override func hitTest(_ point: NSPoint) -> NSView? {
+            let local = convert(point, from: superview)
+            guard !lines.contains(where: { $0.contains(local) }) else { return nil }
+            return super.hitTest(point)
+        }
         override func acceptsFirstMouse(for event: NSEvent?) -> Bool { true }
         override func mouseDown(with event: NSEvent) { window?.performDrag(with: event) }
-        override func resetCursorRects() { addCursorRect(bounds, cursor: .openHand) }
+        override func resetCursorRects() {
+            let visible = bounds.intersection(visibleRect)
+            guard !visible.isEmpty else { return }
+            for gap in PanelLayout.gaps(in: visible, excluding: lines) {
+                addCursorRect(gap, cursor: .openHand)
+            }
+        }
     }
     func makeNSView(context: Context) -> Surface {
         let view = Surface()
-        view.toolTip = label("Drag to move")
+        if lines.isEmpty { view.toolTip = label("Drag to move") }
         return view
     }
-    func updateNSView(_ view: Surface, context: Context) {}
+    func updateNSView(_ view: Surface, context: Context) {
+        guard view.lines != lines else { return }
+        view.lines = lines
+        view.window?.invalidateCursorRects(for: view)
+    }
+}
+
+private extension View {
+    @ViewBuilder func draggableGaps() -> some View {
+        if #available(macOS 14, *) {
+            overlayPreferenceValue(Text.LayoutKey.self) { layouts in
+                GeometryReader { area in
+                    // Use each line's bounds so the unused end of a wrapped
+                    // line can move the window without stealing text selection.
+                    let lines = layouts.flatMap { text in
+                        let origin = area[text.origin]
+                        return text.layout.map { line in
+                            line.typographicBounds.rect.offsetBy(dx: origin.x, dy: origin.y)
+                                .insetBy(dx: -2, dy: -1)
+                        }
+                    }
+                    if !lines.isEmpty { DragSpace(lines: lines) }
+                }
+            }
+        } else {
+            self
+        }
+    }
 }
 
 // A taller panel can leave space below the last line. Only that surplus
@@ -403,12 +445,20 @@ struct PassageView: View {
             Text(b.chapters[p.chapter].title).lineLimit(2).foregroundStyle(.secondary)
             HStack {
                 Text((reader.reviewing ? label("Review") + "  ·  " : "") + verse.id).bold()
-                Spacer().frame(height: 16).overlay(DragSpace())
+                Spacer().frame(height: 16).overlay {
+                    if #unavailable(macOS 14) { DragSpace() }
+                }
                 Text("\(b.offset(p) + 1) / \(b.total)").monospacedDigit()
             }.font(.callout)
-            ProgressView(value: Double(b.offset(p) + 1), total: Double(b.total))
-        }.padding(18)
-        .overlay(alignment: .top) { DragSpace().frame(height: 16) }
+        }
+        .padding([.horizontal, .top], 18).padding(.bottom, 8)
+        .draggableGaps()
+        .overlay(alignment: .top) {
+            if #unavailable(macOS 14) { DragSpace().frame(height: 16) }
+        }
+        ProgressView(value: Double(b.offset(p) + 1), total: Double(b.total))
+            .padding(.horizontal, 18)
+        DragSpace().frame(height: 18)
         PanelScroll {
             VStack(alignment: .leading, spacing: 16) {
                 Text(verse.text).font(.system(size: size)).lineSpacing(6)
@@ -455,6 +505,7 @@ struct PassageView: View {
             }
             .textSelection(.enabled).frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 5).padding(.bottom, 16)
+            .draggableGaps()
         }
         Divider()
         HStack {

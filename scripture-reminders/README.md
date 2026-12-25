@@ -1,0 +1,34 @@
+# Scripture Reminders
+
+This macOS menu-bar app reads the scriptures in this repository. It shows a floating, scrollable panel and works offline. It needs Node.js, the project dependencies installed with `npm ci`, and the Apple Command Line Tools with Swift. It does not install a login item or require notification permissions.
+
+## Start reading
+
+1. Double-click **Run Scripture Reminders.command** in the project root or run `npm run reminders`. Leave the Terminal window open. The first launch compiles the app and prepares the library.
+2. Search by name or select a scripture from the menu. Select a chapter and enter a verse number. The numbering matches the site's reader. **Resume** restores that book's saved place. **Beginning** selects its first passage.
+3. Set the text size, reminder interval (1–240 minutes) and quiet hours. Select **Save and read** to open the passage. When paused, you can still read manually.
+4. Open the book icon in the menu bar to read now, change settings, pause, resume or quit.
+
+The original text is always visible. Transliteration, English translation and explanations can each be enabled separately. The settings show how many entries in the selected chapter have English. Untranslated passages retain their place in the sequence.
+
+| Control | Effect |
+| --- | --- |
+| Next | Mark the current passage read and open the next one immediately. |
+| Done or × | Mark the current passage read and wait for the next interval. Closing settings leaves progress untouched. |
+| Previous | Review earlier passages without moving the saved position. Return goes back to the pending passage. Closing a review leaves that passage pending. |
+| Snooze | Show the same pending passage after 5, 10, 15, 30 or 60 active minutes. |
+| Repeat book | Restart at the beginning after the final passage. With repeat disabled, reminders stop at the end of the book. |
+
+Drag the panel by the header. The timer waits while a panel is open and pauses during quiet hours, screen lock, sleep or a user switch. Quiet hours use local time and can cross midnight. Locking the screen hides a pending passage without marking it read. The app keeps one reading session active per macOS user.
+
+## Data and updates
+
+The launcher discovers every book in `content/scriptures` and reads names and search aliases from `src/app/data/scriptures.ts`. It uses the site's chapter parser, transliteration and published commentary compiler. Only English in `content/articles` is included. An excerpt ends at its published boundary. The text sources, credits and licenses are recorded in each scripture JSON file.
+
+Quit and relaunch after adding scriptures or publishing translations. The library refreshes automatically. No separate book list, data export, server or website build is needed. A change to a saved Sanskrit chapter prompts you to choose your place again. Translation-only changes leave the bookmark intact.
+
+Progress and settings are saved in `~/Library/Application Support/IndiaHistory/ScriptureReminders/reading.json`. The local executable and library cache live in `~/Library/Caches/IndiaHistory/ScriptureReminders/`. The app uses no other reader's data, settings or progress.
+
+## Verify
+
+Run `npm run reminders -- --check` to compile the app and read every chapter without opening the panel or updating progress. Run `npm test` to check scripture discovery, translation boundaries and localized controls. To test Swift navigation and timing separately, compile `Reading.swift` and `Tests.swift` together with `swiftc` and run the resulting executable.

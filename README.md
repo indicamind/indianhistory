@@ -6,6 +6,10 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 See the [Sanskrit works tracker](docs/sanskrit-works-catalogue.md) for translation progress, source gaps and proposed additions to the reader.
 
+### Scripture Reminders for macOS
+
+Double-click **Run Scripture Reminders.command** in the repository or run `npm run reminders`. The app uses this site's scripture library and published English readings. Choose a book, chapter and verse, then select **Save and read**. Use the book icon in the menu bar to pause, resume or change settings. See the [reminder guide](scripture-reminders/README.md) for setup, progress and controls.
+
 ## Development server
 
 To start a local development server, run:

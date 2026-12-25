@@ -253,7 +253,7 @@ async function generateSharePages(options = {}) {
   return { entries: entries.length, languages: languages.length, pages: pages.length, images: imageCache.size + 1, scripturePages };
 }
 
-module.exports = { escapeHtml, firstImage, renderHtml, generateSharePages };
+module.exports = { scriptureCatalogue, escapeHtml, firstImage, renderHtml, generateSharePages };
 if (require.main === module) {
   generateSharePages().then(result => console.log(`Generated share previews: ${result.entries} entries, ${result.languages} languages, ${result.pages} routes, ${result.images} JPEG images`))
     .catch(error => { console.error(error); process.exitCode = 1; });

@@ -12,6 +12,7 @@ func unlocked() -> Bool {
 
 final class ReadingPanel: NSPanel {
     override var canBecomeKey: Bool { true }
+    weak var reader: Reader?
     private var resize: PanelLayout.Resize?
     private var expandedSize: CGSize?
     var compact: Bool { expandedSize != nil }
@@ -30,9 +31,17 @@ final class ReadingPanel: NSPanel {
     }
 
     override func sendEvent(_ event: NSEvent) {
-        // Reserve the outer rim for resizing. All interior events go straight
-        // to their SwiftUI control, selectable text or empty drag area.
         switch event.type {
+        case .keyDown:
+            // Keep navigation local to the reading panel. Leave editing and
+            // selection shortcuts to the first responder.
+            guard !compact, let reader, !reader.configuring, reader.verse != nil,
+                  reader.error.isEmpty,
+                  event.modifierFlags.intersection([.command, .control, .option, .shift]).isEmpty,
+                  let key = event.specialKey, key == .leftArrow || key == .rightArrow else { break }
+            guard !event.isARepeat, unlocked() else { return }
+            if key == .leftArrow { reader.previous() } else { reader.forward() }
+            return
         case .leftMouseDown:
             resize = compact ? nil : PanelLayout.Resize(frame, at: convertPoint(toScreen: event.locationInWindow))
             if resize != nil { return }
@@ -250,6 +259,7 @@ final class Reader: NSObject, ObservableObject {
     func start() {
         panel = ReadingPanel(contentRect: .zero, styleMask: [.borderless,.nonactivatingPanel],
                              backing: .buffered, defer: false)
+        panel.reader = self
         panel.isFloatingPanel = true
         panel.hidesOnDeactivate = false
         panel.isMovable = true
@@ -282,7 +292,7 @@ final class Reader: NSObject, ObservableObject {
         func command(_ name: String, _ action: Selector) {
             menu.addItem(withTitle: name, action: action, keyEquivalent: "").target = self
         }
-        command(label("Read now"), #selector(show))
+        command(label("Read now"), #selector(readNow))
         command(label("Settings"), #selector(settings))
         command(prefs.paused ? label("Resume") : label("Pause"), #selector(togglePause))
         menu.addItem(.separator())
@@ -355,6 +365,11 @@ final class Reader: NSObject, ObservableObject {
 
     @objc func quit() { NSApp.terminate(nil) }
 
+    @objc func readNow() {
+        show()
+        if panel.isVisible { panel.makeKey() }
+    }
+
     @objc func show() {
         guard unlocked() else { return }
         restore()
@@ -383,6 +398,14 @@ final class Reader: NSObject, ObservableObject {
         if let earlier = book.previous(position) { display(earlier) }
     }
 
+    func forward() {
+        if reviewing {
+            if let next = book.next(position) { display(next) }
+        } else {
+            advance(immediate: true)
+        }
+    }
+
     func advance(immediate: Bool) {
         guard unlocked(), verse != nil else { return }
         if reviewing {
@@ -406,25 +429,43 @@ final class Reader: NSObject, ObservableObject {
 struct ReminderIntervalControl: View {
     @ObservedObject var reader: Reader
 
+    private func option(_ minutes: Int) -> some View {
+        let duration = "\(minutes) " + label("min")
+        return Button {
+            guard reader.prefs.interval != minutes else { return }
+            var changes = reader.prefs
+            changes.interval = minutes
+            reader.save(changes)
+        } label: {
+            if minutes == reader.prefs.interval {
+                Label(duration, systemImage: "checkmark")
+            } else {
+                Text(duration)
+            }
+        }
+    }
+
     var body: some View {
         let duration = "\(reader.prefs.interval) " + label("min")
         let title = label("Reminder interval after closing")
-        let minutes = Binding<Int>(get: { reader.prefs.interval }, set: { value in
-            guard value != reader.prefs.interval else { return }
-            var changes = reader.prefs
-            changes.interval = value
-            reader.save(changes)
-        })
-        HStack(spacing: 5) {
-            Image(systemName: "timer").accessibilityHidden(true)
-            Text(duration).font(.caption.monospacedDigit()).accessibilityHidden(true)
-            Stepper(title, value: minutes, in: Preferences.reminderMinutes)
-                .labelsHidden().controlSize(.small)
-                .accessibilityValue(duration)
+        Menu {
+            ForEach(reader.prefs.reminderShortcuts, id: \.self) { option($0) }
+            Divider()
+            ForEach(Preferences.reminderGroups, id: \.self) { group in
+                Menu("\(group.lowerBound)–\(group.upperBound) " + label("min")) {
+                    ForEach(group, id: \.self) { option($0) }
+                }
+            }
+        } label: {
+            HStack(spacing: 5) {
+                Image(systemName: "timer")
+                Text(duration).font(.caption.monospacedDigit())
+            }
         }
-        .fixedSize()
+        .menuStyle(.borderlessButton).fixedSize()
         .padding(.horizontal, 7).frame(height: 26)
         .background(.secondary.opacity(0.10), in: RoundedRectangle(cornerRadius: 7))
+        .accessibilityLabel(title).accessibilityValue(duration)
         .help(title + " · " + duration)
     }
 }

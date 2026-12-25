@@ -15,7 +15,8 @@ The original text is always visible. Transliteration, English translation, word 
 
 | Control | Effect |
 | --- | --- |
-| Timer | Use the arrows beside the minutes to set the interval from 1 to 240 minutes. Changes save immediately. The countdown starts when you select Done or × and waits while the panel is open or minimized. Snooze overrides the interval once. |
+| Timer | Open the minutes dropdown and choose a common interval or use the ranges for any value from 1 to 240 minutes. Changes save immediately. The countdown starts when you select Done or × and waits while the panel is open or minimized. Snooze overrides the interval once. |
+| ← and → | Click the reading panel or choose **Read now** to give it keyboard focus. Move one passage at a time. Reviewing earlier passages keeps your bookmark. Pressing → at the pending passage marks it read, like **Next**. |
 | A− and A+ | Adjust reading text from 14 to 36 points. The number between the buttons shows the current size. Changes save immediately and apply across books. |
 | Next | Mark the current passage read and open the next one immediately. |
 | Done or × | Mark the current passage read and wait for the next interval. Closing settings leaves progress untouched. |

@@ -143,6 +143,12 @@ struct Bookmark: Codable {
 struct Preferences: Codable {
     static let textSizes = 14...36
     static let reminderMinutes = 1...240
+    static let reminderGroups = stride(from: reminderMinutes.lowerBound, through: reminderMinutes.upperBound, by: 30)
+        .map { $0...min($0 + 29, reminderMinutes.upperBound) }
+    var reminderShortcuts: [Int] {
+        // Keep a custom selection visible at the top level of the menu.
+        Set([1, 5, 10, 15, 20, 30, 45, 60, 90, 120, 180, 240, interval]).sorted()
+    }
     var selected = "bhagavad-gita"
     var bookmarks = [String: Bookmark]()
     var interval = 30

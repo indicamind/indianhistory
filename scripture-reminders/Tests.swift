@@ -47,6 +47,13 @@ enum ReadingTests {
         let changed = Book(slug: "one", name: "One", original: "", aliases: "", chapters: [a,a])
         let beginning = Position(), middle = Position(verse: 1), end = Position(chapter: 1)
         var p = Preferences()
+        precondition(Preferences.reminderGroups.flatMap { $0 } == Array(Preferences.reminderMinutes))
+        for minutes in Preferences.reminderMinutes {
+            p.interval = minutes
+            precondition(p.reminderShortcuts.filter { $0 == minutes }.count == 1)
+            precondition(p.reminderShortcuts.allSatisfy { Preferences.reminderMinutes.contains($0) })
+        }
+        p.interval = 30
         p.set(beginning, in: first)
         precondition(p.changes(from: p, in: first, at: beginning) == nil)
         precondition(p.changes(from: p, in: first, at: beginning, restart: true) == nil)

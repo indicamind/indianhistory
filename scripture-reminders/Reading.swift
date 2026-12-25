@@ -141,6 +141,7 @@ struct Bookmark: Codable {
 }
 
 struct Preferences: Codable {
+    static let textSizes = 14...36
     var selected = "bhagavad-gita"
     var bookmarks = [String: Bookmark]()
     var interval = 30

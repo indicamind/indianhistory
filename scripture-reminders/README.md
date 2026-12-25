@@ -15,6 +15,7 @@ The original text is always visible. Transliteration, English translation, word 
 
 | Control | Effect |
 | --- | --- |
+| A− and A+ | Adjust reading text from 14 to 36 points. The number between the buttons shows the current size. Changes save immediately and apply across books. |
 | Next | Mark the current passage read and open the next one immediately. |
 | Done or × | Mark the current passage read and wait for the next interval. Closing settings leaves progress untouched. |
 | Previous | Review earlier passages without moving the saved position. Return goes back to the pending passage. Closing a review leaves that passage pending. |

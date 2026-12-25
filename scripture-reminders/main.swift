@@ -403,6 +403,39 @@ final class Reader: NSObject, ObservableObject {
     }
 }
 
+struct TextSizeControls: View {
+    @ObservedObject var reader: Reader
+
+    private func button(_ step: Int) -> some View {
+        let target = reader.prefs.size + step
+        let title = label("Text size") + (step < 0 ? " −1" : " +1")
+        return Button {
+            var changes = reader.prefs
+            changes.size = target
+            reader.save(changes)
+        } label: {
+            Text(step < 0 ? "A−" : "A+")
+                .font(.system(size: step < 0 ? 12 : 15, weight: .semibold))
+                .frame(width: 30, height: 26).contentShape(Rectangle())
+        }
+        .disabled(!Preferences.textSizes.contains(target))
+        .help(title).accessibilityLabel(title)
+    }
+
+    var body: some View {
+        HStack(spacing: 0) {
+            button(-1)
+            Text("\(reader.prefs.size)").font(.caption.monospacedDigit())
+                .frame(width: 22)
+                .accessibilityLabel(label("Text size"))
+                .accessibilityValue(String(reader.prefs.size))
+            button(1)
+        }
+        .fixedSize()
+        .background(.secondary.opacity(0.10), in: RoundedRectangle(cornerRadius: 7))
+    }
+}
+
 struct ReaderView: View {
     @ObservedObject var reader: Reader
     var body: some View {
@@ -416,10 +449,14 @@ struct ReaderView: View {
                 }
                 HStack {
                     Text(label("Scripture Reminders")).font(.caption.bold()).tracking(1.5)
+                        .lineLimit(1).minimumScaleFactor(0.8)
                     DragSpace().frame(minWidth: 28, minHeight: 32, maxHeight: 32).layoutPriority(-1)
                     if reader.prefs.paused { Text(label("Paused")).font(.caption) }
                 }
                 .frame(height: 46)
+                if !reader.configuring && reader.verse != nil {
+                    TextSizeControls(reader: reader)
+                }
                 Button(action: reader.minimize) {
                     Image(systemName: "minus").frame(width: 22, height: 22).contentShape(Rectangle())
                 }.help(label("Minimize")).accessibilityLabel(label("Minimize"))
@@ -629,7 +666,7 @@ struct SettingsView: View {
                 HStack {
                     Stepper(label("Interval") + " \(prefs.interval) " + label("min"), value: $prefs.interval, in: 1...240)
                     Spacer().frame(height: 20).overlay(DragSpace())
-                    Stepper(label("Text size") + " \(prefs.size)", value: $prefs.size, in: 14...36)
+                    Stepper(label("Text size") + " \(prefs.size)", value: $prefs.size, in: Preferences.textSizes)
                 }
                 HStack {
                     Toggle(label("Transliteration"), isOn: $prefs.roman)

@@ -177,6 +177,23 @@ struct Preferences: Codable {
         return mark.pending
     }
 
+    // Compare the effective settings, including the default for older saved
+    // word-meaning preferences, and the parsed position shown in the form.
+    func changes(from saved: Preferences, in book: Book, at target: Position,
+                 restart: Bool = false) -> Preferences? {
+        guard selected == book.slug, book.contains(target), !quiet || from != until else { return nil }
+        let original = saved.resume(book)
+        let reset = restart && (original == nil || saved.bookmarks[book.slug]?.finished == true)
+        guard reset || target != (original ?? Position()) || selected != saved.selected ||
+            interval != saved.interval || size != saved.size || roman != saved.roman ||
+            english != saved.english || notes != saved.notes || showWords != saved.showWords ||
+            repeatBook != saved.repeatBook || paused != saved.paused || quiet != saved.quiet ||
+            from != saved.from || until != saved.until else { return nil }
+        var result = self
+        result.set(target, in: book)
+        return result
+    }
+
     // Only a deliberate advance of the pending passage changes the stored place.
     mutating func advance(_ displayed: Position, in book: Book) -> Position? {
         guard let pending = resume(book) else { return nil }

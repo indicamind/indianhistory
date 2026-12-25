@@ -48,6 +48,27 @@ enum ReadingTests {
         let beginning = Position(), middle = Position(verse: 1), end = Position(chapter: 1)
         var p = Preferences()
         p.set(beginning, in: first)
+        precondition(p.changes(from: p, in: first, at: beginning) == nil)
+        precondition(p.changes(from: p, in: first, at: beginning, restart: true) == nil)
+        for toggle in [\Preferences.showWords, \.english, \.notes, \.roman, \.repeatBook, \.quiet, \.paused] {
+            var draft = p
+            draft[keyPath: toggle].toggle()
+            let changes = draft.changes(from: p, in: first, at: beginning)
+            precondition(changes?[keyPath: toggle] == draft[keyPath: toggle])
+            draft[keyPath: toggle].toggle()
+            precondition(draft.changes(from: p, in: first, at: beginning) == nil)
+        }
+        var edited = p
+        precondition(edited.changes(from: p, in: first, at: middle)?.resume(first) == middle)
+        edited.interval += 1
+        precondition(edited.changes(from: p, in: first, at: beginning)?.interval == 31)
+        precondition(edited.changes(from: p, in: first, at: Position(verse: -1)) == nil)
+        edited.quiet = true
+        edited.until = edited.from
+        precondition(edited.changes(from: p, in: first, at: beginning) == nil)
+        edited = p
+        edited.selected = second.slug
+        precondition(edited.changes(from: p, in: second, at: beginning)?.selected == second.slug)
         precondition(first.previous(beginning) == nil && first.previous(end) == middle)
         precondition(p.advance(beginning, in: first) == middle)
         precondition(p.advance(middle, in: first) == end)
@@ -60,9 +81,15 @@ enum ReadingTests {
         precondition(!p.showWords)
         precondition(p.resume(first) == end && p.resume(second) == beginning)
         precondition(p.resume(changed) == nil)
+        var stale = p
+        stale.selected = first.slug
+        precondition(stale.changes(from: stale, in: changed, at: beginning) == nil)
+        precondition(stale.changes(from: stale, in: changed, at: beginning, restart: true)?.resume(changed) == beginning)
         precondition(p.advance(end, in: first) == beginning)
         p.repeatBook = false
         precondition(p.advance(beginning, in: second) == nil && p.bookmarks["two"]?.finished == true)
+        precondition(p.changes(from: p, in: second, at: beginning) == nil)
+        precondition(p.changes(from: p, in: second, at: beginning, restart: true)?.bookmarks["two"]?.finished == false)
         precondition(!first.contains(Position(chapter: 2)) && !first.contains(Position(verse: -1)))
         p.quiet = true
         precondition(p.isQuiet(22) && p.isQuiet(0) && !p.isQuiet(7))
@@ -74,6 +101,6 @@ enum ReadingTests {
         precondition(!clock.tick(now: 2, enabled: false))
         precondition(!clock.tick(now: 500, enabled: true))
         precondition(clock.tick(now: 501, enabled: true))
-        print("Panel geometry, word meanings, navigation, bookmarks, quiet hours and countdown passed.")
+        print("Panel geometry, word meanings, settings, navigation, bookmarks, quiet hours and countdown passed.")
     }
 }

@@ -163,6 +163,12 @@ private extension View {
     }
 }
 
+// Overlay scrollbars float inside the viewport. Leave their full width
+// inside the scrolling content even when the thumb is temporarily hidden.
+private var scrollbarInset: CGFloat {
+    NSScroller.scrollerWidth(for: .regular, scrollerStyle: .overlay) + 4
+}
+
 // A taller panel can leave space below the last line. Only that surplus
 // space is a drag surface, leaving the scrollable content interactive.
 struct PanelScroll<Content: View>: View {
@@ -173,7 +179,9 @@ struct PanelScroll<Content: View>: View {
                 VStack(spacing: 0) {
                     content
                     Spacer(minLength: 0).frame(maxWidth: .infinity).overlay(DragSpace())
-                }.frame(minHeight: area.size.height)
+                }
+                .frame(minHeight: area.size.height)
+                .padding(.trailing, scrollbarInset)
             }.padding(.horizontal, 15) // Keep scroll bars clear of both drag margins.
         }
     }
@@ -218,6 +226,7 @@ final class Reader: NSObject, ObservableObject {
     private var chapterKey = ""
     private var passages = [Verse]()
     private var retry = false
+    private var returnPosition: Position?
 
     init(library: Library, settings: URL) throws {
         self.library = library
@@ -282,13 +291,17 @@ final class Reader: NSObject, ObservableObject {
         item.button?.appearsDisabled = prefs.paused
     }
 
-    func save() {
+    @discardableResult
+    func save(_ changes: Preferences? = nil) -> Bool {
         do {
-            try JSONEncoder().encode(prefs).write(to: settingsURL, options: .atomic)
+            try JSONEncoder().encode(changes ?? prefs).write(to: settingsURL, options: .atomic)
+            if let changes { prefs = changes }
             updateMenu()
+            return true
         } catch {
             self.error = label("Could not save") + " · " + error.localizedDescription
             panel.orderFrontRegardless()
+            return false
         }
     }
 
@@ -315,9 +328,23 @@ final class Reader: NSObject, ObservableObject {
 
     @objc func settings() {
         guard unlocked() else { return }
+        if !configuring {
+            returnPosition = panel.isVisible && verse != nil ? position : nil
+        }
         restore()
         configuring = true
         panel.makeKeyAndOrderFront(nil)
+    }
+
+    func back() {
+        guard unlocked() else { return }
+        if let returnPosition {
+            display(returnPosition)
+        } else if !finished, let pending = prefs.resume(book) {
+            display(pending)
+        } else {
+            dismiss(after: prefs.interval)
+        }
     }
 
     @objc func togglePause() {
@@ -369,16 +396,10 @@ final class Reader: NSObject, ObservableObject {
     }
 
     func dismiss(after minutes: Int) {
+        configuring = false
+        returnPosition = nil
         clock.seconds = Double(minutes * 60)
         panel.orderOut(nil)
-    }
-
-    func apply(_ new: Preferences, _ book: Book, _ start: Position) {
-        guard book.contains(start) else { return }
-        prefs = new
-        prefs.set(start, in: book)
-        save()
-        show()
     }
 }
 
@@ -387,6 +408,12 @@ struct ReaderView: View {
     var body: some View {
         VStack(spacing: 0) {
             HStack {
+                if reader.configuring {
+                    Button(action: reader.back) {
+                        Image(systemName: "chevron.backward")
+                            .frame(width: 24, height: 24).contentShape(Rectangle())
+                    }.help(label("Back")).accessibilityLabel(label("Back"))
+                }
                 HStack {
                     Text(label("Scripture Reminders")).font(.caption.bold()).tracking(1.5)
                     DragSpace().frame(minWidth: 28, minHeight: 32, maxHeight: 32).layoutPriority(-1)
@@ -530,6 +557,7 @@ struct SettingsView: View {
     @State private var search = ""
     @State private var start = Position()
     @State private var entry = "1"
+    @State private var restart = false
 
     var book: Book { reader.library.books.first { $0.slug == prefs.selected }! }
     var results: [Book] {
@@ -541,8 +569,13 @@ struct SettingsView: View {
         let number = Int(entry.trimmingCharacters(in: .whitespaces)) ?? 0
         return Position(chapter: start.chapter, verse: max(0, number) - 1)
     }
+    var changes: Preferences? {
+        guard search.isEmpty else { return nil }
+        return prefs.changes(from: reader.prefs, in: book, at: target, restart: restart)
+    }
 
     func select(_ b: Book) {
+        restart = false
         prefs.selected = b.slug
         start = prefs.resume(b) ?? Position()
         entry = String(start.verse + 1)
@@ -562,7 +595,7 @@ struct SettingsView: View {
                                     Text(b.name).frame(maxWidth: .infinity, alignment: .leading)
                                 }.buttonStyle(.plain).padding(5)
                             }
-                        }
+                        }.padding(.trailing, scrollbarInset)
                     }.frame(maxHeight: 110)
                 }
                 Picker(label("Scripture"), selection: Binding(get: { prefs.selected }, set: { slug in
@@ -619,12 +652,14 @@ struct SettingsView: View {
                 Toggle(label("Pause"), isOn: $prefs.paused)
                 Spacer(minLength: 0)
                 HStack {
-                    Button(label("Beginning")) { start = Position(); entry = "1" }
+                    Button(label("Beginning")) { start = Position(); entry = "1"; restart = true }
                     Button(label("Resume")) { select(book) }.disabled(prefs.resume(book) == nil)
                     Spacer().frame(height: 26).overlay(DragSpace())
-                    Button(label("Save and read")) { reader.apply(prefs, book, target) }
-                        .buttonStyle(.borderedProminent)
-                        .disabled(!book.contains(target) || !search.isEmpty || (prefs.quiet && prefs.from == prefs.until))
+                    Button(label("Save and read")) {
+                        if let changes, reader.save(changes) { reader.show() }
+                    }
+                    .buttonStyle(.borderedProminent)
+                    .disabled(changes == nil)
                 }
             }.padding(.horizontal, 3).padding(.vertical, 18)
         }.onAppear { select(reader.book) }

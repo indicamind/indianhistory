@@ -43,7 +43,8 @@
     "Word meanings": "शब्दार्थ",
     "Words matched": "मिले हुए शब्द",
     "Minimize": "छोटा करें",
-    "Restore": "मूल आकार में लौटाएँ"
+    "Restore": "मूल आकार में लौटाएँ",
+    "Back": "वापस"
   },
   "bn": {
     "Scripture Reminders": "গ্রন্থ পাঠের স্মারক",
@@ -89,7 +90,8 @@
     "Word meanings": "শব্দার্থ",
     "Words matched": "মিল পাওয়া শব্দ",
     "Minimize": "ছোট করুন",
-    "Restore": "আগের আকারে ফেরান"
+    "Restore": "আগের আকারে ফেরান",
+    "Back": "ফিরে যান"
   },
   "ta": {
     "Scripture Reminders": "நூல் வாசிப்பு நினைவூட்டல்",
@@ -135,7 +137,8 @@
     "Word meanings": "சொற்பொருள்",
     "Words matched": "பொருந்திய சொற்கள்",
     "Minimize": "சிறிதாக்கு",
-    "Restore": "முந்தைய அளவுக்கு மீட்டமை"
+    "Restore": "முந்தைய அளவுக்கு மீட்டமை",
+    "Back": "பின்செல்"
   },
   "te": {
     "Scripture Reminders": "గ్రంథ పఠన గుర్తింపులు",
@@ -181,7 +184,8 @@
     "Word meanings": "పదాల అర్థాలు",
     "Words matched": "సరిపోలిన పదాలు",
     "Minimize": "చిన్నదిగా చేయండి",
-    "Restore": "మునుపటి పరిమాణానికి మార్చండి"
+    "Restore": "మునుపటి పరిమాణానికి మార్చండి",
+    "Back": "వెనక్కి"
   },
   "mr": {
     "Scripture Reminders": "ग्रंथवाचन स्मरण",
@@ -227,7 +231,8 @@
     "Word meanings": "शब्दार्थ",
     "Words matched": "जुळलेले शब्द",
     "Minimize": "लहान करा",
-    "Restore": "मूळ आकारात आणा"
+    "Restore": "मूळ आकारात आणा",
+    "Back": "मागे"
   },
   "ur": {
     "Scripture Reminders": "مطالعے کی یاد دہانی",
@@ -273,7 +278,8 @@
     "Word meanings": "الفاظ کے معنی",
     "Words matched": "ملنے والے الفاظ",
     "Minimize": "چھوٹا کریں",
-    "Restore": "پچھلا سائز بحال کریں"
+    "Restore": "پچھلا سائز بحال کریں",
+    "Back": "واپس"
   },
   "gu": {
     "Scripture Reminders": "ગ્રંથ વાંચન સ્મરણ",
@@ -319,7 +325,8 @@
     "Word meanings": "શબ્દાર્થ",
     "Words matched": "મેળ ખાતા શબ્દો",
     "Minimize": "નાનું કરો",
-    "Restore": "મૂળ કદમાં પાછું લાવો"
+    "Restore": "મૂળ કદમાં પાછું લાવો",
+    "Back": "પાછા જાઓ"
   },
   "kn": {
     "Scripture Reminders": "ಗ್ರಂಥ ಓದಿನ ಜ್ಞಾಪನೆ",
@@ -365,7 +372,8 @@
     "Word meanings": "ಪದಗಳ ಅರ್ಥ",
     "Words matched": "ಹೊಂದಿದ ಪದಗಳು",
     "Minimize": "ಚಿಕ್ಕದಾಗಿಸಿ",
-    "Restore": "ಹಿಂದಿನ ಗಾತ್ರಕ್ಕೆ ಮರಳಿಸಿ"
+    "Restore": "ಹಿಂದಿನ ಗಾತ್ರಕ್ಕೆ ಮರಳಿಸಿ",
+    "Back": "ಹಿಂದೆ"
   },
   "ml": {
     "Scripture Reminders": "ഗ്രന്ഥവായന ഓർമ്മപ്പെടുത്തൽ",
@@ -411,7 +419,8 @@
     "Word meanings": "വാക്കുകളുടെ അർത്ഥം",
     "Words matched": "പൊരുത്തപ്പെട്ട വാക്കുകൾ",
     "Minimize": "ചെറുതാക്കുക",
-    "Restore": "പഴയ വലുപ്പത്തിലാക്കുക"
+    "Restore": "പഴയ വലുപ്പത്തിലാക്കുക",
+    "Back": "തിരികെ"
   },
   "pa": {
     "Scripture Reminders": "ਗ੍ਰੰਥ ਪੜ੍ਹਨ ਦੀ ਯਾਦ",
@@ -457,7 +466,8 @@
     "Word meanings": "ਸ਼ਬਦਾਂ ਦੇ ਅਰਥ",
     "Words matched": "ਮੇਲ ਖਾਂਦੇ ਸ਼ਬਦ",
     "Minimize": "ਛੋਟਾ ਕਰੋ",
-    "Restore": "ਪਹਿਲੇ ਆਕਾਰ ਵਿੱਚ ਲਿਆਓ"
+    "Restore": "ਪਹਿਲੇ ਆਕਾਰ ਵਿੱਚ ਲਿਆਓ",
+    "Back": "ਪਿੱਛੇ"
   },
   "or": {
     "Scripture Reminders": "ଗ୍ରନ୍ଥ ପଠନ ସ୍ମାରକ",
@@ -503,7 +513,8 @@
     "Word meanings": "ଶବ୍ଦାର୍ଥ",
     "Words matched": "ମେଳ ଖାଇଥିବା ଶବ୍ଦ",
     "Minimize": "ଛୋଟ କରନ୍ତୁ",
-    "Restore": "ପୂର୍ବ ଆକାରକୁ ଫେରାନ୍ତୁ"
+    "Restore": "ପୂର୍ବ ଆକାରକୁ ଫେରାନ୍ତୁ",
+    "Back": "ପଛକୁ"
   },
   "sa": {
     "Scripture Reminders": "ग्रन्थपठनस्मारणम्",
@@ -549,7 +560,8 @@
     "Word meanings": "शब्दार्थाः",
     "Words matched": "लब्धाः शब्दाः",
     "Minimize": "लघु कुरुत",
-    "Restore": "पूर्वपरिमाणं पुनः स्थापयत"
+    "Restore": "पूर्वपरिमाणं पुनः स्थापयत",
+    "Back": "प्रतिगच्छतु"
   },
   "ne": {
     "Scripture Reminders": "ग्रन्थ पठन सम्झना",
@@ -595,7 +607,8 @@
     "Word meanings": "शब्दार्थ",
     "Words matched": "मिलेका शब्दहरू",
     "Minimize": "सानो बनाउनुहोस्",
-    "Restore": "पहिलेको आकारमा फर्काउनुहोस्"
+    "Restore": "पहिलेको आकारमा फर्काउनुहोस्",
+    "Back": "पछाडि"
   },
   "si": {
     "Scripture Reminders": "ග්‍රන්ථ කියවීමේ සිහිකැඳවීම්",
@@ -641,7 +654,8 @@
     "Word meanings": "වචනවල අර්ථ",
     "Words matched": "ගැළපුණු වචන",
     "Minimize": "කුඩා කරන්න",
-    "Restore": "පෙර ප්‍රමාණයට ගෙන එන්න"
+    "Restore": "පෙර ප්‍රමාණයට ගෙන එන්න",
+    "Back": "ආපසු"
   },
   "ks": {
     "Scripture Reminders": "کتاب پَرُن یاد دِیُن",
@@ -687,7 +701,8 @@
     "Word meanings": "لفظن ہُنٛد مطلب",
     "Words matched": "میٚل کھین وٲلۍ لفظ",
     "Minimize": "لۄکُٹ کٔرِو",
-    "Restore": "گۄڈنِک حجم بحال کٔرِو"
+    "Restore": "گۄڈنِک حجم بحال کٔرِو",
+    "Back": "واپس"
   },
   "es": {
     "Scripture Reminders": "Recordatorios de lectura",
@@ -733,7 +748,8 @@
     "Word meanings": "Significado de las palabras",
     "Words matched": "Palabras encontradas",
     "Minimize": "Minimizar",
-    "Restore": "Restaurar"
+    "Restore": "Restaurar",
+    "Back": "Volver"
   },
   "fr": {
     "Scripture Reminders": "Rappels de lecture",
@@ -779,7 +795,8 @@
     "Word meanings": "Sens des mots",
     "Words matched": "Mots trouvés",
     "Minimize": "Réduire",
-    "Restore": "Restaurer"
+    "Restore": "Restaurer",
+    "Back": "Retour"
   },
   "de": {
     "Scripture Reminders": "Leseerinnerungen",
@@ -825,7 +842,8 @@
     "Word meanings": "Wortbedeutungen",
     "Words matched": "Gefundene Wörter",
     "Minimize": "Minimieren",
-    "Restore": "Wiederherstellen"
+    "Restore": "Wiederherstellen",
+    "Back": "Zurück"
   },
   "pt": {
     "Scripture Reminders": "Lembretes de leitura",
@@ -871,7 +889,8 @@
     "Word meanings": "Significado das palavras",
     "Words matched": "Palavras encontradas",
     "Minimize": "Minimizar",
-    "Restore": "Restaurar"
+    "Restore": "Restaurar",
+    "Back": "Voltar"
   },
   "ru": {
     "Scripture Reminders": "Напоминания о чтении",
@@ -917,7 +936,8 @@
     "Word meanings": "Значения слов",
     "Words matched": "Найдено слов",
     "Minimize": "Свернуть",
-    "Restore": "Восстановить"
+    "Restore": "Восстановить",
+    "Back": "Назад"
   },
   "ar": {
     "Scripture Reminders": "تذكيرات القراءة",
@@ -963,7 +983,8 @@
     "Word meanings": "معاني الكلمات",
     "Words matched": "الكلمات المطابقة",
     "Minimize": "تصغير",
-    "Restore": "استعادة الحجم"
+    "Restore": "استعادة الحجم",
+    "Back": "رجوع"
   },
   "fa": {
     "Scripture Reminders": "یادآور مطالعه",
@@ -1009,7 +1030,8 @@
     "Word meanings": "معنی واژه‌ها",
     "Words matched": "واژه‌های یافت‌شده",
     "Minimize": "کوچک کردن",
-    "Restore": "بازگرداندن اندازه"
+    "Restore": "بازگرداندن اندازه",
+    "Back": "بازگشت"
   },
   "he": {
     "Scripture Reminders": "תזכורות לקריאה",
@@ -1055,7 +1077,8 @@
     "Word meanings": "פירושי מילים",
     "Words matched": "מילים שנמצאו",
     "Minimize": "מזעור",
-    "Restore": "שחזור הגודל"
+    "Restore": "שחזור הגודל",
+    "Back": "חזרה"
   },
   "zh": {
     "Scripture Reminders": "经典阅读提醒",
@@ -1101,7 +1124,8 @@
     "Word meanings": "词义",
     "Words matched": "已匹配的词",
     "Minimize": "最小化",
-    "Restore": "还原"
+    "Restore": "还原",
+    "Back": "返回"
   },
   "ja": {
     "Scripture Reminders": "経典の読書リマインダー",
@@ -1147,7 +1171,8 @@
     "Word meanings": "語句の意味",
     "Words matched": "一致した語句",
     "Minimize": "最小化",
-    "Restore": "元のサイズに戻す"
+    "Restore": "元のサイズに戻す",
+    "Back": "戻る"
   },
   "th": {
     "Scripture Reminders": "เตือนอ่านคัมภีร์",
@@ -1193,7 +1218,8 @@
     "Word meanings": "ความหมายของคำ",
     "Words matched": "คำที่พบ",
     "Minimize": "ย่อหน้าต่าง",
-    "Restore": "คืนขนาดเดิม"
+    "Restore": "คืนขนาดเดิม",
+    "Back": "ย้อนกลับ"
   },
   "id": {
     "Scripture Reminders": "Pengingat membaca kitab",
@@ -1239,7 +1265,8 @@
     "Word meanings": "Arti kata",
     "Words matched": "Kata yang ditemukan",
     "Minimize": "Perkecil",
-    "Restore": "Kembalikan ukuran"
+    "Restore": "Kembalikan ukuran",
+    "Back": "Kembali"
   },
   "ko": {
     "Scripture Reminders": "경전 읽기 알림",
@@ -1285,7 +1312,8 @@
     "Word meanings": "단어 뜻",
     "Words matched": "일치하는 단어",
     "Minimize": "최소화",
-    "Restore": "이전 크기로 복원"
+    "Restore": "이전 크기로 복원",
+    "Back": "뒤로"
   },
   "vi": {
     "Scripture Reminders": "Nhắc đọc kinh sách",
@@ -1331,7 +1359,8 @@
     "Word meanings": "Nghĩa của từ",
     "Words matched": "Từ tìm thấy",
     "Minimize": "Thu nhỏ",
-    "Restore": "Khôi phục kích thước"
+    "Restore": "Khôi phục kích thước",
+    "Back": "Quay lại"
   },
   "tr": {
     "Scripture Reminders": "Okuma hatırlatıcıları",
@@ -1377,7 +1406,8 @@
     "Word meanings": "Sözcük anlamları",
     "Words matched": "Eşleşen sözcükler",
     "Minimize": "Küçült",
-    "Restore": "Önceki boyuta döndür"
+    "Restore": "Önceki boyuta döndür",
+    "Back": "Geri"
   },
   "it": {
     "Scripture Reminders": "Promemoria di lettura",
@@ -1423,7 +1453,8 @@
     "Word meanings": "Significato delle parole",
     "Words matched": "Parole trovate",
     "Minimize": "Riduci a icona",
-    "Restore": "Ripristina"
+    "Restore": "Ripristina",
+    "Back": "Indietro"
   },
   "ms": {
     "Scripture Reminders": "Peringatan membaca kitab",
@@ -1469,7 +1500,8 @@
     "Word meanings": "Makna perkataan",
     "Words matched": "Perkataan yang sepadan",
     "Minimize": "Kecilkan",
-    "Restore": "Pulihkan saiz"
+    "Restore": "Pulihkan saiz",
+    "Back": "Kembali"
   },
   "sw": {
     "Scripture Reminders": "Vikumbusho vya kusoma",
@@ -1515,7 +1547,8 @@
     "Word meanings": "Maana za maneno",
     "Words matched": "Maneno yaliyopatikana",
     "Minimize": "Punguza ukubwa",
-    "Restore": "Rudisha ukubwa wa awali"
+    "Restore": "Rudisha ukubwa wa awali",
+    "Back": "Rudi"
   },
   "fil": {
     "Scripture Reminders": "Mga paalala sa pagbabasa",
@@ -1561,6 +1594,7 @@
     "Word meanings": "Kahulugan ng mga salita",
     "Words matched": "Mga salitang natagpuan",
     "Minimize": "Paliitin",
-    "Restore": "Ibalik sa dating laki"
+    "Restore": "Ibalik sa dating laki",
+    "Back": "Bumalik"
   }
 }

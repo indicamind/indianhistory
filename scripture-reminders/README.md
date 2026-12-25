@@ -6,7 +6,7 @@ This macOS menu-bar app reads the scriptures in this repository. It shows a floa
 
 1. Double-click **Run Scripture Reminders.command** in the project root or run `npm run reminders`. Leave the Terminal window open. The first launch compiles the app and prepares the library.
 2. Search by name or select a scripture from the menu. Select a chapter and enter a verse number. The numbering matches the site's reader. **Resume** restores that book's saved place. **Beginning** selects its first passage.
-3. Set the text size, reminder interval (1–240 minutes) and quiet hours. Select **Save and read** to open the passage. When paused, you can still read manually.
+3. Set the text size, reminder interval (1–240 minutes) and quiet hours. **Save and read** becomes available when you change a setting or reading position. The **Back** arrow discards edits and returns to the passage you were viewing. On first launch, use **Back** to read with the defaults. When paused, you can still read manually.
 4. Open the book icon in the menu bar to read now, change settings, pause, resume or quit.
 
 The original text is always visible. Transliteration, English translation, word meanings and explanations can each be enabled separately. The settings show how many entries in the selected chapter have English. Untranslated passages retain their place in the sequence.

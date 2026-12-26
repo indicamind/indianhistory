@@ -6,7 +6,7 @@ excerpt: >-
   exposition, and the full sūtra corpus on Vedic and classical metres.
 scriptureChapterFor: "chandas-shastra"
 chapter: 1
-summaryVerses: [128,222,223,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,240,241,242,243,244,245,246,247,248,249,250,251,252,253,254,255,256,257,258,259,406,870,871,872,895]
+summaryVerses: [128,243,244,245,246,247,248,249,250,251,252,253,257,258,259,406,870,871,872,895]
 tags:
   - Scriptures
   - Chandas Shastra
@@ -2248,211 +2248,255 @@ Completes the editor's preface (citing ṚV 5.46.1 to correct 1.220, summarizing
 
 ### Meaning
 
-**Summary.** "[Table of Contents continued: Adhyāya 8 (*Gāthā*, *Prastāra*, *Naṣṭa*, *Uddiṣṭa*, *Adhvan*, *Mātrāmeru*, conclusion, *Ṭippaṇyalaṅkāra*)] ... Index of Teachers Named in Piṅgala's Sūtras: Kāśyapa (7.9), Krauṣṭuki (3.29), Tāṇḍin (3.30?), Yāska (3.30), Saitava (5.18)..."
+8. Extent of the array. 156, the Meru diagram for mora counts. 160, end of the commentary. 162, Ornament of the Notes.
+
+The next reference column reads 164, 1 67, 168, 1710, 172, 172, 176, 179, 180, 180, 182, 183, 184, 185, 187, 188, 189, 19, 190, 191, 191, 191, 192, 193, 193, 195, 195, 196, 196.
+
+Kāśyapa. The metres Atidhṛti, Ākṛti, the seers’ Gāyatrī, Triṣṭubh and Bṛhatī. Teachers mentioned in Piṅgala’s rules. 5.15, Yāska. The remaining figures are 7, 9, 3.
 
 ### Explanation
 
-Concludes the Table of Contents with Chapter 8 page numbers and begins the index of ancient prosodists cited by Piṅgala, along with initial entries of the Vedic metre index.
+The end of the contents runs into two indexes. The Meru is a stepped array of numbers used here to count metrical patterns. The reference column has lost its alignment. Several numerals look split or fused, and the qualification “of the seers” survives in damaged spellings.
 
 ## 1.223
 
 ### Meaning
 
-**Summary.** "Index of Vedic Metres Defined in the *Chandaḥśāstra* and Commentary (with page numbers): *Ārṣī Paṅkti* (11), *Ārṣī Bṛhatī* (15), *Āsurī Jagatī* (18), *Āsurī Paṅkti* (42), *Āsurī Bṛhatī* (30), *Āsurī Uṣṇik* (42), *Utkṛti* (8), *Upariṣṭājjyotirjagatī*, *Upariṣṭādbṛhatī*, *Urobṛhatī* (8, 3.30), *Kakudmatī Gāyatrī*, *Kakudmatī Paṅkti*, *Kakudmatī Bṛhatī*, *Gāyatrāntapādā-tripadānuṣṭubh*, *Jagatī*, *Jagatī Paṅkti*, *Jāgatadvipādā Triṣṭubh*, *Jyotiṣmatī Jagatī*, *Daivī Gāyatrī*, *Daivī Jagatī*, *Daivī Paṅkti*, *Daivī Bṛhatī*, *Dhṛti* (34), *Nyaṅkusāriṇī* (34), *Paṅkti* (16), *Pathyā Bṛhatī* (19), *Padapaṅkti* (19, 43), *Paroṣṇik* (19), *Pādanivṛdgāyatrī* (17), *Pipīlikamadhyā Gāyatrī* (13), *Pipīlikamadhyā Anuṣṭubh* (21), *Pipīlikamadhyā Bṛhatī* (44), *Pipīlikamadhyoṣṇik* (26), *Pura-uṣṇik* (30), *Prājāpatyā Triṣṭubh*, *Prājāpatyā Paṅkti*, *Prājāpatyā Bṛhatī* (8), *Bṛhatī*, *Brāhmī Paṅkti*, *Brāhmyuṣṇik*, *Bhurik-Triṣṭubh*, *Bhurig-Jagatī*, *Bhurig-Bṛhatī*, *Madhyejyotir-Jagatī*, *Madhyejyotis-Triṣṭubh*, *Mahābṛhatī*, *Mahāsatobṛhatī*, *Yavamadhyā Triṣṭubh*, *Yājuṣī Gāyatrī*, *Yājuṣī Jagatī*, *Yājuṣī Triṣṭubh*, *Yājuṣī Paṅkti*, *Yājuṣī Bṛhatī*, *Yājuṣyuṣṇik*, *Vārāhī* (9), *Viparītāpaṅkti* (9), *Virāṭ Triṣṭubh* (9), *Virāṭpaṅkti* (36), *Virāṭsthānā* (36), *Virāḍanuṣṭubh* (36), *Virāḍuṣṇik* (35), *Virāḍgāyatrī* (35), *Virāḍjagatī* (36), *Virāḍbṛhatī* (28), *Viṣamapadā Bṛhatī* (32), *Śaṅkarī* (30), *Śaṅkumatī Gāyatrī* (32), *Śaṅkumatī Triṣṭubh* (15), *Śaṅkumatī Paṅkti* (30), *Śaṅkumatī Bṛhatī* (35), *Satobṛhatī* (8), *Saṃkṛti* (8), *Sāmnī Gāyatrī*, *Sāmnī Jagatī*, *Sāmnī Triṣṭubh*, *Sāmnī Paṅkti*, *Sāmnī Bṛhatī*, *Skandhogrīvī*, *Atigīti*..."
+36. Index of the Vedic metres defined in the treatise on metre and in the notes. Page, 11. Name of metre.
+
+44, the seers’ Paṅkti. 15, the seers’ Bṛhatī. 18, the Asuras’ Jagatī. 42, the Asuras’ Eli. 30, the Asuras’ Bṛhatī. 42, the Asuras’ Uṣṇih. 8, Utkṛti. Jagatī with light at the end. Bṛhatī with its expansion at the end. 8, the broad-chested Bṛhatī. The figures following are 3, 30, 7, 35, 5, 18, 7, 10, 28, 21, 15.
+
+The humped forms of Gāyatrī, Paṅkti and Bṛhatī. Three-footed Anuṣṭubh with a final Gāyatrī foot. Jagatī. Jagatī Paṅkti. Triṣṭubh with two Jagatī feet. Luminous Jagatī. The divine Gāyatrī, Jagatī, Paṅkti and Bṛhatī.
+
+34, Cūti. 34, Jyaṅgusāriṇī. 16, Paṅkti. 17, the fragment “śu.” 19, regular Bṛhatī. 43, Pada-paṅkti. 19, Pada-paṅkti. 19, Paroṣṇih. 17, Gāyatrī with a shortened foot. 13, ant-waisted Gāyatrī. 21, ant-waisted Anuṣṭubh. 44, ant-waisted Bṛhatī. 26, ant-waisted Uṣṇih. 30, Pura-uṣṇih. 28. Prajāpati’s Triṣṭubh and Paṅkti. 8, Prajāpati’s Bṛhatī. Further figures, 25, 13, 23, 191, 17.
+
+Name of metre. Bṛhatī. The fragment “brāha.” Brahmā’s Paṅkti and Uṣṇih. Triṣṭubh, Jagatī and Bṛhatī with an extra syllable. Jagatī and Triṣṭubh with light in the middle. Mahābṛhatī twice. Great Satobṛhatī. Barley-shaped Triṣṭubh. The Yajus forms of Gāyatrī, Jagatī, Triṣṭubh, Paṅkti and Bṛhatī.
+
+Page and name of metre. Yajus Uṣṇih. 9, Vārāhī. 9, reversed Paṅkti. 9, Virāj Triṣṭubh. 36, Virāj Paṅkti. 36, Virāṭsthānā. 36, Virāj Anuṣṭubh. 35, Virāj Uṣṇih. 35, Virāj Gāyatrī. 36, Virāj Jagatī. 28, Virāj Bṛhatī. 32, Bṛhatī with uneven feet. 22. 30, Śaṅkarī. The pointed forms of Gāyatrī at 32, Triṣṭubh at 15, Paṅkti at 30 and Bṛhatī at 35. 8, Satobṛhatī. 8, Saṃkṛti.
+
+Page numbers, 14, 15, 37, 22, 24, 33, 34, 42. The Sāman forms of Gāyatrī, Jagatī, Triṣṭubh, Paṅkti and Bṛhatī. Skandhogrīvī and Atirgīti.
 
 ### Explanation
 
-Alphabetical index of Vedic metres defined in Piṅgala's text and the *Viśalyakaraṇī* notes, extracted from the front matter of the Parimal/Nirṇaya Sāgar edition.
+The ant has a narrow waist and a barley grain a thick middle. Those names describe the relative lengths of the feet. The transcription repeatedly drops letters in Paṅkti, Uṣṇih and the qualifiers Ārṣī, Śaṅkumatī and Sāmnī. The translation follows the parallel groups of names where their order makes the reading likely. Eli, Cūti, Jyaṅgusāriṇī and the last two names are especially uncertain. Detached page figures are kept in order.
 
 ## 1.224
 
 ### Meaning
 
-**Summary.** "[Index continued:] *Svarāḍ-Gāyatrī* (8), *Hrīyasī*/*Hrasiyasī* (21). Index of Classical Metres (*Vṛtta*s) Described in the *Chandaḥśāstra* and Notes: *Amṛtagati* (67), *Amṛtatilakā* (58), *Arṇa* (147), *Arṇava* (185), *Alolā* (84), *Avitatham* (169), *Aśokapuṣpamañjarī* (68), *Ādivipulā* (149), *Ānanda* (63), *Āpātalikā Cāruhāsinī*, *Āpātalikā Dakṣiṇāntikā*, *Āpātalikā Pravṛttakam*, *Āpātalikā Prācyavṛtti*, *Āpātalikā Udīcyavṛtti*, *Āryāgīti-pathyā*, *Āryāgīti-antavipulā*, *Āryāgīti-ādivipulā*, *Āryāgīti-ubhayavipulā*, *Ujjvalā*, *Utpalamālikā*, *Utpalinī*, *Udīcyavṛtti*, *Udgīti-pathyā*, *Udgīti-antavipulā*, *Udgītyāryā*, *Upagīti-pathyā*, *Upagīti-ādivipulā*, *Upagīti-ubhayavipulā* (63), *Upacitrā* (83), *Upamālinī* (47), *Upasthitam* (52)..."
+Page. 8, Kharāṅgāyatrī. 21, Isīyasī. Index of the names of metres described in the treatise on metre and its notes.
+
+108. 67, Amṛtagati. 156. Name of metre. 58, Amṛtatilakā. 117. 147, Arṇa. 185, Arṇava. 84, Alolā. 169, Avitatha. 68, Aśokapuṣpamañjarī. 117. 149, Ādivipulā. 63, Nanda.
+
+The next figures are 175, 7, 37, 37, 37, 15, 113, 113, 113, 84, 177, 177, 148, 186, 178, 155, 169, 149, 94, 177, 112.
+
+Āpātalikā in the Cāruhāsinī, Dakṣiṇāntikā, Pravṛttaka, eastern and northern forms. The regular Āryāgīti, followed by the varieties expanded at the end, at the beginning and at both ends. Ujjvalā. Utpalamālikā. Utpalinī. The northern form. Regular Udgīti, Udgīti expanded at the end, Udgīti Āryā, regular Upagīti.
+
+Page and name of metre. Upagīti expanded at the beginning. 63, Upagīti expanded at both ends. 83, Upacitrā. 47, Upamālin. 52, Upasthita.
 
 ### Explanation
 
-Completes the Vedic metre index and begins the alphabetical index of classical metres (*vṛtta*s and *jāti*s), covering *Amṛtagati* through *Upasthitam*.
+The opening two entries belong to the preceding list of Vedic metres. Their spelling is doubtful. In the new list, the pattern of *pathyā* and *vipulā* names helps identify damaged compounds. *Pathyā* means the regular form. The position named before *vipulā* tells where the expanded pattern occurs.
 
 ## 1.225
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Upasthitaprakupitam* (52), *Upasthitapracupitam* (57), *Upasthitā* (53), *Ubhayavipulā* (148), *Urvaśī* (116), *Ṛṣabhagajavilasitam* (165), *Ṛṣabhavilasitam* (145), *Ekapādikā* (62), *Aupacchandasika-dakṣiṇāntikā* (51), *Aupacchandasika-pravṛttakam* (56), *Aupacchandasika-prācyavṛtti* (52), *Aupacchandasika-aparāntikā* (177), ... *Kanda*, *Kandukam*, *Kamalam*..."
+52, Upasthitaprakupita. 57, Upasthitapracupita. 53, Upasthitā. 17 7, 177. 148, Ubhayavipulā. 116, Urvaśī. 138. 165, Ṛṣabhagajavilasita. 145, Ṛṣabhavilasita. 62, Ekapādikā. The Aupacchandasika varieties are Dakṣiṇāntikā at 51, Pravṛttaka at 56, the eastern form at 52 and Aparāntika at 177.
+
+The next figures read 151, 55, 177, 65, 152, 145, 88, 115, 11 8, 1 1, 145, 156, 156, 158, 151, 63, 1829. The next names are Kanda, Kanduka and Kamala.
 
 ### Explanation
 
-Continues the classical metre index from *Upasthitaprakupitam* to *Kamalam*, with page references to the printed edition.
+The first two names differ by one consonant in the transcription. Both are retained. The change from the Aupacchandasika family to the three names beginning with k marks the next alphabetical group. The intervening figures cannot all be assigned to individual names.
 
 ## 1.226
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Karabha*, *Karahavī*, *Karpūram*, *Kalakaṇṭhakam*, *Kalagītam*..."
+The metre names continue with Karabha, Karahavī, the damaged ending “vpūram,” Kalakaṇṭhaka and Kalagīta.
 
 ### Explanation
 
-Short segment of the classical metre index covering *Ka*-initial names (*Karabha* through *Kalagītam*).
+The recognizably musical names at the end evoke a lovely voice and a sweet song. The middle of the list is damaged. The surviving letters of the third entry do not establish a full name.
 
 ## 1.227
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Kalahaṃsī*, *Kalātantram*, *Kalikā*, *Kāntā*, *Kāntotpīḍā*, *Kāma*, *Kāminī*, *Kāsāra*, *Kirīṭam*, *Kīrti*, *Kuṭakam*, *Kuṭajagati*, *Kuṭilagati*, *Kuṭilā*, *Kuḍmaladantī*, *Kupuruṣajanitā* (156), *Kumārī* (145), *Kumuda* (103), *Kulaṭā* (108), *Kusumavatī* (111), *Kusumavicitrā* (111), *Kusumitalatāvellitā* (113), *Kusumitā* (173)..."
+Kalahaṃsī, Kalātantra, Kalikā, Kāntā, Kāntonpīḍā, two damaged names possibly Kāma and Kāminī, Kasāra, Kirīṭa, Kīrti, Kuṭaka, Kuṭajagati, Kuṭilagati, the fragment “ṭaṭyū,” Kuṭilā and Kuḍaladantī.
+
+Page and name of metre. 156, Kupuruṣajanitā. 146. 145, Kumārī. 103, Kumuda. 104. 108, Kulaṭā. 111, Kusumavatī. 111, Kusumavicitrā. 113, Kusumitalatāvellitā. 173, Kusumitā.
 
 ### Explanation
 
-Continues the classical metre index from *Kalahaṃsī* through *Kusumitā*.
+Kuṭilagati appears again in the discussion of metres with thirteen syllables in a foot. The opening letters of the two possible names after Kāntonpīḍā are corrupt. The sequence at the end plays on *kusuma*, a flower, culminating in the image of a swaying flowering vine.
 
 ## 1.228
 
 ### Meaning
 
-**Summary.** "[Index entry:] (page 2?) *Ketumatī*."
+2. Ketumatī, “she who bears a banner.”
 
 ### Explanation
 
-Single index entry for the metre *Ketumatī* split into its own segment in the source transcription.
+The solitary figure precedes the name. A longer page number may have been divided when the columns were transcribed.
 
 ## 1.229
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Kesā* (110), *Kokilakam* (171), *Krīḍācandra* (146), *Gajavilasitam* (103), *Garuḍarutam* (116), *Gīti* (177), *Gītikā* (119), *Gītipathyā* (157), *Gītyubhayavipulā* (148), *Guṇāṅgī* (184), *Gokarṇā* (180), *Govinda*, *Ghanamayūram*, *Ghanākṣarī*, *Cakitā*, *Cañcalākṣikā*, *Caṇḍavṛṣṭiprayāta*, *Caṇḍī*, *Candralekhā*..."
+110, Kesā. 171, Kokilaka. 112. 146, Krīḍācandra. 103, the surviving “javilasita.” 116, Garuḍaruta. 177, Gīti. 170. 119, Gītikā. 157, Gatipathyā. 145. 148, Gīti expanded at both ends. 184, Guṇāṅgī. 180, Gokarṇā.
+
+The next figures are 116, 10 7, 148, 177, 161, 113, 111, 140, 162, 111, 177, 103, 187, 161, 171, 145, 156, 165, 54, 165, 165, 116, 103. Then come Govinda, Ghanamayūra, Ghanākṣarī, Cakitā, Cañcalākṣikā, Caṇḍavṛṣṭiprayāta, Vaṇhī and the apparent Candralekhā.
 
 ### Explanation
 
-Continues the classical metre index covering *Ke*- through *Ca*-initial metres.
+The names range from birds’ voices to movements of the eyes. The beginning of the name before Garuḍaruta may be lost. The transcription gives *Vandralekhā* at the end, where the following names beginning with *candra* suggest “a crescent moon.”
 
 ## 1.230
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Candrasenā*, *Candrauras*, *Capalāryā*, *Capalānuṣṭubh*, *Campakamālā*, *Cāmaram*, *Cāru* (177), *Cāruhāsinī* (148), *Citram* (141), *Citrapadā* (157), *Citrarekhā* (178)..."
+Candrasenā, Candrorasa, Svapalāya, apparently Capalānuṣṭubh, Campakamāla and Cāmara. 177, Cāru. 148, Cāruhāsinī. 141, Citra. 181. 157, Citrapadā. 178, Citralekhā. 104.
 
 ### Explanation
 
-Continues the classical metre index for *Ca*- and *Ci*-initial metres.
+The second and third names have uncertain spellings. The fourth appears to combine *capalā*, “restless,” with the metre Anuṣṭubh. The final three share *citra*, “variegated” or “pictured.”
 
 ## 1.231
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] (170, 156) *Citrā*, (149, 145) *Cūḍāmaṇi*."
+170. 156, Vitrā. 149. 145, Cūḍāmaṇi, the crest jewel.
 
 ### Explanation
 
-Short segment of the classical metre index listing *Citrā* and *Cūḍāmaṇi*.
+The first name may be a damaged spelling of Citrā, given the preceding sequence of *citra* names. Only two of the four figures have adjacent names.
 
 ## 1.232
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Ceṭīgati* (141), *Cetohitā* (106), *Chāyā* (177), *Jaghanacapalā* varieties (*Gītipathyā*, *Gītyantavipulā*, *Gītyādivipulā*, *Gītyubhayavipulā*, *Ādivipulā*, *Antavipulā*, *Āryā-gīti* variants, *Udgīti* variants, *Upagīti* variants, *Ubhayavipulā*), *Jalamālā*, *Jaloddhatagati*, *Jīmūta*, *Jyoti*, *Tanvī*, *Taralā*, *Tāmarasam* (printed *tāsau*)..."
+The opening marks are question marks. 141, Ceṭīgati. 106, Cetohitā. 177, Chāyā.
+
+The Jaghanacapalā patterns follow. 106, regular Gīti. 106, Gīti expanded at the end. 163, Gīti expanded at the beginning. 145, Gīti expanded at both ends. 151, Jaghanacapalā expanded at the beginning. 137, apparently the corresponding expansion at the end. 151, the syllable ja alone.
+
+The Jaghanacapalā Āryā series. 116, regular Gīti. 145, Gīti expanded at the beginning. 148, Gīti expanded at the end. Then Gīti expanded at both ends.
+
+The Jaghanacapalā Udgīti series. 76, regular. 114, expanded at the end. 161, expanded at the beginning. 161, expanded at both ends. 152, apparently the regular Jaghanacapalā Upagīti.
+
+The figures continue with 156, 161, 1557, 151, 107, 173, 151, 163, 51, 51, 52, 52, 52, 52. Next come Jaghanacapalā Upagīti expanded at the end, at the beginning and at both ends, followed by Jaghanacapalā expanded at both ends. The remaining names are Jalamālā, Jaloddhatagati, Jīmūta, Jyoti, Tanvī, Tara and Tāsau.
 
 ### Explanation
 
-Continues the classical metre index through the *Jaghanacapalā*/*Āryā* sub-varieties and *Ta*-initial metres.
+In *Jaghanacapalā* the lively variation occurs in the latter part of the stanza. The text gives parallel lists for Gīti, Udgīti and Upagīti. Several names are broken, particularly in the group identified here as Āryā. The solitary *ja* and the two short forms at the end do not justify reconstructing longer names.
 
 ## 1.233
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Tīrṇa*, *Tu[ṅga]*, *Toṭakam*, *Tomaram*, *Trayī*, *Tvaritagati*, *Dakṣiṇāntikā*, *Dīpakamālā* (51), *Durmilā* (51), *Dodhakam* (51), *Drutavilambitam* (136), *Drumilā* (137), *Dhārāvalikā* (119), *Dhārī* (177), *Dhīralalitā* (68), *Nagasvarūpiṇī* (106), *Nagāṇikā* (140), *Nadī* (105), *Nandinī* (107), *Narācam* (137), *Narendra* (145), *Narkuṭakam* (103), *Navamālinī* (106), *Na-vipulā* (104), *Nāndīmukhī* (108)..."
+The opening fragments read Tīrṇa, Tu and Lakam. Then come Toṭaka, Tomara, Trayī, Tvaritagati and Dakṣiṇāntikā. 51, Dīpakamālā. 51, Durmilā. 51, Dodhaka. 136, Drutavilambita. 137, Dumilā.
+
+Name of metre. 119, Dhārāvalikā. 177, Dhārī. 68, Dhīralalitā. 106, Nagakharūpiṇī. 140, Nagāṇikā. 105, Nadī. 80. 107, Nandinī. 137, Narāca. 145, Narendra. 103, Nakuṭaka. The next figures read 1 38 and 19. 106, Navamālinī. 104, Na-vipulā. 108, Nāndīmukhī.
 
 ### Explanation
 
-Continues the classical metre index through *Tī*- and *Na*-initial metres.
+The three broken forms at the beginning may have been parts of longer names. Durmilā and Dumilā have separate references here. The syllable *na* before *vipulā* designates the metrical group of three light syllables.
 
 ## 1.234
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Nārī* (113), *Niśā* (63)."
+112. 113, Nārī, “woman.” 63, Niśā, “night.”
 
 ### Explanation
 
-Two-entry segment of the classical metre index for *Nārī* and *Niśā*.
+The number at the beginning stands alone. The next two figures appear beside the names of the metres.
 
 ## 1.235
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Nīhāra* (106), *Paṅkāvalī*, *Pañcacāmaram*, *Pathyā*..."
+11. 1 with an asterisk. 106, Nīhāra, “mist.” Further figures, 112, 170, 137, 138, 170, 1 64, 117, 1 04, 125, 148, 146, 155, 166, 157, 152, 144, 78, 148, 72, 187, 103, 161, 152.
+
+The next names are Paṅkāvalī, Pañcacāmara, Paścacāmara and Pṛthyā.
 
 ### Explanation
 
-Continues the classical metre index with *Nīhāra* through *Pathyā* and adjacent page numbers.
+The spelling of the last two names is uncertain. The third may repeat Pañcacāmara, “five fly whisks,” and the last may be *Pathyā*, the regular form. The long sequence of figures has lost its corresponding column of names.
 
 ## 1.236
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Pāñcālam*, *Pādākulakam*, *Pārantīyam*, *Puṣpitāgrā*, *Pṛthvī*, *Prakhyāpīḍa* (or *Bhadrāpīḍa*)..."
+13. Mālā, Rāvatī, Pāñcāla, Pādākulaka, Pārantīya, Puṣpitāgrā, Pṛthvī and the damaged name “Dhalyāpīḍa.”
 
 ### Explanation
 
-Continues the classical metre index for *Pa*- and *Pṛ*-initial metres.
+The first two words may be parts of longer names. Puṣpitāgrā literally has flowers at its tip, and Pṛthvī is the earth. The final name preserves the element *āpīḍa*, a head ornament.
 
 ## 1.237
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Prabhā* (146), *Pramadānanam* (155), *Pramāṇī* (163), *Pramuditavadanā* (114), *Pravaralalitam* (113), *Praharaṇakalikā* (50), *Praharṣiṇī* (82), *Priyaṃvadā* (134), *Priyā* (97), *Bandhu* (103), *Bahumatā* (65), *Bāṇinī* (111), *Bālagīti* (139), *Bālalalitā* (163), *Bālā* (97), *Bimbam* (58)..."
+Page. 146, Prabhā. 189. 155, Pramadānana. 163, Pramāṇī. 114, Pramuditavadanā. 113, Pravaralalita. 50, Praharaṇakalikā, with a stray 6 inside the name. 82, Praharṣiṇī. 134, Priyaṃvadā. 97, Priyā. 103, Vandhu. 65, Bahumatā. 111, Bāṇinī. 139, Bālagīti. 163, Bālalalitā. 97, Vālā. 58, Bimva. The figures continue with 135, 4, 152.
 
 ### Explanation
 
-Continues the classical metre index covering *Prabhā* through *Bimbam*.
+The damaged name read as Praharaṇakalikā has a parallel in a later list of metres. The spellings Vandhu, Vālā and Bimva may stand for Bandhu, Bālā and Bimba. The entries are arranged by initial sound.
 
 ## 1.238
 
 ### Meaning
 
-**Summary.** "[Index entry:] *Bhadram*."
+Bhadra, “auspicious.”
 
 ### Explanation
 
-Single-entry segment from the classical metre index for *Bhadram*.
+This isolated name stands between the group beginning with b and the column of numbers in the next entry. No page number is attached to it here.
 
 ## 1.239
 
 ### Meaning
 
-**Summary.** "[Index page numbers:] 149, 155, 165, 142, 141, 155, 15, 146, 61, 136, 194, 105, 163, 317."
+The figures in the column read 149, 155, 165, 142, 1 4 1, 155, 15, 146, 61, 136, 19 4, 105, 163, 3 1 7.
 
 ### Explanation
 
-Column of page references extracted from the multi-column printed index of metres.
+Spaces interrupt several numerals. The transcription supplies neither a heading nor the metre names for this column. The figures are preserved without assigning them to the adjoining entries.
 
 ## 1.240
 
 ### Meaning
 
-**Summary.** "[Index entry:] 1.2 *Bha-vipulā* (printed *bhaviṣupulā*)."
+1.2. Bhaviṣupulā.
 
 ### Explanation
 
-Index entry for *Bha-vipulā*, showing minor OCR distortion in the source text.
+The form printed here is probably *Bha-vipulā*, an expanded metrical pattern associated with the bha group. The index elsewhere uses analogous names such as Na-vipulā and Ma-vipulā.
 
 ## 1.241
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Bhāminī*, *Parākrāntā*, *Bhujagaśiśubhṛtā*, *Bhujagaśiśusṛtā*, *Bhujaṅga*, *Bhujaṅgaprayātam*, *Bhujaṅgavijṛmbhitam*, *Bhujalatā*, *Bhramaravilasitam*, *Bhramarāvalī*, *Makarandikā*, *Mañjarīkāvalī*, *Mañjīrā*, *Mañjuhāsinī*, *Maṇikalpalatā*, *Maṇiguṇanikara*, *Maṇimañjarī*, *Maṇimālā*, *Maṇḍarī*, *Mattā*, *Mattebhavikrīḍitam* (77), *Madakalā* (137), *Madanalalitā* (157), *Madalekhā* (111), *Madirā* (111), *Madhugītikā*, *Madhumatī* (141), *Madhumādhavī* (173), *Madhyakṣāmā* (111), *Manojaśekhara* (162), *Manoramā* (133), *Manthānam* (152), *Mandara* (163)..."
+Bhāminī, Parākrāntā, Bhujagaśiśubhṛtā, Bhujagaśiśuvṛtā, Bhujagaśiśusutā, Bhujaṅga, Bhujaṅgaprayāta, Bhujaṅgavijṛmbhita, Bhujasatā, Bhramaravilalita, Bhramarāvalī, Makarandika, Mañjarīkāvalī, Mañjīrā, a broken name ending in Hāsinī, Maṇikalpalatā, Maṇiguṇanikara, Maṇimañjarī, Maṇimālā, Maṇḍarī and Matā.
+
+Page. 77, Mattebhavikrīḍita. 137, Madakalanī. 157, Madanalalitā. 111, Madalekhā. 111, Madirā. 111, 1 11, 177. Madhugītikā. 141, Madhumatī. 173, Madhumādhavī. 111, Madhyakṣāmā. 162, Manojaśekhara. 133, Manorama. 152, Manthāna. 163, Mandara. 84. Name of metre. 149, 145.
 
 ### Explanation
 
-Continues the classical metre index through *Bha*- and *Ma*-initial metres.
+The three names beginning with *bhujagaśiśu* differ in their last member, so they have been kept separate. The series of snake names passes to bees, flowers and jewels. In the name following Mañjīrā, only the sense of the ending, “she who smiles,” is clear.
 
 ## 1.242
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Mandāra* (146), *Mallikā* (153), *Ma-vipulā* (163), *Mahācapalā* varieties (*Gītipathyā*, *Gītyantavipulā*, *Gītyādivipulā*)..."
+146, Mandāra. 155. 153, Malikā. 111. 163, Ma-vipulā. 111, Mahācapalā in regular Gīti. 140, Mahācapalā in Gīti expanded at the end. 84, Mahācapalā in Gīti expanded at the beginning.
 
 ### Explanation
 
-Continues the classical metre index from *Mandāra* through *Mahācapalā* sub-varieties.
+The last three entries lead into the series continued on the next page. The parallel endings support reading Gīti where the first of the three gives *rīti*, and Capalā where the last gives *bapalā*.
 
 ## 1.243
 
@@ -2568,31 +2612,35 @@ Continues the sūtra index for *śa*-initial entries.
 
 ### Meaning
 
-**Summary.** "[Sūtra Index references:] 6.109, 3.15, 3.58, 3.13, 3.39."
+The column begins with 6 and 109. The remaining references are 3.15, 3.58, 3.13 and 3.39.
 
 ### Explanation
 
-Column of chapter/sūtra citations from the multi-column printed sūtra index.
+The paired figures in the final four lines follow the chapter and rule arrangement of the index. The first line lacks enough context to establish whether its second number denotes a page.
 
 ## 1.255
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] 4.23, *Vismitā yamau tsau* (p. 14/34), ... (8.16, p. 187), (3.5, p. 12), *Satobṛhatī Tāṇḍinaḥ* (6.26 [3.26], p. 135), *Saptamaḥ prathamādi* (4.44, p. 64), (4.5, p. 71), (3.42, p. 24), (8.18, p. 188), (6.24, p. 134), (5.34, p. 91), (3.34, p. 22), (4.32, p. 58), (6.41, p. 143), (7.22, p. 164), (6.19, p. 132), (7.20, p. 159), (4.49, p. 6), (5.43, p. 98), (5.30, p. 86), (6.9, p. 113), (7.36, p. 177), (4.35, p. 6), (6.25, p. 135), (3.11)."
+4.23. The figures 14, 34, 14 precede a rule for Vismitā. Its groups are ya and ma, then ta and sa. Next come 24, 5 and the isolated symbol la.
+
+8.16, page 187. 3.5, page 12. 6.26, page 135, “The Tāṇḍins call it Satobṛhatī.” 4.44, page 64, “The seventh, beginning with the first …”
+
+The remaining chapter, rule and page references are 4.5, 71. 3.42, 24. 8.18, 188. 6.24, 134. 5.34, 91. 3.34, 22. 4.32, 58. 6.41, 143. 7.22, 164. 6.19, 132. 7.20, 159. 4.49, 6. 5.43, 98. 5.30, 86. 6.9, 113. 7.36, 177. 4.35, 6. 6.25, 135. 3.11.
 
 ### Explanation
 
-Sūtra index fragment containing *Vismitā*, *Satobṛhatī*, *Saptamaḥ*, and associated chapter/sūtra/page citations.
+This index gives the opening words of rules. The four group names are abbreviations for patterns of heavy and light syllables. The separate *la* normally stands for a light syllable, but the intervening numbers leave its connection with Vismitā uncertain. The last quotation breaks off within a word.
 
 ## 1.256
 
 ### Meaning
 
-**Summary.** "[Sūtra Index references:] 3.3, 14, 1, 3.56, 4.36, 4.21, 4.16."
+The fragment begins with 3, 3, 14, 1. It then gives the references 3.56, 4.36, 4.21 and 4.16.
 
 ### Explanation
 
-Column of sūtra/page numbers from the multi-column sūtra index.
+The last four pairs point to chapters and rules. The initial figures have no surviving column boundaries that would establish how they were paired.
 
 ## 1.257
 

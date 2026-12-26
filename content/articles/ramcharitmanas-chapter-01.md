@@ -341,14 +341,14 @@ Tulsīdās honors Sanskrit sages (Vyāsa) and vernacular (*prākṛta* / *bhā�
 1. Only that straightforward poetry and pure fame is honored by the wise which even enemies praise on hearing, forgetting their innate hostility.
 2. That cannot be achieved without a pure intellect, and the strength of my intellect is very small; show grace so that I may sing Hari's glory—again and again I entreat you.
 3. Poets and scholars, like lovely swans upon the Mānasa lake of the noble Raghu Lord's deeds, hear this child's plea, see his sincere longing, and be gracious to me.
-4. I bow to the lotus feet of the sage [Vālmīki] who composed the *Rāmāyaṇa*—harsh [to the wicked] yet exceedingly tender, lovely, faultless, and yet accompanied by Dūṣaṇa [a pun: both "fault" and the demon Dūṣaṇa slain in the epic].
+4. I bow at the lotus feet of the sage who composed the *Rāmāyaṇa*. Though Khara is in it, it is sweet and tender. Though Dūṣaṇa is in it, it is free of faults.
 5. I bow to the four Vedas, which are like ships across the ocean of existence, and which never feel fatigue even in dreams while describing the pure glory of the Lord of the Raghus.
 6. I bow to the dust of Brahmā's feet, who created the ocean of worldly existence, from which emerged saints like nectar, the moon, and the wish-cow, and wicked men like poison and liquor.
 7. Bowing to the feet of gods, Brahmins, wise men, and planets, I speak with joined palms: be pleased and fulfill all my lovely aspirations.
 
 ### Explanation
 
-These seven *soraṭhās* continue the literary and cosmic salutations. Soraṭhā `14(घ)` contains a famous *virodhābhāsa* (apparent paradox) praising Vālmīki's *Rāmāyaṇa*: it is *doṣa-rahita* ("free of literary faults") yet *dūṣaṇa-sahita* ("containing the episode of the demon Dūṣaṇa," though *dūṣaṇa* also means blemish).
+In the fourth salutation Tulsīdās names two demons in Vālmīki’s story. *Khara* also means “harsh,” yet the poem is tender. *Dūṣaṇa* can mean a fault, yet the poem is faultless. Both apparent contradictions depend on hearing the common noun and the name together.
 
 ## 1.32
 

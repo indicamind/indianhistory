@@ -1,13 +1,12 @@
 ---
 title: "Ashtadhyayi — Chapter 1"
 excerpt: >-
-  English overview and grammatical analysis of Book 1 (Adhyāya 1) of
+  English translation and grammatical analysis of Book 1 (Adhyāya 1) of
   Pāṇini's Aṣṭādhyāyī, covering the fourteen Śivasūtras and Pādas 1.1–1.4 on
   technical definitions, metarules, accents, nominal stems, verbal roots,
   voice distribution, and kāraka syntax.
 scriptureChapterFor: "ashtadhyayi"
 chapter: 1
-summaryVerses: [2,3,4,5]
 tags:
   - Scriptures
   - Ashtadhyayi
@@ -16,7 +15,7 @@ textSourceHash: "a3f3de025a43c805f163c6841052facc1f5462cad67fa959dccd6b3f5ee7a4f
 
 Book 1 (*Prathamo'dhyāyaḥ*) of Pāṇini's *Aṣṭādhyāyī* establishes the entire metalanguage, phonetic inventory, operational metarules (*paribhāṣās*), and foundational grammatical categories (*saṃjñās*) upon which the remaining seven books depend. Preceded by the fourteen *Śivasūtras* (*Akṣarasamāmnāya*), the four *pādas* define vowel grades, homorganic classes, substitution conventions, *it*-markers, accents, nominal stems, verbal voice (*ātmanepada* vs. *parasmaipada*), and the *kāraka* (semantic-syntactic role) system.
 
-In this Sanskrit Wikisource transcription, Chapter 1 contains five numbered blocks: `1.1` presents the fourteen *Śivasūtras*, and `1.2` through `1.5` correspond respectively to *Pādas* 1.1, 1.2, 1.3, and 1.4. The English summaries group related rules within each section. Individual sūtras still need a full translation. [1]
+In this Sanskrit Wikisource transcription, Chapter 1 contains five numbered blocks: `1.1` presents the fourteen *Śivasūtras*, and `1.2` through `1.5` correspond respectively to *Pādas* 1.1, 1.2, 1.3, and 1.4. The English readings give the individual rule numbers for all four pādas. Words supplied from the preceding rules are included where needed to make sense of the terse Sanskrit. [1]
 
 ## 1.1
 
@@ -32,79 +31,751 @@ These fourteen aphorisms—known traditionally as the *Śivasūtras*, *Māheśva
 
 ### Meaning
 
-**Summary.** **Pāda 1.1 (75 sūtras):**
+**1.1.1** The vowels ā, ai and au are called *vṛddhi*.
 
-1.1.1–6: *Vṛddhi* denotes *ā, ai, au*; *guṇa* denotes *a, e, o*. Whenever *guṇa* or *vṛddhi* is prescribed (without specifying the target), it replaces *iK* (*i, u, ṛ, ḷ*, short or long), except before an *ārdhadhātuka* suffix causing root-deletion, before suffixes marked with *g, k, ṅ*, and in the roots *dīdhī*, *vevī*, and *iṭ*.
+**1.1.2** The vowels a, e and o are called *guṇa*.
 
-1.1.7–10: Uninterrupted consonants are *saṃyoga* (conjunct); a sound uttered by mouth and nose together is *anunāsika* (nasalized). Sounds sharing the same place and internal articulatory effort are *savarṇa* (homorganic)—but not vowels and consonants (*aC* and *haL*).
+**1.1.3** When guṇa or vṛddhi is prescribed, it replaces a vowel of the *ik* series.
 
-1.1.11–19: Dual forms ending in *ī, ū, e* are *pragṛhya* (exempt from sandhi), as are *adas* after *m*, *śe*, single-vowel particles other than *āṄ*, *o*-ending particles, *o* in vocative before non-Vedic *iti* (per Śākalya), *uÑ*, *ū̐*, and *ī/ū* in locative sense.
+**1.1.4** Neither grade applies before an *ārdhadhātuka* affix when that affix causes part of the root to disappear.
 
-1.1.20–26: The roots *dā* and *dhā* (except *dāp*) are *ghu*. A single element functions like both beginning and end. *TaraP* and *tamaP* are *gha*. *Bahu, gaṇa*, and *vatu/ḍati* forms are *saṃkhyā* (numeral); numerals ending in *ṣ* or *n* are *ṣaṭ*, as are *ḍati* forms. *Kta* and *ktavatU* are *niṣṭhā*.
+**1.1.5** Nor does either apply before an affix marked with g, k or ṅ.
 
-1.1.27–41: *Sarva* and its class are *sarvanāman* (pronouns)—optionally in *dik-samāsa* *bahuvrīhis*, never in ordinary *bahuvrīhis*, instrumental *tatpuruṣas*, or *dvandvas* (optionally before nominative plural *Jas*), and including *prathama, carama, -taya, alpa, ardha, katipaya, nema*, directional words when relative (not proper names), *sva* (not meaning kin or wealth), and *antara* (when meaning external or lower garment). *Svar*-class words and *nipātas* are *avyaya* (indeclinable), along with non-declining *taddhitas*, *kṛt* forms ending in *m* or *e/o/ai/au*, *ktvā/tosun/kasun*, and *avyayībhāva* compounds.
+**1.1.6** The same exclusion holds for the roots dīdhī and vevī and the augment iṭ.
 
-1.1.42–48: Neuter plural *Śi* is *sarvanāmasthāna*, as are the first five case endings (*sUṬ*) in non-neuters. *Vibhāṣā* means "either is or is not (optional)." *Samprasāraṇa* is *iK* replacing *yaṆ*. *Ṭit* and *kit* augments attach at the beginning and end respectively; *mit* inserts after the final vowel. When *eC* is shortened, *iK* substitutes.
+**1.1.7** Consonants with nothing between them form a cluster, *saṃyoga*.
 
-1.1.49–59: A genitive specifies the substituend (*sthānin*). Among substitutes, the closest phonetically (*antaratama*) takes effect. *a/ā/ā3* replacing *ṛ* is followed by *r* (*rapara*). A substitute replaces the final sound (*al*), or what is *ṅit*, or the initial sound of a following item (*ādeḥ parasya*), or the whole substituend when multisyllabic or *śit*. A substitute acts like its original (*sthānivat*) except in rules conditioned by a single sound, and a substitute for a vowel conditioned by what follows acts like the original for preceding operations—except in word-final, reduplication, *vara/ya*-loss, accent, *savarṇa*, *anusvāra*, lengthening, *jaŚ*, and *caR* rules—while before vowel-initial reduplication, vowel replacement is suspended.
+**1.1.8** A sound uttered through both mouth and nose is nasalized, *anunāsika*.
 
-1.1.60–75: *Lopa* is non-appearance; for suffixes, it is termed *luk*, *ślu*, or *lup*. Even when a suffix undergoes *lopa*, operations conditioned by it still apply—except operations on the stem (*aṅga*) when *luk/ślu/lup* occurs. From the last vowel onward is *ṭi*; the sound immediately before the final sound is *upadhā*. A locative indicates the preceding item undergoes the operation; an ablative indicates the following item does. Every word in a rule denotes its own phonetic form unless it is a technical term (*saṃjñā*). *aṆ* (up to *ṇ* of *laṇ*) and *u*-marked consonants represent their *savarṇa* class (when not suffixes); a *t*-marked vowel (*tapara*) denotes only its own length. An initial sound with a final *it* denotes itself and all intervening sounds (*pratyāhāra*). A rule citing a qualifier applies to forms ending in it (*tadanta*). A stem whose first vowel is *vṛddhi* is *vṛddha*, along with *tyad*-class pronouns and *eṄ* first-vowel stems in eastern place-names.
+**1.1.9** Sounds with the same place and manner of articulation in the mouth are *savarṇa*, members of the same sound class.
+
+**1.1.10** A vowel and a consonant do not belong to the same class.
+
+**1.1.11** A dual form ending in ī, ū or e is *pragṛhya*. Its final vowel stands apart from the vowel that follows.
+
+**1.1.12** So too are ī and ū following m in forms of *adas*, “that.”
+
+**1.1.13** The ending śe is likewise pragṛhya.
+
+**1.1.14** A particle consisting of a single vowel is pragṛhya, except for ā marked with ṅ.
+
+**1.1.15** A particle ending in o is also pragṛhya.
+
+**1.1.16** In Śākalya’s view, vocative o is pragṛhya before a non-Vedic use of *iti*.
+
+**1.1.17** Śākalya also exempts the o that replaces the particle uñ before such an *iti*.
+
+**1.1.18** The particle may also take the form of a long nasalized ū in this position.
+
+**1.1.19** In the Veda, ī and ū with the force of the locative case are also pragṛhya.
+
+**1.1.20** The roots with the forms dā and dhā, except dāp, receive the designation *ghu*.
+
+**1.1.21** A single element counts as both the first and the last.
+
+**1.1.22** The comparative affix tarap and the superlative affix tamap are called *gha*.
+
+**1.1.23** Bahu, gaṇa and forms ending in vatu or ḍati count as numerals.
+
+**1.1.24** A numeral ending in ṣ or n is called *ṣaṭ*.
+
+**1.1.25** A numeral in ḍati belongs to this class too.
+
+**1.1.26** The two affixes kta and ktavatu are called *niṣṭhā*.
+
+**1.1.27** The words in the list beginning with *sarva* are called *sarvanāman*, pronouns.
+
+**1.1.28** In a possessive compound denoting direction, this designation is optional.
+
+**1.1.29** Otherwise the designation does not apply in a possessive compound.
+
+**1.1.30** It does not apply in an instrumental compound.
+
+**1.1.31** Nor does it apply in a coordinate compound.
+
+**1.1.32** In a coordinate compound it is optional before the nominative plural ending jas.
+
+**1.1.33** Before jas the designation is optional also for prathama, carama, forms in taya, alpa, ardha, katipaya and nema.
+
+**1.1.34** The same option holds for pūrva, para, avara, dakṣiṇa, uttara, apara and adhara when they indicate relative position and are not names.
+
+**1.1.35** It holds for *sva* when it does not denote a relative or property.
+
+**1.1.36** It holds for *antara* when referring to what lies outside or to a garment worn next to the body.
+
+**1.1.37** The words beginning with *svar* and the particles are *avyaya*, indeclinables.
+
+**1.1.38** A secondary derivative that does not take the full set of case endings is also indeclinable.
+
+**1.1.39** A primary derivative with a kṛt affix ending in m or in e, o, ai or au is indeclinable.
+
+**1.1.40** Forms in ktvā, tosun and kasun are indeclinable.
+
+**1.1.41** So is an *avyayībhāva* compound.
+
+**1.1.42** The ending śi bears the name *sarvanāmasthāna*.
+
+**1.1.43** The first five nominal endings, the *suṭ* series, have the same name for non-neuter stems.
+
+**1.1.44** “Not, or alternatively yes” is what the term *vibhāṣā* means.
+
+**1.1.45** Substitution of an ik vowel for the corresponding yaṇ semivowel is called *samprasāraṇa*.
+
+**1.1.46** An augment marked with ṭ goes at the beginning, one marked with k at the end.
+
+**1.1.47** An augment marked with m comes immediately after the last vowel.
+
+**1.1.48** When a short vowel replaces e, o, ai or au, use a vowel of the ik series.
+
+**1.1.49** A genitive with no other relation specified denotes the item in whose place a substitute is to stand.
+
+**1.1.50** Of the possible substitutes, the one closest to the original takes its place.
+
+**1.1.51** When an aṇ vowel replaces ṛ, r follows that vowel.
+
+**1.1.52** The substitution affects the last sound of the original.
+
+**1.1.53** A substitute marked with ṅ also replaces only the last sound.
+
+**1.1.54** When the replacement concerns what follows, it affects the first sound of that item.
+
+**1.1.55** A substitute containing several sounds or marked with ś replaces the whole original.
+
+**1.1.56** A substitute counts as its original except in a rule that depends on a particular sound.
+
+**1.1.57** When something following causes a vowel to be replaced, the substitute counts as the original for an operation on what precedes.
+
+**1.1.58** This does not apply in operations involving word end, reduplication, *vare*, deletion of y, accent, sounds of the same class, anusvāra, vowel lengthening, or substitution from the jaś or car series.
+
+**1.1.59** For reduplication, however, the original vowel counts when a following vowel occasions the reduplication.
+
+**1.1.60** Nonappearance is called *lopa*, elision.
+
+**1.1.61** The terms luk, ślu and lup denote particular kinds of elision of an affix.
+
+**1.1.62** Even after an affix disappears, an operation whose condition is that affix still takes effect.
+
+**1.1.63** An operation on the base does not follow this principle when the affix disappears under a designation containing *lu*.
+
+**1.1.64** The part beginning with the last vowel is called *ṭi*.
+
+**1.1.65** The sound immediately before the last sound is called the *upadhā*.
+
+**1.1.66** When a condition is stated in the locative, as in “in that,” the operation affects what immediately precedes it.
+
+**1.1.67** When a condition is stated in the ablative, as in “from that,” it affects what immediately follows.
+
+**1.1.68** A word in a grammatical rule denotes its own form unless it is a technical name for other words.
+
+**1.1.69** An aṇ sound or a sound marked with u also denotes sounds of its own class, unless it is an affix.
+
+**1.1.70** A vowel specified with t denotes only sounds of the same duration.
+
+**1.1.71** An initial sound taken with a final marker denotes itself and the intervening sounds.
+
+**1.1.72** When a rule is prescribed by reference to an element, it applies to what ends in that element.
+
+**1.1.73** A form whose first vowel is a vṛddhi vowel is called *vṛddha*.
+
+**1.1.74** The words in the list beginning with *tyad* are also called vṛddha.
+
+**1.1.75** In the usage of the eastern teachers, an initial vowel e or o also gives a place name this designation.
 
 ### Explanation
 
-*Pāda* 1.1 is the theoretical engine of the *Aṣṭādhyāyī*. It defines Pāṇini's algebraic conventions: how case endings in the grammar's metalanguage encode operations (genitive = "in place of," locative = "before," ablative = "after," 1.1.49, 1.1.66–67), how *pratyāhāras* are formed (1.1.71), how substitutes inherit properties of their originals (*sthānivadbhāva*, 1.1.56–59), and how zero-elements (*lopa* vs. *luk/ślu/lup*, 1.1.60–63) differ in leaving grammatical traces.
+The first three rules distinguish the name of a grade from the sound it can replace. For example, the guṇa of i is e and its vṛddhi is ai. Rules 4–6 then identify environments in which those changes are blocked. A marker such as the k of *kta* signals how an affix behaves even though the marker itself disappears.
+
+Rule 71 gives a way to read the sound lists at the beginning of the book. Start at i in the first line and stop at the marker k in the second. Skip the markers themselves. The result is *ik*, the series i, u, ṛ, ḷ used in rule 3. The same end marker can recur. In rule 51 *aṇ* ends at the first ṇ, while in rule 69 the range extends to the second ṇ.
+
+Rules 49, 66 and 67 explain how to read the cases in a short instruction. The genitive identifies what is to be replaced, the locative points forward to a condition and the ablative points back to one. These conventions let Pāṇini state a change in very few words.
 
 ## 1.3
 
 ### Meaning
 
-**Summary.** **Pāda 1.2 (73 sūtras):**
+**1.2.1** After gāṅ and the roots beginning with kuṭ, treat an affix marked with neither ñ nor ṇ as though it were marked with ṅ.
 
-1.2.1–26: After *gāṄ* and *kuṭ*-class roots, non-*ñit*/non-*ṇit* suffixes act as *ṅit*; *iṬ* after *vij* acts as *ṅit* (optionally for *ūrṇu*). Non-*pit* *sārvadhātuka* suffixes act as *ṅit*, as does *lIṬ* without a preceding conjunct (and after *indh/bhū*). *Ktvā* after *mṛḍ, mṛd, gudh, kuṣ, kliś, vad, vas* is *kit*, as are *san* after *rud, vid, muṣ, grah, svap, pracch*, *jhal*-initial suffixes after *iK*-roots or consonant-finals, and *liṄ/sIC* in *ātmanepada* (plus *us*, optionally *gam*, *han* before *sIC*, *yam* meaning divulge, optionally *upayamana*, and *sthā/ghu* changing to *i*). *Ktvā* with *iṬ* is not *kit*, nor *niṣṭhā* after *śīṄ, svid, mid, kṣvid, dhṛṣ*, *mṛṣ* (endure), *u*-penultimate stems (optionally in action/inception), *pūṄ*, *n*-penultimate *th/ph*-finals (optionally), *vañc/luñc/ṛt*, *tṛṣ/mṛṣ/kṛś* (per Kāśyapa), and *san* after *raL*-ending *i/u*-penultimate stems.
+**1.2.2** After vij, an affix that takes the augment iṭ counts as marked with ṅ.
 
-1.2.27–40: A vowel lasting 1, 2, or 3 morae (like *u, ū, ū3*) is *hrasva* (short), *dīrgha* (long), or *pluta* (protracted). High-pitched is *udātta*, low-pitched is *anudātta*, and their combination is *svarita* (whose first half-short mora is *udātta*). Calling from afar uses *ekaśruti* (monotone), as do sacrificial rites except *japa*, *nyūṅkha*, and *Sāman* chants (with *vaṣaṭ* optionally high, optionally Vedic, not in *Subrahmaṇyā* where *svarita* becomes *udātta*, while *deva/brahman* stay low). Following a *svarita* in continuous recitation (*saṃhitā*), *anudāttas* become *ekaśruti*, and an *anudātta* before an *udātta* or *svarita* becomes *sannatara* (lowered).
+**1.2.3** After ūrṇu this treatment is optional.
 
-1.2.41–57: A single-sound suffix is *apṛkta*. A *tatpuruṣa* with same-case members is *karmadhāraya*. A word cited in the nominative in a compound rule is *upasarjana* (subordinate), as is a word with constant case (even if not placed first). A meaningful form other than a root or suffix is a *prātipadika* (nominal stem), including *kṛt*, *taddhita*, and *samāsa* forms. Neuter stems and *upasarjana* *go*/feminine stems shorten their final vowel. When a *taddhita* undergoes *luk*, a feminine suffix before it is deleted (except *goṇī*); when *lup* occurs, gender and number follow the original base—as for adjectives of non-species—for grammatical agreement of proper names need not be taught (*tad aśiṣyaṃ saṃjñāpramāṇatvāt*), since *lup* leaves no etymological visibility, and primary meaning belongs to the base rather than the suffix, as with time and subordinate words.
+**1.2.4** A sārvadhātuka affix without the marker p counts as marked with ṅ.
 
-1.2.58–73: For species terms (*jāti*), singular optionally takes plural; *asmad* takes plural for two; *Phalgunī/Proṣṭhapadā* take dual/plural as asterisms; *Punarvasu* takes singular in Veda, *Viśākhā* in dual, and *Tiṣya-Punarvasu* *dvandva* necessarily takes dual for plural. Among identical-form words in the same case, only one remains (*ekaśeṣa*): elder with younger (of same lineage), feminine optionally as masculine when qualified by *puṃvat*, masculine with feminine, brother/son with sister/daughter, neuter with non-neuter optionally singular, father with mother (*pitarau*), father-in-law with mother-in-law, *tyad*-pronouns always surviving over any co-occurring word, and feminine remaining for non-young herds of domestic animals.
+**1.2.5** A perfect ending without the marker p counts as marked with k after a root that does not end in a consonant cluster.
+
+**1.2.6** The same holds after indh and bhū.
+
+**1.2.7** After mṛḍ, mṛd, gudh, kuṣ, kliś, vad and vas, the affix ktvā counts as marked with k.
+
+**1.2.8** After rud, vid, muṣ, grah, svap and pracch, both ktvā and the desiderative affix san count as marked with k.
+
+**1.2.9** After a root ending in an ik vowel, san beginning with a jhal consonant counts as marked with k.
+
+**1.2.10** Likewise after a root ending in a consonant preceded by an ik vowel.
+
+**1.2.11** After a consonant-final root with an ik vowel in the penultimate position, liṅ and sic beginning with a jhal consonant count as marked with k before middle endings.
+
+**1.2.12** The same holds after a root ending in ṛ.
+
+**1.2.13** After gam the treatment is optional.
+
+**1.2.14** After han, sic counts as marked with k before a middle ending.
+
+**1.2.15** It does so after yam in the sense of divulging something.
+
+**1.2.16** When yam means taking a wife, this treatment is optional.
+
+**1.2.17** After sthā and the roots termed ghu, sic likewise counts as marked with k and i replaces the final vowel of the root.
+
+**1.2.18** When ktvā takes the augment iṭ, it does not count as marked with k.
+
+**1.2.19** The niṣṭhā affixes with iṭ do not count as marked with k after śīṅ, svid, mid, kṣvid and dhṛṣ.
+
+**1.2.20** The same holds after mṛṣ when it means enduring.
+
+**1.2.21** After a root whose penultimate sound is short u, this exclusion is optional when the affix denotes an action itself or its inception.
+
+**1.2.22** After pūṅ the option extends to ktvā as well.
+
+**1.2.23** After a root with penultimate n and final th or ph, ktvā with iṭ may retain the force of its k marker.
+
+**1.2.24** This option for ktvā applies also after vañc, luñc and roots ending in ṛ.
+
+**1.2.25** Kāśyapa allows this option for ktvā after tṛṣ, mṛṣ and kṛś.
+
+**1.2.26** The option extends to san as well as ktvā after a root beginning with a consonant, ending in a ral sound and having u or i in the penultimate position.
+
+**1.2.27** A vowel is short, long or prolonged according as it lasts as long as the short, long or prolonged utterance of u.
+
+**1.2.28** Conversely, when one of these lengths is prescribed, it is a vowel that it replaces.
+
+**1.2.29** A vowel uttered high is *udātta*.
+
+**1.2.30** One uttered low is *anudātta*.
+
+**1.2.31** The two pitches combined form the *svarita*.
+
+**1.2.32** At its beginning, the high portion lasts half the duration of a short vowel.
+
+**1.2.33** When calling to someone at a distance, use a single pitch.
+
+**1.2.34** Use a single pitch in sacrificial performance, except in murmured recitation, the nyūṅkha and Sāman chants.
+
+**1.2.35** The exclamation *vaṣaṭ* may instead be made at a still higher pitch.
+
+**1.2.36** In Vedic recitation a single pitch is optional.
+
+**1.2.37** Do not use a single pitch in the Subrahmaṇyā call. There, however, a high accent replaces the svarita.
+
+**1.2.38** In *deva* and *brahman* the replacement is a low accent.
+
+**1.2.39** In continuous recitation, low syllables following a svarita take a single pitch.
+
+**1.2.40** A low syllable immediately before an udātta or a svarita is pitched lower still.
+
+**1.2.41** An affix consisting of a single sound is called *apṛkta*.
+
+**1.2.42** A tatpuruṣa compound whose members refer to the same thing is called *karmadhāraya*.
+
+**1.2.43** The member cited in the nominative in a rule for compounding is called *upasarjana*, the subordinate member.
+
+**1.2.44** A member with a fixed case relation is also subordinate, except for the purpose of placing it first.
+
+**1.2.45** A meaningful form that is neither a verbal root nor an affix is a *prātipadika*, a nominal stem.
+
+**1.2.46** Primary derivatives, secondary derivatives and compounds are also nominal stems.
+
+**1.2.47** In the neuter, shorten the final vowel of a nominal stem.
+
+**1.2.48** Shorten the final vowel of *go* or of a feminine form when it is subordinate in a compound.
+
+**1.2.49** When a secondary affix undergoes luk elision, the feminine affix is likewise elided by luk.
+
+**1.2.50** In the case of *goṇī*, substitute short i.
+
+**1.2.51** When an affix is elided by lup, gender and number follow those of the base to which it was attached.
+
+**1.2.52** The same holds for qualifying words except one that names a class.
+
+**1.2.53** This needs no separate instruction, since established naming is authoritative.
+
+**1.2.54** Nor need lup be taught where the connection with the derivation is no longer apparent.
+
+**1.2.55** And if the derivational connection were decisive, a name would cease to occur when that connection ceased to hold.
+
+**1.2.56** There is no need to state the meanings of the principal element and the affix, since meaning is established by another means.
+
+**1.2.57** The same applies to time and to the subordinate member.
+
+**1.2.58** When a word denotes a class, the plural may be used even for one.
+
+**1.2.59** The pronoun *asmad* may take the plural for two as well as for one.
+
+**1.2.60** The plural is also available for Phalgunī and Proṣṭhapadā when the names denote lunar mansions.
+
+**1.2.61** In the Veda the pair of stars called Punarvasu may take the singular.
+
+**1.2.62** The same applies to the Viśākhā pair.
+
+**1.2.63** In a coordinate compound naming the lunar mansions Tiṣya and Punarvasu, the dual must replace the plural.
+
+**1.2.64** Of several words identical in form and taking the same case ending, only one remains.
+
+**1.2.65** When a senior lineage name occurs with its junior counterpart, the senior form remains if the indication of generation is their only difference.
+
+**1.2.66** A feminine form also undergoes this operation as a masculine would.
+
+**1.2.67** A masculine form remains when paired with its feminine counterpart.
+
+**1.2.68** The words for brother and son remain when paired respectively with the words for sister and daughter.
+
+**1.2.69** The neuter form remains when paired with a non-neuter counterpart. It may then be treated as singular.
+
+**1.2.70** The word for father may stand for father and mother together.
+
+**1.2.71** The word for father-in-law may stand for both parents-in-law.
+
+**1.2.72** The pronouns beginning with *tyad* always remain when combined with any other words.
+
+**1.2.73** For groups of domesticated animals other than young animals, the feminine form remains.
 
 ### Explanation
 
-*Pāda* 1.2 bridges phonology, prosody, and nominal morphology. After governing vowel-strengthening blocks via *ṅit/kit* transfers, it defines Pāṇini's pitch-accent phonology (*udātta*, *anudātta*, *svarita*, *sannatara*, 1.2.27–40) for Vedic recitation, establishes *prātipadika* (1.2.45–46), offers a famous philosophical aside on why lexical gender/number need not be derived by rule (*saṃjñāpramāṇatvāt*, 1.2.53–57), and formulates *ekaśeṣa* reduction (1.2.64–73) explaining dual ellipses like *pitarau* ("parents").
+In rules 1–26 an affix can behave as though it had a marker that does not appear in its citation. This matters, for instance, because 1.1.5 blocks guṇa and vṛddhi in the presence of certain markers. Rules 7 and 18 have to be read together. Rule 18 takes away the usual force of the k in ktvā when iṭ is added, while rule 7 expressly assigns that force after particular roots.
+
+The transcription has several difficult joins. The *us* in rule 12 is an inflected form of vocalic ṛ. Compare *uḥ* in 1.1.51. Here it identifies a root after which the operation takes effect. In rule 34 the spelling of the ritual term is disturbed. Rule 44 reads *a-ūrva-nipāte*, understood here as *apūrvanipāte*, a restriction concerning initial placement. The last words of 69 break off and resume within the expression for an option. The English gives the apparent construction, with the singular treatment optional.
+
+The closing rules govern how a single surviving word can name several people. Under rule 70, *pitarau*, the dual of “father,” can mean “father and mother.” The pair still has dual number even though only one of its two names is spoken.
 
 ## 1.4
 
 ### Meaning
 
-**Summary.** **Pāda 1.3 (93 sūtras):**
+**1.3.1** The items in the list beginning with *bhū* are verbal roots.
 
-1.3.1–11: *Bhū* and its listed class are *dhātus* (verbal roots). In original enunciation (*upadeśa*), a nasalized vowel, a final consonant (except dental stops, *s*, and *m* in inflectional endings), initial *ñi, ṭu, ḍu*, suffix-initial *ṣ*, *c/ṭ*-series, and non-*taddhita* *l, ś, k*-series consonants are *it* (markers)—and undergo deletion (*tasya lopaḥ*). Corresponding items match in order (*yathāsaṃkhyam*); a heading marked with *svarita* governs as an *adhikāra*.
+**1.3.2** In the form in which an item is first taught, a nasalized vowel is an *it*, an indicatory sound.
 
-1.3.12–77: *Ātmanepada* (middle voice) endings attach after roots marked with *anudātta* or *ṅ*, in impersonal/passive (*bhāva-karman*), in reciprocal action (*karmavyatihāra*, except motion/injury roots or with *itaretara/anyonya*), and under detailed root-and-preverb conditions: *viś* after *ni*; *krī* after *pari/vi/ava*; *ji* after *vi/parā*; *dā* after *āṄ* (not mouth-opening); *krīḍ* after *anu/sam/pari*; *sthā* after *sam/ava/pra/vi* or meaning declare/arbitrate; *ud* (not rising); *upa* (chanting/sacrificing/intransitive); *tap* after *ud/vi*; *yam/han* after *āṄ*; *gam, ṛcch, pracch, svar, ṛ, śru, vid* after *sam*; *hve* after *ni/sam/upa/vi* or *āṄ* (challenging); *kṛ* after *āṄ* (specific senses) or *adhi* (overcoming); *vi* (sound-action/intransitive); *nī* (honoring, lifting, teaching, etc., and non-bodily internal object); *kram* (continuity, energy, etc., with *upa/parā/āṄ/vi/pra* or unprefixed); *jñā* (denying, intransitive, with *sam/prati*); *vad* (speaking eloquently, conversing, disagreeing, etc.); *grah* after *ava*; *sam+pratijñā*; *car* after *ud* (transitive) or *sam* (with instrumental); *dāṆ* with *sam* (dative-like); *yam* after *upa* (marrying); *jñā/śru/smṛ/dṛś* with *san*; *śru* after *prati/āṄ*; *śad* with *śit*; *mṛ* in *luṅ/liṅ*; *yuj* after *pra/upa* (not sacrificial vessels); *kṣṇu* after *sam*; *bhuj* (not protecting); causatives (*ṇiC*) under cognitive-shift conditions; *bhī/smi* (cause-fear); *gṛdh/vañc* (deceiving); *lī* (honoring); *kṛ* with *mithyā* repeatedly; *svarita/ñit* roots when the fruit of action accrues to the agent (*kartrabhiprāye kriyāphale*); *vad* after *apa*; *ṇiC* itself; *am* after *sam/ud/āṄ* (not books); unprefixed *jñā*; and optionally when an attendant word implies self-benefit.
+**1.3.3** A final consonant is also a marker.
 
-1.3.78–93: From all remaining roots (and specified exceptions), *parasmaipada* (active voice) attaches in the agentive (*kartari*): *kṛ* after *anu/parā*; *kṣip* after *abhi/prati/ati*; *vah* after *pra*; *mṛṣ* after *pari*; *ram* after *vi/āṄ/pari* (and *upa* optionally); intransitive causatives optionally (*budh, yudh, naś, jan, iṄ, pru, dru, sru*, ingesting/moving, and sentient-agent intransitives except *pā, dam, ā-yam, ā-yas, pari-muh, ruc, nṛt, vad, vas*); optionally *kyaṢ*; *dyut*-class roots in *luṄ*; *vṛt*-class in *sya/san*; and *kḷp* in *luṬ*.
+**1.3.4** In an inflectional ending, however, final sounds of the dental stop series, s and m are not markers.
+
+**1.3.5** Initial ñi, ṭu and ḍu are markers.
+
+**1.3.6** Initial ṣ in an affix is a marker.
+
+**1.3.7** So are initial consonants of the palatal and retroflex stop series.
+
+**1.3.8** Initial l, ś and consonants of the k series are markers in affixes other than secondary nominal affixes.
+
+**1.3.9** A marker disappears.
+
+**1.3.10** When two lists have equally many items, match the later references to the earlier items in their respective order.
+
+**1.3.11** A svarita accent signals that a term governs the rules that follow.
+
+**1.3.12** Use middle endings after a root bearing a low-accented marker or the marker ṅ.
+
+**1.3.13** Use middle endings when the verb expresses the action itself or its object.
+
+**1.3.14** When the verb expresses the agent, use middle endings for an exchange of actions between agents.
+
+**1.3.15** This does not apply to roots denoting motion or injury.
+
+**1.3.16** Nor does it apply when *itaretara* or *anyonya* accompanies the verb.
+
+**1.3.17** Use middle endings with viś after ni.
+
+**1.3.18** Use them with krī after pari, vi or ava.
+
+**1.3.19** Use them with ji after vi or parā.
+
+**1.3.20** Use them with dā after ā unless the action is opening the mouth.
+
+**1.3.21** Use them with krīḍ after anu, sam and pari, and also after ā.
+
+**1.3.22** Use them with sthā after sam, ava, pra or vi.
+
+**1.3.23** Use them with sthā also in the senses of making something known and acting as an arbiter.
+
+**1.3.24** Use them with sthā after ud when the action does not involve rising.
+
+**1.3.25** Use them with sthā after upa when a mantra is the means employed.
+
+**1.3.26** Use them also when upa with sthā is intransitive.
+
+**1.3.27** Use them with tap after ud or vi.
+
+**1.3.28** Use them with yam and han after ā.
+
+**1.3.29** Use them after sam with gam, ṛcch, pracch, svar, ṛ, śru and vid.
+
+**1.3.30** Use them with hve after ni, sam, upa or vi.
+
+**1.3.31** With ā before hve, use them in the sense of challenging a rival.
+
+**1.3.32** With kṛ use them in the senses of revealing, disparaging, serving, acting rashly, taking special care, recounting and using up.
+
+**1.3.33** With adhi before kṛ use them in the sense of overpowering.
+
+**1.3.34** With vi before kṛ use them when the object is a sound.
+
+**1.3.35** Use them also when vi with kṛ is intransitive.
+
+**1.3.36** With nī use them in the senses of honoring, raising up, taking a pupil under one’s instruction, knowing, supporting, reckoning and spending.
+
+**1.3.37** Use them also when the object resides in the agent and is not a bodily part.
+
+**1.3.38** With kram use them for proceeding, setting out and exerting oneself.
+
+**1.3.39** Use them with kram after upa and parā.
+
+**1.3.40** Use them with kram after ā when it means rising.
+
+**1.3.41** Use them with kram after vi when the action is moving the feet apart.
+
+**1.3.42** Use them with kram after pra or upa when those prefixes have the sense of sam.
+
+**1.3.43** With unprefixed kram the middle is optional.
+
+**1.3.44** With jñā use the middle when denying or disowning something.
+
+**1.3.45** Use it also when jñā is intransitive.
+
+**1.3.46** Use it with jñā after sam and prati unless the sense is that of dwelling on a thought.
+
+**1.3.47** With vad use it for speaking out, conversing, knowing, striving, differing in opinion and inviting.
+
+**1.3.48** Use it when beings capable of articulate speech speak together.
+
+**1.3.49** Use it after anu when vad is intransitive.
+
+**1.3.50** In the sense of speaking at cross purposes or rambling, the middle is optional with vi and pra before vad.
+
+**1.3.51** Use the middle with gṛ after ava.
+
+**1.3.52** With sam before gṛ use it in the sense of making a promise.
+
+**1.3.53** With ud before car use it when car takes an object.
+
+**1.3.54** With sam before car use it when an instrumental accompanies the verb.
+
+**1.3.55** With sam before dā use it too if the instrumental has the sense of a dative.
+
+**1.3.56** With upa before yam use it when taking someone as one’s own in marriage.
+
+**1.3.57** Use middle endings for desideratives of jñā, śru, smṛ and dṛś.
+
+**1.3.58** Do not apply that rule to jñā after anu.
+
+**1.3.59** Nor does it apply to śru after prati or ā.
+
+**1.3.60** With śad use middle endings when the following affix bears the marker ś.
+
+**1.3.61** With mṛ use them before such an affix and also in the aorist and the liṅ moods.
+
+**1.3.62** Otherwise the choice of endings after san follows that of the underlying verb.
+
+**1.3.63** When kṛ is used as an auxiliary, its endings follow the verb to which ām has been attached.
+
+**1.3.64** Use the middle with yuj after pra or upa, except in connection with sacrificial vessels.
+
+**1.3.65** Use it with kṣṇu after sam.
+
+**1.3.66** Use it with bhuj except in the sense of protecting.
+
+**1.3.67** Use it with a causative when the object of the noncausative verb becomes the agent of the causative, unless the sense is contemplation.
+
+**1.3.68** With the causatives of bhī and smi use the middle when the instigator is the source of fear.
+
+**1.3.69** With the causatives of gṛdh and vañc use it in the sense of deceiving.
+
+**1.3.70** With the causative of lī use it also in the senses of honoring and making someone modest.
+
+**1.3.71** With the causative of kṛ accompanied by *mithyā*, use it when the act is repeated.
+
+**1.3.72** When the result of the action is intended for the agent, use middle endings after a root marked with a svarita or with ñ.
+
+**1.3.73** Under the same condition use them with vad after apa.
+
+**1.3.74** The same condition applies to a verb with the causative affix ṇic.
+
+**1.3.75** It applies to am after sam, ud and ā except when a text is meant.
+
+**1.3.76** It applies to jñā without a prefix.
+
+**1.3.77** If an accompanying word already indicates whom the result is intended for, middle endings are optional.
+
+**1.3.78** In all remaining cases use active endings, *parasmaipada*, when expressing the agent.
+
+**1.3.79** Use active endings with kṛ after anu and parā.
+
+**1.3.80** Use them with kṣip after abhi, prati and ati.
+
+**1.3.81** Use them with vah after pra.
+
+**1.3.82** Use them with mṛṣ after pari.
+
+**1.3.83** Use them with ram after vi, ā and pari.
+
+**1.3.84** Use them also with ram after upa.
+
+**1.3.85** With intransitive upa and ram, active endings are optional.
+
+**1.3.86** Use active endings for causatives of budh, yudh, naś, jan, iṅ, pru, dru and sru.
+
+**1.3.87** Use them for causatives of roots meaning to swallow or to move.
+
+**1.3.88** Use them for the causative of a verb that is intransitive in its simple form and has a sentient agent.
+
+**1.3.89** This prescription excludes pā, dam, ā-yam, ā-yas, pari-muh, ruc, nṛt, vad and vas.
+
+**1.3.90** After the affix kyaṣ, active endings are optional.
+
+**1.3.91** They are optional in the aorist after roots of the group beginning with dyut.
+
+**1.3.92** They are optional for the group beginning with vṛt before sya and san.
+
+**1.3.93** For kḷp the option extends to the periphrastic future as well.
 
 ### Explanation
 
-*Pāda* 1.3 begins with two of the most consequential operational declarations in the *Aṣṭādhyāyī*: the *it*-marker rules (1.3.2–9) explaining how dummy sounds carry grammatical metadata and vanish (*tasya lopaḥ*), and the *adhikāra* principle (1.3.11) by which heading rules carry forward by *anuvṛtti*. The rest of the pāda (1.3.12–93) maps *ātmanepada* versus *parasmaipada* voice selection across semantic reflexivity (*karmavyatihāra* and *kartrabhiprāya*), passive/impersonal constructions, and dozens of root-preverb collocations.
+The first nine rules tell the reader how to distinguish a grammatical instruction from a sound that will actually be pronounced. For example, the initial k of *kta* is a marker under rule 8. It disappears under rule 9, but it has already affected the choice of vowel grade under 1.1.5. Rule 10 explains why two lists of equal length can be matched in order, as the two augments and positions are matched in 1.1.46.
+
+Rules 12 and 78 supply the two sets of endings used throughout this section. “Middle” and “active” name those sets. Under rule 13 the same middle endings can express the action without naming an agent or can make the object of the action the subject of a passive verb. Rule 72 asks who is to receive the result of the action. Rules about particular verbs, prefixes and senses can settle the choice even before that question arises.
+
+The transcription puts a question mark after the form of *ji* in rule 19. In rule 22 it prints the consonants of *sthā* out of order. The following rules about standing up, appearing and attending a rite support the reading *sthā*. In rule 38 the last member of the compound is indistinct. The rendering “exerting oneself” is tentative.
 
 ## 1.5
 
 ### Meaning
 
-**Summary.** **Pāda 1.4 (110 sūtras):**
+**1.4.1** Through the rule beginning with *kaḍāra*, only one of the competing designations applies at a time.
 
-1.4.1–22: Up to *kaḍāra* (2.2.38), only one technical name (*saṃjñā*) applies at a time; in a conflict (*vipratiṣedha*), the later rule prevails (*paraṃ kāryam*). Words ending in *ī/ū* and always feminine are *nadī* (except *iyaṄ/uvaṄ* bases, optionally before *ām*, shortened before *ṅit*); remaining *i/u* stems except *sakhi* are *ghi* (*pati* only in compounds, optionally with genitive in Veda). Short vowels are prosodically light (*laghu*); vowels before conjuncts and long vowels are heavy (*guru*). From the base of a suffix onward is *aṅga* (stem). Forms ending in *sUP* or *tiṄ* are *pada* (word)—as before *kya*, *sit* suffixes, and non-*sarvanāmasthāna* *s*-initial endings—while before *y/aC* they are *bha* (including *t/s* before *matu*-sense and Vedic *ayasmaya*). Plurality takes plural; duality and singularity take dual and singular.
+**1.4.2** When two rules conflict, carry out the later one.
 
-1.4.23–55: Under the heading *kārake* (participant roles): the fixed point in separation is *apādāna* (ablative role: fear-source of *bhī/trā*, unbearable of *parā+ji*, desired object of warding off, one from whom concealment is sought, teacher in systematic study, source of origin/birth). Whom the agent intends to reach with the object is *sampradāna* (dative role: pleased one with *ruc*, one to be informed with *ślāgh/hnu/sthā/śap*, creditor with *dhāri*, desired with *spṛh*, object of anger/malice/envy/jealousy unless preverb-marked, queried one with *rādh/īkṣ*, prior agent with *prati/ā-śru*, encourager with *anu/prati-gṛ*, and optionally wages in hiring). The most effective instrument is *karaṇa* (instrumental; also *karman* for *div*). The locus is *adhikaraṇa* (locative; *karman* with *adhi-śī/sthā/ās*, *abhi-ni-viś*, *upa/anu/adhi/ā-vas*). What the agent most desires to reach is *karman* (accusative)—plus what is similarly connected though undesired, what is unmentioned by other *kārakas*, and the non-causative agent of motion/cognition/eating/sound-object/intransitive roots in the causative (optionally *hṛ/kṛ*). The independent participant is *kartṛ* (agent), and its instigator is *hetu* (also *kartṛ*).
+**1.4.3** Stems in ī and ū that regularly denote a feminine are called *nadī*.
 
-1.4.56–98: Up to *īśvara* (1.4.97), items are *nipāta* (particles): *ca*-class (when not denoting substance) and *pra*-class, called *upasarga* when joined to action (*kriyāyoge*) and *gati* (including *ūrī*-class, *cvi/ḍāc*, onomatopoeia without *iti*, *sat/asat*, *alam*, *antar*, *kaṇe/manas*, *puras*, *astam*, *accha*, *adas*, *tiras*, *upāje/anvāje*, *sākṣāt*-class, *urasi/manasi*, *madhye/pade/nivacane*, *haste/pāṇau*, *prādhvam*, *jīvikā/upaniṣad*). They precede the root (optionally following or separated in Veda). *Karmapravacanīyas* (adpositions governing cases) are *anu, upa, apa, pari, āṄ, prati, abhi, su, ati, api, adhi* in specified senses.
+**1.4.4** This excludes those whose final vowels can be replaced by iyaṅ and uvaṅ, except for the word *strī*.
 
-1.4.99–110: *La* substitutes are *parasmaipada*; *taṄ* and *ānam* (*śānac/kānac*) are *ātmanepada*. The three triads of *tiṄ* endings are third (*prathama*), second (*madhyama*), and first (*uttama*) person, each individually singular, dual, plural; *sUP* triads likewise, both termed *vibhakti*. With *yuṣmad* (expressed or understood) in coreference, *madhyama* applies (with mocking *manyate* taking *uttama* singular); with *asmad*, *uttama*; in the remainder, *prathama*. Closest proximity of sounds is *saṃhitā*; cessation of speech is *avasāna*.
+**1.4.5** Before the genitive plural ending ām, the designation is optional for those otherwise excluded.
+
+**1.4.6** Before an ending marked with ṅ it is optional for those forms and also for feminine stems ending in short i or u.
+
+**1.4.7** The remaining stems in short i and u, apart from *sakhi*, are called *ghi*.
+
+**1.4.8** Pati has this designation only in a compound.
+
+**1.4.9** In the Veda, pati accompanied by a genitive may also have it.
+
+**1.4.10** A short vowel is light.
+
+**1.4.11** Before a consonant cluster it is heavy.
+
+**1.4.12** A long vowel is also heavy.
+
+**1.4.13** With respect to an affix, the form beginning with the element after which the affix is prescribed is called its *aṅga*, base.
+
+**1.4.14** A form ending in a nominal or verbal inflection is called a *pada*, a word.
+
+**1.4.15** Before the denominative affix kya, the base counts as a word if it ends in n.
+
+**1.4.16** It also counts as a word before an affix marked with s.
+
+**1.4.17** It counts as a word before the affixes beginning with su, except for endings classed as sarvanāmasthāna.
+
+**1.4.18** Before one of these affixes beginning with y or a vowel the base is called *bha*.
+
+**1.4.19** A base ending in t or s is also bha before an affix with the possessive sense of matu.
+
+**1.4.20** In the Veda the forms beginning with *ayasmaya* are also included.
+
+**1.4.21** For many, use the plural.
+
+**1.4.22** For two and for one use the dual and the singular respectively.
+
+**1.4.23** The following rules concern the participants in an action, the *kārakas*.
+
+**1.4.24** When separation takes place, the fixed point of reference is called *apādāna*, the point of departure.
+
+**1.4.25** With verbs of fearing and protecting, the source of danger is apādāna.
+
+**1.4.26** With parā and ji, it is what one cannot endure.
+
+**1.4.27** With verbs of keeping away, it is the thing someone wants to reach.
+
+**1.4.28** In concealment it is the person by whom one wishes not to be seen.
+
+**1.4.29** In a regular course of study it is the person who teaches.
+
+**1.4.30** With jan the source material from which the subject is born is apādāna.
+
+**1.4.31** With bhū it is the place or source of origin.
+
+**1.4.32** The person whom the agent means to reach through the object is called *sampradāna*, the recipient.
+
+**1.4.33** With verbs meaning to please, it is the person pleased.
+
+**1.4.34** With ślāgh, hnu, sthā and śap, it is the person whom one wishes to inform.
+
+**1.4.35** With dhāri in the sense of owing, it is the creditor.
+
+**1.4.36** With spṛh it is what one longs for.
+
+**1.4.37** With verbs of anger, hostility, jealousy and resentment, it is the person against whom the feeling is directed.
+
+**1.4.38** When krudh and druh have a prefix, that person is the *karman*, the object.
+
+**1.4.39** With rādh and īkṣ, the recipient is the person concerning whom an inquiry is made.
+
+**1.4.40** With prati or ā before śru, it is the agent of the preceding action.
+
+**1.4.41** The same holds with anu or prati before gṛ, to respond in praise.
+
+**1.4.42** The most effective means of accomplishing the action is the *karaṇa*, instrument.
+
+**1.4.43** With div the instrument can also be the object.
+
+**1.4.44** In hiring someone, the means of payment may alternatively be designated the recipient.
+
+**1.4.45** What provides the setting or support for the action is the *adhikaraṇa*, locus.
+
+**1.4.46** With adhi before śī, sthā or ās, the locus is designated the object.
+
+**1.4.47** Likewise with abhi and ni before viś.
+
+**1.4.48** Likewise with vas after upa, anu, adhi or ā.
+
+**1.4.49** What the agent most wishes to attain through the action is the *karman*, object.
+
+**1.4.50** What is connected with the action in the same way is also an object even when not desired.
+
+**1.4.51** A participant whose more specific role is left unexpressed also counts as an object.
+
+**1.4.52** For verbs of motion, cognition and eating, verbs whose object is a sound or utterance, and intransitive verbs, the agent of the simple verb is the object of the causative.
+
+**1.4.53** With hṛ and kṛ this treatment is optional.
+
+**1.4.54** The participant acting independently is the *kartṛ*, agent.
+
+**1.4.55** Whoever prompts that agent to act is both an agent and a *hetu*, instigator.
+
+**1.4.56** The designation *nipāta*, particle, extends up to the rule mentioning *īśvara*.
+
+**1.4.57** The words beginning with *ca* are particles when they do not denote a substance.
+
+**1.4.58** The group beginning with *pra* also consists of particles.
+
+**1.4.59** In combination with an action they are called *upasarga*, verbal prefixes.
+
+**1.4.60** They also have the designation *gati*.
+
+**1.4.61** So do the words beginning with ūrī and forms in cvi and ḍāc.
+
+**1.4.62** An imitative expression is also gati when it is not followed by *iti*.
+
+**1.4.63** Sat and asat are gati in the senses of respect and disrespect respectively.
+
+**1.4.64** Alam is gati when it denotes ornamentation.
+
+**1.4.65** Antar is gati except when it means taking possession.
+
+**1.4.66** Kaṇe and manasī are gati when faith or confidence is thwarted.
+
+**1.4.67** The indeclinable puras is gati.
+
+**1.4.68** So is astam.
+
+**1.4.69** Accha is gati with verbs of motion and with vad.
+
+**1.4.70** Adas is gati except in pointing something out.
+
+**1.4.71** Tiras is gati in the sense of hiding from view.
+
+**1.4.72** Before kṛ the designation is optional for tiras.
+
+**1.4.73** It is optional with kṛ for upāje and anvāje.
+
+**1.4.74** So too for sākṣāt and the rest of its group.
+
+**1.4.75** So too for urasi and manasi when no actual placement on or in something is meant.
+
+**1.4.76** So too for madhye, pade and nivacane.
+
+**1.4.77** Haste and pāṇau always have the designation with kṛ in the sense of marrying.
+
+**1.4.78** Prādhvam has it in the sense of binding.
+
+**1.4.79** Jīvikā and upaniṣad have it when they express a comparison.
+
+**1.4.80** These precede the verbal root.
+
+**1.4.81** In Vedic usage they can follow it as well.
+
+**1.4.82** They may also be separated from it by intervening words.
+
+**1.4.83** The following rules give the designation *karmapravacanīya* to particles that indicate a relation to an action.
+
+**1.4.84** Anu has this designation when it marks a sign by which something is recognized.
+
+**1.4.85** It also has it when used in the sense of the instrumental case.
+
+**1.4.86** It has it when indicating inferiority.
+
+**1.4.87** Upa has it for both inferiority and superiority.
+
+**1.4.88** Apa and pari have it in the sense of exclusion.
+
+**1.4.89** Ā has it when stating a limit.
+
+**1.4.90** Prati, pari and anu have it when indicating a distinguishing sign, describing someone as being of a certain kind, assigning a share or referring to each item in turn.
+
+**1.4.91** Abhi has it in those senses except that of a share.
+
+**1.4.92** Prati also has it when indicating a substitute or something given in return.
+
+**1.4.93** Adhi and pari have it when they carry no independent meaning.
+
+**1.4.94** Su has it when conveying praise.
+
+**1.4.95** Ati has it in the sense of going beyond, and in praise.
+
+**1.4.96** Api has it when supplying the sense of a word, suggesting a possibility, granting permission, expressing reproach or joining things together.
+
+**1.4.97** Adhi has it when expressing mastery.
+
+**1.4.98** With kṛ the designation for adhi is optional.
+
+**1.4.99** The substitutes for the verbal signs denoted by l are termed *parasmaipada*.
+
+**1.4.100** The taṅ series and the two participial substitutes in āna are termed *ātmanepada*.
+
+**1.4.101** The verbal endings in each set fall into successive groups of three called *prathama*, *madhyama* and *uttama*.
+
+**1.4.102** Within each group the endings are, in order, singular, dual and plural.
+
+**1.4.103** The nominal endings are arranged in the same way by number.
+
+**1.4.104** Both sets also bear the designation *vibhakti*, inflectional ending.
+
+**1.4.105** Use the middle group, the second person, when the accompanying word is *yuṣmad*, “you,” and has the same referent as the ending. This holds even when the pronoun is understood.
+
+**1.4.106** In mockery use the second person also in the presence of a form of man, “think.” The verb man itself takes the first person and behaves as a singular.
+
+**1.4.107** With *asmad*, “I” or “we,” use the last group, the first person.
+
+**1.4.108** Elsewhere use the first group, the third person.
+
+**1.4.109** The closest possible contact of sounds is called *saṃhitā*.
+
+**1.4.110** A pause is called *avasāna*, an end.
 
 ### Explanation
 
-*Pāda* 1.4 contains two of Pāṇini's crowning structural achievements. First, it states the *eka-saṃjñā* and *para-vipratiṣedha* rule-conflict principle (1.4.1–2) alongside word (*pada*) vs. presuffixal stem (*bha*) boundaries (1.4.13–18). Second, it formulates the celebrated *kāraka* theory (1.4.23–55), separating deep semantic-syntactic roles (*apādāna, sampradāna, karaṇa, adhikaraṇa, karman, kartṛ*) from the surface case endings (*vibhakti*) assigned later in Book 2, and closes with verbal person/number and *saṃhitā/avasāna*.
+The opening rule limits a stretch of the grammar to one designation at a time. For instance, 17 gives a base the name *pada*, but 18 supplies *bha* in a more specific environment. A different distinction matters in 10–12. A short vowel before a consonant cluster still has short duration, although the syllable is heavy for verse.
+
+Rules 23–55 assign names to the roles played in an action. In “the teacher gives the pupil a book,” the teacher acts independently, the book is the object and the pupil is the intended recipient. In “the pupil studies under the teacher,” rule 29 treats the teacher as the source of the pupil’s learning. The noun stays the same while its grammatical role changes.
+
+The text in rule 48 prints *asaḥ* after the prefixes. The translation takes this as *vasaḥ* from *vas*, “dwell.” In rule 100 the transcription gives *āmau*. The reading *ānau* adopted here identifies the two āna participial forms. The names of the three persons can also be misleading in English. Pāṇini starts with the person spoken about, proceeds to the addressee and ends with the speaker.
 
 ## Sources
 

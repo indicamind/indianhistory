@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — From Valmiki’s First Verse to the Birth of Rama’s Allies"
-excerpt: "Kusha and Lava sing of Dasharatha’s sacrifice, Vishnu’s choice of the king as his father and the birth of the allies who will help Rama defeat Ravana."
+title: "Valmiki Ramayana — From Valmiki’s First Verse to the Forest of Tataka"
+excerpt: "Kusha and Lava sing of Rama’s birth and his first journey from Ayodhya. Rama and Lakshmana follow Vishvamitra across the Ganga to the forest where Tataka blocks the road."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 627
+publishedThroughVerse: 835
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
@@ -14,7 +14,11 @@ The next five sargas tell how Valmiki came to compose the Ramayana and how the b
 
 Dasharatha travels to Anga to invite Rishyasringa and his wife Shanta to Ayodhya. The king releases the sacrificial horse, and a year later the priests conduct the rites on the northern bank of the Sarayu. Rishyasringa then begins a separate offering for sons. [1]
 
-The gods gather to receive their shares and ask Brahma how to kill Ravana. Vishnu agrees to take human form and chooses Dasharatha as his father. A stranger rises from the fire with a bowl of payasa for the queens, and the gods bring forth allies for Rama. This translation covers Bala Kanda 1.1.1–1.17.37, entries 1.1–1.627 in this reader. [1]
+The gods gather to receive their shares and ask Brahma how to kill Ravana. Vishnu agrees to take human form and chooses Dasharatha as his father. A stranger rises from the fire with a bowl of payasa for the queens, and the gods bring forth allies for Rama. [1]
+
+The queens give birth to Rama, Bharata, Lakshmana and Shatrughna. Years later, as Dasharatha considers marriages for his sons, Vishvamitra comes to court. Two Rakshasas have been disrupting his sacrifice. He asks for Rama’s protection for ten nights, but Dasharatha offers to go with his army instead. [1]
+
+Vasishtha reminds the king of his promise. Rama and Lakshmana set out with Vishvamitra, who teaches Rama the mantras Bala and Atibala. At the meeting of the Sarayu and the Ganga the brothers hear how Kama lost his body. On the far bank they enter a forest where two prosperous countries once stood. This translation covers Bala Kanda 1.1.1–1.24.32, entries 1.1–1.835 in this reader. [1]
 
 ## 1.1
 
@@ -6286,7 +6290,2087 @@ Like banks of clouds and mountain peaks, those immensely powerful lords of the m
 
 Brahma’s command at the opening of the sarga was to create allies for Vishnu. Here the poem calls the one they will help by his human name, Rama.
 
+## 1.628
+
+### Meaning
+
+When the great king’s horse sacrifice was complete, the immortals accepted their shares and went back the way they had come.
+
+### Explanation
+
+The poem returns to the place of sacrifice. The gods who gathered there in 1.528 now take their leave.
+
+## 1.629
+
+### Meaning
+
+Released from the vows of his consecration, the king entered the city with his queens, his attendants, his troops and his train of chariots and mounts.
+
+### Explanation
+
+The *diksha* bound Dasharatha to a particular discipline for the duration of the sacrifice. He can now resume life in the capital.
+
+## 1.630
+
+### Meaning
+
+The rulers of the earth, each honoured by the king as he deserved, bowed to the foremost of sages and set out happily for their own lands.
+
+### Explanation
+
+The visiting kings take their leave with a salutation to the sage who presided over the sacrifice.
+
+## 1.631
+
+### Meaning
+
+As those illustrious kings left the city for home, their bright ranks of soldiers shone with delight.
+
+### Explanation
+
+The poet lets us see the departure through the ordered brightness and high spirits of the armies.
+
+## 1.632
+
+### Meaning
+
+Once the other rulers had gone, splendid King Dasharatha entered the city again, giving the foremost Brahmins the place of honour ahead of him.
+
+### Explanation
+
+The first account of the king’s entry names his household and army. Here the poet singles out the priests who go before him.
+
+## 1.633
+
+### Meaning
+
+After receiving great honours, Rishyasringa set out with Shanta. The wise king and his retinue accompanied them on their way.
+
+### Explanation
+
+The king escorts the departing guests for part of their journey. The couple had travelled together from Anga at Dasharatha’s invitation.
+
+## 1.634
+
+### Meaning
+
+Having thus seen them all off, the king stayed there content and happy, thinking of the birth of his sons.
+
+### Explanation
+
+The guests have gone and the rites are over. What occupies Dasharatha now is the fulfilment of Rishyasringa’s promise.
+
+## 1.635
+
+### Meaning
+
+Six seasons passed after the sacrifice ended. Then, in the twelfth month, Chaitra, on the ninth lunar day,
+
+### Explanation
+
+The six seasons make a year. The poet narrows the time of the birth from the season cycle to the month and lunar day.
+
+## 1.636
+
+### Meaning
+
+with the moon in the lunar mansion sacred to Aditi, five planets each in its own place of exaltation, Cancer on the ascendant and the lord of speech rising with the moon,
+
+### Explanation
+
+Aditi’s lunar mansion is Punarvasu. The lord of speech here is Brihaspati, the planet Jupiter. The verse gives the number of exalted planets without listing them.
+
+## 1.637
+
+### Meaning
+
+Kausalya gave birth to Rama, lord of the universe, honoured by all the worlds and endowed with every auspicious mark.
+
+### Explanation
+
+The first word completes the description of Jupiter’s rising. The human child is introduced at once as the lord whom all the worlds revere.
+
+## 1.638
+
+### Meaning
+
+The blessed child, half of Vishnu, was the delight of Ikshvaku’s line. His eyes were ruddy, his arms mighty, his lips red and his voice like a kettledrum.
+
+### Explanation
+
+The poet moves from Rama’s share in Vishnu to the visible marks of the child and the sound of his voice.
+
+## 1.639
+
+### Meaning
+
+Kausalya shone with that son of boundless radiance as Aditi shines with the finest of the gods, the bearer of the thunderbolt.
+
+### Explanation
+
+The thunderbolt identifies Indra. Aditi, named as the deity of Rama’s birth star, now appears as the mother in the comparison.
+
+## 1.640
+
+### Meaning
+
+To Kaikeyi was born a son named Bharata, whose courage never failed. He was a quarter of Vishnu himself and possessed every virtue.
+
+### Explanation
+
+The Sanskrit *satya parakrama* describes valour that proves true when put to the test.
+
+## 1.641
+
+### Meaning
+
+Then Sumitra gave birth to two sons, Lakshmana and Shatrughna, both heroes skilled in every weapon and together endowed with half of Vishnu.
+
+### Explanation
+
+The text here reads *ardha*, “half”, with a dual form referring to both brothers. Taken literally with the shares stated for Rama and Bharata, the figures exceed a whole. The verse leaves the discrepancy unresolved.
+
+## 1.642
+
+### Meaning
+
+Clear-minded Bharata was born under Pushya with Pisces rising. Sumitra’s sons were born under the mansion of the serpents, when the sun had risen in Cancer.
+
+### Explanation
+
+The mansion sacred to the serpents is Ashlesha. The phrase about Cancer and sunrise is compressed. Cancer may describe the ascendant, as in the account of Rama’s birth. *Saumitri* here has a dual ending and refers to both sons of Sumitra.
+
+## 1.643
+
+### Meaning
+
+Thus four great-hearted sons were born to the king, each in his turn. Virtuous and well matched, they shone like the stars of the Proshthapadas.
+
+### Explanation
+
+The two lunar mansions called the earlier and later Proshthapadas provide a group of four stars for the comparison with the four princes.
+
+## 1.644
+
+### Meaning
+
+The Gandharvas sang sweetly, the hosts of Apsarases danced, heavenly kettledrums sounded and a shower of blossoms fell from the sky.
+
+### Explanation
+
+The celebrations begin in heaven. The next verse takes the scene into the streets of Ayodhya.
+
+## 1.645
+
+### Meaning
+
+A great festival drew crowds to Ayodhya. People pressed together in the streets, which were thronged with actors and dancers.
+
+### Explanation
+
+The word *nata* names a dramatic performer, while *nartaka* singles out the dancer. Both take part in the public celebration.
+
+## 1.646
+
+### Meaning
+
+Those broad streets rang with the voices of singers and the playing of musicians. Jewels of every kind gleamed along them.
+
+### Explanation
+
+The subject is still the streets of Ayodhya. The verse adds the music of the festival to the sight of its crowds.
+
+## 1.647
+
+### Meaning
+
+The king gave the Sutas, Magadhas and court singers their customary gifts. He gave the Brahmins wealth and cattle by the thousand.
+
+### Explanation
+
+The Sutas and Magadhas celebrated royal lineages and deeds in their recitations. The word *pradeya* indicates what was due to them on such an occasion.
+
+## 1.648
+
+### Meaning
+
+When eleven days had passed, the king held the naming ceremony. The great-hearted eldest son received the name Rama, Kaikeyi’s son the name Bharata,
+
+### Explanation
+
+The *namakarma* gives each child his name. The king arranges the rite and the next verse identifies the priest who speaks the names.
+
+## 1.649
+
+### Meaning
+
+one son of Sumitra Lakshmana and the other Shatrughna. It was Vasishtha, full of joy, who gave them their names.
+
+### Explanation
+
+Here *Saumitri* means one of Sumitra’s sons. The singular form and the word “other” distinguish the two boys.
+
+## 1.650
+
+### Meaning
+
+The king gave a feast for the Brahmins, the townspeople and the people of the countryside. He also gave the Brahmins a great store of flawless jewels.
+
+### Explanation
+
+The two groups of subjects are the *pauras*, residents of the city, and the *janapadas*, people of the surrounding country.
+
+## 1.651
+
+### Meaning
+
+He had all the ceremonies for his sons performed, beginning with the rites of birth. The eldest, Rama, stood out among them like a banner and gave his father delight.
+
+### Explanation
+
+The account looks back to include the birth rites as well as the naming. A banner, visible above the rest, supplies the image for Rama’s prominence.
+
+## 1.652
+
+### Meaning
+
+Living beings held him in ever greater esteem, as they did the self-born Brahma. All the brothers knew the Vedas and were brave. All delighted in the welfare of the world.
+
+### Explanation
+
+The comparison with Brahma concerns the regard Rama commands. The repeated “all” then brings his three brothers back into view.
+
+## 1.653
+
+### Meaning
+
+All possessed knowledge. All were rich in virtues. Even among them Rama shone with surpassing radiance, a man of unfailing courage,
+
+### Explanation
+
+The first half completes the list of qualities shared by the brothers. The words *tesham api* single Rama out even in this company.
+
+## 1.654
+
+### Meaning
+
+dear to the whole world and as pure as the spotless moon. He was admired for his skill on the back of an elephant, on horseback and in handling a chariot.
+
+### Explanation
+
+The account moves from the affection Rama inspired to three skills a prince needed on the battlefield.
+
+## 1.655
+
+### Meaning
+
+Rama devoted himself to the science of archery and took pleasure in serving his father. From childhood Lakshmana, who brought prosperity, had felt a deep affection
+
+### Explanation
+
+The word *shushrushana* conveys willing service to an elder. The second half turns to a younger brother’s attachment to Rama.
+
+## 1.656
+
+### Meaning
+
+for Rama, his elder brother, in whom the whole world delighted. He was always doing whatever gave Rama pleasure.
+
+### Explanation
+
+The phrase *loka-rama* plays on Rama’s name. The world takes delight in the very brother whom Lakshmana is always trying to please.
+
+## 1.657
+
+### Meaning
+
+That splendid Lakshmana was like a second breath of life for Rama, outside his own body. Without him Rama, the best of men, could find no sleep.
+
+### Explanation
+
+A person’s breath is ordinarily within. The poet places Rama’s second breath outside him in the person of Lakshmana.
+
+## 1.658
+
+### Meaning
+
+Even when delicious food was set before him, Rama would not eat without Lakshmana. Whenever the son of Raghu mounted a horse and went hunting,
+
+### Explanation
+
+The brothers share the ordinary moments of eating and sleeping as well as the dangers of the hunt.
+
+## 1.659
+
+### Meaning
+
+Lakshmana would follow close behind, bow in hand, guarding him. To Bharata in turn, Shatrughna, Lakshmana’s younger brother,
+
+### Explanation
+
+The hunting scene shows what Lakshmana’s care for Rama involves. The poet then turns to the other pair of brothers.
+
+## 1.660
+
+### Meaning
+
+was always dearer than life, and Bharata was just as dear to him. With his four beloved and highly blessed sons, Dasharatha
+
+### Explanation
+
+The poet states the affection between Bharata and Shatrughna in both directions. The two pairs come together again in their father’s delight.
+
+## 1.661
+
+### Meaning
+
+was as happy as the Grandsire among the gods. When the princes had gained knowledge and were fully endowed with every virtue,
+
+### Explanation
+
+The Grandsire is Brahma, pictured here in the company of the gods. The second half marks the passage from childhood to an age of learning.
+
+## 1.662
+
+### Meaning
+
+modest and renowned, knowing all things and looking far ahead, all four displayed such power and blazing splendour
+
+### Explanation
+
+The qualities include both *hri*, a sense of modesty, and *dirgha darshana*, the ability to see far ahead. Their father now has a decision to make for all four.
+
+## 1.663
+
+### Meaning
+
+that their father Dasharatha rejoiced like Brahma, lord of the world. Those tigers among men took delight in Vedic study,
+
+### Explanation
+
+The comparison with Brahma recurs as the account of the four princes comes to a close. Their learning is a source of joy to their father.
+
+## 1.664
+
+### Meaning
+
+loved to serve their father and had mastered the science of the bow. Then King Dasharatha turned his thoughts to finding wives for them.
+
+### Explanation
+
+Service to their father and knowledge of archery were singled out for Rama in 1.655. Here both are attributed to all four sons.
+
+## 1.665
+
+### Meaning
+
+The righteous king considered the matter with his teachers and kinsmen. While that great man was deliberating among his ministers,
+
+### Explanation
+
+The king’s plans for his sons are still under discussion when an unexpected visitor arrives.
+
+## 1.666
+
+### Meaning
+
+the great sage Vishvamitra arrived in all his splendour. Wishing to see the king, he spoke to the officers at the gate.
+
+### Explanation
+
+The sage asks for an audience through the men charged with guarding access to the king.
+
+## 1.667
+
+### Meaning
+
+“Go quickly and announce that I have come, Kaushika, the son of Gadhi.” Hearing his words, they ran to the king’s residence,
+
+### Explanation
+
+Kaushika identifies Vishvamitra by his descent from Kusha. He gives his father’s name as well as his lineage.
+
+## 1.668
+
+### Meaning
+
+all in a flurry, spurred on by what he had said. When they reached the palace, they reported that the seer Vishvamitra
+
+### Explanation
+
+The haste the sage called for shows in the messengers’ state of mind as well as in their running.
+
+## 1.669
+
+### Meaning
+
+had arrived. They brought the news to the king of Ikshvaku’s line. When he heard it, the king composed himself and, accompanied by his priest,
+
+### Explanation
+
+The messengers are in a hurry. The word *samahita* describes the king collecting himself before he goes out to meet his guest.
+
+## 1.670
+
+### Meaning
+
+went out joyfully to meet him, as Indra would go to meet Brahma. At the sight of the ascetic, blazing with splendour, steadfast in his strict vows,
+
+### Explanation
+
+Vasava is Indra. The comparison gives the royal host the place of the king of the gods and the visiting ascetic the place of Brahma.
+
+## 1.671
+
+### Meaning
+
+the king’s face lit up. He had the offering of welcome brought. Vishvamitra accepted the king’s offering according to the rite laid down in the sacred texts
+
+### Explanation
+
+The *arghya* is the formal offering made to an honoured guest. Both the host who presents it and the visitor who receives it have a part in the rite.
+
+## 1.672
+
+### Meaning
+
+and asked the king about his health and whether his fortunes were undiminished. He asked after the city and treasury, the countryside, the king’s kinsmen and his friends.
+
+### Explanation
+
+The questions move outward from the king’s own well-being to the people and resources in his care.
+
+## 1.673
+
+### Meaning
+
+So the devout Kaushika inquired into the king’s welfare. “Have all the neighbouring rulers submitted to you? Have you conquered your enemies?
+
+### Explanation
+
+The sage asks separately about the allegiance of neighbouring chiefs and victory over enemies.
+
+## 1.674
+
+### Meaning
+
+“Have you duly performed your duties to gods and men?” Then the foremost of sages met Vasishtha and asked how he fared.
+
+### Explanation
+
+The paired words *daiva* and *manusha* distinguish obligations to the gods from the human affairs a king must attend to.
+
+## 1.675
+
+### Meaning
+
+The illustrious visitor greeted the other seers too, as custom required. All of them, glad at heart, went into the king’s residence.
+
+### Explanation
+
+Vishvamitra greets Vasishtha by name before the other members of the gathering. The group now moves indoors.
+
+## 1.676
+
+### Meaning
+
+The king honoured them, and each took the seat due to him. Then, with a joyful heart, the king addressed the great sage Vishvamitra.
+
+### Explanation
+
+The order of seating gives visible expression to the honour paid to each guest. The king can now speak at length to Vishvamitra.
+
+## 1.677
+
+### Meaning
+
+In his great generosity and delight, the king paid him homage and said, “Like coming upon the nectar of immortality, like rain on waterless land,
+
+### Explanation
+
+Dasharatha reaches for a series of comparisons to describe what the visit means to him. The first two both turn on the gift of life.
+
+## 1.678
+
+### Meaning
+
+like the birth of a son to a childless man through a wife well matched to him, like finding what was lost, like the joy of a great rise in fortune,
+
+### Explanation
+
+The image of the long-awaited son is drawn from the king’s own experience. The visitor has yet to say what he wants from Dasharatha.
+
+## 1.679
+
+### Meaning
+
+such, great sage, is your coming to me. Welcome! What dearest wish of yours can I fulfil? In my joy, what can I do for you?
+
+### Explanation
+
+The repeated question makes the king’s offer as wide as possible. Vishvamitra will hold him to it.
+
+## 1.680
+
+### Meaning
+
+“Brahmin, in you I have found a worthy recipient of my gifts. How fortunate I am that you have come, you who give honour to others! Today my birth has borne fruit and my life has been well lived,
+
+### Explanation
+
+The word *patra* describes someone worthy to receive what the king has to give. Dasharatha regards the chance to give as his own good fortune.
+
+## 1.681
+
+### Meaning
+
+for I have seen the foremost of Brahmins. My night has given way to a blessed dawn. Once known as a royal seer, you have made your brilliance shine through austerity
+
+### Explanation
+
+The king recalls the earlier title *rajarshi*, royal seer. The contrast with Vishvamitra’s present rank continues in the next verse.
+
+## 1.682
+
+### Meaning
+
+and attained the rank of a Brahmarshi. I owe you homage in many ways. Brahmin, this wonder has been a supreme means of purification for me.
+
+### Explanation
+
+A Brahmarshi is a Brahmin seer. Dasharatha honours the passage from one rank to the other as a marvel in its own right.
+
+## 1.683
+
+### Meaning
+
+“At the very sight of you, Lord, I feel I have reached a holy place. Tell me what you desire, the business that has brought you here.
+
+### Explanation
+
+The king likens the meeting in his own palace to a visit to a sacred site. He now asks the sage to state his errand.
+
+## 1.684
+
+### Meaning
+
+“It is a favour to me to be able to further your purpose. You who keep your vows need have no misgivings about the matter.
+
+### Explanation
+
+Dasharatha encourages Vishvamitra to speak freely. The first line is compressed, but the king’s offer to advance the sage’s purpose is plain from the promise that follows.
+
+## 1.685
+
+### Meaning
+
+“I shall do it all, for you are a god to me. Your coming has brought me great good fortune, O twice-born one, and the full measure of unsurpassed religious merit.”
+
+### Explanation
+
+The decisive word is *asheshena*, “without leaving anything undone”. The king commits himself before knowing what the sage will ask.
+
+## 1.686
+
+### Meaning
+
+Hearing the self-possessed king’s gracious words, pleasing to the heart and sweet to the ear, the great seer, outstanding in virtue and famed for his gifts, rejoiced exceedingly.
+
+### Explanation
+
+The description pairs the pleasure of hearing the words with the happiness they give the visitor. The promise itself will soon trouble the king who made it.
+
+## 1.687
+
+### Meaning
+
+When Vishvamitra heard this wonderfully generous speech from the lion among kings, his hair stood on end with joy. The radiant sage spoke.
+
+### Explanation
+
+The new sarga opens with a bodily sign of Vishvamitra’s delight before he reveals the purpose of his visit.
+
+## 1.688
+
+### Meaning
+
+“Tiger among kings, such words befit you alone on earth. You were born in a great line and can name Vasishtha as your teacher.
+
+### Explanation
+
+Vishvamitra invokes the two sources of the king’s standing, his ancestry and the guidance of his priest.
+
+## 1.689
+
+### Meaning
+
+“I shall tell you what is in my heart. Resolve to do what I ask, tiger among kings. Be true to your promise.
+
+### Explanation
+
+The king’s generous offer becomes a question of keeping his word. The terms of the request are still to come.
+
+## 1.690
+
+### Meaning
+
+“I have undertaken a religious observance to bring my work to completion, bull among men. Two Rakshasas who can assume any form they wish keep obstructing it.
+
+### Explanation
+
+A *niyama* is a discipline the sage binds himself to observe. It will also limit the way he can respond to an attack.
+
+## 1.691
+
+### Meaning
+
+“Many times I have carried out my vow, only for these two Rakshasas to come at its close. Their names are Maricha and Subahu, both powerful and well trained.
+
+### Explanation
+
+The attacks come at the point when the sage has already done almost everything his vow requires.
+
+## 1.692
+
+### Meaning
+
+“The two of them showered that altar with a torrent of flesh and blood. With the observance I had resolved on ruined like that,
+
+### Explanation
+
+The aim of the attack is the *vedi*, the sacrificial altar. Defiling it frustrates the whole observance.
+
+## 1.693
+
+### Meaning
+
+I came away from the place, worn out by my efforts and utterly discouraged. Yet, O king, I have no thought of giving my anger free rein.
+
+### Explanation
+
+The sage distinguishes the exhaustion of the work from the loss of heart that follows its destruction.
+
+## 1.694
+
+### Meaning
+
+“The discipline is such that no curse may be uttered in the course of it. Tiger among kings, give me your own son Rama, whose courage never fails,
+
+### Explanation
+
+Vishvamitra explains why he will seek a warrior’s help when he could otherwise curse the attackers. The prohibition belongs to the rite itself.
+
+## 1.695
+
+### Meaning
+
+your brave firstborn who still wears the sidelocks of a boy. Under my protection and with his own divine splendour he has the power
+
+### Explanation
+
+The *kakapaksha*, literally “crow’s wing”, is a lock of hair worn at the side of the head. The detail makes Rama’s youth visible even as the sage vouches for his strength.
+
+## 1.696
+
+### Meaning
+
+to destroy even the Rakshasas who do this harm. I shall bestow many kinds of good on him, without a doubt,
+
+### Explanation
+
+The proposed journey holds a benefit for Rama as well as for the sage. Vishvamitra goes on to name one result of his gifts.
+
+## 1.697
+
+### Meaning
+
+through which he will win fame in all three worlds. Once the two meet Rama they will have no power whatever to stand their ground.
+
+### Explanation
+
+The sage speaks of the encounter as a certainty. His confidence contrasts with the king’s coming fear for his son.
+
+## 1.698
+
+### Meaning
+
+“No man other than the descendant of Raghu can undertake to kill them. Those two wicked creatures, drunk on their strength, are already caught in the noose of Time.
+
+### Explanation
+
+Kala, Time, also personifies death. Vishvamitra speaks as though the fate of the two Rakshasas were already sealed.
+
+## 1.699
+
+### Meaning
+
+“Tiger among kings, they are no match for the great-hearted Rama. O king, do not give way to your attachment to your son.
+
+### Explanation
+
+The sage anticipates the precise difficulty Dasharatha will have in keeping his promise.
+
+## 1.700
+
+### Meaning
+
+“I give you my word. Count those two Rakshasas as dead. I know the great-hearted Rama, whose courage never fails.
+
+### Explanation
+
+The king has given a promise of service. Now Vishvamitra gives his own pledge concerning the outcome.
+
+## 1.701
+
+### Meaning
+
+“The radiant Vasishtha knows him too, as do these men devoted to austerity. If you desire the reward of dharma and the highest renown on earth,
+
+### Explanation
+
+Vishvamitra appeals to men present at court who can confirm his judgement of Rama. Vasishtha is the first he names.
+
+## 1.702
+
+### Meaning
+
+renown that will endure, lord of kings, give me Rama. If your ministers give their consent, descendant of Kakutstha,
+
+### Explanation
+
+The sage allows for consultation with the king’s advisers. Kakutstha is an ancestor whose name is used to address Dasharatha.
+
+## 1.703
+
+### Meaning
+
+all of them with Vasishtha at their head, then send Rama with me. Let your son, the very one I have asked for, go without hindrance,
+
+### Explanation
+
+The sage has specified one prince. He asks Dasharatha to let that son go as soon as the council agrees.
+
+## 1.704
+
+### Meaning
+
+for the ten nights of the sacrifice, your lotus-eyed Rama. Descendant of Raghu, see to it that the time for this sacrifice of mine does not pass by.
+
+### Explanation
+
+Vishvamitra places a limit on the time he wants Rama away from home. He counts the duration of the sacrifice in nights.
+
+## 1.705
+
+### Meaning
+
+“Act accordingly. May all go well with you. Do not let your mind dwell on grief.” Having spoken these words in keeping with duty and practical need, the righteous sage
+
+### Explanation
+
+The pair *dharma* and *artha* brings together the king’s obligation to keep his promise and the practical aim of securing the sacrifice.
+
+## 1.706
+
+### Meaning
+
+Vishvamitra, great in brilliance and understanding, fell silent. When the lord of kings heard those auspicious words of Vishvamitra,
+
+### Explanation
+
+The speaker has finished. The narrator calls the words auspicious before showing what they do to the listener.
+
+## 1.707
+
+### Meaning
+
+he was overcome with great grief. He swayed and fainted. When he regained consciousness and stood up, fear and despair seized him.
+
+### Explanation
+
+The king recovers consciousness, but the fear that brought him to the ground remains.
+
+## 1.708
+
+### Meaning
+
+The great and noble king heard the sage’s words, which tore at his heart and mind. Deeply distressed, he reeled from his seat.
+
+### Explanation
+
+The sarga ends by returning to the instant the king heard the request. The movement from his seat gives visible form to his shock.
+
+## 1.709
+
+### Meaning
+
+On hearing Vishvamitra’s words, the tiger among kings lost consciousness for a moment. When his senses returned, he spoke.
+
+### Explanation
+
+The previous sarga ended with Dasharatha reeling from his seat. This one opens with his recovery and his reply.
+
+## 1.710
+
+### Meaning
+
+“My lotus-eyed Rama is not yet sixteen years old. I cannot see that he is fit to fight the Rakshasas.
+
+### Explanation
+
+Dasharatha uses the same affectionate description of Rama’s eyes that Vishvamitra used in asking for him. To the father the boy’s age is decisive.
+
+## 1.711
+
+### Meaning
+
+“Here is an entire army, an akshauhini, and I am its lord and commander. I shall go with it and fight those night-roaming creatures myself.
+
+### Explanation
+
+An *akshauhini* is a full army division. Dasharatha offers both his forces and his own leadership in place of the one young warrior the sage requested.
+
+## 1.712
+
+### Meaning
+
+“These men in my service are brave and bold, skilled in the use of weapons. They are fit to fight the hosts of Rakshasas. You must not take Rama.
+
+### Explanation
+
+The king gives his own soldiers the qualification he has just denied his son. His plea to leave Rama behind will recur throughout the speech.
+
+## 1.713
+
+### Meaning
+
+“I myself, bow in hand, will stand guard in the forefront of battle. As long as I draw breath I shall fight the night roamers.
+
+### Explanation
+
+The matching words *yavat* and *tavat* bind the duration of his service to the length of his life.
+
+## 1.714
+
+### Meaning
+
+“Your observance will be well guarded and free of hindrance. I shall go there. You must not take Rama.
+
+### Explanation
+
+Dasharatha promises to secure the very thing the sage needs, the uninterrupted performance of his vow.
+
+## 1.715
+
+### Meaning
+
+“He is only a boy. He has yet to finish his training and cannot judge strength and weakness. He lacks the power of weapons and has no experience of war.
+
+### Explanation
+
+The narrator described the princes as accomplished archers in 1.664. Here we hear the father’s very different assessment of Rama’s readiness for war.
+
+## 1.716
+
+### Meaning
+
+“He is no match for a Rakshasa. The Rakshasas fight by deceit. And if I were parted from Rama, even for a moment I could not bear
+
+### Explanation
+
+The king’s argument turns from what Rama might suffer in battle to what the separation would cost him personally.
+
+## 1.717
+
+### Meaning
+
+to live, tiger among sages. You must not take Rama. Or if you do wish to take the son of Raghu, O Brahmin, faithful to your vows,
+
+### Explanation
+
+The word “or” introduces a concession. Dasharatha tries to find terms on which Rama could go without leaving his father behind.
+
+## 1.718
+
+### Meaning
+
+take him with me and with the four arms of my army. Sixty thousand years have passed since my birth, Kaushika,
+
+### Explanation
+
+The four arms of a traditional army are infantry, cavalry, chariots and elephants. The king then gives his own age in thousands of years.
+
+## 1.719
+
+### Meaning
+
+and only with great difficulty did I obtain this child. You must not take Rama. Of my four sons, my deepest affection
+
+### Explanation
+
+The difficulty of obtaining a son recalls the king’s long childlessness and the sacrifices that preceded the princes’ births.
+
+## 1.720
+
+### Meaning
+
+is for the eldest, who puts duty first. You must not take Rama. How strong are these Rakshasas? Whose sons are they? Who are they?
+
+### Explanation
+
+The father openly declares his preference for Rama. His questions then turn to the enemy the sage has named.
+
+## 1.721
+
+### Meaning
+
+“How big are they? Who protects them, foremost of sages? How are these Rakshasas to be resisted, whether by Rama,
+
+### Explanation
+
+The king asks about both the size of the attackers and the power behind them. The second question will bring Ravana into the conversation.
+
+## 1.722
+
+### Meaning
+
+by my forces, Brahmin, or by me, when they fight by deceit? Tell me everything, Lord. How am I to face them in battle,
+
+### Explanation
+
+Dasharatha lists three possible defenders. He is still considering how he could meet the danger himself.
+
+## 1.723
+
+### Meaning
+
+creatures of such evil intent? Rakshasas are drunk on their own strength.” Hearing the king’s words, Vishvamitra replied.
+
+### Explanation
+
+The expression for being drunk on strength echoes Vishvamitra’s own description of the pair in 1.698.
+
+## 1.724
+
+### Meaning
+
+“There is a Rakshasa named Ravana, sprung from the line of Pulastya. Armed with a boon Brahma gave him, he grievously torments the three worlds.
+
+### Explanation
+
+The audience already knows how Ravana obtained his protection. Dasharatha now hears the name of the power behind the attacks.
+
+## 1.725
+
+### Meaning
+
+“He has immense strength and valour, and many Rakshasas surround him. Ravana is known as a great king, lord of the Rakshasas,
+
+### Explanation
+
+The sage gives the king the measure of the force that supports Maricha and Subahu. Ravana rules a host of his own.
+
+## 1.726
+
+### Meaning
+
+brother to Vaishravana himself and son of the sage Vishravas. When that mighty one does not disrupt the sacrifice himself,
+
+### Explanation
+
+Vaishravana is Kubera. Vishvamitra answers the question of lineage by naming Ravana’s father and his famous brother.
+
+## 1.727
+
+### Meaning
+
+the two powerful Rakshasas Maricha and Subahu, acting at his bidding, will disrupt it.”
+
+### Explanation
+
+The two attackers are Ravana’s agents. The sage has asked Rama to deal with the pair who come to the altar.
+
+## 1.728
+
+### Meaning
+
+When the sage had told him this, the king replied, “I have no power to stand against that wicked one in battle.
+
+### Explanation
+
+The name of Ravana changes the king’s estimate of his own chances. A moment earlier he was ready to fight for as long as he lived.
+
+## 1.729
+
+### Meaning
+
+“You know what is right. Have mercy on my little son. To me, unfortunate as I am, you are a god and a teacher.
+
+### Explanation
+
+The affectionate diminutive *putraka* brings the speech back to Rama as Dasharatha sees him, his little boy.
+
+## 1.730
+
+### Meaning
+
+“Gods, Danavas, Gandharvas, Yakshas, birds and serpents cannot withstand Ravana. What hope have human beings in battle?
+
+### Explanation
+
+Dasharatha thinks human beings must be weaker than the others. The gods have already explained that Ravana’s boon leaves him vulnerable precisely to a human being.
+
+## 1.731
+
+### Meaning
+
+“That Ravana takes even the strength of the strong from them in battle. I cannot fight him or his armies,
+
+### Explanation
+
+The phrase *viryavatam viryam* sets the strength of the warriors beside the very power Ravana takes away.
+
+## 1.732
+
+### Meaning
+
+whether I have my army with me, best of sages, or my sons at my side. How could I possibly give up a boy who looks like one of the immortals but knows nothing of battles,
+
+### Explanation
+
+The king has withdrawn even his offer to go with Rama. The contrast he draws is between his son’s godlike appearance and his youth.
+
+## 1.733
+
+### Meaning
+
+my own young son? Brahmin, I will never give you my little boy. And if those two, sons of Sunda and Upasunda, are like Death itself in battle,
+
+### Explanation
+
+The compound *Sundopasundayoh* names Sunda and Upasunda together. This reading leaves the parentage of each of the two attackers unspecified.
+
+## 1.734
+
+### Meaning
+
+if those are the two who obstruct your sacrifice, I shall certainly not give you my little boy. Maricha and Subahu are strong and well trained.
+
+### Explanation
+
+Dasharatha repeats the sage’s own words about the training and strength of the attackers. He sees in them a reason to keep Rama at home.
+
+## 1.735
+
+### Meaning
+
+“I shall go with my band of friends to fight either of the two. Otherwise I shall join my kinsmen in pleading with you.”
+
+### Explanation
+
+The king still offers to face one of Ravana’s agents. His final appeal leaves Rama out of both courses of action.
+
+## 1.736
+
+### Meaning
+
+The king’s words filled the son of Kushika, foremost of Brahmins, with great anger. The great sage’s fury blazed up like a sacrificial fire fed with fresh offerings of ghee.
+
+### Explanation
+
+The sarga closes with the fire of sacrifice as its image for Vishvamitra’s anger. Dasharatha’s repeated refusals have fed the flames.
+
+## 1.737
+
+### Meaning
+
+When Kaushika heard the king’s words, each syllable faltering with affection, he answered him in anger.
+
+### Explanation
+
+The king’s love for his son has broken the flow of his speech. Vishvamitra hears in it a refusal to keep a promise.
+
+## 1.738
+
+### Meaning
+
+“First you promised to grant my request. Now you want to go back on your word. Such a reversal ill becomes this house of Raghu.
+
+### Explanation
+
+Vishvamitra invoked the king’s lineage when he praised his generosity. He now invokes it to rebuke him.
+
+## 1.739
+
+### Meaning
+
+“If this is what you think right, king, I shall go back the way I came. Descendant of Kakutstha, may you live happily among your friends, false to your word!”
+
+### Explanation
+
+The parting wish is bitter. The king gets to keep those dear to him at the price of his reputation for truthfulness.
+
+## 1.740
+
+### Meaning
+
+When anger seized the wise Vishvamitra, the whole earth shook and the gods were afraid.
+
+### Explanation
+
+The last phrase of this verse ends abruptly with “fear of the gods”. The next verse describes the terror visible throughout the world.
+
+## 1.741
+
+### Meaning
+
+Seeing the whole world in terror, the great seer Vasishtha, steadfast and faithful to his vows, spoke to the king.
+
+### Explanation
+
+Vasishtha is the priest who accompanied Dasharatha to greet the visitor. He now intervenes between the king and his angry guest.
+
+## 1.742
+
+### Meaning
+
+“Born in the house of Ikshvaku, you stand before us like a second Dharma in person. Resolute, faithful to your vows and blessed with good fortune, you must not abandon dharma.
+
+### Explanation
+
+Vasishtha uses *dharma* twice. The first time he pictures righteousness in human form. The second time he names the duty the king must uphold.
+
+## 1.743
+
+### Meaning
+
+“Throughout the three worlds, descendant of Raghu, you are known as a man of righteousness. Take up your own duty. You must not take on the burden of wrongdoing.
+
+### Explanation
+
+The king’s own duty in this dispute turns on what he has already agreed to do for the sage.
+
+## 1.744
+
+### Meaning
+
+“A man who pledges his word, saying ‘I shall do it’, and then fails to act on it can lose the merit of all his sacrifices and good works. So let Rama go.
+
+### Explanation
+
+The pair *ishta* and *purta* includes sacrificial offerings and works for the benefit of others. Dasharatha’s own sacrifices are still fresh in the story.
+
+## 1.745
+
+### Meaning
+
+“Whether Rama has finished his training in weapons or not, the Rakshasas will have no power over him. Kushika’s son will guard him as fire guards the nectar of immortality.
+
+### Explanation
+
+The king had questioned how much training his son had received. Vasishtha asks him to consider the power of Rama’s guardian.
+
+## 1.746
+
+### Meaning
+
+“Here is dharma embodied. Here is the best of the valiant. He surpasses the world in learning and is the very summit of austerity.
+
+### Explanation
+
+The repeated “here is” directs the king’s attention to Vishvamitra himself, standing in the assembly.
+
+## 1.747
+
+### Meaning
+
+“He knows the many kinds of weapons in the three worlds, with all that moves and all that stands still. No other man knows him fully, and none will ever know him,
+
+### Explanation
+
+The first line concerns Vishvamitra’s knowledge of weapons. In the second the object changes to the sage himself, whose powers elude others.
+
+## 1.748
+
+### Meaning
+
+neither gods nor any of the seers, neither immortals nor Rakshasas, nor the foremost Gandharvas and Yakshas, Kinnaras or great serpents.
+
+### Explanation
+
+Vasishtha’s list names both the gods and the immortals. It extends his claim beyond the limits of human knowledge.
+
+## 1.749
+
+### Meaning
+
+“All the missiles, the supremely righteous sons of Krishashva, were given to Kaushika long ago when he ruled a kingdom.
+
+### Explanation
+
+These weapons have a genealogy. Vasishtha speaks of them as sons who passed into Vishvamitra’s keeping during his life as a king.
+
+## 1.750
+
+### Meaning
+
+“Those sons of Krishashva were born to daughters of Prajapati. They take many forms, possess immense valour, shine brightly and bring victory.
+
+### Explanation
+
+Two forms of a word for offspring stand side by side in *suta sutah*. The mothers are daughters of Prajapati and the weapons are their sons.
+
+## 1.751
+
+### Meaning
+
+“Jaya and Suprabha, the two slender-waisted daughters of Daksha, gave birth to a hundred brilliantly shining missiles and hand weapons.
+
+### Explanation
+
+Daksha is the Prajapati just mentioned. *Astra* usually denotes a weapon that is discharged and *shastra* one wielded in the hand.
+
+## 1.752
+
+### Meaning
+
+“Jaya received a boon and bore fifty excellent sons, immeasurable and without bodily form, to destroy the armies of the Asuras.
+
+### Explanation
+
+The Sanskrit gives the last line twice, with *yad va*, “or alternatively”, between the readings. The second separates the words that run together in the first. Both describe the same fifty sons.
+
+## 1.753
+
+### Meaning
+
+“Suprabha in turn bore fifty sons called the Samharas, immensely strong, hard to assail and hard to overcome.
+
+### Explanation
+
+The two groups of fifty account for the hundred weapons. The name Samhara evokes the act of drawing in or bringing to an end.
+
+## 1.754
+
+### Meaning
+
+“The son of Kushika knows every one of these weapons as it should be known. And this knower of dharma can bring forth entirely new ones as well.
+
+### Explanation
+
+Vasishtha distinguishes mastery of the weapons Vishvamitra received from the power to create others that have never existed.
+
+## 1.755
+
+### Meaning
+
+“So, descendant of Raghu, nothing past or yet to come is unknown to this great-hearted master of sages who knows dharma.
+
+### Explanation
+
+Vasishtha takes the argument beyond skill with weapons. The guardian he proposes for Rama can foresee what awaits them.
+
+## 1.756
+
+### Meaning
+
+“Such is the power of Vishvamitra, so radiant and so renowned. King, you should have no doubts about letting Rama go.
+
+### Explanation
+
+The catalogue of the sage’s powers ends with a direct answer to Dasharatha’s fear for his son.
+
+## 1.757
+
+### Meaning
+
+“Kushika’s son can subdue those two himself. He has come to ask this of you for your son’s own good.”
+
+### Explanation
+
+Vishvamitra had promised benefits to Rama in 1.696. Vasishtha now makes that promise the reason for granting the request.
+
+## 1.758
+
+### Meaning
+
+The sage’s words put the foremost of kings at ease. That bull of Raghu’s line rejoiced. With his mind made up, the king of far-reaching fame agreed to let Rama go with Kushika’s son.
+
+### Explanation
+
+The king’s consent answers the demand that opened the sarga. The change comes through Vasishtha’s counsel, which Dasharatha has now had time to weigh.
+
+## 1.759
+
+### Meaning
+
+As Vasishtha spoke, King Dasharatha himself, his face bright with joy, called Rama and Lakshmana to him.
+
+### Explanation
+
+The request concerned Rama alone. When Dasharatha calls for his son, he includes the brother who has always gone with him.
+
+## 1.760
+
+### Meaning
+
+Rama’s mother and his father Dasharatha had performed the rite for his safe journey. Vasishtha, the household priest, had pronounced blessings over him.
+
+### Explanation
+
+The parents and the family priest take part in the farewell. *Svastyayana* is a rite to secure well-being on the way.
+
+## 1.761
+
+### Meaning
+
+Then King Dasharatha drew his son close, breathed in the scent of his head and entrusted him to Kushika’s son, his heart filled with joy.
+
+### Explanation
+
+The verb *upaghraya* describes the father smelling the crown of his son’s head, a gesture of affection as the boy leaves his care.
+
+## 1.762
+
+### Meaning
+
+Seeing lotus-eyed Rama go to Vishvamitra, the wind blew soft against the skin, free of dust.
+
+### Explanation
+
+The wind itself appears to witness the moment when Dasharatha places his son in the sage’s care.
+
+## 1.763
+
+### Meaning
+
+A great shower of blossoms fell to the sound of heavenly drums. Conches and kettledrums resounded as the great-hearted one set out.
+
+### Explanation
+
+The shower of flowers and the drums of the gods recall the celebrations at the birth of the princes in 1.644.
+
+## 1.764
+
+### Meaning
+
+Vishvamitra went first. After him came Rama, the renowned young archer with his hair in sidelocks. Sumitra’s son followed Rama.
+
+### Explanation
+
+The order of march puts the sage at the head of the three. Lakshmana takes his familiar place behind Rama.
+
+## 1.765
+
+### Meaning
+
+Quivers on their backs and bows in hand, the two noble youths lit up the ten directions. Like two three-headed serpents they followed the great Vishvamitra, like the Ashvin twins following the Grandsire.
+
+### Explanation
+
+The first comparison draws on the outlines of the armed brothers, their bows and quivers rising beside their heads. The second pictures two divine youths in attendance on Brahma.
+
+## 1.766
+
+### Meaning
+
+The two who followed Kushika’s son were splendidly arrayed, bows in hand, their arm guards and finger guards fastened, swords at their sides,
+
+### Explanation
+
+The arm guard protects the bow arm from the string as it springs back. The finger guards protect the hand that draws it.
+
+## 1.767
+
+### Meaning
+
+two handsome young princes, the brothers Rama and Lakshmana. Faultless and radiant in their splendour, they lent beauty to the sage they followed,
+
+### Explanation
+
+After the close view of their equipment, the poet names the two brothers together and turns to the effect of all three figures moving as a group.
+
+## 1.768
+
+### Meaning
+
+as the two young sons of Fire might adorn the unfathomable god Sthanu. After travelling a yojana and a half along the southern bank of the Sarayu,
+
+### Explanation
+
+Sthanu is Shiva. The image of two youths attending the god gives way to the first measure of the distance covered on the journey.
+
+## 1.769
+
+### Meaning
+
+Vishvamitra called in a gentle voice, “Rama! Take some water, my child. Do not let the moment pass.
+
+### Explanation
+
+The water prepares Rama to receive instruction. When the sage has finished speaking, Rama will touch the water before accepting the teaching.
+
+## 1.770
+
+### Meaning
+
+“Receive this body of mantras, Bala and Atibala. You will know no weariness or fever, and your beauty will not fade.
+
+### Explanation
+
+Bala means strength and Atibala surpassing strength. The sage begins with the effects these teachings will have on Rama’s body.
+
+## 1.771
+
+### Meaning
+
+“The Rakshasas will not overpower you even when you are asleep or off your guard. No one on earth can match the strength of your arms.
+
+### Explanation
+
+The protection extends even to moments when a warrior cannot defend himself. *Nairritas* is another name here for the Rakshasas.
+
+## 1.772
+
+### Meaning
+
+“Nor in all three worlds, Rama, will anyone equal you as you recite Bala and Atibala, my child, descendant of Raghu.
+
+### Explanation
+
+The verb for reciting points to the way Rama will use the teachings he is about to receive.
+
+## 1.773
+
+### Meaning
+
+“No one in the world, blameless one, will equal you in good fortune, courtesy, knowledge, firmness of judgement or the answer you give when called upon to reply.
+
+### Explanation
+
+The promised gifts include the ability to respond well to a question. This is the first extended instruction we hear the sage give Rama.
+
+## 1.774
+
+### Meaning
+
+“Once you have acquired these two branches of knowledge, none will be your equal. Bala and Atibala are the mothers of all knowledge.
+
+### Explanation
+
+The two teachings are spoken of as mothers. In 1.776 the sage will also name their father.
+
+## 1.775
+
+### Meaning
+
+“Neither hunger nor thirst will trouble you, Rama, best of men, as you recite Bala and Atibala, my child of Raghu’s line.
+
+### Explanation
+
+The sage names two hardships the travellers could expect to encounter as they leave the comforts of the palace behind.
+
+## 1.776
+
+### Meaning
+
+“Receive them for the protection of the whole world, delight of Raghu’s line. As you study them you will win fame on earth. These two radiant teachings are daughters of the Grandsire.
+
+### Explanation
+
+The account of the mantras gives them a divine parent, Brahma. The sage also states the purpose for which Rama is to use them.
+
+## 1.777
+
+### Meaning
+
+“You are worthy to receive them, prince of Kakutstha’s line. Indeed, there is no doubt that all these gifts are already present in you in abundance.
+
+### Explanation
+
+The sage credits Rama with the very qualities he has just promised. The following verse explains what the teaching adds.
+
+## 1.778
+
+### Meaning
+
+“Nurtured by austerity, these two will take many forms.” Then Rama touched the water, his face bright with joy, and having purified himself,
+
+### Explanation
+
+The pair of mantras returns as the subject of the sage’s final assurance. Rama then does what Vishvamitra first asked of him on the riverbank.
+
+## 1.779
+
+### Meaning
+
+received the two teachings from the great seer who had mastered himself. Endowed with this knowledge, Rama of formidable valour shone
+
+### Explanation
+
+The seer’s discipline gives force to what he teaches. The next line gives an image for the change visible in his pupil.
+
+## 1.780
+
+### Meaning
+
+like the glorious sun with its thousand rays in autumn. The brothers did all that was due to Kushika’s son as their teacher. The three spent that night in great comfort by the Sarayu.
+
+### Explanation
+
+Autumn brings clear skies after the rains. The poet follows the image of Rama in full sunlight with the first night the three spend away from Ayodhya.
+
+## 1.781
+
+### Meaning
+
+To King Dasharatha’s two noble sons, lying on an unfamiliar bed of grass, the night itself seemed a pleasure, so gently did Kushika’s son soothe them with his words.
+
+### Explanation
+
+The brothers’ bed has changed since they left the palace. The sound of their teacher’s voice makes the hard resting place easy to bear.
+
+## 1.782
+
+### Meaning
+
+As night gave way to dawn, the great sage Vishvamitra spoke to the two descendants of Kakutstha lying on a bed of leaves.
+
+### Explanation
+
+At the close of the preceding sarga the poet mentioned the grass of their bed. Here the brothers are lying on a spread of leaves.
+
+## 1.783
+
+### Meaning
+
+“Rama, how blessed is Kausalya in her son! The morning twilight has begun. Rise, tiger among men. It is time to perform the daily rite for the gods.”
+
+### Explanation
+
+The sage wakes Rama by praising his mother’s good fortune. *Purva sandhya* is the first meeting of night and day, the time for morning worship.
+
+## 1.784
+
+### Meaning
+
+Hearing the sage’s gracious words, the two noble princes bathed and made their offerings of water. Then the two heroes recited the supreme prayer in low voices.
+
+### Explanation
+
+The verb for the prayer is a form of *jap*, to repeat a sacred formula quietly. The name of the formula is left unstated here.
+
+## 1.785
+
+### Meaning
+
+Their daily rites complete, the two mighty brothers greeted Vishvamitra, whose wealth was austerity, and stood ready to go, full of joy.
+
+### Explanation
+
+Calling the sage *tapodhana* makes the power gained by his austerities his treasure. The boys wait for him to lead the way.
+
+## 1.786
+
+### Meaning
+
+On their way the two mighty youths saw the divine river that travels three paths, there at its sacred meeting with the Sarayu.
+
+### Explanation
+
+The river is the Ganga. Her epithet Tripathaga recalls her journey through heaven, earth and the world below.
+
+## 1.787
+
+### Meaning
+
+There stood the holy hermitage of seers who had disciplined themselves and practised the most severe austerities for many thousands of years.
+
+### Explanation
+
+The great length of the seers’ discipline prepares the reader for the power of sight they will show when they recognise their visitors.
+
+## 1.788
+
+### Meaning
+
+Delighted at the sight of that sacred hermitage, the two descendants of Raghu spoke these words to the great-hearted Vishvamitra.
+
+### Explanation
+
+Both brothers ask about the place. Their questions give the sage occasion to tell the story attached to it.
+
+## 1.789
+
+### Meaning
+
+“Whose holy hermitage is this? Who lives here? Lord, we would like to hear. We are both very curious.”
+
+### Explanation
+
+The two questions distinguish the person to whom the place belongs from those who now live there.
+
+## 1.790
+
+### Meaning
+
+At their question the foremost of sages smiled and said, “Listen, Rama, and hear whose hermitage this was long ago.
+
+### Explanation
+
+The sage answers both boys by addressing Rama. The word *purva* turns the question towards the earlier history of the site.
+
+## 1.791
+
+### Meaning
+
+“Kandarpa, whom the wise call Kama, once had a body. Here the god Sthanu had been practising austerities, his mind intent on his discipline.
+
+### Explanation
+
+Kandarpa and Kama are names for the god of desire. The opening statement that he had a body points ahead to the loss of it.
+
+## 1.792
+
+### Meaning
+
+“The lord of the gods had married and was on his way with the host of Maruts when foolish Kandarpa assailed him. The great god uttered a sharp ‘Hum!’ at him.
+
+### Explanation
+
+Sthanu is Shiva. The syllable *hum* expresses the force of his rebuke before the sage describes the effect of his gaze.
+
+## 1.793
+
+### Meaning
+
+“Delight of Raghu’s line, when Rudra struck him with his eye, every limb of that fool fell away from his body.
+
+### Explanation
+
+The wording of the opening verb is irregular in this reading. The verse identifies Rudra’s eye as the instrument of the blow and describes the limbs falling apart.
+
+## 1.794
+
+### Meaning
+
+“There the body of mighty Kama was destroyed, burnt to ashes. In his anger the lord of the gods left Kama without a body.
+
+### Explanation
+
+The account distinguishes the destruction of Kama’s physical form from the continued existence of the god of desire.
+
+## 1.795
+
+### Meaning
+
+“From that time, descendant of Raghu, he has been known as Ananga, the Bodiless. The fair country where he lost his body is called Anga.
+
+### Explanation
+
+The story derives two names from *anga*, a limb or body. The place keeps the word while the god’s name adds the prefix of absence.
+
+## 1.796
+
+### Meaning
+
+“This is his holy hermitage. These sages were his pupils long ago, brave prince. They are devoted to dharma, and there is no sin in them.
+
+### Explanation
+
+The Sanskrit repeats the same pronoun, “his”, for the hermitage and for the teacher of the sages. It does not repeat a name here after the account of Shiva and Kama.
+
+## 1.797
+
+### Meaning
+
+“Let us spend tonight here between the two sacred rivers, Rama, so fair to behold. Tomorrow we shall cross.
+
+### Explanation
+
+The two rivers are the Ganga and the Sarayu. Their confluence marks the end of this day’s journey.
+
+## 1.798
+
+### Meaning
+
+“Let us all purify ourselves and go to the holy hermitage. This is the best place for us to stay. We shall rest here in comfort
+
+### Explanation
+
+The sage chooses the hermitage as their lodging for the night and names the observances that will precede their rest.
+
+## 1.799
+
+### Meaning
+
+once we have bathed, recited our prayers and offered the oblations into the fire, best of men.” While they were speaking there, through the far-reaching sight gained by austerity,
+
+### Explanation
+
+The opening completes Vishvamitra’s instructions. The sight described in the second half belongs to the sages of the hermitage.
+
+## 1.800
+
+### Meaning
+
+the sages recognised them and were filled with delight. They presented Kushika’s son with the offering of welcome, water for his feet and the other courtesies of a host.
+
+### Explanation
+
+The seers know who is coming before an introduction is made. They receive the teacher first, then his pupils.
+
+## 1.801
+
+### Meaning
+
+Then they performed the rites of hospitality for Rama and Lakshmana. Once the guests had received their welcome, they entertained one another with stories.
+
+### Explanation
+
+The account turns from formal gestures of welcome to the pleasure of conversation between hosts and visitors.
+
+## 1.802
+
+### Meaning
+
+With minds composed, the seers recited the twilight prayers as prescribed. In the company of the faithful sages who lived there they passed the time,
+
+### Explanation
+
+This is the evening counterpart to the morning prayers with which the day began. The phrase about passing the time leads into the account of their stay.
+
+## 1.803
+
+### Meaning
+
+staying in great comfort on the holy ground of Kama’s hermitage. Righteous Kaushika, foremost of sages, delighted the two charming princes with delightful tales.
+
+### Explanation
+
+The line about the stories appears in two readings separated by *yad va*. The repeated sounds in the words for the charming tales, the charming princes and the pleasure they took in them echo Rama’s name.
+
+## 1.804
+
+### Meaning
+
+At clear daybreak the two vanquishers of enemies performed their morning rites and came down to the riverbank with Vishvamitra leading the way.
+
+### Explanation
+
+The travellers keep the order in which they left Ayodhya. The brothers follow their teacher from the hermitage to the place of crossing.
+
+## 1.805
+
+### Meaning
+
+All the great-hearted sages who lived by their vows brought a fine boat alongside and spoke to Vishvamitra.
+
+### Explanation
+
+The seers who gave the travellers shelter for the night now provide the means for them to continue their journey.
+
+## 1.806
+
+### Meaning
+
+“Please board the boat with the princes ahead of you. May you go safely on your way. Let there be no delay.”
+
+### Explanation
+
+The direction to let the princes go first concerns boarding the boat. On the road Vishvamitra has been walking in front.
+
+## 1.807
+
+### Meaning
+
+“So be it,” said Vishvamitra. Having paid his respects in return to the seers, he crossed with the two brothers over the river that flows to the sea.
+
+### Explanation
+
+The poet calls the Ganga the river that goes to the sea. The next verses return to what Rama heard in the middle of the crossing.
+
+## 1.808
+
+### Meaning
+
+There Rama heard a sound made louder by the rush of water. When they reached midstream, he wondered what could be causing it.
+
+### Explanation
+
+The sound comes to Rama before he can see what causes it. The poem holds his question until the next two verses.
+
+## 1.809
+
+### Meaning
+
+Eager to find out, the radiant Rama, with his younger brother beside him there in midstream, asked the foremost of sages,
+
+### Explanation
+
+The younger brother is Lakshmana. The narration names Rama as the one who speaks for the travellers this time.
+
+## 1.810
+
+### Meaning
+
+“What is this tumultuous roar of water breaking apart?” Hearing the curiosity in the words of Raghu’s son,
+
+### Explanation
+
+The word *bhidyamanasya* suggests water splitting or breaking as two currents meet.
+
+## 1.811
+
+### Meaning
+
+the righteous sage explained the cause of the sound. “Rama, on Mount Kailasa a wondrous lake was formed by an act of mind,
+
+### Explanation
+
+The answer begins far upstream. The word *manasa*, “by the mind”, leads into the name of the lake in the next verse.
+
+## 1.812
+
+### Meaning
+
+by Brahma himself, tiger among men. That is why the lake is called Manasa. From that lake flowed the river that enfolds Ayodhya.
+
+### Explanation
+
+The sage connects the place where the river begins to the city the brothers have just left. The verb for its course past Ayodhya means to embrace.
+
+## 1.813
+
+### Meaning
+
+“The sacred Sarayu takes her name from the lake, the *saras*, from which she springs, the lake of Brahma. This tremendous sound comes as she flows into the Jahnavi,
+
+### Explanation
+
+Jahnavi is the Ganga. The sage links the name Sarayu with the word for a lake, just as he linked Manasa with the mind of Brahma.
+
+## 1.814
+
+### Meaning
+
+and rises from the clash of waters, Rama. Collect yourself and bow.” The two devoted brothers bowed to both rivers.
+
+### Explanation
+
+The sage ends his account of the rivers with an instruction to honour them. The dual forms distinguish the two brothers who bow and the two rivers they salute.
+
+## 1.815
+
+### Meaning
+
+They reached the southern bank and strode swiftly on. The king’s son saw a forest of forbidding aspect,
+
+### Explanation
+
+The crossing is complete. Rama’s attention shifts from the noise of the meeting rivers to what lies on the far bank.
+
+## 1.816
+
+### Meaning
+
+untrodden by men. The prince of Ikshvaku’s line asked the foremost of sages, “How hard it is to enter this forest, with its swarms of crickets!
+
+### Explanation
+
+The deserted path is the first sign of what Rama will learn about the forest. In place of human voices he hears insects and birds.
+
+## 1.817
+
+### Meaning
+
+“It is full of fearsome beasts and birds with harsh cries. Birds of every kind call out in dreadful voices.
+
+### Explanation
+
+The word for birds occurs in both halves of the verse. Rama keeps returning to the sounds they make.
+
+## 1.818
+
+### Meaning
+
+“Lions, tigers, boars and elephants lend it splendour. The forest is thick with dhava, ashvakarna and kakubha trees, with bilva, tinduka and patala,
+
+### Explanation
+
+Rama finds beauty as well as danger in the great animals. He then names the trees that crowd the forest.
+
+## 1.819
+
+### Meaning
+
+and jujubes among them. What is this dreadful forest?” The great sage Vishvamitra, radiant with power, answered him.
+
+### Explanation
+
+The list ends with the prickly jujube. Rama’s question asks for the identity of a place whose inhabitants he has described in detail.
+
+## 1.820
+
+### Meaning
+
+“Listen, my child of Kakutstha’s line, and hear whose dreadful forest this is. Once, best of men, there were two thriving countries here,
+
+### Explanation
+
+Vishvamitra answers the question about a forest by calling the place a pair of *janapadas*, settled lands with people of their own.
+
+## 1.821
+
+### Meaning
+
+Malada and Karusha, both formed by the work of the gods. Long ago, Rama, when Vritra was killed, a flood of filth covered
+
+### Explanation
+
+The sage first gives the two countries their names and then tells how the gods came to establish them. The account begins with Indra’s killing of Vritra.
+
+## 1.822
+
+### Meaning
+
+the thousand-eyed Indra. Hunger and the guilt of killing a Brahmin entered him. The gods and the seers whose wealth was austerity took the defiled Indra
+
+### Explanation
+
+The Sanskrit calls the guilt *brahmahatya*, the killing of a Brahmin. The poem gives it the power to enter Indra alongside hunger.
+
+## 1.823
+
+### Meaning
+
+and bathed him with water from jars, washing the filth away. Here on this very ground the gods deposited the filth and the hunger
+
+### Explanation
+
+Vishvamitra uses *mala* for filth and *karusha* for the affliction paired with it. The two words recall the names Malada and Karusha.
+
+## 1.824
+
+### Meaning
+
+that had come from the body of mighty Indra, and they rejoiced. Once Indra was pure, free of filth and hunger,
+
+### Explanation
+
+The paired terms *nirmala* and *nishkarusha* describe the removal of the two afflictions the land has received.
+
+## 1.825
+
+### Meaning
+
+he was so pleased that he granted the land a matchless boon. ‘These two countries will prosper and win fame throughout the world
+
+### Explanation
+
+The gods have placed a burden on the land. Indra’s boon promises prosperity to the two countries that bear it.
+
+## 1.826
+
+### Meaning
+
+as Malada and Karusha, for they have borne the impurities of my body.’ ‘Well done! Well done!’ the gods said to Indra, subduer of Paka,
+
+### Explanation
+
+The names of the two regions preserve the memory of what they took from Indra. Pakashasana recalls another of the enemies he subdued.
+
+## 1.827
+
+### Meaning
+
+when they saw the honour wise Shakra had done the land. For a long time, conqueror of enemies, those two countries flourished,
+
+### Explanation
+
+Shakra and the subduer of Paka are both Indra. The sage now turns from the gift itself to the years when the land enjoyed it.
+
+## 1.828
+
+### Meaning
+
+Malada and Karusha, their people happy in the abundance of wealth and grain. Then, after some time, there appeared a Yakshi who could change her shape at will,
+
+### Explanation
+
+The word *Yakshi* identifies a female Yaksha. The power to take any form is one Rama has already heard attributed to the attackers of Vishvamitra’s sacrifice.
+
+## 1.829
+
+### Meaning
+
+a woman with the strength of a thousand elephants. Her name was Tataka. May all be well with you! She was the wife of the wise Sunda.
+
+### Explanation
+
+The sage interrupts his description of Tataka with a blessing for Rama. He then identifies her husband before turning to her son.
+
+## 1.830
+
+### Meaning
+
+“Her son is the Rakshasa Maricha, a match for Shakra in valour. He has round, powerful arms, a great head and an immense, broad frame.
+
+### Explanation
+
+This is the Maricha whom Vishvamitra named as one of the two attackers of his sacrifice. The account of the forest now meets the story of the journey.
+
+## 1.831
+
+### Meaning
+
+“That fearsome-looking Rakshasa keeps the people in terror. As for these two countries, descendant of Raghu, the one who is forever laying them waste
+
+### Explanation
+
+The first line concerns Maricha. The subject of the next statement is held back until Tataka’s name appears in the following verse.
+
+## 1.832
+
+### Meaning
+
+is the wicked Tataka, scourge of Malada and Karusha. She lives a yojana and a half from here, blocking the road.
+
+### Explanation
+
+The travellers had seen an untrodden forest. Vishvamitra now tells them who has closed the road and how near she is.
+
+## 1.833
+
+### Meaning
+
+“Our way lies through this very place, where Tataka’s forest stands. Trust in the strength of your own arms and kill this evildoer.
+
+### Explanation
+
+Vishvamitra gives Rama his first command to strike an enemy. He directs him to rely on his own strength.
+
+## 1.834
+
+### Meaning
+
+“At my command make this land free of its thorn once again. No one can come into this country in the state it is in,
+
+### Explanation
+
+The thorn is the danger that keeps the road closed. The command joins the killing of Tataka to the recovery of a country once known for its prosperity.
+
+## 1.835
+
+### Meaning
+
+laid waste by that terrible, irresistible Yakshi, Rama. Now I have told you the whole story of how this forest became so dreadful. All that the Yakshi destroyed has yet to return.”
+
+### Explanation
+
+Exactly what has yet to return is left open. In the story the thriving settlements have disappeared and no one can travel the road.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–17. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–24. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

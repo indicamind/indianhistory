@@ -1,14 +1,14 @@
 ---
 title: "Mahabharata — The Five Pools and the Armies of the Kurus"
-excerpt: "Why did eighteen armies perish beside five sacred pools? Sauti tells the story of Samantapanchaka, counts the troops in an army and names the episodes of the Bharata."
+excerpt: "How many soldiers fought beside the five pools of Samantapanchaka? Sauti counts the armies and follows the Pandavas from exile to the night attack on their camp."
 scriptureChapterFor: mahabharata
 chapter: 2
-publishedThroughVerse: 100
+publishedThroughVerse: 310
 tags: [Scriptures, Mahabharata, Adi Parva, Vyasa]
 textSourceHash: 6903a5f5e37499afd58f4455643be1c6aceac02a90368d2fe62587e2de99d1e8
 ---
 
-The sages ask Sauti about a name he mentioned on his arrival in the forest. His answer takes them back to Rama of Bhrigu’s line, who filled five pools with the blood of the Kshatriyas. Ages later the armies of the Kurus and Pandavas met on that same ground. Sauti shows how to count an army from a single chariot up to a full *akshauhini*. He then names the sections of the epic in order. In these first hundred passages of chapter 2, the list gives way to the story of the Bharata family, from the birth of Bharata himself to the births of the Pandavas. [1]
+The sages ask Sauti about a name he mentioned on his arrival in the forest. His answer takes them back to Rama of Bhrigu’s line, who filled five pools with the blood of the Kshatriyas. Ages later the armies of the Kurus and Pandavas met on that same ground. Sauti shows how to count an army from a single chariot up to a full *akshauhini*. He then names the sections of the epic in order. In passages 1.2.1–1.2.310 the list gives way to a fuller account of the first ten books. Sauti traces the birth of the Bharatas, the games of dice that cost the Pandavas their kingdom and their years of exile. He tells how Krishna went to court to seek peace, how four commanders fell in succession and how the war reached the sleeping men in the Pandava camp. At the close of each book he gives its length in chapters and verses. [1]
 
 ## 1.2.1
 
@@ -1010,6 +1010,2106 @@ Vichitravirya is the younger brother whom Bhishma protects. The human birth of D
 
 Krishna Dvaipayana is Vyasa. His sons Dhritarashtra and Pandu are the fathers of the two branches of the family whose armies met at Samantapanchaka.
 
+## 1.2.101
+
+### Meaning
+
+“Then came the journey to Varanavata, Duryodhana’s plot and the trickster he sent to the Pandavas.
+
+### Explanation
+
+The word *kuta* can refer to a deception or to the person who practises it. The next few passages tell how the plot to burn the Pandavas in a house of lac unfolded.
+
+## 1.2.102
+
+### Meaning
+
+“On the road Vidura gave the wise King of Dharma a warning for his own good, speaking to him in the language of the Mlecchas.
+
+### Explanation
+
+Vidura uses a language that Yudhishthira understands so that he can warn him in the hearing of others.
+
+## 1.2.103
+
+### Meaning
+
+“On Vidura’s instructions work began on a tunnel. A Nishada woman and her five sons lay asleep in the house of lac,
+
+### Explanation
+
+The tunnel offers an escape from the building. The sleeping woman and her sons remain inside when it catches fire.
+
+## 1.2.104
+
+### Meaning
+
+“and here we are told how they and Purochana burned to death. Then the Pandavas caught sight of Hidimba in the terrible forest.
+
+### Explanation
+
+Purochana is the man entrusted with the plot. The woman who appears in the forest is Hiḍimbā, whose brother has a nearly identical name.
+
+## 1.2.105
+
+### Meaning
+
+“There mighty Bhima killed Hidimba. This part also tells of the birth of Ghatotkacha.
+
+### Explanation
+
+The name of the slain brother, Hiḍimba, ends in a short vowel. His sister Hiḍimbā becomes the mother of Bhima’s son Ghatotkacha.
+
+## 1.2.106
+
+### Meaning
+
+“Then they met the great sage Vyasa, whose splendour knows no bounds. At his bidding, in the town of Ekachakra, in the house of a Brahmin,
+
+### Explanation
+
+The next line explains how the brothers lived in this household. Vyasa’s advice guides them again when they leave it.
+
+## 1.2.107
+
+### Meaning
+
+“they lived without revealing who they were. Here the story tells of Baka’s death and the astonishment of the townspeople.
+
+### Explanation
+
+The death of the rakshasa Baka leaves the townspeople wondering who could have killed him. Bhima has kept his name hidden.
+
+## 1.2.108
+
+### Meaning
+
+“They heard from a Brahmin about the births of Krishnaa and Dhrishtadyumna. Spurred on by Vyasa’s words,
+
+### Explanation
+
+Krishnaa, with a long final vowel in Sanskrit, is Draupadi. She and Dhrishtadyumna are the daughter and son of King Drupada.
+
+## 1.2.109
+
+### Meaning
+
+“eager to win Draupadi and curious to see her choose a husband, they set out for the country of the Panchalas.
+
+### Explanation
+
+The desire to witness Draupadi’s choice draws the brothers out of the town where they have lived in hiding.
+
+## 1.2.110
+
+### Meaning
+
+“On the bank of the Ganga, Arjuna defeated Angaraparna and then made friends with him. From his former opponent he heard
+
+### Explanation
+
+Angaraparna is a Gandharva. Their change from combatants to friends gives Arjuna a chance to ask him about his own ancestry.
+
+## 1.2.111
+
+### Meaning
+
+“the tale of Tapati’s line, the tale of Vasishtha and the great story of Aurva. With all his brothers he continued towards Panchala.
+
+### Explanation
+
+The first tale explains the name Tapatya, which Angaraparna gives Arjuna. Tapati was the mother of Kuru, the ancestor of the brothers.
+
+## 1.2.112
+
+### Meaning
+
+“In the capital of Panchala, before all the assembled kings, Dhananjaya pierced the target and won Draupadi.
+
+### Explanation
+
+Dhananjaya is Arjuna. His success at the archery contest makes him the victor in front of the very kings who hoped to marry her.
+
+## 1.2.113
+
+### Meaning
+
+“In the fierce fight that followed, Bhimasena and Arjuna overpowered the enraged kings, Shalya and Karna among them.
+
+### Explanation
+
+The brothers confront two men who will later command the Kuru armies. Sauti named both in his account of the eighteen days of war.
+
+## 1.2.114
+
+### Meaning
+
+“When Rama and Krishna saw the boundless, superhuman prowess of those two fighters, they suspected that these were the Pandavas.
+
+### Explanation
+
+Rama here is Krishna’s brother Balarama. Bhima and Arjuna have given a clue to their identities by the way they fight.
+
+## 1.2.115
+
+### Meaning
+
+“They went to meet the brothers in the shed at the potter’s house. Then Drupada considered whether all five should have one wife.
+
+### Explanation
+
+The Sanskrit calls this a *bhargava* household. Passage 1.200.6 identifies the brothers’ lodging as a potter’s shed. Drupada must now consider a marriage quite different from the contest he arranged.
+
+## 1.2.116
+
+### Meaning
+
+“Here is told the marvel of the five Indras, and how the gods ordained a marriage for Draupadi beyond the ways of men.
+
+### Explanation
+
+The tale of the five Indras gives the marriage a divine precedent in answer to Drupada’s doubts.
+
+## 1.2.117
+
+### Meaning
+
+“Dhritarashtra’s son sent the chamberlain to the Pandavas. Vidura arrived and met Keshava.
+
+### Explanation
+
+The chamberlain is Vidura, and Keshava is Krishna. The Sanskrit here says *dhartarashtrena*, literally “by a son of Dhritarashtra.” In 1.225 Dhritarashtra himself instructs Vidura to bring the brothers home.
+
+## 1.2.118
+
+### Meaning
+
+“The Pandavas settled at Khandavaprastha and received half the kingdom. At Narada’s bidding they made an agreement about Draupadi.
+
+### Explanation
+
+The agreement governs how the five brothers will share a household with Draupadi. Its terms will soon oblige Arjuna to leave home.
+
+## 1.2.119
+
+### Meaning
+
+“Here too is the tale of Sunda and Upasunda. Afterwards, while Yudhishthira sat with Draupadi,
+
+### Explanation
+
+Narada tells of two inseparable brothers who came to blows over a woman. His tale explains why the Pandavas make their agreement.
+
+## 1.2.120
+
+### Meaning
+
+“Phalguna went in to get a weapon for a Brahmin’s sake. He recovered the Brahmin’s property and returned home, his mind made up.
+
+### Explanation
+
+Phalguna is Arjuna. The repeated *viprartha* first gives his motive and then appears to name what he rescued, the Brahmin’s stolen cattle.
+
+## 1.2.121
+
+### Meaning
+
+“The hero went into the forest to keep his word. On the road during his exile, Pritha’s son met Ulupi.
+
+### Explanation
+
+By entering while Yudhishthira was alone with Draupadi, Arjuna incurred the exile stipulated in the agreement. Ulupi is a Naga princess.
+
+## 1.2.122
+
+### Meaning
+
+“He journeyed from one sacred ford to another. Here too comes the birth of Babhruvahana. Arjuna freed five beautiful Apsarases
+
+### Explanation
+
+Babhruvahana is Arjuna’s son by Chitrangada. The release of the five nymphs is another event in the long pilgrimage.
+
+## 1.2.123
+
+### Meaning
+
+“whom an ascetic Brahmin’s curse had turned into crocodiles. At the sacred ford of Prabhasa, Krishna met Pritha’s son.
+
+### Explanation
+
+The curse explains why the nymphs were in the water. The meeting at Prabhasa brings Arjuna and Krishna together before the journey to Dvaraka.
+
+## 1.2.124
+
+### Meaning
+
+“In Dvaraka the diademed warrior won Subhadra with Vasudeva’s consent. He desired her and she him.
+
+### Explanation
+
+The diadem identifies Arjuna. The two related words *kamayana* and *kamini* give the wish of each in turn.
+
+## 1.2.125
+
+### Meaning
+
+“Krishna, Devaki’s joy, arrived bearing wedding gifts. To Subhadra was born Abhimanyu of surpassing splendour.
+
+### Explanation
+
+The gifts clarify the title of the episode in passage 46. Abhimanyu will marry Virata’s daughter, as the earlier list records.
+
+## 1.2.126
+
+### Meaning
+
+“The births of Draupadi’s sons are told next. When the two Krishnas went out for pleasure along the Yamuna,
+
+### Explanation
+
+The Sanskrit uses the dual “two Krishnas” for Krishna and Arjuna. The two weapons they receive distinguish them in the next line.
+
+## 1.2.127
+
+### Meaning
+
+“they obtained the discus and the bow. Then came the burning of Khandava, Maya’s deliverance from the flames and the escape of a serpent.
+
+### Explanation
+
+Krishna receives the discus and Arjuna the bow. Maya is the architect whose work opens the next book of the epic.
+
+## 1.2.128
+
+### Meaning
+
+“A Sharnga bird bore sons to the great sage Mandapala. Thus ends the account of the first and very extensive book, the Adi Parva.
+
+### Explanation
+
+The fate of the young birds is part of the story of the forest fire. Having reached the end of the Book of Beginnings, Sauti pauses to count its chapters and verses.
+
+## 1.2.129
+
+### Meaning
+
+“The great sage Vyasa, radiant beyond measure, counted two hundred chapters and twenty-seven more.
+
+### Explanation
+
+The total given here is 227. The Sanskrit edition used in this reader divides the Adi Parva into 260 chapters. Sauti’s count belongs to the text he describes.
+
+## 1.2.130
+
+### Meaning
+
+“The great sage recited eight thousand verses, eight hundred more and another eighty-four.
+
+### Explanation
+
+The three figures give 8,884 shlokas. Sauti counts verses separately from the chapters into which they are divided.
+
+## 1.2.131
+
+### Meaning
+
+“Now comes the second book, the Sabha Parva, crowded with events. The hall was built for the Pandavas, and the attendants appeared.
+
+### Explanation
+
+The Sabha Parva takes its name from the assembly hall that Maya builds for Yudhishthira. In 2.3 Maya sets eight thousand rakshasas called Kinkaras to guard the hall and carry it.
+
+## 1.2.132
+
+### Meaning
+
+“Narada, who has seen the gods, described the assembly halls of the guardians of the worlds. Then came the undertaking of the Rajasuya and the slaying of Jarasandha.
+
+### Explanation
+
+Narada’s account sets the human king’s new hall beside those of the gods. The Rajasuya is the royal sacrifice Yudhishthira now sets out to perform.
+
+## 1.2.133
+
+### Meaning
+
+“Krishna freed the kings held captive at Girivraja. Here too is told how the Pandavas conquered the four quarters.
+
+### Explanation
+
+Girivraja was Jarasandha’s capital. His death frees the captive rulers before the brothers set out on their campaigns.
+
+## 1.2.134
+
+### Meaning
+
+“Kings came bearing gifts to the great sacrifice. In the dispute over the offering of honour at the Rajasuya, Shishupala was killed.
+
+### Explanation
+
+The gifts brought by the visiting rulers differ from the offering at the centre of the dispute. The host gives that offering to the guest he honours first.
+
+## 1.2.135
+
+### Meaning
+
+“The splendour Duryodhana saw at the sacrifice filled him with grief and resentment. On the floor of the assembly hall Bhima laughed at him.
+
+### Explanation
+
+The wealth on display already troubles Duryodhana. Being made a laughingstock in the new hall adds a personal humiliation.
+
+## 1.2.136
+
+### Meaning
+
+“There his anger flared up and drove him to arrange the game of dice. Shakuni the gambler defeated the son of Dharma.
+
+### Explanation
+
+Duryodhana arranges the game. His uncle Shakuni throws the dice against Yudhishthira, the son of Dharma.
+
+## 1.2.137
+
+### Meaning
+
+“Draupadi, his daughter-in-law, was sinking in the ocean of the dice game. In her utter misery, wise Dhritarashtra, like a boat on that sea,
+
+### Explanation
+
+The image carries over into the next line. The same Sanskrit verb can mean to take someone across water and to deliver someone from danger.
+
+## 1.2.138
+
+### Meaning
+
+“carried her to safety. When King Duryodhana learned that the Pandavas had come safely through, he challenged them once more to play at dice.
+
+### Explanation
+
+The singular “her” gives way to “them.” By the boons she asks of Dhritarashtra, Draupadi secures the release of her husbands too.
+
+## 1.2.139
+
+### Meaning
+
+“He won and sent them away to live in the forest. All this the great sage related in the Sabha Parva.
+
+### Explanation
+
+The second game settles the place where the next book begins. The brothers have to leave the hall and their kingdom behind.
+
+## 1.2.140
+
+### Meaning
+
+“Reckon seventy chapters and eight more. There are two thousand verses and five hundred more,
+
+### Explanation
+
+Sauti gives the Sabha Parva 78 chapters. The local Sanskrit edition has 103. His verse count continues into the next passage.
+
+## 1.2.141
+
+### Meaning
+
+“and another eleven verses in this book, best of the twice-born. Next, the third book is the great Aranyaka, the Forest Book.
+
+### Explanation
+
+The eleven bring the total for the Sabha Parva to 2,511 verses. The name Aranyaka comes from *aranya*, a forest.
+
+## 1.2.142
+
+### Meaning
+
+“When the great Pandavas set out for their exile in the forest, the citizens followed the wise son of Dharma.
+
+### Explanation
+
+Yudhishthira has lost his kingdom but retains the loyalty of its people. Their departure with him raises the question of how he will feed his followers.
+
+## 1.2.143
+
+### Meaning
+
+“To obtain food and plants and provide for the twice-born, the noble son of Pandu worshipped the sun.
+
+### Explanation
+
+The twice-born here are the Brahmins who accompany the Pandavas. Yudhishthira appeals to the sun because it sustains the plants that feed them.
+
+## 1.2.144
+
+### Meaning
+
+“Dhaumya instructed him, and by the grace of the blazing sun food came to them. Meanwhile Ambika’s son dismissed the chamberlain for giving him good advice.
+
+### Explanation
+
+Dhaumya is the Pandavas’ priest. The form *annasambha* appears to mean the coming of food. The second line shifts back to the court of Dhritarashtra, Ambika’s son, and the dismissal of Vidura.
+
+## 1.2.145
+
+### Meaning
+
+“Once dismissed, Vidura went to the sons of Pandu. At Dhritarashtra’s command he came back again.
+
+### Explanation
+
+The order recalling Vidura comes from the same king who sent him away. The brief account traces his journey between court and forest.
+
+## 1.2.146
+
+### Meaning
+
+“Urged on by Karna, the ill-minded son of Dhritarashtra, Duryodhana, plotted to kill the Pandavas in the forest.
+
+### Explanation
+
+The wager had already sent the Pandavas into exile. Karna now urges Duryodhana to follow them there and kill them.
+
+## 1.2.147
+
+### Meaning
+
+“Vyasa learned of that wicked intention and came at once. He stopped the expedition and told the tale of Surabhi.
+
+### Explanation
+
+Surabhi is the cow who grieves for a son struggling under a burden. Vyasa uses her concern for the weaker of her offspring to counsel Dhritarashtra.
+
+## 1.2.148
+
+### Meaning
+
+“Maitreya came and counselled the king. That same sage pronounced a curse on King Duryodhana.
+
+### Explanation
+
+The king who receives Maitreya’s counsel is Dhritarashtra. His son Duryodhana invites the curse by showing contempt for the sage.
+
+## 1.2.149
+
+### Meaning
+
+“Here Bhimasena slew Kirmira in combat. The Vrishnis and Panchalas came from every side.
+
+### Explanation
+
+The account returns to the forest. Kirmira is the brother of Baka, whom Bhima killed when the Pandavas were living in Ekachakra.
+
+## 1.2.150
+
+### Meaning
+
+“Hari flew into a rage when he heard how Shakuni had cheated them at dice. The diademed warrior calmed him.
+
+### Explanation
+
+Hari is Krishna. The warrior who calms him is Arjuna, again identified by his diadem.
+
+## 1.2.151
+
+### Meaning
+
+“The princess of Panchala lamented before Vasudeva. The story tells how Krishna comforted her in her grief.
+
+### Explanation
+
+Draupadi can now speak directly to Krishna about what happened in the assembly hall. Vasudeva and Krishna name the same listener.
+
+## 1.2.152
+
+### Meaning
+
+“The great sage also told how Saubha was destroyed. Krishna took Subhadra and her son to the city of Dvaraka,
+
+### Explanation
+
+Saubha is the flying stronghold of Shalva. Krishna’s account of that conflict explains what kept him away at the time of the dice game.
+
+## 1.2.153
+
+### Meaning
+
+“and Dhrishtadyumna took Draupadi’s sons away. The Pandavas then entered the delightful Dvaita forest.
+
+### Explanation
+
+The children leave in the care of their mothers’ brothers. Krishna takes Abhimanyu, and Dhrishtadyumna takes his sister Draupadi’s sons.
+
+## 1.2.154
+
+### Meaning
+
+“Here we hear the King of Dharma speak with Krishnaa and hear Bhima speak with the king in turn.
+
+### Explanation
+
+Krishnaa is Draupadi. She and Bhima both question Yudhishthira’s readiness to endure his enemies’ conduct.
+
+## 1.2.155
+
+### Meaning
+
+“Vyasa came to the sons of Pandu. Having given his promise, the great sage imparted knowledge to the king.
+
+### Explanation
+
+The fuller account in 3.36 names the teaching *Pratismriti*, recollection. The wording here appears to say “having promised” before mentioning the gift of knowledge.
+
+## 1.2.156
+
+### Meaning
+
+“After Vyasa left, the brothers went to Kamyaka. Then Pritha’s son, radiant beyond measure, went away in search of weapons.
+
+### Explanation
+
+This journey separates Arjuna from the other brothers. His quest takes him from the forest to the world of the gods.
+
+## 1.2.157
+
+### Meaning
+
+“He fought Mahadeva, who wore the form of a Kirata hunter. He saw the guardians of the worlds and obtained weapons.
+
+### Explanation
+
+Mahadeva is Shiva. Sauti has already named this encounter in passage 50, under the title that refers to the hunter’s disguise.
+
+## 1.2.158
+
+### Meaning
+
+“The diademed warrior went to the world of great Indra to seek weapons. Dhritarashtra grew more anxious still.
+
+### Explanation
+
+The prospect that Arjuna will return armed by the gods troubles the king even while the Pandavas are far from his court.
+
+## 1.2.159
+
+### Meaning
+
+“Then came the meeting with Brihadashva, the great sage who had mastered himself. Yudhishthira, sorely afflicted, lamented his misfortune.
+
+### Explanation
+
+Yudhishthira’s grief prompts the sage to tell him about another king who lost everything at dice.
+
+## 1.2.160
+
+### Meaning
+
+“Here comes the tale of Nala, steeped in dharma and moving the heart to pity. It tells of Damayanti’s steadfastness and of Nala’s deeds.
+
+### Explanation
+
+The account pairs the king’s conduct with his wife’s endurance. Damayanti remains faithful to Nala even when he leaves her alone in the forest.
+
+## 1.2.161
+
+### Meaning
+
+“From that very sage Yudhishthira learned the secret of dice. Lomasha came down from heaven to the sons of Pandu.
+
+### Explanation
+
+The expression *akshahridaya* means the heart of the dice. Brihadashva gives Yudhishthira knowledge of the game that cost him his kingdom.
+
+## 1.2.162
+
+### Meaning
+
+“Lomasha brought the noble Pandavas in their forest exile news of what Arjuna was doing in heaven.
+
+### Explanation
+
+The seer has come from the very place the brothers long to hear about. He also carries a message from Arjuna.
+
+## 1.2.163
+
+### Meaning
+
+“At Arjuna’s request they undertook a pilgrimage. Here the holiness of the sacred places and the rewards of visiting them are set out.
+
+### Explanation
+
+A *tirtha* is a crossing place, often a ford or bathing place on a river. The word also names a destination for pilgrims.
+
+## 1.2.164
+
+### Meaning
+
+“The great sage Narada related Pulastya’s account of the sacred places. Here too is the journey of the noble Pandavas to those places.
+
+### Explanation
+
+Narada passes on an earlier account of pilgrimage. In 3.80 Pulastya himself begins to explain what a visitor gains at each place.
+
+## 1.2.165
+
+### Meaning
+
+“Here too the splendour of Gaya’s sacrifice is celebrated.
+
+### Explanation
+
+Gaya is the king who performed the sacrifice. The pilgrims hear about the rites of earlier kings as they visit the grounds where those rites took place.
+
+## 1.2.166
+
+### Meaning
+
+“Then comes the tale of Agastya, how he ate Vatapi and how he went to Lopamudra wishing to father a child.
+
+### Explanation
+
+Vatapi is the asura whom Agastya eats. The unusual spelling in the second line appears to represent *abhigamana*, approaching a woman for intercourse.
+
+## 1.2.167
+
+### Meaning
+
+“The life of Rishyashringa, who had observed celibacy since boyhood, and the deeds of Rama, Jamadagni’s son of blazing splendour,
+
+### Explanation
+
+This is the Rama whose story opened the chapter. Sauti now names his father, Jamadagni, as he returns to the warrior’s deeds.
+
+## 1.2.168
+
+### Meaning
+
+“including the slaying of Kartavirya and the Haihayas. At the sacred ford of Prabhasa the Pandavas met the Vrishnis.
+
+### Explanation
+
+Kartavirya is the ruler of the Haihayas. The meeting at Prabhasa brings the narrative back from the ancient conflict to the brothers on pilgrimage.
+
+## 1.2.169
+
+### Meaning
+
+“Then the tale of Sukanya, in which Chyavana of Bhrigu’s line obtained for the two Nasatyas a share in the Soma drink at Sharyati’s sacrifice.
+
+### Explanation
+
+The Nasatyas are the twin Ashvins. The right to drink Soma gives them a place among the gods who receive the sacrifice.
+
+## 1.2.170
+
+### Meaning
+
+“Those twins restored the sage to his youth. Here too is told the story of King Mandhatri.
+
+### Explanation
+
+The sage is Chyavana, Sukanya’s husband. The restoration of his youth explains his debt to the Ashvins.
+
+## 1.2.171
+
+### Meaning
+
+“Here is the story of Jantu. King Somaka sacrificed his son to obtain sons, and a hundred sons were born to him.
+
+### Explanation
+
+Jantu is the son offered in the sacrifice. Sauti puts the son who is given up and the sons sought in the rite side by side.
+
+## 1.2.172
+
+### Meaning
+
+“Then comes the matchless story of the hawk and the dove, in which Indra, Agni and Dharma put King Shibi to the test.
+
+### Explanation
+
+The dove seeks the king’s protection and the hawk claims its prey. To protect one creature the king must answer the other’s claim to food.
+
+## 1.2.173
+
+### Meaning
+
+“Here comes the tale of the Brahmin sage Ashtavakra and his debate at Janaka’s sacrifice with Bandin,
+
+### Explanation
+
+The setting is a king’s sacrifice, an occasion on which scholars assemble to test one another’s learning.
+
+## 1.2.174
+
+### Meaning
+
+“son of Varuna and foremost among logicians. The great sage defeated Bandin in debate.
+
+### Explanation
+
+The opening words still describe Bandin. Ashtavakra’s victory over him makes it possible for the sage to recover his father.
+
+## 1.2.175
+
+### Meaning
+
+“Victorious, the sage regained his father, who had gone into the ocean. Then the story of Yavakrita and the great Raibhya, the journey to Gandhamadana and the stay at Narayana’s hermitage.
+
+### Explanation
+
+The father recovered from the ocean is Kahoda. After a further tale about two sages, the list resumes the Pandavas’ journey into the mountains.
+
+## 1.2.176
+
+### Meaning
+
+“On Gandhamadana Draupadi sent mighty-armed Bhimasena on an errand. On the path he saw the son of the wind,
+
+### Explanation
+
+The description could apply to Bhima himself. The next line identifies the other son of the wind whom Bhima encounters.
+
+## 1.2.177
+
+### Meaning
+
+“Hanuman of immense strength, in the middle of a plantain grove. Seeking mandara blossoms, Bhima forced his way into the lotus pool.
+
+### Explanation
+
+Sauti names the mandara flower here. The longer account in 3.148 and 3.154 calls the fragrant flower Draupadi wants a *saugandhika*.
+
+## 1.2.178
+
+### Meaning
+
+“There he fought a tremendous battle with the rakshasas and with the powerful Yakshas led by Manimat.
+
+### Explanation
+
+Bhima has entered guarded ground in search of flowers. The name of the Yaksha leader returns in the account of the ascent of Kailasa.
+
+## 1.2.179
+
+### Meaning
+
+“Vrikodara slew the rakshasa Jatasura. Then came a visit to the royal sage Vrishaparvan.
+
+### Explanation
+
+Vrikodara, literally “wolf-bellied,” is Bhima. The brothers’ next host is called a *rajarshi*, a sage of royal rank.
+
+## 1.2.180
+
+### Meaning
+
+“They went to the hermitage of Arshtishena and stayed there. Here the princess of Panchala urged the noble Bhima on.
+
+### Explanation
+
+Draupadi’s words to Bhima lead into the ascent of Kailasa. Sauti again identifies her by the kingdom of her birth.
+
+## 1.2.181
+
+### Meaning
+
+“The account of the ascent of Kailasa tells of a terrible battle with the formidable Yakshas under Manimat.
+
+### Explanation
+
+The earlier mention of Manimat in passage 178 anticipates this encounter. The battle brings the brothers into the domain of the lord of the Yakshas.
+
+## 1.2.182
+
+### Meaning
+
+“There the Pandavas met Vaishravana. In that same place Arjuna was reunited with his brothers.
+
+### Explanation
+
+Vaishravana is Kubera, lord of the Yakshas. Arjuna returns from Indra’s world with news of battles his brothers did not witness.
+
+## 1.2.183
+
+### Meaning
+
+“Having obtained divine weapons, the archer who could shoot with either hand fought for his teacher against the Nivatakavachas and the inhabitants of Hiranyapura.
+
+### Explanation
+
+The compact Sanskrit leaves the relation between the two names open. The longer account in 3.175 identifies the inhabitants of Hiranyapura as the Paulomas and Kalakeyas, named in the next passage.
+
+## 1.2.184
+
+### Meaning
+
+“The diademed warrior fought the Nivatakavachas, terrible Danavas and enemies of the gods, and the Paulomas and Kalakeyas.
+
+### Explanation
+
+Sauti names the Nivatakavachas twice in succession. The second mention describes them as enemies of the gods whom Arjuna has served in heaven.
+
+## 1.2.185
+
+### Meaning
+
+“The wise warrior himself told the king how he had killed them. In the presence of the King of Dharma he began to display his weapons.
+
+### Explanation
+
+Arjuna can report the fighting in person now that he is back among his brothers. Yudhishthira is about to see what the weapons can do.
+
+## 1.2.186
+
+### Meaning
+
+“The divine sage Narada stopped Pritha’s son. Then the Pandavas came down again from Gandhamadana.
+
+### Explanation
+
+Narada intervenes as Arjuna begins the display. The form printed at the end of *pratishedha* appears to stand for the conjunction “and.”
+
+## 1.2.187
+
+### Meaning
+
+“In the depths of that tangled forest a mighty lord of serpents, its body as massive as a mountain, seized Bhima.
+
+### Explanation
+
+The serpent is Nahusha, the king mentioned in the account of the Great Serpent in passage 53. Bhima’s own strength cannot free him.
+
+## 1.2.188
+
+### Meaning
+
+“Yudhishthira set him free by answering the serpent’s questions. The noble brothers came back to Kamyaka.
+
+### Explanation
+
+The serpent makes the answers a condition of Bhima’s release. The elder brother secures by his understanding what the younger could not win by force.
+
+## 1.2.189
+
+### Meaning
+
+“Here we are told how Vasudeva came once more to see the Pandavas, those bulls among men, during their stay there.
+
+### Explanation
+
+The epithet following “Pandavas” appears to be the familiar expression *purusharshabha*, a bull among men. The text reads *parusha* where one would expect *purusha*.
+
+## 1.2.190
+
+### Meaning
+
+“All manner of stories were told at the gathering with Markandeya. There the great sage told the story of Prithu, son of Vena.
+
+### Explanation
+
+The arrival of the sage opens a long series of stories within the account of the forest exile. Vainya, the name applied to Prithu, identifies his father.
+
+## 1.2.191
+
+### Meaning
+
+“Then came the conversation of Sarasvati and the noble sage Tarkshya. Immediately after it comes the tale of the fish.
+
+### Explanation
+
+The fish is the one that Manu protects when it is small. It in turn saves him when the flood comes.
+
+## 1.2.192
+
+### Meaning
+
+“The gathering with Markandeya and its ancient lore are recounted, including the tale of Indradyumna and the account of Angiras.
+
+### Explanation
+
+The list returns to the name of the gathering before giving more of its contents. The final words about Angiras appear again in the line that follows.
+
+## 1.2.193
+
+### Meaning
+
+“There is the story of the woman devoted to her husband, and likewise the account of Angiras. Here too is told Draupadi’s conversation with Satyabhama.
+
+### Explanation
+
+The reference to Angiras repeats the preceding passage. Satyabhama, Krishna’s wife, asks Draupadi about her life with the five brothers.
+
+## 1.2.194
+
+### Meaning
+
+“The Pandavas returned to the Dvaita forest. Then came the expedition to the cattle stations, during which the Gandharvas took Suyodhana prisoner.
+
+### Explanation
+
+Suyodhana is another name for Duryodhana. His expedition takes him close to the cousins he sent into exile.
+
+## 1.2.195
+
+### Meaning
+
+“As the Gandharvas carried the fool away, the diademed warrior rescued him. Then, because of a vision of deer that came to the King of Dharma in a dream,
+
+### Explanation
+
+Arjuna rescues Duryodhana, the very man who arranged the games of dice. The dream that follows belongs to Yudhishthira.
+
+## 1.2.196
+
+### Meaning
+
+“they went back to Kamyaka, finest of forests. Here too the story of a Drona of Rice is told at great length.
+
+### Explanation
+
+The dream prompts the move away from the deer’s home. In the title of the next story a *drona* is a measure of grain.
+
+## 1.2.197
+
+### Meaning
+
+“Here too comes the story of Durvasas. Then Jayadratha carried Draupadi away from the hermitage.
+
+### Explanation
+
+The abduction brings Sauti back to an episode he named in passage 55. Here he explains what happened between the abduction and Jayadratha’s release.
+
+## 1.2.198
+
+### Meaning
+
+“Bhima pursued him, swift as the wind. Mighty Bhima left him with five tufts of hair on his head.
+
+### Explanation
+
+The five tufts are a mark of humiliation. Bhima cuts away the rest of Jayadratha’s hair before his release.
+
+## 1.2.199
+
+### Meaning
+
+“Here the story of the Ramayana is told at length, how Rama showed his prowess in battle and slew Ravana.
+
+### Explanation
+
+The account of Rama and Sita follows the rescue of Draupadi. Both tales turn on the abduction of a wife during exile.
+
+## 1.2.200
+
+### Meaning
+
+“Here too is told the story of Savitri. Then Purandara brought Karna to part with his two earrings,
+
+### Explanation
+
+Purandara is Indra. The name means “breaker of strongholds.” The sentence continues with what he gives Karna in exchange.
+
+## 1.2.201
+
+### Meaning
+
+“and, pleased with him, gave him a spear with which he could kill one enemy. Then comes the story of the fire sticks, in which Dharma instructed his son.
+
+### Explanation
+
+The son of Dharma is Yudhishthira. A search for the wooden sticks used to kindle a sacred fire brings him to a meeting with his father.
+
+## 1.2.202
+
+### Meaning
+
+“Having received their boons, the Pandavas headed west. Thus ends the account of the third book, the Aranyaka.
+
+### Explanation
+
+The brothers are preparing for the year they must spend unrecognised. Their journey west leads them towards the kingdom of Virata.
+
+## 1.2.203
+
+### Meaning
+
+“The count given for this book is two hundred chapters and sixty-nine more.
+
+### Explanation
+
+Sauti counts 269 chapters in the Forest Book. The Sanskrit edition used for this reader divides the same book into 315 chapters.
+
+## 1.2.204
+
+### Meaning
+
+“Eleven thousand verses, six hundred more and another sixty-four are reckoned in this book.”
+
+### Explanation
+
+The total is 11,664 shlokas. This completes Sauti’s count for the third book before he turns to the year the Pandavas spend in Virata’s city.
+
+## 1.2.205
+
+### Meaning
+
+“Now hear about the long Book of Virata. On reaching Virata’s city the Pandavas found a great shami tree in the cremation ground
+
+### Explanation
+
+The brothers have to spend a year in disguise. A tree outside the city offers a place to hide the weapons that would give them away.
+
+## 1.2.206
+
+### Meaning
+
+“and, seeing it, stowed their weapons there. The book tells how they entered the city and lived there in disguise.
+
+### Explanation
+
+Two places must remain separate for the plan to work. The men can enter the city once their weapons are out of sight.
+
+## 1.2.207
+
+### Meaning
+
+“Here Vrikodara killed the wicked Kichaka, who had lost his head with desire and was pursuing the princess of Panchala.
+
+### Explanation
+
+The princess is Draupadi. Bhima, here called Vrikodara, has to protect her while both are passing as servants at court.
+
+## 1.2.208
+
+### Meaning
+
+“King Duryodhana’s skilled spies went out in every direction in search of the Pandavas.
+
+### Explanation
+
+Duryodhana has an interest in discovering the brothers before the year runs out. Exposure would send them back into exile.
+
+## 1.2.209
+
+### Meaning
+
+“Yet they obtained no news of the great-hearted Pandavas. The Trigartas were the first to carry off Virata’s cattle.
+
+### Explanation
+
+The account distinguishes two raids on Virata’s herds. The first draws the king himself into the field.
+
+## 1.2.210
+
+### Meaning
+
+“Virata fought them in a tremendous battle that made the hair stand on end. Bhimasena rescued him as they were carrying him away.
+
+### Explanation
+
+The raiders have taken the king as well as his cattle. Bhima frees the man first.
+
+## 1.2.211
+
+### Meaning
+
+“The Pandavas recovered Virata’s herds as well. Immediately afterwards the Kurus seized his cattle.
+
+### Explanation
+
+With the king away fighting the Trigartas, the Kurus strike at another part of his territory.
+
+## 1.2.212
+
+### Meaning
+
+“Here Pritha’s son defeated the Kurus all together in battle. By his valour the crowned warrior brought the herd back.
+
+### Explanation
+
+Both titles name Arjuna. He has to face the Kuru warriors together to recover the cattle taken in the second raid.
+
+## 1.2.213
+
+### Meaning
+
+“Virata gave Uttara to the crowned warrior as his daughter-in-law, choosing as her husband Abhimanyu, Subhadra’s son, the slayer of enemies.
+
+### Explanation
+
+The word for daughter-in-law settles the relationship. Arjuna becomes Uttara’s father-in-law through her marriage to his son.
+
+## 1.2.214
+
+### Meaning
+
+“So I have described the great fourth book, the Book of Virata. Here too the supreme sage counted the chapters,
+
+### Explanation
+
+The sage is Vyasa. Sauti passes from the marriage that ends the story to Vyasa’s reckoning of its length.
+
+## 1.2.215
+
+### Meaning
+
+“sixty-seven in all. Hear from me the number of verses too. Two thousand verses and exactly fifty more
+
+### Explanation
+
+Sauti gives 67 chapters and 2,050 shlokas. The Sanskrit text in this reader divides the Book of Virata into 78 chapters.
+
+## 1.2.216
+
+### Meaning
+
+“were recited in this book by the great sage who knew the Vedas. The listener should know the next book, the Book of Preparations, as the fifth.
+
+### Explanation
+
+The preparations include attempts to secure allies for war and attempts to negotiate a settlement.
+
+## 1.2.217
+
+### Meaning
+
+“When the Pandavas had settled at Upaplavya, Duryodhana and Arjuna both approached Vasudeva’s son, each eager for victory.
+
+### Explanation
+
+The two rivals have come to ask the same man, Krishna, to take their side.
+
+## 1.2.218
+
+### Meaning
+
+“‘Sir, you ought to help us in this battle.’ When they had made this request, wise Krishna said,
+
+### Explanation
+
+The Sanskrit pronoun for ‘us’ refers to two people. Sauti compresses the rivals’ separate claims into a single request.
+
+## 1.2.219
+
+### Meaning
+
+“‘You two foremost of men, I can give you myself as a counsellor who will take no part in the fighting, or a whole akshauhini of troops. Which shall I give to whom?’
+
+### Explanation
+
+An akshauhini is the full army counted earlier in this chapter. Krishna offers his own counsel separately from the armed force at his disposal.
+
+## 1.2.220
+
+### Meaning
+
+“Dull-witted Duryodhana, with his poor judgement, chose the troops. Dhananjaya chose Krishna as his adviser, though he would not fight.
+
+### Explanation
+
+The Sanskrit has irregular spellings of Krishna’s name and the word for abstaining from combat. The two alternatives in Krishna’s question make Arjuna’s choice clear.
+
+## 1.2.221
+
+### Meaning
+
+“While the king of Madra was on his way to the Pandavas, Suyodhana tricked him with gifts on the road itself.
+
+### Explanation
+
+Suyodhana is Duryodhana. He arranges hospitality for Shalya before Shalya learns who his host is. A stray syllable after ‘king of Madra’ leaves the wording rough.
+
+## 1.2.222
+
+### Meaning
+
+“When the king offered him a boon, Suyodhana asked, ‘Give me your aid.’ Shalya promised him his help and continued on his way to the Pandavas.
+
+### Explanation
+
+The gifts have won Duryodhana a promise of military help from a king travelling to join the other side.
+
+## 1.2.223
+
+### Meaning
+
+“Here the king told the story of Indra’s victory to give them comfort. The Pandavas sent a priest to the Kauravas.
+
+### Explanation
+
+Shalya tells the brothers how even Indra endured misfortune before winning through. The priest carries their case to the Kuru court.
+
+## 1.2.224
+
+### Meaning
+
+“Then comes the message of Vichitravirya’s son, once he had heard the priest, and again Indra’s victory and the priest’s journey.
+
+### Explanation
+
+The Sanskrit repeats the two episodes just named. The connection of ‘having received’ with the priest and the king’s message is uncertain. Vichitravirya’s son is Dhritarashtra.
+
+## 1.2.225
+
+### Meaning
+
+“Here the mighty king Dhritarashtra, desiring peace, sent Sanjaya as his envoy to the Pandavas.
+
+### Explanation
+
+Sanjaya now travels in the opposite direction from the Pandavas’ priest. Each court has sent a man who can speak for it.
+
+## 1.2.226
+
+### Meaning
+
+“On hearing of the Pandavas with Vasudeva’s son at their head, Dhritarashtra lay awake with anxiety.
+
+### Explanation
+
+The king must wait until the assembly meets to hear Sanjaya’s full report. Two conversations fill the night.
+
+## 1.2.227
+
+### Meaning
+
+“Vidura gave the intelligent king Dhritarashtra much sound advice on a variety of matters.
+
+### Explanation
+
+The king’s sleeplessness gives Vidura the opportunity to speak to him about the duties of a ruler.
+
+## 1.2.228
+
+### Meaning
+
+“Sanatsujata too gave the king, tormented in mind and overcome with grief, the highest teaching about the self.
+
+### Explanation
+
+The question facing Dhritarashtra reaches beyond the fate of his kingdom. Sanatsujata speaks to him about death and what can escape it.
+
+## 1.2.229
+
+### Meaning
+
+“At dawn, O lord, Sanjaya told the royal assembly that Vasudeva’s son and Arjuna were of one mind.
+
+### Explanation
+
+The word for their unity can mean that the two are one in their very being. Sanjaya describes the bond between the men the Kurus would have to face.
+
+## 1.2.230
+
+### Meaning
+
+“Moved by compassion and eager for an agreement, wise Krishna came in person to the city named after the elephant to make peace.
+
+### Explanation
+
+The city is Hastinapura. The word after ‘came’ is unclear in the Sanskrit. Krishna’s aim is stated again in the following line.
+
+## 1.2.231
+
+### Meaning
+
+“King Duryodhana rebuffed Krishna when he appealed for peace in the interests of both sides.
+
+### Explanation
+
+Krishna presents peace as a benefit to the Kurus themselves. Duryodhana refuses the appeal.
+
+## 1.2.232
+
+### Meaning
+
+“Here too is told the story of Dambhodbhava, and here the great-hearted Matali searches for a bridegroom.
+
+### Explanation
+
+Dambhodbhava is a king who went looking for a match in battle. Matali, Indra’s charioteer, seeks a husband for his daughter.
+
+## 1.2.233
+
+### Meaning
+
+“The life of the great sage Galava is told here too, and so is the counsel Vidula gave her son.
+
+### Explanation
+
+Galava must find a way to pay his teacher. Vidula must persuade a defeated son to take up arms again.
+
+## 1.2.234
+
+### Meaning
+
+“Learning of the wicked plot laid by Karna, Duryodhana and the others, Krishna showed the kings his mastery of yoga.
+
+### Explanation
+
+The plotters plan to seize Krishna. The unusual spelling in the Sanskrit appears to refer to the power he displays before the assembled kings.
+
+## 1.2.235
+
+### Meaning
+
+“Krishna took Karna up into his chariot and tried to win him over in private. Proud of his valour, Karna turned him down.
+
+### Explanation
+
+The exchange moves from the royal assembly to a chariot where Krishna can speak to Karna about his birth and his ties to the Pandavas.
+
+## 1.2.236
+
+### Meaning
+
+“On his return from Hastinapura to Upaplavya, Hari, subduer of enemies, told the Pandavas everything just as it had happened.
+
+### Explanation
+
+Hari is Krishna. The brothers have waited at Upaplavya for the outcome of his mission.
+
+## 1.2.237
+
+### Meaning
+
+“Those scourges of their foes heard what he said, took counsel on the best course and made everything ready for war.
+
+### Explanation
+
+The Pandavas decide to mobilise after hearing Krishna’s own account of the negotiations.
+
+## 1.2.238
+
+### Meaning
+
+“Then men, horses, chariots and elephants marched out of the city of Hastinapura for battle. The forces were counted.
+
+### Explanation
+
+The four divisions of the army that Sauti counted at the start of the chapter now take the field.
+
+## 1.2.239
+
+### Meaning
+
+“With the great battle due to begin the next day, the king sent Uluka to the Pandavas as his envoy.
+
+### Explanation
+
+Duryodhana sends his last message to the opposing camp on the eve of battle. Uluka has to deliver his challenges to the warriors in person.
+
+## 1.2.240
+
+### Meaning
+
+“Here the chariot warriors and the great chariot warriors are ranked, and the story of Amba is told. This fifth book of the Bharata, so full of events,
+
+### Explanation
+
+The ranks measure what a warrior can do in battle. Amba’s story explains why Bhishma draws a line at fighting one particular opponent, Shikhandin.
+
+## 1.2.241
+
+### Meaning
+
+“in which peace talks mingle with hostilities, is called the Book of Preparations. The great sage gave its length as a hundred chapters and eighty-six more.
+
+### Explanation
+
+Sauti counts 186 chapters. The Sanskrit edition used for this reader has 196 chapters in the fifth book.
+
+## 1.2.242
+
+### Meaning
+
+“The great-souled sage recited six thousand verses, as many hundreds and another ninety-eight.
+
+### Explanation
+
+The hundreds take their number from the six thousands. Adding the remaining ninety-eight brings the count to 6,698 verses.
+
+## 1.2.243
+
+### Meaning
+
+“That was the work of noble-minded Vyasa in this book, O sages rich in austerities. Next they tell the Book of Bhishma, with its many themes.
+
+### Explanation
+
+The sixth book takes its name from the first commander of the Kuru army. Its opening survey reaches far beyond the battlefield.
+
+## 1.2.244
+
+### Meaning
+
+“Here Sanjaya described the formation of the great land of Jambu. Here Yudhishthira’s army fell into utter despair.
+
+### Explanation
+
+Sanjaya describes the lands of the world to Dhritarashtra. His account then brings the king back to the spirits of the troops on the field.
+
+## 1.2.245
+
+### Meaning
+
+“A terrible, merciless battle raged for ten days. Here wise Krishna, son of Vasudeva, dispelled the despondency of Pritha’s son,
+
+### Explanation
+
+The ten days cover Bhishma’s command. Sauti singles out the crisis that overcame Arjuna when he saw his own kin facing him in battle.
+
+## 1.2.246
+
+### Meaning
+
+“born of bewilderment, with arguments that showed the way to liberation. Then Adhokshaja, intent on Yudhishthira’s welfare, took in the scene and at once
+
+### Explanation
+
+The teaching on liberation is the Bhagavad Gita. Sauti moves straight from Krishna’s instruction of Arjuna to an episode later in the fighting. Adhokshaja is a name of Krishna.
+
+## 1.2.247
+
+### Meaning
+
+“leapt down from the chariot. Noble-minded Krishna himself, whip in hand and utterly fearless, rushed forward to kill Bhishma.
+
+### Explanation
+
+Krishna still has the charioteer’s whip in his hand as he leaves his place at the reins and runs at the Kuru commander.
+
+## 1.2.248
+
+### Meaning
+
+“Here Krishna lashed the son of Pandu with his words in battle, that wielder of the Gandiva bow, the finest of all who bear arms.
+
+### Explanation
+
+The word for the whip in Krishna’s hand returns in the image of his words striking Arjuna.
+
+## 1.2.249
+
+### Meaning
+
+“Putting Shikhandin in front of him, Pritha’s son, the mighty archer, struck Bhishma again and again with sharp arrows and brought him down from his chariot.
+
+### Explanation
+
+Arjuna takes advantage of Bhishma’s refusal to fight Shikhandin. The arrows that bring the commander down come from Arjuna.
+
+## 1.2.250
+
+### Meaning
+
+“Here Bhishma came to lie on a bed of arrows. Thus I have described the great sixth book of the Bharata.
+
+### Explanation
+
+The arrows in Bhishma’s body hold him above the ground. His fall ends his command, though he is still alive.
+
+## 1.2.251
+
+### Meaning
+
+“The count is a hundred chapters and seventeen more. The verses number five thousand, eight hundred
+
+### Explanation
+
+Sauti gives the sixth book 117 chapters. The edition used for this reader divides it into 122.
+
+## 1.2.252
+
+### Meaning
+
+“and eighty-four. These are the verses recited in this book and counted by Vyasa, who knew the Vedas, in the Book of Bhishma.
+
+### Explanation
+
+The eighty-four verses complete the count of 5,884 shlokas for the period of Bhishma’s command.
+
+## 1.2.253
+
+### Meaning
+
+“Then comes the Book of Drona, rich in incident and variety. Here the mighty teacher was anointed commander of the army
+
+### Explanation
+
+Drona trained princes on both sides in the use of arms. He now takes over the Kuru command from Bhishma.
+
+## 1.2.254
+
+### Meaning
+
+“and, to please Duryodhana, that master of mighty weapons promised to capture the wise son of Pandu, the king of dharma.
+
+### Explanation
+
+Duryodhana wants Yudhishthira taken alive. Drona must find a way to reach him while Arjuna is away.
+
+## 1.2.255
+
+### Meaning
+
+“Here the warriors who had sworn an oath together drew Pritha’s son away from the battlefield. Here the great king Bhagadatta, a match for Indra in battle,
+
+### Explanation
+
+The oath-bound warriors are called the Samshaptakas. Their challenge draws Arjuna away from the force protecting his brother.
+
+## 1.2.256
+
+### Meaning
+
+“was laid low by the crowned archer along with his elephant Supratika. Here many great chariot warriors killed Abhimanyu fighting alone,
+
+### Explanation
+
+The crowned archer is Arjuna. After his victory over the elephant and its rider, the account turns to his son’s death at the hands of many men.
+
+## 1.2.257
+
+### Meaning
+
+“a brave boy who had yet to reach manhood. Jayadratha was at their head. When Abhimanyu was killed, Pritha’s son flew into a rage. In battle
+
+### Explanation
+
+Jayadratha blocks the other Pandavas from following Abhimanyu into the enemy formation. Arjuna holds him responsible for leaving his son isolated.
+
+## 1.2.258
+
+### Meaning
+
+“he cut down seven akshauhinis and killed King Jayadratha. Here mighty-armed Bhima and Satyaki, the great chariot warrior,
+
+### Explanation
+
+An akshauhini includes chariots, elephants, horses and infantry. Sauti measures Arjuna’s vengeance for Abhimanyu in entire armies.
+
+## 1.2.259
+
+### Meaning
+
+“entered the army of the Bharatas, which even the gods could scarcely assail, on King Yudhishthira’s orders to search for Pritha’s son.
+
+### Explanation
+
+The Bharatas here are the Kurus. The search for Arjuna takes two more of Yudhishthira’s foremost warriors into the enemy ranks.
+
+## 1.2.260
+
+### Meaning
+
+“The last of the oath-bound warriors were wiped out in battle. Nine crores of those valiant, great-hearted warriors
+
+### Explanation
+
+A crore is ten million. The figure of ninety million here far exceeds the earlier reckoning of the two armies together. Both figures stand in the account.
+
+## 1.2.261
+
+### Meaning
+
+“were sent to Yama’s house by the crowned archer when he went out against them. Sons of Dhritarashtra, warriors who fought with stones,
+
+### Explanation
+
+Yama’s house is the abode of the dead. A longer list of the men who died during Drona’s command begins here and continues over the next two passages.
+
+## 1.2.262
+
+### Meaning
+
+“the Narayana cowherds, skilled in all manner of fighting, Alambusha, Shrutayus and mighty Jalasandha,
+
+### Explanation
+
+The Narayanas are the troops Krishna made available to Duryodhana when Arjuna chose Krishna himself.
+
+## 1.2.263
+
+### Meaning
+
+“Somadatta’s son, Virata, Drupada the great chariot warrior, Ghatotkacha and others all met their deaths in the Book of Drona.
+
+### Explanation
+
+The list embraces both armies. Virata had sheltered the Pandavas in disguise, Drupada was Draupadi’s father and Ghatotkacha was Bhima’s son.
+
+## 1.2.264
+
+### Meaning
+
+“Here too, when Drona fell in battle, Ashvatthaman in his fury brought forth the terrible weapon of Narayana.
+
+### Explanation
+
+Drona’s son Ashvatthaman avenges his father by turning a divine weapon against the Pandava army.
+
+## 1.2.265
+
+### Meaning
+
+“Here are recounted the weapon of Agni, the supreme greatness of Rudra, the coming of Vyasa and the greatness of Krishna and Arjuna.
+
+### Explanation
+
+The weapon of Fire follows the weapon of Narayana. Vyasa appears to explain the powers at work in the fighting.
+
+## 1.2.266
+
+### Meaning
+
+“So I have described the great seventh book of the Bharata, in which most of those rulers of the earth met their deaths,
+
+### Explanation
+
+The sentence runs on to identify the kings Sauti has in mind. The succession of names has shown how many leaders fell on both sides.
+
+## 1.2.267
+
+### Meaning
+
+“the heroes, foremost among men, named in the Book of Drona. A hundred chapters and seventy more are given here.
+
+### Explanation
+
+The count is 170 chapters. In the Sanskrit edition used for this reader the seventh book has 203 chapters.
+
+## 1.2.268
+
+### Meaning
+
+“The seer of truth counted eight thousand verses here, nine hundred more and another nine.
+
+### Explanation
+
+Sauti’s total of 8,909 verses exceeds his figure for the ten days of Bhishma’s command.
+
+## 1.2.269
+
+### Meaning
+
+“Such was the reckoning that Parashara’s son made among the sages after careful thought in the Book of Drona. Next comes the most wondrous Book of Karna.
+
+### Explanation
+
+Parashara’s son is Vyasa, to whom Sauti attributes the reckoning. Karna succeeds Drona in command of the Kuru army.
+
+## 1.2.270
+
+### Meaning
+
+“Here the wise king of Madra is appointed charioteer, and the ancient story of the destruction of the Triple City is told.
+
+### Explanation
+
+Shalya is to drive Karna’s chariot. The example of Brahma driving Shiva’s chariot against the three cities helps persuade him. The adjective rendered ‘ancient’ has an irregular spelling.
+
+## 1.2.271
+
+### Meaning
+
+“Here Karna and Shalya traded harsh words as they set out. In that very exchange comes the tale of the swan and the crow, full of reproach.
+
+### Explanation
+
+Shalya tells of a crow so proud of its tricks in flight that it challenges a swan to cross the sea. Karna is meant to recognise himself in the crow.
+
+## 1.2.272
+
+### Meaning
+
+“Great-hearted Ashvatthaman killed the Pandya king. Then came the deaths of Dandasena and Danda.
+
+### Explanation
+
+Sauti identifies the Pandya king by the people he rules. He names the two other men without specifying who killed them.
+
+## 1.2.273
+
+### Meaning
+
+“Here, as all the archers looked on, Karna put the life of Yudhishthira, the king of dharma, in peril in a duel between their chariots.
+
+### Explanation
+
+The Sanskrit word for doubt or uncertainty conveys the danger to Yudhishthira. For a time it is uncertain whether he will survive the duel.
+
+## 1.2.274
+
+### Meaning
+
+“Yudhishthira and the crowned archer turned on each other in anger. Here too it is told how Madhava calmed Arjuna.
+
+### Explanation
+
+The quarrel between the brothers follows Yudhishthira’s encounter with Karna. Krishna, called Madhava here, has to prevent Arjuna from attacking his elder brother.
+
+## 1.2.275
+
+### Meaning
+
+“Here in battle Vrikodara tore open Duhshasana’s chest and drank his blood, fulfilling the vow he had made.
+
+### Explanation
+
+Bhima made the vow in the Kuru assembly when Duhshasana dragged Draupadi before the men who had played at dice.
+
+## 1.2.276
+
+### Meaning
+
+“Here Pritha’s son killed the great warrior Karna in a chariot duel. Those who study the Bharata designate this as the eighth book.
+
+### Explanation
+
+Arjuna’s duel with Karna ends the command that began with the appointment of Shalya as Karna’s charioteer.
+
+## 1.2.277
+
+### Meaning
+
+“The Book of Karna is said to contain sixty-nine chapters. Four thousand verses, nine hundred
+
+### Explanation
+
+The tally here is 69 chapters. The Sanskrit text in this reader divides the Book of Karna into 98 chapters.
+
+## 1.2.278
+
+### Meaning
+
+“and another sixty-four are recited in this book. Next comes the Book of Shalya, with its many themes.
+
+### Explanation
+
+Sauti’s figure for the eighth book comes to 4,964 verses. Shalya now moves from Karna’s chariot to the command of the army.
+
+## 1.2.279
+
+### Meaning
+
+“With the chief warriors of the army dead, the lord of Madra took command. Here are the story of Kumara and the rite of his consecration.
+
+### Explanation
+
+The book brings together two appointments to command. Shalya leads the Kuru army and Kumara, also called Skanda, is anointed to lead the gods.
+
+## 1.2.280
+
+### Meaning
+
+“The battles that followed are told one by one. The Book of Shalya recounts the destruction of the foremost Kurus.
+
+### Explanation
+
+Sauti has come to the last day of the fighting between the two armies. The account narrows to the deaths of individual leaders.
+
+## 1.2.281
+
+### Meaning
+
+“Here Shalya died at the hands of the great-hearted king of dharma, and here Sahadeva killed Shakuni in battle.
+
+### Explanation
+
+Yudhishthira kills the Kuru commander. Sahadeva kills the man who played the dice that cost Yudhishthira his kingdom.
+
+## 1.2.282
+
+### Meaning
+
+“When most of the army had been killed and only a handful remained, Suyodhana entered a lake, stilled its waters and stayed there.
+
+### Explanation
+
+Suyodhana is Duryodhana. He has survived the destruction of his army and found a hiding place beneath the surface of the water.
+
+## 1.2.283
+
+### Meaning
+
+“Hunters brought Bhima word of him there. At the taunts the wise king of dharma flung at him,
+
+### Explanation
+
+The hunters discover where Duryodhana has gone. Once the Pandavas reach the lake, Yudhishthira has to persuade him to come out.
+
+## 1.2.284
+
+### Meaning
+
+“Dhritarashtra’s son, who could never let an insult pass, rose from the lake. Here he fought Bhima with the mace.
+
+### Explanation
+
+Yudhishthira’s words bring Duryodhana out into the open. Of the five brothers it is Bhima who meets him in single combat.
+
+## 1.2.285
+
+### Meaning
+
+“Rama’s arrival as they gathered for the fight is remembered here, and the holiness of the places of pilgrimage along the Sarasvati is celebrated.
+
+### Explanation
+
+Rama here is Balarama, teacher of both men in mace fighting. He arrives after a pilgrimage that takes him along the Sarasvati.
+
+## 1.2.286
+
+### Meaning
+
+“Here too is told the fierce fight with maces between King Duryodhana and Bhima.
+
+### Explanation
+
+The two pupils now fight under their teacher’s eyes. The rules of a mace duel limit where a fighter may strike.
+
+## 1.2.287
+
+### Meaning
+
+“Swinging his mace with terrible speed, Bhima broke both the king’s thighs with one mighty blow. This wondrous book, rich in meaning, is reckoned the ninth.
+
+### Explanation
+
+Bhima strikes below the waist. The blow fulfils his vow against Duryodhana and leaves the Kuru king unable to stand.
+
+## 1.2.288
+
+### Meaning
+
+“Fifty-nine chapters, full of events, are counted in this book. Here is the number of verses.
+
+### Explanation
+
+The numeral has a damaged consonant. Reading it as ‘one short of sixty’ gives 59 chapters. The Sanskrit edition used for this reader has 65.
+
+## 1.2.289
+
+### Meaning
+
+“Three thousand verses and another two hundred and twenty were composed by the sage who keeps the fame of the Kurus alive.
+
+### Explanation
+
+The 3,220 verses carry the story as far as Duryodhana’s defeat. Vyasa preserves the memory of the family even as he recounts its destruction.
+
+## 1.2.290
+
+### Meaning
+
+“Next I shall tell the terrible Book of the Night Attack. Here King Duryodhana, so quick to resent an insult, lay with his thighs broken.
+
+### Explanation
+
+The Sanskrit title *Sauptika* names the victims by the state in which the attackers find them. They are asleep.
+
+## 1.2.291
+
+### Meaning
+
+“When the sons of Pritha had gone, three chariot warriors came at dusk to the blood-soaked king. They were Kritavarman, Kripa and Drona’s son.
+
+### Explanation
+
+The three men are survivors of the Kuru army. Drona’s son is Ashvatthaman, who takes the lead in the night attack.
+
+## 1.2.292
+
+### Meaning
+
+“They came together and found him fallen on the ground in the midst of the battlefield. Here Drona’s son, the great chariot warrior, took a vow in unrelenting anger.
+
+### Explanation
+
+Duryodhana is still alive to hear the promise Ashvatthaman makes beside him.
+
+## 1.2.293
+
+### Meaning
+
+“‘I will not take off my armour until I have killed all the Panchalas with Dhrishtadyumna at their head, and the Pandavas with their counsellors.’
+
+### Explanation
+
+Dhrishtadyumna killed Drona. Ashvatthaman puts his father’s killer at the head of a much longer list of intended victims.
+
+## 1.2.294
+
+### Meaning
+
+“After he had said this to the king, the three chariot warriors withdrew. At sunset they reached a great forest.
+
+### Explanation
+
+The men leave Duryodhana on the battlefield. In the forest Ashvatthaman sees a way to carry out his vow.
+
+## 1.2.295
+
+### Meaning
+
+“There they settled beneath a great banyan tree. That night, after seeing an owl kill many crows,
+
+### Explanation
+
+The crows are roosting in the tree. A single owl can kill many birds because it strikes while they sleep.
+
+## 1.2.296
+
+### Meaning
+
+“Drona’s son, seized with rage at the memory of his father’s death, set his mind on killing the Panchalas in their sleep.
+
+### Explanation
+
+The vow named the victims. Watching the owl has given Ashvatthaman his plan of attack.
+
+## 1.2.297
+
+### Meaning
+
+“At the camp gate he saw a rakshasa standing across the entrance. Its form was so terrible that he could scarcely bear to look at it.
+
+### Explanation
+
+The last two words are damaged. The fuller account at 10.6.3 describes a huge being standing across the gateway. That description guides the reading here.
+
+## 1.2.298
+
+### Meaning
+
+“Seeing the creature render his weapons useless, Drona’s son hastened to win the favour of Rudra of the strange eyes.
+
+### Explanation
+
+The being at the entrance can stop everything Ashvatthaman hurls at it. He turns to worship to gain passage into the camp.
+
+## 1.2.299
+
+### Meaning
+
+“That night the Panchalas with Dhrishtadyumna at their head, their attendants and the sons of Draupadi all slept without a thought of danger.
+
+### Explanation
+
+The men in the camp think themselves safe after their victory. Sauti names Draupadi’s sons separately from the Panchala troops.
+
+## 1.2.300
+
+### Meaning
+
+“Together with Kritavarman and Kripa he slaughtered them all. The five sons of Pritha escaped by relying on Krishna’s strength,
+
+### Explanation
+
+The brothers survive the attack that kills their sons. Earlier Krishna had advised them to spend the night outside the camp.
+
+## 1.2.301
+
+### Meaning
+
+“as did Satyaki, the great archer. The rest met their deaths. Here the news that Drona’s son had killed the sleeping Panchalas
+
+### Explanation
+
+Satyaki escaped with Krishna and the Pandavas. The next passage identifies the man who survived to bring them the news.
+
+## 1.2.302
+
+### Meaning
+
+“was brought to the Pandavas by Dhrishtadyumna’s charioteer. Draupadi, grieving for her sons and stricken by the deaths of her father and brothers,
+
+### Explanation
+
+Drupada had fallen earlier in the war. The massacre in the camp has now taken Draupadi’s sons and her brother Dhrishtadyumna as well.
+
+## 1.2.303
+
+### Meaning
+
+“sat down before her husbands, resolved to fast. At Draupadi’s words, Bhima, terrible in his might,
+
+### Explanation
+
+Draupadi makes her refusal of food a demand for action. Bhima is the first of the brothers to set out in pursuit.
+
+## 1.2.304
+
+### Meaning
+
+“eager to do what would please her, took up his mace. In a fury the powerful warrior ran after the descendant of Bharadvaja, his teacher’s son.
+
+### Explanation
+
+Bhima is hunting Ashvatthaman. Calling his quarry the son of his teacher recalls the old tie between the pursuer and the man he pursues.
+
+## 1.2.305
+
+### Meaning
+
+“Here Drona’s son, afraid of Bhimasena and driven by fate, let loose a weapon in anger, crying, ‘Let no Pandava remain!’
+
+### Explanation
+
+The verb for releasing the weapon has a damaged spelling. The cry directs the weapon against the whole family, far beyond the man coming after him.
+
+## 1.2.306
+
+### Meaning
+
+“‘Let it not be so!’ said Krishna, countering his words. Here Phalguna checked that weapon with a weapon of his own.
+
+### Explanation
+
+The verse pairs two responses. Krishna answers Ashvatthaman’s utterance with his own words and Arjuna answers the weapon with another weapon.
+
+## 1.2.307
+
+### Meaning
+
+“When the malicious intent of wicked Drona’s son became clear, curses followed, provoked by what passed between Drona’s son, Dvaipayana and the others.
+
+### Explanation
+
+The summary leaves the speakers of the curses uncertain. In the fuller account Krishna condemns Ashvatthaman to wander alone for three thousand years and Vyasa, also called Dvaipayana, confirms his words.
+
+## 1.2.308
+
+### Meaning
+
+“Then the Pandavas took the jewel from Drona’s son, the great chariot warrior, and gave it in triumph and delight to Draupadi.
+
+### Explanation
+
+The jewel came from Ashvatthaman’s head. It gives Draupadi visible proof that her husbands have overcome the man who killed her sons.
+
+## 1.2.309
+
+### Meaning
+
+“So I have told the tenth book, the Book of the Night Attack. The great-souled sage recited eighteen chapters in this book.
+
+### Explanation
+
+The count of eighteen chapters agrees with the division of the tenth book in the Sanskrit edition used here.
+
+## 1.2.310
+
+### Meaning
+
+“By count, eight hundred verses were told here and another seventy recited by the sage who speaks of brahman.”
+
+### Explanation
+
+The tally of 870 verses brings the Book of the Night Attack to a close. The next book follows the women who mourn the dead.
+
 ## Sources
 
-1. [Sanskrit Wikisource contributors, Mahabharata, Adi Parva, chapter 2, Sanskrit text and notes](https://sa.wikisource.org/w/index.php?oldid=54070). Original English translation and notes for passages 1.2.1–1.2.100 of this reader, adapted from the Sanskrit under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+1. [Sanskrit Wikisource contributors, Mahabharata, Adi Parva, chapter 2, Sanskrit text and notes](https://sa.wikisource.org/w/index.php?oldid=54070). Original English translation and notes for passages 1.2.1–1.2.310 of this reader, adapted from the Sanskrit under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

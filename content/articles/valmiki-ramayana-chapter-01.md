@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — From Valmiki’s First Verse to Vishvamitra’s Duel with Vasishtha"
-excerpt: "Kusha and Lava sing of Rama’s first journey with Vishvamitra. In Mithila, Shatananda tells Rama how a king’s quarrel over the cow Shabala led him to seek the rank of a Brahmin."
+title: "Valmiki Ramayana — From Valmiki’s First Verse to Vishvamitra’s Recognition as a Brahmarshi"
+excerpt: "Kusha and Lava sing of Rama’s journey to Mithila. There Shatananda tells how Vishvamitra sent Trishanku into the sky, saved Shunahshepa and won recognition as a Brahmin seer from his old rival Vasishtha."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 1697
+publishedThroughVerse: 1937
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
@@ -30,7 +30,11 @@ Vishvamitra tells how King Sagara’s sixty thousand sons searched for a stolen 
 
 Shiva receives the Ganga on his head, and Bhagiratha leads her to the ashes of Sagara’s sons. Across the river, on the way to Vishala, Vishvamitra tells of the churning of the ocean, the struggle between the sons of Diti and Aditi and the birth of the Maruts. Near Mithila, Rama asks why Gautama’s hermitage stands empty. The sage tells him what happened to Indra and Ahalya there. [1]
 
-Ahalya welcomes the princes and is reunited with Gautama. At Janaka’s sacrifice in Mithila, their son Shatananda asks about the reunion and tells Rama the story of his guide. As a king, Vishvamitra tried to take the wish-granting cow Shabala from Vasishtha. After losing his army and a hundred sons, he won divine weapons from Shiva. Vasishtha met them all with a single staff. This translation covers Bala Kanda 1.1.1–1.56.24, entries 1.1–1.1697 in this reader. [1]
+Ahalya welcomes the princes and is reunited with Gautama. At Janaka’s sacrifice in Mithila, their son Shatananda asks about the reunion and tells Rama the story of his guide. As a king, Vishvamitra tried to take the wish-granting cow Shabala from Vasishtha. After losing his army and a hundred sons, he won divine weapons from Shiva. Vasishtha met them all with a single staff. [1]
+
+Shatananda tells how Vishvamitra sought the standing of a Brahmin. The sage raised Trishanku bodily towards heaven and taught Shunahshepa what to sing when bound to the sacrificial post. After his encounters with Menaka and Rambha, he undertook a vow of silence. At last Vasishtha himself called him a Brahmarshi. [1]
+
+The Sanskrit here places Trishanku’s request after the reply. To follow the events in order, read entries 1.1722–1.1743, then 1.1698–1.1721, and continue at 1.1744. This translation covers Bala Kanda 1.1.1–1.65.40, entries 1.1–1.1937 in this reader. [1]
 
 ## 1.1
 
@@ -17002,7 +17006,2407 @@ The repeated word *bala*, strength, marks the change in the king’s judgement. 
 
 Vishvamitra’s first penance won him weapons. He now names *brahmatva*, the state of being a Brahmin, as the aim of his next austerity.
 
+## 1.1698
+
+### Meaning
+
+“Then, Rama, when the sage’s hundred sons heard Trishanku’s words, they answered the king in anger.
+
+### Explanation
+
+The local Sanskrit puts the reply before the request. For the sequence of events, read 1.1722–1.1743 first, then 1.1698–1.1721, then 1.1744. *Krodhasamanvitam* can also describe the words heard.
+
+## 1.1699
+
+### Meaning
+
+“‘You fool, your teacher, who speaks the truth, has refused you. How could you pass him over and go to another branch of his family?
+
+### Explanation
+
+Vasishtha’s sons question the king’s right to approach them independently.
+
+## 1.1700
+
+### Meaning
+
+“‘For every Ikshvaku the family priest is the highest authority. No one can disregard the word of a man who speaks the truth.
+
+### Explanation
+
+The sons turn the king’s own argument in 1.1743 against him.
+
+## 1.1701
+
+### Meaning
+
+“‘The venerable sage Vasishtha said, “Impossible.” Are we in any position to undertake that sacrifice?
+
+### Explanation
+
+The sons expect a negative answer to the question in the second half.
+
+## 1.1702
+
+### Meaning
+
+“‘You are a child, best of men. Go back to your city. Why, king, the venerable sage could officiate for all three worlds.
+
+### Explanation
+
+They take the refusal as a judgement coming from a fully competent priest.
+
+## 1.1703
+
+### Meaning
+
+“‘How could we show him such disrespect?’ When the king heard these words of theirs, the very syllables tumbling out in anger,
+
+### Explanation
+
+The anger can be heard in the way the sons pronounce the words.
+
+## 1.1704
+
+### Meaning
+
+he in turn said to them, ‘The venerable sage has refused me and so have my teacher’s sons.
+
+### Explanation
+
+Trishanku now treats both refusals as final.
+
+## 1.1705
+
+### Meaning
+
+“‘I shall seek help elsewhere. Fare well, you whose wealth is penance.’ When the sage’s sons heard that speech with its dreadful implication,
+
+### Explanation
+
+The king’s parting blessing comes just before the sons’ curse.
+
+## 1.1706
+
+### Meaning
+
+in a fury they cursed him. ‘You will become a Chandala!’ With that each of those great souls went into his own hermitage.
+
+### Explanation
+
+The curse assigns the king the status of a Chandala, an outcaste.
+
+## 1.1707
+
+### Meaning
+
+“When the night had passed the king had become a Chandala. Dark himself, he wore dark clothes. His skin was rough and his hair dishevelled.
+
+### Explanation
+
+The change takes effect overnight and is visible in both body and dress.
+
+## 1.1708
+
+### Meaning
+
+“His garlands and the paste on his body came from the funeral ground. His ornaments were iron. All his ministers saw him in the shape of a Chandala and abandoned him.
+
+### Explanation
+
+The garlands and ointment are associated with a funeral pyre.
+
+## 1.1709
+
+### Meaning
+
+“They fled together, Rama, and so did the townspeople who had followed him. Alone, descendant of Kakutstha, the king, still master of himself, went
+
+### Explanation
+
+Trishanku has lost both his advisers and his ordinary followers.
+
+## 1.1710
+
+### Meaning
+
+to Vishvamitra, rich in penance, his heart burning day and night. When Vishvamitra saw the king thwarted in his purpose,
+
+### Explanation
+
+The burning describes Trishanku’s anguish on the way to the sage.
+
+## 1.1711
+
+### Meaning
+
+wearing the form of a Chandala, Rama, the sage felt pity. Out of pity that radiant man of the highest righteousness
+
+### Explanation
+
+Pity is named twice, first as a feeling and then as the motive for speaking.
+
+## 1.1712
+
+### Meaning
+
+said this to the king of terrible appearance. ‘Blessings on you! What brings you here, mighty prince,
+
+### Explanation
+
+Vishvamitra greets his visitor by his royal title.
+
+## 1.1713
+
+### Meaning
+
+hero, lord of Ayodhya, reduced by a curse to the condition of a Chandala?’ Hearing this, the king who had become a Chandala
+
+### Explanation
+
+The sage already knows that a curse caused the change.
+
+## 1.1714
+
+### Meaning
+
+joined his hands. Skilled in speech, he addressed one equally skilled. ‘My teacher has refused me, and so have my teacher’s sons.
+
+### Explanation
+
+Trishanku begins his appeal with the two refusals.
+
+## 1.1715
+
+### Meaning
+
+“‘Before I could fulfil my wish I met with its very opposite. I longed to go bodily to heaven, gentle-faced sage.
+
+### Explanation
+
+He wanted to enter heaven in his body as it was. The curse changed that very body.
+
+## 1.1716
+
+### Meaning
+
+“‘I have offered a hundred sacrifices and still that fruit eludes me. I have never told a lie, nor shall I ever do so,
+
+### Explanation
+
+The king cites both his record of sacrifices and his truthfulness.
+
+## 1.1717
+
+### Meaning
+
+even if I fall into hardship, gentle sir. I swear it to you by the duty of a warrior. I have offered sacrifices of many kinds and ruled my people justly.
+
+### Explanation
+
+Trishanku makes a warrior’s code the warrant for his oath.
+
+## 1.1718
+
+### Meaning
+
+“‘My character and conduct pleased my noble teachers. Yet here I am striving to do right and wishing to undertake a sacrifice,
+
+### Explanation
+
+He contrasts his earlier good standing with his teachers’ present displeasure.
+
+## 1.1719
+
+### Meaning
+
+and my teachers find no satisfaction in me, foremost of sages. I believe fate is supreme and human effort futile.
+
+### Explanation
+
+The king draws a conclusion about all human endeavour from his own failure.
+
+## 1.1720
+
+### Meaning
+
+“‘Fate overwhelms everything. Fate has the last word. Bless you, show me the favour I long for in my great distress, now that fate has ruined my work.
+
+### Explanation
+
+*Gati*, earlier the person to whom one appeals, here denotes the final authority of fate.
+
+## 1.1721
+
+### Meaning
+
+“‘I shall turn nowhere else. I have no other refuge. You must turn fate back by human effort.’
+
+### Explanation
+
+He asks Vishvamitra to do the very thing he has just declared futile. His answer comes at 1.1744.
+
+## 1.1722
+
+### Meaning
+
+“Then, his heart burning at the memory of his defeat, sighing again and again, at enmity with that great soul,
+
+### Explanation
+
+Here the Sanskrit resumes Vishvamitra’s story from 1.1697, before Trishanku seeks his help. The adversary is Vasishtha.
+
+## 1.1723
+
+### Meaning
+
+Vishvamitra, mighty in penance, went south with his queen, descendant of Raghu, and subjected himself to the most terrible austerity.
+
+### Explanation
+
+Vishvamitra’s queen accompanies him when he leaves to practise penance.
+
+## 1.1724
+
+### Meaning
+
+“Living on fruit and roots, he practised great austerity in the company of the self-restrained. Then sons devoted to truth and duty were born to him,
+
+### Explanation
+
+The reading *dāntaiḥ* is plural and appears to refer to companions in the austerity.
+
+## 1.1725
+
+### Meaning
+
+Havishpanda, Madhushyanda, Dridhanetra and Maharatha. When a thousand years were over, Brahma, grandsire of the world,
+
+### Explanation
+
+The four sons are named before Brahma comes to judge their father’s achievement.
+
+## 1.1726
+
+### Meaning
+
+spoke kindly to Vishvamitra, rich in penance. ‘Son of Kushika, by penance you have won the worlds of the royal sages.
+
+### Explanation
+
+Brahma describes the realms the king has earned.
+
+## 1.1727
+
+### Meaning
+
+“‘Through this penance we recognise you as a royal sage.’ Having spoken, the radiant lord departed with the gods
+
+### Explanation
+
+The title Brahma grants him is *rājarṣi*.
+
+## 1.1728
+
+### Meaning
+
+for heaven, the world of Brahma, he who rules all worlds. At these words Vishvamitra lowered his head a little in shame.
+
+### Explanation
+
+The sage’s posture shows how he receives this honour.
+
+## 1.1729
+
+### Meaning
+
+“Gripped by great sorrow and anger, he said, ‘I have performed immense austerities, and they call me a royal sage,
+
+### Explanation
+
+Vishvamitra wanted the standing of a Brahmin when he began this penance.
+
+## 1.1730
+
+### Meaning
+
+all the gods and the hosts of seers! I think my penance has borne no fruit.’ Having settled this in his mind, the great ascetic once more
+
+### Explanation
+
+He measures the reward against the rank he had set out to win.
+
+## 1.1731
+
+### Meaning
+
+practised the highest austerity, descendant of Kakutstha, with complete self-control. At this very time there lived a truthful man, master of his senses,
+
+### Explanation
+
+Shatananda introduces the king whose request will interrupt the penance.
+
+## 1.1732
+
+### Meaning
+
+famed as Trishanku, who brought glory to the house of Ikshvaku. A thought arose in him, descendant of Raghu. ‘Let me offer a sacrifice
+
+### Explanation
+
+Trishanku belongs to Rama’s own royal line.
+
+## 1.1733
+
+### Meaning
+
+and in my own body reach the highest abode of the gods.’ He summoned Vasishtha and told him what he had in mind.
+
+### Explanation
+
+The unusual condition is that the king should retain his present body.
+
+## 1.1734
+
+### Meaning
+
+“The great Vasishtha told him, ‘It is impossible.’ Turned down by Vasishtha, the king went south.
+
+### Explanation
+
+The refusal consists of a single Sanskrit word, *aśakyam*.
+
+## 1.1735
+
+### Meaning
+
+“To achieve his purpose the king then went to Vasishtha’s sons, to the place where those long-practised ascetics were doing penance.
+
+### Explanation
+
+Trishanku first seeks another priest within the same family.
+
+## 1.1736
+
+### Meaning
+
+“Mighty Trishanku saw Vasishtha’s hundred illustrious sons, a company of surpassing splendour, engaged in austerities.
+
+### Explanation
+
+The hundred appear as a single radiant body.
+
+## 1.1737
+
+### Meaning
+
+“He approached all his teacher’s noble sons and greeted them in order, his head bowed a little in embarrassment.
+
+### Explanation
+
+His greetings acknowledge their order of seniority.
+
+## 1.1738
+
+### Meaning
+
+“With folded hands he addressed all those great souls. ‘I come to you for refuge. You can give shelter and I seek it.
+
+### Explanation
+
+The king repeats *śaraṇa*, shelter, in three forms.
+
+## 1.1739
+
+### Meaning
+
+“‘The great Vasishtha refused me. Blessings on you! I wish to perform a great sacrifice. Please give me leave.
+
+### Explanation
+
+The damaged final word appears to ask the sons to grant permission.
+
+## 1.1740
+
+### Meaning
+
+“‘I bow to all my teacher’s sons and beg your favour. With head bent I ask you Brahmins steadfast in penance
+
+### Explanation
+
+The king appeals to the sons both as his teacher’s heirs and as practising ascetics.
+
+## 1.1741
+
+### Meaning
+
+to concentrate your minds and officiate for me, good sirs, so that I may succeed and reach the world of the gods in my body.
+
+### Explanation
+
+The sons are asked to take responsibility for conducting the rite.
+
+## 1.1742
+
+### Meaning
+
+“‘Vasishtha has refused me. Apart from you, my teacher’s sons, I see no other recourse whatever, you whose wealth is penance.
+
+### Explanation
+
+He rules out an appeal outside Vasishtha’s family at this stage.
+
+## 1.1743
+
+### Meaning
+
+“‘For all the Ikshvakus the family priest is the highest authority. Next to him all of you are my gods.’
+
+### Explanation
+
+The sons reply at 1.1698. After the king’s appeal to Vishvamitra at 1.1721, the story continues at 1.1744.
+
+## 1.1744
+
+### Meaning
+
+“When the king had finished speaking, Kushika’s son took pity on him and spoke gently to the man who stood before him an actual Chandala.
+
+### Explanation
+
+Vishvamitra answers the speech that ends at 1.1721. From here the sequence is continuous.
+
+## 1.1745
+
+### Meaning
+
+“‘Welcome, son of Ikshvaku, my child. I know you to be a most righteous man. I will give you shelter. Have no fear, foremost of kings.
+
+### Explanation
+
+Vishvamitra addresses Trishanku by his lineage and vouches for his conduct.
+
+## 1.1746
+
+### Meaning
+
+“‘I shall invite all the great seers whose deeds are holy to help with the sacrifice. Then, king, you can sacrifice with your mind at ease.
+
+### Explanation
+
+The sage undertakes to gather the priests himself.
+
+## 1.1747
+
+### Meaning
+
+“‘This very form you wear, the work of your teacher’s curse, will go with you when you go in the flesh.
+
+### Explanation
+
+The promise includes the marks of the curse.
+
+## 1.1748
+
+### Meaning
+
+“‘I count heaven already in your grasp, lord of men, since you have come as a suppliant to Kaushika, who can protect you.’
+
+### Explanation
+
+Kaushika is Vishvamitra’s name as a descendant of Kushika.
+
+## 1.1749
+
+### Meaning
+
+“With these words the radiant sage gave his wise and righteous sons orders to gather the supplies for the sacrifice.
+
+### Explanation
+
+His sons take charge of the materials for the rite.
+
+## 1.1750
+
+### Meaning
+
+“He called all his pupils together and said, ‘By my command bring all the finest seers, including the sons of Vasishtha,
+
+### Explanation
+
+His pupils are to invite even those who cursed Trishanku.
+
+## 1.1751
+
+### Meaning
+
+with their pupils, and my friends with their deeply learned officiating priests. If anyone, pressed by the authority of my words, says anything
+
+### Explanation
+
+The pupils must attend to the replies as well as deliver the invitation.
+
+## 1.1752
+
+### Meaning
+
+disrespectful, report to me every word of it.’ Hearing his words, they set out in every direction at his command.
+
+### Explanation
+
+Vishvamitra asks for a full account of any insult.
+
+## 1.1753
+
+### Meaning
+
+“Then men versed in sacred knowledge came from every region. The pupils returned to the sage whose splendour blazed
+
+### Explanation
+
+The invitation brings men from beyond the region where the sacrifice is to be held.
+
+## 1.1754
+
+### Meaning
+
+and together reported the replies of all those teachers of the sacred word. ‘All the twice-born have heard your summons and are gathering.
+
+### Explanation
+
+The pupils begin with the general acceptance before reporting exceptions.
+
+## 1.1755
+
+### Meaning
+
+“‘They came from every region. Only Mahodaya and Vasishtha’s hundred sons stayed away. Hear the words those hundred uttered, their syllables shaken with anger,
+
+### Explanation
+
+The following verses give the substance of the refusal shared by Mahodaya and the sons.
+
+## 1.1756
+
+### Meaning
+
+just as they spoke them, foremost of sages. “Where a Kshatriya officiates for a man, and that man a Chandala at that,
+
+### Explanation
+
+The objection concerns the status both of Vishvamitra as priest and of Trishanku as patron.
+
+## 1.1757
+
+### Meaning
+
+how will the gods and seers eat his offering in the assembly? Or how will great Brahmins, once they have eaten a Chandala’s food,
+
+### Explanation
+
+The objectors distinguish the offering made to the gods from the meal served to Brahmins.
+
+## 1.1758
+
+### Meaning
+
+ever get to heaven under Vishvamitra’s protection?” Such were the harsh words they spoke, eyes red,
+
+### Explanation
+
+The challenge is aimed directly at Vishvamitra’s promise of heaven.
+
+## 1.1759
+
+### Meaning
+
+all Vasishtha’s sons together with Mahodaya, tiger among sages.’ On hearing the words of them all, that foremost of sages,
+
+### Explanation
+
+The pupils’ report ends here and Shatananda resumes his account.
+
+## 1.1760
+
+### Meaning
+
+his eyes red with anger, spoke in wrath. ‘Since they malign me, a blameless man devoted to fierce penance,
+
+### Explanation
+
+The same redness appears in the eyes of the accusers and of the sage they accuse.
+
+## 1.1761
+
+### Meaning
+
+those evil men will become ashes, no doubt of it! Today the noose of Time will drag them to the abode of the son of the Sun.
+
+### Explanation
+
+The son of the Sun is Yama, lord of the dead. The printed name appears to stand for *Vaivasvata*.
+
+## 1.1762
+
+### Meaning
+
+“‘For seven hundred births let them all tend the dead, pitiless Mushtikas whose fixed diet is dog flesh.
+
+### Explanation
+
+The curse extends beyond death into a specified number of rebirths.
+
+## 1.1763
+
+### Meaning
+
+“‘Deformed and ugly, let them roam these worlds. And foolish Mahodaya has slandered me, who am beyond reproach.
+
+### Explanation
+
+The sage now singles Mahodaya out for a separate curse.
+
+## 1.1764
+
+### Meaning
+
+“‘Disgraced in every world, he will become a Nishada. He will give himself to taking life and grow altogether merciless.
+
+### Explanation
+
+The curse specifies both the community he will enter and the killing that will occupy him.
+
+## 1.1765
+
+### Meaning
+
+“‘Through my anger he will live in misery for a long time.’ At these words Vishvamitra, the great sage of blazing splendour and mighty penance, fell silent among the seers.
+
+### Explanation
+
+The curse is pronounced in the hearing of the assembled sages.
+
+## 1.1766
+
+### Meaning
+
+“Knowing that the force of his penance had struck down Vasishtha’s sons along with Mahodaya, radiant Vishvamitra spoke among the seers.
+
+### Explanation
+
+The sage’s name appears here with a misplaced consonant. The speaker continues to be Vishvamitra.
+
+## 1.1767
+
+### Meaning
+
+“‘This heir of Ikshvaku, renowned as Trishanku, is exceedingly righteous and generous. He has come to me for protection,
+
+### Explanation
+
+The sage presents the king to the assembly by lineage, name and virtues.
+
+## 1.1768
+
+### Meaning
+
+wishing to win the world of the gods in this body of his own. So that he may go to the gods’ world in his own body,
+
+### Explanation
+
+The repetition makes bodily ascent a condition of the sacrifice.
+
+## 1.1769
+
+### Meaning
+
+join me in setting the sacrifice in motion.’ On hearing Vishvamitra’s words, all the great seers
+
+### Explanation
+
+Vishvamitra asks the assembled priests to act with him.
+
+## 1.1770
+
+### Meaning
+
+gathered at once. Knowing their duty, they spoke words in keeping with it. ‘This sage, heir of Kushika, is exceedingly quick to anger.
+
+### Explanation
+
+The seers begin their deliberation with what they know of his temper.
+
+## 1.1771
+
+### Meaning
+
+“‘We must carry out his instructions to the letter. There is no doubt about it. The venerable sage is like fire. Anger him and he will curse us.
+
+### Explanation
+
+They have just seen the consequences of resisting the invitation.
+
+## 1.1772
+
+### Meaning
+
+“‘So let the sacrifice begin, that the heir of Ikshvaku may go bodily to heaven through the power of Vishvamitra.
+
+### Explanation
+
+The seers credit Vishvamitra with the power to bring about the ascent.
+
+## 1.1773
+
+### Meaning
+
+“‘Let the sacrifice proceed, then. All of you take your places.’ With that the great seers performed the rites.
+
+### Explanation
+
+The decision is followed immediately by action.
+
+## 1.1774
+
+### Meaning
+
+“Radiant Vishvamitra served as the sacrificing priest at the rite. The officiants, well versed in the mantras, recited them in due sequence
+
+### Explanation
+
+Vishvamitra assumes the office that prompted the objections in 1.1756.
+
+## 1.1775
+
+### Meaning
+
+and carried out every act according to ritual practice and rule. After a long time Vishvamitra, mighty in penance,
+
+### Explanation
+
+The narrative stresses the care taken to follow procedure.
+
+## 1.1776
+
+### Meaning
+
+called all the gods there to take their shares. None of the gods came for their shares.
+
+### Explanation
+
+The gods’ absence prevents the offerings from reaching their intended recipients.
+
+## 1.1777
+
+### Meaning
+
+“Then the great sage Vishvamitra, seized by anger, lifted the offering spoon and said furiously to Trishanku,
+
+### Explanation
+
+The *sruva* is the small ladle used in making offerings.
+
+## 1.1778
+
+### Meaning
+
+“‘See the strength of the penance I have earned for myself, lord of men! Here and now by my power I take you bodily to heaven.
+
+### Explanation
+
+The sage turns to the power stored up by his own austerities.
+
+## 1.1779
+
+### Meaning
+
+“‘Go, lord of men, to heaven, so hard to reach in one’s own body. If I have earned by my own efforts even a little fruit of penance,
+
+### Explanation
+
+The conditional appeal stakes his claim on the smallest measure of merit.
+
+## 1.1780
+
+### Meaning
+
+then by its power, king, go bodily to heaven!’ When the sage had spoken, the lord of men, still in his body,
+
+### Explanation
+
+The words of command pass straight into a description of their fulfilment.
+
+## 1.1781
+
+### Meaning
+
+went to heaven as the sages watched, descendant of Kakutstha. When Indra, subduer of Paka, saw Trishanku arrive in heaven,
+
+### Explanation
+
+The ascent takes place before witnesses. Indra now intervenes.
+
+## 1.1782
+
+### Meaning
+
+he and all the hosts of gods said, ‘Go back, Trishanku! Heaven is no home for you.
+
+### Explanation
+
+Arrival alone does not settle the question of admission.
+
+## 1.1783
+
+### Meaning
+
+“‘Fool, struck down by your teacher’s curse, fall head first to earth!’ At great Indra’s command Trishanku fell back,
+
+### Explanation
+
+Indra invokes the curse as grounds for expelling him.
+
+## 1.1784
+
+### Meaning
+
+crying out to Vishvamitra, rich in penance, ‘Save me!’ Hearing him cry out those words, Kaushika
+
+### Explanation
+
+The king appeals again to the sage who promised protection.
+
+## 1.1785
+
+### Meaning
+
+flew into a terrible rage and cried, ‘Stop! Stop!’ There among the seers the radiant sage, like a second Prajapati,
+
+### Explanation
+
+Prajapati is the lord who brings creatures into being. The comparison prepares for a new act of creation.
+
+## 1.1786
+
+### Meaning
+
+created another Seven Seers on the southern course of the sky. Beside himself with fury, he created line after line of stars.
+
+### Explanation
+
+A new southern company of Seven Seers answers the familiar group of stars in the north.
+
+## 1.1787
+
+### Meaning
+
+“The illustrious sage stood among the ascetics facing south. Having created that line of stars, his mind clouded with anger, he declared,
+
+### Explanation
+
+The orientation of the sage corresponds to the position of his new stars.
+
+## 1.1788
+
+### Meaning
+
+“‘I will make another Indra, or the world shall have no Indra!’ In his anger he began to create gods as well.
+
+### Explanation
+
+He threatens to replace even the ruler of the gods.
+
+## 1.1789
+
+### Meaning
+
+“Then gods and Asuras, together with companies of seers, were greatly alarmed and spoke soothingly to the great Vishvamitra.
+
+### Explanation
+
+Faced with the prospect of new gods, the gods and their rivals speak together.
+
+## 1.1790
+
+### Meaning
+
+“‘Illustrious sage, this king bears the wound of his teacher’s curse. He has no right to enter heaven in his body, you whose wealth is penance.’
+
+### Explanation
+
+Their argument repeats Indra’s grounds for turning the king back.
+
+## 1.1791
+
+### Meaning
+
+“When he heard these words of the gods, Kaushika, chief among sages, made a momentous declaration to all the gods.
+
+### Explanation
+
+The response addresses the whole divine assembly.
+
+## 1.1792
+
+### Meaning
+
+“‘Blessings on you! I have promised that this king Trishanku shall ascend in his body. I cannot make my word a lie.
+
+### Explanation
+
+The king’s name is misspelt here. The promise goes back to 1.1747.
+
+## 1.1793
+
+### Meaning
+
+“‘Let there be an everlasting heaven for this Trishanku in his body, and let every star of mine stand firm.
+
+### Explanation
+
+The sage asks for permanence both for the king’s heaven and for his stars.
+
+## 1.1794
+
+### Meaning
+
+“‘They shall all remain as long as the worlds endure. All you gods, grant your assent to what I have made.’
+
+### Explanation
+
+The measure of permanence is the lifetime of the worlds themselves.
+
+## 1.1795
+
+### Meaning
+
+“At these words all the gods replied to the foremost of sages, ‘So be it. Blessings on you! Let them all remain,
+
+### Explanation
+
+The gods accept the stars and go on to specify their place.
+
+## 1.1796
+
+### Meaning
+
+those many stars in the sky beyond the path of Vaishvanara, best of sages. Blazing among those lights,
+
+### Explanation
+
+Vaishvanara’s path marks the boundary beyond which the new stars will stand.
+
+## 1.1797
+
+### Meaning
+
+let Trishanku remain head down, like an immortal. These lights shall follow that excellent king,
+
+### Explanation
+
+His downward posture preserves the instant when Vishvamitra halted his fall.
+
+## 1.1798
+
+### Meaning
+
+famed and successful in his aim, as though he had reached heaven.’ Then righteous Vishvamitra, praised by all the gods,
+
+### Explanation
+
+The comparison leaves the distinction between the king’s new station and Indra’s heaven intact.
+
+## 1.1799
+
+### Meaning
+
+radiant among the seers, said to the gods, ‘Agreed.’ At the end of the sacrifice, best of men, the great gods and the seers rich in austerity all went back the way they had come.
+
+### Explanation
+
+Vishvamitra gives his assent in a single word, *bāḍham*.
+
+## 1.1800
+
+### Meaning
+
+“When radiant Vishvamitra saw those seers leave, tiger among men, he addressed all the forest dwellers there.
+
+### Explanation
+
+Shatananda returns to the effect of the sacrifice on Vishvamitra’s own penance.
+
+## 1.1801
+
+### Meaning
+
+“‘Here in the south this great obstacle has arisen. Let us go to another quarter and practise austerities there.
+
+### Explanation
+
+For Vishvamitra the affair of Trishanku has interrupted the penance he began in the south.
+
+## 1.1802
+
+### Meaning
+
+“‘Great souls, we shall practise in peace at Pushkara in the broad western country. It is a superb forest for austerities.’
+
+### Explanation
+
+The change of direction is from south to west.
+
+## 1.1803
+
+### Meaning
+
+“With these words the radiant sage went to Pushkara and performed fierce austerities, beyond the strength of others, living on roots and fruit.
+
+### Explanation
+
+His food is the same as in the southern retreat.
+
+## 1.1804
+
+### Meaning
+
+“At this very time the great lord of Ayodhya, known as Ambarisha, began a sacrifice.
+
+### Explanation
+
+Another king of Ayodhya now enters the story.
+
+## 1.1805
+
+### Meaning
+
+“As he sacrificed, Indra stole his victim. When the animal disappeared the Brahmin said to the king,
+
+### Explanation
+
+Shatananda identifies the thief before giving the priest’s explanation of the loss.
+
+## 1.1806
+
+### Meaning
+
+“‘King, the victim brought here has vanished through your mismanagement. Faults destroy a king who fails to protect, lord of men.
+
+### Explanation
+
+The priest holds the king responsible for guarding the sacrificial animal.
+
+## 1.1807
+
+### Meaning
+
+“‘This calls for heavy expiation. Or, best of men, bring a human being quickly as the victim while the rite is still in progress.’
+
+### Explanation
+
+The divided words *prāyaḥ* and *cittam* appear to represent *prāyaścitta*, expiation. The alternative the priest proposes is human sacrifice.
+
+## 1.1808
+
+### Meaning
+
+“Best of men, the wise king heard his teacher’s words and sought a victim, offering cows by the thousand.
+
+### Explanation
+
+The king will use his cattle to purchase a human victim.
+
+## 1.1809
+
+### Meaning
+
+“Searching country after country, district after district, cities, forests and sacred hermitages, the lord of the earth
+
+### Explanation
+
+The search extends to religious settlements as well as towns.
+
+## 1.1810
+
+### Meaning
+
+saw Richika seated on Bhrigutunga with his sons and wife, my child, joy of the Raghus.
+
+### Explanation
+
+The king encounters the whole family together on the mountain.
+
+## 1.1811
+
+### Meaning
+
+“The radiant royal sage of boundless glory bowed to the great seer who shone with penance, won his favour and spoke to him.
+
+### Explanation
+
+The royal sage is Ambarisha and the seer is Richika.
+
+## 1.1812
+
+### Meaning
+
+“After asking Richika whether all was well with him in every respect, he said, ‘If you sell me a son for a hundred thousand cows
+
+### Explanation
+
+The king puts a price on the request after the formal enquiries.
+
+## 1.1813
+
+### Meaning
+
+in place of the animal, illustrious descendant of Bhrigu, my purpose is served. I have travelled through every country and can find no victim fit for the sacrifice.
+
+### Explanation
+
+The king asks for a son to take the stolen animal’s place.
+
+## 1.1814
+
+### Meaning
+
+“‘Please give me one of your sons here for a price.’ Addressed in this way, radiant Richika replied,
+
+### Explanation
+
+Ambarisha leaves the choice of son to the family.
+
+## 1.1815
+
+### Meaning
+
+“‘Best of men, I would never under any circumstances sell my eldest.’ When the mother of those noble sons heard Richika’s words,
+
+### Explanation
+
+The father’s refusal protects only the eldest.
+
+## 1.1816
+
+### Meaning
+
+she said to Ambarisha, tiger among men, ‘The venerable descendant of Bhrigu says the eldest son is not for sale.
+
+### Explanation
+
+She repeats her husband’s qualification before making one of her own.
+
+## 1.1817
+
+### Meaning
+
+“‘Know too, my lord, that the youngest, Shunaka, is my darling. So I will not give you my youngest son, king.
+
+### Explanation
+
+The youngest alone is named in the mother’s appeal.
+
+## 1.1818
+
+### Meaning
+
+“‘As a rule, best of men, the eldest are their fathers’ favourites and the youngest their mothers’. That is why I protect the youngest.’
+
+### Explanation
+
+She presents her preference as a general rule about parents.
+
+## 1.1819
+
+### Meaning
+
+“When the sage had spoken and his wife had had her say, Rama, Shunahshepa, the middle son, spoke up himself.
+
+### Explanation
+
+Neither parent has claimed the middle son.
+
+## 1.1820
+
+### Meaning
+
+“‘Father says the eldest cannot be sold, Mother says the youngest. I take the middle one to be sold. Prince, take me away.’
+
+### Explanation
+
+Shunahshepa draws the conclusion his parents left unspoken. The form *vikretam* appears to mean sold or available for sale.
+
+## 1.1821
+
+### Meaning
+
+“Mighty-armed Rama, when that knower of sacred speech had finished speaking, the king paid crores in gold and precious metal, heaps of gems
+
+### Explanation
+
+A crore is ten million. The text names both *hiraṇya* and *suvarṇa*, words used for gold.
+
+## 1.1822
+
+### Meaning
+
+and a hundred thousand cows, took Shunahshepa and departed highly pleased, joy of the Raghus.
+
+### Explanation
+
+The cattle match the price first offered to Richika.
+
+## 1.1823
+
+### Meaning
+
+“In haste the radiant royal sage Ambarisha, a man of great renown, helped Shunahshepa into his chariot and drove off swiftly.
+
+### Explanation
+
+Two expressions of haste recall the priest’s warning that the rite is already under way.
+
+## 1.1824
+
+### Meaning
+
+“Having taken Shunahshepa with him, best of men, the renowned king stopped at noon to rest at Pushkara, joy of the Raghus.
+
+### Explanation
+
+The king’s midday halt brings the boy to the place of Vishvamitra’s retreat.
+
+## 1.1825
+
+### Meaning
+
+“While the king rested, illustrious Shunahshepa went to Jyeshtha Pushkara and saw Vishvamitra,
+
+### Explanation
+
+The name *Jyeṣṭha* distinguishes this part of Pushkara as the eldest or foremost.
+
+## 1.1826
+
+### Meaning
+
+his mother’s brother, practising austerities with the seers. In extreme distress, his face downcast, desperate with thirst and exhaustion,
+
+### Explanation
+
+The precise kinship explains why the boy singles out Vishvamitra.
+
+## 1.1827
+
+### Meaning
+
+he fell into the sage’s lap, Rama, and said, ‘I have no mother and no father. Where am I to find kin or friends?
+
+### Explanation
+
+His parents are alive, but neither has taken responsibility for saving him.
+
+## 1.1828
+
+### Meaning
+
+“‘Gentle sir, foremost of sages, duty calls on you to save me. You are a protector, best of men. You foster the welfare of all.
+
+### Explanation
+
+The boy asks his uncle to extend to him the protection he offers everyone.
+
+## 1.1829
+
+### Meaning
+
+“‘May the king achieve his purpose and may I live long and unharmed, practise unsurpassed penance and attain heaven.
+
+### Explanation
+
+Shunahshepa asks that the sacrifice succeed and that he himself survive.
+
+## 1.1830
+
+### Meaning
+
+“‘I have no protector. In your kindness be my protector. Righteous one, save me from evil as a father saves his son.’
+
+### Explanation
+
+The appeal to a father’s care recalls Richika’s decision at 1.1815.
+
+## 1.1831
+
+### Meaning
+
+“Hearing his words, Vishvamitra, mighty in penance, comforted him in many ways and spoke to his sons.
+
+### Explanation
+
+A second family now faces the question of who will die as the victim.
+
+## 1.1832
+
+### Meaning
+
+“‘The time has come for the very purpose for which fathers who seek good fortune beget sons, to secure their welfare in the next world.
+
+### Explanation
+
+Vishvamitra invokes what fathers expect their sons to do for them after death.
+
+## 1.1833
+
+### Meaning
+
+“‘This boy, a sage’s son, asks me for shelter. My children, do me the favour of simply keeping him alive.
+
+### Explanation
+
+Only after this request does the father say what it will cost them.
+
+## 1.1834
+
+### Meaning
+
+“‘You have all done good deeds. All of you are devoted to duty. Become sacrificial victims for the king and satisfy the fire god.
+
+### Explanation
+
+The father addresses all his sons in the plural.
+
+## 1.1835
+
+### Meaning
+
+“‘Then Shunahshepa would have a protector, the sacrifice would proceed unhindered, the gods would be satisfied and my command obeyed.’
+
+### Explanation
+
+The first word appears to stand for *nāthavān*, having a protector, in answer to the boy’s plea at 1.1830.
+
+## 1.1836
+
+### Meaning
+
+“Hearing the sage’s words, best of men, his sons Madhushyanda and the others replied with pride and levity,
+
+### Explanation
+
+Madhushyanda is one of the four sons named at 1.1725.
+
+## 1.1837
+
+### Meaning
+
+“‘How can you abandon your own sons to save someone else’s son, lord? To us it looks as wrong as eating dog flesh at dinner.’
+
+### Explanation
+
+The sons’ choice of comparison will determine the form of the curse.
+
+## 1.1838
+
+### Meaning
+
+“When the chief of sages heard his sons’ words, his eyes reddened with anger and he began to speak.
+
+### Explanation
+
+His reaction recalls his anger at Vasishtha’s sons in 1.1760.
+
+## 1.1839
+
+### Meaning
+
+“‘You have defied my word and said this shameless thing, condemned by the law of righteousness, cruel enough to make the hair stand on end.
+
+### Explanation
+
+The father treats their refusal as a violation of duty.
+
+## 1.1840
+
+### Meaning
+
+“‘All of you shall live on earth a full thousand years, eating dog flesh in birth after birth like the sons of Vasishtha.’
+
+### Explanation
+
+The comparison recalls the earlier curse at 1.1762. Here the term is given in years.
+
+## 1.1841
+
+### Meaning
+
+“Having laid his sons under a curse, the great sage performed a rite of protection against harm for the distressed Shunahshepa and said,
+
+### Explanation
+
+The same sage now turns from cursing to protecting.
+
+## 1.1842
+
+### Meaning
+
+“‘When you come to Vishnu’s sacrificial post, bound with sacred cords, wearing red garlands and red ointment, invoke Agni with these words.
+
+### Explanation
+
+The invocation is to be made once the boy is bound for sacrifice.
+
+## 1.1843
+
+### Meaning
+
+“‘Sing these two divine verses, young son of a sage. Then at this sacrifice of Ambarisha you will succeed.’
+
+### Explanation
+
+Shatananda reports the instruction without reciting the two verses.
+
+## 1.1844
+
+### Meaning
+
+“Shunahshepa gave his full attention to learning those two verses, then hurried to speak to Ambarisha, that lion among kings.
+
+### Explanation
+
+Having learnt the words he needs, the boy takes the initiative.
+
+## 1.1845
+
+### Meaning
+
+“‘Lion among kings, wise sir, let us go quickly. Turn back, lord of kings, and proclaim the consecration.’
+
+### Explanation
+
+The boy urges the king to resume the rite. The object of *nivartayasva*, turn back or bring to completion, is unstated.
+
+## 1.1846
+
+### Meaning
+
+“Delighted by what the sage’s son had said, the king went swiftly and without delay to the sacrificial enclosure.
+
+### Explanation
+
+The king returns at once from the halt at Pushkara.
+
+## 1.1847
+
+### Meaning
+
+“With the assembly’s consent the king dressed the victim in red, marked him with sacred grass and had him bound to the post.
+
+### Explanation
+
+The preparations match the instructions given at 1.1842.
+
+## 1.1848
+
+### Meaning
+
+“Bound there, the sage’s young son duly praised two gods in the finest words, Indra and Indra’s younger brother.
+
+### Explanation
+
+Indra’s younger brother is Vishnu, to whom the post belongs.
+
+## 1.1849
+
+### Meaning
+
+“Then the thousand-eyed god, delighted with the secret hymn of praise, granted Shunahshepa a long life, descendant of Raghu.
+
+### Explanation
+
+Indra himself grants the life the boy asked for at 1.1829.
+
+## 1.1850
+
+### Meaning
+
+“And the king, best of men, obtained the manifold fruit of the sacrifice, Rama, through the favour of the thousand-eyed god.
+
+### Explanation
+
+Both requests are fulfilled. The king earns the reward while the boy lives.
+
+## 1.1851
+
+### Meaning
+
+“Righteous Vishvamitra, great in austerity, again practised penance at Pushkara for ten hundred years, best of men.
+
+### Explanation
+
+Another thousand years pass after the interruption at Pushkara.
+
+## 1.1852
+
+### Meaning
+
+“At the end of the thousand years, when the great sage had bathed at the close of his vow, all the gods came to reward his austerity.
+
+### Explanation
+
+The bath marks the completion of a period of observance.
+
+## 1.1853
+
+### Meaning
+
+“Brahma, radiant beyond measure, spoke most graciously. ‘You are a seer by virtue of your own good deeds. Blessings on you!’
+
+### Explanation
+
+The title changes from *rājarṣi*, royal sage, to *ṛṣi*, seer.
+
+## 1.1854
+
+### Meaning
+
+“Having spoken to him, the lord of the gods returned to heaven. Radiant Vishvamitra again undertook great austerities.
+
+### Explanation
+
+The new title still falls short of Vishvamitra’s aim.
+
+## 1.1855
+
+### Meaning
+
+“Then after a long time, best of men, Menaka, foremost of the Apsarases, came to bathe at Pushkara.
+
+### Explanation
+
+Menaka is a celestial woman. Her arrival interrupts the account of the sage’s penance.
+
+## 1.1856
+
+### Meaning
+
+“Kushika’s radiant son saw Menaka there, without equal in beauty, like lightning in a rain cloud.
+
+### Explanation
+
+The flash of lightning conveys how she struck him at first sight.
+
+## 1.1857
+
+### Meaning
+
+“At the sight of her the sage fell under the sway of Kandarpa and said, ‘Welcome, celestial lady! Stay here in my hermitage.
+
+### Explanation
+
+Kandarpa is the god of love, called Madana in the next verse.
+
+## 1.1858
+
+### Meaning
+
+“‘Blessings on you. Show me favour. Love has utterly bewitched me.’ At his invitation the lovely woman made her home there.
+
+### Explanation
+
+The sage tells Menaka plainly why he wants her to stay.
+
+## 1.1859
+
+### Meaning
+
+“A great obstacle to his austerity had come upon Vishvamitra. While she stayed there, descendant of Raghu, five years and another five
+
+### Explanation
+
+The time is counted in two groups of five years.
+
+## 1.1860
+
+### Meaning
+
+passed happily at Vishvamitra’s hermitage, gentle Rama. When that time had passed, the great sage Vishvamitra
+
+### Explanation
+
+The pleasant decade will seem much shorter to Vishvamitra himself.
+
+## 1.1861
+
+### Meaning
+
+seemed to grow ashamed. Care and sorrow consumed him, joy of the Raghus, and an angry thought arose in his mind.
+
+### Explanation
+
+The accusation that follows is the sage’s own conclusion.
+
+## 1.1862
+
+### Meaning
+
+“‘All this is the gods’ doing, a great theft of my penance! Ten years have slipped by in the guise of a day and a night.
+
+### Explanation
+
+His measure of the time lost contrasts with the count in 1.1859.
+
+## 1.1863
+
+### Meaning
+
+“‘Overcome by the delusion of desire, I have run into this obstacle.’ Sighing and pained by remorse, that foremost of sages
+
+### Explanation
+
+The sage acknowledges the hold desire has over him.
+
+## 1.1864
+
+### Meaning
+
+saw the frightened Apsaras Menaka standing there trembling with folded hands. Kushika’s son took leave of her with gentle words,
+
+### Explanation
+
+Although he has spoken angrily to himself, he speaks gently to Menaka.
+
+## 1.1865
+
+### Meaning
+
+and Vishvamitra went to the northern mountain, Rama. Bent on victory, the illustrious sage made an irrevocable resolve,
+
+### Explanation
+
+The northern mountain becomes his next place of retreat after Pushkara in the west.
+
+## 1.1866
+
+### Meaning
+
+reached the bank of the Kaushiki and undertook formidable penance. As he practised fierce austerities for thousands of years
+
+### Explanation
+
+The Kaushiki is the river Vishvamitra earlier identified with his sister.
+
+## 1.1867
+
+### Meaning
+
+on the northern mountain, Rama, the gods grew afraid. All the gods gathered with the hosts of seers and took counsel.
+
+### Explanation
+
+The gods respond collectively to the power he is accumulating.
+
+## 1.1868
+
+### Meaning
+
+“‘Let this son of Kushika receive the title of great seer. It is fitting.’ Hearing the words of the gods, the grandsire of all worlds
+
+### Explanation
+
+The title proposed by the assembly is *maharṣi*.
+
+## 1.1869
+
+### Meaning
+
+spoke gently to Vishvamitra, rich in penance. ‘Welcome, great seer, my child! Your fierce austerity has pleased me.
+
+### Explanation
+
+Brahma confers the honour by using it in his greeting.
+
+## 1.1870
+
+### Meaning
+
+“‘I grant you greatness and the first rank among seers, Kaushika.’ When Vishvamitra, rich in penance, heard Brahma speak,
+
+### Explanation
+
+Brahma explains the title in terms of greatness and precedence.
+
+## 1.1871
+
+### Meaning
+
+he bowed with hands joined and answered the grandsire, ‘If, for the good deeds I myself have earned, the venerable lord gives me the incomparable title of Brahmarshi,
+
+### Explanation
+
+Vishvamitra specifies the higher title he still seeks, that of a Brahmin seer.
+
+## 1.1872
+
+### Meaning
+
+then I shall know I have conquered my senses.’ Brahma told him, ‘You have yet to conquer your senses.
+
+### Explanation
+
+Vishvamitra makes the title a test of mastery over his senses. Brahma answers on those terms.
+
+## 1.1873
+
+### Meaning
+
+“‘Keep striving, tiger among sages.’ So saying, he went to heaven. When the gods had departed, the great sage Vishvamitra
+
+### Explanation
+
+Brahma leaves the title open to further effort.
+
+## 1.1874
+
+### Meaning
+
+held his arms high, stood without support, lived on air and practised penance. In summer he endured five fires, in the rains he stayed under the open sky,
+
+### Explanation
+
+The five fires are four fires around the ascetic and the sun overhead. The sequence of seasons suggests *gharme*, in the heat, where the text has *dharme*.
+
+## 1.1875
+
+### Meaning
+
+and in winter he lay in water night and day. In this way the sage rich in austerity underwent fierce penance for a thousand years.
+
+### Explanation
+
+His exposure to the elements continues through each season.
+
+## 1.1876
+
+### Meaning
+
+“As the great sage Vishvamitra burned with the heat of penance, the gods and Indra burned with anguish.
+
+### Explanation
+
+The Sanskrit uses related words for the heat of austerity and the gods’ distress.
+
+## 1.1877
+
+### Meaning
+
+“Shakra, with all the hosts of Maruts, addressed the Apsaras Rambha in words meant to help himself and harm Kaushika.
+
+### Explanation
+
+Shakra and Vasava in the previous verse are names of Indra. The Maruts accompany him.
+
+## 1.1878
+
+### Meaning
+
+“‘Rambha, you must perform this great service for the gods. Tempt Kaushika here and bewilder him with desire.’
+
+### Explanation
+
+Indra frames a task that serves his own interest as a service to all the gods.
+
+## 1.1879
+
+### Meaning
+
+“Rama, when the wise thousand-eyed god spoke to her in this way, the Apsaras, abashed, joined her hands and replied to the lord of the gods,
+
+### Explanation
+
+Her gesture is one of deference as she raises an objection.
+
+## 1.1880
+
+### Meaning
+
+“‘Lord of the gods, this great sage Vishvamitra is terrible. Without a doubt he will vent his terrible anger on me, my lord.
+
+### Explanation
+
+The spelling of the verb is irregular. Rambha fears the anger will fall directly on her.
+
+## 1.1881
+
+### Meaning
+
+“‘That is what I fear. Have mercy on me, my lord.’ When the frightened woman spoke to him so fearfully, Rama,
+
+### Explanation
+
+Rambha asks for relief from the assignment.
+
+## 1.1882
+
+### Meaning
+
+the thousand-eyed god said to her as she stood trembling with folded hands, ‘Have no fear, Rambha. Blessings on you! Carry out my command.
+
+### Explanation
+
+Indra repeats his order before explaining what help he will give.
+
+## 1.1883
+
+### Meaning
+
+“‘In spring, when the trees are beautiful, I shall stay beside you as a koel that steals the heart, with Kandarpa for company.
+
+### Explanation
+
+Indra will supply the birdsong and the god of love will accompany him.
+
+## 1.1884
+
+### Meaning
+
+“‘Make yourself many times more lovely, shine with surpassing splendour, Rambha, and break the resolve of that ascetic, the seer Kaushika.’
+
+### Explanation
+
+The intended effect of her beauty is to interrupt the sage’s austerities.
+
+## 1.1885
+
+### Meaning
+
+“Hearing his words, graceful Rambha of the radiant smile assumed a form of matchless beauty and tempted Vishvamitra.
+
+### Explanation
+
+She follows Indra’s instructions despite her fears.
+
+## 1.1886
+
+### Meaning
+
+“He heard the voice of the koel calling sweetly and looked towards her with delight.
+
+### Explanation
+
+The sound turns his attention to Rambha.
+
+## 1.1887
+
+### Meaning
+
+“Then the bird’s call, the incomparable singing and the sight of Rambha aroused the sage’s suspicions.
+
+### Explanation
+
+The combination of sounds and sights makes him suspect a plot.
+
+## 1.1888
+
+### Meaning
+
+“Recognising the work of the thousand-eyed god, Kushika’s son, foremost of sages, was seized with anger and cursed Rambha.
+
+### Explanation
+
+He identifies Indra as the author of the scheme but directs his curse at Rambha.
+
+## 1.1889
+
+### Meaning
+
+“‘Because you tempt me, Rambha, as I strive to conquer desire and anger, you wretched woman, you shall stand as stone for ten thousand years!
+
+### Explanation
+
+His angry curse reveals that the very struggle he names is unfinished.
+
+## 1.1890
+
+### Meaning
+
+“‘A Brahmin of great splendour, endowed with the power of penance, will free you, Rambha, from the stain of my anger.’
+
+### Explanation
+
+He specifies who can end the curse without naming the person.
+
+## 1.1891
+
+### Meaning
+
+“Having spoken, radiant Vishvamitra, the great sage, was tormented by his inability to restrain his anger.
+
+### Explanation
+
+He regrets the loss of self-control immediately.
+
+## 1.1892
+
+### Meaning
+
+“Under his mighty curse Rambha turned to stone. Hearing the great seer’s words, Kandarpa too departed.
+
+### Explanation
+
+The god of love can leave while Rambha remains fixed in place.
+
+## 1.1893
+
+### Meaning
+
+“His anger had robbed him of his penance. With his senses still unconquered, Rama, the radiant sage found no peace within himself.
+
+### Explanation
+
+Anger has cost him what desire cost him in the encounter with Menaka.
+
+## 1.1894
+
+### Meaning
+
+“With the fruit of penance gone, this thought came to his mind. ‘I shall never give way to anger. Under no circumstances shall I speak.
+
+### Explanation
+
+He adds a vow of silence to his resolution against anger.
+
+## 1.1895
+
+### Meaning
+
+“‘More than that, I shall not breathe out even for hundreds of years. Master of my senses, I shall dry up my body
+
+### Explanation
+
+The vow grows more severe as he considers what it will take to attain his aim.
+
+## 1.1896
+
+### Meaning
+
+until I attain the standing of a Brahmin earned by penance. Let me stand for endless years without breathing or eating.
+
+### Explanation
+
+He sets attainment of Brahmin status as the endpoint of the vow.
+
+## 1.1897
+
+### Meaning
+
+“‘As I practise austerity the forms of my body will not waste away.’ Thus, joy of the Raghus, the foremost of sages undertook a thousand-year observance, a vow without equal in the world.
+
+### Explanation
+
+The plural *mūrtayaḥ* is unusual. The damaged time expression appears to mean a thousand years, as in 1.1899. The sense ‘without equal’ assumes *apratimām* across the word break.
+
+## 1.1898
+
+### Meaning
+
+“Then, Rama, the great sage left the region of the Himalaya, went east and undertook terrible austerity.
+
+### Explanation
+
+The move east completes a sequence of retreats to the south, west, north and east.
+
+## 1.1899
+
+### Meaning
+
+“Making silence his supreme vow for a thousand years, Rama, he performed penance without equal, extraordinarily hard to carry out.
+
+### Explanation
+
+The duration of the vow is specified here in full.
+
+## 1.1900
+
+### Meaning
+
+“At the end of the thousand years the great sage had become like a block of wood. Many obstacles shook him, yet anger found no opening in him.
+
+### Explanation
+
+The image of wood conveys his immobility under repeated provocation.
+
+## 1.1901
+
+### Meaning
+
+“Firm in his resolve, Rama, he held to unfailing penance. When the thousand-year vow was complete, that man of great vows
+
+### Explanation
+
+The narrative returns to the moment he may end his fast.
+
+## 1.1902
+
+### Meaning
+
+was about to eat. Just then, best of the Raghus, Indra took the form of a twice-born man and begged him for the cooked food.
+
+### Explanation
+
+The next verse identifies the visitor’s disguise as that of a Brahmin.
+
+## 1.1903
+
+### Meaning
+
+“Unwavering, he gave the Brahmin everything he had cooked. With no food left, the venerable ascetic went without a meal.
+
+### Explanation
+
+The unusual form *tasmaiḥ* appears to refer to the Brahmin receiving the gift.
+
+## 1.1904
+
+### Meaning
+
+“He said nothing at all to the Brahmin. Faithful to his vow of silence, he stayed as he was and again undertook silence and restraint of breath.
+
+### Explanation
+
+The visitor takes the entire meal without drawing a word from him.
+
+## 1.1905
+
+### Meaning
+
+“For another thousand years the foremost of sages did not breathe out. As he held his breath, smoke rose from his head,
+
+### Explanation
+
+The new austerity begins to produce visible heat.
+
+## 1.1906
+
+### Meaning
+
+throwing the three worlds into panic as if they were being scorched. Then divine seers, Gandharvas, Pannagas, Uragas and Rakshasas,
+
+### Explanation
+
+Pannagas and Uragas are both names for serpentine beings.
+
+## 1.1907
+
+### Meaning
+
+bewildered by his penance, their own rays dimmed by his splendour, all overcome with distress, said to the grandsire,
+
+### Explanation
+
+His growing radiance eclipses that of the celestial beings.
+
+## 1.1908
+
+### Meaning
+
+“‘Lord, by all sorts of means the great sage Vishvamitra has been tempted and provoked to anger, and still he grows stronger through penance.
+
+### Explanation
+
+The speakers acknowledge the repeated attempts to upset him.
+
+## 1.1909
+
+### Meaning
+
+“‘Now we can see no fault in him, however slight. But if he is refused what he desires in his heart,
+
+### Explanation
+
+With the last tests passed, the speakers see no ground for further delay.
+
+## 1.1910
+
+### Meaning
+
+he will destroy the three worlds by his penance, with all that moves and all that stands still. Every quarter is in turmoil. Nothing gives light.
+
+### Explanation
+
+The threat extends to every kind of being.
+
+## 1.1911
+
+### Meaning
+
+“‘All the oceans churn, the mountains crumble, the earth shakes and the wind blows here in wild confusion.
+
+### Explanation
+
+The speakers point to changes in sea, land and air as evidence of the danger.
+
+## 1.1912
+
+### Meaning
+
+“‘Brahma, we no longer know what to think. People are losing faith. The three worlds seem bewildered, their minds in turmoil.
+
+### Explanation
+
+The joined *napratijānīmo* leaves what the speakers cannot affirm unstated. *Nāstika* describes one who denies or disbelieves.
+
+## 1.1913
+
+### Meaning
+
+“‘Even the sun has lost its light before that great seer’s splendour. Lord, before the great sage sets his mind on destruction,
+
+### Explanation
+
+The sun illustrates the loss of light already described at 1.1910.
+
+## 1.1914
+
+### Meaning
+
+show him favour! That venerable one blazes in the form of fire. All three worlds burn as once they did in the fire of Time.
+
+### Explanation
+
+The compressed first line appears to combine an appeal for favour with a description of the fiery sage. Time’s fire consumes the world at its end.
+
+## 1.1915
+
+### Meaning
+
+“‘He might wish to take the kingship of the gods. Grant him what he wants!’ Then all the hosts of gods, led by the grandsire,
+
+### Explanation
+
+The gods fear he may turn his attention to Indra’s throne.
+
+## 1.1916
+
+### Meaning
+
+addressed the great Vishvamitra in gentle words. ‘Welcome, Brahmarshi! Your penance has delighted us.
+
+### Explanation
+
+The greeting itself grants him the title he asked for at 1.1871.
+
+## 1.1917
+
+### Meaning
+
+“‘Kaushika, through fierce penance you have attained the standing of a Brahmin. And I, with the hosts of Maruts, grant you long life, Brahmin.
+
+### Explanation
+
+Brahma now speaks in the singular and calls Vishvamitra a Brahmin directly.
+
+## 1.1918
+
+### Meaning
+
+“‘May you prosper! Blessings on you. Go at your pleasure, gentle sir.’ Hearing the words of the grandsire of all who dwell in heaven,
+
+### Explanation
+
+Brahma gives the sage leave to go, but Vishvamitra has one further request.
+
+## 1.1919
+
+### Meaning
+
+the great sage bowed in joy and said, ‘If Brahminhood and long life alike are mine,
+
+### Explanation
+
+He repeats the two gifts before asking for signs of their fulfilment.
+
+## 1.1920
+
+### Meaning
+
+let the syllable Om, the sacrificial cry Vashat and the Vedas choose me. And let the foremost of those versed in the lore of warriors and in sacred learning alike,
+
+### Explanation
+
+The opening spelling represents the sound Om. Vashat is the call accompanying a sacrificial offering.
+
+## 1.1921
+
+### Meaning
+
+Vasishtha, son of Brahma, call me that, gods. When this, my highest wish, is fulfilled, you may go, best of gods.’
+
+### Explanation
+
+He wants his old adversary to address him as a Brahmarshi.
+
+## 1.1922
+
+### Meaning
+
+“Then Vasishtha, foremost of those who recite sacred prayers, was won over by the gods. The Brahmin seer made peace with him and said, ‘So be it.
+
+### Explanation
+
+The quarrel over Shabala ends in friendship between the two sages.
+
+## 1.1923
+
+### Meaning
+
+“‘You are a Brahmarshi, beyond all doubt. All you desire comes to pass.’ With these words spoken, all the gods too went back the way they came.
+
+### Explanation
+
+Vasishtha confirms the title in precisely the form Vishvamitra sought.
+
+## 1.1924
+
+### Meaning
+
+“Having gained the highest Brahmin standing, righteous Vishvamitra in turn honoured the Brahmarshi Vasishtha, foremost of those who recite sacred prayers.
+
+### Explanation
+
+Vishvamitra answers recognition with an act of reverence.
+
+## 1.1925
+
+### Meaning
+
+“His wish fulfilled, he wandered over the whole earth, steadfast in austerity. That, Rama, is how this great soul attained Brahminhood.
+
+### Explanation
+
+Shatananda returns from the long account to the sage present with Rama.
+
+## 1.1926
+
+### Meaning
+
+“This, Rama, is the foremost of sages. Here is penance in bodily form. Here is the highest righteousness for all time. Here is the ultimate source of strength.”
+
+### Explanation
+
+Shatananda points to Vishvamitra four times with *eṣa*, this man here.
+
+## 1.1927
+
+### Meaning
+
+With these words that radiant Brahmin fell silent. Having heard Shatananda speak in the presence of Rama and Lakshmana,
+
+### Explanation
+
+Shatananda’s account ends and the scene returns to Janaka’s assembly.
+
+## 1.1928
+
+### Meaning
+
+Janaka joined his hands and addressed Kushika’s son. “I am fortunate, I am favoured, foremost of sages,
+
+### Explanation
+
+Janaka now addresses the subject of Shatananda’s story directly.
+
+## 1.1929
+
+### Meaning
+
+that you have come to my sacrifice with the descendant of Kakutstha, Kaushika. The sight of you has purified me, Brahmin, great sage.
+
+### Explanation
+
+The descendant of Kakutstha accompanying Vishvamitra is Rama.
+
+## 1.1930
+
+### Meaning
+
+“Seeing you has brought me blessings of many kinds. And, Brahmin, as your great austerity was recounted in detail,
+
+### Explanation
+
+Janaka distinguishes the benefit of seeing the sage from that of hearing his story.
+
+## 1.1931
+
+### Meaning
+
+I heard it, radiant sage, and so did noble Rama. The members who came to the assembly heard of your many virtues.
+
+### Explanation
+
+The listeners include the assembled participants in Janaka’s sacrifice.
+
+## 1.1932
+
+### Meaning
+
+“Your penance is beyond measure, your power beyond measure, and your virtues always beyond measure, son of Kushika.
+
+### Explanation
+
+Janaka repeats *aprameya*, immeasurable, for each of his three praises.
+
+## 1.1933
+
+### Meaning
+
+“Lord, I can never hear enough of these marvellous stories. But it is time for the rites, best of sages. The disc of the sun hangs low.
+
+### Explanation
+
+Sunset calls the assembly away to the evening observances.
+
+## 1.1934
+
+### Meaning
+
+“Radiant sage, please see me again tomorrow at daybreak. Welcome, foremost of those who recite prayers. Please give me leave.”
+
+### Explanation
+
+The king seeks permission to withdraw and arranges to meet the sage again in the morning.
+
+## 1.1935
+
+### Meaning
+
+So addressed, the great sage praised that excellent man. Pleased himself, he at once gave the delighted Janaka leave to go.
+
+### Explanation
+
+The same word for pleasure describes both host and guest.
+
+## 1.1936
+
+### Meaning
+
+Having spoken to the foremost of sages, the lord of Mithila, king of Videha, promptly walked round him with his teacher and kinsmen, keeping him on their right.
+
+### Explanation
+
+The clockwise circuit honours Vishvamitra before the party leaves.
+
+## 1.1937
+
+### Meaning
+
+Honoured by the great seers, righteous Vishvamitra too went to his own lodging with Rama and Lakshmana.
+
+### Explanation
+
+The evening ends with the two princes still in the care of their guide.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–56. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–65. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

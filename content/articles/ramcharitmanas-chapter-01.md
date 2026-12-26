@@ -1069,7 +1069,7 @@ At that moment Śambhu beheld Rāma, and extraordinary joy welled up in his hear
 
 ### Explanation
 
-Śiva salutes Rāma from afar as *Saccidānanda* without breaking Rāma's human incognito. Satī, noticing Śiva's ecstatic devotion toward a weeping prince searching for his wife, experiences acute cognitive dissonance.
+Śiva salutes Rāma from afar without disclosing his identity. Satī wonders why Śiva should bow to a prince weeping for his wife. In this reading *jānina* appears to join *jāni* and *na*, “knowing” and “did not”. The damaged *naha* before *paranāmā* appears to stand for the verb “made”.
 
 ## 1.103
 
@@ -1085,7 +1085,7 @@ This *dohā* sharpens Satī's intellectual objection: how can the infinite, tran
 
 ### Meaning
 
-"Even Viṣṇu, who assumes a human body for the gods' welfare, is omniscient like the Destroyer of Tripura; would that Abode of Knowledge, Lord of Śrī and slayer of demons, search for his wife like an ignorant man? Yet Śambhu's word cannot be false either—everyone knows Śiva is omniscient." Thus boundless doubt arose in her mind, and no clarity dawned in her heart. Although Bhavānī did not voice it aloud, the indwelling Hara knew everything and said: "Listen, Satī—yours is a woman's impulsive nature; never harbor such a doubt in your heart! He whose story Sage Agastya sang and whose devotion I imparted to the sage—that very Hero of the Raghus is my chosen deity (*iṣṭadeva*), whom steadfast sages ever serve."
+"Even Viṣṇu, who assumes a human body for the gods' welfare, is omniscient like the Destroyer of Tripura; would that Abode of Knowledge, Lord of Śrī and slayer of demons, search for his wife like an ignorant man? Yet Śambhu's word cannot be false either—everyone knows Śiva is omniscient." Thus boundless doubt arose in her mind, and no clarity dawned in her heart. Although Bhavānī did not voice it aloud, the indwelling Hara knew everything and said: "Listen, Satī—yours is a woman's nature; never harbor such a doubt in your heart! He whose story Sage Agastya sang and whose devotion I imparted to the sage—that very Hero of the Raghus is my chosen deity (*iṣṭadeva*), whom steadfast sages ever serve."
 
 ### Explanation
 
@@ -1135,11 +1135,11 @@ To test Rāma's omniscience, Satī disguises herself as Rāma's missing wife, S�
 
 ### Meaning
 
-Lakṣmaṇa saw the disguise assumed by Umā [Satī] and was amazed, great perplexity filling his heart; exceedingly grave, he could say nothing, for that steadfast sage knew the Lord's majesty. The Lord of the gods, all-seeing and knower of all hearts, knew Satī's deception—he by remembering whom ignorance vanishes, that omniscient Lord Rāma! Even there Satī wished to conceal herself—behold the sway of such a disposition! Praising in his heart the power of his own *māyā*, Rāma smiled and spoke gently: joining his palms, the Lord made obeisance, uttered his own name together with his father's, and then asked, "Where is the Bull-bannered Lord [Śiva]? For what reason are you wandering alone in the forest?"
+Lakṣmaṇa saw the disguise assumed by Umā [Satī] and was amazed, great perplexity filling his heart; exceedingly grave, he could say nothing, for he was steadfast in mind and knew the Lord's majesty. The Lord of the gods, all-seeing and knower of all hearts, knew Satī's deception—he by remembering whom ignorance vanishes, that omniscient Lord Rāma! Even there Satī wished to conceal herself—behold the force of a woman's nature! Praising in his heart the power of his own *māyā*, Rāma smiled and spoke gently: joining his palms, the Lord made obeisance, uttered his own name together with his father's, and then asked, "Where is the Bull-bannered Lord [Śiva]? For what reason are you wandering alone in the forest?"
 
 ### Explanation
 
-Rāma sees straight through Satī's disguise instantly, yet addresses her respectfully as Mother—deferring to her as Śiva's consort by folding his hands, introducing himself as Daśaratha's son Rāma, and asking where Śiva is.
+By joining his hands, naming himself and his father and asking after Śiva, Rāma shows that he recognises Satī even in Sītā’s guise.
 
 ## 1.110
 
@@ -1165,17 +1165,17 @@ Out of compassion to remove every trace of doubt from Satī's heart, Rāma grant
 
 ### Meaning
 
-Satī beheld countless incomparable Brahmāṇīs [Sarasvatīs] and Lakṣmīs, each corresponding in form to the varied guises of Brahmā and the other gods.
+She saw countless Satīs, Vidhātrīs and Indirās of matchless beauty. Each took a form corresponding to the guise of Brahmā or one of the other gods.
 
 ### Explanation
 
-Even the cosmic *Śaktis* appear in innumerable forms attending upon Rāma, demonstrating that every deity and divine power derives from him.
+The three names appear to correspond in order to the Śivas, Brahmās and Viṣṇus of the previous stanza. The next stanza describes each god accompanied by his *śakti*, his divine power personified.
 
 ## 1.113
 
 ### Meaning
 
-Wherever she looked, as many Rāghavas as there were, so many gods with their consorts (*Śaktis*) were there; all sentient and insentient creatures of the universe she saw in countless forms. The gods in many guises worshipped the Lord, yet nowhere was there a second form of Rāma—she beheld many Rāmas, each with Lakṣmaṇa and Sītā in identical guise! Seeing that very Hero of the Raghus, that very Lakṣmaṇa and Sītā, Satī became exceedingly terrified. Her heart trembled and all awareness of her body left her; closing her eyes, she sat down on the path. When Dakṣa's daughter opened her eyes again, nothing was visible there; bowing her head again and again at Rāma's feet, she went back to where the Lord of the Mountain [Śiva] sat.
+Wherever she looked, as many Rāghavas as there were, so many gods with their consorts (*Śaktis*) were there; all beings in the universe, moving and unmoving, she saw in countless forms. The gods in many guises worshipped the Lord, yet nowhere was there a second form of Rāma—she beheld many Rāmas, each with Lakṣmaṇa and Sītā in identical guise! Seeing that very Hero of the Raghus, that very Lakṣmaṇa and Sītā, Satī became exceedingly terrified. Her heart trembled and all awareness of her body left her; closing her eyes, she sat down on the path. When Dakṣa's daughter opened her eyes again, nothing was visible there; bowing her head again and again at Rāma's feet, she went back to where the Lord of the Mountain [Śiva] sat.
 
 ### Explanation
 
@@ -1189,7 +1189,7 @@ When she drew near, Maheśa smiled and asked after her welfare: "In what manner 
 
 ### Explanation
 
-Śiva already knows what happened through yogic insight, yet gently invites Satī to confess openly.
+Śiva asks for Satī’s own account. In the next stanza he enters meditation and sees what she did.
 
 ## 1.115
 
@@ -1199,7 +1199,7 @@ Realizing the Hero of the Raghus' majesty, Satī out of fear concealed the truth
 
 ### Explanation
 
-Satī compounds her error by lying to Śiva out of shame. Seeing that she had taken the form of Sītā—whom Śiva reveres as the Universal Mother—Śiva concludes that treating her any longer as his wife would violate devotional propriety.
+Satī compounds her error by lying to Śiva out of fear. Seeing that she had taken the form of Sītā—whom Śiva reveres as the Universal Mother—Śiva concludes that treating her any longer as his wife would violate devotional propriety.
 
 ## 1.116
 
@@ -1209,7 +1209,7 @@ Satī compounds her error by lying to Śiva out of shame. Seeing that she had ta
 
 ### Explanation
 
-Śiva is caught between Satī's innocence (she acted under *māyā*) and her sacred association with Sītā's form; therefore he neither denounces her publicly nor resumes marital life with her.
+Śiva still regards Satī as supremely pure. Because she took Sītā’s form, he believes that resuming their life as husband and wife would be a sin.
 
 ## 1.117
 
@@ -1236,7 +1236,7 @@ Satī recognizes her own guilt from Śiva's silence and compares genuine love to
 
 ### Meaning
 
-Thinking over her own deed, her heart ached with boundless anxiety beyond description: "Śiva, ocean of mercy, is unfathomably deep—he did not even speak my fault aloud!" Observing Śaṅkara's demeanor, Bhavānī grew distressed in heart: "My Lord has abandoned me!" Realizing her own offense, nothing could be spoken; her heart burned more fiercely than a potter's kiln. Seeing Satī plunged in grief, the Bull-bannered Lord told lovely tales to comfort her. Narrating varied sacred histories along the way, the Lord of the Universe reached Kailāsa. There, recalling his vow, Śambhu seated himself in lotus posture beneath a banyan tree; Śaṅkara entered his own innate state and fell into unbroken, boundless *samādhi*.
+Thinking over her own deed, her heart ached with boundless anxiety beyond description: "Śiva, ocean of mercy, is unfathomably deep—he did not even speak my fault aloud!" Observing Śaṅkara's demeanor, Bhavānī grew distressed in heart: "My Lord has abandoned me!" Realizing her own offense, nothing could be spoken; her heart burned fiercely like a potter’s kiln. Seeing Satī plunged in grief, the Bull-bannered Lord told lovely tales to comfort her. Narrating varied sacred histories along the way, the Lord of the Universe reached Kailāsa. There, recalling his vow, Śambhu seated himself in lotus posture beneath a banyan tree; Śaṅkara entered his own innate state and fell into unbroken, boundless *samādhi*.
 
 ### Explanation
 
@@ -1260,7 +1260,7 @@ Ever fresh sorrow weighed upon Satī's heart: "When shall I cross this ocean of 
 
 ### Explanation
 
-Recognizing her suffering as just karma for doubting Rāma and Śiva, Satī prays directly to Rāma for swift release from her current body so she may be reborn in devotion to Śiva.
+Satī accepts the justice of her suffering but cannot understand why the Creator keeps her alive. She appeals to Rāma to let her leave her body quickly.
 
 ## 1.122
 
@@ -1276,7 +1276,7 @@ Satī's prayer for an effortless release prepares the way for Dakṣa's sacrific
 
 ### Meaning
 
-Thus the daughter of the Prajāpati [Satī] grieved with indescribable, terrible anguish. When eighty-seven thousand years had passed, the imperishable Śambhu emerged from *samādhi*. Śiva began repeating Rāma's Name, and Satī knew that the Lord of the world had awakened. She went and bowed at Śambhu's feet, and Śaṅkara offered her a seat before him. They began conversing on the nectar-sweet stories of Hari. At that time Dakṣa became the chief Prajāpati: seeing him capable in every way, Brahmā made Dakṣa head of the Prajāpatis. When Dakṣa obtained great authority, immense pride entered his heart; no one has ever been born in the world whom supreme power does not intoxicate!
+Thus the daughter of the Prajāpati [Satī] grieved with indescribable, terrible anguish. When eighty-seven thousand years had passed, the imperishable Śambhu emerged from *samādhi*. Śiva began repeating Rāma's Name, and Satī knew that the Lord of the world had awakened. She went and bowed at Śambhu's feet, and Śaṅkara offered her a seat before him. Śiva began to tell sweet stories of Hari. At that time Dakṣa became the chief Prajāpati: seeing him capable in every way, Brahmā made Dakṣa head of the Prajāpatis. When Dakṣa obtained great authority, immense pride entered his heart; no one has ever been born in the world whom supreme power does not intoxicate!
 
 ### Explanation
 

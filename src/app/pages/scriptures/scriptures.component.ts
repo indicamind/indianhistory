@@ -4,7 +4,7 @@ import { ActivatedRoute, NavigationStart, Router, RouterLink, Scroll } from '@an
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { LocaleService } from '../../i18n/locale.service';
 import { DevModeService } from '../../services/dev-mode.service';
-import { ScriptureBook, ScriptureChapter, ScripturesService } from '../../services/scriptures.service';
+import { ChapterWordMeanings, ScriptureBook, ScriptureChapter, ScripturesService } from '../../services/scriptures.service';
 import { ScriptureProgressService } from '../../services/scripture-progress.service';
 import { PageViewService } from '../../services/page-view.service';
 import { ScriptureControlsComponent } from '../../components/scripture-controls/scripture-controls.component';
@@ -16,7 +16,7 @@ import { WebpFallbackDirective } from '../../directives/webp-fallback.directive'
 import { RecommendedBook } from '../../models/book.model';
 import { SCRIPTURE_BOOK_VERSE_INTERVAL, gitaBooks, gitaBooksForSlot, scriptureBookPool } from '../../data/scripture-books';
 import { VEDA_HUBS, VEDIC_LAYERS, VEDIC_LAYER_PLURALS, VedaHub, VedaId, VedicLayer } from '../../data/vedas';
-@Component({selector:'app-scriptures',imports:[RouterLink,ScriptureControlsComponent,ScriptureSearchComponent,AssociatedBooksComponent,WebpPipe,WebpFallbackDirective],templateUrl:'./scriptures.component.html',styleUrl:'./scriptures.component.css'})
+@Component({selector:'app-scriptures',imports:[RouterLink,ScriptureControlsComponent,ScriptureSearchComponent,AssociatedBooksComponent,WebpPipe,WebpFallbackDirective],templateUrl:'./scriptures.component.html',styleUrls:['./scriptures.component.css','./scripture-words.css']})
 export class ScripturesComponent {
   readonly gitaBooks=gitaBooks;
   readonly locale=inject(LocaleService);
@@ -163,6 +163,7 @@ export class ScripturesComponent {
   }
   private async load(slug: string|null, chapterValue: string|null, vedaValue: string|null=null, vedasOverview=false, ramayanaOverview=false, upanishadsOverview=false, puranasOverview=false): Promise<void> {
     const version=++this.generation;
+    this.wordMeanings.set(null);
     const firstLoad=this.initialLoad;
     this.initialLoad=false;
     const navigation=this.document.defaultView?.performance?.getEntriesByType('navigation')[0] as PerformanceNavigationTiming|undefined;
@@ -435,6 +436,20 @@ export class ScripturesComponent {
     return (book.categories ?? []).map(c => this.locale.translate(c)).join(' · ');
   }
   explanation(id: string) { return this.commentary()?.verses.find(v=>v.id===id); }
+
+  readonly wordMeanings = signal<ChapterWordMeanings | 'loading' | 'failed' | null>(null);
+  async toggleWords(open: boolean): Promise<void> {
+    const chapter = this.chapter(), state = this.wordMeanings();
+    if (!open || !chapter || (state && state !== 'failed')) return;
+    const version = this.generation;
+    this.wordMeanings.set('loading');
+    try {
+      const words = await this.service.getWordMeanings(chapter);
+      if (version === this.generation) this.wordMeanings.set(words);
+    } catch {
+      if (version === this.generation) this.wordMeanings.set('failed');
+    }
+  }
   private cumulativeVerseNumber(verseNumber: number): number {
     const book = this.book();
     const chapterNum = this.chapter()?.number ?? 1;

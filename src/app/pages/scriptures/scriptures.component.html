@@ -510,6 +510,26 @@
               @if (explanation(verse.id); as text) {<section class="verse-meaning"><h4>{{ locale.translate('Meaning') }}</h4><div [innerHTML]="text.meaningHtml"></div></section><section class="verse-explanation"><h4>{{ locale.translate('Explanation') }}</h4><div [innerHTML]="text.explanationHtml"></div></section>}
               <p class="sanskrit notranslate" lang="sa" dir="ltr" translate="no">{{ verse.sanskrit }}</p>
               <details class="transliteration" open><summary>{{ locale.translate('Roman transliteration (IAST)') }}</summary><p class="roman notranslate" lang="sa-Latn" dir="ltr" translate="no">{{ verse.transliteration }}</p></details>
+              @if (verse.hasWordMeanings) {
+                <details class="word-meanings" #panel (toggle)="toggleWords(panel.open)">
+                  <summary>{{ locale.translate('Word meanings') }} @if (locale.language !== 'en') {<bdi>· {{ locale.translate('English') }}</bdi>}</summary>
+                  @if (panel.open) {
+                    @let words = wordMeanings();
+                    @if (!words || words === 'loading') {
+                      <p role="status">{{ locale.translate('Loading text…') }}</p>
+                    } @else if (words === 'failed' || !words[verse.id]) {
+                      <p role="alert">{{ locale.translate('The text could not be loaded. Please try again.') }}</p>
+                    } @else {
+                      <dl dir="ltr" lang="en" translate="no" class="notranslate">
+                        @for (word of words[verse.id]; track $index) {
+                          <dt><span [attr.lang]="book()!.slug === 'ramcharitmanas' ? 'awa' : 'sa'">{{ word.text }}</span> <i>{{ word.roman }}</i></dt>
+                          <dd>{{ word.meaning }}</dd>
+                        }
+                      </dl>
+                    }
+                  }
+                </details>
+              }
               </div>@if (activeVerse()===verse.number && activeBookVerse()===null) {<div class="verse-rail rail-right" dir="ltr"><button type="button" class="verse-arrow next-verse" aria-keyshortcuts="ArrowRight" (click)="navigateAdjacent(verse.number,1)" [disabled]="!adjacentDestination(verse.number,1) && !showBookAfterVerse(verse.number)" [attr.aria-label]="locale.translate('Next verse')" [title]="locale.translate('Next verse')"><span aria-hidden="true">›</span></button></div>}
             </article>
           @if (showBookAfterVerse(verse.number)) {

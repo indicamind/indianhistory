@@ -1,5 +1,13 @@
 # Indian Scriptures source and authoring notes
 
+## Word meanings
+
+Open **Word meanings** below the transliteration in the regular reader to see the Devanagari, Roman spelling and English sense of each word. This section appears for passages with a complete set of individual meanings. The reader fetches the chapter's list the first time you open the section.
+
+The website and Scripture Reminders share [the same per-passage glosses](../../scripture-reminders/README.md). The app also offers partial matches from its offline dictionary. Run `node scripts/scripture-progress.js` to check approved English readings, additional drafts, passages still to translate and passages that need individual meanings. The report counts entries with no Devanagari words separately.
+
+## Source editions
+
 The first work is the Bhagavad Gita. The library is intended to accommodate religious works, philosophy and nonreligious Indian classics. The initial reader supports Devanagari Sanskrit and IAST; additional original scripts need an appropriate transcription/transliteration path before they are added.
 
 `bhagavad-gita.json` contains the complete classical Sanskrit source, its chapter and verse identifiers, source links and provenance. It imports only `chapter_number`, `verse_number` and `text` from the [gita/gita dataset](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/data/verse.json), pinned to revision `c6fce39595445768876ddbb8d1268a9c935e1d2b`. Its [Unlicense](https://github.com/gita/gita/blob/c6fce39595445768876ddbb8d1268a9c935e1d2b/LICENSE) is retained in `GITA-SOURCE-LICENSE.txt`. Modern upstream translations, word meanings and commentary are not redistributed.

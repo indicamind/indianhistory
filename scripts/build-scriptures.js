@@ -5,6 +5,7 @@ const crypto = require('crypto');
 const matter = require('gray-matter');
 const { marked } = require('marked');
 const { LANGUAGES } = require('./translation-languages');
+const { compileGlosses } = require('./scripture-glosses');
 const { toIAST } = require('./sanskrit-transliteration');
 const { validateSnapshot } = require('./fetch-view-counts');
 const hash = text => crypto.createHash('sha256').update(text).digest('hex');
@@ -111,6 +112,27 @@ function writeScriptures(root, output, { includeDrafts = true } = {}) {
       compiled.set(source, compileCommentary(source, chapter, {draft:isDraft}));
     }
   }
+  // Keep word lists out of the text batches downloaded for whole-book searches.
+  const wordLists = new Map();
+  for (const book of books) {
+    const file = path.join(root,'scripture-reminders','glosses',book.slug+'.json');
+    if (!fs.existsSync(file)) continue;
+    const entries = JSON.parse(fs.readFileSync(file,'utf8'));
+    for (const chapter of book.chapters) {
+      const words = {};
+      for (const verse of chapter.verses) {
+        if (!Object.hasOwn(entries,verse.id)) continue;
+        words[verse.id] = compileGlosses(verse,entries[verse.id]).flat();
+        verse.hasWordMeanings = true;
+        delete entries[verse.id];
+      }
+      if (Object.keys(words).length) wordLists.set(book.slug+'/'+chapter.number,words);
+    }
+    assert(!Object.keys(entries).length,'Unknown verse in '+file+': '+Object.keys(entries)[0]);
+  }
+  const wordDir = path.join(output,'scripture-words');
+  fs.rmSync(wordDir,{recursive:true,force:true});
+  for (const [key,words] of wordLists) writeJson(path.join(wordDir,key+'.json'),words);
   const base = path.join(output,'scriptures'); fs.rmSync(base,{recursive:true,force:true});
   fs.rmSync(path.join(output,'scripture-drafts'),{recursive:true,force:true});
   for (const language of ['en',...LANGUAGES]) fs.rmSync(path.join(output,language==='en'?'':language,'scripture-commentary'),{recursive:true,force:true});

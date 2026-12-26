@@ -38,6 +38,23 @@ describe('Scripture verse navigation',()=>{
     const pointer=(x:number,y:number,timeStamp:number,extra:any={})=>({isPrimary:true,pointerType:'touch',pointerId:1,clientX:x,clientY:y,timeStamp,target:{closest:()=>null},...extra} as unknown as PointerEvent);
     return{component,navigations,destinations,scrolls,focus,frames,positions,pointer,doc,saved,params,events,fragment,anchors,dataService,recordedSlugs};
   }
+  it('loads word meanings on demand, shares one request per chapter and retries on reopening',async()=>{
+    const {component,dataService}=setup();
+    const words={'1.1':[{text:'धर्म',roman:'dharma',meaning:'duty'}]};
+    let calls=0;
+    dataService.getWordMeanings=async()=>{
+      if (++calls===1) throw Error('offline');
+      return words;
+    };
+    await component.toggleWords(false);
+    expect(calls).toBe(0);
+    await component.toggleWords(true);
+    expect(component.wordMeanings()).toBe('failed');
+    await Promise.all([component.toggleWords(true),component.toggleWords(true)]);
+    await component.toggleWords(true);
+    expect(calls).toBe(2);
+    expect(component.wordMeanings()).toEqual(words);
+  });
   it('opens chapter 1 from the top and remaining chapters at the controls while preserving language and query parameters',()=>{
     const{component,navigations,destinations}=setup();
     component.book.set({slug:'bhagavad-gita'} as any);

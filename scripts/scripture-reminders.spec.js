@@ -5,6 +5,7 @@ const {createHash} = require('node:crypto');
 const {build,plainText,compileGlosses,writtenForms} = require('../scripture-reminders/library.cjs');
 const {LANGUAGES} = require('./translation-languages');
 const {progress} = require('./scripture-progress');
+const {writeScriptures} = require('./build-scriptures');
 
 describe('Scripture Reminders', () => {
   it('keeps repeated words distinct and counts joined words as one source form', () => {
@@ -20,11 +21,12 @@ describe('Scripture Reminders', () => {
   });
 
   it('covers each source form in the completed books and excerpts', () => {
-    const excerpts = {'valmiki-ramayana':524, 'mahabharata':300, 'rigveda-samhita':517, 'panchatantra':19, 'raghuvamsa':95, 'ramcharitmanas':4};
+    const excerpts = {'valmiki-ramayana':524, 'mahabharata':300, 'rigveda-samhita':541, 'panchatantra':19, 'raghuvamsa':95, 'ramcharitmanas':4};
     const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
       'pranavopanishat','skanda-upanishad','aitareya-upanishad','katha-upanishad',
-      'kena-upanishad','mundaka-upanishad','prashna-upanishad',...Object.keys(excerpts)];
+      'kena-upanishad','mundaka-upanishad','prashna-upanishad',
+      'chandogya-upanishad','kaushitaki-upanishad','shvetashvatara-upanishad',...Object.keys(excerpts)];
     for (const slug of books) {
       const {chapters} = require('../content/scriptures/'+slug+'.json');
       const glosses = require('../scripture-reminders/glosses/'+slug+'.json');
@@ -110,8 +112,17 @@ describe('Scripture Reminders', () => {
         needsGlosses:1, noForms:0, nextEnglish:'', nextGlosses:'1.1'
       });
       assert.equal(report.find(row=>row.book==='added-later').nextEnglish,'1.1');
+      const site = path.join(root,'site');
+      writeScriptures(root,site,{includeDrafts:false});
+      const asset = name => JSON.parse(fs.readFileSync(path.join(site,name,'first/1.json'),'utf8'));
+      const webChapter = asset('scriptures');
+      assert.equal(webChapter.verses[0].hasWordMeanings,undefined);
+      assert.equal(webChapter.verses[1].hasWordMeanings,true);
+      assert.deepEqual(asset('scripture-words'),{'1.2':verses[1].words.flat()});
+      assert.equal(asset('scripture-commentary').verses.length,1);
       write('scripture-reminders/glosses/first.json','{"1.3":[]}');
       assert.throws(()=>build(root,output),/Unknown verse/);
+      assert.throws(()=>writeScriptures(root,site,{includeDrafts:false}),/Unknown verse/);
     } finally { fs.rmSync(root,{recursive:true,force:true}); }
   });
 });

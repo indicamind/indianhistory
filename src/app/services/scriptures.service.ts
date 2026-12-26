@@ -7,7 +7,8 @@ import { LocaleService } from '../i18n/locale.service';
 import type { LanguageCode } from '../i18n/languages';
 import { DevModeService } from './dev-mode.service';
 
-export interface ScriptureVerse { id: string; number: number; sanskrit: string; transliteration: string; }
+export type ChapterWordMeanings = Record<string, {text: string; roman: string; meaning: string}[]>;
+export interface ScriptureVerse { id: string; number: number; sanskrit: string; transliteration: string; hasWordMeanings?: boolean; }
 export interface ScriptureChapterSummary { reference?: string; batch?: number; book: string; number: number; title: string; displayTitle?: string; displayTitleLanguage?: LanguageCode; transliteration: string; verseCount: number; }
 export interface ScripturePart {
   number: string;
@@ -54,6 +55,10 @@ export class ScripturesService {
   private drafts?: Promise<Record<string, number[]>>;
   private batches = new Map<string, Promise<ScriptureChapter[]>>();
   private chapters = new Map<string, Promise<ScriptureChapter>>();
+  getWordMeanings(chapter: ScriptureChapter): Promise<ChapterWordMeanings> {
+    const path = 'scripture-words/'+chapter.book+'/'+chapter.number+'.json';
+    return firstValueFrom(this.http.get<ChapterWordMeanings>(this.locale.generatedAssetsBase+path));
+  }
   async getBooks(): Promise<ScriptureBook[]> {
     this.index ??= firstValueFrom(this.http.get<ScriptureBook[]>(this.locale.generatedAssetsBase+'scriptures.json'))
       .then(books => books.flatMap(book => {

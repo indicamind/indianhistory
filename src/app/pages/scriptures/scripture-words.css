@@ -1,0 +1,5 @@
+.word-meanings summary {cursor: pointer; color: var(--muted); font-size: .9rem; padding-block: .5rem}
+.word-meanings dl {display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); column-gap: 1rem; overflow-wrap: anywhere; line-height: 1.55}
+.word-meanings dt, .word-meanings dd {margin: 0; padding-block: .55rem; border-bottom: 1px solid var(--border)}
+.word-meanings dt span {display: block; font-size: 1.1em; font-weight: 600}
+.word-meanings i {color: var(--muted)}

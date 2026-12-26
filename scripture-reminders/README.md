@@ -13,7 +13,7 @@ The original text is always visible. Transliteration, English translation, word 
 
 **Word meanings** is on by default. It shows English meanings in reading order, even for passages without a full translation. **Words matched** counts written forms, including repetitions. A joined form can expand into several rows, so you may see more rows than the count. Enable **Transliteration** to see each matched word in Roman script.
 
-Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.524, Mahabharata 1.1.1–1.1.300, Raghuvamsa 1.1–1.95, Panchatantra 1.1–1.19, Rigveda 1.1–1.517 and Ramcharitmanas 1.1–1.4 in the reader's numbering. They also cover the Sanskrit passages in fourteen Upanishads (Aitareya, Amritabindu, Bhikshuka, Ishavasya, Kalisantarana, Katha, Kena, Mahavakya, Mandukya, Mundaka, Pinda, Pranava, Prashna and Skanda). Elsewhere the reader looks up each written form in a shared offline glossary. That coverage is partial. The glossary can show several senses and skips forms it does not recognize.
+Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.524, Mahabharata 1.1.1–1.1.300, Raghuvamsa 1.1–1.95, Panchatantra 1.1–1.19, Rigveda 1.1–1.541 and Ramcharitmanas 1.1–1.4 in the reader's numbering. They also cover the Sanskrit passages in seventeen Upanishads (Aitareya, Amritabindu, Bhikshuka, Chandogya, Ishavasya, Kalisantarana, Katha, Kaushitaki, Kena, Mahavakya, Mandukya, Mundaka, Pinda, Pranava, Prashna, Shvetashvatara and Skanda). Elsewhere the reader looks up each written form in a shared offline glossary. That coverage is partial. The glossary can show several senses and skips forms it does not recognize.
 
 | Control | Effect |
 | --- | --- |

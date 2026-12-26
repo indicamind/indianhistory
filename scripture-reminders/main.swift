@@ -614,7 +614,7 @@ struct PassageView: View {
                     Text(meaning).font(.system(size: size * 0.86, design: .serif)).lineSpacing(4)
                 }
                 if prefs.showWords {
-                    let matches = reader.library.glossary.lookup(verse.text, book: b.slug)
+                    let matches = reader.library.glossary.lookup(verse, book: b.slug)
                     Divider()
                     HStack {
                         Text(label("Word meanings")).bold()
@@ -796,15 +796,33 @@ func run() throws {
     labels = tables[language] ?? [:]
     if CommandLine.arguments.contains("--check") {
         var count = 0
+        var covered = 0, matched = 0, total = 0, contextual = 0
+        let report = CommandLine.arguments.contains("--coverage")
+        if report { print("book\tpassages\tfully_matched\tverse_specific\tmatched_forms\ttotal_forms\tfirst_incomplete") }
         for b in library.books {
+            let start = (count, covered, contextual, matched, total)
+            var firstIncomplete: String?
             for i in b.chapters.indices {
                 let verses = try library.load(b,i)
                 precondition(verses.allSatisfy { !$0.text.isEmpty })
                 precondition(verses.filter { $0.meaning != nil }.count == b.chapters[i].translated)
+                for verse in verses {
+                    let result = library.glossary.lookup(verse, book: b.slug)
+                    if verse.words != nil { contextual += 1 }
+                    if result.total > 0 && result.matched == result.total { covered += 1 }
+                    if firstIncomplete == nil && result.matched < result.total { firstIncomplete = verse.id }
+                    matched += result.matched
+                    total += result.total
+                }
                 count += verses.count
+            }
+            if report {
+                let counts = [count-start.0, covered-start.1, contextual-start.2, matched-start.3, total-start.4]
+                print(([b.slug] + counts.map(String.init) + [firstIncomplete ?? ""]).joined(separator: "\t"))
             }
         }
         print("Verified \(library.books.count) scriptures and \(count) passages.")
+        print("Word meanings cover \(matched) of \(total) written forms. \(covered) passages have all forms matched, including \(contextual) with verse-specific meanings.")
         return
     }
     let support = try FileManager.default.url(for: .applicationSupportDirectory, in: .userDomainMask,

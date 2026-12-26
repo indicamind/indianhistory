@@ -66,6 +66,13 @@ struct WordMeaning: Decodable {
 struct Glossary: Decodable {
     let sanskrit, awadhi: [String: [WordMeaning]]
 
+    func lookup(_ verse: Verse, book: String) -> (words: [WordMeaning], matched: Int, total: Int) {
+        if let groups = verse.words {
+            return (groups.flatMap { $0 }, groups.count, groups.count)
+        }
+        return lookup(verse.text, book: book)
+    }
+
     func lookup(_ text: String, book: String) -> (words: [WordMeaning], matched: Int, total: Int) {
         let dictionary = book == "ramcharitmanas" ? awadhi : sanskrit
         var words = [WordMeaning]()
@@ -96,6 +103,7 @@ struct Glossary: Decodable {
 struct Verse: Decodable {
     let id, text, roman: String
     let meaning, explanation: String?
+    let words: [[WordMeaning]]?
 }
 
 struct Chapter: Decodable {

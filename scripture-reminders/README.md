@@ -11,7 +11,9 @@ This macOS menu-bar app reads the scriptures in this repository. It shows a floa
 
 The original text is always visible. Transliteration, English translation, word meanings and explanations can each be enabled separately. The settings show how many entries in the selected chapter have English. Untranslated passages retain their place in the sequence.
 
-**Word meanings** is on by default. It shows English glosses in reading order, even for passages without a full translation. **Words matched** counts written forms found in the offline glossary. Some joined forms expand into several rows. Coverage is partial, and a word may have several possible senses. Enable **Transliteration** to see each matched word in Roman script.
+**Word meanings** is on by default. It shows English meanings in reading order, even for passages without a full translation. **Words matched** counts written forms, including repetitions. A joined form can expand into several rows, so you may see more rows than the count. Enable **Transliteration** to see each matched word in Roman script.
+
+Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.250, Mahabharata 1.1.1–1.1.15, Rigveda 1.1–1.9 and Ramcharitmanas 1.1–1.4 in the reader's numbering. They also cover the Sanskrit passages in nine Upanishads (Amritabindu, Bhikshuka, Ishavasya, Kalisantarana, Mahavakya, Mandukya, Pinda, Pranava and Skanda). Elsewhere the reader looks up each written form in a shared offline glossary. That coverage is partial. The glossary can show several senses and skips forms it does not recognize.
 
 | Control | Effect |
 | --- | --- |
@@ -34,7 +36,17 @@ The timer waits while a panel is open and pauses during quiet hours, screen lock
 
 ## Data and updates
 
-`word-meanings.json` contains original English glosses for Sanskrit and a separate table for the Awadhi Ramcharitmanas, including its Sanskrit invocations. Enter a written form without Vedic accents and provide either its meaning or an ordered array of forms with their own meanings. The reader skips unknown forms.
+Add original English meanings directly from the source in `glosses/<scripture-slug>.json`. Use the reader's verse ID and one ordered pair per written form. Keep repeated forms separate so their meanings can differ. Use nested pairs for joined words. For example, this entry shows how to enter two written forms that represent three words.
+
+```json
+{
+  "1.1": [["अग्निमीळे", [["अग्निम्", "Agni"], ["ईळे", "I praise"]]], ["पुरोहितं", "the presiding priest"]]
+}
+```
+
+The example is a fragment. Include every form of the actual passage. The library builder strips Vedic accents and invisible joiners before checking spelling, order, count and nonempty meanings. It rejects unknown verse IDs. These entries take precedence over the shared glossary and are independent of verse translations.
+
+`word-meanings.json` contains original English glosses for Sanskrit and a separate table for the Awadhi Ramcharitmanas, including its Sanskrit invocations. Enter a written form without Vedic accents and provide either its meaning or an ordered array of forms with their own meanings. For Sanskrit, the reader also recognizes alternate spellings with final म् and ं for single entries. An explicit spelling always takes precedence.
 
 The launcher discovers every book in `content/scriptures` and reads names and search aliases from `src/app/data/scriptures.ts`. It uses the site's chapter parser, transliteration and published commentary compiler. Only English in `content/articles` is included. An excerpt ends at its published boundary. The text sources, credits and licenses are recorded in each scripture JSON file.
 
@@ -44,4 +56,6 @@ Progress and settings are saved in `~/Library/Application Support/IndiaHistory/S
 
 ## Verify
 
-Run `npm run reminders -- --check` to compile the app and read every chapter without opening the panel or updating progress. Run `npm test` to check scripture discovery, translation boundaries and localized controls. To test Swift navigation and timing separately, compile `Reading.swift` and `Tests.swift` together with `swiftc` and run the resulting executable.
+Use `npm run reminders -- --check --coverage` for a breakdown by scripture, including the first passage with missing word meanings in each book.
+
+Run `npm run reminders -- --check` to compile the app and read every chapter without opening the panel or updating progress. It reports matched written forms, passages with every form matched and the subset with passage-specific meanings. Passages without Devanagari words do not count as fully matched. Run `npm test` to check coverage, scripture discovery, translation boundaries and localized controls. To test Swift navigation and timing separately, compile `Reading.swift` and `Tests.swift` together with `swiftc` and run the resulting executable.

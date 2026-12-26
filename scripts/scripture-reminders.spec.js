@@ -2,10 +2,45 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 const {createHash} = require('node:crypto');
-const {build,plainText} = require('../scripture-reminders/library.cjs');
+const {build,plainText,compileGlosses,writtenForms} = require('../scripture-reminders/library.cjs');
 const {LANGUAGES} = require('./translation-languages');
 
 describe('Scripture Reminders', () => {
+  it('keeps repeated words distinct and counts joined words as one source form', () => {
+    const verse = {id:'1.1',sanskrit:'अ॒ग्निमी॑ळे च च ॥१॥'};
+    const rows = [['अग्निमीळे',[['अग्निम्','Agni'],['ईळे','I praise']]],['च','and'],['च','also']];
+    const words = compileGlosses(verse,rows);
+    assert.equal(words.length,3);
+    assert.deepEqual(words.flat().map(w=>w.meaning),['Agni','I praise','and','also']);
+    for (const invalid of [rows.slice(1), [...rows,rows[1]], rows.slice().reverse(),
+      [['अग्निमीळे',[]],...rows.slice(1)], [...rows.slice(0,2),['च',' ']]]) {
+      assert.throws(()=>compileGlosses(verse,invalid),/word meaning/);
+    }
+  });
+
+  it('covers each source form in the completed books and excerpts', () => {
+    const excerpts = {'valmiki-ramayana':250, 'mahabharata':15, 'rigveda-samhita':9, 'ramcharitmanas':4};
+    const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
+      'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
+      'pranavopanishat','skanda-upanishad',...Object.keys(excerpts)];
+    for (const slug of books) {
+      const {chapters} = require('../content/scriptures/'+slug+'.json');
+      const glosses = require('../scripture-reminders/glosses/'+slug+'.json');
+      const verses = chapters.flatMap(c=>c.verses.map(v=>({
+        id:(c.reference ?? c.number)+'.'+v.number, sanskrit:v.text
+      }))).slice(0,excerpts[slug]);
+      for (const {id,sanskrit} of verses) {
+        if (!writtenForms(sanskrit).length) continue;
+        assert(glosses[id],slug+' '+id);
+        const words = compileGlosses({id,sanskrit},glosses[id]);
+        if (slug === 'valmiki-ramayana' && id === '1.21') {
+          assert.equal(words.length,13);
+          assert.equal(words[12][0].meaning,'Kaikeyī');
+        }
+      }
+    }
+  });
+
   it('keeps inline text, paragraph boundaries and decoded entities', () => {
     assert.equal(plainText('<p><em>A</em> &amp; B<br>C</p><p>D</p>'), 'A & B\nC\nD');
   });
@@ -33,8 +68,10 @@ describe('Scripture Reminders', () => {
       add('first');
       write('src/app/data/scriptures.ts','export const scriptureBooks = [];');
       write('scripture-reminders/labels.json','{}');
+      write('scripture-reminders/glosses/first.json',JSON.stringify({'1.2':[['सूर्यः','the sun']]}));
       write('scripture-reminders/word-meanings.json',JSON.stringify({
-        sanskrit:{'चैव':['च','एव'],'च':'and','एव':'indeed'}, awadhi:{'जो':'who'}
+        sanskrit:{'चैव':['च','एव'],'च':'and','एव':'indeed','वनम्':'forest','फलम्':'fruit','फलं':'result'},
+        awadhi:{'जो':'who','वनम्':'forest'}
       }));
       write('content/drafts/articles/first.md','---\nscriptureChapterFor: first\nchapter: 1\n---\nPRIVATE');
       const output = path.join(root,'scripture-reminders');
@@ -44,6 +81,9 @@ describe('Scripture Reminders', () => {
         {text:'च',roman:'ca',meaning:'and'}, {text:'एव',roman:'eva',meaning:'indeed'}
       ]);
       assert.equal(words.awadhi['जो'][0].meaning,'who');
+      assert.deepEqual(words.sanskrit['वनं'],[{text:'वनं',roman:'vanaṃ',meaning:'forest'}]);
+      assert.equal(words.sanskrit['फलं'][0].meaning,'result');
+      assert.equal(words.awadhi['वनं'],undefined);
       add('added-later');
       const hash = createHash('sha256').update(JSON.stringify(chapter)).digest('hex');
       write('content/articles/first.md', [
@@ -57,6 +97,10 @@ describe('Scripture Reminders', () => {
       assert.equal(verses[0].meaning,'Fire');
       assert.equal(verses[1].meaning,undefined);
       assert.equal(verses[1].text,'सूर्यः');
+      assert.equal(verses[0].words,undefined);
+      assert.deepEqual(verses[1].words,[[{text:'सूर्यः',roman:'sūryaḥ',meaning:'the sun'}]]);
+      write('scripture-reminders/glosses/first.json','{"1.3":[]}');
+      assert.throws(()=>build(root,output),/Unknown verse/);
     } finally { fs.rmSync(root,{recursive:true,force:true}); }
   });
 });

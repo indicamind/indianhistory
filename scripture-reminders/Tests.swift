@@ -40,6 +40,15 @@ enum ReadingTests {
         precondition(lookup.total == 3 && lookup.matched == 2)
         precondition(lookup.words.map(\.meaning) == ["Agni", "I praise", "Agni", "I praise"])
         precondition(glossary.lookup("अग्निमीळे", book: "ramcharitmanas").words.isEmpty)
+        let annotated = Verse(id: "1.1", text: "अग्निमीळे", roman: "agnimīḷe",
+                              meaning: nil, explanation: nil, words: [[fire, praise]])
+        let specific = glossary.lookup(annotated, book: "ramcharitmanas")
+        precondition(specific.matched == 1 && specific.total == 1)
+        precondition(specific.words.map(\.meaning) == ["Agni", "I praise"])
+        let plain = Verse(id: "1.2", text: "अग्निमीळे अन्य", roman: "agnimīḷe anya",
+                          meaning: nil, explanation: nil, words: nil)
+        let fallback = glossary.lookup(plain, book: "rigveda-samhita")
+        precondition(fallback.matched == 1 && fallback.total == 2)
         let a = Chapter(title: "I", hash: "a", count: 2, translated: 1)
         let b = Chapter(title: "II", hash: "b", count: 1, translated: 0)
         let first = Book(slug: "one", name: "One", original: "", aliases: "", chapters: [a,b])

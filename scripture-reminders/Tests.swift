@@ -89,6 +89,16 @@ enum ReadingTests {
         precondition(p.advance(beginning, in: first) == middle)
         precondition(p.advance(middle, in: first) == end)
         precondition(p.advance(beginning, in: first) == end && p.resume(first) == end)
+        // Going back twice changes the bookmark, including across a chapter boundary.
+        // Snooze or a restart keeps that place. Done or close advances just one.
+        precondition(p.moveBack(in: first) == middle && p.resume(first) == middle)
+        precondition(p.bookmarks[first.slug]?.hash == a.hash)
+        precondition(p.moveBack(in: first) == beginning)
+        precondition(p.moveBack(in: first) == nil)
+        p = try JSONDecoder().decode(Preferences.self, from: JSONEncoder().encode(p))
+        precondition(p.resume(first) == beginning)
+        precondition(p.advance(beginning, in: first) == middle && p.resume(first) == middle)
+        precondition(p.advance(middle, in: first) == end)
         p.set(beginning, in: second)
         p = try JSONDecoder().decode(Preferences.self, from: JSONEncoder().encode(p))
         precondition(p.showWords)

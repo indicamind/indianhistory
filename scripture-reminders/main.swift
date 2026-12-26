@@ -40,7 +40,7 @@ final class ReadingPanel: NSPanel {
                   event.modifierFlags.intersection([.command, .control, .option, .shift]).isEmpty,
                   let key = event.specialKey, key == .leftArrow || key == .rightArrow else { break }
             guard !event.isARepeat, unlocked() else { return }
-            if key == .leftArrow { reader.previous() } else { reader.forward() }
+            if key == .leftArrow { reader.previous() } else { reader.advance(immediate: true) }
             return
         case .leftMouseDown:
             resize = compact ? nil : PanelLayout.Resize(frame, at: convertPoint(toScreen: event.locationInWindow))
@@ -255,7 +255,6 @@ final class Reader: NSObject, ObservableObject {
     }
 
     var book: Book { library.books.first { $0.slug == prefs.selected }! }
-    var reviewing: Bool { position != prefs.resume(book) }
     var finished: Bool { prefs.bookmarks[book.slug]?.finished == true }
     var quiet: Bool { prefs.isQuiet(Calendar.current.component(.hour, from: Date())) }
 
@@ -398,26 +397,17 @@ final class Reader: NSObject, ObservableObject {
     }
 
     func previous() {
-        if let earlier = book.previous(position) { display(earlier) }
-    }
-
-    func forward() {
-        if reviewing {
-            if let next = book.next(position) { display(next) }
-        } else {
-            advance(immediate: true)
-        }
+        guard unlocked(), verse != nil else { return }
+        var changes = prefs
+        guard let earlier = changes.moveBack(in: book), save(changes) else { return }
+        display(earlier)
     }
 
     func advance(immediate: Bool) {
         guard unlocked(), verse != nil else { return }
-        if reviewing {
-            if immediate { show() } else { dismiss(after: prefs.interval) }
-            return
-        }
-        let next = prefs.advance(position, in: book)
-        save()
-        guard error.isEmpty else { return }
+        var changes = prefs
+        let next = changes.advance(position, in: book)
+        guard save(changes) else { return }
         if immediate, let next { display(next) } else { dismiss(after: prefs.interval) }
     }
 
@@ -548,7 +538,7 @@ struct ReaderView: View {
                     if reader.configuring || reader.verse == nil { reader.dismiss(after: reader.prefs.interval) }
                     else { reader.advance(immediate: false) }
                 } label: { Image(systemName: "xmark") }
-                .help(reader.configuring || reader.reviewing ? label("Close") : label("Mark read and close"))
+                .help(reader.configuring || reader.verse == nil ? label("Close") : label("Mark read and close"))
             }
             .foregroundStyle(.secondary).buttonStyle(.plain).padding(.horizontal, 18)
             Divider()
@@ -588,7 +578,7 @@ struct PassageView: View {
             Text(b.name).font(.system(size: 23, weight: .semibold, design: .serif)).lineLimit(2)
             Text(b.chapters[p.chapter].title).lineLimit(2).foregroundStyle(.secondary)
             HStack {
-                Text((reader.reviewing ? label("Review") + "  ·  " : "") + verse.id).bold()
+                Text(verse.id).bold()
                 Spacer().frame(height: 16).overlay {
                     if #unavailable(macOS 14) { DragSpace() }
                 }
@@ -665,7 +655,7 @@ struct PassageView: View {
             }.fixedSize()
             Spacer().frame(height: 26).overlay(DragSpace())
             Button(label("Done")) { reader.advance(immediate: false) }
-            Button(reader.reviewing ? label("Return") : b.next(p) == nil && !prefs.repeatBook ? label("Finish") : label("Next")) {
+            Button(b.next(p) == nil && !prefs.repeatBook ? label("Finish") : label("Next")) {
                 reader.advance(immediate: true)
             }.buttonStyle(.borderedProminent)
         }.padding(16)

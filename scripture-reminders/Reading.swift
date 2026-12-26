@@ -210,7 +210,12 @@ struct Preferences: Codable {
         return result
     }
 
-    // Only a deliberate advance of the pending passage changes the stored place.
+    mutating func moveBack(in book: Book) -> Position? {
+        guard let current = resume(book), let earlier = book.previous(current) else { return nil }
+        set(earlier, in: book)
+        return earlier
+    }
+
     mutating func advance(_ displayed: Position, in book: Book) -> Position? {
         guard let pending = resume(book) else { return nil }
         guard displayed == pending else { return pending }

@@ -18,11 +18,11 @@ Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.250,
 | Control | Effect |
 | --- | --- |
 | Timer | Open the minutes dropdown and choose a common interval or use the ranges for any value from 1 to 240 minutes. Changes save immediately. The countdown starts when you select Done or × and waits while the panel is open or minimized. Snooze overrides the interval once. |
-| ← and → | Click the reading panel or choose **Read now** to give it keyboard focus. Move one passage at a time. Reviewing earlier passages keeps your bookmark. Pressing → at the pending passage marks it read, like **Next**. |
+| ← and → | Click the reading panel or choose **Read now** to give it keyboard focus. The arrows work like **Previous** and **Next**, updating your bookmark one passage at a time. |
 | A− and A+ | Adjust reading text from 14 to 36 points. The number between the buttons shows the current size. Changes save immediately and apply across books. |
 | Next | Mark the current passage read and open the next one immediately. |
 | Done or × | Mark the current passage read and wait for the next interval. Closing settings leaves progress untouched. |
-| Previous | Review earlier passages without moving the saved position. Return goes back to the pending passage. Closing a review leaves that passage pending. |
+| Previous | Move the bookmark back one passage. If you go back to 1.22 and choose **Done** or ×, the next reminder shows 1.23. **Snooze** keeps you at 1.22. |
 | Snooze | Show the same pending passage after 5, 10, 15, 30 or 60 active minutes. |
 | Repeat book | Restart at the beginning after the final passage. With repeat disabled, reminders stop at the end of the book. |
 

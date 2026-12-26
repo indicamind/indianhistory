@@ -40,11 +40,11 @@ The word columns count passages with original verse-specific meanings, passages 
 
 ## English translations in the four Vedas
 
-Of the 45,901 indexed entries in the 30 works under the four Vedas, **15,854 have original English readings and 30,047 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+Of the 45,901 indexed entries in the 30 works under the four Vedas, **15,878 have original English readings and 30,023 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Next passage |
 | --- | ---: | --- |
-| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 517 of 10,552 | Maṇḍala 1, hymn 44, verse 1 (reader entry 1.518). Continue through maṇḍala 10. |
+| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 541 of 10,552 | Maṇḍala 1, hymn 46, verse 1 (reader entry 1.542). Continue through maṇḍala 10. |
 | [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-11.md) | 1,252 of 5,930 | Book 4. Books 1–3, 11 and 15–17 are available. Finish 4–10, 12–14 and 18–20. |
 | [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-09.md) | 679 of 2,686 | Section 10. Continue through section 40. |
 | [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 646 of 5,771 | Reader entry 1.647, the reference for section 5. Preserve the parallel recension references. |

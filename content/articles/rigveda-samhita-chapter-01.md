@@ -4,7 +4,7 @@ excerpt: >-
   The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 scriptureChapterFor: rigveda-samhita
 chapter: 1
-publishedThroughVerse: 517
+publishedThroughVerse: 541
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +13,7 @@ textSourceHash: "02390c3b4b06df64cf864908fbce3ac50c4022dfbaead7fbcc865f81b795f53
 
 The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 
-The English follows the Sanskrit through hymn 1.43. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. Hymns 1.41–1.43 ask the Ādityas for protection, Pūṣan for a safe road, and Rudra and Soma for well-being. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The English follows the Sanskrit through hymn 1.45. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. Hymns 1.41–1.43 ask the Ādityas for protection, Pūṣan for a safe road, and Rudra and Soma for well-being. Hymns 1.44 and 1.45 call on Agni to bring the gods to the morning sacrifice. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 1.1
 
@@ -5184,6 +5184,246 @@ Soma, cherish the children of yours, the immortal one, in the highest seat of tr
 ### Explanation
 
 The wording is compressed. “Summit” and “centre” render the images of a head and a navel. How these images connect to the offspring of Soma is uncertain.
+
+## 1.518
+
+### Meaning
+
+Immortal Agni, bring the giver the wondrous, shining bounty of Dawn. Jātavedas, bring today the gods who wake at daybreak.
+
+### Explanation
+
+Hymn 1.44 opens with a double request. Agni is to bring both Dawn’s gift and the gods themselves to the person making the offering.
+
+## 1.519
+
+### Meaning
+
+Agni, you are the welcome messenger who carries offerings, the charioteer of the rites. In company with the Ashvins and Dawn, grant us the strength of brave sons and great renown.
+
+### Explanation
+
+The charioteer directs the course of the sacrifice. The two Ashvins accompany Dawn in the prayer for a flourishing household.
+
+## 1.520
+
+### Meaning
+
+Today we choose for our messenger Agni the good, beloved of many. At each daybreak he has smoke for his banner and light for his spear. He lends splendour to the rites of sacrifice.
+
+### Explanation
+
+The image moves from the column of smoke that marks the fire’s position to the brightness of the flame. The precise sense of *bhāṛjīka* is uncertain.
+
+## 1.521
+
+### Meaning
+
+At daybreak I praise Agni Jātavedas, best and youngest of guests, well supplied with offerings and welcome to the giver’s people. May he go to the gods.
+
+### Explanation
+
+The guest received at the human hearth is also the envoy who leaves it on the worshippers’ behalf.
+
+## 1.522
+
+### Meaning
+
+I shall praise you, immortal Agni, giver of enjoyment to all. Worthy of the feast, carrier of offerings, you are the undying protector who best performs the sacrifice.
+
+### Explanation
+
+The singer calls Agni both a guest entitled to a share in the feast and the priest who conducts it.
+
+## 1.523
+
+### Meaning
+
+Youngest one, speak well of the singer. Sweet of tongue, well supplied with offerings, prolong Praskaṇva’s days that he may live, and pay homage to the company of gods.
+
+### Explanation
+
+The singer names Praskaṇva as the beneficiary of the prayer. Agni’s tongue is the flame with which he takes the offering.
+
+## 1.524
+
+### Meaning
+
+The clans kindle you together as the all-knowing priest who calls the gods. Agni, invoked by many, bring the discerning gods here swiftly.
+
+### Explanation
+
+The many human voices calling on Agni answer to his own office as the priest who summons the gods.
+
+## 1.525
+
+### Meaning
+
+At the breaking of night we call on Savitṛ, Dawn, the two Ashvins, Bhaga and Agni. The Kaṇvas have pressed Soma and kindle you, bearer of offerings, master of the good rite.
+
+### Explanation
+
+The first line lists the gods without a verb. The invocation is implicit. The second line names the family tending the fire.
+
+## 1.526
+
+### Meaning
+
+Agni, you are lord of the rites and messenger of the clans. Bring today the gods who wake at dawn and see the sunlight, that they may drink Soma.
+
+### Explanation
+
+The verse gives Agni authority over the ceremony and makes him responsible for bringing the invited guests.
+
+## 1.527
+
+### Meaning
+
+Agni of shining wealth, you have blazed through the dawns of old for all to see. You are a protector in the settlements, the priest who stands before men at their sacrifices.
+
+### Explanation
+
+The past tense recalls earlier dawns. The present tense places the same fire among the people now performing the rite.
+
+## 1.528
+
+### Meaning
+
+God Agni, as Manu did, we would set you in place to accomplish the sacrifice, as the invoking priest who serves in season, a discerning, swift and deathless messenger.
+
+### Explanation
+
+The word *ṛtvij* connects priestly work with its proper time. Manu provides the human precedent for installing Agni.
+
+## 1.529
+
+### Meaning
+
+When you go on your errand, bright as a friend, the priest who stands between us and the gods, Agni’s flames flash like the roaring waves of a river.
+
+### Explanation
+
+The singer turns from speaking to Agni to describing his flames. The comparison brings the sound of rushing water into the picture of the fire.
+
+## 1.530
+
+### Meaning
+
+Agni, whose ears are quick to hear, listen with the gods who travel with you and bear the offerings. Let Mitra, Aryaman and those who come at dawn to the rite sit down on the strewn grass.
+
+### Explanation
+
+The *barhis* is the grass spread out to seat the divine guests.
+
+## 1.531
+
+### Meaning
+
+Let the generous Maruts, whose tongue is Agni, hear the praise. They foster the sacred order. Let Varuṇa, steadfast in his ordinances, drink Soma with the Ashvins and Dawn.
+
+### Explanation
+
+The Maruts receive offerings through the fire. The closing invitation singles out Varuṇa and names his companions at the drink.
+
+## 1.532
+
+### Meaning
+
+Agni, worship here the Vasus, the Rudras and the Ādityas, the company sprung from Manu who conduct the rite well and sprinkle it with ghee.
+
+### Explanation
+
+Hymn 1.45 opens by naming three groups of gods. The relation of the company descended from Manu to these groups is uncertain.
+
+## 1.533
+
+### Meaning
+
+Agni, the discerning gods are ready to heed the giver. You whose horses are red, who delight in song, bring all thirty-three of them.
+
+### Explanation
+
+The number gathers the different divine companies into one invitation. This verse does not assign a number to each group.
+
+## 1.534
+
+### Meaning
+
+Jātavedas, keeper of a mighty ordinance, hear Praskaṇva’s call as you heard the calls of Priyamedha, Atri, Virūpa and Aṅgiras.
+
+### Explanation
+
+The ending *-vat* on each of the four names asks Agni to respond as he did for those earlier singers.
+
+## 1.535
+
+### Meaning
+
+The Priyamedhas raised a mighty cry for help. They called on Agni, who rules the rites and shines with brilliant flame.
+
+### Explanation
+
+Priyamedha appeared as a single name in the preceding verse. Here the plural identifies a company of singers.
+
+## 1.536
+
+### Meaning
+
+Good Agni, to whom ghee is offered, listen closely to these songs with which the sons of Kaṇva call on you for help.
+
+### Explanation
+
+The singers identify themselves through their descent from Kaṇva. Their words accompany the liquid offering.
+
+## 1.537
+
+### Meaning
+
+Agni of most splendid fame, beloved of many, the people in the clans call on you, whose hair is flame, to carry the offering.
+
+### Explanation
+
+The upward movement of the flames gives Agni his blazing hair. The verse ends with the task the people ask him to perform.
+
+## 1.538
+
+### Meaning
+
+Agni, in their quests for heaven the inspired singers have installed you as the invoking priest who serves in season, most skilled at finding wealth, quick to hear and renowned far and wide.
+
+### Explanation
+
+The singers appoint Agni to a priestly office and praise his ability to find the wealth they seek.
+
+## 1.539
+
+### Meaning
+
+Agni of great radiance, the inspired singers have pressed Soma. Carrying the offering, they have stirred you to come to the food on behalf of the mortal giver.
+
+### Explanation
+
+The singers carry the offering toward the fire and call the fire itself into motion toward the food.
+
+## 1.540
+
+### Meaning
+
+Born of strength, good and bountiful one, seat the company of gods who travel at dawn here on the grass today to drink Soma.
+
+### Explanation
+
+Agni receives the guests and sees them seated. The invitation specifies their arrival in the morning.
+
+## 1.541
+
+### Meaning
+
+Agni, worship the company of gods as they turn this way at the calls raised together. Generous gods, here is the Soma. Drink it, kept overnight.
+
+### Explanation
+
+The last line turns directly to the guests. The word *tiroahnyam* identifies the Soma as carried over from the preceding day.
 
 ## Sources
 

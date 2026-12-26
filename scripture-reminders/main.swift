@@ -199,21 +199,24 @@ struct PanelScroll<Content: View>: View {
 struct CompactView: View {
     @ObservedObject var reader: Reader
     var body: some View {
-        HStack(spacing: 8) {
-            Image(systemName: "book.closed.fill").foregroundStyle(.orange)
-            VStack(alignment: .leading, spacing: 1) {
-                Text(reader.book.name).font(.callout.bold()).lineLimit(1)
-                Text(reader.configuring ? label("Settings") : reader.verse?.id ?? "")
-                    .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+        HStack(spacing: 0) {
+            HStack(spacing: 8) {
+                Image(systemName: "book.closed.fill").foregroundStyle(.orange)
+                VStack(alignment: .leading, spacing: 1) {
+                    Text(reader.book.name).font(.callout.bold()).lineLimit(1)
+                    Text(reader.configuring ? label("Settings") : reader.verse?.id ?? "")
+                        .font(.caption).foregroundStyle(.secondary).lineLimit(1)
+                }
             }
-            DragSpace().frame(minWidth: 42).layoutPriority(-1)
+            .padding(.leading, 12)
+            .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+            .overlay(DragSpace())
+
             Button(action: reader.restore) {
                 Image(systemName: "arrow.up.left.and.arrow.down.right")
-                    .frame(width: 26, height: 28).contentShape(Rectangle())
+                    .frame(width: 46, height: PanelLayout.compactSize.height).contentShape(Rectangle())
             }.buttonStyle(.plain).help(label("Restore")).accessibilityLabel(label("Restore"))
         }
-        .padding(.horizontal, 12)
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .background(Color(nsColor: .windowBackgroundColor))
         .clipShape(RoundedRectangle(cornerRadius: 10))
         .overlay(RoundedRectangle(cornerRadius: 10).stroke(.secondary.opacity(0.3)))
@@ -644,6 +647,10 @@ struct PassageView: View {
                     Text(credit).font(.caption).foregroundStyle(.secondary)
                 }
             }
+            // Let the scroll view handle overflow instead of compressing
+            // wrapped lines to make room for the glossary.
+            .lineLimit(nil)
+            .fixedSize(horizontal: false, vertical: true)
             .textSelection(.enabled).frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 5).padding(.bottom, 16)
             .draggableGaps()

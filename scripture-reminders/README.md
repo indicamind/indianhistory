@@ -28,7 +28,7 @@ Drag an edge or corner to resize the panel. To move it, drag an empty space such
 
 On macOS 14 and later you can also drag beside the book and chapter titles, after the end of a line, between passage sections, and between the word and meaning columns. These spaces follow the text as you scroll or resize the panel.
 
-Click **−** to minimize the panel to a floating rectangle. Drag the empty space between the title and the expand button to move it. Click the diagonal arrows to restore the panel to its previous size at the new location. Minimizing keeps the passage open and pauses the reminder countdown. It also preserves unsaved settings.
+Click **−** to minimize the panel to a floating rectangle. Drag the book icon, title, verse number or empty space to move it. Click the diagonal arrows to restore the panel to its previous size at the new location. Minimizing keeps the passage open and pauses the reminder countdown. It also preserves unsaved settings.
 
 The timer waits while a panel is open and pauses during quiet hours, screen lock, sleep or a user switch. Quiet hours use local time and can cross midnight. Locking the screen hides a pending passage without marking it read. The app keeps one reading session active per macOS user.
 

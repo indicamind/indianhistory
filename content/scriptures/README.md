@@ -57,7 +57,7 @@ The English translations of all six Panchatantra chapters and all nineteen Raghu
 
 ## Ramayana collection
 
-The English translation of all 2,265 passages in Valmiki’s Bala Kanda, 1.1.1–1.77.29, appears in `valmiki-ramayana-chapter-01.md`. The reader treats an entire kanda as one chapter. The next verse opens Ayodhya Kanda at 2.1.1, reader ID `2.1`. Keep the Devanagari text’s printed sarga and verse numbers intact. In this source the answer to Trishanku at 1.57.1 (reader 1.1698) precedes his appeal at 1.58.21–22 (reader 1.1742–1.1743). The reading notes explain this reversal and preserve the source order.
+The English translation of all 2,265 passages in Valmiki’s Bala Kanda, 1.1.1–1.77.29, appears in `valmiki-ramayana-chapter-01.md`. The reader treats an entire kanda as one chapter. The first eight sargas of Ayodhya Kanda, 2.1.1–2.8.39, appear in `valmiki-ramayana-chapter-02.md`. Continue with 2.9.1, reader ID `2.328`. Keep the Devanagari text’s printed sarga and verse numbers intact. In this source the answer to Trishanku at 1.57.1 (reader 1.1698) precedes his appeal at 1.58.21–22 (reader 1.1742–1.1743). The reading notes explain this reversal and preserve the source order.
 
 All seven `ramcharitmanas-chapter-*.md` manuscripts cover the Awadhi text of Tulsidas in this collection. Each numbered passage can contain several lines or stanzas. The seven chapters contain 760, 664, 98, 61, 121, 273 and 270 passages respectively.
 

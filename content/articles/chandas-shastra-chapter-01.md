@@ -6,7 +6,7 @@ excerpt: >-
   exposition, and the full sūtra corpus on Vedic and classical metres.
 scriptureChapterFor: "chandas-shastra"
 chapter: 1
-summaryVerses: [128,243,246,247,248,249,250,251,257,258,259,406,870,871,872,895]
+summaryVerses: [128,258,259,870,872,895]
 tags:
   - Scriptures
   - Chandas Shastra
@@ -2502,11 +2502,27 @@ The last three entries lead into the series continued on the next page. The para
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, continued:] *Mahācapalā Gītyubhayavipulā*, *Mahācapalādivipulā*, *Mahācapalāpathyā*, ... *Ra-vipulā*, *Ramyāmālā*, *Rāmā*, *Lalitām*, *Lalitapadam*, *Lālasā*, *Lāsinī*, *Līlākara*, *Vakragati*, *Varatanu*, *Varasundarī*, *Varūthinī*, *Vallarī* (113), *Vasumatī* (134), *Vaṃśasthavilam*, *Vāṇī* (119), *Vāsantī* (114), *Vigīti* (110), *Vitānam* (151), *Vidagdhaka* (148), *Vidyādhara* (142), *Vidyut* (108), *Vidyutkāntā*/*Vidyunmālā* (137, 182), *Vidyullekhā* (87), *Vidhvaṅkamālā* (136), *Viparītākhyānakī* (136), *Viparītapathyāvaktram*, *Vipinatilakam* (161), *Vipulāryā* (177), *Vibudhapriyā* (151), *Vimohā* (113), *Vilāsa* (180), *Vilāsinī* (156), *Viśloka* (183), *Veśyāprīti*, *Vaitālīyam*, *Vaitālīya-cāruhāsinī*, *Vaitālīyāparāntikā*, *Vaitālīyodīcyavṛtti*, *Vaiśvadevī*, *Vrīḍā*, *Vyāla*, *Śaṅkhadhārī*, *Śaṅkhanārī*, *Śambhu*, *Śarabham*, *Śara*, *Śaśiprabhā*, *Śārdūlavikrīḍitam*, *Śikhaṇḍitam* (135), *Śikhā* (134), *Śiśubhṛtā* (91), *Śīrṣa* (170), *Śuddhavirāṭ*, *Śubhacaritam* (63), *Śeṣarāja*, *Śailaśikhā*, *Śobhā*, *Saṅkīrṇavipulā*, *Samānī* (167), *Sandoha*, *Samṛddhi* (122), *Sammohā* (103), *Saralam* (189, 106), *Sarī* (103), *Salilanidhi* (111), *Savipulā* (60), *Sāra*, *Siṃhavikrīḍitam*, *Sudhālaharī*, *Sumati*, *Surasā* (113), *Surāmā* (177), *Sulalitā* (177), *Suvadanā*, *Suvāsa* (117), *Suvilāsā* (177), *Suṣamā* (137), *Senikā* (111, 151), *Somarājī* (113), *Saurabhakam* (167), *Skandhakam* (110), *Sragviṇī* (161), *Svaragītikā* (151), *Svairiṇīkrīḍanam* (149), *Haranartanam* (152)..."
+36, Mahācapalā in Gīti with both halves expanded. 1487, Mahācapalā expanded at the beginning. 1 15, regular Mahācapalā.
+
+Detached figures, in order, are 169, 165, 165, 153, 10 7, 168, 168, 58, 10 7, 148, 178, 113, 106, 104, 117, 155, 177, 155, 113, 16, 51, 51, 51, 51, 51, 51.
+
+Names of metres. Ra-vipulā, Spāmālā, Pāmālī, Lalita, Lalitapada, Lālasā, Lāsinī, Līlākara, Kragati, Varatanu, Varasundarī, Varūthinī. 14. 113, Vallarī. 146. 134, Vasumatī. 104. 78, Vaṃśasthavila. 119, Vāṇī. 147. 114, Vāsantī. 110, Vigīti. 178. 151, Vitāna. 148, Vidagdhaka. 142, Vidyādhara. 108, Vidyut. 137, 182, Vidyunmālā. 87, Vidyulekhā. 136, Vidhvaṅkamālā. 136, Viparītākhyānaka. Viparītāpathyāvaktra. 161, Vipinatilaka. 177, Vipulā Āryā. 151, Vibudhapriyā. 113, Vimohā. 180, Vilāsa. 156, Vilāsinī. 183, Viśloka.
+
+The figures that follow are 106, 150, 106, 158, 137, 137, 119, 132, 149, 143, 144, 106, 105, 14, 105, 1, 116, 75, 187, 161, 105, 113, 1 14, 161.
+
+Veśyāprīti, Vaitālīya, Vaitālīya Cāruhāsina, Vaitālīya Aparāntikā, the northern form of Vaitālīya, Vaiśvadevī, Vrīḍā, Ṭhayāla, Śaṅgadhārī, 3, Śaṅkanārī, Śambhu, Śarabha, Śara, Śaśiprabha, Śādika, Śārdūlavikrīḍita. 15. 135, Śikhaṇḍita. 119. 134, Śikhā. 91, Śiśubhṛtā. 170, Śīṣa. Śuddhavirāṭ. 177. 63, Śubhacarita. Śeṣarāja. 136, 143, 177, 177, 67. Śailaśikhā, Śobhā, mixed Vipulā. 167, Samānī. Sandoha. 122, Samṛddhi. 103, Sammohā. 189, 106, Sarala. 103, Sarī. 111, Salilanidhi. 60, Savipula.
+
+Page figures. 132, 116, 10 7, 113, 165, 177, 10 7, 72, 17, 163, 1 04, 10, 4, 1650, 11. Sāra, Siṃhavikrīḍita, Sudhālaharī, Sumati.
+
+Page and name of metre. 113, Surasā. 177, Surāma. 177, Sulalitā. Suvadanā. 117, Suvāsa. 177, Suvilāsā. 137, Suṣamā. 111, 151, Senikā. 113, Somarājī. 177. 167, Sauralaka. 110, Skandhaka. 177. 161, Sragviṇī. 151, Kharagītikā. 150. 149, Khairiṇīkrīḍana. 152, Haranartana. 59, Hari. Hariṇaputa. 169, Hariṇī. 145, Halamukhī. 139, 169, Haṃsa. 148. 117, Haṃsaśyenī. 104, Haṃsī. 106, Hāravatī. 104, 117, Hārī. 167, Hārītabandha.
+
+The last detached figures are 163, 177, 165, 108, 108, 113, 135, 105, 87, 10 3, 142, 134, 170, 161, 157, 161, 105, 10 7, 148, 94, 1130, 119, 167, 113, 1 05, 105.
+
+Alphabetical index of the rules on metre. The two sets of headings give chapter, rule, page, then chapter, rule and a broken heading. Under *a* comes “Gīti has halves equal to the first half” (4.28).
 
 ### Explanation
 
-Continues the classical metre index from *Mahācapalā* and *Ra*-initial metres through *Ha*-initial *Haranartanam*.
+The first list ends the index of metres. Several names, among them Spāmālā, Pāmālī, Ṭhayāla and Śīṣa, are uncertain in this transcription. The neighbouring entries help restore the missing syllables of Vaitālīya and the initial consonant of Śārdūlavikrīḍita. The figures reproduce the sequence of the columns as transmitted, including apparent fusions such as 1487. In the new index, 4.28 describes a Gīti in which both halves follow the first half of an Āryā.
 
 ## 1.244
 
@@ -2532,61 +2548,111 @@ Rule 4.8 reads *atha*, “now,” where the index has *adha*. The extra upright 
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] *Akrūrapadā* (7.10), *Aṣṭākṣara* (2.15), *Atiśakvarī* (7.1), *Atijagatī* (7.1), *Atidhṛti* (7.1), *Atyaṣṭi* (7.1), *Anuṣṭup* (2.14)..."
+Udgatā, on one side sa and ja … 86. Elsewhere, Rāta and Māṇḍavya … 7.35, p. 177. In Aparavaktra, two na groups … Uddharṣiṇī according to Saitava, 7.10, p. 151. 5.40.
+
+Aparājitā, two na groups and sa … 7.6, p. 149. Upacitraka, two sa groups, sa, a light syllable and a heavy one, 5.32, p. 90. Apavāhaka, ma and na, then two na groups … 7.32, p. 175. Upariṣṭājjyotis, with the last foot, 3.54, p. 29. In an odd foot, Cāruhāsinī, 4.40, p. 62. Upariṣṭādbṛhatī, at the end, 3.31, p. 21.
+
+In an odd foot, with the third, the northern … Upasthitaprakupita, 5.28, p. 88. 4.38. Upasthitā, a ja group, ja and a heavy syllable … 6.14, p. 115. 5.31. Eight groups in a half, Āryā … 4.31, p. 57. Upendravajrā, ja and ta, ja and a heavy syllable, then a heavy syllable, 6.16, p. 118. Avitatha, na and ja, bha and ja … 6.27, p. 54. 8.14. In both halves, Mahācapalā. 186.
+
+Aśvalalita, na and ja, bha and ja … 169. Urobṛhatī according to Yāska, 3.30, p. 21. 7.27. “There are eight Vasus,” 1.15, p. 6. Uṣṇih, two Gāyatrī feet and a Jagatī foot, 3.18, p. 16. Asaṃbādhā, ma and ta, na and sa … 7.5, p. 149.
+
+Under ū. With one syllable less or more … 3.59, p. 35. 8.1, p. 179. A fragment, “śyapū …” Ākhyānakī, two ta groups, ja and a heavy syllable … 5.38, p. 94. For the Ṛg verses, three times, 2.8.
 
 ### Explanation
 
-Continues the sūtra index for *a*-initial sūtras.
+The index quotes only the start of each rule. A group such as *ja* denotes three syllables, here light, heavy, light. A single *g* stands for one heavy syllable. The full rule at 5.40 supplies the name Aparavaktra where the index has *aparavanne*. The opening words at 3.54 give the reading “with the last foot.” The figures between entries survive in the order in which the two columns have merged.
 
 ## 1.247
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] *Aparijāta* (5.24), *Aprameya* (6.12), *Abhīkā* (6.36), *Ardha* (4.13)..."
+3.66, p. 40. Through Triṣṭubh inclusive, what belongs to the seers … 4.9, p. 45. Ṛṣabhagajavilasita, 7.15, p. 156. In a doubtful case, from the beginning, 3.61, p. 38. Under e. A four-foot form with six syllables to a foot … 3.8, p. 13. A metre with the stated foot may have one, two, three or four feet, 3.7, p. 12.
+
+Chapter, rule, page. Chapter, rule, page.
+
+In one set of five, the metre … 3.55, p. 33. The symbols for heavy and light, 1.9, p. 4. With one, Triṣṭubh is Jyotiṣmatī, 3.50, p. 27. Two heavy syllables, or a heavy one last, in the middle or first, and with light syllables, 4.13, p. 46. One apiece in the remainder, 2.12. 4.33. 8.33, p. 194. Gaurī, two na groups, na and sa, a heavy syllable, 147. With these, Pādākulaka, 4, 65. Gaurī, two na groups and two ra groups, 5, 181. “Heavy, light” gives Vṛtta, 7.24, p. 166. 3.19, p. 16. “Heavy, light” gives Samānī, 5.6, p. 72. 6.1, 14.
+
+Kanakaprabhā, sa and ja, sa and ja, 182. Kāntotpīḍā, bha and ma, sa and ma, 6.40, p. 142. Cañcalākṣikā, two na groups and two ra groups, 6.36, p. 141. One hundred and four syllables make Utkṛti. “What? Speak!” illustrates bha. 1, 42. 1.7. Kuṭilagati, two na groups, two ta groups … Subtract four at a time … 42. 8, 183. Kuṭilā, ma and bha, na and ya, 8.10. Four at a time from the Prājāpatya … 2.11.
 
 ### Explanation
 
-Continues the sūtra index covering *a*-initial entries.
+The word after the heading *e* is damaged. The count six comes from the six seasons, *ṛtu*. Rule 4.13 describes ways of filling four units of time. Two heavy syllables take four units, as do one heavy and two light syllables in any order, or four light syllables. The same two signs *g* and *l* serve different purposes in the two entries below. They give the ending in Samānī and repeat throughout a foot in Vṛtta.
 
 ## 1.248
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] *Āpātalikā* (4.35), *Āryā* (4.14), *Āryāgīti* (4.31), *Āśīḥ* (3.63), *Āsurī* (2.4)..."
+184. A four-syllable and a six-syllable foot, and three … 3.47, p. 25. 8.2, p. 180. Kumāralalitā, 3.11, 17. 3, 107.
+
+Kusumavicitrā, na and ya, na and ya, 6.35, p. 140. Candrāvatī, two na groups, another na and sa, 7, 1, 11, 152. Kusumitalatāvellitā, 7.11, p. 162. Capalā, the second … 4.24, p. 52. Capalā, a na group in the odd foot, 5.16, p. 76. Krauñcapadā, bha and ma, sa and bha … Citrapadā, two bha groups and two heavy syllables, 6.5, p. 109.
+
+Sometimes three feet, each of seven syllables, 3, 13, 13, 45, 64. Sometimes four feet of nine syllables each, 3.33, p. 21. Cūlikā, twenty-nine … 4.52, p. 68.
+
+Under kha. Khañjā when the long foot is odd, 5.44, p. 99. Metre …
+
+Under ga. Ending in a heavy syllable, twice eight units of time, Mātrā … 4.42, 3. Jagatī, 6.27, p. 137. 1.11. Jagatī with six … 3.49, p. 26. 4.51, p. 68. 3.4, p. 12. The fragment “sva.” Two heavy syllables at the end give Āpīḍa. If the two heavy syllables come first, Pratyāpīḍa. 48. 3.3.
 
 ### Explanation
 
-Continues the sūtra index covering *ā*-initial entries.
+The index splits the word for “odd” in the second Capalā entry. The explanation of 5.16 assigns the na group to feet one and three. In Khañjā the long feet have thirty-one syllables and the short ones twenty-nine. The seers and the Vasus stand for seven and eight respectively. These numbers count syllables in one entry and units of time in another.
 
 ## 1.249
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] *Indravajrā* (6.20), *Indravaṃśā* (6.26), *Uktā* (6.2), *Udgatā* (5.33), *Upacitrā* (5.36), *Upajāti* (6.22), *Upendravajrā* (6.21)..."
+5.21, 5.22, 4.48, 11, 83, 83. Jaloddhatagati. 67. The Āsurī form should drop a syllable. 4.26, p. 53. 8.4, p. 181. 6.33, p. 140. 2.13, 20.
+
+Chapter, rule, page. Chapter, rule, page.
+
+Anuṣṭubh with a Vaktra foot, 5.9, p. 73. Mattamayūra, ma and ta, ya and sa, 7.3, p. 147. Puṭa, two na groups, ma and ya, eight and four … 6.32, p. 139. Mattākrīḍā, two ma groups and two na groups … 7.28, p. 169. Pura-uṣṇih, in front, 3.20, p. 16. Mattā, ma and bha, sa and a heavy syllable, 6.13, p. 115.
+
+Purastājjyotis, with the first foot, 3.52, p. 28. Madraka, bha and ra, na and ra, na and ra … 7.26, p. 168. Purastādbṛhatī, in front, 3.32, p. 21. In the middle and at the end, 3.25, p. 19. Puṣpitāgrā, two ya groups … Madhyejyotis, with the middle foot … two na groups … 5.41, p. 97. 3.53, p. 28.
+
+In the first half, with “face” prefixed, 4.25, p. 52. Mandākrāntā, ma and bha … 7.19, p. 159. If the two mentioned first occupy the odd positions, Sataḥ … 3.38, p. 23. Mayūrasāriṇī, a damaged group sign and a heavy syllable. Separately for each, before … 6.12, p. 115. 4.6, p. 44. Māṇavakākrīḍitaka. Heavy and light syllables combined separately, 8.22, p. 190. 6.4, p. 108.
+
+Pṛthvī, ja and sa, ja and sa … Mālā if the divisions are six and nine, 7.12, p. 153. 7.17, p. 158. With Prakṛti, too, the prefix … Mālinī, two na groups, ma and ya, 7.14, p. 154. 4.4.
 
 ### Explanation
 
-Continues the sūtra index covering *i*- and *u*-initial entries.
+The opening of 2.13 reads *jahyād āsurī*. Each successive Āsurī metre loses a syllable. In 3.38 the two twelve-syllable feet take first and third place in Sataḥpaṅkti. The sign following Mayūrasāriṇī is damaged. The explanation of 6.12 gives ra, ja, ra and a heavy syllable. The index has run two entries together at *yau madhye*, where the second word starts the name Madhyejyotis.
 
 ## 1.250
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] *Uṣṇik* (2.14), *Ūnādhika* (3.59), *Ṛcām* (2.8), *Ekadvitri* (3.7), *Ekaikam* (2.12), *Kakubh* (3.19)..."
+43. With an increase of four syllables in each successive foot, 5.20, p. 82. 8.21, p. 190. Count in reverse order, doubling, 8.26, p. 192.
+
+Under ya. Pratyāpīḍa, two heavy syllables at the beginning … after the fourth … and, 5.23, p. 84. A ya group, 5.13. The first is Caṇḍavṛṣṭiprapāta. For Yajus formulas, six. 7.34, p. 177. On interchanging the first, 5.24, p. 84. A pause is a break. Pramitākṣarā, sa and ja, then two sa groups, 6.29, p. 142. As … or the end of the metre, 4.11, p. 46.
+
+Prastārapaṅkti, in front, 3.40, p. 24. Yavamatī, ja, two ja groups … 5.42. 7.7, p. 15. Praharṣiṇī, ma and na, ja and ra, a heavy syllable, 7.1, p. 146. 4.41, p. 63. “Before the Yajus formulas, the form of the seers,” 2.16, p. 9.
+
+Prājāpatyā, eight, 2.5, p. 7. Rathoddhatā, ra and na, ra and a light syllable, then a heavy syllable, 6.22, p. 134. 38, 74.
 
 ### Explanation
 
-Continues the sūtra index covering *u*- through *ka*-initial entries.
+The entries from the two columns cross at “after the fourth.” Rule 5.13 places a ya group after the fourth syllable. The notes on 5.20 describe successive feet of eight, twelve, sixteen and twenty syllables. In 2.16 the three series preceding the Yajus column add up to the seers’ count. The explanation of 6.22 gives the complete sequence for Rathoddhatā where the index signs are damaged.
 
 ## 1.251
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] *Kīrtir* (1.10), *Kumāralalitā* (6.3), *Krauñcapadā* (7.14), *Gāyatrī* (2.2), *Gīti* (4.29), *Glau* (1.14), *Candrāvartā* (6.11), *Citrapadā* (6.5)..."
+3.26, 2. Rukmavatī, bha and ma, sa and a heavy syllable, 6.11, 3, 114.
+
+Under bha. Rucirā, ja and a damaged sign, sa and ja, a heavy syllable … 7.2, p. 147. Bhadravirāṭ, ta and ja, two heavy syllables, 5.35, p. 92. When one is left, zero, 8.29, 3, 193. 6.7, p. 111. 3.68, p. 40. 6.37, p. 141.
+
+Bhujaṅgavijṛmbhita, two ma groups … 7.31, p. 173. With light syllables in the first half, Jyotis, 4.50, p. 68. Bhramaravilasitā, ma and bha, 6.21, p. 133. Four light syllables make a group, 4.12, p. 46. 5.19, p. 76. For a light syllable, half, 8.24, p. 92.
+
+Under ma. Lalanā, bha and ta, na and sa, 8.6, p. 182. Maṇiguṇanikara, eight … 7.13, p. 153. Lalita, two na and two sa groups, 5.27, p. 87.
+
+Vaṃśapatrapatita, bha and ra. Vaṃśastha, ja and ta, ja and ra. “She is excellent” gives ya. Vardhamāna, two na groups, sa and ra, na and sa. An uncertain name, “Vṛsavatrikā,” and a stray vowel sign. “Earth” gives sa. Eight, five and four. Vātormi, ma and bha, ta and a heavy syllable. The first and last are Upajātis. Vidyunmālā, two ma groups and two heavy syllables.
+
+Reversed, Pratiṣṭhā. Reversed, Yavamadhyā. Reversed, Vārāhī. And the two reversed. Chapter, rule, page.
+
+Vipulā, in an odd foot a light syllable, the seventh … Vibudhapriyā, two sa groups … The Virāj foot has ten syllables. Vilāsinī, ja and ra, ja and a heavy syllable … Viśloka, the fifth and eighth. And the unequal form. 1.13.
 
 ### Explanation
 
-Continues the sūtra index covering *kī*- through *ci*-initial entries.
+The expressions *varā sā* and *vasudhā* teach the sounds of the groups. The first runs light, heavy, heavy and the second light, light, heavy. In the entry for 4.12 the oceans stand for four. In 6.12 and similar rules, the letters denote syllables or groups. The explanation of 8.6 supports na and sa for the damaged second pair in Lalanā. The entries for Jyotis and Viśloka follow the corresponding rules at 4.50 and 4.44.
 
 ## 1.252
 
@@ -2646,11 +2712,17 @@ The last four pairs point to chapters and rules. The initial figures have no sur
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, concluded:] *Samaṃ tāvatkṛtvaḥ* (5.3, p. 71), *Sarvataḥ Saitavasya* (5.18, p. 76), *Sā gyena na samā* (4.53, p. 69), (1.5, p. 4), *Saḥ pādena* (3.10, p. 13), (2.7, p. 8), *Sahotratā Kāśyapasya* (7.9, p. 153), *Sitasāraṅgapiśaṅga-* (3.65, p. 40), *Suvadanā mrau bhnau yau* (7.23, p. 165), (8.25, p. 192), *Skandhogrīvī Krauṣṭukeḥ* (3.29, p. 21); *Sragdharā mrau bhnau yau* (7.25, p. 16), *Sragviṇī raḥ* (6.38, p. 142), *Svarāḥ ṣaḍjarṣabhagāndhā-* (3.64, p. 40), *Svarā ardhaṃ cāryārdham* (4.14, p. 47), *Svāgatā ranā bhūgā g* (6.23, p. 134), *Haṃsarutaṃ snau gau* (6.7, p. 110), *Hariṇaplutā sau slau* (5.39, p. 95), *Hariṇī nsau mrau slau* (7.13, p. 157), *Halamukhī nai sa* (6.8, p. 112), *He* (1.12)."
+3.43, 3.36, 3, 13, 14, 34, 6, 49, 48, 25, 22. Chapter, rule, page. Chapter, rule, page.
+
+Repeat the equal form as many times, 5.3, p. 71. Sragdharā, ma and ra, bha and na, two ya groups … 7.25, 16. Everywhere according to Saitava, 5.18, p. 76. Sragviṇī, ra groups, 6.38, p. 142. That is the heavy count by which the numbers fall short of equality … 4.53, p. 69. The notes Ṣaḍja, Ṛṣabha, Gāndhāra … 3.64, p. 40. 1.5, 4. Seven groups and a half make half an Āryā, 4.14, p. 47.
+
+That, by a foot … 3.10, p. 13. Svāgatā, ra and na, bha and a heavy syllable, then a heavy syllable, 6.23, p. 134. 2.7, p. 8. Siṃhonnatā according to Kāśyapa, 7, 1, 9, 153. Haṃsaruta, sa and ra, two heavy syllables, 6.7, p. 110. White, mottled, tawny … 3.65, p. 40. Hariṇaplutā, two sa groups, sa and a light syllable … 5.39, p. 95.
+
+Suvadanā, ma and ra, sa and ra, ya and ma … 7.23, p. 165. Hariṇī, na and sa, ma and ra, sa and a light syllable … 13, 157. 7. 8.25, p. 192. Halamukhī, ra and na, sa, 6.8, p. 112. Skandhogrīvī according to Krauṣṭuki, 3.29, p. 21. The syllable “he,” 1.12.
 
 ### Explanation
 
-Concludes the alphabetical index of Piṅgala's sūtras (*sa*- and *ha*-initial entries).
+To apply 4.53, count the units of time and subtract the number of syllables. Each heavy syllable takes one unit more than a light one, so the difference counts the heavy syllables. In 4.14 the seven notes stand for seven groups. The explanation of 1.12 uses *he* to exemplify a syllable of two units. The damaged names and group signs here can often be read from the rules themselves, including 6.8, 6.23 and 7.25. The reading Siṃhonnatā follows the citation in the note to 7.35.
 
 ## 1.258
 
@@ -4148,11 +4220,39 @@ Gives Yāska's etymology and Kātyāyana's three *Jagatī* varieties, then expla
 
 ### Meaning
 
-**Summary.** When one foot has six syllables and the remaining feet are as defined for any metre (*chandaḥ*), it is named *Kakudmatī*. [*Viśalyakaraṇī* notes 1–2 supply Vedic examples of *Śaṅkumatī* across *Uṣṇik*, *Anuṣṭubh*, *Bṛhatī*, *Paṅkti*, *Triṣṭubh*; note on optional nasalization *kakubmatī*/*kakummatī* per Pāṇini 8.4.45; and examples of *Kakudmatī* across *Gāyatrī*, *Uṣṇik*, *Anuṣṭubh*, *Bṛhatī*, *Paṅkti*, and *Triṣṭubh* (ṚV 10.55.5 / TA 4.20.3 and ṚV 6.15.6? / 4.5.11.7 *Viśvedevā anamasyan bhiyānā...*)—]
+Any metre in which one foot has six syllables and the others follow their regular definitions is called Kakudmatī.
+
+1–2. An example of Uṣṇih. “Give us valiant sons, fine horses and good cattle, Indra. Come to the fore at the sacrifice like the invoking priest, so that we may have your first attention.” (Ṛgveda Saṃhitā 6.1.6.8.)
+
+3. Anuṣṭubh. “I shall now praise Food, the great sustainer, the strength by whose might Trita crushed Vṛtra, joint by joint.” (Ṛgveda 2.5.6.1.)
+
+4. Bṛhatī. “Lord of the dwelling, a firm post, armour for the shoulders of the Soma drinkers, the drop, the breaker of countless strongholds, Indra is the friend of the sages.” (Ṛgveda Saṃhitā 6.1.24.4.)
+
+5. Paṅkti. “Agni, your kinship with the gods deserves a hymn. Take your seat as in Manu’s day. With your greater knowledge offer sacrifice to the gods for us. Heaven and Earth, take heed of this plight of mine.” (Ṛgveda Saṃhitā 1.7.22.3.)
+
+6. Triṣṭubh. “The grey-haired one swallowed the young wanderer as he ran in the gathering of many. See the god’s poetic art in all its greatness. Today he died, the very one who was here yesterday.” (Taittirīya Āraṇyaka 4.20.3.)
+
+Note 2. In Vedic speech the d here is one of the alternatives under Pāṇini’s rule “A consonant of the yar series may become nasal before a nasal” (8.4.45). In ordinary speech the form is expressly listed in the group beginning with yava. The copy marked *ka. mu.* reads “Kakubmatī, Kakummatī.” Here are the examples.
+
+1. Gāyatrī. “With its help may we hold our enemies down, striking with our fists. With your help may we hold them down with the racing horse.” (Ṛgveda Saṃhitā 1.1.15.2.)
+
+2. Uṣṇih. “Praise Indra as Vyaśva did, the unshaken one, strong in the contest, the restrainer who liberally distributes the rival’s household wealth to the giver.” (Ṛgveda Saṃhitā 6.2.19.2.)
+
+3. Anuṣṭubh. “That ancient one among the great, Vena, has adorned himself with his powers. Through his door Father Manu reached the gods with his prayer.” (Ṛgveda 6.4.42.3.)
+
+4. Bṛhatī. “Come, Indra. Delight in the splendid gift, O god. Fill your broad, swelling belly like a lake with draughts of Soma drunk in company.” (Ṛgveda Saṃhitā 5.7.14.3.)
+
+5. Paṅkti. “Here there shall be heroic sons and that wealth of horses. The sacrificer who longs to worship and win the hearts of the gods shall prevail over those who offer no sacrifice.” (Ṛgveda Saṃhitā 6.2.40.8.)
+
+6. Triṣṭubh. “All the gods bowed in fear before you, Agni, as you stood in the dark. May Vaiśvānara protect and help us. May the immortal one protect and help us.”
 
 ### Explanation
 
-Halāyudha's commentary on Sūtra 3.56 (*Kakudmatī* = any metre having one 6-syllable foot), followed by *Viśalyakaraṇī* Vedic examples for both *Śaṅkumatī* (3.55) and *Kakudmatī* (3.56) across all six metres from *Gāyatrī* to *Triṣṭubh*.
+The first series of quotations continues the examples of a five-syllable foot from the preceding rule. The second series illustrates the six-syllable foot of 3.56. The numerals inside the quotations mark the ends of feet. The references in parentheses retain the subdivisions used in this edition. The final reference falls at the start of the next entry.
+
+Several syllables have dropped out or shifted across line breaks. The first series can be checked against Ṛgveda 8.12.33, 1.187.1, 8.17.14, 1.105.13 and 10.55.5. The last of these also occurs in the Taittirīya Āraṇyaka quoted here. In the riddle the grey-haired figure outlives the young one. The text leaves their identities unstated.
+
+The parallels for the second series are Ṛgveda 1.8.2, 8.24.22, 8.63.1, 8.1.23, 8.31.18 and 6.9.7. The reading of “unshaken” in the second and the two uses of *ānaje* in the third are uncertain. The reading “broad” in the fourth follows *uru* in the complete verse.
 
 ## 1.407
 
@@ -8622,11 +8722,11 @@ The Sanskrit Wikisource transcription inadvertently repeats the bottom-footnote 
 
 ### Meaning
 
-**Summary.** Repeated OCR block: *Mandākinī* definition from *Mandāramaranda*.
+Mandākinī has ta, ma, ya, then a damaged group sequence and a final heavy syllable. A pause should fall every four syllables. The citation is abbreviated “Maṃ. Bha.”
 
 ### Explanation
 
-Continues the duplicated footnote block from `1.866` present in the source JSON.
+The Vedas stand for four. The index number 17,477 at the end of the preceding entry lets us check the damaged group signs. Count the all-heavy line as the first pattern and vary the first syllable fastest. The light syllables of pattern 17,477 fall at positions 3, 7, 11 and 15. That gives ta, ma, ya, ra, ta and a heavy syllable. The printed sequence as transmitted here has a single na where this calculation calls for ra and ta. The parallel quotation at 1.866 has the same damaged sequence and a different final abbreviation.
 
 ## 1.872
 

@@ -2,7 +2,7 @@
 
 Current publication status: the user explicitly enabled the English course on 22 December 2026. All 80 unchanged manuscripts are now in `content/articles/`; normal navigation includes the English course. Translations remain deferred. The earlier draft-only and approval-blocked entries below are historical.
 
-Current UI work: see [Sanskrit Studio](learn-sanskrit-studio.md). The user subsequently authorized an interactive English redesign; the historical approval-blocked record below concerns the earlier publication goal. English manuscripts still remain drafts.
+See [Sanskrit Studio](learn-sanskrit-studio.md) for the interactive redesign of the published English course.
 
 Goal: create a progressively taught Sanskrit section that takes a beginner toward advanced, independent competence. Completion requires substantive teaching and practice through the advanced stages, not only a syllabus, links, or completion buttons.
 

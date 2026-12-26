@@ -1590,7 +1590,7 @@ The celestial voice instructs Pārvatī to wait for her father and the Seven Sag
 
 ### Meaning
 
-Being-consciousness-bliss and abode of joy, free from delusion, pride, and desire, Śiva—delighter of all worlds—wandered the earth holding Hari within his heart.
+Śiva, the bliss of consciousness and the abode of joy, wandered the earth free from delusion, pride and desire. In his heart he held Hari, the delight of all worlds.
 
 ### Explanation
 
@@ -1680,7 +1680,7 @@ The sages press their test: an incurable ascetic makes an impossible domestic pa
 
 ### Meaning
 
-"Even now heed our word—we have thought of a fine groom for you: exceeding handsome, pure, joy-giving, and virtuous, whose glory and pastimes the Vedas sing; faultless, a treasury of all virtues, Lord of Śrī, dwelling in Vaikuṇṭha! Such a groom we shall bring and unite with you." Hearing this, Bhavānī smiled and replied: "You spoke truly that this body is mountain-born: its firmness will not yield—sooner will the body yield! Gold too comes out of rock, and even when burned does not lose its innate nature. I will not abandon Nārada's word; whether my home flourishes or is ruined, I have no fear! One who lacks faith in the guru's word never easily finds happiness or fulfillment even in a dream."
+"Even now heed our word—we have thought of a fine groom for you: exceedingly handsome, pure, joy-giving, and virtuous, whose glory and pastimes the Vedas sing; faultless, a treasury of all virtues, Lord of Śrī, dwelling in Vaikuṇṭha! Such a groom we shall bring and unite with you." Hearing this, Bhavānī smiled and replied: "You spoke truly that this body is mountain-born: its firmness will not yield—sooner will the body yield! Gold too comes out of rock, and even when burned does not lose its innate nature. I will not abandon Nārada's word; whether my home flourishes or is ruined, I have no fear! One who lacks faith in the guru's word never easily finds happiness or fulfillment even in a dream."
 
 ### Explanation
 
@@ -1690,11 +1690,11 @@ Even when offered Lord Viṣṇu himself as a groom, Pārvatī stands firm on he
 
 ### Meaning
 
-"Though Mahādeva be an abode of faults and Viṣṇu a home of all virtues—the one with whom one's heart delights has concern only with him!"
+“Let Mahādeva be a house of faults and Viṣṇu the home of every virtue. When your heart delights in someone, that one alone matters to you.”
 
 ### Explanation
 
-This celebrated *dohā* expresses single-minded devotional loyalty (*ananya-bhakti*): true love is governed by heartfelt devotion to one's chosen Lord, not comparative calculation of prestige.
+Pārvatī grants the sages their comparison for the sake of argument. She has already chosen Śiva.
 
 ## 1.165
 
@@ -1740,7 +1740,7 @@ Because of Tāraka's boon, only a son of Śiva (Kārttikeya) can slay him—requ
 
 ### Meaning
 
-"Hear my word and devise a remedy—the Supreme Lord will bring it about and grant aid. Satī, who cast off her body at Dakṣa's sacrifice, has been reborn in the house of Himācala; she has performed austerity to win Śambhu as husband, while Śiva sits in *samādhi* having renounced everything. Although it is a matter of great difficulty, still listen to one plan of mine: send Kāma [the god of love] to Śiva to stir agitation in Śaṅkara's mind; then we shall go, bow our heads to Śiva, and press him to marry! In this way the welfare of the gods may be achieved." Everyone declared this plan to be excellent. The gods sang intense praise with great affection, and the Fish-bannered Lord of uneven arrows [Kāmadeva] appeared.
+"Hear my word and devise a remedy—the Supreme Lord will bring it about and grant aid. Satī, who cast off her body at Dakṣa's sacrifice, has been reborn in the house of Himācala; she has performed austerity to win Śambhu as husband, while Śiva sits in *samādhi* having renounced everything. Although it is a matter of great difficulty, still listen to one plan of mine: send Kāma [the god of love] to Śiva to stir agitation in Śaṅkara's mind; then we shall go, bow our heads to Śiva, and press him to marry! In this way the welfare of the gods may be achieved." Everyone declared this plan to be excellent. The gods sang intense praise with great affection, and Kāmadeva appeared with his fish banner and his five arrows.
 
 ### Explanation
 
@@ -1770,11 +1770,11 @@ Accepting self-sacrifice for cosmic welfare, Kāmadeva unleashes his power acros
 
 ### Meaning
 
-Discernment fled with his allies; those brave warriors turned back from the battle, and sacred scriptures went into hiding in mountain caves at that crisis! "Fate is irresistible—who can protect us?"—panic spread through the world. "Who has two heads to face the Lord of Rati when he takes up bow and arrows in wrath?"
+Discernment fled with his allies. Those valiant warriors turned back in battle and hid in the mountain caves of the sacred texts. “What can even the Creator do against what must happen? Who will protect us?” Panic swept through the world. “Who has a second head to spare when Rati’s lord takes up bow and arrow against him in anger?”
 
 ### Explanation
 
-In vigorous martial imagery, even sacred texts flee to mountain caves before Kāmadeva's assault.
+The army that fled in the preceding lines takes refuge in the sacred books. The mountains are the books themselves, and the caves offer hiding places within them.
 
 ## 1.173
 
@@ -1790,7 +1790,7 @@ Universal infatuation overtakes both sentient and insentient creation.
 
 ### Meaning
 
-Desire filled every heart: branches of trees bent down upon gazing at creepers! Rivers swelled and raced toward the ocean, and ponds rushed to join lakes! When such a state is described for insentient things, who can describe the doings of conscious creatures? Beasts and birds—creatures of sky, water, and land—fell under desire's sway, forgetting season and rule. All worlds grew blind and distraught with passion; even *cakravāka* birds took no notice of night or day! Gods, demons, humans, Nāgas, ghosts, ghouls, spirits, and vampires—I have not described their state in detail, knowing them to be perennial servants of desire. Even perfected sages, detached saints, great seers, and yogis fell under Kāma's sway and pined in separation!
+Desire filled every heart: branches of trees bent down upon gazing at creepers! Rivers swelled and raced toward the ocean, and ponds rushed to join lakes! When such a state is described for insentient things, who can describe the doings of conscious creatures? Beasts and birds—creatures of sky, water, and land—fell under desire's sway, forgetting season and rule. All worlds grew blind and distraught with passion; even *cakravāka* birds took no notice of night or day! Gods, demons, humans, Kinnaras, serpents, ghosts, ghouls, spirits and vetālas—I have not described their state in detail, knowing them to be perennial servants of desire. Even perfected sages, detached saints, great seers, and yogis fell under Kāma's sway and pined in separation!
 
 ### Explanation
 
@@ -1850,17 +1850,17 @@ Unable to shake Śiva indirectly through springtime beauty, Kāmadeva loses pati
 
 ### Meaning
 
-Spotting a fine branch of a mango tree, Madana climbed upon it, enraged at heart; he fitted his arrows to his flower-bow, aimed fiercely, and drew the string back to his ear. He loosed the uneven arrows—they struck Śiva's chest! His *samādhi* broke and Śambhu awoke. Great agitation arose in the Lord's mind; opening his eyes, he looked in all directions. He spotted Madana hidden among the fragrant mango leaves—wrath flared, and the three worlds trembled! Then Śiva opened his third eye: at a single glance, Kāma burned to ashes! A great cry of alarm rose throughout the world: the gods trembled, while the demons rejoiced! Thinking of sensual pleasure, pleasure-seekers felt dismayed, while seekers and yogis became free of thorns!
+Spotting a fine branch of a mango tree, Madana climbed upon it, enraged at heart; he fitted his arrows to his flower-bow, aimed fiercely, and drew the string back to his ear. He let fly his five arrows. They struck Śiva’s chest. His *samādhi* broke and Śambhu awoke. Great agitation arose in the Lord's mind; opening his eyes, he looked in all directions. He spotted Madana hidden among the fragrant mango leaves—wrath flared, and the three worlds trembled! Then Śiva opened his third eye: at a single glance, Kāma burned to ashes! A great cry of alarm rose throughout the world: the gods trembled, while the demons rejoiced! Thinking of sensual pleasure, pleasure-seekers felt dismayed, while seekers and yogis became free of thorns!
 
 ### Explanation
 
-Kāmadeva shoots his five flower-arrows from a mango bough, waking Śiva from *samādhi*—only for Śiva's third eye to incinerate Kāmadeva instantly, plunging hedonists and anxious gods into shock while freeing ascetics.
+The word *biṣama* recalls Kāma’s odd number of arrows, five. The gods needed him to wake Śiva. Now that Śiva has burned him, the gods are afraid and the ascetics feel relieved.
 
 ## 1.181
 
 ### Meaning
 
-Yogis became free of obstacles; meanwhile, hearing her husband's fate, Rati fainted. Weeping and lamenting in many ways, piteous, she went to Śaṅkara; with intense humility she pleaded in manifold ways, standing before him with joined palms. Seeing the helpless woman, the easily pleased, compassionate Lord Śiva spoke truthfully:
+Yogis became free of obstacles; meanwhile, hearing her husband's fate, Rati fainted. Weeping and lamenting in many ways, piteous, she went to Śaṅkara; with deep love she pleaded in manifold ways, standing before him with joined palms. Seeing the helpless woman, the easily pleased, compassionate Lord Śiva spoke truthfully:
 
 ### Explanation
 
@@ -1900,7 +1900,7 @@ Brahmā voices the gods' collective eagerness to witness Śiva's wedding.
 
 ### Meaning
 
-"Let us feast our eyes upon this festival—do something toward that, O liberator from Madana's pride! Having burned Kāma, you granted Rati a boon—O ocean of grace, you did very well indeed; to chasten and then bestow favor, Lord, is the innate nature of great masters! Pārvatī has performed boundless austerity; accept her now!" Hearing Brahmā's plea and remembering the Lord's [Rāma's] command, Śiva gladly said, "So be it!" Then the gods beat kettle-drums and showered flowers, crying, "Victory, victory to the Lord of gods!" Knowing the proper moment, the Seven Sages arrived, and Brahmā immediately sent them to the Mountain's palace. First they went where Bhavānī was, and spoke sweet words tinged with playful deceit:
+"Let us feast our eyes upon this festival—do something toward that, O destroyer of Madana’s pride! Having burned Kāma, you granted Rati a boon—O ocean of grace, you did very well indeed; to chasten and then bestow favor, Lord, is the innate nature of great masters! Pārvatī has performed boundless austerity; accept her now!" Hearing Brahmā's plea and remembering the Lord's [Rāma's] command, Śiva gladly said, "So be it!" Then the gods beat kettle-drums and showered flowers, crying, "Victory, victory to the Lord of gods!" Knowing the proper moment, the Seven Sages arrived, and Brahmā immediately sent them to the Mountain's palace. First they went where Bhavānī was, and spoke sweet words tinged with playful deceit:
 
 ### Explanation
 
@@ -1961,7 +1961,7 @@ Heaven readies itself for Śiva's *barāt* (groom's wedding procession).
 
 ### Meaning
 
-Śambhu's *gaṇas* began adorning Śiva: they arranged his matted locks as a crown with a serpent-chaplet (*maura*), put serpents on him as earrings and bracelets, smeared his body with sacred ash, and dressed him in a lion-skin. With the crescent moon on his brow, the lovely Gaṅgā upon his head, three eyes, a serpent sacred thread, poison in his throat, and a garland of human skulls upon his chest—in such seemingly inauspicious guise sat the Abode of Auspiciousness [Śiva], full of grace. Holding trident and *ḍamaru* drum, he mounted his bull [Nandi] and set forth while drums sounded. Seeing Śiva, the wives of the gods smiled: "There is no bride in the world worthy of such a groom!" Viṣṇu, Brahmā, and the other hosts of gods mounted their vehicles and joined the procession; the divine assembly was incomparable in every way—only the procession did not match the groom!
+Śambhu's *gaṇas* began adorning Śiva: they arranged his matted locks as a crown with a serpent-chaplet (*maura*), put serpents on him as earrings and bracelets, smeared his body with sacred ash, and dressed him in a lion-skin. With the crescent moon on his brow, the lovely Gaṅgā upon his head, three eyes, a serpent sacred thread, poison in his throat, and a garland of human skulls upon his chest—in such inauspicious guise sat the Abode of Auspiciousness [Śiva], full of grace. Holding trident and *ḍamaru* drum, he mounted his bull [Nandi] and set forth while drums sounded. Seeing Śiva, the wives of the gods smiled: "There is no bride in the world worthy of such a groom!" Viṣṇu, Brahmā, and the other hosts of gods mounted their vehicles and joined the procession; the divine assembly was incomparable in every way—only the procession did not match the groom!
 
 ### Explanation
 
@@ -1991,11 +1991,11 @@ Viṣṇu gently intervenes with playful humor so that the discrepancy between t
 
 ### Meaning
 
-...some thin-bodied, some exceedingly fat, some pure and some assuming unclean ways; wearing dreadful ornaments and holding skulls in their hands, all smeared with fresh blood; faces like donkeys, dogs, boars, and jackals—who can count the countless guises of the *gaṇas*? Ghosts, ghouls, vampires, yoginīs, and hordes of varied spirits—they defy description!
+Some are thin, some very fat. Some are pure and others follow impure ways. All wear terrifying ornaments and carry skulls in their hands. Fresh blood covers their bodies. Some have the faces of donkeys, dogs, pigs or jackals. Who could count the countless guises of the attendants? There is no describing all the different bands of ghosts, ghouls and yogis.
 
 ### Explanation
 
-This four-line *chanda* catalogs the terrifying, carnivalesque retinue of *bhūtas*, *pretas*, and *piśācas* accompanying Śiva to Himālaya's respectable palace.
+The last line here reads *jogi*, “yogis.” In 1.200, the children recounting what they saw use *jogini*, “yoginīs.”
 
 ## 1.195
 
@@ -2111,7 +2111,7 @@ Mainā's caustic folk proverb ("how can a barren woman know labor pains?") contr
 
 ### Meaning
 
-"Do not incur blame, mother; cease weeping—this is no time for it! Whatever sorrow or joy is written on my forehead, wherever I go I shall receive it." Hearing Umā's humble, tender words, all the women grieved, blaming Brahmā in many ways and shedding tears.
+"Do not incur blame, mother; put pity aside. This is no time for it! Whatever sorrow or joy is written on my forehead, wherever I go I shall receive it." Hearing Umā's humble, tender words, all the women grieved, blaming Brahmā in many ways and shedding tears.
 
 ### Explanation
 
@@ -2131,7 +2131,7 @@ Nārada arrives right on cue to resolve Mainā's crisis and reveal Pārvatī's t
 
 ### Meaning
 
-Then Nārada explained to everyone and narrated the past history: "Mainā, hear my true words—your daughter Bhavānī is the Mother of the world! She is the unborn, beginningless, imperishable Śakti, who ever dwells as Śambhu's left half; creator, preserver, and dissolver of the world, assuming playful bodies by her own will! First she was born in Dakṣa's house, receiving a lovely body and the name Satī; there too Satī married Śaṅkara—the tale is famed throughout the world. Once, while walking with Śiva, she beheld the sun to the lotus of the Raghu clan [Rāma]; delusion seized her, she did not heed Śiva's word, and in error assumed the guise of Sītā."
+Then Nārada explained to everyone and narrated the past history: "Mainā, hear my true words—your daughter Bhavānī is the Mother of the world! She is the unborn, beginningless, imperishable Śakti, who always occupies half of Śambhu’s body; creator, preserver, and dissolver of the world, assuming playful bodies by her own will! First she was born in Dakṣa's house, receiving a lovely body and the name Satī; there too Satī married Śaṅkara—the tale is famed throughout the world. Once, while walking with Śiva, she beheld the sun to the lotus of the Raghu clan [Rāma]; delusion seized her, she did not heed Śiva's word, and in error assumed the guise of Sītā."
 
 ### Explanation
 

@@ -1,16 +1,18 @@
 ---
-title: "Valmiki Ramayana — Ayodhya Kanda, the Choice of an Heir"
-excerpt: "Dasharatha asks his council to name Rama heir apparent. As the city prepares for the ceremony, Manthara warns Kaikeyi that a kingdom won by Rama will be lost to Bharata."
+title: "Valmiki Ramayana — Ayodhya Kanda, the Two Boons"
+excerpt: "Ayodhya is ready for Rama’s consecration when Kaikeyi claims two boons from Dasharatha. She wants Bharata installed in Rama’s place and Rama sent to the forest for fourteen years."
 scriptureChapterFor: valmiki-ramayana
 chapter: 2
-publishedThroughVerse: 327
+publishedThroughVerse: 671
 tags: [Scriptures, Ramayana, Valmiki, Ayodhya Kanda]
 textSourceHash: 33afbc2817257d6f5ff76bd0dcd8b246ef7533d7b7c8cd5cf368bafb2310d589
 ---
 
 Bharata and Shatrughna are away in Kekaya. In Ayodhya, Dasharatha feels his age and calls the leading men of the realm together. They want to see Rama riding a great elephant under the white parasol of kingship. In private Dasharatha tells Rama why he wishes to have him consecrated the very next morning. [1]
 
-Rama and Sita keep a fast together. As the streets fill with people, a maid from Kaikeyi’s household climbs to the top of the palace. The news that alarms Manthara delights the queen. The two women disagree over what Rama’s installation will mean for Bharata. This translation covers Ayodhya Kanda 2.1.1–2.8.39, entries 2.1–2.327 in this reader. [1]
+Rama and Sita keep a fast together. As the streets fill with people, a maid from Kaikeyi’s household climbs to the top of the palace. The news that alarms Manthara delights the queen. The two women disagree over what Rama’s installation will mean for Bharata. [1]
+
+Manthara reminds Kaikeyi of two boons she earned when she saved Dasharatha’s life in battle. Before he hears what she wants, the king swears by Rama to give it to her. As the night wears on, he begs her to spare his son. At sunrise Vasishtha arrives with the water for the consecration and sends Sumantra in to rouse the king. This translation covers Ayodhya Kanda 2.1.1–2.14.68, entries 2.1–2.671 in this reader. [1]
 
 ## 2.1
 
@@ -3282,6 +3284,3446 @@ The riches of the realm are set against the poverty she predicts for mother and 
 
 The damaged *parsya* appears to mean ‘of the other’. Having first suggested a retreat for Bharata, Manthara now urges the exile of Rama.
 
+## 2.328
+
+### Meaning
+
+At these words Kaikeyi’s face blazed with anger. She drew a long, hot breath and said to Manthara,
+
+### Explanation
+
+The apparent *uṣṭam* is read as *uṣṇam*, hot, as in Manthara’s own sigh at 2.308.
+
+## 2.329
+
+### Meaning
+
+“Today I shall send Rama away from here into the forest at once and have Bharata consecrated heir apparent without delay.
+
+### Explanation
+
+Kaikeyi now adopts the two aims Manthara proposed at 2.327.
+
+## 2.330
+
+### Meaning
+
+“But now, Manthara, look into this. How can Bharata obtain the kingdom and Rama be kept from it altogether?”
+
+### Explanation
+
+The queen has chosen the outcome and asks her maid how to bring it about.
+
+## 2.331
+
+### Meaning
+
+When the queen addressed her in this way, Manthara, intent on evil and on thwarting Rama’s interests, answered Kaikeyi,
+
+### Explanation
+
+The narrator identifies the damage to Rama as deliberate.
+
+## 2.332
+
+### Meaning
+
+“Well, Kaikeyi, I will tell you now. Listen to me. This is how your son Bharata alone will gain the kingdom.
+
+### Explanation
+
+Manthara stresses that Bharata will have sole possession.
+
+## 2.333
+
+### Meaning
+
+“Have you forgotten, Kaikeyi? Or do you remember and keep it to yourself, since you want me to tell you what serves your own interest?
+
+### Explanation
+
+The question hints that the necessary means are already in Kaikeyi’s hands.
+
+## 2.334
+
+### Meaning
+
+“If you want to hear it from me, lovely lady, listen and I shall speak. Once you have heard, do as I say.”
+
+### Explanation
+
+Manthara asks for action as well as attention.
+
+## 2.335
+
+### Meaning
+
+When Kaikeyi heard Manthara say this, she raised herself a little from her well-spread bed and replied,
+
+### Explanation
+
+The slight movement shows the queen attending closely to the proposal.
+
+## 2.336
+
+### Meaning
+
+“Tell me the way, Manthara. By what means can Bharata obtain the kingdom and Rama be kept from it altogether?”
+
+### Explanation
+
+Kaikeyi repeats her question almost word for word.
+
+## 2.337
+
+### Meaning
+
+At the queen’s request the hunchback Manthara, intent on evil and undermining Rama’s interests, spoke,
+
+### Explanation
+
+The words introducing Manthara’s answer echo 2.331.
+
+## 2.338
+
+### Meaning
+
+“In the war between the gods and Asuras your husband took you with him when he went with the royal sages to aid the king of the gods.
+
+### Explanation
+
+Manthara recalls a campaign in which Kaikeyi accompanied Dasharatha.
+
+## 2.339
+
+### Meaning
+
+“He marched south, queen, towards Dandaka, to a city called Vaijayanta where Timidhvaja lived.
+
+### Explanation
+
+Dandaka is the region in the south to which the army travelled.
+
+## 2.340
+
+### Meaning
+
+“That great Asura, known as Shambara, master of a hundred illusions, had never been defeated by the hosts of gods. He gave battle to Indra.
+
+### Explanation
+
+Timidhvaja and Shambara refer to the same combatant.
+
+## 2.341
+
+### Meaning
+
+“In that great battle the Rakshasas fell upon the wounded men by night and killed them in their sleep.
+
+### Explanation
+
+The danger continued after the day’s fighting had ended.
+
+## 2.342
+
+### Meaning
+
+“There the strong-armed King Dasharatha fought a great battle. The Asuras hacked at him with their weapons and left him badly wounded.
+
+### Explanation
+
+The following verse describes how Kaikeyi saved the wounded king.
+
+## 2.343
+
+### Meaning
+
+“My queen, you carried him unconscious from the battlefield. There too, wounded by weapons, your husband was protected by you.
+
+### Explanation
+
+Manthara credits Kaikeyi both with removing Dasharatha from battle and with guarding him afterwards.
+
+## 2.344
+
+### Meaning
+
+“Delighted with you, lovely lady, he granted you two boons. Queen, you said to your husband, ‘When I choose to claim those two boons,
+
+### Explanation
+
+Kaikeyi reserved the right to name her rewards later.
+
+## 2.345
+
+### Meaning
+
+let me have them then.’ That noble man agreed. I knew nothing about it myself, queen. Long ago you yourself told me
+
+### Explanation
+
+The verb for taking the boons completes the preceding request. The damaged middle words appear to express the king’s assent.
+
+## 2.346
+
+### Meaning
+
+this story. I have kept it in mind out of affection for you. Now put a stop to the preparations for Rama’s consecration and turn them back.
+
+### Explanation
+
+The maid makes the queen herself the source of her account.
+
+## 2.347
+
+### Meaning
+
+“Ask your husband for those two boons, Bharata’s consecration and Rama’s banishment for fourteen years.
+
+### Explanation
+
+Manthara now fixes the duration of the proposed exile.
+
+## 2.348
+
+### Meaning
+
+“With Rama banished to the forest for fourteen years, your son will take firm root in the affections of his subjects and be secure.
+
+### Explanation
+
+The length of the exile is meant to give Bharata time to win popular loyalty.
+
+## 2.349
+
+### Meaning
+
+“Daughter of Ashvapati, go into the chamber of anger today as if enraged. Wear dirty clothes and lie on the bare floor.
+
+### Explanation
+
+The chamber is where the queen can withdraw to display displeasure.
+
+## 2.350
+
+### Meaning
+
+“Do not look back at him or speak to him. When you see him, lie weeping on the ground, abandoned to grief.
+
+### Explanation
+
+The queen is to let her appearance and silence speak for her.
+
+## 2.351
+
+### Meaning
+
+“You have always been dear to your husband. I have no doubt of it. For your sake that great king would walk into fire.
+
+### Explanation
+
+Manthara counts on Dasharatha’s devotion to secure the promise.
+
+## 2.352
+
+### Meaning
+
+“He cannot bear to anger you or to look you in the face when you are angry. The king would give up his very life to please you.
+
+### Explanation
+
+The plan depends on his inability to endure her displeasure.
+
+## 2.353
+
+### Meaning
+
+“The lord of the earth cannot go against your word. You gentle soul, understand the power his fondness gives you.
+
+### Explanation
+
+Manthara rebukes Kaikeyi for underestimating her influence.
+
+## 2.354
+
+### Meaning
+
+“King Dasharatha might give you gems and pearls, gold and jewels of many kinds. Do not set your heart on them.
+
+### Explanation
+
+The maid expects the king to try to appease Kaikeyi with costly gifts.
+
+## 2.355
+
+### Meaning
+
+“Remind him, fortunate lady, of those two boons Dasharatha gave you in the battle of the gods and Asuras. Do not let that chance slip past you.
+
+### Explanation
+
+The two rewards can still be claimed because Kaikeyi deferred naming them.
+
+## 2.356
+
+### Meaning
+
+“When the descendant of Raghu himself raises you up and offers a boon, bind the great king to his word and choose this boon of him.
+
+### Explanation
+
+Kaikeyi must secure his agreement before making her demand.
+
+## 2.357
+
+### Meaning
+
+“‘Banish Rama to the forest for nine years and five. Let Bharata be made king of the earth, best of kings.’
+
+### Explanation
+
+Manthara gives Kaikeyi the very words to use. Nine and five make fourteen.
+
+## 2.358
+
+### Meaning
+
+“With Rama banished to the forest for fourteen years, your son will have grown strong and put down roots. He will hold his place for the rest of his life.
+
+### Explanation
+
+The damaged *vanm* appears to stand for *vanam*, forest. Bharata is likened to a tree that has taken root.
+
+## 2.359
+
+### Meaning
+
+“Be sure to ask for that boon of Rama’s banishment, queen. In this way, lovely lady, all your son’s aims will be achieved.
+
+### Explanation
+
+Manthara insists that Rama must also leave the kingdom.
+
+## 2.360
+
+### Meaning
+
+“Banished in this way, Rama will be bereft of joy. Your Bharata will be king with his enemies struck down.
+
+### Explanation
+
+The maid plays on the name Rama and *arāma*, without delight.
+
+## 2.361
+
+### Meaning
+
+“By the time Rama returns from the forest your son will have put down roots,
+
+### Explanation
+
+The maid plans for the moment the exile ends.
+
+## 2.362
+
+### Meaning
+
+won over his men and gained mastery of himself, with friends beside him. I think the time has come. Put away your fears,
+
+### Explanation
+
+The description of Bharata’s future following gives way to an urgent instruction.
+
+## 2.363
+
+### Meaning
+
+take the king in hand and turn him from his resolve to consecrate Rama.” Made by Manthara to accept disaster in the guise of gain,
+
+### Explanation
+
+The narrator overturns Manthara’s account of what will benefit Kaikeyi.
+
+## 2.364
+
+### Meaning
+
+Kaikeyi spoke to her in delighted confidence. The beautiful queen had strayed from the road like a young filly at the hunchback’s words. She was filled with wonder.
+
+### Explanation
+
+The comparison makes Kaikeyi a young animal suddenly veering off course.
+
+## 2.365
+
+### Meaning
+
+“Hunchback, I never knew how excellent you were or what excellent counsel you give. Of all the hunchbacks on earth you are the best at reaching a sound decision.
+
+### Explanation
+
+The damaged expression following *śreṣṭhām* appears to praise what Manthara says.
+
+## 2.366
+
+### Meaning
+
+“You alone are always busy with my affairs and wish me well.
+
+### Explanation
+
+Kaikeyi now singles out her maid as her one constant ally.
+
+## 2.367
+
+### Meaning
+
+“Without you, hunchback, I would never have understood what the king intends. There are hunchbacks who are ill-shaped, crooked and quite dreadful.
+
+### Explanation
+
+Kaikeyi introduces a contrast with the praise she is about to lavish on Manthara.
+
+## 2.368
+
+### Meaning
+
+“You are lovely to look at, bent like a lotus by the wind. Your chest sinks in as far as your back rises from the shoulders.
+
+### Explanation
+
+The double portrait begins with a lotus bowing in a breeze.
+
+## 2.369
+
+### Meaning
+
+“Below, your belly is slender, with a beautiful navel, as if drawn in for very modesty. Your hips are full and your breasts plump.
+
+### Explanation
+
+The queen imagines the narrow waist shrinking back in shyness.
+
+## 2.370
+
+### Meaning
+
+“Your face is like the clear moon. How you shine, Manthara! At your hips your beautiful girdle rings out.
+
+### Explanation
+
+Sound joins the description as the ornaments on her waist move.
+
+## 2.371
+
+### Meaning
+
+“Your calves are set close together and both your feet are long. Dressed in linen, Manthara, walking before me on your long thighs, you look like a royal swan.
+
+### Explanation
+
+The gait of the swan completes the queen’s catalogue of beauties.
+
+## 2.372
+
+### Meaning
+
+“The thousand arts of illusion that belonged to Shambara, lord of the Asuras,
+
+### Explanation
+
+The Asura the king once fought becomes the measure of Manthara’s ingenuity.
+
+## 2.373
+
+### Meaning
+
+are all lodged in you, and thousands more besides. That long hump of yours, stretching out like the prow of a chariot,
+
+### Explanation
+
+Kaikeyi pictures the front of a chariot projecting into space.
+
+## 2.374
+
+### Meaning
+
+is where all your schemes, your knowledge of kingship and your magic live. Here on it, hunchback, I will fasten a garland of gold for you
+
+### Explanation
+
+The queen promises to adorn the very seat of Manthara’s ingenuity.
+
+## 2.375
+
+### Meaning
+
+when Bharata has been consecrated and Rama has gone to the forest. With pure gold refined in the fire, Manthara,
+
+### Explanation
+
+Both rewards depend on the fulfilment of the two boons.
+
+## 2.376
+
+### Meaning
+
+once my wish is granted and I am happy, I will gild your hump. On your face I will put a lovely, patterned mark of gold,
+
+### Explanation
+
+The mark is a *tilaka*, a decoration usually worn on the forehead.
+
+## 2.377
+
+### Meaning
+
+and I will have fine ornaments made for you, hunchback. Dressed in two beautiful garments you will go about like a goddess.
+
+### Explanation
+
+The two garments would be worn as an upper and a lower cloth.
+
+## 2.378
+
+### Meaning
+
+“With a face that challenges the moon itself, peerless beauty, you will walk with a queenly gait and flaunt your pride before your enemies.
+
+### Explanation
+
+The moon is summoned to compete with Manthara in beauty.
+
+## 2.379
+
+### Meaning
+
+“Women decked in every ornament will wait at your feet too, hunchback, just as you always wait at mine.”
+
+### Explanation
+
+The feminine plural indicates the attendants promised to Manthara.
+
+## 2.380
+
+### Meaning
+
+Praised in this way, Manthara spoke to Kaikeyi, who lay on a gleaming couch like a flame on a sacrificial altar.
+
+### Explanation
+
+Kaikeyi is still on her couch as Manthara presses her to act.
+
+## 2.381
+
+### Meaning
+
+“Fair lady, no one builds a dam once the water has gone. Get up, secure your good fortune and show the king your anger.”
+
+### Explanation
+
+The final words are damaged. The preceding instructions suggest a command to display displeasure before the king.
+
+## 2.382
+
+### Meaning
+
+Urged on in this way, the wide-eyed queen, proud and intoxicated with her husband’s favour, went with Manthara to the chamber of anger.
+
+### Explanation
+
+The room where she can show anger is separate from her sleeping quarters.
+
+## 2.383
+
+### Meaning
+
+The lovely woman took off a pearl necklace worth many hundreds of thousands and her other exquisite ornaments.
+
+### Explanation
+
+The necklace is valued without naming a unit of currency. The damaged adjective appears to describe the ornaments as choice pieces.
+
+## 2.384
+
+### Meaning
+
+Then golden Kaikeyi, entirely under the sway of the hunchback’s words, lay down there on the ground and said to Manthara,
+
+### Explanation
+
+The queen carries out the maid’s instructions with a declaration of her own.
+
+## 2.385
+
+### Meaning
+
+“Either you will tell the king you found me dead here, hunchback, or Rama will go to the forest and Bharata will gain the earth.
+
+### Explanation
+
+Kaikeyi makes her life depend on both demands being granted.
+
+## 2.386
+
+### Meaning
+
+“I have no use for gold, jewels or ornaments. If Rama is consecrated, this is the end of my life.”
+
+### Explanation
+
+She has taken to heart Manthara’s warning against accepting gifts.
+
+## 2.387
+
+### Meaning
+
+Then the hunchback approached the king’s queen, Bharata’s mother, and once again spoke in words of tremendous force. Her counsel served the queen’s interest and harmed Rama.
+
+### Explanation
+
+The line sets *hita*, beneficial, against *ahita*, harmful, according to whose interests are at stake.
+
+## 2.388
+
+### Meaning
+
+“If Rama gains this kingdom, you and your son will certainly suffer. So, fair lady, make every effort to see to it that your son Bharata is consecrated.”
+
+### Explanation
+
+The separated syllables *sa sutā* are understood together as ‘with your son’.
+
+## 2.389
+
+### Meaning
+
+Pierced to the quick, struck again and again by the arrows of the hunchback’s speech, the queen laid both hands on her heart in utter astonishment. Angry as she was, she praised the hunchback over and over.
+
+### Explanation
+
+The damaged verb *śśaṃsa* appears to express praise. The arrows explain the gesture of clutching her breast.
+
+## 2.390
+
+### Meaning
+
+“Either you will find I have gone from here to Yama’s realm, hunchback, and report it, or Rama will have gone to the forest for many a year and Bharata will have his wish.
+
+### Explanation
+
+To go to the domain of Yama, lord of the dead, is to die.
+
+## 2.391
+
+### Meaning
+
+“I want no bedding, no garlands, no sandal paste, no collyrium, drink or food. I want nothing, not even life here, if Rama does not leave here for the forest.”
+
+### Explanation
+
+The queen renounces first the comforts of the palace and then life itself.
+
+## 2.392
+
+### Meaning
+
+Having spoken these terrible words and cast aside every ornament, the beautiful woman threw herself on the bare ground like a fallen kinnari.
+
+### Explanation
+
+A kinnari is a heavenly female musician. The damaged verb before the ornaments is read in light of their removal in 2.383.
+
+## 2.393
+
+### Meaning
+
+Her face veiled by the darkness of rising fury, her most precious ornaments stripped away, the king’s wife lay desolate, like a sky covered in darkness with all its stars sunk from view.
+
+### Explanation
+
+The missing stars correspond to the jewels that once shone on Kaikeyi.
+
+## 2.394
+
+### Meaning
+
+Once the wicked hunchback had thoroughly instructed the queen, she lay on the ground like a kinnari struck by a poisoned arrow.
+
+### Explanation
+
+The image of the fallen musician returns with Manthara’s words as the poison.
+
+## 2.395
+
+### Meaning
+
+The discerning beauty decided in her mind that this was the right thing to do and quietly told Manthara everything.
+
+### Explanation
+
+The damaged word *śnaḥ* may stand for *śanaiḥ*, softly.
+
+## 2.396
+
+### Meaning
+
+Forlorn and deluded by Manthara’s words, the beautiful woman made her decision. Breathing a long, hot sigh like a serpent maiden,
+
+### Explanation
+
+The hiss of a serpent can be heard in the queen’s drawn-out sigh.
+
+## 2.397
+
+### Meaning
+
+she pondered for a moment the course that would bring her happiness. Hearing that firm resolve, her friend who wished her well,
+
+### Explanation
+
+The narrator distinguishes Kaikeyi’s expected happiness from the misery she is already feeling.
+
+## 2.398
+
+### Meaning
+
+Manthara, rejoiced as if success were already hers. Then the angry queen, her mind quite made up,
+
+### Explanation
+
+For Manthara, persuading the queen is as good as winning the two boons.
+
+## 2.399
+
+### Meaning
+
+lay down on the ground, a frown fixed on her face. The bright garlands and splendid jewels
+
+### Explanation
+
+The frown is part of the display she prepares for the king.
+
+## 2.400
+
+### Meaning
+
+Kaikeyi flung aside fell to the floor. Those garlands and ornaments she had cast off
+
+### Explanation
+
+The narrative lingers on the place where each ornament has fallen.
+
+## 2.401
+
+### Meaning
+
+adorned the ground as stars adorn the sky. Prostrate in the chamber of anger in her soiled clothes, she looked,
+
+### Explanation
+
+The stars missing from the queen’s dark sky in 2.393 now shine on the ground.
+
+## 2.402
+
+### Meaning
+
+her hair bound tight in a single braid, like a lifeless kinnari. Meanwhile the great king had given orders for Rama’s consecration
+
+### Explanation
+
+One tightly bound braid replaces the ornaments of a queen at ease.
+
+## 2.403
+
+### Meaning
+
+and dismissed his attendants. He entered his residence, certain that the arrangements for Rama’s installation were settled that very day.
+
+### Explanation
+
+The king comes home convinced his public business is complete.
+
+## 2.404
+
+### Meaning
+
+Master of himself, he went into the women’s apartments to tell the good news to one who deserved glad tidings. Into Kaikeyi’s splendid house the illustrious king went,
+
+### Explanation
+
+Dasharatha expects Kaikeyi to share his delight in Rama’s advancement.
+
+## 2.405
+
+### Meaning
+
+like the moon entering a sky of pale clouds where Rahu lurks. Parrots and peacocks lived there. The calls of cranes and swans filled the air.
+
+### Explanation
+
+Rahu, who swallows the moon in an eclipse, foreshadows the king’s reception.
+
+## 2.406
+
+### Meaning
+
+Music rang out through the house, with its hunchbacked women and dwarfs, its bowers of vines and painted halls graced by champaka and ashoka trees,
+
+### Explanation
+
+The description moves from the sounds of the household to its gardens.
+
+## 2.407
+
+### Meaning
+
+its terraces of ivory, silver and gold, its trees always in fruit and flower, and its beautiful pools.
+
+### Explanation
+
+The same rich materials recur in the furniture inside.
+
+## 2.408
+
+### Meaning
+
+It was furnished with the finest seats of ivory, silver and gold and stocked with all kinds of food and drink, with many delicacies too,
+
+### Explanation
+
+The letters around the list of foods are disturbed. The repetition of *vividha*, various, is still apparent.
+
+## 2.409
+
+### Meaning
+
+and with costly decorations. It was like heaven. Entering these sumptuous inner apartments of his, the great king
+
+### Explanation
+
+The house appears to lack nothing until Dasharatha looks for his wife.
+
+## 2.410
+
+### Meaning
+
+did not see his dear Kaikeyi on her fine bed. In the grip of desire and eager for love, the lord of men,
+
+### Explanation
+
+The king has a second reason for visiting Kaikeyi besides the good news.
+
+## 2.411
+
+### Meaning
+
+missing his beloved wife, asked after her in dismay. Never before had the queen let that hour pass him by,
+
+### Explanation
+
+Her absence breaks a familiar routine.
+
+## 2.412
+
+### Meaning
+
+nor had the king ever entered an empty house. Once inside he asked everywhere for Kaikeyi,
+
+### Explanation
+
+The empty room itself alerts the king to trouble.
+
+## 2.413
+
+### Meaning
+
+foolishly intent on her own gain, whom he could not find as usual. Then the frightened doorkeeper folded her hands and said,
+
+### Explanation
+
+The queen’s purpose is known to the narrator while Dasharatha still has to learn where she is.
+
+## 2.414
+
+### Meaning
+
+“My lord, the queen is furious. She has rushed to the chamber of anger.” Hearing the doorkeeper’s words the king grew deeply troubled.
+
+### Explanation
+
+The servant can name the room and the queen’s mood but gives no cause for her anger.
+
+## 2.415
+
+### Meaning
+
+He sank deeper into despair, all his senses shaken and confused. There, fallen to the ground and lying as she was quite unused to lying,
+
+### Explanation
+
+The king immediately sees how far his wife’s position is from her customary ease.
+
+## 2.416
+
+### Meaning
+
+he saw her, the lord of the earth, as though scorched by grief. Old as he was, his young wife was dearer to him than life itself.
+
+### Explanation
+
+The heat of grief accompanies the first sight of Kaikeyi.
+
+## 2.417
+
+### Meaning
+
+Innocent of evil, he saw her, bent on evil, on the ground like a severed vine, like a fallen goddess,
+
+### Explanation
+
+The break in *deva tām* divides the word *devatām*, a goddess.
+
+## 2.418
+
+### Meaning
+
+like a kinnari driven away or an apsaras fallen from heaven, like an illusion that had slipped away, like a doe caught and bound,
+
+### Explanation
+
+The images move between heavenly beings who have lost their place and animals in danger.
+
+## 2.419
+
+### Meaning
+
+like a cow elephant pierced in the woods by a hunter’s poisoned arrow. Like a great bull elephant in the wild, he stroked her affectionately.
+
+### Explanation
+
+The damaged words at the start of each half appear to pair a wounded female elephant with a male coming to her side.
+
+## 2.420
+
+### Meaning
+
+Caressing her with both hands, greatly alarmed but full of longing, he spoke to the lotus-eyed woman.
+
+### Explanation
+
+His hands offer comfort before he learns what has distressed her.
+
+## 2.421
+
+### Meaning
+
+“I know of nothing in myself to account for your anger. Queen, who has cursed you or treated you with contempt,
+
+### Explanation
+
+Dasharatha considers an insult from someone else after finding no fault in himself.
+
+## 2.422
+
+### Meaning
+
+that you lie like this in the dust to my sorrow, lovely one? Why lie on the ground when I mean you well? You look like one possessed by a spirit, and you throw my own mind into turmoil.
+
+### Explanation
+
+The queen’s apparent loss of control is mirrored in the king’s growing confusion.
+
+## 2.423
+
+### Meaning
+
+“I have skilled physicians who are well rewarded in every way. They will make you well. Tell me what ails you, beautiful one.
+
+### Explanation
+
+The king offers the help of doctors before proposing political remedies.
+
+## 2.424
+
+### Meaning
+
+“Whom do you wish me to favour? Who has displeased you? Who is to have something pleasant today and who something very unpleasant?
+
+### Explanation
+
+The questions leave both reward and punishment at Kaikeyi’s disposal.
+
+## 2.425
+
+### Meaning
+
+“Do not weep, queen. Do not let yourself waste away.
+
+### Explanation
+
+The king fears the bodily cost of her grief.
+
+## 2.426
+
+### Meaning
+
+“Who, though he deserves to live, should be put to death? Who deserves death but should go free? Which poor man should become rich, which rich man penniless?
+
+### Explanation
+
+Dasharatha offers to overturn even a question of life and death at her wish.
+
+## 2.427
+
+### Meaning
+
+“I and all my people are at your command. I cannot bear to thwart any desire of yours,
+
+### Explanation
+
+The promise includes everyone subject to the king as well as the king himself.
+
+## 2.428
+
+### Meaning
+
+even at the cost of my life. Tell me what your heart desires. You know your own power. You should have no doubts about me.
+
+### Explanation
+
+The king confirms the power over him that Manthara urged Kaikeyi to recognize.
+
+## 2.429
+
+### Meaning
+
+“I shall make you happy. I swear it to you by all the good I have done. My land extends as far as the wheel turns,
+
+### Explanation
+
+The joined sense of *āvartate*, turns, is split in this text. The wheel suggests the free passage of the royal chariot.
+
+## 2.430
+
+### Meaning
+
+through the lands of the easterners, Sindhu and Sauvira, Saurashtra and the southern regions, Vanga, Anga, Magadha, the Matsyas and flourishing Kashi and Kosala.
+
+### Explanation
+
+The king names peoples and regions to convey the reach of his resources.
+
+## 2.431
+
+### Meaning
+
+“Much wealth comes from those lands, riches and grain, goats and sheep. Choose whatever your heart desires from it, Kaikeyi.
+
+### Explanation
+
+The stray *m* at the beginning of the livestock list completes the preceding expression for wealth and grain.
+
+## 2.432
+
+### Meaning
+
+“Why torment yourself, timid one? Rise, rise, lovely woman! Tell me the truth, Kaikeyi. Where has this fear of yours come from?
+
+### Explanation
+
+The king now interprets the queen’s conduct as fear.
+
+## 2.433
+
+### Meaning
+
+“I will drive it away for you as the sun drives away mist.” Reassured by his words and eager to utter the unwelcome demand,
+
+### Explanation
+
+The damaged final word of the simile appears to be *raśmivān*, the bearer of rays.
+
+## 2.434
+
+### Meaning
+
+she set about tormenting her husband still more.
+
+### Explanation
+
+The king’s assurances bring him closer to the blow he hoped to avert.
+
+## 2.435
+
+### Meaning
+
+Kaikeyi spoke harsh words to the lord of the earth, pierced by the arrows of the god of love and at the mercy of his surging desire.
+
+### Explanation
+
+The king is now struck by arrows, as Kaikeyi was by Manthara’s speech.
+
+## 2.436
+
+### Meaning
+
+“My lord, no one has wronged or insulted me. But I have a certain wish, and I want you to fulfil it.
+
+### Explanation
+
+Kaikeyi rules out the injuries the king had imagined.
+
+## 2.437
+
+### Meaning
+
+“If you are willing to do it, make me a solemn promise. Then I shall say what I have been seeking.”
+
+### Explanation
+
+She asks him to bind himself before he hears what she wants.
+
+## 2.438
+
+### Meaning
+
+Smiling a little, the king of great splendour, filled with longing, took the sweetly smiling Kaikeyi by the hair and said,
+
+### Explanation
+
+The intimacy of the gesture shows how little the king suspects.
+
+## 2.439
+
+### Meaning
+
+“Proud one, do you not know that the only person dearer to me than you is Rama, that tiger among men?
+
+### Explanation
+
+The exception to Kaikeyi’s place in his affections is the very person whose exile she seeks.
+
+## 2.440
+
+### Meaning
+
+“By that invincible prince, that noble son of Raghu’s line, worth my very life, I swear to you. Tell me what your heart desires.
+
+### Explanation
+
+The king invokes the person most precious to him as the guarantee of his word.
+
+## 2.441
+
+### Meaning
+
+“Kaikeyi, by Rama, without the sight of whom I surely could not live a moment, I swear to do as you say.
+
+### Explanation
+
+The king measures his need for Rama in moments.
+
+## 2.442
+
+### Meaning
+
+“Kaikeyi, by Rama, best of men, whom I would choose over myself or my other sons, I swear to do as you say.
+
+### Explanation
+
+The oath is repeated with a new statement of what Rama means to him.
+
+## 2.443
+
+### Meaning
+
+“Good lady, feel here and take out my very heart if you will. Consider this, Kaikeyi, and say what you think best.
+
+### Explanation
+
+The offer of his heart gives physical force to the oath. The damaged middle verb appears to describe touching it.
+
+## 2.444
+
+### Meaning
+
+“You know your own power. You should have no doubts about me. I shall make you happy. I swear it to you by all the good I have done.”
+
+### Explanation
+
+Dasharatha repeats the assurances of 2.428–429, now backed by his oath on Rama.
+
+## 2.445
+
+### Meaning
+
+The queen, intent on her object, saw that the moment for her design had come. In her delight and open partisanship she spoke words hard to utter.
+
+### Explanation
+
+The queen has abandoned impartiality between the two sons.
+
+## 2.446
+
+### Meaning
+
+Overjoyed at what he had said, she gave voice to the design that had come to her, terrible as Death himself come calling.
+
+### Explanation
+
+Death is imagined arriving at the door in the shape of Kaikeyi’s demand.
+
+## 2.447
+
+### Meaning
+
+“Let the thirty-three gods, with Agni at their head, hear how you swear oath after oath and grant me a boon.
+
+### Explanation
+
+Kaikeyi calls the gods to witness what the king has pledged in private.
+
+## 2.448
+
+### Meaning
+
+“The moon and sun, the sky and the planets, night and day, the quarters, the moving world and this earth with its gandharvas and Rakshasas,
+
+### Explanation
+
+Witnesses now include the measures of time and space themselves.
+
+## 2.449
+
+### Meaning
+
+the beings that roam at night, the household gods in every house and whatever other beings there are, let them know what you have said.
+
+### Explanation
+
+The household deities are particularly close witnesses to the conversation in Kaikeyi’s rooms.
+
+## 2.450
+
+### Meaning
+
+“This man of great splendour, true to his promise, versed in duty and wholly intent on it, grants me a boon. Let the gods hear me say it.”
+
+### Explanation
+
+The virtues she names will make it harder for Dasharatha to deny her claim.
+
+## 2.451
+
+### Meaning
+
+Having thus secured the great bowman’s pledge and solemnly charged him to keep it, the queen went on to address the giver of boons, bewildered by desire.
+
+### Explanation
+
+The appeal to witnesses leads directly into the account of an older promise.
+
+## 2.452
+
+### Meaning
+
+“Remember, king, what happened long ago in that battle between gods and Asuras. There your enemy all but robbed you of your life.
+
+### Explanation
+
+Kaikeyi identifies the battle in which Dasharatha owed his safety to her.
+
+## 2.453
+
+### Meaning
+
+“I guarded you there, my lord, keeping watch and exerting myself. For that you granted me two boons.
+
+### Explanation
+
+The queen describes the effort behind her claim in her own voice.
+
+## 2.454
+
+### Meaning
+
+“Lord of the earth, true to your word, I now ask for those very two boons which, once given, I left on deposit with you.
+
+### Explanation
+
+The word *nikṣepa* treats the unclaimed boons as property left in another’s safekeeping.
+
+## 2.455
+
+### Meaning
+
+“If after promising you fail to grant me my due as duty requires, I shall give up my life today, dishonoured by you.”
+
+### Explanation
+
+Kaikeyi makes refusal a personal dishonour and threatens immediate death.
+
+## 2.456
+
+### Meaning
+
+Kaikeyi had brought the king under her control with words alone. Like a deer springing into a snare, he leapt towards his own destruction.
+
+### Explanation
+
+The damaged words for springing and the animal appear to describe a deer rushing into a trap.
+
+## 2.457
+
+### Meaning
+
+Then she spoke further to the giver of boons, bewildered by desire. “My lord, ruler of the earth, those two boons you gave me then,
+
+### Explanation
+
+The description of the king repeats 2.451 as the queen comes to her demands.
+
+## 2.458
+
+### Meaning
+
+I shall name them this very day. Listen to me. The arrangements made for the consecration of Rama,
+
+### Explanation
+
+The first demand makes use of preparations already completed.
+
+## 2.459
+
+### Meaning
+
+let my Bharata be consecrated with that very ceremony. As for the second boon you granted me in your delight, my lord,
+
+### Explanation
+
+The word *abhiṣekeṇa*, by the consecration, is divided across two forms.
+
+## 2.460
+
+### Meaning
+
+back in the war of gods and Asuras, its time has come. For nine years and five, dwelling in the Dandaka forest,
+
+### Explanation
+
+Kaikeyi specifies the wilderness in which Rama is to spend his fourteen years.
+
+## 2.461
+
+### Meaning
+
+let Rama live as an ascetic in bark and deerskin with matted hair. Let Bharata enjoy the office of heir apparent today without a thorn in his way.
+
+### Explanation
+
+The thorn is an obstacle to Bharata’s succession. The dress marks the kind of life required of Rama.
+
+## 2.462
+
+### Meaning
+
+“This is my greatest wish. I choose the very boon you have already granted. Let me see Rama setting off for the forest today.
+
+### Explanation
+
+She asks to witness his departure before the day is out.
+
+## 2.463
+
+### Meaning
+
+“Be true to your pledge, king of kings. Guard your family, your honour and your birth. Those rich in austerities say that for men in their life hereafter nothing serves them better than truth in speech.”
+
+### Explanation
+
+The queen invokes the judgement of ascetics on the value of truth after death.
+
+## 2.464
+
+### Meaning
+
+When the great king heard Kaikeyi’s cruel words, he fell into thought and for a while burned with anguish.
+
+### Explanation
+
+The king’s first response is silence as he tries to make sense of what he heard.
+
+## 2.465
+
+### Meaning
+
+“What is this? Am I dreaming? Has my mind gone astray? Have I suffered some visitation, or is it a disorder of the mind?”
+
+### Explanation
+
+The king cannot decide whether the source of the shock lies within him or outside him.
+
+## 2.466
+
+### Meaning
+
+Thinking it over, the king found no comfort. Struck down by Kaikeyi’s words, he recovered his senses only after a long time.
+
+### Explanation
+
+The break in *adhyagacchat*, found, leaves its last consonant attached to the following word.
+
+## 2.467
+
+### Meaning
+
+Pained and distraught as a deer at the sight of a tigress, he sat on the bare ground drawing long breaths,
+
+### Explanation
+
+Dasharatha now sits on the same hard floor where he found Kaikeyi.
+
+## 2.468
+
+### Meaning
+
+like a deadly serpent confined in a circle by spells. “Oh, shame!” the lord of men cried in indignation,
+
+### Explanation
+
+The circle that binds the serpent recalls the oath from which Dasharatha cannot escape.
+
+## 2.469
+
+### Meaning
+
+and again lost consciousness, his mind overwhelmed by grief. At length the king came to his senses, in great distress,
+
+### Explanation
+
+This second collapse follows his first attempt to speak.
+
+## 2.470
+
+### Meaning
+
+and spoke angrily to Kaikeyi, as if burning her with his eyes. “Cruel woman of wicked conduct, destroyer of this house!
+
+### Explanation
+
+The king’s gaze now directs the heat of his grief against the queen.
+
+## 2.471
+
+### Meaning
+
+“What wrong has Rama done you, wicked woman, or I either? I let you into my own house to bring about my ruin,
+
+### Explanation
+
+The king begins to liken his marriage to bringing a dangerous creature indoors.
+
+## 2.472
+
+### Meaning
+
+a king’s daughter whom in my ignorance I admitted like a she-serpent full of deadly venom. When every living being sings the praises of Rama’s virtues,
+
+### Explanation
+
+Kaikeyi’s royal birth gave no warning of the danger Dasharatha now sees in her.
+
+## 2.473
+
+### Meaning
+
+what fault can I name as my reason for abandoning the son I love? When every living being sings the praises of Rama’s virtues,
+
+### Explanation
+
+The question is repeated across this and the following entry in the Sanskrit.
+
+## 2.474
+
+### Meaning
+
+what fault can I name as my reason for abandoning the son I love? I could give up Kausalya or Sumitra, even my royal fortune
+
+### Explanation
+
+The king begins a list of sacrifices he could bear more easily than losing Rama.
+
+## 2.475
+
+### Meaning
+
+or my own life, but never Rama, who loves his father. The sight of my firstborn gives me the greatest joy.
+
+### Explanation
+
+Dasharatha answers Rama’s devotion with a confession of his dependence upon him.
+
+## 2.476
+
+### Meaning
+
+“When I cannot see Rama, I lose my senses. The world might endure without the sun or grain without water,
+
+### Explanation
+
+The unlikely survival of the world or crops without nourishment prepares the claim that follows.
+
+## 2.477
+
+### Meaning
+
+but without Rama life could never stay in my body. Enough! Give up this decision, woman of wicked resolve.
+
+### Explanation
+
+Dasharatha turns from what sustains him to a direct plea for his life.
+
+## 2.478
+
+### Meaning
+
+“See, I even touch your feet with my head. Show me mercy. Wicked woman, what dreadful thing have you conceived?
+
+### Explanation
+
+The king assumes the posture of a suppliant before his wife.
+
+## 2.479
+
+### Meaning
+
+“Or are you testing me about what will please or displease Bharata? Let what you once said to me about Rama stand,
+
+### Explanation
+
+The second half is damaged. The following recollection suggests that Dasharatha appeals to Kaikeyi’s earlier words about Rama.
+
+## 2.480
+
+### Meaning
+
+something like ‘He is my eldest son, glorious and first in duty.’ Perhaps you said it just to please me, sweet talker that you are.
+
+### Explanation
+
+The king begins to doubt the sincerity of praise he once heard from Kaikeyi.
+
+## 2.481
+
+### Meaning
+
+“Have you heard the news and in your grief caused me such anguish? Here in an empty room, have you been possessed and fallen under another’s power?
+
+### Explanation
+
+The suggestion of possession recalls the king’s first impression of the queen in 2.422.
+
+## 2.482
+
+### Meaning
+
+“Queen, what a great calamity has come upon Ikshvaku’s house when even your mind has gone astray, versed as you are in sound judgement!
+
+### Explanation
+
+The king sets the family’s *anaya*, ruin, beside the queen’s former *naya*, good judgement.
+
+## 2.483
+
+### Meaning
+
+“Never before, wide-eyed one, have you done anything improper or displeasing to me. That is why I cannot believe it.
+
+### Explanation
+
+Kaikeyi’s past conduct makes her present demand seem incredible to him.
+
+## 2.484
+
+### Meaning
+
+“Surely Rama means as much to you as noble Bharata? You used to tell me so often, young one.
+
+### Explanation
+
+The king appeals to repeated conversations about the two princes.
+
+## 2.485
+
+### Meaning
+
+“How can you wish that righteous and illustrious man to live in the forest, gentle queen, for nine years and five?
+
+### Explanation
+
+He repeats the two numbers in her demand for fourteen years.
+
+## 2.486
+
+### Meaning
+
+“He is so very tender and so steadfast in duty. How can you wish him to live in a wilderness of such terrors?
+
+### Explanation
+
+The prince’s sheltered upbringing makes the severity of the sentence vivid to his father.
+
+## 2.487
+
+### Meaning
+
+“Fair-eyed queen, why do you desire the banishment of delightful Rama, who is so eager to serve you?
+
+### Explanation
+
+The sound of *abhirāma*, delightful, echoes the prince’s name.
+
+## 2.488
+
+### Meaning
+
+“Rama has always served you even more than Bharata. I see no respect in which Bharata surpasses him in devotion to you.
+
+### Explanation
+
+Dasharatha compares the sons by the care each shows Kaikeyi.
+
+## 2.489
+
+### Meaning
+
+“Who but that best of men would serve you more devotedly, honour you more deeply, regard you as his authority and carry out your word?
+
+### Explanation
+
+To treat Kaikeyi as a standard of conduct is another way of honouring her.
+
+## 2.490
+
+### Meaning
+
+“Among many thousands of women and all the people who depend on us, no reproach or accusation can stand against Rama.
+
+### Explanation
+
+The king draws on the testimony of the entire household.
+
+## 2.491
+
+### Meaning
+
+“Pure in heart, Rama, that tiger among men, comforts all creatures and wins over the people of the realm with kindnesses.
+
+### Explanation
+
+Rama’s conduct outside the palace wins the affection of his subjects.
+
+## 2.492
+
+### Meaning
+
+“Rama wins the world by truth, the poor by gifts, his elders by service and his enemies in battle by his bow.
+
+### Explanation
+
+The same verb for winning covers acts of generosity and feats of war.
+
+## 2.493
+
+### Meaning
+
+“Truth, generosity, austerity, renunciation, goodwill, purity, candour, learning and service to his elders are firmly established in Rama.
+
+### Explanation
+
+The list has damaged forms. The rendering takes *tyago* as *tyāga*, renunciation, and tentatively reads *vitratā* as *mitratā*, friendliness.
+
+## 2.494
+
+### Meaning
+
+“Queen, how can you wish evil on Rama, so upright, like a god, with the radiance of a great sage?
+
+### Explanation
+
+Having named Rama’s virtues, the king returns to the question of motive.
+
+## 2.495
+
+### Meaning
+
+“I cannot recall one unkind word from him who speaks kindly to everyone. How shall I, for your sake, speak cruel words to my dear Rama?
+
+### Explanation
+
+The repeated word *priya* ties the prince’s pleasant speech to his father’s affection.
+
+## 2.496
+
+### Meaning
+
+“Where can I turn without him, in whom there is forbearance, restraint, liberality, truth, righteousness, gratitude and harmlessness towards living beings?
+
+### Explanation
+
+The last virtue extends Rama’s care to all creatures.
+
+## 2.497
+
+### Meaning
+
+“Kaikeyi, have pity on me, a wretched old man come to the end of his days, babbling so pitifully.
+
+### Explanation
+
+The king draws attention to the sound of his own broken pleading.
+
+## 2.498
+
+### Meaning
+
+“Whatever can be had on this earth bounded by the sea, I shall give you all of it. Do not let anger take hold of you.
+
+### Explanation
+
+He offers the wealth of the entire earth in place of the two demands.
+
+## 2.499
+
+### Meaning
+
+“I fold my hands to you, Kaikeyi. I even touch your feet. Be Rama’s refuge. Let no unrighteousness touch me here.”
+
+### Explanation
+
+The king begs the woman who seeks Rama’s exile to protect him instead.
+
+## 2.500
+
+### Meaning
+
+So the great king lamented, tormented by pain, beside himself, reeling and engulfed in grief,
+
+### Explanation
+
+The king’s physical unsteadiness prepares the image of a man struggling in deep water.
+
+## 2.501
+
+### Meaning
+
+begging again and again to reach the far shore of his sea of grief quickly. Fierce Kaikeyi replied with fiercer words.
+
+### Explanation
+
+The far shore stands for release from his distress.
+
+## 2.502
+
+### Meaning
+
+“If you repent after granting two boons, king, how will you proclaim your righteousness in the world, hero?
+
+### Explanation
+
+Kaikeyi turns from the king’s private sorrow to his public reputation.
+
+## 2.503
+
+### Meaning
+
+“When many royal sages gather with you and speak together, knower of duty, what answer will you give them?
+
+### Explanation
+
+She asks him to imagine being judged by other rulers renowned for virtue.
+
+## 2.504
+
+### Meaning
+
+“Will you say, ‘I broke faith with Kaikeyi, who saved me and by whose grace I am alive’?
+
+### Explanation
+
+She puts the humiliating admission in the king’s own mouth.
+
+## 2.505
+
+### Meaning
+
+“You will bring disgrace on kings, lord of men, granting a boon today and speaking differently this very day.
+
+### Explanation
+
+The fresh oath compounds the older promise made after the battle.
+
+## 2.506
+
+### Meaning
+
+“In the affair of the hawk and the dove, the king of Shibi gave the bird his own flesh. Alarka gave both his eyes and attained the highest state.
+
+### Explanation
+
+Kaikeyi invokes two kings who made good on their gifts at the cost of their own bodies.
+
+## 2.507
+
+### Meaning
+
+“The ocean has made a pact and does not overstep its shore. Remember what was done in the past and do not make your pledge a lie.
+
+### Explanation
+
+The shore is the visible limit the ocean keeps in obedience to its word.
+
+## 2.508
+
+### Meaning
+
+“But you, fool, want to cast duty aside, make Rama king and spend your days enjoying yourself with Kausalya.
+
+### Explanation
+
+Kaikeyi accuses the king of favouring Rama’s mother for his own pleasure.
+
+## 2.509
+
+### Meaning
+
+“Be it right or wrong, true or false, you cannot go back on what you promised me.
+
+### Explanation
+
+She treats the promise itself as decisive, whatever the merits of her demand.
+
+## 2.510
+
+### Meaning
+
+“If Rama is consecrated I will drink a great draught of poison here before you today and die as you watch.
+
+### Explanation
+
+Her threat of death now specifies both the means and the witness.
+
+## 2.511
+
+### Meaning
+
+“If I had to see Rama’s mother receive the homage of folded hands for even one day, surely death would be better for me.
+
+### Explanation
+
+The public salute to the mother of the new ruler is what Kaikeyi cannot bear to see.
+
+## 2.512
+
+### Meaning
+
+“By Bharata and by myself I swear to you, lord of men, that nothing short of Rama’s banishment will satisfy me.”
+
+### Explanation
+
+Kaikeyi’s oath by Bharata answers Dasharatha’s oath by Rama.
+
+## 2.513
+
+### Meaning
+
+Having said this much, Kaikeyi fell silent. She gave no answer to the lamenting king.
+
+### Explanation
+
+Her silence ends the exchange even as Dasharatha continues to grieve.
+
+## 2.514
+
+### Meaning
+
+The king heard the dreadful choice Kaikeyi had made, a home in the forest for Rama and sovereignty for Bharata.
+
+### Explanation
+
+The two sons’ futures are set side by side in a single line.
+
+## 2.515
+
+### Meaning
+
+His senses in turmoil, he could not speak to Kaikeyi for a while. Unblinking, he stared at the beloved queen who spoke such hateful words.
+
+### Explanation
+
+The expression *priyām apriyavādinīm* puts love and revulsion together.
+
+## 2.516
+
+### Meaning
+
+Hearing those terrible words like a thunderbolt, hateful to his heart and made of pain and grief, the king could find no peace.
+
+### Explanation
+
+The divided *hṛdayā priyām* is understood as *hṛdayāpriyām*, unwelcome to the heart.
+
+## 2.517
+
+### Meaning
+
+He pondered the queen’s determination and the dreadful oath she had sworn. “Rama!” he sighed, and fell like a felled tree.
+
+### Explanation
+
+The single name is all he can say before falling.
+
+## 2.518
+
+### Meaning
+
+The lord of the earth lost his senses like a madman, was altered like a man in sickness and drained of power like a snake robbed of its force.
+
+### Explanation
+
+Three comparisons take away his reason, his usual bearing and finally his strength.
+
+## 2.519
+
+### Meaning
+
+Then in a piteous voice the king said to Kaikeyi, “Who showed you this calamity disguised as an advantage?
+
+### Explanation
+
+The king’s question echoes the narrator’s description of Manthara’s advice in 2.363.
+
+## 2.520
+
+### Meaning
+
+“Are you not ashamed to speak to me like one possessed? I never knew of such a failure of character in you as a girl. Now I see you quite transformed.
+
+### Explanation
+
+A numeral intrudes into what appears to be *bālāyāḥ*, of you when young.
+
+## 2.521
+
+### Meaning
+
+“What fear has come upon you that you choose such a boon, Bharata seated over the realm and Rama in the forest?
+
+### Explanation
+
+He still supposes that fear may lie behind her choice.
+
+## 2.522
+
+### Meaning
+
+“Have done with this intention of yours, or with this falsehood,
+
+### Explanation
+
+The king still entertains the possibility that the demand is a pretence.
+
+## 2.523
+
+### Meaning
+
+if you would please your husband, your people and Bharata. Cruel woman, bent on evil, base doer of wicked deeds,
+
+### Explanation
+
+He lists Bharata himself among those who would benefit if she relented.
+
+## 2.524
+
+### Meaning
+
+what wrong or deceit do you see in Rama and me? Bharata would never occupy the throne without Rama.
+
+### Explanation
+
+The damaged *kuḥkham* may represent *duḥkham*, an injury or cause of pain. The king has faith in Bharata’s loyalty.
+
+## 2.525
+
+### Meaning
+
+“I think him even stronger than Rama in his sense of duty. When Rama is told, ‘Go to the forest,’ how shall I bear to see
+
+### Explanation
+
+The praise of Bharata explains the king’s certainty that he would refuse to profit by Rama’s absence.
+
+## 2.526
+
+### Meaning
+
+the colour drain from his face like the light of the moon in eclipse? That fine plan of mine, settled in consultation with my friends,
+
+### Explanation
+
+The image of eclipse recalls the king’s entrance into Kaikeyi’s house in 2.405.
+
+## 2.527
+
+### Meaning
+
+how shall I see it driven back like an army routed by the enemy? What will the kings assembled from every quarter say of me?
+
+### Explanation
+
+His decision had the support of his counsellors and now faces the scrutiny of visiting rulers.
+
+## 2.528
+
+### Meaning
+
+“‘Why, this descendant of Ikshvaku who ruled so long is a mere child!’ And when the many elders, men of virtue and great learning,
+
+### Explanation
+
+The king imagines the visitors’ mockery of his judgement despite his long reign.
+
+## 2.529
+
+### Meaning
+
+ask me about the son of Kakutstha’s line, what shall I tell them then? ‘Tormented by Kaikeyi, I banished Rama.’
+
+### Explanation
+
+Rama is the prince the assembled elders have come expecting to see.
+
+## 2.530
+
+### Meaning
+
+“If I tell this truth, my earlier word will prove false. What will Kausalya say to me when Rama has taken to the forest?
+
+### Explanation
+
+The king’s public declaration of Rama’s advancement would be contradicted by his account of the exile.
+
+## 2.531
+
+### Meaning
+
+“What answer can I give her after doing her such an injury? Time and again Kausalya has been at my side like a servant and like a friend,
+
+### Explanation
+
+The king recalls how many different roles Kausalya has filled in his life.
+
+## 2.532
+
+### Meaning
+
+like a wife, like a sister and like a mother. She always seeks my happiness, cherishes her son and speaks kindly.
+
+### Explanation
+
+The description of service widens to the intimate care offered by close relatives.
+
+## 2.533
+
+### Meaning
+
+“Queen, for your sake I withheld the honour she deserved. The good I did you now burns within me
+
+### Explanation
+
+Dasharatha admits that his preference for Kaikeyi had a cost for Kausalya.
+
+## 2.534
+
+### Meaning
+
+like food eaten by a sick man with a seasoning that harms him. And when Sumitra sees the wrong done to Rama and his departure for the forest,
+
+### Explanation
+
+The damaged opening seems to describe a condiment unsuitable for a sick person. The comparison turns a past pleasure into present pain.
+
+## 2.535
+
+### Meaning
+
+how will she ever trust me in her fear? Poor daughter of Videha! She will hear two dreadful pieces of news,
+
+### Explanation
+
+A third woman now comes to mind, Rama’s wife Sita.
+
+## 2.536
+
+### Meaning
+
+that I have died and that Rama has gone into the forest. Ah, the grieving daughter of Videha will wear my life away,
+
+### Explanation
+
+The king imagines his death as a return to the five elements, then pictures the grief that will cause it.
+
+## 2.537
+
+### Meaning
+
+like a kinnari bereft of her mate on a Himalayan slope. Once I have seen Rama depart to live in the vast forest
+
+### Explanation
+
+The damaged comparison appears to picture a pair of kinnara musicians separated in their mountain home.
+
+## 2.538
+
+### Meaning
+
+and seen the princess of Mithila weep, I have little hope of living long. Once a widow, you will surely rule with your son.
+
+### Explanation
+
+The two names Vaidehi and Maithili both identify Sita by her homeland.
+
+## 2.539
+
+### Meaning
+
+“Queen, I cannot live with Rama banished. I took you for a woman of perfect virtue though you are faithless,
+
+### Explanation
+
+The king plays on two senses of *satī*, a virtuous woman and the simple participle ‘being’.
+
+## 2.540
+
+### Meaning
+
+like a man deceived by the sight of fine wine who drinks it laced with poison. How often you talked to me, soothing me with lying endearments!
+
+### Explanation
+
+The words for soothing are broken across forms in the second line. The comparison makes her charms the lure of the poisoned drink.
+
+## 2.541
+
+### Meaning
+
+“You killed me as a hunter traps a deer by the sound of song and kills it. ‘Ignoble!’ the noble will surely call me, a man who sold his son,
+
+### Explanation
+
+The hunter’s song corresponds to the flattering words that gained the king’s trust.
+
+## 2.542
+
+### Meaning
+
+and they will revile me in the streets like a Brahmin who drinks liquor. Oh, what misery, what straits I am in, that I can endure your words!
+
+### Explanation
+
+The king imagines a public disgrace comparable to violating the prohibition on a Brahmin drinking liquor.
+
+## 2.543
+
+### Meaning
+
+“Such suffering has come upon me like an evil deed from the past. Wicked woman, how long I, a sinner, have guarded you,
+
+### Explanation
+
+He sees his present suffering as though a deed long ago had come back to him.
+
+## 2.544
+
+### Meaning
+
+a noose I took up in my ignorance to hang myself! Enjoying your company I failed to recognize you as Death.
+
+### Explanation
+
+The noose is something he himself has acquired and kept safe.
+
+## 2.545
+
+### Meaning
+
+“In private I touched you as a child might put its hand on a black snake. That great-hearted son of mine is as good as fatherless with such a wicked father as I,
+
+### Explanation
+
+His charge now falls on himself for failing in a father’s duty.
+
+## 2.546
+
+### Meaning
+
+who will send his dear son to the forest for a woman’s sake. Already worn thin by heavy vows and disciplines of chastity,
+
+### Explanation
+
+The king remembers the rigours of Rama’s years of discipline before adulthood.
+
+## 2.547
+
+### Meaning
+
+he will plunge into hardship once more when the time has come to enjoy life. My son cannot answer me back even once.
+
+### Explanation
+
+A second word here would mean a reply challenging his father’s command.
+
+## 2.548
+
+### Meaning
+
+“Told ‘Go away to the forest,’ he will simply say ‘So be it.’ If only Rama, when ordered ‘Go to the forest,’
+
+### Explanation
+
+The king knows in advance the very word his son will use to assent.
+
+## 2.549
+
+### Meaning
+
+would disobey me, I should be glad. But my child will never do it. Pure-hearted Rama will never guess what I really want.
+
+### Explanation
+
+The only command the king wishes his son would resist is the one he feels obliged to give.
+
+## 2.550
+
+### Meaning
+
+“Told ‘Go away to the forest,’ he will simply say ‘So be it.’ When Rama has gone to the forest, reviled by the whole world,
+
+### Explanation
+
+The damaged opening repeats 2.548. It is the king himself who expects to be reviled.
+
+## 2.551
+
+### Meaning
+
+beyond forgiveness, I shall be taken by Death to Yama’s abode. When Rama has gone to the forest, reviled by the whole world,
+
+### Explanation
+
+The Sanskrit repeats this prediction of the king’s death across three entries.
+
+## 2.552
+
+### Meaning
+
+beyond forgiveness, I shall be taken by Death to Yama’s abode. Once I am dead and Rama, best of men, has gone to the forest,
+
+### Explanation
+
+The king’s fear shifts to the fate of those he will leave behind.
+
+## 2.553
+
+### Meaning
+
+what evil will you inflict on those I love who remain? If Kausalya loses me and Rama and the two sons as well,
+
+### Explanation
+
+The other two sons are paired here. The count of three sons besides Bharata follows in 2.554.
+
+## 2.554
+
+### Meaning
+
+unable to bear her sorrows, the queen will follow me in death. Kausalya and Sumitra and me with my three sons,
+
+### Explanation
+
+The father imagines Kausalya dying of grief immediately after him.
+
+## 2.555
+
+### Meaning
+
+throw us all into hell and be happy, Kaikeyi! Deserted by Rama and me, the enduring house long honoured for its virtues,
+
+### Explanation
+
+The bitter wish for her happiness envisages the ruin of everyone else in the family.
+
+## 2.556
+
+### Meaning
+
+Ikshvaku’s unshakeable house, will be yours to govern in confusion. If Bharata welcomes Rama’s exile,
+
+### Explanation
+
+The repeated sounds of *kula* and *ākula* link the ancient house to its new disorder.
+
+## 2.557
+
+### Meaning
+
+let Bharata never perform my funeral rites when my life is over. Alas, ignoble woman, my enemy! Have your desire, Kaikeyi.
+
+### Explanation
+
+The denial of a son’s right to perform his father’s rites depends on whether Bharata approves of the banishment.
+
+## 2.558
+
+### Meaning
+
+“Once I am dead and Rama, best of men, has gone to the forest, you will be a widow and rule the kingdom with your son.
+
+### Explanation
+
+This returns to the future he first pictured in 2.538.
+
+## 2.559
+
+### Meaning
+
+“You lived in my house under the name of a king’s daughter. My lot is unparalleled disgrace in the world and certain humiliation,
+
+### Explanation
+
+Dasharatha speaks as though Kaikeyi’s title of princess had concealed her true character.
+
+## 2.560
+
+### Meaning
+
+and the contempt of all beings, as for an evildoer. How will my noble Rama, who has travelled again and again by chariot, elephant and horse,
+
+### Explanation
+
+His thoughts turn from his own reputation to the physical hardships of his son’s journey.
+
+## 2.561
+
+### Meaning
+
+wander on foot in the great wilderness, my dear child? When it is time for him to eat, cooks wearing earrings
+
+### Explanation
+
+Even the men who prepare the prince’s food wear jewels.
+
+## 2.562
+
+### Meaning
+
+vie with one another to be first to prepare the finest food and drink. How will that son of mine live on the astringent, bitter and pungent things
+
+### Explanation
+
+The cooks’ eagerness is conveyed by *aham pūrvaḥ*, ‘I first’.
+
+## 2.563
+
+### Meaning
+
+he will have to eat as his food in the wilds? After going clad in costly garments and living so long in comfort,
+
+### Explanation
+
+The king turns from the food Rama will lose to the clothes he must give up.
+
+## 2.564
+
+### Meaning
+
+how will he live on the ground in an ochre robe? Whose words are these, so cruel, so unthinkable,
+
+### Explanation
+
+The ochre garment belongs to the life of an ascetic that Kaikeyi has prescribed.
+
+## 2.565
+
+### Meaning
+
+that Rama should go to the forest? Bharata’s own mother! Shame on women, treacherous and always intent on their own advantage!
+
+### Explanation
+
+The line naming Bharata’s mother recurs immediately as Dasharatha limits the scope of his accusation.
+
+## 2.566
+
+### Meaning
+
+“I do not mean all women, only Bharata’s mother. Cruel woman, intent on gain where there is ruin, bent on making me suffer! What injury have I caused you? What wrong do you see in Rama, who acts for your good?
+
+### Explanation
+
+The king distinguishes the good Rama does her from the good she imagines she will secure by banishing him.
+
+## 2.567
+
+### Meaning
+
+“Fathers might abandon their sons and devoted wives their husbands. The whole world would be enraged at the sight of Rama plunged in distress.
+
+### Explanation
+
+The last quarter is badly corrupted. The final phrase is conjectural, taking the damaged sequence to suggest *dṛṣṭvā rāmaṃ vyasane nimagnam*, seeing Rama sunk in misfortune. Its exact wording is uncertain.
+
+## 2.568
+
+### Meaning
+
+“As for me, when that son of mine comes towards me decked in his ornaments, handsome as a son of the gods, the very sight of him delights me. Seeing him, I feel young again.
+
+### Explanation
+
+The word for the prince’s appearance and the following word for his ornaments run across the division of the lines.
+
+## 2.569
+
+### Meaning
+
+“Life might go on even without the sun or if the wielder of the thunderbolt sent no rain. But once they see Rama go from here, I believe no one will live.
+
+### Explanation
+
+The damaged opening of the second line appears to mean ‘not raining’. The wielder of the thunderbolt is Indra.
+
+## 2.570
+
+### Meaning
+
+“I gave shelter to an enemy, hostile and eager for my ruin, like Death in my own house. Alas, how long I held you to my breast, a deadly serpent! My blindness has killed me.
+
+### Explanation
+
+The first two lines divide the word for a female enemy. The snake he once touched like a child is now cradled against his body.
+
+## 2.571
+
+### Meaning
+
+“Without me or Rama or Lakshmana, let Bharata rule the city and the country with you. Having killed our kin, give my enemies cause to rejoice!
+
+### Explanation
+
+The king sees his family’s losses as a victory for his foes.
+
+## 2.572
+
+### Meaning
+
+“Cruel in conduct, striking me down in adversity, how is it that as you force these words out here today your teeth do not fall from your mouth shattered into a thousand pieces?
+
+### Explanation
+
+He imagines the very mouth that utters the sentence breaking under the force of it.
+
+## 2.573
+
+### Meaning
+
+“Rama has never said one hurtful, unkind word. He does not know how to speak harshly. How can you allege faults in Rama, so pleasing in speech, always esteemed for his virtues?
+
+### Explanation
+
+The king defends his son’s way of speaking immediately after denouncing the queen’s.
+
+## 2.574
+
+### Meaning
+
+“Faint, go up in flames, perish or split into a thousand pieces and fall to earth! I will not obey your cruel command that harms me, you disgrace to the king of Kekaya!
+
+### Explanation
+
+The king finally voices a direct refusal in the midst of his curses.
+
+## 2.575
+
+### Meaning
+
+“Sharp as a razor, always speaking sweet falsehoods, corrupt at heart, destroyer of your own house! I cannot bear to have you live, hateful woman, intent on burning up my heart with all its ties.
+
+### Explanation
+
+The bonds of the heart evoke the family attachments threatened by her demand.
+
+## 2.576
+
+### Meaning
+
+“There is no life for me, let alone happiness. How could a man in his senses feel joy without his son? Queen, you must do me no harm. I touch your very feet. Have mercy on me.”
+
+### Explanation
+
+An isolated consonant interrupts the plea. After refusing her demand the king is once more at her feet.
+
+## 2.577
+
+### Meaning
+
+Lamenting like a man without a protector, his heart seized by a woman who had gone beyond all bounds, the king stretched out towards the queen’s feet and fell like a sick man before he could reach them.
+
+### Explanation
+
+The closing words are damaged. The sense appears to be that Dasharatha falls short of the feet he reaches for.
+
+## 2.578
+
+### Meaning
+
+The great king lay there, undeserving of such a fate and quite unused to it, like Yayati fallen from the realm of the gods when his merit ran out.
+
+### Explanation
+
+Yayati’s fall from heaven supplies the image of a king suddenly stripped of privilege.
+
+## 2.579
+
+### Meaning
+
+The woman, misfortune in human form, her object won, herself unafraid though she inspired fear, pressed him again for the very same boon.
+
+### Explanation
+
+Her confidence contrasts with the terror her demand has produced in Dasharatha.
+
+## 2.580
+
+### Meaning
+
+“Great king, you boast that you tell the truth and stand firm in your vows. Why then do you wish to withhold this boon of mine?”
+
+### Explanation
+
+Kaikeyi pits the king’s claims about himself against his resistance to her demand.
+
+## 2.581
+
+### Meaning
+
+Addressed in this way by Kaikeyi, King Dasharatha seemed bewildered for a moment. Then he answered in anger,
+
+### Explanation
+
+The gap before his reply follows yet another appeal to his word.
+
+## 2.582
+
+### Meaning
+
+“When I am dead and Rama, best of men, has gone to the forest… Alas, ignoble woman, my enemy! Rama banished to the forest!
+
+### Explanation
+
+The king breaks off the thought that began in the same words as his lament in 2.558.
+
+## 2.583
+
+### Meaning
+
+“Even in heaven, alas, when the gods ask me about Rama’s welfare, how shall I endure the reproach of having cast him off?
+
+### Explanation
+
+The syntax around *pratyādeśa* is compressed. The question about Rama’s welfare seems to the king a rebuke for rejecting him.
+
+## 2.584
+
+### Meaning
+
+“‘I banished Rama to please Kaikeyi.’ If I speak this truth, that other word of mine will be a lie.
+
+### Explanation
+
+The dilemma of 2.530 follows him even into heaven. He had already promised Rama the succession.
+
+## 2.585
+
+### Meaning
+
+“Childless as I was, it cost me great labour to gain a son, great and mighty-armed Rama. How can I give him up?
+
+### Explanation
+
+The king remembers the trouble he took to obtain a son when he had none.
+
+## 2.586
+
+### Meaning
+
+“Brave, accomplished in learning, master of his anger and devoted to forbearance, how can I banish lotus-eyed Rama?
+
+### Explanation
+
+Rama’s courage is paired with the restraint he shows in exercising it.
+
+## 2.587
+
+### Meaning
+
+“How shall I send delightful Rama, dark as a blue lotus, long-armed and powerful, to the wilds of Dandaka?
+
+### Explanation
+
+His father can picture the prince vividly even while he is absent.
+
+## 2.588
+
+### Meaning
+
+“How could I watch wise Rama suffer, accustomed as he is to every pleasure and unfamiliar with pain?
+
+### Explanation
+
+The king fears having to see the change in his son’s condition.
+
+## 2.589
+
+### Meaning
+
+“If I could pass from life today without causing undeserved pain to Rama, then I should be happy.
+
+### Explanation
+
+The noun *saṃkramaṇa*, passing over, suggests death here. The closing verb for attaining is divided in the text.
+
+## 2.590
+
+### Meaning
+
+“Cruel woman, bent on evil, why, Kaikeyi, do you bring this hurt on my beloved Rama, a man of unfailing valour?
+
+### Explanation
+
+The damaged epithet is understood as *satyaparākrama*, true in valour.
+
+## 2.591
+
+### Meaning
+
+“For me there is unmatched disgrace in the world and certain humiliation.” As he lamented like this, his thoughts whirling,
+
+### Explanation
+
+The king’s speech ends with the public shame he had pictured in 2.559.
+
+## 2.592
+
+### Meaning
+
+the sun set and night came on. For the king in such distress, that night of three watches, adorned with the orb of the moon,
+
+### Explanation
+
+The night is divided into three watches as the next morning’s ceremony draws near.
+
+## 2.593
+
+### Meaning
+
+held no light at all as he lamented. The aged King Dasharatha, still breathing hot sighs,
+
+### Explanation
+
+Moonlight brings the grieving king no relief.
+
+## 2.594
+
+### Meaning
+
+lamented bitterly like a man in pain, his gaze fixed on the sky. “I fold my hands to you, night. I do not want you to give way to dawn.
+
+### Explanation
+
+He addresses the night itself, begging for the delay of the morning.
+
+## 2.595
+
+### Meaning
+
+“Or else go quickly! I do not wish to see this pitiless woman. Or else go quickly! I do not wish to see this pitiless,
+
+### Explanation
+
+The Sanskrit repeats the whole plea, first with words separated and then joined. His wish for the night to end reverses his first prayer.
+
+## 2.596
+
+### Meaning
+
+cruel Kaikeyi who has brought on this great calamity.” Having said this, the king, with folded hands, turned again to Kaikeyi
+
+### Explanation
+
+His address shifts from the night back to the woman he has just said he cannot bear to see.
+
+## 2.597
+
+### Meaning
+
+and sought to win her over. Again he said to her, “I have lived uprightly. I am wretched and wholly in your hands, my life almost gone.
+
+### Explanation
+
+He appeals to his previous conduct and his present helplessness together.
+
+## 2.598
+
+### Meaning
+
+“Be gracious to me, fair queen, above all because I am your king. Beautiful woman, it was in a daze that I spoke as I did.
+
+### Explanation
+
+Dasharatha attributes his earlier outburst to being beside himself.
+
+## 2.599
+
+### Meaning
+
+“Please show me mercy, young one. You have a heart. Relent, queen. Let my Rama have the enduring kingdom as your gift,
+
+### Explanation
+
+He offers Kaikeyi the credit for conferring kingship on Rama.
+
+## 2.600
+
+### Meaning
+
+dark-eyed one. Win the highest honour from me, from Rama, from the people, the elders and Bharata.”
+
+### Explanation
+
+Bharata is among those the king believes would honour her for allowing Rama’s consecration.
+
+## 2.601
+
+### Meaning
+
+The king’s heart was pure, his eyes red, his voice broken by tears. His cruel wife, her heart utterly corrupt, heard his many piteous laments and would not do as he asked.
+
+### Explanation
+
+The same word for inward disposition, *bhāva*, is qualified in opposite ways for husband and wife.
+
+## 2.602
+
+### Meaning
+
+Seeing his beloved still unsatisfied and speaking against him on the question of his son’s banishment, the grieving king fainted again and fell senseless to the ground.
+
+### Explanation
+
+The appeal to Kaikeyi’s compassion leaves her position unchanged.
+
+## 2.603
+
+### Meaning
+
+So the night passed for the high-minded king in anguish, breathing terribly hard. When they came to wake him, that best of kings put a stop to the morning call.
+
+### Explanation
+
+The customary summons to rise marks the arrival of the morning he dreaded.
+
+## 2.604
+
+### Meaning
+
+The wicked queen saw Ikshvaku’s descendant lying senseless on the ground, writhing in grief for his son, and said,
+
+### Explanation
+
+The new scene opens with what Kaikeyi sees of the king’s distress.
+
+## 2.605
+
+### Meaning
+
+“Why, after making me a solemn promise, do you lie collapsed on the floor as though you had committed a sin? You should stand by your agreement.
+
+### Explanation
+
+She treats the fulfilment of the promise as the only issue in question.
+
+## 2.606
+
+### Meaning
+
+“Those who understand duty call truth the highest duty. Truth is the very ground on which I have urged you to do your duty.
+
+### Explanation
+
+The queen states the principle before returning to the examples of rulers who kept their word.
+
+## 2.607
+
+### Meaning
+
+“King, the ruler of the earth from Shibi’s line made the hawk a promise and gave the bird his own flesh. He attained the highest state.
+
+### Explanation
+
+Kaikeyi now specifies which of the two birds in the story of 2.506 received the king’s flesh.
+
+## 2.608
+
+### Meaning
+
+“So too, when a Brahmin deeply versed in the Vedas asked him, glorious Alarka plucked out his own two eyes and gave them without dismay.
+
+### Explanation
+
+The earlier reference to Alarka is expanded to include the person who asked for his eyes.
+
+## 2.609
+
+### Meaning
+
+“The lord of rivers abides by truth. Faithful to his agreement, he never oversteps his shore, slender though that boundary is.
+
+### Explanation
+
+The lord of rivers is the ocean. The doubtful *khām* is read as *svām*, his own, in light of the same example in 2.507.
+
+## 2.610
+
+### Meaning
+
+“Truth is Brahman in a single word. Duty stands upon truth. The imperishable Vedas are truth itself. Only through truth is the highest attained.
+
+### Explanation
+
+Despite several damaged spellings the repeated *satya*, truth, binds the four claims together.
+
+## 2.611
+
+### Meaning
+
+“Follow truth if your mind is set on duty. Let my boon bear fruit, best of men. You are the one who gave it.
+
+### Explanation
+
+She turns the general claim about truth into a demand for immediate action.
+
+## 2.612
+
+### Meaning
+
+“For the sake of the duty you cherish, and because I press you, banish your son Rama. Three times now I tell you this.
+
+### Explanation
+
+Kaikeyi marks the insistence of her command by counting its repetitions.
+
+## 2.613
+
+### Meaning
+
+“And if you fail to keep this pact with me, my lord, I, whom you have forsaken, shall give up my life before your eyes.”
+
+### Explanation
+
+The verb for abandoning is used first of the queen and then of the life she threatens to abandon.
+
+## 2.614
+
+### Meaning
+
+Pressed in this way by the fearless Kaikeyi, the king could no more loose the snare than Bali could loose the one Indra made.
+
+### Explanation
+
+The snare of his pledge is compared to the restraint of Bali by the king of the gods.
+
+## 2.615
+
+### Meaning
+
+His heart reeled and his face went pale, like a draught animal struggling between a yoke and a wheel.
+
+### Explanation
+
+The second line is compressed. The animal’s movements only emphasize how tightly it is confined.
+
+## 2.616
+
+### Meaning
+
+His troubled eyes seemed unable to see. With great difficulty the king summoned his courage, steadied himself and said to Kaikeyi,
+
+### Explanation
+
+The king must master his own body before he can answer.
+
+## 2.617
+
+### Meaning
+
+“Wicked woman, I renounce that hand of yours I took with sacred words before the fire. With you I renounce your son, my own flesh and blood.
+
+### Explanation
+
+Taking the bride’s hand before the fire was the marriage rite. Dasharatha repudiates that bond and the son born of it.
+
+## 2.618
+
+### Meaning
+
+“Queen, the night has passed. At sunrise my elders will certainly hurry me towards the consecration.
+
+### Explanation
+
+The royal elders are still expecting the programme they agreed upon.
+
+## 2.619
+
+### Meaning
+
+“Have Rama use the very materials prepared for his consecration to make the funeral offering of water for me when I am dead.
+
+### Explanation
+
+The water assembled for the prince’s elevation is now assigned to his father’s obsequies.
+
+## 2.620
+
+### Meaning
+
+“If you thwart Rama’s consecration, woman of wicked conduct, neither you nor your son shall offer me water.
+
+### Explanation
+
+The ban on performing the rite now extends to Kaikeyi as well as Bharata.
+
+## 2.621
+
+### Meaning
+
+“I cannot bear to look again on a people once so happy, now with joy destroyed, bereft of delight and hanging their heads.”
+
+### Explanation
+
+The king imagines meeting the citizens after the celebration has been cancelled.
+
+## 2.622
+
+### Meaning
+
+As the noble king spoke to her in this way, the auspicious night, resplendent with moon and stars, gave way to dawn.
+
+### Explanation
+
+The auspicious timing chosen for Rama’s ceremony arrives despite the king’s pleas.
+
+## 2.623
+
+### Meaning
+
+Then Kaikeyi, skilled in speech but wicked in conduct, overcome by anger, spoke harshly to the king once more.
+
+### Explanation
+
+Her skill with words is now put to use in provoking the king.
+
+## 2.624
+
+### Meaning
+
+“King, why talk like this in words that hurt like poison? You should have your tireless son Rama brought here.
+
+### Explanation
+
+Kaikeyi calls for the prince himself for the first time in this exchange.
+
+## 2.625
+
+### Meaning
+
+“Install my son over the kingdom, make Rama a wanderer in the forest and rid me of rivals. Then your task will be done.”
+
+### Explanation
+
+The queen names the personal advantage she expects from the two boons.
+
+## 2.626
+
+### Meaning
+
+Prodded again and again like a fine horse driven by a sharp goad, the king said to Kaikeyi,
+
+### Explanation
+
+The repeated demands take the place of the driver’s whip.
+
+## 2.627
+
+### Meaning
+
+“I am bound by the bonds of duty. My senses are gone. I want to see my beloved eldest son, righteous Rama.”
+
+### Explanation
+
+The king at last asks to see Rama, though he has yet to tell him what he must do.
+
+## 2.628
+
+### Meaning
+
+Night had given way to morning, the sun had risen, the stars were auspiciously aligned and the appointed moment had come.
+
+### Explanation
+
+The narrative leaves Kaikeyi’s chamber for the preparations proceeding outside.
+
+## 2.629
+
+### Meaning
+
+Accompanied by his pupils, the virtuous Vasishtha quickly gathered the materials and entered that finest of cities.
+
+### Explanation
+
+A stray bracket interrupts the apparent verb *praviveśa*, entered. Vasishtha is the priest in charge of the ceremony.
+
+## 2.630
+
+### Meaning
+
+Its roads were sprinkled and swept, hung with splendid banners, strewn with flowers of many colours and bright with garlands of every kind.
+
+### Explanation
+
+The account follows the priest’s passage along the decorated streets.
+
+## 2.631
+
+### Meaning
+
+Its people were delighted, its markets and shops thriving. The whole city was in the midst of a great festival, eager for Rama’s sake.
+
+### Explanation
+
+The townspeople are still expecting the celebration of Rama’s advancement.
+
+## 2.632
+
+### Meaning
+
+Sandalwood and aloeswood incense perfumed the air on every side. Passing through that city, the equal of Indra’s own,
+
+### Explanation
+
+Purandara, destroyer of forts, is a name for Indra.
+
+## 2.633
+
+### Meaning
+
+he saw the splendid inner palace, full of groups of the twice-born, crowded with people from town and country and graced by Brahmins.
+
+### Explanation
+
+The visitors include both representatives of the realm and those present for the religious rites.
+
+## 2.634
+
+### Meaning
+
+On reaching the inner palace he made his way past the crowd.
+
+### Explanation
+
+The priest continues beyond the waiting assembly.
+
+## 2.635
+
+### Meaning
+
+The great sage Vasishtha entered in high spirits. At the gate of that lion among men he saw Sumantra, the charioteer and trusted counsellor of pleasing appearance, coming out.
+
+### Explanation
+
+Sumantra’s two offices give him access to the king and a part in public business.
+
+## 2.636
+
+### Meaning
+
+The radiant sage addressed that accomplished son of a charioteer.
+
+### Explanation
+
+The brief introduction identifies Sumantra by his family occupation.
+
+## 2.637
+
+### Meaning
+
+Vasishtha said, “Tell the king quickly that I have come. Here are golden jars of water from the Ganga and the oceans.
+
+### Explanation
+
+The priest begins his inventory with the waters for the consecration.
+
+## 2.638
+
+### Meaning
+
+“An auspicious seat of udumbara wood has come for the consecration. Here too are seeds of every kind, perfumes, jewels of many kinds,
+
+### Explanation
+
+The seat for the rite is made from the wood of a fig tree.
+
+## 2.639
+
+### Meaning
+
+honey, curds, ghee, parched grain, darbha grass, flowers and milk, eight beautiful maidens and a magnificent elephant in rut,
+
+### Explanation
+
+The inventory moves from offerings to the participants and animals of the ceremony.
+
+## 2.640
+
+### Meaning
+
+a splendid four-horse chariot, a sword, a superb bow, a litter borne by men and a parasol resembling the moon,
+
+### Explanation
+
+Weapons and royal vehicles stand beside the parasol that marks the prince’s rank.
+
+## 2.641
+
+### Meaning
+
+two white fly whisks, a golden ewer and a white humped bull bound with a golden cord,
+
+### Explanation
+
+The pair of whisks would be carried on either side of royalty.
+
+## 2.642
+
+### Meaning
+
+a powerful lion with four great fangs, a throne, a tiger skin and a blazing sacrificial fire.
+
+### Explanation
+
+The damaged words *siṃhānasnaṃ* and *vyāghratanuḥ* appear to name a royal seat and a tiger’s hide.
+
+## 2.643
+
+### Meaning
+
+“There are ensembles of every instrument, richly adorned courtesans, teachers, Brahmins, cows, auspicious beasts and birds,
+
+### Explanation
+
+The list includes performers and teachers as well as creatures regarded as auspicious.
+
+## 2.644
+
+### Meaning
+
+the foremost men of town and country and merchants with their guilds. These and many other courteous speakers being ushered in
+
+### Explanation
+
+The *gaṇas* here are the organized groups accompanying the merchants.
+
+## 2.645
+
+### Meaning
+
+are standing with the kings for Rama’s consecration. Urge the great king to hurry so that, now the day has dawned,
+
+### Explanation
+
+The number of people already waiting makes the priest’s request urgent.
+
+## 2.646
+
+### Meaning
+
+under this auspicious conjunction of stars Rama may obtain the kingdom.” Hearing the words of the great sage, the charioteer’s son
+
+### Explanation
+
+Vasishtha wants the king to act within the selected interval.
+
+## 2.647
+
+### Meaning
+
+entered the residence singing the praises of that tiger among kings. The guards at the door could hardly stop this elder, known of old and esteemed by the king,
+
+### Explanation
+
+Sumantra has long enjoyed the sovereign’s confidence.
+
+## 2.648
+
+### Meaning
+
+eager as they were to please the king. Sumantra came close to him, unaware of his condition,
+
+### Explanation
+
+Several words here are damaged. The intended contrast appears to be between Sumantra’s proximity and his ignorance of the king’s distress.
+
+## 2.649
+
+### Meaning
+
+and began to praise him in words full of delight. At the appointed hour in the ruler’s residence, the charioteer
+
+### Explanation
+
+The customary praise at waking resumes after the king stopped the earlier call.
+
+## 2.650
+
+### Meaning
+
+Sumantra joined his palms and praised the lord of the earth. “As the shining ocean rejoices at sunrise, so may you rejoice, glad of heart and full of joy in yourself.
+
+### Explanation
+
+The rising sun gives the charioteer his first image of the king’s awakening.
+
+## 2.651
+
+### Meaning
+
+“At this very hour Matali sang the praises of Indra.
+
+### Explanation
+
+Matali is the divine charioteer whose example Sumantra follows.
+
+## 2.652
+
+### Meaning
+
+“Indra conquered all the Danavas. Just so do I awaken you. As the Vedas with all their ancillary sciences today awaken the self-born lord,
+
+### Explanation
+
+The second comparison places the sacred texts themselves in the role of those who wake a ruler.
+
+## 2.653
+
+### Meaning
+
+Brahma, so do I awaken you. As the sun together with the moon awakens the blessed earth that bears all creatures
+
+### Explanation
+
+The song moves from the awakening of the creator to the awakening of the world.
+
+## 2.654
+
+### Meaning
+
+today, so do I awaken you. Arise quickly, great king, the auspicious rites of preparation performed,
+
+### Explanation
+
+Each comparison ends with the same declaration by Sumantra, ‘so do I awaken you’.
+
+## 2.655
+
+### Meaning
+
+your body shining like the sun as it rises over Meru. Descendant of Kakutstha, may the moon and sun, Shiva and Vaishravana too,
+
+### Explanation
+
+Meru is the mountain from which the sun seems to emerge in the comparison.
+
+## 2.656
+
+### Meaning
+
+Varuna, Agni and Indra grant you victory. The blessed night has passed. Your preparations are complete.
+
+### Explanation
+
+The damaged first form appears to join the names of Varuna and Agni. The blessing closes with the business of the morning.
+
+## 2.657
+
+### Meaning
+
+“Awake, tiger among kings! Do what comes next. All is ready for the consecration of Rama.
+
+### Explanation
+
+The damaged address is taken as *nṛpaśārdūla*, tiger among kings.
+
+## 2.658
+
+### Meaning
+
+“Venerable Vasishtha himself stands with folded hands among the Brahmins, the men from town and country and the merchants.
+
+### Explanation
+
+The priest is waiting for royal authorization to proceed.
+
+## 2.659
+
+### Meaning
+
+“Quickly give the order for Rama’s consecration, king. Like cattle without a herdsman, like an army without a commander,
+
+### Explanation
+
+Sumantra begins a series of comparisons for a kingdom without visible leadership.
+
+## 2.660
+
+### Meaning
+
+like a night without the moon, like cows without a bull, so will a kingdom be where no one sees the king.”
+
+### Explanation
+
+The call for the king to appear carries an urgency that Sumantra cannot yet understand.
+
+## 2.661
+
+### Meaning
+
+At these words, full of good sense and meant to soothe, the lord of the earth was once more flooded with grief.
+
+### Explanation
+
+The welcome reminder of the ceremony has the opposite effect on the king.
+
+## 2.662
+
+### Meaning
+
+The glorious and righteous king, his joy in his son extinguished and his eyes red with grief, looked up at the charioteer and said,
+
+### Explanation
+
+Only now does Sumantra see how far the king is from sharing his delight.
+
+## 2.663
+
+### Meaning
+
+“With your words you cut into my vital parts afresh.” Hearing the piteous cry and seeing the king so wretched, Sumantra,
+
+### Explanation
+
+The king experiences the praises meant to gladden him as a fresh wound.
+
+## 2.664
+
+### Meaning
+
+his palms still joined, drew back a little from where he stood. When the lord of the earth was too miserable to speak for himself,
+
+### Explanation
+
+Sumantra steps back respectfully while the king struggles to continue.
+
+## 2.665
+
+### Meaning
+
+Kaikeyi, skilled in counsel, answered Sumantra. “Sumantra, the king was awake all night, so eager in his joy over Rama,
+
+### Explanation
+
+Kaikeyi supplies her own explanation for the king’s exhaustion before anyone can question him.
+
+## 2.666
+
+### Meaning
+
+and now, exhausted by his vigil, he has fallen asleep. Go quickly, charioteer, and bring the illustrious prince,
+
+### Explanation
+
+The queen gives the order in the king’s place, attributing his silence to sleep.
+
+## 2.667
+
+### Meaning
+
+Rama. Good fortune to you. There is no need to stop and think about it.” Believing all was well, he rejoiced in his heart
+
+### Explanation
+
+The queen’s assurance leaves the charioteer free to imagine a happy reason for the summons.
+
+## 2.668
+
+### Meaning
+
+and hurried out happily at what he took for the king’s command. Urged to haste by Kaikeyi, Sumantra thought,
+
+### Explanation
+
+The narrator identifies Kaikeyi as the speaker even as Sumantra obeys a royal order.
+
+## 2.669
+
+### Meaning
+
+“Clearly Rama, who knows his duty, will come here for his consecration.” Having made up his mind to that effect, the charioteer, filled with great joy,
+
+### Explanation
+
+He correctly understands where Rama is to go but mistakes the purpose of the visit.
+
+## 2.670
+
+### Meaning
+
+set out eager to see the mighty-armed descendant of Raghu. Leaving the splendid inner palace, vast as a pool in the ocean, Sumantra
+
+### Explanation
+
+The damaged ending of the epithet for mighty arms is taken with Rama. The narrative follows Sumantra back to the gate.
+
+## 2.671
+
+### Meaning
+
+saw before him the gate thronged with people. As he emerged at the gate, looking over the kings, he saw the many wealthy citizens who had come and taken their places there.
+
+### Explanation
+
+The words immediately before the second mention of coming out are corrupt. The waiting kings and townsmen bring Sumantra back into the public celebration.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–8. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–14. The English translation follows the Devanagari text in this reader.

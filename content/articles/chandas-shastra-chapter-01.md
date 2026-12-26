@@ -6,7 +6,6 @@ excerpt: >-
   exposition, and the full sūtra corpus on Vedic and classical metres.
 scriptureChapterFor: "chandas-shastra"
 chapter: 1
-summaryVerses: [128,258,259,870,872,895]
 tags:
   - Scriptures
   - Chandas Shastra
@@ -15,7 +14,7 @@ textSourceHash: "e26edddf06b34e22ea8118a833e762dd267b5731097ce113909836705175054
 
 The *Chandaḥśāstra* attributed to the sage Piṅgala is the foundational Vedāṅga treatise on Sanskrit prosody, defining the syllabic (*akṣara*), moraic (*mātrā*), and combinatorial (*pratyaya*) rules governing Vedic and classical metres. Using single-letter mnemonic codes (*gaṇa*s) for three-syllable weight patterns and binary algorithms for metrical enumeration, Piṅgala systematized the entire metrical tradition of ancient India.
 
-The Sanskrit Wikisource compilation presented here reproduces a full scholarly print edition (Parimal Sanskrit Series No. 6), opening with a detailed Sanskrit introduction (*Chandastattvavāda* and *Chandovedasārthakatāvāda*), followed by the eight chapters of Piṅgala's sūtras accompanied by Halāyudha Bhaṭṭa's *Mṛtasañjīvanī* commentary, Madhusūdana Sarasvatī's *Chandonirukti* notes, *Viśalyakaraṇī* glosses, and editorial apparatus. Some tables, indexes and damaged passages have only a summary. These entries are marked in the text. [1]
+The Sanskrit Wikisource compilation presented here reproduces a full scholarly print edition (Parimal Sanskrit Series No. 6), opening with a detailed Sanskrit introduction (*Chandastattvavāda* and *Chandovedasārthakatāvāda*), followed by the eight chapters of Piṅgala's sūtras accompanied by Halāyudha Bhaṭṭa's *Mṛtasañjīvanī* commentary, Madhusūdana Sarasvatī's *Chandonirukti* notes, *Viśalyakaraṇī* glosses, and editorial apparatus. The English readings retain the surviving index entries and corrections. Notes identify damaged words, missing figures and places where columns have run together. [1]
 
 ## 1.1
 
@@ -1294,11 +1293,45 @@ Fragment of the printed tabular layout (*nyāsa*) setting out the seven solar zo
 
 ### Meaning
 
-**Summary.** "[Table values]: 5, 6 ... 28, 32, 40, 44, 48 ... 38 ... 15° *Gāyatrī*; 12° 52' 30" per division (reducing by 127.5 minutes) *Uṣṇik*; 11° 15' per division (reducing by 97.5 minutes) *Anuṣṭubh*; [10°] per division (reducing by 75 minutes) *Bṛhatī*; [9°] per division (reducing by 60 minutes) [*Paṅkti*]; 8° 11' 15" per division (reducing by 48.75 minutes) [*Triṣṭubh*]. In this annual cycle, although for brevity of exposition those *sattra*s were started from a single point, their respective starting-stations are to be understood by deity: from Agni begins *Gāyatrī* (1), from Savitṛ *Uṣṇik* (2), from Soma *Anuṣṭubh* (3), from Bṛhaspati *Bṛhatī* (4), from Varuṇa *Paṅkti* (5), from Indra *Triṣṭubh* (6), and from the Viśvedevas *Jagatī* (7). With this in mind, the great sages chant in the mantra (Ṛgveda 10.130.4–5): 'Agni became *Gāyatrī*'s yokefellow; with *Uṣṇihā* Savitṛ united; with *Anuṣṭubh* Soma mighty in praises; Bṛhaspati's *Bṛhatī* aided speech; *Virāj* was Mitra-Varuṇa's splendor; Indra's share here was *Triṣṭubh* of the day; with *Jagatī* he entered the Viśvedevas—by this the sages and men shaped [the rites].' Thus these deities are yoke-fellows and presiding lords of their respective *chandas*es. And for the enjoyment of the world, the solar orb nourished by the rays of these metre-yoked deities is taught in each station to assume forms like parrot, peacock, etc., to illustrate the stations of the *chandas*es. So too here, for Prajāpati (solar light) advancing from the *Bṛhatī* station, the zones on both sides of *Bṛhatī* serve like chariot-gear for movement, hence are figuratively called a chariot, or horses as vehicles, or abodes as constant stations. The identification of solar light with Prajāpati is stated in *Aitareya* and *Śatapatha*: 'Having ascended these worlds, this is the goal, this the foundation—namely he who burns yonder; his rays are the meritorious, and the supreme light is Prajāpati or heaven... Yonder Sun is the twenty-first, the supreme foundation, divine *kṣatra*, *śrī*, sovereignty, Brahmā's world, Prajāpati's abode, attaining *svārājya*.' In this chariot-figure, the wheel is variously described as seven-wheeled (referring to the seven *chandas*-zones), two-wheeled (*Gāyatrī* and *Jagatī* as chariot-sides), or one-wheeled (the single annual time-wheel): 'This bright light rises, the chariot is yoked...'; 'On this chariot wherein seven stand, seven wheels, seven horses...'; 'Its *Gāyatrī* and *Jagatī* became the two sides'; 'Up rises the impeller of creatures... turning the same wheel which Etaśa draws'; 'Seven yoke the one-wheeled chariot; one horse with seven names draws it—'"
+The figures continue with 5, 6, 28, 32, 40, 44, 48 and 38. Gāyatrī, 15°. Uṣṇih, 12°52′30″ for each division, a decrease of 127½ minutes. Anuṣṭubh, 11°15′ for each division, a decrease of 97½ minutes. Bṛhatī, a decrease of 75 minutes per division. The next decrease is 60 minutes per division. Then 8°11′15″ per division, a decrease of 48¾ minutes.
+
+In this diagram of the cycle of the year, all those sacrificial sessions begin at one point for brevity. Even so, one must understand where each is to begin. The metres have different gods for their starting points. Gāyatrī begins with Agni (1), Uṣṇih with Savitṛ (2), Anuṣṭubh with Soma (3), Bṛhatī with Bṛhaspati (4), Paṅkti with Varuṇa (5), Triṣṭubh with Indra himself (6) and Jagatī with All the Gods (7).
+
+The great seers have just this in mind when they recite the following mantra. They describe each god as yoked to a particular metre and presiding over it.
+
+“Gāyatrī became Agni’s yoke-mate. Savitṛ joined with Uṣṇih. Soma, mighty in songs of praise, joined with Anuṣṭubh. Bṛhatī aided the speech of Bṛhaspati.
+
+“Virāj was the splendour of Mitra and Varuṇa. Triṣṭubh here was Indra’s share of the day. With Jagatī he entered all the gods. By that means the human seers brought things into order.” (Ṛgveda Saṃhitā, eighth division.)
+
+Likewise, for the enjoyment of the world, the sun’s ray draws strength from the rays of these very gods who are yoked to the several metres. We are told that in each station it takes a particular form, a parrot and other creatures. This illustrates the positions of the metres or makes them easier to understand. Consider each case on its own terms.
+
+Here Prajāpati consists of sunlight and starts out on the path of Bṛhatī. The divisions on either side of Bṛhatī serve to convey him, as the equipment of a chariot does. Thus one may speak figuratively of them as a vehicle like a chariot, as bearers like horses, or as a dwelling, since he always abides here. The Aitareya and Śatapatha texts also identify sunlight with Prajāpati.
+
+“Having climbed these worlds, one comes to this destination, this firm footing, the one who burns yonder. His rays are those who have done good. The light beyond is Prajāpati, or the heavenly world. Having thus climbed these worlds, one reaches this destination, this firm footing. Having reached this destination, this firm footing, the course of this very one …”
+
+“Yonder sun is the twenty-first, the highest firm footing. That is divine royal power. That is splendour. That is dominion. That is the summit of the radiant one. That is Prajāpati’s dwelling. One attains that sovereignty in one’s own right.”
+
+If we take the object so described to be a chariot, we can speak in several ways of the wheels it requires. Sometimes it has seven wheels, one for the circle bounding each metre. Sometimes it has two, with Gāyatrī and Jagatī corresponding to the two sides of a chariot. Sometimes it has one, with the revolution of the wheel of time in view.
+
+The following passages illustrate the chariot and its seven wheels.
+
+“That light is rising. The chariot that goes all round is yoked on the crest of this heaven.” (Ṛgveda Saṃhitā.)
+
+“Seven have mounted this chariot of seven wheels. Seven horses draw it. Seven sisters raise their voices together where the seven names of the cows lie hidden.”
+
+A passage for the two wheels says, “Gāyatrī and Jagatī became its two wings.”
+
+“Up rises the one who sets people in motion, the great, billowing beacon of the sun. He seeks to turn the same wheel round again, the wheel that Etaśa draws yoked to the shafts.” (Ṛgveda Saṃhitā.)
+
+“Seven yoke a chariot with one wheel. One horse with seven names draws it. Its wheel has three hubs and knows neither age nor hindrance. On it all these worlds have taken their stand.”
 
 ### Explanation
 
-Completes the astronomical table (noting the exact angular arc per division: 15°, 12°52'30", 11°15', 10°, 9°, 8°11'15", and 7°30') and correlates the seven metres with their seven presiding deities from *Ṛgveda* 10.130.4–5, reconciling the seven-wheeled, two-wheeled, and one-wheeled solar-chariot imagery.
+The table has lost some labels and degree marks. Subtracting the successive differences from 15° gives the intermediate values 10° and 9° before the last surviving row. The detached numbers at the top have no secure column headings here.
+
+The verse at Ṛgveda 10.130.4–5 actually names Virāj with Mitra and Varuṇa where the author’s list gives Paṅkti with Varuṇa. The two accounts are kept distinct. A line break also damages the names in the comparison with living creatures. Only the first name, probably *śuka*, a parrot, seems recoverable.
+
+The first prose quotation agrees with Śatapatha Brāhmaṇa 1.9.3.10 through the repeated ascent. A broken phrase follows it. Aitareya Brāhmaṇa 1.30 supplies the second quotation and explains the count of twenty-one as twelve months, five seasons, three worlds and the sun. The chariot verses follow Ṛgveda 4.45.1, 1.164.3, 7.63.2 and 1.164.2. More examples of the single wheel follow in the next entry.
 
 ## 1.129
 
@@ -2728,21 +2761,77 @@ To apply 4.53, count the units of time and subtract the number of syllables. Eac
 
 ### Meaning
 
-**Summary.** "Index of Vedic Śruti Passages Cited in the *Chandaḥśāstra* Commentary and Notes (*Chandaḥśāstravṛttau ṭippaṇyāṃ codāhṛtaśrutisūcī*): *Asme bhīmāya*, *Agniṃ narāśaṃsam*, *Agnim īḷe purohitam*, *Agniś ca mā manyuś ca*, *Agne tam adyāśvam*, ... up to *Hayo na vidvān*, *Hariḥ pataṅga*, *Harī yasya*, *Hotā yakṣat*. [Followed by:] Alphabetical Index of Illustrative Verses Cited in Halāyudha's *Vṛtti* (*Halāyudhavṛttāv udāhṛtavacasām akārādikrameṇānukramaṇī*): letters *a* through *na* (e.g., *Ajama-jaram-amara-*, *Atidāruṇā*, *Asti uttarasyāṃ diśi*, *Namastuṅgaśiraḥ* omitted until *na*, *Tava Muñja narādhipa*, *Mīmāṃsārasam amṛtam*, *Praṇata-caraṇāra-*)."
+The figure 6 and the detached signs *sa*, “one more,” and *g* precede the index of passages of revelation quoted in the commentary on the Treatise on Metres and in its notes.
+
+32\. “For us, for the formidable one …” “Agni …” (*narvaśaṃ*, uncertain), 24. “To us, the praise …” “Waters, fill …” “I praise Agni, the priest set in front …” 9–15. “Waters, light …” 30. “The waters indeed, Ind …” “Agni and Anger, me …” 43. “He who filled …” “Agni, that one today, like a horse …” 13–26. “Speed on, you two …” 34. “To you the clamorous one …” “You have brought forth, O immortal …” “Anuṣṭubh first …” “Away … Indra …” 39. “This homage …” 1 7. “Indra, Mitra …” 37. “Indra, in the contests …” 22. “Indra, a thousand …” 12. “Indra and Soma …” 26. “Indra, of all …” 19.
+
+36\. “These Soma draughts …” “Towards that god …” 43. “With Uṣṇih, the metre …” “Towards you, the hero …” 23–35. “With nourishment, Mitra …” “This world, dear …” 20. “Upright, his …” “Yāśradhāta …” 38. “On the path of truth …” “Spotless waters …” 27. “Of eleven syllables …” “Down … great … Indra …” 44. “These sat down …” “Stone … stay awake …” 41. “Come, Indra, rejoice …” “Aśvins, the rite …” 37. An opening preserved only as “mubhir ne akerbhavāṃ …” “Immortality …” (*svī*), 34. “So you, Indra …” 31. “Herb, protect …” 36. “Whose now … may he make …” 14. “Her of the gentle smile …” 33. “Gāyatrī first …” 29. “Missile of the eye …” 36. “Four and four …” 75.
+
+45\. “Gladly, Savitṛ …” 38. “That, Aśvins …” 9. “You there, we …” 43. “Your sweetest …” 17. “Her …” (*ma*). 32. “Those two of mine, of the horses …” 30. “That … pressed …” 32. “At the Trikadruka rites …” 34. “Sacrifice with Triṣṭubh …” 26. “It becomes Triṣṭubh …” 12. “You, Agni, of the sacrifices …” 9. “You, Agni, the thought …”
+
+The detached figures read 28, 25–38, 37, 23, 19–38, 28, 36, 19, 4 43, 14.
+
+“The wanderer running …” “Virāj, of Mitra and Varuṇa …” “From every side, giving …” “Auspicious for us, the friendships …” “Let him break … the neck …” “And splendour indeed, this one …” 16. “Hear the call …” 34. “He, kindling …” 32. “He, even in a stronghold …” 25. “May he for us in the contest …” 27. “That ancient one among the great …” 14. “He … cross …” 20, 18. “Sānataḥ sus …” 38. “He who … for the Soma presser …” “Thousand-headed …” 17. “For he, like a troop …” 33. “Her who makes one lie down … together …” 20. “Born together with resolve …” 25. “Favoured by the gods …” (*saṃma*). 23. “In the sun, unequal …” 29. “Praise Indra as Vyaśva did …” 16. “The ancestral offering to the fathers …” 34. “Self-ruling … that …” 45. “May Indra grant us well-being …” 35. “Like a horse, knowing …” 18. “The tawny one, the flying one …” 44. “Whose two bay horses …” 30. “Let the invoking priest sacrifice …”
+
+Alphabetical index of the sayings quoted in Halāyudha’s commentary, beginning with the letter a.
+
+19, 34, 38, 17–35.
+
+Under a. “And like the end and the beginning …” 102. “With a beardless face …” “Unborn, ageless, immortal …” 57. “For the form different from this is Vitāna …” 73. “There is in the northern direction …” 123. “Very dreadful … two …” 52. “Clear when the clouds have gone …” 99. “From her face …” 102. “With a very broad forehead …” 154. “The beloved bakula …” 98. Under a. “Very fragrant …” (*abhā*), 141. “Delights …” 61. “With long arms like staffs …” 1′16. “Here Upajāti is of various …” 119. “By one practising now …” 112. “Of one entering battle …” 134. “Then at dusk …” (*do*), 81. “Ah, give up …” 180.
+
+“Success lying close at hand …” 81. “Bearing the crescent moon …” 48. “And of one beginning with an ic vowel … heavy …” “Today do …” (*ka*), 47. “Thus … washed … woman of the house …” 186. “On the tender shoot of the lower lip …” 183. “Half a finger’s breadth round …” 6. “This line of Bharata …” “For those on the road, produce …” 184. “Enough of your false …” 95. “This place of the face …” 107. “Immediately following … radiance …” 123. “Made noisy by bees …” 65. “This, my friend, the moon …” “Of one drawn … poison …” 79. “Inexpressive, weak …” 62. “She, still more …” 111. “This Āryā is Vipulā …” 54. “With teeth like buds, formidable …” 180. “The one hero of the world triumphs …” 49.
+
+“For here it happens …” 176. “Tender as a jasmine bud …” [figures lost]. “But when it is won, one gains …” Under u. “Show pity … she … intense …” 140. “With high breasts like jars …” 146. “One who should act towards the gods and teacher …” Under ta. 138. “Here Udgīti always …” 56. “Dark as a blue lotus petal …” 157. “Your sidelong glance, slender woman …” 59. “Uddharṣiṇī, delighting people’s eyes …” 150. “On the mango tree in flower …” 83. “Your counsellor’s … by counsels …” 79. “It disturbs … finger …” 121. “The clamour of calling koyaṣṭika birds …” 101. “Yours, Muñja, king of men …” 92. “Some call this Upacitraka … but the foot …” 100. “Yours, Muñja, king of men …” 95. “Present, with hands joined …” 77. “A fierce gaze, long …” 135. “With the darting of her sidelong glances …” 82.
+
+Under e. “At some time, spreading …” 82. “I remember her …” “Standing in one place …” 75. “Wasting away, with teeth showing …” 76. “Of one surrounded by hundreds of horses …” 189. “The surface of her cheek …” 101. “Body wasted by hunger …” 58. “Equal in meaning, equal in …” 48. “Hers shines …” “Give up craving, duty …” 101. “She alone in the world …” 115. “In the sword, water …” 101. “Abandon the Toṭaka … meaning …” 139. “This one, your other …” Under ga. Under o. “An excess on both cheeks …” 112. “Unbounded by space, time and the like …” 102. “The music of the Gandharvas, the god of love …” “Om, homage to Janārdana …” 55. “Who protects from the sun …” 72, 123.
+
+“And of a heavy syllable, a consonant …” 5. “And long …” “Cows, Brahmins and women …” (*ti*). “Garland …” 118. “He casts sorrow upon me …” 102. “Somehow fallen …” 153. “Good fortune even in ill-spoken words …” 75. “Golden light, broad …” 182. “Gathering at the intense fragrance …” 69. “That god triumphs, splendour …” 77. “Gold …” 89. Under ca. “Dodhaka, at odds with the sense …” 132. “An itch on the cheek, by elephants …” 120. “Moon-faced, beautiful …” 171. “A swift-moving man …” 138. “Conch-necked, lofty …” 164. “The eyes and the other restless senses …” 58. “Joy risen at the door …” 103. “The lotus face of the beloved …” 84. “The mind wanders …” 66. “One who insults the twice-born and teachers …” 135. “Gīti shines indeed …” 55. “Delights my heart …” 83. “Even from another island …” 48. “Indeed filled with syllables of love …” 142. “The does steal the heart …” 50. “With lovely women …” 78. “On the chin, in the region of the cheek …” 54. “Bears …” (*dāmraḥ kuva*). “Then in the course of time, of those two …” 122, 181.
+
+Under ja. “The blue lotus assumes beauty …” 157. “What to you … moving …” 133. “Produces great …” 85. “Blessed is the virtuous soul …” 143. “What do you say, you dwellers in the sky …” 125. “Causing pain by a mere …” 166. “These of the fortunate …” “The base of the jar of syllables …” 1 62. 185. “The forehead of the elephant of Indra, enemy of Jambha …” 102. “Blessed, low among three …” 105.
+
+26, 27, 0 0. “With the robe of white fame …” 144. “Gone before, the demon army …” 106. “The nectar of the essence of Mīmāṃsā …” 114. “Meditation alone …” (*prālamba*), 174. “Like the end of the preceding part …” 100. “Like a deer, more lovely …” 147. Under na. “Bow to the lotus feet …” 181.
 
 ### Explanation
 
-Contains the index of Vedic mantra *pratīka*s cited in the edition and the first half (*a* to *na*) of the index of Halāyudha's classical Sanskrit illustrative stanzas.
+The first index gives the opening words of Vedic citations. The next gathers quotations in Halāyudha’s commentary. Their columns have run together. A page figure often belongs to a different column from the words next to it. The translation keeps the figures in their surviving order. Ellipses mark unfinished quotations. A few damaged openings are given by sound where the meaning cannot be established. Agni’s horse simile follows Ṛgveda 4.10.1. The entries beginning “The wanderer running” and “Praise Indra as Vyaśva did” can be checked against the full verses in 1.406.
 
 ## 1.259
 
 ### Meaning
 
-**Summary.** "[Index of Halāyudha's Illustrative Verses, continued (*pa* to *sa*): *Namastasmai*, *Namastuṅgaśiraḥ*, *Pañceṣuvallabha*, *Brahmakṣatrakulīna*, *Bhava durgāṇi*, *Makaradhvajasudhāni*, *Yaṃ sarvaśailāḥ*, *Yaśaḥśeṣībhūte*, *Sannaddhasainikaiḥ*...] Now are collected certain useful variant readings and corrected readings seen in an older manuscript obtained after printing this book (*Śodhasūcikā* / Errata & Variants): page/line corrections across pages 2–88 (including *Āryā* 80-fold permutation table, *Vṛttaratnākara* variants, and gloss *khalūrikā* = training ground)."
+“Deer-eyed … moon …” 86. “There is no alternative …” 85. “Bow to Bhava …” 101. Under ya. “Homage to that great …” 100. “Rejected … battle …” 159. “Whom all the mountains surround …” 123. “Homage to the one with lofty head …” 101. “Even from the region, and …” 102. “Who, filling the hollow bamboo …” 12. “I bow to the ever-risen …” 101. “The Daṇḍaka first described …” 178. “Arranged … joined to a heavy syllable …” 65. “Fresh … water …” (*si*), 74. “The quarters clear, dust …” 124. “Since everywhere the word …” 100. “A newly opened blue lotus …” 153. “Be gracious, let him rest …” 1 21. “When … on the sole of the foot … moves …” 92. “A fresh mango blossom …” 187. “Towards her beloved, as the foot quivers …” 84. “Of the foot, the least …” 53. “How does he not waver …” 139. Under pha. “Where the play of tossing the cloth …” 125. “Always … policy … of one seated …” 75. “A bracelet made of the serpent lord …” 149. “If the lover wishes …” 85. “Always … forefoot …” Under ba. “If he desires another …” 65. “Today in the groves of blue lotuses …” 74. “A difficult vow …” “Her lips like bimba fruit …” 89. “If incomparable happiness …”
+
+(5.) “Born into a priestly or royal family …” 49. “On whose ground of pleasure …” 107. “Beloved of the five-arrowed god …” 55. Under bha. “Although swift of foot …” 91. “Keen … the wind of speed …” 152. “Bhava, the dangers …” 149. “When only fame remains …” 16. “Betel bought for half a paṇa …” 33. “He breaks in battle …” 140. “And he who … the graces of heavenly women …” 124. “Eating wholesome food, taking exercise …” 50. “Obeying her husband’s order …” 75. “On whose lips … pleasant …” 109. “A step … snow … held …” 121. “Your nail, jasmine …” 1181. “Hers shines …” “But Padmaka, in the lotus …” 98. “A line of bees, auspicious …” 94. “Whose third, sixth and seventh …” 117.
+
+“A stanza of four feet …” 71. “Brother, devoid of virtue …” 64. “Whose big toe …” 53. “Looking for another’s vulnerable point …” 60. Under ma. “Whose two eyes …” 52. “Among other young women, son …” 61. “Nectar of the god of love …” 53. “She whose eyes are tawny …” 172. “How do you deceive …” 67. “A flock of birds calling softly in their excitement …” 67. “She who does various …” 134. “Pure … arrangement of words …” 14 2. “By Madraka songs …” 168. “She with heavy breasts, deer …” 182. “Having abandoned all possessions …” 66. “The sweet sound of the vīṇā …” 54. “They would go … one … at once …” 133. “Water … molten gold …” 10 1. “Teeth protruding a little …” 63. “She whose … full, firm and high …” 165. “Waves tossed by the wind …” 169. “The two listening … with their minds …” 81. “She who goes into the woods …” 115. “On the sole of the foot, the heart of a lotus …” 114. “They certainly do not slow …” 102. “The woman whose breasts are like jars …” 50.
+
+“With reddish-brown hair, tawny …” 60. “The twang of the love god’s bow …” 64. “As if by one eager to fight …” (*kavayaṃ*), 79. “In front … like a good man …” 141. “The great poet Kālidāsa …” 78. “Those who … desired gift here …” 118. “Who … made …” 65. “Māṇavakakrīḍitaka …” 108. “With armies drawn up …” 173. 78.
+
+We now collect some readings worth adopting and corrections found in another, older manuscript that came to hand after this book was printed. Page 1, line 11. “… raised up by the gods and the Dānavas.”
+
+List of corrections. The two figures generally give page and line. 9.22. “One should set it above the figures.” 2.6. “Its study, since it is a limb of the Veda, is to be undertaken.” Into this sentence comes a second reading, “I wipe you clean, you who have strength to conquer rivals.” (Taittirīya Saṃhitā 1.1.10.3.) 2.10. “Implied by the sense, Triṣṭubh and the rest …” 11.6. “By the word ‘beginning’ …” “From knowledge … the consequence stated in revelation …” 12.1. “For example …” “For so we hear.” 12.4. “… has eight syllables.” 2.10. “Hence knowledge of the metre …” 18.8. “With one Gāyatrī foot …” 2.11. “There, of the light syllable …” 24.6. “Second and fourth …”
+
+2.25. “The sound …” After this the manuscript has “svarasa …” and so on. 24.15. “Its sense has already been given by this alone …” 25.1. 2. “It is seen. True.” 26.10. After this comes “Here ends the section on Paṅkti …” “In accordance with that, the following rule …” “‘And lightness.’ After that the two … ‘the metre called Jagatī’ …” 11. “But by which … by the exception to the general rule …” 5.12. “And lightness … whose wish?” 27.4. “Connection. Previously, ‘Jagatī with six …’” 5.15. “They say, however, at the end of a word …” “Because it is specified in 3.49. In that way …” 5.16. “By whom it was said …” “Under that heading Triṣṭubh and Jagatī occur together.” 5.22. “Of the syllable … *vacan*, ‘speaking,’ *ghaṇṭā*, ‘bell,’ *jhampā*, ‘leap’ …” “So that they operate together. Here Śaunaka, Kātyāyana and others … who by another method …”
+
+6.22. “Dispute …” 6.23. “That thought of yours, taught by you …” “Because it has been explained …” (*pañdhassūyā*), “examples …” 7.1. “The teacher gives the answer there …” “… examples should be sought.” 7.14. “In the first row, the first cell …” 28.18. “From here on, this very explanation …” 7.19. “And the light syllables in the base text …” “Further, ‘with one, Triṣṭubh …’” 8.2. “Twelve … is made …” “Thus …” (*ne*). “… Jyotiṣmatī” (3.50). “From this point …” “… to be relied upon. Beginning with ‘one less or more’ (3.59) …” 8.7. “Repetition of the action …” “Ending thus, again another method …” 9.5. “Qualification. Thus, for the discussion, it is written here as follows …” “… above, the printed explanation …” “Another explanation is found in writing.”
+
+34.2. “For immediately afterwards …” (*sampra*). 40.2. “Serving to determine …” 45.24. “A cause of fame …” 46.21. “Each separately …” (*abhi*). 49.19. “It is prescribed. The sixth group has a single unit of time. Thus in a final half of this kind there are twenty-seven units of time. That is the meaning.”
+
+51.7. “They would be as follows.” The regular form. 1 Pathyā. 2 Pathyā Mukhacapalā. 3 Pathyā Jaghanacapalā. 4 Pathyā … 5 Pathyā Gīti. 6 Pathyā Upagīti. 7 Pathyā Udgīti. 8 Pathyā Āryāgīti. 9 Pathyā Mukhacapalā Gīti. The next number survives as 1. Pathyā Mukhacapalā Upagīti. Pathyā Mukhacapalā Udgīti. 12 Pathyā Mukhacapalā Āryāgīti. 13 Pathyā … Jaghanacapalā Upagīti. 15 Pathyā Jaghanacapalā Udgīti. 16 Pathyā Jaghanacapalā Āryāgīti. 17 Pathyā Mahācapalā Gīti. 18 Pathyā Mahācapalā Upagīti. 19 Pathyā Mahācapalā Udgīti. 20 Pathyā Mahā …
+
+Forms expanded at the beginning, Ādivipulā. 22 Mukhacapalā. 23 Jaghanacapalā. 24 Mahācapalā. 25 Gīti. 26 Upagīti. 27 Udgīti. 28 Āryāgīti. 29 Mukhacapalā Gīti. 30 Mukhacapalā Upagīti. 31 Mukhacapalā Udgīti. 32 Mukhacapalā Āryāgīti. 33 Jaghanacapalā Gīti. 34 Jaghanacapalā Upagīti. 35 Jaghanacapalā Udgīti. 36 Jaghanacapalā Āryāgīti. 37 Mahācapalā Gīti. 38 Mahācapalā Upagīti. 39 Mahācapalā Udgīti. 40 Mahācapalā Āryāgīti. 41 …
+
+Forms expanded at the end, Antyavipulā. 42 Mukhacapalā. 43 Jaghanacapalā. 44 Mahācapalā. 45 Gīti. 46 Upagīti. 47 Udgīti. 48 Āryāgīti. 49 Mukhacapalā Gīti. 50 Mukhacapalā Upagīti. 51 Mukhacapalā Udgīti. 52 Mukhacapalā Āryāgīti. 53 Jaghanacapalā Gīti. 54 Jaghanacapalā Upagīti. 55 Jaghanacapalā Udgīti. 56 Jaghanacapalā Āryāgīti. 57 Mahācapalā Gīti. Mahācapalā Upagīti. 59 Mahācapalā Udgīti. 60 Mahācapalā Āryāgīti.
+
+Forms expanded in both halves, Ubhayavipulā. 61 Ubhayavipulā. 62 Mukhacapalā. 63 Jaghanacapalā. 64 Mahācapalā. 65 Gīti. 66 Upagīti. 67 Udgīti. 68 Āryāgīti. 69 Mukhacapalā Gīti. 70 Mukhacapalā Upagīti. 71 Mukhacapalā Udgīti. 72 Mukhacapalā Āryāgīti. 73 Jaghanacapalā Gīti. 74 Jaghanacapalā Upagīti. 75 Jaghanacapalā Udgīti. 76 Jaghanacapalā Āryāgīti. 77 Mahācapalā Gīti. 78 Mahācapalā Upagīti. 79 Mahācapalā Udgīti. 80 Mahācapalā Āryāgīti.
+
+Page and line corrections in the adjoining column. 63.2. “By the play of a sidelong glance, of lovers …” 63.4. “Is that the mark of the even foot?” 63.7. “Concerning the use of mixed forms …” 64.4. “A jaw without a base …” 64.7. “Such is the distinction.” 65.1. “Alone remains …” 65.17. “In the song with the fifth made …” 66.5. “The body, wasting …” 67.6. “In the great lake with pleasant surroundings …” 68.11. “… the sound cha alone, then …” 69.2. “And a heavy syllable at the end …” 69.4. “In the lovely moon, struck …” 69.6. “Traveller, merciless man, how here …” 69.11. “In the blue lotus grove …” 70.2. “… syllables whose number does not reach …” 71.13. “‘Equal in halves.’ From all the parts …” 79.1. “The beloved. Women have sixty-four skills and are proficient in them …” 80.11. “The m drawn by the sound v …” 82.14. “Slender, crooked …” 88.14. “The lovely woman, love’s training ground …”
+
+52.3. 88.25. 2. “Khalūrikā means a training ground.” 52.4. “The fifth group either begins with a heavy syllable or has two heavy syllables.” “Khuralī denotes exertion, practice in training …” The last word breaks off at *tadbhaḥ*.
 
 ### Explanation
 
-Completes the alphabetical index of Halāyudha's illustrative verses and presents the first part of the post-printing variant-reading and errata list (*Śodhasūcikā*, pp. 2–88).
+The alphabetical index ends here. The correction list was printed in columns. In the first part most lines run from one correction into another. In the later part the metre names can be separated from the column of corrections alongside them. The word list follows the order of the transmitted text. The parallel at Taittirīya Saṃhitā 1.1.10, reader entry 1.16, supplies the verb and object in the line about wiping. Several names of metres have split across lines. The successive sets of four help identify Gīti, Upagīti, Udgīti and Āryāgīti. The copy loses some numbers and parts of names, particularly between 9 and 22. These gaps are left visible.
 
 ## 1.260
 
@@ -8712,11 +8801,17 @@ Isolated running title header from the *Kāvyamālā* print page (duplicated pag
 
 ### Meaning
 
-**Summary.** Repeated OCR block of 16-syllable *Aṣṭi* supplementary metres: *Pravaralalita* (16.10178), *Cañcalā* (16.10923), *Vāṇinī* (16.11184), and *Mandākinī* (16.17477).
+Page 155. Pravaralalita, sixteen syllables, pattern 10,178. The metre called Pravaralalita has ya and ma, na, sa and ra, and a heavy syllable.
+
+Cañcalā, sixteen syllables, pattern 10,923. “Put one *supaṇṇa* at the beginning, then the *paohara* groups, apparently three, and five lovely bent and straight signs in alternation. At the end put the syllable called *gandha*. There are sixteen syllables. The serpent king fashioned this rare Cañcalā.” (Prākṛta Piṅgala 2.206.)
+
+Bāṇinī, sixteen syllables, pattern 11,184. “When na, ja, bha, ja and ra are joined by a heavy syllable, the metre is Bāṇinī.”
+
+Mandākinī, sixteen syllables, pattern 17,477.
 
 ### Explanation
 
-The Sanskrit Wikisource transcription inadvertently repeats the bottom-footnote block from page 155 (`1.865`–`1.866`) across a page scan; preserved here verbatim in step with the source JSON.
+The footnote repeats material from 1.865. The last heading belongs to the definition in 1.871. The Prakrit verse uses names for metrical signs. The words after *paohara* and the reading of the serpent king’s name are damaged. The number 10,923 yields seven heavy-light pairs followed by two heavy syllables. The Sanskrit group signs of Pravaralalita and Bāṇinī also agree with their numbers. Each gives five groups of three syllables and one final heavy syllable.
 
 ## 1.871
 
@@ -8732,11 +8827,27 @@ The Vedas stand for four. The index number 17,477 at the end of the preceding en
 
 ### Meaning
 
-**Summary.** Repeated OCR block of 16-syllable *Aṣṭi* supplementary metres (*Garuḍaruta*, *Narāca*/*Pañcacāmara*, *Pramadā*, *Maṇikalpalatā*, *Nīla*/*Aśvagati*, *Madanalalitā*, *Dhīralalitā*), followed by *na-gaṇa* and **Sūtra 7.16: *hariṇī nsau mrau slau g ṛtusamudrarṣayaḥ* ("*Hariṇī* has *na, sa, ma, ra, sa, la, ga*, [caesura at] six, four, and seven").**
+Garuḍaruta (16, pattern 19,406). “When the groups are na and ja, then bha, ja, ta and a heavy syllable, it is Garuḍaruta.”
+
+Narāca (16, pattern 21,846). “O king, where *savvalo* and *supaṇṇa* are both seen, where in the fifth place comes *paika*, apparently making four units, and where the splendid *hāra* shines at the end, that is the famous Narāca. Call it eight pairs of *gandha* and *vaṅka*.” (Prākṛta Piṅgala 2.202.) Other books call this same metre Pañcacāmara.
+
+Pramadā (16, pattern 26,212). “Pramadā has sa, ta, ya, sa, bha and a heavy syllable. There should be a pause by syllable count.” The figures for the pause are unclear.
+
+Maṇikalpalatā (16, pattern 27,824). “Na, ja, ra, bha and bha with a heavy syllable give Maṇikalpalatā.”
+
+Nīla (16, pattern 28,087). “Know the form of Nīla by its twenty-two units of time. It has five bha groups … arranged like this. Know the *hāra* that stands at the end, fair woman. Recognize the fixed form, three hundred and fifty-two.” (Prākṛta Piṅgala 2.204.) The supplement to the Vṛttaratnākara also calls this metre Aśvagati.
+
+Madanalalitā (16, pattern 29,169). “Ma and bha, na, sa and ra, a heavy syllable, with divisions of four, six and six, give Madanalalitā.”
+
+Dhīralalitā (16, pattern 30,151). “Bha and ra together with na, ra, na and a heavy syllable give Dhīralalitā.”
+
+Chapter 7. The na group. Rule 7.16. Hariṇī has na and sa, ma and ra, sa and a light syllable, then a heavy syllable. Its divisions have six, four and seven syllables.
 
 ### Explanation
 
-Closes the duplicated 16-syllable footnote block and introduces Sūtra 7.16 defining *Hariṇī* (17 syllables, *Atyaṣṭi*, 6+4+7 caesura—printed ahead of Sūtra 7.15 *Ṛṣabhagajavilasita* in this OCR layout).
+The copy at 1.867 helps restore “O king” and the end of the Narāca quotation. Some names of groups in the Prakrit are difficult to read. Narāca’s number gives eight repetitions of light followed by heavy. In Nīla a bha group consists of one heavy and two light syllables. Five of them take twenty units of time, and the final heavy syllable brings the total to twenty-two. The words following “five bha groups” are damaged. The final figure 352 is retained without assuming what it counts.
+
+The group lists for Garuḍaruta, Madanalalitā and Dhīralalitā differ from the patterns obtained by counting from their printed numbers. The translation gives the lists as written. The last rule moves to a seventeen-syllable foot. Seasons, oceans and seers stand for six, four and seven.
 
 ## 1.873
 
@@ -8962,11 +9073,57 @@ Completes the *Kusumitalatāvellitā* stanza, adds remaining 18-syllable supplem
 
 ### Meaning
 
-**Summary.** Continues the 19-syllable *Atidhṛti* supplement: *Maṇimañjarī* (19.185330), *Sarala* (19.186040), *Makarandikā* (19.186306), *Varūthinī* (19.194494), *Samudratatā* (19.215878), *Surasā* (19.237457), and *Candramālā* (19.523264, *Prākṛta-Paiṅgala* 2.242)—followed by a duplicated OCR repeat of that same *Atidhṛti* footnote block—and introduces **Sūtra 7.22: *śārdūlavikrīḍitaṃ msau jsau tau g ādityarṣayaḥ* ("*Śārdūlavikrīḍita* has *ma, sa, ja, sa, ta, ta, ga*, [caesura at] twelve and seven").**
+Maṇimañjarī (19, pattern 185,330). “With divisions of four and seven, the groups ya, bha, na, ya, ja and ja and a heavy syllable are called Maṇimañjarī.”
+
+Sarala (19, pattern 186,040). “Sarala divides into nine and ten. Its groups are na, bha, ra, sa, ja, then ja and a heavy syllable.” (Mandāramaranda.)
+
+Makarandikā (19, pattern 186,306). “With the divisions indicated by the tastes and the worlds, ya, ma, na, sa, ja and a heavy syllable give Makarandikā.”
+
+Varūthinī (19, printed here as 19,494). “Varūthinī has breaks indicated by the arrows, the number three and the ages. Its signs read ja, na, bha, sa, ra, ja, ya.” (Mandāramaranda.)
+
+Samudratatā (19, pattern 215,878). “With divisions of eight, four and seven, ja and sa, then ja, sa, ta, bha and a heavy syllable give Samudratatā.” (Supplement to the Vṛttaratnākara.)
+
+Surasā (19, pattern 237,457). “When ma and ra, bha and na, ya, na and a heavy syllable occur with breaks indicated by the notes, the sages and the instruments, he calls the metre Surasā.”
+
+Candramālā (19, pattern 523,264). “Set down a pair of *diavara* groups and make a palm between them. Once again set a palm between two *diavara* groups. Where the pleasing group is clear, set down the empty sign at the mind’s pace. The clear-minded lord of the serpents always calls it Candramālā.” (Prākṛta Piṅgala 2.242.)
+
+Chapter 7. Treatise on Metres.
+
+Meghavisphūrjitā (19, pattern 75,713). “Two ma groups, na and sa, joined by ra and a heavy syllable, make Meghavisphūrjitā.” The signs for the divisions begin with the six tastes and end with the seven horses. (Vṛttaratnākara.)
+
+Puṣpadāma (19, pattern 75,745). “With breaks marked by the elements and two sets of horses, the sequence ma, ta, na, sa, ra and a heavy syllable is called Puṣpadāma.” The Chandomañjarī gives it the other name Phuladāma.
+
+Chāyā (19, pattern 83,905). “The same form becomes Chāyā when, after the twelfth syllable, two ta groups and a heavy syllable are added.”
+
+Bimba (19, pattern 149,473). “The metre called Bimba divides into five, seven and seven. It has ma and ta, na and sa, two ta groups and a heavy syllable.”
+
+Chāyā (19, pattern 157,634). “This is known as Chāyā. Its divisions are six, six and seven, its signs ya, ma, na, sa, bha, ta and a heavy syllable.”
+
+Pañcacāmara (19, pattern 174,848). “When a pair of na groups is followed by light and heavy syllables in succession, it is Pañcacāmara.”
+
+The list begins again.
+
+Maṇimañjarī (19, pattern 185,330). “With divisions of four and seven, the groups ya, bha, na, ya, ja and ja and a heavy syllable are called Maṇimañjarī.”
+
+Sarala (19, pattern 186,040). “Sarala divides into nine and ten. Its groups are na, bha, ra, sa, ja, then ja and a heavy syllable.” (Mandāramaranda.)
+
+Makarandikā (19, pattern 186,306). “With the divisions of six, six and seven, ya, ma, na, sa, ja and a heavy syllable give Makarandikā.”
+
+Varūthinī (19, pattern 194,494). “Varūthinī has breaks indicated by the arrows, the number three and the ages. Its signs read ja, na, bha, na, na, ja and a heavy syllable.” (Mandāramaranda.)
+
+Samudratatā (19, pattern 215,878). “With divisions of eight, four and seven, ja and sa, then ja, sa, ta, bha and a heavy syllable give Samudratatā.” (Supplement to the Vṛttaratnākara.)
+
+Surasā (19, pattern 237,457). “When ma and ra, bha and na, ya, na and a heavy syllable occur with breaks indicated by the notes, the sages and the instruments, he calls the metre Surasā.”
+
+Candramālā (19, pattern 523,264). “Set down a pair of *diavara* groups and make a palm between them. Once again set a palm between two *diavara* groups. Where the pleasing group is clear, set down the empty sign at the mind’s pace. The clear-minded lord of the serpents always calls it Candramālā.” (Prākṛta Piṅgala 2.242.)
+
+Page 164. Śārdūlavikrīḍita has ma and sa, ja and sa, two ta groups and a heavy syllable. Divide the foot into twelve and seven syllables.
 
 ### Explanation
 
-Catalogs the remaining 19-syllable *Atidhṛti* supplementary metres (noting an OCR-duplicated page footnote block preserved in the source JSON) and introduces Sūtra 7.22 defining *Śārdūlavikrīḍita* ("Tiger's Sport," 12+7 caesura via *āditya* = 12, *ṛṣayaḥ* = 7).
+The second copy of the list restores the missing digit in the number of Varūthinī. Both copies have damaged sequences. Six groups of three followed by a heavy syllable make nineteen. Counting the patterns from an all-heavy first line gives Makarandikā a second ja, Meghavisphūrjitā and Puṣpadāma a second ra, and Varūthinī the sequence ja, na, bha, sa, na, ja and a heavy syllable. The sequence for Samudratatā as written differs from its number. The first Chāyā number likewise gives ta and ra after the twelfth syllable where the wording says two ta groups.
+
+The Prakrit name *diavara* also occurs in the account of Amṛtagati at 1.719. The sense of “palm” and “empty sign” as instructions for arranging groups is uncertain. The number printed for Candramālā gives a single heavy syllable in position eleven. In the last line the twelve Ādityas and the seven seers supply the two numbers.
 
 ## 1.896
 

@@ -4,7 +4,7 @@ excerpt: >-
   The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 scriptureChapterFor: rigveda-samhita
 chapter: 1
-publishedThroughVerse: 350
+publishedThroughVerse: 383
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +13,7 @@ textSourceHash: "02390c3b4b06df64cf864908fbce3ac50c4022dfbaead7fbcc865f81b795f53
 
 The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 
-The English follows the Sanskrit through hymn 1.30. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The English follows the Sanskrit through hymn 1.32. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 1.1
 
@@ -3514,6 +3514,336 @@ Come with those prizes, daughter of Heaven. Set wealth firmly among us.
 ### Explanation
 
 The concluding appeal asks the passing Dawn to leave behind a lasting gift.
+
+## 1.351
+
+### Meaning
+
+You, Agni, were the first Aṅgiras, a seer, a god who became the gods’ kindly friend. Under your ordinance the Maruts were born, poets whose work springs from knowledge, their spears flashing.
+
+### Explanation
+
+The hymn gives Agni precedence among the Aṅgirases. The Maruts, usually seen as a troop of armed storm gods, appear here as poets as well.
+
+## 1.352
+
+### Meaning
+
+You, Agni, the first and foremost Aṅgiras, the poet, attend to the ordinance of the gods. Wise, extending over the whole world, you have two mothers and lie in many places for Āyu.
+
+### Explanation
+
+The two mothers recall the two pieces of wood between which fire is kindled. The fire that pervades the world can lie concealed in each pair.
+
+## 1.353
+
+### Meaning
+
+You, Agni, first appeared to Mātariśvan and, through your good counsel, to Vivasvat. Heaven and earth trembled when the invoking priest was chosen. You bore the burden and offered sacrifice to the great ones, O generous god.
+
+### Explanation
+
+The choice of the *hotṛ*, the priest who invokes the gods, gives Agni a task that he carries out on behalf of the worshippers.
+
+## 1.354
+
+### Meaning
+
+You, Agni, made heaven resound for Manu. For Purūravas, a doer of good, you did still greater good. When by force you are freed from your parents, they lead you first to one place, then back to another.
+
+### Explanation
+
+The fire, once released from the two parents, can be carried from one hearth to another. The line recalls the labours of the people who tend it.
+
+## 1.355
+
+### Meaning
+
+You, Agni, are a bull who makes prosperity grow, worthy of praise from the man who raises the ladle. You know the offering and the cry of vaṣaṭ. With your life joined to ours, you seek the favour of the gods at the head of the clan.
+
+### Explanation
+
+The raised ladle and the spoken cry belong to the same moment of offering. Agni stands before the community as its priest.
+
+## 1.356
+
+### Meaning
+
+You, Agni, bring a man whose path twists and turns safely through the press of the gathering, O far-seeing one. When heroes contend for wealth in a night attack, you strike down the greater force with even a handful of allies.
+
+### Explanation
+
+The speaker measures the god’s aid by the disparity between the two forces.
+
+## 1.357
+
+### Meaning
+
+Day after day, Agni, you set that mortal in the highest immortality for the sake of renown. Eager for both races, you make gladness for them and bring refreshment to the generous patron.
+
+### Explanation
+
+The two races are gods and mortals. The line places a mortal’s lasting fame beside the immortality that Agni bestows.
+
+## 1.358
+
+### Meaning
+
+Praised in song, Agni, make our poet renowned so that we may win wealth. May we bring our work to success by a fresh act of skill. Heaven and Earth, help us together with the gods.
+
+### Explanation
+
+The singer asks for success in the very work he is performing. The new work is the hymn he offers.
+
+## 1.359
+
+### Meaning
+
+Agni, you sit in the lap of the two parents, a god among gods, blameless and awake. Be the maker of a body for the poet and his counsellor. Good one, you pour out every treasure.
+
+### Explanation
+
+The poet asks Agni for the means to live and for the judgement to practise his craft.
+
+## 1.360
+
+### Meaning
+
+You are our counsellor, Agni, you are our father, you give us sustenance. We are your kin. Riches in hundreds, riches in thousands converge on you, rich in heroes, guardian of the ordinance, beyond deceit.
+
+### Explanation
+
+The succession of family terms establishes the singers’ claim on the god who receives such wealth.
+
+## 1.361
+
+### Meaning
+
+The gods made you, Agni, the first Āyu for Āyu, lord of the clan of Nahuṣa. They made Iḷā the teacher of Manu’s people when a son was born to the father of my line.
+
+### Explanation
+
+The line plays on the name Āyu and the word for a living being. Agni receives the lordship of a clan and Iḷā the task of instructing people.
+
+## 1.362
+
+### Meaning
+
+Agni, O god worthy of praise, guard us with your protections, guard our generous patrons and our persons. You watch over the child, the line of descendants and the cattle, keeping unblinking guard under your ordinance.
+
+### Explanation
+
+The prayer extends from the people at the sacrifice to their children and the herds on which they depend.
+
+## 1.363
+
+### Meaning
+
+Agni, you are kindled as the closest guardian of the worshipper who does no harm, a watcher with four eyes. You receive the offering for the sustenance of the guileless man and welcome in your mind even that singer’s prayer.
+
+### Explanation
+
+Four eyes give the guardian an extraordinary range of sight. His attention extends to the singer’s words.
+
+## 1.364
+
+### Meaning
+
+Agni, for the singer who praises you far and wide you win that most desirable treasure, the highest of all. Even the helpless call you counsellor and father. With your greater knowledge you instruct the inexperienced and point out the way.
+
+### Explanation
+
+The helpless man and the novice each have a claim on Agni’s guidance.
+
+## 1.365
+
+### Meaning
+
+Agni, you guard the man who offers the priestly gift on every side, like armour sewn together. He who serves sweet food and makes a guest comfortable at his lodging, who offers sacrifice for life, is the very image of heaven.
+
+### Explanation
+
+The verse links the gift made at a sacrifice with the food and shelter a host supplies at home. The last words can also describe a likeness to the sky.
+
+## 1.366
+
+### Meaning
+
+Agni, bear with this lapse of ours, with this road we have travelled from far away. You are kinsman, father and counsellor of those who offer Soma, ever active, making seers of mortals.
+
+### Explanation
+
+The singer asks indulgence for a fault on the journey. The final compound, *ṛṣikṛt*, credits Agni with making human beings into seers.
+
+## 1.367
+
+### Meaning
+
+Agni, come to our seat as you came to Manu, to Aṅgiras, O Aṅgiras, and to Yayāti, as in former days, bright one. Bring the divine company, seat them on the strewn grass and offer what they love.
+
+### Explanation
+
+The singer calls on the precedents of earlier sacrificers. The grass has been spread for the divine guests whom Agni must fetch.
+
+## 1.368
+
+### Meaning
+
+Grow strong, Agni, through this sacred utterance we have made for you with what power or knowledge we possess. Lead us onward to greater good. Unite us with your favour, rich in prizes.
+
+### Explanation
+
+The closing prayer offers the hymn itself to feed Agni and asks him to lead the singers to prosperity.
+
+## 1.369
+
+### Meaning
+
+Now I will tell of Indra’s feats of strength, the first deeds of the wielder of the thunderbolt. He slew the serpent, bored a way through for the waters and split open the flanks of the mountains.
+
+### Explanation
+
+The poet names the deed before telling the story. Killing the serpent opens a passage for the waters imprisoned in the mountains.
+
+## 1.370
+
+### Meaning
+
+He slew the serpent that had settled on the mountain. Tvaṣṭṛ had fashioned the resounding thunderbolt for him. Like lowing cows running free, the waters went straight down to the sea.
+
+### Explanation
+
+The artisan Tvaṣṭṛ makes Indra’s weapon. The lowing of the cows gives a voice to the rushing water.
+
+## 1.371
+
+### Meaning
+
+Fierce as a bull, he chose Soma. At the three presses he drank of the pressed juice. The generous god took up his missile, the thunderbolt, and slew him, the firstborn of the serpents.
+
+### Explanation
+
+The stanza returns to the preparations for the blow. The name *Trikadruka* associates Indra’s draught with a threefold pressing.
+
+## 1.372
+
+### Meaning
+
+When you slew the firstborn of the serpents, Indra, you also broke the spells of the sorcerers. Then, bringing sun, heaven and dawn to birth, you found no enemy left to face you.
+
+### Explanation
+
+The singer turns to Indra himself. The defeat of the serpent brings the visible world into being.
+
+## 1.373
+
+### Meaning
+
+Indra slew Vṛtra, the great obstructor, and struck away his shoulders with the thunderbolt, his great weapon. Like the trunks of trees hewn apart with an axe, the serpent lies pressed against the earth.
+
+### Explanation
+
+The name Vṛtra is echoed in *vṛtratara*, one who obstructs all the more. The fallen serpent fills the ground like felled timber.
+
+## 1.374
+
+### Meaning
+
+Like a man who cannot fight, drunk on his own folly, he challenged the great warrior who drives back many and drinks the pressed Soma. He could not withstand the clash of the weapons. Crushed as they broke upon him, Indra’s enemy was ground to pieces.
+
+### Explanation
+
+Vṛtra issues the challenge. The poet describes the collision from the side of the challenger who cannot survive it.
+
+## 1.375
+
+### Meaning
+
+Footless and handless, he gave battle to Indra. Indra struck him on the ridge of his back with the thunderbolt. A castrated beast aspiring to equal a bull, Vṛtra lay scattered in many places.
+
+### Explanation
+
+The poet puts a bull and a castrated animal side by side to ridicule Vṛtra’s claim to rival Indra.
+
+## 1.376
+
+### Meaning
+
+Like a reed snapped and left lying there, he lies as the waters gather courage and pass over him. The serpent has come to lie beneath the feet of the very waters that Vṛtra in his might once held encircled.
+
+### Explanation
+
+The waters that the serpent once confined now tread on their captor.
+
+## 1.377
+
+### Meaning
+
+The mother of Vṛtra sank down. Indra brought his weapon down upon her. The mother lay above, the son below. Dānu lies like a cow with her calf.
+
+### Explanation
+
+Dānu falls across her son. The cow and calf describe the position in which their bodies lie.
+
+## 1.378
+
+### Meaning
+
+Amid the courses of the waters that never stand still and never settle, the body lies hidden. The waters roam over Vṛtra’s secret resting place. Indra’s enemy lay in long darkness.
+
+### Explanation
+
+The waters have no fixed resting place. The body beneath them will lie there in darkness.
+
+## 1.379
+
+### Meaning
+
+With the Dāsa for their master and the serpent for their keeper, the waters stood penned in like cows by a Paṇi. The opening through which the waters could escape had been closed. Having slain Vṛtra, Indra uncovered it.
+
+### Explanation
+
+The Paṇi who pens up cattle supplies a second image for the serpent guarding the waters. The obstacle at the mouth of the enclosure has to be removed.
+
+## 1.380
+
+### Meaning
+
+You became a horse’s tail hair then, Indra, when the one god struck back at you at the fang. You won the cows, hero, you won Soma and you set the seven rivers free to run.
+
+### Explanation
+
+The opening image is difficult. The line places a hair from a horse’s tail beside the serpent’s fang. The closing verbs name the three gains of the victory.
+
+## 1.381
+
+### Meaning
+
+Neither lightning nor thunder availed him, nor the mist and hail he flung about. When Indra and the serpent fought against each other, the generous god won the victory for all time to come.
+
+### Explanation
+
+Vṛtra commands weapons of the storm too. None of them saves him in the duel.
+
+## 1.382
+
+### Meaning
+
+Whom did you see coming to avenge the serpent, Indra, when fear entered your heart after the killing? Like a frightened hawk you crossed the ninety-nine streams and the stretches of air.
+
+### Explanation
+
+The question leaves the avenger unnamed. For a moment the singer sees the victorious god in flight.
+
+## 1.383
+
+### Meaning
+
+Indra, thunderbolt in hand, is king of what moves and what rests, of the tame and the horned. He alone rules as king of the peoples. He has encircled them as the rim surrounds the spokes of a wheel.
+
+### Explanation
+
+The last image gives the peoples a place within a single wheel, each spoke held by the circling rim.
 
 ## Sources
 

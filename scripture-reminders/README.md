@@ -13,7 +13,11 @@ The original text is always visible. Transliteration, English translation, word 
 
 **Word meanings** is on by default. It shows English meanings in reading order, even for passages without a full translation. **Words matched** counts written forms, including repetitions. A joined form can expand into several rows, so you may see more rows than the count. Enable **Transliteration** to see each matched word in Roman script.
 
-Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.1312, Mahabharata 1.1.1–1.9.29, Raghuvamsa 1.1–2.75, Panchatantra 1.1–2.60, Rigveda 1.1–1.1235, Ramcharitmanas 1.1–1.70, Ashtadhyayi Books 1–3, the word-bearing entries of Chandas Shastra 1.222–1.242, 1.244–1.245 and 1.252–1.256, and Taittiriya Upanishad 1.1–2.11 in the reader's numbering. They also cover the Sanskrit passages in eighteen Upanishads (Aitareya, Amritabindu, Bhikshuka, Chandogya, Ishavasya, Kalisantarana, Katha, Kaula, Kaushitaki, Kena, Mahavakya, Mandukya, Mundaka, Pinda, Pranava, Prashna, Shvetashvatara and Skanda). Elsewhere the reader looks up each written form in a shared offline glossary. That coverage is partial. The glossary can show several senses and skips forms it does not recognize.
+Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.1499, Mahabharata 1.1.1–1.18.58, Raghuvamsa 1.1–2.75, Panchatantra 1.1–2.60, Rigveda 1.1–1.1398, Ramcharitmanas 1.1–1.80, Ashtadhyayi Books 1–4, the word-bearing entries of Chandas Shastra 1.222–1.242, 1.244–1.245 and 1.252–1.256, and Taittiriya Upanishad 1.1–2.11 in the reader's numbering. They also cover the Sanskrit passages in eighteen Upanishads (Aitareya, Amritabindu, Bhikshuka, Chandogya, Ishavasya, Kalisantarana, Katha, Kaula, Kaushitaki, Kena, Mahavakya, Mandukya, Mundaka, Pinda, Pranava, Prashna, Shvetashvatara and Skanda).
+
+Word meanings also cover the indexes and source notes available here for the Arthashastra and the Bhavishya, Brahmavaivarta, Devi Bhagavata, Padma, Shiva, Vayu and Vishnudharmottara Puranas. The chapters listed in these indexes still need to be added. Entries consisting entirely of numerals have no words to display.
+
+Elsewhere the reader looks up each written form in a shared offline glossary. That coverage is partial. The glossary can show several senses and skips forms it does not recognize.
 
 | Control | Effect |
 | --- | --- |

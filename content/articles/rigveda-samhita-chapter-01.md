@@ -4,7 +4,7 @@ excerpt: >-
   The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 scriptureChapterFor: rigveda-samhita
 chapter: 1
-publishedThroughVerse: 1235
+publishedThroughVerse: 1398
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +13,7 @@ textSourceHash: "02390c3b4b06df64cf864908fbce3ac50c4022dfbaead7fbcc865f81b795f53
 
 The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 
-The English follows the Sanskrit through hymn 1.112. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. Hymns 1.41–1.43 ask the Ādityas for protection, Pūṣan for a safe road, and Rudra and Soma for well-being. Hymns 1.44 and 1.45 call on Agni to bring the gods to the morning sacrifice. Hymns 1.46–1.50 follow the Ashvins, Dawn and the Sun. Hymns 1.51–1.57 praise Indra in battle. Hymns 1.58–1.60 follow Agni from the woods to the sacrificial ground. Hymns 1.61–1.63 return to Indra, the slaying of Vṛtra and the search for the hidden cows. Hymn 1.64 calls on the Maruts. Hymns 1.65–1.71 seek Agni in the waters, in wood and in the household. Hymns 1.72–1.79 call on Agni as priest, messenger and friend. Hymns 1.80–1.84 praise Indra as the slayer of Vṛtra and ask him to come to the Soma pressing. Hymns 1.85–1.88 follow the storm chariots of the Maruts. Hymns 1.89 and 1.90 ask the gods for well-being. Hymn 1.91 praises Soma. Hymn 1.92 greets Dawn and the Ashvins. Hymns 1.93–1.99 praise Agni, first with Soma and then as a friend and protector. Hymns 1.100–1.103 call on Indra and tell of his victories with the Maruts. Hymn 1.104 returns to Indra. Hymns 1.105–1.107 call on the gods for help in distress. Hymns 1.108 and 1.109 invite Indra and Agni together. The Ṛbhus display their craft in hymns 1.110 and 1.111. Hymn 1.112 recalls the rescues of the Ashvins. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The English follows the Sanskrit through hymn 1.123. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. Hymns 1.41–1.43 ask the Ādityas for protection, Pūṣan for a safe road, and Rudra and Soma for well-being. Hymns 1.44 and 1.45 call on Agni to bring the gods to the morning sacrifice. Hymns 1.46–1.50 follow the Ashvins, Dawn and the Sun. Hymns 1.51–1.57 praise Indra in battle. Hymns 1.58–1.60 follow Agni from the woods to the sacrificial ground. Hymns 1.61–1.63 return to Indra, the slaying of Vṛtra and the search for the hidden cows. Hymn 1.64 calls on the Maruts. Hymns 1.65–1.71 seek Agni in the waters, in wood and in the household. Hymns 1.72–1.79 call on Agni as priest, messenger and friend. Hymns 1.80–1.84 praise Indra as the slayer of Vṛtra and ask him to come to the Soma pressing. Hymns 1.85–1.88 follow the storm chariots of the Maruts. Hymns 1.89 and 1.90 ask the gods for well-being. Hymn 1.91 praises Soma. Hymn 1.92 greets Dawn and the Ashvins. Hymns 1.93–1.99 praise Agni, first with Soma and then as a friend and protector. Hymns 1.100–1.103 call on Indra and tell of his victories with the Maruts. Hymn 1.104 returns to Indra. Hymns 1.105–1.107 call on the gods for help in distress. Hymns 1.108 and 1.109 invite Indra and Agni together. The Ṛbhus display their craft in hymns 1.110 and 1.111. Hymn 1.112 recalls the rescues of the Ashvins. Hymns 1.113–1.115 greet Dawn, Rudra and the Sun. Hymns 1.116–1.120 call on the Ashvins and tell how they rescued their friends. Hymns 1.121 and 1.122 turn to Indra and the other gods. Hymn 1.123 returns to Dawn. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 1.1
 
@@ -12364,6 +12364,1636 @@ By day and by night guard us on every side, Ashvins, with good fortune that leav
 ### Explanation
 
 Protection through each day and night is the last request addressed to the Ashvins before the closing blessing.
+
+## 1.1236
+
+### Meaning
+
+Here comes the finest light of all lights. A bright sign has been born, spreading far. As Night went forth at Savitṛ’s bidding, so she has yielded her place to Dawn.
+
+### Explanation
+
+The first light marks an orderly handover. Savitṛ gives the impulse for one goddess to leave as the other arrives.
+
+## 1.1237
+
+### Meaning
+
+White and shining, with a shining calf, she has come. The dark one has given up her quarters to her. The two immortal days, of one family, follow each other, exchanging colours.
+
+### Explanation
+
+Day and night appear as two forms of a single cycle. The bright calf beside Dawn suggests the sun.
+
+## 1.1238
+
+### Meaning
+
+The sisters share one endless road. At the gods’ direction they travel it by turns. They never quarrel, never stand still. Night and Dawn agree, of one mind though different in appearance.
+
+### Explanation
+
+The sisters need only one road because each gives way to the other.
+
+## 1.1239
+
+### Meaning
+
+The radiant leader of kindly words has appeared. Brilliant, she opened wide as one opens doors. Setting the moving world astir, she showed us riches. Dawn has awakened all beings.
+
+### Explanation
+
+The opening of doors is both the movement of the light and the first action in a waking household.
+
+## 1.1240
+
+### Meaning
+
+Generous one, you wake the one lying curled up to walk about, another to enjoy himself, another to seek wealth. You give a wide view to those who saw little. Dawn has awakened all beings.
+
+### Explanation
+
+Light straightens a sleeper’s posture and opens a wider field of vision.
+
+## 1.1241
+
+### Meaning
+
+You rouse one to command, another to win fame and greatness, another to seek a goal, another to set out as if on business. You reveal the different lives people lead. Dawn has awakened all beings.
+
+### Explanation
+
+The repeated address to Dawn keeps the light the same while the purposes of those rising differ.
+
+## 1.1242
+
+### Meaning
+
+Look, heaven’s daughter has appeared, a young woman dawning in bright clothes. Ruler of every treasure on earth, fortunate Dawn, shine here today.
+
+### Explanation
+
+The daughter of heaven has authority over goods on earth. The singer calls her into the present household.
+
+## 1.1243
+
+### Meaning
+
+She follows the track of the dawns that have gone, first of the unending line to come. Shining out, Dawn stirs the living to rise, waking even someone dead.
+
+### Explanation
+
+The last words carry the power of waking to its limit. The poet leaves open whether the death is the stillness of sleep.
+
+## 1.1244
+
+### Meaning
+
+Dawn, you made fire ready for kindling. You opened the world with the eye of the sun. You woke the people about to sacrifice. In doing this you accomplished good work among the gods.
+
+### Explanation
+
+Daybreak sets the human preparations for worship in motion, beginning with the fire.
+
+## 1.1245
+
+### Meaning
+
+How long will she stand between the dawns that have broken and those yet to break? Longing for the earlier ones, she follows their course. Shining ahead, she joins the others with delight.
+
+### Explanation
+
+Today’s dawn looks back to its predecessors and forward to its successors. The question concerns the brief time between them.
+
+## 1.1246
+
+### Meaning
+
+Gone are the mortals who saw an earlier Dawn breaking. Now it is our turn to see her. Those who will see her in days to come are on their way.
+
+### Explanation
+
+The generations change places just as the dawns do. The singer places the living between those gone and those coming.
+
+## 1.1247
+
+### Meaning
+
+You ward off hatred, guard order and are born of order. Full of goodwill, you send out gracious words and bring auspicious signs and a feast for the gods. Dawn, best of all, shine here today.
+
+### Explanation
+
+The arrival of Dawn brings both good omens and the appointed time for the gods’ meal.
+
+## 1.1248
+
+### Meaning
+
+The goddess Dawn has always shone in the past. The generous one has lit up this day. She will dawn through the days ahead, moving by her own powers, ageless and immortal.
+
+### Explanation
+
+Three forms of the verb for dawning carry the goddess through past, present and future.
+
+## 1.1249
+
+### Meaning
+
+She flashed her ornaments across the stretches of heaven. The goddess threw off her black garment. Rousing us, Dawn drives in a chariot well yoked to ruddy horses.
+
+### Explanation
+
+The black dress falls away to reveal bright ornaments. The red of morning appears in the horses.
+
+## 1.1250
+
+### Meaning
+
+Bringing precious things that sustain us, she makes a bright signal, clear to see. Nearest of the dawns that have gone, first of the unending line that shines forth, Dawn gleamed white.
+
+### Explanation
+
+The one dawn we see stands at the meeting point of two long sequences.
+
+## 1.1251
+
+### Meaning
+
+Get up! The breath of life has come to us. Darkness has gone away and light is coming. Dawn has cleared a path for the sun to travel. We have come to the place where life is prolonged.
+
+### Explanation
+
+The singer turns to the sleepers with a direct command. A new morning extends the span of life.
+
+## 1.1252
+
+### Meaning
+
+The singer raises words in succession, his voice ringing as he praises the shining dawns. Generous one, dawn today for the man who sings. Light up for us a life with children.
+
+### Explanation
+
+The singer’s own voice joins the sounds of waking. The hope for life extends to the next generation.
+
+## 1.1253
+
+### Meaning
+
+May the Soma presser attain those dawns rich in cows and brave men that shine for the mortal giver, those givers of horses, as kindly words ring out like the wind.
+
+### Explanation
+
+The last comparison may also refer to the god Vāyu. The dawns bring horses as well as herds to the giver.
+
+## 1.1254
+
+### Meaning
+
+Mother of the gods, face of Aditi, signal of sacrifice, shine out in your greatness. Dawn for us, bringing honour to our prayer. Bring forth life among our people, you whom all desire.
+
+### Explanation
+
+Three titles lead to the request for new life. The object of the last verb, to bring forth, is left open.
+
+## 1.1255
+
+### Meaning
+
+Whatever splendid work the dawns bring, whatever good for the man who has sacrificed and laboured, may Mitra and Varuṇa, Aditi, Sindhu, Earth and Heaven grant it to us.
+
+### Explanation
+
+The hymn’s last line asks a wider circle of gods to secure what the dawns bring.
+
+## 1.1256
+
+### Meaning
+
+We bring these thoughts to mighty Rudra of the braided hair, lord of heroes. May all that walks on two feet or four be well, and everything in this village thrive free of sickness.
+
+### Explanation
+
+The welfare of human beings and their animals belongs to a single prayer. Rudra’s title kṣayadvīra is read here as ruler of men.
+
+## 1.1257
+
+### Meaning
+
+Be gracious to us, Rudra, and give us joy. Let us serve you with homage, lord of heroes. Under your guidance may we attain the peace and well-being that father Manu won by sacrifice.
+
+### Explanation
+
+The singers ask to follow the path by which Manu secured the good of his people.
+
+## 1.1258
+
+### Meaning
+
+By worship of the gods may we win your goodwill, generous Rudra, lord of heroes. Come among our clans intent on kindness. May we offer you our gift with all our men unharmed.
+
+### Explanation
+
+The request to keep the men safe comes before the promised offering.
+
+## 1.1259
+
+### Meaning
+
+We call down fiery Rudra to help us, the skilful seer who brings sacrifice to fulfilment. Let him cast divine wrath far from us. We choose his goodwill.
+
+### Explanation
+
+The worshippers want the god close and his anger far away.
+
+## 1.1260
+
+### Meaning
+
+We bow and call down the ruddy boar of heaven, his hair knotted high, dazzling in form. Bearing precious medicines in his hand, may he grant us refuge, armour and a roof.
+
+### Explanation
+
+The fierce animal and the hand holding remedies are two images of Rudra in the same prayer.
+
+## 1.1261
+
+### Meaning
+
+This word is spoken for the father of the Maruts, sweeter than sweetness, giving strength to Rudra. Immortal one, give us what mortals enjoy. Be kind to us, to our children and their children.
+
+### Explanation
+
+The song feeds the immortal god with sweetness. In return the singers ask for goods that sustain mortal life.
+
+## 1.1262
+
+### Meaning
+
+Do not kill the grown man among us or the little child, one still growing or one full grown. Do not kill our father or mother. Rudra, do not harm the bodies dear to us.
+
+### Explanation
+
+The repeated prohibition covers different ages before naming the parents of the household.
+
+## 1.1263
+
+### Meaning
+
+Spare our children and their children, spare our life. Do not harm our cattle or our horses. Rudra, do not kill our men in your anger. We always call you with offerings.
+
+### Explanation
+
+The appeal for the safety of the family expands to include its herds and fighting men.
+
+## 1.1264
+
+### Meaning
+
+I have brought my songs to you as a herdsman brings in his beasts. Father of the Maruts, grant us kindness. Your goodwill brings good and is full of mercy. We choose your help alone.
+
+### Explanation
+
+Each song is brought safely home to the god like a member of a herd.
+
+## 1.1265
+
+### Meaning
+
+Far away be your power to kill cattle and people, lord of heroes. Let your kindness be with us. Have mercy on us and speak for us, god of double strength. Give us shelter.
+
+### Explanation
+
+The singers ask Rudra to use his voice in their defence as well as to hold back his weapons.
+
+## 1.1266
+
+### Meaning
+
+Seeking help, we have spoken our homage to him. May Rudra with the Maruts hear our call. May Mitra and Varuṇa, Aditi, Sindhu, Earth and Heaven grant us this.
+
+### Explanation
+
+The father named twice in the hymn now appears in the company of his sons.
+
+## 1.1267
+
+### Meaning
+
+The shining face of the gods has risen, the eye of Mitra, Varuṇa and Agni. The sun has filled heaven and earth and the space between, the living self of all that moves and all that stands still.
+
+### Explanation
+
+The single eye shared by three gods becomes the life within everything the sunlight reaches.
+
+## 1.1268
+
+### Meaning
+
+The sun follows the radiant goddess Dawn as a young man follows a young woman. Then men seeking the gods stretch out the yokes, one good thing answering another.
+
+### Explanation
+
+The day’s first human preparations accompany the courtship in the sky. Yuga here can mean a yoke or a span of time.
+
+## 1.1269
+
+### Meaning
+
+Fine are the sun’s golden horses, dazzling, swift and worthy of acclaim. Bowing, they have mounted the back of heaven. In an instant they circle heaven and earth.
+
+### Explanation
+
+Heaven offers the horses a back to climb onto and a course to run.
+
+## 1.1270
+
+### Meaning
+
+Here is the sun’s divinity, here his greatness. In the middle of work he gathered in what was spread out. As soon as he yoked his golden horses to leave their station, Night spread a garment over everything.
+
+### Explanation
+
+The gathering in of light is answered by the spreading of Night’s cloth.
+
+## 1.1271
+
+### Meaning
+
+The sun makes that form in heaven’s lap for Mitra and Varuṇa to see. One aspect of his power shines without end. His golden horses draw together the other, the dark one.
+
+### Explanation
+
+Two colours belong to a single power. The sun’s own team carries the darker aspect too.
+
+## 1.1272
+
+### Meaning
+
+Gods, today at the rising of the sun bring us safely out of distress and out of disgrace. May Mitra and Varuṇa, Aditi, Sindhu, Earth and Heaven grant us this.
+
+### Explanation
+
+The hymn returns to sunrise and asks for safety in the day ahead.
+
+## 1.1273
+
+### Meaning
+
+I gather a song for the two Nāsatyas like grass for the sacred seat. I drive my praises on as wind drives clouds. You carried home a wife for young Vimada in a chariot that raced through armies.
+
+### Explanation
+
+The two Nāsatyas are the Ashvins. The singer moves from gathering grass and driving clouds to the speed of their chariot.
+
+## 1.1274
+
+### Meaning
+
+Racing with strong flyers, quick to respond, or with the urging of the gods, Nāsatyas, your ass won a thousand in the race, in Yama’s contest for the prize.
+
+### Explanation
+
+The verse names the animal that won and the reward. The description of what sped the team on offers two possibilities.
+
+## 1.1275
+
+### Meaning
+
+Tugra abandoned Bhujyu in the mass of water, Ashvins, as a dying man leaves his wealth. You carried him in living boats that floated through the middle air and let in no water.
+
+### Explanation
+
+The boats move through the air above the waters. The comparison makes Bhujyu as helpless as wealth left behind by its owner.
+
+## 1.1276
+
+### Meaning
+
+For three nights and three days, Nāsatyas, you carried Bhujyu with flying creatures that crossed the distance. To dry ground on the far side of the watery sea you came with three chariots, a hundred feet and six horses.
+
+### Explanation
+
+The story now gives numbers for the journey and the vehicles. Dry land on the far shore is the goal.
+
+## 1.1277
+
+### Meaning
+
+On the sea where there was nothing to cling to, nowhere to stand, nothing to grasp, you performed this feat, Ashvins. You brought Bhujyu home after he had boarded a ship with a hundred oars.
+
+### Explanation
+
+Three denials describe the open sea before the poet names the ship that held Bhujyu.
+
+## 1.1278
+
+### Meaning
+
+Ashvins, the white horse you gave the man with poor horses meant lasting good fortune. Your gift became famous and great. Men always call for Pedu’s prizewinning steed, a match for the foe.
+
+### Explanation
+
+The horse is known through its owner, Pedu. The opening describes the need that made the gift so valuable.
+
+## 1.1279
+
+### Meaning
+
+Heroes, you opened up abundance for your singer Kakṣīvant of the Pajra family. From the hoof of a powerful stallion you poured a hundred jars of liquor as from a strainer.
+
+### Explanation
+
+The drink is surā. The horse’s hoof becomes a vessel capable of filling a hundred more.
+
+## 1.1280
+
+### Meaning
+
+With cold you checked the scorching fire and gave him strength rich in food. Ashvins, you raised Atri safely with all his company from the pit into which he had been lowered.
+
+### Explanation
+
+The rescue has three parts, cooling the fire, feeding Atri and lifting the whole group clear.
+
+## 1.1281
+
+### Meaning
+
+Nāsatyas, you pushed the well away, raised its bottom and tipped its mouth. The waters streamed out as if to give the thirsty wealth of Gotama, his thousand cattle, a drink.
+
+### Explanation
+
+The herd is called Gotama’s wealth. Turning the well on its side lets the water reach all the animals.
+
+## 1.1282
+
+### Meaning
+
+Nāsatyas, you stripped the covering from aged Cyavāna like a cloak. Workers of wonders, you prolonged the abandoned man’s life and made him the husband of young women.
+
+### Explanation
+
+Old age comes off the body as easily as a garment. The return to married life completes the change.
+
+## 1.1283
+
+### Meaning
+
+Heroes, your protecting aid deserves praise and is worth winning, Nāsatyas. You knew where to dig and brought beautiful things up for Vandana like a hidden treasure.
+
+### Explanation
+
+The objects brought to light are unnamed here. The simile evokes someone who knows where a buried treasure lies.
+
+## 1.1284
+
+### Meaning
+
+Heroes, to win a gift I proclaim this mighty deed of yours as thunder announces rain. Dadhyañc, son of Atharvan, told you of the honey, speaking through a horse’s head.
+
+### Explanation
+
+The strange head belongs to the speaker of the teaching about honey. The poet compares his own announcement to thunder.
+
+## 1.1285
+
+### Meaning
+
+Purandhi called again and again for your hands on the great journey, you two who give so much. You heard Vadhrimatī’s appeal as if it were an order, Ashvins, and gave her Hiraṇyahasta.
+
+### Explanation
+
+The name of the child given to the woman means golden-handed. It echoes her appeal to the hands of the rescuers.
+
+## 1.1286
+
+### Meaning
+
+When danger pressed, you two heroes, Nāsatyas, freed the quail from the wolf’s mouth. Generous pair, you also enabled the lamenting seer to see.
+
+### Explanation
+
+The wolf’s jaws give a precise setting to the quail’s rescue. The second sufferer is known here only as a seer.
+
+## 1.1287
+
+### Meaning
+
+In Khela’s contest at night her means of running was cut off like a bird’s wing. At once you fitted Viśpalā with a metal leg so she could run with the prize at stake.
+
+### Explanation
+
+The loss of a leg is compared to the loss of a wing. The new lower leg is described as made of metal, with no particular metal specified.
+
+## 1.1288
+
+### Meaning
+
+Ṛjrāśva gave a hundred sheep to a she-wolf to eat. His father blinded him. Nāsatyas, workers of wonders, you two peerless physicians gave him eyes to see.
+
+### Explanation
+
+The number of sheep explains the scale of the loss for which the father punished his son.
+
+## 1.1289
+
+### Meaning
+
+The daughter of the Sun mounted your chariot as one reaches the goal, winning with her horse. All the gods gave their heartfelt consent. Nāsatyas, you two were joined with splendour.
+
+### Explanation
+
+The chariot is the goal of the young woman’s race. The agreement of the gods suggests a marriage.
+
+## 1.1290
+
+### Meaning
+
+Ashvins, as you sped on the road to Divodāsa and Bharadvāja, your companionable chariot bore riches. A bull and a river dolphin were yoked to it.
+
+### Explanation
+
+The unusual team pairs a land animal with a water creature. The exact species meant by śiṃśumāra is uncertain.
+
+## 1.1291
+
+### Meaning
+
+Bringing wealth, good rule, fine children, life and brave sons, Nāsatyas, you came in agreement with gifts to Jāhnavī, who set out your share three times a day.
+
+### Explanation
+
+The three daily portions recall the three occasions of the Soma pressing.
+
+## 1.1292
+
+### Meaning
+
+Jāhuṣa was surrounded on every side. You carried him by night through spaces easy to cross. Unaging Nāsatyas, in your cleaving chariot you drove the mountains apart.
+
+### Explanation
+
+No exit is visible for the man below. The chariot opens a way even through mountains.
+
+## 1.1293
+
+### Meaning
+
+In a single day, Ashvins, you helped Vaśa in the clash to win thousands. Mighty bulls, with Indra you struck away the evil hostilities directed at Pṛthuśravas.
+
+### Explanation
+
+The first victory is measured in time and winnings. For the second the twins have Indra with them.
+
+## 1.1294
+
+### Meaning
+
+For Śara, son of Ṛcatka, you raised water from the depths of a well for him to drink. Nāsatyas, for the failing Śayu you used your powers to fill a barren cow with milk.
+
+### Explanation
+
+Both men receive a drink from a source that had seemed beyond use.
+
+## 1.1295
+
+### Meaning
+
+Nāsatyas, Viśvaka of Kṛṣṇa’s line sought help, sang your praise and followed a straight course. With your powers you gave Viṣṇāpu back for him to see, like a lost animal recovered.
+
+### Explanation
+
+The joy of finding a missing person is compared to the relief of recovering an animal from a herd.
+
+## 1.1296
+
+### Meaning
+
+Ten nights and nine days Rebha lay bound and wounded among the waters by a cruel hand. You lifted him, soaked through and cast into the water, as one lifts Soma with a ladle.
+
+### Explanation
+
+The singer counts the nights before the days. The familiar movement of a ladle makes the rescue easy to picture.
+
+## 1.1297
+
+### Meaning
+
+Ashvins, I have proclaimed your wonders. May I be master here, rich in cattle and brave sons. Seeing clearly and enjoying a long life, may I come to old age as one comes home.
+
+### Explanation
+
+After recounting the journeys of others, the singer looks forward to a safe arrival of his own.
+
+## 1.1298
+
+### Meaning
+
+Ashvins, the ancient priest invites you to enjoy sweet Soma. The gift is ready on strewn grass, the song has spread abroad. Nāsatyas, draw near with food and strength.
+
+### Explanation
+
+The priest has set out a gift and sent a song ahead of the guests.
+
+## 1.1299
+
+### Meaning
+
+Ashvins, your fine-horsed chariot, swifter than thought, comes to the clans. Heroes, take the road to us in that chariot in which you visit the home of a doer of good.
+
+### Explanation
+
+The singers want their own home included among the destinations of the divine team.
+
+## 1.1300
+
+### Meaning
+
+Heroes, you free Atri from distress in the pit, the seer of the five peoples with his companions. Mighty bulls, you undo the harmful Dasyu’s tricks and urge the men on one by one.
+
+### Explanation
+
+The poet describes the rescue of a group in order, each man following the one ahead.
+
+## 1.1301
+
+### Meaning
+
+The seer Rebha lay concealed by wicked men like a horse hidden in the waters. Ashvins, mighty heroes, by your wonders you pieced him together, soaked through. Your deeds of old never age.
+
+### Explanation
+
+The speaker describes the repair of Rebha’s body as well as his removal from the water.
+
+## 1.1302
+
+### Meaning
+
+Ashvins, for Vandana’s adornment you dug up what lay hidden like a sleeper in the lap of Destruction, like the sun dwelling in darkness, like a lovely golden disc buried away.
+
+### Explanation
+
+Three comparisons suggest a hidden brilliance. The verse names Vandana as the beneficiary without clearly identifying the object found.
+
+## 1.1303
+
+### Meaning
+
+Heroes, Kakṣīvant of the Pajras has good reason to praise that deed of yours on the journey, Nāsatyas. From the hoof of a racing horse you poured a hundred jars of sweet drink for the people.
+
+### Explanation
+
+This account of the hundred jars names their sweetness and the people who received them.
+
+## 1.1304
+
+### Meaning
+
+Heroes, you gave Viṣṇāpu to the singer Viśvaka of Kṛṣṇa’s line. Ashvins, you gave a husband even to Ghoṣā, growing old in her father’s house.
+
+### Explanation
+
+Two changes in family life are placed together, the return of Viṣṇāpu and Ghoṣā’s marriage.
+
+## 1.1305
+
+### Meaning
+
+You gave a radiant woman to Śyāva, Ashvins, and to Kaṇva a gift from the great expanse. Mighty bulls, your deed deserves telling, how you bestowed fame on Nārṣada.
+
+### Explanation
+
+The brief phrase about Kaṇva has no explicit object. The sense of the words for the great expanse remains uncertain.
+
+## 1.1306
+
+### Meaning
+
+Taking many forms, Ashvins, you brought Pedu a swift horse, winner of thousands, a racer none could face, a serpent killer, renowned and victorious.
+
+### Explanation
+
+The horse acquires a title also given to Indra, killer of the serpent.
+
+## 1.1307
+
+### Meaning
+
+Generous pair, here are the things that give you fame, a prayer, a song and a seat between earth and heaven. Ashvins, when the Pajras call you, come with food and bring the prize to the one who knows.
+
+### Explanation
+
+The praise and the prepared seat belong to one act of hospitality by the Pajras.
+
+## 1.1308
+
+### Meaning
+
+Ashvins, praised with a son’s devotion, quick to open the way to a prize for the seer, you grew strong through prayer in Agastya’s home. Nāsatyas, you put Viśpalā back together.
+
+### Explanation
+
+The phrase about the son is difficult. The closing verb describes Viśpalā’s recovery as a joining of parts.
+
+## 1.1309
+
+### Meaning
+
+Where were you going, mighty sons of heaven, to the fine praise of Kāvya or to Śayu’s place? On the tenth day, Ashvins, you dug up what lay buried like a jar of gold.
+
+### Explanation
+
+The question about the journey precedes a rescue dated to the tenth day. The person or object recovered is left unnamed.
+
+## 1.1310
+
+### Meaning
+
+Ashvins, by your powers you made ageing Cyavāna young again. The daughter of the Sun chose your chariot and its splendour, Nāsatyas.
+
+### Explanation
+
+The restored youth of an old man sits beside a young woman’s choice of a chariot.
+
+## 1.1311
+
+### Meaning
+
+Young gods, for Tugra you once again turned your minds to the ways of old. You bore Bhujyu out of the surging sea on straight-running winged horses.
+
+### Explanation
+
+The first line may refer to recalling former acts of friendship. The second makes the rescue of Tugra’s son explicit.
+
+## 1.1312
+
+### Meaning
+
+Tugra’s son called you repeatedly, Ashvins, when he had been carried away and reached the sea undaunted. Mighty bulls, you bore him out safely in your well-yoked chariot, swift as thought.
+
+### Explanation
+
+The running horses of the last stanza now have a vehicle as fast as the mind.
+
+## 1.1313
+
+### Meaning
+
+The quail called you repeatedly, Ashvins, when you freed her from the wolf’s mouth. With your victorious car you crossed the mountain ridge. You killed Viṣvāc’s offspring with poison.
+
+### Explanation
+
+The quail’s cry repeats the call of Tugra’s son. The final act of killing is given without an account of its cause.
+
+## 1.1314
+
+### Meaning
+
+Ṛjrāśva gave a hundred sheep to a she-wolf. His cruel father led him into darkness. Ashvins, you set eyes in him again and made light for the blind man to see.
+
+### Explanation
+
+The father’s act is described through darkness and the sons of heaven undo it with light.
+
+## 1.1315
+
+### Meaning
+
+The she-wolf called for good fortune and help for the blind man. “Ashvins, mighty heroes, like a lover giving to a girl, Ṛjrāśva gave me a hundred and one sheep to eat.”
+
+### Explanation
+
+The number in the wolf’s own plea exceeds the preceding count by one.
+
+## 1.1316
+
+### Meaning
+
+Great is your help, Ashvins, a source of joy. Clever pair, you mend even the injured limb. Then Purandhi called you, mighty bulls. You came to her with aid.
+
+### Explanation
+
+The power to bring damaged parts together leads into the call of a woman in need.
+
+## 1.1317
+
+### Meaning
+
+Workers of wonders, you made a dry, barren cow tied up swell with milk for Śayu. Ashvins, by your powers you brought Vimada a wife, the young woman of Purumitra’s house.
+
+### Explanation
+
+The singer returns to two gifts described earlier and now identifies the bride’s family.
+
+## 1.1318
+
+### Meaning
+
+Sowing barley with the plough, Ashvins, milking out food for Manu, workers of wonders, you blew the trumpet against the Dasyu and made a broad expanse of light for the Ārya.
+
+### Explanation
+
+The verse passes from farming to a blast directed at an enemy. Bakura is taken as a wind instrument.
+
+## 1.1319
+
+### Meaning
+
+Ashvins, you fitted a horse’s head to Dadhyañc, son of Atharvan. True to the sacred order, he told you of Tvaṣṭṛ’s honey, a secret for you two, workers of wonders.
+
+### Explanation
+
+Here the twins themselves supply the head through which the seer speaks. The teaching concerns a secret about honey.
+
+## 1.1320
+
+### Meaning
+
+I always seek your favour, you two seers. Help all my thoughts, Ashvins. Nāsatyas, give us great wealth, accompanied by children and worthy of renown.
+
+### Explanation
+
+The singer’s own appeal breaks into the accounts of help given to others.
+
+## 1.1321
+
+### Meaning
+
+Ashvins, you gladly gave Vadhrimatī a son, Hiraṇyahasta. Generous heroes, you raised Śyāva back to life after he had been cut into three pieces.
+
+### Explanation
+
+A child receives life and a dismembered man receives it again. The poet specifies the number of pieces.
+
+## 1.1322
+
+### Meaning
+
+The people of Āyu proclaimed these heroic deeds of yours long ago, Ashvins. Fashioning a prayer for you, mighty bulls, may we speak at the assembly with brave sons beside us.
+
+### Explanation
+
+The singers place their own public prayer in a line of earlier accounts.
+
+## 1.1323
+
+### Meaning
+
+Ashvins, let your chariot fly this way like a falcon, kindly and helpful. Mighty bulls, it is faster than a mortal’s thought, with three seats and the speed of wind.
+
+### Explanation
+
+A bird, a thought and the wind give three measures of the chariot’s speed.
+
+## 1.1324
+
+### Meaning
+
+Come this way in the three-seated chariot, threefold, three-wheeled and running smoothly. Fill our cows with milk, quicken our horses and raise a hero among us, Ashvins.
+
+### Explanation
+
+Three features of the vehicle bear the number three. The prayer turns to cattle, horses and people.
+
+## 1.1325
+
+### Meaning
+
+As you ride your smoothly running chariot, workers of wonders, listen to this song of the stone. What did the seers born long ago call your return journey, Ashvins swiftest of travellers?
+
+### Explanation
+
+The song is the ring of the Soma pressing stone. The poet asks how the old singers spoke of the gods’ return.
+
+## 1.1326
+
+### Meaning
+
+May falcons carry you here, Ashvins, swift flyers yoked to the car. Like vultures in heaven they race through the waters, bearing you towards the food, Nāsatyas.
+
+### Explanation
+
+The chariot team takes the form of birds of prey drawn towards their meal.
+
+## 1.1327
+
+### Meaning
+
+The young daughter of the Sun gladly mounted your chariot here, heroes. May your lovely horses, ruddy birds in flight, carry you round to meet us.
+
+### Explanation
+
+With the daughter of the Sun aboard, the horses and the birds of the preceding verse become one team.
+
+## 1.1328
+
+### Meaning
+
+By your wonders you raised Vandana, and by your powers you raised Rebha, mighty workers of wonders. You carry Tugra’s son safely out of the sea. You made Cyavāna young again.
+
+### Explanation
+
+Four rescues are compressed into one stanza. Rising out of danger and returning to youth are parallel gifts.
+
+## 1.1329
+
+### Meaning
+
+For Atri, lowered into the heat, you provided nourishment and aid. Ashvins, pleased with the fine praise, you restored sight to injured Kaṇva.
+
+### Explanation
+
+The seer whose sight is restored is named here as Kaṇva. His gift to the pair is a song.
+
+## 1.1330
+
+### Meaning
+
+You filled the cow with milk for Śayu of old when he pleaded, Ashvins. You freed the quail from distress and fitted Viśpalā’s leg in place.
+
+### Explanation
+
+A pleading man, a trapped bird and a woman who lost her leg all share in the twins’ aid.
+
+## 1.1331
+
+### Meaning
+
+Ashvins, you gave Pedu the white horse driven by Indra, slayer of serpents, the one a man calls for again and again, fierce in victory, winner of thousands, a stallion strong of limb.
+
+### Explanation
+
+The emphasis falls on the horse’s strength and the repeated calls for him in a contest.
+
+## 1.1332
+
+### Meaning
+
+Heroes of noble birth, we call you for good help. Ashvins, we implore you. Accept our songs and come close in your treasure-laden chariot for our good fortune.
+
+### Explanation
+
+With the accounts of earlier gifts complete, the speaker asks the chariot to come to his own people.
+
+## 1.1333
+
+### Meaning
+
+Come to us in accord, Nāsatyas, with the fresh speed of a falcon. Ashvins, I have given the offering and I call you at the breaking of ever-returning Dawn.
+
+### Explanation
+
+The falcon that opened the hymn returns at the moment the sacrifice is ready.
+
+## 1.1334
+
+### Meaning
+
+For life I summon your wondrous chariot to the offering, driven by thought, its horses quick, worthy of worship. It bears a thousand signals and a hundred treasures, wins what it seeks, heeds the call and opens a way.
+
+### Explanation
+
+The chariot itself is invoked. Its ability to hear gives it a part in answering the singer.
+
+## 1.1335
+
+### Meaning
+
+My thought stood upright to meet its approach. At the recitation the quarters came together. I sweeten the hot draught. Helps come to meet us. Ashvins, nourishment has mounted your chariot.
+
+### Explanation
+
+The directions converge on the place of recital. Nourishment becomes a passenger on the approaching car.
+
+## 1.1336
+
+### Meaning
+
+When countless eager champions met in glorious rivalry, each striving to win in the clash, it was your chariot that stood out on the slope, Ashvins, as you brought the patron his choice prize.
+
+### Explanation
+
+The slope gives the onlookers a clear view of one car among many competitors.
+
+## 1.1337
+
+### Meaning
+
+You came with birds to struggling Bhujyu, carrying him home to his parents with teams that yoked themselves. Mighty bulls, you took the road to victory. Divodāsa knew your great help.
+
+### Explanation
+
+The destination of Bhujyu’s return is now his family. A second beneficiary is named in the last line.
+
+## 1.1338
+
+### Meaning
+
+For your beauty, Ashvins, two voices guided the powerful chariot yoked to young steeds. The maiden who came seeking friendship chose marriage with you. She who was to be won chose you both as husbands.
+
+### Explanation
+
+The opening pair may be voices of praise. In the second line the woman makes her own choice of the two riders.
+
+## 1.1339
+
+### Meaning
+
+You save Rebha from confinement. With cold you check the fierce heat for Atri. You made Śayu’s food swell in the cow. Vandana’s days were extended into a long life.
+
+### Explanation
+
+The line about the cow describes milk as Śayu’s nourishment before he draws it.
+
+## 1.1340
+
+### Meaning
+
+Workers of wonders, you put Vandana back together with your tools like a chariot worn out by age. By your skill you bring the seer to birth from the field. Here may your wonder appear for the worshipper.
+
+### Explanation
+
+Repairing a chariot and giving birth are two images for restoring a worn body. The field can suggest a womb.
+
+## 1.1341
+
+### Meaning
+
+You reached the man crying far away, hard pressed by his own father’s abandonment. Your help brought sunlight. Your acts of rescue shone brilliantly when danger came.
+
+### Explanation
+
+The unnamed man’s abandonment recalls Tugra’s son stranded at sea.
+
+## 1.1342
+
+### Meaning
+
+That bee of yours buzzed sweetly. In the joy of Soma the son of Uśij keeps calling. You two win over the mind of Dadhyañc. Then the horse’s head answers you.
+
+### Explanation
+
+Honey connects the bee’s sound with the teaching spoken through the horse’s head in the preceding hymns.
+
+## 1.1343
+
+### Meaning
+
+Ashvins, you favour Pedu with the much-desired white horse who outstrips rivals, flashing with arrows, hard to overcome in battle, doing mighty deeds like Indra who conquers peoples.
+
+### Explanation
+
+The comparison with Indra brings the hymn back to a gift made for contests and battle.
+
+## 1.1344
+
+### Meaning
+
+What invocation, Ashvins, will please you? What do you both enjoy? How can someone who lacks understanding worship you?
+
+### Explanation
+
+The singer starts with three questions about the right way to approach the pair.
+
+## 1.1345
+
+### Meaning
+
+A man who does not know should ask the two who know the doors, one who comes later and lacks understanding. Even now, you two are active among mortals.
+
+### Explanation
+
+The doors may suggest access to the rite. The force of the closing word describing the pair is uncertain.
+
+## 1.1346
+
+### Meaning
+
+We call you two who know. In your knowledge tell us the right thought today. The man who desires you has sung aloud, offering his share.
+
+### Explanation
+
+The knowledge sought from the two guests is the very prayer with which to welcome them.
+
+## 1.1347
+
+### Meaning
+
+In my simplicity I question the gods about the wondrous offering made with the cry of vaṣaṭ. Workers of wonders, protect us from anyone stronger, from anyone who would seize us.
+
+### Explanation
+
+Vaṣaṭ is the call at the offering. The question about the rite gives way to an appeal for safety.
+
+## 1.1348
+
+### Meaning
+
+May that voice ring out for glory as in the cry of the Bhṛgus, the voice with which the Pajra worships you like a skilled man giving ritual directions.
+
+### Explanation
+
+The words for the cry and its speaker are difficult. The comparison suggests a voice that guides others in the rite.
+
+## 1.1349
+
+### Meaning
+
+Hear the gāyatra song of the swift one. I too have raised my voice to you, Ashvins. Lords of beauty, they gave eyes.
+
+### Explanation
+
+The closing fragment recalls the gift of sight. The text gives no name for its recipient here.
+
+## 1.1350
+
+### Meaning
+
+You two were there when you fashioned something greatly delightful. Kindly gods, be good herdsmen to us. Guard us from the wolf bent on harm.
+
+### Explanation
+
+The opening says little about the work the pair fashioned. The image of herdsmen leads directly to the danger of a wolf.
+
+## 1.1351
+
+### Meaning
+
+Do not hand us over to any foe. May our milk cows never wander from our homes, their udders full, with no calves to suck them.
+
+### Explanation
+
+The last words describe the condition of the cows. The compound referring to their udders is hard to interpret.
+
+## 1.1352
+
+### Meaning
+
+May what longs for you yield milk to establish friendship. Measure out for us riches full of strength. Measure out for us food in plenty from cows.
+
+### Explanation
+
+The second request repeats the verb for measuring. The milking at the start has no clear subject.
+
+## 1.1353
+
+### Meaning
+
+I have won the horseless chariot of the two Ashvins rich in steeds. In it I have found great delight.
+
+### Explanation
+
+A chariot without horses is the surprising gift of gods known for their teams.
+
+## 1.1354
+
+### Meaning
+
+This comfortable chariot carries me along among the people to the drinking of Soma.
+
+### Explanation
+
+The destination and the comfort of the ride are clear. The wording of the journey in the first line is uncertain.
+
+## 1.1355
+
+### Meaning
+
+Now I have had enough of sleep and of the rich man who enjoys nothing. Both disappear in the morning.
+
+### Explanation
+
+The abrupt closing puts a sleeper and an owner who leaves his wealth unused side by side.
+
+## 1.1356
+
+### Meaning
+
+When will he hasten to hear the men, the cup of those who seek the gods, the songs of the Aṅgirases? When the one worthy of worship has reached the people of the house, he takes a wide stride at the sacrifice.
+
+### Explanation
+
+The opening puts the cup among things heard. It may stand for the sound of the pressing that accompanies the singers.
+
+## 1.1357
+
+### Meaning
+
+He propped up heaven. The skilful one sprinkled the foundation, bringing wealth from the cow for a man’s gain. The mighty one looked over the herd of his own kin, over the mare and the mother of the cow.
+
+### Explanation
+
+The exact relations among the animals and the female figure called menā are uncertain. The verse places them beside the support of heaven.
+
+## 1.1358
+
+### Meaning
+
+The swift king sought out the ruddy cows at the ancient call of the clans of the Aṅgirases, day after day. He fashioned the thunderbolt, made it ready and held heaven up for four-footed beasts and two-footed men.
+
+### Explanation
+
+The answer to an old call benefits both the people who sing and the animals in their care.
+
+## 1.1359
+
+### Meaning
+
+In the joy of this drink you gave the whole front rank of the penned, lowing cows to the cause of order. At the release the three-peaked one turned back. You opened the doors of human treachery.
+
+### Explanation
+
+The interpretation of svaryam as a sound and the identity of the three-peaked one are uncertain. An enclosure opens and the cattle come out.
+
+## 1.1360
+
+### Meaning
+
+For you, the swift one, the two active parents brought milk down, a gift full of seed. They offered you pure treasure in worship, milk from a cow that gives abundantly.
+
+### Explanation
+
+The two parents may be the worlds above and below. The repeated word milk identifies the treasure offered.
+
+## 1.1361
+
+### Meaning
+
+Then the swift one was born. May he give delight. He shone out like the sun at this dawn. The Soma drop reached his seat with its own offerings, pouring with the ladle to the sound of praise.
+
+### Explanation
+
+The language moves from sunrise to libation. It is uncertain how far the image of the swift newborn applies to the drop itself.
+
+## 1.1362
+
+### Meaning
+
+When the fire with good fuel, lodged in wood, worked at the rite, the sun circled the barriers around the cow. You shine through the days of work for the swift one who seeks cattle for his people.
+
+### Explanation
+
+Fire and sun are possible subjects of the difficult opening. The final words join the work of the day with the search for cattle.
+
+## 1.1363
+
+### Meaning
+
+From great heaven you took the two bays here, archer, fighting for the spring that wins glory. With stones they milked for your strength the golden, cheering drink, eager for milk and fit for the wind.
+
+### Explanation
+
+The pressing stones milk the golden juice as if it came from a cow. The sense of the opening aṣṭā and the last epithet is uncertain.
+
+## 1.1364
+
+### Meaning
+
+Skilful one, you turned back the metal stone brought near from the cow of heaven. Much-invoked one, winning for Kutsa, you surround Śuṣṇa with weapons without end.
+
+### Explanation
+
+The strange expression metal stone suggests a missile. Its relation to the cow of heaven is difficult to establish.
+
+## 1.1365
+
+### Meaning
+
+Before the sun enters darkness, wielder of the stone, hurl your missile at that barrier. You took from heaven even the closely knotted strength with which Śuṣṇa had surrounded himself.
+
+### Explanation
+
+Phaliga is taken as a bar or barrier. Its connection with the missile is uncertain. Śuṣṇa’s strength is described as something fastened around him.
+
+## 1.1366
+
+### Meaning
+
+May those two great powers without wheels, Heaven and Earth, rejoice with you in your deed, Indra. With your thunderbolt you put Vṛtra to sleep, the boar lying across the channels of the flood.
+
+### Explanation
+
+The channels are obstructed by the sleeping figure. Putting Vṛtra to sleep is the poem’s way of telling of his death.
+
+## 1.1367
+
+### Meaning
+
+Indra, champion of the men you helped, mount the best carriers, the well-yoked steeds of the wind. Uśanas Kāvya gave you the cheering thunderbolt he had fashioned to slay Vṛtra and carry you across.
+
+### Explanation
+
+The maker of the weapon is named here as Uśanas. The singers call him by the family name Kāvya.
+
+## 1.1368
+
+### Meaning
+
+You stopped the golden horses of the sun for the men. This one carried the wheel like Etaśa, Indra. Beyond ninety navigable rivers you rolled those who would not sacrifice into a pit.
+
+### Explanation
+
+The change of subject beside Etaśa and the wheel is obscure. The final words describe the fate of those who withhold sacrifice.
+
+## 1.1369
+
+### Meaning
+
+Guard us against this malice, Indra, against danger in the clash, bearer of the thunderbolt. Chariot fighter, grant us prizes founded on horses, for food, renown and gracious speech.
+
+### Explanation
+
+A request for protection in battle turns to what the winners hope to do with their prizes.
+
+## 1.1370
+
+### Meaning
+
+Let that goodwill of yours never fail us, generous giver of prizes. Let provisions come together. Grant us a share in our rival’s cattle, bountiful one. May we be the most generous of those who rejoice with you.
+
+### Explanation
+
+The singers want a share of another man’s herd and the ability to give freely in turn.
+
+## 1.1371
+
+### Meaning
+
+You who are quick to anger, bring your protecting draught, your sacrifice, to generous Rudra. Maruts, I have praised the lord of heaven with his heroes, like a quiver belonging to both worlds.
+
+### Explanation
+
+The quick-tempered company is addressed by name in the second line. The quiver suggests the missiles borne by the storm gods.
+
+## 1.1372
+
+### Meaning
+
+Like two wives, Dawn and Night come together in many ways to strengthen the first invocation. They wear a woven garment like a covering, lovely in the sun’s splendour and their gold.
+
+### Explanation
+
+The singers picture the changing light as woven cloth worn by two women. The precise comparison to a covering is uncertain.
+
+## 1.1373
+
+### Meaning
+
+May the wanderer who deserves the morning delight us. May the wind, bearer of the waters’ potency, delight us. Indra and Parvata, sharpen our powers. May all the gods make room for us.
+
+### Explanation
+
+The prayer calls on the wind before turning to Indra and the god named Mountain. The object of the sharpening is the company itself.
+
+## 1.1374
+
+### Meaning
+
+And I, the son of Uśij, would call those two to my brightening, glorious, coming near and protecting. Bring forward the child of the waters. Bring forward the two mothers of noisy life.
+
+### Explanation
+
+The paired protectors are unnamed. The child of the waters, Apāṃ Napāt, is the most clearly identified figure in this difficult stanza.
+
+## 1.1375
+
+### Meaning
+
+As the son of Uśij I would call the roaring one to you. Like Ghoṣā I reached for Arjuna’s praise. Let me speak to Pūṣan about giving, and proclaim Agni’s wealth.
+
+### Explanation
+
+Ghoṣā appears here as a model for the singer. Arjuna may be a name or a description of a bright figure.
+
+## 1.1376
+
+### Meaning
+
+Hear these calls of mine, Mitra and Varuṇa. Hear them in your seat from every side. May the generous giver hear us, a good listener, and Sindhu with her waters and fine fields.
+
+### Explanation
+
+Hearing is asked of the two gods, a giver and the river. The repeated forms of the verb run through the stanza.
+
+## 1.1377
+
+### Meaning
+
+Varuṇa and Mitra, I praise that gift of yours, hundreds of cows on journeys for food among the Pajras. Placing them with Śrutaratha and Priyaratha, they came at once, gathering prosperity in.
+
+### Explanation
+
+The chariot names may be those of recipients of cattle. The shifts between singular and plural make the distribution uncertain.
+
+## 1.1378
+
+### Meaning
+
+I praise the bounty of this great giver, Nahus. May we with brave sons share his gains. He has prizes for the Pajras and is a patron to me, with horses and chariot fighters.
+
+### Explanation
+
+The singer claims a personal share in the patronage extended to his family.
+
+## 1.1379
+
+### Meaning
+
+Mitra and Varuṇa, a man who betrays you openly or by stealth and does not press out the waters for you puts disease in his own heart when the keeper of order reaches you with his invocations.
+
+### Explanation
+
+The hymn describes sickness as a consequence the faithless man brings on himself by withholding his offering.
+
+## 1.1380
+
+### Meaning
+
+The champion of prospering Nahus, sped by wonders, is stronger than the company of men and acclaimed for his fame. He rides out giving freely, a powerful runner, always a hero in every fight.
+
+### Explanation
+
+The praise of the successful giver joins liberality at home with strength in battle. The opening relation to Nahus is unclear.
+
+## 1.1381
+
+### Meaning
+
+Come now and hear the call of Nahus the patron, joyful kings of immortality. Drivers of the clouds, in your greatness bring out a gift for the chariot owner, a cause for praise.
+
+### Explanation
+
+The rulers addressed in the first line are asked to acknowledge the giver’s call. The form niravasya in the second line is uncertain.
+
+## 1.1382
+
+### Meaning
+
+“Let us establish this troop,” they said of the patron. I have reached the company of ten. May all among whom wealth has brought splendour win a prize at the presentations.
+
+### Explanation
+
+The wording around the patron is compressed. The following stanza restates the ten as two groups of five.
+
+## 1.1383
+
+### Meaning
+
+We rejoice in the food of the ten when twice five come bearing provisions. Why do these lords with splendid horses and reins adorn the men who overcome?
+
+### Explanation
+
+The bearers are counted as twice five. The question that follows turns to horses and their equipment, though the syntax is uncertain.
+
+## 1.1384
+
+### Meaning
+
+A flood with gold at its ears and jewels at its neck, may all the gods procure that for us. May the lord’s songs come here at once. May the ruddy cows take pleasure in both our groups.
+
+### Explanation
+
+The flood seems to be a moving herd adorned with gold and gems. The identity of the two groups remains open.
+
+## 1.1385
+
+### Meaning
+
+Four young ones of Maśarśāra came to me, three of victorious King Āyavasa. Mitra and Varuṇa, your long-bodied chariot, reins in hand, shone like the sun.
+
+### Explanation
+
+The two donors are distinguished by the numbers four and three. The word for young ones does not specify whether they are people or animals.
+
+## 1.1386
+
+### Meaning
+
+The broad chariot of the generous one has been yoked. The immortal gods have mounted it. Out of the dark the noble lady rose, ranging far, intent on the dwelling of man.
+
+### Explanation
+
+Dawn first appears through her chariot. The word dakṣiṇā can suggest a generous woman and a gift to the officiating priest.
+
+## 1.1387
+
+### Meaning
+
+She woke before the whole world, winning the prize, great in her gains. The young woman looked out from on high. Born afresh, Dawn came first at the first call.
+
+### Explanation
+
+The new day begins with the goddess herself waking before those she will awaken.
+
+## 1.1388
+
+### Meaning
+
+Noble goddess Dawn, when you divide today’s share among men here in the mortal world, may the god Savitṛ, master of the house, tell the sun we are innocent.
+
+### Explanation
+
+At the moment of distribution the worshippers ask another god to speak on their behalf.
+
+## 1.1389
+
+### Meaning
+
+Bright Dawn goes from house to house, taking names upon herself day after day. Radiant, eager to win, she has always come. She takes the first and best of the treasures each time.
+
+### Explanation
+
+Three repetitions follow Dawn through successive homes, successive days and successive first shares.
+
+## 1.1390
+
+### Meaning
+
+Sister of Bhaga, kinswoman of Varuṇa, Dawn of kindly words, sing out first. May the man who devises evil be left behind. May we beat him with a gift and a chariot.
+
+### Explanation
+
+The divine distributor Bhaga is Dawn’s brother. The singers hope generosity will give them an advantage over a rival.
+
+## 1.1391
+
+### Meaning
+
+Let gracious words rise, let abundance rise. The fires have risen blazing. The shining dawns reveal desirable treasures hidden by darkness.
+
+### Explanation
+
+The opening repeats the upward movement of voices, abundance and flame before the light discloses what was already there.
+
+## 1.1392
+
+### Meaning
+
+One goes away, the other comes towards us. The two halves of the day, different in form, travel together. Of the two who dwell around us, one has hidden the darkness. Dawn has shone in her blazing chariot.
+
+### Explanation
+
+The first line withholds the names of the pair. Sunrise identifies the arriving figure.
+
+## 1.1393
+
+### Meaning
+
+Alike today, alike again tomorrow, the dawns follow Varuṇa’s long ordinance. Faultless, each in turn travels thirty stages, circling round his purpose in a moment.
+
+### Explanation
+
+The number thirty may suggest the succession of dawns in a month. The unit yojana can also mark a distance travelled.
+
+## 1.1394
+
+### Meaning
+
+Knowing the name of the first day, bright Dawn was born from the dark, gleaming white. The woman of order never breaks its law as she comes day after day to the place prepared for her.
+
+### Explanation
+
+The first day remains present to Dawn even as the human count of days advances.
+
+## 1.1395
+
+### Meaning
+
+Like a girl proud of her body you come, goddess, to the man about to sacrifice to a god. Smiling in front of him, young woman, you bare your breasts as you shine.
+
+### Explanation
+
+The rising light is described as a young woman willingly revealing her body to a worshipper.
+
+## 1.1396
+
+### Meaning
+
+Lovely as a young woman groomed by her mother, you show your body for all to see. Gracious Dawn, shine further out. May the other dawns never reach that beauty of yours.
+
+### Explanation
+
+Each dawn resembles the others, yet the one now visible receives praise above them all.
+
+## 1.1397
+
+### Meaning
+
+Rich in horses and cows, desired by all, the dawns keep pace with the rays of the sun. They go away and come back again, bearing auspicious names.
+
+### Explanation
+
+Going and returning have equal weight in the line. The rays accompany the dawns in their movement.
+
+## 1.1398
+
+### Meaning
+
+Following the rein of order, put one good resolve after another into us. Dawn, easy to call, shine for us today. May riches be with us and with those who give freely.
+
+### Explanation
+
+The word raśmi shifts from the sun’s rays to the rein that guides Dawn. The singers ask for guidance in their own decisions.
 
 ## Sources
 

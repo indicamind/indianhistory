@@ -3156,7 +3156,7 @@ Manu offers *daṇḍavat* prostration and voices his prayer for direct vision.
 
 ### Meaning
 
-"'Listen, O wish-tree and wish-cow of your servants, the dust of whose feet Brahmā, Hari, and Hara worship—easy to serve, bestower of all happiness, protector of suppliants, Lord of moving and unmoving creation! If you bear affection for us as protector of the helpless, then be pleased and grant this boon: that form which dwells in Śiva's mind, for whose sake sages strive, which is the swan in the Mānasa lake of Bhuśuṇḍi's heart, and whom the Vedas praise as both *Saguṇa* and *Nirguṇa*—let us feast our eyes upon that form! Show grace, O destroyer of suppliants' distress!' The couple's gentle, humble words, steeped in the nectar of love, pleased the Lord supremely; the compassionate Lord, lover of devotees and indweller of the universe, manifested before them!"
+"'Listen, O wish-tree and wish-cow of your servants, the dust of whose feet Brahmā, Hari, and Hara worship—easily reached through service, bestower of all happiness, protector of suppliants, Lord of moving and unmoving creation! If you bear affection for us as protector of the helpless, then be pleased and grant this boon: that form which dwells in Śiva's mind, for whose sake sages strive, which is the swan in the Mānasa lake of Bhuśuṇḍi's heart, and whom the Vedas praise as both *Saguṇa* and *Nirguṇa*—let us feast our eyes upon that form! Show grace, O destroyer of suppliants' distress!' The couple's gentle, humble words, steeped in the nectar of love, pleased the Lord supremely; the compassionate Lord, lover of devotees and indweller of the universe, manifested before them!"
 
 ### Explanation
 
@@ -3166,7 +3166,7 @@ Manu asks specifically for the form cherished by Śiva and Kāgabhuśuṇḍi—
 
 ### Meaning
 
-"Dark like a blue lotus, a sapphire, and a dark raincloud—beholding the beauty of his body, crores upon crores of Kāmas were put to shame!"
+"Dark like a blue lotus, a sapphire, and a dark raincloud—beholding the beauty of his body, hundreds of crores upon crores of gods of love were put to shame!"
 
 ### Explanation
 
@@ -3176,7 +3176,7 @@ This *dohā* introduces an iconic head-to-foot (*nakha-śikha*) contemplation of
 
 ### Meaning
 
-"His face was the perfection of the autumn full moon, with lovely cheeks, chin, and conch-like neck; crimson lips, fine teeth, handsome nose, and a smile putting moonbeams to shame; eyes lovely as fresh lotuses, with charming, heartwarming glances; eyebrows eclipsing Cupid's bow, and a radiant *tilaka* upon his forehead; fish-shaped earrings and a crown shining upon his head, with curling locks like a swarm of bees; upon his chest the *Śrīvatsa* mark, lovely forest-garland, pendant necklace, and jewel-ornaments; lion-like shoulders, graceful sacred thread, and lovely armlets; handsome mighty arms like an elephant's trunk, quiver at his waist, and arrows and bow in his hands..."
+"His face was the perfection of the autumn full moon, with lovely cheeks, chin, and conch-like neck; crimson lips, fine teeth, handsome nose, and a smile putting moonbeams to shame; eyes lovely as fresh lotuses, with charming, heartwarming glances; eyebrows eclipsing Cupid's bow, and a radiant *tilaka* upon his forehead; earrings shaped like *makaras* and a crown shining upon his head, with curling locks like a swarm of bees; upon his chest the *Śrīvatsa* mark, lovely forest-garland, pendant necklace, and jewel-ornaments; lion-like shoulders, graceful sacred thread, and lovely armlets; handsome mighty arms like an elephant's trunk, quiver at his waist, and arrows and bow in his hands..."
 
 ### Explanation
 
@@ -3216,7 +3216,7 @@ Rāma invites Manu and Śatarūpā to name their heart's desire.
 
 ### Meaning
 
-"Hearing the Lord's words, joining both palms and summoning courage, Manu spoke gentle words: 'Lord, on beholding your lotus feet, all our desires are now fulfilled! Yet one great longing dwells in my heart—both easy and hard to utter, it cannot easily be told: for you to grant, Master, it is very easy, while to me it feels out of reach because of my own pettiness—just as a pauper, finding the wish-tree of heaven, hesitates to ask for vast wealth because he knows not its greatness! So too doubt fills my heart; you are the indweller of hearts—fulfill my heart's wish, Master!' 'Cast aside hesitation, king, and ask me! Nothing is un-giveable by me to you!'"
+"Hearing the Lord's words, joining both palms and summoning courage, Manu spoke gentle words: 'Lord, on beholding your lotus feet, all our desires are now fulfilled! Yet one great longing dwells in my heart—both easy and hard to utter, it cannot easily be told: for you to grant, Master, it is very easy, while to me it feels out of reach because of my own pettiness—just as a pauper, finding the wish-tree of heaven, hesitates to ask for vast wealth because he knows not its greatness! A doubt like that fills my heart. You know it, indweller of hearts. Fulfill my wish, Master!' 'Cast aside hesitation, king, and ask me! There is nothing I cannot give you!'"
 
 ### Explanation
 
@@ -3236,7 +3236,7 @@ Manu makes the famous request: a son equal to the peerless Lord himself.
 
 ### Meaning
 
-"Seeing his love and hearing those priceless words, the Abode of Mercy said, 'So be it! Where should I go searching for someone equal to myself? King, I myself shall come and become your son!' Looking at Śatarūpā with joined palms, he said: 'Goddess, ask whatever boon pleases you!' 'Lord, the boon this clever king asked—O Compassionate One, that same boon pleased me deeply! Yet, Master, it feels exceedingly audacious, even though for devotees' sake it pleases you! You are the father of Brahmā and all gods, Lord of the world, Brahman, indweller of all hearts—realizing this, my mind hesitates, though whatever my Lord said is authoritative! Still, whatever happiness, state, devotion, love for your feet, discernment, and way of life your own true devotees enjoy and attain, Lord...'"
+"Seeing his love and hearing those priceless words, the Abode of Mercy said, 'So be it! Where should I go searching for someone equal to myself? King, I myself shall come and become your son!' Looking at Śatarūpā with joined palms, he said: 'Goddess, ask whatever boon pleases you!' 'Lord, the boon this clever king asked—O Compassionate One, that same boon pleased me deeply! Yet, Master, it feels exceedingly audacious, even though for devotees' sake it pleases you! You are the father of Brahmā and all gods, Lord of the world, Brahman, indweller of all hearts—realizing this, my mind hesitates, though whatever my Lord said is authoritative! Lord, the happiness your own devotees enjoy and the state they attain...'"
 
 ### Explanation
 
@@ -3336,7 +3336,7 @@ His reign initially exemplifies balanced kingship (*trivarga*).
 
 ### Meaning
 
-"Protected by King Pratāpabhānu's might, the lovely earth became like a wish-fulfilling cow! Free from all sorrow, the subjects lived happily; the men and women were virtuous and handsome. Minister Dharmaruci, loving Hari's feet, continually taught righteous policy for the king's welfare. Gurus, gods, ancestors, and Brahmins—the king ever served them all. Whatever royal duties the Vedas prescribe, he performed all with reverence and joy; day by day he bestowed varied gifts and listened to the noble Śāstras, Vedas, and Purāṇas. He constructed countless step-wells, wells, ponds, flower-gardens, lovely orchards, Brahmin dwellings, and handsome temples across all sacred pilgrimage sites!"
+"Protected by King Pratāpabhānu's might, the lovely earth became like a wish-fulfilling cow! Free from all sorrow, the subjects lived happily; the men and women were virtuous and handsome. Minister Dharmaruci, loving Hari's feet, continually taught righteous policy for the king's welfare. Gurus, gods, saints, ancestors, and Brahmins—the king ever served them all. Whatever royal duties the Vedas prescribe, he performed all with reverence and joy; day by day he bestowed varied gifts and listened to the noble Śāstras, Vedas, and Purāṇas. He constructed countless step-wells, wells, ponds, flower-gardens, lovely orchards, Brahmin dwellings, and handsome temples across all sacred pilgrimage sites!"
 
 ### Explanation
 
@@ -3356,7 +3356,7 @@ Pratāpabhānu performs thousands of Vedic *yajñas*.
 
 ### Meaning
 
-"Without craving any selfish reward in his heart, the discerning, supremely wise king dedicated all righteous acts of mind, word, and deed to Vāsudeva! Once, mounting a fine steed, the king went hunting with full equipage; entering the deep Vindhya forest, he slew many pure wild animals [deer/game]. Wandering through the woods, the king spotted a huge boar—it looked as though Rāhu had swallowed the moon and hidden in the forest, and the large moon could not fit inside his mouth so out of anger he refused to spit it out! Such was the splendor of the boar's dreadful tusks, with a vast, exceedingly stout body! Grunting as he caught the horses' scent, he pricked his ears and glared in surprise."
+"Without craving any selfish reward in his heart, the discerning, supremely wise king dedicated all righteous acts of mind, word, and deed to Vāsudeva! Once, mounting a fine steed, the king went hunting with full equipage; entering the deep Vindhya forest, he slew many pure wild animals [deer/game]. Wandering through the woods, the king spotted a huge boar—it looked as though Rāhu had swallowed the moon and hidden in the forest, and the large moon could not fit inside his mouth so out of anger he refused to spit it out! Such was the splendor of the boar's dreadful tusks, with a vast, exceedingly stout body! Grunting on hearing the horse, he pricked his ears and glared in surprise."
 
 ### Explanation
 
@@ -3396,7 +3396,7 @@ Fatigue and dehydration force the king to seek shelter blindly.
 
 ### Meaning
 
-"Wandering in the forest, he saw a hermitage; there dwelt a deposed king in the deceitful guise of an ascetic—whose kingdom Pratāpabhānu had seized, and who had fled the battlefield abandoning his army! Knowing Pratāpabhānu's heyday and his own utter misfortune, he had not gone home out of deep humiliation, nor did that proud king submit to his conqueror; nursing wrath in his heart like a pauper, he lived in the forest dressed as a hermit! The king approached him, and Pratāparavi recognized—no, he [the hermit] recognized Pratāparavi right then! Being parched, the king did not recognize him, and seeing his fine garb took him for a great sage; dismounting from his horse, he bowed, and—being very shrewd—did not disclose his own name."
+"Wandering in the forest, he saw a hermitage; there dwelt a deposed king in the deceitful guise of an ascetic—whose kingdom Pratāpabhānu had seized, and who had fled the battlefield abandoning his army! Knowing Pratāpabhānu's heyday and his own utter misfortune, he had not gone home out of deep humiliation, nor did that proud king submit to his conqueror; nursing wrath in his heart like a pauper, he lived in the forest dressed as a hermit! As the king drew near, the disguised hermit recognized Pratāparavi at once. Being parched, the king did not recognize him, and seeing his fine garb took him for a great sage; dismounting from his horse, he bowed, and—being very shrewd—did not disclose his own name."
 
 ### Explanation
 
@@ -3457,7 +3457,7 @@ Feigning extreme humility, the impostor deepens the king's reverence.
 
 ### Meaning
 
-"The king said: 'Those who are treasuries of spiritual wisdom, like you with pride melted away, always live concealing themselves, perfectly content in assuming humble guises; therefore saints and Vedas proclaim aloud that the utterly possessionless are dear to Hari! Over a penniless, homeless beggar like you, even Brahmā and Śiva stand in awe! Whoever you may be, I bow at your feet; now show grace to me, Master!' Seeing the king's natural affection and special faith in him, the impostor adopted the king completely and spoke showing even greater tenderness: 'Listen, king, I speak sincerely—living here, much time has passed...'"
+"The king said: 'Those who are treasuries of spiritual wisdom, like you with pride melted away, always live concealing themselves, perfectly content in assuming humble guises; therefore saints and Vedas proclaim aloud that the utterly possessionless are dear to Hari! Even Brahmā and Śiva are left wondering who a penniless, homeless beggar like you might be. Whoever you may be, I bow at your feet; now show grace to me, Master!' Seeing the king's natural affection and special faith in him, the impostor adopted the king completely and spoke showing even greater tenderness: 'Listen, king, I speak sincerely—living here, much time has passed...'"
 
 ### Explanation
 
@@ -3467,12 +3467,13 @@ Pratāpabhānu's own piety makes him an easy mark for pseudo-ascetic humility: t
 
 ### Meaning
 
-"1. '...until today no one has ever found me, nor do I reveal myself to anyone; worldly renown is like a fire that burns up the forest of austerity!'
-2. Tulsī says: seeing a fair disguise, not only fools but even clever men are deceived—look at the handsome peacock: its voice is like nectar, yet its food is snakes!"
+“Until now no one has found me, and I make myself known to no one. Public esteem is like a fire that burns down the forest of austerity.”
+
+Tulsī says that fine attire deceives fools. The wise see through it. Look at the beautiful peacock. Its voice is sweet as nectar, yet it feeds on snakes.
 
 ### Explanation
 
-Two *dohās* deliver Tulsīdās's pointed warning against judging sanctity by outward show (*subeṣa*).
+In the first couplet the disguised king claims that he shuns recognition. In the second, Tulsīdās warns the listener about the difference between the sound of a man’s words and what he does.
 
 ## 1.342
 
@@ -3538,17 +3539,17 @@ Pratāpabhānu asks for near-immortality and a hundred-*kalpa* global empire wit
 
 ### Meaning
 
-"The ascetic said: 'King, so be it! Yet hear one difficult condition: even Time [*Kāla*] shall bow his head at your feet, O king—excepting only the Brahmin race! Through the power of austerity, Brahmins are ever invincible; against their wrath there is no protector! If you subdue all the Brahmins, king, then Brahmā, Viṣṇu, and Maheśa will be under your sway! Force does not avail against the Brahmin lineage—I speak the truth with both arms raised! Without a Brahmin's curse, listen, king, your destruction can never occur at any time!' Hearing his words, the king rejoiced: 'Lord, then my ruin will never happen! By your grace, O compassionate Master, welfare is assured for me at all times!'"
+"The ascetic said: 'King, so be it! Yet hear one difficult condition: all but the Brahmins will bow their heads at your feet, O king, even Time himself! Through the power of austerity, Brahmins are ever invincible; against their wrath there is no protector! If you bring the Brahmins under your sway, king, then Brahmā, Viṣṇu, and Maheśa will be under your sway! Force does not avail against the Brahmin lineage—I speak the truth with both arms raised! Without a Brahmin's curse, listen, king, your destruction can never occur at any time!' Hearing his words, the king rejoiced: 'Lord, then my ruin will never happen! By your grace, O compassionate Master, welfare is assured for me at all times!'"
 
 ### Explanation
 
-The impostor plants the fatal hook: Pratāpabhānu is invincible unless cursed by Brahmins—and immediately hints at "bringing Brahmins under control," steering the pious king toward a sacrilegious trap!
+The impostor first assures Pratāpabhānu that only a Brahmin’s curse can destroy him. He then encourages him to seek power over the very people who can curse him. The copy reads *saba* (“all”) in *jauṃ bipranha saba karahu*. The rendering tentatively understands *basa* (“under your sway”), as in the following line.
 
 ## 1.349
 
 ### Meaning
 
-"Saying 'So be it,' the crooked false sage spoke again: 'If you speak of meeting me or forget your own part, then no blame attaches to me!'"
+"Saying 'So be it,' the crooked false sage spoke again: 'If you tell anyone of meeting me and how you lost your way, then no blame attaches to me!'"
 
 ### Explanation
 
@@ -3588,7 +3589,7 @@ Citing traditional proverbs on magnanimity, Pratāpabhānu unwittingly persuades
 
 ### Meaning
 
-"'So saying, the king clasped his feet: 'Master, be gracious! For my sake endure this hardship, O good and merciful friend of the lowly!'"
+"So saying, the king clasped his feet: 'Master, be gracious! For my sake endure this hardship, O good and merciful friend of the lowly!'"
 
 ### Explanation
 
@@ -3638,7 +3639,7 @@ He gives a private password so the king will trust the fake *purohita* completel
 
 ### Meaning
 
-"Obeying his command, the king went to sleep, while the master of deceit went and sat on his seat. Exhausted, deep sleep overcame the king—how can one sleep soundly when deep anxiety presses? [Just then] the Rākṣasa Kālaketu arrived—the very one who had become the boar to mislead the king! He was a close friend of the ascetic-king and knew vast deceits. His hundred sons and ten brothers—exceedingly invincible wicked tormentors of the gods—had earlier all been slain in battle by Pratāpabhānu, seeing the Brahmins, saints, and gods distressed! Nursing that old grudge, the wicked demon joined the ascetic-king to plot counsel; they devised a plan to destroy their enemy, while under fate's sway the king knew nothing!"
+"Obeying his command, the king went to sleep, while the master of deceit went and sat on his seat. Worn out, the king fell into a deep sleep. But how could the impostor sleep with so much on his mind? Just then the Rākṣasa Kālaketu arrived—the very one who had become the boar to mislead the king! He was a close friend of the ascetic-king and knew vast deceits. His hundred sons and ten brothers—exceedingly invincible wicked tormentors of the gods—had earlier all been slain in battle by Pratāpabhānu, seeing the Brahmins, saints, and gods distressed! Nursing that old grudge, the wicked demon joined the ascetic-king to plot counsel; they devised a plan to destroy their enemy, while under fate's sway the king knew nothing!"
 
 ### Explanation
 
@@ -3658,7 +3659,7 @@ This *dohā* notes a timeless maxim of statecraft (*nīti*): a humiliated enemy 
 
 ### Meaning
 
-"Seeing his friend, the ascetic-king rose joyfully, embraced him, and felt delighted; telling his friend the entire story, the demon spoke gladly: 'Now I have trapped our foe, listen, king, if you follow my instruction! Cast off anxiety and sleep soundly—Fate has cured our disease without medicine! Uprooting the enemy down to his lineage, I shall meet you on the fourth day!' Thoroughly reassuring the ascetic-king, the supremely deceitful, furious demon set off. In an instant he carried Bhānupratāpa along with his horse to his palace, laid the king down in bed beside his queen, and neatly tied the horse in the royal stable!"
+"The king disguised as an ascetic sprang up in delight at the sight of his friend. He embraced him and told him the whole story. The demon replied with glee, 'Now I have trapped our foe, listen, king, if you follow my instruction! Cast off anxiety and sleep soundly—Fate has cured our disease without medicine! Uprooting the enemy down to his lineage, I shall meet you on the fourth day!' Thoroughly reassuring the ascetic-king, the supremely deceitful, furious demon set off. In an instant he carried Bhānupratāpa along with his horse to his palace, laid the king down in bed beside his queen, and neatly tied the horse in the royal stable!"
 
 ### Explanation
 
@@ -3698,11 +3699,11 @@ Completely duped, Pratāpabhānu invites a hundred thousand Brahmin families to 
 
 ### Meaning
 
-"The *purohita* prepared the banquet—the six flavors and four kinds of food as sung by the Vedas! He made the kitchen full of *māyā*, with countless varied dishes beyond reckoning; he cooked the flesh of various animals, and into it the wicked villain mixed Brahmin flesh! All the Brahmins were summoned to dine; washing their feet, the king respectfully seated them. The very moment the king began serving, a voice sounded from the sky: 'Hosts of Brahmins, rise, rise and go home! Do not eat this food—there is great ruin! In the kitchen lies Brahmin flesh!' Believing the voice, all the twice-born rose! Distraught, the king's mind was blinded by delusion, and under fate's sway not a word came to his mouth!"
+"The *purohita* prepared the banquet—the six flavors and four kinds of food as sung by the Vedas! By magic he prepared more dishes than anyone could count. He cooked the flesh of various animals, and into it the wicked villain mixed Brahmin flesh! All the Brahmins were summoned to dine; washing their feet, the king respectfully seated them. The very moment the king began serving, a voice sounded from the sky: 'Hosts of Brahmins, rise, rise and go home! Do not eat this food—there is great ruin! In the kitchen lies Brahmin flesh!' Believing the voice, all the twice-born rose! Distraught, the king's mind was blinded by delusion. Under the sway of fate, words came to his lips."
 
 ### Explanation
 
-Just as Pratāpabhānu begins serving the polluted meal cooked by Kālaketu, an aerial voice warns the Brahmins of human/Brahmin flesh in the dishes. Stunned into silence by shock and fate, the king fails to explain or stop them.
+The voice warns the Brahmins that Kālaketu has mixed a Brahmin’s flesh into the food. The final line of this copy reads *āva* (“comes”) with no negative particle. The king’s words are not recorded here. The next voice we hear is that of the Brahmins.
 
 ## 1.365
 
@@ -3718,11 +3719,11 @@ Shocked and outraged, the Brahmins curse Pratāpabhānu and his entire family to
 
 ### Meaning
 
-"'Base Kṣatriya! You invited Brahmins to slaughter them along with their whole assembly! God has preserved our *dharma*—you shall perish together with your family! Within a year your destruction shall come; not one person will remain in your clan to offer water!' Hearing the curse, the king grew exceedingly terrified and distraught; then another noble voice sounded from the sky: 'Even you Brahmins pronounced a curse without inquiry—the king committed no offense whatsoever!' Amazed, all the Brahmins heard the heavenly voice; the king rushed to where the kitchen was—neither food nor Brahmin cook was there! The king returned with boundless sorrow in his heart, recounted the entire affair to the Brahmins, and fell trembling upon the earth in distress."
+"'Base Kṣatriya! You summoned the Brahmins and all but ruined them and their entire company! God has preserved our *dharma*—you shall perish together with your family! Within a year your destruction shall come; not one person will remain in your clan to offer water!' Hearing the curse, the king grew exceedingly terrified and distraught; then another noble voice sounded from the sky: 'Even you Brahmins pronounced a curse without inquiry—the king committed no offense whatsoever!' Amazed, all the Brahmins heard the heavenly voice; the king rushed to where the kitchen was—neither food nor Brahmin cook was there! The king returned with boundless sorrow in his heart, recounted the entire affair to the Brahmins, and fell trembling upon the earth in distress."
 
 ### Explanation
 
-A second celestial voice clears Pratāpabhānu's innocence, and the empty kitchen confirms Kālaketu's sabotage—yet a solemn Brahmin curse cannot be retracted.
+A second heavenly voice declares Pratāpabhānu innocent. When he goes to the kitchen to investigate, both the food and the supposed cook have vanished.
 
 ## 1.367
 
@@ -3880,7 +3881,7 @@ Rāvaṇa concludes his tactical plan to starve the gods by cutting off sacrific
 
 ### Meaning
 
-"Next he called Meghanāda and instructed him, inflaming his might and hostility: 'Those gods who are steadfast in battle, powerful, and proud of their fighting—conquer them in war and bring them back bound!' Rising, the son placed his father's command upon his head. Thus Rāvaṇa issued orders to all, and himself marched out mace in hand. As Daśānana strode forth, the earth trembled; at his roar, the wives of the gods miscarried! Hearing that the wrathful Rāvaṇa was coming, the gods took refuge in the caves of Mount Meru; Daśānana found all the lovely realms of the guardians of the directions deserted! Again and again roaring a mighty lion-roar, he cursed and challenged the gods. Intoxicated with battle-frenzy, he raced through the world searching for a worthy opponent, yet found none anywhere. Sun, Moon, Wind, Varuṇa, Kubera, Fire, Time, Yama—every cosmic officer—Kinnaras, Siddhas, humans, gods, and Nāgas: he relentlessly harried the paths of all! All embodied men and women across Brahmā's creation fell subject to the Ten-headed one; terrified, all carried out his commands and came daily to bow humbly at his feet."
+"Next he called Meghanāda and instructed him, inflaming his might and hostility: 'Those gods who are steadfast in battle, powerful, and proud of their fighting—conquer them in war and bring them back bound!' Rising, the son took his father's command upon himself. Thus Rāvaṇa issued orders to all, and himself marched out mace in hand. As Daśānana strode forth, the earth trembled; at his roar, the wives of the gods miscarried! Hearing that the wrathful Rāvaṇa was coming, the gods took refuge in the caves of Mount Meru; Daśānana found all the lovely realms of the guardians of the directions deserted! Again and again roaring a mighty lion-roar, he cursed and challenged the gods. Intoxicated with battle-frenzy, he raced through the world searching for a worthy opponent, yet found none anywhere. Sun, Moon, Wind, Varuṇa, Kubera, Fire, Time, Yama—every cosmic officer—Kinnaras, Siddhas, humans, gods, and Nāgas: he relentlessly harried the paths of all! All embodied men and women across Brahmā's creation fell subject to the Ten-headed one; terrified, all carried out his commands and came daily to bow humbly at his feet."
 
 ### Explanation
 
@@ -3911,7 +3912,7 @@ Rāvaṇa's lieutenants execute a scorched-earth campaign against Vedic culture,
 
 ### Meaning
 
-"Whenever the Ten-headed one heard a report of *japa*, yoga, detachment, austerity, or a share of sacrifice, he would leap up and rush there himself, letting nothing survive, seizing and destroying everything! So corrupt grew conduct in the world that *dharma* was nowhere heard of; he terrified in manifold ways and banished from the land anyone who spoke of the Vedas or Purāṇas."
+"Whenever the Ten-headed one heard a report of *japa*, yoga, detachment, austerity, or a share of sacrifice, he would leap up and rush there himself, letting nothing remain. He would seize it all and pocket it! So corrupt grew conduct in the world that *dharma* was nowhere heard of; he terrified in manifold ways and banished from the land anyone who spoke of the Vedas or Purāṇas."
 
 ### Explanation
 
@@ -4021,7 +4022,7 @@ Brahmā instructs the gods to incarnate as *vānaras* and bears to assist Rāma 
 
 ### Meaning
 
-"All the gods returned to their respective abodes, and peace came to the Earth's heart as well. Whatever command Brahmā had given, the gods rejoiced and made no delay; assuming forest-dweller [monkey and bear] bodies upon the earth, they possessed matchless strength and majesty. All heroes armed with mountains, trees, and claws, steadfast in mind, watched for Hari's coming; filling mountains and forests everywhere, they abode marshaling their fine armies. All this charming story I have told; now hear what happened in the meantime! In the city of Ayodhyā ruled the crest-jewel of the Raghu clan, famed in the Vedas by the name Daśaratha—upholder of *dharma*, treasury of virtues, wise, with devotion in his heart and mind fixed on the Bow-bearing Lord [Viṣṇu]."
+"All the gods returned to their respective abodes, and peace came to the Earth's heart as well. Whatever command Brahmā had given, the gods rejoiced and made no delay; assuming forest-dweller [monkey and bear] bodies upon the earth, they possessed matchless strength and majesty. All heroes armed with mountains, trees, and claws, steadfast in mind, watched for Hari's coming; filling mountains and forests everywhere, they abode marshaling their fine armies. All this charming story I have told; now listen as I take up the story where I broke off! In the city of Ayodhyā ruled the crest-jewel of the Raghu clan, famed in the Vedas by the name Daśaratha—upholder of *dharma*, treasury of virtues, wise, with devotion in his heart and mind fixed on the Bow-bearing Lord [Viṣṇu]."
 
 ### Explanation
 
@@ -4041,7 +4042,7 @@ All three queens—Kauśalyā, Kaikeyī, and Sumitrā—are introduced as pious 
 
 ### Meaning
 
-"Once remorse arose in the king's mind: 'I have no son!' Immediately the monarch went to his guru's house, fell at his feet, and made a great entreaty. He told all his sorrows and joys to the guru; speaking many consoling words, Vasiṣṭha reassured him: 'Take courage—four sons will be born to you, famed throughout the three worlds and destroyers of devotees' fears!' Vasiṣṭha summoned Sage Ṛṣyaśṛṅga and had an auspicious *Putrakāmeṣṭi* [son-granting] sacrifice performed. When the sage reverently offered oblations, the Fire-god appeared holding the sacred pudding (*caru*) in his hand: 'Whatever Vasiṣṭha has reflected in his heart—your entire purpose has succeeded, king! Go and distribute this oblation, dividing each share as fitting.'"
+"One day a thought distressed the king. 'I have no son!' Immediately the monarch went to his guru's house, fell at his feet, and made a great entreaty. He told all his sorrows and joys to the guru; speaking many consoling words, Vasiṣṭha reassured him: 'Take courage—four sons will be born to you, famed throughout the three worlds and destroyers of devotees' fears!' Vasiṣṭha summoned Sage Ṛṣyaśṛṅga and had an auspicious *Putrakāmeṣṭi* [son-granting] sacrifice performed. When the sage reverently offered oblations, the Fire-god appeared holding the sacred pudding (*caru*) in his hand: 'Whatever Vasiṣṭha has reflected in his heart—your entire purpose has succeeded, king! Go and distribute this oblation, dividing each share as fitting.'"
 
 ### Explanation
 
@@ -4061,11 +4062,11 @@ Daśaratha hastens to the inner palace with the divine *caru*.
 
 ### Meaning
 
-"Immediately the king called his beloved queens; Kauśalyā and the others came there. He gave half to Kauśalyā; of the remaining half he made two portions, one of which the king gave to Kaikeyī; what remained was divided into two parts again—and holding Kauśalyā's and Kaikeyī's hands, he gladly gave those to Sumitrā! In this way all the queens became pregnant, rejoicing in heart with immense happiness. From the day Hari entered the womb, happiness and prosperity spread throughout all realms! All the queens shone within the palace, mines of beauty, noble character, and splendor. Some time passed happily, until the moment arrived when the Lord was to manifest."
+"Immediately the king called his beloved queens; Kauśalyā and the others came there. He gave half to Kauśalyā; of the remaining half he made two portions, one of which the king gave to Kaikeyī; he divided what was left in two again. He placed these shares in the hands of Kauśalyā and Kaikeyī and had the pleasure of giving them to Sumitrā. In this way all the queens became pregnant, rejoicing in heart with immense happiness. From the day Hari entered the womb, happiness and prosperity spread throughout all realms! All the queens shone within the palace, mines of beauty, noble character, and splendor. Some time passed happily, until the moment arrived when the Lord was to manifest."
 
 ### Explanation
 
-Notice Tulsīdās's delicate touch in the distribution of the *caru*: Kauśalyā and Kaikeyī both consent warmly to Sumitrā receiving two shares (one from each half), explaining why Sumitrā later bears twins (Lakṣmaṇa and Śatrughna), with Lakṣmaṇa deeply bonded to Rāma and Śatrughna to Bharata.
+Kauśalyā receives half of the offering and Kaikeyī a quarter. The last quarter is divided into two shares for Sumitrā, one through each of the other queens. Sumitrā will bear twins, Lakṣmaṇa and Śatrughna.
 
 ## 1.401
 
@@ -4101,7 +4102,7 @@ The celestials withdraw reverently just before the divine appearance in Kauśaly
 
 ### Meaning
 
-"The compassionate one, tender to the lowly and benefactor of Kauśalyā, became manifest! His mother rejoiced—and sages' hearts were captivated—as she beheld that wondrous form! Delighting the eyes, dark as a raincloud, bearing his own weapons in four arms, adorned with ornaments and forest-garland, large-eyed—an ocean of beauty, the Slayer of Khara! Joining both palms, she spoke: 'O Infinite One, how can I praise you, who transcend *māyā*, qualities, and knowledge, and are declared immeasurable by Vedas and Purāṇas! Ocean of mercy and happiness, treasury of all virtues, whom Vedas and saints sing—that very Lord of Śrī, lover of devotees, has manifested for my sake! The Vedas declare that countless universes fashioned by *māyā* rest upon every single hair-pore of yours—and you dwell within my womb! Hearing this joke, even steadfast minds cannot stay composed!' When spiritual awe dawned on her, the Lord smiled—wishing to enact many kinds of pastimes, he spoke lovely stories to soothe his mother so she might cherish maternal love for her son! Then the mother spoke, her mind stirred: 'Dear one, put aside this [cosmic four-armed] form! Enact childhood pastimes, exceedingly endearing in disposition—this joy is supremely incomparable!' Hearing her words, the omniscient Lord of gods began crying as an infant! Those who sing this episode attain Hari's feet and never fall into the well of worldly existence."
+"The compassionate one, tender to the lowly and benefactor of Kauśalyā, became manifest! His mother rejoiced—and sages' hearts were captivated—as she beheld that wondrous form! Delighting the eyes, dark as a raincloud, bearing his own weapons in four arms, adorned with ornaments and forest-garland, large-eyed—an ocean of beauty, the Slayer of Khara! Joining both palms, she spoke: 'O Infinite One, how can I praise you, who transcend *māyā*, qualities, and knowledge, and are declared immeasurable by Vedas and Purāṇas! Ocean of mercy and happiness, treasury of all virtues, whom Vedas and saints sing—that very Lord of Śrī, lover of devotees, has manifested for my sake! The Vedas declare that countless universes fashioned by *māyā* rest upon every single hair-pore of yours—and you dwell within me! Even the steadiest of men would lose his composure at such a jest!' When she recognized him, the Lord smiled—wishing to enact many kinds of pastimes, he spoke lovely stories to soothe his mother so she might cherish maternal love for her son! Then the mother spoke, that understanding slipping away: 'Dear one, put aside this [cosmic four-armed] form! Enact childhood pastimes, exceedingly endearing in disposition—this joy is supremely incomparable!' Hearing her words, the omniscient Lord of gods began crying as an infant! Those who sing this episode attain Hari's feet and never fall into the well of worldly existence."
 
 ### Explanation
 

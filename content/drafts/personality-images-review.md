@@ -2,7 +2,7 @@
 
 Updated 2026-11-15. Every bubble in the other eighteen English timelines now has an image association: **804 bubbles, 129 distinct images**, including **93 newly sourced local images**. Shivaji’s existing 65 illustrated bubbles are retained. Images can repeat when the same place, person or object is relevant to several entries.
 
-The shared catalogue is `content/data/personality-story-images.json`. Stable chapter identifiers associate the images with both approved narratives and revised English drafts; the narrative manuscripts and their translation hashes are unchanged. All 33 translation editions have authored image-type and subject labels. These associations do not approve the expanded English narratives. Approved stories show the images in normal mode; unapproved narrative versions remain English dev previews.
+The shared catalogue is `content/data/personality-story-images.json`. Stable chapter identifiers associate the images with the narratives. The image work preserved the manuscripts and their translation hashes. All 33 translation editions at the time had image-type and subject labels. The [English timelines](personality-life-timelines-review.md) were subsequently approved and published in the regular reader. The table records the original image review.
 
 | Personality | English dev bubbles | Distinct images | Preview |
 | --- | ---: | ---: | --- |

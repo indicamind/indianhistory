@@ -32,9 +32,9 @@ The existing shared renderer puts images to the left of text on desktop and abov
 
 Savarkar is added to the shared personality catalogue and profile definitions. Existing published English articles/blogs and their translated membership metadata were audited; none provides a Savarkar article to associate. Existing memberships and approved narrative hashes remain unchanged. No unrelated article is assigned to fill an empty list. The shared article-section rules continue to derive navigation.
 
-The four new catalogue strings (name, range, summary and portrait alt text) are authored directly in all 33 translation editions. Historical-photo and other shared interface labels use their existing translations. There is no translation API. All 34 editions remain available. The full 85-bubble narrative remains an English dev draft until approval, including its dates, alt text, captions and sources.
+The four new catalogue strings (name, range, summary and portrait alt text) are authored directly in all 33 translation editions. Historical-photo and other shared interface labels use their existing translations. There is no translation API. All 34 editions remain available. The regular English profile includes the full 85-bubble narrative, dates, alt text, captions and sources.
 
-## Validation
+## Validation before English publication
 
 - `npm test`: 254 passed, 0 failed.
 - `npm run check-translations`: all 33 translation editions pass.

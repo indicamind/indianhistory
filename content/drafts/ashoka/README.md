@@ -1,14 +1,6 @@
-# Ashoka inscription collection — editorial draft
+# Ashoka inscription collection
 
-The English source articles now live in `content/articles/` as previews, at the
-user's request to see the work on the local site. They carry
-`previewOnly: true`. The build omits these articles from localized editions
-as translated content until their complete translations are ready. It shows
-them as labeled English previews in every language, while the existing
-translated articles remain localized.
-
-Current inventory: 39 inscription article previews plus the guide. Laghman II
-has source notes below but is not yet a publishable article.
+The [guide](../../articles/ashoka-edicts.md) and 39 inscription articles are approved and published in English. Each also has localized article files in the existing translation editions. [Laghman II](laghman-ii-notes.md) remains a set of research notes pending verification of the original text.
 
 ## Scope
 
@@ -32,10 +24,7 @@ For example:
 node scripts/build-ashoka-translations.js hi --slug=ashoka-major-rock-edict-1
 ```
 
-The Hindi guide and Major Rock Edict I are initial reviewed examples. Every
-remaining article still needs complete, directly authored translations in
-`hi`, `bn`, `ta`, `te`, `mr`, `ur`, `gu`, `kn`, `ml`, `pa`, `es`, `fr`, `ar`,
-`zh`, and `pt`. No translation API or browser translation service is used.
+Obtain approval before creating or changing translations into other languages. Write original translations from the source and preserve each article’s qualifications about disputed readings and authorship.
 
 ## Open source review
 
@@ -46,12 +35,8 @@ remaining article still needs complete, directly authored translations in
   interpretations; the guide must not call it a certain royal edict.
 - Verify each modern image's reuse terms before moving it into production.
 - Recheck Greek and Aramaic letter readings against the editions named in
-  their respective draft articles before translating those articles.
+  the articles when revising them.
 
-## Publication gate
+## Publication checks
 
-After all English source articles and all translated articles are complete,
-remove their `previewOnly: true` markers, then run `npm run check-translations`
-and `npm run build`. Inspect localized article, search, and site assets in
-`src/assets/generated/<language>/`. Mark the full collection complete only
-when all 15 languages report complete and the built guide links every child.
+Publish verified English updates by default. Run `npm run check-translations` and `npm run build`. Check the guide links to each inscription article and inspect the generated article, search and site assets for each updated edition.

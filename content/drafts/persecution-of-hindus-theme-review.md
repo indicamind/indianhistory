@@ -4,7 +4,7 @@
 
 The published article “Burned for His Faith: The Brahmin Who Defied Firuz Shah Tughlaq” is associated with the theme in English and all 33 translations. Its existing period, dynasty, personality and Islamic Rule theme remain. Its prose, citations, image credits and translation source hashes are unchanged. Normal readers can access the theme and this article in both directions.
 
-Five Ghazni review drafts also gain the theme: the invasions guide, Narayan, Thanesar, Mathura/Kannauj and Somnath. These discuss attacks on sacred images or temples and religious coercion. The shared series-listing rule displays the guide on the theme page and preserves access to the campaign articles through the guide. Drafts remain in English dev mode; their approval and translation status is unchanged.
+The published English Ghazni invasions guide and its articles on Narayan, Thanesar, Mathura/Kannauj and Somnath also carry the theme. These discuss attacks on sacred images or temples and religious coercion. The shared series-listing rule displays the guide on the theme page and preserves access to the campaign articles through the guide. All five are available in the regular English reader.
 
 The membership audit reviewed all existing article/blog sources and translations. The new section is attached to directly relevant material rather than every account of military conflict. Antisemitism remains a separate root theme with its five requested subthemes.
 

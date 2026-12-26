@@ -31,31 +31,55 @@ This opening title line announces the *Kaula Upanishad* (*Kaulopaniṣat*), a la
 
 ### Meaning
 
-Śrīḥ (Auspiciousness / Lakṣmī-Śakti).
+Śrī. May there be good fortune.
 
 ### Explanation
 
-This traditional Sanskrit auspicious invocation (*maṅgala*) invokes *Śrī*—auspiciousness and divine power—before the recitation of the scripture begins.
+The text opens with *śrī*, a word for good fortune and a name of the goddess of prosperity.
 
 ## 1.3
 
 ### Meaning
 
-The Kaula Upanishad. May the Kaula initiate be auspicious to us; may *Vāruṇī* be auspicious to us; may purification be auspicious to us; may Agni be auspicious to us—all has become auspicious. Salutation to Brahman; salutation to Earth; salutation to the Waters; salutation to Fire; salutation to Wind; salutation to the Gurus. You alone are the directly perceptible Goddess (*Sā*). Of You alone, directly perceptible, I shall speak; I shall speak the cosmic order (*ṛtam*); I shall speak the truth (*satyam*). May That protect me; may That protect the speaker. Protect me; protect the speaker. Om, peace, peace, peace.
+The Kaula Upaniṣad.
 
-Now, therefore, the inquiry into *dharma*. Knowledge and intellect (*buddhi*). Knowledge is the sole cause of liberation (*mokṣa*). Liberation is the attainment of the state of being the Self of all (*sarvātmatāsiddhi*). The five sense-objects constitute the phenomenal world (*prapañca*). Their essential nature is knowledge. Yoga is liberation. Non-knowledge of the causes of *adharma* is itself knowledge. The phenomenal world is the Lord (*Īśvara*). The impermanent is the permanent. Non-knowledge is knowledge. *Adharma* itself is *dharma*. This is liberation. The five bonds have knowledge as their essential nature. Birth arises from the embodied frame (*piṇḍa*); right there is liberation. This is knowledge.
+May the Kaula practitioner bring us good. May Vāruṇī bring us good. May purification bring us good. May Fire bring us good. Everything has turned out well for us.
 
-Among all the sense-organs, the eye is foremost. Deeds opposed to conventional *dharma* are to be performed; deeds enjoined by conventional *dharma* are not to be performed. Everything is the form of Śāmbhavī. There are no scriptural traditions (*āmnāyas*). The Guru is one. At the culmination there is the awareness of the unity of all things, up to the attainment of mantra-perfection (*āmantrasiddheḥ*). Intoxication/arrogance (*mada*) and the like must be abandoned. One should not make public display (*prākaṭya*). One should not engage in conversation with the uninitiated herd (*paśu*). What is unlawful (*anyāya*) is the true rule (*nyāya*). One should pay heed to no one. One should not speak the secret of the Self; one should speak it only to a qualified disciple. Inwardly a Śākta, outwardly a Śaiva, in worldly society a Vaiṣṇava—this alone is the rule of conduct (*ācāra*). Liberation comes from knowledge of the Self. One should not censure the world. Such is the teaching concerning the Self (*adhyātma*). One should not observe vows (*vrata*). One should not abide by fixed regulations (*niyama*). Liberation does not come from fixed regulations. One should not make an ostentatious show of Kaula standing (*kaulapratiṣṭhā*). One should become equal toward all; such a person becomes liberated.
+Homage to Brahman. Homage to Earth. Homage to the waters. Homage to Fire. Homage to Wind. Homage to the teachers.
 
-The teacher (*deśika*) should rise early in the morning and recite these aphorisms (*sūtras*); mastery of command (*ājñāsiddhi*) becomes his—such is the supreme command of Parameśvarī. Whoever is even devoid of conventional conduct, or whoever does not perform external worship—if he does not regard any elder authority above this, he rejoices in the Nandana grove. May the Kaula initiate be auspicious to us. Om, peace, peace, peace.
+You yourself are she, here before my eyes. I shall proclaim that you, here before me, are she. I shall speak of the order of things. I shall speak the truth. May that protect me. May that protect the speaker. May it protect me. May it protect the speaker.
+
+Oṃ. Peace, peace, peace.
+
+Now, therefore, the inquiry into dharma. Knowledge and understanding. Knowledge alone causes liberation. Liberation is the realization that one is the Self of all.
+
+The five objects of the senses make up the world of appearances. Their very nature is knowledge. Yoga is liberation. Ignorance of what causes *adharma* is itself knowledge. The world of appearances is the Lord. The impermanent is eternal. Ignorance is knowledge. Adharma itself is dharma. This is liberation.
+
+The very nature of the five bonds is knowledge. Birth comes from the body. Liberation is there in that very body. This is knowledge.
+
+Of all the senses the eye comes first. Do what runs counter to dharma. Leave undone what dharma prescribes. Everything is the form of Śāmbhavī. There are no transmitted teachings. The teacher is one. At the end, awareness of the unity of all things. Until one has mastered the mantra, one must give up intoxication and the like.
+
+Make no public display. Do not converse with the uninitiated. What is improper is the proper rule. Pay heed to no one. Do not tell the secret of the Self. Tell it to a disciple.
+
+Inwardly a worshipper of Śakti, outwardly a worshipper of Śiva, in society a worshipper of Viṣṇu. This alone is the rule of conduct. Knowledge of the Self brings liberation. Do not disparage people. So ends the teaching on the Self.
+
+Observe no vow. Do not bind yourself to a fixed rule. No rule brings liberation. Do not seek public standing as a Kaula. Treat everyone alike. Such a person becomes free.
+
+Let the teacher rise at dawn and recite these aphorisms. His commands will take effect. Such is the command of the supreme Goddess.
+
+Even one who has abandoned the rules of conduct or who performs no worship, if he acknowledges no superior, delights in the grove of Nandana.
+
+May the Kaula practitioner bring us good. Oṃ. Peace, peace, peace.
 
 ### Explanation
 
-This main body of the *Kaula Upanishad* falls into three distinct layers. The opening adapts the *Taittirīya Upanishad*'s peace invocation (*śaṃ no mitraḥ...*, *tvam eva pratyakṣaṃ brahmāsi*) to a Shakta-Kaula register: *Kaulika* (the initiate), *Vāruṇī* (sacramental wine or the liquid offering), and purification replace Vedic deities, and *pratyakṣaṃ brahma* becomes *pratyakṣaṃ sā* ("You alone are That directly perceptible Goddess").
+The prayer repeats *śaṃ naḥ*, “good for us.” It names a practitioner, Vāruṇī (here understood as the ritual drink), purification and Fire. The unusual spelling *āgni* is read here as *agni*, “fire,” as in the homage that follows. The Sanskrit then uses the feminine pronouns *sā* and *tām* for the one whom the speaker can see.
 
-The central *sūtra* section deliberately adopts and subverts the Mīmāṃsā formula *athāto dharmajijñāsā* ("Now, therefore, the inquiry into dharma"). In non-dual Kaula metaphysics, liberation (*mokṣa*) is *sarvātmatāsiddhi*—recognizing all five sense-objects (*pañca viṣayāḥ*) and all five bonds (*pañca bandhāḥ*) as manifestations of consciousness (*jñānasvarūpa*) and Śāmbhavī rather than obstacles to be fled. Hence the text pairs orthodox dichotomies—*prapañca* and *Īśvara*, *anitya* and *nitya*, *ajñāna* and *jñāna*, *adharma* and *dharma*, *anyāya* and *nyāya*—and collapses them into non-duality.
+The opening inquiry asks what dharma requires. A few lines later the text tells the initiate to do what dharma forbids. The connecting thought is that all things, even the bonds that hold a person to the world, are forms of knowledge. The body in which one is born is also where one finds liberation. Śāmbhavī is the goddess whose form encompasses all of this.
 
-In ethics and practice, the text prescribes strict esoteric secrecy alongside outward social conformity: the adept should avoid public display, refrain from speaking of the teaching to non-initiates (*paśu*), abandon pride (*mada*), and live by the famous Kaula maxim *antaḥ śāktaḥ bahiḥ śaivaḥ loke vaiṣṇavaḥ* ("inwardly a Shakta, outwardly a Shaiva, in public life a Vaishnava"). Because liberation arises solely from Self-knowledge (*ātmajñāna*) and equanimity (*sarvasama*), mechanical vows (*vrata*) and rigid regulations (*niyama*) are rejected as non-liberating. The closing *phalaśruti* promises *ājñāsiddhi* (efficacy of speech and command) and celestial bliss (*nandana-vana*) to the teacher who recites these aphorisms at dawn.
+The line about awareness of unity has no explicit verb. The translation takes *ā mantrasiddheḥ*, “until mastery of the mantra,” with the following injunction. The word *mada* can mean both intoxication and pride. The instruction about talking to a *paśu*, literally an animal, uses the Kaula term for someone outside the initiation.
+
+The distinction between private devotion, outward observance and conduct in society explains how a practitioner can keep the teaching secret and still pass it on. The final verse leaves the object of comparison in *jyeṣṭham*, “elder” or “superior,” unstated. Nandana is the celestial pleasure grove.
 
 ## 1.4
 

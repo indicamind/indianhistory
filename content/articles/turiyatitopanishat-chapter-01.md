@@ -14,7 +14,7 @@ tags:
 textSourceHash: "55cfb84265386504c512916f2d50797e0cb95f30a71e4ed7d65b4462e4124deb"
 ---
 
-The Turiyatita Avadhuta Upanishad (*Turīyātītopaniṣat*) is a classical *Saṃnyāsa* Upaniṣad affiliated with the *Śukla Yajurveda* and numbered sixty-fourth in the 108-text *Muktika* canon. Cast as a dialogue between Pitāmaha (Brahmā) and his father Ādi-Nārāyaṇa, it describes the rarest and most radical summit of renunciation: the *turīyātīta-avadhūta*, who stands "beyond even the fourth state" (*turīya*) of witnessing consciousness.
+Brahmā asks his father Ādi-Nārāyaṇa how to recognize a renunciant who has gone beyond the fourth state of consciousness. Nārāyaṇa traces the passage through four orders of ascetics and describes the life of the *avadhūta*, who has given up even the outward marks of renunciation. This Upaniṣad belongs to the Śukla Yajurveda and appears in the Muktikā list under the title *Turīyātīta*. [1]
 
 Ascending sequentially through the four recognized grades of renunciant—*kuṭīcaka*, *bahūdaka*, *haṃsa*, and *paramahaṃsa*—such a sage discards staff, water-pot, waistband, loincloth, torn garments, and all sectarian marks (*ūrdhvapuṇḍra*, shaving, Vedic and worldly conventions), eats minimally by the "cow-mode" (*govṛtti*, without hands or greed), wanders silently like a child, madman, or spirit, and finally casts off the body wholly absorbed in the *Praṇava* (*Oṃ*). In this Sanskrit Wikisource edition, Chapter 1 comprises eight entries (`1.1` through `1.8`). [1]
 
@@ -26,7 +26,7 @@ Turīyātīta Upaniṣad.
 
 ### Explanation
 
-This opening header titles the text *Turīyātītopaniṣat* (known in the *Muktika* list as the *Turīyātīta Avadhūta Upaniṣad*).
+The title joins *turīya*, “fourth,” to *atīta*, “gone beyond.” Brahmā asks about the people to whom this description applies in 1.6.
 
 ## 1.2
 
@@ -42,11 +42,11 @@ This opening benedictory stanza (*maṅgalācaraṇa*) affirms that the Reality 
 
 ### Meaning
 
-The *turīyātīta-saṃnyāsa-parivrāj* is the rosary of *akṣa* beads, the unmanifest single syllable (*Oṃ*), the full [Goddess/Reality], the *Sūryākṣī* (sun-eyed), and the spiritual water-pot (*adhyātma-kuṇḍikā*).
+Turīyātīta, Saṃnyāsa, Parivrāj, Akṣamālikā, Avyakta, Ekākṣara, Pūrṇā, Sūrya, Akṣi, Adhyātma and Kuṇḍikā.
 
 ### Explanation
 
-This second invocatory verse (echoing Upaniṣadbrahmayogin-style *dhyāna* verses) equates the *turīyātīta* renunciant's own being with all sacred emblems—rosary, *Ekākṣara*, and spiritual *kuṇḍikā*.
+These are eleven titles in the list of Upaniṣads recited in the [Muktikā Upaniṣad](/scriptures/muktikopanishat/1?lang=en#verse-1-42). The same verse appears there as stanza 36, between two other groups of titles. *Parivrāj* abbreviates *Paramahaṃsaparivrājaka* and *Pūrṇā* stands for *Annapūrṇā*. The vowels at the boundaries of *Sūrya*, *Akṣi* and *Adhyātma* run together in recitation.
 
 ## 1.4
 

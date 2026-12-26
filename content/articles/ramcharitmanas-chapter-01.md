@@ -849,11 +849,11 @@ Having completed the static lake metaphor, Tulsīdās lets the Mānasa lake over
 
 ### Meaning
 
-The threefold assembly of listeners—villages, towns, and cities—resides along both banks, and the incomparable assembly of saints is Ayodhyā, the root of all auspiciousness.
+The three groups of listeners are the settlements, villages and towns on both banks. The gathering of saints is peerless Ayodhyā, the root of every blessing.
 
 ### Explanation
 
-The "threefold assembly" (*tribidha samāja*) refers to superior, middling, and ordinary listeners, or people dwelling in hamlets, towns, and cities along the banks of the poetic Sarayū.
+The people who listen to the story give the river its inhabited banks. Among all these settlements Tulsīdās singles out Ayodhyā for the company of the saints.
 
 ## 1.82
 
@@ -879,11 +879,15 @@ The *Bālakāṇḍa* episodes of Ayodhyā's court and royal children populate t
 
 ### Meaning
 
-The lovely story of Sītā's *svayaṃvara* is the beauty spread over that fair river. The many clever questions about the river-boat and the boatman's [Kevaṭa's] wise, skillful replies, and the mutual conversation on hearing them, shine like a company of travelers along that stream. The wrath of Bhṛgunātha [Paraśurāma] is the fierce current, and Rāma's noble words are the well-built *ghāṭs* [river steps]. The joy at the wedding of Rāma and his brothers is that auspicious high tide bringing happiness to all; those who feel delight and thrill as they speak and hear it are the fortunate souls bathing in gladness. The auspicious preparations for Rāma's coronation are like crowds gathering for a sacred festival day; and the crooked counsel of Kaikeyī is the green moss (*kāī*), as a result of which came intense calamity.
+The lovely story of Sītā choosing her husband spreads its beauty over the river. The many clever questions are boats on the river. The discerning answers are skilled boatmen. Those who listen and retell the story to one another make a fine company of travellers on the stream.
+
+The fury of Paraśurāma, lord of the Bhṛgus, is the fierce current. Rāma’s noble words are the firmly built landing steps. The rejoicing at the wedding of Rāma and his younger brothers is the auspicious swell of the river that delights everyone. Those who thrill with joy as they tell and hear the story are fortunate bathers, glad at heart.
+
+The preparations for Rāma’s consecration are like crowds gathering on a festival day. Then the weed of Kaikeyī’s misguided thinking fell into the water and brought great misfortune.
 
 ### Explanation
 
-Tulsīdās maps major episodes across the entire epic—the Janakpur *svayaṃvara*, Paraśurāma's confrontation, Kevaṭa's boat dialogue in *Ayodhyākāṇḍa*, and Kaikeyī's intrigue—onto features of the river, cleverly punning on *kāī* (moss) and *Kaikeyī*.
+Questions and answers carry listeners across the river. In the encounter with Paraśurāma, the current is dangerous. Rāma’s reply gives the listeners a firm place to stand. The image changes again when Kaikeyī intervenes in the preparations for the coronation.
 
 ## 1.85
 
@@ -950,11 +954,11 @@ The narrative opens at Prayāga during the annual Māgha Melā (when the sun ent
 
 ### Meaning
 
-They expound the formless Brahman, the laws of *dharma*, and the classification of philosophical principles; and they speak of devotion to the Lord joined with spiritual knowledge and detachment.
+They describe the incomparable Brahman, the rules of dharma and the distinctions among the fundamental principles. They speak of devotion to the Lord joined with knowledge and detachment.
 
 ### Explanation
 
-The sages gathered at Prayāga represent the harmony of *jñāna* (knowledge of Brahman), *dharma*, *vairāgya* (detachment), and *bhakti* (devotion).
+The sages bathe together at Prayāga and talk about what they have studied. The word printed *nirūpama* can mean “incomparable.” A reading *nirūpana*, “exposition,” would make the exposition of Brahman one of the subjects they discuss.
 
 ## 1.92
 
@@ -990,12 +994,11 @@ Bharadvāja states the core riddle that drives the first dialogue: how can the h
 
 ### Meaning
 
-"Lord, is it that very Rāma, or some other whom the destroyer of Tripura [Śiva] repeats? You are an abode of truth and omniscient; reflect with discernment and tell me."
+“Lord, is it this same Rāma whose name Śiva, the destroyer of the three cities, repeats, or is it someone else? You know all things and truth dwells in you. Consider the distinction and tell me.”
 
 ### Explanation
 
-Bharadvāja puts the question squarely: is Daśaratha's son the Supreme Brahman, or is Śiva meditating on a distinct transcendent Rāma?
-
+Bharadvāja has described a prince who suffered when his wife was taken from him. He asks whether this prince is the very Rāma on whom Śiva meditates.
 
 ## 1.96
 

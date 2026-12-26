@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — From Valmiki’s First Verse to the Hermitage of Gautama"
-excerpt: "Kusha and Lava sing of Rama’s first journey with Vishvamitra. The brothers hear how the Ganga came down to earth, cross the river and reach the hermitage where Ahalya waits unseen."
+title: "Valmiki Ramayana — From Valmiki’s First Verse to Vishvamitra’s Duel with Vasishtha"
+excerpt: "Kusha and Lava sing of Rama’s first journey with Vishvamitra. In Mithila, Shatananda tells Rama how a king’s quarrel over the cow Shabala led him to seek the rank of a Brahmin."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 1499
+publishedThroughVerse: 1697
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
@@ -28,7 +28,9 @@ Kushanabha’s daughters marry Brahmadatta. Vishvamitra traces his own descent f
 
 Vishvamitra tells how King Sagara’s sixty thousand sons searched for a stolen sacrificial horse and died at the hands of Kapila. Their nephew Anshuman found the horse and learnt that only the water of the Ganga could bring his uncles to heaven. Two generations later Bhagiratha asks Brahma to grant him that water. Brahma tells him that only Shiva can bear the fall of the river. [1]
 
-Shiva receives the Ganga on his head, and Bhagiratha leads her to the ashes of Sagara’s sons. Across the river, on the way to Vishala, Vishvamitra tells of the churning of the ocean, the struggle between the sons of Diti and Aditi and the birth of the Maruts. Near Mithila, Rama asks why Gautama’s hermitage stands empty. The sage tells him what happened to Indra and Ahalya there. This translation covers Bala Kanda 1.1.1–1.48.34, entries 1.1–1.1499 in this reader. [1]
+Shiva receives the Ganga on his head, and Bhagiratha leads her to the ashes of Sagara’s sons. Across the river, on the way to Vishala, Vishvamitra tells of the churning of the ocean, the struggle between the sons of Diti and Aditi and the birth of the Maruts. Near Mithila, Rama asks why Gautama’s hermitage stands empty. The sage tells him what happened to Indra and Ahalya there. [1]
+
+Ahalya welcomes the princes and is reunited with Gautama. At Janaka’s sacrifice in Mithila, their son Shatananda asks about the reunion and tells Rama the story of his guide. As a king, Vishvamitra tried to take the wish-granting cow Shabala from Vasishtha. After losing his army and a hundred sons, he won divine weapons from Shiva. Vasishtha met them all with a single staff. This translation covers Bala Kanda 1.1.1–1.56.24, entries 1.1–1.1697 in this reader. [1]
 
 ## 1.1
 
@@ -15020,7 +15022,1987 @@ Gautama gives Ahalya a part in her own release. The act he specifies is *atithya
 
 The story returns to the place before Rama. Gautama has withdrawn to the mountains while Ahalya remains unseen in the hermitage.
 
+## 1.1500
+
+### Meaning
+
+“Then Shakra, deprived of his testicles, fear in his eyes, spoke to the gods headed by Agni and to the Siddhas, Gandharvas and Charanas.
+
+### Explanation
+
+The word *aphala* carries on the play on fruit in Gautama’s curse. The king of the gods now appeals to the other gods for help.
+
+## 1.1501
+
+### Meaning
+
+“‘By stirring the great Gautama to anger I have interrupted his austerities. In doing so I have carried out this task for the gods.
+
+### Explanation
+
+Indra gives his own account of his purpose. He claims that provoking the sage to anger was a service to the gods.
+
+## 1.1502
+
+### Meaning
+
+“‘In his anger he deprived me of my testicles and cast her off. By provoking him to utter that great curse I have robbed him of the power of his austerities.
+
+### Explanation
+
+Indra’s argument rests on the expenditure of *tapas*. He says that the very act of pronouncing the curse cost Gautama his accumulated power.
+
+## 1.1503
+
+### Meaning
+
+“‘So, foremost of gods, all of you with your companies of seers and Charanas, give me back my testicles. I did the gods’ work.’
+
+### Explanation
+
+The word *saphala*, with fruit, answers *aphala*, without fruit, at the beginning of Indra’s speech. His request is for the loss to be made good.
+
+## 1.1504
+
+### Meaning
+
+“At the words of the lord of a hundred sacrifices, the gods with Agni at their head and all the hosts of Maruts went to the deified ancestors and said,
+
+### Explanation
+
+Shatakratu is Indra. The gods take his plea to the Pitris, the ancestors who receive offerings from the living.
+
+## 1.1505
+
+### Meaning
+
+“‘This ram has testicles. Shakra has been deprived of his. Take the ram’s two testicles and give them to Shakra at once.
+
+### Explanation
+
+The direct term *vrishana* makes explicit what Indra called fruit. The gods propose a ram as the source of the replacement.
+
+## 1.1506
+
+### Meaning
+
+“‘The castrated ram will give you the greatest satisfaction. And to the men who offer such rams for your pleasure you will give abundant and unfailing fruit.’
+
+### Explanation
+
+The word *phala* now also means the reward of an offering. A ram without its “fruit” brings lasting fruit to the donor.
+
+## 1.1507
+
+### Meaning
+
+“Hearing Agni’s words, the assembled ancestors tore out the ram’s testicles and fitted them to the thousand-eyed god.
+
+### Explanation
+
+Agni is identified as the speaker for the gods. The ancestors carry out the proposal themselves.
+
+## 1.1508
+
+### Meaning
+
+“From that time on, descendant of Kakutstha, the assembled ancestors have eaten castrated rams and bestowed the fruits of the offering on the donors.
+
+### Explanation
+
+The closing words about the fruit are compressed here. The promise to the men who give the rams in 1.1506 supplies the reference to the donors.
+
+## 1.1509
+
+### Meaning
+
+“And from that time on, Rama, Indra has had the testicles of a ram, through the might and austerity of the great Gautama.
+
+### Explanation
+
+The two consequences are dated from the same moment, the ancestors’ acceptance of the castrated ram and Indra’s changed body.
+
+## 1.1510
+
+### Meaning
+
+“Come then, radiant prince, to the hermitage of the man of holy deeds. Deliver the blessed Ahalya, beautiful as a goddess.”
+
+### Explanation
+
+Vishvamitra turns from the history of the curse to Rama’s part in ending it. Gautama had named Rama in his words to Ahalya.
+
+## 1.1511
+
+### Meaning
+
+At Vishvamitra’s words Rama and Lakshmana entered the hermitage with the sage leading the way.
+
+### Explanation
+
+Rama has seen the hermitage from outside. Only now does he enter the place that seemed to have no one living in it.
+
+## 1.1512
+
+### Meaning
+
+There Rama saw the blessed woman, her radiance kindled by austerity. Even the worlds with their gods and Asuras gathered together could hardly bear to look at her.
+
+### Explanation
+
+The long years of penance have made Ahalya brilliant. The next comparisons bring out how difficult it is to look directly at her.
+
+## 1.1513
+
+### Meaning
+
+She seemed a heavenly vision wrought with care by the Creator’s art, a blazing tongue of flame wrapped in smoke,
+
+### Explanation
+
+The first image attributes her beauty to the Creator’s deliberate care. The second lets the fire show through a veil of smoke.
+
+## 1.1514
+
+### Meaning
+
+the light of the full moon veiled in mist and cloud, the dazzling light of the sun in the midst of the waters, too intense to face.
+
+### Explanation
+
+The moon is hard to see because of the veil before it. The light on the water is hard to see because of its own brilliance.
+
+## 1.1515
+
+### Meaning
+
+Gautama’s words had kept her beyond the sight of all three worlds until she should see Rama.
+
+### Explanation
+
+The curse fixed the limit of Ahalya’s invisibility at the meeting with Rama. The word *darshana*, sight, joins the two halves of the account.
+
+## 1.1516
+
+### Meaning
+
+With the curse at an end she came into their sight. The two sons of Raghu joyfully clasped her feet.
+
+### Explanation
+
+The first act of the brothers on seeing Ahalya is the respectful greeting due to an elder.
+
+## 1.1517
+
+### Meaning
+
+Remembering Gautama’s words, she received the two brothers with full attention. She gave them water for their feet, the offering of honour and the courtesies of a host. Rama accepted in the prescribed manner.
+
+### Explanation
+
+The hospitality Gautama required of her in 1.1498 takes concrete form in the *padya*, water for the feet, and the *arghya*, an offering of welcome.
+
+## 1.1518
+
+### Meaning
+
+A great rain of flowers fell to the sound of heavenly drums. The Gandharvas and Apsaras held a great celebration.
+
+### Explanation
+
+The welcome offered inside the hermitage is answered by flowers and music from the gods.
+
+## 1.1519
+
+### Meaning
+
+“Well done! Well done!” the gods cried in honour of Ahalya, her body purified by the power of austerity, obedient to Gautama’s will.
+
+### Explanation
+
+The praise is addressed to Ahalya herself. The account names both the force of her penance and her observance of Gautama’s instructions.
+
+## 1.1520
+
+### Meaning
+
+Gautama too was happy, reunited with Ahalya. The radiant sage, mighty in austerity, honoured Rama according to custom and resumed his penance.
+
+### Explanation
+
+The expression *Ahalya sahita*, together with Ahalya, repeats the description of Gautama’s life before the curse in 1.1482.
+
+## 1.1521
+
+### Meaning
+
+Rama received the highest honours in due form from the great sage Gautama and went on to Mithila.
+
+### Explanation
+
+Gautama has now received the prince in person. The travellers can leave the grove outside Janaka’s city and continue to the sacrifice.
+
+## 1.1522
+
+### Meaning
+
+Then Rama and Sumitra’s son went northeast with Vishvamitra at their head and reached the sacrificial enclosure.
+
+### Explanation
+
+The journey from Siddhashrama has brought them to the place where Janaka is conducting the sacrifice that the seers announced in 1.1007.
+
+## 1.1523
+
+### Meaning
+
+With Lakshmana beside him Rama said to that tiger among sages, “How splendidly the great Janaka has provided for his sacrifice!
+
+### Explanation
+
+The word *samriddhi* suggests abundance and success. Rama measures the scale of the preparations by the people and vehicles he sees.
+
+## 1.1524
+
+### Meaning
+
+“There are many thousands of Brahmins here, blessed one, men from many lands distinguished for their study of the Vedas.
+
+### Explanation
+
+Rama notices both the distance people have travelled and the learning of those who have gathered for the rite.
+
+## 1.1525
+
+### Meaning
+
+“And look at the camps of the seers, crowded with hundreds of carts. Please choose a place for us to stay, Brahmin.”
+
+### Explanation
+
+The travellers from Siddhashrama had about a hundred carts of their own. Their teacher must now find space among the other camps.
+
+## 1.1526
+
+### Meaning
+
+At Rama’s request the great sage Vishvamitra made camp in a secluded spot with water at hand.
+
+### Explanation
+
+The two practical features of the site are its separation from the crowd and its supply of water.
+
+## 1.1527
+
+### Meaning
+
+When the king heard that Vishvamitra had arrived, he put his blameless household priest Shatananda at the head of the party
+
+### Explanation
+
+Shatananda’s office as *purohita* gives him the leading place in the reception. His family connection with the travellers’ last stop will soon emerge.
+
+## 1.1528
+
+### Meaning
+
+and hurried out respectfully to meet him. The noble officiating priests came too. The king quickly took up the offering of welcome
+
+### Explanation
+
+The king’s own priest and the priests engaged for the sacrifice are distinguished here as the *purohita* and the *ritvijas*.
+
+## 1.1529
+
+### Meaning
+
+and presented it to Vishvamitra with due observance of dharma. Having accepted this honour from the great Janaka,
+
+### Explanation
+
+The word *dharma* is used twice of the presentation. The king gives the welcome prescribed by custom in the manner custom requires.
+
+## 1.1530
+
+### Meaning
+
+the sage asked after the king’s welfare and whether the sacrifice was proceeding free of trouble. He enquired too after the sages, their teachers and the priests,
+
+### Explanation
+
+The question about the health of the king has a counterpart in the question about the sound progress of his undertaking.
+
+## 1.1531
+
+### Meaning
+
+and greeted all the seers joyfully, each as was fitting. Then the king joined his palms and spoke to the foremost of sages.
+
+### Explanation
+
+After the exchange of enquiries Janaka invites Vishvamitra to take his place among the other seers.
+
+## 1.1532
+
+### Meaning
+
+“May the venerable one take his seat with these excellent sages.” At Janaka’s words the great sage sat down.
+
+### Explanation
+
+The king speaks of his guest in the third person as a mark of respect. The invitation places the visiting sage in the assembly.
+
+## 1.1533
+
+### Meaning
+
+The household priest, the officiating priests and the king with his ministers took their places. With everyone seated around him in the proper order,
+
+### Explanation
+
+The assembly includes both the officers of the rite and the ministers of state. Their seats follow the order of rank.
+
+## 1.1534
+
+### Meaning
+
+the king looked about him and said to Vishvamitra, “Today the gods have made all my preparations for the sacrifice bear fruit.
+
+### Explanation
+
+Janaka uses the same phrase for the abundance of the sacrifice that Rama used on first seeing the enclosure. He credits the gods for its success.
+
+## 1.1535
+
+### Meaning
+
+“Today, at the sight of you, my lord, I have received the fruit of the sacrifice. I am blessed. I have been shown great favour, foremost of sages,
+
+### Explanation
+
+The rites have yet to end, but Janaka counts the opportunity to see Vishvamitra as the reward he sought from them.
+
+## 1.1536
+
+### Meaning
+
+for you have come with the sages to my place of sacrifice, Brahmin. The wise say the consecration lasts twelve days, Brahmarshi.
+
+### Explanation
+
+The words *dvadasha* and *aham* belong together here as *dvadashaham*, a period of twelve days. The second part refers to days.
+
+## 1.1537
+
+### Meaning
+
+“Then, Kaushika, you will see the gods who come for their shares.” Having spoken thus to the tiger among sages, his face bright with pleasure,
+
+### Explanation
+
+The gods are expected as recipients of portions of the offering. Janaka now turns from the prospect of their arrival to the guests before him.
+
+## 1.1538
+
+### Meaning
+
+the king, composed and with joined palms, put a further question to him. “May you prosper! These two princes are a match for the gods in valour.
+
+### Explanation
+
+The king of Vishala began his own enquiry with the same words in 1.1467. Both hosts are struck by the appearance of the two princes.
+
+## 1.1539
+
+### Meaning
+
+“These heroes have the gait of elephants and resemble a tiger and a bull. Their eyes are wide as lotus petals. They carry swords, quivers and bows. Just come into youth, they are as handsome as the twin Ashvins.
+
+### Explanation
+
+The comparison of the brothers’ gait varies slightly from Sumati’s. Janaka speaks of elephants where Sumati named an elephant and a lion.
+
+## 1.1540
+
+### Meaning
+
+“They seem two immortals come down to earth from heaven of their own accord. How have they come here on foot, sage? What is their purpose? Whose are they?
+
+### Explanation
+
+The question places the brothers’ celestial appearance beside the plain fact that they have travelled to Mithila on foot.
+
+## 1.1541
+
+### Meaning
+
+“Whose sons are these two heroes bearing such splendid weapons, great sage? They adorn this country as the moon and sun adorn the sky.
+
+### Explanation
+
+The short question “Whose?” is now made precise. Janaka wants to know the father of the two young men.
+
+## 1.1542
+
+### Meaning
+
+“They resemble each other in stature, expression and movement. These heroes still wear the sidelocks of youth. I want to hear the true story.”
+
+### Explanation
+
+The term *kakapaksha*, crow’s wing, describes the locks worn at the sides of the head by boys. The hairstyle is another sign of their age.
+
+## 1.1543
+
+### Meaning
+
+Hearing the great Janaka’s words, the sage of immeasurable spirit told him that the two were sons of Dasharatha.
+
+### Explanation
+
+Vishvamitra begins with the answer to the king’s direct question about their father. The rest of his answer follows the stages of the journey.
+
+## 1.1544
+
+### Meaning
+
+He told of their stay at Siddhashrama and the killing of the Rakshasas, their untroubled journey here and their visit to Vishala,
+
+### Explanation
+
+The first two events also formed the reply to Sumati. The account now includes their stay with that king.
+
+## 1.1545
+
+### Meaning
+
+their sight of Ahalya and their meeting with Gautama, and how they had come to learn about the great bow.
+
+### Explanation
+
+The meeting at the hermitage has particular importance for Janaka’s priest. The bow is the treasure the seers offered to show Rama when they left Siddhashrama.
+
+## 1.1546
+
+### Meaning
+
+When he had related all this to the noble Janaka, the radiant sage Vishvamitra fell silent.
+
+### Explanation
+
+The close of the sage’s report leaves a pause in which another member of the assembly can ask about Ahalya.
+
+## 1.1547
+
+### Meaning
+
+When Shatananda, a radiant man of great austerity, heard these words of wise Vishvamitra, the hair on his body stood on end.
+
+### Explanation
+
+The priest who led the king’s welcome reacts to the news of Gautama and Ahalya. His delight is first visible in his body.
+
+## 1.1548
+
+### Meaning
+
+He was Gautama’s eldest son, bright with the power of his penance. The mere sight of Rama filled him with wonder.
+
+### Explanation
+
+Gautama’s son is looking at the prince whose arrival his father had foretold when he cursed Ahalya.
+
+## 1.1549
+
+### Meaning
+
+Seeing the two princes seated there at ease, Shatananda spoke to the foremost of sages, Vishvamitra.
+
+### Explanation
+
+The brothers are both present, but the priest addresses his questions about their visit to their teacher.
+
+## 1.1550
+
+### Meaning
+
+“Tiger among sages, did you show the prince my illustrious mother, who had undertaken so long a penance?
+
+### Explanation
+
+The first question concerns the very sight of Ahalya. Gautama had decreed that she should remain invisible until Rama came.
+
+## 1.1551
+
+### Meaning
+
+“Radiant sage, did my illustrious mother honour Rama with the produce of the forest, as befits one worthy of the homage of all living beings?
+
+### Explanation
+
+The word *vanyaih* points to what Ahalya could gather in the forest for a guest. Hospitality was the act Gautama had required of her.
+
+## 1.1552
+
+### Meaning
+
+“Great sage, was Rama told just what happened long ago, how fate brought my mother to do wrong?
+
+### Explanation
+
+Shatananda asks about the account given to Rama. The word *daivena* introduces the role of fate in the son’s description of his mother’s act.
+
+## 1.1553
+
+### Meaning
+
+“Kaushika, may you prosper! After seeing Rama did my mother rejoin my father, best of sages?
+
+### Explanation
+
+Shatananda calls Gautama his *guru*, a word that expresses the authority of both father and teacher. He asks whether the separation of his parents has ended.
+
+## 1.1554
+
+### Meaning
+
+“Son of Kushika, did my father honour Rama? Has this radiant prince come here after receiving that great man’s homage?
+
+### Explanation
+
+The question echoes the last event before the travellers left the hermitage. Gautama himself paid the departing guest the honours due to him.
+
+## 1.1555
+
+### Meaning
+
+“And, son of Kushika, did Rama, now here with us, salute my father with a tranquil mind after being honoured by him?”
+
+### Explanation
+
+The last question completes the exchange of respect. It is now the guest’s greeting to Gautama that the son wants to hear about.
+
+## 1.1556
+
+### Meaning
+
+The great sage Vishvamitra heard him out. Skilled in speech, he answered Shatananda, himself an accomplished speaker.
+
+### Explanation
+
+The repeated word *vakya*, speech, gives each participant a share in the praise of good speaking.
+
+## 1.1557
+
+### Meaning
+
+“Nothing was left undone, best of sages. I have done what was required. The wife is reunited with the sage, as Renuka was with the descendant of Bhrigu.”
+
+### Explanation
+
+Vishvamitra answers all the questions with one assurance. The comparison recalls Renuka and her husband Jamadagni of Bhrigu’s line.
+
+## 1.1558
+
+### Meaning
+
+When the radiant Shatananda heard the wise Vishvamitra’s answer, he turned to Rama and spoke.
+
+### Explanation
+
+The news of his parents’ reunion puts an end to the priest’s questions. He now welcomes the man who made it possible.
+
+## 1.1559
+
+### Meaning
+
+“Welcome, best of men! By good fortune, descendant of Raghu, you have come with the invincible seer Vishvamitra leading the way.
+
+### Explanation
+
+The priest’s greeting to Rama begins an account of Rama’s guide. A different speaker will now tell the history of Vishvamitra.
+
+## 1.1560
+
+### Meaning
+
+“Radiant Vishvamitra, whose deeds are beyond imagining, has become a Brahmarshi through austerity. His splendour is boundless. You know him as the highest refuge.
+
+### Explanation
+
+This reading gives *vedmya*, apparently for *vedmi*, I know, beside *vetsi*, you know. The translation follows the second, in keeping with the address to Rama.
+
+## 1.1561
+
+### Meaning
+
+“Rama, no one else on earth is more fortunate than you. Your guardian is the son of Kushika, who has practised great austerities.
+
+### Explanation
+
+The family name recalls Vishvamitra’s account of his descent from Kusha. Shatananda now promises to explain how that king came by his ascetic power.
+
+## 1.1562
+
+### Meaning
+
+“Listen as I tell you of the great Kaushika. Hear the true account of his power as I relate it to the best of my ability.
+
+### Explanation
+
+The phrase *yatha balam* can refer to the speaker’s ability or to the strength of the man he describes. Shatananda undertakes to tell the story faithfully.
+
+## 1.1563
+
+### Meaning
+
+“For a long time this righteous man was a king, a conqueror of his enemies. He knew dharma, had mastered his studies and delighted in the welfare of his subjects.
+
+### Explanation
+
+The speaker points to the sage sitting before them as he describes the man’s earlier life as a ruler.
+
+## 1.1564
+
+### Meaning
+
+“There was a king named Kusha, son of Prajapati. Kusha’s son was the mighty and righteous Kushanabha.
+
+### Explanation
+
+Shatananda begins with the same founder named in the story of the hundred daughters. Here Kusha’s father bears the title Prajapati, lord of creatures.
+
+## 1.1565
+
+### Meaning
+
+“Kushanabha’s son was famed as Gadhi. Gadhi’s son is this radiant Vishvamitra, the great sage.
+
+### Explanation
+
+In two verses the priest has traced the descent through four generations, from Kusha to the guest at Janaka’s sacrifice.
+
+## 1.1566
+
+### Meaning
+
+“The mighty Vishvamitra protected the earth. For many thousands of years he ruled as king.
+
+### Explanation
+
+The first word for kingship here describes its protective function. Kusha’s instruction to his sons in 1.1029 was to take up that duty.
+
+## 1.1567
+
+### Meaning
+
+“Once, that radiant king mustered his forces and set out on a circuit of the earth, surrounded by a whole akshauhini of troops.
+
+### Explanation
+
+An *akshauhini* is a large army formation comprising chariots, elephants, cavalry and infantry. Its size will test the resources of his host.
+
+## 1.1568
+
+### Meaning
+
+“The king travelled through cities and countries, past rivers and mountains and from hermitage to hermitage. In the course of his travels he came
+
+### Explanation
+
+The circuit includes the settlements of ascetics as well as the lands under royal government. One such visit will change the king’s life.
+
+## 1.1569
+
+### Meaning
+
+to the hermitage of Vasishtha. There were many kinds of flowers, vines and trees. Herds of wild animals of every sort thronged the place, frequented by Siddhas and Charanas.
+
+### Explanation
+
+The first glimpse of Vasishtha’s hermitage takes in its plants, its animals and the celestial beings who visit it.
+
+## 1.1570
+
+### Meaning
+
+“Gods, Danavas, Gandharvas and Kinnaras lent it beauty. Gentle deer abounded there and groups of Brahmins resorted to it.
+
+### Explanation
+
+The deer are described as quiet and untroubled. The word *dvija*, twice-born, here refers to the people who frequent the religious settlement.
+
+## 1.1571
+
+### Meaning
+
+“It was full of companies of Brahmarshis and visited by hosts of divine seers. Great souls, brilliant as fire, perfected by their practice of austerity,
+
+### Explanation
+
+The two titles distinguish Brahmin seers from the seers of the gods. Their radiance is the visible sign of their practice.
+
+## 1.1572
+
+### Meaning
+
+thronged that splendid place at all times, noble men like Brahma himself. Some lived on water, some on air, others on withered leaves.
+
+### Explanation
+
+The description moves from the stature of the ascetics to the differing disciplines they follow in taking food.
+
+## 1.1573
+
+### Meaning
+
+“There were seers who ate fruit and roots, disciplined men who had conquered their faults and mastered their senses. There were Valakhilyas devoted to recitation and offerings in the fire,
+
+### Explanation
+
+The opening description is printed twice with *yad va*, “or else,” between the two versions. One has the words joined and the other separates them. The meaning is given once.
+
+## 1.1574
+
+### Meaning
+
+and other ascetics of the Vaikhanasa order. Best of victors, mighty Vishvamitra saw Vasishtha’s hermitage graced by them on every side, like another world of Brahma.
+
+### Explanation
+
+The comparison gathers the long list of inhabitants into a single image. The king has entered a place on earth that seems a second Brahmaloka.
+
+## 1.1575
+
+### Meaning
+
+“At the sight of Vasishtha, best of those who recite sacred prayers, the mighty hero Vishvamitra rejoiced and bowed to him in humility.
+
+### Explanation
+
+Shatananda’s account has brought the king face to face with the master of the hermitage. Their meeting begins with mutual courtesy.
+
+## 1.1576
+
+### Meaning
+
+“‘Welcome to you!’ said the noble Vasishtha. The venerable sage showed him to a seat.
+
+### Explanation
+
+Providing a seat follows the spoken welcome. The host next offers the king what the hermitage ordinarily provides.
+
+## 1.1577
+
+### Meaning
+
+“When wise Vishvamitra was seated, the foremost of sages brought him fruit and roots according to custom.
+
+### Explanation
+
+The king receives the food that some of the hermits themselves live on, as described in 1.1573.
+
+## 1.1578
+
+### Meaning
+
+“Having accepted this honour from Vasishtha, the best of kings asked whether all was well with the sage’s austerities, his offerings in the fire and his pupils.
+
+### Explanation
+
+The guest enquires after the work and the people in his host’s care. The words *agni hotra* name the regular offering in the sacred fire.
+
+## 1.1579
+
+### Meaning
+
+“Radiant Vishvamitra asked after the trees as well. Vasishtha told the foremost of kings that all was well on every hand.
+
+### Explanation
+
+The trees of the hermitage share in the king’s enquiry. Its range will be matched by the questions Vasishtha asks in return.
+
+## 1.1580
+
+### Meaning
+
+“Vasishtha, son of Brahma, mighty in austerity and foremost among those who recite prayers, asked King Vishvamitra as he sat at ease,
+
+### Explanation
+
+The sage’s questions turn from his own community to the kingdom. The guest has already been made comfortable.
+
+## 1.1581
+
+### Meaning
+
+“‘Are you well, king? Do you protect your subjects, righteous ruler, giving them joy through dharma and conducting yourself as a king should?
+
+### Explanation
+
+The question joins the people’s happiness with their protection. The verb *ranjayan* means giving pleasure or delight.
+
+## 1.1582
+
+### Meaning
+
+“‘Are your servants well provided for? Do they obey your commands? Have you overcome all your enemies, slayer of foes?
+
+### Explanation
+
+The paired words *subhrita* and *bhritya* connect a servant’s standing with the support the master gives him.
+
+## 1.1583
+
+### Meaning
+
+“‘Are your army, treasury and allies in good order, scourge of your enemies? Are your sons and grandsons well too, blameless tiger among men?’
+
+### Explanation
+
+The enquiry moves from the resources of the state to the future of the royal family. All share the same question about their welfare.
+
+## 1.1584
+
+### Meaning
+
+“The radiant King Vishvamitra replied to the courteous Vasishtha that all was well in every respect.
+
+### Explanation
+
+The king gives the same comprehensive answer Vasishtha gave him in 1.1579. The name Vasishtha appears twice in this reading.
+
+## 1.1585
+
+### Meaning
+
+“The two righteous men spent a long time in conversation. Filled with great joy, each took pleasure in the other’s company.
+
+### Explanation
+
+The repeated dual forms keep the two men together throughout the description of their talk.
+
+## 1.1586
+
+### Meaning
+
+“At the end of the conversation, delight of Raghu’s house, the venerable Vasishtha spoke to Vishvamitra with a smile.
+
+### Explanation
+
+The first welcome had been for the king. Vasishtha is now going to extend his hospitality to the army as well.
+
+## 1.1587
+
+### Meaning
+
+“‘Mighty one, I wish to entertain this army of yours and to offer you, whose power is beyond measure, the hospitality due to you. Accept it from me.
+
+### Explanation
+
+The words *bala*, army, and *mahabala*, mighty one, bring the size of the force and the strength of its commander into a single invitation.
+
+## 1.1588
+
+### Meaning
+
+“‘Please accept this honour at my hands. King, you are the foremost of guests and must be honoured with every care.’
+
+### Explanation
+
+Vasishtha makes the king’s rank as a guest his reason for going beyond the fruit and roots already offered.
+
+## 1.1589
+
+### Meaning
+
+“At Vasishtha’s words the wise King Vishvamitra replied, ‘Enough! You have already honoured me by your words,
+
+### Explanation
+
+The single word *kritam*, done or enough, introduces the king’s attempt to decline a further welcome. He begins to count the honours already received.
+
+## 1.1590
+
+### Meaning
+
+by the fruit and roots your hermitage provides, Lord, by water for my feet and water for sipping, and by the sight of you.
+
+### Explanation
+
+The two servings of water have separate uses. The guest washes his feet with one and ritually sips the other.
+
+## 1.1591
+
+### Meaning
+
+“‘Most wise one, I have been honoured in every way by one who himself deserves honour. I bow to you. I shall go now. Look on me with a friendly eye.’
+
+### Explanation
+
+The king asks for the sage’s goodwill as he seeks leave to depart. The exchange of honours seems complete to him.
+
+## 1.1592
+
+### Meaning
+
+“Yet as the king spoke, the righteous and generous Vasishtha pressed his invitation again and again.
+
+### Explanation
+
+The word *punah*, again, occurs three times. The sage persists even after the guest has announced his departure.
+
+## 1.1593
+
+### Meaning
+
+“‘Very well,’ the son of Gadhi replied to Vasishtha. ‘Let it be as you please, foremost of sages.’
+
+### Explanation
+
+The brief assent *badham* gives the host leave to proceed. The patronymic Gādheya identifies the king by his father Gadhi.
+
+## 1.1594
+
+### Meaning
+
+“Pleased with his reply, Vasishtha, foremost among those who recite prayers, called the spotted cow. He himself was free from every stain.
+
+### Explanation
+
+The Sanskrit places *kalmashi*, the spotted one, beside *dhuta kalmasha*, one who has shaken off stain. The first describes the cow’s hide and the second the sage’s purity.
+
+## 1.1595
+
+### Meaning
+
+“‘Come, come, Shabala! Hurry and listen to me. I have resolved to honour this royal seer and his army with a meal worthy of them. Arrange it for me.
+
+### Explanation
+
+The name Shabala means dappled. The sage entrusts the whole work of feeding his guests to the cow he has summoned.
+
+## 1.1596
+
+### Meaning
+
+“‘Heavenly cow who yields every wish, shower down for me whatever each man prizes most among the six tastes, according to his desire.
+
+### Explanation
+
+The six tastes are sweet, sour, salty, pungent, bitter and astringent. The repetition of *yasya* makes each guest’s preference count.
+
+## 1.1597
+
+### Meaning
+
+“‘Make a great store of every kind of food, with savoury broths, cooked dishes, drinks, things to lick and things to suck. Be quick, Shabala!’
+
+### Explanation
+
+The list moves from tastes to the ways in which food is taken. The verbs for licking and sucking refer to foods of different consistencies.
+
+## 1.1598
+
+### Meaning
+
+“At Vasishtha’s command, slayer of foes, Shabala, the cow who yields every wish, provided exactly what each guest desired.
+
+### Explanation
+
+The repetition of *yasya yasya*, for each and every one, matches Vasishtha’s order. The food is tailored to every guest in the army.
+
+## 1.1599
+
+### Meaning
+
+“There were stalks of sugar cane, honey, parched grain, maireya liquor and excellent fermented drinks, the finest beverages and delicacies of every kind.
+
+### Explanation
+
+Maireya is named separately among the fermented drinks. The word *laja* denotes grain that has been parched until it puffs up.
+
+## 1.1600
+
+### Meaning
+
+“There were heaps of steaming rice as high as mountains, choice dishes and soups and streams of curd.
+
+### Explanation
+
+The poet measures the scale of the meal with features of the landscape. The word *kulya* usually means a channel of flowing water.
+
+## 1.1601
+
+### Meaning
+
+“Thousands of vessels brimmed with juices of many delicious flavours, sweet confections and preparations of jaggery.
+
+### Explanation
+
+The text gives *ṣāḍaba* as an alternative name for a dish and *bhojanani*, foods, beside *bhajanani*, vessels. These readings vary the contents and the vessels in the description of the feast.
+
+## 1.1602
+
+### Meaning
+
+“Rama, the whole army of Vishvamitra was content. Vasishtha had fed it well, and the men were cheerful and well nourished.
+
+### Explanation
+
+The whole army appears first as one satisfied body and then as the individual men whose cheerfulness shows how well they have eaten.
+
+## 1.1603
+
+### Meaning
+
+“The royal seer Vishvamitra too was happy and well fed. The king was there with the foremost women of his household, his Brahmins and his family priest,
+
+### Explanation
+
+The king’s party includes the women of the inner apartments. The next verse completes the list of those who share the honours paid to him.
+
+## 1.1604
+
+### Meaning
+
+his officers, counsellors and servants. Honoured with them all and filled with delight, he said to Vasishtha,
+
+### Explanation
+
+The sequence of companions shows how far the welcome extends beyond the king himself. Vishvamitra now turns to the source of the abundance.
+
+## 1.1605
+
+### Meaning
+
+“‘Brahmin, you who deserve honour yourself have honoured me and entertained me well. Listen to what I have to say, master of speech.
+
+### Explanation
+
+The king echoes his earlier acknowledgement in 1.1591. This time the acknowledgement leads to an offer to buy the cow.
+
+## 1.1606
+
+### Meaning
+
+“‘Give me Shabala in exchange for a hundred thousand cows. She is a jewel, Lord, and the king takes the jewels.
+
+### Explanation
+
+Vishvamitra first names a price, then claims a king’s right over things of exceptional value. The word *ratna* lets him include the cow among royal treasures.
+
+## 1.1607
+
+### Meaning
+
+“‘So give me Shabala. By right she is mine, twice-born one.’ At these words the venerable Vasishtha, foremost of sages,
+
+### Explanation
+
+The phrase *dharmatah*, by right, is Vishvamitra’s statement of his claim. Vasishtha will explain the claims the cow’s service makes on him.
+
+## 1.1608
+
+### Meaning
+
+a man devoted to dharma, replied to King Vishvamitra, ‘For a hundred thousand cows, for hundreds of crores of cows,
+
+### Explanation
+
+Vasishtha begins his refusal by raising the number far beyond the king’s offer. A hundred crores alone would be a billion.
+
+## 1.1609
+
+### Meaning
+
+or for heaps of silver, king, I will not give you Shabala. Conqueror of foes, she must never be parted from me.
+
+### Explanation
+
+After the cattle and silver the sage speaks of the bond between himself and Shabala. He treats her separation as a matter of what is right.
+
+## 1.1610
+
+### Meaning
+
+“‘Shabala is mine for ever, as fame belongs to the man who has mastered himself. On her depend my offerings to the gods and to the ancestors, my very livelihood,
+
+### Explanation
+
+The pair *havya* and *kavya* distinguishes two recipients of the offerings. The same cow sustains the living household as well.
+
+## 1.1611
+
+### Meaning
+
+the Agnihotra, the bali offerings and the oblations in the fire, the cries of “Svaha!” and “Vashat!” and the various branches of sacred learning.
+
+### Explanation
+
+The list includes the material offerings, the ritual calls that accompany them and the learning required to conduct the rites.
+
+## 1.1612
+
+### Meaning
+
+“‘All this depends on her, royal seer, without a doubt. In truth she is everything I possess. She gives me contentment too.
+
+### Explanation
+
+The sage returns to the verb of dependence after the long list. He ends with the personal satisfaction Shabala gives him.
+
+## 1.1613
+
+### Meaning
+
+“‘For these many reasons, king, I will not give you Shabala.’ At this reply from Vasishtha, Vishvamitra spoke again,
+
+### Explanation
+
+Vasishtha has answered the king’s claim of right with the needs of his household and his rites. The king responds by changing the price.
+
+## 1.1614
+
+### Meaning
+
+that master of speech now far more insistent. ‘With girths and neck ornaments of gold, adorned with golden goads,
+
+### Explanation
+
+The king begins his new offer with the trappings of the elephants before naming the animals themselves.
+
+## 1.1615
+
+### Meaning
+
+I give you fourteen thousand elephants. And golden chariots, each drawn by four white horses,
+
+### Explanation
+
+The number of elephants combines four and ten as fourteen thousands. The chariots are counted separately in the next verse.
+
+## 1.1616
+
+### Meaning
+
+I give you eight hundred of them, hung with little bells. Keeper of vows, I give you a thousand and ten horses of great strength, bred in their native country and of noble stock.
+
+### Explanation
+
+The count of the horses reads “one thousand and ten.” The last ten can also be taken as ten further thousands. The chariots carry small bells called *kinkinis*.
+
+## 1.1617
+
+### Meaning
+
+“‘I give you a crore of cows in the prime of life, sorted according to their different colours. Give me Shabala.
+
+### Explanation
+
+A crore is ten million. The cattle in the second offer alone amount to a hundred times the number the king first proposed.
+
+## 1.1618
+
+### Meaning
+
+“‘Best of Brahmins, as many jewels and as much gold as you desire, I give you all of it. Give me Shabala.’
+
+### Explanation
+
+The king leaves the final sum for Vasishtha to set. His repeated demand for Shabala stays the same.
+
+## 1.1619
+
+### Meaning
+
+“To this offer of wise Vishvamitra the venerable sage replied, ‘Under no circumstances, king, will I give you Shabala.
+
+### Explanation
+
+The refusal answers the open offer with an equally unrestricted negative, *na kathanchana*, in no way whatever.
+
+## 1.1620
+
+### Meaning
+
+“‘She alone is my jewel. She alone is my wealth. She alone is all I have. She alone is my life.
+
+### Explanation
+
+Four clauses begin with *etad eva*, this alone. Vasishtha takes up the king’s word for a treasure and says how much the cow means to him.
+
+## 1.1621
+
+### Meaning
+
+“‘My new-moon and full-moon rites, my sacrifices with their full gifts to the priests and my many other observances, king, are all here in her.
+
+### Explanation
+
+The paired lunar observances are the regular offerings at the new moon and full moon. The *dakshina* is the fee or gift given to the officiating priests.
+
+## 1.1622
+
+### Meaning
+
+“‘All my rites have their root in her, king, without a doubt. Why go on talking? I will not give away the cow who yields whatever one desires.’
+
+### Explanation
+
+The image of a root brings the sage’s reasons together. He closes the discussion with the description of Shabala that explains the whole feast.
+
+## 1.1623
+
+### Meaning
+
+“When the sage Vasishtha refused to part with the wish-granting cow, Rama, Vishvamitra dragged Shabala away from him.
+
+### Explanation
+
+The animal for whom the king offered immense wealth is now taken by force. *Kamadhenu* describes her power to fulfil desires.
+
+## 1.1624
+
+### Meaning
+
+“As the great king led her away, Rama, Shabala wept. Worn down with grief, she thought,
+
+### Explanation
+
+The account turns to the cow’s own understanding of the seizure. She has yet to learn whether the sage consented to it.
+
+## 1.1625
+
+### Meaning
+
+“‘Has the great Vasishtha abandoned me, that the king’s men should be carrying me off in this misery and pain?
+
+### Explanation
+
+Shabala frames her removal as a question about her master’s loyalty. She knows only that the men have been allowed to take her.
+
+## 1.1626
+
+### Meaning
+
+“‘What wrong have I done that great seer of disciplined mind? How can a righteous man cast me off, innocent as I am, devoted to him and dear to him?’
+
+### Explanation
+
+Shabala names three grounds for her bewilderment, her innocence, her service to the sage and his affection for her.
+
+## 1.1627
+
+### Meaning
+
+“Thinking this and sighing again and again, she sped back to Vasishtha, the sage of supreme power.
+
+### Explanation
+
+The repetition of *punah*, again, marks her repeated sighs. She turns back to ask the sage himself.
+
+## 1.1628
+
+### Meaning
+
+“Slayer of foes, she shook off the servants by the hundred and sped like the wind to the feet of the great man.
+
+### Explanation
+
+The verse repeats the movement of her return, adding the numbers she broke free of and her position at the sage’s feet. The feminine pronoun printed before “servants” is out of place.
+
+## 1.1629
+
+### Meaning
+
+“Shabala stood before Vasishtha, weeping and crying out. Her voice rumbled like a cloud as she spoke.
+
+### Explanation
+
+The word for the sound of a cloud describes the force of her lowing. The narrator gives her appeal in direct speech.
+
+## 1.1630
+
+### Meaning
+
+“‘Lord, son of Brahma, have you abandoned me? Is that why the king’s soldiers are leading me away from you?’
+
+### Explanation
+
+Shabala puts to Vasishtha the first of the questions she asked herself on the road. The men she called servants are here identified as soldiers.
+
+## 1.1631
+
+### Meaning
+
+“The Brahmarshi answered her as she stood there, her heart burning with grief, distressed like a sister of his own.
+
+### Explanation
+
+The two words printed *sva sāram* appear to represent *svasāram*, sister. The comparison conveys the closeness of the animal to the sage.
+
+## 1.1632
+
+### Meaning
+
+“‘I am not casting you off, Shabala. You have done me no wrong. This powerful king is taking you away from me by force.
+
+### Explanation
+
+Vasishtha answers both of Shabala’s fears. Neither a decision of his nor an offence of hers accounts for what has happened.
+
+## 1.1633
+
+### Meaning
+
+“‘I have no force equal to his. Today above all the king is strong. He is a Kshatriya and the very lord of the earth.
+
+### Explanation
+
+Vasishtha is speaking of the armed force immediately available to a ruler. He points to the troops that surround the king.
+
+## 1.1634
+
+### Meaning
+
+“‘Here is a whole akshauhini, crowded with elephants, horses and chariots, thick with elephants and standards. That is what makes him stronger.’
+
+### Explanation
+
+The size of the host once mattered because Vasishtha wished to feed it. The same host now stands ready to enforce the king’s demand.
+
+## 1.1635
+
+### Meaning
+
+“When Vasishtha had spoken, Shabala, who understood speech, replied respectfully to the Brahmarshi of incomparable splendour.
+
+### Explanation
+
+The cow is credited with understanding words as well as uttering them. Her reply questions the sage’s estimate of their relative power.
+
+## 1.1636
+
+### Meaning
+
+“‘They say a Kshatriya’s might is no strength at all. A Brahmin is stronger. Brahmin, the divine power of Brahman is stronger than the power of the warrior.
+
+### Explanation
+
+Shabala sets *brahma bala*, the spiritual strength of the Brahmin, above *kshatra*, the ruling warrior’s power. This is her answer to the sight of the army.
+
+## 1.1637
+
+### Meaning
+
+“‘Your strength is immeasurable. For all his valour Vishvamitra is no stronger than you. No one can stand against your fire.
+
+### Explanation
+
+Shabala applies her general claim to the two men. The word *tejas* describes the force that makes the ascetic so difficult to confront.
+
+## 1.1638
+
+### Meaning
+
+“‘Command me, radiant one. Your power of Brahman sustains me. I shall destroy that wicked man’s pride and his army and bring his enterprise to nothing.’
+
+### Explanation
+
+Shabala locates her own strength in the sage. All she asks from him now is an order to act.
+
+## 1.1639
+
+### Meaning
+
+“At her words, Rama, the renowned Vasishtha commanded her, ‘Create an army to crush the enemy’s army.’
+
+### Explanation
+
+The verb *srij*, create, was used when Vasishtha asked Shabala to provide a feast. Her power is now called upon for war.
+
+## 1.1640
+
+### Meaning
+
+“At his command that cow Surabhi brought them forth. From her lowing, ‘Humbha!’, hundreds of Pahlavas sprang out, king,
+
+### Explanation
+
+Shabala is here called Surabhi. The syllables *humbha* imitate the lowing that gives rise to the first troops.
+
+## 1.1641
+
+### Meaning
+
+and before Vishvamitra’s eyes they began destroying his whole army. The king flew into a rage, his eyes wide with anger,
+
+### Explanation
+
+The Pahlavas’ attack puts Shabala’s promise to the test. The king watches the sudden reversal before taking up weapons himself.
+
+## 1.1642
+
+### Meaning
+
+and cut down the Pahlavas with weapons of every kind. Seeing the Pahlavas struck down by Vishvamitra in their hundreds,
+
+### Explanation
+
+The same measure, hundreds, describes the men emerging from the cow and their losses at Vishvamitra’s hands.
+
+## 1.1643
+
+### Meaning
+
+Shabala now brought forth terrible Shakas mingled with Yavanas. The ground was covered with those Shakas and Yavanas,
+
+### Explanation
+
+The next force has two peoples in its ranks. The phrase *yavana mishrita*, mingled with Yavanas, occurs twice in the verse.
+
+## 1.1644
+
+### Meaning
+
+men of power and immense valour, bright as golden filaments of flowers, carrying long swords and pattisha spears and clothed in garments the colour of gold.
+
+### Explanation
+
+The text prints each half twice, with joined forms and with the words separated. The image of gold returns in both the flower filaments and the warriors’ clothes.
+
+## 1.1645
+
+### Meaning
+
+“The whole army was burnt up as if by blazing fires. Then radiant Vishvamitra let fly his missiles. One after another they threw the Yavanas, Kambojas and Barbaras into confusion.
+
+### Explanation
+
+The list of fighters expands to include Kambojas and Barbaras as the king turns from ordinary weapons to the use of missiles.
+
+## 1.1646
+
+### Meaning
+
+“Vasishtha saw them in confusion, bewildered by Vishvamitra’s missiles. He urged the cow on. ‘Yielder of wishes, create more by your power of yoga!’
+
+### Explanation
+
+The first troops appeared at a simple command. The sage now explicitly calls on Shabala to use *yoga* to renew her forces.
+
+## 1.1647
+
+### Meaning
+
+“From her bellow rose Kambojas bright as the sun. From her udder came Pahlavas with weapons in their hands.
+
+### Explanation
+
+The account now gives each new force a distinct point of origin in the cow. Kambojas come from her voice and Pahlavas from her body.
+
+## 1.1648
+
+### Meaning
+
+“From her vulva came the Yavanas, from where she passed dung the Shakas. From the pores of her skin came Mlechchhas and Haritas together with Kiratas.
+
+### Explanation
+
+The Sanskrit plays on sounds in the words for the places of origin and the names of the peoples, especially *shakrit*, dung, and *Shaka*.
+
+## 1.1649
+
+### Meaning
+
+“In that very instant, delight of Raghu’s house, they wiped out Vishvamitra’s army, foot soldiers, elephants, horses and chariots together.
+
+### Explanation
+
+The four parts of the king’s army are named in turn as the force first described as an akshauhini disappears.
+
+## 1.1650
+
+### Meaning
+
+“Seeing the army destroyed by the great Vasishtha, a hundred sons of Vishvamitra, armed with weapons of many kinds,
+
+### Explanation
+
+The sons of the king now take up the fight in person. The verse counts the men in this charge.
+
+## 1.1651
+
+### Meaning
+
+rushed in fury at Vasishtha, foremost among those who recite sacred prayers. With the mere utterance of ‘Hum!’ the great seer burnt them all up.
+
+### Explanation
+
+The seer answers the armed charge with a single sound. Kapila used the same utterance against the sons of Sagara in 1.1261.
+
+## 1.1652
+
+### Meaning
+
+“In a moment the great Vasishtha had reduced those sons of Vishvamitra to ashes, together with their horses, chariots and foot soldiers.
+
+### Explanation
+
+The emphasis falls on the time taken. The word *muhurta* measures the interval in which the whole attacking force is consumed.
+
+## 1.1653
+
+### Meaning
+
+“The renowned Vishvamitra saw his sons and his army destroyed. He was overcome with shame and anxiety.
+
+### Explanation
+
+The king’s shame comes immediately after the loss of his army and the death of his sons.
+
+## 1.1654
+
+### Meaning
+
+“Like an ocean with its surge stilled, like a serpent with broken fangs, like the sun in eclipse, he lost his splendour in an instant.
+
+### Explanation
+
+Three comparisons take away in turn the king’s force of movement, his power to strike and the brilliance of his appearance.
+
+## 1.1655
+
+### Meaning
+
+“Bereft of sons and army, wretched as a bird with clipped wings, stripped of all strength and spirit, he fell into despair.
+
+### Explanation
+
+The word *dvija*, twice-born, means a bird here, born first as an egg and then emerging from it. The broken wings complete the picture of helplessness.
+
+## 1.1656
+
+### Meaning
+
+“He appointed one son to the throne, telling him, ‘Protect the earth according to the dharma of a Kshatriya.’ Then he went off into the forest.
+
+### Explanation
+
+One son remains to inherit the kingdom after the death of the hundred who attacked Vasishtha. The retiring king leaves him the duty of protection.
+
+## 1.1657
+
+### Meaning
+
+“He went to the slopes of Himavat, frequented by Kinnaras and serpents. There that great ascetic practised penance to win the favour of Mahadeva.
+
+### Explanation
+
+The king has left his army and kingdom behind. His first aim in practising austerity is to obtain a gift from Shiva.
+
+## 1.1658
+
+### Meaning
+
+“After some time the lord of the gods, the giver of boons whose banner bears the bull, showed himself to the great sage Vishvamitra.
+
+### Explanation
+
+The bull on the banner identifies Shiva. The narrator calls the former king a great sage as he waits on the mountain.
+
+## 1.1659
+
+### Meaning
+
+“‘Why are you practising austerities, king? Tell me what you wish to say. I grant boons. Name the boon you desire.’
+
+### Explanation
+
+Shiva still addresses the ascetic by his royal title. The invitation lets Vishvamitra choose the use to which his penance will be put.
+
+## 1.1660
+
+### Meaning
+
+“At these words of the god, Vishvamitra, mighty in austerity, bowed low before Mahadeva and said,
+
+### Explanation
+
+The king’s bow acknowledges the source of the power he is about to request. The Sanskrit repeats his name on either side of the gesture.
+
+## 1.1661
+
+### Meaning
+
+“‘If you are pleased with me, faultless Mahadeva, give me the science of archery with its branches, its lesser branches, its inner teachings and all its secrets.
+
+### Explanation
+
+The term *Dhanurveda* includes an entire body of knowledge. Vishvamitra asks for the subsidiary disciplines and the teachings kept secret along with it.
+
+## 1.1662
+
+### Meaning
+
+“‘May all the weapons in the possession of the gods, the Danavas, the great seers, the Gandharvas, Yakshas and Rakshasas reveal themselves to me, sinless one.
+
+### Explanation
+
+The verb *pratibhantu* asks that the weapons become manifest to him. His request goes beyond those used by any one class of beings.
+
+## 1.1663
+
+### Meaning
+
+“‘God of gods, by your favour may my wish be fulfilled.’ ‘So be it,’ said the lord of the gods, and departed.
+
+### Explanation
+
+Shiva’s brief assent grants the entire request for knowledge and weapons. The scene returns at once to the effect on Vishvamitra.
+
+## 1.1664
+
+### Meaning
+
+“When mighty Vishvamitra had obtained the weapons from the lord of the gods, a great pride seized him. He was full of pride.
+
+### Explanation
+
+The word *darpa* occurs twice. Shabala had promised to destroy that pride along with the king’s forces in 1.1638.
+
+## 1.1665
+
+### Meaning
+
+“Swelling with power like the ocean at the turn of the moon, he already counted Vasishtha, foremost of seers, a dead man, Rama.
+
+### Explanation
+
+The ocean that lost its surge in 1.1654 now rises with the tide. The king’s conviction of victory comes before he has faced the sage again.
+
+## 1.1666
+
+### Meaning
+
+“The king went to the hermitage and launched his missiles. The fire of those weapons burnt up the whole grove of austerities.
+
+### Explanation
+
+Vishvamitra directs the new weapons at the ground where Vasishtha and his community live. The force of the missiles is called *tejas*, fiery energy.
+
+## 1.1667
+
+### Meaning
+
+“The sages saw the weapon launched by the wise Vishvamitra. Terrified, they scattered in their hundreds in every direction.
+
+### Explanation
+
+The description has moved from the burning of the place to the flight of its inhabitants. The sages are the first to flee.
+
+## 1.1668
+
+### Meaning
+
+“Vasishtha’s pupils, the deer and the birds fled in terror, thousands of them streaming away in different directions.
+
+### Explanation
+
+The pupils and the animals shared the hermitage before the attack. Their flight empties it of the life that first struck the visiting king.
+
+## 1.1669
+
+### Meaning
+
+“The great Vasishtha’s hermitage stood empty. For a moment it was silent as a barren waste,
+
+### Explanation
+
+The description reverses that of the grove at Vishvamitra’s arrival in 1.1569–74. The place once likened to Brahma’s world now resembles a desert.
+
+## 1.1670
+
+### Meaning
+
+even as Vasishtha called out again and again, ‘Do not be afraid! Today I shall destroy the son of Gadhi as the sun disperses mist.’
+
+### Explanation
+
+The words *ma bhai*, do not fear, are addressed to the fleeing residents. The son of Gadhi is Vishvamitra.
+
+## 1.1671
+
+### Meaning
+
+“Then radiant Vasishtha, foremost among those who recite prayers, turned his anger on Vishvamitra and said,
+
+### Explanation
+
+The change of listener marks a change of tone. The reassurance for the inhabitants gives way to a threat to the attacker.
+
+## 1.1672
+
+### Meaning
+
+“‘Fool, you have destroyed a hermitage that took so long to grow. For this evil conduct you shall cease to be!’
+
+### Explanation
+
+The words *chira samvriddha* set the long growth of the settlement against the speed with which the king’s missiles destroyed it.
+
+## 1.1673
+
+### Meaning
+
+“With these words, furious as the smokeless fire at the end of time, he swiftly raised his staff, a second staff of Yama himself.
+
+### Explanation
+
+The comparison with the fire of destruction describes Vasishtha. His staff is likened to the weapon of Yama, lord of the dead.
+
+## 1.1674
+
+### Meaning
+
+“At Vasishtha’s words mighty Vishvamitra raised the missile of Fire and cried, ‘Stand your ground! Stand your ground!’
+
+### Explanation
+
+The two men now face one another directly. Vishvamitra’s first weapon is the Agneya, the same missile that Rama used against Subahu.
+
+## 1.1675
+
+### Meaning
+
+“Lifting his staff of Brahman like another staff of Death, the venerable Vasishtha replied in anger,
+
+### Explanation
+
+The staff lifted at the close of the preceding sarga is now named the *brahmadanda*. The comparison with Death recalls the staff of Yama.
+
+## 1.1676
+
+### Meaning
+
+“‘Kshatriya in name alone, here I stand. Show me what strength you have! Today, son of Gadhi, I shall destroy the pride you take in your weapon.
+
+### Explanation
+
+The address *kshatra bandhu* belittles the king by allowing him kinship with warriors while questioning his claim to their standing.
+
+## 1.1677
+
+### Meaning
+
+“‘What is your Kshatriya might beside the great power of Brahman? Look at my divine strength of Brahman, disgrace to the Kshatriyas!’
+
+### Explanation
+
+Vasishtha’s challenge repeats the opposition Shabala drew between royal strength and the spiritual power of a Brahmin.
+
+## 1.1678
+
+### Meaning
+
+“The fierce and mighty missile of Fire launched by Gadhi’s son was stilled by the staff of Brahman as the rush of a fire is stilled by water.
+
+### Explanation
+
+The first trial of the staff is described in terms of the natural opposition between fire and water. The staff itself will soon be blazing.
+
+## 1.1679
+
+### Meaning
+
+“In his anger Gadhi’s son hurled the weapons of Varuna, Rudra and Indra, the Pashupata and the Aishika,
+
+### Explanation
+
+The king begins to draw on the whole range of weapons he obtained from Shiva. Pashupata takes its name from Pashupati, lord of creatures.
+
+## 1.1680
+
+### Meaning
+
+the Manava and the bewildering Mohana, the Gandharva weapon, the sleep-bringer Svapana, those that cause yawning and intoxication, torment and lamentation,
+
+### Explanation
+
+Several weapons take their names from the effects they produce on a victim. The list includes states of mind as well as bodily responses.
+
+## 1.1681
+
+### Meaning
+
+those that dry up and tear apart, the all but invincible thunderbolt, the noose of Brahma, the noose of Time and the noose of Varuna,
+
+### Explanation
+
+The repeated *pasha*, noose, distinguishes three binding weapons by the power to which each belongs.
+
+## 1.1682
+
+### Meaning
+
+the cherished Pinaka weapon, the two thunderbolts called Dry and Wet, the staff weapon, the missile of the Pishachas and the Krauncha weapon,
+
+### Explanation
+
+The paired thunderbolts appear in the earlier gift to Rama in 1.902. The warrior’s staff missile here is one of many weapons directed against Vasishtha’s single staff.
+
+## 1.1683
+
+### Meaning
+
+the discus of Dharma, the discus of Time, the discus of Vishnu, the missile of Wind, the crushing Mathana and the weapon called Horse’s Head.
+
+### Explanation
+
+The three repetitions of *chakra*, discus, parallel the three nooses named in 1.1681. The last weapon takes its name from the shape of a horse’s head.
+
+## 1.1684
+
+### Meaning
+
+“He hurled a pair of spears. He also hurled Kankala, Musala, the great weapon of the Vidyadharas and the dreadful missile of Time,
+
+### Explanation
+
+The pair of spears is followed by Kankala, the skeleton, and Musala, the pestle. The missile of Time joins the noose and discus of Time already named.
+
+## 1.1685
+
+### Meaning
+
+the terrible trident, the skull weapon Kapala and the bracelet Kankana. All these weapons, delight of Raghu’s house, he hurled
+
+### Explanation
+
+The last two names evoke a skull and a bracelet. The phrase “all these weapons” gathers the entire list together.
+
+## 1.1686
+
+### Meaning
+
+at Vasishtha, foremost of those who recite sacred prayers. Then came a marvellous sight. The son of Brahma swallowed them all with his staff.
+
+### Explanation
+
+The verb *grasate*, swallows, describes the way the staff takes the missiles into itself. The same verb will describe its action against the last weapon.
+
+## 1.1687
+
+### Meaning
+
+“When those weapons had been stilled, the son of Gadhi hurled the Brahmastra. Seeing that weapon raised, the gods with Agni at their head,
+
+### Explanation
+
+Vishvamitra has kept the weapon of Brahma for the end. Its appearance draws the attention of the gods themselves.
+
+## 1.1688
+
+### Meaning
+
+the divine seers, the Gandharvas and the great serpents were alarmed. When the Brahmastra was launched, all three worlds were terrified.
+
+### Explanation
+
+The fear that first scattered the inhabitants of the hermitage now extends to every realm.
+
+## 1.1689
+
+### Meaning
+
+“Rama, by the power of Brahman, Vasishtha swallowed even that most terrible weapon of Brahma whole with his staff of Brahman.
+
+### Explanation
+
+Three forms of the word *brahman* occur together. They describe the missile, the sage’s spiritual power and the staff through which it works.
+
+## 1.1690
+
+### Meaning
+
+“As the great Vasishtha swallowed the weapon of Brahma, his appearance was fierce beyond measure, bewildering the three worlds.
+
+### Explanation
+
+The danger now lies in the form of the man who has absorbed the weapon. The poet describes the transformation of his body and staff in turn.
+
+## 1.1691
+
+### Meaning
+
+“From every pore of the great Vasishtha flames of fire mingled with smoke shot out like rays of light.
+
+### Explanation
+
+The compound *roma kupa*, the opening at the root of a hair, gives the image its scale. Every such opening emits a flame.
+
+## 1.1692
+
+### Meaning
+
+“The staff of Brahman held high in Vasishtha’s hand blazed like the smokeless fire at the end of time, like another staff of Yama.
+
+### Explanation
+
+Smoke surrounds the flames from the sage’s body while the fire of the staff is smokeless. Both comparisons from 1.1673 return.
+
+## 1.1693
+
+### Meaning
+
+“Then the companies of sages praised Vasishtha, foremost of those who recite prayers. ‘Your strength never fails, Brahmin. Hold your fire in check with your own power.
+
+### Explanation
+
+The sages use *tejas* for both the energy bursting from Vasishtha and the force by which he can contain it. The gods made a similar appeal to Shiva in 1.1135.
+
+## 1.1694
+
+### Meaning
+
+“‘You have subdued Vishvamitra, mighty in austerity, Brahmin. Be gracious, foremost of those who recite prayers. Let the worlds be free of fear.’
+
+### Explanation
+
+The sages begin with the result of the duel. Since the attacker has already been checked, they ask Vasishtha to spare the worlds further distress.
+
+## 1.1695
+
+### Meaning
+
+“At these words the radiant master of austerities quieted his power. Vishvamitra, humbled, sighed and said,
+
+### Explanation
+
+The battle ends with two different responses. Vasishtha brings himself under control and Vishvamitra considers the meaning of his defeat.
+
+## 1.1696
+
+### Meaning
+
+“‘Shame on strength, on the strength of a Kshatriya! The strength of the fire of Brahman is strength indeed! One staff of Brahman has destroyed all my weapons.
+
+### Explanation
+
+The repeated word *bala*, strength, marks the change in the king’s judgement. He now voices the claim Shabala made in 1.1636.
+
+## 1.1697
+
+### Meaning
+
+“‘Now that I have seen this, I shall still my senses and my mind and undertake the great austerity by which one attains the rank of a Brahmin.’
+
+### Explanation
+
+Vishvamitra’s first penance won him weapons. He now names *brahmatva*, the state of being a Brahmin, as the aim of his next austerity.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–48. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–56. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

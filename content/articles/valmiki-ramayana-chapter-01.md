@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — From Valmiki’s First Verse to the Road to Mithila"
-excerpt: "Kusha and Lava sing of Rama’s birth, the killing of Tataka and the defence of Vishvamitra’s sacrifice. On the road to Mithila the sage tells Rama about Kushanabha’s hundred daughters."
+title: "Valmiki Ramayana — From Valmiki’s First Verse to Bhagiratha’s Prayer"
+excerpt: "Kusha and Lava sing of Rama’s birth and his first journey with Vishvamitra. On the bank of the Ganga, the sage tells how Bhagiratha sought the river’s waters for his ancestors."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 1051
+publishedThroughVerse: 1312
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
@@ -22,7 +22,11 @@ Vasishtha reminds the king of his promise. Rama and Lakshmana set out with Vishv
 
 Rama learns how Tataka gained her strength and how Agastya cursed her. He kills her in the forest. The next morning Vishvamitra gives Rama a host of divine weapons. As the three travel on, Rama asks how to call the weapons back and where he must stand guard over the sacrifice. [1]
 
-At Siddhashrama the brothers guard Vishvamitra’s sacrifice for six days and nights. Rama drives Maricha out to sea and kills Subahu. The party sets out for Mithila, where King Janaka keeps a bow that no one can string. At their camp on the Shona, Vishvamitra tells the story of Kushanabha’s hundred daughters and the wind god Vayu. This translation covers Bala Kanda 1.1.1–1.32.26, entries 1.1–1.1051 in this reader. [1]
+At Siddhashrama the brothers guard Vishvamitra’s sacrifice for six days and nights. Rama drives Maricha out to sea and kills Subahu. The party sets out for Mithila, where King Janaka keeps a bow that no one can string. At their camp on the Shona, Vishvamitra tells the story of Kushanabha’s hundred daughters and the wind god Vayu. [1]
+
+Kushanabha’s daughters marry Brahmadatta. Vishvamitra traces his own descent from Kushanabha and tells the brothers how his sister became the river Kaushiki. The travellers reach the Ganga, where Rama asks how one river came to flow through three worlds. Vishvamitra tells of the sisters Ganga and Uma and the birth of Karttikeya, commander of the gods’ army. [1]
+
+Vishvamitra tells how King Sagara’s sixty thousand sons searched for a stolen sacrificial horse and died at the hands of Kapila. Their nephew Anshuman found the horse and learnt that only the water of the Ganga could bring his uncles to heaven. Two generations later Bhagiratha asks Brahma to grant him that water. Brahma tells him that only Shiva can bear the fall of the river. This translation covers Bala Kanda 1.1.1–1.42.25, entries 1.1–1.1312 in this reader. [1]
 
 ## 1.1
 
@@ -10534,7 +10538,2617 @@ The father sees what has happened to their bodies before he knows who has done i
 
 The word *kubjah* describes the daughters as bent or hunchbacked. After his urgent questions the king composes himself to hear their answer.
 
+## 1.1052
+
+### Meaning
+
+“At these words of wise Kushanabha, the hundred maidens bowed their heads to touch his feet and spoke.
+
+### Explanation
+
+Only after this act of reverence do the daughters answer their father’s questions. Once again all hundred speak as one.
+
+## 1.1053
+
+### Meaning
+
+“‘King, Vayu, the life of all beings, wants to violate us. He has taken an evil course and pays no heed to dharma.
+
+### Explanation
+
+The daughters identify the god who attacked them by the same title the sage used in 1.1040. Their charge answers the king’s question about contempt for dharma.
+
+## 1.1054
+
+### Meaning
+
+“‘We told him, “We have a father. May you prosper! We are not free to follow our own wishes. Ask our father whether he will give us to you.”
+
+### Explanation
+
+The daughters report the answer they gave Vayu. The request for their hands must go to Kushanabha.
+
+## 1.1055
+
+### Meaning
+
+“‘As we spoke like this, Vayu, bent on wrongdoing and unwilling to accept our answer, struck us all with terrible force.’
+
+### Explanation
+
+The daughters keep the attack and its occasion together. The blow fell while they were speaking to him.
+
+## 1.1056
+
+### Meaning
+
+“When the radiant king, devoted above all to dharma, heard their account, he replied to his hundred peerless daughters.
+
+### Explanation
+
+The king answers first as a judge of his daughters’ conduct. His concern with their marriage follows.
+
+## 1.1057
+
+### Meaning
+
+“‘My daughters, you have shown forbearance. You have accomplished the great task that falls to those who can forgive. Of one mind, you have had regard for my house.
+
+### Explanation
+
+Kushanabha praises the restraint that kept his daughters from using the power of their austerities against Vayu.
+
+## 1.1058
+
+### Meaning
+
+“‘Forbearance is an ornament to women and to a man as well. Such restraint is hard indeed, especially in dealings with the gods.
+
+### Explanation
+
+The daughters wore fine ornaments in the garden. Their father now names the ornament he sees in them after their return.
+
+## 1.1059
+
+### Meaning
+
+“‘What forbearance you have shown, my daughters, every one of you without exception! Forbearance is giving. Forbearance is truth. Forbearance is sacrifice, my dear girls.
+
+### Explanation
+
+The king repeats *kshama* before each of the acts to which he gives it equal value. His affectionate *putrikah* addresses the whole hundred.
+
+## 1.1060
+
+### Meaning
+
+“‘Forbearance is glory. Forbearance is dharma. On forbearance the world rests.’ Then, descendant of Kakutstha, the king, a match for the gods in valour, dismissed the maidens
+
+### Explanation
+
+Kushanabha’s speech expands from the honour of his house to the support of the world. The address to Kakutstha’s descendant marks the return to Vishvamitra’s account.
+
+## 1.1061
+
+### Meaning
+
+and, skilled in counsel, consulted his ministers about giving them in marriage. He must find the right place, the right time and a bridegroom worthy of them.
+
+### Explanation
+
+Three related words describe the king who knows counsel, the act of consulting and the ministers who advise him.
+
+## 1.1062
+
+### Meaning
+
+“At that very time a radiant sage named Chuli, a man of good conduct who held his seed within him, undertook the austerities of a Brahmin.
+
+### Explanation
+
+The expression *urdhva retas* describes a celibate ascetic whose seed is held upwards. It bears directly on the account of his son’s birth.
+
+## 1.1063
+
+### Meaning
+
+“While the seer practised austerities there, a Gandharva woman named Somada, daughter of Urmila, waited upon him. May all be well with you!
+
+### Explanation
+
+The blessing is Vishvamitra’s aside to Rama. Somada is introduced by both her own name and her mother’s.
+
+## 1.1064
+
+### Meaning
+
+“That virtuous woman stayed with him, bowing before him and devoting herself to his service. In time her teacher was pleased with her.
+
+### Explanation
+
+The account makes Somada’s sustained service the reason for the favour the sage offers her.
+
+## 1.1065
+
+### Meaning
+
+“In due course, delight of Raghu’s house, he said to her, ‘I am well pleased. May you prosper! What can I do to please you?’
+
+### Explanation
+
+Chuli invites Somada to name her own reward. His question asks what would be dear to her.
+
+## 1.1066
+
+### Meaning
+
+“Knowing how pleased the sage was, the Gandharva woman rejoiced. Skilled in speech herself, she spoke in a sweet voice to one who knew the art of speech.
+
+### Explanation
+
+The verse credits both Somada and Chuli with skill in words. Her request begins by naming the qualities she admires in him.
+
+## 1.1067
+
+### Meaning
+
+“‘You shine with the splendour of Brahman. Great ascetic, you have become Brahman itself. I desire a righteous son endowed with the power of such austerities.
+
+### Explanation
+
+Somada asks that the son should share the sage’s spiritual attainments. Forms of the word *brahman* recur throughout her appeal.
+
+## 1.1068
+
+### Meaning
+
+“‘I have no husband. May you prosper! I am no man’s wife. I have come to you. Grant me a son through your power of Brahman.’
+
+### Explanation
+
+The word *brahmena* leaves the means of the gift implicit. The next verse explains how the celibate sage grants it.
+
+## 1.1069
+
+### Meaning
+
+“Pleased with her, the Brahmarshi granted her a peerless son of spiritual power, known as Brahmadatta, a son born of Chuli’s mind.
+
+### Explanation
+
+The word *manasa* identifies the mind as the source of this birth. The name Brahmadatta means given by Brahman.
+
+## 1.1070
+
+### Meaning
+
+“That Brahmadatta came to rule in the city of Kampilya. He lived there in supreme splendour, as the king of the gods lives in heaven.
+
+### Explanation
+
+The story moves from the circumstances of Brahmadatta’s birth to his standing as a king. Indra supplies the measure of his royal splendour.
+
+## 1.1071
+
+### Meaning
+
+“Then, descendant of Kakutstha, the righteous King Kushanabha resolved to give his hundred daughters to Brahmadatta.
+
+### Explanation
+
+The two family histories meet here. Kushanabha has found the match he sought in counsel with his ministers.
+
+## 1.1072
+
+### Meaning
+
+“The radiant lord of the land summoned Brahmadatta. With great joy in his heart the king gave him his hundred daughters.
+
+### Explanation
+
+The king acts on the decision just described. The giving of the brides is followed by the bridegroom’s part in the ceremony.
+
+## 1.1073
+
+### Meaning
+
+“One by one, delight of Raghu’s house, King Brahmadatta, like the lord of the gods, took each maiden’s hand.
+
+### Explanation
+
+Taking the bride’s hand is a marriage rite. The words *yatha kramam* show that Brahmadatta repeats it for each sister in turn.
+
+## 1.1074
+
+### Meaning
+
+“As soon as he touched each hand, her back straightened and her pain was gone. All hundred maidens shone with extraordinary beauty.
+
+### Explanation
+
+The touch that completes the marriage rite also removes the bodily injury Vayu inflicted. The word *vikubja* reverses the king’s description in 1.1051.
+
+## 1.1075
+
+### Meaning
+
+“When King Kushanabha saw that Vayu had released them, he was overjoyed. Again and again he felt a surge of delight.
+
+### Explanation
+
+The release is attributed to Vayu. The change in the daughters is visible to their father at the wedding.
+
+## 1.1076
+
+### Meaning
+
+“When the wedding was over, the lord of the land sent King Brahmadatta on his way with his wives and a company of teachers.
+
+### Explanation
+
+Kushanabha sends the newly married party from his court. The welcome in the bridegroom’s household follows.
+
+## 1.1077
+
+### Meaning
+
+“The Gandharva woman Somada too saw her son and the marriage befitting him. She welcomed her daughters-in-law according to custom, touching each maiden in turn and praising Kushanabha.
+
+### Explanation
+
+The repeated *sprishtva*, having touched, lingers over Somada’s welcome to each of the hundred brides.
+
+## 1.1078
+
+### Meaning
+
+“After the wedding, Rama, when Brahmadatta had gone, Kushanabha, who had no son, arranged the offering for the birth of a son.
+
+### Explanation
+
+The hundred daughters are now married. The word *aputra* specifies the absence of a son to continue the king’s line.
+
+## 1.1079
+
+### Meaning
+
+“While the offering was in progress, the most generous Kusha, son of Brahma, spoke to King Kushanabha.
+
+### Explanation
+
+The appearance of Kushanabha’s own father links the sacrifice for a son with the history of the family traced back to Brahma.
+
+## 1.1080
+
+### Meaning
+
+“‘My son, you will have a son like yourself, a man of great righteousness. You will have Gadhi and, through him, lasting fame in the world.’
+
+### Explanation
+
+Kusha names the child before his birth. His promise gives Kushanabha both a son and a reputation that will outlive him.
+
+## 1.1081
+
+### Meaning
+
+“Having said this to King Kushanabha, Rama, Kusha rose into the sky and went to the eternal world of Brahma.
+
+### Explanation
+
+Kusha returns to the realm of the god named as his father. The account of the sacrifice ends with his departure.
+
+## 1.1082
+
+### Meaning
+
+“In time a son was born to wise Kushanabha, a man of surpassing righteousness. His name was indeed Gadhi.
+
+### Explanation
+
+The child bears the name and the quality of character Kusha foretold in 1.1080.
+
+## 1.1083
+
+### Meaning
+
+“That most righteous Gadhi, descendant of Kakutstha, was my father. I was born in Kusha’s line, delight of Raghu’s house, and so I am called Kaushika.
+
+### Explanation
+
+Vishvamitra has brought the genealogy down to himself. He sets his own ancestral name Kaushika beside two names of Rama drawn from Rama’s ancestors.
+
+## 1.1084
+
+### Meaning
+
+“I also had an elder sister, Rama, a woman faithful to her vows. Her name was Satyavati, and she was given in marriage to Richika.
+
+### Explanation
+
+The word *purvaja*, born earlier, establishes Satyavati’s place in the family in relation to the speaker.
+
+## 1.1085
+
+### Meaning
+
+“Following her husband, she went to heaven in her own body. That noble woman began to flow as the great river Kaushiki.
+
+### Explanation
+
+The feminine name Kaushiki marks the river’s descent from Kusha just as Kaushika does for Vishvamitra.
+
+## 1.1086
+
+### Meaning
+
+“Heavenly and lovely, her waters holy, my sister took her course along Himavat to do good to the world.
+
+### Explanation
+
+Vishvamitra speaks of the river’s waters and her purpose in flowing while continuing to call her his sister.
+
+## 1.1087
+
+### Meaning
+
+“That is why I live happily at the side of Himavat, keeping my vows, bound by affection to my sister Kaushiki, delight of Raghu’s house.
+
+### Explanation
+
+The sage had named Himavat as his destination on leaving Siddhashrama. He now gives the personal reason for making his home there.
+
+## 1.1088
+
+### Meaning
+
+“Holy Satyavati, steadfast in truth and dharma, devoted to her husband and greatly blessed, is Kaushiki, best of rivers.
+
+### Explanation
+
+Her name Satyavati carries the word *satya*, truth. Vishvamitra repeats it in his description of her character.
+
+## 1.1089
+
+### Meaning
+
+“I left her, Rama, to fulfil a vow. I came to Siddhashrama, and through your prowess I have achieved my purpose.
+
+### Explanation
+
+The name Siddhashrama and the word *siddha*, successful, come together again as the sage credits Rama with the completion of the rite.
+
+## 1.1090
+
+### Meaning
+
+“So I have told you, mighty-armed Rama, of my birth, my own lineage and the country you asked me about.
+
+### Explanation
+
+Rama’s question on the bank of the Shona has led from the surrounding hills to the family history of his teacher.
+
+## 1.1091
+
+### Meaning
+
+“Half the night has passed while I have been telling stories, descendant of Kakutstha. Go to sleep. May you prosper! Let nothing hinder us on our journey here.
+
+### Explanation
+
+The length of the telling becomes clear only when the sage looks at the hour. The party has a journey ahead of it in the morning.
+
+## 1.1092
+
+### Meaning
+
+“All the trees are still. The deer and birds have gone to cover. The darkness of night fills every quarter, delight of Raghu’s house.
+
+### Explanation
+
+The sage turns from the time of his ancestors to what the brothers can see around the camp. Stillness has fallen over the trees and their inhabitants.
+
+## 1.1093
+
+### Meaning
+
+“Twilight slowly slips away. Thick with constellations and stars, the sky shines with lights as though covered with eyes.
+
+### Explanation
+
+The image makes each light in the sky an eye. Vishvamitra describes the fading of twilight after already speaking of half the night passing.
+
+## 1.1094
+
+### Meaning
+
+“The cool-rayed moon rises, dispelling the darkness of the world and gladdening the hearts of living creatures with its own light.
+
+### Explanation
+
+The moon is called *shashi*, the bearer of the hare, after the figure seen in its markings. The sage dwells here on the coolness of its rays.
+
+## 1.1095
+
+### Meaning
+
+“All the creatures of the night roam here and there, hosts of Yakshas and Rakshasas and fierce eaters of flesh.”
+
+### Explanation
+
+The stillness among the trees gives way to the movements of beings whose time of activity is the night.
+
+## 1.1096
+
+### Meaning
+
+With these words the great sage of radiant energy fell silent. All the sages honoured him with cries of “Excellent! Excellent!”
+
+### Explanation
+
+The listeners respond to the end of Vishvamitra’s account with the repeated exclamation *sadhu*, a word of approval.
+
+## 1.1097
+
+### Meaning
+
+“Great is this line of the Kushikas, always devoted to dharma. Best of men, the noble descendants of Kusha are the equals of Brahma,
+
+### Explanation
+
+The listening sages take up the two names, Kushika and Kusha, in their praise of the family whose story they have heard.
+
+## 1.1098
+
+### Meaning
+
+especially you, illustrious Vishvamitra. Kaushiki, best of rivers, brings glory to your house.”
+
+### Explanation
+
+The praise includes both brother and sister. They bear the shared ancestral name as sage and river.
+
+## 1.1099
+
+### Meaning
+
+Praised by those delighted tigers among sages, the glorious son of Kushika sank into sleep like the sun going down.
+
+### Explanation
+
+The poet compares the end of the sage’s wakefulness with sunset. The expression “son of Kushika” points to his ancestral house, since he has just named Gadhi as his father.
+
+## 1.1100
+
+### Meaning
+
+Rama too, still a little awestruck, praised that tiger among sages and went to sleep with Lakshmana.
+
+### Explanation
+
+The brothers are the last to settle down. The little word *kimchit* gives a measure of the wonder that lingers in Rama’s mind.
+
+## 1.1101
+
+### Meaning
+
+Vishvamitra passed the rest of the night with the great seers on the bank of the Shona. When daylight came he spoke.
+
+### Explanation
+
+The camp is still at the river where Rama asked about the surrounding country. The first business of the morning is to cross it.
+
+## 1.1102
+
+### Meaning
+
+“The night has given way to dawn, Rama. Morning twilight has begun. Get up, get up! May you prosper! Set your mind on the journey.”
+
+### Explanation
+
+The sage who sent Rama to sleep now wakes him. He says *uttishtha*, rise, twice here. He used the same word on their first morning out of Ayodhya in 1.783.
+
+## 1.1103
+
+### Meaning
+
+At his words Rama performed his morning duties and made up his mind to set out. He said,
+
+### Explanation
+
+The verb for Rama’s willingness to leave echoes Vishvamitra’s invitation. He has a question about the route before they start.
+
+## 1.1104
+
+### Meaning
+
+“Here is the Shona, shallow, with lovely water and banks of sand. Which way shall we cross it, Brahmin?”
+
+### Explanation
+
+The word *gadha* describes water shallow enough to ford. The stretches of sand along the river offer a choice of routes.
+
+## 1.1105
+
+### Meaning
+
+At Rama’s question Vishvamitra replied, “The way I point out to you is the one the great seers take.”
+
+### Explanation
+
+The sage directs the brothers along the path used by the rest of their company.
+
+## 1.1106
+
+### Meaning
+
+With that the great seers set out with wise Vishvamitra, looking at the many different forests as they went.
+
+### Explanation
+
+The narrative passes directly from the choice of a route to the forests seen along the way.
+
+## 1.1107
+
+### Meaning
+
+They travelled a long way, and by midday they saw the Jahnavi, best of rivers, frequented by sages.
+
+### Explanation
+
+The Jahnavi is the Ganga. Half a day’s journey separates the sight of her from the morning on the Shona.
+
+## 1.1108
+
+### Meaning
+
+All the sages and the two sons of Raghu rejoiced at the sight of her sacred waters, where swans and cranes gathered.
+
+### Explanation
+
+The same word *sevita* that described the presence of sages on the river now describes the birds that frequent it.
+
+## 1.1109
+
+### Meaning
+
+They chose a place to stay on her bank. Then they bathed according to rule and offered refreshment to the ancestors and the gods.
+
+### Explanation
+
+The verb *samtarpya*, having satisfied, describes the offerings made to ancestors and deities after bathing.
+
+## 1.1110
+
+### Meaning
+
+They made their Agnihotra offerings and tasted the sacrificial food, sweet as nectar. With glad hearts those good men settled on the bank of the Jahnavi.
+
+### Explanation
+
+The travellers take their share of the food after the offerings in the fire. The poet likens it to *amrita*, the nectar of immortality.
+
+## 1.1111
+
+### Meaning
+
+They gathered on every side of the great Vishvamitra, each in his proper place. Rama too took the place due to him. Then, delighted at heart, he spoke to Vishvamitra.
+
+### Explanation
+
+The group forms around its teacher again, just as it did on the bank of the Shona. Rama’s question this time concerns the river itself.
+
+## 1.1112
+
+### Meaning
+
+“Lord, I wish to hear about the Ganga, the river that follows three paths. How did she traverse the three worlds and reach the ocean, lord of rivers and streams?”
+
+### Explanation
+
+The title *tripathaga*, going by three paths, gives rise to the question. Rama asks how one river came to flow through all three worlds.
+
+## 1.1113
+
+### Meaning
+
+Prompted by Rama’s words, the great sage Vishvamitra began to tell of the Ganga’s growth and birth.
+
+### Explanation
+
+Rama has asked about the river’s course. Vishvamitra begins further back, with the family into which she was born.
+
+## 1.1114
+
+### Meaning
+
+“Rama, Himavat, king of mountains, is a great store of minerals. He had two daughters whose beauty had no equal on earth.
+
+### Explanation
+
+Himavat enters the story both as a mountain rich in minerals and as the father of two girls.
+
+## 1.1115
+
+### Meaning
+
+“Their slender-waisted mother, Rama, was Meru’s daughter. Her name was Mena, the lovely and beloved wife of Himavat.
+
+### Explanation
+
+Both sides of the family trace their descent to mountains. Meru is the girls’ maternal grandfather.
+
+## 1.1116
+
+### Meaning
+
+“To her was born this Ganga, elder daughter of Himavat. His second daughter, descendant of Raghu, was named Uma.
+
+### Explanation
+
+The phrase “this Ganga” points back to the water beside the travellers. Uma and the river are sisters.
+
+## 1.1117
+
+### Meaning
+
+“Now all the gods, wishing to carry out a task of their own, asked the mountain king for his elder daughter Ganga, the river of the three paths.
+
+### Explanation
+
+The request is addressed to Himavat as the girl’s father. The nature of the gods’ task has yet to be explained.
+
+## 1.1118
+
+### Meaning
+
+“Wishing the three worlds well, Himavat gave his daughter in accordance with dharma. Ganga purifies the world and follows a path of her own choosing.
+
+### Explanation
+
+Two descriptions of Ganga’s course go together. She has three paths and the freedom to choose her way.
+
+## 1.1119
+
+### Meaning
+
+“The gods who sought the good of the three worlds accepted Ganga for their sake and took her away, their hearts content at having achieved their purpose.
+
+### Explanation
+
+The welfare of the three worlds is named twice. It is the purpose for which the gods receive Ganga and the wish that moves them.
+
+## 1.1120
+
+### Meaning
+
+“The mountain’s other daughter, delight of Raghu’s house, was rich in austerity. She took a stern and sacred vow and practised penance.
+
+### Explanation
+
+The story now turns to Uma. The word *tapodhana*, rich in austerity, has also been used of Vishvamitra.
+
+## 1.1121
+
+### Meaning
+
+“The best of mountains gave that daughter Uma, endowed with the power of fierce austerities and honoured by the world, to the peerless Rudra.
+
+### Explanation
+
+Himavat gives his younger daughter in marriage. Her husband is introduced here by the name Rudra.
+
+## 1.1122
+
+### Meaning
+
+“These, Rama, are the two daughters of the mountain king, honoured by the world, Ganga, best of rivers, and the goddess Uma.
+
+### Explanation
+
+The sage brings the sisters together by name after describing the different paths on which their father sent them.
+
+## 1.1123
+
+### Meaning
+
+“Now, my child, best of travellers, I have told you the whole account of how she who follows three paths first made her way to the sky.
+
+### Explanation
+
+The word *prathamam*, first, locates the stage of the river’s journey that the sage has explained so far.
+
+## 1.1124
+
+### Meaning
+
+“This lovely river of the gods, daughter of the mountain king, rose then to the world of the gods, stainless, bearing her waters.”
+
+### Explanation
+
+The Ganga’s first destination is the realm of the gods. The question of how she reached the other worlds remains open.
+
+## 1.1125
+
+### Meaning
+
+When the sage had finished speaking, the two heroes Rama and Lakshmana welcomed his story and addressed that foremost of sages.
+
+### Explanation
+
+The two brothers want to hear more. Their praise of the first account leads directly into their request for a fuller one.
+
+## 1.1126
+
+### Meaning
+
+“Brahmin, this excellent story you have told accords with dharma. You know all the details. Please tell us at length what befell the mountain king’s elder daughter among gods and men.
+
+### Explanation
+
+The brothers repeat the word *vistara*, a full account, in their description of Vishvamitra as one who knows the story in detail.
+
+## 1.1127
+
+### Meaning
+
+“For what reason does she who purifies the world purify three paths? How did Ganga, finest of rivers, come to be known as Tripathaga, the traveller of three paths?
+
+### Explanation
+
+The name Tripathaga is itself part of the question. The brothers ask why three paths should require the river’s purifying presence.
+
+## 1.1128
+
+### Meaning
+
+“What deeds are hers in the three worlds, knower of dharma?” As the descendant of Kakutstha spoke, Vishvamitra, rich in austerity,
+
+### Explanation
+
+The brothers began the request together. The poet now singles out Rama as the one putting the question to the sage.
+
+## 1.1129
+
+### Meaning
+
+told the whole story in full in the midst of the seers. “Long ago, Rama, when the great ascetic, the dark-throated god, had married,
+
+### Explanation
+
+The dark-throated god is Shiva. Vishvamitra begins the answer about Ganga with the marriage of her younger sister Uma.
+
+## 1.1130
+
+### Meaning
+
+he looked upon the goddess and began to make love to her. A hundred divine years passed while the wise Mahadeva, the dark-throated god, sported with her.
+
+### Explanation
+
+The word *maithuna* means sexual union. The duration of the union is measured in years of the gods.
+
+## 1.1131
+
+### Meaning
+
+“Yet no son was born to her, Rama, scorcher of enemies. All the gods gathered, with the Grandsire at their head.
+
+### Explanation
+
+The Grandsire is Brahma. The prospect of a birth after so long a union brings the gods together to consider what might follow.
+
+## 1.1132
+
+### Meaning
+
+“‘Who will be able to withstand the being born of this union?’ All the gods approached Shiva, bowed low and spoke.
+
+### Explanation
+
+Their question concerns the power of the child. It gives the reason for the request they are about to make of the father.
+
+## 1.1133
+
+### Meaning
+
+“‘God of gods, great god, devoted to the welfare of this world, show favour to the gods who bow before you.
+
+### Explanation
+
+The appeal opens by calling upon Shiva’s concern for the world. The gods present their act of homage as a plea for his favour.
+
+## 1.1134
+
+### Meaning
+
+“‘Best of gods, the worlds will be unable to bear your seed. Devote yourself to the austerities of Brahman and practise them together with the goddess.
+
+### Explanation
+
+Here *tejas*, radiance or power, is Shiva’s generative power in the physical form of his seed. The same word follows it through the story.
+
+## 1.1135
+
+### Meaning
+
+“‘For the welfare of the three worlds, hold your power within your own power. Save all these worlds. Do not bring them to nothing.’
+
+### Explanation
+
+The Sanskrit places *tejas* beside *tejasi*, asking Shiva to contain his seed within the very power from which it comes. The gods fear the loss of the entire inhabited world.
+
+## 1.1136
+
+### Meaning
+
+“Hearing the gods’ words, the great lord of all the worlds said to them all, ‘Very well.’ Then he spoke again.
+
+### Explanation
+
+Shiva gives his assent before raising a question about the part of his seed that has already left its place.
+
+## 1.1137
+
+### Meaning
+
+“‘Together with Uma I shall keep my power within my own power. May the gods and the earth find peace.
+
+### Explanation
+
+Shiva repeats the gods’ own expression for restraint. The word *nirvana* here names the relief he wishes for the gods and the earth.
+
+## 1.1138
+
+### Meaning
+
+“‘But this matchless seed of mine that has already been stirred from its place, who will bear it? Tell me, best of gods.’
+
+### Explanation
+
+Shiva separates what he can retain from what is already in motion. The gods must now name a bearer for it.
+
+## 1.1139
+
+### Meaning
+
+“At this the gods replied to the god whose banner bears the bull, ‘The earth will bear the seed that has been stirred today.’
+
+### Explanation
+
+The words *dhara*, earth, and *dharayishyati*, will bear, share the sense of supporting a weight.
+
+## 1.1140
+
+### Meaning
+
+“At their answer the mighty lord of the gods released his seed. It spread over the earth with all her mountains and forests.
+
+### Explanation
+
+The whole surface of the earth receives what the gods had feared the worlds would be unable to bear.
+
+## 1.1141
+
+### Meaning
+
+“Then the gods also addressed the eater of offerings. ‘Enter that mighty seed of Rudra, you and Vayu together.’
+
+### Explanation
+
+The eater of offerings is Agni, the fire into which offerings are poured. The gods send Wind to accompany Fire.
+
+## 1.1142
+
+### Meaning
+
+“When fire in turn had spread through it, it became the White Mountain and a heavenly thicket of reeds, bright as fire and the sun,
+
+### Explanation
+
+The name *Sharavana* describes a grove of *shara* reeds. The comparison with fire and sunlight gives the grove a brilliance of its own.
+
+## 1.1143
+
+### Meaning
+
+where the radiant Karttikeya, born of Fire, came into being. Then the gods and the companies of seers, turning to Uma and Shiva,
+
+### Explanation
+
+The child is named before the full account of his birth. The words *agni sambhava* identify Fire as the source from which he arose.
+
+## 1.1144
+
+### Meaning
+
+paid them great honour, their hearts full of delight. But the mountain’s daughter was indignant, Rama. Her eyes red with anger, she cursed all the gods. ‘Since you stopped me when I lay with my husband in the hope of a son,
+
+### Explanation
+
+The gods rejoice at what they have accomplished. Uma states what their intervention has cost her and names the reason for her curse.
+
+## 1.1145
+
+### Meaning
+
+you shall be unable to beget children on your own wives. From this day forward may your wives be childless!’
+
+### Explanation
+
+The curse answers the gods’ prevention of Uma’s conception by denying them children through their own wives.
+
+## 1.1146
+
+### Meaning
+
+“Having spoken thus to all the gods, she cursed the earth as well. ‘Earth, you shall have no single form. You shall be the wife of many.
+
+### Explanation
+
+The gods had named the earth to receive Shiva’s seed. Uma’s curse concerns both the shapes the earth will take and the number of her husbands.
+
+## 1.1147
+
+### Meaning
+
+“‘Foolish woman, you did not want me to have a son. Stained by my anger, you too shall never know the joy a son brings.’
+
+### Explanation
+
+The word *putra* occurs twice, first for the joy denied to the earth and then for the son Uma herself desired.
+
+## 1.1148
+
+### Meaning
+
+“Seeing all the gods in distress, the lord of the gods set out towards the quarter guarded by Varuna.
+
+### Explanation
+
+Varuna guards the west. The lord who sets out here is Shiva, whom the next verse calls Maheshvara.
+
+## 1.1149
+
+### Meaning
+
+“The great lord went to the northern flank of the mountain. There on a peak rising from Himavat he undertook austerities with the goddess.
+
+### Explanation
+
+Shiva and Uma take up the joint practice of austerity that the gods had requested in 1.1134.
+
+## 1.1150
+
+### Meaning
+
+“Rama, I have given you this full account of the mountain’s daughter. Now listen with Lakshmana as I tell you how the Ganga came forth.”
+
+### Explanation
+
+The mountain’s daughter in the story just completed is Uma. The sage turns again to her elder sister, about whom the brothers asked.
+
+## 1.1151
+
+### Meaning
+
+“While the god was practising austerities, the gods with Indra among them and Agni at their head went to the Grandsire in search of a commander for their army.
+
+### Explanation
+
+The god in retreat is Shiva. The other gods still need a leader for their forces and take their problem to Brahma.
+
+## 1.1152
+
+### Meaning
+
+“All the gods, Rama, with Indra among them and Agni at their head, bowed to the venerable Grandsire and spoke.
+
+### Explanation
+
+The repeated description of the delegation gives Agni the leading place in the approach to Brahma. He will also carry out the gods’ request.
+
+## 1.1153
+
+### Meaning
+
+“‘Lord, the blessed god who once granted us a commander has undertaken the highest austerity and is practising it with Uma.
+
+### Explanation
+
+The words *senapatir dattah* speak of a commander already granted. The gods have yet to see the birth of the leader they seek.
+
+## 1.1154
+
+### Meaning
+
+“‘You know how to order things. For the good of the worlds, arrange what must be done next. You are our highest refuge.’
+
+### Explanation
+
+The gods leave the next step to Brahma. The verb *samvidhatsva*, arrange, echoes their title for him as one who knows how to make provision.
+
+## 1.1155
+
+### Meaning
+
+“Hearing the gods’ words, the Grandsire of all the worlds spoke to them, comforting them with gentle words.
+
+### Explanation
+
+The title Grandsire is extended here to all the worlds whose welfare the gods have invoked.
+
+## 1.1156
+
+### Meaning
+
+“‘What the mountain’s daughter said will stand. You shall have no children by your own wives. Her words will hold good without fail. There is no doubt.
+
+### Explanation
+
+The mountain’s daughter here is Uma. Brahma affirms the force of her curse before telling the gods where their commander will be born.
+
+## 1.1157
+
+### Meaning
+
+“‘Here is the Ganga of the sky. Agni, eater of offerings, will beget a son by her, a conqueror of enemies who will command the army of the gods.
+
+### Explanation
+
+The Ganga has already ascended to heaven. Brahma points to that celestial river as the mother of the gods’ commander.
+
+## 1.1158
+
+### Meaning
+
+“‘The mountain king’s elder daughter will cherish that son. Uma will be well pleased with this, without a doubt.’
+
+### Explanation
+
+Brahma identifies Ganga as Uma’s elder sister when he anticipates Uma’s approval of the arrangement.
+
+## 1.1159
+
+### Meaning
+
+“Hearing his words, delight of Raghu’s house, all the gods felt their purpose fulfilled. They bowed down and honoured the Grandsire.
+
+### Explanation
+
+The gods’ satisfaction comes as soon as Brahma has told them what to do. The action now passes to Agni.
+
+## 1.1160
+
+### Meaning
+
+“All the gods went to lofty Kailasa, adorned with minerals, Rama, and charged Agni with bringing forth a son.
+
+### Explanation
+
+The mineral deposits of Kailasa recall the description of Himavat at the start of the account of Ganga’s birth.
+
+## 1.1161
+
+### Meaning
+
+“‘God, eater of offerings, accomplish this task for the gods. Radiant one, release the seed into the mountain’s daughter Ganga.’
+
+### Explanation
+
+Agni has already entered the seed of Rudra in 1.1141. The gods now direct him to discharge it into the river.
+
+## 1.1162
+
+### Meaning
+
+“Fire gave the gods his word. Approaching Ganga, he said, ‘Goddess, carry this child in your womb. It will please the gods.’
+
+### Explanation
+
+The word *garbha* can mean either the womb or the child it holds. Here Agni asks Ganga to bear the developing child.
+
+## 1.1163
+
+### Meaning
+
+“At these words she assumed a heavenly form. Seeing her magnificence, he spread out on every side.
+
+### Explanation
+
+The verb *avakiryata* describes a spreading or scattering. The next verse shows what that means for the many channels of the river.
+
+## 1.1164
+
+### Meaning
+
+“Then Fire poured himself over the goddess on every side. All the streams of the Ganga were filled, delight of Raghu’s house.
+
+### Explanation
+
+The pouring is described first from the side of Fire and then through its effect on the streams that make up Ganga.
+
+## 1.1165
+
+### Meaning
+
+“Then Ganga said to him who goes before all the gods, ‘Lord, I cannot bear your surging power.
+
+### Explanation
+
+Ganga addresses the god who led the others to Brahma. Her difficulty in bearing the seed recalls the gods’ earlier fear for the worlds.
+
+## 1.1166
+
+### Meaning
+
+“‘That fire is burning me. My mind is in anguish.’ Then Agni, who consumes the offerings of all the gods, said to Ganga,
+
+### Explanation
+
+Ganga describes the heat in her body and the distress in her mind. Agni’s answer directs her to the place where she can lay down the child.
+
+## 1.1167
+
+### Meaning
+
+“‘Lay this child here on the flank of Himavat.’ At Agni’s words, that brilliantly shining child
+
+### Explanation
+
+The child is to be deposited on the mountain that is Ganga’s own father. The description of the child’s light leads into the appearance of shining metals.
+
+## 1.1168
+
+### Meaning
+
+was released by radiant Ganga from her streams, sinless Rama. From what issued from her, shining like molten gold from the Jambu river,
+
+### Explanation
+
+The word *jambunada* names gold associated with the Jambu river. The comparison describes the light of the material that leaves the streams.
+
+## 1.1169
+
+### Meaning
+
+came gold of matchless brilliance when it touched the earth. From the very fierceness of its heat came copper and black iron.
+
+### Explanation
+
+The words *kanchana* and *hiranya* both name gold here. The account distinguishes its brilliance from the intense heat that produces the next two metals.
+
+## 1.1170
+
+### Meaning
+
+“Its dross became tin and lead. Thus, on reaching the earth, that substance grew into many kinds of metal.
+
+### Explanation
+
+The order of the metals follows their relation to the seed. Tin and lead arise from what the poet calls its *mala*, or residue.
+
+## 1.1171
+
+### Meaning
+
+“The instant the child was laid down, the whole forest clothing the mountain, dyed by its rays, turned to gold.
+
+### Explanation
+
+The transformation reaches beyond the earth to the trees. The verb for colouring pictures the child’s radiance spreading over the slopes.
+
+## 1.1172
+
+### Meaning
+
+“From that time, Rama, gold, bright as fire, has been known as Jatarupa. Tiger among men, grass, trees, creepers and shrubs all turn to gold.
+
+### Explanation
+
+The name Jatarupa links *jata*, born, with *rupa*, form or beauty. The sage gives the name in the midst of the account of the child’s birth.
+
+## 1.1173
+
+### Meaning
+
+“When the boy was born, the gods with Indra and the hosts of Maruts appointed the Krittikas to provide him with milk.
+
+### Explanation
+
+The Krittikas are the stars of the Pleiades. The task of feeding the child gives them a share in his parentage.
+
+## 1.1174
+
+### Meaning
+
+“They made a solemn agreement before giving milk to the newborn child. ‘This boy is the son of us all,’ they resolved.
+
+### Explanation
+
+The Krittikas agree to nurse the boy on the understanding that he will belong to them all.
+
+## 1.1175
+
+### Meaning
+
+“Then all the gods said, ‘As Karttikeya, this son will be famous in the three worlds. Of that there is no doubt.’
+
+### Explanation
+
+The name Karttikeya identifies him as the son of the Krittikas. The gods’ declaration gives public force to the women’s agreement.
+
+## 1.1176
+
+### Meaning
+
+“Hearing their words, they bathed the child who had slipped forth in the outflow from the womb. He shone with surpassing beauty like a flame.
+
+### Explanation
+
+The Sanskrit leaves the bathers unnamed here. The word *skanna*, slipped or fallen, prepares for the second name the gods give the child.
+
+## 1.1177
+
+### Meaning
+
+“The gods called mighty-armed Karttikeya, bright as fire, Skanda, descendant of Kakutstha, because he had slipped forth in the outflow from the womb.
+
+### Explanation
+
+The sage draws the name Skanda from the verb behind *skanna*. The child thus has one name from his nurses and another from the manner of his birth.
+
+## 1.1178
+
+### Meaning
+
+“Then the finest milk flowed from the Krittikas. The boy grew six faces and took the milk from the breasts of all six.
+
+### Explanation
+
+The repeated number six connects the child’s form to the number of women nursing him. Each can give him milk at once.
+
+## 1.1179
+
+### Meaning
+
+“After drinking the milk, that mighty child, his body still tender, defeated the ranks of the Daitya armies in a single day by his own valour.
+
+### Explanation
+
+The boy’s victories come while he still has the soft body of an infant. The words *eka ahna* measure the feat in a single day.
+
+## 1.1180
+
+### Meaning
+
+“Then all the immortals gathered with Agni at their head and anointed the radiant boy commander of the hosts of the gods.
+
+### Explanation
+
+The anointing gives the child the office the gods sought to fill when they approached Brahma. Agni again stands at their head.
+
+## 1.1181
+
+### Meaning
+
+“Rama, I have told you this full account of Ganga and the blessed and holy birth of Kumara.
+
+### Explanation
+
+Kumara means a boy or prince and is another name for Skanda. The sage joins the story of his birth to that of the river who carried him.
+
+## 1.1182
+
+### Meaning
+
+“The man on earth who is devoted to Karttikeya, descendant of Kakutstha, lives long, has sons and grandsons, and comes to dwell in the same world as Skanda.”
+
+### Explanation
+
+The promise concerns both a man’s life on earth and the realm he reaches afterwards. The word *salokyata* means sharing the same world with the god.
+
+## 1.1183
+
+### Meaning
+
+After telling Rama that story in sweetly sounding words, Kaushika spoke again to the descendant of Kakutstha.
+
+### Explanation
+
+The sage has told of the Ganga in heaven. To explain how she reached the earth, he now turns to the kings of Rama’s own city.
+
+## 1.1184
+
+### Meaning
+
+“Long ago a valiant king ruled Ayodhya. His name was Sagara. He was a righteous man who longed for children but had none.
+
+### Explanation
+
+The words *prajakama* and *apraja* place the king’s desire for offspring beside his childlessness. The same need moved Dasharatha to undertake his sacrifice.
+
+## 1.1185
+
+### Meaning
+
+“Rama, Sagara’s elder wife was the daughter of the king of Vidarbha. Her name was Keshini. She was devoted to dharma and spoke the truth.
+
+### Explanation
+
+The sage introduces the two queens in order of seniority. Keshini’s family is identified by its kingdom.
+
+## 1.1186
+
+### Meaning
+
+“His second wife, known as Sumati, was the daughter of Arishtanemi and the sister of Suparna.
+
+### Explanation
+
+Suparna is Garuda. His kinship with Sumati will matter to the fate of her sons.
+
+## 1.1187
+
+### Meaning
+
+“The great king went to Himavat with both wives and practised austerities on the mountain at Bhrigu’s spring.
+
+### Explanation
+
+The name of the spring identifies the seer whose favour the king wins through his observance.
+
+## 1.1188
+
+### Meaning
+
+“At the end of a hundred years the sage Bhrigu, foremost of those who keep their word, was pleased with Sagara’s austerities and granted him a boon.
+
+### Explanation
+
+The word *vara* occurs twice with different senses. Bhrigu gives a boon and is himself the best among truthful men.
+
+## 1.1189
+
+### Meaning
+
+“‘Blameless one, you shall have a great abundance of offspring. Bull among men, you shall win unequalled fame in the world.
+
+### Explanation
+
+Bhrigu first announces the result for Sagara himself. The next words divide the gift between the two queens.
+
+## 1.1190
+
+### Meaning
+
+“‘One wife, my child, will bear you a son to carry on your line. The other will bear sixty thousand sons.’
+
+### Explanation
+
+The promise distinguishes the single son who will continue the family from the thousands born to the other wife.
+
+## 1.1191
+
+### Meaning
+
+“The two princesses, delighted at his words, won the great sage’s favour and spoke to him with their palms cupped together.
+
+### Explanation
+
+The poet calls the two women princesses in their own right. Their gesture introduces a joint request.
+
+## 1.1192
+
+### Meaning
+
+“‘Brahmin, which of us is to have one son? Which will bear many? We both wish to hear, Brahmin. May your words come true.’
+
+### Explanation
+
+Bhrigu has yet to say which wife will receive which gift. The queens ask him to make the distinction.
+
+## 1.1193
+
+### Meaning
+
+“At these words of the two queens, Bhrigu, devoted to dharma, gave them this noble answer. ‘Let your own wishes decide the matter.
+
+### Explanation
+
+The key word is *svacchanda*, one’s own choice. Bhrigu leaves the decision to the women who will bear the children.
+
+## 1.1194
+
+### Meaning
+
+“‘Let it be either one son to carry on the line or many sons of great strength, famous and full of enterprise. Which of you desires which boon?’
+
+### Explanation
+
+The choice is between the future of the line through one son and the might and fame of many sons.
+
+## 1.1195
+
+### Meaning
+
+“At the sage’s words, Rama, delight of Raghu’s house, Keshini chose in the king’s presence the son who would continue the line.
+
+### Explanation
+
+The elder wife makes her choice first. The king witnesses the decision Bhrigu has entrusted to her.
+
+## 1.1196
+
+### Meaning
+
+“Sumati, Suparna’s sister, chose the sixty thousand sons, men of great enterprise and renown.
+
+### Explanation
+
+The wording repeats two qualities Bhrigu promised the many sons. The poet names Sumati’s brother again as she makes her choice.
+
+## 1.1197
+
+### Meaning
+
+“The king circled the seer with his right side towards him and bowed his head. Then, delight of Raghu’s house, he went back to his city with his wives.
+
+### Explanation
+
+The king takes leave of Bhrigu with the reverent circuit called *pradakshina*. All three return to Ayodhya.
+
+## 1.1198
+
+### Meaning
+
+“In due course Keshini, the elder wife, gave birth to a son of Sagara known as Asamanja.
+
+### Explanation
+
+The fulfilment of Bhrigu’s promise begins with the birth of the single son. His name will connect the next generations to Sagara.
+
+## 1.1199
+
+### Meaning
+
+“Sumati, tiger among men, gave birth to a gourd containing her offspring. When the gourd split open, sixty thousand sons came out.
+
+### Explanation
+
+The single birth from Sumati gives rise to the whole multitude promised to her. The word *tumba* is repeated for the gourd and its breaking open.
+
+## 1.1200
+
+### Meaning
+
+“The nurses raised them in jars filled with ghee. After a long time they all reached youth.
+
+### Explanation
+
+The vessels are the means by which the nurses rear the children after they emerge from the gourd.
+
+## 1.1201
+
+### Meaning
+
+“In the course of those long years Sagara’s sixty thousand sons grew resplendent in beauty and youth.
+
+### Explanation
+
+The sage repeats the passage of time, now drawing attention to the appearance of the grown princes.
+
+## 1.1202
+
+### Meaning
+
+“But Sagara’s eldest son, best of men, would seize children, delight of Raghu’s house, and take them to the waters of the Sarayu.
+
+### Explanation
+
+The story turns back to Asamanja. The Sarayu is the river on which Ayodhya stands.
+
+## 1.1203
+
+### Meaning
+
+“There he would throw them in and laugh as he watched them sink. He did this again and again. So wicked was his conduct, so great the harm he did to good people,
+
+### Explanation
+
+The word *nityam* makes clear that the prince repeatedly did this. The account singles out his laughter as he watched the children sink.
+
+## 1.1204
+
+### Meaning
+
+so intent was he on hurting the townspeople, that his father banished him from the city. That Asamanja had a valiant son named Anshuman,
+
+### Explanation
+
+The king expels the very son through whom his line is to continue. The next generation has already been born.
+
+## 1.1205
+
+### Meaning
+
+esteemed by everyone and always ready with a kind word for all. Then, after a long time, a thought arose
+
+### Explanation
+
+The people’s regard for Anshuman follows the account of his father’s cruelty towards them. The final words begin a new episode in Sagara’s reign.
+
+## 1.1206
+
+### Meaning
+
+in Sagara’s mind, best of men, and became a firm resolve. ‘I shall offer a sacrifice.’ Having made his decision, the king, versed in the Vedas, began the sacrificial rites with his band of teachers.”
+
+### Explanation
+
+The verb *yajeyam* gives the king’s resolution in his own words. The sage has yet to tell Rama what happened during the sacrifice.
+
+## 1.1207
+
+### Meaning
+
+At the end of the story Rama, the delight of Raghu’s house, was overjoyed at what he had heard from Vishvamitra. He spoke to the sage, who seemed a blazing fire.
+
+### Explanation
+
+The comparison with fire recalls how the sage appeared to the brothers after the completion of his own sacrifice in 1.1004.
+
+## 1.1208
+
+### Meaning
+
+“May you prosper! I want to hear this story in full. Brahmin, how did my ancestor perform the sacrifice?”
+
+### Explanation
+
+Rama calls Sagara *purvaja*, one born before him in his own family. He asks how the decision to sacrifice was put into effect.
+
+## 1.1209
+
+### Meaning
+
+At these words Vishvamitra, full of interest himself, spoke to the descendant of Kakutstha with the hint of a smile.
+
+### Explanation
+
+The phrase *prahasann iva* captures the expression on the sage’s face just as he resumes his story.
+
+## 1.1210
+
+### Meaning
+
+“Listen, Rama, to the full account of the great Sagara. There is the mountain famed as Himavat, father-in-law of Shankara.
+
+### Explanation
+
+Shankara is Shiva. His marriage to Uma in the previous story gives the mountain king his title here.
+
+## 1.1211
+
+### Meaning
+
+“He faces Mount Vindhya, and the two look upon each other. Between them, best of men, that sacrifice took place.
+
+### Explanation
+
+The two mountain ranges become figures facing one another across the land where Sagara held his sacrifice.
+
+## 1.1212
+
+### Meaning
+
+“That country, tiger among men, is commended for sacrificial rites. The charge of Sagara’s wandering horse, descendant of Kakutstha, fell to a great chariot warrior armed with a powerful bow,
+
+### Explanation
+
+The expression *ashva charya* refers to the horse’s course during a horse sacrifice. A warrior must accompany the animal as it roams.
+
+## 1.1213
+
+### Meaning
+
+Anshuman, my child, who acted according to Sagara’s wishes. At a critical moment in the sacrifice, Vasava assumed the form of a Rakshasa and stole the sacrificial horse. As the great king’s horse was being carried off, descendant of Kakutstha,
+
+### Explanation
+
+Vasava is Indra. The reader knows the thief’s identity from the start. The disguise will send Sagara’s sons in search of a Rakshasa.
+
+## 1.1214
+
+### Meaning
+
+all the teachers said to the king who was performing the sacrifice, ‘At this very moment in the rite the sacrificial horse is being spirited away!
+
+### Explanation
+
+The teachers see a threat to the continuity of the rite. They address Sagara in his role as *yajamana*, the man for whom it is performed.
+
+## 1.1215
+
+### Meaning
+
+“‘Kill the thief, descendant of Kakutstha, and have the horse brought back. A breach in the sacrifice will bring misfortune on us all.
+
+### Explanation
+
+Here the address “descendant of Kakutstha” is made to Sagara. Elsewhere in the telling Vishvamitra uses the same ancestral name for Rama.
+
+## 1.1216
+
+### Meaning
+
+“‘Act then, king, in such a way that the sacrifice may be completed without a breach.’ Hearing the teachers’ words, the ruler in that assembly
+
+### Explanation
+
+The teachers repeat the image of a breach, *chhidra*, when they call for an unbroken rite, *achhidra*.
+
+## 1.1217
+
+### Meaning
+
+said to his sixty thousand sons, ‘My sons, bulls among men, I cannot tell which way the Rakshasas have gone.
+
+### Explanation
+
+Sagara knows neither the thief’s true identity nor the path he followed. His order will send the sons across the whole earth.
+
+## 1.1218
+
+### Meaning
+
+“‘Men of great merit, purified by mantras, have undertaken this great rite. Go then and search, my dear sons. May all be well with you.
+
+### Explanation
+
+The king speaks of the men entrusted with the sacrifice before giving his sons their own part in saving it.
+
+## 1.1219
+
+### Meaning
+
+“‘Traverse the entire earth with the ocean for her garland. My sons, let each of you cover a stretch of one yojana.
+
+### Explanation
+
+Sagara gives the search a measure for each man. The poet later sets the total extent beside the number of the sons.
+
+## 1.1220
+
+### Meaning
+
+“‘Dig the earth until the horse comes into view. By my command seek out the very man who stole it.
+
+### Explanation
+
+The order goes beyond a search over the surface. Sagara requires the digging to continue until the horse is actually seen.
+
+## 1.1221
+
+### Meaning
+
+“‘I have undergone consecration. I shall stay here with my grandson and the company of teachers until the horse is found. May you prosper!’
+
+### Explanation
+
+The grandson who stays behind with the consecrated king is Anshuman, the warrior who accompanied the horse.
+
+## 1.1222
+
+### Meaning
+
+“Rama, all those mighty princes set out gladly over the face of the earth, bound by their father’s command.
+
+### Explanation
+
+The command is described as the force directing the brothers’ actions. The word *yantrita* suggests being held to a course.
+
+## 1.1223
+
+### Meaning
+
+“They crossed the whole earth without finding the horse. Then, tiger among men, each of those mighty men split open a stretch of ground a yojana across with arms that struck like thunderbolts.
+
+### Explanation
+
+The words giving the extent of each man’s digging run together awkwardly here. Sagara’s order in 1.1219 supplies the measure of one yojana apiece.
+
+## 1.1224
+
+### Meaning
+
+“The earth roared as they tore her open with spears like thunderbolts and with terrible ploughs, delight of Raghu’s house.
+
+### Explanation
+
+The comparison with a thunderbolt passes from the brothers’ arms to the points of their spears. The earth herself gives voice to the assault.
+
+## 1.1225
+
+### Meaning
+
+“An unbearable cry rose from the creatures they were slaughtering, Rama, the Nagas, the Asuras and the Rakshasas.
+
+### Explanation
+
+The sound of the earth splitting is followed by the cries of those who live in it. Three groups of victims are named.
+
+## 1.1226
+
+### Meaning
+
+“Rama, delight of Raghu’s house, they split open sixty thousand yojanas of earth, down to the great lower realm of Rasatala.
+
+### Explanation
+
+The measure is the sum of the individual allotments. Rasatala is the region below the earth reached by the diggers.
+
+## 1.1227
+
+### Meaning
+
+“Digging in this way, tiger among kings, the princes went all around Jambudvipa, crowded with mountains.
+
+### Explanation
+
+The sage names the land of the search Jambudvipa. Its mountains offer no limit to the order to dig everywhere.
+
+## 1.1228
+
+### Meaning
+
+“Then the gods, the Gandharvas, the Asuras and the serpents, all alarmed, went to the Grandsire.
+
+### Explanation
+
+The danger brings gods and Asuras together in the same delegation. They seek help from Brahma.
+
+## 1.1229
+
+### Meaning
+
+“With downcast faces they sought the great one’s favour. In utter terror they addressed these words to the Grandsire.
+
+### Explanation
+
+The appeal begins with a gesture of submission. The words that follow tell Brahma what the search has become.
+
+## 1.1230
+
+### Meaning
+
+“‘Lord, Sagara’s sons are digging up the whole earth. They are killing many great beings that live in the waters.
+
+### Explanation
+
+The complaint adds the creatures of the waters to those already named among the victims of the digging.
+
+## 1.1231
+
+### Meaning
+
+“‘Sagara’s sons strike at every living thing, crying, “Here is the one who robbed us of our sacrifice! He is carrying off the horse!”’
+
+### Explanation
+
+The speakers quote the accusation made against each new creature the brothers encounter. The horse has still not been found.
+
+## 1.1232
+
+### Meaning
+
+“The venerable Grandsire heard the gods and answered them, so greatly frightened and bewildered by the power of fate.
+
+### Explanation
+
+The name *Kritanta* evokes the power that brings things to their destined end. Brahma’s answer looks ahead to the end of Sagara’s sons.
+
+## 1.1233
+
+### Meaning
+
+“‘This whole earth is the queen of wise Vasudeva, also called Madhava. That very lord, the blessed one,
+
+### Explanation
+
+The wording around *Madhava* is broken in this reading. Vasudeva and Madhava are names of Vishnu, and the following verse gives the form he has taken.
+
+## 1.1234
+
+### Meaning
+
+has taken the form of Kapila and continually supports the earth. The fire of his anger will burn the king’s sons.
+
+### Explanation
+
+The two words *dharayati* and *dhara* bring together the act of supporting and the earth that is supported. Kapila will defend her against the diggers.
+
+## 1.1235
+
+### Meaning
+
+“‘The breaking open of the earth has long been foreseen, as has the destruction of Sagara’s sons, by those whose sight reaches far.’
+
+### Explanation
+
+The final words *dirgha darshinam* can also be read with “sons.” Here they refer to the seers who foresaw both events.
+
+## 1.1236
+
+### Meaning
+
+“At the Grandsire’s words the thirty-three gods, overjoyed, went back the way they had come, conqueror of foes.
+
+### Explanation
+
+The thirty-three gods leave with the assurance that the damage to the earth and its authors’ fate have already been foreseen.
+
+## 1.1237
+
+### Meaning
+
+“As the earth was being torn open, a great noise rose from Sagara’s sons, a crash like a thunderclap.
+
+### Explanation
+
+The story returns from Brahma’s answer to the sound of the digging. This time it is the brothers themselves who make the din.
+
+## 1.1238
+
+### Meaning
+
+“After breaking through the whole earth and making a circuit of her, all Sagara’s sons came together and spoke to their father.
+
+### Explanation
+
+The brothers report as one body after searching the separate stretches assigned to them.
+
+## 1.1239
+
+### Meaning
+
+“‘We have gone round the entire earth and cut down mighty beings, gods, Danavas, Rakshasas, Pishachas, snakes and serpents.
+
+### Explanation
+
+The sons freely recount the slaughter that brought the gods before Brahma. The two final words are both names for serpents.
+
+## 1.1240
+
+### Meaning
+
+“‘Yet we see neither your horse nor the man who stole it. What shall we do? May you prosper! Consider what course to take.’
+
+### Explanation
+
+The search has failed on both counts. The brothers turn back to the king for a fresh decision.
+
+## 1.1241
+
+### Meaning
+
+“Hearing his sons’ report, Sagara, foremost of kings, spoke in anger, delight of Raghu’s house.
+
+### Explanation
+
+The king’s anger intervenes between the sons’ request for advice and his renewed command to dig.
+
+## 1.1242
+
+### Meaning
+
+“‘Dig deeper. May you prosper! Break through the surface of the earth and find the thief who took the horse. Come back when your work is done.’
+
+### Explanation
+
+The instruction now makes finding the thief a condition of return. The printed text runs *talam*, surface, and *ashva*, horse, together.
+
+## 1.1243
+
+### Meaning
+
+“On receiving the command of their father, the great Sagara, the sixty thousand sons rushed towards Rasatala.
+
+### Explanation
+
+The second search begins in the region below the earth. The description now follows the brothers from one direction to another.
+
+## 1.1244
+
+### Meaning
+
+“As they dug there they saw Virupaksha, an elephant of the quarters, huge as a mountain, holding up the surface of the earth.
+
+### Explanation
+
+The first of the elephants guarding the compass points appears in the east. The brothers discover the bearer of the very surface they have been breaking open.
+
+## 1.1245
+
+### Meaning
+
+“The great elephant Virupaksha bore the whole earth on his head, with all her mountains and forests, delight of Raghu’s house.
+
+### Explanation
+
+The mountains that gave the measure of the elephant’s size are included in the burden resting on his head.
+
+## 1.1246
+
+### Meaning
+
+“At times, descendant of Kakutstha, the great elephant grows weary and shifts his head to rest it. Then the earth quakes.
+
+### Explanation
+
+The sage explains an earthquake as the movement of the ground when its bearer seeks relief from his burden.
+
+## 1.1247
+
+### Meaning
+
+“Rama, they honoured that great elephant, guardian of the quarter, by circling him with their right sides towards him. Then they went on, breaking through Rasatala.
+
+### Explanation
+
+The brothers show the guardian the respect of a *pradakshina*. They will repeat this gesture before each of the other elephants.
+
+## 1.1248
+
+### Meaning
+
+“Having broken through the east, they next dug through the south. There in the southern quarter too they saw a great elephant,
+
+### Explanation
+
+The order of the search is now clear. The brothers turn from the eastern elephant to his counterpart in the south.
+
+## 1.1249
+
+### Meaning
+
+the noble Mahapadma, like a vast mountain, bearing the earth on his head. They were filled with the utmost wonder.
+
+### Explanation
+
+The southern elephant shares Virupaksha’s mountain-like size and his task of bearing the earth.
+
+## 1.1250
+
+### Meaning
+
+“The sixty thousand sons of the great Sagara made a reverent circuit of him and dug through the western quarter.
+
+### Explanation
+
+The full number of the brothers is repeated as the search moves from south to west.
+
+## 1.1251
+
+### Meaning
+
+“In the west too those mighty men saw a guardian elephant, the great Saumanasa, like a mountain.
+
+### Explanation
+
+Here the word for mountain is *achala*, the immovable one. It conveys the steadiness of the western guardian.
+
+## 1.1252
+
+### Meaning
+
+“They circled him reverently and asked after his health. Then they dug their way towards the quarter of Soma.
+
+### Explanation
+
+The question about the elephant’s well-being accompanies the usual circuit. The following verse names Soma’s quarter as the north.
+
+## 1.1253
+
+### Meaning
+
+“In the north, best of Raghus, they saw Bhadra, white as snow, bearing this earth on his splendid body.
+
+### Explanation
+
+The adjective *bhadra*, auspicious or splendid, repeats the name Bhadra in the description of the elephant’s body.
+
+## 1.1254
+
+### Meaning
+
+“All sixty thousand sons touched him and made a reverent circuit of him. Then they broke through the surface of the earth.
+
+### Explanation
+
+Touching Bhadra accompanies the last of the four circuits. The brothers have now visited all four guardians.
+
+## 1.1255
+
+### Meaning
+
+“Then Sagara’s sons turned to the renowned quarter between east and north. There in their anger all the sons of Sagara dug into the earth.
+
+### Explanation
+
+The two direction words form the northeast. With the four principal quarters searched, the brothers turn to the space between two of them.
+
+## 1.1256
+
+### Meaning
+
+“There those great men, terrible in their speed and immense in strength, saw Kapila, the eternal Vasudeva.
+
+### Explanation
+
+The identity of Kapila fulfils the Grandsire’s prediction in 1.1233–34. The brothers will judge him by what they see beside him.
+
+## 1.1257
+
+### Meaning
+
+“They saw the horse too, grazing a little way from the god. Every one of them rejoiced beyond measure, delight of Raghu’s house.
+
+### Explanation
+
+The horse is close to Kapila and free to graze. That is all the brothers have seen before they make their accusation.
+
+## 1.1258
+
+### Meaning
+
+“Taking him for the horse thief, their eyes wild with anger, they took up digging tools and ploughs, trees of many kinds and rocks,
+
+### Explanation
+
+The tools of the search are now weapons. The brothers have mistaken Kapila for the thief whom the narrator identified as Indra.
+
+## 1.1259
+
+### Meaning
+
+and rushed at him in fury. ‘Stop! Stop!’ they cried. ‘You are the one who stole our sacrificial horse!
+
+### Explanation
+
+The repeated command *tishtha* is a challenge to stand and face them. They put the charge directly to Kapila.
+
+## 1.1260
+
+### Meaning
+
+“‘Fool, know that we who have come upon you are the sons of Sagara!’ At these words of theirs, delight of Raghu’s house, Kapila
+
+### Explanation
+
+The brothers give their father’s name as they confront the seer. Kapila’s reply will be a single sound.
+
+## 1.1261
+
+### Meaning
+
+was seized with great anger and uttered a mighty ‘Hum!’ Then, descendant of Kakutstha, the great Kapila of immeasurable power reduced all Sagara’s sons to heaps of ashes.
+
+### Explanation
+
+The single cry brings about the destruction Brahma foretold. All sixty thousand brothers meet the same end together.
+
+## 1.1262
+
+### Meaning
+
+“When King Sagara realised how long his sons had been gone, delight of Raghu’s house, he spoke to his grandson, shining with a radiance all his own.
+
+### Explanation
+
+The king has waited at the sacrificial ground with Anshuman. He knows how long the search has lasted but has yet to learn what became of his sons.
+
+## 1.1263
+
+### Meaning
+
+“‘You are brave and well trained. In prowess you are the equal of your forefathers. Find out what became of your uncles and who carried off the horse.
+
+### Explanation
+
+The word *pitarah*, fathers, here denotes the brothers of Anshuman’s father Asamanja. Sagara adds their fate to the original object of the search.
+
+## 1.1264
+
+### Meaning
+
+“‘The creatures beneath the earth are powerful and huge. Take up your bow and your sword to ward them off.
+
+### Explanation
+
+Sagara expects his grandson to follow the path below ground. He equips him to defend himself against the beings who live there.
+
+## 1.1265
+
+### Meaning
+
+“‘Salute those worthy of a salute and kill those who obstruct you. Come back successful, having brought my sacrifice to completion.’
+
+### Explanation
+
+The king gives two different instructions for those Anshuman may meet. On his way he will have occasion to follow the first repeatedly.
+
+## 1.1266
+
+### Meaning
+
+“With these full instructions from the great Sagara, Anshuman took his bow and sword and set out with swift strides.
+
+### Explanation
+
+The epithet *laghuvikrama* suggests the lightness of his step. It returns when he leaves the guardian elephants.
+
+## 1.1267
+
+### Meaning
+
+“At the king’s bidding, best of men, he took the underground path his mighty uncles had dug.
+
+### Explanation
+
+Anshuman can follow the passage cut by the very men he is looking for. Their work has left a visible trail.
+
+## 1.1268
+
+### Meaning
+
+“The radiant prince saw the elephant of the quarter receiving homage from gods, Danavas, Rakshasas, Pishachas, birds and serpents.
+
+### Explanation
+
+Many of the very kinds of beings that the diggers reported killing appear here as worshippers of the guardian.
+
+## 1.1269
+
+### Meaning
+
+“He walked around the elephant with his right side towards him, asked after his health, then enquired about his uncles and the thief who had taken the horse.
+
+### Explanation
+
+The respectful circuit and the question about the guardian’s health come before Anshuman makes his own request for information.
+
+## 1.1270
+
+### Meaning
+
+“Hearing this, the wise guardian elephant replied, ‘Son of Asamanja, you will soon return with the horse, your purpose accomplished.’
+
+### Explanation
+
+The elephant addresses Anshuman by his father’s name. He promises the recovery of the horse while saying nothing of the uncles.
+
+## 1.1271
+
+### Meaning
+
+“On hearing these words he went on to question all the elephants of the quarters, each in order and with the proper courtesies.
+
+### Explanation
+
+The order of the encounters follows the search of Sagara’s sons. Anshuman observes the same etiquette at each stop.
+
+## 1.1272
+
+### Meaning
+
+“All those guardians of the quarters, skilled in speech and wise in the use of words, received him with honour and urged him on. ‘You will go back with the horse.’
+
+### Explanation
+
+The other elephants repeat the assurance of the first. The words *sa hayah* mean that the horse will accompany him.
+
+## 1.1273
+
+### Meaning
+
+“At their words the swift-footed prince went on to the place where his uncles, the sons of Sagara, had been reduced to heaps of ashes.
+
+### Explanation
+
+The search reaches its first object. Anshuman finds the remains of the men whose long absence had alarmed the king.
+
+## 1.1274
+
+### Meaning
+
+“Grief overcame the son of Asamanja. In terrible anguish at their violent deaths, he cried aloud.
+
+### Explanation
+
+The repeated words for sorrow describe both the loss of self-command and the cry it draws from Anshuman.
+
+## 1.1275
+
+### Meaning
+
+“There, not far away, that tiger among men, weighed down by pain and grief, saw the sacrificial horse grazing.
+
+### Explanation
+
+The horse is still grazing close by, just as it was when the uncles first saw it. Anshuman’s next thought is for the dead.
+
+## 1.1276
+
+### Meaning
+
+“Wishing to perform the water rite for those princes, the radiant Anshuman looked for water but could see no pool.
+
+### Explanation
+
+The *jala kriya* is an offering of water for the dead. The search for the horse has ended and a search for water begins.
+
+## 1.1277
+
+### Meaning
+
+“He cast his keen gaze about him and saw the lord of birds, Suparna, swift as the wind, the maternal uncle of his own uncles, Rama.
+
+### Explanation
+
+Suparna is the brother of Sumati, mother of Sagara’s sixty thousand sons. The family connection explains his presence at the place where they died.
+
+## 1.1278
+
+### Meaning
+
+“That mighty son of Vinata said to him, ‘Do not grieve, tiger among men. The world approves of this slaying.
+
+### Explanation
+
+The name Vainateya identifies Suparna by his mother Vinata. He begins by telling Anshuman how the world judges the death of his kinsmen.
+
+## 1.1279
+
+### Meaning
+
+“‘Kapila of immeasurable power has burned up these mighty men. Wise one, you must not offer them ordinary water.
+
+### Explanation
+
+Suparna distinguishes the water Anshuman has been seeking from the water required for men consumed by Kapila’s fire.
+
+## 1.1280
+
+### Meaning
+
+“‘The Ganga is Himavat’s eldest daughter, bull among men. In her waters, mighty-armed one, perform the water rite for your uncles.
+
+### Explanation
+
+The elder daughter whose course Rama asked about now enters the history of his ancestors. Her water alone is prescribed for their rite.
+
+## 1.1281
+
+### Meaning
+
+“‘Let the river beloved of the world purify these men who have been reduced to heaps of ashes. When the Ganga, beloved of the world, has moistened these ashes, all sixty thousand sons will go to heaven.
+
+### Explanation
+
+The same epithet is given to the river twice. The promised result depends on her water actually touching the ashes.
+
+## 1.1282
+
+### Meaning
+
+“‘Now take the horse and leave, fortunate one, bull among men. Hero, you must bring your grandfather’s sacrifice to completion.’
+
+### Explanation
+
+Suparna gives Anshuman an immediate duty that he can fulfil by returning with the horse. The coming of the river must wait.
+
+## 1.1283
+
+### Meaning
+
+“At Suparna’s words the valiant and illustrious Anshuman took the horse and hastened back.
+
+### Explanation
+
+The return with the horse fulfils the promise the guardian elephants made to Anshuman on his way below ground.
+
+## 1.1284
+
+### Meaning
+
+“He came to the king, still under consecration, and reported just what had happened and what Suparna had said, delight of Raghu’s house.
+
+### Explanation
+
+Sagara has remained at the sacrificial ground as he promised. The report brings him both the news of his sons and the instructions for their release.
+
+## 1.1285
+
+### Meaning
+
+“Hearing Anshuman’s dreadful account, the king completed the sacrifice according to the ritual manual and the prescribed rules.
+
+### Explanation
+
+The threatened interruption is over. The double expression *yatha kalpam yatha vidhi* stresses the correctness of the completed rites.
+
+## 1.1286
+
+### Meaning
+
+“His sacrifice performed, the illustrious ruler returned to his city. But the king could reach no decision about how to bring the Ganga down.
+
+### Explanation
+
+The horse has been recovered and the rite completed. The other task in Suparna’s message has no solution yet.
+
+## 1.1287
+
+### Meaning
+
+“A long time passed without the great king reaching a decision. After ruling for thirty thousand years he went to heaven.
+
+### Explanation
+
+Sagara’s life ends with the ashes of his sons still awaiting the Ganga. The task will pass to those who inherit his kingdom.
+
+## 1.1288
+
+### Meaning
+
+“When Sagara met the fate that time brings to all, Rama, the people of the kingdom chose the righteous Anshuman as king.
+
+### Explanation
+
+The expression *kaladharma*, the law of time, is a way of speaking of death. Sagara’s grandson now takes his place on the throne.
+
+## 1.1289
+
+### Meaning
+
+“Anshuman became a very great king, delight of Raghu’s house. He had a noble son known as Dilipa.
+
+### Explanation
+
+The royal line continues through Anshuman as Bhrigu’s promise to Keshini required. Dilipa is Sagara’s great-grandson.
+
+## 1.1290
+
+### Meaning
+
+“He entrusted the kingdom to Dilipa, delight of Raghu’s house, and on a lovely peak of Himavat practised the harshest austerities.
+
+### Explanation
+
+Anshuman hands the government to his son before retiring to the mountain. Himavat is the father of the river the family needs.
+
+## 1.1291
+
+### Meaning
+
+“For thirty-two thousand years that king of great renown lived in a grove of austerities. Rich in the power of his penance, he attained heaven.
+
+### Explanation
+
+The thirty-two thousand years measure Anshuman’s stay in the hermitage. The account gives his own ascent to heaven while the fate of his uncles remains unresolved.
+
+## 1.1292
+
+### Meaning
+
+“When radiant Dilipa heard of the slaughter of his grandfather’s generation, grief clouded his judgement and he could come to no decision.
+
+### Explanation
+
+The word *paitamaha* points to Sagara’s sons, the brothers of Dilipa’s grandfather Asamanja. The problem that eluded Sagara now confronts Dilipa.
+
+## 1.1293
+
+### Meaning
+
+“‘How can the Ganga be brought down? How can I perform the water rite for them? How can I bring them safely across?’ These questions occupied his mind.
+
+### Explanation
+
+The verb *tarayeyam*, may I carry across, expresses the wish to deliver the dead from their present state. The three questions put the steps of the task in order.
+
+## 1.1294
+
+### Meaning
+
+“While that man who knew himself through dharma pondered the matter constantly, a son was born to him, the supremely righteous Bhagiratha.
+
+### Explanation
+
+The next king enters the story while his father is still searching for an answer. Bhagiratha will take up the same questions himself.
+
+## 1.1295
+
+### Meaning
+
+“The radiant Dilipa performed many sacrifices. As king he ruled for thirty thousand years.
+
+### Explanation
+
+Dilipa’s reign lasts as long as Sagara’s. The many sacrifices mark his observance of royal duties during that time.
+
+## 1.1296
+
+### Meaning
+
+“Still unable to decide how to lift them from their plight, the king fell ill and met his death, tiger among men.
+
+### Explanation
+
+The expression for death repeats the law of time at the opening of this sarga. Dilipa too leaves the question unanswered.
+
+## 1.1297
+
+### Meaning
+
+“That bull among men had anointed his son Bhagiratha as king. By the merit of his own deeds the king went to Indra’s world.
+
+### Explanation
+
+The verse looks back to the anointing that preceded Dilipa’s death. His destination is attributed to what he himself had done.
+
+## 1.1298
+
+### Meaning
+
+“Bhagiratha was a righteous royal seer, delight of Raghu’s house. The great king had no child and longed for offspring.
+
+### Explanation
+
+The last words are incomplete in sense as printed. The earlier *anapatya*, childless, and the matching description of Sagara in 1.1184 make clear what the king lacks.
+
+## 1.1299
+
+### Meaning
+
+“He placed the kingdom in his ministers’ hands. Intent on bringing the Ganga down, he undertook a long penance at Gokarna, delight of Raghu’s house.
+
+### Explanation
+
+Anshuman could entrust the kingdom to a son before retiring. Bhagiratha, still childless, has to leave it with his ministers.
+
+## 1.1300
+
+### Meaning
+
+“He held his arms raised, endured the five fires, ate once a month and mastered his senses. Thousands of years
+
+### Explanation
+
+The five fires are the four fires surrounding the ascetic and the sun overhead. The verse combines heat, posture, fasting and control of the senses.
+
+## 1.1301
+
+### Meaning
+
+passed while that great king held to his terrible vow, mighty-armed Rama. The blessed Brahma, lord and master of living beings, was well pleased.
+
+### Explanation
+
+The thousands of years belong to Bhagiratha’s observance. The response comes from the god who presides over the creatures whose continuance the king seeks.
+
+## 1.1302
+
+### Meaning
+
+“Then the Grandsire came with the hosts of gods and addressed the great Bhagiratha as he practised austerities.
+
+### Explanation
+
+Brahma comes to the king at Gokarna. The austerity is still in progress when the gods arrive.
+
+## 1.1303
+
+### Meaning
+
+“‘Great King Bhagiratha, lord of men, I am pleased with you and with the rigour of your penance. Faithful keeper of vows, choose a boon.’
+
+### Explanation
+
+The invitation *varam varaya* gives Bhagiratha the right to name the reward of his austerities.
+
+## 1.1304
+
+### Meaning
+
+“Radiant, mighty-armed Bhagiratha stood with his palms joined and spoke to the Grandsire of all the worlds.
+
+### Explanation
+
+The long penance with uplifted arms gives way to the cupped hands of a petitioner addressing Brahma.
+
+## 1.1305
+
+### Meaning
+
+“‘If my lord is pleased with me, if austerity bears fruit, may all the sons of Sagara receive water from my hands.
+
+### Explanation
+
+The first favour the king asks is the power to make the offering his grandfather Anshuman was unable to make when he found the ashes.
+
+## 1.1306
+
+### Meaning
+
+“‘When the ashes of those great men are wet with the water of the Ganga, may all my great-grandfathers go to heaven for ever.
+
+### Explanation
+
+The expression “my great-grandfathers” embraces the brothers of Bhagiratha’s great-grandfather Asamanja. The king is claiming the duty towards his whole family.
+
+## 1.1307
+
+### Meaning
+
+“‘Lord, I ask too for descendants, so that our family may never die out. God, may this be my other boon, the continuance of the line of Ikshvaku.’
+
+### Explanation
+
+The first request looks back to the dead. The second asks that there should be future generations to carry on the family.
+
+## 1.1308
+
+### Meaning
+
+“When the king had spoken, the Grandsire of all the worlds answered gently in auspicious words, sweet in every syllable.
+
+### Explanation
+
+The repeated word *madhura* describes both the manner of Brahma’s reply and the sound of the words themselves.
+
+## 1.1309
+
+### Meaning
+
+“‘Great chariot warrior Bhagiratha, this is a great desire of yours. So be it! May you prosper, you who extend the line of Ikshvaku.
+
+### Explanation
+
+Brahma’s blessing already addresses the childless king as one who will increase his line. He now turns to the descent of the river.
+
+## 1.1310
+
+### Meaning
+
+“‘Here is the Ganga, the mountain maiden, eldest daughter of Himavat. King, Hara must be called upon to bear her up.
+
+### Explanation
+
+Hara is Shiva, the husband of Ganga’s younger sister Uma. Bringing down the river requires someone who can receive her fall.
+
+## 1.1311
+
+### Meaning
+
+“‘The earth will not withstand the fall of the Ganga, king. I see no one but the wielder of the trident who can bear her.’
+
+### Explanation
+
+The trident identifies Hara. The problem is the force with which the river will strike the earth on her descent.
+
+## 1.1312
+
+### Meaning
+
+“Having spoken thus to the king and addressed the Ganga, the maker of the worlds went to heaven with all the gods and the companies of Maruts.”
+
+### Explanation
+
+Brahma departs after telling Bhagiratha whom he needs to approach. The king has permission for the descent and still has to secure Shiva’s help.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–32. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–42. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

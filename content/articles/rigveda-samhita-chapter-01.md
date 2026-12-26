@@ -4,7 +4,7 @@ excerpt: >-
   The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 scriptureChapterFor: rigveda-samhita
 chapter: 1
-publishedThroughVerse: 383
+publishedThroughVerse: 489
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +13,7 @@ textSourceHash: "02390c3b4b06df64cf864908fbce3ac50c4022dfbaead7fbcc865f81b795f53
 
 The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 
-The English follows the Sanskrit through hymn 1.32. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The English follows the Sanskrit through hymn 1.40. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 1.1
 
@@ -3844,6 +3844,1066 @@ Indra, thunderbolt in hand, is king of what moves and what rests, of the tame an
 ### Explanation
 
 The last image gives the peoples a place within a single wheel, each spoke held by the circling rim.
+
+## 1.384
+
+### Meaning
+
+Come, let us go to Indra in search of cattle. He will greatly increase his care for us. Perhaps the unharmed one will turn our way the finest sign of his wealth, a herd of cows.
+
+### Explanation
+
+The singers want visible proof of Indra’s favour. They hope to see his cattle coming towards them.
+
+## 1.385
+
+### Meaning
+
+I fly to the unopposed giver of wealth as a hawk flies to its favourite roost. With my finest songs I bow to Indra, whom singers must call upon when they set out.
+
+### Explanation
+
+The hawk knows where to find a welcome. The singer goes to Indra with the same assurance.
+
+## 1.386
+
+### Meaning
+
+With all his forces he has fastened on his quivers. The lord of battle drives off the cattle of whomever he pleases. Indra, grown so great, as you gather up so much good fortune, do not be a Paṇi towards us.
+
+### Explanation
+
+The singers fear that the victor may keep the cattle for himself. The Paṇi was the hoarder of cattle in the last hymn.
+
+## 1.387
+
+### Meaning
+
+You struck down the wealthy Dasyu with your club, Indra, moving alone with your helpers at hand. The ancient ones who offered no sacrifice scattered from the bow and went to their death.
+
+### Explanation
+
+Indra singles out an enemy who possesses wealth but offers no sacrifice. The line about the bow is difficult.
+
+## 1.388
+
+### Meaning
+
+Even those who offered no sacrifice and competed with the sacrificers turned their heads away from you, Indra, when from heaven, fierce chariot fighter with the bay horses, you blew those who keep no vows out of both worlds.
+
+### Explanation
+
+The two worlds are heaven and earth. The opposing sides are distinguished by their conduct at the sacrifice.
+
+## 1.389
+
+### Meaning
+
+They wanted to fight the army of the blameless one. The Navagva peoples drove them off. Cast out like geldings before a bull ready to fight, they went down the slopes, taking heed of Indra.
+
+### Explanation
+
+The change from a challenge to a retreat is abrupt. The precise part played by the Navagvas in the first line is uncertain.
+
+## 1.390
+
+### Meaning
+
+At the far edge of the expanse, Indra, you made these men fight, some weeping, others laughing. From high heaven you burned down the Dasyu. You upheld the praise of the man who presses Soma and sings to you.
+
+### Explanation
+
+Indra acts from above. The second half sets the fate of the Dasyu beside the success of the singer.
+
+## 1.391
+
+### Meaning
+
+They encircled the earth and decked themselves with golden jewels. For all their haste they did not overtake Indra. With the sun he stationed watchers all around.
+
+### Explanation
+
+The attackers spread out over the earth, but the sun gives Indra a view of their movements on every side.
+
+## 1.392
+
+### Meaning
+
+When in your greatness, Indra, you folded both heaven and earth about you on every side, you turned those who gave you thought against those who gave you none. With sacred utterances you blew the Dasyu away.
+
+### Explanation
+
+The repeated forms of the verb for thinking distinguish the two sides. The force that drives the enemy out is the spoken prayer.
+
+## 1.393
+
+### Meaning
+
+They never reached the limit of heaven and earth. Their arts could not overcome the giver of wealth. Indra the bull made the thunderbolt his ally. With light he milked the cows out of darkness.
+
+### Explanation
+
+Milking usually draws something from a cow. Here the cows themselves are drawn from the darkness.
+
+## 1.394
+
+### Meaning
+
+The waters flowed according to his own law. He grew amid the rivers that bear boats. Indra, with your mind fixed on him, you struck him day after day with your mightiest blow.
+
+### Explanation
+
+The verse shifts from speaking of the power in the waters to addressing Indra. It gives no name to the one he strikes.
+
+## 1.395
+
+### Meaning
+
+Indra pierced the strongholds of Ilībiśa. He split apart the horned Śuṣṇa. With all your force and all your might, generous one, you killed the enemy who sought battle, striking him with the thunderbolt.
+
+### Explanation
+
+Two enemies are named. Ilībiśa has fortified defences, while Śuṣṇa bears horns.
+
+## 1.396
+
+### Meaning
+
+An onslaught went out against his enemies. With his sharp, fierce weapon he split open the forts. Indra brought the thunderbolt down on Vṛtra. As he struck, he carried his purpose through.
+
+### Explanation
+
+The word rendered “onslaught” is obscure. The following lines describe the impact first on the forts and then on Vṛtra.
+
+## 1.397
+
+### Meaning
+
+You helped Kutsa, Indra, in whom you took delight. You helped mighty Daśadyu as he fought. Dust thrown up by the hoof reached heaven. The son of Śvitrā stood up to overcome his foes.
+
+### Explanation
+
+The hymn turns to men who had Indra’s help in battle. The dust from a single hoof gives the scale of the fighting.
+
+## 1.398
+
+### Meaning
+
+You helped Śama the bull among the Tugryas, generous one, and the bull of Śvitrā’s line in the contest for land. Those who stood there held out a long time. You brought low the possessions of those who sought to do them harm.
+
+### Explanation
+
+The contest concerns land and the enemy’s wealth. The names and the description of the fighters in the opening line are uncertain.
+
+## 1.399
+
+### Meaning
+
+Three times today, Ashvins, take notice of us. Your journey reaches far, and so does your gift. Your protection is like clothing in the cold. Let those who compose the prayers draw you near.
+
+### Explanation
+
+The first request is for three visits in one day. The number three will shape the entire hymn.
+
+## 1.400
+
+### Meaning
+
+Three wheel rims are on the chariot that carries sweetness. All know them by their longing for Soma. Three posts are fixed there to hold on to. Three times by night you travel, Ashvins, and three times by day.
+
+### Explanation
+
+The fittings of the chariot and the times of its journeys come in threes.
+
+## 1.401
+
+### Meaning
+
+Three times in the same day, you who cover faults, three times today sprinkle the sacrifice with sweetness. Three times, Ashvins, make our strengthening food swell for us at evening and at dawn.
+
+### Explanation
+
+The act of sprinkling and the increase in food are both asked for three times. The epithet translated “you who cover faults” is difficult.
+
+## 1.402
+
+### Meaning
+
+Travel your course three times, three times among the people who keep your ordinance. Three times give your good help, as though in three shares. Three times bring us joy, Ashvins. Three times make our food swell as from an unfailing source.
+
+### Explanation
+
+The pair travel among worshippers who observe their rule. Each return should bring a fresh share of help and food.
+
+## 1.403
+
+### Meaning
+
+Three times bring us wealth, Ashvins, three times at the gathering of the gods. Three times help our prayers, three times bring us good fortune and three times renown. The daughter of the Sun mounted your chariot with its three places.
+
+### Explanation
+
+The arrival of a third rider explains why the two Ashvins have room for three on their chariot.
+
+## 1.404
+
+### Meaning
+
+Three times give us remedies from heaven, Ashvins, three times those of earth, three times those from the waters. Bring help and well-being to my own son. Lords of splendour, bring a threefold shelter.
+
+### Explanation
+
+The singer asks for medicine from three parts of the world and singles out his son for care.
+
+## 1.405
+
+### Meaning
+
+Three times for us each day, Ashvins worthy of sacrifice, sweep round the earth in your threefold course. Nāsatyas, chariot riders, cross the three far reaches and come to your own places like the wind, the breath of life.
+
+### Explanation
+
+Nāsatyas is another name for the Ashvins. Their circuit takes them to the farthest regions and home again.
+
+## 1.406
+
+### Meaning
+
+Three times, Ashvins, with the rivers, the seven mothers. There are three troughs, and the offering is prepared in three portions. Above the three earths you guard the vault of heaven set in place with days and nights.
+
+### Explanation
+
+The first line leaves the action of the Ashvins unstated. The hymn counts the rivers as seven even as it arranges the vessels and offerings in threes.
+
+## 1.407
+
+### Meaning
+
+Where are the three wheels of your threefold chariot? Where are the three seats that share one frame? When will the strong ass be yoked, Nāsatyas, with which you come to the sacrifice?
+
+### Explanation
+
+The singer has described the chariot in detail. Now he asks when it will actually set out.
+
+## 1.408
+
+### Meaning
+
+Come, Nāsatyas. The offering is being poured. Drink the sweet draught with mouths that drink sweetness. Before dawn Savitṛ sends your shining chariot, rich with ghee, on its way for the sake of true order.
+
+### Explanation
+
+Savitṛ sets the chariot in motion ahead of the dawn. The offering is already under way.
+
+## 1.409
+
+### Meaning
+
+Come here, Nāsatyas, with the gods in three groups of eleven. Come, Ashvins, for the sweet draught. Lengthen our lives, wipe away our injuries, drive off hatred and stand beside us.
+
+### Explanation
+
+Three groups of eleven bring the number of gods accompanying the Ashvins to thirty-three.
+
+## 1.410
+
+### Meaning
+
+On your threefold chariot, Ashvins, bring towards us wealth with fine sons. You who hear me, I call on you again and again for help. Help us prosper when the prize is contested.
+
+### Explanation
+
+The final appeal puts the wealth on the chariot and asks that it be carried straight to the singers.
+
+## 1.411
+
+### Meaning
+
+I call first on Agni for well-being. I call Mitra and Varuṇa here for help. I call on Night, who brings the moving world to rest. I call on the god Savitṛ for aid.
+
+### Explanation
+
+The four calls bring the prayer to Savitṛ by way of Night. The next verse describes him putting creatures to rest.
+
+## 1.412
+
+### Meaning
+
+Moving through the dark expanse, laying immortal and mortal alike to rest, the god Savitṛ comes in his golden chariot, looking upon all beings.
+
+### Explanation
+
+The god remains in motion while he settles the rest of creation for the night.
+
+## 1.413
+
+### Meaning
+
+The god travels downhill, he travels uphill, he travels with his two shining bay horses, worthy of sacrifice. The god Savitṛ comes from afar, driving away every danger.
+
+### Explanation
+
+The same verb for travelling marks each change of terrain. No part of the course holds back the god.
+
+## 1.414
+
+### Meaning
+
+Savitṛ of the brilliant light, worthy of sacrifice, has mounted his great chariot, covered with pearls, many-coloured, with golden axle pins. He takes his strength into the dark expanses.
+
+### Explanation
+
+The bright fittings of the chariot stand out against the darkness through which it moves.
+
+## 1.415
+
+### Meaning
+
+The dark horses with white feet have looked out over the peoples, drawing the chariot with its golden forepart. The clans through the ages, all beings, have taken their places in the lap of divine Savitṛ.
+
+### Explanation
+
+First the horses look down on the scattered peoples. Then all those peoples are gathered into the lap of the god.
+
+## 1.416
+
+### Meaning
+
+There are three heavens. Two lie in Savitṛ’s lap. One, a match for heroes, is in Yama’s realm. The immortals stand upon it as on the pin of a chariot wheel. Let whoever knows this speak here.
+
+### Explanation
+
+The axle pin holds the wheel in place. The singer asks who can explain how the immortals are supported at the boundary of Yama’s realm.
+
+## 1.417
+
+### Meaning
+
+The fair-winged one has surveyed the regions of the air, the mighty lord of deep inspiration who leads well. Where now is the Sun? Who knows which heaven his ray has reached across?
+
+### Explanation
+
+The singer has just counted three heavens. The disappearance of the Sun raises the question of which one receives his light.
+
+## 1.418
+
+### Meaning
+
+He has surveyed the eight directions of earth, three stretches of desert and the seven rivers. Golden-eyed Savitṛ, the god, has come bearing choice treasures for the giver.
+
+### Explanation
+
+The eight directions include the four intermediate ones. The singer measures the god’s reach in expanses of land and water.
+
+## 1.419
+
+### Meaning
+
+Golden-handed Savitṛ, who watches over people, travels between heaven and earth. He drives away illness, follows the Sun and reaches up to heaven through the dark expanse.
+
+### Explanation
+
+The verse distinguishes Savitṛ, travelling in the dark, from the Sun whose course he follows.
+
+## 1.420
+
+### Meaning
+
+May the golden-handed lord come towards us, a good guide, gracious and possessed of his own power. Driving off demons and sorcerers, the god has taken his stand, praised evening after evening.
+
+### Explanation
+
+The worshippers expect Savitṛ to keep harmful beings away when darkness falls.
+
+## 1.421
+
+### Meaning
+
+Savitṛ, your ancient paths through the air are well made and free of dust. Come by those easy paths today, guard us and speak on our behalf, O god.
+
+### Explanation
+
+The hymn ends by asking the traveller to use his clear road to reach the singers and plead their cause.
+
+## 1.422
+
+### Meaning
+
+For you we seek with well-spoken words the vigorous Agni of the many clans that seek the gods. Others too sing his praise on every side.
+
+### Explanation
+
+The singer speaks for his own group while acknowledging the many other clans that worship Agni.
+
+## 1.423
+
+### Meaning
+
+The peoples have established Agni, who increases strength. With offerings in hand we would serve you. Be well disposed to us here today, gracious one, and help us in the contests.
+
+### Explanation
+
+Having spoken of what the peoples did, the singers turn directly to the fire they have established.
+
+## 1.424
+
+### Meaning
+
+We choose you as messenger and as the invoking priest who knows all. Great as you are, your flames spread out and your rays touch heaven.
+
+### Explanation
+
+The path of the light shows how the messenger can reach the gods from a fire on earth.
+
+## 1.425
+
+### Meaning
+
+The gods Varuṇa, Mitra and Aryaman kindle you, their ancient messenger. Agni, the mortal who has made you a gift wins every treasure with your help.
+
+### Explanation
+
+The gods themselves kindle Agni. A mortal enters into the same relationship by making an offering.
+
+## 1.426
+
+### Meaning
+
+Agni, you are the delightful invoking priest, master of the house and messenger of the clans. All the enduring ordinances the gods established meet in you.
+
+### Explanation
+
+The one fire serves the house, the wider clan and the gods who fixed the rules of sacrifice.
+
+## 1.427
+
+### Meaning
+
+Into you alone, fortunate Agni, youngest of all, every offering is poured. With good will today and hereafter, worship the gods for us so that we may have fine sons.
+
+### Explanation
+
+The youngest god receives the offerings each time a new fire is lit. The request looks ahead to the strength of another generation.
+
+## 1.428
+
+### Meaning
+
+So those who bow in homage take their seats beside the sovereign fire. With the invocations of Manu they kindle Agni, having passed beyond dangers.
+
+### Explanation
+
+The worshippers follow Manu in the very words with which they kindle the fire.
+
+## 1.429
+
+### Meaning
+
+Slaying Vṛtra, they parted heaven and earth and made a wide space to live in. May Agni be a bull at Kaṇva’s hearth, called to splendour, a horse neighing in the contests for cattle.
+
+### Explanation
+
+The verse moves from the opening of space after Vṛtra’s death to a particular household’s need for strength in a cattle raid.
+
+## 1.430
+
+### Meaning
+
+Settle in your place, for you are great. Blaze up, most welcome to the gods. Agni, worthy of sacrifice and praise, send out your ruddy smoke for all to see.
+
+### Explanation
+
+The smoke marks the site of the rite at a distance.
+
+## 1.431
+
+### Meaning
+
+Bearer of offerings, the gods established you here for Manu as the best of sacrificers. Kaṇva and Medhyātithi established you as a winner of wealth, and so did Vṛṣan and Upastuta.
+
+### Explanation
+
+The line repeats “whom” as it names those who established the same fire. Vṛṣan can also mean “bull” or “mighty one.”
+
+## 1.432
+
+### Meaning
+
+Medhyātithi of the Kaṇvas kindled Agni in accordance with true order. His impulses have flashed out. For him are these verses. It is this Agni we strengthen.
+
+### Explanation
+
+The action of kindling is followed by the singers’ own contribution to the growing fire.
+
+## 1.433
+
+### Meaning
+
+Fill us with wealth, you who have power of your own. Agni, you have kin among the gods. You rule over the prize that brings renown. Be gracious to us, for you are great.
+
+### Explanation
+
+Agni’s kinship with the gods gives the singers a reason to take their request to him.
+
+## 1.434
+
+### Meaning
+
+Stand tall to help us, like the god Savitṛ. Stand tall as winner of the prize when we call out to you with the anointed priests.
+
+### Explanation
+
+The upright flame recalls the god Savitṛ rising to set others in motion.
+
+## 1.435
+
+### Meaning
+
+Standing tall, guard us from distress. With your beacon burn down every devourer. Set us upright to move about and live. Make our service known among the gods.
+
+### Explanation
+
+The singers ask to stand upright themselves, able to walk and live under Agni’s protection.
+
+## 1.436
+
+### Meaning
+
+Guard us, Agni, from the demon. Guard us from the deceit of the man who gives nothing. Guard us from the one who harms us or seeks to kill us, youngest god of the great light.
+
+### Explanation
+
+The danger grows from deceit to bodily injury and finally to an attempt on life.
+
+## 1.437
+
+### Meaning
+
+Strike the ungenerous down on every side as with a club, you whose jaws burn hot. Strike whoever plots against us. Let no enemy rule over us, no mortal who sharpens his weapons through the nights.
+
+### Explanation
+
+The jaws of the fire are set against the weapons being sharpened in the dark.
+
+## 1.438
+
+### Meaning
+
+Agni won strength in fine sons. Agni won good fortune for Kaṇva. Agni as a friend helped Medhyātithi. Agni helped Upastuta when the prize was won.
+
+### Explanation
+
+Agni’s name begins each claim. Three worshippers named earlier now appear as recipients of his help.
+
+## 1.439
+
+### Meaning
+
+Through Agni we call Turvaśa, Yadu and Ugrādeva from far away. May Agni lead Navavāstva, Bṛhadratha and Turvīti, a force against the Dasyu.
+
+### Explanation
+
+Two groups of names follow the verbs for calling and leading. The second line gives their enemy a name.
+
+## 1.440
+
+### Meaning
+
+Manu set you here, Agni, as a light for people through the ages. Born of true order, sprinkled with the offering, you shone for Kaṇva. The peoples bow to you.
+
+### Explanation
+
+The singer traces the worship of the present fire back through Kaṇva to Manu.
+
+## 1.441
+
+### Meaning
+
+Agni’s flames are fierce and strong, too terrible to face. Burn the demon-ridden and those who practise sorcery. Burn every devourer, always.
+
+### Explanation
+
+The command to burn every devourer returns from verse 14 and closes the hymn.
+
+## 1.442
+
+### Meaning
+
+Kaṇvas, sing out to the troop of Maruts at play, unopposed, splendid in their chariots.
+
+### Explanation
+
+The singers are called by their family name. The storm gods appear together as a band of chariot riders.
+
+## 1.443
+
+### Meaning
+
+Shining with their own light, they were born with their dappled mares and spears, their axes and their ornaments.
+
+### Explanation
+
+The Maruts come into the world already armed and equipped for the road.
+
+## 1.444
+
+### Meaning
+
+I can hear it as though it were here, the sound the whip makes in their hands. They put on a splendid array for the journey.
+
+### Explanation
+
+The whip announces the riders before they arrive.
+
+## 1.445
+
+### Meaning
+
+Sing forth the sacred words the gods have given you for this daring troop, fierce in splendour and full of force.
+
+### Explanation
+
+The singers return to the gods a song the gods themselves have supplied.
+
+## 1.446
+
+### Meaning
+
+Proclaim the playful troop of Maruts, inviolable among the cows, grown great as they took the juice into their jaws.
+
+### Explanation
+
+The phrase about the jaws and the juice is obscure. The words for the troop at play repeat the opening of the hymn.
+
+## 1.447
+
+### Meaning
+
+Which of you is tallest, heroes who shake heaven and earth, when you shake them as one shakes the edge of a cloth?
+
+### Explanation
+
+The singer imagines the two great worlds hanging like material that the Maruts can take by the edge.
+
+## 1.448
+
+### Meaning
+
+A man braces himself against your passage, against your fierce anger. The mountain itself, the rocky height, gives way.
+
+### Explanation
+
+Even the mountain moves as the storm passes over it.
+
+## 1.449
+
+### Meaning
+
+At their onset, as they travel, earth trembles with fear like a chief of the clan grown old.
+
+### Explanation
+
+The old chief still holds his place but can no longer keep his limbs steady.
+
+## 1.450
+
+### Meaning
+
+Strong indeed is their stock, strong the vigour with which they come forth from their mother, since a twofold might attends them.
+
+### Explanation
+
+The verse takes the strength of the Maruts back to their birth. It leaves the two sources of their might unnamed.
+
+## 1.451
+
+### Meaning
+
+Those sons of song stretched out the bounds of their course as they raced, the bellowing ones going knee to knee.
+
+### Explanation
+
+The cries of the riders accompany their close formation. The expression translated “sons of song” joins the Maruts to the voices that praise them.
+
+## 1.452
+
+### Meaning
+
+With their journeys they set in motion even that long, broad, irresistible offspring of the rain.
+
+### Explanation
+
+The singer gives the dimensions and parentage of what moves, without naming it. A great body of water would fit the description.
+
+## 1.453
+
+### Meaning
+
+Maruts, such is your strength that you have shaken the peoples, you have shaken the mountains.
+
+### Explanation
+
+The same verb applies to the people who brace themselves and to the mountains that give way.
+
+## 1.454
+
+### Meaning
+
+When the Maruts travel they speak to one another along the road. Someone hears them.
+
+### Explanation
+
+The sound of the storm has become the riders’ conversation. The song began with the sound of a whip.
+
+## 1.455
+
+### Meaning
+
+Come swiftly with your swift steeds. The Kaṇvas have service ready for you. Take your delight there.
+
+### Explanation
+
+The singers invite the riders to turn from the road to the offering prepared in their home.
+
+## 1.456
+
+### Meaning
+
+There is indeed something here to delight you. We belong to these gods, that we may live out the whole of our allotted life.
+
+### Explanation
+
+The Kaṇvas offer hospitality and ask in return to reach the full term of life.
+
+## 1.457
+
+### Meaning
+
+When at last, lovers of praise, will you take us who have spread the sacred grass into your hands as a father takes his son?
+
+### Explanation
+
+The grass is ready for the guests. The singer waits for a sign that the Maruts have taken the worshippers into their care.
+
+## 1.458
+
+### Meaning
+
+Where are you now? When will you reach your goal, coming from heaven or earth? Where do you take your pleasure like cattle?
+
+### Explanation
+
+The singers know how to make ready for the gods but cannot tell where the travellers have stopped.
+
+## 1.459
+
+### Meaning
+
+Where are your new gifts of favour, Maruts? Where are the good paths you open? Where is all the good fortune?
+
+### Explanation
+
+Three questions follow one another. The singers miss both the gods and the benefits that should come with them.
+
+## 1.460
+
+### Meaning
+
+If you whose mother is Pṛśni were mortals, your singer would be immortal.
+
+### Explanation
+
+The singer imagines trading places with the gods he praises. The danger that prompts this wish appears in the next verse.
+
+## 1.461
+
+### Meaning
+
+Let your singer be no unwelcome creature, like a wild beast in the fodder. Let him never set foot on Yama’s path.
+
+### Explanation
+
+A wild animal risks being driven out of a field. For the singer, rejection means taking the road to the dead.
+
+## 1.462
+
+### Meaning
+
+Let cruel Destruction never strike us down, now or in the time to come. May she herself fall, and Thirst along with her.
+
+### Explanation
+
+The singer turns the threat back on the two powers he fears. Rain is the answer to one of them.
+
+## 1.463
+
+### Meaning
+
+Sure enough, the fierce and mighty sons of Rudra make rain fall even on the desert, without a wind.
+
+### Explanation
+
+Rudra’s sons are the Maruts. The first sign of their favour here is rain reaching dry ground.
+
+## 1.464
+
+### Meaning
+
+Lightning lows like a cow and follows as a mother follows her calf when the Maruts let loose their rain.
+
+### Explanation
+
+The flash and the sound of the storm belong to a single image of a cow calling after her young.
+
+## 1.465
+
+### Meaning
+
+Even by day they bring darkness with Parjanya, the bearer of water, when they drench the earth.
+
+### Explanation
+
+The approach of the rain god turns daylight dark before the earth is soaked.
+
+## 1.466
+
+### Meaning
+
+Then at the roar of the Maruts every dwelling on earth trembled, and the people shook.
+
+### Explanation
+
+The sound reaches the houses as well as those who live in them.
+
+## 1.467
+
+### Meaning
+
+Bright Maruts, travel along the rivers between their banks with your sure-footed teams that never tire on the journey.
+
+### Explanation
+
+The epithet rendered “sure-footed” literally speaks of firm hands. It accompanies the description of an unwearied course.
+
+## 1.468
+
+### Meaning
+
+May your wheel rims hold fast, your chariots too, and the horses that draw them. May the reins be well made.
+
+### Explanation
+
+A wish for the safety of the riders extends to each part of their equipment.
+
+## 1.469
+
+### Meaning
+
+With a sustained song address Brahmaṇaspati in praise, and Agni, beautiful to behold like a friend.
+
+### Explanation
+
+The singer turns to the lord of prayer and to the fire as he prepares the words of praise.
+
+## 1.470
+
+### Meaning
+
+Measure out a verse in your mouth. Make it roll out like Parjanya. Sing a Gāyatrī worthy of recitation.
+
+### Explanation
+
+The mouth gives the song its measure, the thunder of Parjanya its carrying power.
+
+## 1.471
+
+### Meaning
+
+Salute the troop of Maruts, fierce, eager for praise and loud in song. May they grow strong here among us.
+
+### Explanation
+
+The last wish brings the troop whose whereabouts were unknown at the opening into the company of the singers.
+
+## 1.472
+
+### Meaning
+
+When from far away you hurl your bolt like a flame, by whose will do you act, Maruts, in whose form? To whom are you going, you who shake the world, to whom?
+
+### Explanation
+
+The singer can see the flash from a distance. He wants to know who directs it and where it will fall.
+
+## 1.473
+
+### Meaning
+
+May your weapons hold firm when you drive the enemy off and hold fast when you meet his charge. May the power most deserving of praise be yours, never that of a mortal who works by guile.
+
+### Explanation
+
+The singers ask for weapons that can withstand a blow as well as deliver one.
+
+## 1.474
+
+### Meaning
+
+When you strike away what stands firm, heroes, and roll over what is heavy, you sweep through the trees of earth and the far reaches of the mountains.
+
+### Explanation
+
+The two obstacles are things rooted to the ground and things held down by their own weight.
+
+## 1.475
+
+### Meaning
+
+No enemy of yours has been found in heaven or on earth, destroyers of foes. May the strength that is yours stand with us always as an ally, Rudras, even now as we face the assault.
+
+### Explanation
+
+The Maruts are addressed together as Rudras. The singers ask for the company of a force that no one can match.
+
+## 1.476
+
+### Meaning
+
+They set the mountains shaking and tear the trees apart. Come forth, Maruts, like men wild with drink, gods with your entire clan.
+
+### Explanation
+
+The fury of the storm is compared to a whole band of men who have lost restraint.
+
+## 1.477
+
+### Meaning
+
+You have yoked the dappled mares to your chariots. A red horse pulls alongside. Even earth heard you coming, and people took fright.
+
+### Explanation
+
+The extra horse runs beside the yoked team. Earth hears the approach of the chariots before the frightened people see them.
+
+## 1.478
+
+### Meaning
+
+Quickly, Rudras, we ask your help for our children. Come to our aid now as you once came to Kaṇva when he was afraid.
+
+### Explanation
+
+The danger to the family recalls a time when the ancestor of these singers also knew fear.
+
+## 1.479
+
+### Meaning
+
+Whatever terror moves towards us, Maruts, whether sent by you or sent by a mortal, turn it aside by your strength, aside by your might, aside by the help you give.
+
+### Explanation
+
+Even a threat the Maruts themselves have sent lies within their power to recall.
+
+## 1.480
+
+### Meaning
+
+Far-seeing ones who come first to the sacrifice, I entrust Kaṇva wholly to you. Come to us, Maruts, with help in full measure, as flashes of lightning come to the rain.
+
+### Explanation
+
+The wording of the appeal for Kaṇva is difficult. The same word for fullness qualifies the appeal and the help expected in return.
+
+## 1.481
+
+### Meaning
+
+Generous givers, your might knows no bounds. Shakers of the world, your strength knows no bounds. Maruts, let your anger gather round the seer’s enemy. Shoot your hatred at him like an arrow.
+
+### Explanation
+
+The prayer gives the Maruts a target. The hymn opened by asking where their fiery missile would fall.
+
+## 1.482
+
+### Meaning
+
+Rise up, Brahmaṇaspati. Seeking the gods, we seek you. Let the generous Maruts come forward. Indra, be quick to join us.
+
+### Explanation
+
+The first call goes to the lord of prayer. The singers ask the Maruts and Indra to come with him.
+
+## 1.483
+
+### Meaning
+
+It is you, son of strength, whom a mortal addresses when wealth is at stake. Maruts, may the one who looks to you gain fine sons and good horses.
+
+### Explanation
+
+The reward the singer seeks would give a household strength both in men and in horses.
+
+## 1.484
+
+### Meaning
+
+Let Brahmaṇaspati go forward. Let the goddess Sūnṛtā go forward. May the gods lead our sacrifice towards the valiant hero whose bounty comes in rows.
+
+### Explanation
+
+Sūnṛtā is gracious speech addressed here as a goddess. She accompanies the lord of prayer to the giver of gifts.
+
+## 1.485
+
+### Meaning
+
+Whoever gives good wealth to the singer wins undying renown. For him we invoke Iḷā in sacrifice, bringing fine sons, speeding him safely across, beyond the reach of harm.
+
+### Explanation
+
+The singer answers the giver’s generosity with a prayer to Iḷā for the welfare of his household.
+
+## 1.486
+
+### Meaning
+
+Now Brahmaṇaspati speaks the sacred verse worthy of recitation in which the gods Indra, Varuṇa, Mitra and Aryaman have made their homes.
+
+### Explanation
+
+The gods dwell in the very words that summon them to the rite.
+
+## 1.487
+
+### Meaning
+
+Gods, may we speak that same prayer in the assemblies, a prayer that brings good and suffers no injury. Welcome these words, heroes. May they reach all the desirable things you hold.
+
+### Explanation
+
+The singers want to repeat in public the prayer spoken by Brahmaṇaspati and receive the gifts it seeks.
+
+## 1.488
+
+### Meaning
+
+Who can overtake a man who seeks the gods? Who can overtake the one who has strewn the sacred grass? The giver advances ever farther with his households. He has secured a sheltered dwelling within.
+
+### Explanation
+
+The opening questions expect the answer “no one.” The giver’s protection extends to the people of his house.
+
+## 1.489
+
+### Meaning
+
+May he add to his power. He strikes with kings beside him and finds a safe home even in danger. No one can turn back or overcome this wielder of the thunderbolt, whether much wealth is at stake or little.
+
+### Explanation
+
+The thunderbolt brings Indra back into view. The hymn ends with the contest for wealth in which the mortal asked for help at the outset.
 
 ## Sources
 

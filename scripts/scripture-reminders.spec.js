@@ -4,6 +4,7 @@ const assert = require('node:assert/strict');
 const {createHash} = require('node:crypto');
 const {build,plainText,compileGlosses,writtenForms} = require('../scripture-reminders/library.cjs');
 const {LANGUAGES} = require('./translation-languages');
+const {progress} = require('./scripture-progress');
 
 describe('Scripture Reminders', () => {
   it('keeps repeated words distinct and counts joined words as one source form', () => {
@@ -19,7 +20,7 @@ describe('Scripture Reminders', () => {
   });
 
   it('covers each source form in the completed books and excerpts', () => {
-    const excerpts = {'valmiki-ramayana':370, 'mahabharata':200, 'rigveda-samhita':383, 'ramcharitmanas':4};
+    const excerpts = {'valmiki-ramayana':524, 'mahabharata':300, 'rigveda-samhita':489, 'raghuvamsa':95, 'ramcharitmanas':4};
     const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
       'pranavopanishat','skanda-upanishad',...Object.keys(excerpts)];
@@ -99,6 +100,15 @@ describe('Scripture Reminders', () => {
       assert.equal(verses[1].text,'सूर्यः');
       assert.equal(verses[0].words,undefined);
       assert.deepEqual(verses[1].words,[[{text:'सूर्यः',roman:'sūryaḥ',meaning:'the sun'}]]);
+      const published = fs.readFileSync(path.join(root,'content/articles/first.md'),'utf8');
+      write('content/drafts/articles/first.md',published.replace('publishedThroughVerse: 1\n','')
+        .replace('## Sources','## 1.2\n### Meaning\nThe sun\n### Explanation\nThe name of Sūrya.\n## Sources'));
+      const report = progress(root);
+      assert.deepEqual(report.find(row=>row.book==='first'), {
+        book:'first', total:2, published:1, draftOnly:1, unwritten:0, glossed:1,
+        needsGlosses:1, noForms:0, nextEnglish:'', nextGlosses:'1.1'
+      });
+      assert.equal(report.find(row=>row.book==='added-later').nextEnglish,'1.1');
       write('scripture-reminders/glosses/first.json','{"1.3":[]}');
       assert.throws(()=>build(root,output),/Unknown verse/);
     } finally { fs.rmSync(root,{recursive:true,force:true}); }

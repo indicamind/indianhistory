@@ -4,18 +4,22 @@ The catalogue lists **321 works**, including the Mahābhārata, now in the [scri
 
 ## Work in progress
 
+Run `node scripts/scripture-progress.js` for a table of all books and their next reader IDs. The English columns count published entries, additional passages in review drafts and passages still unwritten. A draft may repeat the approved opening of a chapter. The report counts that opening only once. Draft counts indicate structural coverage and still require editorial review.
+
+The word columns count passages with original verse-specific meanings, passages still needing that work and entries with no Devanagari words. A shared glossary can supply matches while individual passages await review. Run `npm run reminders -- --check --coverage` on macOS for the reader’s combined coverage.
+
 **Mahābhārata** · [Sanskrit source in the repository](../content/scriptures/mahabharata.json) · [English translation](../content/articles/mahabharata-chapter-01.md) · [Source and numbering notes](../content/scriptures/README.md#mahabharata)
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
-- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.1.100. Read it at `/scriptures/mahabharata/1?lang=en`.
-- [ ] **Resume at 1.1.101.** Finish the opening chapter through reader passage 300. Check unclear readings against a second Sanskrit witness as work continues.
+- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.1.200. Read it at `/scriptures/mahabharata/1?lang=en`.
+- [ ] **Resume at 1.1.201.** Finish the opening chapter through reader passage 300. Check unclear readings against a second Sanskrit witness as work continues.
 - [ ] Continue the original English translation through the remaining chapters of the Ādi Parva and then parvas 2–18. Keep the English in review until approved.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
 
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
-| 1. Ādi | 260 | — | 1.1.1–1.1.100 |
+| 1. Ādi | 260 | — | 1.1.1–1.1.200 |
 | 2. Sabhā | 103 | — | Pending |
 | 3. Āraṇyaka | 315 | — | Pending |
 | 4. Virāṭa | 78 | — | Pending |
@@ -36,11 +40,11 @@ The catalogue lists **321 works**, including the Mahābhārata, now in the [scri
 
 ## English translations in the four Vedas
 
-Of the 45,901 indexed entries in the 30 works under the four Vedas, **15,720 have original English readings and 30,181 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+Of the 45,901 indexed entries in the 30 works under the four Vedas, **15,826 have original English readings and 30,075 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Next passage |
 | --- | ---: | --- |
-| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 383 of 10,552 | Maṇḍala 1, hymn 33, verse 1 (reader entry 1.384). Continue through maṇḍala 10. |
+| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 489 of 10,552 | Maṇḍala 1, hymn 41, verse 1 (reader entry 1.490). Continue through maṇḍala 10. |
 | [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-11.md) | 1,252 of 5,930 | Book 4. Books 1–3, 11 and 15–17 are available. Finish 4–10, 12–14 and 18–20. |
 | [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-09.md) | 679 of 2,686 | Section 10. Continue through section 40. |
 | [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 646 of 5,771 | Reader entry 1.647, the reference for section 5. Preserve the parallel recension references. |
@@ -57,7 +61,7 @@ Of the 45,901 indexed entries in the 30 works under the four Vedas, **15,720 hav
 
 | Work | English available | Next step |
 | --- | --- | --- |
-| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | The first six sargas of Bālakāṇḍa, 1.1.1–1.6.28, have an English translation and notes. Read at `/scriptures/valmiki-ramayana/1?lang=en`. | **Resume at 1.7.1**, reader passage 1.270. Continue in a review copy through all 2,265 passages of the first kāṇḍa. The seven kāṇḍas contain 23,592 passages. |
+| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | The first ten sargas of Bālakāṇḍa, 1.1.1–1.10.33, have an English translation and notes. Read at `/scriptures/valmiki-ramayana/1?lang=en`. | **Resume at 1.11.1**, reader passage 1.371. Continue in a review copy through all 2,265 passages of the first kāṇḍa. The seven kāṇḍas contain 23,592 passages. |
 | [Tulsidas Ramcharitmanas](../content/articles/ramcharitmanas-chapter-01.md) · Awadhi | The English translation covers all 2,247 passages in the seven kāṇḍas of this edition. Read at `/scriptures/ramcharitmanas/1?lang=en` and choose a kāṇḍa. | All seven kāṇḍas are available. Passage counts and source hashes have been checked. |
 
 ## Other completed English translations

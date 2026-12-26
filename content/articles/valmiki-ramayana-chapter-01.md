@@ -3,14 +3,14 @@ title: "Valmiki Ramayana — The Making of the Poem and the City of Ayodhya"
 excerpt: "Narada tells Valmiki the story of Rama. A bird’s death moves Valmiki to speak in verse. Kusha and Lava sing the poem before Rama and describe the city his father ruled."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 269
+publishedThroughVerse: 370
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
 
 The first sarga of the Bala Kanda gives the story of Rama in a hundred verses. It begins with a question about a man living in Valmiki’s own time. Narada’s answer takes us from the royal court at Ayodhya into the forests of Dandaka, across the sea to Lanka and home again. [1, 2]
 
-The next five sargas tell how Valmiki came to compose the Ramayana and how the brothers Kusha and Lava sang it before Rama. Their song opens with the line of the Ikshvakus, the city of Ayodhya and the reign of Dasharatha. This translation covers Bala Kanda 1.1.1–1.6.28, entries 1.1–1.269 in this reader. [1]
+The next five sargas tell how Valmiki came to compose the Ramayana and how the brothers Kusha and Lava sang it before Rama. Their song opens with the line of the Ikshvakus, the city of Ayodhya and the reign of Dasharatha. The poem then introduces the king’s ministers and priests. When Dasharatha resolves to perform a horse sacrifice in the hope of obtaining a son, Sumantra tells him how Rishyasringa came to Anga. This translation covers Bala Kanda 1.1.1–1.10.33, entries 1.1–1.370 in this reader. [1]
 
 ## 1.1
 
@@ -2702,7 +2702,1017 @@ The king, Indra’s equal, ruled auspicious Ayodhya, true to its name, with stou
 
 The gates and their heavy fastenings give a final, visible reason for calling Ayodhya unassailable.
 
+## 1.270
+
+### Meaning
+
+The ministers of that great king of Ikshvaku’s line had many gifts. They understood counsel and could read a gesture. They always sought what would please him and serve his interests.
+
+### Explanation
+
+A minister must grasp both the advice spoken in council and the wishes his king leaves unspoken.
+
+## 1.271
+
+### Meaning
+
+That hero had eight distinguished ministers, men of integrity and loyalty, constantly engaged in the king’s business.
+
+### Explanation
+
+The eight form the group of officers whose names follow. The priests are listed separately.
+
+## 1.272
+
+### Meaning
+
+They were Dhrishti, Jayanta, Vijaya, Surashtra, Rashtravardhana, Akopa, Dharmapala and, eighth, Sumantra, a man versed in affairs of state.
+
+### Explanation
+
+Sumantra stands last in the list. The poet singles out his grasp of *artha*, the practical interests of the realm.
+
+## 1.273
+
+### Meaning
+
+Two eminent sages, Vasishtha and Vamadeva, were his chosen priests. He had other counsellors as well.
+
+### Explanation
+
+As *ritvijs* the two priests officiate at sacrifices. Their position also brings them into the king’s consultations.
+
+## 1.274
+
+### Meaning
+
+There were Suyajna, Jabali, Kashyapa and Gautama, the long-lived Markandeya and the Brahmin Katyayana.
+
+### Explanation
+
+These six names complete the list of additional advisers.
+
+## 1.275
+
+### Meaning
+
+With these Brahmin sages were the priests who had served his house of old. Schooled in learning, they were modest, skilful and masters of their senses.
+
+### Explanation
+
+The first half of the verse is compressed. It places the hereditary priests in the company of the sages just named.
+
+## 1.276
+
+### Meaning
+
+Prosperous and high-minded, they knew the treatises and were steadfast in action. They enjoyed a good name, gave close attention to their work and did as they had promised.
+
+### Explanation
+
+Knowledge of the texts of government goes with the ability to carry out a decision.
+
+## 1.277
+
+### Meaning
+
+They had won distinction for spirit, forbearance and renown. They spoke first with a smile. Neither anger, desire nor the prospect of gain would make them utter a lie.
+
+### Explanation
+
+The minister must remain truthful even when speaking the truth runs against his interests.
+
+## 1.278
+
+### Meaning
+
+Nothing among their own people or their opponents escaped their knowledge, whether it was in progress or already done. Through spies they learnt even what people meant to do.
+
+### Explanation
+
+The likely reading of the damaged *shveshu* is *sveshu*, “among their own”. The agents report intentions as well as acts.
+
+## 1.279
+
+### Meaning
+
+Skilled in the conduct of cases and tried in friendship, they would impose the proper penalty when the occasion arose even on their own sons.
+
+### Explanation
+
+Kinship presents the sharpest test of their impartiality in administering punishment.
+
+## 1.280
+
+### Meaning
+
+They worked to fill the treasury and maintain the army. They would do no hurt even to an enemy who had committed no offence.
+
+### Explanation
+
+Hostility to the king and guilt of a particular offence are distinguished here.
+
+## 1.281
+
+### Meaning
+
+Courageous and steady in their efforts, they followed the science of kingship and always protected the upright inhabitants of the realm.
+
+### Explanation
+
+The verse calls the principles governing the king’s work *raja-shastra*.
+
+## 1.282
+
+### Meaning
+
+They filled the treasury without injuring Brahmins or Kshatriyas. Stern in punishment, they first weighed each man’s strength and weakness.
+
+### Explanation
+
+The protection named in the first line concerns two varnas specifically. The assessment in the second concerns the individual facing punishment.
+
+## 1.283
+
+### Meaning
+
+With all these upright men united in purpose and fully informed, there was no one anywhere in the city or countryside who spoke falsely.
+
+### Explanation
+
+The poem attributes the truthfulness of the population to the character and vigilance of the ministers.
+
+## 1.284
+
+### Meaning
+
+There was no wicked man there who took pleasure in another man’s wife. The whole kingdom and that excellent city were at peace.
+
+### Explanation
+
+The description extends from public conduct to relations within households.
+
+## 1.285
+
+### Meaning
+
+All those ministers wore fine clothes, presented a handsome appearance and kept their vows pure. Intent on the king’s welfare, they kept watch with the eye of statecraft.
+
+### Explanation
+
+The image of the eye makes sound judgement the means by which ministers watch over the kingdom.
+
+## 1.286
+
+### Meaning
+
+Trained in the virtues of their teacher and renowned for their prowess, they were known even in foreign lands. They reached decisions after considering every side.
+
+### Explanation
+
+Their reputation extends beyond the territory they administer.
+
+## 1.287
+
+### Meaning
+
+They possessed every virtue and lacked none. They understood the principles of making peace and waging war, and were naturally endowed with resources.
+
+### Explanation
+
+Treaties and hostilities, *sandhi* and *vigraha*, are two courses open to a king in his dealings with other rulers.
+
+## 1.288
+
+### Meaning
+
+They could keep deliberations secret and follow the finest points of an argument. They had special knowledge of the science of policy and always spoke pleasantly.
+
+### Explanation
+
+A secret plan requires both a subtle mind and the discretion to keep it within the council.
+
+## 1.289
+
+### Meaning
+
+Served by ministers of such merit, the blameless King Dasharatha governed the earth.
+
+### Explanation
+
+After the description of the ministers, the narrative returns to the king.
+
+## 1.290
+
+### Meaning
+
+He kept himself informed through spies, protected his subjects in accordance with dharma, saw to their welfare and shunned wrongdoing.
+
+### Explanation
+
+The king’s sources of information are the same agents who inform his ministers.
+
+## 1.291
+
+### Meaning
+
+Renowned in the three worlds, generous and true to his pledges, that tiger among men ruled this earth from Ayodhya.
+
+### Explanation
+
+The king’s fame reaches all three worlds while his rule is exercised on earth.
+
+## 1.292
+
+### Meaning
+
+He found no enemy superior or even equal to him. Rich in allies, with neighbouring rulers bowing before him and every thorn crushed by his might, the king ruled the world as the lord of the gods rules heaven.
+
+### Explanation
+
+Thorns are those who trouble a ruler or his people. The comparison with Indra closes the account of Dasharatha’s power abroad.
+
+## 1.293
+
+### Meaning
+
+Surrounded by those loyal, skilful and capable ministers, devoted to giving him sound advice, the king shone like the rising sun encircled by its brilliant rays.
+
+### Explanation
+
+The light of the ministers contributes to the king’s splendour as the rays do to the sun’s.
+
+## 1.294
+
+### Meaning
+
+For all his power, that great king who knew dharma had no son to carry on his line, and his longing for a son tormented him.
+
+### Explanation
+
+The praise of the kingdom gives way to the question of who will inherit it.
+
+## 1.295
+
+### Meaning
+
+As the great king pondered this, a thought came to him. “Why should I not offer a horse sacrifice to obtain a son?”
+
+### Explanation
+
+Dasharatha proposes a *vajimedha*, another name for the Ashvamedha.
+
+## 1.296
+
+### Meaning
+
+The wise and righteous king, in the company of all his disciplined ministers, made up his mind that he must offer the sacrifice.
+
+### Explanation
+
+The Sanskrit sentence continues into the next verse, where the king gives his first order.
+
+## 1.297
+
+### Meaning
+
+Then the radiant king said to Sumantra, the foremost of his ministers, “Quickly bring me all those teachers, together with the household priests.”
+
+### Explanation
+
+Sumantra must assemble the men qualified to advise the king on the rite.
+
+## 1.298
+
+### Meaning
+
+Swift to act, Sumantra went at once and brought them all together, men who had mastered the Vedas.
+
+### Explanation
+
+Their knowledge of the Vedas qualifies them to prescribe the sacrificial procedure.
+
+## 1.299
+
+### Meaning
+
+He brought Suyajna and Vamadeva, Jabali, Kashyapa, Vasishtha the family priest and the other foremost Brahmins.
+
+### Explanation
+
+Vasishtha is explicitly named as the *purohita*, the priest attached to the royal house.
+
+## 1.300
+
+### Meaning
+
+Having honoured them, the righteous King Dasharatha spoke these courteous words, mindful of both duty and his purpose.
+
+### Explanation
+
+The king first receives his guests with the honours due to them.
+
+## 1.301
+
+### Meaning
+
+“I long for a son and find no happiness. To that end I intend to perform the horse sacrifice.
+
+### Explanation
+
+Dasharatha tells the priests what prompted his decision.
+
+## 1.302
+
+### Meaning
+
+“I wish to sacrifice in the manner laid down in the sacred texts. How shall I obtain what I desire? Give the matter thought.”
+
+### Explanation
+
+The king asks the priests to decide on the means of accomplishing his aim.
+
+## 1.303
+
+### Meaning
+
+“Well said!” All the Brahmins, with Vasishtha at their head, commended the words that had come from the king’s lips.
+
+### Explanation
+
+The priests give their assent together, with Vasishtha as their spokesman.
+
+## 1.304
+
+### Meaning
+
+Delighted, they all said to Dasharatha, “Have the materials collected and the horse set free.
+
+### Explanation
+
+The release of the horse opens the preparations for the sacrifice.
+
+## 1.305
+
+### Meaning
+
+“Let the sacrificial ground be laid out on the northern bank of the Sarayu. You will certainly obtain the sons you desire, O king,
+
+### Explanation
+
+The priests promise sons in the plural although Dasharatha asked for a son.
+
+## 1.306
+
+### Meaning
+
+“since this righteous thought of obtaining a son has come to you.” Hearing what the Brahmins said, the king was pleased.
+
+### Explanation
+
+The priests take the king’s resolve to perform the rite as grounds for their assurance.
+
+## 1.307
+
+### Meaning
+
+His eyes brimming with joy, the king said to his ministers, “At the bidding of my teachers, have the materials collected here for me.
+
+### Explanation
+
+The priests have given the directions. The ministers must now carry them out.
+
+## 1.308
+
+### Meaning
+
+“Set the horse free under the guard of capable men and in the company of a teacher. Lay out the sacrificial ground on the northern bank of the Sarayu.
+
+### Explanation
+
+The horse goes out under escort while work begins at the river.
+
+## 1.309
+
+### Meaning
+
+“Let the rites for averting harm proceed according to the ritual manuals and the rules. Any king could accomplish this sacrifice
+
+### Explanation
+
+The condition on which the king’s statement depends follows in the next verse.
+
+## 1.310
+
+### Meaning
+
+“if no grave error were to occur in this greatest of sacrifices. For learned Brahmarakshasas are always looking for a breach in the rite.
+
+### Explanation
+
+The Brahmarakshasas know the ritual well enough to detect an omission and exploit it.
+
+## 1.311
+
+### Meaning
+
+“The man who undertakes a sacrifice deficient in its rites perishes at once. See, then, that this sacrifice of mine is brought to completion in due form.
+
+### Explanation
+
+The danger falls directly on the person responsible for the sacrifice.
+
+## 1.312
+
+### Meaning
+
+“Make the arrangements accordingly. You are capable of providing all that is needed.” The ministers, duly honoured, replied together, “It shall be so.”
+
+### Explanation
+
+Their answer accepts responsibility for the preparations.
+
+## 1.313
+
+### Meaning
+
+Having heard the lord of kings speak as he had done before, those Brahmins versed in dharma offered their congratulations to that excellent king.
+
+### Explanation
+
+The reading of the verb at the end of the verse is uncertain. The Brahmins appear to be wishing the king success as they take leave.
+
+## 1.314
+
+### Meaning
+
+With his permission they all went back the way they had come. Having dismissed the Brahmins, the king said to his counsellors,
+
+### Explanation
+
+The priests depart first. The king has a last instruction for his officers.
+
+## 1.315
+
+### Meaning
+
+“See that the sacrifice is duly performed as the officiating priests have directed.” Having spoken thus to the assembled counsellors, that tiger among kings
+
+### Explanation
+
+The king leaves the ritual decisions in the hands of the priests.
+
+## 1.316
+
+### Meaning
+
+dismissed them and entered his own house. Then the wise king went to the wives dear to his heart
+
+### Explanation
+
+The scene moves from the council to the royal household.
+
+## 1.317
+
+### Meaning
+
+and told them, “Enter upon consecration. I shall sacrifice for the sake of a son.” At these delightful words the lotus faces of his radiant wives shone like lotuses at winter’s end.
+
+### Explanation
+
+The wives must undergo *diksha*, the consecration that prepares them to take part in the sacrifice.
+
+## 1.318
+
+### Meaning
+
+Hearing this, the charioteer spoke to the king in private. “Listen to what happened long ago, as I heard it in an ancient account.
+
+### Explanation
+
+The charioteer is Sumantra. He now speaks to the king alone.
+
+## 1.319
+
+### Meaning
+
+“I have heard an old story about what the officiating priests have proposed. Long ago the venerable Sanatkumara told a story
+
+### Explanation
+
+Sumantra introduces a second voice, that of the sage who foresaw what the king would do.
+
+## 1.320
+
+### Meaning
+
+“in the presence of the sages, O king, concerning the birth of sons to you. ‘Kashyapa has a son known as Vibhandaka.
+
+### Explanation
+
+Sanatkumara’s account begins two generations before the young sage who will help Dasharatha.
+
+## 1.321
+
+### Meaning
+
+“‘He will have a son famed as Rishyasringa. The sage will grow up entirely in the forest and spend his days roaming there.
+
+### Explanation
+
+The name Rishyasringa means “he who has the horn of an antelope”.
+
+## 1.322
+
+### Meaning
+
+“‘Always attending on his father, that foremost Brahmin will know no one else. The great sage’s practice of brahmacharya will take two forms,
+
+### Explanation
+
+The isolation of the son is complete. His father is his only human companion.
+
+## 1.323
+
+### Meaning
+
+“‘as is widely known, O king, and as Brahmins have always taught.’ Time passed for him as he lived in this way,
+
+### Explanation
+
+The Sanskrit mentions a twofold discipline without naming the two forms here.
+
+## 1.324
+
+### Meaning
+
+“tending the sacred fire and serving his illustrious father. ‘At this very time the mighty Romapada
+
+### Explanation
+
+The account turns from the forest to the king whose need will draw Rishyasringa out of it.
+
+## 1.325
+
+### Meaning
+
+“‘will be a celebrated king of great strength among the Angas. Through a transgression of that king there will come a terrible
+
+### Explanation
+
+The king is held responsible for the disaster that follows. The nature of his offence is left unstated.
+
+## 1.326
+
+### Meaning
+
+“‘drought, dreadful indeed, spreading fear among all the people. Once the rains have failed, the king in his misery
+
+### Explanation
+
+The name of the calamity is *anavrishti*, the absence of rain.
+
+## 1.327
+
+### Meaning
+
+“‘will summon Brahmins rich in learning and say to them, “You know the rites handed down in sacred learning and the customs of the people.
+
+### Explanation
+
+The king appeals to the Brahmins’ knowledge of ritual and of established conduct.
+
+## 1.328
+
+### Meaning
+
+“‘“Prescribe an observance by which I may make amends.” When the king has addressed them in these terms, all those eminent Brahmins,
+
+### Explanation
+
+Romapada seeks a *prayashchitta*, an act of expiation for his transgression.
+
+## 1.329
+
+### Meaning
+
+“‘masters of the Vedas, will tell the ruler, “O king, use every means to bring Vibhandaka’s son here.
+
+### Explanation
+
+Their first instruction concerns the presence of a particular Brahmin in the kingdom.
+
+## 1.330
+
+### Meaning
+
+“‘“Once you have brought Rishyasringa here and honoured him well, give the maiden Shanta to him, O king. With undivided attention follow the prescribed rite in giving her to this Brahmin, Vibhandaka’s son, who has mastered the Vedas.”
+
+### Explanation
+
+The priests direct the king to arrange a marriage as well as bring the young sage to court.
+
+## 1.331
+
+### Meaning
+
+“‘On hearing them, the king will fall into anxious thought. “How can that powerful man be brought here?”
+
+### Explanation
+
+The king must find a way to reach a man who has lived apart from society.
+
+## 1.332
+
+### Meaning
+
+“‘Then the self-possessed king will take counsel with his ministers, reach a decision and send his household priest and his honoured officers.
+
+### Explanation
+
+The priest and officers are charged with carrying out the decision reached in council.
+
+## 1.333
+
+### Meaning
+
+“‘But when they hear the king’s command, they will be distressed. With heads bowed they will plead with him, “Let us not go. We fear the sage.”
+
+### Explanation
+
+The men hesitate to enter the hermitage and risk the anger of Rishyasringa’s father.
+
+## 1.334
+
+### Meaning
+
+“‘After reflection they will propose suitable means to the king. “We shall bring the Brahmin here, and no blame will fall on us.”’
+
+### Explanation
+
+The officers promise the result while seeking to avoid personal responsibility for offending the sage.
+
+## 1.335
+
+### Meaning
+
+“In this way the king of Anga had the sage’s son brought by courtesans. The god sent rain, and Shanta was given to Rishyasringa.
+
+### Explanation
+
+Sumantra tells the outcome before explaining how the courtesans persuaded Rishyasringa to leave the forest.
+
+## 1.336
+
+### Meaning
+
+“Rishyasringa, the son-in-law, will procure sons for you. I have now related what Sanatkumara told.”
+
+### Explanation
+
+Sumantra brings the story back to the reason for Dasharatha’s own sacrifice.
+
+## 1.337
+
+### Meaning
+
+Delighted, Dasharatha replied to Sumantra, “Tell me how Rishyasringa was brought there. What means did they use?”
+
+### Explanation
+
+The king asks for the part of the story that Sumantra has passed over in a single line.
+
+## 1.338
+
+### Meaning
+
+Prompted by the king, Sumantra spoke. “Listen with your ministers as I tell you everything I was told about how the ministers brought Rishyasringa and the means they used.
+
+### Explanation
+
+Dasharatha’s council hears how another king’s council dealt with its problem.
+
+## 1.339
+
+### Meaning
+
+“The household priest, accompanied by the ministers, said to Romapada, ‘We have thought of a way that involves no danger.
+
+### Explanation
+
+The priest speaks for the officers who feared the anger of the sage.
+
+## 1.340
+
+### Meaning
+
+“‘Rishyasringa roams the forest, absorbed in austerity and sacred recitation. He knows nothing of women, the objects of the senses or pleasure.
+
+### Explanation
+
+The priest has identified the young man’s lack of experience as the opening for his plan.
+
+## 1.341
+
+### Meaning
+
+“‘With delightful objects of the senses that unsettle men’s minds, we shall bring him to the city. Let a decision be taken quickly.
+
+### Explanation
+
+The plan depends on Rishyasringa himself wanting to leave the hermitage.
+
+## 1.342
+
+### Meaning
+
+“‘Let beautiful courtesans, finely adorned, go there. Treated with honour, they will entice him in various ways and bring him here.’
+
+### Explanation
+
+The priest proposes that the court employ women skilled in the arts of attraction.
+
+## 1.343
+
+### Meaning
+
+“The king listened and told the priest, ‘So be it.’ The priest and the ministers did as they had proposed.
+
+### Explanation
+
+Romapada authorises the plan and leaves its execution to his officers.
+
+## 1.344
+
+### Meaning
+
+“On receiving their instructions the leading courtesans entered the great forest. They stayed near the hermitage and tried to catch sight
+
+### Explanation
+
+The women wait close to the hermitage, out of the father’s way.
+
+## 1.345
+
+### Meaning
+
+“of the steadfast sage’s son, who always lived there. Content in his father’s company, he never went beyond the hermitage.
+
+### Explanation
+
+The very isolation that makes Rishyasringa susceptible to the plan also makes it hard to approach him.
+
+## 1.346
+
+### Meaning
+
+“From birth the ascetic had never seen a woman, a man or any other creature from a town or a settled district.
+
+### Explanation
+
+The last words specify the world of human settlements, of which the forest dweller knows nothing.
+
+## 1.347
+
+### Meaning
+
+“Then one day Vibhandaka’s son happened to come to that spot and saw those beautiful women.
+
+### Explanation
+
+Chance brings the young man to the very place where the women are waiting.
+
+## 1.348
+
+### Meaning
+
+“Dressed in many colours and singing sweetly, the women approached the sage’s son and spoke to him together.
+
+### Explanation
+
+The first attractions are the sight of unfamiliar clothes and the sound of singing.
+
+## 1.349
+
+### Meaning
+
+“‘Who are you, Brahmin? How do you live? We wish to know. You wander alone in this distant, deserted forest. Tell us.’
+
+### Explanation
+
+The women invite him to speak about himself before offering any account of themselves.
+
+## 1.350
+
+### Meaning
+
+“Rishyasringa had never seen such lovely women in the forest. Out of affection for them he felt moved to tell them about his father.
+
+### Explanation
+
+He answers the question of his identity by naming his father.
+
+## 1.351
+
+### Meaning
+
+“‘Vibhandaka is my father. I am his own begotten son. My name, Rishyasringa, and my deeds are known in the world.
+
+### Explanation
+
+The word *aurasa* specifies a son born of a man’s own body.
+
+## 1.352
+
+### Meaning
+
+“‘Our hermitage is close by, fair ones. There I shall receive you all with the honours prescribed for guests.’
+
+### Explanation
+
+Hospitality gives Rishyasringa a familiar way to respond to the visitors.
+
+## 1.353
+
+### Meaning
+
+“When they heard the young sage’s words, the women all wished to see the hermitage and went there together.
+
+### Explanation
+
+He invites the women into the very place they had been hesitant to approach.
+
+## 1.354
+
+### Meaning
+
+“When they arrived the sage’s son welcomed them. ‘Here is the offering of honour. Here is water for your feet. Here are our roots and fruit.’
+
+### Explanation
+
+The reception begins with *arghya*, the offering made to a guest, and *padya*, water for washing the feet.
+
+## 1.355
+
+### Meaning
+
+“They accepted his hospitality, but they were all anxious. Afraid of the sage, they decided to leave quickly.
+
+### Explanation
+
+The women have won the son’s trust and still fear the father’s return.
+
+## 1.356
+
+### Meaning
+
+“‘We too have choice fruits, O twice-born one. Accept them, Brahmin. May good come to you. Eat them without delay.’
+
+### Explanation
+
+The women call their gifts fruit, using the name of a food their host knows.
+
+## 1.357
+
+### Meaning
+
+“Then, full of delight, they all embraced him and gave him sweet dumplings and a variety of fine things to eat.
+
+### Explanation
+
+The *modakas* are prepared sweets, quite different from the roots and fruit he has just offered.
+
+## 1.358
+
+### Meaning
+
+“The radiant young man tasted them and thought them fruits of a sort never before tasted by those who live all their lives in the forest.
+
+### Explanation
+
+Rishyasringa understands the taste in terms of the food available to forest dwellers.
+
+## 1.359
+
+### Meaning
+
+“Afraid of his father, the women took leave of the Brahmin and went away on the pretext that they had a vow to observe.
+
+### Explanation
+
+They explain their departure by appealing to a religious obligation he will readily understand.
+
+## 1.360
+
+### Meaning
+
+“When they had all gone, the Brahmin son of Kashyapa’s descendant grew restless at heart and tossed about in misery.
+
+### Explanation
+
+Vibhandaka is called a descendant of Kashyapa here. It is his son Rishyasringa who feels the loss of the visitors.
+
+## 1.361
+
+### Meaning
+
+“The next day the powerful and illustrious son of Vibhandaka, turning the matter over and over in his mind, went back to the place
+
+### Explanation
+
+On the first day he came upon the spot by chance. Now he returns deliberately.
+
+## 1.362
+
+### Meaning
+
+“where he had seen those charming courtesans in their fine attire. The moment they saw the Brahmin approaching, their hearts filled with joy.
+
+### Explanation
+
+His return shows the women that the plan is working.
+
+## 1.363
+
+### Meaning
+
+“They all came up to him and said, ‘Come to our hermitage, gentle one.
+
+### Explanation
+
+The invitation reverses the roles of host and guest.
+
+## 1.364
+
+### Meaning
+
+“‘There you will find many different roots and fruits. You can be sure that in our home we shall receive you with even greater ceremony.’
+
+### Explanation
+
+The women promise to surpass the hospitality that Rishyasringa extended to them.
+
+## 1.365
+
+### Meaning
+
+“The words they all spoke went straight to his heart. He decided to go, and the women led him away.
+
+### Explanation
+
+The sage’s son leaves willingly once the women have invited him.
+
+## 1.366
+
+### Meaning
+
+“As that great Brahmin was being brought there, the god suddenly sent rain, gladdening the world.
+
+### Explanation
+
+The rain comes with Rishyasringa’s arrival, before the king performs any further rite.
+
+## 1.367
+
+### Meaning
+
+“The king went out to meet the Brahmin ascetic who had arrived with the rain. He bowed before the sage until his head touched the ground.
+
+### Explanation
+
+The king himself comes out to welcome the visitor whose presence has ended the drought.
+
+## 1.368
+
+### Meaning
+
+“With full attention he duly offered him the water of honour and begged the eminent Brahmin for his favour, lest anger enter his heart.
+
+### Explanation
+
+Romapada seeks assurance that the way he brought the young man to Anga will give no cause for anger.
+
+## 1.369
+
+### Meaning
+
+“The king led him into the inner apartments and duly gave him the maiden Shanta in marriage. His mind at peace, the king rejoiced.
+
+### Explanation
+
+The marriage fulfils the second part of the Brahmins’ directions to Romapada.
+
+## 1.370
+
+### Meaning
+
+“So the radiant Rishyasringa lived there with his wife Shanta, honoured with everything he desired.
+
+### Explanation
+
+The account leaves Rishyasringa settled in Anga, where Dasharatha can now seek him out.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–6. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–10. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

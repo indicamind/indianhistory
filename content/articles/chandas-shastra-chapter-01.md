@@ -6,7 +6,7 @@ excerpt: >-
   exposition, and the full sūtra corpus on Vedic and classical metres.
 scriptureChapterFor: "chandas-shastra"
 chapter: 1
-summaryVerses: [128,243,244,245,246,247,248,249,250,251,252,253,257,258,259,406,870,871,872,895]
+summaryVerses: [128,243,246,247,248,249,250,251,257,258,259,406,870,871,872,895]
 tags:
   - Scriptures
   - Chandas Shastra
@@ -2512,21 +2512,21 @@ Continues the classical metre index from *Mahācapalā* and *Ra*-initial metres 
 
 ### Meaning
 
-**Summary.** "[Index of Classical Metres, concluded:] *Haripriyā* (143), *Harilīlā* (117), *Hariṇaplutā* (94), *Hariṇī* (156), *Halāmukhī* (111), *Haṃsī* (112), *Hārabhārā* (169), *Hāvalī* (139), *Hīmā* (178), *Hṛdayā* (146). End of the Index of Metres."
+Page 54. Akṣarapaṅkti, “groups of five …” (3.44, p. 25). Āpātalikā, “bha and two heavies” (4.34, p. 60). “Apti, Savitṛ, Soma …” (3.63, p. 39). “With these two together, Pravṛttaka” (4.39, p. 62). Atiśāyinī, “two sa groups …” (8.13, p. 185). “The Āsurī has fifteen” (2.4, p. 7). A detached group sign reads *jarbhau*. Āstārapaṅkti, “at the end” (3.41, p. 24). The heading for the vowel i follows. The broken entry *atrāyucha na jaya* ends with 4.15, p. 48, and a separate 6.
 
 ### Explanation
 
-Concludes the alphabetical index of classical metres (covering *Ha*-initial names).
+These are the first words of rules from two columns. For example, 3.41 places the two longer quarters last, and 3.44 specifies four groups of five. The fuller text of 8.13 gives two sa groups for the damaged sign here. The last fragment may begin “here,” but its remaining letters do not yield a secure reading.
 
 ## 1.245
 
 ### Meaning
 
-**Summary.** "[Beginning of the Index of Piṅgala's Sūtras:] (Chapter, Sūtra, Page) ... *Aṃśukā*..."
+Indravaṃśā, “two ta groups, ja and ra” (29, p. 138). “Now the metres of ordinary usage” (4.8, p. 45). “Anuṣṭubh with Gāyatrī quarters” (3.23, p. 18). Indravajrā, “two ta groups, ja and two heavies” (6.15, p. 116). “Completion by i and the like” (3.2, p. 11). “For those left unspecified, at will …” (3.69, p. 40). “By the other, Upagīti” (4.29, p. 55). “Others, the fifth …” (4.20, p. 49). “In reverse order, Udbhīti” (4.30, p. 56). A final reference reads 5.25.
 
 ### Explanation
 
-Opening fragment of the alphabetical index of *Chandaḥśāstra* sūtras (*Chandaḥsūtra-sūcī*).
+Rule 4.8 reads *atha*, “now,” where the index has *adha*. The extra upright figure in 3.23 appears to be a divider. The reference to 3.69 precedes its catchwords in this transcription. The fuller rule leaves the choice of colours for the remaining metres to the reader. The index and the note at reader entry 1.498 give *Udbhīti*. The rule itself reads *Udīti* at 1.495.
 
 ## 1.246
 
@@ -2592,21 +2592,21 @@ Continues the sūtra index covering *kī*- through *ci*-initial entries.
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] *Cūlikā* (4.46), *Jagatī* (2.14), *Tanu-madhyā* (6.2), *Tāṇḍinaḥ* (3.30), *Triṣṭup* (2.14), *Daṇḍaka* (7.31), *Daivī* (2.3), *Drutavilambitam* (6.27), *Dhṛti* (7.1), *Nardaṭakam* (7.19), *Nāgī* (3.12), *Nicṛt* (3.59), *Nyaṅkusāriṇī* (3.28), *Paṅkti* (2.14), *Pathyā* (4.17), *Pāda* (3.1), *Pṛthvī* (7.15), *Prakṛti* (7.1), *Pratīcī* (4.37), *Pramāṇī* (5.8), *Praharṣiṇī* (7.3), *Bṛhatī* (2.14), *Bhujagaśiśusṛtā* (6.10), *Bhurik* (3.59), *Mandākrāntā* (7.16), *Mālinī* (7.12), *Yajuṣām* (2.6), *Yati* (6.1), *Rathoddhatā* (6.19), *Rucirā* (7.4), *Laghvī* (1.9), *Vaṃśastha* (6.25), *Vasantatilakā* (7.7), *Vārāhī* (3.13), *Vidyut* (6.6), *Virāj* (3.5), *Vaitālīya* (4.32), *Śakvarī* (7.1), *Śālinī* (6.15), *Śārdūlavikrīḍitam* (7.22), *Śikharinī* (7.17)..."
+Vṛntā, “two na groups, sa and two heavies.” Vegavatī, “two sa groups …” “Two Vairāja and two Gāyatrī quarters.” Vaitālīya, “twice seven …” Vaiśvadevī, “two ma groups, two ya groups …” Śālinī, “ma, ta, two heavies …” Śikhariṇī, “two ma groups, two na groups …” The other column gives 7.18 (p. 158), 6.28 (p. 137), 8.3 (p. 180), 8.12 (p. 185), 8.9 (p. 183), 1.2, 5.29 (p. 89), 7.8 (p. 150), 8.23 (p. 191) and 1.4.
 
 ### Explanation
 
-Continues the sūtra index from *Cūlikā* through *Śikharinī*.
+The table has lost its alignment. For instance, the rule on Vairāja and Gāyatrī quarters is 3.34 in the body. The explanation of 4.32 counts fourteen units in the odd quarter of Vaitālīya. The sign after 8.3 is an isolated vowel mark. The index spelling *dviḥkharā* is retained in the source. The Śikhariṇī fragment differs from 7.20, which begins with ya, ma, na and sa.
 
 ## 1.253
 
 ### Meaning
 
-**Summary.** "[Sūtra Index, continued:] (8.15, p. 187), *Śuddhavirāḍ ṛṣabhe* (6.20, p. 132), *Śuddhavirāḍ msau jagau* (6.17, p. 119), *Śeṣaḥ pracita iti* (5.12, p. 74), *Śeṣe pareṇa yura na* (6.43, p. 143)..."
+The opening figures are 8, 15, 3, 18 and 7. The references that follow are 6.20 (p. 132), 6.17 (p. 119), 5.12 (p. 74), 6.43 (p. 143) and a final 6. The neighbouring entries read “Śuddhavirāj at Ṛṣabha …,” “Śuddhavirāj with ma, sa, ja and a heavy syllable,” “The remainder is called Pracita” and “In the remaining part, the even one does not join the next …”
 
 ### Explanation
 
-Continues the sūtra index for *śa*-initial entries.
+The second name is damaged here. Its pattern agrees with Śuddhavirāj at 6.9. Rule 7.36 gives the name Pracita, and 4.35 supplies *yuṅ* and the end of the prohibition. The numbers beside these fragments belong to a separate column. The first reference to Ṛṣabha is too short to establish its precise sense.
 
 ## 1.254
 

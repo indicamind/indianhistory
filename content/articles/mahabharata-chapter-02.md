@@ -1,14 +1,13 @@
 ---
 title: "Mahabharata — The Five Pools and the Armies of the Kurus"
-excerpt: "How many soldiers fought beside the five pools of Samantapanchaka? Sauti counts the armies and follows the Pandavas from exile to the night attack on their camp."
+excerpt: "Why did eighteen armies meet beside five sacred pools? Sauti counts the troops, recounts the eighteen books of the Bharata and tells why the epic is worth hearing."
 scriptureChapterFor: mahabharata
 chapter: 2
-publishedThroughVerse: 310
 tags: [Scriptures, Mahabharata, Adi Parva, Vyasa]
 textSourceHash: 6903a5f5e37499afd58f4455643be1c6aceac02a90368d2fe62587e2de99d1e8
 ---
 
-The sages ask Sauti about a name he mentioned on his arrival in the forest. His answer takes them back to Rama of Bhrigu’s line, who filled five pools with the blood of the Kshatriyas. Ages later the armies of the Kurus and Pandavas met on that same ground. Sauti shows how to count an army from a single chariot up to a full *akshauhini*. He then names the sections of the epic in order. In passages 1.2.1–1.2.310 the list gives way to a fuller account of the first ten books. Sauti traces the birth of the Bharatas, the games of dice that cost the Pandavas their kingdom and their years of exile. He tells how Krishna went to court to seek peace, how four commanders fell in succession and how the war reached the sleeping men in the Pandava camp. At the close of each book he gives its length in chapters and verses. [1]
+The sages ask Sauti about a name he mentioned on his arrival in the forest. His answer takes them back to Rama of Bhrigu’s line, who filled five pools with the blood of the Kshatriyas. Ages later the armies of the Kurus and Pandavas met on that same ground. Sauti shows how to count an army from a single chariot up to a full *akshauhini*. He then names the sections of the epic in order. His account of the eighteen books follows the Pandavas from their childhood through exile, war and the struggle to live with victory. He counts the chapters and verses of each book. Finally he tells the sages how this short account can help a listener cross the ocean of the epic. [1]
 
 ## 1.2.1
 
@@ -3110,6 +3109,856 @@ The count of eighteen chapters agrees with the division of the tenth book in the
 
 The tally of 870 verses brings the Book of the Night Attack to a close. The next book follows the women who mourn the dead.
 
+## 1.2.311
+
+### Meaning
+
+“After that splendid book of the attack on the sleepers and the weapon of the reed, they tell the Book of the Women, which stirs the heart to pity.
+
+### Explanation
+
+The tenth book closes with Ashvatthaman turning a blade of grass into a weapon. The eleventh turns to the people left to mourn the dead.
+
+## 1.2.312
+
+### Meaning
+
+“Here the king who saw with the eye of understanding burned with grief for his sons. Krishna put a solid iron image before him.
+
+### Explanation
+
+Dhritarashtra is blind. Krishna has put an iron likeness of Bhima within the king’s reach.
+
+## 1.2.313
+
+### Meaning
+
+“Bent on harming Bhimasena, Dhritarashtra crushed the image. For all his wisdom the king was consumed by grief.
+
+### Explanation
+
+The embrace that would have killed Bhima crushes the iron figure instead. The king had lost his sons at Bhima’s hands.
+
+## 1.2.314
+
+### Meaning
+
+“Here Vidura comforted the king with reasoning that showed the way to liberation and how understanding can burn away the cycle of birth and death.
+
+### Explanation
+
+Vidura takes the king’s grief over the death of his sons as the starting point for a teaching about the fate of everyone who is born.
+
+## 1.2.315
+
+### Meaning
+
+“Here too is told how the grief-stricken Dhritarashtra went to the battlefield of the Kurus with the women of his household.
+
+### Explanation
+
+The women leave the inner apartments of the palace to see for themselves what has happened to their families.
+
+## 1.2.316
+
+### Meaning
+
+“Here are remembered the heart-rending laments of the warriors’ wives and the rage and bewilderment that seized Gandhari and Dhritarashtra.
+
+### Explanation
+
+The parents of the Kuru princes grieve alongside the wives of the dead. Their sorrow repeatedly gives way to anger.
+
+## 1.2.317
+
+### Meaning
+
+“Here the women of the warrior houses saw their sons, their brothers and their fathers slain on the field, brave men who had never turned back in battle.
+
+### Explanation
+
+Sauti names the dead by the relationships the women have lost. One man could be a son to one mourner and a father to another.
+
+## 1.2.318
+
+### Meaning
+
+“Here too is told how Krishna calmed the anger of Gandhari, who grieved for her slaughtered sons and grandsons.
+
+### Explanation
+
+Gandhari holds Krishna responsible for allowing the destruction of the family. Her anger is directed at the very man who speaks to calm her.
+
+## 1.2.319
+
+### Meaning
+
+“Here the wise king, foremost of all who uphold dharma, had the bodies of those kings cremated as the sacred rules prescribe.
+
+### Explanation
+
+Yudhishthira’s duties as victor include seeing that the fallen kings receive their funeral rites.
+
+## 1.2.320
+
+### Meaning
+
+“When the offerings of water to the dead kings began, Pritha spoke of Karna’s secret birth.
+
+### Explanation
+
+Those who pour the water must know their ties of kinship to the dead. Pritha, also called Kunti, has kept one such tie hidden from the Pandavas.
+
+## 1.2.321
+
+### Meaning
+
+“He was her own son. The supreme sage Vyasa told this here. This eleventh book brings grief and dismay.
+
+### Explanation
+
+The Pandavas learn after Karna’s death that they owed the water offering to him as their elder brother.
+
+## 1.2.322
+
+### Meaning
+
+“It was composed to move good people to tears of anguish. Twenty-seven chapters are recited in this book.
+
+### Explanation
+
+The Book of the Women has twenty-seven chapters both in Sauti’s account and in the Sanskrit text used for this reader.
+
+## 1.2.323
+
+### Meaning
+
+“By count there are seven hundred verses and another seventy-five, as wise Vyasa told the story of the Bharata.
+
+### Explanation
+
+Sauti counts 775 verses in the account that begins with Dhritarashtra’s grief and ends with the revelation of Karna’s birth.
+
+## 1.2.324
+
+### Meaning
+
+“Next comes the twelfth book, the Book of Peace, which increases understanding. Here the king of dharma, Yudhishthira, lost all taste for life in the world
+
+### Explanation
+
+Victory has left Yudhishthira in doubt about whether he should take up the kingship at all.
+
+## 1.2.325
+
+### Meaning
+
+“after bringing about the deaths of fathers, brothers, sons, relatives by marriage and maternal uncles. The Book of Peace sets out the duties taught from the bed of arrows.
+
+### Explanation
+
+Bhishma is still lying on the arrows that brought him down. Yudhishthira comes to the defeated commander for instruction in how to rule.
+
+## 1.2.326
+
+### Meaning
+
+“Kings who seek a true understanding must learn these duties. Here too are the duties of those in distress, showing how much depends on the time at which one must act.
+
+### Explanation
+
+The teaching distinguishes the ordinary responsibilities of a ruler from the measures open to him when the kingdom is in danger.
+
+## 1.2.327
+
+### Meaning
+
+“A man who understood them thoroughly might come to know everything. Many kinds of practice leading to liberation are also taught at great length.
+
+### Explanation
+
+The book moves from the conduct of a king in danger to the question of how a person may become free of rebirth.
+
+## 1.2.328
+
+### Meaning
+
+“This book, dear to the wise, is counted as the twelfth. Know that there are three hundred chapters here
+
+### Explanation
+
+The count covers all three subjects just named, the duties of rulers, the demands of an emergency and the pursuit of liberation.
+
+## 1.2.329
+
+### Meaning
+
+“and twenty more chapters and another nine, O men of austerity. The verse count is fourteen thousand seven hundred,
+
+### Explanation
+
+The chapter count comes to 329. The Sanskrit edition used for this reader divides the Book of Peace into 370 chapters.
+
+## 1.2.330
+
+### Meaning
+
+“with another seven verses and twenty-five more. Next you should know the excellent Book of Instruction.
+
+### Explanation
+
+The wording of the last two numbers is compressed. Counting seven and twenty-five separately gives 14,732 verses in the Book of Peace.
+
+## 1.2.331
+
+### Meaning
+
+“Here Yudhishthira, king of the Kurus, came back to himself on hearing Bhishma, son of the Ganga, settle his doubts about duty.
+
+### Explanation
+
+The dismay that overcame Yudhishthira at the start of the Book of Peace finally lifts under Bhishma’s instruction.
+
+## 1.2.332
+
+### Meaning
+
+“Here the whole course of practical conduct in matters of duty and material welfare is described. The rewards that come from different kinds of gifts are set out,
+
+### Explanation
+
+A gift raises several questions for the giver. What is given, who receives it and how it is offered all bear on the result.
+
+## 1.2.333
+
+### Meaning
+
+“as are the distinctions among those who receive gifts, the best way to give, the application of rules of conduct and the highest end attained through truth.
+
+### Explanation
+
+The Sanskrit calls a worthy recipient a *patra*, a vessel. The discussion asks who can fittingly receive a particular gift.
+
+## 1.2.334
+
+### Meaning
+
+“Here too are the greatness of cows and of Brahmins, and the secret of duties as they bear on place and time.
+
+### Explanation
+
+A person deciding what duty requires must consider where and when the action will take place.
+
+## 1.2.335
+
+### Meaning
+
+“Such is this excellent Book of Instruction, rich in incident. Here too is told how Bhishma reached heaven.
+
+### Explanation
+
+Bhishma’s life ends several books after his fall in battle. He has lived long enough to complete his instruction of the new king.
+
+## 1.2.336
+
+### Meaning
+
+“This thirteenth book brings certainty about duty. It has a hundred chapters and forty-six more.
+
+### Explanation
+
+The count here gives 146 chapters for the Book of Instruction. The edition in this reader divides the material into 274 chapters.
+
+## 1.2.337
+
+### Meaning
+
+“Eight thousand verses were recited by count. Then comes the fourteenth book, called the Book of the Horse Sacrifice.
+
+### Explanation
+
+The eight thousand verses belong to the Book of Instruction. With Bhishma’s teaching complete, Yudhishthira must find the means to hold a royal sacrifice.
+
+## 1.2.338
+
+### Meaning
+
+“Here is the matchless story of Samvarta and Marutta. Here too are told the recovery of a hoard of gold and the birth of Parikshit,
+
+### Explanation
+
+The gold left from King Marutta’s sacrifice supplies the means for Yudhishthira’s. Parikshit is the child of Abhimanyu and Uttara.
+
+## 1.2.339
+
+### Meaning
+
+“and how Krishna brought him back to life after the fire of a weapon had burnt him. The son of Pandu followed the horse that had been set free to wander,
+
+### Explanation
+
+Ashvatthaman’s weapon struck Parikshit in his mother’s womb. The Pandava entrusted with following the sacrificial horse is the child’s grandfather Arjuna.
+
+## 1.2.340
+
+### Meaning
+
+“fighting battle after battle with proud princes wherever he went. Dhananjaya faced the son of Chitrangada, his own son,
+
+### Explanation
+
+To challenge the horse is to challenge the authority of the king who sent it out. On this journey Arjuna meets a prince who is also his son.
+
+## 1.2.341
+
+### Meaning
+
+“and his life hung in the balance in battle with Babhruvaha. Here too are a beautiful tale, the teaching of duty in the worship of Vishnu and the tale of the mongoose at the great horse sacrifice.
+
+### Explanation
+
+The prince called Babhruvaha here appears as Babhruvahana in the fuller story. The Sanskrit *sudarshanam* may describe a tale as beautiful or give its name. The mongoose questions what gives a sacrifice its worth.
+
+## 1.2.342
+
+### Meaning
+
+“Thus I have told this most wondrous Book of the Horse Sacrifice. A hundred chapters and three more are enumerated,
+
+### Explanation
+
+The 103 chapters of Sauti’s count correspond to a book divided into 118 chapters in the edition used here.
+
+## 1.2.343
+
+### Meaning
+
+“and the seer of truth counted three thousand verses, as many hundreds and another twenty verses.
+
+### Explanation
+
+The count of verses in the fourteenth book is 3,320. There are three hundreds to go with the three thousands.
+
+## 1.2.344
+
+### Meaning
+
+“The fifteenth book is known as Life at the Hermitage. Here the king gave up his royal station and set out with Gandhari.
+
+### Explanation
+
+Years have passed since Yudhishthira became king. Dhritarashtra now leaves the honours and comforts of life at the royal court.
+
+## 1.2.345
+
+### Meaning
+
+“Dhritarashtra went to a hermitage and Vidura went too. Seeing the king set out, the virtuous Pritha followed him,
+
+### Explanation
+
+Pritha is the mother of the victorious Pandavas. She chooses to go into the forest in the company of the defeated king and his wife.
+
+## 1.2.346
+
+### Meaning
+
+“leaving her son’s kingdom to devote herself to the service of her elders. Here the king saw his slain sons and grandsons and other kings,
+
+### Explanation
+
+The king is Dhritarashtra. His loss of so many generations of his family gives special force to the meeting that follows.
+
+## 1.2.347
+
+### Meaning
+
+“heroes who had passed into another world and now returned through the grace of the sage Krishna. Having seen this matchless wonder,
+
+### Explanation
+
+The sage Krishna here is Krishna Dvaipayana, also known as Vyasa. He grants the bereaved families a reunion with the dead.
+
+## 1.2.348
+
+### Meaning
+
+“he put away his grief and with his wife attained the highest fulfilment. Here Vidura took refuge in Dharma and reached a blessed state,
+
+### Explanation
+
+The fuller account describes Vidura’s life entering Yudhishthira. Both men are closely associated with Dharma, the divine embodiment of righteousness.
+
+## 1.2.349
+
+### Meaning
+
+“as did Sanjaya, the learned and self-controlled son of Gavalgana, with the counsellors. Here the king of dharma, Yudhishthira, met Narada,
+
+### Explanation
+
+The first line appears to carry forward the preceding statement about a blessed end. In the fuller account Sanjaya escapes the forest fire and leaves for the Himalayas.
+
+## 1.2.350
+
+### Meaning
+
+“and from Narada himself he heard of the great slaughter of the Vrishnis. Thus I have told the great and wondrous book called Life at the Hermitage.
+
+### Explanation
+
+The summary names the Vrishnis here. In the fuller story Narada reports the deaths in the forest fire. The slaughter of the Vrishnis belongs to the following book.
+
+## 1.2.351
+
+### Meaning
+
+“This book has forty-two chapters by count. A thousand verses and five hundred verses
+
+### Explanation
+
+The count assigns 42 chapters to Life at the Hermitage. The Sanskrit edition used here has 41.
+
+## 1.2.352
+
+### Meaning
+
+“and six more were counted by the seer of truth. Now hear the terrible Book of the Clubs.
+
+### Explanation
+
+The six bring the fifteenth book to 1,506 verses. The next book takes its name from the weapons with which the Vrishnis kill one another.
+
+## 1.2.353
+
+### Meaning
+
+“Here, on the shore of the salt sea, those tigers among men fell to the blows of weapons in battle, crushed by the punishment the Brahmins had decreed.
+
+### Explanation
+
+The punishment takes the form of a curse. An iron pestle destined to destroy the clan is ground to powder and thrown into the sea.
+
+## 1.2.354
+
+### Meaning
+
+“Overcome by drink at a feast and driven on by fate, they killed one another with thunderbolts in the shape of reeds.
+
+### Explanation
+
+The reeds that grow by the water become deadly clubs when the Vrishnis take them in hand. The image of thunderbolts conveys the force of their blows.
+
+## 1.2.355
+
+### Meaning
+
+“Here, after bringing about the destruction of all, Rama and Keshava themselves could not escape mighty Time when it came to take everything away.
+
+### Explanation
+
+Rama and Keshava are the brothers Balarama and Krishna. The power that overtook their people now claims them both.
+
+## 1.2.356
+
+### Meaning
+
+“Here Arjuna, foremost of men, came to Dvaravati. Seeing the city bereft of the Vrishnis, he fell into despair and the deepest anguish.
+
+### Explanation
+
+Dvaravati is Krishna’s city, also called Dvaraka. The word for despair has an irregular spelling in this passage.
+
+## 1.2.357
+
+### Meaning
+
+“After performing the last rites for his own maternal uncle, Shura’s son, the best of men, he saw the great slaughter of the Yadu heroes at the place where they had been drinking.
+
+### Explanation
+
+Shura’s son is Vasudeva, father of Krishna and brother of Arjuna’s mother Pritha. Arjuna reaches the scene of the slaughter after his uncle’s funeral.
+
+## 1.2.358
+
+### Meaning
+
+“He had funeral rites performed for the bodies of Vasudeva’s son and the great-hearted Rama, and for the leading men of the Vrishnis.
+
+### Explanation
+
+Arjuna now sees to the cremation of Krishna and Balarama and of the clan leaders who died by the sea.
+
+## 1.2.359
+
+### Meaning
+
+“Then he took the people of Dvaravati with him, old and young alike. In a moment of desperate danger he saw his Gandiva bow fail him.
+
+### Explanation
+
+When raiders attack the people he is escorting, Arjuna struggles even to string the bow he once wielded with ease.
+
+## 1.2.360
+
+### Meaning
+
+“He saw all his divine weapons refuse his call, saw the wives of the Vrishnis lost to him and learnt how fleeting his powers were.
+
+### Explanation
+
+The raiders carry away women under Arjuna’s protection. He brings those who remain to safety with the knowledge that his old strength has deserted him.
+
+## 1.2.361
+
+### Meaning
+
+“Disillusioned by what he had seen, he acted on Vyasa’s advice, went to the king of dharma and urged him to renounce the world.
+
+### Explanation
+
+Arjuna brings his experience on the road back to Yudhishthira. The question before the brothers is whether the time has come to leave the kingdom behind.
+
+## 1.2.362
+
+### Meaning
+
+“Thus I have recounted the Book of the Clubs, the sixteenth. Eight chapters are given and three hundred verses
+
+### Explanation
+
+The Sanskrit text used for this reader has nine chapters in the Book of the Clubs. Sauti counts eight.
+
+## 1.2.363
+
+### Meaning
+
+“and twenty more by the reckoning of the seer of truth. The next book, the Great Departure, is known as the seventeenth.
+
+### Explanation
+
+The twenty additional verses complete a count of 320 for the sixteenth book. Arjuna’s call for renunciation now takes effect.
+
+## 1.2.364
+
+### Meaning
+
+“Here the Pandavas, foremost of men, gave up their kingdom and set out on the great journey with Queen Draupadi.
+
+### Explanation
+
+The brothers and Draupadi had left the kingdom together after the dice game. This time they leave it of their own accord with no intention of returning.
+
+## 1.2.365
+
+### Meaning
+
+“On reaching the sea of Lauhitya they saw Agni. At the bidding of that great god, Pritha’s son
+
+### Explanation
+
+Agni, the god of fire, had obtained the bow Gandiva for Arjuna from Varuna. One of the treasures Arjuna still carries must now be returned.
+
+## 1.2.366
+
+### Meaning
+
+“paid him homage and gave him that divine bow Gandiva, the best of bows. Here Yudhishthira saw his brothers and Draupadi fall
+
+### Explanation
+
+The summary presents the bow as a gift to Agni. In the fuller account at 17.1.42 Agni tells Arjuna to return it to Varuna.
+
+## 1.2.367
+
+### Meaning
+
+“and, seeing them fallen, left them all behind and went on without looking back. This seventeenth book is known as the Great Departure.
+
+### Explanation
+
+Draupadi and the brothers fall one by one. A dog that joined them at the start of the journey still follows Yudhishthira.
+
+## 1.2.368
+
+### Meaning
+
+“Three chapters are given here. The seer of truth counted three hundred verses and another twenty.
+
+### Explanation
+
+Sauti gives the seventeenth book the same verse count as the sixteenth, 320. The Sanskrit text here has three chapters containing 111 numbered passages.
+
+## 1.2.369
+
+### Meaning
+
+“Next comes the Book of Heaven, divine and beyond the human world. Here a chariot of the gods came down from heaven, but the king of dharma refused
+
+### Explanation
+
+Indra comes to offer Yudhishthira a place in the chariot. The king has one condition for accepting the offer.
+
+## 1.2.370
+
+### Meaning
+
+“to climb aboard without the dog. The wise king acted out of compassion. When that great soul’s unwavering devotion to duty was clear,
+
+### Explanation
+
+The king regards abandoning a faithful companion as an act of cruelty. He holds to this even when it may cost him heaven.
+
+## 1.2.371
+
+### Meaning
+
+“Dharma cast off the form of the dog and went with him to heaven. There too the king knew terrible torment.
+
+### Explanation
+
+Dharma, Yudhishthira’s divine father, has tested him in the guise of the dog. Even after that test the king has to decide whether to accept heaven without his family.
+
+## 1.2.372
+
+### Meaning
+
+“Here a messenger of the gods showed him hell by a trick. Here the righteous king heard the pitiful cries of his brothers,
+
+### Explanation
+
+The cries ask him to stay a little longer because his presence relieves their pain. Indra later explains the deception in the account at 18.3.
+
+## 1.2.373
+
+### Meaning
+
+“who were under orders to remain in that very place. Then Dharma and the king of the gods showed the son of Pandu the way.
+
+### Explanation
+
+The wording about remaining under orders is compressed and the order itself is left unstated. The fuller story describes Dharma and Indra leading Yudhishthira from the vision of hell to the heavenly Ganga.
+
+## 1.2.374
+
+### Meaning
+
+“Bathing in the Ganga of the sky, he cast off his human body. The king of dharma reached the place in heaven he had won by fulfilling his own duty
+
+### Explanation
+
+The river marks the end of Yudhishthira’s life in a human body. In its waters he also loses his grief and hostility.
+
+## 1.2.375
+
+### Meaning
+
+“and, honoured by all, rejoiced with Indra and the hosts of gods. Thus wise Vyasa told the eighteenth book.
+
+### Explanation
+
+Yudhishthira can now share the company of the gods. His journey brings the account of the eighteen books to its close.
+
+## 1.2.376
+
+### Meaning
+
+“The great sage counted five chapters in this book, O men of austerity, and two hundred verses
+
+### Explanation
+
+The count given here ends with five chapters. The edition used in this reader includes a sixth chapter on hearing and reciting the Bharata.
+
+## 1.2.377
+
+### Meaning
+
+“and the supreme sage counted nine verses more. Such are the eighteen books, all of them.
+
+### Explanation
+
+The total given for the Book of Heaven is 209 verses. Sauti next distinguishes the supplements from these eighteen books.
+
+## 1.2.378
+
+### Meaning
+
+“Among the supplements are the Lineage of Hari and the account of the future. Ten thousand verses and twenty hundreds more
+
+### Explanation
+
+The Sanskrit names are Harivamsha and Bhavishya. The second number is expressed in hundreds, so twenty hundreds add two thousand verses.
+
+## 1.2.379
+
+### Meaning
+
+“were counted by the great sage in the supplements and the Harivamsha. I have now given you the whole summary of the books of the Bharata.
+
+### Explanation
+
+The tally of 12,000 verses stands outside the eighteen main books. Sauti has finished the survey he began with the names of the sections.
+
+## 1.2.380
+
+### Meaning
+
+“Eighteen akshauhinis gathered, eager to fight. That terrible battle lasted eighteen days.
+
+### Explanation
+
+The reckoning returns to the armies at Samantapanchaka. The same number now links the armies, the days of battle and the books of the epic.
+
+## 1.2.381
+
+### Meaning
+
+“A twice-born man might know the four Vedas with their ancillary sciences and the Upanishads. If he did not know this story, he would still lack discernment.
+
+### Explanation
+
+Sauti makes knowledge of the Bharata a test of judgement even for someone trained in the full range of Vedic learning.
+
+## 1.2.382
+
+### Meaning
+
+“Vyasa of boundless understanding called this a treatise on material interests, a great treatise on duty and a treatise on desire.
+
+### Explanation
+
+The three subjects are *artha*, *dharma* and *kama*. Sauti finds instruction in all three in the same story.
+
+## 1.2.383
+
+### Meaning
+
+“Once you have heard this tale, nothing else worth hearing will please you. How harsh a crow sounds when you have just heard the male koel sing!
+
+### Explanation
+
+The comparison invites the listener to judge the sound of one recitation against another. The sweetness of the koel’s song makes the next sound seem harsher.
+
+## 1.2.384
+
+### Meaning
+
+“From this finest account of the past spring the ideas of poets, as the three worlds take shape from the five elements.
+
+### Explanation
+
+The five elements are earth, water, fire, air and space. Sauti sees the Bharata as the material out of which poets form their worlds.
+
+## 1.2.385
+
+### Meaning
+
+“The ancient lore of the Puranas lies within the compass of this story, O twice-born men, as the four kinds of creatures live within the expanse of the air.
+
+### Explanation
+
+The comparison turns on room enough for a great variety of life. The four classes distinguish creatures born from a womb, an egg, moisture or a sprout.
+
+## 1.2.386
+
+### Meaning
+
+“This story sustains all the qualities of action, as the varied workings of the mind sustain all the senses.
+
+### Explanation
+
+Sight, hearing and the other senses have different tasks. The mind brings their reports together, just as the epic gathers many kinds of human conduct into one account.
+
+## 1.2.387
+
+### Meaning
+
+“No story on earth can exist without drawing on this narrative, any more than the body can sustain itself without food.
+
+### Explanation
+
+Sauti compares the debt that other stories owe the Bharata to a need the body has every day.
+
+## 1.2.388
+
+### Meaning
+
+“All the finest poets live on this story as servants who hope to rise in the world live on the favour of a lord of noble birth.
+
+### Explanation
+
+The image shifts from food to patronage. A poet may find both material for a new work and the means to make a living in this story.
+
+## 1.2.389
+
+### Meaning
+
+“Poets can no more surpass this poem than the other three orders of life can surpass the life of a good householder.
+
+### Explanation
+
+The student, forest dweller and renunciant complete the four orders. Like the poets who draw on the Bharata, they depend on what the householder can provide.
+
+## 1.2.390
+
+### Meaning
+
+“May you who strive without ceasing set your minds on dharma. It alone is kin to a man who has passed into the next world. However skilfully men pursue wealth and women, neither proves a trusty friend and neither will stay.
+
+### Explanation
+
+The image of kinship carries the argument beyond death. Sauti urges his hearers to put their effort into the one relationship he says will last.
+
+## 1.2.391
+
+### Meaning
+
+“The Bharata came from the lips of Dvaipayana, immeasurable, holy and purifying, a blessing that takes away sin. What need has a man who takes it in as it is recited to bathe in the waters of Pushkara?
+
+### Explanation
+
+The comparison with bathing at a place of pilgrimage gives hearing the epic the power of a rite of purification.
+
+## 1.2.392
+
+### Meaning
+
+“Whatever sin a Brahmin commits by day as he goes about using his senses, he sheds by reciting the Mahabharata at evening twilight.
+
+### Explanation
+
+Sauti turns from the merit of listening to what a person gains by reciting the story. Sunset marks the close of the day’s actions.
+
+## 1.2.393
+
+### Meaning
+
+“Whatever sin he commits by night in deed, thought or speech, he is freed from by reciting the Mahabharata at dawn.
+
+### Explanation
+
+The two twilights answer one another. Evening recitation clears the faults of the day and morning recitation those of the night.
+
+## 1.2.394
+
+### Meaning
+
+“One man gives a hundred cows with horns of gold to a learned Brahmin well versed in the Vedas. Another listens regularly to the holy story of the Bharata. The reward is the same for both.
+
+### Explanation
+
+The first man can afford an extraordinary gift. The second receives the same merit through the steady practice of listening.
+
+## 1.2.395
+
+### Meaning
+
+“This great and matchless story, so rich in meaning, can be understood through the summary of its books. Hear the summary first and the story becomes as easy to venture into as the vast salt sea with a raft.”
+
+### Explanation
+
+Sauti ends by giving the listener a use for the long list of books and episodes. It is the raft that will carry the listener out into the story.
+
 ## Sources
 
-1. [Sanskrit Wikisource contributors, Mahabharata, Adi Parva, chapter 2, Sanskrit text and notes](https://sa.wikisource.org/w/index.php?oldid=54070). Original English translation and notes for passages 1.2.1–1.2.310 of this reader, adapted from the Sanskrit under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+1. [Sanskrit Wikisource contributors, Mahabharata, Adi Parva, chapter 2, Sanskrit text and notes](https://sa.wikisource.org/w/index.php?oldid=54070). Original English translation and notes for passages 1.2.1–1.2.395 of this reader, adapted from the Sanskrit under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

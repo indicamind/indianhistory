@@ -464,17 +464,17 @@ Tulsīdās expands the symbolism of the two letters of *Rā-ma* (in Devanāgarī
 
 ### Meaning
 
-One is the royal umbrella [the *ā* vowel / *anusvāra*] and the other the crest-jewel [*ma* / *ra*], shining above all letters—such, says Tulsī, are the two syllables of the Raghu Lord's Name.
+Look above all the letters. One is a royal parasol, the other a jewel in the crown. So shine the two letters of the name of Raghu’s foremost son, says Tulsī.
 
 ### Explanation
 
-In Devanāgarī orthography, the *mātrā* (vowel mark) and *bindu* or the two consonants *ra* and *ma* crown the script like a royal parasol and a diadem.
+The image plays on two signs written above a letter. The curved mark for a preceding *r* (*repha*, as in र्क) looks like a parasol. The dot for a nasal sound (*anusvāra*, as in कं) looks like a jewel. Tulsī sees in them the *r* and *m* of Rāma.
 
 ## 1.44
 
 ### Meaning
 
-The Name (*nāma*) and the Named (*nāmī*) are understood to be equal, yet mutual affection follows the Lord's will. Name and Form (*nāma* and *rūpa*) are the two attributes (*upādhis*) of the Lord; their nature is indescribable and beginningless, mastered only through right understanding. It is an offense to declare which is greater or lesser; saints will grasp the distinction of their qualities on hearing it. Forms are perceived as dependent upon names: without a name there is no knowledge of a form. Even if a specific form lies right in one's palm, it cannot be recognized without knowing its name; whereas by remembering the Name without seeing the Form, special love wells up in the heart. The story of the ways of Name and Form is beyond telling—joyful to comprehend, impossible to exhaust in speech. Between the Attributeless (*aguṇa*) and the Attributed (*saguṇa*), the Name is the noble witness—a wise interpreter illuminating both.
+In their essence the Name and the one who bears it are equal. In their love for one another they are master and follower. Name and Form (*nāma* and *rūpa*) are the two attributes (*upādhis*) of the Lord; their nature is indescribable and beginningless, mastered only through right understanding. It is an offense to declare which is greater or lesser; saints will grasp the distinction of their qualities on hearing it. Forms are perceived as dependent upon names: without a name there is no knowledge of a form. Even if a specific form lies right in one's palm, it cannot be recognized without knowing its name; yet call the Name to mind without seeing the Form, and the Form comes into the heart with a rush of love. The story of the ways of Name and Form is beyond telling—joyful to comprehend, impossible to exhaust in speech. Between the Attributeless (*aguṇa*) and the Attributed (*saguṇa*), the Name is the noble witness—a wise interpreter illuminating both.
 
 ### Explanation
 
@@ -514,7 +514,7 @@ This *dohā* adds a fifth category beyond the Gītā's four: *niṣkāma* (desir
 
 ### Meaning
 
-Attributeless (*aguṇa*) and Attributed (*saguṇa*) are the two forms of Brahman—both indescribable, unfathomable, beginningless, and incomparable. In my view, the Name is greater than both, for by its own power it brings both under its sway. Let good people not regard this as the presumption of a servant; I speak from the conviction, love, and inclination of my heart. One aspect of Brahman is like fire hidden within wood, while the other is like visible fire; the wisdom of both is alike, yet both are difficult to attain, whereas both become easily accessible through the Name. Therefore I have declared the Name greater than Brahman and even greater than Rāma himself. The one all-pervading, imperishable Brahman is a mass of truth, consciousness, and bliss; yet even while this unchanging Lord resides within the heart, all living beings in the world remain wretched and afflicted—whereas through the practice of realizing the Name, he becomes manifest, just as a gem's value is realized once identified.
+Attributeless (*aguṇa*) and Attributed (*saguṇa*) are the two forms of Brahman—both indescribable, unfathomable, beginningless, and incomparable. In my view, the Name is greater than both, for by its own power it brings both under its sway. Let good people not regard this as the presumption of a servant; I speak from the conviction, love, and inclination of my heart. One aspect of Brahman is like fire hidden within wood, while the other is like visible fire; such is the distinction between the two. Both are hard to reach. Through the Name both come within reach. Therefore I have declared the Name greater than Brahman and even greater than Rāma himself. The one all-pervading, imperishable Brahman is a mass of truth, consciousness, and bliss; yet even while this unchanging Lord resides within the heart, all living beings in the world remain wretched and afflicted—whereas through the practice of realizing the Name, he becomes manifest, just as a gem's value is realized once identified.
 
 ### Explanation
 
@@ -534,7 +534,7 @@ This *dohā* summarizes the doctrinal point of `1.48` before offering concrete n
 
 ### Meaning
 
-Assuming a human body for the sake of devotees, Rāma endured hardships and made the saints happy; whereas by repeating the Name with love, devotees effortlessly become abodes of joy and auspiciousness. Rāma liberated a single ascetic's wife [Ahalyā], while the Name reformed the crooked minds of crores of wicked people. For a sage's sake Rāma slew Sukeṭu's daughter [Tāṭakā] along with her army and son [Subāhu]; whereas the Name destroys all faults, sorrows, and false hopes of its servant just as the sun destroys the night. Rāma himself broke Śiva's bow, whereas the majesty of the Name shatters the fear of worldly existence itself. The Lord made the Daṇḍaka forest lovely, while the Name has purified countless devotees' minds. The delight of the Raghus crushed hordes of night-roving demons, while the Name uproots all the impurities of the Kali age.
+Assuming a human body for the sake of devotees, Rāma endured hardships and made the saints happy; whereas by repeating the Name with love, devotees effortlessly become abodes of joy and auspiciousness. Rāma liberated a single ascetic's wife [Ahalyā], while the Name reformed the crooked minds of crores of wicked people. For a sage's sake Rāma slew Suketu’s daughter Tāṭakā along with her army and son; whereas the Name destroys all faults, sorrows, and false hopes of its servant just as the sun destroys the night. Rāma himself broke Śiva's bow, whereas the majesty of the Name shatters the fear of worldly existence itself. The Lord made the Daṇḍaka forest lovely, while the Name has purified countless devotees' minds. The delight of the Raghus crushed hordes of night-roving demons, while the Name uproots all the impurities of the Kali age.
 
 ### Explanation
 
@@ -574,7 +574,7 @@ This *dohā* cites the traditional belief that Śiva originally composed a billi
 
 ### Meaning
 
-By the grace of the Name, Śambhu is imperishable, and though his accoutrements are inauspicious [ashes, skulls, serpents], he is a treasury of auspiciousness. By the grace of the Name, Śuka, Sanaka and his brothers, perfected sages, ascetics, and yogis enjoy the bliss of Brahman. Nārada knew the power of the Name: Hari is dear to the world, yet Nārada is dear to Hari himself. Repeating the Name, Prahlāda received the Lord's grace and became the crest-jewel of devotees. Dhruva, filled with wounded pride, repeated Hari's Name and attained an immovable, incomparable station. Remembering the purifying Name, the son of the Wind [Hanumān] keeps Rāma himself bound to him. Even fallen souls like Ajāmila, the elephant [Gajendra], and the courtesan [Piṅgalā] were liberated by the power of Hari's Name. How far can I speak the greatness of the Name? Even Rāma himself cannot sing all the virtues of the Name.
+By the grace of the Name, Śambhu is imperishable, and though his accoutrements are inauspicious [ashes, skulls, serpents], he is a treasury of auspiciousness. By the grace of the Name, Śuka, Sanaka and his brothers, perfected sages, ascetics, and yogis enjoy the bliss of Brahman. Nārada knew the power of the Name. Hari is dear to the world, and Nārada himself is dear to both Hari and Śiva. Repeating the Name, Prahlāda received the Lord's grace and became the crest-jewel of devotees. Dhruva, filled with wounded pride, repeated Hari's Name and attained an immovable, incomparable station. Remembering the purifying Name, the son of the Wind [Hanumān] keeps Rāma himself bound to him. The fallen Ajāmila, the elephant and even the courtesan were liberated by the power of Hari's Name. How far can I speak the greatness of the Name? Even Rāma himself cannot sing all the virtues of the Name.
 
 ### Explanation
 

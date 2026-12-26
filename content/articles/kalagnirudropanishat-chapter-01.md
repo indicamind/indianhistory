@@ -91,11 +91,11 @@ Sanatkumāra follows up specifically on the spatial dimension (*pramāṇa*) of 
 
 ### Meaning
 
-Threefold is the line: extending across the forehead, to the [outer limits of the] eyes, up to the crown [upper edge of the brow], and from the middle of the eyebrows.
+The mark consists of three lines. It extends across the forehead, as far as the eyes and the upper limits of the head, and from the midpoint between the eyebrows.
 
 ### Explanation
 
-The text defines the physical span of the *tripuṇḍra* on the brow using ablatives of limit (*ā* + ablative): spanning the breadth of the forehead (*ā lalāṭāt*) in alignment with the eyes (*ā cakṣuṣoḥ*), rising toward the upper forehead or crown (*ā mūrdhnaḥ*), and centered between the eyebrows (*ā bhruvor madhyataḥ*). Together the three parallel horizontal strokes frame the contemplative center of the brow.
+Sanatkumāra asks how far the lines extend. The repeated *ā* marks a limit, and the last phrase names the space between the brows. The dual form *mūrdhnoḥ* is unusual here. The precise upper limit is uncertain.
 
 ## 1.9
 

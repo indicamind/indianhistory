@@ -1296,7 +1296,7 @@ Dakṣa organizes a grand Vedic *yajña*, pointedly excluding Śiva despite invi
 
 ### Meaning
 
-Kinnaras, Nāgas, Siddhas, Gandharvas—all the gods set out with their wives. Leaving out Viṣṇu, Brahmā, and Maheśa, all the other gods went forth in decorated aerial chariots. Satī saw the celestial chariots passing through the sky in varied splendor; heavenly beauties sang sweet songs, hearing which even sages lost their meditation. When she asked, Śiva explained everything; hearing of her father's sacrifice, she felt somewhat gladdened: "If Maheśa gives me permission, on this pretext I may go and stay a few days." Deeply pained at heart by her husband's estrangement, though knowing her own fault, she did not voice it; Satī spoke charming words steeped in fear, hesitation, and love:
+Kinnaras, Nāgas, Siddhas, Gandharvas—all the gods set out with their wives. All the gods except Viṣṇu, Brahmā and Maheśa made their vehicles ready and set out. Satī saw the celestial chariots passing through the sky in varied splendor; heavenly beauties sang sweet songs, hearing which even sages lost their meditation. When she asked, Śiva explained everything; hearing of her father's sacrifice, she felt somewhat gladdened: "If Maheśa gives me permission, on this pretext I may go and stay a few days." Deeply pained at heart by her husband's estrangement, though knowing her own fault, she did not voice it; Satī spoke charming words steeped in fear, hesitation, and love:
 
 ### Explanation
 
@@ -1316,11 +1316,11 @@ Satī seeks Śiva's consent respectfully, framing it as watching the festival at
 
 ### Meaning
 
-"You have spoken well—it pleases my mind too; yet this is improper that they sent no invitation. Dakṣa invited all his other daughters, and out of enmity toward me forgot you as well! Once in Brahmā's assembly he took offense at me, and for that reason he insults me even today. Bhavānī, if you go uninvited, neither dignity, nor affection, nor honor will remain! Although one may certainly go uninvited to the house of a friend, master, father, or guru, yet where someone harbors hostility, going there brings no good." Śambhu reasoned with her in many ways, yet under fate's sway understanding did not enter her heart. The Lord said, "Go if you wish without an invitation—though in my view it is not a good thing."
+"You have spoken well—it pleases my mind too; yet this is improper that they sent no invitation. Dakṣa invited all his other daughters, and out of enmity toward me forgot you as well! Once in Brahmā's assembly he took offense at me, and for that reason he insults me even today. Bhavānī, if you go uninvited, neither dignity, nor affection, nor honor will remain! Although one may certainly go uninvited to the house of a friend, master, father, or guru, yet where someone harbors hostility, going there brings no good." Śambhu reasoned with her in many ways, yet under fate's sway understanding did not enter her heart. The Lord said, "If you go without being invited, I do not think it will go well."
 
 ### Explanation
 
-Śiva explains the cultural rule (*smṛti* etiquette allowing uninvited visits to parents or gurus) along with its vital exception: where malice exists, going uninvited invites humiliation. Still, seeing her determined, he permits her to go.
+Śiva allows that friends and close relatives need no invitation. His warning concerns a house where the host already bears a grudge. Dakṣa invited his other daughters and passed over Satī.
 
 ## 1.128
 
@@ -1336,11 +1336,11 @@ Hara tried many means of persuasion, yet Dakṣa's daughter would not stay; then
 
 ### Meaning
 
-When Bhavānī arrived at her father's house, out of fear of Dakṣa no one received her with honor. Her mother alone met her affectionately, while her sisters greeted her with mocking smiles. Dakṣa did not even ask after her welfare; seeing Satī, his whole body burned with anger! Satī went and inspected the sacrifice: nowhere did she see a share allotted to Śambhu! Then what Śaṅkara had said came back to her mind; realizing the insult to her Lord, her heart burned. Her earlier sorrow had not pierced her heart so sharply as did this unbearable agony; though there are many dreadful sorrows in the world, the insult to one's own honor is hardest of all. Realizing this, intense wrath seized Satī; her mother tried in many ways to soothe her.
+When Bhavānī arrived at her father's house, out of fear of Dakṣa no one received her with honor. Her mother alone met her affectionately, while her sisters greeted her with mocking smiles. Dakṣa did not even ask after her welfare; seeing Satī, his whole body burned with anger! Satī went and inspected the sacrifice: nowhere did she see a share allotted to Śambhu! Then what Śaṅkara had said came back to her mind; realizing the insult to her Lord, her heart burned. Her earlier sorrow had not pierced her heart so sharply as did this unbearable agony; though there are many dreadful sorrows in the world, the hardest of all to bear is an insult to one’s own people. Realizing this, intense wrath seized Satī; her mother tried in many ways to soothe her.
 
 ### Explanation
 
-At the sacrificial hall, Dakṣa's hostility—and the deliberate omission of Śiva's sacrificial portion (*yajña-bhāga*)—vindicates Śiva's warning and shifts Satī's grief into righteous indignation.
+Satī finds no offering set aside for Śiva. The phrase *jāti avamānā* speaks of dishonour to the group to which one belongs by birth or kinship. Here the affront to her husband hurts Satī more than her own earlier grief.
 
 ## 1.130
 
@@ -1360,7 +1360,7 @@ This *dohā* introduces Satī's public indictment of Dakṣa and the complicit g
 
 ### Explanation
 
-Invoking the *dharmaśāstra* precept on hearing blasphemy against God or saints, Satī refuses to retain a body derived from a father who reviles Śiva, and consumes her physical form through *yogāgni* (internal yogic fire)—fulfilling her earlier prayer (`1.122`) to be released from her body.
+Satī addresses both those who reviled Śiva and those who listened. She names Dakṣa as the source of her body and gives that as her reason for burning it in the fire of yoga.
 
 ## 1.132
 
@@ -1370,7 +1370,7 @@ Hearing of Satī's death, Śambhu's attendants began wrecking the sacrifice; see
 
 ### Explanation
 
-Śiva's *gaṇas* attack the ritual site until Sage Bhṛgu invokes Vedic mantras to drive them back temporarily.
+The attendants turn on the sacrifice as soon as they hear of Satī’s death. The couplet says that Bhṛgu intervenes to protect it.
 
 ## 1.133
 
@@ -1386,7 +1386,7 @@ Vīrabhadra completes the destruction of Dakṣa's sacrifice. Meanwhile, Satī's
 
 ### Meaning
 
-All trees of varied species bore constant flowers and fruit, and mines of many kinds of gems appeared upon the lovely mountain.
+Fresh trees of every kind were always in flower and fruit. Beautiful deposits of many kinds of gems appeared on the mountain.
 
 ### Explanation
 
@@ -1396,7 +1396,7 @@ Nature blossoms spontaneously around Himālaya's realm at the advent of the Divi
 
 ### Meaning
 
-All rivers flowed with pure water; birds, deer, and bees all lived in joy; all creatures abandoned innate enmity and cherished mutual affection upon the mountain. The mountain shone upon Girijā's coming home, just as a man shines upon attaining devotion to Rāma! Ever fresh auspiciousness filled his palace, whose glory Brahmā and the gods sang. Getting all this news, Nārada out of curiosity went to the Mountain's home. The King of Mountains showed him great honor, washed his feet, and gave him a fine seat; bowing his head at the sage's feet together with his wife, he had the entire palace sprinkled with the water that washed his feet. Girirāja praised his own great fortune and called his daughter to place her at the sage's feet:
+All rivers flowed with pure water; birds, deer, and bees all lived in joy; all creatures abandoned innate enmity and cherished mutual affection upon the mountain. The mountain shone upon Girijā's coming home, just as a man shines upon attaining devotion to Rāma! Each day brought fresh blessings to the home of him whose praises Brahmā and the others sing. Getting all this news, Nārada out of curiosity went to the Mountain's home. The King of Mountains showed him great honor, washed his feet, and gave him a fine seat; bowing his head at the sage's feet together with his wife, he had the entire palace sprinkled with the water that washed his feet. Girirāja praised his own great fortune and called his daughter to place her at the sage's feet:
 
 ### Explanation
 
@@ -1410,17 +1410,17 @@ Himālaya welcomes the wandering celestial sage Nārada with Vedic hospitality a
 
 ### Explanation
 
-Himavān asks Nārada for a candid astrological and spiritual reading of Pārvatī's future husband and life.
+Himavān asks Nārada to consider his daughter’s faults as well as her virtues. He trusts the sage’s knowledge of past, present and future.
 
 ## 1.137
 
 ### Meaning
 
-The sage smiled and spoke profound, gentle words: "Your daughter is a mine of all virtues—lovely, naturally well-behaved, and wise; she shall be called Umā, Ambikā, and Bhavānī. This maiden is endowed with all auspicious marks and will ever be dear to her husband. Her married state (*ahivāta*) will remain forever unbroken, and through her, her father and mother will win renown. She will be worshipped throughout the entire world; by serving her, nothing will be hard to attain. Remembering her name, women in the world will walk the razor's edge of marital fidelity (*pativrata*). Mountain, your daughter possesses every auspicious mark; now hear the two or four defects [of her destined husband]: without qualities, without pride, fatherless and motherless, indifferent to the world, free of all doubts..."
+The sage smiled and spoke profound, gentle words: "Your daughter is a mine of all virtues—lovely, naturally well-behaved, and wise; she shall be called Umā, Ambikā, and Bhavānī. This maiden is endowed with all auspicious marks and will ever be dear to her husband. Her married state (*ahivāta*) will remain forever unbroken, and through her, her father and mother will win renown. She will be worshipped throughout the entire world; by serving her, nothing will be hard to attain. Remembering her name, women in the world will walk the sword’s edge of marital fidelity (*pativrata*). Mountain, your daughter possesses every auspicious mark; now hear the two or four defects [of her destined husband]: without qualities, without pride, fatherless and motherless, indifferent to the world, free of all doubts..."
 
 ### Explanation
 
-Nārada praises Pārvatī's perfection and then slyly lists the "faults" of her future groom—*aguṇa*, *amāna*, *mātu-pitu-hīna*, *udāsīna*—phrases that superficially alarm parents looking for a wealthy, respectable son-in-law, yet are actually metaphysical titles of Lord Śiva.
+Nārada’s description of the bridegroom can be heard in two ways. A parent may hear *aguna* as “without good qualities.” As a description of Śiva it can mean “beyond the qualities of nature.”
 
 ## 1.138
 
@@ -1436,7 +1436,7 @@ Nārada's description makes the match sound terrifying to worldly parents, thoug
 
 ### Meaning
 
-Hearing the sage's words and knowing them to be true in their hearts, the couple grieved while Umā rejoiced! Even Nārada did not fathom this secret—both felt the same thrill, though their understanding differed! All the companions, Girijā, the Mountain, and Mainā thrilled in body, their eyes filling with tears. "The words of the divine sage cannot prove false"—Umā held that saying close to her heart. Love for Śiva's lotus feet sprang up within her, though her mind worried that union with him would be hard. Knowing the moment was inopportune, she hid her love and went back to sit in her friend's lap. "The divine sage's speech cannot be untrue"—the couple and the clever companions pondered anxiously. Taking courage in his heart, Girirāja asked: "Tell me, Lord, what remedy should we adopt?"
+Hearing the sage's words and knowing them to be true in their hearts, the couple grieved while Umā rejoiced! Even Nārada did not fathom this secret—the outward signs were the same, though each understood his words differently. All the companions, Girijā, the Mountain, and Mainā thrilled in body, their eyes filling with tears. "The words of the divine sage cannot prove false"—Umā held that saying close to her heart. Love for Śiva's lotus feet sprang up within her, though her mind worried that union with him would be hard. Knowing the moment was inopportune, she hid her love and went back to sit in her friend's lap. "The divine sage's speech cannot be untrue"—the couple and the clever companions pondered anxiously. Taking courage in his heart, Girirāja asked: "Tell me, Lord, what remedy should we adopt?"
 
 ### Explanation
 
@@ -1466,17 +1466,17 @@ Nārada reveals that the eccentric ascetic described in the palm-reading is none
 
 ### Meaning
 
-"If fools imitate them out of arrogance without discernment, they fall into hell for a cosmic cycle (*kalpa*); can an individual soul (*jīva*) ever equal the Supreme Lord?"
+"If fools try to imitate them, proud of their own discernment, they fall into hell for a whole cosmic age (*kalpa*). Can an individual soul (*jīva*) equal the Lord?"
 
 ### Explanation
 
-Tulsīdās adds a vital ethical warning: ordinary humans must never invoke divine transcendence as an excuse for reckless behavior.
+Nārada asks whether a person can claim the same powers as the sun, fire or the Gaṅgā. The wording *hisiṣā* and *jaṛi* is uncertain in this copy. The translation takes the couplet to warn against trying to rival those powers.
 
 ## 1.143
 
 ### Meaning
 
-"Even wine made from Gaṅgā water—saints never drink it; yet once mingled in the Gaṅgā it becomes pure: such is the difference between the Lord (*Īśa*) and the non-Lord (*anīśa*). Śambhu is naturally all-powerful Bhagavān; in marriage with him lies welfare in every way. Though Maheśa is hard to propitiate, he is also *Āśutoṣa* [easily pleased] when approached with austere discipline. If your daughter performs *tapas*, the Destroyer of Tripura can even rewrite destiny. Although there are many grooms in the world, for her there is none besides Śiva—the giver of boons, destroyer of suppliants' distress, ocean of mercy, and delighter of servants' hearts. Without propitiating Śiva, one cannot obtain one's desired fruit even by practicing ten million yogas, *japas*, and austerities."
+"Even wine made from Gaṅgā water—saints never drink it; yet once mingled in the Gaṅgā it becomes pure: such is the difference between the Lord (*Īśa*) and the non-Lord (*anīśa*). Śambhu is naturally all-powerful Bhagavān; in marriage with him lies welfare in every way. Though Maheśa is hard to propitiate, he is also *Āśutoṣa* [easily pleased] when approached with austere discipline. If your daughter performs *tapas*, the Destroyer of Tripura can even rewrite destiny. Although there are many grooms in the world, for her there is none besides Śiva—the giver of boons, destroyer of suppliants' distress, ocean of mercy, and delighter of servants' hearts. Without propitiating Śiva, one cannot obtain one's desired fruit even by practicing yoga and repeating sacred words ten million times."
 
 ### Explanation
 
@@ -1490,7 +1490,7 @@ Saying this, Nārada remembered Hari and blessed Girijā: "This auspicious union
 
 ### Explanation
 
-Having set Pārvatī on the path of devotion and austerity, Nārada departs after blessing the match.
+Nārada blesses Girijā and turns to her father, who had asked how to avert the match. He now calls the marriage a blessing.
 
 ## 1.145
 
@@ -1510,7 +1510,7 @@ Mainā expresses a mother's anxiety over Nārada's cryptic warning, even joking 
 
 ### Explanation
 
-Himavān counsels Mainā to trust Divine Providence rather than maternal worry.
+Himavān asks Mainā to entrust Pārvatī’s future to the one who made her.
 
 ## 1.147
 
@@ -1526,21 +1526,25 @@ Convinced by Himavān, Mainā goes to advise Pārvatī on performing *tapas*, on
 
 ### Meaning
 
-"Listen, mother—I saw such a dream, which I recount to you: a handsome, fair, noble Brahmin instructed me thus:"
+“Listen, mother, let me tell you what I saw in a dream. A handsome, fair-complexioned Brahmin of great worth gave me this advice.
 
 ### Explanation
 
-To reassure her mother without prematurely revealing her divine memory, Pārvatī frames her resolve as a sacred dream.
+Mainā has come to advise her daughter but cannot speak for weeping. Pārvatī tells her mother what a Brahmin said to her in a dream.
 
 ## 1.149
 
 ### Meaning
 
-"'Go and perform austerity, O daughter of the Mountain, deeming true what Nārada spoke.' This advice pleased her mother and father as well, for austerity yields happiness and destroys sorrow and fault. By the power of austerity Brahmā creates the universe; by the power of austerity Viṣṇu protects the whole world; by the power of austerity Śambhu accomplishes dissolution; by the power of austerity Śeṣa bears the earth's burden. All creation rests upon austerity, Bhavānī—knowing this in heart, go and perform austerity!" Hearing these words, her mother was amazed and summoned the Mountain to tell him the dream. Explaining things to her mother and father in many ways, Umā set out joyfully for austerity. Her dear family, father, and mother grew distraught; not a word came to their mouths.
+‘Go and practise austerity, daughter of the Mountain. Take Nārada’s words as true. This counsel has pleased your mother and father too. Austerity brings happiness and destroys sorrow and fault.
+
+‘By the power of austerity the Creator brings the world into being. By the power of austerity Viṣṇu protects the whole world. By the power of austerity Śiva brings about its destruction. By the power of austerity Śeṣa bears the weight of the earth. All creation rests on austerity, Bhavānī. Take this to heart and go and practise austerity.’”
+
+Her mother heard these words in amazement. She called the Mountain and recounted the dream to him. Umā reassured her mother and father in many ways and set out joyfully to practise austerity. Her parents and her dear family were so distraught that they could not speak.
 
 ### Explanation
 
-The doctrine of *tapas* as the sustaining energy behind creation, preservation, and dissolution convinces Pārvatī's parents to let her depart for her forest penance.
+The Brahmin’s instructions in Umā’s dream extend from the power of austerity in her own life to the work of Brahmā, Viṣṇu, Śiva and Śeṣa. The account returns to her mother when she hears the dream.
 
 ## 1.150
 
@@ -1560,7 +1564,7 @@ Holding the feet of her life's Lord in her heart, Umā went to the forest and be
 
 ### Explanation
 
-Tulsīdās recounts Pārvatī's escalating *tapas* culminating in her traditional Purāṇic epithet *Aparṇā* ("without even a leaf"), moved by which Brahmā's celestial voice speaks from heaven.
+The name *Aparṇā* means “without a leaf.” It comes here when Umā stops eating even the dry leaves that have fallen to the ground.
 
 ## 1.152
 

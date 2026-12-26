@@ -85,13 +85,17 @@ This internal colophon preserves the chapter numbering ("twentieth chapter") fro
 
 ### Meaning
 
-It comes to possess one hundred and eighty joints (*sandhis*), an eight-plated skull, sixteen *palas* of omentum (*vapā*), nine hundred sinews (*snāyu*), seven hundred vital points (*marmas*) of a human being, thirty-five million body hairs; the heart is eight *palas*, the tongue twelve *palas*, the two testicles well-formed (*hṛṣṭasuparṇau* / twin-lobed). Then from the genital and anal openings come urine and feces; why? Because being soaked by food and drink, they are separated out as waste. By karma, mutually, one is born. Knowledge, karma, and former wisdom (*vidyākarmaṇī pūrvaprajñā ca*) take hold of him together.
+The body comes to have a hundred and eight joints and a head made of eight plates. There are sixteen *palas* of omentum, nine hundred sinews and seven hundred vital points in a human being. There are three and a half crores of hairs on the body. The heart weighs eight *palas* and the tongue twelve. The two testicles are full. Then there are the genitals and the anus, the outlets for urine and excrement. How does this come about? Through the processing of food and drink taken in. Through action one is born of another.
 
-Sunk in great darkness of ignorance, overwhelmed by dualities—old age, death, hunger, thirst, grief, anger, malice, greed, delusion, arrogance, fear, envy, elation, dejection, jealousy, and spite—from this [body] he is released at the end of his swift course/straight path (*ārjava-javībhāvanāntam*). Departing in a twinkling from that body like a great stage/dwelling (*mahābhūmikāvat*), enveloped by the elements/natures (*prakṛtibhiḥ*), forming a radiant subtle body (*taijasaṃ śarīram*), and experiencing fruit according to his karma, upon its exhaustion he returns again to this world.
+Knowledge and action take hold of him together, and so does his earlier awareness. He is sunk in the deep darkness of ignorance, overcome by the pairs of opposites, by age and death, hunger and thirst, grief, anger, malice, greed, delusion, pride, fear, envy, joy, despair, jealousy and spite. At the end of his swift course he is released from this body.
+
+In the blink of an eye he departs from the body, as from a great stage. He gathers the elements about him and makes himself a body of light. He experiences the fruit that accords with his actions. Once that fruit is exhausted he returns to this world.
 
 ### Explanation
 
-This section combines an anatomical inventory (compare *Garbha Upaniṣad* 5) with an explicit quotation from *Bṛhadāraṇyaka Upaniṣad* 4.4.2 (*taṃ vidyākarmaṇī samanvārabhete pūrvaprajñā ca*), describing how the departing *jīva* assumes a luminous *taijasa* subtle body to experience karmic retribution or reward before returning to earthly embodiment.
+The opening words *aṣṭottaraṃ sandhiśatam* count eight beyond a hundred. A crore is ten million, so the text’s three and a half crores amount to thirty-five million. The *pala* is a unit of weight.
+
+Several words are damaged, particularly the description of the testicles, the question about waste and the two clauses before the departure from the body. “Swift course” and “great stage” are tentative readings. The closing sequence is clearer. The person takes on a luminous body, experiences the results of past actions and returns when those results have run their course.
 
 ## 1.8
 

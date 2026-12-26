@@ -1,9 +1,8 @@
 ---
-title: "Valmiki Ramayana — From Valmiki’s First Verse to Vishvamitra’s Recognition as a Brahmarshi"
-excerpt: "Kusha and Lava sing of Rama’s journey to Mithila. There Shatananda tells how Vishvamitra sent Trishanku into the sky, saved Shunahshepa and won recognition as a Brahmin seer from his old rival Vasishtha."
+title: "Valmiki Ramayana — Bala Kanda, the Book of Youth"
+excerpt: "Kusha and Lava sing the story of Rama’s birth, his journey with Vishvamitra, the breaking of Shiva’s bow and his marriage to Sita. The complete Bala Kanda in 77 sargas."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 1937
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
@@ -34,7 +33,11 @@ Ahalya welcomes the princes and is reunited with Gautama. At Janaka’s sacrific
 
 Shatananda tells how Vishvamitra sought the standing of a Brahmin. The sage raised Trishanku bodily towards heaven and taught Shunahshepa what to sing when bound to the sacrificial post. After his encounters with Menaka and Rambha, he undertook a vow of silence. At last Vasishtha himself called him a Brahmarshi. [1]
 
-The Sanskrit here places Trishanku’s request after the reply. To follow the events in order, read entries 1.1722–1.1743, then 1.1698–1.1721, and continue at 1.1744. This translation covers Bala Kanda 1.1.1–1.65.40, entries 1.1–1.1937 in this reader. [1]
+The Sanskrit here places Trishanku’s request after the reply. To follow the events in order, read entries 1.1722–1.1743, then 1.1698–1.1721, and continue at 1.1744. [1]
+
+Janaka tells how he found Sita while ploughing a field and set a test for her suitors. Rama lifts Shiva’s bow and breaks it. Dasharatha comes to Mithila, where Vasishtha and Janaka recount the histories of the two royal families. The four sons of Dasharatha marry the daughters of Janaka and his brother Kushadhvaja. On the road home a second Rama, the son of Jamadagni, challenges the prince to draw Vishnu’s bow. [1]
+
+This reader keeps the separate verse numbers where the Sanskrit repeats whole passages in sargas 70–72. This translation covers Bala Kanda 1.1.1–1.77.29, entries 1.1–1.2265 in this reader. [1]
 
 ## 1.1
 
@@ -19406,7 +19409,3287 @@ Honoured by the great seers, righteous Vishvamitra too went to his own lodging w
 
 The evening ends with the two princes still in the care of their guide.
 
+## 1.1938
+
+### Meaning
+
+At clear daybreak, when he had finished his morning rites, the king summoned the great Vishvamitra together with Rama.
+
+### Explanation
+
+Janaka keeps the appointment he made the previous evening.
+
+## 1.1939
+
+### Meaning
+
+The righteous king honoured him and the two noble Raghavas with the ceremony laid down in the sacred texts. Then he spoke.
+
+### Explanation
+
+Both brothers share in the formal welcome.
+
+## 1.1940
+
+### Meaning
+
+“Welcome, venerable one! What may I do for you, blameless sage? Give me your orders. I am yours to command.”
+
+### Explanation
+
+Janaka places himself at his guest’s disposal.
+
+## 1.1941
+
+### Meaning
+
+At these words from the great Janaka, the righteous sage, skilled in speech, answered the valiant king.
+
+### Explanation
+
+Vishvamitra responds to Janaka on behalf of the princes.
+
+## 1.1942
+
+### Meaning
+
+“These two sons of Dasharatha, warriors renowned throughout the world, wish to see the magnificent bow you have in your keeping.
+
+### Explanation
+
+The object of the visit is the bow mentioned before the journey to Mithila.
+
+## 1.1943
+
+### Meaning
+
+“Show it to them, bless you. Once they have seen the bow, their wish fulfilled, the princes will return as they please.”
+
+### Explanation
+
+Vishvamitra initially asks only for a sight of the bow.
+
+## 1.1944
+
+### Meaning
+
+Janaka answered the great sage, “Hear how this bow came to be here.
+
+### Explanation
+
+The king first explains how his family acquired the weapon.
+
+## 1.1945
+
+### Meaning
+
+“There was a king known as Devarata, eldest of Nimi’s line. Into his hands, venerable sir, a great being delivered this trust.
+
+### Explanation
+
+The wording *nimeḥ jyeṣṭhaḥ* suggests seniority. The genealogy in sarga 71 places Devarata several generations after Nimi.
+
+## 1.1946
+
+### Meaning
+
+“Long ago, at the destruction of Daksha’s sacrifice, mighty Rudra drew his bow and, angry though he was, spoke to the gods with playful ease.
+
+### Explanation
+
+Rudra is Shiva, the original wielder of the bow.
+
+## 1.1947
+
+### Meaning
+
+“‘Gods, I wanted a share and you allotted me none. With this bow I shall cut off those precious heads of yours!’
+
+### Explanation
+
+The ‘finest limbs’ in the threat are the gods’ heads. The quarrel concerns their portions of the offering.
+
+## 1.1948
+
+### Meaning
+
+“Then all the gods, deeply troubled, set about appeasing the lord of gods, foremost of sages, and Bhava became well disposed towards them.
+
+### Explanation
+
+Bhava is another name for Rudra.
+
+## 1.1949
+
+### Meaning
+
+“Pleased, he gave the bow to all those great beings. This jewel among bows, belonging to the great god of gods,
+
+### Explanation
+
+The weapon passes first to the gods collectively.
+
+## 1.1950
+
+### Meaning
+
+was then left in the keeping of our ancestor, lord. Now, as I ploughed a field, a girl rose in the wake of my plough.
+
+### Explanation
+
+Janaka turns from the history of the bow to the discovery of his daughter.
+
+## 1.1951
+
+### Meaning
+
+“I found her while clearing the field, and she came to be known as Sita. Born from the surface of the earth, she grew up as my daughter.
+
+### Explanation
+
+*Sītā* means a furrow, the mark left by a plough.
+
+## 1.1952
+
+### Meaning
+
+“I decreed that prowess would be the bride-price for this daughter of mine, born of no womb. As my earth-born daughter grew,
+
+### Explanation
+
+The expression *vīryaśulkā* makes a feat of strength the price of the marriage.
+
+## 1.1953
+
+### Meaning
+
+kings came to ask for her hand, foremost of sages. To all those rulers seeking the girl in marriage
+
+### Explanation
+
+The arrival of suitors puts Janaka’s condition to the test.
+
+## 1.1954
+
+### Meaning
+
+I said, ‘Prowess is her bride-price,’ and I would not give them my daughter, venerable sir. Then all the kings assembled, foremost of sages,
+
+### Explanation
+
+Asking for Sita is insufficient without a demonstration of strength.
+
+## 1.1955
+
+### Meaning
+
+and came to Mithila eager to test their strength. Shiva’s bow was brought out for those who wanted the trial.
+
+### Explanation
+
+The bow provides the test for all the suitors.
+
+## 1.1956
+
+### Meaning
+
+“They could neither take hold of that bow nor even lift it. When I saw how little strength these mighty men had, great sage,
+
+### Explanation
+
+Janaka repeats the word for prowess to underline how the kings fell short.
+
+## 1.1957
+
+### Meaning
+
+I turned the kings away. Mark this, sage rich in penance. Then in a towering rage, foremost of sages, the kings
+
+### Explanation
+
+The rejection of the suitors leads to war.
+
+## 1.1958
+
+### Meaning
+
+all laid siege to Mithila, their prowess called into question. They thought they had been slighted, foremost of sages,
+
+### Explanation
+
+The kings regard their failure as a public humiliation.
+
+## 1.1959
+
+### Meaning
+
+and in their great fury they harried the city of Mithila. At the end of a full year we had exhausted
+
+### Explanation
+
+The siege lasts long enough to consume the city’s stores.
+
+## 1.1960
+
+### Meaning
+
+all our resources, best of sages, and I was in deep distress. Then by penance I won the favour of all the hosts of gods.
+
+### Explanation
+
+Janaka turns to austerity when the city’s resources fail.
+
+## 1.1961
+
+### Meaning
+
+“Greatly pleased, the gods gave me an army of four divisions. Under attack the kings broke ranks and fled in every direction,
+
+### Explanation
+
+The four arms are elephants, chariots, cavalry and infantry.
+
+## 1.1962
+
+### Meaning
+
+those wicked men and their ministers, bereft of courage, their prowess in doubt. That very bow of surpassing splendour, tiger among sages,
+
+### Explanation
+
+The defeated kings depart with the doubt about their prowess unresolved.
+
+## 1.1963
+
+### Meaning
+
+I shall show to Rama and Lakshmana too, faithful keeper of vows. Sage, if Rama can string this bow, I shall give Dasharatha’s son my daughter Sita, born of no womb.”
+
+### Explanation
+
+Janaka states precisely what Rama must do to win Sita’s hand.
+
+## 1.1964
+
+### Meaning
+
+Hearing Janaka’s words, the great sage Vishvamitra said to the king, “Show Rama the bow.”
+
+### Explanation
+
+The invitation to both princes now centres on Rama.
+
+## 1.1965
+
+### Meaning
+
+King Janaka ordered his ministers, “Bring the divine bow, anointed with perfumes and decked with garlands.”
+
+### Explanation
+
+The bow receives the offerings of a sacred object.
+
+## 1.1966
+
+### Meaning
+
+At Janaka’s command the ministers entered the city. Those men of boundless energy came out with the bow at the head of their procession.
+
+### Explanation
+
+The bow travels from the city to the king’s gathering.
+
+## 1.1967
+
+### Meaning
+
+Five thousand tall, powerful men together managed with difficulty to haul its eight-wheeled chest.
+
+### Explanation
+
+The effort of moving the chest prepares us for Rama’s handling of the bow.
+
+## 1.1968
+
+### Meaning
+
+When they brought the iron chest containing the bow, the royal ministers said to godlike Janaka,
+
+### Explanation
+
+The chest itself is made of iron.
+
+## 1.1969
+
+### Meaning
+
+“Here, king, is the excellent bow all the kings have worshipped, the one you wish to display, lord of Mithila, king of kings.”
+
+### Explanation
+
+The ministers formally present the weapon to Janaka.
+
+## 1.1970
+
+### Meaning
+
+The king heard their words, joined his hands and addressed the great Vishvamitra and the two brothers, Rama and Lakshmana.
+
+### Explanation
+
+Janaka speaks to all three visitors.
+
+## 1.1971
+
+### Meaning
+
+“Brahmin, the kings of Janaka’s line have revered this excellent bow. Mighty kings in the past could not draw it.
+
+### Explanation
+
+The wording around *pūritam* is awkward. The earlier account of the failed trial gives the sense of inability to draw the bow.
+
+## 1.1972
+
+### Meaning
+
+“Neither all the hosts of gods with the Asuras, nor Rakshasas, nor the foremost Gandharvas and Yakshas with Kinnaras and great serpents can manage it.
+
+### Explanation
+
+Janaka includes whole orders of superhuman beings in the comparison.
+
+## 1.1973
+
+### Meaning
+
+“What chance have human beings of drawing this bow to the full, stringing it, fitting it out, shaking it or even lifting it?
+
+### Explanation
+
+Janaka works back from a full draw to the simplest act of lifting.
+
+## 1.1974
+
+### Meaning
+
+“Here, foremost of sages, is that finest of bows. Show it to these two princes, illustrious one.”
+
+### Explanation
+
+The king leaves the introduction to Vishvamitra.
+
+## 1.1975
+
+### Meaning
+
+Vishvamitra, with Rama beside him, heard Janaka and said to the Raghava, “My child Rama, look at the bow.”
+
+### Explanation
+
+The sage’s instruction is simply to look.
+
+## 1.1976
+
+### Meaning
+
+At the great seer’s word Rama opened the chest in which the bow lay. When he saw the bow he said,
+
+### Explanation
+
+Rama himself uncovers the weapon.
+
+## 1.1977
+
+### Meaning
+
+“Brahmin, let me put my hand on this excellent bow. I shall try to lift it and perhaps even draw it.”
+
+### Explanation
+
+Rama asks permission before going beyond what the sage proposed.
+
+## 1.1978
+
+### Meaning
+
+“Certainly,” said both the king and the sage. At the sage’s word Rama took the bow easily by the middle.
+
+### Explanation
+
+Its great weight appears to cost him no effort.
+
+## 1.1979
+
+### Meaning
+
+While many thousands watched, the righteous joy of the Raghus strung that bow as if in play.
+
+### Explanation
+
+The crowd witnesses the act that satisfies Janaka’s condition.
+
+## 1.1980
+
+### Meaning
+
+Having fitted the bowstring of murva fibre, the mighty prince drew it to the full. That renowned best of men broke the bow in the middle.
+
+### Explanation
+
+The bow holds while he strings it and breaks as he draws it.
+
+## 1.1981
+
+### Meaning
+
+The crash was enormous, loud as a thunderclap. The earth shook violently as though a mountain were splitting apart.
+
+### Explanation
+
+Sound and movement receive separate comparisons.
+
+## 1.1982
+
+### Meaning
+
+Stunned by the noise, everyone fell except the great sage, the king and the two Raghavas.
+
+### Explanation
+
+The unusual *vrajayitvā* appears to stand for *varjayitvā*, excluding.
+
+## 1.1983
+
+### Meaning
+
+When the people had recovered and his own alarm had passed, the king, skilled in speech, joined his hands and spoke to the foremost of sages.
+
+### Explanation
+
+Janaka waits until the gathering has recovered.
+
+## 1.1984
+
+### Meaning
+
+“Venerable one, I have seen the prowess of Dasharatha’s son Rama. This is utterly astonishing, beyond imagination. I never expected it.
+
+### Explanation
+
+The king can now attest to Rama’s strength from his own experience.
+
+## 1.1985
+
+### Meaning
+
+“With Rama son of Dasharatha for her husband, my daughter Sita will bring glory to the house of Janaka.
+
+### Explanation
+
+Janaka anticipates the honour the marriage will bring his family.
+
+## 1.1986
+
+### Meaning
+
+“My pledge that prowess would be her bride-price has been fulfilled, Kaushika. My daughter Sita, dearer to me than life, must be given to Rama.
+
+### Explanation
+
+The public feat makes the king’s promise binding.
+
+## 1.1987
+
+### Meaning
+
+“With your consent, Brahmin, let my ministers hurry by chariot to Ayodhya. Blessings on you, Kaushika!
+
+### Explanation
+
+Janaka seeks the sage’s approval before contacting Dasharatha.
+
+## 1.1988
+
+### Meaning
+
+“Let them invite the king to my city with courteous words and tell him all about the gift of her whose bride-price is prowess.
+
+### Explanation
+
+The spelling *śuklāyāḥ* appears to stand for *śulkāyāḥ*, as in the pledge at 1.1986.
+
+## 1.1989
+
+### Meaning
+
+“Let them tell the king that both descendants of Kakutstha are safe under the sage’s protection. Let them travel swiftly and bring the delighted king here.”
+
+### Explanation
+
+The messengers will give news of both sons as well as the marriage proposal.
+
+## 1.1990
+
+### Meaning
+
+Kaushika agreed. The righteous king addressed his ministers and sent them with their instructions to Ayodhya to report what had happened and bring the king back.
+
+### Explanation
+
+Janaka sends the men who will invite Dasharatha to Mithila.
+
+## 1.1991
+
+### Meaning
+
+After three nights on the road the messengers sent by Janaka entered the city of Ayodhya, their mounts exhausted.
+
+### Explanation
+
+The haste of the embassy shows in the condition of the animals.
+
+## 1.1992
+
+### Meaning
+
+Admitted to the royal palace by the king’s order, they went in and saw the aged King Dasharatha, resplendent as a god.
+
+### Explanation
+
+The messengers now stand before Rama’s father.
+
+## 1.1993
+
+### Meaning
+
+Their fears gone, all the messengers cupped their palms together and addressed the king in courteous, sweet-sounding words.
+
+### Explanation
+
+Their hands are joined in formal greeting.
+
+## 1.1994
+
+### Meaning
+
+“Janaka, king of Mithila, with the sacred fire offering foremost in his observances, repeatedly and in a gentle voice full of affection
+
+### Explanation
+
+The greeting introduces Janaka by both his kingship and his ritual duties.
+
+## 1.1995
+
+### Meaning
+
+asks after your health and continued well-being, great king, and that of your teachers, family priest and leading men.
+
+### Explanation
+
+The enquiry takes in the senior members of Dasharatha’s household and court.
+
+## 1.1996
+
+### Meaning
+
+“After asking if all is well and peaceful, the king of Videha, lord of Mithila, gives you this message with Kaushika’s consent.
+
+### Explanation
+
+The messengers now reproduce Janaka’s own words.
+
+## 1.1997
+
+### Meaning
+
+“‘My earlier pledge is well known. Prowess is my daughter’s bride-price. Kings who lacked the strength were turned away in anger.
+
+### Explanation
+
+The unsuccessful kings resented their rejection.
+
+## 1.1998
+
+### Meaning
+
+“‘King, that daughter of mine has been won by your brave young sons, who chanced to come here with Vishvamitra at their head.
+
+### Explanation
+
+Janaka credits both princes before naming the one who broke the bow.
+
+## 1.1999
+
+### Meaning
+
+“‘In a great public assembly, mighty-armed king, noble Rama broke that divine jewel of a bow in two.
+
+### Explanation
+
+The feat was performed before a crowd that can bear witness.
+
+## 1.2000
+
+### Meaning
+
+“‘I must give Sita, whose bride-price is prowess, to that noble man. I wish to fulfil my pledge. Please give your consent.
+
+### Explanation
+
+Janaka asks the groom’s father to ratify the match.
+
+## 1.2001
+
+### Meaning
+
+“‘Come quickly with your teachers, great king, your family priest at your head. Blessings on you! Come and see the two Raghavas.
+
+### Explanation
+
+The two princes have been away from their father since leaving with Vishvamitra.
+
+## 1.2002
+
+### Meaning
+
+“‘King of kings, help me carry out my pledge. You too will have the joy of both your sons.’
+
+### Explanation
+
+The invitation offers Dasharatha a reunion with both boys.
+
+## 1.2003
+
+### Meaning
+
+“Such were the kind words of the lord of Videha. Vishvamitra approved and the king followed Shatananda’s advice.”
+
+### Explanation
+
+The messengers close by naming the two sages behind the proposal.
+
+## 1.2004
+
+### Meaning
+
+Overjoyed by the messengers’ words, the king addressed Vasishtha, Vamadeva and his ministers.
+
+### Explanation
+
+Dasharatha consults both priests and ministers.
+
+## 1.2005
+
+### Meaning
+
+“He who brings Kausalya ever greater joy is staying in Videha with his brother Lakshmana, safe under the protection of Kushika’s son.
+
+### Explanation
+
+Dasharatha speaks of Rama through his mother’s delight in him.
+
+## 1.2006
+
+### Meaning
+
+“The great Janaka has seen the prowess of Kakutstha’s descendant and wishes to give his daughter to the Raghava.
+
+### Explanation
+
+Both lineage names refer here to Rama.
+
+## 1.2007
+
+### Meaning
+
+“If what the great Janaka has done meets with your approval, let us go to the city quickly. Let there be no delay.”
+
+### Explanation
+
+The destination is Janaka’s city, Mithila.
+
+## 1.2008
+
+### Meaning
+
+“Agreed,” said the ministers together with all the great seers. Delighted, the king told the ministers, “Tomorrow we set out.”
+
+### Explanation
+
+The king fixes the departure for the following morning.
+
+## 1.2009
+
+### Meaning
+
+The king’s ministers, men of every excellence, were shown the highest honour and passed the night in delight.
+
+### Explanation
+
+The day of the embassy ends with hospitality at court.
+
+## 1.2010
+
+### Meaning
+
+When the night had passed, the joyful King Dasharatha, surrounded by teachers and kinsmen, said to Sumantra,
+
+### Explanation
+
+The king gives his minister the departure orders in person.
+
+## 1.2011
+
+### Meaning
+
+“Today all the treasurers are to go ahead, well prepared, with ample wealth and jewels of every kind.
+
+### Explanation
+
+The party carrying the treasure will lead the procession.
+
+## 1.2012
+
+### Meaning
+
+“Let the whole fourfold army march out quickly. The moment I give the order, have an excellent carriage ready with its pair of horses.
+
+### Explanation
+
+The vehicle is to be ready without delay. *Yugmam* suggests a pair or a matched team.
+
+## 1.2013
+
+### Meaning
+
+“Vasishtha, Vamadeva, Jabali, Kashyapa, long-lived Markandeya and the seer Katyayana,
+
+### Explanation
+
+Six members of the king’s priestly entourage are named.
+
+## 1.2014
+
+### Meaning
+
+let these Brahmins go in front. Yoke my chariot so we lose no time. The envoys are pressing me to hurry.”
+
+### Explanation
+
+The invitation from Mithila had asked for a speedy journey.
+
+## 1.2015
+
+### Meaning
+
+At the king’s word the fourfold army followed behind him as he travelled with the seers.
+
+### Explanation
+
+The troops take their place behind the king and sages.
+
+## 1.2016
+
+### Meaning
+
+After four days on the road he reached Videha. When the illustrious King Janaka heard the news he arranged a reception.
+
+### Explanation
+
+The royal progress takes four days.
+
+## 1.2017
+
+### Meaning
+
+Delighted to meet the aged King Dasharatha, King Janaka was filled with the greatest joy.
+
+### Explanation
+
+The two fathers meet in person.
+
+## 1.2018
+
+### Meaning
+
+That noble king spoke joyfully to the best of men. “Welcome, foremost of men! What good fortune that you have come, Raghava!
+
+### Explanation
+
+Here Janaka addresses Dasharatha by the family name he shares with Rama.
+
+## 1.2019
+
+### Meaning
+
+“You will enjoy the happiness both your sons have won by their prowess. How fortunate that the radiant and venerable seer Vasishtha is here
+
+### Explanation
+
+Janaka repeats the promise of joy he sent with the embassy.
+
+## 1.2020
+
+### Meaning
+
+with all the foremost Brahmins, like Indra of the hundred sacrifices with the gods. How fortunate that my obstacles are overcome! How fortunate that my family is honoured
+
+### Explanation
+
+The repeated *diṣṭyā* marks each piece of good fortune.
+
+## 1.2021
+
+### Meaning
+
+by this alliance with the noble Raghavas, unequalled in prowess! Tomorrow at daybreak, king, please arrange
+
+### Explanation
+
+The relationship between the two houses will be formalised by marriage.
+
+## 1.2022
+
+### Meaning
+
+for the wedding with the foremost seers at the close of the sacrifice, best of men.” Hearing these words, the lord of men, standing among the seers,
+
+### Explanation
+
+The proposed order places the wedding after the sacrifice.
+
+## 1.2023
+
+### Meaning
+
+a master of speech, answered the king. “Long ago I heard that acceptance of a gift rests with the giver.
+
+### Explanation
+
+Dasharatha defers to Janaka as the father giving his daughter in marriage.
+
+## 1.2024
+
+### Meaning
+
+“We shall do as you say, knower of duty.” At those words of the truthful king, so righteous and honourable,
+
+### Explanation
+
+Dasharatha leaves the arrangements in his host’s hands.
+
+## 1.2025
+
+### Meaning
+
+the lord of Videha was filled with wonder. Then all the companies of sages, meeting one another
+
+### Explanation
+
+The two royal parties also bring together their respective sages.
+
+## 1.2026
+
+### Meaning
+
+with great delight, spent the night in comfort. Radiant Rama went with Lakshmana,
+
+### Explanation
+
+The narrative turns from the gathering of sages to the sons’ reunion with Dasharatha.
+
+## 1.2027
+
+### Meaning
+
+Vishvamitra leading the way, to touch his father’s feet. Overjoyed at seeing his two sons, the Raghavas, the king
+
+### Explanation
+
+Rama approaches his father under the guidance of the sage who took him from home.
+
+## 1.2028
+
+### Meaning
+
+stayed there in great contentment, well honoured by Janaka. Radiant Janaka, knowing the true requirements, spent the night there too after duly performing the rites for the sacrifice and for his two daughters.
+
+### Explanation
+
+The dual *sutābhyām* brings Janaka’s second daughter into the preparations.
+
+## 1.2029
+
+### Meaning
+
+At dawn Janaka completed his rites with the great seers. Skilled in speech, he addressed his family priest Shatananda.
+
+### Explanation
+
+Janaka turns to his priest before summoning his brother.
+
+## 1.2030
+
+### Meaning
+
+“My younger brother, famed as Kushadhvaja, is radiant and deeply righteous. He lives in lovely Sankashya, drinking the waters of the Ikshumati. Ringed by defences, the city shines with a holy beauty like the aerial car Pushpaka.
+
+### Explanation
+
+The difficult compound *vāryāphalaka* appears to describe a protective barrier around the city.
+
+## 1.2031
+
+### Meaning
+
+“My younger brother, famed as Kushadhvaja, is radiant and deeply righteous. He lives in lovely Sankashya, drinking the waters of the Ikshumati. Ringed by defences, the city shines with a holy beauty like the aerial car Pushpaka.
+
+### Explanation
+
+The Sanskrit repeats the whole description from 1.2030 under a second verse number. Both entries refer to the same brother and city.
+
+## 1.2032
+
+### Meaning
+
+“I want to see him. I count him the guardian of my sacrifice. Let him too, in all his splendour, share this joy with me.”
+
+### Explanation
+
+Kushadhvaja is to share both the ritual responsibility and the family celebration.
+
+## 1.2033
+
+### Meaning
+
+After these words were spoken in Shatananda’s presence, some men came up, ready for duty, and Janaka gave them orders.
+
+### Explanation
+
+The men are identified by their work as royal messengers in the ensuing lines.
+
+## 1.2034
+
+### Meaning
+
+At the king’s command they set out with swift horses to bring that tiger among men, as one might fetch Vishnu at Indra’s bidding.
+
+### Explanation
+
+The comparison casts the brothers in the roles of Indra and Vishnu.
+
+## 1.2035
+
+### Meaning
+
+They reached Sankashya, saw Kushadhvaja and told him what had happened and what Janaka had in mind.
+
+### Explanation
+
+The message includes the events at Mithila and the invitation.
+
+## 1.2036
+
+### Meaning
+
+When King Kushadhvaja heard the news from those excellent, powerful messengers, he came at the king’s bidding.
+
+### Explanation
+
+The irregular *ajñāyā* appears to convey Janaka’s command, already mentioned at 1.2034.
+
+## 1.2037
+
+### Meaning
+
+He saw noble Janaka, devoted to righteousness. After greeting Shatananda and the righteous king, he took a magnificent, splendid seat fit for royalty.
+
+### Explanation
+
+Kushadhvaja pays his respects to the priest and his brother before sitting.
+
+## 1.2038
+
+### Meaning
+
+Seated together, the two radiant and valiant brothers sent their chief minister Sudaman on an errand.
+
+### Explanation
+
+The brothers now give the instructions jointly.
+
+## 1.2039
+
+### Meaning
+
+“Go quickly, chief minister. Bring the invincible descendant of Ikshvaku, whose splendour knows no bounds, with his sons and ministers.”
+
+### Explanation
+
+The royal guest to be brought is Dasharatha.
+
+## 1.2040
+
+### Meaning
+
+He went to the royal quarters and saw the glory of Raghu’s house. Bowing his head in greeting, he said,
+
+### Explanation
+
+Sudaman finds Dasharatha at his temporary residence.
+
+## 1.2041
+
+### Meaning
+
+“Hero, lord of Ayodhya, the king of Videha, lord of Mithila, wishes to see you with your teachers and family priest.”
+
+### Explanation
+
+The summons specifically includes the priests who will speak for the families.
+
+## 1.2042
+
+### Meaning
+
+Hearing the chief minister’s words, the king went with his company of seers and his kinsmen to where Janaka was.
+
+### Explanation
+
+The two households assemble for the formal negotiations.
+
+## 1.2043
+
+### Meaning
+
+With ministers, teachers and relatives beside him, the king, foremost of skilled speakers, addressed the king of Videha.
+
+### Explanation
+
+Dasharatha introduces the spokesman for his house.
+
+## 1.2044
+
+### Meaning
+
+“Great king, you know that the venerable seer Vasishtha is as a god to the house of Ikshvaku. He speaks for us in every matter.
+
+### Explanation
+
+Vasishtha’s authority to represent the line extends to the marriage negotiations.
+
+## 1.2045
+
+### Meaning
+
+“With Vishvamitra’s approval, righteous Vasishtha here, together with all the great seers, will speak for me in due order.”
+
+### Explanation
+
+The first item in that order is the genealogy of the grooms.
+
+## 1.2046
+
+### Meaning
+
+When Dasharatha, best of men, had spoken and fallen silent among the noble kings, the venerable seer Vasishtha, master of speech, addressed the king of Videha and his priest.
+
+### Explanation
+
+Vasishtha takes the floor with Shatananda beside Janaka.
+
+## 1.2047
+
+### Meaning
+
+When Dasharatha, best of men, had spoken and fallen silent among the noble kings, the venerable seer Vasishtha, master of speech, addressed the king of Videha and his priest.
+
+### Explanation
+
+This entry repeats the introduction at 1.2046 in the Sanskrit. Vasishtha begins his account in the next entry.
+
+## 1.2048
+
+### Meaning
+
+“Brahma arose from the unmanifest. He is eternal, ever imperishable. From him sprang Marichi, and Marichi’s son was Kashyapa.
+
+### Explanation
+
+Vasishtha traces the royal line back beyond the first human ruler.
+
+## 1.2049
+
+### Meaning
+
+“From Kashyapa was born Vivasvan. Manu is remembered as the son of Vivasvan. Manu was a lord of creatures in ancient times and Ikshvaku was his son.
+
+### Explanation
+
+Vivasvan, the Sun, gives Manu the patronymic Vaivasvata.
+
+## 1.2050
+
+### Meaning
+
+“Know that Ikshvaku was the first king of Ayodhya. His illustrious son was renowned by the name Kukshi.
+
+### Explanation
+
+The account now locates the dynasty in its capital.
+
+## 1.2051
+
+### Meaning
+
+“To Kukshi was born the illustrious Vikukshi. Vikukshi’s son was Bana, radiant and formidable.
+
+### Explanation
+
+The similar names Kukshi and Vikukshi belong to successive generations.
+
+## 1.2052
+
+### Meaning
+
+“Bana’s son was the radiant, mighty Anaranya. From Anaranya sprang Prithu, whose son was Trishanku.
+
+### Explanation
+
+This is the Trishanku whose ascent Shatananda described.
+
+## 1.2053
+
+### Meaning
+
+“Trishanku had a son of great renown, Dundumara. The lord of the earth Mandhata was the son of Yuvanashva.
+
+### Explanation
+
+The text passes from Dundumara to Yuvanashva’s son without stating how Yuvanashva was related to Dundumara.
+
+## 1.2054
+
+### Meaning
+
+“To Mandhata was born the illustrious Susandhi. Susandhi had two sons, Dhruvasandhi and Prasenajit.
+
+### Explanation
+
+Of the two branches, Vasishtha follows Dhruvasandhi’s line.
+
+## 1.2055
+
+### Meaning
+
+“Dhruvasandhi’s famous son bore the name Bharata. To Bharata was born a radiant son named Asita.
+
+### Explanation
+
+This Bharata is an ancestor who shares his name with Rama’s brother.
+
+## 1.2056
+
+### Meaning
+
+“These rival kings rose against him as enemies, the Haihayas, the Talajanghas and the valiant descendants of Shashabindu.
+
+### Explanation
+
+The genealogy pauses for the story of Asita’s overthrow.
+
+## 1.2057
+
+### Meaning
+
+“Fighting them, the king was driven into exile. With little of his army left, King Asita came to the Himalaya and settled with his ministers at Bhrigu’s spring.
+
+### Explanation
+
+The defeated king takes his remaining court to the mountains.
+
+## 1.2058
+
+### Meaning
+
+“We are told that two of his wives were pregnant. To destroy her rival’s unborn child, one gave the other something laced with poison.
+
+### Explanation
+
+The expression *sa-garam*, with poison, anticipates the child’s name.
+
+## 1.2059
+
+### Meaning
+
+“Now the sage Chyavana of Bhrigu’s line had taken shelter in the Himalaya and delighted in that lovely lord of mountains.
+
+### Explanation
+
+Chyavana belongs to the family whose name the spring bears.
+
+## 1.2060
+
+### Meaning
+
+“There one of the queens, a noble woman with eyes like lotus petals, bowed to the descendant of Bhrigu, radiant as a god, longing for a son of her own.
+
+### Explanation
+
+The queen comes to the sage on behalf of the child she hopes to bear.
+
+## 1.2061
+
+### Meaning
+
+“Kalindi approached the seer and greeted him. To her, eager for a son, the Brahmin spoke of the child’s birth.
+
+### Explanation
+
+The woman seeking assurance is named here as Kalindi.
+
+## 1.2062
+
+### Meaning
+
+“‘Noble lady, soon a fine son will be born from your womb, immensely strong, valiant and radiant. He will come forth in glory with the poison. Do not grieve, lotus-eyed one.’
+
+### Explanation
+
+Chyavana foresees that the poison will emerge with the living child.
+
+## 1.2063
+
+### Meaning
+
+“‘Noble lady, soon a fine son will be born from your womb, immensely strong, valiant and radiant. He will come forth in glory with the poison. Do not grieve, lotus-eyed one.’
+
+### Explanation
+
+The source repeats Chyavana’s assurance from 1.2062. The promise concerns one child.
+
+## 1.2064
+
+### Meaning
+
+“The princess, faithful to her husband, bowed to Chyavana. Grieving for her husband, the queen then bore him a son.
+
+### Explanation
+
+The child continues the line of the exiled Asita.
+
+## 1.2065
+
+### Meaning
+
+“Her co-wife had given her poison to kill the child in the womb. Born together with that very poison, he became Sagara.
+
+### Explanation
+
+The name is explained by *saha*, together with, and *gara*, poison.
+
+## 1.2066
+
+### Meaning
+
+“Sagara’s son was Asamanja, and from Asamanja came Anshuman. Anshuman’s son was Dilipa, and Dilipa’s was Bhagiratha.
+
+### Explanation
+
+These are the generations in the earlier account of the Ganga’s descent.
+
+## 1.2067
+
+### Meaning
+
+“Bhagiratha was father to Kakutstha and Kakutstha to Raghu. Raghu’s fiery son Pravriddha, the man-eater, became Kalmashapada. From him came Shankhana.
+
+### Explanation
+
+Kakutstha and Raghu give the princes two of their most common family names. Pravriddha and Kalmashapada designate one king.
+
+## 1.2068
+
+### Meaning
+
+“Shanghana’s son was Sudarshana. From Sudarshana came Agnivarna, from Agnivarna Shighraga, and Shighraga’s son was Maru. From Maru came Prashushruka and from Prashushruka Ambarisha.
+
+### Explanation
+
+The preceding name appears here as Shanghana in place of Shankhana. The two spellings of Prashushruka also vary within the line.
+
+## 1.2069
+
+### Meaning
+
+“Shanghana’s son was Sudarshana. From Sudarshana came Agnivarna, from Agnivarna Shighraga, and Shighraga’s son was Maru. From Maru came Prashushruka and from Prashushruka Ambarisha.
+
+### Explanation
+
+The Sanskrit repeats the sequence of kings from 1.2068. The line continues with Ambarisha’s son.
+
+## 1.2070
+
+### Meaning
+
+“The lord of the earth Nahusha was the son of Ambarisha. Nahusha’s son was Yayati, and Yayati’s was Nabhaga.
+
+### Explanation
+
+The patronymic *yayātija* means born of Yayati.
+
+## 1.2071
+
+### Meaning
+
+“To Nabhaga was born Aja, and from Aja came Dasharatha. From this Dasharatha were born the two brothers Rama and Lakshmana.”
+
+### Explanation
+
+Vasishtha brings the account down to the father and sons present in the assembly.
+
+## 1.2072
+
+### Meaning
+
+Janaka joined his hands and replied to Vasishtha, “Blessings on you. Now hear our family line recited.
+
+### Explanation
+
+The bride’s father answers the account of the grooms’ descent.
+
+## 1.2073
+
+### Meaning
+
+“Best of sages, when giving a daughter in marriage, a man of good birth must declare his lineage in full. Listen, great sage.
+
+### Explanation
+
+Janaka presents genealogy as a duty of the giver.
+
+## 1.2074
+
+### Meaning
+
+“There was a king named Nimi, renowned through his own deeds in all three worlds. Devoted to righteousness, he was foremost among men of courage.
+
+### Explanation
+
+Nimi begins the line of the rulers of Mithila.
+
+## 1.2075
+
+### Meaning
+
+“His son was named Mithi, the builder of Mithila, the first to bear the name Janaka. From Janaka came Udavasu.
+
+### Explanation
+
+The name Janaka recurs in the ruling house. The founder of Mithila and the present king are separated by many generations.
+
+## 1.2076
+
+### Meaning
+
+“To Udavasu was born the righteous Nandivardhana. Nandivardhana’s son bore the name Suketu.
+
+### Explanation
+
+Janaka traces the descent through sons of the ruling family.
+
+## 1.2077
+
+### Meaning
+
+“Suketu’s son was the righteous and powerful Devarata. The son of the royal sage Devarata is remembered as Brihadratha.
+
+### Explanation
+
+This is the Devarata entrusted with Shiva’s bow in 1.1945.
+
+## 1.2078
+
+### Meaning
+
+“Brihadratha’s son was the brave and formidable Mahavira. Mahavira’s was steadfast Sudhriti, a man of proven valour.
+
+### Explanation
+
+Sudhriti’s name echoes the description *dhṛtimān*, steadfast.
+
+## 1.2079
+
+### Meaning
+
+“Sudhriti’s son was Drishtaketu, a man of upright nature and scrupulous conduct. The royal sage Drishtaketu had a son famed as Haryashva.
+
+### Explanation
+
+The two descriptions of Drishtaketu both emphasise his devotion to duty.
+
+## 1.2080
+
+### Meaning
+
+“Haryashva’s son was Maru. Maru’s son was Pratindhaka. Pratindhaka’s son was the righteous King Kirtiratha.
+
+### Explanation
+
+A Maru appeared in the other royal genealogy at 1.2068. Here his father is Haryashva.
+
+## 1.2081
+
+### Meaning
+
+“Kirtiratha’s son is remembered as Devamidha. Devamidha’s son was Vibudha, and Vibudha’s was Mahidhraka.
+
+### Explanation
+
+The word for son in the first line carries through the next two generations.
+
+## 1.2082
+
+### Meaning
+
+“Mahidhraka’s son was the powerful King Kirtirata. To the royal sage Kirtirata was born Maharoma.
+
+### Explanation
+
+Kirtirata and the earlier Kirtiratha have distinct names in the Sanskrit.
+
+## 1.2083
+
+### Meaning
+
+“To Maharoma was born the righteous Svarnaroma. To the royal sage Svarnaroma was born Hrasvaroma.
+
+### Explanation
+
+Three successive names share the ending *roman*, hair.
+
+## 1.2084
+
+### Meaning
+
+“That great man, well versed in duty, had two sons. I am the elder, and valiant Kushadhvaja is my younger brother.
+
+### Explanation
+
+The genealogy reaches the two brothers who sent for Dasharatha.
+
+## 1.2085
+
+### Meaning
+
+“My father the king consecrated me, the elder son, as ruler, entrusted Kushadhvaja to my care and went to the forest.
+
+### Explanation
+
+Janaka received charge of his brother as well as the kingdom.
+
+## 1.2086
+
+### Meaning
+
+“When my aged father went to heaven, I faithfully bore the burden and watched affectionately over my godlike brother Kushadhvaja.
+
+### Explanation
+
+The burden is the responsibility placed on him by his father.
+
+## 1.2087
+
+### Meaning
+
+“After some time the powerful King Sudhanvan came from the city of Sankashya to besiege Mithila.
+
+### Explanation
+
+Sankashya, now Kushadhvaja’s city, was then the seat of an enemy king.
+
+## 1.2088
+
+### Meaning
+
+“He sent me a demand. ‘Give me Shiva’s unsurpassed bow and the lotus-eyed maiden Sita.’
+
+### Explanation
+
+Sudhanvan claims both the instrument of the test and the bride.
+
+## 1.2089
+
+### Meaning
+
+“When I refused him, Brahmin seer, he went to war with me. I killed King Sudhanvan as he faced me in battle.
+
+### Explanation
+
+Janaka describes a direct encounter with the besieger.
+
+## 1.2090
+
+### Meaning
+
+“After killing King Sudhanvan, best of sages, I consecrated my brave brother Kushadhvaja as king in Sankashya.
+
+### Explanation
+
+This explains how the brothers came to rule separate cities.
+
+## 1.2091
+
+### Meaning
+
+“Here is my younger brother, great sage, and I am the elder. With the greatest joy I give the two brides, foremost of sages. Blessings on you. I give Sita to Rama and Urmila to Lakshmana.
+
+### Explanation
+
+Janaka announces a second match for his other daughter, Urmila.
+
+## 1.2092
+
+### Meaning
+
+“I give my daughter Sita, like a daughter of the gods, whose bride-price was prowess, and my second daughter Urmila. Three times I declare the gift. There is no doubt.
+
+### Explanation
+
+The repeated declaration confirms the offer of both daughters.
+
+## 1.2093
+
+### Meaning
+
+“With great joy I give you the two brides, joy of the Raghus. King, have the godana rite performed for Rama and Lakshmana, and the rites for the ancestors. Blessings on you. Then hold the wedding.
+
+### Explanation
+
+The *godāna* here is the rite of shaving the young men’s hair. Gifts of cattle accompany it later.
+
+## 1.2094
+
+### Meaning
+
+“With great joy I give you the two brides, joy of the Raghus. King, have the godana rite performed for Rama and Lakshmana, and the rites for the ancestors. Blessings on you. Then hold the wedding.
+
+### Explanation
+
+This verse repeats 1.2093 in the Sanskrit. Janaka turns to Dasharatha to arrange the preliminary rites.
+
+## 1.2095
+
+### Meaning
+
+“Mighty-armed lord, today the moon is in Magha. On the third day, king, under Uttara Phalguni, celebrate the wedding. Then let the gift to Rama and Lakshmana bring forth happiness.”
+
+### Explanation
+
+Janaka sets the day by the lunar mansion. The reading *makhā* here appears to indicate Magha.
+
+## 1.2096
+
+### Meaning
+
+When the valiant king of Videha had finished, the great sage Vishvamitra, together with Vasishtha, addressed him.
+
+### Explanation
+
+The two sages now propose extending the alliance.
+
+## 1.2097
+
+### Meaning
+
+“Foremost of men, beyond thought and measure are the houses of Ikshvaku and Videha. No one equals them.
+
+### Explanation
+
+The praise embraces both families on equal terms.
+
+## 1.2098
+
+### Meaning
+
+“King, the bonds of duty are well matched and so is the gift of beauty. Sita and Urmila are fitting partners for Rama and Lakshmana.
+
+### Explanation
+
+The sages commend both a religious alliance and the personal suitability of the couples.
+
+## 1.2099
+
+### Meaning
+
+“I have more to say, best of men. Hear me. Here is your younger brother King Kushadhvaja, who knows his duty.
+
+### Explanation
+
+Vishvamitra turns to the second branch of the family.
+
+## 1.2100
+
+### Meaning
+
+“King, we ask for the two daughters of this righteous man, unequalled on earth in beauty, as wives, best of men,
+
+### Explanation
+
+The request is made in the plural on behalf of the two sages.
+
+## 1.2101
+
+### Meaning
+
+for Prince Bharata and wise Shatrughna. We ask for the two daughters on behalf of those two noble men.
+
+### Explanation
+
+Dasharatha’s other two sons are the prospective bridegrooms.
+
+## 1.2102
+
+### Meaning
+
+“All these sons of Dasharatha shine with youthful beauty. They resemble the guardians of the worlds and rival the gods in valour.
+
+### Explanation
+
+The comparison includes all four princes.
+
+## 1.2103
+
+### Meaning
+
+“King of kings, let the secure house of Ikshvaku be bound by marriage to both of you, men of holy deeds.”
+
+### Explanation
+
+The two brothers will both become fathers-in-law to sons of Dasharatha.
+
+## 1.2104
+
+### Meaning
+
+Janaka heard Vishvamitra’s proposal, which Vasishtha approved. Joining his hands, he addressed the two foremost sages.
+
+### Explanation
+
+The king answers the two men together.
+
+## 1.2105
+
+### Meaning
+
+“I consider our house fortunate indeed, since you two great sages yourselves recommend so fitting an alliance for us.
+
+### Explanation
+
+Janaka treats the sages’ proposal as an honour in itself.
+
+## 1.2106
+
+### Meaning
+
+“So be it! Blessings on you. Let Shatrughna and Bharata together take these two daughters of Kushadhvaja for their wives.
+
+### Explanation
+
+The individual pairings will be named during the wedding.
+
+## 1.2107
+
+### Meaning
+
+“Great sage, in a single day let the four mighty princes take the hands of the four princesses.
+
+### Explanation
+
+The taking of hands is the central act of marriage named here.
+
+## 1.2108
+
+### Meaning
+
+“Of the two Phalguni days, Brahmin, the wise recommend the latter for the wedding, when Bhaga is the lord of creatures.”
+
+### Explanation
+
+The verse places the wedding on the second of two successive lunar mansions and names Bhaga as presiding.
+
+## 1.2109
+
+### Meaning
+
+Having said these kind words, King Janaka rose with hands joined and addressed the two eminent sages.
+
+### Explanation
+
+The king rises to offer the sages seats.
+
+## 1.2110
+
+### Meaning
+
+“You have done me the highest service in the cause of duty. I am forever your pupil. Take these seats of honour, foremost of sages.
+
+### Explanation
+
+He acknowledges the authority of both priests over the arrangements.
+
+## 1.2111
+
+### Meaning
+
+“This city is Dasharatha’s as surely as Ayodhya is mine. There can be no doubt about your authority. Do whatever is proper.”
+
+### Explanation
+
+Janaka offers the same freedom in Mithila that he claims in Ayodhya.
+
+## 1.2112
+
+### Meaning
+
+As Janaka of Videha spoke, King Dasharatha, the delighted joy of the Raghus, answered his fellow king.
+
+### Explanation
+
+Dasharatha responds to Janaka’s welcome.
+
+## 1.2113
+
+### Meaning
+
+“You brothers, lords of Mithila, possess countless virtues. You have honoured the sages and the gathered kings.
+
+### Explanation
+
+Dasharatha thanks both Janaka and Kushadhvaja.
+
+## 1.2114
+
+### Meaning
+
+“May you prosper! Blessings on you. I shall go to my quarters and perform all the ancestral rites,” he said.
+
+### Explanation
+
+The *śrāddha* honours the ancestors before the marriage.
+
+## 1.2115
+
+### Meaning
+
+Taking leave of the king, the renowned Dasharatha departed at once with the two chief sages in front of him.
+
+### Explanation
+
+Vishvamitra and Vasishtha lead Dasharatha away.
+
+## 1.2116
+
+### Meaning
+
+Back at his lodging the king performed the ancestral offering as prescribed. Rising early at dawn he conducted the great godana rite.
+
+### Explanation
+
+These are the two observances Janaka requested before the wedding.
+
+## 1.2117
+
+### Meaning
+
+The king duly gave the Brahmins a hundred thousand cows on behalf of each of his sons.
+
+### Explanation
+
+The next verse confirms the total for all four princes.
+
+## 1.2118
+
+### Meaning
+
+That best of men, joy of the Raghus, gave the twice-born four hundred thousand fine cows with gilded horns, their calves and bronze milking pails, and much other wealth. Such were the gifts of the loving father for his sons’ godana.
+
+### Explanation
+
+The list includes the equipment for milking the cows.
+
+## 1.2119
+
+### Meaning
+
+That best of men, joy of the Raghus, gave the twice-born four hundred thousand fine cows with gilded horns, their calves and bronze milking pails, and much other wealth. Such were the gifts of the loving father for his sons’ godana.
+
+### Explanation
+
+The source repeats the gifts described at 1.2118. The four hundred thousand cows are the total for this one ceremony.
+
+## 1.2120
+
+### Meaning
+
+Then the king, surrounded by his sons who had completed the godana, shone like gracious Prajapati surrounded by the guardians of the worlds.
+
+### Explanation
+
+The comparison of the four princes at 1.2102 now becomes a picture of the whole family.
+
+## 1.2121
+
+### Meaning
+
+On the very day the king performed the great godana, the valiant Yudhajit arrived.
+
+### Explanation
+
+A visitor from the family of one of Dasharatha’s queens joins the festivities.
+
+## 1.2122
+
+### Meaning
+
+He was the son of the king of Kekaya and Bharata’s own maternal uncle. On meeting the king he enquired after his welfare and said,
+
+### Explanation
+
+The relationship is through Bharata’s mother Kaikeyi.
+
+## 1.2123
+
+### Meaning
+
+“The king who rules Kekaya sends affectionate greetings. All those whose welfare you hold dear are in good health.
+
+### Explanation
+
+Yudhajit brings Dasharatha news of his relatives in Kekaya.
+
+## 1.2124
+
+### Meaning
+
+“The king wishes to see my sister’s son, king of kings. That is why I went to Ayodhya, joy of the Raghus.
+
+### Explanation
+
+Bharata’s grandfather had sent his son to fetch the prince.
+
+## 1.2125
+
+### Meaning
+
+“But in Ayodhya I heard that your sons had come with you to Mithila for the wedding, lord of the earth,
+
+### Explanation
+
+The royal party had already left when Yudhajit reached Ayodhya.
+
+## 1.2126
+
+### Meaning
+
+so I hurried here, eager to see my sister’s boy.” Then King Dasharatha, on the arrival of his dear guest,
+
+### Explanation
+
+Yudhajit’s wish to see Bharata is shared by his father in Kekaya.
+
+## 1.2127
+
+### Meaning
+
+welcomed him with all the honours he deserved. The king spent that night with his noble sons.
+
+### Explanation
+
+Dasharatha receives his brother-in-law before the day of the wedding.
+
+## 1.2128
+
+### Meaning
+
+Rising again at dawn, he performed his duties with full knowledge of the rites and went to the sacrificial enclosure with the seers in front.
+
+### Explanation
+
+The wedding party goes to the grounds of Janaka’s sacrifice.
+
+## 1.2129
+
+### Meaning
+
+At the appointed hour called Vijaya came Rama, his auspicious wedding rites performed, with his brothers arrayed in every ornament,
+
+### Explanation
+
+The chosen interval bears a name meaning victory.
+
+## 1.2130
+
+### Meaning
+
+Vasishtha and the other great seers leading the way. Venerable Vasishtha approached the king of Videha and said,
+
+### Explanation
+
+The second spelling of Vasishtha’s name is damaged here and recurs at 1.2139.
+
+## 1.2131
+
+### Meaning
+
+“King, Dasharatha and his sons, who have completed the auspicious preparations, are waiting for the giver of the brides, foremost of men.
+
+### Explanation
+
+The giver is Janaka, who made the formal offer.
+
+## 1.2132
+
+### Meaning
+
+“Everything depends on giver and receiver together. Do your part by celebrating this excellent marriage.”
+
+### Explanation
+
+The two parties have complementary duties in the rite.
+
+## 1.2133
+
+### Meaning
+
+Addressed in this way by the great Vasishtha, the generous and radiant king, deeply versed in duty, replied,
+
+### Explanation
+
+Janaka answers the priest’s call to act.
+
+## 1.2134
+
+### Meaning
+
+“What doorkeeper of mine stands in your way? Whose permission are you waiting for? Why hesitate in your own home? This kingdom is as good as yours.
+
+### Explanation
+
+The questions invite the visitors to enter without further formality.
+
+## 1.2135
+
+### Meaning
+
+“My daughters have completed all the wedding preparations and come to the foot of the altar, best of sages, radiant as flames of fire.
+
+### Explanation
+
+The brides are already waiting beside the altar.
+
+## 1.2136
+
+### Meaning
+
+“I am here at this altar waiting for you now. Let the king proceed unhindered. Why delay?”
+
+### Explanation
+
+Janaka makes clear that the bridegrooms’ party may enter at once.
+
+## 1.2137
+
+### Meaning
+
+When Dasharatha heard Janaka’s words, he ushered in all his sons and the companies of seers as well.
+
+### Explanation
+
+Dasharatha responds by bringing the whole party inside.
+
+## 1.2138
+
+### Meaning
+
+Then the king of Videha said to Vasishtha, “Righteous seer, have all the rites performed with the other seers,
+
+### Explanation
+
+The king invites Vasishtha to direct the ceremony.
+
+## 1.2139
+
+### Meaning
+
+the wedding ceremony of Rama, delight of the world, my lord.” “So be it,” the venerable seer Vasishtha told Janaka.
+
+### Explanation
+
+The phrase *loka-rāma* plays on Rama’s name and the delight he gives.
+
+## 1.2140
+
+### Meaning
+
+With Vishvamitra and the righteous Shatananda in the lead, that great ascetic prepared an altar according to rule in the middle of the pavilion.
+
+### Explanation
+
+Both families’ priests take part in preparing the wedding site.
+
+## 1.2141
+
+### Meaning
+
+He adorned the altar on every side with perfumes and flowers, golden bowls, painted jars holding fresh shoots,
+
+### Explanation
+
+The decorations include vessels planted with young shoots.
+
+## 1.2142
+
+### Meaning
+
+dishes brimming with sprouts, censers filled with incense, conch-shell vessels, small and large offering spoons and vessels honoured with water of welcome and other offerings,
+
+### Explanation
+
+The list distinguishes the smaller *sruva* from the larger *sruc* used for offerings.
+
+## 1.2143
+
+### Meaning
+
+and carefully kept, consecrated bowls filled with parched grain. He spread even lengths of darbha grass as prescribed, with mantras recited first.
+
+### Explanation
+
+The *lāja* is puffed or parched grain prepared for use in the rite.
+
+## 1.2144
+
+### Meaning
+
+Having laid the fire on the altar with the prescribed mantras, radiant Vasishtha, foremost of sages, made offerings into it.
+
+### Explanation
+
+The consecrated fire will witness the giving of the brides.
+
+## 1.2145
+
+### Meaning
+
+Then Janaka brought Sita, adorned with all her jewels, and stationed her in the presence of the fire facing Rama.
+
+### Explanation
+
+Sita stands before both the fire and her prospective husband.
+
+## 1.2146
+
+### Meaning
+
+King Janaka said to the joy of Kausalya, “Here is Sita, my daughter, your companion in the practice of dharma.
+
+### Explanation
+
+Janaka describes marriage as a shared undertaking of duty.
+
+## 1.2147
+
+### Meaning
+
+“Receive her, bless you. Take her hand in yours. Devoted to her husband, this fortunate woman will always follow you like your shadow.”
+
+### Explanation
+
+The invitation to take Sita’s hand is addressed directly to Rama.
+
+## 1.2148
+
+### Meaning
+
+With these words the king poured out water purified by mantras. As gods and seers cried, “Well done! Well done!”
+
+### Explanation
+
+The pouring of consecrated water accompanies the formal gift.
+
+## 1.2149
+
+### Meaning
+
+heavenly drums thundered and a great rain of flowers fell. Having thus given his daughter Sita with mantras and water,
+
+### Explanation
+
+Two signs of approval accompany Sita’s marriage.
+
+## 1.2150
+
+### Meaning
+
+King Janaka, overflowing with joy, said, “Come, Lakshmana. Blessings on you! Here is Urmila, whom I offer you.
+
+### Explanation
+
+Janaka turns to his second daughter’s marriage.
+
+## 1.2151
+
+### Meaning
+
+“Receive her. Take her hand. Let there be no delay.” Having spoken to him, Janaka addressed Bharata as well.
+
+### Explanation
+
+The same act of taking the hand marks each successive wedding.
+
+## 1.2152
+
+### Meaning
+
+“Take Mandavi’s hand in yours, joy of the Raghus.” The righteous lord of Mithila then said to Shatrughna,
+
+### Explanation
+
+Mandavi, a daughter of Kushadhvaja, is paired with Bharata.
+
+## 1.2153
+
+### Meaning
+
+“Mighty-armed prince, take Shrutakirti’s hand in yours. You are all gentle men and all faithful to your vows.
+
+### Explanation
+
+Shrutakirti and Shatrughna complete the four couples.
+
+## 1.2154
+
+### Meaning
+
+“Descendants of Kakutstha, be united with your wives. Let there be no delay.” Hearing Janaka’s words, they touched the brides’ hands with their own,
+
+### Explanation
+
+The four brothers act together on Janaka’s instruction.
+
+## 1.2155
+
+### Meaning
+
+the four men taking the hands of the four women under Vasishtha’s direction. They walked with the fire, the altar and the king on their right,
+
+### Explanation
+
+The movement is a clockwise circuit of honour.
+
+## 1.2156
+
+### Meaning
+
+and the seers as well. With their wives, the noble bearers of Raghu’s line performed the marriage rites as instructed and according to rule.
+
+### Explanation
+
+The seers are included among those honoured in the circuit.
+
+## 1.2157
+
+### Meaning
+
+A great, brilliant shower of flowers fell from the sky to the thunder of heavenly drums and the sounds of singing and instruments.
+
+### Explanation
+
+The source follows the joined line with *yad vā*, ‘or’, and a second version with the words separated. Both describe one shower.
+
+## 1.2158
+
+### Meaning
+
+Companies of Apsarases danced and Gandharvas sang sweetly. Such was the wonder seen at the wedding of the foremost Raghus.
+
+### Explanation
+
+The heavenly performers join the celebration in Mithila.
+
+## 1.2159
+
+### Meaning
+
+While the instruments rang out in this way, the mighty princes went three times round the fire and took their brides in marriage.
+
+### Explanation
+
+The verse specifies three circuits of the fire.
+
+## 1.2160
+
+### Meaning
+
+Then those joys of the Raghus returned to their quarters with their wives. The king followed, watching them, with the company of seers and his kinsmen.
+
+### Explanation
+
+Dasharatha walks behind the newly married couples.
+
+## 1.2161
+
+### Meaning
+
+When the night had passed, the great sage Vishvamitra took leave of both kings and went to the northern mountain.
+
+### Explanation
+
+With the marriages complete, the sage who brought Rama from Ayodhya departs.
+
+## 1.2162
+
+### Meaning
+
+After Vishvamitra had gone, King Dasharatha took leave of the king of Videha, lord of Mithila, and set out at once for his own city.
+
+### Explanation
+
+The destination is Ayodhya. The phrase printed *āpṛṣṭva iva* appears to repeat the leave-taking above.
+
+## 1.2163
+
+### Meaning
+
+The king of Videha, lord of Mithila, gave a great fortune to the brides, many hundreds of thousands of cows,
+
+### Explanation
+
+The list concerns the property sent with the princesses.
+
+## 1.2164
+
+### Meaning
+
+the finest blankets and vast quantities of linen garments, a magnificent, richly equipped force of elephants, horses, chariots and infantry.
+
+### Explanation
+
+The word *koṭi* suggests garments counted by the crore, though the construction is compressed.
+
+## 1.2165
+
+### Meaning
+
+He gave them a hundred maidens and the finest female and male servants. With precious metal, gold, pearls and coral,
+
+### Explanation
+
+The household attendants are included among the gifts along with treasure.
+
+## 1.2166
+
+### Meaning
+
+the delighted king gave the brides an unrivalled fortune. Having given gifts of many kinds and bidden the other king farewell,
+
+### Explanation
+
+The two kings now part after the distribution of gifts.
+
+## 1.2167
+
+### Meaning
+
+the lord of Mithila returned to Mithila, his home. The king of Ayodhya, for his part, with his noble sons,
+
+### Explanation
+
+The two rulers head towards their respective capitals.
+
+## 1.2168
+
+### Meaning
+
+travelled with all the seers in front and the army following. As that tiger among men proceeded with the company of seers and Rama,
+
+### Explanation
+
+The order of march recalls Dasharatha’s outward journey.
+
+## 1.2169
+
+### Meaning
+
+birds on every side uttered terrible cries, while all the animals on the ground circled him, keeping him on their right.
+
+### Explanation
+
+The signs in the air and on the ground point in different directions.
+
+## 1.2170
+
+### Meaning
+
+Seeing them, that tiger among kings questioned Vasishtha. “The birds are ominous and frightening, yet the beasts circle us to the right.
+
+### Explanation
+
+The clockwise movement is the same gesture of honour used at the wedding.
+
+## 1.2171
+
+### Meaning
+
+“What is this that sets my heart trembling? My spirits sink.” When the great seer heard King Dasharatha’s words,
+
+### Explanation
+
+The uncertainty of the signs troubles the king.
+
+## 1.2172
+
+### Meaning
+
+he answered gently, “Hear what this portends. The cry from the birds’ mouths announces a terrible danger from above, close at hand,
+
+### Explanation
+
+Vasishtha interprets the cries as a warning of imminent danger.
+
+## 1.2173
+
+### Meaning
+
+but these beasts allay it. Put this distress aside.” Even as they spoke a wind arose there,
+
+### Explanation
+
+The favourable sign promises relief from the danger.
+
+## 1.2174
+
+### Meaning
+
+shaking the whole earth and bringing down great trees. Darkness covered the sun and everyone lost all sense of direction.
+
+### Explanation
+
+The loss of daylight makes it impossible to tell which way to go.
+
+## 1.2175
+
+### Meaning
+
+The whole army, covered in ash, seemed stupefied. Only Vasishtha, the other seers and the king with his sons
+
+### Explanation
+
+Ash now obscures the men as darkness obscured the sun.
+
+## 1.2176
+
+### Meaning
+
+seemed to retain their senses. All the rest were unconscious. In that terrible darkness the host, as if buried in ash,
+
+### Explanation
+
+The account moves from the state of the troops to what appears before them.
+
+## 1.2177
+
+### Meaning
+
+saw a terrifying figure wearing a crown of matted hair, the descendant of Bhrigu, son of Jamadagni, crusher of kings.
+
+### Explanation
+
+The source appears to divide *Jāmadgneya*, son of Jamadagni, across two words. The axeman is also named Rama.
+
+## 1.2178
+
+### Meaning
+
+He was unassailable as Kailasa and unbearable as the fire of Time. He seemed ablaze with splendour, hard for ordinary men to look upon.
+
+### Explanation
+
+The comparisons give him both the mountain’s solidity and the destructive heat of fire.
+
+## 1.2179
+
+### Meaning
+
+With an axe slung over his shoulder, a bow like a mass of lightning in his grasp and a fearsome arrow, he resembled Shiva, destroyer of the three cities.
+
+### Explanation
+
+The axe, *paraśu*, distinguishes this Rama as Parashurama.
+
+## 1.2180
+
+### Meaning
+
+Seeing that dreadful figure, like a blazing fire, the Brahmins led by Vasishtha, devoted to recitation and fire offerings,
+
+### Explanation
+
+The priests recognise the figure approaching them.
+
+## 1.2181
+
+### Meaning
+
+all gathered and spoke among themselves. “Surely he will not destroy the warrior class in anger over the murder of his father?
+
+### Explanation
+
+The sages recall why Jamadagni’s son once attacked the Kshatriyas.
+
+## 1.2182
+
+### Meaning
+
+“He slaughtered the warriors before, and his anger and torment passed. Surely he has no wish to wipe them out again.”
+
+### Explanation
+
+They hope the earlier slaughter exhausted his desire for vengeance.
+
+## 1.2183
+
+### Meaning
+
+With that the seers took up a welcoming offering and gently addressed the fearsome descendant of Bhrigu. “Rama! Rama!”
+
+### Explanation
+
+They greet the newcomer by the same name as Dasharatha’s son.
+
+## 1.2184
+
+### Meaning
+
+Accepting the honour the seers offered him, mighty Rama son of Jamadagni spoke to Rama son of Dasharatha.
+
+### Explanation
+
+The fathers’ names distinguish the speaker from the prince he addresses.
+
+## 1.2185
+
+### Meaning
+
+“Rama, son of Dasharatha, hero, your strength is said to be extraordinary. I have heard the whole story of how you broke the bow.
+
+### Explanation
+
+News of the feat in Mithila has reached the son of Jamadagni.
+
+## 1.2186
+
+### Meaning
+
+“To break a bow in that way is astonishing, beyond belief. When I heard it I came here bringing another splendid bow.
+
+### Explanation
+
+The newcomer sets up a second trial of strength.
+
+## 1.2187
+
+### Meaning
+
+“Here it is, the great and terrible bow of Jamadagni’s son. Draw it to the full with an arrow and show your strength.
+
+### Explanation
+
+This time the challenge includes drawing the bow with an arrow fitted.
+
+## 1.2188
+
+### Meaning
+
+“Once I see your strength in drawing this bow too, I shall offer you single combat worthy of your prowess.”
+
+### Explanation
+
+The challenger makes a duel conditional on success with the bow.
+
+## 1.2189
+
+### Meaning
+
+Hearing his words, King Dasharatha, downcast and stricken, joined his hands and spoke.
+
+### Explanation
+
+The father intervenes before his son replies.
+
+## 1.2190
+
+### Meaning
+
+“Your anger against the warriors has subsided. You are a Brahmin and a great ascetic. Grant my young sons freedom from fear.
+
+### Explanation
+
+Dasharatha appeals for the safety of all four sons.
+
+## 1.2191
+
+### Meaning
+
+“You were born into the family of Bhrigu, distinguished for study of the Veda and observance of vows. You promised the thousand-eyed god and laid down your weapons.
+
+### Explanation
+
+The broken spelling after *śastram* appears to represent *prakṣiptavān*, cast away. The thousand-eyed god is Indra.
+
+## 1.2192
+
+### Meaning
+
+“You devoted yourself to righteousness, gave the earth to Kashyapa, went into the forest and made your home on Mount Mahendra.
+
+### Explanation
+
+The king recalls the renunciation that followed the slaughter of the warriors.
+
+## 1.2193
+
+### Meaning
+
+“Have you come now for my utter ruin, great sage? If Rama alone is killed, none of us will survive.”
+
+### Explanation
+
+For Dasharatha the life of the whole family depends on Rama.
+
+## 1.2194
+
+### Meaning
+
+Even as Dasharatha spoke, mighty Jamadagni’s son disregarded his words and addressed Rama alone.
+
+### Explanation
+
+The challenger gives the king no answer.
+
+## 1.2195
+
+### Meaning
+
+“These two superb divine bows are revered throughout the world. Firm, powerful and unrivalled, they were finely wrought by Vishvakarman.
+
+### Explanation
+
+Both weapons are the work of the same divine craftsman.
+
+## 1.2196
+
+### Meaning
+
+“The gods entrusted one to the three-eyed god when he wished for battle. Best of men, descendant of Kakutstha, the bow you broke was the destroyer of Tripura.
+
+### Explanation
+
+The three-eyed god is Shiva. Tripura is the stronghold of three cities.
+
+## 1.2197
+
+### Meaning
+
+“The foremost gods gave this second, irresistible bow to Vishnu. Here, Rama, is that very bow of Vishnu, conqueror of enemy cities.
+
+### Explanation
+
+The weapon in Parashurama’s hand belongs originally to Vishnu.
+
+## 1.2198
+
+### Meaning
+
+“It is equal in strength to Rudra’s bow, descendant of Kakutstha. Now all the gods once questioned the grandsire,
+
+### Explanation
+
+The comparison of the weapons leads to a comparison of their owners.
+
+## 1.2199
+
+### Meaning
+
+wanting to judge the relative strength of the dark-throated god and Vishnu. Understanding what the gods had in mind, the grandsire,
+
+### Explanation
+
+The dark throat identifies Shiva. The grandsire is Brahma.
+
+## 1.2200
+
+### Meaning
+
+best of those faithful to truth, stirred up a quarrel between the two. From the quarrel came a great battle that made the hair stand on end,
+
+### Explanation
+
+Brahma lets a contest decide the gods’ question.
+
+## 1.2201
+
+### Meaning
+
+as the dark-throated god and Vishnu each sought victory over the other. Then Shiva’s bow, terrible in its might, went slack,
+
+### Explanation
+
+The verb *jṛmbhita* suggests a bow forced open or loosened. The account attributes this to Vishnu at 1.2203.
+
+## 1.2202
+
+### Meaning
+
+and at the sound “Hum!” the three-eyed great god stood paralysed. The gods gathered with companies of sages and the Charanas
+
+### Explanation
+
+The effect of the utterance is on Shiva himself as well as his weapon.
+
+## 1.2203
+
+### Meaning
+
+and entreated the two highest gods, who made peace there. Seeing Shiva’s bow slackened by Vishnu’s feats of strength,
+
+### Explanation
+
+The assembled witnesses draw their conclusion from the state of the bow.
+
+## 1.2204
+
+### Meaning
+
+the gods and the companies of sages judged Vishnu the stronger. In anger the renowned Rudra took his bow to Videha
+
+### Explanation
+
+This is the judgement of the gods and sages in Parashurama’s account.
+
+## 1.2205
+
+### Meaning
+
+and delivered it with its arrows into the hands of the royal sage Devarata. As for this bow of Vishnu, Rama, conqueror of enemy cities,
+
+### Explanation
+
+The two accounts agree that Devarata received the bow. Janaka’s account at 1.1949–1.1950 places the gods between Rudra and the king.
+
+## 1.2206
+
+### Meaning
+
+Vishnu himself entrusted that excellent weapon to Richika of Bhrigu’s line. Radiant Richika in turn gave the divine bow to his son of matchless deeds,
+
+### Explanation
+
+Parashurama traces the second bow through his own family.
+
+## 1.2207
+
+### Meaning
+
+my noble father Jamadagni. When my father, endowed with the strength of penance, had laid his weapons aside,
+
+### Explanation
+
+Jamadagni’s son stresses that his father was unarmed.
+
+## 1.2208
+
+### Meaning
+
+Arjuna, acting on a base impulse, brought about his death. When I heard of my father’s cruel and shameful murder, in fury I wiped out the warriors again and again, each time a new generation arose.
+
+### Explanation
+
+The repeated *jātam jātam* extends his vengeance to successive generations.
+
+## 1.2209
+
+### Meaning
+
+“After gaining the entire earth, Rama, I gave it at the close of the sacrifice to the noble Kashyapa, a man of holy deeds, as his priestly fee,
+
+### Explanation
+
+Parashurama confirms the gift of land that Dasharatha mentioned at 1.2192.
+
+## 1.2210
+
+### Meaning
+
+and made my home on Mahendra, sustained by the power of penance. Then I heard of the breaking of the bow and came here swiftly.
+
+### Explanation
+
+News of the broken bow drew him away from his mountain retreat.
+
+## 1.2211
+
+### Meaning
+
+“So put your duty as a warrior first, Rama. Take this magnificent bow of Vishnu that came to me from my father and grandfather.
+
+### Explanation
+
+The account of the weapon ends with an appeal to Rama’s warrior duty.
+
+## 1.2212
+
+### Meaning
+
+“Fit an arrow to this excellent bow that conquers enemy cities. If you can do it, descendant of Kakutstha, I shall then give you single combat.”
+
+### Explanation
+
+The challenge at the start of the speech is now repeated in direct terms.
+
+## 1.2213
+
+### Meaning
+
+Hearing Jamadagni’s son speak, Dasharatha’s son, who had held his tongue out of respect for his father, at last addressed the other Rama.
+
+### Explanation
+
+The father who has so far spoken for the prince is Dasharatha.
+
+## 1.2214
+
+### Meaning
+
+“You have heard what I did, descendant of Bhrigu. Brahmin, we respect your resolve to discharge the debt to your father.
+
+### Explanation
+
+The first clause reads *kṛtavān asmi*, ‘I did’. The construction then shifts abruptly to acknowledging the other Rama’s obligation to his father.
+
+## 1.2215
+
+### Meaning
+
+“But you make light of my strength, descendant of Bhrigu, as if I lacked courage and were unequal to a warrior’s duty. See my prowess today!”
+
+### Explanation
+
+Rama answers the appeal to warrior duty in 1.2211.
+
+## 1.2216
+
+### Meaning
+
+With these words the angry Raghava, swift in action, took the splendid weapon and the arrow from the hand of Bhrigu’s descendant.
+
+### Explanation
+
+The transfer of both bow and arrow takes place in a single movement.
+
+## 1.2217
+
+### Meaning
+
+Rama strung the bow and fitted the arrow to the string. Then in anger he said to Rama son of Jamadagni,
+
+### Explanation
+
+The prince completes both parts of the challenge before speaking again.
+
+## 1.2218
+
+### Meaning
+
+“You are a Brahmin and so deserve my respect, and I honour you for Vishvamitra’s sake as well. Therefore, Rama, I cannot release an arrow to take your life.
+
+### Explanation
+
+Rama gives two reasons for sparing his challenger.
+
+## 1.2219
+
+### Meaning
+
+“But I shall destroy either this power of yours to travel or the matchless worlds you earned through the strength of penance. Choose which you wish.
+
+### Explanation
+
+Parashurama must choose between his freedom of movement and his reward for austerities.
+
+## 1.2220
+
+### Meaning
+
+“For this divine arrow of Vishnu, conqueror of enemy cities, never falls in vain. Its force destroys the pride of the strong.”
+
+### Explanation
+
+Once fitted, the arrow must accomplish something.
+
+## 1.2221
+
+### Meaning
+
+To see Rama holding that splendid weapon the gods assembled there from every side, with the hosts of seers and the grandsire in the lead.
+
+### Explanation
+
+Brahma leads the spectators to this new trial of Vishnu’s bow.
+
+## 1.2222
+
+### Meaning
+
+Gandharvas and Apsarases, Siddhas, Charanas, Kinnaras, Yakshas, Rakshasas and Nagas came to see that great wonder.
+
+### Explanation
+
+The audience extends beyond the gods and the seers.
+
+## 1.2223
+
+### Meaning
+
+The world stood motionless as Rama held the excellent bow. His strength gone, Rama son of Jamadagni looked up at Rama.
+
+### Explanation
+
+The shortened spelling *ramo* here still refers to Jamadagni’s son.
+
+## 1.2224
+
+### Meaning
+
+Dazed because Rama’s splendour had robbed him of his strength, Jamadagni’s son spoke very slowly to Rama, whose eyes were like lotus petals.
+
+### Explanation
+
+The doubled *mandam* slows the challenger’s reply.
+
+## 1.2225
+
+### Meaning
+
+“When I gave the earth to Kashyapa long ago, he told me, ‘You must not live in my domain.’
+
+### Explanation
+
+The gift has placed a restriction on where Parashurama may stay.
+
+## 1.2226
+
+### Meaning
+
+“Obeying my teacher’s word, I have spent no night on earth since then, descendant of Kakutstha. I have kept my undertaking to Kashyapa.
+
+### Explanation
+
+The final clause is elliptical. The undertaking is understood from Kashyapa’s order and the practice just described.
+
+## 1.2227
+
+### Meaning
+
+“Hero of Raghu’s line, do not destroy this power of mine to travel. I shall go at the speed of thought to Mahendra, finest of mountains.
+
+### Explanation
+
+Keeping his speed will let him reach Mahendra before nightfall.
+
+## 1.2228
+
+### Meaning
+
+“As for the incomparable worlds I have won by penance, Rama, destroy them with that chief of arrows. Lose no time.
+
+### Explanation
+
+He surrenders the reward earned through his austerities.
+
+## 1.2229
+
+### Meaning
+
+“By the way you handled this bow I know you as the imperishable slayer of Madhu, lord of the gods. May you prosper, scourge of enemies!
+
+### Explanation
+
+The slayer of Madhu is Vishnu. The weapon has revealed its wielder’s identity.
+
+## 1.2230
+
+### Meaning
+
+“All these hosts of gods have gathered to look upon you, matchless in deeds, without a rival in battle.
+
+### Explanation
+
+The challenger himself now calls Rama unrivalled.
+
+## 1.2231
+
+### Meaning
+
+“Descendant of Kakutstha, you need feel no shame that I have been turned back by you, lord of the three worlds.
+
+### Explanation
+
+This reading has *tava*, ‘your’, so the reassurance is addressed to the victorious Rama.
+
+## 1.2232
+
+### Meaning
+
+“Release the matchless arrow, Rama, faithful keeper of vows. Once it flies, I shall go to Mahendra, finest of mountains.”
+
+### Explanation
+
+He gives the prince leave to shoot at the target he has chosen.
+
+## 1.2233
+
+### Meaning
+
+As Rama son of Jamadagni spoke, mighty and glorious Rama son of Dasharatha let the splendid arrow fly.
+
+### Explanation
+
+The line again distinguishes the two men by their fathers.
+
+## 1.2234
+
+### Meaning
+
+Jamadagni’s son saw that Rama had destroyed the worlds he had earned through penance and went swiftly to Mahendra, finest of mountains.
+
+### Explanation
+
+His swift departure shows that his freedom to travel has been spared.
+
+## 1.2235
+
+### Meaning
+
+Then the darkness lifted from all the quarters and the spaces between them. The gods and the companies of seers praised Rama, his weapon raised.
+
+### Explanation
+
+The darkness that came with the storm gives way after the shot.
+
+## 1.2236
+
+### Meaning
+
+Rama son of Jamadagni praised Rama son of Dasharatha, circled him to the right in reverence and went his own way, master of his powers.
+
+### Explanation
+
+The closing line adds the gesture of honour with which the departing challenger took leave.
+
+## 1.2237
+
+### Meaning
+
+When the other Rama had gone, the illustrious son of Dasharatha, calm in spirit, placed the bow in the hand of Varuna of immeasurable power.
+
+### Explanation
+
+Rama entrusts Vishnu’s bow to Varuna after the challenger leaves.
+
+## 1.2238
+
+### Meaning
+
+Rama greeted Vasishtha and the other seers. Seeing his father shaken, the joy of the Raghus said,
+
+### Explanation
+
+Rama turns to his father as soon as the danger has passed.
+
+## 1.2239
+
+### Meaning
+
+“Rama son of Jamadagni has gone. Let the army of four divisions march towards Ayodhya under your protection, my lord.”
+
+### Explanation
+
+The prince asks Dasharatha to resume command of the journey.
+
+## 1.2240
+
+### Meaning
+
+At Rama’s words King Dasharatha clasped his son the Raghava in both arms and breathed in the scent of his head.
+
+### Explanation
+
+Smelling the crown of a child’s head is a gesture of parental affection.
+
+## 1.2241
+
+### Meaning
+
+Delighted and relieved to hear the words “Rama has gone”, the king felt that his son and he himself had been born anew.
+
+### Explanation
+
+The departing Rama is Jamadagni’s son. Dasharatha had feared he and his son would die together.
+
+## 1.2242
+
+### Meaning
+
+He urged the army forward and soon reached the lovely city, bright with flags and standards and ringing with the loud blare of instruments.
+
+### Explanation
+
+Ayodhya has prepared a public welcome for the returning party.
+
+## 1.2243
+
+### Meaning
+
+Its royal roads were sprinkled with water and strewn with heaps of flowers. The townspeople eagerly awaited the king’s entry, auspicious gifts in their hands.
+
+### Explanation
+
+The decorated streets and the offerings carried by residents are part of the welcome.
+
+## 1.2244
+
+### Meaning
+
+The king entered the city, thronged and adorned with crowds. Citizens and Brahmins of the city had come far out to meet him.
+
+### Explanation
+
+The welcome begins well outside the city itself.
+
+## 1.2245
+
+### Meaning
+
+Followed by his splendid sons, the glorious king of great renown entered his beloved palace, like the Himalaya in its grandeur.
+
+### Explanation
+
+The mountain comparison evokes the scale of the palace.
+
+## 1.2246
+
+### Meaning
+
+Honoured at home by his own people with all he could desire, the king rejoiced. Kausalya, Sumitra and slender-waisted Kaikeyi,
+
+### Explanation
+
+The narrative turns from the public reception to the queens’ welcome.
+
+## 1.2247
+
+### Meaning
+
+together with the other royal women, busied themselves receiving the brides. They welcomed noble Sita, renowned Urmila
+
+### Explanation
+
+All three queens take part in receiving the newcomers.
+
+## 1.2248
+
+### Meaning
+
+and both daughters of Kushadhvaja. The royal women greeted them with auspicious words and offerings into the fire. Resplendent in linen garments,
+
+### Explanation
+
+Kushadhvaja’s daughters are Mandavi and Shrutakirti.
+
+## 1.2249
+
+### Meaning
+
+all the brides at once paid homage at the shrines of the gods. Then the princesses greeted everyone entitled to their respects,
+
+### Explanation
+
+The newly arrived women honour the gods and their elders in turn.
+
+## 1.2250
+
+### Meaning
+
+and all rejoiced in private with their husbands. Now married and trained in arms, endowed with wealth and surrounded by friends,
+
+### Explanation
+
+The subject changes from the princesses to the princes in the second half.
+
+## 1.2251
+
+### Meaning
+
+the finest of men spent their days attending to their father. After some time King Dasharatha spoke to his son
+
+### Explanation
+
+The brothers continue to serve their father after marriage.
+
+## 1.2252
+
+### Meaning
+
+Bharata, the son of Kaikeyi. “Joy of the Raghus, my child, the son of the king of Kekaya is staying here.
+
+### Explanation
+
+Dasharatha reminds Bharata of the guest from his mother’s family.
+
+## 1.2253
+
+### Meaning
+
+“He is your brave uncle Yudhajit, come to take you with him.” Hearing this from Dasharatha, Bharata son of Kaikeyi
+
+### Explanation
+
+The purpose of Yudhajit’s visit was explained at 1.2124.
+
+## 1.2254
+
+### Meaning
+
+made ready to leave with Shatrughna. The valiant prince took leave of his father, of Rama who never tired in action,
+
+### Explanation
+
+Shatrughna joins Bharata on the journey to Kekaya.
+
+## 1.2255
+
+### Meaning
+
+and of his mothers too. Best of men, he went with Shatrughna. Yudhajit was delighted to have Bharata and Shatrughna with him.
+
+### Explanation
+
+The plural ‘mothers’ embraces the queens of the royal household.
+
+## 1.2256
+
+### Meaning
+
+The hero entered his own city and his father was pleased. After Bharata had gone, Rama and mighty Lakshmana
+
+### Explanation
+
+Yudhajit’s father is the king of Kekaya, Bharata’s maternal grandfather.
+
+## 1.2257
+
+### Meaning
+
+paid their respects to their godlike father. With his father’s orders foremost in his mind, Rama attended to the business of the citizens in every particular,
+
+### Explanation
+
+Rama’s service to Dasharatha includes the affairs of Ayodhya’s residents.
+
+## 1.2258
+
+### Meaning
+
+doing all that was both pleasing and beneficial to them. With the utmost discipline he carried out his duties towards his mothers
+
+### Explanation
+
+The poem pairs what people welcome with what serves their interests.
+
+## 1.2259
+
+### Meaning
+
+and saw to his teachers’ needs at every proper time. In this way Dasharatha was pleased, as were the Brahmins, the townspeople
+
+### Explanation
+
+The repeated reference to time stresses regular attention to duty.
+
+## 1.2260
+
+### Meaning
+
+and all who lived in the kingdom, by Rama’s character and conduct. Among them Rama, famed throughout the world and true in valour,
+
+### Explanation
+
+The circle of those pleased by Rama extends beyond the capital.
+
+## 1.2261
+
+### Meaning
+
+excelled in virtue like the Self-born among living creatures. And Rama spent many happy seasons with Sita.
+
+### Explanation
+
+The Self-born is Brahma. The narrative turns from public duty to married life.
+
+## 1.2262
+
+### Meaning
+
+High-minded Rama’s thoughts were with Sita and he gave himself to her heart. Sita was dear to Rama as the wife his father had chosen for him,
+
+### Explanation
+
+The reading *gatamānasya* is irregular. The surrounding words describe his mind and heart as given to her.
+
+## 1.2263
+
+### Meaning
+
+and his love grew still greater through her virtues and her beauty. In her heart the thought of her husband lived with twice the force.
+
+### Explanation
+
+The expression *dviguṇam*, twice as much, marks the intensity of Sita’s answering affection.
+
+## 1.2264
+
+### Meaning
+
+Heart tells heart plainly even what lies hidden within. All the more so did Sita, Janaka’s daughter from Mithila, understand him. In beauty she equalled the goddesses, like Shri in bodily form.
+
+### Explanation
+
+The compact expression about two hearts suggests an understanding that needs no spoken disclosure. Shri is the goddess of good fortune.
+
+## 1.2265
+
+### Meaning
+
+United with that loving princess of the highest lineage, Rama, son of the royal sage, shone exceedingly, a lord filled with joy, like Vishnu, lord of the immortals, with Shri.
+
+### Explanation
+
+The last verse of the Bala Kanda brings the comparison to its close with Rama and Sita together, like Vishnu and Shri.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–65. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–77. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

@@ -1,702 +1,742 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 2: on true planetary positions'
+title: "Brahmasphutasiddhanta — Chapter 2"
 excerpt: >-
-  An original English meaning and mathematical explanation of every verse in the
-  Spastadhikara of Brahmagupta's Brahmasphutasiddhanta.
+  An English translation and mathematical explanation of all sixty-eight verses of
+  Chapter 2 (Spaṣṭādhikāra) of Brahmagupta's Brahmasphutasiddhanta, presenting
+  his 3270-radius sine and versed-sine tables, manda and śīghra epicycle
+  corrections, true daily motions, declination, daylight equation, and calendar
+  elements.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 2
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 4fdd7ad6318fcf913c8addb134113b31dd077dae8135049e94370d145d1b79d8
+textSourceHash: "4fdd7ad6318fcf913c8addb134113b31dd077dae8135049e94370d145d1b79d8"
 ---
 
-In the second chapter (*Spaṣṭādhikāra*), Brahmagupta derives the true longitudes and daily motions of the Sun, Moon, and five star-planets. He begins by tabulating the 24 sines (*ardhajyā*) and 24 versines (*utkramajyā*) for a radius of `R = 3,270` minutes (giving a tabular step of 3° 45′ = 225′), followed by linear interpolation and inverse-sine rules. He then explains the *manda* (equation of center) and *śīghra* (conjunction/parallax) epicyclic corrections, variable epicycle circumferences, true velocities, retrograde and direct motion zones, heliacal risings and settings, solar declination (*apakrāma*), terrestrial latitude day-length (*caradala*), *nakṣatras*, *tithis*, *yogas*, and *karaṇas*.
+In Chapter 2 (*Spaṣṭādhikāra*, "Section on True Longitudes"), Brahmagupta explains how to transform the mean planetary longitudes of Chapter 1 into true (*sphuṭa*) longitudes matching observation. He opens with a complete twenty-four-entry table of sines (*ardhajyā*) and versed sines (*utkramajyā*) scaled to a radius of 3,270 arcminutes, along with quadratic/linear interpolation rules for computing sines and inverse sines (arcs).
 
-Each **Meaning** renders the Sanskrit verse into direct English. Each **Explanation** clarifies the trigonometric tables, epicyclic geometry, and calendrical calculations. [1]
+The remainder of the chapter develops the epicyclic equations of center (*manda-phala*) and conjunction (*śīghra-phala*) for the Sun, Moon, and the five star-planets, including variable epicycle circumferences, true daily velocities (*sphuṭa-bhukti*), retrograde motion conditions (*vakra* and *anuvakra*), solar declination (*krānti*), ascensional difference (*caradala*), daylight duration, and the computation of *nakṣatras*, *tithis*, *yogas*, and *karaṇas*. Each **Meaning** renders the Sanskrit text directly, and each **Explanation** unpacks the trigonometric tables, epicyclic formulas, and astronomical geometry. [1]
 
 ## 2.1
 
 ### Meaning
 
-Because mean planets do not match the observed planets in the sky each day, I shall now expound the calculation of true planetary positions that brings them into agreement with observation.
+Since the planets in the zodiacal sphere are not observed day by day at positions equal to their mean longitudes, I shall now explain the rectification of mean longitudes (*madhyasphuṭīkaraṇa*) that makes them agree with observation.
 
 ### Explanation
 
-Mean longitudes move at uniform angular speed, whereas observed planets speed up and slow down (and the five star-planets undergo retrograde motion). This verse introduces the *Spaṣṭādhikāra*, whose goal is to match calculation with observation (*dṛktulya*).
+Because planetary orbits are eccentric/elliptical and Earth is not at the center of planetary motion (for the five planets), observed planetary longitudes depart from uniform mean motion. This verse introduces the epicyclic corrections required to attain observational agreement (*dṛktulyatā*).
 
 ## 2.2
 
 ### Meaning
 
-The half-sines (*ardhajyā*) are: 214, 427, 638, 846, 1,051, and 1,251.
+The half-chords (sines) are 214 (*manuyamalā*), 427 (*muniyamavedā*), 638 (*vasvanalarasāḥ*), 846 (*rasakṛtavasavaḥ*), 1051 (*śaśiśarakhacandrāḥ*), and 1251 (*candraśararavyaḥ*).
 
 ### Explanation
 
-Using *bhūtasaṃkhyā* notation for a circle of radius `R = 3,270` minutes, Brahmagupta lists the first six sines at intervals of 225′ (3° 45′): `sin(3°45′) = 214`, `sin(7°30′) = 427`, `sin(11°15′) = 638`, `sin(15°) = 846`, `sin(18°45′) = 1,051`, and `sin(22°30′) = 1,251`.
+Brahmagupta begins his 24-entry table of Indian sines, *R sin θ*, with radius *R* = 3270 and step size 3°45' (225'). Reading *bhūtasaṅkhyā* digits right-to-left gives the first six values:
+- *R* sin(3°45') = 214
+- *R* sin(7°30') = 427
+- *R* sin(11°15') = 638
+- *R* sin(15°00') = 846
+- *R* sin(18°45') = 1051
+- *R* sin(22°30') = 1251.
 
 ## 2.3
 
 ### Meaning
 
-1,446, 1,635, 1,817, 1,991, 2,156, and 2,312.
+Next are 1446 (*ṣaḍabdhimanavo*), 1635 (*bhūtāgnirasaśaśāṅkā*), 1817 (*nagenduvasucandrāḥ*), 1991 (*indunavanandacandrā*), 2156 (*rasatithiyamalā*), and 2312 (*ravitriyamāḥ*).
 
 ### Explanation
 
-The next six sines in the table (for 26° 15′ through 45°): `sin(26°15′) = 1,446`, `sin(30°) = 1,635`, `sin(33°45′) = 1,817`, `sin(37°30′) = 1,991`, `sin(41°15′) = 2,156`, and `sin(45°) = 2,312`.
+Continues the sine table for entries 7 through 12 (26°15' to 45°00'):
+- *R* sin(26°15') = 1446
+- *R* sin(30°00') = 1635 (= 3270 / 2)
+- *R* sin(33°45') = 1817
+- *R* sin(37°30') = 1991
+- *R* sin(41°15') = 2156
+- *R* sin(45°00') = 2312.
 
 ## 2.4
 
 ### Meaning
 
-2,459, 2,594, 2,719, 2,832, 2,933, and 3,021.
+Next are 2459 (*randhreṣujināḥ*), 2594 (*kṛtanavapañcayamā*), 2719 (*nandacandramunipakṣāḥ*), 2832 (*dantāṣṭayamā*), 2933 (*guṇarāmanavayamāḥ*), and 3021 (*śaśiyamakharāmāḥ*).
 
 ### Explanation
 
-The thirteenth through eighteenth sines (for 48° 45′ through 67° 30′): `2,459`, `2,594`, `2,719`, `2,832`, `2,933`, and `3,021`.
+Continues the sine table for entries 13 through 18 (48°45' to 67°30'):
+- *R* sin(48°45') = 2459
+- *R* sin(52°30') = 2594
+- *R* sin(56°15') = 2719
+- *R* sin(60°00') = 2832
+- *R* sin(63°45') = 2933
+- *R* sin(67°30') = 3021.
 
 ## 2.5
 
 ### Meaning
 
-3,096, 3,159, 3,207, 3,242, 3,263, and 3,270; in reverse order, these are the versed sines (when subtracted from radius).
+Next are 3096 (*ṛtunavakhaguṇā*), 3159 (*navaśaracandraguṇāḥ*), 3207 (*[sapta]-khayamadahanāḥ*), 3242 (*dvijinaradā*), 3263 (*guṇarasaradāḥ*), and 3270 (*khamuniradā*); and in reverse order (*vyastāḥ*, for the versed sines).
 
 ### Explanation
 
-The final six sines (for 71° 15′ through 90°): `3,096`, `3,159`, `3,207`, `3,242`, `3,263`, and `R = 3,270`. Taking these 24 values in reverse order and subtracting from `R` yields the versed sines (*utkramajyā*).
+Completes entries 19 through 24 (71°15' to 90°00'):
+- *R* sin(71°15') = 3096
+- *R* sin(75°00') = 3159
+- *R* sin(78°45') = 3207
+- *R* sin(82°30') = 3242
+- *R* sin(86°15') = 3263
+- *R* sin(90°00') = 3270 (*R*).
+The last word *vyastāḥ* transitions to the versed sines (*utkramajyā* = *R* − *R* cos θ), listed in Verses 2.6–2.9.
 
 ## 2.6
 
 ### Meaning
 
-The versed sines (*utkramajyā*) are: 7, 28, 63, 111, 174, 249, 337, and 438.
+The versed sines are 7 (*munayaḥ*), 28 (*aṣṭāśvinaḥ*), 63 (*agnirasāḥ*), 111 (*rudraśaśāṅkāḥ*), 174 (*samudramunicandrāḥ*), 249 (*navavedayamā*), 337 (*muniguṇadahanā*), and 438 (*vasuguṇavedāḥ*).
 
 ### Explanation
 
-Brahmagupta explicitly lists the 24 versed sines (`R − R cos θ`) for `R = 3,270` at 3° 45′ intervals, beginning with `7, 28, 63, 111, 174, 249, 337, 438`.
+Gives the first eight versed sines (*R*(1 − cos θ)), equal to *R* minus entries 23 down to 16 of the sine table:
+7, 28, 63, 111, 174, 249, 337, 438.
 
 ## 2.7
 
 ### Meaning
 
-551, 676, 811, 958, 1,114, and 1,279.
+Next are 551 (*candraśarabāṇā*), 676 (*rasanagartavo*), 811 (*vasuśarāṅkāḥ* / 811), 958 (*vedacandrarudrā* / 958), and 1114 (*navāṅkavasucandrāḥ* / 1114).
 
 ### Explanation
 
-The ninth through fourteenth versed sines (for 33° 45′ through 52° 30′): `551, 676, 811, 958, 1,114, 1,279`.
+Gives entries 9 through 13 of the versed-sine table (for 33°45' to 48°45'), formed by subtracting *R* sin(90° − θ) from 3270: 551, 676, 811, 958, and 1114 (with minor OCR distortion in Dvivedin's compounds for 811, 958, and 1114).
 
 ## 2.8
 
 ### Meaning
 
-1,453, 1,635, 1,824, 2,019, 2,219, and 2,424.
+Next are 1279 (*triviṣayavedaśaśāṅkāḥ* / 1279), 1453 (*pañcāgnirasendavo*), 1635 (*abdhiyamadhṛtayaḥ* / 1635), 1824 (*navaśaśikhayamā* / 1824), 2019 (*navaśaśiyamapakṣāḥ*), and 2219 (*sāgaradvijināḥ* / 2219).
 
 ### Explanation
 
-The fifteenth through twentieth versed sines (for 56° 15′ through 75°): `1,453, 1,635, 1,824, 2,019, 2,219, 2,424`.
+Gives entries 14 through 19 of the versed-sine table (52°30' to 71°15'): 1279, 1453, 1635 (= *R*/2), 1824, 2019, and 2219.
 
 ## 2.9
 
 ### Meaning
 
-2,632, 2,843, 3,056, and 3,270; the radius is 3,270, and the sine of 24° (maximum declination, *jināṃśajyā*) is 1,329.
+Next are 2424 (*radaṣaḍyamā* / 2424), 2632 (*guṇavedavasuyamāḥ*), 2843 (*ṣaḍviṣayaśūnyaguṇāḥ* / 2843), 3056, and 3270 (*khamuniradā*), which is the radius (*vyāsārdha*); and the sine of 24° (*jināṃśajyā*) is 1329 (*navaradacandrā*).
 
 ### Explanation
 
-The final four versed sines (for 78° 45′ through 90°): `2,632, 2,843, 3,056, 3,270`, along with the radius `R = 3,270` and the sine of the obliquity of the ecliptic (24°), `R sin 24° = 1,329`.
+Completes entries 20 through 24 of the versed-sine table (ending at *R* = 3270 for 90°) and records the key astronomical constant *R* sin 24° = 1329 (maximum solar declination sine, corresponding to obliquity ε = 24°).
 
 ## 2.10
 
 ### Meaning
 
-Divide the arc in minutes by 225 to obtain the tabular sine index; multiply the remainder by the tabular sine difference and divide by 225; adding this to the tabular sine gives the desired sine.
+Divide the arcminutes by 225 (*tattvayama*); take the corresponding tabular sine, and add to it the remainder multiplied by the tabular sine-difference (*jyāntara*) and divided by 225 (*tithikṛti* = 15²). Thus is the sine obtained.
 
 ### Explanation
 
-This is standard piecewise-linear interpolation on the 24-entry sine table with step `h = 225′`: `sin(k·225 + r) = S[k] + r × (S[k+1] − S[k]) / 225`.
+To find *R* sin θ for any angle θ in arcminutes: let *q* = ⌊θ / 225⌋ and *r* = θ mod 225. Linear interpolation between table entries *J[q]* and *J[q+1]* gives:
+*R* sin θ = *J[q]* + (*r* × (*J[q+1]* − *J[q]*)) / 225.
+Notice *tattva* (25) and *yama* (2) = 225, and *tithi* (15) squared = 225.
 
 ## 2.11
 
 ### Meaning
 
-Multiply the excess of the given sine over the nearest smaller tabular sine by 225 and divide by the tabular sine difference; add the quotient to the product of 225 and the number of elapsed tabular sines to get the arc.
+Multiply the excess of the given sine over the nearest smaller tabular sine by 225 (*tattvayama*), divide by the tabular sine-difference, and add the quotient to the product of the count of elapsed tabular sines and 225 (*tithikṛti*); this yields the arc (*cāpa*).
 
 ### Explanation
 
-The inverse-sine (*cāpa*) rule: given a sine `y` between `S[k]` and `S[k+1]`, the arc in minutes is `k × 225 + 225 × (y − S[k]) / (S[k+1] − S[k])`.
+This is the inverse sine (*cāpa*) interpolation formula: if *J[q]* ≤ *y* < *J[q+1]*, then
+θ = 225*q* + 225 × (*y* − *J[q]*) / (*J[q+1]* − *J[q]*) arcminutes.
 
 ## 2.12
 
 ### Meaning
 
-Subtract the *mandocca* from the mean planet, and subtract the true/mean planet from the *śīghrocca* to get the *manda* and *śīghra* anomalies (*kendra*); in odd quadrants take the sine of the elapsed arc and cosine of the remaining arc, and in even quadrants the reverse, to get *bāhujyā* and *koṭijyā*.
+Subtract the *mandocca* (apogee) from the mean longitude, and subtract the mean longitude from the *śīghrocca*, to obtain the *manda-kendra* and *śīghra-kendra* (anomalies). In an odd quadrant, take the elapsed arc for *bhuja* and remaining arc for *koṭi*; in an even quadrant, the reverse.
 
 ### Explanation
 
-Defines the *manda* anomaly (`mean_planet − mandocca`) and *śīghra* anomaly (`śīghrocca − planet`), and gives the standard quadrant reduction rules for computing `sin(kendra)` (*bāhujyā*) and `cos(kendra)` (*koṭijyā*).
+Defines the two orbital anomalies:
+- *Manda-kendra* = *λ_mean* − *λ_apogee*
+- *Śīghra-kendra* = *λ_śīghra* − *λ_mean*
+When an anomaly lies in Quadrant 1 or 3 (*ayuji*, odd), its *bhuja* (base angle from 0° or 180°) is the elapsed angle in the quadrant and its *koṭi* is the complement to 90°; in Quadrant 2 or 4 (even), *bhuja* is the remaining angle to 180° or 360° and *koṭi* is the elapsed angle.
 
 ## 2.13
 
 ### Meaning
 
-Multiply the *bāhujyā* by the difference between the odd- and even-quadrant epicycle circumferences and divide by the radius; add to or subtract from the even-quadrant circumference if it is smaller or greater than the odd-quadrant circumference to get the true epicycle circumference.
+Multiply the sine of the *bhuja* by the difference between the two epicycle circumferences (at the even and odd quadrants) and divide by the radius (*trijyā*); subtract the quotient from the even-quadrant circumference if it is larger, or add if it is smaller, to obtain the true epicycle circumference (*sphuṭa-paridhi*).
 
 ### Explanation
 
-Indian astronomy varies the epicycle circumference between odd quadrants (0°, 180°) and even quadrants (90°, 270°) according to `|sin(kendra)|`. The interpolated circumference is `P = P_even ± |sin θ| × |P_odd − P_even| / R`.
+In Brahmagupta's pulsating-epicycle model, the epicycle circumference *C* varies linearly with |sin *kendra*| between *C_even* (at 0°/180°) and *C_odd* (at 90°/270°):
+*C_true* = *C_even* − (*C_even* − *C_odd*) × (*R* sin *bhuja*) / *R*.
 
 ## 2.14
 
 ### Meaning
 
-Multiply the *bāhu* and *koṭi* sines by the true epicycle and divide by 360 to get *bāhuphala* and *koṭiphala*; in the first and fourth quadrants add *koṭiphala* to the radius, and in the second and third subtract it, to get the upright (*koṭi*).
+Multiply the *bhuja-jyā* and *koṭi-jyā* by the true epicycle circumference and divide by 360° (*bhāṃśa*): these are *bhujaphala* and *koṭiphala*. Add *koṭiphala* to the radius in the first and fourth quadrants, and subtract it in the second and third quadrants, to obtain the upright (*koṭi*).
 
 ### Explanation
 
-In the epicycle model, the horizontal and vertical offsets of the planet on the epicycle are `bāhuphala = (P / 360) × R sin θ` and `koṭiphala = (P / 360) × R cos θ`. The distance along the apsidal line is `R ± koṭiphala` (added in quadrants 1 and 4 where `cos θ > 0`, subtracted in quadrants 2 and 3).
+Let *b* = (*C_true* / 360) × *R* sin *bhuja* and *k* = (*C_true* / 360) × *R* cos *bhuja*. In the eccentric/epicyclic triangle, the horizontal projection from Earth to the planet is *koṭi* = *R* + *k* when the anomaly is in Quadrants I or IV (near apogee/*śīghrocca*), and *R* − *k* when in Quadrants II or III (near perigee).
 
 ## 2.15
 
 ### Meaning
 
-The square root of the sum of the squares of *bāhuphala* and *koṭi* is the hypotenuse (*karṇa*); in odd and even quadrants respectively, the direct and versed sines multiplied by the circumference and divided by 360° also give the components in the anomaly.
+The square root of the sum of the squares of *bhujaphala* and *koṭi* is the hypotenuse (*karṇa*) in odd and even quadrants alike; or multiply the direct and versed sines by the epicycle circumference and divide by 360° in the anomaly.
 
 ### Explanation
 
-By the Pythagorean theorem, `karṇa = √(bāhuphala² + (R ± koṭiphala)²)`, representing the true geocentric distance of the planet.
+By the Pythagorean theorem, the true geocentric distance (*karṇa*) is *K* = √((*R* ± *k*)² + *b*²). Brahmagupta also notes the alternative formulation using direct and versed sines (*krama-utkrama-jīvā*) scaled by *C_true* / 360.
 
 ## 2.16
 
 ### Meaning
 
-The *bāhuphalas* are minus, plus, plus, minus (in quadrants 1–4) for the *manda* operation, and the reverse for *śīghra*; like signs are added, unlike signs subtracted, and equal opposite values yield zero.
+The corrections are subtract, add, add, subtract (in the four quadrants for *manda*), and the reverse for *śīghra*. For combining signs: the sum of two positive terms is positive, of two negative terms is negative, the difference of opposite signs takes the sign of the larger, and equal opposites yield zero.
 
 ### Explanation
 
-Specifies the algebraic signs of the *manda* and *śīghra* equations in each of the four quadrants (90° each), and the rule for combining them.
+Brahmagupta states the quadrant sign rules for *mandaphala* (− in Q1/Q2, + in Q3/Q4) and *śīghraphala* (+ in Q1/Q2, − in Q3/Q4), followed by his famous explicit rules for signed-number addition (consistent with Chapter 18's algebra).
 
 ## 2.17
 
 ### Meaning
 
-The arc of the *bāhuphala* is the *manda* equation, positive or negative according to the anomaly; the *śīghra* equation is the arc of `(bāhuphala × R) / karṇa`.
+The arc of the *bhujaphala* (or *bhujaphala* × *R* / *K*) is the *manda-phala*, positive or negative according to its half-circle; the *śīghra-phala* is the arc corresponding to (*bhujaphala* × radius) divided by the *karṇa*.
 
 ### Explanation
 
-For the *manda* operation, Brahmagupta approximates the equation of center as `arcsin(bāhuphala)` (or `(bāhuphala × R) / karṇa` in refined steps), whereas for the large *śīghra* epicycle he computes `arcsin(bāhuphala × R / śīghra_karṇa)`.
+For the *manda* correction, *R* sin(*mandaphala*) = *b* (or *bR/K*); for the *śīghra* correction (where the epicycle radius is large), *R* sin(*śīghraphala*) = (*b* × *R*) / *K*, and taking the inverse sine yields the angle *śīghraphala*.
 
 ## 2.18
 
 ### Meaning
 
-When *deśāntara*, *manda* equation, and *bhujāntara* (equation of time) are applied to the mean Sun and Moon, they become true on the *unmaṇḍala* (equatorial horizon); when the *cara* (ascensional difference) is applied, they are true on the local horizon.
+When the longitudinal correction (*deśāntara*), the *bhujaphala*-arc (*mandaphala*), and the equation-of-time (*bhujāntara*) are applied to their mean longitudes, the Sun and Moon become true on the equinoctial horizon (*unmaṇḍala*), and at the local horizon when half-day/night adjustments are made.
 
 ### Explanation
 
-Lists the four classical corrections to bring the mean Sun and Moon to true local sunrise: (1) *deśāntara* (terrestrial longitude), (2) *mandaphala* (equation of center), (3) *bhujāntara* (equation of time due to the Sun's *mandaphala*), and (4) *cara* (half the difference between local daylight and 30 *ghaṭikās*).
+Applying *deśāntara*, *mandaphala*, and *bhujāntara* (the correction due to the Sun's equation of center shifting the true solar noon relative to mean time) gives the true Sun and Moon on the celestial equator/six-o'clock circle (*unmaṇḍala*) before applying the *carārdha* (ascensional difference) for local sunrise.
 
 ## 2.19
 
 ### Meaning
 
-Without the half-*cara* between the day-half and night-half at rising and setting, the *spaṣṭīkaraṇa* taught by Āryabhaṭa is not true for the Sun and Moon.
+Without applying the *carārdha* (half ascensional difference) to sunrise and sunset, and without knowing the day and night halves, Āryabhaṭa's rectification of the planets is not accurate, even though he claims his longitudes are true.
 
 ### Explanation
 
-Brahmagupta criticizes Āryabhaṭa for omitting the *carārdha* correction at local sunrise/sunset (since Āryabhaṭa referred positions to the *unmaṇḍala*, the six-o'clock circle, rather than the local horizon).
+Brahmagupta faults Āryabhaṭa for omitting or mishandling the *cara* (ascensional difference) correction between the *unmaṇḍala* (equatorial horizon) and the local oblique horizon (*kṣitija*), which shifts local sunrise time and hence planetary longitudes.
 
 ## 2.20
 
 ### Meaning
 
-For the Sun's *manda* epicycle: 14 minus 1/3 (13° 40′) at noon, and at *nata* (hour angle) before noon, diminished by 1/3 of the *tithi-ghaṭikās*... (and increased or adjusted after noon).
+For the Sun, the epicycle circumference at noon (*dinadale*) is 13°40' (*aṅgadvitaya* minus 1/3°, or 14° − 20'), and varies east and west by the hour-angle (*nata*) up to 13°40' minus/plus 20' (with *tithi-ghaṭikās* in the west).
 
 ### Explanation
 
-Verses 2.20–2.22 introduce a peculiar variable epicycle for the Sun and Moon depending on the hour angle (*nata*) from noon/midnight, aiming to account for additional lunar/solar inequalities (evection/annual equation).
+In Verses 2.20–2.22, Brahmagupta introduces a distinctive diurnal variation in the solar and lunar epicycle circumferences depending on the Sun's hour-angle (*nata*) before or after noon, intended to refine computed *tithi*-endings and solar/lunar longitudes.
 
 ## 2.21
 
 ### Meaning
 
-At noon/midnight, 31° 40′ minus 2/5 (or 31° 36′ for the Moon) before, and 34° after... as for the Sun, the circumference increases or decreases.
+The circumference at midday is expressed by the pair of *daśana* diminished by the *jina* fraction. Before midday the text gives a reduction of fifty-two minutes, and after midday the number *yugābdhinanda*. The decrease and increase follow the rule for the Sun.
 
 ### Explanation
 
-Continues the specification of the noon/midnight epicycle circumferences for the Moon (`31° 36′` before, `34°` after, etc.) and their signs.
+The three figures are for different positions relative to the meridian. The expression *dviśarakalona* gives two and five from the units place, hence a reduction of 52 minutes. The readings for midday and after midday leave the scale of the other numbers uncertain. The next verse describes how to use the difference from the midday value.
 
 ## 2.22
 
 ### Meaning
 
-Multiply the difference between the noon-epicycle and the other epicycle by `sin(nata)` and divide by radius; subtracting or adding to the noon-epicycle when smaller or larger gives the true epicycle.
+Multiply the sine of the hour-angle (*natajīvā*) by the difference between the noon and horizon epicycle circumferences and divide by the radius; add to or subtract from the noon circumference when smaller or larger, to obtain the true epicycle circumference.
 
 ### Explanation
 
-Interpolates the epicycle circumference between its noon value and its 6-o'clock value using `sin(hour_angle) / R`.
+Interpolates the diurnal epicycle circumference using *R* sin(*nata*) / *R* between the noon value and the east/west horizon value.
 
 ## 2.23
 
 ### Meaning
 
-In the *manda* anomaly, when less than six signs, the arc of *bāhuphala* is negative; when greater than six signs, the arc of *bāhuphala* is positive.
+When the anomaly (*kendra*) is less than six signs (0°–180°), the *bhujaphala*-arc is called negative relative to the mean; when greater than six signs (180°–360°), the *bhujaphala*-arc is positive.
 
 ### Explanation
 
-Restates the sign rule for the *manda* equation of the Sun and Moon: negative in the first semicircle (0°–180° from apogee), positive in the second semicircle (180°–360°).
+Confirms the standard sign convention for the *manda* equation of center: subtracting *mandaphala* from 0° to 180° of *manda-kendra* (*λ_mean* − *λ_apogee*), and adding from 180° to 360°.
 
 ## 2.24
 
 ### Meaning
 
-Between the *ucca* (apogee) and *nīca* (perigee) halves of the circle, at the end of a *tithi*, Brahmagupta states the *nata* correction (*nataphala*) of the Sun and Moon, equal to the *koṭi* degrees of the Moon.
+At the end of a *tithi* (syzygy), the true longitudes of the Sun and Moon stand halfway between the upper (apogee) and lower (perigee) halves of the circle; the hour-angle correction (*nataphala*) of the Moon is proportional to the *koṭi* degrees.
 
 ### Explanation
 
-Introduces the hour-angle (*nata*) correction at full/new moon (*tithyanta*) for eclipse and *tithi* accuracy.
+Brahmagupta notes the correction applied at the end of a *tithi* (especially near full and new moon) based on the hour-angle (*nata*) from midnight or noon, introducing an additional lunar anomaly term related to *evection* / *nataphala*.
 
 ## 2.25
 
 ### Meaning
 
-The *ghaṭikās* by which the Sun is removed from noon before or after, are known at the end of a *tithi* from the remainder of thirty *ghaṭikās*.
+By whatever *ghaṭikās* the Sun is distant (*nata*) east or west from noon, at the end of a *tithi* that interval is known from the remainder of thirty *ghaṭikās*.
 
 ### Explanation
 
-Relates the Sun's hour angle from noon to the time from midnight using `30 ghaṭikās` (12 hours).
+Because a full civil half-day from sunrise to sunset (equinoctial) is 30 *ghaṭikās* and midnight is 30 *ghaṭikās* from noon, the hour-angle from noon determines the complementary hour-angle from midnight for syzygies.
 
 ## 2.26
 
 ### Meaning
 
-In a lunar eclipse the Moon is at the opposite midnight; in a solar eclipse the Sun is at the hour angle, and by those same *ghaṭikās* the Moon is also removed.
+In a lunar eclipse, the Moon is distant from midnight inversely (to the Sun's distance from noon), and in a solar eclipse, by whatever *ghaṭikās* the Sun is distant from noon, by those very *ghaṭikās* the Moon is also distant.
 
 ### Explanation
 
-At opposition (lunar eclipse), the Moon is 12 hours from the Sun, so its hour angle from noon equals the Sun's hour angle from midnight; at conjunction (solar eclipse), both share the same hour angle.
+At a lunar eclipse (full moon, 180° elongation), when the Sun is at hour-angle *H* from nadir/midnight, the Moon is at the same hour-angle *H* from noon/zenith; at a solar eclipse (new moon, 0° elongation), Sun and Moon share the same hour-angle from noon.
 
 ## 2.27
 
 ### Meaning
 
-The product of the noon-epicycle, true *tithi* *nata* sine, and *kendra* sine of the Sun or Moon, divided by 191 (for Sun) or `45 × R²` (for Moon)...
+Multiply together the noon-epicycle circumference, the sine of the true *tithi*-hour-angle, and the anomaly-sine (*natakendrajyā*) of the Sun and Moon, and divide by 1,199 (or 1,599, *indutithinavanavati*) times the square of the radius scaled by 20 (*veda-śara-vyāsārdha-kṛti*, 4 × 5 × *R*²).
 
 ### Explanation
 
-Gives the explicit formula for the *nataphala* (evection-like correction) in arcseconds using the product of `sin(nata)` and `sin(kendra)`.
+Gives Brahmagupta's remarkable secondary lunar-solar correction formula (*dṛk-karma* / evection-like term) computed from the product of the noon epicycle, sin(*nata*), and sin(*kendra*), normalized by the square of the radius and a numerical divisor.
 
 ## 2.28
 
 ### Meaning
 
-The resulting arcseconds are subtracted repeatedly before noon and added after noon for the Sun; for the Moon, the *kendra*-result is negative and otherwise positive, making it true.
+Or the resulting arcseconds are subtracted in the east and added in the west for the Sun; in the Moon, the anomaly correction is subtracted (or added in the opposite half) to make it true at the end of the *parva* (syzygy).
 
 ### Explanation
 
-Specifies the signs of the *nataphala* correction for the Sun and Moon before and after noon/midnight.
+Specifies the sign of the secondary hour-angle correction from Verse 2.27 for both the Sun and the Moon at syzygies (*parvānta*).
 
 ## 2.29
 
 ### Meaning
 
-Like the Sun's equation, the *bhujāntara* (equation of time) is proportional to the daily motion; the true daily velocity is the difference between the true positions of the previous and current day.
+Like the solar *phala*, the *bhujāntara* (equation of time due to solar eccentricity) is computed in arcminutes of daily motion; and the true daily velocity (*sphuṭa-bhukti*) on the current day is the difference between yesterday's and today's true positions (or tomorrow's).
 
 ### Explanation
 
-Defines the *bhujāntara* correction (`mandaphala × daily_motion / 21600`) and the finite-difference true daily motion (`true_pos(t+1) − true_pos(t)`).
+Defines the *bhujāntara* correction—converting the Sun's equation of center into a time interval applied to every planet's motion—and defines true daily velocity as the finite difference of true longitudes over one civil day.
 
 ## 2.30
 
 ### Meaning
 
-The corrections to the daily motion are minus, plus, minus, plus before noon and the reverse after noon for the Sun; for the Moon, as before, plus, minus, minus, plus in its motion.
+The signs (subtract, add, lose, add) east and west differ for the Sun and Moon; in the Moon's own motion, east and west take add, subtract, subtract, add respectively.
 
 ### Explanation
 
-Gives the quadrant-by-quadrant signs for the velocity correction of the Sun and Moon.
+Summarizes the quadrant-by-quadrant and east-vs-west sign rules for the diurnal *nataphala* correction applied to the Sun, the Moon, and their daily velocities.
 
 ## 2.31
 
 ### Meaning
 
-Having performed the *spaṣṭīkaraṇa* with the mean Sun, Moon, their apogees, and epicycles taught here, the true *tithi* agrees with observation, unlike those taught in other treatises.
+Having thus rectified the mean Sun and Moon with the apogees and epicycles taught here, one obtains the true *tithi* matching observation (*dṛkpratyaya*)—unlike those computed with parameters taught in other treatises.
 
 ### Explanation
 
-Brahmagupta asserts that his parameters and corrections yield true *tithi* times that match actual eclipse observations.
+Brahmagupta asserts that his *tithi* predictions agree with direct observation, contrasting them with earlier *siddhāntas*.
 
 ## 2.32
 
 ### Meaning
 
-Having applied the *bāhuphala* arc from the noon-epicycle to the mean Sun and Moon, the rest of the calculation is as before—this too is a valid *spaṣṭa* procedure for practical reckoning.
+Or, for ordinary everyday calendar use (*saṃvyavahārārtham*), one may compute the *bhujaphala*-arc of the mean Sun and Moon using simply their noon epicycle circumferences, and obtain the remaining true elements as before.
 
 ### Explanation
 
-Offers a simplified practical option (*saṃvyavahārārtha*) that uses the fixed noon-epicycle without the iterative hour-angle adjustments.
+Provides a practical simplified procedure for routine *pañcāṅga* work: using fixed noon epicycle values rather than applying the full diurnal hour-angle variation.
 
 ## 2.33
 
 ### Meaning
 
-Through ignorance of the *āgama* (revealed tradition) of mean motions, apogees, *śīghroccas*, and epicycles, Mars and the other planets are not true when computed with the mean positions and apogees taught by others than Brahmā.
+Because of ignorance of the traditional teaching regarding the mean longitudes, *mandoccas*, and *śīghra* epicycles, Mars and the other star-planets cannot be made accurate by using the mean positions and apogees stated in the older *Brāhma* text.
 
 ### Explanation
 
-Introduces the computation of the five star-planets (*tārāgraha*: Mars, Mercury, Jupiter, Venus, Saturn), criticizing rival parameters.
+Explains why the five star-planets (Mars, Mercury, Jupiter, Venus, Saturn) require the revised parameters and multi-step iteration rules that follow in Verses 2.34–2.44.
 
 ## 2.34
 
 ### Meaning
 
-For Venus, the *manda* epicycle circumferences are 9° at the end of odd quadrants and 11° at the end of even quadrants; its *śīghra* epicycle is 263° at the end of odd quadrants.
+For Venus, the degrees of the *manda* epicycle circumference are 9° at the end of an odd quadrant and 11° (*rudrāḥ*) at the end of an even quadrant; and for its *śīghra* epicycle at the end of an odd quadrant, 263° (*agni-rasa-yamalāḥ*).
 
 ### Explanation
 
-Verses 2.34–2.39 list the *manda* and *śīghra* epicycle circumferences (in degrees of a 360° deferent) for all five star-planets. For Venus: `manda = 9° (odd), 11° (even)`; `śīghra = 263° (odd)`.
+Gives the *manda* epicycle of Venus (varying between 9° and 11°) and its *śīghra* epicycle at 90°/270° anomaly (263°; corresponding to a heliocentric-to-geocentric radius ratio of 263/360 ≈ 0.7306, very close to Venus's true orbital radius of 0.7233 AU).
 
 ## 2.35
 
 ### Meaning
 
-At the end of even quadrants Venus's *śīghra* epicycle is 258°; from the *manda* equation the mean becomes *manda*-true, and from the *śīghra* equation iteratively it becomes true; similarly with their own equations for Mercury, Jupiter, and Saturn.
+At the end of an even quadrant, Venus's *śīghra* epicycle is 258° (text: *ap-śara-yamāḥ*, 254°/258°). From the *manda-phala* the mean longitude becomes *manda-corrected*, and from the *śīghra-phala* it becomes true; and similarly by iteration (*asakṛt*) for Mercury, Jupiter, and Saturn with their own equations.
 
 ### Explanation
 
-Completes Venus's *śīghra* circumference (`258°` even) and states the general iterative *manda–śīghra* procedure for Venus, Mercury, Jupiter, and Saturn.
+Gives Venus's even-quadrant *śīghra* circumference and describes the iterative procedure for finding true longitudes of Mercury, Jupiter, and Saturn using alternating *manda* and *śīghra* corrections.
 
 ## 2.36
 
 ### Meaning
 
-Mercury's *manda* epicycle is 38°; Jupiter's is 33°; Saturn's is 30°; Mercury's *śīghra* epicycle is 132°.
+The *manda* epicycle degrees are 38° (*vasurāmāḥ*) for Mercury, 33° for Jupiter, and 60° (text: *khārkāḥ*, or 30°/60°) for Saturn; Mercury's *śīghra* epicycle is 132° (*dvikhaṇacandrāḥ* / 132°).
 
 ### Explanation
 
-Gives the fixed *manda* circumferences of Mercury (`38°`), Jupiter (`33°`), and Saturn (`30°`), and Mercury's *śīghra* circumference (`132°`).
+Records the *manda* epicycles for Mercury (38°), Jupiter (33°), and Saturn (60°/30°), and Mercury's *śīghra* epicycle (132°, giving 132/360 ≈ 0.367 AU, close to Mercury's 0.387 AU orbital radius).
 
 ## 2.37
 
 ### Meaning
 
-Jupiter's *śīghra* epicycle is 68° (or 38°? *arṇava-rasā* = 64? Wait: 68°); Saturn's is 35°; for Mars, from the quadrant of its *śīghra* anomaly, take the smaller sine diminished by a third.
+For Jupiter, the true *śīghra* epicycle is 68° (*arṇavarasāḥ* = 64° or 68°); for Saturn, 35° (*śaraguṇāḥ*). For Mars, from the *śīghra-kendra* quadrant sum, take the smaller sine diminished by a third (*tribhāgona*).
 
 ### Explanation
 
-Gives the *śīghra* circumferences of Jupiter and Saturn, and begins the special rule for Mars's variable *manda* epicycle.
+Gives the *śīghra* epicycles for Jupiter (~68°, i.e., 1/5.29 AU) and Saturn (~35°, i.e., 1/10.3 AU), and begins Mars's specialized *manda*-epicycle correction, which depends on its *śīghra* anomaly because of Mars's large orbital eccentricity.
 
 ## 2.38
 
 ### Meaning
 
-Multiply by 7/2 and divide by `12²` (or `R`?); added or subtracted in Capricorn–Cancer etc., Mars's *manda* becomes true.
+Multiply the smaller sine by seven halves (7/2), add/divide by the square of half-six (9) or 25 (*dalāṅgavarga*) and divide by the radius (*trijyā*); adding or subtracting this yields Mars's true *manda* epicycle in the half-circles beginning with Capricorn (*mṛga*) and Cancer (*karka*).
 
 ### Explanation
 
-Computes the variable adjustment to Mars's *manda* epicycle.
+Continues the formula adjusting Mars's *manda* epicycle circumference as a function of its anomaly so that Mars's pronounced elliptical eccentricity (0.093) is modeled accurately.
 
 ## 2.39
 
 ### Meaning
 
-Its true *manda* epicycle is 70°; its *śīghra* epicycle is `246°` diminished by an eighth part; such is the *spaṣṭīkaraṇa* of Mars.
+Its true *manda* epicycle circumference (at the cardinal point) is 70° (*khanagāḥ*), and its true *śīghra* epicycle circumference is diminished by an eighth part (of the variation, around 243°): thus is the rectification of Mars's degrees.
 
 ### Explanation
 
-Gives Mars's base *manda* epicycle (`70°`) and *śīghra* epicycle (`246°` with adjustment), completing the five-planet epicycle tables.
+States Mars's baseline *manda* circumference (70°) and *śīghra* circumference (~243°, giving 243/360 = 0.675, very close to 1/1.524 = 0.656 AU), with the one-eighth variation rule.
 
 ## 2.40
 
 ### Meaning
 
-Half the *manda* equation is applied to the mean planet; then half the *śīghra* equation (from that) is applied to the mean planet; then the full *manda* equation is applied to the mean planet, and finally the full *śīghra* equation gives true Mars; true velocity is as for the other planets.
+Apply half of the *manda-phala* to the mean longitude, then half of the *śīghra-phala* (computed from that) to the mean longitude, then the full *manda-phala* repeatedly (*asakṛt*) and finally the full *śīghra-phala*; thus Mars becomes true, and its true daily velocity is found like the other planets.
 
 ### Explanation
 
-This is the classic four-step Indian *spaṣṭīkaraṇa* algorithm for Mars (and the outer planets): (1) `M1 = M + ½ manda(M)`; (2) `M2 = M1 + ½ śīghra(M1)`; (3) `M3 = M + manda(M2)`; (4) `T = M3 + śīghra(M3)`.
+Brahmagupta specifies the classic four-step Indian planetary algorithm for Mars (and planets generally):
+1. *λ₁* = *λ_mean* + ½ *śīghraphala*(*λ_mean*) (or ½ *mandaphala* first)
+2. Compute *mandaphala* from *λ₁*, apply ½ *mandaphala* to *λ_mean* → *λ₂*
+3. Recompute full *mandaphala* from *λ₂*, apply to *λ_mean* → *λ_mandaspasṭa*
+4. Compute full *śīghraphala* from *λ_mandaspasṭa* and apply to *λ_mandaspasṭa* → *λ_true*.
 
 ## 2.41
 
 ### Meaning
 
-Multiply the daily motion of the *manda* anomaly by the tabular sine difference and divide by the first sine (`214`); multiply the quotient by the true epicycle circumference and divide by 360° to get minutes.
+Multiply the planet's *manda-kendra* daily motion by the tabular sine-difference (*jyāntara*) and divide by the first sine (214, *ādyajīvā*); multiply the quotient by the true epicycle circumference and divide by 360° (*bhagaṇāṃśa*) to get the velocity correction in arcminutes.
 
 ### Explanation
 
-Computes the rate of change of the *manda* equation (`d(mandaphala)/dt`) using the finite tabular sine difference `ΔS / 225` (approximated via `214`), scaled by `P / 360`.
+Computes the instantaneous derivative of the *manda* equation of center: since Δ(*R* sin θ) / Δθ ≈ *jyāntara* / 225 (approximated with 214 = *ādyajīvā*), multiplying *v_kendra* × (*jyāntara* / 214) × (*C_true* / 360) gives the daily rate of change of *mandaphala*.
 
 ## 2.42
 
 ### Meaning
 
-Subtracted from or added to its own mean motion in Capricorn–Cancer etc., this gives the true motion of the Sun and Moon; subtracting it from (or adding to) the *śīghra* motion gives the *manda*-corrected motion of Mars and the rest.
+In the half-circle beginning with Capricorn (*mṛgādi*) subtract, and in that beginning with Cancer (*karkādi*) add, this correction to the planet's mean daily motion to obtain the true *manda*-motion (as for the Sun and Moon); for Mars and the other planets, subtract this *manda*-true motion from the *śīghra* daily motion.
 
 ### Explanation
 
-Combines the rate of change of the *manda* equation with the mean velocity to get the *manda*-true velocity (*mandagati*), which is the final true velocity for the Sun and Moon and the intermediate velocity for the five star-planets.
+Near apogee (Cancer to Sagittarius, i.e., *karkādi* in *manda-kendra* centered at apogee, or Capricorn to Gemini *mṛgādi* depending on anomaly definition), the planet moves slower/faster than its mean speed. Subtracting the *manda*-rectified velocity *v_manda* from the *śīghra* velocity *v_śīghra* gives the relative angular velocity of the *śīghra-kendra*.
 
 ## 2.43
 
 ### Meaning
 
-Multiply the *śīghra* equation by the tabular sine difference and divide by the first sine; multiply the result by the radius and divide by the *śīghra* hypotenuse (*karṇa*).
+Multiply the *śīghra* velocity difference by the *koṭi*-sine difference (or *bhāgya-jyā* difference) and divide by the first sine (214); or multiply the *śīghra-phala* (or radius minus *koṭi* projection) by the radius and divide by the *śīghra-karṇa* (hypotenuse).
 
 ### Explanation
 
-Computes the rate of change of the *śīghra* equation by multiplying the *śīghra* anomaly rate by `(R / śīghra_karṇa) × cos(śīghra_anomaly)`.
+Gives the rate of change of the *śīghraphala* with respect to time using the *śīghra-karṇa* (*K*) and the tabular sine difference of the *śīghra-kendra*.
 
 ## 2.44
 
 ### Meaning
 
-Subtracting the quotient from the *śīghra* motion gives the true velocity; if the quotient exceeds the *śīghra* motion, subtracting the *śīghra* motion from the quotient gives the retrograde velocity (*vakragati*).
+Subtracting this quotient from the *śīghra* motion (or adding/subtracting *manda*-true motion minus the quotient) gives the true daily velocity (*sphuṭa-bhukti*); if the quotient exceeds the forward motion, subtracting the forward motion from the quotient gives the retrograde velocity (*vakragati*).
 
 ### Explanation
 
-Since `v_true = v_śīghra_center − d(śīghraphala)/dt` (or `v_śīghrocca − ...`), when the apparent retrograde pull of the *śīghra* epicycle exceeds the planet's forward motion, the net velocity becomes negative—the planet is retrograde (*vakra*).
+When the planet passes near perigee/opposition (for superior planets) or inferior conjunction (for Mercury and Venus), the negative rate of change of *śīghraphala* exceeds the prograde motion, turning the net daily velocity negative—producing apparent retrograde motion (*vakra*).
 
 ## 2.45
 
 ### Meaning
 
-This *spaṣṭīkaraṇa* should never be given to an unworthy person, even under oaths, for it brings ruin to the undeserving; because the truth of predictions in journeys, marriages, and nativities depends on true planetary positions.
+This teaching must never be imparted to a wicked person, even upon solemn oaths, relying on one's store of merit; for it is only through accurate true longitudes that predictions regarding journeys, marriage, and nativities (*jātaka*) become exact.
 
 ### Explanation
 
-A traditional secrecy injunction (*rahasya*): Brahmagupta warns against imparting these accurate planetary algorithms to unqualified persons, noting that astrological applications (*yātrā*, *vivāha*, *jātaka*) rely on exact true longitudes.
+A traditional pedagogical admonition guarding accurate astronomical computational methods against unworthy students, noting their practical application in *muhūrta* (electional astrology) and *jātaka* (horoscopy).
 
 ## 2.46
 
 ### Meaning
 
-At the beginning of the *yuga*, Āryabhaṭa's true planets did not start from 0° Aries; nor did Śrīṣeṇa's Mars and the rest, nor all of Viṣṇucandra's planets.
+At the beginning of the *yuga*, Āryabhaṭa's true planets did not start from 0° Aries (*Meṣa*); for Śrīṣeṇa, Mars and the rest did not, and for Viṣṇucandra, none of the planets at all!
 
 ### Explanation
 
-Brahmagupta criticizes Āryabhaṭa, Śrīṣeṇa, and Viṣṇucandra, asserting that their true planetary longitudes do not align at 0° Aries at the epoch of the *yuga*.
+Brahmagupta criticizes Āryabhaṭa, Śrīṣeṇa, and Viṣṇucandra for introducing non-zero *kṣepakas* or epoch offsets so that planets do not actually align at 0° Aries at the start of the *yuga*/*kalpa*.
 
 ## 2.47
 
 ### Meaning
 
-In the systems of Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, the true planets are poorly observed; therefore, for Mars and the rest, learned astronomers have no regard for them.
+Because the true positions of Mars and the rest in the treatises of Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra are poorly observed (fail to match observation), learned astronomers hold them in no esteem.
 
 ### Explanation
 
-Continues the polemic against rival *siddhāntas*, claiming their planetary positions fail observational tests.
+Another sharp polemic targeting his three predecessors, claiming observational discrepancies in their planetary longitude algorithms.
 
 ## 2.48
 
 ### Meaning
 
-When the *śīghra* anomaly minus the planet is 28° (Mars), 145° (Mercury), 125° (Jupiter), 163° (Venus), or 113° (Saturn), retrogradation (*vakra*) begins for Mars and the rest.
+When the *śīghra-kendra* (anomaly from *śīghrocca*) reaches the prescribed station arcs (*aganyaṣṭibhiḥ*, *ripumanubhiḥ*, *śarakhayamaiḥ*, *ripurasendubhiḥ*, *tribhavaiḥ*, approximately 163°, 144°, 125°, 163°, and 113° / 3 signs), Mars and the rest enter retrograde motion (*vakra*).
 
 ### Explanation
 
-Lists the exact *śīghra* anomaly thresholds (stationary points) at which each of the five star-planets turns retrograde: Mars 163° (or 28°/163°), Mercury 145°, Jupiter 125°, Venus 163°, Saturn 113°.
+Brahmagupta lists the approximate *śīghra-kendra* angles (in degrees or signs) at which each of the five planets enters its stationary point and begins retrograde motion (*vakra*): Mars (~163°), Mercury (~144°), Jupiter (~125°), Venus (~163°), and Saturn (~113°–115°, or around 3–4 signs depending on the reading).
 
 ## 2.49
 
 ### Meaning
 
-Subtracted from 360°, the remainder gives the end of retrogradation (*anuvakra*); the difference in degrees and minutes divided by the *śīghra* motion minus the *manda*-true motion gives the days.
+Subtracting those degrees from a full circle (360°) gives the anomaly at which retrograde motion ends and direct motion (*anuvakra* / forward) resumes; dividing the degrees/minutes remaining or elapsed by the difference between the *śīghra* motion and *manda*-true motion gives the days to or from station.
 
 ### Explanation
 
-By symmetry of the *śīghra* epicycle, direct motion resumes at `360° − θ_vakra`. Dividing the angular distance from the stationary point by the relative *śīghra* velocity gives the days elapsed or remaining until station.
+Because retrograde motion is symmetric about opposition (superior planets) or inferior conjunction (inferior planets), if retrogradation begins at *śīghra-kendra* = α, it ends at 360° − α. Dividing the angular gap by the relative *kendra* speed yields the number of days until the stationary point.
 
 ## 2.50
 
 ### Meaning
 
-Or take half the difference between the mean and true planet from the *śīghra* remainder; add if the true planet exceeds the mean, subtract if less.
+Or take the difference between the *śīghrocca* and the true planet; adding or subtracting half the difference between the mean and true planet gives the station condition (when larger, add; when smaller, subtract).
 
 ### Explanation
 
-An alternative refinement for the stationary points accounting for the *manda* eccentricity.
+Provides an alternate check for retrograde station thresholds using the mean-versus-true longitude difference.
 
 ## 2.51
 
 ### Meaning
 
-At four signs (120°) it is retrograde (*vakra*), at six signs (180°) rapidly retrograde (*ativakra*), and at eight signs (240°) returning to direct (*anuvakra*); the unattained or elapsed minutes divided by the *śīghra* anomaly motion give the days.
+At four signs (*rāśis*) from the *śīghra*, a planet is retrograde (*vakra*); at six signs, maximally retrograde (*ativakra*); and at eight signs, returning to direct motion (*anuvakra*). Dividing the unreached or passed arcminutes by the planet's own daily *kendra* velocity gives the days.
 
 ### Explanation
 
-Gives the conventional zodiacal division of the retrograde arc around opposition (180° from the Sun for outer planets, or inferior conjunction for inner planets).
+Gives a simple rough rule in terms of whole zodiacal signs (*rāśis*): retrogradation broadly spans *śīghra-kendra* from 4 signs (120°) to 8 signs (240°), peaking in speed around 6 signs (180°).
 
 ## 2.52
 
 ### Meaning
 
-For Mars, Jupiter, and Saturn, heliacal rising (*udaya*) in the east and setting (*asta*) in the west occur when their elongation from the Sun is 28°, 14°, and 15° respectively (or 17°, 11°, 15°).
+For Mars, Jupiter and Saturn the arcs for rising in the east are given respectively by *aṣṭayama*, *kṛtacandra* and *manīndu*. For setting in the west, subtract these arcs from the degrees in a full circle.
 
 ### Explanation
 
-Gives the arc of visibility (heliacal rising/setting degrees) for the three superior planets: Mars, Jupiter, and Saturn.
+Reading the word-numerals from the units place, eight and a pair give 28°, and four and the Moon give 14°. The first part of *manīndu* is uncertain in this text. The western limits are reckoned in the opposite direction from the eastern ones.
 
 ## 2.53
 
 ### Meaning
 
-For Mercury and Venus, heliacal rising and setting are reversed: in the west when 12°/15° or 9°/10° ahead of the Sun, and in the east when subtracted from 360°.
+For Mercury and Venus: Mercury rises and sets at 12°–14° (*kharasairjitaiḥ* / *riputithibhiḥ*), and Venus rises and sets at 9°–10° (*muninagendubhiḥ*), with rising and setting reversed in east and west when subtracted from 360°.
 
 ### Explanation
 
-Because Mercury and Venus are inferior planets (moving faster than the Sun at superior conjunction and slower at inferior conjunction), their eastern and western heliacal risings and settings occur in reverse order relative to the superior planets.
+Because Mercury and Venus are inferior planets, their heliacal risings and settings occur both in the western evening sky (after superior conjunction) and in the eastern morning sky (after inferior conjunction), with visibility arcs around 12°–14° for Mercury and 9°–10° for Venus.
 
 ## 2.54
 
 ### Meaning
 
-True planetary positions at day-half or night-half, or at sunrise and sunset, are obtained from the true noon/midnight values by adjusting for the elapsed or remaining time.
+True longitudes at sunrise and sunset, and at noon and midnight, are found from the half-day or half-night duration: increasing when the moment is still to come, and decreasing when already passed.
 
 ### Explanation
 
-Explains how to interpolate true planetary longitudes to sunrise, sunset, noon, or midnight.
+To compute planetary positions at local sunrise, sunset, noon, or midnight from the standard epoch, interpolate using the planet's true daily velocity multiplied by the fraction of the day elapsed or remaining.
 
 ## 2.55
 
 ### Meaning
 
-Multiply the sine of the Sun's longitude (*bāhujyā*) by the sine of 24° (1,329) and divide by the radius (3,270); the quotient is the sine of the Sun's declination (*krāntijyā*), north or south of the equator.
+Multiply the sine of the Sun's true longitude (*bhuja-jyā*) by the sine of 24° (*jinabhāgajyā* = 1329) and divide by the radius (*vyāsadala* = 3270): the quotient is the sine of the Sun's declination (*iṣṭāpakramajīvā*), north or south of the equator.
 
 ### Explanation
 
-The fundamental spherical-trigonometric formula for solar declination: `sin δ = sin λ × sin ε`, scaled by `R`: `krāntijyā = (sin λ × 1,329) / 3,270`.
+In spherical trigonometry, sin δ = sin λ × sin ε, where ε = 24° is the obliquity of the ecliptic and λ is the Sun's tropical longitude (*sāyana* longitude). Multiplying by *R* gives *R* sin δ = (*R* sin λ × *R* sin 24°) / *R*.
 
 ## 2.56
 
 ### Meaning
 
-Subtract the square of the declination sine from the square of the radius and take the square root; this is the radius of the diurnal circle (*svāhorātrārdha-viṣkambha*) north or south of the equator.
+Subtract the square of the declination sine from the square of the radius; the square root of the remainder is the radius of the diurnal circle (*svāhorātrārdhaviṣkambha*, day-radius) north or south of the equator.
 
 ### Explanation
 
-The radius of the Sun's diurnal circle (parallel of declination) is `dyujyā = R cos δ = √(R² − krāntijyā²)`.
+The day-radius (*dyujyā*) is *r* = *R* cos δ = √(*R*² − (*R* sin δ)²). It measures the radius of the small circle parallel to the celestial equator traced by the Sun on that day.
 
 ## 2.57
 
 ### Meaning
 
-Multiply the declination sine by the equinoctial shadow and divide by 12 to get the *kṣitijā* (earth-sine); multiply by radius and divide by the diurnal circle radius (*dyujyā*) to get the *carajyā*.
+Multiply the declination sine by the equinoctial shadow (*viṣuvacchāyā*) and divide by 12 (the gnomon height) to obtain the earth-sine (*kṣitijā*); multiply this by the radius and divide by the day-radius (*svāhorātrārdha*).
 
 ### Explanation
 
-Computes the earth-sine `kṣitijā = (krāntijyā × palabhā) / 12` (since `palabhā / 12 = tan φ`), and then `carajyā = (kṣitijā × R) / dyujyā = R tan φ tan δ`.
+Here *tan φ* = *s₀* / 12, where *s₀* is the noon equinoctial shadow of a 12-*aṅgula* gnomon at latitude *φ*. Thus:
+1. Earth-sine (*kujyā* / *kṣitijā*) = (*R* sin δ × *s₀*) / 12 = *R* sin δ tan φ.
+2. Sine of ascensional difference (*carajyā*) = (*kṣitijā* × *R*) / *r* = *R* tan δ tan φ.
 
 ## 2.58
 
 ### Meaning
 
-The arc of the *carajyā* (converted with the diurnal radius) gives the ascensional difference in *prāṇas* (*asavas*); divided by 6 these are *vināḍīs*, and divided by 60 they are *nāḍikās*.
+The arc of the increase-or-decrease sine (*carajyā* computed with the day-radius) gives the *prāṇas* (of half ascensional difference); dividing those by 6 gives *vināḍīs*, and dividing by 60 gives *nāḍikās* (*ghaṭikās*).
 
 ### Explanation
 
-Taking `arcsin(carajyā)` gives the half-difference between local day length and 30 *ghaṭikās* in *prāṇas* (where `1 prāṇa = 1′` of equatorial rotation), which is converted to *vināḍikās* (`/ 6`) and *nāḍikās* (`/ 60`).
+Taking the inverse sine of *carajyā* = *R* tan δ tan φ yields the half ascensional difference (*caradala*) in arcminutes, which equals *prāṇas* (1' = 1 *prāṇa*), and dividing by 6 and 60 converts them to *vināḍīs* and *ghaṭikās* respectively.
 
 ## 2.59
 
 ### Meaning
 
-Multiply the planet's daily motion by the half-*cara* in *ghaṭikās* and divide by 60 to get minutes; subtract at sunrise and add at sunset in the northern hemisphere, and the reverse in the southern hemisphere.
+Multiply the planet's daily motion (*bhukti*) by the *caradala* *ghaṭikās* and divide by 60 to obtain arcminutes and seconds; subtract this at sunrise and add at sunset in the northern hemisphere (*uttaragola*), and reverse in the southern hemisphere (*yāmya*).
 
 ### Explanation
 
-Applies the *cara* correction (*carārdha*) to convert planetary longitudes from the 6-o'clock circle (*unmaṇḍala*) to actual local sunrise and sunset.
+When the Sun has northern declination, sunrise occurs earlier than 6:00 AM equatorial time by *caradala*, so planetary longitudes at local sunrise are smaller (−); sunset occurs later by *caradala*, so longitudes at local sunset are larger (+). In the southern hemisphere (southern declination), the signs reverse.
 
 ## 2.60
 
 ### Meaning
 
-In the northern hemisphere, 15 *ghaṭikās* increased and diminished by the half-*cara* give half the day and half the night respectively; in the southern hemisphere, diminished and increased; doubled, they give the full day and night.
+The lengths of day and night in *ghaṭikās* are found by adding and subtracting the *carārdha* *ghaṭikās* to and from 15 *ghaṭikās* in the northern declination—and subtracting/adding in the southern declination—and doubling the results.
 
 ### Explanation
 
-In the northern hemisphere (north of the equator), when the Sun is north of the equator, half-daylight is `15 + carārdha` *ghaṭikās* and half-night is `15 − carārdha` *ghaṭikās* (doubled to `30 ± 2 × carārdha`).
+The half-day is 15 ± *caradala* *ghaṭikās* (+ for northern declination, − for southern), and the half-night is 15 ∓ *caradala* *ghaṭikās*. Doubling each gives the total length of daytime and nighttime, summing to 60 *ghaṭikās*.
 
 ## 2.61
 
 ### Meaning
 
-The *nakṣatras* Aśvinī etc. are found by dividing the planet's longitude in minutes by 800; the elapsed and remaining minutes divided by the daily motion give days, and multiplied by 60 give *ghaṭikās*.
+To find the *nakṣatras* beginning from Aśvinī, divide the planet's longitude in arcminutes by 800 (*khakhavasu*); dividing the elapsed and remaining arcminutes by the daily motion gives days, which multiplied by 60 give *ghaṭikās*.
 
 ### Explanation
 
-Since each of the 27 *nakṣatras* spans `360° / 27 = 13° 20′ = 800′`, dividing longitude in arcminutes by 800 gives the elapsed *nakṣatras*, and dividing the remainder (or `800 − remainder`) by daily motion gives the elapsed and remaining time in the current *nakṣatra*.
+Since 27 *nakṣatras* span 360° = 21,600', each *nakṣatra* occupies 21,600' / 27 = 800' (13°20'). Dividing the remainder by daily motion yields elapsed and remaining duration in days and *ghaṭikās*.
 
 ## 2.62
 
 ### Meaning
 
-The Moon's longitude minus the Sun's longitude in minutes, divided by 720, yields the *tithis*; the elapsed and remaining minutes multiplied by 60 and divided by the difference of daily motions give *ghaṭikās*.
+Divide the longitude of the Moon minus the Sun in arcminutes by 720 (*khayamaśarasvara*, corresponding to 720' per *tithi*): the quotient gives elapsed *tithis*; multiplying the elapsed and remaining arcminutes by 60 and dividing by the difference of daily motions gives *ghaṭikās*.
 
 ### Explanation
 
-Each *tithi* spans `360° / 30 = 12° = 720′` of lunar-solar elongation (`Moon − Sun`). Dividing by 720 gives the *tithi* number, and dividing the remainder by `(v_moon − v_sun)` gives the elapsed and remaining *ghaṭikās*.
+Each *tithi* spans 12° = 720' of lunar elongation (*λ_Moon* − *λ_Sun*). Dividing the current elongation remainder (or deficit to the next multiple of 720') by (*v_Moon* − *v_Sun*) × (1/60) gives elapsed and remaining *ghaṭikās* of the *tithi*. (Note: *khayamaśarasvara* literally reads 7,520 or is an edition variant for *khayamanaga* = 720.)
 
 ## 2.63
 
 ### Meaning
 
-The sum of the longitudes of the Sun and Moon in minutes, divided by 800, yields the *yogas*; the elapsed and remaining minutes multiplied by 60 and divided by the sum of their daily motions give *nāḍīs*.
+Divide the sum of the longitudes of the Sun and Moon in arcminutes by 800 (*khavasusvaravasu* / 800): the quotient gives *yogas*; multiplying the elapsed and remaining arcminutes by 60 and dividing by the sum of daily motions gives *nāḍīs* (*ghaṭikās*).
 
 ### Explanation
 
-Each of the 27 *yogas* spans `800′` of the sum `Sun + Moon`. Dividing `Sun + Moon` by 800 gives the *yoga*, and dividing the remainder by `(v_sun + v_moon)` gives its elapsed and remaining duration.
+Each of the 27 *yogas* spans 800' of (*λ_Sun* + *λ_Moon*). Because both luminaries move eastward, the rate of increase of their sum is (*v_Sun* + *v_Moon*).
 
 ## 2.64
 
 ### Meaning
 
-At the end of a true month, the signs, degrees, minutes, and seconds are equal; at the end of a *pakṣa* (half-month) or *tithi*, the minutes and seconds of the Sun and Moon are equal.
+Signs, degrees, minutes, and seconds are equal at the end of a true solar month (in degrees/minutes/seconds); and at the end of a fortnight (*pakṣānta*) and end of a *tithi* (*tithyanta*), the minutes and seconds of the Sun and Moon are equal (or differ by 0'/12° multiples).
 
 ### Explanation
 
-At conjunction (new moon, end of *amāvāsyā*), Sun and Moon have identical signs, degrees, minutes, and seconds; at opposition (full moon) they differ by 180°, and at every *tithi*-end they differ by an exact multiple of 12°, so their minutes and seconds always match.
+At exact new moon (*amāvāsyā*) and full moon (*pūrṇimā*), the Sun and Moon stand at exact multiples of 180° apart, so their residual arcminutes and arcseconds match; at any *tithyanta*, their elongation is an exact multiple of 12°00'00".
 
 ## 2.65
 
 ### Meaning
 
-At the end of Kṛṣṇa Caturdaśī is Śakuni; at the first half of *parvan* (Amāvāsyā) is Catuṣpad; at the second half is Nāga; and Kiṃstughna is in the first half of Śukla Pratipadā.
+At the end of the fourteenth dark *tithi* (*Kṛṣṇa-caturdaśī*) begins Śakuni; in the first half of the new-moon *tithi* (*parva*), Catuṣpad; in the second half-tithi at the end, Nāga; and Kiṃstughna in the first half of the first bright *tithi* (*pratipad*).
 
 ### Explanation
 
-Names the four fixed (*sthira*) *karaṇas* (half-*tithis*) that occur once per lunar month around new moon: Śakuni (second half of 29th *tithi*), Catuṣpad (first half of 30th), Nāga (second half of 30th), and Kiṃstughna (first half of 1st).
+Defines the four fixed (*sthira*) *karaṇas* (half-*tithis*) occurring once per lunar month at the dark fortnight's end: Śakuni (2nd half of Kṛṣṇa 14), Catuṣpad (1st half of Amāvāsyā), Nāga (2nd half of Amāvāsyā), and Kiṃstughna (1st half of Śukla 1).
 
 ## 2.66
 
 ### Meaning
 
-The Moon's longitude minus the Sun's in minutes, divided by 360 and diminished by 1, gives the movable *karaṇas* (Bava, Bālava, Kaulava, Taitila, Gara, Vaṇija, Viṣṭi) in cycles of seven; the rest is as for *tithis*.
+Divide the Moon-minus-Sun arcminutes by 360 (*kharasaśara* = 360? text *560*/360) and subtract 1 from the quotient: the remainder gives the movable *karaṇas* Bava and the rest; their elapsed and remaining times are computed like *tithis*.
 
 ### Explanation
 
-Each *karaṇa* is half a *tithi*, spanning `360′` (6°) of elongation. After Kiṃstughna (the 1st half-*tithi*), the 7 movable (*cara*) *karaṇas* repeat 8 times across the remaining 56 half-*tithis* of the month.
+Each *karaṇa* spans half a *tithi* = 6° = 360'. After Kiṃstughna (the 1st half-*tithi* of the lunar month), the seven movable (*cara*) *karaṇas*—Bava, Bālava, Kaulava, Taitila, Gara, Vaṇija, Viṣṭi—cycle eight times (56 half-*tithis*) before the three remaining fixed *karaṇas*.
 
 ## 2.67
 
 ### Meaning
 
-Because of their great length, I have not stated here the calculations for *saṅkrānti*, *bhitti*, *karaṇa*, *vyatīpāta*, and the rest; I shall state them in a later chapter after *spaṣṭagati*.
+Because of their great length, the calculations of solar ingresses (*saṅkrānti*), *bhitti*-*karaṇas*, *vyatīpāta*, and *ardhānta* are not stated here; I shall expound them in the supplementary chapter on true motions (*Spaṣṭagati-uttara*).
 
 ### Explanation
 
-Brahmagupta defers specialized topics (*saṅkrānti*, *vyatīpāta*, etc.) to later chapters (such as the *Uttarakhaṇḍa* / *Karaṇa* sections) to keep the *Spaṣṭādhikāra* focused.
+Brahmagupta defers specialized calendar calculations—such as exact *saṅkrānti* moments and *vyatīpāta*/*vaidhṛti* equal-declination phenomena—to Chapter 14 (*Spaṣṭagatyuttarādhyāya*).
 
 ## 2.68
 
 ### Meaning
 
-On sines, epicycles, true positions, daily motions, half-*cara*, *nakṣatras*, *tithis*, and *karaṇas*, this second chapter on true motions consists of sixty-seven (numbered sixty-eight) Āryā verses.
+Thus is completed this second chapter on true motion (*Spaṣṭagati*), in sixty-eight (text: *saptaṣaṣṭi*, 67) *āryā* verses, treating sines, epicycle circumferences, planetary rectification, daily velocities, *carārdha*, *nakṣatras*, *tithis*, and *karaṇas*.
 
 ### Explanation
 
-The closing verse summarizes the *Spaṣṭādhikāra*. Although the verse itself refers to sixty-seven Āryās (*saptaṣaṣṭirāryāḥ*), the 1902 Benares edition numbers sixty-eight verses in sequence.
+The colophon verse summarizes Chapter 2's contents. Although the colophon itself reads *saptaṣaṣṭi* (67), Dvivedin's printed edition numbers sixty-eight verses (`2.1`–`2.68`).
 
 ## Sources
 
-1. Sudhākara Dvivedin (ed.), *Brāhmasphuṭasiddhānta and Dhyānagrahopadeśādhyāya by Brahmagupta, edited with his own commentary*, Benares: Medical Hall Press, 1902 (reprinted from *The Pandit*), Chapter 2 (*Spaṣṭādhikāra*), pp. 22–49. [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976)
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

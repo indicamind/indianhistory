@@ -59,7 +59,7 @@ sharing metadata. Existing `?lang=` links remain supported by the app.
 
 ## Reviewing English article drafts
 
-Keep unapproved articles in `content/drafts/articles/`. Run
+English is approved by default. Publish verified manuscripts in `content/articles/` or `content/blogs/`. Only translations into other languages require explicit permission. Set `englishOnly: true` for articles and blog posts released only in English and remove it when the localized set is ready. Keep unfinished articles in `content/drafts/articles/`. Run
 `npm run build-content`, then open `/article/<slug>?dev=true&lang=en` in the
 development server. Drafts can replace a published article of the same slug
 for English dev-mode review. Normal and translated pages continue to use
@@ -81,9 +81,9 @@ memberships; profiles remain available when no related articles are published.
 Life stories can be reviewed directly on a personality page as a vertical trail
 of bubbles with dates on the left. Each bubble has a short heading, about 50 words,
 and up to two centered, direct article links that open in a new tab. Keep the
-English Markdown in `content/drafts/articles/` with `personalityStoryFor` set to
+English Markdown in `content/articles/` with `personalityStoryFor` set to
 the personality slug and a `chapters` list giving stable chapter IDs, dates, and
-optional related article slugs. The build writes these separately to
+optional related article slugs. The normal English profile includes the verified story immediately. For unfinished revisions in `content/drafts/articles/`, the build writes previews to
 `personality-story-drafts.json`; they are shown only on the English personality
 page with `?dev=true&lang=en`, without creating a separate biography route.
 Bubble IDs remain stable when rewriting or adding moments. Article links return

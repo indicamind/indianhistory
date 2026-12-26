@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — From Valmiki’s First Verse to Dasharatha’s Horse Sacrifice"
-excerpt: "Kusha and Lava sing Valmiki’s poem before Rama. They tell how Dasharatha brought Rishyasringa to Ayodhya and held a horse sacrifice in the hope of continuing his line."
+title: "Valmiki Ramayana — From Valmiki’s First Verse to the Birth of Rama’s Allies"
+excerpt: "Kusha and Lava sing of Dasharatha’s sacrifice, Vishnu’s choice of the king as his father and the birth of the allies who will help Rama defeat Ravana."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 524
+publishedThroughVerse: 627
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
@@ -12,7 +12,9 @@ The first sarga of the Bala Kanda gives the story of Rama in a hundred verses. I
 
 The next five sargas tell how Valmiki came to compose the Ramayana and how the brothers Kusha and Lava sang it before Rama. Their song opens with the line of the Ikshvakus, the city of Ayodhya and the reign of Dasharatha. The poem then introduces the king’s ministers and priests. When Dasharatha resolves to perform a horse sacrifice in the hope of obtaining a son, Sumantra tells him how Rishyasringa came to Anga. [1]
 
-Dasharatha travels to Anga to invite Rishyasringa and his wife Shanta to Ayodhya. The king releases the sacrificial horse, and a year later the priests conduct the rites on the northern bank of the Sarayu. This translation covers Bala Kanda 1.1.1–1.14.60, entries 1.1–1.524 in this reader. [1]
+Dasharatha travels to Anga to invite Rishyasringa and his wife Shanta to Ayodhya. The king releases the sacrificial horse, and a year later the priests conduct the rites on the northern bank of the Sarayu. Rishyasringa then begins a separate offering for sons. [1]
+
+The gods gather to receive their shares and ask Brahma how to kill Ravana. Vishnu agrees to take human form and chooses Dasharatha as his father. A stranger rises from the fire with a bowl of payasa for the queens, and the gods bring forth allies for Rama. This translation covers Bala Kanda 1.1.1–1.17.37, entries 1.1–1.627 in this reader. [1]
 
 ## 1.1
 
@@ -5254,7 +5256,1037 @@ Hearing those sweet words, the great king bowed reverently to him. Filled with t
 
 The sarga closes with the king about to speak again to the sage whose promise he has just heard.
 
+## 1.525
+
+### Meaning
+
+The wise sage, versed in the Vedas, reflected for a moment. Having gathered his thoughts, he gave the king this reply.
+
+### Explanation
+
+The sage is Rishyasringa. His answer explains how he will fulfil his promise that Dasharatha will have sons.
+
+## 1.526
+
+### Meaning
+
+“I shall perform the prescribed sacrifice for you to obtain sons. The mantras taught in the Atharvashiras will make this offering bear fruit.”
+
+### Explanation
+
+Rishyasringa names the source of the mantras for this particular offering, the *ishti*, which follows the horse sacrifice.
+
+## 1.527
+
+### Meaning
+
+Then he began the rite by which the king was to obtain sons. The radiant sage poured offerings into the fire in the manner prescribed by the mantras.
+
+### Explanation
+
+The verb *juhava* describes the priest’s act of offering into the fire. The next verse tells who comes to receive the offerings.
+
+## 1.528
+
+### Meaning
+
+The gods, with the Gandharvas, the Siddhas and the great seers, duly assembled to receive their shares.
+
+### Explanation
+
+The gods have a share in the king’s sacrifice. Their gathering brings another concern before the assembly.
+
+## 1.529
+
+### Meaning
+
+When the gods had gathered in due order in that assembly, they addressed Brahma, maker of the worlds.
+
+### Explanation
+
+The word *sadas* can denote both the place where the participants in a sacrifice sit and the assembly itself.
+
+## 1.530
+
+### Meaning
+
+“Lord, by your favour a Rakshasa named Ravana has the strength to torment us all. We cannot bring him to heel.
+
+### Explanation
+
+The gods trace their inability to punish Ravana to a favour Brahma himself granted him.
+
+## 1.531
+
+### Meaning
+
+“When you were pleased with him, Lord, you granted him a boon. Out of constant respect for that boon we put up with everything he does.
+
+### Explanation
+
+The gods hold themselves bound to honour Brahma’s word even when Ravana abuses the protection it gives him.
+
+## 1.532
+
+### Meaning
+
+“He throws the three worlds into turmoil. The wicked one hates those who stand high and longs to lay violent hands on Shakra, king of the gods.
+
+### Explanation
+
+Shakra is Indra. The gods single out their king as a target of Ravana’s hatred for anyone in an exalted position.
+
+## 1.533
+
+### Meaning
+
+“Deluded by the boon you gave him, he is hard to oppose. He assails seers, Yakshas and Gandharvas, Asuras and Brahmins alike.
+
+### Explanation
+
+The list includes both the Asuras and the Brahmins. Ravana’s aggression extends well beyond his quarrel with Indra.
+
+## 1.534
+
+### Meaning
+
+“The sun does not scorch him. The wind does not blow at his side. At the sight of him even the sea, with its garland of tossing waves, lies still.
+
+### Explanation
+
+The moving garland of waves makes the sea’s stillness in Ravana’s presence all the more striking.
+
+## 1.535
+
+### Meaning
+
+“So great is our fear of that dreadful-looking Rakshasa. Lord, you must find a way to kill him.”
+
+### Explanation
+
+The gods ask the very giver of the boon to find a means of killing the one it protects.
+
+## 1.536
+
+### Meaning
+
+Addressed in this way by all the gods, Brahma considered the matter and said, “Ah, now I know how that evil one can be killed!
+
+### Explanation
+
+Brahma finds the answer by recalling the precise terms of Ravana’s request. The opening of his reply is read here as the exclamation *hanta*, “Ah!” The text prints a long final vowel.
+
+## 1.537
+
+### Meaning
+
+“His words were, ‘May no Gandharva, Yaksha, god or Rakshasa be able to kill me.’ And I said, ‘So be it.’
+
+### Explanation
+
+Brahma repeats the request and his own assent separately. Ravana himself named the classes of beings from whom he sought protection.
+
+## 1.538
+
+### Meaning
+
+“The Rakshasa left human beings out of his request because he despised them. So a human being can kill him. For him there is no other death.”
+
+### Explanation
+
+Ravana’s contempt for human beings explains why his long list leaves them out.
+
+## 1.539
+
+### Meaning
+
+All the gods and great seers rejoiced when they heard these welcome words from Brahma.
+
+### Explanation
+
+The listeners now know what sort of being can kill Ravana. They still have to find someone willing to take on the task.
+
+## 1.540
+
+### Meaning
+
+Just then Vishnu, the radiant lord of the world, arrived in yellow robes, bearing conch, discus and mace in his hands.
+
+### Explanation
+
+Vishnu first appears here with three of his familiar emblems. The gods will ask him to take a human body.
+
+## 1.541
+
+### Meaning
+
+He rode the son of Vinata like the sun mounting a cloud. Armlets of burnished gold adorned him, and the foremost gods paid him homage.
+
+### Explanation
+
+Vinata’s son is Garuda, the great bird who carries Vishnu. The image places the brilliant rider against the cloud beneath him.
+
+## 1.542
+
+### Meaning
+
+He joined Brahma and stood there, his mind composed. All the gods sang his praises, bowed low and spoke to him.
+
+### Explanation
+
+The gods who had brought their complaint before Brahma now turn together to Vishnu.
+
+## 1.543
+
+### Meaning
+
+“Vishnu, we ask you to undertake a task for the welfare of the worlds. King Dasharatha, the mighty lord of Ayodhya,
+
+### Explanation
+
+The gods begin by naming the man in whose household they wish Vishnu to be born. Their request runs over several verses.
+
+## 1.544
+
+### Meaning
+
+knows his duty, gives freely and shines with a great seer’s radiance. His three wives are like Modesty, Prosperity and Fame.
+
+### Explanation
+
+The comparison presents Hri, Shri and Kirti as three female figures, one for each queen.
+
+## 1.545
+
+### Meaning
+
+“Vishnu, divide yourself into four and take birth as their sons. Become a man there, and rid the world of the great thorn in its side,
+
+### Explanation
+
+The three queens are to bear four sons. The gods ask Vishnu to assume the very form Ravana overlooked.
+
+## 1.546
+
+### Meaning
+
+Ravana, whom the gods cannot kill. Slay him in battle, Vishnu. The gods, the Gandharvas, the Siddhas and the greatest of seers
+
+### Explanation
+
+The gods call for a death in open battle. The second half begins a list of those Ravana torments.
+
+## 1.547
+
+### Meaning
+
+all suffer at the hands of that foolish Rakshasa Ravana, carried away by his own strength. Seers, Gandharvas and Apsarases too,
+
+### Explanation
+
+The first list ends with the charge against Ravana. The second names the victims of an attack in a particular place.
+
+## 1.548
+
+### Meaning
+
+while at play in the grove of Nandana, were struck down by that savage creature. We have come with the sages to seek his death.
+
+### Explanation
+
+Nandana is Indra’s pleasure grove. The attack reaches into a place of recreation in heaven itself.
+
+## 1.549
+
+### Meaning
+
+“The Siddhas, Gandharvas and Yakshas too have come to you for refuge. God who scorches your enemies, you are the last refuge of us all.
+
+### Explanation
+
+The gods use two words for what Vishnu offers them. *Sharana* is shelter, and *gati* is the place or person to whom one can turn.
+
+## 1.550
+
+### Meaning
+
+“God, set your mind on killing our enemies in the world of men.” Praised in this way, Vishnu, lord and foremost of the gods,
+
+### Explanation
+
+The appeal ends by specifying the human world as the scene of the fight. Vishnu’s answer follows.
+
+## 1.551
+
+### Meaning
+
+whom all the worlds revere, addressed all the gods gathered there, devoted to dharma, with the Grandsire at their head.
+
+### Explanation
+
+The Grandsire is Brahma. He leads the assembly that has just heard him explain the limits of Ravana’s boon.
+
+## 1.552
+
+### Meaning
+
+“Cast off your fear. May all go well with you. For your sake I shall kill Ravana in battle along with his sons and grandsons, his ministers, his friends, his clansmen and his relations.
+
+### Explanation
+
+Vishnu’s promise extends to the destruction of Ravana’s household and the circle of allies who support him.
+
+## 1.553
+
+### Meaning
+
+“Once I have killed that cruel, formidable terror of gods and seers, I shall spend ten thousand years and a further thousand years
+
+### Explanation
+
+The Sanskrit counts ten groups of a thousand years and ten groups of a hundred. Together they make eleven thousand.
+
+## 1.554
+
+### Meaning
+
+in the world of men, protecting this earth.” Having given the gods this boon, the self-possessed god Vishnu
+
+### Explanation
+
+The promise includes the long reign that will follow the defeat of Ravana. The poem now returns to the question of Vishnu’s birth.
+
+## 1.555
+
+### Meaning
+
+considered where in the human world he would be born. Then the lotus-eyed god divided himself into four
+
+### Explanation
+
+The comparison is to the petals of a lotus. The fourfold division fulfils the gods’ request for sons of Dasharatha.
+
+## 1.556
+
+### Meaning
+
+and chose King Dasharatha as his father. Then gods, seers and Gandharvas, together with the Rudras and the hosts of Apsarases, praised the slayer of Madhu in hymns of heavenly beauty.
+
+### Explanation
+
+Madhusudana means the slayer of Madhu. The singers address Vishnu by a name recalling an enemy he has already killed.
+
+## 1.557
+
+### Meaning
+
+“Root out that arrogant Ravana, fierce in his might, swollen with pride, bitter foe of the lord of the gods. He makes people cry out. He is a thorn to good ascetics, a terror to those who practise austerity.
+
+### Explanation
+
+The singers play on the name Ravana with *viravana*, one who makes others cry out. The call to uproot him takes up the image of the thorn.
+
+## 1.558
+
+### Meaning
+
+“Kill that very Ravana, the mighty warrior who makes others cry out, along with his army and his kin. Then, free from care, come back to heaven, long guarded by the king of the gods, where fault and stain are gone.”
+
+### Explanation
+
+The singers look beyond Vishnu’s life on earth to his return to the world under Indra’s protection.
+
+## 1.559
+
+### Meaning
+
+Then the god Narayana, Vishnu, entrusted with this task by the foremost gods, spoke gently to them, though he already knew the answer.
+
+### Explanation
+
+The new sarga returns to the gods’ appeal. Vishnu lets the gods themselves explain why they need him to become a man.
+
+## 1.560
+
+### Meaning
+
+“Gods, how can the lord of the Rakshasas be killed? What means can I use to slay that thorn in the side of the seers?”
+
+### Explanation
+
+Vishnu repeats the image the gods used in their hymn at the close of the previous sarga.
+
+## 1.561
+
+### Meaning
+
+At this, all the gods replied to imperishable Vishnu, “Take human form and kill Ravana in battle.
+
+### Explanation
+
+The contrast between the imperishable god and the mortal form he is asked to take comes through in a single verse.
+
+## 1.562
+
+### Meaning
+
+“For a long time, O conqueror of enemies, he practised fierce austerities. By them he pleased Brahma, maker of the worlds, who was born before the worlds.
+
+### Explanation
+
+The gods explain how Ravana won the favour that now protects him. His austerities give him access to the creator himself.
+
+## 1.563
+
+### Meaning
+
+“Pleased with him, the Lord gave the Rakshasa this boon. Among all the many kinds of beings he would have nothing to fear except from a human being.
+
+### Explanation
+
+The wording singles out the one danger that remains after Brahma has granted the boon.
+
+## 1.564
+
+### Meaning
+
+“When the boon was granted, he thought human beings beneath his notice. Puffed up with pride in the boon he received from the Grandsire,
+
+### Explanation
+
+The gods distinguish Ravana’s earlier contempt for human beings from the pride that followed the granting of the boon.
+
+## 1.565
+
+### Meaning
+
+he lays waste the three worlds and carries women off by force. So, O scorcher of enemies, we see that his death must come at human hands.”
+
+### Explanation
+
+The gods now include the abduction of women among Ravana’s offences, anticipating the fate of Sita.
+
+## 1.566
+
+### Meaning
+
+Hearing these words of the gods, self-possessed Vishnu chose King Dasharatha as his father.
+
+### Explanation
+
+The choice repeats the decision recorded in 1.556. This time the story turns at once to what Dasharatha is doing on earth.
+
+## 1.567
+
+### Meaning
+
+At that very time the radiant king, a destroyer of enemies, was still without a son. Eager for a son, he was offering the sacrifice for sons.
+
+### Explanation
+
+The two events coincide. As Vishnu chooses his father, Dasharatha is engaged in the rite Rishyasringa began in 1.527.
+
+## 1.568
+
+### Meaning
+
+His resolve made, Vishnu took leave of the Grandsire and vanished as the gods and great seers paid him homage.
+
+### Explanation
+
+Vishnu disappears from the assembly. A different figure will now emerge from the fire on earth.
+
+## 1.569
+
+### Meaning
+
+Then out of the fire of the king who was offering sacrifice came a mighty being of matchless radiance, immense prowess and great strength.
+
+### Explanation
+
+The *yajamana* is the person on whose behalf the rite is performed. The fire is thus called Dasharatha’s, though Rishyasringa pours the offerings.
+
+## 1.570
+
+### Meaning
+
+He was dark, dressed in red, with a red face and a voice like a kettledrum. His hair and beard were thick and glossy like the coat of a lion.
+
+### Explanation
+
+The description brings together the colours of the stranger’s face and clothing, the deep sound of his voice and the lustre of his hair. The sequence of words for the lion, hair and beard is difficult. Here the lion’s coat supplies the comparison.
+
+## 1.571
+
+### Meaning
+
+He bore auspicious marks and wore heavenly ornaments. He towered like a mountain peak and strode like a proud tiger.
+
+### Explanation
+
+The mountain gives a measure of the stranger’s height. The tiger suggests the power of his stride.
+
+## 1.572
+
+### Meaning
+
+He looked like the sun, like the tip of a blazing flame. He carried a vessel of refined gold with a silver-edged cover,
+
+### Explanation
+
+The description turns from the gleam of the figure who emerged from the fire to the metals of the vessel he carries.
+
+## 1.573
+
+### Meaning
+
+a great bowl filled with heavenly rice cooked in milk. He held it in both arms as he would a beloved wife. The bowl itself seemed fashioned by magic.
+
+### Explanation
+
+The food is *payasa*, a preparation of rice and milk. The embrace conveys the care with which the stranger carries it.
+
+## 1.574
+
+### Meaning
+
+He looked at King Dasharatha and said, “Know me, O king, as a man of Prajapati who has come here.”
+
+### Explanation
+
+Prajapati is the lord of creatures. The visitor identifies himself by the one he serves.
+
+## 1.575
+
+### Meaning
+
+Then the king joined his palms and replied, “Lord, welcome! What may I do for you?”
+
+### Explanation
+
+Dasharatha greets the visitor as a guest and offers his service before learning what the stranger has brought.
+
+## 1.576
+
+### Meaning
+
+Then the man of Prajapati spoke again. “King, your worship of the gods has earned you this gift today.
+
+### Explanation
+
+The visitor answers Dasharatha’s offer of service by telling him that he has already done what was needed at the sacrifice.
+
+## 1.577
+
+### Meaning
+
+“Tiger among kings, take this payasa made by the gods. It brings offspring and good fortune and strengthens health.
+
+### Explanation
+
+The visitor attributes three benefits to the food. The first answers the hope that drew Dasharatha to the sacrifice.
+
+## 1.578
+
+### Meaning
+
+“Give it to your worthy wives and tell them, ‘Eat.’ Through them, O king, you will have the sons for whom you are offering sacrifice.”
+
+### Explanation
+
+The command to eat is plural. The king is to pass the gift on to his queens.
+
+## 1.579
+
+### Meaning
+
+“So be it,” said the delighted king. Reverently receiving on his head the golden bowl given by the gods and filled with their food,
+
+### Explanation
+
+The king raises the bowl to his head in honour of the gift. The verse names the gods as the source of both vessel and food.
+
+## 1.580
+
+### Meaning
+
+he saluted the marvellous being, so pleasing to behold, and in the fullness of his joy walked around him with his right side towards him.
+
+### Explanation
+
+To perform *pradakshina* is to honour someone by circling them while keeping them on one’s right.
+
+## 1.581
+
+### Meaning
+
+With the divine payasa in his possession, Dasharatha was as happy as a penniless man who has come into a fortune.
+
+### Explanation
+
+The comparison gives the wealthy king the part of a poor man. His longing for a son makes the gift that precious.
+
+## 1.582
+
+### Meaning
+
+Then that wonderfully radiant being, shining with the utmost brilliance, finished his work and vanished on the very spot.
+
+### Explanation
+
+The visitor disappears as soon as he has delivered the bowl and told the king what to do with its contents.
+
+## 1.583
+
+### Meaning
+
+The women’s quarters of his palace shone with rays of joy, like the sky lit by the lovely autumn moon.
+
+### Explanation
+
+The poem carries the image of radiance into the palace. Here it is the joy of the household that supplies the light.
+
+## 1.584
+
+### Meaning
+
+As soon as he entered the women’s quarters, he said to Kausalya, “Take this payasa for yourself, that you may have a son.”
+
+### Explanation
+
+Kausalya is the first queen the king addresses. The visitor’s promise of offspring now takes the form of the king’s wish for her.
+
+## 1.585
+
+### Meaning
+
+The king gave Kausalya half the payasa. Then he gave Sumitra half of the half that was left.
+
+### Explanation
+
+Sumitra’s first share comes to a quarter of the original quantity. A quarter still remains in the bowl.
+
+## 1.586
+
+### Meaning
+
+To Kaikeyi he gave half of what remained, so that she might have a son. The last portion of that payasa, like the nectar of immortality, he gave
+
+### Explanation
+
+The remaining quarter is now divided in two. Kaikeyi receives an eighth of the whole, and the next verse names the recipient of the last eighth.
+
+## 1.587
+
+### Meaning
+
+to Sumitra once more, after some thought. In this way the king gave his wives their separate shares of the payasa.
+
+### Explanation
+
+Sumitra alone receives two portions. They come to three eighths of the whole, while Kausalya receives half and Kaikeyi an eighth.
+
+## 1.588
+
+### Meaning
+
+The king’s noble wives received the payasa with hearts lifted in delight. All of them took the gift as an honour.
+
+### Explanation
+
+Despite the differences in the size of the portions, the poem describes the three women’s response in the same words.
+
+## 1.589
+
+### Meaning
+
+Each of the king’s noble wives ate her share of the excellent payasa. Before long they conceived children radiant as fire and the sun.
+
+### Explanation
+
+The brightness of the being who rose from the fire reappears in the description of the children in the womb.
+
+## 1.590
+
+### Meaning
+
+When the king saw his wives well advanced in pregnancy, his mind was at rest again. He rejoiced like Hari in heaven, honoured by the king of the gods and the hosts of Siddhas and seers.
+
+### Explanation
+
+Hari is Vishnu. The comparison links Dasharatha’s happiness in the palace with the divine gathering at which Vishnu chose him as his father.
+
+## 1.591
+
+### Meaning
+
+Once Vishnu had become the son of that great king, the self-born Lord spoke these words to all the gods.
+
+### Explanation
+
+Brahma is called the self-born one. He speaks of Vishnu’s sonship as settled while the children are still in the womb.
+
+## 1.592
+
+### Meaning
+
+“For heroic Vishnu, who keeps his word and seeks the good of us all, create powerful allies able to take any form they wish.
+
+### Explanation
+
+Brahma now asks the gods to provide companions for Vishnu. The first gift he requires for them is the power to change shape at will.
+
+## 1.593
+
+### Meaning
+
+“Let them be masters of illusion, brave and swift as the wind, skilled in statecraft, intelligent and as valiant as Vishnu.
+
+### Explanation
+
+Brahma pairs the ability to work illusions with the judgement needed to decide how to act. The term *naya* includes the art of conducting affairs of state.
+
+## 1.594
+
+### Meaning
+
+“Let them be invincible, resourceful, endowed with heavenly bodies and versed in the powers of every weapon, as though they had drunk the nectar of immortality.
+
+### Explanation
+
+The comparison with drinkers of *amrita* suggests how hard these warriors will be to destroy.
+
+## 1.595
+
+### Meaning
+
+“Through the foremost Apsarases, through women of the Gandharvas, through daughters of Yakshas and serpents, through she-bears and Vidyadhari women,
+
+### Explanation
+
+The list of mothers extends from the women of heavenly communities to the bears who will be among Rama’s allies.
+
+## 1.596
+
+### Meaning
+
+and through Kinnara women and female monkeys, beget sons in monkey form, equal to you in prowess.
+
+### Explanation
+
+The fathers are to pass on their own powers to sons who share a common outward form.
+
+## 1.597
+
+### Meaning
+
+“I have already brought forth Jambavan, foremost of bears. As I yawned, he sprang suddenly from my mouth.”
+
+### Explanation
+
+Brahma gives an example of his own. The sound of the verb for yawning, *jrimbh*, echoes the name Jambavan. The translation understands the printed *vakrāt* as *vaktrāt*, “from the mouth,” in light of the yawn.
+
+## 1.598
+
+### Meaning
+
+The gods heard the Lord’s words, pledged to obey his command and begot sons in the form of monkeys.
+
+### Explanation
+
+The account of how the allies came into being begins with the gods’ acceptance of Brahma’s charge.
+
+## 1.599
+
+### Meaning
+
+Great-hearted seers, Siddhas, Vidyadharas, serpents and Charanas also brought forth brave sons who roamed the forests.
+
+### Explanation
+
+The poem adds the seers and several other groups to the fathers of these forest dwellers.
+
+## 1.600
+
+### Meaning
+
+Indra begot Vali, lord of the monkeys, splendid as mighty Indra himself. The Sun, foremost of those who give heat, begot Sugriva.
+
+### Explanation
+
+The first two sons named are the brothers Vali and Sugriva. Each has a different divine father.
+
+## 1.601
+
+### Meaning
+
+Brihaspati begot a great monkey named Tara, a thinker without equal among all the chiefs of the monkeys.
+
+### Explanation
+
+Tara here is a male Vanara. His special gift is intelligence, a fitting inheritance from Brihaspati, teacher of the gods.
+
+## 1.602
+
+### Meaning
+
+The splendid monkey Gandhamadana was the son of the giver of wealth. Vishvakarma begot the great monkey named Nala.
+
+### Explanation
+
+The giver of wealth is Kubera. Nala’s father Vishvakarma is the divine craftsman, a connection that matters when Rama’s army must cross the sea.
+
+## 1.603
+
+### Meaning
+
+Pavaka’s splendid son Nila shone like fire. This mighty warrior surpassed the others in brilliance, fame and valour.
+
+### Explanation
+
+Pavaka is a name for Agni, the god of fire. The comparison to fire makes Nila’s likeness to his father explicit.
+
+## 1.604
+
+### Meaning
+
+The two Ashvins, rich in beauty and wealth and celebrated for their good looks, themselves begot Mainda and Dvivida.
+
+### Explanation
+
+The Sanskrit uses a dual verb for the two fathers. It names their sons together without assigning each to a particular Ashvin.
+
+## 1.605
+
+### Meaning
+
+Varuna begot a monkey named Sushena, and mighty Parjanya begot Sharabha.
+
+### Explanation
+
+The fathers named together here are Varuna, lord of the waters, and Parjanya, god of rain.
+
+## 1.606
+
+### Meaning
+
+The Wind’s own son was the splendid monkey named Hanuman. His frame was hard as the thunderbolt, his speed equal to that of Vinata’s son.
+
+### Explanation
+
+Vinata’s son is Garuda, the bird who bore Vishnu in 1.541. The word *aurasa* marks Hanuman as the Wind’s own begotten son.
+
+## 1.607
+
+### Meaning
+
+Among all the monkey chiefs he stood out for intelligence and strength alike. These warriors came into being in their many thousands, intent on killing the Ten-necked One.
+
+### Explanation
+
+The description of Hanuman ends here. The name Dashagriva, the Ten-necked One, identifies the common enemy of all the warriors as Ravana.
+
+## 1.608
+
+### Meaning
+
+They were heroes of immeasurable strength, bold in action, able to take any shape at will. Handsome and immensely powerful, they loomed like elephants and mountains.
+
+### Explanation
+
+The description echoes Brahma’s instructions. The warriors possess both the strength and the freedom to change shape that he asked for.
+
+## 1.609
+
+### Meaning
+
+Bears, monkeys and cow-tailed monkeys came into being in no time. Whatever the form of each god, his appearance and his prowess,
+
+### Explanation
+
+The poem distinguishes the Gopuchchhas, or cow-tailed monkeys, as a group of their own. It then turns to the resemblance between fathers and sons.
+
+## 1.610
+
+### Meaning
+
+his offspring in each case was born his equal. Those born among the cow-tailed monkeys showed somewhat greater prowess.
+
+### Explanation
+
+The repeated words *tasya tasya* and *prithak prithak* draw the comparison one father and son at a time.
+
+## 1.611
+
+### Meaning
+
+She-bears and Kinnara women also gave birth to monkeys. Gods, great seers, Gandharvas, Tarkshyas, renowned Yakshas,
+
+### Explanation
+
+The mothers are named first. The second half begins another list of fathers, including the Tarkshyas, the race of Garuda.
+
+## 1.612
+
+### Meaning
+
+Nagas, Kimpurushas, Siddhas, Vidyadharas and serpents, all rejoicing, begot sons there by the thousand.
+
+### Explanation
+
+The list includes both Nagas and Uragas, two names for serpent beings. The poem gives the scale of the births before turning to the warriors’ abilities.
+
+## 1.613
+
+### Meaning
+
+The Charanas too brought forth heroic sons who ranged the forests, monkeys of enormous stature, every one of them a forest wanderer.
+
+### Explanation
+
+The phrase *vana charinah*, those who roam the forest, occurs in both halves of the verse.
+
+## 1.614
+
+### Meaning
+
+These sons were born to the foremost Apsarases, to Vidyadhara women, to daughters of the Nagas and to Gandharva women. They could take any form they pleased and travel wherever they wished.
+
+### Explanation
+
+The warriors have two distinct freedoms. They can choose both their appearance and where they go.
+
+## 1.615
+
+### Meaning
+
+In pride and strength they were like lions and tigers. All of them wielded rocks as weapons. All of them used mountains as weapons in battle.
+
+### Explanation
+
+The scale of the weapons grows from stones to whole mountains. The repetition of “all” extends this power to every warrior.
+
+## 1.616
+
+### Meaning
+
+Their claws and fangs were their weapons, yet every one of them knew the use of every kind of missile. They could shake the loftiest mountains and split stout trees.
+
+### Explanation
+
+The Vanaras can fight with their own bodies, with missiles and with the very trees and rocks around them.
+
+## 1.617
+
+### Meaning
+
+The force of their rush could churn the sea, lord of rivers. They could tear the ground open with their feet and leap across the great ocean.
+
+### Explanation
+
+The sea is called lord of the rivers that flow into it. The power to cross it in a leap will be crucial in the search for Sita.
+
+## 1.618
+
+### Meaning
+
+They could soar into the sky and seize the clouds themselves. They could even grapple with elephants in musth as they roamed the forest.
+
+### Explanation
+
+The same verb for seizing, *grihniyuh*, applies to the clouds overhead and the dangerous elephants on the ground.
+
+## 1.619
+
+### Meaning
+
+When they roared, the sound alone could bring birds down from the sky. Of such monkeys, able to take any form at will,
+
+### Explanation
+
+The warriors need only their voices to strike down birds in flight. The count of these extraordinary beings begins in the second half.
+
+## 1.620
+
+### Meaning
+
+ten million great-hearted troop leaders were born. These monkey chiefs took command of the foremost troops
+
+### Explanation
+
+The count is a hundred times a hundred thousand. The number refers to the leaders of the troops.
+
+## 1.621
+
+### Meaning
+
+of monkeys and begot brave monkeys who became outstanding troop leaders in turn. Some settled by the thousand on the tablelands of Mount Rikshavat.
+
+### Explanation
+
+A second generation of leaders appears. The account now follows the troops to the places where they settled.
+
+## 1.622
+
+### Meaning
+
+Others made their homes in mountains and forests of many kinds. Sugriva, son of the Sun, and Vali, son of Shakra,
+
+### Explanation
+
+The poem turns from the places where the monkeys live to the leaders they serve. The fathers of the two brothers are named again.
+
+## 1.623
+
+### Meaning
+
+were the two brothers whom all these monkey chiefs attended. They also attended Nala, Nila, Hanuman and other leaders of the monkey troops.
+
+### Explanation
+
+The verb *upatasthuh* conveys the attendance of followers on a leader. It takes both the brothers and the other named chiefs as its objects.
+
+## 1.624
+
+### Meaning
+
+All had the strength of Garuda and were expert in battle. As they ranged about, they harried every lion, tiger and great serpent they met.
+
+### Explanation
+
+Tarkshya here names Garuda. Earlier Hanuman’s speed was compared with Garuda’s, and now the warriors as a body share his strength.
+
+## 1.625
+
+### Meaning
+
+Vali, mighty of arm and vast in strength and valour, protected the bears, cow-tailed monkeys and other monkeys by the power of his arms.
+
+### Explanation
+
+The three groups named at their birth in 1.609 are brought together again under Vali’s protection.
+
+## 1.626
+
+### Meaning
+
+The whole earth, with its mountains, forests and seas, teemed with those brave creatures of many shapes and with all manner of distinctive markings.
+
+### Explanation
+
+The verse returns to the differences in appearance among the warriors, even as their numbers fill the same landscape.
+
+## 1.627
+
+### Meaning
+
+Like banks of clouds and mountain peaks, those immensely powerful lords of the monkey hosts, fearsome in bodily form, covered the earth. They had come to help Rama.
+
+### Explanation
+
+Brahma’s command at the opening of the sarga was to create allies for Vishnu. Here the poem calls the one they will help by his human name, Rama.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–14. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–17. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

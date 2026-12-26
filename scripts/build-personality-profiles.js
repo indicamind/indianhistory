@@ -3,7 +3,7 @@ const path = require('path');
 const assert = require('assert');
 const matter = require('gray-matter');
 const { marked } = require('marked');
-const { readSources, readTranslation, releaseStatus, compileStory, translationProblems } = require('./personality-life-translations');
+const { readSources, readTranslation, releaseStatus, compileStory, translationProblems, matchesBaseline } = require('./personality-life-translations');
 const { withStoryImages } = require('./personality-story-images');
 
 function text(html) {
@@ -24,7 +24,7 @@ function sections(html) {
 
 function buildProfiles(root, english, localized, copy = {}, language = 'en') {
   const definitions = JSON.parse(fs.readFileSync(path.join(root, 'content/data/personality-profiles.json'), 'utf8'));
-  const stories = readSources(root).filter(source => releaseStatus(root, source).ready);
+  const stories = readSources(root).filter(source => language === 'en' || releaseStatus(root, source).ready);
   const translate = source => copy[source] || source;
   return Object.fromEntries(Object.entries(definitions).map(([slug, definition]) => {
     const profile = { events: definition.events.map(event => ({ ...event, title: translate(event.title), date: event.date ? translate(event.date) : undefined })), sources: definition.sources };
@@ -103,7 +103,7 @@ function writeProfiles(root, output, english, localized, copy, language) {
     const previews = {};
     for (const source of readSources(root)) {
       const translation = readTranslation(root, source, language);
-      if (!releaseStatus(root, source).ready && !translationProblems(source, translation).length) {
+      if (!releaseStatus(root, source).ready && (!translationProblems(source, translation).length || matchesBaseline(root, source, translation))) {
         previews[source.data.personalityStoryFor] = withStoryImages(root, compileStory(translation, localized, { preview: true }), translation.data, {copy, language});
       }
     }
@@ -116,11 +116,6 @@ function writeProfileDrafts(root, output, articles) {
   const drafts = {};
   const approved = readSources(root);
   const draftSlugs = new Set();
-  for (const source of approved) {
-    if (!releaseStatus(root, source).ready) {
-      drafts[source.data.personalityStoryFor] = withStoryImages(root, compileStory(source, articles, { preview: true }), source.data);
-    }
-  }
   for (const file of fs.existsSync(directory) ? fs.readdirSync(directory).filter(f => f.endsWith('.md')) : []) {
     const { data, content } = matter.read(path.join(directory, file));
     if (!data.personalityStoryFor) continue;

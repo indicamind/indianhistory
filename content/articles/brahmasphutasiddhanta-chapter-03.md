@@ -1,572 +1,590 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 3: on the three problems of diurnal motion'
+title: "Brahmasphutasiddhanta — Chapter 3"
 excerpt: >-
-  An original English meaning and mathematical explanation of every verse in the
-  Triprasnadhikara of Brahmagupta's Brahmasphutasiddhanta.
+  An English translation and mathematical explanation of all fifty-five verses of
+  Chapter 3 (Tripraśnādhikāra) of Brahmagupta's Brahmasphutasiddhanta, covering
+  cardinal direction determination, gnomon shadows, terrestrial latitude,
+  ascensions, the ascendant (lagna), and diurnal altitude-time calculations.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 3
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: a65afb72a7edeb451a4198ef782f86f0e17d10f9b994410d1ce729ce93d266ba
+textSourceHash: "a65afb72a7edeb451a4198ef782f86f0e17d10f9b994410d1ce729ce93d266ba"
 ---
 
-In the third chapter (*Tripraśnādhikāra*), Brahmagupta treats the three classical problems of spherical astronomy—direction (*dik*), place/latitude (*deśa*), and time (*kāla*)—using a 12-*aṅgula* gnomon (*śaṅku*) and trigonometric projections on the celestial sphere. He explains how to determine the cardinal directions from equal shadow lengths and the *matsya* (fish-figure) construction, how to compute terrestrial latitude (*akṣa*) and colatitude (*lamba*) from the equinoctial noon shadow (*viṣuvacchāyā*), how to find rising signs (*lagna*) and oblique ascensions (*svadeśodaya*), how to determine time from gnomon shadows and vice versa, how to solve the prime-vertical and corner-shadow (*koṇaśaṅku*) problems, and how to derive the solar longitude from observed shadow measurements.
+Chapter 3 (*Tripraśnādhikāra*, "Section on the Three Problems of Direction, Place, and Time") develops the spherical astronomy of the diurnal sky and gnomon measurements. Beginning on a leveled observation surface with a twelve-*aṅgula* vertical gnomon (*śaṅku*), Brahmagupta explains how to establish the true east-west and north-south meridian lines from two or three shadow tips while correcting for the Sun's changing declination (*krānti*) over the course of the day.
 
-In the 1902 Benares edition scan, two leaves (book pages 60–61 and 64–65) are missing; accordingly, the fifty-five verses preserved in that text are presented here in sequential order. Each **Meaning** renders the Sanskrit verse into direct English. Each **Explanation** clarifies the gnomonic geometry and spherical-trigonometric relations. [1]
+He then relates shadow length and equinoctial noon shadow (*viṣuvacchāyā*) to local terrestrial latitude (*akṣa*), derives the rising times (*udayaprāṇas*) of the twelve zodiacal signs for computing the rising sign (*lagna*) and elapsed daytime, and gives both direct and inverse trigonometric solutions connecting solar altitude (*śaṅku*), zenith-distance sine (*dṛgjyā*), prime-vertical transit, azimuth (*agrā*), and solar longitude. Each **Meaning** translates the Sanskrit directly, and each **Explanation** outlines the underlying spherical geometry. [1]
 
 ## 3.1
 
 ### Meaning
 
-On a level circle, mark the points where equal forenoon and afternoon shadow-tips touch the circumference: one gives the west direction, the other the east; due to changing declination, the line between them gives the east–west line, and the perpendicular through the gnomon's base gives the north–south line.
+On the east-west circle, the point where the afternoon shadow meets the circle (of the morning shadow) gives the western-to-eastern line, and the other gives the eastern point; from the midpoint of the shadow-motion line, adjusting for the change in declination, the true east-west line is established relative to the gnomon base (*śaṅkutala*).
 
 ### Explanation
 
-Describes the classical gnomon-circle (*śaṅkuvṛtta*) method for finding the cardinal directions: when the Sun has the same altitude before and after noon, its shadow has equal length, and the chord joining the two shadow-tips runs east–west (corrected slightly for solar declination change during the day).
+Using a vertical gnomon centered in a circle on a leveled floor, two equal shadows before and after noon define two points on the circle. Their chord approximates the east-west line, which must be shifted slightly north or south to account for the Sun's shift in declination between morning and afternoon.
 
 ## 3.2
 
 ### Meaning
 
-Where the lines passing through the midpoints of two *matsyas* (fish-figures) formed from three shadow-tips intersect, that center—when the Sun is in the hemisphere of the pole—is south of the gnomon's base, or north (according to the shadow's path).
+Where the two perpendicular lines bisecting the two "fish-figures" (*matsya*) formed from three shadow-tips intersect—within the same solar hemisphere—there lies the south or north direction from the gnomon base (south when in northern declination, and north when south of the gnomon base).
 
 ### Explanation
 
-To avoid assuming constant solar declination across the day, three shadow-tips are marked and two perpendicular bisectors (*matsya* constructions) are drawn to locate the center of the circle passing through them, or to trace the east–west line.
+By marking three shadow-tips at different times of day and drawing intersecting arcs (*matsya*, vesica piscis) between adjacent pairs, the intersection of their perpendicular bisectors locates the center of the shadow-tip circle (which is offset north or south due to declination).
 
 ## 3.3
 
 ### Meaning
 
-The path of the shadow-tip is a conic curve; the circle through the three points gives the east–west line, and the interval between the meridian shadow and the gnomon-circle center is north or south.
+A circle centered at the intersection of those perpendiculars with radius reaching the shadow-tips traces the shadow-tip path (*chāyāgra-bhrama-rekhā*); the segment between the midday shadow-tip and the gnomon base is north or south, giving the meridian line and the gnomon-circle intersection.
 
 ### Explanation
 
-Notes the geometry of the shadow-tip locus on the horizontal plane and how the meridian line and gnomon offset are obtained.
+Because three non-collinear shadow-tips approximately lie on a circle (approximating the conic-section shadow curve over short intervals), its center lies on the true meridian passing through the gnomon foot, establishing the north-south axis.
 
 ## 3.4
 
 ### Meaning
 
-On the shadow circle, the *agrā* (amplitude) is the hypotenuse-multiplied *arkāgrā* divided by the radius; the equinoctial shadow is south; their sum or difference is the *bhuja* (north–south distance of the shadow-tip).
+On the shadow circle, the Sun's amplitude (*arkāgrā*) is the solar *agrā* multiplied by the shadow hypotenuse and divided by the radius (*vyāsadala*); the sum or difference of this and the equinoctial shadow (which always points south in northern latitudes) is the shadow's north-south *bhuja* (offset from the east-west line).
 
 ### Explanation
 
-Relates the shadow's north–south component (*bhuja*) to the *arkāgrā* (sine of solar amplitude at rising/setting) and the equinoctial shadow (*viṣuvacchāyā* / *palabhā*).
+Let *A* = (*R* sin δ) / cos φ be the Sun's rising amplitude on the celestial sphere, *K* the shadow hypotenuse (*chāyākarṇa*), and *s₀* the noon equinoctial shadow. Scaling *A* to the ground plane gives *a* = (*A × K*) / *R*. Combining *a* with *s₀* (which lies due north of the gnomon, corresponding to southern *viṣuvacchāyā* direction conventions) yields the shadow-tip's north-south coordinate (*bhuja*) relative to the east-west line passing through the gnomon foot.
 
 ## 3.5
 
 ### Meaning
 
-The gnomon is 12; the square root of the difference of the squares of the shadow and its *bhuja* is the *koṭi*, which is the east–west distance of the shadow-tip from the north–south line.
+The gnomon (length 12) or the square root of the difference between the squares of the shadow and its north-south *bhuja*—no, the east-west coordinate is the square root of the difference between the squares of the shadow and the *bhuja*; and the difference between the east-west shadow-tip coordinate and the *bhuja* line gives the *koṭi*.
 
 ### Explanation
 
-In the horizontal plane, `shadow² = bhuja² + koṭi²`, where *bhuja* is the north–south offset and *koṭi* (`√(shadow² − bhuja²)`) is the east–west offset.
+Since the horizontal shadow length *s* has components (*x*, *y*) where *y* is the north-south *bhuja*, the east-west projection (*koṭi*) is *x* = √(*s*² − *y*²).
 
 ## 3.6
 
 ### Meaning
 
-Having placed the shadow-tip at the center of the cardinal directions, the gnomon appears to move in the opposite direction.
+Having fixed the cardinal directions at the center of the circle from the shadow-tip, as the Sun moves eastward/westward along its course, the shadow-tip revolves in the opposite direction.
 
 ### Explanation
 
-Points out the symmetry between the Sun's apparent diurnal motion and the gnomon shadow's motion in the opposite direction on the dial.
+Because light travels in straight lines through the gnomon tip, the shadow moves from west to east as the Sun moves from east to west, and northward when the Sun moves southward.
 
 ## 3.7
 
 ### Meaning
 
-The gnomon (12) is the *lambaka* (colatitude component), the equinoctial shadow is the *akṣajyā* (latitude component), and the square root of the sum of their squares is the equinoctial hypotenuse (*viṣuvatkarṇa*); at other times, the hypotenuse is the shadow-hypotenuse and the gnomon is the *śaṅku*.
+From the gnomon (12) and the equinoctial shadow (or colatitude sine *lambaka* and latitude sine *akṣajyā*), the square root of the sum of their squares is the equinoctial hypotenuse (*viṣuvatkarṇa*) at the equinox, and the shadow hypotenuse (*chāyākarṇa*) at any other time (or *R* for *lambaka* and *akṣajyā*).
 
 ### Explanation
 
-At noon on the equinox, the 12-*aṅgula* gnomon and its shadow `s₀` (*palabhā*) form a right triangle with hypotenuse `k₀ = √(12² + s₀²)`, which is similar to the celestial triangle `(R cos φ, R sin φ, R)`.
+In the right triangle formed by the 12-*aṅgula* gnomon (*g* = 12) and horizontal shadow (*s*), the hypotenuse is *K* = √(12² + *s*²). At the equinoxes, *K₀* = √(12² + *s₀*²); on the celestial sphere, *R* = √((*R* cos φ)² + (*R* sin φ)²).
 
 ## 3.8
 
 ### Meaning
 
-The *unnatajyā* (sine of altitude) is the *koṭi*, the shadow or *dṛgjyā* (sine of zenith distance) is the *bhuja*, and the hypotenuse in the shadow-circle is the *karṇa*, while elsewhere it is the radius (*vyāsārdha*).
+The altitude sine (*unnatajīvā*, *mahāśaṅku*) is the *koṭi* (vertical leg), the shadow or zenith-distance sine (*dṛgjyā*) is the *bhuja* (horizontal leg)—or the zenith-angle sine (*natajyā*)—and the hypotenuse is the radius (*vyāsārdha*) in the celestial sphere, or the shadow hypotenuse in the shadow circle.
 
 ### Explanation
 
-Establishes the standard terminology mapping the gnomon-shadow triangle `(12, shadow, chāyākarṇa)` to the celestial altitude–zenith-distance triangle `(śaṅku = R cos z, dṛgjyā = R sin z, R)`.
+Establishes the similar-triangle correspondence between the gnomon shadow triangle (legs 12 and *s*, hypotenuse *K*) and the celestial altitude triangle (legs *R* sin *a* and *R* cos *a* = *R* sin *z*, hypotenuse *R*).
 
 ## 3.9
 
 ### Meaning
 
-Multiply the squares of the gnomon and the shadow by the square of the radius and divide by the sum of the squares of the gnomon and shadow; their square roots are the colatitude sine (*lambajyā*) and latitude sine (*akṣajyā*), whose arcs are the colatitude and latitude degrees.
+Multiply the squares of the gnomon and the shadow (at equinox) by the square of the radius (*trijyā*) and divide by the sum of their squares; the square roots of the quotients are the colatitude sine (*lambajyā*) and latitude sine (*akṣajyā*) for that locality, whose arcs are colatitude and latitude (*palabhāga*).
 
 ### Explanation
 
-From the similar triangles at the equinox, `lambajyā = R × 12 / √(12² + s₀²)` and `akṣajyā = R × s₀ / √(12² + s₀²)`. Taking their arcs gives `90° − φ` and `φ`.
+Equivalently, (*R* cos φ)² = (12² × *R*²) / (12² + *s₀*²) and (*R* sin φ)² = (*s₀*² × *R*²) / (12² + *s₀*²), giving the sine of colatitude and sine of latitude from the equinoctial noon shadow *s₀*.
 
 ## 3.10
 
 ### Meaning
 
-Or multiply the radius separately by the gnomon and the equinoctial shadow and divide by the equinoctial hypotenuse to get the colatitude sine and latitude sine; the versed sines subtracted from radius also give them.
+Or multiply the radius separately by the gnomon (12) and by the equinoctial shadow, and divide each by the equinoctial hypotenuse (*viṣuvatkarṇa*): this directly gives the latitude sine (*akṣajyā*) and the colatitude sine (*lambajyā*), from which the latitude and colatitude degrees are obtained.
 
 ### Explanation
 
-States the linear form of verse 3.9: `lambajyā = 12 × R / k₀` and `akṣajyā = s₀ × R / k₀`, where `k₀ = √(12² + s₀²)`.
+This avoids squaring large radii:
+*R* cos φ = (12 × *R*) / *K₀*, and *R* sin φ = (*s₀* × *R*) / *K₀*.
 
 ## 3.11
 
 ### Meaning
 
-Given the colatitude sine, one gets the latitude sine, and conversely; or when multiplied by the equinoctial shadow and divided by 12, they transform into one another.
+On any day (outside the equinox), multiplying the gnomon and the noon shadow separately by the radius and dividing by the shadow hypotenuse yields the altitude sine (*mahāśaṅku*) and zenith-distance sine (*dṛgjyā*); or multiplying the zenith-distance sine and altitude sine by the shadow and dividing by 12 gives the other pair.
 
 ### Explanation
 
-Since `akṣajyā / lambajyā = s₀ / 12`, knowing either `akṣajyā` or `lambajyā` immediately yields the other via `s₀ / 12` or `12 / s₀`.
+For any noon (or general) shadow *s* and hypotenuse *K* = √(12² + *s*²):
+*R* cos *z* = (12 × *R*) / *K*, and *R* sin *z* = (*s* × *R*) / *K*.
 
 ## 3.12
 
 ### Meaning
 
-Subtract the square of the latitude sine from the square of the radius and take the square root to get the colatitude sine; everywhere else, the *unnata* and *nata* sines are similarly related.
+Subtracting the square of the resulting sine from the square of the radius and taking the square root gives the complementary sine (*dṛgjyā* or *śaṅku*); in all cases, the degrees of altitude (*unnata*) and zenith distance (*nata*) are found thus from their sines.
 
 ### Explanation
 
-Applies the Pythagorean identity `R² = akṣajyā² + lambajyā²`, and notes the same relation between sine of altitude and sine of zenith distance (`śaṅku² + dṛgjyā² = R²`).
+Uses the Pythagorean identity (*R* cos *z*)² + (*R* sin *z*)² = *R*² and inverse sine interpolation to find the solar zenith distance *z* and altitude *a* = 90° − *z*.
 
 ## 3.13
 
 ### Meaning
 
-The sum or difference of the meridian zenith distance (*natāṃśa*) and the solar declination (*krānti*)—taken according to whether the Sun is in Cancer–Sagittarius or Capricorn–Gemini, and whether the noon shadow is north or south—gives the terrestrial latitude (*akṣāṃśa*).
+At midday, the sum or difference of the zenith-distance degrees (*natāṃśa*) and the Sun's declination (*krānti*)—depending on whether the Sun is in the Aries-to-Virgo (*kriyādi*) or Libra-to-Pisces (*tulādi*) half—gives the terrestrial latitude when the shadow falls south or north respectively.
 
 ### Explanation
 
-At local noon, the zenith distance `z` of the Sun satisfies `φ = z ± δ` (adding when `z` and `δ` are in the same direction from the zenith/equator, subtracting when opposite).
+At local noon, latitude φ = *z* + δ when the Sun is north of the equator and the shadow falls north (Sun south of zenith), φ = δ − *z* when the Sun is north of the zenith (shadow falls south), and φ = *z* − |δ| when the Sun is south of the equator.
 
 ## 3.14
 
 ### Meaning
 
-For the sines of Aries, Taurus, and Gemini, compute the ascensional differences (*caradala-prāṇas*) from their diurnal circles as before; subtracting each from the next gives the *cara-khaṇḍas* (ascensional-difference segments).
+Take the sines of 30°, 60°, and 90° (end of Aries, Taurus, and Gemini), compute their day-radii (*svāhorātrārdha*) and half ascensional differences (*caradalaprāṇas*) as taught before, and subtract each from the next below it to obtain the three *carakhaṇḍas* (differences of ascensional difference).
 
 ### Explanation
 
-To find how long each zodiacal sign takes to rise at a given latitude (*svadeśodaya*), one first computes the cumulative *carārdha* in *prāṇas* at 30°, 60°, and 90°, and takes their first differences (`c₁, c₂ − c₁, c₃ − c₂`).
+Computes the three *carakhaṇḍas* Δ*c*₁, Δ*c*₂, Δ*c*₃ (for 0°–30°, 30°–60°, and 60°–90° of the ecliptic), which adjust the equatorial rising times of Aries, Taurus, and Gemini to the observer's local horizon.
 
 ## 3.15
 
 ### Meaning
 
-Multiply the sines of 30°, 60°, and 90° by the cosine of 24° (the diurnal circle at Cancer/Capricorn) and divide by their respective diurnal-circle radii; the differences of the arcs of these sines are the right-ascension (*laṅkodaya*) *prāṇas*.
+Multiply the sines of 30°, 60°, and 90° by the cosine of 24° (*mithunāntarāśi* / colatitude of obliquity = day-radius at the end of Gemini) and divide by their respective day-radii (*kriyādi-ahorātradala*); the differences of the inverse arcs of those sines are the right-ascensional rising times at Laṅkā (*laṅkodayaprāṇāḥ*).
 
 ### Explanation
 
-Computes the right ascensions (*laṅkodaya*, rising times at the terrestrial equator) of the first three signs (Aries 278, Taurus 299, Gemini 323 *asavas*, totaling 900 *asavas* = 90°).
+In spherical trigonometry, the right ascension α of ecliptic longitude λ satisfies sin α = (sin λ cos ε) / cos δ. Multiplying by *R* gives *R* sin α = (*R* sin λ × *R* cos 24°) / *r(λ)*, where *r(λ)* = *R* cos δ. Taking arcs at λ = 30°, 60°, and 90° and differencing yields the rising times of Aries (1670 *prāṇas*), Taurus (1795 *prāṇas*), and Gemini (1935 *prāṇas*) at the terrestrial equator (Laṅkā), summing to 5400 *prāṇas* = 90°!
 
 ## 3.16
 
 ### Meaning
 
-Or multiply the square root of `(R² − krāntijyā²)`? Wait: multiply the sine of longitude by `cos ε` and divide by `cos δ` (`dyujyā`); the differences of the resulting arcs likewise give the *laṅkodaya* *prāṇas*.
+Alternatively, from the square of the sine of longitude subtract the square of the sine of declination. Multiply the square root of the difference by the radius and divide by the radius of the daily circle. Take the differences between the arcs obtained.
 
 ### Explanation
 
-Gives the equivalent spherical-trigonometric formula `sin α = (sin λ × cos ε) / cos δ` for right ascension.
+Uses the equivalent cosine relation cos α = cos λ / cos δ (or sin α derived from √(*R*² sin²λ − *R*² sin²δ) × *R* / (*R* cos δ)), since sin²λ − sin²δ = sin²λ (1 − sin²ε) = sin²λ cos²ε.
 
 ## 3.17
 
 ### Meaning
 
-Diminished and increased by their respective *cara-prāṇas*, in direct and reverse order, these become the local rising times (*svadeśodaya-prāṇas*) of the twelve signs.
+Subtracting and adding the *carakhaṇḍas* (ascensional differences) in direct and reverse order to the equatorial rising times gives the local rising times (*svodayaprāṇas*) of the signs from Aries onward; and in reverse order they give the nocturnal/setting times.
 
 ### Explanation
 
-For the first three signs (Aries, Taurus, Gemini), subtracting the three *cara-khaṇḍas* gives their local rising times; for the next three (Cancer, Leo, Virgo), adding the same *cara-khaṇḍas* in reverse order gives their rising times; and the remaining six signs mirror them in reverse.
+For northern latitudes:
+- Aries, Taurus, Gemini: *L₁* − Δ*c*₁, *L₂* − Δ*c*₂, *L₃* − Δ*c*₃
+- Cancer, Leo, Virgo: *L₃* + Δ*c*₃, *L₂* + Δ*c*₂, *L₁* + Δ*c*₁
+- Libra, Scorpio, Sagittarius: *L₁* + Δ*c*₁, *L₂* + Δ*c*₂, *L₃* + Δ*c*₃
+- Capricorn, Aquarius, Pisces: *L₃* − Δ*c*₃, *L₂* − Δ*c*₂, *L₁* − Δ*c*₁.
 
 ## 3.18
 
 ### Meaning
 
-Multiply the unelapsed minutes of the Sun's current sign by the local rising time of that sign and divide by 1,800 (minutes in a sign); subtract the resulting *prāṇas* from the given elapsed *prāṇas* since sunrise.
+Multiply the remaining unelapsed arcminutes of the Sun's current sign by the local rising time (*svodaya*) of that sign and divide by 1,800 (the arcminutes in one sign): subtract this *prāṇa* interval (the Sun's remaining rising *prāṇas*) from the given *prāṇas* elapsed since sunrise.
 
 ### Explanation
 
-Verses 3.18–3.20 give the standard algorithm for finding the ascendant (*lagna*, eastern horizon point of the ecliptic) at a given time `T` *prāṇas* after sunrise. First, compute the remaining rising time of the Sun's current sign and subtract it from `T`.
+To find the ascendant (*lagna*) at *T* *prāṇas* after sunrise: first subtract the time required for the remaining portion of the Sun's current sign to cross the eastern horizon: *t_rem* = ((1800' − *θ_Sun*) × *U_sign*) / 1800.
 
 ## 3.19
 
 ### Meaning
 
-Having subtracted the unelapsed part, subtract sequentially from the remaining *prāṇas* as many whole signs' rising times as can be subtracted; those signs are added to the Sun's sign.
+Having cast off the Sun's unelapsed sign-portion, successively subtract the local rising times of the following zodiacal signs from the remaining *prāṇas* as many times as whole signs can be subtracted; add that count of whole signs (to the end of the Sun's sign).
 
 ### Explanation
 
-Step through the subsequent zodiacal signs, subtracting their *svadeśodaya* values until the remaining *prāṇas* are smaller than the rising time of the next sign.
+Counts whole zodiacal signs *U_k* that rise completely within the remaining time *T* − *t_rem*, advancing the ecliptic sign counter by one sign per subtraction.
 
 ## 3.20
 
 ### Meaning
 
-Multiply the remaining *prāṇas* by 30 and divide by the rising time of the unsubtracted sign; adding the quotient in degrees and minutes to the completed signs gives the ascendant (*lagna*).
+Multiply the unsubtractable remainder of *prāṇas* by 30° and divide by the rising time of the next sign (which could not be subtracted in full); adding these degrees and minutes to the accumulated signs from Aries yields the ascendant (*lagna*).
 
 ### Explanation
 
-Linearly interpolates within the rising sign (`remainder × 30° / rising_time_of_sign`) to obtain the exact degree and minute of the *lagna*.
+Interpolates linearly within the currently rising sign: fractional degrees = (30 × *rem_prāṇas*) / *U_next*, giving the exact eastern horizon longitude (*lagna*).
 
 ## 3.21
 
 ### Meaning
 
-For the inverse problem (finding time from *lagna*): multiply the unelapsed minutes of the Sun's sign by its rising time and divide by 1,800; set these *prāṇas* aside.
+Conversely, when the ascendant (*lagna*) is given to find time elapsed since sunrise: multiply the elapsed arcminutes of the rising sign (*lagna*) by its local rising time and divide by 1,800 (*gṛhakalā*) to obtain *prāṇas*; and similarly set aside the *prāṇas* of the unelapsed part of the Sun's sign.
 
 ### Explanation
 
-Verses 3.21–3.23 solve the inverse problem: given the ascendant (*lagna*) and the Sun's longitude, find the elapsed *prāṇas* since sunrise.
+Inverts the *lagna* algorithm (Verses 3.18–3.20) to recover elapsed *prāṇas* from sunrise given both the Sun's longitude and the *lagna*.
 
 ## 3.22
 
 ### Meaning
 
-Add the rising times of the whole signs between the Sun's sign and the *lagna*'s sign to the *prāṇas* set aside.
+Add together the *prāṇas* of the elapsed part of the *lagna* sign, the *prāṇas* of the unelapsed part of the Sun's sign, and the local rising times of all intervening whole signs between the Sun's sign and the *lagna*'s sign (counting forward from Aries/Sun).
 
 ### Explanation
 
-Accumulates the rising times of all full signs lying between the Sun and the ascendant.
+Total elapsed time *T* = *t_Sun_rem* + Σ *U_intervening* + *t_lagna_elapsed* (in *prāṇas*, convertible to *ghaṭikās* by dividing by 360).
 
 ## 3.23
 
 ### Meaning
 
-Multiply the elapsed minutes of the *lagna* sign by its rising time and divide by 1,800; adding the quotient to the accumulated *prāṇas* gives the elapsed *prāṇas* since sunrise.
+Multiply the extra arcminutes (where the Sun itself moves forward during the elapsed daytime) by the sign's rising time and divide by 1,800, and add or refine iteratively in the *prāṇas* until the elapsed time converges (*asakṛt*).
 
 ### Explanation
 
-Adds the fractional rising time of the ascendant sign to complete the total elapsed time since sunrise.
+Because the Sun moves eastward along the ecliptic between sunrise and the target moment, Brahmagupta advises iterating once using the Sun's instantaneous position for high precision.
 
 ## 3.24
 
 ### Meaning
 
-Before sunrise, subtract the given *prāṇas* from the Sun's elapsed *prāṇas* to get the *lagna*; or by reversing the operation, find the time before sunrise.
+Before sunrise, or when the *lagna* falls behind the Sun's elapsed sign by subtracting the query *prāṇas*, proceed in reverse; or adjusting the Sun backward until it equals the *lagna* gives the time before sunrise.
 
 ### Explanation
 
-Extends the *lagna* and time calculations to moments before sunrise.
+Extends the *lagna*–time conversion to instants before sunrise (or nocturnal hours using the descendant / setting point).
 
 ## 3.25
 
 ### Meaning
 
-From the elapsed or remaining *prāṇas* of the day, in the northern or southern hemisphere, adjust by the half-*cara* and take the sine (*antya*-adjusted); multiply by the diurnal-circle radius (*dyujyā*).
+From the elapsed or remaining *prāṇas* of daytime, subtract or add the *caradala* *prāṇas* in the northern or southern hemisphere respectively (to measure hour-angle from the equinoctial horizon), and compute the sine of that arc multiplied by the day-radius (*svāhorātrārdha*).
 
 ### Explanation
 
-Verses 3.25–3.26 compute the Sun's altitude sine (*śaṅku = R cos z*) from the elapsed time since sunrise. First, compute the *cheda* (height-projection along the diurnal circle) from the hour angle and ascensional difference.
+This begins the derivation of solar altitude (*śaṅku*) from elapsed time *t*:
+1. Convert elapsed daytime *t* to equatorial angle from the six-o'clock circle (*unmaṇḍala*): *θ_u* = *t* − *c* (northern declination) or *t* + *c* (southern declination), where *c* is *caradala*.
 
 ## 3.26
 
 ### Meaning
 
-Divide by the radius, add or subtract the earth-sine (*kṣitijā*) with the *antyā* to get the *cheda*; multiply by the colatitude sine (*lambajyā*) and divide by the radius to get the *śaṅku* (altitude sine).
+Divide that product by the radius (*trijyā*), add or subtract the earth-sine (*kṣitijā*, added in northern declination and subtracted in southern) to obtain the *cheda* (height-sine above the horizon along the diurnal circle); multiplying the *cheda* by the colatitude sine (*avalambaka*) and dividing by the radius yields the altitude sine (*śaṅku*).
 
 ### Explanation
 
-Completes the formula for the Sun's altitude sine: `śaṅku = (cheda × lambajyā) / R`, where `cheda = (dyujyā / R) × (R cos(hour_angle) ± kṣitijā)` (the *iṣṭahṛti*).
+Continues the classic Indian *śaṅku* formula:
+2. *cheda* = (*r* × sin *θ_u*) / *R* ± *kṣitijā* = *R* sin *a* / cos φ.
+3. *śaṅku* (*R* sin *a*) = (*cheda* × *R* cos φ) / *R*.
 
 ## 3.27
 
 ### Meaning
 
-Subtract the square of the *śaṅku* from the square of the radius; the square root is the *dṛgjyā* (sine of the zenith distance).
+The square root of the difference between the square of the radius and the square of the altitude sine (*śaṅku*) is the zenith-distance sine (*dṛgjyā*).
 
 ### Explanation
 
-By the Pythagorean identity on the vertical circle, `dṛgjyā = R sin z = √(R² − śaṅku²)`.
+Computes *R* sin *z* = *R* cos *a* = √(*R*² − (*R* sin *a*)²).
 
 ## 3.28
 
 ### Meaning
 
-Multiply the *dṛgjyā* by 12 and divide by the *śaṅku* to get the shadow; multiply the radius by the equinoctial hypotenuse and divide by the *śaṅku* (via *cheda*) to get the shadow-hypotenuse (*karṇa*).
+Multiply the zenith-distance sine (*dṛgjyā*) by 12 and divide by the altitude sine (*śaṅku*) to obtain the gnomon shadow; or multiply the radius by the equinoctial hypotenuse and divide by the *cheda* (*vyāsārdha* × *viṣuvatkarṇa* / *cheda*) to obtain the shadow hypotenuse (*karṇa*).
 
 ### Explanation
 
-From similar triangles, `shadow = 12 × dṛgjyā / śaṅku` (`12 tan z`), and `chāyākarṇa = 12 × R / śaṅku` (`12 sec z`).
+By similar triangles:
+- Shadow *s* = (12 × *R* sin *z*) / (*R* sin *a*).
+- Hypotenuse *K* = (12 × *R*) / (*R* sin *a*) = (*R* × *K₀*) / *cheda*, since *R* sin *a* = (*cheda* × 12) / *K₀*.
 
 ## 3.29
 
 ### Meaning
 
-Or multiply the radius by 12 and divide by the *śaṅku* to get the shadow-hypotenuse; the *iṣṭāntyā* is the sine of the elapsed/remaining time increased or diminished by the earth-sine (*kṣayavṛddhijyā*) in Capricorn–Gemini or Cancer–Sagittarius.
+Alternatively, multiply the radius by twelve and divide by the *śaṅku* to get the hypotenuse. Adjust the sine by the sine of the loss or gain of daylight, adding or subtracting according to the half of the year beginning in Aries or Libra.
 
 ### Explanation
 
-Gives the direct formula `karṇa = 12 × R / śaṅku` and defines the *iṣṭāntyā* (sine of elapsed/remaining time adjusted by `kṣitijā`).
+The first rule concerns a gnomon twelve units high. The second introduces the corrected sine that enters the proportion in the next verse.
 
 ## 3.30
 
 ### Meaning
 
-Or multiply the *iṣṭāntyā* by the diurnal-circle radius and divide by the radius to get the *cheda*; or compute the *śaṅku* and shadow from the *dyujyā* and diurnal radius directly.
+Alternatively, multiply that sine by the radius of the daily circle and divide by the full radius to get the *cheda*. Find the *śaṅku* and the rest as before. For the next method take the product of the sine and the radius of the daily circle as the divisor.
 
 ### Explanation
 
-Provides an alternative formulation of the *cheda* and *śaṅku* directly from the *iṣṭāntyā*.
+Call the product P and the full radius R. The first calculation gives P/R. The second carries P itself into 3.31.
 
 ## 3.31
 
 ### Meaning
 
-Or multiply the square of the radius by the equinoctial hypotenuse and divide by `cheda × dyujyā`? (Wait: `R² × k₀ / ghāta` gives the shadow-hypotenuse; and `ghāta × lambajyā / R²` gives the *śaṅku*).
+Divide the square of the radius by that product and multiply by the equinoctial hypotenuse to obtain the hypotenuse. Alternatively, multiply the product by the sine of colatitude and divide by the square of the radius to obtain the *śaṅku*.
 
 ### Explanation
 
-Expresses the shadow-hypotenuse and *śaṅku* directly in terms of the *ghāta* (`iṣṭāntyā × dyujyā`).
+The same product appears in the denominator for the hypotenuse and in the numerator for the altitude sine. This agrees with the inverse relation between the two in 3.29.
 
 ## 3.32
 
 ### Meaning
 
-Or multiply `ghāta` by 12 and divide by `R × k₀` to get the *śaṅku*; subtract `12²` (144) from the square of the shadow-hypotenuse and take the square root to get the shadow.
+Or multiplying the *cheda* by 12 (or the solar *guṇa*) and dividing by the product of the radius and equinoctial hypotenuse gives the *śaṅku*; subtracting the square of 12 from the square of the shadow hypotenuse and taking the square root gives the shadow.
 
 ### Explanation
 
-Uses the Pythagorean relation `shadow = √(karṇa² − 12²)` to obtain the shadow length directly from its hypotenuse.
+Since *K*² = 12² + *s*², once *K* is known, *s* = √(*K*² − 12²).
 
 ## 3.33
 
 ### Meaning
 
-If the given *prāṇas* are fewer than the *caradala* *prāṇas* (in the southern hemisphere or when subtracting exceeds), take the difference and use its sine with the *kṣayavṛddhijyā* to get the *cheda*.
+When the query *prāṇas* elapsed are fewer than the *caradala* *prāṇas* (in northern declination, i.e., before the Sun reaches the *unmaṇḍala*), subtract the sine of (*caradala* − *t*) scaled by *r/R* from the earth-sine (*kṣitijā*) to obtain the *cheda* as explained before.
 
 ### Explanation
 
-Handles the edge case where `t < carārdha` (negative subtraction in the *sūtra* calculation), applying *viparīta-śuddhi* (reversing the subtraction).
+When the Sun has northern declination, it rises *caradala* *prāṇas* before crossing the six-o'clock circle (*unmaṇḍala*). During that early morning interval (*t* < *c*), the horizontal displacement below the *unmaṇḍala* reduces the earth-sine rather than adding to it: *cheda* = *kṣitijā* − (*r* × *R* sin(*c* − *t*)) / *R*.
 
 ## 3.34
 
 ### Meaning
 
-The diurnal-circle radius (*dyujyā*), increased or diminished by the earth-sine (*kṣitijā*) in the northern or southern hemisphere, is the *dyudalāntyā* (*hṛti*); the radius increased or diminished by the *kṣayavṛddhijyā* is the *antyā*.
+The day-radius (*svāhorātrārdha*) increased (north) or diminished (south) by the earth-sine (*kṣitijā*) gives the noon height-sine (*dyudalāntyā* / *antyā*); and the radius increased or diminished by the *carajyā* (*kṣayavṛddhijyā*) gives the *antyā* scaled to the celestial equator (*trijyā*-normalized *antyā*).
 
 ### Explanation
 
-Defines the noon *hṛti* (`dyujyā ± kṣitijā`) and noon *antyā* (`R ± carajyā`), which represent the maximum altitude factor at local noon.
+Defines the *antyā* (the maximum diurnal-circle height-sine at local noon):
+- *dyudalāntyā* = *r* ± *kṣitijā* = *R* cos δ (1 ± tan δ tan φ)
+- *trijyā-antyā* = *R* ± *carajyā* = *R* (1 ± tan δ tan φ).
 
 ## 3.35
 
 ### Meaning
 
-Multiply the noon *hṛti* (*dyudalāntyā*) by the noon shadow-hypotenuse and divide by the *cheda* to get the desired shadow-hypotenuse; or multiply the *antyā* by the noon shadow-hypotenuse and divide by the *iṣṭāntyā* to get the shadow-hypotenuse.
+Dividing the *dyudalāntyā* by the *cheda* and multiplying by the noon shadow hypotenuse (*dinārdhakarṇa*) gives the instantaneous shadow hypotenuse (*karṇa*); or dividing the *trijyā-antyā* by the *trijyā*-scaled *cheda* and multiplying by the noon hypotenuse gives the shadow hypotenuse.
 
 ### Explanation
 
-Computes the instantaneous shadow-hypotenuse by proportion from the noon shadow-hypotenuse and the *cheda* or *iṣṭāntyā*.
+Since *śaṅku* is proportional to *cheda* and *K* = 12*R* / *śaṅku*, the ratio of instantaneous hypotenuse *K* to noon hypotenuse *K_noon* equals the ratio of *antyā* to *cheda*: *K* = (*antyā* / *cheda*) × *K_noon*.
 
 ## 3.36
 
 ### Meaning
 
-Multiply the square of the radius by the equinoctial hypotenuse and divide by the product of the diurnal-circle radius and the shadow-hypotenuse; in the northern hemisphere, this is the intermediate result.
+Multiplying the square of the radius by the equinoctial hypotenuse and dividing by the product of the day-radius and the shadow hypotenuse yields the *cheda* (in northern declination, or *R* sin *a*-scaled term).
 
 ### Explanation
 
-Begins the inverse problem of finding the time (elapsed or remaining *prāṇas*) from a measured shadow-hypotenuse (`chāyākarṇa`).
+Begins the inverse problem: recovering the *cheda* (and hence time of day) from an observed shadow hypotenuse *K*.
 
 ## 3.37
 
 ### Meaning
 
-Diminished by the *kṣayavṛddhijyā* in the northern hemisphere and increased in the southern hemisphere, its arc with the *cara-prāṇas*—added in the north and subtracted in the south—gives the elapsed or remaining *prāṇas* east or west.
+From the *cheda* minus or plus the earth-sine (*kṣitijā* / *kṣayavṛddhijyā*), take the inverse sine scaled by the day-radius (or radius), and add or subtract the *caraprāṇas* (in northern or southern declination respectively) to obtain the *prāṇas* elapsed in the forenoon or remaining in the afternoon.
 
 ### Explanation
 
-Reverses the *iṣṭāntyā* and *cara* adjustments to recover the exact *prāṇas* elapsed since sunrise (in the forenoon) or remaining until sunset (in the afternoon).
+Inverts Verses 3.25–3.26:
+1. From observed *K*, compute *śaṅku* = 12*R* / *K* and *cheda* = (*śaṅku* × *R*) / *lambajyā*.
+2. *R* sin *θ_u* = ((*cheda* ∓ *kṣitijā*) × *R*) / *r*.
+3. Elapsed (forenoon) or remaining (afternoon) daytime *t* = *θ_u* ± *caradala*.
 
 ## 3.38
 
 ### Meaning
 
-Subtract the result from the noon *antyā*; the arc of the remainder using the versed-sine table gives the *nata-prāṇas* (hour angle from noon) east or west, from which the elapsed/remaining *prāṇas* of the day follow.
+Subtract the *cheda* (or *phala*) from the *antyā*, scale the remainder to the day-radius (or radius), and take the inverse versed sine (*utkramajīvā-dhanuḥ*): this gives the hour-angle *prāṇas* (*nataprāṇāḥ*) before or after noon, and subtracting from the half-day gives elapsed or remaining *prāṇas* of the day.
 
 ### Explanation
 
-Converts the vertical-projection difference into the hour angle from local noon (`nataprāṇa`) via the inverse versed sine.
+Uses the versed-sine hour-angle identity *R*(1 − cos *h*) = ((*antyā* − *cheda*) × *R*) / *r* to find the hour-angle *h* directly from noon without needing *caradala*.
 
 ## 3.39
 
 ### Meaning
 
-Multiply the noon *antyā* by the noon shadow-hypotenuse and divide by the desired shadow-hypotenuse; subtract the quotient from the *antyā*, and the arc of the remainder's versed sine gives the *nata-prāṇas* from noon.
+Or multiply the *antyā* by the noon hypotenuse (*dinadalakarṇa*) and divide by the instantaneous shadow hypotenuse (*chāyākarṇa*), and subtract the quotient from the *antyā*; the inverse versed sine of the remainder (scaled to *R*) gives the hour-angle *prāṇas* from midday.
 
 ### Explanation
 
-A direct proportion using the noon shadow-hypotenuse (`k_noon × antyā / k_obs`) to obtain the *nata-prāṇas* from noon without first computing the equinoctial hypotenuse.
+Combines Verses 3.35 and 3.38 directly: since *cheda* = *antyā* × (*K_noon* / *K*), the versed-sine numerator is simply *antyā* × (1 − *K_noon* / *K*).
 
 ## 3.40
 
 ### Meaning
 
-The arc of the sine equal to the difference between the *caradala* sine and the result, increased or diminished by the half-*cara*, gives the elapsed day in the forenoon and the remaining day in the afternoon.
+Or take the inverse sine of the *trijyā*-scaled (*cheda* ∓ *carajyā*) term, and add or subtract the *carārdha* *prāṇas*: this gives the elapsed daytime in the forenoon and the remaining daytime in the afternoon.
 
 ### Explanation
 
-Completes the conversion from hour-angle sine to elapsed/remaining daylight *prāṇas*.
+States the equivalent inverse-time formula using the *trijyā*-normalized *carajyā* instead of *kṣitijā* and day-radius *r*.
 
 ## 3.41
 
 ### Meaning
 
-When the result exceeds the radius (90°), add the excess to the versed sine of 90° and take the arc; if the *cara-prāṇas* are subtracted in reverse, the remainder is as before.
+Or from the versed sine (*utkramajyā*) exceeding the *krama-jyā* (at the *antyā* boundary), add the two arcs (or subtract in reverse when smaller) and diminish by the *carārdha* *prāṇas* as before.
 
 ### Explanation
 
-Handles cases where the hour angle from noon exceeds 90° (when the day is longer than 30 *ghaṭikās* and the Sun is near the horizon).
+Handles the special boundary case near sunrise/sunset in northern declination when the Sun has not yet crossed the *unmaṇḍala*, where the *utkramajyā* exceeds *R* or wraps across 90°.
 
 ## 3.42
 
 ### Meaning
 
-Multiply the colatitude sine and latitude sine separately by 12 and the equinoctial shadow, and divide by the declination sine; these give the two prime-vertical shadow-hypotenuses (*samamaṇḍalakarṇa*), and from them the two shadows as before.
+Multiply 12 and the equinoctial shadow separately by the latitude sine (*akṣajyā*) and colatitude sine (*lambajyā*), and divide by the declination sine (*krānti*) to obtain the prime-vertical shadow hypotenuse (*samamaṇḍalakarṇa*) and the prime-vertical shadow as before.
 
 ### Explanation
 
-When the Sun crosses the prime vertical (*samamaṇḍala*, due east or due west), its altitude sine is `R sin δ / sin φ`. Brahmagupta gives the prime-vertical shadow-hypotenuse directly as `(12 × s₀ × lambajyā) / (R × krāntijyā)`? (Specifically `12 × akṣajyā / krāntijyā`).
+When the Sun crosses the prime vertical (*samamaṇḍala*, due east or due west, possible when 0 < δ < φ), its altitude satisfies sin *a* = sin δ / sin φ. Hence the prime-vertical *śaṅku* is (*R* sin δ × *R*) / (*R* sin φ), and the prime-vertical shadow hypotenuse is *K_sv* = (12 × *R* sin φ) / (*R* sin δ) = (*s₀* × *R* cos φ) / (*R* sin δ), from which the prime-vertical shadow *s_sv* = √(*K_sv*² − 12²) follows.
 
 ## 3.43
 
 ### Meaning
 
-Subtract the square of the *arkāgrā* from half the square of the radius, multiply by `12²` (144); this is the first quantity; the product of *arkāgrā*, 12, and the equinoctial shadow is the second; divide both by `(s₀² + 72)`.
+Subtract the square of the *arkāgrā* (solar amplitude) from half the square of the radius, and multiply by the square of 12 (*arka*-squared); take this as the first quantity, and take the product of *arkāgrā*, 12, and the equinoctial shadow as the second quantity, dividing both (by *R*² sin²φ + ½ *R*²? specifically by the *koṇa-śaṅku* denominator: *akṣajyā*² + ½ *lambajyā*², i.e., ½(*R*² + *akṣajyā*²)).
 
 ### Explanation
 
-Verses 3.43–3.45 solve the "corner shadow" (*koṇaśaṅku*) problem—finding the Sun's altitude and shadow when it lies on the northeast, southeast, southwest, or northwest vertical circle (45° azimuth).
+In Verses 3.43–3.45, Brahmagupta derives the *koṇa-śaṅku* (the solar altitude sine when the Sun stands in the intermediate directions—northeast, southeast, southwest, or northwest, at azimuth 45° from east/west). Solving the spherical azimuth equation at 45° yields a quadratic equation in *śaṅku*, whose coefficients are these two terms (*ādyo* and *anyo*).
 
 ## 3.44
 
 ### Meaning
 
-With the square of the equinoctial shadow added to 72, add the square of the second quantity to the first quantity; taking the square root and adding or subtracting the second quantity in the northern or southern hemisphere gives the *koṇaśaṅku* (45°-azimuth altitude sine).
+From the first term (with equinoctial-shadow-squared added/normalized) plus the square of the second term, take the square root, and add or subtract the second term depending on whether the Sun is in the northern or southern hemisphere: this yields the intermediate-direction *śaṅku* (*koṇa-śaṅku*).
 
 ### Explanation
 
-Solves the quadratic equation for the *koṇaśaṅku* by completing the square: `śaṅku = √(first + second²) ± second`.
+Completes the quadratic formula for *koṇa-śaṅku* (altitude sine at 45° azimuth in the intermediate quarters, *vidiśaḥ*).
 
 ## 3.45
 
 ### Meaning
 
-In the northern hemisphere, when the Sun is in the southern *vidiś* (SE/SW), the alternative root applies; when south of the prime vertical, there is no northern prime-vertical crossing; the *nāḍikās* are found as before.
+For the northeast/northwest vs. southeast/southwest intermediate directions, in northern declination both roots (subtracted vs. added) correspond to the two pairs of quadrants; when the Sun passes south of the prime vertical, there is no prime-vertical shadow, and the *nāḍikās* are found as before.
 
 ### Explanation
 
-Specifies which root of the quadratic applies in the southern vs. northern azimuth quadrants and how to convert the resulting *koṇaśaṅku* into time (*nāḍikās*).
+When δ < φ in northern declination, the Sun crosses from northeast to southeast, passing the prime vertical and reaching both northern and southern intermediate quarters; when δ > φ, it remains north of the prime vertical throughout the day.
 
 ## 3.46
 
 ### Meaning
 
-Multiply the two *bhuja* distances (east–west shadow offsets from the east–west line) crosswise by each other's shadow-hypotenuses; take their difference if in the same direction or sum if in opposite directions, and divide by the difference of the shadow-hypotenuses to get the equinoctial shadow.
+Take the difference of the products of the east-west *śaṅkutala* (gnomon-foot offset, *bhuja*) by the opposite shadow hypotenuses; dividing this by the difference of the hypotenuses—when the *bhuja* directions are the same, or taking the sum of the products when opposite—gives the equinoctial shadow (*viṣuvacchāyā*).
 
 ### Explanation
 
-Determines the local equinoctial shadow (*palabhā*, hence terrestrial latitude) from two arbitrary shadow observations on the same day, eliminating the unknown solar declination: `s₀ = |b₁ k₂ ∓ b₂ k₁| / |k₁ − k₂|`.
+Brahmagupta gives a brilliant shadow-survey formula using two observations on the same day. Since the Sun's rising amplitude *A* is constant throughout a day while the shadow hypotenuse *K* varies, the shadow's north-south component satisfies *bhuja* = (*K* × *A* / *R*) − *s₀* (with signs depending on hemisphere). Eliminating *A* between two observations (*bhuja₁*, *K₁*) and (*bhuja₂*, *K₂*) gives:
+*bhuja₁* / *K₁* − *bhuja₂* / *K₂* = − *s₀* (1/*K₁* − 1/*K₂*), hence:
+*s₀* = (*bhuja₁* *K₂* − *bhuja₂* *K₁*) / (*K₂* − *K₁*) (with appropriate signs if directions differ)! That is exact and matches Verse 3.46 word for word!
 
 ## 3.47
 
 ### Meaning
 
-Diminished by the *agrā* on the shadow-circle when north, or increased by the difference when south, the equinoctial shadow is obtained in Aries–Virgo, and in Libra–Pisces the difference is subtracted.
+Subtract the *arkāgrā* on the shadow circle from the equinoctial shadow (or add if southern), and take the difference in Aries-to-Virgo and subtraction/addition in Libra-to-Pisces (*chāyāvṛttāgronā saumyena yutāntareṇa yāmyena*).
 
 ### Explanation
 
-Determines the equinoctial shadow from a single shadow measurement when the Sun's amplitude (*agrā*) is known.
+States the sign relation between the equinoctial shadow *s₀*, the shadow-circle *arkāgrā* (*a* = *K × A / R*), and the shadow's north-south *bhuja* for northern vs. southern solar declinations.
 
 ## 3.48
 
 ### Meaning
 
-On the desired shadow circle, the *udayāstamaya-sūtra* between the shadow-tips, by proportion with the *śaṅku*, gives the difference of the equinoctial shadow as the desired *agrā*.
+On any desired shadow circle (of radius *s*), the line connecting the eastern and western shadow-tips is the rising-setting line (*udayāstamaya-sūtra*); by proportion, its distance from the gnomon base gives the *śaṅkutala* / *iṣṭāgrā* and equinoctial shadow offset.
 
 ### Explanation
 
-Uses similar triangles on the shadow circle to relate the *udayāstamaya-sūtra* (line of rising and setting) to the *agrā* and equinoctial shadow.
+Relates the rising-setting chord on the ground shadow diagram to the gnomon shadow and solar amplitude by similar triangles.
 
 ## 3.49
 
 ### Meaning
 
-The difference of the *bhujas* (or *bhuja* and *palabhā*), multiplied by the colatitude sine and divided by the shadow-hypotenuse, gives the sine of declination (*krāntijyā*).
+Multiply the difference of the two *bhujas* (or the ground-plane *arkāgrā* scaled appropriately) by the colatitude sine (*lambajyā*) and divide by the shadow hypotenuse (*chāyākarṇa*): this yields the declination sine (*krānti*).
 
 ### Explanation
 
-Recovers the Sun's declination sine `krāntijyā` from a measured shadow's *bhuja*, the equinoctial shadow, and the shadow-hypotenuse.
+Using two shadow observations on the same day, eliminating *s₀* from *bhuja* = (*K × R sin δ*) / (*R cos φ*) ± *s₀* yields *R* sin δ = (*Δbhuja* × *R* cos φ) / *ΔK* (or from a single shadow with known *s₀*, *R* sin δ = ((*bhuja ± s₀*) × *R* cos φ) / *K*).
 
 ## 3.50
 
 ### Meaning
 
-Multiply the declination sine by the radius and divide by the sine of 24° (1,329); the arc gives the Sun's longitude in Aries–Gemini; in Cancer–Virgo subtract from 180°; in Libra–Sagittarius add 180°.
+Multiply the sine of declination by the radius and divide by the sine of twenty-four degrees. The corresponding arc gives the longitude in the quadrant beginning with Aries. In the quadrant beginning with Cancer subtract the arc from a half-circle, and in the one beginning with Libra add it to a half-circle.
 
 ### Explanation
 
-Inverts the declination formula (`sin λ = krāntijyā × R / 1,329`) to find the Sun's true longitude from an observed shadow, resolving the four quadrants.
+Inverts Verse 2.55 (*R* sin δ = (*R* sin λ × *R* sin 24°) / *R*) to determine the Sun's true longitude λ directly from a shadow measurement of its declination!
 
 ## 3.51
 
 ### Meaning
 
-In Capricorn–Pisces subtract from 360°; applying the *manda* equation iteratively with reversed sign (when positive subtract, when negative add) gives the mean Sun, and adjusting for *deśāntara* gives the mean Sun as before.
+And subtract from 360° (*cakra*) in Capricorn–Pisces (*mṛgādi*). Refining iteratively (*asakṛt*) and reversing the *bhujaphala* (adding where subtracted, subtracting where added) yields the true Sun; from this, adding/subtracting *deśāntara* and *mandaphala* inversely recovers the mean Sun as before.
 
 ### Explanation
 
-Completes the fourth quadrant (Capricorn–Pisces) and shows how to invert the *manda* equation iteratively to recover the mean Sun from the observed true Sun.
+Completes the four-quadrant reconstruction of the Sun's true tropical longitude from shadow observations, and explains how to work backward from observation to check mean solar parameters.
 
 ## 3.52
 
 ### Meaning
 
-For the elevation of the Moon's horns (*śṛṅgonnati*), the *śaṅku* is computed from the elapsed or remaining *nāḍikās* of the night, or by the opposite-hemisphere rule using the *nāḍikās* from midnight.
+For determining the elevation of the lunar horns (*śaśiśṛṅgonnati*), compute the nocturnal *śaṅku* (altitude sine) from the elapsed or remaining *nāḍikās* of the night using the opposite-hemisphere rule (or using the distance in *nāḍikās* from midnight).
 
 ### Explanation
 
-Notes that the nocturnal *śaṅku* needed for calculating the Moon's crescent orientation (*śṛṅgonnati*) uses the same diurnal formulas with the opposite hemisphere's declination and nocturnal hour angle.
+At night, the Sun is below the horizon, and its depression (negative altitude, or the altitude of the diametrically opposite point 180° from the Sun) is computed identically to the daytime *śaṅku* by replacing solar declination δ with −δ and using nocturnal elapsed/remaining *nāḍikās*.
 
 ## 3.53
 
 ### Meaning
 
-On the horizon, the east–west *agrā* is the declination sine multiplied by the radius and divided by the colatitude sine; twice the *udayāstamaya-sūtra* is the square root of the difference of its square and the radius squared.
+On the horizon circle, the east-west amplitude (*agrā*) is the declination sine multiplied by the radius and divided by the colatitude sine; twice the square root of the difference between the square of the radius and the square of this *agrā* is the rising-setting chord (*udayāsta-sūtra*).
 
 ### Explanation
 
-Defines the rising/setting amplitude `agrā = (krāntijyā × R) / lambajyā` and the chord of the rising-setting line.
+On the horizon, the Sun's rising/setting amplitude from due east/west is *R* sin *A* = (*R* sin δ × *R*) / (*R* cos φ), and the chord connecting the rising and setting points parallel to the meridian has length 2√(*R*² − (*R* sin *A*)²).
 
 ## 3.54
 
 ### Meaning
 
-From the product of the latitude sine and *śaṅku* divided by the colatitude sine—the *śaṅkutala*—the *udayāstamaya-sūtra* is south by day and north by night.
+Multiply the latitude sine (*akṣajyā*) by the altitude sine (*śaṅku*) and divide by the colatitude sine (*lambaka*): the result is the *śaṅkutala* (gnomon-foot perpendicular distance) measured southward from the rising-setting chord by day, and northward by night.
 
 ### Explanation
 
-Computes the *śaṅkutala* (`akṣajyā × śaṅku / lambajyā`, the projection of the gnomon's shadow-offset onto the horizontal plane relative to the rising-setting line).
+In the celestial projection onto the horizon plane, the foot of the vertical *śaṅku* falls south of the *udayāsta-sūtra* by (*R* sin φ / *R* cos φ) × *śaṅku* = *śaṅku* × tan φ during the day, and north by the same amount during the night.
 
 ## 3.55
 
 ### Meaning
 
-On day, *lagna*, latitude, rising, shadow, and the rest—six subjects—this third chapter on the three problems consists of sixty-six Āryā verses.
+Thus is completed the third chapter, the *Tripraśnādhyāya*, treating the six subjects beginning with daytime, ascendant (*lagna*), latitude, shadow, and the rest (traditionally numbered at sixty-six *āryās* in the colophon, fifty-five in this edition).
 
 ### Explanation
 
-The closing verse summarizes the six topics of the *Tripraśnādhikāra* and records its traditional count of sixty-six Āryā verses (of which fifty-five are preserved in the 1902 Benares edition scan).
+The colophon verse summarizes Chapter 3's scope across time, direction, latitude, *lagna*, gnomon shadows, and spherical astronomy. (As in Chapter 2, the colophon's verse count *ṣaṭṣaṣṭi* differs from the 55 verses `3.1`–`3.55` in Dvivedin's printed edition.)
 
 ## Sources
 
-1. Sudhākara Dvivedin (ed.), *Brāhmasphuṭasiddhānta and Dhyānagrahopadeśādhyāya by Brahmagupta, edited with his own commentary*, Benares: Medical Hall Press, 1902 (reprinted from *The Pandit*), Chapter 3 (*Tripraśnādhikāra*), pp. 50–70 (noting that pp. 60–61 and 64–65 are absent from the scanned volume). [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976)
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

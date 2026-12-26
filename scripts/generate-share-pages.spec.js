@@ -322,6 +322,24 @@ describe('Build-time social previews', () => {
     expect(html).toContain('content="&quot; onload=&quot;bad()"');
   });
 
+  it('publishes English-only articles and blogs without advertising missing localized versions', async () => {
+    const generated = path.join(output, 'assets/generated');
+    fs.mkdirSync(path.join(generated, 'hi'));
+    const write = (file, value) => fs.writeFileSync(path.join(generated, file + '.json'), JSON.stringify(value));
+    const entry = { slug: 'english', title: 'English', excerpt: 'Reading', html: '<p>Text</p>', englishOnly: true };
+    write('stories/english', entry);
+    write('articles', [entry]);
+    write('blogs', [entry]);
+    write('hi/articles', []);
+    write('hi/blogs', []);
+    write('hi/site', {});
+    await generateSharePages({ root, output, languages: ['en', 'hi'], siteUrl: 'https://example.test/' });
+    for (const route of ['article/english/index.html', 'blogs/english/index.html']) {
+      expect(fs.readFileSync(path.join(output, route), 'utf8')).not.toContain('hreflang="hi"');
+      expect(fs.existsSync(path.join(output, 'hi', route))).toBe(false);
+    }
+  });
+
   it('requires complete Sanskrit pages unless the edition is explicitly in progress', async () => {
     content();
     const base = path.join(output, 'assets/generated');

@@ -44,9 +44,9 @@ Published blogs also share the article upvote/downvote controls and aggregate re
 
 The civilizational roots post belongs to `indus-valley` and `indigenous-aryanism-out-of-india-theory` in English and all 33 translations. Its narrative, citations and source hashes are unchanged by these metadata additions.
 
-## Colonization theme timeline awaiting English approval
+## English publication and translation approval
 
-The revised 140-bubble English timeline is under `content/drafts/articles/colonization-of-india-timeline.md` and can be reviewed at `/theme/colonization-of-india?lang=en&dev=true`. Its `themeStoryFor` metadata identifies an inline theme narrative, rather than a standalone article. It is excluded from normal views and translated previews. English approval must precede complete translations of the narrative, chapter dates, image captions, alt text and sources into all 33 editions. Theme stories use the same source and chapter hash checks and all-language release gate as personality timelines. See `content/drafts/colonization-theme-review.md` for scope and verification.
+English content is approved by default. Publish reviewed English material independently. Obtain explicit permission before creating or updating translations into other languages. The 140 entries of the [colonization timeline](../articles/colonization-of-india-timeline.md) are available at `/theme/colonization-of-india?lang=en`.
 
 ## Personality life timelines approved on 2026-11-12
 
@@ -55,23 +55,14 @@ been approved. Their source manuscripts now live in `content/articles/*-life-sto
 They are inline personality content, not separate biography articles, and remain
 outside the article listings and article search index.
 
-The original approved versions have now passed the shared translation gate:
-**462 / 462** complete timeline translations (14 personalities × 33 languages),
-with all 14 original timelines released. `npm run personality-translation-status`
-reports 14/14 for every supported language. English source hashes and chapter
-hashes match all existing translations. This completion applies to the original
-approved versions; it does not approve or release the expanded English drafts
-listed below. No translation API was used.
+The original 14 timelines had 462 translations across the 33 languages configured in November. When an English timeline is revised, its previous manuscript can be retained in `content/translations/baselines/articles/` to validate existing translations against the text they used. The new English manuscript is the source for subsequent translations. Reports count translations matching the current source.
 
 Every translated manuscript includes the full narrative, chapter headings and
 dates, source notes and image credits. `sourceHash` covers the English title,
 excerpt and trimmed Markdown body; `chapterSourceHash` also detects changes to
 English chapter dates, qualifiers, identifiers and article memberships.
 
-Each timeline is published only after **all 33 translations** pass its shared
-validation. While a timeline is incomplete, approved English and complete localized translations can
-be reviewed with `?dev=true&lang=<code>` on the personality page. Unapproved English
-rewrites still follow the separate draft approval workflow.
+English timelines appear on their normal pages after editorial review. Localized timelines retain the shared completeness check for all configured languages. Existing translations matching the older source can still be viewed in dev mode while new translations are pending.
 
 `npm run check-translations` validates existing translations and reports missing
 personality timelines as pending unpublished work. Run
@@ -84,14 +75,7 @@ and the number of timelines that have cleared the full release gate.
 
 ## Expanded personality English review, 2026-11-14
 
-Fourteen expanded English timelines now have 50 bubbles each under
-`content/drafts/articles/`. See the [English review index](../drafts/personality-life-timelines-review.md)
-for counts, dev previews, sources, and the three evidence-limited exceptions.
-These revisions await fresh English approval. They shadow the original text
-only in English dev mode; approved source hashes, existing translations, and
-the shared release gate remain unchanged. The 462 existing translated timelines still cover the earlier approved text,
-not these expanded drafts.
-Do not translate or publish the expanded narratives before explicit approval.
+The [expanded timelines](../drafts/personality-life-timelines-review.md) were approved for English publication on 26 December 2026. The previous translations are unchanged.
 
 ## Personality image associations, 2026-11-15
 
@@ -109,11 +93,11 @@ credits, local WebP/JPEG assets and the image viewer also work offline. See the
 
 `persecution-of-hindus` is a separate root theme with its name and description translated into all 33 editions. The published Firuz Shah Tughlaq persecution article belongs to it in every edition. Relevant Ghazni review drafts carry the same theme without being published or translated; the parent series guide supplies their theme listing.
 
-## Veer Savarkar personality draft, 19 November 2026
+## Veer Savarkar personality, 19 November 2026
 
-The new `veer-savarkar` profile has its name, date range, summary and portrait alt text authored in all 33 translation editions. All 576 required site strings remain complete. The detailed English timeline has **85 illustrated bubbles** and **32 numbered source records**, under `content/drafts/articles/veer-savarkar-life-story.md`. Review it at `/personality/veer-savarkar?dev=true&lang=en`.
+The new `veer-savarkar` profile has its name, date range, summary and portrait alt text authored in all 33 translation editions. All 576 required site strings remain complete. The detailed English timeline has **85 illustrated bubbles** and **32 numbered source records**, under `content/articles/veer-savarkar-life-story.md`. Review it at `/personality/veer-savarkar?dev=true&lang=en`.
 
-The narrative, chapter dates, image descriptions and source notes await explicit English approval before translation or publication. They are excluded from normal and localized views; the translated catalogue entry and historical portrait are available independently. The existing 462 approved personality timeline translations remain unchanged. See the [Savarkar review notes](../drafts/savarkar-personality-review.md) for coverage and provenance.
+The [English narrative](../articles/veer-savarkar-life-story.md) is available on the normal profile. Translations of the narrative remain pending. See the [Savarkar review notes](../drafts/savarkar-personality-review.md) for coverage and provenance.
 
 ## Indian Scriptures reader, 26 November 2026
 

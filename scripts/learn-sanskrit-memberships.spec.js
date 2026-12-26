@@ -22,7 +22,7 @@ describe('Sanskrit section integration and existing memberships', () => {
     themes: [...(entry.themes || [])].sort(), personalities: [...(entry.personalities || [])].sort(), relatedTo: entry.relatedTo || null });
   const sources = kind => fs.readdirSync(path.join(root, 'content', kind)).filter(file => file.endsWith('.md')).map(file => ({ file, ...matter.read(path.join(root, 'content', kind, file)) }))
     .filter(source => !source.data.learnSanskritLesson && !source.data.scriptureChapterFor && !source.data.personalityStoryFor && !source.data.themeStoryFor);
-  const sourceEntries = (kind, language) => sources(kind).map(source => {
+  const sourceEntries = (kind, language) => sources(kind).filter(source => language === 'en' || !source.data.englishOnly).map(source => {
     const local = language === 'en' ? source : matter.read(path.join(root, 'content/translations', language, kind, source.file));
     return { ...source.data, slug: source.data.slug || source.file.slice(0, -3), title: local.data.title, excerpt: local.data.excerpt, tags: local.data.tags || [] };
   });
@@ -39,6 +39,7 @@ describe('Sanskrit section integration and existing memberships', () => {
       for (const id of data.personalities || []) assert(personalities.some(entry => entry.slug === id), `${file}: unknown personality ${id}`);
       generic.push({ slug: data.slug || file.slice(0, -3), data });
       for (const language of LANGUAGES) {
+        if (data.englishOnly && !fs.existsSync(path.join(root, 'content/translations', language, kind, file))) continue;
         const local = matter.read(path.join(root, 'content/translations', language, kind, file));
         assert.deepStrictEqual(fields(local.data), fields(data), `${language}/${file}: membership identifiers changed`);
       }

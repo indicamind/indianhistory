@@ -36,11 +36,11 @@ describe('Theme timeline approval gate', () => {
     fs.writeFileSync(path.join(root,'content/drafts/articles/colonization.md'),draft('Expanded account for approval.'));
     writeThemeStories(root,root,[article]);
     expect(fs.readFileSync(approved,'utf8')).toBe(original);
-    expect(JSON.parse(fs.readFileSync(path.join(root,'theme-stories.json')))).toEqual({});
+    expect(JSON.parse(fs.readFileSync(path.join(root,'theme-stories.json')))['colonization-of-india'].story.chapters[0].html).toContain('Previously approved.');
     expect(JSON.parse(fs.readFileSync(path.join(root,'theme-story-drafts.json')))['colonization-of-india'].story.chapters[0].html).toContain('Expanded account');
   });
 
-  it('releases an approved theme only after every required translation is complete', () => {
+  it('publishes English immediately and waits for complete translations to release localized themes', () => {
     fs.mkdirSync(path.join(root,'content/articles'));
     fs.writeFileSync(path.join(root,'content/articles/colonization.md'),draft());
     const source = matter(draft());
@@ -53,6 +53,8 @@ describe('Theme timeline approval gate', () => {
       fs.writeFileSync(path.join(directory,'colonization.md'),translated);
     }
     writeThemeStories(root,root,[article]);
+    expect(JSON.parse(fs.readFileSync(path.join(root,'theme-stories.json')))['colonization-of-india'].story.chapters.length).toBe(1);
+    writeThemeStories(root,root,[article],{},LANGUAGES[0]);
     expect(JSON.parse(fs.readFileSync(path.join(root,'theme-stories.json')))).toEqual({});
     const directory=path.join(root,'content/translations',LANGUAGES.at(-1),'articles');
     fs.mkdirSync(directory,{recursive:true});

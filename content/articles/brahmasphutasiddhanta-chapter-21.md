@@ -1,713 +1,712 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 21: on the celestial sphere'
+title: "Brahmasphutasiddhanta — Chapter 21"
 excerpt: >-
-  An original meaning and contextual explanation of Brahmagupta’s Golādhyāya,
-  covering terrestrial and celestial geometry, planetary orbits, sine-table
-  construction, epicyclic models, eclipses, and the armillary sphere.
+  An English translation and mathematical explanation of all sixty-eight verses of
+  Chapter 21 (Golādhyāya) of Brahmagupta's Brahmasphutasiddhanta, covering
+  cosmic spheres and polar phenomena, yojana orbital circumferences and physical
+  diameters of the Earth, Sun, and Moon, sine-table geometry, epicyclic models,
+  Brahmagupta's defense of Rāhu alongside eclipse geometry, and the 51 circles
+  of the celestial sphere.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 21
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 200b4b0f57712fa3bacc77fcd59c0a9e2386ad7acc1fa0544634aa4270939eb0
+textSourceHash: "200b4b0f57712fa3bacc77fcd59c0a9e2386ad7acc1fa0544634aa4270939eb0"
 ---
 
-In the twenty-first chapter of the *Brāhmasphuṭasiddhānta*, titled *Golādhyāya* (“Chapter on the Sphere”), Brahmagupta presents the geometrical and physical rationale (*vāsanā*) underlying his astronomical rules. He begins with the spherical Earth suspended in space inside the nested planetary orbits, explains the apparent diurnal rotation at the poles and equator, gives the dimensions of the cosmos and the planets, derives trigonometric sines (*jyā-prakaraṇa*), expounds the eccentric and epicyclic models of true planetary motion (*sphuṭagati-vāsanā*), calculates Earth’s shadow and planetary angular diameters, defends the traditional *Rāhu* eclipse doctrine against Āryabhaṭa and Varāhamihira, and concludes with the construction of the armillary sphere (*golabandhādhikāra*) and a census of its fixed and moving circles.
+In Chapter 21 (*Golādhyāya*, "Chapter on the Celestial Sphere"), Brahmagupta explains the three-dimensional spherical geometry underlying all planetary calculations in the treatise. Opening with the concentric arrangement of planetary spheres around the central Earth (*bhūgola*) and the differing diurnal appearances of the heavens at Mount Meru (the north pole), the south pole, and equatorial Laṅkā (21.1–21.10), he gives the *yojana* circumferences of the planetary orbits and derives the geometry of the sine table (21.11–21.22).
 
-In Sudhākara Dvivedin’s 1902 Benares edition (as preserved in the Digital Library of India scan), book pages 364–365 containing verse 21.16 are absent, and the 1902 print’s verse numbering skips directly from 35 to 37; verses 21.17–23 are verified against the GRETIL edition of the *Jyā-prakaraṇa*. Each **Meaning** renders the Sanskrit verse into direct English, and each **Explanation** follows its mathematical and astronomical content. [1, 2]
+He then reviews the epicyclic and eccentric (*pratimaṇḍala*) mechanisms (21.23–21.31) and states the physical diameters of the Earth (1,581 *yojanas*), Sun (6,522 *yojanas*), and Moon (480 *yojanas*) to derive Earth's shadow diameter at the Moon's distance (21.32–21.34). In verses 21.35–21.46, Brahmagupta takes a notable polemical stance: after summarizing the geometric objection of Varāhamihira, Āryabhaṭa, Śrīṣeṇa, and Viṣṇucandra against the mythological eclipse demon Rāhu, he defends traditional Vedic and *Smṛti* accounts by proposing that Rāhu enters Earth's shadow during lunar eclipses and matches the Moon's disk during solar eclipses. The final section (21.47–21.68) defines all great circles, parallax components, and the fifty-one moving circles of the sphere. Each **Meaning** translates the Sanskrit directly, and each **Explanation** outlines the spherical geometry and historical context. [1]
 
 ## 21.1
 
 ### Meaning
 
-The revolution of the planets and stars is not the same everywhere for dwellers on Earth; knowledge of this comes from the sphere, and therefore I shall expound the sphere.
+Because the revolution of the planets and stars does not appear the same everywhere to dwellers on Earth, and knowledge of it comes from the celestial sphere (*gola*), I shall now expound the *gola*.
 
 ### Explanation
 
-Brahmagupta states the purpose of the *Golādhyāya*: because the rising, setting, and daily paths of celestial bodies vary with terrestrial latitude, spherical geometry (*gola*) is required to explain them.
+Introduces spherical astronomy (*gola*) as the geometric foundation explaining why rising, setting, day length, and meridian altitudes vary with terrestrial latitude.
 
 ## 21.2
 
 ### Meaning
 
-Surrounded by the orbits of the Moon, Mercury, Venus, the Sun, Mars, Jupiter, and Saturn, inside the stellar sphere, the terrestrial globe is sustained by the good and bad deeds of living beings.
+Surrounded by the orbits (*kakṣyā*) of the Moon, Mercury, Venus, the Sun, Mars, Jupiter, and Saturn, inside the stellar sphere (*bhakakṣyā*), stands the spherical Earth (*bhūgola*), inhabited by beings according to their auspicious and inauspicious deeds.
 
 ### Explanation
 
-The spherical Earth (*bhūgola*) sits at the center of concentric planetary spheres (*kakṣyā*) ordered outward from the Moon to Saturn, all enclosed within the sphere of fixed stars (*bhakakṣyā*).
+Sets out the geocentric cosmological order of the seven classical luminaries inside the sphere of fixed stars.
 
 ## 21.3
 
 ### Meaning
 
-The terrestrial globe is in space; above it on Meru dwell the gods, and below it the demons; in space, at the ends of the celestial axis, lie their two poles, above and below.
+In space stands the spherical Earth; upon its top at Meru dwell the gods (*devas*), and at its bottom dwell the *daityas*; in space at the ends of the stellar axis stand their two poles (*dhruvau*), above and below.
 
 ### Explanation
 
-On the spherical Earth, Mount Meru marks the north pole (the abode of the *devas*) and the antipodal south pole marks the abode of the *daityas*. The celestial axis (*bhagaṇākṣa*) passes through both poles.
+Identifies the north and south terrestrial poles (Meru and the antipodal pole) aligned with the north and south celestial poles.
 
 ## 21.4
 
 ### Meaning
 
-Bound to the two poles, the circle of stars, situated on the horizon, revolves clockwise for the gods and counter-clockwise for the demons, impelled by the *pravaha* wind.
+Bound to the two poles and driven by the *pravaha* wind, the stellar wheel (*uḍucakra*) resting on the horizon revolves clockwise (*savyaga*) for the immortals (*amaras*) and counterclockwise (*apasavyaga*) for the *asuras*.
 
 ### Explanation
 
-At the north pole, the celestial equator coincides with the horizon and stars circle horizontally clockwise (*savyaga*); at the south pole, they circle counter-clockwise (*apasavyaga*), driven by the *pravaha* wind.
+Describes the apparent horizontal circling of the stars at the two poles in opposite directions as seen from the north and south polar horizons.
 
 ## 21.5
 
 ### Meaning
 
-Elsewhere, in whatever direction one goes, the stellar cage rises and the pole dips; at Laṅkā, the stellar sphere moves east-to-west, with both poles on the horizon.
+Elsewhere, in whatever direction one travels, the stellar cage (*bhapañjara*) rises and the pole dips (or rises toward the direction traveled); at Laṅkā (on the equator), the stellar wheel moves due east-to-west, and both poles lie on the horizon.
 
 ### Explanation
 
-Moving away from Meru toward the equator lowers the pole star toward the horizon and tilts the celestial sphere. At Laṅkā on the equator, both poles lie on the horizon and stars rise and set perpendicularly.
+Describes the tilt of the celestial pole equal to terrestrial latitude (`φ`), reducing to `0°` on the equator where all celestial circles rise and set perpendicularly.
 
 ## 21.6
 
 ### Meaning
 
-The gods see the Sun moving clockwise on the horizon, the demons counter-clockwise; at the equinox, people situated in the zero-latitude region see it moving due west.
+The gods see the Sun moving clockwise on the horizon, the *asuras* see it moving counterclockwise, and people situated on the equator (*nirakṣadeśa*) see it moving due west at the equinox (*viṣuvati*).
 
 ### Explanation
 
-At the poles the Sun circles parallel to the horizon when on the equator; at the zero-latitude equator (*nirakṣa-deśa*) on the equinoctial day, it rises due east, passes through the zenith, and sets due west.
+Contrasts polar diurnal motion along the horizon with the vertical east-to-west transit of the equinoctial Sun at the equator.
 
 ## 21.7
 
 ### Meaning
 
-The gods always see the northern half of the ecliptic beginning with Aries moving clockwise; the demons see the southern half beginning with Libra moving counter-clockwise.
+The gods always see the northern half of the ecliptic (*apamaṇḍala*) beginning with Aries moving clockwise, and the *daityas* see the southern half beginning with Libra moving counterclockwise.
 
 ### Explanation
 
-The northern six signs (Aries through Virgo) remain above the north-polar horizon, giving the gods continuous daylight while the Sun is north of the equator; the southern six signs (Libra through Pisces) remain above the south-polar horizon for the demons.
+Because the north and south poles' horizons coincide with the celestial equator, Aries–Virgo (`δ > 0`) remains continuously visible at the north pole and Libra–Pisces (`δ < 0`) at the south pole.
 
 ## 21.8
 
 ### Meaning
 
-Gods and demons see the Sun risen once for half a solar year; those on the Moon, the ancestors, see it for half a lunar month; humans on Earth see it for their own day.
+The gods and *daityas* see the Sun risen once for half a solar year; the ancestors (*pitṛs*) residing on the Moon see it for half a lunar month; and humans on Earth see it for their own daytime.
 
 ### Explanation
 
-A single "day" lasts six months at the terrestrial poles, half a synodic month (about 15 civil days) for the *pitṛs* (ancestors) residing on the Moon, and one sunrise-to-sunset interval for humans on Earth.
+Compares the length of a single daylight period at the poles (6 months), on the Moon (~14.77 Earth days), and at mid-latitudes.
 
 ## 21.9
 
 ### Meaning
 
-At a quarter of Earth’s circumference from the top and bottom of Earth lies Laṅkā; north of Laṅkā lies Avantī at one-fifteenth of Earth’s circumference.
+At one-fourth of the Earth's circumference from the top (north pole) and bottom (south pole) lies Laṅkā; north of Laṅkā lies Avantī (Ujjayinī) at one-fifteenth of the Earth's circumference.
 
 ### Explanation
 
-Laṅkā sits on the equator, $90^\circ$ (one-fourth of the circumference) from both Meru and the south pole. Avantī (Ujjain) lies on the prime meridian north of Laṅkā at $1/15$ of the circumference, i.e., $24^\circ$ north latitude.
+Places Laṅkā at `90°` from the poles (`0°` latitude) and Ujjayinī (*Avantī*) at `360° / 15 = 24°` north latitude.
 
 ## 21.10
 
 ### Meaning
 
-From the product of latitude degrees and Earth’s circumference divided by the degrees of a circle, one obtains the yojanas to the equator; similarly, from zenith-distance degrees when the Sun is overhead, and other distances by proportion.
+Multiplying the latitude degrees (*akṣāṃśa*) by the Earth's circumference and dividing by the degrees of a circle (`360°`) gives the *yojanas* from the equator (*viṣuvat*); similarly, the zenith-distance degrees (*natabhāga*) give the *yojanas* beneath the Sun, and other distances follow by proportion.
 
 ### Explanation
 
-Arc distance along a meridian in *yojanas* is proportional to angular separation:
-$$\text{Distance} = \frac{\phi \cdot C_{\text{Earth}}}{360^\circ}$$
-where $\phi$ is the latitude (or zenith distance when the Sun is at the zenith).
+Converts angular terrestrial arc along a meridian into linear *yojanas*: `d = (θ / 360°) · C_Earth`.
 
 ## 21.11
 
 ### Meaning
 
-The circumference of the sky in yojanas is the Moon’s revolutions multiplied by 324,000 (*śūnya-kha-kha-jināgni-guṇāḥ*); divided by the revolutions of any planet, this gives its orbit; the Sun’s orbit is one-sixtieth of the stellar sphere.
+The circumference of the sky in *yojanas* (*ambarayojanaparidhi*) equals the Moon's *kalpa* revolutions multiplied by `324,000` (`śūnya-kha-kha-jina-agni`); divided by any planet's *kalpa* revolutions, it gives that planet's orbital circumference (*kakṣyā*); the Sun's [star-arc] is one-sixtieth of a star-motion.
 
 ### Explanation
 
-Using the *bhūtasaṅkhyā* notation (*śūnya* = 0, *kha* = 0, *kha* = 0, *jina* = 24, *agni* = 3 → 324,000), the circumference of the outermost sky-sphere (*ākāśa-kakṣyā*) equals $324,000 \times R_{\text{Moon}}$, where $R_{\text{Moon}}$ is the Moon’s revolutions in a *kalpa*. Dividing this constant by any planet’s *kalpa* revolutions yields that planet’s orbital circumference in *yojanas*, and the stellar sphere (*bhakakṣyā*) is $60$ times the Sun’s orbit.
+Defines the *yojana* radius/circumference of the stellar sphere (`C_sky = 324,000 · R_Moon`) and sets each planet's orbital circumference inversely proportional to its revolution count: `C_planet = C_sky / R_planet`.
 
 ## 21.12
 
 ### Meaning
 
-In sixty solar years, planets travel yojanas equal to the stellar circumference, and in the revolutions of a kalpa they travel yojanas equal to the sky’s circumference—all planets traverse equal yojanas in their own orbits.
+Planets travel equal distances in *yojanas* along their own orbits during the revolutions of a *kalpa*—sixty *yojanas* equal to the stellar circumference (`bhaparidhi`) / sky circumference (`khaparidhi`).
 
 ### Explanation
 
-In Brahmagupta’s geocentric model, all planets share the same linear orbital speed in *yojanas* per unit time, so the product of a planet’s orbital circumference and its number of revolutions in a *kalpa* is constant across all planets.
+States the shared physical-speed principle of classical Indian astronomy: every planet moves the same linear distance in *yojanas* per day and per *kalpa*, so `C_planet · R_planet = C_sky`.
 
 ## 21.13
 
 ### Meaning
 
-Below the stellar sphere lie, in order, the orbits of Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon; starting from Saturn, they are progressively faster in angular motion.
+Below the stellar sphere lie in order the orbits of Saturn, Jupiter, Mars, the Sun, Venus, Mercury, and the Moon; arranged by angular motion in arcminutes (`kalābhukti`), they grow faster from Saturn inward.
 
 ### Explanation
 
-Because all planets move at the same linear speed, those on smaller, lower orbits complete revolutions in less time and therefore have greater angular daily motion (*kalābhukti*).
+Orders the seven classical orbits from outermost/slowest (Saturn) to innermost/fastest (Moon) according to mean angular velocity.
 
 ## 21.14
 
 ### Meaning
 
-Degrees of a sign are small on a small circle and large on a large circle; the Moon completes its small circle in a short time, while Saturn completes its great circle in a long time.
+Small [circles] are traversed in small degrees/times, and large [circles] in large ones: the Moon completes its small circle in a short time, whereas Saturn completes its vast circle in a long time.
 
 ### Explanation
 
-A degree of arc corresponds to fewer *yojanas* on a smaller orbit than on a larger one, explaining why the Moon’s orbital period is brief and Saturn’s is long.
+Explains why equal linear speeds produce rapid angular motion on the small lunar orbit (~27.3 days) and slow angular motion on the large Saturnian orbit (~29.5 years).
 
 ## 21.15
 
 ### Meaning
 
-The square root of the square of the minutes in a circle divided by ten is its diameter; half of that is the radius, for determining the yojana-hypotenuse.
+The square root of the square of the arcminutes of a circle (`21,600'²`) divided by ten (`sqrt(21,600² / 10)`) is its diameter; half of that is the radius (*vyāsārdha*), used for measuring distances in *yojanas*.
 
 ### Explanation
 
-Taking $\pi \approx \sqrt{10}$ and the circle’s circumference as $21,600'$ (minutes of arc), the diameter is $\sqrt{21,600^2 / 10} \approx 6,830.5'$, and the radius (*vyāsārdha*) is half of this, used to scale angular distances into *yojana* distances (*yojana-karṇa*).
+Uses the traditional *siddhāntic* approximation `π ≈ √10` (`21,600 / √10 ≈ 6830.5` diameter, `R ≈ 3415.25'` for *yojana*-scaling calculations).
 
 ## 21.16
 
 ### Meaning
 
-Having placed marks at eighth-parts of a sign from the quadrant-junctions in direct and reverse order, one should stretch cords between pairs of marks; these are the chords, and half of them are the half-chords (sines).
+Marking the signs and eighth-parts of signs (`3° 45'` intervals) forward and backward from the quadrant junctions, stretch cords between pairs: half of each chord is a sine (*jyā*).
 
 ### Explanation
 
-Dividing each $90^\circ$ quadrant into 24 equal arcs of $3^\circ 45'$ (one-eighth of a $30^\circ$ sign), a chord stretched symmetrically across an arc $2\theta$ equals $2R \sin\theta$, and half of that chord is the Indian sine (*jyārdha* or *jyā*).
+Constructs the standard 24-entry quadrant sine table (`h = 90° / 24 = 3° 45' = 225'`) geometrically from half-chords of `2θ` (in the batch JSON, verses are numbered sequentially `21.16`–`21.68` despite printed numbering jumps).
 
 ## 21.17
 
 ### Meaning
 
-The half-chords are the half-chords [sines]; the differences of the half-chords are the sine-differences; taken in reverse from the end, they are cosines, or the arrow (*iṣu*) is the versed sine, and the arc is obtained from both.
+The half-chords (*jyārdhas*) of half-chords, and the differences between consecutive half-chords (*jyākhaṇḍas*), or taken in reverse from the end, give the versed sine (*utkramajyā* / *iṣu*); from these two comes the arc (*dhanus*).
 
 ### Explanation
 
-Brahmagupta defines the tabular sine differences (*jyākhaṇḍa*), the cosine (*koṭijyā*, reading the table in reverse from $90^\circ$), and the versed sine (*utkramajyā* or *iṣu*, literally “arrow”).
+Defines tabular sine differences (`Δjyā`) and versed sines (`utkramajyā(θ) = R − R cos θ`) used for linear interpolation of sines and inverse sines.
 
 ## 21.18
 
 ### Meaning
 
-From the fourth parts of one, two, and three times the square of the radius taken separately, the square roots are the eighth, twelfth, and sixteenth sine-segments; from these, the others follow.
+From one, two, and three times the square of the radius divided separately by four (`R²/4`, `2R²/4`, `3R²/4`), the square roots give the eighth, twelfth, and sixteenth sine-segments (`30°`, `45°`, `60°`), and from those come the others.
 
 ### Explanation
 
-For $R$ divided into 24 steps of $3^\circ 45'$:
-- 8th sine ($\sin 30^\circ$): $\sqrt{R^2 / 4} = R/2$
-- 12th sine ($\sin 45^\circ$): $\sqrt{2R^2 / 4} = R/\sqrt{2}$
-- 16th sine ($\sin 60^\circ$): $\sqrt{3R^2 / 4} = R\sqrt{3}/2$.
+Computes the exact reference sines:
+- `R sin 30° = √(R²/4) = R/2` (8th segment)
+- `R sin 45° = √(2R²/4) = R/√2` (12th segment)
+- `R sin 60° = √(3R²/4) = R √3/2` (16th segment),
+from which the remaining entries follow by half-angle and complementary identities.
 
 ## 21.19
 
 ### Meaning
 
-Subtracting one-fourth of the sum of the squares of the equal-segment sine and versed sine from the square of the radius, the square root of that [subtracted part] is the first [half-arc sine], and the square root of the remainder is the second.
+Subtract one-fourth of the sum of the squares of equal direct and versed sines (`(jyā² + utkramajyā²) / 4`) from the square of the radius (`R²`), and take the square root; or take `sqrt((jyā² + utkramajyā²)/4)` for the half-angle sine: this is the first method.
 
 ### Explanation
 
-Given $\sin\theta$ and $\text{versin}\,\theta = R - \cos\theta$, the chord of $\theta$ is $c = \sqrt{\sin^2\theta + \text{versin}^2\theta}$. Half this chord gives the sine of $\theta/2$:
-$$\sin\frac{\theta}{2} = \sqrt{\frac{\sin^2\theta + \text{versin}^2\theta}{4}}, \qquad \cos\frac{\theta}{2} = \sqrt{R^2 - \frac{\sin^2\theta + \text{versin}^2\theta}{4}}$$
+States the half-angle sine identity `R sin(θ/2) = ½ √((R sin θ)² + (R (1 − cos θ))²)` and its complement `R cos(θ/2) = √(R² − (R sin(θ/2))²)`.
 
 ## 21.20
 
 ### Meaning
 
-The half-segments of that [arc] and the [segments] equal to twenty-four minus that are the first and second in the generation of the 4th, 2nd, 1st, 10th, 11th, 5th, 7th, 6th, 3rd, 9th, and following [sines].
+Its half-segments, equal to twenty-four minus that, form the second method in generating [the table]: `4, 2, 1, 10, 11, 5, 7, 6, 3, 9, ...` (numerical sine values/differences).
 
 ### Explanation
 
-Applying the half-angle rule repeatedly starting from the 8th ($30^\circ$), 12th ($45^\circ$), and 16th ($60^\circ$) sines—and taking their complements ($24 - k$)—generates the remaining tabular sines (*bhūtasaṅkhyā*: *kṛta* = 4, *yamala* = 2, *eka* = 1, *diś* = 10, *īśa* = 11, *iṣu* = 5, *sapta* = 7, *rasa* = 6, *guṇa* = 3, *nava* = 9).
+Refers to the remaining subdivisions in constructing the 24-entry sine table (`24` = *jina*) and lists *bhūtasaṅkhyā* tabular numerals.
 
 ## 21.21
 
 ### Meaning
 
-In this way, few or many chord-segments—starting with the initial segments, the half-chords of one-sixth, one-fourth, and one-third of the circle’s circumference—can be produced.
+Thus the sine-segments—few or many—and the first segments, give the half-chords of the sixth (`60°`), fourth (`90°`), and third (`120°`) parts of the circle's circumference.
 
 ### Explanation
 
-The halving method of 21.20–21 is general: starting from the half-chords of $60^\circ$ ($1/6$ of the circle, i.e., $\sin 30^\circ$), $90^\circ$ ($1/4$, $\sin 45^\circ$), and $120^\circ$ ($1/3$, $\sin 60^\circ$), one can generate a sine table with any desired number of subdivisions (such as 24, 48, or 96).
+Summarizes how chord bisection yields the sines of `60°`, `45°`, `30°`, `15°`, and all intermediate subdivisions.
 
 ## 21.22
 
 ### Meaning
 
-Or from the diameter multiplied by the versed sine of the equal segment, or from a fourth part of that, having formed the said segments, there is no derivation of half-chords shorter than this.
+Or from the diameter multiplied by equal versed-sine segments divided by four, forming the stated segments gives the half-chords—there is no shorter method than this.
 
 ### Explanation
 
-Using the identity $\sin^2(\theta/2) = \frac{1}{2} R \, \text{versin}\,\theta = \frac{1}{4} (2R) \, \text{versin}\,\theta$, Brahmagupta notes that no simpler method exists for generating a sine table.
+Notes the direct versed-sine chord formula `chord(θ)² = 2R · versine(θ)` (`R sin(θ/2) = √(R · utkramajyā(θ) / 2)`), praising its conciseness.
 
 ## 21.23
 
 ### Meaning
 
-The center of the concentric orbit lies at Earth’s center; the mean planet moves on its own orbit, forward with respect to the *mandocca* and backward with respect to the *śīghrocca*.
+With the center of the concentric orbit (*kakṣyāmaṇḍala*) at the center of the Earth, the mean planet revolves on its own orbit—in direct order from the *mandocca* (apogee) and in reverse order from the *śīghrocca*.
 
 ### Explanation
 
-In the *kakṣyāmaṇḍala* (concentric deferent) centered at Earth, the mean planet advances eastward relative to its apogee (*mandocca*) and appears to move relatively backward with respect to the *śīghrocca* (conjunction point).
+Sets up the spherical-epicyclic kinematics relative to the geocentric concentric circle.
 
 ## 21.24
 
 ### Meaning
 
-The center of the epicycle moves on the mean planet’s position from its own apogee; on its circumference, the planet moves backward from the *mandocca* and forward from the *śīghrocca*.
+The center of the epicycle (*nīcoccavṛtta*) moves at the mean planet's position from its apogee, while on its circumference the planet moves counterclockwise from the *mandocca* and [with direct/reverse alignment] from the *śīghrocca*.
 
 ### Explanation
 
-In the epicyclic (*nīcocca-vṛtta*) representation, the epicycle center moves along the deferent at the mean rate, while the planet revolves on the epicycle’s rim counter-clockwise for the *manda* anomaly and clockwise for the *śīghra* anomaly.
+Explains the epicyclic motion that keeps the planet's apse line parallel and produces retrograde/direct anomalies equivalent to the eccentric circle.
 
 ## 21.25
 
 ### Meaning
 
-Because an observer on Earth does not see the planet coinciding with the mean planet on the orbit, the angular difference between them is negative or positive to the mean planet to yield the true planet.
+Because a terrestrial observer sees the true planet on its orbit as not equal to the mean position in direct motion, that difference-result (*madhyāntara*) is subtracted from or added to the mean planet.
 
 ### Explanation
 
-Because the epicycle displaces the planet from the center of the epicycle, the line of sight from Earth differs from the mean longitude by the equation of center (*manda-phala*) or *śīghra-phala*, which is added or subtracted to obtain the true longitude.
+Accounts for the equation of center (*mandaphala*) and *śīghra* equation (*śīghraphala*) as geometric parallax between the epicyclic position and the concentric line of sight.
 
 ## 21.26
 
 ### Meaning
 
-The *koṭiphala* lies above the radius in the first and last quadrants, and below in the second and third; thus the *koṭi* is the radius increased or diminished by it.
+Because the *koṭiphala* extends outward beyond the radius (*vyāsārdha*) in the first and fourth quadrants and inward in the second and third quadrants, it is added to or subtracted from the radius to form the *koṭi*.
 
 ### Explanation
 
-In the *śīghra* triangle, the cosine-projection *koṭiphala* is added to the radius $R$ when the *śīghra* anomaly is in quadrants 1 or 4 (near apogee), and subtracted from $R$ in quadrants 2 or 3 (near perigee), giving the *koṭi* side of the right triangle.
+Defines the horizontal/apse-line leg `koṭi = R ± koṭiphala` (`+` in Q1/Q4 near apogee, `−` in Q2/Q3 near perigee).
 
 ## 21.27
 
 ### Meaning
 
-The hypotenuse is the square root of the sum of the squares of that [*koṭi*] and the *bhujaphala*; the radius multiplied by the *bhujaphala* and divided by that hypotenuse—its arc is the *śīghra* equation by calculation.
+The square root of the sum of the squares of that *koṭi* and the *bhujaphala* is the hypotenuse (*karṇa*); the radius multiplied by the *bhujaphala* and divided by the *karṇa* gives the sine whose arc is the *śīghra* equation (*phala*) by calculation.
 
 ### Explanation
 
-With $\text{karṇa} = \sqrt{(R \pm \text{koṭiphala})^2 + \text{bhujaphala}^2}$, the *śīghra* equation is:
-$$\sin(\text{śīghra-phala}) = \frac{R \cdot \text{bhujaphala}}{\text{karṇa}}$$
+Derives the standard *śīghra* equation: `karṇa = √((R ± koṭiphala)² + bhujaphala²)`, and `R sin(śīghraphala) = (R · bhujaphala) / karṇa`.
 
 ## 21.28
 
 ### Meaning
 
-The hypotenuse divided by the radius and multiplied by the epicycle circumference is the multiplier of the *bāhu* and *koṭi*; in the *manda* operation, done repeatedly, the result equals the first—hence there is no hypotenuse here.
+The *karṇa* divided by the radius (*trijyā*) and multiplied by the epicycle circumference is the multiplier of *bāhu* and *koṭi*; in the *manda* operation, this result is iteratively equal to the first, and hence there is no [variable] *karṇa* needed there.
 
 ### Explanation
 
-For the *śīghra* step, the epicycle scales with the *karṇa*. For the *manda* step, Brahmagupta argues that iterating with the *manda-karṇa* yields essentially the same result as the first approximation, so no *manda-karṇa* adjustment is needed.
+Explains the variable-epicycle scaling (`C_eff = C · karṇa / R`) and notes that for the small *manda* eccentricity, iterating on the mean anomaly approximates the true equation without explicitly computing a separate *mandakarṇa*.
 
 ## 21.29
 
 ### Meaning
 
-The apogee (*ucca*) is posited to account for planetary motion, and likewise the node (*pāta*); the decrease or increase in daily motion and in angular diameter occurs by reason of the hypotenuse.
+The apogee (*ucca*) and the node (*pāta*) are posited in order to account for planetary motion; and the variation (increase and decrease) of daily motion and angular diameter arises because of the *karṇa* (geocentric distance).
 
 ### Explanation
 
-The *ucca* models longitudinal anomaly on the ecliptic, and the *pāta* (node) models latitudinal deviation (*vikṣepa*). Changes in a planet’s true daily speed (*bhukti*) and apparent disk size (*māna*) depend on its varying distance (*karṇa*) from Earth.
+Explains the physical meaning of the *ucca* (producing variable angular velocity and distance) and *pāta* (producing ecliptic latitude).
 
 ## 21.30
 
 ### Meaning
 
-The orbit multiplied by the radius and divided by the minutes of a circle is the [mean] hypotenuse; multiplied by its own angular hypotenuse and divided by the radius, it becomes the true hypotenuse.
+The orbital circumference (*kakṣyā*) multiplied by the radius and divided by the arcminutes of a circle (`21,600'`) is the mean *karṇa* (mean distance in *yojanas*); multiplied by its own arcminute-*karṇa* and divided by the radius, it becomes the true *karṇa* (in *yojanas*).
 
 ### Explanation
 
-Converting a planet’s orbital circumference in *yojanas* to its mean distance:
-$$\bar{R}_{\text{yojana}} = \frac{\text{Kakṣyā} \cdot R}{21,600}, \qquad R_{\text{true, yojana}} = \frac{\bar{R}_{\text{yojana}} \cdot \text{karṇa}_{\text{kalā}}}{R}$$
+Converts mean orbital radius `R_orbit = C_orbit / (2π)` into the instantaneous geocentric distance `r_true = R_orbit · (karṇa_arcmin / R_tri)`.
 
 ## 21.31
 
 ### Meaning
 
-The diameters in yojanas of the earthy, fiery, and watery globes—Earth, Sun, and Moon—are respectively 1581 (*śaśi-vasu-tithi*), 6522 (*yama-pakṣa-śara-rasa*), and 480 (*śūnya-vasu-veda*).
+The diameters in *yojanas* of the bodies composed of earth, fire, and water—the Earth, Sun, and Moon—are respectively `1,581` (*śaśivasutithi*), `6,522` (*yamapakṣararasa*), and `480` (*śūnyavasuveda*).
 
 ### Explanation
 
-Using *bhūtasaṅkhyā* numerals, Brahmagupta states the physical diameters: Earth = $1,581$ *yojanas* (composed of earth, *mṛt*), Sun = $6,522$ *yojanas* (composed of fire, *dahana*), and Moon = $480$ *yojanas* (composed of water, *jala*).
+States Brahmagupta's physical diameters (reading *bhūtasaṅkhyā* digits right-to-left):
+- Earth: `1,581` *yojanas*
+- Sun: `6,522` *yojanas*
+- Moon: `480` *yojanas*.
 
 ## 21.32
 
 ### Meaning
 
-Subtract the Moon’s true hypotenuse multiplied by the difference of the Sun’s and Earth’s diameters and divided by the Sun’s hypotenuse from Earth’s diameter; this is the diameter of Earth’s shadow at the Moon’s orbit.
+Multiply the difference between the Sun's and Earth's diameters (`D_Sun − D_Earth`) by the Moon's true distance (*indusphuṭakarṇa*), divide by the Sun's distance (*arkakarṇa*), and subtract from the Earth's diameter: this gives the diameter of Earth's shadow at the Moon's orbit.
 
 ### Explanation
 
-By similar triangles, the linear diameter of Earth’s shadow cone at the Moon’s distance is:
-$$d_{\text{shadow}} = d_{\text{Earth}} - \frac{R_{\text{Moon}} (d_{\text{Sun}} - d_{\text{Earth}})}{R_{\text{Sun}}}$$
+States the linear shadow-cone formula (identical to 23.10 before angular conversion):
+`D_shadow = D_Earth − (D_Sun − D_Earth) · (r_Moon / r_Sun)`.
 
 ## 21.33
 
 ### Meaning
 
-That multiplied by the radius and divided by the Moon’s hypotenuse gives the angular minutes of the shadow; likewise, the radius multiplied by the diameters of the Sun and Moon and divided by their own hypotenuses [gives their angular diameters].
+Multiplying that by the radius (*vyāsārdha*) and dividing by the Moon's distance (*śaśikarṇa*) gives the arcminutes of Earth's shadow; likewise, the radius multiplied by the diameters of the Sun and Moon and divided by their own distances [gives their angular diameters].
 
 ### Explanation
 
-Dividing any linear diameter in *yojanas* by the body’s distance (*karṇa*) and multiplying by the trigonometric radius $R$ converts the linear size into angular minutes of arc.
+Converts physical diameters in *yojanas* into apparent angular diameters in arcminutes (`D_ang = R · D_yojana / r_yojana`).
 
 ## 21.34
 
 ### Meaning
 
-The obscurer of the Moon is large, since when half-eclipsed its horns are blunt; the Sun’s obscurer is small, since when half-eclipsed its horns are sharp.
+[Objectors argue:] "Because the Moon's obscurer is large, its horns are blunt when half-eclipsed, whereas the half-eclipsed Sun has sharp horns because its obscurer is small—"
 
 ### Explanation
 
-Geometrically, a larger circular occulter produces blunter cusps at mid-eclipse, whereas a smaller occulter produces sharper cusps. Observation confirms that Earth’s shadow (obscuring the Moon) is much larger than the Moon’s disk (obscuring the Sun).
+Begins Brahmagupta's summary of the optical/geometric arguments given by earlier astronomers against Rāhu causing eclipses (continued in 21.35–21.37).
 
 ## 21.35
 
 ### Meaning
 
-If Rāhu eclipses the Moon from the eastern side, why not the Sun likewise? As the half-duration of the Moon’s eclipse is large, why is the Sun’s not so?
+"—if Rāhu eclipses the Moon from the eastern side, why does he not eclipse the Sun from the same side? And why is the half-duration of the Moon's eclipse large, while that of the Sun is not?"
 
 ### Explanation
 
-Note that in Sudhākara’s 1902 print, verse 35 is followed directly by 37. Brahmagupta begins his polemic against the earlier astronomers who rejected Rāhu completely, rhetorically summarizing their objections: why does a lunar eclipse begin on the east and last longer than a solar eclipse (which begins on the west)?
+Continues the objectors' dilemma: lunar eclipses start on the Moon's eastern limb and last longer, whereas solar eclipses begin on the Sun's western limb and are shorter.
 
 ## 21.36
 
 ### Meaning
 
-Is there a different Sun and a different Rāhu for each region during a solar eclipse, since the obscured portion differs? Therefore eclipses of the Sun and Moon are not caused by Rāhu.
+"—and why are the Sun and Rāhu different for every terrestrial region in a solar eclipse, causing different obscurations? Therefore eclipses of the Sun and Moon are NOT caused by Rāhu!"
 
 ### Explanation
 
-Continuing the opponent’s argument: because solar eclipses vary in magnitude by observer location (due to parallax), a single physical demon Rāhu cannot explain them; hence they concluded Rāhu does not cause eclipses.
+Summarizes the parallax argument: solar eclipse magnitude varies with observer location, which opponents took as proof that the Moon—not a distant Rāhu—eclipses the Sun.
 
 ## 21.37
 
 ### Meaning
 
-Thus Varāhamihira, Śrīṣeṇa, Āryabhaṭa, Viṣṇucandra, and others have spoken against common usage and outside the Vedas, Smṛtis, and Saṃhitās.
+Thus Varāhamihira, Śrīṣeṇa, Āryabhaṭa, Viṣṇucandra, and others have spoken things contrary to general consensus and outside the Veda, *Smṛti*, and *Saṃhitās*.
 
 ### Explanation
 
-Brahmagupta names four predecessors—Varāhamihira, Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra—and condemns their rejection of Rāhu as contrary to popular tradition and the sacred scriptures (*Veda*, *Smṛti*, and *Saṃhitā*).
+Rebukes his astronomical predecessors by name for rejecting the scriptural Rāhu account outright rather than reconciling it with mathematical geometry.
 
 ## 21.38
 
 ### Meaning
 
-If it were so, then the eclipse effects declared by Garga and others in the Saṃhitās—in their absence, there would be no fruit of fire-offerings, recitation, bathing, and the like.
+If it were so [that Rāhu is absent], then the eclipse observances declared by Garga and others in the *Saṃhitās* would be false, and without that, fire-oblations (*homa*), recitation (*japa*), and sacred baths (*snāna*) would yield no merit.
 
 ### Explanation
 
-Brahmagupta argues on ritual grounds: if eclipses were not caused by Rāhu, the astrological and ritual prescriptions of Garga’s *Saṃhitā* (such as *japa*, *homa*, and *snāna* during eclipses) would lose their efficacy.
+Defends the ritual efficacy of eclipse observances recorded in *Saṃhitā* and *Smṛti* literature.
 
 ## 21.39
 
 ### Meaning
 
-This twofold eclipse caused by Rāhu is established even among cowherds, women, and the like; here also, the great fruit of recitation, fire-offering, and bathing is established.
+Both eclipses are caused by Rāhu—this is established even among cowherds, women, and common folk; and the abundant merit of *japa*, *homa*, and bathing at those times is likewise established.
 
 ### Explanation
 
-He appeals to universal belief and ritual practice, maintaining that both solar and lunar eclipses are traditionally attributed to Rāhu.
+Appeals to universal popular tradition (*āgopālāṅganā*) alongside ritual practice.
 
 ## 21.40
 
 ### Meaning
 
-In the Smṛtis it is said: “There is no bathing at night except at the sight of Rāhu; when the Sun is seized by Rāhu, all water is equal to the Gaṅgā.”
+In the *Smṛtis* it is said that bathing at night is forbidden except upon seeing Rāhu; and when the Sun is seized by Rāhu, all water becomes equal to the Gaṅgā.
 
 ### Explanation
 
-Brahmagupta quotes Smṛti injunctions that explicitly name Rāhu as the occasion for nocturnal bathing and the sanctification of all waters during a solar eclipse.
+Cites *Smṛti* rules treating eclipses as special ritual occasions governed by Rāhu.
 
 ## 21.41
 
 ### Meaning
 
-“The demon Svarbhānu pierced the Sun with darkness”—this is a Vedic statement; therefore one should speak in such a way that there is harmony among Śruti, Saṃhitā, and Smṛti.
+"The demon Svarbhānu pierced the Sun with darkness"—this is a Vedic utterance (*vedavākya*); therefore I state an explanation whereby *Śruti*, *Saṃhitā*, and *Smṛti* stand in harmony.
 
 ### Explanation
 
-Citing the Vedic account of Svarbhānu, Brahmagupta insists that astronomical explanation must be reconciled with *Śruti*, *Saṃhitā*, and *Smṛti* rather than contradicting them.
+Quotes the Vedic Svarbhānu reference and introduces his proposed synthesis in 21.42–21.46, uniting scriptural authority with spherical eclipse calculation.
 
 ## 21.42
 
 ### Meaning
 
-Rāhu obscures that [Moon] which enters the darkness of Earth’s shadow at the end of the bright fortnight, by the boon granted by the Lotus-born (Brahmā).
+Rāhu conceals that [Moon] which, at the end of the bright fifteenth *tithi* (full moon), enters the dark Earth-shadow (*bhūcchāyātamas*), by virtue of the boon granted by Brahmā (*kamalayoni*).
 
 ### Explanation
 
-Brahmagupta’s synthesis: physically, the Moon enters Earth’s shadow at full moon, and Rāhu—having received a boon from Brahmā—occupies that shadow to obscure the Moon.
+Proposes that during a lunar eclipse, Rāhu physically enters and acts through Earth's umbral cone, preserving the exact mathematical geometry of the Earth-shadow model.
 
 ## 21.43
 
 ### Meaning
 
-At the end of the month, the watery Moon, situated below, obscures the fiery Sun with its cooled heat—and Rāhu obscures that [part] of the Sun.
+When the watery Moon standing below obscures the fiery Sun at month's end (new moon), Rāhu—having his heat allayed—conceals the Sun there.
 
 ### Explanation
 
-Similarly, at new moon, the Moon passes below the Sun, and Rāhu occupies the Moon’s disk to produce the solar eclipse.
+Similarly identifies Rāhu's action with the Moon's transit across the Sun during a solar eclipse.
 
 ## 21.44
 
 ### Meaning
 
-Equal to the diameter of Earth’s shadow, situated in the Moon’s orbit, Rāhu obscures the Moon in a lunar eclipse; in a solar eclipse, equal to the Moon, he obscures the Sun.
+Equal in diameter to Earth's shadow and stationed in the lunar orbit during a lunar eclipse, Rāhu conceals the Moon; and during a solar eclipse, equal to the Moon, he conceals the Sun.
 
 ### Explanation
 
-Brahmagupta equates Rāhu’s effective size and position in each eclipse with the computed shadow-diameter (for lunar eclipses) and the lunar diameter (for solar eclipses), preserving the mathematical calculations intact.
+Maintains complete mathematical equivalence between the Rāhu synthesis and the computed shadow/lunar diameters (`D_Rāhu = D_shadow` at lunar eclipse, `D_Rāhu = D_Moon` at solar eclipse).
 
 ## 21.45
 
 ### Meaning
 
-Whatever exceeds [those diameters] of the dark-bodied Rāhu perishes because of being seen by the Sun; therefore Rāhu becomes equal in diameter to Earth’s shadow or the Moon.
+Whatever excess belongs to dark Rāhu's diameter vanishes because it is illumined/seen by the Sun; hence Rāhu becomes equal in diameter to Earth's shadow and to the Moon.
 
 ### Explanation
 
-To explain why Rāhu’s obscuration never exceeds the geometric shadow or lunar disk, Brahmagupta states that any portion of dark Rāhu extending beyond them is burned away by the Sun’s rays.
+Explains why only the shadow-sized or Moon-sized portion is observed as dark during an eclipse.
 
 ## 21.46
 
 ### Meaning
 
-Thus in an eclipse neither Earth’s shadow obscures the Moon nor the Moon the Sun; rather, Rāhu, stationed there and equal to their diameter, obscures the Moon and the Sun.
+Therefore neither Earth's shadow nor the Moon alone causes the eclipse; rather, stationed in them and equal to their diameters, Rāhu conceals the Moon and the Sun.
 
 ### Explanation
 
-Concluding the *Grahaṇavāsanā*, Brahmagupta asserts that mathematically the shadow and Moon give the exact geometry, while doctrinally Rāhu is the agent stationed within them.
+Concludes Brahmagupta's theological-astronomical reconciliation: the mathematical formulas of Chapters 4 and 5 remain completely unchanged while harmonizing with Vedic and *Smṛti* tradition.
 
 ## 21.47
 
 ### Meaning
 
-One circle is east-west, the prime vertical (*samamaṇḍala*); another is north-south, the meridian (*yāmyottara*); another is the horizon (*kṣitija*); in their center, like a girdle, is the terrestrial globe for the observer standing upon it.
+The east-west circle is the prime vertical (*samamaṇḍala*), the north-south circle is the meridian, and another is the horizon (*kṣitija*); like a girdle around them, at their center stands the Earth-globe with the observer upon it.
 
 ### Explanation
 
-Beginning the *Golabandhādhikāra* (construction of the armillary sphere), Brahmagupta places the prime vertical, meridian, and horizon as great circles around the central Earth-globe.
+Begins the systematic survey of the fixed reference circles of the celestial sphere (*gola*) centered on the observer.
 
 ## 21.48
 
 ### Meaning
 
-Attached at the east and west points, depressed and elevated from the horizon in the north and south by one’s own latitude degrees, is the six-o’clock circle (*unmaṇḍala*), causing decrease and increase of day and night.
+Attached at the east and west points, and depressed or elevated north and south from the horizon by the observer's latitude degrees (*svākṣāṃśa*), is the six-o'clock circle (*unmaṇḍala*), which causes the increase and decrease of day and night.
 
 ### Explanation
 
-The *unmaṇḍala* (hour circle passing through the east and west points and the celestial poles) is tilted from the horizon by the observer’s latitude $\phi$, marking the equinoctial sunrise/sunset plane that divides day and night.
+Defines the *unmaṇḍala* (the hour circle passing through the celestial poles and east-west points), whose separation from the horizon produces the ascensional difference (*caradala*).
 
 ## 21.49
 
 ### Meaning
 
-The celestial equator (*viṣuvanmaṇḍala*) stands above the prime vertical by one’s own latitude degrees, below on the south and north [?], and attached to the horizon at the east and west points.
+The celestial equator (*viṣuvanmaṇḍala*) stands inclined above/south of the prime vertical by the observer's latitude degrees, below toward the north, and meets the horizon at the east and west points.
 
 ### Explanation
 
-The celestial equator intersects the horizon at the east and west points and tilts southward from the zenith by the latitude $\phi$ (in the northern hemisphere).
+Locates the celestial equator tilted at colatitude `90° − φ` above the southern horizon.
 
 ## 21.50
 
 ### Meaning
 
-Attached to the celestial equator at the beginnings of Aries and Libra, [inclined] north at the beginning of Cancer and south at the beginning of Capricorn by twenty-four degrees (*jinabhāga*), is the ecliptic (*apamaṇḍala*); here moves the Sun.
+Attached to the celestial equator at Aries and Libra, the ecliptic (*apamaṇḍala*)—along which the Sun moves—lies `24°` (*jinabhāgaiḥ*) north at Cancer and `24°` south at Capricorn.
 
 ### Explanation
 
-The ecliptic intersects the celestial equator at $0^\circ$ Aries and $0^\circ$ Libra, with a maximum obliquity of $24^\circ$ (*jinabhāga*, 24).
+Defines the ecliptic (*apamaṇḍala*) inclined at obliquity `ε = 24°` (*jina* = 24) to the celestial equator.
 
 ## 21.51
 
 ### Meaning
 
-The nodes of the Moon and other planets revolve in the circle of stars, and likewise Earth’s shadow; from the node, like the ecliptic [from the equator], are the inclined orbits (*vimaṇḍala*) with their respective latitudes.
+The nodes (*pātas*) of the Moon and the other planets revolve, and Earth's shadow revolves `180°` (*bhārdhe*) opposite the Sun; from the node, the inclined orbital circles (*vimaṇḍalas*) tilt like the ecliptic by their respective latitudes (*svavikṣepa*).
 
 ### Explanation
 
-Each planet’s orbital plane (*vimaṇḍala*) is tilted relative to the ecliptic at its ascending node (*pāta*) by its maximum celestial latitude (*vikṣepa*).
+Defines the inclined orbital planes (*vimaṇḍalas*) of the Moon and five planets intersecting the ecliptic at their nodes.
 
 ## 21.52
 
 ### Meaning
 
-In these, the first half of the inclined orbit is northern and the second is southern; the Moon, Mars, Jupiter, and Saturn revolve [on them], while Mercury and Venus do so by their *śīghra* [anomaly].
+Among these, the first half of the inclined orbit (*vimaṇḍala*) is northern and the second half is southern; the Moon, Mars, Jupiter, and Saturn revolve by their *manda* motions, while Mercury and Venus revolve by their *śīghra* motions.
 
 ### Explanation
 
-From the ascending node through six signs, the planet has northern latitude; through the next six signs, southern latitude. For Mercury and Venus, the latitude is governed by the *śīghrocca* rather than the mean longitude.
+Specifies the northern (`0°–180°` from ascending node) and southern (`180°–360°`) halves of the orbital planes and notes how inner planets' latitudes depend on *śīghra* anomaly.
 
 ## 21.53
 
 ### Meaning
 
-Because the observer standing on Earth sees a planet situated on the circumference of the upper half of the vertical circle (*dṛgmaṇḍala*), that circle revolves toward the planet.
+Because the terrestrial observer sees a planet located on the upper half of the vertical circle (*dṛgmaṇḍala*), that circle always turns facing the planet.
 
 ### Explanation
 
-The vertical circle (*dṛgmaṇḍala*) passes through the zenith, nadir, and the celestial body, rotating in azimuth to track the planet.
+Defines the *dṛgmaṇḍala* (vertical circle passing through zenith, nadir, and the observed celestial body).
 
 ## 21.54
 
 ### Meaning
 
-The intersection of the horizon and ecliptic is the ascendant (*lagna*); oriented in the direction of the *lagnāgrā* is the *dṛkkṣepamaṇḍala*, north-south at the nonagesimal (*vitribhalagna*).
+The intersection of the horizon and the ecliptic is the Ascendant (*lagna*), marked in the direction of its *agrā*; the *dṛkkṣepamaṇḍala* is the vertical circle passing north-south through the nonagesimal (*vitribhalagna*).
 
 ### Explanation
 
-The *dṛkkṣepamaṇḍala* is the vertical circle passing through the zenith and the nonagesimal (*vitribhalagna*, $90^\circ$ behind the ascendant on the ecliptic), perpendicular to the ecliptic’s horizon-intersection direction.
+Defines the *lagna* (rising ecliptic point) and the *dṛkkṣepamaṇḍala* (vertical circle through the zenith and the *vitribhalagna*, `λ_lagna − 90°`, used in solar-eclipse parallax).
 
 ## 21.55
 
 ### Meaning
 
-North of the equator, at intervals equal to the degrees of declination of Aries and the rest, one should fasten three circles; in reverse order for Cancer and the rest, and for Libra and the rest [south].
+North of the celestial equator, one should tie three circles at intervals equal to the declination degrees of Aries, Taurus, and Gemini—and in reverse order for Cancer, Leo, Virgo (and similarly for Libra onward)—
 
 ### Explanation
 
-Diurnal circles (*svāhorātra-vṛtta*) are parallel to the celestial equator at distances equal to the declinations of the sign boundaries ($30^\circ, 60^\circ, 90^\circ$ of longitude).
+Constructs the diurnal parallel circles (*svāhorātravṛtta*) on an armillary sphere at the declinations of the sign boundaries (`0°, δ(30°), δ(60°), δ(90°)`).
 
 ## 21.56
 
 ### Meaning
 
-South of the equator are the others for Capricorn and the rest, in the reverse order; their diameters are their respective day-radii (*svāhorātra*), and similarly for any desired point.
+—and south of the equator, the same reversed for Capricorn onward; their diameters are the respective day-diameters (*svāhorātras*), and likewise for any desired longitude.
 
 ### Explanation
 
-The southern diurnal circles mirror the northern ones; each circle’s radius is the day-radius ($R \cos\delta$).
+Completes the diurnal circles for the southern signs, each having radius `R cos δ`.
 
 ## 21.57
 
 ### Meaning
 
-Moving due west at Laṅkā, the stellar sphere rotates one minute of arc in one *prāṇa* (respiration); the signs of the ecliptic—its twelfth parts—are the rising signs on the horizon.
+At Laṅkā, the stellar sphere moves due west at one arcminute per *prāṇa* (respiration); the signs of the ecliptic, each a twelfth part (`30°`) of the ecliptic, are the *kṣitijalagnas* (rising signs at the horizon).
 
 ### Explanation
 
-One full rotation ($21,600'$) takes $21,600$ *prāṇas* (60 *nāḍīs* of 360 *prāṇas* each), so the equator turns $1'$ per *prāṇa*.
+Establishes the fundamental sidereal rotation rate (`360° = 21,600' = 21,600 prāṇas`) and the definition of rising signs.
 
 ## 21.58
 
 ### Meaning
 
-Because Aries and the other signs rise [obliquely], their rising times are not equal in time at Laṅkā on account of declination, and they are further decreased or increased by reason of latitude.
+Because Aries and the following signs rise obliquely, their rising times (*udayas*) are not equal in duration: at Laṅkā they vary owing to declination, and elsewhere they increase or decrease owing to terrestrial latitude (*akṣa*).
 
 ### Explanation
 
-Even at the equator (Laṅkā), the obliquity of the ecliptic makes the signs rise in unequal times (*udaya-prāṇa*); at non-zero latitudes, the *cara* (ascensional difference) modifies them further.
+Explains both causes of unequal rising times: the obliquity of the ecliptic (right ascension variation at the equator) and observer latitude (*caradala* correction).
 
 ## 21.59
 
 ### Meaning
 
-The interval on one’s diurnal circle between the horizon and the *unmaṇḍala* is the half ascensional difference (*caradala*); on the horizon, the *agrā* is the sine of the arc between the east-west line and the diurnal circle.
+The interval on the diurnal circle between the horizon and the six-o'clock circle (*unmaṇḍala*) is the half-ascensional difference (*caradala*); on the horizon, the *agrā* is the sine of the degrees between the east-west point and the diurnal circle.
 
 ### Explanation
 
-This verse defines the *caradala* (half the difference between actual daylight and 30 *nāḍīs*) and the *agrā* (amplitude at rising/setting) directly on the armillary sphere.
+Gives the clear armillary-sphere visualization of *caradala* and horizon amplitude (*agrā*).
 
 ## 21.60
 
 ### Meaning
 
-On one’s diurnal circle, the elevation of the Sun above the horizon is the gnomon (*śaṅku*); the distance between the gnomon and the center of Earth is the zenith-distance sine (*dṛgjyā*), from which comes the elapsed or remaining part of the day.
+In the Sun’s daily circle, its height above the horizon at a given time elapsed or remaining in the day is the *śaṅku*. From it one finds the elapsed or remaining time. The distance from the foot of the *śaṅku* to the earth’s centre is the *dṛgjyā*.
 
 ### Explanation
 
-The *śaṅku* is the vertical perpendicular from the Sun to the horizon plane ($R \cos z$), and the *dṛgjyā* is the horizontal distance from the gnomon’s foot to Earth’s center ($R \sin z$).
+The two quantities are the vertical and horizontal legs of a right triangle. For radius R and altitude a they measure R sin(a) and R cos(a) respectively.
 
 ## 21.61
 
 ### Meaning
 
-On the vertical circle, the sine of zenith distance is the *dṛgjyā* and the gnomon is the sine of altitude; the base of the diurnal gnomon lies south of the rising-setting line.
+On the vertical circle (*dṛgmaṇḍala*), the zenith-distance sine (*natāṃśajyā*) is the *dṛgjyā*, and the altitude sine (*unnatāṃśajyā*) is the *śaṅku*; the base (*tala*) of the day-gnomon lies south of the rising-and-setting line.
 
 ### Explanation
 
-In the northern hemisphere (north of the Tropic of Cancer), the Sun’s diurnal circle tilts southward, placing the foot of the gnomon south of the east-west *udayāsta-sūtra*.
+Relates *śaṅku* and *dṛgjyā* explicitly to altitude and zenith distance and notes the southern offset of the gnomon base in northern latitudes.
 
 ## 21.62
 
 ### Meaning
 
-The visible and invisible halves of the *dṛggola* (visible sphere) are diminished and increased by half of Earth’s diameter; because the observer is on the surface of Earth, parallax in longitude (*lambana*) and latitude (*avanati*) arise.
+Because the visible and invisible hemispheres of the observer's sphere (*dṛggolārdha*) are diminished and increased by half the Earth's diameter (Earth's radius), since the observer stands on the surface of the Earth-globe, therefore longitudinal parallax (*lambana*) and latitudinal parallax (*avanati*) arise.
 
 ### Explanation
 
-Because the observer stands on Earth’s surface rather than at its center, the visible hemisphere is slightly less than half the celestial sphere, producing horizontal parallax (*bhūdalaliptā*) which resolves into longitudinal *lambana* and latitudinal *avanati*.
+Explains diurnal parallax geometrically from the offset between the Earth's center (geocentric theory) and the observer's station on the Earth's surface (topocentric observation).
 
 ## 21.63
 
 ### Meaning
 
-At the horizon, [the total parallax] is Earth’s semi-diameter in minutes on the orbit; *dṛknati* is from the zenith; the north-south *avanati* minutes are as in a solar eclipse, and elsewhere [similarly].
+At the horizon, Earth's radius subtends arcminutes in the orbit; from the zenith (*nabhomadhya*), the *dṛknati* (zenith-distance parallax) splits into north-south *avanati* arcminutes, just as in a solar eclipse for other bodies.
 
 ### Explanation
 
-At the horizon, horizontal parallax equals the angular subtense of Earth’s radius at the planet’s distance; *avanati* is the latitudinal component perpendicular to the ecliptic.
+Defines horizontal parallax (`R_Earth / r_orbit`) and its resolution into ecliptic longitudinal (*lambana*) and latitudinal (*avanati*) components.
 
 ## 21.64
 
 ### Meaning
 
-The declination of the planet plus three signs, north or south, divided by the radius is the *valana*; multiplied by the latitude and applied negatively or positively to the planet—the other *dṛkkarma* is like the *caradala*.
+The *valana* is the declination of the planet plus 90° (`satrigraha`), north or south, divided by the radius; multiplied by the *vikṣepa* and applied negatively or positively for a planet gives the other *dṛkkarma* (visibility correction), just like *caradala*.
 
 ### Explanation
 
-Brahmagupta states the *āyana-dṛkkarma* (using the declination of $\lambda + 90^\circ$) and *ākṣa-dṛkkarma* (analogous to *caradala*) corrections for converting ecliptic longitude to horizon rising/setting longitude.
+Identifies the *āyana* deflection (*valana* from `λ + 90°`) and the latitudinal visibility correction (*ākṣa-dṛkkarma*) used in computing heliacal risings and settings.
 
 ## 21.65
 
 ### Meaning
 
-Equal to the concentric orbit are the prime vertical, meridian, horizon, *unmaṇḍala*, and celestial equator—these are the five fixed circles of the planets and stars.
+Equal to the concentric orbit (*kakṣyāmaṇḍala*) are the prime vertical (*prācyapara*), the meridian (*dakṣiṇottara*), the horizon (*kṣitija*), the six-o'clock circle (*unmaṇḍala*), and the celestial equator (*viṣuvanmaṇḍala*): these five are fixed circles for planets and stars.
 
 ### Explanation
 
-Counting the fixed great circles of the armillary sphere: (1) *samamaṇḍala*, (2) *yāmyottara*, (3) *kṣitija*, (4) *unmaṇḍala*, and (5) *viṣuvanmaṇḍala*.
+Begins the total inventory of circles in the armillary sphere by listing the five fixed reference circles (continued in 21.66–21.67).
 
 ## 21.66
 
 ### Meaning
 
-Seven *nīcocca* (epicyclic) circles of the *mandoccas*, five of the *śīghras*, and likewise *pratimaṇḍalas* (eccentrics) for each of the Sun and other planets,
+There are seven epicycles (*uccanīcavṛttas*) of the *mandoccas*, five of the *śīghras*, and likewise eccentric circles (*pratimaṇḍalas*) for each of the Sun and the other planets—
 
 ### Explanation
 
-Counting the moving circles: 7 *manda* epicycles + 5 *śīghra* epicycles (for the five star-planets) + 7 *manda* eccentrics + 5 *śīghra* eccentrics = 24 circles so far.
+Continues the inventory with the `7` *manda* epicycles, `5` *śīghra* epicycles, and the corresponding eccentric circles (*pratimaṇḍalas*).
 
 ## 21.67
 
 ### Meaning
 
-The *dṛgmaṇḍala*, *vikṣepamaṇḍala*, and *apamaṇḍala* for each of the Moon and other planets [21], and the six *vimaṇḍalas*: thus the moving circles are fifty-one.
+—the vertical circles (*dṛgmaṇḍala*), latitude circles (*vikṣepa*), the ecliptic (*apamaṇḍala*) of the Moon and the rest, and six inclined orbits (*vimaṇḍalas*): altogether there are fifty-one moving circles (*calavṛttāni*).
 
 ### Explanation
 
-Adding $3 \times 7 = 21$ circles (*dṛgmaṇḍala*, *vikṣepamaṇḍala*, *apamaṇḍala* for the 7 planets) plus 6 *vimaṇḍalas* (for the Moon and 5 star-planets, as the Sun has no latitude) gives $24 + 21 + 6 = 51$ moving circles.
+Completes the inventory of the moving circles on the celestial sphere (`51` *calavṛttāni* in all, encompassing epicycles, eccentrics, diurnal circles, vertical circles, and inclined orbits).
 
 ## 21.68
 
 ### Meaning
 
-Whatever has been inferred from the sphere for the sake of clarity has all been set forth. This is the twenty-first chapter, on the Sphere, in seventy āryās.
+Whatever is needed for making planetary positions true has all been inferred from the celestial sphere (*gola*) and set forth; thus ends this twenty-first chapter, *Golādhyāya*, in seventy *āryā* verses.
 
 ### Explanation
 
-Brahmagupta closes the *Golādhyāya*, noting its traditional count of seventy *Āryā* verses.
+The colophon concludes Chapter 21; while the verse counts seventy *āryā* verses, the printed edition preserves sixty-eight verses (numbered `21.1`–`21.68` in the text, with two skipped numbers in the printed sequence).
 
 ## Sources
 
-1. **Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), Chapter 21 (*Golādhyāya*), with the commentary of Sudhākara Dvivedin (Benares, 1902).** [Archive.org](https://archive.org/details/in.ernet.dli.2015.405976).
-2. **GRETIL electronic text of *Brāhmasphuṭasiddhānta*, *Jyā-prakaraṇa* (21.17–23).** [GRETIL](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/8_jyot/brspsi2u.htm).
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

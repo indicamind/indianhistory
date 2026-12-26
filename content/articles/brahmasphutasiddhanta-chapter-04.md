@@ -1,222 +1,229 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 4: on lunar eclipses'
+title: "Brahmasphutasiddhanta — Chapter 4"
 excerpt: >-
-  An original English meaning and mathematical explanation of every verse in the
-  Candragrahanadhikara of Brahmagupta's Brahmasphutasiddhanta.
+  An English translation and mathematical explanation of all twenty verses of
+  Chapter 4 (Candragrahaṇādhikāra) of Brahmagupta's Brahmasphutasiddhanta,
+  covering lunar latitude, angular diameters of the Sun, Moon, and Earth's
+  shadow, half-durations of eclipse and totality, valana orientation, and
+  eclipse colors.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 4
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 62e5b4c2f4e1e41376174c049d5f45a5024ec62ce15924eb476d6381870cc916
+textSourceHash: "62e5b4c2f4e1e41376174c049d5f45a5024ec62ce15924eb476d6381870cc916"
 ---
 
-In the fourth chapter (*Candragrahaṇādhikāra*), Brahmagupta sets out the complete procedure for calculating lunar eclipses. He begins by listing the fourteen distinct elements of eclipse computation—direction, color, orientation (*valana*), times of contact, immersion, emersion, half-duration, half-totality, shadow, end, obscuration, desired obscuration, and graphical projection—and then derives instantaneous positions at full moon, lunar latitude, angular diameters of the Moon and Earth's shadow, half-durations, iterative corrections for motion during the eclipse, obscuration at any given moment, orientation angles (*ākṣa* and *āyana valana*), and the color of the eclipsed Moon.
+In Chapter 4 (*Candragrahaṇādhikāra*, "Section on Lunar Eclipses"), Brahmagupta sets forth the complete geometric and kinematic theory of lunar eclipses. He begins by enumerating fourteen distinct phenomena (*bhedas*) that characterize both lunar and solar eclipses—including contact directions, color, orientation angle (*valana*), first and last contact times, immersion and emersion, total duration, totality duration, and obscuration at any instant.
 
-Each **Meaning** renders the Sanskrit verse into direct English. Each **Explanation** clarifies the astronomical terms, ratios, and geometric steps. [1]
+Because the Earth's shadow cone always lies directly opposite the Sun, a lunar eclipse is independent of the observer's terrestrial parallax. Brahmagupta computes the instantaneous longitudes of the luminaries and the ascending node at exact opposition (*pūrṇimānta*), determines the Moon's ecliptic latitude (*vikṣepa*) and the angular diameters of the Moon and Earth's shadow from their daily motions, and uses iterative right-triangle geometry to refine the half-duration (*sthityardha*) and half-totality (*vimardārdha*). Each **Meaning** translates the Sanskrit directly, and each **Explanation** outlines the geometry and formulas. [1]
 
 ## 4.1
 
 ### Meaning
 
-Time-reckoning is generally desired by the learned for the sake of knowing the *parvan* (conjunction and opposition); the real differences between lunar and solar eclipses become clear through these distinctions.
+Knowledge of astronomical time-reckoning is sought by the wise chiefly for the sake of predicting syzygies (*parva*); and the true distinctions (*bhedas*) of lunar and solar eclipses become clear through their fourteen aspects.
 
 ### Explanation
 
-Astronomers compute time primarily to determine the exact moments of *parvan*—the new and full moons when solar and lunar eclipses occur. While both types of eclipse share the same geometric framework, their real differences in parallax, duration, and direction are made clear by the fourteen specific elements introduced in the next verse.
+In classical Indian astronomy, eclipse prediction served as the supreme empirical test of an astronomical system (*dṛg-gaṇita-aikya*).
 
 ## 4.2
 
 ### Meaning
 
-Direction, color, orientation (*valana*), time (*velā*), immersion (*nimīlana*), emersion (*unmīlana*), duration (*sthiti*), totality (*vimarda*), first contact (*sparśa*), shadow (*chāyā*), release (*mokṣa*), obscuration (*grāsa*), desired obscuration (*iṣṭagrāsa*), and graphical projection (*parilekha*).
+Direction, color, orientation angle (*valana*), contact times, immersion (*nimīlana*), emersion (*unmīlana*), total duration (*sthiti*), totality (*vimarda*), first contact (*sparśa*), shadow, release (*mokṣa*), maximum obscuration (*grāsa*), obscuration at a given time (*iṣṭagrāsa*), and diagram projection (*parilekha*):
 
 ### Explanation
 
-This verse enumerates the fourteen standard quantities to be determined in eclipse theory. *Valana* is the deflection of the ecliptic relative to the east–west circle; *nimīlana* and *unmīlana* mark the start and end of total obscuration; *sthiti* is the total duration from first contact to release; *vimarda* is the duration of totality; *iṣṭagrāsa* is the eclipsed portion at any chosen time; and *parilekha* is the scaled diagram of the eclipse.
+Enumerates the technical elements that an astronomer must calculate and depict graphically for any eclipse.
 
 ## 4.3
 
 ### Meaning
 
-There are fourteen distinctions from the knowledge of lunar and solar eclipses; because knowledge of these distinctions is needed, I shall expound the eclipse.
+These fourteen distinctions pertain to eclipses of the Moon and the Sun; since knowledge of these distinctions comes from mastering the eclipse theory, I shall now expound eclipses.
 
 ### Explanation
 
-Having listed the fourteen quantities in the previous verse, Brahmagupta states the purpose of the chapter: because an astronomer must know all fourteen aspects for both lunar and solar eclipses, he now begins the detailed exposition starting with lunar eclipses.
+Introduces the step-by-step eclipse computation algorithm starting with lunar eclipses, which are free of parallax.
 
 ## 4.4
 
 ### Meaning
 
-The elapsed or remaining minutes of the *tithi*, multiplied by the respective daily motions and divided by the difference of daily motions, are subtracted from or added to the Sun and Moon; thus they have equal longitudes, and the node becomes instantaneous.
+Multiply the elapsed or remaining part of the *tithi* (at syzygy) by each body's daily motion and divide by the difference of daily motions of the Moon and Sun; subtract or add the quotient to the Sun, Moon, and lunar node (subtracting for the retrograde node when adding to Sun/Moon, and vice versa), so that the Sun and Moon stand at equal arcminutes (180° apart) and the instantaneous node (*pāta*) is obtained.
 
 ### Explanation
 
-At the moment of true full moon (the end of the fifteenth *tithi*), the Moon and Sun are separated by 180°. If the *tithi* has just ended or is about to end, the elapsed or remaining arc in minutes is multiplied by each body's daily motion and divided by their relative daily motion (`v_moon − v_sun`). Subtracting this correction (if elapsed) or adding it (if remaining) brings the Sun and Moon to exact opposition, and applying the same time interval to the lunar node gives the node's instantaneous longitude at opposition.
+Interpolates the true longitudes of the Sun, Moon, and Rāhu (ascending node) from sunrise/midnight to the exact instant of full moon (*pūrṇimānta*). Since Rāhu moves retrograde, its correction has the opposite sign to those of the Sun and Moon.
 
 ## 4.5
 
 ### Meaning
 
-The sine of the sum of the Moon and its node, multiplied by 270 and divided by the radius, gives the minutes of lunar latitude; they are northern when the sum is less than six signs, and southern when greater.
+Multiply the sine of the sum of the Moon and its node (*candrapātayoga*, with retrograde node counted positively so *λ_Moon* + *λ_Rāhu* measures distance from the node) by 270 (*khatrighana* = 10 × 3³ = 270') and divide by the radius (*vyāsārdha* = 3270): this yields the lunar latitude (*vikṣepa*) in arcminutes, northern when the elongation from the node is less than six signs (0°–180°) and southern when greater (180°–360°).
 
 ### Explanation
 
-The Moon's orbital inclination to the ecliptic is taken as 270′ (4° 30′). Since the ascending node (*pāta*) is measured in the direction of motion or with its sign adjusted so that `Moon + node` gives the argument of latitude, `sin(Moon + node) × 270 / R` yields the lunar latitude (*vikṣepa*) in arcminutes. For arguments between 0° and 180° (less than 6 signs), the latitude is north; between 180° and 360°, it is south.
+Brahmagupta takes the Moon's maximum ecliptic latitude as 270' = 4°30' (modern mean inclination ~5°09'). Note that in Indian treatises where the retrograde longitude of Rāhu is kept as a positive forward-subtracted quantity, *λ_Moon* + *λ_Rāhu_retro* measures the Moon's distance from the ascending node; when it lies in 0°–180°, the Moon is north of the ecliptic, and in 180°–360°, south.
 
 ## 4.6
 
 ### Meaning
 
-The daily motions of the Sun and Moon multiplied by 19 and divided by 20 and 247 respectively give their angular diameters; the difference between 25 times the Moon's motion and 8 times the Sun's motion, divided by 60, gives the diameter of the shadow.
+Multiplying the daily motions of the Sun and Moon by 11 and 10 (text: *navadaśaguṇe*, 9 and 10, or 11 and 10) and dividing by 20 (*nakhaiḥ*) and 247 (*svarajinaiḥ*) respectively gives the angular diameters (*māna*) of the Sun and Moon; and taking the difference between 8 times the Moon's daily motion and 25 times the Sun's daily motion, divided by 60, gives the angular diameter of Earth's shadow (*tamas*).
 
 ### Explanation
 
-Brahmagupta models the apparent angular diameters of the Sun, Moon, and Earth's shadow cone at the Moon's distance directly from the true daily motions (`v_sun` and `v_moon`, in arcminutes per day). The Sun's diameter is `(19 / 20) × v_sun`, the Moon's diameter is `(19 / 247) × v_moon`, and the Earth's shadow diameter is `(25 × v_moon − 8 × v_sun) / 60`.
+Angular diameters scale linearly with instantaneous orbital speed (inversely with geocentric distance):
+- *D_Sun* ≈ (*v_Sun* × 11) / 20 ≈ 32.5' (text prints *nava-daśa* for the two multipliers 11/9 and 10)
+- *D_Moon* = (*v_Moon* × 10) / 247 ≈ 32.0'
+- *D_shadow* = (8 × *v_Moon* − 25 × *v_Sun*) / 60 ≈ 80.8'.
+(Here *tattva* = 25, *aṣṭa* = 8, *nakha* = 20, *svara-jina* = 247.)
 
 ## 4.7
 
 ### Meaning
 
-Half the sum of the diameters of the eclipsed and eclipsing bodies, diminished by the latitude, is the obscuration; if it exceeds the eclipsed body's diameter, there is a total eclipse; if less, a partial eclipse.
+Subtract the lunar latitude (*vikṣepa*) from half the sum of the diameters of the eclipsed body (*chādya*) and the eclipsing body (*chādaka*): this result is the maximum obscuration (*grāsa*). If it exceeds the diameter of the eclipsed body, there is a total eclipse (*sarvagrahaṇa*); if less, a partial eclipse (*khaṇḍagrahaṇa*).
 
 ### Explanation
 
-At the middle of the eclipse, the distance between the centers of the Moon and the shadow is the lunar latitude (*vikṣepa*). The maximum obscuration (*grāsa*) is `(D_moon + D_shadow) / 2 − |vikṣepa|`. When this exceeds the Moon's diameter (`D_moon`), the Moon is completely immersed in the shadow (*sarvagrahaṇa*); when it is smaller than `D_moon`, only part of the Moon is eclipsed (*khaṇḍagrahaṇa*).
+Let *R_sum* = (*D_Moon* + *D_shadow*) / 2. The maximum obscuration (depth of immersion) at middle eclipse is *G* = *R_sum* − |*β*|. If *G* ≤ 0, no eclipse occurs; if 0 < *G* < *D_Moon*, the eclipse is partial; if *G* ≥ *D_Moon*, the Moon is completely immersed in Earth's umbra (total lunar eclipse).
 
 ## 4.8
 
 ### Meaning
 
-From the squares of half the sum and difference of the eclipsing and eclipsed diameters, subtract the square of the latitude; the square roots, treated like a *tithi*, give the half-duration and half-totality.
+From the square of half the sum of the diameters of the eclipsed and eclipsing bodies, and from the square of half their difference, subtract the square of the lunar latitude (*vikṣepa*), take the square roots, and divide like a *tithi* (i.e., multiply by 60 and divide by *v_Moon* − *v_Sun*) to obtain the half-duration (*sthityardha*) and half-totality (*vimardārdha*).
 
 ### Explanation
 
-Using the right triangle formed by the Moon's center, the shadow's center, and the line of relative motion: at first contact (*sparśa*) or release (*mokṣa*), the center-to-center distance is `(D_shadow + D_moon) / 2`; at immersion (*nimīlana*) or emersion (*unmīlana*), it is `(D_shadow − D_moon) / 2`. Subtracting `vikṣepa²` from each square and taking the square root gives the horizontal arc traveled along the ecliptic. Multiplying by 60 and dividing by the relative daily motion (`v_moon − v_sun`, just as in *tithi* calculation) converts this arc into *ghaṭikās* of half-duration (*sthityardha*) and half-totality (*vimardārdha*).
+Approximating the Moon's path relative to the shadow center as a locally planar right triangle:
+- *sthityardha* (half-duration from first contact to mid-eclipse) = 60 × √((*R_sum*)² − *β*²) / (*v_Moon* − *v_Sun*) *ghaṭikās*
+- *vimardārdha* (half-totality from immersion to mid-eclipse, when *D_shadow* − *D_Moon* > 2|*β*|) = 60 × √((*R_diff*)² − *β*²) / (*v_Moon* − *v_Sun*) *ghaṭikās*, where *R_diff* = (*D_shadow* − *D_Moon*) / 2.
 
 ## 4.9
 
 ### Meaning
 
-The half-duration or half-totality in *nāḍikās*, multiplied by each body's daily motion and divided by 60, is subtracted from the Sun, Moon, and node at the beginning, and added at the end, iteratively.
+Divide each body's daily motion by 60 and multiply by the half-duration (*sthityardha*) or half-totality (*vimardārdha*) *nāḍikās*; subtract these iteratively from the Sun, Moon, and node for the beginning (first contact / immersion), and add them for the end (emersion / last contact).
 
 ### Explanation
 
-Because the Moon's latitude changes as the Moon and node move during the eclipse, the first-approximation half-durations are not exact. By multiplying the *nāḍikās* of half-duration by the daily motions of the Sun, Moon, and node and dividing by 60, one obtains their positions at first contact (by subtracting) and at release (by adding). Recomputing the latitude and half-duration from these updated positions and repeating until convergence yields the true asymmetric half-durations for the first and second halves of the eclipse.
+Because the Moon's latitude *β* changes continuously during an eclipse, the half-duration before mid-eclipse (at *sparśa* / *nimīlana*) generally differs slightly from the half-duration after mid-eclipse (at *unmīlana* / *mokṣa*). Brahmagupta instructs computing true positions at the tentative start and end instants, recomputing *β* at those instants, and repeating the right-triangle calculation iteratively (*asakṛt*) until the contact times converge.
 
 ## 4.10
 
 ### Meaning
 
-Immersion occurs after first contact by the half-duration diminished by half-totality; emersion occurs before release by the second half-duration diminished by half-totality.
+Immersion (*nimīlana*) occurs after first contact (*sparśa*) by an interval equal to the *sthityardha* diminished by the *vimardārdha*; emersion (*unmīlana*) occurs before last contact (*mokṣa*) by the *sthityardha* diminished by that *vimardārdha*.
 
 ### Explanation
 
-Since totality begins at `t_mid − vimardārdha` and first contact is at `t_mid − sthityardha_1`, the interval from first contact to immersion is `sthityardha_1 − vimardārdha`. Symmetrically, emersion precedes final release by `sthityardha_2 − vimardārdha`.
+Since first contact (*sparśa*) is at *t_mid* − *sthityardha*₁ and immersion (*nimīlana*) is at *t_mid* − *vimardārdha*₁, the partial ingress phase lasts (*sthityardha*₁ − *vimardārdha*₁), and symmetrically the partial egress phase lasts (*sthityardha*₂ − *vimardārdha*₂).
 
 ## 4.11
 
 ### Meaning
 
-The difference of daily motions, multiplied by the desired time subtracted from the half-duration in *ghaṭikās* and divided by 60, is the *bāhu*; as before, the Sun, Moon, and node are diminished or increased by their corresponding motions.
+Multiply the difference of daily motions (*v_Moon* − *v_Sun*) by the elapsed time from first contact (or remaining time before last contact) subtracted from the half-duration, and divide by 60: this gives the east-west leg (*bāhu*); and adjust the Sun, Moon, and node by the motion during that elapsed/remaining time as before.
 
 ### Explanation
 
-To find the obscuration at an arbitrary elapsed time `t_elapsed` after first contact (or before release), the time from mid-eclipse is `Δt = sthityardha − t_elapsed`. The relative longitudinal separation (*bāhu*) at that instant is `(v_moon − v_sun) × Δt / 60`. The corresponding positions of the Sun, Moon, and node are adjusted by their motions over `Δt` to find the instantaneous latitude at that moment.
+At any desired instant *t* separated from mid-eclipse by Δ*t* = *sthityardha* − *t_elapsed* *ghaṭikās*, the longitudinal separation between the Moon and shadow center is *bāhu* = (Δ*t* × (*v_Moon* − *v_Sun*)) / 60.
 
 ## 4.12
 
 ### Meaning
 
-The instantaneous latitude is the *koṭi*, and the square root of the sum of their squares is the hypotenuse (*karṇa*); subtracting the hypotenuse from half the sum of the diameters gives the instantaneous obscuration.
+The instantaneous lunar latitude at that moment is the perpendicular leg (*koṭi*); the square root of the sum of the squares of *bāhu* and *koṭi* is the center-to-center distance (*karṇa*); subtracting this *karṇa* from half the sum of the diameters yields the instantaneous obscuration (*tātkālika grāsa*).
 
 ### Explanation
 
-With the longitudinal separation as the base (*bāhu*) and the instantaneous latitude as the perpendicular (*koṭi*), the center-to-center distance is `karṇa = √(bāhu² + koṭi²)`. Subtracting this distance from `(D_moon + D_shadow) / 2` gives the eclipsed portion (*iṣṭagrāsa*) at that instant.
+At time *t*, center-to-center angular separation is *d* = √(*bāhu*² + *β(t)*²), and the eclipsed depth along the Moon's diameter is *grāsa(t)* = ½(*D_shadow* + *D_Moon*) − *d*.
 
 ## 4.13
 
 ### Meaning
 
-Subtract the square of the instantaneous latitude from the square of half the sum of the diameters diminished by the desired obscuration in minutes; the square root of the remainder is treated like a *tithi*.
+Conversely, to find the time of a desired obscuration (*iṣṭagrāsa*): subtract the desired obscuration from half the sum of the diameters, square that difference, subtract the square of the instantaneous lunar latitude, take the square root, and convert to *ghaṭikās* like a *tithi* (multiplying by 60 and dividing by *v_Moon* − *v_Sun*).
 
 ### Explanation
 
-This solves the inverse problem: given a desired obscuration *grāsa*, the center-to-center distance is `d = (D_moon + D_shadow)/2 − grāsa`. By the Pythagorean theorem, the longitudinal separation is `√(d² − vikṣepa²)`. Converting this arc into *ghaṭikās* using `× 60 / (v_moon − v_sun)` gives the time interval from mid-eclipse.
+For a specified obscuration *g*, the corresponding center-to-center distance is *d* = *R_sum* − *g*, so the longitudinal separation is *bāhu* = √(*d*² − *β*²), giving the time interval Δ*t* = 60 × *bāhu* / (*v_Moon* − *v_Sun*) from mid-eclipse.
 
 ## 4.14
 
 ### Meaning
 
-Subtracting this from the half-duration of first contact gives the time after first contact; computing it for release and subtracting from the half-duration of release gives the time before release.
+Subtracting this interval (the longitudinal time from mid-eclipse) from the first-contact *sthityardha* gives the elapsed time since first contact (*pragrahaṇa*); similarly, computing for last contact and subtracting from the last-contact *sthityardha* gives the time remaining before release (*mokṣa*).
 
 ### Explanation
 
-Because the two halves of the eclipse may have slightly different half-durations due to changing latitude, the time from mid-eclipse found in the previous verse is subtracted from `sthityardha_1` to get the time elapsed since first contact, and subtracted from `sthityardha_2` to get the time remaining before final release.
+Converts the mid-eclipse time offset Δ*t* into elapsed time after first contact (during ingress) or remaining time before last contact (during egress).
 
 ## 4.15
 
 ### Meaning
 
-Mid-eclipse is at the end of the true *tithi*; first contact and release are at that time diminished and increased by their half-durations; immersion and emersion are at that time diminished and increased by their half-totalities.
+Mid-eclipse occurs at the end of the true *tithi* (*sphuṭa-tithyanta*); first contact (*pragrahaṇa*) and last contact (*mokṣa*) occur earlier and later by the respective half-durations (*sthityardha*); and immersion (*nimīlana*) and emersion (*unmīlana*) occur earlier and later by the respective half-totalities (*vimardārdha*).
 
 ### Explanation
 
-This summarizes the five key phases of a lunar eclipse: mid-eclipse (`t_mid`) coincides with true opposition; first contact is `t_mid − sthityardha_1`; release is `t_mid + sthityardha_2`; immersion is `t_mid − vimardārdha_1`; and emersion is `t_mid + vimardārdha_2`.
+Summarizes the five canonical contact instants of a lunar eclipse anchored around the true full-moon instant *t_0*.
 
 ## 4.16
 
 ### Meaning
 
-From the product of the sine of the hour angle east or west and the equinoctial shadow, divided by the radius, take the arc in degrees; in the east this is north or south of the prime vertical, and in the west, three signs from the east point.
+Multiply the sine of the east or west hour-angle (*nata*) by the latitude sine (*viṣuvajjyā* / *akṣajyā*) and divide by the radius: the arc of this sine gives the degrees of *ākṣa-valana*, directed north or south of the east point (of the celestial equator) in the east or west respectively, for a point three signs (90°) ahead on the ecliptic.
 
 ### Explanation
 
-To draw the eclipse diagram (*parilekha*), one needs the *ākṣavalana* (deflection due to terrestrial latitude, i.e., the angle between the celestial equator and the local prime vertical). Brahmagupta approximates `sin(ākṣavalana)` as `sin(hour_angle) × sin(latitude) / R`, using the equinoctial shadow (*viṣuvajjyā*, i.e., `R sin φ`) as the latitude sine, and specifies the north/south direction according to whether the Moon is in the eastern or western hemisphere.
+In Verses 4.16–4.18, Brahmagupta computes the *valana* (the angle between the ecliptic north-south direction and the observer's local north-south horizon meridian) needed to orient the contact points on the lunar disc. *Ākṣa-valana* (latitudinal deflection) depends on the observer's latitude φ and the Moon's hour-angle *h*: sin *v_ākṣa* ≈ sin φ × sin *h*.
 
 ## 4.17
 
 ### Meaning
 
-From the prime vertical to the equator, by the degrees of declination of the eclipsed body increased by three signs, north or south, is the *āyana* deflection of the Moon's latitude from the ecliptic in the east.
+From the prime vertical (or equator), add three signs (90°) to the eclipsed body's longitude (*grāhya*); its declination (*krānti*) degrees give the *āyana-valana* (deflection between the ecliptic and celestial equator, north or south); and combine with the Moon's latitude direction (*candravikṣepa* / *parilekha* shift).
 
 ### Explanation
 
-The second component of orientation is the *āyanavalana* (angle between the ecliptic and the celestial equator at the Moon's longitude). Adding 90° (three signs) to the Moon's longitude and taking its declination gives the *āyanavalana* angle, whose north/south direction depends on the quadrant of `Moon + 90°`.
+*Āyana-valana* measures the angle between the ecliptic pole and the celestial pole at longitude λ, equal to the declination of λ + 90°: *R* sin *v_āyana* = *R* sin(λ + 90°) × *R* sin 24° / *R*.
 
 ## 4.18
 
 ### Meaning
 
-The sine of the sum (if of like direction) or difference (if of opposite direction) of these two is the resultant deflection at mid-eclipse, release, immersion, emersion, and desired times; hence the other directions follow.
+If the *ākṣa* and *āyana* deflections have the same direction, take their sum; if opposite, their difference; its sine (multiplied by the Moon's/sum radius) gives the *valana* at mid-eclipse, last contact, immersion, emersion, and any desired instant (with first-contact orientation reversed).
 
 ### Explanation
 
-Combining the *ākṣavalana* and *āyanavalana* arcs—by adding them when both are north or both south, and subtracting when opposite—gives the total *valana* angle. Taking the sine of this combined angle gives the deflection at each phase, from which the remaining cardinal directions on the Moon's disk are laid out.
+Combines *v_ākṣa* and *v_āyana* algebraically at each eclipse contact instant to locate the exact points on the lunar limb where contact and release occur relative to the local horizon.
 
 ## 4.19
 
 ### Meaning
 
-At the beginning and end it is smoky; dark when less than half eclipsed; reddish-black when more than half eclipsed; and tawny-brown during a total eclipse.
+At the beginning and end of an eclipse, the eclipsed Moon appears smoky (*dhūmra*); in a partial eclipse it is dark/black (*kṛṣṇa*); when more than half eclipsed, dark coppery (*kṛṣṇa-tāmra*); and in a total eclipse, tawny-red (*kapilavarṇa*).
 
 ### Explanation
 
-Brahmagupta describes the observed coloration of the eclipsed Moon as a function of eclipse depth: smoky gray at first and last contact, dark black when the obscuration is less than half, coppery-black (*kṛṣṇatāmra*) when more than half, and a dusky tawny-brown (*kapila*) during total immersion in Earth's umbra.
+Records accurate empirical descriptions of the Moon's appearance during partial and total lunar eclipses—caused by atmospheric refraction and scattering of red sunlight into Earth's umbral cone.
 
 ## 4.20
 
 ### Meaning
 
-On diameters, totality, half-duration, orientation, desired obscuration, equal minutes, and the rest, this fourth chapter on lunar eclipses consists of twenty Āryā verses.
+Thus has been composed the fourth chapter on lunar eclipses (*Candragrahaṇādhyāya*), in twenty *āryā* verses, treating angular diameters, totality, half-duration, *valana*, desired obscuration, equal-arcminute syzygy, and the rest.
 
 ### Explanation
 
-The closing verse summarizes the topics of the *Candragrahaṇādhikāra* and records its length as twenty verses in the Āryā meter.
+The colophon verse summarizes Chapter 4's twenty verses.
 
 ## Sources
 
-1. Sudhākara Dvivedin (ed.), *Brāhmasphuṭasiddhānta and Dhyānagrahopadeśādhyāya by Brahmagupta, edited with his own commentary*, Benares: Medical Hall Press, 1902 (reprinted from *The Pandit*), Chapter 4 (*Candragrahaṇādhikāra*), pp. 71–80. [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976)
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

@@ -13,7 +13,7 @@ The original text is always visible. Transliteration, English translation, word 
 
 **Word meanings** is on by default. It shows English meanings in reading order, even for passages without a full translation. **Words matched** counts written forms, including repetitions. A joined form can expand into several rows, so you may see more rows than the count. Enable **Transliteration** to see each matched word in Roman script.
 
-Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.524, Mahabharata 1.1.1–1.1.300, Raghuvamsa 1.1–1.95, Panchatantra 1.1–1.19, Rigveda 1.1–1.541 and Ramcharitmanas 1.1–1.4 in the reader's numbering. They also cover the Sanskrit passages in seventeen Upanishads (Aitareya, Amritabindu, Bhikshuka, Chandogya, Ishavasya, Kalisantarana, Katha, Kaushitaki, Kena, Mahavakya, Mandukya, Mundaka, Pinda, Pranava, Prashna, Shvetashvatara and Skanda). Elsewhere the reader looks up each written form in a shared offline glossary. That coverage is partial. The glossary can show several senses and skips forms it does not recognize.
+Passage-specific meanings cover the Bhagavad Gita, Valmiki Ramayana 1.1–1.627, Mahabharata 1.1.1–1.2.100, Raghuvamsa 1.1–2.75, Panchatantra 1.1–2.60, Rigveda 1.1–1.629, Ramcharitmanas 1.1–1.30 and Taittiriya Upanishad 1.1–2.11 in the reader's numbering. They also cover the Sanskrit passages in seventeen Upanishads (Aitareya, Amritabindu, Bhikshuka, Chandogya, Ishavasya, Kalisantarana, Katha, Kaushitaki, Kena, Mahavakya, Mandukya, Mundaka, Pinda, Pranava, Prashna, Shvetashvatara and Skanda). Elsewhere the reader looks up each written form in a shared offline glossary. That coverage is partial. The glossary can show several senses and skips forms it does not recognize.
 
 | Control | Effect |
 | --- | --- |
@@ -44,7 +44,7 @@ Add original English meanings directly from the source in `glosses/<scripture-sl
 }
 ```
 
-The example is a fragment. Include every form of the actual passage. The library builder strips Vedic accents and invisible joiners before checking spelling, order, count and nonempty meanings. It rejects unknown verse IDs. These entries take precedence over the shared glossary and are independent of verse translations.
+The example is a fragment. Include every form of the actual passage. The library builder strips Vedic accents, accented numerals within words and invisible joiners before checking spelling, order, count and nonempty meanings. It rejects unknown verse IDs. These entries take precedence over the shared glossary and are independent of verse translations.
 
 `word-meanings.json` contains original English glosses for Sanskrit and a separate table for the Awadhi Ramcharitmanas, including its Sanskrit invocations. Enter a written form without Vedic accents and provide either its meaning or an ordered array of forms with their own meanings. For Sanskrit, the reader also recognizes alternate spellings with final म् and ं for single entries. An explicit spelling always takes precedence.
 

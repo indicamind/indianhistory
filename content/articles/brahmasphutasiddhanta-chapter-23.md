@@ -1,150 +1,155 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 23: on measures of time and shadow'
+title: "Brahmasphutasiddhanta — Chapter 23"
 excerpt: >-
-  An original meaning and contextual explanation of every verse in Brahmagupta’s
-  Mānādhyāya, covering the four astronomical time-reckonings, the nine measures
-  of time, the six seasons, and the diameter of Earth’s shadow.
+  An English translation and mathematical explanation of all twelve verses of
+  Chapter 23 (Mānādhyāya) of Brahmagupta's Brahmasphutasiddhanta, classifying
+  the four astronomical time-measures (solar, lunar, sidereal, and civil), the
+  nine cosmic time scales, the six solar seasons, and the similar-triangle
+  derivation of Earth's shadow diameter at the Moon's distance.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 23
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 96aa949a40dc4c3b05adf46ad2cdc8d8af8b91b855944573a94046366fc9c419
+textSourceHash: "96aa949a40dc4c3b05adf46ad2cdc8d8af8b91b855944573a94046366fc9c419"
 ---
 
-In the twenty-third chapter of the *Brāhmasphuṭasiddhānta*, titled *Mānādhyāya* (“Chapter on Measures”), Brahmagupta defines the four primary astronomical time-reckonings—solar (*saura*), lunar (*cāndra*), sidereal (*ārkṣa* or *nākṣatra*), and civil (*sāvana*)—and specifies which calendrical, ritual, and computational quantities belong to each. He also enumerates the nine traditional measures of time, assigns the six seasons to pairs of zodiacal signs starting from Capricorn, and gives three equivalent formulas for computing the diameter of Earth’s shadow (*bhūcchāyā* / *tamovyāsa*) at the lunar orbit.
+In Chapter 23 (*Mānādhyāya*, "Chapter on Time-Measures and Dimensions"), Brahmagupta summarizes the four principal calendrical systems (*mānas*) of Indian astronomy—solar (*saura*), lunar (*cāndra*), sidereal (*ārkṣa*), and civil (*sāvana*)—and specifies the religious, civic, and astronomical applications governed by each. He also lists the traditional nine time-scales (human, divine, ancestral, and Brahmā's days and nights, plus the Jovian measure) and defines the six seasons (*ṛtus*) across two-sign solar arcs starting from Capricorn.
 
-Each **Meaning** renders the Sanskrit verse into direct English. Each **Explanation** follows the astronomical terms, ratios, and mathematical structure of the verse. [1]
+In the second half of the chapter (23.8–23.11), Brahmagupta presents the exact geometric derivation of the diameter of Earth's umbral shadow cone (*bhūcchāyā* / *tamovyāsa*) at the Moon's orbital distance using similar triangles formed by the Sun, Earth, and shadow apex, and reduces it to the daily-motion approximation used in eclipse calculation. Each **Meaning** translates the Sanskrit directly, and each **Explanation** outlines the calendrical and geometric details. [1]
 
 ## 23.1
 
 ### Meaning
 
-From the solar measure come years; from the lunar measure come months and tithis; from the civil measure come days, the lords of day, month, and year, and mean planets—not those days from the solar and lunar measures alone.
+By the solar (*saura*) measure are reckoned years and months; by the lunar (*cāndra*), *tithis*; by the civil (*sāvana*), days; the mean lords of the day, month, and year come [from the civil count], not from those [solar/lunar] day-measures or the diameters of the Sun and Moon.
 
 ### Explanation
 
-Brahmagupta assigns the fundamental units of calendrical astronomy to their proper systems. Solar years (*abda*) are defined by the Sun’s revolutions; lunar months (*māsa*) and lunar days (*tithi*) by the Sun–Moon synodic cycle; and civil days (*sāvana divasa*)—along with the planetary rulers of the day, month, and year (*dinamāsābdapa*) and mean planetary longitudes (*madhyāḥ*)—by sunrise-to-sunrise civil reckoning. Civil days cannot be obtained from solar and lunar measures without the *ahargaṇa* (day-count) framework.
+Distinguishes the roles of the primary time-reckonings and clarifies that weekday lords of days, months, and years follow the *sāvana* (civil) day count rather than solar or lunar months.
 
 ## 23.2
 
 ### Meaning
 
-The measures are solar, lunar, sidereal, and civil; planetary positions are computed by these. In worldly affairs, people transact separately using these four measures.
+The measures are solar (*saura*), lunar (*cāndra*), sidereal (*ārkṣa*), and civil (*sāvana*); planets are computed by them, and worldly affairs are conducted separately through these four measures.
 
 ### Explanation
 
-Brahmagupta names the four operative astronomical measures: *saura* (solar), *cāndra* (lunar), *ārkṣa* (sidereal, from *ṛkṣa*, asterism), and *sāvana* (civil). Planetary longitudes are derived through these four systems, and in ordinary human life (*lokasya*) each of the four governs its own distinct set of transactions and observances.
+Names the four fundamental astronomical time-standards (*caturmāna*) used simultaneously in Indian calendars (*pañcāṅga*) and planetary treatises.
 
 ## 23.3
 
 ### Meaning
 
-Yugas, years, equinoxes, solstices, seasons, and the increase and decrease of day and night are from the solar measure; tithis, karaṇas, intercalary months, omitted lunar days, and full- and new-moon rites are from the lunar measure.
+*Yugas*, years, equinoxes (*viṣuvat*), solstices (*ayana*), seasons (*ṛtu*), and the lengthening and shortening of day and night are known from the solar (*saura*) measure; *tithis*, *karaṇas*, intercalary months (*adhikamāsa*), omitted lunar days (*onarātra*), and syzygy observances (*parvakriyā*) from the lunar (*cāndra*) measure.
 
 ### Explanation
 
-This verse itemizes the specific applications of the solar and lunar reckonings. The solar measure (*saura*) governs long eras (*yuga*), years (*varṣa*), equinoxes (*viṣuvat*), solstices (*ayana*), seasons (*ṛtu*), and the variation of daylight and night (*aharniśā-vṛddhi-hāni*). The lunar measure (*cāndra*) governs *tithi* (lunar thirtieths), *karaṇa* (half-tithis), intercalary months (*adhikamāsa*), omitted days (*avamarātra* / *ūnarātra*), and *parvakriyā* (observances at full and new moon).
+Assigns seasonal and annual phenomena to the solar zodiacal calendar, and lunar-phase and intercalation phenomena to the synodic lunar calendar.
 
 ## 23.4
 
 ### Meaning
 
-Sacrifices, soma-pressings, vows, planetary motions, fasts, birth-and-death impurity periods, medical treatments, and expiatory rites are to be known here from the civil measure.
+Sacrificial *savana* intervals (*yajñasavanapramāṇa*), planetary motions (*grahagati*), fasts (*upavāsa*), ritual impurity periods (*sūtaka*), medical treatments (*cikitsā*), and expiatory rites (*prāyaścitta*) are known from the civil (*sāvana*) measure.
 
 ### Explanation
 
-The civil day (*sāvana māna*, measured from sunrise to sunrise) governs Vedic sacrifices (*yajña*), *savana* pressings, vows (*pramāṇa* / *vrata*), daily planetary motions (*grahagati*), fasts (*upavāsa*), ritual impurity periods (*sūtaka*), medical regimens (*cikitsā*), and expiations (*prāyaścitta*).
+Enumerates the civil, ritual, medical, and astronomical-velocity applications governed by sunrise-to-sunrise civil days (*sāvana*).
 
 ## 23.5
 
 ### Meaning
 
-Since the civil days of the Sun and other planets are obtained from the sidereal civil day, the sidereal measure is difficult to grasp for those of slow intellect.
+Because the planets' own *sāvana* days (interval between consecutive risings of a planet) are derived from sidereal *sāvana* days (*nakṣatrasāvanadina*), the sidereal (*ārkṣa*) measure is difficult to grasp for those of dull intellect.
 
 ### Explanation
 
-A sidereal day (*nakṣatra-sāvana-dina*) is one complete rotation of the starry sphere. Because the individual civil days (*sva-sāvana-dināni*) of the Sun and planets are derived from the sidereal rotation minus their respective revolutions, Brahmagupta remarks that the sidereal measure (*ārkṣa*) is subtle and hard for slow-witted calculators to master.
+Notes that a planet's diurnal rising interval equals `R_stars − R_planet` (as shown in 13.36), making the sidereal (*ārkṣa*) frame more subtle than solar, lunar, or civil counting.
 
 ## 23.6
 
 ### Meaning
 
-Eight measures of formless time have been stated for knowledge—human, divine, ancestral, and Brahma’s [making four pairs/eight]; the ninth is the Jovian measure, which is different.
+The eight measures of formless time (*amūrtakāla*)—human (*mānuṣya*), divine (*divya*), ancestral (*pitrya*), and Brahmā's (*brāhma*, each as day and night)—are taught for knowledge; the ninth is another, the Jovian (*bārhaspatya*) measure.
 
 ### Explanation
 
-Brahmagupta counts nine measures of abstract, imperceptible time (*amūrta-kāla*): the four human measures (*saura*, *cāndra*, *ārkṣa*, *sāvana*), plus the divine (*divya*), ancestral (*pitrya*), and Brahma (*brāhma*) measures—eight in total—and a ninth, the Jovian (*bārhaspatya*) measure based on Jupiter’s motion through the zodiacal signs.
+Lists the classic *nava-māna* (nine time-measures): the day and night of humans, ancestors (*pitṛs* = 1 lunar month), gods (*devas* = 1 solar year), and Brahmā (1 *kalpa* day + 1 *kalpa* night), plus the 60-year/12-year Jovian cycle (*bārhaspatya*).
 
 ## 23.7
 
 ### Meaning
 
-Taking two signs each starting from Capricorn, the six seasons are to be divided according to the Sun’s motion: Śiśira (cool), Vasanta (spring), Grīṣma (summer), Varṣā (rains), Śarad (autumn), and Hemanta (winter).
+Two signs each starting from Capricorn (*makarāt*) are to be divided as the six seasons (*ṛtavaḥ*) according to the Sun's motion: *Śiśira* (late winter), *Vasanta* (spring), *Grīṣma* (summer), *Varṣā* (rainy season), *Śarad* (autumn), and *Hemanta* (early winter).
 
 ### Explanation
 
-Starting from *Makara* (Capricorn, $270^\circ$), each pair of solar zodiacal signs defines one of the six classical Indian seasons (*ṛtu*): Capricorn–Aquarius = *Śiśira*; Pisces–Aries = *Vasanta*; Taurus–Gemini = *Grīṣma*; Cancer–Leo = *Varṣā*; Virgo–Libra = *Śarad*; Scorpio–Sagittarius = *Hemanta*. The boundaries follow the Sun’s actual entry into each sign (*sūrya-gati-vaśāt*).
+Assigns the six traditional two-month Indian seasons to the tropical/zodiacal signs beginning at winter solstice (Capricorn):
+- *Śiśira*: Capricorn–Aquarius
+- *Vasanta*: Pisces–Aries
+- *Grīṣma*: Taurus–Gemini
+- *Varṣā*: Cancer–Leo
+- *Śarad*: Virgo–Libra
+- *Hemanta*: Scorpio–Sagittarius.
 
 ## 23.8
 
 ### Meaning
 
-The Sun’s hypotenuse multiplied by Earth’s diameter and divided by the difference between the diameters of the Sun and Earth is the length of Earth’s shadow from Earth’s center; this diminished by the Moon’s hypotenuse [is the remainder].
+The Sun's distance (*ravikarṇa*) multiplied by the Earth's diameter (*bhūvyāsa*) and divided by the difference between the Sun's and Earth's diameters (`D_Sun − D_Earth`) is the length of Earth's shadow from Earth's center; from this subtract the Moon's distance (*candrakarṇa*).
 
 ### Explanation
 
-By similar triangles formed by the Sun, Earth, and the apex of Earth’s conical umbra, the distance from Earth’s center to the shadow’s vertex (*bhūcchāyā-dīrghatva*) is:
-$$\text{Shadow length} = \frac{d_{\text{Earth}} \cdot R_{\text{Sun}}}{d_{\text{Sun}} - d_{\text{Earth}}}$$
-where *karka* (*ka* = Sun, *ku* = Earth; Sudhākara reads *karkavyāsāntara*, difference of Sun’s and Earth’s diameters) is $d_{\text{Sun}} - d_{\text{Earth}}$. Subtracting the Moon’s distance (*candra-karṇa*) gives the distance from the lunar orbit to the shadow’s vertex.
+Applies similar right triangles to the Sun (diameter `D_Sun`, distance `r_Sun`) and Earth (diameter `D_Earth`):
+1. Total length of Earth's umbral cone from Earth's center: `L_shadow = (D_Earth · r_Sun) / (D_Sun − D_Earth)`.
+2. Remaining length of the shadow cone beyond the Moon's orbit: `L_rem = L_shadow − r_Moon`.
 
 ## 23.9
 
 ### Meaning
 
-The remainder multiplied by Earth’s diameter and divided by the shadow’s length is the diameter of the shadow at the Moon’s orbit; this divided by the Moon’s hypotenuse and multiplied by the radius gives the angular minutes.
+Multiply the remainder (`L_rem`) by the Earth's diameter and divide by the shadow's total length (`L_shadow`): this gives the linear diameter of Earth's shadow (*tamovyāsa*) at the Moon's orbit; dividing by the Moon's distance and multiplying by the radius (*trijyā*) gives its angular measure in arcminutes.
 
 ### Explanation
 
-Using the remainder from 23.8, similar triangles give the linear diameter of Earth’s shadow at the lunar orbit (*tamovyāsa* in yojanas):
-$$d_{\text{shadow}} = \frac{(\text{Shadow length} - R_{\text{Moon}}) \cdot d_{\text{Earth}}}{\text{Shadow length}}$$
-Multiplying by the trigonometric radius (*trijyā*) and dividing by $R_{\text{Moon}}$ converts this linear diameter into angular minutes of arc (*liptāḥ*) for eclipse calculations.
+By similar triangles on the umbral cone:
+`D_shadow_linear = D_Earth · (L_shadow − r_Moon) / L_shadow`,
+and its angular diameter in arcminutes is `D_shadow_ang = (R · D_shadow_linear) / r_Moon` (with `R` in arcminutes or scaled to radians).
 
 ## 23.10
 
 ### Meaning
 
-The radius multiplied by the difference of the Sun’s and Earth’s diameters and divided by the Sun’s hypotenuse is to be subtracted from the product of the radius and Earth’s diameter; the remainder divided by the Moon’s hypotenuse is the shadow’s diameter.
+The radius (*trijyā*) divided by the Sun's distance (*ravikarṇa*) and multiplied by the difference between the Sun's and Earth's diameters is subtracted from the product of the radius and the Earth's diameter divided by the Moon's distance (*śaśikarṇa*): this gives the angular diameter of Earth's shadow (*tamovyāsa*).
 
 ### Explanation
 
-Brahmagupta gives a second, algebraically equivalent formula for the angular diameter of Earth’s shadow:
-$$d_{\text{shadow}}' = \frac{R \cdot d_{\text{Earth}} - \frac{R \cdot (d_{\text{Sun}} - d_{\text{Earth}})}{R_{\text{Sun}}}}{R_{\text{Moon}}}$$
-This eliminates the intermediate step of computing the total shadow cone length.
+Algebraically eliminates `L_shadow` from 23.8–23.9:
+`D_shadow_ang = (R · D_Earth) / r_Moon − R · (D_Sun − D_Earth) / r_Sun`,
+showing directly that the angular radius of Earth's shadow equals `(lunar horizontal parallax) − (solar angular radius − solar horizontal parallax)`.
 
 ## 23.11
 
 ### Meaning
 
-From the product of Earth’s diameter and the Moon’s motion, subtract the product of the difference of the Sun’s and Earth’s diameters and the Sun’s motion; the remainder divided by the Moon’s mean motion multiplied by fifteen is the shadow’s diameter.
+From the product of the Earth's diameter and the Moon's daily motion, subtract the product of the Sun–Earth diameter difference and the Sun's daily motion, and divide by the Moon's mean daily motion multiplied by fifteen (`tithiguṇayā`): this gives the diameter of Earth's shadow.
 
 ### Explanation
 
-Brahmagupta gives a third formula expressed directly in terms of true daily motions (*gati* / *bhukti*) instead of distances (*karṇa*), using the proportionality between true daily motion and inverse distance, with *tithi* = 15 (from the ratio of mean orbital parameters):
-$$d_{\text{shadow}}' = \frac{d_{\text{Earth}} \cdot v_{\text{Moon}} - (d_{\text{Sun}} - d_{\text{Earth}}) \cdot v_{\text{Sun}}}{15 \cdot \bar{v}_{\text{Moon}}}$$
+Replaces `1 / r_Moon` and `1 / r_Sun` with quantities proportional to instantaneous orbital velocities (`v_Moon` and `v_Sun`), yielding the linear-velocity shadow formula used in eclipse calculations (compare Chapter 4, verse 4.6).
 
 ## 23.12
 
 ### Meaning
 
-He who knows the origin of intercalary months and omitted lunar days truly knows the measures of time. This is the twenty-third chapter, on Measures, in twelve āryās.
+He who knows the origin of intercalary months (*adhikamāsa*) and omitted lunar days (*avamarātra*) truly knows the time-measures (*mānāni*). Thus ends this twenty-third chapter, *Mānādhyāya*, in twelve *āryā* verses.
 
 ### Explanation
 
-Brahmagupta closes the chapter by stating that mastery of the four time-reckonings rests on understanding how intercalary months (*adhikamāsa*) arise from the excess of solar over lunar time and how omitted days (*avamarātra*) arise from the excess of lunar *tithis* over civil days. The chapter consists of twelve verses in the *Āryā* meter.
+The colophon concludes Chapter 23 in twelve *āryā* verses.
 
 ## Sources
 
-1. **Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), Chapter 23 (*Mānādhyāya*), with the commentary of Sudhākara Dvivedin (Benares, 1902).** [Archive.org](https://archive.org/details/in.ernet.dli.2015.405976).
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

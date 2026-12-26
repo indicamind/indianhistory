@@ -181,7 +181,7 @@ async function generateSharePages(options = {}) {
     for (const source of entries) {
       if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(source.slug)) throw new Error(`Invalid share page slug: ${source.slug}`);
       const entry = localized.get(source.kind + '/' + source.slug);
-      if (!entry && IN_PROGRESS_LANGUAGES.has(language)) continue;
+      if (!entry && (source.englishOnly || IN_PROGRESS_LANGUAGES.has(language))) continue;
       if (!entry) throw new Error(`Missing ${language} share translation: ${source.slug}`);
       const canonical = canonicalRoute(source);
       const route = routeFor(language, canonical);

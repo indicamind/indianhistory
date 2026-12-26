@@ -38,6 +38,10 @@ enum ReadingTests {
         let glossary = Glossary(sanskrit: ["अग्निमीळे": [fire, praise]], awadhi: [:])
         let lookup = glossary.lookup("अ॒ग्निमी॑ळे अन्य । अग्निमीळे ॥१॥", book: "rigveda-samhita")
         precondition(lookup.total == 3 && lookup.matched == 2)
+        let mighty = WordMeaning(text: "सुभ्वः", roman: "subhvaḥ", meaning: "mighty ones")
+        let vedic = Glossary(sanskrit: ["सुभ्वः": [mighty]], awadhi: [:])
+        let accented = vedic.lookup("सु॒भ्व१॒॑ः क्वे॒३॒॑दानीं॒ अ१ब ॥३॥", book: "rigveda-samhita")
+        precondition(accented.total == 4 && accented.matched == 1 && accented.words.first?.text == "सुभ्वः")
         precondition(lookup.words.map(\.meaning) == ["Agni", "I praise", "Agni", "I praise"])
         precondition(glossary.lookup("अग्निमीळे", book: "ramcharitmanas").words.isEmpty)
         let annotated = Verse(id: "1.1", text: "अग्निमीळे", roman: "agnimīḷe",

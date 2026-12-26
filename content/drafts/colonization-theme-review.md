@@ -1,10 +1,10 @@
 # Colonization of India: English timeline review
 
-Status: English draft awaiting approval. The narrative is not published, translated, or included in the offline extension.
+The English timeline was approved on 26 December 2026. Translations require separate approval.
 
-Review page: http://localhost:4201/theme/colonization-of-india?lang=en&dev=true
+Review page: http://localhost:4201/theme/colonization-of-india?lang=en
 
-English source: [colonization-of-india-timeline.md](articles/colonization-of-india-timeline.md)
+English source: [colonization-of-india-timeline.md](../articles/colonization-of-india-timeline.md)
 
 ## Scope
 
@@ -30,7 +30,7 @@ The shared layout places images to the left of the bubble text on desktop and ab
 
 ## Approval and release
 
-The English draft is available only in English dev mode. Other themes retain their existing pages. Normal views, translated editions and the offline extension exclude this unapproved narrative. Once the English text is approved, its complete narrative, dates, captions, alt text and sources must be translated and reviewed in all 33 editions before release.
+The 140 entries now appear in the normal English reader. Other languages retain their existing release requirements.
 
 The existing colonization theme slug is unchanged. Following the user’s review, the Mewar article is excluded from this theme in English and all 33 translations, and the three timeline links to it are removed. Its Medieval Period, Rajputs, Mewar and personality memberships remain. Inline timeline documents are excluded from standalone article and search listings.
 

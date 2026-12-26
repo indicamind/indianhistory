@@ -1,720 +1,708 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 12: Mathematics (Gaṇitādhyāya)'
+title: "Brahmasphutasiddhanta — Chapter 12"
 excerpt: >-
-  An English meaning and explanation of every verse in Chapter 12 (Gaṇitādhyāya) of Brahmagupta’s Brāhmasphuṭasiddhānta on twenty arithmetic operations, fractions, proportions, series, cyclic quadrilaterals, volumes, shadow problems, and algebraic shortcuts.
+  An English translation and mathematical explanation of all sixty-six verses of
+  Chapter 12 (Gaṇitādhyāya) of Brahmagupta's Brahmasphutasiddhanta, presenting
+  arithmetic and fraction operations, proportions, interest and progressions,
+  Brahmagupta's area and diagonal formulas for cyclic quadrilaterals, rational
+  triangles and quadrilaterals, frustum volumes, and gnomon-shadow problems.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 12
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 3592b6b788c2eec7251b00b98c9c450d1664c1065b3e126d4a4da258a9f2959c
+textSourceHash: "3592b6b788c2eec7251b00b98c9c450d1664c1065b3e126d4a4da258a9f2959c"
 ---
 
-In Chapter 12 (*Gaṇitādhyāya*), Brahmagupta presents his celebrated treatise on arithmetic and geometry. He organizes the subject into twenty fundamental operations (*parikarmaviṃśati*)—covering addition, subtraction, multiplication, division, squaring, square root, cubing, cube root, five fraction-reduction classes (*jāti*), and the rule of three through eleven—and eight practical applications (*vyavahāra*): mixtures (*miśraka*), progressions (*śreḍhī*), plane figures (*kṣetra*), excavations (*khāta*), stacks (*citi*), saw-work (*krākacika*), mounds of grain (*rāśi*), and shadows (*chāyā*). The chapter contains Brahmagupta’s famous exact area and diagonal formulas for cyclic quadrilaterals, his *sūkṣma* value for `π` (`√10`), prismoidal volume rules, and rapid mental-calculation identities, closing with sixty-six Āryā verses. [1]
+Chapter 12 (*Gaṇitādhyāya*, "Chapter on Arithmetic and Mensuration") is one of the most celebrated chapters in the history of mathematics. Leaving astronomy temporarily aside, Brahmagupta surveys the twenty fundamental arithmetic operations (*parikarma*) and eight practical procedures (*vyavahāra*): fractions and nested fraction reductions, rules of three and compound proportions, barter, interest (including quadratic equations for principal and rate), arithmetic progressions and sums of squares and cubes.
 
-Each **Meaning** renders the Sanskrit in English. Each **Explanation** follows the verse’s mathematical rule and Sudhākara Dvivedin’s 1902 commentary. [1]
+In the geometry section (*kṣetra-vyavahāra*, Verses `12.21`–`12.43`), Brahmagupta states his famous exact formula for the area of a cyclic quadrilateral—√((*s* − *a*)(*s* − *b*)(*s* − *c*)(*s* − *d*))—alongside his formulas for the two diagonals of a cyclic quadrilateral, circumradius, intersecting-chord sagitta relations, and general algebraic constructions for rational right triangles, scalene triangles, and rational cyclic quadrilaterals. He concludes with exact volumes of pyramids and frustums, timber-sawing and grain-heap calculations, lamp-shadow problems, and rapid arithmetic shortcuts. Each **Meaning** translates the Sanskrit directly, and each **Explanation** expresses the rules in modern mathematical notation. [1]
 
 ## 12.1
 
 ### Meaning
 
-He who separately knows the twenty operations (*parikarma*) beginning with addition (*saṅkalita*), and the eight practical applications (*vyavahāra*) ending with shadows (*chāyā*), is a mathematician (*gaṇaka*).
+He who distinctly knows the twenty arithmetic operations (*parikarma*) beginning with addition (*saṅkalita*) and the eight practical procedures (*vyavahāra*) ending with shadows (*chāyā*) is a true mathematician (*gaṇaka*).
 
 ### Explanation
 
-Brahmagupta opens the *Gaṇitādhyāya* by defining the scope of a true *gaṇaka*: mastery of the twenty arithmetic operations (verses 12.2–12.13) and the eight applied domains (verses 12.14–12.54), followed by algebraic/computational shortcuts (verses 12.55–12.65).
+Establishes the classical curriculum of Indian *pāṭīgaṇita* (algorithmic arithmetic and mensuration): 20 operations (addition, subtraction, multiplication, division, square, square root, cube, cube root, 5 fraction reductions, etc.) and 8 *vyavahāras* (mixture, progressions, plane figures, excavations, stacks, sawing, heaps, and shadows).
 
 ## 12.2
 
 ### Meaning
 
-When the numerators and denominators of two quantities are multiplied by each other’s denominators, they become like-denominators; in addition the numerators are added, and in subtraction the difference of the numerators is taken.
+Multiplying the denominators and numerators of two fractions by each other's denominators reduces them to a common denominator (*samaccheda*). In addition, the numerators are added; in subtraction, the difference of the numerators is taken.
 
 ### Explanation
 
-For adding or subtracting fractions `a/b` and `c/d`, one reduces them to a common denominator `(ad)/(bd)` and `(bc)/(bd)` and forms `(ad ± bc)/(bd)`.
+States the standard common-denominator rule: *a/b* ± *c/d* = (*ad* ± *bc*) / (*bd*).
 
 ## 12.3
 
 ### Meaning
 
-Integers are multiplied by the denominator and increased by the numerator for two or many quantities; the product of the numerators divided by the product of the denominators is the product.
+For two or many fractions, integers (*rūpas*) are multiplied by their denominators and added to their numerators (to make improper fractions); the product (*pratyutpanna*) is the product of the numerators divided by the product of the denominators.
 
 ### Explanation
 
-To multiply mixed numbers or fractions, one first converts any integer part `k` into improper fraction form `(kb + a)/b`, then multiplies: `(a/b) × (c/d) = (ac)/(bd)`.
+Converts mixed numbers *n + a/b* into (*nb + a*)/*b* and defines fraction multiplication: (*a/b*) × (*c/d*) = (*ac*) / (*bd*).
 
 ## 12.4
 
 ### Meaning
 
-Having interchanged the denominator and numerator of the divisor, the denominator is multiplied by the denominator and the numerator by the numerator: that is the division of the dividend after reduction to improper fractions.
+Interchanging the denominator and numerator of the divisor (*bhāgahāra*), the divisor's new denominator (original numerator) multiplies the denominator, and its numerator (original denominator) multiplies the numerator of the dividend, after both have been reduced to improper fractions.
 
 ### Explanation
 
-Division of fractions is performed by inverting the divisor and multiplying: `(a/b) ÷ (c/d) = (a/b) × (d/c) = (ad)/(bc)`.
+States the invert-and-multiply rule for dividing fractions: (*a/b*) ÷ (*c/d*) = (*a/b*) × (*d/c*) = (*ad*) / (*bc*).
 
 ## 12.5
 
 ### Meaning
 
-The square of the reduced numerator divided by the square of the denominator is the square; the square root of the reduced numerator divided by the square root of the denominator is the square root.
+For a reduced improper fraction, the square of the numerator divided by the square of the denominator is the square; and the square root of the numerator divided by the square root of the denominator is the square root.
 
 ### Explanation
 
-For a fraction `a/b` (after reducing any mixed number), `(a/b)² = a²/b²` and `√(a/b) = √a / √b`.
+Gives (*a/b*)² = *a*²/*b*² and √(*a/b*) = √*a* / √*b*.
 
 ## 12.6
 
 ### Meaning
 
-Set down the cube of the last digit; then from the first of that (moving rightwards), three times the square of the last multiplied by the next, then three times the square of the next multiplied by the last, and the cube of the next: that is the cube.
+Set down the cube of the last (leftmost) digit, then three times the square of the last multiplied by the preceding (next) digit, then three times the square of the preceding multiplied by the last, and finally the cube of the preceding: their place-shifted sum is the cube.
 
 ### Explanation
 
-Brahmagupta gives the place-value binomial expansion `(10a + b)³ = a³·10³ + 3a²b·10² + 3ab²·10 + b³` for cubing multi-digit integers by breaking a number into *antya* (leading part `a`) and *uttara* (next digit `b`).
+Uses the binomial identity (*a + b*)³ = *a*³ + 3*a*²*b* + 3*ab*² + *b*³ (applied place-value by place-value) to compute cubes of multi-digit numbers.
 
 ## 12.7
 
 ### Meaning
 
-From the second non-cubic place (*aghana*) subtract three times the square of the cube-root multiplied by the quotient; from the first non-cubic place subtract the square of the quotient multiplied by three times the preceding root; from the cubic place subtract the cube of the quotient: that gives the cube root.
+Divide the second (place-group) by three times the square of the cube root found so far; subtract the square of the quotient multiplied by three times the previous root from the next (first) place, and the cube of the quotient from the next place: this gives the cube root.
 
 ### Explanation
 
-This is the standard digit-by-digit cube-root extraction algorithm inverting `(a + b)³ = a³ + 3a²b + 3ab² + b³` across groups of three decimal places (*ghana* and two *aghana* places).
+Describes the digit-by-digit place-value cube-root extraction algorithm inverting (*a + b*)³ = *a*³ + 3*a*²*b* + 3*ab*² + *b*³ in base-1000 groups.
 
 ## 12.8
 
 ### Meaning
 
-In the first class (*prathama-jāti*), the sum of the numerators with equal denominators divided by the denominator is the result; in the second class (*dvitīyā*), the numerators are multiplied by the numerators and the denominators by the denominators.
+In the first class (*prathama-jāti*, fraction addition/subtraction), the sum of numerators with a common denominator divided by that denominator is the result; in the second class (*dvitīya-jāti*, fractions of fractions), numerators are multiplied by numerators and denominators by denominators.
 
 ### Explanation
 
-Here begin the fraction-reduction classes (*bhāga-jāti*):
-- *Bhāga-jāti* (simple fractions): reduce to a common denominator and add/subtract.
-- *Prabhāga-jāti* (fractions of fractions, e.g. `(a/b)` of `(c/d)`): multiply numerators together and denominators together.
+Distinguishes *bhāgajāti* (simple fraction addition/subtraction) from *prabhāgajāti* (compound fractions such as *a/b* of *c/d* = *ac/bd*).
 
 ## 12.9
 
 ### Meaning
 
-In the third class (*tṛtīya-jāti*), of the two (first and second), the upper numerators are multiplied by the lower denominators, the denominators by the denominators, and the upper numerators by their own denominators increased or decreased by their own numerators.
+In the third class (*bhāgānubandha* and *bhāgāpavāha*, fractions added to or subtracted from themselves), the upper numerators are multiplied by the lower denominators, the denominators are multiplied by denominators, and the upper numerators are increased or decreased by their own fractional parts.
 
 ### Explanation
 
-This covers *bhāgānubandha* (a fraction increased by a fraction of itself, `a/b + (a/b)(c/d) = (a(d + c))/(bd)`) and *bhāgāpavāha* (decreased by a fraction of itself, `(a(d − c))/(bd)`).
+Evaluates nested fractional increases/decreases of the form *a/b* ± (*c/d*)(*a/b*) = (*a*(*d* ± *c*)) / (*bd*), or *n* ± *a/b* = (*nb* ± *a*)/*b*.
 
 ## 12.10
 
 ### Meaning
 
-In the rule of three (*trairāśika*), the *pramāṇa* (argument) and *icchā* (requisition) are the similar quantities at the beginning and end, with *phala* (fruit) in the middle; the *icchā* multiplied by the *phala* and divided by the *pramāṇa* is the result.
+In the Rule of Three (*trairāśika*), the *pramāṇa* (argument) and *icchā* (requisition) at the beginning and end are quantities of the same kind, with *phala* (fruit) in the middle; multiplying *icchā* by *phala* and dividing by *pramāṇa* gives the desired result.
 
 ### Explanation
 
-The direct Rule of Three: if `pramāṇa` yields `phala`, then `icchā` yields `(icchā × phala) / pramāṇa`.
+If *P* units yield *F*, then *I* units yield (*I* × *F*) / *P*.
 
 ## 12.11
 
 ### Meaning
 
-The result of the inverse rule of three (*vyasta-trairāśika*) is the product of *pramāṇa* and *phala* divided by *icchā*; in the rules of five, seven, nine, and up to eleven (*ekādaśa*), the rule applies to the odd-numbered terms.
+In the Inverse Rule of Three (*vyasta-trairāśika*), the product of *pramāṇa* and *phala* divided by *icchā* is the result; and for the odd-numbered Rules of Five, Seven, Nine, up to Eleven, the rule follows likewise.
 
 ### Explanation
 
-For inverse proportion, `result = (pramāṇa × phala) / icchā`. Brahmagupta then extends proportion to compound rules of 5, 7, 9, and 11 quantities.
+For inverse proportion (e.g., more workers take fewer days), the result is (*P* × *F*) / *I*. Multi-variable proportions (Rule of 5, 7, 9, 11) pair quantities on two sides.
 
 ## 12.12
 
 ### Meaning
 
-Having transposed the *phala* (fruits) to the opposite sides, the product of the side with many quantities divided by the product of the side with fewer quantities is to be known as the result for integers; so too for fractions, with the transposition of denominators on both sides.
+In compound proportions, transpose the *phala*s to the opposite sides; the product of the side with more quantities divided by the product of the side with fewer quantities gives the answer—for integers and fractions alike, transposing denominators to the opposite sides as well.
 
 ### Explanation
 
-For compound proportions (5 to 11 terms), one sets the two cases in two columns, swaps the *phala* terms between the two columns, and (for fractions) swaps the denominators to the opposite columns; dividing the product of the fuller side by the product of the other side yields the unknown.
+States the general tabular Rule of Five/Seven/Nine/Eleven: arrange the two sets of conditions in two columns, swap the *phala*s (results) and fraction denominators across the two columns, and divide the larger-count column product by the smaller-count column product.
 
 ## 12.13
 
 ### Meaning
 
-First there is an exchange of prices in barter (*bhāṇḍa-pratibhāṇḍaka*); the rest is as stated. Thus the operations of the eight practical applications (*vyavahāra*) have been declared.
+In barter (*bhāṇḍa-pratibhāṇḍaka*, exchange of commodities), interchange the prices at the start; everything else is as taught above. Thus have been stated the arithmetic operations for the eight practical procedures.
 
 ### Explanation
 
-In barter problems, one swaps the prices as well as the *phala* before applying the compound-proportion rule of verse 12.12. This closes the *parikarma* section.
+In commodity exchange, if commodity A costs *p₁* per unit and B costs *p₂* per unit, swapping the prices turns the exchange into a direct compound proportion.
 
 ## 12.14
 
 ### Meaning
 
-The principal (*pramāṇa*) multiplied by the time and divided by the interest (*phala*), and multiplied by one less than the ratio (or *vyeka-guṇa*), gives the time; the sum of principal and interest divided by one plus its own interest gives the principal.
+Multiply principal (*pramāṇa*) by time and divide by interest (*phala*), then multiply by (interest-factor − 1) to find time; and dividing the sum of principal and interest (*mūlaphalaikya*) by 1 plus its unit-interest gives the principal (*mūla*).
 
 ### Explanation
 
-Here begins *miśraka-vyavahāra* (mixtures and interest). If principal `P` earns interest `I` in time `t`, the time to multiply `P` by a factor `k` is `t(k − 1)P/I`; and if `P + I` is given for unit time at rate `r`, then `P = (P + I) / (1 + r)`.
+Solves basic simple-interest (*miśraka*) problems: given total amount *A* = *P*(1 + *rt*), principal *P* = *A* / (1 + *rt*).
 
 ## 12.15
 
 ### Meaning
 
-The product of time and principal divided by the other time is set down twice; from the product of the first and the mixed amount increased by the square of half the second, the square root diminished by half the second is the interest on the principal.
+Multiply time by principal and divide by the second time; set this down in two places; multiply the first by the mixed amount (*ādyamiśra*), add the square of half the second, take the square root, and subtract half the second: this gives the interest on the principal!
 
 ### Explanation
 
-This solves the classic quadratic interest problem: a principal `P` is lent for time `t₁`, and the earned interest `x` is lent for time `t₂`, yielding a total mixed amount `M = x + (x² t₂) / (P t₁)`. Brahmagupta solves this quadratic `x² + (P t₁ / t₂) x − (P t₁ M / t₂) = 0` to obtain `x = √( (P t₁ / 2t₂)² + P t₁ M / t₂ ) − (P t₁ / 2t₂)`.
+This is Brahmagupta's famous **quadratic equation for interest**! Suppose principal *P* is lent for time *t₁* at unknown interest *x*, and then the interest *x* is lent for time *t₂* yielding *A* = *x* + (*x*² *t₂*) / (*P* *t₁*), or *x*² + (*P t₁ / t₂*) *x* = (*P t₁ / t₂*) *A*. Letting *k* = (*P t₁*) / *t₂*, Brahmagupta solves *x*² + *kx* = *kA* via the quadratic formula:
+*x* = √(*kA* + (*k*/2)²) − *k*/2.
 
 ## 12.16
 
 ### Meaning
 
-The investments (*prakṣepa*) multiplied by the quotient obtained from dividing by the sum of the investments are the profits; when there is a deduction or addition (*ūnādhika*), the profit is diminished or increased by its own proportional part.
+In partnership/proportional distribution, multiply each contribution (*prakṣepaka*) by the total gain divided by the sum of contributions to obtain each share (*lābha*); for unequal increase/decrease rates, adjust the contributions by adding or subtracting the variations.
 
 ### Explanation
 
-In partnership problems, profit is divided proportionally to each partner’s investment: `profit_i = total × (invest_i / ∑ invest_j)`, adjusted if any partner has a fixed bonus or deduction.
+Computes proportional shares in investments and mixtures.
 
 ## 12.17
 
 ### Meaning
 
-The number of terms (*pada*) diminished by one, multiplied by the common difference (*uttara*), and added to the first term (*ādi*) is the last term (*antyadhana*); half the sum of the first and last terms is the mean term (*madhyadhana*), which multiplied by the number of terms is the sum (*gaṇita*).
+For an arithmetic progression (*śreḍhī*), the number of terms minus 1, multiplied by the common difference (*uttara*) and added to the first term (*ādi*), gives the last term (*antyadhana*). Half the sum of the first and last terms is the average term (*madhyadhana*), which multiplied by the number of terms gives the sum (*gaṇita*).
 
 ### Explanation
 
-Here begins *śreḍhī-vyavahāra* (arithmetic progressions):
-- `l = a + (n − 1)d`
-- `S = n × (a + l) / 2`.
+States the exact formulas for an arithmetic progression with first term *a*, common difference *d*, and *n* terms:
+- Last term *l* = *a* + (*n* − 1)*d*
+- Sum *S* = *n* × (*a* + *l*) / 2 = *n*[2*a* + (*n* − 1)*d*] / 2.
 
 ## 12.18
 
 ### Meaning
 
-Adding the square of the remainder of twice the first term minus the common difference to eight times the product of the sum and the common difference, the square root minus that remainder, divided by twice the common difference, is the number of terms (*gaccha*).
+Square the difference between twice the first term and the common difference (*2a − d*), add 8 times the product of the sum and the common difference (*8dS*), take the square root, subtract (*2a − d*), and divide by twice the common difference (*2d*): this gives the number of terms (*gaccha* = *n*).
 
 ### Explanation
 
-Solving `S = (n/2)[2a + (n − 1)d]` for `n`:
-`n = ( √(8dS + (2a − d)²) − (2a − d) ) / (2d)`.
+Solves the quadratic *dn*² + (2*a* − *d*)*n* − 2*S* = 0 for the number of terms *n*:
+*n* = [√((2*a* − *d*)² + 8*dS*) − (2*a* − *d*)] / (2*d*).
 
 ## 12.19
 
 ### Meaning
 
-When the sum of an arithmetic progression with first term 1 and common difference 1 is formed for a chosen number of terms, that sum multiplied by the number of terms plus two and divided by three is the sum of sums (*saṅkalita-saṅkalita*).
+The sum of the series 1, 2, 3, ..., *n* (*saṅkalita*) multiplied by (*n* + 2) and divided by 3 gives the sum of the sums (*saṅkalita-saṅkalita*, tetrahedral numbers).
 
 ### Explanation
 
-For `T_n = 1 + 2 + … + n = n(n + 1)/2`, the sum of the first `n` triangular numbers (tetrahedral numbers) is `T_n × (n + 2) / 3 = n(n + 1)(n + 2) / 6`.
+Since *S(n)* = *n*(*n* + 1)/2, the sum of triangular numbers Σ *k*(*k*+1)/2 for *k* = 1..*n* is *n*(*n* + 1)(*n* + 2) / 6 = *S(n)* × (*n* + 2) / 3.
 
 ## 12.20
 
 ### Meaning
 
-Multiplied by twice the number of terms plus one and divided by three, that triangular sum becomes the sum of squares (*varga-saṅkalita*); the sum of cubes (*ghana-saṅkalita*) is the square of that triangular sum. These are stacks (*citayaḥ*) of equal spheres.
+Multiplying the sum *S(n)* by (2*n* + 1) and dividing by 3 gives the sum of squares (*varga-saṅkalita*); the square of *S(n)* is the sum of cubes (*ghana-saṅkalita*); and these give the counts of stacked uniform spheres (*citayaḥ*).
 
 ### Explanation
 
-Brahmagupta gives the exact formulas for sums of squares and cubes:
-- `∑_{k=1}^n k² = T_n × (2n + 1) / 3 = n(n + 1)(2n + 1) / 6`
-- `∑_{k=1}^n k³ = T_n² = [n(n + 1)/2]²`.
-He notes that these represent piles of equal spheres (cannonball/spherical stacks).
+Gives the exact power-sum formulas:
+- Σ *k*² = *n*(*n* + 1)(2*n* + 1) / 6 = *S(n)* × (2*n* + 1) / 3
+- Σ *k*³ = [*n*(*n* + 1)/2]² = *S(n)*².
+Brahmagupta notes their application to counting cannonball/sphere pyramids (*samagolakaiścitayaḥ*).
 
 ## 12.21
 
 ### Meaning
 
-The rough area (*sthūla-phala*) of a triangle or quadrilateral is the product of half the sums of opposite sides; the exact area (*sūkṣma-phala*) is the square root of the product of four terms, each being half the sum of the sides diminished by a side.
+The rough area (*sthūlaphala*) of a triangle or quadrilateral is the product of half the sums of opposite sides (taking the fourth side of a triangle as zero). The exact area (*sūkṣmaphala*) is the square root of the product of four terms: half the sum of the sides diminished by each side in turn.
 
 ### Explanation
 
-Here begins *kṣetra-vyavahāra* (plane geometry). This is **Brahmagupta’s Theorem**:
-- Rough area: `((a + c)/2) × ((b + d)/2)`.
-- Exact area of a cyclic quadrilateral (or triangle when `d = 0`, giving Heron’s formula):
-  `A = √((s − a)(s − b)(s − c)(s − d))`, where `s = (a + b + c + d)/2`.
-(Brahmagupta omits stating explicitly that the quadrilateral must be cyclic, a restriction later noted by Bhāskara II.)
+This is **Brahmagupta's Theorem** for the area of a cyclic quadrilateral with sides *a, b, c, d* and semiperimeter *s* = (*a + b + c + d*)/2:
+*Area* = √((*s* − *a*)(*s* − *b*)(*s* − *c*)(*s* − *d*)).
+Setting *d* = 0 gives Heron's formula for a triangle: √(*s*(*s* − *a*)(*s* − *b*)(*s* − *c*)). (Note that Brahmagupta does not explicitly mention the cyclic condition here, assuming quadrilaterals under study are inscribed in a circle.)
 
 ## 12.22
 
 ### Meaning
 
-The base (*bhū*) diminished and increased by the difference of the squares of the sides divided by the base, and divided by two, gives the two segments (*āvādhe*); the square root of the square of a side minus the square of its own segment is the altitude (*avalamba*).
+Dividing the difference of the squares of the two flank sides by the base, subtracting from and adding to the base, and halving gives the two base segments (*āvādhā*); the square root of the flank-side square minus its own segment square is the altitude (*avalamba*).
 
 ### Explanation
 
-In a triangle with sides `a, b` and base `c`, the projections (segments) of `a` and `b` onto `c` are `p, q = (c ± (a² − b²)/c) / 2`, and the altitude is `h = √(a² − p²) = √(b² − q²)`.
+In a triangle with base *b* and sides *a, c*, the altitude *h* divides *b* into segments *b₁, b₂* satisfying *b₁ + b₂ = b* and *b₁² − b₂² = a² − c²*, so:
+*b₁, b₂* = ½ (*b* ± (*a*² − *c*²)/*b*), and *h* = √(*a*² − *b₁*²).
 
 ## 12.23
 
 ### Meaning
 
-In a non-unequal (i.e., isosceles) quadrilateral, the square root of the sum of the products of opposite sides is the diagonal (*karṇa*); the square of the diagonal minus the square of half the sum of base and top, its square root is the altitude (*lamba*).
+In a non-scalene (isosceles trapezoid / symmetric) quadrilateral, the square root of the sum of the product of the two flank sides and the product of the base and top (*ac + bd*) is the diagonal (*karṇa*); and the square root of the square of the diagonal minus the square of half the sum of base and top is the altitude (*lamba*).
 
 ### Explanation
 
-In an isosceles trapezoid with parallel sides `a, c` and equal flanks `b, b`, the diagonal is `d = √(ac + b²)`, and the altitude is `h = √(d² − ((a + c)/2)²)`.
+In a cyclic isosceles trapezoid (flank sides *a = c*, parallel base *b* and top *d*), Ptolemy's theorem gives diagonal *p* = √(*a*² + *bd*), and the altitude is *h* = √(*p*² − ((*b + d*)/2)²).
 
 ## 12.24
 
 ### Meaning
 
-Subtracting the square of the *koṭi* from the square of the hypotenuse and taking the square root gives the *bhuja*; subtracting the square of the *bhuja* gives the *koṭi*; the square root of the sum of the squares of *koṭi* and *bāhu* is the hypotenuse (*karṇa*).
+In a right triangle, subtracting the square of the upright (*koṭi*) from the square of the hypotenuse (*karṇa*) and taking the square root gives the base (*bhuja*); subtracting the square of the base gives the upright; and the square root of the sum of the squares of upright and base is the hypotenuse.
 
 ### Explanation
 
-The Pythagorean theorem for any right-angled triangle: `a = √(c² − b²)`, `b = √(c² − a²)`, and `c = √(a² + b²)`.
+States all three forms of the Pythagorean theorem: *a* = √(*c*² − *b*²), *b* = √(*c*² − *a*²), *c* = √(*a*² + *b*²).
 
 ## 12.25
 
 ### Meaning
 
-In the union of diagonals, the upper and lower segments—or in the union of diagonal and altitude—are each divided by their own sum and multiplied separately by the diagonal and altitude, giving the segments (*āvādhe*).
+In the union of diagonals or altitudes (two intersecting diagonals inside a trapezoid), each segment (*āvādhā*) divided by the sum of the two bases/altitudes and multiplied by the diagonal or altitude gives the lower and upper segments.
 
 ### Explanation
 
-By similar triangles formed by intersecting diagonals or by a diagonal and perpendicular in a trapezoid, the two segments of a line are proportional to the base and top (or the two projections), obtained by dividing by the sum of the parallel sides and multiplying by the total length.
+Uses similar triangles formed by two crossed diagonals (or crossed pole-lines) between two parallel bases/altitudes *h₁, h₂*: the intersection height is (*h₁h₂*) / (*h₁ + h₂*), and segments scale proportionally.
 
 ## 12.26
 
 ### Meaning
 
-In a non-unequal (cyclic?) quadrilateral, the flank side multiplied by the diagonal and divided by twice the altitude is the circumradius (*hṛdaya*); for a scalene (*viṣama*) quadrilateral, it is half the square root of the sum of squares of opposite sides? (Wait: half the root of the sum of squares of orthogonal sides.)
+In a non-scalene triangle/quadrilateral, the product of the two flank sides divided by twice the altitude is the circumradius; and in a scalene quadrilateral with perpendicular diagonals (*viṣama*), half the square root of the sum of the squares of opposite sides is the circumradius (*hṛdaya*).
 
 ### Explanation
 
-For an isosceles trapezoid or cyclic quadrilateral with orthogonal diagonals, Brahmagupta gives the circumradius `R = (flank × diagonal) / (2 × altitude)` (or `R = ½ √(a² + c²) = ½ √(b² + d²)` when diagonals are perpendicular).
+Gives two exact circumradius (*hṛdaya*) formulas:
+1. For a triangle with sides *a, c* and altitude *h*: *R* = (*a × c*) / (2*h*).
+2. For an orthodiagonal cyclic quadrilateral (whose diagonals meet at 90°): *R* = ½ √(*a*² + *c*²) = ½ √(*b*² + *d*²)!
 
 ## 12.27
 
 ### Meaning
 
-For a triangle, the product of the two flank sides divided by twice the altitude is the circumradius (*hṛdaya-rajju*); twice that is the diameter of the circle touching the vertices of the triangle or quadrilateral.
+For any triangle, the product of the two sides divided by twice the altitude is the circumradius (*hṛdayarajju*); doubled, that gives the diameter of the circle touching the vertices of the triangle or quadrilateral.
 
 ### Explanation
 
-The famous circumradius formula for any triangle: `R = (ab) / (2h) = (abc) / (4A)`, and `2R` is the circumdiameter.
+Since *Area* = ½ *b h*, *R* = (*ac*) / (2*h*) = (*abc*) / (4 *Area*), and circumdiameter *D* = 2*R* = (*ac*) / *h*.
 
 ## 12.28
 
 ### Meaning
 
-The sum of the products of the sides meeting at each diagonal, divided by each other in both ways and multiplied by the sum of the products of opposite sides, gives the square roots as the two diagonals in a scalene cyclic quadrilateral.
+For a scalene cyclic quadrilateral, multiply the sum of the products of sides adjacent to each diagonal by one another? Specifically: take the two sums of products of sides adjacent to the diagonals (*ab + cd* and *ad + bc*), divide each by the other, multiply each quotient by the sum of products of opposite sides (*ac + bd*), and take the square roots: these are the two diagonals (*karṇau*) of the scalene cyclic quadrilateral.
 
 ### Explanation
 
-**Brahmagupta’s second celebrated theorem** (on the diagonals of a cyclic quadrilateral with sides `a, b, c, d`):
-`d₁ = √( ((ac + bd)(ad + bc)) / (ab + cd) )`
-`d₂ = √( ((ac + bd)(ab + cd)) / (ad + bc) )`.
-Note that their product `d₁ d₂ = ac + bd` is Ptolemy’s theorem.
+This is **Brahmagupta's Diagonals Formula** for a cyclic quadrilateral with consecutive sides *a, b, c, d*:
+- *p* = √[ (*ac + bd*)(*ad + bc*) / (*ab + cd*) ]
+- *q* = √[ (*ac + bd*)(*ab + cd*) / (*ad + bc*) ].
+Notice their product *pq = ac + bd* is Ptolemy's theorem!
 
 ## 12.29
 
 ### Meaning
 
-Inside a scalene quadrilateral, having imagined two scalene triangles separately by means of the two diagonals, one finds the segments and the two altitudes separately as before.
+In a scalene quadrilateral, form two separate scalene triangles using the two diagonals, and find their segments (*āvādhās*) and altitudes (*lambakas*) separately as before.
 
 ### Explanation
 
-To find the heights and projections of a general cyclic quadrilateral, one splits it along a diagonal into two triangles (whose sides and diagonal are known from 12.28) and applies the triangle altitude rule of 12.22.
+Once the diagonals *p, q* are known from Verse 12.28, subdividing the quadrilateral into two triangles along a diagonal lets one compute all internal segments and altitudes via Verse 12.22.
 
 ## 12.30
 
 ### Meaning
 
-In the triangle inside the scalene quadrilateral, having taken the two diagonals as the two sides and their segments, one finds separately the upper and lower parts of the intersection of the diagonals, and the lower parts of the diagonals.
+Constructing the triangle between the diagonal-subtended sides inside the scalene quadrilateral, treat the two diagonals as sides to find the segments of the intersecting diagonals, giving the upper and lower segments at the diagonal intersection.
 
 ### Explanation
 
-Using the triangles formed by the sides and diagonals, Brahmagupta determines the segments into which the two diagonals divide each other at their intersection.
+Finds the exact intersection segments of the two diagonals inside a cyclic quadrilateral.
 
 ## 12.31
 
 ### Meaning
 
-In that triangle, the two sides are the base... the lower segment of the altitude, the upper segment of the altitude, and half the sum of the altitudes diminished by the lower part.
+In the sub-triangles formed by the diagonals of a quadrilateral, the lower segment of the altitude and the upper segment of the altitude are found from half the sum of the altitudes minus the lower part.
 
 ### Explanation
 
-Continuing verse 12.30, this specifies the segments of the altitudes from the intersection of the diagonals to the base and top.
+Relates the altitudes of the diagonal sub-triangles to the perpendicular height of the diagonal intersection.
 
 ## 12.32
 
 ### Meaning
 
-In the union of diagonal and altitude, the lower segments of the diagonal and altitude are found; by proportion, their diminished upper parts are found in a needle-triangle (*sūcī*) with its intersection (*sapātā*).
+At the intersection (*sampāta*) of the diagonals or in a *sūcī* (the extended triangle formed when opposite non-parallel sides meet), the lower segments of the diagonal and altitude give the upper *sūcī* extensions by proportion (*anupāta*).
 
 ### Explanation
 
-When the non-parallel sides of a trapezoid are extended to meet at an apex (forming a *sūcī*, or “needle” triangle), the upper and lower portions of the diagonals and altitudes follow by similar-triangle proportion.
+Extends the non-parallel sides of a trapezoid or quadrilateral until they meet at the apex of the *sūcī* ("needle" figure), using similar triangles to find the extended side lengths and total height.
 
 ## 12.33
 
 ### Meaning
 
-The sum of the squares of two unequal numbers is the side; their product multiplied by two is the altitude; the difference of the squares of the two unequal numbers doubled is the base of an isosceles triangle.
+For two unequal numbers (*m, n*), the sum of their squares (*m² + n²*) is the side (hypotenuse), twice their product (*2mn*) is the altitude, and twice the difference of their squares (*2(m² − n²)*) is the base of a rational isosceles triangle (*dvisamatribhuja*).
 
 ### Explanation
 
-Generating rational isosceles triangles from two unequal numbers `m > n`:
-- equal sides: `m² + n²`
-- altitude: `2mn`
-- base: `2(m² − n²)`.
-Each half of the isosceles triangle is a Pythagorean triple `(m² − n², 2mn, m² + n²)`.
+Generates rational isosceles triangles by gluing two congruent Pythagorean right triangles (*m² + n², 2mn, m² − n²*) back-to-back along their height *2mn*, yielding equal sides *m² + n²*, height *2mn*, and base *2(m² − n²)*.
 
 ## 12.34
 
 ### Meaning
 
-The square of a chosen number divided in two ways by two chosen numbers gives two quotients; half the sum of each quotient and its chosen divisor gives the two sides of a scalene triangle; the sum of half the differences (quotient minus divisor) is the base.
+Divide the square of a chosen number (*iṣṭavarga*) separately by two chosen numbers (*u, v*); take half the sum of each quotient and its divisor as the two sides (*bhujau*), and the sum of half each quotient minus its divisor as the base (*bhūḥ*) of a rational scalene triangle (*viṣamatribhuja*).
 
 ### Explanation
 
-Generating rational scalene triangles from three parameters `a, b, c`:
-- side 1: `½(a²/b + b)`
-- side 2: `½(a²/c + c)`
-- base: `½(a²/b − b) + ½(a²/c − c)`.
-Its altitude is `a`, and all sides and area are rational.
+Generates arbitrary rational scalene triangles with rational altitude *h = m*! Let *u, v* be two parameters; form two rational right triangles sharing height *m*:
+- Side 1 = ½(*m²/u + u*), segment 1 = ½(*m²/u − u*)
+- Side 2 = ½(*m²/v + v*), segment 2 = ½(*m²/v − v*)
+- Base = segment 1 + segment 2 = ½(*m²/u − u*) + ½(*m²/v − v*).
+Every triangle generated this way has rational sides, rational height *m*, and rational area!
 
 ## 12.35
 
 ### Meaning
 
-The square of a chosen *bhuja* divided by a chosen number and diminished by that chosen number, half of that is the *koṭi*; increased by the chosen number, it is the hypotenuse (*karṇa*) of a rectangle (*āyata-caturasra*).
+Take the square of a chosen side (*bhuja*), divide by a chosen number (*iṣṭa*) and subtract that chosen number, then halve: this is the upright (*koṭi*); adding the chosen number to it gives the diagonal (*karṇa*) of a rational rectangle (*āyatacaturasra*).
 
 ### Explanation
 
-Generating rational right triangles (rectangles) from a chosen *bhuja* `a` and parameter `k`:
-- `koṭi = ½(a²/k − k)`
-- `karṇa = ½(a²/k + k)` (note: `koṭi + k = ½(a²/k + k)`).
+Given a chosen side *a* and parameter *k*, sets *b* = ½(*a²/k − k*) and diagonal *d* = *b + k* = ½(*a²/k + k*), satisfying *a² + b² = d²*.
 
 ## 12.36
 
 ### Meaning
 
-The diagonal of the rectangle is the two flank sides; the square of the *bhuja* divided by a chosen number, diminished by the chosen number, divided by two, and increased by the *koṭi* is the base, and diminished is the top in an isosceles trapezoid (*dvisama-caturasra*).
+Take the rectangle's diagonal as the two equal flank sides; divide the square of a chosen side by a chosen number, subtract that number, halve, and add/subtract appropriately (*koṭyadhikā bhūr mūkhamūnā*) to form the base and top of a rational isosceles trapezoid (*dvisamacaturasra*).
 
 ### Explanation
 
-Constructing rational isosceles trapezoids from a Pythagorean triple: the flank is the rectangle’s diagonal `c`, while base and top are `koṭi ± ½(a²/k − k)`.
+Generates rational cyclic isosceles trapezoids with integer/rational sides, diagonals, and altitudes from Pythagorean parameters.
 
 ## 12.37
 
 ### Meaning
 
-The square of the hypotenuse is the three equal sides; the fourth side is obtained by subtracting the square of the *koṭi* from three times the square of the *bhuja*; if greater, it is the base; if less, the top.
+Take the square of the hypotenuse for each of three equal sides. For the fourth, subtract the square of the upright from three times the square of the base. If the fourth side is longer, make it the base. If shorter, make it the top.
 
 ### Explanation
 
-Constructing a rational cyclic trapezoid with three equal sides (*trisama-caturasra*) from a right triangle `(a, b, c)`: the three equal sides are `c²`, and the fourth parallel side is `3a² − b²` (or `b² − 3a²` if negative/smaller).
+Start, for example, with a right triangle of base 4, upright 3 and hypotenuse 5. Three sides of the new figure measure 25 each. The fourth measures 3 × 16 − 9 = 39 and becomes the longer base.
 
 ## 12.38
 
 ### Meaning
 
-The *koṭi* and *bhuja* of two right triangles (*jātya*) multiplied by each other’s hypotenuse give the sides in a scalene cyclic quadrilateral (*caturviṣama*); the largest is the base, the smallest the top, and the other two are the flanks.
+Take the upright and base of two rational right triangles (*jātya-dvaya*) multiplied by the other's hypotenuse: these give the four unequal sides of a scalene cyclic quadrilateral (*caturviṣama*), with the greater as base, the lesser as top, and the other two as the two flank sides.
 
 ### Explanation
 
-**Brahmagupta’s construction of rational cyclic quadrilaterals** from two Pythagorean triples `(a₁, b₁, c₁)` and `(a₂, b₂, c₂)`: the four sides are `a₁c₂`, `b₁c₂`, `a₂c₁`, `b₂c₁` (or the projections formed from them), ensuring rational diagonals and rational area.
+This is **Brahmagupta's famous construction of rational cyclic quadrilaterals** (later rediscovered by Euler/Chasles)! Given two Pythagorean right triangles (*a₁, b₁, c₁*) and (*a₂, b₂, c₂*), form the four sides:
+*a₁c₂, a₂c₁, b₁c₂, b₂c₁* (arranged appropriately so diagonals intersect perpendicularly!). Because the two right triangles combine to form four right-angled sub-triangles inside a circle, every side, both diagonals, the area, and the circumdiameter are all rational!
 
 ## 12.39
 
 ### Meaning
 
-The height of a mountain multiplied by a chosen multiplier is the distance between two cities? No—the distance to the unknown point; divided by the multiplier plus two, it is the leap (*utpāta*) of the other traveler moving at equal speed.
+Multiply the height of the hill (*giri*) by a chosen multiplier (*k*) for the leap, and add to the city distance; dividing appropriately by the multiplier plus 2 gives the jump of the second person when both travel equal total distances (*samagatyoḥ*).
 
 ### Explanation
 
-A classic recreational-algebra problem (later famous in Bhāskara II’s *Līlāvatī* as the two monkeys/ascetics problem): two persons start from the top of a hill of height `h` and travel at equal speed—one straight down and then along the ground to a town at distance `d`, the other leaping upward by `x` and then going diagonally straight to the town. When `h` is multiplied by `k`, `x = h·k / (k + 2)` (when `d` is related proportionally).
+Solves the classic recreational algebra problem of two travelers starting from the same hilltop, one leaping upward *k* units and descending diagonally to a city at distance *d*, the other walking straight down and horizontally to the city, traversing equal total path lengths.
 
 ## 12.40
 
 ### Meaning
 
-The diameter and the square of half the diameter, multiplied by three, are the practical (*vyāvahārika*) circumference and area of a circle; the square roots of their squares multiplied by ten are the exact (*sūkṣma*) values.
+For a circle, the practical (*vyāvahārika*) circumference and area are 3 times the diameter (*3d*) and 3 times the square of the radius (*3r²*); the exact (*sūkṣma*) circumference and area are the square roots of 10 times the squares of the diameter and the square of the radius (i.e., √(10*d*²) and √(10*r*⁴)).
 
 ### Explanation
 
-Brahmagupta gives two approximations for `π`:
-- Practical (*vyāvahārika*): `π ≈ 3`, so `C = 3d` and `A = 3r²`.
-- Exact (*sūkṣma*): `π ≈ √10`, so `C = √(10 d²)` and `A = √(10 r⁴) = r²√10`.
+Brahmagupta gives two approximations for π: the rough working value π ≈ 3, and the "exact" value π ≈ √10 ≈ 3.16228 (note that in Chapter 2 his sine table with *R* = 3270 implicitly uses a far more accurate value of π ≈ 3.1416, as 21600 / (2π) ≈ 3437.75, or 3270/3438 scale).
 
 ## 12.41
 
 ### Meaning
 
-In a circle, the square root of four times the product of the arrow (*śara*) and the diameter minus the arrow is the chord (*jīvā*); the square of the chord divided by four times the arrow, plus the arrow, is the diameter.
+In a circle, the chord (*jīvā*) is the square root of 4 times the sagitta (*śara*) multiplied by the diameter minus the sagitta; and the square of the chord divided by 4 times the sagitta, plus the sagitta, equals the diameter.
 
 ### Explanation
 
-Exact chord-sagitta relation in a circle of diameter `d`, chord `c`, and sagitta (*śara*) `h`:
-- `c = √(4h(d − h))`
-- `d = c²/(4h) + h`.
+States the exact intersecting-chord theorem for a circle of diameter *d*, chord *c*, and sagitta (arrow) *h*:
+- *c* = √(4*h*(*d − h*))
+- *d* = *c*² / (4*h*) + *h*.
 
 ## 12.42
 
 ### Meaning
 
-Half the difference between the diameter and the square root of the difference of the squares of diameter and chord is the smaller arrow (*iṣu*); the two diameters diminished by the obscuration (*grāsa*) and multiplied by it, divided by the sum of the diameters diminished by the obscuration, give the two arrows.
+From the diameter subtract the square root of the difference between the squares of the diameter and the chord. Half the result is the smaller sagitta. For two overlapping circles, use the diameters diminished by the overlap to obtain the two sagittas by multiplication and division.
 
 ### Explanation
 
-For a given chord `c` and diameter `d`, the sagitta is `h = ½(d − √(d² − c²))`. For two intersecting circles of diameters `d₁, d₂` overlapping by `g` (*grāsa*, as in eclipses), the two sagittas are `h₁ = g(d₂ − g) / (d₁ + d₂ − 2g)` and `h₂ = g(d₁ − g) / (d₁ + d₂ − 2g)`.
+For diameter d and chord c the first height is (d − √(d² − c²))/2. For two circles let g be the total overlap along the line of centres. Their two heights add to g. Equating the lengths of the common chord gives h₁ = g(d₂ − g)/(d₁ + d₂ − 2g), with h₂ found by exchanging the diameters. The denominator is the sum of the two diminished diameters.
 
 ## 12.43
 
 ### Meaning
 
-The squares of the semi-chord divided by two chosen arrows, plus each arrow, give the two diameters; the sum of the two arrows is the obscuration (*grāsa*), and that sum diminished by the obscuration...
+Dividing the square of half the chord by two chosen sagittas and adding each sagitta yields two circle diameters; the sum of the two sagittas is the overlap (*grāsa*), and the sum of the two diameters minus *grāsa* gives their combined span.
 
 ### Explanation
 
-From the common semi-chord `c/2` and the two sagittas `h₁, h₂`, the diameters are `d₁ = (c/2)²/h₁ + h₁` and `d₂ = (c/2)²/h₂ + h₂`, and `g = h₁ + h₂`.
+Inverts Verse 12.41–12.42 for two circles sharing a common chord *c*.
 
 ## 12.44
 
 ### Meaning
 
-The area of the base multiplied by the depth is the volume of a uniform excavation (*samakhāta*); divided by three, it is the volume of a pyramid (*sūcī*); the sums of the sides equal at top and bottom divided by the single-top... give the mean measure.
+The base area multiplied by the depth (*vedha*) is the volume of a uniform excavation (*samakhāta*); divided by 3, it is the volume of a pyramid or cone (*sūcī*); and for a regular polygon or pyramid edge, the equal-side sums divided by the top-excess give the uniform slant line (*samarajju*).
 
 ### Explanation
 
-Here begins *khāta-vyavahāra* (excavations and volumes):
-- Uniform prism/cylinder: `V = A · h`
-- Pyramid/cone (*sūcī*): `V = ⅓ A · h`.
+Gives exact volumes: *V_prism* = *A × h*, and *V_pyramid/cone* = (*A × h*) / 3.
 
 ## 12.45
 
 ### Meaning
 
-The area computed from half the sums of the top and bottom dimensions, multiplied by the depth, is the practical (*vyāvahārika*) volume; half the sum of the top and bottom areas, multiplied by the depth, is the *autra* volume.
+For a frustum (excavation with top area *A_top* and bottom area *A_base*), the product of the area formed from half the sums of top and bottom sides by the depth is the practical volume (*vyāvahārika*); and half the sum of the top area and bottom area multiplied by the depth is the rough/trapezoidal volume (*autra*).
 
 ### Explanation
 
-For a frustum of a pyramid or rectangular pit with top area `A_t` and bottom area `A_b`:
-- `V_vyāvahārika = A_mean · h` (area of the mid-section dimensions times depth)
-- `V_autra = ½(A_t + A_b) · h` (average of top and bottom areas times depth).
+Defines two approximate frustum volumes for a rectangular/square frustum with top sides *a₁, b₁* and bottom sides *a₂, b₂*:
+- *V_vyāvahārika* = *h* × ((a₁ + a₂)/2) × ((b₁ + b₂)/2)
+- *V_autra* = *h* × (a₁b₁ + a₂b₂)/2.
 
 ## 12.46
 
 ### Meaning
 
-Subtracting the practical volume from the *autra* volume, one divides the remainder by three; adding the quotient to the practical volume gives the exact (*sūkṣma*) volume.
+Subtract the practical volume (*vyāvahārika*) from the trapezoidal volume (*autra*), divide the remainder by 3, and add that quotient to the practical volume: this yields the exact volume (*sūkṣma phala*) of the frustum!
 
 ### Explanation
 
-**Brahmagupta’s prismoidal formula** for a frustum:
-`V_sūkṣma = V_vyāvahārika + (V_autra − V_vyāvahārika) / 3 = (2 V_vyāvahārika + V_autra) / 3`.
-Since `A_t = a₁b₁`, `A_b = a₂b₂`, and `A_mean = ((a₁+a₂)/2)((b₁+b₂)/2)`, this reduces algebraically to the exact frustum volume `(h/6)[a₁b₁ + a₂b₂ + (a₁+a₂)(b₁+b₂)]`.
+Check the algebra! *V_vyāvahārika* + (*V_autra* − *V_vyāvahārika*) / 3 = (2 *V_vyāvahārika* + *V_autra*) / 3 = (*h*/6) × [2*a₁b₁* + 2*a₂b₂* + *a₁b₂* + *a₂b₁*] = (*h*/3) × (*A_top* + *A_base* + √(*A_top* *A_base*)) for a square frustum! Brahmagupta's formula produces the **exact** volume of a pyramidal frustum!
 
 ## 12.47
 
 ### Meaning
 
-The area of a layer multiplied by the height—half the sum of top and bottom multiplied by height and length—is the volume of a brick stack (*citi*); that solid volume divided by the volume of one brick is the number of bricks.
+The cross-sectional area of a wedge or ramp multiplied by its length (specifically half the sum of top and bottom heights/lengths times thickness) gives its solid volume (*ghanagaṇita*); dividing the solid volume of a wall or stack by the volume of one brick gives the number of bricks (*iṣṭakāgaṇita*).
 
 ### Explanation
 
-In *citi-vyavahāra* (masonry stacks), the total volume of the stack divided by the volume of a single brick (`iṣṭakā-ghanaphala`) gives the brick count.
+Computes the number of bricks in a structure (*citi*) as *V_total* / *V_brick*.
 
 ## 12.48
 
 ### Meaning
 
-The product of width and length in *aṅgulas*, multiplied by the number of saw-cuts (*mārga*), and divided by ninety-six (or 2×4?—Wait: 2×4 = 8? No, 576/96): gives *kiṣku-aṅgulas*, and that divided by ninety-six is the work (*karma*).
+In timber sawing (*krakaca-vyavahāra*), multiply the width and length (in *aṅgulas*) by the number of saw-cuts (*mārga*) and divide by 8 (*dviveda*? No, 2 × 4 = 8, or 576/96 *kiṣkvaṅgula* units): the result divided by 96 (*ṣaṇṇavati*) gives the unit of sawing labor (*karma*).
 
 ### Explanation
 
-Here begins *krākacika-vyavahāra* (sawing timber). One computes the sawn surface area in square *aṅgulas* times the number of cuts (*mārga*), converting to standard *kiṣku* units (24 *aṅgulas* = 1 *hasta*/*kiṣku*, so 1 sq. *kiṣku* = 576 sq. *aṅgulas*, or 96 *kiṣku-aṅgulas*).
+Verses 12.48–12.49 calculate wages and units of work for sawing wooden planks (*kiṣkvaṅgula* = 24 × 24 = 576 square *aṅgulas*, or 96 units).
 
 ## 12.49
 
 ### Meaning
 
-For *śāka* (teak) and the like in *śālmalī* (silk-cotton), 200; in *bījaka*, 120; in *śāla*, *sarala* (pine), and the like, 100; and in *avidāru* (hard/soft woods), 64.
+For teak (*śāka*) and similar woods, or silk-cotton (*śālmalī*), the divisor is 200; for *bījaka* wood, 120; for *śāla*, pine (*sarala*), and the like, 100; and for *avidāru* (or hard woods), 64.
 
 ### Explanation
 
-Brahmagupta lists the standard labor-rate divisors (in square *kiṣku-aṅgulas* per day or per *paṇa*) for sawing different species of timber according to their hardness.
+Adjusts the sawing labor rate inversely according to the hardness of different Indian timber species (harder wood allows fewer square *aṅgulas* per unit wage).
 
 ## 12.50
 
 ### Meaning
 
-A ninth part in bearded grain (*śūkin*), a tenth in coarse grain (*sthūla*), and an eleventh in fine grain (*aṇu*) is the height (*vedha*) of the circumference; the square of one-sixth of the circumference multiplied by the height is the volume (*gaṇita*).
+For grain heaps (*rāśi*), the height (*vedha*) is one-ninth of the circumference for coarse bearded grains (*śūki*), one-tenth for thick grains (*sthūla*), and one-eleventh for fine grains (*aṇu*); multiplying the square of one-sixth of the circumference by the height gives the volume!
 
 ### Explanation
 
-Here begins *rāśi-vyavahāra* (mounds of grain). For a conical heap of grain of base circumference `C`, its height `h` is taken as `C/9` (bearded grain), `C/10` (coarse grain), or `C/11` (fine grain), and using `π ≈ 3`, `V = ⅓ π r² h = ⅓ · 3 · (C/6)² · h = (C/6)² · h`.
+For a conical grain heap with circumference *C* and height *h*, using π ≈ 3 gives base radius *r* = *C*/6, base area = 3*r*² = 3(*C*/6)², and cone volume = (1/3) × 3(*C*/6)² × *h* = (*C*/6)² × *h*! The angle of repose fixes *h* = *C*/9, *C*/10, or *C*/11 depending on grain type.
 
 ## 12.51
 
 ### Meaning
 
-For a mound against a wall, an inner corner, or an outer corner, the circumference is multiplied by 2, 4, or 4/3 (*sa-try-aṃśa*); having computed the volume as before, that volume is divided by its own multiplier.
+Multiply the circumference by 2, 4, or 1⅓ (*satryaṃśa*) when the grain heap rests against a straight wall, an inner corner, or an outer corner respectively; compute the volume as before, and divide by the respective multiplier!
 
 ### Explanation
 
-When a grain heap rests against a wall (half-cone, multiplier 2), inside a 90° corner (quarter-cone, multiplier 4), or around an outer 270° corner (three-quarter cone, multiplier 4/3), one scales the arc to a full circle circumference, computes the full-cone volume, and divides back by the multiplier.
+If a conical heap leans against a straight wall (half-cone, factor 2), inside a 90° corner (quarter-cone, factor 4), or outside a 90° corner (three-quarter cone, factor 4/3), scaling the arc to a full circle *C_full = k × C_arc* and dividing the resulting full-cone volume by *k* gives the exact partial-cone volume!
 
 ## 12.52
 
 ### Meaning
 
-Half the day-length divided by the shadow-gnomon plus one gives the elapsed or remaining part of the day in the east or west; half the day-length divided by the elapsed/remaining fraction, minus one, is the shadow in gnomon-units.
+In shadow problems (*chāyā-vyavahāra*), dividing the half-day (*dyudala*) by (shadow/gnomon + 1) gives the elapsed or remaining daytime in the forenoon or afternoon; conversely, dividing the half-day by the elapsed/remaining fraction and subtracting 1 gives the shadow in gnomon-units.
 
 ### Explanation
 
-Here begins *chāyā-vyavahāra* (gnomon shadows). Brahmagupta states the classical Indian rule relating solar shadow length `s` (in units of a 12-*aṅgula* gnomon `g`) to the fraction of the half-day `D/2` elapsed or remaining:
-`t = (D/2) / (s/g + 1)`, and inversely `s/g = (D/2)/t − 1`.
+Gives a simple linear rule-of-thumb relating daytime *t* to shadow *s* of a 12-*aṅgula* gnomon (though only approximate compared with Chapter 3's exact spherical trigonometry): *t* = *T_half* / (*s*/12 + 1).
 
 ## 12.53
 
 ### Meaning
 
-The distance between the base of the lamp and the base of the gnomon, multiplied by the chosen gnomon-height and divided by the height of the lamp-flame minus the gnomon-height, is the shadow.
+Multiply the horizontal distance between the lamp-post base and the gnomon base by the gnomon height, and divide by the lamp-flame height minus the gnomon height: this yields the gnomon's shadow.
 
 ### Explanation
 
-By similar triangles for a lamp of height `H` at horizontal distance `d` from a gnomon of height `g`, the shadow length is `s = (d · g) / (H − g)`.
+By similar triangles for a lamp of height *H* at horizontal distance *D* from a gnomon of height *g*, the shadow length *s* satisfies *s / g = (D + s) / H*, which solves to:
+*s* = (*D × g*) / (*H − g*).
 
 ## 12.54
 
 ### Meaning
 
-The difference of two shadows multiplied by the first shadow? No: the first shadow multiplied by the distance between shadow-tips and divided by the difference of the shadows is the base (*bhū*); the base multiplied by the gnomon and divided by the shadow is the height of the lamp-flame.
+Multiply the distance between the two shadow tips by the first shadow and divide by the difference of the shadows. This gives the base. Multiply the base by the gnomon’s height and divide by the shadow to obtain the height of the lamp flame.
 
 ### Explanation
 
-When a gnomon of height `g` is placed at two positions separated by `Δ` casting shadows `s₁` and `s₂`:
-- horizontal distance from lamp-base to first shadow-tip: `bhū = s₁ · Δ / (s₂ − s₁)`
-- height of the lamp: `H = g · bhū / s₁` (or `g + g·Δ/(s₂ − s₁)`).
+Here the base extends from the foot of the lamp to the first shadow tip. For example, if the shadows measure 2 and 5 and their tips are 12 units apart, the base is 12 × 2 / (5 − 2) = 8. A gnomon of height 3 then gives a flame height of 8 × 3 / 2 = 12.
 
 ## 12.55
 
 ### Meaning
 
-The multiplicand is written as many times as there are parts of the multiplier, arranged in *gomūtrikā* (zig-zag) order, multiplied, and summed; or else the product is formed according to the differences/parts of the multiplier.
+Write the multiplicand as many times as the parts of the multiplier, shifted zig-zag like a cow's urine track (*gomūtrikā*), multiply, and sum; or multiply using the sum/difference splitting of the multiplier.
 
 ### Explanation
 
-Here begin rapid arithmetic methods (verses 12.55–12.65): multiplication by splitting the multiplier into place-value or convenient parts (*khaṇḍa-guṇana*) or zig-zag (*gomūtrikā*) alignment.
+Verses 12.55–12.65 provide clever mental and slate arithmetic shortcuts! Here Brahmagupta describes *gomūtrikā* (place-shifted partial-product multiplication) and splitting a multiplier into convenient parts (*khaṇḍa* or *bheda*).
 
 ## 12.56
 
 ### Meaning
 
-The multiplicand is multiplied by the multiplier increased or decreased by a chosen number; then the product of the multiplicand and that chosen number is subtracted or added according as the multiplier was increased or decreased.
+Multiply the multiplicand by the multiplier increased or decreased by a convenient chosen number, and subtract or add the product of the multiplicand and that chosen number respectively.
 
 ### Explanation
 
-Algebraic multiplication shortcut: `a · b = a(b ± k) ∓ a·k`.
+Uses the distributive identity *a × b = a(b ± k) ∓ ak* (for example, multiplying by 99 as *100a − a*).
 
 ## 12.57
 
 ### Meaning
 
-The quotient obtained from the dividend by the divisor increased or decreased by a chosen number is multiplied by that chosen number, divided by the original divisor, and added to or subtracted from the quotient to give the exact quotient.
+To check or adjust division when the divisor is altered: divide the dividend (kept intact) by the divisor increased or decreased by a chosen number; multiply the quotient by the chosen number, add or subtract from the remaining dividend, and divide by the original divisor.
 
 ### Explanation
 
-Division shortcut: if `q' = a / (b ± k)`, then `a/b = q' ± (q' · k)/b`.
+Gives a clever mental-division trick using *N / d* via an easier nearby divisor *d ± k*.
 
 ## 12.58
 
 ### Meaning
 
-The multiplicand is the product of divisor and result divided by the multiplier; the multiplier is the same divided by the multiplicand; the result is the product divided by the divisor; the divisor is the product of multiplicand and multiplier divided by the result.
+The multiplicand is the product of divisor and quotient divided by multiplier; the multiplier is that divided by multiplicand; the quotient is the product divided by divisor; and the divisor is the product of multiplicand and multiplier divided by quotient.
 
 ### Explanation
 
-Given `(a · b) / c = q`, any one of the four quantities `a, b, c, q` is recovered from the other three: `a = cq/b`, `b = cq/a`, `q = ab/c`, `c = ab/q`.
+States all four inverse algebraic relations in *a × b = q × d*.
 
 ## 12.59
 
 ### Meaning
 
-If two of the four—multiplicand, multiplier, divisor, and quotient—are lost (unknown), then having interchanged their visible values or placed chosen values in their places, one solves for them.
+If among multiplicand, multiplier, divisor, and quotient two terms are unknown (*nāśa*), invert the two visible ones (or replace them with chosen values) in their places to solve for the pair.
 
 ### Explanation
 
-When two of the four quantities in `ab/c = q` are unknown, one assigns an arbitrary trial value (*iṣṭa*) to one or swaps the remaining pair to find a valid solution.
+Handles indeterminate two-unknown equations of the form *xy = cd* or *ax = by* by assigning a convenient trial value (*iṣṭa*) to one variable.
 
 ## 12.60
 
 ### Meaning
 
-One may multiply the multiplicand or the multiplier by the denominator of the divisor; or multiply both the multiplicand/multiplier and the divisor by a common denominator.
+Multiply either the multiplicand or the multiplier by the denominator of a fractional divisor; and if the multiplicand and multiplier have denominators, multiply those into the divisor!
 
 ### Explanation
 
-Clearing fractions in `ab/c` by multiplying numerator and denominator by the denominator of `c` (or of `a, b`).
+Clears fractions across multi-term multiplication/division expressions in a single pass.
 
 ## 12.61
 
 ### Meaning
 
-Having made the denominator of an integer equal to one, all the rest is as stated; or the denominator and multiplier may be reduced by a common factor or multiplied by the same chosen number.
+Give an integer (a quantity without a denominator) a denominator of 1 (*rūpa*) and proceed as above; and reduce (*apavartya*) or scale the denominator and multiplier by any common chosen factor.
 
 ### Explanation
 
-Integers are treated as fractions with denominator `1`, and common factors between numerator and denominator may be cancelled (*apavartana*) or scaled uniformly.
+Standardizes integers as *n/1* and uses common-factor cancellation before multiplying.
 
 ## 12.62
 
 ### Meaning
 
-The whole part multiplied by the sixtieths of its own fraction and divided by thirty gives the fraction-part to be added to the square of the whole; the square and cube are products of two and three equal factors.
+Multiply the whole number (*sakala*) by the fraction's numerator divided by 30 (or *svavikala-ṣaṣṭyaṃśa* / two parts), and add the square of the fractional part (*vikalavarga*) to the square of the whole number; similarly for squares and cubes of two-part and three-part numbers.
 
 ### Explanation
 
-Squaring a number expressed in sexagesimal or mixed form `A + b/60`: `(A + b/60)² = A² + (2Ab/60) + (b/60)² = A² + (Ab)/30 + b²/3600`.
+Uses (*a + b*)² = *a*² + 2*ab* + *b*² (where *b* is in 60ths, so 2*ab* = *a × b_num* / 30!) for squaring sexagesimal numbers (like degrees and arcminutes)!
 
 ## 12.63
 
 ### Meaning
 
-Twice the quantity diminished by the subtracted part, multiplied by the greater/chosen part, plus the square of the difference is the square; or the product of the quantity increased and decreased by a chosen number, plus the square of the chosen number, is the square.
+The square of a number *n* equals (*n − k*) multiplied by (*n + k*) plus *k*², or twice the number minus the chosen difference multiplied by the difference plus the square of the difference, i.e., *n*² = (*n − k*)(*n + k*) + *k*².
 
 ### Explanation
 
-Brahmagupta’s famous squaring identity (*iṣṭakarma*):
-`a² = (a + d)(a − d) + d²`.
+Uses the algebraic identity *n*² = (*n − k*)(*n + k*) + *k*² (and *n*² = (*n − 1*)(*n + 1*) + 1, or squaring via a nearby round number *n ± k*) for rapid mental squaring.
 
 ## 12.64
 
 ### Meaning
 
-The squares of a chosen small quantity, increased and decreased by the squares of the other fraction, are divided by twice the other quantity increased and decreased by it.
+Take the squares of a chosen small number and the remainder, add or subtract the square of the difference, and divide by twice the other number increased or decreased accordingly.
 
 ### Explanation
 
-This gives rational/fractional square approximations and adjustments using the identity `(a ± b)²`.
+Continues shortcut identities for squares and products around chosen round pivots.
 
 ## 12.65
 
 ### Meaning
 
-The quotient in the places with which the denominator increased or decreased by the result is equal, halved, is the square root of the sum or difference of squares—or the other is increased or decreased by the result.
+In place-value division, where the quotient matches, adjust the divisor by adding or subtracting the quotient, halve, and take the square root of the sum or difference of squares.
 
 ### Explanation
 
-Completing the set of squaring and root-extraction identities using `c² − b² = (c + b)(c − b)`.
+Concludes the arithmetic shortcuts with iterative adjustments for squares and square roots.
 
 ## 12.66
 
 ### Meaning
 
-This is merely a sample (*diṅmātra*); the rest I shall state in the *Jyotpatti* (generation of sines) and in the *Kuṭṭaka* (algebra/pulverizer). In addition and the rest, this twelfth chapter consists of sixty-six Āryā verses.
+This is merely a brief indication (*diṅmātra*); the rest I shall tell in the sections on the construction of sines (*jyotpatti*, Chapter 21) and the pulverizer (*kuṭṭaka*, Chapter 18). Thus is completed the twelfth chapter, on arithmetic (*Gaṇitādhyāya*), in sixty-six *āryā* verses beginning with addition.
 
 ### Explanation
 
-Brahmagupta closes the *Gaṇitādhyāya* by noting that further mathematical methods—trigonometric sine tables (*Jyotpatti*, Chapter 21) and algebra/indeterminate equations (*Kuṭṭakādhyāya*, Chapter 18)—are treated elsewhere in the treatise, and confirms the verse count of sixty-six Āryā stanzas.
+Brahmagupta closes Chapter 12 (`12.1`–`12.66`) by pointing ahead to his trigonometry (*jyotpatti*) and algebra/indeterminate-equations (*kuṭṭakādhyāya*) chapters later in the *Brāhmasphuṭasiddhānta*.
 
 ## Sources
 
-1. Brahmagupta, *Brāhmasphuṭasiddhānta*, edited with the *Vāsanā* Sanskrit commentary by Sudhākara Dvivedin (Benares: Medical Hall Press, 1902), Chapter 12 (*Gaṇitādhyāya*), pp. 171–208. https://archive.org/details/in.ernet.dli.2015.405976
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

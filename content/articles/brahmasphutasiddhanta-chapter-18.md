@@ -1,1047 +1,1059 @@
 ---
-title: "Brahmasphutasiddhanta, Chapter 18: algebra and the pulverizer (kuttaka)"
-excerpt: "An original meaning and detailed contextual explanation of all 102 verses in the eighteenth chapter of Brahmagupta's Brahmasphutasiddhanta, covering kuttaka indeterminate equations, zero and negative numbers, quadratic equations, and Pell's equation."
+title: "Brahmasphutasiddhanta — Chapter 18"
+excerpt: >-
+  An English translation and mathematical explanation of all 102 verses of
+  Chapter 18 (Kuṭṭakādhyāya) of Brahmagupta's Brahmasphutasiddhanta, covering
+  linear indeterminate equations (kuṭṭaka and Chinese Remainder Theorem),
+  arithmetic of zero and negative numbers, operations on surds, quadratic
+  equations, bilinear (bhāvitaka) equations, and Brahmagupta's composition
+  identity for Pell's equation (vargaprakṛti).
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 18
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: b394dc2633f9048c22893b07c5ed5d083c1fb75ac42ab5615d52d710850d2e5f
+textSourceHash: "b394dc2633f9048c22893b07c5ed5d083c1fb75ac42ab5615d52d710850d2e5f"
 ---
 
-Chapter 18 (*Kuṭṭakādhyāyaḥ*, the chapter on the pulverizer) is Brahmagupta's landmark treatise on algebra (*bījagaṇita*) and indeterminate analysis. In 102 *āryā* verses, he presents the *kuṭṭaka* ("pulverizer") algorithm for solving linear Diophantine equations and astronomical remainder problems, formulates explicit arithmetic rules for zero, positive, and negative quantities, solves linear and quadratic equations in one unknown, introduces *bhāvitaka* (equations involving products of unknowns), and discovers the *bhāvanā* composition law for solving the *vargaprakṛti* (Pell's equation $Nx^2 + k = y^2$).
+Chapter 18 (*Kuṭṭakādhyāya*, "Chapter on the Pulverizer and Algebra") is one of the landmark texts in the history of mathematics. Recognizing that inverse astronomical problems almost always reduce to indeterminate or algebraic equations, Brahmagupta systematically develops *kuṭṭākāra* (linear Diophantine equations `ax ± c = by` and simultaneous congruences), symbolic arithmetic (*bījagaṇita*), and second-degree indeterminate equations.
 
-Each **Meaning** renders the Sanskrit in English. Each **Explanation** explains the algebraic rule, astronomical application, or worked problem in the verse. [1]
+Among the chapter's enduring contributions are the first complete rules for arithmetic with zero and negative quantities (18.30–18.35), explicit operations on quadratic surds (18.37–18.40), both standard forms of the quadratic formula (18.44–18.45), factoring rules for bilinear *bhāvitaka* equations (18.60), and Brahmagupta's composition identity (*bhāvanā*) for solving *vargaprakṛti* (`Dx² ± c = y²`, Pell's equation, 18.64–18.70). The final third of the chapter applies these tools to challenging astronomical congruence and Diophantine problems—including `92x² + 1 = y²` and `83x² + 1 = y²`—that test mastery of *kalpa* planetary remainders. Each **Meaning** translates the Sanskrit directly, and each **Explanation** expresses the rules in modern algebraic notation. [1]
 
 ## 18.1
 
 ### Meaning
 
-Since problems generally cannot be solved without the pulverizer (*kuṭṭākāra*), I shall therefore state the pulverizer together with its problems.
+Because astronomical questions generally cannot be solved without *kuṭṭākāra* (the pulverizer), I shall now declare *kuṭṭākāra* together with problems (*praśnas*).
 
 ### Explanation
 
-Brahmagupta opens the algebra chapter by explaining why *kuṭṭākāra* (the Euclidean-algorithm-based solver for linear congruences) is essential in mathematical astronomy: recovering the *ahargaṇa* (elapsed days) or *yuga* position from planetary remainders requires solving systems of congruences.
+Introduces *kuṭṭākāra* (literally "pulverizer", the Euclidean-algorithm method for linear Diophantine equations and congruences) as indispensable for inverse problems in mathematical astronomy.
 
 ## 18.2
 
 ### Meaning
 
-One becomes an *ācārya* (master) among knowers of the *tantra* by knowing the pulverizer, zero, negative and positive quantities, the unknown, elimination of the middle term, equations in one variable, *bhāvitaka* (product of variables), and *vargaprakṛti* (square-nature).
+By knowing *kuṭṭaka* (linear indeterminate equations), zero (*kha*), negative (*ṛṇa*) and positive (*dhana*) numbers, the unknown (*avyakta*), middle-term elimination (*madhyaharaṇa*, quadratics), single-variable and *bhāvitaka* (product) equations, and *vargaprakṛti* (square-nature equations), one becomes an *ācārya* among experts of treatises.
 
 ### Explanation
 
-This verse serves as a table of contents for Chapter 18, listing the eight core algebraic subjects: *kuṭṭaka* (indeterminate linear equations), arithmetic of *kha* (zero), *ṛṇa* (negative) and *dhana* (positive) numbers, *avyakta* (unknowns), *madhyamaharaṇa* (completing the square for quadratics), *ekavarṇa-samīkaraṇa* (linear/single-variable equations), *bhāvitaka* ($xy$ product equations), and *vargaprakṛti* ($Nx^2 + k = y^2$).
+Outlines the complete algebraic syllabus of Chapter 18, moving from linear congruences to signed arithmetic, polynomials, quadratics, bilinear equations, and Pell-type equations.
 
 ## 18.3
 
 ### Meaning
 
-The remainder from the divisor having the greater remainder divided by the divisor having the smaller remainder is mutually divided; the quotients are to be set down one below another separately.
+Divide the remainder-difference of the divisor of the larger remainder (*adhikāgrabhāgahāra*) by the divisor of the smaller remainder (*ūnāgracheda*); divide the two divisors mutually (*parasparahṛtam*), and set down the quotients one below another separately.
 
 ### Explanation
 
-To solve $x \equiv r_1 \pmod{d_1}$ and $x \equiv r_2 \pmod{d_2}$ (with $r_1 > r_2$, or $d_1$ as the divisor of the greater remainder), one applies the Euclidean algorithm to $d_1$ and $d_2$, recording the successive quotients $q_1, q_2, \dots, q_n$ in a vertical column (*adho 'dhaḥ*).
+Begins the generalized *sāgra-kuṭṭaka* (Chinese Remainder Theorem) algorithm for solving simultaneous congruences `N ≡ a_1 (mod m_1)` and `N ≡ a_2 (mod m_2)` by applying the Euclidean algorithm to `m_1` and `m_2` (continued in 18.4–18.5).
 
 ## 18.4
 
 ### Meaning
 
-The (last) remainder is multiplied by a chosen number such that, when combined with the difference of the remainders, it is divisible (by the preceding divisor); that multiplier is placed (at the bottom), and the quotient (is placed) below it; then from the last, the penultimate multiplies (the one above it).
+Multiply the final remainder by a chosen number (*iṣṭaguṇita*) such that, combined with the difference of the two remainders (`a_1 − a_2`), it divides evenly [by the last divisor]; place that multiplier (*guṇaka*) and the quotient (*labdha*) beneath the chain (*vallī*), and multiply the penultimate term by the one above it—
 
 ### Explanation
 
-This begins the back-substitution (*vallī*) of the *kuṭṭaka* algorithm. At the bottom of the column of quotients, one finds a multiplier $m$ and quotient $q$ solving the reduced last step with the remainder-difference $r_1 - r_2$, places $m$ and $q$ at the end of the column, and works upward.
+Finds the base solution `(k, q)` at the bottom of the Euclidean chain (`r_last · k ± Δa = d_last · q`) and prepares the upward back-substitution (*vallī* contraction) in 18.5.
 
 ## 18.5
 
 ### Meaning
 
-Its upper number, added to the last, is the *agrānta*; the remainder of this divided by the divisor of the smaller remainder, multiplied by the divisor of the greater remainder and added to the greater remainder, becomes the *agra* (joint remainder).
+—each term multiplied by the one above it and added to the last gives the final *agra* value; dividing this by the divisor of the smaller remainder (*hīnāgracheda*), the remainder multiplied by the divisor of the larger remainder and increased by the larger remainder becomes the joint remainder (*agra*).
 
 ### Explanation
 
-Working upward by replacing each entry $a$ with $a \cdot b + c$ (where $b$ is below $a$ and $c$ is below $b$) yields the solution $k$ for $d_1 k + r_1 \equiv r_2 \pmod{d_2}$. Reducing $k$ modulo $d_2$ and computing $d_1 k + r_1$ gives the smallest positive solution (*agra*) satisfying both congruences.
+Completes the *sāgra-kuṭṭaka* solution: upward reduction of the quotient column gives `x mod m_2`, and `N = m_1 x + a_1` (reduced mod `m_1 m_2`) satisfies both congruences simultaneously.
 
 ## 18.6
 
 ### Meaning
 
-Twice the product of the divisors... (or) the product of the divisors is the *yuga*, and the *agra* of the two is the elapsed time (*yuga-gata*); thus by the pulverizer is the derivation of the elapsed *yuga* time for three or more planets.
+The product of the divisors (`m_1 m_2`) is the joint *yuga* of the two, and the joint remainder (*agra*) is the elapsed *yuga* time for the pair; in this way, by *kuṭṭākāra*, the elapsed *yuga* time for three or more planets is obtained.
 
 ### Explanation
 
-Once two congruences are combined into a single congruence modulo $\text{lcm}(d_1, d_2)$ (or $d_1 d_2$ when coprime), the same two-congruence *kuṭṭaka* is iterated to solve systems of three or more planetary congruences and recover the elapsed days in a *yuga*.
+Applies the solution iteratively to combine three or more planetary congruences: once two planets are merged into a single congruence modulo `lcm(m_1, m_2)` (or `m_1 m_2`), it is combined with the third, and so forth.
 
 ## 18.7
 
 ### Meaning
 
-The remainder of revolutions etc. is the *agra* divided by its divisor, and zero (*kha*) is divided by the remainder from days; the *agra* of these two, divided by the remainder of revolutions etc. from days, is the *dyugaṇa* (*ahargaṇa*).
+The revolutions-etc. remainder is the *agra* divided by its divisor (*cheda*), and zero (`0`) is the remainder divided by the civil-day remainder (*dinajaśeṣa*); their joint *agra*, divided by the revolutions-and-day remainder, is the *ahargaṇa* (*dyugaṇa*).
 
 ### Explanation
 
-This formulates the *ahargaṇa* (elapsed days) problem as a *kuṭṭaka*: if $R$ is the planet's revolution-remainder and $C$ is the civil-day divisor, finding elapsed days $D$ reduces to solving $D \cdot (\text{revolutions}) \equiv R \pmod{C}$.
+Reduces the single-planet *ahargaṇa* recovery problem (`(K · R) mod K_kalpa = rem`) to a *kuṭṭaka* equation `R · K − K_kalpa · q = rem`.
 
 ## 18.8
 
 ### Meaning
 
-The number by which the remainder of revolutions etc. from days is multiplied (to yield) the difference of the remainders of the revolution etc. when divided by a common divisor—their product is the first *ahargaṇa* from that.
+That by which the civil-day remainder of revolutions, etc., is multiplied for two remainders of circles, etc. reduced to a common divisor: their product gives the *ahargaṇa* and the rest.
 
 ### Explanation
 
-This states the equivalent *kuṭṭaka* formulation when the planetary remainder and civil-day remainder share a common factor or are reduced to a common divisor.
+Extends *kuṭṭaka* to fractional planetary remainders (degrees, arcminutes, arcseconds) by clearing denominators to a common divisor.
 
 ## 18.9
 
 ### Meaning
 
-Whatever is the last (non-zero) remainder of the multiplier and divisor when mutually divided, by that both are divided to make them without common divisor (*niścheda*), and they are again mutually divided.
+Divide the multiplier (*guṇakāra*, `a`) and divisor (*bhāgahāra*, `b`) mutually; by the final remainder (`g = gcd(a, b)`), divide both so they have no common divisor (*niśchedau*); then divide those two reduced numbers mutually—
 
 ### Explanation
 
-Here Brahmagupta states the prerequisite for the standard *kuṭṭaka* $ax + c = by$: first compute $\gcd(a, b)$ by mutual division (*paraspara-hṛta*), and divide $a, b$ (and $c$) by $\gcd(a, b)$ so that $a$ and $b$ are coprime (*niścheda* / *dṛḍha*).
+Prepares the reduced *niragra-kuṭṭaka* (`ax − c = by` with `gcd(a, b) = 1`) by cancelling `gcd(a, b)` first (continued in 18.10–18.11).
 
 ## 18.10
 
 ### Meaning
 
-The quotients are set down one below another; the (last) remainder is multiplied by a chosen multiplier such that, diminished by one (or *c*), it is divisible; the multiplier is placed and the quotient at the end.
+—set down the quotients one below another; multiply the final remainder by a chosen multiplier such that, diminished by one (`ekahīnam`), it divides evenly; place that multiplier and the quotient at the bottom—
 
 ### Explanation
 
-This is the *sthirakuṭṭaka* (constant pulverizer for $ax - 1 = by$ or $ax + c = by$): after reducing $a$ and $b$ to coprime integers, one runs the Euclidean algorithm and solves the bottom step for unit constant 1 (then scales by $c$).
+Solves the normalized unit-remainder Euclidean step `r_last · k − 1 = d_last · q` so that multiplying later by any target `c` yields the solution directly.
 
 ## 18.11
 
 ### Meaning
 
-The *agrānta* is multiplied by the penultimate and added to the last, and divided by the reduced divisor (*niśśeṣa-bhāgahāra*); thus the remainder is the constant pulverizer (*sthira-kuṭṭaka*).
+—multiply the term above the last by the penultimate and add the last, repeating upward; divide the top result by the reduced divisor (`b / g`): the remainder is thus the constant pulverizer (*sthirakuṭṭaka*).
 
 ### Explanation
 
-Completing the upward *vallī* reduction and taking the remainder modulo the reduced divisor $b$ gives the fundamental solution $x_0$ for $ax \equiv \pm 1 \pmod b$, which can then be multiplied by any $c$ and reduced modulo $b$.
+Computes the modular inverse `a⁻¹ (mod b)` (*sthirakuṭṭaka*) once and for all via the *vallī* upward reduction, so any right-hand side `c` can be solved by simple multiplication.
 
 ## 18.12
 
 ### Meaning
 
-From the desired remainder of revolutions etc., multiplied by its own pulverizer and divided by its own divisor, the remainder is the *dyugaṇa*, added to the reduced divisor multiplied by the elapsed (cycles).
+From the desired revolutions-etc. remainder multiplied by its *sthirakuṭṭaka* and reduced modulo its own [reduced] divisor (*svabhāgahāra*), the remainder is the *ahargaṇa* (*dyugaṇa*), which may be increased by multiples of the reduced multiplier and divisor (*nirapavarta*).
 
 ### Explanation
 
-If $x_0$ solves $ax \equiv 1 \pmod b$, then $x = (c \cdot x_0) \bmod b$ is the least solution for $ax \equiv c \pmod b$, and the general solution is $x + k b$ for integer $k \ge 0$.
+Gives the general solution `K = (c · sthirakuṭṭaka) mod b' + t · b'` (and correspondingly `q = q_0 + t · a'`) for `ax − c = by` after dividing out `g = gcd(a, b)`.
 
 ## 18.13
 
 ### Meaning
 
-Thus in an even number (of quotients) and an odd number (of quotients), what is stated as negative is positive and positive is negative; the reversal of negative and positive is to be done for the multiplicand (*guṇya*) and additive (*prakṣepa*).
+Thus, among even and odd numbers of quotients, what is negative becomes positive and positive becomes negative; this reversal of negative and positive is to be applied to the multiplicand (*guṇya*) and additive constant (*prakṣepa*).
 
 ### Explanation
 
-Because the sign of $(-1)^n$ in the continued-fraction / *vallī* expansion alternates with the parity (even vs. odd) of the number of quotients, Brahmagupta explains how to flip signs between *guṇya* and *prakṣepa* when the number of quotients is odd rather than even.
+Accounts for the alternating `(-1)^n` sign in the *vallī* determinant when the Euclidean algorithm terminates in an even versus odd number of steps, and handles negative *prakṣepa* (`ax + c = by` vs. `ax − c = by`).
 
 ## 18.14
 
 ### Meaning
 
-The multiplier becomes the divisor and the divisor the multiplier; positive becomes negative and negative positive; square becomes root and root becomes square: from the end, that is the reverse of the first.
+Multiplier becomes divisor and divisor becomes multiplier; addition becomes subtraction and subtraction becomes addition; square becomes square root and square root becomes square: this inverse method (*viparīta*) works backward from the end to the beginning.
 
 ### Explanation
 
-This is the general principle of inversion (*viparīta-karma* / *vilomagati*): to undo a chain of operations from the final result back to the unknown, multiplication becomes division, addition becomes subtraction, squaring becomes taking the square root, and vice versa.
+States the general *viloma-gaṇana* (working-backward) principle for solving nested arithmetic equations (applied in 18.27–18.29).
 
 ## 18.15
 
 ### Meaning
 
-He who knows the elapsed time of the *yuga* from the *yuga*-elapsed times of planets stated separately, knows the pulverizer for two, three, four, and more (planets).
+He who knows the elapsed *yuga* time from separately stated planetary positions elapsed in the *yuga* for two, three, four, or more planets, truly knows *kuṭṭākāra*.
 
 ### Explanation
 
-A challenge verse: true mastery of *kuṭṭaka* means being able to recover the *ahargaṇa* from the partial remainders of two, three, four, or more planets simultaneously.
+Poses multi-planet simultaneous *kuṭṭaka* problems (using the iterative CRT rule of 18.3–18.6).
 
 ## 18.16
 
 ### Meaning
 
-When does a given remainder of revolutions etc. occur on Monday, Thursday, or Wednesday? He who states the signs on Wednesday knows the pulverizer.
+He who declares when a desired remainder of revolutions, etc. falls on a Monday (*indudivasa*), Sunday, or Thursday (*gurudivasa*), or gives the signs on a Wednesday (*jñadine*), truly knows *kuṭṭākāra*.
 
 ### Explanation
 
-This poses a calendrical *kuṭṭaka* problem combining planetary revolution remainders with a specified weekday (*vāra*: Monday, Thursday, or Wednesday).
+Adds a weekday constraint (`K ≡ w (mod 7)`) to the planetary congruence (solved in 18.19).
 
 ## 18.17
 
 ### Meaning
 
-That which is the degree-remainder on Wednesday, when does it become the second-remainder (*vikalā-śeṣa*) on Monday for the Sun or the Moon? He who states this is a knower of the pulverizer.
+He who declares when a degree remainder observed on a Wednesday, or an arcsecond remainder on a Monday, occurs for the Sun or for the Moon, is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-A further *kuṭṭaka* problem relating remainders at different sexagesimal levels (degrees on Wednesday vs. arcseconds on Monday) for the Sun or Moon.
+Poses simultaneous degree/arcsecond and weekday congruence problems for the Sun and Moon.
 
 ## 18.18
 
 ### Meaning
 
-Those planets such as the Sun which are at desired places on *tithi*-measure days—when are they again at those places on desired planetary weekdays? He who states this is a knower of the pulverizer.
+When desired bodies—the Sun and the rest—standing on certain *tithi* days return again to those same positions on desired planetary weekdays, he who tells this is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-This asks for the recurrence interval (*ahargaṇa*) when the same planetary positions recur on both a given lunar day (*tithi*) and a given weekday.
+Asks for recurrence periods satisfying simultaneous *tithi*, planetary remainder, and weekday conditions.
 
 ## 18.19
 
 ### Meaning
 
-From the desired remainder of revolutions etc., the *dyugaṇa* combined with the pulverizer (and multiples of) its divisor-days is so much until the desired weekday occurs.
+From the *ahargaṇa* derived from a desired revolutions-etc. remainder combined with its *kuṭṭaka*, [add] multiples of its divisor days (`cheda-dina`) until the desired weekday (`dinavāra`) is reached.
 
 ### Explanation
 
-This gives the solution to the weekday-constrained problems (18.16–18.18): take the *ahargaṇa* $D_0$ from the planetary *kuṭṭaka* and add multiples of its period $b$ until $D_0 + k b \equiv w \pmod 7$ matches the target weekday $w$.
+Solves 18.16–18.18 by adding multiples of the planet's reduced period `b'` to the base *ahargaṇa* `K_0` (or applying a second *kuṭṭaka* modulo 7) until `K ≡ w (mod 7)`.
 
 ## 18.20
 
 ### Meaning
 
-He who, having seen the signs etc., states the *dyugaṇa* for a desired mean (longitude), or from the conjunction of two or more planets or from the difference of planets, is a knower of the pulverizer.
+He who, observing signs, degrees, etc., states the *ahargaṇa* of a desired mean planet, or from the sum or difference of two or more planets, is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-More *kuṭṭaka* problems: finding the *ahargaṇa* from a given mean longitude, or from the conjunction (*saṃyoga*) or angular separation (*antara*) of two or more planets.
+Poses *kuṭṭaka* recovery of *ahargaṇa* from partial longitude data (signs, degrees, minutes, seconds) or linear combinations of planets.
 
 ## 18.21
 
 ### Meaning
 
-From the reduced divisor (*niścheda-bhāgahāra*) multiplied by the minutes etc. of the signs etc. and divided by the minutes in a revolution, the quotient is the revolution-remainder; from this is the count of days (*dinagaṇa*).
+From the reduced divisor (*niśchedabhāgahāra*) multiplied by the signs, degrees, minutes, etc. and divided by the arcminutes of a circle (`21,600'`), the remainder is the remaining circle (*maṇḍalaśeṣa*), and from this comes the *ahargaṇa*.
 
 ### Explanation
 
-To convert a given longitude in signs, degrees, and minutes into the revolution-remainder needed for the *kuṭṭaka*, one multiplies by the civil-day divisor and divides by the minutes in a circle ($21600'$).
+Converts an observed longitude fraction (in signs/degrees/minutes) into the corresponding integer remainder modulo `K_kalpa` so *kuṭṭaka* can recover *ahargaṇa*.
 
 ## 18.22
 
 ### Meaning
 
-Thus from the remainder of signs, degrees, minutes, and seconds, the *ahargaṇa* is as before; having made those in the lost (*naṣṭa*) places chosen values, and having divided as stated, the remainder is obtained.
+In the same way, from the remainder of signs, degrees, minutes, or seconds comes the *ahargaṇa* as before; placing desired values in the unknown (*naṣṭa*) positions and dividing gives the remainder as stated.
 
 ### Explanation
 
-When only partial longitude data (e.g., degrees or minutes without signs) is given, the missing higher units are treated as unknowns or solved via the remainder hierarchy.
+Extends 18.21 when only one or more sexagesimal components of the remainder are given.
 
 ## 18.23
 
 ### Meaning
 
-From a stated desired remainder of signs, degrees, minutes, or seconds, he who derives the lost upper ones together with the mean (longitude) is a knower of the pulverizer.
+He who, from a stated remainder of signs, degrees, minutes, or seconds, determines the lost upper entries (*naṣṭān uparitanān*) together with the mean longitudes, is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-This poses the "lost upper parts" problem: given only a lower sexagesimal remainder (such as minutes or seconds), reconstruct the higher units (signs and degrees) and the mean longitude.
+Poses the problem of reconstructing full planetary longitudes when only a lower-order remainder component (e.g., arcminutes or arcseconds) is specified.
 
 ## 18.24
 
 ### Meaning
 
-The divisor by which, added to the remainder, the multiplier is divisible when divided by its own multiplier—that is the motion (*bhukta*), the remainder is the quotient; thus from the remainder are the planet and *dyugaṇa*.
+That multiplier by which the divisor added to the remainder is evenly divisible by its own multiplier gives the remainder and quotient: thus from a remainder come both the planet and the *ahargaṇa*.
 
 ### Explanation
 
-This relates the *kuṭṭaka* solution back to the planet's daily motion and elapsed days.
+Solves the inverse *kuṭṭaka* relation directly for both the quotient (planetary position) and the *ahargaṇa*.
 
 ## 18.25
 
 ### Meaning
 
-He who knows the elapsed time of the *yuga* from a stated desired intercalary-month (*adhimāsa*) remainder, or from an omitted-lunar-day (*avama*) remainder, or from their sum, is a knower of the pulverizer.
+He who knows the elapsed *yuga* time from a stated desired *adhimāsa* remainder, or from an *avama* remainder, or from their sum, is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-Brahmagupta extends *kuṭṭaka* from planetary longitudes to lunisolar calendar elements: *adhimāsa* (intercalary months) and *avama* (omitted lunar days / *tithi* excess over civil days).
+Applies *kuṭṭaka* to the calendar remainders (`r_A` and `r_V`) instead of planetary remainders.
 
 ## 18.26
 
 ### Meaning
 
-In desired *māna*-days, or in the remainder of intercalary months or omitted lunar days, he who states them again, or separately, is a knower of the pulverizer.
+When desired *mānadivasas* (solar/lunar/civil days) fall on a given *adhimāsa* or *avama* remainder, he who tells them again separately or together is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-This poses additional calendar-based *kuṭṭaka* problems involving *adhimāsa* and *avama* remainders.
+Extends calendar *kuṭṭaka* problems to combined civil, lunar, and solar day constraints.
 
 ## 18.27
 
 ### Meaning
 
-From the degree-remainder diminished by three and divided by seven, the square root diminished by eight, multiplied by nine, and added to one—when does it become one hundred on Wednesday for the Sun?
+When the square root of `(degree remainder − 3) / 7`, diminished by eight, multiplied by nine, and increased by one, equals one hundred on a Wednesday for the Sun—tell me when that occurs!
 
 ### Explanation
 
-A worked-style *praśna* combining inversion (*vilomagati*) with *kuṭṭaka*: solving $\left(\sqrt{(r - 3)/7} - 8\right) \cdot 9 + 1 = 100$ gives $\sqrt{(r-3)/7} = 19$, so $r = 7 \cdot 361 + 3 = 2530$, and then *kuṭṭaka* finds the Wednesday *ahargaṇa* with that degree-remainder.
+A worked inversion problem (solved by 18.14):
+`9 · (sqrt((x − 3)/7) − 8) + 1 = 100` → `sqrt((x − 3)/7) = 19` → `x = 7 · 361 + 3 = 2530`, followed by *kuṭṭaka* with the Wednesday condition.
 
 ## 18.28
 
 ### Meaning
 
-From the intercalary-month remainder diminished by three, the square root increased by two, divided by six, diminished by two, squared, and increased by nine—when does it become ninety?
+When the square root of `(adhimāsa remainder − 3)`, increased by two, divided by six, diminished by two, squared, and increased by nine, equals ninety—when does that occur?
 
 ### Explanation
 
-Another inversion + *kuṭṭaka* problem: $\left(\frac{\sqrt{r - 3} + 2}{6} - 2\right)^2 + 9 = 90$ yields $\sqrt{r-3} = 64$, so $r = 4099$, from which the *yuga-gata* is found by *kuṭṭaka*.
+Inversion problem: `((sqrt(x − 3) + 2)/6 − 2)² + 9 = 90` → `(sqrt(x − 3) + 2)/6 − 2 = 9` → `sqrt(x − 3) = 64` → `x = 4099`.
 
 ## 18.29
 
 ### Meaning
 
-The square of the *avama*-remainder diminished by one, divided by twenty, increased by two, multiplied by eight, divided by ten, and increased by two—when does it become eighteen?
+When the square of the *avama* remainder, diminished by one, divided by twenty, increased by two, multiplied by eight, divided by ten, and increased by two, equals eighteen—when does that occur?
 
 ### Explanation
 
-Solving $\frac{\left(\frac{r^2 - 1}{20} + 2\right) \cdot 8}{10} + 2 = 18$ by inversion gives $(r^2 - 1)/20 + 2 = 20$, so $r^2 = 361$ and $r = 19$; *kuṭṭaka* then gives the elapsed days.
+Inversion problem: `8 · ((x² − 1)/20 + 2) / 10 + 2 = 18` → `(x² − 1)/20 + 2 = 20` → `x² = 361` → `x = 19`.
 
 ## 18.30
 
 ### Meaning
 
-Of two positives, (the sum is) positive; of two negatives, negative; of a positive and a negative, their difference; if they are equal, zero. The sum of a negative and zero is negative, of a positive and zero is positive, and of two zeros is zero.
+The sum of two positive numbers (`dhana`) is positive; of two negative numbers (`ṛṇa`) is negative; of a positive and a negative number is their difference, or zero (`kha`) if they are equal; the sum of zero and a negative number is negative, of zero and a positive number is positive, and of zero and zero is zero.
 
 ### Explanation
 
-This and the following five verses (18.30–18.35) are among the most famous in the history of mathematics: Brahmagupta's systematic rules for arithmetic with zero (*śūnya* / *kha*) and negative (*ṛṇa*) numbers. Here he defines addition: $(+a)+(+b)=+(a+b)$, $(-a)+(-b)=-(a+b)$, $(+a)+(-b)=a-b$, $(+a)+(-a)=0$, $(-a)+0=-a$, $(+a)+0=+a$, and $0+0=0$.
+States Brahmagupta's classic rules for adding positive numbers (*dhana*, assets), negative numbers (*ṛṇa*, debts), and zero (*kha* / *śūnya*): `(+a) + (+b)`, `(−a) + (−b)`, `(+a) + (−b)`, `0 + a = a`, `0 + 0 = 0`.
 
 ## 18.31
 
 ### Meaning
 
-The smaller is to be subtracted from the larger: positive from positive, negative from negative; when the larger is subtracted from the smaller, their difference is reversed—negative becomes positive and positive becomes negative.
+In subtraction, the smaller is to be subtracted from the larger: positive from positive, negative from negative; when a larger is subtracted from a smaller, the sign of the difference is reversed—negative becomes positive and positive becomes negative.
 
 ### Explanation
 
-Brahmagupta defines subtraction for same-sign numbers: if $a \ge b$, $(+a)-(+b)=+(a-b)$ and $(-a)-(-b)=-(a-b)$; if $a < b$, the sign flips: $(+a)-(+b)=-(b-a)$ and $(-a)-(-b)=+(b-a)$.
+Defines subtraction for same-sign pairs: `a − b = −(b − a)` when `b > a`.
 
 ## 18.32
 
 ### Meaning
 
-Negative diminished by zero is negative, positive (diminished by zero) is positive, zero (diminished by zero) is zero; when positive is to be subtracted from negative or negative from positive, then it is to be added.
+A negative number diminished by zero is negative, a positive number diminished by zero is positive, and zero diminished by zero is zero; when a positive number is to be subtracted from a negative, or a negative from a positive, they are to be added together.
 
 ### Explanation
 
-Completing subtraction: $a - 0 = a$ for all signs including $0 - 0 = 0$; and for opposite signs, $(-a) - (+b) = -(a+b)$ and $(+a) - (-b) = +(a+b)$.
+Completes subtraction rules with zero (`x − 0 = x`) and opposite signs (`(−a) − (+b) = −(a + b)`, `(+a) − (−b) = +(a + b)`).
 
 ## 18.33
 
 ### Meaning
 
-The product of a negative and a positive is negative; of two negatives, positive; the product of positives is positive. The product of zero and a negative, of zero and a positive, or of two zeros is zero.
+The product of a negative and a positive number is negative; of two negative numbers is positive; of two positive numbers is positive; the product of zero and a negative, zero and a positive, or two zeros is zero.
 
 ### Explanation
 
-Brahmagupta states the sign rules for multiplication: $(-)\cdot(+) = (-)$, $(-)\cdot(-) = (+)$, $(+)\cdot(+) = (+)$, and $0 \cdot a = 0$ for negative, positive, and zero.
+States the complete multiplication sign table (`(−)(+) = −`, `(−)(−) = +`, `(+)(+) = +`, and `0 · x = x · 0 = 0 · 0 = 0`).
 
 ## 18.34
 
 ### Meaning
 
-Positive divided by positive or negative divided by negative is positive; zero divided by zero is zero; positive divided by negative is negative, and negative divided by positive is negative.
+A positive divided by a positive is positive; a negative divided by a negative is positive; zero divided by zero is zero; a positive divided by a negative is negative; a negative divided by a positive is negative.
 
 ### Explanation
 
-Brahmagupta gives the sign rules for division: $(+)/(+) = (+)$, $(-)/(-) = (+)$, $(+)/(-) = (-)$, $(-)/(+) = (-)$, and notably defines $0 / 0 = 0$.
+Gives the sign rules for division, including Brahmagupta's historical definition `0 / 0 = 0` (later revised in calculus and modern algebra, where `0/0` is indeterminate).
 
 ## 18.35
 
 ### Meaning
 
-A negative or positive divided by zero has that (zero) as its divisor (*taccheda*); zero divided by a negative or positive (is zero). The square of a negative or positive is positive; of zero, zero; what has that (zero) as root is its square.
+A negative or positive number divided by zero has that zero as its divisor (*khaccheda*); zero divided by a negative or positive number [is zero]; the square of a negative or positive number is positive, and of zero is zero; the square root of a square is that [positive or negative] root.
 
 ### Explanation
 
-For division by zero ($a/0$ with $a \neq 0$), Brahmagupta calls the result *taccheda* ("having that [zero] as denominator", i.e. a formal fraction $a/0$ left unreduced, whereas $0/a = 0$). He also states that $(-a)^2 = a^2 > 0$, $0^2 = 0$, and $\sqrt{0} = 0$.
+Leaves `a / 0` unreduced as a *khaccheda* ("zero-denominator") symbolic fraction (later studied by Bhāskara II), defines `(±a)² = a²`, `0² = 0`, and notes `sqrt(a²) = ±a`.
 
 ## 18.36
 
 ### Meaning
 
-The sum, increased and diminished by the difference and divided by two, is *saṅkramaṇa* (the two quantities); or the difference of squares divided by the difference, increased and diminished by the difference and divided by two, is *viṣamakarma*.
+The sum increased and diminished by the difference and divided by two is *saṅkramaṇa*; or the difference of squares divided by the difference, increased and diminished by the difference and divided by two, is *viṣamakarma*.
 
 ### Explanation
 
-Two standard algebraic identities: (1) *saṅkramaṇa*: given $x + y = S$ and $x - y = D$, then $x = (S+D)/2$ and $y = (S-D)/2$; (2) *viṣamakarma*: given $x^2 - y^2 = K$ and $x - y = D$, then $x + y = K/D$, reducing to *saṅkramaṇa*.
+States two standard identities:
+1. *Saṅkramaṇa*: from `x + y = S` and `x − y = D`, `x = (S + D)/2`, `y = (S − D)/2`.
+2. *Viṣamakarma*: from `x² − y² = A` and `x − y = D`, `x + y = A/D`, hence `x = (A/D + D)/2`, `y = (A/D − D)/2`.
 
 ## 18.37
 
 ### Meaning
 
-A surd (*karaṇī*) is the altitude (*lamba*); its square divided by a chosen number, diminished and increased by that chosen number—the smaller is the base (*bhū*), the greater divided by two is the side (*bāhu*)... (or: the greater is the hypotenuse, the smaller divided by two...): *karaṇīs* are to be combined whose product is a square.
+A surd (*karaṇī*) is treated as altitude (*lamba*); its square divided by a chosen number, diminished and increased by that chosen number, gives the smaller base (*bhū*) and larger [hypotenuse] divided by two (*bāhu* / *karṇa*); surds whose product is a square are to be combined together.
 
 ### Explanation
 
-This gives a rational/surd triangle construction ($a = \sqrt{k}$, $b = \frac{1}{2}(k/i - i)$, $c = \frac{1}{2}(k/i + i)$) and the rule for adding surds (*karaṇī*): $\sqrt{a} \pm \sqrt{b}$ can be combined into a single surd when $ab$ is a rational square.
+Gives the rational Pythagorean generator `((k²/m − m)/2, k, (k²/m + m)/2)` and the surd-addition rule: two surds `√a` and `√b` can be added into a single surd only when `ab` is a square (`√a ± √b = √(a + b ± 2√(ab))`).
 
 ## 18.38
 
 ### Meaning
 
-The square of the sum of the square roots of the surds divided by the chosen number, multiplied by the chosen number, or the square of the difference (is their sum/difference). The multiplicand is placed obliquely, and one below another equal to the multiplier, multiplied by it and summed.
+The square of the sum or difference of the roots of surds divided by a chosen common factor, multiplied by that chosen factor [gives the combined surd]; in multiplication, set the multiplicand across and the multiplier repeatedly below, multiply term by term, and combine.
 
 ### Explanation
 
-Brahmagupta gives the explicit formula $(\sqrt{a} \pm \sqrt{b})^2 = c \left(\sqrt{a/c} \pm \sqrt{b/c}\right)^2$ when $ab$ is a square (choosing $c$ so $a/c$ and $b/c$ are squares), and describes tabular multiplication of polynomials/surds.
+Expresses like-surd combination as `(√(a/c) ± √(b/c))² · c` when `a/c` and `b/c` are squares, and describes distributive binomial/polynomial multiplication of multi-term surd expressions.
 
 ## 18.39
 
 ### Meaning
 
-The dividend and divisor multiplied by the conjugate (*sva-iṣṭa-ṛṇa-cheda*) repeatedly, or divided by a single-term divisor; the dividend is a square, equal to twice the product.
+Multiplying both the dividend (*bhājya*) and divisor (*cheda*) by a chosen conjugate with reversed sign repeatedly until the divisor becomes a single rational term (or square), the dividend is divided by that single denominator.
 
 ### Explanation
 
-This describes rationalizing a surd denominator by multiplying numerator and denominator by the conjugate (*ṛṇa-cheda* / sign-reversed surd expression), using $(a + \sqrt{b})(a - \sqrt{b}) = a^2 - b$.
+Rationalizes compound surd denominators `(√a + √b + ...)` by repeatedly multiplying numerator and denominator by conjugates (`√a − √b`, etc.) until all surds vanish from the denominator.
 
 ## 18.40
 
 ### Meaning
 
-In the square of unity diminished by the chosen surd, half of unity increased and diminished by the square root: the first is the rational part (*rūpāṇi*), and the other (the second) is the surd, repeatedly.
+From the square of the rational term (*rūpakṛti*) diminished by the chosen surd (`R² − c`), take the square root; form half of the rational term increased and diminished by that root (`(R ± √(R² − c)) / 2`): the first is the rational part (or its root) and the second is the surd, applied repeatedly.
 
 ### Explanation
 
-This is the formula for extracting the square root of a binomial surd $\sqrt{a + \sqrt{b}}$: $\sqrt{a + \sqrt{b}} = \sqrt{\frac{a + \sqrt{a^2 - b}}{2}} + \sqrt{\frac{a - \sqrt{a^2 - b}}{2}}$ (stated normalized to $a = 1$).
+Extracts the square root of a nested surd `√(R ± √c)`:
+`√(R ± √c) = √((R + √(R² − c)) / 2) ± √((R − √(R² − c)) / 2)`.
 
 ## 18.41
 
 ### Meaning
 
-Of the unknown (*avyakta*), square (*varga*), cube (*ghana*), fourth power (*varga-varga*), fifth power (*pañcagata*), sixth power (*ṣaḍgata*), etc., addition and subtraction are of like powers; of unlike powers, separately.
+Of unknowns (*avyakta*), their squares (*varga*), cubes (*ghana*), fourth powers (*vargavarga*), fifth powers (*pañcagata*), sixth powers (*ṣaḍgata*), and the rest: addition and subtraction are performed among like powers, and separately among unlike powers.
 
 ### Explanation
 
-Brahmagupta defines polynomial arithmetic: like powers of the unknown ($x, x^2, x^3, x^4, x^5, x^6, \dots$) are added and subtracted by combining their coefficients, while unlike powers remain separate terms.
+Defines symbolic polynomial addition and subtraction by collecting like powers (`x, x², x³, ...`) while keeping unlike powers distinct.
 
 ## 18.42
 
 ### Meaning
 
-The product of two like (unknowns) is the square, of three or more is that power (*tad-gata*); the product of unlike species (*anya-jāti*)—the product of distinct variables—is *bhāvitaka*; the rest is as before.
+The product of two equal unknowns is a square (*varga*); of three or more is the corresponding higher power; the product of unlike species is a *nyajātivadha*; the product of two different unknowns (*x · y*) is a *bhāvitaka*; the rest is as before.
 
 ### Explanation
 
-Multiplication of algebraic terms: $x \cdot x = x^2$, $x \cdot x \cdot x = x^3$, and in general $x^m \cdot x^n = x^{m+n}$; the product of two different unknowns $x \cdot y$ is called *bhāvitaka*.
+Establishes algebraic multiplication notation for powers of one variable (`xⁿ`) and products of distinct unknowns (`xy`, called *bhāvitaka*).
 
 ## 18.43
 
 ### Meaning
 
-In an equation, the difference of the known numbers (*rūpāntara*) divided in reverse order by the difference of the unknowns (*avyaktāntara*) is the unknown (*avyakta*). From whichever side the square-unknowns are subtracted, the known numbers are (moved) to the other side.
+The difference of the known numbers (*rūpāntara*) taken with opposite sign and divided by the difference of the unknowns (*avyaktāntara*) gives the unknown in a linear equation; in a quadratic equation, the square-of-unknown terms are subtracted from one side and the known numbers from the side below.
 
 ### Explanation
 
-For a linear equation $ax + b = cx + d$, moving unknowns to one side and constants to the other gives $x = (d - b)/(a - c)$ (*rūpāntara* divided by *avyaktāntara* in opposite order). The second half prepares quadratic equations by collecting $x^2$ and $x$ on one side and constants on the other.
+Solves `ax + b = cx + d` as `x = (d − b) / (a − c)`, and normalizes quadratic equations to `ax² + bx = c` (`madhyamāharaṇa` setup).
 
 ## 18.44
 
 ### Meaning
 
-To the known numbers multiplied by four times the coefficient of the square, add the square of the middle (coefficient); the square root of that, diminished by the middle (coefficient) and divided by twice the coefficient of the square, is the middle (unknown).
+Multiply the known numbers (`c`) by four times the coefficient of the square (`4a`), add the square of the middle coefficient (`b²`), take the square root, subtract the middle coefficient (`b`), and divide by twice the coefficient of the square (`2a`): this gives the unknown (*madhya*).
 
 ### Explanation
 
-Brahmagupta's famous quadratic formula (*madhyamaharaṇa*, elimination of the middle term) for $ax^2 + bx = c$:
-$$x = \frac{\sqrt{4ac + b^2} - b}{2a}.$$
-This is the earliest explicit general formula for solving quadratic equations.
+States Brahmagupta's first quadratic formula for `ax² + bx = c`:
+`x = (√(4ac + b²) − b) / (2a)`.
 
 ## 18.45
 
 ### Meaning
 
-Of the known numbers multiplied by the coefficient of the square and added to the square of half the unknown's coefficient, the square root diminished by half the unknown's coefficient, divided by the coefficient of the square, is the unknown.
+Multiply the known numbers (`c`) by the coefficient of the square (`a`), add the square of half the unknown's coefficient (`(b/2)²`), take the square root, subtract half the unknown's coefficient (`b/2`), and divide by the coefficient of the square (`a`): this gives the unknown (*avyakta*).
 
 ### Explanation
 
-An equivalent form of the quadratic formula for $ax^2 + bx = c$:
-$$x = \frac{\sqrt{ac + (b/2)^2} - b/2}{a}.$$
+States Brahmagupta's second (reduced-coefficient) quadratic formula for `ax² + bx = c`:
+`x = (√(ac + (b/2)²) − b/2) / a`.
 
 ## 18.46
 
 ### Meaning
 
-When is one-twelfth of the degree-remainder plus one, multiplied by four and increased by eight, equal to the degree-remainder plus one? Tell the *ahargaṇa*.
+When four times one-twelfth of (the degree remainder plus one), increased by eight, equals the degree remainder plus one—tell me the *ahargaṇa*!
 
 ### Explanation
 
-A linear equation problem: $\frac{4(x+1)}{12} + 8 = x + 1$, giving $x + 1 = 12$, so the degree-remainder is $x = 11$, from which the *ahargaṇa* is found by *kuṭṭaka*.
+Sets up `4 · ((x + 1)/12) + 8 = x + 1` → `(x + 1)/3 + 8 = x + 1` → `x + 1 = 12` → `x = 11`, then solves for *ahargaṇa* by *kuṭṭaka*.
 
 ## 18.47
 
 ### Meaning
 
-When is the intercalary-month remainder diminished by two, divided by three, increased by seven, and doubled, equal to the intercalary-month remainder? Tell the elapsed time of the *yuga*.
+When twice `(adhimāsa remainder − 2) / 3 + 7` equals the *adhimāsa* remainder—tell me the elapsed *yuga* time!
 
 ### Explanation
 
-Linear equation: $2\left(\frac{x - 2}{3} + 7\right) = x$, which simplifies to $2x - 4 + 42 = 3x$, giving $x = 38$, from which *kuṭṭaka* gives the *yuga-gata*.
+Sets up `2 · ((x − 2)/3 + 7) = x` → `2x − 4 + 42 = 3x` → `x = 38`, then finds the elapsed *yuga* time via *kuṭṭaka*.
 
 ## 18.48
 
 ### Meaning
 
-When is the *avama*-remainder diminished by one, divided by six, and increased by three, equal to one-fifth of the *avama*-remainder? Tell the elapsed time of the *yuga*.
+When `(avama remainder − 1) / 6 + 3` equals `avama remainder / 5`—tell me the elapsed *yuga* time!
 
 ### Explanation
 
-Linear equation: $\frac{x - 1}{6} + 3 = \frac{x}{5}$, giving $5x - 5 + 90 = 6x$, so $x = 85$, from which *kuṭṭaka* gives the *yuga-gata*.
+Sets up `(x − 1)/6 + 3 = x/5` → `5(x − 1) + 90 = 6x` → `x = 85`, then recovers elapsed *yuga* time by *kuṭṭaka*.
 
 ## 18.49
 
 ### Meaning
 
-When is the square root of the revolution-remainder diminished by two, diminished by one, multiplied by ten, and increased by two, equal to the revolution-remainder diminished by one on Wednesday for the Sun?
+When ten times `(sqrt(revolution remainder − 2) − 1)` plus two equals `revolution remainder − 1` on a Wednesday for the Sun—when does that occur?
 
 ### Explanation
 
-A quadratic equation problem: $10(\sqrt{x - 2} - 1) + 2 = x - 1$. Setting $y = \sqrt{x - 2}$ gives $y^2 - 10y + 9 = 0$, so $y = 9$ (or $1$) and $x = 83$ (or $3$).
+Sets up `10(√(x − 2) − 1) + 2 = x − 1`. Letting `u = √(x − 2)` (`x = u² + 2`), `10u − 8 = u² + 1` → `u² − 10u + 9 = 0` → `u = 9` or `1`, giving `x = 83` or `3`, followed by *kuṭṭaka* with Wednesday.
 
 ## 18.50
 
 ### Meaning
 
-When is the square of one-fourth of the intercalary-month remainder diminished by three equal to the intercalary-month remainder, or (similarly) from the *avama*-remainder equal to the *avama*-remainder?
+When the square of `(adhimāsa remainder / 4 − 3)` equals the *adhimāsa* remainder—or the same for the *avama* remainder—when does that occur?
 
 ### Explanation
 
-Quadratic equation: $(x/4 - 3)^2 = x$, i.e. $x^2 - 40x + 144 = 0$, giving $x = 36$ (or $4$).
-
+Sets up `(x/4 − 3)² = x` → `x² − 40x + 144 = 0` → `x = 36` or `4`, then recovers the *yuga* date via *kuṭṭaka*.
 
 ## 18.51
 
 ### Meaning
 
-Having subtracted the other variables from the first variable, the measure of the first is divided by its own coefficient; when two (variables) have equal divisors, repeatedly, they are inverted; in many (variables), the pulverizer (*kuṭṭaka*).
+Subtracting the other variables from the first variable, dividing by the first variable's coefficient (*ādyamāna*), and forming common divisors repeatedly, two variables in reverse give a *kuṭṭaka* problem in many variables (*bahuṣu*).
 
 ### Explanation
 
-This opens the section on linear equations in several variables (*anekavarṇa-samīkaraṇa*): eliminate one variable by expressing it in terms of the others, and when two variables remain in a single linear indeterminate equation $ax + by = c$, solve it by *kuṭṭaka*.
+Extends *kuṭṭaka* to linear indeterminate equations in three or more variables (`a_1 x_1 + a_2 x_2 + ... = c`) by expressing `x_1` in terms of the remaining variables and solving iteratively.
 
 ## 18.52
 
 ### Meaning
 
-From the *dyugaṇa* combined with the elapsed revolutions, or combined with its remainder, or combined with their sum, or from their sum—he who states the *dyugaṇa* is a knower of the pulverizer.
+He who states the *ahargaṇa* (*dyugaṇa*) from the *ahargaṇa* increased by elapsed revolutions, or by its remainder, or by the sum of those, or by their combined sum, is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-This poses a class of multi-variable *kuṭṭaka* problems where the *ahargaṇa* $D$ is combined with the elapsed revolutions $R$ or their remainder $r$, or $D + R + r$ is given.
+Poses indeterminate problems where linear combinations of *ahargaṇa*, integer revolutions, and remainders are given.
 
 ## 18.53
 
 ### Meaning
 
-From the *dyugaṇa* diminished by the elapsed revolutions, or diminished by its remainder, or diminished by their sum, or from their difference—he who states the *dyugaṇa* is a knower of the pulverizer.
+He who states the *ahargaṇa* from the *ahargaṇa* diminished by elapsed revolutions, or by its remainder, or by their sum, or by their difference, is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-The subtractive counterpart of 18.52: finding $D$ when $D - R$, $D - r$, or $D - (R + r)$ is given.
+Complements 18.52 with subtractive combinations of *ahargaṇa*, revolutions, and remainders.
 
 ## 18.54
 
 ### Meaning
 
-With signs etc. and their remainders, and likewise diminished by elapsed intercalary-month days and their remainders—he who states the elapsed *yuga* time is a knower of the pulverizer.
+Similarly, with signs, etc. and their remainders, and from [days] diminished by elapsed *adhimāsa* days and their remainders, he who tells the elapsed *yuga* time is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-Extending 18.52–18.53 to *adhimāsa* (intercalary months) and sign-remainders.
+Extends 18.52–18.53 to *rāśi* and *adhimāsa* remainder combinations.
 
 ## 18.55
 
 ### Meaning
 
-From the degree-remainder combined with the minute-remainder, or from their difference, on Wednesday for the Sun—he who states the *dyugaṇa* is a knower of the pulverizer.
+He who states the *ahargaṇa* from the arcminute remainder added to the degree remainder, or from their difference, on a Wednesday (*jñadine*) for the Sun, is a knower of *kuṭṭaka*.
 
 ### Explanation
 
-A specific problem: given the sum or difference of the Sun's degree-remainder and arcminute-remainder on a Wednesday, find the *ahargaṇa*.
+Poses multi-component remainder-sum/difference problems (`rem_deg ± rem_min = c`) with a weekday condition.
 
 ## 18.56
 
 ### Meaning
 
-When does the degree-remainder increased by three equal the minute-remainder on Wednesday for the Sun, or (when increased by) six, seven, eight, or nine? Doing this within a year, one is a mathematician (*gaṇaka*).
+When the degree remainder plus three equals the arcminute remainder—or differs by six, seven, eight, or nine—on a Wednesday for the Sun: he who solves this within a year is a master calculator (*gaṇaka*).
 
 ### Explanation
 
-This challenges the mathematician to solve $r_{\text{deg}} + k = r_{\text{min}}$ (for $k = 3, 6, 7, 8, 9$) for the Sun on a Wednesday within a year.
+Challenging multi-congruence problem on solar degree and arcminute remainders coupled with Wednesday (`K ≡ 3 mod 7`).
 
 ## 18.57
 
 ### Meaning
 
-When is the degree-remainder equal to the degrees, or the minute-remainder equal to the minutes, on a desired day of the Sun? Doing this within a year, one is a mathematician.
+He who makes the degree remainder equal to the degrees, or the arcminute remainder equal to the arcminutes, for the Sun on a desired day within a year, is a master calculator.
 
 ### Explanation
 
-A challenge problem where the remainder in the *kuṭṭaka* division equals the quotient (degrees or minutes) itself.
+Asks for dates where the integer longitude component equals its own Euclidean *kalpa* division remainder (`deg = rem_deg` or `min = rem_min`).
 
 ## 18.58
 
 ### Meaning
 
-When is the *avama*-remainder equal to the *avamas* (omitted lunar days), or the intercalary-month remainder equal to the intercalary months, increased or diminished by a chosen number? Doing this within a year, one is a mathematician.
+He who makes the *avama* remainder equal to the *avamas*, or the *adhimāsa* remainder equal to the *adhimāsas* (or increased/diminished by a desired amount), within a year, is a master calculator.
 
 ### Explanation
 
-The calendrical counterpart of 18.57: equating the *avama* or *adhimāsa* remainder to the elapsed *avamas* or *adhimāsas* (plus/minus a given constant).
+Poses Diophantine matching between elapsed *adhimāsas*/*avamas* and their remainders.
 
 ## 18.59
 
 ### Meaning
 
-When is the reduced divisor of the Sun multiplied by seventy, diminished by the degree-remainder, divisible by ten thousand? Doing this within a year, one is a mathematician.
+When seventy times the reduced divisor (*niśchedabhāgahāra*) of the Sun, diminished by the degree remainder, divides evenly by ten thousand (`ayuta`): he who solves this within a year is a master calculator.
 
 ### Explanation
 
-A *kuṭṭaka* problem asking when $70 b - r_{\text{deg}} \equiv 0 \pmod{10000}$ holds for the Sun's reduced civil-day divisor $b$.
+Poses `(70 · b' − rem_deg) ≡ 0 (mod 10000)` as a *kuṭṭaka* challenge.
 
 ## 18.60
 
 ### Meaning
 
-The coefficient of the *bhāvitaka* (product $xy$) multiplies the known numbers; together with the product of the (coefficients of the) unknowns, divided by a chosen divisor—for two chosen quotients, the smaller is added to the greater and the greater to the smaller; in division by the *bhāvita*, in reverse.
+The product of the *bhāvitaka* (`xy`) coefficient and the known constant (*rūpa*), added to the product of the single-variable coefficients (`bc`), divided by a chosen divisor: in the two chosen quotients, the larger is added to the smaller coefficient and the smaller to the larger, and inversely when the *bhāvitaka* coefficient is negative.
 
 ### Explanation
 
-Brahmagupta's general method for solving the *bhāvitaka* (bilinear) equation $axy + bx + cy = d$. Multiplying by $a$ and adding $bc$ factors the equation as $(ax + c)(ay + b) = ad + bc$. Choosing any factor-pair $(f_1, f_2)$ of $ad + bc$ gives $ax + c = f_1$ and $ay + b = f_2$.
+Solves the general bilinear equation `a xy + bx + cy = d` by factoring:
+`(ax + c)(ay + b) = ad + bc`.
+For any factor pair `u · v = ad + bc`, `x = (u − c)/a` and `y = (v − b)/a` (reversed when signs differ).
 
 ## 18.61
 
 ### Meaning
 
-Having subtracted three and four times the signs and degrees from the product of the Sun's signs and degrees, and having seen ninety—doing this within a year, one is a mathematician.
+Subtracting three times the Sun's signs and four times its degrees from the product of the Sun's signs and degrees (`xy − 3x − 4y`), and observing ninety (`90`), he who determines the Sun within a year is a master calculator.
 
 ### Explanation
 
-A worked *bhāvitaka* problem: if $x$ is the Sun's signs and $y$ its degrees, solve $xy - 3x - 4y = 90$. Factoring gives $(x - 4)(y - 3) = 90 + 12 = 102$, which is solved by factoring $102$.
+Applies 18.60 to `xy − 3x − 4y = 90`: adding `(-3)(-4) = 12` gives `(x − 4)(y − 3) = 102`, whose factor pairs yield integer `(x, y)` solutions for the Sun's signs and degrees.
 
 ## 18.62
 
 ### Meaning
 
-In a *bhāvitaka*, having made chosen values for the measures of those whose product is with the eliminated variable, the sum of the variables multiplied by those becomes the known numbers.
+In a *bhāvitaka* equation, having chosen arbitrary values for the measures of the eliminated variables (*vinaṣṭavarṇa*), the sum of the variable-multiplied terms becomes the known constant (*rūpāṇi*)—
 
 ### Explanation
 
-When a *bhāvitaka* equation has more than two variables or multiple product terms, one assigns chosen values to the auxiliary variables to reduce it to a solvable equation.
+Notes an alternative parametric method for multi-variable bilinear equations (continued in 18.63).
 
 ## 18.63
 
 ### Meaning
 
-The product of the *bhāvita* with the measure of the variable becomes the count of the desired variable; thus it is accomplished even without a *bhāvita* equation—why then was that done?
+—and the product of the variable measure and the *bhāvita* gives the desired variable value; thus it succeeds even without a formal *bhāvita* equation, so why was that method made? (Only for completeness.)
 
 ### Explanation
 
-Brahmagupta notes that *bhāvitaka* problems can often be solved by substitution and linear/quadratic reduction, explaining why separate *bhāvita* rules are sometimes unnecessary.
+Points out that fixing one variable arbitrarily reduces a bilinear equation to a linear equation, making the full *bhāvitaka* factorization optional when arbitrary parameters are allowed.
 
 ## 18.64
 
 ### Meaning
 
-Two roots (*mūla*, $x_1, y_1$ and $x_2, y_2$) are set down; from the square of a chosen number multiplied by the multiplier (*prakṛti* $N$), increased or diminished by a chosen number (the *kṣepa* $k$): the product of the firsts ($x_1 y_2 \pm x_2 y_1$) multiplied by... (wait: $x_1 y_2 + x_2 y_1$) is the new lesser root, and the product of the seconds ($y_1 y_2$) together with the product of the firsts multiplied by the multiplier ($N x_1 x_2$) is the new greater root.
+Set down a root (*mūla*, `x`) twice, from a chosen square multiplied by the multiplier (`D`) and increased or diminished by a chosen additive (`±c`): the product of the first two roots multiplied by the multiplier (`D x_1 x_2`) combined with the product of the last two roots (`y_1 y_2`) makes the new last root (`y_3`)—
 
 ### Explanation
 
-This and the next verse state **Brahmagupta's *bhāvanā* (composition law)** for the *vargaprakṛti* (Pell's equation $N x^2 + k = y^2$). Given two solutions $(x_1, y_1, k_1)$ and $(x_2, y_2, k_2)$ satisfying $N x_1^2 + k_1 = y_1^2$ and $N x_2^2 + k_2 = y_2^2$, composing them yields:
-- Lesser root: $x_3 = x_1 y_2 \pm x_2 y_1$
-- Greater root: $y_3 = y_1 y_2 \pm N x_1 x_2$
-satisfying $N x_3^2 + k_1 k_2 = y_3^2$.
+Begins **Brahmagupta's Composition Law** (*bhāvanā*) for Pell-type equations `D x² + k = y²`: given `(x_1, y_1, k_1)` and `(x_2, y_2, k_2)`, the second coordinate of the composed triple is `y_3 = D x_1 x_2 ± y_1 y_2` (continued in 18.65).
 
 ## 18.65
 
 ### Meaning
 
-The sum of the cross-products (*vajra-vadha-aikya* = $x_1 y_2 + x_2 y_1$) is the first (lesser root); the additive (*prakṣepa*) is equal to the product of the additives ($k_1 k_2$). When the roots are divided by the square root of the additive or subtractive, they give the roots for additive unity (*rūpa*).
+—the sum (or difference) of the cross-products (`x_1 y_2 ± x_2 y_1`) is the new first root (`x_3`), and the new additive is the product of the two additives (`k_1 k_2`); dividing the roots by the additive when the additive is a common square/factor yields roots for an additive of unity (`1`).
 
 ### Explanation
 
-Completing the *bhāvanā* theorem: the new *kṣepa* is $k_1 k_2$. Crucially, if one finds a solution for $k = \pm 1, \pm 2, \pm 4$, or any square $d^2$, composing it with itself or dividing $(x, y)$ by $d$ (when $k = d^2$) yields an integer solution to $N x^2 + 1 = y^2$!
+Completes Brahmagupta's identity:
+`(y_1² − D x_1²)(y_2² − D x_2²) = (y_1 y_2 ± D x_1 x_2)² − D (x_1 y_2 ± x_2 y_1)²`.
+Thus `(x_3, y_3, k_1 k_2)` satisfies `D x_3² + k_1 k_2 = y_3²`. When `k_1 = k_2 = k`, dividing `(x_3, y_3)` by `k` solves `D x² + 1 = y²` (whenever `k` divides `x_3` and `y_3`).
 
 ## 18.66
 
 ### Meaning
 
-From the two roots for additive unity ($N x_1^2 + 1 = y_1^2$), having formed separately (solutions) with the roots for a chosen additive or subtractive ($N x_2^2 \pm k = y_2^2$), the last and first roots are those for the desired additive or subtractive.
+From the roots for additive unity (`1`), separately with the roots of a desired positive or negative additive (`±c`), composing gives the last and first roots for that desired positive or negative additive.
 
 ### Explanation
 
-Once a fundamental solution $(x_1, y_1)$ for $N x^2 + 1 = y^2$ and a single solution $(x_2, y_2)$ for $N x^2 + k = y^2$ are known, composing them via *bhāvanā* generates infinitely many solutions for $N x^2 + k = y^2$.
+Shows that composing any particular solution `(x_1, y_1, ±c)` with the infinitely many solutions `(x_0, y_0, 1)` of `D x² + 1 = y²` generates infinitely many solutions of `D x² ± c = y²`.
 
 ## 18.67
 
 ### Meaning
 
-When the additive is four ($N x^2 + 4 = y^2$), the square of the greater root diminished by three, halved, and multiplied by the greater root is the (new) greater root; the square of the greater root diminished by one, divided by two, and multiplied by the lesser root is the (new) lesser root (for additive unity).
+When the additive is `+4` (`D x² + 4 = y²`), the square of the last root (`y`) minus three, halved and multiplied by the last root, is the new last root (`y(y² − 3)/2`); and the square of the last root minus one, halved and multiplied by the first root, is the new first root (`x(y² − 1)/2`) [giving additive `+1`].
 
 ### Explanation
 
-Brahmagupta's famous shortcut when $N x^2 + 4 = y^2$ is solved: if $y$ is odd, composing $(x, y, 4)$ gives $x' = x \frac{y^2 - 1}{2}$ and $y' = y \frac{y^2 - 3}{2}$ (after dividing by $2^3$? Specifically: $x_{\text{unit}} = \frac{xy(y^2 - 3)}{2}$? Wait: for $N x^2 + 4 = y^2$, $(x/2, y/2)$ solves $N X^2 + 1 = Y^2$ in half-integers; cubing it via *bhāvanā* gives integers $X_3 = \frac{x(y^2 - 1)}{2}$ and $Y_3 = \frac{y(y^2 - 3)}{2}$ satisfying $N X_3^2 + 1 = Y_3^2$!).
+Derives an integer solution to `D x² + 1 = y²` directly from a solution to `D x² + 4 = y²` by cubing `(y + x√D)/2`:
+`y' = y(y² − 3)/2`, `x' = x(y² − 1)/2`.
 
 ## 18.68
 
 ### Meaning
 
-When the subtractive is four ($N x^2 - 4 = y^2$), the square of the greater root increased by three and by one, half their product, diminished by one (and multiplied by the greater root...): the lesser root is multiplied by the product of the roots...
+When the additive is `−4` (`D x² − 4 = y²`), half the product of `(y² + 3)` and `(y² + 1)` diminished by one, multiplied by `(y² + 2)`-type factors and by the product of the roots (`xy`), gives the new first and last roots [for `+1`].
 
 ### Explanation
 
-Similarly, when $N x^2 - 4 = y^2$ has an integer solution $(x, y)$, composing it gives an integer solution for $N x^2 + 1 = y^2$ without needing *samāsa-bhāvanā* from scratch.
+Derives an integer solution to `D x² + 1 = y²` from `D x² − 4 = y²` without needing fractional arithmetic (equivalent to composing `k = −4` with itself to reach `k = +16` and applying 18.67/scaling).
 
 ## 18.69
 
 ### Meaning
 
-When the multiplier (*prakṛti* $N$) is a square ($N = a^2$), the additive (*kṣepa* $k$) is divided by any chosen number $d$, increased and diminished by $d$, and halved: the first (greater root) is the *antya-mūla* $y$, and the other divided by the square root of the multiplier ($a$) is the first (lesser root $x$).
+When the multiplier `D` is a square (`a²`), the additive divided by any chosen number, increased or diminished by that number and halved, gives the last root (`y`); and the other (difference halved) divided by the square root of the multiplier (`a`) gives the first root (`x`).
 
 ### Explanation
 
-If $N = a^2$ is a perfect square, $(a x)^2 + k = y^2 \implies (y - ax)(y + ax) = k$. Factoring $k = d \cdot (k/d)$ gives $y = \frac{k/d + d}{2}$ and $x = \frac{k/d - d}{2a}$.
+Solves `a² x² + k = y²` rationally via `(y + ax)(y − ax) = k`: choosing `y − ax = m` and `y + ax = k/m` yields:
+`y = (k/m + m) / 2`, `x = (k/m − m) / (2a)`.
 
 ## 18.70
 
 ### Meaning
 
-When the multiplier (*prakṛti* $N$) is divided by a square ($N = a^2 N'$), the first (lesser root) is divided by its square root ($a$); when the additive is divided by a square ($k = d^2 k'$), both roots are multiplied by its square root ($d$).
+When the multiplier `D` is divisible by a square (`D = a² D'`), the first root (`x`) is divided by that square root (`a`); when the additive `k` is divisible by a square (`k = b² k'`), both roots (`x, y`) are multiplied by that square root (`b`).
 
 ### Explanation
 
-Two scaling rules for *vargaprakṛti*: (1) solving $N' (ax)^2 + k = y^2$ reduces to $N' X^2 + k = y^2$ with $x = X/a$; (2) solving $N x^2 + d^2 k' = y^2$ reduces to $N X^2 + k' = Y^2$ with $x = dX, y = dY$.
+Scales solutions cleanly when square factors appear in either `D` or `k`: solving `D' X² + k' = Y²` gives `x = b X / a` and `y = b Y` for `(a² D') x² + b² k' = y²`.
 
 ## 18.71
 
 ### Meaning
 
-The sum of the multipliers multiplied by eight and divided by the square of the difference of the multipliers is the quantity ($x$); the two multipliers multiplied by three, increased by the opposite, and divided by their difference are the two roots.
+Eight times the sum of two multipliers divided by the square of their difference is a quantity (`x`); three times the multipliers, greater when reversed, divided by their difference give the two roots.
 
 ### Explanation
 
-This gives an explicit rational solution to a simultaneous square problem (a system of two *vargaprakṛti* equations $m_1 x + 1 = y_1^2$ and $m_2 x + 1 = y_2^2$): $x = \frac{8(m_1 + m_2)}{(m_1 - m_2)^2}$.
+Solves the double square equation `a x + 1 = u²` and `b x + 1 = v²` simultaneously:
+`x = 8(a + b) / (a − b)²`, with `u = (3a + b)/|a − b|` and `v = (a + 3b)/|a − b|`.
 
 ## 18.72
 
 ### Meaning
 
-A square increased and diminished by another square, divided by the square of half their sum and difference... multiplied by that, the sum and difference are squares, and their product plus one is a square.
+A square increased and diminished by another square, divided by the square of half their sum or difference, multiplied by them, gives the sum and difference as squares and their product plus one as a square.
 
 ### Explanation
 
-This gives a parametric construction for finding numbers whose sum, difference, and product plus one are squares.
+Constructs rational pairs `(x, y)` such that `x + y`, `x − y`, and `xy + 1` are simultaneously squares.
 
 ## 18.73
 
 ### Meaning
 
-The sum of the units by which a square is diminished and by which it is increased, divided by a chosen number and diminished by that chosen number, squared on its half—diminished and increased by... gives the quantity.
+The sum of the numbers by which a square is diminished and increased, divided by a chosen number (`m`), diminished by `m`, halved and squared, and diminished or increased [by the offsets], becomes the desired quantity (`x`).
 
 ### Explanation
 
-Solving the double-square system $x + a = u^2$ and $x - b = v^2$: since $u^2 - v^2 = a + b$, choosing a factor $d$ gives $u - v = d$, $u + v = (a+b)/d$, so $v = \frac{(a+b)/d - d}{2}$ and $x = v^2 + b$.
+Solves `x − a = u²` and `x + b = v²` simultaneously by setting `v − u = m`:
+`u = ((a + b)/m − m)/2`, so `x = (((a + b)/m − m)/2)² + a`.
 
 ## 18.74
 
 ### Meaning
 
-The difference of those two by which a square is greater or less, divided by a chosen number, increased and diminished by it, the square of its half increased or diminished by the greater or less, is the quantity.
+The difference of the two numbers by which a square is greater or less, divided by a chosen number (`m`), increased or diminished by `m`, halved and squared, and increased or diminished, gives the quantity for both-greater or both-less cases.
 
 ### Explanation
 
-The analogous formula for $x + a = u^2$ and $x + b = v^2$ (or $x - a = u^2, x - b = v^2$), using $u^2 - v^2 = a - b$.
+Solves `x + a = u²`, `x + b = v²` (or `x − a = u²`, `x − b = v²`) by setting `v − u = m`:
+`u = (|a − b|/m − m)/2`, giving `x = u² ∓ a`.
 
 ## 18.75
 
 ### Meaning
 
-When is the square of the sign-minute remainder multiplied by ninety-two or multiplied by eighty-three, plus one, on Wednesday, a square? Doing this within a year, one is a mathematician.
+He who makes `92` times the square of the sign-and-minute remainder plus one—or `83` times it plus one—a square on a Wednesday within a year is a master calculator (*gaṇaka*).
 
 ### Explanation
 
-Brahmagupta's famous challenge problems for *vargaprakṛti*! Here he asks for integer solutions to $92 x^2 + 1 = y^2$ (fundamental solution $x = 120, y = 1151$) and $83 x^2 + 1 = y^2$ (fundamental solution $x = 9, y = 82$), combined with the Wednesday *kuṭṭaka* condition.
+Poses Brahmagupta's celebrated test cases of Pell's equation (`92 x² + 1 = y²`, minimal solution `x = 120, y = 1151`, and `83 x² + 1 = y²`, minimal solution `x = 9, y = 82`) combined with *kuṭṭaka* for Wednesday.
 
 ## 18.76
 
 ### Meaning
 
-When is the Sun's second-remainder (*viliptā-śeṣa*) multiplied by five (or) diminished by... and multiplied by ten, on Thursday, a square? Doing this within a year, one is a mathematician.
+The calculator is one who, within a year, finds a Thursday on which the Sun’s remainder in seconds of arc, reduced by five and multiplied by ten, gives a square.
 
 ### Explanation
 
-Another *vargaprakṛti* challenge: $5 x^2 + \dots$ or $10 x^2 - \dots = y^2$ on Thursday.
+On this reading, if the remainder is x, the test is whether 10(x − 5) is a square. The compact wording *pañcabhir ūnāhatam* leaves the grouping of subtraction and multiplication less explicit than in 18.79.
 
 ## 18.77
 
 ### Meaning
 
-When is the square of the revolution-remainder multiplied by three and added to nine hundred, or diminished by eight hundred, a square? Doing this within a year, one is a mathematician.
+He who makes three times the square of the revolutions-etc. remainder increased by nine hundred (`3x² + 900 = y²`)—or diminished by eight hundred (`3x² − 800 = y²`)—a square within a year is a master calculator.
 
 ### Explanation
 
-*Vargaprakṛti* problems: $3 x^2 + 900 = y^2$ and $3 x^2 - 800 = y^2$.
+Applies *vargaprakṛti* with `D = 3` and `k = +900` or `−800` (using square-factor scaling from 18.70) to planetary remainders.
 
 ## 18.78
 
 ### Meaning
 
-When is the square of the revolution-remainder multiplied by four, added to sixty-five or diminished by sixty, a square? Doing this within a year, one is a mathematician.
+He who makes four times the square of the revolutions-etc. remainder increased by sixty-five (`4x² + 65 = y²`) or diminished by sixty (`4x² − 60 = y²`) a square within a year is a master calculator.
 
 ### Explanation
 
-Square-multiplier *vargaprakṛti* problems (solved by 18.69): $4 x^2 + 65 = y^2$ and $4 x^2 - 60 = y^2$.
+Solves `4x² + 65 = y²` and `4x² − 60 = y²` using the square-multiplier rule of 18.69 (`D = 2²`), then recovers the date by *kuṭṭaka*.
 
 ## 18.79
 
 ### Meaning
 
-When is the desired revolution-remainder diminished by ninety-two? No: $83 x^2 + 1 = y^2$ or similar... multiplied by eighty-three and diminished by ninety-two, added to one, a square?
+The calculator is one who, within a year, finds a chosen remainder in revolutions or their subdivisions that becomes a square when diminished by ninety-two, multiplied by eighty-three and increased by one.
 
 ### Explanation
 
-Another *vargaprakṛti* challenge involving 92 and 83 with additive 1.
+With x standing for the remainder, the three operations give 83(x − 92) + 1. The condition applies to that final value.
 
 ## 18.80
 
 ### Meaning
 
-When is the square of the intercalary-month remainder multiplied by thirteen, added to three hundred or diminished by twenty-seven (three cubed), a square? Doing this within a year, one is a mathematician.
+He who makes thirteen times the square of the *adhimāsa* remainder increased by three hundred (`13x² + 300 = y²`), or diminished by twenty-seven (`13x² − 27 = y²`), a square within a year is a master calculator.
 
 ### Explanation
 
-*Vargaprakṛti* problems for *adhimāsa* remainder: $13 x^2 + 300 = y^2$ and $13 x^2 - 27 = y^2$.
+Applies *vargaprakṛti* (`D = 13`) with `k = +300 = 10² · 3` and `k = −27 = −3² · 3` to the *adhimāsa* remainder.
 
 ## 18.81
 
 ### Meaning
 
-When is the Moon's second-remainder (squared) multiplied by seventeen and also multiplied by thirteen, each added to one, a square? Doing this within a year, one is a mathematician.
+He who makes the Moon's arcsecond remainder multiplied by seventeen, and also multiplied by thirteen, each increased by one (`17x + 1 = u²`, `13x + 1 = v²`) separately squares within a year is a master calculator.
 
 ### Explanation
 
-Double *vargaprakṛti* challenge: $17 x^2 + 1 = y_1^2$ and $13 x^2 + 1 = y_2^2$ (or separate problems for $N = 17$ and $N = 13$).
+Applies the double-square rule of 18.71 (`a = 17, b = 13` → `x = 8(30)/16 = 15`), followed by *kuṭṭaka* on the Moon's arcsecond remainder.
 
 ## 18.82
 
 ### Meaning
 
-When is the square of the *avama*-remainder multiplied by twelve, added to one hundred or diminished by three, a square? Doing this within a year, one is a mathematician.
+He who makes twelve times the square of the *avama* remainder increased by one hundred (`12x² + 100 = y²`) or diminished by three (`12x² − 3 = y²`) a square within a year is a master calculator.
 
 ### Explanation
 
-*Vargaprakṛti* problems: $12 x^2 + 100 = y^2$ and $12 x^2 - 3 = y^2$.
+Applies *vargaprakṛti* with `D = 12 = 2² · 3` and `k = 100 = 10²` or `k = −3` to the *avama* remainder.
 
 ## 18.83
 
 ### Meaning
 
-When is the Sun's minute-remainder on Wednesday, increased and diminished by Jupiter's second-remainder on Thursday, a square, and their product plus one a square? Doing this within a year, one is a mathematician.
+He who makes the Sun's arcminute remainder on Wednesday, increased and diminished by Jupiter's arcsecond remainder on Thursday, squares, and their product plus one a square (`x + y = □, x − y = □, xy + 1 = □`), within a year is a master calculator.
 
 ### Explanation
 
-A simultaneous square problem (18.72): find $x, y$ such that $x + y$, $x - y$, and $xy + 1$ are all squares, tied to planetary remainders.
+Applies the simultaneous triple-square rule of 18.72 to solar and Jovian remainders on Wednesday and Thursday.
 
 ## 18.84
 
 ### Meaning
 
-When is the second-remainder (of the Sun) on Wednesday, added to ninety-three and diminished by sixty-seven, a square? Doing this within a year, one is a mathematician.
+He who makes the Sun's arcsecond remainder on Wednesday, when increased by ninety-three (`x + 93 = u²`) and diminished by sixty-seven (`x − 67 = v²`), both squares within a year is a master calculator.
 
 ### Explanation
 
-Double-square problem (18.73): $x + 93 = u^2$ and $x - 67 = v^2$. Since $93 + 67 = 160 = 2 \cdot 80$, factoring gives $u = 41, v = 39$ (or other factor pairs of 160), yielding $x = 1588$.
+Applies 18.73 (`a = 67, b = 93` → `a + b = 160`) to determine the solar arcsecond remainder (`x = 76` for `m = 10`, etc.) and solves for Wednesday via *kuṭṭaka*.
 
 ## 18.85
 
 ### Meaning
 
-When is the Sun's minute-remainder on Wednesday, added to twelve and to sixty-three, or diminished by sixty and by eight, a square? Doing this within a year, one is a mathematician.
+He who makes the Sun's arcminute remainder on Wednesday, increased by twelve and by sixty-three (`x + 12 = u², x + 63 = v²`), or diminished by sixty and by eight (`x − 60 = u², x − 8 = v²`), squares within a year is a master calculator.
 
 ### Explanation
 
-Double-square problems (18.74): $x + 12 = u^2, x + 63 = v^2$, and $x - 60 = u'^2, x - 8 = v'^2$.
+Applies 18.74 to double-addition and double-subtraction square conditions on the solar arcminute remainder.
 
 ## 18.86
 
 ### Meaning
 
-From the Moon's second-remainder, (finding) the Sun's minute-remainder or degree-remainder, or a desired mean longitude—doing this within a year, one is a mathematician.
+He who determines the Sun's arcsecond or degree remainder, or any desired mean planet, from the Moon's arcsecond remainder within a year, is a master calculator.
 
 ### Explanation
 
-Multi-planet *kuṭṭaka* problem: recovering the *ahargaṇa* from the Moon's arcsecond remainder and computing the Sun's minute or degree remainder.
+Poses inter-planetary *kuṭṭaka* conversion from one planet's remainder directly to another planet's remainder or longitude.
 
 ## 18.87
 
 ### Meaning
 
-From Jupiter's second-remainder, (finding) Mars; the Moon from Mars's minute-remainder; the Sun from the Moon's degree-remainder—doing this within a year, one is a mathematician.
+He who determines Mars from Jupiter's arcsecond remainder, the Moon from Mars's arcminute remainder, and the Sun from the Moon's degree remainder within a year, is a master calculator.
 
 ### Explanation
 
-Further cross-planet *kuṭṭaka* problems linking Jupiter, Mars, Moon, and Sun.
+Gives concrete examples of cross-planet remainder recovery (`Jupiter → Mars`, `Mars → Moon`, `Moon → Sun`).
 
 ## 18.88
 
 ### Meaning
 
-From a desired planet's desired remainder, the *dyugaṇa* is increased by the divisor-days multiplied by the reduced-divisor factor; from this comes another planet's desired remainder.
+From the *ahargaṇa* obtained from a desired planet's desired remainder—increased by multiples of the reduced (*nirapavarta*) divisor days—another planet's desired remainder or desired position is obtained.
 
 ### Explanation
 
-This gives the general procedure for cross-planet problems: solve for *ahargaṇa* from one planet's remainder via *kuṭṭaka*, and advance by multiples of its period until the second planet's condition is met.
+Explains 18.86–18.87: first solve for *ahargaṇa* `K` from the given planet's remainder via *kuṭṭaka*, then compute the second planet's remainder or longitude at `K`.
 
 ## 18.89
 
 ### Meaning
 
-The reduced divisors of the two planets are inverted; from the *dyugaṇa* of the two planets, they are multiplied by the quotients of their division by their reduced divisors.
+Because the reduced divisors (`niśchedabhāgahāra`) of two planets are mutually inverted [or coprime] relative to the *ahargaṇa* of two planets, dividing by the reduced divisor and multiplying by the quotient—
 
 ### Explanation
 
-A simultaneous *kuṭṭaka* method for two planets' remainders using their reduced civil-day divisors.
+Begins the direct two-planet remainder conversion without explicitly passing through the *ahargaṇa* (continued in 18.90).
 
 ## 18.90
 
 ### Meaning
 
-The reduced divisors are inverted, and again from that added to it; in the remainder from the *dyugaṇa* thus, for three or more planets as before on a desired day.
+—combining the inverted reduced divisors, from that comes the remainder of the *ahargaṇa* in this way for three or more planets on a desired day as before.
 
 ### Explanation
 
-Extending the two-planet method of 18.89 iteratively to three or more planets.
+Generalizes cross-planet remainder conversion to three or more planets on a given weekday.
 
 ## 18.91
 
 ### Meaning
 
-(Finding) the *dyugaṇa* from the *avama*-remainder, or the mean or true Sun and Moon, or thus the *tithi* or a planet—doing this within a year, one is a mathematician.
+He who derives the *ahargaṇa* from the *avama* remainder, or the mean or true Sun and Moon, or a *tithi* or planet in this way within a year, is a master calculator.
 
 ### Explanation
 
-Challenge verse: recovering *ahargaṇa*, solar/lunar longitudes, and *tithi* from the *avama*-remainder alone.
+Poses full recovery of *ahargaṇa*, luminaries, and *tithi* directly from an *avama* remainder (answered in 18.92–18.95).
 
 ## 18.92
 
 ### Meaning
 
-One day's *avama*-remainder, multiplied by what number and diminished by one solar-lunar revolution, is divisible by the terrestrial days? Minus one, in lunar days: this is its statement.
+By what multiplier will the *avama* remainder for one day, after subtraction of a unit or of the revolution count of the Sun or Moon, divide out evenly by the civil days? For lunar days the subtraction is one. The rule follows.
 
 ### Explanation
 
-Brahmagupta sets up the *kuṭṭaka* for finding *ahargaṇa* from a single day's *avama*-remainder using the *kalpa* constants of *avama* days and terrestrial days.
+The *avama* count measures the excess of lunar days over civil days. Brahmagupta looks for multipliers that give a prescribed remainder after division. The next verses give the numbers for the civil day, the Sun and the lunar day.
 
 ## 18.93
 
 ### Meaning
 
-From the *avama*-remainder multiplied by 108,455 (*iṣu-śara-kṛta-aṣṭa-digbhiḥ*) and divided by 3,506,481 (*rūpa-aṣṭa-veda-rasa-śūnya-śara-guṇaiḥ*), the remainder is the *dinagaṇa* (*ahargaṇa*).
+Multiply the *avama* remainder by 108,455 and divide by 3,506,481. What is left over is the count of civil days.
 
 ### Explanation
 
-Using the *bhūtasaṃkhyā* word-numeral system (read right-to-left), Brahmagupta gives the explicit *kuṭṭaka* constants for his *Brāhmasphuṭasiddhānta* *kalpa* parameters: multiplying the *avama*-remainder by $108455$ and reducing modulo $3506481$ directly yields the *ahargaṇa*.
+In the first group the two words for arrow each give five, followed by four, eight and ten from the units place. The second group begins with one, eight and four. As a check, the difference between the lunar and civil day counts in 18.95 and this verse is 55,739. Multiplying that difference by 108,455 and dividing by 3,506,481 leaves one.
 
 ## 18.94
 
 ### Meaning
 
-From the desired *avama*-remainder multiplied by 3,249,624 (*jina-rasa-go-abdhi-rada*) and divided by 3,506,481 (*śaśi-vasu-kṛta-rasa-kha-bhūta-rāma*), whatever is the remainder is the Sun's revolution-remainder.
+Multiply the given *avama* remainder by 3,249,624 and divide by 3,506,481. The remainder gives the residue of the Sun’s revolutions.
 
 ### Explanation
 
-Similarly, multiplying the *avama*-remainder by $3249624$ and reducing modulo $3506481$ directly gives the Sun's revolution-remainder without intermediate steps.
+The middle of *jinarasagvabdhirada* is compressed. The reading 3,249,624 can be checked from the preceding rule. On the same reduced scale there are 9,600 solar revolutions to 3,506,481 civil days. The product of 108,455 and 9,600 leaves 3,249,624 on division by 3,506,481.
 
 ## 18.95
 
 ### Meaning
 
-From the *avama*-remainder multiplied by 110,179 (*gvagendukheśa*) and divided by 3,562,220 (*nakha-pakṣa-yama-rasa-iṣu-guṇaiḥ*), the remainder is the *tithis*; from the *avama*-remainder, the *vikalās* (seconds).
+Multiply the *avama* remainder by 110,179 and divide by 3,562,220. The remainder gives the lunar days. From the *avama* remainder also obtain the seconds of arc.
 
 ### Explanation
 
-Multiplying the *avama*-remainder by $110179$ and reducing modulo $3562220$ gives the elapsed *tithis* and fractional *avama* seconds.
+The initial compound *gvagendukheśa* is difficult to separate. Its value can be checked using the condition in 18.92. The divisor begins with *nakha* (twenty), *pakṣa* (two) and *yama* (two) from the units end. Of the 3,562,220 lunar days, 55,739 are in excess of the civil count. The product of 55,739 and 110,179 leaves one when divided by 3,562,220.
 
 ## 18.96
 
 ### Meaning
 
-Having seen the sum of degrees, minutes, and seconds (or of two remainders) and the difference of seconds, what are the two remainders? The sum placed twice, increased and diminished by the difference and divided by two, are the two remainders.
+Having observed the sum (`S`) and difference (`D`) of the remainders of degrees, arcminutes, or arcseconds, the sum set in two places, increased and diminished by the difference and divided by two, gives the two remainders.
 
 ### Explanation
 
-Recovering two remainders $r_1, r_2$ from their sum $S$ and difference $D$ via *saṅkramaṇa*: $r_1 = (S+D)/2$, $r_2 = (S-D)/2$.
+Applies *saṅkramaṇa* (`(S ± D)/2`) to recover two planetary remainders from their sum and difference, from which *ahargaṇa* follows by *kuṭṭaka*.
 
 ## 18.97
 
 ### Meaning
 
-In the first, the difference of their squares and their difference: (the difference of squares) divided by their difference, increased and diminished by their difference (and halved) gives the two remainders; from them, the *dyugaṇa*.
+In the first [sum of squares / difference of squares], the difference of squares (`A`) divided by the difference (`D`), increased and diminished by that difference (`D`) and divided by two, gives the two remainders, and thence the *ahargaṇa*.
 
 ### Explanation
 
-Recovering $r_1, r_2$ from $r_1^2 - r_2^2$ and $r_1 - r_2$ via *viṣamakarma* (18.36), and then finding *ahargaṇa* by *kuṭṭaka*.
+Applies *viṣamakarma* (`((A/D) ± D)/2`) to recover two remainders from `r_1² − r_2² = A` and `r_1 − r_2 = D`.
 
 ## 18.98
 
 ### Meaning
 
-Having subtracted the square of the sum from twice the sum of the squares, whatever is the square root of the remainder, the sum increased and diminished by that and halved gives the two desired remainders separately.
+Subtract the square of the sum (`S²`) from twice the sum of the squares (`2(r_1² + r_2²)`), take the square root (`D`), and add and subtract it from the sum (`S`) and divide by two: this gives the two desired remainders separately.
 
 ### Explanation
 
-Given $r_1 + r_2 = S$ and $r_1^2 + r_2^2 = Q$, Brahmagupta uses the identity $(r_1 - r_2)^2 = 2Q - S^2$ to find $r_1 - r_2 = \sqrt{2Q - S^2}$, and then applies *saṅkramaṇa*: $r_{1,2} = \frac{S \pm \sqrt{2Q - S^2}}{2}$.
+Uses the algebraic identity `2(r_1² + r_2²) − (r_1 + r_2)² = (r_1 − r_2)²` to recover `D = |r_1 − r_2|` and thence `r_1, r_2 = (S ± D)/2`.
 
 ## 18.99
 
 ### Meaning
 
-From the product of the remainders multiplied by four (*dvi-kṛti*) and added to the square of the difference of the remainders, the square root, diminished and increased by the difference of the remainders and halved, gives the two desired remainders separately.
+Add four times the product of the remainders (`4 r_1 r_2`) to the square of the difference of the remainders (`(r_1 − r_2)²`), take the square root (`S`), and add and subtract the difference and divide by two: this gives the two desired remainders separately.
 
 ### Explanation
 
-Given $r_1 r_2 = P$ and $r_1 - r_2 = D$, Brahmagupta uses $(r_1 + r_2)^2 = 4P + D^2$ to find $r_1 + r_2 = \sqrt{4P + D^2}$, and then applies *saṅkramaṇa*: $r_{1,2} = \frac{\sqrt{4P + D^2} \pm D}{2}$.
+Uses the identity `(r_1 − r_2)² + 4 r_1 r_2 = (r_1 + r_2)²` to recover `S = r_1 + r_2` and thence `r_1, r_2 = (S ± D)/2`.
 
 ## 18.100
 
 ### Meaning
 
-These problems are merely a sample (*hṛnmātram*); one may make thousands of other problems, and one should solve problems given by others by the methods stated here.
+These problems are merely representative samples (*hṛnmātra*); one may construct thousands of other problems, and solve problems posed by others using the methods declared here.
 
 ### Explanation
 
-Brahmagupta notes that the worked problems in this chapter are illustrative examples; the general algebraic rules enable a mathematician to formulate and solve countless further problems.
+Notes that the specific *kuṭṭaka*, quadratic, and *vargaprakṛti* problems in this chapter serve as templates for arbitrarily many further problems.
 
 ## 18.101
 
 ### Meaning
 
-In an assembly of men, he destroys the brilliance of astrologers/astronomers (*daivavidām*) just as the Sun destroys the stars, merely by reciting the *kuṭṭākāra* problems—how much more so by (knowing) the rules (*sūtrais*)!
+In an assembly of learned astronomers (*daivavid*), one destroys the brilliance of ordinary calculators—just as the Sun eclipses the stars—even by reciting these *kuṭṭākāra* problems, let alone hundreds more!
 
 ### Explanation
 
-A proud concluding boast on the power of the *kuṭṭaka* and algebraic methods: even reciting these problems outshines ordinary astronomers, let alone mastering the underlying rules.
+Celebrates the prestige of *kuṭṭākāra* and *vargaprakṛti* challenges in public mathematical disputations among Indian astronomers.
 
 ## 18.102
 
 ### Meaning
 
-These problems are recited rule by rule in the *sūtras* together with illustrations; and with one hundred and three *āryās*, this is the eighteenth chapter on *kuṭṭaka*.
+These problems have been recited with illustrative examples for each rule; thus ends the eighteenth chapter, *Kuṭṭa* (*Kuṭṭakādhyāya*), in one hundred and three *āryā* verses.
 
 ### Explanation
 
-The closing colophon notes that each rule (*sūtra*) is accompanied by illustrative problems (*uddeśaka*) and gives the traditional verse count as 103 *āryās* (numbered 102 in Sudhākara Dvivedin's 1902 edition and GRETIL due to one verse being bracketed/combined).
+The colophon concludes Chapter 18; while the verse counts 103 *āryā* verses, the printed edition preserves 102 verses (18.1–18.102).
 
 ## Sources
 
-1. Brahmagupta, *Brāhmasphuṭasiddhānta*, edited with commentary (*Vāsanā*) by Sudhākara Dvivedin (Benares: Medical Hall Press, 1902), Chapter 18 (https://archive.org/details/in.ernet.dli.2015.405976).
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

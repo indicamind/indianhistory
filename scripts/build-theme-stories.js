@@ -23,7 +23,7 @@ function writeThemeStories(root, output, articles, copy = {}, language = 'en') {
   const approved = readSources(root, 'theme');
   const released = {}, previews = {};
   for (const source of approved) {
-    const ready = releaseStatus(root, source).ready;
+    const ready = language === 'en' || releaseStatus(root, source).ready;
     const local = language === 'en' ? source : readTranslation(root, source, language);
     if (!local || (language !== 'en' && translationProblems(source, local).length)) continue;
     const slug = source.data.themeStoryFor;

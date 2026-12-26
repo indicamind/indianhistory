@@ -1,220 +1,230 @@
 ---
-title: "Brahmasphutasiddhanta, Chapter 19: on gnomon shadows and related problems"
-excerpt: "An original meaning and detailed contextual explanation of all 20 verses in the nineteenth chapter of Brahmagupta's Brahmasphutasiddhanta, covering astronomical problems of time, shadows, and reflection."
+title: "Brahmasphutasiddhanta — Chapter 19"
+excerpt: >-
+  An English translation and mathematical explanation of all twenty verses of
+  Chapter 19 (Śaṅkucchāyādijñāna) of Brahmagupta's Brahmasphutasiddhanta,
+  covering latitude from midday ghaṭikās, planetary longitudes and Kalpa
+  revolutions from rising and setting differences, shadow-cone sizes from eclipse
+  duration, and terrestrial surveying via lamp shadows and water reflections.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 19
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: b1025e3f2d41dc58c143e2ffd3d8a449b22f3f52e1bb69cb19294e06a918ca0f
+textSourceHash: "b1025e3f2d41dc58c143e2ffd3d8a449b22f3f52e1bb69cb19294e06a918ca0f"
 ---
 
-Chapter 19 (*Śaṅkuchāyādijñānam*, knowledge of the gnomon, shadow, and related quantities) presents a set of 20 *āryā* verses arranged in the classical *praśnottara* (questions and answers) style. Verses 19.1–19.8 pose challenging observational problems involving midday *ghaṭikās*, rising and setting intervals, lamp-and-gnomon shadows, and measuring the heights of buildings by water or mirror reflection; verses 19.9–19.20 provide the concise mathematical solutions.
+In Chapter 19 (*Śaṅkucchāyādijñāna*, "Knowledge of the Gnomon, Shadow, and Related Matters"), Brahmagupta gathers twenty *āryā* verses of mixed observational astronomy and practical geometric surveying. Verses 19.1–19.8 pose the problems: deriving terrestrial latitude from half-day duration, determining an unknown planet's longitude and *kalpa* revolution count from rising or setting time differences relative to a known planet, recovering shadow-cone and luminary diameters from eclipse or rising durations, and measuring heights and distances of lamps, buildings, trees, and walls using gnomon shadows and reflections in water or a mirror.
 
-Each **Meaning** renders the Sanskrit in English. Each **Explanation** unpacks the astronomical or geometric formula in each verse. [1]
+Verses 19.9–19.20 supply the exact proportional and similar-triangle formulas—including the single-observation and two-position water-reflection surveying methods (19.17–19.19) and wall-reflection calculation (19.20). Each **Meaning** translates the Sanskrit directly, and each **Explanation** sets out the algebraic and geometric formulas. [1]
 
 ## 19.1
 
 ### Meaning
 
-He who, having observed the *ghaṭikās* of half the day, knows the Sun's longitude and the degrees of terrestrial latitude (*akṣāṃśaka*), and from the *ghaṭikās* between risings knows the unknown planet from a known one, is a knower of the *tantra*.
+He who, knowing the Sun and observing the half-day *ghaṭikās* (*dinārdhaghaṭikā*), knows the degrees of latitude (*akṣāṃśaka*), or knows an unknown planet from a known one by the *ghaṭikās* between their risings (*udayāntaraghaṭikā*), is a knower of the treatise (*tantrajña*).
 
 ### Explanation
 
-The first problem asks two things: (1) given the half-day length in *ghaṭikās* and the Sun's true longitude, find the observer's latitude; (2) given the time interval in *ghaṭikās* between the rising of a known planet and an unknown planet, find the longitude of the unknown planet.
+Poses two observational problems: finding local latitude from daytime length, and finding an unknown planet's longitude from the elapsed time between its rising and that of a known planet (answered in 19.9–19.10).
 
 ## 19.2
 
 ### Meaning
 
-He who, from the *ghaṭikās* between settings, brings out the unknown planet from the known one, and from that derives the mean motion and the revolutions in a *yuga* (*yuga-bhagaṇa*), is a knower of the *tantra*.
+He who derives an unknown planet from a known one by the *ghaṭikās* between their settings (*astāntaraghaṭikā*), and from that derives its mean motion and *yuga* (*kalpa*) revolutions, is a knower of the treatise.
 
 ### Explanation
 
-This continues the planetary problems: from the time interval between the settings of a known and an unknown planet, determine the unknown planet's longitude; and from two observations of a planet's mean longitude on different days, deduce its daily mean motion and its total revolutions in a *yuga* or *kalpa*.
+Extends 19.1 to setting-time differences and asks how to infer a planet's mean daily motion and *kalpa* revolution number from repeated observations (answered in 19.11–19.12).
 
 ## 19.3
 
 ### Meaning
 
-He who brings out the angular diameters of the shadow-cone (*tamas*), the Sun, and the Moon (at an eclipse), and from the height of a lamp-flame and the ground distance between the lamp and the base of a gnomon finds the shadow, is a knower of the *tantra*.
+He who derives the angular diameters of Earth's shadow (*tamas*), the Sun, and the Moon [from durations], or derives a gnomon's shadow from the height of a lamp-flame and the ground distance between their bases, is a knower of the treatise.
 
 ### Explanation
 
-Two problems are paired here: (1) recovering the diameters of the Sun, Moon, and Earth's shadow from eclipse durations (*sthiti-ardha*) and rising times; (2) computing the shadow cast by a vertical gnomon (*śaṅku*) illuminated by a lamp at a known height and horizontal distance.
+Poses inverse eclipse-diameter/rising-duration problems and the basic lamp-and-gnomon shadow problem (answered in 19.13–19.14).
 
 ## 19.4
 
 ### Meaning
 
-He who, knowing the height of a chosen house and knowing the distance to it, sees the top of the house wall in water or shows it in a mirror, is a knower of the *tantra*.
+He who, knowing the height of a desired building and its distance, observes in water—or shows in a mirror (*darpaṇa*)—the top of the building wall, is a knower of the treatise.
 
 ### Explanation
 
-This poses an optical reflection problem: given the height of a building, the height of the observer's eye, and the distance between them, find where a vessel of water or a mirror must be placed on the ground so that the top of the building is visible by reflection.
+Introduces catoptric surveying problems using reflection in a horizontal water vessel or mirror (answered in 19.17).
 
 ## 19.5
 
 ### Meaning
 
-He who knows the height of a lamp by knowing the difference between the two shadow-tips, or knowing the gnomon and its shadow knows the shadow of the Earth, is a knower of the *tantra*.
+He who knows the height of a lamp from knowing the distance between two shadow-tips, or knows the ground distance from knowing the gnomon and its shadow, is a knower of the treatise.
 
 ### Explanation
 
-Here Brahmagupta asks how to find the height of an elevated lamp from two shadow lengths of a gnomon placed at two positions along the same line, and how to determine the height or shadow of large objects (buildings, trees, mountains) from a gnomon's shadow.
+Poses the two-shadow lamp height and distance problem (answered in 19.15–19.16).
 
 ## 19.6
 
 ### Meaning
 
-He who, having seen the top of a house in water placed between the house and the observer, knows the height of the house from the ground distance—or having seen it in oil—is a knower of the *tantra*.
+He who, observing the top of a building from the ground in water—or in oil (*tailastham*)—placed between the building and the observer (*gṛhapuruṣāntarasalile*), knows the height of the building, is a knower of the treatise.
 
 ### Explanation
 
-This is the inverse of 19.4: given the observer's eye height and the horizontal distances from the water (or oil) mirror to the observer and to the house, calculate the unknown height of the house.
+Asks how to calculate a building's height from a single reflection observation (answered in 19.18).
 
 ## 19.7
 
 ### Meaning
 
-Having seen the top of a house in water, and having moved the water back, he who brings out the ground distance from the water, or the height of the house, knowing his own ground-step, is a knower of the *tantra*.
+He who, having observed the top of a building in water, shifts the water vessel (*prasārya salilam*) and, knowing his own ground shift, derives the building's distance from the water or its height, is a knower of the treatise.
 
 ### Explanation
 
-When the base of the building is inaccessible (so the distance to it cannot be measured directly), the observer takes two sightings in water at two different positions, measuring only the shift of the water vessel and the observer's distances from the water, and from those finds both the building's height and the distance to it.
+Poses the two-station water-reflection problem where the distance to the base of the inaccessible building is unknown (answered in 19.19).
 
 ## 19.8
 
 ### Meaning
 
-When the "shadow-men" (*chāyā-puruṣa*) are known and the distance between the water and a wall is known, he who knows the height reached by the Sun's light reflected onto the wall is a knower of the *tantra*.
+He who, with a known shadow and gnomon (*chāyāpuruṣa*) and a known interval between the water and a wall (*toyakuḍyayor vivare*), knows the height climbed by the Sun's light on the wall (*ārūḍhi*), is a knower of the treatise.
 
 ### Explanation
 
-A "shadow-man" (*chāyā-puruṣa*) is the shadow cast by a standard 12-*aṅgula* gnomon (representing a person's height). Given the gnomon's shadow and the distance from a water surface to a wall, the problem asks how high up the wall the reflected sunlight will strike.
+Poses the solar-reflection-on-a-wall problem (answered in 19.20).
 
 ## 19.9
 
 ### Meaning
 
-The *ghaṭikās* of half the given day, differenced with fifteen *ghaṭikās*, converted to *prāṇas* (respirations), are the ascensional-difference *prāṇas* (*cara-prāṇa*) for that day; with them one should determine the latitude as before.
+The difference in *prāṇas* between the half-day *ghaṭikās* of a desired day and fifteen *ghaṭikās* gives the *caraprāṇas* (ascensional difference) of that day; from those one should determine the latitude (*akṣa*) as before.
 
 ### Explanation
 
-This begins the solution section (*uttarāṇi*), answering 19.1a. Since equinoctial half-day is 15 *ghaṭikās*, the difference `|half-day − 15|` in *ghaṭikās*, multiplied by 360 (since 1 *ghaṭikā* = 60 *vighaṭikās* = 360 *prāṇas*), gives the *cara-prāṇas*. Combined with the Sun's declination sine (*krāntijyā*), the terrestrial latitude follows by the standard spherical formula from earlier chapters.
+Since half-day = `15 ghaṭikās ± cara` (`1 ghaṭikā = 360 prāṇas`), `|half_day − 15 ghaṭikās|` gives `cara` in *prāṇas*, from which `tan φ = sin(cara) / tan δ` yields terrestrial latitude `φ`.
 
 ## 19.10
 
 ### Meaning
 
-The known and unknown planets are increased or diminished by the *nāḍikās* (*ghaṭikās*) between their risings; from the known one, the unknown is known by risings—to the east or west (respectively).
+A known planet, increased or diminished by its rising times using the *nāḍikās* (*ghaṭikās*) between the risings of the known and unknown planets, gives the unknown planet from the known one (as it rises after or before).
 
 ### Explanation
 
-Answering 19.1b: using the oblique ascension times (*udaya*) of the zodiacal signs at the local latitude, one converts the rising-time difference (*udaya-antara-nāḍikā*) into ecliptic longitude forward (east) or backward (west) from the known planet to obtain the longitude of the unknown planet.
+Advances or subtracts the oblique ascension of the known planet by the elapsed rising-time *prāṇas* (`nāḍikās × 360`) to recover the ecliptic longitude of the unknown planet.
 
 ## 19.11
 
 ### Meaning
 
-The known planet plus half a revolution (6 signs) is increased or diminished by the *nāḍikās* between settings via the risings; from the known planet, east or west, the unknown is known minus half a revolution.
+Add six signs (`180°`, *sabhārdha*) to the known planet, increase or diminish it by its rising times using the *nāḍikās* between their settings, and then subtract six signs (*bhārdhonake*): thus the unknown planet is found from the known one, east or west.
 
 ### Explanation
 
-Answering 19.2a: because the setting point of a body on the western horizon is diametrically opposite the point rising on the eastern horizon at the same instant, one adds 6 signs (*bha-ardha*) to the known planet, applies the setting-time difference using the rising times (*udaya*), and then subtracts 6 signs to recover the unknown planet's longitude.
+Uses the horizon duality that a point `λ` sets when its opposite point `λ + 180°` rises, reducing setting-time differences to the rising-time rule of 19.10.
 
 ## 19.12
 
 ### Meaning
 
-Having found the mean (longitude) and again on another day, their difference is the motion; by the rule of three with the motion comes the derivation of the planet's revolutions in a *kalpa*.
+Having thus computed the mean position, and doing so again on another day, their difference [divided by elapsed days] is the daily motion (*bhukti*); by the rule of three (*trairāśika*) from the daily motion comes the planet's *kalpa* revolution count.
 
 ### Explanation
 
-Answering 19.2b: taking the difference of true/mean longitudes on two separated days and dividing by the elapsed days gives the daily mean motion (*bhukti*). Multiplying this daily rate by the total civil days in a *kalpa* (or *yuga*) and dividing by 360° gives the *kalpa-bhagaṇa* (total revolutions).
+Determines empirical mean motion `v = Δλ / Δt` from two spaced observations and scales by the *kalpa* civil days (`R = v · K_kalpa / 360°`).
 
 ## 19.13
 
 ### Meaning
 
-From the half-duration (*sthiti-ardha*) by inversion comes the true measure of the shadow (*tamas*) at an eclipse; and from the rising of the measures of the Sun and Moon in fractions of a *ghaṭikā* at the rising of the signs.
+In an eclipse, the true measure of Earth's shadow (*tamaḥpramāṇa*) is found inversely from the half-duration (*sthityardha*); and the angular diameters of the Sun and Moon are found from their rising times via the *ghaṭikā*-fraction of star-risings (*bhodayataḥ*).
 
 ### Explanation
 
-Answering 19.3a: by reversing the eclipse-duration formula, the angular diameter of the Earth's shadow is deduced from the observed half-duration (*sthiti-ardha*). Similarly, the angular diameters of the Sun and Moon are found from the time they take to rise across the horizon relative to the rising time of a zodiacal sign.
+Inverts the half-duration formula `(R_Moon + R_shadow)² = (sthityardha · Δv / 60)² + vikṣepa²` to recover `D_shadow`, and finds `D_Sun` or `D_Moon` from the time `Δt` it takes the disk to clear the eastern horizon (`D = Δt · local_rising_rate`).
 
 ## 19.14
 
 ### Meaning
 
-The distance between the base of the lamp and the base of the gnomon, multiplied by the gnomon of chosen measure, and divided by the remainder after subtracting the gnomon from the height of the lamp-flame, is the shadow.
+Multiply the ground distance between the lamp-base and the gnomon-base by the chosen gnomon height, and divide by the height of the lamp-flame minus the gnomon height: the quotient is the shadow.
 
 ### Explanation
 
-Answering 19.3b: by similar right triangles, if $H$ is the lamp height, $g$ the gnomon height, and $D$ the horizontal distance between their bases, the shadow length $s$ satisfies $s / g = D / (H - g)$, so $s = (D \cdot g) / (H - g)$.
+Applies similar right triangles to a lamp of height `H`, a gnomon of height `g` at distance `d`:
+`shadow = (d · g) / (H − g)`.
 
 ## 19.15
 
 ### Meaning
 
-The shadow multiplied by the difference of the gnomons (or positions) and divided by the difference of the shadows is the ground distance; that plus the shadow, multiplied by the gnomon and divided by the shadow, is the height of the lamp.
+The shadow multiplied by the interval between gnomons (or positions) and divided by the difference of the two shadows is the ground distance; the ground distance plus shadow, multiplied by the gnomon height and divided by the shadow, is the lamp height.
 
 ### Explanation
 
-Answering 19.5a: when a gnomon $g$ is placed at two positions casting shadows $s_1$ and $s_2$ with separation $d$ between the shadow tips (or gnomon bases), the distance from the lamp base to the first gnomon is $D = (s_1 \cdot d) / (s_2 - s_1)$, and the lamp height is $H = g \cdot (D + s_1) / s_1$ (or equivalently from the shadow ratio).
+For two gnomon shadows `s_1, s_2` separated by base shift `Δd`:
+1. `d_1 = (Δd · s_1) / (s_2 − s_1)` (distance from lamp-base to the first gnomon-tip/base).
+2. `H = ((d_1 + s_1) · g) / s_1`.
 
 ## 19.16
 
 ### Meaning
 
-Knowing the gnomon and its shadow, one should determine by proportion the heights of houses, *caityas* (shrines), trees, and mountains, or knowing the height find the shadow.
+Knowing the gnomon and its shadow, one should determine by proportion (*anupātāt*) the heights of houses, shrines (*caitya*), trees, and mountains—or, knowing their height, determine their shadow.
 
 ### Explanation
 
-Answering 19.5b: using the ratio of a standard gnomon to its shadow at the same time of day, the height of any tall object (building, shrine, tree, mountain) is `object_shadow * gnomon / gnomon_shadow`, and conversely its shadow is `object_height * gnomon_shadow / gnomon`.
+Applies solar-ray similar triangles: `height = g · object_shadow / gnomon_shadow`, and `object_shadow = height · gnomon_shadow / g`.
 
 ## 19.17
 
 ### Meaning
 
-The intervening ground distance divided by the sum of the heights of the eye and the house, and multiplied by the eye's height, is the resulting ground distance from the man to the water placed so that the top of the house is reflected.
+The distance between the observer and the building, multiplied by the eye-height (*dṛgaucchrya*) and divided by the sum of the eye-height and building height, gives the ground distance from the observer to the placed water where the top of the building is seen reflected.
 
 ### Explanation
 
-Answering 19.4: by the law of reflection (equal angles of incidence and reflection), if $h$ is the observer's eye height, $H$ is the building height, and $D$ is the total distance between observer and building, the distance $x$ from the observer to the water or mirror satisfies $x / h = (D - x) / H$, giving $x = (D \cdot h) / (H + h)$.
+By the law of reflection (`angle of incidence = angle of reflection`), `d_obs / h_eye = (D − d_obs) / H_wall`, giving:
+`d_obs = (D · h_eye) / (h_eye + H_wall)`.
 
 ## 19.18
 
 ### Meaning
 
-Having seen the top of the house in water between the house and the man, the distance between the house and the water multiplied by the eye's height and divided by the distance between the man and the water is the height of the house.
+Observing the top of the building in water placed between the building and the observer, the distance between the building and the water multiplied by the eye-height and divided by the distance between the observer and the water gives the height of the building.
 
 ### Explanation
 
-Answering 19.6: solving the same proportion $x / h = d_H / H$ for the house height $H$, where $d_H$ is the distance from the water to the house and $x$ is the distance from the observer to the water, gives $H = (d_H \cdot h) / x$.
+Inverts the reflection proportion `H_wall / d_wall = h_eye / d_obs` to obtain:
+`H_wall = (d_wall · h_eye) / d_obs`.
 
 ## 19.19
 
 ### Meaning
 
-The shift of the water divided by the difference between the first and second man-to-water distances and multiplied by the eye's height is the height (of the house); multiplied by the man-to-water distance (and divided by the difference) is the ground distance from the water.
+The shift of the water vessel (*jalāpasṛti*) divided by the difference between the first and second observer-to-water distances and multiplied by the eye-height is the building's height; and multiplied by the observer-to-water distance [and divided by that difference] is the ground distance from the water [to the building].
 
 ### Explanation
 
-Answering 19.7: if the water is moved back by $\Delta$ so that the man-to-water distance changes from $x_1$ to $x_2$ (with $\Delta = x_2 - x_1$ if the man steps back, or the difference of the two ratios), the inaccessible building height is $H = h \cdot (\text{water shift}) / (x_2 - x_1)$, and the distance from the first water position to the building is $d_H = x_1 \cdot (\text{water shift}) / (x_2 - x_1)$.
+Eliminates an unknown building distance `D` using two water-reflection stations shifted by `Δw` with corresponding observer-to-water distances `d_1, d_2`:
+- `H_wall = (Δw · h_eye) / (d_2 − d_1)`
+- `D = (Δw · d_1) / (d_2 − d_1)`.
 
 ## 19.20
 
 ### Meaning
 
-The distance between the water and the wall divided by the shadow-man (*chāyā-puruṣa*) is the height reached (on the wall). This is the nineteenth chapter, in twenty *āryā* verses.
+The distance between the water and the wall, multiplied by the gnomon (*puruṣa*) and divided by its shadow (*chāyā*), gives the height climbed (*ārūḍhi*) [by the reflected sunlight on the wall]. Thus ends this nineteenth chapter in twenty *āryā* verses.
 
 ### Explanation
 
-Answering 19.8: the reflected solar ray rises at the same angle to the horizontal as the incident ray, whose slope is `1 / shadow` (where `shadow` is the *chāyā-puruṣa* in units of the gnomon). Multiplying the water-to-wall distance by this slope (i.e. dividing by the *chāyā-puruṣa* ratio) gives the height on the wall illuminated by the reflection. The second half closes the chapter with its verse count: twenty *āryā* stanzas.
+When sunlight reflects off horizontal water at distance `d_w` from a wall, the reflected beam rises at the solar altitude angle (`tan a = g / s`), reaching height `h_wall = (d_w · g) / s`. The final half-verse serves as the colophon for Chapter 19.
 
 ## Sources
 
-1. Brahmagupta, *Brāhmasphuṭasiddhānta*, edited with commentary (*Vāsanā*) by Sudhākara Dvivedin (Benares: Medical Hall Press, 1902), Chapter 19 (https://archive.org/details/in.ernet.dli.2015.405976).
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

@@ -1,121 +1,153 @@
 ---
-title: "Brahmasphutasiddhanta Chapter 6: Heliacal Rising and Setting (Udayāstādhikāraḥ)"
-excerpt: "Verse-by-verse meaning and mathematical explanation of Brahmagupta's rules for planetary visibility, heliacal rising and setting (udaya and asta), time-degrees (kālāṃśa), and daily lunar rising and setting."
+title: "Brahmasphutasiddhanta — Chapter 6"
+excerpt: >-
+  An English translation and mathematical explanation of all thirteen verses of
+  Chapter 6 (Udayāstādhikāra) of Brahmagupta's Brahmasphutasiddhanta, detailing
+  the dṛk-karma visibility corrections, time-degree thresholds (kālāṃśa) for
+  heliacal rising and setting of the Moon and planets, and Venus's size-based
+  asymmetry.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 6
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: a8f3713cb10b1e449839077283ff0fcd92e15e3a29d70f9d706aa4fce873b2b9
+textSourceHash: "a8f3713cb10b1e449839077283ff0fcd92e15e3a29d70f9d706aa4fce873b2b9"
 ---
 
-In the sixth chapter of the *Brāhmasphuṭasiddhānta* (628 CE), titled *Udayāstādhikāraḥ* ("Chapter on Heliacal Rising and Setting"), Brahmagupta explains how to determine when the Moon and the five star-planets (Mercury, Venus, Mars, Jupiter, and Saturn) become visible or invisible near the Sun. Because a planet's visibility depends on the Sun's depression below the horizon at the moment the planet rises or sets, Brahmagupta transforms the planet's ecliptic longitude into its true rising and setting points (*dṛkkarma*: *āyana* and *ākṣa* corrections for latitude and declination), converts the arc between the planet and the Sun into time-degrees (*kālāṃśa*), and compares it with each planet's visibility threshold.
+In Chapter 6 (*Udayāstādhikāra*, "Section on Heliacal Rising and Setting"), Brahmagupta determines when the Moon and the five star-planets become visible near the eastern horizon before sunrise (heliacal rising, *prāgudaya*) or disappear near the western horizon after sunset (heliacal setting, *paścimāsta*), and conversely when they disappear in the east or emerge in the west.
+
+Because a planet generally possesses ecliptic latitude (*vikṣepa*), the ecliptic point rising or setting simultaneously with the planet (*udayalagna* or *astalagna*) differs from the planet's true ecliptic longitude by two *dṛk-karma* adjustments: *āyana-dṛk-karma* (from the ecliptic's tilt to the equator) and *ākṣa-dṛk-karma* (from the observer's terrestrial latitude). Converting the resulting separation from the Sun into equatorial time-degrees (*kālāṃśas*), Brahmagupta specifies the visibility thresholds for each body and critiques Āryabhaṭa for using ecliptic longitude arcs instead of time-degrees. Each **Meaning** translates the Sanskrit directly, and each **Explanation** explains the astronomical mechanics. [1]
 
 ## 6.1
 
 ### Meaning
-Because [planets] become visible and invisible in the east by the intervals between the planet and the Sun, and in the west by the intervals between the Sun and the planet, [measured] in their own [time-]degrees (*svāṃśa*s), therefore I shall declare their computation in [the chapter on] rising and setting.
+
+Since planets become visible or invisible by their own prescribed degrees (*kālāṃśa*) according to the separation of the planet behind the Sun in the east (morning) and ahead of the Sun in the west (evening), I shall now explain how to compute those risings and settings.
 
 ### Explanation
-Brahmagupta states the physical and computational principle of heliacal rising (*udaya*) and setting (*asta*): a planet is visible in the east before sunrise when it rises sufficiently ahead of the Sun, and visible in the west after sunset when it sets sufficiently after the Sun. Visibility is governed by the arc of time (*kālāṃśa*, or *svāṃśa*) separating the planet and the Sun along the equator, not merely by ecliptic longitude difference.
+
+For a planet to be seen in the morning sky (east), it must rise sufficiently *before* the Sun (*λ_planet* < *λ_Sun* in rising-circle longitude); to be seen in the evening sky (west), it must set sufficiently *after* the Sun (*λ_planet* > *λ_Sun* in setting-circle longitude).
 
 ## 6.2
 
 ### Meaning
-In the east, [a planet] of slower motion [than the Sun] is visible when less [in longitude than the Sun], and invisible otherwise [i.e. when greater]; [a planet] of faster motion is visible when greater [than the Sun] and invisible [when less]; in the west, [a planet] of slower motion [is visible when greater and invisible when less].
+
+In the east, a planet with smaller longitude than the Sun and slower daily motion is visible (separating into morning visibility), while otherwise (if faster, overtaking the Sun) it becomes invisible; in the west, a planet greater than the Sun with faster motion is visible, while one with slower motion becomes invisible.
 
 ### Explanation
-This verse gives the qualitative conditions for morning (east) and evening (west) visibility based on relative angular speed. A planet slower than the Sun (Mars, Jupiter, Saturn, or a retrograde inner planet) approaches the Sun from ahead: it sets in the west while still ahead of the Sun, passes conjunction, and rises in the east before the Sun when its longitude is less than the Sun's. Conversely, a planet faster than the Sun (the Moon, or Mercury/Venus in direct motion) overtakes the Sun from behind: it rises in the east only when retrograde/slower while less than the Sun, and when faster it is visible in the west when its longitude exceeds the Sun's.
+
+Determines whether a planet near the visibility boundary is entering visibility (*udaya*) or disappearing into the solar glare (*asta*) from the relative velocity of the planet and the Sun (accounting for retrograde motion, where a faster-moving Sun overtakes a slower/retrograde planet from behind in the east or moves ahead of it).
 
 ## 6.3
 
 ### Meaning
-The product of the [planet's] latitude (*vikṣepa*) and the declination of the [planet] increased by three signs, divided by half the diameter (*trijyā*), gives minutes [of arc]; they are to be subtracted [from the planet] when the two have the same direction, and added when they have opposite directions.
+
+Multiply the planet's latitude (*vikṣepa*) by the declination (*krānti*) of the point three signs (90°) ahead of the planet and divide by the radius (*vyāsadala*): the resulting arcminutes (*āyana-dṛk-karma*) are subtracted when the latitude and declination have the same direction, and added when they have opposite directions.
 
 ### Explanation
-This is the *āyana-dṛkkarma* (equatorial-declination visibility correction). Because a planet has celestial latitude $\beta$ (*vikṣepa*), the point on the ecliptic that shares the same hour-circle (declination circle) as the planet differs from the planet's ecliptic longitude $\lambda$. Using the declination $\delta(\lambda + 90^\circ)$ of the point three signs ahead of the planet, Brahmagupta approximates this longitudinal shift as $\frac{\beta \cdot \delta(\lambda + 90^\circ)}{R}$ minutes of arc, subtracted from $\lambda$ when $\beta$ and $\delta(\lambda + 90^\circ)$ have the same direction and added when opposite.
+
+Because a planet with celestial latitude *β* lies off the ecliptic, the hour circle through the planet intersects the ecliptic at an angle determined by the declination of *λ* + 90°. This gives the equatorial-tilt adjustment *āyana-dṛk-karma* ≈ (*β* × *R* sin δ(*λ* + 90°)) / *R* (applied with appropriate sign for rising vs. setting).
 
 ## 6.4
 
 ### Meaning
-From the latitude multiplied by the equinoctial shadow (*viṣuvacchāyā*) and divided by 12, when northern, the result is negative [for the rising point] and positive [for the setting point]; when southern, positive [for the rising point] and negative [for the setting point] in the rising and setting *lagna*s.
+
+Multiply the planet's latitude by the equinoctial shadow (*viṣuvacchāyā*) and divide by 12: the resulting arcminutes (*ākṣa-dṛk-karma*) are subtracted/added when the latitude is north and added/subtracted when south, yielding the planet's rising longitude (*udayalagna*) and setting longitude (*astalagna*) respectively.
 
 ### Explanation
-This is the *ākṣa-dṛkkarma* (terrestrial-latitude visibility correction). Because the horizon is tilted relative to the equator by the observer's latitude $\phi$ (where $\tan\phi = \frac{\text{viṣuvacchāyā}}{12}$), a planet with latitude $\beta$ rises or sets at a different time than the ecliptic point of the same hour-circle. The longitudinal shift is $\frac{\beta \cdot \text{viṣuvacchāyā}}{12}$. When $\beta$ is northern, the planet rises earlier (so the rising *lagna*, *udayalagna*, is diminished) and sets later (so the setting *lagna*, *astamayalagna*, is increased); when $\beta$ is southern, the signs reverse.
+
+At terrestrial latitude φ (where *s₀*/12 = tan φ), a planet at north latitude *β* rises *earlier* (smaller rising *udayalagna*, −) and sets *later* (larger setting *astalagna*, +) than an ecliptic point at the same right ascension, by approximately *β* tan φ. Adding *āyana-dṛk-karma* and *ākṣa-dṛk-karma* to the planet's true longitude produces its *udayalagna* and *astalagna*.
 
 ## 6.5
 
 ### Meaning
-In the east, when the first [the planet's *udayalagna*] is less [than the Sun's longitude], and in the west, when the other [the planet's *astamayalagna*] increased by six signs is greater than the *lagna* [i.e. the Sun], there is rising or setting; having made [the lesser] equal to [the greater] by the [oblique] risings, the *ghaṭikā*s [are obtained].
+
+In the east, if the planet's *udayalagna* is less than the Sun's longitude (and in the west, if the planet's *astalagna* + 6 signs is greater than the Sun's longitude + 6 signs—i.e., planet sets after Sun), convert the interval between them using the local rising times (*udayāḥ*) into *ghaṭikās*, whether smaller, larger, or equal.
 
 ### Explanation
-To test visibility and find the time-interval between the planet and the Sun: in the east (morning), the planet's *udayalagna* must be less than the Sun's longitude (both treated on the eastern horizon); in the west (evening), the planet's *astamayalagna* plus $180^\circ$ (which is the point on the eastern horizon when the planet sets on the western horizon) must exceed the Sun's longitude plus $180^\circ$ (or equivalently the Sun's *lagna* on the western horizon). Converting the arc between them into time using the local oblique ascensions (*svadeśīya-udaya*) by the standard *lagna*-to-time rule gives the interval in *ghaṭikā*s.
+
+Measures the exact time separation (in *ghaṭikās*) between the rising of the planet and sunrise in the morning, or between sunset and the setting of the planet in the evening, by finding the rising *prāṇas* of the ecliptic arc between *udayalagna* and *λ_Sun* (or *astalagna* + 180° and *λ_Sun* + 180°).
 
 ## 6.6
 
 ### Meaning
-The Moon [becomes visible/invisible] at twelve [time-degrees]; Venus, Jupiter, Mercury, Saturn, and Mars at nine increased successively by two, with the interval *ghaṭikā*s multiplied by six as the *kālāṃśa*s.
+
+The Moon becomes visible at 12 *kālāṃśas* (time-degrees); Venus, Jupiter, Mercury, Saturn, and Mars become visible at 9, 11, 13, 15, and 17 degrees respectively (starting from 9 and increasing by 2 each), where the *kālāṃśas* equal six times the interval in *ghaṭikās*.
 
 ### Explanation
-Since 60 *ghaṭikā*s equal $360^\circ$, multiplying the time-interval in *ghaṭikā*s by 6 converts it into *kālāṃśa*s (time-degrees, $1 \text{ ghaṭikā} = 6^\circ$). Brahmagupta lists the standard visibility thresholds (*kālāṃśa*s) for each body: Moon $12^\circ$, Venus $9^\circ$, Jupiter $11^\circ$, Mercury $13^\circ$, Saturn $15^\circ$, and Mars $17^\circ$.
+
+Since 1 full day = 60 *ghaṭikās* = 360°, 1 *ghaṭikā* = 6° of rotation (*kālāṃśa*). Brahmagupta gives the visibility arcs (*kālāṃśa*): Moon = 12° (2 *ghaṭikās*), Venus = 9°, Jupiter = 11°, Mercury = 13°, Saturn = 15°, and Mars = 17° (faintest, requiring the Sun to be farthest below the horizon).
 
 ## 6.7
 
 ### Meaning
-From the visible and invisible [time-degrees]—like planetary conjunction—by the days obtained from the difference or sum of the daily motions of the planet and the Sun, [and] from the minutes of deficit or excess, [recomputed] repeatedly with instantaneous [longitudes] as before.
+
+As in planetary conjunctions, dividing the excess or deficit in arcminutes (from the required visibility arc) by the difference or sum of the daily motions of the planet and Sun gives the days elapsed since or remaining until heliacal rising or setting, refined iteratively (*asakṛt*) with instantaneous positions.
 
 ### Explanation
-To find the exact date of heliacal rising or setting, Brahmagupta compares the computed *kālāṃśa* with the planet's threshold from Verse 6.6. The difference in minutes of arc is divided by the relative daily motion of the planet and the Sun (the difference of motions when both move in the same direction, or the sum when the planet is retrograde) to yield the elapsed or remaining days. Just as in planetary conjunctions (*yutivat*), the longitudes and *kālāṃśa* are recomputed at that epoch repeatedly (*asakṛt*) until convergence.
+
+If the current time-degree separation differs from the planet's *kālāṃśa* by Δ*k*, dividing Δ*k* by |*v_planet* − *v_Sun*| (or *v_planet* + *v_Sun* when retrograde) yields the number of days to or from exact heliacal rising or setting.
 
 ## 6.8
 
 ### Meaning
-Day by day, the risings and settings [are computed] repeatedly from the instantaneous planets and *lagna*s; for the Moon, [those] occurring at sunset and sunrise [are computed] up to the end of the full moon (*pūrṇimāsyanta*).
+
+In the same way, day by day, computing the instantaneous rising and setting longitudes (*udayalagna* and *astalagna*) of the Moon gives the exact times of moonrise and moonset relative to sunrise and sunset, and determines the end of the full-moon *tithi* (*pūrṇimānta* visibility).
 
 ### Explanation
-Brahmagupta generalizes the *lagna*-interval method to find the daily rising and setting times of any planet by iterating the instantaneous longitudes and *lagna*s. For the Moon specifically, during the bright half of the lunar month up to full moon, one computes how many *ghaṭikā*s before or after sunset or sunrise the Moon rises or sets.
+
+Applies the *dṛk-karma* and local rising-time algorithm to compute daily moonrise and moonset times throughout the lunar month.
 
 ## 6.9
 
 ### Meaning
-The rising and setting of the Moon are to be computed with *kālāṃśa*s equal to twelve (*arka-saṃmita*); [when there is] a deficit or excess [relative to them], in that interval is the time of conjunction [i.e., heliacal rising/setting].
+
+The heliacal rising and setting of the Moon are computed using its own visibility degrees (12° *kālāṃśa*) measured from the Sun; the difference (excess or deficit) between those boundary moments gives the exact duration/time of visibility (*yogakāla* / crescent appearance).
 
 ### Explanation
-Using $12^\circ$ (*arka*, the twelve Ādityas / signs) as the Moon's *kālāṃśa*, the exact epoch of the Moon's first visibility after new moon or last visibility before new moon is found by the same iterative day-calculation rule given in Verse 6.7.
+
+Determines first and last crescent visibility around *amāvāsyā* (new moon) using the Moon's 12° *kālāṃśa* threshold.
 
 ## 6.10
 
 ### Meaning
-In the rule of rising and setting, Mercury is increased or diminished by the [equation of centre] obtained from Mercury's *śīghra* [treated] like the Sun; Jupiter, on account of its brilliance, is diminished by a degree with its corresponding minutes.
+
+In computing the heliacal rising and setting of Mercury, like the Sun, add or subtract the correction obtained from Mercury's *śīghra*; and because of its brilliance, Jupiter's visibility arc is reduced by one degree of equal arcminutes (i.e., from 11° to 10°, or adjusted accordingly).
 
 ### Explanation
-Brahmagupta adds two empirical refinements for Mercury and Jupiter. For Mercury, because its *kālāṃśa* varies significantly with its anomaly, its *śīghra* apex is treated as the mean Sun to compute a *manda* equation, which is applied to Mercury before the visibility test. For Jupiter, because of its brightness (*taikṣṇya*), $1^\circ$ (with its proportional minutes, i.e., reducing its effective *kālāṃśa* from $11^\circ$ to $10^\circ$ or adjusting its longitude accordingly) is subtracted in the rising-and-setting computation.
+
+Notes refinements for Mercury (whose rapid *śīghra* motion alters its *dṛk-karma* and apparent elongation quickly) and Jupiter (whose high brightness allows visibility slightly closer to the Sun).
 
 ## 6.11
 
 ### Meaning
-On account of the smallness of its disc, the setting in the west [and] rising [in the east] of Venus [occur] at ten [time-degrees]; on account of the greatness of its disc, the setting in the west and rising in the east [occur] at eight [time-degrees].
+
+Because of its smaller apparent angular size (when farthest from Earth near superior conjunction), Venus rises heliacally in the west (evening) and sets heliacally in the east (morning) at 10°; and because of its large apparent size (when closest to Earth near inferior conjunction), it sets in the west and rises in the east at 8°.
 
 ### Explanation
-Venus exhibits the greatest variation in apparent angular diameter between superior conjunction (farther from Earth, smaller disc, direct motion) and inferior conjunction (closer to Earth, larger disc, retrograde motion). Accordingly, Brahmagupta refines Venus's standard $9^\circ$ threshold of Verse 6.6: near superior conjunction (small disc), visibility occurs at $10^\circ$, whereas near inferior conjunction (large disc), Venus is visible closer to the Sun at $8^\circ$.
+
+Brahmagupta captures a genuine physical insight: near inferior conjunction Venus is ~6 times closer to Earth than at superior conjunction, making its crescent appear far larger and brighter, so it remains visible closer to the Sun (8° vs. 10°).
 
 ## 6.12
 
 ### Meaning
-Āryabhaṭa stated something else for visibility and invisibility using ecliptic degrees (*kṣetrāṃśa*s)—that is false, because of disagreement with observation and calculation (*dṛggaṇita-visaṃvāda*); agreement between observation and calculation is [achieved] by one's own *kālāṃśa*s.
+
+Āryabhaṭa taught heliacal visibility and invisibility using spatial ecliptic degrees (*kṣetrāṃśa*); that is wrong because it disagrees with observation—agreement between observation and calculation (*dṛg-gaṇita-aikya*) is achieved only through equatorial time-degrees (*kālāṃśa*).
 
 ### Explanation
-Brahmagupta explicitly criticizes Āryabhaṭa's rule (*Āryabhaṭīya*, *Golapāda* 4), which used fixed ecliptic-longitude intervals (*kṣetrāṃśa*s: $12^\circ$ for the Moon, $9^\circ$ for Venus, etc.) rather than equatorial time-degrees (*kālāṃśa*s). Because the ecliptic is inclined to the horizon, equal ecliptic arcs correspond to very different solar depressions at different seasons and latitudes; thus Brahmagupta insists that only *kālāṃśa*s produce *dṛggaṇitaikya*.
+
+Explains why ecliptic longitude separation (*kṣetrāṃśa*) fails to predict visibility accurately: oblique rising angles of the ecliptic at different seasons cause the Sun's depression below the horizon for a fixed longitude gap to vary dramatically, whereas time-degrees (*kālāṃśa*) measure the true solar depression.
 
 ## 6.13
 
 ### Meaning
-On the true *lagna*, degrees of visibility, rising and setting of planets, *nāḍikā*s, and the rest, this sixth chapter on rising and setting consists of twelve *Āryā* verses.
+
+Thus is completed the sixth chapter on heliacal rising and setting (*Udayāstamayādhyāya*), in thirteen (colophon: twelve, *dvādaśabhirāryābhiḥ*) *āryā* verses, treating *dṛg-lagna*, visibility degrees, and the *nāḍikās* of planetary rising and setting.
 
 ### Explanation
-This concluding summary verse lists the topics of Chapter 6 and counts twelve *Āryā* verses preceding this summary verse (thirteen verses in total).
+
+The colophon verse summarizes Chapter 6's contents. Dvivedin's printed edition numbers thirteen verses (`6.1`–`6.13`).
 
 ## Sources
-- Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), Chapter 6 (*Udayāstādhikāraḥ*), edited with the Sanskrit commentary *Vāsanā* / *Tilaka* by Sudhākara Dvivedin (Benares: Medical Hall Press, 1902), pp. 93–99 ([Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976)).
+
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

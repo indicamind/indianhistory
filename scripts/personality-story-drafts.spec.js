@@ -1,7 +1,7 @@
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
-const {writeProfileDrafts} = require('./build-personality-profiles');
+const {writeProfileDrafts,buildProfiles} = require('./build-personality-profiles');
 
 describe('Personality life-story draft build', () => {
   let root;
@@ -12,6 +12,17 @@ describe('Personality life-story draft build', () => {
   afterEach(() => fs.rmSync(root, {recursive:true, force:true}));
   const draft = body => '---\ntitle: Life story\npersonalityStoryFor: ashoka\nchapters:\n  - {id: early-life, date: Early life, articles: [edict]}\n---\n\nIntro\n\n## Early life\n\n' + body + '\n\n## Sources\n\n[Original source](https://example.org/source)';
 
+  it('shows the English timeline without waiting for other languages', () => {
+    fs.mkdirSync(path.join(root,'content/articles'));
+    fs.mkdirSync(path.join(root,'content/data'));
+    fs.writeFileSync(path.join(root,'content/data/personality-profiles.json'),JSON.stringify({ashoka:{events:[],sources:[]}}));
+    fs.writeFileSync(path.join(root,'content/articles/life.md'),draft('English account.'));
+    const articles = [{slug:'edict', title:'Edict', personalities:['ashoka']}];
+    expect(buildProfiles(root,articles,articles).ashoka.story.chapters[0].html).toContain('English account.');
+    expect(buildProfiles(root,articles,articles,{},'hi').ashoka.story).toBeUndefined();
+    writeProfileDrafts(root,root,articles);
+    expect(JSON.parse(fs.readFileSync(path.join(root,'personality-story-drafts.json')))).toEqual({});
+  });
   it('builds inline chapters while ignoring ordinary article drafts', () => {
     fs.writeFileSync(path.join(root, 'content/drafts/articles/life.md'), draft('A complete paragraph.'));
     fs.writeFileSync(path.join(root, 'content/drafts/articles/ordinary.md'), '---\ntitle: An ordinary draft\n---\nText');

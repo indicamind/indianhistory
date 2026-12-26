@@ -1,8 +1,8 @@
 # Veer Savarkar personality review
 
-English review: [85 illustrated moments](http://localhost:4201/personality/veer-savarkar?dev=true&lang=en#life-timeline).
+Approved in English on 26 December 2026. [85 illustrated moments](http://localhost:4201/personality/veer-savarkar?lang=en#life-timeline).
 
-The manuscript is `content/drafts/articles/veer-savarkar-life-story.md`. It is an inline personality timeline, not a standalone article. All 85 bubbles have a local image, a dated heading and numbered citations. There are 32 annotated source records and 15 distinct images, including 13 newly sourced files. Individual passages are at most 32 words, excluding headings and dates.
+The manuscript is `content/articles/veer-savarkar-life-story.md`. It is an inline personality timeline, not a standalone article. All 85 bubbles have a local image, a dated heading and numbered citations. There are 32 annotated source records and 15 distinct images, including 13 newly sourced files. Individual passages are at most 32 words, excluding headings and dates.
 
 ## Coverage
 

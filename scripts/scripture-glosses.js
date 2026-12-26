@@ -1,7 +1,10 @@
 const {toIAST} = require('./sanskrit-transliteration');
 
 function writtenForms(text) {
-  return text.normalize('NFC').replace(/[\u0951-\u0957\u1cd0-\u1cff\ua8e0-\ua8ff\u200b-\u200d]/g,'')
+  // Ignore the accented numeral of a Vedic kampa within a form, but
+  // retain ordinary digits as word boundaries. Keep in sync with Reading.swift.
+  return text.normalize('NFC').replace(/[१३]\u0952\u0951/g,'')
+    .replace(/[\u0951-\u0957\u1cd0-\u1cff\ua8e0-\ua8ff\u200b-\u200d]/g,'')
     .match(/[\u0900-\u0963]+/g) || [];
 }
 

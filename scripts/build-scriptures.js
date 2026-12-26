@@ -37,6 +37,8 @@ function compileCommentary(source, chapter, { draft = false } = {}) {
     assert(Number.isInteger(end) && end > 0 && end < chapter.verses.length, 'Invalid scripture excerpt boundary');
   }
   assert.equal(blocks.length, end ?? chapter.verses.length, 'Scripture commentary must explain every verse in this chapter');
+  const summaries = new Set(source.data.summaryVerses || []);
+  assert.equal(summaries.size, source.data.summaryVerses?.length ?? 0, 'Duplicate summary verse');
   const verses = blocks.map((block, i) => {
     assert.equal(block.heading, chapter.verses[i].id, 'Scripture verse identifier or order changed');
     const sections = []; let tokens = [];
@@ -46,8 +48,12 @@ function compileCommentary(source, chapter, { draft = false } = {}) {
     }
     if (sections.length) sections[sections.length-1] = marked.parser(tokens);
     assert(sections.length === 2 && sections.every(html => html.replace(/<[^>]+>/g, '').trim()), 'Each verse needs a meaning and a detailed explanation');
+    if (summaries.delete(chapter.verses[i].number)) {
+      assert(sections[0].startsWith('<p><strong>Summary.</strong>'), 'Identify abridged entries as summaries');
+    }
     return { id:block.heading, meaningHtml:sections[0], explanationHtml:sections[1] };
   });
+  assert(!summaries.size, 'Unknown summary verse');
   assert(![introHtml, ...verses.flatMap(v => [v.meaningHtml,v.explanationHtml])].some(html => /href="https?:|<img\b|<script\b|<iframe\b/i.test(html)), 'External references belong in final Sources');
   return { title:source.data.title, excerpt:source.data.excerpt, introHtml, verses, sourcesHtml:marked.parser(sources.tokens) };
 }

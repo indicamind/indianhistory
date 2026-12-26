@@ -1,233 +1,298 @@
 ---
-title: "Brahmasphutasiddhanta Chapter 5: Solar Eclipses (Sūryagrahaṇādhikāraḥ)"
-excerpt: "Verse-by-verse meaning and mathematical explanation of Brahmagupta's rules for parallax in longitude (lambana), parallax in latitude (avanati), apparent latitude, and the phases of a solar eclipse."
+title: "Brahmasphutasiddhanta — Chapter 5"
+excerpt: >-
+  An English translation and mathematical explanation of all twenty-seven verses
+  of Chapter 5 (Sūryagrahaṇādhikāra) of Brahmagupta's Brahmasphutasiddhanta,
+  covering longitudinal parallax (lambana), latitudinal parallax (avanati),
+  apparent conjunction, eclipse durations, visibility thresholds, and an
+  alternative parallax method.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 5
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 846001560a4c9a94c8435fdcbdff0df9aafcc2afa01366642d502ab585988e0f
+textSourceHash: "846001560a4c9a94c8435fdcbdff0df9aafcc2afa01366642d502ab585988e0f"
 ---
 
-In the fifth chapter of the *Brāhmasphuṭasiddhānta* (628 CE), titled *Sūryagrahaṇādhikāraḥ* ("Chapter on Solar Eclipses"), Brahmagupta sets out his computational method for solar eclipses. Unlike a lunar eclipse, where the Earth's shadow falls directly on the Moon regardless of the observer's location, a solar eclipse depends on the observer's position on the Earth's surface. Brahmagupta criticizes the older "five-sine" (*pañcajyā*) method used by Āryabhaṭa and others as failing to produce agreement between observation and calculation (*dṛggaṇitaikya*), and replaces it with a formulation based on the nonagesimal (*vitribhalagna*, the ecliptic point 90° behind the ascendant), its altitude-sine (*śaṅku*), and iterative corrections for parallax in longitude (*lambana*) and parallax in latitude (*avanati*).
+In Chapter 5 (*Sūryagrahaṇādhikāra*, "Section on Solar Eclipses"), Brahmagupta addresses the central complication that distinguishes a solar eclipse from a lunar eclipse: diurnal parallax. Because the Moon is much closer to the Earth than the Sun, an observer on the Earth's surface sees the Moon displaced away from the zenith along the vertical circle relative to its geocentric position. Consequently, the apparent time of new-moon conjunction (*darśa-tithyanta*), the apparent lunar latitude, and the durations of ingress and egress depend strongly on the observer's local latitude and the hour of the day.
+
+Brahmagupta resolves this parallax into two orthogonal components along and perpendicular to the ecliptic using the *vitribhalagna* (the nonagesimal, 90° behind the rising *lagna*): longitudinal parallax (*lambana*, expressed as a time shift in *ghaṭikās*) and latitudinal parallax (*avanati*, combined with the Moon's true latitude to form apparent latitude). After presenting iterative refinements for apparent mid-eclipse, half-duration, totality/annularity, and instantaneous obscuration, he offers a streamlined second method using the Sun's and Moon's altitude sines (*śaṅku-jyā*) and critiques earlier treatises including Āryabhaṭa's. Each **Meaning** translates the Sanskrit directly, and each **Explanation** explains the spherical-trigonometric parallax formulas. [1]
 
 ## 5.1
 
 ### Meaning
-Because agreement between observation and calculation (*dṛggaṇitaikya*) does not arise in a solar eclipse from the five-sine method (*pañcajyā*), I shall therefore declare the method by which that agreement is achieved at the end of the *tithi* (new moon).
+
+Since agreement between observation and calculation (*dṛg-gaṇita-aikya*) is not achieved in a solar eclipse using merely the geocentric five-element syzygy (or five-sine rule), I shall now explain how that agreement is obtained at the end of the new-moon *tithi*.
 
 ### Explanation
-Brahmagupta opens the chapter by stating his purpose and his critique of earlier *siddhānta* treatises (specifically Āryabhaṭa and the *Paulīśa* tradition). As Sudhākara Dvivedin notes in his commentary, the older method used five sines (*udayajyā*, *madhyajyā*, *śaṅkujyā*, *dṛggatijyā*, and *dṛkkṣepajyā*) to approximate parallax. Brahmagupta promises a streamlined and observationally accurate procedure evaluated initially at the true moment of conjunction (*tithyanta* / *darśānta*, the end of the thirtieth *tithi*).
+
+Geocentric *amāvāsyā* (exact new moon) does not coincide with apparent solar-lunar conjunction at a specific locality because lunar parallax shifts both the apparent longitude and apparent latitude of the Moon.
 
 ## 5.2
 
 ### Meaning
-When the Sun is equal to the *vitribhalagna* (the nonagesimal, three signs less than the ascendant), there is no parallax in longitude (*lambana*); it occurs when the Sun is greater or less than that. When the northern declination-sine of that [nonagesimal] equals the sine of the local latitude (*akṣajīvā*), there is no [parallax in latitude].
+
+When the Sun equals the nonagesimal (*vitribhalagna*, three signs less than the ascendant), there is no longitudinal parallax (*lambana*); when the Sun is greater or less than it, *lambana* occurs. And when the northern declination sine of the *vitribhalagna* equals the latitude sine (*akṣajyā*), there is no latitudinal parallax (*avanati*).
 
 ### Explanation
-This verse states the geometric zero-conditions for the two components of solar parallax. The *vitribhalagna* is the point on the ecliptic 90° (three *rāśi*s) behind the rising point (*lagna*). At that point, the vertical circle through the zenith intersects the ecliptic at right angles, so the longitudinal component of parallax (*lambana*) vanishes; anywhere east or west of the *vitribhalagna*, *lambana* is nonzero. Similarly, when the nonagesimal's northern declination equals the observer's terrestrial latitude ($\phi$), the nonagesimal coincides with the zenith (in Brahmagupta's approximation where *dṛkkṣepa* is taken along the meridian), so the latitudinal parallax (*avanati*) vanishes.
+
+The *vitribhalagna* (nonagesimal, *λ_L* − 90°) is the highest point of the ecliptic above the horizon. When the Sun is at the *vitribhalagna*, the vertical circle through the Sun is perpendicular to the ecliptic, so parallax has zero longitudinal component (*lambana* = 0). When the *vitribhalagna* passes through the zenith (northern declination = observer's latitude φ), the ecliptic coincides with a vertical circle, so parallax has zero perpendicular component (*avanati* = 0).
 
 ## 5.3
 
 ### Meaning
-Otherwise, there is parallax in latitude (*avanati*). When [both *lambana* and *avanati*] are possible, having made the [nonagesimal] equal to the ascendant by its own risings (*udaya*), the elapsed *ghaṭikā*s of that [ascendant] give its *śaṅku* (altitude-sine) by means of its own *caraprāṇa*s (ascensional difference).
+
+Otherwise, latitudinal parallax (*avanati*) occurs. When possible (during daytime), compute the ascendant (*lagna*) equal to the Sun-corrected moment from its rising *prāṇas*, find the elapsed *ghaṭikās* since sunrise, and compute the altitude sine (*śaṅku*) of the *vitribhalagna* using its *caraprāṇas* (as in Chapter 3).
 
 ### Explanation
-Whenever the nonagesimal is not at the zenith, *avanati* occurs. To compute the altitude-sine (*śaṅku*) of the *vitribhalagna*, Brahmagupta treats the *vitribhalagna* as if it were an ascendant: using the local oblique ascension (*svadeśīya-rāśyudaya*) and the *caraprāṇa*s (ascensional difference in *prāṇa*s) corresponding to its declination, one determines the time elapsed since its rising and computes its *śaṅku* by the standard *Tripraśnādhikāra* (Chapter 3) rule.
+
+To evaluate parallax at any trial time *t*, one first determines the *lagna* at *t* (using Chapter 3's rising times), subtracts 90° to get the *vitribhalagna*, and finds the altitude sine (*śaṅku*) of the *vitribhalagna* (called *dṛkkṣepa-śaṅku* or *madhyajyā*-complement).
 
 ## 5.4
 
 ### Meaning
-The square of the radius (*trijyā*) multiplied by four and by the *śaṅku*, divided by the result [of that multiplication? No: the square of the radius divided by the product of four and the *śaṅku*], by that result the sine of the difference between the true Sun and the *lagna* minus three signs is divided.
+
+Divide the square of the radius by four times the *śaṅku* of the *vitribhalagna* to obtain the divisor (*cheda*); then divide the sine of the difference between the instantaneous Sun and the *vitribhalagna* by that divisor (*cheda*).
 
 ### Explanation
-In Sanskrit syntax, `त्रिज्याकृतेश्चतुर्गुणशङ्कुहतायाः फलेन भक्तायाः` gives the divisor (*cheda*): $\text{cheda} = \frac{R^2}{4 \cdot \text{śaṅku}}$, where $R$ is the radius (*trijyā*). Then the sine of the elongation between the true Sun and the *vitribhalagna* ($\text{lagna} - 3\text{ signs}$) is divided by this *cheda*. Equivalently, $\text{lambana} = \frac{4 \cdot \text{śaṅku} \cdot \sin(\lambda_\odot - \lambda_V)}{R^2}$ in *ghaṭikā*s (since $4 \text{ ghaṭikā} = 1/15 \text{ day} = 24^\circ \approx \text{Moon's horizontal parallax}$ in time).
+
+Let *S_v* be the *śaṅku* (altitude sine) of the *vitribhalagna*. The divisor is *cheda* = *R*² / (4 × *S_v*), and the longitudinal parallax in *ghaṭikās* is:
+*lambana* = *R* sin(*λ_Sun* − *λ_v*) / *cheda* = (4 × *S_v* × *R* sin(*λ_Sun* − *λ_v*)) / *R*² *ghaṭikās*.
+Notice that the maximum horizontal parallax difference between Moon and Sun is ~49' (which at ~12.2'/ghaṭikā relative motion corresponds to ~4 *ghaṭikās*!).
 
 ## 5.5
 
 ### Meaning
-The quotient is the *lambana* in *ghaṭikā*s; [it is] negative when the Sun is greater than the true *lagna* minus three signs, and positive when less, applied repeatedly at the end of the fifteenth *tithi* (new moon).
+
+The quotient is the longitudinal parallax (*lambana*) in *ghaṭikās*: subtract it repeatedly (*asakṛt*) at the end of the fifteenth *tithi* (new moon) when the Sun is greater in longitude than the *vitribhalagna* (east of the nonagesimal), and add it when the Sun is less (west of the nonagesimal).
 
 ### Explanation
-If the Sun's longitude exceeds the *vitribhalagna*, the Sun is west of the nonagesimal (toward setting), so parallax shifts the apparent Sun eastward and the apparent conjunction occurs earlier—hence the *lambana* is subtracted (*ṛṇa*) from the true conjunction time. If the Sun is less than the *vitribhalagna* (east of the nonagesimal), *lambana* is added (*dhana*). Because the Sun, Moon, and *lagna* all move during the *lambana* interval, the calculation is iterated (*asakṛt*) until convergence.
+
+Because parallax pulls the Moon *away* from the zenith (toward the horizon), when the Sun is east of the nonagesimal (morning, *λ_Sun* > *λ_v*), the Moon is displaced further east relative to the Sun, so apparent conjunction happens *earlier* (− *lambana*); when the Sun is west of the nonagesimal (afternoon, *λ_Sun* < *λ_v*), apparent conjunction happens *later* (+ *lambana*). Repeating iteratively (*asakṛt*) converges to the apparent mid-eclipse instant.
 
 ## 5.6
 
 ### Meaning
-Or from half the diameter multiplied by the hypotenuse (*karṇa*) and divided by 48 (*asu-veda*), the sine of the difference between the Sun and the *vitribhalagna* divided by that result gives the *lambana* in *nāḍī*s (*ghaṭikā*s).
+
+Alternatively, multiply the radius by the hypotenuse and divide by the number called *asuveda*. Divide the sine of the difference between the Sun and the *vitribhalagna* by this result. The quotient is the *lambana* in *nāḍīs*.
 
 ### Explanation
-Brahmagupta provides an alternative, equivalent formula using the gnomon shadow-hypotenuse (*karṇa* of the *vitribha* shadow, *vitribhacchāyākarṇa*). Here *vyāsārdha* is $R$, *asu* = 4 (*prāṇa*s? No, Sudhākara glosses *asu-veda* as 48, reading *vasu-veda*: *vasu* = 8, *veda* = 4, hence 48 in right-to-left digit order, where the printed text has `असुवेद` as a variant/scribal form of `वसुवेद`). Since $\text{śaṅku} = \frac{12 R}{\text{karṇa}}$, substituting into Verse 5.4 gives $\text{cheda} = \frac{R \cdot \text{karṇa}}{48}$, and dividing $\sin(\lambda_\odot - \lambda_V)$ by this *cheda* yields the same *lambana* in *nāḍī*s (*ghaṭikā*s).
+
+The first quotient serves as the divisor in the second operation. The factor *asuveda* is uncertain here. The reading does not justify taking *veda* alone as the whole divisor.
 
 ## 5.7
 
 ### Meaning
-The daily motion in minutes of the Sun, Moon, and node (*pāta*) is multiplied by the *lambana* in *ghaṭikā*s and divided by 60; if the *lambana* is negative, they are diminished, and if positive, they are increased by their respective minutes of result.
+
+Multiply the daily motions in arcminutes of the Sun, Moon, and lunar node by the *lambana* *ghaṭikās* and divide by 60; subtract these arcminutes from the Sun, Moon, and node if the *lambana* is negative, and add if positive (reversing sign for the retrograde node).
 
 ### Explanation
-At the apparent conjunction (*spaṣṭa-darśānta*), which differs from the true conjunction (*tithyanta*) by the converged *lambana* (in *ghaṭikā*s, out of 60 in a day), the longitudes of the Sun, Moon, and lunar node must be updated for that time difference. The change in each body's longitude is $\frac{\text{daily motion} \times \text{lambana}}{60}$, subtracted if *lambana* is negative and added if *lambana* is positive.
+
+Advances or regresses the longitudes of the Sun, Moon, and Rāhu from the geocentric new-moon instant to the apparent mid-eclipse instant (*t_geocentric* ± *lambana*).
 
 ## 5.8
 
 ### Meaning
-If the northern declination of the *vitribhalagna* is greater than the sine of the local latitude (*akṣajyā*), the parallax in latitude (*avanati*) of the Sun or the Moon is northern; otherwise it is southern.
+
+If the northern declination of the *vitribhalagna* exceeds the terrestrial latitude (*akṣajyā* vs. *krānti* of *vitribhalagna*), the latitudinal parallax (*avanati*) is northward; otherwise it is southward.
 
 ### Explanation
-The direction of the latitudinal parallax (*avanati*) depends on whether the *vitribhalagna* lies north or south of the observer's zenith. If the *vitribhalagna* has northern declination whose sine exceeds the local latitude-sine (*akṣajyā*), the *vitribhalagna* is north of the zenith, so the zenith-ward shift of the body—or rather, as Sudhākara explains, the *avanati* defined here—is northern (*saumyā*); otherwise (when south of the zenith, including all southern declinations or northern declinations less than $\phi$), it is southern (*yāmyā*).
+
+Determines the sign (north or south) of *avanati* (latitudinal parallax perpendicular to the ecliptic) from the relative positions of the zenith and the *vitribhalagna* (and the Moon's orbit).
 
 ## 5.9
 
 ### Meaning
-The arc of the *śaṅku* [of the *vitribhalagna*] is diminished or increased by the northern or southern latitude [of the Moon]—increased [by northern] and diminished [by southern] when the *avanati* is northern, and the reverse when the *avanati* is southern.
+
+Add or subtract the lunar latitude (*vikṣepa*, north or south) to the *vitribhalagna* zenith-distance/altitude arc, increasing or decreasing it depending on whether the *avanati* is northward or southward;
 
 ### Explanation
-To obtain the Moon's *dṛggati* (altitude-sine on its own orbit, the *vimaṇḍala*), Brahmagupta adjusts the altitude arc (*śaṅku-dhanus*) of the *vitribhalagna* by the Moon's celestial latitude (*vikṣepa*). When *avanati* is northern, northern *vikṣepa* is subtracted from the *śaṅku* arc and southern *vikṣepa* is added; when *avanati* is southern, northern *vikṣepa* is added and southern *vikṣepa* is subtracted.
+
+Refines the Moon's perpendicular zenith-distance angle (*nata* / *dṛkkṣepa*) by incorporating the Moon's own ecliptic latitude *β* relative to the ecliptic pole of the *vitribhalagna*.
 
 ## 5.10
 
 ### Meaning
-The sine of that [adjusted arc] is the Moon's *śaṅku*; the first [*śaṅku*] is the Sun's [when] in the vertical circle of the *dṛkkṣepa* joined with the ecliptic (*apamaṇḍala*), and the Moon's when joined with its inclined orbit (*vimaṇḍala*).
+
+Taking the sine of that adjusted arc gives the Moon's altitude sine (*śaṅku*) on its *dṛkkṣepa* vertical circle—first for the Sun on the ecliptic (*apamaṇḍala*), and then for the Moon on its inclined orbital circle (*vimaṇḍala*).
 
 ### Explanation
-Taking the sine (*jyā*) of the adjusted arc from Verse 5.9 gives the Moon's altitude-sine (*indu-śaṅku*) at the point where the *dṛkkṣepa* circle (great circle through the zenith and the *vitribhalagna*) meets the Moon's inclined orbit (*vimaṇḍala*). Meanwhile, the unadjusted *vitribha-śaṅku* is the corresponding altitude-sine where the *dṛkkṣepa* circle meets the ecliptic (*apamaṇḍala*), which serves for the Sun.
+
+Computes the perpendicular altitude sines (*dṛkkṣepa-śaṅku*) separately for the Sun on the ecliptic and for the Moon on its slightly inclined lunar orbit (*vimaṇḍala*).
 
 ## 5.11
 
 ### Meaning
-The squares of the *trijyā* diminished by the squares of their respective *śaṅku*s, their square roots are the two *dṛgjyā*s (i.e., *dṛkkṣepa*s); these are multiplied by the mean motions of the Sun and Moon and divided by half the diameter multiplied by 15 (*tithi*).
+
+Subtract the squares of those two *śaṅkus* from the square of the radius; the square roots of the remainders are the two zenith-distance sines (*dṛgjyā*, i.e., *dṛkkṣepa-jyā* of Sun and Moon). Multiply each by the mean daily motion of the Sun or Moon respectively and divide by 15 times the radius (*tithiguṇita-vyāsadala*).
 
 ### Explanation
-For both the Sun and the Moon, the zenith-distance sine (*dṛkkṣepa*, here called *dṛgjyā*) is $\sqrt{R^2 - \text{śaṅku}^2}$. Multiplying each body's *dṛkkṣepa* by its mean daily motion and dividing by $15 R$ (since $R$ is half the diameter, *vyāsadala*, and 15 is denoted by *tithi*) yields the individual latitudinal parallaxes of the Sun and the Moon in minutes of arc.
+
+Here horizontal parallax is modeled as (*v_planet* / 15) arcminutes:
+- For the Moon: *v_Moon* / 15 ≈ 790.6' / 15 = 52.7' (horizontal parallax of the Moon!).
+- For the Sun: *v_Sun* / 15 ≈ 59.1' / 15 = 3.9' (ancient/medieval Indian solar horizontal parallax estimate).
+Multiplying by (*dṛkkṣepa* / *R*) gives the ecliptic-perpendicular parallax of the Moon and Sun respectively!
 
 ## 5.12
 
 ### Meaning
-Or the two mean motions multiplied by their respective shadows (*tacchāyā*) and divided by 15 (*tithi*) times their respective shadow-hypotenuses (*svakarṇa*); when the two results have the same direction, their difference is the *avanati*, and when opposite, their sum.
+
+Or multiply the mean daily motions by the respective *dṛkkṣepa* shadows and divide by 15 times the respective hypotenuses (*karṇa*). If the two parallax components have the same direction, their difference is the net *avanati*; if opposite directions, their sum is the *avanati*.
 
 ### Explanation
-Using the gnomon shadow relation $\frac{\text{dṛkkṣepa}}{R} = \frac{\text{chāyā}}{\text{karṇa}}$, Brahmagupta gives the shadow-form of the same formula: $\text{parallax}_i = \frac{\text{motion}_i \times \text{chāyā}_i}{15 \times \text{karṇa}_i}$. Since both the Sun and the Moon are shifted away from the zenith, the relative parallax in latitude (*avanati*) of the Moon with respect to the Sun is the difference of their individual latitudinal parallaxes when both are in the same direction (north or south), and their sum when in opposite directions.
+
+Since (*dṛkkṣepa* / *R*) = *shadow* / *karṇa*, the same horizontal-parallax relation can be expressed using shadows. The net differential latitudinal parallax between the Moon and the Sun is Δ*p* = *p_Moon* − *p_Sun* (when both lie on the same side of the zenith) or *p_Moon* + *p_Sun* (if on opposite sides).
 
 ## 5.13
 
 ### Meaning
-The sum or difference of the *avanati* and the Moon's latitude (*vikṣepa*) according as they are of the same or different directions is the apparent latitude (*sphuṭa-vikṣepa*); like the Moon [in a lunar eclipse], the *nāḍī*s of half-duration (*sthityardha*) and half-totality (*vimardadala*) [are computed from it].
+
+Taking the sum (if same direction) or difference (if opposite) of the *avanati* and the Moon's true latitude (*vikṣepa*) yields the apparent lunar latitude (*sphuṭa-vikṣepa*); from this, the half-duration (*sthityardha*) and half-totality (*vimardārdha*) *nāḍikās* are computed just as for a lunar eclipse.
 
 ### Explanation
-Combining the Moon's true celestial latitude (*vikṣepa*) with the relative latitudinal parallax (*avanati*)—adding when both are north or both south, and taking the difference when opposite—gives the apparent latitude (*sphuṭa-vikṣepa*) at apparent conjunction. Using this *sphuṭa-vikṣepa*, the half-duration of the eclipse (*sthityardha*) and the half-duration of totality/annularity (*vimardadala*) are computed by the exact same geometric formulas given for lunar eclipses in Chapter 4.
+
+Combines the true latitude *β* with *avanati* to obtain *β_apparent*, then applies the lunar-eclipse formulas of Chapter 4 with the diameters of the Sun (*chādya*) and Moon (*chādaka*) to find *sthityardha* and *vimardārdha* (the latter occurring only when *D_Moon* > *D_Sun* and *D_Moon* − *D_Sun* > 2|*β_apparent*| for a total eclipse, or conversely for an annular eclipse).
 
 ## 5.14
 
 ### Meaning
-As before, the *lambana* is computed repeatedly from the end of the *tithi* diminished and increased by the half-duration (*sthitidala*); [the half-duration] is increased or diminished [relative to] that of the middle: when both are negative, if [the extreme *lambana*] is greater [in magnitude], negative; when both are positive, [if greater, positive].
+
+Compute the *lambana* iteratively (*asakṛt*) at the new-moon *tithyanta* diminished and increased by the *sthityardha* (i.e., at first contact and last contact); subtract or add to the mid-eclipse time: for two negatives, subtract from mid-eclipse; for two positives, add/subtract according to their difference and signs.
 
 ### Explanation
-Because *lambana* varies continuously over the duration of the eclipse, the *lambana* at first contact (*sparśa*) and last contact (*mokṣa*) differs from the *lambana* at mid-eclipse (*madhya*). Brahmagupta instructs computing the *lambana* iteratively at $t_0 - \text{sthitidala}$ and $t_0 + \text{sthitidala}$. Verses 5.14–5.15 give the sign rules for adjusting *sthityardha* by the difference between the contact *lambana* and the mid-eclipse *lambana*.
+
+Because *lambana* itself varies between first contact, mid-eclipse, and last contact, the apparent half-durations of ingress and egress change! Brahmagupta instructs recomputing *lambana* at *t_0* − *sthityardha* and *t_0* + *sthityardha*, then combining the contact *lambanas* with the mid-eclipse *lambana* to get the true apparent contact times.
 
 ## 5.15
 
 ### Meaning
-If the *sthityardha* is greater, it is diminished by their difference; otherwise, if one is negative and the other positive, it is increased by their sum; the same holds for the half-duration of totality (*vimardārdha*).
+
+If the *sthityardha* exceeds that difference (or when one *lambana* is negative and the other positive), adjust by their difference or sum as appropriate; and apply the exact same rule to refine the half-totality (*vimardārdha*).
 
 ### Explanation
-Continuing Verse 5.14, this completes the algebraic rule for the true half-duration of immersion and emersion (*sparśa* and *mokṣa* *sthityardha*), and states that the same procedure applies to the half-duration of totality (*vimardārdha*, i.e., *sammīlana* and *unmīlana*). Sudhākara Dvivedin illustrates all sign cases explicitly with $l_1, l_2, l_3$ (the *lambana*s at *sparśa*, *madhya*, and *mokṣa*).
+
+Gives the exact sign logic for combining *lambana(contact)* and *lambana(mid)* to form the parallax-stretched or parallax-compressed apparent *sthityardha* and *vimardārdha*.
 
 ## 5.16
 
 ### Meaning
-Or the *lambana* is computed repeatedly from the true apparent conjunction (*sphuṭa-tithyanta*) diminished or increased by the *sthityardha*, [or] from the *tithyanta* diminished or increased by the *sthityardha* computed from that apparent latitude (*sphuṭa-vikṣepa*).
+
+Or iterate the *lambana* from the true *tithyanta* diminished and increased by the *sthityardha*, or from the *tithyanta* diminished and increased by the *sthityardha* computed with the apparent latitude (*sphuṭavikṣepa*).
 
 ### Explanation
-Brahmagupta presents a second, cleaner iterative method: starting from the apparent conjunction (*sphuṭa-tithyanta*), one subtracts (for *sparśa*) or adds (for *mokṣa*) the *sthityardha*, computes the *lambana* and *avanati* and hence the *sphuṭa-vikṣepa* and new *sthityardha* at that contact time, and repeats using the true *tithyanta* adjusted by that *sthityardha* until the contact time converges.
+
+Clarifies the iterative loop between apparent contact time, *lambana* at that contact time, and apparent latitude *β_apparent* at that contact time.
 
 ## 5.17
 
 ### Meaning
-The differences between those true *tithi* moments and the [converged] *lambana*-adjusted [contact] moments are the two true half-durations (*sthitidala*); similarly, when diminished and increased by its own *vimardārdha* repeatedly, the two true *vimardārdha*s are obtained.
+
+From the difference between the true *tithi* interval and the *lambana*-adjusted *cheda* interval, the true *sthityardha* is established; and iterating similarly with its *vimardārdha* yields the true *vimardārdha*.
 
 ### Explanation
-Once the contact times ($t_{\text{sparśa}}$ and $t_{\text{mokṣa}}$) have converged by the iteration in Verse 5.16, the true *sthityardha* for the first half is $t_{\text{madhya}} - t_{\text{sparśa}}$ and for the second half is $t_{\text{mokṣa}} - t_{\text{madhya}}$. Applying the identical iteration with *vimardārdha* yields the true *sammīlana* and *unmīlana* intervals.
+
+Confirms that converging both *sthityardha* and *vimardārdha* to self-consistent fixed points gives accurate ingress and egress times for a solar eclipse.
 
 ## 5.18
 
 ### Meaning
-Like the Moon [in a lunar eclipse], the *bāhu* multiplied by the *sthitidala* computed from the apparent latitude (*sphuṭa-vikṣepa*) and divided by the true *sthityardha* (*spaṣṭa-sthityardha*) becomes the *bhuja*; the rest is as before.
+
+Like a lunar eclipse, compute the *bāhu* (from the desired time); multiply it by the *sthityardha* computed from the apparent latitude and divide by the parallax-adjusted *sphuṭa-sthityardha* to obtain the scaled *bāhu*; the rest (finding *karṇa* and *grāsa*) is as before.
 
 ### Explanation
-In a solar eclipse, the *bhuja* (the longitudinal separation at any desired time) found by the lunar-eclipse rule is scaled by the ratio of the *sthitidala* from *sphuṭa-vikṣepa* to the true *lambana*-corrected *spaṣṭa-sthityardha*, because the apparent relative velocity is modified by the change in *lambana*. From this scaled *bhuja* and the *sphuṭa-vikṣepa*, the obscured portion (*grāsa*) is found as in Chapter 4.
+
+Because apparent eclipse duration is stretched or compressed by the rate of change of *lambana*, the instantaneous longitudinal separation *bāhu* at any elapsed time *t* is scaled by the ratio (*geocentric-latitude sthityardha*) / (*apparent sthityardha*).
 
 ## 5.19
 
 ### Meaning
-From a given obscured portion (*grāsa*), the time [is found] as for the Moon, multiplied by the true *sthitidala* and repeatedly divided by the *sthitidala* computed from the *sphuṭa-vikṣepa*; it is to be subtracted from the *sthitidala*.
+
+When computing the time of a desired obscuration (*grāsa*) as in a lunar eclipse, multiply it by the parallax-adjusted *sphuṭa-sthityardha* and divide iteratively by the *sthityardha* computed from the apparent latitude, then subtract from the *sthityardha* to get the elapsed time.
 
 ### Explanation
-This is the inverse operation of Verse 5.18: given a desired *grāsa* (magnitude of eclipse), one computes the corresponding time-interval from mid-eclipse as in a lunar eclipse, scales it by $\frac{\text{spaṣṭa-sthitidala}}{\text{sphuṭa-vikṣepa-sthitidala}}$ iteratively, and subtracts from the *sthitidala* to get the time elapsed since first contact (or remaining until last contact).
+
+Inverts Verse 5.18's scaling ratio so that the time corresponding to a given solar obscuration *g* includes the parallax stretching factor.
 
 ## 5.20
 
 ### Meaning
-The deflection (*valana*) and the rest are as for the Moon; an eclipse of the Sun less than a twelfth part is not to be predicted on account of its brightness, and of the Moon less than a sixteenth part on account of its clearness.
+
+The *valana* (orientation angle) and all other details are as in a lunar eclipse; however, because of the Sun's dazzling brilliance, a solar eclipse of less than one-twelfth of the Sun's diameter is not discernible to the eye, whereas for the Moon, due to its mild brightness, an eclipse down to one-sixteenth is observable.
 
 ### Explanation
-The *valana* (orientation of the eclipse) and graphical projection (*parilekha*) follow the lunar-eclipse rules of Chapter 4. Brahmagupta then states practical visibility thresholds: because of the Sun's dazzling brilliance, a solar eclipse obscuring less than $1/12$ of the solar disc is imperceptible to the naked eye and should not be announced; for the Moon, whose light is gentle and clear, anything less than $1/16$ of the lunar disc is not predicted.
+
+Brahmagupta states practical naked-eye observability thresholds (*anādeśyam* / not to be predicted as visible): 1/12 of the solar disc (1 *aṅgula* out of 12) vs. 1/16 of the lunar disc.
 
 ## 5.21
 
 ### Meaning
-Because a solar eclipse is not accurate in [the works of] Āryabhaṭa and others, therefore a clear, concise [method] has been made by means of the *śaṅkujyā*; thus [even] a more concise [method] for the eclipse of the Sun [is now given].
+
+Because solar eclipses in the treatises of Āryabhaṭa and others are not accurate, I have therefore set forth a true, concise, and even simpler method for solar eclipses using the *śaṅku-jyā* (altitude sine).
 
 ### Explanation
-Having presented his full method in Verses 5.2–20, Brahmagupta reiterates his criticism of Āryabhaṭa's *pañcajyā* approach and introduces an even shorter, simplified approximation (*laghutara*) in Verses 5.22–24.
+
+Introduces a second, shorter parallax algorithm in Verses 5.22–5.24 that uses the *vitribhalagna* altitude sine directly and criticizes Āryabhaṭa's parallax formulation.
 
 ## 5.22
 
 ### Meaning
-From the *lagna* diminished by three signs (*vitribhalagna*), [take] the sum or difference of its declination and the local latitude (*akṣāṃśa*); from three signs diminished by that, the sine (*jyā*) is [found]; the divisor (*cheda*) is the result of the square of half the *trijyā* divided by [that sine].
+
+Take the *lagna* minus three signs (*vitribhalagna*); find its declination, and combine (add or subtract) with the observer's terrestrial latitude (*akṣāṃśa*); the sine of 90° minus that combined arc (i.e., the *śaṅku* of the *vitribhalagna*) divided into half the square of the radius (specifically *R*²/4, *trijyārdhakṛti*, divided by *śaṅku*) gives the divisor (*cheda*).
 
 ### Explanation
-In this simplified method, Brahmagupta approximates the *vitribhalagna* as lying on the meridian: its zenith distance is then simply the algebraic sum or difference of its declination and the observer's latitude $\phi$, and its altitude is $90^\circ$ minus that zenith distance. The sine of that altitude is the *vitribha-śaṅku*, and the divisor is $\text{cheda} = \frac{(R/2)^2}{\text{śaṅku}} = \frac{R^2}{4 \cdot \text{śaṅku}}$, matching Verse 5.4.
+
+This simplified method avoids computing the rising *prāṇas* and *śaṅku* via Chapter 3's full diurnal formula: instead, it directly approximates the meridian zenith distance of the *vitribhalagna* as |φ ± δ(*λ_v*)|, whose cosine is the *vitribhalagna* altitude sine *S_v* = *R* cos(φ ± δ_v)! Dividing (*R*/2)² = *R*²/4 by *S_v* gives *cheda* = *R*² / (4 *S_v*), matching Verse 5.4!
 
 ## 5.23
 
 ### Meaning
-The sine of the difference between the *vitribhalagna* and the Sun divided by that [divisor] gives the *lambana* in *ghaṭikā*s; from the sum or difference of the declination of the *vitribhalagna*, the [Moon's] latitude (*vikṣepa*), and the local latitude (*akṣāṃśa*),
+
+Dividing the sine of the difference between the *vitribhalagna* and the Sun by that *cheda* gives the *lambana* in *ghaṭikās* and fractions; and taking the sine of the sum or difference of the *vitribhalagna* declination, lunar latitude, and terrestrial latitude—
 
 ### Explanation
-Dividing $\sin(\lambda_\odot - \lambda_V)$ by the *cheda* from Verse 5.22 gives the *lambana* in *ghaṭikā*s. For the *avanati*, one combines the *vitribha* zenith distance with the Moon's *vikṣepa* (adding or subtracting by direction) to get the Moon's *dṛkkṣepa* arc.
+
+Computes *lambana* = *R* sin(*λ_Sun* − *λ_v*) / *cheda*, and forms the *dṛkkṣepa* zenith distance as |φ ± δ_v ± β| for the *avanati* calculation in the next verse.
 
 ## 5.24
 
 ### Meaning
-the sine [of that arc] multiplied by the difference of the mean daily motions of the Moon and the Sun and divided by 15 times the *trijyā* is the *avanati*.
+
+Multiplying that sine (*dṛkkṣepa-jyā*) by the difference between the mean daily motions of the Moon and Sun, scaled by 15 (matching the 1/15 parallax ratio of Verse 5.11, printed as *pañcadaśabhirguṇitā*), and dividing by the radius gives the *avanati*.
 
 ### Explanation
-Taking the sine of the arc from Verse 5.23 (which is the Moon's *dṛkkṣepa*, also used as a close approximation for the Sun's *dṛkkṣepa*), multiplying by $(\text{motion}_{\text{Moon}} - \text{motion}_{\text{Sun}})$, and dividing by $15 R$ directly yields the relative *avanati* in a single step, bypassing the separate solar and lunar calculations of Verses 5.11–12.
+
+Calculates the *avanati* (latitudinal parallax in arcminutes) directly from *R* sin(φ ± δ_v ± β) × (*v_Moon* − *v_Sun*) / (15 × *R*), matching the 49' maximum horizontal parallax difference of Verse 5.11 (note that the printed reading *pañcadaśabhirguṇitā* stands for the 15-factor scaling in the denominator/conversion relative to *tithi* or *aṅgula* units).
 
 ## 5.25
 
 ### Meaning
-The rest is clear as before, [when computed] with the true Sun, Moon, and node stated by Brahma [i.e. in this *Brāhmasphuṭasiddhānta*]; because those stated by Āryabhaṭa and others are inaccurate, therefore [their eclipse calculation] is inaccurate.
+
+All remaining steps are accurate as before using the true Sun, Moon, and node taught in the *Brāhma* system; because those taught by Āryabhaṭa and others are inaccurate, their solar eclipses are likewise inaccurate.
 
 ### Explanation
-Brahmagupta stresses that even the best parallax formulas cannot yield accurate eclipses if the underlying longitudes of the Sun, Moon, and lunar node (*pāta*) are flawed, asserting the superiority of the *Brāhmasphuṭasiddhānta* parameters over those of Āryabhaṭa and earlier authors.
+
+Concludes the solar eclipse chapter by reiterating that reliable solar eclipse predictions depend on the underlying accuracy of the true solar, lunar, and nodal longitudes as well as the parallax formulation.
 
 ## 5.26
 
 ### Meaning
-When only an *aṅgula* remains [uneclipsed] on the Moon's disc, the colour becomes red; of the Sun, however, the colour is everywhere declared to be black.
+
+When only one *aṅgula* (or small rim) remains uneclipsed on the lunar disc, its color appears red; whereas the color of an eclipsed Sun is everywhere prescribed as black.
 
 ### Explanation
-Brahmagupta notes the optical difference between total/near-total lunar and solar eclipses: in a lunar eclipse, when the Moon is nearly or completely immersed (within one *aṅgula*), it appears coppery-red (*rakta*) due to Earth's atmospheric refraction; in a solar eclipse, because the dark lunar disc itself is the occulting body, the eclipsed portion of the Sun always appears black (*kṛṣṇa*).
+
+Contrasts the visual appearance of near-total lunar eclipses (reddish hue from Earth's atmosphere) with solar eclipses (dark black silhouette of the unilluminated lunar disc against the Sun).
 
 ## 5.27
 
 ### Meaning
-On the desired obscured portion, totality, half-duration, *avanati*, *lambana*, and the rest, this fifth chapter on the solar eclipse consists of twenty-six *Āryā* verses.
+
+Thus is completed the fifth chapter on solar eclipses (*Arkagrahaṇa*), in twenty-seven (colophon: twenty-six, *ṣaḍviṃśatyā*) *āryā* verses, treating desired obscuration, totality, half-duration, *avanati*, *lambana*, and the rest.
 
 ### Explanation
-This concluding summary verse enumerates the topics of Chapter 5 and counts twenty-six *Āryā* verses preceding this summary verse (twenty-seven verses in total).
+
+The colophon verse summarizes Chapter 5's contents; Dvivedin's printed edition numbers twenty-seven verses (`5.1`–`5.27`).
 
 ## Sources
-- Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), Chapter 5 (*Sūryagrahaṇādhikāraḥ*), edited with the Sanskrit commentary *Vāsanā* / *Tilaka* by Sudhākara Dvivedin (Benares: Medical Hall Press, 1902), pp. 79–92 ([Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976)).
+
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

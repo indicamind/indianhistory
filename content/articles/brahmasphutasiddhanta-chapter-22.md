@@ -1,601 +1,596 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 22: on astronomical instruments and automata'
+title: "Brahmasphutasiddhanta — Chapter 22"
 excerpt: >-
-  An original meaning and contextual explanation of every verse in Brahmagupta’s
-  Yantrādhyāya, describing observational and surveying instruments, clepsydras,
-  hydraulic automata, and the mercury wheel.
+  An English translation and mathematical explanation of all fifty-seven verses of
+  Chapter 22 (Yantrādhyāya) of Brahmagupta's Brahmasphutasiddhanta, describing
+  astronomical sighting instruments (bow, quadrant, ring, observational staff,
+  gnomon, clepsydra, hemispherical dial, scissor dial, and level board),
+  two-station height surveying, water-driven automata, and a mercury-filled
+  rotating wheel.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 22
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 6f84c68fa016d2ef9d24afa0d9b5e164080749f6dd70bb234e14f78740c8521c
+textSourceHash: "6f84c68fa016d2ef9d24afa0d9b5e164080749f6dd70bb234e14f78740c8521c"
 ---
 
-In the twenty-second chapter of the *Brāhmasphuṭasiddhānta*, titled *Yantrādhyāya* (“Chapter on Instruments”), Brahmagupta describes the mechanical and observational instruments used to determine time, solar and planetary positions, terrestrial directions, and heights of distant objects. He enumerates nine primary instruments—the semicircular bow (*dhanus*), quadrant (*turyagola*), ring (*cakra*), staff (*yaṣṭi*), gnomon (*śaṅku*), sinking-bowl clepsydra (*ghaṭikā*), hemisphere (*kapālaka*), shears (*kartarī*), and horizontal dial (*pīṭha*)—along with eight auxiliary tools. The final section (22.46–57) details water-driven *nāḍikā* clocks, mechanical automata (figures ejecting pellets, battling warriors, a peacock swallowing a snake, drums and bells), and a hollow-spoked mercury wheel (*svayaṃvaha*) intended to rotate continuously.
+In Chapter 22 (*Yantrādhyāya*, "Chapter on Astronomical Instruments"), Brahmagupta describes the practical observational, timekeeping, and surveying devices required to test and calibrate spherical astronomy. Opening with a defense of his *Brāhma* sphere against Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra (22.1–22.4), he enumerates nine principal instruments—the *dhanus* (semicircle), *turyagolaka* (quadrant), *cakra* (graduated ring), *yaṣṭi* (observational staff), *śaṅku* (gnomon), *ghaṭikā* (sinking-bowl water clock), *kapālaka* (hemispherical sundial), *karttarī* (scissor dial), and *pīṭha* (horizontal ring/board)—alongside eight auxiliary calibration tools.
 
-Each **Meaning** renders the Sanskrit verse into direct English. Each **Explanation** follows the instrument’s geometry, operation, and mathematical context. [1]
+He explains how to sight solar altitudes, find elapsed *ghaṭikās* graphically without tables, measure angular separations between the Sun and Moon with a pivoted two-staff *yaṣṭi*, and survey building heights using sighting rods (*śalākā*). In the final section (22.46–22.57), Brahmagupta details automated water-clock mechanisms (*nāḍikākriyāyantra*)—using mercury-weighted gourd floats (*dvipāradam alābu*) to drive mechanical figures, bells, and drums—as well as a light wooden wheel half-filled with mercury (*pārada-cakra*) designed for continuous rotation. Each **Meaning** translates the Sanskrit directly, and each **Explanation** explains the instrument's construction and operating principle. [1]
 
 ## 22.1
 
 ### Meaning
 
-Because the sphere-knower demonstrates as if directly before the eyes what has been taught here beginning with mean motions, teacherhood belongs to the knower of the sphere and to no other.
+Because the astronomical theory starting with mean motions declared here is shown as if directly before the eyes by the celestial sphere, mastery (*ācāryatva*) belongs to the knower of the sphere, and to no other.
 
 ### Explanation
 
-Brahmagupta opens the *Yantrādhyāya* by linking observational instruments to spherical astronomy: only the *golavid* (knower of the sphere) can visibly demonstrate the mathematical rules of planetary motion.
+Establishes direct geometric visualization on the armillary sphere (*gola*) as the hallmark of a true astronomical master.
 
 ## 22.2
 
 ### Meaning
 
-Because the sphere was not understood by teachers such as Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, therefore the *Brāhma* sphere has been made clear.
+Because the sphere was not properly known by masters such as Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra, therefore the *Brāhma* sphere has been made clear.
 
 ### Explanation
 
-Brahmagupta criticizes his predecessors—Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra—claiming they did not grasp spherical geometry fully, which motivated his own exposition.
+Reiterates Brahmagupta's critique of earlier astronomers, framing his *Brāhmasphuṭasiddhānta* spherical model as a correction of their geometry.
 
 ## 22.3
 
 ### Meaning
 
-A mathematician is a knower of the sphere, and a knower of the sphere understands planetary motion; how can one who is outside mathematics and the sphere know planetary motion?
+He who knows mathematics knows the sphere, and he who knows the sphere knows the motion of the planets; how can one who stands outside mathematics and the sphere know planetary motion?
 
 ### Explanation
 
-Mathematical skill (*gaṇita*) and spherical geometry (*gola*) are inseparable prerequisites for understanding planetary motion.
+Links mathematical computation (*gaṇita*), spherical geometry (*gola*), and observational kinematics as an inseparable triad.
 
 ## 22.4
 
 ### Meaning
 
-Since an exact division of the sphere cannot be made without instruments, I shall therefore state a concise chapter on instruments for the sake of clarity.
+Because determining the sphere's measurements is impossible without instruments (*yantra*), I shall therefore expound the *Yantrādhyāya* concisely and clearly.
 
 ### Explanation
 
-Observational verification and angular measurement on the celestial sphere require physical instruments (*yantra*), which Brahmagupta now presents concisely.
+Introduces observational instruments (*yantras*) as the empirical bridge between spherical theory and real-sky measurement.
 
 ## 22.5
 
 ### Meaning
 
-Hence there are seventeen time-instruments: the bow (*dhanus*), quadrant (*turyagola*), ring (*cakra*), staff (*yaṣṭi*), gnomon (*śaṅku*), water-clock (*ghaṭikā*), bowl (*kapālaka*), shears (*kartarī*), and plate (*pīṭha*),
+Hence there are the time-instruments (*saptadaśakālayantrāṇi*, or seventeen time-instruments / the bow, etc.): the bow/semicircle (*dhanus*), quadrant (*turyagolaka*), ring/circle (*cakra*), staff (*yaṣṭi*), gnomon (*śaṅku*), water-clock (*ghaṭikā*), hemispherical bowl (*kapālaka*), scissors (*karttarī*), and horizontal pedestal (*pīṭha*).
 
 ### Explanation
 
-Brahmagupta lists the nine principal instruments (which, with their variants or auxiliary combinations, count as seventeen time-instruments): *dhanus* (semicircle), *turyagola* (quadrant), *cakra* (full circle), *yaṣṭi* (staff), *śaṅku* (gnomon), *ghaṭikā* (sinking bowl), *kapāla* (hemispherical dial), *kartarī* (shears dial), and *pīṭha* (horizontal plate).
+Enumerates the nine primary astronomical instruments covered in the chapter (together with auxiliary variants/mechanisms totaling seventeen timekeeping devices).
 
 ## 22.6
 
 ### Meaning
 
-Water, compass, plumb-line, hypotenuse-rod, shadow, midday, the Sun, and latitude—these eight are their auxiliary means for knowing elapsed or remaining time (*natakāla*).
+Water (*salila*), compass (*bhrama*), plumb-line (*avalamba*), hypotenuse (*karṇa*), shadow (*chāyā*), midday (*dinārdha*), the Sun (*arka*), and latitude (*akṣa*): these eight are their aids (*saṃsādhana*) for knowing hour-angle time (*natakāla*).
 
 ### Explanation
 
-The eight auxiliary means (*saṃsādhanāni*) used to level, orient, and calibrate the instruments are: water (*salila*) for leveling, compass (*bhrama*) for drawing circles, plumb-line (*avalamba*) for verticality, hypotenuse-rod (*karṇa*), shadow (*chāyā*), midday (*dinārdha*), the Sun (*arka*), and terrestrial latitude (*akṣa*).
+Lists the eight calibration tools and physical quantities needed to level, orient, and read the instruments: a water level, rotating pointer/compass, plumb bob, chord/hypotenuse, gnomon shadow, noon meridian, solar longitude, and local latitude.
 
 ## 22.7
 
 ### Meaning
 
-Leveling is to be achieved by water, a circle by the compass, verticality by the plumb-line, and inclination by the hypotenuse-rod; I shall expound the nine [instruments] together with the others already mentioned.
+Levelness is established with water, circularity with a compass (*bhrama*), verticality with a plumb-line (*avalamba*), and [alignment] with a transverse hypotenuse (*tiryakkarṇa*) and the others stated; I shall now describe the nine instruments.
 
 ### Explanation
 
-This verse specifies the mechanical role of the auxiliary tools—water levels the plane, the compass inscribes circles, the plumb-line establishes the vertical, and the hypotenuse-rod sets oblique angles.
+Specifies how the builder verifies horizontal, circular, and plumb alignment before taking observations.
 
 ## 22.8
 
 ### Meaning
 
-The bow is to be held such that the shadow matches [the computed shadow], as the altitude degrees; from the middle of the bow, the elapsed or remaining ghaṭikās of the day are freed from one’s plumb-line.
+Hold the bow (*dhanus*, graduated semicircle) so that the shadow [of its central pin] falls evenly along it, showing the altitude degrees (*unnatabhāgāḥ*); the remaining *ghaṭikās* of the day are read from the center of the bow released along its plumb-line.
 
 ### Explanation
 
-In the *dhanuryantra* (a $180^\circ$ graduated semicircular arc with a chord/string and central pin), tilting the bow so the pin’s shadow falls on the opposite rim measures the Sun’s altitude, from which *ghaṭikās* are read off.
+Describes sighting the Sun's altitude `a` on a vertical semicircular protractor (`dhanuryantra`) equipped with a plumb-line from its center.
 
 ## 22.9
 
 ### Meaning
 
-Or it is to be held level so that the shadow of the chord’s center falls [on the arc]; the desired ghaṭikās from the *agrā* are those traversed by the shadow of the chord’s center.
+Or hold it horizontally/evenly so that the chord (*jyā*) and shadow meet at the middle; the desired *ghaṭikās* elapsed are read from the tip via the shadow at the center of the chord.
 
 ### Explanation
 
-Holding the *dhanuryantra* in the vertical plane of the Sun (like a *dṛgmaṇḍala*) lets the shadow of the central pin fall directly on the graduated arc, giving the elapsed *ghaṭikās* measured from the rising-amplitude mark (*agrā*).
+Uses the bowstring (*jyā*) and arrow-rod of the semicircular *dhanus* to align the shadow and read altitude/time directly.
 
 ## 22.10
 
 ### Meaning
 
-Ghaṭikās are obtained from one’s own gnomon-divisions taken separately from half the equinoctial-horizon chord; the bow-instrument is half of a circle marked with 180 degrees.
+In half of a circle marked with one hundred and eighty degrees (`sāśītiśatāṃśakāṅkam`), the *ghaṭikās* are determined separately from one's *śaṅku* degrees and from half the horizon-colatitude sine: this is the *dhanuryantra*.
 
 ### Explanation
 
-The *dhanuryantra* is a $180^\circ$ semicircle (*sa-aśīti-śata-aṃśaka-aṅkam*) used to convert observed gnomon shadows and *śaṅku* projections into time.
+Specifies the 180°-graduated semicircle construction of the *dhanuryantra* and notes how observed altitude converts into *ghaṭikās*.
 
 ## 22.11
 
 ### Meaning
 
-Those who say that the desired ghaṭikās are proportional to the midday altitude degrees and half-day nāḍīs are fools, because that shadow is not equal to the desired shadow.
+Those who say that the midday altitude degrees (*madhyadivasonnatāṃśas*) give the half-day *nāḍīs* proportionately are fools, because the midday shadow is not proportional to an arbitrary shadow.
 
 ### Explanation
 
-Brahmagupta ridicules the naive linear rule $\text{time} = (\text{altitude}/\text{midday altitude}) \times \text{half-day}$, noting that solar altitude varies sinusoidally rather than linearly with hour angle.
+Criticizes naive linear approximations that assume time since sunrise scales linearly with solar altitude `a` (`t / half_day ≠ a / a_noon`, since `sin a` varies sinusoidally with hour angle).
 
 ## 22.12
 
 ### Meaning
 
-Having taken the chord on one’s diurnal circle, the *agrā*, *natajyā*, and *unnatajyā* are to be constructed by proportion; and so too in the quadrant (*turyagola*) and the ring (*cakra*).
+Having posited the sine on the diurnal circle (*svāhorātra*), the *agrā*, *nata* sine, *unnata* sine, and radius (*trijyā*) are to be computed by proportion—and likewise for the quadrant (*turyagolaka*) and the full ring (*cakraka*).
 
 ### Explanation
 
-Accurate timekeeping on the *dhanus*, *turyagola*, and *cakra* requires scaling the observed altitude sine (*śaṅku*) into the diurnal circle’s chord by proportion with the day-radius (*svāhorātra*) and *agrā*.
+Gives the exact trigonometric conversion from observed altitude `a` to hour angle `H` using the diurnal-circle projection, applicable equally to the semicircle, quadrant, and full ring.
 
 ## 22.13
 
 ### Meaning
 
-On a staff marked with day-ghaṭikās, [mark] the reversed *natajyā*, *agrā*, and *unnatajyā*; a pin at the center of the compass-plane—from the tip of its shadow come the *nata* nāḍīs.
+On a staff (*yaṣṭi*) marked with daytime *ghaṭikās*, place the reversed *nata* sine tip and *unnata* sine, and a sighting pin (*śalākā*) in the cardinal middle: from its shadow-tip come the *nata* *nāḍīs* (*ghaṭikās*).
 
 ### Explanation
 
-On a horizontal dial-board oriented to the cardinal directions, a central vertical pin casts a shadow onto a scale calibrated with the day’s *natajyā* and *unnatajyā*, directly indicating hour-angle *nāḍīs* before or after noon.
+Describes calibrating a sighting staff or quadrant/ring with a central pin so the shadow-tip reads hour-angle *ghaṭikās* directly.
 
 ## 22.14
 
 ### Meaning
 
-Standing behind the bow, the observer sights with the eye placed at the middle of the chord; the desired interval on the bow is the *natajyā* of the shadow’s *unnatajyā*.
+By an observer behind the bow sighting along the middle of the bowstring (*jyāmadhya*), the desired interval between the *nata* sine and the shadow-*unnata* sine is read on the bow (*dhanus*).
 
 ### Explanation
 
-Using the *dhanuryantra* by direct sighting from the center of its chord toward a celestial body measures its altitude or zenith distance along the graduated arc.
+Applies the *dhanus* as an aiming sighting instrument by aligning the eye behind the arc with the center of the chord.
 
 ## 22.15
 
 ### Meaning
 
-Taking the half-chord of sight as the *dṛgjyā*, the *natajīvā* portion, and the Earth-altitude sine (*unnatajyā*) on the bow, one should apply whatever rules of *nāḍikā* and the rest have been stated.
+Treating the half-chord as the line of sight (*dṛṣṭi*), the *dṛgjyā*, the *nata*-sine degrees, and the *unnata* sine on the Earth/bow, one should apply whatever *nāḍikā* calculation is appropriate.
 
 ### Explanation
 
-Once the altitude/zenith-distance angle is read off the bow, all standard *tri-praśna* (three-problem) time and direction formulas apply directly.
+Links the physical chord and plumb components on the bow directly to the spherical *dṛgjyā* and *śaṅku* sines.
 
 ## 22.16
 
 ### Meaning
 
-Or taking the plumb-line as the *śalākā* and the half-chord as the *yaṣṭi* on the bow, one may derive terrestrial height and perpendicular distance by the rules stated for the staff.
+Or treating the plumb-line (*avalambana*) as a sighting rod (*śalākā*) and the half-chord as a staff (*yaṣṭi*) on the bow, one should derive the plumb/height from the ground height by the rules declared for the staff.
 
 ### Explanation
 
-The *dhanuryantra* can also function as a surveying instrument: the plumb-line and half-chord serve as the sighting rod and base staff for the height-and-distance rules given later (22.32–37).
+Adapts the *dhanuryantra* for terrestrial surveying (measuring heights of towers or hills) using the same proportions as the *yaṣṭi* (22.32–22.38).
 
 ## 22.17
 
 ### Meaning
 
-Half of the bow, marked with ninety degrees, is the quadrant (*turyagola*) instrument; here also, *ghaṭikās*, *nata* and *unnata* degrees, and half the separation of planets are to be declared as for the bow.
+Half of the bow marked with ninety degrees (`navatyā`) is the quadrant instrument (*turyagolaka*); here, as with the bow, read *ghaṭikās*, *nata* and *unnata* degrees, and half the angular separation of planets.
 
 ### Explanation
 
-The *turyagola* is a $90^\circ$ graduated quarter-circle; its operation for time, altitude, and angular separation mirrors that of the *dhanuryantra*.
+Defines the *turyagolaka* (90° quadrant) for measuring altitudes, *ghaṭikās*, and angular distances between celestial bodies.
 
 ## 22.18
 
 ### Meaning
 
-Having pierced the ring (*cakra*) marked with 360 degrees on its circumference up to the end of Pisces, with a plumb-line from the center of the ring-plate, the result here is equal to that of the bow.
+On a ring (*cakra*) marked around its circumference with the 360° of a circle ending at Pisces, sighting through the ring with a pointer/leaf (*cakrakapatra*) and plumb-line from the center gives results just like the bow.
 
 ### Explanation
 
-The *cakrayantra* is a full $360^\circ$ circular ring with a sighting aperture and central plumb-line; held vertically toward the Sun or a star, it yields the same measurements as the *dhanuryantra*.
+Describes the *cakrayantra* (full 360° graduated circle/astrolabe-ring suspended vertically with a central plumb or rotating alidade).
 
 ## 22.19
 
 ### Meaning
 
-The staff (*yaṣṭi*) is to be held obliquely so that it casts no shadow; its plumb-line is the *śaṅku*, the distance [from its base to the plumb-foot] is the *dṛgjyā*, and by proportion come the day-radius and the *agrā*.
+A staff (*yaṣṭi*) is held obliquely [pointing at the Sun] so that its shadow vanishes (*naṣṭacchāyā*); its plumb-line (*avalambaka*) is the *śaṅku* (altitude), and the distance to the base of the *dṛgjyā* gives by proportion the half-day radius (*svāhorātrārdha*) and *agrā*.
 
 ### Explanation
 
-Pointing a staff of fixed length $L$ directly at the Sun (until it casts no side-shadow) turns the staff into the hypotenuse $L$; its vertical drop is the *śaṅku*, and its horizontal projection is the *dṛgjyā*.
+Introduces the *yaṣṭiyantra* (observational staff of standard length `R`): aiming the staff directly at the Sun until it casts no lateral shadow makes its vertical plumb-drop equal to `śaṅku` (`R sin a`) and its horizontal shadow-base equal to `dṛgjyā` (`R cos a`).
 
 ## 22.20
 
 ### Meaning
 
-Having drawn a circle on the ground with radius equal to the staff, and another inside it with radius equal to half the day-radius, marked with sixty ghaṭikās on its circumference,
+Draw a circle on the ground with radius equal to the staff (*yaṣṭivyāsārdha*), and another circle inside it with radius equal to half the day-radius (*svāhorātrārdhārdha*), marked around its circumference with sixty *ghaṭikās*.
 
 ### Explanation
 
-This begins the graphical *yaṣṭiyantra* construction for finding time: two concentric circles are drawn on level ground, the outer of radius $L$ (staff length) and the inner of radius equal to the day-radius (scaled to $L$), graduated into 60 *ghaṭikās*.
+Prepares a horizontal graphical dial (`yaṣṭi` circle + scaled diurnal circle divided into 60 *ghaṭikās*) for reading time directly without calculation (continued in 22.21–22.23).
 
 ## 22.21
 
 ### Meaning
 
-On the staff-radius circle, with a chord equal to the distance between the *agrā* and the staff-tip on the arc, the ghaṭikās on the second circle are elapsed [in the forenoon] or remaining [in the afternoon].
+In the staff-radius circle, mark the *agrā*, and with a chord equal to the interval between the *agrā* and the staff-tip (*yaṣṭyagra*) on the arc, read elapsed or remaining *ghaṭikās* on the second circle from east or west.
 
 ### Explanation
 
-Measuring the chord between the *agrā* mark and the staff’s horizontal projection and transferring it to the inner day-radius circle directly gives the elapsed *ghaṭikās* since sunrise (in the east) or remaining until sunset (in the west).
+Projects the staff's horizontal tip onto the ground diagram relative to the *agrā* line so the corresponding chord on the inner diurnal circle reads elapsed/remaining *ghaṭikās* visually.
 
 ## 22.22
 
 ### Meaning
 
-The radius multiplied by half the distance [between the *agrā* and staff-tip] and divided by the staff’s day-radius—twice the arc-degrees of the result, or divided by six, are the ghaṭikās.
+Multiply the radius (*trijyā*) by half the chord-interval (`antaradala`) and divide by the day-radius (`svāhorātrārdha`) of the staff; twice the arc-degrees divided by six gives the *ghaṭikās*.
 
 ### Explanation
 
-Giving the numerical formula equivalent to 22.20–21:
-$$\theta = 2 \arcsin\!\left(\frac{R \cdot (d/2)}{r_{\text{day}}}\right), \qquad \text{ghaṭikās} = \frac{\theta}{6^\circ}$$
-(since 1 *ghaṭikā* = $6^\circ$ of rotation).
+Converts the graphical staff-chord interval `c` numerically into *ghaṭikās*: `2 · arcsin(R · c / (2 · svāhorātrārdha)) / 6°`.
 
 ## 22.23
 
 ### Meaning
 
-Or on the staff-radius circle, the ghaṭikās [are found] from the base of the gnomon (*śaṅkutala*); by the rule of the plumb-line, the elapsed or remaining ghaṭikās of the day [are obtained].
+Or in the staff-radius circle, the *ghaṭikās* are found from the *śaṅkutala* (gnomon-base distance) from the origin using a plumb-thread, giving the elapsed and remaining *ghaṭikās* of the day.
 
 ### Explanation
 
-Equivalently, using the staff’s vertical plumb-line as the *śaṅku* and applying the standard *tri-praśna* calculation yields the elapsed or remaining *ghaṭikās*.
+Uses the projection of the staff-plumb base (*śaṅkutala*) along the meridian/east-west lines to read daytime *ghaṭikās*.
 
 ## 22.24
 
 ### Meaning
 
-Having made a circle on the ground with radius equal to the staff and marked with 360 degrees, two staffs are threaded on a central pin at their bases and tied separately at their tips;
+Having drawn a circle on the ground with radius equal to the staff and graduated with the 360° of a circle, pivot two staffs at their bases on a peg (*kīlaprote*) with a cord tied separately to their tips—
 
 ### Explanation
 
-To measure the angular separation between two celestial bodies (such as the Sun and Moon), two equal staffs of length $L$ are pivoted on a central pin over a $360^\circ$ circle, with a taut string connecting their tips.
+Sets up the two-staff sighting device (resembling a cross-staff / triquetrum / *dioptra* pair on a pivot) for measuring angular separation between two celestial bodies (continued in 22.25–22.26).
 
 ## 22.25
 
 ### Meaning
 
-With those two, the Sun and Moon are to be sighted by the string placed at their tips; the degrees of arc corresponding to the string-chord, divided by twelve (*arka*), are the tithis.
+—aim those two staffs at the Sun and the Moon simultaneously; the degrees corresponding to the chord-length of the stretched cord between their tips, divided by twelve (`arkavibhājitāḥ`), give the *tithis*.
 
 ### Explanation
 
-Sighting the Sun along one staff and the Moon along the other, the string between their tips measures the chord of their angular separation $\Delta\lambda$. Dividing $\Delta\lambda$ in degrees by $12^\circ$ gives the lunar *tithi*.
+Aiming one staff at the Sun and the other at the Moon turns their pivoted angle into the true angular elongation `Δθ`; dividing `Δθ` by `12°` yields the current *tithi*.
 
 ## 22.26
 
 ### Meaning
 
-The radius multiplied by half the string and divided by the staff—twice the arc of the result, or the interval between the Sun and Moon on a circle drawn with any desired radius.
+Multiply the radius (*trijyā*) by half the cord-length (`sūtrārdha`) and divide by the staff length (`yaṣṭi`): twice the arc of the quotient gives the angular separation between the Sun and Moon in a circle of any chosen radius.
 
 ### Explanation
 
-Numerically:
-$$\Delta\lambda = 2 \arcsin\!\left(\frac{R \cdot (s/2)}{L}\right)$$
-where $s$ is the string length between the two staff tips and $L$ is the staff length.
+Computes the exact central angle `Δθ = 2 · arcsin((R · cord / 2) / yaṣṭi)` between the two sighted directions.
 
 ## 22.27
 
 ### Meaning
 
-From the plumb-line and gnomon of the staff held at the center at ingress and egress [of the shadow], by reason of declination, the east-west line is to be determined, and from the *matsya* (fish-figure) the north-south line.
+For a staff held at the center [of a circle], the plumb (*lambaka*) and gnomon (*śaṅku*) at entry and exit [give] east and west by means of declination, and north and south are established by a *matsya* (intersecting-arc bisector).
 
 ### Explanation
 
-Using the *yaṣṭi* at equal morning and evening altitudes (shadow ingress and egress on a circle), correcting for solar declination shift gives the true east-west line, and the perpendicular *matsya* construction gives the north-south meridian.
+Determines the cardinal directions on the ground circle using morning/afternoon equal-shadow entry and exit points adjusted for changing solar declination.
 
 ## 22.28
 
 ### Meaning
 
-The sum or difference of the *śaṅkutala* and *agrā* according to opposite or same direction is the *bhuja*; subtracting the square of the *bhuja* from the square of the *dṛgjyā* hypotenuse, the square root is the east-west *koṭi*.
+The sum or difference of the *śaṅkutala* and *agrā* (according to opposite or same direction) is the *bhuja*; subtracting the square of the *bhuja* from the square of the *dṛgjyā* (*karṇa*) and taking the square root gives the east-west *koṭi*.
 
 ### Explanation
 
-With *śaṅkutala* and *agrā* combined (added if opposite in direction, subtracted if same) to form the north-south *bhuja*, the east-west *koṭi* is $\sqrt{\text{dṛgjyā}^2 - \text{bhuja}^2}$.
+Resolves the horizontal shadow/staff projection into its north-south component (`bhuja = |śaṅkutala ± agrā|`) and east-west component (`koṭi = √(dṛgjyā² − bhuja²)`).
 
 ## 22.29
 
 ### Meaning
 
-The interval between the rising-setting line and the gnomon, divided by the gnomon and multiplied by twelve (*arka*), is the equinoctial shadow (*viṣuvacchāyā*); or thus without the rising-setting line,
+The distance between the *śaṅku* and the rising-and-setting line (*udayāstasūtra*), divided by the *śaṅku* and multiplied by twelve (`arka`), gives the equinoctial shadow (*viṣuvacchāyā*); or it is found thus without the rising-setting line—
 
 ### Explanation
 
-From a single staff observation, the equinoctial shadow *palabhā* (for a 12-aṅgula gnomon) is:
-$$\text{palabhā} = \frac{12 \cdot (\text{śaṅkutala–udayāsta interval})}{\text{śaṅku}}$$
+Computes `viṣuvacchāyā = 12 · tan φ` directly from a single altitude observation (`12 · śaṅku_to_rising_line / śaṅku`), and introduces the two-observation method in 22.30.
 
 ## 22.30
 
 ### Meaning
 
-The difference or sum of two intervals of the east-west *śaṅkutala*, according to same or opposite directions, multiplied by twelve and divided by the difference of the gnomons, is the equinoctial shadow.
+—take the difference or sum of two east-west *śaṅkutala* distances (when of the same or opposite directions), multiply by twelve, and divide by the difference of the *śaṅkus*: this gives the equinoctial shadow (*viṣuvacchāyā*).
 
 ### Explanation
 
-Using two observations on the same day (eliminating the unknown *agrā* / rising-setting line):
-$$\text{palabhā} = \frac{12 \cdot |\text{bhuja}_1 \pm \text{bhuja}_2|}{|\text{śaṅku}_1 - \text{śaṅku}_2|}$$
+Eliminates unknown solar declination (`agrā`) using two observations:
+`viṣuvacchāyā = 12 · (śaṅkutala_1 ∓ śaṅkutala_2) / |śaṅku_1 − śaṅku_2|`.
 
 ## 22.31
 
 ### Meaning
 
-The sum of the gnomon’s east-west intervals and the *śaṅku-agra* [or] their difference, north or south, multiplied by the cosine of latitude (*lamba*) and divided by the staff, gives the Sun from the declination-sine as before.
+The sum of the *śaṅku*'s east-west distance and the *śaṅku*'s tip in the north, or their difference in the south, multiplied by the *lamba* (`R cos φ`) and divided by the staff (*yaṣṭi*), gives the declination sine (*krāntijyā*), and thence the Sun as before.
 
 ### Explanation
 
-From the north-south *bhuja* component and the staff length, multiplying by $\cos\phi$ (*lambajyā*) and dividing by $L$ gives $\sin\delta$ (the sine of solar declination), from which the Sun’s longitude is found.
+Inverts the staff projection to recover solar declination (`krāntijyā = (R cos φ · agrā_component) / yaṣṭi`) and solar longitude.
 
 ## 22.32
 
 ### Meaning
 
-The displacement (*apasṛti*) multiplied by the other rod (*śalākā*) and divided by the difference of the rods is the ground-distance; the ground-distance multiplied by its own rod and divided by the staff is the height of a building or the like.
+The horizontal shift (*apasṛti*) multiplied by the other sighting-pin (*śalākā*) and divided by the difference of the two sighting-pins is the ground distance (*bhū*); the ground distance multiplied by its own pin and divided by the staff (*yaṣṭi*) is the height of a building, etc.
 
 ### Explanation
 
-This begins Brahmagupta’s surveying rules using a vertical staff (*yaṣṭi*) and horizontal sighting rod (*śalākā*) at two positions separated by displacement $a$ (*apasṛti*):
-$$\text{Base distance } b_1 = \frac{a \cdot s_2}{s_1 - s_2}, \qquad \text{Height } H = \frac{b_1 \cdot s_1}{L}$$
+Surveys an inaccessible building's height `H` and distance `D` with a staff of length `L` and two vertical sighting pins `s_1, s_2` shifted horizontally by `Δd`:
+`D = (Δd · s_2) / (s_2 − s_1)` (from the farther/nearer station), and `H = (D · s_1) / L`.
 
 ## 22.33
 
 ### Meaning
 
-The displacement multiplied by the sight-distance (*dṛṣṭi*) and divided by the difference of the sight-distances is the ground-distance; the ground-distance divided by its own sight-distance and multiplied by the rod (*śalākā*) is the height.
+The horizontal shift (*apasṛti*) multiplied by the line of sight (*dṛṣṭi*) and divided by the difference of the lines of sight is the ground distance (*bhūmi*); the ground distance divided by its own line of sight and multiplied by the sighting-pin (*śalākā*) gives the true height.
 
 ### Explanation
 
-When the eye moves back by $a$ along level ground to sight the top of the building over the top of a fixed vertical rod of height $s$, with eye-to-rod distances $d_1, d_2$:
-$$b_1 = \frac{a \cdot d_1}{d_2 - d_1}, \qquad H = \frac{b_1 \cdot s}{d_1}$$
+Surveys height and distance using the hypotenuse/line-of-sight distances `d_1, d_2` along a fixed sighting pin.
 
 ## 22.34
 
 ### Meaning
 
-The interval between the plumb-falls divided by the difference of the plumb-heights and multiplied by the greater [plumb-height]—the ground-distance is multiplied by the difference of the plumb-heights and divided by the interval between the plumb-falls.
+The difference of the plumb-base positions (*lambanipāta*) divided by the difference of the plumb-heights (*lambaucchrya*) and multiplied by the greater [gives the height]; the ground distance is [the shift] multiplied by the plumb-difference and divided by the plumb-base difference—
 
 ### Explanation
 
-When sighting the base of a building from two positions on a slope or with two vertical plumb-lines dropped from the staff, similar triangles relate the horizontal distance between the plumb-falls and the difference in plumb-heights to the ground distance.
+Applies plumb-line triangulation from two stations (continued in 22.35).
 
 ## 22.35
 
 ### Meaning
 
-Diminished by the quotient is the eye-plumb (*dṛglamba*) when the tip-plumb is less than the eye-plumb, and increased when it is greater—this is the height of the building when sighted at its base and top.
+—subtracting the quotient from the observer's plumb (*dṛglamba*) when the tip-plumb is smaller, or adding when greater, gives the height of the building when sighted at its base and top.
 
 ### Explanation
 
-Combining the two sight-lines (to the base and to the top of the building) adjusts the eye’s height (*dṛglamba*) by the quotient from 22.34 to yield the total height of the structure.
+Corrects the sighted elevation relative to the observer's eye height (*dṛglamba*) to obtain total building height from base to summit.
 
 ## 22.36
 
 ### Meaning
 
-The sight-distance multiplied by the eye-plumb and divided by the lower rod is the ground-distance; the ground-distance multiplied by the whole rod and divided by the sight-distance is the height.
+The line of sight (*dṛṣṭi*) multiplied by the observer's plumb (*dṛglamba*) and divided by the lower sighting-pin (*adhaḥśalākā*) is the ground distance (*bhūmi*); the ground distance multiplied by the whole sighting-pin and divided by the line of sight is the height.
 
 ### Explanation
 
-From a single station on level ground with a vertical rod, sighting the base of the building across a lower mark $s_{\text{low}}$ gives the ground distance $b = d \cdot h_{\text{eye}} / s_{\text{low}}$, and sighting the top across the full rod $s_{\text{full}}$ gives the height $H = b \cdot s_{\text{full}} / d$.
+Uses a single-station staff setup by sighting both the base of the building (giving ground distance `D` via `dṛglamba`) and the summit (giving total height `H`).
 
 ## 22.37
 
 ### Meaning
 
-Having measured a portion of a building, one should sight the whole building with the rod; the measured portion divided by the first rod and multiplied by the second rod is the height.
+Having measured one portion of a building [e.g., a known pillar or lower story], sight the whole building with the sighting-pin (*śalākā*): the measured portion divided by the first sighting-pin reading and multiplied by the second reading gives the total height.
 
 ### Explanation
 
-If a lower portion $h_1$ of a building is directly measurable and subtends rod-intercept $s_1$ from a fixed eye-point, while the entire building subtends $s_2$, then by similar triangles $H = h_1 \cdot s_2 / s_1$.
+Uses a known vertical reference segment `h_known` on the building itself to find total height by direct proportion: `H = h_known · s_total / s_known`.
 
 ## 22.38
 
 ### Meaning
 
-Those who say that the rod divided by the staff and multiplied by the radius gives the arc of the building’s angular distance are fools, because the sight-interval is not the zenith-distance sine (*dṛgjyā*).
+Those who say that the arc of `(śalākā · trijyā) / yaṣṭi` gives the interval to a building are fools, because the line of sight (*dṛṣṭāntara*) is not the *dṛgjyā*.
 
 ### Explanation
 
-Brahmagupta criticizes commentators who conflate a horizontal/oblique rod-ratio with a trigonometric sine-ratio on the celestial sphere.
+Points out a geometric blunder made by earlier writers who confused the straight-line distance to a building with the zenith-distance sine *dṛgjyā*.
 
 ## 22.39
 
 ### Meaning
 
-Thick by one *aṅgula* at the base, needle-pointed at the tip, twelve *aṅgulas* in height—the *śaṅkutala* and tip should be known as vertical from the plumb-line passing through the pierced tip.
+A gnomon (*śaṅku*) one *aṅgula* wide at its base, tapering to a needle-point at the top, and twelve *aṅgulas* tall is known to be vertical from a plumb-line dropped from its tip through the center of its base.
 
 ### Explanation
 
-Brahmagupta specifies the standard 12-*aṅgula* conical gnomon (*śaṅku*), calibrated to stand truly vertical by a plumb-line suspended through its apex.
+Specifies the physical construction of the standard 12-*aṅgula* conical gnomon and its plumb-bob calibration.
 
 ## 22.40
 
 ### Meaning
 
-Taking the shadow as the *dṛgjyā*, the *dṛṣṭi* [?], the shadow-hypotenuse as the staff, and the plumb-line as the *śaṅku*, one should apply in the gnomon-instrument the *ghaṭikā* rules stated for the staff.
+Treating the shadow as *dṛgjyā*, the ray/shadow-hypotenuse as *dṛṣṭi*, and the gnomon as *śaṅku* (*avalambaka*), one should determine *ghaṭikās* and the rest on the gnomon instrument just as declared for the staff (*yaṣṭi*).
 
 ### Explanation
 
-The shadow-triangle of the 12-aṅgula gnomon is geometrically identical to the *yaṣṭi* triangle, so all *ghaṭikā* formulas from 22.19–23 carry over directly.
+Maps the gnomon's 12-*aṅgula* triangle (`śaṅku = 12, chāyā, karṇa`) directly onto the *yaṣṭi* graphical dial rules of 22.19–22.23.
 
 ## 22.41
 
 ### Meaning
 
-The *ghaṭikā* is a copper vessel shaped like half a pot, with a narrow hole in the bottom at the center, such that it sinks in water sixty times in a day and night.
+The water-clock (*ghaṭikā*) is a hemispherical copper vessel shaped like half a pot (*kalasārdhākṛti*), with a small hole pierced at the center of its bottom such that it fills and sinks in water sixty times in a day and night (*dyuniśam*).
 
 ### Explanation
 
-Brahmagupta defines the sinking-bowl clepsydra (*ghaṭikā*): a hemispherical copper bowl pierced at its bottom center so that it fills and sinks once every *ghaṭikā* (24 minutes), i.e., 60 times per civil day.
+Describes the classical Indian sinking-bowl clepsydra (*ghaṭikāyantra* / *kapāla-ghaṭikā*), calibrated so each sinking equals one *ghaṭikā* (`24` minutes).
 
 ## 22.42
 
 ### Meaning
 
-With *nata* degrees below the center, the bowl-dial (*kapālaka*) [is graduated] from the middle tip of the cardinal strings; in the intervals of reversed *unnata* degrees, the nāḍīs are obtained from the intersection of the strings.
+On a hemispherical bowl (*kapālaka*) marked inside with zenith-distance degrees (`natāṃśas`), from the center/tip of a cardinal thread stretched across it, the *nāḍīs* (*ghaṭikās*) are read from the intersection of the cords at the reverse altitude-degree intervals.
 
 ### Explanation
 
-The *kapālayantra* is a hemispherical bowl with crossed cardinal threads across its rim; the shadow of the thread intersection falls on the interior graduated curves to indicate *nāḍīs*.
+Describes the *kapālayantra* (hemispherical sundial), where crossed cardinal threads cast a shadow onto internal altitude/time graduations.
 
 ## 22.43
 
 ### Meaning
 
-Or in the bowl-dial, all *nāḍikā* rules are as stated for the bow; because the shears-instrument (*kartarīyantra*) has been made coarse by others, I shall therefore expound it.
+Or in the hemispherical bowl, *nāḍikās* and the rest are found just as declared for the bow (*dhanus*); because the scissor instrument (*karttariyantra*) made by others is only approximate (*sthūlam*), I shall now describe it.
 
 ### Explanation
 
-Brahmagupta notes that the *kapālaka* shares the *dhanuryantra*’s mathematics, and introduces the *kartarīyantra* to improve on cruder earlier versions.
+Notes that the *kapālaka* uses the same semicircular geometry as the *dhanus*, and introduces the approximate *karttarī* dial.
 
 ## 22.44
 
 ### Meaning
 
-Two plates placed in the cardinal planes meet at the base, with a pin at the midpoint of the strings at their tips; from the tip of its shadow, the nāḍīs on the *kartarī* are coarse.
+Two flat boards joined along the cardinal directions at the base, with a pin (*kīla*) midway between the threads attached to their tips: from the tip of that pin's shadow, the *karttarī* gives approximate *nāḍikās*.
 
 ### Explanation
 
-The *kartarīyantra* consists of two semicircular plates joined at right angles (one in the equatorial plane, one in the meridian), with an axial gnomon pin parallel to the celestial axis; because solar declination shifts daily, a fixed scale gives approximate (*sthūla*) *nāḍīs*.
+Describes the *karttariyantra* (two hinged/crossed plates forming an equatorial or meridian shadow dial), noting its limited precision.
 
 ## 22.45
 
 ### Meaning
 
-A level plate (*pīṭha*) at eye-height, with radius equal to the staff [inside] on the circumference marked with cardinal points and 360 degrees, and a central pin—the *agrā*, *ghaṭikā*, and the rest are as stated.
+The horizontal pedestal (*pīṭha*) has a level base with eye-height/staff-radius marked around its circumference with the 360° of a circle and directions; from a central vertical pin, *ghaṭikās* and azimuths are read as stated.
 
 ### Explanation
 
-The *pīṭhayantra* is a horizontal circular dial-plate mounted at eye level, graduated to $360^\circ$ with cardinal directions and a central pin.
+Describes the *pīṭhayantra* (a level circular graduated dial with a central vertical pin serving as a horizontal azimuth and time dial).
 
 ## 22.46
 
 ### Meaning
 
-A pipe pierced at the base—its height is divided by the *ghaṭikās* of its outflow; by those resulting *aṅgulas*, the operation of the *nāḍikā* clock-instrument is established.
+A reservoir/tube (*nalaka*) pierced at its base: its total water-column height divided by the *ghaṭikās* of outflow gives the *aṅgulas* of water drop per *ghaṭikā*, by which mechanical timekeeping instruments (*nāḍikākriyāyantra*) are constructed.
 
 ### Explanation
 
-This verse begins the section on hydraulic clocks and automata: a vertical cylindrical water-reservoir (*nalaka*) drains through a bottom orifice; dividing its height by the total *ghaṭikās* of drainage calibrates the water-level drop in *aṅgulas* per *ghaṭikā*.
+Introduces outflow clepsydra automata (*nāḍikākriyāyantras*): calibrating the linear water-level drop (`h / 60 aṅgulas` per *ghaṭikā*) to drive mechanical displays (22.47–22.52).
 
 ## 22.47
 
 ### Meaning
 
-Another [instrument] has cloth strips marked with *ghaṭikā-aṅgulas* held by the water-clock; above is a hollow human figure with a transverse pin in the middle of its mouth.
+Another mechanism uses a strip (*cīrī*) marked at *ghaṭikā*-*aṅgula* intervals and held by a float/jar (*ghaṭī*); above stands a hollow figure of a man (*nara*) with a transverse peg (*kīla*) inside its mouth—
 
 ### Explanation
 
-A hollow human figure sits atop the water clock with a horizontal axle-pin in its mouth, over which runs a cloth tape (*cīrī*) graduated with *ghaṭikā* intervals.
+Begins the design of a float-driven *ghaṭikā* automaton (continued in 22.48).
 
 ## 22.48
 
 ### Meaning
 
-On the cloth strip passing over the pin are two mercury-filled gourds; as the water flows out, the figure drops a pellet, and likewise tortoises and other figures.
+—along the strip moving over the peg, a mercury-weighted gourd (*dvipāradam alābu*) descends as the water flows out, causing the figure to drop a pellet (*guṭikā*) [at each *ghaṭikā*]; and likewise a tortoise (*kūrma*) and other figures operate.
 
 ### Explanation
 
-Counterweighted by mercury-filled gourds on the descending float-tape, the mechanical figure opens its mouth and drops a pellet at each *ghaṭikā*; tortoise and other animal figures can be rigged the same way.
+Uses a sinking gourd ballasted with mercury riding on the water surface to pull a graduated cord/strip over a pulley-peg, triggering a pellet drop or mechanical motion every *ghaṭikā*.
 
 ## 22.49
 
 ### Meaning
 
-By means of water-filled vessels, a figure ejects water from its breasts, mouth, ears, and the like; or another figure attached to half of a set of four wheels made above.
+Through water-filled vessels, a figure mounted on a four-wheel mechanism pours water from its breasts, mouth, ears, and the like while attached to the other half [of the mechanism].
 
 ### Explanation
 
-Water pressure from elevated vessels drives hydraulic automata that spout water through anatomical orifices or turn a four-wheel gear train.
+Describes a hydraulic automaton driven by the clepsydra's water flow.
 
 ## 22.50
 
 ### Meaning
 
-Thus a bride and groom, joined with *nāḍikā-aṅgulas*, are to be yoked to the groom; and likewise combats of wrestlers, elephants, buffaloes, rams, and bearers of various weapons.
+In this way a bride and groom (*vadhūvara*) marked with *nāḍikā*-*aṅgulas* meet at the chosen time, and likewise staged combats of wrestlers, elephants, buffaloes, and rams bearing various weapons.
 
 ### Explanation
 
-Using the same float-and-cord escapement, animated tableaux—a bride and groom uniting, or wrestlers, elephants, buffaloes, rams, and armed warriors clashing—perform at each *ghaṭikā*.
+Describes mechanical puppet automata synchronized to water-clock intervals—wedding figures joining hands or animal/wrestler figures colliding at scheduled hours.
 
 ## 22.51
 
 ### Meaning
 
-A peacock swallows or spits out a snake by means of segments marked with *ghaṭikā-aṅgulas*; and similarly on the cloth strip by pellets, with Brahmacārins and other figures standing above.
+A peacock swallows and disgorges a snake (*mayūro ’him*) at segments marked in *ghaṭikā*-*aṅgulas*; and similarly with pellets above along the strip, figures of *brahmacārins* and others operate.
 
 ### Explanation
 
-A mechanical peacock swallows or disgorges a serpent at timed intervals, or figurines of *brahmacārins* drop pellets along the graduated tape.
+Further hydraulic/float-cord automata driven by graduated catches along the descending strip.
 
 ## 22.52
 
 ### Meaning
 
-Struck by the lifting of a pin, a drum or a bell makes a sound; thus thousands of instruments are to be constructed by this seed-principle.
+Struck by the tripping of the peg (*kīlotkṣepa*), a drum (*paṭaha*) or a bell (*ghaṇṭā*) sounds the hour; by this single seed principle (*bīja*), thousands of mechanical instruments can be devised.
 
 ### Explanation
 
-Tripping a lever-pin strikes a drum (*paṭaha*) or bell (*ghaṇṭā*) to announce the hours, and Brahmagupta remarks that countless automata can be built from this single mechanical principle (*bīja*).
+Highlights the general escapement/trigger principle (`kīlotkṣepa`) for striking bells and drums at regular *ghaṭikā* intervals.
 
 ## 22.53
 
 ### Meaning
 
-A wheel of light wood, with uniform hollow spokes at equal intervals, each spoke separate, half-filled with mercury (*rasa*), with its joints sealed tightly at the rim,
+Construct a light wooden wheel (*laghudārumayaṃ cakram*) with evenly spaced hollow spokes, each half-filled with mercury (*rasa*), and tightly sealed at the joints around the rim—
 
 ### Explanation
 
-Brahmagupta describes his *svayaṃvaha* (“self-turning”) wheel: a lightweight wooden wheel whose hollow radial spokes are individually sealed and half-filled with liquid mercury.
+Begins the description of the mercury-filled rotating wheel (*pārada-cakra*, continued in 22.54–22.56), an early Indian example of a gravity/fluid-imbalance wheel concept.
 
 ## 22.54
 
 ### Meaning
 
-Mounted on a transverse axle in the middle, its mercury flows toward the holes; as it moves upward [and downward], the wheel turns continuously by itself forever.
+—mounted on a transverse axle at its center, the mercury inside flows downward through the holes on its support, and the wheel revolves continuously just as the sky revolves.
 
 ### Explanation
 
-Brahmagupta claims that as the mercury shifts through the hollow spokes around the horizontal axle, the imbalance keeps the wheel turning perpetually—an early historical proposal for a gravity-driven perpetual-motion machine.
+Describes how mercury shifting inside the sealed hollow spokes was intended to keep the wheel turning perpetually on its axle like the celestial sphere.
 
 ## 22.55
 
 ### Meaning
 
-Having poured mercury into the holes with one’s own skill so that it flows evenly, the wheel [turns] either upright or horizontally at intervals equal to time, according to desired measures.
+Having poured mercury skillfully into the holes so that it revolves evenly, the wheel turns in measure with time at desired intervals, either upright or horizontal (*samuttānam ūrdhvam vā*).
 
 ### Explanation
 
-By carefully regulating the mercury charge and orifice flow, Brahmagupta proposes using the wheel either vertically or horizontally as a self-powered timekeeper.
+Attempts to tune the mercury wheel's rotation rate to match astronomical time intervals.
 
 ## 22.56
 
 ### Meaning
 
-A gourd held on the winding cord passing over the axle—when water is poured into the pipe as before, the *nāḍikā* flows in the water.
+Passing a counter-cord over the axle carrying a gourd (*alābu*), and releasing water through the tube as before, the *nāḍikā* drips smoothly in the water.
 
 ### Explanation
 
-Alternatively, a cord wound around the axle carries a gourd counterweighted by a water-filled pipe, coupling the rotating wheel to a controlled water-clock flow.
+Couples the rotating wheel to the gourd-and-clepsydra outflow regulator so the motion stays synchronized with true *nāḍikā* time.
 
 ## 22.57
 
 ### Meaning
 
-By these mechanisms come the rapid movement of a bowstring, the release of arrows, and sky-sounds [thunder]. This is the twenty-second chapter, on Instruments, in fifty-three āryās.
+With mechanisms, swift bowstring movements, arrow-releases, and sky-sounds are likewise produced. Thus ends this twenty-second chapter on Instruments (*Yantreṣu*), in fifty-three *āryā* verses.
 
 ### Explanation
 
-Brahmagupta notes that water-driven mechanisms can also draw bowstrings, loose arrows, and produce thunder-like sounds (*khaśabda*). Although the colophon states fifty-three *āryās*, Sudhākara Dvivedin’s 1902 edition prints fifty-seven numbered verses due to variant and interpolated stanzas retained in the text.
+Notes mechanical projectile and acoustic automata and closes with the colophon; while the verse counts fifty-three *āryā* verses, the printed edition contains fifty-seven verses (22.1–22.57).
 
 ## Sources
 
-1. **Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), Chapter 22 (*Yantrādhyāya*), with the commentary of Sudhākara Dvivedin (Benares, 1902).** [Archive.org](https://archive.org/details/in.ernet.dli.2015.405976).
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

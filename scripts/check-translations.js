@@ -6,7 +6,7 @@ const { marked } = require('marked');
 const compiler = require('@angular/compiler');
 const ts = require('typescript');
 const { sections: biographySections } = require('./build-personality-profiles');
-const { readSources, readTranslation, translationProblems } = require('./personality-life-translations');
+const { readSources, readTranslation, translationProblems, matchesBaseline } = require('./personality-life-translations');
 const scriptures = require('./build-scriptures');
 const sanskrit = require('./build-learn-sanskrit');
 
@@ -187,7 +187,7 @@ function collectSiteStrings() {
   }
   for (const name of sourceFiles('articles')) {
     const { data } = matter(fs.readFileSync(path.join(ROOT, 'content', 'articles', name), 'utf8'));
-    if (typeof data.eventDate === 'string') STRINGS.add(data.eventDate);
+    if (data.englishOnly !== true && typeof data.eventDate === 'string') STRINGS.add(data.eventDate);
   }
   const profiles = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/data/personality-profiles.json'), 'utf8'));
   const imageCatalog = path.join(ROOT, 'content/data/personality-story-images.json');
@@ -253,7 +253,7 @@ function checkContent(kind, language) {
     const source = matter(fs.readFileSync(path.join(ROOT, 'content', kind, name), 'utf8'));
     const translatedFile = path.join(ROOT, 'content', 'translations', language, kind, name);
     if (!fs.existsSync(translatedFile)) {
-      if (source.data.previewOnly !== true) problems.push(`${kind}/${name}: missing`);
+      if (source.data.previewOnly !== true && source.data.englishOnly !== true) problems.push(`${kind}/${name}: missing`);
       continue;
     }
     const translation = matter(fs.readFileSync(translatedFile, 'utf8'));
@@ -287,8 +287,11 @@ if (require.main === module) {
   const requireSanskrit = process.argv.includes('--require-sanskrit-translations');
   for (const language of LANGUAGES) {
     const isProgress = IN_PROGRESS_LANGUAGES.has(language);
-    const personalityProblems = personalitySources.flatMap(source => translationProblems(source, readTranslation(ROOT, source, language))
-      .map(problem => `${source.data.themeStoryFor ? 'theme' : 'personality'}/${source.data.themeStoryFor || source.data.personalityStoryFor}: ${problem}`));
+    const personalityProblems = personalitySources.flatMap(source => {
+      const local = readTranslation(ROOT, source, language);
+      const problems = matchesBaseline(ROOT, source, local) ? ['missing'] : translationProblems(source, local);
+      return problems.map(problem => `${source.data.themeStoryFor ? 'theme' : 'personality'}/${source.data.themeStoryFor || source.data.personalityStoryFor}: ${problem}`);
+    });
     const pendingPersonalities = personalityProblems.filter(problem => problem.endsWith(': missing'));
     const scriptureProblems = scriptureSources.flatMap(source => {
       const chapter = scriptureBooks.find(b=>b.slug===source.data.scriptureChapterFor)?.chapters.find(c=>c.number===source.data.chapter);

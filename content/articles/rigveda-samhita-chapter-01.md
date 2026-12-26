@@ -4,7 +4,7 @@ excerpt: >-
   The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 scriptureChapterFor: rigveda-samhita
 chapter: 1
-publishedThroughVerse: 541
+publishedThroughVerse: 629
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +13,7 @@ textSourceHash: "02390c3b4b06df64cf864908fbce3ac50c4022dfbaead7fbcc865f81b795f53
 
 The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 
-The English follows the Sanskrit through hymn 1.45. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. Hymns 1.41–1.43 ask the Ādityas for protection, Pūṣan for a safe road, and Rudra and Soma for well-being. Hymns 1.44 and 1.45 call on Agni to bring the gods to the morning sacrifice. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The English follows the Sanskrit through hymn 1.52. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. Hymns 1.41–1.43 ask the Ādityas for protection, Pūṣan for a safe road, and Rudra and Soma for well-being. Hymns 1.44 and 1.45 call on Agni to bring the gods to the morning sacrifice. Hymns 1.46–1.50 follow the Ashvins, Dawn and the Sun. Hymns 1.51 and 1.52 praise Indra in battle. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 1.1
 
@@ -5424,6 +5424,886 @@ Agni, worship the company of gods as they turn this way at the calls raised toge
 ### Explanation
 
 The last line turns directly to the guests. The word *tiroahnyam* identifies the Soma as carried over from the preceding day.
+
+## 1.542
+
+### Meaning
+
+Here is Dawn, ever new, the darling of heaven. She breaks into light. Ashvins, I sing aloud in praise of you both.
+
+### Explanation
+
+Each return of Dawn brings a sight the poet calls unprecedented. Her appearance prompts his song to the twins.
+
+## 1.543
+
+### Meaning
+
+You two who work wonders, whose mother is the river, who think out ways to wealth, gods who find treasure by insight.
+
+### Explanation
+
+The poet continues his address to the Ashvins. Their skill in finding wealth is a power of thought.
+
+## 1.544
+
+### Meaning
+
+The high points of the ancient summit ring out for you when your chariot takes flight with its birds.
+
+### Explanation
+
+The verse gives the heights a voice. Birds take the place of the horses that usually draw a chariot.
+
+## 1.545
+
+### Meaning
+
+Heroes, the lover of the waters fills you with the offering, the bountiful one, the active father of Kuṭa.
+
+### Explanation
+
+The lover and the father appear to be the same giver. The identity of Kuṭa is uncertain.
+
+## 1.546
+
+### Meaning
+
+Nāsatyas, a way opens for the thoughts addressed to you. You whose words are well considered, drink boldly of the Soma.
+
+### Explanation
+
+The opening word, *ādāra*, is obscure. The image here is of a passage opening for the poet’s thoughts.
+
+## 1.547
+
+### Meaning
+
+Ashvins, give us that radiant nourishment which will carry us through the darkness.
+
+### Explanation
+
+The food has the power of light and can bring the singers safely across the dark.
+
+## 1.548
+
+### Meaning
+
+Come to us in the boat of our thoughts. Harness your chariot, Ashvins, to reach the farther shore.
+
+### Explanation
+
+The same journey calls for both boat and chariot. The singers supply the boat through their poetry.
+
+## 1.549
+
+### Meaning
+
+Broad is your oar of heaven. Your chariot stands at the ford of the rivers. The drops of Soma have been yoked by thought.
+
+### Explanation
+
+The poet extends the act of harnessing to the pressed drops as well as the chariot.
+
+## 1.550
+
+### Meaning
+
+Kaṇvas, the drops of heaven are treasure at the place of the rivers. Where will you two lay your own covering?
+
+### Explanation
+
+The dual verb at the end turns the question to the Ashvins. The nature of the covering they put down remains unclear.
+
+## 1.551
+
+### Meaning
+
+Light has indeed come for the Soma stalk. The Sun faces the gold. The dark one has flashed out with his tongue.
+
+### Explanation
+
+The tongue suggests a flame breaking out of darkness. The poet leaves the dark figure unnamed.
+
+## 1.552
+
+### Meaning
+
+Now a path of truth has opened for going straight to the farther shore. The track of heaven has come clearly into view.
+
+### Explanation
+
+The destination of the boat and chariot is visible at last. The route across is also the way of *ṛta*, the true order.
+
+## 1.553
+
+### Meaning
+
+The singer goes to meet each fresh help from the Ashvins as the two give their fill in the exhilaration of Soma.
+
+### Explanation
+
+The repeated *tat* singles out the twins’ acts of help one by one.
+
+## 1.554
+
+### Meaning
+
+Eager to drink Soma at Vivasvat’s, come at our song, bringers of good, as you came to Manu.
+
+### Explanation
+
+The appeal recalls two earlier hosts, Vivasvat and Manu, as precedents for the twins’ visit.
+
+## 1.555
+
+### Meaning
+
+Dawn has drawn near, following the splendour of you two who range all round. With the nights you win the things of truth.
+
+### Explanation
+
+The last line links the twins’ journeys to the recurring nights. The plural *ṛtā* can refer to acts that uphold the true order.
+
+## 1.556
+
+### Meaning
+
+Drink, both of you, Ashvins. Both of you grant us shelter with help that cannot be broken.
+
+### Explanation
+
+The double appeal to both brothers balances the invitation to drink with the request for shelter.
+
+## 1.557
+
+### Meaning
+
+This sweetest Soma has been pressed for you who make the true order grow. Drink it, Ashvins, kept overnight. Give treasures to the giver.
+
+### Explanation
+
+The overnight Soma links the opening of this hymn to the close of hymn 1.45.
+
+## 1.558
+
+### Meaning
+
+Come, Ashvins, in your finely fashioned, threefold chariot with three seats. The Kaṇvas make a sacred poem for you at the rite. Listen well to their call.
+
+### Explanation
+
+The chariot has room for a third rider alongside the twins. The Kaṇvas identify themselves as the makers of the prayer.
+
+## 1.559
+
+### Meaning
+
+Ashvins, fosterers of the true order, drink the sweetest Soma. Then today, workers of wonders, bring treasure in your chariot and approach the giver.
+
+### Explanation
+
+The poet asks the twins to make their return gift on the very day they drink.
+
+## 1.560
+
+### Meaning
+
+All-knowing pair, sprinkle the sacrifice with honey on the grass where three sit together. The Kaṇvas have pressed Soma for you. With faces turned to heaven they call you both, Ashvins.
+
+### Explanation
+
+The three places on the ritual grass recall the three seats of the chariot.
+
+## 1.561
+
+### Meaning
+
+Ashvins, lords of splendour, come to our aid with those very acts of help by which you two once protected Kaṇva. Drink Soma, fosterers of the true order.
+
+### Explanation
+
+The Kaṇva singers claim for themselves the aid once given to the man whose name they bear.
+
+## 1.562
+
+### Meaning
+
+Workers of wonders, carrying treasure in your chariot for Sudās, bring food, Ashvins. From the sea or from heaven bestow on us wealth that many long for.
+
+### Explanation
+
+Sudās is named as a recipient before the singers make their own request for wealth.
+
+## 1.563
+
+### Meaning
+
+Nāsatyas, whether you are far away or among the Turvaśas, come from there to us in your smoothly rolling chariot, together with the rays of the Sun.
+
+### Explanation
+
+The first rays set the time for arrival, wherever the twins have spent the night.
+
+## 1.564
+
+### Meaning
+
+May the steeds that adorn the rite carry you both this way, right up to the pressing. Heroes, fill the generous doer of good with nourishment and sit down on the grass.
+
+### Explanation
+
+The horses carry the twins up to the pressing place. There their hosts have spread the grass for seats.
+
+## 1.565
+
+### Meaning
+
+Nāsatyas, come to drink the sweet Soma in that chariot with the Sun for its skin, the one in which you have so often carried treasure to the giver.
+
+### Explanation
+
+The chariot’s shining surface connects its journey with the rays that accompany the twins.
+
+## 1.566
+
+### Meaning
+
+With recitations and songs of praise we call you here for help, rich in treasures. For you have often drunk Soma, Ashvins, at the gathering of the Kaṇvas so dear to you.
+
+### Explanation
+
+The singers appeal to the twins’ affection for a familiar place of assembly.
+
+## 1.567
+
+### Meaning
+
+Dawn, daughter of heaven, break for us with what we love. Shine forth with great splendour, radiant goddess, giving freely of your wealth.
+
+### Explanation
+
+The poet greets Dawn as a giver whose first gift is the light itself.
+
+## 1.568
+
+### Meaning
+
+Rich in horses, rich in cattle, finding all good things, the dawns have often set out to shine. Dawn, stir up kindly words for me. Prompt the generous to give.
+
+### Explanation
+
+The plural looks back over many mornings. The request for a patron’s gift is addressed to the Dawn now present.
+
+## 1.569
+
+### Meaning
+
+Dawn has shone and will shine again, the goddess who sets chariots moving. At her approaches they have taken their places like seekers of fame upon the sea.
+
+### Explanation
+
+The chariots gather along Dawn’s route. The comparison evokes people who venture out to sea in pursuit of renown.
+
+## 1.570
+
+### Meaning
+
+Dawn, when you set out, patrons yoke their minds to giving. Right here Kaṇva, most truly a Kaṇva, sings the names of these men.
+
+### Explanation
+
+As Dawn’s chariots are harnessed, the patrons direct their thoughts toward gifts. The poet repays them by naming them in song.
+
+## 1.571
+
+### Meaning
+
+Gracious Dawn comes like a young woman, exercising her sway. She ages the whole community. What has feet sets out, and she makes the birds fly up.
+
+### Explanation
+
+The morning that wakes every creature also adds another day to its age.
+
+## 1.572
+
+### Meaning
+
+She sends out the gathering and those pursuing their own ends. The dew-laden one knows no resting place. At your daybreak, mistress of plenty, no birds that have flown up sit still.
+
+### Explanation
+
+The phrase about a footfall or resting place is difficult. The moving crowds and birds suggest that Dawn herself never settles.
+
+## 1.573
+
+### Meaning
+
+There she has harnessed a hundred, far away where the Sun rises. With her chariots this fortunate Dawn drives out toward humankind.
+
+### Explanation
+
+The number comes well after the verb of harnessing. The poet leaves the team itself to the imagination.
+
+## 1.574
+
+### Meaning
+
+Everything that moves has bowed before her gaze. The gracious one makes light. May generous Dawn, daughter of heaven, shine hatred away and drive away mishaps.
+
+### Explanation
+
+The power that makes the moving world visible can also disperse hostility and danger.
+
+## 1.575
+
+### Meaning
+
+Dawn, daughter of heaven, shine here with your lovely light. Bring us abundant good fortune as you break upon the rites that seek heaven.
+
+### Explanation
+
+The word *diviṣṭi* connects the appearance of light in the sky with the worshippers’ desire for heaven.
+
+## 1.576
+
+### Meaning
+
+For in you are the breath and life of all when you break, gracious one. Radiant in your great chariot, giver of dazzling gifts, hear our call.
+
+### Explanation
+
+The daily resumption of activity becomes an image of every living thing drawing its breath from Dawn.
+
+## 1.577
+
+### Meaning
+
+Dawn, win that splendid prize among humankind. With it bring to the rites the good workers who carry the offering and sing your praise.
+
+### Explanation
+
+The prize draws the people who perform and sustain the rite to its appointed place.
+
+## 1.578
+
+### Meaning
+
+Dawn, bring all the gods from the space between earth and heaven to drink Soma. Give us, Dawn, a prize rich in cattle and horses, worthy of song, with strong sons.
+
+### Explanation
+
+The invitation brings the gods down to share the drink. The answering gift includes livestock and strength in the next generation.
+
+## 1.579
+
+### Meaning
+
+May Dawn, whose bright and kindly beams have appeared before us, give us wealth desired by all, beautiful in form and easy to reach.
+
+### Explanation
+
+What the singers hope to receive shares the beauty and nearness of the rays they already see.
+
+## 1.580
+
+### Meaning
+
+Great one, the seers of old called on you for protection and help. Dawn, answer our songs with bounty, with the brightness of your flame.
+
+### Explanation
+
+Dawn’s light itself can serve as her reply to the singers, who invoke the practice of the earlier seers.
+
+## 1.581
+
+### Meaning
+
+Dawn, as you open the two doors of heaven today with your light, grant us broad shelter free of wolves. Goddess, grant us supplies rich in cattle.
+
+### Explanation
+
+The two leaves of heaven’s door open to the day. The singers want a wide yet protected space for their own herds.
+
+## 1.582
+
+### Meaning
+
+Join us to great wealth in all its forms, join us to nourishing gifts, join us to splendour, great Dawn who overcomes all, join us to prizes, mistress of plenty.
+
+### Explanation
+
+Each return of *sam*, “together,” binds the worshippers to another of Dawn’s gifts.
+
+## 1.583
+
+### Meaning
+
+Dawn, come with auspicious gifts from the very realm of light in heaven. Let the ruddy ones carry you to the home of the man who has Soma.
+
+### Explanation
+
+The colour of the animals drawing the chariot matches the early light they bring to the house.
+
+## 1.584
+
+### Meaning
+
+Dawn, daughter of heaven, with the lovely, easy-riding chariot you have mounted, come to the aid of a people of good repute today.
+
+### Explanation
+
+The request gives Dawn’s splendid vehicle a practical purpose in helping the people.
+
+## 1.585
+
+### Meaning
+
+Even the winged birds, the two-footed and the four-footed, have set out at your appointed times, bright Dawn, from the very ends of heaven.
+
+### Explanation
+
+The call of morning reaches walking and flying creatures alike. The plural “times” suggests their regular response.
+
+## 1.586
+
+### Meaning
+
+For as you dawn you light up the whole bright realm with your rays. It is you, Dawn, that the Kaṇvas, eager for wealth, have called with their songs.
+
+### Explanation
+
+The last line names the singers and the reason they have addressed the goddess at daybreak.
+
+## 1.587
+
+### Meaning
+
+Up the beams carry that god, the Sun who knows all births, for everyone to see.
+
+### Explanation
+
+The shafts of light announce the Sun and seem to lift him into view. He shares the epithet *Jātavedas* with Agni.
+
+## 1.588
+
+### Meaning
+
+Away go those stars, like thieves, with the nights, making way for the Sun who sees all.
+
+### Explanation
+
+The scene turns on the fear of being seen. The stars slip away under cover of the departing night.
+
+## 1.589
+
+### Meaning
+
+His beacons have come into view, his rays spreading among the peoples, blazing like fires.
+
+### Explanation
+
+The many fires visible in human settlements give the poet a comparison for the Sun’s scattered beams.
+
+## 1.590
+
+### Meaning
+
+Swift, visible to all, you are the maker of light, Sun. You illuminate the whole bright realm.
+
+### Explanation
+
+The Sun makes the heavens visible and is himself an object of sight for everyone.
+
+## 1.591
+
+### Meaning
+
+Facing the clans of the gods you rise, facing human beings, facing everyone so that all may see the light of heaven.
+
+### Explanation
+
+The threefold “facing” gives gods and human beings alike a direct view of the rising Sun.
+
+## 1.592
+
+### Meaning
+
+With that eye, bright Varuṇa, you look upon the one who moves busily among the people.
+
+### Explanation
+
+The address shifts to Varuṇa. The Sun serves as the eye through which he watches human activity.
+
+## 1.593
+
+### Meaning
+
+Sun, you traverse heaven and the wide expanse, measuring the days by the nights, looking upon all that is born.
+
+### Explanation
+
+The Sun marks the passage of time as he crosses the sky and watches successive generations.
+
+## 1.594
+
+### Meaning
+
+Seven golden mares carry you in the chariot, god Sun, flame-haired and far-seeing.
+
+### Explanation
+
+The light around the Sun’s head becomes hair of flame. The colour of the team echoes his brightness.
+
+## 1.595
+
+### Meaning
+
+The Sun has harnessed the seven bright ones, daughters of the chariot. With them he travels, yoked by their own power.
+
+### Explanation
+
+The team belongs to the vehicle like its own offspring. The mares can harness themselves.
+
+## 1.596
+
+### Meaning
+
+Up out of the darkness, seeing the higher light, we have come to the god among the gods, the Sun, the highest light.
+
+### Explanation
+
+The singers follow the ascent they have been watching. The light first seen above them becomes the highest light they reach.
+
+## 1.597
+
+### Meaning
+
+Rising today, splendid as Mitra, climbing the higher heaven, Sun, destroy my heart ailment and my yellow sickness.
+
+### Explanation
+
+A single sufferer now speaks. The yellow colour of the illness supplies the link to the birds in the next verse.
+
+## 1.598
+
+### Meaning
+
+We place my yellowness in the parrots and in the ropaṇākā birds. Then we lay my yellowness in the yellow hāridrava birds.
+
+### Explanation
+
+In the spoken rite, the colour leaves the sufferer for birds to which it belongs. The exact species named by the last two words are uncertain.
+
+## 1.599
+
+### Meaning
+
+This son of Aditi has risen with all his might, bringing my hater under my power. May I never fall under the power of one who hates me.
+
+### Explanation
+
+The same verb describes the two possible outcomes of the struggle. The speaker asks the rising god to make his enemy yield.
+
+## 1.600
+
+### Meaning
+
+Gladden with your songs that ram, Indra, invoked by many, worthy of verse, an ocean of riches. Sing to the most generous, inspired one, under whose rule the generations of men range like the heavens.
+
+### Explanation
+
+The ram and the ocean convey vigour and abundance. The comparison of human and heavenly movement in the second line is difficult. Here *bhuje* is taken as referring to Indra’s rule.
+
+## 1.601
+
+### Meaning
+
+Powers of help sought him out, the ready helper who fills the middle air, surrounded by mighty forces. The skilful Ṛbhus sought Indra, who pours forth delight, the god of a hundred powers. Swift gracious speech has reached him.
+
+### Explanation
+
+Help itself is pictured as coming to the helper. The words of praise travel in the company of the divine craftsmen, the Ṛbhus.
+
+## 1.602
+
+### Meaning
+
+You opened the cattle pen for the Aṅgirases and found a way for Atri through a hundred doors. Even through sleep you brought wealth to Vimada, setting the pressing stone of the eager man dancing in the contest.
+
+### Explanation
+
+The stone dances as it strikes the Soma stalks. The rare *sasena* in the story of Vimada is taken here in connection with sleep, though its sense is uncertain.
+
+## 1.603
+
+### Meaning
+
+You drew back the covers of the waters. You held the treasure rich in moisture on the mountain. When by your might, Indra, you killed the serpent Vṛtra, then you made the Sun climb the sky for all to see.
+
+### Explanation
+
+The opening of the waters and the appearance of the Sun are told as consequences of the victory over the serpent.
+
+## 1.604
+
+### Meaning
+
+With your arts you blew away the masters of hidden arts who by powers of their own poured offerings into the mouth. Mindful of men, you broke open Pipru’s forts. You helped Ṛjiśvan in the slaughter of the Dasyus.
+
+### Explanation
+
+Indra counters his opponents with the very power the poet attributes to them, *māyā*. The sense of *śuptau*, rendered “into the mouth,” is uncertain.
+
+## 1.605
+
+### Meaning
+
+You helped Kutsa in the battles that killed Śuṣṇa. You subjected Śambara to Atithigva. You trampled even mighty Arbuda underfoot. From the very first you were born to slay the Dasyus.
+
+### Explanation
+
+Each exploit names an opponent. The first two also name the men for whom Indra fought.
+
+## 1.606
+
+### Meaning
+
+All strength has been placed together in you. Your bounty thrills at the prospect of drinking Soma. Your thunderbolt stands out in your arms. Cut away all the virile powers of the enemy.
+
+### Explanation
+
+The strength gathered in Indra is set against the strength he is asked to strip from the enemy.
+
+## 1.607
+
+### Meaning
+
+Discern the Āryas and those who are Dasyus. Chastise those who keep no observances and subject them to the man who has spread the ritual grass. Be a powerful spur to the sacrificer. Take delight in all these things at our shared celebrations.
+
+### Explanation
+
+The poet calls on Indra to distinguish two groups and give victory to the sacrificer. The spread grass marks the side that performs the rite.
+
+## 1.608
+
+### Meaning
+
+Indra subjects those who break the observance to the one who keeps it. With allies he strikes down those without allies. Praised in song, the ant broke apart the joints of one already great, still growing and reaching for heaven.
+
+### Explanation
+
+The difficult word *vamra*, “ant,” can also be a name. The small figure breaking the joints of a giant gives the closing lines their force.
+
+## 1.609
+
+### Meaning
+
+When Uśanas fashioned might for you with his own might, your power pressed heaven and earth apart by its force. Mindful of men, the wind’s steeds, harnessed by thought, carried you, filling to the full, toward renown.
+
+### Explanation
+
+Uśanas works on strength as a craftsman works on a material. The result is power great enough to separate the two worlds.
+
+## 1.610
+
+### Meaning
+
+When he rejoiced in company with Uśanas Kāvya, Indra mounted the two that swerve, quicker to turn than any. The fierce one let the moving flood of waters stream out and shook apart Śuṣṇa’s fortified strongholds.
+
+### Explanation
+
+The paired words *vaṅkū* and *vaṅkutarā* convey the turning motion of a team. The animals themselves are left unnamed.
+
+## 1.611
+
+### Meaning
+
+You mount the chariot at the mighty draughts where you delight in Śāryāta’s offerings. Indra, as you take pleasure among those who have pressed Soma, you rise to unrivalled acclaim in heaven.
+
+### Explanation
+
+The movement begins with Indra stepping onto his chariot and ends with the ascent of his fame.
+
+## 1.612
+
+### Meaning
+
+You gave young Vṛcayā to the great Kakṣīvant, eager to speak and pressing Soma, Indra. Wise in purpose, you became Menā of Vṛṣaṇaśva. All these deeds of yours must be proclaimed at the pressings.
+
+### Explanation
+
+The verse preserves two brief stories, a girl given to a singer and Indra’s assumption of a female identity. It leaves Menā’s relationship to Vṛṣaṇaśva unspecified.
+
+## 1.613
+
+### Meaning
+
+Indra has found a place at the decisive moment of good insight. Among the Pajras the song stands like a sacrificial post at the house. Seeking horses, cattle, chariots and wealth, Indra himself rules over riches and gives them out.
+
+### Explanation
+
+The song has the firm public presence of a post set up at a household rite. The opening phrase about insight is obscure.
+
+## 1.614
+
+### Meaning
+
+This homage has been spoken to the bull who rules in his own right, mighty and true in his strength. Indra, may we stand under your protection in this community, all our heroes intact, together with our patrons.
+
+### Explanation
+
+The singers close by asking for the safety of the whole group, including the men who give them support.
+
+## 1.615
+
+### Meaning
+
+Honour well that ram who found the light of heaven, whose hundred mighty powers move together. With well-turned songs may we turn Indra here to help us, like a racer toward the prize, like a chariot speeding to the call.
+
+### Explanation
+
+The ram of the preceding hymn appears again. The poet gives the act of turning a phrase the power to turn a racing team.
+
+## 1.616
+
+### Meaning
+
+Like a mountain unmoved on its foundations he grew in strength, a thousandfold helper, when Indra slew Vṛtra, blocker of rivers, forcing the floods downward in his delight at the Soma juice.
+
+### Explanation
+
+Indra holds his ground while the waters he releases rush down. The word for the rivers’ blocker echoes Vṛtra’s name.
+
+## 1.617
+
+### Meaning
+
+For he is a thwarting force among those who thwart, a chamber in the udder, bright at the base, grown great in the joy the poets bring. With a skilfully wrought thought I have called on that Indra of most generous gifts, for he has drunk his fill of the juice.
+
+### Explanation
+
+The opening images are obscure. The repeated root suggests obstruction, while the cavity in the udder suggests a store of nourishment.
+
+## 1.618
+
+### Meaning
+
+His own mighty helpers, seated in heaven on their grass, fill him as streams fill the sea. In the slaying of Vṛtra they stood by Indra, powers of help, forces unimpeded and unswerving in form.
+
+### Explanation
+
+The image of many streams filling one sea prepares for the rush of allies to Indra’s side.
+
+## 1.619
+
+### Meaning
+
+Help streamed toward the one who sends his own rain, like swift waters down a slope, as he fought in his exhilaration. Emboldened by the juice, Indra the thunderbolt wielder broke through Vala’s enclosing barriers as Trita did.
+
+### Explanation
+
+The allies move like a flood. The battle with Vṛtra is compared with the breaking of Vala’s enclosure, with Trita as a precedent.
+
+## 1.620
+
+### Meaning
+
+Heat moves round him. Power has flared up. Having enclosed the waters, Vṛtra lay at the bottom of the expanse when there on the slope, Indra, you struck the thunder down between the jaws of the one whose breath is hard to grasp.
+
+### Explanation
+
+The focus narrows from the heat all around to the point where the thunder strikes. The epithet describing Vṛtra’s breathing is difficult.
+
+## 1.621
+
+### Meaning
+
+For the sacred words that make you grow, Indra, rush down upon you as waves into a lake. Even Tvaṣṭṛ increased the strength at your command. He fashioned the thunderbolt of overpowering force.
+
+### Explanation
+
+The singers and the craftsman both add to Indra’s strength, one through sacred speech and the other by making his weapon.
+
+## 1.622
+
+### Meaning
+
+Indra, with your powers gathered and your bay steeds beside you, you slew Vṛtra, seeking a passage for the waters for Manu. You held the metal thunderbolt in your arms and set the Sun high in heaven for all to see.
+
+### Explanation
+
+A way opens for the waters below and a place is secured for the Sun above. The weapon is called *āyasa*, made of metal.
+
+## 1.623
+
+### Meaning
+
+In fear they made the great light, lovely, mighty and worthy of song, a way up to heaven. Then Indra’s helpers, the Maruts who stand by men in their contests, rejoiced with him in the heavenly light.
+
+### Explanation
+
+The syntax leaves the makers of the ascent unnamed. The repeated word *svar* links the path upward to the light in which the Maruts rejoice.
+
+## 1.624
+
+### Meaning
+
+Even heaven shook with fear at the sound of this serpent when your mighty thunderbolt, Indra, in the exhilaration of the pressed Soma, split open by force the head of Vṛtra who held both worlds bound.
+
+### Explanation
+
+Heaven itself trembles before the serpent. The blow falls on the head of the creature that binds heaven and earth together.
+
+## 1.625
+
+### Meaning
+
+Even if the earth extended tenfold, Indra, and the peoples spread out through all the days, even then, generous one, your widely famed might would by its strength reach the height of heaven.
+
+### Explanation
+
+The precise measure implied by *daśabhuji* is uncertain. The poet imagines a vastly extended earth and measures Indra’s strength against the sky.
+
+## 1.626
+
+### Meaning
+
+Beyond this expanse of open sky, you whose force is your own, bold in thought and ready to help, you have made earth the measure of your power. Encompassing waters and sunlight, you go up to heaven.
+
+### Explanation
+
+The poet uses the whole earth as a unit of measure, then follows Indra beyond it.
+
+## 1.627
+
+### Meaning
+
+You became a match for earth. You became lord of the great realm of lofty heroes. By your greatness you filled the whole middle air. In very truth no other is like you.
+
+### Explanation
+
+Earth and the middle air give successive measures of the god’s size. The last line denies that any other can equal him.
+
+## 1.628
+
+### Meaning
+
+Heaven and earth have never reached the full breadth of his expanse, nor the rivers its end, nor the one who sends his own rain as he fights in exhilaration. You alone have set everything else in order, one thing after another.
+
+### Explanation
+
+The grammar shifts from speaking of Indra to addressing him. The phrase about the rain-giver recalls the swift descent of help in the fifth verse of this hymn.
+
+## 1.629
+
+### Meaning
+
+There in that very contest the Maruts sang out. All the gods rejoiced with you, Indra, when with your sharp-pointed weapon you struck down the face that Vṛtra turned toward you.
+
+### Explanation
+
+The hymn ends at the moment of impact. The Maruts supply the song and all the gods share the victor’s joy.
 
 ## Sources
 

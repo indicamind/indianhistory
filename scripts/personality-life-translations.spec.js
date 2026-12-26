@@ -3,7 +3,7 @@ const os = require('os');
 const path = require('path');
 const matter = require('gray-matter');
 const { LANGUAGES } = require('./translation-languages');
-const { translationProblems, sourceHash, chapterSourceHash, compileStory, releaseStatus } = require('./personality-life-translations');
+const { translationProblems, sourceHash, chapterSourceHash, compileStory, releaseStatus, matchesBaseline } = require('./personality-life-translations');
 
 describe('Personality life translations', () => {
   const source = {
@@ -49,6 +49,21 @@ describe('Personality life translations', () => {
     expect(translationProblems(illustrated, local)).toEqual([]);
     local.data.chapters[0].image.file = 'different-fort.jpg';
     expect(translationProblems(illustrated, local)).toContain('chapter images changed or lack translated alt text and captions');
+  });
+  it('recognizes a previous translation only against its complete original source', () => {
+    const root = fs.mkdtempSync(path.join(os.tmpdir(), 'timeline-baseline-'));
+    try {
+      const revised = {...source, file:'ruler.md', content:source.content + 'New evidence.'};
+      const local = translation();
+      expect(matchesBaseline(root, revised, local)).toBeFalsy();
+      const dir = path.join(root,'content/translations/baselines/articles');
+      fs.mkdirSync(dir, {recursive:true});
+      fs.writeFileSync(path.join(dir,revised.file),matter.stringify(source.content,source.data));
+      expect(matchesBaseline(root, revised, local)).toBeTruthy();
+      expect(translationProblems(revised,local)).toContain('stale');
+      local.data.chapters[0].date = '1550';
+      expect(matchesBaseline(root, revised, local)).toBeFalsy();
+    } finally { fs.rmSync(root,{recursive:true,force:true}); }
   });
   it('releases a timeline only when every language passes, and closes the gate again after an English revision', () => {
     const root = fs.mkdtempSync(path.join(os.tmpdir(), 'personality-release-test-'));

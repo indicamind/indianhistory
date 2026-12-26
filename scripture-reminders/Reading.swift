@@ -87,7 +87,15 @@ struct Glossary: Decodable {
             }
             token = ""
         }
-        for scalar in text.precomposedStringWithCanonicalMapping.unicodeScalars {
+        // Match scripts/scripture-glosses.js. A Vedic kampa marker can
+        // separate a consonant from its ending. Plain digits still delimit words.
+        var source = text.precomposedStringWithCanonicalMapping
+        if source.unicodeScalars.contains("\u{0952}") {
+            for marker in ["१\u{0952}\u{0951}", "३\u{0952}\u{0951}"] {
+                source = source.replacingOccurrences(of: marker, with: "", options: .literal)
+            }
+        }
+        for scalar in source.unicodeScalars {
             switch scalar.value {
             // Ignore Vedic accents and invisible joiners within a word.
             case 0x951...0x957, 0x1CD0...0x1CFF, 0xA8E0...0xA8FF, 0x200B...0x200D: continue

@@ -2,11 +2,13 @@
 
 Create task-specific helper, research and verification scripts inside this repository, for example under `.codex-tmp/`, rather than `/tmp` or `/private/tmp`. Reuse them while completing the task, then delete the helper scripts and temporary inputs created for that task. Prefer running them in the normal workspace sandbox; request elevated permissions only when the operation itself requires them.
 
-# Article and blog approval workflow
+# English publication and translation approval
 
-For new articles and blog posts, and substantive rewrites of existing ones, write the English draft first. Present it to the user and wait for explicit approval before creating or updating translations. Do not treat approval of an earlier version as approval of a rewritten draft.
+English content is approved by default, including existing drafts, new work, substantive revisions, articles, blogs, timelines, lessons, scripture translations into English, explanations and individual word meanings. Review and verify the work, then publish it in the normal English reader without asking for approval. Respect any explicit request to keep a particular item in draft.
 
-Keep English drafts awaiting approval under `content/drafts/articles/` or `content/drafts/blogs/`, outside the published content directories. Once the user approves the English text, move it into `content/articles/` or `content/blogs/` and complete all supported translations using the requirements below.
+Use `content/drafts/articles/` and `content/drafts/blogs/` for unfinished manuscripts. Move verified English work into `content/articles/` or `content/blogs/`. Set `englishOnly: true` on new standalone articles and blog posts that have no approved translations. Remove it when the localized editions are ready. Preserve published translations when revising existing English work.
+
+Only translations into languages other than English require explicit user approval. Obtain it before creating, updating or publishing those translations. A request for specific translations authorizes that work. English approval alone does not authorize it. Preserve existing localized editions and their release checks.
 
 Blog drafts are generated separately by `npm run build-content` and can be reviewed at `/blogs/<slug>?dev=true&lang=en`. A draft with the same slug as a published blog replaces it in English dev mode for review. Published and translated blog assets remain independent of drafts.
 
@@ -36,7 +38,7 @@ The site supports English (`en`) and these translation languages: `hi`, `bn`, `t
 
 The user has also requested Korean (`ko`), Vietnamese (`vi`), Turkish (`tr`), Italian (`it`), Malay (`ms`), Swahili (`sw`), and Filipino (`fil`, based on Tagalog). These editions are being prepared under the same translation requirements. Keep them behind the existing completeness gate until all required translations pass; configuration and starter translation files do not constitute a release. See `content/translations/README.md` for their current progress.
 
-For articles and blog posts, translate the complete approved English text into every supported language after the approval step above. For other reader-facing content, complete all translations in the same change. This includes navigation, page labels, period and theme descriptions, alt text, and search copy. Leave book titles and book descriptions in their published language; translate the surrounding book interface. English is the source language. Keep slugs, dates, ISBNs, source links, HTML attributes, and factual qualifiers intact. Translate the language of the text, not the historical claim. Review important dates, names, uncertainty statements, and citations in each translation.
+When translations are approved, translate the complete English text into the authorized languages. Include navigation, page labels, period and theme descriptions, alt text, and search copy within the approved scope. Leave book titles and book descriptions in their published language. Translate the surrounding book interface. English is the source language for localized editions. Keep slugs, dates, ISBNs, source links, HTML attributes, and factual qualifiers intact. Preserve the historical claim. Review important dates, names, uncertainty statements, and citations in each translation.
 
 For an article or blog post, add a Markdown file under `content/translations/<language>/articles/` or `content/translations/<language>/blogs/` with the same filename as the English source. Translate the `title`, `excerpt`, `tags`, body, and image alt text. Set `sourceHash` to the SHA-256 value of `JSON.stringify({title, excerpt, body: content.trim()})` from the English Markdown frontmatter and body. Keep the English source file's metadata identifiers and links. Put interface and history-data translations in `content/translations/<language>/site.json`, keyed by the exact English string. Run `npm run check-translations` and `npm run build`; inspect the generated localized article, blog, and search assets. A language remains incomplete until these checks pass; do not describe it as fully released while it still shows English fallback.
 

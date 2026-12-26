@@ -72,8 +72,14 @@ chapters:
   - id: akbar-gujarat
     date: 1572–1573 · Gujarat
     articles: []
+  - id: akbar-rapid-gujarat-return
+    date: 1573 · Gujarat
+    articles: []
   - id: akbar-eastern-campaigns
     date: The 1570s · Bihar and Bengal
+    articles: []
+  - id: akbar-patna-river-campaign
+    date: 1574 · The Ganges and Patna
     articles: []
   - id: akbar-ibadat
     date: From 1575 · Fatehpur Sikri
@@ -85,8 +91,17 @@ chapters:
   - id: akbar-mahzar
     date: 1579 · Religious and imperial authority
     articles: []
+  - id: akbar-eastern-rebellion
+    date: 1580 · Bihar and Bengal
+    articles: []
   - id: akbar-jesuits
     date: 1580 onward · The court
+    articles: []
+  - id: akbar-kabul-hakim
+    date: 1581 · Kabul
+    articles: []
+  - id: akbar-jain-teachers
+    date: 1580s · The imperial court
     articles: []
   - id: akbar-sulh
     date: The later reign · Imperial principles
@@ -96,6 +111,9 @@ chapters:
     articles: []
   - id: akbar-nobility
     date: During the reign · Imperial service
+    articles: []
+  - id: akbar-provincial-framework
+    date: 1580 onward · The provinces
     articles: []
   - id: akbar-mansabs
     date: During the reign · The military-administrative order
@@ -109,11 +127,23 @@ chapters:
   - id: akbar-art
     date: During the reign · Books and workshops
     articles: []
+  - id: akbar-birbal-frontier
+    date: 1586 · The northwestern mountains
+    articles: []
+  - id: akbar-kashmir-annexation
+    date: 1586 · Kashmir
+    articles: []
+  - id: akbar-sindh-annexation
+    date: 1591–1592 · Lower Sindh
+    articles: []
   - id: akbar-northwest
     date: The 1580s–1590s · Lahore and the northwest
     articles: []
   - id: akbar-deccan
     date: The 1590s–1601 · The Deccan
+    articles: []
+  - id: akbar-asirgarh-siege
+    date: 1601 · Khandesh
     articles: []
   - id: akbar-sons
     date: The last years · The royal family
@@ -133,7 +163,11 @@ excerpt: >-
   emperor therefore began life in a displaced royal household rather than within
   the secure capital of the empire he would later govern.
 tags: []
+revisionOf:
+  file: akbar-life-story.md
+  sourceHash: 8fa808eed90946111b3dcd60941e0d636f4f600b2dac4a036103b4454024ae8b
 ---
+
 ## A prince born while his father was displaced
 
 **Jalal-ud-din Muhammad Akbar** was born in **1542 at Umarkot**, in Sindh, to **Humayun** and **Hamida Banu Begum**. His father had lost power in northern India. The future emperor therefore began life in a displaced royal household rather than within the secure capital of the empire he would later govern. [1, 4]
@@ -222,9 +256,17 @@ The birth of **Salim**, the future Jahangir, in **1569** became closely associat
 
 Akbar’s conquest of **Gujarat** extended Mughal power toward ports and commercial routes on the western coast. Campaigning and renewed resistance required further action. The addition mattered beyond the map: it connected the agrarian heartlands of the empire with another important region of trade, revenue, and political competition. [2, 6]
 
+## A rapid return to a rebellious province
+
+After his first Gujarat conquest, rebellion forced Akbar to return. The Akbarnama celebrates the speed of his march from the imperial heartland. Recovering the province required fresh fighting; the first victory had not made Mughal authority secure. The march became part of the court's image of an energetic ruler. [2]
+
 ## Expansion continued toward the east
 
 Mughal campaigns against Afghan power extended the empire’s reach in **Bihar and Bengal**. Victory over a ruler did not instantly create uniform administration across a complicated river landscape. The process required officers, local relationships, revenue arrangements, and continued military effort after the principal battles. [2]
+
+## Taking the imperial court downriver
+
+Akbar travelled by boat during the Bihar campaign against Daud Khan. River transport connected the advancing court, troops, and supplies with the eastern theatre. The capture of Patna opened a further phase of conquest, while Bengal's submission remained contested after the emperor returned west. [2]
 
 ## Religious debate acquired a royal setting
 
@@ -238,9 +280,21 @@ At **Haldighati in 1576**, an imperial army commanded by **Man Singh of Amber** 
 
 The **mahzar of 1579** formed part of Akbar’s effort to strengthen his position in religious and political judgment. It should not be reduced to a modern declaration of personal infallibility. The document belongs to the complicated relationship between the ruler, scholars, legal opinions, and the authority claimed for the imperial office. [2, 6]
 
+## Imperial officers turn against the emperor
+
+A major rebellion among Mughal officers challenged Akbar's control in the east. Disputes over service, revenue supervision, and religious authority overlapped. This was resistance inside the imperial system, demonstrating that expanding the nobility did not eliminate conflict between the monarch and those who served him. [2, 6]
+
 ## Christian observers arrived with hopes of conversion
 
 Jesuit visitors including **Antonio Monserrate** reached Akbar’s court in **1580**. Their reports preserve observations of the ruler, army, learning, and debate. They also reflect missionary expectations. Akbar’s willingness to listen should not be mistaken for a securely demonstrated decision to accept the religion his visitors hoped he would embrace. [2, 5]
+
+## Marching against his half-brother's challenge
+
+Mirza Muhammad Hakim's intervention from Kabul threatened the Punjab. Akbar marched northwest and entered Kabul in 1581. The episode brought Timurid family politics into the centre of imperial strategy: a relative could claim obedience from nobles as well as command a neighbouring territory. [2, 5]
+
+## Receiving Jain teachers at court
+
+Jain teachers, including Hiravijaya Suri, gained access to Akbar and argued for restraints on killing. Restrictions on slaughter and hunting appeared alongside other changes in imperial practice. These encounters show religious policy emerging from particular exchanges; they do not establish that Akbar adopted Jainism. [2, 6]
 
 ## Sulh-i kul became an important ideal
 
@@ -253,6 +307,10 @@ The practices often grouped under **Din-i Ilahi** involved a restricted circle o
 ## He enlarged and reorganised the ruling elite
 
 Akbar recruited servants from varied regional, family, and religious backgrounds. Service linked their ambitions with imperial rank and resources. The arrangements did not eliminate rivalry or create equality among all subjects, but they helped organise a nobility whose members could participate in the expansion and government of the empire. [1–3]
+
+## Giving the empire a provincial framework
+
+The empire was organised into provinces, or subas, with military and fiscal officers whose responsibilities were distinguished. The Ain-i Akbari describes this administrative geography and its resources. Its ordered lists express the court's intended system; local conditions and successive conquests continued to alter the boundaries and effectiveness of provincial rule. [3]
 
 ## Rank connected status with obligations
 
@@ -270,6 +328,18 @@ Akbar patronised translation into **Persian**, including versions of the **Mahab
 
 Illustrated manuscripts, histories, and other courtly works gave the reign a vivid material afterlife. The **Akbarnama** is both a source for events and an act of imperial representation. Its paintings and praise should be read for their artistic and political choices, not mistaken for neutral photographs or an unfiltered record. [1–3, 8]
 
+## Losing Birbal in a disastrous campaign
+
+Birbal died during the failed imperial operations against the Yusufzais in 1586. A courtier associated with intimacy and wit was also an officer exposed to military danger. The disaster demonstrated the limits of imperial knowledge and coordination in mountain warfare, despite the resources available to Akbar. [2, 6]
+
+## Bringing Kashmir into the imperial domains
+
+Mughal forces annexed Kashmir in 1586 after negotiations and warfare involving its ruling house. Akbar subsequently visited the valley. Control of Kashmir extended imperial power into a distinctive mountain region; it required appointments and local accommodation rather than a single victory ending all political resistance. [2, 6]
+
+## Extending authority along the Indus
+
+The campaign against Jani Beg brought lower Sindh within Akbar's expanding empire. The Indus connected inland routes with the coast, giving the conquest commercial as well as military importance. The settlement incorporated the defeated ruler into imperial service, illustrating the combination of force and negotiated inclusion. [2]
+
 ## The court’s attention moved toward new frontiers
 
 The northwestern campaigns and Akbar’s extended residence at **Lahore** shifted the centre of imperial attention. Kashmir and Sindh entered the expanding political sphere. These changes concerned defence, routes, resources, and neighbouring powers; the later empire should not be imagined as a fixed territory already complete at his accession. [2, 6]
@@ -277,6 +347,10 @@ The northwestern campaigns and Akbar’s extended residence at **Lahore** shifte
 ## Expansion continued into another political world
 
 The empire’s advance into the **Deccan** brought new wars and negotiations, including the struggle over **Ahmadnagar** and the acquisition of **Asirgarh in 1601**. Local rulers and defenders had their own political aims. The expansion was not the effortless extension of a fully settled administrative system over empty territory. [2, 6]
+
+## A long siege at Asirgarh
+
+The fall of Asirgarh secured the principal fortress of Khandesh after a prolonged siege. Together with the Ahmadnagar campaign, it marked the empire's movement deeper into the Deccan. Accounts of the surrender and its circumstances differ, and the acquisition did not resolve the wider struggle for the plateau. [2, 6]
 
 ## The succession became a source of danger
 
@@ -321,4 +395,3 @@ Akbar enlarged Mughal power and helped organise a durable imperial system, while
 The photograph shows an associated historic place, not a portrait. Attribution is also visible beside the profile image.
 
 - PerSona77. [Original image and attribution](https://commons.wikimedia.org/wiki/File:Victory_tower_in_chittorgarh_fort.jpg). [Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)](https://creativecommons.org/licenses/by-sa/3.0/). Source original rehosted unchanged. Website copies resized and recompressed as JPEG and WebP without cropping; those copies retain CC BY-SA 3.0. Website JPEG/WebP copies resized and recompressed without cropping.
-

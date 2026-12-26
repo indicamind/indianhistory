@@ -11,22 +11,25 @@ function progress(root) {
   return readBooks(root).map(book => {
     const file = path.join(root, 'scripture-reminders/glosses', book.slug + '.json');
     const glossary = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf8')) : {};
-    const row = {book:book.slug, total:0, published:0, draftOnly:0, unwritten:0,
+    const row = {book:book.slug, total:0, published:0, summaryOnly:0, draftOnly:0, unwritten:0,
       glossed:0, needsGlosses:0, noForms:0, nextEnglish:'', nextGlosses:''};
     for (const chapter of book.chapters) {
       const [published, draft] = sources.map((docs, i) => {
         const doc = docs.get(book.slug + '/' + chapter.number);
-        return doc ? compileCommentary(doc, chapter, {draft:i === 1}).verses.length : 0;
+        if (!doc) return new Map();
+        const summaries = new Set(doc.data.summaryVerses || []);
+        return new Map(compileCommentary(doc, chapter, {draft:i === 1}).verses
+          .map((verse, idx) => [verse.id, summaries.has(chapter.verses[idx].number) ? 'summary' : 'translation']));
       });
-      const through = Math.max(published, draft);
       row.total += chapter.verses.length;
-      row.published += published;
-      row.draftOnly += through - published;
-      row.unwritten += chapter.verses.length - through;
-      if (!row.nextEnglish && through < chapter.verses.length) {
-        row.nextEnglish = chapter.verses[through].id;
-      }
       for (const verse of chapter.verses) {
+        if (published.get(verse.id) === 'translation') row.published++;
+        else if (draft.get(verse.id) === 'translation') row.draftOnly++;
+        else {
+          if (published.get(verse.id) === 'summary') row.summaryOnly++;
+          else row.unwritten++;
+          if (!row.nextEnglish) row.nextEnglish = verse.id;
+        }
         if (Object.hasOwn(glossary, verse.id)) {
           compileGlosses(verse, glossary[verse.id]);
           delete glossary[verse.id];

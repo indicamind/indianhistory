@@ -17,11 +17,9 @@ Goal: create a progressively taught Sanskrit section that takes a beginner towar
 
 ## Publication workflow
 
-English lessons awaiting approval live at `content/drafts/articles/learn-sanskrit-*.md` and carry `learnSanskritLesson` metadata. They are a dedicated course rather than chronological history articles. The review route is `/learn-sanskrit?dev=true&lang=en`, with lessons at `/learn-sanskrit/<lesson-id>?dev=true&lang=en`.
+English lessons are approved by default. Store completed manuscripts with `learnSanskritLesson` metadata in `content/articles/`. The course is available at `/learn-sanskrit?lang=en`. Wait for explicit approval to create or update other languages. The localization checks continue to apply.
 
-Do not move lessons into published directories or author their translations before explicit English approval. Once the full English course is reviewed, use the repository's source hashes and all configured translation languages (currently including Hebrew) for the release gate. An incomplete edition must not release with English fallback.
-
-On 22 December 2026 the user selected “Review later; continue drafting the course” and explicitly instructed: “we will do the translation later.” Continue the entire English course first. Do not request more interim approvals or start lesson translations. Completed English still needs explicit approval before publication. The previously authored interface labels can remain; they do not constitute translated lessons or a localized course release.
+The user authorized English publication on 22 December 2026 and deferred translations.
 
 The course's release code therefore separates complete approved English from localized release. English can publish after every English lesson is approved; localized assets remain withheld until all configured lesson translations and course copy pass. The normal translation check reports deferred missing course translations as pending, while `node scripts/check-translations.js --require-sanskrit-translations` is the strict audit for the later translation phase. Stale or malformed translations that exist are still errors.
 

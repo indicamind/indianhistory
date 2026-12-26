@@ -2,29 +2,29 @@
 
 Updated 2026-11-14. **Fourteen English drafts now contain 50 bubbles each, adding 302 bubbles.** Ashoka already has 60 and Shivaji 65. Sixteen of the nineteen personalities therefore meet the requested minimum. Three remain shorter because the evidence checked does not support 50 distinct biographical entries.
 
-These expansions are **awaiting English approval**. Earlier approval on 2026-11-12 applies to the original fourteen source manuscripts, not these revisions. The approved files under `content/articles/` and their translations have not been overwritten. The revised English drafts shadow the originals only on English dev previews. The original fourteen approved timelines have passed the existing translation gate; these revised drafts have not.
+The English revisions were approved on 26 December 2026. Earlier translations remain tied to the English versions they used.
 
-| Personality | Previous bubbles | Review bubbles | English preview | Manuscript |
+| Personality | Previous bubbles | Review bubbles | English page | Manuscript |
 | --- | ---: | ---: | --- | --- |
-| Akbar | 40 | 50 | [Review](http://localhost:4201/personality/akbar?dev=true&lang=en#life-timeline) | [Expanded draft](articles/akbar-life-story.md) |
-| Amar Singh I | 16 | 50 | [Review](http://localhost:4201/personality/amar-singh-i?dev=true&lang=en#life-timeline) | [Expanded draft](articles/amar-singh-i-life-story.md) |
-| Ashoka | 60 | 60 | [Review](http://localhost:4201/personality/ashoka?dev=true&lang=en#life-timeline) | [Existing manuscript](../articles/ashoka-life-story.md) |
-| Bindusara | 19 | 19 | [Review](http://localhost:4201/personality/bindusara?dev=true&lang=en#life-timeline) | [Existing manuscript](../articles/bindusara-life-story.md) |
-| Chandragupta Maurya | 24 | 50 | [Review](http://localhost:4201/personality/chandragupta-maurya?dev=true&lang=en#life-timeline) | [Expanded draft](articles/chandragupta-maurya-life-story.md) |
-| Firuz Shah Tughlaq | 27 | 50 | [Review](http://localhost:4201/personality/firuz-shah-tughlaq?dev=true&lang=en#life-timeline) | [Expanded draft](articles/firuz-shah-tughlaq-life-story.md) |
-| Gautama Buddha | 43 | 50 | [Review](http://localhost:4201/personality/gautama-buddha?dev=true&lang=en#life-timeline) | [Expanded draft](articles/gautama-buddha-life-story.md) |
-| Jaimal | 13 | 13 | [Review](http://localhost:4201/personality/jaimal?dev=true&lang=en#life-timeline) | [Existing manuscript](../articles/jaimal-life-story.md) |
-| Maharana Pratap | 21 | 50 | [Review](http://localhost:4201/personality/maharana-pratap?dev=true&lang=en#life-timeline) | [Expanded draft](articles/maharana-pratap-life-story.md) |
-| Mahatma Gandhi | 45 | 50 | [Review](http://localhost:4201/personality/mahatma-gandhi?dev=true&lang=en#life-timeline) | [Expanded draft](articles/mahatma-gandhi-life-story.md) |
-| Mahavira | 44 | 50 | [Review](http://localhost:4201/personality/mahavira?dev=true&lang=en#life-timeline) | [Expanded draft](articles/mahavira-life-story.md) |
-| Patta | 12 | 12 | [Review](http://localhost:4201/personality/patta?dev=true&lang=en#life-timeline) | [Existing manuscript](../articles/patta-life-story.md) |
-| Raj Singh I | 17 | 50 | [Review](http://localhost:4201/personality/raj-singh-i?dev=true&lang=en#life-timeline) | [Expanded draft](articles/raj-singh-i-life-story.md) |
-| Rana Kumbha | 20 | 50 | [Review](http://localhost:4201/personality/rana-kumbha?dev=true&lang=en#life-timeline) | [Expanded draft](articles/rana-kumbha-life-story.md) |
-| Rana Sanga | 16 | 50 | [Review](http://localhost:4201/personality/rana-sanga?dev=true&lang=en#life-timeline) | [Expanded draft](articles/rana-sanga-life-story.md) |
-| Rani Durgavati | 30 | 50 | [Review](http://localhost:4201/personality/rani-durgavati?dev=true&lang=en#life-timeline) | [Expanded draft](articles/rani-durgavati-life-story.md) |
-| Chhatrapati Shivaji Maharaj | 65 | 65 | [Review](http://localhost:4201/personality/shivaji?dev=true&lang=en#life-timeline) | [Existing manuscript](articles/shivaji-life-story.md) |
-| Tipu Sultan | 38 | 50 | [Review](http://localhost:4201/personality/tipu-sultan?dev=true&lang=en#life-timeline) | [Expanded draft](articles/tipu-sultan-life-story.md) |
-| Udai Singh II | 17 | 50 | [Review](http://localhost:4201/personality/udai-singh-ii?dev=true&lang=en#life-timeline) | [Expanded draft](articles/udai-singh-ii-life-story.md) |
+| Akbar | 40 | 50 | [Review](http://localhost:4201/personality/akbar?lang=en#life-timeline) | [English source](../articles/akbar-life-story.md) |
+| Amar Singh I | 16 | 50 | [Review](http://localhost:4201/personality/amar-singh-i?lang=en#life-timeline) | [English source](../articles/amar-singh-i-life-story.md) |
+| Ashoka | 60 | 60 | [Review](http://localhost:4201/personality/ashoka?lang=en#life-timeline) | [Existing manuscript](../articles/ashoka-life-story.md) |
+| Bindusara | 19 | 19 | [Review](http://localhost:4201/personality/bindusara?lang=en#life-timeline) | [Existing manuscript](../articles/bindusara-life-story.md) |
+| Chandragupta Maurya | 24 | 50 | [Review](http://localhost:4201/personality/chandragupta-maurya?lang=en#life-timeline) | [English source](../articles/chandragupta-maurya-life-story.md) |
+| Firuz Shah Tughlaq | 27 | 50 | [Review](http://localhost:4201/personality/firuz-shah-tughlaq?lang=en#life-timeline) | [English source](../articles/firuz-shah-tughlaq-life-story.md) |
+| Gautama Buddha | 43 | 50 | [Review](http://localhost:4201/personality/gautama-buddha?lang=en#life-timeline) | [English source](../articles/gautama-buddha-life-story.md) |
+| Jaimal | 13 | 13 | [Review](http://localhost:4201/personality/jaimal?lang=en#life-timeline) | [Existing manuscript](../articles/jaimal-life-story.md) |
+| Maharana Pratap | 21 | 50 | [Review](http://localhost:4201/personality/maharana-pratap?lang=en#life-timeline) | [English source](../articles/maharana-pratap-life-story.md) |
+| Mahatma Gandhi | 45 | 50 | [Review](http://localhost:4201/personality/mahatma-gandhi?lang=en#life-timeline) | [English source](../articles/mahatma-gandhi-life-story.md) |
+| Mahavira | 44 | 50 | [Review](http://localhost:4201/personality/mahavira?lang=en#life-timeline) | [English source](../articles/mahavira-life-story.md) |
+| Patta | 12 | 12 | [Review](http://localhost:4201/personality/patta?lang=en#life-timeline) | [Existing manuscript](../articles/patta-life-story.md) |
+| Raj Singh I | 17 | 50 | [Review](http://localhost:4201/personality/raj-singh-i?lang=en#life-timeline) | [English source](../articles/raj-singh-i-life-story.md) |
+| Rana Kumbha | 20 | 50 | [Review](http://localhost:4201/personality/rana-kumbha?lang=en#life-timeline) | [English source](../articles/rana-kumbha-life-story.md) |
+| Rana Sanga | 16 | 50 | [Review](http://localhost:4201/personality/rana-sanga?lang=en#life-timeline) | [English source](../articles/rana-sanga-life-story.md) |
+| Rani Durgavati | 30 | 50 | [Review](http://localhost:4201/personality/rani-durgavati?lang=en#life-timeline) | [English source](../articles/rani-durgavati-life-story.md) |
+| Chhatrapati Shivaji Maharaj | 65 | 65 | [Review](http://localhost:4201/personality/shivaji?lang=en#life-timeline) | [Existing manuscript](../articles/shivaji-life-story.md) |
+| Tipu Sultan | 38 | 50 | [Review](http://localhost:4201/personality/tipu-sultan?lang=en#life-timeline) | [English source](../articles/tipu-sultan-life-story.md) |
+| Udai Singh II | 17 | 50 | [Review](http://localhost:4201/personality/udai-singh-ii?lang=en#life-timeline) | [English source](../articles/udai-singh-ii-life-story.md) |
 
 ## Evidence and scope
 
@@ -44,7 +44,7 @@ These counts are evidence-based exceptions, not completed fifty-bubble expansion
 
 ## Approval and translations
 
-Review the English dev pages above before approving these revised texts. After explicit approval, the revisions can replace their corresponding original sources and be translated in full into all 33 supported languages. All 462 existing timeline translations (14 personalities × 33 languages) still reflect the earlier approved versions; they do not yet contain these expansions. A successful build does not release the expanded timelines or complete their translations.
+The normal English profiles now include the revised timelines. Obtain separate approval for translations into other languages.
 
 ## Validation
 

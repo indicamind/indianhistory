@@ -120,6 +120,9 @@ function translatedEntries(kind, language, entries) {
 }
 
 function writeLocalizedContent(articles, blogs) {
+  // English-only publications stay out of localized lists, search and share pages.
+  articles = articles.filter(entry => !entry.englishOnly);
+  blogs = blogs.filter(entry => !entry.englishOnly);
   const requiredSiteStrings = collectSiteStrings();
   const available = ['en'];
   const inProgress = [];
@@ -223,6 +226,7 @@ function buildArticles(directory = CONTENT_DIR) {
       timelineOrder: typeof data.timelineOrder === 'number' ? data.timelineOrder : undefined,
       relatedTo: typeof data.relatedTo === 'string' ? data.relatedTo : undefined,
       previewOnly: data.previewOnly === true,
+      englishOnly: data.englishOnly === true || undefined,
       ...(typeof data.shareImage === 'string' ? { shareImage: data.shareImage } : {}),
     };
   }).filter(Boolean);
@@ -302,6 +306,7 @@ function buildBlogs(directory = BLOGS_DIR) {
         publishedAt: data.publishedAt,
         updatedAt: data.updatedAt || data.publishedAt,
         author: data.author || '',
+        englishOnly: data.englishOnly === true || undefined,
         tags: Array.isArray(data.tags) ? data.tags : [],
         period: data.period,
         polity: data.polity,

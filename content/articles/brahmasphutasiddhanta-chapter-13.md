@@ -1,401 +1,515 @@
 ---
-title: "Brahmasphutasiddhanta Chapter 13: Supplement to Mean Motions"
-excerpt: "Verse-by-verse English meaning and mathematical explanation of Chapter 13 (Madhyagatyuttaradhyaya) of Brahmagupta's Brahmasphutasiddhanta, covering inverse calendrical problems, ahargana reconstruction, and mean planetary longitudes."
+title: "Brahmasphutasiddhanta — Chapter 13"
+excerpt: >-
+  An English translation and mathematical explanation of all forty-eight verses of
+  Chapter 13 (Madhyagatyuttarādhyāya) of Brahmagupta's Brahmasphutasiddhanta,
+  posing and solving inverse problems on ahargaṇa, intercalary months, omitted
+  lunar days, mean longitudes without ahargaṇa, direct and retrograde nodes,
+  chronological cycles, and lords of the month, year, day, and planetary hour.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 13
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 77f454f92dc884faaefcea613de896a2500c7233a389ced10725c10c0e7b1411
+textSourceHash: "77f454f92dc884faaefcea613de896a2500c7233a389ced10725c10c0e7b1411"
 ---
 
-Chapter 13 (*Madhyagatyuttarādhyāya*) opens the *Praśnādhyāyas*—the problem-and-answer chapters of Brahmagupta's *Brāhmasphuṭasiddhānta* (628 CE). After a brief introduction stating that mastery of these problem chapters makes an astronomer a teacher among the learned, Brahmagupta poses a series of challenge questions (verses 2–10) and then supplies their algebraic and calendrical solutions (verses 11–47). The topics include recovering the elapsed civil days (*ahargaṇa*) from intercalary months (*adhimāsa*) or omitted lunar days (*avama*) and their remainders, computing mean Sun, Moon, and true tithi without an explicit *ahargaṇa*, solving linear combinations of planetary revolutions, determining reverse-order weekdays, finding conjunction counts and Jovian years, and identifying lords of the civil month, year, and hour (*horā*).
+In Chapter 13 (*Madhyagatyuttarādhyāya*, "Supplementary Chapter on Mean Motions"), Brahmagupta begins the second half of the *Brāhmasphuṭasiddhānta*—the *praśnottara* (questions-and-answers) section designed to sharpen the skill of working astronomers (*gaṇakas*). Verses 13.1–13.10 challenge the calculator with a series of inverse and non-standard problems: recovering the *ahargaṇa* from intercalary months (*adhimāsa*) or omitted lunar days (*avama*) alone, computing the mean Sun, Moon, and true *tithi* directly without first forming the *ahargaṇa*, deducing unknown *kalpa* revolution numbers from linear combinations of planetary longitudes, and computing retrograde or reverse-time motions.
+
+Verses 13.11–13.48 supply the algorithmic answers to these problems, demonstrating algebraic manipulation of *kalpa* ratios, modular weekday arithmetic for the lords of *sāvana* months, years, and planetary hours (*kālahoreśa*), and counting rules for *vyatīpāta*, *vaidhṛta*, Jovian years, anomalistic cycles, and planetary conjunctions. Each **Meaning** translates the Sanskrit directly, and each **Explanation** gives the underlying formulas and context. [1]
 
 ## 13.1
 
 ### Meaning
-I shall expound the problem chapters together with their answers, which increase the intellect of calculators; by knowing these, one becomes a preceptor among the wise who know the astronomical treatises.
+
+I shall expound the chapters of astronomical questions together with their answers (*praśnādhyāyān sottarān*), which sharpen the intellect of calculators; by knowing them, one becomes a preceptor (*ācārya*) among wise experts of astronomical treatises (*tantravid*).
 
 ### Explanation
-Brahmagupta introduces the *Uttara* (supplement/problem) section of his treatise, beginning with Chapter 13 on mean motions. In classical Indian *siddhānta* literature, problem chapters test whether a student has truly understood the underlying proportions and modular relations rather than merely following forward recipes.
+
+Introduces the *uttarādhyāya* (problem-and-solution) sequence of the *Brāhmasphuṭasiddhānta* (Chapters 13–20), matching the topical order of the earlier chapters while testing inverse and shortcut techniques.
 
 ## 13.2
 
 ### Meaning
-He who knows the elapsed yuga-time from intercalary months with their fractional parts, or from omitted lunar days with their fractional parts, or from the *ahargaṇa* (day-count), is a knower of time-astronomy (*kālatantrajña*).
+
+He who, from observed intercalary months (*adhimāsakas*) with their fractional remainder (*savikala*), or from omitted lunar days (*avamarātras*), or from the *ahargaṇa* (*dyugaṇa*), knows the elapsed time of the *yuga* (*kalpa*), is a knower of the astronomical treatise on time (*kālatantrajña*).
 
 ### Explanation
-This verse sets the first group of three problems: reconstructing the elapsed time in a *yuga* from (1) elapsed *adhimāsas* and their remainder, (2) elapsed *avamarātras* (omitted lunar days) and their remainder, or (3) the civil day-count (*ahargaṇa*). These are solved in verses 11–14.
+
+Poses the inverse calendar problem: given only the accumulated *adhimāsas* (with remainder), *avamas* (with remainder), or civil days (*ahargaṇa*), reconstruct the elapsed solar time in the *kalpa*.
 
 ## 13.3
 
 ### Meaning
-He who knows the omitted lunar days from intercalary months with their remainders, or the intercalary months from the omitted lunar days, or a desired planet from those two, is a knower of time-astronomy.
+
+He who knows the omitted lunar days (*avama*) from the intercalary months with their fractional remainder, or the intercalary months from the omitted lunar days, or any desired planet from those two, is a knower of the astronomical treatise on time.
 
 ### Explanation
-Brahmagupta poses three further inverse problems: converting directly between *adhimāsas* (with remainder) and *avamas* (with remainder), and computing the mean longitude of any planet directly from those two quantities without first explicitly computing the *ahargaṇa*. These are answered in verses 15–17.
+
+Extends the inverse calendar problem to converting directly between *adhimāsa* data and *avama* data, and deriving any planetary longitude from those two remainders without computing the *ahargaṇa*.
 
 ## 13.4
 
 ### Meaning
-He who knows the *ahargaṇa* without intercalary months and omitted lunar days, or the Sun and Moon without the day-count, or the true *tithi* without those two (the Sun and Moon), is a knower of time-astronomy.
+
+He who knows the *ahargaṇa* (*dyugaṇa*) without intercalary months and omitted lunar days, or the Sun and Moon without the *ahargaṇa*, or the true *tithi* without those two (the Sun and Moon), is a knower of the astronomical treatise on time.
 
 ### Explanation
-Three more challenges are stated here: (1) finding the *ahargaṇa* without using the *adhimāsa-avama* algorithm (using lunar or solar months, answered in verses 18–19), (2) finding the mean Sun and Moon directly from *adhimāsa* and *avama* remainders without *ahargaṇa* (verses 20–22), and (3) finding the true *tithi* directly without first tabulating the longitudes of the Sun and Moon (verses 23–25).
+
+Challenges the astronomer to bypass standard intermediate steps: (1) finding *ahargaṇa* from elapsed solar days or months alone, (2) finding mean Sun and Moon from *adhimāsa* and *avama* remainders, and (3) finding the true *tithi* directly from those remainders and equations of center.
 
 ## 13.5
 
 ### Meaning
-The Moon multiplied by three, added to the Moon-less [Sun?], together with planets obtained from another's revolution-count, or diminished by them, equals seven times the Moon; tell what those other revolutions are.
+
+The Moon increased by three, together with the planetary signs, etc., obtained from the Moon's revolutions diminished by another planet's revolutions—or diminished by them together with seven—equals the Moon: tell me, what are those other revolutions (*anyabhagaṇāḥ*)?
 
 ### Explanation
-This is an indeterminate/inverse problem involving linear combinations of mean longitudes and revolution numbers in a *yuga*, where one must deduce the revolution number of an unknown planet from a given linear relation. Sudhākara Dvivedin notes that the general method for such linear combination problems is given later in verses 28 and 34–35.
+
+Poses an inverse problem in which an unknown *kalpa* revolution count *R_other* is encoded in a linear combination involving the Moon's longitude and the longitude corresponding to *R_Moon − R_other* (solved in 13.34–13.35).
 
 ## 13.6
 
 ### Meaning
-Twice the sum of the Sun and Moon, increased by Mars and by another revolution-result in signs and degrees, equals Jupiter; or diminished by it, equals Saturn; what are those other revolutions?
+
+Twice the sum of the Sun and Moon, increased by Mars together with the signs, etc., obtained from another planet's revolutions, equals Jupiter; diminished by them, it equals Saturn: tell me, what are those other revolutions?
 
 ### Explanation
-Like the previous verse, this poses a pair of algebraic problems where a linear combination of the Sun, Moon, Mars, and an unknown quantity equals Jupiter (when added) or Saturn (when subtracted), requiring the determination of the unknown planet's revolution-count.
+
+A second linear-combination problem for recovering unknown *kalpa* revolution numbers from observed longitudes of the Sun, Moon, Mars, Jupiter, and Saturn (answered in 13.34–13.35).
 
 ## 13.7
 
 ### Meaning
-He who produces mean planets for any desired sunrise or for the sunrise at Aśvinī, or who produces the mean Sun from the mean longitude prescribed by a teacher's task, is a knower of the treatise.
+
+He who computes mean longitudes for any desired sunrise (*iṣṭaudayika*) or for the rising of Aśvinī (*aśvinyodayika*), or finds the mean Sun—or mean longitudes as taught in the teacher's work (*gurukāryopadiṣṭa*)—is a knower of the treatise.
 
 ### Explanation
-Three problems on reference epochs and frames are posed: transforming mean planetary longitudes to any desired planet's sunrise (*iṣṭaudayika*), to the sidereal sunrise of Aśvinī (*aśvinyodayika*), or recovering the mean Sun from a given planet's mean longitude. These are answered in verses 36–37.
+
+Tests the generalization of mean-motion tables from the standard Laṅkā/Ujjayinī solar sunrise epoch to arbitrary local or sidereal (*aśvinyodayika*) epochs, and scaling one planet's revolutions from another's (answered in 13.36–13.37).
 
 ## 13.8
 
 ### Meaning
-He who knows the nodes moving in direct order, the planets moving in retrograde order, and the weekdays by reverse reckoning, is a knower of time-astronomy.
+
+He who knows direct-moving (*anulomagati*) nodes, retrograde (*pratilomagati*) planets, and weekdays (*dinavāra*) by inverse calculations (*viparīta-gaṇana*), is a knower of the astronomical treatise on time.
 
 ### Explanation
-This verse asks how to compute planetary positions when the direction of motion is inverted—treating retrograde nodes as direct or direct planets as retrograde—and how to determine the weekday by counting backward from the end of the *kalpa*. Answered in verses 38–40.
+
+Poses the problem of running the *kalpa* epoch calculations backward (using remaining *kalpa* days *K_kalpa − K*), which reverses the apparent sense of direct and retrograde motions and reverses the weekday count (answered in 13.38–13.40).
 
 ## 13.9
 
 ### Meaning
-He who knows the *vyatīpātas*, *vaidhṛtas*, the years of Jupiter, the revolutions of apogees and perigees, and two-planet conjunctions in a *yuga*, is a knower of time-astronomy.
+
+He who knows the *vyatīpātas* and *vaidhṛtas*, Jovian years (*bṛhaspativarṣa*), cycles of apogees and perigees (*svoccanīcaparivarta*), and two-planet conjunctions (*dvigrahayoga*) in a *yuga* (*kalpa*), is a knower of the astronomical treatise on time.
 
 ### Explanation
-Five problems on *yuga*-scale counts are posed: the number of *vyatīpāta* and *vaidhṛta* yogas, Jovian years (in the 60-year or 12-year cycle), anomalistic revolutions (differences between planetary revolutions and apogee revolutions), and the number of conjunctions of any two planets. Answered in verses 41–42.
+
+Asks for the exact integer counts of these astronomical events over a complete *kalpa* (answered in 13.41–13.42).
 
 ## 13.10
 
 ### Meaning
-He who knows the lords of the civil month, the civil year, and the planetary hour (*horā*), and who knows desired mean planets from the sums of desired mean planets multiplied by given factors, is a calculator.
+
+He who knows the lords of the *sāvana* (civil) month, year, and planetary hour (*horeśa*), and desired sums of mean longitudes—either combined or multiplied by given multipliers—he is a calculator (*gaṇaka*).
 
 ### Explanation
-The final set of questions asks for the lords of the 30-day civil month, the 360-day civil year, and the 24 *horās* of the day (answered in verses 43–46), as well as how to recover individual planetary longitudes from weighted sums or differences (answered in verse 47).
+
+Concludes the problem list with chronological rulers (month, year, hour) and linear systems of mean planetary longitudes (answered in 13.43–13.47).
 
 ## 13.11
 
 ### Meaning
-The elapsed intercalary months, multiplied by the solar days in a *yuga*, together with their own remainder, when divided by the intercalary months in a *yuga*, yield as quotient the solar days elapsed from the beginning of the *yuga*.
+
+Elapsed intercalary months (*gatādhimāsāḥ*) multiplied by the solar days of the *yuga* (*kalpa*), added to their own remainder (*svaśeṣa*), and divided by the *yuga*'s intercalary months, give as quotient the elapsed solar days since the beginning of the *yuga*.
 
 ### Explanation
-By the Rule of Three, if $A$ intercalary months occur in $D_s$ solar days of a *yuga*, then $a$ elapsed intercalary months with remainder $r_a$ (where $a \cdot D_s + r_a$ is the scaled numerator) correspond to elapsed solar days $d_s = (a \cdot D_s + r_a) / A$.
+
+Because `gatādhimāsa = floor(S × A_yuga / R_yuga)` with remainder `r_A`, inverting the Euclidean division gives exact elapsed solar days:
+`S = (gatādhimāsa × R_yuga + r_A) / A_yuga`.
 
 ## 13.12
 
 ### Meaning
-The elapsed omitted lunar days, multiplied by the lunar days in a *yuga* and combined with their own remainder, one should divide by the omitted lunar days in a *yuga*; the quotient, placed separately, is multiplied by the intercalary months.
+
+Multiply the elapsed omitted lunar days (*gatāvamāni*) by the lunar days of the *yuga*, add their own remainder (*svaśeṣa*), and divide by the *yuga*'s omitted lunar days: the quotient is another quantity (elapsed lunar days); multiply it by the *yuga*'s intercalary months (or days).
 
 ### Explanation
-To recover elapsed days from elapsed *avamas* ($v$) and remainder ($r_v$): first compute elapsed lunar days $d_l = (v \cdot D_l + r_v) / V$, where $D_l$ is the lunar days in a *yuga* and $V$ is the total *avamas*. Set $d_l$ aside, and multiply it by the *yuga* intercalary months $A$ to find the corresponding *adhimāsa* days in the next verse.
+
+Inverts the *avama* relation `gatāvama = floor(C × V_yuga / C_yuga)` with remainder `r_V` to obtain total elapsed lunar days `C = (gatāvama × C_yuga + r_V) / V_yuga`, then prepares `C` to find intercalary days in the next verse.
 
 ## 13.13
 
 ### Meaning
-Divided by the lunar days in a *yuga*, the resulting intercalary-month days are subtracted from the other [stored] quantity; this gives the elapsed solar days in the *yuga*, or diminished by the intercalary days it is the *ahargaṇa*.
+
+Divided by the lunar days (of the *yuga*), that other quantity (`C`) diminished by the obtained intercalary days gives the elapsed (solar) days of the *yuga*; or diminished by the intercalary days (or *avamas*), it gives the *ahargaṇa*.
 
 ### Explanation
-Continuing from verse 12, the *adhimāsa* days corresponding to $d_l$ are $d_a = d_l \cdot A / D_l$. Subtracting $d_a$ from the stored lunar days $d_l$ yields the elapsed solar days $d_s = d_l - d_a$ (and subtracting $v$, the *avama* days, from $d_l$ gives the civil day-count *ahargaṇa*).
+
+Using `C` from 13.12, the elapsed intercalary days are `A_days = C × A_yuga_days / C_yuga`, so elapsed solar days are `S = C − A_days`. Subtracting elapsed *avamas* from `C` similarly yields the civil day count `ahargaṇa = C − gatāvama` (note that the Sanskrit text repeats *adhimāsadinonam* in the final quarter).
 
 ## 13.14
 
 ### Meaning
-From the product of the *ahargaṇa* and the lunar days in a *yuga*, divided by the civil days, the quotient below is multiplied by the *yuga* intercalary months and divided by the lunar days; the [stored] quotient diminished by those month-days gives the elapsed solar days in the *yuga*.
+
+From the product of the *ahargaṇa* (*dyugaṇa*) and the *yuga*'s lunar days divided by the civil days (*kudina*), place the quotient below, multiply by the *yuga*'s intercalary months (days), and divide by the lunar days (of the *yuga*); subtracting this result (the intercalary days) from the upper quantity gives the elapsed solar days of the *yuga*.
 
 ### Explanation
-Here the *ahargaṇa* $d_c$ is given. First, elapsed lunar days are $d_l = d_c \cdot D_l / D_c$. Next, *adhimāsa* days are $d_a = d_l \cdot A / D_l$. Subtracting $d_a$ from $d_l$ gives the elapsed solar days $d_s$.
+
+Computes elapsed lunar days from *ahargaṇa* (`C = K × C_yuga / K_yuga`), then finds intercalary days `A_days = C × A_yuga_days / C_yuga`, and recovers elapsed solar days `S = C − A_days`.
 
 ## 13.15
 
 ### Meaning
-The intercalary-month remainder multiplied by the civil days in a *yuga*, and the omitted-day remainder multiplied by the intercalary months: their sum, divided by the lunar days in a *yuga*, becomes the true intercalary-month remainder.
+
+Multiply the *adhimāsa* remainder (*adhimāsakaśeṣa*) by the *yuga*'s civil days (*kudina*), and the *avama* remainder by the *yuga*'s intercalary months (days); their sum divided by the *yuga*'s lunar days becomes the true *adhimāsa* remainder (*sphuṭa adhimāsaśeṣa*).
 
 ### Explanation
-When converting *avamas* and remainders, one first reconciles the fractional remainders. Combining $r_a \cdot D_c$ and $r_v \cdot A$ and dividing by $D_l$ yields the corrected *adhimāsa* remainder $r_a'$ needed for the direct *ahargaṇa* formula in the next verse.
+
+Combines the *adhimāsa* remainder `r_A` and *avama* remainder `r_V` into a unified civil-day-compatible remainder:
+`r_A_sphuṭa = (r_A × K_yuga + r_V × A_yuga) / C_yuga`,
+which allows direct recovery of *ahargaṇa* in 13.16.
 
 ## 13.16
 
 ### Meaning
-The product of civil days in a *yuga* and elapsed intercalary months, added to the true intercalary-month remainder and divided by the intercalary months in a *yuga*, gives the *ahargaṇa*; from this, the mean planets are as before.
+
+The product of the civil days (of the *yuga*) and the elapsed intercalary months, added to the true *adhimāsa* remainder (*spaṣṭādhimāsaśeṣa*) and divided by the *yuga*'s intercalary months, gives the *ahargaṇa*; from that, mean longitudes are found as before.
 
 ### Explanation
-With the corrected remainder $r_a'$ from verse 15, the *ahargaṇa* is obtained directly as $d_c = (D_c \cdot a + r_a') / A$, from which all mean planetary longitudes follow by the standard proportion.
+
+Using `r_A_sphuṭa` from 13.15, `K = (K_yuga × gatādhimāsa + r_A_sphuṭa) / A_yuga` recovers the *ahargaṇa* directly from *adhimāsa* and *avama* data without computing intermediate solar or lunar days.
 
 ## 13.17
 
 ### Meaning
-The product of civil days in a *yuga* and elapsed omitted lunar days, added to its own remainder and divided by the omitted lunar days in a *yuga*, gives the *ahargaṇa* from the beginning of the *yuga*; from this, the mean planets are as before.
+
+The product of the civil days (of the *yuga*) and the elapsed *avamas*, increased by its own remainder and divided by the *yuga*'s *avamas*, gives the *ahargaṇa* (*dyugaṇa*) from the beginning of the *yuga*; from this, mean longitudes are found as before.
 
 ### Explanation
-By direct proportion, since $V$ *avamas* occur in $D_c$ civil days of a *yuga*, $v$ elapsed *avamas* with remainder $r_v$ give $d_c = (D_c \cdot v + r_v) / V$.
+
+Inverts `gatāvama = floor(K × V_yuga / K_yuga)` directly in civil days:
+`K = (K_yuga × gatāvama + r_V) / V_yuga`.
 
 ## 13.18
 
 ### Meaning
-From the product of *yuga* intercalary months and elapsed lunar months, divided by the solar months in a *yuga*, reduced to days and added to the [current] days, multiplied by the civil days and divided by the lunar days, the quotient plus one is the *ahargaṇa*.
+
+From the product of the elapsed (solar) months of the *yuga* and the *yuga*'s lunar months, divided by the *yuga*'s solar months, convert the quotient to days and add the current elapsed days; multiply by the civil days (of the *yuga*) and divide by the lunar days (of the *yuga*), and add one: the quotient is the *ahargaṇa*.
 
 ### Explanation
-This solves the challenge of finding the *ahargaṇa* without the standard *adhimāsa-avama* algorithm: multiply elapsed lunar months by *yuga* intercalary months, divide by *yuga* solar months (or vice versa in the synodic relation), convert to lunar days by adding the elapsed *tithis* of the current month, multiply by $D_c$, and divide by $D_l$ to get the civil day-count.
+
+Computes *ahargaṇa* without separately forming *adhimāsas* and *avamas*: total elapsed lunar months are `(S_m × C_m) / R_m`, which converted to days (`× 30`) plus current lunar days gives `C`, and `K = (C × K_yuga) / C_yuga` (with `+ 1` for the current/truncated civil day) gives the *ahargaṇa*.
 
 ## 13.19
 
 ### Meaning
-The elapsed [solar] days, multiplied separately by the intercalary months and divided by the solar days, become month-days; added to themselves, and separately multiplied by the omitted lunar days and divided by the lunar days, and subtracted [from the lunar days], give the *ahargaṇa*.
+
+Set down the elapsed (solar) days in two places; multiply one by the intercalary months (days) and divide by the solar days (of the *yuga*), giving month-days, and add them to the first; set that result in two places, multiply one by the *avamas* and divide by the lunar days (of the *yuga*), and subtract the quotient from the first: the result is the *ahargaṇa*.
 
 ### Explanation
-Starting from elapsed solar days $d_s$, one computes the *adhimāsa* days $d_a = d_s \cdot A / D_s$, adds them to $d_s$ to obtain lunar days $d_l = d_s + d_a$, then computes the *avama* days $d_v = d_l \cdot V / D_l$, and subtracts $d_v$ from $d_l$ to obtain $d_c = d_l - d_v$.
+
+Direct two-step transformation from elapsed solar days `S` to *ahargaṇa* `K`:
+`C = S + (S × A_yuga_days) / R_yuga`, then `K = C − (C × V_yuga) / C_yuga`.
 
 ## 13.20
 
 ### Meaning
-From the omitted-day remainder multiplied by the *yuga* intercalary months and divided by the *yuga* civil days, the intercalary-month remainder added to this quotient becomes the true [remainder] for the Sun and Moon.
+
+From the *avama* remainder multiplied by the *yuga*'s intercalary months and divided by the *yuga*'s civil days, the intercalary-month remainder increased by that quotient gives the true *avama* (or true *adhimāsa* remainder), and hence the Sun and Moon.
 
 ### Explanation
-To compute the mean Sun and Moon directly from *adhimāsa* and *avama* remainders without computing the *ahargaṇa*, one first adjusts the *adhimāsa* remainder $r_a$ by adding $r_v \cdot A / D_c$.
+
+Relates the *avama* remainder and *adhimāsa* remainder via the civil-day ratio so that one remainder can be converted to the other, enabling the direct computation of the Sun and Moon in 13.21–13.22.
 
 ## 13.21
 
 ### Meaning
-The intercalary-month remainder and the omitted-day remainder, each divided by the lunar days in a *yuga*, give two separate quotients; the [fractional] month-days are set aside, along with the elapsed month-days from Caitra onward.
+
+Divide the *adhimāsa* remainder and the *avama* remainder separately by the *yuga*'s lunar days to obtain two separate quotients; convert the quotient to month-days (signs and degrees) and set down the elapsed months and days from Caitra.
 
 ### Explanation
-Let $q_a$ and $q_v$ be the two remainders divided by $D_l$. These represent the small fractional corrections in solar and civil day units to be combined with the elapsed months and days from the start of the year (Caitra).
+
+Prepares `q_1 = r_A / C_yuga` and `q_2 = r_V / C_yuga` (scaled to month-days / degrees, at 30° per month and 1° per day) alongside `D`, the elapsed lunar months and days since Caitra śukla 1 (`30m + t`).
 
 ## 13.22
 
 ### Meaning
-Combined separately with the quotient from the omitted-day remainder, multiplied by thirteen, and diminished by the quotient from the intercalary-month remainder, these become respectively the Sun and the Moon.
+
+Added to the quotient from the *avama* remainder (`q_2`), set down in two places, [that for the Moon] multiplied by thirteen (`trayodaśaguṇāni`), and each diminished separately by the quotient from the *adhimāsa* remainder (`q_1`), give respectively the mean Sun and the mean Moon.
 
 ### Explanation
-Applying the *avama* quotient $q_v$ and *adhimāsa* quotient $q_a$ to the elapsed month-days (and scaling by 13 for the Moon's approximate relative motion) yields the mean longitudes of the Sun and Moon without explicitly forming the *ahargaṇa*.
+
+Exploits the calendar identity relating mean elongation to *tithis*: at `1°` per month-day,
+`λ_Sun ≈ D + q_2 − q_1`,
+and since the Moon gains `12°` per *tithi* (plus `12 × q_2`),
+`λ_Moon ≈ 13 × (D + q_2) − q_1`,
+yielding both mean longitudes without computing the *ahargaṇa*.
 
 ## 13.23
 
 ### Meaning
-From the sum of elapsed month-days and the omitted-day remainder quotient, and from thirteen times that, diminished by the intercalary-month remainder quotient, the apogees of the Sun and Moon are subtracted respectively.
+
+From the sum of elapsed month-days and the *avama*-remainder quotient (`D + q_2`), and from thirteen times that sum, the apogees of the Sun and Moon (*ravicandrocce*) are added to or subtracted from the *adhimāsa*-remainder quotient (`q_1`) and subtracted/added accordingly.
 
 ### Explanation
-Extending the direct method to the true *tithi* (verse 23–25): subtracting the solar and lunar apogees (*mandocca*) from the longitudes obtained in verse 22 yields the mean anomalies (*kendra*) of the Sun and Moon.
+
+Forms the mean anomalies (*kendras*) of the Sun and Moon directly from the *adhimāsa* and *avama* remainders by folding the apogee longitudes into the `q_1` term, bypassing explicit computation of the mean Sun and Moon.
 
 ## 13.24
 
 ### Meaning
-From the anomalies, the two equations are divided by twelve: the solar [equation] is applied inversely (as positive or negative), and the lunar [equation] is applied directly, to the sum of month-days and the omitted-day remainder quotient.
+
+From those two anomalies (*kendras*), the two equation-of-center results (*phale*) are separately divided by twelve: the solar result is applied inversely (negative when positive, positive when negative) and the lunar result directly to the elapsed month-days joined with the *avama*-remainder quotient.
 
 ### Explanation
-In Brahmagupta's *tithi* calculation without planetary longitudes, the equations of center (*manda-phala*) for the Sun and Moon are converted into *tithi*-units (by dividing by 12°, the mean daily elongation of the Moon from the Sun) and applied to the mean *tithi* value.
+
+Computes the true *tithi* without first finding the true longitudes of the Sun and Moon. Because 1 *tithi* corresponds to `12°` of elongation `λ_Moon − λ_Sun`, dividing the solar and lunar *mandaphalas* (in degrees) by 12 converts them into *tithi* corrections:
+`tithi_true = (D + q_2) + (phala_Moon − phala_Sun) / 12`.
 
 ## 13.25
 
 ### Meaning
-From the product of the remaining *tithi*-seconds and sixty, divided by the difference of the daily motions of the Sun and Moon, come the *ghaṭikās*; the longitude correction (*deśāntara*) is negative or positive, and the *bhujāntara* is the solar-equation *prāṇas*.
+
+From the product of the fractional part of the *tithi* (*tithivikala*) and sixty, divided by the difference of the daily motions of the Sun and Moon, come the *ghaṭikās* (of the *tithi*); and the *deśāntara* (terrestrial longitude correction) is subtractive or additive, while the *bhujāntara* (equation of time from solar eccentricity) is the solar *phala* in *asus* (respiration-units).
 
 ### Explanation
-Multiplying the fractional *tithi* by 60 and dividing by the relative daily motion ($v_m - v_s$) converts the *tithi* fraction into time (*ghaṭikās*). Finally, the *deśāntara* (terrestrial longitude correction) and *bhujāntara* (equation of time due to solar eccentricity) are applied to obtain the local true *tithi*.
+
+Converts the fractional *tithi* into *ghaṭikās* (`tithi_frac × 60 / (v_Moon − v_Sun)`), and adjusts for local longitude (*deśāntara*) and the solar equation-of-center time correction (*bhujāntara*).
 
 ## 13.26
 
 ### Meaning
-Because a civil day without *avama*-remainder and a lunar day [with it] were devised by them, this problem was not known by Āryabhaṭa and others owing to the difference in their mean motions.
+
+Because the fractional *avama* (*avamavikala*) is civil (*sāvana*), whereas by these [other writers] it has been reckoned as lunar (*cāndra*), this problem is not known by Āryabhaṭa and his followers because of the difference in mean constants; hence it is known [here].
 
 ### Explanation
-Brahmagupta remarks critically that Āryabhaṭa's school did not formulate this inverse *tithi* problem because of subtle differences in how their *yuga* constants define civil and lunar days and mean motions.
+
+Brahmagupta notes a technical distinction between civil and lunar scaling of the *avama* remainder and remarks that the *praśnottara* methods above rely on his *Brāhmasphuṭasiddhānta* mean parameters rather than Āryabhaṭa's.
 
 ## 13.27
 
 ### Meaning
-The stated revolutions and fractions of a known planet, multiplied by the *yuga*-revolutions of the desired planet and divided by the *yuga*-revolutions of the known planet, give as quotient the mean revolutions and fractions of the desired planet.
+
+The stated revolutions, etc., with fractional remainder (*savikala*) of a known planet, multiplied by the *yuga* (*kalpa*) revolutions of the desired planet and divided by the *yuga* revolutions of the known planet, give the revolutions, etc., of the desired planet in its mean position.
 
 ### Explanation
-This is the direct Rule of Three for finding the mean longitude of any planet $P_2$ from that of a known planet $P_1$: $\lambda_2 = \lambda_1 \cdot R_2 / R_1$, where $R_1, R_2$ are their respective *yuga*-revolutions.
+
+Uses proportionality over the *kalpa*: since `λ_known / R_known = K / K_yuga = λ_desired / R_desired` (including complete revolutions in `savikala`),
+`λ_desired = λ_known × R_desired / R_known`.
 
 ## 13.28
 
 ### Meaning
-Or from the sum of three or more, or two, planets multiplied or divided by desired multipliers, or from the difference of two multiplied or divided by desired multipliers [the mean planet is found].
+
+Or from the sum of two, three, or more (mean planets) multiplied and divided by desired factors, or from the difference of two (mean planets) multiplied by desired multipliers or divided—
 
 ### Explanation
-This generalizes verse 27 to any linear combination of planetary longitudes: if a given quantity is $\sum c_i \lambda_i$, the corresponding weighted combination of *yuga*-revolutions is $\sum c_i R_i$, and the Rule of Three still applies to recover any individual planet.
+
+Extends the rule of 13.27 (continued in 13.29–13.30) to any given linear combination of two or more planetary mean longitudes.
 
 ## 13.29
 
 ### Meaning
-From one revolution of the known planet, whatever [motion] belongs to the desired planet's revolutions: the revolutions and fractions [of the desired planet] are multiplied by the revolutions and fractions of the known planet.
+
+—from one revolution, etc., of a known planet relative to those desired revolutions, the revolutions, etc., with fractional remainder, multiplied by the desired revolutions, etc., with fractional remainder—
 
 ### Explanation
-An alternative formulation of verse 27: first compute the motion of the desired planet during one revolution of the known planet ($R_2 / R_1$), and then multiply this rate by the elapsed revolutions and fractions of the known planet. (Note: the opening words of the first half are partially restored from Sudhākara Dvivedin's commentary.)
+
+Forms the combined revolution count `R_comb` corresponding to the given linear combination of longitudes so that the single combined ratio determines the elapsed *ahargaṇa* or *tithis*.
 
 ## 13.30
 
 ### Meaning
-One should multiply the lunar days by the stated revolutions and fractions of a planet and divide by its revolutions; the quotient is the mean *tithis* with fractions; from this, the true longitudes are as before.
+
+—multiply the stated circles, etc. with fractional remainder (*maṇḍalādi savikalam*) by the *yuga*'s lunar days (*śaśidina*) and divide by those revolutions (`R_comb`): the quotient is the *tithis* with fractional remainder, and the true calculation (*sphuṭīkaraṇa*) proceeds as before.
 
 ### Explanation
-Given a planet's mean longitude (in revolutions and fractions $\lambda_p$), multiplying $\lambda_p$ by $D_l$ and dividing by $R_p$ gives the elapsed mean *tithis* (lunar days), from which the true longitudes and *tithi* follow as before.
+
+Completes the rule of 13.28–13.29: multiplying the combined planetary arc by `C_yuga` and dividing by the combined revolution number yields elapsed lunar days (*tithis*), from which true longitudes are computed in the usual way.
 
 ## 13.31
 
 ### Meaning
-From the result of the sum of the node and the Moon, having performed the *deśāntara* and other corrections in direct order, the latitude is [computed] from this; thus a lunar eclipse is determined without the Sun and other planets.
+
+Having applied *deśāntara*, etc. directly (*anulomam*) to the result obtained from the sum of the node and the Moon (*pātenduyoga*), the lunar latitude (*vikṣepa*) is found from this; thus a lunar eclipse is determined in this manner without the Sun and other bodies.
 
 ### Explanation
-If one is given the sum of the Moon's longitude and its ascending node's longitude (or their revolutions combined), one applies the *deśāntara* correction directly to find the Moon's argument of latitude, from which the celestial latitude (*vikṣepa*) and lunar eclipse parameters follow without computing the Sun separately.
+
+Because `λ_Moon + λ_Rāhu_retro` is a single linear quantity with revolution number `R_Moon + R_Rāhu`, one can compute the Moon's argument of latitude directly (applying *deśāntara* and *bhujāntara* directly) to find *vikṣepa* without computing the Sun first.
 
 ## 13.32
 
 ### Meaning
-The omitted-day remainder divided by the civil days in a *yuga* and multiplied by twelve is to be taken; that, added to ten times the *tithi*-degrees, is positive to the Sun, yielding the Moon.
+
+Take the *avama* remainder divided by the civil days (*kudina*), multiplied by twelve; that result, added to tenfold *tithi*-parts (*daśaguṇatithyaṃśaiḥ*), is added to the Sun to give the Moon.
 
 ### Explanation
-Because the Moon moves roughly $13^\circ$ per day while the Sun moves $1^\circ$, their difference is about $12^\circ$ per *tithi*. Adding the *avama*-remainder term and $10$ times the *tithi*-degrees to the Sun's longitude yields the Moon's mean longitude.
+
+Expresses the Moon's mean longitude directly from the Sun's mean longitude and the *tithi* data: theoretically `λ_Moon − λ_Sun = 12° × tithi + 12° × (r_V / K_yuga)` (the printed text has *daśaguṇa*, "tenfold", for the *tithi*-part term, whereas 1 *tithi* equals 12° of elongation).
 
 ## 13.33
 
 ### Meaning
-One should multiply the *ahargaṇa* by the *yuga* intercalary months and divide by the civil days in a *yuga*; the quotient in revolutions, added to thirteen times the mean Sun, is the Moon.
+
+Multiply the *ahargaṇa* (*dyugaṇa*) by the *yuga*'s intercalary months and divide by the *yuga*'s civil days (*bhūdina*); the revolutions, etc., obtained as quotient, added to thirteen times the mean Sun, give the Moon.
 
 ### Explanation
-Since $R_m = 13 R_s + A$ (the Moon's *yuga*-revolutions equal 13 times the Sun's *yuga*-revolutions plus the *yuga* intercalary months $A$), multiplying the *ahargaṇa* by $A/D_c$ and adding $13 \lambda_s$ gives the exact mean Moon $\lambda_m$.
+
+Uses the exact *kalpa* identity `R_Moon = R_Sun + C_m = 13 × R_Sun + A_m`, where `A_m` is the number of *adhimāsas* in a *kalpa* (`57,753,300,000 = 13 × 4,320,000,000 + 1,593,300,000`). Multiplying by `K / K_yuga` gives:
+`λ_Moon = 13 × λ_Sun + (K × A_m) / K_yuga`.
 
 ## 13.34
 
 ### Meaning
-Having formed the sum or difference of the planetary revolutions multiplied by the desired multipliers as stated, one should divide by the civil days; the remainders are the [reduced] days.
+
+Having formed the difference of the two expressions using the planetary revolutions multiplied by the desired multipliers as stated (in 13.5–13.6), divide by the civil days (*kudina*): the remainders and days—
 
 ### Explanation
-This gives the explicit solution to the linear-combination problems posed in verses 5–6 and 28. Let the combined *yuga*-revolutions be reduced modulo $D_c$ (the civil days in a *yuga*) to find the residual revolutions or days.
+
+Begins the solution to the unknown-revolution problems of 13.5–13.6 (continued in 13.35) by forming the combined linear expression in the *kalpa* revolution numbers and reducing modulo *kudina*.
 
 ## 13.35
 
 ### Meaning
-If the result of the other revolution is positive or negative with the *yuga*-revolutions of the desired planet, that other result is to be taken as negative or positive; subtracted from or added to, these are the other *yuga*-revolutions.
+
+—if the result obtained from the other revolutions is positive or negative with respect to the *yuga* revolutions of the desired planet, that other result is taken as negative or positive; subtracting or adding yields the *yuga* revolutions of the other planet.
 
 ### Explanation
-Continuing verse 34, when solving for an unknown planet's revolution-count $R_x$ from a linear equation $S \pm R_x = R_{\text{target}} \pmod{D_c}$, one transposes the sign of the remainder and adjusts by $D_c$ if needed to obtain $R_x$.
+
+Completes the inversion of the linear equation in 13.5–13.6: transferring the known planet's contribution to the opposite side with reversed sign isolates and determines the unknown *kalpa* revolution number `R_other`.
 
 ## 13.36
 
 ### Meaning
-The sidereal days diminished by a planet's revolutions become its civil days; for any desired sunrise or for the sunrise of Aśvinī, the mean planets are computed as before with their own civil days.
+
+Sidereal days (*bhadināni*) diminished by a planet's revolutions are its *sāvana* days (*svasāvana*); mean longitudes for any desired sunrise or for the rising of Aśvinī (*iṣṭāśvinyodayikāḥ*) are found from their own *sāvana* days as before.
 
 ### Explanation
-The number of risings (civil days) of a planet in a *yuga* equals the number of sidereal rotations of the Earth (*bhadiṇāni*) minus the planet's eastward revolutions (*grahabhagaṇāḥ*). Using these planet-specific civil days in place of solar civil days gives mean longitudes for that planet's sunrise or Aśvinī's sunrise.
+
+Just as terrestrial solar days equal sidereal rotations minus solar revolutions (`K_yuga = R_stars − R_Sun`), the interval between consecutive risings of a planet (or of Aśvinī) corresponds to `R_stars − R_planet`. Using `svasāvana` as the divisor gives mean longitudes at that star's or planet's rising.
 
 ## 13.37
 
 ### Meaning
-Whatever minutes and fractions are obtained from the revolutions of the planet to be known divided by the Sun's revolutions, multiplied by the minutes and fractions of the mean Sun, become the mean minutes of the planet to be known.
+
+Whatever arcminutes, etc., with fractional remainder are obtained from the revolutions to be known divided by the Sun's revolutions, multiplied by the arcminutes (with fractional part) of the mean Sun, give the mean arcminutes of the planet to be known.
 
 ### Explanation
-To answer the third question of verse 7: divide the desired planet's *yuga*-revolutions by the Sun's *yuga*-revolutions ($R_p / R_s$) and multiply by the mean Sun's longitude to obtain the desired planet's mean longitude.
+
+Answers the *gurukārya* / mean-Sun problem of 13.7: since `λ_planet / λ_Sun = R_planet / R_Sun`, multiplying the mean Sun's accumulated arc by `R_planet / R_Sun` gives the planet's mean longitude.
 
 ## 13.38
 
 ### Meaning
-The mean planet formed from the revolutions by the remaining days of the desired *ahargaṇa* is retrograde if direct-moving, or direct-moving if retrograde-moving.
+
+A mean longitude computed using the revolutions for the remaining days of the *yuga* after subtracting the desired *ahargaṇa*: a direct-moving body becomes retrograde, and a retrograde body becomes direct-moving.
 
 ### Explanation
-If one uses the *unelapsed* (remaining) days $D_c - d_c$ instead of the elapsed days $d_c$ when computing a mean planet's longitude, the resulting longitude represents a planet moving in the opposite direction—turning direct motion into apparent retrograde motion and vice versa.
+
+Answers 13.8 by explaining time-reversal relative to the end of the *kalpa*: evaluating motion over `K_kalpa − K` reverses the sign of every angular velocity modulo 1 revolution.
 
 ## 13.39
 
 ### Meaning
-From the revolutions with the remaining civil days (civil days in a *yuga* minus the *ahargaṇa*), a direct-moving planet becomes retrograde, or a retrograde mean planet becomes direct-moving when computed as before.
+
+With the revolutions over the remaining civil days (`kudina − dyugaṇa`), a direct-moving body has retrograde motion, and a retrograde mean body becomes direct-moving when computed as before.
 
 ### Explanation
-This restates and generalizes the symmetry of verse 38: computing with $(D_c - d_c)$ reflects the motion across the *yuga* boundary, reversing the sense of motion for both planets and nodes.
+
+Restates the algebraic identity `((K_kalpa − K) × R) / K_kalpa ≡ −(K × R) / K_kalpa (mod 1)`: direct planets appear to move backward, and retrograde nodes (`Rāhu`) appear to move forward.
 
 ## 13.40
 
 ### Meaning
-From seven times the civil days in a *kalpa* diminished by the elapsed *ahargaṇa* of the *kalpa*, divided by seven, the remainder gives the weekdays beginning with Saturday.
+
+From seven times the *kalpa* days, subtract the *ahargaṇa* elapsed in the *kalpa* (`7 × K_kalpa − K`), and divide the remainder by seven: the remainder gives the weekdays in reverse order starting from Saturday (*śanyādikāḥ*).
 
 ### Explanation
-Normally the *ahargaṇa* modulo 7 gives the weekday counting forward from Sunday (0 = Sunday, 1 = Monday, etc.). Subtracting the *ahargaṇa* from $7 D_{\text{kalpa}}$ and taking the remainder modulo 7 reverses the count, giving the weekday sequence in reverse order starting from Saturday. (Restored in part from Sudhākara Dvivedin's commentary.)
+
+Because `(7 × K_kalpa − K) mod 7 ≡ −K mod 7`, subtracting the *ahargaṇa* from a multiple of 7 reverses the weekday cycle, counting backward from Sunday through Saturday, Friday, and so on.
 
 ## 13.41
 
 ### Meaning
-The revolutions of the Sun and Moon added together and multiplied by two are the *vyatīpātas* and *vaidhṛtas*; the revolutions of Jupiter multiplied by twelve and added to Jupiter's [current] sign give the Jovian years.
+
+Twice the sum of the revolutions of the Sun and Moon are the *vyatīpātas* and *vaidhṛtas* (in a *kalpa*); the Jovian years (*guravaḥ*), conjoined with the planets/signs, are twelve times the revolutions of Jupiter.
 
 ### Explanation
-Since *vyatīpāta* and *vaidhṛta* occur twice in each combined revolution of the Sun and Moon (when their longitudes sum to $180^\circ$ or $360^\circ$ with equal declinations), their total count in a *yuga* is $2(R_s + R_m)$. Similarly, since Jupiter traverses one sign per Jovian year, $12 R_{\text{Jup}} + \text{current sign}$ gives the elapsed Jovian years.
+
+Answers 13.9: `λ_Sun + λ_Moon` completes `R_Sun + R_Moon` revolutions in a *kalpa*, producing one *vyatīpāta* and one *vaidhṛta* per revolution, for `2 × (R_Sun + R_Moon)` total occurrences; and Jupiter's `R_Jupiter` sidereal revolutions correspond to `12 × R_Jupiter` Jovian sign-years (*bṛhaspativarṣa*).
 
 ## 13.42
 
 ### Meaning
-The revolutions of the apogees and perigees are diminished by the revolutions of the respective planets; the difference of revolutions gives the conjunctions; the elapsed ones are from the remaining time.
+
+The cycles of apogee and perigee (*svoccanīcaparivartāḥ*) are obtained by subtracting the revolutions of the primary planet (from those of its apogee, or vice versa); the difference of revolutions is the number of conjunctions (*viyogāḥ*), which pass by the excess motion of the faster planet.
 
 ### Explanation
-The number of anomalistic revolutions (returns to apogee) in a *yuga* is $|R_p - R_{\text{apogee}}|$, and the number of synodic conjunctions between two planets is $|R_1 - R_2|$. From the fractional remainder at the current *ahargaṇa*, one determines the elapsed conjunctions.
+
+In a *kalpa*, the number of anomalistic revolutions (returns to apogee/perigee) is `|R_planet − R_apogee|`, and the number of synodic conjunctions between any two planets is `|R_1 − R_2|`.
 
 ## 13.43
 
 ### Meaning
-From the *ahargaṇa* divided by thirty, the quotient doubled and increased by one, then divided by seven, gives as remainder the lord of the civil month, beginning with the Sun.
+
+Divide the *ahargaṇa* (*dyugaṇa*) by thirty; double the quotient, add one, and divide by seven: the remainder gives the lord of the *sāvana* (civil) month, counting from the Sun.
 
 ### Explanation
-A civil month has 30 days. Since $30 \equiv 2 \pmod 7$, each elapsed civil month advances the weekday lord by 2 days. Thus, $2 \lfloor d_c / 30 \rfloor + 1 \pmod 7$ gives the lord of the current civil month (counting from 1 = Sun, 2 = Moon, etc.).
+
+Each 30-day *sāvana* month advances the starting weekday by `30 mod 7 = 2` days. Starting from Sunday (`1`) at `M = 0`, the lord of month `M = floor(K / 30)` is `(2M + 1) mod 7` (1 = Sun, 2 = Moon, ..., 0 = Saturn).
 
 ## 13.44
 
 ### Meaning
-From the elapsed *ahargaṇa* of the *kalpa* divided by three hundred and sixty, the quotient doubled, increased by one, and divided by seven, gives the lord of the civil year, beginning with the Sun.
+
+From the *ahargaṇa* elapsed in the *kalpa* divided by three hundred and sixty, double the quotient, add one, and divide by seven: (the remainder) gives the lord of the *sāvana* year, counting from the Sun.
 
 ### Explanation
-A civil year has 360 days. Since $360 \equiv 3 \pmod 7$, wait—Sudhākara Dvivedin's commentary notes that $360 \equiv 3 \pmod 7$, and Brahmagupta's text here gives $2 \lfloor d_c / 360 \rfloor + 1$ (or $3 \lfloor d_c / 360 \rfloor + 1$ in the standard *kālatantra* rule; Dvivedin explains the derivation for the 360-day year).
+
+Gives the rule for the 360-day *sāvana* year lord. Note that the printed text states *dviguṇam* ("doubled"), whereas `360 mod 7 = 3` (matching *catur*, the 4th day = `+3`, in 13.46), so the exact weekday advance per 360-day *sāvana* year is 3 (`(3Y + 1) mod 7`).
 
 ## 13.45
 
 ### Meaning
-The *horās* of the ascendant minus the Sun, multiplied by five, and increased by one if with fractions, when divided by seven, give as remainder the lord of the planetary hour (*kālahoreśa*), beginning with the lord of the day.
+
+Multiply the *horās* (half-signs) of the Ascendant minus the Sun (*arkonalagnahorāḥ*) by five, with fractional parts (or adding one if integer), and divide by seven: the remainder gives the lord of the current planetary hour (*kālahoreśa*), counting from the lord of the day.
 
 ### Explanation
-Each *horā* is 1/24 of a day ($2.5$ *ghaṭikās*). Since consecutive *horās* are ruled by planets in descending orbital order (Saturn, Jupiter, Mars, Sun, Venus, Mercury, Moon), which corresponds to advancing by $+5 \pmod 7$ in the weekday sequence, multiplying the elapsed *horās* by 5 (and adding 1 for the current *horā*) modulo 7 yields the *horā*-lord.
+
+Because `(λ_lagna − λ_Sun) / 15°` measures elapsed hours since sunrise (`24 hours = 360°`), and the planetary hour lords cycle in reverse weekday order (`Sun, Venus, Mercury, Moon, Saturn, Jupiter, Mars`, i.e., `−2 ≡ +5 mod 7` per hour), multiplying elapsed *horās* by 5 modulo 7 gives the *horeśa* relative to the day-lord.
 
 ## 13.46
 
 ### Meaning
-The third, fourth, next, and sixth are the lords of the civil month, year, day, and *horā* respectively; or the elapsed *ghaṭikās* of the day doubled and divided by five—this is another opinion.
+
+The lords of the *sāvana* month, *sāvana* year, civil day, and planetary hour are respectively the third (`+2`), fourth (`+3`), immediate next (`+1`), and sixth (`+5`) [in the weekday sequence]; or twice the elapsed *ghaṭikās* of the day divided by five (gives the elapsed hours): this is another view.
 
 ### Explanation
-In the sequence of weekdays, the month-lord advances by 2 (the 3rd from the previous), the year-lord by 3 (the 4th), the day-lord by 1 (the next), and the *horā*-lord by 5 (the 6th). Brahmagupta also mentions an alternative view that computes *horās* by doubling the elapsed *ghaṭikās* and dividing by 5 (since $1\text{ horā} = 2.5\text{ ghaṭikās}$), which Sudhākara notes is not universally accepted for the *horā*-order.
+
+Summarizes the inclusive weekday increments (`+2` for 30-day month, `+3` for 360-day year, `+1` for civil day, `+5` for planetary hour), and notes the standard time conversion `hours = 2 × ghaṭikās / 5` (since `60 ghaṭikās = 24 hours`).
 
 ## 13.47
 
 ### Meaning
-The sum of the series (*gacchadhana*), added to or diminished by the quantities multiplied by the desired multiplier, each separately combined, and divided by the number of terms plus or minus the multiplier, gives the total sum; thence come the individual remainders.
+
+The total sum (*gacchadhana*), increased or diminished separately by the known quantities multiplied by the desired multipliers, added together and divided by the number of terms (*pada*) increased or diminished by the multiplier, gives the total sum (*sarvadhana*); from this, the remaining individual terms are found.
 
 ### Explanation
-This solves the general linear system of verse 10: if $S = \sum_{i=1}^n y_i$ is the total sum, and we are given $n$ values $d_i = S \pm k y_i$ (the total sum plus or minus $k$ times each individual planet's value), then summing all $n$ equations gives $\sum d_i = (n \pm k) S$, so $S = (\sum d_i) / (n \pm k)$, and each individual $y_i = |S - d_i| / k$.
+
+Provides the general linear-algebraic elimination rule for solving simultaneous linear combinations of mean longitudes (as posed in 13.10).
 
 ## 13.48
 
 ### Meaning
-The thirteenth chapter, the supplement on mean motions, consists of forty-nine [verses]; by knowing even one [of these], one becomes a preceptor among those who know the treatises on mean motion.
+
+This thirteenth chapter, the Supplementary Chapter on Mean Motions (*Madhyottara*), consists of forty-nine *āryā* verses; knowing even this single chapter, one becomes a master among astronomers in the theory of mean motions.
 
 ### Explanation
-Brahmagupta concludes Chapter 13 (*Madhyagatyuttarādhyāya*), summarizing its scope and praising the mastery of these problem-solving methods.
+
+The colophon concludes Chapter 13; while the verse states forty-nine *āryā* verses, the printed edition preserves forty-eight verses (13.1–13.48).
 
 ## Sources
-- Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), edited with Sanskrit commentary (*Vāsanābhāṣya*) by Sudhākara Dvivedin, Benares: Medical Hall Press, 1902 (https://archive.org/details/in.ernet.dli.2015.405976).
+
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

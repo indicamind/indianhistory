@@ -1,459 +1,589 @@
 ---
-title: "Brahmasphutasiddhanta Chapter 14: Supplement to True Motions"
-excerpt: "Verse-by-verse English meaning and mathematical explanation of Chapter 14 (Sphutagatyuttaradhyaya) of Brahmagupta's Brahmasphutasiddhanta, covering eccentric-epicycle geometry, table-free sine and arc approximations, vyatipata and vaidhrta, and unequal nakshatra spans."
+title: "Brahmasphutasiddhanta — Chapter 14"
+excerpt: >-
+  An English translation and mathematical explanation of all fifty-five verses of
+  Chapter 14 (Sphuṭagatyuttarādhyāya) of Brahmagupta's Brahmasphutasiddhanta,
+  covering eccentric-orbit geometry, quadrants of the pratimaṇḍala, rational
+  table-free sine and inverse-sine approximations, iterative inversion of true
+  longitudes, vyatīpāta and vaidhṛta computations, and the unequal 28-nakṣatra
+  system including Abhijit.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 14
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: c73394e45704085b5de3adfc20c662a5d8cd8ff24cd1a234f92d3e9bf9b80698
+textSourceHash: "c73394e45704085b5de3adfc20c662a5d8cd8ff24cd1a234f92d3e9bf9b80698"
 ---
 
-Chapter 14 (*Sphuṭagatyuttarādhyāya*) presents the problem-and-answer supplement to true planetary motions. After posing challenge questions in verses 1–6, Brahmagupta derives trigonometric identities between sine, cosine, and hypotenuse (*karṇa*) in the eccentric-epicycle model (verses 7–22), gives his celebrated algebraic rational approximation for sines and inverse sines without consulting sine tables (verses 23–26), discusses sunrise transformations and iterative recovery of mean longitudes from true longitudes (verses 27–28), treats *saṅkrānti*, *vyatīpāta*, and *vaidhṛta* (verses 31–45), and concludes with the unequal *nakṣatra* divisions including *Abhijit* (verses 46–55). Note that in the digitized 1902 Benares edition, pages 247 and 249 were omitted in scanning, leaving verses 29–30, the first half of 31, and 34–36 unavailable in that witness; their contents are noted here from the surrounding commentary and problem list.
+In Chapter 14 (*Sphuṭagatyuttarādhyāya*, "Supplementary Chapter on True Motions"), Brahmagupta poses and solves advanced problems in planetary trigonometry and orbital kinematics. Opening with a series of challenges (14.1–14.6), he derives the hypotenuse (*karṇa*) and eccentric-circle (*pratimaṇḍala*) relations, defines the unequal quadrants of the eccentric orbit relative to the Earth, and gives a procedure for recovering mean longitudes iteratively from true longitudes.
+
+Of particular mathematical significance are verses 14.23–14.26, which present rational algebraic approximations for the sine and inverse sine without consulting a sine table (*vinā jyābhiḥ*). The latter half of the chapter sets out Brahmagupta's distinctive iterative algorithm for *vyatīpāta* and *vaidhṛta* times and his detailed exposition of the traditional unequal 28-*nakṣatra* division—including the intercalary *nakṣatra* Abhijit—contrasting it with Āryabhaṭa's uniform 27-fold partition. Several verses (14.29–14.31a and 14.34–14.36) are marked as lost in Sudhākara Dvivedin's 1902 printed edition. Each **Meaning** translates the Sanskrit directly, and each **Explanation** outlines the formulas and historical context. [1]
 
 ## 14.1
 
 ### Meaning
-He who produces the cosine (*koṭijyā*) from the sine-values (*bhujamāna*), or the sine (*bāhujyā*) from the cosine, or the cosine from the sine, or the sine from the cosine, is a knower of true motions (*sphuṭagatijña*).
+
+He who computes *koṭijyā* (cosine) from the *bhuja* degrees, *bāhujyā* (sine) from the *koṭi*, *koṭi* from the *bhuja*, or *bhuja* from the *koṭi*, is a knower of true planetary motions (*sphuṭagatijña*).
 
 ### Explanation
-Brahmagupta opens with the fundamental trigonometric problems relating the *bhuja* (sine) and *koṭi* (cosine) of an arc, solved in verse 7.
+
+Opens the chapter's problem list by asking how to interconvert *bhuja* (`θ`), *koṭi* (`90° − θ`), *bhujajyā* (`R sin θ`), and *koṭijyā* (`R cos θ`), including computing trigonometric values without a table.
 
 ## 14.2
 
 ### Meaning
-He who, knowing the maximum equation (*paramaphala*) and the anomaly (*kendra*), produces the true hypotenuse (*karṇa*) from the cosine, or the cosine from the hypotenuse, or the sine from the cosine, is a knower of true motions.
+
+He who, knowing the maximum equation (*paramaphala*) and the anomaly (*kendra*), computes the true hypotenuse (*sphuṭa karṇa*) from the *koṭijyā*, or the *koṭi* from the hypotenuse, or the *bāhu* from the *koṭi*, is a knower of true planetary motions.
 
 ### Explanation
-This poses the inverse and forward problems connecting the anomaly's cosine, the epicycle radius (*paramaphala* sine), and the true distance (*karṇa*), solved in verses 8–9.
+
+Poses the inverse problem of the epicyclic/eccentric triangle: computing the geocentric distance (*karṇa*) from `koṭijyā` and maximum equation `r`, and conversely recovering `koṭijyā` and `bhujajyā` from a given *karṇa*.
 
 ## 14.3
 
 ### Meaning
-He who, knowing the anomaly's sine, cosine, and maximum equation, produces the hypotenuse, or from the apogee and equation produces the true planet, is a knower of true motions.
+
+He who, knowing the anomaly's *bhujajyā*, *koṭijyā*, and maximum equation (*paramaphala*), computes the hypotenuse (*karṇa*), his apogee (*svocca*), and his true equation (*svaphala*), is a knower of true planetary motions.
 
 ### Explanation
-This refers to computing the true hypotenuse (*karṇa*) and true planetary longitude in the eccentric (*pratimandala*) model, answered in verses 10–18.
+
+Asks for the complete determination of *karṇa*, apogee, and true equation of center from anomaly data (answered in 14.13–14.18).
 
 ## 14.4
 
 ### Meaning
-He who produces a true planet from the *ahargaṇa*, or the sine, cosine, and their equations without sine tables, or the arc of an equation without sine tables, is a knower of true motions.
+
+He who computes the true planet from the *ahargaṇa* (*dyugaṇa*), or the *bhujajyā*, *koṭijyā*, and *phala* without sine tables (*vinā jyābhiḥ*), or the arc of the *phala* without sine tables, is a knower of true planetary motions.
 
 ### Explanation
-Three problems are posed here: computing a true planet directly from the *ahargaṇa* (answered in verses 20–22), computing sines and equations without a sine table (verses 23–24), and finding the inverse sine (arc) without a sine table (verses 25–26).
+
+Challenges the astronomer to evaluate sines and inverse sines algebraically without a tabular lookup (answered by the rational approximation formulas in 14.23–14.26).
 
 ## 14.5
 
 ### Meaning
-He who turns mean planets at any desired sunrise or at Aśvinī-sunrise into true planets, or who recovers the mean from the true planet and its apogee, is a knower of true motions.
+
+He who computes true longitudes for a desired sunrise (*iṣṭaudayika*) or for the rising of Aśvinī (*aśvinyodayika*) from mean longitudes, or who determines the true longitude from the apogee/true-anomaly (*svoccasphuṭa*), is a knower of true planetary motions.
 
 ### Explanation
-This asks how to apply *bhujāntara* and *cara* corrections for different sunrise epochs and how to invert the equation of center iteratively to recover the mean longitude from the true longitude (answered in verses 27–28).
+
+Tests epoch transformations (*deśāntara*, *bhujāntara*, and *cara*) for true planetary positions and the iterative recovery of mean from true longitude (answered in 14.27–14.28).
 
 ## 14.6
 
 ### Meaning
-He who knows the beginning and end of a planet's *saṅkrānti*, *rāśi*, *tithi*, *karaṇa*, or the beginning and end of *vyatīpāta* [and *vaidhṛta*], is a knower of true motions.
+
+He who knows the end times of signs (*rāśi*), *tithis*, and *karaṇas* from the ends of *saṅkrāntis* (sign ingresses) of a planet, or knows the beginning and end of *vyatīpāta* and *vaidhṛta*, is a knower of true planetary motions.
 
 ### Explanation
-These problems concern ingress and egress times for zodiacal signs, *tithis*, *nakṣatras*, and *karaṇas*, as well as the exact duration of *vyatīpāta* and *vaidhṛta* (verses 29–45).
+
+Poses problems on transitional instants (*saṅkrānti*, *tithi*, *karaṇa*) and the exact computation of *vyatīpāta* and *vaidhṛta* spans (answered in 14.31–14.44).
 
 ## 14.7
 
 ### Meaning
-The radius diminished by the versed sine (*utkramajyā*) of the *bhuja* or *koṭi* degrees is the other sine; or from the cosine and sine, the square root of the difference of their squares is the other.
+
+The other sine (*itarajīvā*) equals the radius (*vyāsadala*) diminished by the versed sine (*utkramajyā*) of the complementary degrees (`koṭi` or `bhuja`); or from *koṭijyā* and *bhujajyā*, the other is the square root of the difference of the squares of the radius and the given sine.
 
 ### Explanation
-Using $\text{versine}(\theta) = R - \cos\theta$, we have $\cos\theta = R - \text{versine}(\theta)$ and $\sin\theta = R - \text{versine}(90^\circ - \theta)$; alternatively, by the Pythagorean identity, $\sin\theta = \sqrt{R^2 - \cos^2\theta}$ and $\cos\theta = \sqrt{R^2 - \sin^2\theta}$.
+
+Gives two identities relating `R sin θ` and `R cos θ`:
+1. `R sin θ = R − utkramajyā(90° − θ)` (and `R cos θ = R − utkramajyā(θ)`).
+2. `R sin θ = sqrt(R² − (R cos θ)²)`, and `R cos θ = sqrt(R² − (R sin θ)²)`.
 
 ## 14.8
 
 ### Meaning
-In Capricorn-onward and Cancer-onward, the square root of the sum of the squares of the radius and the maximum-equation sine, increased or diminished by twice the cosine multiplied by the maximum-equation sine, is the hypotenuse (*karṇa*).
+
+Add to or subtract from the sum of the squares of the radius (*trijyā*) and the maximum-equation sine (*antyaphalajyā*) twice the *koṭijyā* multiplied by the *antyaphalajyā*—adding in Capricorn onward (*mṛgādi*) and subtracting in Cancer onward (*karkyādi*): the square root of this is the hypotenuse (*karṇa*).
 
 ### Explanation
-By the law of cosines in the eccentric-epicycle triangle, $K = \sqrt{R^2 + r^2 \pm 2 r \cos\kappa}$, where $R$ is the radius (*trijyā*), $r$ is the epicycle radius (*antyaphalajyā*), and $\cos\kappa$ is the cosine of the anomaly (added in the half-circle from Capricorn, subtracted in the half-circle from Cancer).
+
+Applies the law of cosines to the eccentric/epicyclic triangle with radius `R` and epicycle radius `r = antyaphalajyā`:
+`karṇa = sqrt(R² + r² ± 2 r · |koṭijyā|)`,
+with `+` in Quadrants IV and I (`270°–90°`, *mṛgādi*) and `−` in Quadrants II and III (`90°–270°`, *karkyādi*).
 
 ## 14.9
 
 ### Meaning
-Whatever remains in the difference between the sum of the squares of the radius and the maximum-equation sine and the square of the hypotenuse, divided by twice the maximum-equation sine, is the cosine; thence comes the sine.
+
+Take the difference between the sum of the squares of the radius and *antyaphala* (`R² + r²`) and the square of the hypotenuse (*karṇakṛti*); divide this remainder by twice the *antyaphala*: that quotient is the *koṭijyā*, and from it comes the *bāhujyā*.
 
 ### Explanation
-Inverting verse 8: $\cos\kappa = |R^2 + r^2 - K^2| / (2r)$, and then $\sin\kappa = \sqrt{R^2 - \cos^2\kappa}$.
+
+Inverts 14.8 to recover the *koṭijyā* (cosine of anomaly) from a known *karṇa*:
+`koṭijyā = |(R² + r²) − karṇa²| / (2r)`, and then `bāhujyā = sqrt(R² − koṭijyā²)`.
 
 ## 14.10
 
 ### Meaning
-The center of the eccentric circle (*pratimaṇḍala*), which is equal to the concentric orbit (*kakṣyāmaṇḍala*), is in space away from the center of the Earth by the radius of the epicycle in the direction of the apogee (*ucca*).
+
+The center of the eccentric circle (*pratimaṇḍala*), which equals the concentric orbit (*kakṣyāmaṇḍala*) in radius, lies in space at a distance from the center of the Earth equal to the radius of its epicycle (*svoccanīcavṛtta*), in the direction of the apogee (*ucca*).
 
 ### Explanation
-Brahmagupta states the geometric equivalence of the epicyclic and eccentric models: the eccentric circle has the same radius $R$ as the concentric deferent, with its center displaced from the Earth's center by $r$ toward the apogee (*mandocca* or *śīghrocca*).
+
+Defines the geometric equivalence between the epicyclic and eccentric (*pratimaṇḍala*) models: shifting the center of a circle of radius `R` by `r` toward the apogee (*mandocca* or *śīghrocca*) reproduces the exact same locus.
 
 ## 14.11
 
 ### Meaning
-On the circumference of the eccentric circle, the true planet moves with its mean motion: in direct order from the *mandocca* (apogee), and in retrograde order from the *śīghrocca* (conjunction), as seen by an observer on Earth.
+
+The true planet revolves on the circumference of the eccentric circle with mean motion—in direct order from the *mandocca* (apogee), and in reverse order from the *śīghrocca*—while the observer is situated on the Earth (at the center of the concentric circle).
 
 ### Explanation
-Viewed from the Earth, the *manda* anomaly increases in direct order from the apogee, whereas in the *śīghra* model the planet's relative motion around the eccentric circle is directed oppositely to the *śīghrocca*.
+
+States the kinematic law on the *pratimaṇḍala*: the planet moves uniformly on the eccentric circle, while the Earth-based observer measures its direction along the geocentric line of sight.
 
 ## 14.12
 
 ### Meaning
-Because the observer sees the true planet as less or greater than the mean on its own concentric orbit, therefore that difference-equation is negative or positive to the mean planet.
+
+Because [the observer] sees the true planet on its own concentric orbit as less or greater than its mean position, the difference-result (*phalāntara*) is subtracted from or added to the mean planet.
 
 ### Explanation
-The angular parallax between the geocentric line of sight and the eccentric center's direction is the equation of center (*manda-phala* or *śīghra-phala*), applied positively or negatively to convert mean longitude to true longitude.
+
+Explains why the geometric parallax between the eccentric center and Earth's center produces the equation of center (*mandaphala* or *śīghraphala*) applied to the mean longitude.
 
 ## 14.13
 
 ### Meaning
-From the maximum-equation sine, the *koṭi* lies above in the first and last quadrants and below in the middle two quadrants; their difference or sum is then the *koṭi*.
+
+From the endpoint of the *antyaphalajyā*, the *koṭi* extends upward (outward) in the first and fourth quadrants (*ādyantayoḥ padayoḥ*), and downward (inward) in the middle two quadrants (*dvitīyayoḥ*); their difference or sum then forms the *koṭi*.
 
 ### Explanation
-In the eccentric circle, the vertical component from the Earth to the planet is $R \cos\kappa \pm r$, depending on whether the planet is in the apogee half-circle (quadrants 1 and 4) or the perigee half-circle (quadrants 2 and 3).
+
+Constructs the effective *koṭi* (`R cos θ ± r`) along the apse line in the eccentric diagram, adding `r` in Quadrants I and IV (toward apogee) and taking the difference in Quadrants II and III (toward perigee).
 
 ## 14.14
 
 ### Meaning
-The sum of the cosine and the maximum-equation sine in Capricorn-onward, or their difference in Cancer-onward, together with the square of the sine: the square root of their sum is the hypotenuse (*karṇa*).
+
+The sum of *koṭijyā* and *antyaphalajyā* in Capricorn onward (Quadrants IV and I), or their difference in Cancer onward (Quadrants II and III), squared and added to the square of *bāhujyā*, yields the hypotenuse (*karṇa*) upon taking the square root.
 
 ### Explanation
-This gives the Cartesian form of the hypotenuse: $K = \sqrt{(R \cos\kappa \pm r)^2 + (R \sin\kappa)^2}$, which is algebraically identical to verse 8.
+
+Expresses the eccentric hypotenuse by orthogonal coordinates:
+`karṇa = sqrt((R cos θ ± r)² + (R sin θ)²)`,
+algebraically equivalent to `sqrt(R² + r² ± 2r R cos θ)` in 14.8.
 
 ## 14.15
 
 ### Meaning
-The first quadrant of the eccentric circle is, by motion, three signs plus the arc of the maximum-equation sine; the second and third are a half-circle diminished by this; the fourth is equal to the first.
+
+The first quadrant of the eccentric circle traversed by motion is greater by the maximum-equation arc (*antyaphaladhanus*); from that, half the circle (180°) diminished by it forms the second and third quadrants; and the fourth quadrant is equal to the first.
 
 ### Explanation
-Because the Earth is eccentric, the geocentric quadrants of $90^\circ$ do not correspond to $90^\circ$ of mean motion along the eccentric. The first and fourth eccentric quadrants span $90^\circ + \arcsin(r/R)$ of mean motion, while the second and third span $90^\circ - \arcsin(r/R)$ each (so their sum is $180^\circ - 2\arcsin(r/R)$? Wait: Sudhākara notes the boundary between quadrant 1 and 2 is at $90^\circ + \text{antyaphala-dhanus}$).
+
+Divides the eccentric circle according to the lines through the Earth perpendicular to the apse line. Because the Earth is offset by `r` toward apogee, the apparent 90° and 270° lines intersect the eccentric at `90° + arcsin(r/R)` and `270° − arcsin(r/R)`.
 
 ## 14.16
 
 ### Meaning
-Three signs plus the arc of the maximum-equation sine is the first; nine [signs] minus [it] is the third quadrant; the second and fourth are six and twelve [signs]; these are the quadrants of the eccentric circle.
+
+Three signs (90°) plus the *antyaphaladhanus* is the first (quadrant boundary), nine signs (270°) minus it is the third quadrant boundary, and six (180°) and twelve (360°) signs are the second and fourth: these are the quadrants of the eccentric circle (*pratimaṇḍalapadāni*).
 
 ### Explanation
-Brahmagupta lists the cumulative endpoints of the four quadrants on the eccentric circle: $90^\circ + \theta_{\max}$, $180^\circ$, $270^\circ - \theta_{\max}$, and $360^\circ$.
+
+Explicitly lists the cumulative arc boundaries of the four eccentric quadrants measured from the apogee: `90° + φ_max`, `180°`, `270° − φ_max`, and `360°`.
 
 ## 14.17
 
 ### Meaning
-The radius multiplied by the sine and divided by the hypotenuse: from its arc, in the second quadrant subtract from six signs; in the third quadrant add six signs.
+
+Multiply the radius (*vyāsārdha*) by the *bhujajyā* and divide by the hypotenuse (*karṇa*); taking the arc (*cāpa*) of that quotient, subtract it from six signs (180°) in the second quadrant, add six signs in the third quadrant—
 
 ### Explanation
-The true geocentric anomaly $\theta$ satisfies $\sin\theta = (R \sin\kappa) / K$. Taking the inverse sine gives the angle in the first quadrant; in the second quadrant one takes $180^\circ - \theta$, and in the third $180^\circ + \theta$.
+
+Converts the eccentric anomaly `θ` into the true geocentric anomaly `v` using `R sin v = (R · R sin θ) / karṇa`, then places `v` in the appropriate quadrant (continued in 14.18).
 
 ## 14.18
 
 ### Meaning
-In the fourth quadrant, subtract from the full circle; the difference between the true planet and its *mandocca* is added to or subtracted from the true [planet]; the rest is as before.
+
+—and subtract it from a full circle (360°) in the fourth quadrant. Adding or subtracting the difference of the true planets with the planet's own *mandocca* gives the true longitude; the rest is as before.
 
 ### Explanation
-In the fourth quadrant one takes $360^\circ - \theta$. Once the true anomaly is known, adding the *mandocca* (or taking the difference for the *śīghra* step) yields the true longitude.
+
+Completes the quadrant reduction for `v` (`360° − v` in Quadrant IV) and combines the true anomaly with the apogee (*mandocca*) to yield the true planetary longitude.
 
 ## 14.19
 
 ### Meaning
-The minutes of difference between the mean and true [Sun] are the *bāhuphala* of the Sun; the *bhujāntara* (equation of time) for the Sun and other planets, using their true daily motions, is negative or positive like the Sun's.
+
+The difference in arcminutes between the mean and true Sun (*tīkṣṇakiraṇa*) is the *bāhuphala*; the *bhujāntara* (equation-of-time correction) for the Sun and other planets, using their true daily motions (*sphuṭabhukti*), is subtractive or additive just as for the Sun.
 
 ### Explanation
-The *bhujāntara* correction accounts for the difference between mean solar time and true solar time caused by the Sun's equation of center (*bāhuphala*), scaled by each planet's true daily motion relative to the Sun's.
+
+Applies the *bhujāntara* correction (proportional to the Sun's equation of center in arcminutes) to every planet scaled by that planet's true daily motion.
 
 ## 14.20
 
 ### Meaning
-Subtracting its own apogee from the revolution-remainder, and multiplying the like [remainder] by four, the quotient gives the anomaly-quadrants; from the remainder multiplied by twenty-four (*jina*), the sines are computed by elapsed and remaining [intervals].
+
+Subtract the planet's apogee (*svocca*) from the remaining longitude (*maṇḍalaśeṣa*); the quotient upon multiplying by four (i.e., dividing by a quarter-circle) gives the anomaly quadrants (*kendrapadas*). From twenty-four (*jinaguṇa* sine-intervals), the sines are formed by elapsed, remaining, elapsed, and remaining—
 
 ### Explanation
-This answers how to compute true longitudes directly from the *ahargaṇa* without converting to degrees: multiply the fractional revolution of the anomaly by 4 to get the quadrant, and multiply the remaining fraction by 24 (the number of $3^\circ 45'$ sine-table intervals in a quadrant) to interpolate directly in the sine table.
+
+Describes computing *kendra* and interpolating the 24-entry sine table (`24` = *jina*) directly from the unreduced fractional *maṇḍalaśeṣa* numerator and denominator (*cheda*) without first converting to signs, degrees, and minutes.
 
 ## 14.21
 
 ### Meaning
-With the [segments] that are elapsed and to-go from the divisor's fourth part, the cosine is likewise found; as before, the *bhujaphala* of the Sun and Moon is the *manda*-equation of the planets.
+
+—using quarters of the divisor (*chedacaturthīśaiḥ*), taking elapsed, remaining, elapsed, and remaining, and likewise the *koṭi*; as before, the *bhujaphala* of the Sun and Moon and the *mandaphala* of Mars (*bhūbhṛt*) and the other planets are obtained.
 
 ### Explanation
-Using the same *ahargaṇa*-scaled anomaly, the cosine is interpolated by reversing the elapsed/remaining index, and the *manda*-equation is computed as usual.
+
+Applies the direct *cheda*-scaled sine and cosine interpolation to compute the *mandaphala* of the Sun, Moon, and star-planets.
 
 ## 14.22
 
 ### Meaning
-When the divisor is multiplied by the minutes of the equation-arc and divided by the minutes in a circle, the quotient is negative or positive to the revolution-remainder as before; from this the planet is true.
+
+Multiply the divisor (*cheda*) by the arcminutes of the equation-arc (*phalacāpa*) and divide by the arcminutes of a circle (`21,600'`); subtracting or adding this quotient to the remaining longitude (*maṇḍalaśeṣa*) as before makes the planet true.
 
 ### Explanation
-Scaling the equation of center into revolution-remainder units (multiplying by the *kalpa* civil days divisor and dividing by $21{,}600'$) allows it to be added directly to the revolution-remainder to yield the true planet.
+
+Converts the angular *mandaphala* back into the *cheda* denominator units (`phalacāpa × cheda / 21600`) so the correction can be applied directly before final sexagesimal reduction.
 
 ## 14.23
 
 ### Meaning
-The degrees of the *bhuja* or *koṭi* multiplied by a half-circle ($180^\circ$) minus themselves, and divided by $40{,}500$ minus that product—Wait: by $10{,}125$ (`pañcadvīndukhacandraiḥ`) [wait: $40500 - x(180-x)$]—multiplied by the radius.
+
+From the *bhuja* and *koṭi* degrees and half the circle (180°), diminished by the [printed term *aṣṭacaturbhanagona*], divided by 10,125 (*pañcadvīndukhacandra*) and multiplied by the radius (*vyāsadala*)—
 
 ### Explanation
-This is Bhāskara I's and Brahmagupta's famous rational approximation for the sine without a sine table:
-$$\sin\theta \approx \frac{4 R \cdot \theta (180^\circ - \theta)}{40500 - \theta (180^\circ - \theta)}$$
-where dividing numerator and denominator by 4 gives $\theta(180-\theta)$ over $10125 - \frac{1}{4}\theta(180-\theta)$ multiplied by $R$ (here $R$ is the *vyāsadala* or radius).
+
+Gives Brahmagupta's rational approximation for the sine and cosine without a sine table (`vinā jyābhiḥ`, completed in 14.24). The standard algebraic formula (matching the inverse rule in 14.25–14.26) is:
+`sin θ ≈ R · θ(180 − θ) / [10125 − θ(180 − θ) / 4] = 4R · θ(180 − θ) / [40500 − θ(180 − θ)]`.
+(Note: *aṣṭacaturbhanagonaiḥ* in the 1902 printed edition appears to reflect a manuscript corruption of the subtracted quarter-product term, such as *āptacaturbhāgonaiḥ*, `θ(180 − θ)/4`.)
 
 ## 14.24
 
 ### Meaning
-Those two (sine and cosine), multiplied by the maximum-equation sine [and divided by the radius], give the two equations without sine tables; the radius of the epicycle is the maximum-equation sine (*paramaphalajīvā*).
+
+—those two sines, multiplied by the maximum-equation sine (*paramaphalajyā*) [and divided by the radius], give their two *phalas* without sine tables; the radius of the epicycle (*svoccanīcavṛtta-vyāsārdha*) is the maximum-equation sine (*paramaphalajīvā*).
 
 ### Explanation
-Multiplying the table-free sine and cosine from verse 23 by the epicycle radius (*paramaphalajyā*) and dividing by $R$ yields the *bhujaphala* and *koṭiphala* directly without any sine table.
+
+Completes the table-free computation of the equation of center by scaling the rational sine/cosine values of 14.23 by the epicycle radius `r = paramaphalajīvā`.
 
 ## 14.25
 
 ### Meaning
-The desired sine multiplied by $10{,}125$ (`pañcakayamalaikaśūnyacandramasaḥ`), and divided by the radius increased by a quarter of the desired sine: the quotient [is taken].
+
+Multiply the desired sine (*iṣṭajyā*) by 10,125 (*pañcakayamalaikaśūnyacandramasaḥ*) and divide by the radius increased by one-fourth of the desired sine (`R + iṣṭajyā / 4`); the quotient—
 
 ### Explanation
-To invert the rational sine formula of verse 23 (finding the arc $\theta$ from $\sin\theta$ without a table): let $q = \frac{10125 \cdot \sin\theta}{R + \frac{1}{4}\sin\theta} = \frac{40500 \cdot \sin\theta}{4R + \sin\theta}$. Since $\sin\theta \approx \frac{4R \cdot \theta(180-\theta)}{40500 - \theta(180-\theta)}$, solving for $\theta(180-\theta)$ gives $\theta(180-\theta) = q$.
+
+Begins the table-free inverse-sine (*arcsin*) formula by solving `jyā = R · x / (10125 − x/4)` for `x = θ(180 − θ)`:
+`x = (10125 × jyā) / (R + jyā / 4)`.
 
 ## 14.26
 
 ### Meaning
-Subtracting that from the square of ninety ($8100$), taking the square root, and subtracting from ninety gives the remaining degrees and minutes; thus the arc of a desired sine is obtained without sine tables.
+
+—subtracted from the square of ninety (`90² = 8100`), taking the square root, and subtracting that from ninety leaves the degrees and minutes of the arc: thus the arc of a desired sine is obtained without sine tables (*vinā jyābhiḥ*).
 
 ### Explanation
-Completing the square on $\theta(180 - \theta) = q$ gives $(90 - \theta)^2 = 8100 - q$, so $\theta = 90^\circ - \sqrt{8100 - q}$. This exact algebraic inversion of the rational sine approximation recovers the arc in degrees and minutes without any table.
+
+Completes the inversion of 14.25. Using the identity `θ(180 − θ) = 90² − (90 − θ)²`, the arc is recovered as:
+`θ = 90° − sqrt(8100 − (10125 × jyā) / (R + jyā / 4))`.
 
 ## 14.27
 
 ### Meaning
-For desired-sunrise planets, the *bhujāntara* is like the Sun's, using the minutes of difference between true and mean; for Aśvinī-sunrise planets, there is no [correction] with their own *cara-prāṇas* [or their own equation is like the Sun's].
+
+For desired-sunrise longitudes (*iṣṭaudayika*), the *bhujāntara* is like the Sun's using the difference in arcminutes between true and mean longitudes; for Aśvinī-sunrise longitudes (*aśvinyodayika*), there is no correction by one's own *caraprāṇas* (ascensional difference), and one's own *phala* is like the Sun's.
 
 ### Explanation
-This answers verse 5 on transforming mean planets at a given planet's sunrise or at Aśvinī-sunrise into true planets by applying the *bhujāntara* and *cara* corrections. Sudhākara Dvivedin notes the textual debate over the negative particle *na* in the second half.
+
+Specifies how the equation-of-time (*bhujāntara*) and *caraphala* corrections apply under local sunrise vs. sidereal Aśvinī-sunrise epochs.
 
 ## 14.28
 
 ### Meaning
-Having subtracted from its own apogee and formed the equation as before, it is applied with reversed sign (negative or positive) to the known true planet; doing this repeatedly gives the fixed mean planet.
+
+Subtracting from the apogee (*svocca*), computing the *phala* as before, and applying it with reversed sign (additive for subtractive, subtractive for additive) repeatedly in the case of recovering a lost mean from a true planet (*anaṣṭaspaṣṭa*), yields the fixed mean longitude (*niścalo madhyaḥ*).
 
 ### Explanation
-To recover the mean longitude $\lambda_m$ from the true longitude $\lambda_t$ (verse 5), one uses fixed-point iteration: start with $\lambda_m^{(0)} = \lambda_t$, compute the equation of center from $\lambda_m^{(k)} - \lambda_a$, and apply it with opposite sign to $\lambda_t$ until $\lambda_m$ converges.
+
+Answers 14.5 via fixed-point iteration: starting from `λ_mean^(0) = λ_true`, compute `phala(λ_mean^(n))` and set `λ_mean^(n+1) = λ_true ∓ phala(λ_mean^(n))` until convergence.
 
 ## 14.29
 
 ### Meaning
-[This verse is missing on page 247 of the printed 1902 Benares edition.]
+
+[This verse is missing on page 247 of the printed edition.]
 
 ### Explanation
-Page 247 of the 1902 Benares edition was skipped during digitization. Based on the problem list in 14.6 and the surrounding context, verses 29–30 dealt with computing the entry and exit times of a planet into a zodiacal sign (*saṅkrānti*) and the beginning and end of a *tithi* or *karaṇa*.
+
+Marks a lacuna in Sudhākara Dvivedin's 1902 edition; from the chapter's problem list (14.6), verses 14.29–14.31a addressed the determination of *rāśi* (*saṅkrānti*), *tithi*, and *karaṇa* endpoints.
 
 ## 14.30
 
 ### Meaning
-[This verse is missing on page 247 of the printed 1902 Benares edition.]
+
+[This verse is missing on page 247 of the printed edition.]
 
 ### Explanation
-See the note on verse 14.29; this verse continued the rules for *saṅkrānti* and *tithi*/*nakṣatra* boundaries.
+
+Continuation of the textual lacuna on page 247 of the 1902 printed edition.
 
 ## 14.31
 
 ### Meaning
-[First half missing on page 247 of the printed 1902 Benares edition] ... by the *ghaṭikās* obtained from sixty multiplied [by the semi-diameter] and divided by the difference of the daily motions of the Sun and Moon.
+
+[The first half is missing on page 247 of the printed edition.] ...by the *ghaṭikās* obtained from sixty times [the remaining arc] divided by the difference of the daily motions of the Sun and Moon.
 
 ### Explanation
-Sudhākara Dvivedin's surviving commentary on 14.31 explains that multiplying the Moon's semi-diameter by 60 and dividing by the Moon's daily motion gives the *ghaṭikās* before and after a *nakṣatra* boundary for the Moon's disc entry and exit, and multiplying by 60 and dividing by the relative motion of the Sun and Moon gives the corresponding *ghaṭikās* for a *tithi* boundary.
+
+The surviving second half gives the standard *ghaṭikā* conversion `(remaining_arc × 60) / (v_Moon − v_Sun)` for *tithi* and *karaṇa* endpoints.
 
 ## 14.32
 
 ### Meaning
-For as long as a planet situated at a *saṅkrānti* (sign boundary) produces a mixed effect, therefore people avoid the beginning and end [of that period] for desired [auspicious] acts.
+
+For as long as a planet standing at a sign ingress (*saṅkrānti*) produces a mixed effect, people avoid the beginning and end of an observance (*iṣṭi*).
 
 ### Explanation
-When a planet's disc straddles the boundary between two zodiacal signs, it is considered to yield mixed results; hence, the entry and exit window around *saṅkrānti* is avoided for auspicious ceremonies.
+
+Notes the finite angular radius of the solar/planetary disk crossing a sign boundary (*saṅkrānti-puṇyakāla*), during which the disk lies simultaneously in two signs.
 
 ## 14.33
 
 ### Meaning
-When the sum of the Sun and Moon is half a circle ($180^\circ$), and the declinations of the two—being in opposite halves of the ecliptic (*bhinnāyana*)—are equal, that is *vyatīpāta*, which is harmful like mixing equal parts of honey and ghee.
+
+When the sum of the Sun and Moon equals half a circle (180°), while they are in opposite *ayanas* (courses) and the declinations (*apakrama*) of the Sun and Moon are equal in magnitude, that *vyatīpāta* is destructive like a mixture of equal parts of honey and ghee.
 
 ### Explanation
-Brahmagupta defines the *vyatīpāta* yoga: it occurs when $\lambda_s + \lambda_m = 180^\circ$ (in opposite *ayanas* or solstitial halves) and their declinations are equal in magnitude, a combination traditionally regarded as inauspicious.
+
+Defines *vyatīpāta* geometrically (`δ_Sun = δ_Moon` in magnitude, with `λ_Sun + λ_Moon ≈ 180°` in opposite *ayanas*, i.e., one increasing and one decreasing in declination) and notes its traditional characterization as inauspicious in ritual astrology.
 
 ## 14.34
 
 ### Meaning
-[This verse is missing on page 249 of the printed 1902 Benares edition.]
+
+[This verse is missing on page 249 of the printed edition.]
 
 ### Explanation
-Page 249 of the 1902 Benares edition was skipped during digitization. From the surviving commentary at the top of page 250, verses 34–36 defined *vaidhṛta* ($\lambda_s + \lambda_m = 360^\circ$) and explained the Moon's maximum declination (*parama-indu-krānti*) and how its *ayana* is reckoned.
+
+Marks a lacuna in Sudhākara Dvivedin's 1902 edition; from the surrounding context (14.33 and 14.37), verses 14.34–14.36 treated the definition of *vaidhṛta* (`λ_Sun + λ_Moon ≈ 360°`) and the preliminary true declination calculation.
 
 ## 14.35
 
 ### Meaning
-[This verse is missing on page 249 of the printed 1902 Benares edition.]
+
+[This verse is missing on page 249 of the printed edition.]
 
 ### Explanation
-See the note on verse 14.34.
+
+Continuation of the textual lacuna on page 249 of the 1902 printed edition.
 
 ## 14.36
 
 ### Meaning
-[This verse is missing on page 249 of the printed 1902 Benares edition.]
+
+[This verse is missing on page 249 of the printed edition.]
 
 ### Explanation
-See the note on verse 14.34; Dvivedin's commentary on 14.36 notes Brahmagupta's treatment of the Moon's maximum declination and quotes Caturveda Pṛthūdakasvāmin on the Moon's *ayana* boundary at the end of Gemini.
+
+Continuation of the textual lacuna on page 249 of the 1902 printed edition.
 
 ## 14.37
 
 ### Meaning
-*Vyatīpāta* occurs when the two declinations have the same direction, and *vaidhṛta* when they have opposite directions; if there is a difference of direction, the Moon's declination, whether greater or less, is to be taken as less.
+
+*Vyatīpāta* occurs when the two declinations have the same direction (same hemisphere); *vaidhṛta* occurs when they have opposite directions. When the directions differ, the Moon's declination is reckoned as greater or smaller (relative to the Sun's).
 
 ### Explanation
-In *vyatīpāta*, the Sun and Moon have equal declinations on the same side of the equator; in *vaidhṛta*, on opposite sides. When the Moon's latitude causes its declination to cross or differ in direction, the comparison rule adjusts accordingly.
+
+Distinguishes the two *pāta* yogas by declination sign: `δ_Moon = +δ_Sun` (same hemisphere, `λ_S + λ_M ≈ 180°`) for *vyatīpāta*, and `δ_Moon = −δ_Sun` (opposite hemispheres, `λ_S + λ_M ≈ 360°`) for *vaidhṛta*.
 
 ## 14.38
 
 ### Meaning
-When the Moon is in Aries-onward or Libra-onward (odd quadrants) and its declination is less than the Sun's declination, [the *pāta*] is yet to come; if greater, it is past; the opposite holds in Cancer-onward or Capricorn-onward (even quadrants).
+
+When, in Aries or Libra onward (Quadrants I or III), the Moon's declination is less than the Sun's declination, the *pāta* is yet to come (*eṣya*); if greater, it is past (*atīta*); the reverse holds in Cancer or Capricorn onward (Quadrants II or IV).
 
 ### Explanation
-In the odd quadrants (Aries–Gemini, Libra–Sagittarius), the Moon's declination increases in magnitude, so if $|\delta_m| < |\delta_s|$, equality of declinations lies in the future; in the even quadrants (Cancer–Virgo, Capricorn–Pisces), $|\delta_m|$ decreases, so $|\delta_m| < |\delta_s|$ means the *pāta* has already passed.
+
+Because `|δ_Moon|` increases with longitude in Quadrants I and III (*meṣatulādau*) and decreases in Quadrants II and IV (*karkamakarādau*), comparing `|δ_Moon|` with `|δ_Sun|` immediately determines whether equality occurs in the future or already occurred in the past.
 
 ## 14.39
 
 ### Meaning
-The sum of the declinations if they are of opposite directions, or their difference if of the same direction, in *vyatīpāta*; in *vaidhṛta*, the sum if of the same direction, or the difference if of opposite directions: this is the first quantity.
+
+The sum of the two declinations if of opposite directions, or their difference if of the same direction, in *vyatīpāta*; and their sum if of the same direction, or their difference if of opposite directions, in *vaidhṛta*: this is the first quantity (*prathama*).
 
 ### Explanation
-To find the exact instant of *vyatīpāta* or *vaidhṛta* by linear interpolation, one computes the initial declination gap $\Delta\delta_1$ between the Sun and Moon at the moment $\lambda_s + \lambda_m = 180^\circ$ or $360^\circ$.
+
+Computes the signed declination discrepancy `R_1` at the reference instant:
+- For *vyatīpāta* (target `δ_Moon = δ_Sun`): `|δ_Moon − δ_Sun|`.
+- For *vaidhṛta* (target `δ_Moon = −δ_Sun`): `|δ_Moon + δ_Sun|`.
 
 ## 14.40
 
 ### Meaning
-Likewise, the second quantity is formed with the [planets] increased or diminished by their own equations for a chosen number of *nāḍikās*; if both quantities are future or both are past, their difference [is taken].
+
+In the same way, the second quantity (*dvitīyarāśi*) is formed with the planets increased or diminished by their own motions over a desired number of *nāḍikās* (*ghaṭikās*); if both quantities are alike future or alike past, take their difference—
 
 ### Explanation
-Advancing or retarding the Sun and Moon by an arbitrary test interval $\Delta t$ (*iṣṭaghaṭikā*), one computes the new declination gap $\Delta\delta_2$. If both $\Delta\delta_1$ and $\Delta\delta_2$ lie on the same side of equality, their difference $|\Delta\delta_1 - \Delta\delta_2|$ is the rate of change over $\Delta t$.
+
+Evaluates the declination discrepancy `R_2` at a trial offset `Δt` (`iṣṭanāḍikā`) in the direction of the event (backward if past, forward if future), preparing the secant-method interpolation in 14.41.
 
 ## 14.41
 
 ### Meaning
-Otherwise, their sum is the divisor of the product of the chosen *ghaṭikās* and the first quantity; by those resulting *ghaṭikās*, the middle [of the *pāta*] is obtained, [applied forward or backward] according to the first quantity.
+
+—otherwise (if one is past and one future), their sum is the divisor (*cheda*) of the product of the desired *ghaṭikās* and the first quantity; by the resulting *ghaṭikās*, the middle instant (*madhya*) of both (*vyatīpāta* and *vaidhṛta*) is found according to the state of the first quantity.
 
 ### Explanation
-If equality was crossed during $\Delta t$, the divisor is $\Delta\delta_1 + \Delta\delta_2$. Then the time to the exact middle of the *pāta* is $t = (\Delta t \cdot \Delta\delta_1) / \text{divisor}$, added or subtracted according to whether the *pāta* was future or past at the first epoch.
+
+Applies linear interpolation over the interval `iṣṭaghaṭikā`:
+`t_mid = iṣṭaghaṭikā × R_1 / |R_1 ∓ R_2|`,
+using the difference if `R_1` and `R_2` lie on the same side of the zero-crossing and the sum if they bracket it.
 
 ## 14.42
 
 ### Meaning
-With the instantaneous planets repeatedly increased or diminished by the equations for the [resulting] *ghaṭikās*, as before, the first [quantity] is the divisor of half the sum of the [solar and lunar] diameters in minutes.
+
+Iterating (*asakṛt*) with the instantaneous planets adjusted by their results for the desired *ghaṭikās* as before, the first quantity serves as the divisor of half the sum of the angular diameters (of the Sun and Moon) in arcminutes (*pramāṇayogārdha*).
 
 ### Explanation
-Iterating the interpolation yields the exact midpoint of the *pāta*. Then, to find the half-duration (from first contact of equal-declination discs to midpoint, and midpoint to separation), one replaces $\Delta\delta_1$ in the numerator by $\frac{1}{2}(d_s + d_m)$, the sum of the semi-diameters of the Sun and Moon.
+
+Refines `t_mid` iteratively until `R_1 = 0` (`|δ_Moon| = |δ_Sun|`), and uses the rate of change of declination separation over `iṣṭaghaṭikā` to find the half-duration from the sum of the solar and lunar radii `(D_Sun + D_Moon) / 2`.
 
 ## 14.43
 
 ### Meaning
-Multiplied by the chosen *ghaṭikās*, repeatedly, by the resulting *nāḍikās* the beginning and end are found; this computation of *vyatīpāta* and *vaidhṛta* is not found in treatises other than the *Brāhma* [Siddhānta].
+
+Multiplying by the desired *ghaṭikās* and iterating gives the *nāḍikās* for the beginning and end (*ādyantau*); this derivation of *vyatīpāta* and *vaidhṛta* is not found in treatises other than the *Brāhma* (*Brāhmasphuṭasiddhānta*).
 
 ### Explanation
-Using the half-duration *ghaṭikās* before and after the midpoint gives the beginning and end of the *pāta*. Brahmagupta proudly notes that this iterative method for *vyatīpāta* and *vaidhṛta* is original to his *Brāhmasphuṭasiddhānta*.
+
+Computes the exact start and end times of the *pāta* (`t_mid ∓ half_duration`) by iteration, and asserts the originality of this geometric treatment in the *Brāhmasphuṭasiddhānta*.
 
 ## 14.44
 
 ### Meaning
-For as long as the solar disc, by one path, remains within the declination of the lunar disc, so long is that [inauspicious] effect said to last; in the absence of that, there is no such effect.
+
+As long as the Sun's disk remains on the same path (declination band) within the declination of the Moon's disk, so long does that effect (*phala*) last; in the absence of that overlap, there is no such effect.
 
 ### Explanation
-This explains the physical/astronomical basis of the duration: the *pāta* lasts while the discs of the Sun and Moon overlap in declination.
+
+States the physical duration criterion for *vyatīpāta* and *vaidhṛta*: the phenomenon persists while the declination bands spanned by the finite disks of the Sun and Moon overlap.
 
 ## 14.45
 
 ### Meaning
-Because the orbits (*kakṣyā*) of the *manda* apogees and nodes are equal to the planetary orbits themselves, therefore a separate orbit is not to be imagined [for them], nor for the *śīghrocca* from the beginning.
+
+Because the declinations of a planet are equal to the orbits (*kakṣā*) of its *mandapātas* (apsides/nodes), one should not posit a separate orbit for them, nor for the *śīghra* (*calāt*) apart from the primary orbit.
 
 ### Explanation
-Brahmagupta clarifies that apogees and nodes do not have separate physical spheres or *kakṣyās* of their own; their motions are defined on the planet's own orbit.
+
+Clarifies that planetary declinations and latitudes arise on the single inclined orbital circle rather than from separate concentric spheres for the apogee or *śīghrocca*.
 
 ## 14.46
 
 ### Meaning
-What has been stated in the *Pauliśa*, *Romaka*, *Vāsiṣṭha*, *Saura*, and *Paitāmaha* [Siddhāntas] regarding the computation of *nakṣatras* was not stated by Āryabhaṭa; hence it is stated here.
+
+What was taught in the *Pauliśa*, *Romaka*, *Vāsiṣṭha*, *Saura*, and *Paitāmaha* treatises regarding the computation of *nakṣatras* was not taught by Āryabhaṭa; therefore it is stated here.
 
 ### Explanation
-Brahmagupta introduces the traditional system of *unequal* *nakṣatra* spans (used in *saṃhitā* and *muhūrta* works, as well as the five older *siddhāntas*), noting that Āryabhaṭa omitted it.
+
+Introduces the unequal-span 28-*nakṣatra* system (inherited from the five older *siddhāntas* and *Vedāṅga*/*Saṃhitā* traditions), explicitly contrasting it with Āryabhaṭa's uniform 27-fold division (`800'` per *nakṣatra*).
 
 ## 14.47
 
 ### Meaning
-Six [nakṣatras] are one-and-a-half-fold (*adhyardha*), six are half-fold (*ardha*), fifteen have equal span, and one—Abhijit—is [formed] from the remainder; one in nine [Wait: nine parts in the remaining].
+
+Six *nakṣatras* are of one-and-a-half spans (*adhyardha*), six are of half spans (*ardha*), fifteen have equal spans (*samabhoga*), and one is Abhijit (one in Hari/nine).
 
 ### Explanation
-Instead of dividing the 27 *nakṣatras* into equal spans of $800'$ each, the unequal system assigns: 6 *nakṣatras* with $1.5 \times$ span ($1200'$), 6 with $0.5 \times$ span ($400'$), and 15 with $1 \times$ span ($800'$), leaving the residual span for the 28th *nakṣatra*, *Abhijit*.
+
+Partitions the 28 *nakṣatras* by span weight relative to the standard *nakṣatra* arc `x` (`790' 35"`): `6 × 1.5x + 6 × 0.5x + 15 × 1x = 27x`, with the remaining arc of the 21,600' circle assigned to Abhijit (`254' 15"`).
 
 ## 14.48
 
 ### Meaning
-Revatī (*Pauṣṇa*), Punarvasu (*Āditya*), Viśākhā, Mūla, Pūrvābhādrapadā, and Uttarāṣāḍhā (*Vaiśvadeva*) [are the six one-and-a-half-fold]; Jyeṣṭhā, Bharaṇī, Svātī, Ārdrā, Śatabhiṣaj (*Vāruṇa*), and Āśleṣā are the six [half-fold].
+
+The six [one-and-a-half-span *nakṣatras*] are Pauṣṇa (Revatī), Āditya (Punarvasu), Viśākhā, Mūlapada/Aśvinī, the Uttaras, and Vaiśvadeva; and the six [half-span *nakṣatras*] are Jyeṣṭhā, Bharaṇī, Svātī, Ārdrā, Vāruṇa (Śatabhiṣak), and Āśleṣā.
 
 ### Explanation
-Brahmagupta enumerates the 6 *adhyardha* ($1.5\times$) *nakṣatras* and the 6 *ardha* ($0.5\times$) *nakṣatras*.
+
+Lists the six *adhyardha* (1.5×) and six *ardha* (0.5×) *nakṣatras* as transmitted in the printed verse. (In the standard *Garga*/*Paitāmaha* list, the six 1.5× *nakṣatras* are Rohiṇī, Punarvasu, Uttaraphalgunī, Viśākhā, Uttarāṣāḍhā, and Uttarabhādrapadā, while the six 0.5× *nakṣatras* match Jyeṣṭhā, Bharaṇī, Svātī, Ārdrā, Śatabhiṣak, and Āśleṣā.)
 
 ## 14.49
 
 ### Meaning
-The fifteen not mentioned here [have equal span], and one, Abhijit, is stated to have a different *nakṣatra*-span; therefore that *nakṣatra* [system] is hard to grasp for those of dull intellect.
+
+Fifteen are not named here (having equal span), and one is Abhijit, whose *nakṣatra* span is stated separately; because that *nakṣatra* is difficult to grasp for those of dull intellect.
 
 ### Explanation
-The remaining 15 *nakṣatras* have the standard $1\times$ span, while Abhijit's span is the remainder of the Moon's daily motion (or the ecliptic).
+
+Notes that the remaining 15 *nakṣatras* have the unit span `1x`, while Abhijit's irregular residual span makes the 28-fold system harder to compute than the uniform 27-fold scheme.
 
 ## 14.50
 
 ### Meaning
-The mean daily motion in minutes of the Moon is for the equal *nakṣatras*, and multiplied by one-and-a-half and one-half [for the others]; these *nakṣatra*-span minutes summed together—
+
+For the one-and-a-half-span, half-span, and equal-span *nakṣatras*, the Moon's mean daily motion in arcminutes multiplied respectively by one-and-a-half, one-half, and one gives their *nakṣatra* spans in arcminutes; the sum of those—
 
 ### Explanation
-The standard *nakṣatra* span is taken as the Moon's mean daily motion ($790' 35''$); the *adhyardha* *nakṣatras* have $1.5$ times this value, and the *ardha* *nakṣatras* have $0.5$ times this value.
+
+Sets the standard unit span `x` equal to the Moon's mean daily motion (`790' 35"`), giving `1,185' 52.5"` for the six *adhyardha* *nakṣatras*, `395' 17.5"` for the six *ardha* *nakṣatras*, and `790' 35"` for the fifteen equal *nakṣatras*.
 
 ## 14.51
 
 ### Meaning
-—subtracted from the minutes of the full circle ($21{,}600'$), the remainder is the span of Abhijit; or the Moon's *kalpa*-revolutions multiplied by twenty-seven, subtracted from the civil days in a *kalpa*, whatever remains—
+
+—subtracted from the arcminutes of a circle (`21,600'`), leaves as remainder the span of Abhijit; or, the revolutions of the Moon multiplied by twenty-seven (`trinavaguṇāḥ`) are subtracted from the *kalpa* days: whatever remains—
 
 ### Explanation
-Since $6(1.5) + 6(0.5) + 15(1) = 27$ standard spans, the sum of the 27 *nakṣatras* is $27 \times v_m$ (where $v_m$ is the Moon's mean daily motion), and $21{,}600' - 27 v_m$ is the span of Abhijit (about $254'$). Equivalently, in a *kalpa*, $D_{\text{kalpa}} - 27 R_m$ gives the total Abhijit *bhogas*.
+
+Computes Abhijit's residual arc `21,600' − 27 × 790' 35" ≈ 254' 15"`, and gives the exact *kalpa*-day equivalent `K_kalpa − 27 × R_Moon` (`1,577,916,450,000 − 27 × 57,753,300,000 = 18,577,350,000`).
 
 ## 14.52
 
 ### Meaning
-—multiplied by its revolutions, gives the daily span of Abhijit; the [elapsed] minutes of a planet divided by the *nakṣatra*-span minutes give the elapsed *nakṣatras*, and the elapsed and remaining minutes divided by the daily motion give the days.
+
+—divided by the Moon's revolutions gives the daily duration (*dinabhoga*) of Abhijit. Within a *nakṣatra* span, the elapsed and remaining portions divided by the planet's daily motion give the elapsed and remaining days.
 
 ### Explanation
-From the span of Abhijit and the 27 *nakṣatras*, one finds the current *nakṣatra* of any planet and the elapsed and remaining days in it by dividing the elapsed/remaining arc by the planet's daily motion.
+
+Dividing `(K_kalpa − 27 × R_Moon)` by `R_Moon` gives Abhijit's duration in civil days (`≈ 0.32167` days, corresponding to `≈ 254.30'` of lunar motion), and dividing elapsed or remaining arc in any *nakṣatra* by a planet's daily motion gives the time spent in or remaining in that *nakṣatra*.
 
 ## 14.53
 
 ### Meaning
-The astrological result of *nakṣatras* without Abhijit has been stated by *saṃhitā* authors for auspicious journeys; those calculators by whom its division was not stated are mere *saṃhitā*-reciters.
+
+The *nakṣatra* effects in auspicious journeys (*maṅgalayātrā*) were declared by *saṃhitā* authors without Abhijit; those calculators who have not stated its portion are merely *saṃhitā* reciters.
 
 ### Explanation
-Brahmagupta criticizes astronomers who rely on *saṃhitā* texts that omit the mathematical division of Abhijit.
+
+Critiques astrological writers who use *nakṣatra* durations in *muhūrta* and travel treatises without accounting mathematically for Abhijit's fractional span.
 
 ## 14.54
 
 ### Meaning
-Because [these *nakṣatras*] are also described as *adhyardha* (one-and-a-half-fold) and so forth in the *saṃhitās*, and by the future [motions], therefore their computation was not stated by Āryabhaṭa.
+
+Because in the *saṃhitās* too these are described in terms of one-and-a-half spans, etc., and with remaining portions, therefore this computation is not that taught by Āryabhaṭa.
 
 ### Explanation
-Brahmagupta concludes his remarks on the unequal *nakṣatra* system, noting why Āryabhaṭa's treatise did not include it.
+
+Reiterates that the unequal-span system belongs to the pre-Āryabhaṭan *siddhānta* and *saṃhitā* tradition rather than Āryabhaṭa's uniform 27-*nakṣatra* scheme.
 
 ## 14.55
 
 ### Meaning
-The fourteenth chapter consists of fifty-four *āryās* [plus this]; by this method, one should infer other problems on true motion.
+
+This fourteenth chapter, the Supplementary Chapter on True Motions (*Sphuṭagatyuttara*), consists of fifty-four *āryā* verses; by this method one should infer other questions.
 
 ### Explanation
-Brahmagupta closes Chapter 14 (*Sphuṭagatyuttarādhyāya*), summarizing its verse count and encouraging the student to extend these methods to new problems.
+
+The colophon concludes Chapter 14; the printed edition numbers fifty-five verse entries (including the lacuna markers for missing verses on pages 247 and 249).
 
 ## Sources
-- Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), edited with Sanskrit commentary (*Vāsanābhāṣya*) by Sudhākara Dvivedin, Benares: Medical Hall Press, 1902 (https://archive.org/details/in.ernet.dli.2015.405976).
+
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

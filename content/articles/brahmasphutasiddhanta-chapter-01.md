@@ -1,201 +1,201 @@
 ---
-title: 'Brahmasphutasiddhanta, Chapter 1: on mean planetary motions'
+title: "Brahmasphutasiddhanta — Chapter 1"
 excerpt: >-
-  An original English meaning and mathematical explanation of every verse in the
-  Madhyamadhikara of Brahmagupta's Brahmasphutasiddhanta.
+  An English translation and explanation of all sixty-three verses of Chapter 1
+  (Madhyamādhikāra) of Brahmagupta's Brahmasphutasiddhanta, covering cosmic time
+  cycles, Kalpa planetary revolutions, ahargaṇa calculation, longitude corrections,
+  and mean planetary longitudes.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 1
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 39ec49fe2ceee02642d5d1a0951af862b0a2672de50f7a897f1fc3dd06154626
+textSourceHash: "39ec49fe2ceee02642d5d1a0951af862b0a2672de50f7a897f1fc3dd06154626"
 ---
 
-In the opening chapter (*Madhyamādhikāra*), Brahmagupta establishes the cosmological and chronological framework of the *Brāhmasphuṭasiddhānta*. He defines the units of time and angular arc, the lengths of the *yugas*, *manvantaras*, and *kalpa* (4,320,000,000 solar years), and the exact revolution numbers of the Sun, Moon, five star-planets, apogees (*mandocca*), and lunar and planetary nodes (*pāta*) in a *kalpa*. He then gives rules for computing the *ahargaṇa* (elapsed civil days from the beginning of the *kalpa* or Kaliyuga), the mean longitudes of all bodies at sunrise at Laṅkā, the terrestrial longitude correction (*deśāntara*), secular corrections, and a polemic against rival astronomers including Āryabhaṭa, Śrīṣeṇa, and Viṣṇucandra.
+In the opening chapter (*Madhyamādhikāra*, "Section on Mean Motions") of the *Brāhmasphuṭasiddhānta* (628 CE), Brahmagupta sets out to restore and refine the astronomical system of the *Brāhmasiddhānta* ("Paitāmaha"), which he notes had fallen into confusion over time. He defines the fundamental units of time and arc, establishes the structure of *yugas*, *manvantaras*, and the 4,320,000,000-year *kalpa* according to *smṛti* tradition—explicitly critiquing Āryabhaṭa's equal *yugapādas* and the *Romaka-siddhānta*—and gives the integral revolution counts of all planets, apogees, and lunar nodes in a *kalpa*.
 
-Each **Meaning** renders the Sanskrit verse into direct English. Each **Explanation** clarifies the *bhūtasaṃkhyā* numerals, calendrical ratios, and astronomical rules. [1]
+From these epoch constants, Brahmagupta derives the rules for computing the *ahargaṇa* (elapsed civil days from the start of the *kalpa* or current year), the weekday (*dinavāra*), the terrestrial longitude correction (*deśāntara*) relative to the prime meridian passing through Laṅkā and Ujjayinī, and simplified year-by-year and day-by-day algorithms for finding mean planetary longitudes. Each **Meaning** translates the Sanskrit verse directly, and each **Explanation** clarifies the astronomical parameters, arithmetic rules, and historical context. [1]
 
 ## 1.1
 
 ### Meaning
 
-Victorious is Mahādeva, whose feet are illumined by the radiance of the crest-jewels of bowing gods and demons, and who is the creator of the origin, preservation, and dissolution of the universe.
+Victorious is Mahādeva, the creator of the origin, preservation, and dissolution of the universe, whose feet are illumined by the radiance of the crest-jewels of bowing gods and demons.
 
 ### Explanation
 
-Brahmagupta opens his treatise with a traditional *maṅgalācaraṇa* (benedictory verse) invoking Śiva (Mahādeva) as the supreme cause of cosmic creation, maintenance, and dissolution.
+Brahmagupta opens the treatise with a traditional *maṅgalācaraṇa* invocation to Śiva (Mahādeva) as the cosmic creator, preserver, and destroyer.
 
 ## 1.2
 
 ### Meaning
 
-The astronomical computation of the planets taught by Brahmā, which had fallen into decay over a long period of time, is now clearly set forth by Brahmagupta, son of Jiṣṇu.
+The astronomical computation of the planets taught by Brahmā, which through long passage of time had fallen into neglect and disorder, is here expounded clearly by Brahmagupta, the son of Jiṣṇu.
 
 ### Explanation
 
-Brahmagupta states his purpose: to restore and make accurate (*sphuṭa*) the *Brāhmasiddhānta* tradition—which had become corrupted or imprecise over time—identifying himself as the son of Jiṣṇu (from Bhillamāla in Rajasthan, writing in 628 CE).
+Brahmagupta identifies himself as the son of Jiṣṇu (born in Bhillamāla, modern Bhinmal in Rajasthan) and states his purpose: to restore and make accurate (*sphuṭa*) the traditional *Brāhmasiddhānta* astronomy that had grown corrupted (*khilībhūta*) over time.
 
 ## 1.3
 
 ### Meaning
 
-Bound to the pole star, the zodiacal sphere revolves clockwise, together with the planets situated between the end of Revatī (Pauṣṇa) and Aśvinī, as is clear along the prime meridian.
+The starry sphere, bound to the pole star, turns to the right together with the planets. At the boundary of Pauṣṇa and Aśvinī the planets stand clearly in a line.
 
 ### Explanation
 
-The celestial sphere appears to rotate westward (clockwise when viewed from above the north pole) around the pole star (*dhruvatārā*), carrying the ecliptic and planets. The zero-point of ecliptic longitude is fixed at the junction of the nakṣatras Revatī (*Pauṣṇa*) and Aśvinī.
+Pauṣṇa is Revatī, the last lunar mansion, and Aśvinī is the first. The phrase *rekhayā* describes the alignment at their junction. The next verse places the beginning of the cycles at sunrise in Laṅkā.
 
 ## 1.4
 
 ### Meaning
 
-From the sunrise of the first day of the bright half of Caitra, the day, month, year, *yuga*, and *kalpa* of the Sun commenced simultaneously at Laṅkā on Sunday at the beginning of creation.
+From the rising of the Sun at the beginning of the bright half of Caitra at Laṅkā, the day, month, year, *yuga*, and *kalpa* commenced simultaneously at the beginning of creation on Sunday.
 
 ### Explanation
 
-The epoch of creation is defined as mean sunrise at Laṅkā (0° terrestrial longitude on the equator) at the start of Caitra Śukla Pratipadā on a Sunday, when all planetary mean longitudes and all calendrical cycles begin at zero.
+The grand astronomical epoch (*sṛṣṭyādi*) is fixed at sunrise on Sunday (*dine'rkasya*) at Laṅkā (0° latitude, 0° longitude on the prime meridian) on the first *tithi* of the bright fortnight of Caitra (*caitra-śukla-pratipad*), when all mean planetary longitudes are 0°.
 
 ## 1.5
 
 ### Meaning
 
-Six *prāṇas* make one *vināḍikā*; sixty *vināḍikās* make one *ghaṭikā*; sixty *ghaṭikās* make one day; and thirty days make one month.
+Six *prāṇas* (respirations) make one *vināḍikā*; sixty *vināḍikās* make one *ghaṭikā*; sixty *ghaṭikās* make one day; and thirty days make one month.
 
 ### Explanation
 
-Brahmagupta defines the standard sexagesimal time scale: 1 *prāṇa* (respiration, ~4 seconds) × 6 = 1 *vināḍikā* (or *pala*, ~24 seconds); 60 *vināḍikās* = 1 *ghaṭikā* (24 minutes); 60 *ghaṭikās* = 1 civil day (24 hours); 30 civil days = 1 civil month.
+Brahmagupta defines the standard Indian sexagesimal time units: 1 *prāṇa* = 4 seconds; 1 *vināḍikā* (*pala*) = 6 *prāṇas* = 24 seconds; 1 *ghaṭikā* (*nāḍī*) = 60 *vināḍikās* = 24 minutes; 1 day = 60 *ghaṭikās* = 24 hours; and 1 civil/lunar reckoning month = 30 days.
 
 ## 1.6
 
 ### Meaning
 
-Twelve months make one year; *vikalā* (arcseconds), *liptā* (arcminutes), *aṃśa* (degrees), *rāśi* (signs), and *bhagaṇa* (revolutions) are each divided by sixty, equal in measure to one *vināḍikā* of time.
+Twelve months make a year. The measures of arc run from seconds through minutes, degrees and signs to a full revolution. The divisions by sixty correspond to divisions of time measured in *vināḍikās*.
 
 ### Explanation
 
-The year consists of 12 months, and angular measure parallels time measure: 60 *vikalās* = 1 *liptā*, 60 *liptās* = 1 *aṃśa*, 30 *aṃśas* = 1 *rāśi*, and 12 *rāśis* = 1 *bhagaṇa* (360° = 21,600′). One *vināḍikā* of daily rotation corresponds to 1 *liptā* (or 1′ of arc on the celestial equator, since 360° / 3600 = 6′ per *vināḍikā* when scaled by 6 *prāṇas* = 1′ of time).
+Sixty seconds of arc make a minute, and sixty minutes make a degree. Thirty degrees make a sign, and twelve signs make a circle of 21,600 minutes. By the preceding verse, the day has 3,600 *vināḍikās*. In one complete daily rotation the sky thus turns through six minutes of arc in one *vināḍikā*, or one minute in a single breath.
 
 ## 1.7
 
 ### Meaning
 
-Four million three hundred and twenty thousand (4,320,000) solar years constitute a *caturyuga*; together with their twilights (*sandhyā*) and after-twilights (*sandhyāṃśa*), the four *yugas*—Kṛta and the rest—are distinct.
+Four million three hundred twenty thousand (4,320,000) solar years form a *caturyuga*; together with their dawn-twilight (*sandhyā*) and dusk-twilight (*sandhyāṃśa*) periods, the four ages—*Kṛta* and the rest—are distinct.
 
 ### Explanation
 
-Using *bhūtasaṃkhyā* (*kha-catuṣṭaya* = 0000, *rada* = 32, *veda* = 4), the *mahāyuga* (*caturyuga*) is 4,320,000 solar years, divided into four unequal *yugas* (Kṛta, Tretā, Dvāpara, Kali) each preceded by a *sandhyā* and followed by a *sandhyāṃśa*.
+Using Sanskrit word-numerals (*bhūtasaṅkhyā*) read from right to left—*kha-catuṣṭaya* (four zeros: 0000), *rada* (32 teeth), *veda* (4)—gives 4,320,000 solar years for one *mahāyuga* (*caturyuga*). Unlike Āryabhaṭa's uniform quarters, the four *yugas* have unequal *smṛti* lengths, each flanked by a preceding *sandhyā* and a following *sandhyāṃśa* (each equal to one-tenth of that *yuga*'s main duration).
 
 ## 1.8
 
 ### Meaning
 
-When one-tenth of a *yuga* is multiplied by four, three, two, and one, the results are Kṛta (1,728,000), Tretā (1,296,000), Dvāpara (864,000), and Kaliyuga (432,000) respectively.
+Dividing the *yuga* by ten and multiplying by four, three, two, and one yields respectively *Kṛta*, *Tretā*, *Dvāpara*, and *Kaliyuga* together with their *sandhyās*.
 
 ### Explanation
 
-One-tenth of 4,320,000 is 432,000 years. Multiplying by 4, 3, 2, and 1 gives the traditional 4:3:2:1 ratio for Kṛta (1,728,000), Tretā (1,296,000), Dvāpara (864,000), and Kali (432,000) years, including their respective twilights.
+One-tenth of 4,320,000 is 432,000 years. Multiplying by 4, 3, 2, and 1 gives *Kṛtayuga* = 1,728,000 years, *Tretāyuga* = 1,296,000 years, *Dvāparayuga* = 864,000 years, and *Kaliyuga* = 432,000 years (reading *sandhuṣaḥ* as a textual variant for *sandhyāḥ* / *sandhyāṃśaiḥ*).
 
 ## 1.9
 
 ### Meaning
 
-Because Āryabhaṭa declared the four *yuga*-quarters—Kṛta and the rest—to be equal, not even one of his *yugas* agrees with what is taught in the *smṛtis*.
+Because Āryabhaṭa declared the four *yugapādas*—*Kṛtayuga* and the rest—to be equal, not even one of them matches what is prescribed in *smṛti*.
 
 ### Explanation
 
-Brahmagupta criticizes Āryabhaṭa I, who divided the *mahāyuga* into four equal quarters (*yugapāda*) of 1,080,000 years each, noting that this contradicts the 4:3:2:1 proportions found in the *Manusmṛti* and *Purāṇas*.
+Brahmagupta criticizes Āryabhaṭa (*Āryabhaṭīya*, *Kālakriyāpāda* 9) for dividing the 4,320,000-year *yuga* into four equal quarters of 1,080,000 years each, which contradicts the 4:3:2:1 *Purāṇic* and *Manu-smṛti* ratio.
 
 ## 1.10
 
 ### Meaning
 
-A *manu* (*manvantara*) consists of seventy-one *yugas*; a *kalpa* consists of fourteen *manus*; with a Kṛta-yuga interval at the beginning, between each *manu*, and at the end, this totals a thousand *yugas* (4,320,000,000 years).
+One *manu* equals seventy-one *yugas*; a *kalpa* comprises fourteen *manus*, with intervals equal to the *Kṛta* duration at the beginning, between the *manus*, and at the end; hence a *kalpa* equals one thousand *yugas*.
 
 ### Explanation
 
-Each *manvantara* is 71 *caturyugas*, so 14 *manvantaras* = 994 *caturyugas*. Adding 15 *sandhis* (one before the first, 13 between, one after the fourteenth), each equal to a Kṛtayuga (0.4 *caturyuga*, totaling 6 *caturyugas*), yields 994 + 6 = 1,000 *caturyugas* = 4,320,000,000 solar years.
+Each *manvantara* has 71 *caturyugas*, so 14 *manvantaras* account for 14 × 71 = 994 *yugas*. There are 15 *sandhis* (1 before the first *manu*, 13 between consecutive *manus*, and 1 after the fourteenth), each equal to the *Kṛtayuga* length of 0.4 *caturyugas* (1,728,000 years). Thus 15 × 0.4 = 6 *yugas*, making 994 + 6 = 1,000 *caturyugas* = 4,320,000,000 years in a *kalpa*.
 
 ## 1.11
 
 ### Meaning
 
-Those who do not accept the Kṛta-year intervals at the beginning, between, and at the end of the *manus* in a *kalpa* still take a *kalpa* to be a thousand *yugas* (or 994 without them).
+Even for those who do not accept intervals equal to the *Kṛta* years at the beginning, between, and at the end of the *manus* in a *kalpa*, the *kalpa* is still one thousand *yugas*.
 
 ### Explanation
 
-Brahmagupta notes the alternative view that omits the 15 Kṛtayuga *sandhis*, which leaves `14 × 71 = 994` *caturyugas* (4,294,080,000 years), though 1,000 *caturyugas* is the standard *kalpa*.
+Brahmagupta notes that regardless of whether one counts explicit *Kṛta*-length *manvantara-sandhis*, the total length of a *kalpa* in orthodox *siddhāntic* and *Purāṇic* reckoning remains 1,000 *caturyugas* (4.32 billion solar years).
 
 ## 1.12
 
 ### Meaning
 
-Āryabhaṭa takes a *manu*-interval to be one *yuga*, and in his system a *manu* is 72 *yugas*, so his *kalpa* is 1,008 *caturyugas* (4,354,560,000 years).
+Āryabhaṭa takes a *manu-sandhi* to be a whole *yuga*, so in his system a *manu* is seventy-two *yugas*, and his *kalpa* consists of one thousand and eight *caturyugas*.
 
 ### Explanation
 
-In Āryabhaṭa's *Āryabhaṭīya*, each *manvantara* has 72 *mahāyugas* and 14 *manus* make `14 × 72 = 1,008` *mahāyugas*, differing from the 1,000-*mahāyuga* *kalpa* of the *smṛtis*.
+In *Āryabhaṭīya* (*Gītikāpāda* 5), 1 *kalpa* = 14 *manus* × 72 *yugas* = 1,008 *caturyugas* (4,354,560,000 years). Brahmagupta points out that this excess of 8 *yugas* comes from absorbing *sandhi* durations differently and departs from *smṛti*.
 
 ## 1.13
 
 ### Meaning
 
-*Yuga*, *manvantara*, and *kalpa* are the measures of time taught in the *smṛtis*; because they are absent in the *Romakasiddhānta*, the *Romaka* lies outside the *smṛti* tradition.
+*Yugas*, *manvantaras*, and *kalpas* are the time-divisions taught in *smṛti*; because they are absent in the *Romaka*, the *Romaka-siddhānta* stands outside *smṛti*.
 
 ### Explanation
 
-Brahmagupta rejects the *Romakasiddhānta* (which uses a 2,850-year lunisolar cycle) on the ground that it lacks the traditional *yuga–manvantara–kalpa* chronology.
+The *Romaka-siddhānta* uses a 2,850-year luni-solar cycle (related to the Metonic cycle) rather than the *kalpa* and *manvantara* framework. Brahmagupta therefore classifies it as *smṛtibāhya* (outside traditional *smṛti* cosmology).
 
 ## 1.14
 
 ### Meaning
 
-The *kalpa* is the true planetary *yuga*, because the conjunction of all planets together with their apogees (*mandocca*), *śīghroccas*, and nodes occurs only at the *kalpa*.
+The span of time beginning from a single conjunction of the planets together with their apogees (*mandocca*), *śīghroccas*, and nodes (*pāta*), and ending at their next conjunction, is the true planetary *yuga*, namely the *kalpa*.
 
 ### Explanation
 
-Since not all planetary revolution numbers, apogees, and nodes are divisible by 1,000, they do not return to exact simultaneous conjunction at 0° Aries after a single *mahāyuga*, but only after a full *kalpa* of 4,320,000,000 years.
+Brahmagupta defines the *kalpa* physically as the least common multiple period in which all mean planets, their apogees, *śīghroccas*, and lunar nodes return simultaneously to 0° *Meṣa* after completing integer numbers of revolutions.
 
 ## 1.15
 
 ### Meaning
 
-In a *kalpa*, the revolutions of the Sun, Mercury, and Venus are four billion three hundred twenty million (4,320,000,000); those of Mars, Jupiter, Saturn, and the *śīghroccas* of Mercury and Venus follow next.
+In a *kalpa* the Sun, Mercury and Venus each make 4,320,000,000 revolutions. The fast points (*śīghroccas*) of Mars, Jupiter and Saturn follow the same count.
 
 ### Explanation
 
-The mean longitudes of Mercury and Venus in geocentric astronomy coincide with the mean Sun, so all three complete 4,320,000,000 revolutions in a *kalpa* (1 revolution per solar year). Their *śīghroccas* represent their heliocentric periods.
+The text gives seven zeros, then the teeth (*rada*, thirty-two) and the Vedas (four). Counting from the units place gives 432 followed by seven zeros. The next verses distinguish the fast points of Mercury and Venus from their mean motions.
 
 ## 1.16
 
 ### Meaning
 
-The revolutions of the Moon are 57,753,300,000; those of Mars are 2,296,828,522.
+The revolutions of the Moon in a *kalpa* are 57,753,300,000 (*pañcāmbarāṇi guṇa-guṇa-pañca-muni-svara-śara*); and those of Mars are 2,296,828,522 (transmitted in the printed text as *dvi-yama-śarāṣṭa-pañca-vasu-rasa-gajāśvi-yamāḥ*).
 
 ### Explanation
 
-The *bhūtasaṃkhyā* digits read from right to left: Moon = 57,753,300,000 (*pañca-ambara* = 00000, *guṇa* = 3, *guṇa* = 3, *pañca* = 5, *muni* = 7, *svara* = 7, *śara* = 5); Mars = 2,296,828,522.
+Reading *bhūtasaṅkhyā* digits right-to-left: for the Moon, five zeros (*pañcāmbarāṇi*), 3 (*guṇa*), 3 (*guṇa*), 5 (*pañca*), 7 (*muni*), 7 (*svara*), 5 (*śara*) = 57,753,300,000 revolutions per *kalpa* (sidereal month ≈ 27.32167 days). For Mars, the standard *Brāhmasphuṭasiddhānta* parameter is 2,296,828,522 revolutions per *kalpa* (note that Dvivedin's printed reading *gaja* = 8 in the eighth place from right would read 2,286,858,522 unless emended to *nanda* = 9 and *yama* = 2 as in traditional commentaries).
 
 ## 1.17
 
 ### Meaning
 
-The revolutions of Mercury's *śīghrocca* are 17,936,998,984; those of Jupiter are 364,226,455.
+The revolutions of Mercury's *śīghrocca* are 17,936,998,984 (*kṛta-vasu-navāṣṭa-nava-nava-ṣaṭ-tri-navāgendavaḥ*); and those of Jupiter are 364,226,455.
 
 ### Explanation
 
-Mercury's *śīghrocca* (corresponding to its ~87.97-day orbital period) completes 17,936,998,984 revolutions per *kalpa*, and Jupiter completes 364,226,455 revolutions per *kalpa*.
+Mercury's *śīghrocca* (its heliocentric orbital revolution around the Sun) completes 17,936,998,984 revolutions in a *kalpa* (period ≈ 87.970 days). Jupiter completes 364,226,455 revolutions in a *kalpa* (period ≈ 11.8608 solar years; the printed text *śareṣudadhiśaṭapañcadvihṛtarasarāmāḥ* preserves this traditional 364,226,455 count with minor syllable corruption around *dvihṛta*).
 
 ## 1.18
 
 ### Meaning
 
-The revolutions of Venus's *śīghrocca* are 7,022,389,492; those of Saturn are 146,567,298.
+The revolutions of Venus's *śīghrocca* are 7,022,389,492 (*yamalāgni-veda-navāṣṭāmbu-pañca-yama-munayaḥ*, with zero understood); and those of Saturn are 146,567,298 (*aṣṭa-nava-pakṣa-muni-rasa-śara-rasa-manavaḥ*).
 
 ### Explanation
 
-Venus's *śīghrocca* (its ~224.7-day orbital period) completes 7,022,389,492 revolutions, and Saturn completes 146,567,298 revolutions in a *kalpa*.
+Venus's *śīghrocca* (its heliocentric orbital motion) completes 7,022,389,492 revolutions per *kalpa* (period ≈ 224.70 days). Saturn completes 146,567,298 revolutions per *kalpa* (period ≈ 29.474 solar years).
 
 ## 1.19
 
@@ -205,448 +205,456 @@ The revolutions of the apogees (*mandocca*) are: of the Sun, 480; of the Moon, 4
 
 ### Explanation
 
-Brahmagupta assigns slow eastward motions to all planetary apogees (*mandocca*) over the 4.32-billion-year *kalpa*: Sun 480, Moon 488,105,858, Mars 292, Mercury 332, Jupiter 855, and Venus 653.
+Unlike Āryabhaṭa, who treated planetary apogees as stationary, Brahmagupta assigns slow prograde revolutions in a *kalpa* to each apogee (*mandocca*): Sun = 480 (*khāṣṭābdhayaḥ*), Moon = 488,105,858, Mars = 292, Mercury = 332, Jupiter = 855 (*śareṣuvasavaḥ*), and Venus = 653 (*triśararasāḥ*), though Dvivedin's text exhibits slight corruptions in the middle compound (*dinayamadvitriśaraṇāḥ*).
 
 ## 1.20
 
 ### Meaning
 
-Saturn's apogee has 41 revolutions; of the retrograde nodes, the Moon's node has 232,311,168 revolutions, and Mars's node has 267.
+Saturn's apogee has 41 revolutions (less by the lunar-apogee difference); and of the retrograde nodes (*viloma-pāta*), the Moon's node completes 232,311,168 revolutions, and Mars's node completes 267 revolutions.
 
 ### Explanation
 
-Continuing the list, Saturn's *mandocca* completes 41 revolutions in a *kalpa*, while the retrograde (*viloma*) nodes begin with the Moon's node (Rāhu) at 232,311,168 revolutions and Mars's node at 267.
+Saturn's apogee completes 41 revolutions in a *kalpa*. The orbital nodes (*pāta*) regress (*viloma*, i.e., move westward): the Moon's ascending node (Rāhu) completes 232,311,168 retrograde revolutions per *kalpa* (nodal period ≈ 18.599 years), and Mars's node completes 267 retrograde revolutions (*sapta-rasa-pakṣāḥ*).
 
 ## 1.21
 
 ### Meaning
 
-Mercury's node has 521 revolutions; Jupiter's, 63; Venus's, 893; and Saturn's, 584; these are the retrograde revolutions of the nodes of the Moon and planets starting from Aśvinī.
+The counts are 521, 63, 893 and 3,840. These are revolutions of the nodes of the Moon and the other bodies, moving backwards from the beginning of Aśvinī.
 
 ### Explanation
 
-Completing the *kalpa* parameters, the nodes of Mercury (521), Jupiter (63), Venus (893), and Saturn (584) all move retrograde from the zero-point of Aśvinī.
+The list continues the nodal counts of 1.20. The four groups here correspond in sequence to Mercury, Jupiter, Venus and Saturn. In the last group, *kha*, *samudra*, *vasu* and *śikhin* give 0, 4, 8 and 3 from the units place, taking *śikhin* in the same sense as in the preceding group. This is the reading of the words preserved here.
 
 ## 1.22
 
 ### Meaning
 
-The sidereal rotations of the Earth-sphere are 1,582,236,450,000; diminished by the solar revolutions, they are the civil (*sāvana*) days, which are terrestrial days.
+The rotations (*parivartāḥ*) of the fixed stars in a *kalpa* are 1,582,236,450,000 (*khacatuṣṭaya-śarābdhi-rasa-guṇa-yama-dvi-vasu-tithayaḥ*); diminished by the Sun's revolutions, these become the civil days (*sāvanadivasāḥ*) of the Sun, which are terrestrial days (*kudivasāḥ*).
 
 ### Explanation
 
-Subtracting the 4,320,000,000 solar revolutions from the 1,582,236,450,000 sidereal rotations in a *kalpa* yields 1,577,916,450,000 civil days (*sāvana-dina* or *kudivasa*).
+The count of rotations is 1,582,236,450,000. Subtracting 4,320,000,000 solar revolutions leaves 1,577,916,450,000 civil days. Dividing by the number of solar years gives 365.2584375 days per year.
 
 ## 1.23
 
 ### Meaning
 
-The Sun's revolutions are solar years; multiplied by twelve they become solar months; the difference between the revolutions of the Moon and Sun gives the lunar months, which are *kūrma* (synodic) months.
+The Sun's revolutions are solar years; multiplied by twelve they become solar months. The difference between the revolutions of the Moon and the Sun gives the lunar months (*cāndramāsāḥ*); the excess over solar months gives intercalary months (*adhimāsāḥ*).
 
 ### Explanation
 
-Solar years in a *kalpa* = 4,320,000,000; solar months = 51,840,000,000. Subtracting solar revolutions from lunar revolutions (`57,753,300,000 − 4,320,000,000`) gives 53,433,300,000 synodic lunar months.
+In a *kalpa*, solar years = 4,320,000,000 and solar months = 51,840,000,000. Synodic lunar months equal Moon's revolutions minus Sun's revolutions = 57,753,300,000 − 4,320,000,000 = 53,433,300,000. Subtracting solar months gives 1,593,300,000 intercalary (*adhika*) months in a *kalpa*.
 
 ## 1.24
 
 ### Meaning
 
-The difference between lunar and solar months gives the intercalary months (*adhimāsa*); lunar months multiplied by thirty become lunar days (*tithis*); the difference between lunar and civil days gives the omitted days (*avama*); a *tithi* is a lunar day.
+The lunar months multiplied by thirty become lunar days (*tithis*). The difference between lunar days and civil days gives the omitted lunar days (*avamāni*); a *tithi* is a lunar day.
 
 ### Explanation
 
-Intercalary months in a *kalpa* = `53,433,300,000 − 51,840,000,000 = 1,593,300,000`. Lunar days (*tithis*) = `53,433,300,000 × 30 = 1,602,999,000,000`. Omitted lunar days (*avama*) = `1,602,999,000,000 − 1,577,916,450,000 = 25,082,550,000`.
+Multiplying synodic lunar months by 30 gives 1,602,999,000,000 *tithis* in a *kalpa*. Subtracting the 1,577,916,450,000 civil days yields 25,082,550,000 *avamadivasas* (omitted days in the luni-solar calendar).
 
 ## 1.25
 
 ### Meaning
 
-Civil days are counted from sunrise to sunrise; a sidereal year is 360 sidereal days; lunar months are the days of the ancestors (*pitṛdivasa*); and the Sun's revolutions are divine days (*divyadina*).
+The civil days begin from sunrise; the solar year is a celestial year (*khavatsara*); a lunar month is a day of the ancestors (*pitṛdivasa*); and the Sun's revolutions are the days of the gods (*divyadina*).
 
 ### Explanation
 
-Brahmagupta summarizes the four traditional time-reckonings: human/civil days (*sāvana*), ancestor days (*pitṛ*, 1 lunar month = 1 day), divine days (1 solar year = 1 day of the gods), and sidereal days.
+Brahmagupta summarizes the four traditional time-scales of Hindu astronomy and *smṛti*: *sāvana* (sunrise-to-sunrise civil day), *saura* (solar year), *paitrya* (lunar month = 1 day of the Pitṛs), and *divya* (1 solar year = 1 day of the Devas).
 
 ## 1.26
 
 ### Meaning
 
-In the current *kalpa*, six *manus* have elapsed, along with twenty-seven *caturyugas*, three *yugas* (Kṛta, Tretā, Dvāpara), and 3,179 years in Kaliyuga up to the end of the Śaka era (actually: start of Śaka era).
+Six *manus* have passed in this *kalpa*, then twenty-seven *caturyugas*, then the three ages beginning with Kṛta. By the Śaka epoch 3,179 years of Kali have passed.
 
 ### Explanation
 
-Brahmagupta gives the elapsed years of the *kalpa* up to the Śaka epoch (78 CE): 6 *manus* (with 7 *sandhis* of 1,728,000 years each) + 27 *caturyugas* + Kṛta + Tretā + Dvāpara + 3,179 years of Kaliyuga.
+Including seven intervals, six *manus* make 6 × 71 + 7 × 0.4 = 428.8 cycles. The cube of three gives a further 27. The Kṛta, Tretā and Dvāpara ages together add 0.9 of a cycle. Thus 456.7 cycles of 4,320,000 years give 1,972,944,000 years to the beginning of Kali. With 3,179 more years the total is 1,972,947,179.
 
 ## 1.27
 
 ### Meaning
 
-At the end of the Śaka king's epoch, 1,972,947,179 years have elapsed together with half of the *manvantara* intervals (i.e., the 7 *sandhis* of the 6 elapsed *manus*).
+At the Śaka epoch, 1,972,947,179 years have passed, including the intervals at the beginning, between the past *manus* and at their close.
 
 ### Explanation
 
-Summing the components from verse 1.26 (`6 × 71 × 4,320,000 + 7 × 1,728,000 + 27 × 4,320,000 + 3,888,000 + 3,179`) yields exactly 1,972,947,179 years elapsed from the beginning of the *kalpa* to the start of the Śaka era (78 CE).
+The total follows from the components of 1.26. Six completed *manus* have seven bounding intervals, including the first and last. Add the elapsed Śaka years to this epoch total to reckon the years elapsed in the *kalpa*. The numerical compound at the beginning of this verse is indistinct in the text preserved here.
 
 ## 1.28
 
 ### Meaning
 
-In Āryabhaṭa's system, each *caturyuga* has one *yuga* more than the *smṛti* count for a *manu*; hence at the beginning of Kaliyuga his elapsed *kalpa* years are greater by twenty-seven *yugas*.
+The *manu* stated by Āryabhaṭa exceeds the one taught by tradition when counted in *caturyugas*. His reckoning also gives a larger elapsed portion of the *kalpa*.
 
 ### Explanation
 
-Because Āryabhaṭa uses 72 *yugas* per *manu* instead of 71, after 6 *manus* his count is 6 *yugas* higher, plus differences in the *sandhis*, making his *kalpa*-elapsed total differ by 27 *yugas* (as analyzed in Sudhākara's commentary).
+The compact numerical phrase at the end includes twenty and seven, but the wording here leaves their relation to the excess uncertain. The comparison can be checked separately. At the beginning of Kali, Āryabhaṭa’s scheme of 72 cycles per *manu* and four equal quarters gives 6 × 72 + 27 + ¾ = 459.75 cycles. The reckoning in 1.26 gives 456.7 cycles at the same point. The difference on these assumptions is 3.05 cycles, or 13,176,000 years.
 
 ## 1.29
 
 ### Meaning
 
-Multiply the elapsed years of the *kalpa* by twelve, add the elapsed months from Caitra, multiply below by the *adhimāsas* of the *kalpa*, and divide by the solar months of the *kalpa*; add the quotient (intercalary months) to the solar months.
+Multiply the elapsed years of the *kalpa* by twelve and add the months elapsed from Caitra. Set down a copy below, multiply it by the intercalary months of the cycle and divide by the solar months. Add the intercalary months so obtained to the original count.
 
 ### Explanation
 
-This begins the standard rule for finding the *ahargaṇa* (number of civil days elapsed). Converting elapsed years and months into solar months, one computes the proportional number of intercalary months (*adhimāsa*) and adds them to obtain the total elapsed lunar months.
+This begins the standard *ahargaṇa* algorithm. Let *Y* be elapsed solar years and *M* be elapsed months since Caitra:
+1. Total solar months *S* = 12*Y* + *M*.
+2. Elapsed intercalary months *A* = ⌊(*S* × *Kalpa_Adhimāsa*) / *Kalpa_Sauramāsa*⌋.
+3. Total elapsed lunar months *L* = *S* + *A*.
 
 ## 1.30
 
 ### Meaning
 
-Multiply the lunar months by thirty, add the elapsed *tithis*, multiply separately by the *avamas* of the *kalpa* and divide by the lunar days (*tithis*) of the *kalpa*; subtracting the quotient (*avama* days) from the *tithis* gives the solar civil *ahargaṇa* from Sunday.
+Multiply the lunar months by thirty and add the elapsed *tithis*; set this aside, multiply by the *avamadivasas* of the *yuga* (*kalpa*), and divide by the lunar days of the *yuga* (*kalpa*); subtracting the quotient (*avamadivasas*) yields the solar civil *ahargaṇa* beginning from sunrise.
 
 ### Explanation
 
-Multiplying total lunar months by 30 and adding the current *tithi* gives total elapsed *tithis*. Subtracting the proportional number of omitted days (*avama*) yields the exact number of civil days (*ahargaṇa*) elapsed since the epoch (Sunday, start of the *kalpa*).
+Continuing from Verse 1.29:
+4. Total elapsed *tithis* *T* = 30*L* + *t*, where *t* is the current elapsed *tithi*.
+5. Elapsed omitted days *V* = ⌊(*T* × *Kalpa_Avama*) / *Kalpa_Tithi*⌋.
+6. Civil *ahargaṇa* *D* = *T* − *V*, counted from sunrise at Laṅkā.
 
 ## 1.31
 
 ### Meaning
 
-Multiply the *ahargaṇa* by the *kalpa* revolutions of the desired planet and divide by the *kalpa* civil days; the quotient in revolutions, signs, degrees, and minutes is the mean planet at sunrise at Laṅkā.
+Multiply the *ahargaṇa* by the *kalpa* revolutions of the desired planet and divide by the *kalpa* civil days; the quotient gives whole revolutions, and the remainder yields the mean longitude of the planet at sunrise at Laṅkā.
 
 ### Explanation
 
-The fundamental proportion of mean astronomy: `mean_longitude = (ahargaṇa × kalpa_revolutions) / kalpa_civil_days`. The integer part gives completed revolutions and is discarded; the fractional part converted to signs, degrees, minutes, and seconds gives the mean longitude at Laṅkā sunrise.
+Mean longitude *λ* at sunrise on the Laṅkā meridian is computed by simple proportion:
+*λ* = (*D* × *R_planet* / *D_kalpa*) mod 1 revolution,
+converted into signs, degrees, minutes, and seconds.
 
 ## 1.32
 
 ### Meaning
 
-By the *smṛti* rule, one obtains the weekday and mean planets from the Creator's epoch; nowhere in the systems taught by Āryabhaṭa and others outside the *Brāhma* tradition does the weekday agree with creation.
+This *ahargaṇa* brings out the correct weekday (*dinavāra*) as fixed by the Creator, or through the mean motions; weekdays derived by systems other than Brahmā's—such as Āryabhaṭa's and others—never agree everywhere.
 
 ### Explanation
 
-Brahmagupta argues that only the *Brāhmasiddhānta* *ahargaṇa* starting at the beginning of the *kalpa* produces the correct weekday and mean positions simultaneously, whereas rival *siddhāntas* fail to match the *smṛti* weekday of creation.
+Brahmagupta asserts that dividing his *kalpa*-based *ahargaṇa* by 7 (starting from Sunday at *kalpādi*) gives the true weekday, whereas systems using different epoch constants (such as Āryabhaṭa's *ardharātrika* or *audayika* epochs) produce discrepancies in mean longitudes or day-reckoning.
 
 ## 1.33
 
 ### Meaning
 
-In this dark world at the beginning of creation, the day-count and weekday were made manifest by the Sun and planets; therefore the weekday is derived directly from the *ahargaṇa*.
+Because at the beginning of creation, when this world was freed from darkness by the Sun and planets, the day began with Sunday, therefore the weekday is obtained from the *ahargaṇa*.
 
 ### Explanation
 
-Because the Sun rose at Laṅkā on Sunday at the start of creation, dividing the *ahargaṇa* by 7 (taking the remainder from Sunday = 1) directly gives the current weekday.
+Since creation began at sunrise on Sunday (Day 0), the remainder of *ahargaṇa* modulo 7 directly indexes the weekday (0 = Sunday, 1 = Monday, ..., 6 = Saturday).
 
 ## 1.34
 
 ### Meaning
 
-On the meridian passing through Laṅkā and the pole, the mean planets are valid at sunrise; in regions east or west of that meridian, they are diminished or increased by the *deśāntara* (terrestrial longitude correction).
+The mean longitudes thus found apply at sunrise on the north-south meridian line passing through Laṅkā; for places east or west of that meridian, they must be diminished or increased by the longitudinal correction (*deśāntara*).
 
 ### Explanation
 
-Laṅkā, Ujjayinī, and Mount Meru lie on the Indian prime meridian (*madhyarekhā*). For any observer east of this meridian, sunrise occurs earlier, so the mean planetary longitude at local sunrise is less; for an observer west of it, sunrise occurs later, so the longitude is greater.
+Sunrise occurs earlier to the east of the Laṅkā–Ujjayinī prime meridian and later to the west. Therefore, mean planetary positions at local sunrise are earlier (smaller) in the east (subtract correction) and later (larger) in the west (add correction).
 
 ## 1.35
 
 ### Meaning
 
-The weekday begins before or after sunrise at Ujjayinī's meridian by the *ghaṭikās* of terrestrial longitude, east or west respectively.
+East of the Ujjayinī north-south meridian, the civil day and weekday begin before sunrise on the meridian by the *deśāntara* *ghaṭikās*, and west of it they begin after sunrise.
 
 ### Explanation
 
-Local civil sunrise differs from sunrise on the Ujjayinī meridian by `deśāntara` *ghaṭikās*: earlier in the east, later in the west.
+If a place lies Δλ east of Ujjayinī, local sunrise happens earlier by Δ*t* = (Δλ / 360°) × 60 *ghaṭikās*; if west, local sunrise occurs later by Δ*t*.
 
 ## 1.36
 
 ### Meaning
 
-Multiply the terrestrial circumference by the cosine of latitude and divide by 360° (Wait: *svakha-aśva-śarā* = Earth's circumference 5,000 *yojanas*); the square of the *yojana* distance between the two places, diminished by the square of the latitude difference in *yojanas*, is the square of the *deśāntara*.
+The circumference of the Earth is 5,000 *yojanas* (*sva-kha-pañca-śara* = 5,000). Multiply this by the cosine of the latitude (*akṣajyā* or radius-sine of colatitude, *sva-lamba-guṇa*) and divide by the degrees of a circle (or radius); subtract the square of the difference of latitudes from the square of the direct distance (*yojana* separation) to find the square of the east-west *deśāntara*.
 
 ### Explanation
 
-Brahmagupta uses the Pythagorean theorem on the local tangent plane to separate the east–west *deśāntara* distance from the straight-line *yojana* distance between two cities and their north–south latitude separation.
+Brahmagupta gives the Earth's equatorial circumference as 5,000 *yojanas* (about 3.16 × diameter ≈ 1,581 *yojanas*). The circumference of the parallel of latitude *φ* is 5,000 × cos *φ*. If the direct terrestrial distance between two places is *d* and their north-south latitude distance is Δ*y*, then by the Pythagorean theorem the east-west distance along the parallel is √(*d*² − Δ*y*²). (Dvivedin's line contains minor OCR garbling in *svakhamvaśarā*.)
 
 ## 1.37
 
 ### Meaning
 
-The square root of the remainder multiplied by the planet's daily motion and divided by the local parallel circle (*svaparidhi*) gives the minutes of longitude correction—negative east of the Ujjayinī meridian and positive west of it.
+Multiply the planet's daily motion (*bhukti*) by the east-west *yojana* distance (*śeṣapada*) and divide by the local terrestrial circumference (*svaparidhi*); the resulting arcminutes and seconds are subtracted east of the Ujjayinī meridian and added west of it.
 
 ### Explanation
 
-Converting the east–west *yojana* distance (`√(d² − Δy²)`) into time/longitude along the local parallel of latitude (`circumference × cos φ / R`) and multiplying by the planet's daily motion gives the *deśāntara* correction in arcminutes.
+If the east-west separation along the local parallel of circumference *C(φ)* is *x* *yojanas*, the time difference as a fraction of a day is *x / C(φ)*. Multiplying by a planet's daily motion *v* gives the longitudinal correction Δλ = (*x × v*) / *C(φ)*, which is negative east of Ujjayinī and positive west of Ujjayinī.
 
 ## 1.38
 
 ### Meaning
 
-Either apply this to the mean or true planet; or, dividing the distance by the local circumference and multiplying by 60 gives *ghaṭikās*, which are applied negatively or positively to *tithis* and the like.
+Or multiply the east-west distance by 60 and divide by the local circumference to obtain the *deśāntara* in *ghaṭikās*; apply the same correction in reverse (subtracting or adding) to *tithis* and other lunar elements, whether for mean or true planets.
 
 ### Explanation
 
-Instead of correcting each planet's longitude individually, one may convert the *deśāntara* directly into *ghaṭikās* (`deśāntara_yojanas × 60 / local_circumference`) and adjust the computed times of *tithis*, nakṣatras, and eclipses.
+In time units, Δ*t* = 60 × *x / C(φ)* *ghaṭikās*. Since a local event such as a *tithi* or eclipse happens at a fixed absolute instant, local elapsed time from sunrise increases eastward and decreases westward, or equivalently the correction applies inversely when converting meridian time to local time.
 
 ## 1.39
 
 ### Meaning
 
-Multiply the elapsed years of the *kalpa* by 2,481 and by 7,739, and divide by 9,600; the remainder gives the *avama* parts of a day.
+Multiply the elapsed years of the *kalpa* by the numbers beginning with *rūpāṣṭajina*, then divide by the number beginning with *khakha*. The remainder gives the fractional parts used in reckoning the omitted days.
 
 ### Explanation
 
-Verses 1.39–1.43 give a condensed shortcut algorithm (*laghvahargaṇa*) for computing the *ahargaṇa* at the beginning of a year (*abdādau*) without multiplying huge *kalpa*-scale numbers, using reduced ratios modulo 9,600.
+The first group names one, eight and twenty-four, giving 2,481 from the units place. The remaining groups in this reading do not separate cleanly into numerical terms. The verse specifies what to do with the remainder, which carries the fraction left over after division.
 
 ## 1.40
 
 ### Meaning
 
-The *adhimāsas* divided by 30 give the quotient; the remainder is *tithis*; and the *śuddhi* days are obtained without fractions from the day-parts.
+From the sum of elapsed lunar-month remnants and solar months, divide the intercalary *tithis* by thirty: the quotient gives whole intercalary months, the remainder gives *tithis* (the *śuddhi* days), and the fractional remainder gives *vikalās* (or omitted-day parts).
 
 ### Explanation
 
-Dividing the accumulated *adhimāsa* days by 30 gives completed months and remaining *tithis* (*śuddhi*), which determine the lunar phase at the start of the solar year (Caitra Śukla).
+Dividing accumulated intercalary *tithis* by 30 separates completed intercalary months (*adhimāsas*) from the *śuddhi* (the remainder in *tithis* and fractional parts at the beginning of Caitra).
 
 ## 1.41
 
 ### Meaning
 
-The Sun's mean position together with the elapsed years and days of the *kalpa* gives the lord of the year (*abdādhipa*) at the start of the year; dividing by *kalpa* years gives the mean longitudes at the end of the elapsed year.
+Add the elapsed days of the *kalpa* years (modulo 7) to Sunday to obtain the lord of the year (*abdādhipa*) at the start of the year; dividing the revolutions by the *kalpa* years yields the mean motions at year-end.
 
 ### Explanation
 
-From the reduced weekday remainder at the start of the solar year, one identifies the planetary ruler of the year (*abdapa*) and computes the epoch mean longitudes for the start of the current year.
+Because a sidereal year is 365 days plus a fraction, the weekday of the mean solar year-start advances by 1 day (plus leap fractions) each year. Computing the *ahargaṇa* at Caitra-śukla-pratipad modulo 7 determines the weekday lord of the year (*abdapa*).
 
 ## 1.42
 
 ### Meaning
 
-The *tithis* from Caitra Śukla, diminished by the *śuddhi*, are set down separately; the *avama* parts, multiplied by 6,992 and divided by 703, give the omitted days.
+Subtract the *śuddhi* from the *tithis* elapsed since the bright half of Caitra; multiply this separately by the omitted-day numerator (692, or reduced *yamanavarasa* factor) and divide by the corresponding denominator.
 
 ### Explanation
 
-Continuing the *laghvahargaṇa* algorithm, the elapsed *tithis* of the current year are adjusted by the *śuddhi* and converted to civil days by subtracting the proportional *avama* correction.
+Brahmagupta gives a streamlined *ahargaṇa* computation starting from the beginning of the current year (instead of *kalpādi*), subtracting the year's *śuddhi* before applying the reduced *avama* ratio to get the civil days since the start of the year.
 
 ## 1.43
 
 ### Meaning
 
-With its own divisor, increased by the quotient, divided by 703 and diminished by the quotient *avamas*, this gives the *ahargaṇa* from the start of the solar year, and the weekday of the year-lord.
+Divide by the appropriate divisor and add the quotient. Divide again by the number given as *khakhābhra* and subtract the omitted days obtained as the quotient. From the day count starting at Aries, reckon the Sun and the lord of the year.
 
 ### Explanation
 
-Completing the condensed *ahargaṇa* calculation, subtracting the computed *avama* days from the elapsed *tithis* yields the exact civil day-count from Caitra Śukla 1.
+The operation continues 1.42. Subtracting omitted lunar days from the adjusted lunar count gives a count of civil days. The three words *kha*, *kha* and *abhra* all stand for zero. As preserved here they lack a leading nonzero digit, so they cannot by themselves specify a usable divisor.
 
 ## 1.44
 
 ### Meaning
 
-One-seventieth of the *ahargaṇa* diminished by its 1,090th part gives the degrees of the Sun's motion, which also serves for mean Mercury, Venus, and the *śīghroccas* of Mars, Jupiter, and Saturn.
+From the count of days take a seventieth part, increased by a further fraction of itself. The resulting reduction gives the mean degrees of Mercury, the Sun and Venus, and the fast points of Mars, Jupiter and Saturn.
 
 ### Explanation
 
-Verses 1.44–1.49 give fast proportional rules to compute mean longitudes directly from the *ahargaṇa* (`D`) using small integer fractions. For the Sun (and mean Mercury/Venus and outer-planet *śīghroccas*), `D / 70 − D / (70 × 1090)` approximates `360° / 365.25868` per day.
+For a day count D, subtracting a seventieth gives 69D/70, about 0.98571 degrees per day. The text also calls for a smaller adjustment to the seventieth. The words *svanavābja* do not establish its denominator securely in this reading.
 
 ## 1.45
 
 ### Meaning
 
-Ten thousandths of 30 *avamas* remaining, multiplied by three months, separately added or subtracted, give the Moon united with the Sun-equal *tithi*-ends.
+Using the remainder of thirty *avamas* and ten thousand in three steps, separately adding or subtracting, the mean Moon is obtained equal to the Sun plus the *tithi*-angle at the end of *tithis*.
 
 ### Explanation
 
-This gives a rapid formula for the Moon's mean longitude from the *ahargaṇa* using the lunar-solar synodic relation.
+Since each *tithi* corresponds to a 12° elongation of the Moon from the Sun, the Moon's mean longitude can be derived directly by adding `12° × tithis` (and adjusting for the *avama* and *śuddhi* remainders) to the mean Sun's longitude.
 
 ## 1.46
 
 ### Meaning
 
-Mars's motion in minutes is `D × 11`? (Wait: `D` multiplied by 4, divided by 65, etc.) and Mercury's *śīghrocca* is computed from `4 × D` divided by `65` and `6`.
+For Mars take the part in minutes stated in the first line. For Mercury’s fast point begin with four times the count of days in degrees, then apply the corrections given by *pañcarasa* and six.
 
 ### Explanation
 
-Using continued-fraction approximations for the daily motions of Mars and Mercury's *śīghrocca* from the *ahargaṇa*, one obtains their mean longitudes in degrees and minutes.
+The two calculations concern different rates. The counts in 1.16, 1.17 and 1.22 imply about 0.524° a day for Mars and 4.092° a day for Mercury’s fast point. The wording of the first line and the operations attached to the smaller corrections are uncertain here.
 
 ## 1.47
 
 ### Meaning
 
-Jupiter's motion in minutes is derived from the *ahargaṇa* divided by 12, with corrections; Venus's *śīghrocca* in degrees and minutes is derived using 5 and 8 from 62.
+For Jupiter, divide the *ahargaṇa* by twelve to get minutes (with a small subtraction of `5'` per unit from 453); for Venus's *śīghra*, multiply by 8 and divide by 5 (i.e., `1.6°/day`) with the 62-term correction to get degrees and minutes.
 
 ### Explanation
 
-Gives the condensed daily-motion multipliers for Jupiter and Venus's *śīghrocca* from the *ahargaṇa*.
+Jupiter's mean daily motion is `364,226,455 × 21,600' / 1,577,916,450,000 ≈ 4.986'` per day (`~1/12°` per day, or `D/12` in degrees with a small decrement). Venus's *śīghrocca* moves about `1.6021°` per day (`8/5 = 1.6°/day`, plus a minor positive correction).
 
 ## 1.48
 
 ### Meaning
 
-Multiply the *ahargaṇa* by 3 for minutes, add a fifteenth, and a fourth, and add the Sun; dividing by 9 gives degrees, and with 4,007 gives the Moon's apogee (*mandocca*).
+For Saturn take three times the day count in minutes and apply the further adjustment with the Sun. For the Moon’s apogee take a ninth part in degrees with the additional fraction given in the verse.
 
 ### Explanation
 
-Provides the rapid *ahargaṇa*-based formula for Saturn's mean longitude and the Moon's apogee (*candrocca*).
+The first line begins with *triguṇa*, threefold. This is an intermediate quantity. The revolution counts in 1.18–19 imply final daily rates of about 2.006 minutes of arc for Saturn and 0.1114 degrees for the lunar apogee. The latter is just over a ninth of a degree.
 
 ## 1.49
 
 ### Meaning
 
-The Moon's node in degrees is found from `D` divided by 91 and 279, and the remaining nodes and apogees are obtained from their *kalpa* ratios at the end of the year.
+For the Moon's node (*śaśipāta*), divide the *ahargaṇa* by 19 (degrees) with the *svara-yama* correction; all mean longitudes are thus obtained relative to the end of the solar circle (0° Aries) and adjusted by the remaining *kalpa* epoch offsets.
 
 ### Explanation
 
-Completes the rapid-computation section with the formula for the Moon's retrograde node (*śaśipāta*) and the minor motions of the planetary nodes and apogees.
+The Moon's ascending node regresses at about `−0.05295°` per day, which is very close to `−1/19° = −0.05263°` per day. These quick fractional formulas allow an astronomer to compute mean positions from a recent epoch without multi-digit *kalpa* multiplications.
 
 ## 1.50
 
 ### Meaning
 
-Diminished by one-fourth, one-half, or three-fourths of a day, the longitudes are valid for sunset, midnight, or sunrise; *tithis* diminished or increased by the *deśāntara* *nāḍikās* give local times.
+When desired longitudes are sought for a quarter-day, half-day, or three-quarter-day before or after sunrise, diminish or increase the *tithis* accordingly and apply the *deśāntara* *nāḍikās*.
 
 ### Explanation
 
-Because the standard *ahargaṇa* is anchored to sunrise at Laṅkā, subtracting 1/4, 1/2, or 3/4 of a day's motion (or adjusting for the *deśāntara* in *nāḍikās*) gives the mean longitudes for noon, sunset, midnight, or any local sunrise.
+Because the basic *ahargaṇa* gives planetary positions at local sunrise, positions for noon (+1/4 day), sunset (+1/2 day), or midnight (+3/4 day) are found by adding 0.25, 0.50, or 0.75 of each planet's daily motion, alongside the local *deśāntara* time offset.
 
 ## 1.51
 
 ### Meaning
 
-From the Kaliyuga *śuddhi* as before, for a specific year multiplied by the *kalpa* revolutions: for Mars, add the constant 4,308,768,000.
+Compute the *śuddhi* for the elapsed years of Kali as before. For the particular year, take the product of the years and the revolutions. For Mars add 4,308,768,000.
 
 ### Explanation
 
-Verses 1.51–1.55 give the exact Kaliyuga-epoch additive constants (the remainder of `1,972,944,000 × kalpa_revolutions mod 4,320,000,000`), allowing astronomers to compute mean positions from elapsed Kaliyuga years instead of from the start of the *kalpa*. For Mars, the residue is 4,308,768,000.
+The number for Mars begins at the units end with three zeros, followed by 8, 6, 7, 8, 0, 3 and 4. The constants that follow allow the reckoning to start at the beginning of Kali. For example, multiplying the 1,972,944,000 years before Kali by the revolution count for Mars in 1.16 and taking the remainder on division by 4,320,000,000 gives this constant.
 
 ## 1.52
 
 ### Meaning
 
-For Mercury's *śīghrocca*, add 4,288,896,000; for Jupiter, add 4,313,520,000.
+For Mercury’s fast point add the number beginning *khakhāsvara*. For Jupiter, the teacher of the gods, add 4,313,520,000.
 
 ### Explanation
 
-The Kaliyuga-epoch residues modulo 4,320,000,000 for Mercury's *śīghrocca* (`4,288,896,000`) and Jupiter (`4,313,520,000`).
+The first compound as written can be read as 4,288,896,700, taking *svara* as seven. There is a discrepancy of 700. Applying the epoch calculation of 1.51 to the Mercury count in 1.17 gives 4,288,896,000. For Jupiter the same calculation agrees with the numeral in this verse.
 
 ## 1.53
 
 ### Meaning
 
-For Venus's *śīghrocca*, add 4,304,448,000; for Saturn, add 4,305,312,000.
+For the fast point of Venus add the number beginning *ambarakhakhāṣṭa*. For Saturn, the Sun’s son, add 4,305,312,000.
 
 ### Explanation
 
-The Kaliyuga-epoch residues modulo 4,320,000,000 for Venus's *śīghrocca* (`4,304,448,000`) and Saturn (`4,305,312,000`).
+For Venus the three zeros and the following eight are clear, but the group before the final *veda* is difficult to divide. The epoch calculation of 1.51 gives 4,304,448,000 for Venus from the 7,022,389,492 revolutions in 1.18. The same calculation for Saturn confirms the second number.
 
 ## 1.54
 
 ### Meaning
 
-For the Sun's apogee, add 93,120,000 (or 636,120,000); for the Moon's apogee, add 1,505,952,000.
+For the Sun’s apogee add the number expressed by four zeros, five, the Moon, Rāma and the ocean. For the Moon’s apogee add 1,505,952,000.
 
 ### Explanation
 
-The Kaliyuga-epoch residues for the solar apogee and the lunar apogee (`1,505,952,000`).
+Reading the first compound from the units place gives 43,150,000. This conflicts with the calculation in 1.51, which gives 933,120,000 using the 480 revolutions in 1.19. The discrepancy remains unresolved in this text. The lunar value agrees with the result for 488,105,858 revolutions.
 
 ## 1.55
 
 ### Meaning
 
-For the Moon's node, add 1,838,592,000; and similarly from the product of elapsed *kalpa* years and the revolutions of the apogees and nodes of Mars and the rest.
+For the Moon’s node add 1,838,592,000. For the apogees and nodes of Mars and the other planets, take the product involving their revolutions and the elapsed part of the *kalpa*.
 
 ### Explanation
 
-The Kaliyuga-epoch residue for the lunar node (`1,838,592,000`), completing the set of Kaliyuga epoch constants.
+The group *khatraya* gives three zeros, followed from the units end by 2, 9, 5, 8, 3 and 18. Multiplying the 232,311,168 nodal revolutions of 1.20 by 1,972,944,000 years and taking the remainder on division by 4,320,000,000 confirms the count.
 
 ## 1.56
 
 ### Meaning
 
-The revolutions and fractions at the *kalpa* year are the mean longitudes at the solar year-beginning (*ravimaṇḍalāntika*, Meṣa-saṅkrānti); increased by the motion for the *ahargaṇa* from Meṣa, they become the mean longitudes on the desired day.
+At the close of a *kalpa* year, the mean longitudes beginning from revolutions stand near the solar circle (0° Aries); increased by the result of the *ahargaṇa* counted from Aries, they become the mean longitudes for the desired day.
 
 ### Explanation
 
-Multiplying elapsed Kaliyuga years by the revolutions, adding the Kaliyuga constant, and dividing by 4,320,000,000 gives the mean positions at the start of the solar year (Meṣa-saṅkrānti). Adding the daily motion for the days elapsed since Meṣa-saṅkrānti yields the mean longitudes for any desired date.
+Adding the mean motion accumulated during the *ahargaṇa* since the start of the current solar/lunar year to the year-start epoch longitudes yields the exact mean longitudes for the target day.
 
 ## 1.57
 
 ### Meaning
 
-From the product of *śuddhi* and 11, divided by *avama* remainder, one obtains the civil *ahargaṇa*; taking one less *avama*, and adding multiples of 903 if not divisible, one finds the *śuddhi* remainder.
+By subtracting the *avama* remainder after dividing the product of *śuddhi* and its multiplier, the civil *ahargaṇa* is obtained; taking one less *avama* when there is no clean subtraction yields the remainder.
 
 ### Explanation
 
-This verse solves the inverse *kuttaka* (linear indeterminate) problem of recovering the civil *ahargaṇa* between the lunar year-start (Caitra Śukla 1) and solar year-start (Meṣa-saṅkrānti) from the *śuddhi* and *avama* remainders.
+Brahmagupta gives a compact *śuddhi*-based correction rule for integer truncation in the *avama* calculation so that the resulting civil day count never drifts by one day at boundary transitions.
 
 ## 1.58
 
 ### Meaning
 
-At Caitra Śukla 1, the year-lord is found from the *śuddhi*-less sum of days, years, and 1; the weekday is from that *ahargaṇa*, and the mean planets are as before.
+At the start of the bright half of Caitra, adding 1 to the year-days gives the weekday lord of the year (*abdapati*); from that *ahargaṇa* comes the weekday of the day, and the mean longitudes of the *śuddhi*-corrected dates follow as before.
 
 ### Explanation
 
-Shows how to determine the weekday and planetary lord of the lunar year at Caitra Śukla 1 directly from the *ahargaṇa* count.
+Restates the synchronization between the year-start *abdapati* (from the *ahargaṇa* on *Caitra-śukla-pratipad*) and the daily weekday and mean longitudes.
 
 ## 1.59
 
 ### Meaning
 
-From 1,200 subtracted from the elapsed *kalpa* years (wait: from the Śaka years multiplied by 20?), the elapsed or remaining years multiplied by 20 and divided by 1,200? (Wait: secular correction *bīja*): subtract or add minutes to the Moon.
+Take the lesser interval in years, past or future, from the years multiplied by 126. Multiply by 200 and use the factor stated in the second line. Reduce the Moon’s longitude by the resulting minutes to bring it into agreement with observation.
 
 ### Explanation
 
-Verses 1.59–1.60 state Brahmagupta's secular (*bīja*) corrections to align mean longitudes with observation, scaled by elapsed years relative to an epoch divisor.
+The words *rasa* and *arka* give six and twelve, hence 126. The next group names two zeros and a pair, giving 200. The division of the second line into numerical terms is uncertain in this text. Its closing words give the direction of the correction to the Moon.
 
 ## 1.60
 
 ### Meaning
 
-Like the Moon for Jupiter, multiply by 2; for the Moon's apogee, by 15; for Venus's *śīghra*, by 16 for Mercury's apogee, and by 424 for the nodes, Mars, and Saturn.
+Like the Moon, in Jupiter multiply by 2; in the Moon's apogee multiply by 15 (*tithi*); in Venus's *śīghra* by its multiplier; in Mercury's apogee (*budhocca*) by the prescribed factor; and in the lunar node, Mars, and Saturn multiply by 422 (*dvi-kara-veda*).
 
 ### Explanation
 
-Gives the proportional *bīja* multipliers for Jupiter, the Moon's apogee, Venus, Mercury, the lunar node, Mars, and Saturn.
+Gives the proportional *bīja* (observational calibration) multipliers for Jupiter, lunar apogee, Venus's *śīghrocca*, Mercury's *śīghrocca*, the Moon's node, Mars, and Saturn so that the computed positions agree with observed phenomena over centuries.
 
 ## 1.61
 
 ### Meaning
 
-Āryabhaṭa made the *śīghra*, the Moon's apogee, and the node differ from their true rates; any agreement with eclipses at *tithi*-ends in his system is mere chance (*ghuṇākṣara*, like a worm-eaten letter).
+Āryabhaṭa did not correctly formulate the *śīghra*, the Moon's apogee, or the retrograde node according to their true motions; any agreement in his *tithi*-ends or eclipses is mere chance, like the random shapes bored by a woodworm (*ghuṇākṣara*).
 
 ### Explanation
 
-Brahmagupta criticizes Āryabhaṭa's revolution numbers for the Moon's apogee, node, and planetary *śīghroccas*, comparing any occasional agreement with observed eclipses to the accidental resemblance of worm-holes in wood to written characters (*ghuṇākṣara-nyāya*).
+Brahmagupta delivers a sharp polemic against Āryabhaṭa's parameters, comparing any occasional agreement between Āryabhaṭa's eclipse or *tithi* predictions and observation to *ghuṇākṣara-nyāya*—accidental shapes resembling letters eaten into wood by boring insects.
 
 ## 1.62
 
 ### Meaning
 
-Seeing one who knows mean planetary motions, the followers of Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra cannot face him in an assembly, just as deer cannot face a lion.
+Upon seeing one who knows true mean motion, those versed in Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra cannot face him in an assembly, just as deer cannot face a lion upon seeing it.
 
 ### Explanation
 
-A traditional polemical boast (*ātmapraśaṃsā*): Brahmagupta declares that followers of rival astronomers—Śrīṣeṇa, Āryabhaṭa, and Viṣṇucandra—cannot stand before an astronomer who masters the true *Madhyamādhikāra*.
+Brahmagupta names three prominent predecessors—Śrīṣeṇa (author of the revised *Romaka*), Āryabhaṭa, and Viṣṇucandra (author of the *Vāsiṣṭha-siddhānta*)—and asserts the superiority of his own mean-motion parameters in scholarly debate.
 
 ## 1.63
 
 ### Meaning
 
-On *yugas*, revolutions, time-measures, elapsed years, *ahargaṇa*, weekdays, mean planets, and the rest, this first chapter on mean motions has been composed in sixty-three Āryā verses.
+Thus has been composed the first chapter on mean motion (*Madhyamagati*), in sixty-three *āryā* verses, treating *yugas*, *kalpa* revolutions, measures of time, elapsed years, *ahargaṇa*, weekdays, and mean longitudes.
 
 ### Explanation
 
-The concluding colophon verse summarizes the contents of the *Madhyamādhikāra* and states its exact length as sixty-three Āryā verses.
+The colophon verse summarizes the scope and meter of Chapter 1: sixty-three verses in the *āryā* meter covering all the foundations of mean planetary astronomy.
 
 ## Sources
 
-1. Sudhākara Dvivedin (ed.), *Brāhmasphuṭasiddhānta and Dhyānagrahopadeśādhyāya by Brahmagupta, edited with his own commentary*, Benares: Medical Hall Press, 1902 (reprinted from *The Pandit*), Chapter 1 (*Madhyamādhikāra*), pp. 1–21. [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976)
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

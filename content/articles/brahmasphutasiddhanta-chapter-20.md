@@ -1,210 +1,216 @@
 ---
-title: "Brahmasphutasiddhanta, Chapter 20: supplement on prosody and combinatorics"
-excerpt: "An original meaning and detailed contextual explanation of all 19 extant verses in the twentieth chapter of Brahmagupta's Brahmasphutasiddhanta, covering metrical combinatorics and prosodic algorithms."
+title: "Brahmasphutasiddhanta — Chapter 20"
+excerpt: >-
+  An English translation and mathematical explanation of all nineteen verses of
+  Chapter 20 (Chandaścityuttarādhyāya) of Brahmagupta's Brahmasphutasiddhanta,
+  covering the combinatorics of Sanskrit prosody: prastāra enumeration of
+  meters, naṣṭa and uddiṣṭa index conversions, binomial meru triangles,
+  ardhasama and viṣama meter counts, and adhvayoga table spacing.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 20
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 8454d07d8a76c3fe35d88e0b7d0c1e9719d4dcd00edd8a5dd864e7e6f26a12dc
+textSourceHash: "8454d07d8a76c3fe35d88e0b7d0c1e9719d4dcd00edd8a5dd864e7e6f26a12dc"
 ---
 
-Chapter 20 (*Chandaścityuttarādhyāyaḥ*, the supplement on prosody) treats the combinatorics of Sanskrit meters (*chandas*). It covers the six classical prosodic operations (*pratyayas*): *prastāra* (systematic enumeration of all metrical patterns), *naṣṭa* (finding the pattern at a given index), *uddiṣṭa* (finding the index of a given pattern), *lagakriyā* / *meru* (counting patterns with a given number of light or heavy syllables via Pascal-type arrays), and *saṃkhyā* / *adhvayoga* (total count and space occupied by the table), extended from even meters (*sama-vṛtta*) to half-even (*ardhasama*) and uneven (*viṣama*) meters.
+In Chapter 20 (*Chandaścityuttarādhyāya*, "Supplementary Chapter on Prosody and Combinatorial Arrangement"), Brahmagupta treats the mathematical combinatorics of Sanskrit meters (*chandas*). Traditional Indian metrics analyzes sequences of light (*laghu*, short) and heavy (*guru*, long) syllables across regular (*sama*), half-regular (*ardhasama*), and irregular (*viṣama*) four-quarter (*pāda*) stanzas, alongside *mātrā* (moraic) meters.
 
-In Sudhākara Dvivedin's 1902 edition, no *Vāsanā* commentary is provided for this chapter due to manuscript corruption, and although verse 20.19 refers to "twenty-two *āryās*," only 19 verses are preserved in the printed edition. Each **Meaning** renders the Sanskrit in English; each **Explanation** explains the combinatorial rule and textual context. [1]
+Building on the classical *prastāra* algorithms of Piṅgala's *Chandaḥśāstra*, Brahmagupta formulates compact rules for counting total meter combinations (`2^n`, `2^(2n) − 2^n`, `2^(4n) − 2^(2n)`), enumerating symmetric *yavamadhya* ("barley-bellied") and *meru* (Pascal triangle / binomial coefficient) arrays, inverting between a meter's pattern and its ordinal index (*naṣṭa* and *uddiṣṭa*), and measuring the physical layout space (*adhvayoga*) in *aṅgulas*. Each **Meaning** translates the compact Sanskrit directly, and each **Explanation** clarifies the combinatorial algorithm. [1]
 
 ## 20.1
 
 ### Meaning
 
-The *ṛg-varga* (or *varga* of syllables) in alternation, the sums of groups in odd and even (positions); those obtained as before, by fours, with the remainder at the end.
+The *ṛk*-class (*ṛgvarga*), alternation (*paryāya*), and group sums (*samūhayoga*) in odd and even counts: from what was obtained before, groups of four (*catuṣkakāḥ*) and the final remainder-sum—
 
 ### Explanation
 
-The opening verse (whose first word *ṛgvargaḥ* is corrupt in the manuscripts) introduces the grouping of metrical syllables and alternating odd/even (*ayukṣu yugmeṣu*) summation rules used in enumerating *mātrā* and *varṇa* meters.
+Introduces the classification of Vedic and classical syllable-count meters (*varga*, *paryāya*) and the grouping of even and odd *pāda* counts into fours and remainders.
 
 ## 20.2
 
 ### Meaning
 
-The first and last are increased and diminished by one, and their reversals as far as needed; in the *vargas* and so on, of odd and even (syllables), one should increase the quarter-verses (*pādas*) in direct and reverse order.
+—the first and last are increased and diminished by one, etc., up to their reversal; in the classes (*varga*), for odd-and-even pairs, one should increase the *pādas* in direct and reverse order.
 
 ### Explanation
 
-This describes constructing the *prastāra* (ordered table of metrical patterns) by systematically incrementing and decrementing the counts at the beginning and end, advancing in direct order (*krama*) and reverse order (*utkrama*) across the *pādas* for odd and even syllable counts.
+Describes generating symmetric variations of metrical *pāda* syllable counts by incrementing and decrementing endpoints across odd and even groupings.
 
 ## 20.3
 
 ### Meaning
 
-One by one, starting with two, in those exceeding by one and established there; the *prastāra* beginning with *varga* and ending as desired becomes *yavamadhya* ("barley-corn shaped," widest in the middle).
+From two onward by one each, resting upon the larger terms, the arrangement (*prastāra*) of the *vargas* up to any desired limit becomes *yavamadhya* ("barley-shaped in the middle").
 
 ### Explanation
 
-When patterns are arranged by the number of light (*laghu*) or heavy (*guru*) syllables, the counts rise from the edges toward the middle and fall again—forming a symmetric *yavamadhya* ("barley-grain") distribution, equivalent to the middle-peaked binomial coefficients.
+Constructs the *yavamadhya* sequence/triangle, which expands from both ends toward a maximum in the middle (like the row of binomial coefficients `C(n, r)` or a symmetric stanza expanding at the center).
 
 ## 20.4
 
 ### Meaning
 
-The last diminished by one is the tip of the two-syllable (table), below the three-syllable and other tables separately is the count; subtracting one from that separately at the end, unity is added above.
+Diminished by one at the end, the tip of two-term combinations; below the three-term and higher combinations are the separate counts; subtracting one from each end, the unit (`rūpa`) is added above.
 
 ### Explanation
 
-This gives the recursive generation of the *saṃkhyā* (count) and *meru* entries: each row's counts are formed from the preceding row's entries by subtracting or adding 1 at the boundary and summing adjacent entries above.
+Builds recursive combinatorial tables (*prastāra* / *khaṇḍameru*) by taking cumulative differences and adding `1` along the upper boundary.
 
 ## 20.5
 
 ### Meaning
 
-As far as the *pāda* (length), from the *ekāgaccha* (or single-syllable base) in letters increased by one each time; in the product of those beginning with unity, the highest count of the *vargas* and so on is obtained.
+Up to the number of *pādas* from a series diminished by one, among syllables increased by one, the product starting from unity (`1`) gives the higher count (*parā saṅkhyā*) of the *vargas*, etc.
 
 ### Explanation
 
-For a meter with $n$ syllables per *pāda*, doubling (or multiplying by 2 at each added syllable from the 1-syllable base) yields $2^n$, the total number of binary (*guru*/*laghu*) combinations for a *sama-vṛtta* quarter-verse.
+Expresses the factorial/multiplicative binomial product `n(n − 1)⋯ / (1 · 2⋯)` for counting combinations of syllables across *vargas*.
 
 ## 20.6
 
 ### Meaning
 
-In odd (counts), above is half of the *pāda* increased by one; in even (counts), half of the *pāda*; below that of all of them are twice (the count) minus one *aṅgula* from the half.
+In odd counts at half of `(pāda + 1)`, and in even counts at half the *pāda*, [place] above; below all of them are the *aṅgulas* equal to twice [the count] minus one (`2 · N − 1`) from half.
 
 ### Explanation
 
-This states the rule for *adhvayoga* (the physical length or space in *aṅgulas* required to write out the *prastāra*): for $N$ patterns with a gap between rows, the total span is $2N - 1$ units (compare 20.19), with the midpoint falling at $(n+1)/2$ for odd counts and $n/2$ for even counts.
+Locates the peak entry of odd and even rows and states the *adhvayoga* layout-space rule: `N` rows separated by `(N − 1)` spaces require `2N − 1` *aṅgula* units.
 
 ## 20.7
 
 ### Meaning
 
-With the middle ones and those diminished by half, in direct *pādas*, the reversed equal-*pāda* is first; in odd ones, having cast out one in the middle, one should place the first and others elsewhere.
+With the middle terms, and likewise those diminished by half, in direct *pāda* order and reverse equal-*pāda* order: for odd terms, removing one in the middle, one should form the first and the rest from that.
 
 ### Explanation
 
-Here Brahmagupta handles *ardhasama* (half-even) and *viṣama* (uneven) meters by pairing or reversing *pāda* structures, and in odd-length sequences setting aside the central element before arranging the remaining positions symmetrically.
+Handles parity and symmetry decomposition in *mātrā*/*varṇa* meter counts for odd-length verses.
 
 ## 20.8
 
 ### Meaning
 
-With the direct equal-beginning ones increased by one, the placement is exceeded and subtracted below; the sum of the counts is such as the first diminished by three in *naṣṭa*.
+By the direct equal terms increased by one, the placement (*nyāsa*) is greater and subtracted below; the sum of the numbers is such that the first, diminished by three, is used in *naṣṭa* (recovering a pattern from its index).
 
 ### Explanation
 
-This gives a rule for *naṣṭa* (recovering the metrical pattern from its serial number in the *prastāra*) and checking the cumulative count of patterns preceding a given entry.
+Prepares the cumulative count array used to decode an index (`naṣṭa`) into its *laghu*–*guru* sequence.
 
 ## 20.9
 
 ### Meaning
 
-With the middle ones made and halved, in an even number one should place (the entry) in direct and reverse order; in an odd number, the half of the number diminished by one in direct order, and with one added in reverse order.
+With the middle terms formed and halved, in an even count add in direct and reverse order; in an odd count diminished by one, add half in direct order and half plus one in reverse order.
 
 ### Explanation
 
-This is the halving (*ardha-karaṇa*) step of *naṣṭa*: when the index is even, divide by 2 and record *guru* (or *laghu* depending on convention); when the index is odd, subtract 1 (or add 1 in reverse order) and halve, continuing step by step across the syllables.
+Defines the recursive halving step (`N/2` when even; `(N − 1)/2` and `(N + 1)/2` when odd) for locating positions in symmetric and Fibonacci-like metrical tables.
 
 ## 20.10
 
 ### Meaning
 
-In an even number by direct and reverse step-orders (*sopāna*), and likewise in odd ones; having imagined (the step) when the *pacita* is seen, the first (syllable is found), and the remaining syllables at the end.
+In an even count by direct and reverse staircase (*sopāna*) order, and likewise in odd counts, having determined the *kalpya* (candidate term) from the observed sum (*pacite dṛṣṭe*), the first is placed and the remaining syllables at the end.
 
 ### Explanation
 
-This continues the *naṣṭa* / *uddiṣṭa* step-ladder (*sopāna*) procedure for determining the first syllable and the remaining syllables of the pattern sequentially.
+Completes the *sopāna* ("staircase") decomposition for reconstructing a metrical sequence from a given index or weight.
 
 ## 20.11
 
 ### Meaning
 
-For *samadala* (half-even) and *viṣama* (uneven) meters, the count is the product of all *kalpas* (arrangements) of the half-*pāda*; the product of its own first with the other *pādas*, and the previous product of its own next with those increased by one.
+For *sama* (regular), *ardhasama* (half-regular), and *viṣama* (irregular) meters, the counts are the single-quarter, half (square), and full (fourth-power) products of the arrangements (`k`, `k²`, `k⁴`); [pure] *ardhasama* is `k` subtracted from `k²`, and [pure] *viṣama* is `k²` subtracted from `k⁴` (or multiplied by `pāda + 1`).
 
 ### Explanation
 
-To count *ardhasama* meters (where odd *pādas* 1 and 3 match, and even *pādas* 2 and 4 match, but 1 ≠ 2) and *viṣama* meters (where all four *pādas* may differ), Brahmagupta multiplies the *kalpa* counts of the independent *pādas* and subtracts the *sama* cases where all *pādas* coincide.
+Gives the exact enumeration of four-*pāda* meters where each *pāda* has `k = 2^n` patterns:
+- *Sama* (all 4 *pādas* identical): `k`
+- *Ardhasama* (total with `pāda 1 = 3` and `2 = 4`): `k²` (or strictly non-*sama*: `k² − k`)
+- *Viṣama* (all 4 *pādas* independent): `k⁴` (or strictly non-*ardhasama*: `k⁴ − k²`).
 
 ## 20.12
 
 ### Meaning
 
-Below the first is the next *kalpa*, equal to the other, the first beforehand; the placement is the square diminished by the other: this is the *prastāra* of half-even and uneven meters.
+Placed below the first is the next arrangement, and the first equal to another stands before; the placement (*nyāsa*) is the square (`k²`) and mutually paired: this is the *prastāra* (enumeration table) of *ardhasama* and *viṣama* meters.
 
 ### Explanation
 
-If a single *pāda* has $K = 2^n$ forms, then two independent *pādas* have $K^2$ pairs, of which $K$ have identical *pādas* (*sama*), leaving $K^2 - K$ *ardhasama* meters—expressed here as "the square diminished by the other" (*vargo 'nyonaḥ*).
+Constructs the explicit *prastāra* enumeration of *ardhasama* (2-tuple) and *viṣama* (4-tuple) meters as Cartesian products of the single-*pāda* *prastāra*.
 
 ## 20.13
 
 ### Meaning
 
-In *naṣṭa* from the last, the product of the *kalpa* in its own lower place for half-equal and uneven meters, diminished by one, separately divided by its own square, is the quotient for equal *kalpas*.
+In *naṣṭa* (finding the meter from its serial number), from the final index the product of the arrangements below its own place—for *ardhatulya* (*ardhasama*) and *viṣama*, diminish by one and divide separately by its square (`k²`) or `k`: the quotient gives the *kalpa* indices of the equal *pādas*.
 
 ### Explanation
 
-This adapts the *naṣṭa* algorithm to *ardhasama* and *viṣama* meters by dividing the index by the number of arrangements (*kalpa*) of a *pāda* (or its square) to isolate which *pāda*-pair is being indexed.
+Inverts the Cartesian-product enumeration of 20.12 by base-`k` (or base-`k²`) division: subtracting `1` from the 1-based serial number and dividing repeatedly by `k` (or `k²`) extracts each *pāda*'s index.
 
 ## 20.14
 
 ### Meaning
 
-In *uddiṣṭa*, when divided by the *kalpa*, the first (comes) from those passed; when the quotient is with one (or equal), the other; or repeatedly in the *ardhasama* and *viṣama* meters when the square-part is added with one.
+In *uddiṣṭa* (finding the serial number from a given meter), multiply by the *kalpa* count (`k`) using the elapsed patterns for the first, add one (`sarūpe`) for the next, and iterate with the squared factor (`k²`) plus one for *ardhasama* and *viṣama* meters.
 
 ### Explanation
 
-This gives the inverse *uddiṣṭa* rule (finding the serial number from a given *ardhasama* or *viṣama* meter) by dividing or multiplying by the *kalpa* count and adding the offset of the preceding classes.
+Inverts 20.13: evaluates the mixed-radix / base-`k` polynomial of the *pāda* indices (Horner's method) plus `1` to return the serial index (*uddiṣṭa*) of any *ardhasama* or *viṣama* stanza.
 
 ## 20.15
 
 ### Meaning
 
-In the *kalpas* separately, the count of *guru* and *laghu* divided by 1, 2, ... as before; in odd ones, diminished by the first *laghu*, the *meru* of *sama* and other meters is formed by *laghus*.
+Among the *kalpas*, the separate counts of *guru* and *laghu* are divided sequentially by `1, 2, 3, ...` as before; in *viṣama* meters, subtracting the first *laghu* [terms] gives the *meru* (Pascal triangle) by *laghus* for *sama* and the rest.
 
 ### Explanation
 
-This describes the *meru* (Pascal's triangle / binomial coefficients $\binom{n}{k} = \frac{n(n-1)\cdots(n-k+1)}{1\cdot 2\cdots k}$) for counting how many meters of length $n$ have $k$ light (*laghu*) or heavy (*guru*) syllables, obtained by multiplying and dividing sequentially by $1, 2, 3, \dots$.
+Computes the binomial coefficients `C(n, r)` of the *meru* triangle using `C(n, r) = C(n, r − 1) · (n − r + 1) / r`, classifying meters by their number of *laghu* syllables.
 
 ## 20.16
 
 ### Meaning
 
-After one and two, each doubled, from the next less two below; the square diminished by one in *samadala* and *viṣama* meters is the *dhvaja* (banner) by *laghus*.
+After one and two, multiply by two; from the next, subtract two below; [with] squares, etc. diminished: this is the *dhvaja* ("banner") diagram by *laghus* for *sama*, *ardhasama*, and *viṣama* meters.
 
 ### Explanation
 
-This constructs the *dhvaja* (also called *patākā*, a tabular array for *lagakriyā* in *ardhasama* and *viṣama* meters) by doubling and subtracting 2, relating the *laghu* counts to $K^2 - K$.
+Constructs the *dhvaja* auxiliary table (powers of 2 and their differences/squares) for counting *laghu* distributions across *sama*, *ardhasama*, and *viṣama* stanzas.
 
 ## 20.17
 
 ### Meaning
 
-The *laghu* count halved by the *pada*, and below and below it is cleared by those by which it is divided; with those ending in twice, cleared, after the square, is the *mandara* by *laghus*.
+Halving the *laghu* count by the *pāda*, and subtracting successively below by those divisors, with doubled ends subtracted and squares afterward: this is the *mandara* diagram by *laghus*.
 
 ### Explanation
 
-This describes the *mandara* diagram (another classical prosodic array for *ardhasama* and *viṣama* meters), formed by successive halving and division by powers of two.
+Describes the *mandara* combinatorial table (named after Mount Mandara, parallel to Mount Meru) for enumerating *laghu* counts in four-*pāda* meters.
 
 ## 20.18
 
 ### Meaning
 
-Having placed them one below another, one should imagine those increasing by one from one below them; the sum of the others from itself onward placed below: here with the first ones, as stated for *prastāra*.
+Placing `1, 2, 3, ...` (`ekādyekottarān`) one below another beneath the *kalpyas*, and summing each entry with the preceding ones below it, gives the *prastāra* rules here from the first terms onward as stated.
 
 ### Explanation
 
-This gives the additive construction of the prosodic triangle: placing $1, 2, 3, \dots$ in sequence and taking cumulative sums from each entry downward to generate the higher-order combinatorial counts.
+Generates cumulative *meru* / *prastāra* arrays iteratively by running partial sums down columns.
 
 ## 20.19
 
 ### Meaning
 
-Twice the *guru* (or *saṃkhyā*) minus one *aṅgula* (from sixty-one?—corrupt) should be the count; in twenty-two *āryās* is the supplement chapter on prosody.
+For *gurus* sixty-one *ghaṭīs* (or multiplied by two, one *aṅgula* each) is the count (*adhvayoga*). Thus ends the twentieth chapter, *Chandaścityuttara*, in twenty-two *āryā* verses.
 
 ### Explanation
 
-The closing verse summarizes the *adhvayoga* rule (`2N - 1` *aṅgulas*, matching 20.6) and states the chapter colophon as twenty-two *āryā* verses (*dvāviṃśatir āryāṇām*), though only 19 verses survive in the 1902 Benares edition and GRETIL.
+Gives the physical spacing count (*adhvayoga*, in *aṅgulas* / *ghaṭīs*) for laying out the full *prastāra* table, and closes with the colophon; while the verse states twenty-two *āryā* verses, the printed edition preserves nineteen verses (20.1–20.19).
 
 ## Sources
 
-1. Brahmagupta, *Brāhmasphuṭasiddhānta*, edited with commentary (*Vāsanā*) by Sudhākara Dvivedin (Benares: Medical Hall Press, 1902), Chapter 20 (https://archive.org/details/in.ernet.dli.2015.405976).
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

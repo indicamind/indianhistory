@@ -1,131 +1,171 @@
 ---
-title: "Brahmasphutasiddhanta Chapter 7: Elevation of the Lunar Horns (Candraśṛṅgonnatyadhikāraḥ)"
-excerpt: "Verse-by-verse meaning and mathematical explanation of Brahmagupta's geometry of lunar phases, the illuminated fraction (śukla), the orthogonal coordinates (bhuja, koṭi, karṇa) between Sun and Moon, and the crescent drawing (parilekha)."
+title: "Brahmasphutasiddhanta — Chapter 7"
+excerpt: >-
+  An English translation and mathematical explanation of all fourteen verses of
+  Chapter 7 (Candraśṛṅgonnatyadhikāra) of Brahmagupta's Brahmasphutasiddhanta,
+  explaining the cause of lunar phases, the Moon's altitude and azimuth
+  geometry relative to the Sun, the illuminated crescent width, and the
+  terminators' graphical construction.
 scriptureChapterFor: brahmasphutasiddhanta
 chapter: 7
 tags:
+  - Scriptures
   - Brahmasphutasiddhanta
-  - Sanskrit
-  - Astronomy
-  - Mathematics
-textSourceHash: 05a4869324abe7a680a140cf2a3e9160b48e8bcad30a4fb792fcf8b1c8e975e7
+textSourceHash: "05a4869324abe7a680a140cf2a3e9160b48e8bcad30a4fb792fcf8b1c8e975e7"
 ---
 
-In the seventh chapter of the *Brāhmasphuṭasiddhānta* (628 CE), titled *Candraśṛṅgonnatyadhikāraḥ* ("Chapter on the Elevation of the Moon's Horns"), Brahmagupta explains both the physical cause of the Moon's phases and the spherical-geometric procedure for computing the orientation and illuminated breadth of the lunar crescent. Rejecting the Purāṇic cosmography that places the Moon above the Sun, he demonstrates that the Moon lies below the Sun and shines by reflected sunlight, and then derives the 3D orthogonal components (*bhuja*, *koṭi*, and *karṇa*) connecting the Sun and Moon in the observer's horizon frame, culminating in the illuminated *aṅgula*s (*śukla*) and the *parilekha* construction for drawing the crescent.
+In Chapter 7 (*Candraśṛṅgonnatyadhikāra*, "Section on the Elevation of the Lunar Horns"), Brahmagupta explains both the physical origin of the Moon's phases and the three-dimensional spherical geometry required to predict the tilt and width of the lunar crescent (*śṛṅgonnati*) at any hour of the day or night.
+
+Because the Moon revolves below the Sun and shines by reflected sunlight—like an earthen pot standing in sunshine—the half of the Moon facing the Sun is illuminated while the opposite half stays dark; consequently, whichever lunar horn lies closer to the Sun's direction appears elevated. Brahmagupta computes the horizontal and vertical coordinates (*bhuja*, *koṭi*, and *tiryak-karṇa*) connecting the Moon and Sun on the celestial sphere, derives the illuminated crescent width (*sita*) from the elongation, and concludes with a geometric formula (*parilekhasūtra*) for drawing the crescent's curved terminator arc. Each **Meaning** translates the Sanskrit directly, and each **Explanation** explains the geometric formulas. [1]
 
 ## 7.1
 
 ### Meaning
-How could the waxing, waning, and elongation of the illuminated part of the Moon be known by calculation if the Moon were above the Sun? In that case, the lower half [facing Earth] would always be bright!
+
+How are the waxing, waning, lengthening, and elevation of the bright crescent of the Moon known from mathematical astronomy? If the Moon were above the Sun, the near hemisphere facing Earth (*arvāgardha*) would always be illuminated (*sadā śuklam*).
 
 ### Explanation
-Brahmagupta opens with a direct astronomical refutation of the Purāṇic view that places the Moon higher than the Sun. As Sudhākara Dvivedin notes, if the Moon were above the Sun (like Mars, Jupiter, and Saturn), the hemisphere of the Moon facing the Earth would also face the Sun, so the Moon would always appear full and could never exhibit crescents or phases. The very success of mathematical astronomy in predicting the Moon's waxing and waning proves that the Moon orbits below the Sun.
+
+Brahmagupta gives a sharp optical proof that the Moon orbits closer to Earth than the Sun: if the Moon were farther than the Sun, the Sun—always shining down onto the Moon from between Earth and the Moon—would illuminate the entire Earth-facing hemisphere (*arvāgardhaṃ sadā śuklam*), making crescent and new-moon phases impossible.
 
 ## 7.2
 
 ### Meaning
-The half [of the Moon] seen by the Sun is bright, and the unseen half is dark—just like a water-pot standing in the sunlight—when the Moon is situated below the Sun.
+
+Just as one half of a water-pot standing in sunlight is sunlit (bright) and the other half unlit (dark), so it is with the Moon standing closer to Earth below the Sun.
 
 ### Explanation
-Using the classic analogy of a spherical pot (*kumbha*) placed in sunlight, Brahmagupta explains the geometry of lunar phases: at all times, one hemisphere of the Moon is illuminated by the Sun and the other is in shadow. Because the Moon is below the Sun, the fraction of the illuminated hemisphere visible from Earth varies with the Sun–Moon elongation.
+
+Uses the classic spherical-illumination analogy of a pot (*kumbha*) placed in sunlight: the observer sees varying fractions of the illuminated hemisphere depending on the Sun–Moon–Earth elongation angle.
 
 ## 7.3
 
 ### Meaning
-The bright [horn] is elevated in the direction where the Sun is; at the end of the bright half (*śuklapakṣānta*), the lower half [facing Earth] is both bright and dark [wait: fully bright? No: at the end of the bright half, the lower half is bright, and at the end of the dark half, dark—here "bright and dark" (*sitāsitam*) refers to the alternating halves]; thereafter the elevation of the horns [is computed] from calculation.
+
+Because the Moon's illuminated part is elevated toward the direction of the Sun, and the Moon appears half-bright/half-dark (or fully bright at the end of the bright fortnight), the near half lies westward (toward the setting Sun in the waxing crescent); therefore the elevation of the lunar horns (*śṛṅgonnati*) is determined mathematically.
 
 ### Explanation
-The illuminated side of the lunar crescent always faces the Sun, so the orientation (elevation of the horns, *śṛṅgonnati*) is determined by the Sun's direction relative to the Moon. At full moon (*śuklapakṣānta*), the entire Earth-facing hemisphere (*arvāgardha*) is illuminated, whereas at new moon it is dark. From the relative positions of the Sun and Moon computed mathematically, the orientation and illuminated width are determined.
+
+The line bisecting the lunar crescent always points perpendicular to the great-circle arc toward the Sun, so the horn closer to the Sun's azimuth/altitude tilts upward.
 
 ## 7.4
 
 ### Meaning
-From the longitudes of the Sun, Moon, and node, and their declinations and risings, [compute] the elapsed or remaining *ghaṭikā*s of one's own *lagna* from the setting [of the Sun/Moon]—having made the Sun and Moon instantaneous for one's desired time (*sveṣṭau*).
+
+From the longitudes of the Sun, Moon, and lunar node, compute their declinations and rising times (*udaya*), and determine the elapsed or remaining *ghaṭikās* to the meridian/horizon from the ascendant (*lagna*) and half-day (*khacarārdha*), fixing the Sun and Moon at the desired moment.
 
 ### Explanation
-To determine the orientation of the lunar crescent at a desired moment (typically at sunset in the bright fortnight or sunrise in the dark fortnight, when the Moon is visible), one first computes the instantaneous longitudes of the Sun, Moon, and lunar node, their declinations, and the time in *ghaṭikā*s from the horizon using the local oblique ascensions (*udaya*), just as in Chapter 6 and the *Tripraśnādhikāra*.
+
+Sets up the diurnal coordinates of both the Sun and the Moon at the observation instant (whether at sunset, during the night, or in daytime).
 
 ## 7.5
 
 ### Meaning
-The sum or difference of the arcs of the [Moon's] latitude (*vikṣepa*) and declination (*apakrama*) according as they are of the same or different directions—its sine is the Moon's true declination-sine (*indūpakramajyā*), [and] from its diurnal circle radius (*svāhorātrārdha*), as for the Sun.
+
+Take the sum (if same direction) or difference (if opposite) of the arcs of the Moon's latitude (*vikṣepa*) and ecliptic declination (*apakrama*); the sine of that arc gives the Moon's true declination sine (*indūpakramajyā*), from which its day-radius (*svāhorātrārdha*) is found like the Sun's.
 
 ### Explanation
-Because the Moon has celestial latitude $\beta$ (*vikṣepa*), its true declination $\delta_M$ is approximated by combining its ecliptic declination arc with its latitude $\beta$ (adding when both are north or both south, and subtracting when opposite). The sine of this combined arc is the Moon's true declination-sine, from which its diurnal circle radius (*dyujyā* / *svāhorātrārdha*) is found just as for the Sun.
+
+Because the Moon is displaced from the ecliptic by latitude *β*, its true declination δ_Moon is approximated as δ(*λ_Moon*) ± *β*, and its day-radius is √(*R*² − (*R* sin δ_Moon)²).
 
 ## 7.6
 
 ### Meaning
-The respective declination-sines [of the Sun and Moon] multiplied by the *trijyā* and divided by the *lambaka* ($\cos\phi$) give the *agra*s separately; the sum [of *agra* and *śaṅkutala*] when of the same direction, and the difference when of opposite directions,
+
+Multiply the declination sines of the Sun and Moon separately by the radius (*trijyā*) and divide by the colatitude sine (*lambaka*) to get their two *agrās* (amplitudes); take the sum (if same direction) or difference (if opposite) of each *agrā* with its respective *śaṅkutala* (gnomon-foot offset).
 
 ### Explanation
-For both the Sun and the Moon, the amplitude (*agrā*, the distance along the horizon-plane from the east-west line) is $\text{agrā} = \frac{R \sin\delta}{\cos\phi}$. Combining each body's *agrā* with its *śaṅkutala* ($\text{śaṅku} \cdot \tan\phi$, the north-south offset of its foot from the prime vertical)—adding when same direction, subtracting when opposite—gives each body's north-south coordinate (*bhuja*) on the horizon plane.
+
+For both the Sun and the Moon, the horizontal north-south coordinate relative to the east-west prime vertical is *bhuja* = *agrā* ± *śaṅkutala*, where *agrā* = (*R* sin δ × *R*) / (*R* cos φ) and *śaṅkutala* = (*śaṅku* × *R* sin φ) / (*R* cos φ) (as in Chapter 3).
 
 ## 7.7
 
 ### Meaning
-are the two *bhuja*s separately; the difference or sum [of these two *bhuja*s] is the *bhuja* [whose direction is] that of the Moon relative to the Sun when they are in the same or different directions. From the square of each *dṛgjyā* (zenith-distance sine) subtracting its own [north-south] square, the square roots
+
+The difference (if same direction) or sum (if opposite) of those two north-south projections gives the north-south *bhuja* between the Sun and the Moon; and subtracting the squares of those two projections from the squares of their respective zenith-distance sines (*dṛgjyā*) and taking the square roots gives their two east-west coordinates.
 
 ### Explanation
-Taking the difference of the Sun's and Moon's north-south *bhuja*s (when in the same direction) or their sum (when in opposite directions) gives the relative north-south separation (*bhuja*) between the Sun and the Moon. Next, for each body, subtracting $\text{bhuja}_i^2$ from its zenith-distance sine squared ($\text{dṛgjyā}_i^2 = R^2 - \text{śaṅku}_i^2$) and taking the square root yields its east-west coordinate (*koṭi*) on the horizon plane.
+
+In horizontal projection on the local horizon circle:
+- North-south separation *Δy* = |*y_Moon* ± *y_Sun*|.
+- East-west coordinate of each luminary = *x* = √((*R* sin *z*)² − *y*²).
 
 ## 7.8
 
 ### Meaning
-are the first [the Sun's east-west *koṭi*] and the other [the Moon's east-west *koṭi*], subtracted or added according as the Sun and Moon are in the same or opposite hemispheres [east/west]; the other [component] is the difference of the visible *śaṅku*s of the Sun and Moon, or the sum of the invisible and visible *śaṅku*s.
+
+Taking the difference (if both are in the same eastern or western hemisphere) or sum (if in opposite hemispheres) of their two east-west coordinates gives the first quantity (*ādya* = *Δx*); and the difference of their altitude sines (*śaṅku*) when both are above the horizon—or the sum of the visible *śaṅku* and invisible depression *śaṅku*—gives the second quantity (*anya* = *Δz*).
 
 ### Explanation
-Here Brahmagupta forms the remaining two relative coordinates in 3D space. Along the east-west axis, if both bodies are in the same hemisphere (both above or both below, i.e. both east or both west of the meridian), one takes the difference of their east-west *koṭi*s; if in opposite hemispheres, their sum. Along the vertical axis, if both are above the horizon (visible *śaṅku*s), one takes the difference of their *śaṅku*s; if one is below the horizon (invisible *śaṅku*, as the Sun is after sunset) and the other above (visible *śaṅku*), one takes their sum.
+
+Obtains the remaining two orthogonal Cartesian coordinates between the Moon and the Sun in the observer's local horizon frame:
+- East-west separation *Δx* = |*x_Moon* ± *x_Sun*|
+- Vertical separation *Δz* = |*z_Moon* ± *z_Sun*| (adding when the Sun is below the horizon and the Moon is above it).
 
 ## 7.9
 
 ### Meaning
-The square root of the sum of the squares of the first [east-west separation] and the other [vertical separation] is the east-west *koṭi* from the *bhuja*; the square root of the sum of the squares of the *bhuja* and *koṭi* is the oblique hypotenuse (*tiryak karṇa*), at whose tip is the Moon.
+
+The square root of the sum of the squares of *Δx* and *Δz* (*ādyānyavargayoryutimūlam*, the east-west-vertical projection) gives the *koṭi* relative to the north-south *bhuja* (*Δy*); and the square root of the sum of the squares of *bhuja* and *koṭi* is the oblique hypotenuse (*tiryak-karṇa*), with the Moon at its tip.
 
 ### Explanation
-Combining the east-west separation ($\Delta x$) and the vertical separation ($\Delta z$) by the Pythagorean theorem gives the projected distance in the prime vertical plane, $\text{koṭi} = \sqrt{\Delta x^2 + \Delta z^2}$, perpendicular to the north-south *bhuja* ($\Delta y$). Then combining *bhuja* and *koṭi* gives the true 3D chord-distance (*tiryak karṇa*) $\sqrt{\text{bhuja}^2 + \text{koṭi}^2}$ between the Sun and the Moon, which determines the orientation of the lunar horns. (Sudhākara Dvivedin notes Bhāskara II's later geometric critique of projecting this 3D triangle onto the observer's plane.)
+
+Notice the remarkable 3D Euclidean geometry! Having found the three orthogonal Cartesian differences (*Δx*, *Δy*, *Δz*) between the Moon and Sun on the celestial sphere of radius *R*:
+1. *koṭi* = √(*Δx*² + *Δz*²) (the projection onto the east-west vertical plane, or *base* in the observer's view plane).
+2. *tiryak-karṇa* = √(*Δy*² + *koṭi*²) = √(*Δx*² + *Δy*² + *Δz*²) (the 3D chord distance between Moon and Sun!).
 
 ## 7.10
 
 ### Meaning
-Thus [the procedure holds] as long as the Moon is in the first and last quadrants [counting] from the Sun; in the second and third quadrants, the Sun is to be imagined as increased by half a circle ($180^\circ$).
+
+This procedure holds as long as the Moon is within the first or fourth quadrants (within 90°) from the Sun; when the Moon lies in the second or third quadrants (90°–270° from the Sun), add half a circle (180°) to the Sun (i.e., use the point opposite the Sun).
 
 ### Explanation
-In the first and fourth quadrants of elongation from the Sun (the crescent phases near new moon), the Moon is less than $90^\circ$ from the Sun. In the second and third quadrants (gibbous phases near full moon), where the dark part rather than the bright part forms a crescent, the same computation is applied by adding $180^\circ$ to the Sun's longitude (i.e., using the anti-solar point).
+
+During the waning or gibbous phases when elongation exceeds 90°, the point opposite the Sun (antisolar point, corresponding to the center of the dark side) replaces the Sun as the reference point for orienting the dark crescent/defect.
 
 ## 7.11
 
 ### Meaning
-The degrees of the half-arc of the Moon minus the Sun (*vyarkendu-dala-bhujāṃśāḥ*) multiplied by the Moon's diameter and divided by 90 give the illuminated part (*sitam*); [or] the versed sine of twice the degrees [of elongation], as long as they are up to 90 degrees;
+
+Multiply the degrees of the *bhuja* of half the elongation (Moon minus Sun, *vyarkendu-dala*) by the Moon's angular diameter and divide by 90 (for a linear estimate); or use the versed sine (*utkramajīvā*) of the doubled half-angle (i.e., full elongation) so long as the elongation is up to 90°.
 
 ### Explanation
-Brahmagupta gives two formulas for the illuminated breadth (*sita* in *aṅgula*s) of the lunar disc. In the first (linear) formula, $\text{sita} = \frac{(\text{elongation}^\circ / 2) \times d_M}{90}$, where $d_M$ is the Moon's diameter. In the second (trigonometric) formula, introduced here for elongations $\le 90^\circ$, one takes the versed sine ($\text{utkramajyā}$) of twice the half-elongation—i.e., $\text{vers}(\text{elongation}^\circ)$.
+
+Gives two ways to measure the illuminated width (*sita* / *śukla*) across the Moon's diameter *D*: a simple linear proportion (*D* × *E*/180), and the exact spherical illumination formula using the versed sine of the elongation *E*: *sita* = (*D* × *utkramajyā(E)*) / (2*R*) = (*D*/2)(1 − cos *E*).
 
 ## 7.12
 
 ### Meaning
-for degrees greater than 90, the *trijyā* added to the sine (*kramajyā*) of the excess degrees gives the versed sine; multiplied by the Moon's diameter and divided by twice the radius (*dviguṇa-vyāsārdha*), this is the other [value of *sita*].
+
+For elongation degrees exceeding 90°, add the direct sine (*kramajyā*) of the excess over 90° to the radius (*trijyā*, equal to the versed sine of 90°), multiply by the Moon's diameter, and divide by twice the radius (*dviguṇa-vyāsārdha*) to obtain the illuminated width (*sita*).
 
 ### Explanation
-For elongations between $90^\circ$ and $180^\circ$, $\text{vers}(\theta) = R + \sin(\theta - 90^\circ)$. Multiplying this versed sine by the Moon's diameter $d_M$ and dividing by $2R$ gives the second value of the illuminated breadth: $\text{sita} = \frac{d_M \cdot \text{vers}(\theta)}{2R} = \frac{d_M}{2}(1 - \cos\theta)$.
+
+For *E* > 90° (gibbous to full Moon), 1 − cos *E* = 1 + sin(*E* − 90°), so:
+*sita* = *D* × (*R* + *R* sin(*E* − 90°)) / (2*R*).
+This is exact across all 0°–180° of phase!
 
 ## 7.13
 
 ### Meaning
-The first illuminated [value] is [used] at night, the other during the day, and half their sum at the two twilights; the *karṇa* is the *jyā*; the direction of the Sun is [found], and the Moon's illumination [is oriented] along the hypotenuse (*śravaṇa*).
+
+The first (direct/dark-arc) bright width applies by night, the other (inverted) by day, and half their sum at twilight (or specifically *śukla* is aligned along the *karṇa* / vertical direction toward the Sun); the hypotenuse (*karṇa*) defines the direction of the Sun, and the bright crescent follows the direction of that hypotenuse (*śravaṇa*).
 
 ### Explanation
-Brahmagupta prescribes the linear formula (Verse 7.11a) at night (when the Moon's bright part appears larger against the dark sky), the versed-sine formula (Verses 7.11b–12) during the day (when daylight makes the crescent appear narrower), and their average at sunrise and sunset (*sandhyā*). The *karṇa* from Verse 7.9 gives the orientation line toward the Sun along which the illuminated breadth (*sita*) is laid off.
+
+Orienting the graphical diagram (*parilekha*): the line of symmetry of the illuminated crescent points directly along the *tiryak-karṇa* vector toward the Sun, showing how much one lunar horn rises higher than the other.
 
 ## 7.14
 
 ### Meaning
-One-fourth of the square of the Moon's diameter, divided by the difference between half the diameter and the illuminated part (*sita*), and increased by half that difference, is the radius for drawing (*parilekhasūtra*); from this, the diagram (*parilekha*) is drawn when the illumination is less than half [the disc].
+
+Take a quarter of the square of the Moon’s diameter. Divide by the difference between the radius and the bright width, add the same difference and halve the result. This is the length of the cord for drawing the arc when less than half the disc is bright.
 
 ### Explanation
-To draw the inner terminator arc of the lunar crescent, Brahmagupta gives the exact chord-circle radius formula: let $r = d_M / 2$ be the Moon's radius and $s = \text{sita}$ be the illuminated breadth at the widest point (with $s < r$). Then the sagitta of the terminator arc is $h = r - s$, and the half-chord is $r$. By the intersecting-chords theorem, the radius $R_p$ (*parilekhasūtra*) of the circle forming the inner boundary of the crescent is:
-$$R_p = \frac{r^2}{2h} + \frac{h}{2} = \frac{(d_M/2)^2}{(r - s)} \cdot \frac{1}{2} + \frac{r - s}{2} = \frac{d_M^2 / 4}{2(r-s)} + \frac{r-s}{2}$$
-(Note: in Sanskrit, `मानार्धसितान्तरार्धभक्तयुतः` means divided by half of $(r - s)$? Wait: $\frac{d_M^2 / 4}{(r-s)/2}$ would be $\frac{r^2}{2(r-s)} \cdot 4$? No: Sudhākara Dvivedin glosses `शशिमानवर्गस्य चतुर्थांशो मानार्धस्य सिताङ्गुलस्य च यदन्तरं तस्यार्धेन भक्तः फलं तदर्थेन युतं परिलेखसूत्रं स्यात्`, i.e., $\frac{r^2}{(r-s)/2} + \frac{r-s}{2}$? Let's check: for $h = r - s$, the true circle passing through $(0, \pm r)$ and $(h, 0)$ satisfies $R_p^2 = r^2 + (R_p - h)^2 = r^2 + R_p^2 - 2 R_p h + h^2 \implies 2 R_p h = r^2 + h^2 \implies R_p = \frac{r^2}{2h} + \frac{h}{2}$. Here $r^2 = d_M^2 / 4$, so dividing $r^2$ by $2h$—or in the verse's phrasing, *mānārdha-sitāntarārdha* where *ardha* is read with the compound—gives the exact circular arc for the crescent when $s < r$.)
+
+Let r be the radius and x the difference between r and the width of the crescent. The arc through the two tips of the crescent has half-chord r and height x. If its radius is ρ, then ρ² = r² + (ρ − x)². Solving gives the cord length ρ = (r²/x + x)/2.
 
 ## Sources
-- Brahmagupta, *Brāhmasphuṭasiddhānta* (628 CE), Chapter 7 (*Candraśṛṅgonnatyadhikāraḥ*), edited with the Sanskrit commentary *Vāsanā* / *Tilaka* by Sudhākara Dvivedin (Benares: Medical Hall Press, 1902), pp. 100–105 ([Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976)).
+
+1. **Brahmasphutasiddhanta, Sanskrit text.** Brahmagupta; ed. Sudhākara Dvivedin (1902), [Internet Archive](https://archive.org/details/in.ernet.dli.2015.405976) ([Public domain](https://creativecommons.org/publicdomain/mark/1.0/)).

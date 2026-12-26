@@ -8,6 +8,9 @@ const {progress} = require('./scripture-progress');
 const {writeScriptures} = require('./build-scriptures');
 
 describe('Scripture Reminders', () => {
+  it('keeps words with Vedic accent numerals intact and separates ordinary numbers', () => {
+    assert.deepEqual(writtenForms('सु॒भ्व१॒॑ः क्वे॒३॒॑दानीं॒ अ१ब ॥३॥'), ['सुभ्वः','क्वेदानीं','अ','ब']);
+  });
   it('keeps repeated words distinct and counts joined words as one source form', () => {
     const verse = {id:'1.1',sanskrit:'अ॒ग्निमी॑ळे च च ॥१॥'};
     const rows = [['अग्निमीळे',[['अग्निम्','Agni'],['ईळे','I praise']]],['च','and'],['च','also']];
@@ -21,7 +24,7 @@ describe('Scripture Reminders', () => {
   });
 
   it('covers each source form in the completed books and excerpts', () => {
-    const excerpts = {'valmiki-ramayana':524, 'mahabharata':300, 'rigveda-samhita':541, 'panchatantra':19, 'raghuvamsa':95, 'ramcharitmanas':4};
+    const excerpts = {'valmiki-ramayana':627, 'mahabharata':400, 'rigveda-samhita':629, 'panchatantra':79, 'raghuvamsa':170, 'ramcharitmanas':30, 'taittiriya-upanishad':42};
     const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
       'pranavopanishat','skanda-upanishad','aitareya-upanishad','katha-upanishad',
@@ -108,7 +111,7 @@ describe('Scripture Reminders', () => {
         .replace('## Sources','## 1.2\n### Meaning\nThe sun\n### Explanation\nThe name of Sūrya.\n## Sources'));
       const report = progress(root);
       assert.deepEqual(report.find(row=>row.book==='first'), {
-        book:'first', total:2, published:1, draftOnly:1, unwritten:0, glossed:1,
+        book:'first', total:2, published:1, summaryOnly:0, draftOnly:1, unwritten:0, glossed:1,
         needsGlosses:1, noForms:0, nextEnglish:'', nextGlosses:'1.1'
       });
       assert.equal(report.find(row=>row.book==='added-later').nextEnglish,'1.1');
@@ -120,6 +123,15 @@ describe('Scripture Reminders', () => {
       assert.equal(webChapter.verses[1].hasWordMeanings,true);
       assert.deepEqual(asset('scripture-words'),{'1.2':verses[1].words.flat()});
       assert.equal(asset('scripture-commentary').verses.length,1);
+      const abridged = published.replace('publishedThroughVerse: 1','publishedThroughVerse: 1\nsummaryVerses: [1]');
+      write('content/articles/first.md',abridged);
+      assert.throws(()=>progress(root),/Identify abridged/);
+      write('content/articles/first.md',abridged.replace('### Meaning\nFire','### Meaning\n**Summary.** Fire'));
+      fs.unlinkSync(path.join(root,'content/drafts/articles/first.md'));
+      const summary = progress(root).find(row=>row.book==='first');
+      assert.equal(summary.published,0);
+      assert.equal(summary.summaryOnly,1);
+      assert.equal(summary.nextEnglish,'1.1');
       write('scripture-reminders/glosses/first.json','{"1.3":[]}');
       assert.throws(()=>build(root,output),/Unknown verse/);
       assert.throws(()=>writeScriptures(root,site,{includeDrafts:false}),/Unknown verse/);

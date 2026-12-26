@@ -41,6 +41,17 @@ function readTranslation(root, source, language) {
   return fs.existsSync(file) ? matter.read(file) : undefined;
 }
 
+// An older translation can still be valid for its original manuscript.
+// It never counts towards release of the revised timeline.
+function matchesBaseline(root, source, local) {
+  if (!local || !source.file || local.data.sourceHash === sourceHash(source)) return false;
+  const file = path.join(root, 'content/translations/baselines/articles', source.file);
+  if (!fs.existsSync(file)) return false;
+  const original = matter.read(file);
+  const field = source.data.themeStoryFor ? 'themeStoryFor' : 'personalityStoryFor';
+  return original.data[field] === source.data[field] && !translationProblems(original, local).length;
+}
+
 function translationProblems(source, translation) {
   if (!translation) return ['missing'];
   const problems = [];
@@ -123,6 +134,6 @@ function translationReport(root) {
     released: sources.filter(source => releaseStatus(root, source).ready).length, languages };
 }
 
-module.exports = { sourceHash, chapterSourceHash, readSources, readTranslation, translationProblems, compileStory, releaseStatus, translationReport };
+module.exports = { sourceHash, chapterSourceHash, readSources, readTranslation, translationProblems, matchesBaseline, compileStory, releaseStatus, translationReport };
 
 if (require.main === module) console.log(JSON.stringify(translationReport(path.join(__dirname, '..')), null, 2));

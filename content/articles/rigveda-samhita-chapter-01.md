@@ -4,7 +4,7 @@ excerpt: >-
   The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 scriptureChapterFor: rigveda-samhita
 chapter: 1
-publishedThroughVerse: 489
+publishedThroughVerse: 517
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +13,7 @@ textSourceHash: "02390c3b4b06df64cf864908fbce3ac50c4022dfbaead7fbcc865f81b795f53
 
 The opening hymns of the Rigveda call Agni, Vāyu, Indra, Mitra and Varuṇa, the Ashvins, all the gods and Sarasvatī to the sacrifice.
 
-The English follows the Sanskrit through hymn 1.40. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The English follows the Sanskrit through hymn 1.43. Hymn 1.31 praises Agni as priest and guardian. Hymn 1.32 tells how Indra slew Vṛtra and released the waters. The next eight hymns call on Indra, the Ashvins, Savitṛ, Agni, the Maruts and Brahmaṇaspati. Hymns 1.41–1.43 ask the Ādityas for protection, Pūṣan for a safe road, and Rudra and Soma for well-being. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 1.1
 
@@ -4904,6 +4904,286 @@ May he add to his power. He strikes with kings beside him and finds a safe home 
 ### Explanation
 
 The thunderbolt brings Indra back into view. The hymn ends with the contest for wealth in which the mortal asked for help at the outset.
+
+## 1.490
+
+### Meaning
+
+Can anyone now deceive the man whom the far-seeing Varuṇa, Mitra and Aryaman protect?
+
+### Explanation
+
+The singer’s opening question expects the answer that the three gods keep the man safe from deceit.
+
+## 1.491
+
+### Meaning
+
+The mortal they carry as if in their arms, whom they guard from harm, thrives unhurt and whole.
+
+### Explanation
+
+The arms that carry the man express the closeness of the gods’ protection.
+
+## 1.492
+
+### Meaning
+
+These kings break down the obstacles and the strongholds of the enemy. They lead their people past dangers.
+
+### Explanation
+
+The three gods named at the beginning of the hymn exercise the powers of kings.
+
+## 1.493
+
+### Meaning
+
+Ādityas, the way is easy and free of stones for the man who goes towards truth. There is no pitfall on this road of yours.
+
+### Explanation
+
+The smooth road gives a traveller’s image of the course that leads to *ṛta*, the true order.
+
+## 1.494
+
+### Meaning
+
+Heroes, Ādityas, the sacrifice you guide by a straight road will reach you for your delight.
+
+### Explanation
+
+The same road on which the worshipper travels now carries his sacrifice to the gods.
+
+## 1.495
+
+### Meaning
+
+That mortal himself comes unharmed to treasure, to wealth of every kind and to offspring.
+
+### Explanation
+
+The man whose sacrifice arrives safely also reaches his own goal.
+
+## 1.496
+
+### Meaning
+
+Friends, how shall we bring to perfection the song for Mitra and Aryaman, the great feast for Varuṇa?
+
+### Explanation
+
+The poet asks his companions how to make their praise a feast for the gods.
+
+## 1.497
+
+### Meaning
+
+Let me speak no word against the man who seeks you gods, even if he strikes or curses. With goodwill alone I would win your favour.
+
+### Explanation
+
+The singer makes a promise about his own speech in the face of provocation.
+
+## 1.498
+
+### Meaning
+
+One should be wary even of a man who gives four, until the gift is laid down. One should have no desire for ill speech.
+
+### Explanation
+
+The verse gives no noun with “four”. The warning seems to distinguish a promised gift from one actually handed over.
+
+## 1.499
+
+### Meaning
+
+Pūṣan, bring our journeys to completion. Clear away distress, offspring of the releaser. Go with us, god, out in front.
+
+### Explanation
+
+The travellers ask Pūṣan to walk at the head of their party and see them to the end of the road.
+
+## 1.500
+
+### Meaning
+
+Pūṣan, if a wicked wolf, hard to deal with, lies in wait for us, drive him off the road.
+
+### Explanation
+
+The wolf is the first of the dangers named on the journey.
+
+## 1.501
+
+### Meaning
+
+Drive that highwayman, that thief who plots in secret, far away from the track.
+
+### Explanation
+
+The next danger comes from a man who attacks travellers on the road.
+
+## 1.502
+
+### Meaning
+
+Set your foot on the burning weapon of any double-dealer who intends us harm.
+
+### Explanation
+
+The foot of the travellers’ guide holds down what could injure them. The term for the burning object, *tapuṣi*, is difficult.
+
+## 1.503
+
+### Meaning
+
+Pūṣan, worker of wonders, wise in counsel, we ask you for that same help with which you urged our fathers on.
+
+### Explanation
+
+The journey follows a way the god has already shown their forebears.
+
+## 1.504
+
+### Meaning
+
+Then, lord of all good fortune, bearer of the splendid golden axe, make riches easy for us to win.
+
+### Explanation
+
+The golden axe identifies the god whom the travellers ask for wealth.
+
+## 1.505
+
+### Meaning
+
+Lead us past those who cling to us. Make our roads good and easy to travel. Pūṣan, find a way for us here.
+
+### Explanation
+
+The closing appeal for *kratu*, the capacity to devise a course of action, recurs in the next two stanzas.
+
+## 1.506
+
+### Meaning
+
+Lead us to good pasture. Let no fresh fever trouble us on the road. Pūṣan, find a way for us here.
+
+### Explanation
+
+The travellers need grass for their animals as well as health for themselves.
+
+## 1.507
+
+### Meaning
+
+Give us strength, fill us, reach out a gift. Sharpen our powers and fill the belly. Pūṣan, find a way for us here.
+
+### Explanation
+
+The short commands end in a demand for food. Several verbs leave the object for the listener to supply.
+
+## 1.508
+
+### Meaning
+
+We have no quarrel with Pūṣan. We praise him with well-spoken hymns. We ask the worker of wonders for riches.
+
+### Explanation
+
+The singers close by declaring their friendship with the guide whose protection they seek.
+
+## 1.509
+
+### Meaning
+
+What shall we say to Rudra, the discerning, the most bountiful, the mighty, that will bring the greatest peace to his heart,
+
+### Explanation
+
+The opening question asks which words will dispose Rudra to hear the requests that follow.
+
+## 1.510
+
+### Meaning
+
+so that Aditi may bring Rudra’s favour to our livestock and our men, to our cattle and to our children,
+
+### Explanation
+
+The poet asks Aditi to obtain for the whole household the benefit associated with Rudra.
+
+## 1.511
+
+### Meaning
+
+so that Mitra and Varuṇa may take heed of us, and Rudra too, and all the gods of one accord?
+
+### Explanation
+
+The repeated “so that” carries the question of the opening stanza through this appeal to the gods together.
+
+## 1.512
+
+### Meaning
+
+We seek the favour of Rudra, lord of song and lord of sacrifice, whose remedies bring relief. We ask him for peace and well-being.
+
+### Explanation
+
+The title *gāthāpati* gives Rudra authority over the very song addressed to him.
+
+## 1.513
+
+### Meaning
+
+He shines like the bright sun, like gold, the best of the gods, the giver of good things.
+
+### Explanation
+
+Both comparisons concern the brightness of Rudra as he appears to the worshipper.
+
+## 1.514
+
+### Meaning
+
+May he bring welfare to our horse, an easy path to the ram and the ewe, to men and women and to the cow.
+
+### Explanation
+
+The pairs of animals and people spell out the range of the blessing.
+
+## 1.515
+
+### Meaning
+
+Soma, place among us the splendour of a hundred men, great renown rich in manly strength.
+
+### Explanation
+
+The hymn turns from Rudra to Soma. A company of a hundred men measures the strength the singer seeks.
+
+## 1.516
+
+### Meaning
+
+Soma, let neither those who hem us in nor those who withhold their gifts lead us astray. Drop of Soma, give us a share in the prize.
+
+### Explanation
+
+The singer calls Soma *Indu*, the drop of juice that comes from pressing the plant.
+
+## 1.517
+
+### Meaning
+
+Soma, cherish the children of yours, the immortal one, in the highest seat of truth. At the summit, at the centre, Soma, know them as they come to serve you.
+
+### Explanation
+
+The wording is compressed. “Summit” and “centre” render the images of a head and a navel. How these images connect to the offspring of Soma is uncertain.
 
 ## Sources
 

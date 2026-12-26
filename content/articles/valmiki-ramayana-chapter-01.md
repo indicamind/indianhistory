@@ -1,16 +1,18 @@
 ---
-title: "Valmiki Ramayana — The Making of the Poem and the City of Ayodhya"
-excerpt: "Narada tells Valmiki the story of Rama. A bird’s death moves Valmiki to speak in verse. Kusha and Lava sing the poem before Rama and describe the city his father ruled."
+title: "Valmiki Ramayana — From Valmiki’s First Verse to Dasharatha’s Horse Sacrifice"
+excerpt: "Kusha and Lava sing Valmiki’s poem before Rama. They tell how Dasharatha brought Rishyasringa to Ayodhya and held a horse sacrifice in the hope of continuing his line."
 scriptureChapterFor: valmiki-ramayana
 chapter: 1
-publishedThroughVerse: 370
+publishedThroughVerse: 524
 tags: [Scriptures, Ramayana, Valmiki, Bala Kanda]
 textSourceHash: e941b1ab89c19a31bd351ddb0b663dfe345639c3abfd68cbff330e7a9c1a4a57
 ---
 
 The first sarga of the Bala Kanda gives the story of Rama in a hundred verses. It begins with a question about a man living in Valmiki’s own time. Narada’s answer takes us from the royal court at Ayodhya into the forests of Dandaka, across the sea to Lanka and home again. [1, 2]
 
-The next five sargas tell how Valmiki came to compose the Ramayana and how the brothers Kusha and Lava sang it before Rama. Their song opens with the line of the Ikshvakus, the city of Ayodhya and the reign of Dasharatha. The poem then introduces the king’s ministers and priests. When Dasharatha resolves to perform a horse sacrifice in the hope of obtaining a son, Sumantra tells him how Rishyasringa came to Anga. This translation covers Bala Kanda 1.1.1–1.10.33, entries 1.1–1.370 in this reader. [1]
+The next five sargas tell how Valmiki came to compose the Ramayana and how the brothers Kusha and Lava sang it before Rama. Their song opens with the line of the Ikshvakus, the city of Ayodhya and the reign of Dasharatha. The poem then introduces the king’s ministers and priests. When Dasharatha resolves to perform a horse sacrifice in the hope of obtaining a son, Sumantra tells him how Rishyasringa came to Anga. [1]
+
+Dasharatha travels to Anga to invite Rishyasringa and his wife Shanta to Ayodhya. The king releases the sacrificial horse, and a year later the priests conduct the rites on the northern bank of the Sarayu. This translation covers Bala Kanda 1.1.1–1.14.60, entries 1.1–1.524 in this reader. [1]
 
 ## 1.1
 
@@ -3712,7 +3714,1547 @@ The marriage fulfils the second part of the Brahmins’ directions to Romapada.
 
 The account leaves Rishyasringa settled in Anga, where Dasharatha can now seek him out.
 
+## 1.371
+
+### Meaning
+
+“Listen further, O king, to words that will help you. I shall tell you what that wise and eminent god related.
+
+### Explanation
+
+Sumantra resumes Sanatkumara’s prophecy at the point where it concerns Dasharatha himself.
+
+## 1.372
+
+### Meaning
+
+“‘In the line of the Ikshvakus there will be born a glorious king named Dasharatha, a man of great righteousness, true to his word.
+
+### Explanation
+
+The prophecy names the king to whom Sumantra is now speaking.
+
+## 1.373
+
+### Meaning
+
+“‘That king will be a friend of the king of Anga. He will have a most fortunate daughter named Shanta.
+
+### Explanation
+
+The pronoun “he” could refer to either king. When Dasharatha makes his request, he addresses Shanta as Romapada’s daughter.
+
+## 1.374
+
+### Meaning
+
+“‘The son of the king of Anga will be known as Romapada. King Dasharatha of great fame will go to him.
+
+### Explanation
+
+The opening word in this transcription is damaged. The reading *putras tu* identifies Romapada as a king’s son.
+
+## 1.375
+
+### Meaning
+
+“‘“I am childless, O righteous king. At your bidding may Shanta’s husband conduct my sacrifice so that my line may continue.”
+
+### Explanation
+
+The prophecy gives the very words that Dasharatha will speak to his friend.
+
+## 1.376
+
+### Meaning
+
+“‘The self-possessed king will hear Dasharatha’s words, consider them and grant him the services of Shanta’s husband, himself blessed with sons.
+
+### Explanation
+
+The word *putravantam*, “having sons,” describes the man whose help Dasharatha seeks.
+
+## 1.377
+
+### Meaning
+
+“‘Once he has received that Brahmin, the king will be free of anxiety and will perform the sacrifice with a joyful heart.
+
+### Explanation
+
+The king receiving the Brahmin is Dasharatha. His friend’s consent puts the means of holding the rite within his reach.
+
+## 1.378
+
+### Meaning
+
+“‘King Dasharatha, who knows dharma and desires fame, will join his palms and choose Rishyasringa, the foremost of the twice-born,
+
+### Explanation
+
+The king will formally engage the priest by addressing him with folded hands.
+
+## 1.379
+
+### Meaning
+
+“‘to conduct the sacrifice, to obtain offspring and to gain heaven. Through that eminent Brahmin the lord of the people will attain his desire.
+
+### Explanation
+
+Three purposes are joined in the choice of priest. The prophecy now specifies the answer to the king’s wish for offspring.
+
+## 1.380
+
+### Meaning
+
+“‘He will have four sons of boundless valour who will establish his dynasty firmly and win fame among all beings.’
+
+### Explanation
+
+Dasharatha sought a son to keep his line alive. The prediction gives him four.
+
+## 1.381
+
+### Meaning
+
+“Thus did the venerable lord Sanatkumara, foremost of the gods, tell the story long ago in the age of the gods.
+
+### Explanation
+
+Sumantra has finished quoting Sanatkumara. He now draws a practical conclusion for the king.
+
+## 1.382
+
+### Meaning
+
+“So, tiger among men, go in person with your forces and your vehicles, great king. Pay him every honour and bring him here.”
+
+### Explanation
+
+The friendship of the two kings makes the visit a matter for Dasharatha himself.
+
+## 1.383
+
+### Meaning
+
+Dasharatha was delighted to hear Sumantra’s words. Having considered the charioteer’s advice and obtained Vasishtha’s consent,
+
+### Explanation
+
+The charioteer has proposed the journey. Dasharatha seeks the agreement of his own household priest before leaving.
+
+## 1.384
+
+### Meaning
+
+he set out with the women of his household and his ministers for the place where the Brahmin lived. Travelling by stages through forests and across rivers,
+
+### Explanation
+
+The king travels to Anga with members of his court and household.
+
+## 1.385
+
+### Meaning
+
+he entered the country where that eminent sage was living. When he approached the foremost of Brahmins, who was at Romapada’s side,
+
+### Explanation
+
+Dasharatha finds his friend and the visitor he has come to invite together.
+
+## 1.386
+
+### Meaning
+
+he saw the sage’s son blazing like a fire. Then the king paid his guest exceptional honour, as was fitting,
+
+### Explanation
+
+To Dasharatha the young sage has the brilliance of a flame. Romapada now welcomes his royal guest.
+
+## 1.387
+
+### Meaning
+
+delighted at heart by his friendship with that king. Romapada explained to the wise son of the sage
+
+### Explanation
+
+Romapada tells Rishyasringa why he is so glad to see the king of Ayodhya.
+
+## 1.388
+
+### Meaning
+
+the friendship and the ties of kinship between them. Then Rishyasringa honoured Dasharatha. Received so warmly, that best of men stayed with his friend
+
+### Explanation
+
+Rishyasringa learns of two bonds between the kings, friendship and a family connection.
+
+## 1.389
+
+### Meaning
+
+for seven or eight days. Then the king spoke to his fellow king. “O king, lord of your people, let your daughter Shanta and her husband
+
+### Explanation
+
+Dasharatha waits several days before making his request. He invites the couple together.
+
+## 1.390
+
+### Meaning
+
+“come to my city. I have undertaken a great task.” “So be it,” said the king, consenting to the wise man’s departure.
+
+### Explanation
+
+The task that awaits Rishyasringa in Ayodhya is the horse sacrifice.
+
+## 1.391
+
+### Meaning
+
+He told the Brahmin, “Go with your wife.” The sage’s son gave his assent and replied to the king, “So be it.”
+
+### Explanation
+
+Romapada first gives Dasharatha his permission, then speaks directly to Rishyasringa.
+
+## 1.392
+
+### Meaning
+
+With the king’s leave Rishyasringa set out with his wife. The two kings joined their palms in greeting to each other and embraced affectionately, chest to chest.
+
+### Explanation
+
+The two men take leave of each other with both a formal salutation and a friend’s embrace.
+
+## 1.393
+
+### Meaning
+
+Dasharatha and mighty Romapada rejoiced. Then the delight of Raghu’s line took leave of his friend and set out.
+
+### Explanation
+
+The name of Raghu marks the point where the account follows Dasharatha back to his own kingdom.
+
+## 1.394
+
+### Meaning
+
+He sent swift messengers ahead to the citizens. “Have the whole city beautifully adorned at once,
+
+### Explanation
+
+The messengers must arrive in time for the townspeople to prepare a welcome.
+
+## 1.395
+
+### Meaning
+
+“scent it with incense, sprinkle it with water, sweep it clean and deck it with flags.” Delighted to hear that their king had arrived, the citizens
+
+### Explanation
+
+The order concerns all of Ayodhya. Its streets are to be ready for a public procession.
+
+## 1.396
+
+### Meaning
+
+carried out every instruction the king had sent them. Then the king entered the beautifully adorned city,
+
+### Explanation
+
+The preparations are complete by the time the king reaches the city itself.
+
+## 1.397
+
+### Meaning
+
+to the sound of conches and kettledrums, with the foremost Brahmin going before him. All the townspeople rejoiced to see the Brahmin
+
+### Explanation
+
+Dasharatha gives Rishyasringa the place of honour at the head of the procession.
+
+## 1.398
+
+### Meaning
+
+ushered in with such honour by the king whose deeds resembled Indra’s, just as Kashyapa was welcomed in heaven by thousand-eyed Indra, lord of the gods.
+
+### Explanation
+
+The heavenly parallel pairs the king with Indra and the Brahmin with Kashyapa, Rishyasringa’s grandfather.
+
+## 1.399
+
+### Meaning
+
+He led Rishyasringa into the inner palace and honoured him according to the sacred texts. Having brought him there, Dasharatha felt he had accomplished his purpose.
+
+### Explanation
+
+The king has secured the presence of the priest whose part in the birth of his sons was foretold.
+
+## 1.400
+
+### Meaning
+
+When the women of the inner palace saw wide-eyed Shanta arrive with her husband, they were filled with affection and joy.
+
+### Explanation
+
+The account turns from the public reception of the priest to the welcome his wife receives in the palace.
+
+## 1.401
+
+### Meaning
+
+Honoured by the women and especially by the king, she lived happily there for some time with the Brahmin.
+
+### Explanation
+
+The couple stay in Ayodhya until the season comes for the king to begin the rites.
+
+## 1.402
+
+### Meaning
+
+Many days passed. Then, when a particularly lovely spring arrived, the king turned his mind to performing the sacrifice.
+
+### Explanation
+
+The coming of spring provides the occasion to act on the decision taken before the journey to Anga.
+
+## 1.403
+
+### Meaning
+
+He bowed his head to that Brahmin of godlike radiance and chose him to conduct the sacrifice so that his family might continue.
+
+### Explanation
+
+By choosing Rishyasringa as priest, Dasharatha fulfils the part Sanatkumara assigned to him in the prophecy.
+
+## 1.404
+
+### Meaning
+
+“So be it,” he said to the king, the lord of the earth. “Have the materials gathered for you and let the horse be set free.
+
+### Explanation
+
+Rishyasringa’s first directions concern the supplies for the rite and the release of the sacrificial horse.
+
+## 1.405
+
+### Meaning
+
+“Have the sacrificial ground prepared on the northern bank of the Sarayu.” Then the king gave orders concerning the Brahmins who had mastered the Vedas.
+
+### Explanation
+
+The king’s orders are addressed to Sumantra. The river is the one on whose bank Ayodhya stands.
+
+## 1.406
+
+### Meaning
+
+“Sumantra, quickly summon the priests who expound sacred knowledge, Suyajna, Vamadeva, Jabali, Kashyapa,
+
+### Explanation
+
+The king calls for men who can both perform the rites and speak with authority about them.
+
+## 1.407
+
+### Meaning
+
+“Vasishtha the family priest and the other eminent Brahmins.” Then Sumantra, swift of step, hurried away
+
+### Explanation
+
+Vasishtha retains his office as royal priest now that Rishyasringa has come to direct the sacrifice.
+
+## 1.408
+
+### Meaning
+
+and brought all those masters of the Vedas together. Having honoured them, the righteous King Dasharatha
+
+### Explanation
+
+The assembly of priests first consulted about the sacrifice now hears the king in Rishyasringa’s presence.
+
+## 1.409
+
+### Meaning
+
+spoke these fitting and courteous words, mindful of duty and his purpose. “I am tormented by my longing for a son and find no joy.
+
+### Explanation
+
+The king tells the priests what lies behind his public undertaking, the personal grief of being childless.
+
+## 1.410
+
+### Meaning
+
+“I have made up my mind to offer a horse sacrifice for a son. I wish, therefore, to carry out the rite of the horse sacrifice.
+
+### Explanation
+
+The name *hayamedha* joins *haya*, horse, with *medha*, sacrifice.
+
+## 1.411
+
+### Meaning
+
+“Through the power of the sage’s son I shall have my wishes fulfilled.” “Excellent!” said the Brahmins in approval of those words
+
+### Explanation
+
+Dasharatha now declares his confidence in the power of Rishyasringa, the son of Vibhandaka.
+
+## 1.412
+
+### Meaning
+
+that fell from the king’s lips. All of them, with Vasishtha at their head and Rishyasringa leading the way, replied to the king,
+
+### Explanation
+
+The verse gives prominence to both the priest of the royal house and the priest brought from Anga.
+
+## 1.413
+
+### Meaning
+
+“Have the materials gathered for you and let the horse be released. Have the sacrificial ground prepared on the northern bank of the Sarayu.
+
+### Explanation
+
+The assembled priests confirm the instructions Rishyasringa has already given the king.
+
+## 1.414
+
+### Meaning
+
+“Since this righteous resolve to obtain sons has come to you, you will certainly have four sons of boundless valour.”
+
+### Explanation
+
+The priests repeat both the number of sons and the quality Sanatkumara foretold for them.
+
+## 1.415
+
+### Meaning
+
+The king was glad to hear what the twice-born men had said. Joyfully he addressed these auspicious words to his ministers.
+
+### Explanation
+
+The business of preparing for the sacrifice now passes from the priests to the ministers.
+
+## 1.416
+
+### Meaning
+
+“At my teachers’ direction, gather the materials for me without delay. Release the horse with competent men to guard it and a teacher of the rites to accompany it.
+
+### Explanation
+
+The horse goes out under the care of both guards and an instructor in ritual.
+
+## 1.417
+
+### Meaning
+
+“Prepare the sacrificial ground on the northern bank of the Sarayu. Let the rites to avert harm go forward in full, as the ritual manuals and the rules prescribe.
+
+### Explanation
+
+These protective observances are called *shantis*. The next verses explain what the king fears.
+
+## 1.418
+
+### Meaning
+
+“Any king could perform this sacrifice if no grave mistake were made in this greatest of rites.
+
+### Explanation
+
+The condition is crucial. Even with the resources of a king, a mistake can cost the performer his life.
+
+## 1.419
+
+### Meaning
+
+“For these learned Brahma-rakshasas seek out a flaw. The man who performs a sacrifice in which the prescribed procedure is lacking perishes at once.
+
+### Explanation
+
+Knowledge of the rules allows the Brahma-rakshasas to detect a lapse in their observance.
+
+## 1.420
+
+### Meaning
+
+“See to the arrangements, then, so that the sacrifice is duly completed. You are skilled in the tasks that must be done here.”
+
+### Explanation
+
+Dasharatha appeals to the ministers’ practical competence after warning them of the stakes.
+
+## 1.421
+
+### Meaning
+
+“So be it,” said all the ministers, assenting to the words of the foremost of kings. They did as commanded.
+
+### Explanation
+
+The ministers accept responsibility for carrying out the king’s instructions.
+
+## 1.422
+
+### Meaning
+
+Then the Brahmins praised that best of kings, who knew dharma. With his leave they all went back the way they had come.
+
+### Explanation
+
+The priests depart after witnessing the king give his orders.
+
+## 1.423
+
+### Meaning
+
+When those Brahmins had gone, the wise lord of men dismissed the ministers and entered his own residence.
+
+### Explanation
+
+The king returns to his quarters at the close of the meeting. The next sarga opens a year later.
+
+## 1.424
+
+### Meaning
+
+Spring came round again and a full year had passed. The mighty king went to offer the horse sacrifice for the sake of offspring.
+
+### Explanation
+
+The year that began with the release of the horse has run its course.
+
+## 1.425
+
+### Meaning
+
+He greeted Vasishtha, paid him the honours due to him and spoke humbly to that eminent Brahmin about his desire for offspring.
+
+### Explanation
+
+The king approaches his family priest to entrust him with the direction of the work.
+
+## 1.426
+
+### Meaning
+
+“Brahmin, foremost of sages, have the sacrifice performed for me as prescribed. Arrange for every part of it to proceed without obstruction.
+
+### Explanation
+
+The *angas* are the individual parts of the sacrifice. A difficulty in any one of them can affect the whole rite.
+
+## 1.427
+
+### Meaning
+
+“You are my affectionate friend and my greatest teacher. You yourself must bear the burden of the sacrifice we have undertaken.”
+
+### Explanation
+
+Dasharatha appeals both to a personal bond of affection and to Vasishtha’s authority as his teacher.
+
+## 1.428
+
+### Meaning
+
+“So be it,” that foremost Brahmin answered the king. “I shall do everything you have proposed.”
+
+### Explanation
+
+Vasishtha accepts the charge. His first task is to gather the people whose skills the sacrifice will require.
+
+## 1.429
+
+### Meaning
+
+Then he addressed elderly Brahmins well versed in sacrificial rites, men experienced in architecture, elders of exemplary conduct,
+
+### Explanation
+
+The list of those Vasishtha summons begins with ritual and building, the two kinds of knowledge needed to lay out the ground.
+
+## 1.430
+
+### Meaning
+
+overseers of works, craftsmen, carpenters, diggers, men skilled in calculation, artisans, actors and dancers,
+
+### Explanation
+
+Performers join the builders and those who calculate the measurements. The king is preparing for a large gathering of guests.
+
+## 1.431
+
+### Meaning
+
+and upright men of wide learning who knew the sacred treatises. “By the king’s command, gentlemen, set about the work of the sacrifice.
+
+### Explanation
+
+The long list ends with those who can bring their knowledge of the texts to bear on the preparations.
+
+## 1.432
+
+### Meaning
+
+“Have many thousands of bricks brought quickly. Build temporary quarters for the king, furnished with every convenience.
+
+### Explanation
+
+The *upakaryas* are lodgings for the king during his stay at the sacrificial ground.
+
+## 1.433
+
+### Meaning
+
+“Build fine, sturdy lodgings for the Brahmins by the hundred. Supply them generously with delicacies, meals and drinks.
+
+### Explanation
+
+The orders cover what the guests will eat and drink as well as where they will stay.
+
+## 1.434
+
+### Meaning
+
+“Provide spacious quarters for the townspeople too, and separate quarters for each of the kings coming from far away.
+
+### Explanation
+
+The visiting rulers are to have individual residences. The people of Ayodhya also need space at the site.
+
+## 1.435
+
+### Meaning
+
+“Build stables for horses and elephants, sleeping rooms and a large encampment for the soldiers. For visitors from other lands
+
+### Explanation
+
+The arrival of the kings brings the additional need to house their soldiers and animals.
+
+## 1.436
+
+### Meaning
+
+“provide lodgings with abundant food and everything they might desire. For the townspeople too, and for all the people, have the very best food ready.
+
+### Explanation
+
+The Sanskrit carries the description of the food into the next verse, along with directions for serving it.
+
+## 1.437
+
+### Meaning
+
+“Give them their food with due respect and never carelessly. See that people of every varna receive an honourable welcome.
+
+### Explanation
+
+The instruction extends to all the varnas and specifies the manner in which the hosts must offer food.
+
+## 1.438
+
+### Meaning
+
+“No one is to be treated with contempt, even under the influence of desire or anger. As for the men occupied with the sacrificial work and the craftsmen,
+
+### Explanation
+
+Vasishtha turns from the treatment of guests to the treatment of the people doing the work.
+
+## 1.439
+
+### Meaning
+
+“take particular care to honour them too, each in due order. Let them all receive gifts of goods and food.
+
+### Explanation
+
+The working men and craftsmen have a place in the distribution of gifts.
+
+## 1.440
+
+### Meaning
+
+“Carry out your tasks gladly, gentlemen, and arrange everything so well that nothing is left out.”
+
+### Explanation
+
+Vasishtha expects the same willing disposition from the organisers that he asks of those who serve the guests.
+
+## 1.441
+
+### Meaning
+
+They all came together and told Vasishtha, “Everything is in good order, just as you wish. Nothing is lacking.
+
+### Explanation
+
+The overseers and workers give their assurance together.
+
+## 1.442
+
+### Meaning
+
+“We shall do as we have been told and leave nothing undone.” Then Vasishtha called Sumantra and said,
+
+### Explanation
+
+The task Vasishtha now gives Sumantra is to invite the guests for whom the quarters are being prepared.
+
+## 1.443
+
+### Meaning
+
+“Invite the righteous kings of the earth, and invite Brahmins, Kshatriyas, Vaishyas and Shudras by the thousand.
+
+### Explanation
+
+The invitation names all four varnas, as the instructions on hospitality had required.
+
+## 1.444
+
+### Meaning
+
+“Show due honour to people in every land and bring them here. As for the valiant and truthful Janaka, lord of Mithila,
+
+### Explanation
+
+Janaka is the first of the kings Vasishtha singles out for a personal invitation.
+
+## 1.445
+
+### Meaning
+
+“go yourself to bring that illustrious man here with every honour. I know of the old tie between our houses and so I mention him to you first.
+
+### Explanation
+
+Vasishtha gives an existing relationship as the reason for Janaka’s precedence. The verse leaves the precise tie unspecified.
+
+## 1.446
+
+### Meaning
+
+“Go in person also to bring the lord of Kashi, a friendly man who always speaks kindly, a man of excellent conduct who looks like a god.
+
+### Explanation
+
+The description of the king of Kashi stresses his warmth towards others and his way of speaking.
+
+## 1.447
+
+### Meaning
+
+“Bring here the aged and deeply righteous king of Kekaya, father-in-law of that lion among kings, and bring his son with him.
+
+### Explanation
+
+The king of Kekaya is Dasharatha’s father-in-law through Kaikeyi.
+
+## 1.448
+
+### Meaning
+
+“Pay every honour to Romapada, the great archer who rules Anga, the friend of that lion among kings. Bring him here with his son.
+
+### Explanation
+
+Romapada had welcomed Dasharatha in Anga. The king of Ayodhya can now receive him in turn.
+
+## 1.449
+
+### Meaning
+
+“Likewise bring Bhanumant, king of Kosala, with due honour, and the valiant lord of Magadha, versed in all the treatises,
+
+### Explanation
+
+The verse names Bhanumant as king of Kosala even though the narrative also locates Dasharatha’s capital in Kosala.
+
+## 1.450
+
+### Meaning
+
+“that most generous of men, who knows what is fitting. Treat him with every honour. Take the king’s command and summon the foremost rulers of the east and the kings of Sindhu, Sauvira and Saurashtra.
+
+### Explanation
+
+The description in the opening line completes the portrait of the king of Magadha. The invitations then extend to whole regions.
+
+## 1.451
+
+### Meaning
+
+“Bring all the kings of the south as well. Whatever other kings on the face of the earth are our friends,
+
+### Explanation
+
+Friendship with Dasharatha is sufficient reason to invite kings whose lands Vasishtha has left unnamed.
+
+## 1.452
+
+### Meaning
+
+“bring them at once with their followers and kinsmen. Send distinguished messengers to bring these kings at the royal command.”
+
+### Explanation
+
+Sumantra is to visit some of the rulers himself and entrust other invitations to messengers of high standing.
+
+## 1.453
+
+### Meaning
+
+Hearing Vasishtha’s words, Sumantra at once appointed worthy men to bring the kings there.
+
+### Explanation
+
+The choice of messengers rests with Sumantra, who knows which kings he must approach himself.
+
+## 1.454
+
+### Meaning
+
+Then wise and righteous Sumantra himself set out in haste to bring the others, as the sage had directed.
+
+### Explanation
+
+The minister’s own journey fulfils Vasishtha’s directions concerning Janaka and the other personal guests.
+
+## 1.455
+
+### Meaning
+
+All the overseers reported to the great sage Vasishtha everything they had made ready for the sacrifice.
+
+### Explanation
+
+The narrative returns to the site of the sacrifice while the invitations are being delivered.
+
+## 1.456
+
+### Meaning
+
+The sage, that foremost of Brahmins, was pleased. He told them all, “Give nothing to anyone with contempt or even with indifference.
+
+### Explanation
+
+The rule applies to every recipient and to every gift entrusted to the overseers.
+
+## 1.457
+
+### Meaning
+
+“A gift made with contempt would destroy the giver. Of that there is no doubt.” After some days and nights the kings arrived,
+
+### Explanation
+
+The warning about the fate of a contemptuous giver concludes Vasishtha’s instructions just before the guests arrive.
+
+## 1.458
+
+### Meaning
+
+bearing many jewels for King Dasharatha. Then Vasishtha, greatly pleased, addressed the king.
+
+### Explanation
+
+The visiting rulers bring gifts of their own to the host of the sacrifice.
+
+## 1.459
+
+### Meaning
+
+“Tiger among men, the kings have come at your command. I have welcomed them all, best of kings, each according to his due.
+
+### Explanation
+
+Vasishtha has personally seen to the reception of the rulers summoned by Sumantra.
+
+## 1.460
+
+### Meaning
+
+“Attentive men have done all the work required for the sacrifice. Let Your Majesty now set out to offer it. The sacrificial enclosure is close by.
+
+### Explanation
+
+With the guests received and the site prepared, the king can leave the palace.
+
+## 1.461
+
+### Meaning
+
+“Come and see it, O king, supplied on every side with all one could wish for, as if a mere thought had called it into being.”
+
+### Explanation
+
+After an account of all the labour involved, Vasishtha compares the finished enclosure to the work of a single thought.
+
+## 1.462
+
+### Meaning
+
+At the word of both Vasishtha and Rishyasringa the lord of the earth set out on a day when the moon was in an auspicious lunar mansion.
+
+### Explanation
+
+A *nakshatra* is one of the divisions of the moon’s path used in choosing a favourable time.
+
+## 1.463
+
+### Meaning
+
+Then all the foremost Brahmins, headed by Vasishtha, placed Rishyasringa in the lead and began the work of the sacrifice.
+
+### Explanation
+
+Vasishtha heads the assembled priests and gives Rishyasringa the leading place in the performance.
+
+## 1.464
+
+### Meaning
+
+They all entered the sacrificial enclosure in the manner prescribed by the sacred texts. The illustrious king underwent consecration together with his wives.
+
+### Explanation
+
+The *diksha* admits the king and his wives to the discipline they must observe during the sacrifice.
+
+## 1.465
+
+### Meaning
+
+Now that the year was complete and the horse had returned, the king’s sacrifice began on the northern bank of the Sarayu.
+
+### Explanation
+
+The return of the horse marks the end of its year away and the beginning of the ceremonies at the river.
+
+## 1.466
+
+### Meaning
+
+With Rishyasringa in the lead, the foremost of the twice-born performed the rites of the Ashvamedha, the great horse sacrifice of that noble king.
+
+### Explanation
+
+The name *ashvamedha* uses *ashva* for horse, where the earlier name *hayamedha* used *haya*.
+
+## 1.467
+
+### Meaning
+
+The officiants, masters of the Vedas, carry out the rites according to rule. They make their rounds in the prescribed order, following the sacred texts.
+
+### Explanation
+
+The rules govern the priests’ movements within the enclosure as well as the offerings they make.
+
+## 1.468
+
+### Meaning
+
+The Brahmins performed the Pravargya and the Upasad as the texts direct. They duly carried out every additional rite prescribed there.
+
+### Explanation
+
+Pravargya and Upasad are the names of preparatory observances. The account next turns to the pressing of Soma.
+
+## 1.469
+
+### Meaning
+
+After paying homage, all those foremost sages gladly performed the prescribed rites beginning with the morning pressing.
+
+### Explanation
+
+A *savana* is a pressing of Soma. The account follows the sequence of three pressings in a day.
+
+## 1.470
+
+### Meaning
+
+The portion for Indra was duly given and pure King Soma was pressed. The midday pressing began in its turn.
+
+### Explanation
+
+The title “king” here belongs to Soma, the god present in the juice the priests press.
+
+## 1.471
+
+### Meaning
+
+Those eminent Brahmins consulted the sacred texts and likewise performed the third pressing for that great king.
+
+### Explanation
+
+The third pressing completes the series begun in the morning and continued at midday.
+
+## 1.472
+
+### Meaning
+
+With Rishyasringa at their head, they invoked Indra and the other foremost gods with mantras, giving each syllable its proper sound.
+
+### Explanation
+
+The reference to *shiksha* concerns training in the pronunciation of the syllables of the Veda.
+
+## 1.473
+
+### Meaning
+
+Having summoned the dwellers in heaven with sweet, gentle chants and invocations in sacred verses, the priests gave each god the proper share of the offering.
+
+### Explanation
+
+The singers address the gods individually and the priests apportion the offerings accordingly.
+
+## 1.474
+
+### Meaning
+
+No offering was left unmade there, nor was a single slip to be seen. They performed everything with the sacred formulas, ensuring the safety of the rite.
+
+### Explanation
+
+The narrator takes up the danger that worried Dasharatha and declares the performance free of faults.
+
+## 1.475
+
+### Meaning
+
+In those days no one was seen exhausted or hungry. There was no unlearned Brahmin and none with fewer than a hundred attendants.
+
+### Explanation
+
+The size of each Brahmin’s following is another measure of the scale of the gathering.
+
+## 1.476
+
+### Meaning
+
+The Brahmins ate day after day. Those under a patron’s protection ate, the ascetics ate and the wandering renunciants ate too.
+
+### Explanation
+
+The wording here is *nathavantah*, people who have a protector. The repeated verb gives each group its own place at the feast.
+
+## 1.477
+
+### Meaning
+
+The old and the sick ate, as did women and children. They ate continually and seemed never to have had enough.
+
+### Explanation
+
+The repeated calls to serve more in the next verse answer the appetite of the guests.
+
+## 1.478
+
+### Meaning
+
+“Give them food! Give them food! And clothes of every kind!” At this urging the attendants gave again and again.
+
+### Explanation
+
+The cry to the servers shows that the distribution includes garments as well as meals.
+
+## 1.479
+
+### Meaning
+
+Day after day one could see many heaps of food there, high as mountains, all cooked in the proper way.
+
+### Explanation
+
+The food prepared each day is described in the same terms of abundance as the gifts to the priests.
+
+## 1.480
+
+### Meaning
+
+Men and companies of women who had come from many lands were well supplied with food and drink at that noble king’s sacrifice.
+
+### Explanation
+
+The guests for whom Vasishtha had ordered provisions have come from beyond the kingdom.
+
+## 1.481
+
+### Meaning
+
+The foremost Brahmins praised the delicious food prepared according to rule. “Ah, we have had our fill! Blessings on you!” the descendant of Raghu heard them say.
+
+### Explanation
+
+The guests voice their satisfaction directly, and their thanks take the form of a blessing.
+
+## 1.482
+
+### Meaning
+
+Finely dressed men served the Brahmins. Others, wearing earrings set with well-polished gems, stood in attendance on them.
+
+### Explanation
+
+One group brings the food while another waits upon the guests.
+
+## 1.483
+
+### Meaning
+
+Between rites, the learned Brahmins, eloquent and composed, put forward argument after argument, each eager to defeat the others in debate.
+
+### Explanation
+
+The word *hetu* is a reason advanced in support of a claim. The pauses in the ritual give the men time to test one another’s reasoning.
+
+## 1.484
+
+### Meaning
+
+Day after day those skilled Brahmins performed all the rites on the sacrificial ground as the sacred texts directed them.
+
+### Explanation
+
+The debates occupy the intervals. The ordered work of the sacrifice continues each day.
+
+## 1.485
+
+### Meaning
+
+Every member of the king’s assembly knew the six limbs of the Veda, kept vows and possessed wide learning. Every Brahmin was skilled in debate.
+
+### Explanation
+
+A *sadasya* is a member of the sacrificial assembly. The verse brings together the learning and conduct expected of its members.
+
+## 1.486
+
+### Meaning
+
+When the time came to raise the sacrificial posts, there were six of bilva wood, as many of khadira to stand with the bilva posts, and another six of parna wood.
+
+### Explanation
+
+The first three kinds of timber supply eighteen of the twenty-one posts. A sacrificial post is called a *yupa*.
+
+## 1.487
+
+### Meaning
+
+One of shleshmataka wood was prescribed, and two of deodar. It was laid down that these two should each measure the span of outstretched arms around the trunk.
+
+### Explanation
+
+The single shleshmataka post and the pair of deodar posts bring the number to twenty-one.
+
+## 1.488
+
+### Meaning
+
+Men versed in the sacred texts and expert in sacrifice had all these posts made. They were adorned with gold to lend splendour to the sacrifice.
+
+### Explanation
+
+The specialists commission the posts. The gold is added to the different kinds of wood already specified.
+
+## 1.489
+
+### Meaning
+
+The twenty-one sacrificial posts stood twenty-one cubits high. Twenty-one cloths adorned them, one for each post.
+
+### Explanation
+
+The *aratni* is a measure of length based on the forearm. The same number governs the posts, their height and their coverings.
+
+## 1.490
+
+### Meaning
+
+All were set in place according to rule, solid and well wrought by the craftsmen. Every one had eight edges and a smooth finish.
+
+### Explanation
+
+The posts are cut to the same eight-sided form despite the differences in timber.
+
+## 1.491
+
+### Meaning
+
+Draped in cloth and honoured with flowers and perfumes, they shone like the radiant Seven Seers in the sky.
+
+### Explanation
+
+The Seven Seers are a group of stars. The comparison concerns the brilliance of the decorated posts.
+
+## 1.492
+
+### Meaning
+
+The bricks too were made according to rule and to the prescribed dimensions. Brahmins skilled in construction built up the fire altar there.
+
+### Explanation
+
+The many thousands of bricks requested during the preparations now have a place in the construction of the altar.
+
+## 1.493
+
+### Meaning
+
+The skilled Brahmins built up the altar for that lion among kings in the shape of Garuda with wings of gold, threefold and made up of eighteen parts.
+
+### Explanation
+
+The eagle Garuda supplies the outline of the altar. The verse gives both a threefold division and a total of eighteen without naming the parts.
+
+## 1.494
+
+### Meaning
+
+The sacrificial animals were assigned there, each to its own deity, including the serpents and birds specified in the sacred texts.
+
+### Explanation
+
+The allocation of the animals follows the deity for whom each is intended.
+
+## 1.495
+
+### Meaning
+
+The horse was there at the place of slaughter, and there were creatures that live in water as well. The sages assigned them all according to the sacred texts.
+
+### Explanation
+
+The term *shamitra* denotes the place where the sacrificial animal is killed.
+
+## 1.496
+
+### Meaning
+
+Three hundred animals were bound to the sacrificial posts there, along with the finest jewel among King Dasharatha’s horses.
+
+### Explanation
+
+The king’s horse is singled out from the other animals bound at the posts.
+
+## 1.497
+
+### Meaning
+
+Kausalya attended to the horse on every side. Then, with the greatest joy, she cut it up with three knives.
+
+### Explanation
+
+Kausalya herself wields the knives. The verb *vishashasa* describes the cutting of the sacrificial victim.
+
+## 1.498
+
+### Meaning
+
+With her mind composed, Kausalya spent one night beside the swift horse, eager to fulfil her religious duty.
+
+### Explanation
+
+The poem calls the horse *patatrin*, “winged one,” an image of its speed. Kausalya’s night beside it is part of her duty in the sacrifice.
+
+## 1.499
+
+### Meaning
+
+The Hotri, the Adhvaryu and the Udgatri took the favoured wife and the other wife by the hand and joined them with the chief queen and the neglected wife.
+
+### Explanation
+
+The Sanskrit names the royal wives by their standing in the household. The wording leaves the role of the last woman, called only “the other,” uncertain.
+
+## 1.500
+
+### Meaning
+
+An accomplished officiating priest, master of his senses, removed the fatty membrane of the horse and had it cooked according to the sacred texts.
+
+### Explanation
+
+The *vapa* is the layer of fat covering the abdominal organs. It is set apart for a distinct offering.
+
+## 1.501
+
+### Meaning
+
+At the appointed time and in the prescribed manner the king breathed in the scent of the smoke from the fat, driving away his own sin.
+
+### Explanation
+
+This act of purification belongs to the king who commissioned the sacrifice.
+
+## 1.502
+
+### Meaning
+
+The Brahmins, all sixteen officiating priests together, cast every limb of the horse into the fire according to the rule.
+
+### Explanation
+
+The sixteen priests take part together in offering the limbs after the separate treatment of the fat.
+
+## 1.503
+
+### Meaning
+
+In other sacrifices the offering is prepared on branches of the plaksha tree. For the horse sacrifice a piece of cane is prescribed.
+
+### Explanation
+
+The verse distinguishes the material used to support the offering in this rite from the wood used in other sacrifices.
+
+## 1.504
+
+### Meaning
+
+According to the Kalpa Sutra the Brahmins reckon the horse sacrifice as a rite of three days. Its first day is assigned to the Chatushtoma.
+
+### Explanation
+
+The count of three days concerns the central rites of the sacrifice. The earlier narrative has already accounted for a year of preparations.
+
+## 1.505
+
+### Meaning
+
+The second is reckoned as the Ukthya and the next as the Atiratra. Many other prescribed rites were performed there in accordance with the sacred texts.
+
+### Explanation
+
+The name *Atiratra* indicates a rite extending through the night.
+
+## 1.506
+
+### Meaning
+
+The Jyotishtoma and Ayus were performed, as were two Atiratras, the Abhijit, the Vishvajit and the great Aptoryama sacrifice.
+
+### Explanation
+
+The poem names the additional sacrifices without describing their individual procedures.
+
+## 1.507
+
+### Meaning
+
+The king who made his family prosper gave the eastern quarter to the Hotri, the western to the Adhvaryu and the southern to the Brahman priest,
+
+### Explanation
+
+The priests receive their fees in the form of the regions under the king’s rule. The fourth region follows in the next verse.
+
+## 1.508
+
+### Meaning
+
+and the northern to the Udgatri. This was the fee laid down for the great horse sacrifice ordained long ago by the Self-born.
+
+### Explanation
+
+The Self-born is Brahma. The four directions together account for the whole of the king’s domain.
+
+## 1.509
+
+### Meaning
+
+When he had duly completed the rite, that best of men, the king who made his line prosper, gave the land to the officiating priests.
+
+### Explanation
+
+The account gathers the four separate grants into the single gift of the earth.
+
+## 1.510
+
+### Meaning
+
+Having given it, the illustrious delight of the Ikshvakus rejoiced. All the priests addressed the king, now free from sin.
+
+### Explanation
+
+The priests must answer the king’s offer of territory. Their response turns on the duty that comes with possession of the earth.
+
+## 1.511
+
+### Meaning
+
+“Your Majesty alone is fit to protect the whole earth. We have no use for land, for we lack the ability to govern it.
+
+### Explanation
+
+The priests give protection of the land as the reason it should remain with the king.
+
+## 1.512
+
+### Meaning
+
+“Lord of the earth, we devote ourselves constantly to sacred recitation. Let Your Majesty give us something here in exchange.
+
+### Explanation
+
+The word *nishkraya* denotes something paid to redeem a gift. The priests propose that Dasharatha recover his land by giving other wealth.
+
+## 1.513
+
+### Meaning
+
+“Give us precious stones, gold, cattle or whatever else you have ready, best of men. We have no use for the earth.”
+
+### Explanation
+
+The priests name movable wealth that they can accept without assuming responsibility for the kingdom.
+
+## 1.514
+
+### Meaning
+
+When the Brahmins who had mastered the Vedas spoke to him in this way, the king gave them a million cattle,
+
+### Explanation
+
+The Sanskrit counts ten groups of a hundred thousand cattle.
+
+## 1.515
+
+### Meaning
+
+ten crores of gold and four times as much silver. Then all the officiating priests together handed over the wealth
+
+### Explanation
+
+One crore is ten million. The verse gives the quantities of the two metals in the ratio of one to four.
+
+## 1.516
+
+### Meaning
+
+to the sage Rishyasringa and wise Vasishtha. Then those eminent Brahmins divided it according to rule.
+
+### Explanation
+
+The priests entrust the division of the gifts to the two men who led the sacrifice.
+
+## 1.517
+
+### Meaning
+
+All were thoroughly pleased and voiced their delight. Then the king, giving his full attention to the Brahmins attending the sacrifice,
+
+### Explanation
+
+The account turns from the officiating priests to a further group present at the rites, called *prasarpakas*.
+
+## 1.518
+
+### Meaning
+
+gave them a crore in gold from Jambunada. Then, for a poor Brahmin, he took a fine ornament from his hand.
+
+### Explanation
+
+The Sanskrit calls the gold *jambunada*. The account moves from an enormous collective gift to a personal one.
+
+## 1.519
+
+### Meaning
+
+The delight of Raghu’s line gave it to this man who had asked him for alms. Then, when the twice-born had been duly satisfied, the king, devoted to them,
+
+### Explanation
+
+The petitioner is known only by his need and his request. The king gives him an ornament he has at hand.
+
+## 1.520
+
+### Meaning
+
+bowed before them, his senses overwhelmed with joy. Then the Brahmins pronounced many blessings upon him,
+
+### Explanation
+
+Dasharatha’s final gesture towards the recipients of the gifts is an act of reverence.
+
+## 1.521
+
+### Meaning
+
+that generous hero among men who lay prostrate on the earth. The king was delighted to have accomplished the unsurpassed sacrifice
+
+### Explanation
+
+The description of Dasharatha lying on the ground completes the account of his bow to the Brahmins.
+
+## 1.522
+
+### Meaning
+
+that takes away sin, leads to heaven and is difficult even for the best of kings to accomplish. Then King Dasharatha said to Rishyasringa,
+
+### Explanation
+
+The praise of the horse sacrifice names its benefits. Dasharatha still has a particular request to put to his priest.
+
+## 1.523
+
+### Meaning
+
+“You who keep your vows, bring about the increase of my family.” “So be it,” the foremost Brahmin told the king. “You will have four sons, O king, who will uphold your line.”
+
+### Explanation
+
+Rishyasringa answers the king’s personal appeal with the same promise of four sons made before the sacrifice began.
+
+## 1.524
+
+### Meaning
+
+Hearing those sweet words, the great king bowed reverently to him. Filled with the utmost joy, he addressed Rishyasringa once more.
+
+### Explanation
+
+The sarga closes with the king about to speak again to the sage whose promise he has just heard.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–10. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Bala Kanda, sargas 1–14. The English translation follows the Devanagari text in this reader.
 2. [Sanskrit Wikisource, रामायणम्, बालकाण्डम्, सर्गः १](https://sa.wikisource.org/wiki/रामायणम्/बालकाण्डम्/सर्गः_१). Parallel Sanskrit text for the first sarga.

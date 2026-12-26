@@ -3,12 +3,11 @@ title: "Mahabharata — Sauti in the Forest of Naimisha"
 excerpt: "The sages ask a traveller where he has been. His reply takes them from a king’s snake sacrifice to the battlefield of the Kurus and back to the first light of creation."
 scriptureChapterFor: mahabharata
 chapter: 1
-publishedThroughVerse: 200
 tags: [Scriptures, Mahabharata, Adi Parva, Vyasa]
 textSourceHash: f4b4ebf54b443693bb899bbfaa4d29e6c598720639211a2531aae3a8c50b5b22
 ---
 
-This opening portion of the Adi Parva covers 1.1.1–1.1.200. At Shaunaka’s twelve-year sacrifice, the storyteller Ugrashravas, called Sauti, explains how he heard the Mahabharata from Vaishampayana. When the sages ask for that very telling, Sauti begins with what Vyasa saw in meditation. He tells how Vyasa fathered three sons in the Kuru line, composed their history and asked how he could teach it to his disciples. Brahma tells him to call on Ganesha to write the poem down. Sauti then traces the rivalry between the two branches of the Kuru family and gives Dhritarashtra’s account of the moments when he lost hope of victory. [1]
+The opening chapter of the Adi Parva covers 1.1.1–1.1.300. At Shaunaka’s twelve-year sacrifice, the storyteller Ugrashravas, called Sauti, explains how he heard the Mahabharata from Vaishampayana. When the sages ask for that very telling, Sauti begins with what Vyasa saw in meditation. He tells how Vyasa fathered three sons in the Kuru line, composed their history and asked how he could teach it to his disciples. Brahma tells him to call on Ganesha to write the poem down. Sauti then traces the rivalry between the two branches of the Kuru family and gives Dhritarashtra’s account of the moments when he lost hope of victory. Sanjaya speaks to the bereaved king of the power of Time. Sauti closes the chapter with the rewards of hearing the Bharata and the story of how it received its name. [1]
 
 ## 1.1.1
 
@@ -2010,6 +2009,1006 @@ The phrase ‘when I heard’ is understood here from the preceding verses. Kesh
 
 The two names Vasudeva and Keshava refer to Krishna. Pritha, the mother of the Pandavas, meets Krishna as his mission to the Kurus ends.
 
+## 1.1.201
+
+### Meaning
+
+“‘When I heard that Vasudeva was their counsellor and that Bhishma, son of Shantanu, and the son of Bharadvaja had pronounced blessings upon them, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The son of Bharadvaja is Drona. Dhritarashtra counts among the Pandavas’ advantages the blessings of two elders who fight on his own side.
+
+## 1.1.202
+
+### Meaning
+
+“‘When Karna told Bhishma, “I shall not fight while you are fighting,” and left the army and withdrew, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Karna makes his absence last as long as Bhishma remains in battle. The king cannot deploy both men together.
+
+## 1.1.203
+
+### Meaning
+
+“‘When I heard that Vasudeva and Arjuna had come together with the bow Gandiva of immeasurable power, three forces of terrible strength, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Dhritarashtra counts the bow itself as the third member of the company.
+
+## 1.1.204
+
+### Meaning
+
+“‘When I heard that as Arjuna sank down on the seat of his chariot, overcome by dejection, Krishna showed him the worlds within his body, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The word for dejection is damaged in this copy. The line brings together Arjuna’s collapse and the vision of Krishna’s universal form described in the Bhagavad Gita.
+
+## 1.1.205
+
+### Meaning
+
+“‘When I heard that Bhishma, scourge of his enemies, was cutting down ten thousand chariots in battle and yet no one of renown among the Pandavas was being killed, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The epithet of Bhishma appears to be missing a syllable in this copy. The measure of his success changes in the middle of the verse. A great number of chariots fall while the men the king most fears survive.
+
+## 1.1.206
+
+### Meaning
+
+“‘When I heard that the righteous son of the river goddess had himself arranged the manner of his death in battle and the delighted sons of Pandu had carried it out, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Bhishma is the son of Ganga. The word ‘himself’ gives him the initiative in deciding how his opponents can bring him down.
+
+## 1.1.207
+
+### Meaning
+
+“‘When I heard that the son of Pritha had placed Shikhandin in front of him and struck down the supremely brave Bhishma, whom no one could assail in battle, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The son of Pritha is Arjuna. The order in which Shikhandin and Arjuna stand is the means by which they overcome Bhishma.
+
+## 1.1.208
+
+### Meaning
+
+“‘When I heard that after reducing the Somakas to a handful of survivors, the aged hero Bhishma lay on a bed of arrows, brought low by shafts with many-coloured flights, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The Somakas belong to the Panchala forces. The arrows that strike Bhishma become the bed on which he lies.
+
+## 1.1.209
+
+### Meaning
+
+“‘When I heard that as the son of Shantanu lay there and asked for water, Arjuna pierced the ground and quenched Bhishma’s thirst, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Bhishma asks for a drink while lying on the arrows. Arjuna, who brought him down, now draws water from the earth for him.
+
+## 1.1.210
+
+### Meaning
+
+“‘When I heard that Venus and the sun had come together in a conjunction favouring victory for the sons of Kunti, while wild beasts kept terrifying our men, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The king reads a sign in the sky for the Pandavas and a sign on the ground for his own army.
+
+## 1.1.211
+
+### Meaning
+
+“‘When Drona, a master of many ways of fighting, displayed every sort of skill with weapons in battle yet failed to strike down the foremost Pandavas, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+As in his account of Bhishma, the king judges his commander by the fate of the leading men on the other side.
+
+## 1.1.212
+
+### Meaning
+
+“‘When I heard that Arjuna had killed our great chariot warriors, the Samshaptakas, who had taken their stand to put an end to him, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The Samshaptakas are warriors bound together by an oath. Arjuna kills the men who have sworn to kill him.
+
+## 1.1.213
+
+### Meaning
+
+“‘When I heard that Subhadra’s heroic son had broken through alone and entered a formation that no one else could pierce, guarded by the son of Bharadvaja with weapon in hand, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Subhadra’s son is Abhimanyu. The defender of the formation is his father’s teacher Drona.
+
+## 1.1.214
+
+### Meaning
+
+“‘When all the great chariot warriors, unable to overcome the son of Pritha, surrounded young Abhimanyu, killed him and showed their delight, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The contrast is between the many men needed to kill the boy and their inability to defeat his father Arjuna.
+
+## 1.1.215
+
+### Meaning
+
+“‘When I heard the foolish sons of Dhritarashtra shouting for joy after killing Abhimanyu, and heard what Arjuna said in anger about the king of Sindhu, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Dhritarashtra speaks of his sons by their family name. The king of Sindhu is Jayadratha, the man against whom Arjuna makes his vow.
+
+## 1.1.216
+
+### Meaning
+
+“‘When I heard that Arjuna had sworn to kill the king of Sindhu and had made good his pledge in the midst of his enemies, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The pledge is called true once Arjuna has carried it through. The king stresses where he accomplished it, surrounded by the opposing army.
+
+## 1.1.217
+
+### Meaning
+
+“‘When I heard that Vasudeva unyoked Dhananjaya’s exhausted horses, gave them water and, once they had recovered, yoked them again and drove on, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Dhananjaya is Arjuna. The account pauses over what Krishna, his charioteer, did to keep the horses going.
+
+## 1.1.218
+
+### Meaning
+
+“‘When I heard that while his horses could go no farther Arjuna, son of Pandu, stood on the platform of his chariot and held off every warrior, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The king gives Arjuna’s part in the incident just described. He holds the enemy back while the team is unable to move.
+
+## 1.1.219
+
+### Meaning
+
+“‘When I heard that Yuyudhana of the Vrishni line had crushed Drona’s army, formidable with its troops of elephants, and reached the place where Krishna and Arjuna stood, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Yuyudhana is Satyaki. Drona’s elephants could not keep him from joining the two men farther into the enemy’s lines.
+
+## 1.1.220
+
+### Meaning
+
+“‘When I heard that Karna had met the hero Bhima and spared his life after taunting him and prodding him with the tip of his bow, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Dhritarashtra sees danger even in a victory for his side. The humiliated Bhima is still alive.
+
+## 1.1.221
+
+### Meaning
+
+“‘When Drona, Kritavarman, Kripa, Karna, Drona’s son and the brave king of Madra let the king of Sindhu be killed, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The verb here is unusual. The line appears to name six warriors who failed to save Jayadratha. The account returns to the fulfilment of Arjuna’s vow.
+
+## 1.1.222
+
+### Meaning
+
+“‘When I heard that Madhava had diverted the divine spear given by the king of the gods against the fearsome Rakshasa Ghatotkacha, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Madhava is Krishna and the giver of the spear is Indra. Whom the spear was meant to kill becomes clear in the next verse.
+
+## 1.1.223
+
+### Meaning
+
+“‘When I heard that in his battle with Ghatotkacha, Karna, the charioteer’s son, had hurled the spear that was to have killed the archer who could shoot with either hand, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The name *Savyasachin* identifies Arjuna by his skill with either hand. Karna has used against Ghatotkacha the weapon he had kept for Arjuna.
+
+## 1.1.224
+
+### Meaning
+
+“‘When I heard that Dhrishtadyumna had transgressed dharma and slaughtered the teacher Drona as he sat alone on his chariot, resolved to die, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The condemnation belongs to Dhritarashtra’s account of Drona’s death. He singles out the teacher’s state of mind when Dhrishtadyumna killed him.
+
+## 1.1.225
+
+### Meaning
+
+“‘When I heard that Madri’s son Nakula had fought Drona’s son on equal terms in a chariot duel, wheeling in circles in full view of all, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The circular movements belong to the manoeuvring of the two chariots. Nakula proves a match for Ashvatthama before the onlookers.
+
+## 1.1.226
+
+### Meaning
+
+“‘When, after Drona was killed, his son unleashed the divine weapon of Narayana and still failed to put an end to these Pandavas, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The father’s death and the son’s use of the weapon are linked. Even that weapon fails to achieve what the king expects of it.
+
+## 1.1.227
+
+### Meaning
+
+“‘When I heard that Bhimasena had drunk the blood of his brother Duhshasana in battle and no one had restrained him, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The word *bhratri*, brother, extends here to a cousin. Bhima and Duhshasana are sons of the brothers Pandu and Dhritarashtra.
+
+## 1.1.228
+
+### Meaning
+
+“‘When I heard that the son of Pritha had killed the supremely brave Karna, unassailable in battle, in that conflict between brothers whose secret the gods kept, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Karna and Arjuna share a mother, Kunti. The king calls their kinship a secret of the gods.
+
+## 1.1.229
+
+### Meaning
+
+“‘When I heard that Yudhishthira, the king of dharma, had overcome Drona’s valiant son, Duhshasana and the fierce Kritavarman, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The verb here means overcoming an opponent. Duhshasana’s death at Bhima’s hands has already been recounted.
+
+## 1.1.230
+
+### Meaning
+
+“‘When I heard, charioteer, that the king of dharma had slain the brave king of Madra in battle, the man who always vied with Krishna in war, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The king of Madra is Shalya. The comparison with Krishna sets the measure of the opponent Yudhishthira defeats.
+
+## 1.1.231
+
+### Meaning
+
+“‘When I heard that Sahadeva, son of Pandu, had killed in battle the wicked son of Subala, whose strength was deceit and who was at the root of the quarrel over dice, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The son of Subala is Shakuni. The reference to the dice brings his death back to his part in planning the game.
+
+## 1.1.232
+
+### Meaning
+
+“‘When I heard that Duryodhana, deprived of his chariot and broken in strength, had gone to a lake, stilled its waters and lain down alone, exhausted, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The act of holding the water still allows Duryodhana to take shelter in the lake after losing his means of fighting from a chariot.
+
+## 1.1.233
+
+### Meaning
+
+“‘When I heard that the Pandavas had gone with Vasudeva to the lake and stood there provoking my son, who could never bear an insult, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The challengers know what will bring Duryodhana out of his refuge. The king has already described his son’s inability to endure mockery.
+
+## 1.1.234
+
+### Meaning
+
+“‘When I heard that as my son circled through intricate manoeuvres in the mace fight he had been struck down unfairly through Vasudeva’s stratagem, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Dhritarashtra praises Duryodhana’s skill with the mace. He calls the blow that brought him down unfair and attributes the plan to Krishna.
+
+## 1.1.235
+
+### Meaning
+
+“‘When I heard that Drona’s son and his companions had killed the Panchalas and Draupadi’s sons in their sleep, committing a loathsome and dishonourable deed, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The dead belong to the opposing side. The king condemns the men who killed them while they slept.
+
+## 1.1.236
+
+### Meaning
+
+“‘When I heard that pursued by Bhimasena, Ashvatthama in his anger had unleashed the supreme weapon of the reed, with which he killed the child in the womb, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The name *Aishika* refers to a reed. The following verses identify the child’s mother and tell of Krishna’s pledge.
+
+## 1.1.237
+
+### Meaning
+
+“‘When I heard that Arjuna, saying “May all be well,” had stilled the Brahmashiras weapon with a weapon of his own and that Ashvatthama had surrendered his precious jewel, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+The verse pairs Arjuna’s words of blessing with his use of a weapon to quiet another weapon.
+
+## 1.1.238
+
+### Meaning
+
+“‘When I heard Hari pledge, “I shall bring the child back to life,” as Drona’s son struck down the child in the womb of Virata’s daughter with his great weapons, then, Sanjaya, I lost hope of victory.
+
+### Explanation
+
+Hari is Krishna. Virata’s daughter is Uttara, the woman Arjuna accepted as his son’s bride at 1.1.194.
+
+## 1.1.239
+
+### Meaning
+
+“‘Dvaipayana and Keshava in turn pronounced curses on the son of Drona. Now that I know all this, charioteer, I suffer for my lack of judgement, bereft of sons and grandsons.
+
+### Explanation
+
+The expression translated ‘in turn’ is damaged. The king’s long refrain gives way here to a lament for his own losses.
+
+## 1.1.240
+
+### Meaning
+
+“‘Gandhari is to be pitied. She has lost her sons and grandsons, her daughter-in-law, her fathers and her brothers. The sons of Pandu have accomplished a difficult task. They have won back their kingdom with no rival left.
+
+### Explanation
+
+The Sanskrit uses the plural ‘fathers’, which can include men of the father’s generation. The absence of rivals for the Pandavas means the loss of an entire family for Gandhari.
+
+## 1.1.241
+
+### Meaning
+
+“‘Alas! I hear that ten men remain from the battle, three of ours and seven of the Pandavas’ party. Eighteen akshauhinis were struck down in that terrible battle of the Kshatriyas.
+
+### Explanation
+
+The king gives the number of fallen army divisions as ‘twenty less two’. The ten are the surviving combatants in his reckoning.
+
+## 1.1.242
+
+### Meaning
+
+“‘How vast the darkness is! Bewilderment seems to take possession of me. I cannot collect my senses, charioteer. My mind seems to reel.’”
+
+### Explanation
+
+The king who claimed wisdom for his eyes at 1.1.170 now describes the loss of his power to understand.
+
+## 1.1.243
+
+### Meaning
+
+Sauti said, “After saying this, Dhritarashtra lamented at length in his grief and fell unconscious. When he came to himself again, he spoke to Sanjaya.”
+
+### Explanation
+
+The break in Dhritarashtra’s speech allows Sauti to describe the king’s collapse and recovery.
+
+## 1.1.244
+
+### Meaning
+
+Dhritarashtra said, “Sanjaya, now that things have come to this, I want to give up my life without delay. I see not the slightest gain in staying alive.”
+
+### Explanation
+
+The king’s question about the value of life follows his count of the few men who survived the battle.
+
+## 1.1.245
+
+### Meaning
+
+Sauti said, “The king spoke in his misery, lamenting, breathing heavily like an elephant and losing consciousness again and again.
+
+### Explanation
+
+The comparison with the elephant conveys the sound and force of the king’s sighs.
+
+## 1.1.246
+
+### Meaning
+
+“To him the wise son of Gavalgana spoke these words of great import. Sanjaya said, ‘King, you have heard of men of great enterprise and strength,
+
+### Explanation
+
+Gavalgana’s son is Sanjaya. He begins his reply by appealing to the king’s own knowledge of the past.
+
+## 1.1.247
+
+### Meaning
+
+“‘from the lips of Dvaipayana and the wise Narada. In great royal houses rich in virtues
+
+### Explanation
+
+The two seers have told Dhritarashtra the histories from which Sanjaya now draws his examples.
+
+## 1.1.248
+
+### Meaning
+
+“‘these men were born, skilled in divine weapons and equal in radiance to Shakra. They conquered the earth in accordance with dharma and offered sacrifices with fitting gifts to the priests.
+
+### Explanation
+
+The word *dakshina* denotes the payment made to those who officiate at a sacrifice.
+
+## 1.1.249
+
+### Meaning
+
+“‘They won fame in this world and then came under the power of Time. You have heard of the hero Shaibya, a great chariot warrior, and of Srinjaya, foremost of victors,
+
+### Explanation
+
+Time has its way even with men who conquered the earth. Sanjaya begins to name the men whose histories illustrate this claim.
+
+## 1.1.250
+
+### Meaning
+
+“‘of Bahlika, Damana, the ruler of Chedi, Sharyati and unconquered Nala,
+
+### Explanation
+
+The Sanskrit alternates personal names with titles derived from the countries kings ruled. *Chaidya* designates the man of Chedi.
+
+## 1.1.251
+
+### Meaning
+
+“‘of Vishvamitra, destroyer of enemies, mighty Ambarisha, Marutta, Manu, Ikshvaku, Gaya and Bharata,
+
+### Explanation
+
+The name Bharata recalls the ancestor whose name the two sides in the war share.
+
+## 1.1.252
+
+### Meaning
+
+“‘of Rama, son of Dasharatha, Shashabindu, Bhagiratha, the greatly blessed Kritavirya and Janamejaya,
+
+### Explanation
+
+The name of Rama’s father distinguishes him from the other men called Rama in the epic.
+
+## 1.1.253
+
+### Meaning
+
+“‘and of Yayati of auspicious deeds, for whom the gods themselves performed sacrifice. In his day this earth bore the marks of shrines and sacrificial posts and abounded in pressings of Soma.
+
+### Explanation
+
+The posts left standing are visible signs of the sacrifices. The word *savana* refers to a pressing of Soma for the rite.
+
+## 1.1.254
+
+### Meaning
+
+“‘Long ago Narada, seer of the gods, recounted the lives of twenty-four kings to Shvaitya when grief for his son tormented him.
+
+### Explanation
+
+Sanjaya gives the traditional count as twenty-four. In this short list several words can serve either as names or as descriptions of the men named. Narada’s listener, like Dhritarashtra, had lost a son.
+
+## 1.1.255
+
+### Meaning
+
+“‘Other kings, stronger still, passed away before them. Great warriors in their chariots, men of noble spirit endowed with every virtue,
+
+### Explanation
+
+The comparison reaches back to rulers who died even before the kings of Narada’s account.
+
+## 1.1.256
+
+### Meaning
+
+“‘they were Puru, Kuru, Yadu, Shura, Vishvagashva of great splendour, Anuha, Yuvanashva, Kakutstha and valiant Raghu,
+
+### Explanation
+
+The names of Kuru and Yadu recall the ancestral lines named near the beginning of the chapter.
+
+## 1.1.257
+
+### Meaning
+
+“‘Vijaya, Vitihotra, Anga, Bhava, Shveta, Brihadguru, Ushinara, Shataratha, Kanka, Duliduha and Druma,
+
+### Explanation
+
+The name after Vitihotra is damaged in this transcription. Anga is a possible reading.
+
+## 1.1.258
+
+### Meaning
+
+“‘Dambhodbhava, another Vena, Sagara, Sankriti, Nimi, Ajeya, Parashu, Pundra, Shambhu and the blameless Devavridha,
+
+### Explanation
+
+The word *anagha* means ‘without sin’. It is taken here as praise of Devavridha, though it can also stand as a name.
+
+## 1.1.259
+
+### Meaning
+
+“‘Devahvaya, Supratima, Supratika, Brihadratha, a man of great enterprise and self-command, Sukratu and Nala of Nishadha,
+
+### Explanation
+
+The country named here identifies this Nala as the king of Nishadha. The words describing enterprise and self-command could also be read as names.
+
+## 1.1.260
+
+### Meaning
+
+“‘Satyavrata, Shantabhaya, Sumitra, the lord Subala, Janujangha, Anaranya and Arka, dear to his servants and pure in his vows,
+
+### Explanation
+
+The closing words praise a ruler for his relations with his servants and his observance of vows. They too admit a reading as names.
+
+## 1.1.261
+
+### Meaning
+
+“‘Balabandhu, Niramarda, Ketushringa, Brihadbala, Dhrishtaketu, Brihatketu, Diptaketu and Niramaya,
+
+### Explanation
+
+Several names share the element *ketu*, a banner or distinguishing sign. It appears at the beginning of one name and at the end of three others.
+
+## 1.1.262
+
+### Meaning
+
+“‘Avikshit, Chapala, Dhurta, Kritabandhu, Dridheshudhi, Pratyanga, worthy of remembrance in the great Puranas, and Shruti, slayer of foes.
+
+### Explanation
+
+The list closes with a reference to the ancient accounts in which the memory of kings survives.
+
+## 1.1.263
+
+### Meaning
+
+“‘Of these kings and others we hear by the hundred and the thousand. Hundreds more are named, and the reckoning runs even to padmas.
+
+### Explanation
+
+A *padma* is a very large unit of number. Sanjaya has named only a handful of the kings remembered in tradition.
+
+## 1.1.264
+
+### Meaning
+
+“‘Wise and mighty kings, greater than your sons, left behind their vast enjoyments and met their end.
+
+### Explanation
+
+The comparison at the end of the Sanskrit line is grammatically irregular. Sanjaya appears to set the greatness of the dead kings against that of Dhritarashtra’s sons.
+
+## 1.1.265
+
+### Meaning
+
+“‘Their godlike deeds, their valour and generosity, their greatness and faith, their truthfulness, purity, compassion and uprightness
+
+### Explanation
+
+The list moves from feats of arms and gifts of wealth to the qualities by which these men governed their conduct.
+
+## 1.1.266
+
+### Meaning
+
+“‘are celebrated in the world by learned men and the finest poets of old. Even those kings, endowed with every blessing and virtue, met their end.
+
+### Explanation
+
+The verses distinguish the continued telling of their deeds from the end that came to the men themselves.
+
+## 1.1.267
+
+### Meaning
+
+“‘Your sons were wicked, consumed by anger, greedy and given to misconduct. You ought not to mourn them.
+
+### Explanation
+
+Sanjaya applies his examples directly to the king’s sons. Men he judges far superior to them also died.
+
+## 1.1.268
+
+### Meaning
+
+“‘You are learned, intelligent and discerning, esteemed by wise men. Descendant of Bharata, those whose understanding follows the teachings of the treatises do not fall into confusion.
+
+### Explanation
+
+Sanjaya repeats almost word for word the praise Dhritarashtra addressed to him at 1.1.164. He asks the king to live up to that same judgement.
+
+## 1.1.269
+
+### Meaning
+
+“‘King, you know both how to restrain and how to show favour. In protecting your sons you ought not to have indulged them without limit.
+
+### Explanation
+
+Sanjaya names two powers of a ruler and points to the one the father exercised to excess.
+
+## 1.1.270
+
+### Meaning
+
+“‘Yet this was bound to happen as it did. You ought not to grieve over it. Who can turn back fate by human effort?
+
+### Explanation
+
+Having reproached the father for his indulgence, Sanjaya asks him to recognise a limit to what any man can change.
+
+## 1.1.271
+
+### Meaning
+
+“‘No one goes beyond the path the Ordainer has laid down. Everything has its root in Time, being and nonbeing, happiness and unhappiness.
+
+### Explanation
+
+The word *kala* gives Time the power to determine both a creature’s existence and what it experiences.
+
+## 1.1.272
+
+### Meaning
+
+“‘Time creates beings. Time draws creatures back into itself. And Time in turn brings to rest the very Time that destroys creatures.
+
+### Explanation
+
+The power to destroy creatures is itself subject to Time. The name recurs four times in the Sanskrit.
+
+## 1.1.273
+
+### Meaning
+
+“‘Time changes all conditions in the world, good and bad. Time gathers all creatures in and sends them forth again.
+
+### Explanation
+
+The movement from gathering in to sending forth recalls the account of the recurring ages earlier in the chapter.
+
+## 1.1.274
+
+### Meaning
+
+“‘Time keeps watch when others sleep. Time is hard to escape. Time moves unhindered and impartial among all beings.
+
+### Explanation
+
+The word translated ‘unhindered’ has an uncertain reading. The closing word *sama* says that Time treats all beings alike.
+
+## 1.1.275
+
+### Meaning
+
+“‘Understand that Time has formed all things past and future and all that now exists. You ought not to lose your senses.’”
+
+### Explanation
+
+Sanjaya ends with the same word for awareness, *samjna*, that the king used when he felt himself losing consciousness at 1.1.242.
+
+## 1.1.276
+
+### Meaning
+
+Sauti said, “In this way the charioteer Sanjaya, son of Gavalgana, consoled King Dhritarashtra, who was stricken with grief for his sons, and restored his composure.
+
+### Explanation
+
+Sauti resumes the account after Sanjaya’s appeal to the king.
+
+## 1.1.277
+
+### Meaning
+
+“When Dhritarashtra heard him, that wisest of men took hold of his courage again, thinking, ‘It was destiny that brought this about.’
+
+### Explanation
+
+The king takes up the thought Sanjaya introduced at 1.1.270, that what happened was bound to happen.
+
+## 1.1.278
+
+### Meaning
+
+“Out of compassion for the worlds and for their welfare, Krishna Dvaipayana, foremost of sages, spoke the sacred secret teaching here.
+
+### Explanation
+
+The word *upanishad* designates the teaching the seer has conveyed in this account.
+
+## 1.1.279
+
+### Meaning
+
+“Learned men and the finest poets tell in ancient lore how sacred it is to study the Bharata. A person of faith who recites even a quarter of a verse is cleansed of all sins without exception.
+
+### Explanation
+
+A *pada* is one of the four parts of a verse. The promise extends even to someone who recites so small a portion in faith.
+
+## 1.1.280
+
+### Meaning
+
+“Here the gods and divine seers are celebrated, and the stainless Brahmin seers of good deeds, the Yakshas and the great serpents.
+
+### Explanation
+
+The word for ‘of good deeds’ appears to have lost a letter in the transcription. The list gives some of the beings whose deeds a listener hears recounted.
+
+## 1.1.281
+
+### Meaning
+
+“Here too the eternal Lord Vasudeva is praised. He is truth and the order of things. He purifies and is himself holy.
+
+### Explanation
+
+The Sanskrit places *satya*, truth, beside *rita*, the order by which the world holds together.
+
+## 1.1.282
+
+### Meaning
+
+“He is the everlasting supreme Brahman, the steady, eternal light whose divine deeds the wise recount.
+
+### Explanation
+
+The name Vasudeva from the preceding verse remains the subject. The supreme Brahman is identified with the one whose acts the story tells.
+
+## 1.1.283
+
+### Meaning
+
+“From him proceeds the universe, nonbeing, being and both together, the continuance of life and its activity, birth, death and birth again.
+
+### Explanation
+
+The pairing of being and nonbeing echoes the description of the first light of creation at 1.1.44.
+
+## 1.1.284
+
+### Meaning
+
+“Where the teaching of the Self is heard, concerning the qualities of the five elements and what is higher, beginning with the unmanifest, he alone is the one whose praises are sung.
+
+### Explanation
+
+The wording is compressed. The passage joins the account of the elements to the teaching about the unmanifest, and both to the praise of Vasudeva.
+
+## 1.1.285
+
+### Meaning
+
+“The liberated, endowed with the strength that comes from the discipline of meditation, meditate on him continually. They see him dwelling in the self as one sees a reflection in a mirror.
+
+### Explanation
+
+The mirror illustrates how the one on whom they meditate becomes visible within them.
+
+## 1.1.286
+
+### Meaning
+
+“A person of faith who is always disciplined, always devoted to dharma and intent on this chapter is freed from sin.
+
+### Explanation
+
+The promise concerns the chapter itself. The next verse identifies it by its title.
+
+## 1.1.287
+
+### Meaning
+
+“A believer who listens regularly from the beginning to this chapter giving the contents of the Bharata does not lose heart in adversity.
+
+### Explanation
+
+The *Anukramanika* is the introductory account that sets out the subjects of the work in order.
+
+## 1.1.288
+
+### Meaning
+
+“By reciting a little of this outline under one’s breath at both twilights, one may at once be freed of whatever wrongdoing has accumulated by day and by night.
+
+### Explanation
+
+The two twilights are dawn and dusk. The word *japa* denotes a quiet recitation that one can perform at each of those times.
+
+## 1.1.289
+
+### Meaning
+
+“This is the very body of the Bharata, truth and the nectar of immortality. As fresh butter comes from curds, as the Brahmin stands among two-footed creatures,
+
+### Explanation
+
+The praise of the opening chapter leads into a series of comparisons. The first concerns what one extracts by churning curds, the second the rank the text assigns to the Brahmin.
+
+## 1.1.290
+
+### Meaning
+
+“as the Aranyaka comes from the Vedas and nectar from herbs, as the ocean is foremost among bodies of water and the cow foremost among four-footed creatures,
+
+### Explanation
+
+An Aranyaka is a Vedic forest text. The comparisons alternate between something drawn from a larger whole and something accorded first place among its kind.
+
+## 1.1.291
+
+### Meaning
+
+“so, it is said, the Bharata stands among histories. If anyone recites even a quarter of a verse of this work for Brahmins at a rite for the ancestors,
+
+### Explanation
+
+The comparison reaches its subject, the Bharata among the accounts of the past. The verse then names the *shraddha*, an offering made for the ancestors.
+
+## 1.1.292
+
+### Meaning
+
+“an inexhaustible supply of food and drink reaches that person’s ancestors. One should enlarge one’s understanding of the Veda through history and the Puranas.
+
+### Explanation
+
+The ancestors receive the benefit of the recitation. The second line turns to what the person studying the Veda gains by hearing the ancient narratives.
+
+## 1.1.293
+
+### Meaning
+
+“The Veda fears a man of little learning, thinking, ‘This man will misrepresent me.’ A learned person who recites this Veda of Krishna for others attains his aim.
+
+### Explanation
+
+The Veda speaks in its own defence. The ‘Veda of Krishna’ here is the work of Krishna Dvaipayana, the Bharata.
+
+## 1.1.294
+
+### Meaning
+
+“He will surely cast off even such sin as the killing of a child in the womb. Whoever in a state of purity recites this chapter on each sacred occasion,
+
+### Explanation
+
+The first line continues the promise to the reciter. The repeated word *parvan* in the second line marks the recurrence of the appointed times.
+
+## 1.1.295
+
+### Meaning
+
+“has, in my judgement, studied the entire Bharata. Whoever regularly listens in faith to this work of the seer
+
+### Explanation
+
+Sauti gives the recitation of the opening chapter the value of studying the whole work. He then extends the promise to the listener.
+
+## 1.1.296
+
+### Meaning
+
+“will attain long life, fame and heaven. The four Vedas were set on one side and this Bharata on the other.
+
+### Explanation
+
+The last line names the two sides of a balance. The next verse tells who performed the weighing.
+
+## 1.1.297
+
+### Meaning
+
+“Long ago, they say, all the gods assembled and weighed them in a balance. When the Bharata outweighed the four Vedas with all their secret teachings,
+
+### Explanation
+
+The inclusion of the secret teachings makes clear what was placed on the Vedic side of the balance.
+
+## 1.1.298
+
+### Meaning
+
+“from that time on it came to be called the Mahabharata in this world. For when weighed, it surpassed the Vedas in both greatness and weight.
+
+### Explanation
+
+The word *gurutva* carries the senses of physical weight and importance. The comparison of the books turns on both senses.
+
+## 1.1.299
+
+### Meaning
+
+“Its greatness and the weight it carries give it the name Mahabharata. Whoever knows this explanation of its name is released from all sins.
+
+### Explanation
+
+The verse draws together *mahattva*, greatness, and *bharavattva*, possession of weight, to explain the title through the story of the balance.
+
+## 1.1.300
+
+### Meaning
+
+“Austerity is no stain. Study is no stain. Observance of the Vedic rule proper to one’s nature is no stain. Taking wealth by force is no stain. Those very acts, when corrupted by the intention behind them, are a stain.”
+
+### Explanation
+
+The word *kalka*, a stain or blemish, occurs five times. The striking fourth example, forcible seizure of wealth, stands alongside the three religious practices in the Sanskrit. The final line locates the stain in the disposition with which one acts.
+
 ## Sources
 
-1. [Sanskrit Wikisource contributors, Mahabharata, Adi Parva, chapter 1, Sanskrit text and notes](https://sa.wikisource.org/w/index.php?oldid=414756). Original English translation and notes for passages 1.1.1–1.1.200 of this reader, adapted from the Sanskrit under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+1. [Sanskrit Wikisource contributors, Mahabharata, Adi Parva, chapter 1, Sanskrit text and notes](https://sa.wikisource.org/w/index.php?oldid=414756). Original English translation and notes for passages 1.1.1–1.1.300 of this reader, adapted from the Sanskrit under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).

@@ -23,7 +23,8 @@ describe('Scripture Reminders', () => {
     const excerpts = {'valmiki-ramayana':524, 'mahabharata':300, 'rigveda-samhita':517, 'panchatantra':19, 'raghuvamsa':95, 'ramcharitmanas':4};
     const books = ['bhagavad-gita','amritabindupanishad','bhikshukopanishat','ishavasya-upanishad',
       'kalisantaranopanishat','mahavakyopanishat','mandukya-upanishad','pindopanishat',
-      'pranavopanishat','skanda-upanishad',...Object.keys(excerpts)];
+      'pranavopanishat','skanda-upanishad','aitareya-upanishad','katha-upanishad',
+      'kena-upanishad','mundaka-upanishad','prashna-upanishad',...Object.keys(excerpts)];
     for (const slug of books) {
       const {chapters} = require('../content/scriptures/'+slug+'.json');
       const glosses = require('../scripture-reminders/glosses/'+slug+'.json');

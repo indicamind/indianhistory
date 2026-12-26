@@ -51,11 +51,11 @@ The hymn opens by locating the *Ekākṣara* within the subtle yogic-ritual phys
 
 ### Meaning
 
-In the universe, the paths of the seer-poets are submerged; O Jātavedas (knower of all that is born), you are the lord of the world. Unborn in the beginning, He is the golden seed (*Hiraṇyaretas*); through sacrifices you alone are the one ancient sovereign Lord. (2)
+In the universe, the paths of the seer-poets are submerged; O Jātavedas (knower of all that is born), you are the lord of the world. Unborn in the beginning, he bears the golden seed (*Hiraṇyaretas*); through sacrifices you alone are the one ancient sovereign Lord. (2)
 
 ### Explanation
 
-*Jātavedas* ("knower of all beings" / sacred fire) and *Hiraṇyaretas* ("golden seed") link the Vedic sacrificial fire to the primordial unmanifest source prior to creation.
+The first line addresses Jātavedas, the fire that knows what has been born. The wording of *nimagnapadavīḥ* is difficult. The rendering takes it as an image of the seers’ paths sinking out of sight.
 
 ## 1.5
 
@@ -65,17 +65,17 @@ You are *prāṇa*, the source of generation, the womb of the world; by your sin
 
 ### Explanation
 
-Drawing on *Puruṣasūkta* imagery (*ekapada* / *pādo'sya viśvā bhūtāni*), the verse portrays the *Ekākṣara* as both cosmic matrix (*yoni*) and the mysterious *Kumāra* (Kārttikeya/Agni) bearing the unfailing bow within his own source.
+The title *Kumāra* means “boy.” The phrase *viśikhaḥ sudhanvā* is difficult. The translation takes *viśikha* in the sense “without arrows,” though it can itself mean an arrow. The next verse describes the drawing of an arrow.
 
 ## 1.6
 
 ### Meaning
 
-Stretching out an arrow of the color of the rising sun, you shine within the expanse of space as Hiraṇyagarbha. By your radiance was the swift Tārkṣya fashioned in the sky; you indeed are Kumāra, you are Ariṣṭanemi. (4)
+Stretching out an arrow of the color of the rising sun, you shine within the expanse of space as Hiraṇyagarbha. By your radiance was the noble Tārkṣya fashioned in the sky; you indeed are Kumāra, you are Ariṣṭanemi. (4)
 
 ### Explanation
 
-The solar *Hiraṇyagarbha* imagery continues: the radiant arrow and swift *Tārkṣya* (solar eagle) and *Ariṣṭanemi* ("whose wheel-rim is unharmed") evoke Vedic sun-chariot symbolism.
+The first line pictures a drawn arrow the colour of the rising sun. The rendering takes the last part of the irregular *sutārkṣyastavaṃ* as *tvam*, “you,” in parallel with the addresses that follow.
 
 ## 1.7
 
@@ -105,7 +105,7 @@ From your mouth issue the *Ṛg* verses and the *Yajus* formulas, the *Sāman* c
 
 ### Explanation
 
-Echoing *Puruṣasūkta* and *Muṇḍaka Upaniṣad* cosmology, the three Vedas, cosmic regions, gods, and even Daitya hosts emerge from and are sustained by this single divine mouth.
+The verse names verses, formulas and chants in succession. The sequence after *samrāṭ* is difficult. The reading above takes *vasu* as a divine name before *antarikṣam*, the space between earth and heaven.
 
 ## 1.10
 
@@ -115,7 +115,7 @@ This very God, moving in the sky, fashioned [all]; obstructing darkness, he pres
 
 ### Explanation
 
-Like spokes/rays radiating from the solar hub (*aṃśunābhi*), the golden light of the *Ekākṣara* illuminates cosmic space and dispels primeval darkness (*tamas*).
+The words after *cakre*, “fashioned,” have no clear construction in this copy. The rendering of the god’s rule over others and his arrest of darkness is tentative. The second line pictures a radiant hub in the sky.
 
 ## 1.11
 
@@ -125,7 +125,7 @@ He is the all-knower, protector of the world; by those [powers] the beings of cr
 
 ### Explanation
 
-The weaving metaphor (*prota* and *ota*, warp and woof, familiar from *Bṛhadāraṇyaka Upaniṣad* 3.8) depicts the *Ekākṣara* as the underlying fabric of the cosmos and of Vedic prosody.
+The paired words *protā* and *otā* evoke threads running across and along a fabric. What *tābhiḥ*, “by those,” refers to is unclear. The final *vigarbhaḥ* is difficult and the reference to an embryo is tentative.
 
 ## 1.12
 
@@ -135,7 +135,7 @@ Even through the *Sāman* chants, spotless in consciousness and arms—you alone
 
 ### Explanation
 
-Liturgical praise in the *adhvara* (Vedic sacrifice) across all three priestly functions (*Sāman*, *Yajus*, *Kratu*) converges upon the golden *Puruṣa*.
+The first words, especially *cidanto* and the reference to two arms, are obscure. The second line clearly identifies the one addressed with the one praised at the sacrifice. The last three instruments of praise are chants, formulas and rites.
 
 ## 1.13
 
@@ -155,7 +155,7 @@ You are Mitra, Suparṇa, Moon, Indra, Rudra, Tvaṣṭṛ, Viṣṇu, Savitṛ,
 
 ### Explanation
 
-Extending the non-dual identification of Vedic deities, the verse highlights Viṣṇu as cosmic protector (*trāsi*) and universal container of manifestation.
+The last line has *daityān*, an accusative. It could include the Daityas among those protected. Taking them as the danger from which other beings need protection is uncertain.
 
 ## 1.15
 

@@ -82,11 +82,11 @@ The first candidate (*jīva*) fails because the transmigrating individual soul h
 
 ### Meaning
 
-Then if one says the body (*deha*) is the Brāhmaṇa—that is not so. Because human bodies from a *Cāṇḍāla* onward are alike composed of the five elements, because aging, death, virtue, and vice are observed equally in all, because there is no rule that a Brāhmaṇa is white-hued, a Kṣatriya red, a Vaiśya yellow, and a Śūdra black, and because sons and others who cremate a father's body would incur the sin of killing a Brāhmaṇa (*brahmahatyā*)—therefore the body is not the Brāhmaṇa. (4)
+Then if one says the body (*deha*) is the Brāhmaṇa—that is not so. Because human bodies down to and including Caṇḍālas are alike composed of the five elements, because aging, death, virtue, and vice are observed equally in all, because there is no rule that a Brāhmaṇa is white-hued, a Kṣatriya red, a Vaiśya yellow, and a Śūdra black, and because sons and others who cremate a father's body would incur the sin of killing a Brāhmaṇa (*brahmahatyā*)—therefore the body is not the Brāhmaṇa. (4)
 
 ### Explanation
 
-The physical body fails on four empirical and Dharmic grounds: uniform five-element (*pañcabhautika*) composition, shared mortality and moral capacity, absence of any literal color-to-*varṇa* rule, and the *reductio ad absurdum* that cremating a deceased Brāhmaṇa father's corpse would constitute Brāhmaṇa-murder.
+The text tests four claims about the body. Everyone has a body made of the same elements. People share ageing, death and the capacity for good and evil. Complexion follows no fixed rule of *varṇa*. Finally, if the corpse itself were the Brahmin, a son cremating his father would incur the guilt of killing a Brahmin.
 
 ## 1.8
 
@@ -136,7 +136,7 @@ Then who indeed is called a Brāhmaṇa? Whoever, having directly realized—as 
 
 ### Explanation
 
-Having eliminated all six external or relativistic criteria, the Upaniṣad delivers its positive Advaita definition: a Brāhmaṇa (*brahma-jña*) is one who directly perceives the non-dual *Saccidānanda Ātman* beyond the six human afflictions (*ṣaḍ-ūrmi*: hunger, thirst, grief, delusion, aging, death) and six biological changes (*ṣaḍ-bhāva*: birth, existence, growth, transformation, decay, death) and embodies complete ethical purity.
+The question changes from a list of possible qualifications to a description of a person. The fruit in the palm illustrates the immediacy of knowing the Self. The passage then describes how such a person lives. The long compounds have a few irregular readings. The rendering takes *ādhāraśeṣabhūta* to refer to the support and inner ruler of all beings, and *antaryahiś* to mean “within and without.”
 
 ## 1.13
 
@@ -182,7 +182,7 @@ This devotional colophon (*arpaṇa*) reflects a Mādhva/Dvaita-tradition manusc
 
 ### Meaning
 
-*Vajrasūcī.
+Vajrasūcī, the Diamond Needle.
 
 ### Explanation
 

@@ -75,7 +75,7 @@ When the mind, having cast off attachment to sense-objects and been completely r
 
 ### Explanation
 
-Withdrawal of the mind into the *hṛdaya* (spiritual heart) culminates not in unconscious stupor, but in *ātmano bhāva*—resting as the Self itself, the highest state (*paramaṃ padam*).
+The first compound has *niṣaya* here. The preceding lines about the objects of the senses and the parallel *nirastaviṣayāsaṅgam* at Tripurātāpinī 1.25 support reading *viṣaya*. The two texts differ on what follows. Here the mind reaches the state of the Self.
 
 ## 1.7
 
@@ -85,27 +85,27 @@ Only so long should [the mind] be restrained until it reaches dissolution in the
 
 ### Explanation
 
-Contemplative restraint (*nirodha*) serves only to quiet mental agitation until it subsides into the heart-Self (*hṛdi gataṃ kṣayam*); beyond this direct realization, scholastic debate (*nyāya*) and verbose elaboration (*vistara*) are secondary.
+The copy reads *yāvaddhṛti*. The last verse places the mind in the heart. The parallel at Tripurātāpinī 1.26 has *yāvad* followed by *hṛdigatam*, supporting the reading “until it subsides in the heart.”
 
 ## 1.8
 
 ### Meaning
 
-Neither thinkable nor unthinkable, neither to be thought nor merely thought—free from all partiality (*pakṣapātavinirmukta*), one then attains Brahman. (6)
+It cannot be thought, yet it is not beyond thought. One should not think of it, yet one must contemplate it. Once free of attachment to either side, one attains Brahman. (6)
 
 ### Explanation
 
-Brahman lies outside all binary intellectual framing—neither an object of conceptual thought (*cintya*) nor a mere blank negation (*acintya*)—and is realized only when partisan mental constructs (*pakṣapāta*) fall away.
+The word *cintya* can mean both “thinkable” and “to be contemplated.” The last line asks the practitioner to give up taking sides in this dispute.
 
 ## 1.9
 
 ### Meaning
 
-Through the voiced sound (*svara*) one should unite in yoga, and one should contemplate the soundless (*asvara*) Supreme; through experience of the soundless, non-existence is not held to be existence [or: being, not non-being, is attained]. (7)
+Through sound one should establish union. One should contemplate the soundless supreme. In soundless experience, what is meant is being, not absence. (7)
 
 ### Explanation
 
-In *praṇava* (*Oṃkāra*) meditation, articulated sound (*svara*) acts as a contemplative bridge to the silent, unvoiced Absolute (*asvara*). The concluding clause guards against nihilism: silent transcendence is fullness of reality, not sheer void (*abhāva*).
+The reading here is *nābhāvo bhāva iṣyate*. The contrast between *abhāva* and *bhāva* suggests that when sound ends, being remains. Compare the different wording at Tripurātāpinī 1.28.
 
 ## 1.10
 
@@ -115,17 +115,17 @@ That very [soundless reality] is the partless (*niṣkala*), non-conceptual (*ni
 
 ### Explanation
 
-This verse transitions explicitly from yogic absorption in *asvara* to Advaitic recognition: *tad brahmāham iti jñātvā* ("knowing 'I am that Brahman'").
+The phrase printed *tadabrahmāhamiti* is read as *tad brahmāham iti*, “I am that Brahman,” as in the parallel at Tripurātāpinī 1.29 and the closing words of 1.23 below.
 
 ## 1.11
 
 ### Meaning
 
-Free from conceptual distinctions, infinite, devoid of cause and illustration, immeasurable, and beginningless—knowing That, the wise person is liberated. (9)
+The wise person is freed on knowing that which has no distinctions or limits, admits of no proof by reason and example, is beyond measure and has no beginning. (9)
 
 ### Explanation
 
-Brahman cannot be proven through inferential grounds (*hetu*) or empirical examples (*dṛṣṭānta*, printed here as *hetudyāṣṭānta*), because it is infinite (*ananta*), unmeasured (*aprameya*), and without beginning (*anādi*).
+Tripurātāpinī 1.30 has *hetudṛṣṭānta* where this copy has *hetudyāṣṭānta*. A reason (*hetu*) and a supporting example (*dṛṣṭānta*) are elements of an inference.
 
 ## 1.12
 
@@ -165,7 +165,7 @@ Just as, when a jar containing space (*ghaṭasaṃvṛtam ākāśam*) is carrie
 
 ### Explanation
 
-Like space enclosed in a moving clay pot (*ghaṭākāśa*), the *jīva* does not actually travel from birth to birth; only the physical container is carried and transformed.
+The jar travels. The space it encloses stays where it is. The soul is compared to this space. The forms *nīyamāno* and *taddhāj* are difficult here. Compare *nīyamāne ghaṭe*, “when the jar is carried,” and *tathā jīvo*, “so the individual soul,” in Tripurātāpinī 1.34.
 
 ## 1.16
 
@@ -181,21 +181,21 @@ When clay vessels of different shapes break, the enclosed space is unharmed; lik
 
 ### Meaning
 
-Enveloped by the illusion of words (*śabdamāyā*), one indeed goes through darkness like a lotus-stalk [or in the sky]; when darkness is cleft, one beholds oneness alone as the One. (15)
+Veiled in the illusion of words, one cannot reach the open expanse through the darkness. When the darkness breaks, the one alone sees unity. (15)
 
 ### Explanation
 
-Conceptual proliferation and verbal illusion (*śabdamāyā*) sustain *tamas* (ignorance); once that veil is torn away, only undivided oneness (*ekatva*) shines forth.
+The word *naiva* emphatically denies that one reaches the goal. What *puṣkare* refers to is uncertain. It could also refer to a lotus. The second line reads *bhinno tamasi*. The parallel *bhinne tamasi* at Tripurātāpinī 1.36 supports “when the darkness breaks.”
 
 ## 1.18
 
 ### Meaning
 
-The imperishable word (*śabdākṣara*) is Supreme Brahman; when that is exhausted, what remains is the Imperishable (*akṣara*). The knower of That should meditate on that Imperishable if one desires the peace of one's Self. (16)
+The sounded syllable is supreme Brahman. When its sound dies away, something endures. Whoever knows this should meditate on that imperishable reality if he seeks peace within himself. (16)
 
 ### Explanation
 
-Distinguishing the sounded syllable (*śabdākṣara*) from the silent Imperishable (*akṣara*) beyond it, the verse points the contemplative to quietude (*śānti*) in the Self.
+The verse uses *akṣara* for both a syllable and what cannot perish. Here the syllable is called *param*, supreme. The parallel in Tripurātāpinī 1.37 instead reads *aparam*, lower.
 
 ## 1.19
 
@@ -205,7 +205,7 @@ Two kinds of knowledge are to be known: *śabdabrahman* (the Brahman of word/scr
 
 ### Explanation
 
-Distinguishing lower scriptural mastery (*śabdabrahman*) from higher non-dual realization (*paraṃ brahma*), the verse affirms that deep immersion in the sacred word prepares the seeker for what transcends words.
+The form *śabdabrahmāṇi* is taken in the sense of *śabdabrahmaṇi*, “in Brahman as word,” as at Tripurātāpinī 1.38. The versed student passes from the word to what it reveals.
 
 ## 1.20
 
@@ -215,7 +215,7 @@ Having studied the texts (*grantha*), the wise person devoted to knowledge and d
 
 ### Explanation
 
-Using the grain-and-chaff simile (*dhānyārthī*, printed here as *dhānyāryī*), the Upanishad reminds scholars that books are means, not ends; once direct realization is secured, verbal learning is left behind like straw.
+The parallel in Tripurātāpinī 1.39 has *dhānyārthī*, “one seeking grain,” for the difficult *dhānyāryī* here. Once the grain has been gathered, the straw can be left behind.
 
 ## 1.21
 

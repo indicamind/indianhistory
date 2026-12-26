@@ -12,6 +12,10 @@ The word columns count passages with original verse-specific meanings, passages 
 
 The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, Padma, Shiva, Vayu and Vishnudharmottara) currently supply chapter lists, headings and editorial notes. English and individual word meanings cover the 1,849 entries containing words. The Padma Purana also has 250 entries without Devanagari words. Add the Sanskrit chapter texts, check their numbering against these indexes, then translate and gloss each passage. Count those passages separately from the index entries.
 
+### Upaniṣad word meanings
+
+[Brahmabindu](../content/articles/brahmabindupanishad-chapter-01.md), Ekākṣara, Mantrika and Vajrasūcī now have individual meanings throughout. The fifth section of [Tripurātāpinī](../content/articles/tripuratapinyupanishat-chapter-01.md) has them at 1.21–1.43. Continue at 1.1. Compare its verses at 1.22–1.41 with Brahmabindu 1.3–1.23, allowing for changes in order and readings. The two texts differ on the sounded syllable at Tripurātāpinī 1.37 and Brahmabindu 1.18.
+
 ### Grammar and prosody
 
 - [Aṣṭādhyāyī](../content/articles/ashtadhyayi-chapter-01.md) Book 1 now gives individual translations of all 351 rules in its four pādas. The reader groups them into entries 1.2–1.5 after the fourteen sound lists in 1.1. [Book 2](../content/articles/ashtadhyayi-chapter-02.md) gives all 268 rules in entries 2.1–2.4. [Book 3](../content/articles/ashtadhyayi-chapter-03.md) gives all 631 rules in entries 3.1–3.4. [Book 4](../content/articles/ashtadhyayi-chapter-04.md) gives all 635 rules in entries 4.1–4.4. [Book 5](../content/articles/ashtadhyayi-chapter-05.md) gives all 555 rules in entries 5.1–5.4. [Book 6](../content/articles/ashtadhyayi-chapter-06.md) gives all 736 rules in entries 6.1–6.4. [Book 7](../content/articles/ashtadhyayi-chapter-07.md) gives all 438 rules in entries 7.1–7.4. [Book 8](../content/articles/ashtadhyayi-chapter-08.md) gives all 369 rules in entries 8.1–8.4. The closing word appears in 8.5. All 34 reader entries now have English translations and individual word meanings. Rules 3.1.13 and 3.1.14 share one source line, as do 8.1.67 and 8.1.68.
@@ -22,15 +26,15 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 **Mahābhārata** · [Sanskrit source in the repository](../content/scriptures/mahabharata.json) · [English translation](../content/articles/mahabharata-chapter-01.md) · [Source and numbering notes](../content/scriptures/README.md#mahabharata)
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
-- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.63.89. Read [chapters 1–63](/scriptures/mahabharata/1?lang=en) through [the lineage of Pūru](/scriptures/mahabharata/63?lang=en).
-- [ ] **Resume at 1.64.1.** The sixty-fourth chapter contains 257 passages. Check unclear readings against a second Sanskrit witness as work continues.
+- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.64.257. Read [chapters 1–64](/scriptures/mahabharata/1?lang=en) through [the birth of Vyāsa and the families at Kurukṣetra](/scriptures/mahabharata/64?lang=en).
+- [ ] **Resume at 1.65.1.** The sixty-fifth chapter contains 54 passages. Check unclear readings against a second Sanskrit witness as work continues.
 - [ ] Continue the original English translation through the remaining chapters of the Ādi Parva and then parvas 2–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
 
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
-| 1. Ādi | 260 | — | 1.1.1–1.63.89 |
+| 1. Ādi | 260 | — | 1.1.1–1.64.257 |
 | 2. Sabhā | 103 | — | Pending |
 | 3. Āraṇyaka | 315 | — | Pending |
 | 4. Virāṭa | 78 | — | Pending |
@@ -51,11 +55,11 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-Of the 45,901 indexed entries in the 30 works under the four Vedas, **17,876 have original English readings and 28,025 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+Of the 45,901 indexed entries in the 30 works under the four Vedas, **18,091 have original English readings and 27,810 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Next passage |
 | --- | ---: | --- |
-| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 2,539 of 10,552 | Maṇḍala 3, hymn 9, verse 1 (reader entry 3.105). Continue through maṇḍala 10. |
+| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 2,754 of 10,552 | Maṇḍala 3, hymn 33, verse 1 (reader entry 3.320). Continue through maṇḍala 10. |
 | [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-11.md) | 1,252 of 5,930 | Book 4. Books 1–3, 11 and 15–17 are available. Finish 4–10, 12–14 and 18–20. |
 | [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-09.md) | 679 of 2,686 | Section 10. Continue through section 40. |
 | [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 646 of 5,771 | Reader entry 1.647, the reference for section 5. Preserve the parallel recension references. |
@@ -72,8 +76,8 @@ Of the 45,901 indexed entries in the 30 works under the four Vedas, **17,876 hav
 
 | Work | English available | Next step |
 | --- | --- | --- |
-| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | All 2,265 passages in the 77 sargas of Bālakāṇḍa, 1.1.1–1.77.29, have English translations, notes and word meanings. The [first fourteen sargas of Ayodhyākāṇḍa](/scriptures/valmiki-ramayana/2?lang=en) add 671 passages through 2.14.68, bringing the total to 2,936. The last quarter of 2.12.104 (reader 2.567) is damaged and needs a second Sanskrit witness. | **Resume at Ayodhyākāṇḍa 2.15.1**, reader passage 2.672. The seven kāṇḍas contain 23,592 passages. |
-| [Tulsidas Ramcharitmanas](../content/articles/ramcharitmanas-chapter-01.md) · Awadhi | The English translation covers all 2,247 passages in the seven kāṇḍas of this edition. Read at `/scriptures/ramcharitmanas/1?lang=en` and choose a kāṇḍa. | Individual word meanings cover 1.1–1.227. Continue at 1.228, where the account returns to Kailāsa. |
+| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | All 2,265 passages in the 77 sargas of Bālakāṇḍa, 1.1.1–1.77.29, have English translations, notes and word meanings. The [first twenty sargas of Ayodhyākāṇḍa](/scriptures/valmiki-ramayana/2?lang=en) add 925 passages through 2.20.55, bringing the total to 3,190. The last quarter of 2.12.104 (reader 2.567) is damaged and needs a second Sanskrit witness. | **Resume at Ayodhyākāṇḍa 2.21.1**, reader passage 2.926. The seven kāṇḍas contain 23,592 passages. |
+| [Tulsidas Ramcharitmanas](../content/articles/ramcharitmanas-chapter-01.md) · Awadhi | The English translation covers all 2,247 passages in the seven kāṇḍas of this edition. Read at `/scriptures/ramcharitmanas/1?lang=en` and choose a kāṇḍa. | Individual word meanings cover 1.1–1.299 through Nārada’s curse. Continue at 1.300 with Śiva’s next account of why Rāma took human birth. |
 
 ## Other completed English translations
 

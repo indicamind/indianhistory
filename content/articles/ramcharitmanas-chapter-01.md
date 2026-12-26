@@ -2361,7 +2361,7 @@ Tulsīdās paints a serene iconographic portrait of Śiva seated beneath Kailās
 
 ### Meaning
 
-With a crown of matted locks and the celestial Gaṅgā upon his head, large lotus eyes, dark-blue throat, treasury of beauty, the crescent moon shone upon his brow.
+His matted locks form a crown, and the river of the gods rests on his head. His wide eyes are lotuses. A young moon shines on the brow of the blue-throated Lord, that treasury of beauty.
 
 ### Explanation
 
@@ -2401,7 +2401,7 @@ Pārvatī voices the exact same question Bharadvāja asked Yājñavalkya (`1.94�
 
 ### Meaning
 
-"If he is a king's son, how can he be Brahman—for he lost his mind in separation from his wife? Beholding his deeds yet hearing his majesty, my intellect is greatly bewildered!"
+"If he is the king’s son, how can he be Brahman? Separation from his wife bewildered him. When I see his deeds and hear of his greatness, my own mind reels."
 
 ### Explanation
 
@@ -2415,7 +2415,7 @@ Like Satī before her, Pārvatī wants Śiva to reconcile Rāma's human vulnerab
 
 ### Explanation
 
-Pārvatī humbly recalls her past mistake as Satī, showing that her present question springs from sincere devotional eagerness rather than doubt.
+Pārvatī remembers seeing Rāma in the forest in her former life as Satī. She distinguishes the doubt that still troubles her from the delusion that once led her to test him. The reading *kabahu* in the first line may stand for *kahahu*, “tell.”
 
 ## 1.237
 
@@ -2501,7 +2501,7 @@ In vigorous didactic couplets echoing the *Bhāgavata Purāṇa*, Śiva warns th
 
 ### Meaning
 
-"The story of Rāma is like the wish-fulfilling cow [*Kāmadhenu*], bestowing every happiness when served; knowing it to be the assembly of saints and the very realm of heaven, who would not listen to it?"
+"Rāma’s story is like the celestial cow. Whoever tends her receives every joy. The company of the saints is heaven itself. Who, knowing this, would refuse to listen?"
 
 ### Explanation
 
@@ -2511,11 +2511,11 @@ In vigorous didactic couplets echoing the *Bhāgavata Purāṇa*, Śiva warns th
 
 ### Meaning
 
-"The story of Rāma is a lovely clapping of hands that scares away the birds of doubt! The story of Rāma is an axe to the tree of Kali—listen with reverence, daughter of the Mountain King! Rāma's lovely Name, virtues, and deeds, along with countless births and acts, the Vedas have sung. Just as Lord Rāma is infinite, so too are his tales, glories, and manifold virtues. Still, according to what I have heard and my understanding, I shall speak, seeing your immense love. Umā, your question is natural, charming, joy-giving, and approved by saints—it pleases my mind! Yet one remark of yours did not please me, Bhavānī, though you spoke it as quoting delusion: when you said, 'Is Rāma someone else whom the Vedas sing and sages meditate upon?'"
+"The story of Rāma is a lovely clapping of hands that scares away the birds of doubt! The story of Rāma is an axe to the tree of Kali—listen with reverence, daughter of the Mountain King! Rāma's lovely Name, virtues, and deeds, along with countless births and acts, the Vedas have sung. Just as Lord Rāma is infinite, so too are his tales, glories, and manifold virtues. Still, according to what I have heard and my understanding, I shall speak, seeing your immense love. Umā, your question is natural, charming, joy-giving, and approved by saints—it pleases my mind! Yet one remark of yours did not please me, Bhavānī, though delusion moved you to say it: when you said, 'Is Rāma someone else whom the Vedas sing and sages meditate upon?'"
 
 ### Explanation
 
-While praising Pārvatī's general inquiry, Śiva gently addresses the specific skepticism she quoted—the notion that the historical prince Rāma is inferior to or distinct from the Vedic Absolute.
+Śiva singles out the question Umā put to him in 1.234. Could the Rāma of the Vedas be someone other than the son of Ayodhyā’s king?
 
 ## 1.247
 
@@ -2551,11 +2551,11 @@ While praising Pārvatī's general inquiry, Śiva gently addresses the specific 
 
 ### Meaning
 
-"Between *Saguṇa* [Attributed] and *Nirguṇa* [Attribute-less] there is no difference whatsoever—so sing sages, Purāṇas, the wise, and the Vedas! He who is attribute-less, formless, imperceptible, and unborn becomes *Saguṇa* out of love for devotees! How does the Attribute-less become Attributed? Just as water and ice-hailstones are not different! How can any talk of delusion apply to him whose Name is sunrise to the darkness of error? Rāma is the Sun of Being-Consciousness-Bliss (*Saccidānanda*); there is not even the slightest trace of the night of delusion there! Bhagavān is of the nature of self-luminous light; there is not even a dawn of empirical knowledge there [where ignorance could precede knowledge]! Joy and sorrow, knowledge and ignorance, creaturely traits, ego, and pride—[none touch him]. Rāma is the all-pervading Brahman known to the world—Supreme Bliss, Supreme Lord, the Ancient One!"
+"The sages, the Purāṇas, the wise and the Vedas all sing that there is no difference at all between the Lord with attributes and the Lord without them. He who has no attributes, no form, who eludes perception and is unborn, takes on attributes under the sway of his devotees’ love. How can the very one who lacks attributes have them? Water, ice and hailstones are all the same. How could delusion ever be ascribed to him whose name is the sun that dispels the darkness of error? Rāma is the sun of being, consciousness and bliss. In him there is no trace of the night of delusion. The Lord is light by nature. How, then, could realization dawn in him? Joy and sorrow, knowledge and ignorance, the sense of ‘I’ and pride belong to the individual soul. The world knows Rāma as the all-pervading Brahman, supreme bliss, the ancient Lord of all."
 
 ### Explanation
 
-This famous passage resolves the *nirguṇa–saguṇa* debate with the crystal-clear analogy of liquid water (*nirguṇa*) and frozen hailstone/ice (*saguṇa*): identical in substance, differing only in manifestation out of love for devotees.
+Śiva compares the Lord without attributes (*nirguṇa*) and with attributes (*saguṇa*) to water and ice. He then turns to Umā’s question about Rāma’s bewilderment. Where there is always light, night cannot fall and day cannot break.
 
 ## 1.251
 
@@ -2571,21 +2571,21 @@ This famous passage resolves the *nirguṇa–saguṇa* debate with the crystal-
 
 ### Meaning
 
-"Ignorant people do not understand their own delusion; dull creatures attribute delusion to the Lord! Just as on seeing a bank of clouds in the sky, foolish thinkers say the sun is covered! Or one who presses a finger against his eye imagines two moons have appeared! Umā, delusion regarding Rāma is like that—as clouds, darkness, smoke, and dust appear in the sky [without ever tainting space itself]. Sense objects, sense organs, presiding deities, and the individual soul (*jīva*)—each successive one illuminates the one below; yet the Supreme Illuminator of all of them is that beginningless Rāma, Lord of Ayodhyā! The world is the illuminated (*prakāśya*), and Rāma is the Illuminator (*prakāśaka*)—Master of Māyā, abode of wisdom and virtue! From his reality even insentient *māyā*, aided by delusion, appears as though real..."
+"Ignorant people do not understand their own delusion; dull creatures attribute delusion to the Lord! Just as on seeing a bank of clouds in the sky, foolish thinkers say the sun is covered! Or one who presses a finger against his eye imagines two moons have appeared! Umā, delusion regarding Rāma is like that—as darkness, smoke and dust appear in the sky. Sense objects, sense organs, presiding deities, and the individual soul (*jīva*)—each successive one illuminates the one below; yet the Supreme Illuminator of all of them is that beginningless Rāma, Lord of Ayodhyā! The world is the illuminated (*prakāśya*), and Rāma is the Illuminator (*prakāśaka*)—Master of Māyā, abode of wisdom and virtue! From his reality even insentient *māyā*, aided by delusion, appears as though real..."
 
 ### Explanation
 
-Drawing directly on Advaita epistemology—the cloud hiding the sun, the double moon seen by pressing one's eye, and the hierarchy of consciousness culminating in the *Paramaprakāśaka* (Supreme Witness)—Śiva explains how *māyā* borrows all apparent reality from Rāma without ever affecting him.
+The text has *mānu* where the image of a bank of clouds suggests *bhānu*, “sun.” A finger pressed to the eye makes one moon seem like two. Śiva locates the error in the observer. He then traces the power to perceive back to Rāma.
 
 ## 1.253
 
 ### Meaning
 
-"...just as silver appears in mother-of-pearl and water in sunbeams [mirage]; though false in all three periods of time, no one can dispel that illusion [without true knowledge]!"
+"…as silver appears in a shell or water in the rays of the sun. Though the appearance is false in past, present and future alike, who can dispel the illusion?"
 
 ### Explanation
 
-The classic Vedānta analogies of *śukti-rajata* (shell-silver) and *mṛgatṛṣṇā* (mirage) explain how phenomenal illusions feel compelling until awakened by grace.
+The copy reads *māsa*. The preceding *bhāsa*, “appears,” and the parallel images of shell and mirage suggest *bhāsa* here too. The next verse asks what ends the pain of a dream.
 
 ## 1.254
 
@@ -2644,7 +2644,7 @@ Having settled the theological identity of Rāma, Pārvatī asks the historical/
 1. ...the Enemy of Kāma, Śaṅkara, naturally wise, rejoiced in heart; praising Umā in many ways, the Treasury of Grace then spoke:
 2. "Hear this auspicious story, Bhavānī—the spotless *Rāmacaritamānasa* which Bhuśuṇḍi expounded in full and Garuḍa, king of birds, heard!
 3. How that noble dialogue came about I shall tell later; now hear the supremely lovely, sinless story of Rāma's incarnation!
-4. Boundless are Hari's virtues and Names, countless and limitless the versions of his story; according to my intellect I tell it—listen reverently, Umā!"
+4. Boundless are Hari's virtues and Names, countless and limitless his stories and forms; according to my intellect I tell it—listen reverently, Umā!"
 
 ### Explanation
 
@@ -2725,7 +2725,7 @@ To break Jalandhara's invincibility, Viṣṇu assumed Jalandhara's form to viol
 ### Meaning
 
 1. Smiling, Maheśa replied: "No one is intrinsically wise or foolish; however the Lord of the Raghus shapes someone at any moment, such he becomes in that instant!"
-2. "I narrate the tale of Rāma's virtues—listen reverently, Bharadvāja! Worship the Lord of the Raghus, destroyer of worldly fear, abandoning pride and arrogance, Tulsī!"
+2. "I narrate the tale of Rāma's virtues—listen reverently, Bharadvāja! Worship the Lord of the Raghus, who breaks the cycle of rebirth, abandoning pride and arrogance, Tulsī!"
 
 ### Explanation
 
@@ -2735,7 +2735,7 @@ To break Jalandhara's invincibility, Viṣṇu assumed Jalandhara's form to viol
 
 ### Meaning
 
-"There is an exceedingly sacred cave in the Himalayas, near which flows the lovely celestial Gaṅgā. Seeing that supremely pure, delightful hermitage, it greatly pleased the divine sage's [Nārada's] heart. Beholding the mountains, river, and forest groves, love welled up for the feet of Ramā's Lord [Viṣṇu]. As he remembered Hari, the force of [Dakṣa's] curse [that Nārada could never stay still in one place] was suspended, and *samādhi* settled upon his naturally pure mind! Seeing the sage's state, the Lord of gods [Indra] grew frightened; summoning Kāma, he showed him honor: 'Go with your companions for my sake!' The Fish-bannered god set out, rejoicing in heart. Such terror weighed on Indra's mind: 'The divine sage seeks to take my heavenly throne!' Whoever in the world is lustful and greedy fears everyone like a cunning crow!"
+"There is an exceedingly sacred cave in the Himalayas, near which flows the lovely celestial Gaṅgā. Seeing that supremely pure, delightful hermitage, it greatly pleased the divine sage's [Nārada's] heart. Beholding the mountains, river, and forest groves, love welled up for the feet of Ramā's Lord [Viṣṇu]. As he remembered Hari, the force of [Dakṣa's] curse [that Nārada could never stay still in one place] was suspended, and *samādhi* settled upon his naturally pure mind! Seeing the sage's state, the Lord of gods [Indra] grew frightened; summoning Kāma, he showed him honor: 'Go with your companions for my sake!' The god with the sea creature on his banner started in surprise, his heart glad. Such terror weighed on Indra's mind: 'The divine sage seeks to take my heavenly throne!' Whoever in the world is lustful and greedy fears everyone like a cunning crow!"
 
 ### Explanation
 
@@ -2749,7 +2749,7 @@ Nārada enters deep *samādhi* in a Himalayan cave, unsettling the insecure Indr
 
 ### Explanation
 
-A sharp, humorous simile exposes Indra's insecurity: Nārada has no interest in Indra's throne, just as a lion has no interest in a dog's dry bone.
+The word printed *sukha* seems to mean “dry” here. Indra fears for his throne as a dog fears for its bone. What would the lion want with a dry bone?
 
 ## 1.270
 
@@ -2799,7 +2799,7 @@ Nārada's pride deafens him to Śiva's warning, setting up Viṣṇu's compassio
 
 ### Explanation
 
-Disregarding Śiva's advice, Nārada marches straight to Vaikuṇṭha and boasts to Viṣṇu himself of overcoming Kāmadeva.
+Nārada first leaves for Brahmā’s realm. Later he tells Viṣṇu at the Ocean of Milk the very story Śiva had urged him to keep to himself.
 
 ## 1.275
 
@@ -2825,11 +2825,11 @@ Like a skilled physician lancing an infection, Viṣṇu decides to uproot Nāra
 
 ### Meaning
 
-"Along the path he fashioned a city a hundred *yojanas* in extent, with varied architecture surpassing even Śrīnivāsa's own city [Vaikuṇṭha]."
+"On his way she created a city a hundred yojanas across. Its buildings of every kind surpassed those of Śrīnivāsa’s own city."
 
 ### Explanation
 
-Viṣṇu projects an illusory, opulent kingdom right along Nārada's route.
+The maker of the city is the power of illusion, *māyā*, whom Viṣṇu set to work in the preceding verse.
 
 ## 1.278
 
@@ -2926,7 +2926,7 @@ The *gaṇas* tease Nārada openly with a double entendre on *hari* (both "Viṣ
 
 ### Meaning
 
-"Taking her companions with her, the princess then walked along like a royal swan, scanning all the kings with the lotus of the victory-garland in her hand."
+"Then the princess set out with her companions, moving like a royal swan. She passed among the kings, looking at each in turn, the garland of victory in her lotus hand."
 
 ### Explanation
 
@@ -2976,7 +2976,7 @@ Deluded by anger, Nārada reduces Viṣṇu's cosmic orchestration of the Ocean 
 
 ### Meaning
 
-"'Supremely independent, with no one above you, you do whatever pleases your mind! You turn good into bad and bad into good, feeling neither wonder nor joy in heart. By cheating and tricking you have mastered everyone; completely fearless, your mind stays ever cheerful! Neither good nor bad *karma* binds you, nor has anyone ever brought you to account up to now! Well, today you have delivered your gift at the right door—you shall reap the fruit of what you have done! Assume that very body in which you deceived me [a human form]—this is my curse! You gave me a monkey's face—monkeys shall be your helpers! You did me a grievous wrong—so you too shall suffer in separation from your wife!'"
+"'Supremely independent, with no one above you, you do whatever pleases your mind! You turn good into bad and bad into good, feeling neither wonder nor joy in heart. You have grown accustomed to deceiving everyone over and over; completely fearless, your mind stays ever cheerful! Neither good nor bad *karma* binds you, nor has anyone ever brought you to account up to now! Well, today you have delivered your gift at the right door—you shall reap the fruit of what you have done! Assume that very body in which you deceived me [a human form]—this is my curse! You gave me a monkey's face—monkeys shall be your helpers! You did me a grievous wrong—so you too shall suffer in separation from your wife!'"
 
 ### Explanation
 
@@ -3036,7 +3036,7 @@ Nārada blesses the penitent *gaṇas* so that their demonic birth will end in s
 
 ### Meaning
 
-"In this manner Hari's births and deeds are manifold—lovely, joy-giving, and wondrous. In age after age the Lord incarnates and performs varied charming deeds; and then great sages sing the story, composing supremely purifying narratives! Manifold incomparable episodes have been expounded; wise listeners do not marvel on hearing them. Hari is infinite and Hari's story is infinite—all saints tell and hear it in manifold ways! The lovely deeds of Rāmacandra cannot be exhausted in singing even across ten million *kalpas*! I told this episode, Bhavānī, to show how Hari's *māyā* deludes even wise sages; yet the playful Lord is the benefactor of suppliants, easy to serve, and remover of all sorrows!"
+"In this manner Hari's births and deeds are manifold—lovely, joy-giving, and wondrous. In age after age the Lord incarnates and performs varied charming deeds; and then great sages sing the story, composing supremely purifying narratives! Manifold incomparable episodes have been expounded; wise listeners do not marvel on hearing them. Hari is infinite and Hari's story is infinite—all saints tell and hear it in manifold ways! The lovely deeds of Rāmacandra cannot be exhausted in singing even across ten million *kalpas*! I told this episode, Bhavānī, to show how Hari's *māyā* deludes even wise sages; yet the playful Lord is the benefactor of suppliants, easily reached by those who serve him, and remover of all sorrows!"
 
 ### Explanation
 

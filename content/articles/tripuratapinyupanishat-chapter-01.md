@@ -281,21 +281,21 @@ All textual erudition is subordinated to direct inner stillness: once mental agi
 
 ### Meaning
 
-Neither thinkable nor unthinkable, nor both thinkable and unthinkable—free from partiality (*pakṣapātavinirmukta*), one steadily attains Brahman.
+It cannot be grasped by thought, yet it is not beyond thought. One should not think of it, yet one must contemplate it. Free of attachment to either side, one surely attains Brahman.
 
 ### Explanation
 
-Advancing beyond conceptual dialectics, Brahman transcends every logical predicate ("thinkable," "unthinkable," or both), requiring release from sectarian or doctrinal partisanship (*pakṣapāta*).
+The injunction to contemplate reverses the preceding prohibition. The final line tells the seeker to let go of attachment to either position. Compare Brahmabindu 1.8.
 
 ## 1.28
 
 ### Meaning
 
-Through sound [*Om*] the yogi should dissolve [the mind], and contemplate the supreme beyond sound; through the soundless state, non-state (*abhāva*) is sought as true being (*bhāva*).
+Through sound the yogi should let the mind dissolve. Let him contemplate sound as supreme. Through the soundless state, what is meant by being is no ordinary state of being.
 
 ### Explanation
 
-Using vocal or subtle *Praṇava* (*svara*) as a raft, the contemplative moves past audible vibration into *asvara* (the silent fourth aspect of *Om*), where apparent negation of objects reveals absolute reality.
+The second phrase here reads *svaraṃ*, “sound.” Brahmabindu 1.9 reads *asvaraṃ*, “soundless,” in the corresponding place. The last line here repeats *bhāva* after a negation. Its precise sense is uncertain.
 
 ## 1.29
 
@@ -375,7 +375,7 @@ So long as one is veiled by the illusion of words (*śabdamāyā*), one remains 
 
 ### Explanation
 
-Linguistic and conceptual differentiation (*śabdamāyā*) sustains the appearance of multiplicity; once ignorance is pierced, undivided unity stands self-evident.
+Here the text reads *puṣkale*, “in abundance,” which may refer to the multiplicity of things named by words. The second line has *bhinne tamasi*, “when darkness is broken.” Compare the different readings in Brahmabindu 1.17.
 
 ## 1.37
 

@@ -64,7 +64,7 @@ Om. Eight-footed, pure, the Swan (*Haṃsa*), three-stranded, subtle, imperishab
 
 ### Explanation
 
-Verse 1 opens with riddles drawn from Vedic symbolism (*cf.* *Atharvaveda* 11.4 / 10.8): the *Haṃsa* (Supreme Self) is eight-footed (governing the eightfold *Prakṛti* or eight directions/limbs), three-stranded (the three *guṇas* or Vedas), and three-pathed (traversing the three worlds or states), yet remains unseen by ordinary vision.
+The opening riddle gives the swan eight feet, three threads and three paths. It can be seen everywhere and still escapes recognition. The unusual form *tejasohaṃ* is taken here to suggest brightness.
 
 ## 1.6
 
@@ -80,21 +80,21 @@ Verse 2 contrasts ordinary beings overwhelmed by *tamas* and outward speech (*va
 
 ### Meaning
 
-Impossible is He to be seen otherwise by the immature; [they see only] the unborn, enduring, eight-formed Ignorance/Nature (*Ajā*), mother of all modifications.
+Though the young contemplate him, they cannot see him in any other way. The unknowing mother of all changes, eight in form, unborn and enduring—
 
 ### Explanation
 
-Verse 3 introduces *Prakṛti* / *Māyā* under the classical term *Ajā* ("the Unborn," echoing *Śvetāśvatara* 4.5), eight-formed (earth, water, fire, air, ether, mind, intellect, ego—as in *Bhagavad Gītā* 7.4) and generating all cosmic transformations (*vikāra*).
+The description of the mother runs into the verb *dhyāyate* in the next verse. The change from the masculine to the feminine marks the introduction of the unborn female, *ajā*.
 
 ## 1.8
 
 ### Meaning
 
-Contemplated and presided over by Him, she expands and is impelled onward again; she brings forth the aims of the *Puruṣa* (*puruṣārtha*), and by Him alone is the universe supported.
+he contemplates her. Under his rule she unfolds, is impelled again and gives birth for the sake of the Person. He alone presides over the world.
 
 ### Explanation
 
-Verse 4 clarifies the Sāṃkhya-Vedānta relationship between *Puruṣa* and *Prakṛti*: insentient nature operates only under the presiding gaze (*adhiṣṭhāna*) of the conscious Lord, producing both experience (*bhoga*) and liberation (*apavarga*).
+The feminine forms describe the mother. The phrase *puruṣārtham* is taken here to express the purpose of her activity.
 
 ## 1.9
 
@@ -140,11 +140,11 @@ Verse 8 adapts the famous Vedic allegory of the two birds on the *pippala* tree 
 
 ### Meaning
 
-The *Bahvṛca* [Rigvedic] sages skilled in the scriptures praise Him in song; the *Rathantara* and *Bṛhat* chants are sung in sevenfold modes.
+Those versed in the texts of the Ṛgveda praise in turn the one who recites praise. The Rathantara and Bṛhat chants are sung in seven modes.
 
 ### Explanation
 
-Verse 9 connects the Supreme Reality with the liturgical traditions of the *Ṛgveda* (*Bahvṛcas*) and the *Sāmaveda* (represented by its two premier melodies, *Rathantara* and *Bṛhatsāma*, and the seven Vedic musical scales).
+The paired verbs *śaṃsantam* and *anuśaṃsanti* echo one another. The verse moves from recitation to singing. How the seven divisions apply to the chants is unclear.
 
 ## 1.14
 

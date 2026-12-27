@@ -1,6 +1,6 @@
-# Sanskrit works to consider for the Scriptures reader
+# Sanskrit, Pali and Prakrit works to consider for the Scriptures reader
 
-The catalogue lists **321 works**, including the Mahābhārata, now in the [scripture collection](../content/scriptures/). It includes sacred texts, commentaries and distinct recensions, followed by literature and technical works in keeping with the reader’s coverage of Kalidasa, fables and mathematics. It is a selection from multiple traditions. No single list covers every Sanskrit manuscript.
+This planning catalogue has **889 entries**. It overlaps the [179 titles already in the reader](scripture-library.md), including the Mahābhārata. It includes sacred texts, commentaries and distinct recensions, followed by literature and technical works in keeping with the reader’s coverage of Kalidasa, fables and mathematics. It is a selection from multiple traditions. No single list covers every Sanskrit manuscript.
 
 ## Work in progress
 
@@ -119,18 +119,21 @@ To refresh the totals, run `node scripts/scripture-progress.js` and sum the `pub
 
 Follow a title to its catalogue entry, text, or collection listing. The main index is the University of Göttingen’s [GRETIL Sanskrit catalogue](https://gretil.sub.uni-goettingen.de/gretil.html#Sanskrit). Other links lead to [Sanskrit Wikisource](https://sa.wikisource.org/), the [Vedic Heritage Portal](https://vedicheritage.gov.in/vedangas/kalpa/) and [Muktabodha](https://muktabodha.org/new-e-texts-of-saiva-siddhanta-manuscripts-in-the-muktabodha-digital-library/). For Buddhist works, also consult the [Digital Sanskrit Buddhist Canon](https://www.dsbcproject.org/canon-text/list/64).
 
-Each line counts one work, including the Mahābhārata now in progress. A commentary, alternate recension or anthology can overlap another entry. Compare the actual text and numbering before adding it. Some links point to partial editions, fragments or texts in Buddhist Hybrid Sanskrit. Check completeness, edition attribution and reuse terms before importing any transcription.
+Count each bulleted title once. Numbered volumes and parallel witnesses linked on the same line share one entry. A commentary, alternate recension or anthology can overlap another entry. Compare the actual text and numbering before adding it. Some links point to partial editions, fragments or texts in Buddhist Hybrid Sanskrit. Check completeness, edition attribution and reuse terms before importing any transcription.
 
-| Collection | Works |
+| Collection | Entries |
 | --- | ---: |
 | [Vedic recensions, ritual and interpretation](#collection-1) | 40 |
 | [Epic, Purāṇa and devotional traditions](#collection-2) | 76 |
 | [Philosophy and yoga](#collection-3) | 40 |
 | [Dharma, law and conduct](#collection-4) | 18 |
-| [Buddhist and Jain traditions](#collection-5) | 66 |
+| [Buddhist Sanskrit and related witnesses](#b-works) | 282 |
+| [Jain Sanskrit](#j-works) | 79 |
+| [Pali](#p-works) | 161 |
+| [Prakrit and related languages](#r-works) | 112 |
 | [Classical literature](#collection-6) | 50 |
 | [Language, poetics and sciences](#collection-7) | 31 |
-| **Total** | **321** |
+| **Total** | **889** |
 
 <a id="collection-1"></a>
 
@@ -362,83 +365,766 @@ Each line counts one work, including the Mahābhārata now in progress. A commen
 
 ## Buddhist and Jain traditions
 
-### Buddhist discourses, vows and ritual
+Choose a [Buddhist Sanskrit text](#b-works), a [Jain Sanskrit text](#j-works), a [Pali work](#p-works) or a [Prakrit work](#r-works). These are candidates for sourcing. The lists include books, collections, independent commentaries and separately transmitted sections. A title link can lead to a manuscript description or bibliography. It does not certify that a complete original is available.
 
-- [Saddharmapuṇḍarīkasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su036) — Lotus Sūtra.
-- [Prajñāpāramitāhṛdaya](https://gretil.sub.uni-goettingen.de/gretil.html#Prajnhs) — Heart Sūtra.
-- [Vajracchedikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su051) — Diamond Sūtra.
-- [Aṣṭasāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su049)
-- [Aṣṭādaśasāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#AstadasPp)
-- [Pañcaviṃśatisāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#PvsPrp_Dutt)
-- [Saptaśatikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su052)
-- [Ratnaguṇasaṃcayagāthā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su028)
-- [Daśabhūmikasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su014)
-- [Gaṇḍavyūhasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su016)
-- [Laṅkāvatārasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su021)
-- [Vimalakīrtinirdeśa](https://gretil.sub.uni-goettingen.de/gretil.html#Vimalakirt)
-- [Sukhāvatīvyūha](https://gretil.sub.uni-goettingen.de/gretil.html#SukhVy) — Distinguish the longer and shorter texts.
-- [Suvarṇaprabhāsasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su035)
-- [Samādhirājasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su034)
-- [Śālistambasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su031)
-- [Karuṇāpuṇḍarīkasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su018)
-- [Kāśyapaparivarta](https://gretil.sub.uni-goettingen.de/gretil.html#Kasyps)
-- [Saṅghāṭasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su045)
+Before importing a text, record the language, script, school, edition, surviving portions, provenance and reuse terms. Compare opening and closing lines before combining records. Keep a reconstruction or a translation back into Sanskrit distinct from a surviving Sanskrit witness. Use the source language for all new English translations.
+
+<a id="b-works"></a>
+
+### Buddhist Sanskrit and related witnesses (282)
+
+This inventory accounts for the records in GRETIL’s [Buddhist religious literature](https://gretil.sub.uni-goettingen.de/gretil.html#RLBuddh) and [Buddhist philosophy](https://gretil.sub.uni-goettingen.de/gretil.html#Bauddha) sections. The Jain commentary on Buddhist logic and the Patna Dharmapada are listed under their respective traditions or languages below. Some texts use Buddhist Hybrid Sanskrit. Author names can reflect traditional attributions.
+
+Use the indexes for [avadāna](https://gretil.sub.uni-goettingen.de/gretil.html#AvadanaALL), [dhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#DharaniALL), [sādhana](https://gretil.sub.uni-goettingen.de/gretil.html#SadhanaALL) and [Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#PrajnaparamitaALL) to compare related entries. For the [larger Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#PrajnpLarg) check Gilgit [folios 1–27](https://gretil.sub.uni-goettingen.de/gretil.html#LargerPrajP) and [202–205](https://gretil.sub.uni-goettingen.de/gretil.html#LargerPrajP_202ff). Leave [unassigned Prajñāpāramitā fragments](https://gretil.sub.uni-goettingen.de/gretil.html#PrajnPar_Fragm) and [Prātimokṣa fragments](https://gretil.sub.uni-goettingen.de/gretil.html#PrMoSu_Frag) outside the count until identified.
+
+[Buddhist discourses and teaching collections](#buddhist-discourses-and-teaching-collections) · [Perfection of wisdom and its interpreters](#perfection-of-wisdom-and-its-interpreters) · [Buddhist monastic discipline and ordination](#buddhist-monastic-discipline-and-ordination) · [Buddhist lives, stories and teaching verse](#buddhist-lives-stories-and-teaching-verse) · [Buddhist protection, ritual, hymns and meditation](#buddhist-protection-ritual-hymns-and-meditation) · [Abhidharma and Yogācāra](#abhidharma-and-yogācāra) · [Madhyamaka, ethics and the bodhisattva path](#madhyamaka-ethics-and-the-bodhisattva-path) · [Buddhist logic, knowledge and debate](#buddhist-logic-knowledge-and-debate)
+
+### Buddhist discourses and teaching collections
+
+- [Adbhutadharmaparyāya](https://gretil.sub.uni-goettingen.de/gretil.html#Adbhutadhp)
+- [Ajitasenavyākaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#Ajitsvy) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su006)
+- [Anityatāsūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Anityatasu) — Compare the recension headed Āryānityatāsūtra. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su001)
+- [Aparimitāyuḥsūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su003)
 - [Arthaviniścayasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su005)
+- [Caturdharmanirdeśasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su013)
+- [Āyuḥparyantasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Ayuhpar)
+- [Bhaiṣajyaguruvaidūryaprabharājasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su012)
+- [Bhavasaṃkrāntisūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su010)
+- [Buddhabalādhānaprātihāryavikurvāṇanirdeśasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su008)
+- [Candrasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#CandraSu)
+- [Daśabalasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Dasabalasut) — Four witnesses or versions collected under one heading.
+- [Daśabhūmikasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su014)
+- [Devatāsūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Dvtasut)
+- [Alpadevatāsūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Dvtasut) — Shares a file with the Devatāsūtra.
+- [Dhvajāgrasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DhvajSu)
+- [Ekottarāgama](https://gretil.sub.uni-goettingen.de/gretil.html#Ekottaragama) — Fragments.
+- [Gaṇḍavyūhasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su016)
+- [Guṇakāraṇḍavyūhasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su062)
+- [Jñānālokālaṃkārasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Jnanalokalam)
+- [Kāraṇḍavyūha](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su019)
+- [Karmavibhaṅgopadeśa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su060)
+- [Karuṇāpuṇḍarīkasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su018)
+- [Kāśyapaparivarta](https://gretil.sub.uni-goettingen.de/gretil.html#Kasyps) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su020)
+- [Madhyamakaśālistambasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su023) — Compare the Śālistambasūtra before treating these as independent texts.
+- [Mahākarmavibhaṅga](https://gretil.sub.uni-goettingen.de/gretil.html#MKarmvi)
+- [Mahāparinirvāṇasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Mahparin) — Establish the school and identify the surviving Sanskrit portions.
+- [Ratnaketuparivarta](https://gretil.sub.uni-goettingen.de/gretil.html#Ratnaketupv) — Also catalogued as Mahāsaṃnipātaratnaketudhāraṇīsūtra. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su024)
 - [Mahāvadānasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Mahavadanasutra)
-- [Mahāparinirvāṇasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Mahparin) — Identify the Sanskrit witness and its school.
-- [Bodhisattvaprātimokṣasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su011)
-- [Mūlasarvāstivāda Prātimokṣasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#PrMoSu_Mul)
-- [Vinayavastu](https://gretil.sub.uni-goettingen.de/gretil.html#Vinayavastu)
+- [Maitreyavyākaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#Maitvy) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su009)
+- [Nagaropamasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#NagSu)
+- [Nairātmyaparipṛcchā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su025)
+- [Nidānasaṃyukta](https://gretil.sub.uni-goettingen.de/gretil.html#Nidsa)
+- [Pratītyasamutpādavibhaṅgasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su027)
+- [Pratītyasamutpādamahāyānasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su026)
+- [Rāṣṭrapālaparipṛcchā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su029)
+- [Rāṣṭrapālasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#RastrpSu)
+- [Laṅkāvatārasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su021) — Also headed Saddharmalaṅkāvatāra.
+- [Saddharmapuṇḍarīkasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su036) — Lotus Sūtra.
+- [Sāgaranāgarājaparipṛcchā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su038)
+- [Śālistambasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su031)
+- [Samādhirājasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su034) — The Gilgit transcription covers selected chapters. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#SamadhirGil)
+- [Saṃghāṭasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su045) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#Samghsut)
+- [Saṃyuktāgama](https://gretil.sub.uni-goettingen.de/gretil.html#Samyuktagama) — Selected material numbered 966–972 by comparison with the Chinese collection.
+- [Sarvatathāgatādhiṣṭhānavyūhasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su037)
+- [Satyasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#SatyaSu)
+- [Śrīmahādevīvyākaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su007)
+- [Sukhāvatīvyūha](https://gretil.sub.uni-goettingen.de/gretil.html#SukhVy) — Shorter text. Seek the longer text separately. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su032)
+- [Suvarṇaprabhāsasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su035)
+- [Suvikrāntavikrāmiparipṛcchā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su030)
+- [Svāgatasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#SvagataSu)
+- [Tathāgatabimbakārāpaṇasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#TBimbk)
+- [Triskandhasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su039)
+- [Vidyāsthānopamasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#VidyasthSu)
+- [Vimalakīrtinirdeśa](https://gretil.sub.uni-goettingen.de/gretil.html#Vimalakirt) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su061)
+
+### Perfection of wisdom and its interpreters
+
+- [Adhyardhaśatikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#AdhyardhsatPP) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su056)
+- [Advayaśatikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su057)
+- [Triśatikāyāḥ Prajñāpāramitāyāḥ Kārikāsaptatiḥ](https://gretil.sub.uni-goettingen.de/gretil.html#ATrisPPk) — Attributed to Asaṅga.
+- [Aṣṭādaśasāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#AstadasPp) — Chapters 55–82 in the linked file.
+- [Aṣṭasāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su049)
+- [Daśasāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSP1-2) — Chapters 1–2 here are a translation from Tibetan. Seek an independent Sanskrit witness.
+- [Vajracchedikāṭīkā](https://gretil.sub.uni-goettingen.de/gretil.html#KamVajcht) — Kamalaśīla.
+- [Kauśikaprajñāpāramitāsūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su055)
+- [Abhisamayālaṃkāra](https://gretil.sub.uni-goettingen.de/gretil.html#Abhis) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa026)
+- [Pañcaviṃśatisāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#PvsPrp_Dutt) — Compare the chapter selections with the Anurādhapura fragment. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#PvsPrp) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#PvsPrp_Anur)
+- [Prajñāpāramitāhṛdaya](https://gretil.sub.uni-goettingen.de/gretil.html#Prajnhs) — Heart Sūtra. Preserve the short and extended forms. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su054) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su053)
+- [Prajñāpāramitāstotra](https://gretil.sub.uni-goettingen.de/gretil.html#RahPps) — Rāhulabhadra.
+- [Ratnaguṇasaṃcayagāthā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su028)
+- [Sāratamā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa051) — Ratnākaraśānti on the Aṣṭasāhasrikā.
+- [Saptaśatikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su052)
+- [Śatasāhasrikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#sa_zatasAhasrikAprajJApAramitA-1) — Separate files for the two portions. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#SatsPP_II_1)
+- [Svalpākṣarā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su050)
+- [Vajracchedikā Prajñāpāramitā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su051) — Diamond Sūtra. Compare the Afghan fragment and Gilgit witness. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#VajracchedPPA) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#VajracchedPPG)
+- [Abhisamayālaṃkāravivaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa033)
+- [Sphuṭārthā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa031) — Commentary on the Abhisamayālaṃkāra.
+- [Prajñāpāramitāpiṇḍārtha](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa011) — Dignāga.
+
+### Buddhist monastic discipline and ordination
+
+- [Abhisamācārikadharma](https://gretil.sub.uni-goettingen.de/gretil.html#Abhisdh)
+- [Bhikṣuṇīkarmavācanā](https://gretil.sub.uni-goettingen.de/gretil.html#BhiksuniKv)
 - [Bhikṣuṇīvinaya](https://gretil.sub.uni-goettingen.de/gretil.html#BhiksuniVin)
-- [Pañcarakṣā](https://gretil.sub.uni-goettingen.de/gretil.html#PancaraksaALL) — A collection of five protective texts.
-- [Sarvatathāgatatattvasaṃgraha](https://gretil.sub.uni-goettingen.de/gretil.html#Sarvtattsamg)
+- [Bodhisattvaprātimokṣasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su011)
+- [Vinayasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#VinaySu) — Guṇaprabha. The separate Pravrajyāvastu file covers the first section. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su058)
+- [Śrīghanācārasaṃgrahaṭīkā Sphuṭārthā](https://gretil.sub.uni-goettingen.de/gretil.html#JaySphutS) — Jayarakṣita.
+- [Sarvāstivāda Prātimokṣasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#Prmosu)
+- [Lokottaravāda Mahāsāṃghika Prātimokṣasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#PrMoSuL)
+- [Mahāsāṃghika Prātimokṣasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su046)
+- [Mūlasarvāstivāda Prātimokṣasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#PrMoSu_Mul)
+- [Sabhikasaugataśāsanapravrajyāvratacaraṇaparivarta](https://gretil.sub.uni-goettingen.de/gretil.html#SabhikaVp)
+- [Śrīghanācārasaṃgraha](https://gretil.sub.uni-goettingen.de/gretil.html#Srighanacarasg) — Reconstructed from Jayarakṣita’s commentary.
+- [Upasaṃpadājñapti](https://gretil.sub.uni-goettingen.de/gretil.html#Upasampadajnap)
+- [Vinayavastu](https://gretil.sub.uni-goettingen.de/gretil.html#Vinayavastu) — The seventeen component links follow the register’s numbering, from Pravrajyāvastu through Saṅghabhedavastu. [§1](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv01) [§2](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv02) [§3](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv03) [§4](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv04) [§5](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv05) [§6](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv06) [§7](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv07) [§8](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv08) [§9](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv09) [§10](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv10) [§11](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv11) [§12](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv12) [§13](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv13) [§14](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv14) [§15](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv15) [§16](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv16) [§17](https://gretil.sub.uni-goettingen.de/gretil.html#Vinv17)
+- [Vinayaviniścayopāliparipṛcchā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su040)
+- [Bhikṣukarmavākya](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa068)
 
 ### Buddhist lives, stories and teaching verse
 
-- [Lalitavistara](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su022)
-- [Mahāvastu](https://gretil.sub.uni-goettingen.de/gretil.html#Mvu) — Buddhist Hybrid Sanskrit.
-- [Buddhacarita](https://gretil.sub.uni-goettingen.de/gretil.html#AsvBc) — Aśvaghoṣa. Mark the limits of the surviving Sanskrit.
-- [Saundarananda](https://gretil.sub.uni-goettingen.de/gretil.html#AsvSaund)
+- [Ahorātravratacaityasevānuśaṃsāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#AhovcsAv)
+- [Ahorātravratakathā](https://gretil.sub.uni-goettingen.de/gretil.html#Ahovk1) — Compare the prose form. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#Ahovk2)
 - [Jātakamālā of Āryaśūra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa032)
-- [Jātakamālā of Gopadatta](https://gretil.sub.uni-goettingen.de/gretil.html#GopJm)
-- [Divyāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#Divyav)
-- [Aśokāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa056) — Cross-reference its place in the Divyāvadāna.
+- [Aśokāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa056) — Also transmitted within the Divyāvadāna.
 - [Avadānaśataka](https://gretil.sub.uni-goettingen.de/gretil.html#Avsat)
-- [Avadānakalpalatā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su078)
-- [Śārdūlakarṇāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#SardulkAv)
+- [Bhadrakalpāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#BhadrkAv)
+- [Siddhārthacaritrakāvya](https://gretil.sub.uni-goettingen.de/gretil.html#Bgho_Sic) — Buddhaghoṣa.
+- [Śiṣyalekha](https://gretil.sub.uni-goettingen.de/gretil.html#CandgSisyal) — Candragomin.
+- [Yaśodharācarita](https://gretil.sub.uni-goettingen.de/gretil.html#DavYaso) — Dāvuldena Jñāneśvara. Check modern authorship and rights.
+- [Divyāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#Divyav)
+- [Dvāviṃśatyavadānakathā](https://gretil.sub.uni-goettingen.de/gretil.html#Dvavims)
+- [Jātakamālā of Gopadatta](https://gretil.sub.uni-goettingen.de/gretil.html#GopJm)
+- [Jātakamālā of Haribhaṭṭa](https://gretil.sub.uni-goettingen.de/gretil.html#HarJM10) — Selected stories.
+- [Jātakastava](https://gretil.sub.uni-goettingen.de/gretil.html#JnJatstav) — Jñānayaśas.
+- [Kalpadrumāvadānamālā](https://gretil.sub.uni-goettingen.de/gretil.html#Kdrumav)
+- [Kaṭhināvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#Kathinav)
+- [Avadānakalpalatā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su078) — Kṣemendra. Separate links cover stories 10, 64, 75 and 93. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#KsemAkl_10) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#KsemAkl_64) [Witness 4](https://gretil.sub.uni-goettingen.de/gretil.html#KsemAkl_75) [Witness 5](https://gretil.sub.uni-goettingen.de/gretil.html#KsemAkl_93)
+- [Kalpanāmaṇḍitikā](https://gretil.sub.uni-goettingen.de/gretil.html#KumarKalp) — Kumāralāta.
+- [Lalitavistara](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su022)
+- [Mahāsudarśanāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#Mahasudars)
+- [Mahāvastu](https://gretil.sub.uni-goettingen.de/gretil.html#Mvu) — Buddhist Hybrid Sanskrit.
+- [Śatapañcāśatka](https://gretil.sub.uni-goettingen.de/gretil.html#MatPra) — Mātṛceṭa.
+- [Pāṃśupradānāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#PamsupraAv)
+- [Ratnamālāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#Ratnmlav)
+- [Sambhadrāvadānamālā](https://gretil.sub.uni-goettingen.de/gretil.html#SambhadrAvm)
+- [Śārdūlakarṇāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#SardulkAv) — Also transmitted within the Divyāvadāna.
+- [Subhāṣitaratnakaraṇḍakathā](https://gretil.sub.uni-goettingen.de/gretil.html#Subhratnakk)
+- [Sumāgadhāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#SumagAv) — Compare Kṣemendra’s treatment of the story.
+- [Suvarṇavarṇāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#SuvarnAv)
+- [Svayambhūpurāṇa](https://gretil.sub.uni-goettingen.de/gretil.html#SvayambhuP)
+- [Udānavarga](https://gretil.sub.uni-goettingen.de/gretil.html#Udanav)
+- [Viśvantarāvadāna](https://gretil.sub.uni-goettingen.de/gretil.html#VisvantAv)
+- [Dharmasamuccaya](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa052)
+- [Śatagāthā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa060) — Attributed to Vararuci.
+- [Buddhacarita](https://gretil.sub.uni-goettingen.de/gretil.html#AsvBc) — Aśvaghoṣa. Mark the limits of the surviving Sanskrit.
+- [Saundarananda](https://gretil.sub.uni-goettingen.de/gretil.html#AsvSaund) — Aśvaghoṣa.
 
-### Buddhist philosophy, ethics and logic
+### Buddhist protection, ritual, hymns and meditation
 
-- [Mūlamadhyamakakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#NagMmk)
-- [Ratnāvalī of Nāgārjuna](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa025)
-- [Yuktiṣaṣṭikārikā](https://gretil.sub.uni-goettingen.de/gretil.html#NagYsk) — Check which verses survive in Sanskrit.
-- [Bodhicaryāvatāra](https://gretil.sub.uni-goettingen.de/gretil.html#SantBCA)
-- [Śikṣāsamuccaya](https://gretil.sub.uni-goettingen.de/gretil.html#SantSs)
-- [Bodhicaryāvatārapañjikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa054)
-- [Abhidharmakośa](https://gretil.sub.uni-goettingen.de/gretil.html#AbhidhkK)
-- [Abhidharmakośabhāṣya](https://gretil.sub.uni-goettingen.de/gretil.html#Abhidhkbha)
+- [Niṣpannayogāvalī](https://gretil.sub.uni-goettingen.de/gretil.html#AbhNisp) — Abhayākaragupta.
+- [Amoghapāśahṛdayasūtra](https://gretil.sub.uni-goettingen.de/gretil.html#sa_amoghapAzahRdayasUtra-mz) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#Amoghpas) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su002)
+- [Catuḥstavasamāsārtha](https://gretil.sub.uni-goettingen.de/gretil.html#AmrtCss) — Amṛtākara.
+- [Buddhist Stotras I](https://gretil.sub.uni-goettingen.de/gretil.html#BuSto1) — An editorial collection.
+- [Collection of 108 Buddhist stotras](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sto_1-108) — Check individual hymns against the other collections.
+- [Buddhist yoga manual](https://gretil.sub.uni-goettingen.de/gretil.html#BuYogaLb) — Editorial title.
+- [Dhvajāgrakeyūrādhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#DhvajkeDh2) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DhvajkeDh)
+- [Guhyasamājamaṇḍalavidhi](https://gretil.sub.uni-goettingen.de/gretil.html#DipGuhs) — Dīpaṃkarabhadra.
+- [Ekādaśamukhahṛdaya](https://gretil.sub.uni-goettingen.de/gretil.html#Ekmuhr) — Compare the Ekādaśamukha version. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su015)
+- [Gaṇapatihṛdayadhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#GanphrdDhar)
+- [Grahamātṛkādhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#GrahmDha)
+- [Hayagrīvavidyā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su017)
+- [Khasarpaṇasādhana](https://gretil.sub.uni-goettingen.de/gretil.html#Khasarp)
+- [Advayasiddhi](https://gretil.sub.uni-goettingen.de/gretil.html#sa_lakSmINkarA-advayasiddhi) — Lakṣmīṅkarā.
+- [Mahāmaṇivipulavimānaviśvasupratiṣṭhitaguhyaparamarahasyakalparājadhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#MManivipulDh)
+- [Mahāmantrānusāriṇī](https://gretil.sub.uni-goettingen.de/gretil.html#Mahamantr)
+- [Mahāmāyūrīvidyārājñī](https://gretil.sub.uni-goettingen.de/gretil.html#MahMayur)
+- [Mahāpratisarā](https://gretil.sub.uni-goettingen.de/gretil.html#MPratisaraDh) — Compare the dhāraṇī, the Pañcarakṣā text and the Gilgit witness. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#MPratisaraP) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#MPratisaravGilg)
+- [Mahāpratisarāvidyāvidhi](https://gretil.sub.uni-goettingen.de/gretil.html#Mpvv)
+- [Mahāsāhasrapramardanī](https://gretil.sub.uni-goettingen.de/gretil.html#MahaSahpr)
+- [Mahāśītavatī](https://gretil.sub.uni-goettingen.de/gretil.html#MasitavDh) — Compare the Mahādaṇḍadhāraṇī version. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#MaDaDh)
+- [Mañjuśrīmūlakalpa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su041)
+- [Mañjuśrīnāmasaṃgīti](https://gretil.sub.uni-goettingen.de/gretil.html#Manjns) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#Manjns1)
+- [Mārīcīnāmadhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#MaricDha)
+- [Mekhalādhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#MekhalaDh)
+- [Mṛtyuvañcanasitatārāsādhana](https://gretil.sub.uni-goettingen.de/gretil.html#MrtvSitSadh)
+- [Mṛtyuvañcanatārāsādhana](https://gretil.sub.uni-goettingen.de/gretil.html#MrtvTarSadh)
+- [Mṛtyuvañcanopadeśatārāsādhana](https://gretil.sub.uni-goettingen.de/gretil.html#MrtvUTarSadh)
+- [Citralakṣaṇa](https://gretil.sub.uni-goettingen.de/gretil.html#NagCit) — Attributed to Nagnajit. Verify the textual history of the Sanskrit edition.
+- [Namaskāraikaviṃśatistotra](https://gretil.sub.uni-goettingen.de/gretil.html#Namask21st)
+- [Nityakarmapūjāvidhi](https://gretil.sub.uni-goettingen.de/gretil.html#Nityakpv)
+- [Pañcarakṣā](https://gretil.sub.uni-goettingen.de/gretil.html#PancaraksaALL) — Collection. Its five protections also have individual entries here.
+- [Pratisarākalpadhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#Pratisarakdh)
+- [Bhramahara Hevajrasādhana](https://gretil.sub.uni-goettingen.de/gretil.html#RatBhram) — Ratnākaraśānti.
+- [Pratimālakṣaṇa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Su059)
+- [Sarvadurgatipariśodhanatantra](https://gretil.sub.uni-goettingen.de/gretil.html#Sdurst)
+- [Sarvajñatākāradhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#Sjdh)
+- [Sarvatathāgatatattvasaṃgraha](https://gretil.sub.uni-goettingen.de/gretil.html#Sarvtattsamg)
+- [Sitātapatrā](https://gretil.sub.uni-goettingen.de/gretil.html#Sitatapatra)
+- [Stūpalakṣaṇakārikāvivecana](https://gretil.sub.uni-goettingen.de/gretil.html#Stupalaks)
+- [Tārābhaṭṭārikānāmāṣṭottaraśatakastotra](https://gretil.sub.uni-goettingen.de/gretil.html#Tarabhat108)
+- [Tārāsragdharāstotra](https://gretil.sub.uni-goettingen.de/gretil.html#Tarasradh)
+- [Mṛtyuvañcanopadeśa](https://gretil.sub.uni-goettingen.de/gretil.html#VagMrtyuv) — Vāgīśvarakīrti.
+- [Vajravidāraṇadhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#Vajvidarana) — Compare the form titled Vajravidāraṇī. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#Vajviddh)
+- [Vasudhārādhāraṇī](https://gretil.sub.uni-goettingen.de/gretil.html#VasudhaDh_v1) — Three records including a Gilgit witness. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#VasudhaDh_v2) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#VasudhaDh_v3)
+- [Caryāmelāvaṇapradīpa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa048) — Attributed to Āryadeva.
+- [Gurupañcāśikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa045)
+- [Acintyastava](https://gretil.sub.uni-goettingen.de/gretil.html#NagAst)
+- [Kriyāsaṃgrahakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa044)
+- [Lokātītastava](https://gretil.sub.uni-goettingen.de/gretil.html#NagLok)
+- [Pañcakrama](https://gretil.sub.uni-goettingen.de/gretil.html#NagPanc)
+- [Piṇḍīkrama](https://gretil.sub.uni-goettingen.de/gretil.html#NagPind)
+- [Sekoddeśa](https://gretil.sub.uni-goettingen.de/gretil.html#NarSeko) — Check Nāropa’s role in the linked text.
+- [Tattvajñānasaṃsiddhi](https://gretil.sub.uni-goettingen.de/gretil.html#SunyTattva) — Śūnyasamādhipāda.
+
+### Abhidharma and Yogācāra
+
+- [Mahāyānasūtrālaṃkārabhāṣya](https://gretil.sub.uni-goettingen.de/gretil.html#AsMahSuBr)
+- [Mahāyānasūtrālaṃkāra](https://gretil.sub.uni-goettingen.de/gretil.html#AsMahSu) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa030)
+- [Śrāvakabhūmi](https://gretil.sub.uni-goettingen.de/gretil.html#Sravbhu) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#SravbhuShuk)
+- [Śarīrārthagāthā](https://gretil.sub.uni-goettingen.de/gretil.html#AsYogCintSarir) — Part of the Yogācārabhūmi.
+- [Dharmaskandha](https://gretil.sub.uni-goettingen.de/gretil.html#Dhrmsk)
+- [Abhidharmasamuccayabhāṣya](https://gretil.sub.uni-goettingen.de/gretil.html#Abhsubh)
 - [Abhidharmasamuccaya](https://gretil.sub.uni-goettingen.de/gretil.html#AsAbhidhs)
 - [Bodhisattvabhūmi](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa034)
-- [Mahāyānasūtrālaṃkāra](https://gretil.sub.uni-goettingen.de/gretil.html#AsMahSu)
-- [Abhisamayālaṃkāra](https://gretil.sub.uni-goettingen.de/gretil.html#Abhis)
+- [Yogāvatāra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa046)
+- [Garbhasaṃgraha](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa008)
+- [Satyasiddhiśāstra](https://gretil.sub.uni-goettingen.de/gretil.html#HvSatss) — Harivarman. Verify the basis of the Sanskrit rendering.
+- [Bhavasaṃkrāntiṭīkā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa058)
+- [Madhyāntavibhāgakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa010)
+- [Dharmasaṃgraha](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa007)
 - [Ratnagotravibhāga](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa073)
-- [Triṃśikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa018)
-- [Viṃśatikā](https://gretil.sub.uni-goettingen.de/gretil.html#VasVimsvij)
-- [Tattvasaṃgraha of Śāntarakṣita](https://gretil.sub.uni-goettingen.de/gretil.html#SantTat)
-- [Pramāṇavārttika](https://gretil.sub.uni-goettingen.de/gretil.html#DhkPrvk)
-- [Nyāyabindu](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa057)
+- [Abhidharmakośabhāṣya](https://gretil.sub.uni-goettingen.de/gretil.html#Abhidhkbha)
+- [Abhidharmakośa](https://gretil.sub.uni-goettingen.de/gretil.html#AbhidhkK)
+- [Madhyāntavibhāgabhāṣya](https://gretil.sub.uni-goettingen.de/gretil.html#VasMadhyvbh)
+- [Pañcaskandhaprakaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa065)
+- [Triṃśikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa018) — Vasubandhu’s thirty verses on representation.
+- [Triṃśikābhāṣya](https://gretil.sub.uni-goettingen.de/gretil.html#SthirTrvbh) — Sthiramati.
+- [Trisvabhāvanirdeśa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa019)
+- [Viṃśatikā](https://gretil.sub.uni-goettingen.de/gretil.html#VasVimsvij) — Compare the independent verses. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa023)
+- [Viṃśatikāvṛtti](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa022)
+- [Vibhāṣāprabhāvṛtti](https://gretil.sub.uni-goettingen.de/gretil.html#VimAbhdip) — Commentary transmitted with the Abhidharmadīpa. Authorship uncertain.
+- [Abhidharmadīpa](https://gretil.sub.uni-goettingen.de/gretil.html#VimAbhdipKx) — Compare the extracted verses and the other edition. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#VimAbhdipK2)
+- [Sphuṭārthā Abhidharmakośavyākhyā](https://gretil.sub.uni-goettingen.de/gretil.html#YasSphut) — Yaśomitra.
+
+### Madhyamaka, ethics and the bodhisattva path
+
+- [Navaślokī](https://gretil.sub.uni-goettingen.de/gretil.html#KNavaslo) — Kambalapāda.
+- [Catuḥśatikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa028) — Āryadeva.
+- [Cittaviśuddhiprakaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa006)
+- [Pāramitāsamāsa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa050) — Āryaśūra.
+- [Vajrasūcī](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa020) — Check the attribution to Aśvaghoṣa and distinguish the Upaniṣad.
+- [Bodhipathapradīpa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa004) — Atiśa.
+- [Prasannapadā](https://gretil.sub.uni-goettingen.de/gretil.html#CandkPrasp) — Candrakīrti.
+- [Bodhisattvayogācāracatuḥśatakaṭīkā](https://gretil.sub.uni-goettingen.de/gretil.html#sa_candrakIrti-bodhisattvayogAcAracatuHzatakaTIkA) — Candrakīrti.
+- [Āpattideśanāvidhi](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa041)
+- [Bodhisattvādikarmikamārgāvatāradeśanā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa035)
+- [Caryāsaṃgrahapradīpa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa005)
+- [Cittotpādasaṃvaravidhikrama](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa040)
+- [Daśākuśalakarmapathadeśanā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa039)
+- [Gurukriyākrama](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa042)
+- [Mahāyānapathasādhanasaṃgraha](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa037)
+- [Samādhisaṃbhāraparivarta](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa043)
+- [Śaraṇagamanadeśanā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa036)
+- [Satyadvayāvatāra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa024)
+- [Sūtrārthasamuccayopadeśa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa038)
+- [Hastavālaprakaraṇavṛtti](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa009)
+- [Bhāvanākrama](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa047) — Kamalaśīla.
+- [Madhyamakāloka](https://gretil.sub.uni-goettingen.de/gretil.html#KamMadhy) — Kamalaśīla.
+- [Madhyamakāvatāra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa053) — Chapters 1–5 in this record.
+- [Bhavasaṅkrāntiparikathā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa067)
+- [Bodhicittavivaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#NagBhc) — Fragments.
+- [Dharmadhātugarbhavivaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#NagDharmadhatu)
+- [Mahāyānaviṃśikā](https://gretil.sub.uni-goettingen.de/gretil.html#NagMahyvim)
+- [Mūlamadhyamakakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#NagMmk) — Compare the record titled Madhyamakaśāstra. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa027)
+- [Pratītyasamutpādahṛdayakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa012)
+- [Pratītyasamutpādahṛdayavyākhyāna](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa013)
+- [Ratnāvalī of Nāgārjuna](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa025) — The second file covers chapters 1, 2 and 4. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#NagRatn)
+- [Śālistambakakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa062)
+- [Śālistambakamahāyānasūtraṭīkā](https://gretil.sub.uni-goettingen.de/gretil.html#NagSaliTik)
+- [Suhṛllekha](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa015)
+- [Śūnyatāsaptati](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa016)
+- [Vigrahavyāvartanī](https://gretil.sub.uni-goettingen.de/gretil.html#NagVigv) — Compare the verse text with the versions accompanied by prose. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#NagVvy) [Witness 3](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa021)
+- [Yuktiṣaṣṭikārikā](https://gretil.sub.uni-goettingen.de/gretil.html#NagYsk) — Distinguish surviving verses from restoration. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#NagYsk2)
+- [Bodhicaryāvatārapañjikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa054) — Prajñākaramati.
+- [Bodhicaryāvatāra](https://gretil.sub.uni-goettingen.de/gretil.html#SantBCA) — Śāntideva. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#SantBCA2)
+- [Śikṣāsamuccaya](https://gretil.sub.uni-goettingen.de/gretil.html#SantSs) — Śāntideva.
+- [Śikṣāsamuccayakārikā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa014) — Compare the verses collected separately.
+- [Bodhicittotpādasūtraśāstra](https://gretil.sub.uni-goettingen.de/gretil.html#VasBodhicit)
+
+### Buddhist logic, knowledge and debate
+
+- [Ālambanaparīkṣā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa001)
+- [Ālambanaparīkṣāvṛtti](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa002)
+- [Antarvyāptisamarthana](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa0556)
+- [Hetubinduṭīkā](https://gretil.sub.uni-goettingen.de/gretil.html#ArcHetub) — Arcaṭa. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#ArcHetub2)
 - [Hetubindu](https://gretil.sub.uni-goettingen.de/gretil.html#DhkHetub)
-- [Vādanyāya](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa064)
+- [Nyāyabindu](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa057) — Compare the Nyāyabinduprakaraṇa record. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DharmNyabipr)
+- [Pramāṇavārttika](https://gretil.sub.uni-goettingen.de/gretil.html#DhkPrvk) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#Pamanavartika)
+- [Pramāṇavārttikasvavṛtti](https://gretil.sub.uni-goettingen.de/gretil.html#DhkPvsv)
+- [Pramāṇaviniścaya](https://gretil.sub.uni-goettingen.de/gretil.html#Dhk_Prvi) — Fragment.
 - [Sambandhaparīkṣā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa063)
-- [Apohasiddhi](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa0551)
-- [Ratnakīrtinibandhāvalī](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa075) — Check overlap with the individual essays.
+- [Saṃtānāntarasiddhi](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa059)
+- [Vādanyāya](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa064)
+- [Dharmottarapradīpa](https://gretil.sub.uni-goettingen.de/gretil.html#DurvDharm) — Durvekamiśra.
+- [Hetubinduṭīkāloka](https://gretil.sub.uni-goettingen.de/gretil.html#DurvHettikal) — Durvekamiśra.
+- [Hetutattvopadeśa](https://gretil.sub.uni-goettingen.de/gretil.html#JitHetutat) — Jitāri. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#JitHetuTucci)
+- [Avayavinirākaraṇa](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa0554) — Paṇḍitāśoka.
+- [Sāmānyadūṣaṇadikprasāritā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa0555) — Paṇḍitāśoka.
+- [Apohasiddhi](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa0551) — Ratnakīrti.
+- [Kṣaṇabhaṅgasiddhi](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa0552) — Compare the direction of inference with the next entry.
+- [Kṣaṇabhaṅgasiddhi Vyatirekātmikā](https://gretil.sub.uni-goettingen.de/gretil.html#RatKsan) [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa0553)
+- [Ratnakīrtinibandhāvalī](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa075) — Collection with overlaps among the individual essays.
+- [Vādarahasya](https://gretil.sub.uni-goettingen.de/gretil.html#RatnVadarah)
+- [Pramāṇavārttikaṭīkā](https://gretil.sub.uni-goettingen.de/gretil.html#SbPramv) — Śākyabuddhi.
+- [Tattvasaṃgraha of Śāntarakṣita](https://gretil.sub.uni-goettingen.de/gretil.html#SantTat)
+- [Tarkabhāṣā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa072)
+- [Tarkarahasya](https://gretil.sub.uni-goettingen.de/gretil.html#Tarkrah) — The second link covers the Pratyakṣalakṣaṇa section. [Witness 2](https://gretil.sub.uni-goettingen.de/gretil.html#TarkrPl)
+- [Tarkaśāstra](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa069)
+- [Tattvaratnāvaloka](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa017)
+- [Upāyahṛdaya](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa070)
+- [Tarkasopāna](https://gretil.sub.uni-goettingen.de/gretil.html#VdyTarkasop)
+- [Saṃtānāntarasiddhiṭīkā](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa061) — Vinītadeva.
+
+<a id="j-works"></a>
+
+### Jain Sanskrit (79)
+
+The [British Library Jain manuscript catalogue](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=89) identifies works and commentators. The page links below use the PDF page numbers. Consult the full manuscript descriptions for the language of each layer. A Sanskrit title may accompany a Prakrit root text, a Sanskrit commentary and a Gujarati gloss. Check variant titles against the [Jain literature survey](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) and the [Jain logic bibliography](https://www.illc.uva.nl/medlogic/DDAHL/bib-jainlogicstudies.pdf).
+
+[Jain works in Sanskrit](#jain-works-in-sanskrit) · [Jain discipline, contemplation and worship in Sanskrit](#jain-discipline-contemplation-and-worship-in-sanskrit) · [Jain Sanskrit narratives and histories](#jain-sanskrit-narratives-and-histories) · [Jain Sanskrit language, poetics and mathematics](#jain-sanskrit-language-poetics-and-mathematics)
 
 ### Jain works in Sanskrit
 
-- [Tattvārthasūtra](https://sa.wikisource.org/wiki/तत्त्वार्थसूत्रम्) — A concise account of Jain doctrine.
-- [Āptamīmāṃsā](https://gretil.sub.uni-goettingen.de/gretil.html#SabhApt)
-- [Nyāyāvatāra](https://gretil.sub.uni-goettingen.de/gretil.html#SidNyayavNAV)
-- [Śāstravārtāsamuccaya](https://gretil.sub.uni-goettingen.de/gretil.html#HarSasv)
+- [Tattvārthasūtra](https://sa.wikisource.org/wiki/तत्त्वार्थसूत्रम्) — Compare the Śvetāmbara and Digambara recensions.
+- [Tattvārthādhigamabhāṣya](https://journals.wsiz.edu.pl/sh/article/download/154/7-1-2023/265) — Commentary associated with Umāsvāti.
+- [Sarvārthasiddhi](https://journals.wsiz.edu.pl/sh/article/download/154/7-1-2023/265) — Pūjyapāda.
+- [Tattvārtharājavārttika](https://journals.wsiz.edu.pl/sh/article/download/154/7-1-2023/265) — Akalaṅka.
+- [Tattvārthaślokavārttika](https://journals.wsiz.edu.pl/sh/article/download/154/7-1-2023/265) — Vidyānanda.
+- [Praśamarati](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=104) — Also called Praśamaratiprakaraṇa.
+- [Āptamīmāṃsā](https://gretil.sub.uni-goettingen.de/gretil.html#SabhApt) — Samantabhadra. Also known as Devāgamastotra.
+- [Yuktyanuśāsana](https://fitelson.org/piksi/handbook_of_logical_thought_in_india.pdf#page=51) — Samantabhadra.
+- [Aṣṭaśatī](https://jainqq.org/booktext/Akalanka_as_a_Logician/250008) — Akalaṅka on the Āptamīmāṃsā.
+- [Aṣṭasahasrī](https://fitelson.org/piksi/handbook_of_logical_thought_in_india.pdf#page=51) — Vidyānanda. Identify the base verses and both commentary layers.
+- [Nyāyāvatāra](https://gretil.sub.uni-goettingen.de/gretil.html#SidNyayavNAV) — Compare the commentary in the same file.
+- [Nyāyāvatāravivṛti](https://gretil.sub.uni-goettingen.de/gretil.html#SidNyayavNAV) — Siddharṣigaṇin.
+- [Nyāyapraveśapravṛtti](https://gretil.sub.uni-goettingen.de/gretil.html#DSBC_Sa066) — Haribhadrasūri on Buddhist logic. Check the title against the manuscript.
+- [Śāstravārtāsamuccaya](https://gretil.sub.uni-goettingen.de/gretil.html#HarSasv) — Haribhadra.
+- [Ṣaḍdarśanasamuccaya](https://www.wisdomlib.org/jainism/essay/yogadrstisamuccaya-of-haribhadra-suri/d/doc628042.html) — Haribhadra.
+- [Anekāntajayapatākā](https://www.wisdomlib.org/jainism/essay/yogadrstisamuccaya-of-haribhadra-suri/d/doc628042.html) — Haribhadra.
+- [Anekāntavādapraveśa](https://www.wisdomlib.org/jainism/essay/yogadrstisamuccaya-of-haribhadra-suri/d/doc628042.html) — Haribhadra.
+- [Laghīyastraya](https://jainqq.org/booktext/Akalanka_as_a_Logician/250008) — Akalaṅka.
+- [Nyāyaviniścaya](https://jainqq.org/booktext/Akalanka_as_a_Logician/250008) — Akalaṅka.
+- [Pramāṇasaṃgraha](https://jainqq.org/booktext/Akalanka_as_a_Logician/250008) — Akalaṅka.
+- [Siddhiviniścaya](https://jainqq.org/booktext/Akalanka_as_a_Logician/250008) — Akalaṅka.
+- [Parīkṣāmukha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Māṇikyanandin.
+- [Prameyakamalamārtaṇḍa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Prabhācandra.
+- [Nyāyakumudacandra](https://fitelson.org/piksi/handbook_of_logical_thought_in_india.pdf#page=51) — Prabhācandra.
+- [Pramāṇanayatattvālokālaṃkāra](https://fitelson.org/piksi/handbook_of_logical_thought_in_india.pdf#page=51) — Vādidevasūri.
+- [Syādvādaratnākara](https://fitelson.org/piksi/handbook_of_logical_thought_in_india.pdf#page=51) — Vādidevasūri.
+- [Pramāṇamīmāṃsā](https://fitelson.org/piksi/handbook_of_logical_thought_in_india.pdf#page=51) — Hemacandra.
+- [Syādvādamañjarī](https://fitelson.org/piksi/handbook_of_logical_thought_in_india.pdf#page=51) — Malliṣeṇa.
+
+### Jain discipline, contemplation and worship in Sanskrit
+
+- [Yogaśāstra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=105) — Hemacandra. Check which chapters are present in each manuscript.
+- [Yogabindu](https://www.wisdomlib.org/jainism/essay/yogadrstisamuccaya-of-haribhadra-suri/d/doc628042.html) — Haribhadra.
+- [Yogadṛṣṭisamuccaya](https://www.wisdomlib.org/jainism/essay/yogadrstisamuccaya-of-haribhadra-suri/d/doc628042.html) — Haribhadra.
+- [Ṣoḍaśaka](https://www.wisdomlib.org/jainism/essay/yogadrstisamuccaya-of-haribhadra-suri/d/doc628042.html) — Haribhadra.
+- [Ratnakaraṇḍaśrāvakācāra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Samantabhadra.
+- [Ācārasārasaṃgraha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Vīranandin.
+- [Samādhitantra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Pūjyapāda.
+- [Subhāṣitaratnasandoha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Amitagati.
+- [Sadbodhacandrodaya](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Padmanandin.
+- [Sajjanacittavallabha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Malliṣeṇa.
+- [Bhairavapadmāvatīkalpa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=123)
+- [Pratiṣṭhātilaka](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=126) — Nemicandrasūri.
+- [Svayambhūstotra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=126) — Samantabhadra.
+- [Akalaṅkāṣṭaka](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=126)
+- [Aṣṭasahasranāmastotra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=126) — Jinasena.
+- [Ekībhāvastotra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=126) — Vādirāja.
+- [Viṣāpahārastotra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=126) — Dhanañjaya.
+- [Bhaktāmarastotra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=114) — Mānatuṅga. Compare the Śvetāmbara and Digambara witnesses.
+- [Kalyāṇamandirastotra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=126) — Attributed to Siddhasena.
+- [Ratnākarapañcaviṃśatikā](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=115) — Ratnākara.
+- [Śobhanastutayaḥ](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=115) — Śobhana.
+
+### Jain Sanskrit narratives and histories
+
+- [Triṣaṣṭiśalākāpuruṣacaritra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=109) — Hemacandra.
+- [Pariśiṣṭaparvan](https://jainworld.jainworld.com/JWEnglish/Jain%20texts%20of%20history.pdf#page=10) — Hemacandra’s accounts of Jain elders.
+- [Prabandhacintāmaṇi](https://jainworld.jainworld.com/JWEnglish/Jain%20texts%20of%20history.pdf#page=10) — Merutuṅga.
+- [Prabandhakośa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=111) — Rājaśekharasūri.
+- [Kumārapālacaritra of Jinamaṇḍanagaṇi](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=111)
+- [Vastupālacaritra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=111) — Jinaharṣagaṇi.
+- [Sukṛtasaṃkīrtana](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=111) — Arisiṃha.
+- [Kīrtikaumudī](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=111) — Someśvara.
+- [Jagaḍūcarita](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=111) — Sarvāṇandasūri.
+- [Bhojacaritra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=111) — Rājavallabha.
+- [Samarādityasaṃkṣepa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=110) — Pradyumnasūri. Compare Haribhadra’s Prakrit narrative.
+- [Yaśodharacarita of Māṇikyasūri](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=110)
+- [Ādipurāṇa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Jinasena. First part of the Jain Mahāpurāṇa.
+- [Uttarapurāṇa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Guṇabhadra. Continuation of the Ādipurāṇa.
+- [Harivaṃśapurāṇa of Jinasena](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Distinguish this Jain narrative from the supplement to the Mahābhārata.
+- [Śāntipurāṇa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Asaga. The British Library record covers cantos 1–12.
+- [Nemināthapurāṇa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Brahma Nemidatta.
+- [Yaśodharacarita of Sakalakīrti](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125)
+- [Kṣatracūḍāmaṇi](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Vādībhasiṃha.
+
+### Jain Sanskrit language, poetics and mathematics
+
+- [Jainendravyākaraṇa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=128) — Pūjyapāda.
+- [Siddhahemaśabdānuśāsana](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=128) — Hemacandra. The last chapter also treats Middle Indic languages.
+- [Liṅgānuśāsana of Hemacandra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=128)
+- [Abhidhānacintāmaṇi](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=129) — Hemacandra.
+- [Anekārthasaṃgraha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=129) — Hemacandra.
+- [Uṇādināmamālā](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=129) — Śubhaśīlagaṇi.
+- [Chandoratnāvalī](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=129) — Amaracandrasūri.
+- [Chandonuśāsana of Hemacandra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=129)
+- [Kāvyakalpalatāvṛtti](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=130) — Amaracandra.
+- [Alaṃkāracūḍāmaṇi](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=130) — Hemacandra.
+- [Gaṇitasārasaṃgraha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=130) — Mahāvīrācārya.
+
+<a id="p-works"></a>
+
+### Pali (161)
+
+The links cover all 225 volume groups in the [Roman-script Chaṭṭha Saṅgāyana index](https://tipitaka.org/romn/) and the [GRETIL Pali listings](https://gretil.sub.uni-goettingen.de/gretil.html#Pali). A link opens the first section of a volume. Where the edition binds two works together, their links can coincide. Use [SuttaCentral](https://suttacentral.net/pitaka) to compare discourse references. Keep commentaries, subcommentaries and later manuals separate from the root texts. The Netti, Peṭakopadesa and Milindapañha are grouped separately because their placement varies by edition.
+
+[Pali monastic discipline](#pali-monastic-discipline) · [Pali discourses and the smaller collection](#pali-discourses-and-the-smaller-collection) · [Pali Abhidhamma](#pali-abhidhamma) · [Pali works whose canonical placement varies](#pali-works-whose-canonical-placement-varies) · [Pali commentaries](#pali-commentaries) · [Pali manuals and further commentaries](#pali-manuals-and-further-commentaries) · [Pali histories, devotion and stories](#pali-histories-devotion-and-stories) · [Pali maxims, grammar, lexicons and poetics](#pali-maxims-grammar-lexicons-and-poetics)
+
+### Pali monastic discipline
+
+- [Pārājika](https://tipitaka.org/romn/#4) — Opening portion of the Suttavibhaṅga. [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Paraj)
+- [Pācittiya](https://tipitaka.org/romn/#10) — Includes the Bhikkhunīvibhaṅga in this edition. [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Pacit)
+- [Mahāvagga](https://tipitaka.org/romn/#22) — First collection of Khandhakas. [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Mahavag)
+- [Cūḷavagga](https://tipitaka.org/romn/#33) — Also spelled Cullavagga. [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Cullav)
+- [Parivāra](https://tipitaka.org/romn/#46) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Pariva)
+
+### Pali discourses and the smaller collection
+
+- [Dīgha Nikāya](https://tipitaka.org/romn/#67) — Long discourses. [Vol. 2](https://tipitaka.org/romn/#81) [Vol. 3](https://tipitaka.org/romn/#92) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Digh)
+- [Majjhima Nikāya](https://tipitaka.org/romn/#105) — Middle-length discourses. [Vol. 2](https://tipitaka.org/romn/#111) [Vol. 3](https://tipitaka.org/romn/#117) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Majjhim)
+- [Saṃyutta Nikāya](https://tipitaka.org/romn/#124) — Discourses arranged by topic. [Vol. 2](https://tipitaka.org/romn/#136) [Vol. 3](https://tipitaka.org/romn/#147) [Vol. 4](https://tipitaka.org/romn/#161) [Vol. 5](https://tipitaka.org/romn/#172) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Samyutt)
+- [Aṅguttara Nikāya](https://tipitaka.org/romn/#186) — Discourses arranged by number. [Vol. 2](https://tipitaka.org/romn/#207) [Vol. 3](https://tipitaka.org/romn/#227) [Vol. 4](https://tipitaka.org/romn/#246) [Vol. 5](https://tipitaka.org/romn/#275) [Vol. 6](https://tipitaka.org/romn/#305) [Vol. 7](https://tipitaka.org/romn/#319) [Vol. 8](https://tipitaka.org/romn/#331) [Vol. 9](https://tipitaka.org/romn/#343) [Vol. 10](https://tipitaka.org/romn/#354) [Vol. 11](https://tipitaka.org/romn/#378) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Angutt)
+- [Khuddakapāṭha](https://tipitaka.org/romn/#384) — The Khuddaka Nikāya starts here. [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Khuddp)
+- [Dhammapada](https://tipitaka.org/romn/#394) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Dhammap)
+- [Udāna](https://tipitaka.org/romn/#421) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Udana)
+- [Itivuttaka](https://tipitaka.org/romn/#430) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Itivutt)
+- [Suttanipāta](https://tipitaka.org/romn/#435) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Suttanip)
+- [Vimānavatthu](https://tipitaka.org/romn/#441) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Vimanav)
+- [Petavatthu](https://tipitaka.org/romn/#444) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Petav)
+- [Theragāthā](https://tipitaka.org/romn/#449) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Therag)
+- [Therīgāthā](https://tipitaka.org/romn/#471) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Therig)
+- [Apadāna](https://tipitaka.org/romn/#488) — Include the verses of both elders and elder nuns. [Vol. 2](https://tipitaka.org/romn/#531) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Apadana)
+- [Buddhavaṃsa](https://tipitaka.org/romn/#550) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Buddhav)
+- [Cariyāpiṭaka](https://tipitaka.org/romn/#580) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Cariyap)
+- [Jātaka](https://tipitaka.org/romn/#584) — Keep the verses distinct from their surrounding commentary stories. [Vol. 2](https://tipitaka.org/romn/#601) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Jataka)
+- [Mahāniddesa](https://tipitaka.org/romn/#608) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Niddesa)
+- [Cūḷaniddesa](https://tipitaka.org/romn/#625) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Niddesa)
+- [Paṭisambhidāmagga](https://tipitaka.org/romn/#629) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Patisam)
+
+### Pali Abhidhamma
+
+- [Dhammasaṅgaṇī](https://tipitaka.org/romn/#656) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Dhamsan)
+- [Vibhaṅga](https://tipitaka.org/romn/#662) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Vibhang)
+- [Dhātukathā](https://tipitaka.org/romn/#681) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Dhatuka)
+- [Puggalapaññatti](https://tipitaka.org/romn/#697) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Puggalap)
+- [Kathāvatthu](https://tipitaka.org/romn/#700) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Kathavat)
+- [Yamaka](https://tipitaka.org/romn/#732) [Vol. 2](https://tipitaka.org/romn/#738) [Vol. 3](https://tipitaka.org/romn/#742) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Yamaka)
+- [Paṭṭhāna](https://tipitaka.org/romn/#745) [Vol. 2](https://tipitaka.org/romn/#754) [Vol. 3](https://tipitaka.org/romn/#772) [Vol. 4](https://tipitaka.org/romn/#783) [Vol. 5](https://tipitaka.org/romn/#805) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Patthana)
+
+### Pali works whose canonical placement varies
+
+- [Nettippakaraṇa](https://tipitaka.org/romn/#633) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Nettip)
+- [Peṭakopadesa](https://tipitaka.org/romn/#646) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Petako)
+- [Milindapañha](https://tipitaka.org/romn/#640) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Milindap)
+- [Suttasaṅgaha](https://gretil.sub.uni-goettingen.de/gretil.html#Suttasam) — Consult the GRETIL paracanonical listing separately.
+
+### Pali commentaries
+
+- [Samantapāsādikā](https://tipitaka.org/romn/#828) — Vinaya. [Vol. 2](https://tipitaka.org/romn/#835) [Vol. 3](https://tipitaka.org/romn/#845) [Vol. 4](https://tipitaka.org/romn/#856) [Vol. 5](https://tipitaka.org/romn/#869) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Samantp)
+- [Sumaṅgalavilāsinī](https://tipitaka.org/romn/#890) — Dīgha Nikāya. [Vol. 2](https://tipitaka.org/romn/#905) [Vol. 3](https://tipitaka.org/romn/#916)
+- [Papañcasūdanī](https://tipitaka.org/romn/#929) — Majjhima Nikāya. [Vol. 2](https://tipitaka.org/romn/#936) [Vol. 3](https://tipitaka.org/romn/#942)
+- [Sāratthappakāsinī](https://tipitaka.org/romn/#949) — Saṃyutta Nikāya. [Vol. 2](https://tipitaka.org/romn/#962) [Vol. 3](https://tipitaka.org/romn/#973) [Vol. 4](https://tipitaka.org/romn/#987) [Vol. 5](https://tipitaka.org/romn/#998)
+- [Manorathapūraṇī](https://tipitaka.org/romn/#1012) — Aṅguttara Nikāya. [Vol. 2](https://tipitaka.org/romn/#1033) [Vol. 3](https://tipitaka.org/romn/#1052) [Vol. 4](https://tipitaka.org/romn/#1069) [Vol. 5](https://tipitaka.org/romn/#1098) [Vol. 6](https://tipitaka.org/romn/#1124) [Vol. 7](https://tipitaka.org/romn/#1137) [Vol. 8](https://tipitaka.org/romn/#1145) [Vol. 9](https://tipitaka.org/romn/#1155) [Vol. 10](https://tipitaka.org/romn/#1160) [Vol. 11](https://tipitaka.org/romn/#1176)
+- [Paramatthajotikā on the Khuddakapāṭha](https://tipitaka.org/romn/#1180)
+- [Dhammapadaṭṭhakathā](https://tipitaka.org/romn/#1191)
+- [Paramatthadīpanī on the Udāna](https://tipitaka.org/romn/#1219)
+- [Paramatthadīpanī on the Itivuttaka](https://tipitaka.org/romn/#1229)
+- [Paramatthajotikā on the Suttanipāta](https://tipitaka.org/romn/#1235)
+- [Paramatthadīpanī on the Vimānavatthu](https://tipitaka.org/romn/#1241)
+- [Paramatthadīpanī on the Petavatthu](https://tipitaka.org/romn/#1245)
+- [Paramatthadīpanī on the Theragāthā](https://tipitaka.org/romn/#1251) [Vol. 2](https://tipitaka.org/romn/#1256)
+- [Paramatthadīpanī on the Therīgāthā](https://tipitaka.org/romn/#1275)
+- [Visuddhajanavilāsinī](https://tipitaka.org/romn/#1292) — Apadāna.
+- [Madhuratthavilāsinī](https://tipitaka.org/romn/#1336) — Buddhavaṃsa. Also listed as Madhuratthappakāsinī.
+- [Paramatthadīpanī on the Cariyāpiṭaka](https://tipitaka.org/romn/#1366)
+- [Jātakaṭṭhakathā](https://tipitaka.org/romn/#1371) — Includes framing stories and accounts of former births. [Vol. 2](https://tipitaka.org/romn/#1374) [Vol. 3](https://tipitaka.org/romn/#1377) [Vol. 4](https://tipitaka.org/romn/#1384) [Vol. 5](https://tipitaka.org/romn/#1392) [Vol. 6](https://tipitaka.org/romn/#1398) [Vol. 7](https://tipitaka.org/romn/#1400)
+- [Saddhammappajotikā on the Mahāniddesa](https://tipitaka.org/romn/#1402)
+- [Saddhammappajotikā on the Cūḷaniddesa](https://tipitaka.org/romn/#1420)
+- [Saddhammappakāsinī](https://tipitaka.org/romn/#1423) — Paṭisambhidāmagga.
+- [Nettippakaraṇa-aṭṭhakathā](https://tipitaka.org/romn/#1448)
+- [Atthasālinī](https://tipitaka.org/romn/#1457) — Dhammasaṅgaṇī.
+- [Sammohavinodanī](https://tipitaka.org/romn/#1466) — Vibhaṅga.
+- [Pañcapakaraṇa-aṭṭhakathā](https://tipitaka.org/romn/#1485) — The remaining five Abhidhamma books.
+
+### Pali manuals and further commentaries
+
+- [Sāratthadīpanī](https://tipitaka.org/romn/#1552) [Vol. 2](https://tipitaka.org/romn/#1555) [Vol. 3](https://tipitaka.org/romn/#1560)
+- [Dvemātikā](https://tipitaka.org/romn/#1609)
+- [Kaṅkhāvitaraṇī](https://tipitaka.org/romn/#1609)
+- [Vinayasaṅgaha](https://tipitaka.org/romn/#1622)
+- [Vajirabuddhiṭīkā](https://tipitaka.org/romn/#1658)
+- [Vimativinodanī](https://tipitaka.org/romn/#1665)
+- [Vinayālaṅkāraṭīkā](https://tipitaka.org/romn/#1723)
+- [Kaṅkhāvitaraṇīpurāṇaṭīkā](https://tipitaka.org/romn/#1760)
+- [Vinayavinicchaya](https://tipitaka.org/romn/#1770)
+- [Uttaravinicchaya](https://tipitaka.org/romn/#1770)
+- [Vinayavinicchayaṭīkā](https://tipitaka.org/romn/#1778)
+- [Pācityādiyojanā](https://tipitaka.org/romn/#1823)
+- [Khuddasikkhā](https://tipitaka.org/romn/#1829)
+- [Mūlasikkhā](https://tipitaka.org/romn/#1829)
+- [Dīghanikāyaṭīkā](https://tipitaka.org/romn/#1837) [Vol. 2](https://tipitaka.org/romn/#1852) [Vol. 3](https://tipitaka.org/romn/#1863)
+- [Sīlakkhandhavagga-abhinavaṭīkā](https://tipitaka.org/romn/#1875) [Vol. 2](https://tipitaka.org/romn/#1878)
+- [Majjhimanikāyaṭīkā](https://tipitaka.org/romn/#1892) [Vol. 2](https://tipitaka.org/romn/#1899) [Vol. 3](https://tipitaka.org/romn/#1905)
+- [Saṃyuttanikāyaṭīkā](https://tipitaka.org/romn/#1912) [Vol. 2](https://tipitaka.org/romn/#1925) [Vol. 3](https://tipitaka.org/romn/#1936) [Vol. 4](https://tipitaka.org/romn/#1950) [Vol. 5](https://tipitaka.org/romn/#1961)
+- [Aṅguttaranikāyaṭīkā](https://tipitaka.org/romn/#1975) [Vol. 2](https://tipitaka.org/romn/#1995) [Vol. 3](https://tipitaka.org/romn/#2055) [Vol. 4](https://tipitaka.org/romn/#2096)
+- [Nettippakaraṇaṭīkā](https://tipitaka.org/romn/#2126)
+- [Nettivibhāvinī](https://tipitaka.org/romn/#2134)
+- [Dhammasaṅgaṇīmūlaṭīkā](https://tipitaka.org/romn/#2142)
+- [Vibhaṅgamūlaṭīkā](https://tipitaka.org/romn/#2152)
+- [Pañcapakaraṇamūlaṭīkā](https://tipitaka.org/romn/#2171)
+- [Dhammasaṅgaṇīanuṭīkā](https://tipitaka.org/romn/#2177)
+- [Pañcapakaraṇaanuṭīkā](https://tipitaka.org/romn/#2186)
+- [Abhidhammāvatāra](https://tipitaka.org/romn/#2193)
+- [Nāmarūpapariccheda](https://tipitaka.org/romn/#2193)
+- [Abhidhammatthasaṅgaha](https://tipitaka.org/romn/#2251)
+- [Abhidhammāvatārapurāṇaṭīkā](https://tipitaka.org/romn/#2270)
+- [Abhidhammamātikā](https://tipitaka.org/romn/#2297)
+- [Visuddhimagga](https://tipitaka.org/romn/#2308) [Vol. 2](https://tipitaka.org/romn/#2321) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Visuddh)
+- [Visuddhimaggamahāṭīkā](https://tipitaka.org/romn/#2334) [Vol. 2](https://tipitaka.org/romn/#2347)
+- [Visuddhimagga Nidānakathā](https://tipitaka.org/romn/#2360) — Introductory account.
+- [Pucchā-vissajjanā collection](https://tipitaka.org/romn/#2399) — Seven sets of questions and answers on the canon and commentaries. [Vol. 2](https://tipitaka.org/romn/#2403) [Vol. 3](https://tipitaka.org/romn/#2406) [Vol. 4](https://tipitaka.org/romn/#2412) [Vol. 5](https://tipitaka.org/romn/#2414) [Vol. 6](https://tipitaka.org/romn/#2420) [Vol. 7](https://tipitaka.org/romn/#2422)
+- [Paramatthadīpanī on the Abhidhammatthasaṅgaha](https://tipitaka.org/romn/#2433)
+- [Anudīpanī](https://tipitaka.org/romn/#2447)
+- [Paṭṭhānuddesadīpanī](https://tipitaka.org/romn/#2457)
+- [Sīmavisodhanī](https://tipitaka.org/romn/#2789)
+- [Milindaṭīkā](https://tipitaka.org/romn/#2834)
+- [Upāsakajanālaṅkāra](https://gretil.sub.uni-goettingen.de/gretil.html#Upasaka)
+- [Lokappadīpakasāra](https://gretil.sub.uni-goettingen.de/gretil.html#Lokapp)
+
+### Pali histories, devotion and stories
+
+- [Dīpavaṃsa](https://gretil.sub.uni-goettingen.de/gretil.html#Dipav)
+- [Dīpavaṃsa continuation](https://gretil.sub.uni-goettingen.de/gretil.html#Dipav2) — Modern work. Check rights independently.
+- [Mahāvaṃsa](https://tipitaka.org/romn/#2539) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Mahav)
+- [Cūḷaganthavaṃsa](https://tipitaka.org/romn/#2533)
+- [Sāsanavaṃsa](https://tipitaka.org/romn/#2603)
+- [Thūpavaṃsa](https://tipitaka.org/romn/#2801)
+- [Dāṭhāvaṃsa](https://tipitaka.org/romn/#2816)
+- [Dhātuvaṃsa](https://tipitaka.org/romn/#2820) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Dhatuv)
+- [Hatthavanagallavihāravaṃsa](https://tipitaka.org/romn/#2826) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Hatthav)
+- [Jinacarita](https://tipitaka.org/romn/#2828) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Jinac)
+- [Jinavaṃsadīpa](https://tipitaka.org/romn/#2830) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Jinvd)
+- [Telakaṭāhagāthā](https://tipitaka.org/romn/#2832) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Telaka)
+- [Samantakūṭavaṇṇanā](https://tipitaka.org/romn/#2852)
+- [Namakkāraṭīkā](https://tipitaka.org/romn/#2482)
+- [Mahāpaṇāma](https://tipitaka.org/romn/#2485)
+- [Lakkhaṇāto Buddhathomanāgāthā](https://tipitaka.org/romn/#2489)
+- [Sutavandanā](https://tipitaka.org/romn/#2493)
+- [Kamalāñjali](https://tipitaka.org/romn/#2495)
+- [Jinālaṅkāra](https://tipitaka.org/romn/#2497)
+- [Pajjamadhu](https://tipitaka.org/romn/#2528)
+- [Buddhaguṇagāthāvalī](https://tipitaka.org/romn/#2530)
+- [Rasavāhinī](https://tipitaka.org/romn/#2783)
+- [Vessantaragīti](https://tipitaka.org/romn/#2796)
+
+### Pali maxims, grammar, lexicons and poetics
+
+- [Lokanīti](https://tipitaka.org/romn/#2718)
+- [Suttantanīti](https://tipitaka.org/romn/#2726)
+- [Sūrassatinīti](https://tipitaka.org/romn/#2729)
+- [Mahārahanīti](https://tipitaka.org/romn/#2733)
+- [Dhammanīti](https://tipitaka.org/romn/#2739)
+- [Kavidappaṇanīti](https://tipitaka.org/romn/#2741)
+- [Nītimañjarī](https://tipitaka.org/romn/#2756)
+- [Naradakkhadīpanī](https://tipitaka.org/romn/#2758)
+- [Caturārakkhadīpanī](https://tipitaka.org/romn/#2773)
+- [Cāṇakyanīti](https://tipitaka.org/romn/#2780)
+- [Niruttidīpanī](https://tipitaka.org/romn/#2425)
+- [Kaccāyanabyākaraṇa](https://tipitaka.org/romn/#2616)
+- [Moggallānabyākaraṇa](https://tipitaka.org/romn/#2626) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Mogg)
+- [Saddanīti](https://tipitaka.org/romn/#2635) — Padamālā, Dhātumālā and Suttamālā. [Vol. 2](https://tipitaka.org/romn/#2651) [Vol. 3](https://tipitaka.org/romn/#11547)
+- [Padarūpasiddhi](https://tipitaka.org/romn/#2657) — Compare the Mahārūpasiddhi record. [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Mahrups)
+- [Moggallānapañcikā](https://tipitaka.org/romn/#2665)
+- [Payogasiddhi](https://tipitaka.org/romn/#2673)
+- [Vuttodaya](https://tipitaka.org/romn/#2681)
+- [Abhidhānappadīpikā](https://tipitaka.org/romn/#2688) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Abhidhp)
+- [Abhidhānappadīpikāṭīkā](https://tipitaka.org/romn/#2693)
+- [Subodhālaṅkāra](https://tipitaka.org/romn/#2698) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Subodhal)
+- [Subodhālaṅkāraṭīkā](https://tipitaka.org/romn/#2704)
+- [Bālāvatāra](https://tipitaka.org/romn/#2711) — Check the commentary bundled with the base text. [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Balavat)
+- [Moggallāna Vuttivivaraṇapañcikā](https://tipitaka.org/romn/#2799)
+- [Dhātupāṭhavilāsinī](https://tipitaka.org/romn/#2818) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Dhatupv)
+- [Padamañjarī](https://tipitaka.org/romn/#2837) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Pdmnj)
+- [Padasādhana](https://tipitaka.org/romn/#2839) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Padsadh)
+- [Saddabindu](https://tipitaka.org/romn/#2841) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Saddab)
+- [Kaccāyanadhātumañjūsā](https://tipitaka.org/romn/#2843) [GRETIL](https://gretil.sub.uni-goettingen.de/gretil.html#Kaccdh)
+- [Kaccāyanasuttaniddesa](https://gretil.sub.uni-goettingen.de/gretil.html#ChapKaccsn)
+- [Vākyamālā](https://gretil.sub.uni-goettingen.de/gretil.html#Vakyamal)
+- [Kārikā of Dhammasenāpati](https://gretil.sub.uni-goettingen.de/gretil.html#DhamsenpKar)
+- [Kaccāyanabheda](https://gretil.sub.uni-goettingen.de/gretil.html#MYasKacbhe)
+- [Saddatthabhedacintā](https://gretil.sub.uni-goettingen.de/gretil.html#Saddatbhed)
+- [Kaccāyanasāra](https://gretil.sub.uni-goettingen.de/gretil.html#YasKacsar)
+
+<a id="r-works"></a>
+
+### Prakrit and related languages (112)
+
+Start with the [Śvetāmbara lists](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/) and the [Digambara account](https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/). Communities differ on the contents of the canon. The eleven surviving Aṅgas are listed here. The lost Dṛṣṭivāda and the fourteen Pūrvas are references for research only. Check each recension for Ardhamāgadhī, Jain Māhārāṣṭrī, Jain Śaurasenī and mixed passages. Sanskrit titles beside Prakrit titles are lookup aids.
+
+Compare [GRETIL’s Prakrit catalogue](https://gretil.sub.uni-goettingen.de/gretil.html#Prakrit) and [Andrew Ollett’s digital text inventory](https://github.com/aso2101/prakrit_texts). For planned, incomplete or fragmentary editions, establish the available extent first. The last subsections include literary Prakrit beyond the Jain tradition and a separately labelled Apabhramsha witness.
+
+[Prakrit Aṅgas](#prakrit-aṅgas) · [Prakrit Upāṅgas](#prakrit-upāṅgas) · [Prakrit root texts, discipline and appendices](#prakrit-root-texts-discipline-and-appendices) · [Prakrit miscellanies](#prakrit-miscellanies) · [Digambara Prakrit and mixed commentaries](#digambara-prakrit-and-mixed-commentaries) · [Other Middle Indic Buddhist verse](#other-middle-indic-buddhist-verse) · [Prakrit teaching, exegesis and calculations](#prakrit-teaching-exegesis-and-calculations) · [Prakrit stories, literature and scholarship](#prakrit-stories-literature-and-scholarship) · [Related Apabhramsha witnesses](#related-apabhramsha-witnesses)
+
+### Prakrit Aṅgas
+
+- [Āyāraṃga](https://gretil.sub.uni-goettingen.de/gretil.html#Ayar) — Ācārāṅga.
+- [Sūyagaḍa](https://gretil.sub.uni-goettingen.de/gretil.html#Suyagad) — Sūtrakṛtāṅga. The linked witness covers the first part.
+- [Ṭhāṇaṃga](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Sthānāṅga.
+- [Samavāyaṃga](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Samavāyāṅga.
+- [Viyāhapannatti](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Bhagavaī, also called Vyākhyāprajñapti or Bhagavatī.
+- [Nāyādhammakahāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Jñātādharmakathā.
+- [Uvāsagadasāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Upāsakadaśāḥ.
+- [Antagaḍadasāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Antakṛddaśāḥ.
+- [Aṇuttarovavāiyadasāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Anuttaropapātikadaśāḥ.
+- [Paṇhāvāgaraṇa](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Praśnavyākaraṇa.
+- [Vivāgasuya](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/angas/) — Vipākaśruta.
+
+### Prakrit Upāṅgas
+
+- [Uvavāiya](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Aupapātika.
+- [Rāyapaseṇiya](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Rājapraśnīya.
+- [Jīvājīvābhigama](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/)
+- [Pannavaṇā](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Prajñāpanā.
+- [Sūriyapannatti](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Sūryaprajñapti.
+- [Jambūdivapannatti](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Jambūdvīpaprajñapti.
+- [Candapannatti](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Candraprajñapti.
+- [Nirayāvaliyāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Narakāvalikā or Nirayāvalikā.
+- [Kappāvaḍaṃsiāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Kalpāvataṃsikāḥ.
+- [Pupphiāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Puṣpikāḥ.
+- [Pupphacūliāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Puṣpacūlikāḥ.
+- [Vaṇhidasāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/upangas/) — Vṛṣṇidaśāḥ.
+
+### Prakrit root texts, discipline and appendices
+
+- [Dasaveyāliya](https://gretil.sub.uni-goettingen.de/gretil.html#Dasavey) — Daśavaikālika.
+- [Uttarajjhayaṇa](https://gretil.sub.uni-goettingen.de/gretil.html#Uttaraj) — Uttarādhyayana.
+- [Āvassaya](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/mula-sutras/) — Āvaśyaka.
+- [Piṇḍanijjutti](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/mula-sutras/) — Piṇḍaniryukti.
+- [Ohanijjutti](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/mula-sutras/) — Oghaniryukti. Some lists group the two niryuktis in one slot.
+- [Āyāradasāo](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/cheda-sutras/) — Daśāśrutaskandha. Check its eighth section against the separately circulating Kalpasūtra.
+- [Kappasutta](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=91) — Kalpasūtra. Record the relationship to the preceding collection.
+- [Bihākappa](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/cheda-sutras/) — Bṛhatkalpa.
+- [Vavahāra](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/cheda-sutras/) — Vyavahāra.
+- [Nisīha](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/cheda-sutras/) — Niśītha.
+- [Mahānisīha](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/cheda-sutras/) — Mahāniśītha.
+- [Jīyakappa](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/cheda-sutras/) — Jītakalpa.
+- [Nandī](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/culika-sutras/)
+- [Aṇuogaddāra](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/culika-sutras/) — Anuyogadvāra.
+
+### Prakrit miscellanies
+
+- [Causaraṇa](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Catuḥśaraṇa.
+- [Āurapaccakkhāṇa](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Āturapratyākhyāna.
+- [Bhattapariṇṇā](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Bhaktaparijñā.
+- [Saṃthāraga](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Saṃstāraka.
+- [Taṇḍulaveyāliya](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Taṇḍulavaicārika.
+- [Candāvijjhaya](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Candravedhyaka.
+- [Devindatthaya](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Devendrastava.
+- [Gaṇivijjā](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Gaṇividyā.
+- [Mahāpaccakkhāṇa](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Mahāpratyākhyāna.
+- [Vīratthava](https://jainqq.org/pagetext/History_of_Canonical_Literature_of_Jainas/006541/70) — Vīrastava.
+- [Isibhāsiyāiṃ](https://gretil.sub.uni-goettingen.de/gretil.html#Isibhas) — Ṛṣibhāṣitāni. Compare independently of the ten titles above.
+
+### Digambara Prakrit and mixed commentaries
+
+- [Chakkhaṃḍāgama](https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/) — Ṣaṭkhaṇḍāgama. Puṣpadanta and Bhūtabali.
+- [Kasāyapāhuḍa](https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/) — Kaṣāyaprābhṛta. Guṇadhara.
+- [Dhavalā](https://jainpedia.org/reading/satkhandagama-with-virasenas-dhavalatika/) — Vīrasena’s commentary. Preserve the Prakrit and Sanskrit layers.
+- [Jayadhavalā](https://jainpedia.org/article/themes/principles/sacred-writings/digambara-canon/) — Commentary on the Kasāyapāhuḍa. Check the language of each part.
+- [Samayasāra](https://jainpedia.org/article/themes/principles/sects/digambara/kundakunda/) — Kundakunda.
+- [Pavayaṇasāra](https://jainpedia.org/article/themes/principles/sects/digambara/kundakunda/) — Pravacanasāra.
+- [Paṃcatthikāya](https://jainpedia.org/article/themes/principles/sects/digambara/kundakunda/) — Pañcāstikāya.
+- [Niyamasāra](https://jainpedia.org/article/themes/principles/sects/digambara/kundakunda/)
+- [Aṭṭhapāhuḍa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=124) — Aṣṭaprābhṛta. Eight treatises transmitted together.
+- [Bārasa-aṇuvekkhā](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=124) — Dvādaśānuprekṣā.
+- [Mūlāyāra](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) — Mūlācāra, attributed to Vaṭṭakera.
+- [Bhagavaī Ārāhaṇā](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) — Bhagavatī Ārādhanā, also called Mūlārādhanā.
+- [Kattigeyāṇuvekkhā](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) — Kārttikeyānuprekṣā.
+- [Tiloyapaṇṇatti](https://jainpedia.org/article/themes/principles/jain-universe/writings-on-the-universe/) — Trilokaprajñapti, attributed to Yativṛṣabha.
+- [Davvasaṃgaha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=124) — Dravyasaṃgraha of Nemicandra.
+- [Tiloyasāra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Trilokasāra of Nemicandra.
+- [Gommaṭasāra Jīvakāṇḍa](https://jainworld.jainworld.com/JWEnglish/mathematical_sciences_in_karma_antiquity_part_01_023610_hr6.pdf#page=19) — First division of Nemicandra’s work.
+- [Gommaṭasāra Karmakāṇḍa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=124) — Second division.
+- [Labdhisāra](https://www.jainqq.org/booktext/Labdhisara_Kshapanasara_Romanized/010662) — Nemicandra. The title is given in Sanskrit.
+- [Kṣapaṇāsāra](https://www.jainqq.org/booktext/Labdhisara_Kshapanasara_Romanized/010662) — Compare the divisions of Labdhisāra.
+- [Tribhaṅgīsāra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=125) — Nemicandra.
+
+### Other Middle Indic Buddhist verse
+
+- [Patna Dharmapada](https://gretil.sub.uni-goettingen.de/gretil.html#PDharmp) — Compare its language and order with the Pali Dhammapada and Sanskrit Udānavarga.
+
+### Prakrit teaching, exegesis and calculations
+
+- [Āvassayanijjutti](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=95) — Āvaśyakaniryukti.
+- [Visesāvassayabhāsa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=95) — Viśeṣāvaśyakabhāṣya.
+- [Jīyakappacuṇṇi](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=93) — Jītakalpacūrṇi.
+- [Nisīhacuṇṇi](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) — Niśīthacūrṇi.
+- [Bihākappabhāsa](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) — Bṛhatkalpabhāṣya.
+- [Vavahārabhāsa](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) — Vyavahārabhāṣya.
+- [Saṃmaïpayaraṇa](https://jainqq.org/booktext/Brief_Survey_of_Jaina_Prakrit_and_Sanskrit_Literature_Part_1/007630) — Sanmatitarka, Siddhasena.
+- [Joisakaraṇḍaga](https://github.com/aso2101/prakrit_texts) — Jyotiṣkaraṇḍaka.
+- [Khettasamāsa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=97) — Kṣetrasamāsa.
+- [Saṃgahaṇīrayaṇa](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=98) — Saṃgrahaṇīratna.
+- [Kammavivāga](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=100) — Karmavipāka, first of the later Karmagranthas.
+- [Kammatthava](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=100) — Karmastava.
+- [Bandhasāmitta](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=100) — Bandhasvāmitva.
+- [Ṣaḍaśītikā](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=101) — Compare the shorter commentary.
+- [Śataka](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=101) — Check the attribution and distinguish the alternative series of Karma texts.
+- [Saptatikā](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=102) — Compare its bhāṣya.
+- [Pañcasaṃgraha](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=102) — Check the recension and commentator.
+- [Jīvavicāra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=103)
+- [Uvaesamālā](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=104) — Upadeśamālā.
+- [Pavayaṇasāruddhāra](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=104) — Pravacanasāroddhāra.
+
+### Prakrit stories, literature and scholarship
+
+- [Dhuttakkhāṇa](https://gretil.sub.uni-goettingen.de/gretil.html#HariDhutt) — Haribhadra’s satire.
+- [Paümacariya](https://github.com/aso2101/prakrit_texts) — Vimalasūri’s Rāma narrative.
+- [Samarāiccakahā](https://github.com/aso2101/prakrit_texts) — Haribhadra.
+- [Surasuṃdarīcariya](https://github.com/aso2101/prakrit_texts) — Dhaneśvara.
+- [Vasudevahiṇḍī](https://github.com/aso2101/prakrit_texts) — Saṅghadāsa. Distinguish continuations.
+- [Kuvalayamālā](https://github.com/aso2101/prakrit_texts) — Uddyotana.
+- [Taraṅgalolā](https://github.com/aso2101/prakrit_texts) — Compare the surviving abridgement with accounts of the Taraṅgavatī.
+- [Gāhāsattasaī](https://gretil.sub.uni-goettingen.de/gretil.html#HalaSattasai) — Hāla’s Gāthāsaptaśatī.
+- [Setubandha](https://github.com/aso2101/prakrit_texts) — Pravarasena’s Rāvaṇavaha.
+- [Gaüḍavaha](https://github.com/aso2101/prakrit_texts) — Vākpatirāja.
+- [Līlāvaī](https://github.com/aso2101/prakrit_texts) — Kautūhala.
+- [Vajjālagga](https://github.com/aso2101/prakrit_texts) — Jayavallabha.
+- [Chappaṇṇayagāhāo](https://github.com/aso2101/prakrit_texts)
+- [Gāhārayaṇakosa](https://github.com/aso2101/prakrit_texts) — Jineśvarasūri.
+- [Subhāsiyagāhāsaṃgaha](https://github.com/aso2101/prakrit_texts)
+- [Subhāsiyapajjasaṃgaha](https://github.com/aso2101/prakrit_texts)
+- [Tārāgaṇa](https://github.com/aso2101/prakrit_texts) — Bappabhaṭṭi.
+- [Pāiyalacchīnāmamālā](https://github.com/aso2101/prakrit_texts) — Dhanapāla.
+- [Desīnāmamālā](https://github.com/aso2101/prakrit_texts) — Hemacandra’s lexicon.
+- [Uvasaggahara](https://jainpedia.org/wp-content/uploads/2021/08/Voulume-1-Catalogue-of-the-Manuscripts-of-the-British-Library.pdf#page=115) — Prakrit hymn also catalogued as Upasargaharastotra.
+- [Prākṛtapiṅgala](https://github.com/aso2101/prakrit_texts) — Examine the languages of the examples separately.
+
+### Related Apabhramsha witnesses
+
+- [Paümacariu](https://gretil.sub.uni-goettingen.de/gretil.html#SvaPaucar) — Svayambhū. Distinguish this version from Vimalasūri’s Prakrit work.
 
 <a id="collection-6"></a>
 

@@ -14,7 +14,7 @@ textSourceHash: "50c0b10150f64012f7e588b970479aaf40fe429a6786d89a9aac23261f38bed
 
 The Nadabindu Upanishad (*Nādabindūpaniṣad*) is a Yoga Upanishad attached to the *Ṛgveda* and listed in the *Muktika* canon of 108 Upanishads. It brings together three closely linked strands of contemplative practice: symbolic visualization of the syllable *Om* (*Oṃkāra*) as the cosmic *Haṃsa* (swan/gander) mapped onto the subtle body and cosmic worlds, non-dual Advaitic inquiry into the unreality of *prārabdha* karma once Self-knowledge dawns, and *Nādānusandhāna*—the yogic method of listening to subtle internal resonance until mind and breath dissolve into the soundless Supreme Brahman.
 
-Each **Meaning** translates the corresponding entry in the Sanskrit text directly into English, preserving the opening title header, Rigvedic peace invocations, numbered stanzas, and closing colophon in exact sequence. Each **Explanation** clarifies the text's yogic, phonological, and Vedāntic concepts in a direct, non-apologetic register. [1]
+The opening and closing invocations frame the teaching. The reading numbers include the title, invocations and closing line. [1]
 
 ## 1.1
 
@@ -24,13 +24,13 @@ Nadabindu Upanishad.
 
 ### Explanation
 
-This opening line states the title of the text (*Nādabindūpaniṣad*, from *nāda*, "inner sound/resonance," and *bindu*, "point/seed-dot"), together with residual Wiki formatting colons preserved in the source edition.
+The title joins *nāda*, resonance or inner sound, with *bindu*, a point or dot. The two come together again near the end of the teaching.
 
 ## 1.2
 
 ### Meaning
 
-Om. May my speech be established in my mind; may my mind be established in my speech. O Self-manifest One, become manifest to me. May you two [speech and mind] be the linchpins of the Veda for me. May what I have heard not forsake me. By this study I unite day and night. I shall speak cosmic order (*ṛtam*); I shall speak truth (*satyam*). May That protect me; may That protect the speaker. Protect me; protect the speaker.
+Om. May my speech rest in my mind and my mind in my speech. Appear, appear to me. Speech and mind, you are the two linchpins of the Veda for me. May what I have heard stay with me. Through this study I join days and nights. I shall speak what accords with order. I shall speak the truth. May that protect me. May that protect the speaker. May it protect me and the speaker.
 
 ### Explanation
 
@@ -60,11 +60,11 @@ The Upanishad opens its teaching by depicting *Oṃkāra* as the mystical bird *
 
 ### Meaning
 
-The *guṇas* [qualities of nature] are its feet and lower limbs, Reality (*tattva* [or *sattva*]) is called its body, *dharma* is its right eye, and *adharma* is remembered as the other [left] eye.
+The qualities (*guṇas*) form its feet and other limbs. Reality (*tattva*) is called its body. Righteousness is its right eye and unrighteousness is remembered as the other.
 
 ### Explanation
 
-Continuing the *Haṃsa* visualization, the lower constituents of phenomenal existence—typically *rajas* and *tamas* among the three *guṇas*—form the feet, while pure *tattva* (often glossed by commentators as *sattva* or pure Being) forms the torso. Ethical polarity (*dharma* and *adharma*) is placed in the two eyes, integrating cosmic structure into a single meditative form.
+The text assigns the qualities collectively to the limbs. It then places *dharma* and *adharma* opposite each other as the two eyes of a single bird.
 
 ## 1.6
 
@@ -90,17 +90,17 @@ The upper three cosmic realms—*Janoloka*, *Tapoloka*, and *Satyaloka*—corres
 
 ### Meaning
 
-Here this thousand-syllabled [or *sahasrāra*] mantra has thus been fully set forth. Having ascended upon this [form], one skilled in *Haṃsa-yoga*—
+Here this mantra of a thousand syllables has been fully set forth. One who knows the yoga of the Haṃsa and has mounted this form…
 
 ### Explanation
 
-The text calls the *Haṃsa-Oṃkāra* contemplation a *sahasrārṇa* ("thousand-lettered" or infinitely potent) mantra and introduces *Haṃsa-yoga*, the discipline of uniting the breath (*haṃ-sa*) with the contemplative form of *Praṇava*. The sentence carries directly into the next verse.
+The Sanskrit reads *sahasrārṇam*, “of a thousand syllables”. Its grammatical connection with the following masculine *mantraḥ* is loose. The description of the rider continues in the next verse.
 
 ## 1.9
 
 ### Meaning
 
-—is not pierced by the workings of karma, even by hundreds of crores of sins. The first mora (*mātrā*) belongs to Agni [fire]; the next belongs to Vāyu [wind].
+…is pierced neither by the workings of karma nor even by hundreds of crores of sins. The first measure of sound belongs to Agni, and the next to Vāyu.
 
 ### Explanation
 
@@ -124,7 +124,7 @@ In which these morae are indeed established across all three divisions of time�
 
 ### Explanation
 
-The three *mātrās* correspond to past, present, and future, yet they rest in the timeless fourth element. The Upanishad directs the practitioner to grasp *Oṃkāra* not merely intellectually, but through sustained meditative *dhāraṇā*.
+The syllable Om holds these measures of sound through the three divisions of time. The text now asks the listener to understand Om through practices of sustained attention.
 
 ## 1.12
 
@@ -134,17 +134,17 @@ The first mora is *Ghoṣiṇī*, and the next is *Vidyunmātrā*; the third is 
 
 ### Explanation
 
-Here the text introduces a twelvefold subdivision of the subtle sound-morae of *Oṃkāra*, beginning with the first four: *Ghoṣiṇī* ("resounding"), *Vidyunmātrā* ("lightning-like"), *Pataṅginī* ("swift/winged like a sun-moth"), and *Vāyuveginī* ("swift as the wind").
+The first four names suggest resonance, a flash of lightning, flight and the speed of the wind. The enumeration of twelve measures begins here.
 
 ## 1.13
 
 ### Meaning
 
-The fifth is named [*Nāmadheyā*], and the sixth is called *Aindrī*; the seventh is named *Vaiṣṇavī*, and the eighth is *Śāṅkarī*.
+The fifth is Nāmadheyā and the sixth is called Aindrī. The seventh is named Vaiṣṇavī and the eighth Śāṅkarī.
 
 ### Explanation
 
-The enumeration continues from the fifth to the eighth *mātrā*, moving from the subtle naming/vocal resonance (*nāmadheyā*, or in some readings *vāmadheyā*) to powers associated with major Vedic and Purāṇic deities: Indra (*Aindrī*), Viṣṇu (*Vaiṣṇavī*), and Śiva (*Śāṅkarī*).
+The word *nāmadheyā* may itself be a name or may indicate that a name should follow. The next three names refer to Indra, Viṣṇu and Śaṅkara.
 
 ## 1.14
 
@@ -154,7 +154,7 @@ The ninth is named *Mahatī*, and the tenth is held to be *Dhṛti*; the elevent
 
 ### Explanation
 
-The final four of the twelve *mātrās* culminate in *Mahatī* ("the great"), *Dhṛti* ("steadfastness"), *Nārī* (also transmitted as *Nādī* in parallel Yoga Upanishadic recensions), and *Brāhmī* (pertaining to Brahman), marking the highest threshold of sound-concentration.
+Mahatī conveys greatness and Dhṛti steadfastness. The text names the eleventh Nārī and gives the highest place to Brāhmī.
 
 ## 1.15
 
@@ -180,11 +180,11 @@ Progressively subtler morae correspond to progressively higher celestial births 
 
 ### Meaning
 
-And if one is separated from the vital breaths while in the fifth mora, having attained godhood, he dwells honored in the lunar world (*Somaloka*).
+If one parts with the vital breaths in the fifth measure, one dwells in Soma’s world and is honoured there with divine status.
 
 ### Explanation
 
-Concentration on the fifth mora at the moment of death elevates the yogin to the *Somaloka* (world of the Moon), sharing in divine status (*devatva*) rather than merely semi-divine existence.
+The wording *uṣitaḥ saha devatvam* is irregular. The reference to dwelling in Soma’s world is clear, but the connection of divine status with that stay is less certain.
 
 ## 1.18
 
@@ -240,31 +240,31 @@ A yogin who lives in *yogācāra* (disciplined contemplative conduct) without at
 
 ### Meaning
 
-Then, with his bonds dissolved, stainless, [radiant as] the Lord of Kamalā [Viṣṇu], through that very state of being Brahman he enjoys supreme bliss.
+Then, his bonds dissolved, he is stainless, the lord of Kamalā. Through that very state of being Brahman he enjoys supreme bliss.
 
 ### Explanation
 
-Once the knots or fetters of ignorance (*pāśa*) dissolve, the liberated one attains *brahmabhāva* (identity with Brahman) and experiences *paramānanda* (supreme bliss), here compared in majesty to *Kamalāprabhu* (Viṣṇu, consort of Lakṣmī).
+The title *Kamalāprabhu*, lord of Kamalā or Lakṣmī, names Viṣṇu. The verse applies the title directly to the one whose bonds have dissolved.
 
 ## 1.24
 
 ### Meaning
 
-Knowing the Self constantly, pass your time, O great-minded one; while experiencing the entirety of *prārabdha* [karma already bearing fruit], you ought not to feel distress.
+Keep knowing the Self as you pass your time, great-minded one. As you experience all the karma that has begun to bear fruit, you should feel no distress.
 
 ### Explanation
 
-Addressing the practitioner as *mahāmati*, the Upanishad pivots to Advaitic counsel on living after realization (*jīvanmukti*). Even while the residual momentum of past actions (*prārabdha*) plays out through the body, the knower of *Ātman* remains undisturbed (*na udvegaṃ kartum arhasi*).
+The teacher addresses the listener as *mahāmati*, one of great understanding. The unusual spelling *bhuñjannedvegam* appears to convey *bhuñjan na udvegam*, “while experiencing it, do not become distressed”.
 
 ## 1.25
 
 ### Meaning
 
-Even when true knowledge (*tattvavijñāna*) has arisen, *prārabdha* does not let go [from the standpoint of conventional appearance]; yet after the dawn of knowledge of Reality, *prārabdha* does not exist at all.
+When knowledge of reality arises, karma already bearing fruit does not let go. After knowledge of reality has dawned, that karma does not exist at all.
 
 ### Explanation
 
-This verse states the classic Advaita paradox of *prārabdha* karma: to external observers—and in conventional discourse—a realized sage's body continues experiencing karmic results, yet from the standpoint of absolute truth (*tattvajñāna*), *prārabdha* has no real existence whatsoever.
+The two assertions stand side by side. The verses that follow question the reality of the body that experiences karma. Later the text says that teachers speak of such karma to instruct those still in ignorance.
 
 ## 1.26
 
@@ -324,7 +324,7 @@ Likewise, when the substratum (*adhiṣṭhāna*) is known and the phenomenal wo
 
 ### Explanation
 
-Once the underlying reality (*adhiṣṭhāna*) is recognized and the world-appearance is seen to be empty of independent substance (*śūnyatā*), the body—being part of that appearance—cannot sustain real *prārabdha*. (The printed reading *kṛtaḥ* here represents a well-known variant for *kutaḥ*, "whence.")
+The question follows the pattern of the earlier questions about birth and duration. The printed *prapañcat* is irregular and the final word is *kṛtaḥ*. The reading here takes the first to connect the body with the manifest world and understands the second tentatively as *kutaḥ*, “whence”.
 
 ## 1.32
 
@@ -340,11 +340,11 @@ Thus *prārabdha* is treated strictly as a pedagogical concession (*ajñānajana
 
 ### Meaning
 
-...joining [contemplation] with Brahman-Praṇava, the luminous, auspicious inner sound (*nāda*) [awakens], and the Self manifests of its own accord, like the sun when the clouds disperse.
+...there is contemplation of Brahman as Om, the auspicious inner sound made of light. The Self appears of its own accord like the sun when the clouds disperse.
 
 ### Explanation
 
-*Brahmapraṇavasandhāna* denotes unifying awareness with the resonant *Praṇava* (*Om*) that is Brahman. That inner sound (*nāda*) is described as luminous (*jyotirmaya*) and auspicious (*śiva*); when the clouds of mental obscuration clear, the self-effulgent *Ātman* shines forth naturally like the sun (*aṃśumān*).
+The verse joins the contemplation of Om as Brahman to the image of a luminous sound. The verb of appearing belongs to the Self. The rising sun is already there when the clouds move away.
 
 ## 1.34
 
@@ -354,17 +354,17 @@ Seated in *Siddhāsana* and adopting the *Vaiṣṇavī Mudrā*, the yogin shoul
 
 ### Explanation
 
-This verse gives the practical posture and technique for *Nādānusandhāna*: sitting in *Siddhāsana* (the adept's cross-legged posture), holding *Vaiṣṇavī Mudrā* (an inward-focused gesture/seal, traditionally sealing or withdrawing the outer senses, often associated with *śāmbhavī* or *ṣaṇmukhī* inward gaze), and attentively listening for the subtle internal resonance at the right ear (*dakṣiṇe karṇe*).
+The text names a posture and a gesture, then specifies the right ear as the place to listen for inner sound. It gives no further description of the gesture.
 
 ## 1.35
 
 ### Meaning
 
-When this *nāda* is practiced, it covers over external sound; having conquered all distraction (*vipakṣa*) within a fortnight, one attains the fourth state (*turyapada*).
+With practice this inner sound covers external noise. After a fortnight, having overcome every opposing force, one should reach the fourth state.
 
 ### Explanation
 
-Sustained attention to the internal *nāda* naturally shuts out external auditory stimuli. Overcoming all mental obstacles (*vipakṣa*) through steady practice—conventionally timed as a *pakṣa* (fortnight)—leads the yogin to *turīya* (*turyapada*), the fourth state of consciousness beyond waking, dreaming, and deep sleep.
+The verse pairs *pakṣa*, a fortnight, with *vipakṣa*, what stands in opposition. It calls the state reached through this practice the fourth.
 
 ## 1.36
 
@@ -374,7 +374,7 @@ In the initial stage of practice, *nāda* is heard as loud and of manifold kinds
 
 ### Explanation
 
-The yogin's inner auditory perception refines over time: coarse, thunderous internal sounds appear first as the subtle channels clear, gradually giving way to delicate, high-frequency resonances.
+The teacher contrasts the loudness and variety of the early sounds with the increasingly fine distinctions that become audible as practice continues. The next two verses illustrate the change.
 
 ## 1.37
 
@@ -470,11 +470,11 @@ The text explains why sense-desire falls away effortlessly: once the mind tastes
 
 ### Meaning
 
-Bound by the charm of the sweet *nāda*, the inner serpent of the mind (*citta*) instantly abandons its fickleness through grasping *nāda*...
+Bound by the fragrance of sweet sound, the mind, that inner serpent, at once gives up its restlessness as it grasps the sound...
 
 ### Explanation
 
-Using the image of a snake charmed by music (*antaraṅga-bhujaṅgama*, "the inner serpent"), the verse describes how *nāda* stills the restless, darting tendencies (*cāpala*) of the mind. The sentence continues into the next verse.
+The fragrance links the image of the bee in the previous verse to that of the serpent here. The description continues into the next verse.
 
 ## 1.47
 
@@ -530,11 +530,11 @@ Sound (*nāda*) is an instrumental bridge, not the final goal. Beyond all sound 
 
 ### Meaning
 
-When the voiced/audible element dissolves into the Imperishable, the soundless is the supreme state. Through constant contemplation of *nāda*, latent impressions (*vāsanās*) are worn away.
+When the audible syllable fades, the highest state is soundless. Through constant attention to inner sound, the lingering inclination wears away.
 
 ### Explanation
 
-The audible *saśabda* aspect of *Praṇava* dissolves into the Imperishable (*akṣara*), leaving the soundless supreme state. Meanwhile, continuous *nādānusandhāna* erodes subliminal tendencies (*vāsanās*) that otherwise drive future thoughts and rebirth.
+The word *akṣara* can mean a syllable or the imperishable. The phrase *akṣare kṣīṇe*, “when the syllable has faded”, favours the first sense here. The form *saśabdaḥ* is grammatically awkward. This reading connects it with the audible aspect of Om.
 
 ## 1.53
 
@@ -580,7 +580,7 @@ Because consciousness is completely withdrawn from somatic identification in *un
 
 ### Meaning
 
-Having abandoned [concern for] honor and dishonor through *samādhi*, the yogin's mind never again follows the three states [of waking, dream, and sleep].
+He experiences neither honour nor dishonour. Having let go through absorption, the yogin’s mind no longer follows the three states.
 
 ### Explanation
 
@@ -604,13 +604,13 @@ He whose gaze is steady without an object of sight, whose breath is steady witho
 
 ### Explanation
 
-This concluding summary verse—parallel to famous verses in *Haṭhayoga* and *Yogaśikhā* literature—defines the perfected sage by effortless stillness of gaze (*dṛṣṭi*), breath (*vāyu*), and mind (*citta*) without external props (*avalamba*). Such a yogin embodies the innermost *nāda* of *Om* (*Brahmatāra*), followed by the traditional closing marker *ity upaniṣat*.
+The three lines pair a steady gaze, breath and mind with the absence of an object, effort and support. The first line reads *sadṛśyam*, an unusual form here, understood from the context as something seen. The closing words identify the yogin with the inner resonance of Om.
 
 ## 1.60
 
 ### Meaning
 
-Om. May my speech be established in my mind; may my mind be established in my speech. O Self-manifest One, become manifest to me. May you two be the linchpins of the Veda for me. May what I have heard not forsake me. By this study I unite day and night. I shall speak cosmic order (*ṛtam*); I shall speak truth (*satyam*). May That protect me; may That protect the speaker. Protect me; protect the speaker.
+Om. May my speech rest in my mind and my mind in my speech. Appear, appear to me. Speech and mind, you are the two linchpins of the Veda for me. May what I have heard stay with me. Through this study I join days and nights. I shall speak what accords with order. I shall speak the truth. May that protect me. May that protect the speaker. May it protect me and the speaker.
 
 ### Explanation
 

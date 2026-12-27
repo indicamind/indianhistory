@@ -81,21 +81,21 @@ The Wikisource verse split divides the vocative particle *he* ("O...") at the en
 
 ### Meaning
 
-"—Blessed One, tell us the *Saubhāgyalakṣmī-vidyā*." "So be it," replied Lord Ādinārāyaṇa: "All you gods, with attentive minds, listen! One should meditate upon the four-armed Śrī—whose form is the fourth state (*turīya*) and who transcends the fourth (*turīyātītā*), supreme over all, seated upon the throne of all mantras, surrounded by primary and secondary seat-deities (*pīṭha-upapīṭha-devatās*)—with the fifteen verses beginning *Hiraṇyavarṇām* [*Śrīsūkta*]. Now, for the fifteen-verse *Śrīsūkta*, Ānanda, Kardama, Ciklīta, and Indirāsuta are the seers (*ṛṣis*): Śrī [is the seer] of the first verse, and Ānanda and the others are the seers of the remaining fourteen verses. For the first triad beginning *Hiraṇyavarṇām*, the meter is *Anuṣṭubh*; for *Kāṃ so 'smi*, the meter is *Bṛhatī*; for the next two, *Triṣṭubh*; again for the group of eight, *Anuṣṭubh*; and for the remainder, *Prastārapaṅkti*. Śrī and Agni are the deities (*devatās*). *Hiraṇyavarṇām* is the seed (*bīja*); *Kāṃ so 'smi* is the power (*śakti*). With *Hiraṇmayāya*, *Candrāya*, *Rajatasrajāya*, *Hiraṇyāya*, and *Hiraṇyavarṇāya*—beginning with the *Praṇava* (*Oṃ*) and ending with *namaḥ* in the dative case—is the limb-consecration (*aṅganyāsa*). Next is the consecration with the three sections/mouths (*vaktratraya*, i.e., *ṛc* triads): one should consecrate in sequence upon the head, eyes, ears, nose, mouth, throat, two arms, heart, navel, secret region, anus, thighs, knees, and shanks using the *Śrīsūkta* verses themselves. [Meditation:] Seated upon a crimson lotus, of the hue of heaps of its pollen, holding in her lotus hands the gesture of granting boons (*iṣṭa*) and fearlessness (*abhīti*) along with a pair of lotuses, adorned with jeweled bracelets and varied arrays of ornaments—may Śrī, Mother of all the worlds, ever be ours for auspiciousness (*śriyai naḥ*)!"
+"—Blessed One, tell us the *Saubhāgyalakṣmī-vidyā*." "So be it," replied Lord Ādinārāyaṇa: "All you gods, with attentive minds, listen! One should meditate upon the four-armed Śrī—whose form is the fourth state (*turīya*) and who transcends the fourth (*turīyātītā*), supreme over all, seated upon the throne of all mantras, surrounded by primary and secondary seat-deities (*pīṭha-upapīṭha-devatās*)—with the fifteen verses beginning *Hiraṇyavarṇām* [*Śrīsūkta*]. Now, for the fifteen-verse *Śrīsūkta*, Ānanda, Kardama, Ciklīta, and Indirāsuta are the seers (*ṛṣis*): Śrī [is the seer] of the first verse, and Ānanda and the others are the seers of the remaining fourteen verses. For the first triad beginning *Hiraṇyavarṇām*, the meter is *Anuṣṭubh*; for *Kāṃ so 'smi*, the meter is *Bṛhatī*; for the next two, *Triṣṭubh*; again for the group of eight, *Anuṣṭubh*; and for the remainder, *Prastārapaṅkti*. Śrī and Agni are the deities (*devatās*). *Hiraṇyavarṇām* is the seed (*bīja*); *Kāṃ so 'smi* is the power (*śakti*). For the ritual placement on the limbs (*aṅganyāsa*), use the names *Hiraṇmayā*, *Candrā*, *Rajatasrajā*, *Hiraṇyā* and *Hiraṇyavarṇā* in the dative, placing *Oṃ* first and *namaḥ* last. Next comes placement by groups of three (*vaktratraya*). One should make the placements in sequence upon the head, eyes, ears, nose, mouth, throat, two arms, heart, navel, secret region, anus, thighs, knees, and shanks using the *Śrīsūkta* verses themselves. [Meditation:] Seated upon a crimson lotus, of the hue of heaps of its pollen, holding in her lotus hands the gesture of granting boons (*iṣṭa*) and fearlessness (*abhīti*) along with a pair of lotuses, adorned with jeweled bracelets and varied arrays of ornaments—may Śrī, Mother of all the worlds, ever be ours for auspiciousness (*śriyai naḥ*)!"
 
 ### Explanation
 
-Ādinārāyaṇa begins the teaching by integrating the canonical fifteen-verse Vedic *Śrīsūkta* (*Ṛgveda Khila* 2.6) into Tāntric *Śrīvidyā* liturgy. He gives the exact *ṛṣi-chandas-devatā-bīja-śakti* analysis of the fifteen *ṛcs*, prescribes dative *nyāsa* using epithets from the hymn and a fourteen-point bodily *nyāsa* corresponding to the verses, and concludes with a *Sragdharā* *dhyāna* visualizing Mahālakṣmī seated on a red lotus in gold-pollen radiance.
+Ādinārāyaṇa gives the seers, meters and deities of the fifteen verses of the *Śrīsūkta*. The first verse is assigned to Śrī herself. The phrase *vaktratrayaiḥ*, literally “by groups of three faces or mouths,” is obscure. The text goes on to list the sites for placing the verses on the body, counting the two arms as a pair. The meditation pictures Śrī seated on a red lotus, radiant as its pollen.
 
 ## 1.8
 
 ### Meaning
 
-In the pericarp (*karṇikā*) of that seat (*pīṭha*), one should inscribe the *Śrī-bīja* [*śrīṃ*] together with the name of the objective (*sādhya*); on the petals numbered by the Vasus [8], Ādityas [12], and *kalās* [16], [one should inscribe] half-verses of the *Śrīsūkta*; and outside that, with the *Mātṛkā* alphabet beginning with *Yaḥ śuciḥ*, having drawn Śrī and the tenfold limbs of the *yantra*, one should invoke Śrī. The first enclosure (*vṛtti*) is with the *aṅga* deities; the second with *Padmā* and others; the third with the world-guardians (*lokeśas*, here *sokeśas*); and the fourth with their weapons. Worship from invocation onward is performed with the *Śrīsūkta*, with sixteen thousand repetitions (*japa*). For the single-syllabled *Saubhāgyaramā* mantra [*śrīṃ*], Bhṛgu is the seer, *Nicṛd-Gāyatrī* is the meter, Śrī is the deity, *Śaṃ* is the seed-power, and *Śrīm* and the rest form the sixfold limb-consecration (*ṣaḍaṅga*). [Meditation:] Again and again [may she bless us]—holding two lotuses and displaying fearlessness (*abhaya*) and boon-giving (*varada*) in her four hands, radiant as refined gold, being bathed with water from golden pitchers held in the trunks of two white elephants resembling bright clouds, her crown bound with crimson garlands, richly anointed with pure fine silk and fragrant unguents, lotus-eyed, dwelling upon the chest of Padmanābha [Viṣṇu], seated on a lotus—may Śrī ever be ours for auspiciousness!
+In the pericarp (*karṇikā*) of that seat (*pīṭha*), one should inscribe the *Śrī-bīja* [*śrīṃ*] together with the name of the objective (*sādhya*); on the lotuses with petals numbered by the Vasus [8], Ādityas [12] and *kalās* [16], inscribe the *Śrīsūkta* a quarter-verse at a time. Outside these inscribe the words beginning *Yaḥ śuciḥ* and the *Mātṛkā* alphabet. Having drawn Śrī and the ten parts of the *yantra*, one should invoke Śrī. The first enclosure (*vṛtti*) is with the *aṅga* deities; the second with *Padmā* and others; the third with the world-guardians (*lokeśas*, here *sokeśas*); and the fourth with their weapons. Worship from invocation onward is performed with the *Śrīsūkta*, with sixteen thousand repetitions (*japa*). For the single-syllabled *Saubhāgyaramā* mantra [*śrīṃ*], Bhṛgu is the seer, *Nicṛd-Gāyatrī* is the meter, Śrī is the deity, *Śaṃ* is the seed-power, and *Śrīm* and the rest form the sixfold limb-consecration (*ṣaḍaṅga*). [Meditation:] Again and again [may she bless us]—holding two lotuses and displaying fearlessness (*abhaya*) and boon-giving (*varada*) in her four hands, radiant as refined gold, bathed with water from pitchers held in the trunks of two elephants resembling white clouds, her crown wreathed in crimson, richly clad in the purest fine cloth and anointed with seasonal ointments, lotus-eyed, dwelling upon the chest of Padmanābha [Viṣṇu], seated on a lotus—may Śrī ever be ours for auspiciousness!
 
 ### Explanation
 
-This section shifts to *yantra* construction and *āvaraṇa* worship around the single-syllabled *Śrī-bīja* (*śrīṃ*, here called *Saubhāgyaramā*). The *yantra* layers petals corresponding to the eight Vasus, twelve Ādityas, and sixteen *kalās*, surrounded by four concentric worship enclosures (*aṅgas*, Śaktis, *Lokapālas*, and their weapons). The closing *Sragdharā* stanza presents the classic *Gajalakṣmī* iconography—Lakṣmī bathed by two white elephants (*abhiṣeka*) while resting on Viṣṇu's chest (*Padmanābhorasi*).
+This section shifts to *yantra* construction and *āvaraṇa* worship around the single-syllabled *Śrī-bīja* (*śrīṃ*, here called *Saubhāgyaramā*). The expression *ardhārdharcā* is taken as half of a half-verse. The *yantra* layers petals corresponding to the eight Vasus, twelve Ādityas, and sixteen *kalās*, surrounded by four concentric worship enclosures (*aṅgas*, Śaktis, *Lokapālas*, and their weapons). The closing *Sragdharā* stanza presents the classic *Gajalakṣmī* iconography—Lakṣmī bathed by two white elephants (*abhiṣeka*) while resting on Viṣṇu's chest (*Padmanābhorasi*).
 
 ## 1.9
 
@@ -115,7 +115,7 @@ Then the gods said to him: "Tell us the reality (*tattva*) indicated by *Turīya
 
 ### Explanation
 
-The second major section opens as the gods ask about the inner *tattva* signified by *Turīya-māyā* (mentioned in `1.7`). Ādinārāyaṇa replies in verse (here beginning a nineteen-verse *Yoga* treatise closely paralleling *Yogatattva* / *Nādabindu* / *Haṭhayoga* traditions), declaring that yoga is self-verifying—known and cultivated only through direct practice (*yogena yogo jñātavyaḥ*) and sustained vigilance (*apramatta*).
+The second major section opens as the gods ask about the inner *tattva* signified by *Turīya-māyā*, recalling the description of Śrī as the fourth state and beyond it in `1.7`. Ādinārāyaṇa replies in verse (here beginning a nineteen-verse *Yoga* treatise closely paralleling *Yogatattva* / *Nādabindu* / *Haṭhayoga* traditions), declaring that yoga is self-verifying—known and cultivated only through direct practice (*yogena yogo jñātavyaḥ*) and sustained vigilance (*apramatta*).
 
 ## 1.11
 
@@ -131,11 +131,11 @@ This verse sets the foundational lifestyle conditions for *prāṇāyāma*: bala
 
 ### Meaning
 
-Having drawn in air through the mouth [or nostril/channel], having drawn upward and held the *apāna* in the abode of the digestive fire [*nābhi*/*mūlādhāra*], and having closed the two ears, two eyes, and two nostrils with six fingers—the thumbs and the other fingers of the two hands—they who are absorbed in manifold meditations on the *Praṇava* (*Oṃ*) properly behold along this path the goal of direct inner realization (*pratyayāśa*).
+Drawing air in through the mouth, drawing up and holding the downward breath (*apāna*) in the abode of fire, they close both ears, both eyes and both nostrils with six fingers of their two hands, beginning with the thumbs. Their minds absorbed in many kinds of meditation on *Oṃ*, they see clearly by this path what they seek to perceive.
 
 ### Explanation
 
-This *Sragdharā* stanza describes *ṣaṇmukhī-mudrā* (closing the six sensory apertures—ears, eyes, and nostrils—with the thumbs, index, and middle fingers, often alongside the mouth-seal) combined with *prāṇa-apāna* union and meditation on *Oṃ*.
+The verse names the mouth and six openings. The spelling *hutavala* appears to refer to fire. The expression *pratyayāśam* at the end is uncertain, understood here as the object sought in perception.
 
 ## 1.13
 
@@ -201,41 +201,41 @@ Passing into *mahāśūnya* (the receptacle of *siddhis*), *prāṇa* transcends
 
 ### Meaning
 
-At the stage of consummation (*niṣpatti*), the Vaiṣṇava sound [flute/lute tone, *vaṃśa*/*vaiṣṇava*] resounds softly (*kvaṇati*); then the mind becomes unified, praised by Sanaka and the sages.
+At consummation (*niṣpatti*) there is a ringing sound. The sound of Viṣṇu rings out. Then the mind becomes one, praised by Sanaka and the other sages.
 
 ### Explanation
 
-Reaching *niṣpattyavasthā* (the fourth and final stage of *nāda* yoga), coarse percussive sounds give way to a delicate, continuous resonance (*kvaṇa*), bringing mental unification (*ekībhūtaṃ cittam*).
+After the named drums of the preceding stages, this verse speaks of a ringing (*kvaṇa*). It calls the sound *vaiṣṇava*, belonging to Viṣṇu, without naming an instrument.
 
 ## 1.20
 
 ### Meaning
 
-Superimposing the Infinite upon the finite [or at the end] (*ante 'nantam*) and offering the part into the Partless (*khaṇḍe 'khaṇḍam*), meditating upon the Infinite (*bhūman*) as Primordial Nature (*prakṛti*), one becomes fulfilled and immortal.
+Placing the limitless upon the limit, setting the undivided whole in the part, meditating on infinite fullness (*bhūman*) as primal nature (*prakṛti*), one has done all that was to be done and becomes immortal.
 
 ### Explanation
 
-Here *nāda-yoga* transitions into non-dual Vedānta: all limited phenomena (*khaṇḍa*) are surrendered into the indivisible Infinite (*akhaṇḍa*, *bhūman*), conferring immortality (*amṛtatva*).
+In *khaṇḍe ’khaṇḍam*, the part is where the undivided whole is placed. This parallels the first pairing, where *ante* can mean “at the limit” or “at the end.”
 
 ## 1.21
 
 ### Meaning
 
-Restraining yoga by yoga and merging existence into pure Being directly, becoming ever the thought-free Supreme Reality (*nirvikalpaṃ paraṃ tattvam*), one becomes the Supreme.
+Restraining yoga by yoga, and directly restraining a state of being by a state of being, one becomes forever the supreme reality free of conceptual division and so becomes the Supreme.
 
 ### Explanation
 
-Even meditative effort ("yoga") is ultimately quieted by higher absorption, leaving *nirvikalpa tattva*—reality free from conceptual division.
+The text pairs *yogam* with *yogena*, then *bhāvam* with *bhāvena*. In both pairs the same word names what is restrained and the means of restraint.
 
 ## 1.22
 
 ### Meaning
 
-Abandoning the sense of "I" (*ahaṃbhāva*) and such worldly perception (*jagadbhāva*), the wise one established in the thought-free state (*nirvikalpa*) never grieves again.
+Abandoning the sense of “I” and the sense of a world distinct from it, the wise one established in the state free of distinctions never grieves again.
 
 ### Explanation
 
-Freedom from ego-sense (*ahaṃbhāva*) and world-clinging (*jagadbhāva*) eliminates sorrow altogether, echoing *Īśā Upaniṣad* 7 (*ko mohaḥ kaḥ śokaḥ*).
+The difficult adjective *anīdṛśam*, “unlike this,” appears to qualify the sense of a world. The verse sets aside the sense of both self and world.
 
 ## 1.23
 
@@ -301,11 +301,11 @@ Closing the nineteen-verse yogic discourse, this verse transforms distraction in
 
 ### Meaning
 
-Then the gods said to him: "Instruct us on the discrimination of the nine *cakras* (*navacakra-viveka*)." "So be it," he replied: "At the base (*ādhāra*) is the *Brahma-cakra*, turned three times, shaped like a feminine triangle/orb (*bhagamaṇḍalākāra*). There in the root-bulb (*mūlakanda*), one should meditate on the *śakti* in the form of fire. Right there is the *Kāmarūpa-pīṭha*, bestower of all desires—this is the *Ādhāra-cakra*. The second is the *Svādhiṣṭhāna-cakra*, six-petaled; in its center one should meditate on a westward-facing *liṅga* resembling a coral sprout. Right there is the *Oḍyāṇa-pīṭha*, bestower of the power to attract the world. The third is the *Nābhi-cakra* (navel center), five-coiled, shaped like a coiled serpent; in its center one should meditate on *Kuṇḍalinī*, radiant as ten million rising suns and slender-waisted—she is *Sāmarthya-śakti*, bestower of all *siddhis*. The *Maṇipūra-cakra* [here identified with] the *Hṛdaya-cakra* (heart center) is eight-petaled and facing downward; in its center one should meditate on a luminous *liṅga*-form—she is *Haṃsakalā*, beloved of all and bringing all worlds under control. The *Kaṇṭha-cakra* (throat center) measures four finger-breadths; there on the left is the lunar *iḍā nāḍī*, on the right the solar *piṅgalā*, and in the middle one should meditate on the white *suṣumnā*—whoever knows this, for him *Anāhatā* [or unblocked speech/power] becomes the giver of *siddhi*. The *Tālu-cakra* (palate center): there is the stream of nectar; in the aperture at the root of the uvula (*ghaṇṭikāliṅga-mūla*), the cleft of the upper palate/soft palate (*rājadantāvalambinī-vivara*), having ten or twelve spokes—there one should meditate on the Void (*śūnya*), and dissolution of mind (*cittalaya*) takes place. The seventh is the *Bhrū-cakra* [printed *bhūcakra*, brow center], the size of a thumb; there one should meditate on the eye of wisdom in the form of a lamp-flame—that is the *Kapālakanda*, bestower of perfection of speech (*vāksiddhi*). The eighth is the *Ājñā-cakra*, the *Brahmarandhra*, the *Nirvāṇa-cakra*; there, beyond the needle-tip aperture (*sūcikāgretara*, printed *sūcikāgṛhetara*), one should meditate on a form like a trail of smoke—there is the *Jālandhara-pīṭha*, bestower of liberation, which is the *Parabrahma-cakra*. The ninth is the *Ākāśa-cakra* (space center); there is an upward-facing sixteen-petaled lotus whose central pericarp has the form of three peaks (*trikūṭākāra*), and in its center is the upward *śakti*—gazing upon her, one should meditate. Right there is the *Pūrṇagiri-pīṭha*, the means for accomplishing all wishes. Whoever studies the *Saubhāgyalakṣmī Upaniṣad* daily is purified by fire, is purified by wind, becomes endowed with all wealth, grain, virtuous sons, wife, horses, land, elephants, cattle, buffaloes, maidservants, manservants, yoga, and wisdom; he does not return again, he does not return again." Such is the Upanishad.
+Then the gods said to him: "Instruct us on the discrimination of the nine *cakras* (*navacakra-viveka*)." "So be it," he replied: "At the base (*ādhāra*) is the *Brahma-cakra*, turned three times, shaped like the region of the vulva (*bhagamaṇḍalākāra*). There in the root-bulb (*mūlakanda*), one should meditate on the *śakti* in the form of fire. Right there is the *Kāmarūpa-pīṭha*, bestower of all desires—this is the *Ādhāra-cakra*. The second is the *Svādhiṣṭhāna-cakra*, six-petaled; in its center one should meditate on a westward-facing *liṅga* resembling a coral sprout. Right there is the *Oḍyāṇa-pīṭha*, bestower of the power to attract the world. The third is the *Nābhi-cakra* (navel center), five-coiled, shaped like a coiled serpent; in its center one should meditate on *Kuṇḍalinī*, radiant as ten million rising suns and slender-waisted—she is *Sāmarthya-śakti*, bestower of all *siddhis*. There is the *Maṇipūra-cakra*. The heart center (*Hṛdaya-cakra*) is eight-petaled and facing downward; in its center one should meditate on a luminous *liṅga*-form—she is *Haṃsakalā*, beloved of all and bringing all worlds under control. The *Kaṇṭha-cakra* (throat center) measures four finger-breadths; there on the left is the lunar *iḍā nāḍī*, on the right the solar *piṅgalā*, and in the middle one should meditate on the white *suṣumnā*—whoever knows this, for him *Anāhatā*, the unstruck power, becomes the giver of *siddhi*. The *Tālu-cakra* (palate center): there is the stream of nectar; in the aperture at the root of the uvula (*ghaṇṭikāliṅga-mūla*), the cleft hanging down by the front teeth (*rājadantāvalambinī-vivara*), having ten or twelve spokes—there one should meditate on the Void (*śūnya*), and dissolution of mind (*cittalaya*) takes place. The seventh is the *Bhū-cakra* [possibly *Bhrū-cakra*, brow center], the size of a thumb; there one should meditate on the eye of wisdom in the form of a lamp-flame—that is the *Kapālakanda*, bestower of perfection of speech (*vāksiddhi*). The eighth is the *Ājñā-cakra*, the *Brahmarandhra*, the *Nirvāṇa-cakra*; there one should meditate on a form like a plume of smoke beyond the needle chamber (*sūcikāgṛhetara*, an uncertain expression)—there is the *Jālandhara-pīṭha*, bestower of liberation, which is the *Parabrahma-cakra*. The ninth is the *Ākāśa-cakra* (space center); there is an upward-facing sixteen-petaled lotus whose central pericarp has the form of three peaks (*trikūṭākāra*), and in its center is the upward *śakti*—gazing upon her, one should meditate. Right there is the *Pūrṇagiri-pīṭha*, the means for accomplishing all wishes. Whoever studies the *Saubhāgyalakṣmī Upaniṣad* daily is purified by fire, is purified by wind, becomes endowed with all wealth, grain, virtuous sons, wife, horses, land, elephants, cattle, she-buffaloes, female slaves, male slaves, yoga, and wisdom; he does not return again, he does not return again." Such is the Upanishad.
 
 ### Explanation
 
-This final prose section presents a distinctive Śākta *navacakra* (nine-*cakra*) system, blending the four classical Tāntric *pīṭhas* (*Kāmarūpa*, *Oḍyāṇa*, *Jālandhara*, *Pūrṇagiri*) with subtle-body meditation. Note several textual peculiarities preserved in this recension: the heart center is combined under *Maṇipūra*/*Hṛdaya* (fourth), *Kaṇṭha* is fifth, *Tālu* (with *khecarī*-related nectar flow) is sixth, *Bhrū-cakra* (printed *bhūcakra*, brow center) is seventh, *Ājñā*/*Brahmarandhra*/*Nirvāṇa* is eighth, and *Ākāśa-cakra* (sixteen-petaled crown lotus at *Pūrṇagiri*) is ninth. The closing *phalaśruti* pairs comprehensive worldly prosperity with ultimate non-return (*na sa punar āvartate*).
+The nine centers include the seats of Kāmarūpa, Oḍyāṇa, Jālandhara and Pūrṇagiri. The words *maṇipūracakraṃ hṛdayacakram* stand side by side without a separate description of Maṇipūra. It could close the description of the navel or name the heart center. The seventh center is printed *bhū*, “earth.” Its eye of knowledge suggests the possible reading *bhrū*, “brow.” At the eighth, *sūcikāgṛhetaram* appears to combine “needle,” “chamber” and “other” or “beyond.” The final promise pairs worldly prosperity with freedom from returning to this world.
 
 ## 1.30
 

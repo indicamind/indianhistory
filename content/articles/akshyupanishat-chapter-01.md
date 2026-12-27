@@ -12,7 +12,7 @@ tags:
 textSourceHash: "5271b12cde584973d2f6862f34396d115a56927be3dd476065c1a7759842da05"
 ---
 
-The Akshi Upanishad (*Akṣyupaniṣat*) is a Sanskrit Upanishad belonging to the *Kṛṣṇa Yajurveda* tradition and classified among the Sāmānya Vedānta texts of the *Muktika* canon. Its opening prose section records the sage Sāṅkṛti's ascent to the solar realm (*Ādityaloka*), where he praises Sūryanārāyaṇa with the *Cākṣuṣmatī-vidyā*—a solar prayer for clarity of sight and removal of eye disease—before requesting *Brahmavidyā*, the knowledge of the Absolute.
+The Akshi Upanishad (*Akṣyupaniṣat*) is a Sanskrit Upanishad belonging to the *Kṛṣṇa Yajurveda* tradition and classified among the Sāmānya Vedānta texts of the *Muktika* canon. Its opening prose section records the sage Sāṅkṛti's ascent to the solar realm (*Ādityaloka*), where he praises Sūryanārāyaṇa with the *Cākṣuṣmatī-vidyā*—a solar prayer that the text associates with protection from eye disease—before requesting *Brahmavidyā*, the knowledge of the Absolute.
 
 In response, Āditya delivers a forty-nine-verse instruction detailing the seven stages of yogic realization (*saptabhūmikā*), closely paralleling the *Yogavāsiṣṭha*, together with a contemplative dissolution of the waking, dream, and deep-sleep states into the three morae of *Oṃkāra* and non-dual consciousness. Each **Meaning** renders the corresponding entry from the Sanskrit text directly into English, and each **Explanation** outlines its terminology, Vedic citations, and Advaitic framework. [1]
 
@@ -60,7 +60,7 @@ The threefold repetition of *śānti* concludes the opening invocation by invoki
 
 ### Meaning
 
-Hariḥ Om. Now indeed the venerable Sāṅkṛti went to the world of Āditya. Having bowed to Āditya, he praised him with the *Cākṣuṣmatī-vidyā*: "Om, salutation to the Lord Śrī Sūrya, the light in the eye, salutation. Om, salutation to the Mover in the Sky (*Khecara*). Om, salutation to Mahāsena. Om, salutation to *Tamas*. Om, salutation to *Rajas*. Om, salutation to *Sattva*. Om, lead me from the unreal to the real; lead me from darkness to light; lead me from death to immortality. The Lord *Haṃsa*, of pure form, the counterpart [in all beings]. This Puruṣa rises before creatures as the Sun—all-formed, radiant, *Jātavedas*, golden, of the nature of light, blazing, thousand-rayed, existing in a hundredfold way. Om, salutation to the Lord Śrī Sūrya Āditya, the light in the eye, O *Ahovāhinī Vāhinī*, *svāhā*." Thus praised with the *Cākṣuṣmatī-vidyā*, Śrī Sūryanārāyaṇa, greatly pleased, spoke: "Whatever *brāhmaṇa* recites the *Cākṣuṣmatī-vidyā* daily, no eye disease befalls him, nor is anyone born blind in his family. Having imparted it to eight *brāhmaṇas*, perfection of the *vidyā* is attained. Whoever knows this becomes great."
+Hariḥ Om. Now indeed the venerable Sāṅkṛti went to the world of Āditya. Having bowed to Āditya, he praised him with the *Cākṣuṣmatī-vidyā*: "Om, salutation to the Lord Śrī Sūrya, the light in the eye, salutation. Om, salutation to the Mover in the Sky (*Khecara*). Om, salutation to Mahāsena. Om, salutation to *Tamas*. Om, salutation to *Rajas*. Om, salutation to *Sattva*. Om, lead me from the unreal to the real; lead me from darkness to light; lead me from death to immortality. The Lord *Haṃsa*, of pure form, the counterpart [in all beings]. This Puruṣa rises before creatures as the Sun—all-formed, radiant, *Jātavedas*, golden, of the nature of light, blazing, thousand-rayed, existing in a hundredfold way. Om, salutation to the Lord Śrī Sūrya Āditya, the light in the eye, O bearer of day, O bearer, *svāhā*." Thus praised with the *Cākṣuṣmatī-vidyā*, Śrī Sūryanārāyaṇa, greatly pleased, spoke: "Whatever *brāhmaṇa* recites the *Cākṣuṣmatī-vidyā* daily, no eye disease befalls him, nor is there anyone blind in his family. Having imparted it to eight *brāhmaṇas*, perfection of the *vidyā* is attained. Whoever knows this becomes great."
 
 ### Explanation
 
@@ -150,41 +150,41 @@ Association with the wise (*sajjana-sevā*) in thought, word, and action is pair
 
 ### Meaning
 
-Then that person has reached the first stage (*bhūmikā*). Thus one becomes capable of reflection (*vicāravān*) with a view to crossing beyond *saṃsāra*.
+Then that person has reached the first stage. Whoever reflects in this way on crossing beyond the round of rebirth,
 
 ### Explanation
 
-This verse formally identifies the preceding qualities as the first of the seven *bhūmikās* (corresponding to *śubhecchā*, wholesome aspiration, in the *Yogavāsiṣṭha*). By cultivating ethical purity, association with the wise, and scriptural study, the aspirant becomes qualified for systematic inquiry aimed at crossing the cycle of rebirth (*saṃsārottaraṇa*).
+The first sentence names the stage reached through the conduct just described. The second begins a definition that continues in the next verse.
 
 ## 1.15
 
 ### Meaning
 
-Such a one is called "possessed of the stage" (*bhūmikāvān*), whereas the rest are remembered as "noble" (*ārya*). Then one arrives at the second stage of yoga, named *vicāra* (inquiry).
+that person is said to have entered upon a stage. Anyone else is regarded as noble. When one reaches the next stage of yoga, called inquiry,
 
 ### Explanation
 
-The text distinguishes between an ordinary virtuous person and one who has formally entered the yogic stages, then introduces the second *bhūmikā*, known as *vicāra* or *vicāraṇā* (philosophical inquiry and reflection).
+The text distinguishes the person intent on release from one who is simply upright. It names the second stage *vicāra*, inquiry, and goes on to describe the teachers one seeks out there.
 
 ## 1.16
 
 ### Meaning
 
-One resorts to eminent scholars who expound *śruti*, *smṛti*, right conduct, concentration (*dhāraṇā*), and meditation (*dhyāna*) according to their primary meaning.
+one turns to eminent scholars renowned for their direct exposition, men occupied with revelation, tradition, right conduct, concentration and meditation.
 
 ### Explanation
 
-In the second stage, study deepens into guided instruction under accomplished teachers (*śreṣṭha-paṇḍitas*) who interpret Vedic revelation (*śruti*) and traditional law and practice (*smṛti*) in their essential, direct sense rather than superficially.
+The first compound brings study of *śruti* and *smṛti* together with conduct and contemplative practice. The form describing the teachers can mean that they are known for their exposition.
 
 ## 1.17
 
 ### Meaning
 
-Knowing the classification of categories (*padārtha-pravibhāga*), one understands the decisive distinction between what ought to be done and what ought not to be done—just as a householder knows the layout of his own house.
+Knowing how to distinguish the categories of things, one knows how to decide what to do and what to leave undone, as a householder knows his house.
 
 ### Explanation
 
-Through systematic inquiry, the aspirant acquires clear discrimination regarding ontological categories (*padārthas*) and practical ethics (*kāryākārya-vinirṇaya*). The simile of a householder navigating his own home illustrates effortless familiarity with spiritual duties and doctrinal distinctions.
+The householder’s familiarity with a house illustrates practical discernment. Between the statement and the comparison the text has *adhigataś cānyaḥ*, literally something like “and another who has understood”. Its connection to the sentence is unclear.
 
 ## 1.18
 
@@ -260,11 +260,11 @@ At the culmination of the third stage, scriptural understanding begins to turn i
 
 ### Meaning
 
-Listen to this distinction of the twofold non-attachment (*asaṃsarga*): this non-attachment is of two kinds—ordinary (*sāmānya*) and supreme (*śreṣṭha*).
+Listen to the distinction between the two forms of detachment. Detachment is of two kinds, ordinary and supreme.
 
 ### Explanation
 
-Before passing to the fourth stage, Āditya analyzes the third stage (*asaṃsarga*) into two grades: *sāmānya* (reflective or mediated detachment) and *śreṣṭha* (effortless, silent absorption).
+The opening compound as written ends in *saṃsarga*, “association”. The next clause explicitly names *asaṃsarga*, “non-attachment”, and the next verses define its two forms. That second reading guides the translation.
 
 ## 1.26
 
@@ -290,31 +290,31 @@ To loosen egoic ownership over outcomes, the text invokes both *karma* and divin
 
 ### Meaning
 
-Enjoyments are not true enjoyments, they are great diseases; fortunes are supreme misfortunes; unions exist only for separation; mental anxieties are diseases of the intellect.
+Abundant enjoyments are great diseases. Fortunes are the greatest misfortunes. Unions lead only to separation. Worries are diseases of the mind.
 
 ### Explanation
 
-This verse employs pointed wordplay (*bhogābhogāḥ*, *saṃpadaḥ paramāpadaḥ*) to strip worldly prosperity and pleasure of their allure. Every finite union entails eventual parting, and attachment generates chronic mental distress (*ādhayo vyādhayo dhiyām*).
+The opening *bhogābhogāḥ* can describe the sweep or abundance of pleasures. It can also be heard as a play on enjoyment and its negation. The paired sounds of *saṃpadaḥ* and *āpadaḥ* turn prosperity into adversity.
 
 ## 1.29
 
 ### Meaning
 
-Time is ever bent on devouring all things unceasingly. That inward turning away from phenomena through disinterest, belonging to a mind that has grasped the meaning of scriptural teaching, is ordinary non-attachment (*sāmānyāsaṅga*).
+Time is ceaselessly intent on counting out the span of all things. When one has grasped the meaning of the teaching, the mind loses interest in things and ceases to dwell on them. This is ordinary detachment.
 
 ### Explanation
 
-Recognizing the relentless impermanence imposed by Time (*kāla*), a mind matured by scriptural insight (*vākyārthalabdhamanas*) withdraws inward from attachment to transient phenomena. This reasoned, scripturally grounded detachment defines *sāmānya-asaṃsarga*.
+The pairing of *kāla*, time, with *kalana*, reckoning or measuring, suggests the limit set on each thing’s duration. The verse then defines the inward effect of recognizing that limit.
 
 ## 1.30
 
 ### Meaning
 
-By this progressive discipline and by association with great souls, [one realizes:] "I am not the agent; the Lord is the agent, or my past action (*prāktana karma*) is."
+Through this gradual discipline and the company of great souls one comes to think, “I am not the doer. The Lord is the doer, or my own earlier action is.”
 
 ### Explanation
 
-Summarizing *sāmānyāsaṅga*, the text notes how gradual practice (*kramayoga*) and company of the wise replace ego-centered agency with recognition of either *Īśvara* or *prārabdha karma* as the moving force of bodily events.
+Here *prāktana* means earlier or former. The next verse asks the seeker to let go even of this way of thinking about agency.
 
 ## 1.31
 
@@ -340,11 +340,11 @@ Verses 1.32–1.34 review the organic growth of the first three stages. Contentm
 
 ### Meaning
 
-Indeed this [first stage], with its inner purity cleansed by renunciation, is the sole birthplace [of higher stages]; from it one attains the second and the third stages.
+This first stage, with its inward cleansing and renunciation, is the one ground from which the others spring. From it one may reach the second and third stages.
 
 ### Explanation
 
-Inner renunciation (*saṃnyāsa* of selfish attachment) purifies the heart in the first stage and serves as the generative soil (*prasavaikabhūḥ*) from which *vicāra* (second) and *asaṃsarga* (third) naturally grow.
+The words for inward cleansing and renunciation are compressed and their precise connection is uncertain. The image of a single place of growth continues the preceding comparison with a sprout.
 
 ## 1.34
 
@@ -410,21 +410,21 @@ Continuing the consciousness analogy, the fifth stage corresponds to *suṣupti*
 
 ### Meaning
 
-With the appearance of duality melted away, joyful and inwardly awakened, one who has reached the fifth stage remains as one whose mind is in deep sleep.
+The appearance of duality has melted away. Joyful and thus awakened, one who has reached the fifth stage abides with the mind in deep sleep.
 
 ### Explanation
 
-Unlike ordinary dreamless sleep, the fifth stage is marked by inward lucidity (*antaḥprabodhavān*) and quiet joy (*mudita*), even though the outward-going mind is completely stilled (*suṣuptamanaḥ*).
+The supplied text reads *ataḥ*, “thus” or “therefore”, before “awakened”. The next verse explicitly describes the inward turn of attention. Here wakefulness and the quiet of deep sleep are ascribed to the same person.
 
 ## 1.41
 
 ### Meaning
 
-Abiding in inwardness even while engaged in outward activity, because of complete exhaustion [of worldly impulse] one always appears like a sleepy person.
+Even while occupied with outward activity, one remains turned inward and, from weariness, always looks like someone falling asleep.
 
 ### Explanation
 
-From an external observer's standpoint, a sage in the fifth stage may perform bodily or social actions, yet remains thoroughly turned inward (*antarmukha*). Freed from restless drive, such a person appears quiet, detached, and seemingly drowsy toward worldly affairs.
+The description concerns how such a person looks to an observer. The word for weariness leaves its cause unstated.
 
 ## 1.42
 
@@ -450,11 +450,11 @@ The sixth stage transcends all conceptual polarities—being and non-being, subj
 
 ### Meaning
 
-Untied from all knots (*nirgranthi*), with doubts stilled, liberated while living (*jīvanmukta*), free of projecting thoughts (*vibhāvana*), though unextinguished [in body] he is extinguished [in mind], standing like a lamp in a painting.
+Free of knots, with doubts at rest, liberated while alive and free of mental constructions, one stands like a painted lamp, extinguished though still alight.
 
 ### Explanation
 
-This verse encapsulates the pinnacle of *jīvanmukti* in the sixth stage. All knots of the heart (*hṛdayagranthi*) and doubts are severed. Though alive (*anirvāṇa*), the sage is inwardly quiescent (*nirvāṇa*), compared to a painted lamp (*citradīpa*) that depicts light without flickering or consuming fuel.
+The sense of *vibhāvanaḥ* is uncertain. It is read here in light of the exhaustion of thought in the preceding verse. A painted lamp shows a flame that neither flickers nor consumes fuel.
 
 ## 1.45
 
@@ -494,7 +494,7 @@ All this—characterized by *Viśva*, *Prājña*, and the rest—is nothing but 
 
 ### Explanation
 
-Turning to *Praṇava-upāsanā* (meditation on *Om*), the text declares the entire cosmos of waking (*Viśva*), dreaming (*Taijasa*), and deep sleep (*Prājña*) to be identical with *Oṃkāra*, because in non-dual truth the division between word (*vācaka*) and object (*vācya*) vanishes.
+The next verse names the states represented by the sounds of Om. The long final compound here is irregularly written. Its opening is understood as the relation between the expression and what it denotes. The words for difference and non-difference both appear in the compound.
 
 ## 1.49
 
@@ -520,11 +520,11 @@ Contemplative dissolution (*laya-cintana*) is practiced deliberately prior to de
 
 ### Meaning
 
-[Contemplate:] "I am the Self of consciousness—eternally pure, awakened, free, real, non-dual, a mass of supreme bliss, *Vāsudeva*, *Om*."
+Contemplate the conscious Self. “I am Vāsudeva, eternally pure, awakened, free, real and without a second, the very embodiment of supreme bliss. Om.”
 
 ### Explanation
 
-Here the Upanishad integrates its Advaitic ontology with Vaiṣṇava nomenclature, identifying the non-dual *cidātman*—eternally pure, intelligent, liberated (*nitya-śuddha-buddha-mukta*)—with *Vāsudeva* and *Om*.
+The transition from the accusative “conscious Self” to the first-person statement is abrupt. The compound ending in *sandeha* is read in the sense of a collected mass or embodiment. The final words, irregularly joined in the text, appear to combine Vāsudeva, “I” and Om.
 
 ## 1.52
 
@@ -580,11 +580,11 @@ The threefold *śānti* and the sacred formula *Hariḥ Om Tat Sat* formally clo
 
 ### Meaning
 
-Thus ends the *Alakṣya* [Akshi] Upanishad.
+Thus ends the *Alakṣyupaniṣat*.
 
 ### Explanation
 
-This closing colophon records the title variant preserved in the Sanskrit Wikisource edition (*ity alakṣyupaniṣat*, an orthographic variant of *Akṣyupaniṣat* linking "eye" [*akṣi*] with the "imperceptible/unconditioned" [*alakṣya*]).
+The closing title as written, *Alakṣyupaniṣat*, differs from the opening *Akṣyupaniṣat*. The source gives no explanation for the extra syllable.
 
 ## Sources
 

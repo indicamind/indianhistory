@@ -4,7 +4,6 @@ excerpt: >-
   The ninth maṇḍala follows Soma from the pressing stones through the filter to the waiting vessels. The singers call on him to flow clear and sweet for Indra to drink.
 scriptureChapterFor: rigveda-samhita
 chapter: 9
-publishedThroughVerse: 843
 tags:
   - Scriptures
   - Rigveda Samhita
@@ -13,7 +12,7 @@ textSourceHash: "4941e7ad5ce113e3cd3972033e22267a6a8f7731b635811df897aa6bf76509b
 
 The ninth maṇḍala follows Soma from the pressing stones through the filter to the waiting vessels. The singers call on him to flow clear and sweet for Indra to drink.
 
-The English follows the Sanskrit through hymn 9.95. The fingers that guide the juice appear as sisters. The stream calls like a bull and races like a horse. As the drink takes on milk, the songs give it a place among the gods. In the shorter hymns the singers ask Soma for a clear road, a generous flow of rain and victory in the contest for cattle. As the hymns grow longer, the same stream can be a singer composing hymns, a bird bearing the drink from heaven and a king taking his seat. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
+The fingers that guide the juice appear as sisters. The stream calls like a bull and races like a horse. As the drink takes on milk, the songs give it a place among the gods. In the shorter hymns the singers ask Soma for a clear road, a generous flow of rain and victory in the contest for cattle. As the hymns grow longer, the same stream can be a singer composing hymns, a bird bearing the drink from heaven and a king taking his seat. Near the end a singer names the trades of his own family, and another asks to live where light never fails. The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
 ## 9.1
 
@@ -8444,6 +8443,2656 @@ Prompting speech like the prompter of the invoking priest, drop, release our tho
 ### Explanation
 
 Soma is the voice beside the priest that enables him to speak.
+
+## 9.844
+
+### Meaning
+
+The hero, leader of the army, goes at the head of the chariots in search of cattle. His army rejoices. Making the calls to Indra auspicious for his friends, Soma puts on his fierce garments.
+
+### Explanation
+
+Soma leads the chariots while his companions call for Indra’s help.
+
+## 9.845
+
+### Meaning
+
+The golden ones together polish his golden form with tireless acts of homage that spur horses. Indra’s friend mounts the chariot. Knowing the way, he rides by it towards favour.
+
+### Explanation
+
+Those who groom the golden racer share his colour. The phrase about spurring horses is uncertain.
+
+## 9.846
+
+### Meaning
+
+God Soma, drink of Indra, flow clear for us at the divine service for abundant refreshment. Making waters, causing heaven to rain upon this earth, make room for us from the wide expanse as you clear.
+
+### Explanation
+
+The two worlds are linked by the gift of rain. Earth is understood from “this one.”
+
+## 9.847
+
+### Meaning
+
+Flow clear that we may escape defeat and injury, for well-being and great wholeness. All these friends desire it. I desire it too, flowing Soma.
+
+### Explanation
+
+The voice of a single singer joins the wish of the whole company.
+
+## 9.848
+
+### Meaning
+
+Soma flows clear, father of thoughts, father of heaven, father of earth, father of Agni, father of the sun, father of Indra and father of Viṣṇu.
+
+### Explanation
+
+Each repetition of “father” extends Soma’s creative reach from thought to the worlds and the gods.
+
+## 9.849
+
+### Meaning
+
+Priest of the gods, tracker of poets, seer among inspired singers, buffalo among wild beasts, hawk among birds of prey, axe among the woods, Soma crosses the filter singing.
+
+### Explanation
+
+The series ends with an axe that can cut a way through the forest.
+
+## 9.850
+
+### Meaning
+
+Flowing Soma has stirred voices, songs and thoughts as a river stirs a wave. Looking within the settlement at these lower things, the knowing bull takes his stand among the cows.
+
+### Explanation
+
+The surge of speech has the movement of water. The lower things may be the earthly scene below the god.
+
+## 9.851
+
+### Meaning
+
+You who intoxicate, victorious and unconquered in fights, rich in seed a thousandfold, stream towards the prize. Wise drop, flowing clear for Indra, raise the stalk’s wave and drive the cows on.
+
+### Explanation
+
+The wave springs from the stalk with the strength of a bull driving a herd.
+
+## 9.852
+
+### Meaning
+
+Beloved in the jar, favoured by the gods, Soma brings Indra joyful intoxication. The drop of a thousand streams and a hundred prizes goes to the gathering like a powerful racer.
+
+### Explanation
+
+The many streams have one meeting place.
+
+## 9.853
+
+### Meaning
+
+That ancient finder of riches, being born, washes in the waters and yields his milk on the stone. Guardian against curses, king of being, he found a path for prayer as he was purified.
+
+### Explanation
+
+Birth on the stone opens the way for sacred speech.
+
+## 9.854
+
+### Meaning
+
+Through you, flowing Soma, our wise fathers of old performed their works. Winning and unconquered, strip away the enclosures. Be generous to us with heroes and horses.
+
+### Explanation
+
+The ancestors’ deeds are the precedent for the singers’ appeal.
+
+## 9.855
+
+### Meaning
+
+As you flowed clear for Manu, giver of vigour, foe slayer, finder of room, bearer of offerings, so flow clear bearing wealth. Join with Indra and bring weapons into being.
+
+### Explanation
+
+The singers ask Soma to repeat the help he gave Manu and to arm Indra.
+
+## 9.856
+
+### Meaning
+
+Flow clear, sweet Soma, true to the order, wearing the waters on the woollen ridge. Sit down in the vats rich in butter, most intoxicating delight, Indra’s drink.
+
+### Explanation
+
+The liquid dressing of the god changes as he descends into the vats.
+
+## 9.857
+
+### Meaning
+
+Pour rain from heaven in a hundred streams, winner of thousands, seeking the prize at the gods’ feast. Call together with the rivers in the jar, together with the bright cows, extending our life.
+
+### Explanation
+
+The sound in the jar gathers the voices of rivers and cattle.
+
+## 9.858
+
+### Meaning
+
+Here Soma, clearing through thoughts like a strong horse, passes beyond hostility. He is like the quickening milk drawn from Aditi, like a wide road, like a draught horse easy to guide.
+
+### Explanation
+
+The closing comparisons suggest both the road and the animal that carries a traveller on it.
+
+## 9.859
+
+### Meaning
+
+Well armed, purified by the pressers, stream towards the lovely secret name. Like a horse run towards the prize for fame, towards Vāyu, towards the cows, god Soma.
+
+### Explanation
+
+The repeated direction of travel sets a hidden name among the goals of the race.
+
+## 9.860
+
+### Meaning
+
+They polish the lovely newborn child. The Maruts in a troop adorn the bearer. A poet through songs, a poet by his craft, Soma crosses the filter singing.
+
+### Explanation
+
+The refrain from 9.96.6 returns after the child has become a poet.
+
+## 9.861
+
+### Meaning
+
+He thinks like a seer and makes seers, wins sunlight, has a thousand paths and tracks the poets. Seeking the third station, mighty Soma shines in the wake of Virāj as a chant of praise.
+
+### Explanation
+
+Virāj can name a metre. The closing play on shining and chanting may refer to the form of the verse.
+
+## 9.862
+
+### Meaning
+
+A hawk seated in the bowls, a bird that bears away, the cattle-finding drop carries weapons. Joining the wave of waters, the ocean, the mighty one declares the fourth station.
+
+### Explanation
+
+The fourth follows the third station of the previous stanza. Neither is explicitly located.
+
+## 9.863
+
+### Meaning
+
+Bright like a young man washing his body, like a horse running to win riches, like a bull circling herds he streamed round the vat and entered the two bowls bellowing.
+
+### Explanation
+
+Each comparison prepares a different part of Soma’s arrival.
+
+## 9.864
+
+### Meaning
+
+Drop, flow clear in your greatness. Bellow as you stream round the hairs. Play as you enter the two bowls in purification. Let your intoxicating juice gladden Indra.
+
+### Explanation
+
+The singer calls on the stream to keep its vigour even as it settles.
+
+## 9.865
+
+### Meaning
+
+His great streams rushed forth. Anointed with milk, he entered the jars. Making a chant, the discerning chant leader comes crying out like a friend to his friend’s kinswoman.
+
+### Explanation
+
+A song announces the approach to a familiar household. The final kinship image is compressed.
+
+## 9.866
+
+### Meaning
+
+You come striking enemies away, flowing one, like a lover going to his beloved, a drop acclaimed in song. Like a bird settling in the woods, Soma clears and takes his seat in the jars.
+
+### Explanation
+
+The quiet landing follows an approach full of movement and sound.
+
+## 9.867
+
+### Meaning
+
+Your gleams come like a woman, Soma, yielding milk freely in fine streams as you clear. Brought into the waters, the golden one chosen by many has cried out in the jar of those who seek the gods.
+
+### Explanation
+
+The rays have become milk streams by the close of the hymn.
+
+## 9.868
+
+### Meaning
+
+At his urging, under his guidance, the god as he clears mingles his juice with the gods. Pressed, he circles the filter singing like a priest approaching measured stalls full of cattle.
+
+### Explanation
+
+The last comparison gives the pressing place the dimensions of a cattle enclosure.
+
+## 9.869
+
+### Meaning
+
+Clothed in splendid matching garments, the great poet reciting his declarations, sound out as you clear in the two bowls, keen-eyed and awake at the gods’ feast.
+
+### Explanation
+
+Soma wears his coverings like a poet dressed to recite.
+
+## 9.870
+
+### Meaning
+
+The beloved is groomed upon the woolly ridge. Let the most glorious of the glorious dwell among us. Run towards sunlight as you clear. Ever guard us with your blessings.
+
+### Explanation
+
+The last appeal turns from Soma to several protectors.
+
+## 9.871
+
+### Meaning
+
+Sing out! Let us acclaim the gods. Speed Soma on to great wealth. Sweetly shall he flow through the woollen fleece and take his seat in the jar, seeking the gods for us.
+
+### Explanation
+
+The singers urge the juice on to its resting place.
+
+## 9.872
+
+### Meaning
+
+Approaching friendship with the gods, the drop flows in a thousand streams for delight. Praised by men, he followed the ancient ordinance and went to Indra for great good fortune.
+
+### Explanation
+
+The journey to Indra follows an established course.
+
+## 9.873
+
+### Meaning
+
+Run clear, tawny one, for the singer’s wealth. Let your exhilaration reach Indra for the contest. Ride with the gods in one car towards bounty. Ever guard us with your blessings.
+
+### Explanation
+
+The prayer for the singer ends with the same plural appeal as in verse three.
+
+## 9.874
+
+### Meaning
+
+Declaring a poem like Uśanas, the god recounts the births of the gods. Mighty in observance, kin to brightness, the purifier comes roaring like a boar on his tracks.
+
+### Explanation
+
+The poet Uśanas and the boar supply two images for Soma’s voice.
+
+## 9.875
+
+### Meaning
+
+The swans in companies of bulls have gone out towards the surging ardour, homeward from the raw plant. Together the friends proclaim the irresistible note of flowing Soma, worthy of song.
+
+### Explanation
+
+The sense of tṛpala and the division around āmād are uncertain. The singers call together like birds.
+
+## 9.876
+
+### Meaning
+
+He speeds with the stride of the wide-ranging one. They low like cows around him as he plays at will. Sharp-horned, he gains abundance, seen tawny by day and gleaming by night.
+
+### Explanation
+
+Day and night offer different views of the same bull.
+
+## 9.877
+
+### Meaning
+
+The racing drop flows clear, his stream mingled with milk. Soma stirs strength in Indra for exhilaration. He slays the demon and drives enemies away, making room as king of the band.
+
+### Explanation
+
+The flow through milk becomes a charge against enemies.
+
+## 9.878
+
+### Meaning
+
+Then, mingling with sweetness in a stream, milked by stones, he flows through the hair. The drop welcomes Indra’s friendship, god with god, the exciting draught for delight.
+
+### Explanation
+
+The stones milk the plant and the wool strains its juice.
+
+## 9.879
+
+### Meaning
+
+Cleansing himself, the god flows to his beloved places and mingles the gods with his own juice. The drop, putting on his ordinances in season, has clothed himself in ten fingers on the woolly ridge.
+
+### Explanation
+
+The ten fingers surround Soma like a garment.
+
+## 9.880
+
+### Meaning
+
+The red bull comes bellowing at the cows, making earth and heaven resound. His cry is heard like Indra’s in battle. He runs, bringing this speech to life.
+
+### Explanation
+
+A bull’s call is heard as the force behind the singer’s words.
+
+## 9.881
+
+### Meaning
+
+Rich in juice and swelling with milk, you come setting the honeyed stalk in motion. Poured around for Indra, Soma, you flow clear, making one continuous thread.
+
+### Explanation
+
+The thread suggests the unbroken line of liquid.
+
+## 9.882
+
+### Meaning
+
+Flow clear like this, intoxicating one, for delight, bending down the upraised weapon with your blows. Clothed in radiant colour and seeking cattle for us, run, Soma, as you are poured around.
+
+### Explanation
+
+The precise force of udgrābha is uncertain. The line suggests warding off a raised threat.
+
+## 9.883
+
+### Meaning
+
+Favour us, drop. Flow on a good path in the open, making ample, easy passages. Scattering dangers everywhere as with a hammer, run across the top of the woolly ridge.
+
+### Explanation
+
+The hammer clears a path for Soma and his worshippers.
+
+## 9.884
+
+### Meaning
+
+Stream down for us the travelling rain of heaven, rich in nourishment, bringing welfare to the house and quick to give. Run like a lock of wool sent flying, picking out these winds below, your kinsmen, drop.
+
+### Explanation
+
+The image of the loose tuft links rain and wind to the wool of the filter. The comparison is difficult.
+
+## 9.885
+
+### Meaning
+
+Unloose what is tied like a knot as you clear, Soma, opening both straight and crooked paths. Neigh like a horse, tawny one, as you are released. Run, god, a young man with a home.
+
+### Explanation
+
+The poet asks for passage even where the way turns.
+
+## 9.886
+
+### Meaning
+
+Welcomed at the divine rite for delight, drop, run over the crest of the woolly ridge. Fragrant, untouched and flowing in a thousand streams, pour around in the contest where men win the prize.
+
+### Explanation
+
+The pouring is pictured as a trial of strength among men.
+
+## 9.887
+
+### Meaning
+
+Without reins, without chariots, unyoked, like horses let loose in a race, these bright Soma juices run. Gods, come near to drink them.
+
+### Explanation
+
+The juices race on their own without any harness.
+
+## 9.888
+
+### Meaning
+
+So flow for us towards the feast of the gods, drop, a cloudy flood in the bowls. Let Soma give us desirable, great and powerful wealth with brave sons.
+
+### Explanation
+
+The bowls contain a flood likened to the rain cloud.
+
+## 9.889
+
+### Meaning
+
+When speech fashioned something of the longing mind, or of the eldest, at the ordinance, at the face of the earth, then the lowing cows came to their choice, their beloved lord, the drop in the jar.
+
+### Explanation
+
+The syntax of the opening is uncertain. The cows coming to their chosen mate suggest milk being brought to Soma.
+
+## 9.890
+
+### Meaning
+
+Giving moisture and swelling with it, the heavenly sage flows forth as truth for truth. He shall uphold the band as king. With ten reins he has been borne into open space.
+
+### Explanation
+
+The ten reins guiding Soma suggest the fingers.
+
+## 9.891
+
+### Meaning
+
+Clearing through the filters, watching men, king of gods and mortals, he became lord of riches in both realms. The drop shall bear lovely truth, well sustained.
+
+### Explanation
+
+The two domains of the king are those of gods and humans.
+
+## 9.892
+
+### Meaning
+
+Like a steed out for glory, run for victory to the feast of Indra and Vāyu. Give us thousands and abundant food. Be a finder of wealth, Soma, as you clear.
+
+### Explanation
+
+The poet sends his racer to a feast shared by two gods.
+
+## 9.893
+
+### Meaning
+
+Poured out for the gods, may the Soma juices run to our dwelling rich in sons, seeking favour as they come to worship, welcome to all like the most delightful priests sacrificing in heaven.
+
+### Explanation
+
+The juices approach the house like a company of officiants.
+
+## 9.894
+
+### Meaning
+
+Thus flow clear at the divine rite, god Soma, for a great feast, a drink for the gods. For we are posted in the contest even for a mighty prize. Give heaven and earth firm standing as you clear.
+
+### Explanation
+
+The prayer for steadiness reaches from a human contest to both worlds.
+
+## 9.895
+
+### Meaning
+
+Neigh for us, horse yoked with bulls, terrible as a lion, swifter than thought. Flow to us along the straightest paths leading here and bring us goodwill, drop.
+
+### Explanation
+
+The horse, bull and lion each lend Soma a different power.
+
+## 9.896
+
+### Meaning
+
+A hundred streams born of gods have been released. The poets polish a thousand of these. Flow from heaven with a gift to win, drop. You lead the way to great wealth.
+
+### Explanation
+
+The hundred becomes a thousand in the hands of the poets.
+
+## 9.897
+
+### Meaning
+
+They have been released like the streams of heaven. The wise king of days does no harm to his friend. Striving like a son with his father’s powers, flow here to give this people victory without defeat.
+
+### Explanation
+
+The ending of asasṛgram is difficult. This reading takes the streams as the image of the released juices and joins “of days” to the king.
+
+## 9.898
+
+### Meaning
+
+Your honeyed streams have rushed forth as you pass clean through the woollen fleeces. Soma, you flow to the seat of cows. At birth you swelled the sun with songs.
+
+### Explanation
+
+The singer connects the flow into milk with the sun gathering strength.
+
+## 9.899
+
+### Meaning
+
+Roaring along the path of truth, bright one, you light up the seat of immortality. You flow to Indra full of excitement, driving speech with the insights of poets.
+
+### Explanation
+
+The poets’ thoughts are the force that moves speech.
+
+## 9.900
+
+### Meaning
+
+Heavenly bird, look down, Soma, swelling the streams through your work at the gods’ feast. Enter the jar that holds Soma, drop. Go crying towards the sun’s ray.
+
+### Explanation
+
+The bird’s descent ends in the jar before its flight towards the sun.
+
+## 9.901
+
+### Meaning
+
+The bearer sends forth three voices, the thought of truth, the insight of prayer. Cows go seeking their keeper. Thoughts go lowing towards Soma.
+
+### Explanation
+
+The last two lines let poetic thoughts sound like a herd of cows.
+
+## 9.902
+
+### Meaning
+
+Milk cows low for Soma, poets seek Soma with their thoughts. Pressed and anointed, Soma clears. In Soma the songs in triṣṭubh sound together.
+
+### Explanation
+
+The verse names its own metre as part of the chorus.
+
+## 9.903
+
+### Meaning
+
+So, Soma, poured around and cleansed, flow here with well-being for us. Enter Indra with a mighty roar. Strengthen speech and bring abundance to birth.
+
+### Explanation
+
+The sound of the drink is asked to strengthen the human voice.
+
+## 9.904
+
+### Meaning
+
+Watchful, inspired, true to the thoughts of poets, Soma sat down in the bowls as he cleared. The skilful-handed priests, like charioteers, attend him in pairs with eager desire.
+
+### Explanation
+
+The pairs working at the pressing are seen as chariot teams.
+
+## 9.905
+
+### Meaning
+
+Clearing, he was set in place like the sun. He filled both worlds and opened them out. His favourites are dear indeed through his aid. May he quickly grant wealth to the singer.
+
+### Explanation
+
+The line about those whom Soma favours is compressed and admits other readings.
+
+## 9.906
+
+### Meaning
+
+The giver of growth, himself growing as he cleared, generous Soma has helped us with the light by which our fathers of old, who knew the tracks and found the sun, robbed the rock of its cows.
+
+### Explanation
+
+The fathers followed the tracks of the hidden herd in Soma’s light.
+
+## 9.907
+
+### Meaning
+
+The ocean has roared in the first ordering, king of the world bringing forth offspring. A bull on the woolly ridge of the filter, Soma the drop grew great under pressure.
+
+### Explanation
+
+The immense ocean and the single drop are the same king.
+
+## 9.908
+
+### Meaning
+
+Great was the deed of mighty Soma when the child of the waters chose the gods. Flowing clear, he placed might in Indra. The drop generated light in the sun.
+
+### Explanation
+
+Soma gives the warrior strength and the sun its radiance.
+
+## 9.909
+
+### Meaning
+
+Gladden Vāyu for the quest and the reward. Gladden Mitra and Varuṇa as you clear. Gladden the host of Maruts, gladden the gods, gladden Heaven and Earth, god Soma.
+
+### Explanation
+
+The command to gladden is voiced five times.
+
+## 9.910
+
+### Meaning
+
+Flow straight, slayer of crookedness, driving away sickness and enemies, blending your milk with the milk of cows. You are Indra’s friend and we are yours.
+
+### Explanation
+
+The two kinds of milk come from the plant and the cow.
+
+## 9.911
+
+### Meaning
+
+Flow as a spring of sweetness, a fountain of riches. Flow here bringing a brave son and a share for us. Be sweet to Indra, flowing drop. Flow to us from the ocean with wealth.
+
+### Explanation
+
+Each fresh request follows the same flowing movement.
+
+## 9.912
+
+### Meaning
+
+Pressed Soma sped in a stream like a horse set loose. The racer flowed downhill like a river. Clearing, he sat in his wooden womb. The drop ran together with milk and water.
+
+### Explanation
+
+The wooden vessel receives the swift stream and its admixtures.
+
+## 9.913
+
+### Meaning
+
+Here is that Soma flowing for you who long for him, Indra, wise and mighty in the bowls. Seeing the sun, a charioteer of proven strength, he was released like the desire of those who seek the gods.
+
+### Explanation
+
+A desire let loose is compared with Soma sent racing.
+
+## 9.914
+
+### Meaning
+
+Clearing with ancient vigour, he takes on the forms of the daughter behind a veil. Wearing a threefold shelter in the waters, he goes like a priest singing at assemblies.
+
+### Explanation
+
+The daughter is unnamed. Her changing forms and the three coverings remain enigmatic.
+
+## 9.915
+
+### Meaning
+
+Now, god Soma, charioteer, flow around for us as you clear in both bowls, sweetest in the waters, honeyed and true to order, like the god Savitṛ whose thought comes true.
+
+### Explanation
+
+Savitṛ supplies the likeness of a god whose intention takes effect.
+
+## 9.916
+
+### Meaning
+
+Praised in song, run towards Vāyu for his feast, towards Mitra and Varuṇa as you clear, towards the hero who speeds thought and stands on the chariot, towards Indra, the bull with thunderbolt in hand.
+
+### Explanation
+
+The last line names the warrior of the preceding line.
+
+## 9.917
+
+### Meaning
+
+Run towards garments good to wear, towards cows easy to milk as you clear, towards glittering gold for us to carry away, towards chariot horses, god Soma.
+
+### Explanation
+
+The successive goals are concrete gifts for the household.
+
+## 9.918
+
+### Meaning
+
+Run for us towards heavenly treasures and all those on earth as you clear, towards that by which we may gain wealth, towards our inheritance from the seers as for Jamadagni.
+
+### Explanation
+
+The seer Jamadagni provides a precedent for receiving a gift.
+
+## 9.919
+
+### Meaning
+
+Cleanse with this, flow with these treasures. Run forth in the lake of Māṃścatva, drop. Even the ruddy one was driven here like wind. Even Purumedha gave a man for the race.
+
+### Explanation
+
+Māṃścatva appears to be a name. The identities of the ruddy one and the runner are uncertain.
+
+## 9.920
+
+### Meaning
+
+Flow for us with this cleansing at the famous ford of the renowned one. May Naiguta shake down sixty thousand treasures like a ripe tree for our delight.
+
+### Explanation
+
+The donor is compared with a tree ready to shed its fruit.
+
+## 9.921
+
+### Meaning
+
+These two great powers of his bear a bull’s name, in Māṃścatva or Pṛśana or Vadhatra. Niguta put them to sleep and made them cling. Unheeding one, you drove the enemies away.
+
+### Explanation
+
+The names, the dual expression at the start and the change of person make this reading tentative.
+
+## 9.922
+
+### Meaning
+
+You reach the three filters spread out together. As you clear, you run along one. You are Bhaga, giver of the gift, a generous lord to generous lords, drop.
+
+### Explanation
+
+The god of shares is identified with the drink given out.
+
+## 9.923
+
+### Meaning
+
+This all-knowing thinker flows clear, Soma, king of the whole world. Sending drops flying at assemblies, the drop goes through the woollen fleece, goes over it and through it.
+
+### Explanation
+
+Repeated verbs trace the motion of the juice across and through the wool.
+
+## 9.924
+
+### Meaning
+
+Unharmed buffaloes lick the drop. Poets cry out like vultures at his station. The wise urge him on with ten fingers. They anoint his form with the essence of the waters.
+
+### Explanation
+
+The verse moves from animals gathering at a place to hands dressing Soma.
+
+## 9.925
+
+### Meaning
+
+With you flowing clear, Soma, may we always pick out the winning throw in the contest. May Mitra, Varuṇa, Aditi, the river Sindhu, Earth and Heaven grant it to us.
+
+### Explanation
+
+Kṛta names the winning throw of dice.
+
+## 9.926
+
+### Meaning
+
+Run towards us, drop, with the most prize-winning wealth, coveted by many, sustaining thousands, resplendent and victorious far and wide.
+
+### Explanation
+
+A succession of epithets expands the reach of the singer’s desired wealth.
+
+## 9.927
+
+### Meaning
+
+Pressed, he has wrapped himself in wool as a warrior on a chariot dons armour. Sent towards the wooden vessel, the drop has flowed in streams under the urging.
+
+### Explanation
+
+The wool clothes Soma as armour clothes a fighter.
+
+## 9.928
+
+### Meaning
+
+Pressed, the drop has flowed around in the wool, shedding exhilaration. Upright at the rite, he goes in a stream like a flash of light, seeking cows.
+
+### Explanation
+
+The upright stream makes a bright streak in the air.
+
+## 9.929
+
+### Meaning
+
+For you, god and drop, procure goods for every mortal who offers, wealth counted in thousands and embodied a hundred ways.
+
+### Explanation
+
+The wealth has as many forms as it has uses.
+
+## 9.930
+
+### Meaning
+
+Slayer of Vṛtra, good one whose course none checks, may we who long for this wealth of yours stand closest to nourishment and favour.
+
+### Explanation
+
+The singers ask for proximity to the giver’s stores.
+
+## 9.931
+
+### Meaning
+
+Twice five sisters bathe him, glorious in himself, struck by the stone, wave-bearing, dear to Indra and desired.
+
+### Explanation
+
+The sisters are the two hands’ ten fingers.
+
+## 9.932
+
+### Meaning
+
+With the fleece they cleanse that desirable tawny, brown one who goes round to every god with his exhilaration.
+
+### Explanation
+
+Both colour words describe the one drink.
+
+## 9.933
+
+### Meaning
+
+For with his help you drink the draught that brings skill to fruition. That desirable one has set great glory like sunlight among the patrons.
+
+### Explanation
+
+The opening leaves the action of the drinkers implicit in a participle.
+
+## 9.934
+
+### Meaning
+
+Heaven and Earth, the drop was born at your human rites, a mountain-dwelling god, unfaltering and loud of voice, you two goddesses.
+
+### Explanation
+
+The grammar shifts between the two worlds addressed and the drop born there.
+
+## 9.935
+
+### Meaning
+
+Soma, you are poured for Indra the Vṛtra-slayer to drink, and for the generous hero, the god who sits in his place.
+
+### Explanation
+
+The hero is described by the sacrificial gifts at his command.
+
+## 9.936
+
+### Meaning
+
+Those Soma juices of old streamed on the filter at daybreak, snorting away the harm that lay hidden and those unthinking ones at dawn.
+
+### Explanation
+
+The last half is compressed. A racing animal’s snort seems to repel hidden threats.
+
+## 9.937
+
+### Meaning
+
+Friends, you and we, the patrons, may we reach that one who shines in front and smells of food. May we gain a home full of nourishment.
+
+### Explanation
+
+The scent of plenty leads to a household supplied with food.
+
+## 9.938
+
+### Meaning
+
+For the bold, desirable one they string a bow of manly strength. Seeking greatness they weave the lord a shining robe at the forefront of inspired songs.
+
+### Explanation
+
+A strung bow and a woven garment both require tension.
+
+## 9.939
+
+### Meaning
+
+Then, adorned by night, he plunges forward towards prizes when the thoughts of Vivasvat urge the tawny one to go.
+
+### Explanation
+
+The movement towards prizes begins with Vivasvat’s thoughts.
+
+## 9.940
+
+### Meaning
+
+We polish that exhilaration of his which Indra drinks most eagerly, which the cows with their mouths and the patrons have tended in the past and now.
+
+### Explanation
+
+The cows and the human patrons share the work of caring for Soma.
+
+## 9.941
+
+### Meaning
+
+They sang to him as he cleared with an ancient chant. The thoughts bearing the name of the gods also cried aloud.
+
+### Explanation
+
+The thoughts themselves become voices in the chant.
+
+## 9.942
+
+### Meaning
+
+In the woollen fleece they cleanse the sustainer as he sprinkles. The thoughtful instruct him like a messenger to carry word ahead.
+
+### Explanation
+
+The messenger announces the approach of the offering.
+
+## 9.943
+
+### Meaning
+
+Clearing, Soma most intoxicating sits in the bowls. Depositing seed as in a cow, the lord of thought seeks speech.
+
+### Explanation
+
+A seed planted in an animal becomes an image of thought seeking utterance.
+
+## 9.944
+
+### Meaning
+
+Skilled workers polish him, the god pressed for the gods. Recognised among them as the giver, he plunges through the great waters.
+
+### Explanation
+
+The relation of vide to the words around it is uncertain. The plunge into water is explicit.
+
+## 9.945
+
+### Meaning
+
+Pressed drop, guided by men, you are led across the filter. Most exciting for Indra, you settle in the bowls.
+
+### Explanation
+
+The course leads from the filter into waiting vessels.
+
+## 9.946
+
+### Meaning
+
+The faithful sing to Indra’s beloved, the one he longs for. Mothers lick him like a calf born at the outset of life.
+
+### Explanation
+
+The mothers’ licking pictures the welcome given a newborn.
+
+## 9.947
+
+### Meaning
+
+As you clear, drop, bring wealth of double strength, Soma. You make every good thing grow in the giver’s house.
+
+### Explanation
+
+The double increase belongs to the house that offers Soma.
+
+## 9.948
+
+### Meaning
+
+Send forth thought yoked to mind as thunder sends rain. You nourish treasures of earth and heaven, Soma.
+
+### Explanation
+
+The release of thought is audible like the thunder before rain.
+
+## 9.949
+
+### Meaning
+
+Your stream runs about like that of a victor as you are pressed, rushing through the woollen fleece like a horse that wins the prize.
+
+### Explanation
+
+The fleece is the course the winning horse crosses.
+
+## 9.950
+
+### Meaning
+
+Flow in a stream for our resolve and skill, poet Soma, pressed for Indra to drink and for Mitra and Varuṇa.
+
+### Explanation
+
+Resolve and the skill to carry it out are asked for together.
+
+## 9.951
+
+### Meaning
+
+Flow in a stream on the filter, best winner of prizes, pressed Soma, sweetest of all for Indra, Viṣṇu and the gods.
+
+### Explanation
+
+The appeal to flow continues with a fresh list of recipients.
+
+## 9.952
+
+### Meaning
+
+Faithful mothers lick you, tawny one, on the filter as cows lick a newborn calf, Soma, as you flow in your appointed place.
+
+### Explanation
+
+The mothers of the opening verse return here at the filter.
+
+## 9.953
+
+### Meaning
+
+Flowing one, you go to great glory with brilliant rays. Defiant, you seek to slay all the darkness in the giver’s house.
+
+### Explanation
+
+Rays of light push into the home of the man who offers.
+
+## 9.954
+
+### Meaning
+
+You have outstripped both heaven and earth, mighty in observance. Flowing one, in your greatness you put on your mantle.
+
+### Explanation
+
+The drink whose garment is fitted to it has grown beyond both worlds.
+
+## 9.955
+
+### Meaning
+
+For the first victory of your draught, pressed to bring delight, friends, beat away the long-tongued dog.
+
+### Explanation
+
+The dog’s tongue threatens the fresh pressing.
+
+## 9.956
+
+### Meaning
+
+Pressed, the drop streams all around in a purifying current like a horse ready for work.
+
+### Explanation
+
+The flow is compared to a horse fit for its task.
+
+## 9.957
+
+### Meaning
+
+With thought reaching everywhere, men drive that unyielding Soma, the sacrifice itself, forward with stones.
+
+### Explanation
+
+Thought and the pressing stones work together.
+
+## 9.958
+
+### Meaning
+
+Pressed and sweet as honey, the cheering Soma juices have streamed through filters for Indra. Let your delights go to the gods.
+
+### Explanation
+
+The completed pressing gives way to an invitation.
+
+## 9.959
+
+### Meaning
+
+“The drop flows clear for Indra,” said the gods. The lord of speech displays his might, ruling all by strength.
+
+### Explanation
+
+The verse lets the gods speak before describing the power of speech itself.
+
+## 9.960
+
+### Meaning
+
+In a thousand streams the ocean flows, stirring speech, Soma, lord of wealth and Indra’s friend day after day.
+
+### Explanation
+
+Soma’s flow sets the voice in motion.
+
+## 9.961
+
+### Meaning
+
+This is Pūṣan, wealth and Bhaga. Soma runs clear. Lord of all existence, he has looked across both worlds.
+
+### Explanation
+
+Two gods of provision and sharing are identified with Soma.
+
+## 9.962
+
+### Meaning
+
+The eager cows have sung together their dear songs of delight. The Soma drops make their own paths as they clear.
+
+### Explanation
+
+The lowing of cows accompanies streams finding their channels.
+
+## 9.963
+
+### Meaning
+
+Bring that strongest and most renowned prize, flowing one, that reaches over the five peoples, by which we may win wealth.
+
+### Explanation
+
+The desired power has a reach beyond one people.
+
+## 9.964
+
+### Meaning
+
+Soma drops flow clear for us, the best finders of a way, friends under pressure, spotless, thoughtful, finders of sunlight.
+
+### Explanation
+
+The two discoveries are a path to follow and the light to see it.
+
+## 9.965
+
+### Meaning
+
+Pressed out by stones and conspicuous on the cowhide, the finders of wealth called together on all sides for food for us.
+
+### Explanation
+
+The hide beneath the stones is where the juices become visible.
+
+## 9.966
+
+### Meaning
+
+These clear, discerning Soma juices mixed with curd are beautiful as suns, moving yet settled in the ghee.
+
+### Explanation
+
+The juices travel to a place where they stand firm.
+
+## 9.967
+
+### Meaning
+
+Like a mortal he has chosen that utterance of the pressed draught. Strike away the grudging dog as the Bhṛgus struck Makha.
+
+### Explanation
+
+The comparison with Makha is terse. The dog returns from the hymn’s opening.
+
+## 9.968
+
+### Meaning
+
+Our kinsman wrapped himself in a garment like a child in the embrace of two arms. He ran like a lover to a woman, like a bridegroom to the place where he would settle.
+
+### Explanation
+
+The protective covering becomes the embrace of a lover.
+
+## 9.969
+
+### Meaning
+
+He is the hero who brings skill to fruition, who held the two worlds apart. The tawny one wrapped himself in the filter like a maker taking his seat.
+
+### Explanation
+
+The two worlds stand apart while Soma is enclosed in wool.
+
+## 9.970
+
+### Meaning
+
+Soma clears through the sheep’s hairs on the cowhide. Bellowing, the tawny bull comes to the place prepared for Indra.
+
+### Explanation
+
+Sheep and cow supply the two surfaces of the pressing.
+
+## 9.971
+
+### Meaning
+
+Active child of the great mothers, urging on the vision of truth, he came to encompass all that is dear, then in two ways.
+
+### Explanation
+
+The great mothers are unnamed. The closing duality may point ahead to two mothers.
+
+## 9.972
+
+### Meaning
+
+When he took his share at Trita’s two sides, the hidden station then became dear through the seven seats of sacrifice.
+
+### Explanation
+
+The word pāṣyoḥ is obscure and may designate two positions belonging to Trita.
+
+## 9.973
+
+### Meaning
+
+Send wealth in a stream over Trita’s heights. The one of good resolve measures out his three spans.
+
+### Explanation
+
+The three spans echo the name Trita. The verse allows more than one arrangement of its clauses.
+
+## 9.974
+
+### Meaning
+
+Seven mothers instructed the newborn maker for glory when he, the steadfast one among riches, took notice.
+
+### Explanation
+
+The seven mothers recall the seven seats of sacrifice.
+
+## 9.975
+
+### Meaning
+
+When all the faithful gods delight together in his ordinance, the pleasures become worth longing for.
+
+### Explanation
+
+The gods share a single delight in Soma’s rule.
+
+## 9.976
+
+### Meaning
+
+The guardians who make truth grow brought forth this child, lovely to behold, a poet most generous at the rite and desired by many.
+
+### Explanation
+
+The poet’s first appearance is described as a birth.
+
+## 9.977
+
+### Meaning
+
+When the two great mothers of truth turn towards each other of themselves, stretching out the sacrifice in sequence, they anoint him.
+
+### Explanation
+
+The two mothers face each other across the extended rite.
+
+## 9.978
+
+### Meaning
+
+By resolve, with bright eyes, you opened the cattle pen of heaven, speeding the vision of truth forth at the rite.
+
+### Explanation
+
+The final line returns to the vision with which the hymn opened.
+
+## 9.979
+
+### Meaning
+
+Bring the raised voice forward like tribute, with thoughts for Soma who welcomes them, the maker flowing clear.
+
+### Explanation
+
+The singer presents speech as a gift carried in the hands.
+
+## 9.980
+
+### Meaning
+
+Anointed with milk, he runs around the woollen fleeces. The tawny one makes three meeting places as he clears.
+
+### Explanation
+
+The three places are associated with the course of the drink through wool and milk.
+
+## 9.981
+
+### Meaning
+
+He runs around the honey-dripping vessel in the woollen fleece. The seven voices of the seers have sung towards him.
+
+### Explanation
+
+Seven voices converge on the one vessel.
+
+## 9.982
+
+### Meaning
+
+The guide of thoughts, belonging to all gods, beyond harm, tawny Soma entered the two bowls as he cleared.
+
+### Explanation
+
+The leader of the singers’ thoughts reaches the paired vessels.
+
+## 9.983
+
+### Meaning
+
+Follow the divine ways in one car with Indra, immortal singer among singers, as you flow clear.
+
+### Explanation
+
+The same rider shares a car with Indra and a song with the priests.
+
+## 9.984
+
+### Meaning
+
+Like a steed seeking the prize, the god pressed for the gods, reaching everywhere as he clears, runs in all directions.
+
+### Explanation
+
+The closing image sends Soma out beyond the bowls.
+
+## 9.985
+
+### Meaning
+
+Friends, sit down here and sing for the one who clears. Adorn him with sacrifices as you would a child for a splendid appearance.
+
+### Explanation
+
+The men gathering to sing are asked to dress a child.
+
+## 9.986
+
+### Meaning
+
+Join him to the mothers like a calf, the exhilaration that prospers the house, favours the gods and has double strength.
+
+### Explanation
+
+The calf returned to its mothers evokes Soma joined with milk.
+
+## 9.987
+
+### Meaning
+
+Cleanse the one who perfects skill for the host to enjoy, so that he may bring the greatest blessing to Mitra and Varuṇa.
+
+### Explanation
+
+A company of gods is followed by the pair who receive the draught.
+
+## 9.988
+
+### Meaning
+
+Voices have sung towards you for our sake, finder of wealth. We clothe your colour with milk.
+
+### Explanation
+
+Milk is drawn over Soma like another garment.
+
+## 9.989
+
+### Meaning
+
+Lord of exhilarations, drop, you are a feast for the gods for us. Like a friend to a friend be the best finder of our way.
+
+### Explanation
+
+A friend who knows the path is asked to lead.
+
+## 9.990
+
+### Meaning
+
+Always keep every devouring demon far from us. Ward off the godless deceiver and distress from us.
+
+### Explanation
+
+The devourer and the deceitful man are named in a single prayer.
+
+## 9.991
+
+### Meaning
+
+Friends, sing to him as he clears for your delight. Sweeten him like a child with sacrifices and words of welcome.
+
+### Explanation
+
+The opening recalls the preceding hymn but replaces adornment with sweetening.
+
+## 9.992
+
+### Meaning
+
+Like a calf with its mothers the drop is anointed as he is urged on, a delight that favours the gods, adorned by thoughts.
+
+### Explanation
+
+The thoughts of singers supply the adornment.
+
+## 9.993
+
+### Meaning
+
+This one brings skill to fulfilment. This one is for the host to enjoy. This one, sweetest of all, is pressed for the gods.
+
+### Explanation
+
+Each line draws attention to the drink at hand.
+
+## 9.994
+
+### Meaning
+
+Run for us with cattle and horses, pressed drop, master of skill. I have set your bright colour amid the cows’ milk.
+
+### Explanation
+
+The singer speaks of placing the drink in milk in the first person.
+
+## 9.995
+
+### Meaning
+
+Lord of the tawny ones, drop, most welcome feast for the gods, be a manly friend to us, as a friend to a friend, for the sake of splendour.
+
+### Explanation
+
+The petition for friendship here ends with the hope of radiance.
+
+## 9.996
+
+### Meaning
+
+Always overcome every godless devourer and drive him away from us, drop. Drive off the deceiver.
+
+### Explanation
+
+The two directions around and away give force to the expulsion.
+
+## 9.997
+
+### Meaning
+
+Let these pressed tawny drops go to Indra the bull, born in readiness, finders of sunlight.
+
+### Explanation
+
+The pressing is their birth and Indra their destination.
+
+## 9.998
+
+### Meaning
+
+This prizewinner flows clear, pressed for Indra for the contest. Soma takes note of victory so that it may be known.
+
+### Explanation
+
+The word for recognition can also suggest finding or gaining the prize.
+
+## 9.999
+
+### Meaning
+
+In the exhilarations of this very drink let Indra take a winning grip. Let the winner of waters wield the mighty thunderbolt.
+
+### Explanation
+
+The repeated sounds of grasping lead to the weapon in the hand.
+
+## 9.1000
+
+### Meaning
+
+Run forth, watchful Soma. Flow around for Indra, drop. Bring radiant force that finds the light of heaven.
+
+### Explanation
+
+The singer wants the power by which sunlight is recovered.
+
+## 9.1001
+
+### Meaning
+
+Flow clear as mighty exhilaration for Indra, visible to all, traveller of a thousand courses, keen-eyed maker of paths.
+
+### Explanation
+
+The traveller also opens the roads he travels.
+
+## 9.1002
+
+### Meaning
+
+Best finder of the way for us, sweetest for the gods, go roaring along a thousand paths.
+
+### Explanation
+
+The thousand courses become a thousand paths in the next appeal.
+
+## 9.1003
+
+### Meaning
+
+Flow for the gods to enjoy, drop, in powerful streams. Sweet Soma, take your seat in our jar.
+
+### Explanation
+
+The streams meet inside a single jar.
+
+## 9.1004
+
+### Meaning
+
+Your water-borne drops have strengthened Indra for exhilaration. The gods drank you for immortality.
+
+### Explanation
+
+The verse distinguishes Indra’s immediate exhilaration from the gods’ lasting aim.
+
+## 9.1005
+
+### Meaning
+
+Pressed drops, as you clear, run here with wealth for us, with rain for your sky and flowing waters, finders of sunlight.
+
+### Explanation
+
+The drops bring the benefits of both rainfall and sunshine.
+
+## 9.1006
+
+### Meaning
+
+Soma runs clear in a wave through the fleece of the sheep, roaring as he clears at the forefront of speech.
+
+### Explanation
+
+Soma’s own sound precedes the articulated words of song.
+
+## 9.1007
+
+### Meaning
+
+With thoughts they urge the racer playing in the wood and passing through the fleece. Their prayers rang together towards the three-backed one.
+
+### Explanation
+
+The wood suggests the vessel. The three backs are left unexplained.
+
+## 9.1008
+
+### Meaning
+
+He was released towards the jars like a steed after a prize in the contest. Clearing and fathering speech, he streamed along.
+
+### Explanation
+
+The runner produces speech in the very act of running.
+
+## 9.1009
+
+### Meaning
+
+The desirable tawny one flows swiftly past crooked ways, streaming towards glory rich in sons for the singers.
+
+### Explanation
+
+The obstacles are bends the stream must negotiate.
+
+## 9.1010
+
+### Meaning
+
+Flow clear this way, seeker of the gods. Streams of sweetness have been released. Singing, you go around the filter on every side.
+
+### Explanation
+
+The last line follows the juice around the whole fleece.
+
+## 9.1011
+
+### Meaning
+
+Pour out here the pressed drink, Soma, the highest offering. The manly one who ran amid the waters pressed Soma with the stones.
+
+### Explanation
+
+The drink and its presser are brought very close together. The identity of the runner remains open.
+
+## 9.1012
+
+### Meaning
+
+Now flow around as the fleeces cleanse you, unharmed and more fragrant still. At the pressing we rejoice in the draught as we mix you in the waters with still more milk.
+
+### Explanation
+
+The sheep supply the filter and the cows the milk.
+
+## 9.1013
+
+### Meaning
+
+Pressed out, you come into view all around, gladdener of gods, the keen-sighted drop, resolve itself.
+
+### Explanation
+
+The short stanza brings the whole description to rest on the visible drop.
+
+## 9.1014
+
+### Meaning
+
+Soma, you run clear in a stream, clad in waters. Giver of treasures, you sit in the womb of truth, a golden fountain, god.
+
+### Explanation
+
+The waters first clothe the runner who then takes his seat as their source.
+
+## 9.1015
+
+### Meaning
+
+Milking the heavenly udder of beloved sweetness, he has taken the ancient common seat. Shaken by men, the keen-eyed racer runs to the support one must ask about.
+
+### Explanation
+
+The udder yields sweetness. The destination is described as a subject of inquiry.
+
+## 9.1016
+
+### Meaning
+
+Clearing in the sheep’s fleece, watchful and beloved Soma, you became an inspired poet, foremost of the Aṅgirases. Sprinkle our sacrifice with sweetness.
+
+### Explanation
+
+The drink is given a place among the ancient singers.
+
+## 9.1017
+
+### Meaning
+
+Generous Soma flows clear, best pathfinder, inspired seer of keen sight. You became the poet most welcome to the gods. You made the sun ascend in heaven.
+
+### Explanation
+
+The poet shows the path even to the sun.
+
+## 9.1018
+
+### Meaning
+
+Pressed by the pressers on the ridges of sheep’s wool, Soma travels as on a mare, on a golden stream, on a delightful stream he travels.
+
+### Explanation
+
+The repeated verb keeps the rider moving along the stream.
+
+## 9.1019
+
+### Meaning
+
+In the wet ground he flowed with cattle, Soma flowed with milk from the cows. He reached the enclosures like the ocean. The cheering draught hastens towards delight.
+
+### Explanation
+
+The cows of the first clause are immediately described as milked.
+
+## 9.1020
+
+### Meaning
+
+Pressed by stones, Soma, come through the woollen fleeces. The tawny one entered the bowls like a people entering a fort. You made a seat in the wood.
+
+### Explanation
+
+The wooden bowls become a fortified settlement.
+
+## 9.1021
+
+### Meaning
+
+He has groomed himself through the fine fibres of the ewe like a prize-seeking steed in competition. As he clears, Soma is to be acclaimed by thoughtful, inspired singers of verses.
+
+### Explanation
+
+The ewe’s fine fibres act like a groom’s brush.
+
+## 9.1022
+
+### Meaning
+
+For the gods to feast, Soma swelled with a flood like a river, with the milk of the stalk, exhilarating, like a watchman going towards the honey-dripping vessel.
+
+### Explanation
+
+Milk here comes from the pressed plant stalk.
+
+## 9.1023
+
+### Meaning
+
+The desirable one clothed himself in a white garment, to be groomed like a dear son. The workers guide him like a chariot in the streams, between their two hands.
+
+### Explanation
+
+The white garment suggests the fleece or the milk surrounding Soma.
+
+## 9.1024
+
+### Meaning
+
+The living Soma juices flow towards intoxicating delight, wise and exciting, finders of sunlight upon the crest of the ocean.
+
+### Explanation
+
+The top of the filter appears as the summit of a sea.
+
+## 9.1025
+
+### Meaning
+
+With his wave the flowing king, the god, crossed the ocean, the great truth. Running by the law of Mitra and Varuṇa, he urges the great truth forward.
+
+### Explanation
+
+The repeated phrase “great truth” links the crossing with the order maintained by the two gods.
+
+## 9.1026
+
+### Meaning
+
+Guided by men, desirable and keen-eyed, he is the king, the god of the ocean.
+
+### Explanation
+
+The oceanic king consents to guidance by human hands.
+
+## 9.1027
+
+### Meaning
+
+The delight flows clear for Indra, Soma pressed for the one accompanied by Maruts. In a thousand streams he runs across the wool. The men groom him.
+
+### Explanation
+
+Indra is named with the company that comes with him to drink.
+
+## 9.1028
+
+### Meaning
+
+Clearing in the two bowls and begetting thought, the poet Soma rejoices among the gods. Clad in waters, uppermost, he wrapped himself in milk as he sat in the wood.
+
+### Explanation
+
+Water and milk are successive layers of clothing.
+
+## 9.1029
+
+### Meaning
+
+Day after day, Soma, I have delighted in your friendship, drop. Many things press down on me, brown one. Go past those barriers.
+
+### Explanation
+
+The singer’s movement is restricted and he asks Soma to cross what blocks him.
+
+## 9.1030
+
+### Meaning
+
+By night and day, Soma, brown one, I am at the udder for your friendship. Like birds we have flown beyond the sun blazing with heat.
+
+### Explanation
+
+The solitary speaker becomes part of a company in flight.
+
+## 9.1031
+
+### Meaning
+
+Groomed by skilful hands, you stir speech in the ocean. Flowing clear, you run towards abundant, tawny wealth that many desire.
+
+### Explanation
+
+The colour of the treasure echoes that of the drink.
+
+## 9.1032
+
+### Meaning
+
+Grooming yourself and clearing in the woollen fleece, you have bellowed like a bull in the wood. Flowing Soma, anointed with milk, you run to the place made ready for the gods.
+
+### Explanation
+
+The wooden vessel rings with the bull’s voice.
+
+## 9.1033
+
+### Meaning
+
+Flow for victory towards every work of the poets. You were first to hold the ocean apart, Soma, exhilaration for the gods.
+
+### Explanation
+
+The command recalls an earlier feat by which the ocean was kept in place.
+
+## 9.1034
+
+### Meaning
+
+Then flow swiftly round the earthly expanse and the heavenly realms according to their laws, Soma. With thoughts and visions the poets urge you on, bright, clear-sighted one.
+
+### Explanation
+
+The poets’ vision accompanies a circuit of the worlds.
+
+## 9.1035
+
+### Meaning
+
+The clearing juices were sent streaming across the filter, racers attended by Maruts, exciting and full of Indra’s power, bound for insight and delights.
+
+### Explanation
+
+The swift streams carry the character of the gods who drink them.
+
+## 9.1036
+
+### Meaning
+
+Wearing the waters, the drop runs round the vessel under the urging of pressers. Begetting light with delight, he made the cows low as though making himself a robe.
+
+### Explanation
+
+The cows that answer Soma’s call supply the milk that dresses him.
+
+## 9.1037
+
+### Meaning
+
+Flow clear, sweetest Soma, for Indra, the delight that best discovers resolve, the great delight most at home in heaven.
+
+### Explanation
+
+The first and second descriptions end with the same word for delight.
+
+## 9.1038
+
+### Meaning
+
+Drinking you, the bull acts like a bull. The drinker of this finder of sunlight, clearly marked out, has stepped towards food as Etaśa runs towards the prize.
+
+### Explanation
+
+The drinker is Indra. Etaśa supplies the comparison with a racehorse.
+
+## 9.1039
+
+### Meaning
+
+For indeed, flowing one, most radiant of all, you proclaimed the divine births for immortality.
+
+### Explanation
+
+Soma’s loud voice announces how the gods came to be.
+
+## 9.1040
+
+### Meaning
+
+Through you Dadhyañc of the Navagvas uncovers what is hidden. Through you the poets have shared the gods’ favour, that of lovely immortality. Through you they have attained renown.
+
+### Explanation
+
+The three occurrences of “through you” connect revelation, favour and renown.
+
+## 9.1041
+
+### Meaning
+
+Here is that most intoxicating pressed drink, flowing clear in a stream through the sheep’s hairs, playing like a wave of water.
+
+### Explanation
+
+The wave seems to play as it moves across the fleece.
+
+## 9.1042
+
+### Meaning
+
+You cut the bright cows, dwellers in water, out from within the rock by force. You have stretched towards the pen of cattle and horses. Like an armoured fighter, bold one, break it open.
+
+### Explanation
+
+The enclosure of cattle in rock is treated as a stronghold under attack.
+
+## 9.1043
+
+### Meaning
+
+Press him here, pour him around like a horse, the praise that crosses waters and space, that penetrates wood and rides the waters,
+
+### Explanation
+
+The command runs into the next verse. The force of vanakrakṣa is uncertain.
+
+## 9.1044
+
+### Meaning
+
+the bull of a thousand streams who grows by milk and is dear to the race of gods. Born of truth, he grew strong by truth, king and god, the great truth.
+
+### Explanation
+
+The offering praised in the preceding verse becomes a bull sustained by milk.
+
+## 9.1045
+
+### Meaning
+
+Shine towards splendour and great glory, lord of food, god eager for the gods. Open the middle vessel.
+
+### Explanation
+
+The middle vessel is singled out without naming the others.
+
+## 9.1046
+
+### Meaning
+
+Sound out, skilful one, pressed in both bowls, like the bearer of the clans, a lord of the people. Stream down heaven’s rain, the flow of waters. Stir our thoughts to the search for cattle.
+
+### Explanation
+
+The singer seeks rain for the herd and the will to win cattle.
+
+## 9.1047
+
+### Meaning
+
+This very bull of a thousand streams they milked from heaven, shedding delight and carrying every treasure.
+
+### Explanation
+
+The bull himself is milked as a source of celestial abundance.
+
+## 9.1048
+
+### Meaning
+
+The immortal bull was born, himself a begetter, scorching darkness with light. Well praised by poets he put on a robe, threefold through his wondrous power.
+
+### Explanation
+
+The threefold character may qualify the robe or the way the act is performed.
+
+## 9.1049
+
+### Meaning
+
+He is pressed, Soma, bringer of goods, of riches, of refreshments and of good dwellings.
+
+### Explanation
+
+The one verb of bringing governs the whole list.
+
+## 9.1050
+
+### Meaning
+
+May Indra drink of him for us, and the Maruts, Aryaman too and Bhaga. Through him may we bring Mitra and Varuṇa here and Indra for mighty help.
+
+### Explanation
+
+The drink is both an offering and a means of summoning the gods.
+
+## 9.1051
+
+### Meaning
+
+Guided by men, well armed and most intoxicating, flow clear, sweetest Soma, for Indra to drink.
+
+### Explanation
+
+The armed drink is guided into the hands of the warrior god.
+
+## 9.1052
+
+### Meaning
+
+Enter Indra’s heart, the vessel of Soma, as rivers enter the ocean, welcome to Mitra, Varuṇa and Vāyu, highest support of heaven.
+
+### Explanation
+
+Indra’s heart is at once a drinking vessel and the ocean.
+
+## 9.1053
+
+### Meaning
+
+Run round and forth, Soma, for Indra, sweet for Mitra, Pūṣan and Bhaga.
+
+### Explanation
+
+Four gods are named in a single call to the runner.
+
+## 9.1054
+
+### Meaning
+
+May Indra and all the gods drink of you once pressed, Soma, for resolve and skill.
+
+### Explanation
+
+The gods too receive the paired powers of intention and ability.
+
+## 9.1055
+
+### Meaning
+
+So run towards an immortal, mighty dwelling, bright heavenly nectar.
+
+### Explanation
+
+The goal of the stream is a home beyond death.
+
+## 9.1056
+
+### Meaning
+
+Flow clear, Soma, great ocean, father of gods, towards all the stations.
+
+### Explanation
+
+The father goes to the places of his divine children.
+
+## 9.1057
+
+### Meaning
+
+Flow bright for the gods, Soma, for heaven and earth and for the well-being of offspring.
+
+### Explanation
+
+The wish for welfare reaches the next generation.
+
+## 9.1058
+
+### Meaning
+
+You are the upholder of heaven, bright nectar. Flow clear, racer, in the true ordering.
+
+### Explanation
+
+The swift stream has the stable work of supporting heaven.
+
+## 9.1059
+
+### Meaning
+
+Flow clear, radiant Soma, in beautiful streams, ancient one, along the wool of the great sheep.
+
+### Explanation
+
+The ancient one travels the length of the fleece.
+
+## 9.1060
+
+### Meaning
+
+Held in check by men, newly born and cleansed, the gladdening finder of sunlight shall stream through all things.
+
+### Explanation
+
+The hands restrain a stream capable of reaching everywhere.
+
+## 9.1061
+
+### Meaning
+
+The drop, clearing and widening the line of offspring, shall make all riches ours.
+
+### Explanation
+
+An increase in children stands alongside material wealth.
+
+## 9.1062
+
+### Meaning
+
+Flow clear, Soma, for resolve and skill, like a washed racehorse running for wealth.
+
+### Explanation
+
+The washing of a horse prepares it for the race.
+
+## 9.1063
+
+### Meaning
+
+For delight the pressers cleanse that juice of yours, Soma, for great splendour.
+
+### Explanation
+
+The pressers have two purposes in cleansing the juice.
+
+## 9.1064
+
+### Meaning
+
+They groom the newborn tawny child on the filter, Soma, the drop for the gods.
+
+### Explanation
+
+The child is born as a drop of pressed juice.
+
+## 9.1065
+
+### Meaning
+
+The lovely drop has cleared for delight in the lap of the waters, a poet for our share of fortune.
+
+### Explanation
+
+The waters cradle the poet like the child in the preceding verse.
+
+## 9.1066
+
+### Meaning
+
+He bears Indra’s lovely name, by which he struck down every obstruction.
+
+### Explanation
+
+Soma shares the victorious name of the god who drinks him.
+
+## 9.1067
+
+### Meaning
+
+All the gods drink of him, mixed with milk and pressed by men.
+
+### Explanation
+
+The drink is shared among all the gods.
+
+## 9.1068
+
+### Meaning
+
+Pressed, he streamed forth in a thousand currents across the filter, through the woollen fleece.
+
+### Explanation
+
+The thousand streams are seen at the filter itself.
+
+## 9.1069
+
+### Meaning
+
+The racer streamed, bearing a thousand seeds, washed with water and mixed with milk.
+
+### Explanation
+
+The seeds correspond to the many streams just released.
+
+## 9.1070
+
+### Meaning
+
+Go on, Soma, to Indra’s belly, guided by men and pressed by stones.
+
+### Explanation
+
+The destination is given as the two flanks of the drinker.
+
+## 9.1071
+
+### Meaning
+
+The racer has been released through the filter for Indra, Soma of a thousand streams.
+
+### Explanation
+
+A passive verb leaves the hands releasing the drink unseen.
+
+## 9.1072
+
+### Meaning
+
+They anoint him with the essence of sweetness, the drop for the exhilaration of Indra the bull.
+
+### Explanation
+
+The final purpose of the anointing is Indra’s delight.
+
+## 9.1073
+
+### Meaning
+
+Freely they groom you for the gods, tawny one clothed in waters, for strength.
+
+### Explanation
+
+The waters remain his clothing while he is groomed.
+
+## 9.1074
+
+### Meaning
+
+The drop hurries to Indra, hurries down, mighty as he mixes and sets the waters free.
+
+### Explanation
+
+The repeated verb follows the downward rush.
+
+## 9.1075
+
+### Meaning
+
+Run swiftly round and forward to win the prize, conqueror who outflanks obstacles. You come to discharge our debt and carry us past hostility.
+
+### Explanation
+
+The debt may also be a fault for which the singers owe amends.
+
+## 9.1076
+
+### Meaning
+
+For we rejoice in you when you are pressed, Soma, at the great contest for kingship. Flowing clear, you plunge forward towards prizes.
+
+### Explanation
+
+The contest concerns command as well as material prizes.
+
+## 9.1077
+
+### Meaning
+
+For you gave birth to the sun, flowing one, and by your power to milk in the expanse, speeding with abundance that quickens the cows.
+
+### Explanation
+
+The two products are light in the sky and the milk of the herd.
+
+## 9.1078
+
+### Meaning
+
+Immortal one, you brought forth among mortals, by the ordinance of lovely undying truth, a stream that runs forever, rushing to the prize.
+
+### Explanation
+
+The syntax leaves the object of the birth implicit. The flowing stream is suggested by the closing words.
+
+## 9.1079
+
+### Meaning
+
+Again and again with your renown you bored through, as one opens an unfailing spring for people to drink, as though plying arrows in both hands.
+
+### Explanation
+
+The image of piercing a source of drinking water leads to that of arrows.
+
+## 9.1080
+
+### Meaning
+
+Then some heavenly ones, shining with riches, saw their kinsman and sang to him. The god Savitṛ uncovers him as one draws back a fleece.
+
+### Explanation
+
+The kinsman may also be understood as one belonging to the waters.
+
+## 9.1081
+
+### Meaning
+
+In you, Soma, the first men who spread the sacred grass set their thought on a mighty prize and fame. Hero, urge us to valour.
+
+### Explanation
+
+The singer wants to match the resolve of the first sacrificers.
+
+## 9.1082
+
+### Meaning
+
+They milked the ancient nectar of heaven, worthy of praise, from the depth of mighty heaven. They called together towards Indra as he was born.
+
+### Explanation
+
+Milking the sky and acclaiming Indra’s birth form a single scene.
+
+## 9.1083
+
+### Meaning
+
+Then, flowing one, when you take your stand in strength across these two worlds and all these beings, you stand like a bull settled in the herd.
+
+### Explanation
+
+The herd is the living company over which the bull presides.
+
+## 9.1084
+
+### Meaning
+
+Soma ran clear through the woollen fleece, playing like a child as he flowed, the drop of a thousand streams and a hundred prizes.
+
+### Explanation
+
+The image changes from the bull among cattle to a child at play.
+
+## 9.1085
+
+### Meaning
+
+This honeyed drop, true to order, flows clear for Indra, a sweet wave, winner of prizes, finder of space and giver of vigour.
+
+### Explanation
+
+The three closing names describe what the flowing drop secures for people.
+
+## 9.1086
+
+### Meaning
+
+Flow clear, overpowering those who offer battle and driving off demons hard to reach. Well armed, Soma, master your enemies.
+
+### Explanation
+
+The last appeal turns the winner of prizes into a warrior.
+
+## 9.1087
+
+### Meaning
+
+Clearing with this tawny light, he passes all hostility with his self-yoked team, like the sun with its own self-yoked team. The pressed stream shines, the ruddy tawny one clearing as he circles all forms with singers of verses, with seven-mouthed singers.
+
+### Explanation
+
+The paired repetitions bind the sun’s team to the company of singers. The seven mouths are left enigmatic.
+
+## 9.1088
+
+### Meaning
+
+You found that treasure of the Paṇis. You groom yourself with the mothers in your own home, with thoughts in the home of truth. Like a chant from afar is the place where thoughts rejoice. With the threefold ruddy ones he acquired vigour. Shining, he acquired vigour.
+
+### Explanation
+
+The change from “you” to “he” belongs to the stanza. The ruddy companions may be rays or cows.
+
+## 9.1089
+
+### Meaning
+
+Knowing his way, he goes east. The beautiful chariot keeps pace with the rays, the divine and beautiful chariot. Songs of manly deeds have come to rouse Indra for victory, when you and the thunderbolt stand unshaken, unshaken in battles.
+
+### Explanation
+
+Raśmi can mean a ray of light or a rein. Both senses suit the heavenly chariot.
+
+## 9.1090
+
+### Meaning
+
+How various our thoughts are! People’s occupations differ. The carpenter wants something broken, the healer an injury, the priest a man pressing Soma. Flow around for Indra, drop.
+
+### Explanation
+
+The hymn begins with three people whose livelihood depends on finding a different kind of customer.
+
+## 9.1091
+
+### Meaning
+
+With dried plants, birds’ feathers and bright stones, the smith looks for someone who has gold. Flow around for Indra, drop.
+
+### Explanation
+
+The materials may belong to the making of arrows. The customer is identified by his means.
+
+## 9.1092
+
+### Meaning
+
+I am a singer, Dad is a healer and Mother grinds at the stone. With different thoughts, wanting wealth, we follow along like cows. Flow around for Indra, drop.
+
+### Explanation
+
+The singer brings the varied occupations into his own family. The familiar words tata and nanā name his parents.
+
+## 9.1093
+
+### Meaning
+
+A draught horse wants an easy chariot, companions in conversation want laughter, the penis wants the two hairy lips of the cleft, the frog wants water. Flow around for Indra, drop.
+
+### Explanation
+
+The final list brings bodily appetites and ordinary pleasures into the pattern of each seeking what suits it.
+
+## 9.1094
+
+### Meaning
+
+At Śaryaṇāvat let Indra, slayer of Vṛtra, drink Soma, putting strength into himself as he prepares for a great deed of valour. Flow around for Indra, drop.
+
+### Explanation
+
+The hymn opens at a named place with the god on the point of action.
+
+## 9.1095
+
+### Meaning
+
+Flow here from Ārjīka, lord of the directions, generous Soma, pressed with speech true to order, with truth, faith and fervour. Flow around for Indra, drop.
+
+### Explanation
+
+The pressing has inward conditions as well as a place of origin.
+
+## 9.1096
+
+### Meaning
+
+The daughter of the sun brought that mighty one whom Parjanya made grow. The Gandharvas received him. They placed that juice in Soma. Flow around for Indra, drop.
+
+### Explanation
+
+The juice passes from the rain god’s care through the hands of the sun’s daughter and the Gandharvas.
+
+## 9.1097
+
+### Meaning
+
+Speaking of order, you whose splendour is order, speaking truth, you whose deeds are true, speaking faith, King Soma, prepared by the Maker, Soma, flow around for Indra, drop.
+
+### Explanation
+
+Three utterances call forth corresponding qualities in Soma. Dhātṛ is the one who puts things in place.
+
+## 9.1098
+
+### Meaning
+
+The streams of the mighty, lofty one truly flow together. The juices of the juicy one meet. As you clear through prayer, bring the gift. Flow around for Indra, drop.
+
+### Explanation
+
+The pairs “streams” and “flow”, “juices” and “juicy” echo the repeated roots. The object of the command to bring is unstated.
+
+## 9.1099
+
+### Meaning
+
+Where the priest utters speech in metre, flowing one, and wins honour at the Soma rite with the pressing stone, bringing joy to birth through Soma, flow around for Indra, drop.
+
+### Explanation
+
+The priest’s recitation and the sound of the stone belong to the same moment.
+
+## 9.1100
+
+### Meaning
+
+Where light never fails, in the world where the sun is set in place, put me there, flowing one, in that deathless, imperishable world. Flow around for Indra, drop.
+
+### Explanation
+
+The prayer turns from the place of the pressing to the world in which the singer wants to dwell.
+
+## 9.1101
+
+### Meaning
+
+Where the son of Vivasvat is king, where heaven has its enclosure, where those great waters are, there make me immortal. Flow around for Indra, drop.
+
+### Explanation
+
+The king is named by his father. Vaivasvata here points to Yama.
+
+## 9.1102
+
+### Meaning
+
+Where one moves at will, in the third vault, in the third heaven of the sky, where the worlds are full of light, there make me immortal. Flow around for Indra, drop.
+
+### Explanation
+
+The third height is described through freedom of movement and radiant spaces.
+
+## 9.1103
+
+### Meaning
+
+Where desires and deep longings are, where the ruddy sun has its summit, where there is sustenance and satisfaction, there make me immortal. Flow around for Indra, drop.
+
+### Explanation
+
+The word svadhā can suggest one’s own allotted nourishment. Here it stands beside the satisfaction of being full.
+
+## 9.1104
+
+### Meaning
+
+Where joys and delights, gladness and exultation dwell, where all that desire desires is attained, there make me immortal. Flow around for Indra, drop.
+
+### Explanation
+
+Four names for joy lead to the repeated word for desire and its fulfilment.
+
+## 9.1105
+
+### Meaning
+
+Of the man who followed the stations of the clearing drop they say, “He has good offspring.” He has pleased your mind, Soma. Flow around for Indra, drop.
+
+### Explanation
+
+The final hymn retains the refrain while turning to the family of the worshipper.
+
+## 9.1106
+
+### Meaning
+
+Seer Kaśyapa, raising your voice with the praises of the makers of mantras, bow to King Soma who was born lord of plants. Flow around for Indra, drop.
+
+### Explanation
+
+The address moves from the seer who sings to the plant king he honours.
+
+## 9.1107
+
+### Meaning
+
+Seven directions with their different suns, seven priests who offer in due season, the seven gods who are Ādityas, with them protect us, Soma. Flow around for Indra, drop.
+
+### Explanation
+
+Three groups of seven are summoned to share the work of protection.
+
+## 9.1108
+
+### Meaning
+
+King Soma, protect us with the offering cooked for you. Let no enemy overcome us and nothing whatever harm us. Flow around for Indra, drop.
+
+### Explanation
+
+The book ends with a prayer for safety and the recurring command to the drop.
 
 ## Sources
 

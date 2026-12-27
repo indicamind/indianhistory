@@ -1,16 +1,20 @@
 ---
-title: "Valmiki Ramayana — Kishkindha Kanda, Rama and Sugriva Make a Pact"
-excerpt: "At Lake Pampa a bird’s call brings back memories of Sita. Hanuman brings Rama and Lakshmana to Sugriva, who has a bundle of ornaments to show them."
+title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Pact with Sugriva and the Fall of Vali"
+excerpt: "Hanuman introduces Rama to Sugriva. Rama promises to kill Vali, but when the brothers fight he cannot tell them apart. Lakshmana makes a garland for Sugriva."
 scriptureChapterFor: valmiki-ramayana
 chapter: 4
-publishedThroughVerse: 389
+publishedThroughVerse: 801
 tags: [Scriptures, Ramayana, Valmiki, Kishkindha Kanda]
 textSourceHash: cbdcb3269109b4e11660dddce70c1adc5348056fe6f823e93629f2a9f5313c9f
 ---
 
 The wind shakes showers of flowers from the trees along the shore of Pampa. Rama hears a bird call and remembers how Sita would call him over to listen. On the mountain above them, Sugriva sees two strangers carrying bows. He sends Hanuman to find out if his brother Vali sent them. [1]
 
-Rama and Sugriva seal their friendship before a fire. Sugriva brings out the ornaments a woman dropped from the sky and asks Rama to look at them. Then he tells the brothers how he came to lose his own wife and kingdom. This translation covers Kishkindha Kanda 4.1.1–4.9.27, entries 4.1–4.389 in this reader. [1]
+Rama and Sugriva seal their friendship before a fire. Sugriva brings out the ornaments a woman dropped from the sky and asks Rama to look at them. Then he tells the brothers how he came to lose his own wife and kingdom. [1]
+
+Vali had taken the kingdom and Sugriva’s wife. Rama offers to kill him, but Sugriva wants proof that Rama is strong enough. He shows him the bones of the buffalo Dundubhi and seven great sal trees. [1]
+
+At their first fight Rama cannot tell Vali and Sugriva apart. Lakshmana gives Sugriva a flowering vine to wear into battle. Tara hears the new challenge and begs Vali to stay. When Rama’s arrow strikes him, Vali demands to know by what right Rama has shot him while he fought another man. This translation covers Kishkindha Kanda 4.1.1–4.18.66, entries 4.1–4.801 in this reader. [1]
 
 ## 4.1
 
@@ -3902,6 +3906,4126 @@ Thus ends the ninth sarga of the Kishkindha Kanda in Valmiki’s Ramayana, the f
 
 This colophon is a numbered entry in the Sanskrit source. Sugriva’s account continues in the next sarga.
 
+## 4.390
+
+### Meaning
+
+“When my brother came back in a fury, possessed by anger, I tried to win him over. I wanted all to be well between us.
+
+### Explanation
+
+Sugriva resumes his account of the meeting with Vali after bowing at his feet.
+
+## 4.391
+
+### Meaning
+
+“‘What good fortune that you have come back safe and killed your enemy! You alone are the protector of a helpless man like me, the joy of those without a protector.
+
+### Explanation
+
+Sugriva greets Vali as the one person on whom he can depend.
+
+## 4.392
+
+### Meaning
+
+“‘Here is your many-ribbed parasol, like the full moon rising. Accept it with the yak-tail fan. I will hold it over you.
+
+### Explanation
+
+By offering to carry the royal parasol Sugriva places himself back in his brother’s service.
+
+## 4.393
+
+### Meaning
+
+“‘King, I waited in distress at the cave mouth for a year. When I saw the blood at the entrance welling up out of the cave,
+
+### Explanation
+
+Sugriva gives Vali the reason for abandoning his post.
+
+## 4.394
+
+### Meaning
+
+“‘my heart shook with grief and my senses were in utter confusion. I closed the entrance to that cave with a mountain peak,
+
+### Explanation
+
+The account stresses the state he was in when he moved the rock.
+
+## 4.395
+
+### Meaning
+
+“‘left the place and returned to Kishkindha. When the citizens and ministers saw me here in despair,
+
+### Explanation
+
+The story shifts from the solitary watch to the people who made the decision about the throne.
+
+## 4.396
+
+### Meaning
+
+“‘they consecrated me against my wishes. You must forgive me for that. You alone are the king, worthy of honour, and I remain as I was before.
+
+### Explanation
+
+Sugriva denies having sought the crown and acknowledges Vali’s continuing right to it.
+
+## 4.397
+
+### Meaning
+
+“‘I received this appointment to kingship because you were gone. The city stands secure, with its ministers and citizens and all its thorns removed.
+
+### Explanation
+
+The thorns are sources of trouble within the kingdom Sugriva has kept for his brother.
+
+## 4.398
+
+### Meaning
+
+“‘I return to you this kingdom I held in trust. Kind brother, destroyer of enemies, do not be angry with me.
+
+### Explanation
+
+The legal image of a deposit makes Vali the owner throughout Sugriva’s rule.
+
+## 4.399
+
+### Meaning
+
+“‘I beg you with bowed head, king. See how I have joined my palms. The ministers and the people of the city came together and compelled me
+
+### Explanation
+
+His gesture accompanies a second insistence that others pressed the crown on him.
+
+## 4.400
+
+### Meaning
+
+“‘to take up the kingship, determined to secure the country left without a ruler.’ I spoke with affection, but that vanara rebuked me.
+
+### Explanation
+
+The word *jigīṣayā* suggests a wish to win control of the territory left vacant.
+
+## 4.401
+
+### Meaning
+
+“‘Shame on you!’ he told me, and much else besides. He assembled the leading men of the kingdom and his trusted ministers,
+
+### Explanation
+
+Vali chooses an audience before making his accusation.
+
+## 4.402
+
+### Meaning
+
+“and there among our friends he spoke of me in the most shameful terms. ‘You know what happened to me that night. That great asura Mayavi
+
+### Explanation
+
+Sugriva now quotes Vali’s statement to the assembly, giving the elder brother’s account of the cave.
+
+## 4.403
+
+### Meaning
+
+“‘challenged me in his anger, eager for battle. That was some time ago. When I heard what he said I came out of the royal palace.
+
+### Explanation
+
+Vali and Sugriva agree on the challenge that began the pursuit.
+
+## 4.404
+
+### Meaning
+
+“‘This heartless brother of mine came hurrying after me. That mighty asura saw me that night with someone at my side,
+
+### Explanation
+
+Vali’s description of the man who followed him already carries the charge of betrayal.
+
+## 4.405
+
+### Meaning
+
+“‘and at the sight of the two of us coming up he fled in terror. Closely pursued, he entered a great cave.
+
+### Explanation
+
+Like Sugriva, Vali says the asura fled when he saw two opponents.
+
+## 4.406
+
+### Meaning
+
+“‘When I knew he had entered that huge, terrible cavern, I told this fierce-looking brother of mine,
+
+### Explanation
+
+Vali now gives his own words at the cave mouth.
+
+## 4.407
+
+### Meaning
+
+“‘“I cannot go back to the city from here without killing him. Wait at the mouth of the cave until I have killed him.”
+
+### Explanation
+
+Vali recalls that Sugriva’s watch was to last until the enemy was dead.
+
+## 4.408
+
+### Meaning
+
+“‘Trusting that he would stay, I entered that inaccessible place. A year passed while I looked for my enemy in there.
+
+### Explanation
+
+Vali accounts for the long silence with the length of his search.
+
+## 4.409
+
+### Meaning
+
+“‘By refusing to give up I found that fearsome enemy. I killed him on the spot, together with all his kin.
+
+### Explanation
+
+The presence of Mayavi’s kin helps explain why Sugriva heard many asura voices.
+
+## 4.410
+
+### Meaning
+
+“‘As he roared on the ground, such a flood of blood poured from his mouth that the cave filled up and became hard to cross.
+
+### Explanation
+
+Vali identifies the blood Sugriva saw as Mayavi’s.
+
+## 4.411
+
+### Meaning
+
+“‘I had killed that valiant enemy easily enough, but I could see no way out. The mouth of the cave was blocked.
+
+### Explanation
+
+The fight was over before Vali discovered the barrier at the entrance.
+
+## 4.412
+
+### Meaning
+
+“‘Again and again I shouted, “Sugriva!” When no answer came I was deeply distressed.
+
+### Explanation
+
+The brothers each describe calling or listening in vain for a sign of the other.
+
+## 4.413
+
+### Meaning
+
+“‘I kicked at the barrier many times and knocked it down. Then I got out that way and came back to the city.
+
+### Explanation
+
+Vali says how he removed the stone that Sugriva had set in place.
+
+## 4.414
+
+### Meaning
+
+“‘This cruel Sugriva forgot the affection due a brother. He shut me in there to get the kingdom for himself.’
+
+### Explanation
+
+Vali attributes a motive to the act Sugriva has explained as the result of a mistaken inference.
+
+## 4.415
+
+### Meaning
+
+“With these words Vali, a vanara without a trace of fear, drove me out then and there with only one garment to wear.
+
+### Explanation
+
+Sugriva resumes his own account with the penalty Vali imposed.
+
+## 4.416
+
+### Meaning
+
+“He cast me out and took my wife, Raghava. In fear of him I ranged over the whole earth with its forests and seas.
+
+### Explanation
+
+The wide travels Kabandha attributed to Sugriva arose from flight.
+
+## 4.417
+
+### Meaning
+
+“Grieving for my stolen wife, I came to this great mountain Rishyamuka. For another reason Vali cannot attack it.
+
+### Explanation
+
+The separate reason for the safety of this mountain will emerge in Sugriva’s account of Matanga.
+
+## 4.418
+
+### Meaning
+
+“Now you have heard the whole long history of our feud. Look at the calamity that has befallen me, Raghava, though I did no wrong.
+
+### Explanation
+
+Sugriva ends his defence with an explicit claim of innocence.
+
+## 4.419
+
+### Meaning
+
+“Hero, you deliver the whole world from fear. Show me kindness too and free me from fear of Vali by restraining him.”
+
+### Explanation
+
+He asks Rama to exercise his power of restraint against his brother.
+
+## 4.420
+
+### Meaning
+
+At this the radiant Rama, knower of dharma, began to speak to Sugriva with a hint of a smile. His words accorded with dharma.
+
+### Explanation
+
+The narrator characterizes the promise before reporting what Rama said.
+
+## 4.421
+
+### Meaning
+
+“These keen arrows of mine, bright as the sun, never miss. Charged with my anger, they will fall on wicked Vali.
+
+### Explanation
+
+His anger will travel to its object in the arrows themselves.
+
+## 4.422
+
+### Meaning
+
+“Only until I catch sight of the man who carried off your wife will that wicked Vali live, that corrupter of good conduct.
+
+### Explanation
+
+The limit on Vali’s life is the moment he comes within Rama’s sight.
+
+## 4.423
+
+### Meaning
+
+“I know from my own experience how deep you have sunk into an ocean of grief. I shall carry you across it. You will surely have all you desire.”
+
+### Explanation
+
+Rama draws on his own loss to understand Sugriva’s. The closing *puṣkalam* promises abundance without specifying its form.
+
+## 4.424
+
+### Meaning
+
+Rama’s words increased his joy and courage. On hearing them Sugriva was deeply pleased and began a speech of great importance.
+
+### Explanation
+
+The new speech will concern the strength of the man Rama has promised to kill.
+
+## 4.425
+
+### Meaning
+
+Rama’s words filled Sugriva with joy and courage. He honoured Raghava and spoke in his praise.
+
+### Explanation
+
+The opening repeats the effect of the promise heard at the end of the last sarga.
+
+## 4.426
+
+### Meaning
+
+“I have no doubt that in your anger you could burn the worlds with blazing, piercing arrows that pass right through the vital points, like the sun at the end of an age.
+
+### Explanation
+
+Sugriva begins with the scale of destruction he believes Rama capable of.
+
+## 4.427
+
+### Meaning
+
+“But listen closely as I tell you of Vali’s prowess, his strength and his tenacity. Then decide what to do next.
+
+### Explanation
+
+He wants Rama to reckon with the particular powers of his opponent.
+
+## 4.428
+
+### Meaning
+
+“Before sunrise Vali crosses from the western ocean to the eastern and from the southern to the northern without a trace of weariness.
+
+### Explanation
+
+The distance between the four oceans measures a journey he finishes before daybreak.
+
+## 4.429
+
+### Meaning
+
+“Mighty Vali climbs mountain crests, tosses even great peaks high in the air with a sudden heave and catches them again.
+
+### Explanation
+
+The catch as well as the throw displays his strength.
+
+## 4.430
+
+### Meaning
+
+“He has snapped many stout trees of every sort in the forests simply to show his strength.
+
+### Explanation
+
+Breaking whole trees is a demonstration Vali can give at will.
+
+## 4.431
+
+### Meaning
+
+“There was a powerful buffalo called Dundubhi, magnificent as the summit of Kailasa, with the strength of a thousand elephants.
+
+### Explanation
+
+Sugriva introduces an opponent whose size matches the mountain imagery already used of Vali.
+
+## 4.432
+
+### Meaning
+
+“Swollen with pride in his strength and deluded by the boon he had received, that wicked giant went to the Ocean, lord of rivers.
+
+### Explanation
+
+The boon adds to Dundubhi’s already high opinion of his power.
+
+## 4.433
+
+### Meaning
+
+“He stepped up to the heaving ocean, that treasury of jewels, and said to the great sea, ‘Give me battle!’
+
+### Explanation
+
+A creature of the land demands a fight from the ocean itself.
+
+## 4.434
+
+### Meaning
+
+“Then, king, the mighty and righteous Ocean rose up and spoke to the asura, whom Time was driving on.
+
+### Explanation
+
+The mention of Time points towards the end of the asura’s search for an opponent.
+
+## 4.435
+
+### Meaning
+
+“‘Master of battle, I am in no position to give you a fight. Listen and I will tell you who will fight you.
+
+### Explanation
+
+The Ocean directs the challenge towards another lord of the natural world.
+
+## 4.436
+
+### Meaning
+
+“‘In the great forest is the king of mountains, the supreme refuge of ascetics, Shankara’s father-in-law, known by the name of Himavan. He has caves and springs and many ravines and gorges. He can give you unequalled satisfaction in battle.’
+
+### Explanation
+
+The Ocean names the mountain as both a home for ascetics and the father of Shankara’s wife.
+
+## 4.437
+
+### Meaning
+
+“‘In the great forest is the king of mountains, the supreme refuge of ascetics, Shankara’s father-in-law, known by the name of Himavan. He has caves and springs and many ravines and gorges. He can give you unequalled satisfaction in battle.’
+
+### Explanation
+
+The Sanskrit repeats the whole description of Himavan from 4.436 under a second verse number.
+
+## 4.438
+
+### Meaning
+
+“Deciding the Ocean was afraid, the mighty asura sped to Himavan’s forest like an arrow from a bow. Dundubhi hurled the mountain’s white rocks, huge as lordly elephants, to the ground in all directions and roared.
+
+### Explanation
+
+The unusual *gajendravipralāḥ* is taken as a comparison of the rocks with great elephants. The precise reading is uncertain.
+
+## 4.439
+
+### Meaning
+
+“Deciding the Ocean was afraid, the mighty asura sped to Himavan’s forest like an arrow from a bow. Dundubhi hurled the mountain’s white rocks, huge as lordly elephants, to the ground in all directions and roared.
+
+### Explanation
+
+The two lines of the journey and the assault on the mountain are repeated from 4.438. The same uncertainty about the comparison with elephants applies here.
+
+## 4.440
+
+### Meaning
+
+“Then gentle Himavan, shaped like a white cloud and pleasing to see, spoke from his own summit.
+
+### Explanation
+
+The mountain’s quiet appearance contrasts with the violence of its visitor.
+
+## 4.441
+
+### Meaning
+
+“‘Dundubhi, lover of dharma, you must not torment me. I know nothing of fighting. I am a refuge for ascetics.’
+
+### Explanation
+
+Himavan gives the same description of his role that the Ocean gave Dundubhi.
+
+## 4.442
+
+### Meaning
+
+“At these words of the wise mountain king, Dundubhi answered with eyes red from anger,
+
+### Explanation
+
+The refusal has done nothing to cool Dundubhi’s desire for combat.
+
+## 4.443
+
+### Meaning
+
+“‘If you cannot fight or if fear of me holds you back, name someone who will fight me today. I want a battle!’
+
+### Explanation
+
+Dundubhi allows only inability or fear as reasons for refusing him.
+
+## 4.444
+
+### Meaning
+
+“Hearing this, righteous Himavan, skilled in speech, gave the mighty asura an answer he had never given before, for now he was angry.
+
+### Explanation
+
+The challenge to his courage draws an unexpected answer even from the gentle mountain.
+
+## 4.445
+
+### Meaning
+
+“‘A glorious vanara named Vali lives in Kishkindha, a city of matchless splendour. He has great wisdom and equals Shakra in valour.
+
+### Explanation
+
+Himavan sends the challenger to the son of the very god whose valour he invokes.
+
+## 4.446
+
+### Meaning
+
+“‘That wise master of battle can give you a great single combat, as Vasava gave Namuchi.
+
+### Explanation
+
+The comparison assigns Vali the place of Indra, here called Vasava, in his fight with an asura.
+
+## 4.447
+
+### Meaning
+
+“‘Go to him at once if you want a fight here. He is hard to overcome, always brave in the business of war.’
+
+### Explanation
+
+The mountain directs Dundubhi to an opponent who will accept the challenge.
+
+## 4.448
+
+### Meaning
+
+“At Himavan’s words Dundubhi, filled with rage, went to Kishkindha, Vali’s city.
+
+### Explanation
+
+This is the second journey the asura makes in pursuit of a fight.
+
+## 4.449
+
+### Meaning
+
+“In the terrifying shape of a sharp-horned buffalo he looked like a huge rain-laden cloud in the monsoon sky. At the gate of Kishkindha mighty Dundubhi roared like a drum, shaking the earth.
+
+### Explanation
+
+The name *dundubhi* also means a drum, so the sound of the roar repeats the buffalo’s name.
+
+## 4.450
+
+### Meaning
+
+“In the terrifying shape of a sharp-horned buffalo he looked like a huge rain-laden cloud in the monsoon sky. At the gate of Kishkindha mighty Dundubhi roared like a drum, shaking the earth.
+
+### Explanation
+
+The description of the buffalo at Kishkindha’s gate occurs twice in the source, here and at 4.449.
+
+## 4.451
+
+### Meaning
+
+“He smashed nearby trees, tore the ground with his hooves and in his arrogance scored the gate with his horn as an elephant would with its tusk.
+
+### Explanation
+
+The comparison gives a measure of the reach and force of the buffalo’s horn.
+
+## 4.452
+
+### Meaning
+
+“Vali was in the women’s quarters. He heard the sound and, unable to brook the insult, rushed out with the women like the moon among the stars.
+
+### Explanation
+
+Tara is among the women who accompany Vali. Her name too means a star.
+
+## 4.453
+
+### Meaning
+
+“Vali, lord of all the forest-roaming monkeys, spoke briefly to Dundubhi, every syllable and word distinct.
+
+### Explanation
+
+Vali’s first response to the roar is a measured question.
+
+## 4.454
+
+### Meaning
+
+“‘Why block this city gate and roar, Dundubhi? I know who you are. Strong as you are, look to your life.’
+
+### Explanation
+
+Vali recognizes the challenger without an introduction.
+
+## 4.455
+
+### Meaning
+
+“When Dundubhi heard the words of the wise monkey king he answered, eyes bloodshot with anger,
+
+### Explanation
+
+The look recalls the answer he gave to Himavan.
+
+## 4.456
+
+### Meaning
+
+“‘Hero, you should not talk like this in front of women. Give me battle today and then I shall know how strong you are.
+
+### Explanation
+
+Dundubhi calls for proof of Vali’s strength in combat.
+
+## 4.457
+
+### Meaning
+
+“‘Or else I will restrain my anger for tonight. Monkey, take your fill of the pleasures of love until daybreak.
+
+### Explanation
+
+The asura offers Vali the night to enjoy what he expects to be his last pleasures. *Udayaḥ* is taken as daybreak.
+
+## 4.458
+
+### Meaning
+
+“‘Give away your gifts, embrace the vanaras and gather your dear friends around you, king of all the monkeys.
+
+### Explanation
+
+Gifts and embraces sound like preparations for a final farewell.
+
+## 4.459
+
+### Meaning
+
+“‘Take a good look at Kishkindha. Put someone like yourself in charge of the city. Enjoy yourself with the women. I am here to destroy your pride.
+
+### Explanation
+
+The instruction to appoint a successor makes the taunt explicit.
+
+## 4.460
+
+### Meaning
+
+“‘Whoever kills a man drunk, distracted, asleep or utterly alone, a man befuddled with drink as you are, counts in this world as a killer of a child in the womb.’
+
+### Explanation
+
+Dundubhi gives a reason for postponing the fight and accuses Vali of drunkenness in the same breath.
+
+## 4.461
+
+### Meaning
+
+“Vali sent away Tara and all the other women. He laughed softly and in his anger answered the mighty asura,
+
+### Explanation
+
+He takes up the challenge once the women are out of the way.
+
+## 4.462
+
+### Meaning
+
+“‘Do not think, “He is drunk.” If you are unafraid in battle, count this draught of mine as a warrior’s drink for the fight.’
+
+### Explanation
+
+Vali calls the drink a preparation for combat and refuses the delay.
+
+## 4.463
+
+### Meaning
+
+“Having answered him, Vali in his fury lifted the golden garland his father Mahendra had given him and took his stand for battle.
+
+### Explanation
+
+The garland is a gift from the god Indra to his son.
+
+## 4.464
+
+### Meaning
+
+“Vali, elephant among monkeys, seized mountain-sized Dundubhi by both horns and whirled him round, roaring.
+
+### Explanation
+
+The attacker’s horns give Vali a grip on his enormous opponent.
+
+## 4.465
+
+### Meaning
+
+“Vali threw him down and let out a mighty roar. As Dundubhi fell, blood streamed from both his ears.
+
+### Explanation
+
+Blood from the ears is the first visible injury in the encounter.
+
+## 4.466
+
+### Meaning
+
+“Then a terrible fight broke out between Dundubhi and the monkey. Each was wild with anger and determined to defeat the other.
+
+### Explanation
+
+The first throw has left the contest undecided.
+
+## 4.467
+
+### Meaning
+
+“Vali fought with the valour of Shakra, striking with fists and knees, with stones and trees.
+
+### Explanation
+
+The vanara can turn the surrounding forest and rocks into weapons.
+
+## 4.468
+
+### Meaning
+
+“As monkey and asura struck each other there, the asura flagged in battle while Shakra’s son grew stronger.
+
+### Explanation
+
+The printed *āsīdasuro* is taken from the verb for sinking or losing strength, in contrast with Vali’s increase.
+
+## 4.469
+
+### Meaning
+
+“Dundubhi’s efforts and exertions had exhausted his strength and courage. Vali lifted him and dashed him to the earth. Crushed in that deadly battle, huge Dundubhi fell to the ground and died.
+
+### Explanation
+
+The phrase ‘came to the state of five’ describes death as the return of the body to its five elements.
+
+## 4.470
+
+### Meaning
+
+“Dundubhi’s efforts and exertions had exhausted his strength and courage. Vali lifted him and dashed him to the earth. Crushed in that deadly battle, huge Dundubhi fell to the ground and died.
+
+### Explanation
+
+The account of the fatal throw is repeated in full from 4.469. Both numbered passages describe one death.
+
+## 4.471
+
+### Meaning
+
+“Strong Vali hefted the lifeless, unconscious body in both arms and hurled it a yojana in one mighty throw.
+
+### Explanation
+
+The distance Vali threw the carcass will supply a measure of strength for Sugriva.
+
+## 4.472
+
+### Meaning
+
+“As the body hurtled through the air, drops of blood fell from its mouth. Caught by the wind, they landed towards Matanga’s hermitage.
+
+### Explanation
+
+Dundubhi’s blood travels farther than Vali intended. The damaged name before *āśramam* is Matanga.
+
+## 4.473
+
+### Meaning
+
+“The great sage saw those drops of blood fall. Angrily he wondered, ‘Who can this be,
+
+### Explanation
+
+The point of view moves to the place where the blood fell.
+
+## 4.474
+
+### Meaning
+
+“‘the wicked man who has suddenly spattered me with blood? Who is this evil-minded, senseless, undisciplined fool?’
+
+### Explanation
+
+Matanga knows he has been struck by the drops but has yet to see where they came from.
+
+## 4.475
+
+### Meaning
+
+“With these words the best of sages went out and saw a mountain-sized buffalo lying dead on the ground.
+
+### Explanation
+
+The body outside the hermitage explains the blood on Matanga.
+
+## 4.476
+
+### Meaning
+
+“Through the power of his austerities he knew that a vanara had done this. He pronounced a mighty curse on Vali, who had flung the body.
+
+### Explanation
+
+Ascetic insight supplies the name of the culprit the sage could not see.
+
+## 4.477
+
+### Meaning
+
+“‘Let the man who defiled the forest of my retreat with streams of blood never enter here. If he enters, he shall die.
+
+### Explanation
+
+The threat of death on entering the forest gives Sugriva a safe place to live.
+
+## 4.478
+
+### Meaning
+
+“‘He broke these trees too, hurling the asura’s body here. If the fool comes within a full yojana of my hermitage in any direction, he will certainly die.
+
+### Explanation
+
+Matanga gives an exact boundary to the curse and adds damage to the trees to his charge.
+
+## 4.479
+
+### Meaning
+
+“‘His ministers too, those who have taken shelter in this forest of mine, must not live here. Now they have heard, let them go wherever they please.
+
+### Explanation
+
+Vali’s companions receive warning and leave to depart.
+
+## 4.480
+
+### Meaning
+
+“‘If they too stay here, I will certainly curse them too. This wood of mine I have always protected like a son. They would destroy its leaves and shoots and leave it bare of fruit and roots.
+
+### Explanation
+
+The phrase about the tender growth gives the reason for excluding the others. The source divides *api iha* across two words.
+
+## 4.481
+
+### Meaning
+
+“‘If they too stay here, I will certainly curse them too. This wood of mine I have always protected like a son. They would destroy its leaves and shoots and leave it bare of fruit and roots.
+
+### Explanation
+
+This threat to curse Vali’s followers repeats 4.480 in full, including the reference to the forest as the sage’s son.
+
+## 4.482
+
+### Meaning
+
+“‘They have one day. Any vanara I see tomorrow will be a rock for many thousands of years.’
+
+### Explanation
+
+The penalty for the followers who stay beyond the deadline differs from the penalty of death for Vali.
+
+## 4.483
+
+### Meaning
+
+“At the sage’s words the vanaras left the forest. When Vali saw them he said,
+
+### Explanation
+
+The warning brings the entire band of forest dwellers back to Vali.
+
+## 4.484
+
+### Meaning
+
+“‘Why have you all come to me together, you who live in Matanga’s forest? Are the forest dwellers well?’
+
+### Explanation
+
+The sight of all the residents arriving at once gives their king reason to ask about their safety.
+
+## 4.485
+
+### Meaning
+
+“Then all the vanaras told golden-garlanded Vali the whole reason for their coming and the curse laid on him.
+
+### Explanation
+
+The account of the curse reaches Vali from the men it drove from the forest.
+
+## 4.486
+
+### Meaning
+
+“When Vali heard what the vanaras said he went to the great sage and pleaded with joined palms.
+
+### Explanation
+
+The man who answered Dundubhi’s challenge without hesitation now approaches an ascetic as a suppliant.
+
+## 4.487
+
+### Meaning
+
+“The great sage ignored him and entered his hermitage. Fearing that the curse would stand, Vali was beside himself.
+
+### Explanation
+
+The sage leaves without giving Vali any assurance that the sentence can be lifted.
+
+## 4.488
+
+### Meaning
+
+“Ever since, lord of men, fear of that curse has kept the monkey from wanting to set foot on the great mountain Rishyamuka or even look at it.
+
+### Explanation
+
+This is the reason for the safety of Rishyamuka that Sugriva reserved for later at 4.417.
+
+## 4.489
+
+### Meaning
+
+“Knowing that he cannot come in, Rama, I wander this great forest with my ministers, free from distress.
+
+### Explanation
+
+The restriction on Vali lets Sugriva move about within the sanctuary.
+
+## 4.490
+
+### Meaning
+
+“There stands that great heap of Dundubhi’s bones, as high as a mountain peak. That was the end of his pride in his strength.
+
+### Explanation
+
+The visible remains bring the distant story into the place where Rama stands.
+
+## 4.491
+
+### Meaning
+
+“And here are seven huge sal trees with branches hanging down. Vali can shake one of these so hard that every leaf falls.
+
+### Explanation
+
+The trees provide a second visible measure of Vali’s power.
+
+## 4.492
+
+### Meaning
+
+“Now I have told you of his incomparable strength, Rama. How will you be able to kill Vali in battle, king?”
+
+### Explanation
+
+Sugriva finally asks the question behind his long account of Dundubhi.
+
+## 4.493
+
+### Meaning
+
+Lakshmana smiled and asked Sugriva, “What feat would convince you Vali could be killed?”
+
+### Explanation
+
+The reply turns Sugriva’s doubt into a request for a test.
+
+## 4.494
+
+### Meaning
+
+Sugriva told him, “Vali used to strike these seven sal trees one by one, and he did it repeatedly.
+
+### Explanation
+
+The text has an irregular *vivyātha*, taken in the sense of striking or piercing. The qualification ‘one by one’ is important for Rama’s test.
+
+## 4.495
+
+### Meaning
+
+“If Rama too could split one of those trees with a single arrow, once I saw his prowess I would count Vali as dead.
+
+### Explanation
+
+Sugriva asks to see just one tree split with one arrow.
+
+## 4.496
+
+### Meaning
+
+“And if, Lakshmana, he could lift the bones of the dead buffalo with a single foot and fling them two hundred bow lengths with one forceful kick!”
+
+### Explanation
+
+The second test specifies both how Rama must lift the bones and how far he must send them.
+
+## 4.497
+
+### Meaning
+
+Having said this, Sugriva thought for a moment and spoke again to Rama of the red-rimmed eyes, the descendant of Kakutstha.
+
+### Explanation
+
+The proposed tests are followed by a further explanation of his doubts.
+
+## 4.498
+
+### Meaning
+
+“Vali is a hero and a killer of heroes, a strong vanara famed for his might and courage, undefeated in battle.
+
+### Explanation
+
+Sugriva repeats the record that makes him hesitate over Rama’s promise.
+
+## 4.499
+
+### Meaning
+
+“You can see what he has done. Even the gods would find such deeds hard. The thought of them drove me in fear to Rishyamuka for shelter.
+
+### Explanation
+
+The bones and trees are evidence Sugriva can put before Rama himself.
+
+## 4.500
+
+### Meaning
+
+“As long as I think of that invincible, unassailable monkey king and his fierce temper, I cannot leave this Rishyamuka.
+
+### Explanation
+
+The safe mountain has become the limit of Sugriva’s freedom.
+
+## 4.501
+
+### Meaning
+
+“Uneasy and suspicious, I roam the great forest with my excellent and loyal ministers, Hanuman at their head.
+
+### Explanation
+
+The curse protects him from Vali’s presence, yet his suspicion of strangers persists.
+
+## 4.502
+
+### Meaning
+
+“Lover of friends, I have found a true friend worthy of praise. Tiger among men, I have taken shelter with you as I might with Himavan.
+
+### Explanation
+
+Himavan, the refuge of ascetics in the earlier story, is Sugriva’s image of dependable strength.
+
+## 4.503
+
+### Meaning
+
+“Yet I know the strength of that powerful, wicked brother of mine. I have not seen your prowess in battle with my own eyes, Raghava.
+
+### Explanation
+
+The difference between experience and belief explains the request for proof.
+
+## 4.504
+
+### Meaning
+
+“I am not weighing you against him, belittling you or trying to frighten you. It is his terrible deeds that have made me afraid.
+
+### Explanation
+
+Sugriva distinguishes his own fear from any wish to alarm Rama.
+
+## 4.505
+
+### Meaning
+
+“Indeed, Raghava, your voice, your stature, your firmness and your bearing point to immense power, like fire under ashes.”
+
+### Explanation
+
+His estimate of Rama rests on external signs of a power still hidden from sight.
+
+## 4.506
+
+### Meaning
+
+At these words from noble Sugriva, lord Rama smiled first, then answered the monkey,
+
+### Explanation
+
+The smile comes before Rama’s acceptance of the test.
+
+## 4.507
+
+### Meaning
+
+“Vanara, if you have no confidence in our valour, I shall give you good grounds for confidence in battle.”
+
+### Explanation
+
+Rama answers the doubt by undertaking to remove it.
+
+## 4.508
+
+### Meaning
+
+With these reassuring words to Sugriva, Raghava, Lakshmana’s mighty-armed elder brother, playfully lifted Dundubhi’s body with his big toe. With that same toe the powerful man flung the asura’s dried body ten yojanas.
+
+### Explanation
+
+Rama exceeds the proposed distance and uses only a toe where Sugriva had allowed a whole foot.
+
+## 4.509
+
+### Meaning
+
+With these reassuring words to Sugriva, Raghava, Lakshmana’s mighty-armed elder brother, playfully lifted Dundubhi’s body with his big toe. With that same toe the powerful man flung the asura’s dried body ten yojanas.
+
+### Explanation
+
+The Sanskrit repeats the throw from 4.508, retaining both the distance of ten yojanas and the description of the body as dry.
+
+## 4.510
+
+### Meaning
+
+When Sugriva saw the body hurled away, he spoke to Rama again in Lakshmana’s presence. His words had a point.
+
+### Explanation
+
+What had seemed an easy test of strength has a complication.
+
+## 4.511
+
+### Meaning
+
+“My friend, the body was fresh and wet, the flesh still on it, when it was thrown before. Now, Raghava, it is bare of flesh and light as straw. My brother Vali threw it then when drunk and exhausted. You threw it in high spirits, joy of Raghu.
+
+### Explanation
+
+Both the condition of the body and that of the thrower have changed since Vali’s feat.
+
+## 4.512
+
+### Meaning
+
+“My friend, the body was fresh and wet, the flesh still on it, when it was thrown before. Now, Raghava, it is bare of flesh and light as straw. My brother Vali threw it then when drunk and exhausted. You threw it in high spirits, joy of Raghu.
+
+### Explanation
+
+The comparison of the two throws is repeated in full from 4.511. The next verse draws the conclusion.
+
+## 4.513
+
+### Meaning
+
+“This does not tell us which of you is stronger. There is an enormous difference between wet and dry, Raghava.
+
+### Explanation
+
+Sugriva thinks the distance meaningless until the difference in weight is taken into account.
+
+## 4.514
+
+### Meaning
+
+“My friend, my doubt about your strength and his remains. Pierce a single sal tree and the question of relative strength will be clear.
+
+### Explanation
+
+The second test has a fixed target that both men have faced.
+
+## 4.515
+
+### Meaning
+
+“String this bow, long as an elephant’s trunk, draw it back full to your ear and let fly a mighty arrow.
+
+### Explanation
+
+The draw to the ear calls for the full span of Rama’s bow.
+
+## 4.516
+
+### Meaning
+
+“An arrow set to the string by you will split this sal. I have no doubt of that. Enough deliberation! I implore you, prince, do me this kindness.
+
+### Explanation
+
+Even as he asks for evidence, Sugriva expresses confidence in the outcome.
+
+## 4.517
+
+### Meaning
+
+“As the sun is always first among lights, Himavan among great mountains and the lion among four-footed beasts, so you are first among men in valour.”
+
+### Explanation
+
+The praise returns to the sun and mountain comparisons with which Sugriva introduced the tests.
+
+## 4.518
+
+### Meaning
+
+At Sugriva’s well-chosen words, radiant Rama took up his bow to give him the proof he sought.
+
+### Explanation
+
+The challenge now turns from a test of physical strength to a test of archery.
+
+## 4.519
+
+### Meaning
+
+The giver of honour took his formidable bow and a single arrow, aimed at a sal tree and shot, filling the quarters with sound.
+
+### Explanation
+
+Rama accepts the condition that the shot be made with one arrow.
+
+## 4.520
+
+### Meaning
+
+The gold-trimmed arrow from that powerful arm pierced the seven sal trees and the mountainside and entered the earth.
+
+### Explanation
+
+Sugriva had asked for one tree. All seven stand in the path of the same shot.
+
+## 4.521
+
+### Meaning
+
+In a moment the swift shaft, having pierced the sal trees, flew out and sped straight back to the man who had shot it.
+
+### Explanation
+
+The words *tam eva* point back to Rama. The text gives no further detail about where the arrow came to rest.
+
+## 4.522
+
+### Meaning
+
+The foremost of vanaras saw all seven sal trees pierced by the force of Rama’s arrow and was filled with wonder.
+
+### Explanation
+
+Sugriva can count the proof of the shot in the trunks before him.
+
+## 4.523
+
+### Meaning
+
+Overjoyed, Sugriva joined his palms before Raghava and fell headlong to the ground in homage, his ornaments hanging down.
+
+### Explanation
+
+The hanging jewels trace the depth of his bow.
+
+## 4.524
+
+### Meaning
+
+Delighted by the feat, he spoke to Rama, the steadfast hero who knew dharma and was foremost among all who understood weapons.
+
+### Explanation
+
+The trial has settled the question of Rama’s capacity in battle.
+
+## 4.525
+
+### Meaning
+
+“Bull among men, with your arrows you could kill all the gods in battle, even Indra with them. What need to speak of Vali, lord?
+
+### Explanation
+
+Sugriva now places Rama above the gods whose strength he had invoked for Vali.
+
+## 4.526
+
+### Meaning
+
+“You pierced seven great sal trees, a mountain and the earth with one arrow. Who could stand before you in battle, Kakutstha?
+
+### Explanation
+
+The three kinds of obstacle become a measure of the power facing an enemy.
+
+## 4.527
+
+### Meaning
+
+“Today my grief has gone. Today my joy is complete. I have found in you a friend equal to mighty Indra and Varuna.
+
+### Explanation
+
+The repetition of ‘today’ marks a decisive turn in Sugriva’s hopes.
+
+## 4.528
+
+### Meaning
+
+“Do me this kindness today, Kakutstha. Kill Vali, my enemy in a brother’s shape. See, I join my palms before you.”
+
+### Explanation
+
+The joined hands turn praise into an immediate request for action.
+
+## 4.529
+
+### Meaning
+
+Wise Rama embraced handsome Sugriva and answered him with Lakshmana close by.
+
+### Explanation
+
+The compound *lakṣmaṇānugatam* places Lakshmana with the group as Rama gives his plan.
+
+## 4.530
+
+### Meaning
+
+“Let us go straight from here to Kishkindha. You go ahead, Sugriva, and when you get there challenge Vali, your brother in name alone.”
+
+### Explanation
+
+The dismissive expression *bhrātṛgandhin* gives Vali only a trace of the qualities of a brother.
+
+## 4.531
+
+### Meaning
+
+They all hurried to Kishkindha, Vali’s city, and stood in the dense forest screened by the trees.
+
+### Explanation
+
+The cover of the trees keeps the rest of the party out of Vali’s sight.
+
+## 4.532
+
+### Meaning
+
+Sugriva tied his clothes tight and gave a sudden, terrible roar to challenge Vali, his cries seeming to split the sky.
+
+### Explanation
+
+Sugriva prepares to fight before he makes his presence known.
+
+## 4.533
+
+### Meaning
+
+At the sound of his brother’s roar mighty Vali sprang out in a fury, like the sun from the slopes of the mountain of setting.
+
+### Explanation
+
+The Sanskrit names Asta, the mountain of sunset, in this image of the blazing warrior.
+
+## 4.534
+
+### Meaning
+
+A tremendous fight broke out between Vali and Sugriva, terrible as a clash between the planets Mercury and Mars in the sky.
+
+### Explanation
+
+The two brothers appear as Budha and Angaraka, the names of the two planets.
+
+## 4.535
+
+### Meaning
+
+Wild with anger, the brothers struck each other with palms like thunderbolts and fists like Indra’s vajra.
+
+### Explanation
+
+Rama’s arrows have yet to enter a fight conducted with bare hands.
+
+## 4.536
+
+### Meaning
+
+Bow in hand, Rama watched the two heroes. They were as alike as the two divine Ashvins.
+
+### Explanation
+
+The twin gods supply the comparison for a likeness with dangerous consequences.
+
+## 4.537
+
+### Meaning
+
+Raghava could not tell which was Sugriva and which Vali. He could not bring himself to release the deadly arrow.
+
+### Explanation
+
+The shot that never misses requires certainty about the target.
+
+## 4.538
+
+### Meaning
+
+Meanwhile Vali defeated Sugriva. Seeing nothing of his protector Raghava, Sugriva fled to Rishyamuka.
+
+### Explanation
+
+Sugriva sees only the absence of help, while the reader knows what stayed Rama’s hand.
+
+## 4.539
+
+### Meaning
+
+Exhausted, his limbs soaked in blood, battered by blows, he reached the great forest with Vali pursuing him in anger.
+
+### Explanation
+
+The flight takes Sugriva towards the boundary of Matanga’s curse.
+
+## 4.540
+
+### Meaning
+
+When Vali saw him enter the forest, fear of the curse stopped him. “You have got away!” said the powerful vanara, and he turned back.
+
+### Explanation
+
+The curse works as Sugriva said it would, even against a pursuer in full fury.
+
+## 4.541
+
+### Meaning
+
+Raghava, his brother and Hanuman came to the same forest where Sugriva had taken shelter.
+
+### Explanation
+
+The men who remained among the trees catch up with Sugriva at his refuge.
+
+## 4.542
+
+### Meaning
+
+Sugriva saw Rama arrive with Lakshmana. Ashamed, he looked at the ground and spoke in misery,
+
+### Explanation
+
+His lowered gaze betrays the humiliation of returning defeated.
+
+## 4.543
+
+### Meaning
+
+“You showed me your prowess, told me to challenge him and let my enemy beat me. What have you done?”
+
+### Explanation
+
+Sugriva sets the demonstration with the sal trees beside the actual outcome of the fight.
+
+## 4.544
+
+### Meaning
+
+“You should have told me plainly then and there, Raghava, ‘I will not kill Vali.’ I would never have left this place.”
+
+### Explanation
+
+Sugriva took the risk of leaving his refuge on the strength of Rama’s promise.
+
+## 4.545
+
+### Meaning
+
+When noble Sugriva spoke so piteously in a dejected voice, Raghava answered,
+
+### Explanation
+
+Rama has heard both the complaint and the distress behind it.
+
+## 4.546
+
+### Meaning
+
+“Dear Sugriva, set aside your anger and listen to the reason I did not let that arrow fly.
+
+### Explanation
+
+Rama acknowledges that the choice to withhold the shot was his.
+
+## 4.547
+
+### Meaning
+
+“Sugriva, you and Vali look alike in ornaments, dress, size and gait.
+
+### Explanation
+
+Even the ornaments worn in battle gave Rama no sure way to tell them apart.
+
+## 4.548
+
+### Meaning
+
+“Vanara, I can see no difference between you in voice, splendour, the way you look about you, courage or speech.
+
+### Explanation
+
+Voice and choice of words fail him as much as bodily resemblance does.
+
+## 4.549
+
+### Meaning
+
+“That likeness of form confused me, finest of vanaras. I held back my swift arrow, the destroyer of enemies,
+
+### Explanation
+
+The destructive power just demonstrated would have made a mistaken shot irreversible.
+
+## 4.550
+
+### Meaning
+
+“that terrible taker of life. The resemblance made me fear I might cut away the very foundation of our enterprise for both of us.
+
+### Explanation
+
+The double negative with *mūlaghāta*, ‘a blow at the root’, expresses the danger Rama wanted to avoid.
+
+## 4.551
+
+### Meaning
+
+“Hero, king of monkeys, if I had killed you through ignorance and haste, I should have made my foolishness and immaturity known to all.
+
+### Explanation
+
+The clipped forms *ajñān lāghavān* are taken to refer to a lack of knowledge and a rash decision.
+
+## 4.552
+
+### Meaning
+
+“To kill one to whom you have promised safety is a terrible sin, enormous beyond belief. I, Lakshmana and lovely Sita,
+
+### Explanation
+
+The pledge of protection makes an accidental killing a matter of dharma as well as of judgment.
+
+## 4.553
+
+### Meaning
+
+“all of us depend on you. You are our refuge in this forest. So fight again, vanara, and have no misgivings.
+
+### Explanation
+
+Even the absent Sita depends on the help Sugriva has promised.
+
+## 4.554
+
+### Meaning
+
+“This very moment you shall see Vali struck down by a single arrow of mine in battle, writhing on the ground.
+
+### Explanation
+
+Rama renews his promise in terms of a single shot.
+
+## 4.555
+
+### Meaning
+
+“Give yourself some identifying mark, king of the vanaras, so that I can recognize you when you join in single combat.
+
+### Explanation
+
+The new plan requires a visible difference strong enough to survive the movement of the fight.
+
+## 4.556
+
+### Meaning
+
+“Lakshmana, pull up that lovely gajapushpi vine in full flower and put it round noble Sugriva’s neck.”
+
+### Explanation
+
+The mark Rama chooses is a flowering creeper growing close at hand.
+
+## 4.557
+
+### Meaning
+
+Lakshmana pulled up the flower-laden gajapushpi from the mountainside where it grew and hung it round Sugriva’s neck.
+
+### Explanation
+
+The vine itself serves as a garland.
+
+## 4.558
+
+### Meaning
+
+With the vine clasped about his neck, splendid Sugriva looked like a cloud at twilight wreathed in a line of cranes.
+
+### Explanation
+
+The flower chain stands out against his body as white birds stand out against a cloud.
+
+## 4.559
+
+### Meaning
+
+Radiant in appearance and intent on Rama’s instructions, he went with Rama and reached Kishkindha again.
+
+### Explanation
+
+The visible token lets Sugriva return to the place of his defeat.
+
+## 4.560
+
+### Meaning
+
+With Sugriva beside him, Lakshmana’s righteous elder brother went from Rishyamuka to Kishkindha, guarded by Vali’s might.
+
+### Explanation
+
+The route leads from the one place where Vali cannot follow to the seat of his power.
+
+## 4.561
+
+### Meaning
+
+Rama raised his great gold-decked bow and took up arrows brilliant as the sun, arrows that could decide a battle.
+
+### Explanation
+
+The bow and arrows are ready for the second encounter.
+
+## 4.562
+
+### Meaning
+
+Ahead of mighty Raghava walked thick-necked Sugriva and powerful Lakshmana.
+
+### Explanation
+
+The name Sugriva itself suggests a fine neck.
+
+## 4.563
+
+### Meaning
+
+Behind came brave Hanuman, Nala, valiant Nila and the brilliant Tara, chiefs among leaders of vanara troops.
+
+### Explanation
+
+The masculine name Tara here belongs to a troop leader.
+
+## 4.564
+
+### Meaning
+
+They gazed at trees bending under the weight of blossoms and rivers carrying clear water down to the sea,
+
+### Explanation
+
+The trees bend under flowers and the rivers carry clear water, both signs of the abundance of the forest.
+
+## 4.565
+
+### Meaning
+
+at ravines and hills, clefts and caves, towering peaks and lovely glens.
+
+### Explanation
+
+The description moves from the heights of the hills to sheltered hollows.
+
+## 4.566
+
+### Meaning
+
+Along the way they saw full ponds lovely with water as clear as beryl and lotuses whose buds were beginning to open.
+
+### Explanation
+
+The gem comparison evokes both colour and clarity.
+
+## 4.567
+
+### Meaning
+
+Those ponds rang with the cries of ducks, cranes, wild geese, vanjula birds, waterhens, ruddy shelducks and other birds.
+
+### Explanation
+
+The text gives the bird list twice, first joined and then with words separated after *yad vā*.
+
+## 4.568
+
+### Meaning
+
+Everywhere on the uplands they saw deer grazing or standing still, fearless creatures of the forest feeding on tender shoots of grass.
+
+### Explanation
+
+The second form of the verse separates the words of the first. The sense of grazing comes through despite the awkward *caratām*.
+
+## 4.569
+
+### Meaning
+
+They saw the enemies of ponds too, fierce wild elephants with gleaming white tusks, wandering alone and breaking down the banks,
+
+### Explanation
+
+The next words explain how these great animals make enemies of the ponds.
+
+## 4.570
+
+### Meaning
+
+bulls in rut whose cries rang off the hillsides, like mountains on the move. They saw vanaras huge as elephants, sprinkled with the dust of the earth.
+
+### Explanation
+
+A comparison of elephants to mountains gives way to one of vanaras to elephants.
+
+## 4.571
+
+### Meaning
+
+Those who followed Sugriva hurried on, watching the other forest creatures in the woods and the birds in flight above them.
+
+### Explanation
+
+The path is crowded with life on the ground and in the air.
+
+## 4.572
+
+### Meaning
+
+As they hurried along there, Rama, delight of the Raghus, saw a forest of clumps of trees and spoke to Sugriva.
+
+### Explanation
+
+One particular stand of trees catches Rama’s eye.
+
+## 4.573
+
+### Meaning
+
+“That grove stands out like a cloud in the sky, vast as a bank of clouds, fringed all round with plantains.
+
+### Explanation
+
+The plantain trees mark the outer edge of the grove.
+
+## 4.574
+
+### Meaning
+
+“What is it, my friend? I want to know. I am curious and I would like you to satisfy it.”
+
+### Explanation
+
+The repetition of *kautūhala* brings out Rama’s eagerness to hear the local story.
+
+## 4.575
+
+### Meaning
+
+On hearing great Raghava’s question, Sugriva told him about the great wood as they walked.
+
+### Explanation
+
+Sugriva can explain the place without stopping the march.
+
+## 4.576
+
+### Meaning
+
+“Raghava, this is a spacious hermitage where weariness falls away. It has gardens and woods, sweet roots, fruit and water.
+
+### Explanation
+
+The sound of *āśrama*, hermitage, echoes in *śrama*, weariness.
+
+## 4.577
+
+### Meaning
+
+“Seven sages once lived here, called the Seven, men of rigorous vows who always lay in the water with their heads down.
+
+### Explanation
+
+The group gives the hermitage its name, Saptajana.
+
+## 4.578
+
+### Meaning
+
+“They lived on the mountain, taking only air for food once in seven nights. After seven hundred years they went bodily to heaven.
+
+### Explanation
+
+Seven counts the sages, the nights between meals and the centuries of their austerities.
+
+## 4.579
+
+### Meaning
+
+“Their power makes this hermitage with its wall of trees almost impossible to assail even for gods and asuras with Indra himself.
+
+### Explanation
+
+The sages’ power still guards the place after their ascent.
+
+## 4.580
+
+### Meaning
+
+“Birds avoid it and so do other forest creatures. Any that stray in here by mistake never come back.
+
+### Explanation
+
+The silence of the birds sets the grove apart from the noisy ponds.
+
+## 4.581
+
+### Meaning
+
+“Yet here, Raghava, one can hear ornaments jingling, every note distinct, the sounds of instruments and singing, and there is a heavenly fragrance.
+
+### Explanation
+
+The sounds and scent suggest a presence beyond the wall of trees.
+
+## 4.582
+
+### Meaning
+
+“The three sacred fires are burning too. You can see the thick smoke, tawny as a pigeon’s body, seeming to wind about the treetops.
+
+### Explanation
+
+The visible smoke provides a sign of continuing ritual.
+
+## 4.583
+
+### Meaning
+
+“With their crowns caught in the smoke these trees look like mountains of beryl wrapped in a network of clouds.
+
+### Explanation
+
+The image of the cloud returns, now in the smoke around the trees.
+
+## 4.584
+
+### Meaning
+
+“Righteous Raghava, compose yourself, join your hands and bow to them together with your brother Lakshmana.
+
+### Explanation
+
+Sugriva tells Rama how to honour the sages from a distance.
+
+## 4.585
+
+### Meaning
+
+“Rama, no harm ever shows itself on the body of one who bows to those sages of purified spirit.”
+
+### Explanation
+
+Sugriva speaks of physical protection as they approach a battle.
+
+## 4.586
+
+### Meaning
+
+Then Rama, together with his brother Lakshmana, joined his palms and saluted those great-hearted sages.
+
+### Explanation
+
+Rama follows Sugriva’s directions exactly.
+
+## 4.587
+
+### Meaning
+
+Having made their salutation, righteous Rama, his brother Lakshmana, Sugriva and the vanaras went on with glad hearts.
+
+### Explanation
+
+The whole company shares in the homage.
+
+## 4.588
+
+### Meaning
+
+A long way down the road from the hermitage of the Seven they saw Kishkindha, hard to storm under Vali’s protection.
+
+### Explanation
+
+The destination comes into view again.
+
+## 4.589
+
+### Meaning
+
+Then Rama, his younger brother and the vanaras took up their weapons, fierce with rising energy. They had come here again to kill their enemy in the city guarded by the might of Indra’s son.
+
+### Explanation
+
+Indra’s son is Vali. His strength is the city’s defence.
+
+## 4.590
+
+### Meaning
+
+They all hurried to Kishkindha, Vali’s stronghold. Screening themselves behind trees, they took up their positions in the thick forest.
+
+### Explanation
+
+The trees provide cover outside the city.
+
+## 4.591
+
+### Meaning
+
+Broad-necked Sugriva, lover of the woods, cast his eyes all around the forest and worked himself into a great rage.
+
+### Explanation
+
+Sugriva deliberately summons the anger he will need.
+
+## 4.592
+
+### Meaning
+
+Then he gave a terrible roar and called Vali to battle. Surrounded by his followers, he seemed to split the sky with his cries,
+
+### Explanation
+
+The challenge carries beyond the trees into Kishkindha.
+
+## 4.593
+
+### Meaning
+
+thundering like a great cloud heralded by a rush of wind. Radiant as the rising sun, with the stride of a proud lion,
+
+### Explanation
+
+The cloud gives Sugriva his voice, the sun his colour and the lion his gait.
+
+## 4.594
+
+### Meaning
+
+Sugriva looked at Rama, so capable in action, and said, “Thick with a net of vanaras, with archways of burnished gold,
+
+### Explanation
+
+The net suggests the vanaras massed around the city.
+
+## 4.595
+
+### Meaning
+
+“rich in banners and engines of war, here is Kishkindha, Vali’s city. We have arrived. Hero, you once promised to kill Vali.
+
+### Explanation
+
+Sugriva reminds Rama of their agreement at the very gates of the enemy.
+
+## 4.596
+
+### Meaning
+
+“Quickly make that promise bear fruit, as the coming season brings fruit to a vine.” Addressed in this way by Sugriva, righteous Raghava,
+
+### Explanation
+
+The vine around Sugriva’s neck makes the image particularly apt.
+
+## 4.597
+
+### Meaning
+
+the destroyer of enemies, said to Sugriva himself, “You have been given a mark by which I can know you, this vine named for the elephant.
+
+### Explanation
+
+The vine is the gajapushpi chosen before this second expedition.
+
+## 4.598
+
+### Meaning
+
+“Lakshmana pulled it up and put it around your neck. Hero, with the vine clasped to your neck you look even more splendid,
+
+### Explanation
+
+What began as a practical means of identification becomes an ornament.
+
+## 4.599
+
+### Meaning
+
+“like the sun in the sky if the order of things were reversed and he wore a garland of stars. Today, vanara, your fear and your enmity, both sprung from Vali,
+
+### Explanation
+
+The sun appearing among stars would reverse the familiar order of day and night.
+
+## 4.600
+
+### Meaning
+
+“I will end with the release of a single arrow in battle. Sugriva, show me your enemy in a brother’s shape.
+
+### Explanation
+
+Rama promises one shot will put an end to both burdens.
+
+## 4.601
+
+### Meaning
+
+“You will soon see Vali struck down, writhing in the dust of the forest. If he comes within my sight and gets away alive,
+
+### Explanation
+
+Rama sets a condition by which Sugriva may judge him.
+
+## 4.602
+
+### Meaning
+
+“you may hold me at fault then and rebuke me on the spot. Before your very eyes I split seven sal trees with an arrow.
+
+### Explanation
+
+Rama appeals to the proof Sugriva himself requested.
+
+## 4.603
+
+### Meaning
+
+“From that feat you know I have the strength to kill Vali today. I have never spoken an untruth, though long beset by hardship,
+
+### Explanation
+
+His assurance rests on both strength and truthfulness.
+
+## 4.604
+
+### Meaning
+
+“so eager am I for righteousness, and I never will. Put away your fears. I will bring my promise to fruition,
+
+### Explanation
+
+Rama takes up Sugriva’s words about making the promise fruitful.
+
+## 4.605
+
+### Meaning
+
+“as Indra of the hundred sacrifices brings the growing rice in a paddy to fruit with rain. To challenge Vali in his golden necklace,
+
+### Explanation
+
+Rama answers the image of fruit on a vine with grain ripening in a field.
+
+## 4.606
+
+### Meaning
+
+“give that cry, Sugriva, that will bring the vanara rushing out. Flushed with success, boasting of victory, challenged by you, out of the city
+
+### Explanation
+
+Rama counts on Vali’s confidence after the first fight.
+
+## 4.607
+
+### Meaning
+
+“Vali will rush without hesitation, for he loves a fight. Men cannot put up with a taunt from their enemies on the field of battle
+
+### Explanation
+
+Vali’s liking for combat makes a second encounter likely.
+
+## 4.608
+
+### Meaning
+
+“when they know their own strength, especially in the presence of women.” At Rama’s words golden-tawny Sugriva
+
+### Explanation
+
+Rama expects the presence of women to sharpen Vali’s sense of insult.
+
+## 4.609
+
+### Meaning
+
+roared with a savage cry as if to rend the sky. Terrified at that sound, the cows fled, all their lustre gone,
+
+### Explanation
+
+The first effects of the battle call are felt among the animals.
+
+## 4.610
+
+### Meaning
+
+bewildered like women of good families violated by a king’s misconduct. Deer dashed off like horses routed in battle. Birds fell to earth like planets whose store of merit was spent.
+
+### Explanation
+
+The images move from abuse of royal power to defeat in war and loss of a place in heaven.
+
+## 4.611
+
+### Meaning
+
+Then the Sun’s son, confident, his splendour heightened by valour, swiftly raised a shout like thunder from a cloud, like the ocean when the wind tosses its waves.
+
+### Explanation
+
+The lord of rivers is the ocean into which the rivers flow.
+
+## 4.612
+
+### Meaning
+
+Inside the women’s quarters Vali heard that roar of his great-hearted brother Sugriva and could not bear it.
+
+### Explanation
+
+Sugriva’s call reaches Vali where Rama predicted it would sting most.
+
+## 4.613
+
+### Meaning
+
+At the sound of that roar that shook every creature, his exhilaration vanished in an instant and great anger came over him.
+
+### Explanation
+
+The same voice that sent the wild animals running rouses Vali to fight.
+
+## 4.614
+
+### Meaning
+
+As fury took possession of his limbs, golden Vali at once lost his radiance like the sun in eclipse.
+
+### Explanation
+
+Anger darkens the face of the golden king.
+
+## 4.615
+
+### Meaning
+
+Terrible with bared fangs, his eyes like blazing fire in his anger, Vali looked like a pool with lotuses thrust up, stalks and all.
+
+### Explanation
+
+The image sets the fiery eyes alongside the flowers and the fangs alongside the pale stalks.
+
+## 4.616
+
+### Meaning
+
+Hearing that intolerable cry, the vanara rushed out so fast that each footfall seemed to split the earth.
+
+### Explanation
+
+Vali’s feet answer the roar that seemed to split the sky.
+
+## 4.617
+
+### Meaning
+
+But Tara caught him in her arms, showing her love and affection. Frightened and distressed, she spoke these words meant to bring him good in the end.
+
+### Explanation
+
+Tara tries to check his movement before arguing her case.
+
+## 4.618
+
+### Meaning
+
+“Please, my hero, cast off this anger that has come on you like a river in flood, as you throw away a used garland when you get out of bed in the morning.
+
+### Explanation
+
+Tara wants Vali to discard his sudden anger as readily as yesterday’s flowers.
+
+## 4.619
+
+### Meaning
+
+“You can fight him in the morning, vanara. Hero, there is no great host of enemies facing you, nor are you weak.
+
+### Explanation
+
+She sees no military reason why he must hurry.
+
+## 4.620
+
+### Meaning
+
+“For my part I cannot approve of your rushing out so suddenly. Listen and I will tell you why I hold you back.
+
+### Explanation
+
+Tara asks only a hearing before Vali commits himself.
+
+## 4.621
+
+### Meaning
+
+“He came rushing up in anger once before and challenged you to fight. You went out and drove him off. Under your blows he fled headlong.
+
+### Explanation
+
+Vali has already demonstrated which brother is stronger.
+
+## 4.622
+
+### Meaning
+
+“For him to come back here and call you out again after you drove him off and hurt him so badly gives me grounds for suspicion.
+
+### Explanation
+
+It is the very scale of the defeat that makes a second challenge suspicious.
+
+## 4.623
+
+### Meaning
+
+“Such confidence, such resolve in the one who roars, such fury in his call! There must be some very substantial reason for it.
+
+### Explanation
+
+Tara hears a change in Sugriva’s voice and judges that the odds have changed.
+
+## 4.624
+
+### Meaning
+
+“I do not believe Sugriva has come here without help. He has a firm ally on whose support he counts when he roars like that.
+
+### Explanation
+
+She infers an alliance even before naming the ally.
+
+## 4.625
+
+### Meaning
+
+“The vanara is shrewd and intelligent by nature. Sugriva would never make friends with someone whose strength he had not tested.
+
+### Explanation
+
+Her judgment matches the tests of the buffalo’s bones and the sal trees.
+
+## 4.626
+
+### Meaning
+
+“Hero, I heard what Prince Angada said earlier. Now I will tell you what is good for you.
+
+### Explanation
+
+Tara can support her inference with information from the prince.
+
+## 4.627
+
+### Meaning
+
+“Our prince Angada went out to the edge of the forest. He told me the news his scouts had brought him.
+
+### Explanation
+
+Tara traces the report back to the men who gathered it.
+
+## 4.628
+
+### Meaning
+
+“The two sons of Ayodhya’s lord, heroes almost impossible to defeat in battle, born in the line of Ikshvaku, the famous Rama and Lakshmana,
+
+### Explanation
+
+The report names the newcomers and gives their lineage.
+
+## 4.629
+
+### Meaning
+
+“those two formidable men have come there to do Sugriva a service. Your brother’s famous ally in the work of war
+
+### Explanation
+
+Tara singles out one of the two princes for particular attention.
+
+## 4.630
+
+### Meaning
+
+“is Rama, crusher of enemy armies, risen like the fire at the end of an age. He is a sheltering tree for good men, the last resort of those in peril,
+
+### Explanation
+
+Rama can be a consuming fire to enemies and a place of rest for those under his protection.
+
+## 4.631
+
+### Meaning
+
+“a refuge for the afflicted and the very embodiment of fame. Rich in knowledge and discernment, he is devoted to carrying out his father’s command.
+
+### Explanation
+
+His obedience to his father accounts for his presence in the forest.
+
+## 4.632
+
+### Meaning
+
+“He is a great mine of virtues, as the king of mountains is a mine of ores. It would do you no good to cross that great man,
+
+### Explanation
+
+Tara places Rama’s many qualities alongside the treasures of the Himalaya.
+
+## 4.633
+
+### Meaning
+
+“Rama, invincible in war, his power beyond measure. My brave one, I have something to say to you. I have no wish to find fault.
+
+### Explanation
+
+Tara prepares Vali for advice that could wound his pride.
+
+## 4.634
+
+### Meaning
+
+“Hear me and do as I say for your own good. Please consecrate Sugriva as your heir at once.
+
+### Explanation
+
+She proposes a defined place for Sugriva in the government of Kishkindha.
+
+## 4.635
+
+### Meaning
+
+“Hero, my king, do not quarrel with your younger brother. I believe it would serve you well to make friends with Rama
+
+### Explanation
+
+She would turn the strength that threatens Vali into an alliance.
+
+## 4.636
+
+### Meaning
+
+“and restore affection between you and Sugriva, casting this enmity far away. You ought to cherish this vanara, your younger brother.
+
+### Explanation
+
+Kinship carries a duty of care for the elder brother.
+
+## 4.637
+
+### Meaning
+
+“Whether far away there or close at hand, he is still your kinsman. I see no kin on earth to match him.
+
+### Explanation
+
+Exile has made no difference to the brothers’ bond in Tara’s eyes.
+
+## 4.638
+
+### Meaning
+
+“With gifts, honours and other courtesies bring him close again. Let him cast off this feud altogether and stand at your side.
+
+### Explanation
+
+Gifts would give public expression to the reconciliation.
+
+## 4.639
+
+### Meaning
+
+“Broad-necked Sugriva is surely your closest kinsman. Your only course here is to rely on a brother’s affection.
+
+### Explanation
+
+She makes the relationship itself the foundation of her proposal.
+
+## 4.640
+
+### Meaning
+
+“If you wish to please me, if you believe I have your good at heart, please do as I say. I beg this of you out of love.
+
+### Explanation
+
+The queen now appeals to the bond between husband and wife.
+
+## 4.641
+
+### Meaning
+
+“Calm yourself. Listen to what I have said for your good. You must not let anger alone guide you. It is no use fighting the son of Kosala’s king, whose splendour equals Indra’s.”
+
+### Explanation
+
+Tara’s last comparison invokes the very god who fathered Vali.
+
+## 4.642
+
+### Meaning
+
+Tara said all this to Vali for his welfare. But death had him in its grip. At the hour of his destruction her advice gave him no pleasure.
+
+### Explanation
+
+The narrator discloses Vali’s fate before he gives his answer.
+
+## 4.643
+
+### Meaning
+
+As Tara spoke, her face like the moon, Vali rebuked her and said,
+
+### Explanation
+
+The moon is the lord of the stars, a play on Tara’s name, which means star.
+
+## 4.644
+
+### Meaning
+
+“Fair-faced woman, why should I put up with such a furious roar from my brother, especially when he is my enemy?
+
+### Explanation
+
+Where Tara stresses kinship, Vali stresses the quarrel.
+
+## 4.645
+
+### Meaning
+
+“Timid one, for unassailable heroes who never retreat in battle, enduring an insult is worse than death.
+
+### Explanation
+
+He takes even a delay to be submission to an insult.
+
+## 4.646
+
+### Meaning
+
+“I cannot bear the fury of that poor-necked Sugriva roaring for a fight on the battlefield.
+
+### Explanation
+
+Vali twists the name Sugriva, fine-necked, into a taunt.
+
+## 4.647
+
+### Meaning
+
+“You need have no fears for my sake on account of Raghava. He knows what is right and remembers a service. How could he commit a sin?
+
+### Explanation
+
+Vali trusts the very qualities Tara gave as reasons for avoiding a fight.
+
+## 4.648
+
+### Meaning
+
+“Go back with the women. Why follow me any farther? You have shown your love and given me proof of your devotion.
+
+### Explanation
+
+He accepts Tara’s affection while dismissing her warning.
+
+## 4.649
+
+### Meaning
+
+“I will go out to fight Sugriva. Have no fear. I will take away his pride, but he will keep his life.
+
+### Explanation
+
+Vali is confident he can choose how the fight will end.
+
+## 4.650
+
+### Meaning
+
+“I will give him what he wants as he stands there on the battlefield. Battered by trees and blows of my fists, he will go back the way he came.
+
+### Explanation
+
+Vali expects a repetition of the first fight.
+
+## 4.651
+
+### Meaning
+
+“The scoundrel cannot stand up to me when my pride and anger are roused. Tara, you have given me your help and shown your love for me.
+
+### Explanation
+
+He closes his argument with a second acknowledgment of Tara’s concern.
+
+## 4.652
+
+### Meaning
+
+“I charge you by my life, go back with your people. Enough! I will return when I have defeated my brother in battle.”
+
+### Explanation
+
+Vali stakes his final order on the life Tara is trying to save.
+
+## 4.653
+
+### Meaning
+
+Gentle Tara, who spoke so sweetly, embraced Vali. Weeping softly, she walked round him keeping him on her right.
+
+### Explanation
+
+Her parting gesture is one of respect and blessing.
+
+## 4.654
+
+### Meaning
+
+She knew the sacred formulas and pronounced a blessing for his victory. Then she went into the women’s quarters with the other women, dazed with grief.
+
+### Explanation
+
+Tara prays for the success of the venture she tried to prevent.
+
+## 4.655
+
+### Meaning
+
+Once Tara had gone into her own rooms with the women, Vali went out of the city in anger, breathing like a great serpent.
+
+### Explanation
+
+The sound of Vali’s breath replaces Tara’s quiet weeping.
+
+## 4.656
+
+### Meaning
+
+Breathing hard in his fury, Vali moved with tremendous speed, casting his eyes in every direction in his eagerness to see his enemy.
+
+### Explanation
+
+Vali goes looking for the very encounter Tara feared.
+
+## 4.657
+
+### Meaning
+
+Then glorious Vali saw golden-tawny Sugriva, tightly girded, standing firm like a blazing fire.
+
+### Explanation
+
+Sugriva has tucked in his clothing in preparation for combat.
+
+## 4.658
+
+### Meaning
+
+At the sight of Sugriva standing there ready for him, mighty-armed Vali, in a towering rage, bound his own garment tight.
+
+### Explanation
+
+Vali matches his brother’s preparations.
+
+## 4.659
+
+### Meaning
+
+Firmly girded, powerful Vali raised his fist and went straight at Sugriva, ready to fight.
+
+### Explanation
+
+Vali closes the distance with his fist already raised.
+
+## 4.660
+
+### Meaning
+
+Sugriva too clenched his fist, raised it and charged with still greater fury straight at Vali in his golden necklace.
+
+### Explanation
+
+The two brothers mirror each other’s movements.
+
+## 4.661
+
+### Meaning
+
+His eyes copper-red with anger, Vali spoke to Sugriva, that seasoned fighter, as he rushed up at tremendous speed.
+
+### Explanation
+
+The blow is preceded by a threat.
+
+## 4.662
+
+### Meaning
+
+“Here is my great fist clenched tight, fingers pressed firmly together. When I let it fly at you in full force it will carry your life away.”
+
+### Explanation
+
+His threat goes beyond the assurance he gave Tara.
+
+## 4.663
+
+### Meaning
+
+At that Sugriva said angrily to Vali, “And may this fist of mine fall on your head and take your life!”
+
+### Explanation
+
+Sugriva answers the threat in Vali’s own terms.
+
+## 4.664
+
+### Meaning
+
+Furious, he rushed at his brother. Struck by him, he spewed blood like a mountain under pressure.
+
+### Explanation
+
+Neither fighter is named here. The following counterblow with the tree suggests that Sugriva has taken the punch.
+
+## 4.665
+
+### Meaning
+
+Fearlessly Sugriva tore up a sal tree with all his strength and struck Vali across the body like a thunderbolt striking a great mountain.
+
+### Explanation
+
+The brothers turn from their fists to the weapons the forest offers.
+
+## 4.666
+
+### Meaning
+
+Bowed by the tree, reeling under the blow of the sal, Vali was like a ship at sea weighed down by a great load, a whole company of traders aboard.
+
+### Explanation
+
+The overloaded vessel suggests the way Vali pitches under the blow.
+
+## 4.667
+
+### Meaning
+
+Terrible in strength and prowess, swift as Garuda, the fearsome pair fought like moon and sun in the sky.
+
+### Explanation
+
+The celestial comparison gives the brothers’ struggle the scale of a clash in the heavens.
+
+## 4.668
+
+### Meaning
+
+Each killer of enemies watched keenly for an opening in the other’s guard. Then Vali, endowed with strength and valour, began to gain ground.
+
+### Explanation
+
+Even in the rush of combat each is looking for a weak spot.
+
+## 4.669
+
+### Meaning
+
+Sugriva, the mighty son of the Sun, was losing ground. His pride broken by Vali, his strength ebbing, Sugriva
+
+### Explanation
+
+The balance shifts once more in favour of the elder brother.
+
+## 4.670
+
+### Meaning
+
+angrily signalled to Raghava to strike Vali. With trees and their branches, with crags, with nails like the points of thunderbolts,
+
+### Explanation
+
+The wording of the signal is compressed. Sugriva draws Rama’s attention to Vali as the combat continues.
+
+## 4.671
+
+### Meaning
+
+with fists, knees, feet and arms the two fought blow after blow, a terrible battle like that of Vritra and Indra.
+
+### Explanation
+
+The image of Indra’s battle follows the comparison of their claws to his weapon.
+
+## 4.672
+
+### Meaning
+
+Smeared with blood, the two forest-roaming vanaras fought on, threatening each other with great cries like thunderclouds.
+
+### Explanation
+
+The damaged form *śoṇitātkau* appears to describe the fighters marked with blood.
+
+## 4.673
+
+### Meaning
+
+Then Raghava saw Sugriva, lord of the vanaras, weakening and looking round in all directions again and again.
+
+### Explanation
+
+Sugriva keeps looking for help from outside the fight.
+
+## 4.674
+
+### Meaning
+
+Seeing the vanara lord in distress, mighty Rama, the hero, looked to his arrow, intent on killing Vali.
+
+### Explanation
+
+Rama recognises his ally and prepares to act.
+
+## 4.675
+
+### Meaning
+
+He fitted an arrow like a venomous snake to his bow and drew the bow full round like Death turning the wheel of time.
+
+### Explanation
+
+The curve of the drawn bow recalls the wheel that brings every life to its end.
+
+## 4.676
+
+### Meaning
+
+At the crack of the bowstring against his arm guard, the great birds and the beasts fled in terror and confusion as at the end of an age.
+
+### Explanation
+
+The panic among the animals recalls the uproar when Sugriva issued his challenge.
+
+## 4.677
+
+### Meaning
+
+Loosed by Raghava, the great arrow cracked like a thunderbolt, flashed like lightning and struck Vali in the chest.
+
+### Explanation
+
+Sound and light precede the impact.
+
+## 4.678
+
+### Meaning
+
+Struck by it with tremendous force, radiant, powerful Vali, lord of monkeys, fell to the ground
+
+### Explanation
+
+The line gives Vali his full titles even as he falls.
+
+## 4.679
+
+### Meaning
+
+like Indra’s standard shaken down to earth at the full moon in the month of Ashvayuja. Vali’s strength left him. He lost consciousness, his throat choked with tears, his voice sinking to a faint cry of pain.
+
+### Explanation
+
+The king’s fall recalls the lowering of the ceremonial banner of his father Indra.
+
+## 4.680
+
+### Meaning
+
+The best of men had sent forth that blazing, peerless arrow, adorned with gold and silver, a crusher of foes like Death at the end of an age, as Hara sends smoking fire from his mouth.
+
+### Explanation
+
+The account returns to the moment of release and compares Rama to Shiva.
+
+## 4.681
+
+### Meaning
+
+Bathed in streams of blood like an ashoka in full bloom on a mountainside, Indra’s son lay senseless on the battlefield, brought to earth like Indra’s fallen standard.
+
+### Explanation
+
+Red blossoms give way to a second image of the fallen banner.
+
+## 4.682
+
+### Meaning
+
+Struck by Rama’s arrow, Vali, hardened in battle, fell all at once like a tree cut down.
+
+### Explanation
+
+The felling of a tree recalls the proof Rama gave of the power of his bow.
+
+## 4.683
+
+### Meaning
+
+All his limbs stretched on the ground, his ornaments of burnished gold upon him, he fell like the banner of the king of gods when its cords are loosed.
+
+### Explanation
+
+The comparison to Indra’s standard now shows how it comes down.
+
+## 4.684
+
+### Meaning
+
+With the chief of the troops of noble vanaras fallen to the ground, the earth lost its splendour like the sky bereft of the moon.
+
+### Explanation
+
+The damaged *hari ṛṣāṇām* appears to designate the foremost among the vanaras.
+
+## 4.685
+
+### Meaning
+
+Yet even as that great soul lay fallen, neither glory nor life, neither splendour nor valour left his body.
+
+### Explanation
+
+The earth has lost its brightness while Vali still keeps his own.
+
+## 4.686
+
+### Meaning
+
+The fine golden necklace set with jewels that Indra gave him sustained the vanara chief’s life, brilliance and glory.
+
+### Explanation
+
+The ornament that marked Vali in battle has a power of its own.
+
+## 4.687
+
+### Meaning
+
+With that golden necklace the hero, leader of the vanara hosts, looked like a cloud edged with twilight.
+
+### Explanation
+
+The gold traces a line of sunset light along a cloud.
+
+## 4.688
+
+### Meaning
+
+His necklace, his body and the arrow that had pierced his vital spot seemed to divide splendour into three. Even fallen he shone.
+
+### Explanation
+
+The fatal arrow shines alongside Vali’s life-preserving necklace.
+
+## 4.689
+
+### Meaning
+
+That weapon shot from Rama’s bow lit up the hero’s road to heaven and brought him to the highest goal.
+
+### Explanation
+
+The arrow opens a path beyond the battlefield for Vali.
+
+## 4.690
+
+### Meaning
+
+There he lay fallen in battle like a fire with its flame gone out, like Yayati cast down from the world of the gods when his merit was exhausted,
+
+### Explanation
+
+Yayati’s fall supplies an image for the abrupt loss of a lofty station.
+
+## 4.691
+
+### Meaning
+
+like the sun hurled to earth by Time at the end of an age. He was hard to assail as great Indra, hard to withstand as Upendra.
+
+### Explanation
+
+Indra and his younger brother Upendra, Vishnu, furnish the two comparisons of strength.
+
+## 4.692
+
+### Meaning
+
+There was great Indra’s fallen son Vali in his golden necklace, broad of chest, mighty of arm, bright of face, with tawny eyes.
+
+### Explanation
+
+The description draws together the signs by which one might recognise the king.
+
+## 4.693
+
+### Meaning
+
+With Lakshmana following him Rama saw the hero lying there like a fire that had lost its flame and went up to him.
+
+### Explanation
+
+Rama comes into view of the man he shot.
+
+## 4.694
+
+### Meaning
+
+The two mighty brothers Rama and Lakshmana approached the hero with great respect as he slowly raised his eyes.
+
+### Explanation
+
+The brothers acknowledge the fallen fighter’s rank.
+
+## 4.695
+
+### Meaning
+
+Seeing Raghava and mighty Lakshmana, Vali spoke harsh words, respectful in form and concerned with what is right.
+
+### Explanation
+
+The narrator marks the difference between Vali’s manner of address and the substance of his charge.
+
+## 4.696
+
+### Meaning
+
+Struck down on the ground, his strength and life ebbing, his senses failing, he spoke words full of meaning to that proud man, proud of battle.
+
+### Explanation
+
+The repeated word for pride points the accusation at Rama in his capacity as a warrior.
+
+## 4.697
+
+### Meaning
+
+“You are the son of a king, renowned, a delight to look upon. What credit have you gained by killing a man whose back was turned? I was locked in battle and it was you who brought me to my death.
+
+### Explanation
+
+Vali objects first to the position from which Rama attacked him.
+
+## 4.698
+
+### Meaning
+
+“‘Rama is well born, endowed with courage, radiant, faithful to his vows. He knows pity and delights in the good of his subjects.
+
+### Explanation
+
+Vali quotes the public account of Rama’s character.
+
+## 4.699
+
+### Meaning
+
+“‘He feels for others, his energy is immense, he knows the proper occasion and holds firm to his pledges.’ That is the praise all creatures on earth give you.
+
+### Explanation
+
+The list recalls the qualities Tara had reported to Vali.
+
+## 4.700
+
+### Meaning
+
+“Self-control, tranquillity, forbearance, righteousness, fortitude, truth and valour are the virtues of kings, O king, and punishment for those who do wrong.
+
+### Explanation
+
+The last qualification raises the question of what wrong Vali has done.
+
+## 4.701
+
+### Meaning
+
+“It was with those virtues and your noble birth in mind that I faced Sugriva despite Tara’s warning.
+
+### Explanation
+
+The same report that made Tara fear Rama made Vali trust him.
+
+## 4.702
+
+### Meaning
+
+“‘You would never shoot me unawares when I was busy fighting someone else.’ That was what I thought before I saw you.
+
+### Explanation
+
+Rama’s presence had been reported to Vali but the bowman remained out of sight.
+
+## 4.703
+
+### Meaning
+
+“I did not know you for a man who had ruined his own soul, a man who flies the flag of righteousness yet acts unjustly, a man of evil conduct, like a well covered over with grass.
+
+### Explanation
+
+A layer of grass hides the danger underfoot.
+
+## 4.704
+
+### Meaning
+
+“I did not recognise in you a sinner dressed like the good, like a fire hidden from view, wrapped in the false appearance of virtue.
+
+### Explanation
+
+The hidden fire is a second image of danger concealed by an innocent surface.
+
+## 4.705
+
+### Meaning
+
+“When have I done wrong in your territory or your city? I have shown you no disrespect. Why kill me when I have done you no injury?
+
+### Explanation
+
+Vali asks whether Rama can claim either a public or a personal grievance.
+
+## 4.706
+
+### Meaning
+
+“I am a vanara roaming the woods, living always on fruits and roots. I was fighting someone else here. I offered you no battle.
+
+### Explanation
+
+He identifies his way of life and his opponent as separate from Rama’s affairs.
+
+## 4.707
+
+### Meaning
+
+“You are a king’s son, well known and pleasing to the eye. Even the outward sign you wear, O king, appears to accord with righteousness.
+
+### Explanation
+
+Vali returns to the contrast between a religious appearance and a hidden act.
+
+## 4.708
+
+### Meaning
+
+“What man born in a warrior family, learned and free of doubt, would commit a cruel act under cover of the marks of virtue?
+
+### Explanation
+
+Birth and education should have given Rama a clear knowledge of his obligations.
+
+## 4.709
+
+### Meaning
+
+“Rama, born in the line of Raghu, famed as a man of duty, why do you go about in such a fine guise when you are so base?
+
+### Explanation
+
+Vali directly challenges the reputation he had once accepted.
+
+## 4.710
+
+### Meaning
+
+“Conciliation, gifts, forbearance, righteousness, truth, fortitude and valour are the virtues of kings, O king, and so too is punishment for those who do wrong.
+
+### Explanation
+
+Vali repeats his list, this time beginning with two means of settling a dispute.
+
+## 4.711
+
+### Meaning
+
+“We are wild creatures of the forest, Rama, living on roots and fruit. That is our nature. You are a man and lord of men.
+
+### Explanation
+
+Vali questions what a human king has to do with the life of a forest animal.
+
+## 4.712
+
+### Meaning
+
+“Land, gold and beauty give men reasons to subdue others. What is there to tempt you here in the forest or among the fruits I have?
+
+### Explanation
+
+Vali sets his modest possessions beside the usual prizes of conquest.
+
+## 4.713
+
+### Meaning
+
+“Policy and discipline, restraint and favour, each kept in its proper place, make up the conduct of a king. Kings do not act on impulse.
+
+### Explanation
+
+Rulers must know when to punish and when to grant a benefit.
+
+## 4.714
+
+### Meaning
+
+“But you put desire first. Quick to anger, unsteady, you confuse the duties of kings and rely on your bow.
+
+### Explanation
+
+Vali accuses Rama of substituting mastery of a weapon for judgment.
+
+## 4.715
+
+### Meaning
+
+“You show no respect for righteousness, your mind is unsettled even in matters of advantage. Lord of men, as you follow desire your senses drag you along.
+
+### Explanation
+
+Vali names duty, worldly interest and desire, charging that the last has mastered Rama.
+
+## 4.716
+
+### Meaning
+
+“Kakutstha, when you have killed me here with an arrow, though I did nothing wrong, what will you say among good men after such a loathsome act?
+
+### Explanation
+
+Vali imagines Rama having to answer for his shot in public.
+
+## 4.717
+
+### Meaning
+
+“One who kills a king, a Brahmin or a cow, a thief, one who delights in killing living beings, one who denies the next world and a younger brother who marries before his elder all go to hell.
+
+### Explanation
+
+The last term names a breach of precedence between brothers.
+
+## 4.718
+
+### Meaning
+
+“An informer, a miser, a betrayer of a friend and one who lies with his teacher’s wife go to the world of sinners. There is no doubt about it.
+
+### Explanation
+
+Vali includes betrayal of trust among the gravest offences.
+
+## 4.719
+
+### Meaning
+
+“Good men cannot wear my hide. They shun my hair and bones. Men who observe the law as you do may not eat my flesh.
+
+### Explanation
+
+Vali turns to the possible justification that Rama was hunting for useful game.
+
+## 4.720
+
+### Meaning
+
+“Raghava, Brahmins and warriors may eat five of the five-clawed animals, the shalyaka, the shvavid, the monitor lizard, the hare and fifth the tortoise.
+
+### Explanation
+
+The first two names denote spiny animals. The five named here exclude the monkey.
+
+## 4.721
+
+### Meaning
+
+“King, the wise will not touch my hide or bones and they cannot eat my flesh. I too have five claws and you have killed me.
+
+### Explanation
+
+Having five claws alone does not put Vali among the five permitted species.
+
+## 4.722
+
+### Meaning
+
+“All-knowing Tara gave me true and beneficial advice. In my folly I disregarded it and came under the power of Death.
+
+### Explanation
+
+Vali acknowledges the truth of the warning he dismissed.
+
+## 4.723
+
+### Meaning
+
+“With you to protect her, Kakutstha, the earth has no protector, like a virtuous woman with an unrighteous husband.
+
+### Explanation
+
+The second comparison is compressed in the transmitted wording. The husband fails in his duty as protector.
+
+## 4.724
+
+### Meaning
+
+“Deceitful, treacherous, mean, your show of humility a lie! How could a sinner like you be born of great Dasharatha?
+
+### Explanation
+
+Vali invokes Rama’s father as a standard of nobility.
+
+## 4.725
+
+### Meaning
+
+“I have been killed by the elephant Rama, who has snapped the girth of good conduct, trampled the law of the virtuous and shaken off the goad of duty.
+
+### Explanation
+
+Vali imagines moral restraints as the equipment that keeps an elephant under control.
+
+## 4.726
+
+### Meaning
+
+“When you meet good men, what will you say after doing such a wicked, improper thing, condemned by the virtuous?
+
+### Explanation
+
+The question of an answer before the good echoes his earlier challenge.
+
+## 4.727
+
+### Meaning
+
+“This prowess you have displayed against us who stood aloof, Rama, I fail to see it against those who have done you wrong.
+
+### Explanation
+
+The actual offender in Rama’s own quarrel will soon be named.
+
+## 4.728
+
+### Meaning
+
+“Had you fought me where I could see you, prince, today you would be looking upon the god Yama, son of the Sun, slain by my hand.
+
+### Explanation
+
+Vali claims that an open fight would have reversed their fates.
+
+## 4.729
+
+### Meaning
+
+“Hard to approach as I am, you killed me unseen in battle, like a sleeping man struck by a snake when misfortune has him in its grip.
+
+### Explanation
+
+The snake image stresses the victim’s ignorance of the danger.
+
+## 4.730
+
+### Meaning
+
+“You killed me to please Sugriva. Had you urged me first to do this service, I alone would have brought the princess of Mithila back to you in a single day.
+
+### Explanation
+
+The ending *bhaveḥ* sits awkwardly with *aham* and the preceding participle. Vali is the one claiming he could have recovered Sita.
+
+## 4.731
+
+### Meaning
+
+“I would have bound by the neck that wicked rakshasa Ravana who stole your wife and handed him over to you alive on the battlefield.
+
+### Explanation
+
+Vali claims he could have delivered the abductor for Rama himself to punish.
+
+## 4.732
+
+### Meaning
+
+“Even had the princess of Mithila been hidden in the waters of the sea or in the underworld, at your command I would have brought her back like a white she-mule.
+
+### Explanation
+
+The verse gives no further account of the white she-mule in the comparison.
+
+## 4.733
+
+### Meaning
+
+“It is right that Sugriva should gain the kingdom when I have gone to heaven. It is wrong that you should have killed me unjustly in battle.
+
+### Explanation
+
+He distinguishes Sugriva’s succession from the means by which it comes about.
+
+## 4.734
+
+### Meaning
+
+“Granted, Time appoints such a fate for the world. If you have a fitting answer, please consider it well.”
+
+### Explanation
+
+Vali can concede the power of fate while still demanding an account of Rama’s choice.
+
+## 4.735
+
+### Meaning
+
+Having spoken, his mouth dry, in torment from the arrow’s blow, the great-souled son of the vanara king looked at Rama, radiant as the sun, and fell silent.
+
+### Explanation
+
+The pause gives Rama the opportunity for the answer Vali has demanded.
+
+## 4.736
+
+### Meaning
+
+So Vali, struck down and faint, addressed Rama in words at once respectful and harsh, words of counsel concerned with duty and practical good.
+
+### Explanation
+
+The opening recalls the two sides of Vali’s speech, the courtesy of his address and the severity of his charge.
+
+## 4.737
+
+### Meaning
+
+The foremost of vanaras had finished speaking. He was like a sun without brightness, a cloud emptied of water, a fire gone quiet.
+
+### Explanation
+
+The three images register the failing force of the speaker.
+
+## 4.738
+
+### Meaning
+
+Then Rama, so reproached, gave his answer to Vali, unrivalled lord of vanaras, endowed with the virtues of duty and statecraft.
+
+### Explanation
+
+The narrator grants Vali knowledge of the very matters Rama is about to dispute.
+
+## 4.739
+
+### Meaning
+
+“How can you reproach me here today in childish ignorance of duty, gain, desire and even the conventions of the world?
+
+### Explanation
+
+Rama opens by challenging Vali’s understanding of the three aims of life.
+
+## 4.740
+
+### Meaning
+
+“My good fellow, in the impetuous way of vanaras you want to lecture me here without consulting wise elders acknowledged as teachers.
+
+### Explanation
+
+Rama calls for the judgment of recognised authorities on conduct.
+
+## 4.741
+
+### Meaning
+
+“This earth with its mountains, forests and groves belongs to the Ikshvakus. The right to punish or favour beasts, birds and men belongs to them too.
+
+### Explanation
+
+Rama begins with a claim to jurisdiction over forest life as well as human communities.
+
+## 4.742
+
+### Meaning
+
+“Righteous Bharata rules it, truthful and upright. He knows the true nature of duty, desire and gain and devotes himself to punishment and reward.
+
+### Explanation
+
+Rama names Bharata as the present bearer of that authority.
+
+## 4.743
+
+### Meaning
+
+“Policy and discipline are both firmly established in him, as are truth and valour, as you can see. That king knows the proper place and time.
+
+### Explanation
+
+Rama ascribes to Bharata the qualities Vali demanded of a king.
+
+## 4.744
+
+### Meaning
+
+“Charged by him with the work of righteousness, we and other rulers travel the whole earth seeking to keep righteousness alive.
+
+### Explanation
+
+Rama presents his own actions as carried out under a commission.
+
+## 4.745
+
+### Meaning
+
+“While Bharata, that tiger among kings so devoted to duty, protects the whole earth, who would dare to act against what is right?
+
+### Explanation
+
+The question sets up the charge that Vali has done just that.
+
+## 4.746
+
+### Meaning
+
+“Steadfast in our own highest duty, we put Bharata’s command first and punish according to law whoever strays from the path.
+
+### Explanation
+
+Rama links the king’s order to the independent obligations of a warrior.
+
+## 4.747
+
+### Meaning
+
+“But your duty is sullied, your conduct reprehensible. You have given desire the mastery and abandoned the path of kings.
+
+### Explanation
+
+The charge of being led by desire turns back on Vali.
+
+## 4.748
+
+### Meaning
+
+“One’s elder brother, one’s father and the man who gives one knowledge, these three, when they follow the path of righteousness, are to be known as fathers.
+
+### Explanation
+
+Rama first defines the obligations attached to seniority in a family or a school.
+
+## 4.749
+
+### Meaning
+
+“A younger brother, one’s own son and a pupil distinguished by virtue, these three are to be regarded as sons. Duty itself requires it.
+
+### Explanation
+
+By this reckoning Sugriva has the standing of a son in relation to Vali.
+
+## 4.750
+
+### Meaning
+
+“Vanara, the duty of good men is subtle, exceedingly hard to know. The self dwelling in the heart of every being knows good and evil.
+
+### Explanation
+
+Rama invokes an inward witness to conduct along with the authority of teachers.
+
+## 4.751
+
+### Meaning
+
+“Fickle yourself, taking counsel with fickle vanaras who have no mastery of themselves, what can you see? You are like a man blind from birth consulting others born blind.
+
+### Explanation
+
+Rama denies that Vali’s counsellors could guide him on this question.
+
+## 4.752
+
+### Meaning
+
+“I will make my meaning plain to you. You have no right to condemn me out of sheer anger.
+
+### Explanation
+
+Rama turns from the general rule to the particular offence.
+
+## 4.753
+
+### Meaning
+
+“Look then at the reason I struck you down. You abandoned the eternal law and took your brother’s wife to your bed.
+
+### Explanation
+
+For Rama the decisive wrong lies in Vali’s treatment of Sugriva’s wife.
+
+## 4.754
+
+### Meaning
+
+“While the great Sugriva here is still alive, you wicked man, you have gratified your lust with Ruma, who stands to you as a daughter-in-law.
+
+### Explanation
+
+Treating a younger brother as a son makes his wife a daughter-in-law under the rule just stated.
+
+## 4.755
+
+### Meaning
+
+“Vanara, you transgressed the law and followed lust. For this violation of your brother’s wife you have received this punishment.
+
+### Explanation
+
+Rama specifies the act for which he claims to have punished Vali.
+
+## 4.756
+
+### Meaning
+
+“Chief of vanara troops, I see no way except punishment to restrain one who defies society and departs from its norms of conduct.
+
+### Explanation
+
+Rama rules out the gentler measures Vali had urged.
+
+## 4.757
+
+### Meaning
+
+“I cannot tolerate your sin. I am a Kshatriya born into a noble house. A man who out of lust approaches his own sister or the wife of his younger brother
+
+### Explanation
+
+Rama cites a rule that puts these two relations in the same forbidden category.
+
+## 4.758
+
+### Meaning
+
+“for intercourse is, by tradition, to be punished with death. Bharata is guardian of the earth and we act under his orders.
+
+### Explanation
+
+The prescribed penalty answers the question of why the punishment took a lethal form.
+
+## 4.759
+
+### Meaning
+
+“You have overstepped the law. How could a grave breach of duty be overlooked? Wise Bharata governs according to righteousness
+
+### Explanation
+
+The next verse completes the statement about Bharata’s rule.
+
+## 4.760
+
+### Meaning
+
+“and is resolved to restrain those ruled by desire. Lord of vanaras, we take Bharata’s order as law and stand ready to restrain men like you who break the bounds of conduct.
+
+### Explanation
+
+Rama identifies Vali as one of those to whom Bharata’s mandate applies.
+
+## 4.761
+
+### Meaning
+
+“Besides, my friendship with Sugriva is like my bond with Lakshmana. Wife and kingdom are at stake and he is doing me a great service.
+
+### Explanation
+
+The alliance joins Sugriva’s recovery of his kingdom to Rama’s search for Sita.
+
+## 4.762
+
+### Meaning
+
+“I made a promise then in the presence of the vanaras. How can someone like me disregard a promise?
+
+### Explanation
+
+The witnessed pledge gives Rama a further personal obligation.
+
+## 4.763
+
+### Meaning
+
+“For all these weighty reasons consistent with duty, please acknowledge that the punishment you received was fitting.
+
+### Explanation
+
+Rama asks Vali to recognise the force of his reasons together.
+
+## 4.764
+
+### Meaning
+
+“Your punishment must be seen as righteous in every respect. One who keeps duty in view must help a friend.
+
+### Explanation
+
+He includes aid to an ally among the requirements of duty.
+
+## 4.765
+
+### Meaning
+
+“You too could do the same by following duty. Two verses in praise of good conduct are handed down as sung by Manu, accepted by those skilled in the law. I acted accordingly.
+
+### Explanation
+
+The next two verses give Rama’s quotation of Manu on punishment.
+
+## 4.766
+
+### Meaning
+
+“‘When men commit sins and kings inflict punishment upon them, they go stainless to heaven like the good who have done virtuous deeds.
+
+### Explanation
+
+In the first verse punishment removes the stain of the offender’s act.
+
+## 4.767
+
+### Meaning
+
+“‘Whether punished or released, a thief is freed from sin. But a king who fails to punish takes on the guilt of that sin.’
+
+### Explanation
+
+The second verse shifts attention from the thief’s release to the king’s liability.
+
+## 4.768
+
+### Meaning
+
+“My noble forebear Mandhatri sought a terrible penalty when an ascetic committed a sin as you have done.
+
+### Explanation
+
+The wording leaves the details of the ascetic’s offence and the intended *vyasana*, calamity or severe penalty, unstated.
+
+## 4.769
+
+### Meaning
+
+“Other rulers of the earth too have sinned through carelessness. They perform penance and by it the stain subsides.
+
+### Explanation
+
+Even kings have to remove the effects of their own wrongdoing.
+
+## 4.770
+
+### Meaning
+
+“So enough of grief, tiger among vanaras. Your death has been ordained in accordance with law. We have no liberty to do as we please.
+
+### Explanation
+
+Rama says he too is constrained by the duty he has described.
+
+## 4.771
+
+### Meaning
+
+“Hear one further reason, chief of vanaras. Once you have heard this weighty consideration, hero, you should feel no anger.
+
+### Explanation
+
+Rama turns from the reason for the killing to the manner of the shot.
+
+## 4.772
+
+### Meaning
+
+“I feel no remorse over it, chief of vanaras, and no anger. With nets, snares and traps of various kinds men
+
+### Explanation
+
+The new argument draws on the practice of hunting.
+
+## 4.773
+
+### Meaning
+
+“take vast numbers of wild creatures, whether the men are hidden or in plain sight. Whether the animals are running away, terrified, unsuspecting or standing quite still,
+
+### Explanation
+
+The hunter’s concealment is the point that answers Vali’s demand for an open fight.
+
+## 4.774
+
+### Meaning
+
+“alert or off their guard, men who eat meat shoot them down in great numbers even when they turn away. There is no fault in this.
+
+### Explanation
+
+Rama explicitly includes shooting quarry from behind.
+
+## 4.775
+
+### Meaning
+
+“Even royal sages expert in duty go hunting here. That is why I shot you with my arrow in battle, vanara, whether you fought back or not. You are a wild beast of the branches.
+
+### Explanation
+
+Rama applies the hunting argument to Vali through the name *śākhāmṛga*, a tree-dwelling animal.
+
+## 4.776
+
+### Meaning
+
+“Best of vanaras, kings confer righteousness, so hard to attain, life and good fortune. There is no doubt about it.
+
+### Explanation
+
+The argument returns to the status of kings.
+
+## 4.777
+
+### Meaning
+
+“One must never harm them, abuse them, reproach them or say anything displeasing to them. They are gods walking the earth in human form.
+
+### Explanation
+
+Rama’s claim for the dignity of kings extends to the words used in addressing them.
+
+## 4.778
+
+### Meaning
+
+“But knowing nothing of duty and giving yourself up entirely to anger, you denounce me as I stand by the law of my fathers and grandfathers.”
+
+### Explanation
+
+Rama closes by invoking the practice of his own royal house.
+
+## 4.779
+
+### Meaning
+
+At these words of Rama, Vali, though in great pain, became certain of the law and saw no fault in Raghava.
+
+### Explanation
+
+The narrator reports a change in Vali’s judgment of the shot.
+
+## 4.780
+
+### Meaning
+
+Then the lord of vanaras joined his palms and answered Rama, “Best of men, it is exactly as you say. There is no doubt about it.
+
+### Explanation
+
+Vali begins his reply with words of assent.
+
+## 4.781
+
+### Meaning
+
+“How could a lesser man answer back to one so far above him? As for the improper, hurtful words I spoke earlier in my heedlessness,
+
+### Explanation
+
+His earlier demand for a defence gives way to a request for pardon.
+
+## 4.782
+
+### Meaning
+
+“you must not hold them against me, Raghava. You know the truth of what you see and delight in your subjects’ welfare. In determining cause and effect your understanding is clear and unfailing.
+
+### Explanation
+
+Vali acknowledges Rama’s ability to judge the circumstances of the act.
+
+## 4.783
+
+### Meaning
+
+“You who know duty, protect me too with words that accord with it, now that I understand how I have strayed from duty and transgressed what I should have honoured.”
+
+### Explanation
+
+The wording around *avagatam* and *vyatikrānta* is difficult. Vali seeks protection even after his transgression.
+
+## 4.784
+
+### Meaning
+
+His throat choked with tears, Vali looked up at Rama and spoke slowly in a cry of pain, like an elephant trapped in the mud.
+
+### Explanation
+
+A great animal unable to free itself gives the image of Vali’s helplessness.
+
+## 4.785
+
+### Meaning
+
+“I grieve neither for myself nor for Tara nor even for my kinsmen as I grieve for my son, so fine in every quality, Angada of the golden armlets.
+
+### Explanation
+
+The Sanskrit plays on Angada’s name and the word *aṅgada*, armlet.
+
+## 4.786
+
+### Meaning
+
+“Cherished from childhood, he will pine away in misery when he no longer sees me, like a pond whose water has been drunk dry.
+
+### Explanation
+
+The drying pond evokes the slow wasting of a child bereft of his father.
+
+## 4.787
+
+### Meaning
+
+“He is still a boy, his judgment unformed, my dear and only son. Rama, you must protect the mighty son of Tara.
+
+### Explanation
+
+Angada’s physical strength does not make him ready to stand alone.
+
+## 4.788
+
+### Meaning
+
+“Give your best thought to both Sugriva and Angada. You are their protector and the one who disciplines them, firm in the rules of what may and may not be done.
+
+### Explanation
+
+Vali entrusts both uncle and nephew to Rama’s judgment.
+
+## 4.789
+
+### Meaning
+
+“Lord of men, think of Sugriva and Angada, O king, with the same regard you have for Bharata and Lakshmana.
+
+### Explanation
+
+Vali asks that Rama extend his brotherly care to the new royal household.
+
+## 4.790
+
+### Meaning
+
+“See to it that Sugriva does not treat poor Tara with contempt for a fault laid at her door through my own wrongdoing.
+
+### Explanation
+
+Tara had urged Vali to make peace with Sugriva before the fight.
+
+## 4.791
+
+### Meaning
+
+“Favoured by you, under your authority and attentive to your wishes, a man can look after a kingdom.
+
+### Explanation
+
+Vali envisages Sugriva’s rule under Rama’s guidance.
+
+## 4.792
+
+### Meaning
+
+“He can win heaven and govern the earth. Though Tara tried to stop me, I looked for death at your hands
+
+### Explanation
+
+Vali now describes his going to battle in light of the death it has brought him.
+
+## 4.793
+
+### Meaning
+
+“and went to single combat with my brother Sugriva.” Having said this to Rama, the vanara, lord of his people, fell silent.
+
+### Explanation
+
+The forms at the end of Vali’s statement are uneven. The duel is the one he entered against Tara’s advice.
+
+## 4.794
+
+### Meaning
+
+Rama comforted Vali, who now saw clearly, with words approved by the good and full of the true import of duty.
+
+### Explanation
+
+Rama first answers the fears Vali has for himself and his family.
+
+## 4.795
+
+### Meaning
+
+“Vanara, you need not torment yourself over this. Best of vanaras, have no concern for us or even for yourself. We have resolved what is right, especially where you are concerned.
+
+### Explanation
+
+Rama assures Vali of a considered decision about his case.
+
+## 4.796
+
+### Meaning
+
+“He who imposes a penalty on one who deserves it and the offender who undergoes it both achieve the purpose for which the act is done. Neither comes to grief.
+
+### Explanation
+
+Rama says a just penalty benefits the one who inflicts it and the one who suffers it.
+
+## 4.797
+
+### Meaning
+
+“By undergoing this punishment you are free from stain. Along the path marked out by duty you have returned to your own righteous nature.
+
+### Explanation
+
+Rama applies the teaching he attributed to Manu directly to Vali.
+
+## 4.798
+
+### Meaning
+
+“Cast out the sorrow, bewilderment and fear lodged in your heart. Foremost of vanaras, you cannot overstep what is ordained.
+
+### Explanation
+
+Rama asks him to release the emotions still binding him to the outcome.
+
+## 4.799
+
+### Meaning
+
+“As Angada always behaves towards you, lord of vanaras, so Sugriva behaves towards me too. Have no doubt of it.”
+
+### Explanation
+
+The transmitted wording compares Angada’s conduct towards Vali with Sugriva’s towards Rama. Vali had asked Rama to secure Angada’s future.
+
+## 4.800
+
+### Meaning
+
+The vanara heard the gentle, composed words of great Rama, who walks the path of duty and crushes his enemies in battle, and gave a fitting reply.
+
+### Explanation
+
+Rama’s gentleness in speech stands beside his power in war.
+
+## 4.801
+
+### Meaning
+
+“Lord, in the agony of the arrow, out of my senses and ignorant of the truth, I maligned you. Equal of great Indra, terrible in valour, lord of men, I beg you to be gracious and forgive me this.”
+
+### Explanation
+
+Vali ends by asking pardon for the accusation with which he began.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–9. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–18. The English translation follows the Devanagari text in this reader.

@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Kishkindha Kanda, Sugriva’s Alliance with Rama and the Coming of the Rains"
-excerpt: "Rama helps Sugriva regain his kingdom. As Sugriva returns to Kishkindha, the rains come and Rama waits in a mountain cave for the search for Sita to begin."
+title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Alliance with Sugriva and the End of the Rains"
+excerpt: "Rama restores Sugriva to his throne. When autumn comes and there is still no word of the search for Sita, he sends Lakshmana to Kishkindha."
 scriptureChapterFor: valmiki-ramayana
 chapter: 4
-publishedThroughVerse: 1187
+publishedThroughVerse: 1355
 tags: [Scriptures, Ramayana, Valmiki, Kishkindha Kanda]
 textSourceHash: cbdcb3269109b4e11660dddce70c1adc5348056fe6f823e93629f2a9f5313c9f
 ---
@@ -20,7 +20,9 @@ As the vanaras flee, Tara takes Angada out to the battlefield. They find Vali on
 
 Vali calls Sugriva to his side. He gives his brother the golden necklace and asks him to look after Angada. Tara mourns, Sugriva regrets the price of victory, and the vanaras carry their king to the river for his funeral. [1]
 
-Sugriva is crowned in Kishkindha and names Angada his heir. Rama and Lakshmana shelter in a mountain cave. As the rains fill the streams and the cries of peacocks sound over the hills, Rama wonders how Sita is enduring the season alone. This translation covers Kishkindha Kanda 4.1.1–4.28.66, entries 4.1–4.1187 in this reader. [1]
+Sugriva is crowned in Kishkindha and names Angada his heir. Rama and Lakshmana shelter in a mountain cave. As the rains fill the streams and the cries of peacocks sound over the hills, Rama wonders how Sita is enduring the season alone. [1]
+
+The rains end. Hanuman reminds Sugriva of his promise and the king sends for his forces. On the mountain, Rama still waits for word. He sends Lakshmana to confront Sugriva. This translation covers Kishkindha Kanda 4.1.1–4.31.51, entries 4.1–4.1355 in this reader. [1]
 
 ## 4.1
 
@@ -11892,6 +11894,1686 @@ Lakshmana’s reply also echoes the close of the preceding sarga.
 
 Lakshmana again asks Rama to hold to his purpose through the rains.
 
+## 4.1188
+
+### Meaning
+
+Hanuman looked at the clear sky. The lightning and storm clouds were gone. It rang with the cries of thronging cranes and wore a coating of lovely moonlight.
+
+### Explanation
+
+The subject of the long opening sentence is named at 4.1196. The sky tells Hanuman that the time for action has come.
+
+## 4.1189
+
+### Meaning
+
+He looked too at Sugriva, prosperous now, slack in attending to duty and the business of the kingdom, his mind bent entirely on the way of the wicked.
+
+### Explanation
+
+Hanuman sees a growing distance between the king’s prosperity and his conduct.
+
+## 4.1190
+
+### Meaning
+
+His work was over, his purpose achieved. Always engrossed in pleasure, he had obtained everything his heart desired,
+
+### Explanation
+
+Hanuman surveys what Sugriva has gained through the alliance before turning to what he owes.
+
+## 4.1191
+
+### Meaning
+
+his own beloved wife and Tara too, whom he longed for. His desires fulfilled and his troubles gone, he amused himself night and day.
+
+### Explanation
+
+His own wife is Ruma. Tara was Vali’s queen.
+
+## 4.1192
+
+### Meaning
+
+He played like the king of the gods among hosts of gandharvas and apsarases. He had left his affairs to his ministers and paid no attention to the ministers themselves.
+
+### Explanation
+
+The king has handed over his responsibilities without watching how they are discharged.
+
+## 4.1193
+
+### Meaning
+
+With all uncertainty over the kingdom cut away, Sugriva seemed to live at the bidding of desire. Hanuman had made up his mind. He knew the heart of the matter and how duty varies with the time.
+
+### Explanation
+
+The king’s single concern with pleasure calls for a minister who knows the right moment to speak.
+
+## 4.1194
+
+### Meaning
+
+The Wind’s son, skilled in speech, won over the lord of the vanaras, himself a judge of good counsel, with sweet, well-reasoned words that delighted the heart.
+
+### Explanation
+
+Hanuman makes it easy for the king to hear a hard truth.
+
+## 4.1195
+
+### Meaning
+
+His counsel was helpful, true and wholesome. It combined conciliation with duty and sound policy, carried the warmth of friendship and drew conviction from trust.
+
+### Explanation
+
+Truth and affection both enter into Hanuman’s approach to the king.
+
+## 4.1196
+
+### Meaning
+
+Hanuman approached the lord of the vanaras and said, “You have gained a kingdom and fame. You have increased the glory of your house.
+
+### Explanation
+
+The speech begins with an acknowledgment of what the king has achieved.
+
+## 4.1197
+
+### Meaning
+
+“It remains to hold your friends close. You must do that. For a man who knows when to act and always treats his friends well,
+
+### Explanation
+
+Hanuman puts the retention of friends among the duties of kingship.
+
+## 4.1198
+
+### Meaning
+
+his kingdom, his fame and his power all grow. Lord of the earth, a man whose treasury, army, friends and own strength are all in balance enjoys a great kingdom.
+
+### Explanation
+
+The strength of a king’s friendships counts alongside the wealth and force at his disposal.
+
+## 4.1199
+
+### Meaning
+
+“You are a man of good conduct, set on a safe path. Attend properly then to your friend’s business, whose course has already been settled.
+
+### Explanation
+
+Sugriva and Rama have already agreed on what is to be done when the rains end.
+
+## 4.1200
+
+### Meaning
+
+“A man who in his haste and excitement over other business fails to put it all aside to act for his friend finds himself hemmed in by misfortune.
+
+### Explanation
+
+Hanuman warns that urgent business elsewhere can cost a king a needed friend.
+
+## 4.1201
+
+### Meaning
+
+“If a man sets about his friend’s business when the time for it is past, even great achievements will not count as service to that friend.
+
+### Explanation
+
+The value of aid depends on when it reaches the person who needs it.
+
+## 4.1202
+
+### Meaning
+
+“Subduer of enemies, this service we owe our friend is overdue. Let us undertake the search for Vaidehi on Raghava’s behalf.
+
+### Explanation
+
+Hanuman names the neglected task after making his point about the timing of help.
+
+## 4.1203
+
+### Meaning
+
+“He knows the time and is himself impatient. Yet that wise man does not tell you it has passed, king, out of deference to you.
+
+### Explanation
+
+Rama’s silence leaves it to Sugriva to remember his promise.
+
+## 4.1204
+
+### Meaning
+
+“Raghava is the reason your house flourishes and a kinsman for years to come. His power is beyond measure and he himself has no equal in good qualities.
+
+### Explanation
+
+Hanuman treats an ally whose help has restored the dynasty as a lasting member of the family.
+
+## 4.1205
+
+### Meaning
+
+“Do his work for him. He did yours first. Lord of the vanaras, you must give the leading vanaras their orders.
+
+### Explanation
+
+The next step lies within the king’s immediate power.
+
+## 4.1206
+
+### Meaning
+
+“Until he has to urge you, the time need not be counted as lost. If he must prod you to do the work, the proper time for it will have passed.
+
+### Explanation
+
+Although the agreed date has gone by, Hanuman gives Sugriva a chance to act before Rama asks.
+
+## 4.1207
+
+### Meaning
+
+“Lord of the vanaras, you would do a service even for someone who had done nothing for you. How much more for the man who helped you by giving you the kingdom and killing your enemy!
+
+### Explanation
+
+The two services are Sugriva’s restoration and Vali’s death.
+
+## 4.1208
+
+### Meaning
+
+“Lord of the vanara and bear hosts, you are powerful and exceptionally brave. Why hesitate to give an order that will please Dasharatha’s son?
+
+### Explanation
+
+Hanuman brings the bear companies as well as the vanaras within the scope of the command.
+
+## 4.1209
+
+### Meaning
+
+“Dasharatha’s son could certainly bring gods, asuras and great serpents under his control with his arrows. He is waiting for you to keep your promise.
+
+### Explanation
+
+The pledge itself gives Rama a reason to wait for assistance.
+
+## 4.1210
+
+### Meaning
+
+“He did you a great kindness without a thought of losing his life. Let us search for his Vaidehi on earth and in the sky as well.
+
+### Explanation
+
+Hanuman answers Rama’s willingness to risk his life with an offer to search far and wide.
+
+## 4.1211
+
+### Meaning
+
+“Neither gods nor gandharvas, neither asuras nor companies of Maruts nor yakshas could put fear into him. What could rakshasas do?
+
+### Explanation
+
+The list ends by measuring the danger from Ravana’s kind against powers Rama could face without fear.
+
+## 4.1212
+
+### Meaning
+
+“Then, lord of the tawny vanaras, serve Rama with all your heart. He has such power and he was the first to do you a kindness.
+
+### Explanation
+
+Hanuman appeals to both respect for Rama’s power and gratitude for his action.
+
+## 4.1213
+
+### Meaning
+
+“Once you give the order, lord of the vanaras, nothing can bar the way of any of us below ground, on earth, in water or high in the sky.
+
+### Explanation
+
+The promise to search extends even to hidden places underground.
+
+## 4.1214
+
+### Meaning
+
+“Give the order then. Who is to undertake what for you, and from where? You have tens of millions of irresistible vanaras at your command, blameless king.”
+
+### Explanation
+
+Hanuman asks for assignments and starting points for the search parties.
+
+## 4.1215
+
+### Meaning
+
+Hearing his well-considered words at the right moment, high-spirited Sugriva made an excellent decision.
+
+### Explanation
+
+The king responds to the minister’s concern about time by acting on his advice.
+
+## 4.1216
+
+### Meaning
+
+The very wise king gave Nila, ever ready for action, orders to gather all the troops from every direction.
+
+### Explanation
+
+Nila takes charge of the general muster.
+
+## 4.1217
+
+### Meaning
+
+“See to it that my entire army, the troop leaders from every quarter and the foremost divisions assemble without delay.
+
+### Explanation
+
+The summons includes the commanders and the troops under them.
+
+## 4.1218
+
+### Meaning
+
+“Let the swift, determined leapers who guard the borders make haste at my command and bring them in quickly. Then inspect the army yourself.
+
+### Explanation
+
+Those posted farthest out are to bring in the companies for Nila’s inspection.
+
+## 4.1219
+
+### Meaning
+
+“Any vanara who gets here after fifteen nights shall pay with his life. There is to be no debate about it.
+
+### Explanation
+
+The interval is counted as three times five nights.
+
+## 4.1220
+
+### Meaning
+
+“Let Angada go to the elder vanaras. You are to see to my command without fail.” Having made these arrangements, the valiant lord of the leading vanaras entered his house.
+
+### Explanation
+
+Angada has a separate duty to the elders while Nila gathers the army.
+
+## 4.1221
+
+### Meaning
+
+Sugriva had gone into the cavern and the sky was clear of clouds. Rama, who had waited through the rainy season, was sorely pressed by longing and grief.
+
+### Explanation
+
+Rama has yet to hear of the orders Sugriva has given.
+
+## 4.1222
+
+### Meaning
+
+He saw the pale sky and the clear disc of the moon. He saw the autumn night anointed with moonlight.
+
+### Explanation
+
+The light that told Hanuman the time for action had come now falls on Rama.
+
+## 4.1223
+
+### Meaning
+
+He saw Sugriva living for pleasure, Janaka’s daughter still lost and the appointed time gone by. In extreme distress he fainted.
+
+### Explanation
+
+The passing of the season has brought Rama no news of Sita.
+
+## 4.1224
+
+### Meaning
+
+After a moment the wise king Raghava came to his senses and turned his thoughts to Vaidehi, who was always in his heart.
+
+### Explanation
+
+Rama’s first thought as he revives is of Sita.
+
+## 4.1225
+
+### Meaning
+
+At the sight of the spotless sky, free of lightning and cloud and ringing with the calls of cranes, he lamented in a voice full of pain.
+
+### Explanation
+
+The birdsong prompts Rama to remember Sita’s voice.
+
+## 4.1226
+
+### Meaning
+
+Seated on a mountaintop gleaming with veins of gold, he looked at the autumn sky and went in thought to his beloved.
+
+### Explanation
+
+Rama can reach Sita in his mind even while he has no idea where she is.
+
+## 4.1227
+
+### Meaning
+
+“At the hermitage, my young love delighted in the echoing calls of the cranes and her own voice rang like theirs. What joy can she have today?
+
+### Explanation
+
+The repeated words for the cry of a crane join the sounds of the hermitage to Sita’s voice.
+
+## 4.1228
+
+### Meaning
+
+“When she sees the asana trees in bloom, bright as pure gold, how can my young love enjoy seeing them when she cannot see me?
+
+### Explanation
+
+Rama sets one sight available to Sita against the sight she is denied.
+
+## 4.1229
+
+### Meaning
+
+“She of the sweet voice, lovely in every limb, used to wake to the call of the wild geese. What joy can she have today?
+
+### Explanation
+
+The question he asked about the cranes returns as he remembers the sounds of morning.
+
+## 4.1230
+
+### Meaning
+
+“How will she fare, her eyes broad as white lotuses, when she hears the call of the ruddy sheldrakes that go about in pairs?
+
+### Explanation
+
+The birds have the companionship the separated pair lack.
+
+## 4.1231
+
+### Meaning
+
+“Without her, my fawn-eyed love, I find no joy now wandering by lakes, rivers and wells, through groves and forests.
+
+### Explanation
+
+Rama can answer his question about Sita’s pleasure only by describing his own loss of it.
+
+## 4.1232
+
+### Meaning
+
+“She is so tender and so far from me. Can it be that longing, fed without respite by the beauties of autumn, torments my lovely one beyond measure?”
+
+### Explanation
+
+Rama fears that every charm of the season adds to Sita’s pain.
+
+## 4.1233
+
+### Meaning
+
+Thus and more the king’s son, best of men, cried out like the saranga bird calling on the king of the gods for water.
+
+### Explanation
+
+The call of a bird asking Indra for rain conveys the urgency of Rama’s longing.
+
+## 4.1234
+
+### Meaning
+
+Then graceful Lakshmana returned from ranging over the lovely mountain slopes in search of fruit and saw his elder brother.
+
+### Explanation
+
+Lakshmana has been away gathering food during Rama’s lament.
+
+## 4.1235
+
+### Meaning
+
+Sumitra’s strong-minded son saw Rama alone in that lonely place, beside himself with unbearable anxiety. Deeply distressed by his brother’s despondency, he hurried up and spoke to him.
+
+### Explanation
+
+Rama’s condition moves Lakshmana to speak at once.
+
+## 4.1236
+
+### Meaning
+
+“Noble brother, what good is there in falling under the sway of desire? What good in letting your own manhood suffer defeat? Shame is undermining your concentration. What is gained here by abandoning effort?
+
+### Explanation
+
+Lakshmana appeals to Rama’s sense of his own power to act.
+
+## 4.1237
+
+### Meaning
+
+“Apply yourself to action. Recover your peace of mind and seize the time that suits a concentrated effort. Lord of the line of Manu, with you to protect her, Janaki is no easy prize for another. Can anyone approach a blazing crest of fire without being burned, hero worthy of the best?”
+
+### Explanation
+
+The opening lists action, composure and timing without an explicit verb. They are taken as things Lakshmana urges Rama to attend to.
+
+## 4.1238
+
+### Meaning
+
+Rama answered unconquerable Lakshmana, bearer of auspicious marks, in words natural to him, kindly, wholesome and prudent, combining gentle persuasion with duty and practical wisdom.
+
+### Explanation
+
+The play on Lakshmana’s name draws attention to his auspicious marks, *lakshana*.
+
+## 4.1239
+
+### Meaning
+
+“We must certainly look to the task and follow the course of action it calls for. But, prince, there is no need to worry about the result when strength has grown irresistible.”
+
+### Explanation
+
+Rama accepts the need to plan while expressing confidence in the power available to carry out the plan.
+
+## 4.1240
+
+### Meaning
+
+Then, thinking of the princess of Mithila with eyes like lotus petals, Rama spoke to Lakshmana, his mouth dry.
+
+### Explanation
+
+The brief answer gives way to Rama’s thoughts of Sita as the weather changes.
+
+## 4.1241
+
+### Meaning
+
+“The thousand-eyed god has given the earth her fill of water and brought forth the crops. His work done, he has come to rest.
+
+### Explanation
+
+Indra’s work in sending the rains ends with the growth of the crops.
+
+## 4.1242
+
+### Meaning
+
+“The clouds with their long, deep rumble, moving before the trees on the mountains, have poured out their water and are weary, prince.
+
+### Explanation
+
+The heavy clouds that rested on peaks in the rains have spent their strength.
+
+## 4.1243
+
+### Meaning
+
+“Dark as the petals of blue water lilies, the rain clouds darkened all ten quarters. Now their force has subsided like that of elephants coming out of rut.
+
+### Explanation
+
+The clouds that roared like fighting elephants now share their quiet after the excitement passes.
+
+## 4.1244
+
+### Meaning
+
+“The fierce rain winds that rose and roamed about laden with water and scented with kutaja and arjuna have died away, my friend.
+
+### Explanation
+
+The scent that once announced the approach of showers has gone with the wind.
+
+## 4.1245
+
+### Meaning
+
+“All at once, blameless Lakshmana, the voices of the clouds, elephants, peacocks and mountain streams have fallen silent.
+
+### Explanation
+
+Rama listens for the many sounds that made up the music of the rains.
+
+## 4.1246
+
+### Meaning
+
+“Washed clean by the great rain clouds, the mountains with their many-coloured slopes shine as if anointed with moonbeams.
+
+### Explanation
+
+Moonlight lies on the freshly washed slopes like a coat of ointment.
+
+## 4.1247
+
+### Meaning
+
+“Autumn has come, sharing out her beauty among the branches of the seven-leaved trees, the light of stars, sun and moon and the playful movements of the finest elephants.
+
+### Explanation
+
+The seven-leaved tree, *saptachchhada*, is one of the signs of the new season.
+
+## 4.1248
+
+### Meaning
+
+“Now beauty, lovely in all the different places she dwells and adorned with the gifts of autumn, shines brightest in the lotus beds awakened by the first touch of the sun’s hand.
+
+### Explanation
+
+The rays become the fingers with which the sun opens the flowers.
+
+## 4.1249
+
+### Meaning
+
+“The wind bears the scent of seven-leaved blossoms. Choirs of bees sing in its train. It comes in pursuit of rutting elephants to humble their pride. How splendid it looks!
+
+### Explanation
+
+The scent of the flowers rivals the strong smell of the fluid flowing from the elephants’ temples.
+
+## 4.1250
+
+### Meaning
+
+“On the sandbanks of great rivers the geese play with newly arrived ruddy sheldrakes, lovers of lakes, their lovely wide wings dusted with lotus pollen.
+
+### Explanation
+
+The birds carry traces of the lotus pools to the riverbanks.
+
+## 4.1251
+
+### Meaning
+
+“Divided many ways, beauty shines in elephants bold with rut, in spirited herds of cattle and in rivers whose waters have grown clear.
+
+### Explanation
+
+Autumn gives one kind of splendour to the animals and another to the rivers.
+
+## 4.1252
+
+### Meaning
+
+“The peacocks in the woods look up at a sky deserted by clouds. They have shed their ornamental trains, lost interest in their mates and lost their beauty. Their festival over, they stand lost in thought.
+
+### Explanation
+
+At the end of the rains the peacocks have gone from dancing to brooding.
+
+## 4.1253
+
+### Meaning
+
+“Great masses of fragrant priyaka trees light up the depths of the woods. Their golden brightness delights the eye and the tips of their branches bend beneath a heavy load of flowers.
+
+### Explanation
+
+The bright trees throw light even into the heart of the forest.
+
+## 4.1254
+
+### Meaning
+
+“The finest elephants move slowly now, their mates beside them. They love the lotus pools and the woods. Excited by the flowers, they are fierce with rut and languid with its pleasures.
+
+### Explanation
+
+The two effects of *mada*, the force of rut and the languor of intoxication, meet in the elephants’ gait.
+
+## 4.1255
+
+### Meaning
+
+“The sky is clear, the colour of a polished blade. The rivers run in slender streams. Breezes blow cool from the white water lilies and the quarters shine free of darkness.
+
+### Explanation
+
+A clear sky and thinning rivers signal the end of the floods.
+
+## 4.1256
+
+### Meaning
+
+“Under the advancing heat of the sun the mud has gone from the earth. Thick dust lies exposed again after so long. Now is the time for kings at war with one another to take the field.
+
+### Explanation
+
+Dry ground finally allows the movement of troops. The delay Rama accepted during the rains has ended.
+
+## 4.1257
+
+### Meaning
+
+“The season’s gifts enhance the beauty of the bulls. Joyful, their flanks dusted over, wild with rut and eager for battle, they bellow among the cows.
+
+### Explanation
+
+Readiness for battle in the animal world follows the reference to kings preparing for war.
+
+## 4.1258
+
+### Meaning
+
+“Full of desire, her love all the stronger, a slow-moving she-elephant of noble stock circles her mate as he walks in rut and follows him through the woods.
+
+### Explanation
+
+The cow elephant keeps her mate close while she moves at her own pace.
+
+## 4.1259
+
+### Meaning
+
+“The peacocks have cast off their fine ornaments, their own tail feathers. They come to the riverbanks and then go off forlorn and dejected as if scolded by the rushing streams.
+
+### Explanation
+
+The phrase *sāra oghaiḥ* is obscure. The image here takes the sound of the current as a rebuke.
+
+## 4.1260
+
+### Meaning
+
+“Great elephants with streaming temples frighten ducks and ruddy sheldrakes with their loud cries. In lakes decked with lotuses they churn the water again and again and drink.
+
+### Explanation
+
+The elephants’ temples appear split open where the fluid of rut flows.
+
+## 4.1261
+
+### Meaning
+
+“Geese alight joyfully on the rivers with their clear water and sandy stretches, herds of cattle nearby and the calls of cranes resounding. The lotuses have gone.
+
+### Explanation
+
+The text gives *vyapeta pankajasu*, taken here of departed lotuses. A reading with *panka* alone would refer to the disappearance of mud.
+
+## 4.1262
+
+### Meaning
+
+“Surely all the sounds have died away now, the rush of rivers, clouds and falling water, the great uproar of the wind and the calls of peacocks and frogs whose holiday has ended.
+
+### Explanation
+
+The season of noisy celebration has closed for the creatures that welcomed the rain.
+
+## 4.1263
+
+### Meaning
+
+“Snakes of many colours, their bodies wasted away, vanished when the first clouds rose. Now, tormented by hunger after their long stay underground, they issue from their holes with their terrible venom.
+
+### Explanation
+
+The snakes resume their hunt after a season in hiding.
+
+## 4.1264
+
+### Meaning
+
+“Ah, flushed with love, the dusk lets her robe of sky fall of her own accord. The touch of the moon’s trembling fingers makes her open her starry eyes in delight.
+
+### Explanation
+
+*Ambara* means both sky and garment, while the moon’s *kara* can be a ray or a hand.
+
+## 4.1265
+
+### Meaning
+
+“Night shines like a woman wrapped in white. The rising moon is her gentle face, the opening stars her lovely eyes, the fabric of moonlight her covering.
+
+### Explanation
+
+The woman who represents night puts on a garment of light as dusk lets hers fall.
+
+## 4.1266
+
+### Meaning
+
+“After feasting on ripe rice grain, a lovely line of delighted cranes sweeps across the sky like a woven garland tossed by the wind.
+
+### Explanation
+
+The birds rise from the ripening fields in a long, rippling line.
+
+## 4.1267
+
+### Meaning
+
+“The water of a great lake, with one sleeping goose among its white lilies, looks like the cloudless night sky with a full moon amid the scattered stars.
+
+### Explanation
+
+The single white bird answers to the moon, the many white flowers to the stars.
+
+## 4.1268
+
+### Meaning
+
+“The finest pools look lovelier than ever today, like beautiful women in their jewels, wearing loose girdles of scattered geese and garlands of open lotuses and water lilies.
+
+### Explanation
+
+The geese move along the water’s edge where a woman would wear her girdle.
+
+## 4.1269
+
+### Meaning
+
+“At dawn the wind carries a mingled sound from the hollows. The lowing of cows and bulls blends with instruments, the notes of flutes clear among them, each sound seeming to fill out the others.
+
+### Explanation
+
+Even within the mingled sound Rama can distinguish the notes of bamboo flutes.
+
+## 4.1270
+
+### Meaning
+
+“The riverbanks are beautiful with fresh kasha grass. Its flowers smile and sway in the soft breeze, bright as spotless linen freshly washed.
+
+### Explanation
+
+The grass takes its whiteness from the feathery blooms that open in autumn.
+
+## 4.1271
+
+### Meaning
+
+“The bees, wild in the woods and great drinkers of nectar, are drunk with delight. Yellow with pollen from the beds of lotuses, they travel through the forest with the wind, their mates beside them.
+
+### Explanation
+
+The six-footed travellers carry the colour of the flowers from which they have been drinking.
+
+## 4.1272
+
+### Meaning
+
+“Clear water, the smiles of flowers, the cries of cranes, a field of ripe rice, a gentle breeze and a spotless moon proclaim the passing of the rains.
+
+### Explanation
+
+Together these sights and sounds tell Rama that the time fixed with Sugriva has arrived.
+
+## 4.1273
+
+### Meaning
+
+“The river brides move slowly now, their girdles of fish coming into view, like women who walk languidly at dawn after their lovers have enjoyed them.
+
+### Explanation
+
+The falling water reveals the fish and the slack current gives the rivers a languid gait.
+
+## 4.1274
+
+### Meaning
+
+“The river mouths, with their ruddy sheldrakes and waterweed, veiled in kasha grass as in fine silk, look like brides’ faces painted with leaf designs and yellow pigment.
+
+### Explanation
+
+*Mukha* can mean the mouth of a river or a woman’s face. The plants and birds supply the colours of the bridal designs.
+
+## 4.1275
+
+### Meaning
+
+“In the woods, bright with bana and asana in full bloom and humming with joyful bees, Love ranges fiercely today, bow in hand, terrible with punishment raised to strike.
+
+### Explanation
+
+Rama experiences the attraction of the flowering woods as an assault by the god of love.
+
+## 4.1276
+
+### Meaning
+
+“The clouds have satisfied the world with good rain, filled the rivers and ponds and brought forth crops from the earth. Now they have left the sky and vanished.
+
+### Explanation
+
+Everything the clouds came to accomplish has been done.
+
+## 4.1277
+
+### Meaning
+
+“Little by little the autumn rivers reveal their sandbanks like women shyly uncovering their hips at a first meeting with a lover.
+
+### Explanation
+
+The slow fall of the water becomes the hesitant movement of a woman undressing.
+
+## 4.1278
+
+### Meaning
+
+“My friend, the pools are lovely, their water clear, thronged with flocks of ruddy sheldrakes and ringing with the cries of kurari birds.
+
+### Explanation
+
+The birds gather wherever the retreating water leaves clear pools.
+
+## 4.1279
+
+### Meaning
+
+“Dear prince, the time is here for kings who bear one another grudges and long for victory to set their armies in motion.
+
+### Explanation
+
+Rama comes back to the practical consequence of the change in season.
+
+## 4.1280
+
+### Meaning
+
+“This is when kings make their first march, prince. Yet I see neither Sugriva nor any such preparations.
+
+### Explanation
+
+The first chance for a campaign after the monsoon is passing without any visible action.
+
+## 4.1281
+
+### Meaning
+
+“On the mountain slopes you can see asana, seven-leaved trees and kovidaras in flower, as well as bandhujivas and shyama vines.
+
+### Explanation
+
+The blossoms offer more evidence that autumn has arrived.
+
+## 4.1282
+
+### Meaning
+
+“Look at the sandbanks of the rivers, Lakshmana, covered on every side with geese, cranes, ruddy sheldrakes and kurara birds.
+
+### Explanation
+
+The sandbanks are now broad enough to hold the flocks.
+
+## 4.1283
+
+### Meaning
+
+“Four months of rain have passed. To me, consumed by grief, unable to see Sita, they were like a hundred years.
+
+### Explanation
+
+Rama measures the same period by the calendar and by his experience of loss.
+
+## 4.1284
+
+### Meaning
+
+“That woman followed close behind her husband into the forest like a female sheldrake after her mate. The wilds of Dandaka were as a pleasure garden to her.
+
+### Explanation
+
+The sight of the paired birds recalls Sita’s readiness to join Rama in exile.
+
+## 4.1285
+
+### Meaning
+
+“Bereft of my beloved, torn by grief, my kingdom taken from me, driven into exile, I get no pity from King Sugriva, Lakshmana.
+
+### Explanation
+
+The loss of Sita has been added to Rama’s loss of home and kingdom.
+
+## 4.1286
+
+### Meaning
+
+“‘He has no protector. His kingdom has been taken from him and Ravana has outraged him. Wretched, far from home, sick with love, he has come to me for refuge.’
+
+### Explanation
+
+Rama imagines the judgment Sugriva may have passed on his need for help.
+
+## 4.1287
+
+### Meaning
+
+“For these reasons, dear scourge of enemies, that wicked king of the vanaras, Sugriva, has treated me with contempt.
+
+### Explanation
+
+Rama fears that Sugriva takes the trust of a friend for the helplessness of a dependent.
+
+## 4.1288
+
+### Meaning
+
+“He reckoned up the time for the search for Sita and made an agreement. Now that he has what he wanted, the fool gives it no thought.
+
+### Explanation
+
+Rama holds Sugriva responsible for a date that the two of them fixed together.
+
+## 4.1289
+
+### Meaning
+
+“Go into Kishkindha and give my message to that foremost vanara, Sugriva, the fool sunk in coarse pleasures.
+
+### Explanation
+
+Lakshmana is to speak in Rama’s name. The message itself begins in the next verse.
+
+## 4.1290
+
+### Meaning
+
+“‘The lowest man in the world is one who makes a promise to those who come to him in need, especially those who helped him before, and then kills their hopes.
+
+### Explanation
+
+Rama sets the conduct of the worst man beside that of the best in the following verse.
+
+## 4.1291
+
+### Meaning
+
+“‘Whatever the word he has spoken, good or bad, a man who stands by it in truth is a hero, the best of men.
+
+### Explanation
+
+The obligation remains even when the speaker comes to regret his promise.
+
+## 4.1292
+
+### Meaning
+
+“‘When men who have achieved their ends fail the friends who have yet to achieve theirs, even the flesh eaters will not touch those ingrates when they are dead.
+
+### Explanation
+
+The curse of ingratitude in this saying follows a man beyond death.
+
+## 4.1293
+
+### Meaning
+
+“‘You must be eager to see the sight of my gold-backed bow drawn in battle, bright as a mass of lightning flashes.
+
+### Explanation
+
+Sugriva has already seen what Rama’s bow can do to Vali.
+
+## 4.1294
+
+### Meaning
+
+“‘You want to hear again the terrible sound of my bowstring slapping my armguard when I am angry in battle, like the crash of a thunderbolt.’
+
+### Explanation
+
+The sound that accompanied the end of his brother’s life is a warning to Sugriva himself.
+
+## 4.1295
+
+### Meaning
+
+“Even with matters in this state and his prowess well known, brave prince, I need have no anxiety with you to help me.
+
+### Explanation
+
+Rama breaks off the message to speak directly to Lakshmana.
+
+## 4.1296
+
+### Meaning
+
+“Conqueror of enemy cities, the lord of the leapers has achieved his purpose and forgotten the agreement for which we undertook all this.
+
+### Explanation
+
+Rama recalls the purpose of the whole undertaking with Sugriva, the recovery of Sita.
+
+## 4.1297
+
+### Meaning
+
+“The lord of the vanaras pledged himself to the term of the rainy season. In his pleasures he has failed to notice that four months have passed.
+
+### Explanation
+
+The duration of the rains was the agreed limit of the delay.
+
+## 4.1298
+
+### Meaning
+
+“He sports with his council of ministers and gives himself up to drink. Sugriva has no pity for us in our misery and grief.
+
+### Explanation
+
+Rama imagines the company of the court sharing Sugriva’s diversions.
+
+## 4.1299
+
+### Meaning
+
+“Go, mighty one. Make the hero Sugriva understand the extent of my anger and tell him this,
+
+### Explanation
+
+Rama gives his brother the words of a direct threat.
+
+## 4.1300
+
+### Meaning
+
+“‘The road Vali took when he was killed has not narrowed. Keep your agreement, Sugriva. Do not follow Vali down that road.
+
+### Explanation
+
+The open road leads to the abode of the dead.
+
+## 4.1301
+
+### Meaning
+
+“‘In battle I killed Vali alone with my arrow. If you depart from truth, I shall kill you with all your kin.’
+
+### Explanation
+
+The threat to Sugriva expressly extends to his family.
+
+## 4.1302
+
+### Meaning
+
+“Now that the task has been laid out, best of men, say whatever will serve the purpose. Hurry, foremost of men. Time is slipping away.
+
+### Explanation
+
+Lakshmana is given discretion over how to make the king act on the message.
+
+## 4.1303
+
+### Meaning
+
+“‘Lord of the vanaras, have regard for eternal duty and make good your promise to me. Do not let my arrows drive you today to Yama’s dwelling to see Vali among the dead.’”
+
+### Explanation
+
+The final warning names the destination of the road Vali took.
+
+## 4.1304
+
+### Meaning
+
+Seeing his elder brother lamenting in misery, his anger growing fierce, Lakshmana of terrible energy, who added glory to Manu’s line, formed a harsh resolve against the lord of the vanaras.
+
+### Explanation
+
+Lakshmana’s resolve is his response to both the grief and the anger he sees in Rama.
+
+## 4.1305
+
+### Meaning
+
+Rama’s younger brother, a prince of undaunted spirit, spoke thus to his elder, the king’s son, who pined for his love, wretched with grief and blazing with anger.
+
+### Explanation
+
+The royal brothers share their birth and the force of their anger. It is Lakshmana who begins to speak.
+
+## 4.1306
+
+### Meaning
+
+“The vanara will never stand by good conduct. He gives no thought to how actions bring consequences. He shall not enjoy the splendour of vanara kingship. His mind takes no step to deserve it.
+
+### Explanation
+
+The joined form *vrittena* is taken as *vritte na*, with the negative beginning the next clause.
+
+## 4.1307
+
+### Meaning
+
+“He has lost his judgment and clings to coarse pleasures. He has no thought of repaying your favour. Let him be killed and see his elder brother Vali. A kingdom should never go to a man so devoid of worth.
+
+### Explanation
+
+Lakshmana takes up the threat of sending Sugriva to join Vali in death.
+
+## 4.1308
+
+### Meaning
+
+“I cannot hold back the surge of my anger. I shall kill faithless Sugriva today. Let Vali’s son search for the king’s daughter with the vanara champions.”
+
+### Explanation
+
+Lakshmana proposes that Angada take charge of finding Sita.
+
+## 4.1309
+
+### Meaning
+
+Lakshmana had declared his purpose. He seized his bow and sprang up in fierce anger for battle. Rama, slayer of enemy heroes, spoke to him in carefully chosen, soothing words.
+
+### Explanation
+
+Rama now has to calm the very anger his message aroused.
+
+## 4.1310
+
+### Meaning
+
+“Surely a man like you would never commit such a sin in this world. The hero, the best of men, is one who kills his anger by noble conduct.
+
+### Explanation
+
+Rama gives Lakshmana another target for his power to kill.
+
+## 4.1311
+
+### Meaning
+
+“Lakshmana, a man of your good conduct must not take up such a course here. Be true to the affection and fellowship we shared with him before.
+
+### Explanation
+
+The brothers’ earlier friendship with Sugriva must govern the way they deal with his delay.
+
+## 4.1312
+
+### Meaning
+
+“Speak to Sugriva of the time that has passed. Use conciliatory words and avoid harsh ones.”
+
+### Explanation
+
+Rama revises the tone of the message before sending his brother on his way.
+
+## 4.1313
+
+### Meaning
+
+Thus properly instructed by his elder brother in what to do, heroic Lakshmana, foremost of men and slayer of enemy heroes, entered the city.
+
+### Explanation
+
+The verse anticipates his arrival. The account of his journey and reception at the gate follows.
+
+## 4.1314
+
+### Meaning
+
+Then wise, well-intentioned Lakshmana, devoted to his brother’s happiness and welfare, set off in anger for the vanara’s house.
+
+### Explanation
+
+Lakshmana has heard the appeal to speak gently, but his anger is still with him.
+
+## 4.1315
+
+### Meaning
+
+Like Death at the end of time, he grasped a bow like Indra’s rainbow, high as a mountain peak. He looked like Mount Mandara with its ridges.
+
+### Explanation
+
+The bow rising above Lakshmana gives him the outline of a mountain.
+
+## 4.1316
+
+### Meaning
+
+Rama’s younger brother, the equal of Brihaspati in wisdom, did as he was told. He considered the message, the answer to it and the answer he would make in turn.
+
+### Explanation
+
+Lakshmana thinks ahead to both sides of his conversation with Sugriva.
+
+## 4.1317
+
+### Meaning
+
+Wrapped in the fire of his brother’s anger, born of longing and rage, Lakshmana went on like a storm wind in a fury.
+
+### Explanation
+
+Rama’s feelings drive the speed of Lakshmana’s progress.
+
+## 4.1318
+
+### Meaning
+
+He rushed on, bringing down sal trees, palms and ashvakarnas by sheer force, hurling aside mountain peaks and other trees.
+
+### Explanation
+
+The storm wind of the previous comparison seems to be tearing up the landscape.
+
+## 4.1319
+
+### Meaning
+
+His feet splintered rocks like those of a charging elephant. He covered a great distance in a single stride, his errand driving him on.
+
+### Explanation
+
+The poem measures Lakshmana’s urgency by the length and force of each step.
+
+## 4.1320
+
+### Meaning
+
+The tiger of the Ikshvakus saw Kishkindha, the vanara king’s great city, crowded with troops and hard to reach in its mountain pass.
+
+### Explanation
+
+The location of Kishkindha and the number of its defenders both make entry difficult.
+
+## 4.1321
+
+### Meaning
+
+His lips quivering with anger at Sugriva, Lakshmana saw formidable vanaras patrolling outside Kishkindha.
+
+### Explanation
+
+The first vanaras to encounter him are the outer patrols.
+
+## 4.1322
+
+### Meaning
+
+At the sight of Lakshmana, foremost of men, all those vanaras, huge as elephants in the mountain pass, seized hundreds of mountain peaks and full-grown trees.
+
+### Explanation
+
+The defenders arm themselves with the very things Lakshmana has tossed aside on his way.
+
+## 4.1323
+
+### Meaning
+
+When Lakshmana saw them all with weapons in hand, his anger doubled like a fire given plenty of fuel.
+
+### Explanation
+
+The patrols’ attempt to defend the gate makes the danger greater.
+
+## 4.1324
+
+### Meaning
+
+At the sight of him enraged like Death itself at the end of an age, fear seized the leapers in every limb. They fled by the hundred in every direction.
+
+### Explanation
+
+The image of the world’s end returns as the guards scatter before him.
+
+## 4.1325
+
+### Meaning
+
+Then the leading vanaras entered Sugriva’s residence and reported Lakshmana’s anger and his arrival.
+
+### Explanation
+
+They report his mood as well as his presence at the gate.
+
+## 4.1326
+
+### Meaning
+
+But the chief of vanaras was with Tara, absorbed in desire, and did not hear what the vanara heroes said.
+
+### Explanation
+
+The king’s absorption in pleasure prevents the warning from reaching him.
+
+## 4.1327
+
+### Meaning
+
+Then at the ministers’ orders vanaras who made the hair stand on end, huge as mountains, elephants and clouds, came out of the city.
+
+### Explanation
+
+The ministers send a fresh force to meet the visitor.
+
+## 4.1328
+
+### Meaning
+
+All were heroes of terrible appearance, armed with claws and fangs. All had the pride of tigers and all had monstrous faces.
+
+### Explanation
+
+The warriors carry weapons in their own bodies.
+
+## 4.1329
+
+### Meaning
+
+Some had the strength of ten elephants, some ten times that, and some were the equals of a thousand elephants in might.
+
+### Explanation
+
+Successive powers of ten give a measure of the force assembled at the gate.
+
+## 4.1330
+
+### Meaning
+
+Angry Lakshmana saw impregnable Kishkindha filled with those mighty vanaras, trees in hand.
+
+### Explanation
+
+The new force holds the approaches to the city with trees for weapons.
+
+## 4.1331
+
+### Meaning
+
+Then all those bold vanaras came out from between the rampart and the moat and took their stand in the open.
+
+### Explanation
+
+They leave the shelter of the defences to face Lakshmana in full view.
+
+## 4.1332
+
+### Meaning
+
+When that self-controlled hero considered Sugriva’s negligence and his elder brother’s need, he again fell under the sway of anger.
+
+### Explanation
+
+Lakshmana has two reasons for losing the restraint Rama asked of him.
+
+## 4.1333
+
+### Meaning
+
+With his great, long, hot breaths and eyes red with rage, that tiger among men was like a fire trailing smoke.
+
+### Explanation
+
+Lakshmana’s breathing makes the smoke of the comparison visible.
+
+## 4.1334
+
+### Meaning
+
+He was like a five-headed serpent. His arrowheads were flickering tongues, his bow its coils, his own fiery energy a mass of venom.
+
+### Explanation
+
+The comparison turns Lakshmana’s weapons and his temper into parts of one creature.
+
+## 4.1335
+
+### Meaning
+
+Angada came upon him blazing like the fire at the end of time, like an enraged lord of serpents, and sank into utter dismay from fear.
+
+### Explanation
+
+The prince must approach the man from whom the first guards fled.
+
+## 4.1336
+
+### Meaning
+
+His eyes copper-red with anger, illustrious Lakshmana instructed Angada. “My boy, tell Sugriva I am here. Say this to him,
+
+### Explanation
+
+Lakshmana speaks to the young prince with affection despite his anger at the king.
+
+## 4.1337
+
+### Meaning
+
+“‘Rama’s younger brother Lakshmana, subduer of enemies, has come to see you. He stands at the gate, tormented by his brother’s distress.
+
+### Explanation
+
+The message identifies Lakshmana by both his kinship with Rama and the reason for his visit.
+
+## 4.1338
+
+### Meaning
+
+“‘If you are willing, vanara, do as he says, and do it well.’ Deliver that message and come back quickly, my boy, subduer of enemies.”
+
+### Explanation
+
+The form *vanarah* is taken here as an address to Sugriva. Lakshmana wants Angada to return at once.
+
+## 4.1339
+
+### Meaning
+
+Hearing Lakshmana’s words, Angada, overcome with distress, went to his father and said, “Sumitra’s son is here.”
+
+### Explanation
+
+Angada now addresses his uncle Sugriva in the place of his dead father Vali.
+
+## 4.1340
+
+### Meaning
+
+Then swift Angada, shaken by those harsh words, his face utterly dejected, went forth and bowed first at the king’s feet and then at Ruma’s.
+
+### Explanation
+
+The account returns to the formal greetings Angada makes before giving his message.
+
+## 4.1341
+
+### Meaning
+
+Mighty Angada clasped his father’s feet and then his mother’s. Having pressed Ruma’s feet too, he told them of the matter.
+
+### Explanation
+
+The fuller account includes the greeting to Angada’s own mother, Tara.
+
+## 4.1342
+
+### Meaning
+
+Wrapped in sleep and intoxication, the vanara did not wake. He was drunk with liquor and dazed by desire.
+
+### Explanation
+
+The king fails to hear Angada just as he failed to hear the guards.
+
+## 4.1343
+
+### Meaning
+
+Then the vanaras, their minds confused by fear at the sight of Lakshmana, raised their shrill cries as they tried to appease him in his anger.
+
+### Explanation
+
+The guards outside try to calm Lakshmana while the king still sleeps.
+
+## 4.1344
+
+### Meaning
+
+Seeing him like a great flood, his voice like the crash of a thunderbolt, all together they gave a lion’s roar close beside Lakshmana.
+
+### Explanation
+
+The massed cry carries farther than the voices of the messengers.
+
+## 4.1345
+
+### Meaning
+
+That great noise woke the vanara. He was still reeling from drink, his eyes copper-red, his garlands and ornaments awry.
+
+### Explanation
+
+The king wakes to a disturbance before he knows what has brought it about.
+
+## 4.1346
+
+### Meaning
+
+Then two trusted, farseeing ministers of the vanara king heard Angada’s words and came together with him.
+
+### Explanation
+
+Angada now has the ministers’ support in getting his message heard.
+
+## 4.1347
+
+### Meaning
+
+Plaksha and Prabhava, his counsellors in affairs of state and duty, announced that Lakshmana had come to speak of matters great and small.
+
+### Explanation
+
+The two advisers will explain both the cause and the urgency of the visit.
+
+## 4.1348
+
+### Meaning
+
+They attended upon the seated Sugriva as they might upon Shakra, lord of the Maruts, and won him over with plain words of definite purpose.
+
+### Explanation
+
+The ministers accord the king full honour before asking him to change course.
+
+## 4.1349
+
+### Meaning
+
+“Those two illustrious brothers Rama and Lakshmana keep their word. They have become your friends. Worthy of kingship themselves, they have given you a kingdom.
+
+### Explanation
+
+The ministers stress both the brothers’ fidelity and the size of their gift.
+
+## 4.1350
+
+### Meaning
+
+“One of them, Lakshmana, stands at the gate with bow in hand. It is in fear of him that the vanaras tremble and cry out.
+
+### Explanation
+
+They identify the cause of the uproar that woke the king.
+
+## 4.1351
+
+### Meaning
+
+“This is Raghava’s brother Lakshmana, come at Rama’s command, with resolve for his chariot and speech for his charioteer.
+
+### Explanation
+
+The visitor’s purpose and his words take the place of a warrior’s vehicle and driver.
+
+## 4.1352
+
+### Meaning
+
+“And here, king, is Angada, Tara’s dear son, sent in haste to you by Lakshmana, blameless one.
+
+### Explanation
+
+The prince’s presence confirms that the visitor wants an immediate audience.
+
+## 4.1353
+
+### Meaning
+
+“That mighty man stands at the gate, his eyes full of anger, as though burning up the vanaras with his gaze, lord of the vanaras.
+
+### Explanation
+
+The ministers describe a threat as yet confined to Lakshmana’s look.
+
+## 4.1354
+
+### Meaning
+
+“Go quickly, great king, with your son and kinsmen and bow your head before him. Let his anger be calmed this very day.
+
+### Explanation
+
+The king is to bring his household to the gate in a public gesture of respect.
+
+## 4.1355
+
+### Meaning
+
+“Give your full attention to doing what righteous Rama says. Stand by your agreement, king. Be true to your promise.”
+
+### Explanation
+
+Their closing advice repeats the obligation Hanuman had already brought to Sugriva’s attention.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–28. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–31. The English translation follows the Devanagari text in this reader.

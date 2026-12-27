@@ -1,10 +1,7 @@
 ---
 title: "Narayana Uttaratapini Upanishad — Chapter 1"
 excerpt: >-
-  An original English translation and philosophical explanation of every verse in
-  the Narayana Uttaratapini Upanishad, presenting Brahmā's teaching on Nārāyaṇa
-  as Supreme Brahman, the mantra-liturgy of Mahāviṣṇu, and the three-section
-  ātharvaṇa doctrine of non-dual devotion.
+  Two birds share a tree. One eats a sweet fig while the other watches. Brahmā’s teaching on Nārāyaṇa moves from that image to the names by which worshippers address him.
 scriptureChapterFor: narayanottaratapiniyopanishat
 chapter: 1
 tags:
@@ -13,9 +10,9 @@ tags:
 textSourceHash: "70bb3ba84cafb6d0bbec1768f71263b3eeea162a6ea3fa52a88049485b15e45f"
 ---
 
-The Narayana Uttaratapini Upanishad (*Nārāyaṇottaratāpinīyopaniṣat*) is an Atharvavedic Vaiṣṇava Upanishad serving as the sequel (*uttara*) to the *Nārāyaṇa Pūrvatāpinī Upaniṣad* (and categorized under the *Ātharvaṇarahasya* corpus). Divided into three prose-and-verse sections (*khaṇḍas*) spoken by Lord Brahmā, it weaves classic Upanishadic verses from the *Taittirīya*, *Muṇḍaka*, *Śvetāśvatara*, *Kaṭha*, and *Kaivalya Upaniṣads* together with *Bhāgavata* and *Bhagavadgītā* teachings to identify Nārāyaṇa/Vāsudeva as *saccidānanda* Supreme Brahman, the source of cosmic emanation, and the sole object of *Oṃ namo nārāyaṇāya* contemplation.
+One bird eats and the other watches. A husk encloses a grain of rice and then falls away. Brahmā uses both images in the first of three teachings about the Self. He traces the birth of a person back through food, plants, earth, water, fire and air to space and the Self.
 
-Each **Meaning** translates the corresponding entry from the Sanskrit Wikisource text directly into English in exact order, preserving all section headers, prose passages, mantras, verses, and colophons. Each **Explanation** clarifies the Vedic citations, Vaiṣṇava-Advaita synthesis, and ritual *phalaśruti* without softening or omission. [1]
+The second section addresses Nārāyaṇa as the bearer of the conch, discus and mace. The third describes what the text promises those who recite it, down to the different rewards of a student, a householder and a renunciant. [1]
 
 ## 1.1
 
@@ -31,21 +28,21 @@ Opening the first *khaṇḍa*, Brahmā adapts *Taittirīya Upaniṣad* 2.4.1 (*
 
 ### Meaning
 
-"He who is declared as the primal sound (*svara*, i.e., *Oṃ*) at the beginning of the Vedas and established in Vedānta—when that [sound] dissolves into its causal source (*prakṛti*), He who is beyond it is the Supreme Lord (*Maheśvara*)."
+“A sound is uttered at the beginning of the Veda and established at its end. When that sound has dissolved into its source, the one beyond it is the great Lord.”
 
 ### Explanation
 
-Quoted verbatim from *Mahānārāyaṇa Upaniṣad* 12.15 / *Taittirīya Āraṇyaka* 10.12, this verse distinguishes the sounded *Oṃkāra* of Vedic recitation from the silent transcendent Lord beyond it.
+The sound is understood as Om. The words *vedānte*, “at the end of the Veda”, also name the teaching of Vedānta.
 
 ## 1.3
 
 ### Meaning
 
-"Subtler than the subtle, greater than the great, the Self is hidden in the cavity [of the heart] of this living creature. Free from desire-driven resolve (*akratu*), one beholds Him, freed from sorrow, through the grace of the Creator (*dhātuḥ prasādāt*), as the Lord of greatness."
+“Smaller than the small, greater than the great, the Self lies hidden in the cave of this creature. By the Maker’s grace, one free of sorrow sees him who has no designs of his own, the Lord in his greatness.”
 
 ### Explanation
 
-This verse quotes *Kaṭha Upaniṣad* 1.2.20 / *Śvetāśvatara Upaniṣad* 3.20, uniting contemplation of the immanent *Ātman* in the heart-cavity (*guhā*) with grace (*prasāda*) that removes grief (*vītaśoka*).
+The cave is traditionally understood as the heart. The form *akratum* describes the one seen. It is the person who sees him who is free of grief.
 
 ## 1.4
 
@@ -81,11 +78,11 @@ This verse echoes *Mahānārāyaṇa Upaniṣad* 13.12, visualizing the heart's 
 
 ### Meaning
 
-"Bound by fetters (*pāśabaddha*), he is called the individual soul (*jīva*); freed from fetters (*pāśamukta*), he is the Eternal (*sanātana*). Bound by the husk, it is paddy (*vrīhi*); without the husk, it becomes husked rice-grain (*taṇḍula*)."
+“Bound by the noose, he is called a living soul. Free of the noose, he is the eternal one. With its husk around it the grain is paddy. Without the husk it is rice.”
 
 ### Explanation
 
-Using the agricultural simile of *vrīhi* (unhusked paddy) and *taṇḍula* (clean rice)—shared with texts such as the *Skanda Upaniṣad*—the verse illustrates that *jīva* and the Eternal differ only by the covering of karmic and cognitive bondage (*pāśa*).
+The removal of the husk changes what the grain is called. The same distinction gives the Self two names.
 
 ## 1.8
 
@@ -111,11 +108,11 @@ Informing the *Māṇḍūkya* three-state analysis with *Bhāgavata* devotion, 
 
 ### Meaning
 
-The Blessed Lord spoke: "In Nārāyaṇa alone is all this established—he who knows thus." Thus ends the Upanishad. Thus ends the First Section in the *Narayana Uttaratapini* of the *Atharvaṇa-rahasya*.
+The blessed Lord said, “In Nārāyaṇa alone all this has its foundation. Whoever knows this…” Thus ends the Upanishad. Here ends the first section of the Nārāyaṇa Uttaratāpinīya in the secret teaching of the Atharvan tradition.
 
 ### Explanation
 
-This prose formula and colophon close the first *khaṇḍa*, linking the text to the *Ātharvaṇarahasya* ("Secret Doctrine of the Atharvaveda") corpus.
+The words “whoever knows this” stand without an expressed result. The same brief formula recurs at the close of the second section.
 
 ## 1.11
 
@@ -141,11 +138,11 @@ Continuing the dative *stotra* from `1.11`, this verse applies the classic Vedā
 
 ### Meaning
 
-"Om. Obeisance to the Blessed Lord Śrīman Nārāyaṇa, Mahāviṣṇu, of boundless strength and valor, bearer of the conch, discus, and mace, accompanied by Lakṣmī, riding Garuḍa, manifest in the ten *avatāras*, destroyer of all wicked *daityas* and *dānavas*, protector of the righteous, embodiment of Supreme Brahman, the Great Soul, the Supreme Person, the lotus-eyed, the primordial Person, pure and awakened, of the nature of Existence-Consciousness-Bliss, the Great Soul—Radiant Sūrya Āditya, *Oṃ namo nārāyaṇāya sahasrāra huṃ phaṭ svāhā*."
+“Om. Homage to the blessed and glorious Nārāyaṇa, great Viṣṇu of boundless strength and valour, bearer of the conch, discus and mace. Lakṣmī is with him. Garuḍa carries him. He descends in ten forms, destroys all wicked Daityas and Dānavas and protects the good. Homage to him whose form is supreme Brahman, the great Self, the highest Person, lotus-eyed, the ancient Person, pure and awake, whose nature is being, consciousness and bliss, the great Self. Radiant Sun, son of Aditi! Om. Homage to Nārāyaṇa. Thousand-spoked one, huṃ, phaṭ, svāhā!”
 
 ### Explanation
 
-This long prose *mālāmantra* fuses iconic Vaiṣṇava imagery (*śaṅkha-cakra-gadā*, Lakṣmī, Garuḍa, *Daśāvatāra*, protection of the *śiṣṭa* and destruction of *daityas* and *dānavas*) with Advaitic attributes, solar invocation (*ghṛṇiḥ sūrya āditya*), the eight-syllable mantra, and Tantric *astra* seed-syllables (*sahasrāra huṃ phaṭ svāhā*).
+The repeated words for the great Self enclose a series of names. The closing address to the thousand-spoked one may recall the discus in the opening list. The last three sounds belong to the recitation.
 
 ## 1.14
 
@@ -181,11 +178,17 @@ This colophon marks the close of the second *khaṇḍa*.
 
 ### Meaning
 
-Third Section (*Tṛtīyaḥ Khaṇḍaḥ*). The Blessed Lord Brahmā spoke thus: "'Nārāyaṇa is Supreme Brahman'—he who knows thus: through the Self that is Nārāyaṇa, this entire changeless, stainless reality is taught. That Nārāyaṇa becomes the Cosmic Person (*Virāṭpuruṣa*); He becomes Indra (*Vāsava*) among the gods; He becomes the mind among the senses; He becomes the foremost reality among all things. There is no mantra other than *Oṃ namo nārāyaṇāya*, and no meditative worship other than Nārāyaṇa; nothing other than Nārāyaṇa is to be worshipped. All indeed becomes Nārāyaṇa—so it is known. Whoever studies this daily obtains all desires. He is purified from the killing of a Brahmin (*brahmahatyā*); he is purified from drinking liquor (*surāpāna*); he is purified from stealing gold (*svarṇasteya*); he is purified from violating the guru's bed (*gurutalpagamana*); he is purified from illicit sexual intercourse (*agamyāgamana*); he is purified from eating forbidden food (*abhakṣyabhakṣa*); he is purified from lesser sins (*upapātaka*) and great sins (*mahāpātaka*). He becomes one who has studied all the Vedas; he obtains the fruit of all Vedic sacrifices; he becomes the performer of all rites; he obtains the fruit of gifting earth extending to the four oceans; he becomes the foremost among the twice-born (*dvijottama*); he obtains the fruit of the fourfold human goals (*caturvarga*: *dharma*, *artha*, *kāma*, *mokṣa*). The celibate student (*brahmacārī*) becomes possessed of knowledge; the householder (*gṛhī*) becomes blessed with sons, grandsons, and great prosperity; the renunciate (*sannyāsī*) attains liberation (*mokṣa*)."
+Third section. The blessed Lord Brahmā said, “Whoever knows that Nārāyaṇa is supreme Brahman has Nārāyaṇa as his Self. The teaching sets forth the whole of reality as changeless and stainless. That Nārāyaṇa becomes the cosmic Person. Among the gods he is Indra. Among the faculties he is the mind. Among all things he is the foremost reality.
+
+“Om. Homage to Nārāyaṇa. There is no other mantra, no worship apart from Nārāyaṇa. One should contemplate nothing apart from Nārāyaṇa. Everything becomes Nārāyaṇa alone. So it is known.
+
+“Whoever studies this daily gains all he desires. He is purified of killing a Brahmin. He is purified of drinking liquor. He is purified of stealing gold. He is purified of sleeping with his teacher’s wife. He is purified of intercourse with a forbidden partner. He is purified of eating forbidden food. He is purified of lesser and greater offences.
+
+“He becomes one who studies all the Vedas. He gains the fruit of every sacrifice. He becomes the performer of every rite. He gains the fruit of giving away the earth bounded by the four oceans. He becomes foremost among the twice-born. He gains the fruit of the four aims of life. The student gains knowledge, the householder gains sons, grandsons and great wealth, and the renunciant gains liberation.”
 
 ### Explanation
 
-The third *khaṇḍa* opens by declaring *Oṃ namo nārāyaṇāya* supreme over all mantras and upāsanās, then sets out a traditional Dharmaśāstric *phalaśruti* asserting purification from the classic five *mahāpātakas* (great sins) and *upapātakas*, equivalence to complete Vedic study and earth-donation, and fulfillment suited to each stage of life (*āśrama*).
+The opening *nārāyaṇātmā vedaṃ* is difficult. This reading joins the first word to the knower just mentioned. The second could name the Veda but has no clear grammatical place. The negative verb after the words about worship is taken to cover the mantra as well. The passage lists six acts before it turns to lesser and greater offences as a whole.
 
 ## 1.18
 
@@ -231,11 +234,11 @@ This devotional *praṇāma* gathers major Vaiṣṇava divine names—linking c
 
 ### Meaning
 
-"All beings are known as the mutable (*tattva* / *kṣara*); the immutable is designated the Imperishable (*akṣara*); and the Supreme Person (*uttama puruṣa*) is declared to be Nārāyaṇa."
+“Beings bear the name of principles. The unchanging one is called imperishable. And the highest Person is called Nārāyaṇa.”
 
 ### Explanation
 
-Closely paralleling *Bhagavadgītā* 15.16–18 (*kṣara*, *akṣara*, and *puruṣottama*), this closing doctrinal verse places Nārāyaṇa above both perishable phenomena (*bhūtāni*) and the immutable *kūṭastha*.
+The word here is *tattva*, a principle or reality. A similar verse in Bhagavad Gita 15.16 calls beings *kṣara*, perishable. The two passages agree in calling the unchanging one imperishable.
 
 ## 1.23
 

@@ -31,31 +31,37 @@ This opening header states the title of the text (*Ātmopaniṣat*), centered on
 
 ### Meaning
 
-Where this manifold appearance of the Self has reached the state of total negation (*apahnavapada*), free from any counter-entity (*pratiyogivinirmukta*), the Supreme Self (*Paramātmā*) alone remains.
+Where this manifold display of the Self is no more, having passed into negation, the supreme Self remains, free of any counterpart.
 
 ### Explanation
 
-This opening *Muktika*-style stanza invokes the Advaitic principle of *apavāda* (sublation of superimposed multiplicity): when all apparent dualities are negated, what remains without rival or counterpart (*pratiyogi*) is non-dual *Paramātmā*.
+The placement of *na*, “not,” makes the opening difficult. This reading takes it as denying the display of multiplicity. The second line says that no second thing stands over against the supreme Self.
 
 ## 1.3
 
 ### Meaning
 
-Om. May we hear with our ears what is auspicious, O gods; may we see with our eyes what is auspicious, O holy ones worthy of sacrifice. Praising with steady limbs and bodies, may we attain the lifespan allotted by the gods.
+Om. May we hear good things with our ears, gods. May we see good things with our eyes, you who are worthy of sacrifice. Praising you with steady limbs and bodies, may we live out the life the gods have allotted us.
 
 ### Explanation
 
-This entry preserves the opening half of the *Atharvaveda* peace invocation (*Śāntipāṭha*, from *Ṛgveda* 1.89.8), praying for clarity of the senses and physical longevity for spiritual study.
+The invocation asks for the health to hear, see and praise. In the written form of *tuṣṭuvāṃsaḥ*, “praising,” a separate nasal sign interrupts the word.
 
 ## 1.4
 
 ### Meaning
 
-Om. Peace, peace, peace. Om. Now Aṅgiras [declared]: "Threefold was the *Puruṣa* born—the outer self (*ātmā*), the inner self (*antarātmā*), and the Supreme Self (*paramātmā*). Skin, hide, flesh, hair, thumbs, fingers, backbone, nails, ankles, belly, navel, generative organ, hips, thighs, cheeks, ears, eyebrows, forehead, arms, sides, head, and eyes exist; that which is born and dies—this is the *ātmā* [the physical self]. Now the *antarātmā* is [constituted by] earth, water, fire, air, and space, desire, aversion, pleasure, pain, lust, delusion, conceptual thought (*vikalpa*), beginningless memory-traces (*smṛtiliṅga*), high, low, and circumflex accents (*udātta*, *anudātta*, *svarita*), short, long, and prolated vowels (*hrasva*, *dīrgha*, *pluta*), stumbling, roaring, bursting forth, rejoicing, dancing, singing, instrumental music, dissolution, and yawning/expansion—the hearer, smeller, taster, impeller, and doer, the knowing self (*vijñānātmā puruṣa*), who performs specific acts of hearing, smelling, drawing in, and action in relation to Purāṇas, Nyāya, Mīmāṃsā, and Dharmaśāstras—this is the *antarātmā*. Now the *paramātmā* is to be meditated upon as the Imperishable (*yathākṣara*). Whether through breath-restraint (*prāṇāyāma*), sensory withdrawal (*pratyāhāra*), concentration (*dhāraṇā*), meditation (*dhyāna*), absorption (*samādhi*), yoga, inference, or self-inquiry—whether conceived as a banyan seed or a *śyāmāka* millet grain or a hundred-thousandth part of a hair's tip—through such imaginings He is attained [yet] not grasped as an object: He is neither born nor dies, neither dries up nor is wetted, neither burns nor trembles, is neither pierced nor cut; devoid of qualities (*nirguṇa*), existing as the Witness (*sākṣibhūta*), pure, partless Self (*niravayavātmā*), solitary (*kevala*), subtle, free from possessiveness (*nirmama*), stainless (*nirañjana*), changeless (*nirvikāra*), devoid of sound, touch, form, taste, and smell, free from thought-constructs (*nirvikalpa*), free from expectancy (*nirākāṅkṣa*), all-pervading, unthinkable, indescribable; He purifies the impure and unholy; actionless, for Him there is no cycle of rebirth (*saṃsāra*)."
+Om. Peace, peace, peace. Om. Then Aṅgiras said, “The person was born threefold as the self, the inner self and the supreme Self.
+
+“There are skin, hide, flesh, hair, thumbs, fingers, backbone, nails, ankles, belly, navel, genital organ, hips, thighs, cheeks, ears, eyebrows, forehead, arms, sides, head and eyes. That which is born and dies is the self.
+
+“Now for what is called the inner self. Earth, water, fire, air, space, desire, aversion, pleasure, pain, lust, delusion, distinctions of thought, the marks of beginningless memory, raised and unraised accents, short, long and prolonged sounds, stumbling, roaring, bursting forth, rejoicing, dancing, singing, instrumental music, dissolution, yawning and the like belong here. The person whose nature is knowing hears, smells, tastes, leads and acts. The Purāṇas, logic, Vedic interpretation and the treatises on duty come under this head. He distinguishes the activities of hearing, smelling and drawing things in. This is the inner self.
+
+“Now for what is called the supreme Self. It is to be contemplated as the imperishable. One who reflects on the Self practises control of the breath, withdrawal of the senses, concentration, meditation, absorption, yoga and inference. One may conceive of a banyan seed, a grain of millet or the tip of a hair divided into a hundred thousand parts. The Self is attained, yet it eludes perception. It is never born and never dies. It neither dries up nor gets wet. It cannot be burnt, shaken, split or cut. It has no attributes. It stands as witness, pure, without parts, alone, subtle, free from the sense of ‘mine,’ stainless and unchanging. It is free of sound, touch, form, taste and smell, of distinctions and longing. It pervades everything. It is beyond thought and calls for close contemplation. It purifies what is impure and unclean. It is free of action. For it there is no cycle of rebirth.”
 
 ### Explanation
 
-This prose core represents the ancient *Ātmopaniṣad* of the *Atharvaveda*. Aṅgiras systematically distinguishes three levels of selfhood: (1) *ātmā*—the mortal anatomical body listed head-to-foot; (2) *antarātmā*—the empirical, cognitive, and linguistic self (*vijñānātmā*) shaped by the five elements, emotions, speech-accents, arts, and scriptural study; and (3) *paramātmā*—the transcendent Witness (*sākṣin*) beyond all yogic visualizations of minute size (*vaṭakaṇikā*, *vālāgra*), sharing the immortal negative attributes of *Bhagavad Gītā* 2.23–24 and *Kaṭha Upaniṣad*.
+Aṅgiras distinguishes the body that is born and dies, the inner person who perceives and acts, and the witness. The long compound linking the disciplines, the contemplative and the banyan seed has a difficult construction. The seed, grain and divided hair give the mind images of subtlety. The text then pairs attainment with the absence of perception. The reading *nirvarṇya* can suggest something to be closely considered or described.
 
 ## 1.5
 
@@ -101,21 +107,21 @@ Bondage does not come from the mere perception of phenomena, but from attributin
 
 ### Meaning
 
-Whereas the appearance of it as unreal (*asatyatvena*) is what brings rebirth to an end. To know "This is a pot," what external rule or precondition is required?
+Seeing the world as unreal, in turn, brings the cycle of rebirth to an end. To recognise that this is a pot, what condition is needed—
 
 ### Explanation
 
-Recognizing the world as *mithyā* (non-real/dependent appearance) halts *saṃsāra*. The second half introduces an epistemological question continued in `1.10`: recognizing an immediately present object like a pot requires no artificial ritual—only an unobstructed means of knowledge (*pramāṇa*).
+The question continues into the next verse. The pot is an ordinary example of an object one can recognise when the means of knowing it works properly.
 
 ## 1.10
 
 ### Meaning
 
-That in whose presence—even without elaborate perfection of valid means of knowledge—cognition of objects occurs: this Self (*Ātman*) is eternally established (*nityasiddha*) and shines whenever valid cognition takes place.
+—apart from a sound means of knowledge, in whose presence the idea of the object arises? This Self, eternally established, shines forth when the means of knowledge is present.
 
 ### Explanation
 
-Unlike external objects that depend on external instruments to be known, *Ātman* is *svaprakāśa* and *nityasiddha*—the ever-present ground of awareness presupposed by every act of knowing.
+The word *vinā*, “apart from,” completes the question about the pot. The text distinguishes the means by which the Self is recognised from its existence, which is already established.
 
 ## 1.11
 
@@ -131,41 +137,41 @@ Using the stock Vedāntic illustration "I am Devadatta," the verse argues that i
 
 ### Meaning
 
-In the same way, for this knower of Brahman, there is the direct knowing "I am Brahman" (*Brahmāham*). Like the sun, by whose radiance the entire universe is illumined—
+Likewise the knower of Brahman knows, “I am Brahman.” The whole world is lit by his radiance as by the sun—
 
 ### Explanation
 
-Just as personal self-recognition is immediate, so *Brahmāham* (*Ahaṃ Brahmāsmi*) is self-evident awareness for the *Brahmavid*, whose consciousness is compared to the sun illuminating everything else (spanning into `1.13`–`1.14`).
+The name Devadatta in the preceding line illustrates how readily one recognises oneself. The sun opens a new comparison that continues in the next verse.
 
 ## 1.13
 
 ### Meaning
 
-—what could possibly illumine That, when the non-Self is unreal and insignificant? The Vedas, treatises, Purāṇas, and all the elements too—
+—what in the insubstantial, unreal world of things other than the Self could illuminate him? The Vedas, the treatises, the Purāṇas and all beings too—
 
 ### Explanation
 
-Extending the solar analogy (*na tatra sūryo bhāti*, *Kaṭha* 2.2.15), nothing insentient or derivative (*anātmaka*) can reveal the Self, which is the light of all lights.
+The question reverses the image of sunlight. If the world appears by the light of the knower, what in that world could light up the knower? The sentence about the scriptures continues in the next verse.
 
 ## 1.14
 
 ### Meaning
 
-—by whom all these acquire their meaning, what indeed could illumine that Knower (*vijñātāram*)? Abandoning hunger and bodily distress, a child plays happily with a toy/object (*vastuni*);
+—all have meaning through that knower. What could illuminate him? A child sets aside hunger and bodily discomfort and plays with something at hand.
 
 ### Explanation
 
-Directly echoing Yājñavalkya's famous question in *Bṛhadāraṇyaka Upaniṣad* 2.4.14 (*vijñātāram are kena vijānīyāt*), the text asks how the ultimate Subject could ever be objectified, then shifts to the simile of a carefree child engrossed in play—completed in `1.15`.
+The question about the knower gives way to a child absorbed in play. The next verse compares the child’s delight with that of a sage.
 
 ## 1.15
 
 ### Meaning
 
-—just so the wise one delights, free from "mine" (*nirmama*), free from "I" (*nirahaṃ*), happy. Free from desires, assuming forms free of craving (*niṣkāmarūpī*), the sage wanders alone (*ekacara*).
+Just so the knower delights, happy and free of ‘mine’ and ‘I.’ The sage wanders alone among the objects of desire, himself without desire.
 
 ### Explanation
 
-Like a child indifferent to social prestige or physical discomfort, the realized sage (*vidvān*) moves freely without possessiveness (*mamatā*) or egoism (*ahaṃkāra*).
+The verse puts *kāmān*, objects of desire, beside *niṣkāmarūpī*, one whose nature is free of desire. What changes is the sage’s relation to things he encounters.
 
 ## 1.16
 
@@ -191,81 +197,81 @@ Echoing *Bhagavad Gītā* 4.20 and 13.31, the sage remains untouched by agency (
 
 ### Meaning
 
-Though embodied, he is disembodied (*aśarīra*); though seemingly circumscribed, he is all-pervading. Him, this knower of Brahman who is ever disembodied, nowhere—
+Though embodied he is bodiless. Though confined he is everywhere. This knower of Brahman is always bodiless. Nowhere—
 
 ### Explanation
 
-Bridging into `1.19`, this verse echoes *Chāndogya Upaniṣad* 8.12.1: to be free of body-identification is already to be *aśarīra* ("bodiless") even while living.
+The same man can be located by pointing to his body. As the Self he is said to be present everywhere.
 
 ## 1.19
 
 ### Meaning
 
-—do pleasure and pain touch, nor indeed good and evil. Because it appears as though swallowed by darkness [Rāhu], the sun, though unswallowed, is by people—
+—do the pleasant and the unpleasant touch him, nor good and evil. The sun appears to have been swallowed by darkness. Though it has not been swallowed, people—
 
 ### Explanation
 
-Drawing directly on *Chāndogya* 8.12.1 (*na ha vai saśarīrasya sataḥ priyāpriyayor apahatir asti...*) and introducing the solar eclipse simile completed in `1.20`, the text explains how the sage remains untouched by dualities.
+The text separates *śubhā śubhe*. Read together as *śubhāśubhe*, the pair means good and evil. The second half turns to an eclipse and asks what observers take to be happening to the sun.
 
 ## 1.20
 
 ### Meaning
 
-—said through delusion to be "eclipsed," without knowing the true nature of the sun. In the very same way, the foremost knower of Brahman, utterly freed from the bonds of body and the rest—
+—mistakenly call it ‘swallowed’ because they do not know the nature of the thing itself. In the same way, the foremost knower of Brahman is free from the bonds of the body and the rest—
 
 ### Explanation
 
-During a solar eclipse, observers mistakenly attribute darkness to the sun itself; likewise, onlookers misread the sage's physical appearance, as completed in `1.21`.
+The same word for being swallowed appears in the statement of what people see and in their mistaken account of the sun. The next verse applies the comparison to a living sage.
 
 ## 1.21
 
 ### Meaning
 
-—fools regard as embodied because they see the mere appearance of a body. Like a sloughed-off snake-skin (*ahinirlvayanī*), this liberated body simply remains.
+—yet the deluded take him for an embodied person because they see a body before them. The body he has left behind remains like a skin shed by a snake.
 
 ### Explanation
 
-Citing the famous *Bṛhadāraṇyaka Upaniṣad* (4.4.7) image of a snake's cast-off skin (*ahinirlvayanī*), the physical body of a *jīvanmukta* is viewed as an abandoned shell with which the Self no longer identifies.
+The next verse explains how the body can still move even though the knower is said to have cast it off.
 
 ## 1.22
 
 ### Meaning
 
-Driven hither and thither in some way by the vital wind (*prāṇavāyu*), just as a log of wood is carried by a river current to low and high ground—
+The vital breath moves it here and there. Just as a current carries a piece of wood to low ground and high—
 
 ### Explanation
 
-The simile of a piece of driftwood (*dāru*) borne passively by a stream illustrates *prārabdha-karma* moving the sage's body without personal volition or resistance (completed in `1.23`).
+The driftwood follows the current wherever it goes. In the next verse the body follows the course of destiny.
 
 ## 1.23
 
 ### Meaning
 
-—by destiny (*daiva*) the body is led into experiences in due time. Abandoning the path of the visible and the invisible, whoever abides in the solitary Self (*kevalātmanā*)—
+—so destiny carries the body into its experiences as their time comes. Whoever gives up moving between what can be singled out and what cannot, and abides as the Self alone—
 
 ### Explanation
 
-*Daiva* here stands for *prārabdha* (fructifying past action) governing the body's remaining course, while the sage himself abides untouched in *kevalātman*.
+The word *daiva* names destiny as the current that bears the body along. The second line begins a new sentence. *Lakṣya* and *alakṣya* can mean what is and is not an object of attention.
 
 ## 1.24
 
 ### Meaning
 
-—is himself directly Śiva; this is the supreme knower of Brahman. While still living he is ever liberated (*jīvanmukta*), fulfilled in his purpose, the highest knower of Brahman.
+—is Śiva himself, directly present, the highest knower of Brahman. Even while living he is always free. This foremost knower of Brahman has accomplished his purpose.
 
 ### Explanation
 
-The sentence begun in `1.22` concludes by identifying the realized sage directly with Śiva and affirming *jīvanmukti* (liberation in life) and *kṛtārthatā* (having nothing left to achieve).
+The subject of the sentence comes from the second half of the preceding verse. The sage’s freedom is said to hold even during his lifetime.
 
 ## 1.25
 
 ### Meaning
 
-Through the destruction of limiting adjuncts (*upādhis*), the true Brahman-knower attains the non-dual Brahman itself—just as a stage-actor (*śailūṣa*), in the presence or absence of his costume (*veṣa*), remains the same man—
+When limiting conditions fall away, he who is already Brahman attains Brahman without a second. Just as an actor remains a man with or without his costume—
 
 ### Explanation
 
-Verses `1.25`–`1.28` present three classic Advaita analogies for *videhamukti* (liberation upon shedding the body/adjuncts): first, the actor (*śailūṣa*) whose identity never changes whether he puts on or takes off theatrical attire (*upādhi*).
+The first line uses Brahman twice. The sage already is what he attains. The actor’s costume gives the first of three comparisons for the disappearance of a limiting condition.
 
 ## 1.26
 
@@ -301,21 +307,21 @@ The fluid metaphor completes here, defining *videhakaivalya* as undivided *sanm�
 
 ### Meaning
 
-Having attained the state of Brahman, this ascetic does not return again. Ignorance and the body (*avidyādivarṣmaṇaḥ*) have been burned by the realization of pure existence (*sadātmakatva-vijñāna*)—
+Having come to be Brahman, this ascetic never returns. His knowledge that his own nature is being has burnt away the body made of ignorance and all that follows from it.
 
 ### Explanation
 
-Affirming non-return (*anāvartana*, echoing *Chāndogya* 8.15.1), this stanza explains that knowledge of pure Being consumes *avidyā* and its bodily projection—leading into the radical question in `1.30`.
+The second line runs into the question in the next verse. The break in the supplied text separates *dagdhā* from *vidyādi*. Reading across it as *dagdha-avidyādi* gives the sense of ignorance consumed by knowledge.
 
 ## 1.30
 
 ### Meaning
 
-—for one who has thus become Brahman, whence could rebirth arise for Brahman? Bondage and liberation, fabricated by *māyā*, do not in reality exist in one's own Self.
+Since he has become Brahman, how could Brahman come into being? Bondage and release, fashioned by māyā, have no real existence in one’s own Self.
 
 ### Explanation
 
-Once it is seen that the Self was never other than Brahman, both bondage (*bandha*) and liberation (*mokṣa*) are recognized as constructs of *māyā* (*māyāklṛptau*) rather than real transformations of the Self.
+The question about a further birth leads to a more general statement. Both being bound and being released belong to the appearance fashioned by māyā.
 
 ## 1.31
 
@@ -325,27 +331,27 @@ Just as in a motionless rope there is the appearance and disappearance of a snak
 
 ### Explanation
 
-Using the canonical *rajju-sarpa* (rope-snake) analogy, the text explains that "bondage" is merely *āvṛti* (illusory veiling/superimposition) and "liberation" is the cessation of that illusion—leaving the underlying rope unchanged throughout.
+A snake seems to appear and disappear while the rope stays still. The form *avṛteḥ* is read here in the sense of *āvṛteḥ*, “of a covering,” in light of the following verse.
 
 ## 1.32
 
 ### Meaning
 
-Yet Brahman has no veiling anywhere; because of the non-existence of any second thing, it is ever unveiled. Both the notion "it exists" and the notion "it does not exist" regarding a reality—
+Yet nothing covers Brahman anywhere. It is uncovered because no second thing exists. The two thoughts about a thing, “It exists” and “It does not exist”—
 
 ### Explanation
 
-Pushing the Advaitic analysis further (into `1.33`), the text denies even *āvṛti* from the ultimate standpoint: since no second entity exists to cover Brahman, Brahman is eternally *anāvṛta* (unveiled).
+How could anything cover Brahman if nothing else exists? The reading of *āvṛtti* here as a covering follows *anāvṛtam*, “uncovered,” in the same line. The two thoughts introduced in the second line are discussed in the next verse.
 
 ## 1.33
 
 ### Meaning
 
-—are qualities solely of the intellect (*buddhi*), not of the eternal Reality. Therefore those two—bondage and liberation—are conjured by *māyā* and are not in the Self.
+—are properties of the intellect alone. They do not belong to eternal reality. Thus māyā fashions the pair, bondage and liberation. Neither exists in the Self.
 
 ### Explanation
 
-Conceptual affirmations and negations ("exists" / "does not exist") belong to the finite *buddhi*, not to the immutable Self, confirming once more that bondage and liberation are projections of *māyā*.
+An assertion and its denial can succeed each other in the mind. The text asks us to distinguish those changes from any change in the Self.
 
 ## 1.34
 
@@ -371,21 +377,21 @@ This famous stanza reproduces *Māṇḍūkya Kārikā* 2.32 (Gauḍapāda) verb
 
 ### Meaning
 
-Such is the Upanishad. Om. May we hear with our ears what is auspicious, O gods; may we see with our eyes what is auspicious, O holy ones worthy of sacrifice. Praising with steady limbs and bodies, may we attain the lifespan allotted by the gods.
+Thus ends the Upanishad. Om. May we hear good things with our ears, gods. May we see good things with our eyes, you who are worthy of sacrifice. Praising you with steady limbs and bodies, may we live out the life the gods have allotted us.
 
 ### Explanation
 
-The closing formula *ity upaniṣat* seals the teaching, followed by the recapitulation of the *Atharvaveda* peace chant (*Śāntipāṭha*).
+The words *ity upaniṣat* mark the end of the teaching. The request for healthy eyes, ears and bodies returns from the opening invocation.
 
 ## 1.37
 
 ### Meaning
 
-Om. Peace, peace, peace. Hariḥ Om Tat Sat.
+Om. Peace, peace, peace. Hari. Om. That is real.
 
 ### Explanation
 
-The threefold repetition of *śānti* and the sacred declaration *Hariḥ Om Tat Sat* formally close the *Ātmopaniṣat*.
+The call to Hari and the three words *Om Tat Sat* follow the threefold prayer for peace. The closing *sat* means what is, the real.
 
 ## Sources
 

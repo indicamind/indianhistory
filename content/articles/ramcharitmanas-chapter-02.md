@@ -5075,17 +5075,17 @@ Rāma performs his own filial funeral offerings (*śrāddha* / *piṇḍadāna*)
 
 ### Meaning
 
-Performing his father's rites as prescribed in the Vedas, he who is the sun to the darkness of sin became ritually "pure"—he whose name is a fire to the cotton-heap of sins, and remembering whom is the root of all auspiciousness! That he became "purified" is approved by saints—just as one invokes the celestial Gaṅgā at pilgrimage sites! When two days had passed after purification, affectionate Rāma spoke to the Guru: "Lord, all these people are utterly miserable, subsisting only on tubers, roots, fruits, and water! Watching Bharata and his brother, the ministers, and all the mothers, each moment passes for me like an aeon! Please return to the city with everyone; you are here, and the King is in Indra's heaven! I have said much and been forward—do whatever is proper, Master!"
+Performing his father's rites as prescribed in the Vedas, he who is the sun to the darkness of sin became ritually "pure"—he whose name is a fire to the cotton-heap of sins, and remembering whom is the root of all auspiciousness! That he became "purified" is approved by saints—just as one invokes the holy places in the waters of the Gaṅgā! When two days had passed after purification, affectionate Rāma spoke to the Guru: "Lord, all these people are utterly miserable, subsisting only on tubers, roots, fruits, and water! Watching Bharata and his brother, the ministers, and all the mothers, each moment passes for me like an aeon! Please return to the city with everyone; you are here, and the King is in Indra's heaven! I have said much and been forward—do whatever is proper, Master!"
 
 ### Explanation
 
-Just as priests ritualistically invoke the Gaṅgā into water that is already Gaṅgā water, Rāma undergoes Vedic purification to honor social *maryādā*—then urges Vasiṣṭha to take the suffering crowd back to Ayodhyā before discussing the throne.
+The Gaṅgā is itself holy, yet bathers invoke the sacred places in its water. In the same way Rāma, whose very name destroys sin, observes the rites of purification for his father. He then asks Vasiṣṭha to take the people back to Ayodhyā.
 
 ## 2.507
 
 ### Meaning
 
-"O bridge of dharma and abode of mercy, Rāma, why would you not speak thus? The distressed people have seen your sight for two days—now let them find relief!" (248)
+"O bridge of dharma and abode of mercy, Rāma, why would you not speak thus? Let these distressed people find some comfort in seeing you for a couple of days." (248)
 
 ### Explanation
 
@@ -5115,7 +5115,7 @@ The harmony of Citrakūṭa refreshes the grief-stricken city-dwellers.
 
 ### Meaning
 
-Forest-dwelling Kolas, Kirātas, and Bhīlas filled lovely leaf-cups with pure, delicious honey sweet as nectar and piles of tubers, roots, fruits, and sprouts! Offering them respectfully with salutations to everyone, they named the tastes, varieties, and qualities of each! The people offered generous payment, yet they would not take it—swearing oaths by Rāma if anyone tried to press it back! Overwhelmed with love, they spoke gentle words; recognizing their affection, saintly people accepted: "You are virtuous souls and we lowly Niṣādas; we obtained your sight by Rāma's grace! Your sight is utterly unattainable to us, like a stream of the celestial Gaṅgā in a desert land! Merciful Rāma has favored the Niṣādas—just as the king is, so should his household and subjects be!"
+Forest-dwelling Kolas, Kirātas, and Bhīlas filled lovely leaf-cups with pure, delicious honey sweet as nectar and piles of tubers, roots, fruits, and sprouts! Offering them respectfully with salutations to everyone, they named the tastes, varieties, and qualities of each! The people offered generous payment, yet they would not take it—if anyone tried to return the gifts, they appealed to them in Rāma's name! Overwhelmed with love, they spoke gentle words; recognizing their affection, saintly people accepted: "You are virtuous souls and we lowly Niṣādas; we obtained your sight by Rāma's grace! Your sight is utterly unattainable to us, like a stream of the celestial Gaṅgā in a desert land! Merciful Rāma has favored the Niṣādas—just as the king is, so should his household and subjects be!"
 
 ### Explanation
 
@@ -5145,7 +5145,7 @@ With disarming candor, the Kolas and Kirātas confess their former poverty and r
 
 ### Meaning
 
-All began praising their fortune and speaking affectionate words; watching their speech, bearing, and love for Sītā and Rāma's feet, they found joy! Hearing the words of the Kolas and Bhīlas, the men and women of the city thought lightly of their own love; says Tulsīdās, by the grace of the jewel of the Raghu race, iron floats along with a gourd!
+All began praising their fortune and speaking affectionate words; watching their speech, bearing, and love for Sītā and Rāma's feet, they found joy! Hearing the words of the Kolas and Bhīlas, the men and women of the city thought lightly of their own love; says Tulsīdās, by the grace of the jewel of the Raghu race, a gourd floats across carrying iron with it!
 
 ### Explanation
 
@@ -5175,7 +5175,7 @@ In a striking mystical detail, Sītā uses her *yogamāyā* to multiply herself 
 
 ### Meaning
 
-No sleep by night, no hunger by day—Bharata was distraught, purified by anxious thought, like a fish submerged in shallow mud distressed by dwindling water! (252)
+Bharata could neither sleep at night nor eat by day. His concern was pure, but it tormented him like a fish left in the mud of a hollow as the water recedes. (252)
 
 ### Explanation
 
@@ -5185,7 +5185,7 @@ While the citizens enjoy Citrakūṭa's serenity, Bharata wastes away in anxiety
 
 ### Meaning
 
-"Through my mother as pretext, Time played a wicked trick, like blight striking ripening rice! By what means can Rāma's coronation take place? No single device is clear to me! He will surely return if he heeds the Guru's command—yet the sage himself will only speak after reading Rāma's wish! Would Raghunātha return at his mother's bidding—or would Rāma's mother [Kauśalyā] ever insist? What weight has a mere servant like me, and on top of that an evil hour and adverse Fate! If I insist stubbornly, that is an utter sin—a servant's duty is heavier than Śiva's mountain [Kailāsa]!" Not a single plan settled in his mind; thinking thus, the night passed for Bharata. Bathing at dawn and bowing to the Lord, as he sat down, the sage [Vasiṣṭha] sent to summon him.
+"Through my mother as pretext, Time played a wicked trick, like blight striking ripening rice! By what means can Rāma's coronation take place? No single device is clear to me! He will surely return if he heeds the Guru's command—yet the sage himself will only speak after reading Rāma's wish! Raghunātha would return at his mother's bidding. But would Rāma's mother [Kauśalyā] ever insist? What weight has a mere servant like me, and on top of that an evil hour and adverse Fate! If I insist stubbornly, that is an utter sin—a servant's duty is heavier than Śiva's mountain [Kailāsa]!" Not a single plan settled in his mind; thinking thus, the night passed for Bharata. Bathing at dawn and bowing to the Lord, as he sat down, the sage [Vasiṣṭha] sent to summon him.
 
 ### Explanation
 
@@ -5195,7 +5195,7 @@ Bharata's midnight soliloquy isolates his exact moral bind: he cannot *command* 
 
 ### Meaning
 
-Bowing at the Guru's lotus feet and taking his seat on command, all brāhmaṇas, leading citizens, ministers, and courtiers assembled. (253)
+Bharata bowed at his teacher’s lotus feet and sat down with his permission. The Brahmins, leading citizens, ministers and all the councillors came together. (253)
 
 ### Explanation
 
@@ -5215,7 +5215,7 @@ Vasiṣṭha anchors the assembly in theological realism: Rāma is not a helples
 
 ### Meaning
 
-"By respecting Rāma's wishes lies the welfare of us all! Understanding this wisely, all of you now agree together on what is best!" (254)
+"The good of us all depends on honoring Rāma's command and his wishes. Understanding this wisely, all of you now agree together on what is best!" (254)
 
 ### Explanation
 
@@ -5225,7 +5225,7 @@ Vasiṣṭha warns the council against trying to coerce Rāma against his pledge
 
 ### Meaning
 
-"Rāma's coronation brings joy to all—that one path is the root of auspiciousness and gladness! Think and tell us by what plan Raghurāya may return to Ayodhyā!" Everyone listened reverently to the great sage's words, steeped in statecraft, supreme truth, and true welfare; no reply came, and people stood bewildered. Then Bharata bowed his head and folded his hands: "In the solar race there have been many kings, each greater than the last; for all of them, father and mother were the cause of birth, while Providence dispensed good and evil karma—yet it was your blessing, as the world knows, that crushed sorrow and created every blessing! O Master, you who have checked even the course of Fate—who can overturn the resolve you have resolved?"
+"Rāma's coronation brings joy to all—that one path is the root of auspiciousness and gladness! Think and tell us by what plan Raghurāya may return to Ayodhyā!" Everyone listened reverently to the great sage's words, steeped in statecraft, supreme truth, and true welfare; no reply came, and people stood bewildered. Then Bharata bowed his head and folded his hands: "In the solar race there have been many kings, each greater than the last; for all of them, father and mother were the cause of birth, while Providence dispensed good and evil karma—yet it was your blessing, as the world knows, that crushed sorrow and created every blessing! O Master, you who have checked even the course of Fate—who could thwart you once you have made up your mind?"
 
 ### Explanation
 
@@ -5265,7 +5265,7 @@ Bharata urges Vasiṣṭha to enforce his own proposal on Rāma.
 
 ### Meaning
 
-Hearing Bharata's words and seeing his love, the sage together with the assembly grew transported beyond bodily awareness! Bharata's great glory was an ocean, and the sage's intellect stood upon the shore like a helpless woman—searching in mind for a way to cross to the far shore, yet finding neither skiff, ship, nor raft! Who else could describe Bharata's greatness—can a pond-shell ever contain the ocean? Bharata pleased the sage within his heart, and together with the company they went to Rāma. Offering salutation to the Lord, they took fine seats, all sitting at the sage's bidding. Then the great sage spoke thoughtfully, suited to place, time, and occasion: "Listen, Rāma, all-knowing and wise, treasury of dharma, statecraft, virtue, and wisdom!"
+Hearing Bharata's words and seeing his love, the sage together with the assembly grew transported beyond bodily awareness! Bharata's great glory was an ocean, and the sage's intellect stood upon the shore like a helpless woman—searching in mind for a way to cross to the far shore, yet finding neither skiff, ship, nor raft! Who else could describe Bharata's greatness—can the ocean fit inside a pond or a shell? Delighted with Bharata, the sage went with the assembly to Rāma. The Lord bowed and offered him a fine seat. At the sage's bidding everyone sat down. Then the great sage spoke thoughtfully, suited to place, time, and occasion: "Listen, Rāma, all-knowing and wise, treasury of dharma, statecraft, virtue, and wisdom!"
 
 ### Explanation
 
@@ -5285,7 +5285,7 @@ Rather than imposing the substitution unilaterally, Vasiṣṭha asks Rāma hims
 
 ### Meaning
 
-"Distressed people speak without weighing consequences—a gambler sees only his own throw!" Hearing the sage's words, Raghurāya said: "Master, the remedy lies in your own hands! Everyone's good lies in respecting your wishes; carrying out your command gladly is true speech! First, whatever command you give *me*, I will accept upon my head and obey that instruction! Then whatever you order each person, all will carry it out in every way as humble service!" Said the sage: "Rāma, you have spoken truly—yet Bharata's love has left no room for calculation! That is why I say again and again: my intellect has fallen under the sway of Bharata's devotion! In my judgment, keeping Bharata's wishes in mind, whatever is done will be auspicious—Śiva is witness!"
+"Distressed people speak without weighing consequences—a gambler sees only his own throw!" Hearing the sage's words, Raghurāya said: "Master, the remedy lies in your own hands! Everyone's good lies in respecting your wishes; we shall be glad to carry out your orders. I speak the truth. First, whatever command you give *me*, I will accept upon my head and obey that instruction! Then whatever you order each person, all will carry it out in every way as humble service!" Said the sage: "Rāma, you have spoken truly—yet Bharata's love has left no room for calculation! That is why I say again and again: my intellect has fallen under the sway of Bharata's devotion! In my judgment, keeping Bharata's wishes in mind, whatever is done will be auspicious—Śiva is witness!"
 
 ### Explanation
 
@@ -5325,7 +5325,7 @@ With both Vasiṣṭha and Rāma yielding the floor to him, Bharata suddenly car
 
 ### Meaning
 
-Hearing the sage's words and reading Rāma's wish—seeing both Guru and Master fully favorable—Bharata perceived the whole burden resting upon his own head, fell silent, and reflected. Rising in the assembly with thrilled body, tears of love welled in his lotus eyes: "The lord of sages has already spoken on my behalf—what more can I say beyond that? I know my Lord's nature: he never feels anger even toward an offender! Toward me he has special grace and affection; even at play I never saw a trace of annoyance in him! From childhood I never left his company, and he never once broke my heart! I have watched the Lord's way of grace: even when I lost at games, he let me win!"
+Hearing the sage's words and reading Rāma's wish—seeing both Guru and Master fully favorable—Bharata perceived the whole burden resting upon his own head, fell silent, and reflected. He rose in the assembly, his whole body tingling. Tears of love welled in his lotus eyes: "The lord of sages has already spoken on my behalf—what more can I say beyond that? I know my Lord's nature: he never feels anger even toward an offender! Toward me he has special grace and affection; even at play I never saw a trace of annoyance in him! From childhood I never left his company, and he never once broke my heart! I have watched the Lord's way of grace: even when I lost at games, he let me win!"
 
 ### Explanation
 
@@ -5365,21 +5365,21 @@ Bharata refuses to argue his own innocence, appealing directly to Rāma and Vasi
 
 ### Meaning
 
-"The king's death upholding his pledge of love, and my mother's crooked mind—the whole world is witness! The distraught mothers cannot be borne to look upon, and the men and women of the city burn in unbearable fever! That I alone am the root of all calamity—hearing and understanding this, I endured every piercing pang! Hearing that Raghunātha departed to the forest in hermit garb with Lakṣmaṇa and Sītā, walking barefoot without sandals—Śaṅkara is witness, I survived even that blow! Again, seeing the Niṣāda's love, my diamond-hard heart did not split open! Now I have come and seen everything with my own eyes—this dull soul survives and endures all!"
+"The king's death upholding his pledge of love, and my mother's crooked mind—the whole world is witness! I cannot bear to look at our distraught mothers, and the men and women of the city burn in unbearable fever! That I alone am the root of all calamity—hearing and understanding this, I endured every piercing pang! Hearing that Raghunātha departed to the forest in hermit garb with Lakṣmaṇa and Sītā, walking barefoot without sandals—Śaṅkara is witness, I survived even that blow! Again, seeing the Niṣāda's love, my heart, hard as a thunderbolt, did not split open! Now I have come and seen everything with my own eyes—while it lives, this dull soul bears everything. At the sight of those three, even snakes and scorpions on the road give up their deadly venom and fierce anger.
 
 ### Explanation
 
-Bharata recounts every blow he survived since returning from Kekaya, marveling at his own endurance.
+Bharata recalls each blow and reproaches himself for surviving it. The final lines lead straight into his question about Kaikeyī.
 
 ## 2.536
 
 ### Meaning
 
-"They at whose sight venomous snakes and fierce scorpions along the path shed their deadly poison and fury—even to her those very Raghunandana, Lakṣmaṇa, and Sītā seemed enemies! Leaving aside her son, to whom else would Providence make endure such unbearable agony?" (262)
+“Yet my mother took those very three, Rāma, Lakṣmaṇa and Sītā, for enemies. Whom else but her son should fate make bear this unbearable pain?” (262)
 
 ### Explanation
 
-By contrasting even forest reptiles melting at Rāma's sight with Kaikeyī's hostility, Bharata concludes that he alone deserves to suffer the consequences.
+Bharata contrasts the response of even the snakes and scorpions on the road with his mother’s hostility. He feels the consequences should fall on him.
 
 ## 2.537
 
@@ -5445,11 +5445,11 @@ Bṛhaspati applauds the gods' shift from intrigue to reverence for Bharata.
 
 ### Meaning
 
-"Serving the servant of Sītā's Lord is as lovely as a hundred wishing-cows [*Kāmadhenu*]! Since devotion to Bharata has entered your minds, cast off anxiety—Providence has set everything right! Behold, king of gods, Bharata's majesty: by spontaneous nature Raghurāya is won over by him! Steady your minds, O gods, and fear not—know Bharata to be Rāma's own shadow!" While the preceptor of the gods listened to the gods' anxious thoughts, the all-knowing Lord [Rāma] felt tender hesitation, and Bharata knew in his heart the burden resting upon his head—devising ten million calculations silently within! After pondering carefully, his mind reached a firm settlement: "My true welfare lies in Rāma's command! Abandoning his own vow, he honored mine, showing no small kindness and love!"
+"Serving the servant of Sītā's Lord is as lovely as a hundred wishing-cows [*Kāmadhenu*]! Since devotion to Bharata has entered your minds, cast off anxiety—Providence has set everything right! Behold, king of gods, Bharata's majesty: by spontaneous nature Raghurāya is won over by him! Steady your minds, O gods, and fear not—know Bharata to be Rāma's own shadow!" The deliberations and anxiety of the gods and their teacher, and the hesitation of the Lord who knows all hearts, weighed on Bharata. He knew the burden rested on his own head and turned over countless possibilities in his mind. After pondering carefully, his mind reached a firm settlement: "My true welfare lies in Rāma's command! Abandoning his own vow, he honored mine, showing no small kindness and love!"
 
 ### Explanation
 
-Bharata sees the trap his own demand would spring: if he forces Rāma back, Rāma breaks his own and Daśaratha's truth purely to spare Bharata's feelings. Bharata refuses to exploit his Master's love.
+The supplied *suno* makes the transition from the gods’ deliberations to Bharata’s thoughts difficult to construe. Bharata sees what his request could cost Rāma, who is ready to set his own vow aside for his brother’s sake.
 
 ## 2.544
 
@@ -5485,7 +5485,7 @@ This *dohā* extends the *kalpataru* simile: access to Rāma's grace depends sol
 
 ### Meaning
 
-"Seeing the love of Guru and Master in every way, my agitation has vanished and no doubt remains in my mind! Now, O treasury of mercy, do that whereby the servant finds his good and the Lord's heart feels no distress! A servant who puts his master in an awkward bind and seeks his own advantage has a mean intellect! A servant's true duty is his master's service, abandoning all comfort and greed! Lord, everyone's true self-interest lies in your returning—yet carrying out your command is good in ten million ways! This is the essence of both worldly and ultimate good, the fruit of all merit and ornament of salvation! O Lord, hear one plea of mine, then do whatever is fitting! I brought all the coronation supplies—fulfill them, Master, if your heart approves!"
+"Seeing the love of Guru and Master in every way, my agitation has vanished and no doubt remains in my mind! Now, O treasury of mercy, do that whereby the servant finds his good and the Lord's heart feels no distress! A servant who puts his master in an awkward bind and seeks his own advantage has a mean intellect! A servant finds his good in serving his master, giving up all desire for pleasure. Lord, everyone's true self-interest lies in your returning—yet carrying out your command is good in ten million ways! This is the essence of both worldly and ultimate good, the fruit of all merit and ornament of salvation! O Lord, hear one plea of mine, then do whatever is fitting! I have brought everything needed for the coronation. Let it serve its purpose, Lord, if you agree."
 
 ### Explanation
 
@@ -5505,7 +5505,7 @@ First Bharata repeats Vasiṣṭha's substitution offer, or proposes replacing L
 
 ### Meaning
 
-"Or else let all three of us brothers go to the forest, and do you return to Ayodhyā with Sītā, O Raghurāya! Do whatever pleases your heart, O ocean of mercy! Providence has placed the whole burden upon me—I have neither wisdom of policy nor grasp of dharma! I utter all these words out of self-interest; a sufferer's mind loses discernment! A servant who answers back on hearing his master's command makes Shame itself feel ashamed on seeing him! Such a bottomless ocean of faults am I, yet out of masterly affection saintly people praise me! Now, O gracious one, this plan pleases me: the Master's heart must never feel constrained! I swear by the Lord's feet and speak sincerely—there is one plan for the welfare of the world:"
+"Or else let all three of us brothers go to the forest, and do you return to Ayodhyā with Sītā, O Raghurāya! Do whatever pleases your heart, O ocean of mercy! You, Lord, have placed the whole burden upon me—I have neither wisdom of policy nor grasp of dharma! I utter all these words out of self-interest; a sufferer's mind loses discernment! A servant who answers back on hearing his master's command makes Shame itself feel ashamed on seeing him! Such a bottomless ocean of faults am I, yet the saints praise me out of love for my master! Now, O gracious one, this plan pleases me: the Master's heart must never feel constrained! I swear by the Lord's feet and speak sincerely—there is one plan for the welfare of the world:"
 
 ### Explanation
 
@@ -5525,7 +5525,7 @@ This *dohā* breaks the deadlock: Bharata hands complete sovereign authority bac
 
 ### Meaning
 
-Hearing Bharata's pure words, the gods rejoiced and, praising the saint, showered flowers! The residents of Ayodhyā felt torn in dilemma, while the forest-dwelling ascetics grew delighted at heart. Out of tender courtesy Raghunātha remained silent; seeing the Lord's hesitation, the whole assembly pondered. At that very moment messengers from Janaka arrived; hearing of them, Sage Vasiṣṭha swiftly summoned them. Bowing in salutation, they beheld Rāma, and felt utterly sorrowful on seeing his hermit guise. The great sage inquired of the messengers: "Tell us of King Videha's [Janaka's] welfare!" Hearing this, they shrank in shyness, bowed their heads to the ground, and spoke with folded hands: "Your respectful inquiry, Lord, is for the sake of welfare—that is why it is well, Master!"
+Hearing Bharata's pure words, the gods rejoiced and, crying ‘Well done!’, showered flowers! The residents of Ayodhyā were torn, while the forest-dwelling ascetics grew delighted at heart. Out of tender courtesy Raghunātha remained silent; seeing the Lord's hesitation, the whole assembly pondered. At that very moment messengers from Janaka arrived; hearing of them, Sage Vasiṣṭha swiftly summoned them. Bowing in salutation, they beheld Rāma, and felt utterly sorrowful on seeing his hermit guise. The great sage inquired of the messengers: "Tell us of King Videha's [Janaka's] welfare!" Hearing this, they shrank in shyness, bowed their heads to the ground, and spoke with folded hands: "Master, the very fact that you ask with such concern has brought us what good fortune we have."
 
 ### Explanation
 
@@ -5565,7 +5565,7 @@ Once his scouts witness Bharata's renunciation and departure for Citrakūṭa, t
 
 ### Meaning
 
-Returning, the messengers described Bharata's conduct as best they could before Janaka's court. Hearing it, the Guru, household, ministers, and king all grew deeply overwhelmed with anxious love. Summoning courage and praising Bharata, the king called his brave captains and cavalry commanders; posting guards over palace, city, and country, he readied horses, elephants, chariots, and many conveyances. Waiting only a brief *dugharī* [48 minutes], the king set off at once without resting along the way! "Early this very morning, bathing at Prayāga, the entire host began crossing the Yamunā; we were sent ahead to gather news, Lord!" Speaking thus, they bowed their heads to the earth. Assigning six or seven Kirātas as escorts, the great sage promptly sent the messengers back.
+Returning, the messengers described Bharata's conduct as best they could before Janaka's court. Hearing it, the Guru, household, ministers, and king all grew deeply overwhelmed with anxious love. Summoning courage and praising Bharata, the king called his warriors and commanders; posting guards over palace, city, and country, he readied horses, elephants, chariots, and many conveyances. The king chose the moment for departure, set out at once and took no rest on the road. "Early this very morning, bathing at Prayāga, the entire host began crossing the Yamunā; we were sent ahead to gather news, Lord!" Speaking thus, they bowed their heads to the earth. Assigning six or seven Kirātas as escorts, the great sage promptly sent the messengers back.
 
 ### Explanation
 
@@ -5605,7 +5605,7 @@ The citizens ask only to live and die under Rāma's righteous sovereignty.
 
 ### Meaning
 
-Hearing the citizens' affectionate prayers, wise sages praised them, disdaining their own yoga and detachment! Thus completing daily rites, the citizens thrilled in body as they offered salutations to Rāma; high, low, and middling men and women alike received his *darśana* according to their longing. Attentively Rāma honored everyone, and all praised the Treasury of Grace. From childhood it had been Raghuvīra's way to uphold courteous policy and recognize affection; Raghurāya is an ocean of courtesy and modesty, fair-faced, lovely-eyed, and guileless of nature. Speaking lovingly of Rāma's virtues, all began praising their own good fortune: "Few in the world are heaps of merit like us, whom Rāma recognizes as his very own!"
+Hearing the citizens' affectionate prayers, the wise sages thought little of their own yoga and detachment! Thus completing daily rites, the citizens thrilled in body as they offered salutations to Rāma; high, low, and middling men and women alike received his *darśana* according to their longing. Attentively Rāma honored everyone, and all praised the Treasury of Grace. From childhood it had been Raghuvīra's way to uphold courteous policy and recognize affection; Raghurāya is an ocean of courtesy and modesty, fair-faced, lovely-eyed, and guileless of nature. Speaking lovingly of Rāma's virtues, all began praising their own good fortune: "Who in the world has earned as much merit as we have? Rāma calls us his own!"
 
 ### Explanation
 
@@ -5645,7 +5645,7 @@ Tulsīdās introduces an extended poetic allegory of *karuṇa rasa* (Janaka's g
 
 ### Meaning
 
-That river swept away the high banks of spiritual knowledge and detachment, fed by tributary streams and brooks of sorrowful words; sighs of anxiety were its winds and waves, shattering the sturdy trees of courage along the banks! Its fierce current of anguish tore everything down, swirling with countless eddies of fear and confusion; wise scholars were the boatmen with the great vessel of learning, yet they could not row it—not a single trick worked! Poor foresters, Kolas, and Kirātas—watchmen along the banks—grew exhausted looking on and lost heart. When it surged into the ocean of the hermitage, it seemed as though the very ocean rose in agitation! Both royal assemblies grew overwhelmed with grief; neither wisdom, nor courage, nor shame remained—praising the king's [Daśaratha's] beauty, virtues, and character, they wept, plunging into the ocean of sorrow!
+That river swept away the high banks of spiritual knowledge and detachment, fed by tributary streams and brooks of sorrowful words; sighs of anxiety were its winds and waves, shattering the sturdy trees of courage along the banks! Its fierce current of anguish tore everything down, swirling with countless eddies of fear and confusion; wise scholars were the boatmen with the great vessel of learning, yet they could not row it—not a single trick worked! The poor forest dwellers, the Kolas and Kirātas, looked on helplessly. The travelers lost heart. When it surged into the ocean of the hermitage, it seemed as though the very ocean rose in agitation! Both royal assemblies grew overwhelmed with grief; neither wisdom, nor courage, nor shame remained—praising the king's [Daśaratha's] beauty, virtues, and character, they wept, plunging into the ocean of sorrow!
 
 ### Explanation
 
@@ -5695,7 +5695,7 @@ The combined assemblies of Ayodhyā and Mithilā reconvene beneath the banyan tr
 
 ### Meaning
 
-The brāhmaṇas who dwelt in Daśaratha's city and those from Mithilā's city, the preceptor of the solar race [Vasiṣṭha] and Janaka's family priest [Śatānanda]—who had searched out the world's path and supreme truth—began delivering varied discourses steeped in dharma, statecraft, detachment, and discrimination. Viśvāmitra [Kauśika] comforted the entire assembly with gentle words, recounting ancient tales. Then Raghunātha said to Viśvāmitra: "Master, yesterday everyone stayed without even water!" The sage replied: "Raghurāya speaks rightly—two and a half watches [about seven hours] of the day have already passed!" Reading the *ṛṣi*'s wish, the King of Tirhut [Janaka] said: "It is not proper to eat cooked grain here!" Everyone approved the king's thoughtful remark; receiving permission, they went to bathe.
+The brāhmaṇas who dwelt in Daśaratha's city and those from Mithilā's city, the preceptor of the solar race [Vasiṣṭha] and Janaka's family priest [Śatānanda]—who had searched out the world's path and supreme truth—began delivering varied discourses steeped in dharma, statecraft, detachment, and discrimination. Viśvāmitra [Kauśika] comforted the entire assembly with gentle words, recounting ancient tales. Then Raghunātha said to Viśvāmitra: "Master, yesterday everyone stayed without even water!" The sage replied: "Raghurāya speaks rightly—two and a half watches [about seven hours] of the day have already passed!" Reading the *ṛṣi*'s wish, the King of Tirhut [Janaka] said: "It is not proper to eat grain here!" Everyone approved the king's thoughtful remark; receiving permission, they went to bathe.
 
 ### Explanation
 
@@ -5715,21 +5715,21 @@ As though on cue, the tribal neighbors supply abundant woodland food for the ent
 
 ### Meaning
 
-By Rāma's grace the Kāmadagiri mountain fulfilled every wish—merely beholding it carried away sorrow! Lakes, rivers, forests, and landscapes seemed overflowing with bliss and love; creepers and trees bore fruit and flowers, and birds, deer, and bees uttered auspicious sounds. At that hour intense gladness reigned in the forest, and the three-fold breeze brought comfort to all; its loveliness cannot be described—as though the Earth itself were playing host to Janaka! Then everyone bathed repeatedly and, taking leave of Rāma, Janaka, and the sage, fell in love with the fine trees and settled down here and there—where leaves, fruits, roots, and tubers of varied kinds, pure, lovely, and sweet as nectar,
+By Rāma's grace the mountain became a granter of wishes—merely beholding it carried away sorrow! Lakes, rivers, forests, and landscapes seemed overflowing with bliss and love; creepers and trees bore fruit and flowers, and birds, deer, and bees uttered auspicious sounds. At that hour intense gladness reigned in the forest, and the three-fold breeze brought comfort to all; its loveliness cannot be described—as though the Earth itself were playing host to Janaka! Then everyone bathed repeatedly and, taking leave of Rāma, Janaka, and the sage, fell in love with the fine trees and settled down here and there. There were leaves, fruits, roots and tubers of many kinds, pure, lovely and sweet as nectar.
 
 ### Explanation
 
-Note that verse 2.567 leads directly into 2.568, describing the bountiful forest feast provided by Citrakūṭa's hill (*Kāmadagiri*, "wish-fulfilling hill").
+The opening describes the mountain of Citrakūṭa as *kāmada*, a granter of wishes. The supplied *me* is unclear. The translation tentatively reads *bhe*, ‘became’. The last line names the food sent out in the next couplet.
 
 ## 2.571
 
 ### Meaning
 
-—Rāma's Guru [Vasiṣṭha] respectfully sent loaded abundantly to everyone; honoring ancestors, gods, guests, and preceptors, all began their fruit-repast. (279)
+Rāma’s teacher respectfully sent load after load of this food to everyone. After honoring the ancestors, the gods, their guests and their teachers, the people began their meal of fruit. (279)
 
 ### Explanation
 
-Completing the traditional five daily offerings (*pañca-mahāyajña*) even in the woods, the pilgrims break their fast together.
+The two companies break their fast with the produce of the forest, following Janaka’s suggestion at 2.568 that they abstain from grain.
 
 ## 2.572
 
@@ -5755,7 +5755,7 @@ The citizens count themselves blessed even to entertain such a longing.
 
 ### Meaning
 
-Thus everyone cherished heartfelt wishes, speaking affectionate words that stole every mind on hearing. At that time Sītā's mother [Sunayanā] sent maidservants, who arrived finding a convenient moment; learning that all of Sītā's mothers-in-law were at leisure, King Janaka's inner household arrived! Kauśalyā honored them respectfully, bringing seats fitting the hour. Seeing and hearing the noble courtesy and love on both sides, even hard thunderbolts melted! With thrilled, slack limbs and tear-filled eyes, all began tracing lines on the ground with their nails in brooding sorrow. All were very embodiments of love for Sītā and Rāma—as though Compassion itself were lamenting in many guises! Said Sītā's mother: "Crooked is the Creator's mind, who shatters milk-foam with a diamond chisel!"
+Thus everyone cherished heartfelt wishes, speaking affectionate words that stole every mind on hearing. At that time Sītā's mother [Sunayanā] sent maidservants, who arrived finding a convenient moment; learning that all of Sītā's mothers-in-law were at leisure, King Janaka's inner household arrived! Kauśalyā honored them respectfully, bringing seats fitting the hour. Seeing and hearing the noble courtesy and love on both sides, even hard thunderbolts melted! With thrilled, slack limbs and tear-filled eyes, all began tracing lines on the ground with their nails in brooding sorrow. All were very embodiments of love for Sītā and Rāma—as though Compassion itself were lamenting in many guises! Said Sītā's mother: "Crooked is the Creator's mind, who shatters milk-foam with a chisel made of a thunderbolt!"
 
 ### Explanation
 
@@ -5775,7 +5775,7 @@ Sunayanā laments that harsh, unworthy people thrive while noble souls suffer.
 
 ### Meaning
 
-Hearing this sorrowfully, Goddess Sumitrā said: "Providence's course is exceedingly perverse and strange! Creating, sustaining, and then destroying—the Creator's mind is childish like a boy's game!" Said Kauśalyā: "No one is to blame; governed by karma, beings suffer sorrow, joy, loss, and gain! The Creator knows the hard course of karma, who dispenses the fruit of every good and evil deed; God's command rests upon the head of all—for creation, preservation, dissolution, poison, and nectar alike! Goddess, it is futile to grieve through delusion; such is the beginningless, unalterable expanse of Providence! Remembering the king's life and death, friend, let us grieve rather at seeing our own selfish loss!" Said Sītā's mother: "True are your noble words, O perfection of merit, Queen of Ayodhyā's lord!"
+Hearing this sorrowfully, Queen Sumitrā said: "Providence's course is exceedingly perverse and strange! Creating, sustaining, and then destroying—the Creator's mind is childish like a boy's game!" Said Kauśalyā: "No one is to blame; governed by karma, beings suffer sorrow, joy, loss, and gain! The Creator knows the hard course of karma, who dispenses the fruit of every good and evil deed; God's command rests upon the head of all—for creation, preservation, dissolution, poison, and nectar alike! Lady, it is futile to grieve through delusion; such is the beginningless, unalterable expanse of Providence! Remembering the king's life and death, friend, we grieve when we see what we ourselves have lost." Said Sītā's mother: "True are your noble words, O perfection of merit, Queen of Ayodhyā's lord!"
 
 ### Explanation
 
@@ -5835,7 +5835,7 @@ Kauśalyā entrusts the family's last hope to Janaka's diplomatic wisdom.
 
 ### Meaning
 
-Seeing her affection and hearing her humble words, Janaka's beloved [Sunayanā] clasped her holy feet: "Goddess, such humility befits you, wife of Daśaratha and mother of Rāma! Great lords honor even the lowly—fire holds smoke and mountains hold grass upon their heads! Our king [Janaka] is your servant in deed, mind, and word, and Maheśa and Bhavānī are ever your helpers! Who in the world can equal your side—does a sun shine by a lamp's aid? Going to the forest and accomplishing the gods' work, Rāma will reign unchallenged in Ayodhyā! By strength of Rāma's arm, immortals, Nāgas, and humans will dwell happily each in their own place! Yājñavalkya foretold all this—Goddess, a sage's speech never proves false!"
+Seeing her affection and hearing her humble words, Janaka's beloved [Sunayanā] clasped her holy feet: "Lady, such humility befits you, wife of Daśaratha and mother of Rāma! Great lords honor even the lowly—fire holds smoke and mountains hold grass upon their heads! Our king [Janaka] is your servant in deed, mind, and word, and Maheśa and Bhavānī are ever your helpers! Who in the world is worthy to stand beside you—does a sun shine by a lamp's aid? Going to the forest and accomplishing the gods' work, Rāma will reign unchallenged in Ayodhyā! By strength of Rāma's arm, immortals, Nāgas, and humans will dwell happily each in their own place! Yājñavalkya foretold all this—Lady, a sage's speech never proves false!"
 
 ### Explanation
 
@@ -5855,11 +5855,11 @@ Sītā accompanies her mother briefly back to the Mithilā camp for an intimate 
 
 ### Meaning
 
-Vaidehī met her dear kinsfolk, each in the manner fitting each. Seeing Jānakī in hermit's dress, everyone grew distraught with special grief. Obtaining permission from Rāma and the Guru, Janaka went to his camp and saw Sītā had arrived! Janaka clasped Jānakī to his breast—his pure guest of love and life! An ocean of love welled in his heart, and the king's mind became like Prayāga! Looking on the banyan tree of love for Sītā growing tall, upon it shone the infant of love for Rāma—where, like the immortal sage [Mārkaṇḍeya] overwhelmed by floodwaters of wisdom, it found the tiny leaf-infant as its support! Even Videha's intellect grew absorbed in attachment—such is the glory of Sītā and Raghuvīra's love!
+Vaidehī greeted her dear relatives, each as was fitting. The sight of Jānakī in ascetic dress grieved them all deeply. With leave from Rāma and his teacher, Janaka returned to his quarters and found Sītā there. He clasped Jānakī to his breast, a holy guest dear to him as life itself. An ocean of love rose in his heart. The king’s mind was like Prayāga. He saw his love for Sītā grow like a banyan tree. In its branches his love for Rāma shone like a child. His wisdom, like the ageless sage about to drown, found support in the child. Videha’s mind was free of delusion. Such was the greatness of his love for Sītā and Rāma.
 
 ### Explanation
 
-In a breathtaking Purāṇic metaphor, Janaka's mind becomes Prayāga at cosmic dissolution (*pralaya*): Sītā-affection is the immortal *Akṣayavaṭa* banyan, and Rāma-devotion the divine Infant resting on its leaf, rescuing even the sage Mārkaṇḍeya (Janaka's own *jñāna*) from drowning!
+The river crossing and the banyan at Prayāga give way to the image of Mārkaṇḍeya, the sage who sees a divine child in the flood. Here Janaka’s wisdom is the sage, and his love for Rāma is the child who sustains him.
 
 ## 2.585
 
@@ -5875,7 +5875,7 @@ Sītā regains composure first so she will not add to her parents' distress.
 
 ### Meaning
 
-Seeing Sītā in ascetic garb, Janaka felt intense love and deep satisfaction: "Daughter, you have sanctified both lineages! Your fair fame has whitened the world, everyone says! Surpassing the celestial river, your river of renown has flowed through ten million universes created by Brahmā—the Gaṅgā purified three great spots on earth [Gangotrī, Prayāga, Gangāsāgara], whereas your river has created countless assemblies of saints!" Her father spoke true, affectionate, noble words, while Sītā shrank inward in modesty. Again father and mother clasped her to their breasts and gave wholesome, lovely counsel and blessings. Out of shyness Sītā did not say aloud that staying overnight there was improper; reading her mind, the queen informed the king, and both praised her character and nature in their hearts.
+Seeing Sītā in ascetic garb, Janaka felt intense love and deep satisfaction: "Daughter, you have sanctified both lineages! Your fair fame has whitened the world, everyone says! Surpassing the celestial river, your river of renown has flowed through ten million universes created by Brahmā—the Gaṅgā made three places great on earth, and your river has done as much for countless assemblies of holy people!" Her father spoke true, affectionate, noble words, while Sītā shrank inward in modesty. Again father and mother clasped her to their breasts and gave wholesome, lovely counsel and blessings. Out of shyness Sītā did not say aloud that staying overnight there was improper; reading her mind, the queen informed the king, and both praised her character and nature in their hearts.
 
 ### Explanation
 
@@ -5915,7 +5915,7 @@ Janaka coins the famous *ananyānvaya* comparison: Bharata has no equal in creat
 
 ### Meaning
 
-"To all, fair-featured lady, he is beyond description, just as dry land is inaccessible to a fish out of water! Listen, Queen, to Bharata's boundless glory: Rāma knows it, yet cannot describe it! Describing Bharata's greatness with love and reading his wife's heart's wish [to send Bharata to the woods instead of Lakṣmaṇa], the king said: 'That Lakṣmaṇa return and Bharata go to the forest—everyone's heart wishes everyone's good; yet, Goddess, the mutual love and trust between Bharata and Raghuvīra cannot be fathomed by reasoning! Bharata is the perfection of love and attachment, though Rāma is the boundary of equanimity; Bharata has never even in a dream looked at supreme truth, self-interest, or personal joy—in my sight, Bharata's sole creed is love for Rāma's feet as both means and end!'"
+"To all, fair-featured lady, he is beyond description, just as dry land is inaccessible to a fish out of water! Listen, Queen, to Bharata's boundless glory: Rāma knows it, yet cannot describe it!" Describing Bharata's greatness with love and reading his wife's heart's wish [to send Bharata to the woods instead of Lakṣmaṇa], the king said, "Everyone thinks it would be best for Lakṣmaṇa to return and Bharata to go to the forest. Yet, my lady, the mutual love and trust between Bharata and Raghuvīra cannot be fathomed by reasoning! Bharata is the perfection of love and attachment, though Rāma is the boundary of equanimity; Bharata has never even in a dream looked at supreme truth, self-interest, or personal joy—in my sight, Bharata's sole creed is love for Rāma's feet as both means and end!
 
 ### Explanation
 
@@ -5925,7 +5925,7 @@ Janaka explains gently why Kauśalyā's swap proposal will not happen through Bh
 
 ### Meaning
 
-"'Even by mistake Bharata will never transgress Rāma's command even in thought! Do not grieve through fondness!' said the king with deep emotion." (289)
+“Even in thought, even by mistake, Bharata will never disobey Rāma. Have no fear.” The king choked up as he spoke, overcome with love. (289)
 
 ### Explanation
 
@@ -5955,7 +5955,7 @@ Vasiṣṭha counters Rāma's concern for their physical comfort by reminding hi
 
 ### Meaning
 
-"Burn that pleasure, religious rite, and dharma where there is no love for Rāma's lotus feet! Yoga is mis-yoga and knowledge ignorance wherever love for Rāma does not rule supreme! Bereft of you they suffer, and through you they are happy—you know in your heart whatever is in each one's heart! Your command rests upon everyone's head; the merciful Lord knows every course full well—do you now return to your hermitage!" Overwhelmed with love, the king of sages faltered; bowing, Rāma then departed. Summoning courage, the *ṛṣi* went to Janaka and repeated Rāma's words, charming in courtesy, love, and guilelessness: "Great King, now do that whereby everyone's righteous welfare may be accomplished!"
+"Burn that pleasure, religious rite, and dharma where there is no love for Rāma's lotus feet! Yoga goes astray and knowledge turns to ignorance wherever love for Rāma does not rule supreme! Bereft of you they suffer, and through you they are happy—you know in your heart whatever is in each one's heart! Your command rests upon everyone's head; the merciful Lord knows every course full well—do you now return to your hermitage!" Overwhelmed with love, the king of sages faltered; bowing, Rāma then departed. Summoning courage, the *ṛṣi* went to Janaka and repeated Rāma's words, charming in courtesy, love, and guilelessness: "Great King, now do that whereby everyone's righteous welfare may be accomplished!"
 
 ### Explanation
 
@@ -5975,7 +5975,7 @@ Vasiṣṭha delegates the role of moral arbiter to Janaka.
 
 ### Meaning
 
-Hearing the sage's words, Janaka felt deep love; seeing Rāma's plight, his own spiritual knowledge and detachment grew detached from themselves! Limp with affection, he pondered silently: "By coming here I have not done well! The king told Rāma to go to the forest, fulfilling his pledge of love for his beloved; now shall we send him from the forest back to the forest [or send him deeper into the forest] and return joyfully boasting of our wisdom?" Hearing and seeing this, ascetics, sages, and brāhmaṇas grew deeply distraught with love. Grasping the moment and summoning courage, the king went with his assembly to Bharata. Bharata came forward to welcome him and offered a fine seat suited to the occasion. Said the King of Tirhut: "Dear Bharata, Raghuvīra's nature is well known to you—"
+Hearing the sage's words, Janaka felt deep love; at the sight of it, his wisdom and detachment deserted him. Limp with affection, he pondered silently: "By coming here I have not done well! The king told Rāma to go to the forest, and himself gave proof of his love for his dear son. Shall we now send Rāma from the forest to the forest and return joyfully boasting of our wisdom?" Hearing and seeing this, ascetics, sages, and brāhmaṇas grew deeply distraught with love. Grasping the moment and summoning courage, the king went with his assembly to Bharata. Bharata came forward to welcome him and offered a fine seat suited to the occasion. Said the King of Tirhut: "Dear Bharata, Raghuvīra's nature is well known to you—"
 
 ### Explanation
 
@@ -5985,17 +5985,17 @@ Janaka recognizes the irony: Daśaratha banished Rāma to keep his word, yet the
 
 ### Meaning
 
-"—Rāma is bound by truth and devoted to dharma, yet he respects everyone's courtesy and love; enduring crisis out of tenderness, he says: 'Speak whatever command you give!'" (292)
+“Rāma is true to his vow and devoted to duty. He treats everyone with courtesy and love and bears hardship out of consideration for others. Tell us, what do you direct us to do?” (292)
 
 ### Explanation
 
-Janaka explains that Rāma's readiness to yield puts the moral responsibility right on Bharata's shoulders.
+Janaka asks Bharata for his decision. Bharata responds by asking his elders to instruct him.
 
 ## 2.598
 
 ### Meaning
 
-Hearing this, Bharata thrilled in body, his eyes filled with tears, and summoning immense courage he spoke: "Master, you are dear, worshipful, and equal to a father! Like our family preceptor, neither mother nor father equals you as well-wisher; here are Viśvāmitra and the assembly of sages and ministers, and you yourself today are an ocean of wisdom! Knowing me a child, servant, and follower of your command, give me instruction, O Lord! In such an assembly, when you ask *me*, my proper role is silent shame—to speak would be madness! From a small mouth I utter great words; forgive me, Father, seeing Fate adverse! Famous in Āgamas, Vedas, and Purāṇas—the world knows that a servant's duty is hard! A master's duty conflicts with selfishness; hatred is blind, and love listens to no reasoning!"
+Hearing this, Bharata thrilled in body, his eyes filled with tears, and summoning immense courage he spoke: "Master, you are dear, worshipful, and equal to a father! Neither mother nor father has our welfare at heart as much as our family teacher does. Here are Viśvāmitra and the assembly of sages and ministers, and you yourself today are an ocean of wisdom! Knowing me a child, servant, and follower of your command, give me instruction, O Lord! In such an assembly, when you ask *me*, silence would disgrace me, yet speaking would make me a fool! From a small mouth I utter great words; forgive me, Father, seeing Fate adverse! Famous in Āgamas, Vedas, and Purāṇas—the world knows that a servant's duty is hard! A master's duty conflicts with selfishness; hatred is blind, and love listens to no reasoning!"
 
 ### Explanation
 
@@ -6015,7 +6015,7 @@ Bharata signals clearly that whatever solution they choose must keep Rāma's *dh
 
 ### Meaning
 
-Hearing Bharata's words and seeing his nature, the king together with his assembly praised him: "Easy yet profound, soft, charming yet firm—boundless meaning in exceedingly few syllables! Like one's face in a mirror or a mirror held in one's hand, it cannot be grasped—so wondrous is his speech!" King, Bharata, sage, and assembly went where the moon to the night-lilies of the gods [Rāma] was. Hearing the news, all the people grew anxious with worry, like schools of fish meeting fresh monsoon floodwater. First the king [Indra] observed the family preceptor's [Vasiṣṭha's] mood, then saw Videha's special affection, and beheld Bharata wholly permeated with devotion to Rāma—the selfish gods grew alarmed and lost heart in their minds! Everyone seemed wholly filled with love for Rāma, bringing on an indescribable dread of impending crisis!
+Hearing Bharata's words and seeing his nature, the king together with his assembly praised him: "Easy yet profound, soft, charming yet firm—boundless meaning in exceedingly few syllables! You can hold a mirror in your hand, yet you cannot grasp the face you see in it. Such is the wonder of his speech!" King, Bharata, sage, and assembly went where the moon to the night-lilies of the gods [Rāma] was. Hearing the news, all the people grew anxious with worry, like schools of fish meeting fresh monsoon floodwater. First the king [Indra] observed the family preceptor's [Vasiṣṭha's] mood, then saw Videha's special affection, and beheld Bharata wholly permeated with devotion to Rāma—the selfish gods grew alarmed and lost heart in their minds! Everyone seemed wholly filled with love for Rāma, bringing on an indescribable dread of impending crisis!
 
 ### Explanation
 
@@ -6035,7 +6035,7 @@ Ignoring Bṛhaspati's earlier warning, Indra calls on the gods to manufacture a
 
 ### Meaning
 
-The gods remembered and praised Śāradā [Sarasvatī]: "Goddess, protect the gods who seek your refuge! Turn Bharata's mind by your *māyā*, and save the race of gods by casting a veil of deceit!" Hearing the gods' plea, the wise goddess spoke, recognizing the gods as fools blinded by selfishness: "You tell *me* to turn Bharata's mind?! With a thousand eyes you cannot see Mount Sumeru! Even the mighty *māyā* of Brahmā, Viṣṇu, and Śiva cannot look Bharata's mind in the face—and you tell simple me to turn that mind?! Could moonlight ever steal away the sun's rays?! In Bharata's heart dwell Sītā and Rāma—can darkness exist where the sun shines?!" Speaking thus, Śāradā departed to Brahmā's realm, leaving the gods distraught like *koka* birds at night!
+The gods remembered and praised Śāradā [Sarasvatī]: "Goddess, protect the gods who seek your refuge! Turn Bharata's mind by your *māyā*, and save the race of gods by casting a veil of deceit!" Hearing the gods' plea, the wise goddess spoke, recognizing the gods as fools blinded by selfishness: "You tell *me* to turn Bharata's mind?! With a thousand eyes you cannot see Mount Sumeru! Even the mighty *māyā* of Brahmā, Viṣṇu, and Śiva cannot look Bharata's mind in the face—and you ask me to cloud that mind? Could moonlight ever steal away the sun's rays?! In Bharata's heart dwell Sītā and Rāma—can darkness exist where the sun shines?!" Speaking thus, Śāradā departed to Brahmā's realm, leaving the gods distraught like *koka* birds at night!
 
 ### Explanation
 
@@ -6055,7 +6055,7 @@ Rebuffed by Sarasvatī, the gods settle for sowing psychological restlessness am
 
 ### Meaning
 
-Having worked this wicked trick, the king of gods brooded anxiously—for everything, success or failure, still lay in Bharata's hands! Janaka went near Raghunātha, and the lamp of the solar race showed everyone honor. Then the family preceptor of the Raghus [Vasiṣṭha] spoke without contradicting time, assembly, or dharma; recounting the dialogue between Janaka and Bharata, he repeated Bharata's charming proposal: "Dear Rāma, whatever command you give, everyone will obey it—this is my judgment!" Hearing this, Raghunātha folded both hands and spoke true, straightforward, gentle words: "When Mithileśa himself is present, anything I say is wholly unbecoming! Whatever command the king and you give, I swear by you both—I place it gladly upon my head!"
+Having worked this wicked trick, the king of gods brooded anxiously—for everything, success or failure, still lay in Bharata's hands! Janaka went near Raghunātha, and the lamp of the solar race showed everyone honor. Then the family preceptor of the Raghus [Vasiṣṭha] spoke as befitted the occasion, the assembly and dharma. Recounting the dialogue between Janaka and Bharata, he repeated Bharata's charming proposal: "Dear Rāma, whatever command you give, everyone will obey it—this is my judgment!" Hearing this, Raghunātha folded both hands and spoke true, straightforward, gentle words: "With you and the king of Mithilā both here, anything I say is wholly unbecoming! Whatever command the king and you give, I swear by you both—I place it gladly upon my head!"
 
 ### Explanation
 
@@ -6075,7 +6075,7 @@ Because Rāma's oath binds Vasiṣṭha and Janaka, neither elder dares order hi
 
 ### Meaning
 
-Seeing the assembly trapped in hesitation, Rāma's brother [Bharata] summoned immense courage! Seeing the crisis, he restrained his emotion—just as Agastya [the jar-born sage] checked the rising Vindhya mountains! Sorrow was Hiraṇyākṣa stealing away the Earth of intellect with all her pure virtues; Bharata, like the mighty Boar [Varāha], effortlessly rescued her in that very instant! Bowing to everyone, he folded his hands and implored Rāma, the king [Janaka], the Guru, and the saints: "Forgive my extreme impropriety today—from my mouth I speak gentle yet firm words!" Silently in heart he remembered lovely Śāradā, and from the lake of his mind she came to his lotus mouth; adorned with pure discrimination, dharma, and policy, Bharata's speech shone like a lovely female swan!
+Seeing the assembly trapped in hesitation, Rāma's brother [Bharata] summoned immense courage! Seeing the crisis, he restrained his emotion—just as Agastya [the jar-born sage] checked the rising Vindhya mountains! Sorrow was Hiraṇyākṣa stealing away the Earth of intellect with all her pure virtues; Bharata's discernment, the mighty Boar [Varāha], effortlessly rescued her in that very instant! Bowing to everyone, he folded his hands and implored Rāma, the king [Janaka], the Guru, and the saints: "Forgive my extreme impropriety today—I speak hard words with a tender mouth!" Silently in heart he remembered lovely Śāradā, and from the lake of his mind she came to his lotus mouth; adorned with pure discrimination, dharma, and policy, Bharata's speech shone like a lovely female swan!
 
 ### Explanation
 
@@ -6115,11 +6115,11 @@ Bharata attributes his sudden fame entirely to Rāma's forgiving generosity.
 
 ### Meaning
 
-"Your custom, noble speech, and greatness are famed through the world and sung in Vedas and Āgamas! Even the cruel, crooked, wicked, dull-minded, stained, base, unmannerly, godless, and shameless—when they hear and come face-to-face into your refuge, you make them your own the moment they bow once! Never noticing their faults, you hear their virtues and extol them in the assembly of saints! What master cherishes his servant like this, arranging every arrangement himself—never recalling his servant's deeds even in a dream, while feeling shy and anxious in his own heart?! I raise my arm and declare with a firm vow: there is no other Lord like you! Animals dance and parrots recite skillfully, yet their skill depends upon the trainer and teacher!"
+"Your ways, good nature and greatness are famed through the world and sung in Vedas and Āgamas! Even the cruel, crooked, wicked, dull-minded, stained, base, unmannerly, godless, and shameless—when they hear and come face-to-face into your refuge, you make them your own the moment they bow once! You see their faults but never take them to heart. You hear of their virtues and extol them in the assembly of saints! What master cherishes his servant like this, making all the preparations himself? He gives no thought even in dreams to what he himself has done. All his concern is for his servant's embarrassment and anxiety. I raise my arm and declare with a firm vow: there is no other Lord like you! Animals dance and parrots recite skillfully, yet their skill depends upon the trainer and teacher!"
 
 ### Explanation
 
-Like a trained parrot or dancing animal whose skill reflects its master, Bharata insists that whatever virtue people see in him belongs solely to Rāma's training and grace.
+A trained animal or a parrot can display what its teacher has taught it. Bharata credits Rāma in the same way for the praise he himself receives. In the oath, the supplied *kopī* is uncertain and is read here in the sense ‘any other’.
 
 ## 2.611
 
@@ -6135,7 +6135,7 @@ Bharata celebrates Rāma's *biridāvalī* (reputation as savior of the fallen).
 
 ### Meaning
 
-"Whether through grief and love or childish nature, I came setting your command aside; even then, O gracious one, looking to your own side, you treated everything as good for me! I have beheld your feet, root of all auspiciousness, and learned that my Master is naturally favorable! In this great assembly I have beheld my good fortune—for a huge blunder, my Master's affection! You have done everything abundantly in the way of grace and favor, Lord; you indulged my pampered longing out of your own courtesy, natural goodness, and kindness! Lord, I committed utter forwardness, casting aside restraint before Master and assembly; forgive my disrespectful or respectful speech according to your pleasure, knowing me deeply distressed!"
+"Whether through grief and love or childish nature, I came setting your command aside; even then, O gracious one, true to your own nature, you saw good in everything I did! I have beheld your feet, root of all auspiciousness, and learned that my Master is naturally favorable! In this great assembly I have beheld my good fortune—for a huge blunder, my Master's affection! You have done everything abundantly in the way of grace and favor, Lord; you indulged my pampered longing out of your own courtesy, natural goodness, and kindness! Lord, I committed utter forwardness, casting aside restraint before Master and assembly; I spoke as I pleased, sometimes rudely, sometimes in supplication. Knowing how desperate I was, Lord, forgive me!"
 
 ### Explanation
 
@@ -6185,7 +6185,7 @@ Tulsīdās uses a biting proverb (*mue māri maṅgala cahata*—"wanting to bea
 
 ### Meaning
 
-The king of gods is the very limit of deceit and crooked scheming—loving another's ruin and devoted to his own interest! Like a crow's are Indra's ways—deceitful, foul, trusting nowhere! Earlier he hatched evil counsel and gathered deceit, and now he poured that restlessness over everyone's heads! Bewildered by the gods' *māyā*, all the people were torn between intense love for Rāma and inability to bear separation! Grip of fear and restlessness left their minds unsteady—one moment the forest pleased them, the next home seemed attractive! Divided in mind, the suffering citizens were like river waters meeting the ocean's tide! Hesitant, nowhere did they find peace, nor did one tell another their secret thought! Seeing this, the Treasury of Grace smiled inwardly: "Indra and a young dog are just alike!"
+The king of gods is the very limit of deceit and crooked scheming—loving another's ruin and devoted to his own interest! Like a crow's are Indra's ways—deceitful, foul, trusting nowhere! Earlier he hatched evil counsel and gathered deceit, and now he poured that restlessness over everyone's heads! Bewildered by the gods' *māyā*, the people still held fast to their deep love for Rāma. Fear and restlessness left their minds unsteady—one moment the forest pleased them, the next home seemed attractive! Divided in mind, the suffering citizens were like river waters meeting the ocean's tide! Hesitant, nowhere did they find peace, nor did one tell another their secret thought! Seeing this, the Treasury of Grace smiled inwardly: "Indra and a young dog are just alike!"
 
 ### Explanation
 
@@ -6205,17 +6205,17 @@ Spiritual discernment shields Bharata, Janaka, and the saints from Indra's menta
 
 ### Meaning
 
-Seeing the people distressed, the Ocean of Mercy dispelled Indra's trickery through his own love! The assembly, king, Guru, brāhmaṇas, and ministers—all their minds were strung like instruments upon Bharata's devotion! Gazing at Rāma like painted figures, they hesitated, speaking words as though rehearsed. Bharata's love, humility, modesty, and greatness are sweet to hear yet hard to describe! Beholding a mere drop of his devotion, the hosts of sages and Mithileśa grew absorbed in love! How can Tulsīdās describe his glory? Only because a pure intellect rejoiced in his heart through natural devotion! Knowing himself small and that glory vast, it shrank back respecting the convention of true poets; unable to tell it despite intense eagerness for his virtues, his intellect moves like a child's prattle!
+The Ocean of Mercy saw the people suffering, caught between their love for him and Indra’s powerful deceit. Bharata’s devotion played upon the minds of the entire assembly, king, teacher, Brahmins and ministers alike. They gazed at Rāma, still as painted figures. When they spoke, they hesitated as though reciting words they had been taught. Bharata’s love, humility, entreaties and greatness delight the ear. How hard they are to describe! The sages and the king of Mithilā were lost in love at the sight of even a fraction of his devotion. How can Tulsīdās tell of his glory? Devotion made my mind leap with joy. Then, mindful of what poets owe their craft, it shrank at the thought of its own smallness beside such greatness. Eager as it is to tell of his virtues, it can only babble like a child.
 
 ### Explanation
 
-Once again Tulsīdās pauses to apologize for his inadequacy before Bharata's devotion, comparing the court to instruments tuned to Bharata's heart.
+Bharata’s devotion directs the assembly as a musician plays an instrument. The poet then turns to his own mind, eager to speak but unable to find the words.
 
 ## 2.620
 
 ### Meaning
 
-Bharata's spotless renown is a pure moon, and good intellect a young *cakorī* bird—risen in the clear sky of devotees' hearts, she gazes upon it unblinkingly! (303)
+Bharata’s spotless fame is the bright moon rising in the clear sky of the devotees’ hearts. My mind is a young cakorī bird gazing at that moon without blinking. (303)
 
 ### Explanation
 
@@ -6245,7 +6245,7 @@ Rāma echoes Janaka's verdict ("you equal only yourself") before turning to shar
 
 ### Meaning
 
-"Dear brother, you know the custom of the solar race—truth-bound, loving our father's renown, mindful of time, assembly, and respect for elders, and of the minds of neutrals, friends, and foes! You know everyone's duty, as well as my highest welfare and yours! I have full trust in you in every way; yet I speak according to the occasion. Dear brother, without our father, our honor was preserved solely by the grace of our family preceptor [Vasiṣṭha]! Otherwise subjects, household, and family—along with us—everything would have been ruined! If the sun sets out of season, tell me, who in the world would not suffer misery? Such a calamity Providence wrought, dear brother—and the sage and Mithileśa saved everything!"
+"Dear brother, you know the ways of the solar line and the fame and love of our father, who kept his word. You understand the occasion, the assembly, the respect due to elders and the minds of friends, enemies and those who take neither side. You know what everyone has done, what you and I owe and where our greatest good lies. I have full trust in you in every way; yet I speak according to the occasion. Dear brother, without our father, our honor was preserved solely by the grace of our family preceptor [Vasiṣṭha]! Otherwise subjects, household, and family—along with us—everything would have been ruined! If the sun sets out of season, tell me, who in the world would not suffer misery? Such a calamity Providence wrought, dear brother—and the sage and Mithileśa saved everything!"
 
 ### Explanation
 
@@ -6265,7 +6265,7 @@ Rāma reassures Bharata that Vasiṣṭha's guidance will sustain Ayodhyā throu
 
 ### Meaning
 
-"With our companies, both yours and mine—at home and in the forest—the Guru's grace is our protector! The command of mother, father, preceptor, and master is Śeṣa supporting the earth of all dharma! That do you obey yourself and make me obey too, dear brother—become the protector of the solar race! It is the sole discipline yielding every spiritual attainment, a sacred confluence [*Triveṇī*] of renown, salvation, and prosperity! Reflecting thus and enduring this heavy crisis, bring happiness to subjects and family! Everyone shared this calamity with me, brother—yet for you, throughout the whole term, lies immense hardship! Knowing you tender, I speak harsh words—at an evil hour, dear brother, this is not improper of me! At a critical spot noble brothers prove lovely—just as hands intercept even the blow of a thunderbolt!"
+"With our companies, both yours and mine—at home and in the forest—the Guru's grace is our protector! The command of mother, father, preceptor, and master is Śeṣa supporting the earth of all dharma! That do you obey yourself and make me obey too, dear brother—become the protector of the solar race! It is the sole discipline yielding every spiritual attainment, a sacred confluence [*Triveṇī*] of renown, salvation, and prosperity! Reflecting thus and enduring this heavy crisis, bring happiness to subjects and family! Everyone shared this calamity with me, brother—yet for you, throughout the whole term, lies immense hardship! Knowing you tender, I speak harsh words—at an evil hour, dear brother, this is not improper of me! In times of danger good brothers show their worth—just as hands intercept even the blow of a thunderbolt!"
 
 ### Explanation
 
@@ -6285,7 +6285,7 @@ This *dohā* introduces the organic body-and-mouth analogy Rāma expands below: 
 
 ### Meaning
 
-Hearing Raghuvīra's words, the entire assembly seemed steeped in the nectar of an ocean of love. Seeing the company limp in the trance of love, Sarasvatī kept silent. Bharata felt supreme contentment: facing one's Master is joy, turning away brings sorrow and fault! His face shone cheerful and grief vanished from his mind—as though a mute had received the gift of speech! Making an affectionate salutation again, he spoke with lotus hands folded: "Lord, I have reaped the joy of having come with you; I have won the reward of being born in this world! Now, O gracious one, whatever command you give, I will place it respectfully upon my head and carry it out! Grant me such a support, O Lord, by serving which I may reach the far shore of the fourteen-year term!"
+Hearing Raghuvīra's words, the entire assembly seemed steeped in the nectar of an ocean of love. Seeing the company limp in the trance of love, Sarasvatī kept silent. Bharata felt supreme contentment: his master looked kindly on him, and sorrow and fault turned away. His face shone cheerful and grief vanished from his mind—as though a mute had received the gift of speech! Making an affectionate salutation again, he spoke with lotus hands folded: "Lord, I have reaped the joy of going with you; I have won the reward of being born in this world! Now, O gracious one, whatever command you give, I will place it respectfully upon my head and carry it out! Grant me such a support, O Lord, by serving which I may reach the far shore of the fourteen-year term!"
 
 ### Explanation
 
@@ -6345,7 +6345,7 @@ Atri designates a sacred deep well near Citrakūṭa to receive the *abhiṣeka*
 
 ### Meaning
 
-Receiving Atri's instruction, Bharata sent all the water-vessels ahead; with his younger brother and the saintly Sage Atri, he went himself to that unfathomable well. Placing the holy water in that sacred site, Atri spoke with deep joy and love: "Dear son, this is an ancient perfected spot; hidden by Time, it was unknown to anyone! Then servants saw this watery site and made a special well for pure water! By Providence it has become a blessing to the world—a thoughtful practice of dharma both easy and profound! From now on people will call this *Bharatakūpa*, endowed with supremely holy pilgrimage waters; bathing in it with love and discipline, beings will become pure in deed, mind, and word!"
+Receiving Atri's instruction, Bharata sent all the water-vessels ahead; with his younger brother and the sage Atri and the holy men, he went himself to that unfathomable well. They deposited the holy water there. Full of joy and affection, Atri said: "Dear son, this is an ancient perfected spot; hidden by Time, it was unknown to anyone! Then servants saw this watery site and made a special well for pure water! Providence has brought a blessing to the world. Consider how the hardest religious duty has been made easy! From now on people will call this *Bharatakūpa*, endowed with supremely holy pilgrimage waters; bathing in it with love and discipline, beings will become pure in deed, mind, and word!"
 
 ### Explanation
 
@@ -6365,7 +6365,7 @@ Atri reports the consecration of Bharatakūpa back to Rāma.
 
 ### Meaning
 
-Speaking lovingly of dharma and sacred histories, dawn broke as that night passed in joy. Completing daily rites, the two brothers [Bharata and Śatrughna], receiving permission from Rāma, Atri, and the Guru, set out barefoot in simple attire with their companions to tour Rāma's forest! As their tender feet walked without sandals, the earth grew soft, shrinking shyly within herself! She hid sharp *kuśa* grass, thorns, pebbles, rough clods, harsh, hard, and unpleasant things, making the ground a charming, soft path while a comforting three-fold breeze blew! Gods showered flowers, clouds cast shade, trees blossomed and bore fruit, and grasses grew tender; gazing on him, deer spoke and birds sang sweetly—all served him, knowing him dear to Rāma!
+The night passed happily in affectionate talk of duty and stories of the past. Dawn broke. Completing daily rites, the two brothers [Bharata and Śatrughna], receiving permission from Rāma, Atri, and the Guru, set out barefoot in simple attire with their companions to tour Rāma's forest! As their tender feet walked without sandals, the earth grew soft, shrinking shyly within herself! She hid sharp *kuśa* grass, thorns, pebbles, rough clods, harsh, hard, and unpleasant things, making the ground a charming, soft path while a comforting three-fold breeze blew! Gods showered flowers, clouds cast shade, trees blossomed and bore fruit, and grasses grew tender; deer gazed at him and birds sang sweetly—all served him, knowing him dear to Rāma!
 
 ### Explanation
 
@@ -6415,7 +6415,7 @@ Ever observant, Bharata spares Rāma the pain of dismissing him by asking for le
 
 ### Meaning
 
-"By what means this servant may again behold your feet, O friend of the lowly—give me that token and counsel until the term ends, O compassionate Protector of Kosala!" (313)
+“Merciful protector of Kosala, friend of the lowly, tell your servant how to live until the term ends so he may see your feet again.” (313)
 
 ### Explanation
 
@@ -6425,7 +6425,7 @@ Bharata requests his sustaining *avalamba* (tangible support) for the coming fou
 
 ### Meaning
 
-"Citizens, household, and subjects, Master—all are pure and bound in affection's kinship; counting your bond as supreme, even the burning pain of existence is good, whereas without the Lord even the supreme state is vain! The wise Master knows everyone's longing, desire, and inner way of life; the protector of supplicants will cherish everyone and uphold love to the very end on both sides! Thus I have abundant trust in every way—pondering it, I feel not a grain of anxiety! My distress and my Lord's mercy together boldly made me stubborn! Forgive this great fault, O Master, cast aside hesitation, and instruct your follower!" Hearing Bharata's plea, everyone praised it, like swans distinguishing milk from water!
+"Citizens, household, and subjects, Master—all are pure and bound in affection's kinship; counting your bond as supreme, even the burning pain of existence is good, whereas without the Lord even the supreme state is vain! The wise Master knows everyone's longing, desire, and inner way of life; the protector of supplicants will cherish everyone and uphold love to the very end on both sides! Thus I have abundant trust in every way—pondering it, I feel not a grain of anxiety! My distress and my Lord's mercy together boldly made me stubborn! Forgive this great fault, O Master, cast aside hesitation, and instruct your follower!" Hearing Bharata's plea, everyone praised the way his words distinguished between things as a swan separates milk from water.
 
 ### Explanation
 
@@ -6465,11 +6465,11 @@ In this celebrated *dohā* on governance (*rāja-dharma*), Rāma compares an ide
 
 ### Meaning
 
-"The whole essence of royal dharma is just this—just as desires remain hidden inside the heart!" In many ways he consoled his brother, yet without a tangible support his heart found neither satisfaction nor peace! Overwhelmed with courtesy and love toward Bharata, the Guru, and the assembly of ministers, Raghurāja graciously bestowed his wooden sandals [*pāṃvarīṃ*], and Bharata reverently placed them upon his head! The sandals of the Treasury of Mercy were like twin watchmen over the subjects' lives, a jewel-casket for the gem of Bharata's love, two sacred syllables [Rā-ma] for the soul's salvation, twin doors guarding the lineage, twin skilled hands of righteous action, and twin pure eyes of noble service and dharma! Delighted at receiving this support, Bharata felt joy equal to Sītā and Rāma staying on!
+"The whole essence of royal dharma is just this—just as desires remain hidden inside the heart!" In many ways he consoled his brother, yet without a tangible support his heart found neither satisfaction nor peace! Overwhelmed with courtesy and love toward Bharata, the Guru, and the assembly of ministers, Raghurāja graciously bestowed his wooden sandals [*pāṃvarīṃ*], and Bharata reverently placed them upon his head! The sandals of the Treasury of Mercy were like twin watchmen over the subjects' lives, a jewel-casket for the gem of Bharata's love, two syllables that keep one alive, twin doors guarding the lineage, twin skilled hands of righteous action, and twin pure eyes of noble service and dharma! Delighted at receiving this support, Bharata felt joy equal to Sītā and Rāma staying on!
 
 ### Explanation
 
-Rāma's wooden *pādukās* (sandals) are transformed into an iconic symbol of sacred regency; Tulsīdās packs seven rapid metaphors into 2.642, notably comparing the two sandals to the two syllables *Rā-ma* protecting Ayodhyā.
+In the two sandals Bharata finds the support he asked for at 2.627. The images of two guards, two hands and two eyes all depend on the pair. The two syllables suggest the name Rā-ma. The word *juna* in that line may stand for *janu*, ‘as if’.
 
 ## 2.646
 
@@ -6485,7 +6485,7 @@ Indra reactivates his psychological veil at the exact instant of farewell so the
 
 ### Meaning
 
-Yet that wicked trick turned good for everyone—like hope of the fixed term acting as life-breath to the soul! Otherwise, in separation like Sītā and Lakṣmaṇa's, everyone would have cried out and died of a cruel heartache! Through Rāma's grace the tangle was straightened out, and the gods' deceit turned into a helpful ally! Throwing his arms around Bharata in embrace, Rāma's nectar of love cannot be told; in body, mind, and word love surged so high that even the champion of courage abandoned courage! Tears streamed from his lotus eyes; seeing his state, the assembly of gods grew sorrowful! Even sages, Guru, and steadfast Janaka—whose minds had been tested like gold in the fire of knowledge, whom Brahmā created untouched like lotus leaves born in the world's waters—
+Yet that wicked trick turned good for everyone—like hope of the fixed term acting as life-breath to the soul! Otherwise, in separation like Sītā and Lakṣmaṇa's, everyone would have cried out and died of a cruel heartache! Through Rāma's grace the tangle was straightened out, and the gods' deceit turned into a helpful ally! Who could describe the sweetness of Rāma's love as he wrapped his arms around his brother Bharata? In body, mind, and word love surged so high that even the champion of courage abandoned courage! Tears streamed from his lotus eyes; seeing his state, the assembly of gods grew sorrowful! Even sages, Guru, and steadfast Janaka—whose minds had been tested like gold in the fire of knowledge, whom Brahmā created untouched like lotus leaves born in the world's waters—
 
 ### Explanation
 
@@ -6505,7 +6505,7 @@ Supreme fraternal *bhakti* temporarily eclipses even *vairāgya* and *viveka*.
 
 ### Meaning
 
-Where even Janaka and the Guru's intellects were swept away, calling it "ordinary affection" would be a great sin! Describing the parting of Raghuvīra and Bharata, people might think the poet hard-hearted on hearing it—thus Speech herself shrank back, speechless at that indescribable sentiment of courtesy, remembering the hour and love! Embracing and comforting Bharata, Raghuvīra then joyfully clasped Śatrughna to his chest. Receiving Bharata's signal, attendants and ministers set about their respective tasks. Hearing the terrible grief, both companies began preparing departure gear. Bowing to the Lord's lotus feet, the two brothers [Bharata and Śatrughna] set forth placing Rāma's command upon their heads, imploring and honoring sages, ascetics, and forest deities again and again.
+Where even Janaka and the Guru's intellects were swept away, calling it "ordinary affection" would be a great sin! Describing the parting of Raghuvīra and Bharata, people might think the poet hard-hearted on hearing it—thus Speech herself shrank back, speechless at that indescribable sentiment of courtesy, remembering the hour and love! Embracing and comforting Bharata, Raghuvīra then joyfully clasped Śatrughna to his chest. Receiving Bharata's signal, attendants and ministers set about their respective tasks. At the news, both companies were stricken with grief and began to prepare for departure. Bowing to the Lord's lotus feet, the two brothers [Bharata and Śatrughna] set forth placing Rāma's command upon their heads, imploring and honoring sages, ascetics, and forest deities again and again.
 
 ### Explanation
 
@@ -6525,7 +6525,7 @@ Bharata and Śatrughna take respectful leave of Lakṣmaṇa and Sītā as well.
 
 ### Meaning
 
-Together with his younger brother, Rāma bowed his head to King Janaka and offered humble praise in many ways: "Lord, out of compassion you endured great hardship, coming to the forest with your retinue; now return to your city!" Giving his blessing, the king summoned courage and departed. Sages, brāhmaṇas, and holy men were honored and sent off as though equal to Viṣṇu and Śiva. The two brothers went to their mothers-in-law [all the queens], bowed at their feet, received blessings, and turned back; honoring Viśvāmitra, Vāmadeva, Jābāli, citizens, household, and noble ministers with fitting humility and salutation, Rāma with his brother bade everyone farewell. Honoring men and women—young, middling, and great—the Treasury of Grace saw them all on their way.
+Together with his younger brother, Rāma bowed his head to King Janaka and offered humble praise in many ways: "Lord, out of compassion you endured great hardship, coming to the forest with your retinue; now return to your city!" Giving his blessing, the king summoned courage and departed. Sages, brāhmaṇas, and holy men were honored and sent off as though equal to Viṣṇu and Śiva. The two brothers went to their mother-in-law, bowed at their feet, received blessings, and turned back; honoring Viśvāmitra, Vāmadeva, Jābāli, citizens, household, and noble ministers with fitting humility and salutation, Rāma with his brother bade everyone farewell. Honoring men and women—young, middling, and great—the Treasury of Grace saw them all on their way.
 
 ### Explanation
 
@@ -6545,7 +6545,7 @@ Rāma closes his parting with Kaikeyī on a note of complete forgiveness and ten
 
 ### Meaning
 
-Having met her kinsfolk, mother, and father, Sītā—pure in love for the lord of her life—turned back; bowing, she embraced all her mothers-in-law—no joy dwells in the poet's heart telling of their love! Hearing their counsel and receiving cherished blessings, Sītā remained immersed in love for both families. Raghupati sent for soft-cushioned palanquins, comforted all the mothers, and seated them inside; hugging them closely again and again, the two brothers saw their mothers off with equal love. Readying horses, elephants, and varied vehicles, Bharata's royal host marched out; holding Rāma with Sītā and Lakṣmaṇa in their hearts, all the people walked on as though unconscious! Bulls, horses, elephants, and beasts walked along heavy-hearted and helpless, crushing their grief.
+Having met her kinsfolk, mother, and father, Sītā—pure in love for the lord of her life—turned back; bowing, she embraced all her mothers-in-law—no joy dwells in the poet's heart telling of their love! Hearing their counsel and receiving cherished blessings, Sītā remained immersed in love for both families. Raghupati sent for silk palanquins, comforted all the mothers, and seated them inside; hugging them closely again and again, the two brothers saw their mothers off with equal love. Readying horses, elephants, and varied vehicles, the companies of Bharata and the king set off; holding Rāma with Sītā and Lakṣmaṇa in their hearts, all the people walked on as though unconscious! Bulls, horses, elephants, and beasts walked along heavy-hearted and helpless, crushing their grief.
 
 ### Explanation
 
@@ -6635,31 +6635,31 @@ Settling in Nandigrāma outside Ayodhyā, Bharata out-ascetics even a forest her
 
 ### Meaning
 
-Bharata was the chosen vessel of Rāma's love—it is no wonder he acted thus! The *cātaka* and the *haṃsa* are praised for their fidelity to their vows and their treasury of discrimination! (324)
+Bharata, the recipient of Rāma’s love, gains no further greatness by this deed. The cātaka is praised for steadfastness and the swan for the gift of discernment. (324)
 
 ### Explanation
 
-Like the *cātaka* refusing all water save the *Svāti* cloud and the *haṃsa* separating milk from water, Bharata remains wholly true to his single vow.
+Bharata’s conduct expresses qualities he already possesses. The cātaka waits for rain, and the swan is said to separate milk from water.
 
 ## 2.663
 
 ### Meaning
 
-Day by day his body grew leaner, though his radiance, strength, and facial luster stayed unchanged! Ever fresh, his vow of love for Rāma waxed fuller, the leaf of dharma flourished, and his mind never dimmed—just as when floodwaters recede and autumn shines forth, reeds flourish and lotuses bloom! Self-control, sense-restraint, vows, and fasts were the stars in the clear sky of Bharata's heart; unshakable faith was the full moon of the fixed term, and remembrance of his Master shone like the Milky Way! Amid this host, the spotless, unwavering moon of love for Rāma shone ever brighter! Bharata's way of life, wisdom, deeds, devotion, detachment, virtues, and pure glory—all poets shrink back from describing them; even Śeṣa and Gaṇeśa have no access to them in speech!
+Day by day his body grew thinner. His vigor and strength ebbed, yet his face was as radiant as ever. His vow of love for Rāma grew stronger and fresher each day. The leaves of dharma flourished, and his mind stayed clear. So when the waters recede and autumn light breaks through, the reeds flourish and the lotuses bloom. Inner calm, mastery of the senses, restraint, observances and worship were stars in the clear sky of Bharata’s heart. His faith was the pole star, the appointed term like a full-moon night, and the thought of his master the shining Milky Way. Amid them shone the moon of his love for Rāma, unwavering, spotless, always bright. Even the finest poets hesitate to describe Bharata’s life, understanding and deeds, his devotion, detachment, virtues and pure splendor. They lie beyond the reach of Śeṣa, Gaṇeśa and the goddess of speech.
 
 ### Explanation
 
-In a serene autumn-sky allegory, Bharata's physical emaciation only reveals the inner radiance of his virtues—like receding monsoon waters unveiling lotuses, and stars gleaming in an autumn night sky around the full moon of *Rāma-prema*.
+The receding waters recall Bharata’s thinning body. The reeds and lotus flowers suggest what flourishes as he grows leaner. In the closing line the unusual *sukaci* is taken as *sukavi*, ‘fine poets’.
 
 ## 2.664
 
 ### Meaning
 
-Daily worshiping the Lord's sandals, love could scarcely be contained in his heart—seeking command after command from them, he carried out the affairs of state in manifold ways! (325)
+Each day he worshiped the Lord’s sandals. His heart could scarcely hold his love. Again and again he asked their leave as he carried out the many duties of government. (325)
 
 ### Explanation
 
-The closing *dohā* of the *Ayodhyākāṇḍa* leaves Bharata governing the entire empire daily as humble prime minister to Rāma's enthroned sandals, bridging the fourteen years until Rāma's triumphant return.
+Bharata has placed the sandals on the throne. He seeks Rāma’s permission through them even in the everyday work of administering the kingdom.
 
 ## Sources
 

@@ -14,9 +14,9 @@ tags:
 textSourceHash: "9df39df9208b263ccdc158a68fdcdb9f975f98b2ccb0d571b2ba808b944d2ac6"
 ---
 
-The Nirvana Upanishad (*Nirvāṇopaniṣat*) is an aphoristic *Saṃnyāsa* Upaniṣad affiliated with the *Ṛgveda* and numbered forty-seventh in the 108-text *Muktika* canon. Unlike narrative or Dharmaśāstric renunciation texts, it consists of sixty-one terse, rhythmic *sūtra*-like nominal predicates that systematically allegorize the external paraphernalia, monastic institutions, and vows of the *paramahaṃsa* wanderer into purely contemplative realities.
+The Nirvāṇa Upaniṣad belongs to the Ṛgvedic tradition of renunciation. It asks what a wandering ascetic really carries. Fortitude is the patched cloak, detachment the loincloth and inquiry the staff. Even the food received as alms is bliss.
 
-Here fortitude is the ascetic's patched cloak (*dhairya-kanthā*), dispassion the loincloth (*udāsīna-kaupīna*), discerning inquiry the staff (*vicāra-daṇḍa*), *Śiva* as the Fourth (*turīya*) the sacred thread, the eradication of karma the garment, the *Ānandavana* cremation ground the hermitage, and non-dual unbroken consciousness the ultimate *saṃnyāsa*. In this Sanskrit Wikisource edition, Chapter 1 comprises eleven entries (`1.1` through `1.11`). [1]
+This edition groups the short sayings into eleven entries. The Sanskrit numbers the sayings in groups and closes with the sixty-first, a rule about who may receive the teaching. [1]
 
 ## 1.1
 
@@ -32,17 +32,17 @@ This opening header titles the text and identifies its canonical classification 
 
 ### Meaning
 
-One should contemplate one's own pure Self alone as what is to be known through the *Nirvāṇa Upaniṣad*—overflowing with the bliss of *nirvāṇa*, the empire of three-quartered (*traipada*) bliss.
+One should meditate on the Self alone as what the Nirvāṇa Upaniṣad makes known, brimming with the joy of liberation, the sovereign realm of threefold bliss.
 
 ### Explanation
 
-This introductory benedictory verse (*maṅgalācaraṇa*) identifies the bliss of *nirvāṇa* with the transcendent *tripād* ("three-quartered") supreme Reality as one's very own Self (*svamātram*).
+The opening verse locates this entire realm of bliss in one’s own Self (*svamātram*). The word *traipada* suggests three steps or quarters.
 
 ## 1.3
 
 ### Meaning
 
-Om. May my speech be established in my mind; may my mind be established in my speech. O Self-luminous One, be manifest unto me. Be the twin linchpins of the Veda for me; may what I have heard never forsake me. By this study I unite day and night. I shall speak the cosmic order (*ṛtam*); I shall speak the truth (*satyam*). May That protect me; may That protect the speaker; protect me, protect the speaker. Om. Peace, peace, peace.
+Om. May my speech be established in my mind. May my mind be established in my speech. Appear, appear to me. You two are the linchpins of the Veda for me. May what I have heard stay with me. Through this study I join day to night. I shall speak what is right. I shall speak the truth. May that protect me. May that protect the speaker. May it protect me, may it protect the speaker. Om. Peace, peace, peace.
 
 ### Explanation
 
@@ -52,61 +52,61 @@ This is the *Ṛgveda* *Śāntipāṭha* (*Vāṅ me manasi pratiṣṭhitā*), 
 
 ### Meaning
 
-Now we shall expound the *Nirvāṇa Upaniṣad*. The *Paramahaṃsa* is "I am He" (*So'ham*). Wandering ascetics (*parivrājakas*) have their signs concealed/transcended (*paścimliṅgāḥ*). The protectors of the sacred field are [the subjugated impulses of] *Manmatha* (desire). Their doctrine is space-like (*gagana-siddhānta*). Their river is the surge of immortality (*amṛta-kallola-nadī*). Imperishable and stainless [is their goal]. Freedom from doubt is the seer (*ṛṣi*). *Nirvāṇa* is the deity. Lineage-less (*niṣkula*) is their conduct. Pure absolute knowledge (*niṣkevala-jñāna*) is theirs. (1–11)
+Now we shall explain the Nirvāṇa Upaniṣad. The supreme swan is “I am he.” The wandering ascetics bear the last marks. They guard the field of desire. The sky is their doctrine. A flood of nectar is their river. The imperishable is stainless. The seer is free of doubt. Nirvāṇa is their deity. They live outside the ties of lineage. Theirs is absolute knowledge. (1–11)
 
 ### Explanation
 
-Opening with a classical Vedic *viniyoga*-style structure (*ṛṣi*, *devatā*, *siddhānta*), the first eleven aphorisms define the *paramahaṃsa*'s inner lineage: grounded in *So'ham*, free of clan or external sect marks, and guided by *niṣkevala-jñāna*.
+The supreme swan (*paramahaṃsa*) is a wandering renunciant. The text gives him a seer, a deity and a sacred river, each drawn from the life of renunciation. What the “last marks” (*paścimaliṅgāḥ*) signify is unclear. The final word appears to be a damaged spelling of *niṣkevalajñānam*.
 
 ## 1.5
 
 ### Meaning
 
-Their tradition is the highest transmission (*ūrdhvāmnāya*). Their seat is supportless (*nirālamba pīṭha*). Their initiation is union (*saṃyoga-dīkṣā*). Their instruction is detachment (*viyoga-upadeśa*). Their initiation-drink is contentment. Their vision is the contemplation of the twelve suns (*dvādaśāditya*). Their protection is discrimination (*viveka*). Their sport is compassion alone (*karuṇaiva keliḥ*). Their rosary is bliss (*ānandamālā*). In a solitary cave, the joyful assembly in *muktāsana* (the posture of liberation); eating uncontrived/unplanned alms; the conduct of the *Haṃsa* (swan); establishing that the *Haṃsa* abides within all beings. (12–24)
+Theirs is the higher transmission. Their seat has no support. Union is their initiation, separation their instruction. At initiation they drink contentment. They gaze upon the twelve suns. Discernment protects them. Compassion alone is their play. Bliss is their garland. In a lonely cave they sit in the posture of freedom and enjoy one another’s company. They eat whatever alms come unsought. They follow the way of the swan. They declare that the swan dwells within every being. (12–24)
 
 ### Explanation
 
-Aphorisms 12–24 transpose Tantric and monastic vocabulary (*āmnāya*, *pīṭha*, *dīkṣā*, *mālā*, *goṣṭhī*) into inner awareness, culminating in the *Haṃsa* ("I am He" / breath-awareness) realized as the universal indweller.
+The swan (*haṃsa*) now figures both as the model for the ascetic’s conduct and as the presence within all beings. “Twelve suns” assumes *dvādaśāditya* in an irregularly written compound. The hyphen in *su-khagoṣṭī* divides the word for pleasant company.
 
 ## 1.6
 
 ### Meaning
 
-Fortitude is the patched cloak (*dhairya-kanthā*). Indifference/detachment is the loincloth (*udāsīna-kaupīna*). Inquiry is the staff (*vicāra-daṇḍa*). Beholding Brahman is the yoga-band (*yogapaṭṭa*). Splendor/fortune consists in [the guru's] sandals (*pādukā*). Acting according to others' wishes [without self-will]. Binding/mastering *Kuṇḍalinī*. Freed from blame by others, one is liberated while living (*jīvanmukta*). [His sleep is] the *Śivayoga-nidrā*; [his posture/seal is] *Khecarī-mudrā*. Supremely blissful; free from the three *guṇas*; attainable through discrimination; beyond the reach of mind and speech. Impermanent is the world that is produced, like a dream-world or a cloud-elephant; so too the aggregate of body and senses, woven by the net of delusion's *guṇas*, is imagined like a snake in a rope. Aimed at through a hundred names like Viṣṇu, Vidhi (Brahmā), and the rest; the goad (*aṅkuśa*) is the path. Emptiness (*śūnya*) is not the ultimate sign/doctrine; the reality of Parameśvara is. True, perfected *yoga* is the monastery (*maṭha*). Even the state of immortality [merely relative] is not His essential nature; [it is] the self-awareness of primordial Brahman (*ādibrahma-svasaṃvit*). The *ajapā Gāyatrī* [is his mantra]. The staff of modification (*vikāra-daṇḍa*)—Wait: rather, renouncing modification as the staff—is to be meditated upon.
+Fortitude is the patched cloak, detachment the loincloth, inquiry the staff. The sight of Brahman is the strap that holds one steady in meditation. The sandal is one of the splendours. The ascetic acts according to another’s wish and binds Kuṇḍalinī. Free from the reproach of others, he is liberated while alive. His sleep is union with Śiva in yoga. His seal is *khecarī*. He lives in supreme bliss. Beyond the three qualities, it is reached by discernment and lies outside the range of mind and speech. The world that has come into being is impermanent, like a world in a dream or an elephant seen in a cloud. So too the body and all that goes with it, caught in the net of delusion’s strands, are imagined like a snake in a rope. A hundred names, Viṣṇu, Vidhi and others, point to it. The goad is the path. Emptiness is no sign of it. The supreme Lord is real. Yoga established in truth is the monastery. Immortality is not its true nature. It is the self-awareness of primordial Brahman. The Gāyatrī goes on without spoken repetition. One should contemplate the staff of change.
 
 ### Explanation
 
-This rich block blends Haṭha/Rāja Yoga (*Kuṇḍalinī*, *Khecarī-mudrā*, *ajapā Gāyatrī*, *Śivayoganidrā*) with classic Advaita metaphors (the dream-world, cloud-castle/cloud-elephant *abhragaja*, and the rope-snake *rajjusarpa*) while explicitly distinguishing Advaita *Parameśvara-sattā* from Buddhist or nihilist *śūnyatā* (*śūnyaṃ na saṃketaḥ*).
+The ascetic’s staff appears twice. At the beginning it stands for inquiry. At the end the compound *vikāradaṇḍa* joins “change” to “staff” without explaining their relation. The phrase about the three qualities is also irregular. The elephant in a cloud and the snake in a rope illustrate how a familiar shape can be imagined where it has no independent existence.
 
 ## 1.7
 
 ### Meaning
 
-Restraint of mind is the patched cloak (*manonirodhinī kanthā*). Beholding one's true nature of eternal bliss through yoga. Eating the alms of bliss. Dwelling in the *Ānandavana* ("Forest of Bliss") even in the great cremation ground (*mahāśmaśāna*). A solitary place; the monastery of bliss (*ānanda-maṭha*); the state beyond mind (*unmanī-avasthā*); autumnal/pure speech-clarity (*śāradā ceṣṭā*); the gait of *unmanī*; spotless body; supportless seat; activity of waves of nectar-bliss; the great doctrine of the pure white sky (*pāṇḍara-gagana-mahāsiddhānta*); skill as field-guardian in practicing divine powers like serenity (*śama*) and self-restraint (*dama*); union of the higher and lower; teachings of the *tāraka*; non-dual eternal bliss is the deity.
+The patched robe restrains the mind. Through yoga one sees one’s own nature as abiding bliss. Bliss is the food one begs. Even in the great cremation ground one lives in the grove of bliss. A solitary place. The monastery of bliss. The state beyond mind. The activity of Śāradā. A course beyond mind. A spotless body. A seat without support. Bliss plays in waves of nectar. The great doctrine is the white sky. Skill with field and vessel comes in the exercise of divine powers such as tranquillity and self-restraint. Higher and lower unite. The teachings carry one across. Undivided, abiding bliss is the deity.
 
 ### Explanation
 
-Here *mahāśmaśāna* ("great cremation ground," a traditional epithet of Kāśī/*Ānandavana* and of the dissolution of egoic tendencies) is paired with *unmanī* (the trans-mental state) and *śama-dama* mastery.
+The cremation ground and the grove of bliss occupy the same place for the ascetic. The phrase *śāradā ceṣṭā* may refer to the goddess Śāradā or describe an activity associated with autumn. The relation of “field” and “vessel” to the exercise of the powers is uncertain.
 
 ## 1.8
 
 ### Meaning
 
-Observance (*niyama*) is restraint of one's own senses. Renunciation (*tyāga*) is abandoning fear, delusion, grief, and anger. Tasting the savor of the oneness of higher and lower. Unbounded, spotless power. Cutting asunder the world-appearance clasped by Śiva and Śakti in self-luminous Brahman-truth; likewise, [discarding/internalizing] leaf-bowl, rosary, and water-pot is burning away existence and non-existence. Supporting oneself upon space as one's basis. Śiva the Fourth (*Turīya*) is the sacred thread (*yajñopavīta*); absorption in That is the top-knot (*śikhā*). Consisting of pure consciousness is the discarded staff (*daṇḍa*, reading *utsṛṣṭi-daṇḍa*); continuous inwardness is the water-pot; uprooting karma is the patched cloak. Burning up *māyā*, "mine-ness," and egoism; in the cremation ground is the unstruck sound (*anāhatāṅgī*); his rule (*samaya*) is continuous investigation into the true nature beyond the three *guṇas*. Destroying error; burning away mental modifications like lust; firmness/steadiness is the strong loincloth (*kaupīna*). Dwelling in ragged bark/deerskin (*cīrājina*); the unstruck mantra (*anāhata-mantra*); served by actionlessness alone; liberation (*mokṣa*) is spontaneous movement in one's own essential nature. Supreme Brahman is conduct like a raft/float; gathering celibacy and peace. Having studied in the student stage (*brahmacaryāśrama*) and having studied in the forest-dweller stage (*vānaprasthāśrama*), that is *saṃnyāsa* which is the renunciation of all conceptual cognition (*sarva-saṃvin-nyāsa*). In the end, Brahman is of indivisible form (*akhaṇḍākāra*), eternally destroying all doubt. (49–60)
+Restraint of one’s senses is the observance. Giving up fear, delusion, grief and anger is renunciation. One tastes the unity of higher and lower. Pure power is free of constraint. In the self-luminous reality of Brahman one cuts through the manifest world enclosed by Śiva and Śakti. Likewise the leaf, beads and water pot signify the burning up of being and nonbeing. They take space as their support. Śiva, the fourth state, is the sacred thread. The topknot consists of that. And what is released is made of consciousness. Constant sight is the water pot. Uprooting action is the patched robe. Illusion, possessiveness and ego burn away. In the cremation ground the unstruck sound takes form. The rule is to investigate one’s nature beyond the three qualities. Error is destroyed. Impulses such as desire are burnt away. Firmness is the sturdy loincloth. One wears an old hide. The mantra sounds without being struck. Inaction alone wins favour. Liberation is to act freely according to one’s own nature. Supreme Brahman. Conduct like a raft. One embraces celibacy and tranquillity. Having studied as a student and again as a forest dweller, one lays down all cognition. That is renunciation. In the end Brahman is an undivided whole, ever dispelling all doubt. (49–60)
 
 ### Explanation
 
-In the final aphorisms (`49–60`), even the classic renunciant's *yajñopavīta*, *śikhā*, *daṇḍa*, *kamaṇḍalu*, and *kaupīna* are reinterpreted as *Turīya*, *cinmaya*, karma-uprooting, and inner steadiness, concluding with a wordplay defining *saṃnyāsa* as *sarva-saṃvin-nyāsa*—laying down all mental constructs into indivisible Brahman.
+The closing words connect *saṃnyāsa*, renunciation, with *nyāsa*, laying down. Several compounds concerning the ascetic’s implements are difficult to divide. The references to beads and constant sight are tentative. After the topknot the text reads *cotsṛṣṭiraṇḍam*. The ending could contain *aṇḍam*, “egg,” but its connection with release is unclear.
 
 ## 1.9
 
 ### Meaning
 
-This is the vision/doctrine of *Nirvāṇa* (*nirvāṇa-darśana*); it must not be given except to a [worthy] disciple or son. Thus ends the Upaniṣad. (61)
+This vision of liberation may be given only to a disciple or a son. Thus speaks the Upaniṣad. (61)
 
 ### Explanation
 
-Aphorism 61 closes the treatise with the traditional injunction restricting esoteric transmission to a qualified disciple (*śiṣya*) or son.
+Aphorism 61 closes the treatise with the traditional injunction restricting esoteric transmission to a disciple (*śiṣya*) or son.
 
 ## 1.10
 

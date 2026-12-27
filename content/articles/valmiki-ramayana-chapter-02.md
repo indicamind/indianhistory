@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Ayodhya Kanda, The Death of Dasharatha"
-excerpt: "Rama accepts fourteen years of exile to keep his father’s pledge. In Ayodhya, Dasharatha tells Kausalya how a father once foretold that he too would die grieving for his son."
+title: "Valmiki Ramayana — Ayodhya Kanda, Bharata Goes in Search of Rama"
+excerpt: "Rama accepts fourteen years of exile to keep his father’s pledge. When Bharata learns what Kaikeyi has done to secure him the throne, he sets out to bring his brother back."
 scriptureChapterFor: valmiki-ramayana
 chapter: 2
-publishedThroughVerse: 2717
+publishedThroughVerse: 3166
 tags: [Scriptures, Ramayana, Valmiki, Ayodhya Kanda]
 textSourceHash: 33afbc2817257d6f5ff76bd0dcd8b246ef7533d7b7c8cd5cf368bafb2310d589
 ---
@@ -26,7 +26,9 @@ Rama sees the people of Ayodhya asleep beneath the trees. To spare them another 
 
 At the Ganga, Guha welcomes his friend Rama and brings him banyan sap to mat his hair. Rama sends Sumantra home with messages for the royal family. At Prayaga, Bharadvaja tells the travellers where to build a raft to cross the Yamuna. They reach Chitrakuta, where Lakshmana builds a hut and Rama performs the rites of entry. In Ayodhya people crowd round the returning chariot to ask Sumantra where Rama is. [1]
 
-Sumantra tells the king how the three travellers left him at the Ganga. On the sixth night Dasharatha recalls a hunt in his youth. A jar filling at the river sounded like an elephant, and his arrow killed an ascetic fetching water for his blind parents. Dasharatha dies after midnight. Vasishtha sends five men to summon Bharata. On the night they reach the city, Bharata dreams of his father riding south in a chariot drawn by asses. This translation covers Ayodhya Kanda 2.1.1–2.69.21, entries 2.1–2.2717 in this reader. [1]
+Sumantra tells the king how the three travellers left him at the Ganga. On the sixth night Dasharatha recalls a hunt in his youth. A jar filling at the river sounded like an elephant, and his arrow killed an ascetic fetching water for his blind parents. Dasharatha dies after midnight. Vasishtha sends five men to summon Bharata. On the night they reach the city, Bharata dreams of his father riding south in a chariot drawn by asses. [1]
+
+After seven nights on the road Bharata reaches a strangely silent Ayodhya. Kaikeyi tells him his father is dead and the kingdom is his. He refuses it. He swears to Kausalya that he knew nothing of the exile, performs the last rites for Dasharatha and takes the articles of consecration with him to crown Rama in the forest. At the Ganga he calls a halt so that he can offer water to his father. This translation covers Ayodhya Kanda 2.1.1–2.83.26, entries 2.1–2.3166 in this reader. [1]
 
 ## 2.1
 
@@ -27198,6 +27200,4496 @@ He can feel the effects of fear in his body even though he sees no danger around
 
 Bharata’s account ends with the image of his father. The messengers have arrived with orders to keep the king’s death from him.
 
+## 2.2718
+
+### Meaning
+
+While Bharata was telling his dream, the messengers, their horses weary, made their way into lovely Rajagriha with its impassable moat.
+
+### Explanation
+
+The account of their arrival resumes after Bharata’s description of the dream.
+
+## 2.2719
+
+### Meaning
+
+They came before the king and the prince and were received with honour by both. Taking the king’s feet in their hands, they said to Bharata,
+
+### Explanation
+
+The king they salute is Bharata’s maternal grandfather.
+
+## 2.2720
+
+### Meaning
+
+“The royal priest and all the ministers send you their good wishes. Set out in haste. There is urgent work for you to do.
+
+### Explanation
+
+The messengers deliver the summons exactly as Vasishtha instructed them.
+
+## 2.2721
+
+### Meaning
+
+“Take these costly clothes and ornaments, wide-eyed prince, and have a share given to your uncle too.
+
+### Explanation
+
+The gifts are another part of the mission entrusted to the five men.
+
+## 2.2722
+
+### Meaning
+
+“Here are twenty crores for the king and a full ten crores for your uncle as well, prince.”
+
+### Explanation
+
+A crore is ten million. The verse gives the amounts without naming the unit of value.
+
+## 2.2723
+
+### Meaning
+
+Bharata, deeply attached to his friends and relations, accepted everything, rewarded the messengers with gifts to their liking and asked them,
+
+### Explanation
+
+Before leaving, the prince wants news of his family.
+
+## 2.2724
+
+### Meaning
+
+“Is my father King Dasharatha in good health? Are Rama and noble Lakshmana free of illness?
+
+### Explanation
+
+The word printed *arāgatā* appears to stand for *arogatā*, good health, in this series of inquiries.
+
+## 2.2725
+
+### Meaning
+
+“And noble Kausalya, mother of wise Rama, who knows dharma, sees where it lies and devotes herself to it, is she well?
+
+### Explanation
+
+Bharata distinguishes the ability to recognise duty from devotion to its practice.
+
+## 2.2726
+
+### Meaning
+
+“And Sumitra, the middle queen, who knows her duty, mother of Lakshmana and brave Shatrughna, is she well too?
+
+### Explanation
+
+Bharata asks after both brothers through their mother.
+
+## 2.2727
+
+### Meaning
+
+“Is my mother Kaikeyi well, always bent on her own ends, fierce, quick to anger and proud of her wisdom? What did she say?”
+
+### Explanation
+
+Bharata’s sharp description of his mother precedes any news of her demands.
+
+## 2.2728
+
+### Meaning
+
+Questioned in this way by noble Bharata, the messengers gave him this most respectful answer,
+
+### Explanation
+
+They have been ordered to keep both the death and the exile from him.
+
+## 2.2729
+
+### Meaning
+
+“Tiger among men, all those whose welfare you wish for are well. And Shri, the lotus goddess, chooses you. Let your chariot be yoked.”
+
+### Explanation
+
+The assurance follows the order to conceal the news. The damaged final noun is read as *rathaḥ*, chariot.
+
+## 2.2730
+
+### Meaning
+
+At these words Bharata told the messengers, “I shall take leave of the great king. The messengers are pressing me to go.”
+
+### Explanation
+
+Bharata speaks of the envoys in the third person even as he addresses them.
+
+## 2.2731
+
+### Meaning
+
+Having spoken to them, Prince Bharata, urged on by the messengers, said to his grandfather,
+
+### Explanation
+
+The summons requires him to cut short his visit.
+
+## 2.2732
+
+### Meaning
+
+“King, the messengers urge me to go to my father. I shall come again whenever you think of me.”
+
+### Explanation
+
+He fully expects to see his father at the end of the journey.
+
+## 2.2733
+
+### Meaning
+
+At Bharata’s words the king, his grandfather, bent to smell the crown of the young prince’s head and blessed the descendant of Raghu,
+
+### Explanation
+
+The gesture of smelling a child’s head expresses an elder’s affection.
+
+## 2.2734
+
+### Meaning
+
+“Go, dear boy, you have my leave. Kaikeyi is blessed with a good son in you. Give my greetings to your mother and your father, scourge of your foes,
+
+### Explanation
+
+The old king sends Bharata back with a message for his own daughter.
+
+## 2.2735
+
+### Meaning
+
+and to the royal priest and the other foremost Brahmins, and to those two brothers of yours, dear boy, the great bowmen Rama and Lakshmana.”
+
+### Explanation
+
+The greeting assumes the two archers are still at home.
+
+## 2.2736
+
+### Meaning
+
+The Kekaya king paid Bharata every honour and gave him riches, the finest elephants, patterned blankets and animal skins.
+
+### Explanation
+
+The gifts to the departing prince include both mounts and valuable coverings.
+
+## 2.2737
+
+### Meaning
+
+In honour of Kaikeyi’s son the Kekaya king assigned him two thousand gold nishkas and sixteen hundred horses.
+
+### Explanation
+
+The *niṣka* is a unit of precious metal. Here the metal is gold.
+
+## 2.2738
+
+### Meaning
+
+Ashvapati also promptly gave Bharata ministers of his choice, men of trust and ability, to accompany him.
+
+### Explanation
+
+Ashvapati is the Kekaya king, Bharata’s grandfather.
+
+## 2.2739
+
+### Meaning
+
+His uncle gave him wealth too, handsome elephants of the Airavata and Aindrashira lines, and swift asses well matched in harness.
+
+### Explanation
+
+The two names qualify the elephants. They are taken here as names of stock.
+
+## 2.2740
+
+### Meaning
+
+He also gave him huge dogs raised in the inner palace, armed with fangs and endowed with the vigour and strength of tigers.
+
+### Explanation
+
+The dogs’ natural weapons are their teeth.
+
+## 2.2741
+
+### Meaning
+
+Bharata took leave of his grandfather and his uncle Yudhajit, mounted his chariot and set out with Shatrughna.
+
+### Explanation
+
+The account of the departure will be taken up again after a look back at the palace.
+
+## 2.2742
+
+### Meaning
+
+His heart was full of anxiety, both from the haste of the messengers and from the dream he had seen.
+
+### Explanation
+
+The envoys’ reassuring answer has failed to quiet Bharata’s fears.
+
+## 2.2743
+
+### Meaning
+
+Passing beyond his residence, surrounded by men, elephants and horses, glorious Bharata came to the magnificent royal highway, broad beyond compare.
+
+### Explanation
+
+The narrative returns briefly to the route from Bharata’s own quarters.
+
+## 2.2744
+
+### Meaning
+
+Going on, the noble-minded prince saw the inner apartments. Glorious Bharata entered them unhindered.
+
+### Explanation
+
+The guards let the king’s grandson pass into the private quarters.
+
+## 2.2745
+
+### Meaning
+
+Bharata took leave of his grandfather and his uncle Yudhajit, mounted his chariot and set out with Shatrughna.
+
+### Explanation
+
+The verse repeats the departure at 2.2741, with a different division of the words.
+
+## 2.2746
+
+### Meaning
+
+The servants hitched camels, oxen, horses and asses to more than a hundred round-wheeled carts and followed Bharata on his way.
+
+### Explanation
+
+Many carts accompany the princes and their new possessions.
+
+## 2.2747
+
+### Meaning
+
+Guarded by an army and accompanied by his grandfather’s ministers, men his own equals, noble Bharata, rid of foes, took Shatrughna with him and left the house like a perfected being leaving Indra’s world.
+
+### Explanation
+
+The splendour of the household he leaves invites comparison with the home of the gods.
+
+## 2.2748
+
+### Meaning
+
+Valiant Bharata set out from Rajagriha facing east. The radiant prince crossed the Sudama and looked out over the river.
+
+### Explanation
+
+The return journey begins with the broad waters to the east of the Kekaya capital.
+
+## 2.2749
+
+### Meaning
+
+Then the glorious joy of Ikshvaku’s line crossed the refreshing Shatadru, a river of westward-running waves whose farther bank lay far away.
+
+### Explanation
+
+*Hlādinī* is taken as a description of the river here, though it could also be a name.
+
+## 2.2750
+
+### Meaning
+
+Crossing the river at Eladhana, he reached Aparaparpata. He crossed the Shila and the Akurvati and passed Shalyakartana to the southeast.
+
+### Explanation
+
+The division of the names is uncertain, especially around *śilām ākurvatīm*. The line is read as a series of places and crossings.
+
+## 2.2751
+
+### Meaning
+
+True to his word, pure and glorious, he watched the Shilavaha as he passed the great mountains on his way towards the forest of Chaitraratha.
+
+### Explanation
+
+The river’s name suggests a stream that carries stones.
+
+## 2.2752
+
+### Meaning
+
+Coming to the Sarasvati and the Ganga together, he entered the Bharunda forest to the north of the brave Matsyas.
+
+### Explanation
+
+The form *ugmena* appears to represent *yugmena*, as a pair. The precise route is unclear.
+
+## 2.2753
+
+### Meaning
+
+He reached the swift, resounding Yamuna, called Kulinga and hemmed in by mountains. Once across, he let his force rest.
+
+### Explanation
+
+Several descriptions lead up to the name Yamuna. The place of Kulinga in the list is less certain.
+
+## 2.2754
+
+### Meaning
+
+They cooled their limbs and rested the tired horses. After bathing and drinking there, Bharata took water for the road and went on.
+
+### Explanation
+
+The stop at the river refreshes both the travellers and their mounts.
+
+## 2.2755
+
+### Meaning
+
+In a splendid carriage the good prince swept through a great forest seldom visited, like the wind crossing the sky.
+
+### Explanation
+
+The same adjective, *bhadra*, commends both the prince and his conveyance.
+
+## 2.2756
+
+### Meaning
+
+At Amshudhana, in the renowned city of Pragvata, the descendant of Raghu came swiftly to the great Bhagirathi, so hard to cross.
+
+### Explanation
+
+Bhagirathi is the Ganga, named here through her connection with Bhagiratha.
+
+## 2.2757
+
+### Meaning
+
+Crossing the Ganga at Pragvata, he reached Kutikoshthika. He crossed it with his force and came to Dharmavardhana.
+
+### Explanation
+
+The sequence names the crossing and then the next places on the route.
+
+## 2.2758
+
+### Meaning
+
+Passing Torana on its southern side, he reached Jambuprastha. Dasharatha’s son then went on to the lovely village of Varutha.
+
+### Explanation
+
+The itinerary narrows from mountains and great rivers to a village where the party will rest.
+
+## 2.2759
+
+### Meaning
+
+After a night in the lovely wood there, he went east to the garden of Ujjihana where the priyaka trees grow.
+
+### Explanation
+
+The trees identify the garden outside Ujjihana.
+
+## 2.2760
+
+### Meaning
+
+Reaching the sal and priyaka trees, Bharata took swift horses, gave his army leave to follow and pressed on ahead.
+
+### Explanation
+
+Bharata can travel more quickly once he leaves the main body of troops behind.
+
+## 2.2761
+
+### Meaning
+
+He spent the night at Sarvatirtha and crossed the Uttanaka and various other rivers on mountain horses.
+
+### Explanation
+
+The verse names the horses’ mountain origin as the crossings multiply.
+
+## 2.2762
+
+### Meaning
+
+Reaching Hastiprishthaka, he passed Kutika. At Lauhitya that tiger among men crossed the Kapivati.
+
+### Explanation
+
+The place name Hastiprishthaka evokes the shape of an elephant’s back.
+
+## 2.2763
+
+### Meaning
+
+He crossed the Sthanumati at Ekasala and the Gomati River at Vinata. Then at the city of Kalinga he reached a sal forest.
+
+### Explanation
+
+The verb of crossing continues from the last verse.
+
+## 2.2764
+
+### Meaning
+
+Bharata came on swiftly, though his horses were exhausted. He hurried through the forest, and as the night gave way to the first red light,
+
+### Explanation
+
+The pace quickens just as the horses reach the limit of their strength.
+
+## 2.2765
+
+### Meaning
+
+he saw Ayodhya, the city King Manu had built. The tiger among men had spent seven nights on the road.
+
+### Explanation
+
+The seventh night brings him within sight of his ancestral capital.
+
+## 2.2766
+
+### Meaning
+
+Seeing Ayodhya ahead, he said to the driver in his chariot, “I hardly recognise her, famous as she is, with her sacred gardens.
+
+### Explanation
+
+Even from a distance Bharata senses a change in the city.
+
+## 2.2767
+
+### Meaning
+
+“Driver, there is Ayodhya in the distance with her pale soil. She teems with virtuous men who offer sacrifices, Brahmins who have mastered the Vedas,
+
+### Explanation
+
+The description turns from the colour of the earth to the people who give the city its character.
+
+## 2.2768
+
+### Meaning
+
+and above all with sages. The best of royal seers guards her. In the old days a great clamour used to rise in Ayodhya,
+
+### Explanation
+
+The royal seer is Dasharatha, whom Bharata believes to be alive.
+
+## 2.2769
+
+### Meaning
+
+the sound of men and women on every side. Today I do not hear it. At other times the gardens at day’s end, as people finish their games
+
+### Explanation
+
+The familiar noise of the city is the first thing he misses.
+
+## 2.2770
+
+### Meaning
+
+and run off in every direction, seem to light up before me. Today, deserted by lovers, those gardens seem to weep with us.
+
+### Explanation
+
+He imagines the gardens themselves sharing a grief he has yet to understand.
+
+## 2.2771
+
+### Meaning
+
+“Driver, the city looks like a wilderness to me. I see no one here in carriages or on elephants or horses,
+
+### Explanation
+
+His description echoes the advisers’ warning about a land without a king.
+
+## 2.2772
+
+### Meaning
+
+none of the leading men going out or coming in as before. The gardens once shone with the excitement of revellers,
+
+### Explanation
+
+The missing traffic would ordinarily have included the city’s foremost citizens.
+
+## 2.2773
+
+### Meaning
+
+ideal places for lovers to meet. Today I see these very gardens utterly joyless,
+
+### Explanation
+
+The form printed *vaśyāmi* is understood as *paśyāmi*, “I see.”
+
+## 2.2774
+
+### Meaning
+
+with trees along the road shedding their leaves as if crying out. Even now I hear no sound from the lively beasts and birds,
+
+### Explanation
+
+Fallen leaves suggest a gesture of mourning along the route into the city.
+
+## 2.2775
+
+### Meaning
+
+usually so free with their sweet, tender, melodious calls. And the incomparable breeze, laden with sandalwood and aloeswood and thick with incense,
+
+### Explanation
+
+The city he remembers had its own fragrance as well as its own sounds.
+
+## 2.2776
+
+### Meaning
+
+why does that lovely breeze no longer blow as it used to? And the sound of the great drums, the mridangas and the vinas, struck with beaters and picks,
+
+### Explanation
+
+The word *koṇa* can refer to a stick for a drum or a plectrum for a stringed instrument.
+
+## 2.2777
+
+### Meaning
+
+why has it fallen silent today when it used to beat so vigorously? I see all kinds of evil and unwelcome
+
+### Explanation
+
+The question about music leads to a more general fear of bad omens.
+
+## 2.2778
+
+### Meaning
+
+signs that bring no joy. Is that why your heart sinks? Driver, I can hardly hope that all is well with my family.
+
+### Explanation
+
+The text has *te*, “your,” here and *me*, “my,” in the next line. Bharata seems to turn to the driver for a moment.
+
+## 2.2779
+
+### Meaning
+
+“Though my mind is clear, I feel my heart sinking.” Despondent, his heart stilled with fear and all his senses shaken,
+
+### Explanation
+
+The speech ends as Bharata reaches the city gates.
+
+## 2.2780
+
+### Meaning
+
+Bharata hurried into the city guarded by the Ikshvakus. With his tired horses he entered by the Vaijayanta gate.
+
+### Explanation
+
+The gate bears a name associated with victory, the subject of the guards’ greeting.
+
+## 2.2781
+
+### Meaning
+
+The gatekeepers rose, asked after his success and walked with him. Though his thoughts were scattered, he returned their greetings.
+
+### Explanation
+
+The customary welcome still takes place at the gate.
+
+## 2.2782
+
+### Meaning
+
+There the descendant of Raghu asked Ashvapati’s weary charioteer, “Good man, why have I been brought here in such haste without being told the reason?
+
+### Explanation
+
+The driver belongs to the king of Kekaya, who provided for Bharata’s journey.
+
+## 2.2783
+
+### Meaning
+
+“My heart forebodes evil and my composure seems to be deserting me. We have heard before of the signs that attend the death of kings.
+
+### Explanation
+
+He now names the particular event he fears.
+
+## 2.2784
+
+### Meaning
+
+“I see every one of those signs here, driver. I notice rough, unswept surfaces,
+
+### Explanation
+
+Bharata turns from the gardens and gate to the state of individual houses.
+
+## 2.2785
+
+### Meaning
+
+doors left unsecured, beauty gone everywhere, no daily offerings and no mingling of incense smoke,
+
+### Explanation
+
+These are signs that households have suspended the usual acts of care and worship.
+
+## 2.2786
+
+### Meaning
+
+families unfed and faces drained of light. I see the homes of householders stripped of good fortune.
+
+### Explanation
+
+The list begun at 2.2784 now identifies the houses in which Bharata sees these signs.
+
+## 2.2787
+
+### Meaning
+
+“The temples stand empty, the beauty of their garlands gone, their courtyards unswept. They do not shine as before.
+
+### Explanation
+
+Neglect is as evident in the houses of the gods as in those of the people.
+
+## 2.2788
+
+### Meaning
+
+“The images of the gods lie discarded and the places of sacrifice are in the same state. Nor do the wares in the garland shops look as bright today.
+
+### Explanation
+
+The disappearance of garlands from the temples has its counterpart in the shops.
+
+## 2.2789
+
+### Meaning
+
+“Even the merchants here look different today, their hearts troubled by anxious thoughts, hampered by the loss of their trade.
+
+### Explanation
+
+The condition of the wares leads him to look at those who sell them.
+
+## 2.2790
+
+### Meaning
+
+“Even the flocks of birds at the temples and shrines look forlorn.
+
+### Explanation
+
+This short entry consists of a single line in the text.
+
+## 2.2791
+
+### Meaning
+
+“I see everyone in the city, men and women alike, unwashed, eyes full of tears, wretched, lost in thought, thin and full of longing.”
+
+### Explanation
+
+Bharata’s last observation concerns the people themselves, whose condition leaves little room for hope.
+
+## 2.2792
+
+### Meaning
+
+Having spoken so to the charioteer, Bharata, sick at heart at the evil signs he saw in Ayodhya, went to the royal palace.
+
+### Explanation
+
+He goes to the one place where he expects to learn the reason for the city’s grief.
+
+## 2.2793
+
+### Meaning
+
+The city, splendid as Indra’s own, had empty crossroads, houses and streets. Its gates, door panels and fastenings were red with dust. The sight filled him with still deeper grief.
+
+### Explanation
+
+The separated syllables *śṛṅga aṭaka* are read together as *śṛṅgāṭaka*, a crossroads.
+
+## 2.2794
+
+### Meaning
+
+Seeing so many things that grieved him, things he had never seen in the city before, noble Bharata entered his father’s house with bowed head, downcast and joyless.
+
+### Explanation
+
+His search for his father now takes him inside the palace.
+
+## 2.2795
+
+### Meaning
+
+Bharata could not find his father in his father’s house, so he went to his mother’s quarters to see her.
+
+### Explanation
+
+The son has come to pay his respects to the king first of all.
+
+## 2.2796
+
+### Meaning
+
+When Kaikeyi saw her son back from his stay abroad, she sprang joyfully from her golden seat.
+
+### Explanation
+
+The last words are divided as *sauvarṇam āsanam*, a golden seat.
+
+## 2.2797
+
+### Meaning
+
+The moment righteous Bharata entered, he saw how bare of splendour his home had become and took hold of his mother’s auspicious feet.
+
+### Explanation
+
+Respect for his mother is his first act despite the ominous appearance of the house.
+
+## 2.2798
+
+### Meaning
+
+She bent to smell the crown of his head, embraced the renowned Bharata, took him on her lap and began to question him.
+
+### Explanation
+
+The same affectionate greeting was given by his grandfather before the journey.
+
+## 2.2799
+
+### Meaning
+
+“How many nights has it been now since you left your grandfather’s house? Surely the journey has not worn you out, coming so fast by chariot?
+
+### Explanation
+
+Kaikeyi begins by asking about the haste of the return journey.
+
+## 2.2800
+
+### Meaning
+
+“Is your grandfather quite well, and your uncle Yudhajit? Did you enjoy your stay away from home? Tell me everything, son.”
+
+### Explanation
+
+She asks for news of her father and her brother in Kekaya.
+
+## 2.2801
+
+### Meaning
+
+Questioned in this way by Kaikeyi, the lotus-eyed prince Bharata told his mother all the good news.
+
+### Explanation
+
+He has reassuring news of her family, though she has none of his father.
+
+## 2.2802
+
+### Meaning
+
+“It is seven nights now since I left Grandfather’s house. Your father is well, Mother, and so is my uncle Yudhajit.
+
+### Explanation
+
+The count agrees with the description of the journey at 2.2765.
+
+## 2.2803
+
+### Meaning
+
+“The wealth and treasures the king, that scourge of his foes, gave me have fallen behind through fatigue on the road. So I came on ahead.
+
+### Explanation
+
+Bharata speaks of the gifts as weary, including in them the animals and the transport that carried his goods.
+
+## 2.2804
+
+### Meaning
+
+“The messengers who brought the royal summons hurried me here. Mother, please tell me what I want to know.
+
+### Explanation
+
+The printed *vālya* seems to stand for *vākya*, the word brought by the messengers.
+
+## 2.2805
+
+### Meaning
+
+“This gold-adorned couch you sleep on is empty. And these people of Ikshvaku’s house do not look happy to me.
+
+### Explanation
+
+The king’s absence from a familiar place heightens his son’s alarm.
+
+## 2.2806
+
+### Meaning
+
+“The king is usually here in Mother’s rooms. I came here wanting to see him, and today I cannot find him.
+
+### Explanation
+
+The king’s habit of spending time with Kaikeyi explains Bharata’s search here.
+
+## 2.2807
+
+### Meaning
+
+“I want to clasp Father’s feet. Tell me where he is, I beg you. Could he be in the apartments of Kausalya, the senior queen, Mother?”
+
+### Explanation
+
+He still expects a simple explanation for his father’s absence.
+
+## 2.2808
+
+### Meaning
+
+Kaikeyi knew what he did not. Blinded by greed for the kingdom, she told him the terrible, unwelcome news as if it were glad tidings.
+
+### Explanation
+
+Mother and son value the prospect of the throne very differently.
+
+## 2.2809
+
+### Meaning
+
+“Your father, the great and glorious king who offered many sacrifices, the refuge of good men, has gone the way of all living beings.”
+
+### Explanation
+
+The word *gati* names both the end that comes to all and the refuge that Dasharatha gave others.
+
+## 2.2810
+
+### Meaning
+
+Hearing this, pure-hearted Bharata, born to a heritage of dharma, suddenly fell to the ground under the force of grief for his father.
+
+### Explanation
+
+The indirect announcement leaves him in no doubt that his father is dead.
+
+## 2.2811
+
+### Meaning
+
+“Ah, I am ruined!” With this pitiful cry of despair the valiant, mighty-armed prince flung out his arms and fell.
+
+### Explanation
+
+The fall is described again with Bharata’s own cry.
+
+## 2.2812
+
+### Meaning
+
+Then the radiant prince, wrapped in grief and suffering at his father’s death, his mind reeling in confusion, lamented,
+
+### Explanation
+
+Bharata looks back at the vacant bed he had just asked about.
+
+## 2.2813
+
+### Meaning
+
+“How beautiful my father’s bed used to look, like the spotless night sky lit by the moon when the rains have passed!
+
+### Explanation
+
+The clear autumn sky conveys the brightness the king’s presence once gave this room.
+
+## 2.2814
+
+### Meaning
+
+“Today, without that wise man, it has no radiance, like the sky without the moon, like an ocean drained of water.”
+
+### Explanation
+
+The damaged last comparison is read as the sea without its waters, an image also seen in Bharata’s dream.
+
+## 2.2815
+
+### Meaning
+
+A sob rose in his throat. Overcome by his own grief, the foremost of victors covered his splendid face with his garment.
+
+### Explanation
+
+The phrase about the throat describes the choking force of his tears.
+
+## 2.2816
+
+### Meaning
+
+Kaikeyi saw her godlike son lying stricken on the ground, like the trunk of a sal tree felled by an axe in the forest.
+
+### Explanation
+
+The size and strength of the fallen tree match the prince she sees before her.
+
+## 2.2817
+
+### Meaning
+
+She lifted the grieving prince from the floor, majestic as an elephant in rut and bright as the moon and sun, and said to him,
+
+### Explanation
+
+The images recall Bharata’s strength and splendour even while his mother must raise him from the ground.
+
+## 2.2818
+
+### Meaning
+
+“Get up, get up! Why are you lying there, illustrious prince? Good men like you, honoured in the assembly, do not grieve.
+
+### Explanation
+
+Kaikeyi appeals to the public standing of the prince as a reason to restrain his grief.
+
+## 2.2819
+
+### Meaning
+
+“Wise prince, your judgement directs gifts and sacrifices and follows good conduct and the word of revelation. It is like sunlight in a house.”
+
+### Explanation
+
+She praises the discernment that a ruler needs to conduct religious and charitable affairs.
+
+## 2.2820
+
+### Meaning
+
+After rolling on the ground for a long time in tears, Bharata, beset by many sorrows, answered his mother,
+
+### Explanation
+
+The form *rudatyā* is difficult here. The sense of weeping is clear, though it may refer to his mother.
+
+## 2.2821
+
+### Meaning
+
+“I set out full of joy, certain that the king was going to consecrate Rama or perhaps offer a sacrifice.
+
+### Explanation
+
+Either occasion would have explained a summons that called both absent princes home.
+
+## 2.2822
+
+### Meaning
+
+“How differently it has turned out! My heart is torn apart. I cannot see my father, who always took delight in my happiness and welfare.
+
+### Explanation
+
+The news destroys both his hope of a celebration and his expectation of a reunion.
+
+## 2.2823
+
+### Meaning
+
+“Mother, what illness took the king away before I could come? How fortunate Rama and all the others are to have performed Father’s last rites themselves!
+
+### Explanation
+
+Bharata still believes his brothers were at home to see to the funeral.
+
+## 2.2824
+
+### Meaning
+
+“Surely the famed king does not know I have come home. Father would have bent down at once to smell the crown of my head.
+
+### Explanation
+
+He imagines the greeting his father would have given him as a returning son.
+
+## 2.2825
+
+### Meaning
+
+“Where is that hand of my tireless father, so gentle to the touch, that so often brushed me clean when I was covered in dust?
+
+### Explanation
+
+The memory of a familiar gesture gives a child’s view of the king.
+
+## 2.2826
+
+### Meaning
+
+“Tell Rama quickly that I am here. He is my brother, father and kinsman, wise and tireless in his work, and I am his servant.
+
+### Explanation
+
+With their father gone, Bharata turns first to his elder brother.
+
+## 2.2827
+
+### Meaning
+
+“For a man of honour who knows dharma, the eldest brother takes the father’s place. I shall clasp his feet. He is my refuge now.
+
+### Explanation
+
+The same gesture of respect that Bharata intended for Dasharatha is now due to Rama.
+
+## 2.2828
+
+### Meaning
+
+“Noble lady, what did my father the king say? He knew dharma and kept to it, true to his promises, steadfast in his vows, unfailing in valour.
+
+### Explanation
+
+Bharata seeks his father’s last instructions through Kaikeyi.
+
+## 2.2829
+
+### Meaning
+
+“Please, I want to hear his last message for me.” Asked this, Kaikeyi told him what had happened.
+
+### Explanation
+
+The reply gives Dasharatha’s final words but no personal message to Bharata.
+
+## 2.2830
+
+### Meaning
+
+“‘Rama! Ah, Sita! Lakshmana!’ Crying out in grief, the noble king, best of those who find their way, passed into the other world.
+
+### Explanation
+
+Kaikeyi gives the names he called rather than a detailed account of the last night.
+
+## 2.2831
+
+### Meaning
+
+“Your father spoke these last words as the law of death closed around him like snares around a great elephant.
+
+### Explanation
+
+The king’s strength offers as little protection as the elephant’s once the nooses have closed.
+
+## 2.2832
+
+### Meaning
+
+“‘Those who see Rama return with Sita and see mighty-armed Lakshmana back again will have all they could wish for.’”
+
+### Explanation
+
+The blessing on those who will see the exiles return tells Bharata for the first time that his brothers are away.
+
+## 2.2833
+
+### Meaning
+
+This second piece of bad news plunged him into despair. His face fell and he questioned his mother again.
+
+### Explanation
+
+The text divides *dvitīyāpriya* in an unexpected place. The second blow is Rama’s absence.
+
+## 2.2834
+
+### Meaning
+
+“Where has that righteous man who brings such joy to Kausalya gone now with his brother Lakshmana and with Sita?”
+
+### Explanation
+
+Bharata still has to ask where the three have gone.
+
+## 2.2835
+
+### Meaning
+
+At this question his mother began to tell him the whole truth at once, imagining that unwelcome news would please him.
+
+### Explanation
+
+She makes no effort to hide how the banishment came about.
+
+## 2.2836
+
+### Meaning
+
+“My son, that prince has gone in bark garments to the great Dandaka forest with the princess of Videha and Lakshmana following him.”
+
+### Explanation
+
+The bark clothing tells Bharata that Rama is living as an ascetic.
+
+## 2.2837
+
+### Meaning
+
+Bharata heard this in alarm. Fearing for his brother’s conduct and mindful of the greatness of his own line, he began to question her.
+
+### Explanation
+
+He can imagine exile only as punishment for a grave offence.
+
+## 2.2838
+
+### Meaning
+
+“Surely Rama has not taken any Brahmin’s property? He has not harmed an innocent man, rich or poor?
+
+### Explanation
+
+The text has *vadham*, “killing,” where the verb “taken” and Kaikeyi’s reply at 2.2842 both suggest *dhanam*, property.
+
+## 2.2839
+
+### Meaning
+
+“Surely the prince has not coveted another man’s wife? Why has he been banished to the Dandaka forest like a killer of the unborn?”
+
+### Explanation
+
+The word *bhrūṇahā* names a person guilty of killing a foetus, an example of an offence severe enough for exile.
+
+## 2.2840
+
+### Meaning
+
+Then his fickle mother, true to that very nature of a woman, began to tell him exactly what she herself had done.
+
+### Explanation
+
+The narrator explicitly attributes Kaikeyi’s fickleness to her sex.
+
+## 2.2841
+
+### Meaning
+
+Thus questioned by noble Bharata, Kaikeyi, a fool who fancied herself wise, answered joyfully,
+
+### Explanation
+
+Kaikeyi’s certainty that she knows best recalls Bharata’s description of her to the messengers.
+
+## 2.2842
+
+### Meaning
+
+“Rama has taken no property belonging to any Brahmin. He has harmed no innocent man, rich or poor.
+
+### Explanation
+
+She dismisses the first two possible charges in her son’s own terms.
+
+## 2.2843
+
+### Meaning
+
+“Rama does not so much as look at other men’s wives. But I, my son, as soon as I heard of Rama’s consecration,
+
+### Explanation
+
+Kaikeyi clears Rama of every charge before explaining her own part in the exile.
+
+## 2.2844
+
+### Meaning
+
+asked your father for the kingdom and for Rama’s banishment. Your father, holding to his way of life, did as I asked.
+
+### Explanation
+
+The king’s way is to keep the word he has given.
+
+## 2.2845
+
+### Meaning
+
+“Rama was sent away together with Sumitra’s son and Sita. Unable to see his dear son, the renowned lord of the earth,
+
+### Explanation
+
+Lakshmana is named through his mother Sumitra.
+
+## 2.2846
+
+### Meaning
+
+wasted by grief for him, returned to the five elements. Now, knower of dharma, take up the kingship.
+
+### Explanation
+
+Kaikeyi passes directly from the death of the father to the accession of her son.
+
+## 2.2847
+
+### Meaning
+
+“It was for your sake that I did all this as I did. No grief, no anguish! Take courage, my dear boy.
+
+### Explanation
+
+She expects her motive to reconcile Bharata to the outcome.
+
+## 2.2848
+
+### Meaning
+
+“The city and this thriving kingdom are in your hands. So hurry, my son. With Vasishtha at the head of the foremost Brahmins who know the rites, perform the last offices for the king of undaunted spirit in due form and have yourself consecrated ruler of the earth.”
+
+### Explanation
+
+Kaikeyi lays out the two ceremonies she wants Bharata to undertake, his father’s funeral and his own consecration.
+
+## 2.2849
+
+### Meaning
+
+On hearing that his father was dead and both his brothers banished, Bharata, burning with grief, spoke these words,
+
+### Explanation
+
+He answers his mother’s invitation to assume the throne.
+
+## 2.2850
+
+### Meaning
+
+“What use is a kingdom to me now, ruined and grieving, bereft of my father and of a brother who was a father to me?
+
+### Explanation
+
+The two people to whom Bharata would have owed obedience are both gone.
+
+## 2.2851
+
+### Meaning
+
+“You added grief to my grief, like putting caustic salt in a wound, when you made the king a dead man and Rama an ascetic.
+
+### Explanation
+
+Bharata sets the two losses side by side in the same order.
+
+## 2.2852
+
+### Meaning
+
+“You came like the night of doom to destroy our house. My father embraced a burning coal without knowing it.
+
+### Explanation
+
+The image of the coal turns a husband’s embrace into the cause of his death.
+
+## 2.2853
+
+### Meaning
+
+“You brought my king to his death, woman with evil in your sights. Disgrace to the family, your folly has taken happiness away from this house.
+
+### Explanation
+
+Bharata makes his mother responsible for both the death and the grief of the survivors.
+
+## 2.2854
+
+### Meaning
+
+“It was because he took you as his wife that my father, King Dasharatha, so renowned and so true to his pledge, has now died in terrible anguish.
+
+### Explanation
+
+Bharata knows of the death only from what he has heard on arriving home.
+
+## 2.2855
+
+### Meaning
+
+“My father the great king, lover of dharma, has been destroyed. Why was Rama banished? Why ever did he go to the forest?
+
+### Explanation
+
+His mother has admitted that Rama committed none of the offences Bharata named.
+
+## 2.2856
+
+### Meaning
+
+“It will be a wonder if Kausalya and Sumitra live, crushed by grief for their sons, with you, my own mother, to deal with.
+
+### Explanation
+
+Bharata fears the two queens will follow Dasharatha in death.
+
+## 2.2857
+
+### Meaning
+
+“Did not my noble, righteous brother, who knows how to treat his elders, behave faultlessly towards you, just as he does towards his own mother?
+
+### Explanation
+
+Rama’s treatment of Kaikeyi gave her no personal grievance.
+
+## 2.2858
+
+### Meaning
+
+“My eldest mother Kausalya, who sees far ahead, likewise follows dharma and treats you as a sister.
+
+### Explanation
+
+Bharata speaks of his father’s senior queen as his own mother.
+
+## 2.2859
+
+### Meaning
+
+“Wicked woman, how can you feel no grief at having sent her disciplined son away to live in the forest in strips of bark?
+
+### Explanation
+
+He makes her picture the clothes worn by the son of the woman who treated her like a sister.
+
+## 2.2860
+
+### Meaning
+
+“What reason can you see for driving into exile in bark clothing a brave and famous man, master of himself, who sees no evil?
+
+### Explanation
+
+The question repeats his demand that she justify a sentence imposed on a blameless man.
+
+## 2.2861
+
+### Meaning
+
+“Greedy as you are, I think you never knew how I feel about Rama. You have brought about this great calamity for the sake of the kingdom.
+
+### Explanation
+
+Her calculation assumed that Bharata would want to displace his brother.
+
+## 2.2862
+
+### Meaning
+
+“Without even seeing Rama and Lakshmana, those tigers among men, what power or influence do I have to protect the realm?
+
+### Explanation
+
+He doubts his ability to govern in the absence of both elder prince and loyal defender.
+
+## 2.2863
+
+### Meaning
+
+“Even the great king, righteous and immensely strong, always relied on mighty Rama, as Meru relies on the forest of Meru.
+
+### Explanation
+
+The mountain and its forest belong together. Even Dasharatha drew support from his son.
+
+## 2.2864
+
+### Meaning
+
+“How then could I bear that load once shouldered by a great draught beast? What strength have I, like an unbroken calf coming to the yoke?
+
+### Explanation
+
+The comparison moves from the father who bore the burden to the inexperienced son asked to take it up.
+
+## 2.2865
+
+### Meaning
+
+“Even if I had the power through skill in statecraft or strength of intellect, I would never gratify you in your greed for your son’s advancement.
+
+### Explanation
+
+His refusal stands even if his doubts about his ability prove unfounded.
+
+## 2.2866
+
+### Meaning
+
+“I would not hesitate to cast you off, woman of wicked resolve, if Rama did not always regard you as a mother.
+
+### Explanation
+
+Rama’s respect for Kaikeyi restrains her own son.
+
+## 2.2867
+
+### Meaning
+
+“You who look to evil, fallen from good conduct, how did this thought arise in you, a thought our ancestors would condemn?
+
+### Explanation
+
+He now appeals to the judgement of earlier generations of the royal family.
+
+## 2.2868
+
+### Meaning
+
+“In this family the eldest of all is consecrated king. The other brothers devote themselves to his service.
+
+### Explanation
+
+Bharata states the rule of succession as a family practice.
+
+## 2.2869
+
+### Meaning
+
+“Cruel woman, I think you have no regard for royal duty. Or do you not know the enduring custom of kings?
+
+### Explanation
+
+He asks whether she disregards the rule deliberately or out of ignorance.
+
+## 2.2870
+
+### Meaning
+
+“By royal custom it is always the eldest who is consecrated king. This is common to kings and holds especially for the Ikshvakus.
+
+### Explanation
+
+The claim extends the family practice to kings in general.
+
+## 2.2871
+
+### Meaning
+
+“They had dharma as their one defence and held fast to the ways of their house. Their pride in that conduct has come to an end here through you.
+
+### Explanation
+
+Bharata sees a break in a tradition that had protected the dynasty.
+
+## 2.2872
+
+### Meaning
+
+“The kings who came before you in your own family were men of great distinction too. How has this shameful confusion of judgement arisen in you?
+
+### Explanation
+
+The Kekaya line as well as the Ikshvaku line supplies examples for Kaikeyi to follow.
+
+## 2.2873
+
+### Meaning
+
+“But I will not do what you want, woman of evil purpose. You have set in motion a calamity that will end my life.
+
+### Explanation
+
+He regards the prize she has won for him as fatal.
+
+## 2.2874
+
+### Meaning
+
+“This very moment, to your displeasure, I shall bring my blameless brother, dear to his people, back from the forest.
+
+### Explanation
+
+Bharata announces his own immediate plan in answer to Kaikeyi’s programme of consecration.
+
+## 2.2875
+
+### Meaning
+
+“And when I have brought radiant Rama back, I shall be his servant, utterly steadfast in my heart.”
+
+### Explanation
+
+He chooses for himself the role he believes belongs to a younger brother.
+
+## 2.2876
+
+### Meaning
+
+Having pierced her with this torrent of unwelcome words, noble Bharata, tormented by grief, roared again like a lion in a mountain cave.
+
+### Explanation
+
+The roar carries his rebuke into the next sarga.
+
+## 2.2877
+
+### Meaning
+
+Having denounced his mother in this way, Bharata was seized with great anger and spoke again,
+
+### Explanation
+
+The first rebuke has left his anger undiminished.
+
+## 2.2878
+
+### Meaning
+
+“Fall from royal power, Kaikeyi, cruel woman of evil deeds! Dharma has forsaken you. Do not weep for the dead man.
+
+### Explanation
+
+He denies her both the reward she sought and the right to mourn the husband she lost.
+
+## 2.2879
+
+### Meaning
+
+“What wrong did the king ever do you, or Rama, so thoroughly devoted to dharma, that through you death came to one and exile to the other together?
+
+### Explanation
+
+Bharata places the two consequences of Kaikeyi’s demand on a level.
+
+## 2.2880
+
+### Meaning
+
+“By destroying this house you have incurred the guilt of killing the unborn. Go to hell, Kaikeyi! Never share your husband’s world.
+
+### Explanation
+
+The charge of killing the unborn now falls on the woman he accuses of destroying a dynasty.
+
+## 2.2881
+
+### Meaning
+
+“You have committed a sin of this magnitude by your terrible deed. You cast aside the man dear to the whole world and brought fear on me too.
+
+### Explanation
+
+The man dear to everyone is Rama. Bharata includes himself among those harmed by Kaikeyi.
+
+## 2.2882
+
+### Meaning
+
+“Because of you my father is dead, Rama has taken to the forest and you have brought me dishonour among the living.
+
+### Explanation
+
+The third consequence, his own loss of good name, is the one he must now confront.
+
+## 2.2883
+
+### Meaning
+
+“My enemy in a mother’s shape, cruel woman lusting for a kingdom, you must never speak to me, wicked killer of your husband!
+
+### Explanation
+
+Bharata directly repudiates the relation in whose name she acted.
+
+## 2.2884
+
+### Meaning
+
+“Kausalya and Sumitra and all my other mothers are plunged into great sorrow through their dealings with you, defiler of our family.
+
+### Explanation
+
+He still claims all the king’s other wives as mothers.
+
+## 2.2885
+
+### Meaning
+
+“You are no daughter of wise Ashvapati, a king of dharma. You are a rakshasi born there to destroy my father’s line.
+
+### Explanation
+
+He invokes the character of Kaikeyi’s father against her, denying that such a daughter could be his.
+
+## 2.2886
+
+### Meaning
+
+“For you sent righteous Rama, always devoted to truth, to the forest, and my father went to heaven from grief.
+
+### Explanation
+
+The exile and death are his grounds for calling her a demon.
+
+## 2.2887
+
+### Meaning
+
+“Yours was the leading part in that sin which has left me fatherless, deserted by both brothers and hateful to the whole world.
+
+### Explanation
+
+The construction around *pradhānā* is compressed. Bharata lays the responsibility for his isolation on Kaikeyi.
+
+## 2.2888
+
+### Meaning
+
+“What world will you win now, woman of wicked purpose, bound for hell, after separating righteous Kausalya from her son?
+
+### Explanation
+
+The verse plays on Kausalya being joined to duty but parted from Rama.
+
+## 2.2889
+
+### Meaning
+
+“Cruel woman, do you not understand that Rama, Kausalya’s own son, is the constant support of his kin, the eldest and a father’s equal?
+
+### Explanation
+
+Rama’s position as eldest son gives the whole family a claim on him.
+
+## 2.2890
+
+### Meaning
+
+“A son is born from every limb and every part of the body and from the heart itself. That is why no other kinsman, however dear, is dearer to a mother.
+
+### Explanation
+
+Bharata explains a mother’s attachment through the physical bond between her and her child.
+
+## 2.2891
+
+### Meaning
+
+“Once, they say, Surabhi, who knows dharma and is honoured by the gods, saw two of her sons on earth pulling a load, almost senseless.
+
+### Explanation
+
+The divine cow’s sons are the two oxen whose plight Bharata will describe.
+
+## 2.2892
+
+### Meaning
+
+“When she saw her two sons on the ground exhausted at midday, she wept for them, her eyes swimming in tears.
+
+### Explanation
+
+Midday finds the oxen still labouring in the heat.
+
+## 2.2893
+
+### Meaning
+
+“Tiny scented drops fell on the body of the great king of the gods as he passed beneath her.
+
+### Explanation
+
+Indra feels the tears before he sees the mother who shed them.
+
+## 2.2894
+
+### Meaning
+
+“When Indra, lord of the gods, saw that fall of sweet-scented tears on his body, he thought of great Surabhi.
+
+### Explanation
+
+The fragrance suggests her name, *surabhi*, which also means fragrant.
+
+## 2.2895
+
+### Meaning
+
+“Shakra looked about and saw Surabhi standing in the sky, forlorn and weeping in deep sorrow.
+
+### Explanation
+
+Shakra is another name for Indra.
+
+## 2.2896
+
+### Meaning
+
+“When Indra, king of the gods, the thunderbolt in his hand, saw her so renowned and yet so tormented by grief, he anxiously joined his palms and asked,
+
+### Explanation
+
+Even the bearer of the thunderbolt addresses the divine cow with reverence.
+
+## 2.2897
+
+### Meaning
+
+“‘Surely no great danger threatens us from any quarter? Tell me what has caused your grief, you who seek the good of all.’
+
+### Explanation
+
+Indra fears a disaster that could affect the gods themselves.
+
+## 2.2898
+
+### Meaning
+
+“Thus addressed by the wise king of the gods, steadfast Surabhi, skilled in speech, gave this answer,
+
+### Explanation
+
+Her answer will draw Indra’s attention down to the two oxen on earth.
+
+## 2.2899
+
+### Meaning
+
+“‘Peace! No harm threatens you from any quarter, lord of the immortals. I grieve for my own two sons, sunk in trouble, caught in a hard place.
+
+### Explanation
+
+The opening is irregular. The denial that danger threatens the gods answers Indra’s question directly.
+
+## 2.2900
+
+### Meaning
+
+“‘Look at those two oxen, lean and miserable, scorched by the sun’s rays and driven hard by the ploughman, lord of the gods.
+
+### Explanation
+
+The strain of drawing the plough has left the pair close to collapse.
+
+## 2.2901
+
+### Meaning
+
+“‘They were born from my body. It torments me to see them in pain, crushed by the load. No one is as dear as a son.’
+
+### Explanation
+
+Surabhi’s answer restates the bond between mother and child that Bharata described at 2.2890.
+
+## 2.2902
+
+### Meaning
+
+“Seeing her weep, though her thousands of sons fill this whole world, Shakra came to think nothing dearer than a son.
+
+### Explanation
+
+The number of her offspring does nothing to diminish her concern for these two.
+
+## 2.2903
+
+### Meaning
+
+“Always matchless in conduct, glorious, constant in virtue, eager to sustain the world, moved by her own nature,
+
+### Explanation
+
+The descriptions here belong to the wish-granting cow named in the next verse.
+
+## 2.2904
+
+### Meaning
+
+even the cow who grants every wish grieves, for all her thousands of sons. How then will Kausalya live without Rama?
+
+### Explanation
+
+The argument turns from Surabhi’s many children to Kausalya’s one son.
+
+## 2.2905
+
+### Meaning
+
+“She was a virtuous woman with an only son. You have left her a cow bereft of her calf. For that you will suffer endlessly here and after death.
+
+### Explanation
+
+The comparison gives Kausalya the bereavement of the cow in the story.
+
+## 2.2906
+
+### Meaning
+
+“I for my part shall pay my brother and my father every honour due to them and increase their fame. There is no doubt of it.
+
+### Explanation
+
+Bharata sets out what he owes both the living and the dead.
+
+## 2.2907
+
+### Meaning
+
+“Once I have brought back Kausalya’s son of great splendour, I myself shall enter the forest frequented by sages.
+
+### Explanation
+
+Bharata offers to take the place of his exiled brother.
+
+## 2.2908
+
+### Meaning
+
+“Wicked woman of wicked intent, I cannot bear the evil you have done while the people of the city look at me, their throats choked with tears.
+
+### Explanation
+
+The prospect of being seen as the beneficiary of her sin is intolerable to him.
+
+## 2.2909
+
+### Meaning
+
+“Go into the fire, then, or enter the Dandaka forest yourself, or tie a rope round your neck. You have no other recourse.
+
+### Explanation
+
+Bharata tells his mother either to suffer exile herself or to die.
+
+## 2.2910
+
+### Meaning
+
+“When Rama of unfailing valour takes possession of the earth, my work too will be done and the stain on me removed.”
+
+### Explanation
+
+For Bharata the restoration of Rama is the way to clear his own name.
+
+## 2.2911
+
+### Meaning
+
+With these words he fell to the ground in fury like an elephant in the forest driven by spear and goad, hissing like a snake.
+
+### Explanation
+
+The fallen elephant conveys the force of the blow, the snake the sound of Bharata’s breath.
+
+## 2.2912
+
+### Meaning
+
+His eyes bloodshot, his clothes loose and all his ornaments shaken off, the prince, a scourge to his foes, lay fallen like the banner of Shachi’s lord at the close of a festival.
+
+### Explanation
+
+The festival pole of Indra, husband of Shachi, comes down once the celebration is over.
+
+## 2.2913
+
+### Meaning
+
+After a long time the valiant prince regained consciousness and got up. With eyes full of tears he looked at his downcast mother.
+
+### Explanation
+
+Bharata and his mother are now in the presence of ministers.
+
+## 2.2914
+
+### Meaning
+
+There among the ministers Bharata denounced the woman who bore him. “I have never wanted the kingdom. I never even consulted with my mother.
+
+### Explanation
+
+He makes his denial of any plan to seize power before witnesses.
+
+## 2.2915
+
+### Meaning
+
+“I knew nothing of the consecration the king had planned. I was living far away with Shatrughna.
+
+### Explanation
+
+Bharata could only guess what prompted his summons to Ayodhya.
+
+## 2.2916
+
+### Meaning
+
+“I knew nothing of noble Rama’s stay in the forest or how Sumitra’s son and Sita came to be exiled.”
+
+### Explanation
+
+He denies knowing about the fate of anyone who left with Rama.
+
+## 2.2917
+
+### Meaning
+
+Hearing the voice of noble Bharata as he cried out like this, Kausalya said to Sumitra,
+
+### Explanation
+
+Kausalya recognises his voice from another part of the palace.
+
+## 2.2918
+
+### Meaning
+
+“Bharata is here, the son of Kaikeyi who did that cruel deed. I want to see this far-sighted Bharata.”
+
+### Explanation
+
+She identifies the returning prince with his mother’s actions before hearing his account.
+
+## 2.2919
+
+### Meaning
+
+Having spoken to Sumitra, pale and in soiled clothes, trembling and beside herself, she set out for the place where Bharata was.
+
+### Explanation
+
+Her appearance matches the signs of mourning Bharata saw in the streets.
+
+## 2.2920
+
+### Meaning
+
+At the same time Rama’s younger brother Bharata set out with Shatrughna for Kausalya’s residence.
+
+### Explanation
+
+Both sides are seeking each other when they meet.
+
+## 2.2921
+
+### Meaning
+
+When Shatrughna and Bharata saw Kausalya, who had fallen unconscious in her grief, the two sorrowing brothers embraced her.
+
+### Explanation
+
+The brothers reach the queen after she has collapsed.
+
+## 2.2922
+
+### Meaning
+
+Both were weeping as they came to that noble, high-minded woman who wept in her misery. In deep grief Kausalya said to Bharata,
+
+### Explanation
+
+Their tears do not yet persuade her that he had no part in sending Rama away.
+
+## 2.2923
+
+### Meaning
+
+“So you wanted a kingdom, and here it is, yours with no rival left! How quickly Kaikeyi won it for you by her cruel deed!
+
+### Explanation
+
+Her bitter greeting echoes Kaikeyi’s announcement that the kingdom is now his.
+
+## 2.2924
+
+### Meaning
+
+“What advantage does cruel-minded Kaikeyi see in sending my son away to live in the forest in bark clothes?
+
+### Explanation
+
+The question is close to one Bharata has already put to his mother.
+
+## 2.2925
+
+### Meaning
+
+“Kaikeyi should send me too, at once, to the place where my glorious son with the golden navel is staying.
+
+### Explanation
+
+Kausalya asks to share Rama’s banishment so that she can be with him.
+
+## 2.2926
+
+### Meaning
+
+“Or I will gladly go myself to where Rama is, with Sumitra following and the sacred fire carried before me.
+
+### Explanation
+
+Taking the fire of the household sacrifice would let them continue their observances in the forest.
+
+## 2.2927
+
+### Meaning
+
+“Or, if you wish, take me there yourself today, to where my son, that tiger among men, is practising austerities.
+
+### Explanation
+
+Now she offers Bharata himself a way to reunite mother and son.
+
+## 2.2928
+
+### Meaning
+
+“For she has handed over to you this vast kingdom, heaped with riches and grain and full of elephants, horses and chariots.”
+
+### Explanation
+
+The wealth she believes he has gained contrasts with the life Rama now leads.
+
+## 2.2929
+
+### Meaning
+
+Rebuked by these and many other cruel words, blameless Bharata felt a sharp pain like a needle piercing a wound.
+
+### Explanation
+
+This time the pain comes from a mother whose trust he had counted on.
+
+## 2.2930
+
+### Meaning
+
+Distraught, he fell at her feet. After lamenting in many ways and losing consciousness, he came to his senses and stood up.
+
+### Explanation
+
+Bharata first throws himself at her feet in supplication.
+
+## 2.2931
+
+### Meaning
+
+With palms joined Bharata answered Kausalya as she lamented, beset by so many griefs,
+
+### Explanation
+
+His posture shows the respect he claims to feel for the senior queen.
+
+## 2.2932
+
+### Meaning
+
+“Noble lady, why reproach me? I knew nothing and did no wrong. You know how deep and constant my love for Rama is.
+
+### Explanation
+
+He appeals first to what Kausalya knows of the brothers’ affection.
+
+## 2.2933
+
+### Meaning
+
+“My noble brother, true to his word, is the best of good men. May whoever consented to his departure never acquire a judgement guided by the sacred teachings.
+
+### Explanation
+
+Bharata begins a series of conditional curses. He calls them on himself if he consented to Rama’s departure.
+
+## 2.2934
+
+### Meaning
+
+“May the man who consented to my brother’s departure serve the vilest of men, urinate facing the sun and kick a sleeping cow.
+
+### Explanation
+
+The oath joins servitude to acts of contempt for what should command reverence.
+
+## 2.2935
+
+### Meaning
+
+“May the man who consented to my brother’s departure incur the guilt of a master who exacts great labour from a servant and gives him nothing in return.
+
+### Explanation
+
+The word divisions near the close are irregular. The offence is to leave the worker unrewarded.
+
+## 2.2936
+
+### Meaning
+
+“May the man who consented to my brother’s departure bear the sin of those who betray a king who protects his subjects like his children.
+
+### Explanation
+
+The king’s parental care makes treachery against him particularly grave.
+
+## 2.2937
+
+### Meaning
+
+“May the man who consented to my brother’s departure incur the guilt of a king who takes a sixth in tribute and fails to protect his people.
+
+### Explanation
+
+The oath sets protection as the service a king owes in return for his share of produce.
+
+## 2.2938
+
+### Meaning
+
+“May the man who consented to my brother’s departure bear the sin of those who promise ascetics a fee at a sacrificial session and then deny it.
+
+### Explanation
+
+The payment is a promised gift to those who officiate.
+
+## 2.2939
+
+### Meaning
+
+“May the man who consented to my brother’s departure fail to do the duty of a good man in battle amid a crush of elephants, horses and chariots and a tumult of weapons.
+
+### Explanation
+
+The warrior’s courage is tested in the thickest fighting.
+
+## 2.2940
+
+### Meaning
+
+“May the wicked man who consented to my brother’s departure lose the learning whose subtle meaning a wise teacher took such pains to teach him.
+
+### Explanation
+
+The loss would waste both the student’s learning and the effort of his teacher.
+
+## 2.2941
+
+### Meaning
+
+“May the man who consented to my brother’s departure never see him broad of arm and shoulder, blazing like the moon and sun, seated on the throne.
+
+### Explanation
+
+Bharata makes the loss of the very sight he longs for part of his oath. The first epithet appears to read *vyūḍha*, broad.
+
+## 2.2942
+
+### Meaning
+
+“May the heartless man who consented to my brother’s departure eat milk pudding, rice with pulses and goat meat for no sacred purpose, and despise his elders.
+
+### Explanation
+
+The last food named appears to be *chāgam*, goat meat. The curse concerns eating these foods *vṛthā*, without a proper occasion.
+
+## 2.2943
+
+### Meaning
+
+“May the man who consented to my brother’s departure touch cows with his foot, speak ill of his own elders and betray a friend utterly.
+
+### Explanation
+
+The oath extends from physical disrespect to harmful words and broken trust.
+
+## 2.2944
+
+### Meaning
+
+“May the wicked man who consented to my brother’s departure make public a word of criticism spoken privately to him in confidence.
+
+### Explanation
+
+A friend’s trust is betrayed by repeating even a casual remark made in private.
+
+## 2.2945
+
+### Meaning
+
+“May the man who consented to my brother’s departure do no good, know no gratitude, abandon himself to shamelessness and be hated throughout the world.
+
+### Explanation
+
+The word for an ungrateful man literally means someone who fails to recognise what has been done for him.
+
+## 2.2946
+
+### Meaning
+
+“May the man who consented to my brother’s departure eat his fine food alone in his own home, surrounded by his children, wives and servants.
+
+### Explanation
+
+The shame lies in eating well without sharing with the household.
+
+## 2.2947
+
+### Meaning
+
+“May the man who consented to my brother’s departure find no suitable wife, die childless and go without the rites due to him.
+
+### Explanation
+
+The oath connects the lack of descendants with the absence of someone to perform the rites.
+
+## 2.2948
+
+### Meaning
+
+“May the man who consented to my brother’s departure live in misery, see no offspring of his own by his wives and fall short of a full span of life.
+
+### Explanation
+
+The curse adds an early death to the loss of posterity.
+
+## 2.2949
+
+### Meaning
+
+“May he incur the sin said to follow the killing of a king, a woman, a child or an old person, and the sin of abandoning a servant.
+
+### Explanation
+
+The same conditional oath continues even where the refrain is absent.
+
+## 2.2950
+
+### Meaning
+
+“May the man who consented to my brother’s departure always support his dependants by dealing in lac, honey, meat, metal and poison.
+
+### Explanation
+
+The curse treats trade in these commodities as an improper livelihood for the man taking the oath.
+
+## 2.2951
+
+### Meaning
+
+“May the man who consented to my brother’s departure be killed running away when battle is joined and terror strikes the enemy ranks.
+
+### Explanation
+
+The shame is greater because he flees just when the opposing side has cause to fear.
+
+## 2.2952
+
+### Meaning
+
+“May the man who consented to my brother’s departure roam the earth like a madman, dressed in rags, begging with a skull in his hand.
+
+### Explanation
+
+The skull serves as the wanderer’s begging bowl.
+
+## 2.2953
+
+### Meaning
+
+“May the man who consented to my brother’s departure be forever addicted to drinking, women and dice, overpowered by lust and anger.
+
+### Explanation
+
+Bharata names appetites that would destroy the self-command expected of a ruler.
+
+## 2.2954
+
+### Meaning
+
+“Even if his mind turns towards dharma, may the man who consented to my brother’s departure practise wrongdoing and shower gifts on the undeserving.
+
+### Explanation
+
+The curse makes the man fail in practice even when his intention is good.
+
+## 2.2955
+
+### Meaning
+
+“May robbers plunder the thousands of treasures of every kind amassed by the man who consented to my brother’s departure.
+
+### Explanation
+
+All that has been saved over time could be lost in a single raid.
+
+## 2.2956
+
+### Meaning
+
+“May the sin reckoned to one who sleeps through both twilights fall on the man who consented to my brother’s departure.
+
+### Explanation
+
+Dawn and dusk are the two appointed times for daily prayer.
+
+## 2.2957
+
+### Meaning
+
+“May he incur the sin of the arsonist, the sin of a man who goes to his teacher’s bed and the sin of betraying a friend.
+
+### Explanation
+
+Going to the teacher’s bed means having sex with the teacher’s wife.
+
+## 2.2958
+
+### Meaning
+
+“May the man who consented to my brother’s departure fail in service to the gods, the ancestors, his mother and his father.
+
+### Explanation
+
+The curse ranges from worship of the divine to service within the household.
+
+## 2.2959
+
+### Meaning
+
+“May the man who consented to my brother’s departure fall this very day from the world of good men, from their good name and from the conduct they cherish.
+
+### Explanation
+
+He would lose the company of the good along with the reputation earned by good conduct.
+
+## 2.2960
+
+### Meaning
+
+“May the long-armed, broad-chested man who consented to my brother’s departure abandon his duty to his mother and persist in ruinous ways.
+
+### Explanation
+
+The physical marks of a prince point the oath back at Bharata himself.
+
+## 2.2961
+
+### Meaning
+
+“May the man who consented to my brother’s departure have many sons and no money, suffer from fever and disease and live in constant misery.
+
+### Explanation
+
+Many children here mean many mouths to feed in poverty.
+
+## 2.2962
+
+### Meaning
+
+“May the man who consented to my brother’s departure disappoint the hopes of poor petitioners who raise their eyes to him in expectation.
+
+### Explanation
+
+The opening appears to divide *āśām āśaṃsamānānām*, the hope of those who look forward to help.
+
+## 2.2963
+
+### Meaning
+
+“May the man who consented to my brother’s departure always delight in deceit, harsh, slanderous, impure, unrighteous and afraid of the king.
+
+### Explanation
+
+The prince offered a kingdom imagines himself as a wrongdoer living in fear of royal justice.
+
+## 2.2964
+
+### Meaning
+
+“May the wicked man who consented to my brother’s departure neglect his faithful wife when she has bathed after menstruation and observes the proper season for conception.
+
+### Explanation
+
+The oath treats intercourse during the wife’s fertile season as a husband’s duty.
+
+## 2.2965
+
+### Meaning
+
+“May the man who consented to my brother’s departure be such a fool as to abandon his lawful wives, pursue the wives of others and lose all delight in dharma.
+
+### Explanation
+
+The oath extends from neglect within marriage to adultery.
+
+## 2.2966
+
+### Meaning
+
+“May the man who consented to my brother’s departure incur the very wrongdoing of a Brahmin whose line has been lost.
+
+### Explanation
+
+The opening is broken across words. The tentative reading *vipraluptaprajātasya* points to loss of offspring. The precise offence remains unclear.
+
+## 2.2967
+
+### Meaning
+
+“May the man who consented to my brother’s departure bear alone the sin of one who fouls drinking water and of one who gives poison.
+
+### Explanation
+
+One crime contaminates a shared source of water, the other delivers poison directly.
+
+## 2.2968
+
+### Meaning
+
+“May the man who consented to my brother’s departure, his senses defiled, obstruct the honour being prepared for a Brahmin and milk a cow whose calf is still very young.
+
+### Explanation
+
+Taking the cow’s milk would deprive a newborn calf of its food.
+
+## 2.2969
+
+### Meaning
+
+“May the man who consented to my brother’s departure incur the sin of cheating a thirsty man of a drink when water is at hand.
+
+### Explanation
+
+The water is available, so the failure to provide it is deliberate.
+
+## 2.2970
+
+### Meaning
+
+“May the man who consented to my brother’s departure bear the sin of one who stands by the road watching people quarrel over their shares.”
+
+### Explanation
+
+*Bhaktyā* may refer to division into shares. The nature of the dispute and the bystander’s obligation are uncertain.
+
+## 2.2971
+
+### Meaning
+
+Even as he tried to reassure Kausalya, bereft of husband and son, the prince fell down in agony.
+
+### Explanation
+
+The effort of clearing himself before Kausalya ends in another collapse.
+
+## 2.2972
+
+### Meaning
+
+Kausalya spoke to Bharata, senseless with grief and torment after swearing such terrible oaths,
+
+### Explanation
+
+She has heard enough to understand his innocence.
+
+## 2.2973
+
+### Meaning
+
+“Son, this grief of mine is rising up again. By swearing all these oaths you are choking the life out of me.
+
+### Explanation
+
+Kausalya now fears for Bharata as she has feared for Rama.
+
+## 2.2974
+
+### Meaning
+
+“Thank heaven that neither you nor Lakshmana has strayed from dharma. My child, true to your word, you will win the worlds of the good.”
+
+### Explanation
+
+The expression with *saha* and Lakshmana is irregular. The blessing reverses Bharata’s curse of exclusion from the world of good men.
+
+## 2.2975
+
+### Meaning
+
+With these words she drew Bharata, so devoted to his brother, onto her lap. Embracing the mighty-armed prince, she wept bitterly in her sorrow.
+
+### Explanation
+
+The embrace is Kausalya’s answer to his fear of being blamed for the exile.
+
+## 2.2976
+
+### Meaning
+
+As the noble prince lamented in such anguish, bewilderment and the weight of grief threw his mind into turmoil.
+
+### Explanation
+
+Her acceptance cannot undo the two losses he has just learned of.
+
+## 2.2977
+
+### Meaning
+
+He lay on the floor lamenting, dazed, his reason gone, drawing one long sigh after another. For him that night passed in grief.
+
+### Explanation
+
+Bharata’s first night back in Ayodhya ends on the floor of the palace.
+
+## 2.2978
+
+### Meaning
+
+As Bharata, Kaikeyi’s son, burned with grief, Vasishtha, the sage of excellent speech and foremost of speakers, addressed him,
+
+### Explanation
+
+The royal priest recalls the grieving prince to the duty for which they waited for his return.
+
+## 2.2979
+
+### Meaning
+
+“Enough of grief! Bless you, illustrious prince. The time has come. See to the king’s final journey.”
+
+### Explanation
+
+The journey here is the passage of the dead king to the next world.
+
+## 2.2980
+
+### Meaning
+
+At Vasishtha’s words Bharata regained his composure. Knowing his duty, he had all the rites for the dead performed.
+
+### Explanation
+
+The verse announces the funeral arrangements that follow in detail.
+
+## 2.2981
+
+### Meaning
+
+They lifted the king from the oil in which he had been steeped and laid him on the ground. His face was pale yellow and he seemed asleep.
+
+### Explanation
+
+The ministers had kept the king’s body in oil until a son could perform his funeral.
+
+## 2.2982
+
+### Meaning
+
+Bharata laid Dasharatha on a fine couch adorned with jewels of many kinds. In deep distress the son lamented over his father,
+
+### Explanation
+
+The prince addresses Dasharatha as though he could still hear and answer him.
+
+## 2.2983
+
+### Meaning
+
+“King, what was it you resolved to do while I was away, before I could return, when you banished Rama, who knows dharma, and mighty Lakshmana?
+
+### Explanation
+
+Only his father could have told him what passed through his mind when he sent the princes away.
+
+## 2.2984
+
+### Meaning
+
+“Where are you going, great king, leaving these unhappy people already deprived of tireless Rama, a lion among men?
+
+### Explanation
+
+The death leaves the people without either their protector or his expected heir.
+
+## 2.2985
+
+### Meaning
+
+“Who will provide for the welfare and security of your city, Father, now that you have gone to heaven and Rama has taken to the forest?
+
+### Explanation
+
+The city’s need for a guardian has become urgent with the loss of both rulers.
+
+## 2.2986
+
+### Meaning
+
+“King, bereft of you, the earth is a widow and has lost her splendour. The city looks to me like a night without a moon.”
+
+### Explanation
+
+Bharata extends the widowhood of Dasharatha’s queens to the earth he ruled.
+
+## 2.2987
+
+### Meaning
+
+As Bharata lamented thus in his misery, the great sage Vasishtha spoke to him again,
+
+### Explanation
+
+The sight of Dasharatha has broken the prince’s resolve to keep his composure.
+
+## 2.2988
+
+### Meaning
+
+“Mighty-armed prince, have the funeral rites due to this lord of the people performed calmly and without hesitation.”
+
+### Explanation
+
+The sage asks for composure and prompt action together.
+
+## 2.2989
+
+### Meaning
+
+“So be it,” said Bharata. He honoured Vasishtha’s word and urged all the officiating priests, household priests and teachers to make haste.
+
+### Explanation
+
+Several groups of ritual specialists have duties in the funeral.
+
+## 2.2990
+
+### Meaning
+
+The officiants and priests who performed the sacrifices brought out the fires from the king’s fire chamber and carried them ahead of him as prescribed.
+
+### Explanation
+
+The fires tended in the king’s household lead his funeral procession.
+
+## 2.2991
+
+### Meaning
+
+The attendants placed the lifeless king on a litter and bore him away, hearts heavy and voices choked with tears.
+
+### Explanation
+
+The form *śibilāyām* is understood as *śibikāyām*, on a litter.
+
+## 2.2992
+
+### Meaning
+
+People went ahead of the king, strewing the path with precious metal, gold and garments of many kinds.
+
+### Explanation
+
+The verse uses both *hiraṇya* and *suvarṇa*, words that can denote gold.
+
+## 2.2993
+
+### Meaning
+
+Others built the pyre, bringing sandalwood, aloeswood, fragrant resins, sarala pine, padmaka wood and deodar.
+
+### Explanation
+
+The woods and resins give fragrance to the funeral fire.
+
+## 2.2994
+
+### Meaning
+
+After placing other perfumes of every sort there, the officiants laid the king in the middle of the pyre.
+
+### Explanation
+
+The range from high to low expresses the variety of scents.
+
+## 2.2995
+
+### Meaning
+
+His priests made offerings to the fire and murmured prayers. There the singers of the Sama Veda sang the prescribed chants.
+
+### Explanation
+
+The quiet recitation of mantras accompanies the singing of the samans.
+
+## 2.2996
+
+### Meaning
+
+The king’s women came out of the city in litters and conveyances suited to their rank, surrounded by elders.
+
+### Explanation
+
+Each woman travels in the manner appropriate to her position in the royal household.
+
+## 2.2997
+
+### Meaning
+
+The priests and the grieving women, led by Kausalya, circled the king on his funeral pyre, keeping him on their left.
+
+### Explanation
+
+The leftward orientation marks a rite for the dead.
+
+## 2.2998
+
+### Meaning
+
+The cries of the women, thousands of them wailing piteously in their distress, sounded there like the calls of female krauncha birds.
+
+### Explanation
+
+A flock of calling birds gives voice to the scale of the lament.
+
+## 2.2999
+
+### Meaning
+
+Weeping helplessly and lamenting again and again, the noble women stepped down from their vehicles onto the bank of the Sarayu.
+
+### Explanation
+
+The procession has reached the river where water will be offered to the dead king.
+
+## 2.3000
+
+### Meaning
+
+The king’s wives, ministers and priests offered water with Bharata. They entered the city with eyes full of tears and spent ten days in grief on the bare ground.
+
+### Explanation
+
+The water offering is followed by a ten-day period of mourning.
+
+## 2.3001
+
+### Meaning
+
+Once the ten days had passed and the prince had purified himself, he had the shraddha rites performed on the twelfth day.
+
+### Explanation
+
+The rites honour Dasharatha as one of the departed ancestors.
+
+## 2.3002
+
+### Meaning
+
+He gave the Brahmins treasure, wealth, food in abundance, costly clothing and gems of many kinds.
+
+### Explanation
+
+The gifts distributed at the observance range from food to precious stones.
+
+## 2.3003
+
+### Meaning
+
+He gave great flocks of white goats, hundreds of cows, female and male slaves, carriages and very large houses.
+
+### Explanation
+
+The rare word *bāstikam* is taken from *basta*, a goat. The precise form of this gift is uncertain.
+
+## 2.3004
+
+### Meaning
+
+The king’s son gave these to the Brahmins as offerings for his dead father. Then at daybreak on the thirteenth day,
+
+### Explanation
+
+The narrative passes from the gifts of the twelfth day to the return to the pyre.
+
+## 2.3005
+
+### Meaning
+
+mighty-armed Bharata came to cleanse the place, faint with grief, and lamented, his voice choking in his throat.
+
+### Explanation
+
+The purification of the place of cremation involves gathering what remains of the bones.
+
+## 2.3006
+
+### Meaning
+
+Beside his father’s pyre he spoke in anguish. “Father, you entrusted me to my brother Rama.
+
+### Explanation
+
+Bharata recalls the protection he could have expected from his elder brother.
+
+## 2.3007
+
+### Meaning
+
+“Now that he has gone away to the forest, you have abandoned me in a void. The son who was a helpless woman’s refuge has been sent into exile in the forest.
+
+### Explanation
+
+The woman left without her son is Kausalya, whom Bharata names in the next line.
+
+## 2.3008
+
+### Meaning
+
+“Where have you gone, Father, my king, leaving Mother Kausalya behind?” Then he saw the circle of reddish ash that marked the place of the burnt bones,
+
+### Explanation
+
+The prince’s attention returns from those left behind to the remains of his father.
+
+## 2.3009
+
+### Meaning
+
+all that was left where his father’s body had been consumed. He groaned in despair. At the sight he fell weeping to the ground,
+
+### Explanation
+
+The extinguishing of the fire has laid bare the evidence of the king’s death.
+
+## 2.3010
+
+### Meaning
+
+like Indra’s banner slipping from the tackle as it is raised. At once all his ministers rushed to the prince of pure vows,
+
+### Explanation
+
+The earlier fall was likened to the lowering of the festival pole. Here the pole slips while being raised.
+
+## 2.3011
+
+### Meaning
+
+as the sages ran to Yayati when he fell at the end of his allotted time. Shatrughna too, seeing Bharata overwhelmed with grief,
+
+### Explanation
+
+The comparison recalls the fall of King Yayati from heaven.
+
+## 2.3012
+
+### Meaning
+
+remembered the king and fell senseless to the ground. Distraught and in terrible pain, he cried out like a madman,
+
+### Explanation
+
+The lament now passes from Bharata to his younger brother.
+
+## 2.3013
+
+### Meaning
+
+as one after another his father’s virtues came back to him. “A terrible sea, rising from Manthara, infested by the crocodile Kaikeyi,
+
+### Explanation
+
+Shatrughna gives each cause of the calamity a part in the image of the sea.
+
+## 2.3014
+
+### Meaning
+
+made of the granting of boons, unshakable, a sea of grief has drowned us. Tender young Bharata, always so fondly cared for by you,
+
+### Explanation
+
+The granting of the boons supplies the water that overwhelms the family.
+
+## 2.3015
+
+### Meaning
+
+where have you gone, Father, leaving him in tears? With food and drink, clothes and ornaments,
+
+### Explanation
+
+Shatrughna remembers their father’s care even in the ordinary choices he gave his sons.
+
+## 2.3016
+
+### Meaning
+
+you used to let all of us choose. Who will do that for us now? When it is time for the earth to split apart, she does not split,
+
+### Explanation
+
+The ordinary act of choosing a gift gives way to amazement that the earth can remain whole after such a loss.
+
+## 2.3017
+
+### Meaning
+
+though she has lost you, her noble king who knew his duty. Now that Father has gone to heaven and Rama to the forest,
+
+### Explanation
+
+The earth is again imagined as bereaved of her ruler.
+
+## 2.3018
+
+### Meaning
+
+what can my life achieve? I shall enter the fire. Without brother or father, I shall never enter that empty city ruled by the Ikshvakus,
+
+### Explanation
+
+Shatrughna speaks wildly of the fire and then of seeking refuge in the forest.
+
+## 2.3019
+
+### Meaning
+
+Ayodhya. I shall enter a grove of ascetics.” Hearing the lament of the two brothers and witnessing their calamity,
+
+### Explanation
+
+The speaker’s repeated verb “enter” carries him from the funeral fire to the city and then to the hermitage.
+
+## 2.3020
+
+### Meaning
+
+all their followers were distressed still more deeply. Then the two brothers, Shatrughna and Bharata, despondent and exhausted,
+
+### Explanation
+
+The attendants share the grief of both men.
+
+## 2.3021
+
+### Meaning
+
+writhed on the ground like two bulls with broken horns. Then their father’s priest, steady and wise,
+
+### Explanation
+
+A bull’s broken horn suggests strength suddenly rendered powerless.
+
+## 2.3022
+
+### Meaning
+
+Vasishtha, raised Bharata up and said, “Lord, this is the thirteenth day since your father died.
+
+### Explanation
+
+The day is counted in the course of the funeral observances. Earlier the body had been kept in oil while Bharata travelled home.
+
+## 2.3023
+
+### Meaning
+
+“Why do you delay here when the bones still have to be gathered? Three pairs of opposites hold sway over all beings without distinction.
+
+### Explanation
+
+The verse gives the number of pairs without listing them. Birth and death are central to the consolation that follows.
+
+## 2.3024
+
+### Meaning
+
+“Since no one can escape them, you should not give way like this.” Sumantra in turn lifted Shatrughna and calmed him,
+
+### Explanation
+
+The two elders divide the task of helping the brothers recover.
+
+## 2.3025
+
+### Meaning
+
+and, knowing the truth, taught him how all beings come into being and pass away. The two renowned tigers among men stood up, looking
+
+### Explanation
+
+Sumantra’s teaching gives the younger prince a reason to accept the death.
+
+## 2.3026
+
+### Meaning
+
+like two separate banners of Indra weathered by rain and sun. They wiped their tears, eyes red, speaking in low, sorrowful tones.
+
+### Explanation
+
+The two battered standards stand upright again, one for each brother.
+
+## 2.3027
+
+### Meaning
+
+The ministers urged the two sons to hasten the remaining rites.
+
+### Explanation
+
+The short closing line brings the mourners back to their unfinished duties.
+
+## 2.3028
+
+### Meaning
+
+As Bharata, still burning with grief, considered the journey, Shatrughna, Lakshmana’s younger brother, spoke to him,
+
+### Explanation
+
+The journey Bharata has in mind is the one to bring Rama home.
+
+## 2.3029
+
+### Meaning
+
+“Rama is a refuge in trouble for every creature, how much more so for himself! Yet a woman drove that man of courage into exile in the forest.
+
+### Explanation
+
+Shatrughna cannot understand why Rama, able to help everyone else, did not save himself.
+
+## 2.3030
+
+### Meaning
+
+“And what of that Lakshmana, so strong and full of valour? Why did he not free Rama, even if he had to restrain our father?
+
+### Explanation
+
+Shatrughna would have accepted force against the king to prevent the exile.
+
+## 2.3031
+
+### Meaning
+
+“He should have weighed right policy against wrong and restrained the king at the very outset, when he fell under a woman’s power and took the wrong road.”
+
+### Explanation
+
+In Shatrughna’s judgement the first step should have been to stop Dasharatha.
+
+## 2.3032
+
+### Meaning
+
+While Shatrughna, Lakshmana’s younger brother, was speaking, the hunchback appeared at the eastern gate, decked in all her ornaments.
+
+### Explanation
+
+Manthara comes into view just as the prince is blaming others for having failed to intervene.
+
+## 2.3033
+
+### Meaning
+
+She was anointed with the finest sandalwood, dressed in royal garments and adorned in many ways with all manner of jewels.
+
+### Explanation
+
+Her costly dress stands out amid the mourning of the household.
+
+## 2.3034
+
+### Meaning
+
+Her bright strings of girdles made her look like a she-monkey tied with rope. Bound about with many of them, she looked like a she-monkey tied with rope.
+
+### Explanation
+
+The comparison is repeated in both halves of this verse.
+
+## 2.3035
+
+### Meaning
+
+When the gatekeeper saw the woman who had done such evil, he seized the hunchback without mercy and presented her to Shatrughna.
+
+### Explanation
+
+The gatekeeper identifies Manthara as the instigator of the disaster.
+
+## 2.3036
+
+### Meaning
+
+“Here is the wicked, pitiless woman because of whom Rama is in the forest and your father has laid down his body. Do with her as you see fit.”
+
+### Explanation
+
+He hands the decision about punishment to the angry prince.
+
+## 2.3037
+
+### Meaning
+
+At these words Shatrughna, deep in sorrow and firm in his purpose, addressed all who served in the inner apartments,
+
+### Explanation
+
+He makes the intended punishment known to the household.
+
+## 2.3038
+
+### Meaning
+
+“This is the woman who caused my brothers and my father such terrible pain. Let her taste the fruit of her cruelty.”
+
+### Explanation
+
+The fruit of the deed here means the punishment Shatrughna intends to inflict.
+
+## 2.3039
+
+### Meaning
+
+No sooner had he spoken than he seized the hunchback by force in the midst of her companions. Her cries made the house ring.
+
+### Explanation
+
+Manthara’s companions witness the prince laying hands on her.
+
+## 2.3040
+
+### Meaning
+
+All her companions saw Shatrughna’s fury and, deeply distressed, fled in every direction.
+
+### Explanation
+
+They fear that his anger will extend to them as well.
+
+## 2.3041
+
+### Meaning
+
+They all took counsel together. “The way he has started, he will not leave one of us alive.
+
+### Explanation
+
+The companions judge their own danger by what they have seen him do to Manthara.
+
+## 2.3042
+
+### Meaning
+
+“Let us go for refuge to Kausalya, compassionate, generous, wise in dharma and renowned. Let her be our sure protection.”
+
+### Explanation
+
+They place their hope in the very queen whose son Manthara worked to have banished.
+
+## 2.3043
+
+### Meaning
+
+His eyes copper-red with anger, Shatrughna, tormentor of his enemies, dragged the screaming hunchback along the ground.
+
+### Explanation
+
+The prince directs the strength celebrated in his epithet against Manthara.
+
+## 2.3044
+
+### Meaning
+
+As Manthara was dragged this way and that, her bright ornaments of every kind broke apart and scattered over the ground.
+
+### Explanation
+
+The girdles and ornaments that marked her entrance are torn loose.
+
+## 2.3045
+
+### Meaning
+
+Strewn with those jewels the splendid palace shone more brightly still, like the autumn sky.
+
+### Explanation
+
+The scattering of jewels suggests stars against a clear sky.
+
+## 2.3046
+
+### Meaning
+
+Holding her fast in his rage, that strong bull among men rounded on Kaikeyi and addressed her in harsh words.
+
+### Explanation
+
+The object of his grip is left implicit. He still has hold of Manthara when he turns his anger on the queen.
+
+## 2.3047
+
+### Meaning
+
+Deeply hurt by those harsh and painful words, terrified of Shatrughna, Kaikeyi came to her son for protection.
+
+### Explanation
+
+Kaikeyi now appeals to Bharata, who has already condemned her actions.
+
+## 2.3048
+
+### Meaning
+
+Seeing her, Bharata told the angry Shatrughna, “No living being may kill a woman. Let her be forgiven.
+
+### Explanation
+
+Bharata intervenes on the ground that women must be spared from killing.
+
+## 2.3049
+
+### Meaning
+
+“I would kill this wicked Kaikeyi myself for her evil conduct if righteous Rama would not condemn me as a murderer of my mother.
+
+### Explanation
+
+He acknowledges a murderous impulse of his own and names Rama’s judgement as the restraint.
+
+## 2.3050
+
+### Meaning
+
+“If Rama learns that even this hunchback has been killed, that righteous man will certainly never speak to either you or me.”
+
+### Explanation
+
+Bharata asks his brother to consider how Rama would respond to the killing of Manthara.
+
+## 2.3051
+
+### Meaning
+
+Hearing Bharata’s words, Shatrughna, Lakshmana’s younger brother, let go of his anger and released Manthara.
+
+### Explanation
+
+Bharata’s appeal to Rama succeeds in stopping the assault.
+
+## 2.3052
+
+### Meaning
+
+Manthara fell at Kaikeyi’s feet. Gasping in terrible pain, she lamented pitifully.
+
+### Explanation
+
+The woman who had come in so richly dressed now lies helpless before the queen.
+
+## 2.3053
+
+### Meaning
+
+Bharata’s mother saw the hunchback dazed from being flung about by Shatrughna, looking around in distress like a female krauncha bird caught in a snare. Gently she comforted her.
+
+### Explanation
+
+The trapped bird conveys Manthara’s alarm even after Shatrughna lets her go.
+
+## 2.3054
+
+### Meaning
+
+At daybreak on the fourteenth day, the men responsible for installing a king came together and said to Bharata,
+
+### Explanation
+
+The succession question returns as the funeral observances draw to a close.
+
+## 2.3055
+
+### Meaning
+
+“Dasharatha, most honoured of our elders, has gone to heaven after banishing his eldest son Rama and mighty Lakshmana.
+
+### Explanation
+
+The assembly begins by setting out the circumstances that have left the throne vacant.
+
+## 2.3056
+
+### Meaning
+
+“Illustrious prince, become our king today. It is only by good fortune that this leaderless realm has not gone astray.
+
+### Explanation
+
+The expression *saṃgatyā* is taken to mean by a fortunate chance. Their concern is the danger of leaving the country without a ruler.
+
+## 2.3057
+
+### Meaning
+
+“Prince of Raghu’s line, your own people and the guilds have gathered all these things for the consecration and await you.
+
+### Explanation
+
+Organised groups of townspeople join the royal household in preparing for the ceremony.
+
+## 2.3058
+
+### Meaning
+
+“Accept the great kingdom of your father and grandfather, Bharata. Have yourself consecrated and protect us, bull among men.”
+
+### Explanation
+
+They ask for the protection they regard as the king’s first duty.
+
+## 2.3059
+
+### Meaning
+
+Bharata, firm in his resolve, walked round all the articles of consecration, keeping them on his right, and answered the whole gathering,
+
+### Explanation
+
+He honours the ritual objects before declining the kingship they represent.
+
+## 2.3060
+
+### Meaning
+
+“In our family kingship has always been the right of the eldest. You know these matters, gentlemen. You should not speak to me like this.
+
+### Explanation
+
+He reminds those who install the king of the same custom he cited to his mother.
+
+## 2.3061
+
+### Meaning
+
+“Rama is our elder brother and he shall be lord of the earth. I shall live in the forest for nine years and five more.
+
+### Explanation
+
+Bharata offers to serve the full fourteen years of exile.
+
+## 2.3062
+
+### Meaning
+
+“Make ready a great army, strong in all four divisions. I shall bring my eldest brother Rama back from the forest.
+
+### Explanation
+
+The four divisions are elephants, cavalry, chariots and infantry.
+
+## 2.3063
+
+### Meaning
+
+“I shall have all these preparations for the consecration taken ahead of me and go to the forest for Rama’s sake.
+
+### Explanation
+
+The materials intended for Bharata’s installation are to be used for Rama’s.
+
+## 2.3064
+
+### Meaning
+
+“I shall have that tiger among men consecrated on the very spot and bring Rama home at the head of the procession, like the fire that bears offerings brought back from a sacrifice.
+
+### Explanation
+
+The image gives Rama the place of honour occupied by the sacred fire.
+
+## 2.3065
+
+### Meaning
+
+“I will not grant the wishes of this woman who is my mother in name alone. I shall live in the trackless forest. Rama shall be king.
+
+### Explanation
+
+The dismissive *mātṛgandhinī* allows Kaikeyi only a trace or semblance of motherhood.
+
+## 2.3066
+
+### Meaning
+
+“Have the craftsmen make a road, levelling the rough ground. Let guards go along to scout the difficult passages on the way.”
+
+### Explanation
+
+The march with a large force will require a route that vehicles can use.
+
+## 2.3067
+
+### Meaning
+
+When the prince had spoken in this way on Rama’s behalf, all the people gave him this splendid, unsurpassed reply,
+
+### Explanation
+
+The gathering accepts his plan to take the consecration to Rama.
+
+## 2.3068
+
+### Meaning
+
+“May lotus-born Shri attend you for speaking so, you who wish to give the earth to the king’s eldest son!”
+
+### Explanation
+
+They invoke the goddess of royal fortune for the prince who has just refused the crown.
+
+## 2.3069
+
+### Meaning
+
+When those matchless words of the prince reached their ears, the noble listeners shed tears of joy, drops falling from their eyes as they turned towards him.
+
+### Explanation
+
+The expression *nṛpātmaja* is taken with the following word, “spoken by the prince.” It could also be a direct address to a prince.
+
+## 2.3070
+
+### Meaning
+
+Delighted to hear him, the ministers, councillors and all the others, their grief gone, said, “Best of men, at your word the loyal people and the company of craftsmen have been assigned to the road.”
+
+### Explanation
+
+The first instruction carried out is the one that will allow the expedition to begin.
+
+## 2.3071
+
+### Meaning
+
+Then came men who knew the lie of the land, experts in laying lines with measuring cords, brave men devoted to their trades, diggers and mechanics,
+
+### Explanation
+
+The list begins with those who survey the route and prepare the ground.
+
+## 2.3072
+
+### Meaning
+
+overseers of works, master builders, men skilled in machinery, carpenters, pathfinders and tree cutters,
+
+### Explanation
+
+The workforce includes both those who direct the work and those who handle the tools.
+
+## 2.3073
+
+### Meaning
+
+well diggers, lime workers, bamboo workers and able inspectors. They all set out ahead.
+
+### Explanation
+
+They will have to provide water and shelter as well as a road.
+
+## 2.3074
+
+### Meaning
+
+That great throng surged joyfully towards its destination in a magnificent rush like the sea at the turn of the moon.
+
+### Explanation
+
+The tide at a change of lunar phase gives the image of a crowd moving forward together.
+
+## 2.3075
+
+### Meaning
+
+The skilled road builders took their appointed turns and went ahead equipped with many kinds of tools.
+
+### Explanation
+
+The labour is distributed among organised groups of workers.
+
+## 2.3076
+
+### Meaning
+
+They made a road, cutting away creepers, climbing vines, bushes, stumps, stones and trees of every sort.
+
+### Explanation
+
+Clearing a passage involves removing obstacles at ground level as well as standing timber.
+
+## 2.3077
+
+### Meaning
+
+Some planted trees where there were none. Here and there others cut with axes, chisels and sickles.
+
+### Explanation
+
+Planting on bare stretches accompanies the clearing of overgrown ones.
+
+## 2.3078
+
+### Meaning
+
+Other men of exceptional strength tore out clumps of virana grass and broke up difficult stretches of high ground here and there.
+
+### Explanation
+
+The tough grass grows in clumps that have to be removed from the path.
+
+## 2.3079
+
+### Meaning
+
+Others filled pits and a long trench with earth. Some levelled the low places all around.
+
+### Explanation
+
+Earth from the cutting work could fill depressions in the road.
+
+## 2.3080
+
+### Meaning
+
+Where the ground needed banking the men banked it, where it needed crushing they crushed it, and where it needed cutting through they cut it through.
+
+### Explanation
+
+Each repeated verb is paired with the work the ground requires.
+
+## 2.3081
+
+### Meaning
+
+In very little time they made many channels of different shapes carrying great volumes of water, vast as the sea.
+
+### Explanation
+
+The comparison with the sea magnifies the scale of the waterworks.
+
+## 2.3082
+
+### Meaning
+
+In places without water they had excellent wells of various kinds dug and furnished with platforms.
+
+### Explanation
+
+The platforms give travellers a place to stand while drawing water.
+
+## 2.3083
+
+### Meaning
+
+Its paved surface finished with lime, its trees in full flower, flocks of birds calling out in delight, banners flying above it,
+
+### Explanation
+
+The road is now being dressed for a royal procession.
+
+## 2.3084
+
+### Meaning
+
+sprinkled with sandalwood water and strewn with flowers of many kinds, the army’s road shone like the path to heaven.
+
+### Explanation
+
+Scented water and flowers complete the transformation of the route.
+
+## 2.3085
+
+### Meaning
+
+Then the officers in charge issued instructions in keeping with their orders. In delightful places rich in sweet fruit,
+
+### Explanation
+
+The work now turns to selecting and preparing camps along the route.
+
+## 2.3086
+
+### Meaning
+
+they added ornaments to the camp chosen for noble Bharata until it looked like a jewel itself.
+
+### Explanation
+
+The word for adornment returns in the comparison with a single ornament.
+
+## 2.3087
+
+### Meaning
+
+Men who understood the stars and the divisions of the day established noble Bharata’s camp under auspicious constellations and at favourable hours.
+
+### Explanation
+
+The timing of the work as well as its location receives attention.
+
+## 2.3088
+
+### Meaning
+
+There were great banks of earth and moats around the camps, fittings like massive gate bolts and splendid gateways for ornament.
+
+### Explanation
+
+The compound around *indra-kīla*, a great fastening or post, is difficult. The description appears to concern the defences of the camps.
+
+## 2.3089
+
+### Meaning
+
+All had rows of mansions, enclosing walls of plastered buildings, bright banners and fine broad roads.
+
+### Explanation
+
+These elaborate camps along the way have the features of fortified towns.
+
+## 2.3090
+
+### Meaning
+
+With their tall pavilions, the tips of their projecting roofs seeming to stretch across the sky, the camps shone like the city of Shakra.
+
+### Explanation
+
+The city of Indra offers a heavenly parallel to the lofty buildings.
+
+## 2.3091
+
+### Meaning
+
+The road reached the Ganga, daughter of Jahnu, with woods of many kinds of trees on its banks and great fish thronging its cool clear water.
+
+### Explanation
+
+Jahnavi, daughter of Jahnu, is another name of the Ganga.
+
+## 2.3092
+
+### Meaning
+
+As a cloudless night sky shines with the moon and hosts of stars, so shone the king’s road, lovely at every stage, the work of gifted craftsmen.
+
+### Explanation
+
+The comparison gathers the succession of bright camps into a single view of the road.
+
+## 2.3093
+
+### Meaning
+
+As the night drew to its auspicious close, the heralds and court bards, masters of speech, praised Bharata with hymns of blessing.
+
+### Explanation
+
+The court musicians give Bharata the morning honours once paid to his father.
+
+## 2.3094
+
+### Meaning
+
+Struck with a golden stick, the drum of the watch thundered. They blew conches by the hundred and played instruments of high and low pitch.
+
+### Explanation
+
+The watch drum marks the hour for the ceremonial awakening.
+
+## 2.3095
+
+### Meaning
+
+The mighty sound of the instruments seemed to fill the sky. To Bharata, already tormented by grief, it brought fresh pangs of sorrow.
+
+### Explanation
+
+What the court intends as an honour is painful to the man who refuses the throne.
+
+## 2.3096
+
+### Meaning
+
+Bharata woke and had the music stopped. “I am no king,” he said. Then he told Shatrughna,
+
+### Explanation
+
+He refuses even the ceremonial privileges of the office.
+
+## 2.3097
+
+### Meaning
+
+“See, Shatrughna, the great wrong Kaikeyi has done the world. King Dasharatha has gone, leaving his sorrows to me.
+
+### Explanation
+
+The inheritance Bharata feels most keenly is his father’s pain.
+
+## 2.3098
+
+### Meaning
+
+“The royal fortune of that great king of dharma, rooted in dharma itself, drifts about like a rudderless boat on the water.
+
+### Explanation
+
+The image gives the undefended kingdom no one to steer it.
+
+## 2.3099
+
+### Meaning
+
+“Even Rama himself, our greatest protector, has been driven into the forest by this mother of mine, who cast dharma aside.”
+
+### Explanation
+
+The man Bharata believes could guide the kingdom has been sent away.
+
+## 2.3100
+
+### Meaning
+
+At the sight of Bharata lamenting so, beside himself with grief, all the women wept aloud in misery.
+
+### Explanation
+
+The cries of the women take the place of the morning songs.
+
+## 2.3101
+
+### Meaning
+
+As he lamented, the renowned Vasishtha, versed in the duties of kings, entered the assembly hall of the Ikshvaku lord.
+
+### Explanation
+
+The priest prepares to put the succession before a full assembly.
+
+## 2.3102
+
+### Meaning
+
+With his companions the righteous sage entered that lovely hall of gold, crowded with gems and precious stones, like Sudharma itself.
+
+### Explanation
+
+Sudharma is the assembly hall of the gods.
+
+## 2.3103
+
+### Meaning
+
+Knowing all the Vedas, he took his place on a golden seat covered with the finest cloth and instructed the messengers,
+
+### Explanation
+
+The royal priest presides over the gathering in the absence of a king.
+
+## 2.3104
+
+### Meaning
+
+“Go calmly but quickly. Bring the Brahmins, Kshatriyas, warriors, ministers and the men held dear by their associations. Our business is urgent.
+
+### Explanation
+
+The summons reaches beyond the palace to representatives of organised groups.
+
+## 2.3105
+
+### Meaning
+
+“Bring Shatrughna with the royal servants, the renowned Bharata, Yudhajit, Sumantra and all the well-wishers there.”
+
+### Explanation
+
+The princes are summoned by name along with their supporters.
+
+## 2.3106
+
+### Meaning
+
+A great clamour rose as the people came up in chariots and on horses and elephants.
+
+### Explanation
+
+The noise of the arriving assembly carries out into the city.
+
+## 2.3107
+
+### Meaning
+
+When Bharata arrived, the members of the realm welcomed him as they had welcomed Dasharatha, as the immortals welcome the god of a hundred sacrifices.
+
+### Explanation
+
+The god of a hundred sacrifices is Indra.
+
+## 2.3108
+
+### Meaning
+
+The assembly, graced by Dasharatha’s son, shone as though Dasharatha himself were there as of old. It was like a pool of still water inhabited by great fish and water serpents, its gravel gems and shells.
+
+### Explanation
+
+The still surface of the pool follows the tumult of arrivals.
+
+## 2.3109
+
+### Meaning
+
+Wise Bharata saw the imposing assembly filled with companies of noble men, like a night bright with the full moon.
+
+### Explanation
+
+The moonlit hall will be described again as its members take their places.
+
+## 2.3110
+
+### Meaning
+
+As the noble men took their seats in due order, the hall looked like a night of the full moon when the clouds have cleared.
+
+### Explanation
+
+Their order of seating reflects their standing in the assembly.
+
+## 2.3111
+
+### Meaning
+
+Filled with learned men, that beautiful assembly looked like a night of the full moon when the clouds have cleared.
+
+### Explanation
+
+The comparison in the second half is repeated from the previous verse.
+
+## 2.3112
+
+### Meaning
+
+Seeing all the constituents of the kingdom present in full, the royal priest, who knew dharma, spoke gently to Bharata,
+
+### Explanation
+
+Vasishtha waits until the whole body is present to hear his proposal.
+
+## 2.3113
+
+### Meaning
+
+“Dear child, King Dasharatha fulfilled his duty and went to heaven, giving you this flourishing earth, rich in wealth and grain.
+
+### Explanation
+
+The priest presents the transfer to Bharata as a settled act of the dead king.
+
+## 2.3114
+
+### Meaning
+
+“Rama too, steadfast in truth and mindful of the duty of good men, did not abandon his father’s command, any more than the rising moon abandons its light.
+
+### Explanation
+
+Vasishtha takes Rama’s obedience as confirmation of his father’s decision.
+
+## 2.3115
+
+### Meaning
+
+“Your father and brother have given you a kingdom cleared of every thorn. Enjoy it with your ministers rejoicing and have yourself consecrated at once.
+
+### Explanation
+
+The thorns are the dangers and rivals that could obstruct his rule.
+
+## 2.3116
+
+### Meaning
+
+“Let all the peoples of the north, west and south, of the farthest borders and the seacoast, bring you jewels.”
+
+### Explanation
+
+The words for the outer limits of the land are compressed. The point is the reach of the tribute a king can command.
+
+## 2.3117
+
+### Meaning
+
+Hearing these words, Bharata was overwhelmed by grief. Knowing dharma and desiring to uphold it, he went in thought to Rama.
+
+### Explanation
+
+Before he answers the priest, Bharata turns his mind to the absent prince.
+
+## 2.3118
+
+### Meaning
+
+The young man whose voice was like the call of a swan lamented in the midst of the assembly, his speech broken by tears, and rebuked the royal priest.
+
+### Explanation
+
+Even in his distress Bharata openly challenges the authority presiding over the hall.
+
+## 2.3119
+
+### Meaning
+
+“What man in my position would steal the kingdom of one so wise, who has completed his student vows, taken the bath that ends his studies and devoted himself to dharma?
+
+### Explanation
+
+The ceremonial bath marks the completion of a student’s training.
+
+## 2.3120
+
+### Meaning
+
+“How could a son of Dasharatha be a usurper? The kingdom and I both belong to Rama. It is your duty to speak of dharma here.
+
+### Explanation
+
+Bharata reminds Vasishtha of his own responsibility as the royal priest.
+
+## 2.3121
+
+### Meaning
+
+“The eldest and the best, righteous and the equal of Dilipa and Nahusha, the prince of Kakutstha’s line deserves the kingdom just as Dasharatha did.
+
+### Explanation
+
+Bharata names two exemplary kings to establish Rama’s fitness to rule.
+
+## 2.3122
+
+### Meaning
+
+“If I committed a sin fit for the dishonourable, one that shuts a man out of heaven, I would be a disgrace to the Ikshvaku line before the world.
+
+### Explanation
+
+Accepting the throne would bring shame in this life and loss in the next.
+
+## 2.3123
+
+### Meaning
+
+“I do not approve of the wrong my mother did. Standing here with palms joined I bow to him in the depths of the forest.
+
+### Explanation
+
+Bharata offers homage across the distance between the hall and the wilderness.
+
+## 2.3124
+
+### Meaning
+
+“I follow Rama alone. He is king, the best of men. Rama deserves sovereignty over all three worlds.”
+
+### Explanation
+
+To Bharata, even rule over the earth would fall short of Rama’s deserts.
+
+## 2.3125
+
+### Meaning
+
+Hearing words so full of dharma, all who sat in the assembly, their hearts fixed on Rama, shed tears of joy.
+
+### Explanation
+
+The listeners are moved by Bharata’s decision to serve the absent brother.
+
+## 2.3126
+
+### Meaning
+
+“If I cannot bring my elder brother back from the forest, I shall stay right there in the forest, just as noble Lakshmana does.
+
+### Explanation
+
+Bharata gives the assembly his plan in case Rama refuses to return.
+
+## 2.3127
+
+### Meaning
+
+“But in the presence of the assembled elders, good men of virtue, I shall use every means to bring him back, by force if need be.
+
+### Explanation
+
+He speaks of force here, before describing his hope of winning Rama over.
+
+## 2.3128
+
+### Meaning
+
+“I have already sent out all the supervisors of forced labour and the guards who see to clearing the road. I too am ready to set out.”
+
+### Explanation
+
+The labour called *viṣṭi* is compulsory service for the ruler.
+
+## 2.3129
+
+### Meaning
+
+Having spoken thus, righteous Bharata, devoted to his brother, turned to Sumantra, the skilled counsellor beside him,
+
+### Explanation
+
+Bharata entrusts the practical orders for departure to the man who drove Rama out of Ayodhya.
+
+## 2.3130
+
+### Meaning
+
+“Up, Sumantra, go quickly on my orders. Proclaim the march at once and assemble the army.”
+
+### Explanation
+
+The expedition can begin as soon as the forces are gathered.
+
+## 2.3131
+
+### Meaning
+
+Delighted to receive this order from noble Bharata, Sumantra gladly gave every instruction just as he had been told.
+
+### Explanation
+
+The task of going to bring Rama home is one Sumantra welcomes.
+
+## 2.3132
+
+### Meaning
+
+The officers of the realm and the commanders of the army rejoiced to hear that the march had been ordered to bring Rama back.
+
+### Explanation
+
+The purpose of the expedition is now known throughout the administration.
+
+## 2.3133
+
+### Meaning
+
+In house after house, as soon as the soldiers’ wives heard of the march, they joyfully urged their husbands to hurry.
+
+### Explanation
+
+The women share the enthusiasm for the mission that will take their husbands away.
+
+## 2.3134
+
+### Meaning
+
+The commanders, together with the fighting men, set the whole force in motion with horses, swift ox carts and chariots as fast as thought.
+
+### Explanation
+
+The army moves with draught animals and carts as well as fighting vehicles.
+
+## 2.3135
+
+### Meaning
+
+Seeing the force ready, Bharata, in the presence of his teacher, said to Sumantra at his side, “Hurry up my chariot.”
+
+### Explanation
+
+Bharata now asks for the vehicle in which he himself will travel.
+
+## 2.3136
+
+### Meaning
+
+Sumantra delightedly received Bharata’s command, took a chariot yoked to the finest horses and set out.
+
+### Explanation
+
+The charioteer sees personally to the prince’s request.
+
+## 2.3137
+
+### Meaning
+
+Then Bharata of Raghu’s line, glorious and steadfast in truth, firm and sure in his valour, spoke fitting words. He meant to win over his renowned elder who had gone to the great forest.
+
+### Explanation
+
+The elder he intends to persuade is Rama.
+
+## 2.3138
+
+### Meaning
+
+“Up quickly, Sumantra! Go to the commanders to muster the army. For the good of the world I want to persuade Rama and bring him back from the forest.”
+
+### Explanation
+
+The order to assemble the army is repeated with the purpose of the march. The first word appears to be *tūrṇam*, quickly.
+
+## 2.3139
+
+### Meaning
+
+Thus fully instructed by Bharata, the charioteer’s son, his wish entirely fulfilled, gave orders to the leading men of the realm, the army chiefs and the circle of friends.
+
+### Explanation
+
+The charioteer’s son is Sumantra, here acting as a minister.
+
+## 2.3140
+
+### Meaning
+
+Then in every household the Kshatriyas, Vaishyas, Shudras and Brahmins rose and harnessed camels, chariots and asses, elephants and well-bred horses.
+
+### Explanation
+
+The list names all four social ranks among those preparing for the journey.
+
+## 2.3141
+
+### Meaning
+
+Bharata rose early, mounted the best of chariots and set off in haste, eager to see Rama.
+
+### Explanation
+
+The expedition ordered in the assembly begins the following morning.
+
+## 2.3142
+
+### Meaning
+
+All his ministers and priests went ahead of him in horse-drawn chariots like the chariot of the sun.
+
+### Explanation
+
+The civil and religious officers of the court lead the procession.
+
+## 2.3143
+
+### Meaning
+
+Nine thousand elephants, equipped in due order, followed Bharata, joy of the Ikshvaku house, on his way.
+
+### Explanation
+
+The account of the army begins with the elephant corps.
+
+## 2.3144
+
+### Meaning
+
+Sixty thousand chariots and bowmen armed with weapons of many kinds followed the renowned prince Bharata on his way.
+
+### Explanation
+
+The text reads *ṣaṣṭhī*, “sixth,” where the count of thousands suggests *ṣaṣṭi*, sixty.
+
+## 2.3145
+
+### Meaning
+
+A hundred thousand horses with their riders followed the renowned prince Bharata of Raghu’s line on his way.
+
+### Explanation
+
+The riders are indicated by the description of the horses as mounted.
+
+## 2.3146
+
+### Meaning
+
+Kaikeyi, Sumitra and the renowned Kausalya rode in a splendid conveyance, delighted at the prospect of bringing Rama home.
+
+### Explanation
+
+Kaikeyi herself is among the queens who join the expedition.
+
+## 2.3147
+
+### Meaning
+
+Companies of noble people set out to see Rama and Lakshmana. Their hearts full of joy, they told one another all manner of stories about Rama alone.
+
+### Explanation
+
+The conversation of the travellers turns entirely to the man they hope to see.
+
+## 2.3148
+
+### Meaning
+
+“When shall we see Rama, dark as a cloud, mighty of arm, steady in spirit and firm in his vows, who takes away the sorrow of the world?
+
+### Explanation
+
+The travellers picture Rama’s appearance while recalling the qualities that make them seek him.
+
+## 2.3149
+
+### Meaning
+
+“The very sight of Rama will take our sorrow away, as the rising sun drives the darkness from the whole world.”
+
+### Explanation
+
+They expect relief the instant he comes into sight.
+
+## 2.3150
+
+### Meaning
+
+So the delighted townspeople travelled on, speaking these happy words and embracing each other.
+
+### Explanation
+
+The shared expectation of seeing Rama has brought joy back to people who left a grieving city.
+
+## 2.3151
+
+### Meaning
+
+All the other respected men there and the merchants too, every part of the realm, went joyfully towards Rama.
+
+### Explanation
+
+The march includes civilian groups as well as soldiers and court officers.
+
+## 2.3152
+
+### Meaning
+
+There were jewellers of every kind, skilled potters, workers in thread and men who lived by arms,
+
+### Explanation
+
+The list of occupations gives a closer view of the townspeople who joined Bharata.
+
+## 2.3153
+
+### Meaning
+
+workers in peacock feathers, sawyers, polishers and drillers, ivory carvers, lime workers and dealers in perfumes,
+
+### Explanation
+
+Some trade names are uncertain. *Māyūraka* suggests work connected with peacocks and *rocaka* work that gives a surface lustre.
+
+## 2.3154
+
+### Meaning
+
+famous goldsmiths, blanket washers, bath attendants, dressers, physicians, makers of incense and dealers in liquor,
+
+### Explanation
+
+The occupations now include personal services and the preparation of scents and drink.
+
+## 2.3155
+
+### Meaning
+
+washermen and tailors, elders of villages and cattle stations, actors with their wives and fishermen too, all on the road.
+
+### Explanation
+
+The elders represent settlements beyond the city itself.
+
+## 2.3156
+
+### Meaning
+
+Thousands of disciplined Brahmins, learned in the Vedas and respected for their conduct, followed Bharata in ox carts.
+
+### Explanation
+
+Their vehicles are drawn by oxen, unlike the horse-drawn chariots at the head of the march.
+
+## 2.3157
+
+### Meaning
+
+Finely dressed in clean clothes and rubbed with reddish ointments, they all followed Bharata slowly in conveyances of many kinds.
+
+### Explanation
+
+The leisurely movement of the whole procession contrasts with Bharata’s eagerness to set out.
+
+## 2.3158
+
+### Meaning
+
+The army, rejoicing and full of delight, followed Kaikeyi’s son Bharata, devoted to his brother and going to bring him back.
+
+### Explanation
+
+The purpose of the march is repeated just before the party reaches the river.
+
+## 2.3159
+
+### Meaning
+
+After travelling a long way by chariot and other vehicles, on horses and elephants, they reached the Ganga near Shringaverapura,
+
+### Explanation
+
+Bharata’s route has now brought him to the place where Rama crossed the river.
+
+## 2.3160
+
+### Meaning
+
+where Rama’s valiant friend Guha lives surrounded by his kinsmen, keeping careful watch over the country.
+
+### Explanation
+
+Guha had helped the three exiles set out across the Ganga.
+
+## 2.3161
+
+### Meaning
+
+The army following Bharata halted on the bank of the Ganga, lovely with pairs of chakravaka birds.
+
+### Explanation
+
+The bird name is damaged here and is read as *cakravāka*, the ruddy shelduck.
+
+## 2.3162
+
+### Meaning
+
+Surveying the army that had followed him and the Ganga with her auspicious waters, Bharata, skilled in speech, addressed all his ministers,
+
+### Explanation
+
+The river presents both a place of worship and a crossing to be planned.
+
+## 2.3163
+
+### Meaning
+
+“Settle my army in camp wherever the men wish. Once we have rested we shall cross the great river tomorrow.
+
+### Explanation
+
+The crossing will wait until the army has had a night’s rest.
+
+## 2.3164
+
+### Meaning
+
+“Meanwhile I want to step down into the river and offer water for the king who has gone to heaven, as a rite for the departed.”
+
+### Explanation
+
+Bharata takes the opportunity to honour his father at the Ganga as he did at the Sarayu.
+
+## 2.3165
+
+### Meaning
+
+“So be it,” replied his attentive ministers. They settled the troops in separate camps, each group according to its own wishes.
+
+### Explanation
+
+The irregular *candena* is taken as *chandena*, by choice, in keeping with Bharata’s order.
+
+## 2.3166
+
+### Meaning
+
+Having encamped his army along the great river Ganga in due order, splendid with its equipment, Bharata stayed there thinking how to bring noble Rama back.
+
+### Explanation
+
+At the end of the march to the river he still has to find a way to persuade Rama to return.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–69. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–83. The English translation follows the Devanagari text in this reader.

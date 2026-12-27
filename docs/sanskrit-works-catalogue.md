@@ -14,6 +14,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ### Upaniṣad word meanings
 
+[Kaṭharudra](../content/articles/katharudropanishat-chapter-01.md), [Kṛṣṇa](../content/articles/krishnopanishat-chapter-01.md) and [Rudrahṛdaya](../content/articles/rudrahridayopanishat-chapter-01.md) have individual meanings for all 170 entries. See the pair of truth and knowledge at Kaṭharudra 1.29, the scope of the mind at 1.39 and the count of 16,108 at Kṛṣṇa 1.18. Check the damaged readings at Kaṭharudra 1.7 and 1.20, Kṛṣṇa 1.6–7, 1.38 and 1.53 and Rudrahṛdaya 1.13–14, 1.23 and 1.45 against another Sanskrit witness.
+
 [Bhāva](../content/articles/bhavopanishat-chapter-01.md), [Nirvāṇa](../content/articles/nirvanopanishat-chapter-01.md) and [Śārīraka](../content/articles/sharirakopanishat-chapter-01.md) have individual meanings for all 65 entries. The notes identify broken words in Bhāva 1.14, 1.19 and 1.36, uncertain names of ritual implements in Nirvāṇa 1.8 and the discrepancy between the announced and listed totals in Śārīraka 1.12–14.
 
 [Ārṣeya](../content/articles/arsheyopanishat-chapter-01.md) and [Bāṣkala Mantra](../content/articles/bashkalamantropanishat-chapter-01.md) have individual meanings for all 39 entries. Check the tool named in Ārṣeya 1.1, the divisions in 1.8–1.9 and the dialogue in Bāṣkala Mantra 1.2–1.11 against another Sanskrit witness.
@@ -37,15 +39,15 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 **Mahābhārata** · [Sanskrit source in the repository](../content/scriptures/mahabharata.json) · [English translation](../content/articles/mahabharata-chapter-01.md) · [Source and numbering notes](../content/scriptures/README.md#mahabharata)
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
-- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.165.62. Read [chapters 1–165](/scriptures/mahabharata/1?lang=en) through [Bhīma’s fight with Hiḍimba](/scriptures/mahabharata/165?lang=en).
-- [ ] **Resume at 1.166.1.** Chapter 166 contains 45 passages. Preserve the different accounts of the Niṣāda woman at 1.154.10, 1.160.9 and 1.162.9. Compare the timing of the fire at 1.162.68 with the earlier escape narrative. Compare the repeated appeal at 1.152.33 and 1.154.40 and check the irregular readings in Drupada’s sacrifice in chapter 149. Preserve the contrast between Droṇa’s refusal and his address to Ekalavya at 1.142.41–42. Check the weapon display at 1.145.20 and the cattle count at 1.146.40. See the notes on the chronology in chapter 134 and the differing accounts of the cremation and the attacks on Bhīma. Check the counts in chapters 124 and 126 and possible divisions between names and epithets in chapter 131. The last line of 1.111.9 repeats Ambā’s appeal at 1.110.11. Check the gaps at 1.84.22 and 1.110.8 and the different family relationships at 1.88.2 and 1.88.18 against a second Sanskrit witness. The notes at 1.98.67–68 and 1.101.40 also flag gaps or differences in the genealogies. Check the obscure lines about Māṇḍavya at 1.117.7, the conflicting accounts of Dhṛtarāṣṭra’s kingship at 1.118.21 and 1.118.30, the names in 1.119.23–24 and Pāṇḍu’s parentage at 1.122.43.
+- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.177.86. Read [chapters 1–177](/scriptures/mahabharata/1?lang=en) through [Bhīma’s fight with Baka](/scriptures/mahabharata/177?lang=en).
+- [ ] **Resume at 1.178.1.** Chapter 178 contains 30 passages. Preserve the differing accounts of the length of the stay and the change of town name from Ekacakrā to Vetrakīya in chapter 177. See the conjecture of Karṇa for *varṇasya* at 1.169.20 and the notes at 1.167.15, 1.168.44, 1.172.22, 1.176.7 and 1.177.80. Preserve the different accounts of the Niṣāda woman at 1.154.10, 1.160.9 and 1.162.9. Compare the timing of the fire at 1.162.68 with the earlier escape narrative. Compare the repeated appeal at 1.152.33 and 1.154.40 and check the irregular readings in Drupada’s sacrifice in chapter 149. Preserve the contrast between Droṇa’s refusal and his address to Ekalavya at 1.142.41–42. Check the weapon display at 1.145.20 and the cattle count at 1.146.40. See the notes on the chronology in chapter 134 and the differing accounts of the cremation and the attacks on Bhīma. Check the counts in chapters 124 and 126 and possible divisions between names and epithets in chapter 131. The last line of 1.111.9 repeats Ambā’s appeal at 1.110.11. Check the gaps at 1.84.22 and 1.110.8 and the different family relationships at 1.88.2 and 1.88.18 against a second Sanskrit witness. The notes at 1.98.67–68 and 1.101.40 also flag gaps or differences in the genealogies. Check the obscure lines about Māṇḍavya at 1.117.7, the conflicting accounts of Dhṛtarāṣṭra’s kingship at 1.118.21 and 1.118.30, the names in 1.119.23–24 and Pāṇḍu’s parentage at 1.122.43.
 - [ ] Continue the original English translation through the remaining chapters of the Ādi Parva and then parvas 2–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
 
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
-| 1. Ādi | 260 | — | 1.1.1–1.165.62 |
+| 1. Ādi | 260 | — | 1.1.1–1.177.86 |
 | 2. Sabhā | 103 | — | Pending |
 | 3. Āraṇyaka | 315 | — | Pending |
 | 4. Virāṭa | 78 | — | Pending |
@@ -66,12 +68,12 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ## English translations in the four Vedas
 
-Of the 45,901 indexed entries in the 30 works under the four Vedas, **23,437 have original English readings and 22,464 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
+Of the 45,901 indexed entries in the 30 works under the four Vedas, **24,319 have original English readings and 21,582 still need translation**. The website and the Mac reader both use the English in `content/articles`. These counts include headings, fragments, prose and editorial references. They exclude the separate Vedāṅga and Upaveda collections.
 
 | Work | English entries | Next passage |
 | --- | ---: | --- |
-| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 7,400 of 10,552 | Maṇḍala 8, hymn 81, verse 1 (reader entry 8.1427). Continue through maṇḍala 10. |
-| [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-11.md) | 1,952 of 5,930 | Book 6. Books 1–5, 11 and 15–17 have English readings, explanations and individual word meanings. See the note on *rakṣaḥ* in 11.32. Finish 6–10, 12–14 and 18–20. |
+| [Rigveda Saṃhitā](../content/articles/rigveda-samhita-chapter-01.md) | 7,829 of 10,552 | Maṇḍala 9, hymn 16, verse 1 (reader entry 9.140). Continue through maṇḍala 10. |
+| [Atharvaveda Saṃhitā](../content/articles/atharvaveda-samhita-chapter-11.md) | 2,405 of 5,930 | Book 7. Books 1–6, 11 and 15–17 have English readings, explanations and individual word meanings. Keep the combined lines at 6.171 under the source’s single verse number. See the note on *rakṣaḥ* in 11.32. Finish 7–10, 12–14 and 18–20. |
 | [Kāṭhaka Saṃhitā](../content/articles/kathaka-samhita-chapter-09.md) | 679 of 2,686 | Section 10. Continue through section 40. |
 | [Bṛhadāraṇyaka Upaniṣad](../content/articles/brihadaranyaka-upanishad-chapter-01.md) | 646 of 5,771 | Reader entry 1.647, the reference for section 5. Preserve the parallel recension references. |
 | [Maitrāyaṇī Saṃhitā](../content/articles/maitrayani-samhita-chapter-01.md) | 70 of 708 | Begin at 1.2.4 (reader entry 1.28). All four indexes and the first 16 recitations have English. |
@@ -90,7 +92,7 @@ To refresh the totals, run `node scripts/scripture-progress.js` and sum the `pub
 
 | Work | English available | Next step |
 | --- | --- | --- |
-| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | All 2,265 passages in the 77 sargas of Bālakāṇḍa, 1.1.1–1.77.29, have English translations, notes and word meanings. All 4,307 passages of [Ayodhyākāṇḍa](/scriptures/valmiki-ramayana/2?lang=en) through 2.119.21 and the first 1,626 of [Araṇyakāṇḍa](/scriptures/valmiki-ramayana/3?lang=en) through 3.50.28 bring the total to 8,198. The last quarter of 2.12.104 (reader 2.567) and the opening of reader entry 2.2212 need checking against another Sanskrit witness. | **Resume at Araṇyakāṇḍa 3.51.1**, reader passage 3.1627. The seven kāṇḍas contain 23,592 passages. |
+| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | All 2,265 passages in the 77 sargas of Bālakāṇḍa, 1.1.1–1.77.29, have English translations, notes and word meanings. All 4,307 passages of [Ayodhyākāṇḍa](/scriptures/valmiki-ramayana/2?lang=en) through 2.119.21 and the first 2,101 of [Araṇyakāṇḍa](/scriptures/valmiki-ramayana/3?lang=en) through 3.64.77 bring the total to 8,673. The last quarter of 2.12.104 (reader 2.567) and the opening of reader entry 2.2212 need checking against another Sanskrit witness. | **Resume at Araṇyakāṇḍa 3.65.1**, reader passage 3.2102. The seven kāṇḍas contain 23,592 passages. |
 | [Tulsidas Ramcharitmanas](../content/articles/ramcharitmanas-chapter-01.md) · Awadhi | The English translation covers all 2,247 passages in the seven kāṇḍas of this edition. Read at `/scriptures/ramcharitmanas/1?lang=en` and choose a kāṇḍa. | All 2,247 entries in [Bālakāṇḍa](/scriptures/ramcharitmanas/1?lang=en), [Ayodhyākāṇḍa](/scriptures/ramcharitmanas/2?lang=en), [Araṇyakāṇḍa](/scriptures/ramcharitmanas/3?lang=en), [Kiṣkindhākāṇḍa](/scriptures/ramcharitmanas/4?lang=en), [Sundarakāṇḍa](/scriptures/ramcharitmanas/5?lang=en), [Laṅkākāṇḍa](/scriptures/ramcharitmanas/6?lang=en) and [Uttarakāṇḍa](/scriptures/ramcharitmanas/7?lang=en) have individual word meanings. |
 
 ## Other completed English translations

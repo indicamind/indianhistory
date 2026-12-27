@@ -301,11 +301,11 @@ Even the subtle *ānandamaya* sheath is not ultimate; it is sustained by Brahman
 
 ### Meaning
 
-And Brahman, being innermost of all, is filled by nothing else whatsoever; this is what is called the "tail of Brahman" (*Brahmapuccha*), consisting of truth and knowledge without duality.
+Brahman, the innermost of all, is filled by nothing else whatsoever. What is called the “tail of Brahman” has truth and knowledge as its two constituents.
 
 ### Explanation
 
-Alluding to *Taittirīya Upaniṣad* 2.5.1 (*brahma pucchaṃ pratiṣṭhā*), the verse rejects any infinite regress: Brahman is the foundational support (*brahmapuccha*) of the *ānandamaya* and all other sheaths, non-dual reality and awareness (*satyajñānādvayātmaka*) requiring no further substrate.
+The image of a tail as a support recalls the Taittirīya Upaniṣad’s account of the self made of bliss. The compound here reads *satyajñānadvayātmakam*. Its ending *dvaya* names a pair, truth and knowledge.
 
 ## 1.30
 
@@ -401,11 +401,11 @@ Beginning an exposition of *Taittirīya* 2.9 (*yato vāco nivartante*), the vers
 
 ### Meaning
 
-How can word operate in the attributeless supreme bliss (*nirviśeṣa parānanda*)? Therefore this subtle mind turns back, [unable to grasp] that which is beyond all scope.
+How can a word apply to supreme bliss, which has no distinguishing features? Even this subtle mind, which ranges over all objects, therefore turns back.
 
 ### Explanation
 
-Because Brahman is *nirviśeṣa* (devoid of differentiating attributes), no linguistic category can denote it directly; hence both speech and subtle conceptual thought (*manas*) withdraw before it.
+The word *sarvagocaram* describes the mind and the breadth of its reach. Even a mind that can range over every object turns back from what has no distinguishing feature by which to name it.
 
 ## 1.40
 

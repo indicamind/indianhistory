@@ -190,21 +190,21 @@ Referring to episodes such as Brahmā's bewilderment (*Brahmā-vimohana-līlā*)
 
 ### Meaning
 
-And the sixteen thousand and one hundred women [Kṛṣṇa's consorts]—those women of Brahman-form are indeed the *Ṛc* verses and the Upanishads.
+And those sixteen thousand one hundred and eight women are indeed the Ṛgvedic verses and the Upanishads. The verses themselves are women who embody Brahman.
 
 ### Explanation
 
-The Purāṇic motif of Kṛṣṇa's 16,100+ queens (*aṣṭāv aṣṭasahasre dve śatādhikyaḥ*, literally 8 + 16,000 + over 100, i.e., 16,108) is interpreted scripturally: they represent the *Ṛgveda* mantras and the Upanishads, intimately wedded to Brahman.
+The count gives two groups of eight thousand, another hundred and eight more. The text identifies Kṛṣṇa’s consorts with the sacred verses and the Upanishads.
 
 ## 1.19
 
 ### Meaning
 
-Hatred (*dveṣa*) is the wrestler Cāṇūra; envy (*matsara*) is Muṣṭika; pride (*darpa*) is [the elephant] Kuvalayāpīḍa; and arrogance (*garva*) is the demon-bird Baka.
+Hatred is this wrestler Cāṇūra. Envy is Muṣṭika. Victory. Pride is the elephant Kuvalayāpīḍa. Arrogance is Baka, the demon bird.
 
 ### Explanation
 
-The Upanishad turns Kṛṣṇa's mythological adversaries in Mathurā and Vṛndāvana into an ethical psychology of passions: *dveṣa*, *matsara*, *darpa*, and *garva* are personified by Cāṇūra, Muṣṭika, Kuvalayāpīḍa, and Bakāsura.
+Four of Kṛṣṇa’s opponents embody four passions. The word *jayaḥ*, “victory,” follows Muṣṭika’s name. Its connection with the list is unclear, so it stands separately here.
 
 ## 1.20
 

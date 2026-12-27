@@ -183,11 +183,17 @@ Closing *Khaṇḍa* 6, this brief prescription addresses the accidental breakag
 
 ### Meaning
 
-In truth, they as it were slay King Soma—he as it were dies—when they press him. For him they make this *anustaraṇī* (accompanying offering), namely the *saumya caru* (milk-rice porridge for Soma); therefore for every human being an *anustaraṇī* is performed. (1) Once, while the Sādhya gods were sitting in a *sattra* (sacrificial session), gravel-stones (*śarkarā*, cataracts/grit) formed in their eyes. They approached Indra, asking: "How may these grit-afflictions in our eyes not arise, by means of what thou knowest?" To them he gave this dark clarified butter (*śyāvam ājyam*) in the *saumya caru*; they gazed into it, and they saw clearly. He sees clearly and does not become blind who, knowing thus, gazes upon the *saumya caru*. (2) If one who is fit to eat food (*alam annādyāya*) does not eat food, having gone to the southern half of the *sadas* (assembly-hall) he should partake of this remnant of the *saumya caru*. Food-eating capacity indeed departs to strangers (*jana*) from him who, though fit for food, does not eat; from him the Fathers become estranged (*jana*); he eats food only as food given by strangers. (Wait: thus) he becomes an eater of food (*annāda*). (3) Thus ends the Seventh *Khaṇḍa*. (1/7)
+(1) When they press King Soma they all but kill him. He dies, as it were. They prepare an accompanying funeral offering for him, the cooked grain offering dedicated to Soma. That is why an accompanying offering is made for each person who dies.
+
+(2) As the Sādhya gods sat together in a sacrificial session, grains of grit formed in their eyes. They went and sat down beside Indra. “How could grit form in the eyes of those whom you know?” He gave them dark clarified butter in the grain offering for Soma. They looked down into it and saw clearly. Whoever knows this and looks down into the grain offering for Soma sees clearly and does not go blind.
+
+(3) If a man is fit to eat but does not eat, he should go to the southern half of the assembly hall and taste what remains of the offering to Soma. The enjoyment of food passes from such a man to strangers. His own ancestors become strangers to him. He eats only what comes to him as a stranger’s food. Once he has tasted the remainder, he becomes an eater of food.
+
+Here ends the seventh section.
 
 ### Explanation
 
-*Khaṇḍa* 7 interprets the *saumya caru* (boiled rice with milk/ghee dedicated to Soma) offered during the Soma sacrifice. First, pressing the Soma stalks is equated with putting King Soma to death, so the *saumya caru* serves as his *anustaraṇī*—analogous to the cow offered at human funeral rites. Second, a myth of the ancient Sādhya gods whose eyes became clouded with *śarkarā* ("grit" or eye-cataracts) explains the custom of gazing into dark-hued *ājya* (clarified butter) over the *saumya caru* as a rite to preserve clear eyesight. Finally, eating the remnant (*atiśeṣa*) of this *caru* in the southern half of the *sadas* restores appetite and digestive vigor (*annādya*) to a person who has lost the ability to enjoy food despite having plenty.
+The grain offering accompanies Soma in death just as a funeral offering accompanies a person. The next two rites use different parts of that offering. The gods look into the dark butter, while the man who cannot eat tastes the remainder in the south, the direction associated with the ancestors. The last sentence gives the result of tasting it.
 
 ## 1.18
 

@@ -2,8 +2,8 @@
 title: "Vedanga Jyotisha — Chapter 1"
 excerpt: >-
   An English translation and astronomical explanation of the Vedanga Jyotisha
-  of Lagadha, covering both the Rigvedic (Rkpataha) and Yajurvedic
-  (Yajusajyotisha) recensions on the five-year yuga, solstices, nakshatra
+  of Lagadha, covering both the Rigvedic (Ṛkpāṭha) and Yajurvedic
+  (Yājuṣa Jyotiṣa) recensions on the five-year yuga, solstices, nakshatra
   calculations, and water-clock timekeeping.
 scriptureChapterFor: "vedanga-jyotisha"
 chapter: 1
@@ -71,21 +71,21 @@ This verse states the ritual objective of *Jyotiṣa*: Vedic offerings (*yajña*
 
 ### Meaning
 
-The elapsed years (or half-years) diminished by one, multiplied by twelve (and) doubled, together with the elapsed (number of *parvans*), and increased by two for every sixty—this is declared the total count of *parvans*.
+Take one less, use twelve and double the amount called elapsed. For each sixty add two. They call this the total number of half-months (*parvans*).
 
 ### Explanation
 
-A *parvan* is a half-month (*pakṣa*, ending at full or new moon). Because 5 solar years contain 60 solar months (120 solar half-months) while 5 lunar years contain 62 synodic months (124 *parvans*), every 60 solar half-months correspond to 62 lunar *parvans*. Multiplying the elapsed period by 12 and 2, adding the elapsed *parvans*, and adding 2 for every 60 (`ṣaṣṭyā ṣaṣṭyā yutaṃ dvābhyām`) yields the exact *parvan* count (*parvaṇāṃ rāśiḥ*).
+The first line is unclear in this recension. The parallel rule in 1.55 explicitly says to multiply by twelve, double and add what has elapsed. The five-year cycle has 120 solar half-months and 124 lunar ones. Adding two for each sixty accounts for the difference.
 
 ## 1.7
 
 ### Meaning
 
-When the Sun and Moon ascend the sky together with the *Vāsava* asterism (*Śraviṣṭhā*), then begins the initial *yuga*, the month of Māgha, the season *Tapas*, the bright fortnight, and the northern course (or leaving the southern day, as read in the variant).
+When the Moon and Sun mount the sky together with the asterism of the Vasus, the cycle opens with Māgha, Tapas and the bright fortnight.
 
 ### Explanation
 
-This verse fixes the astronomical epoch of the five-year *yuga*: a conjunction of the Sun and Moon at the first point of *Śraviṣṭhā* (Dhaniṣṭhā, ruled by the Vasus) on the first *tithi* of the bright half of Māgha (*Māgha śukla pratipad*), coinciding with the winter solstice. (The Wikisource reading `dinaṃ tyajaḥ` corresponds to `ayanaṃ hy udak` in the Yajurvedic recension, 1.48.)
+The opening verb and last words are damaged. The corresponding verse in 1.48 gives the verb of ascent and ends with the northward course. Here the ending includes *dinam*, “day”, but its sense is uncertain. The following verse names the asterism Śraviṣṭhā.
 
 ## 1.8
 
@@ -95,7 +95,7 @@ The Sun and Moon always enter the northern course (*uttarāyaṇa*) at the begin
 
 ### Explanation
 
-Lagadha states the fixed solstitial points of his calendar: winter solstice at $0^\circ$ *Śraviṣṭhā* in Māgha, and summer solstice $13\frac{1}{2}$ *nakṣatras* later at the middle of *Āśleṣā* (whose deity is Sarpa) in Śrāvaṇa. Because the text treats solstices as fixed relative to the sidereal *nakṣatras* without precession, modern scholars use this datum to date the *Vedāṅga Jyotiṣa* observations to roughly the late second or early first millennium BCE.
+Śraviṣṭhā marks one turning point and the middle of the Serpent’s asterism the other. They lie half a circle apart, a span of thirteen and a half of the twenty-seven asterisms.
 
 ## 1.9
 
@@ -105,17 +105,17 @@ In the northern course, there is an increase of daylight (`gharmavṛddhi`, prin
 
 ### Explanation
 
-Across one *ayana* (183 days), daytime changes linearly by 6 *muhūrtas*—from 12 *muhūrtas* (9.6 hours) at the winter solstice to 18 *muhūrtas* (14.4 hours) at the summer solstice (a 3:2 ratio of longest to shortest day, characteristic of northwestern India around $34^\circ\text{–}35^\circ$ N). On a daily water-clock (*clepsydra*), this daily change corresponds to one *prastha* measure of water.
+The increase in daylight is measured by how much more water passes through a water clock. The change is six *muhūrtas* over the whole half-year. In the reckoning of 1.18, six *muhūrtas* are one fifth of a full day and night.
 
 ## 1.10
 
 ### Meaning
 
-They declare the doubled (or first), seventh, and thirteenth, and likewise the fourth and tenth *tithis*—twice in the pair (or at the beginning of the couplet), even in the dark fortnight (*bahule*) and the season—to be the beginnings of the *ayanas*.
+They give the first, seventh and thirteenth lunar days, then the fourth and tenth, as beginnings of the half-years. The series occurs twice and includes the dark fortnight.
 
 ### Explanation
 
-Because a solar *ayana* (183 civil days) equals about 186 *tithis* (6 lunar months + 6 *tithis*), each successive solstice falls 6 *tithis* later in the lunar month than the previous one. Starting from *śukla* 1, the *ayanas* fall on the 1st, 7th, and 13th *tithis* of the bright fortnight, and then the 4th and 10th *tithis* of the dark fortnight (*bahula*), repeating across the cycle (`dviguṇam` here corresponds to `prathamam` in the Yajurvedic recension, 1.51).
+The opening here reads *dviguṇam*, “doubled”. The first day is supplied by the parallel text at 1.51. A half-year of 186 lunar days advances the date by six in a thirty-day month. Starting at bright 1 gives bright 7 and 13, then dark 4 and 10. The final words about a pair and a season are difficult.
 
 ## 1.11
 
@@ -151,11 +151,11 @@ This verse converts the *bhāṃśas* (asterism-fractions) computed in 1.12 into
 
 ### Meaning
 
-A third part of a day (*tryahaṃśī*), the remainder of the *nakṣatra*, the fractional portion of the day, and the fraction brought from the fourteenth—when the half-*nakṣatra* is exceeded and the next portion is reached, the two (are treated as) upper/last and one, to be known by nines.
+A third of a day, the remainder of the asterism, a fraction of a day and the fraction carried forward from the fourteenth enter the reckoning. When more than half the asterism has passed and the next part has been reached, the rule speaks of the last two, one and groups of nine.
 
 ### Explanation
 
-This terse calculation rule addresses the fractional boundary (*bhaśeṣa*) when computing the Moon's *nakṣatra* entry on the fourteenth *tithi* or past the midpoint of a *nakṣatra* (*bhārdhe'dhike*), reducing remainders modulo 9 (*navakaiḥ*) in accordance with the 9-based division of the *nakṣatra*-time conversion.
+The last words are obscure in both this rule and its parallel at 1.69. The exact operation with groups of nine is uncertain.
 
 ## 1.15
 
@@ -171,68 +171,61 @@ Continuing the rule of 1.14, this verse specifies how to adjust the *nakṣatra*
 
 ### Meaning
 
-*Jau, drā, gha, khe, śve, hī, ro, ṣā, ci, mū, ṣa, ṇya, so, mā, dhā, na, re, mṛ, ghā, svā, a, po, ja, kṛ, ṣya, ha, jye, ṣṭhā*—these are the identifying syllables (*liṅgas*) of the *nakṣatras*.
+*Jau, drā, ghaḥ, khe, śve, hī, ro, ṣā, cin, mū, ṣa, ṇyaḥ, so, mā, dhā, naḥ. Re, mṛ, ghrā, śvā, ojas, tṛṣvo, ha, ryeṣṭā.* These marks identify the asterisms.
 
 ### Explanation
 
-To save metrical space, Lagadha compresses the names of the 27 (or 28) *nakṣatras* into single-syllable mnemonics (*liṅgas*) drawn from each asterism's name or presiding deity (compare the Yajurvedic variant in 1.60), allowing astronomers to index the lunar zodiac rapidly in calculation verses.
+The order is for calculation. Starting at Śraviṣṭhā and advancing five places at a time gives Aśvinī, Ārdrā, Pūrvaphalgunī and so on. The first mark belongs to Aśvinī. Several marks run together or are damaged here, particularly after *śvā*. The parallel series in 1.60 helps identify their likely positions.
 
 ## 1.17
 
 ### Meaning
 
-One should know them as equal to the initial *aṃśas* beginning with *jau* (Aśvinī) in the first half and in the subsequent *parvans*; from the *bhādāna-aṃśa* on the fourteenth (*tithi*), there are *kāṣṭhās* and *kalās* (printed as `devinā`).
+In the first half and at the later half-month boundaries, reckon them equal to the parts beginning with *jau*. The next calculation brings together the part at entry into the asterism, the fourteenth lunar day, *kāṣṭhās* and *kalās*.
 
 ### Explanation
 
-This verse links the *nakṣatra* mnemonic sequence of 1.16 to the fractional *parvan* table and notes the conversion into *kalās* and *kāṣṭhās* at the fourteenth *tithi* (compare 1.59, which reads `dvibhāgebhyo'dhiko yadi`).
+The second line includes the obscure form *devinā*. It does not give a clear conversion between the two units of time. Compare the different condition in 1.59.
 
 ## 1.18
 
 ### Meaning
 
-A *nāḍikā* should be ten and one-twentieth *kalās*; two *nāḍikās* make one *muhūrta*; and of those *kalās*, (a day) is six hundred increased by three (603)—with `dvitriṃśat` (thirty-two / thirtyfold division) in the text.
+A *nāḍikā* amounts to ten and a twentieth *kalās*. Two *nāḍikās* make a *muhūrta*. The total for a day is six hundred and three *kalās*.
 
 ### Explanation
 
-Lagadha defines the fundamental time units of a civil day:
-- $1\text{ nāḍikā} = 10\frac{1}{20}\text{ kalās}$.
-- $1\text{ muhūrta} = 2\text{ nāḍikās} = 20\frac{1}{10}\text{ kalās}$.
-- $1\text{ civil day} = 30\text{ muhūrtas} = 60\text{ nāḍikās} = 603\text{ kalās}$.
-The number 603 ($= 9 \times 67$) is chosen so that the 67 sidereal lunar months of the *yuga* divide cleanly into the day-scale.
+The first line is clearer in 1.80. At this rate two *nāḍikās* make 20.1 *kalās*, and thirty *muhūrtas* make 603. The wording *dvitriṃśas* in the second line is difficult to reconcile with these figures.
 
 ## 1.19
 
 ### Meaning
 
-Two *nāḍikās* make a *muhūrta*; fifty *palas* (of water) make an *āḍhaka* (or *māṣaka*-vessel); from the vessel (*kumbhaka*), a *droṇa* increases by three *kuḍavas*.
+Two *nāḍikās* make a *muhūrta*. The vessel holds a measure weighing fifty *palas*. From that measure the *droṇa* increases by three smaller measures.
 
 ### Explanation
 
-This verse calibrates the outflow/inflow water-clock (*nāḍikā-yantra* / *clepsydra*): 50 *palas* of water equals one *āḍhaka*, 4 *āḍhakas* equal one *droṇa*, and 1 *droṇa* less 3 *kuḍavas* (compare 1.66, `tribhir vihīnaṃ kuḍavaiḥ`) measures the duration of one *nāḍikā* ($\frac{1}{60}$ of a day, or 24 minutes).
+The words for the vessel and its subdivisions are unclear here. This line says “increases”. The other recension at 1.66 names the *āḍhaka* and subtracts three *kuḍavas* from a *droṇa* to calibrate the clock.
 
 ## 1.20
 
 ### Meaning
 
-With seven (extra *kalās*): the Moon stays in a *nakṣatra* for one day plus 7 *kalās* (`sasaptakaṃ bhayuk somaḥ`), the Sun for thirteen days and five ninths of a day; and five syllables (*akṣaras*) are remembered as one *kāṣṭhā*.
+The Moon occupies an asterism for a day with seven *kalās* added, the Sun for thirteen days and five ninths of a day. Five syllables are reckoned as one *kāṣṭhā*.
 
 ### Explanation
 
-Comparing the parallel Yajurvedic text (1.81) clarifies the condensed *Ṛkpāṭha* wording:
-- **Moon's transit per *nakṣatra***: $\frac{1830\text{ days}}{1809\text{ nakṣatras}} = \frac{610}{603}\text{ day} = 610\text{ kalās} = 1\text{ day} + 7\text{ kalās}$.
-- **Sun's transit per *nakṣatra***: $\frac{1830\text{ days}}{135\text{ nakṣatras}} = 13\frac{5}{9}\text{ days}$.
-- **Micro-unit**: 1 *kāṣṭhā* = the time required to pronounce 5 long syllables (*akṣaras*), with 124 *kāṣṭhās* = 1 *kalā*.
+The opening is damaged here. The Moon and the addition of seven are clearer at 1.81, while this version gives the ninths explicitly. Dividing the 1,830 days of a cycle by 1,809 lunar transits gives 610 *kalās* per transit, seven more than a day. Dividing by 135 solar transits gives thirteen and five ninths days.
 
 ## 1.21
 
 ### Meaning
 
-Multiplied by the *Śraviṣṭhā*-factor (2), one should indicate the eastern ascendants (*prāgvilagna*); and multiplying solar months by six, one should know the lunar seasons (*cāndramasān ṛtūn*).
+Indicate the eastern risings by applying the multiplier associated with Śraviṣṭhā. From the solar months multiplied by six, determine the lunar seasons.
 
 ### Explanation
 
-This rule connects the solar calendar and *nakṣatra* reckoning: using the *Śraviṣṭhā* reference epoch for rising asterisms (*prāgvilagna*) and relating the 12 solar months to seasonal and *pakṣa* subdivisions via multiplication by 6 (yielding the 60 solar *ṛtu*-divisions or *tithi*-multiples in the cycle).
+The first word has a dual ending. The relation of the two Śraviṣṭhās to the multiplier is uncertain. The second line states a factor of six but gives no worked total.
 
 ## 1.22
 
@@ -252,19 +245,17 @@ To the *parva-bhādāna-kalās* (the *kalās* of *nakṣatra*-entry at the *parv
 
 ### Explanation
 
-Because the Moon's *nakṣatra* transit takes 610 *kalās* while a civil day is 603 *kalās*, each successive day/tithi shifts the *bhādāna* (elapsed *kalās* of the *nakṣatra*) by $610 - 603 = 7\text{ kalās}$. Adding $7 \times \text{tithi}$ to the base *parvan* value gives the *kalās* for the current *tithi*.
+The rule adds seven *kalās* for each lunar day counted from the boundary. Seven is also the difference between a lunar transit lasting 610 *kalās* and a civil day lasting 603. A lunar day and a civil day are different intervals.
 
 ## 1.24
 
 ### Meaning
 
-Whatever distance has elapsed in the northern course (*uttarāyaṇa*), or whatever remains of the southern course (*dakṣiṇāyana*), that doubled and divided by sixty (or sixty-one), together with twelve, is the measure of the day (in *muhūrtas*).
+Take the time elapsed on the northern course or the time remaining on the southern course. Double this quantity, divide in relation to sixty and add twelve to find the length of daylight.
 
 ### Explanation
 
-This gives the linear rule for the length of daytime ($D$, in *muhūrtas*):
-$$D = 12 + \frac{2d}{61} \text{ (or } \frac{2d}{60}\text{)}$$
-where $d$ is the number of days elapsed since the winter solstice (during *uttarāyaṇa*) or days remaining until the winter solstice (during *dakṣiṇāyana*). At winter solstice ($d = 0$), $D = 12\text{ muhūrtas}$; at summer solstice ($d = 183$), $D \approx 18\text{ muhūrtas}$.
+Both versions mention sixty and use the difficult expression *dvibhaktam*. The six-*muhūrta* change over 183 days in 1.9 gives an exact rate of two *muhūrtas* per 61 days. Using that rate, daylight grows from twelve *muhūrtas* at the winter turning point to eighteen at the summer one. The 61 follows from this calculation.
 
 ## 1.25
 
@@ -351,7 +342,7 @@ These are the deities of the *nakṣatras*; by those who know the scriptures, th
 
 ### Explanation
 
-In Vedic *śrauta* rites (such as *agnyādhāna* or *dīkṣā*), the sacrificer receives a secret ritual name (*nakṣatranāma*) derived from the deity of his birth asterism or consecration *nakṣatra*.
+The preceding list supplies the deities from which the ritual specialists derive the sacrificer’s name. This verse does not specify how the asterism is selected.
 
 ## 1.31
 
@@ -367,11 +358,11 @@ This concluding colophon summarizes the scope of the treatise and reaffirms Laga
 
 ### Meaning
 
-He who follows the course of the Moon and Sun, honored in the world and in heaven (or among people and worlds), the knower of the Veda who knows the course of Moon and Sun attains (every merit / progeny).
+The knower of the Veda who knows the course of Moon and Sun attains the worlds and a place of honour in this world.
 
 ### Explanation
 
-Compare the clearer Yajurvedic text at 1.86 (`somasūryasricaritaṃ vidvān vedavid aśnute | so'yaṃ sūryasricaritaṃ lokaṃ loke ca saṃtatim`): mastering the motions of Sun and Moon fulfills both Vedic ritual competence and worldly continuity.
+The expression for the course of Moon and Sun occurs twice. The ending *sammitam* is difficult and may refer to what is esteemed. The parallel in 1.86 speaks of continuity of lineage.
 
 ## 1.33
 
@@ -381,7 +372,7 @@ Taking the equinox (*viṣuvam*) multiplied by two, reduced by one (*rūpahīnam
 
 ### Explanation
 
-Equinoxes (*viṣuvat*, when day and night are equal at 15 *muhūrtas* each) occur halfway between solstices, i.e., every $\frac{1}{4}$ year (every $6\frac{1}{5}$ lunar *parvans*, or 6 *parvans* + 3 *tithis*!). Specifically, $(2v - 1)$ quarter-cycles (where $v = 1, 2, 3, \dots$ indexes successive equinoxes) multiplied by 6 yields the *parvan* number (6, 18, 30, 42, ...) and corresponding *tithi* offset.
+The first equinox falls a quarter-year after the initial solstice. Later equinoxes follow at intervals of half a year. The calculation counts odd numbers of quarter-years. Each quarter-year is six half-months and three lunar days, so the first two equinoxes fall at six half-months plus three days and eighteen half-months plus nine days.
 
 ## 1.34
 
@@ -397,11 +388,11 @@ This verse formally bounds the five-year *yuga*: it starts at the new moon endin
 
 ### Meaning
 
-The third, ninth, full-moon (fifteenth), thirteenth, sixth, and on the twelfth—thus are the equinox *tithis* declared to be equal (day and night).
+They give the third, ninth, full-moon day, thirteenth and sixth for the equinoxes. On the twelfth too, day and night would be equal.
 
 ### Explanation
 
-Counting from Māgha *śukla* 1 (winter solstice), the ten equinoxes across a 5-year *yuga* advance by roughly 3 *tithis* each time (since 1 quarter-year $= 91\frac{1}{2}\text{ days} \approx 93\text{ tithis} = 3\text{ months} + 3\text{ tithis}$), falling sequentially on the 3rd, 6th, 9th, 12th, and 15th (*paurṇamāsī*) *tithis* (and dark-fortnight counterparts, including the 13th in manuscript ordering).
+The half-year interval is 186 lunar days, an advance of six within a fortnight. The sequence from the first equinox is therefore 3, 9, 15, 6 and 12. The Sanskrit also names the thirteenth, which does not fit that sequence.
 
 ## 1.36
 
@@ -427,7 +418,7 @@ This celebrated verse praises *Jyotiṣa* as the crown jewel of the six *Vedā�
 
 ### Meaning
 
-The Vedas have indeed been set forth for the sake of sacrifice, and sacrifices are prescribed in sequential order of time; therefore, whoever knows *Jyotiṣa*, this science of ordaining time, knows the sacrifices.
+The Vedas were set forth for sacrifice, and sacrifices were ordained in their order of time. Hence this science of fixing times. Whoever knows astronomy knows the sacrifices. Whoever knows astronomy knows the sacrifices.
 
 ### Explanation
 
@@ -487,7 +478,7 @@ Parallel to 1.5 in the *Ṛkpāṭha*, substituting *puṇyam* ("auspicious") an
 
 ### Meaning
 
-The Vedas have indeed been set forth for the sake of sacrifice, and sacrifices are prescribed in sequential order of time; therefore, whoever knows *Jyotiṣa*, this science of ordaining time, knows the sacrifices.
+The Vedas were set forth for sacrifice, and sacrifices were ordained in their order of time. Hence this science of fixing times. Whoever knows astronomy knows sacrifice.
 
 ### Explanation
 
@@ -511,7 +502,7 @@ The zodiacal signs (*rāśis*) traversed by Jupiter (*Bṛhaspati*) beginning fr
 
 ### Explanation
 
-Numbered `4.0` in the Wikisource edition, this stray verse is recognized by modern scholars as a later *rāśi*-era interpolation (since the original *Vedāṅga Jyotiṣa* operates strictly with 27 *nakṣatras* rather than the 12 zodiacal *rāśis* like *Mīna*). It gives a rule relating Jupiter's ~12-year zodiacal motion to the 5-year *yuga* cycle.
+This verse, numbered 4.0, measures Jupiter’s progress from Pisces through the zodiacal signs. The surrounding rules use the twenty-seven lunar mansions. The reference to a remainder suggests division by five.
 
 ## 1.47
 
@@ -557,11 +548,11 @@ Parallel to 1.9 in the *Ṛkpāṭha*, quantifying the 6-*muhūrta* variation in
 
 ### Meaning
 
-They declare the first, seventh, and thirteenth, and likewise the fourth and tenth *tithis*—twice in the pair, even in the dark fortnight (*bahule*) and the season—to be the beginnings of the *ayanas*.
+They give the first, seventh and thirteenth lunar days, then the fourth and tenth, as beginnings of the half-years. The series occurs twice and includes the dark fortnight.
 
 ### Explanation
 
-Parallel to 1.10 in the *Ṛkpāṭha*, with the clearer opening reading *prathamam* ("first").
+This version explicitly begins with *prathamam*, “first”. See 1.10 for the sequence. The sense of the last words about a pair and a season remains uncertain.
 
 ## 1.52
 
@@ -577,27 +568,27 @@ Parallel to 1.11 in the *Ṛkpāṭha*, listing the ten asterism deities associa
 
 ### Meaning
 
-On every alternate day and month, making the earlier ones (the base), the next is the starting point; of the two halves of five *parvans* (or *pakṣas*), the fifteenth and eighth are *mṛdu* (soft/omitted or adjusted).
+Take the preceding ones on alternate days and months. The next is the starting point. In the two halves of five *parvans*, the fifteenth and eighth are called soft.
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this verse addresses the calendrical adjustment between lunar *tithis* (1,860 in a *yuga*) and civil days (1,830 in a *yuga*). Because 30 *tithis* must be omitted (*kṣaya-tithi*) over 1,830 days—one every 61 civil days (or roughly every two months / four *parvans*)—the text locates the omitted or shortened *tithis* in relation to alternating *parvans* (the 8th and 15th).
+The term *mṛdū* means “soft” or “gentle”. The verse does not explicitly direct that these lunar days be omitted. The relation between the alternating days, months and the final pair is uncertain.
 
 ## 1.54
 
 ### Meaning
 
-If a *parvan* falls in a quarter (*pāda*), a quarter is thirty-one (or thirty with one added); dividing into fractional parts (*bhāgātmanā*), one should state the fraction if a part is in excess.
+If a half-month boundary falls in a quarter, a deduction is called for. A quarter is thirty plus one. Separate the parts as fractions and state the excess if a part remains over.
 
 ### Explanation
 
-This technical verse (also specific to the *Yājuṣa Jyotiṣa*) rules on the subdivision of a *parvan* when a *parvan*-ending falls at a quarter-day boundary, employing 31 parts (related to the 62 half-day / 124 *parvan* denominator) to specify fractional *tithi* remainders.
+A quarter of the cycle’s 124 half-months is 31. The opening verb is uncertain, and the verse does not specify that the quarter is part of a civil day.
 
 ## 1.55
 
 ### Meaning
 
-The elapsed (years) diminished by one, multiplied by twelve, doubled, and joined with the elapsed (half-years/*parvans*), and increased by two for every sixty—that is called the total number of *parvans*.
+Take one less, multiply by twelve, double and add what has elapsed. Add two for every sixty. This is called the total of half-months.
 
 ### Explanation
 
@@ -611,7 +602,7 @@ There should be a quarter, a half, and three quarters—a fixed position of the 
 
 ### Explanation
 
-This terse Yajurvedic verse addresses the fractional quarter-day shifts (*pāda, ardha, tripāda*) at the close of *parvans* (since $1\text{ parvan} = 14\frac{47}{62}$ days), tracking the 1-, 2-, and 3-quarter offsets across successive cycles.
+A quarter, a half and three quarters of a day are named. The following words are obscure, particularly the apparent sequence of three, two and one. In this calendar a half-month averages 1,830 days divided by 124, or 14 and 47/62 days.
 
 ## 1.57
 
@@ -627,11 +618,11 @@ Parallel to 1.12 in the *Ṛkpāṭha*, giving the rule for finding the Sun's an
 
 ### Meaning
 
-Multiplied by nine, the resulting *aṃśa* arises, and the remainder (*ūna*) should be multiplied by seven; in an odd (*ayuja*) *parvan* there is an addition (*āvāpa*) of half, and at the setting of *Paulastya* (*Āśleṣā* / *Agastya*) the other.
+Obtain the part by groups of nine and multiply the remainder by seven. For an odd number add half. When Paulastya sets, take the other.
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this verse supplements the *parvan-nakṣatra* calculation by tracking odd versus even *parvans* (where half a *nakṣatra* = 62 *bhāṃśas* is added for full vs. new moon) and multiplying remainders by 9 and 7.
+The calculation distinguishes an odd count and a half-unit correction. The verse names Paulastya but leaves the identification and the quantity meant by “the other” unclear.
 
 ## 1.59
 
@@ -647,11 +638,11 @@ Parallel to 1.17 in the *Ṛkpāṭha*, adding the explicit condition *dvibhāge
 
 ### Meaning
 
-*Jau, drā, ga, khe, śve, hī, ro, śā, ci, mū, ṣa, ṇya, sū, mā, dhā, na, re, mṛ, ghā, svā, po, ja, kṛ, ṣya, ha, jye, ṣṭhā*—these are the identifying syllables (*liṅgas*) of the *nakṣatras*.
+*Jau, drā, gaḥ, khe, śve, ahī, ro, śā, cin, mū, ṣa, ṇyaḥ, sū, mā, dhā, naḥ. Re, mṛ, ghā, svā, āpaḥ, ajaḥ, kṛ, ṣya, ha, jyeṣṭhā.* These marks identify the asterisms.
 
 ### Explanation
 
-Parallel to 1.16 in the *Ṛkpāṭha*, listing the single-syllable mnemonics for the 27 *nakṣatras* in the Yajurvedic recension's reading.
+The twenty-six signs, beginning with Aśvinī, follow a count by fives from Śraviṣṭhā. Some refer to a deity. For example, the Waters identify Pūrvāṣāḍhā and Aja identifies Pūrvabhādrapadā. The next step after Jyeṣṭhā returns to Śraviṣṭhā.
 
 ## 1.61
 
@@ -667,11 +658,11 @@ Parallel to 1.13 in the *Ṛkpāṭha*, converting *bhāṃśas* into *kalās* f
 
 ### Meaning
 
-Multiplying the *tithi* by eleven, adding the *parva-bhāṃśa*, and dividing by the *bha*-group (124)—one should declare the *nakṣatra* of the *tithi* (*tithinakṣatra*).
+Multiply the lunar day number by eleven and add the asterism part at the half-month boundary. Divide by the full group of asterisms and state the lunar mansion of the day.
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this verse gives a rule for determining the Moon's *nakṣatra* on any *tithi*: combining 11 times the *tithi* index with the *parva-bhāṃśa* and dividing by the *bhasamūha* (the 124-part *nakṣatra* scale or *nakṣatra* cycle) yields the *tithi-nakṣatra* position.
+The word *bhasamūha* means a group of asterisms. The text gives no numeral here for the divisor. The 124 subdivisions of one asterism and the 27 asterisms of the whole circle are distinct counts.
 
 ## 1.63
 
@@ -717,11 +708,11 @@ Parallel to 1.19 in the *Ṛkpāṭha*, defining the volume of water in the *nā
 
 ### Meaning
 
-Multiplying the *parvans* by eleven and the *tithi* by nine, the quotient with the *parvan* (added) gives the current *nakṣatra* of the Sun in order.
+Multiply the half-months by eleven and the lunar day number by nine. Add the half-month count to the quotient obtained from the cycle to locate the Sun’s present asterism in sequence.
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this verse gives the Sun's *nakṣatra* directly from the elapsed *parvans* and current *tithi*: because the Sun advances $\frac{11}{124}$ of a *nakṣatra* per *parvan* (plus 1 *nakṣatra* per *parvan*) and $\frac{9}{124}$ (approx. $\frac{11}{15} \approx \frac{9}{12}$) per *tithi*, combining $11 \times \text{parvans}$ and $9 \times \text{tithi}$ locates the Sun's current *nakṣatra*.
+In 124 half-months the Sun traverses 135 asterisms. Each half-month therefore contributes one whole asterism plus 11 parts out of 124. Dividing 135 parts by the 15 lunar days in a half-month gives 9 parts per lunar day.
 
 ## 1.68
 
@@ -731,17 +722,17 @@ Dividing the solar *nakṣatra*-parts (*sūryarkṣabhāgān*) by nine and doubl
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this verse converts the Sun's *nakṣatra*-parts into elapsed days within the *nakṣatra* (*dinopabhukti*), matching the Sun's $13\frac{5}{9}$-day transit per *nakṣatra* ($13\frac{5}{9} \times 9 = 122$ ninths, or 11 days + remainder).
+The divisor is printed *nivabhiḥ*, read here as nine. The solar transit lasts thirteen and five ninths days, or 122 ninths of a day. How the final group of eleven days enters the calculation is unclear.
 
 ## 1.69
 
 ### Meaning
 
-A third part of a day, the remainder of the *nakṣatra*, the fractional portion of the day, and the fraction brought from the fourteenth—when the half-*nakṣatra* is exceeded and the next portion is reached, the two (are treated as) upper/last, to be known by nines.
+Take a third part, the remainder of the asterism, the fraction of a day part and the fraction brought from the fourteenth. When more than half the asterism has passed, take the next part. The rule ends with two at the last and a reckoning by nines.
 
 ### Explanation
 
-Parallel to 1.14 in the *Ṛkpāṭha*.
+The ending differs from 1.14 and lacks its separate reference to one. Neither wording gives an unambiguous final operation.
 
 ## 1.70
 
@@ -751,45 +742,37 @@ Three hundred and sixty-six days make a year (*abda*), six seasons, and two *aya
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this foundational verse states the core solar parameters of Lagadha's *yuga*:
-- $1\text{ solar year} = 366\text{ civil days} = 6\text{ seasons} = 2\text{ ayanas} = 12\text{ solar months}$.
-- $1\text{ yuga} = 5\text{ years} = 1,830\text{ civil days} = 30\text{ seasons} = 10\text{ ayanas} = 60\text{ solar months}$.
+The transmitted opening reads *triṃśat*, thirty, followed by sixty-six. The reading “three hundred” is inferred from the cycle of 1,830 days in five years. Each year has six seasons, two half-years and twelve solar months.
 
 ## 1.71
 
 ### Meaning
 
-The risings of *Vāsava* (*Śraviṣṭhā*, i.e., sidereal rotations) in the *yuga* are the day-count plus five (1,835); the Moon's sidereal *nakṣatra*-transits are the day-count diminished by twenty-one (1,809); and of the lunar months, sixty-two (versus sixty-seven sidereal lunar revolutions).
+The risings of the asterism of the Vasus equal the total days plus five. For the seer the count is less by sixty-two, and for the stars by twenty-one.
 
 ### Explanation
 
-This verse records the sidereal counts of the 5-year *yuga*:
-- **1,835** sidereal risings of *Śraviṣṭhā* ($1,830\text{ solar days} + 5\text{ solar revolutions}$).
-- **1,809** Moon-*nakṣatra* transits ($1,830 - 21 = 1,809 = 67 \times 27$), corresponding to 67 sidereal lunar months (`ṛṣer` / `śaśinaḥ` = Moon, and 62 synodic months).
+From 1,830 days the three operations give 1,835, 1,768 and 1,809. The second can be understood as moonrises, one fewer for each of the 62 lunar months. The third equals 67 circuits of 27 asterisms each. The identification of “the seer” with the Moon is inferred from the figures.
 
 ## 1.72
 
 ### Meaning
 
-One hundred and thirty-five is the solar (*pauṣṇa*) *nakṣatra*-count; ten (printed with variant `ekonam`) are the *ayanas* of the year/Sun; the *parvans* are one hundred and twenty-four (`catuṣpādī` = 4 + 120 = 124), and so many (124) are the *kāṣṭhās* of a *kalā*.
+The solar count is one hundred and thirty-five. The courses of the seer are one less. The count of half-months has four quarters, and the *kalās* are likewise reckoned in *kāṣṭhās*.
 
 ### Explanation
 
-Continuing the *yuga* constants in the *Yājuṣa Jyotiṣa*:
-- **135** solar *nakṣatra* transits ($5\text{ years} \times 27\text{ nakṣatras}$).
-- **10 *ayanas*** (printed with variant `ekonam` for `ayanāni daśa` / `arkasya`).
-- **124 *parvans*** ($62\text{ lunar months} \times 2$).
-- **124 *kāṣṭhās*** in one *kalā*.
+Five solar circuits of 27 asterisms give 135. One less gives 134 half-circuits, consistent with 67 lunar circuits if the seer is the Moon. Four quarters of 31 give 124 half-months. The final reference to smaller time units is compressed.
 
 ## 1.73
 
 ### Meaning
 
-In the three-month and *sāvana*-lunar reckoning: sixty civil (*sāvana*) months, sixty-two synodic lunar months, thirty (or thirty-two) *tithi*/day subdivisions for the *sāvana* half, and five solar revolutions marking the cycle of the luminaries.
+For the months of civil days, of the Moon and of the stars, take sixty with one, two and seven added respectively. The closing reckoning mentions thirty-two, half the civil measure, the Sun and the circuit of the stars.
 
 ### Explanation
 
-Parallel to the *yuga* table of 1.71–1.72, this verse contrasts the three kinds of months in the five-year *yuga*: 60 civil (*sāvana*) months of 30 days ($= 1,800$, or 61 civil 30-day blocks = 1,830 days), 62 synodic lunar months (*indu* = 1,860 *tithis*), 67 sidereal months, and 5 solar revolutions.
+The three figures are 61 civil months of 30 days, 62 lunar months between like phases and 67 lunar circuits relative to the stars. The second line is difficult and does not clearly give a further total.
 
 ## 1.74
 
@@ -835,31 +818,31 @@ Parallel to 1.30 in the *Ṛkpāṭha*.
 
 ### Meaning
 
-Ārdrā, Citrā, Viśākhā, Śravaṇa, and Aśvayuj (Aśvinī) are fierce (*ugra*); Maghā, Svāti, Jyeṣṭhā, and Mūla—which belongs to Yama (or *Bharaṇī*, ruled by Yama)—are cruel (*krūra*).
+Ārdrā, Citrā, Viśākhā, Śravaṇa and Aśvayuj are fierce. Maghā, Svāti, Jyeṣṭhā, Mūla and the mansion belonging to Yama are cruel.
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this astrological-ritual classification groups specific *nakṣatras* into *ugra* ("fierce") and *krūra* ("harsh/cruel") categories for electing or avoiding particular ritual or worldly undertakings.
+Yama’s mansion is Bharaṇī, a separate fifth member of the second list. In the sequence of deities in 1.74–1.76, Mūla belongs to Nirṛti.
 
 ## 1.79
 
 ### Meaning
 
-By two less than sixty-two (i.e., the difference of 2 months in 62 lunar months, or 1 part in 62), the solar-lunar count is adjusted so that in the middle and at the end of the *yuga*, two intercalary months (*adhimāsakas*) are inserted.
+The rule makes a deduction of two against a count of sixty-two in comparing the solar and half-month reckonings. The two intercalary months are used in the middle and at the end.
 
 ### Explanation
 
-Unique to the *Yājuṣa Jyotiṣa*, this crucial verse explains intercalation (*adhika-māsa*): because 5 solar years contain 60 solar months while 5 lunar years contain 62 synodic months, two extra lunar months (*adhimāsakas*) are inserted over the 5-year *yuga*—one at the midpoint (after 30 lunar months / 2.5 years) and one at the end (after 60 months / 5 years)—keeping the lunar months aligned with the seasons.
+The cycle has sixty solar months and sixty-two lunar months. Thirty solar months correspond to thirty-one lunar months. Each half of the cycle therefore contains one extra lunar month.
 
 ## 1.80
 
 ### Meaning
 
-A *nāḍikā* should be ten and one-twentieth *kalās*; two *nāḍikās* make one *muhūrta*; and of those *kalās*, a day is six hundred and three (603), with `dvitriṃśat` in the text.
+A *nāḍikā* amounts to ten and a twentieth *kalās*. Two *nāḍikās* belong to a *muhūrta*. The total for a day is six hundred and three *kalās*.
 
 ### Explanation
 
-Parallel to 1.18 in the *Ṛkpāṭha*.
+Thirty *muhūrtas* of two *nāḍikās* give the stated total of 603 *kalās*. The printed *dvitriṃśat*, “thirty-two”, does not fit that calculation. Compare 1.18.
 
 ## 1.81
 
@@ -875,11 +858,11 @@ Parallel to 1.20 in the *Ṛkpāṭha*, preserving the clearer opening clause `s
 
 ### Meaning
 
-Whatever has elapsed in the northern course, and likewise whatever remains of the southern course, that doubled and divided by sixty (or sixty-one), together with twelve, is the measure of the day.
+Take the days elapsed since the northern course began or the days remaining in the southern course. Double the number, divide in relation to sixty and add twelve to find the length of daylight.
 
 ### Explanation
 
-Parallel to 1.24 in the *Ṛkpāṭha*, giving the linear daytime length formula in *muhūrtas*.
+The word *gatam* makes clear that elapsed time is meant. The same difficulty with the divisor occurs in 1.24, where the rate implied by the half-year change is explained.
 
 ## 1.83
 
@@ -895,11 +878,11 @@ Parallel to 1.25 in the *Ṛkpāṭha*.
 
 ### Meaning
 
-Such is the summary of the method; furthermore, one should compute it for the day: multiplying the quantities gone (*gatān*) by the sought quantity (`jñeyarāśi`), one should divide by the known standard quantity (*jñānarāśi*).
+Such is the outline of the method. Carry out the calculation again for the day. Divide the amounts that have elapsed in the quantity sought, taken separately, by the known quantity.
 
 ### Explanation
 
-Parallel to 1.26 in the *Ṛkpāṭha*, stating the Rule of Three (*trairāśika*).
+The corresponding rule in 1.26 explicitly refers to multiplication. Here the text uses *vyastān*, which can mean “taken separately”.
 
 ## 1.85
 
@@ -915,11 +898,11 @@ Parallel to 1.31 in the *Ṛkpāṭha*, numbered `42.0` in the Wikisource text.
 
 ### Meaning
 
-The knower of the Veda who knows the course of the Moon and Sun attains continuity (of lineage/prosperity) in this world and a luminous world hereafter.
+One who knows the Veda and understands the course of Moon and Sun attains the world they traverse and a continuing line in this world, a world and a continuing line in this world.
 
 ### Explanation
 
-Parallel to 1.32 in the *Ṛkpāṭha*, concluding the *Yājuṣa Jyotiṣa* with the traditional closing *abhyāsa* repetition of the final clause.
+The second line has an uncertain spelling of the expression for the course of Moon and Sun. Its last words repeat the promise of a world and continuity of lineage.
 
 ## 1.87
 
@@ -945,11 +928,11 @@ This entry is a residual bibliographic link note from the Wikisource transcripti
 
 ### Meaning
 
-Editorial bibliography noting Sudhākara Dvivedin's commentary on the *Ṛg-Vedāṅga-Jyotiṣa* (*Ṛgvedāṅgajyotiṣaṃ Sudhākarabhāṣyasahitam*) and an index to the *Ātharvaṇa Jyotiṣa* on Sanskrit Wikisource.
+Astronomy as an auxiliary to the Ṛgveda, with Sudhākara’s commentary. Index to the astronomy of the Atharvaveda.
 
 ### Explanation
 
-Like 1.88, this final entry is a bibliographic cross-reference from the Sanskrit Wikisource page pointing to related editions and commentaries, retained for exact verse-by-verse parity with the source JSON.
+These are bibliographic entries. The name of the Atharvaveda work occurs both in the index reference and in its label.
 
 ## Sources
 

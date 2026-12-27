@@ -14,6 +14,8 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 
 ### Upaniṣad word meanings
 
+[Bhāva](../content/articles/bhavopanishat-chapter-01.md), [Nirvāṇa](../content/articles/nirvanopanishat-chapter-01.md) and [Śārīraka](../content/articles/sharirakopanishat-chapter-01.md) have individual meanings for all 65 entries. The notes identify broken words in Bhāva 1.14, 1.19 and 1.36, uncertain names of ritual implements in Nirvāṇa 1.8 and the discrepancy between the announced and listed totals in Śārīraka 1.12–14.
+
 [Ārṣeya](../content/articles/arsheyopanishat-chapter-01.md) and [Bāṣkala Mantra](../content/articles/bashkalamantropanishat-chapter-01.md) have individual meanings for all 39 entries. Check the tool named in Ārṣeya 1.1, the divisions in 1.8–1.9 and the dialogue in Bāṣkala Mantra 1.2–1.11 against another Sanskrit witness.
 
 [Devī](../content/articles/devyupanishat-chapter-01.md), [Sāvitrī](../content/articles/savitryupanishat-chapter-01.md) and [Dakṣiṇāmūrti](../content/articles/dakshinamurtyupanishat-chapter-01.md) have individual meanings for all 103 entries. Check the division of words at Devī 1.35–1.36 against another Sanskrit witness. The position of the negative affects the promise made about worship of an image.
@@ -23,22 +25,27 @@ The Arthashastra and seven Puranas (Bhavishya, Brahmavaivarta, Devi Bhagavata, P
 ### Grammar and prosody
 
 - [Aṣṭādhyāyī](../content/articles/ashtadhyayi-chapter-01.md) Book 1 now gives individual translations of all 351 rules in its four pādas. The reader groups them into entries 1.2–1.5 after the fourteen sound lists in 1.1. [Book 2](../content/articles/ashtadhyayi-chapter-02.md) gives all 268 rules in entries 2.1–2.4. [Book 3](../content/articles/ashtadhyayi-chapter-03.md) gives all 631 rules in entries 3.1–3.4. [Book 4](../content/articles/ashtadhyayi-chapter-04.md) gives all 635 rules in entries 4.1–4.4. [Book 5](../content/articles/ashtadhyayi-chapter-05.md) gives all 555 rules in entries 5.1–5.4. [Book 6](../content/articles/ashtadhyayi-chapter-06.md) gives all 736 rules in entries 6.1–6.4. [Book 7](../content/articles/ashtadhyayi-chapter-07.md) gives all 438 rules in entries 7.1–7.4. [Book 8](../content/articles/ashtadhyayi-chapter-08.md) gives all 369 rules in entries 8.1–8.4. The closing word appears in 8.5. All 34 reader entries now have English translations and individual word meanings. Rules 3.1.13 and 3.1.14 share one source line, as do 8.1.67 and 8.1.68.
-- [Chandas Shastra](../content/articles/chandas-shastra-chapter-01.md) has an English reading for each of its 1,049 entries. The last six summaries have been expanded. The two indexes at 1.258–1.259 retain fragmentary quotations, detached figures and broken words. Check them against the printed columns. Entry 1.128 cites parallel passages in the Aitareya and Śatapatha Brāhmaṇas. Entries 1.870–1.872 and 1.895 record damaged group signs and disagreements with the printed pattern numbers. Individual meanings cover 41 entries. Continue at 1.1.
+- [Chandas Shastra](../content/articles/chandas-shastra-chapter-01.md) has an English reading for each of its 1,049 entries. The last six summaries have been expanded. The two indexes at 1.258–1.259 retain fragmentary quotations, detached figures and broken words. Check them against the printed columns. Entry 1.128 cites parallel passages in the Aitareya and Śatapatha Brāhmaṇas. Entries 1.870–1.872 and 1.895 record damaged group signs and disagreements with the printed pattern numbers. Individual meanings cover 50 entries. The examples in 1.584, 1.588 and 1.609 need checking against a printed copy. Continue at 1.1.
+
+### Astronomy
+
+- [Āryabhaṭīya](../content/articles/aryabhattiyam-chapter-03.md) has word meanings for all 25 verses of the Kālakriyāpāda, chapter 3. Continue at 1.1.
+- [Vedāṅga Jyotiṣa](../content/articles/vedanga-jyotisha-chapter-01.md) has individual meanings for all 88 entries with Sanskrit words. The source link in 1.88 contains no Sanskrit.
 
 ### Epics
 
 **Mahābhārata** · [Sanskrit source in the repository](../content/scriptures/mahabharata.json) · [English translation](../content/articles/mahabharata-chapter-01.md) · [Source and numbering notes](../content/scriptures/README.md#mahabharata)
 
 - [x] Add a reader for all 18 parvas and keep the standalone Bhagavad Gita available.
-- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.110.33. Read [chapters 1–110](/scriptures/mahabharata/1?lang=en) through [Ambā’s garland and Śikhaṇḍin](/scriptures/mahabharata/110?lang=en).
-- [ ] **Resume at 1.111.1.** Chapter 111 contains 9 passages. Check the gaps at 1.84.22 and 1.110.8 and the different family relationships at 1.88.2 and 1.88.18 against a second Sanskrit witness. The notes at 1.98.67–68 and 1.101.40 also flag gaps or differences in the genealogies.
+- [x] Publish the English opening of the Ādi Parva, 1.1.1–1.111.9. Read [chapters 1–111](/scriptures/mahabharata/1?lang=en) through [the death of Vicitravīrya](/scriptures/mahabharata/111?lang=en).
+- [ ] **Resume at 1.112.1.** Chapter 112 contains 27 passages. The last line of 1.111.9 repeats Ambā’s appeal at 1.110.11. Check the gaps at 1.84.22 and 1.110.8 and the different family relationships at 1.88.2 and 1.88.18 against a second Sanskrit witness. The notes at 1.98.67–68 and 1.101.40 also flag gaps or differences in the genealogies.
 - [ ] Continue the original English translation through the remaining chapters of the Ādi Parva and then parvas 2–18. Publish each English batch after review and verification.
 - [ ] Find matching witnesses for the nine missing or duplicated chapters below. Review damaged readings, number changes and verse boundaries throughout. The current 96,304 passages include prose.
 - [ ] Cross-link the corresponding passages of the standalone Gita and the Harivaṃśa supplement after checking the edition boundaries.
 
 | Parva | Chapters included | Unresolved chapter numbers | English available |
 | --- | ---: | --- | --- |
-| 1. Ādi | 260 | — | 1.1.1–1.110.33 |
+| 1. Ādi | 260 | — | 1.1.1–1.111.9 |
 | 2. Sabhā | 103 | — | Pending |
 | 3. Āraṇyaka | 315 | — | Pending |
 | 4. Virāṭa | 78 | — | Pending |
@@ -80,7 +87,7 @@ Of the 45,901 indexed entries in the 30 works under the four Vedas, **18,689 hav
 
 | Work | English available | Next step |
 | --- | --- | --- |
-| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | All 2,265 passages in the 77 sargas of Bālakāṇḍa, 1.1.1–1.77.29, have English translations, notes and word meanings. The [first eighty-three sargas of Ayodhyākāṇḍa](/scriptures/valmiki-ramayana/2?lang=en) add 3,166 passages through 2.83.26, bringing the total to 5,431. The last quarter of 2.12.104 (reader 2.567) and the opening of reader entry 2.2212 need checking against another Sanskrit witness. | **Resume at Ayodhyākāṇḍa 2.84.1**, reader passage 2.3167. The seven kāṇḍas contain 23,592 passages. |
+| [Valmiki Ramayana](../content/articles/valmiki-ramayana-chapter-01.md) · Sanskrit | All 2,265 passages in the 77 sargas of Bālakāṇḍa, 1.1.1–1.77.29, have English translations, notes and word meanings. The [first eighty-four sargas of Ayodhyākāṇḍa](/scriptures/valmiki-ramayana/2?lang=en) add 3,184 passages through 2.84.18, bringing the total to 5,449. The last quarter of 2.12.104 (reader 2.567) and the opening of reader entry 2.2212 need checking against another Sanskrit witness. | **Resume at Ayodhyākāṇḍa 2.85.1**, reader passage 2.3185. The seven kāṇḍas contain 23,592 passages. |
 | [Tulsidas Ramcharitmanas](../content/articles/ramcharitmanas-chapter-01.md) · Awadhi | The English translation covers all 2,247 passages in the seven kāṇḍas of this edition. Read at `/scriptures/ramcharitmanas/1?lang=en` and choose a kāṇḍa. | All 1,522 entries in [Bālakāṇḍa](/scriptures/ramcharitmanas/1?lang=en), [Ayodhyākāṇḍa](/scriptures/ramcharitmanas/2?lang=en) and [Araṇyakāṇḍa](/scriptures/ramcharitmanas/3?lang=en) have individual word meanings. Continue at [Kiṣkindhākāṇḍa 4.1](/scriptures/ramcharitmanas/4?lang=en). |
 
 ## Other completed English translations

@@ -353,37 +353,33 @@ Yāska unpacks RV 1.124.4 (*śundhyu* as sun, bird, and water; *nodhā*; *admasa
 
 ### Meaning
 
-*Suvite* means "in well-gone (*su ite*)," "in well-impelled (*sūte*)," "in good path (*sugate*)," or "in offspring (*prajāyām*)"; as the Vedic passage states: *"suvite mā dhāḥ"* ("place me in well-being").
+*Suvite* means “where things have gone well,” “where they are set in motion” or “on a good course.” Or it may mean “among offspring.” There is also the Vedic saying, “Set me in well-being.”
 
-The verbal root *dayati* has many meanings:
-1. In *"navena pūrvaṃ dayamānāḥ syāma"* ("may we have compassion/take pity on the former through the new"), it denotes pity (*upadayākarmā*).
-2. In *"ya eka id vidayate vasu"* ("who alone distributes wealth," RV 1.84.7), it denotes giving or dividing (*dānakarmā vā vibhāgakarmā vā*).
-3. In *"durvartur bhīmo dayate vanāni"* ("hard to check, terrible, he consumes the forests," RV 10.115.2?), it denotes burning (*dahatikarmā*); *durvartuḥ* means "hard to ward off (*durvāraḥ*)."
-4. In *"vidadvasur dayamāno vi śatrūn"* ("finder of wealth, cutting down foes"), it denotes slaying/injuring (*hiṃsākarmā*).
+The verb *dayati* has many uses. In “May we show compassion for the old by means of the new,” it signifies pity. In “He who alone distributes wealth,” it signifies giving or dividing. In “Terrible, hard to check, he consumes the forests,” it signifies burning. *Durvartuḥ* means “hard to restrain.” In “The finder of wealth, striking his enemies apart,” it signifies injury.
 
 ### Explanation
 
-Yāska glosses *suvite* and demonstrates the polysemy of the Vedic root √*day* across four senses (compassion, distribution, burning, and slaying), leading to RV 1.118.11? (actually RV 1.135? / 8.5?—let's check `3.32`).
+The object of the verb helps settle its sense. Indra distributes wealth in Ṛgveda 1.84.7. Agni burns forests in 6.6.5. Indra strikes down enemies in 3.34.1. The next passage returns to the participle *dayamānaḥ* in a different setting.
 
 ## 3.32
 
 ### Meaning
 
-[RV 1.135? / 7.73?:] "These pressed drops (*indavaḥ*) are ready, O early-comers (*prātaritvanā*); with one accord (*sajoṣasā*) drink them, O Aśvins! For I [call] you for aid and praise; the crow (*vāyasaḥ*) at night/dawn, taking pity (*dayamānaḥ*) / flying, awakened me."
+“Here are the pressed drops. O Aśvins, you who come at dawn, drink them together. I call on you both for help and to sing your praise. A crow took pity on me and woke me in the night.”
 
 ### Explanation
 
-Quoting a verse to the Aśvins containing *dayamānaḥ* (with the bird *vāyasa*) alongside the particle discussion in `3.33`.
+The crow is the subject of *dayamānaḥ*. The preceding account of *dayati* suggests the sense “taking pity.” The verb “call” is supplied in the appeal to the Aśvins.
 
 ## 3.33
 
 ### Meaning
 
-[In the phrase] *dayamānaḥ* [from the verse above]. *Nū cit* is a particle used in the senses of "ancient" and "new" (*purāṇanavayoḥ*), and *nū ca* likewise: *"adyā cin nū cit tad apo nadīnām"* ("today indeed and of old indeed is that work of the rivers," RV 5.45.10?), meaning "both today and formerly that same work of the rivers"; and *"nū ca purā ca sadanaṃ rayīṇām"* ("both now and of old the seat of riches"), meaning "both today and formerly the seat of riches." *Rayiḥ* is a name of wealth, from √*rā* in the sense of giving. (Section 4.17)
+“Taking pity,” it says. The particle *nū cit* applies to both old and new, as does *nū ca*. “Today indeed, of old indeed, that work of the rivers.” The work of the rivers is the same today as it was of old. “Now and of old the seat of riches.” Today and formerly the seat of riches. *Rayi* is a name for wealth, from the verb *rā* in the sense of giving. (Section 4.17)
 
 ### Explanation
 
-Yāska explains the temporal particle *nū cit* / *nū ca* ("now and of old") and derives *rayi* ("wealth") from √*rā*.
+The opening word repeats the participle from the verse about the crow. The two examples of time expressions come from Ṛgveda 6.30.3, where Indra cuts a path for the rivers, and 1.96.7, where Agni is the seat of riches.
 
 ## 3.34
 

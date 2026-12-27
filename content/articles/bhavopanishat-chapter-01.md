@@ -40,7 +40,7 @@ This opening *Śāntipāṭha* (peace invocation), drawn from the *Ṛgveda* (1.
 
 ### Meaning
 
-May Indra of vast renown grant us well-being; may all-knowing Pūṣan grant us well-being; may Tārkṣya of unharmed felly grant us well-being; may Bṛhaspati bestow well-being upon us.
+May Indra of great renown grant us well-being. May all-knowing Pūṣan grant us well-being. May Tārkṣya, whose wheel rim is intact, grant us well-being. May Bṛhaspati grant us well-being.
 
 ### Explanation
 
@@ -154,7 +154,7 @@ Desire, anger, greed, delusion, pride, envy, merit, and demerit constitute the e
 
 ### Explanation
 
-Aphorism 12 maps the middle line of the *Bhūpura*—the eight Mother Goddesses (*Aṣṭamātṛkās*: Brāhmī, Māheśvarī, Kaumārī, Vaiṣṇavī, Vārāhī, Māhendrī, Cāmuṇḍā, and Mahālakṣmī)—onto the six internal enemies (*ṣaḍripu*) plus *puṇya* and *pāpa*, showing that the psychological passions and moral dualities themselves are modes of Śakti.
+The first six terms name passions, followed by merit and demerit. The text sees all eight as forms of divine power. A stroke in the source divides *mātsarya*, “envy,” between *mātsa* and *rya*.
 
 ## 1.15
 
@@ -204,7 +204,7 @@ Prāṇa, Apāna, Vyāna, Udāna, Samāna, Nāga, Kūrma, Kṛkara, Devadatta, a
 
 ### Explanation
 
-Aphorism 17 maps the fifth *cakra* (*Sarvārthasādhaka*, the outer ten triangles) onto the five major and five minor *prāṇas* governing physiological respiration, circulation, digestion, and reflexes.
+The ten winds correspond to the ten spokes of the outer ring. The first five names run from Prāṇa to Samāna, the next five from Nāga to Dhanañjaya. A stroke in the middle of *Kūrma* divides the seventh name in the Sanskrit.
 
 ## 1.20
 
@@ -370,11 +370,11 @@ Aphorism 37 links the realization of the *Bhāvanopaniṣat* with mastery of the
 
 ### Meaning
 
-Such is the Upanishad. Om. O gods, may we hear with our ears what is auspicious; O worshipful ones, may we see with our eyes what is auspicious. Praising you with steady limbs and bodies, may we enjoy the lifespan allotted by the gods. May Indra of vast renown grant us well-being; may all-knowing Pūṣan grant us well-being; may Tārkṣya of unharmed felly grant us well-being; may Bṛhaspati bestow well-being upon us. Om. Peace, peace, peace.
+Such is the Upanishad. Om. O gods, may we hear with our ears what is auspicious; O worshipful ones, may we see with our eyes what is auspicious. Praising you with steady limbs and bodies, may we enjoy the lifespan allotted by the gods. May Indra of great renown grant us well-being. May all-knowing Pūṣan grant us well-being. May Tārkṣya, whose wheel rim is intact, grant us well-being. May Bṛhaspati grant us well-being. Om. Peace, peace, peace.
 
 ### Explanation
 
-The closing formula *ity upaniṣat* marks the completion of the revelation, followed by the full Rigvedic-Atharvavedic *Śāntipāṭha* repeated as a bookend to the opening chant.
+The opening prayer in 1.2–4 returns after the closing words “Thus the Upaniṣad.” The word *tuṣṭuvāṃsaḥ*, “praising,” is broken across three fragments here. The earlier prayer supplies the continuous reading.
 
 ## 1.37
 

@@ -53,11 +53,33 @@ Those indeed are the priests, and he is the sacrificer: divine priests are of on
 
 ### Meaning
 
-"Agni is my Hotṛ—let him grant me a sacrificial ground! O Hotṛ, grant me a sacrificial ground!" aloud. "Āditya is my Adhvaryu—let him grant me a sacrificial ground! O Adhvaryu, grant me a sacrificial ground!" aloud. "Candramas is my Brahmā—let him grant me a sacrificial ground! O Brahmā, grant me a sacrificial ground!" aloud. "Parjanya is my Udgātṛ—let him grant me a sacrificial ground! O Udgātṛ, grant me a sacrificial ground!" aloud. "Ākāśa is my Sadasya—let him grant me a sacrificial ground! O Sadasya, grant me a sacrificial ground!" aloud. "The Waters are my Hotrāśaṃsins—let them grant me a sacrificial ground! O Hotrāśaṃsins, grant me a sacrificial ground!" aloud. "The Rays are my Camasādhvaryus—let them grant me a sacrificial ground! O Camasādhvaryus, grant me a sacrificial ground!" aloud. (9) Verily, those deities grant him the sacrificial ground through the very voices of the priests; on what is thus granted, he sacrifices. (10) [A good sacrificial ground is] what is elevated on the earth, free of saline soil (*anūṣara*), where herbs are abundant, and where waters flow toward the *cātvāla* pit. (11) To the east of it one should not leave over more than the measure of a sacrificial ground, up to a yoke-pin's throw (*śamyāprāsa*). (12) Inferior men become superior to him for whom they leave excess space in this manner. (13) One may leave space at pleasure to the south; sacrificial gifts (*dakṣiṇās*) become prone to come to him. (14) One may leave space at pleasure to the west; inferior men become superior to him [wait: as in the rule of orientation—or it is permitted/guarded]. (15)
+(9) “Agni is my Hotṛ. May he give me a place to sacrifice.” Then aloud, “Hotṛ, give me a place to sacrifice.”
+
+“Āditya is my Adhvaryu. May he give me a place to sacrifice.” Then aloud, “Adhvaryu, give me a place to sacrifice.”
+
+“The moon is my Brahman priest. May he give me a place to sacrifice.” Then aloud, “Brahman priest, give me a place to sacrifice.”
+
+“Parjanya is my Udgātṛ. May he give me a place to sacrifice.” Then aloud, “Udgātṛ, give me a place to sacrifice.”
+
+“Space is my Sadasya. May he give me a place to sacrifice.” Then aloud, “Sadasya, give me a place to sacrifice.”
+
+“The waters are my assisting reciters. May they give me a place to sacrifice.” Then aloud, “Assisting reciters, give me a place to sacrifice.”
+
+“The rays are my cup priests. May they give me a place to sacrifice.” Then aloud, “Cup priests, give me a place to sacrifice.”
+
+(10) These very deities give him the sacrificial ground through the voices of the officiants. He sacrifices on the ground they have given him.
+
+(11) Choose high ground free of salt, where plants are plentiful and the waters run towards the cātvāla pit.
+
+(12) To the east he should leave no more than the measure of a sacrificial ground, as far as one can throw a yoke pin. (13) If they leave him an excess there, men of lower standing rise above him.
+
+(14) He may leave as much as he likes to the south. Sacrificial fees readily come his way.
+
+(15) He may leave as much as he likes to the west. Men of lower standing rise above him.
 
 ### Explanation
 
-Just as in the *upahava* formulas of Chapter 2, the sacrificer asks the cosmic deities silently and the human priests aloud for permission to occupy the *devayajana*. The text then lays down topographic criteria for the ritual terrain—high, fertile, non-alkaline ground sloping near water—and spatial rules for buffer margins around the enclosure. Note that in sentence 15 (`kāmaṃ paścād avarapuruṣā hāsmācchreyāṃso bhavanti`), the Sanskrit reads literally "at pleasure to the west; inferior men become superior to him," echoing the warning of sentence 13 (either cautioning against excessive western space or preserving a textual repetition before the northern permission in `3.5`).
+Each appeal names a divine officiant and then addresses the corresponding human priest aloud. The seven pairings in the preceding section clarify the damaged opening words about Agni. The western rule permits a margin of any size, then repeats the consequence given for excess space in the east. The expression for men of lower standing can also mean men of a later generation.
 
 ## 3.5
 

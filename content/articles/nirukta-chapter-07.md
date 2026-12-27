@@ -340,11 +340,11 @@ Introducing the eleventh *Āprī* deity, *Vanaspati*.
 
 ### Meaning
 
-[RV 10.110.10b/11? (actually RV 10.110.10 is Tvaṣṭṛ, RV 10.110.10b/11 in other Āprīs; specifically RV 10.70.10 or 10.110.10? Wait: VS 29.35 / RV 10.70.10 / RV 2.3.10!):] "Release (*upāva sṛja*) by yourself (*tmanyā*), anointing (*samañjan*) the food of the gods (*devānāṃ pāthaḥ*) in due season (*ṛtuthā*), the oblations; let Vanaspati, the slaughterer (*śamitā*), and god Agni sweeten the offering with honey and ghee!"
+Release yourself of your own accord, anointing the gods’ food, the offerings, each in its season. May Vanaspati, the slaughterer and the god Agni make the offering savoury with honey and ghee.
 
 ### Explanation
 
-Quoting the *Āprī* *Vanaspati* verse (`upāva sṛja tmanyā...`), where *Vanaspati*, *Śamitṛ*, and *Agni* appear together.
+This Āprī verse occurs in Ṛgveda 10.110.10 and Vājasaneyi Saṃhitā 29.35. Yāska’s gloss in the next passage takes the opening as a call to release oneself. He counts three agents in the second line. The *śamitṛ* is the officiant who kills the sacrificial animal.
 
 ## 7.31
 

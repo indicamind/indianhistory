@@ -731,11 +731,11 @@ O Rāma, bestower of my desired boons, giver of the fruit of a son’s birth; gr
 
 ### Meaning
 
-O Rāma, Rāghava, Lord of Sītā, elder brother of Lakṣmaṇa, grant me fortunate progeny of a son, O son of Daśaratha, Lord of Śrī (63).
+O Rāma, descendant of Raghu, lord of Sītā, younger brother of Lakṣmaṇa, grant me a line of fortunate sons, O son of Daśaratha, lord of Śrī. (63)
 
 ### Explanation
 
-Note that `lakṣmaṇānuja` literally means "younger brother of Lakṣmaṇa" in Sanskrit morphology, though in devotional recensions of this *stotra* it either functions as a scribal variant for `lakṣmaṇāgraja` ("elder brother of Lakṣmaṇa", as in `4.67`) or reflects metric adaptation; the translation renders the literal compound or standard sense clearly while noting the transmitted form `lakṣmaṇānuja` here. Wait: let's be precise—in `4.72`, `lakṣmaṇānuja` literally means "younger brother of Lakṣmaṇa" (a textual variant in this edition for *lakṣmaṇāgraja*), whereas `4.67` has *lakṣmaṇāgraja*. Let's translate it literally ("O younger brother of Lakṣmaṇa"—noting the textual variant for *lakṣmaṇāgraja*) so we stay completely faithful to the exact Sanskrit text!
+This verse addresses Rāma as *lakṣmaṇānuja*, “younger brother of Lakṣmaṇa.” Verse 58 of the same hymn, entry 4.67, has *lakṣmaṇāgraja*, “elder brother of Lakṣmaṇa.” The two addresses reverse the brothers’ birth order. The wording here follows verse 63 as it stands.
 
 ## 4.73
 

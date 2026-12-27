@@ -392,15 +392,11 @@ From *RV* 1.162.13, naming the kitchen utensils used in preparing the *Aśvamedh
 
 ### Meaning
 
-25.37. His pacing, his sitting down, his rolling over, and the hobble (*paḍvīśa*) of the racer, and what he drank and what fodder he ate—let all those things of yours be even among the gods!
+25.37. May the fire with its smell of smoke never make you sizzle. May the gleaming, ravenous cauldron never close over you. The gods receive that horse, offered in sacrifice, tasted, acclaimed and presented with the cry of *vaṣaṭ*.
 
 ### Explanation
 
-Wait—note that in the Wikisource text, `25.37` (`मा त्वाग्निर् ध्वनयीद्`) and `25.38` (`निक्रमणं निषदनं`) appear in the order `25.37` = *RV* 1.162.15 and `25.38` = *RV* 1.162.14, Wait: let's check our read of `25.37`!
-In line 42 of `steps/39/output.txt`:
-`[25.38] २५.३७ | मा त्वाग्निर् ध्वनयीद् धूमगन्धिर् मोखा भ्राजन्त्य् अभि विक्त जघ्रिः । | इष्टं वीतम् अभिगूर्तं वषट्कृतं तं देवासः प्रति गृभ्णन्त्यश्वम् ॥`
-That IS `२५.३७`! Let's make sure the Meaning under `## 25.38` matches `२५.३७` (`मा त्वाग्निर्...`) and under `## 25.39` matches `२५.३८` (`निक्रमणं निषदनं...`)! Good catch! Let's write `25.38` carefully:
-25.37. Let not the smoke-scented fire make you crackle/sputter, nor the gleaming cauldron crack and break! Sacrificed, partaken of, applauded, consecrated with *vaṣaṭ*—that horse the gods accept!
+The first line addresses the horse directly as the fire and cooking pot threaten it. The precise action of the pot is uncertain. The second line describes the gods receiving the offering. This stanza corresponds to Ṛgveda 1.162.15. The stanza on the horse’s movements follows it here.
 
 ## 25.39
 

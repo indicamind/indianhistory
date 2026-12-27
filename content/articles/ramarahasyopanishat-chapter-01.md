@@ -671,11 +671,11 @@ Accordingly, the *dhyāna* shifts from the peaceful court to Rāma armed with bo
 
 ### Meaning
 
-Prefixed by Tāra (*oṃ*), Māyā (*hrīṃ*), Ramā (*śrīṃ*), Anaṅga (*klīṃ*), Vāk (*aiṃ*), and its own seed (*rāṃ*), it becomes sixfold—this ten-syllable king of mantras, composed of eleven (*rudra*) syllables (wait: *daśārṇo* / *rudra*-syllable with the prefixed seed making eleven) (v. 50).
+With Tāra, Māyā, Ramā, Anaṅga, Speech or its own seed, this ten-syllable king of mantras takes six forms. Each is a mantra of eleven syllables. (50)
 
 ### Explanation
 
-Prefixing the six *bījas* to the ten-syllable mantra produces six eleven-syllable (*rudra* = 11) expanded forms, retaining the same ritual framework.
+Each form adds one seed syllable to the ten described in 1.64. The six alternatives are *oṃ*, *hrīṃ*, *śrīṃ*, *klīṃ*, *aiṃ* and *rāṃ*. The word *rudra* gives the number eleven by reference to the eleven Rudras.
 
 ## 1.67
 
@@ -1061,11 +1061,11 @@ Replacing *oṃ* with *hrīṃ*, *śrīṃ*, or *klīṃ* adapts the Rāma Gāya
 
 ### Meaning
 
-With five, three, six, three, four, and four syllables (wait: five, three, six, three, four, four = 25, or with *bīja* 24+1), one should arrange the limb-consecration (*aṅganyāsa*) (v. 89).
+One should place the mantra on the limbs in groups of five, three, six, three, four and four syllables. (89)
 
 ### Explanation
 
-The twenty-four syllables of the Gāyatrī (plus seed) are partitioned across the six bodily limbs (*hṛdaya*, *śiras*, *śikhā*, *kavaca*, *netra*, *astra*).
+The six groups can be read directly in the words given in 1.102–103. They are *dāśarathāya* (5), *vidmahe* (3), *sītāvallabhāya* (6), *dhīmahi* (3), *tan no rāmaḥ* (4) and *pracodayāt* (4). These total twenty-five syllables even before a prefixed seed. The final four is repeated in the instrumental form *caturvarṇaiḥ*.
 
 ## 1.106
 

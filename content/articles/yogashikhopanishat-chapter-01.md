@@ -662,11 +662,11 @@ Incomplete instruction (*khaṇḍajñāna*) in breath and energy practices risk
 
 ### Meaning
 
-"Whoever out of delusion desires the yoga of yogis without conquering the breath (*pavana*) seeks to cross the ocean by climbing onto an unbaked clay pot."
+Whoever in his delusion seeks the yoga of the yogins without mastering the breath wishes to cross the ocean astride an unfired earthen pot.
 
 ### Explanation
 
-Wait—note the reading *yo jitvā pavanaṃ mohāt* ("whoever having conquered/not conquered..."—in parallel *Yogavāsiṣṭha*/*Yogashikha* passages this is often *ajitvā pavanaṃ*, "without conquering the breath," though the Wikisource reading prints *yo jitvā*, likely through *elision* of *a-* after *yo*: *yo 'jitvā*). Translated faithfully in context, attempting higher yoga without mastering breath control is like sailing the sea in an unbaked earthen pot (*apakva kumbha*), which dissolves in water.
+An unfired pot falls apart in water. This comparison and the warning against incomplete knowledge in the preceding verse suggest reading *yo ’jitvā*, “whoever without mastering.” The source prints *yo jitvā*, which taken literally means “whoever, having mastered.” The initial *a* of *ajitvā* can disappear after *yo* in connected speech.
 
 ## 1.66
 

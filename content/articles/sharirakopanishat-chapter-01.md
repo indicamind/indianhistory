@@ -69,7 +69,7 @@ Speech, hands, feet, the excretory organ, and the generative organ are called th
 
 Mind (*manas*), intellect (*buddhi*), ego-sense (*ahaṅkāra*), and mind-stuff/memory (*citta*) constitute the fourfold internal organ (*antaḥkaraṇa-catuṣṭaya*). Their objects/natures in sequence are volition and doubt (*saṅkalpa-vikalpa*), determination (*adhyavasāya*), self-appropriation (*abhimāna*), and retention/comprehension (*avadhāraṇā*). The seat of *manas* is the base of the throat; of *buddhi*, the face; of *ahaṅkāra*, the heart; and of *citta*, the navel.
 
-Bone, skin, tubular vessels (*nāḍīs*), hair, and flesh are the portions of earth. Urine, phlegm, blood, semen, and sweat are the portions of water. Hunger, thirst, lethargy, delusion, and sexual union belong to fire. Moving about, stretching/turning, gross bodily action, and opening and closing of the eyes and the like belong to air. Desire, anger, greed, delusion, and fear belong to ether.
+Bone, skin, tubular vessels (*nāḍīs*), hair, and flesh are the portions of earth. Urine, phlegm, blood, semen, and sweat are the portions of water. Hunger, thirst, lethargy, delusion, and sexual union belong to fire. Moving about, scratching, opening and closing the physical eye and similar actions belong to air. Desire, anger, greed, delusion, and fear belong to ether.
 
 Sound, touch, form, taste, and smell are the qualities of earth. Sound, touch, form, and taste are the qualities of water. Sound, touch, and form are the qualities of fire. Sound and touch are the two qualities of air. Sound alone is the quality of ether.
 
@@ -77,7 +77,9 @@ The three *guṇas* (qualities) are characterized as *sāttvika* (luminous/harmo
 
 ### Explanation
 
-This foundational prose section presents a systematic psycho-physical anatomy of the embodied organism (*śarīra*). After defining the five elements by their tactile qualities and pairing them with the five sensory and five motor faculties, it adopts the standard Vedāntic fourfold *antaḥkaraṇa* (*manas*, *buddhi*, *ahaṅkāra*, *citta*), assigning each both a cognitive function and a somatic locus. It then classifies twenty-five bodily substances and impulses under the five elements (*pañcīkṛta* physiology), follows the classic Sāṃkhya-Vaiśeṣika cumulative distribution of sensory qualities (from five in earth down to one in ether), and introduces the three *guṇas* elaborated in the next four verses. (Minor Wikisource encoding typos such as *suṣiaraṃ* for *suṣiram* and *cittamatyantaḥ* for *cittam ity antaḥ* are rendered according to the standard text.)
+This foundational prose section relates the five elements to the senses, the organs of action and the body. Each of the four inner faculties has a function and a bodily seat. The list of sensory qualities decreases from five in earth to sound alone in ether. The final three qualities introduce the temperaments described in the next four verses.
+
+Two damaged spellings are read as *suṣiram*, “hollow,” and *cittam ity antaḥ*, where the fourth faculty completes the list. The compound describing air is less clear. Here *vilekhana* is taken as scratching and *sthūla* as qualifying the physical eye.
 
 ## 1.6
 
@@ -113,31 +115,31 @@ Completing the fourteen-item catalog begun in 1.6, the stanza characterizes *sat
 
 ### Meaning
 
-Sleep, sloth, delusion, attachment, sexual indulgence, and theft—these qualities are declared by expounders of Brahman (*brahmavādins*) to belong to the *tāmasa* person.
+Those who expound Brahman name sleep, sloth, delusion, attachment, sexual intercourse and theft as traits of the *tāmasa* person.
 
 ### Explanation
 
-*Tamas* manifests psychologically as torpor (*nidrā*, *ālasya*), cognitive confusion (*moha*), compulsive craving, and unethical appropriation (*caurya*).
+*Tamas* includes the inertia of sleep and sloth as well as the actions listed here. The word *maithuna* denotes sexual intercourse. The verse gives no further qualification.
 
 ## 1.10
 
 ### Meaning
 
-Above is *sāttvika*; in the middle is *rājasa*; below is *tāmasa*. Knowledge of truth (*satyajñāna*) is *sāttvika*; knowledge of [worldly/ritual] duty (*dharmajñāna*) is *rājasa*; blinded by darkness (*timirāndha*) is *tāmasa*.
+The person of *sattva* is above, the person of *rajas* in the middle and the person of *tamas* below. Knowledge of truth belongs to *sattva*, knowledge of duty to *rajas* and blindness in the dark to *tamas*.
 
-There are four states: waking (*jāgrat*), dreaming (*svapna*), deep sleep (*suṣupti*), and the fourth (*turīya*). Waking is endowed with the fourteen instruments—the [five] organs of knowledge, [five] organs of action, and the fourfold internal organ. Dreaming is joined solely with the fourfold internal organ. Deep sleep has *citta* alone as its single instrument. *Turīya* is accompanied by the pure individual soul (*kevala-jīva*) alone.
+The four states are waking (*jāgrat*), dreaming (*svapna*), deep sleep (*suṣupti*) and the fourth (*turīya*). Waking has fourteen instruments, comprising the five organs of perception, the five organs of action and the four inner faculties. Dreaming has only the four inner faculties. In deep sleep *citta* alone serves as an instrument. The fourth state is joined with the individual soul alone.
 
-Between the individual soul and the Supreme Self (*jīva-paramātmanoḥ*)—standing as the opened (*unmīlita*), closed (*nimīlita*), and intermediate (*madhyastha*)—the individual soul is known as the knower of the field (*kṣetrajña*).
+Of the individual soul and the supreme Self, standing between opening and closing, the individual self is known as the knower of the field (*kṣetrajña*).
 
 ### Explanation
 
-This dense prose passage links the three *guṇas* to hierarchical planes (echoing *Bhagavad Gītā* 14.18) and modes of cognition, then maps the *Māṇḍūkya*-style four states of consciousness by how many instruments (*karaṇas*) operate in each: fourteen in waking, four mental faculties in dreaming, residual *citta* alone in deep sleep, and unmediated awareness in *turīya*. The closing line identifies the embodied soul between manifestation (*unmīlita*) and withdrawal (*nimīlita*) as the *kṣetrajña* ("knower of the bodily field," cf. *Bhagavad Gītā* 13.1–2).
+The text distinguishes the four states by the instruments active in each. Fourteen operate in waking. Only the four inner faculties remain in dreaming, and only *citta* in deep sleep. In the fourth state the text names the individual soul alone. The closing compound places “standing between” next to “opened” and “closed.” Its exact relation to the two selves is uncertain. The passage explicitly names the individual self as the knower of the field.
 
 ## 1.11
 
 ### Meaning
 
-With the five organs of cognition (*buddhi-indriyas*), five organs of action (*karmendriyas*), five vital breaths (*prāṇas*), *manas*, and *buddhi* (*dhiyā*)—this body consisting of seventeen components is called the subtle body (*sūkṣma / liṅga śarīra*).
+The five organs of perception, the five organs of action, the five vital breaths, mind and intellect make up the seventeen parts of the subtle body. This body is called the *liṅga*.
 
 ### Explanation
 
@@ -151,13 +153,13 @@ Mind (*manas*), intellect (*buddhi*), ego-sense (*ahaṅkāra*), ether (*kha*), 
 
 ### Explanation
 
-Opening a three-verse Sāṃkhya summary (*tattvagrāma*), this stanza echoes *Bhagavad Gītā* 7.4 almost word for word in naming the eightfold *prakṛti*, before counting the sixteen evolutes (*vikāras*) in 1.13–1.14.
+The three inner faculties and the five elements make up the eight productive principles. The same eight appear in a different order in Bhagavad Gītā 7.4. The count of sixteen modifications needs to be read alongside the enumeration that follows.
 
 ## 1.13
 
 ### Meaning
 
-The ear, skin, two eyes, tongue, and nose indeed as the fifth; the anus, generative organ, two hands, two feet, and speech reckoned as the tenth—
+First come the ear, skin, eye and tongue, with the nose as the fifth. Then come the anus, the generative organ, the two hands and the two feet. Speech is reckoned as the tenth.
 
 ### Explanation
 
@@ -171,7 +173,7 @@ Sound, touch, form, taste, and likewise smell—these twenty-three principles ar
 
 ### Explanation
 
-Adding the five subtle/sensory objects (8 + 10 + 5 = 23, with *manas* counted in 1.12's eightfold list rather than twice, or matching the standard 24-tattva tally by grouping *Avyakta* as the twenty-fourth), the text places *Puruṣa* (pure consciousness) as the twenty-fifth transcendent principle beyond *Pradhāna*.
+The eight principles of 1.12, the ten organs of 1.13 and the five sense objects listed here give the stated total of twenty-three. Although 1.12 announces sixteen modifications, the organs and sense objects together account for fifteen. The text then names unmanifest *Pradhāna* as the twenty-fourth and places *Puruṣa* beyond it.
 
 ## 1.15
 

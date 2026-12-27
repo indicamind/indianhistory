@@ -611,15 +611,15 @@ Quoting RV 7.39.2 (Vasiṣṭha's hymn to the Viśvedevas) to test Taiṭīki's 
 
 ### Meaning
 
-"The easy-to-tread sacred grass is spread for them; the two protectors or guardians of all move in the *bīriṭa* (midspace)—*bhī* (fear) or *bhās* (light) + *tati* (expanse). Or rather it is in the sense of a simile: like two kings, lords of all, in a *bīriṭa*, i.e., a throng (*gaṇe*) of men. At the dispersal (*vivāse*) of night, at the first invocation, Vāyu with his *niyuts* and Pūṣan [come] for well-being (*svastyayanāya*)." *Niyutvān* means his horses are *niyutaḥ*; *niyutaḥ* comes from restraining (*niyamana*) or yoking (*niyojana*).
+“Their sacred grass, easy to approach, is spread out. The two come here as protectors or guardians of all.” The *bīriṭa* is the space between earth and heaven, an expanse of fear or of light. Or the words may express a comparison. The two are like kings, lords of all, moving in a *bīriṭa*, a gathering of men. “As night passes, at the first invocation, Vāyu comes with his team, and Pūṣan too, to bring good fortune.” Vāyu is *niyutvān* because his horses are the *niyuts*. Their name comes from holding them in check or from yoking them.
 
-Śākapūṇi says *acchābher āptum* ("to obtain/reach toward") [Wait: *acchā* means *abhi*/*āptum*]. *Parīṃ sīm* has already been explained; *enam*, *enām* are explained by *asyāḥ*, *asya*.
+Śākapūṇi connects *acchā* with *abhi*, “towards,” in the sense of reaching. *Parīm* and *sīm* have been explained. The explanation of *asyāḥ* and *asya*, “of her” and “of him,” also accounts for *enam* and *enām*, “him” and “her.”
 
-*Sṛṇiḥ* is a goad/hook (*aṅkuśaḥ*), from moving (*saraṇāt*); *aṅkuśaḥ* comes from √*añc* ("to bend"), being curved (*ākuñcita*). Thus the Vedic citation [RV 10.101.12 / 4.20.5?]: *"nedīya it sṛṇyaḥ pakvam eyāt"* ("closer may the ripe [grain] come to the sickle/hook"), meaning "closest to the hook may the ripe plant come!" (Section 5.28)
+A *sṛṇi* is a hook, an *aṅkuśa*. Its name comes from the motion of drawing it along. *Aṅkuśa* comes from the verb *añc*, “to bend,” or from its being curved. A Vedic text too says, “May what is ripe come closer still to the hook.” Let it come as close as possible to the hook. Let the ripe plant come. Let it come. (Section 5.28)
 
 ### Explanation
 
-Yāska supplements Taiṭīki's "midspace" reading of *bīriṭa* with a social reading ("throng/assembly of men" where two kings ride), explains *niyutvat*, *acchā* (citing Śākapūṇi), and *sṛṇi* ("sickle/goad").
+Yāska offers two settings for the pair in Ṛgveda 7.39.2. They can cross the expanse of the sky, or they can be compared to two kings among their people. The final quotation comes from Ṛgveda 10.101.3, where the preceding lines tell people to yoke the ploughs and sow the seed. That setting makes the hook a harvesting tool.
 
 ## 4.50
 

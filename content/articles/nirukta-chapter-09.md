@@ -711,13 +711,13 @@ Quoting RV 3.55.19 (with its famous refrain *mahad devānām asuratvam ekam*).
 
 ### Meaning
 
-"God Tvaṣṭṛ, the impeller, all-formed, nourishes creatures by bestowing moisture/sap (*rasānupradānena*), and generates these manifoldly; all these beings/waters (*udakāni*) are his; and great is that single *asuratva* of the gods for him"—meaning either "wisdom (*prajñāvattvam*)" or "breath/vitality (*anavattvam*)"—or *asu* is a name of wisdom (*prajñānāma*), because it casts away evils (*asyaty anarthān*), and thoughts are cast/placed (*astāḥ*) in it; *asuratvam* has its initial vowel dropped (Wait: or *asuratva* = *āsura-tva* / shortened initial *ā*, *ādiluptam*).
+The god Tvaṣṭṛ, the impeller who takes every form, nourishes creatures by giving them sap. He brings them forth in many ways. All these beings, these waters, are his. Great for him is the one *asuratva* of the gods. This may mean possession of wisdom or possession of breath. Or *asu* is a name for wisdom. It casts away what is harmful, and the objects of thought are lodged in it. In *asuratva* the beginning has been dropped.
 
-*Vātaḥ* ("Wind," *Nighaṇṭu* 5.4) comes from √*vā* ("to blow," *vāti*). To him belongs this verse: (Section 10.34)
+The name Vāta comes from *vāti*, “he blows.” The following verse concerns him. (Section 10.34)
 
 ### Explanation
 
-Yāska glosses RV 3.55.19 (interpreting *asuratva* positively as divine wisdom/vitality) and introduces *Vāta* (RV 10.186.1).
+Yāska explains the refrain of Ṛgveda 3.55.19 through wisdom and vital breath. His explanation of wisdom plays on two uses of “cast.” Wisdom casts away harm, and things known are cast into it. The text mentions an initial omission in *asuratva* without specifying what has been omitted.
 
 ## 9.65
 

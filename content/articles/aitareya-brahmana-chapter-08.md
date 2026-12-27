@@ -203,17 +203,35 @@ Khaṇḍa 8.6 sets the tiger skin upon the throne (tiger = royal *kṣatra* amo
 
 ### Meaning
 
-*Topical rubrics:* Rule of the manner of consecration; rule etc. of the three Ṛc verses, the one Yajus formula, and the three Vyāhṛtis; rule of the oblation forming a limb of the consecration.
+*The manner of consecration, the use of three verses, one sacrificial formula and three sacred utterances, and the offering that forms part of the consecration.*
 
-Then, interposing an *udumbara* branch, he sprinkles/consecrates him:
-"These waters are most auspicious, these are medicine for all; these are strengtheners of the kingdom, these are upholders of the kingdom, immortal!
-With which Prajāpati consecrated Indra, King Soma, Varuṇa, Yama, and Manu—with those waters I consecrate you here!
-Of kings do you become supreme king (*adhirāja*) here; great among the great, universal ruler (*samrāj*) of human peoples—the divine mother bore you, the auspicious mother bore you!
-On the impulse of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, with the brilliance of Agni, with the splendor of Sūrya, with the sense-power of Indra, I consecrate you for strength, for fortune, for fame, for food-eating—*Bhūḥ*!" [Wait:] *Bhūḥ* for one whom he wishes to eat food directly himself; *Bhūḥ Bhuvaḥ* for one whom he wishes for two generations; *Bhūḥ Bhuvaḥ Svaḥ* for one whom he wishes for three generations or without rival (*apratimam*). Regarding this some say: "All-attaining indeed are these Vyāhṛtis; by what is less than all (*atisarveṇa*) [or: by giving up the whole], a deed is done for another." He should consecrate him with this: "On the impulse of god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, with the brilliance of Agni, with the splendor of Sūrya, with the sense-power of Indra, I consecrate you for strength, for fortune, for fame, for food-eating!" Yet again they censure that: "Because he has been consecrated with an incomplete speech, he is liable to die before his full lifespan," Satyakāma Jābāla used to say of one whom they do not consecrate with these Vyāhṛtis; "he is capable of attaining his whole lifespan, he conquers all by victory," Uddālaka Āruṇi used to say of one whom they consecrate with these Vyāhṛtis; he should consecrate him with this itself: "On the impulse of god Savitṛ... I consecrate you for strength, for fortune, for fame, for food-eating—*Bhūḥ Bhuvaḥ Svaḥ*!" Now these indeed pass away from a Kṣatriya who sacrifices: *brahma* and *kṣatra*, vigor and food-eating, the sap of waters and plants, priestly luster (*brahmavarcasa*), refreshment, nourishment, procreation, the form of *kṣatra*, and the sap of food and plants, *kṣatra*, firm support. In that he offers those two oblations beforehand, he thereby places *brahma* and *kṣatra* in him. (Khaṇḍa 8.7; Adhyāya 37.3; Section 264 [printed `164`])
+8.7. He places a branch of the udumbara fig between them and sprinkles the king with water.
+
+“These waters bring the greatest good. These waters heal all things. These waters make the realm grow. These immortal waters uphold the realm.
+
+“With the waters with which Prajāpati consecrated Indra, King Soma, Varuṇa, Yama and Manu, I consecrate you. Become here the king above all kings.
+
+“Great among the great, sovereign over the peoples, the divine mother bore you. The gracious mother bore you.
+
+“At the prompting of the god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, with Agni’s brilliance, Sūrya’s radiance and Indra’s might, I consecrate you for strength, prosperity, fame and the enjoyment of food. Bhūḥ!”
+
+He says *bhūḥ* if he wishes this man himself to enjoy food. If he wishes it for two generations, he says *bhūḥ, bhuvaḥ*. If he wishes it for three generations or wishes the king to be without equal, he says *bhūḥ, bhuvaḥ, svaḥ*.
+
+Some say, “These sacred utterances attain the whole. Whatever he does beyond the whole is done for another.” On this view he should consecrate him with this formula alone.
+
+“At the prompting of the god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, with Agni’s brilliance, Sūrya’s radiance and Indra’s might, I consecrate you for strength, prosperity, fame and the enjoyment of food.”
+
+Others object to this in turn. Of a man whom they consecrate without these utterances Satyakāma Jābāla used to say, “Since they have consecrated him with only part of speech, he is liable to depart before his life is out.” Of a man whom they consecrate with these utterances Uddālaka Āruṇi used to say, “He can live out his full span. By victory he wins everything.”
+
+He should therefore consecrate him with this very formula.
+
+“At the prompting of the god Savitṛ, with the arms of the Aśvins, with the hands of Pūṣan, with Agni’s brilliance, Sūrya’s radiance and Indra’s might, I consecrate you for strength, prosperity, fame and the enjoyment of food. Bhūḥ, bhuvaḥ, svaḥ!”
+
+These things have gone out of the Kṣatriya who has performed the sacrifice. They are priestly and royal power, vigour and the enjoyment of food, the sap of waters and plants, the lustre of sacred learning, refreshment, nourishment, offspring, the outward form of royal power, and also the essence of food and plants, royal power and a firm footing. By making those two preliminary offerings he places priestly and royal power in him.
 
 ### Explanation
 
-Khaṇḍa 8.7 preserves the three consecration verses and the *Devasya tvā* Yajus formula accompanied by the sacred utterances *bhūḥ bhuvaḥ svaḥ*, recording the scholastic debate in which Satyakāma Jābāla and Uddālaka Āruṇi overrule withholding *bhuvaḥ* and *svaḥ*—arguing that omitting the full threefold *vyāhṛti* shortens the king's life, whereas all three confer full lifespan and total victory.
+The same formula is given three times, first with one utterance, then with none and finally with all three. Its first occurrence supplies the words for the Aśvins’ arms, Pūṣan’s hands and Indra’s might where the later repetitions have broken spellings. The objection turns on the phrase “beyond the whole”. The two named teachers argue instead that a king needs speech in its entirety to live out his whole life.
 
 ## 8.19
 

@@ -201,11 +201,15 @@ Completing the metrical derivations (*Jagatī*, *Virāj*, *Pipīlikamadhyā*), Y
 
 ### Meaning
 
-Now, therefore, we shall proceed sequentially. Agni has the earth as his station (*pṛthivīsthānaḥ*); him we shall explain first. Why is he called *Agni*? He is the leader in front (*agraṇīḥ*); he is led forward (*agraṃ praṇīyate*) in sacrifices; bending down, he leads the limb (*aṅgaṃ nayati sannamamānaḥ*). Sthaulāṣṭhīvi says he is "non-wetting (*aknopanaḥ*)": he does not moisten (*na knopayati*), he does not lubricate (*na snehayati*). Śākapūṇi says it arises from three verbal stems (*tribhya ākhyātebhyaḥ*): from *ita* ("gone," √*i*), from *akta* ("anointed," √*añj*) or *dagdha* ("burned," √*dah*), and from *nīta* ("led," √*nī*)—he takes the vowel *a* from *ita* (Wait: *a* from *akta/i*), the *g* from √*añj* or √*dah*, and *nī* follows! To him belongs this verse: (Section 7.14)
+Now we shall take them in order. Agni has his station on earth. We shall explain him first.
+
+Why is he called Agni? He goes at the head. At sacrifices he is led to the front. Bending down, he leads the limb. Sthaulāṣṭhīvi says he is *aknopana*, one who does not moisten. He does not wet or make anything oily.
+
+Śākapūṇi says the name arises from three verbs, represented by *ita*, “gone,” *akta*, “anointed,” or *dagdha*, “burnt,” and *nīta*, “led.” It takes the sound *a* from *eti*, “he goes,” and *g* from either *anakti*, “he anoints,” or *dahati*, “he burns.” Then comes *nī*, “to lead.” The following verse concerns Agni. (Section 7.14)
 
 ### Explanation
 
-Beginning the deity-by-deity exposition of *Nighaṇṭu* 5 with terrestrial Agni, Yāska gives three popular derivations (*agra-ṇī*, *agraṃ praṇīyate*, *aṅga-naya*), Sthaulāṣṭhīvi's negative etymology (*a-knopana* "non-moistener"), and Śākapūṇi's famous multi-root portmanteau derivation (*a* + *g* + *nī*).
+The first explanations play on *agra*, “front,” and *nayati*, “leads.” Śākapūṇi assigns separate parts of the name to three verbal sources. The Sanskrit divides *eter akāram* across a hyphen. Read together, the words attribute the first sound to the verb of going. The passage records this derivation without explaining the change of vowel from *eti* to *a*.
 
 ## 6.17
 

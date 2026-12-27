@@ -41,21 +41,21 @@ One *vināḍikā* of sidereal time equals the time required to recite 60 *guru*
 
 ### Meaning
 
-The remainders of the differences between the revolutions of any two bodies in a *yuga* are their conjunctions (*dviyoga*). The sums of the revolutions of the Sun and Moon, combined with the asterisms (multiplied by 2, i.e., *vyatīpāta* occurrences), give the *vyatīpātas*.
+Take the difference between the numbers of revolutions made in a *yuga* by each pair of bodies. What remains gives the number of their conjunctions. The counts of the Sun and Moon through the lunar mansions, added together, give the *vyatīpātas*.
 
 ### Explanation
 
-If body $A$ makes $R_A$ sidereal revolutions and body $B$ makes $R_B$ revolutions in a *yuga*, the number of synodic conjunctions between them is $|R_A - R_B|$. A *vyatīpāta* occurs when the sum of the tropical longitudes of the Sun and Moon equals $180^\circ$ or $360^\circ$ (when their declinations are equal); the sum of their revolutions determines how many times this sum completes full/half cycles.
+Each time the faster body gains a full turn on the slower one, the two meet again. For *vyatīpāta* the verse changes the operation from subtraction to addition. It speaks here of the mansions traversed by the Sun and Moon.
 
 ## 3.4
 
 ### Meaning
 
-A planet's own apogee (*svocca*) revolutions minus its own mean revolutions give its anomalistic cycles (*svoccanīcaparivarta*). Jupiter's revolutions multiplied by twelve (*rāśi*) give the Jovian years beginning with Āśvayuja.
+The difference between the revolutions of a planet’s apogee and those of the planet itself gives its cycles from apogee through perigee and back. Multiply Jupiter’s revolutions by the number of zodiacal signs to get the years of Jupiter beginning with Āśvayuja.
 
 ### Explanation
 
-The anomalistic period (time between successive returns to the apogee) depends on the relative motion of the planet and its *ucca*. Since Jupiter completes 1 sign (*rāśi*, $30^\circ$) in approximately one solar year, multiplying Jupiter's *yuga* revolutions (364,224) by 12 gives 4,370,688 Jovian years (*bārhaspatya-varṣa*) in a *yuga*, named after the twelve lunar months beginning with Āśvayuja.
+One circuit relative to the apogee brings the planet back to the same point in its cycle of greatest and least distance. In the second rule each of the twelve signs counts as one year of Jupiter, so a single revolution gives twelve such years.
 
 ## 3.5
 
@@ -105,11 +105,11 @@ Note the corrupted digit `5` in Wikisource (`dvi5ṣaṭkaguṇam` for `dviṣa�
 
 ### Meaning
 
-The first half of a *yuga* is ascending (*utsarpiṇī*), and the latter half is descending (*avasarpiṇī*); the middle of a *yuga* is *suṣamā* (best), and the beginning and end are *duṣṣamā* (worst), reckoned from the Moon's apogee (*indūcca*—or *rāśyanta*, *duṣṣamā* as in Jaina/Puranic cyclic nomenclature).
+Half a *yuga* is the ascending phase. The next half is the descending phase. Good times come in the middle of the *yuga*, bad times at its beginning and end, reckoning from the Moon’s apogee.
 
 ### Explanation
 
-Āryabhaṭa divides the *yuga* into two symmetrical halves—an ascending phase (*utsarpiṇī*) and a descending phase (*apasarpiṇī* / *avasarpiṇī*)—borrowing terminology shared with Jaina cosmology. Here the peak (*suṣamā*) lies at the midpoint of the *yuga*, while the extremes (*duṣṣamā*) lie at the start and end. (The closing phrase *indūccāt* is explained by commentators as indicating that the cycle is measured from the conjunction/apogee alignment at the start of the *yuga*, or as a reference to the rising/falling halves of an epicyclic/time circle.)
+The two halves meet when conditions are best. The closing words *indu uccāt* refer to the Moon’s apogee. How that point enters the reckoning is left unexplained.
 
 ## 3.10
 
@@ -135,11 +135,11 @@ Every calendrical unit starts simultaneously at the epoch of Caitra Śukla Prati
 
 ### Meaning
 
-In sixty solar years, the planets traverse the circumference of the asterism-sphere (*bhapariṇāha*), moving in divine/equal linear motion along their respective orbits through the circumference of space (*nabhasparidhi*).
+Revolving at equal speed in their own orbits, the planets cover the circumference of the stars in sixty solar years and the circumference of space in a divine period.
 
 ### Explanation
 
-Āryabhaṭa states the physical-kinematic assumption of equal linear speed: all planets travel the exact same distance in *yojanas* per unit time. In 60 solar years ($60 \times 1/72000$ of a *yuga*), a planet covers a distance equal to 60 times the Sun's orbital circumference, which defines the circumference of the asterism-sphere (*bhapariṇāha*, cf. 1.6).
+The two distances are measured by the time taken to travel them. The planets cover equal lengths in equal times, even though they take different times to complete their own circles. The Sanskrit supplies only the adjective *divyena*, “divine,” in the second time expression.
 
 ## 3.13
 
@@ -235,11 +235,11 @@ The *manda* epicycles move directly (*anuloma*) from the *mandocca*, and the *ś
 
 ### Meaning
 
-The equations (corrections) are subtractive, additive, additive, and subtractive (in the four quadrants, respectively) from the *mandocca*, and the reverse (additive, subtractive, subtractive, additive) from the *śīghrocca*. For Saturn, Jupiter, and Mars, half of the *manda* equation is first applied negatively or positively (before the full steps).
+Counting from the slow apogee, subtract, add, add and subtract. Counting from the fast apogee, reverse the signs. For Saturn, Jupiter and Mars, the first step is to subtract or add half the slow correction.
 
 ### Explanation
 
-Verses 3.22–3.24 give the iterative rules for combining the *manda* (equation of center) and *śīghra* (annual/synodic) corrections. In quadrants 1–4 of the anomaly $\alpha = \lambda - \lambda_{\text{mandocca}}$, the *manda* correction to longitude is $-, +, +, -$ (because near apogee, quadrants 1 and 4, the planet lags behind its mean longitude in Q1 and leads in Q4—wait: moving slower at apogee means in Q1 ($0^\circ\text{–}90^\circ$ past apogee) true longitude is less than mean longitude, so correction is negative; in Q2–Q3 near perigee it is positive; in Q4 negative). For *śīghra* ($\sigma = \lambda_{\text{śīghrocca}} - \lambda$), the signs are reversed: $+, +, -, -$ or $+, -, -, +$ depending on whether $\sigma$ is measured forward from *śīghrocca* or planet. Verses 3.23–3.24 specify the exact sequence for superior vs. inferior planets.
+For the four successive quadrants from the *mandocca*, the first and fourth take minus signs, the second and third plus signs. From the *śīghrocca* the first and fourth take plus signs, the second and third minus signs. The second line begins the procedure for the three slow planets, continued in 3.23.
 
 ## 3.23
 

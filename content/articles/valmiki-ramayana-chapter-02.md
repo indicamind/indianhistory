@@ -3,7 +3,7 @@ title: "Valmiki Ramayana — Ayodhya Kanda, Bharata Goes in Search of Rama"
 excerpt: "Rama accepts fourteen years of exile to keep his father’s pledge. When Bharata learns what Kaikeyi has done to secure him the throne, he sets out to bring his brother back."
 scriptureChapterFor: valmiki-ramayana
 chapter: 2
-publishedThroughVerse: 3166
+publishedThroughVerse: 3184
 tags: [Scriptures, Ramayana, Valmiki, Ayodhya Kanda]
 textSourceHash: 33afbc2817257d6f5ff76bd0dcd8b246ef7533d7b7c8cd5cf368bafb2310d589
 ---
@@ -28,7 +28,7 @@ At the Ganga, Guha welcomes his friend Rama and brings him banyan sap to mat his
 
 Sumantra tells the king how the three travellers left him at the Ganga. On the sixth night Dasharatha recalls a hunt in his youth. A jar filling at the river sounded like an elephant, and his arrow killed an ascetic fetching water for his blind parents. Dasharatha dies after midnight. Vasishtha sends five men to summon Bharata. On the night they reach the city, Bharata dreams of his father riding south in a chariot drawn by asses. [1]
 
-After seven nights on the road Bharata reaches a strangely silent Ayodhya. Kaikeyi tells him his father is dead and the kingdom is his. He refuses it. He swears to Kausalya that he knew nothing of the exile, performs the last rites for Dasharatha and takes the articles of consecration with him to crown Rama in the forest. At the Ganga he calls a halt so that he can offer water to his father. This translation covers Ayodhya Kanda 2.1.1–2.83.26, entries 2.1–2.3166 in this reader. [1]
+After seven nights on the road Bharata reaches a strangely silent Ayodhya. Kaikeyi tells him his father is dead and the kingdom is his. He refuses it. He swears to Kausalya that he knew nothing of the exile, performs the last rites for Dasharatha and takes the articles of consecration with him to crown Rama in the forest. At the Ganga he calls a halt so that he can offer water to his father. Guha fears that Bharata means to kill Rama. He arms his boatmen and goes to meet the prince with gifts. This translation covers Ayodhya Kanda 2.1.1–2.84.18, entries 2.1–2.3184 in this reader. [1]
 
 ## 2.1
 
@@ -31690,6 +31690,186 @@ Having encamped his army along the great river Ganga in due order, splendid with
 
 At the end of the march to the river he still has to find a way to persuade Rama to return.
 
+## 2.3167
+
+### Meaning
+
+As soon as the king of the Nishadas saw the army encamped along the river Ganga, he hurriedly addressed his kinsmen.
+
+### Explanation
+
+Guha sees the banners of the army before he learns why Bharata has come.
+
+## 2.3168
+
+### Meaning
+
+“From here I see a great army stretching out like the sea. Try as I may, I cannot even imagine where it ends.
+
+### Explanation
+
+Guha’s eye cannot take in the whole camp.
+
+## 2.3169
+
+### Meaning
+
+“It certainly looks as though that ill-minded Bharata has come in person. There on the chariot is his great banner bearing the kovidara tree.
+
+### Explanation
+
+The tree on the standard identifies the prince to Guha. The spelling of the epithet for Bharata is irregular.
+
+## 2.3170
+
+### Meaning
+
+“Will he put the boatmen in chains? Will he kill us? Or is it Rama, Dasharatha’s son, whom his father drove out of the kingdom,
+
+### Explanation
+
+Guha fears first for his own people and then for Rama. The question continues in the next verse.
+
+## 2.3171
+
+### Meaning
+
+“that Bharata, son of Kaikeyi, is coming to kill, eager for the full splendour of kingship so hard to win?
+
+### Explanation
+
+Guha suspects that Bharata means to secure the throne by killing his rival.
+
+## 2.3172
+
+### Meaning
+
+“Rama, son of Dasharatha, is both my lord and my friend. If you wish him well, stand here armed on the low ground beside the Ganga.
+
+### Explanation
+
+The two ties Guha names are service and friendship.
+
+## 2.3173
+
+### Meaning
+
+“Let all the boatmen take their stand along the Ganga, a strong guard for the river, living on meat, roots and fruit.
+
+### Explanation
+
+The men must be prepared to stay on the riverbank.
+
+## 2.3174
+
+### Meaning
+
+“Have a hundred young boatmen ready in arms for each of the five hundred boats,” he urged them.
+
+### Explanation
+
+Repeating the word for a hundred gives the number assigned to each boat.
+
+## 2.3175
+
+### Meaning
+
+“If Bharata proves friendly to Rama here, this army will cross the Ganga safely today.”
+
+### Explanation
+
+The boats can either bar the crossing or carry the army over.
+
+## 2.3176
+
+### Meaning
+
+With these words Guha, lord of the Nishadas, took fish, meat and honey as gifts and went to meet Bharata.
+
+### Explanation
+
+Guha approaches with presents even as his men prepare to defend the crossing.
+
+## 2.3177
+
+### Meaning
+
+Seeing him approach, the powerful son of the charioteer, well versed in courtesy, respectfully told Bharata of him.
+
+### Explanation
+
+The speaker is identified as Sumantra in 2.3180.
+
+## 2.3178
+
+### Meaning
+
+“Here is the chief, surrounded by a thousand kinsmen. He knows the Dandaka forest well and is an old friend of your brother.
+
+### Explanation
+
+Sumantra gives Bharata two reasons to hear Guha, his knowledge of the country and his friendship with Rama.
+
+## 2.3179
+
+### Meaning
+
+“So, descendant of Kakutstha, let Guha, lord of the Nishadas, see you. He surely knows where Rama and Lakshmana are.”
+
+### Explanation
+
+Sumantra expects Guha to be able to direct them to the brothers.
+
+## 2.3180
+
+### Meaning
+
+When Bharata heard this welcome news from Sumantra, he replied at once, “Let Guha see me.”
+
+### Explanation
+
+Bharata repeats the words Sumantra used in asking for an audience.
+
+## 2.3181
+
+### Meaning
+
+Delighted to have permission, Guha came up to Bharata surrounded by his kinsmen, bowed low and spoke.
+
+### Explanation
+
+The armed preparations give way to a formal welcome.
+
+## 2.3182
+
+### Meaning
+
+“This country is your own garden, yet we have been passed over. We all put ourselves at your service. Stay among your own people, the boatmen.
+
+### Explanation
+
+A *niṣkuṭa* is a garden or enclosure adjoining a house. Guha treats his land as part of Bharata’s home. His complaint seems to be that the army has arrived without giving him a chance to welcome it.
+
+## 2.3183
+
+### Meaning
+
+“The Nishadas have gathered roots and fruit. There is fresh meat and dried meat, and a great store of forest produce of every kind.
+
+### Explanation
+
+The offer extends beyond the gifts Guha brought in person.
+
+## 2.3184
+
+### Meaning
+
+“I hope your army will eat its fill and spend the night here. Tomorrow, after we have honoured you with all you desire, you can set out with your troops.”
+
+### Explanation
+
+Guha invites the whole army to stay the night. Bharata’s answer opens the next sarga.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–83. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–84. The English translation follows the Devanagari text in this reader.

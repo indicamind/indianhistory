@@ -2082,11 +2082,11 @@ Proof 17/18 (*Taittirīya Brāhmaṇa*): the *Pañcahotṛ* contest between the 
 
 ### Meaning
 
-In the Maitrāyaṇīya it is handed down: "'He combines *Gāyatrī* and *Jagatī*—those two *chandas*es combine into one *chandas*, *Bṛhatī*; *Triṣṭubh* and *Kakubh*—those two combine into *Bṛhatī*; *Anuṣṭubh* and *Paṅkti*—those two combine into *Bṛhatī*: thus six *chandas*es combine into one *chandas*, *Bṛhatī*.'"
+The Maitrāyaṇīyas hand down this teaching. “He pairs Gāyatrī with Jagatī. He brings the two metres to a single measure, Bṛhatī. He pairs Triṣṭubh with Kakubh and brings the two to the single measure of Bṛhatī. He pairs Anuṣṭubh with Paṅkti and brings those two to the single measure of Bṛhatī. Thus he brings six metres to one measure, Bṛhatī.” And so on.
 
 ### Explanation
 
-Begins Proof 19 from the *Maitrāyaṇī Saṃhitā*: pairing complementary metres (8+12 = 10+10? Wait: 24+48 = 72 = 2×36; 11+7? or 44+28 = 72; 32+40 = 72) so six metres reduce symmetrically to *Bṛhatī* (36).
+Count the syllables of whole stanzas. Each pair totals 72 syllables (24 + 48, 44 + 28, 32 + 40). Dividing each total equally gives two stanzas of 36 syllables, the length of Bṛhatī. The third pair and the parallel account that follows support reading the damaged name as Paṅkti.
 
 ## 1.204
 
@@ -4807,11 +4807,11 @@ This entry preserves the scansion marks and first half of a panegyric *Āryā* s
 
 ### Meaning
 
-`- • - - - u • -`, `u`, `[• u • u • u -`, *"sakala-sukṛtaika-puñjaḥ śrīmān muñjaś ciraṃ jayati ||"* ("...unique treasury of all good deeds, the illustrious Muñja is long victorious!").
+“…the illustrious Muñja, in whom all good deeds are gathered into a single treasury, long may he triumph!”
 
 ### Explanation
 
-Completes the *Āryā* stanza begun in `1.452`, praising the Paramāra king Muñja (Vākpatirāja II) while demonstrating the all-light 7th *gaṇa* (*śrīmān muñjaś ci-raṃ ja-ya-ti*, wait: *sakala-su-kṛtaika-puñjaḥ* has all-light 7th *gaṇa* in the first half *nuta-cara-ṇaḥ* / *ciraṃ jayati* in the second).
+This completes the Āryā stanza begun in 1.452. The four light syllables that illustrate rule 4.19 are in the preceding half. In *nuta-caraṇaḥ*, the seventh group starts at the word boundary and runs *nu-ta-ca-ra*. The last syllable *ṇaḥ* is heavy. In the present half, *raṃ-ja-ya* fills the seventh group with one heavy and two light syllables. The damaged ending is read as *Muñjaś ciraṃ jayati*.
 
 ## 1.454
 
@@ -5402,10 +5402,12 @@ Because of this restriction (`2+3`, `4+5`, `6+7` forbidden from merging into a s
 ## 1.515
 
 ### Meaning
-[Sūtra 4.36:] Nor are six unmixed [short *lakāra*s] allowed in an even quarter (*ṣaṭ cāmiśrā yuji*). | 4 | 36 || Here in the second and fourth quarters, six *lakāra*s are not to be left uncombined—meaning they are not to be used all separately as single short syllables—while in the first and third quarters this is left to choice (*svaruciḥ*). Example in *Vaitālīya* first: *samaraśirasi sahyate dviṣāṃ navaniśitāyudhavṛṣṭir agrataḥ | kuvalayadaladīrghacakṣuṣāṃ pramadānāṃ na kaṭākṣavīkṣitam* ("At the front of battle a shower of newly sharpened weapons from enemies is borne; not borne is the sidelong glance of women whose eyes are long as blue-lotus petals").
+
+Rule 4.36. “Nor may six remain uncombined in an even quarter.” In the second and fourth quarters the six light units must not all be used separately. In the first and third the poet may choose. First comes an example in Vaitālīya. “At the forefront of battle one can bear a shower of the enemy’s freshly sharpened weapons. One cannot bear a sidelong look from women whose long eyes are like blue lotus petals.”
 
 ### Explanation
-In the opening 8 *mātrā*s of an even quarter (the first 6 *mātrā*s plus the 7th–8th), keeping all six initial *mātrā*s unmerged (`u u u u u u ...`) is forbidden by Sūtra 4.36, ensuring at least one heavy syllable occurs in the opening of even *pāda*s (as seen in *ku-va-la-ya-da-la-dīr-gha...* where *dīr* merges *mātrā*s 7–8, or wait—actually *kuvalayadala-* has 6 shorts followed by *dīr-gha-*, wait: Halāyudha's print marks *yuji* where six *lakāra*s in the middle/opening cannot all stay unmixed).
+
+The opening *ku-va-la-ya-da-la* has six light syllables in succession. It belongs to the third quarter, where the rule allows them. The second opens *na-va-ni-śi-tā*, with a heavy fifth syllable. The fourth opens *pra-ma-dā-nāṃ*, with two heavy syllables after two light ones. The example has damaged spellings in *agrataḥ* and *dīrgha*.
 
 ## 1.516
 
@@ -5954,10 +5956,12 @@ Halāyudha explains that 5.17 establishes the general rule of the *Vipulā* clas
 ## 1.584
 
 ### Meaning
-In the opinion of the teacher Saitava, in both even quarters (2nd and 4th) and odd quarters (1st and 3rd), the seventh syllable must simply be a *la-kāra* (light). Example: *vaktranirmāsanāsāgrā... tīrṇo daśarathātmajaḥ | rakṣaḥkṣayakarīṃ punaḥ pratijñāṃ svena bāhunā* ("Daśaratha's son crossed over; again he fulfilled his vow destroying the *rākṣasa*s with his own arm").
+
+In the opinion of the teacher Saitava, the seventh syllable must be light in even quarters (two and four) and in odd quarters (one and three) alike. An example follows. “…with the tip of her nose crooked and gaunt …” “Daśaratha’s son crossed over … and again, by his own arm, [fulfilled] the vow to destroy the demons.”
 
 ### Explanation
-Under Saitava's broad rule (5.18), all four quarters of a *Vipulā* merely require their 7th syllable to be light (`-` is barred at position 7 even in odd quarters, permitting any of `bha` `- u u`, `na` `u u u`, `ja` `u - u`, or `sa` `u u -`?—Wait: `u u -` ends in heavy, so `bha` `- u u`, `na` `u u u`, `ja` `u - u`, `ta` `- - u`).
+
+The examples appear to have run together. The fragment ending in *nāsāgrā* is uncertain. The earlier fragment in 1.581 about a path across the ocean may go with *tīrṇo daśarathātmajaḥ*. In the three quarters about Daśaratha’s son the seventh syllables are *ma*, *pu* and *hu*, all light. These readings take the damaged forms as *tīrṇo*, *karīṃ* and *svena*.
 
 ## 1.585
 
@@ -5986,10 +5990,12 @@ This entry gives another *bha-vipulā* illustration from *Agni Purāṇa* and tr
 ## 1.588
 
 ### Meaning
-*yajjñāne viśvam ābhāti... kāminībhiḥ saha prītiḥ... bhaktānāṃ bhayanāśanam | praṇamāmi trayītanum* ("...in whose knowledge the universe shines; love with passionate women... destroyer of devotees' fear; I bow to Him whose body is the threefold Veda").
+
+“…in whose knowledge the universe shines …” The heading reads “in the third quarter”. Other lines read “delight in the company of lovers …” and “…who dispels the fear of devotees. I bow to him whose body is the threefold Veda.”
 
 ### Explanation
-This entry illustrates *ra-vipulā* (`- u -` after the 4th syllable) occurring in the third quarter (`bhaktānāṃ bhayanāśanam`?—Wait: `kāminībhiḥ saha prītiḥ`, `yajjñāne viśvam ābhāti`), completing the stanza from `1.587`.
+
+Lines of verse and metrical signs are interleaved. The readings *yajjñāne viśvam ābhāti* and *bhaktānāṃ* are tentative. In *bhaktānāṃ bhayanāśanam*, syllables five through seven are *ya-nā-śa*, light, heavy, light. That is a *ja* group. The placement of the heading alone does not identify which line illustrates *ra* in the third quarter.
 
 ## 1.589
 
@@ -6191,11 +6197,11 @@ Sūtra 5.22 defines *Pratyāpīḍa* as the mirror image of *Āpīḍa*: each qu
 
 ### Meaning
 
-*"kāntaṃ vanam idam upagirinadi"* ("Lovely is this forest near the mountain stream"). [Footnotes 1–3:] 1. *Chandaḥkaustubha* definition of *Āpīḍa*. 2. *Garuḍa Purāṇa* (Pūrvakhaṇḍa 211.2) on *Āpīḍa*. 3. This subtype is absent in *Chandaḥkaustubha* and *Vṛttaratnākara*, but present in *Mandāramaranda*. [Commentary notes:] Upon inversion [of the first and second halves/quarters], it is *Mañjarī*; upon exchanging the first with the third, *Lavalī*; upon exchanging the first with the fourth, *Amṛtadhārā*.
+“Lovely is this forest by the mountain stream.” The Chandaḥkaustubha calls the same form Āpīḍa if the last two syllables are heavy. A quotation from the Garuḍa Purāṇa (first section, 211.2) describes Āpīḍa as light throughout apart from a pair of heavy syllables at the end of the first quarter. The editor finds the present variety in the Mandāramaranda but not in the Chandaḥkaustubha, Vṛttaratnākara or similar works. The commentary continues, “An interchange gives Mañjarī. Interchange the first quarter with the third for Lavalī, or the first with the fourth for Amṛtadhārā.”
 
 ### Explanation
 
-Opens the *Pratyāpīḍa* example (`- - u u u u u u u u`? Wait: *kāntaṃ va-na-m i-da-m u-pa-gi-ri-na-di* = 10/11 syllables, OCR-truncated), appends comparative footnotes, and summarizes the three quarter-inversion variants (*Mañjarī*, *Lavalī*, *Amṛtadhārā*) derived from *Pratyāpīḍa* (Sūtras 5.23–24).
+The surviving stretch has twelve syllables, *kān-taṃ va-na-mi-da-mu-pa-gi-ri-na-di*. The first two are heavy and the next ten light, as in the twelve-syllable quarter of Pratyāpīḍa. The quotations on Āpīḍa have damaged words. The example in 1.610 clarifies the first interchange by putting the twelve-syllable quarter before the eight-syllable one.
 
 ## 1.610
 
@@ -7261,11 +7267,11 @@ Editorial supplement entries for 10-syllable *Āndolikā* (`- - u - u - -`) and 
 
 ### Meaning
 
-*Dīpakamālā* (10.327: *"dīpakamālā bhau majau guruḥ"*).
+The entry for Dīpakamālā (10.327) gives a definition found in one source. “Dīpakamālā has *bha*, then *ma* and *ja*, then a heavy syllable.” The text of the Chandaḥśāstra resumes in chapter six with rule 6.9. “Śuddhavirāṭ has *ma* and *sa*, then *ja* and a heavy syllable.”
 
 ### Explanation
 
-Editorial supplement entry for 10-syllable *Dīpakamālā* (`- u u - u u - - - u -`? Wait: *bha-ma-ja-ga* = `- u u - - - u - u -`).
+Each group contains three syllables. With the final heavy syllable, the quarter has ten. Using H for heavy and L for light, Dīpakamālā runs `HLL HHH LHL H` and Śuddhavirāṭ runs `HHH LLH LHL H`. The latter rule is explained in 1.717.
 
 ## 1.717
 
@@ -7461,11 +7467,11 @@ Editorial footnotes note the $2^{11}=2,048$ *Triṣṭubh* *prastāra* space, *I
 
 ### Meaning
 
-(*Prākṛta-Paiṅgala* 2.113.) *Rājahaṃsī* (11.152: *"rājahaṃsī narau ro gau yatiḥ syād ṛtusāyakaiḥ"*).
+The preceding quotation is from the Prākṛta Piṅgala (2.113). Rājahaṃsī (11.152) has *na* and *ra*, another *ra* and two heavy syllables. The pause divides the quarter into six syllables and five.
 
 ### Explanation
 
-Editorial supplement entry for 11-syllable *Rājahaṃsī* (`u u u - u - - u - -`? Wait: *na-ra-ra-ga-ga* = `u u u - u - - u - - -`).
+The eleven syllables run `LLL HLH | HLH HH`, where L is light and H is heavy. The words for the six seasons and the five arrows of Kāma give the two counts. The pause falls after the first *ra* group.
 
 ## 1.737
 
@@ -8621,11 +8627,11 @@ Halāyudha defines and illustrates *Vaiśvadevī* (`- - - - - - | u - - u - -`, 
 
 ### Meaning
 
-That metre in whose quarter there are *ta* (`- - u`), *ya* (`u - -`), *ma* (`- - -`), and *ya* (`u - -`) is named *Vāhinī* ("Army/Stream"). Caesura is after 7 and 5 syllables. Example there: *"[śaktā jagatīṃ kṛtsnāṃ(7) jetuṃ suyodhā(5)]"* ("Capable of conquering the whole world with good warriors...").
+The metre whose quarter contains the groups *ta* and *ya*, then *ma* and *ya*, is called Vāhinī. A pause divides the quarter into seven syllables and five. The example begins, “With fine warriors, capable of conquering the whole world …”
 
 ### Explanation
 
-Halāyudha defines *Vāhinī* (`- - u u - - - | - - - u - -`? Wait: *ta-ya-ma-ya* = `- - u u - - - - - u - -` = 12 syllables, 7+5 caesura) and begins an editorially supplied stanza (bracketed because no ancient illustration was available, as noted in `1.856`).
+The twelve syllables run `HHL LHH H | HH LHH`, where H is heavy and L is light. The pause comes after syllable seven, at the end of *kṛtsnām*, “entire”. The name Vāhinī, “army”, is clear from rule 6.42 in 1.851 and the continuation in 1.853. The note in 1.856 identifies this example as the editors’ own.
 
 ## 1.853
 

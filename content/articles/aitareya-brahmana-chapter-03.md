@@ -466,13 +466,21 @@ This numerical parenthetical marker in the Sanskrit Wikisource text corresponds 
 
 ### Meaning
 
-*Topical rubrics:* Legend explaining the syllable counts of the meters.
+*A tale explaining the syllable counts of the metres.*
 
-3.28. Now those other two meters spoke to *Gāyatrī*: "Our syllables have come round to you!" "No!" said *Gāyatrī*, "they belong to us just as found (*yathāvittam*)!" They went to the gods for judgment; the gods said, "They belong to you just as found!"—therefore even today in a dispute over property (*vittyām*) people say, "They belong to us just as found!" So *Gāyatrī* became eight-syllabled, *Triṣṭubh* three-syllabled, and *Jagatī* one-syllabled. That eight-syllabled *Gāyatrī* bore up the morning pressing; three-syllabled *Triṣṭubh* could not bear up the midday pressing. She said to *Gāyatrī*: "Let me also have a share here!" "So be it," said *Triṣṭubh* [wait: *Gāyatrī*], and *Triṣṭubh* said, "Unite me with these eight syllables!" "So be it," she said, and united her—this is what belongs to *Gāyatrī* at midday, namely the two later *pratipads* and the *anucara* of the *Marutvatīya*—so becoming eleven-syllabled she bore up the midday pressing. One-syllabled *Jagatī* could not bear up the third pressing. She said to *Gāyatrī*: "Let me also have a share here!" "So be it," said *Jagatī*, "unite me with these eleven syllables!" "So be it," she said, and united her—this is what belongs to *Gāyatrī* at the third pressing, namely the two later *pratipads* and the *anucara* of the *Vaiśvadeva*—so becoming twelve-syllabled she bore up the third pressing. Thence *Gāyatrī* became eight-syllabled, *Triṣṭubh* eleven-syllabled, and *Jagatī* twelve-syllabled. He succeeds with all meters, of equal strength and equal kinship, who knows this. Being one, it became threefold; therefore they say, "One should give to one who knows this," for being one, it became threefold.
+3.28. The other two metres said to Gāyatrī, “Our syllables belong to the two of us. They have come into your hands.” “No,” said Gāyatrī. “We keep what we found, just as we found it.” The two took their question to the gods. The gods said, “You keep what you found, just as you found it.” That is why, even now, people disputing ownership declare, “We keep what we found, just as we found it.”
+
+So Gāyatrī had eight syllables, Triṣṭubh three and Jagatī one. With her eight syllables Gāyatrī sustained the morning pressing. With her three syllables Triṣṭubh could not sustain the midday pressing.
+
+Gāyatrī said to her, “Let me come. Let me have a share here too.” “So be it,” said Triṣṭubh. “Then join me to these eight syllables.” “So be it,” said Gāyatrī, and joined her to them. This is Gāyatrī’s portion at midday, the two later opening verses of the Marutvatīya recitation and its following verse. With eleven syllables Triṣṭubh could now sustain the midday pressing.
+
+With her one syllable Jagatī could not sustain the third pressing. Gāyatrī said to her, “Let me come. Let me have a share here too.” “So be it,” said Jagatī. “Then join me to these eleven syllables.” “So be it,” said Gāyatrī, and joined her to them. This is Gāyatrī’s portion at the third pressing, the two later opening verses of the Vaiśvadeva recitation and its following verse. With twelve syllables Jagatī could now sustain the third pressing.
+
+Thus Gāyatrī came to have eight syllables, Triṣṭubh eleven and Jagatī twelve. Whoever knows this succeeds with all the metres, equal in power and alike in kinship. What was one became threefold. That is why they say, “One should give to a person who knows this.” For what was one became threefold.
 
 ### Explanation
 
-*Khaṇḍa* 3.28 explains how the three meters got their standard *pāda* lengths (8, 11, 12 syllables): *Gāyatrī* kept the 4 syllables she picked up (4 + 4 = 8) under the legal principle *yathāvittam* ("finders keepers"), then lent her 8 syllables to 3-syllable *Triṣṭubh* (making 11) and those 11 syllables to 1-syllable *Jagatī* (making 12)—explaining why *Gāyatrī* triplets still open the midday *Marutvatīya* and evening *Vaiśvadeva* *śastras*.
+The count is for one line of each metre. Gāyatrī brings eight syllables to Triṣṭubh’s three, and their eleven join Jagatī’s one. In both exchanges the other metre agrees to give Gāyatrī a share and asks her to supply the syllables. The parallel wording helps recover Gāyatrī’s name and the verb “said” where the Sanskrit breaks them up.
 
 ## 3.41
 

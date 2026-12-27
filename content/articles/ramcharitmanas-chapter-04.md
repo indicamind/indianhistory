@@ -43,7 +43,9 @@ Two Awadhi *soraṭhā* verses follow the Sanskrit opening, praising Vārāṇas
 
 ### Meaning
 
-Proceeding further, Raghurāya drew near Mount Ṛṣyamūka. There dwelt Sugrīva with his counselors; seeing the two limits of peerless strength approaching, terrified, he said: “Listen, Hanumān! These two men are treasures of strength and beauty. Go in the guise of a young *brahmacārin* and observe them; understand their minds and signal back to me. If they have been sent by Bāli with evil intent, I shall flee at once and abandon this mountain.” Assuming a *brāhmaṇa*’s form, the monkey went there, bowed his head, and questioned them thus: “Who are you, dark and fair of body, wandering through the forest as *kṣatriya* heroes? Treading hard ground with tender feet, for what reason do you roam the woods, masters? Your delicate, enchanting, lovely limbs endure the unbearable forest heat and wind. Are you two among the three gods, or are you Nara and Nārāyaṇa yourselves?”
+Rāma went on and drew near Mount Ṛṣyamūka, where Sugrīva lived with his ministers. At the sight of those two men of matchless strength approaching, Sugrīva took fright. “Listen, Hanumān. Those two are treasuries of strength and beauty. Go and look at them in the guise of a young student. Find out what they have in mind and signal to me. If Bāli has sent them with evil intent, I shall leave this mountain and flee at once.”
+
+The monkey took the form of a Brahmin, went up to them, bowed his head and asked, “Who are you, one dark and one fair, roaming the forest in the guise of warriors? Heroes, your feet are tender and the ground is hard. What brings you to the forest, my lords? Your lovely, delicate limbs endure the fierce heat and wind of these woods. Are you among the three great gods? Or are you Nara and Nārāyaṇa?”
 
 ### Explanation
 
@@ -63,7 +65,9 @@ This *dohā* concludes Hanumān’s opening inquiry, escalating from mortal *k�
 
 ### Meaning
 
-“We are sons of Daśaratha, king of Kosala, and have come to the forest in obedience to our father’s word. Our names are Rāma and Lakṣmaṇa, two brothers, and with us was a delicate, lovely wife. Here a *niśicara* abducted Vaidehī; O *brāhmaṇa*, we wander searching for her. We have recounted our own story; now, *brāhmaṇa*, explain your story to us.” Recognizing the Lord, Hanumān fell and clasped his feet; that joy, Umā, cannot be described. His body thrilled with horripilation and no words came to his mouth as he beheld the beauty of their lovely form. Then, steadying himself, he offered praise, rejoicing in his heart at having recognized his master: “Mine was a natural course in questioning you, my Lord; how is it that you question me like an ordinary man? Wandering under the sway of your Māyā, I forgot myself—that is why I did not recognize the Lord.”
+“We are sons of Daśaratha, king of Kosala. We came to the forest in obedience to our father’s word. We are two brothers, Rāma and Lakṣmaṇa. My wife, lovely and delicate, was with us. Here a night-roaming demon carried Vaidehī away. Brahmin, we wander in search of her. You have heard our story. Now tell us yours.”
+
+Hanumān recognized the Lord, fell at his feet and clasped them. Umā, who could describe that joy? The hair on his body stood on end. As he gazed at their beautiful forms he could not utter a word. Then he steadied himself and offered praise, his heart glad that he had recognized his master. “Lord, it was natural for me to ask who you were. Why do you question me like an ordinary man? Bewildered by your māyā, I wander astray. That is why I failed to recognize you.”
 
 ### Explanation
 
@@ -103,11 +107,13 @@ This *dohā* defines *ananya-bhakti* in Tulsīdās’s theology: unwavering serv
 
 ### Meaning
 
-Seeing the son of the Wind-god and his master favorably disposed, joy filled Hanumān’s heart and all his distress vanished: “Lord, on this mountain dwells the monkey king Sugrīva, who is your servant. Form an alliance with him, Lord; knowing him to be distressed, make him fearless. He will organize the search for Sītā, sending tens of millions of monkeys in every direction.” Having explained the whole situation in this way, he lifted both brothers onto his back and carried them. When Sugrīva saw Rāma, he counted his birth supremely blessed. Respectfully he met him, bowing his head to his feet, and embraced Raghunātha along with his younger brother. In his mind the monkey reflected: “Will these princes indeed form a friendship with me?”
+When the son of the Wind saw how kindly his master looked on him, joy filled his heart and all his pain left him. “Lord, the king of the monkeys lives on this mountain. His name is Sugrīva and he is your servant. Make friends with him, Lord. See his distress and free him from fear. He will arrange the search for Sītā and send out millions of monkeys in every direction.”
+
+Having told them the whole story, Hanumān lifted the two brothers onto his back. When Sugrīva saw Rāma he counted his birth blessed beyond measure. He bowed his head to Rāma’s feet in greeting and embraced him and his younger brother. The monkey thought, “O Fate, will these two make friends with me?”
 
 ### Explanation
 
-Hanumān fulfills his diplomatic mission by introducing Sugrīva’s plight and utility in the search for Sītā, then carries Rāma and Lakṣmaṇa up Ṛṣyamūka to meet the exiled monkey ruler.
+Hanumān has just heard Rāma speak of a servant who has no other refuge. He now pleads for another such servant, Sugrīva, and tells Rāma how Sugrīva can help him find Sītā.
 
 ## 4.10
 
@@ -143,11 +149,11 @@ This *dohā* shifts the conversation from Rāma’s loss to Sugrīva’s exile, 
 
 ### Meaning
 
-“By kinship, Bāli and I are two brothers, and our affection was beyond description. Māyāvī, son of Maya, came to our town, Lord, and challenged at the city gate at midnight; Bāli could not endure an enemy’s taunt. Bāli rushed out; seeing him, the demon fled, and I too went following behind my brother. He entered the cave of a great mountain; then Bāli instructed me: ‘Wait for me one fortnight; if I do not return then, know me to be slain.’ For a full month I stayed there, slayer of Khara, until a great stream of blood issued forth. Thinking ‘He has killed Bāli and will come to kill me,’ I blocked the entrance with a boulder and fled. Seeing the city without a ruler, the ministers forcibly placed the kingship upon me. After slaying the demon, Bāli returned home, and seeing me there, suspicion grew in his heart. Treating me like an enemy, he beat me severely and seized my entire possessions and my wife. In fear of him, merciful Raghuvīra, I have wandered distraught through all the worlds. Because of a curse he cannot come here, yet even so I remain fearful in my heart.” Hearing his servant’s sorrow, the compassionate friend of the lowly felt his mighty arms throb for battle.
+“Lord, Bāli and I are brothers. No words can describe how we loved each other. Māyāvī, son of Maya, came to our town, Lord, and challenged at the city gate at midnight; Bāli could not endure an enemy’s taunt. Bāli rushed out; seeing him, the demon fled, and I too went following behind my brother. He entered the cave of a great mountain; then Bāli instructed me: ‘Wait for me one fortnight; if I do not return then, know me to be slain.’ For a full month I stayed there, slayer of Khara, until a great stream of blood issued forth. Thinking ‘He has killed Bāli and will come to kill me,’ I blocked the entrance with a boulder and fled. Seeing the city without a ruler, the ministers forcibly placed the kingship upon me. After slaying the demon, Bāli returned home, and seeing me there, suspicion grew in his heart. Treating me like an enemy, he beat me severely and seized my entire possessions and my wife. In fear of him, merciful Raghuvīra, I have wandered distraught through all the worlds. Because of a curse he cannot come here, yet even so I remain fearful in my heart.” Hearing his servant’s sorrow, the compassionate friend of the lowly felt his mighty arms throb for battle.
 
 ### Explanation
 
-Sugrīva narrates the rupture with Bāli: a tragic misunderstanding at Māyāvī’s cave led Sugrīva to seal the mouth and accept the throne under ministerial pressure, while Bāli treated him as a usurper, beat him, and confiscated his wife (Rumā) and property. Only Sage Mataṅga’s curse bars Bāli from Ṛṣyamūka.
+Sugrīva waited twice as long as Bāli had asked. He took the blood flowing from the cave as proof that his brother had died. Bāli returned to find Sugrīva on the throne. The opening *nāta* is read here as an address to Rāma, *nātha*, “Lord.”
 
 ## 4.14
 
@@ -163,11 +169,11 @@ This *dohā* delivers Rāma’s unconditional vow to destroy Bāli, matching the
 
 ### Meaning
 
-“Those who do not grieve at a friend’s sorrow incur heavy sin even at the sight of them. One should count one’s own mountain-like sorrow as a speck of dust, and a friend’s dust-like sorrow as Mount Meru. Why do fools stubbornly make friendships when such a disposition has not come naturally to them? A friend turns one away from the wrong path and guides one onto the right path, reveals one’s virtues and conceals one’s faults, feels no hesitation in giving or taking, and always seeks one’s welfare to the utmost of his strength; in times of calamity he shows a hundredfold affection—so the Vedas declare the marks of a true friend. One who speaks sweet, contrived words to your face while harboring malice and crookedness at heart behind your back—whose mind moves like a serpent’s track, brother—it is well to abandon such a false friend. A dull servant, a miserly king, a wicked wife, and a deceitful friend—these four are like piercing thorns. Friend, cast off worry; on my strength, I will accomplish your task in every way.” Sugrīva said: “Listen, Raghuvīra: Bāli is of immense strength and steadfast in battle.” He showed him Dundubhi’s bones and the seven *tāla* trees, and Raghunātha felled them without effort. Beholding his boundless strength, Sugrīva’s love grew, and conviction arose that he would slay Bāli. Again and again he bowed his head at Rāma’s feet; knowing the Lord’s true nature, the monkey king rejoiced at heart. Spiritual wisdom arose within him, and he spoke these words: “Lord, by your grace my mind has grown steadfast. Happiness, wealth, family, and greatness—abandoning all, I shall perform your service. Saints who worship your feet declare all these to be obstacles to devotion to Rāma. Friend and foe, pleasure and pain in this world are products of Māyā, not ultimate truth. Bāli is my greatest benefactor, by whose grace I have met you, O Rāma, remover of sorrow—like one with whom a fight occurs in a dream, and on waking one feels abashed at the thought. Now, Lord, show grace in such a way that I may abandon everything and worship you day and night.” Hearing the monkey’s words filled with dispassion, Rāma, bow in hand, smiled and said: “Everything you have spoken is true; yet, friend, my word cannot prove false.” Thus, O Lord of birds, Rāma makes everyone dance like an acrobat’s monkey—so the Vedas sing. Taking Sugrīva with him, Raghunātha set out, grasping bow and arrows in hand. Then Raghupati sent Sugrīva forward; fortified by Rāma’s strength, he went near and roared. Hearing him, Bāli rushed out consumed with wrath; clasping his hands and feet, his wife reasoned with him: “Listen, husband: the two brothers whom Sugrīva has met are the very limit of splendor and strength—Lakṣmaṇa and Rāma, sons of Kosala’s king, who can conquer Death himself in battle.”
+“Even to look on those who feel no grief at a friend’s sorrow is a grave sin. One should count one’s own mountain-like sorrow as a speck of dust, and a friend’s dust-like sorrow as Mount Meru. Why do fools stubbornly make friendships when such a disposition has not come naturally to them? A friend turns one away from the wrong path and guides one onto the right path, reveals one’s virtues and conceals one’s faults, feels no hesitation in giving or taking, and always seeks one’s welfare to the utmost of his strength; in times of calamity he shows a hundredfold affection—so the Vedas declare the marks of a true friend. One who speaks sweet, contrived words to your face while harboring malice and crookedness at heart behind your back—whose mind moves like a serpent’s track, brother—it is well to abandon such a false friend. A dull servant, a miserly king, a wicked wife, and a deceitful friend—these four are like piercing thorns. Friend, cast off worry; on my strength, I will accomplish your task in every way.” Sugrīva said: “Listen, Raghuvīra: Bāli is of immense strength and steadfast in battle.” Sugrīva showed him Dundubhi’s bones and the palm trees. Rāma knocked them down without effort. Beholding his boundless strength, Sugrīva’s love grew, and conviction arose that he would slay Bāli. Again and again he bowed his head at Rāma’s feet; knowing the Lord’s true nature, the monkey king rejoiced at heart. Spiritual wisdom arose within him, and he spoke these words: “Lord, by your grace my mind has grown steadfast. Happiness, wealth, family, and greatness—abandoning all, I shall perform your service. Saints who worship your feet declare all these to be obstacles to devotion to Rāma. Friend and foe, pleasure and pain in this world are products of Māyā, not ultimate truth. Bāli is my greatest benefactor, by whose grace I have met you, O Rāma, remover of sorrow—like one with whom a fight occurs in a dream, and on waking one feels abashed at the thought. Now, Lord, show grace in such a way that I may abandon everything and worship you day and night.” Hearing the monkey’s words filled with dispassion, Rāma, bow in hand, smiled and said: “Everything you have spoken is true; yet, friend, my word cannot prove false.” Thus, O Lord of birds, Rāma makes everyone dance like an acrobat’s monkey—so the Vedas sing. Taking Sugrīva with him, Raghunātha set out, grasping bow and arrows in hand. Then Raghupati sent Sugrīva forward; fortified by Rāma’s strength, he went near and roared. Hearing him, Bāli rushed out consumed with wrath; clasping his hands and feet, his wife reasoned with him: “Listen, husband: the two brothers whom Sugrīva has met are the very limit of splendor and strength—Lakṣmaṇa and Rāma, sons of Kosala’s king, who can conquer Death himself in battle.”
 
 ### Explanation
 
-This *caupāī* weaves together ethics, demonstration of divine power, and psychological realism. Rāma first delivers a classic treatise on true and deceitful friendship, then proves his strength by tossing Dundubhi’s skeleton and piercing seven *tāla* trees. Sugrīva experiences a sudden flash of *vairāgya* (dispassion), asking to renounce kingship for pure *bhakti*; Rāma affirms the philosophical truth of his insight yet gently redirects him to fulfill the cosmic script, while Kāka Bhuśuṇḍi reminds Garuḍa (*khagesa*) that Rāma directs all beings like puppets. At Kiṣkindhā, Bāli’s wise queen Tārā warns him against confronting Rāma and Lakṣmaṇa.
+Rāma says a friend treats even a speck of the other’s sorrow as a mountain. When Sugrīva sees Rāma’s strength, he suddenly wants to give up the very kingdom he hoped to recover. Rāma holds to his promise to kill Bāli. The address “lord of birds” is to Garuḍa. Tārā, Bāli’s wife, warns her husband that the two brothers can overcome Death himself.
 
 ## 4.16
 
@@ -203,11 +209,11 @@ This *dohā* marks the decisive moment of the duel: seeing Sugrīva flagging, R�
 
 ### Meaning
 
-Struck by the arrow, he fell to the earth in agony, then rose and sat up, beholding the Lord before him—dark-complexioned, matted locks bound upon his head, reddish eyes, with arrow fitted to his bow. Gazing at him again and again, he fixed his mind on Rāma’s feet; recognizing the Lord, he deemed his birth fruitful. With love in his heart and harsh words on his lips, he looked toward Rāma and spoke: “You took incarnation for the sake of dharma, Master, yet you slew me like a hunter! I am your enemy and Sugrīva is dear to you—for what fault, Lord, did you slay me?” “A younger brother’s wife, a sister, and a son’s wife—listen, fool, these four (counting a daughter) are equal to a daughter. Whoever casts an evil eye upon them incurs no sin in being slain. Fool, you are exceedingly arrogant and paid no heed to your wife’s counsel. Knowing him to be sheltered by the might of my arm, you sought to kill him, vile and proud wretch!”
+Struck by the arrow, he fell to the earth in agony, then rose and sat up, beholding the Lord before him—dark-complexioned, matted locks bound upon his head, reddish eyes, with arrow fitted to his bow. Gazing at him again and again, he fixed his mind on Rāma’s feet; recognizing the Lord, he deemed his birth fruitful. With love in his heart and harsh words on his lips, he looked toward Rāma and spoke: “You took incarnation for the sake of dharma, Master, yet you slew me like a hunter! I am your enemy and Sugrīva is dear to you—for what fault, Lord, did you slay me?” Rāma replied, “Listen, fool. A younger brother’s wife, a sister, a son’s wife and a daughter must all be regarded alike. There is no sin in killing a man who looks at any of them with lust. Fool, you are exceedingly arrogant and paid no heed to your wife’s counsel. Knowing him to be sheltered by the might of my arm, you sought to kill him, vile and proud wretch!”
 
 ### Explanation
 
-Tulsīdās depicts Bāli’s outer reproach and inner reverence side by side, followed by Rāma’s uncompromising moral indictment. Rāma invokes traditional *dharmaśāstra* norms—equating a younger brother’s wife with a daughter and declaring a violator liable to capital punishment—while also citing Bāli’s arrogance toward Tārā’s counsel and his attack on a surrendered ally (*śaraṇāgata*).
+Bāli asks why Rāma struck him as a hunter would. Rāma answers by naming the close family ties that Bāli violated when he took his younger brother’s wife. He also holds Bāli responsible for attacking a man he knew to be under Rāma’s protection.
 
 ## 4.20
 
@@ -223,7 +229,7 @@ In this *dohā*, Bāli drops his legalistic challenge immediately, acknowledging
 
 ### Meaning
 
-Hearing his exceedingly gentle words, Rāma touched Bāli’s head with his hand: “I will make your body immovable and preserve your life.” Bāli replied: “Listen, treasure of compassion: birth after birth, sages strive, yet at their final hour ‘Rāma’ does not come to their lips. That Lord by the power of whose name Śaṅkara grants the same imperishable liberation to all in Kāśī has now come within sight of my own eyes; Lord, will such a rare conjunction ever occur again?”
+Hearing his exceedingly gentle words, Rāma touched Bāli’s head with his hand: “I will make your body endure. Keep your life.” Bāli replied: “Listen, treasure of compassion: birth after birth, sages strive, yet at their final hour ‘Rāma’ does not come to their lips. That Lord by the power of whose name Śaṅkara grants the same imperishable liberation to all in Kāśī has now come within sight of my own eyes; Lord, will such a rare conjunction ever occur again?”
 
 ### Explanation
 
@@ -233,9 +239,9 @@ Offered a restoration of life by Rāma’s touch, Bāli refuses, valuing death i
 
 ### Meaning
 
-“He whose virtues the Vedas continually sing, saying ‘Not this, not this’ (*neti neti*), whom sages after conquering breath, mind, and senses scarcely attain in meditation—he stands before my eyes! Knowing me to be under deep delusion, Lord, you said ‘Keep your body.’ What fool would stubbornly chop down a wish-fulfilling celestial tree to fence in a thorny acacia?” (1)
+“He whose virtues the Vedas continually sing, saying ‘Not this, not this’ (*neti neti*), whom sages after conquering breath, mind, and senses scarcely attain in meditation—he stands before my eyes! Knowing how deeply pride held me in its grip, Lord, you said ‘Keep your body.’ What fool would stubbornly chop down a wish-fulfilling celestial tree to fence in a thorny acacia?” (1)
 
-“Now, Lord, look upon me with compassion and grant the boon I ask: in whatever womb I may be born through karma, there may I love Rāma’s feet. This son of mine, Aṅgada, equal to me in modesty and strength, auspicious of promise—accept him, Lord, grasp him by the arm, O Master of gods and men, and make him your servant.” (2)
+“Now, Lord, look upon me with compassion and grant the boon I ask: in whatever womb I may be born through karma, there may I love Rāma’s feet. Lord, giver of all good, accept this son of mine, my equal in modesty and strength. Master of gods and men, take Aṅgada by the arm and make him your servant.” (2)
 
 ### Explanation
 
@@ -295,7 +301,7 @@ This *dohā* notes divine preparation for the exiles’ monsoon shelter on Prava
 
 ### Meaning
 
-The lovely forest bloomed with surpassing beauty, and swarms of bees hummed in greed for honey. Pleasing roots, fruits, and leaves became abundant from the moment the Lord arrived. Beholding the peerless, charming mountain, the sovereign of the gods dwelt there with his younger brother. Taking the forms of bees, birds, and deer, gods, *siddhas*, and sages served the Lord. The forest became an embodiment of auspiciousness from the moment the Lord of Ramā made his dwelling there. Upon a crystal rock, exceedingly bright and fair, the two brothers sat at ease, conversing on many themes—devotion, dispassion, royal polity, and spiritual discrimination. In the rainy season clouds overspread the sky, thundering most pleasantly.
+The lovely forest bloomed with surpassing beauty, and swarms of bees hummed in greed for honey. Tasty tubers, roots, fruits and fresh leaves became abundant from the moment the Lord arrived. Beholding the peerless, charming mountain, the sovereign of the gods dwelt there with his younger brother. Taking the forms of bees, birds, and deer, gods, *siddhas*, and sages served the Lord. The forest became an embodiment of auspiciousness from the moment the Lord of Ramā made his dwelling there. Upon a crystal rock, exceedingly bright and fair, the two brothers sat at ease, conversing on many themes—devotion, dispassion, royal polity, and spiritual discrimination. In the rainy season clouds overspread the sky, thundering most pleasantly.
 
 ### Explanation
 
@@ -325,7 +331,7 @@ Each phenomenon of the monsoon rain-cycle is paired with an ethical or spiritual
 
 ### Meaning
 
-“The green earth is choked with grass so that paths can no longer be discerned—just as authentic scriptures are obscured by disputations of hypocrisy.” (14)
+“Grass covers the green earth so thickly that you cannot make out the paths, just as the arguments of hypocrites obscure the true scriptures.” (14)
 
 ### Explanation
 
@@ -335,11 +341,11 @@ This *dohā* compares overgrown monsoon trails to true scriptural teachings buri
 
 ### Meaning
 
-“The croaking of frogs resounds delightfully in all four quarters, as though troops of Vedic students were chanting the Vedas. Many trees have put forth fresh shoots, like the mind of a spiritual aspirant when discrimination awakens. The *arka* and *javāsa* plants have lost their leaves, just as the enterprise of the wicked vanishes under good governance. Nowhere is dust to be found even if searched for, just as anger drives dharma far away. Rich with grain, how resplendent is the earth, like the prosperity of a generous benefactor! In the thick darkness of night fireflies glitter, as though an assembly of hypocrites had gathered. Under heavy downpours the field bunds burst and overflow, just as women go astray when left unchecked. Clever farmers weed their crops, just as the wise cast off delusion, pride, and arrogance. The *cakravāka* bird is nowhere to be seen, just as dharma flees on encountering the Kali age. Rain falls on barren saline soil, yet not a blade of grass sprouts—just as lust never arises in the heart of Hari’s devotee. Teeming with varied creatures the earth shines, as subjects flourish under a righteous king. Travelers everywhere halt in exhaustion, just as the senses grow still when spiritual knowledge dawns.”
+“The croaking of frogs resounds delightfully in all four quarters, as though troops of Vedic students were chanting the Vedas. Many trees have put forth fresh shoots, like the mind of a spiritual aspirant when discrimination awakens. The *arka* and *javāsa* plants have lost their leaves, just as the enterprise of the wicked vanishes under good governance. Nowhere is dust to be found even if searched for, just as anger drives dharma far away. Rich with grain, how resplendent is the earth, like the prosperity of a generous benefactor! In the thick darkness of night fireflies glitter, as though an assembly of hypocrites had gathered. Under heavy downpours the field bunds burst and overflow, just as women go astray when they become independent. Clever farmers weed their crops, just as the wise cast off delusion, pride, and arrogance. The *cakravāka* bird is nowhere to be seen, just as dharma flees on encountering the Kali age. Rain falls on barren saline soil, yet not a blade of grass sprouts—just as lust never arises in the heart of Hari’s devotee. Teeming with varied creatures the earth shines, as subjects flourish under a righteous king. Travelers everywhere halt in exhaustion, just as the senses grow still when spiritual knowledge dawns.”
 
 ### Explanation
 
-Continuing the monsoon cycle, Tulsīdās pairs rural agricultural sights—croaking frogs, leafing trees, weeded fields, overflowing bunds, barren *ūṣara* land, and halted travelers—with religious, moral, and social analogies, reflecting traditional *nīti* views alongside Vedāntic and Vaiṣṇava teachings.
+Rāma compares the frogs to students reciting the Vedas, the farmers weeding their fields to the wise casting off pride, and the breached field banks to women gaining independence. The earth is described as rich in grain, reading *sasya* for the printed *sasi*.
 
 ## 4.33
 
@@ -361,7 +367,7 @@ This twin *dohā* closes the monsoon sequence, linking scattering clouds to a fa
 
 ### Explanation
 
-Rāma shifts to *śarad-ṛtu* (autumn), reading its white *kāśa* plumes, clear streams, migrating *khañjana* wagtails, and cloudless skies as emblems of contentment, detachment, wise governance, and the rarity of pure *bhakti*.
+The white plumes of the reeds are the grey hair of the ageing rainy season. The water on the roads disappears as greed does when a person is content. In the line about the clear sky the source reads *dhana*, “wealth.” The image suggests *ghana*, “cloud.”
 
 ## 4.35
 
@@ -377,7 +383,7 @@ This *dohā* depicts the resumption of travel after the rains as an image of the
 
 ### Meaning
 
-“Happy are the fish in fathomless waters, as in Hari’s shelter there is not a single hindrance. With lotuses in full bloom, how splendid is the lake—like the attributeless (*nirguṇa*) Brahman when it becomes endowed with attributes (*saguṇa*). Vocal bees hum peerlessly, and lovely birds sing in varied notes. Seeing the night, the *cakravāka* grieves at heart, just as a wicked man grieves at seeing another’s prosperity. The *cātaka* cries out in intense thirst, just as an enemy of Śaṅkara never finds peace. The moon dispels the heat of autumn nights, just as the sight of a saint drives away sin. Beholding the moon, flocks of *cakora* birds gaze upward, just as Hari’s devotees gaze on attaining Hari. Mosquitoes and gnats have vanished in dread of the cold, just as an entire lineage perishes through enmity toward *brāhmaṇas*.”
+“Happy are the fish in fathomless waters, as in Hari’s shelter there is not a single hindrance. With lotuses in full bloom, how splendid is the lake—like the attributeless (*nirguṇa*) Brahman when it becomes endowed with attributes (*saguṇa*). Vocal bees hum peerlessly, and lovely birds sing in varied notes. Seeing the night, the *cakravāka* grieves at heart, just as a wicked man grieves at seeing another’s prosperity. The *cātaka* cries out in intense thirst, just as an enemy of Śaṅkara never finds peace. At night the moon dispels the heat of the autumn sun, just as the sight of a saint drives away sin. Beholding the moon, flocks of *cakora* birds gaze upward, just as Hari’s devotees gaze on attaining Hari. Mosquitoes and gnats have vanished in dread of the cold, just as an entire lineage perishes through enmity toward *brāhmaṇas*.”
 
 ### Explanation
 
@@ -437,7 +443,7 @@ This *dohā* captures Lakṣmaṇa’s menacing ultimatum and the young crown pr
 
 ### Meaning
 
-Bowing his head at his feet, Aṅgada entreated him, and Lakṣmaṇa extended his arm in assurance of safety. Hearing that Lakṣmaṇa was enraged, the monkey king spoke, agitated with fear: “Listen, Hanumān: take Tārā with you, make entreaty, and pacify the prince.” Going with Tārā, Hanumān saluted Lakṣmaṇa’s feet and extolled the Lord’s fair renown. With humble entreaties they brought him into the palace, washed his feet, and seated him upon a couch. Then the monkey king bowed his head at his feet, and Lakṣmaṇa grasped his arm and clasped him to his neck: “Lord, there is no intoxication like sensual enjoyment—in an instant it infatuates even the mind of a sage.” Hearing his humble words, Lakṣmaṇa was pleased and reassured him in many ways, while the son of the Wind related everything about how the bands of messengers had already set out.
+Bowing his head at his feet, Aṅgada entreated him, and Lakṣmaṇa extended his arm in assurance of safety. Hearing that Lakṣmaṇa was enraged, the monkey king spoke, agitated with fear: “Listen, Hanumān: take Tārā with you, make entreaty, and pacify the prince.” Going with Tārā, Hanumān saluted Lakṣmaṇa’s feet and extolled the Lord’s fair renown. With humble entreaties they brought him into the palace, washed his feet, and seated him upon a couch. Then the monkey king bowed his head at his feet, and Lakṣmaṇa took him by the arm and embraced him. Sugrīva said, “Lord, nothing intoxicates like the pleasures of the senses. In an instant they can bewilder even a sage.” Hearing his humble words, Lakṣmaṇa was pleased and reassured him in many ways, while the son of the Wind related everything about how the bands of messengers had already set out.
 
 ### Explanation
 
@@ -477,7 +483,7 @@ This *dohā* marks the arrival of the vast *vānara* hosts summoned from across 
 
 ### Meaning
 
-Umā, I myself beheld that monkey army—he is a fool who tries to count it. Coming, they bow their heads at Rāma’s feet, and gazing upon his face, all feel blessed with a true protector. Not a single monkey in the army was there whose welfare Rāma did not ask after. Nor is this any exaggeration of the Lord’s greatness—Raghunātha is the cosmic form (*viśvarūpa*) and all-pervading. Having received his command, they stood on every side, and Sugrīva instructed them all: “For Rāma’s work and at my entreaty, let the monkey bands go forth in all four directions. Go search for Janaka’s daughter and return within one month, brothers! Whoever oversteps the deadline and returns without finding news shall deserve death at my hands.”
+Umā, I myself beheld that monkey army—he is a fool who tries to count it. Coming, they bow their heads at Rāma’s feet, and gazing upon his face, all feel blessed with a true protector. Not a single monkey in the army was there whose welfare Rāma did not ask after. This is no great feat for the Lord. The universe is his form and he pervades it all. Having received his command, they stood on every side, and Sugrīva instructed them all: “For Rāma’s work and at my entreaty, let the monkey bands go forth in all four directions. Go search for Janaka’s daughter and return within one month, brothers! Whoever oversteps the deadline and returns without finding news shall deserve death at my hands.”
 
 ### Explanation
 
@@ -497,11 +503,11 @@ This *dohā* singles out the leaders of the crucial southern expedition, since R
 
 ### Meaning
 
-“Listen, Nīla, Aṅgada, Hanumān, and wise, steadfast-minded Jāmbavān: all you great warriors together go south and inquire of everyone for news of Sītā. In thought, word, and deed devise the means to accomplish Rāmacandra’s work. Serve the sun from behind and fire from the front, but serve a master with one’s whole being, casting off deceit; renouncing Māyā, serve the higher world, so that all sorrows born of worldly existence may cease. This is the fruit of assuming a body, brothers: leaving aside all selfish desires, worship Rāma. He alone is discerning and supremely fortunate who loves Raghuvīra’s feet.” Asking leave and bowing their heads at his feet, they departed joyfully, remembering Raghurāya. Afterward, the son of the Wind bowed his head; knowing the task ahead, the Lord called him close, touched his head with his lotus hand, and gave him his signet ring, knowing him to be his true servant: “Console Sītā in many ways, tell her of my strength and my pangs of separation, and return swiftly.” Counting his birth fulfilled, Hanumān departed bearing the treasure of compassion in his heart. Even though the Lord knows everything, the Savior of the gods observes royal statecraft.
+“Listen, Nīla, Aṅgada, Hanumān, and wise, steadfast-minded Jāmbavān: all you great warriors together go south and inquire of everyone for news of Sītā. In thought, word, and deed devise the means to accomplish Rāmacandra’s work. Turn your back to the warmth of the sun and your chest to the warmth of a fire. Serve your master with your whole heart, free of deceit; renouncing Māyā, serve the higher world, so that all sorrows born of worldly existence may cease. This is the fruit of assuming a body, brothers: leaving aside all selfish desires, worship Rāma. He alone is discerning and supremely fortunate who loves Raghuvīra’s feet.” Asking leave and bowing their heads at his feet, they departed joyfully, remembering Raghurāya. Afterward, the son of the Wind bowed his head; knowing the task ahead, the Lord called him close, touched his head with his lotus hand, and gave him his signet ring, knowing him to be his true servant: “Console Sītā in many ways, tell her of my strength and my pangs of separation, and return swiftly.” Counting his birth fulfilled, Hanumān departed bearing the treasure of compassion in his heart. Even though the Lord knows everything, the Savior of the gods observes royal statecraft.
 
 ### Explanation
 
-Sugrīva delivers a crisp maxim of loyalty (*svāmi-sevā*)—unlike sun or fire, a master is served without duplicity—and links worldly duty to *bhakti*. Rāma privately entrusts his inscribed ring to Hanumān as credential and consolation for Sītā, demonstrating *rājanīti* even alongside omniscience.
+The saying about the sun and fire tells a servant how to approach his master. Each source of warmth calls for one side of the body. Service calls for the whole person. Rāma entrusts his ring to Hanumān to take to Sītā. The preceding couplet names Nala among those summoned. Here Sugrīva addresses Nīla.
 
 ## 4.49
 
@@ -577,7 +583,7 @@ This *dohā* states Tulsīdās’s central doctrinal thesis on divine incarnatio
 
 ### Meaning
 
-As they were conversing in this manner in varied ways, Sampāti heard them from a mountain cave. Stepping out and seeing so many monkeys, he thought: “The Lord of the world has sent me food! Today I shall devour them all; many days have passed and I am dying of hunger. Never before did I find enough food to fill my belly; today Providence has supplied it all at once.” Hearing the vulture’s words, the monkeys trembled: “Now our death is certain, we know!” All the monkeys rose on seeing the vulture, and deep anxiety filled Jāmbavān’s mind. Reflecting in his heart, Aṅgada said: “None is as blessed as Jaṭāyu, who gave up his body for Rāma’s cause and went to Hari’s abode, supremely fortunate!” Hearing the bird-hero’s name spoken with joy and sorrow, Sampāti approached; the monkeys felt afraid. Granting them assurance of safety, he came near and questioned them, and they told him the entire story. Hearing of his brother’s deed, Sampāti praised Raghupati’s glory in many ways.
+As they were conversing in this manner in varied ways, Sampāti heard them from a mountain cave. Stepping out and seeing so many monkeys, he thought: “The Lord of the world has sent me food! Today I shall devour them all; many days have passed and I am dying of hunger. Never before did I find enough food to fill my belly; today Providence has supplied it all at once.” Hearing the vulture’s words, the monkeys trembled: “Now our death is certain, we know!” All the monkeys rose on seeing the vulture, and deep anxiety filled Jāmbavān’s mind. Reflecting in his heart, Aṅgada said: “None is as blessed as Jaṭāyu, who gave up his body for Rāma’s cause and went to Hari’s abode, supremely fortunate!” Hearing these words, the bird approached with mingled joy and grief; the monkeys felt afraid. Granting them assurance of safety, he came near and questioned them, and they told him the entire story. Hearing of his brother’s deed, Sampāti praised Raghupati’s glory in many ways.
 
 ### Explanation
 
@@ -587,7 +593,7 @@ Aṅgada’s casual eulogy of Jaṭāyu’s martyrdom reverses impending doom: t
 
 ### Meaning
 
-“Take me to the seashore that I may offer water-libations (*tilāñjali*) to him; by my words I shall assist you, and going there you will find her whom you seek.” (27)
+“Take me to the seashore that I may offer water with sesame seeds (*tilāñjali*) to him; by my words I shall assist you, and going there you will find her whom you seek.” (27)
 
 ### Explanation
 
@@ -617,7 +623,7 @@ This *dohā* explains how Sampāti can verify Sītā’s presence across the oce
 
 ### Meaning
 
-“Whoever leaps across the hundred-*yojana* ocean and is foremost in wisdom shall accomplish Rāma’s work. Look at me and take heart in your minds—see what has become of my body by Rāma’s grace! Even sinners who remember his name cross the utterly boundless ocean of worldly existence; you are his very messengers—cast off faintheartedness, enshrine Rāma in your hearts, and devise a plan.” When the vulture, brother of Garuḍa’s kin, departed after speaking thus, great wonder filled their minds. Each one declared his own strength, yet harbored doubt about reaching the farther shore. “I have grown old,” said the king of bears (Jāmbavān); “not a trace of my former strength remains in my body. When the slayer of Khara assumed the three-strided Trivikrama form, then I was young and of mighty strength.”
+“Whoever leaps across the hundred-*yojana* ocean and is foremost in wisdom shall accomplish Rāma’s work. Look at me and take heart in your minds—see what has become of my body by Rāma’s grace! Even sinners who remember his name cross the utterly boundless ocean of worldly existence; you are his very messengers—cast off faintheartedness, enshrine Rāma in your hearts, and devise a plan.” O Garuḍa, when the vulture had said this and gone, they were filled with wonder. Each one declared his own strength, yet harbored doubt about reaching the farther shore. “I have grown old,” said the king of bears (Jāmbavān); “not a trace of my former strength remains in my body. When the slayer of Khara assumed the three-strided Trivikrama form, then I was young and of mighty strength.”
 
 ### Explanation
 
@@ -631,7 +637,7 @@ As Sampāti’s wings sprout anew before their eyes, he urges the monkeys to mat
 
 ### Explanation
 
-In the closing *dohā* of *Kiṣkindhā-kāṇḍa*, Jāmbavān recalls having circled the cosmic Trivikrama form seven times in under forty-eight minutes, setting the stage for his awakening of Hanumān’s forgotten strength at the threshold of *Sundara-kāṇḍa*. [1]
+Jāmbavān recalls the time when Viṣṇu grew to cosmic size to take his three strides. In the time it took to bind Bali, Jāmbavān ran round the Lord seven times. The source prints *dharī* where the time unit *ghaṛī* seems intended. [1]
 
 ## Sources
 

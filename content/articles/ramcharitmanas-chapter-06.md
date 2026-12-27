@@ -22,7 +22,7 @@ Each **Meaning** provides a direct English translation of the Sanskrit invocatio
 
 ### Meaning
 
-I adore Rāma—worshipped by the foe of Kāma (Śiva), remover of worldly fear, a lion to the rutting elephant of Time (Kāla), sovereign among yogīs, attainable through knowledge, treasure-house of virtues, unconquered, attributeless (*nirguṇa*) and immutable, beyond Māyā, Lord of the gods, intent on slaying the wicked, sole deity of the host of Brāhmaṇas, radiant as a white lotus, lotus-eyed, and Lord appearing in the form of an earthly king. (1)
+I adore Rāma—worshipped by the foe of Kāma (Śiva), remover of worldly fear, a lion to the rutting elephant of Time (Kāla), sovereign among yogīs, attainable through knowledge, treasure-house of virtues, unconquered, attributeless (*nirguṇa*) and immutable, beyond Māyā, Lord of the gods, intent on slaying the wicked, sole deity of the host of Brāhmaṇas, bright as jasmine, lotus-eyed, and Lord appearing in the form of an earthly king. (1)
 
 I praise the praiseworthy Śaṅkara—white as conch and moon, of exceedingly handsome form, clad in a tiger’s skin, wearing dreadful serpents black as death as ornaments, dear to the Gaṅgā and the crescent moon, Lord of Kāśī, destroyer of the mass of Kali-age impurities, wish-fulfilling tree of blessedness, consort of Girijā, treasure-house of virtues, and slayer of Kandarpa (Cupid). (2)
 
@@ -30,13 +30,13 @@ May that Śambhu, who bestows upon the good even liberation (*kaivalya*) though 
 
 ### Explanation
 
-*Laṅkā-kāṇḍa* opens with three Sanskrit *maṅgalācaraṇa* ślokas honoring both Rāma and Śiva—anticipating the canto’s opening episode in which Rāma establishes the Śiva-liṅga at Rāmeśvara and affirms the inseparable bond between devotion to Hari and devotion to Hara.
+The first prayer honors Rāma, whom Śiva worships. The next two honor Śiva. Rāma will soon establish a shrine to Śiva at the bridge. “Bright as jasmine” assumes *kundāvadātam* for the difficult *kandāvadātam* in this text.
 
 ## 6.2
 
 ### Meaning
 
-Moments, winks, and atoms, *yugas*, years, and *kalpas* are His fierce arrows—why, O mind, do you not worship that Rāma whose bow is Time (*Kāla*) itself? Hearing the Ocean’s words, the Lord Rāma summoned His ministers and spoke thus: “Why delay any longer? Build a bridge so the army may cross.” “Listen, banner of the Solar race,” said Jāmbavān with joined palms, “Lord, your Name is the bridge by ascending which mortals cross the ocean of worldly existence.”
+Moments, blinks of an eye and the smallest divisions of time, *yugas*, years, and *kalpas* are His fierce arrows—why, O mind, do you not worship that Rāma whose bow is Time (*Kāla*) itself? Hearing the Ocean’s words, the Lord Rāma summoned His ministers and spoke thus: “Why delay any longer? Build a bridge so the army may cross.” “Listen, banner of the Solar race,” said Jāmbavān with joined palms, “Lord, your Name is the bridge by ascending which mortals cross the ocean of worldly existence.”
 
 ### Explanation
 
@@ -46,7 +46,7 @@ Following the Ocean’s submission at the end of *Sundara-kāṇḍa*, Rāma ord
 
 ### Meaning
 
-“How long could it take to cross this little pool?” Hearing this, the son of the Wind spoke again: “The great submarine fire of the Lord’s majesty first dried up the waters of the ocean; then the streams of tears shed by the wives of your enemies filled it again, and through them it became salty!” Hearing Hanumān’s clever conceit, the monkeys rejoiced as they gazed toward Raghupati. Then Jāmbavān called the two brothers Nala and Nīla and told them the whole matter: “Remembering Rāma’s majesty in your hearts, build the bridge—there will be no effort in it.” Then he called together the troop of monkeys: “Listen, all of you, to a request of mine: enshrine Rāma’s lotus feet in your hearts and perform a marvel, bears and monkeys! Run forth, fierce bands of monkeys, and bring groves of trees and mountains!” Hearing this, monkeys and bears rushed off raising shouts of “Victory to Raghubīra’s host of majesty!”
+“How long could it take to cross this little pool?” Hearing this, the son of the Wind spoke again: “The great submarine fire of the Lord’s majesty first dried up the waters of the ocean; then the streams of tears shed by the wives of your enemies filled it again, and through them it became salty!” Hearing Hanumān’s clever conceit, the monkeys rejoiced as they gazed toward Raghupati. Then Jāmbavān called the two brothers Nala and Nīla and told them the whole matter: “Remembering Rāma’s majesty in your hearts, build the bridge—there will be no effort in it.” Then he called together the troop of monkeys: “Listen, all of you, to a request of mine: enshrine Rāma’s lotus feet in your hearts and perform a marvel, bears and monkeys! Run forth, fierce bands of monkeys, and bring groves of trees and mountains!” Hearing this, monkeys and bears rushed off raising shouts of “Victory to Rāma, the very embodiment of might!”
 
 ### Explanation
 
@@ -66,7 +66,7 @@ This *dohā* establishes the brisk division of labor: the *vānara* and *ṛkṣ
 
 ### Meaning
 
-The monkeys brought huge mountains and handed them over, and Nala and Nīla caught them like balls. Seeing the exceedingly beautiful construction of the bridge, the Treasure-house of Compassion smiled and spoke these words: “Supremely lovely and excellent is this spot; its glory is boundless and beyond description. I shall establish Śambhu here—such is the cherished resolve in my heart.” Hearing this, Sugrīva sent many messengers and invited all the eminent sages. Having installed the *liṅga* and worshipped it according to Vedic rite, Rāma declared: “No one is as dear to me as Śiva. He who is hostile to Śiva yet calls himself my devotee—that man never attains me even in a dream. He who is averse to Śaṅkara and desires my devotion is destined for hell, a fool of shallow intellect.”
+The monkeys brought huge mountains and handed them over, and Nala and Nīla caught them like balls. Seeing the exceedingly beautiful construction of the bridge, the Treasure-house of Compassion smiled and spoke these words: “Supremely lovely and excellent is this spot; its glory is boundless and beyond description. I shall establish Śambhu here—such is the cherished resolve in my heart.” Hearing this, Sugrīva sent many messengers and invited all the eminent sages. Having installed the *liṅga* and worshipped it in the prescribed manner, Rāma declared: “No one is as dear to me as Śiva. He who is hostile to Śiva yet calls himself my devotee—that man never attains me even in a dream. He who is averse to Śaṅkara and desires my devotion is destined for hell, a fool of shallow intellect.”
 
 ### Explanation
 
@@ -76,7 +76,7 @@ At the bridgehead (Rāmeśvara), Rāma installs and worships a Śiva-liṅga and
 
 ### Meaning
 
-“Those who love Śaṅkara yet are hostile to me, and those who are hostile to Śiva yet claim to be my servants—such men dwell in terrible hell for a whole *kalpa*.” (2)
+“Those dear to Śaṅkara yet are hostile to me, and those who are hostile to Śiva yet claim to be my servants—such men dwell in terrible hell for a whole *kalpa*.” (2)
 
 ### Explanation
 
@@ -106,7 +106,7 @@ Through Śrī Raghubīra’s majesty, stones crossed the ocean; fools indeed are
 
 ### Meaning
 
-Having built the bridge, they made it exceedingly firm; seeing it, the Treasure-house of Compassion was pleased at heart. The army marched across in numbers beyond description, crowds of monkey warriors roaring. Ascending near the bridge, the merciful Lord Raghunātha gazed upon the vastness of the ocean. To behold the Lord, root of compassion, all the multitudes of sea-creatures appeared—crocodiles, sharks, various great fish and sea-serpents with vast bodies a hundred *yojanas* long, including some that devour those others, and some that tremble in terror of those. Gazing upon the Lord, they would not stir even when pushed away; delighted in mind, all became blissful. Beneath their crowding the water could not be seen, so absorbed were they in beholding Hari’s form. Having received the Lord’s command, the army moved forward; who can describe the immensity of the monkey host?
+Having built the bridge, they made it exceedingly firm; seeing it, the Treasure-house of Compassion was pleased at heart. The army marched across in numbers beyond description, crowds of monkey warriors roaring. Ascending near the bridge, the merciful Lord Raghunātha gazed upon the vastness of the ocean. To behold the Lord, root of compassion, all the multitudes of sea-creatures appeared—sea monsters, crocodiles, fish of many kinds and serpents with vast bodies a hundred *yojanas* long, and others that devour even these. Those predators in turn feared still others. Gazing upon the Lord, they would not stir even when pushed away; delighted in mind, all became blissful. Beneath their crowding the water could not be seen, so absorbed were they in beholding Hari’s form. Having received the Lord’s command, the army moved forward; who can describe the immensity of the monkey host?
 
 ### Explanation
 
@@ -126,7 +126,7 @@ The crowding on the causeway forces airborne monkeys overhead and daring ones to
 
 ### Meaning
 
-Beholding this wondrous sight, the two brothers smiled as the merciful Raghurāya walked across. With the army Raghubīra disembarked; the throng of monkey commanders defies telling. On the far shore of the ocean the Lord pitched camp and gave command to all the monkeys: “Go eat pleasant fruits and roots.” Hearing this, bears and monkeys ran hither and thither. Every tree bore fruit for Rāma’s sake, abandoning the normal course of season and off-season. They ate sweet fruits, shook the trees, and hurled mountain peaks toward Laṅkā. Wherever they found a roaming *rākṣasa*, they all surrounded him and made him dance many dances; biting off his nose and ears with their teeth, they proclaimed the Lord’s fair renown and then let him go. Those whose noses and ears were severed went and told Rāvaṇa everything. Hearing of the bridging of the ocean, the Ten-headed one spoke out in distress.
+Beholding this wondrous sight, the two brothers smiled as the merciful Raghurāya walked across. Rāma reached the far bank with his army. Who could describe the throng of monkey captains? On the far shore of the ocean the Lord pitched camp and gave command to all the monkeys: “Go eat pleasant fruits and roots.” Hearing this, bears and monkeys ran hither and thither. Every tree bore fruit for Rāma’s sake, abandoning the normal course of season and off-season. They ate sweet fruits, shook the trees, and hurled mountain peaks toward Laṅkā. Wherever they found a roaming *rākṣasa*, they all surrounded him and made him dance many dances; biting off his nose and ears with their teeth, they proclaimed the Lord’s fair renown and then let him go. Those whose noses and ears were severed went and told Rāvaṇa everything. Hearing of the bridging of the ocean, the Ten-headed one spoke out in distress.
 
 ### Explanation
 
@@ -136,17 +136,17 @@ Once Rāma lands on Laṅkā’s shore, nature responds with out-of-season fruit
 
 ### Meaning
 
-“What! He has bridged the *vananidhi*, *nīranidhi*, *jaladhi*, *sindhu*, *vārīśa*! Truly—has he bridged the *toyanidhi*, *kampati*, *udadhi*, *payodhi*, *nadīśa*?” (5)
+“He bridged the treasury of waters, the store of water, the reservoir of waters, the ocean, the lord of waters? Truly? The treasury of water, the lord of water, the sea, the expanse of water, the lord of rivers?” (5)
 
 ### Explanation
 
-Tulsīdās depicts Rāvaṇa’s shock and denial by having him rattle off ten synonyms for the ocean in disbelief.
+The ten mouths of Rāvaṇa have just opened in alarm. He tries ten names for the sea, one for each mouth, as if he can hardly believe what he has heard.
 
 ## 6.13
 
 ### Meaning
 
-Then, realizing his own agitation, he smiled and went inside his palace, putting fear out of mind. Mandodarī heard that the Lord had come and had playfully had the ocean bridged. Taking her husband by the hand, she brought him to her apartment and spoke exceedingly winning words. Bowing her head to his feet and spreading her garment’s hem in supplication, she said: “Listen to my words, beloved, casting aside anger. Lord, enmity should be waged only with one whom one can defeat in intellect and strength. What is the difference between you and Raghupati? Truly, like that between a firefly and the sun! He who slew the exceedingly mighty Madhu and Kaiṭabha, who destroyed the great heroes among Diti’s sons, who bound Bali and slew Sahasrabāhu—that very One has incarnated to lift the earth’s burden. Do not oppose Him, Lord, in whose hands lie Time, Karma, and every living soul.”
+Then, realizing his own agitation, he smiled and went inside his palace, putting fear out of mind. Mandodarī heard that the Lord had come and had made light work of bridging the ocean. Taking her husband by the hand, she brought him to her apartment and spoke exceedingly winning words. Bowing her head to his feet and spreading her garment’s hem in supplication, she said: “Listen to my words, beloved, casting aside anger. Lord, enmity should be waged only with one whom one can defeat in intellect and strength. What is the difference between you and Raghupati? Truly, like that between a firefly and the sun! He who slew the exceedingly mighty Madhu and Kaiṭabha, who destroyed the great heroes among Diti’s sons, who bound Bali and slew the thousand-armed king—that very One has incarnated to lift the earth’s burden. Do not oppose Him, Lord, in whose hands lie Time, Karma, and every living soul.”
 
 ### Explanation
 
@@ -206,7 +206,7 @@ Rāvaṇa’s son (here presented as his son/commander Prahasta, echoing the cou
 
 ### Meaning
 
-“The foolish ministers speak only what pleases their master (*ṭhakurasohātī*); Lord, nothing is achieved in that way. Crossing the ocean, a single monkey came; everyone sang of his deeds inwardly—none of you had any appetite left then! While he was burning the city, why did you not seize and eat him? Those ministers offered advice that sounds sweet at first and brings grief afterward. He who sportively had the ocean bridged and has descended upon Mount Suvela with his army—they boast with puffed cheeks, ‘Brother, we will eat that man!’ Dear father, listen to my words with the utmost respect; do not take me in your heart to be a coward. Multitudes in this world speak and listen to pleasing words; few, Lord, are those who speak or heed words that are supremely wholesome though harsh to hear. Hear sound policy: first send an envoy (*basīṭha*), return Sītā, and then make peace.”
+“The foolish ministers speak only what pleases their master (*ṭhakurasohātī*); Lord, nothing is achieved in that way. Crossing the ocean, a single monkey came; everyone sang of his deeds inwardly—none of you had any appetite left then! While he was burning the city, why did you not seize and eat him? Those ministers offered advice that sounds sweet at first and brings grief afterward. He had the sea bridged as easily as a game and landed with his army on Suvela. Tell me, brother, are we going to eat that man? They all puff out their cheeks and boast. Dear father, listen to my words with the utmost respect; do not take me in your heart to be a coward. Multitudes in this world speak and listen to pleasing words; few, Lord, are those who speak or heed words that are supremely wholesome though harsh to hear. Hear sound policy: first send an envoy (*basīṭha*), return Sītā, and then make peace.”
 
 ### Explanation
 
@@ -216,7 +216,7 @@ Prahasta exposes the hypocrisy of the courtiers who panicked before Hanumān alo
 
 ### Meaning
 
-“If upon receiving his wife he turns back, do not prolong the quarrel; otherwise, father, let us meet him in battle on the field and fight resolutely to the death!” (9)
+“If upon receiving his wife he turns back, do not prolong the quarrel; otherwise, father, let us meet him in battle on the field and press our attack with all our strength!” (9)
 
 ### Explanation
 
@@ -226,11 +226,11 @@ Prahasta’s counsel is pragmatic rather than timid: try honorable restitution f
 
 ### Meaning
 
-“If you accept this counsel of mine, Lord, your fair fame in the world is assured either way.” Ten-necked Rāvaṇa spoke angrily to his son: “Fool, who taught you such thinking? Already fear has entered your heart—son, at the root of the bamboo has sprouted a *ghamoī* weed!” Hearing his father’s exceedingly harsh and terrible words, he left for his palace speaking sternly: “Wholesome advice does not taste good to you, just as medicine does not please one doomed by Time.” Knowing it was evening, Ten-headed Rāvaṇa went to his pavilion, admiring his twenty arms. Above the peak of Laṅkā stood a palace-terrace where a wondrous pleasure-arena was held; going there, Rāvaṇa took his seat, and Kinnaras began singing his praises while cymbals, *pakhāwaj* drums, and *vīṇās* sounded and skilled *apsarās* danced.
+“If you accept this counsel of mine, Lord, your fair fame in the world is assured either way.” Ten-necked Rāvaṇa spoke angrily to his son: “Fool, who taught you such thinking? Already you have doubts! Son, you have become a *ghamoī* at the root of the bamboo!” Hearing his father’s exceedingly harsh and terrible words, he left for his palace speaking sternly: “Wholesome advice does not taste good to you, just as medicine does not please one doomed by Time.” Knowing it was evening, Ten-headed Rāvaṇa went to his pavilion, admiring his twenty arms. Above the peak of Laṅkā stood a palace-terrace where a wondrous pleasure-arena was held; going there, Rāvaṇa took his seat, and Kinnaras began singing his praises while cymbals, *pakhāwaj* drums, and *vīṇās* sounded and skilled *apsarās* danced.
 
 ### Explanation
 
-Rāvaṇa scorns his son’s advice as cowardice unworthy of his lineage and retreats to an evening spectacle of music and dance atop Laṅkā’s heights.
+Rāvaṇa treats his son’s advice as a threat to the family. The precise sense of *ghamoī* is uncertain. The image suggests a growth at the root of the bamboo that harms it. Prahasta replies that his father is like a dying man who refuses his medicine.
 
 ## 6.22
 

@@ -35,7 +35,7 @@ I bow to the son of the Wind, beloved devotee of Raghupati, abode of peerless st
 
 ### Meaning
 
-Jāmbavān’s pleasing words deeply delighted Hanumān’s heart: “Wait for me until then, brothers, enduring hardship and eating roots and fruits, until I return after seeing Sītā; our task will be accomplished—I feel extraordinary joy.” So saying and bowing his head to all, he set out joyfully, enshrining Raghunātha in his heart. On the seashore stood a lovely mountain; in sport he leaped up and climbed upon it. Remembering Raghuvīra again and again, the son of the Wind sprang forward with mighty force. The mountain upon which Hanumān planted his foot plunged instantly into Pātāla. Like the unfailing arrow of Raghupati, in that very manner sped Hanumān. Recognizing him as Raghupati’s messenger, the Ocean said to Mount Maināka: “Become a place to relieve his fatigue!”
+Jāmbavān’s pleasing words deeply delighted Hanumān’s heart: “Brothers, wait for me until I have seen Sītā and returned. Bear the hardship and live on tubers, roots and fruit. Our work will succeed. I feel such joy!” So saying and bowing his head to all, he set out joyfully, enshrining Raghunātha in his heart. On the seashore stood a lovely mountain; in sport he leaped up and climbed upon it. Remembering Raghuvīra again and again, the son of the Wind sprang forward with mighty force. The mountain upon which Hanumān planted his foot plunged instantly into Pātāla. Like the unfailing arrow of Raghupati, in that very manner sped Hanumān. Recognizing him as Raghupati’s messenger, the Ocean said to Mount Maināka: “Become a place to relieve his fatigue!”
 
 ### Explanation
 
@@ -55,7 +55,7 @@ This *dohā* encapsulates Hanumān’s single-minded service: he honors Maināka
 
 ### Meaning
 
-As the son of the Wind sped on, the gods beheld him and, wishing to test his extraordinary strength and intelligence, sent Surasā, mother of serpents, who came and spoke these words: “Today the gods have given me my meal.” Hearing her words, the son of the Wind replied: “Let me accomplish Rāma’s work and return; once I have delivered news of Sītā to the Lord, I will come back and enter your mouth—I speak the truth, mother, let me go.” By no means would she let him pass: “You shall not escape my jaws.” Said Hanumān: “Then devour me!” She stretched her mouth to a full *yojana*; the monkey expanded his body to twice that size. She opened her mouth sixteen *yojanas* wide; instantly the son of the Wind became thirty-two. As Surasā kept enlarging her mouth, the monkey displayed a form twice as large. When she made her mouth a hundred *yojanas* wide, the son of the Wind assumed an exceedingly tiny form, entered her mouth, came right back out, bowed his head, and asked her leave: “I have discovered the secret of that intelligence and strength for which the gods sent me.”
+As the son of the Wind sped on, the gods beheld him and, wishing to test his extraordinary strength and intelligence, sent Surasā, mother of serpents, who came and spoke these words: “Today the gods have given me my meal.” Hearing her words, the son of the Wind replied: “Let me accomplish Rāma’s work and return; once I have delivered news of Sītā to the Lord, I will come back and enter your mouth—I speak the truth, mother, let me go.” Nothing he said would persuade her to let him pass. “Why don’t you swallow me?” Hanumān asked. She stretched her mouth to a full *yojana*; the monkey expanded his body to twice that size. She opened her mouth sixteen *yojanas* wide; instantly the son of the Wind became thirty-two. As Surasā kept enlarging her mouth, the monkey displayed a form twice as large. When she made her mouth a hundred *yojanas* wide, the son of the Wind assumed an exceedingly tiny form, entered her mouth and came straight out again. He asked her leave and bowed his head. Surasā said, “Now I have learned what the gods sent me to discover, the measure of your wit and strength.”
 
 ### Explanation
 
@@ -75,7 +75,7 @@ This *dohā* seals Surasā’s test with her formal blessing upon Hanumān’s m
 
 ### Meaning
 
-In the ocean dwelt a demoness who by magic seized birds flying through the sky. Looking into the water at the reflection of creatures soaring in the air, she would seize their shadow so they could not fly, and thus continually devoured sky-farers. She practiced that same deceit on Hanumān; the monkey instantly saw through her trick. Slaying her, the heroic, steadfast son of the Wind crossed to the farther shore of the ocean. Arriving there, he beheld the beauty of the woods, where bees hummed in greed for honey. Pleasing trees of many kinds bore fruits and flowers, and seeing herds of birds and deer gladdened his mind. Seeing a massive mountain ahead, he ran and climbed up it, casting aside fear. Umā, this was no mere greatness of the monkey—it was the majesty of the Lord, which devours Death himself! Climbing the mountain, he beheld Laṅkā—an extraordinary fortress beyond description, towering high with the ocean on all four sides and a supreme radiance from its golden walls.
+In the ocean dwelt a demoness who by magic seized birds flying through the sky. Looking into the water at the reflection of creatures soaring in the air, she would seize their shadow so they could not fly, and thus continually devoured sky-farers. She practiced that same deceit on Hanumān; the monkey instantly saw through her trick. Slaying her, the heroic, steadfast son of the Wind crossed to the farther shore of the ocean. Arriving there, he beheld the beauty of the woods, where bees hummed in greed for honey. Pleasing trees of many kinds bore fruits and flowers, and the sight of flocks of birds and herds of deer delighted him. Seeing a massive mountain ahead, he ran and climbed up it, casting aside fear. Umā, this was no mere greatness of the monkey—it was the majesty of the Lord, which devours Death himself! Climbing the mountain, he beheld Laṅkā—an extraordinary fortress beyond description, towering high with the ocean on all four sides and a supreme radiance from its golden walls.
 
 ### Explanation
 
@@ -125,7 +125,7 @@ Laṅkinī utters one of the *Mānasa*’s most famous aphorisms, ranking even a
 
 ### Meaning
 
-“Enter the city and accomplish all your work, keeping the King of Kosalapura in your heart. Poison turns to nectar, enemies act as friends, the ocean shrinks to a cow’s hoofprint, fire grows cool, and Mount Meru becomes like a grain of dust, O Garuḍa, for him upon whom Rāma casts a glance of grace.” Assuming an exceedingly tiny form, Hanumān entered the city remembering the Lord. He searched mansion after mansion, seeing countless warriors on every side. He entered Daśānana’s palace—so wondrous it defies description. He saw him lying asleep, yet nowhere in the palace did he see Vaidehī. Then he beheld another charming dwelling, where a temple of Hari stood built apart.
+“Enter the city and accomplish all your work, keeping the king of Ayodhyā in your heart.” Poison turns to nectar, enemies act as friends, the ocean shrinks to a cow’s hoofprint, fire grows cool, and Mount Meru becomes like a grain of dust, O Garuḍa, for him upon whom Rāma casts a glance of grace. Assuming an exceedingly tiny form, Hanumān entered the city remembering the Lord. He searched mansion after mansion, seeing countless warriors on every side. He entered Daśānana’s palace—so wondrous it defies description. He saw him lying asleep, yet nowhere in the palace did he see Vaidehī. Then he beheld another charming dwelling, where a temple of Hari stood built apart.
 
 ### Explanation
 
@@ -155,7 +155,7 @@ Hanumān overcomes his initial skepticism upon hearing Vibhīṣaṇa wake with 
 
 ### Meaning
 
-Then Hanumān recounted the whole story of Rāma and told his own name; listening, both thrilled with horripilation and their minds sank into bliss remembering the host of Rāma’s virtues. (6)
+Then Hanumān told the whole story of Rāma and gave his own name. As they recalled Rāma’s many virtues, the hair on both their bodies stood on end and their hearts filled with joy. (6)
 
 ### Explanation
 
@@ -195,7 +195,7 @@ Guided by Vibhīṣaṇa’s directions, Hanumān slips into the Aśoka grove an
 
 ### Meaning
 
-With her eyes fixed upon her own feet and her mind absorbed in Rāma’s lotus feet, the son of the Wind felt supreme sorrow on seeing Jānakī so distressed. (8)
+Jānakī’s eyes rested on her own feet, her mind absorbed in Rāma’s lotus feet. The sight of her in such distress grieved the son of the Wind deeply. (8)
 
 ### Explanation
 
@@ -215,7 +215,7 @@ From the treetop Hanumān witnesses Rāvaṇa deploying all four political exped
 
 ### Meaning
 
-Hearing himself compared to a firefly and Rāma to the sun, hearing those harsh words, he drew his sword and spoke in extreme rage. (9)
+Those words stung. Humiliated at hearing himself compared to a firefly and Rāma to the sun, Rāvaṇa drew his sword and spoke. (9)
 
 ### Explanation
 
@@ -245,7 +245,7 @@ This *dohā* transitions from Rāvaṇa’s departure to the psychological torme
 
 ### Meaning
 
-There was one *rākṣasī* named Trijaṭā, devoted to Rāma’s feet and ripe in spiritual discernment. Calling them all together, she told them her dream: “Serve Sītā and secure your own welfare! In my dream a monkey burned Laṅkā and slew the entire demon army; naked and riding an ass, the ten-headed king went southward with shaven heads and severed twenty arms. Thus he departed toward the south, while Vibhīṣaṇa, as it were, received Laṅkā. Raghuvīra’s proclamation echoed through the city, and then the Lord sent for Sītā. I declare this dream aloud: it will come true within four days!” Hearing her words, all of them grew terrified and fell at the feet of Janaka’s daughter.
+There was one *rākṣasī* named Trijaṭā, devoted to Rāma’s feet and ripe in spiritual discernment. Calling them all together, she told them her dream: “Serve Sītā and secure your own welfare! In my dream a monkey burned Laṅkā and slew the entire demon army; naked and riding an ass, the ten-headed king went southward with shaven heads and severed twenty arms. It seemed that Laṅkā had passed to Vibhīṣaṇa. Raghuvīra’s proclamation echoed through the city, and then the Lord sent for Sītā. I declare this dream aloud: it will come true within four days!” Hearing her words, all of them grew terrified and fell at the feet of Janaka’s daughter.
 
 ### Explanation
 
@@ -265,11 +265,11 @@ This *dohā* shows Sītā’s isolation returning as soon as the guards withdraw
 
 ### Meaning
 
-Joining her palms, she spoke to Trijaṭā: “Mother, you are my companion in calamity; swiftly devise a means for me to leave this body, for this unbearable separation can no longer be endured. Bring wood and build a pyre, mother, and set fire to it! Make true your love for me, wise one—who can bear to hear words piercing like spears?” Hearing her words, Trijaṭā clasped her feet and consoled her, recounting the Lord’s majesty, strength, and fair renown: “Listen, delicate lady, at night no fire can be had.” So saying, she departed to her own house. Sītā said: “Providence has turned against me; no fire is found, nor will my agony end! Glowing embers are visible in the sky, yet not a single star falls to the earth. Even the fire-filled moon rains down no flame, as though knowing me to be luckless! Hear my entreaty, Aśoka tree: make your name (‘sorrowless’) true and remove my sorrow! Your fresh young shoots look like fire—give me flame, do not bring me to despair!” Beholding Sītā in supreme agony of separation, that moment passed for the monkey like an entire cosmic age (*kalpa*).
+Joining her palms, she spoke to Trijaṭā: “Mother, you are my companion in calamity; swiftly devise a means for me to leave this body, for this unbearable separation can no longer be endured. Bring wood and build a pyre, mother, and set fire to it! Make true your love for me, wise one—who can bear to hear words piercing like spears?” Hearing her words, Trijaṭā clasped her feet and consoled her, recounting the Lord’s majesty, strength, and fair renown: “Listen, delicate lady, at night no fire can be had.” So saying, she departed to her own house. Sītā said: “Providence has turned against me; no fire is found, nor will my agony end! Glowing embers are visible in the sky, yet not a single star falls to the earth. Even the fire-filled moon rains down no flame, as though knowing me to be luckless! Hear my entreaty, Aśoka tree: make your name (‘sorrowless’) true and remove my sorrow! Your new shoots look like fire. Give me a flame without delay!” Beholding Sītā in supreme agony of separation, that moment passed for the monkey like an entire cosmic age (*kalpa*).
 
 ### Explanation
 
-Despairing at night after Rāvaṇa’s one-month ultimatum, Sītā begs Trijaṭā for a funeral pyre and then appeals poetically to the stars, the moon, and the red-leaved *aśoka* tree for fire to end her life. Watching from above, Hanumān feels each instant stretch like a *kalpa*.
+Sītā asks Trijaṭā to build her funeral pyre. When Trijaṭā leaves, Sītā looks for fire in the stars, the moon and the new leaves of the *aśoka*. She asks the tree to live up to its name, “free of sorrow.” In her urgent plea for fire, the sense of *nidānā* is uncertain. I read it here as a delay.
 
 ## 5.26
 
@@ -285,7 +285,7 @@ This *dohā* turns Sītā’s despair into wonder through an immediate dramatic 
 
 ### Meaning
 
-Then she beheld the enchanting ring, exceedingly beautiful and engraved with Rāma’s name. Astonished, she gazed at it and recognized the ring, torn in heart between joy and sorrow: “Who can conquer the invincible Raghunātha? Nor can such a thing be fabricated by magic!” While Sītā pondered many thoughts in her mind, Hanumān spoke in sweet accents. He began to sing the virtues of Rāmacandra; at the very sound, Sītā’s sorrow fled. Listening intently with ears and mind, he recounted the entire story from the beginning. “He who has spoken this story, sweet as nectar to the ears—why does he not appear before me, brother?” Then Hanumān came close to her; she turned and sat down, filled with wonder in her heart: “I am Rāma’s messenger, Mother Jānakī; I swear truly by the treasure of compassion! Mother, I have brought this ring, which Rāma gave as a token for you.” “Tell me how a union came about between humans and monkeys.” He recounted the story of how their alliance was formed.
+Then she beheld the enchanting ring, exceedingly beautiful and engraved with Rāma’s name. Astonished, she gazed at it and recognized the ring, torn in heart between joy and sorrow: “Who can conquer the invincible Raghunātha? Nor can such a thing be fabricated by magic!” While Sītā pondered many thoughts in her mind, Hanumān spoke in sweet accents. He began to sing the virtues of Rāmacandra; at the very sound, Sītā’s sorrow fled. She listened with her whole mind as he told the story from the beginning. “He who has spoken this story, sweet as nectar to the ears—why does he not appear before me, brother?” Hanumān came closer. Sītā turned away and sat down, astonished. Hanumān said, “Mother Jānakī, I am Rāma’s messenger. I swear it by the Lord of compassion! Mother, I have brought this ring, which Rāma gave as a token for you.” “Tell me how a union came about between humans and monkeys.” He recounted the story of how their alliance was formed.
 
 ### Explanation
 
@@ -305,7 +305,7 @@ This *dohā* confirms Sītā’s complete acceptance of Hanumān as Rāma’s au
 
 ### Meaning
 
-Recognizing him as a devotee of Hari, her love deepened exceedingly; her eyes filled with tears and horripilation surged over her body: “Hanumān, dear son, to me drowning in the ocean of separation you have become a rescuing boat! Now tell me of their welfare—I sacrifice myself for you—is the slayer of Khara, abode of bliss, well along with his younger brother? Soft-hearted and compassionate is Raghurāya; monkey, why has he adopted such cruelty? It is his natural habit to bring joy to his servants—does Raghunāya ever remember me? Will my eyes ever be cooled, dear one, by beholding his dark, tender form?” No words came, her eyes brimmed with tears: “Alas, my Lord, have you utterly forgotten me?” Seeing Sītā overcome by separation, the monkey spoke soft, humble words: “Mother, the Lord is well together with his younger brother, yet the abode of gracious mercy is grieved by your grief! Do not feel small in your heart, Mother—Rāma’s love for you is twice as great as yours!”
+When Sītā knew him for a devotee of Hari, she felt a deep affection for him. Tears filled her eyes and the hair on her body stood on end. “Hanumān, dear son, to me drowning in the ocean of separation you have become a rescuing boat! Now tell me of their welfare—I sacrifice myself for you—is the slayer of Khara, abode of bliss, well along with his younger brother? Soft-hearted and compassionate is Raghurāya; monkey, why has he adopted such cruelty? It is his natural habit to bring joy to his servants—does Raghunāyaka ever remember me? Will my eyes ever be cooled, dear one, by beholding his dark, tender form?” No words came, her eyes brimmed with tears: “Alas, my Lord, have you utterly forgotten me?” Seeing Sītā overcome by separation, the monkey spoke soft, humble words: “Mother, the Lord is well together with his younger brother, yet the abode of gracious mercy is grieved by your grief! Do not feel small in your heart, Mother—Rāma’s love for you is twice as great as yours!”
 
 ### Explanation
 
@@ -345,7 +345,7 @@ This *dohā* shifts Sītā’s focus from emotional longing to imminent military
 
 ### Meaning
 
-“Had Raghuvīra known your whereabouts, Raghurāya would not have delayed. When the sun of Rāma’s arrows rises, Jānakī, where will the darkness-horde of demons remain? Even now, Mother, I could carry you back, but I have no command from the Lord—I swear by Rāma! Take heart for a few days, Mother; Raghuvīra will come with the monkeys, slay the *niśicaras*, and take you home, while Nārada and others sing his renown through all three worlds.” “Son, are all the monkeys like you? The *jātudhānas* are exceedingly mighty warriors; deep doubt lingers in my heart.” Hearing this, the monkey manifested his gigantic form—golden-mountain in stature, terrible in battle, a hero of immense might. Then trust arose in Sītā’s heart, and the son of the Wind resumed his small form.
+“Had Raghuvīra known your whereabouts, Raghurāya would not have delayed. Jānakī, when Rāma’s arrows rise like the sun, where will the darkness of the demon host go? Even now, Mother, I could carry you back, but I have no command from the Lord—I swear by Rāma! Take heart for a few days, Mother; Raghuvīra will come with the monkeys, slay the *niśicaras*, and take you home, while Nārada and others sing his renown through all three worlds.” “Son, are all the monkeys like you? The *jātudhānas* are exceedingly mighty warriors; deep doubt lingers in my heart.” Hearing this, the monkey revealed his true form. He towered like a mountain of gold, a mighty warrior terrible in battle. Then trust arose in Sītā’s heart, and the son of the Wind resumed his small form.
 
 ### Explanation
 
@@ -425,7 +425,7 @@ This *dohā* explains Hanumān’s deliberate submission: though immune to the *
 
 ### Meaning
 
-Indrajit discharged the *Brahmabāṇa* at the monkey, destroying a whole troop of his own as it struck; seeing the monkey swoon, he bound him in serpent-nooses (*nāgapāśa*) and carried him off. Listen, Bhavānī: he by repeating whose name wise men sever the bonds of worldly existence—could his messenger ever come under bondage? It was for the Lord’s work that the monkey let himself be bound! Hearing of the monkey’s capture, *niśicaras* ran and all gathered in the assembly hall out of curiosity. Brought there, the monkey beheld the court of the ten-faced king—exceeding majesty beyond description! With joined palms, gods and regents of the quarters stood humbly, all trembling as they watched his eyebrows. Yet beholding that pomp, no fear entered the monkey’s mind—fearless as Garuḍa amid a swarm of serpents.
+Indrajit struck the monkey with Brahmā’s arrow. Even as Hanumān fell, he crushed a troop of soldiers. When Indrajit saw him unconscious, he bound him with the serpent noose and carried him away. Listen, Bhavānī: he by repeating whose name wise men sever the bonds of worldly existence—could his messenger ever come under bondage? It was for the Lord’s work that the monkey let himself be bound! Hearing of the monkey’s capture, *niśicaras* ran and all gathered in the assembly hall out of curiosity. Brought there, the monkey beheld the court of the ten-faced king—exceeding majesty beyond description! With joined palms, gods and regents of the quarters stood humbly, all trembling as they watched his eyebrows. Yet beholding that pomp, no fear entered the monkey’s mind—fearless as Garuḍa amid a swarm of serpents.
 
 ### Explanation
 
@@ -445,7 +445,7 @@ This *dohā* catches Rāvaṇa’s shift from arrogant mockery to grief over Ak�
 
 ### Meaning
 
-The Lord of Laṅkā spoke: “Who are you, monkey? By whose strength have you laid waste the grove? Have you never heard of me, that I see you so utterly fearless, wretch? For what fault did you slay the *niśicaras*? Speak, fool—have you no fear for your life?” “Listen, Rāvaṇa: he by whose power Māyā fashions the entire aggregate of universes, by whose power Brahmā, Viṣṇu, and Śiva preserve, create, and destroy, ten-headed one; by whose power the thousand-headed Śeṣa upholds upon his head the cosmic egg with its mountains and forests; who assumes varied bodies as protector of the gods and chastiser of fools like you; who shattered Śiva’s hard bow and crushed the pride of assembled kings; and who slew Khara, Dūṣaṇa, Triśirā, and Bāli, all of peerless might—”
+The Lord of Laṅkā spoke: “Who are you, monkey? By whose strength have you laid waste the grove? Have you never heard of me, that I see you so utterly fearless, wretch? For what fault did you slay the *niśicaras*? Speak, fool—have you no fear for your life?” “Listen, Rāvaṇa: he by whose power Māyā fashions the entire aggregate of universes, by whose power Brahmā, Viṣṇu and Śiva carry out the work of preservation, creation and destruction, ten-headed one, by whose power the thousand-headed Śeṣa upholds upon his head the cosmic egg with its mountains and forests; who assumes varied bodies as protector of the gods and chastiser of fools like you; who shattered Śiva’s hard bow and crushed the pride of assembled kings; and who slew Khara, Dūṣaṇa, Triśirā, and Bāli, all of peerless might—”
 
 ### Explanation
 
@@ -485,7 +485,7 @@ This *dohā* extends Rāma’s unconditional amnesty even to Rāvaṇa upon surr
 
 ### Meaning
 
-“Enshrine Rāma’s lotus feet in your heart and rule Laṅkā’s kingdom unshaken! Sage Pulastya’s renown is like a spotless moon—do not become a dark stain upon that moon! Without Rāma’s name, speech has no beauty; reflect well, casting off arrogance and delusion. A noble woman adorned with every jewel looks unseemly without clothing, O foe of the gods. Wealth and sovereignty estranged from Rāma come to nothing—as if acquired yet unpossessed. Rivers that lack a perennial spring dry up immediately once the rains pass. Listen, ten-necked one, I declare with full conviction: none can save one estranged from Rāma. A thousand Śaṅkaras, Viṣṇus, and Brahmās cannot rescue an enemy of Rāma!”
+“Enshrine Rāma’s lotus feet in your heart and rule Laṅkā’s kingdom unshaken! Sage Pulastya’s renown is like a spotless moon—do not become a dark stain upon that moon! Without Rāma’s name, speech has no beauty; reflect well, casting off arrogance and delusion. A noble woman adorned with every jewel looks unseemly without clothing, O foe of the gods. One who turns away from Rāma loses the wealth and power he already has, and what he gains is as good as lost. Rivers that lack a perennial spring dry up immediately once the rains pass. Listen, ten-necked one, I declare with full conviction: none can save one estranged from Rāma. A thousand Śaṅkaras, Viṣṇus, and Brahmās cannot rescue an enemy of Rāma!”
 
 ### Explanation
 
@@ -505,7 +505,7 @@ This *dohā* sums up Hanumān’s sermon to Rāvaṇa.
 
 ### Meaning
 
-Although the monkey spoke deeply salutary words steeped in devotion, discernment, dispassion, and polity, the hugely arrogant king laughed and said: “We have found a great guru of wisdom in this monkey! Death has drawn near you, wretch; vile creature, you presume to lecture me!” “It will turn out the opposite,” replied Hanumān; “I see clearly your mind has gone astray!” Hearing the monkey’s words, he grew furious: “Why do you not quickly take this fool’s life?” Hearing him, *niśācaras* rushed to kill him, when Vibhīṣaṇa came forward with his counselors. Bowing his head, he entreated earnestly: “Against statecraft it is to slay an envoy! Inflict some other punishment, master.” All agreed: “That is good counsel, brother!” Hearing this, the ten-necked king laughed and said: “Let us maim the monkey and send him back!”
+Although the monkey spoke deeply salutary words steeped in devotion, discernment, dispassion, and polity, the hugely arrogant king laughed and said: “We have found a great guru of wisdom in this monkey! Death has drawn near you, wretch; vile creature, you presume to lecture me!” “It will turn out the opposite,” replied Hanumān; “I see clearly your mind has gone astray!” Hearing the monkey’s words, he grew furious: “Why do you not quickly take this fool’s life?” Hearing him, *niśācaras* rushed to kill him, when Vibhīṣaṇa came forward with his counselors. Bowing his head, he entreated earnestly: “It is against the rules of statecraft to kill an envoy. Impose some other punishment, master.” All agreed: “That is good counsel, brother!” Hearing this, the ten-necked king laughed and said: “Let us maim the monkey and send him back!”
 
 ### Explanation
 
@@ -545,7 +545,7 @@ This *dohā* turns the cosmic elements—the forty-nine *Maruts* (winds)—into 
 
 ### Meaning
 
-Huge of body yet supremely light, he leaped swiftly from palace to palace. The city burned and the people were in panic as tens of millions of fierce flames leaped forth. “Alas, father! Alas, mother!” cries were heard—”Who will save us at this hour? Did we not say this is no mere monkey, but some god in monkey disguise? This is the fruit of insulting a saint—the city burns as though it had no protector!” He burned the city in a single instant—only Vibhīṣaṇa’s house did not burn. Girijā, he whose messenger Hanumān is created fire itself—that is why he did not burn! Turning Laṅkā upside down and burning it all, he plunged back into the midst of the ocean.
+Huge of body yet supremely light, he leaped swiftly from palace to palace. The city burned and the people were in panic as tens of millions of fierce flames leaped forth. People cried, “Father! Mother! Who will save us now? Did we not say this is no mere monkey, but some god in monkey disguise? This is the fruit of insulting a saint—the city burns as though it had no protector!” He burned the city in a single instant—only Vibhīṣaṇa’s house did not burn. Girijā, Hanumān carried a message for the very Lord who created fire. That is why the flames spared him. Turning Laṅkā upside down and burning it all, he plunged back into the midst of the ocean.
 
 ### Explanation
 
@@ -565,7 +565,7 @@ This *dohā* returns Hanumān calmly to Sītā to take formal leave.
 
 ### Meaning
 
-“Mother, give me some token, just as Raghunāyaka gave one to me.” Taking off her crest-jewel (*cūḍāmaṇi*), she gave it, and the son of the Wind received it with joy. “Tell him my salutation thus, dear son: in every way the Lord is complete in all desires, yet remembering his title ‘Compassionate to the Distressed,’ remove, O Lord, my grievous calamity! Dear son, remind him of the story of Indra’s son (Jayanta) and recall to the Lord the prowess of his arrows. If within one month the Lord does not come, he will not find me alive again! Tell me, monkey, how shall I preserve my life, now that even you, dear son, speak of departing? Seeing you cooled my heart; once again the same bleak days and nights await me!”
+“Mother, give me some token, just as Raghunāyaka gave one to me.” Taking off her crest-jewel (*cūḍāmaṇi*), she gave it, and the son of the Wind received it with joy. “Give him my greetings, dear son, and say this to him. ‘Lord, all your desires are fulfilled. Remember your fame for mercy to the distressed and deliver me from my great trouble.’ Dear son, remind him of the story of Indra’s son (Jayanta) and recall to the Lord the prowess of his arrows. If within one month the Lord does not come, he will not find me alive again! Tell me, monkey, how shall I preserve my life, now that even you, dear son, speak of departing? Seeing you cooled my heart; once again the same bleak days and nights await me!”
 
 ### Explanation
 
@@ -585,7 +585,7 @@ This *dohā* marks the end of Hanumān’s mission inside Laṅkā.
 
 ### Meaning
 
-As he departed, he uttered a thunderous roar, hearing which the *niśicara* women miscarried. Leaping across the ocean, he reached this shore and sounded a joyous war-cry to the monkeys. All rejoiced on beholding Hanumān; the monkeys felt as though they had received a new birth. His face beamed with joy and splendor shone from his body—plainly he had accomplished Rāmacandra’s work! All embraced and felt supreme happiness, like gasping fish finding water again. Joyfully they set out for Raghunāyaka, asking and recounting the fresh history. Then all entered Madhuvana and with Aṅgada’s consent ate the honey-sweet fruits. When the guards tried to stop them, struck by fist-blows they all fled away.
+As he departed, he uttered a thunderous roar, hearing which the *niśicara* women miscarried. Leaping across the ocean, he reached this shore and sounded a joyous war-cry to the monkeys. All rejoiced on beholding Hanumān; the monkeys felt as though they had received a new birth. His face beamed with joy and splendor shone from his body—plainly he had accomplished Rāmacandra’s work! All embraced and felt supreme happiness, like gasping fish finding water again. Joyfully they set out for Raghunāyaka, asking questions and telling one another what had happened. Then all entered Madhuvana and with Aṅgada’s consent ate the honey-sweet fruits. When the guards tried to stop them, struck by fist-blows they all fled away.
 
 ### Explanation
 
@@ -615,7 +615,7 @@ Sugrīva welcomes the triumphant expedition, acknowledges Hanumān as the savior
 
 ### Meaning
 
-With affection, Raghupati, mass of compassion, embraced everyone and asked after their welfare: “Lord, all is well now that we behold your lotus feet!” (29)
+Rāma, compassion itself, embraced them all with love and asked how they fared. “Lord, now that we see your lotus feet, all is well.” (29)
 
 ### Explanation
 
@@ -645,7 +645,7 @@ Hanumān answers in a concise architectural metaphor: Sītā’s *prāṇa* (vit
 
 ### Meaning
 
-“On my departure she gave me this crest-jewel.” Raghupati took it and pressed it to his heart. “Lord, filling both eyes with tears, Janaka’s daughter spoke a few words: ‘Together with your younger brother, I clasp the Lord’s feet, O friend of the distressed and remover of suppliants’ agony! Though in thought, word, and deed I love your feet, for what offense, Lord, have you abandoned me? One fault of my own I confess: on being separated from you, my breath did not depart! Yet, Lord, that is the fault of my eyes—they stubbornly block my breath from leaving! Separation is the fire, my body is cotton, and my sighs are the wind—the body would burn to ashes in an instant, but my eyes pour out water for their own selfish good (to see you again), so my body cannot burn in the fire of separation!’ Sītā’s calamity is vast beyond measure; better left untold, O compassionate friend of the lowly!”
+“On my departure she gave me this crest-jewel.” Raghupati took it and pressed it to his heart. “Lord, filling both eyes with tears, Janaka’s daughter spoke a few words: ‘Clasp the feet of the Lord and his younger brother for me. O friend of the distressed, you relieve the pain of those who come to you for shelter! Though in thought, word, and deed I love your feet, for what offense, Lord, have you abandoned me? One fault of my own I confess: on being separated from you, my breath did not depart! Yet, Lord, that is the fault of my eyes—they stubbornly block my breath from leaving! Separation is the fire, my body is cotton, and my sighs are the wind—the body would burn to ashes in an instant, but my eyes pour out water for their own selfish good (to see you again), so my body cannot burn in the fire of separation!’ Sītā’s calamity is vast beyond measure; better left untold, O compassionate friend of the lowly!”
 
 ### Explanation
 
@@ -665,7 +665,7 @@ This *dohā* closes Hanumān’s report with an urgent call to march.
 
 ### Meaning
 
-Hearing of Sītā’s sorrow, the Lord, abode of bliss, felt tears fill his lotus eyes: “One whose refuge in thought, word, and deed is me—can calamity be imagined for such a one even in a dream?” Said Hanumān: “Lord, that alone is calamity when remembrance and worship of you cease! Of what account, Lord, is a *jātudhāna*? You will conquer the foe and bring back Jānakī! Listen, monkey: there is no benefactor equal to you among any embodied gods, humans, or sages! What return can I make to you? My mind cannot even face you! Listen, son, I am not free of debt to you—I have thought and considered this well in my heart!” Again and again the Savior of the gods gazed at the monkey, tears in his eyes and intense thrill over his limbs.
+Hearing of Sītā’s sorrow, the Lord, abode of bliss, felt tears fill his lotus eyes: “One whose refuge in thought, word, and deed is me—can calamity be imagined for such a one even in a dream?” Said Hanumān: “Lord, that alone is calamity when remembrance and worship of you cease! Of what account, Lord, is a *jātudhāna*? You will conquer the enemy and bring back Jānakī.” Rāma replied, “Listen, Hanumān. No god, human or sage has done me a service like yours. What return can I make to you? My mind cannot even face you! Listen, son, I am not free of debt to you—I have thought and considered this well in my heart!” Again and again the Savior of the gods gazed at the monkey, tears in his eyes and intense thrill over his limbs.
 
 ### Explanation
 
@@ -685,11 +685,11 @@ This *dohā* records Hanumān’s overwhelming humility—imploring rescue from 
 
 ### Meaning
 
-Again and again the Lord tried to lift him up, yet absorbed in love he had no wish to rise. The Lord’s lotus hand rested on the monkey’s head—remembering that state, the Lord of Gaurī (Śiva) grew rapt in ecstasy. Steadying his mind, Śaṅkara resumed telling the supremely lovely story. Lifting the monkey, the Lord clasped him to his heart and, taking his hand, seated him very close: “Tell me, monkey, how did you burn Laṅkā, that exceedingly formidable fortress ruled by Rāvaṇa?” Perceiving the Lord pleased, Hanumān spoke words devoid of pride: “What great manhood belongs to a branch-leaping monkey, moving from bough to bough? Crossing the ocean, burning the golden city, slaying the *niśicaras*, and laying waste the grove—all that was your majesty, Raghurāya; Lord, there was no greatness of mine!”
+Again and again the Lord tried to lift him up, yet absorbed in love he had no wish to rise. The Lord’s lotus hand rested on the monkey’s head—remembering that state, the Lord of Gaurī (Śiva) grew rapt in ecstasy. Steadying his mind, Śaṅkara resumed telling the supremely lovely story. Lifting the monkey, the Lord clasped him to his heart and, taking his hand, seated him very close: “Tell me, monkey, how did you burn Laṅkā, that exceedingly formidable fortress ruled by Rāvaṇa?” Perceiving the Lord pleased, Hanumān spoke words devoid of pride: “What is the greatest feat a monkey can manage? He can jump from branch to branch. Crossing the ocean, burning the golden city, slaying the *niśicaras*, and laying waste the grove—all that was your majesty, Raghurāya; Lord, there was no greatness of mine!”
 
 ### Explanation
 
-Śiva himself pauses in trance at the memory of Rāma’s hand resting on Hanumān’s head. Questioned about burning Laṅkā, Hanumān attributes every feat entirely to Rāma’s *pratāpa*.
+For a moment Śiva loses himself in the memory of Rāma’s hand on Hanumān’s head. When the story resumes, Hanumān credits Rāma with everything he did in Laṅkā. The reading “slaying the demons” takes *bidhi* in the supplied text as *badhi*.
 
 ## 5.68
 
@@ -705,7 +705,7 @@ This *dohā* crystallizes Hanumān’s *dāsya* theology: under divine grace, th
 
 ### Meaning
 
-“Lord, grant me in your grace that unfailing devotion which gives supreme bliss!” Hearing the monkey’s supremely guileless words, the Lord said “So be it!”—Bhavānī! Umā, whoever has known Rāma’s true nature delights in nothing other than his worship; into whosever heart this dialogue enters, he attains devotion to Raghupati’s feet. Hearing the Lord’s words, the throngs of monkeys cried: “Victory, victory, victory to the compassionate root of bliss!” Then Raghupati summoned the monkey king (Sugrīva) and said: “Make preparations for the march! Why delay any longer now? Give the command to the monkeys at once.” Beholding this wondrous scene, the gods showered down many flowers and returned joyfully from the sky to their abodes.
+“Lord, grant me in your grace that unfailing devotion which gives supreme bliss!” Bhavānī, when the Lord heard the monkey’s simple request, he said, “So be it.” Umā, whoever has known Rāma’s true nature delights in nothing other than his worship; into whosever heart this dialogue enters, he attains devotion to Raghupati’s feet. Hearing the Lord’s words, the throngs of monkeys cried: “Victory, victory, victory to the compassionate root of bliss!” Then Raghupati summoned the monkey king (Sugrīva) and said: “Make preparations for the march! Why delay any longer now? Give the command to the monkeys at once.” Beholding this wondrous scene, the gods showered down many flowers and returned joyfully from the sky to their abodes.
 
 ### Explanation
 
@@ -735,7 +735,7 @@ Empowered by Rāma’s merciful glance (*kṛpā-dṛṣṭi*), the army marches
 
 ### Meaning
 
-The directional elephants trumpet, the earth shakes, mountains reel, and oceans churn; all *gandharvas*, gods, sages, *nāgas*, and *kinnaras* rejoice at heart that their sorrows have departed. Countless fierce monkey warriors grind their teeth and dash onward by tens of millions, singing: “Victory to Rāma, mighty of glory, and the virtues of the Lord of Kosala!” (1)
+The directional elephants trumpet, the earth shakes, mountains reel, and oceans churn; all *gandharvas*, gods, sages, *nāgas*, and *kinnaras* rejoice at heart that their sorrows have departed. Countless fierce monkey warriors grind their teeth and dash onward by tens of millions, crying “Victory to mighty Rāma!” and singing the many virtues of the lord of Kosala. (1)
 
 Unable to bear the tremendous weight, the generous Serpent-King (Śeṣa) swoons again and again, grasping with his teeth the hard shell of the cosmic Tortoise (Kūrma)—and how splendid does that appear! Recognizing Raghuvīra’s lovely march and expedition as supremely auspicious, it is as though the Serpent-King were inscribing an imperishable, purifying chronicle upon the Tortoise’s shell! (2)
 
@@ -761,7 +761,7 @@ Meanwhile in Laṅkā, the *niśācaras* lived in terror ever since the monkey b
 
 ### Explanation
 
-Shifting to Laṅkā, Tulsīdās shows panic gripping both citizens and Queen Mandodarī, who privately pleads with Rāvaṇa to return Sītā before her presence destroys their lineage like frost destroying lotuses.
+Mandodarī compares Sītā to a frosty night that will destroy the lotuses of Rāvaṇa’s family. In her warning about miscarriages, “demon women” assumes *gharanī* where this text has *dharanī*. Her appeal to end the quarrel with Hari gives the likely sense of the difficult *karaṣa*.
 
 ## 5.75
 
@@ -777,7 +777,7 @@ This *dohā* sharpens Mandodarī’s warning with a stark predator-and-prey imag
 
 ### Meaning
 
-Hearing her words with his ears, the fool laughed—the world-renowned arrogant king: “Truly fearful is woman’s nature; even in prosperity her timid heart breeds dread! If the monkey army comes, the poor *niśicaras* will eat them alive! The regents of the worlds tremble in fear of me, and his wife is terrified—what a great joke!” So saying, he laughed, embraced her, and went off to the assembly hall in swelling pride. Mandodarī worried in her heart: “Providence has turned against my husband!” Seated in council, he received the report that the entire army had crossed to the opposite shore. He asked his counselors: “Give proper advice!” All of them laughed and said: “Remain at ease! You conquered gods and demons without effort—of what account are humans and monkeys?”
+Hearing her words with his ears, the fool laughed—the world-renowned arrogant king: “Truly fearful is woman’s nature; even in prosperity her timid heart breeds dread! If the monkey army comes, the poor demons will have something to live on! The guardians of the world tremble at the thought of me, yet my own wife is afraid. What a joke!” So saying, he laughed, embraced her, and went off to the assembly hall in swelling pride. Mandodarī worried in her heart: “Providence has turned against my husband!” Seated in council, he received the report that the whole army had reached the far shore of the ocean. He asked his counselors: “Give proper advice!” All of them laughed and said: “Remain at ease! You conquered gods and demons without effort—of what account are humans and monkeys?”
 
 ### Explanation
 
@@ -787,7 +787,7 @@ Rāvaṇa dismisses Mandodarī’s warning as feminine timidity and enters a cou
 
 ### Meaning
 
-“When minister, physician, and guru—these three—speak flattering words out of fear or greed, then kingdom, body, and dharma—all three—swiftly perish!” (37)
+When a minister, a physician and a teacher say what pleases out of fear or hope of reward, three things soon perish, the kingdom, dharma and the body. (37)
 
 ### Explanation
 
@@ -797,7 +797,7 @@ This *dohā* delivers Tulsīdās’s enduring political and ethical maxim on the
 
 ### Meaning
 
-Such were Rāvaṇa’s aides, singing praises to please his ears. Knowing the moment right, Vibhīṣaṇa arrived and bowed his head at his brother’s feet. Bowing again, he took his seat and spoke upon receiving permission: “Since, gracious brother, you have asked my counsel, I shall speak for your welfare according to my understanding, dear one. Whoever desires his own well-being, fair renown, good sense, auspicious destiny, and manifold happiness—let him shun another’s wife, O master, as one shuns the fourth-day crescent moon! Even the sole sovereign of all fourteen worlds cannot endure if he bears malice toward living beings. Even a man who is an ocean of virtues and cultured—none calls him good if he harbors even a trace of greed.”
+Such were Rāvaṇa’s aides, singing praises to please his ears. Knowing the moment right, Vibhīṣaṇa arrived and bowed his head at his brother’s feet. Bowing again, he took his seat and spoke upon receiving permission: “Since, gracious brother, you have asked my counsel, I shall speak for your welfare according to my understanding, dear one. Whoever desires his own well-being, fair renown, good sense, auspicious destiny, and manifold happiness—let him turn his eyes from the brow of another man’s wife, my lord, as he would from the moon on the fourth lunar day! Even the sole sovereign of all fourteen worlds cannot endure if he bears malice toward living beings. Even a man who is an ocean of virtues and cultured—none calls him good if he harbors even a trace of greed.”
 
 ### Explanation
 
@@ -817,7 +817,7 @@ This *dohā* summarizes the four inner enemies (*ṣaḍ-ripu*’s chief quartet
 
 ### Meaning
 
-“Brother, Rāma is no mere mortal king; he is Lord of the universe and Death even to Death! He is the stainless, unborn Supreme Brahman, all-pervading, unconquerable, beginningless, and endless. Benefactor of earth, *brāhmaṇas*, cows, and gods, the ocean of compassion has assumed a human body—delighter of devotees, destroyer of wicked hordes, protector of Vedas and dharma, listen, brother! Abandon enmity toward him and bow your head to Raghunātha, shatterer of suppliants’ distress. Give Vaidehī to the Lord, master, and worship Rāma, who loves without selfish motive. The Lord does not forsake even one burdened with the sin of world-treason if he seeks his shelter! Know in your heart, Rāvaṇa, that he whose Name destroys the threefold afflictions (*tāpatraya*) has now manifested in person!”
+“Brother, Rāma is no mere mortal king; he is Lord of the universe and Death even to Death! He is the stainless, unborn Supreme Brahman, all-pervading, unconquerable, beginningless, and endless. Benefactor of earth, *brāhmaṇas*, cows, and gods, the ocean of compassion has assumed a human body—delighter of devotees, destroyer of wicked hordes, protector of Vedas and dharma, listen, brother! Abandon enmity toward him and bow your head to Raghunātha, shatterer of suppliants’ distress. Give Vaidehī to the Lord, master, and worship Rāma, who loves without selfish motive. The Lord does not forsake even one burdened with the sin of harming the whole world if he seeks his shelter! Know in your heart, Rāvaṇa, that he whose Name destroys the threefold afflictions (*tāpatraya*) has now manifested in person!”
 
 ### Explanation
 
@@ -899,7 +899,7 @@ This *dohā* completes Vibhīṣaṇa’s devotional anticipation by recalling B
 
 ### Meaning
 
-Cherishing such loving thoughts, he arrived swiftly on this side of the ocean. Seeing Vibhīṣaṇa approach, the monkeys took him for some special enemy spy. Detaining him, they came to the monkey king and reported all the news. Sugrīva said: “Listen, Raghurāya: Daśānana’s brother has come to meet you!” The Lord asked: “Friend, what do you advise?” Said the monkey king: “Listen, lord of men: *niśācara* magic cannot be trusted—why has this shape-changer come? The wretch has come to learn our secrets; in my opinion we should keep him bound.” “Friend, you have thought well according to polity—yet my vow is to dispel the fear of all who seek my shelter!” Hearing the Lord’s words, Hanumān rejoiced, for the Supreme Lord is tenderly devoted to refugees (*śaraṇāgata-vatsala*).
+Cherishing such loving thoughts, he arrived swiftly on this side of the ocean. Seeing Vibhīṣaṇa approach, the monkeys took him for a high-ranking envoy of the enemy. Detaining him, they came to the monkey king and reported all the news. Sugrīva said: “Listen, Raghurāya: Daśānana’s brother has come to meet you!” The Lord asked: “Friend, what do you advise?” Said the monkey king: “Listen, lord of men: *niśācara* magic cannot be trusted—why has this shape-changer come? The wretch has come to learn our secrets; in my opinion we should keep him bound.” “Friend, you have thought well according to polity—yet my vow is to dispel the fear of all who seek my shelter!” Hearing the Lord’s words, Hanumān rejoiced, for the Supreme Lord is tenderly devoted to refugees (*śaraṇāgata-vatsala*).
 
 ### Explanation
 
@@ -919,7 +919,7 @@ This *dohā* states Rāma’s uncompromising condemnation of turning away a supp
 
 ### Meaning
 
-“Even if someone bears the guilt of slaying tens of millions of *brāhmaṇas*, I do not forsake him when he comes to my shelter! The moment a *jīva* turns to face me, the sins of tens of millions of births are destroyed! It is the natural disposition of a hardened sinner that my worship never pleases him; were he wicked at heart, could he ever come into my presence? Only a person of pure mind attains me; deceit, fraud, and crookedness please me not. And even if the ten-headed one sent him to spy on us, even then there is no fear or loss, monkey king! Whatever *niśācaras* exist in the world, friend, Lakṣmaṇa can slay them all in the blink of an eye! If he has come in fear seeking refuge, I will guard him like my own life!”
+“Even if someone bears the guilt of murdering ten million Brahmins, I do not forsake him when he comes to my shelter! The moment a *jīva* turns to face me, the sins of ten million births are destroyed! It is the natural disposition of a hardened sinner that my worship never pleases him; were he wicked at heart, could he ever come into my presence? Only a person of pure mind attains me; deceit, fraud, and crookedness please me not. And even if the ten-headed one sent him to spy on us, even then there is no fear or loss, monkey king! Whatever *niśācaras* exist in the world, friend, Lakṣmaṇa can slay them all in the blink of an eye! If he has come in fear seeking refuge, I will guard him like my own life!”
 
 ### Explanation
 
@@ -939,7 +939,7 @@ This *dohā* seals the debate and dispatches Aṅgada and Hanumān to escort Vib
 
 ### Meaning
 
-Respectfully placing him in the lead, the monkeys walked to where compassionate Raghupati stood. From afar he beheld the two brothers, givers of the gift of joy to the eyes. Again gazing upon Rāma, the abode of beauty, he stood transfixed, gazing unblinkingly without batting an eyelid—long arms, eyes like red lotuses, dark frame dispelling the fear of suppliants, lion-like shoulders and broad chest shining fair, a countenance enchanting the minds of countless Cupids. With tears in his eyes and intense thrill over his limbs, he steadied his mind and spoke gentle words: “Lord, I am Daśānana’s brother, born in the *niśicara* race, O Savior of the gods—naturally fond of sin, with a *tāmasika* body, just as an owl loves darkness!”
+Respectfully placing him in the lead, the monkeys walked to where compassionate Raghupati stood. From afar Vibhīṣaṇa saw the two brothers, a delight to the eyes. His gaze fixed on Rāma, beauty’s very home. He stood still, taking in the sight without blinking—long arms, eyes like red lotuses, dark frame dispelling the fear of suppliants, lion-like shoulders and broad chest shining fair, a countenance enchanting the minds of countless Cupids. With tears in his eyes and intense thrill over his limbs, he steadied his mind and spoke gentle words: “Lord, I am Daśānana’s brother, born in the *niśicara* race, O Savior of the gods—naturally fond of sin, with a *tāmasika* body, just as an owl loves darkness!”
 
 ### Explanation
 
@@ -979,11 +979,11 @@ This *dohā* states Vibhīṣaṇa’s conviction that genuine peace begins only
 
 ### Meaning
 
-“Until Raghunātha dwells in the heart bearing bow, arrows, and quiver at his waist, so long do varied villains dwell inside—greed, delusion, envy, pride, and arrogance. Possessive attachment (*mamatā*) is a dark, youthful night bringing joy to the owls of passion and hatred; so long does it abide in the creature’s mind as the sun of the Lord’s glory has not risen. Now I am well, and my heavy fears have vanished on beholding your lotus feet, Rāma! O gracious one, upon whom you are favorably disposed, him the threefold worldly agonies never afflict. I am a *niśicara* of exceedingly base nature, who never performed any auspicious rite; yet that Lord whose form eludes sages’ meditation has joyfully clasped me to his chest!”
+“Until Raghunātha dwells in the heart bearing bow, arrows, and quiver at his waist, so long do varied villains dwell inside—greed, delusion, envy, pride, and arrogance. Possessive attachment (*mamatā*) is night at its darkest bringing joy to the owls of passion and hatred; so long does it abide in the creature’s mind as the sun of the Lord’s glory has not risen. Now I am well, and my heavy fears have vanished on beholding your lotus feet, Rāma! O gracious one, upon whom you are favorably disposed, him the threefold worldly agonies never afflict. I am a *niśicara* of exceedingly base nature, who never performed any auspicious rite; yet that Lord whose form eludes sages’ meditation has joyfully clasped me to his chest!”
 
 ### Explanation
 
-Vibhīṣaṇa unfolds an interior allegory of spiritual awakening: greed and pride flee like nocturnal owls when Rāma enters the heart’s sky like the rising sun, freeing the devotee from the *tāpatraya* (bodily, elemental, and cosmic suffering).
+Vibhīṣaṇa likens attachment and aversion to owls that thrive in the darkness of possessiveness. The sun that ends their night is Rāma’s glory.
 
 ## 5.97
 
@@ -1029,9 +1029,7 @@ Vibhīṣaṇa confesses that any residual ambition for Laṅkā’s throne has 
 
 ### Meaning
 
-From the fierce wind of his own breath blowing against the fire of Rāma’s—nay, Rāvaṇa’s—wrath, you saved the burning Vibhīṣaṇa and gave him an unbroken kingdom! (49a)
-
-That very sovereignty which Śiva granted Rāvaṇa after he offered his ten heads, Raghunātha gave to Vibhīṣaṇa—and still felt shy that it was too little! (49b)
+The fierce wind of his own breath fanned the fire of Rāvaṇa’s anger. You saved Vibhīṣaṇa as he burned in it and gave him an undivided kingdom. (49a) Rāvaṇa offered his ten heads to Śiva for his wealth. Rāma gave that very wealth to Vibhīṣaṇa, embarrassed that he had so little to offer. (49b)
 
 ### Explanation
 
@@ -1041,7 +1039,7 @@ These two *dohās* by Tulsīdās contrast Śiva’s hard-won boon to Rāvaṇa (
 
 ### Meaning
 
-Those men who forsake such a Lord and worship another are beasts without tails or horns! Recognizing Vibhīṣaṇa as his own, he adopted him; the Lord’s nature delighted the monkey clan. Then the all-knowing, all-indwelling, all-formed, detached, and transcendent Lord—upholder of polity, wearing human form for cosmic purpose and destroyer of the demon race—spoke: “Listen, monkey king and heroic Lord of Laṅkā: by what means shall we cross this deep ocean, teeming with crocodiles, sea-serpents, and fish, utterly unfathomable and hard to cross in every way?” Replied the Lord of Laṅkā: “Listen, Raghunāyaka: though a single arrow of yours can dry up tens of millions of oceans, still polity teaches this: go and make a polite request to the Ocean.”
+Those men who forsake such a Lord and worship another are beasts without tails or horns! Recognizing Vibhīṣaṇa as his own, he adopted him; the Lord’s nature delighted the monkey clan. Then the Lord spoke. He knows all and lives in every heart. He takes every form yet remains free of all forms, untouched by them. He upholds right conduct and has taken human form for a purpose, to destroy the race of demons. “Listen, monkey king and heroic Lord of Laṅkā: by what means shall we cross this deep ocean, teeming with crocodiles, sea-serpents, and fish, utterly unfathomable and hard to cross in every way?” Replied the Lord of Laṅkā: “Listen, Raghunāyaka: a single arrow of yours could dry up ten million seas. Even so, sound policy calls for us to go and ask the Ocean politely.”
 
 ### Explanation
 
@@ -1051,7 +1049,7 @@ Tulsīdās underscores Rāma’s divine transcendence right before showing him c
 
 ### Meaning
 
-“Lord, the Ocean is your family preceptor (ancestor); he will reflect and tell you a plan, so that the entire host of bears and monkeys may cross the sea without effort.” (50)
+“Lord, the Ocean is your family preceptor; he will reflect and tell you a plan, so that the entire host of bears and monkeys may cross the sea without effort.” (50)
 
 ### Explanation
 
@@ -1105,7 +1103,7 @@ Promptly bowing their heads at Lakṣmaṇa’s feet, the spies departed singing
 
 ### Explanation
 
-Rāvaṇa receives his returning intelligence chief Śuka with biting sarcasm—calling Vibhīṣaṇa a doomed weevil, dismissing the *vānara* army as trapped behind the sea, and mocking Rāma and Lakṣmaṇa as frightened hermits.
+Rāvaṇa calls his brother a weevil in a grain of barley, taking *jaba* here in the sense of *yava*, barley. He mocks the monkeys for relying on the Ocean to protect them and assumes the two princes live in dread of him.
 
 ## 5.109
 
@@ -1121,17 +1119,17 @@ This *dohā* finishes Rāvaṇa’s taunting interrogation.
 
 ### Meaning
 
-“Lord, just as you have graciously questioned me, abandon anger and accept my true report! As soon as your younger brother went and met him, immediately upon his arrival Rāma applied the royal *tilaka* to him. Hearing that we were Rāvaṇa’s spies, the monkeys bound us and inflicted varied torments; they were about to cut off our ears and noses, when on invoking Rāma’s oath they released us. You asked, Lord, about Rāma’s army—even a hundred million tongues could not describe it! Bears and monkeys of varied colors, fierce-faced, huge, and terrifying! The one who burned the city and slew your son has less strength than all the other monkeys! Countless are the names of those fierce, terrible champions, possessed of the strength of countless elephants, vast and huge—”
+“Lord, you have been kind enough to ask. Now put your anger aside and hear what I have to say. As soon as your younger brother reached Rāma, Rāma marked his forehead with the sign of kingship. When the monkeys heard that we were Rāvaṇa’s spies, they tied us up and tormented us in all sorts of ways. They were about to cut off our ears and noses when we invoked Rāma’s name on oath and they let us go. You asked about Rāma’s army, my lord. A billion mouths could hardly describe it. There are ranks of bears and monkeys of every color, immense and terrifying, with fierce faces. Among all those monkeys, the one who burned your city and killed your son has little strength. The names of the warriors are beyond counting. Huge and terrible, they have the strength of countless elephants.
 
 ### Explanation
 
-Speaking candidly under royal guarantee, Śuka drops a bombshell: Rāma has already crowned Vibhīṣaṇa, and Hanumān is among the weakest of the *vānara* captains.
+Śuka has seen Rāma give Vibhīṣaṇa the sign of kingship over Laṅkā. To convey the strength of the army, he asks Rāvaṇa to remember what Hanumān alone did to his city and his family.
 
 ## 5.111
 
 ### Meaning
 
-“—Dvivida, Mayanda, Nīla, Nala, Aṅgada, Gada, Vikaṭāsya, Dadhimukha, Kehari, Nisaṭha, Śaṭha, and Jāmbavān, a mass of strength!” (54)
+“Dvivida, Mayanda, Nīla, Nala, Aṅgada, Gada, Vikaṭāsya, Dadhimukha, Kehari, Nisaṭha, Śaṭha, and Jāmbavān, a mass of strength!” (54)
 
 ### Explanation
 
@@ -1141,7 +1139,7 @@ This *dohā* enumerates the principal commanders of Rāma’s army.
 
 ### Meaning
 
-“Every one of these monkeys is equal to Sugrīva—who can count tens of millions like them? By Rāma’s grace they possess peerless strength and count all three worlds no more than a blade of grass! So I heard with my ears, ten-necked one: eighteen *padmas* of monkey troop-commanders! Lord, there is not a single monkey in the army who could not defeat you in battle! In extreme wrath all rub their hands, only Raghunātha does not give the command—otherwise they would dry up the ocean with all its fish and serpents, or else fill it up with huge mountains, crush you and grind the ten-headed king into dust! Such words all the monkeys speak, roaring and threatening, naturally fearless, as though eager to swallow Laṅkā whole!”
+“Each of these monkeys is a match for Sugrīva. Who could count the millions more like them? By Rāma’s grace their strength is beyond compare. They value the three worlds at a blade of grass. Ten-necked king, I heard with my own ears that the monkey captains alone number eighteen *padmas*. Lord, any monkey in that army could defeat you in battle. They rub their hands in fury, but Rāma has yet to give the order. Every monkey cries, ‘We’ll dry up the sea along with its fish and serpents, or fill it with great mountains. We’ll grind the ten-headed king to dust!’ Fearless by nature, they roar and shout threats as though they would swallow Laṅkā whole.
 
 ### Explanation
 
@@ -1151,21 +1149,21 @@ This *dohā* enumerates the principal commanders of Rāma’s army.
 
 ### Meaning
 
-“Naturally heroic are all the monkeys and bears, and over them stands Lord Rāma! Rāvaṇa, they can conquer tens of millions of Deaths in battle!” (55)
+“The monkeys and bears are brave by nature, and they have Lord Rāma over them besides. Tell me, Rāvaṇa, could ten million Deaths defeat them in battle?” (55)
 
 ### Explanation
 
-This *dohā* delivers Śuka’s blunt military assessment.
+I take *kahu* as “tell me,” introducing a question. If read as *kahũ*, marking the object, the line would mean “Rāvaṇa, they could defeat ten million Deaths in battle.”
 
 ## 5.114
 
 ### Meaning
 
-“Not even a hundred thousand Śeṣas could sing the abundance of Rāma’s splendor, strength, and wisdom; with a single arrow he can dry up a hundred oceans—yet, skilled in polity, he consulted his brother (Vibhīṣaṇa), and on his counsel he is asking passage from the Ocean with mercy in his heart.” Hearing these words, Daśānana laughed: “What wonder if his mind is like that, with monkeys for helpers! Following the advice of a natural coward, he has started whining like a petulant child before the Ocean! Fool, why do you utter empty praise? I have sounded the depth of the enemy’s strength and wit! One whose minister is frightened Vibhīṣaṇa—where in the world can he find victory or glory?” Hearing the wretch’s words, the envoy’s anger rose; judging the moment right, he drew out the letter: “Rāma’s younger brother gave this letter; read it, Lord, and cool your chest!” Laughing, Rāvaṇa took it in his left hand, called a minister, and had the fool read it aloud:
+“Not even a hundred thousand Śeṣas could sing the abundance of Rāma’s splendor, strength, and wisdom; with a single arrow he can dry up a hundred oceans—yet, skilled in polity, he consulted your brother Vibhīṣaṇa, and on his counsel he is asking passage from the Ocean with mercy in his heart.” Hearing these words, Daśānana laughed: “What wonder if his mind is like that, with monkeys for helpers! Following the advice of a natural coward, he has started whining like a petulant child before the Ocean! Fool, why do you utter empty praise? I have sounded the depth of the enemy’s strength and wit! One whose minister is frightened Vibhīṣaṇa—where in the world can he find victory or glory?” Hearing the wretch’s words, the envoy’s anger rose; judging the moment right, he drew out the letter: “Rāma’s younger brother gave this letter; have it read to you, Lord, and set your heart at ease!” Rāvaṇa laughed and took it in his left hand. The fool called a minister and had him read it aloud.
 
 ### Explanation
 
-Rāvaṇa mocks Rāma’s courteous petition to the Ocean as childish weakness and sneers at Vibhīṣaṇa as a timid counselor; provoked, Śuka produces Lakṣmaṇa’s letter, which Rāvaṇa contemptuously takes in his left hand.
+Śuka is speaking to Rāvaṇa. “Your brother” takes *taba* here as *tava*, referring to Vibhīṣaṇa, who advised Rāma to petition the Ocean. Rāvaṇa laughs at the advice and receives Lakṣmaṇa’s letter in his left hand.
 
 ## 5.115
 
@@ -1183,7 +1181,7 @@ This twin *dohā* presents Lakṣmaṇa’s stark written ultimatum: surrender l
 
 ### Meaning
 
-Listening, fearful at heart yet smiling on his face, Daśānana spoke so all could hear: “Lying flat on the ground, he reaches to grasp the sky—mere bluster of a petty ascetic!” Said Śuka: “Lord, every word is true; understand this and abandon your arrogant nature! Hear my words, cast off anger, and give up hostility toward Rāma, master! Exceedingly gentle is Raghuvīra’s disposition, even though he is sovereign of all worlds; upon meeting him, the Lord will show grace to you and not hold a single offense in his heart. Give Janaka’s daughter to Raghunātha—do just this much that I ask, master!” When he spoke of returning Vaidehī, the wretch kicked him. Bowing his head to Rāvaṇa’s feet, Śuka flew straight to where compassionate Raghunāyaka sat. Making prostration, he recounted his own story and by Rāma’s grace attained his true spiritual state. Through Sage Agastya’s curse, Bhavānī, that wise sage had become a *rākṣasa*; saluting Rāma’s feet again and again, the sage set out for his own hermitage.
+Listening, fearful at heart yet smiling on his face, Daśānana spoke so all could hear: “Lying flat on the ground, he reaches to grasp the sky—mere bluster of a petty ascetic!” Said Śuka: “Lord, every word is true; understand this and abandon your arrogant nature! Hear my words, cast off anger, and give up hostility toward Rāma, master! Exceedingly gentle is Raghuvīra’s disposition, even though he is sovereign of all worlds; upon meeting him, the Lord will show grace to you and not hold a single offense in his heart. Give Janaka’s daughter to Raghunātha—do just this much that I ask, master!” When he spoke of returning Vaidehī, the wretch kicked him. Bowing his head to Rāvaṇa’s feet, Śuka went to Rāma, the ocean of compassion. Making prostration, he recounted his own story and by Rāma’s grace attained his true spiritual state. Through Sage Agastya’s curse, Bhavānī, that wise sage had become a *rākṣasa*; saluting Rāma’s feet again and again, the sage set out for his own hermitage.
 
 ### Explanation
 
@@ -1213,7 +1211,7 @@ Rāma lists seven proverbial examples of wasted effort—including polite pleadi
 
 ### Meaning
 
-“Only when cut back does the plantain tree bear fruit, though one water it with tens of millions of efforts; listen, Lord of birds: a base person bends only when rebuked!” (58)
+Water a plantain as diligently as you like, it bears fruit only when cut. Listen, lord of birds. A base man ignores a plea and bows only to a scolding. (58)
 
 ### Explanation
 
@@ -1223,21 +1221,21 @@ Kāka Bhuśuṇḍi reinforces Rāma’s principle to Garuḍa with a folk agric
 
 ### Meaning
 
-Terrified, the Ocean clasped the Lord’s feet: “Forgive, O Lord, all my faults! Sky, wind, fire, water, and earth—these, Lord, have a naturally inert (*jaḍa*) disposition. Impelled by you, Māyā created them for the work of creation—so all scriptures sing. Whatever command the Lord lays down for each, abiding in that way it attains happiness. Master, you have done well to instruct me, and moreover you have established proper bounds (*maryādā*)! A drum, a rustic, a *śūdra*, a beast, and a woman—all these are fit subjects for *tāḍanā* (strict discipline/chastisement). By the Lord’s majesty I could dry up and your army could cross, yet that would not redound to my honor; the Lord’s command is inviolable, as the Vedas sing—I will swiftly do whatever pleases you!”
+Terrified, the Ocean clasped the Lord’s feet: “Forgive, O Lord, all my faults! Sky, wind, fire, water, and earth—these, Lord, have a naturally inert (*jaḍa*) disposition. Impelled by you, Māyā created them for the work of creation—so all scriptures sing. Whatever command the Lord lays down for each, abiding in that way it attains happiness. Master, you have done well to instruct me, and moreover you have established proper bounds (*maryādā*)! A drum, a rustic, a Śūdra, a beast and a woman all deserve a beating. By the Lord’s majesty I could dry up and your army could cross, yet that would not redound to my honor; the Lord’s command is inviolable, as the Vedas sing—I will swiftly do whatever pleases you!”
 
 ### Explanation
 
-Accepting Rāma’s rebuke, the Ocean attributes its sluggishness to the inert (*jaḍa*) nature of the five gross elements, praises Rāma for enforcing *maryādā*, and quotes a harsh traditional *nīti* proverb grouping drum, uncultured person (*gavāṃra*), *śūdra*, beast, and woman together as needing *tāḍanā* (beating/strict supervision or corrective discipline—traditional commentators differ on nuance, while the plain literal wording reflects premodern social hierarchy). The Ocean concludes by offering either to dry up or to submit to Rāma’s preferred plan.
+The Ocean speaks here. He counts himself among the five inert elements and says that each keeps to the limits set by Rāma. He justifies Rāma’s use of force with a proverb. The word *tāḍanā* means striking or chastisement and applies to every member of the list, beginning with the drum.
 
 ## 5.121
 
 ### Meaning
 
-Hearing his exceedingly humble words, the compassionate Lord smiled and said: “In whatever way the monkey army may cross over, dear friend, state that plan!” (59)
+Hearing these humble words, the merciful Lord smiled. “Dear friend, tell me how the army of monkeys can cross.” (59)
 
 ### Explanation
 
-In the closing *dohā* of *Sundara-kāṇḍa*, Rāma smiles—signaling that his wrath was purely instrumental—and invites the Ocean to propose the practical engineering plan (the bridge of Nala and Nīla in *Laṅkā-kāṇḍa*) for crossing to Laṅkā. [1]
+The Ocean has offered to dry up at Rāma’s command. Rāma asks the Ocean himself to propose a way across. His answer follows in Laṅkākāṇḍa. [1]
 
 ## Sources
 

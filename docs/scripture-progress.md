@@ -1,15 +1,15 @@
 # Scripture translation progress
 
-Snapshot for 28 December 2026 through Kathaka Samhita section 25, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 28 December 2026 through Kathaka Samhita section 33, Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
-| English readings | 356,417 | 78,148 | 278,269 | 21.93% |
-| Passage-specific word meanings | 354,932 | 51,381 | 303,551 | 14.48% |
+| English readings | 356,417 | 78,383 | 278,034 | 21.99% |
+| Passage-specific word meanings | 354,932 | 51,613 | 303,319 | 14.54% |
 
-The two readers share 843,235 individual meanings for 667,581 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,329 passages. Those passages still need a review of each word in context.
+The two readers share 865,619 individual meanings for 682,019 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,329 passages. Those passages still need a review of each word in context.
 
 ## English readings in progress (22)
 
@@ -23,7 +23,7 @@ The two readers share 843,235 individual meanings for 667,581 written forms. A s
 | Garuda Purana | 15,729 | 0 | 15,729 | 0 | 15,726 | 3 | 1.1 | 1.1 |
 | Kalika Purana | 8,660 | 0 | 8,660 | 0 | 8,660 | 0 | 1.1 | 1.1 |
 | Kalki Purana | 9,546 | 0 | 9,546 | 0 | 9,530 | 16 | 1.1 | 1.1 |
-| Kathaka Samhita | 2,686 | 1,829 | 857 | 1,805 | 854 | 27 | 26.1 | 26.1 |
+| Kathaka Samhita | 2,686 | 2,064 | 622 | 2,037 | 622 | 27 | 34.1 | 34.1 |
 | Kurma Purana | 6,038 | 0 | 6,038 | 0 | 6,038 | 0 | 1.1 | 1.1 |
 | Mahabharata | 96,304 | 9,885 | 86,419 | 9,885 | 86,419 | 0 | 1.231.1 | 1.231.1 |
 | Maitrayani Samhita | 708 | 70 | 638 | 0 | 708 | 0 | 1.28 | 1.1 |

@@ -256,7 +256,7 @@ In sharp contrast to Rāvaṇa’s debauched court, Tulsīdās paints a serene t
 
 ### Meaning
 
-In this manner Rāma, abode of grace, beauty, and virtue, sat enthroned; blessed are those who remain ever absorbed in this contemplation (*dhyāna*). (11a)
+In this manner Rāma, abode of grace, beauty, and virtue, sat; blessed are those who remain ever absorbed in this contemplation (*dhyāna*). (11a)
 
 Looking toward the eastern quarter, the Lord saw the rising moon, and said to all: “Behold the moon, fearless like a lion!” (11b)
 
@@ -290,7 +290,7 @@ Hanumān crowns the poetic exchange with a *bhakti* reading—the moon’s spot 
 
 ### Meaning
 
-“Look, Vibhīṣaṇa, toward the southern quarter—what a towering mass of clouds and play of lightning! Hear the deep, sweet rumbling of the thunderclouds—see that no harsh hailstorm falls!” Vibhīṣaṇa replied: “Listen, Merciful One—that is neither lightning nor a bank of rain-clouds. On the summit of Laṅkā is a pleasure-hall; there Ten-necked Rāvaṇa is holding a revel. The umbrella *meghaḍambara* raised over his head looks like a dense black cloud; the ear-ornament (*tāṭaṅka*) of Mandodarī shines like a flash of lightning; and the matchless cymbals and *mṛdaṅga* drums sounding there make that sweet thunder, O Sovereign of the gods.” The Lord smiled, understanding Rāvaṇa’s arrogance, strung His bow, and fitted an arrow.
+“Look, Vibhīṣaṇa, toward the southern quarter—what a towering mass of clouds and play of lightning! Hear the deep, sweet rumbling of the thunderclouds—I hope it will not rain hard hailstones!” Vibhīṣaṇa replied: “Listen, Merciful One—that is neither lightning nor a bank of rain-clouds. On the summit of Laṅkā is a pleasure-hall; there Ten-necked Rāvaṇa is holding a revel. The umbrella *meghaḍambara* raised over his head looks like a dense black cloud; the ear-ornament (*tāṭaṅka*) of Mandodarī shines like a flash of lightning; and the matchless cymbals and *mṛdaṅga* drums sounding there make that sweet thunder, O Sovereign of the gods.” The Lord smiled, understanding Rāvaṇa’s arrogance, strung His bow, and fitted an arrow.
 
 ### Explanation
 
@@ -332,11 +332,11 @@ Mandodarī introduces a *Viśvarūpa* meditation on Rāma, grounding it in Vedic
 
 ### Meaning
 
-“The netherworlds are His feet, Brahmā’s abode His head, and the other worlds rest upon His several limbs. The play of His eyebrows is terrible Time; the sun is His eye, the banks of clouds His locks; the Aśvinī Kumāras are His nostrils; countless nights and days are the blinking of His eyes; the ten quarters, as the Vedas proclaim, are His ears; the winds are His breath, the Vedas His own speech; greed is His lower lip, Yama His dread teeth, Māyā His smile, and the world-guardians His arms; fire is His mouth, the lord of waters His tongue, and creation, preservation, and dissolution are His sportive desires; the eighteen kinds of vegetation are the hair upon His body, the mountains His bones, the rivers His network of veins, the oceans His belly, and the lower regions His nether parts—why multiply fancies about the Lord who encompasses the universe?”
+“The netherworlds are His feet, Brahmā’s abode His head, and the other worlds rest upon His several limbs. The play of His eyebrows is terrible Time; the sun is His eye, the banks of clouds His locks; the Aśvinī Kumāras are His nostrils; countless nights and days are the blinking of His eyes; the ten quarters, as the Vedas proclaim, are His ears; the winds are His breath, the Vedas His own speech; greed is His lower lip, Yama His dread teeth, Māyā His smile, and the world-guardians His arms; fire is His mouth, the lord of waters His tongue, and creation, preservation, and dissolution are His sportive desires; the eighteen loads of vegetation are the rows of hair upon His body, the mountains His bones, the rivers His network of veins, the oceans His belly, and the torments of hell His lower limbs—why multiply fancies about the Lord who encompasses the universe?”
 
 ### Explanation
 
-In a condensed *Virāṭ-rūpa* hymn, Mandodarī maps the entire cosmos—elements, deities, time, and space—onto Rāma’s body.
+Mandodarī sees the worlds in Rāma’s body. The phrase “eighteen loads” is a traditional measure of the abundance of plant life. The reading of the last line is less certain. “Lower limbs” takes *adhago* as referring to the lower part of the body, paired with *jātanā*, torment.
 
 ## 6.32
 
@@ -386,9 +386,7 @@ On the morning after the warning arrow, Rāma follows *nīti* by sending Aṅgad
 
 ### Meaning
 
-Placing the Lord’s command upon his head and bowing at His feet, Aṅgada rose; he alone is the ocean of virtues and master upon whom Rāma bestows grace. (17a)
-
-“All tasks are already accomplished of themselves, since the Lord has shown me this honor”—thinking thus, the crown prince felt his body thrill and his heart rejoice. (17b)
+Aṅgada bowed at Rāma’s feet and rose, bearing his command on his head. Lord Rāma, whoever receives your grace is an ocean of virtues. (17a) “The Lord has honored me. The work will take care of itself.” At the thought, the hair on the young prince’s body stood on end and his heart filled with joy. (17b)
 
 ### Explanation
 
@@ -398,7 +396,7 @@ These two *soraṭhās* express Aṅgada’s confidence that Rāma’s commissio
 
 ### Meaning
 
-Bowing to Rāma’s feet and enshrining His majesty in his heart, Aṅgada bowed to all and set forth. With the Lord’s glory in his heart, the crooked, daring warrior, Vāli’s son, was naturally fearless. On entering the city he encountered Rāvaṇa’s son, who was out at play; word led to word and quarrel escalated—both of peerless strength and in the prime of youth. That youth raised his leg to kick Aṅgada; catching his foot, Aṅgada whirled him round and dashed him to the ground. Seeing that mighty warrior slain, crowds of night-roamers fled hither and thither without daring to raise an alarm; none disclosed the secret to another, keeping silent at the sight of his death. An uproar spread through the city: “The monkey who burned Laṅkā has come again! Now what will the Creator do?” Thoroughly terrified, all pondered thus; without even being asked, they pointed out the way—whoever Aṅgada looked at withered with fear.
+Bowing to Rāma’s feet and enshrining His majesty in his heart, Aṅgada bowed to all and set forth. With the Lord’s glory in his heart, Vāli’s son, a bold and gallant warrior, knew no fear. On entering the city he encountered Rāvaṇa’s son, who was out at play; word led to word and quarrel escalated—both of peerless strength and in the prime of youth. That youth raised his leg to kick Aṅgada; catching his foot, Aṅgada whirled him round and dashed him to the ground. Seeing that mighty warrior slain, crowds of night-roamers fled hither and thither without daring to raise an alarm; none disclosed the secret to another, keeping silent at the sight of his death. An uproar spread through the city: “The monkey who burned Laṅkā has come again! Now what will the Creator do?” Thoroughly terrified, all pondered thus; without even being asked, they pointed out the way—whoever Aṅgada looked at withered with fear.
 
 ### Explanation
 
@@ -438,7 +436,7 @@ Aṅgada’s composed entrance—paying formal courtesy yet seating himself as a
 
 ### Meaning
 
-Said Ten-necked Rāvaṇa: “Who are you, monkey?” “I am Raghubīra’s envoy, Ten-necked one! Between my father and you there was friendship; for your own welfare I have come, brother. You are of noble lineage, grandson of Pulastya, and you have worshipped Śiva and Brahmā in many ways; you won boons, accomplished every feat, and conquered all the world-guardians and kings. Now, through royal pride or delusion, you have abducted Sītā, Mother of the world. Listen now to my auspicious counsel, and the Lord will pardon all your offenses: hold a blade of grass between your teeth, hang an axe around your neck, and with your kinsfolk and your own womenfolk, placing Janaka’s daughter respectfully in front—come thus, abandoning all fear!”
+Said Ten-necked Rāvaṇa: “Who are you, monkey?” “I am Raghubīra’s envoy, Ten-necked one! Between my father and you there was friendship; for your own welfare I have come, brother. You are of noble lineage, grandson of Pulastya, and you have worshipped Śiva and Brahmā in many ways; you won boons, accomplished every feat, and conquered all the world-guardians and kings. Now, through royal pride or delusion, you have abducted Sītā, Mother of the world. Listen now to my auspicious counsel, and the Lord will pardon all your offenses: hold a blade of grass between your teeth, hang an axe around your neck, and with your kinsfolk and your wife, placing Janaka’s daughter respectfully in front—come thus, abandoning all fear!”
 
 ### Explanation
 
@@ -458,7 +456,7 @@ Aṅgada supplies the exact words of refuge Rāvaṇa must utter to receive Rām
 
 ### Meaning
 
-“Hey, monkey-whelp, watch what you say! Fool, do you not know me, the enemy of the gods? Tell me your own name and your father’s, brother—by what tie do you claim friendship?” “My name is Aṅgada, son of Vāli—did you ever meet him?” Hearing Aṅgada’s words, Rāvaṇa was taken aback: “I know Vāli was a monkey! So, Aṅgada, you are Vāli’s boy—born as a fire to destroy your own clan! Better you had died in the womb—you were born in vain, calling yourself a hermit’s messenger with your own mouth! Now tell me, where is Vāli’s welfare now?” Smiling, Aṅgada then spoke these words: “In about ten days go to Vāli, clasp your friend to your chest, and ask after his welfare—he will tell you every detail of what sort of welfare comes from opposing Rāma! Listen, fool: division enters only that mind in whose heart Śrī Raghubīra does not dwell.”
+“Hey, monkey-whelp, watch what you say! Fool, do you not know me, the enemy of the gods? Tell me your own name and your father’s, brother—by what tie do you claim friendship?” “My name is Aṅgada, son of Vāli—did you ever meet him?” Hearing Aṅgada’s words, Rāvaṇa was taken aback: “I know Vāli was a monkey! So, Aṅgada, you are Vāli’s boy—born as a fire to destroy your own clan! Better you had died in the womb—you were born in vain, calling yourself a hermit’s messenger with your own mouth! Now tell me, how is Vāli? Where is he?” Smiling, Aṅgada then spoke these words: “In about ten days go to Vāli, clasp your friend to your chest, and ask after his welfare—he will tell you every detail of what sort of welfare comes from opposing Rāma! Listen, fool: division enters only that mind in whose heart Śrī Raghubīra does not dwell.”
 
 ### Explanation
 
@@ -478,7 +476,7 @@ Aṅgada mocks Rāvaṇa’s accusation of filial betrayal by pointing out that 
 
 ### Meaning
 
-“He the service of whose feet Śiva, Brahmā, gods, and sages long for—by becoming His envoy have I ruined my clan? Does your heart not burst at such thinking?” Hearing the monkey’s harsh speech, Ten-faced Rāvaṇa rolled his eyes in rage: “Wretch, I endure all your hard words only because I know *nīti* and *dharma*!” Said the monkey: “Yes, I too have heard of your pious rectitude (*dharmaśīlatā*)—stealing another man’s wife! I saw with my own eyes how you treated an envoy (Hanumān); do you not drown yourself for shame, you observer of religious vows? And when you beheld your sister without ears and nose, you forgave it out of regard for *dharma*! Your righteousness is renowned throughout the world; fortunate indeed am I to have had sight of it!”
+“Śiva, Brahmā, the gods and the sages all long to serve at his feet. Have I ruined my family by becoming his envoy? Does your heart not burst at such thinking?” Hearing the monkey’s harsh speech, Ten-faced Rāvaṇa rolled his eyes in rage: “Wretch, I endure all your hard words only because I know *nīti* and *dharma*!” Said the monkey: “Yes, I too have heard of your pious rectitude (*dharmaśīlatā*)—stealing another man’s wife! I saw with my own eyes how you treated an envoy (Hanumān); do you not drown yourself for shame, you observer of religious vows? And when you beheld your sister without ears and nose, you forgave it out of regard for *dharma*! Your righteousness is renowned throughout the world; fortunate indeed am I to have had sight of it!”
 
 ### Explanation
 
@@ -488,9 +486,7 @@ When Rāvaṇa claims restraint on grounds of *nīti* and *dharma*, Aṅgada rep
 
 ### Meaning
 
-“Stop prattling, you dull beast of a monkey! Fool, look at my arms—they are all Rāhus for eclipsing the great moons of the world-guardians’ might! (22a)
-
-And in the lake of the sky, my cluster of hands perched upon the lotuses of the ten heads of Śiva, so that Kailāsa along with Śambhu looked lovely as a swan!” (22b)
+“Stop babbling, you stupid animal! Look at my arms, you foolish monkey. Each is a Rāhu ready to swallow the great moon of a world guardian’s might. (22a) In the lake of the sky, Mount Kailāsa with Śiva upon it looked like a swan resting on the cluster of lotuses that were my hands.” (22b)
 
 ### Explanation
 
@@ -518,7 +514,7 @@ Friendship and enmity should be formed with equals—such is the rule of policy.
 
 Although it is beneath Rāma’s dignity and a great blemish upon Him to slay you, still, Ten-necked one, listen: hard to curb is the wrath of the Kṣatriya race!” (23d)
 
-With the bow of crooked irony (*vakrokti*) and arrows of words, the monkey scorched the enemy’s heart; the warrior Ten-heads kept pulling out his replies as though with pincers! (23e)
+With the bow of crooked irony (*vakrokti*) and arrows of words, the monkey scorched the enemy’s heart; the ten-headed warrior seemed to be pulling those arrows out with the pincers of his replies. (23e)
 
 Smiling, the Ten-crowned one then said: “A monkey has one great virtue—he devises many schemes to serve the interest of whoever feeds him.” (23f)
 
@@ -530,7 +526,7 @@ Note the verse’s original *dohā* lettering skips *(ङ)* to *(छ)* in some e
 
 ### Meaning
 
-“Blessed is the monkey who for his master’s sake dances anywhere, casting off shame; by dancing and leaping he entertains people and skillfully serves his master’s interest. Aṅgada, your species is loyal to its lord—why would you not praise your master’s virtues in this fashion? I am a supremely discerning connoisseur of merit; I pay no heed to your harsh chatter.” Said the monkey: “True—the Wind-son told me all about your appreciation of merit! He ruined your grove, slew your son, and burned your city, yet you took no offense at him! Counting on that amiable nature of yours, Ten-necked one, I made bold here; and I have seen for myself what that monkey said—you have neither shame, nor anger, nor indignation! If such is your wisdom, you are an eater of your own father, monkey!” Saying this, Ten-headed Rāvaṇa laughed. “Having eaten my father, I would eat you too—now something has become clear to me! Knowing Vāli to be a vessel of spotless fame, I do not slay you, vile braggart! Tell me, Rāvaṇa, how many Rāvaṇas are there in the world? Listen to as many as I have heard with my own ears: one went to Pātāla to conquer Bali, where children tied him up in the horse-stable; the boys played and beat him until Bali took pity and set him free. Another saw Sahasrabāhu, ran and caught him like a strange creature, and brought him home as a curiosity—until the sage Pulastya went and got him released!”
+“Blessed is the monkey who for his master’s sake dances anywhere, casting off shame; by dancing and leaping he entertains people and skillfully serves his master’s interest. Aṅgada, your species is loyal to its lord—why would you not praise your master’s virtues in this fashion? I am a supremely discerning connoisseur of merit; I pay no heed to your harsh chatter.” Said the monkey: “True—the Wind-son told me all about your appreciation of merit! He ruined your grove, slew your son, and burned your city, yet you did him no harm! Counting on that amiable nature of yours, Ten-necked one, I made bold here; and I have seen for myself what that monkey said—you have neither shame, nor anger, nor indignation!” Rāvaṇa laughed. “With such wits, monkey, you ate your own father!” Aṅgada replied, “After eating my father I would have eaten you too, but something has just occurred to me. You bear witness to Vāli’s spotless fame. That is why I spare you, you arrogant wretch. Tell me, Rāvaṇa, how many Rāvaṇas are there in the world? Listen to as many as I have heard with my own ears: one went to Pātāla to conquer Bali, where children tied him up in the horse-stable; the boys played and beat him until Bali took pity and set him free. The thousand-armed king spotted another Rāvaṇa. He ran up, caught him like some strange animal and took him home for amusement. The sage Pulastya had to go and secure his release!”
 
 ### Explanation
 
@@ -570,7 +566,7 @@ Rāvaṇa’s insult sets up Aṅgada’s counter-recital of Rāma’s greatness
 
 ### Meaning
 
-Hearing this, Aṅgada spoke in wrath: “Guard your tongue, vile braggart! He whose axe was like a consuming fire to the boundless forest of Sahasrabāhu’s arms, in the sharp-edged ocean of whose battle-axe countless kings drowned again and again—even his (Paraśurāma’s) pride fled at the sight of Him! Is He a mere man, luckless Ten-heads? How can Rāma be a mortal, you crooked fool? Is Kāmadeva just an archer, or the Gaṅgā just a river? Is the wish-cow Kāmadhenu merely cattle, or the wish-tree Kalpataru merely wood? Is food-charity equal to other gifts, or nectar to ordinary juice? Is Garuḍa merely a bird, or thousand-headed Śeṣa merely a snake? Is the wish-gem Cintāmaṇi just a pebble, Ten-headed one? Listen, dull-witted king: is any heavenly realm—even Vaikuṇṭha—equal to the gain of unwavering devotion to Raghupati?”
+Hearing this, Aṅgada spoke in wrath: “Guard your tongue, vile braggart! He whose axe was like a consuming fire to the boundless forest of Sahasrabāhu’s arms, in the sharp-edged ocean of whose battle-axe countless kings drowned again and again—even his (Paraśurāma’s) pride fled at the sight of Him! Is He a mere man, luckless Ten-heads? How can Rāma be a mortal, you crooked fool? Is Kāmadeva just an archer, or the Gaṅgā just a river? Is the wish-cow Kāmadhenu merely cattle, or the wish-tree Kalpataru merely wood? Is food-charity equal to other gifts, or nectar to ordinary juice? Is Garuḍa merely a bird, or thousand-headed Śeṣa merely a snake? Is the wish-gem Cintāmaṇi just a pebble, Ten-headed one? Listen, dull-witted king: is Vaikuṇṭha just another world? Is unimpeded devotion to Rāma just another gain?”
 
 ### Explanation
 
@@ -580,11 +576,11 @@ Aṅgada refutes Rāvaṇa’s dismissal of Rāma as “just a man” through a 
 
 ### Meaning
 
-“Crushing your pride along with your army, ruining your grove and burning your city—how was it, fool, that the monkey Hanumān got away after killing your son?” (26)
+“How can you call Hanumān a mere monkey, fool? He crushed your pride along with your army, laid waste your grove, burned your city, killed your son and went his way.” (26)
 
 ### Explanation
 
-Aṅgada ends his rebuttal with an unanswerable historical fact: Akṣayakumāra’s death and Hanumān’s unhindered escape.
+Aṅgada continues the questions he began in the previous verse. He challenges Rāvaṇa to account for the deeds of the monkey he dismisses. “Your pride” reads *taba* as *tava*.
 
 ## 6.55
 
@@ -650,11 +646,11 @@ Aṅgada’s *dohā* pairs blind endurance and self-destruction with moths and d
 
 ### Meaning
 
-“Now, wretch, do not stretch out empty talk; hear my words and give up pride. Ten-faced one, I did not come as a peace-negotiator—Raghubīra sent me with this thought, for the Merciful One says again and again: ‘A lion gains no glory by slaying a jackal.’ Bearing the Lord’s words in mind, wretch, I have endured your harsh speech; otherwise I would have smashed your face and carried Sītā off by force! I have taken the measure of your strength, vile enemy of the gods—you abducted another’s wife in an empty hermitage! You are lord of night-roamers and full of arrogance; I am merely a servant’s servant of Raghupati. Did I not fear offending Rāma, I would perform such a feat before your very eyes—”
+“Now, wretch, do not stretch out empty talk; hear my words and give up pride. Ten-faced one, I did not come as a peace-negotiator—Raghubīra sent me with this thought, for the Merciful One says again and again: ‘A lion gains no glory by slaying a jackal.’ Bearing the Lord’s words in mind, wretch, I have endured your harsh speech; otherwise I would have smashed your face and carried Sītā off by force! I have taken the measure of your strength, vile enemy of the gods—you abducted another’s wife in an empty hermitage! You are lord of night-roamers and full of arrogance; I am the envoy of a servant of Rāma. Did I not fear offending Rāma, I would perform such a feat before your very eyes—”
 
 ### Explanation
 
-Dropping diplomatic restraint, Aṅgada clarifies that Rāma sent him out of clemency, not weakness, and claims he could single-handedly rescue Sītā right there if not bound by Rāma’s orders.
+Aṅgada recalls why Rāma has held back. A lion gains no fame by killing a jackal. Aṅgada identifies himself as the envoy of one who serves Rāma.
 
 ## 6.62
 
@@ -682,7 +678,7 @@ Aṅgada recites a traditional list of fourteen “living corpses” (*jīvana-�
 
 “Seeing him devoid of merit and honor, his father gave him forest exile; add to that sorrow separation from his wife, and day and night terror of me! (31a)
 
-And as for those upon whose strength you pride yourself—my night-roamers eat dozens of such men day and night! Fool, understand and drop your obstinacy!” (31b)
+And as for those upon whose strength you pride yourself—the demons eat many such men day and night! Fool, understand and drop your obstinacy!” (31b)
 
 ### Explanation
 
@@ -692,7 +688,7 @@ Rāvaṇa twists Rāma’s obedience to Daśaratha into proof of unworthiness an
 
 ### Meaning
 
-When he thus slandered Rāma, the prince of monkeys grew exceedingly wrathful; whoever listens with his ears to slander of Hari or Hara incurs sin equal to cow-slaughter. The mighty elephant among monkeys gnashed his teeth and, springing up, struck the earth with both arms. The earth shook; the courtiers tumbled off their seats and ran away, seized by panic. Rising and steadying himself as he fell, Ten-necked Rāvaṇa saw his exceedingly beautiful crowns lying on the floor; some he snatched up and set back upon his heads, while others Aṅgada hurled toward the Lord! Seeing the crowns flying through the air, the monkeys panicked: “Wait—has Brahmā begun raining meteors by day, or has Rāvaṇa angrily flung four thunderbolts flying swiftly?” Laughing, the Lord said: “Do not be frightened in your hearts! These are neither meteors, thunderbolts, comets, nor Rāhu—they are Ten-necked Rāvaṇa’s crowns, sped hither by Vāli’s son!”
+When he thus slandered Rāma, the prince of monkeys grew exceedingly wrathful; whoever listens with his ears to slander of Hari or Hara incurs sin equal to cow-slaughter. The mighty elephant among monkeys gnashed his teeth and, springing up, struck the earth with both arms. The earth shook; the courtiers fell and fled as though swept away by a gust of fear. Rising and steadying himself as he fell, Ten-necked Rāvaṇa saw his exceedingly beautiful crowns lying on the floor; some he snatched up and set back upon his heads, while others Aṅgada hurled toward the Lord! Seeing the crowns flying through the air, the monkeys panicked: “Wait—has Brahmā begun raining meteors by day, or has Rāvaṇa angrily flung four thunderbolts flying swiftly?” Laughing, the Lord said: “Do not be frightened in your hearts! These are neither meteors, thunderbolts, comets, nor Rāhu—they are Ten-necked Rāvaṇa’s crowns, sped hither by Vāli’s son!”
 
 ### Explanation
 
@@ -714,7 +710,7 @@ Hanumān fields the four flying crowns in Rāma’s camp, while back in Laṅkā
 
 ### Meaning
 
-“Come on, great champions, rush from every side—devour bears and monkeys wherever you find them! Rid the earth of monkeys, and capture those two hermit brothers alive!” Then the crown prince spoke in anger: “Are you not ashamed to rattle your cheeks? Die of a slit throat, shameless destroyer of your clan! Does your chest not split on seeing my might? Hey, wife-stealer, walker on evil paths, villain, heap of filth, dullard, slave of lust! You babble delirious insults—you have fallen into the grip of Time, wicked man-eater! You will reap the fruit of this soon enough under the slaps of monkeys and bears! Uttering such speech—calling Rāma a mere mortal—do your tongues not drop out, arrogant wretch? Drop out your tongues certainly will, along with your heads, upon the battlefield!”
+“Come on, great champions, rush from every side—devour bears and monkeys wherever you find them! Rid the earth of monkeys, and capture those two hermit brothers alive!” Then the crown prince spoke in anger: “Have you no shame in boasting like this? Cut your throat and die, shameless destroyer of your clan! Does your chest not split on seeing my might? Hey, wife-stealer, walker on evil paths, villain, heap of filth, dullard, slave of lust! You babble delirious insults—you have fallen into the grip of Time, wicked man-eater! You will reap the fruit of this soon enough under the slaps of monkeys and bears! Uttering such speech—calling Rāma a mere mortal—do your tongues not drop out, arrogant wretch? Drop out your tongues certainly will, along with your heads, upon the battlefield!”
 
 ### Explanation
 
@@ -736,7 +732,7 @@ Aṅgada declares that he spares Rāvaṇa only so Rāma’s own arrows may drin
 
 ### Meaning
 
-“I am well able to smash your teeth, but Raghunātha has not given me the command; such anger rises in me that I could crush all ten of your mouths and seize Laṅkā and sink it in the sea! Your Laṅkā is like a wild fig (*gūlari*), and inside it you insects dwell without fear; I am a monkey—how long would it take me to eat the fruit? Only the magnanimous Rāma has not given the order.” Hearing this conceit, Rāvaṇa smiled: “Fool, where did you learn so much lying? Vāli never boasted like this; consorting with hermits, you have turned into a braggart!” “Truly I am a twenty-armed braggart if I do not rip out your ten tongues!” Remembering Rāma’s majesty, the monkey grew wrathful, made a vow in the midst of the assembly, and planted his foot: “If you can budge my foot, wretch, Rāma will turn back and I forfeit Sītā!” Said Ten-heads: “Hear me, all champions—grab the monkey’s foot and dash him to the ground!” Indrajit and all the mighty heroes leaped up joyfully from every side; they tugged with immense force and stratagem, yet his foot did not budge, and they sat back down with bowed heads. Again the enemies of the gods rose and lunged—still the monkey’s foot moved not, just as unspiritual men (*kujogī*), O Garuda-bannered Lord, cannot uproot the tree of delusion (*moha*).
+“I am well able to smash your teeth, but Raghunātha has not given me the command; such anger rises in me that I could crush all ten of your mouths and seize Laṅkā and sink it in the sea! Your Laṅkā is like a wild fig (*gūlari*), and inside it you insects dwell without fear; I am a monkey—how long would it take me to eat the fruit? Only the magnanimous Rāma has not given the order.” Hearing this conceit, Rāvaṇa smiled: “Fool, where did you learn so much lying? Vāli never boasted like this; consorting with hermits, you have turned into a braggart!” “Twenty-armed king, call me a liar indeed if I do not tear out your ten tongues!” Remembering Rāma’s majesty, the monkey grew wrathful, made a vow in the midst of the assembly, and planted his foot: “If you can budge my foot, wretch, Rāma will turn back and I forfeit Sītā!” Said Ten-heads: “Hear me, all champions—grab the monkey’s foot and dash him to the ground!” Indrajit and all the mighty heroes leaped up joyfully from every side; they tugged with immense force and stratagem, yet his foot did not budge, and they sat back down with bowed heads. Again the enemies of the gods rose and lunged. Garuḍa, they could no more shift the monkey’s foot than inept yogis can uproot the tree of delusion.
 
 ### Explanation
 
@@ -758,11 +754,11 @@ Tulsīdās underlines the scene’s devotional symbolism: Aṅgada’s unshakabl
 
 ### Meaning
 
-Seeing the monkey’s strength, all lost heart; then Rāvaṇa himself rose at the monkeys’ challenge. As he reached to grasp the foot, Vāli’s son said: “There is no deliverance for you by grasping my feet—go clasp Rāma’s feet, fool!” Hearing this, Rāvaṇa turned back, deeply abashed in mind; he became stripped of splendor, all majesty gone, looking like the moon at midday. He sat on his throne with bowed head, as though he had lost all his wealth. Rāma is the Soul of the universe and Lord of life; how can one averse to Him find rest? Umā, by the play of Rāma’s eyebrows the universe comes into being and again meets dissolution; He turns a blade of grass into a thunderbolt and a thunderbolt into grass—say, how can His envoy’s vow fail? Again the monkey expounded *nīti* in many ways, yet Rāvaṇa heeded it not, for his death had drawn near. Having crushed the enemy’s pride and proclaimed the Lord’s fair renown, Vāli’s son departed saying: “I do not slay you on the field after sporting with you—why boast before you now?” Earlier the monkey had killed his son; hearing that too, Rāvaṇa grew sorrowful. Witnessing Aṅgada’s vow, all the demons became exceedingly agitated with fear.
+Seeing the monkey’s strength, all lost heart; then Rāvaṇa himself rose at Aṅgada’s challenge. As he reached to grasp the foot, Vāli’s son said: “There is no deliverance for you by grasping my feet—go clasp Rāma’s feet, fool!” Hearing this, Rāvaṇa turned back, deeply abashed in mind; he became stripped of splendor, all majesty gone, looking like the moon at midday. He sat on his throne with bowed head, as though he had lost all his wealth. Rāma is the Soul of the universe and Lord of life; how can one averse to Him find rest? Umā, by the play of Rāma’s eyebrows the universe comes into being and again meets dissolution; He turns a blade of grass into a thunderbolt and a thunderbolt into grass—say, how can His envoy’s vow fail? Again the monkey expounded *nīti* in many ways, yet Rāvaṇa heeded it not, for his death had drawn near. Having crushed the enemy’s pride and proclaimed the Lord’s fair renown, Vāli’s son departed saying: “Why boast now? Won’t I toy with you on the battlefield before I kill you?” Earlier the monkey had killed his son; hearing that too, Rāvaṇa grew sorrowful. Witnessing Aṅgada’s vow, all the demons became exceedingly agitated with fear.
 
 ### Explanation
 
-When Rāvaṇa himself bends to touch Aṅgada’s foot, Aṅgada pulls back with the famous rebuke—“grasp Rāma’s feet, not mine!”—leaving Rāvaṇa humiliated like a pale daytime moon as the news of his son’s death also reaches him.
+When Rāvaṇa reaches for Aṅgada’s foot, the envoy tells him to seek refuge at Rāma’s feet. Rāvaṇa turns away in shame. At the end I take Aṅgada’s parting words as a challenge. The sense of the negative in *hatauṃ na* is uncertain.
 
 ## 6.72
 
@@ -810,7 +806,7 @@ Mandodarī articulates Tulsīdās’s moral psychology of doom: Time (*Kāla*) d
 
 ### Meaning
 
-“Two sons have died and your city has been burned; even now, beloved, fill the gap! Worship Raghurāya, ocean of compassion, and win spotless renown, Lord!” (37)
+“Two sons are dead and the city has burned. Beloved, put an end to this even now. My lord, worship Rāma, the ocean of mercy, and win a spotless name.” (37)
 
 ### Explanation
 
@@ -842,7 +838,7 @@ Rāma appreciates Aṅgada’s courtly wit, and Aṅgada delivers his intelligen
 
 ### Meaning
 
-Upon receiving intelligence of the enemy, Rāma called all His ministers near: “Laṅkā has four formidable gates—deliberate how we should assault them.” Then the monkey-king Sugrīva, the bear-king Jāmbavān, and Vibhīṣaṇa, remembering the Ornament of the Solar race in their hearts, conferred and confirmed their plan, dividing the monkey host into four armies. They appointed fitting generals and called all the troop-leaders together; explaining the Lord’s majesty, they instructed everyone—hearing which, the monkeys roared like lions and charged. Joyfully bowing their heads at Rāma’s feet, the heroes rushed forward gripping mountain peaks, roaring and thundering: “Victory to Raghubīra, Lord of Kosala!” Though knowing Laṅkā to be an exceedingly impassable fortress, through the Lord’s majesty the monkeys marched without fear; gathering like dark rain-clouds, they surrounded it on all four sides and sounded kettledrums and war-horns with their mouths.
+Upon receiving intelligence of the enemy, Rāma called all His ministers near: “Laṅkā has four formidable gates—deliberate how we should assault them.” Then the monkey-king Sugrīva, the bear-king Jāmbavān, and Vibhīṣaṇa, remembering the Ornament of the Solar race in their hearts, conferred and confirmed their plan, dividing the monkey host into four armies. They appointed fitting generals and called all the troop-leaders together; explaining the Lord’s majesty, they instructed everyone—hearing which, the monkeys roared like lions and charged. Joyfully bowing their heads at Rāma’s feet, the heroes rushed forward gripping mountain peaks, roaring and thundering: “Victory to Raghubīra, Lord of Kosala!” Though knowing Laṅkā to be an exceedingly impassable fortress, through the Lord’s majesty the monkeys marched without fear; gathering like dark rain-clouds, they surrounded it on all four sides and imitated the thunder of kettledrums and war drums with their mouths.
 
 ### Explanation
 
@@ -852,7 +848,7 @@ Rāma’s war council organizes the *vānara* force into four divisions to besie
 
 ### Meaning
 
-“Victory to Rāma! Victory to Lakṣmaṇa! Victory to the monkey-king Sugrīva!” Thus roared the monkeys and bears, bounds of mighty strength, with lion-cries. (39)
+“Victory to Rāma! Victory to Lakṣmaṇa! Victory to the monkey-king Sugrīva!” The monkeys and bears, strength itself, roared like lions. (39)
 
 ### Explanation
 
@@ -862,11 +858,11 @@ The besiegers open the assault with battle cries invoking Rāma, Lakṣmaṇa, a
 
 ### Meaning
 
-A huge uproar arose in Laṅkā; the exceedingly arrogant Ten-faced Rāvaṇa heard it and laughed as he summoned his demon army: “Look at the insolence of those monkeys! The monkeys have come driven by Time—all my night-roamers were hungry!” Saying this, the fool gave a loud guffaw: “Providence has delivered a meal right to our doorstep! Go forth, all champions, in all four directions; catch and eat all the bears and monkeys!” Umā, Rāvaṇa’s arrogance was like the *ṭiṭṭibha* (sandpiper) bird sleeping on its back with feet in the air! Asking leave, the night-roamers marched out gripping javelins and fine spears, iron clubs, maces, fierce battle-axes, tridents, swords, spiked bludgeons, and boulders. Like foolish carnivorous birds swooping upon a heap of red *guñjā* berries without foreseeing the pain of broken beaks, so charged the senseless man-eaters.
+A huge uproar arose in Laṅkā; the exceedingly arrogant Ten-faced Rāvaṇa heard it and laughed as he summoned his demon army: “Look at the insolence of those monkeys! The monkeys have come driven by Time—all my night-roamers were hungry!” Saying this, the fool gave a loud guffaw: “Providence has delivered a meal right to our doorstep! Go forth, all champions, in all four directions; catch and eat all the bears and monkeys!” Umā, Rāvaṇa’s arrogance was like the lapwing sleeping on its back with feet in the air! Asking leave, the night-roamers marched out gripping javelins and fine spears, iron clubs, maces, fierce battle-axes, tridents, swords, spiked bludgeons, and boulders. Like foolish carnivorous birds swooping upon a heap of red stones without foreseeing the pain of broken beaks, so charged the senseless man-eaters.
 
 ### Explanation
 
-Rāvaṇa mocks the siege as home-delivered prey—compared to a sandpiper trying to hold up the sky with its feet—and his warriors rush out like birds diving onto inedible red seeds.
+Rāvaṇa thinks his enemy has arrived to feed his troops. Śiva compares his pride to that of a lapwing lying on its back as if it could hold up the sky. The demons are like birds that mistake red stones for meat and break their beaks on them.
 
 ## 6.82
 
@@ -882,7 +878,7 @@ The *rākṣasa* defenders man Laṅkā’s walls and battlements in vast number
 
 ### Meaning
 
-On the battlements they shone like dark clouds perched upon the peaks of Mount Meru. War-drums and kettledrums boomed; hearing the sound, enthusiasm surged in the warriors’ hearts. Innumerable trumpets and clarions blew, at whose sound the hearts of cowards cracked. Looking down, they beheld the monkey ranks—vast-bodied bears and great warriors rushing on, heedless of steep passes and ravines, smashing mountains to carve paths with their hands. Millions of warriors gnashed their teeth and roared, biting their lips and roaring fiercely. On that side Rāvaṇa’s cry, on this side Rāma’s—shouting “Victory! Victory!” the battle was joined. Night-roamers rolled down clusters of crags; monkeys leaped up, caught them mid-air, and flung them right back!
+On the battlements they shone like dark clouds perched upon the peaks of Mount Meru. War-drums and kettledrums boomed; hearing the sound, enthusiasm surged in the warriors’ hearts. Countless drums and trumpets sounded, at whose sound the hearts of cowards cracked. Looking down, they beheld the monkey ranks—vast-bodied bears and great warriors rushing on, heedless of steep passes and ravines, smashing mountains to carve paths with their hands. Millions of warriors gnashed their teeth and roared, biting their lips and roaring fiercely. On that side Rāvaṇa’s cry, on this side Rāma’s—shouting “Victory! Victory!” the battle was joined. Night-roamers rolled down clusters of crags; monkeys leaped up, caught them mid-air, and flung them right back!
 
 ### Explanation
 
@@ -896,7 +892,7 @@ Gripping huge crag-fragments, fierce monkeys and bears hurled them onto the fort
 
 ### Explanation
 
-This *chanda* describes the *vānara* storming of the outer walls and rooftops while singing Rāma’s praises inside Laṅkā.
+The attackers scale the ramparts and sing Rāma’s praises from the rooftops. In the opening line, “monkeys” assumes *markaṭa* for *karkaṭa* in this text, following the pairing of monkeys and bears in the last line.
 
 ## 6.85
 
@@ -952,7 +948,7 @@ Aṅgada leaps up to join Hanumān inside the citadel.
 
 ### Meaning
 
-Battle-furious and enraged, both monkeys, remembering Rāma’s majesty within their hearts, charged up onto Rāvaṇa’s palace shouting: “Victory to the Lord of Kosala!” Seizing it, they pulled down a wing together with its golden finials; seeing this, the lord of night-roamers felt fear. Crowds of women beat their breasts with their hands: “Now two mischievous monkeys have arrived!” Performing monkey-antics, they terrified them and proclaimed Rāmacandra’s fair fame. Then grasping golden pillars in their hands, they cried: “Let us begin some mischief!” Roaring, they plunged into the midst of the enemy host and began crushing them with the mighty strength of their arms—some with kicks, some with slaps: “Take the fruit of not worshipping Rāma!”
+Furious in battle, the two monkeys called Rāma’s power to mind and charged up onto Rāvaṇa’s palace, shouting “Victory to the Lord of Kosala!” They seized the building and pulled it down, finials and all. The sight frightened the lord of the demons. Crowds of women beat their breasts with their hands: “Now two mischievous monkeys have arrived!” Performing monkey-antics, they terrified them and proclaimed Rāmacandra’s fair fame. Then grasping golden pillars in their hands, they cried: “Let us begin some mischief!” Roaring, they plunged into the midst of the enemy host and began crushing them with the mighty strength of their arms—some with kicks, some with slaps: “Take the fruit of not worshipping Rāma!”
 
 ### Explanation
 
@@ -1012,7 +1008,7 @@ The magical blackout blinds and scatters the *vānara* ranks.
 
 ### Meaning
 
-Raghu’s Lord knew the whole secret; He called Aṅgada and Hanumān, told and explained all the news, and hearing it, those elephants among monkeys charged in wrath. Then the Merciful One smiled, strung His bow, and instantly loosed an arrow of fire (*pāvaka-sāyaka*): light shone forth and no darkness remained anywhere, just as doubts vanish at the dawn of spiritual knowledge (*jñāna*). Receiving light, bears and monkeys rushed forward in joy, free of fatigue and fear. Hanumān and Aṅgada roared on the battlefield; hearing their battle-cry, the night-roamers fled. Fleeing, the monkeys caught them by the legs and dashed them to the earth, performing wondrous feats; seizing them by the feet, they flung them into the ocean, where crocodiles, sea-serpents, and sharks caught and devoured them!
+Raghu’s Lord knew the whole secret; He called Aṅgada and Hanumān, told and explained all the news, and hearing it, those elephants among monkeys charged in wrath. Then the Merciful One smiled, strung His bow, and instantly loosed an arrow of fire (*pāvaka-sāyaka*): light shone forth and no darkness remained anywhere, just as doubts vanish at the dawn of spiritual knowledge (*jñāna*). Receiving light, bears and monkeys rushed forward in joy, free of fatigue and fear. Hanumān and Aṅgada roared on the battlefield; hearing their battle-cry, the night-roamers fled. The bears and monkeys performed astonishing feats. They caught the fleeing demons and dashed them to the ground, or seized them by the feet and flung them into the ocean, where sea monsters, serpents and fish caught and ate them.
 
 ### Explanation
 
@@ -1054,7 +1050,7 @@ Mālyavān echoes Mandodarī’s identification of Rāma with the supreme Puru�
 
 ### Meaning
 
-“Give up enmity, return Vaidehī, and worship the Treasure-house of Compassion, the supreme friend!” His words struck Rāvaṇa like arrows: “Blacken your face and get out, you wretch! You have grown old, otherwise I would kill you—now never show your face to me again!” Mālyavān thought within himself: “The Treasure-house of Compassion intends to slay this man.” So he rose and left, uttering harsh reproofs. Then Meghanāda spoke in wrath: “Tomorrow morning behold my marvel—I shall perform much, why say little?” Hearing his son’s words, confidence returned to Rāvaṇa, and affectionately he seated him in his lap. While they conferred, dawn broke, and again the monkeys besieged all four gates. Enraged, the monkeys surrounded the impassable fortress; great uproar arose in the city. Bearing varied weapons, night-roamers charged out and tumbled mountain peaks down from the ramparts.
+“Give up enmity, return Vaidehī, and worship the Treasure-house of Compassion, the supreme friend!” His words struck Rāvaṇa like arrows: “Blacken your face and get out, you wretch! You have grown old, otherwise I would kill you—now never show your face to me again!” Mālyavān thought within himself: “The Treasure-house of Compassion intends to slay this man.” So he rose and left, uttering harsh reproofs. Then Meghanāda spoke in wrath: “Watch what I do at dawn. I shall do much. What need is there to say even a little?” Hearing his son’s words, confidence returned to Rāvaṇa, and affectionately he seated him in his lap. While they conferred, dawn broke, and again the monkeys besieged all four gates. Enraged, the monkeys surrounded the impassable fortress; great uproar arose in the city. Bearing varied weapons, night-roamers charged out and tumbled mountain peaks down from the ramparts.
 
 ### Explanation
 
@@ -1084,7 +1080,7 @@ Meghanāda sallies forth from the fortress in open challenge.
 
 ### Meaning
 
-“Where are the two Kosala-lord brothers, archers famed throughout all worlds? Where are Nala, Nīla, Dvivida, Sugrīva, Aṅgada, and Hanumān, limit of strength? Where is Vibhīṣaṇa, traitor to his brother? Today I shall resolutely slay them all!” So saying, he fitted deadly arrows and drew his bowstring to his ear in utmost fury. He began releasing volleys of arrows that sped like flocks of winged serpents! Everywhere monkeys were seen falling; none could stand before him at that moment. Bears and monkeys fled in every direction, all appetite for battle forgotten; not a bear or monkey was seen on the field whom he had not left with bare life remaining!
+“Where are the lord of Kosala and his brother, the two archers famed throughout the worlds? Where are Nala, Nīla, Dvivida, Sugrīva, Aṅgada, and Hanumān, limit of strength? Where is Vibhīṣaṇa, traitor to his brother? Today I shall resolutely slay them all!” So saying, he fitted deadly arrows and drew his bowstring to his ear in utmost fury. He began releasing volleys of arrows that sped like flocks of winged serpents! Everywhere monkeys were seen falling; none could stand before him at that moment. Bears and monkeys fled in every direction, all appetite for battle forgotten; not a bear or monkey was seen on the field whom he had not left with bare life remaining!
 
 ### Explanation
 
@@ -1114,7 +1110,7 @@ Hanumān smashes Meghanāda’s chariot, forcing him airborne; Meghanāda then a
 
 ### Meaning
 
-He by the might of whose Māyā Brahmā and Śiva are great or small—to Him that evil-minded night-roamer displays his own puny *māyā*! (51)
+Śiva and Brahmā owe their greatness or smallness to the power of Rāma’s māyā. Yet this foolish demon puts on a show of his own magic for Rāma! (51)
 
 ### Explanation
 
@@ -1144,7 +1140,7 @@ Rāma dispatches Lakṣmaṇa with the *vānara* champions to duel Meghanāda.
 
 ### Meaning
 
-With blood-red eyes, broad chest and arms, and a body fair as the Himalayas tinged slightly crimson—meanwhile Ten-faced Rāvaṇa sent great champions who charged gripping varied weapons. Carrying mountains, claws, and trees as weapons, the monkeys rushed on shouting “Victory to Rāma!” Pair clashed with pair; on neither side was eagerness for victory small. With fists, kicks, and teeth they bit and tore; the victorious monkeys struck and then rebuked the fallen! “Kill! Kill! Seize! Seize! Seize and kill! Rip off his head, grab and wrench off his arm!” Such clamor filled the nine regions of the earth, while fierce headless trunks ran hither and thither. Hosts of gods in the sky watched the spectacle, now amazed and now delighted.
+Lakṣmaṇa’s eyes were bloodshot, his chest broad and his arms mighty. His body, pale as the Himalayas, took on a reddish tinge. Meanwhile Rāvaṇa sent out his warriors. They charged with weapons of every kind in their hands. Carrying mountains, claws, and trees as weapons, the monkeys rushed on shouting “Victory to Rāma!” Pair clashed with pair; on neither side was eagerness for victory small. They punched, kicked and bit; the victorious monkeys struck and then rebuked the fallen! “Kill! Kill! Seize! Seize! Seize and kill! Rip off his head, grab and wrench off his arm!” Such clamor filled the nine regions of the earth, while fierce headless trunks ran hither and thither. Hosts of gods in the sky watched the spectacle, now amazed and now delighted.
 
 ### Explanation
 
@@ -1154,17 +1150,17 @@ Lakṣmaṇa’s battle-radiance initiates a furious hand-to-hand melee watched 
 
 ### Meaning
 
-Blood filled the trenches and clotted thick while dust blew over it—looking like heaps of glowing embers veiled in gray ash! (53)
+Blood filled the hollows and congealed. Dust blew over it like dying smoke hanging over heaps of embers. (53)
 
 ### Explanation
 
-Tulsīdās captures the carnage in a stark visual simile: dust settling over pools of blood like ash over live coals.
+The blood gives the battlefield the red glow of embers. The dust above it looks like smoke. “Dying” is a tentative reading of *mṛtaka*, literally “dead.”
 
 ## 6.111
 
 ### Meaning
 
-The wounded warriors shone like *kiṃśuka* trees in crimson bloom. The two warriors Lakṣmaṇa and Meghanāda clashed with one another in intense fury; neither could overcome the other, and the night-roamer resorted to deceitful force and foul play. Then Ananta (Lakṣmaṇa) grew wrathful and smashed his chariot, charioteer, and steeds; Śeṣa rained blows of every kind until the demon had scarcely any life left. Rāvaṇa’s son thought in his mind: “Crisis has struck—he will take my life!” So he hurled the *Vīraghātinī* spear, which struck Lakṣmaṇa, mass of radiance, full in the chest. At the impact of that *śakti*-spear, swoon overcame him; then Meghanāda approached, casting aside fear.
+The wounded warriors shone like *kiṃśuka* trees in crimson bloom. The two warriors Lakṣmaṇa and Meghanāda clashed with one another in intense fury; neither could overcome the other, and the night-roamer resorted to deceitful force and foul play. Then Ananta (Lakṣmaṇa) grew wrathful and at once destroyed the chariot and killed the charioteer; Śeṣa rained blows of every kind until the demon had scarcely any life left. Rāvaṇa’s son thought in his mind: “Crisis has struck—he will take my life!” So he hurled the *Vīraghātinī* spear, which struck Lakṣmaṇa, mass of radiance, full in the chest. At the impact of that *śakti*-spear, swoon overcame him; then Meghanāda approached, casting aside fear.
 
 ### Explanation
 
@@ -1174,7 +1170,7 @@ Outfought in fair combat, Meghanāda fires the *Vīraghātinī* *śakti*-spear i
 
 ### Meaning
 
-A hundred million warriors like Meghanāda tried to lift him—how could Śeṣa, upholder of the universe, be lifted? They went away humiliated! (54)
+A billion warriors like Meghanāda tried to lift him—how could Śeṣa, upholder of the universe, be lifted? They went away humiliated! (54)
 
 ### Explanation
 
@@ -1204,7 +1200,7 @@ Suṣeṇa identifies the Himalayan mountain and the life-restoring *sañjīvan�
 
 ### Meaning
 
-Placing Rāma’s lotus feet in his heart, the Wind’s son set out declaring his resolve. Over in Laṅkā, a spy reported the secret, so Rāvaṇa went to the house of Kālanemi. Ten-faced Rāvaṇa told him the whole matter; again and again Kālanemi smote his own head: “He who burned your city before your very eyes—who can block his path? Worship Raghupati and secure your own welfare; abandon, lord, this empty babble! Hold in your heart that dark-blue lotus form, charming to behold! Renounce the folly of ‘I,’ ‘you,’ and ‘mine’; wake from the night of great delusion! He who is the devourer of the serpent Time—can He be conquered in battle even in a dream?”
+Placing Rāma’s lotus feet in his heart, the Wind’s son set out proclaiming his strength. Over in Laṅkā, a spy reported the secret, so Rāvaṇa went to the house of Kālanemi. Ten-faced Rāvaṇa told him the whole matter; again and again Kālanemi smote his own head: “He who burned your city before your very eyes—who can block his path? Worship Raghupati and secure your own welfare; abandon, lord, this empty babble! Hold in your heart that dark-blue lotus form, charming to behold! Renounce the folly of ‘I,’ ‘you,’ and ‘mine’; wake from the night of great delusion! He who is the devourer of the serpent Time—can He be conquered in battle even in a dream?”
 
 ### Explanation
 
@@ -1234,7 +1230,7 @@ Kālanemi poses as an ascetic chanting Rāma’s glories to delay Hanumān, luri
 
 ### Meaning
 
-As the monkey stepped into the pond, a crocodile seized his foot; Hanumān killed her in distress—whereupon she assumed a celestial body and ascended into the sky in a heavenly chariot. (57)
+As Hanumān entered the pond, a female crocodile seized his foot. In alarm he killed her. She assumed a divine form, mounted a chariot and rose into the sky. (57)
 
 ### Explanation
 
@@ -1306,11 +1302,11 @@ Hanumān declines the arrow ride out of courtesy, departing swiftly while marvel
 
 ### Meaning
 
-Over in Laṅkā, gazing at Lakṣmaṇa, Rāma spoke words befitting a human brother. Half the night had passed and the monkey had not come; Rāma lifted His younger brother and clasped him to His breast: “You could never bear to see me distressed—brother, such was always your tender nature! For my sake you abandoned father and mother and endured cold, blazing sun, and wind in the forest. Where is that love now, brother? Why do you not rise at hearing my distressed cry? Had I known I would lose my brother in the forest, I would not have obeyed even my father’s word! Sons, wealth, wife, house, and family come and go in the world time and again; reflecting thus in your heart, awaken, dear one—one never finds in the world a full brother born of the same womb! Just as a bird without wings is utterly helpless, a serpent without its crest-jewel, or a noble elephant without its trunk—such will be my life without you, brother, if dull Fate keeps me alive! With what face shall I return to Avadha, having lost my dear brother for the sake of a wife? Better I had endured infamy in the world—the loss of a wife is no special loss compared to this! Now, my son, my hard, stony heart will bear the public shame and grief for you! You are your mother’s only son, dear one, the very support of her life; taking you by the hand, she entrusted you to me, knowing me to be in every way a bringer of joy and your supreme well-wisher. Going back, what answer shall I give her? Why do you not rise and instruct me, brother?” In many ways the Remover of sorrow wept, tears streaming from His lotus-petal eyes. Umā, Rāma is one and indivisible—the Merciful One showed human conduct for the sake of His devotees.
+Over in Laṅkā, gazing at Lakṣmaṇa, Rāma spoke words befitting a human brother. Half the night had passed and the monkey had not come; Rāma lifted His younger brother and clasped him to His breast: “You could never bear to see me distressed—brother, such was always your tender nature! For my sake you abandoned father and mother and endured cold, blazing sun, and wind in the forest. Where is that love now, brother? Why do you not rise at hearing my distressed cry? Had I known I would lose my brother in the forest, I would not have obeyed even my father’s word! Sons, wealth, wife, house, and family come and go in the world time and again; reflecting thus in your heart, awaken, dear one—one never finds in the world a full brother born of the same womb! Just as a bird without wings is utterly helpless, a serpent without its crest-jewel, or a noble elephant without its trunk—such will be my life without you, brother, if dull Fate keeps me alive! With what face shall I return to Avadha, having lost my dear brother for the sake of a wife? Better I had endured infamy in the world—the loss of a wife is no great loss! Now, my son, my hard, stony heart will bear the public shame and grief for you! You are your mother’s only son, dear one, the very support of her life; taking you by the hand, she entrusted you to me, knowing me to be in every way a bringer of joy and your supreme well-wisher. Going back, what answer shall I give her? Why do you not rise and instruct me, brother?” In many ways the Remover of sorrow wept, tears streaming from His lotus-petal eyes. Umā, Rāma is one and indivisible—the Merciful One showed human conduct for the sake of His devotees.
 
 ### Explanation
 
-Rāma’s famous lament (*vilāpa*) over unconscious Lakṣmaṇa pushes fraternal grief to its starkest expression—even stating that losing a wife is lesser than losing a brother born of the same womb—while Śiva reminds Pārvatī that the indivisible Lord performs this human drama out of love for His devotees.
+Rāma says he would have disobeyed his father had he known the cost of exile. He calls Lakṣmaṇa his mother’s only son here, although the birth story gives Sumitrā two shares of the offering in 1.400 and she bears both Lakṣmaṇa and Śatrughna. The final address to Umā is Śiva’s. He explains why Rāma shows human grief.
 
 ## 6.126
 
@@ -1326,7 +1322,7 @@ Tulsīdās marks the dramatic shift of poetic *rasa* as Hanumān swoops in with 
 
 ### Meaning
 
-Joyfully Rāma embraced Hanumān, the supremely wise Lord deeply grateful. Immediately the physician applied the remedy, and Lakṣmaṇa sat up rejoicing! Clasping him to His heart, the Lord embraced His brother, and all the hosts of bears and monkeys rejoiced. The monkey carried the physician back to his place in the same manner he had brought him. When Ten-faced Rāvaṇa heard this report, in deep despair he smote his heads again and again. Distraught, he went to Kumbhakarṇa and woke him through various efforts. Awakened, the night-roamer looked like Time itself seated in bodily form! Kumbhakarṇa asked: “Tell me, brother, why is your face so withered?” The arrogant king told the whole story of how he had abducted Sītā: “Dear brother, the monkeys have slain all our night-roamers and destroyed great, mighty champions—Durmukha, Suraripu the man-eater, the mighty warriors Atikāya and Akampana, and other heroes like Mahodara have all fallen on the battlefield!”
+Joyfully Rāma embraced Hanumān, the supremely wise Lord deeply grateful. Immediately the physician applied the remedy, and Lakṣmaṇa sat up rejoicing! Clasping him to His heart, the Lord embraced His brother, and all the hosts of bears and monkeys rejoiced. The monkey carried the physician back to his place in the same manner he had brought him. When Ten-faced Rāvaṇa heard this report, in deep despair he shook his heads again and again. Distraught, he went to Kumbhakarṇa and woke him through various efforts. Awakened, the night-roamer looked like Time itself seated in bodily form! Kumbhakarṇa asked: “Tell me, brother, why is your face so withered?” The arrogant king told the whole story of how he had abducted Sītā: “Dear brother, the monkeys have slain all our night-roamers and destroyed great, mighty champions—Durmukha, Suraripu the man-eater, the mighty warriors Atikāya and Akampana, and other heroes like Mahodara have all fallen on the battlefield!”
 
 ### Explanation
 
@@ -1356,7 +1352,7 @@ Echoing Mālyavān and Mandodarī, Kumbhakarṇa reveals he received secret spir
 
 ### Meaning
 
-Remembering Rāma’s beauty and virtues, he remained rapt for a moment; Rāvaṇa ordered tens of millions of jars of liquor and numerous buffaloes for him. (63)
+Remembering Rāma’s beauty and virtues, he remained rapt for a moment; Rāvaṇa ordered ten million jars of liquor and numerous buffaloes for him. (63)
 
 ### Explanation
 
@@ -1366,7 +1362,7 @@ After a brief ecstatic pause meditating on Rāma, Kumbhakarṇa is served a colo
 
 ### Meaning
 
-Eating the buffaloes and drinking the liquor, he roared like a thunderbolt; Kumbhakarṇa, intoxicated with pride and eager for battle, marched out of the fort without an army with him. Seeing him, Vibhīṣaṇa came forward, fell at his feet, and announced his own name. Lifting his younger brother up, Kumbhakarṇa clasped him to his breast; knowing him to be Raghupati’s devotee, he felt pleased at heart: “Brother, Rāvaṇa kicked me when I spoke the most wholesome counsel in deliberation; out of that anguish I came to Raghupati, and seeing my humble plight I found favor in the Lord’s sight.” “Listen, son—Rāvaṇa has fallen under Time’s sway; how can he heed supreme advice now? Blessed, blessed, blessed are you, Vibhīṣaṇa! Dear one, you have become the ornament of the night-roamer race! Brother, you have illumined the lineage by worshipping Rāma, ocean of beauty and bliss.”
+Eating the buffaloes and drinking the liquor, he roared like a thunderbolt; Kumbhakarṇa, intoxicated with pride and eager for battle, marched out of the fort without an army with him. Seeing him, Vibhīṣaṇa came forward, fell at his feet, and announced his own name. Lifting his younger brother up, Kumbhakarṇa clasped him to his breast; knowing him to be Raghupati’s devotee, he rejoiced. Vibhīṣaṇa said, “Brother, Rāvaṇa kicked me when I spoke the most wholesome counsel in deliberation; out of that anguish I came to Raghupati, and seeing my humble plight I found favor in the Lord’s sight.” Kumbhakarṇa replied, “Listen, son—Rāvaṇa has fallen under Time’s sway; how can he heed supreme advice now? Blessed, blessed, blessed are you, Vibhīṣaṇa! Dear one, you have become the ornament of the night-roamer race! Brother, you have illumined the lineage by worshipping Rāma, ocean of beauty and bliss.”
 
 ### Explanation
 
@@ -1376,7 +1372,7 @@ Before the battle, Kumbhakarṇa warmly embraces Vibhīṣaṇa, blessing his de
 
 ### Meaning
 
-“Renouncing deceit in word, deed, and thought, worship Rāma, steadfast in battle! Go now—I can no longer tell self from other, hero, for Time has seized me!” (64)
+“Renouncing deceit in word, deed, and thought, worship Rāma, steadfast in battle! Go now—I can no longer tell friend from foe, hero, for Time has seized me!” (64)
 
 ### Explanation
 
@@ -1386,11 +1382,11 @@ Kumbhakarṇa sends Vibhīṣaṇa back to Rāma while accepting his own doom.
 
 ### Meaning
 
-Hearing his brother’s words, Vibhīṣaṇa departed and came where the Ornament of the three worlds was: “Lord, Kumbhakarṇa, steadfast in war and mountain-like in frame, is coming!” Hearing this, the mighty monkeys shouted wildly and charged; uplifting trees and mountains, they gnashed their teeth and hurled them upon him. Bears and monkeys rained millions of mountain peaks all at once—yet his mind did not waver nor his body stir, like an elephant pelted with *arka* fruits! Then the Wind-son struck him with a fist; he fell to the earth reeling and clutched his head. Rising again, he struck Hanumān, who instantly tumbled dizzily to the ground. Next he dashed Nala and Nīla to the earth and flung champions down left and right. The monkey army took to flight; stricken with terror, none dared face him.
+Hearing his brother’s words, Vibhīṣaṇa departed and came where the Ornament of the three worlds was: “Lord, Kumbhakarṇa, steadfast in war and mountain-like in frame, is coming!” Hearing this, the mighty monkeys shouted wildly and charged; uplifting trees and mountains, they gnashed their teeth and hurled them upon him. Bears and monkeys rained millions of mountain peaks all at once—yet his mind did not waver nor his body stir, like an elephant pelted with *arka* fruits! Then the Wind-son struck him with a fist; Kumbhakarṇa fell to the ground and shook his head in distress. Rising again, he struck Hanumān, who instantly tumbled dizzily to the ground. Next he dashed Nala and Nīla to the earth and flung champions down left and right. The monkey army took to flight; stricken with terror, none dared face him.
 
 ### Explanation
 
-Kumbhakarṇa shrugs off boulders, trades knockout blows with Hanumān, flattens Nala and Nīla, and scatters the *vānara* ranks.
+The blows from the peaks affect Kumbhakarṇa as little as the fruit of a milkweed plant would affect an elephant. Hanumān’s fist knocks him down. This text separates the ending *yo* from the rest of four verbs, *muryo*, *ṭaryo*, *ṭāryo* and *paryo*.
 
 ## 6.134
 
@@ -1406,17 +1402,17 @@ Just as Vāli once tucked Rāvaṇa under his arm, Kumbhakarṇa captures Sugrī
 
 ### Meaning
 
-Umā, Raghupati is enacting human sport (*nara-līlā*), playing like Garuḍa amid a brood of snakes! He who devours Time itself with a knit of His brow—does such fighting befit Him? Yet He spreads world-purifying renown, singing which mortals cross the ocean of existence. Recovering from his swoon, the Wind-son woke and began searching for Sugrīva. Sugrīva’s faint also passed, and pretending to be dead he slipped clear—then bit off Kumbhakarṇa’s nose and ears, roared, and leaped up into the sky! Kumbhakarṇa caught his foot and dashed him to the ground, yet with extreme agility Sugrīva rose, struck him back, and came straight to the Lord, shouting “Victory, victory, victory to the Treasure-house of Compassion!” Realizing in his mind that his nose and ears were bitten off, Kumbhakarṇa turned back in shame and fury; naturally terrifying and now without ears or nose, the sight of him bred panic in the monkey army.
+Umā, Raghupati is enacting human sport (*nara-līlā*), playing like Garuḍa amid a brood of snakes! He who devours Time itself with a knit of His brow—does such fighting befit Him? Yet He spreads world-purifying renown, singing which mortals cross the ocean of existence. Recovering from his swoon, the Wind-son woke and began searching for Sugrīva. Sugrīva too regained his senses. Kumbhakarṇa thought him dead, and Sugrīva slipped free. He bit off Kumbhakarṇa’s nose and ears, roared and sprang into the sky. Kumbhakarṇa caught his foot and dashed him to the ground, yet with extreme agility Sugrīva rose, struck him back, and came straight to the Lord, shouting “Victory, victory, victory to the Treasure-house of Compassion!” Realizing in his mind that his nose and ears were bitten off, Kumbhakarṇa turned back in shame and fury; naturally terrifying and now without ears or nose, the sight of him bred panic in the monkey army.
 
 ### Explanation
 
-Regaining consciousness under Kumbhakarṇa’s arm, Sugrīva maims his nose and ears and escapes back to Rāma, driving Kumbhakarṇa back into a blind berserk charge.
+Kumbhakarṇa’s captive escapes and turns on him. The return to Rāma takes the difficult *āyasu* as a form of *āyau*, “he came.”
 
 ## 6.136
 
 ### Meaning
 
-Shouting “Victory, victory, victory to the crest-jewel of Raghu’s line!”, the monkeys charged with a roar and rained groves of mountains and trees upon him all at once. (66)
+Shouting “Victory, victory, victory to the crest-jewel of Raghu’s line!”, the monkeys charged with a roar and rained masses of mountains and trees upon him all at once. (66)
 
 ### Explanation
 
@@ -1430,7 +1426,7 @@ Furious in the thrill of battle, Kumbhakarṇa strode forward like enraged Time 
 
 ### Explanation
 
-Kumbhakarṇa’s grotesque rampage—monkeys climbing back out through his ears and nose as he swallows them—breaks the *vānara* force and draws fresh demon troops out, forcing Rāma Himself to step forward.
+Kumbhakarṇa swallows the monkeys as a cave might swallow a swarm of locusts. They escape through his mouth, nose and ears. The word *arpā* after the image of swallowing the universe is obscure. It may suggest how small the world seems to him.
 
 ## 6.138
 
@@ -1446,7 +1442,7 @@ Rāma orders His lieutenants to regroup the troops while He personally enters co
 
 ### Meaning
 
-Taking His Śārṅga bow in hand and strapping His quiver to His waist, Raghunātha marched out to crush the enemy host. First the Lord twanged His bowstring—hearing the thunder, the enemy army went deaf. Unerring of aim, He loosed a hundred thousand arrows that sped like winged serpents of death! Volleys of iron shafts flew everywhere, and fierce goblin-like warriors began to be cut to pieces: feet, chests, heads, and stout arms were severed, and countless heroes split into a hundred fragments. Reeling and reeling, the wounded fell to earth, yet brave champions rose, steadied themselves, and fought on; struck by arrows they roared like thunderclouds, while many fled at the sight of those dread shafts. Fierce headless trunks ran without heads shouting “Seize! Seize! Kill! Kill!”
+Taking His Śārṅga bow in hand and strapping His quiver to His waist, Raghunātha marched out to crush the enemy host. First the Lord twanged His bowstring—hearing the thunder, the enemy army went deaf. True to his word, Rāma loosed hundreds of thousands of arrows that sped like winged serpents of death! Volleys of iron shafts flew everywhere, and fierce goblin-like warriors began to be cut to pieces: feet, chests, heads, and stout arms were severed, and countless heroes split into a hundred fragments. Reeling and reeling, the wounded fell to earth, yet brave champions rose, steadied themselves, and fought on; struck by arrows they roared like thunderclouds, while many fled at the sight of those dread shafts. Fierce headless bodies ran shouting “Seize! Seize! Kill! Kill!”
 
 ### Explanation
 
@@ -1470,13 +1466,13 @@ Kumbhakarṇa pondered in his mind that his demon army had been slain in a momen
 
 ### Explanation
 
-Undaunted by the annihilation of his escort, Kumbhakarṇa hurls a mountain that Rāma pulverizes in mid-air, and though pierced through by arrows, laughs off the approaching *vānaras*.
+Kumbhakarṇa sees what Rāma’s arrows have done to the ranks of demons. “In a moment” assumes *chana* for *dhana* in this text. The arrows next pass through his own body like lightning through a dark cloud.
 
 ## 6.142
 
 ### Meaning
 
-Raising a tremendous roar, he caught millions of monkeys and dashed them to the ground like a lordly elephant, making a vow to Ten-headed Rāvaṇa. (69)
+Raising a tremendous roar, he caught millions of monkeys and dashed them to the ground like a lordly elephant, swearing by ten-headed Rāvaṇa. (69)
 
 ### Explanation
 
@@ -1496,7 +1492,7 @@ When the *vānaras* cry for rescue, Rāma shields them and systematically severs
 
 ### Meaning
 
-Uttering an exceedingly terrible shriek, he charged with mouth wide agape; in the sky Siddhas and gods cried out in terror: “Alas! Alas! Save us!” (70)
+Uttering an exceedingly terrible shriek, he charged with mouth wide agape; in the sky Siddhas and gods cried out in terror: “Alas! Alas!” (70)
 
 ### Explanation
 
@@ -1506,7 +1502,7 @@ Even without arms, Kumbhakarṇa’s open-jawed charge terrifies the celestial o
 
 ### Meaning
 
-Seeing the gods afraid, the Treasure-house of Compassion drew His bow back to His ear and filled the night-roamer’s mouth with a multitude of arrows—yet such was his immense strength that he did not fall to the ground! With mouth stuffed full of arrows he charged straight ahead, looking like a living quiver of Death (*Kāla*)! Then the Lord grew wrathful, took a sharp arrow, and severed his head from his trunk. That head fell right before Ten-faced Rāvaṇa, who grew anguished like a serpent that has lost its jewel. His trunk sank into the earth yet still charged fiercely on; then the Lord cut it into two halves, which crashed to the earth like two mountains from the sky, pinning bears, monkeys, and night-roamers underneath. His splendor (*teja*) entered the Lord’s mouth; gods and sages all marveled! Gods beat kettledrums in joy, chanted praises, and rained many flowers; having offered supplication, all the gods departed. At that moment the divine sage Nārada arrived; high in the sky he sang Hari’s virtues in a charming heroic strain (*vīra-rasa*) that pleased the Lord’s heart. Saying “Slay the wretch swiftly,” the sage departed, while Rāma shone resplendent upon the battlefield.
+Seeing the gods afraid, the Treasure-house of Compassion drew His bow back to His ear and filled the night-roamer’s mouth with a multitude of arrows—yet such was his immense strength that he did not fall to the ground! With mouth stuffed full of arrows he charged straight ahead, looking like a living quiver of Death (*Kāla*)! Then the Lord grew wrathful, took a sharp arrow, and severed his head from his trunk. That head fell right before Ten-faced Rāvaṇa, who grew anguished like a serpent that has lost its jewel. The earth sank under the onrush of Kumbhakarṇa’s headless body; then the Lord cut it into two halves, which crashed to the earth like two mountains from the sky, pinning bears, monkeys, and night-roamers underneath. His splendor (*teja*) entered the Lord’s mouth; gods and sages all marveled! Gods beat kettledrums in joy, chanted praises, and rained many flowers; having offered supplication, all the gods departed. At that moment the divine sage Nārada arrived; high in the sky he sang Hari’s virtues in a charming heroic strain (*vīra-rasa*) that pleased the Lord’s heart. Saying “Slay the wretch swiftly,” the sage departed, while Rāma shone resplendent upon the battlefield.
 
 ### Explanation
 
@@ -1516,7 +1512,7 @@ Rāma finally beheads Kumbhakarṇa—whose severed head lands before Rāvaṇa�
 
 ### Meaning
 
-Upon the battlefield shines Raghupati, peerless in strength, Lord of Kosala—beads of toil upon His face, His lotus eyes tinged crimson, droplets of blood upon His dark-blue frame! Turning bow and arrow in both arms, surrounded on all four sides by bears and monkeys, servant Tulsīdās says: even Śeṣa with his many mouths cannot describe that beauty!
+Rāma, lord of Kosala, stands in his matchless strength on the field of battle. Sweat beads his face, his lotus eyes are red and specks of blood dot his body. He wields bow and arrow in his two hands, with bears and monkeys all around him. His servant Tulsī says that even Śeṣa with his many mouths could never describe such beauty.
 
 ### Explanation
 
@@ -1536,11 +1532,11 @@ Even to that vile night-roamer, a mine of impurities, He granted His own abode! 
 
 ### Meaning
 
-At the end of the day both armies withdrew; the battle had left the champions sorely fatigued. By Rāma’s grace the strength of the monkey army grew, just as a fire blazes higher on finding dry grass; while the night-roamers dwindled day and night, like good deeds proclaimed by one’s own mouth. Ten-necked Rāvaṇa lamented sorely, clasping his brother’s head again and again to his breast; women beat their breasts with their hands and wept, recounting his immense brilliance and might. On that occasion Meghanāda arrived and consoled his father with many tales: “Tomorrow behold my manliness—what need to boast much now? From my chosen deity (*iṣṭadeva*) I obtained power and a chariot; father, that power I have never yet shown you.” Prating thus, dawn came, and varied monkeys surrounded all four gates. On this side were monkey and bear heroes like Death itself; on that side night-roamers exceedingly steadfast in war. Champions fought each for his own victory; the battle defies description, O Garuḍa-mounted one!
+At the end of the day both armies withdrew; the battle had left the champions sorely fatigued. By Rāma’s grace the strength of the monkey army grew, just as a fire blazes higher on finding dry grass; while the night-roamers dwindled day and night, like good deeds proclaimed by one’s own mouth. Ten-necked Rāvaṇa lamented sorely, clasping his brother’s head again and again to his breast; women beat their breasts with their hands and wept, recounting his immense brilliance and might. On that occasion Meghanāda arrived and consoled his father with many tales: “Tomorrow behold my manliness—what need to boast much now? From my chosen deity (*iṣṭadeva*) I obtained power and a chariot; father, that power I have never yet shown you.” Dawn broke while they talked, and varied monkeys surrounded all four gates. On this side were monkey and bear heroes like Death itself; on that side night-roamers exceedingly steadfast in war. Champions fought each for his own victory; the battle defies description, Garuḍa, foremost of birds!
 
 ### Explanation
 
-With Kumbhakarṇa dead, Meghanāda vows to unleash the occult chariot and power granted by his patron deity; at dawn the general battle resumes. (The vocative *Khagaketu*, “Garuḍa-bannered one,” reflects Kāka Bhuśuṇḍi’s narration frame to Garuḍa nested within Śiva’s narration.)
+As Rāvaṇa mourns his brother, Meghanāda promises to show his father what his chosen deity has given him. The closing address *khagaketu* is to Garuḍa, the listener in Kāka Bhuśuṇḍi’s account of the war.
 
 ## 6.149
 
@@ -1556,7 +1552,7 @@ Meghanāda takes to the air in his invisible/illusory chariot, terrifying the be
 
 ### Meaning
 
-Spears, tridents, swords, and scimitars, varied missiles and thunderbolt-weapons, battle-axes, iron clubs, spiked bludgeons, and boulders—he began raining showers of countless arrows! In all ten directions arrows blanketed the sky as though *Maghā*-season clouds had set in a steady downpour. “Seize! Seize! Kill!” rang in everyone’s ears, yet none could tell who was striking them! Gripping mountains and trees, monkeys leaped into the sky, could not see him, and came back down dejected. Across steep passes, roads, mountains, and caves, by power of *māyā* he wove a cage of arrows! Where could they go? The monkeys panicked as though mountains had been imprisoned by Indra. Hanumān, Aṅgada, Nala, and Nīla—all the mighty ones were thrown into distress. Then he battered Lakṣmaṇa, Sugrīva, and Vibhīṣaṇa with arrows until their bodies were riddled. Next he began fighting with Raghupati, loosing shafts that turned into serpents as they struck! The Slayer of Khara submitted to the serpent-noose (*nāgapāśa*)—though self-sovereign, infinite, one, and changeless! Like an actor, the one independent Lord performs many feigned exploits; for the splendor of battle the Lord let Himself be bound—and seeing the serpent-noose, the gods grew terrified!
+He hurled lances, tridents, swords and scimitars, missiles and thunderbolts of every kind, axes, iron bars and stones. Then he sent down a rain of arrows. In all ten directions arrows blanketed the sky as though *Maghā*-season clouds had set in a steady downpour. “Seize! Seize! Kill!” rang in everyone’s ears, yet none could tell who was striking them! Gripping mountains and trees, monkeys leaped into the sky, could not see him, and came back down dejected. Across steep passes, roads, mountains, and caves, by power of *māyā* he wove a cage of arrows! Where could they go? The monkeys panicked as though mountains had been imprisoned by Indra. Hanumān, Aṅgada, Nala, and Nīla—all the mighty ones were thrown into distress. Then he battered Lakṣmaṇa, Sugrīva, and Vibhīṣaṇa with arrows until their bodies were riddled. Next he began fighting with Raghupati, loosing shafts that turned into serpents as they struck! The Slayer of Khara submitted to the serpent-noose (*nāgapāśa*)—though self-sovereign, infinite, one, and changeless! Like an actor, the one independent Lord performs many feigned exploits; for the splendor of battle the Lord let Himself be bound—and seeing the serpent-noose, the gods grew terrified!
 
 ### Explanation
 
@@ -1576,7 +1572,7 @@ Girijā, He by repeating whose Name sages sever the noose of worldly existence (
 
 ### Meaning
 
-Bhavānī, the embodied (*saguṇa*) exploits of Rāma cannot be reasoned out by intellect or power of speech; reflecting thus, wise, detached souls renounce all disputation and worship Rāma. Having thrown the army into panic, Meghanāda became visible and uttered foul abuse. Jāmbavān shouted: “Stay right there, wretch!” Hearing him, Meghanāda’s wrath swelled greatly: “Thinking you old, fool, I spared you—and now, vile wretch, you challenge me?” So saying, he hurled a gleaming trident; Jāmbavān caught it in his hand and charged, striking Meghanāda in the chest! The god-slayer fell reeling to the earth; then in anger Jāmbavān seized his foot, whirled him round, and dashed him down to display his strength! Because of his boon he did not die though beaten; so Jāmbavān gripped his foot and flung him all the way onto Laṅkā! Meanwhile, the divine sage Nārada dispatched Garuḍa, who immediately arrived beside Rāma.
+Bhavānī, the embodied (*saguṇa*) exploits of Rāma cannot be reasoned out by intellect or power of speech; reflecting thus, wise, detached souls renounce all disputation and worship Rāma. Having thrown the army into panic, Meghanāda became visible and uttered foul abuse. Jāmbavān shouted: “Stay right there, wretch!” Hearing him, Meghanāda’s wrath swelled greatly: “Thinking you old, fool, I spared you—and now, vile wretch, you challenge me?” So saying, he hurled a swift trident; Jāmbavān caught it in his hand and charged, striking Meghanāda in the chest! The god-slayer fell reeling to the earth; then in anger Jāmbavān seized his foot, whirled him round, and dashed him down to display his strength! Because of his boon he did not die though beaten; so Jāmbavān gripped his foot and flung him all the way onto Laṅkā! Meanwhile, the divine sage Nārada dispatched Garuḍa, who immediately arrived beside Rāma.
 
 ### Explanation
 
@@ -1588,7 +1584,7 @@ Tulsīdās warns against rationalizing divine *līlā*; meanwhile old Jāmbavān
 
 The Lord of birds caught and devoured all the hosts of illusory serpents; freed from the illusion, all the monkey troops rejoiced! (74a)
 
-Gripping mountains, trees, rocks, and claws, the enraged monkeys charged; utterly panicked, the night-roamers fled climbing back up onto the fort! (74b)
+Armed with mountains, trees, rocks and their own claws, the enraged monkeys charged; utterly panicked, the night-roamers fled climbing back up onto the fort! (74b)
 
 ### Explanation
 
@@ -1598,7 +1594,7 @@ Garuḍa clears the *nāgapāśa*, and the revitalized *vānaras* drive the demo
 
 ### Meaning
 
-Meghanāda’s swoon passed, and seeing his father he felt intense shame; at once he went to a great mountain cavern, resolving in mind: “I will perform the sacrifice that makes me invincible!” Here, Vibhīṣaṇa thought out a plan: “Listen, Lord of boundless, magnanimous might—Meghanāda is performing an unholy sacrifice, that wicked sorcerer, tormentor of the gods. If, Lord, he attains perfection in it, then, Master, he will not easily be conquered!” Hearing this, Raghupati felt great delight and summoned Aṅgada and various monkeys: “Go all of you brothers with Lakṣmaṇa and destroy that sacrifice! You, Lakṣmaṇa, slay him in battle—seeing the gods terrified causes me deep pain. Slay him using force, wit, and stratagem, brother, so that the night-roamer perishes! Jāmbavān, Sugrīva, and Vibhīṣaṇa—you three remain with the army.” When Raghubīra gave the command, the steadfast hero strapped the quiver to his waist and readied his bow; enshrining the Lord’s majesty in his heart, he spoke in a voice deep as thunder: “If I return today without slaying him, let me not be called Raghupati’s servant! Even if a hundred Śaṅkaras come to his aid, still I shall slay him—I swear by Raghubīra!”
+Meghanāda’s swoon passed, and seeing his father he felt intense shame; at once he went to a great mountain cavern, resolving in mind: “I will perform the sacrifice that makes me invincible!” Here, Vibhīṣaṇa thought out a plan: “Listen, Lord of boundless, magnanimous might—Meghanāda is performing an unholy sacrifice, that wicked sorcerer, tormentor of the gods. Lord, if he succeeds in completing it, no one will be able to defeat him. Make haste!” Hearing this, Raghupati felt great delight and summoned Aṅgada and various monkeys: “Go all of you brothers with Lakṣmaṇa and destroy that sacrifice! You, Lakṣmaṇa, slay him in battle—seeing the gods terrified causes me deep pain. Slay him using force, wit, and stratagem, brother, so that the night-roamer perishes! Jāmbavān, Sugrīva, and Vibhīṣaṇa—you three remain with the army.” When Raghubīra gave the command, the steadfast hero strapped the quiver to his waist and readied his bow; enshrining the Lord’s majesty in his heart, he spoke in a voice deep as thunder: “If I return today without slaying him, let me not be called Raghupati’s servant! Even if a hundred Śaṅkaras come to his aid, still I shall slay him—I swear by Raghubīra!”
 
 ### Explanation
 
@@ -1668,7 +1664,7 @@ Tulsīdās notes the irony of Rāvaṇa’s eloquent sermon on impermanence (*pa
 
 ### Meaning
 
-Blinded by pride, he heeded neither good omens nor bad—weapons slipped from warriors’ hands, champions tumbled from chariots, horses and elephants screamed and bolted from the ranks; jackals, vultures, donkeys, and dogs howled incessantly in hideous tones, while owls shrieked supremely terrifying cries like messengers of Death! (78)
+Blinded by pride, he heeded neither good omens nor bad—weapons slipped from warriors’ hands, champions tumbled from chariots, horses and elephants screamed and bolted from the ranks; jackals, vultures, donkeys, and dogs howled incessantly in hideous tones, while owls shrieked supremely terrifying cries like messengers of Death!
 
 ### Explanation
 
@@ -1698,11 +1694,11 @@ Rāvaṇa leads out his full *caturaṅgiṇī* (infantry, cavalry, chariots, el
 
 ### Meaning
 
-Huge, terrible monkeys and bears charged like Death itself, as though winged mountains of many hues were flying! Armed with claws, teeth, crags, and mighty trees, the strong ones knew no fear; shouting “Victory to Rāma!”, those lions sang their fair fame against the rutting elephant Rāvaṇa! (79)
+Huge, terrible monkeys and bears charged like Death itself, as though winged mountains of many hues were flying! Armed with claws, teeth, crags, and mighty trees, the strong ones knew no fear; they sang his praises, “Victory to Rāma, the lion who faces the rutting elephant Rāvaṇa!”
 
 ### Explanation
 
-This *chanda* sets the *vānaras* against Rāvaṇa’s imperial array like lions charging a mad elephant.
+The army looks like a flight of winged mountains. I take *bāna* in the second line to refer to their varying colors. In the last line Rāma is the lion and Rāvaṇa the elephant.
 
 ## 6.165
 
@@ -1718,7 +1714,7 @@ Both armies engage in paired single combats under rival war cries.
 
 ### Meaning
 
-Rāvaṇa was mounted on a chariot, while Raghubīra had no chariot! Seeing this, Vibhīṣaṇa grew anxious; from excess of love, doubt arose in his mind, and clasping Rāma’s feet he spoke with deep affection: “Lord, you have neither chariot, armor, nor sandals for your feet—how will you conquer this mighty hero?” “Listen, friend,” replied the Treasure-house of Compassion, “the chariot that brings victory is of another kind! Valor (*śaurya*) and fortitude (*dhairya*) are the wheels of that chariot; truthfulness (*satya*) and noble character (*śīla*) its firm banner and standard; strength, discrimination (*viveka*), self-control (*dama*), and benevolence (*parahita*) are its four horses, yoked with the reins of forgiveness, compassion, and equanimity! Worship of the Supreme Lord is its wise charioteer; detachment (*virati*) its shield, contentment its sword, charity its axe, intellect its fierce spear, and supreme spiritual wisdom (*vijñāna*) its sturdy bow; a pure and steadfast mind is like its quiver, and tranquility (*śama*), restraints (*yama*), and observances (*niyama*) its countless arrows! Worship of Brāhmaṇas and the Guru is an impenetrable coat of mail—there is no other means of victory equal to this! Friend, he who possesses such a chariot of righteousness (*dharmamaya ratha*) has no enemy anywhere left to conquer!”
+Rāvaṇa was mounted on a chariot, while Raghubīra had no chariot! Seeing this, Vibhīṣaṇa grew anxious; from excess of love, doubt arose in his mind, and clasping Rāma’s feet he spoke with deep affection: “Lord, you have neither chariot, armor, nor sandals for your feet—how will you conquer this mighty hero?” “Listen, friend,” replied the Treasure-house of Compassion, “the chariot that brings victory is of another kind! Valor (*śaurya*) and fortitude (*dhairya*) are the wheels of that chariot; truthfulness (*satya*) and noble character (*śīla*) its firm banner and standard; strength, discrimination (*viveka*), self-control (*dama*), and benevolence (*parahita*) are its four horses, yoked with the reins of forgiveness, compassion, and equanimity! Worship of the Supreme Lord is its wise charioteer; detachment (*virati*) its shield, contentment its sword, charity its axe, intellect its fierce spear, and supreme spiritual wisdom (*vijñāna*) its sturdy bow; a pure and steadfast mind is like its quiver, and tranquility (*śama*), restraints (*yama*), and observances (*niyama*) its countless arrows! Worship of Brāhmaṇas and the Guru is an impenetrable coat of mail—there is no other means of victory equal to this! Friend, he who possesses such a chariot of righteousness (*dharmamaya ratha*) has no enemy anywhere who can defeat him!”
 
 ### Explanation
 
@@ -1782,7 +1778,7 @@ Rāvaṇa’s body shatters boulders hurled at him, and his counterattack puts t
 
 ### Meaning
 
-Drawing his bows, he loosed showers of arrows that flew and struck like serpents; shafts filled earth, sky, directions, and corners—where could the monkeys flee? A great uproar arose; the distressed monkey and bear host cried frantically: “O Raghubīra, ocean of compassion, friend of the afflicted, protector of devotees, Hari!” (82)
+Drawing his bows, he loosed showers of arrows that flew and struck like serpents; shafts filled earth, sky, directions, and corners—where could the monkeys flee? A great uproar arose; the distressed monkey and bear host cried frantically: “O Raghubīra, ocean of compassion, friend of the afflicted, protector of devotees, Hari!”
 
 ### Explanation
 
@@ -1812,7 +1808,7 @@ Lakṣmaṇa challenges Rāvaṇa, who furiously seeks vengeance for Meghanāda;
 
 ### Meaning
 
-That terrible spear bestowed by Brahmā struck Ananta squarely in the chest! The hero fell distressed; Rāvaṇa tried to lift him, yet the glory of his matchless strength remained unshaken: how could foolish Rāvaṇa lift Him upon one of whose heads the whole mansion of the universe rests like a speck of dust? He knew not the Lord of the three worlds!
+The terrible spear Brahmā gave him struck Ananta squarely in the chest. The warrior fell helpless. Rāvaṇa tried to lift him. What became of all that vaunted strength? The universe rests like a speck of dust on just one of Ananta’s heads, and foolish Rāvaṇa wants to lift him! He fails to recognize the lord of the three worlds.
 
 ### Explanation
 
@@ -1832,7 +1828,7 @@ Hanumān rushes in to protect Lakṣmaṇa and absorbs a heavy punch from Rāva�
 
 ### Meaning
 
-Dropping to one knee, the monkey did not fall to the ground; steadying himself, he rose filled with intense rage and struck Rāvaṇa one fist-blow—down he crashed like a mountain struck by a thunderbolt! His swoon passed and he woke again, and began praising the monkey’s immense strength. “Fie, fie on my manliness, fie on me, if you remain alive, enemy of the gods!” Saying this, the monkey carried Lakṣmaṇa back; seeing this, Ten-faced Rāvaṇa was amazed. Said Raghubīra: “Understand in your heart, brother: you are the devourer of Death and protector of the gods!” Hearing these words, the gracious Lakṣmaṇa sat up, and that dread spear flew back into the sky; again taking bow and arrow, he rushed forward in great eagerness to face the enemy.
+Dropping to one knee, the monkey did not fall to the ground; steadying himself, he rose filled with intense rage and struck Rāvaṇa one fist-blow—down he crashed like a mountain struck by a thunderbolt! His swoon passed and he woke again, and began praising the monkey’s immense strength. Hanumān answered, “Shame on my prowess, shame on me, if you still live, enemy of the gods!” Saying this, the monkey carried Lakṣmaṇa back; seeing this, Ten-faced Rāvaṇa was amazed. Said Raghubīra: “Understand in your heart, brother: you are the devourer of Death and protector of the gods!” Hearing these words, the gracious Lakṣmaṇa sat up, and that dread spear flew back into the sky; again taking bow and arrow, he rushed forward in great eagerness to face the enemy.
 
 ### Explanation
 
@@ -1902,7 +1898,7 @@ Vultures perch on Rāvaṇa’s heads as he rides out; the gods beg Rāma to end
 
 ### Meaning
 
-With Śārṅga bow in hand, lovely quiver stocked with arrows strapped at His waist, stout, charming, broad arms, and the Brāhmaṇa’s footmark shining upon His breast—servant Tulsīdās says: the moment the Lord began turning bow and arrow in His hands, the universe, directional elephants, Cosmic Tortoise, Śeṣa, earth, oceans, and mountains all trembled!
+Śārṅga in hand, Rāma strapped a fine quiver full of arrows to his waist. His strong arms were long and handsome. On his chest shone the Brahmin’s footprint. His servant Tulsī says that when Rāma began to wield bow and arrow, the universe shook. The elephants of the quarters, the tortoise, the serpent, the earth, the sea and the mountains all trembled.
 
 ### Explanation
 
@@ -1952,17 +1948,17 @@ The horrific river divides the fainthearted from steadfast warriors.
 
 ### Meaning
 
-Ghosts, goblins, and vampires bathed in it, along with fierce Pramathas and mighty *jhoṭiṅga* spirits; crows and kites flew off carrying severed arms, snatching and eating from one another—some remarking, “Even with such abundance, fools, your poverty never leaves!” Wounded warriors groaning on the banks lay scattered here and there as though half-immersed in sacred waters (*ardha-jala*); vultures perched on the shore tugging at entrails as though absorbed in angling with fishing-lines! Many warriors floated away perched upon carrion birds as though playing at boating in the river! Yoginīs filled skull-bowls and stored blood, while female ghosts and goblins danced in the sky; warriors’ skulls rattled like castanets as Cāmuṇḍās sang in varied strains! Packs of jackals snapped *kaṭakkaṭa*, ate, howled, gorged, and snarled; millions of headless trunks swayed without heads while severed heads lying on the ground shouted “Victory! Victory!”
+Ghosts, goblins, and vampires bathed in it, along with fierce Pramathas and mighty *jhoṭiṅga* spirits; crows and kites flew off carrying severed arms, snatching and eating from one another—some remarking, “Even with such abundance, fools, your poverty never leaves!” Wounded warriors groaning on the banks lay scattered here and there as though half-immersed in sacred waters (*ardha-jala*); vultures perched on the shore tugging at entrails as though absorbed in angling with fishing-lines! Birds rode on the bodies of warriors floating downstream as though out for a pleasure trip in boats. Yoginīs filled skull-bowls and stored blood, while female ghosts and goblins danced in the sky; warriors’ skulls rattled like castanets as Cāmuṇḍās sang in varied strains! Packs of jackals snapped *kaṭakkaṭa*, ate, howled, gorged, and snarled; millions of headless bodies swayed while severed heads lying on the ground shouted “Victory! Victory!”
 
 ### Explanation
 
-This macabre *bībhatsa* vignette populates the blood-river with carrion birds, jackals, Yoginīs, and Cāmuṇḍās, ending with severed heads shouting Rāma’s victory cry.
+The river metaphor continues. Vultures tugging on entrails look like anglers intent on their lines. To the birds perched on drifting bodies, the bodies serve as boats.
 
 ## 6.190
 
 ### Meaning
 
-As severed heads cried “Victory! Victory!”, fierce headless trunks charged without heads; clutching skull-bowls and swords, champions grappled and felled champions! Intoxicated with Rāma’s strength, the monkeys crushed the crowds of night-roamers, while great demon warriors slept upon the courtyard of battle, struck down by Rāma’s volleys of arrows!
+As severed heads cried “Victory! Victory!”, fierce headless bodies charged; clutching skull-bowls and swords, champions grappled and felled champions! Intoxicated with Rāma’s strength, the monkeys crushed the crowds of night-roamers, while great demon warriors slept upon the courtyard of battle, struck down by Rāma’s volleys of arrows!
 
 ### Explanation
 
@@ -1982,7 +1978,7 @@ Left virtually alone, Rāvaṇa turns to large-scale sorcery.
 
 ### Meaning
 
-Seeing the Lord on foot, intense distress arose in the hearts of the gods; Indra immediately dispatched his own chariot, which Mātali joyfully brought down! Onto that radiant, divine, matchless chariot the King of Kosalapura joyfully mounted—four brisk, charming steeds, ageless, immortal, swift as thought! Beholding Raghunātha mounted on a chariot, the monkeys charged with renewed vigor. Unable to withstand the monkeys’ beating, Rāvaṇa then spread out his *māyā*: Raghubīra saw through that illusion, while Lakṣmaṇa and the monkeys took it for real—seeing a host of night-roamers, along with countless Rāmas and Lakṣmaṇas!
+Seeing the Lord on foot, intense distress arose in the hearts of the gods; Indra immediately dispatched his own chariot, which Mātali joyfully brought down! Onto that radiant, divine, matchless chariot the king of Ayodhyā joyfully mounted—four brisk, charming steeds, ageless, immortal, swift as thought! Beholding Raghunātha mounted on a chariot, the monkeys charged with renewed vigor. Unable to withstand the monkeys’ beating, Rāvaṇa then spread out his *māyā*: Raghubīra saw through that illusion, while Lakṣmaṇa and the monkeys took it for real—seeing a host of night-roamers, along with countless Rāmas and Lakṣmaṇas!
 
 ### Explanation
 
@@ -1992,7 +1988,7 @@ Indra sends his celestial chariot and charioteer Mātali to Rāma; pressed hard,
 
 ### Meaning
 
-Seeing many Rāmas and Lakṣmaṇas, the monkeys and bears grew terrified at heart; like painted figures, they stood frozen wherever they were, staring at Lakṣmaṇa and Rāma! Seeing His own army bewildered, the Lord of Kosala smiled, readied bow and arrow, and Hari dispelled the illusion in a trice—delighting the entire monkey host!
+Seeing many Rāmas and Lakṣmaṇas, the monkeys and bears grew terrified at heart; they and Lakṣmaṇa stood staring wherever they were, as still as figures in a painting. Seeing His own army bewildered, the Lord of Kosala smiled, readied bow and arrow, and Hari dispelled the illusion in a trice—delighting the entire monkey host!
 
 ### Explanation
 
@@ -2012,7 +2008,7 @@ Rāma calls a halt to the general melee so the exhausted *vānaras* can watch th
 
 ### Meaning
 
-So saying, Raghunātha drove His chariot forward, bowing His head in mind at Brāhmaṇas’ lotus feet. Then wrath filled the Lord of Laṅkā’s heart, and roaring and thundering he charged straight on: “Listen, hermit—I am not like those warriors you conquered in battle! The name Rāvaṇa is famed throughout the world, in whose prison the world-guardians sit! You killed Khara, Dūṣaṇa, and Virādha, and slew poor Vāli like a hunter; you destroyed the host of night-roamer champions and killed Kumbhakarṇa and Meghanāda—today I shall settle the score for all of it, unless the kings flee from the field! Today I shall hand you over to Death—you have fallen into the grip of formidable Rāvaṇa!” Hearing his foul boasts and knowing him seized by Time, the Treasure-house of Compassion smiled and spoke: “True, true is all your greatness—now stop prattling and show your manliness!”
+So saying, Raghunātha drove His chariot forward, bowing His head in mind at Brāhmaṇas’ lotus feet. Then wrath filled the Lord of Laṅkā’s heart, and roaring and thundering he charged straight on: “Listen, hermit—I am not like those warriors you conquered in battle! The name Rāvaṇa is famed throughout the world, in whose prison the world-guardians sit! You killed Khara, Dūṣaṇa, and Virādha, and slew poor Vāli like a hunter; you destroyed the host of night-roamer champions and killed Kumbhakarṇa and Meghanāda—today I shall settle the score for all of it, unless you flee the field, king! Today I shall hand you over to Death—you have fallen into the grip of formidable Rāvaṇa!” Hearing his foul boasts and knowing him seized by Time, the Treasure-house of Compassion smiled and spoke: “True, true is all your greatness—now stop prattling and show your manliness!”
 
 ### Explanation
 
@@ -2022,7 +2018,7 @@ After a silent mental salutation to Brāhmaṇas, Rāma advances to meet Rāva�
 
 ### Meaning
 
-“Do not ruin your fair fame by bragging; heed sound policy and ask forgiveness! In the world there are three kinds of men, like the *pāṭala*, mango, and jackfruit trees: one yields only flowers, one both flowers and fruit, and one bears fruit directly; so one kind only talks, another both talks and acts, and the third acts without boasting!”
+“Do not ruin your fair fame by bragging; hear a word of counsel and bear with me. In the world there are three kinds of men, like the *pāṭala*, mango, and jackfruit trees: one yields only flowers, one both flowers and fruit, and one bears fruit directly; so one kind only talks, another both talks and acts, and the third acts without boasting!”
 
 ### Explanation
 
@@ -2076,13 +2072,13 @@ The arrows sped like winged serpents; first they slew his charioteer and horses,
 
 ### Explanation
 
-In a ferocious exchange, Rāma shatters Rāvaṇa’s chariot while Rāvaṇa briefly fells Indra’s horses; Rāma then begins lopping off Rāvaṇa’s heads and arms by thirties, only for them to regenerate instantaneously like Rāhus and Ketus filling the sky.
+Rāma fires ten arrows at each of Rāvaṇa’s ten foreheads, then thirty to cut off his ten heads and twenty arms. The word *silīmukha* can mean an arrow or a bee. The heads form a grove of lotuses for the swarm to enter.
 
 ## 6.202
 
 ### Meaning
 
-Like countless Rāhus and Ketus streaking across the sky-path dripping blood, Raghubīra’s fierce arrows struck them so they could not even drop to the ground! Pierced through by arrows one by one, the severed heads flying through the air shone as though the sun’s wrathful rays were stringing eclipsing Rāhus everywhere!
+Dripping blood, the heads race through the sky like so many Rāhus and Ketus. Rāma’s powerful arrows strike them before they can fall. Each arrow pierces a whole cluster of heads. In flight they look like so many Rāhus strung together on the angry sun’s rays.
 
 ### Explanation
 
@@ -2102,7 +2098,7 @@ Tulsīdās draws a pointed psychological parallel: Rāvaṇa’s regenerating te
 
 ### Meaning
 
-Seeing the multiplication of his heads, Ten-faced Rāvaṇa forgot death, and his fury deepened; roaring in colossal pride, the fool charged drawing all ten bows! On the battlefield Ten-necked Rāvaṇa raged, burying Raghupati’s chariot beneath a rain of arrows; for a whole *daṇḍa* (twenty-four minutes) the chariot could not be seen, as though the sun had vanished in mist! When the gods raised a cry of alarm, the Lord grew wrathful and grasped His bow; scattering his arrows, He severed the enemy’s heads, which strewed the quarters, intercardinal points, sky, and earth. Even severed, the heads raced along the paths of the sky, spreading terror with cries of “Victory! Victory!”—“Where are Lakṣmaṇa, Sugrīva, and the monkey-king? Where is Raghubīra, Lord of Kosala?”
+Seeing the multiplication of his heads, Ten-faced Rāvaṇa forgot death, and his fury deepened; roaring in colossal pride, the fool charged drawing all ten bows! On the battlefield Ten-necked Rāvaṇa raged, burying Raghupati’s chariot beneath a rain of arrows; for a whole *daṇḍa* (twenty-four minutes) the chariot could not be seen, as though the sun had vanished in mist! When the gods raised a cry of alarm, the Lord grew wrathful and grasped His bow; scattering his arrows, He severed the enemy’s heads, which strewed the quarters, intercardinal points, sky, and earth. Even severed, the heads raced along the paths of the sky, spreading terror with cries of “Victory! Victory!”—“Where are Lakṣmaṇa and Sugrīva, king of the monkeys? Where is Raghubīra, Lord of Kosala?”
 
 ### Explanation
 
@@ -2132,7 +2128,7 @@ Frustrated in his duel with Rāma, Rāvaṇa aims a lethal spear at his defector
 
 ### Meaning
 
-Seeing the exceedingly terrible *śakti* coming: “To shatter the distress of suppliants is my vow!” Immediately Rāma placed Vibhīṣaṇa behind Him and took that spear squarely upon His own chest! Struck by the *śakti*, a slight swoon came over Him—the Lord enacted this play while the gods grew anxious. Seeing the Lord had suffered distress, Vibhīṣaṇa gripped his mace and charged in wrath: “Hey, luckless, foolish, evil-minded wretch! You opposed gods, humans, sages, and nāgas; out of reverence you offered your heads to Śiva, receiving tens of millions in return for each one! For that reason, villain, you survived till now—today your Death dances over your head! Averse to Rāma, fool, you covet prosperity?” So saying, he struck him squarely in the chest with his mace!
+Seeing the terrible spear approach, Rāma thought, “I have vowed to relieve the distress of anyone who seeks my protection.” Immediately Rāma placed Vibhīṣaṇa behind Him and took that spear squarely upon His own chest! Struck by the *śakti*, a slight swoon came over Him—the Lord enacted this play while the gods grew anxious. Seeing the Lord had suffered distress, Vibhīṣaṇa gripped his mace and charged in wrath: “Hey, luckless, foolish, evil-minded wretch! You opposed gods, humans, sages, and nāgas; out of reverence you offered your heads to Śiva, receiving tens of millions in return for each one! For that reason, villain, you survived till now—today your Death dances over your head! Averse to Rāma, fool, you covet prosperity?” So saying, he struck him squarely in the chest with his mace!
 
 ### Explanation
 
@@ -2142,7 +2138,7 @@ Rāma steps in front of Vibhīṣaṇa to absorb the spear on His own breast, fu
 
 ### Meaning
 
-At that fierce, hard mace-blow square in the chest he crashed to the earth; bleeding from all ten mouths, Ten-faces steadied himself and charged back full of wrath. Both clashed in mighty wrestling, striking one another furiously; emboldened by Raghubīra’s strength, Vibhīṣaṇa counted him as nothing and pressed to destroy him!
+At that fierce, hard mace-blow square in the chest he crashed to the earth; bleeding from all ten mouths, Ten-faces steadied himself and charged back full of wrath. Both clashed in mighty wrestling, striking one another furiously; emboldened by Raghubīra’s strength, Vibhīṣaṇa thought nothing of his opponent.
 
 ### Explanation
 
@@ -2162,7 +2158,7 @@ Umā, could Vibhīṣaṇa ever have dared look Rāvaṇa in the face? Yet now h
 
 ### Meaning
 
-Seeing Vibhīṣaṇa sorely fatigued, Hanumān charged holding a mountain! He shattered Rāvaṇa’s chariot, horses, and charioteer, and kicked him squarely in the chest! Rāvaṇa stood trembling in every limb, while Vibhīṣaṇa went back where the Protector of devotees stood. Then Rāvaṇa challenged and struck the monkey, who rose into the sky stretching out his tail; Rāvaṇa seized his tail and flew upward with the monkey! Turning round in mid-air, mighty Hanumān closed with him again. In the sky the two equally matched champions fought, striking one another in wrath; grappling in the heavens with many feints and blows, they shone like Mount Kailāsa-collyrium and Mount Sumeru locked in battle! Unable to prevail by wit or strength, the Wind-son then remembered his Lord!
+Seeing Vibhīṣaṇa sorely fatigued, Hanumān charged holding a mountain! He shattered Rāvaṇa’s chariot, horses, and charioteer, and kicked him squarely in the chest! Rāvaṇa stood trembling in every limb, while Vibhīṣaṇa went back where the Protector of devotees stood. Then Rāvaṇa challenged and struck the monkey, who rose into the sky stretching out his tail; Rāvaṇa seized his tail and flew upward with the monkey! Turning round in mid-air, mighty Hanumān closed with him again. In the sky the two equally matched champions fought, striking one another in wrath; grappling in the heavens with many feints and blows, they shone like a mountain of black kohl and Mount Sumeru locked in battle! Unable to prevail by wit or strength, the Wind-son then remembered his Lord!
 
 ### Explanation
 
@@ -2182,7 +2178,7 @@ Invoking Rāma, Hanumān knocks Rāvaṇa down, and when the *vānaras* rush to 
 
 ### Meaning
 
-Then, challenged by Raghubīra, fierce monkeys charged; seeing the mighty strength of the monkeys, Rāvaṇa manifested a deceptive phantom (*pāṣaṇḍa*)! (95)
+Then, called into action by Raghubīra, fierce monkeys charged; seeing the mighty strength of the monkeys, Rāvaṇa manifested a deceptive phantom (*pāṣaṇḍa*)! (95)
 
 ### Explanation
 
@@ -2202,7 +2198,7 @@ Rāvaṇa multiplies himself by *māyā* to outnumber/match every *vānara*, sca
 
 ### Meaning
 
-Those who knew His majesty stayed fearless, while the monkeys took the illusory enemies as real; all the monkeys and bears began to flee, terror-stricken, crying “Save us, Merciful One!” Meanwhile, ultra-mighty Hanumān, Aṅgada, Nīla, and Nala fought boldly in battle, crushing millions of illusory Ten-faces sprung from the soil of deceit!
+Those who knew His majesty stayed fearless, while the monkeys took the illusory enemies as real; all the monkeys and bears began to flee, terror-stricken, crying “Save us, Merciful One!” Meanwhile, the mighty Hanumān, Aṅgada, Nīla, and Nala fought boldly in battle, crushing millions of illusory Ten-faces sprung from the soil of deceit!
 
 ### Explanation
 
@@ -2222,7 +2218,7 @@ Rāma dispels the mass illusion effortlessly with one arrow.
 
 ### Meaning
 
-In a moment the Lord sliced away all the *māyā*, just as darkness splits and vanishes when the sun rises. Seeing Rāvaṇa as one again, the gods rejoiced, turned back, and rained abundant flowers upon the Lord. Raising His arm, Raghupati rallied the monkeys; turning back, they called to one another. Receiving the Lord’s strength, bears and monkeys charged, nimble and impetuous, back onto the field of battle. Seeing the gods chanting praises, Rāvaṇa thought: “In their reckoning I am reduced to just one! Wretches, you have always been beaten by me!” Saying this in wrath, he charged into the sky! Crying “Alas! Alas!” the gods fled: “Wretches, where can you flee before me?” Seeing the gods distressed, Aṅgada leaped up, seized Rāvaṇa’s foot, and hurled him to the earth!
+In a moment the Lord sliced away all the *māyā*, just as darkness splits and vanishes when the sun rises. Seeing Rāvaṇa as one again, the gods rejoiced, turned back, and rained abundant flowers upon the Lord. Raising His arm, Raghupati rallied the monkeys; turning back, they called to one another. Receiving the Lord’s strength, bears and monkeys charged, nimble and impetuous, back onto the field of battle. Seeing the gods chanting praises, Rāvaṇa thought: “In their reckoning I am reduced to just one! Wretches, you have always been beaten by me!” Saying this in wrath, he charged into the sky! Crying “Alas! Alas!” the gods fled. Rāvaṇa called after them, “Wretches, where can you flee from me?” Seeing the gods distressed, Aṅgada leaped up, seized Rāvaṇa’s foot, and hurled him to the earth!
 
 ### Explanation
 
@@ -2252,7 +2248,7 @@ Tulsīdās coins a sharp moral simile: Rāvaṇa’s regenerating heads and arms
 
 ### Meaning
 
-Seeing the enemy’s heads and arms multiplying, intense anger surged in the bears and monkeys: “The fool does not die even with his arms and heads severed!” Enraged, the bear and monkey warriors charged—Vāli’s son, Hanumān, Nala, Nīla, monkey-king Sugrīva, and mighty Dvivida! They struck with trees and mountains, and Rāvaṇa caught those very mountains and trees to beat the monkeys back! One monkey ripped the enemy’s body with his claws, kicked him, and ran off! Then Nala and Nīla climbed onto his heads and tore his foreheads with their claws! Seeing blood flow, deep grief entered his heart, and he stretched out his arms to grab them; they would not be caught, darting over his hands like two bees hovering over a cluster of lotuses! Angrily leaping, he caught both at last and flung them down, twisting their arms; then in wrath he took ten bows in his hands and wounded the monkeys with arrows. Knocking Hanumān and the other monkeys unconscious, Ten-necked Rāvaṇa rejoiced as dusk (*pradoṣa*) set in! Seeing all the monkey heroes unconscious, steadfast Jāmbavān charged with bears carrying mountains and trees, shouting mutual challenges. Mighty Rāvaṇa grew enraged, grabbing warriors by the foot and dashing them to the earth; seeing his troop slaughtered, the bear-king grew furious and kicked him squarely in the chest!
+Seeing the enemy’s heads and arms multiplying, intense anger surged in the bears and monkeys: “The fool does not die even with his arms and heads severed!” Enraged, the bear and monkey warriors charged—Vāli’s son, Hanumān, Nala, Nīla, monkey-king Sugrīva, and mighty Dvivida! They struck with trees and mountains, and Rāvaṇa caught those very mountains and trees to beat the monkeys back! Some monkeys tore at Rāvaṇa with their claws. Others kicked him and ran off. Then Nala and Nīla climbed onto his heads and tore his foreheads with their claws! Seeing blood flow, deep grief entered his heart, and he stretched out his arms to grab them; they would not be caught, darting over his hands like two bees hovering over a cluster of lotuses! Rāvaṇa leapt up in anger and caught them both. As he dashed them to the ground, they twisted his arms and escaped. Furious, he took up ten bows and wounded the monkeys with arrows. Knocking Hanumān and the other monkeys unconscious, Ten-necked Rāvaṇa rejoiced as dusk (*pradoṣa*) set in! Seeing all the monkey heroes unconscious, steadfast Jāmbavān charged with bears carrying mountains and trees, shouting mutual challenges. Mighty Rāvaṇa grew enraged, grabbing warriors by the foot and dashing them to the earth; seeing his troop slaughtered, the bear-king grew furious and kicked him squarely in the chest!
 
 ### Explanation
 
@@ -2282,7 +2278,7 @@ Both camps regroup in the night—the *vānaras* around Rāma, the terrified *r�
 
 ### Meaning
 
-That night Trijaṭā went to Sītā and told her the entire story. Hearing that the enemy’s heads and arms kept growing back, extreme terror filled Sītā’s heart; with downcast face and anxious mind, Sītā then spoke to Trijaṭā: “What will happen? Tell me, mother! How will this tormentor of the world ever die? He dies not even though Raghupati’s arrows sever his heads—Providence is enacting everything perversely! My own misfortune keeps him alive—the wretch who parted me from Hari’s lotus feet! That same Fate (*daiva*) that created the deceitful, false golden deer is still angry with me; the same Providence that made me endure unbearable sorrows and speak harsh words to Lakṣmaṇa, and keeps shooting heavy, poisoned arrows of separation from Raghupati again and again—that same Fate preserves his life amid such calamity, none other!” In many ways Jānakī lamented, recalling again and again the Treasure-house of Compassion. Said Trijaṭā: “Listen, princess: the enemy of the gods dies when an arrow strikes his heart! The Lord does not strike his heart because in his heart dwells Vaidehī!”
+That night Trijaṭā went to Sītā and told her the entire story. Hearing that the enemy’s heads and arms kept growing back, extreme terror filled Sītā’s heart; with downcast face and anxious mind, Sītā then spoke to Trijaṭā: “What will happen? Tell me, mother! How will this tormentor of the world ever die? He dies not even though Raghupati’s arrows sever his heads—Providence is enacting everything perversely! My own misfortune keeps him alive—the wretch who parted me from Hari’s lotus feet! That same Fate (*daiva*) that created the deceitful, false golden deer is still angry with me; the same Providence that made me endure unbearable sorrows and speak harsh words to Lakṣmaṇa, and keeps shooting heavy, poisoned arrows of separation from Raghupati again and again—the very Fate that keeps me alive in such pain keeps him alive too. No one else!” In many ways Jānakī lamented, recalling again and again the Treasure-house of Compassion. Said Trijaṭā: “Listen, princess: the enemy of the gods dies when an arrow strikes his heart! The Lord does not strike his heart because in his heart dwells Vaidehī!”
 
 ### Explanation
 
@@ -2292,7 +2288,7 @@ Told of Rāvaṇa’s regenerating heads, Sītā blames her own ill fortune sinc
 
 ### Meaning
 
-“‘In his heart dwells Jānakī, in Jānakī’s heart is my dwelling, and in my belly are countless worlds—if my arrow strikes there, all will perish!’” Hearing these words, joy and sorrow rose deeply in Sītā’s mind; seeing it, Trijaṭā spoke again: “Now the enemy will die in this manner—listen, fair one, and cast off great doubt!”
+Trijaṭā went on, “The Lord thinks, ‘In his heart dwells Jānakī, in Jānakī’s heart is my dwelling, and in my belly are countless worlds—if my arrow strikes there, all will perish!’” Hearing these words, joy and sorrow rose deeply in Sītā’s mind; seeing it, Trijaṭā spoke again: “Now the enemy will die in this manner—listen, fair one, and cast off great doubt!”
 
 ### Explanation
 
@@ -2302,7 +2298,7 @@ Trijaṭā explains the metaphysical chain—Rāvaṇa holds Sītā in mind, Sī
 
 ### Meaning
 
-“‘As His arrows sever his heads, he will become distraught and your image will slip from his mind; then wise Rāma will strike Rāvaṇa in the heart!’” (99)
+“As Rāma’s arrows cut off Rāvaṇa’s heads, he will become distraught and your image will slip from his mind. Then wise Rāma will strike him in the heart.” (99)
 
 ### Explanation
 
@@ -2312,7 +2308,7 @@ Trijaṭā resolves the apparent paradox: once Rāvaṇa’s agony breaks his ob
 
 ### Meaning
 
-Having reassured her in many ways, Trijaṭā returned to her own dwelling. Remembering Rāma’s tender nature, intense pangs of separation rose in Vaidehī; in many ways she reproached the night and the moon—the night seemed long as a *yuga* and would not end! Jānakī lamented deeply within her heart, afflicted by separation from Rāma. When the burning of separation in her heart grew extreme, her left eye and left arm throbbed! Recognizing the auspicious omen, she took courage in mind: “Now merciful Raghubīra will meet me!” Here, at midnight, Rāvaṇa awoke and began railing at his charioteer: “Fool, you pulled me out of the battlefield? Shame, shame on you, vile dullard!” Clasping his feet, the charioteer reasoned with him in many ways; at dawn he mounted his chariot and charged forth again. Hearing of Ten-faced Rāvaṇa’s approach, great commotion arose in the monkey army; everywhere, uprooting mountains and trees, the mighty warriors rushed forward gnashing their teeth.
+Having reassured her in many ways, Trijaṭā returned to her own dwelling. Remembering Rāma’s tender nature, intense pangs of separation rose in Vaidehī; in many ways she reproached the night and the moon—the night seemed long as a *yuga* and would not end! Jānakī lamented deeply within her heart, afflicted by separation from Rāma. When the burning of separation in her heart grew extreme, her left eye and left arm throbbed! Recognizing the auspicious omen, she took courage in mind: “Now merciful Raghubīra will meet me!” Here, at midnight, Rāvaṇa awoke and began railing at his charioteer: “Fool, you pulled me out of the battlefield? Shame, shame on you, vile dullard!” Clasping his feet, the charioteer reasoned with him in many ways. At dawn Rāvaṇa mounted his chariot and charged forth again. Hearing of Ten-faced Rāvaṇa’s approach, great commotion arose in the monkey army; everywhere, uprooting mountains and trees, the mighty warriors rushed forward gnashing their teeth.
 
 ### Explanation
 
@@ -2366,7 +2362,7 @@ Tulsīdās excuses his limited poetic powers as a fly’s flight and shifts to t
 
 ### Meaning
 
-Even as they were cut off, the cluster of heads multiplied—just as greed increases with every gain! The enemy would not die and toil grew intense; then Rāma looked toward Vibhīṣaṇa. Umā, He by whose will Death itself dies—that Lord was testing His devotee’s love! “Listen, All-knowing Lord of moving and unmoving creation, Protector of suppliants, Giver of joy to gods and sages: in his navel-pit (*nābhi-kuṇḍa*) dwells nectar; Lord, Rāvaṇa lives by the power of that!” Hearing Vibhīṣaṇa’s words, the Merciful One rejoiced and grasped terrible arrows in His hand. Countless evil omens then began appearing: donkeys, jackals, and many dogs howled; birds shrieked in warning of the world’s distress, comets appeared here and there in the sky, fierce burning arose in all ten quarters, and a solar eclipse occurred without a new-moon festival! Mandodarī’s heart trembled violently, and statues shed streams of tears from their eyes!
+Even as they were cut off, the cluster of heads multiplied—just as greed increases with every gain! The enemy would not die and toil grew intense; then Rāma looked toward Vibhīṣaṇa. Umā, He by whose will Death itself dies—that Lord was testing His devotee’s love! “Listen, All-knowing Lord of moving and unmoving creation, Protector of suppliants, Giver of joy to gods and sages: in his navel-pit (*nābhi-kuṇḍa*) dwells nectar; Lord, Rāvaṇa lives by the power of that!” Hearing Vibhīṣaṇa’s words, the Merciful One rejoiced and grasped terrible arrows in His hand. Countless evil omens then began appearing: donkeys, jackals, and many dogs howled; birds shrieked in warning of the world’s distress, comets appeared here and there in the sky, fierce burning arose in all ten quarters, and the sun went into eclipse outside its appointed time! Mandodarī’s heart trembled violently, and statues shed streams of tears from their eyes!
 
 ### Explanation
 
@@ -2396,7 +2392,7 @@ Thirty-one arrows match Rāvaṇa’s anatomy and vitality: one for the navel, t
 
 ### Meaning
 
-One arrow dried up the pool of nectar in his navel; the others struck his arms and heads in wrath! Bearing away his heads and arms, the arrows flew on, while his headless, armless trunk danced upon the earth! His fierce torso sank into the ground as it raced; then, striking it with arrows, the Lord cut it into two halves. As he died, he roared with a terrible, mighty cry: “Where is Rāma?! Let me challenge and slay Him in battle!” The earth shook as Ten-necked Rāvaṇa fell; oceans, rivers, directional elephants, and mountains were shaken! Stretching out both halves, he crashed to the ground, pinning hosts of bears and monkeys underneath. Setting his arms and heads before Mandodarī, the arrows sped back where the Lord of the universe stood and entered straight into His quiver; seeing this, the gods beat kettledrums! His radiance (*teja*) entered the Lord’s mouth; seeing it, Śambhu and four-faced Brahmā rejoiced! Shouts of “Victory! Victory!” filled the universe: “Victory to Raghubīra of mighty arms!” Hosts of gods and sages rained flowers: “Victory to the Merciful One! Victory, victory to Mukunda!”
+One arrow dried up the pool of nectar in his navel; the others struck his arms and heads in wrath! Bearing away his heads and arms, the arrows flew on, while his headless, armless trunk danced upon the earth! The earth sank beneath the rush of his headless trunk. The Lord shot it in two. As he died, he roared with a terrible, mighty cry: “Where is Rāma?! Let me challenge and slay Him in battle!” The earth shook as Ten-necked Rāvaṇa fell; oceans, rivers, directional elephants, and mountains were shaken! Stretching out both halves, he crashed to the ground, pinning hosts of bears and monkeys underneath. Setting his arms and heads before Mandodarī, the arrows sped back where the Lord of the universe stood and entered straight into His quiver; seeing this, the gods beat kettledrums! His radiance (*teja*) entered the Lord’s mouth; seeing it, Śambhu and four-faced Brahmā rejoiced! Shouts of “Victory! Victory!” filled the universe: “Victory to Raghubīra of mighty arms!” Hosts of gods and sages rained flowers: “Victory to the Merciful One! Victory, victory to Mukunda!”
 
 ### Explanation
 
@@ -2466,7 +2462,7 @@ Rāma sends Lakṣmaṇa to comfort the grieving Vibhīṣaṇa and personally i
 
 ### Meaning
 
-Mandodarī and all the others offered the water-oblation (*tilāñjali*) to him, and then returned to the palace, recounting Raghupati’s virtues within their minds. (105)
+Mandodarī and all the others offered an offering of sesame seeds and water (*tilāñjali*) to him, and then returned to the palace, recounting Raghupati’s virtues within their minds. (105)
 
 ### Explanation
 
@@ -2506,7 +2502,7 @@ The *vānaras* respond in overwhelmed devotion.
 
 ### Meaning
 
-Then the Lord called Hanumān and said: “Go to Laṅkā, tell the news to Jānakī, and return bringing news of her welfare.” So Hanumān entered the city; hearing of it, demonesses and demons ran up and worshipped him in many ways, and then showed him to Janaka’s daughter. From afar the monkey bowed in salutation; Jānakī recognized Raghupati’s messenger: “Tell me, dear one, of the Lord, abode of compassion—is He well together with His younger brother and the monkey army?” “In every way the Lord of Kosala is well, Mother! In battle He conquered Ten-headed Rāvaṇa, and Vibhīṣaṇa has received an unshakable kingdom!” Hearing the monkey’s words, joy overspread her heart.
+Then the Lord called Hanumān and said: “Go to Laṅkā, tell the news to Jānakī, and return bringing news of her welfare.” So Hanumān entered the city; hearing of it, demonesses and demons ran up and worshipped him in many ways, and then showed him where to find Janaka’s daughter. From afar the monkey bowed in salutation; Jānakī recognized Raghupati’s messenger: “Tell me, dear one, of the Lord, abode of compassion—is He well together with His younger brother and the monkey army?” “In every way the Lord of Kosala is well, Mother! In battle He conquered Ten-headed Rāvaṇa, and Vibhīṣaṇa has received an unshakable kingdom!” Hearing the monkey’s words, joy overspread her heart.
 
 ### Explanation
 
@@ -2536,21 +2532,21 @@ Sītā bestows her maternal blessing on Hanumān—cherished in tradition as the
 
 ### Meaning
 
-“Now, dear one, make such arrangement that I may behold with my eyes His dark-blue, tender frame!” Then Hanumān went to Rāma and reported Janaka’s daughter’s welfare. Hearing the message, the Ornament of the Solar race summoned the crown prince and Vibhīṣaṇa: “Go along with the Wind-son and bring Janaka’s daughter with all honor.” Immediately all went where Sītā was, and all the demonesses waited humbly upon her. Vibhīṣaṇa swiftly instructed them, and they gave her a ceremonial bath in many ways, dressed her in varied ornaments, and then brought a lovely palanquin adorned; Vaidehī mounted it joyfully, remembering Rāma, abode of bliss and loving friend. Cane-bearing guards marched on all four sides, all filled with supreme delight at heart. Bears and monkeys all came running to see her, and the guards angrily hurried to push them back! Said Raghubīra: “Heed my words, friend—bring Sītā on foot! Let the monkeys look upon her as upon their own mother!” Smiling, Raghunātha Master spoke thus.
+“Now, dear one, arrange it so that I may behold with my eyes His dark-blue, tender frame!” Then Hanumān went to Rāma and reported Janaka’s daughter’s welfare. Hearing the message, the Ornament of the Solar race summoned the crown prince and Vibhīṣaṇa: “Go along with the Wind-son and bring Janaka’s daughter with all honor.” Immediately all went where Sītā was, and all the demonesses waited humbly upon her. Vibhīṣaṇa swiftly instructed them, and they gave her a ceremonial bath in many ways, dressed her in varied ornaments, and then brought a beautifully decorated palanquin; Vaidehī mounted it joyfully, remembering Rāma, abode of bliss and loving friend. Cane-bearing guards marched on all four sides, all filled with supreme delight at heart. Bears and monkeys all came running to see her, and the guards angrily hurried to push them back! Said Raghubīra: “Heed my words, friend—bring Sītā on foot! Let the monkeys look upon her as upon their own mother!” Rāma smiled as he spoke. At his words the bears and monkeys rejoiced and the gods showered flowers from the sky. Rāma had earlier placed Sītā in the fire. Now the witness within all hearts wished to bring her into view.
 
 ### Explanation
 
-When Rāma sends Vibhīṣaṇa to escort Sītā in a palanquin and the guards shoo away the curious *vānaras*, Rāma intervenes and asks for Sītā to walk openly so His soldiers may behold her like a mother.
+Rāma has the guards let the monkeys see Sītā as they would their own mother. Tulsīdās then reminds us where Rāma entrusted Sītā to safety before the abduction.
 
 ## 6.248
 
 ### Meaning
 
-Hearing the Lord’s words, bears and monkeys rejoiced, and from the sky the gods rained many flowers. Earlier, Rāma had placed the real Sītā inside fire; now the Witness of all hearts wished to bring her out openly—for that reason the Treasure-house of Compassion spoke a few harsh words (*durbāda*), hearing which all the demonesses began to grieve. (108)
+That is why the merciful Lord spoke a few harsh words. Hearing them, all the demon women grieved. (108)
 
 ### Explanation
 
-Tulsīdās explains the theology behind the fire ordeal (*agni-parīkṣā*): as set up in *Araṇya-kāṇḍa* when the real Sītā entered fire leaving behind a shadow-Sītā (*chāyā-Sītā*) before her abduction, Rāma now speaks sharp words solely as the occasion to retrieve the true Sītā from Fire.
+The reason for Rāma’s harsh words reaches back to *Araṇya-kāṇḍa*. Before the abduction, Sītā entered the fire and left her reflection in her place. Rāma now intends to bring Sītā herself back into public view.
 
 ## 6.249
 
@@ -2566,7 +2562,7 @@ Obeying calmly, Sītā instructs Lakṣmaṇa to light the pyre and invokes Agni
 
 ### Meaning
 
-Remembering the Lord, Maithilī entered the fire cool as sandalwood paste—victory to the Lord of Kosala, worshipped by Maheśa, to whose feet her devotion is supremely spotless! Both the shadow-reflection (*pratibimba*) and worldly reproach burned away in the raging fire! None fathomed the Lord’s ways; gods, Siddhas, and sages stood in the sky watching! (1) Assuming bodily form, Fire clasped the hand of that true Śrī renowned in Vedas and world and brought her forth, just as the Milk-ocean once presented Indirā (Lakṣmī) to Hari, and handed her over to Rāma! On Rāma’s left side she shone with exquisite, lovely beauty—as though beside a fresh dark-blue lotus glistened a golden lotus bud! (2)
+Remembering the Lord, Maithilī entered the fire cool as sandalwood paste—victory to the Lord of Kosala, worshipped by Maheśa, to whose feet her devotion is supremely spotless! Both Sītā’s reflection (*pratibimba*) and the world’s reproach burned away in the raging fire! None fathomed the Lord’s ways; gods, Siddhas, and sages stood in the sky watching! (1) Agni, the god of fire, took bodily form. Taking the hand of the true Śrī, renowned in the Vedas and in the world, he brought her to Rāma just as the ocean of milk once presented Indirā to Hari. On Rāma’s left side she shone with exquisite, lovely beauty—as though beside a fresh dark-blue lotus glistened a golden lotus bud! (2)
 
 ### Explanation
 
@@ -2588,7 +2584,7 @@ Heaven and the *vānara* army celebrate the reunion of Rāma and Sītā.
 
 ### Meaning
 
-Then, receiving Raghupati’s command, Mātali bowed his head at His feet and departed. Next arrived the gods—always self-interested, yet speaking words as though seeking supreme truth! “Friend of the afflicted, compassionate Raghurāya, Lord, you have shown mercy upon the gods! Intent on harming the universe, this wicked slave of lust went to his doom by his own sins, walker on evil paths. You are the equable, imperishable Brahman, ever of one unchanging flavor and naturally unattached; without parts, without attributes, unborn, sinless, disease-free, unconquered, of unfailing power, full of compassion! Assuming the bodies of Fish, Tortoise, Boar, Man-lion, Dwarf, and Paraśurāma, whenever, Lord, the gods suffered distress, taking varied forms you destroyed it! This wicked, foul constant enemy of the gods, drowned in lust, greed, and pride, exceedingly wrathful—even this crest-jewel of the vile attained your abode! That struck our minds with wonder! We gods are supremely privileged yet, absorbed in self-interest, forgot devotion to the Lord and remained ever plunged in the current of worldly existence; now, Lord, save us, for we follow your refuge!”
+Then, receiving Raghupati’s command, Mātali bowed his head at His feet and departed. Next arrived the gods—always self-interested, speaking as though they cared only for others! “Friend of the afflicted, compassionate Raghurāya, Lord, you have shown mercy upon the gods! Intent on harming the universe, this wicked slave of lust followed an evil path and perished through his own sins. You are the equable, imperishable Brahman, ever the same and naturally unattached; without parts, without attributes, unborn, sinless, disease-free, unconquered, of unfailing power, full of compassion! Assuming the bodies of Fish, Tortoise, Boar, Man-lion, Dwarf, and Paraśurāma, whenever, Lord, the gods suffered distress, taking varied forms you destroyed it! This wicked, foul constant enemy of the gods, drowned in lust, greed, and pride, exceedingly wrathful—even this crest-jewel of the vile attained your abode! That struck our minds with wonder! We gods are supremely privileged yet, absorbed in self-interest, forgot devotion to the Lord and remained ever plunged in the current of worldly existence; now, Lord, save us, for we have sought refuge in you!”
 
 ### Explanation
 
@@ -2608,7 +2604,7 @@ Brahmā steps forward from the divine assembly to lead a formal Sanskrit-tinged 
 
 ### Meaning
 
-“Victory to Rāma, ever the abode of bliss, Hari, Raghunāyaka holding bow and arrow! Lion tearing apart the elephant of worldly existence, ocean of virtues, accomplished master, all-pervading Lord! Your body holds the matchless beauty of countless Cupids; Siddhas, great sages, and poets sing your virtues! Sacred is your renown—just as the king of birds (Garuḍa) wrathfully seizes a mighty serpent, so you seized the serpent Rāvaṇa! Delighter of devotees, shatterer of sorrow and fear, ever free from wrath, Lord consisting of pure consciousness! Magnanimous incarnation of boundless virtues, crusher of earth’s burden, dense mass of wisdom! Unborn, all-pervading, one, beginningless always—joyfully I bow to compassionate Rāma! Ornament of Raghu’s race, destroyer of faults, who made humble Vibhīṣaṇa king! Treasure of virtue and wisdom, prideless, unborn—ever I bow to Rāma, all-pervading and stainless! Of fierce, mighty arms and power, destroyer of wicked hosts, supremely skilled! Causelessly compassionate to the afflicted and their true friend—abode of beauty, I bow to you with Ramā (Sītā)! Supreme cause of ferrying across worldly existence, remover of the terrible faults born of the mind! Bearing lovely arrow, bow, and quiver, king of kings with eyes like crimson lotuses! Temple of bliss, handsome consort of Śrī, subduer of pride, lust, and vain possessiveness! Blameless, indivisible, beyond reach of senses—yet always present in all forms and yet distinct from all; thus the Vedas declare, no mere folklore, just as sun and sunlight are distinct yet one! Fulfilled, O all-pervading Lord, are all these monkeys who gaze respectfully upon your face! Fie on life and a divine body, Hari, if without devotion to you one wanders forgotten in *saṃsāra*! Now, Friend of the afflicted, show mercy and take away my divisive intellect, through which one acts perversely, mistakes pain for happiness, and wanders about thinking oneself happy! Destroyer of the wicked, adorned with lovely forgiveness, whose lotus feet are served by Śambhu and Umā—King of kings, grant me this boon: ever-auspicious love for your lotus feet!”
+“Victory to Rāma, ever the abode of bliss, Hari, Raghunāyaka holding bow and arrow! Lion tearing apart the elephant of worldly existence, ocean of virtues, accomplished master, all-pervading Lord! Your body holds the matchless beauty of countless Cupids; Siddhas, great sages, and poets sing your virtues! Sacred is your renown—just as the king of birds (Garuḍa) wrathfully seizes a mighty serpent, so you seized the serpent Rāvaṇa! Delighter of devotees, shatterer of sorrow and fear, ever free from wrath, Lord consisting of pure consciousness! Magnanimous incarnation of boundless virtues, crusher of earth’s burden, wisdom itself! Unborn, all-pervading, one, beginningless always—joyfully I bow to compassionate Rāma! Ornament of Raghu’s race, destroyer of faults, who made humble Vibhīṣaṇa king! Treasure of virtue and wisdom, prideless, unborn—ever I bow to Rāma, all-pervading and stainless! Of fierce, mighty arms and power, destroyer of wicked hosts, supremely skilled! Friend of the afflicted who shows them kindness unasked—abode of beauty, I bow to you with Ramā (Sītā)! Supreme cause of ferrying across worldly existence, remover of the terrible faults born of the mind! Bearing lovely arrow, bow, and quiver, king of kings with eyes like crimson lotuses! Temple of bliss, handsome consort of Śrī, subduer of pride, lust, and vain possessiveness! Blameless, indivisible, beyond reach of senses—yet always present in all forms and yet distinct from all; thus the Vedas declare, no mere folklore, just as sun and sunlight are distinct yet one! Fulfilled, O all-pervading Lord, are all these monkeys who gaze respectfully upon your face! Fie on life and a divine body, Hari, if, lacking devotion to you, we lose our way in *saṃsāra*! Now, Friend of the afflicted, show mercy and take away my divisive intellect, through which one acts perversely, mistakes pain for happiness, and wanders about thinking oneself happy! Destroyer of the wicked, adorned with lovely forgiveness, whose lotus feet are served by Śambhu and Umā—King of kings, grant me this boon: ever-auspicious love for your lotus feet!”
 
 ### Explanation
 
@@ -2628,7 +2624,7 @@ Brahmā concludes his hymn, captivated by Rāma’s visible form.
 
 ### Meaning
 
-At that moment Daśaratha arrived there; beholding his sons, tears filled his eyes. Along with his younger brother, the Lord bowed in homage, and the father then gave his blessing: “My son, it is all through the power of your merit that I conquered the invincible night-roamer king!” Hearing his son’s words, love surged exceedingly, bringing tears to his eyes and raising the hairs upon his body. Understanding his father’s primal love, Raghupati looked upon him and bestowed firm spiritual knowledge—yet, Umā, for that very reason he did not accept *mokṣa* (formless merger): Daśaratha set his mind on loving devotion with distinction (*bheda-bhagati*)! Worshippers of the embodied Lord (*saguṇopāsaka*) do not take mere *mokṣa*; to them Rāma grants His own personal *bhakti*! Bowing again and again to the Lord, Daśaratha joyfully returned to the celestial abode.
+Just then Daśaratha arrived. Tears filled his eyes at the sight of his sons. Rāma and his younger brother bowed to him, and their father blessed them. “Father,” Rāma said, “it was entirely through the power of your merit that I defeated the invincible king of the demons.” At his son’s words Daśaratha’s love welled up. His eyes brimmed with tears and his hair stood on end. Rāma first recognised his father’s love. Then with a glance he gave him steadfast knowledge. Yet, Umā, Daśaratha did not attain liberation, for his heart was set on devotion in which the worshipper remains distinct from the Lord. Those who worship the Lord in visible form decline liberation. Rāma grants them devotion to himself. Bowing again and again to the Lord, Daśaratha returned joyfully to heaven.
 
 ### Explanation
 
@@ -2648,7 +2644,7 @@ Indra steps forward next to offer a hymn of thanksgiving.
 
 ### Meaning
 
-“Victory to Rāma, abode of beauty, giver of rest to those who bow! Bearing lovely quiver, fine arrows, and bow, of mighty, glorious arms! (1) Victory to the enemy of Dūṣaṇa and Khara, crusher of the night-roamer host! You slew this wicked one, Lord, and all the gods have found their protector! (2) Victory to the lifter of earth’s burden, of magnanimous, boundless glory! Victory to compassionate Rāvaṇa’s foe, who reduced the demons to distress! (3) In the pride of immense strength the Lord of Laṅkā subjected gods, Gandharvas, sages, Siddhas, humans, birds, and nāgas, and stubbornly blocked everyone’s path! (4) Exceedingly wicked, intent on harming others, that worst of sinners has reaped his fruit! Now listen, Friend of the afflicted, of large lotus eyes: (5) I used to harbor extreme arrogance, thinking none equal to me; now, beholding the Lord’s lotus feet, that pride—giver of heaps of sorrow—is gone! (6) Let some meditate on attributeless (*nirguṇa*) Brahman, the Unmanifest sung by Scripture; to me the King of Kosala, Śrī Rāma’s embodied (*saguṇa*) form, is dear! (7) Together with Vaidehī and your younger brother, make your home in my heart; know me as your own servant, and grant devotion, abode of Ramā! (8)
+“Victory to Rāma, abode of beauty, giver of rest to those who bow! Bearing lovely quiver, fine arrows, and bow, of mighty, glorious arms! (1) Victory to the enemy of Dūṣaṇa and Khara, crusher of the night-roamer host! You slew this wicked one, Lord, and all the gods have found their protector! (2) Victory to the lifter of earth’s burden, of magnanimous, boundless glory! Victory to Rāvaṇa’s merciful foe, who reduced the demons to distress! (3) In the pride of immense strength the Lord of Laṅkā subjected gods, Gandharvas, sages, Siddhas, humans, birds, and nāgas, and stubbornly blocked everyone’s path! (4) Exceedingly wicked, intent on harming others, that worst of sinners has reaped his fruit! Now listen, Friend of the afflicted, of large lotus eyes: (5) I used to harbor extreme arrogance, thinking none equal to me; now, beholding the Lord’s lotus feet, that pride—giver of heaps of sorrow—is gone! (6) Let some meditate on attributeless (*nirguṇa*) Brahman, the Unmanifest sung by Scripture; to me the King of Kosala, Śrī Rāma’s embodied (*saguṇa*) form, is dear! (7) Together with Vaidehī and your younger brother, make your home in my heart; know me as your own servant, and grant devotion, abode of Ramā! (8)
 
 Grant devotion, abode of Ramā, remover of terror, giver of bliss to those who take refuge! Rāma, abode of bliss, I bow to Raghunāyaka holding the beauty of countless Cupids! Delighter of the divine host, shatterer of dualities, wearing human form of matchless might—worshipped by Brahmā, Śaṅkara, and the rest, Rāma, I bow to you, tender with compassion!”
 
@@ -2692,7 +2688,7 @@ After the other gods leave, Śiva approaches privately to offer a deeply intimat
 
 ### Meaning
 
-“Protect me, Hero of Raghu’s race, bearing the finest bow and lovely arrows in your hand—a gale scattering the dense cloud-bank of great delusion, a fire to the forest of doubt, delighter of the gods! (1) Beautiful temple of virtues, both without attributes (*aguṇa*) and with attributes (*saguṇa*), blazing sun of majesty against the darkness of error; a lion to the elephants of lust, anger, and pride—dwell ceaselessly in the forest of your devotee’s mind! (2) Fierce frost to the lotus-grove of desires for sense-objects, magnanimous one who carries the mind across; a Mount Mandara for churning the ocean of existence, supreme terror to evil—ward off peril and ferry me across hard-to-cross *saṃsāra*! (3) Dark-cloud limbs, lotus eyes, friend of the afflicted, liberator of suppliants’ distress: together with your younger brother and Jānakī, dwell ceaselessly within my heart, King Rāma! (4) Delighter of sages, ornament of the earth-circle, shatterer of Tulsīdās’s fear, Lord!” (5)
+“Protect me, Hero of Raghu’s race, bearing the finest bow and lovely arrows in your hand—a gale scattering the dense cloud-bank of great delusion, a fire to the forest of doubt, delighter of the gods! (1) Beautiful temple of virtues, both without attributes (*aguṇa*) and with attributes (*saguṇa*), blazing sun of majesty against the darkness of error; a lion to the elephants of lust, anger, and pride—dwell ceaselessly in the forest of your devotee’s mind! (2) Fierce frost to the lotus-grove of desires for sense-objects, generous Lord beyond the mind’s reach, Mount Mandara that churns the ocean of existence! Dispel my great fear and carry me across the perilous sea of rebirth. (3) Dark-cloud limbs, lotus eyes, friend of the afflicted, liberator of suppliants’ distress: together with your younger brother and Jānakī, dwell ceaselessly within my heart, King Rāma! (4) Delighter of sages, ornament of the earth-circle, shatterer of Tulsīdās’s fear, Lord!” (5)
 
 ### Explanation
 
@@ -2712,7 +2708,7 @@ After the other gods leave, Śiva approaches privately to offer a deeply intimat
 
 ### Meaning
 
-When Śambhu departed after offering supplication, Vibhīṣaṇa approached the Lord; bowing his head at His feet, he spoke soft words: “Hear my entreaty, Lord wielding the Śārṅga bow! With kin and army, Lord, you slew Rāvaṇa and spread pure renown through the three worlds; upon me—lowly, impure, dull-witted, and of base birth—you bestowed grace in many ways! Now, Lord, purify your servant’s house: take a ceremonial bath so the toil of war may pass! Behold my treasury, palace, and wealth, and out of compassion bestow them joyfully upon the monkeys! In every way, Lord, make me your own, and then depart for Avadhapura taking me with you!” Hearing those tender words, the Friend of the afflicted felt His two large eyes fill with tears.
+When Śambhu departed after offering supplication, Vibhīṣaṇa approached the Lord; bowing his head at His feet, he spoke soft words: “Hear my entreaty, Lord wielding the Śārṅga bow! Lord, you slew Rāvaṇa with all his kin and his army and spread pure renown through the three worlds; upon me—lowly, impure, dull-witted, and of base birth—you bestowed grace in many ways! Now, Lord, purify your servant’s house: take a ceremonial bath so the toil of war may pass! Behold my treasury, palace, and wealth, and out of compassion bestow them joyfully upon the monkeys! In every way, Lord, make me your own, and then depart for Avadhapura taking me with you!” Hearing those tender words, the Friend of the afflicted felt His two large eyes fill with tears.
 
 ### Explanation
 
@@ -2770,11 +2766,9 @@ Costumed comically in royal silks and jewels, the *vānaras* refuse to part from
 
 ### Meaning
 
-Dismissed by the Lord, the bears and monkeys, enshrining Rāma’s image in their hearts, set out with mixed joy and sorrow, uttering entreaties in various ways—(118a)
+At the Lord’s bidding the monkeys and bears set out, carrying Rāma’s image in their hearts. Joy mingled with sorrow as they addressed him with many a plea. (118a)
 
-monkey-king Sugrīva, Nīla, bear-king Jāmbavān, Aṅgada, Nala, Hanumān, along with Vibhīṣaṇa and the other mighty monkey troop-leaders. (118b)
-
-Unable to speak a word for love, eyes brimming with tears, they gazed straight at Rāma’s form, forgetting to blink their eyes! (118c)
+The monkey king Sugrīva, Nīla, the bear king Jāmbavān, Aṅgada, Nala and Hanumān, together with Vibhīṣaṇa and the other mighty monkey commanders, (118b) were too full of love to speak. Eyes brimming with tears, they gazed straight at Rāma without blinking. (118c)
 
 ### Explanation
 
@@ -2806,7 +2800,7 @@ On the homeward flight, Rāma turns their entire exile route—beginning at Setu
 
 ### Meaning
 
-Swiftly the chariot arrived there in the supremely lovely Daṇḍaka forest; Rāma visited the hermitages of Agastya and the various great sages. Receiving blessings from all the seers, the Lord of the universe arrived at Citrakūṭa; having gladdened the sages there, the chariot sped swiftly onward. Next Rāma showed Jānakī the lovely Yamunā, destroyer of Kali-age impurities; then they beheld the sacred Gaṅgā, and Rāma said: “Bow in homage, Sītā!” “Next behold Prayāga, king of pilgrimage sites, seeing which the sins of ten million births flee away! Behold next the supremely sanctifying Triveṇī, remover of sorrow and ladder to Hari’s world! And behold next the supremely purifying city of Avadha, destroyer of the threefold afflictions and the disease of worldly existence!”
+Swiftly the chariot arrived there in the supremely lovely Daṇḍaka forest; Rāma visited the hermitages of Agastya and the various great sages. Receiving blessings from all the seers, the Lord of the universe arrived at Citrakūṭa; after he had gladdened the sages there, the splendid chariot went on its way. Next Rāma showed Jānakī the lovely Yamunā, destroyer of Kali-age impurities; then they beheld the sacred Gaṅgā, and Rāma said: “Bow in homage, Sītā!” “Next behold Prayāga, king of pilgrimage sites, seeing which the sins of ten million births flee away! Behold next the supremely sanctifying Triveṇī, remover of sorrow and ladder to Hari’s world! And behold next the supremely purifying city of Avadha, destroyer of the threefold afflictions and the disease of worldly existence!”
 
 ### Explanation
 

@@ -1,17 +1,17 @@
 # Scripture translation progress
 
-Snapshot for 27 December 2026 through Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
+Snapshot for 27 December 2026 through Brihadaranyaka Upanishad Book 5, Atharvaveda Book 20, Valmiki Ramayana 4.1542, Mahabharata 1.230.27 and Rigveda 10.1754. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
 See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
 | Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
-| English readings | 356,417 | 71,873 | 284,544 | 20.17% |
-| Passage-specific word meanings | 354,932 | 44,528 | 310,404 | 12.55% |
+| English readings | 356,417 | 76,998 | 279,419 | 21.60% |
+| Passage-specific word meanings | 354,932 | 49,576 | 305,356 | 13.97% |
 
-The two readers share 742,778 individual meanings for 602,981 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,521 passages. Those passages still need a review of each word in context.
+The two readers share 763,076 individual meanings for 614,505 written forms. A single written form can contain several joined words. Scripture Reminders also looks up words in a shared dictionary, which supplies all the matches in another 1,330 passages. Those passages still need a review of each word in context.
 
-## English readings in progress (23)
+## English readings in progress (22)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -19,7 +19,6 @@ The two readers share 742,778 individual meanings for 602,981 written forms. A s
 | Bhagavata Purana | 12,682 | 0 | 12,682 | 0 | 12,577 | 105 | 1.1 | 1.1 |
 | Brahma Purana | 14,511 | 0 | 14,511 | 0 | 14,510 | 1 | 1.1 | 1.1 |
 | Brahmanda Purana | 10,017 | 0 | 10,017 | 0 | 10,016 | 1 | 1.1 | 1.1 |
-| Brihadaranyaka Upanishad | 5,771 | 646 | 5,125 | 0 | 5,048 | 723 | 1.647 | 1.1 |
 | Charaka Samhita | 4,047 | 0 | 4,047 | 0 | 4,038 | 9 | 1.1 | 1.1 |
 | Garuda Purana | 15,729 | 0 | 15,729 | 0 | 15,726 | 3 | 1.1 | 1.1 |
 | Kalika Purana | 8,660 | 0 | 8,660 | 0 | 8,660 | 0 | 1.1 | 1.1 |
@@ -120,7 +119,7 @@ The two readers share 742,778 individual meanings for 602,981 written forms. A s
 | Yogashikha Upanishad | 396 | 396 | 0 | 1 | 395 | 0 | — | 1.1 |
 | Yogatattva Upanishad | 149 | 149 | 0 | 0 | 149 | 0 | — | 1.1 |
 
-## Both complete for the indexed passages (72)
+## Both complete for the indexed passages (73)
 
 | Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
@@ -143,6 +142,7 @@ The two readers share 742,778 individual meanings for 602,981 written forms. A s
 | Bhavana Upanishad | 37 | 37 | 0 | 37 | 0 | 0 | — | — |
 | Bhikshuka Upanishad | 6 | 6 | 0 | 6 | 0 | 0 | — | — |
 | Brahmabindu Upanishad | 26 | 26 | 0 | 26 | 0 | 0 | — | — |
+| Brihadaranyaka Upanishad | 5,771 | 5,771 | 0 | 5,048 | 0 | 723 | — | — |
 | Chakshusha Upanishad | 2 | 2 | 0 | 2 | 0 | 0 | — | — |
 | Chandogya Upanishad | 105 | 105 | 0 | 105 | 0 | 0 | — | — |
 | Dakshinamurti Upanishad | 38 | 38 | 0 | 38 | 0 | 0 | — | — |

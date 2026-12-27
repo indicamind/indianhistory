@@ -4,7 +4,6 @@ excerpt: >-
   The Bṛhadāraṇyaka Upaniṣad opens by imagining the year as the body of a sacrificial horse. The next section tells how Death, in the form of hunger, brought forth a second self.
 scriptureChapterFor: brihadaranyaka-upanishad
 chapter: 1
-publishedThroughVerse: 646
 tags:
   - Scriptures
   - Brihadaranyaka Upanishad
@@ -13,7 +12,9 @@ textSourceHash: "919534a7fa7cc6914278dcac1901c3251c1fc4afed1bf90e5b9a0543db77e8f
 
 The Bṛhadāraṇyaka Upaniṣad opens by imagining the year as the body of a sacrificial horse. The next section tells how Death, in the form of hunger, brought forth a second self.
 
-The reader follows the short lines of the Sanskrit edition. Several lines often make up a single sentence. The editorial references marked M and K compare the Mādhyandina and Kāṇva recensions. The reading continues through the fourth section. The third tells how the breath wins a contest for the gods. The fourth begins with the Self alone and ends with a reckoning of what makes a person whole.
+The reader follows the short lines of the Sanskrit edition. Several lines often make up a single sentence. The editorial references marked M and K compare the Mādhyandina and Kāṇva recensions. The third section tells how the breath wins a contest for the gods. The fourth begins with the Self alone and ends with a reckoning of what makes a person whole.
+
+The father makes seven kinds of food. A verse asks why they never run out, and the answer turns on what a person creates anew through thought and action. In the next chapter of the source, Gārgya offers to teach the king of Kāśī about Brahman. By the time they come to a sleeping man, the king has become the teacher. The book ends as Maitreyī asks Yājñavalkya what use wealth can be to her if it cannot make her immortal.
 
 ## 1.1
 
@@ -6474,6 +6475,6596 @@ who knows in this way.
 ### Explanation
 
 The section closes with the promise of attaining the whole through this knowledge.
+
+## 1.647
+
+### Meaning
+
+Section 5 corresponds to Śatapatha Brāhmaṇa M 14.4.3.1–34 and K 16.3.5.1–23.
+
+### Explanation
+
+The two recensions divide the account of the seven foods differently.
+
+## 1.648
+
+### Meaning
+
+M and K, paragraph 1.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.649
+
+### Meaning
+
+Of the seven foods that, through understanding
+
+### Explanation
+
+The verses open by naming the number of foods. Their maker is named in the next line.
+
+## 1.650
+
+### Meaning
+
+and the heat of his effort, the father produced,
+
+### Explanation
+
+The final vowel also begins the word for “one” that runs into the next line.
+
+## 1.651
+
+### Meaning
+
+one of his was common to all,
+
+### Explanation
+
+The first portion belongs to no one group alone.
+
+## 1.652
+
+### Meaning
+
+and two he allotted to the gods.
+
+### Explanation
+
+The gods receive a pair of offerings.
+
+## 1.653
+
+### Meaning
+
+Three he made for himself.
+
+### Explanation
+
+The three will turn out to be faculties of the father himself.
+
+## 1.654
+
+### Meaning
+
+One he gave to the animals.
+
+### Explanation
+
+This last gift brings the count to seven.
+
+## 1.655
+
+### Meaning
+
+On that one rests everything,
+
+### Explanation
+
+The focus stays on the single food given to animals.
+
+## 1.656
+
+### Meaning
+
+both what breathes and what does not.
+
+### Explanation
+
+The claim extends even to things without breath.
+
+## 1.657
+
+### Meaning
+
+Why do these foods never run out,
+
+### Explanation
+
+The question concerns all seven foods again.
+
+## 1.658
+
+### Meaning
+
+though people eat them all the time?
+
+### Explanation
+
+The puzzle comes from the constant use of the supply.
+
+## 1.659
+
+### Meaning
+
+Whoever knows how they remain undiminished
+
+### Explanation
+
+The verse promises something to the person who can answer the question.
+
+## 1.660
+
+### Meaning
+
+eats food with his face,
+
+### Explanation
+
+The word pratīka, the front or face, is explained below as the mouth.
+
+## 1.661
+
+### Meaning
+
+reaches the gods
+
+### Explanation
+
+Eating and reaching the gods are both fruits of this knowledge.
+
+## 1.662
+
+### Meaning
+
+and lives on nourishment. Such are the verses.
+
+### Explanation
+
+The printed spelling of ūrj, nourishment, is irregular here. The prose repeats the concluding words below.
+
+## 1.663
+
+### Meaning
+
+M and K, paragraph 2.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.664
+
+### Meaning
+
+“The seven foods that the father produced through understanding and austerity.”
+
+### Explanation
+
+The prose takes up the opening words of the verses.
+
+## 1.665
+
+### Meaning
+
+For it was through understanding and austerity that the father produced them. “One of his was common to all.” That common food of his is just this,
+
+### Explanation
+
+The first explanation points to the food everyone recognises.
+
+## 1.666
+
+### Meaning
+
+what is eaten here.
+
+### Explanation
+
+The first kind is ordinary food.
+
+## 1.667
+
+### Meaning
+
+The man who devotes himself to this alone
+
+### Explanation
+
+The warning concerns attachment to the common food.
+
+## 1.668
+
+### Meaning
+
+does not free himself from evil,
+
+### Explanation
+
+Dependence on this food has a moral consequence.
+
+## 1.669
+
+### Meaning
+
+for this is shared.
+
+### Explanation
+
+The word miśra suggests that the interests of many are mixed together here.
+
+## 1.670
+
+### Meaning
+
+M paragraph 3, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 3 and the Kāṇva numbering is 2.
+
+## 1.671
+
+### Meaning
+
+“Two he allotted to the gods.”
+
+### Explanation
+
+This takes up the second allocation in the verse.
+
+## 1.672
+
+### Meaning
+
+The offering in the fire and the offering cast forth.
+
+### Explanation
+
+The words huta and prahuta distinguish two ways of presenting food.
+
+## 1.673
+
+### Meaning
+
+That is why they pour offerings into the fire for the gods and also cast offerings forth.
+
+### Explanation
+
+The two verbs repeat the distinction made by the two names.
+
+## 1.674
+
+### Meaning
+
+Others also say,
+
+### Explanation
+
+A second identification of the pair follows.
+
+## 1.675
+
+### Meaning
+
+“The new moon and full moon sacrifices.”
+
+### Explanation
+
+This reading identifies the two by their place in the lunar month.
+
+## 1.676
+
+### Meaning
+
+That is why one should not be a habitual performer of iṣṭi offerings.
+
+### Explanation
+
+The prohibition follows the second interpretation. Its precise scope is left unstated.
+
+## 1.677
+
+### Meaning
+
+M paragraph 4, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 4 and the Kāṇva numbering is 2.
+
+## 1.678
+
+### Meaning
+
+“One he gave to the animals.”
+
+### Explanation
+
+The exposition turns to the last of the seven before explaining the three kept back.
+
+## 1.679
+
+### Meaning
+
+That is milk.
+
+### Explanation
+
+The food of the animals receives a name.
+
+## 1.680
+
+### Meaning
+
+For at first human beings and animals alike live on milk.
+
+### Explanation
+
+The proof comes from the first feeding of the young.
+
+## 1.681
+
+### Meaning
+
+That is why they first have a newborn child lick ghee
+
+### Explanation
+
+Clarified butter is one way of giving the child a product of milk.
+
+## 1.682
+
+### Meaning
+
+or put it to the breast.
+
+### Explanation
+
+Suckling is the other way.
+
+## 1.683
+
+### Meaning
+
+M paragraph 5, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 5 and the Kāṇva numbering is 2.
+
+## 1.684
+
+### Meaning
+
+And of a newborn calf they say,
+
+### Explanation
+
+The example shifts from a child to a calf.
+
+## 1.685
+
+### Meaning
+
+“It does not eat grass yet.”
+
+### Explanation
+
+The calf still lives on milk.
+
+## 1.686
+
+### Meaning
+
+“On that one rests everything,
+
+### Explanation
+
+The wording of the verse now points explicitly to milk.
+
+## 1.687
+
+### Meaning
+
+both what breathes and what does not.”
+
+### Explanation
+
+The quotation includes the whole range of things dependent on it.
+
+## 1.688
+
+### Meaning
+
+For on milk rests all this,
+
+### Explanation
+
+The prose replaces the pronoun in the verse with the name of the food.
+
+## 1.689
+
+### Meaning
+
+both what breathes and what does not.
+
+### Explanation
+
+The repetition extends the claim about milk to things without breath.
+
+## 1.690
+
+### Meaning
+
+M paragraph 6, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 6 and the Kāṇva numbering is 2.
+
+## 1.691
+
+### Meaning
+
+Now when people say,
+
+### Explanation
+
+The speaker introduces a view about the length of a rite.
+
+## 1.692
+
+### Meaning
+
+“A man who offers milk in the fire for a year conquers repeated death,”
+
+### Explanation
+
+The saying makes a year of offerings the condition for overcoming repeated death.
+
+## 1.693
+
+### Meaning
+
+one should not understand it that way.
+
+### Explanation
+
+The text disputes the delay implied in the saying.
+
+## 1.694
+
+### Meaning
+
+On the very day he makes the offering,
+
+### Explanation
+
+The benefit need not wait for the end of a year.
+
+## 1.695
+
+### Meaning
+
+that day he conquers repeated death, if he knows this.
+
+### Explanation
+
+The decisive condition is the knowledge that accompanies the offering.
+
+## 1.696
+
+### Meaning
+
+For he gives the gods all the food there is to eat.
+
+### Explanation
+
+Milk stands for the full range of nourishment just described.
+
+## 1.697
+
+### Meaning
+
+“Why do these foods never run out, though people eat them all the time?”
+
+### Explanation
+
+The question of replenishment returns.
+
+## 1.698
+
+### Meaning
+
+M paragraph 7, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 7 and the Kāṇva numbering is 2.
+
+## 1.699
+
+### Meaning
+
+A person is what keeps them from running out.
+
+### Explanation
+
+The answer names the person who produces the food afresh.
+
+## 1.700
+
+### Meaning
+
+For he produces this food again and again.
+
+### Explanation
+
+What seems an endless supply depends on repeated work.
+
+## 1.701
+
+### Meaning
+
+“Whoever knows how they remain undiminished.”
+
+### Explanation
+
+The prose now explains what the knower understands.
+
+## 1.702
+
+### Meaning
+
+A person is what keeps them from running out.
+
+### Explanation
+
+The answer is repeated before the means of renewal are named.
+
+## 1.703
+
+### Meaning
+
+For he produces this food with thought after thought and with his acts.
+
+### Explanation
+
+The repeated word for thought matches the repeated production of food.
+
+## 1.704
+
+### Meaning
+
+If he did not do this,
+
+### Explanation
+
+The speaker asks us to imagine production ceasing.
+
+## 1.705
+
+### Meaning
+
+it would indeed run out.
+
+### Explanation
+
+The supply depends on him.
+
+## 1.706
+
+### Meaning
+
+“He eats food with his face.”
+
+### Explanation
+
+The next words explain the expression pratīka.
+
+## 1.707
+
+### Meaning
+
+The face here means the mouth.
+
+### Explanation
+
+The organ of eating fixes the sense.
+
+## 1.708
+
+### Meaning
+
+It means “with his mouth.”
+
+### Explanation
+
+The gloss repeats the instrumental form used in the verse.
+
+## 1.709
+
+### Meaning
+
+reaches the gods
+
+### Explanation
+
+The explanation quotes the promise of reaching the gods.
+
+## 1.710
+
+### Meaning
+
+“He lives on nourishment.” This is praise.
+
+### Explanation
+
+The speaker treats the last promises as praise of the knowledge just taught.
+
+## 1.711
+
+### Meaning
+
+M paragraph 8, K paragraph 3.
+
+### Explanation
+
+The Mādhyandina numbering here is 8 and the Kāṇva numbering is 3.
+
+## 1.712
+
+### Meaning
+
+“Three he made for himself.”
+
+### Explanation
+
+The discussion returns to the three foods the father kept.
+
+## 1.713
+
+### Meaning
+
+Mind, speech and breath,
+
+### Explanation
+
+These are the three that nourish the person from within.
+
+## 1.714
+
+### Meaning
+
+these he made for himself. “My mind was elsewhere.
+
+### Explanation
+
+The list ends and an example of distraction begins in the same line.
+
+## 1.715
+
+### Meaning
+
+I did not see.”
+
+### Explanation
+
+The speaker explains a failure of sight by inattention.
+
+## 1.716
+
+### Meaning
+
+“My mind was elsewhere.
+
+### Explanation
+
+The same excuse is made for a failure of hearing.
+
+## 1.717
+
+### Meaning
+
+I did not hear.”
+
+### Explanation
+
+The second example brings in the ear.
+
+## 1.718
+
+### Meaning
+
+For it is with the mind that one sees.
+
+### Explanation
+
+The two examples establish the role of attention.
+
+## 1.719
+
+### Meaning
+
+With the mind one hears.
+
+### Explanation
+
+Hearing depends on the same faculty as sight.
+
+## 1.720
+
+### Meaning
+
+M paragraph 9, K paragraph 3.
+
+### Explanation
+
+The Mādhyandina numbering here is 9 and the Kāṇva numbering is 3.
+
+## 1.721
+
+### Meaning
+
+Desire, resolve, doubt, trust, mistrust, firmness, lack of firmness, shame, understanding and fear, all this is mind alone.
+
+### Explanation
+
+The list assigns contrary states such as trust and mistrust to a single faculty.
+
+## 1.722
+
+### Meaning
+
+That is why even a man touched from behind knows it through his mind.
+
+### Explanation
+
+Touch from out of sight extends the argument to another sense.
+
+## 1.723
+
+### Meaning
+
+M paragraph 10, K paragraph 3.
+
+### Explanation
+
+The Mādhyandina numbering here is 10 and the Kāṇva numbering is 3.
+
+## 1.724
+
+### Meaning
+
+Whatever sound there is,
+
+### Explanation
+
+The account passes from mind to speech.
+
+## 1.725
+
+### Meaning
+
+that is speech itself. For speech reaches to the end. Speech indeed does not…
+
+### Explanation
+
+The wording after “end” is difficult. The printed line breaks off with a negative and supplies no further verb.
+
+## 1.726
+
+### Meaning
+
+Breath, downward breath, spreading breath, rising breath, equalising breath and breathing itself, all this is breath alone. This self is made of these,
+
+### Explanation
+
+The list distinguishes several movements of breath and gathers them back into one. The next lines name the three constituents of the self.
+
+## 1.727
+
+### Meaning
+
+made of speech,
+
+### Explanation
+
+The first constituent named here is speech.
+
+## 1.728
+
+### Meaning
+
+made of mind,
+
+### Explanation
+
+Mind joins speech in the account of the self.
+
+## 1.729
+
+### Meaning
+
+made of breath.
+
+### Explanation
+
+Breath completes the three.
+
+## 1.730
+
+### Meaning
+
+M paragraph 11, K paragraph 4.
+
+### Explanation
+
+The Mādhyandina numbering here is 11 and the Kāṇva numbering is 4.
+
+## 1.731
+
+### Meaning
+
+The three worlds are these very three.
+
+### Explanation
+
+The same faculties are traced across the cosmos.
+
+## 1.732
+
+### Meaning
+
+Speech is this world,
+
+### Explanation
+
+Speech belongs here on earth.
+
+## 1.733
+
+### Meaning
+
+mind the world of the middle air,
+
+### Explanation
+
+Mind occupies the region between earth and heaven in this comparison.
+
+## 1.734
+
+### Meaning
+
+breath that world beyond.
+
+### Explanation
+
+The third world is heaven.
+
+## 1.735
+
+### Meaning
+
+M paragraph 12, K paragraph 5.
+
+### Explanation
+
+The Mādhyandina numbering here is 12 and the Kāṇva numbering is 5.
+
+## 1.736
+
+### Meaning
+
+The three Vedas are these very three.
+
+### Explanation
+
+The teaching now distributes the Vedas among the faculties.
+
+## 1.737
+
+### Meaning
+
+Speech is the Ṛgveda,
+
+### Explanation
+
+The verses of the Ṛgveda correspond to speech.
+
+## 1.738
+
+### Meaning
+
+mind the Yajurveda,
+
+### Explanation
+
+Mind corresponds to the sacrificial formulas.
+
+## 1.739
+
+### Meaning
+
+breath the Sāmaveda.
+
+### Explanation
+
+The chants depend on breath.
+
+## 1.740
+
+### Meaning
+
+M paragraph 13, K paragraph 6.
+
+### Explanation
+
+The Mādhyandina numbering here is 13 and the Kāṇva numbering is 6.
+
+## 1.741
+
+### Meaning
+
+M and K, paragraph 1.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.742
+
+### Meaning
+
+Gods, fathers and human beings are these very three. Speech is the gods, mind the fathers, breath human beings.
+
+### Explanation
+
+All three correspondences appear on one line after two successive paragraph markers.
+
+## 1.743
+
+### Meaning
+
+M paragraph 14, K paragraph 7.
+
+### Explanation
+
+The Mādhyandina numbering here is 14 and the Kāṇva numbering is 7.
+
+## 1.744
+
+### Meaning
+
+Father, mother and offspring are these very three.
+
+### Explanation
+
+The pattern now appears within a family.
+
+## 1.745
+
+### Meaning
+
+Mind is the father,
+
+### Explanation
+
+In this comparison mind comes first.
+
+## 1.746
+
+### Meaning
+
+speech the mother,
+
+### Explanation
+
+The two parents are mind and speech.
+
+## 1.747
+
+### Meaning
+
+breath the offspring.
+
+### Explanation
+
+The birth of breath from this pair is described below.
+
+## 1.748
+
+### Meaning
+
+M paragraph 15, K paragraph 8.
+
+### Explanation
+
+The Mādhyandina numbering here is 15 and the Kāṇva numbering is 8.
+
+## 1.749
+
+### Meaning
+
+What is known, what one seeks to know and what is unknown are these very three.
+
+### Explanation
+
+The next comparison concerns the limits of knowledge.
+
+## 1.750
+
+### Meaning
+
+Whatever is known is a form of speech,
+
+### Explanation
+
+The first category comprises what has already become known.
+
+## 1.751
+
+### Meaning
+
+for speech is known.
+
+### Explanation
+
+The explanation draws on the character assigned to speech itself.
+
+## 1.752
+
+### Meaning
+
+Speech becomes that and protects him.
+
+### Explanation
+
+Speech guards the knower by taking the form of what he knows.
+
+## 1.753
+
+### Meaning
+
+M paragraph 16, K paragraph 9.
+
+### Explanation
+
+The Mādhyandina numbering here is 16 and the Kāṇva numbering is 9.
+
+## 1.754
+
+### Meaning
+
+Whatever one seeks to know is a form of mind,
+
+### Explanation
+
+The second category concerns inquiry.
+
+## 1.755
+
+### Meaning
+
+for mind is what one seeks to know.
+
+### Explanation
+
+Mind itself becomes an object of inquiry.
+
+## 1.756
+
+### Meaning
+
+Mind becomes that and protects him.
+
+### Explanation
+
+Mind guards him in the form of what he seeks to learn.
+
+## 1.757
+
+### Meaning
+
+M paragraph 17, K paragraph 10.
+
+### Explanation
+
+The Mādhyandina numbering here is 17 and the Kāṇva numbering is 10.
+
+## 1.758
+
+### Meaning
+
+Whatever is unknown is a form of breath,
+
+### Explanation
+
+The third category extends beyond what the person knows.
+
+## 1.759
+
+### Meaning
+
+for breath is unknown.
+
+### Explanation
+
+The passage assigns the unknown to the power that keeps the person alive.
+
+## 1.760
+
+### Meaning
+
+Breath becomes that and protects him.
+
+### Explanation
+
+Protection extends even to what remains unknown.
+
+## 1.761
+
+### Meaning
+
+M paragraph 18, K paragraph 11.
+
+### Explanation
+
+The Mādhyandina numbering here is 18 and the Kāṇva numbering is 11.
+
+## 1.762
+
+### Meaning
+
+Earth is the body of this speech.
+
+### Explanation
+
+Each faculty now has both a body and a luminous appearance.
+
+## 1.763
+
+### Meaning
+
+Its luminous form is this fire.
+
+### Explanation
+
+Fire gives speech its visible light on earth.
+
+## 1.764
+
+### Meaning
+
+As far as speech extends,
+
+### Explanation
+
+The measure of speech becomes a measure of its body.
+
+## 1.765
+
+### Meaning
+
+so far extends the earth,
+
+### Explanation
+
+Earth has the same extent as speech.
+
+## 1.766
+
+### Meaning
+
+and so far this fire.
+
+### Explanation
+
+The same measure applies to its light.
+
+## 1.767
+
+### Meaning
+
+M paragraph 19, K paragraph 12.
+
+### Explanation
+
+The Mādhyandina numbering here is 19 and the Kāṇva numbering is 12.
+
+## 1.768
+
+### Meaning
+
+Now heaven is the body of this mind.
+
+### Explanation
+
+The teaching turns from earth to heaven.
+
+## 1.769
+
+### Meaning
+
+Its luminous form is that sun.
+
+### Explanation
+
+The sun has the place in heaven that fire has on earth.
+
+## 1.770
+
+### Meaning
+
+As far as mind extends, so far extends heaven,
+
+### Explanation
+
+The reach of mind measures its heavenly body.
+
+## 1.771
+
+### Meaning
+
+and so far that sun.
+
+### Explanation
+
+The sun shares the extent of mind.
+
+## 1.772
+
+### Meaning
+
+The two came together as a mating pair.
+
+### Explanation
+
+Mind and speech now act as father and mother.
+
+## 1.773
+
+### Meaning
+
+From them breath was born.
+
+### Explanation
+
+The child of this union is the third faculty.
+
+## 1.774
+
+### Meaning
+
+He is Indra.
+
+### Explanation
+
+The text identifies the newborn breath with a god.
+
+## 1.775
+
+### Meaning
+
+He has no rival.
+
+### Explanation
+
+Indra’s freedom from rivals is also claimed for breath.
+
+## 1.776
+
+### Meaning
+
+A second is indeed a rival.
+
+### Explanation
+
+A rival requires someone else to stand against the first.
+
+## 1.777
+
+### Meaning
+
+No rival arises for the man
+
+### Explanation
+
+The advantage passes from breath to its knower.
+
+## 1.778
+
+### Meaning
+
+who knows in this way.
+
+### Explanation
+
+The knowledge in question is of breath as Indra.
+
+## 1.779
+
+### Meaning
+
+M paragraph 20, K paragraph 13.
+
+### Explanation
+
+The Mādhyandina numbering here is 20 and the Kāṇva numbering is 13.
+
+## 1.780
+
+### Meaning
+
+Now the waters are the body of this breath.
+
+### Explanation
+
+The third body is water.
+
+## 1.781
+
+### Meaning
+
+Its luminous form is that moon.
+
+### Explanation
+
+The moon completes the sequence of fire, sun and moon.
+
+## 1.782
+
+### Meaning
+
+As far as breath extends,
+
+### Explanation
+
+Breath supplies the last measure.
+
+## 1.783
+
+### Meaning
+
+so far extend the waters,
+
+### Explanation
+
+The waters share the extent of breath.
+
+## 1.784
+
+### Meaning
+
+and so far that moon.
+
+### Explanation
+
+The moon and the waters have the same reach.
+
+## 1.785
+
+### Meaning
+
+M paragraph 21, K paragraph 13.
+
+### Explanation
+
+The Mādhyandina numbering here is 21 and the Kāṇva numbering is 13.
+
+## 1.786
+
+### Meaning
+
+All these are equal.
+
+### Explanation
+
+Speech, mind and breath were each as extensive as their cosmic counterparts.
+
+## 1.787
+
+### Meaning
+
+All are without end.
+
+### Explanation
+
+No finite measure has been put on any of the three.
+
+## 1.788
+
+### Meaning
+
+The man who meditates on them as having an end
+
+### Explanation
+
+The result will correspond to the limit he places on them.
+
+## 1.789
+
+### Meaning
+
+wins a world that has an end.
+
+### Explanation
+
+His world has the same limit.
+
+## 1.790
+
+### Meaning
+
+But he who meditates on them as endless
+
+### Explanation
+
+The second meditation takes all three in their full extent.
+
+## 1.791
+
+### Meaning
+
+wins an endless world.
+
+### Explanation
+
+The two results differ by the single distinction between bounded and boundless.
+
+## 1.792
+
+### Meaning
+
+M paragraph 22, K paragraph 14.
+
+### Explanation
+
+The Mādhyandina numbering here is 22 and the Kāṇva numbering is 14.
+
+## 1.793
+
+### Meaning
+
+This year is Prajāpati, lord of creatures, with sixteen parts.
+
+### Explanation
+
+The account of the year now follows the changing moon.
+
+## 1.794
+
+### Meaning
+
+The nights are fifteen of his parts.
+
+### Explanation
+
+The count follows the nights of a fortnight.
+
+## 1.795
+
+### Meaning
+
+His sixteenth part is fixed.
+
+### Explanation
+
+One part persists through the changes in the other fifteen.
+
+## 1.796
+
+### Meaning
+
+Through the nights he fills up
+
+### Explanation
+
+The increase is the waxing of the moon.
+
+## 1.797
+
+### Meaning
+
+and dwindles away.
+
+### Explanation
+
+The account pairs the waxing with the waning.
+
+## 1.798
+
+### Meaning
+
+On the night of the new moon he enters every living thing here with this sixteenth part.
+
+### Explanation
+
+When the moon disappears the enduring part finds a place in everything that breathes.
+
+## 1.799
+
+### Meaning
+
+From there he is born in the morning.
+
+### Explanation
+
+His renewed birth follows his stay in living creatures.
+
+## 1.800
+
+### Meaning
+
+That night, out of respect for this very deity, one should never cut short the life of a breathing creature, even a lizard.
+
+### Explanation
+
+The prohibition on killing follows from the presence of Prajāpati in each creature that night.
+
+## 1.801
+
+### Meaning
+
+M paragraph 23, K paragraph 15.
+
+### Explanation
+
+The Mādhyandina numbering here is 23 and the Kāṇva numbering is 15.
+
+## 1.802
+
+### Meaning
+
+That year, Prajāpati with sixteen divisions of time,
+
+### Explanation
+
+The printed compound here has kāla, time, where the earlier account had kalā, part.
+
+## 1.803
+
+### Meaning
+
+is this very person who knows in this way.
+
+### Explanation
+
+The count of sixteen is now applied to a human being.
+
+## 1.804
+
+### Meaning
+
+His wealth is fifteen of his parts.
+
+### Explanation
+
+Wealth has the place that the nights had in the account of the year.
+
+## 1.805
+
+### Meaning
+
+His own self is his sixteenth part.
+
+### Explanation
+
+The person remains through changes in his wealth.
+
+## 1.806
+
+### Meaning
+
+Through wealth he fills up
+
+### Explanation
+
+The increase in his possessions is likened to the waxing moon.
+
+## 1.807
+
+### Meaning
+
+and dwindles away.
+
+### Explanation
+
+The loss of wealth corresponds to the waning moon.
+
+## 1.808
+
+### Meaning
+
+This self of his is the hub,
+
+### Explanation
+
+The comparison changes to a wheel with a lasting centre.
+
+## 1.809
+
+### Meaning
+
+his wealth the rim.
+
+### Explanation
+
+The outer part of the wheel can be lost while its centre remains.
+
+## 1.810
+
+### Meaning
+
+That is why even if a man suffers the loss of everything,
+
+### Explanation
+
+The comparison is put to the test of total loss.
+
+## 1.811
+
+### Meaning
+
+if he himself still lives,
+
+### Explanation
+
+Life preserves what corresponds to the hub.
+
+## 1.812
+
+### Meaning
+
+they say, “It was the rim he lost.”
+
+### Explanation
+
+The expression about the rim puts the loss of goods at the circumference of the wheel.
+
+## 1.813
+
+### Meaning
+
+M paragraph 24, K paragraph 16.
+
+### Explanation
+
+The Mādhyandina numbering here is 24 and the Kāṇva numbering is 16.
+
+## 1.814
+
+### Meaning
+
+Now there are just three worlds,
+
+### Explanation
+
+The question is how a person can win each of these worlds.
+
+## 1.815
+
+### Meaning
+
+the world of human beings,
+
+### Explanation
+
+The first is the world in which children continue the family.
+
+## 1.816
+
+### Meaning
+
+the world of the fathers
+
+### Explanation
+
+The second belongs to the ancestors.
+
+## 1.817
+
+### Meaning
+
+and the world of the gods.
+
+### Explanation
+
+The final word closes the list.
+
+## 1.818
+
+### Meaning
+
+This human world can be won through a son alone,
+
+### Explanation
+
+The son continues the father’s place among human beings.
+
+## 1.819
+
+### Meaning
+
+by no other act.
+
+### Explanation
+
+The exclusion applies to the human world.
+
+## 1.820
+
+### Meaning
+
+Through action one wins the world of the fathers,
+
+### Explanation
+
+The second means is the performance of rites.
+
+## 1.821
+
+### Meaning
+
+through knowledge the world of the gods.
+
+### Explanation
+
+Knowledge is the means assigned to the third world.
+
+## 1.822
+
+### Meaning
+
+The world of the gods is the highest of the worlds.
+
+### Explanation
+
+The three destinations are ranked here.
+
+## 1.823
+
+### Meaning
+
+That is why people praise knowledge.
+
+### Explanation
+
+The value of the destination explains the praise of the means.
+
+## 1.824
+
+### Meaning
+
+M paragraph 25, K paragraph 17.
+
+### Explanation
+
+The Mādhyandina numbering here is 25 and the Kāṇva numbering is 17.
+
+## 1.825
+
+### Meaning
+
+Now comes the handing over.
+
+### Explanation
+
+The father entrusts to his son what he leaves behind.
+
+## 1.826
+
+### Meaning
+
+When he thinks he is about to depart,
+
+### Explanation
+
+The father anticipates his own death.
+
+## 1.827
+
+### Meaning
+
+he says to his son,
+
+### Explanation
+
+The transfer takes the form of an exchange of words.
+
+## 1.828
+
+### Meaning
+
+“You are the sacred utterance.
+
+### Explanation
+
+The first declaration concerns what the father has recited.
+
+## 1.829
+
+### Meaning
+
+You are the sacrifice.
+
+### Explanation
+
+The second concerns the rites he has performed.
+
+## 1.830
+
+### Meaning
+
+You are the world.”
+
+### Explanation
+
+The third gathers the worlds he has sought to win.
+
+## 1.831
+
+### Meaning
+
+The son answers, “I am the sacred utterance. I am the sacrifice.
+
+### Explanation
+
+The son accepts the father’s declarations in the first person.
+
+## 1.832
+
+### Meaning
+
+I am the world.”
+
+### Explanation
+
+The answer completes the threefold transfer.
+
+## 1.833
+
+### Meaning
+
+M paragraph 26, K paragraph 17.
+
+### Explanation
+
+The Mādhyandina numbering here is 26 and the Kāṇva numbering is 17.
+
+## 1.834
+
+### Meaning
+
+Whatever has been recited,
+
+### Explanation
+
+The prose explains the first declaration.
+
+## 1.835
+
+### Meaning
+
+all of it is gathered into the one expression “sacred utterance”.
+
+### Explanation
+
+Brahman here brings all the recitations under one name.
+
+## 1.836
+
+### Meaning
+
+Whatever sacrifices there are,
+
+### Explanation
+
+The second term covers all the individual rites.
+
+## 1.837
+
+### Meaning
+
+all of them are gathered into the one word “sacrifice”.
+
+### Explanation
+
+One word stands for the whole range of offerings.
+
+## 1.838
+
+### Meaning
+
+Whatever worlds there are,
+
+### Explanation
+
+The same explanation applies to the worlds.
+
+## 1.839
+
+### Meaning
+
+all of them are gathered into the one word “world”. That is the whole of it.
+
+### Explanation
+
+The three words between them cover all that the father hands on.
+
+## 1.840
+
+### Meaning
+
+“May this son of mine, being all this, sustain me when I have gone from here.”
+
+### Explanation
+
+The father states what he hopes to receive from the son after death.
+
+## 1.841
+
+### Meaning
+
+That is why they say a well instructed son wins a world for his father.
+
+### Explanation
+
+The son must understand the charge he accepts.
+
+## 1.842
+
+### Meaning
+
+That is why they instruct him.
+
+### Explanation
+
+The practice of teaching the son follows from the promise of a world.
+
+## 1.843
+
+### Meaning
+
+When a man who knows this departs from this world,
+
+### Explanation
+
+The account now follows the father at death.
+
+## 1.844
+
+### Meaning
+
+he enters his son with these very vital powers.
+
+### Explanation
+
+The father passes into the son with the faculties already discussed.
+
+## 1.845
+
+### Meaning
+
+If anything he has done has gone awry,
+
+### Explanation
+
+The text also allows for faults in the father’s work.
+
+## 1.846
+
+### Meaning
+
+his son frees him from it all.
+
+### Explanation
+
+The son can make good what the father left amiss.
+
+## 1.847
+
+### Meaning
+
+Hence the name putra, son.
+
+### Explanation
+
+The text explains the son’s name by his power to release the father.
+
+## 1.848
+
+### Meaning
+
+Through his son he stands firm in this world.
+
+### Explanation
+
+The assertion about winning the human world through a son is now fulfilled.
+
+## 1.849
+
+### Meaning
+
+Then these divine, immortal breaths enter him.
+
+### Explanation
+
+Divine powers take the place of the faculties handed on to the son.
+
+## 1.850
+
+### Meaning
+
+M paragraph 27, K paragraph 18.
+
+### Explanation
+
+The Mādhyandina numbering here is 27 and the Kāṇva numbering is 18.
+
+## 1.851
+
+### Meaning
+
+From earth and fire divine speech enters him.
+
+### Explanation
+
+Speech comes from the body and light assigned to it earlier.
+
+## 1.852
+
+### Meaning
+
+Divine speech is that by which
+
+### Explanation
+
+The following test distinguishes divine speech by its effect.
+
+## 1.853
+
+### Meaning
+
+whatever he says,
+
+### Explanation
+
+The repeated pronoun allows no exception.
+
+## 1.854
+
+### Meaning
+
+that very thing comes to be.
+
+### Explanation
+
+Divine speech brings about what it names.
+
+## 1.855
+
+### Meaning
+
+M paragraph 28, K paragraph 19.
+
+### Explanation
+
+The Mādhyandina numbering here is 28 and the Kāṇva numbering is 19.
+
+## 1.856
+
+### Meaning
+
+From heaven and the sun divine mind enters him.
+
+### Explanation
+
+Mind comes from the second pair of cosmic sources.
+
+## 1.857
+
+### Meaning
+
+Divine mind is that by which one is always joyful
+
+### Explanation
+
+Joy is the mark of this mind.
+
+## 1.858
+
+### Meaning
+
+and feels no sorrow.
+
+### Explanation
+
+The negative completes the description of joy.
+
+## 1.859
+
+### Meaning
+
+M paragraph 29, K paragraph 20.
+
+### Explanation
+
+The Mādhyandina numbering here is 29 and the Kāṇva numbering is 20.
+
+## 1.860
+
+### Meaning
+
+From the waters and the moon divine breath enters him.
+
+### Explanation
+
+Breath comes from the last pair of cosmic sources.
+
+## 1.861
+
+### Meaning
+
+Divine breath is that which, moving or still, feels no pain
+
+### Explanation
+
+Neither movement nor rest disturbs this breath.
+
+## 1.862
+
+### Meaning
+
+and comes to no harm.
+
+### Explanation
+
+The immunity of breath completes the account of the divine powers.
+
+## 1.863
+
+### Meaning
+
+The person who knows this becomes the self of all beings.
+
+### Explanation
+
+The three divine powers have entered the knower.
+
+## 1.864
+
+### Meaning
+
+As this deity is, so is he.
+
+### Explanation
+
+The comparison is with the divine breath.
+
+## 1.865
+
+### Meaning
+
+As all beings protect this deity,
+
+### Explanation
+
+The relation between the creatures and breath supplies the model.
+
+## 1.866
+
+### Meaning
+
+so all beings protect the person who knows this.
+
+### Explanation
+
+The same protection now surrounds the knower.
+
+## 1.867
+
+### Meaning
+
+Whatever grief these creatures feel,
+
+### Explanation
+
+Their protection of the knower raises the question of their own suffering.
+
+## 1.868
+
+### Meaning
+
+it stays at home with them.
+
+### Explanation
+
+The grief remains with those who feel it.
+
+## 1.869
+
+### Meaning
+
+Only good reaches him.
+
+### Explanation
+
+The knower shares in the good that comes from creatures.
+
+## 1.870
+
+### Meaning
+
+For evil does not reach the gods.
+
+### Explanation
+
+The claim rests on the knower’s likeness to a god.
+
+## 1.871
+
+### Meaning
+
+M paragraph 30, K paragraph 21.
+
+### Explanation
+
+The Mādhyandina numbering here is 30 and the Kāṇva numbering is 21.
+
+## 1.872
+
+### Meaning
+
+Next comes an inquiry into the vow.
+
+### Explanation
+
+The inquiry asks which activity can be maintained without interruption.
+
+## 1.873
+
+### Meaning
+
+Prajāpati created the activities.
+
+### Explanation
+
+The faculties are distinguished by their work.
+
+## 1.874
+
+### Meaning
+
+Once created, they competed with one another.
+
+### Explanation
+
+Each sets out to keep up its own work.
+
+## 1.875
+
+### Meaning
+
+Speech resolved, “I will keep speaking.”
+
+### Explanation
+
+Speech is the first to undertake a vow.
+
+## 1.876
+
+### Meaning
+
+“I will see,” said the eye.
+
+### Explanation
+
+Sight makes a similar pledge.
+
+## 1.877
+
+### Meaning
+
+“I will hear,” said the ear.
+
+### Explanation
+
+The ear undertakes to go on hearing.
+
+## 1.878
+
+### Meaning
+
+So did the other activities, each according to its work.
+
+### Explanation
+
+The pledge is the same for every activity, though the work varies.
+
+## 1.879
+
+### Meaning
+
+M paragraph 31, K paragraph 21.
+
+### Explanation
+
+The Mādhyandina numbering here is 31 and the Kāṇva numbering is 21.
+
+## 1.880
+
+### Meaning
+
+Death took the form of weariness and seized them.
+
+### Explanation
+
+Fatigue sets a limit to the vows.
+
+## 1.881
+
+### Meaning
+
+He caught up with them.
+
+### Explanation
+
+Death reaches the activities through weariness.
+
+## 1.882
+
+### Meaning
+
+Having caught them, Death held them fast.
+
+### Explanation
+
+The verbs mark first pursuit and then capture.
+
+## 1.883
+
+### Meaning
+
+That is why speech tires,
+
+### Explanation
+
+The familiar experience of fatigue is explained by this capture.
+
+## 1.884
+
+### Meaning
+
+the eye tires,
+
+### Explanation
+
+Seeing too must stop for rest.
+
+## 1.885
+
+### Meaning
+
+the ear tires.
+
+### Explanation
+
+Hearing completes the list of faculties that tire.
+
+## 1.886
+
+### Meaning
+
+But this one alone he failed to reach,
+
+### Explanation
+
+There was one exception to the capture.
+
+## 1.887
+
+### Meaning
+
+this breath in the middle.
+
+### Explanation
+
+Breath occupies the central place among the powers.
+
+## 1.888
+
+### Meaning
+
+M paragraph 32, K paragraph 21.
+
+### Explanation
+
+The Mādhyandina numbering here is 32 and the Kāṇva numbering is 21.
+
+## 1.889
+
+### Meaning
+
+They came to recognise this,
+
+### Explanation
+
+The other activities draw a conclusion from the escape of breath.
+
+## 1.890
+
+### Meaning
+
+“This one is the best of us. Moving or still, he feels no pain
+
+### Explanation
+
+The reason for their choice repeats the description of divine breath.
+
+## 1.891
+
+### Meaning
+
+and comes to no harm.
+
+### Explanation
+
+They recognise that weariness has not overcome him.
+
+## 1.892
+
+### Meaning
+
+Come, let us all take his very form.”
+
+### Explanation
+
+The rivals now agree to become like the one that escaped.
+
+## 1.893
+
+### Meaning
+
+They all took his very form.
+
+### Explanation
+
+The proposal is carried out.
+
+## 1.894
+
+### Meaning
+
+That is why these are called after him, “the breaths”.
+
+### Explanation
+
+The plural prāṇas names the faculties collectively after breath.
+
+## 1.895
+
+### Meaning
+
+It is after him too that people name the family
+
+### Explanation
+
+The same rule of naming is applied to the person who knows this.
+
+## 1.896
+
+### Meaning
+
+in which the man who knows this lives.
+
+### Explanation
+
+His family takes his name as the faculties take the name of breath.
+
+## 1.897
+
+### Meaning
+
+Whoever competes with a man who knows this
+
+### Explanation
+
+The rivalry of the faculties has a human counterpart.
+
+## 1.898
+
+### Meaning
+
+K adds “withers away”.
+
+### Explanation
+
+The Kāṇva reading adds a finite verb before the phrase about withering.
+
+## 1.899
+
+### Meaning
+
+withers away and in the end dies.
+
+### Explanation
+
+The would-be rival suffers the fate of the powers caught by Death.
+
+## 1.900
+
+### Meaning
+
+So much for the account within the person.
+
+### Explanation
+
+The next account treats the same vow among the gods.
+
+## 1.901
+
+### Meaning
+
+M paragraph 33, K paragraph 22.
+
+### Explanation
+
+The Mādhyandina numbering here is 33 and the Kāṇva numbering is 22.
+
+## 1.902
+
+### Meaning
+
+Now for the account among the gods.
+
+### Explanation
+
+The point of view shifts from the body to the powers of the world.
+
+## 1.903
+
+### Meaning
+
+Fire resolved, “I will keep burning.”
+
+### Explanation
+
+Fire begins the divine contest as speech began the human one.
+
+## 1.904
+
+### Meaning
+
+“I will give heat,” said the sun.
+
+### Explanation
+
+The sun undertakes to heat the world.
+
+## 1.905
+
+### Meaning
+
+“I will shine,” said the moon.
+
+### Explanation
+
+The moon’s pledge concerns its light.
+
+## 1.906
+
+### Meaning
+
+So did the other gods, each according to its nature.
+
+### Explanation
+
+The account leaves the other pledges to be supplied from what each deity does.
+
+## 1.907
+
+### Meaning
+
+As the central breath is among these vital powers,
+
+### Explanation
+
+The comparison recalls the one power that never tired.
+
+## 1.908
+
+### Meaning
+
+so is the wind among these gods.
+
+### Explanation
+
+Wind is the counterpart of breath outside the body.
+
+## 1.909
+
+### Meaning
+
+For the other gods sink from sight,
+
+### Explanation
+
+The setting of the lights in the sky marks a pause in their work.
+
+## 1.910
+
+### Meaning
+
+but the wind does not.
+
+### Explanation
+
+There is no corresponding sunset for wind.
+
+## 1.911
+
+### Meaning
+
+Wind is the deity that never sets.
+
+### Explanation
+
+The god who never sets corresponds to the breath that never tires.
+
+## 1.912
+
+### Meaning
+
+M paragraph 34, K paragraph 23.
+
+### Explanation
+
+The Mādhyandina numbering here is 34 and the Kāṇva numbering is 23.
+
+## 1.913
+
+### Meaning
+
+There is a verse about this.
+
+### Explanation
+
+The verse begins with the course of the sun.
+
+## 1.914
+
+### Meaning
+
+“From where the sun rises
+
+### Explanation
+
+The line asks after the point of departure.
+
+## 1.915
+
+### Meaning
+
+and where it goes to rest.”
+
+### Explanation
+
+The second half names the destination at sunset.
+
+## 1.916
+
+### Meaning
+
+It rises from breath.
+
+### Explanation
+
+The answer places the rising sun in relation to breath.
+
+## 1.917
+
+### Meaning
+
+It sets in breath.
+
+### Explanation
+
+The same power receives the setting sun.
+
+## 1.918
+
+### Meaning
+
+“The gods made that their rule.
+
+### Explanation
+
+The quotation resumes with the rule the gods adopted.
+
+## 1.919
+
+### Meaning
+
+It is the same today
+
+### Explanation
+
+The original undertaking still holds.
+
+## 1.920
+
+### Meaning
+
+and will be the same tomorrow.”
+
+### Explanation
+
+The verse extends the rule into the future.
+
+## 1.921
+
+### Meaning
+
+Whatever these gods resolved to do then,
+
+### Explanation
+
+The word for resolving returns to the vows of fire, sun and moon.
+
+## 1.922
+
+### Meaning
+
+that very thing they do even today.
+
+### Explanation
+
+Their present work continues the old resolution.
+
+## 1.923
+
+### Meaning
+
+Therefore one should observe just one vow.
+
+### Explanation
+
+The rule for a person follows the example of the power that never stops.
+
+## 1.924
+
+### Meaning
+
+One should keep breathing in and breathing out,
+
+### Explanation
+
+The vow comprises both movements of breath.
+
+## 1.925
+
+### Meaning
+
+thinking, “May the evil that is death never reach me.”
+
+### Explanation
+
+This is the Death that seized the faculties in the form of fatigue.
+
+## 1.926
+
+### Meaning
+
+And if one takes up the vow,
+
+### Explanation
+
+Taking it up brings a further obligation.
+
+## 1.927
+
+### Meaning
+
+one should seek to carry it to completion.
+
+### Explanation
+
+The resolve must last as long as the work of breathing.
+
+## 1.928
+
+### Meaning
+
+By that means he wins union with this deity and a place in its world,
+
+### Explanation
+
+Union and a shared world are named as distinct benefits.
+
+## 1.929
+
+### Meaning
+
+who knows in this way.
+
+### Explanation
+
+The section closes with the fruit of knowing the vow of breath.
+
+## 1.930
+
+### Meaning
+
+Section 6 corresponds to Śatapatha Brāhmaṇa M 14.4.4.1–4 and K 16.3.6.1–3.
+
+### Explanation
+
+The closing section of the first chapter has four paragraphs in M and three in K.
+
+## 1.931
+
+### Meaning
+
+M and K, paragraph 1.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.932
+
+### Meaning
+
+All this is threefold,
+
+### Explanation
+
+The three are about to be named.
+
+## 1.933
+
+### Meaning
+
+name, form and action.
+
+### Explanation
+
+The text will ask what brings together each class of things.
+
+## 1.934
+
+### Meaning
+
+Of these, speech is the recitation from which names arise.
+
+### Explanation
+
+The word uktha, recitation, is linked here by sound to the verb for rising.
+
+## 1.935
+
+### Meaning
+
+For all names rise from speech.
+
+### Explanation
+
+The verb ut-tiṣṭhanti gives the reason for calling speech the uktha.
+
+## 1.936
+
+### Meaning
+
+Speech is their Sāman, for it is equal to all names.
+
+### Explanation
+
+Sāman is explained through sama, equal in extent.
+
+## 1.937
+
+### Meaning
+
+Speech is their brahman, for it bears all names.
+
+### Explanation
+
+The sound of bibharti, bears, helps explain the name brahman.
+
+## 1.938
+
+### Meaning
+
+M and K, paragraph 2.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.939
+
+### Meaning
+
+As for forms, the eye is their recitation.
+
+### Explanation
+
+The eye stands to visible forms as speech stands to names.
+
+## 1.940
+
+### Meaning
+
+For all forms rise from it.
+
+### Explanation
+
+Forms come into view through sight.
+
+## 1.941
+
+### Meaning
+
+The eye is their Sāman, for it is equal to all forms.
+
+### Explanation
+
+The same play on Sāman and sama now applies to the eye.
+
+## 1.942
+
+### Meaning
+
+The eye is their brahman, for it bears all forms.
+
+### Explanation
+
+The full range of visible things rests on sight.
+
+## 1.943
+
+### Meaning
+
+M and K, paragraph 3.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.944
+
+### Meaning
+
+As for actions, the body is their recitation.
+
+### Explanation
+
+Ātman here is the embodied person who acts.
+
+## 1.945
+
+### Meaning
+
+For all actions rise from it.
+
+### Explanation
+
+The body is where acts begin.
+
+## 1.946
+
+### Meaning
+
+The body is their Sāman, for it is equal to all actions.
+
+### Explanation
+
+The capacity to act extends to the whole range of acts.
+
+## 1.947
+
+### Meaning
+
+The body is their brahman, for it bears all actions.
+
+### Explanation
+
+The last of the three comparisons returns to the word for bearing.
+
+## 1.948
+
+### Meaning
+
+These three are one, this self. And the self, though one, is these three.
+
+### Explanation
+
+The line states the relation in both directions, from the three to the one and back again.
+
+## 1.949
+
+### Meaning
+
+Here is the immortal covered by the real.
+
+### Explanation
+
+The next three lines identify what covers and what is covered.
+
+## 1.950
+
+### Meaning
+
+Breath is the immortal.
+
+### Explanation
+
+Breath lies beneath the covering.
+
+## 1.951
+
+### Meaning
+
+Name and form are the real.
+
+### Explanation
+
+The word satya designates the two things that make the covering.
+
+## 1.952
+
+### Meaning
+
+This breath is covered by them both.
+
+### Explanation
+
+The section ends with the image of the hidden breath.
+
+## 1.953
+
+### Meaning
+
+Chapter 2 corresponds to Śatapatha Brāhmaṇa M 14.5.1–9 and K 16.4.1–9.
+
+### Explanation
+
+The second chapter of the source begins here within the first book of the reader.
+
+## 1.954
+
+### Meaning
+
+Section 1.
+
+### Explanation
+
+Gārgya approaches Ajātaśatru with an offer to teach him.
+
+## 1.955
+
+### Meaning
+
+M and K, paragraph 1.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.956
+
+### Meaning
+
+There was a learned man of the Garga family, Bālāki the Proud.
+
+### Explanation
+
+The initial letter of the printed epithet is unusual. The name is read here as Dṛptabālāki.
+
+## 1.957
+
+### Meaning
+
+He said to Ajātaśatru of Kāśī,
+
+### Explanation
+
+The learned man addresses a king.
+
+## 1.958
+
+### Meaning
+
+“Let me tell you about Brahman.”
+
+### Explanation
+
+Gārgya offers to be the teacher.
+
+## 1.959
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king answers before hearing the teaching.
+
+## 1.960
+
+### Meaning
+
+“For those words we give you a thousand.
+
+### Explanation
+
+The payment is for the offer itself. The line gives no unit.
+
+## 1.961
+
+### Meaning
+
+‘Janaka!
+
+### Explanation
+
+The king imitates the cry of people running to another patron.
+
+## 1.962
+
+### Meaning
+
+Janaka!’ people run about calling.”
+
+### Explanation
+
+The repetition conveys how readily people seek out Janaka.
+
+## 1.963
+
+### Meaning
+
+M and K, paragraph 2.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.964
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya begins with the sun.
+
+## 1.965
+
+### Meaning
+
+“That very person there in the sun,
+
+### Explanation
+
+The first object of meditation is the person within the sun.
+
+## 1.966
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.967
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king knows a meditation of his own.
+
+## 1.968
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.969
+
+### Meaning
+
+I meditate on him as the one standing above all beings, their head and king.”
+
+### Explanation
+
+The position of the sun above living things becomes a sign of sovereignty.
+
+## 1.970
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The reward takes the form of the qualities just named.
+
+## 1.971
+
+### Meaning
+
+comes to stand above all beings as their head and king.
+
+### Explanation
+
+The meditator acquires the position of the person in the sun.
+
+## 1.972
+
+### Meaning
+
+M and K, paragraph 3.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.973
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya turns to the moon.
+
+## 1.974
+
+### Meaning
+
+“That very person there in the moon,
+
+### Explanation
+
+The second meditation concerns the moon.
+
+## 1.975
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.976
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king describes a figure clothed in white.
+
+## 1.977
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.978
+
+### Meaning
+
+I meditate on him as the great one in white robes, King Soma.”
+
+### Explanation
+
+The moon’s brightness appears in the clothing of the king.
+
+## 1.979
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The result concerns the ritual pressing of Soma.
+
+## 1.980
+
+### Meaning
+
+has Soma pressed for him in abundance day after day.
+
+### Explanation
+
+The daily pressing recalls the name Soma given to the moon.
+
+## 1.981
+
+### Meaning
+
+His food never runs out.
+
+### Explanation
+
+The benefit extends from the pressed drink to food.
+
+## 1.982
+
+### Meaning
+
+M and K, paragraph 4.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.983
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+The next proposal concerns lightning.
+
+## 1.984
+
+### Meaning
+
+“This very person in the lightning,
+
+### Explanation
+
+Gārgya now points to a flash in the sky.
+
+## 1.985
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.986
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+Ajātaśatru takes up the brilliance of lightning.
+
+## 1.987
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.988
+
+### Meaning
+
+I meditate on him as radiant.”
+
+### Explanation
+
+The king gives the person in lightning a single quality.
+
+## 1.989
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The radiance will be shared by two generations.
+
+## 1.990
+
+### Meaning
+
+becomes radiant,
+
+### Explanation
+
+The quality of the lightning appears in the man.
+
+## 1.991
+
+### Meaning
+
+and his offspring are radiant.
+
+### Explanation
+
+The same word now describes his children.
+
+## 1.992
+
+### Meaning
+
+M and K, paragraph 5.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.993
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya next considers space.
+
+## 1.994
+
+### Meaning
+
+“This very person in space,
+
+### Explanation
+
+Space itself is the setting of the next figure.
+
+## 1.995
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.996
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king describes space by its fullness.
+
+## 1.997
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.998
+
+### Meaning
+
+I meditate on him as full and never passing away.”
+
+### Explanation
+
+The second description suggests a fullness that does not fall away. Its sense is less certain than the first.
+
+## 1.999
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The two qualities have two corresponding rewards.
+
+## 1.1000
+
+### Meaning
+
+is filled with offspring and livestock.
+
+### Explanation
+
+Children and animals give substance to the fullness just named.
+
+## 1.1001
+
+### Meaning
+
+His line does not die out in this world.
+
+### Explanation
+
+Continuity of descent answers the second quality.
+
+## 1.1002
+
+### Meaning
+
+M and K, paragraph 6.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1003
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya turns to the wind.
+
+## 1.1004
+
+### Meaning
+
+“This very person in the wind,
+
+### Explanation
+
+The fifth figure is found in moving air.
+
+## 1.1005
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.1006
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+Ajātaśatru gives the figure a warrior’s name.
+
+## 1.1007
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1008
+
+### Meaning
+
+I meditate on him as Indra Vaikuṇṭha, an unconquered army.”
+
+### Explanation
+
+The epithet Vaikuṇṭha belongs to Indra here. The army supplies an image of collective strength.
+
+## 1.1009
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The result is described in the language of victory.
+
+## 1.1010
+
+### Meaning
+
+wins and cannot be beaten. He conquers those who come from elsewhere.
+
+### Explanation
+
+The final compound points to victory over outsiders.
+
+## 1.1011
+
+### Meaning
+
+M and K, paragraph 7.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1012
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+The discussion turns to fire.
+
+## 1.1013
+
+### Meaning
+
+“This very person in the fire,
+
+### Explanation
+
+Fire introduces another form of power.
+
+## 1.1014
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.1015
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king draws attention to fire’s power to overcome.
+
+## 1.1016
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1017
+
+### Meaning
+
+I meditate on him as one who prevails over all.”
+
+### Explanation
+
+The name points to a force that overcomes resistance.
+
+## 1.1018
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+This power too can pass to the children.
+
+## 1.1019
+
+### Meaning
+
+becomes one who prevails over all,
+
+### Explanation
+
+The meditator acquires the power attributed to fire.
+
+## 1.1020
+
+### Meaning
+
+and his offspring prevail over all.
+
+### Explanation
+
+The same description extends to his descendants.
+
+## 1.1021
+
+### Meaning
+
+M and K, paragraph 8.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1022
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya next names the waters.
+
+## 1.1023
+
+### Meaning
+
+“This very person in the waters,
+
+### Explanation
+
+Water provides a surface in which a likeness appears.
+
+## 1.1024
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.1025
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king’s answer turns on the idea of a likeness.
+
+## 1.1026
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1027
+
+### Meaning
+
+I meditate on him as a likeness.”
+
+### Explanation
+
+Pratirūpa can be a matching image or something suited to a person.
+
+## 1.1028
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The result draws on both senses of pratirūpa.
+
+## 1.1029
+
+### Meaning
+
+meets only with what suits him,
+
+### Explanation
+
+What comes to him is a match for him.
+
+## 1.1030
+
+### Meaning
+
+never with what is unsuitable.
+
+### Explanation
+
+The negative form sharpens the contrast.
+
+## 1.1031
+
+### Meaning
+
+and a child in his likeness is born to him.
+
+### Explanation
+
+The word for a match now describes resemblance between parent and child.
+
+## 1.1032
+
+### Meaning
+
+M and K, paragraph 9.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1033
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya moves from water to a mirror.
+
+## 1.1034
+
+### Meaning
+
+“This very person in the mirror,
+
+### Explanation
+
+The person in a reflecting surface leads to another description of light.
+
+## 1.1035
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.1036
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king describes what shines in the mirror.
+
+## 1.1037
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1038
+
+### Meaning
+
+I meditate on him as one who shines.”
+
+### Explanation
+
+The verb for shining returns in each part of the reward.
+
+## 1.1039
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The effect extends to his family and to his encounters with others.
+
+## 1.1040
+
+### Meaning
+
+becomes bright,
+
+### Explanation
+
+The quality of the mirror is now his.
+
+## 1.1041
+
+### Meaning
+
+and his offspring are bright.
+
+### Explanation
+
+His children share the brightness.
+
+## 1.1042
+
+### Meaning
+
+And whoever he meets,
+
+### Explanation
+
+The comparison extends beyond his household.
+
+## 1.1043
+
+### Meaning
+
+he outshines them all.
+
+### Explanation
+
+A prefix changes shining into outshining.
+
+## 1.1044
+
+### Meaning
+
+M paragraph 10, K paragraph 11.
+
+### Explanation
+
+The Mādhyandina numbering here is 10 and the Kāṇva numbering is 11.
+
+## 1.1045
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+The next setting is the directions of space.
+
+## 1.1046
+
+### Meaning
+
+“This very person in the directions,
+
+### Explanation
+
+The person is present whichever way one turns.
+
+## 1.1047
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.1048
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+Ajātaśatru thinks of a companion.
+
+## 1.1049
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1050
+
+### Meaning
+
+I meditate on him as a companion who never leaves.”
+
+### Explanation
+
+A second person here is one who remains at one’s side.
+
+## 1.1051
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+Companionship is the promised benefit.
+
+## 1.1052
+
+### Meaning
+
+has a companion.
+
+### Explanation
+
+The word for a second becomes a word for having someone beside one.
+
+## 1.1053
+
+### Meaning
+
+His company does not break away from him.
+
+### Explanation
+
+The benefit extends from one companion to a whole group.
+
+## 1.1054
+
+### Meaning
+
+M paragraph 11, K paragraph 10.
+
+### Explanation
+
+The Mādhyandina numbering here is 11 and the Kāṇva numbering is 10.
+
+## 1.1055
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+The next example is heard while walking.
+
+## 1.1056
+
+### Meaning
+
+“This very sound that follows a man from behind as he walks,
+
+### Explanation
+
+Gārgya asks the listener to notice the sound accompanying his steps.
+
+## 1.1057
+
+### Meaning
+
+I meditate on it as Brahman.”
+
+### Explanation
+
+The sound itself becomes the object of meditation.
+
+## 1.1058
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+Ajātaśatru takes the sound as a sign of life.
+
+## 1.1059
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1060
+
+### Meaning
+
+I meditate on it as life.”
+
+### Explanation
+
+Asu names the life that accompanies a person.
+
+## 1.1061
+
+### Meaning
+
+He who meditates on it in this way
+
+### Explanation
+
+The result concerns the duration of life.
+
+## 1.1062
+
+### Meaning
+
+lives out his whole span in this world.
+
+### Explanation
+
+The promise is a full lifetime.
+
+## 1.1063
+
+### Meaning
+
+His breath does not leave him before his time.
+
+### Explanation
+
+The departure of breath marks the end of life.
+
+## 1.1064
+
+### Meaning
+
+M and K, paragraph 12.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1065
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya turns from the sound behind a man to his shadow.
+
+## 1.1066
+
+### Meaning
+
+“This very person made of shadow,
+
+### Explanation
+
+The shadow has a human shape.
+
+## 1.1067
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.1068
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king gives the shadow a name opposed to the preceding one.
+
+## 1.1069
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1070
+
+### Meaning
+
+I meditate on him as death.”
+
+### Explanation
+
+Life and death occur in successive meditations.
+
+## 1.1071
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The promise echoes that of the previous meditation.
+
+## 1.1072
+
+### Meaning
+
+lives out his whole span in this world.
+
+### Explanation
+
+Meditation on death also brings a full lifetime.
+
+## 1.1073
+
+### Meaning
+
+Death does not come to him before his time.
+
+### Explanation
+
+The words about breath leaving early are replaced by words about death arriving early.
+
+## 1.1074
+
+### Meaning
+
+M and K, paragraph 13.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1075
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+Gārgya makes his final proposal.
+
+## 1.1076
+
+### Meaning
+
+“This very person within the self,
+
+### Explanation
+
+The search turns inward.
+
+## 1.1077
+
+### Meaning
+
+I meditate on him as Brahman.”
+
+### Explanation
+
+Gārgya identifies the person just named with Brahman.
+
+## 1.1078
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+Ajātaśatru answers the final proposal.
+
+## 1.1079
+
+### Meaning
+
+“Do not speak to me about him.
+
+### Explanation
+
+The king stops Gārgya to give his own account.
+
+## 1.1080
+
+### Meaning
+
+I meditate on him as one who possesses a self.”
+
+### Explanation
+
+The printed first vowel is short here. The following line of the reward gives the fuller form ātmanvī.
+
+## 1.1081
+
+### Meaning
+
+He who meditates on him in this way
+
+### Explanation
+
+The final result concerns the man and his children.
+
+## 1.1082
+
+### Meaning
+
+comes to possess a self,
+
+### Explanation
+
+The king repeats the term he used for the person within.
+
+## 1.1083
+
+### Meaning
+
+and his offspring possess a self.
+
+### Explanation
+
+The quality applies to the family as well.
+
+## 1.1084
+
+### Meaning
+
+Gārgya fell silent.
+
+### Explanation
+
+He has no more identifications to propose.
+
+## 1.1085
+
+### Meaning
+
+M and K, paragraph 14.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1086
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king tests the extent of Gārgya’s teaching.
+
+## 1.1087
+
+### Meaning
+
+“Is that all?”
+
+### Explanation
+
+The short question breaks the silence.
+
+## 1.1088
+
+### Meaning
+
+“That is all.”
+
+### Explanation
+
+Gārgya confirms that his list is complete.
+
+## 1.1089
+
+### Meaning
+
+“That much does not suffice to know Brahman.”
+
+### Explanation
+
+The king questions the sufficiency of the whole list.
+
+## 1.1090
+
+### Meaning
+
+Gārgya said,
+
+### Explanation
+
+The man who offered to teach makes a request.
+
+## 1.1091
+
+### Meaning
+
+“Let me come to you as your pupil.”
+
+### Explanation
+
+Approaching someone in this way means accepting him as teacher.
+
+## 1.1092
+
+### Meaning
+
+M and K, paragraph 15.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1093
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king comments on the reversal of roles.
+
+## 1.1094
+
+### Meaning
+
+“It runs against the usual order for a Brahmin to approach a Kṣatriya
+
+### Explanation
+
+The king names the two ranks involved in the reversal.
+
+## 1.1095
+
+### Meaning
+
+thinking, ‘He will teach me Brahman.’
+
+### Explanation
+
+The quotation gives the pupil’s expectation.
+
+## 1.1096
+
+### Meaning
+
+Even so, I shall make you understand.”
+
+### Explanation
+
+The king agrees to teach by a demonstration.
+
+## 1.1097
+
+### Meaning
+
+He took him by the hand and rose.
+
+### Explanation
+
+Ajātaśatru leads Gārgya away from the place of debate.
+
+## 1.1098
+
+### Meaning
+
+The two came upon a sleeping man.
+
+### Explanation
+
+The sleeper will supply the evidence for the king’s teaching.
+
+## 1.1099
+
+### Meaning
+
+The king addressed him by these names,
+
+### Explanation
+
+The names come from the earlier account of the moon.
+
+## 1.1100
+
+### Meaning
+
+“Great one in white robes,
+
+### Explanation
+
+These were the first two descriptions of the figure in the moon.
+
+## 1.1101
+
+### Meaning
+
+King Soma!”
+
+### Explanation
+
+The royal name completes the call.
+
+## 1.1102
+
+### Meaning
+
+He did not get up.
+
+### Explanation
+
+Calling the sleeper by these names has no effect.
+
+## 1.1103
+
+### Meaning
+
+The king roused him by pressing him with his hand.
+
+### Explanation
+
+The king changes from calling to touching.
+
+## 1.1104
+
+### Meaning
+
+He got up.
+
+### Explanation
+
+The sleeper responds to the touch.
+
+## 1.1105
+
+### Meaning
+
+M and K, paragraph 16.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1106
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+Ajātaśatru asks about the interval before the man awoke.
+
+## 1.1107
+
+### Meaning
+
+“When this man was asleep like that,
+
+### Explanation
+
+The question concerns the state just observed.
+
+## 1.1108
+
+### Meaning
+
+this person made of awareness,
+
+### Explanation
+
+The king singles out the conscious person within the sleeper.
+
+## 1.1109
+
+### Meaning
+
+where was he then?
+
+### Explanation
+
+The first question asks where the person was during sleep.
+
+## 1.1110
+
+### Meaning
+
+Where has he come from now?”
+
+### Explanation
+
+The second asks about his return on waking.
+
+## 1.1111
+
+### Meaning
+
+Gārgya could not work it out.
+
+### Explanation
+
+His earlier list gives him no answer.
+
+## 1.1112
+
+### Meaning
+
+M and K, paragraph 17.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1113
+
+### Meaning
+
+Ajātaśatru said,
+
+### Explanation
+
+The king now answers his own questions.
+
+## 1.1114
+
+### Meaning
+
+“When this man was asleep like that,
+
+### Explanation
+
+He repeats the words of his question.
+
+## 1.1115
+
+### Meaning
+
+this person made of awareness,
+
+### Explanation
+
+The subject of the explanation is still the person made of awareness.
+
+## 1.1116
+
+### Meaning
+
+he had taken up into his own awareness the awareness of these faculties.
+
+### Explanation
+
+The second occurrence of vijñāna has an irregular spelling. The repetition links the distinct faculties to the awareness that gathers them in.
+
+## 1.1117
+
+### Meaning
+
+There is a space inside the heart.
+
+### Explanation
+
+The king names the place into which the person withdraws.
+
+## 1.1118
+
+### Meaning
+
+He lies there.
+
+### Explanation
+
+This answers the question about the sleeper’s whereabouts.
+
+## 1.1119
+
+### Meaning
+
+M paragraph 18, K paragraph 17.
+
+### Explanation
+
+The Mādhyandina numbering here is 18 and the Kāṇva numbering is 17.
+
+## 1.1120
+
+### Meaning
+
+When he draws those powers in,
+
+### Explanation
+
+The faculties are gathered back into the person.
+
+## 1.1121
+
+### Meaning
+
+then people say that the man sleeps.
+
+### Explanation
+
+Sleep is the name given to this gathering in.
+
+## 1.1122
+
+### Meaning
+
+Then the breath is drawn in,
+
+### Explanation
+
+The enumeration of the gathered powers begins with breath.
+
+## 1.1123
+
+### Meaning
+
+speech is drawn in,
+
+### Explanation
+
+The sleeper no longer answers a call.
+
+## 1.1124
+
+### Meaning
+
+the eye is drawn in,
+
+### Explanation
+
+The eye is included among the powers withdrawn.
+
+## 1.1125
+
+### Meaning
+
+the ear is drawn in,
+
+### Explanation
+
+Hearing is withdrawn along with sight.
+
+## 1.1126
+
+### Meaning
+
+the mind is drawn in.
+
+### Explanation
+
+Mind completes the list of five powers.
+
+## 1.1127
+
+### Meaning
+
+M paragraph 19, K paragraph 18.
+
+### Explanation
+
+The Mādhyandina numbering here is 19 and the Kāṇva numbering is 18.
+
+## 1.1128
+
+### Meaning
+
+When he moves about in dream,
+
+### Explanation
+
+The description turns from withdrawal to activity within sleep.
+
+## 1.1129
+
+### Meaning
+
+those are his worlds.
+
+### Explanation
+
+The places the dreamer visits belong to him.
+
+## 1.1130
+
+### Meaning
+
+There he seems to be a great king,
+
+### Explanation
+
+In dream he can assume the highest royal rank.
+
+## 1.1131
+
+### Meaning
+
+or a great Brahmin,
+
+### Explanation
+
+The dreamer can also take on the other rank in the conversation.
+
+## 1.1132
+
+### Meaning
+
+or he seems to meet with things high and low.
+
+### Explanation
+
+His experience ranges beyond the two exalted roles.
+
+## 1.1133
+
+### Meaning
+
+M paragraph 20, K paragraph 18.
+
+### Explanation
+
+The Mādhyandina numbering here is 20 and the Kāṇva numbering is 18.
+
+## 1.1134
+
+### Meaning
+
+As a great king might take the people of his land with him and move about at will in his own territory, so this person takes the faculties with him and moves about at will in his own body.
+
+### Explanation
+
+The body is his domain. The powers follow him as the king’s people follow their ruler.
+
+## 1.1135
+
+### Meaning
+
+M paragraph 21, K paragraph 19.
+
+### Explanation
+
+The Mādhyandina numbering here is 21 and the Kāṇva numbering is 19.
+
+## 1.1136
+
+### Meaning
+
+But when he is fast asleep,
+
+### Explanation
+
+The account distinguishes deep sleep from the movement of dream.
+
+## 1.1137
+
+### Meaning
+
+when he is aware of nothing at all,
+
+### Explanation
+
+Lack of awareness marks this condition.
+
+## 1.1138
+
+### Meaning
+
+there are seventy-two thousand channels called Hitā that lead from the heart towards the sac around it.
+
+### Explanation
+
+The word purītat denotes the surrounding covering. The printed spelling of the word for channels is unusual.
+
+## 1.1139
+
+### Meaning
+
+Slipping back along them, he lies in the sac around the heart.
+
+### Explanation
+
+The channels provide the route of the sleeper’s withdrawal.
+
+## 1.1140
+
+### Meaning
+
+M paragraph 22, K paragraph 19.
+
+### Explanation
+
+The Mādhyandina numbering here is 22 and the Kāṇva numbering is 19.
+
+## 1.1141
+
+### Meaning
+
+He
+
+### Explanation
+
+The subject is the person in deep sleep.
+
+## 1.1142
+
+### Meaning
+
+lies as a young child
+
+### Explanation
+
+The comparison begins with a child at rest.
+
+## 1.1143
+
+### Meaning
+
+or a great Brahmin might lie after reaching the very height of bliss. That is how he sleeps.
+
+### Explanation
+
+The image of utter contentment completes the account of deep sleep.
+
+## 1.1144
+
+### Meaning
+
+M paragraph 23, K paragraph 20.
+
+### Explanation
+
+The Mādhyandina numbering here is 23 and the Kāṇva numbering is 20.
+
+## 1.1145
+
+### Meaning
+
+As a spider might come out along its thread,
+
+### Explanation
+
+The thread leads back to the creature from which it issues.
+
+## 1.1146
+
+### Meaning
+
+as tiny sparks fly out of a fire,
+
+### Explanation
+
+The second comparison shows many things issuing from one source.
+
+## 1.1147
+
+### Meaning
+
+so from this self all the vital powers, all the worlds, all the gods and all beings, all these from the self,
+
+### Explanation
+
+The phrase “from the self” frames the list. The verb follows the textual note.
+
+## 1.1148
+
+### Meaning
+
+K omits “all”.
+
+### Explanation
+
+The editor records a shorter Kāṇva reading in the preceding list.
+
+## 1.1149
+
+### Meaning
+
+come forth.
+
+### Explanation
+
+The verb completes the comparison with sparks leaving a fire.
+
+## 1.1150
+
+### Meaning
+
+Its secret teaching is “the truth of truth”.
+
+### Explanation
+
+The repetition introduces two levels of truth.
+
+## 1.1151
+
+### Meaning
+
+The vital powers are truth.
+
+### Explanation
+
+The powers that emerge from the self carry the first designation.
+
+## 1.1152
+
+### Meaning
+
+This self is their truth.”
+
+### Explanation
+
+The self from which they emerge is the truth of those powers.
+
+## 1.1153
+
+### Meaning
+
+Section 2.
+
+### Explanation
+
+The next teaching opens with a riddle about a tethered young creature.
+
+## 1.1154
+
+### Meaning
+
+M and K, paragraph 1.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1155
+
+### Meaning
+
+Whoever knows the young one with its lodging, its resting place, its post and its tether
+
+### Explanation
+
+Four things that hold or shelter the young one will be identified with parts of a living person.
+
+## 1.1156
+
+### Meaning
+
+holds seven hostile kinsmen in check.
+
+### Explanation
+
+The promise anticipates the groups of seven in the account of the eye.
+
+## 1.1157
+
+### Meaning
+
+M paragraph 2, K paragraph 1.
+
+### Explanation
+
+The Mādhyandina numbering here is 2 and the Kāṇva numbering is 1.
+
+## 1.1158
+
+### Meaning
+
+The young one is this very breath in the middle.
+
+### Explanation
+
+The central breath is again the subject of the teaching.
+
+## 1.1159
+
+### Meaning
+
+This here is its lodging.
+
+### Explanation
+
+The speaker seems to point at the body without naming a particular part.
+
+## 1.1160
+
+### Meaning
+
+This is its resting place.
+
+### Explanation
+
+A second gesture is implied by the repeated “this”.
+
+## 1.1161
+
+### Meaning
+
+Breath is the post and food the tether.
+
+### Explanation
+
+Food binds the living creature to the breath on which it depends.
+
+## 1.1162
+
+### Meaning
+
+M paragraph 2, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 2 and the Kāṇva numbering is 2.
+
+## 1.1163
+
+### Meaning
+
+These seven imperishable powers stand beside it.
+
+### Explanation
+
+The seven associations are located in the features of the eye.
+
+## 1.1164
+
+### Meaning
+
+M paragraph 3, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 3 and the Kāṇva numbering is 2.
+
+## 1.1165
+
+### Meaning
+
+Those red streaks here in the eye,
+
+### Explanation
+
+The first features singled out are the fine red lines.
+
+## 1.1166
+
+### Meaning
+
+through them Rudra is attached to it.
+
+### Explanation
+
+The unusual initial letter in the printed name is read as r.
+
+## 1.1167
+
+### Meaning
+
+And the waters in the eye,
+
+### Explanation
+
+The second feature is the moisture in the eye.
+
+## 1.1168
+
+### Meaning
+
+through them Parjanya.
+
+### Explanation
+
+The rain god is linked to that moisture.
+
+## 1.1169
+
+### Meaning
+
+The pupil,
+
+### Explanation
+
+The next association centres on the part through which one sees.
+
+## 1.1170
+
+### Meaning
+
+through it the sun.
+
+### Explanation
+
+The sun is joined to the pupil.
+
+## 1.1171
+
+### Meaning
+
+The white part,
+
+### Explanation
+
+The passage turns to the two contrasting colours in the eye.
+
+## 1.1172
+
+### Meaning
+
+through it fire.
+
+### Explanation
+
+Fire is associated with the white.
+
+## 1.1173
+
+### Meaning
+
+the dark part,
+
+### Explanation
+
+The text distinguishes the dark of the eye from the pupil already named.
+
+## 1.1174
+
+### Meaning
+
+through it Indra.
+
+### Explanation
+
+Indra is attached by way of the dark part.
+
+## 1.1175
+
+### Meaning
+
+Earth is attached to it through the lower eyelid,
+
+### Explanation
+
+The last two powers are paired like the two lids.
+
+## 1.1176
+
+### Meaning
+
+heaven through the upper.
+
+### Explanation
+
+The upper lid completes the seven associations.
+
+## 1.1177
+
+### Meaning
+
+His food never runs out.
+
+### Explanation
+
+The promise recalls the food that serves as a tether.
+
+## 1.1178
+
+### Meaning
+
+who knows in this way.
+
+### Explanation
+
+This closes the first account of the seven.
+
+## 1.1179
+
+### Meaning
+
+M paragraph 4, K paragraph 3.
+
+### Explanation
+
+The Mādhyandina numbering here is 4 and the Kāṇva numbering is 3.
+
+## 1.1180
+
+### Meaning
+
+There is a verse about this.
+
+### Explanation
+
+A second riddle begins with an upturned cup.
+
+## 1.1181
+
+### Meaning
+
+“A cup with its opening down and its base above,
+
+### Explanation
+
+The cup is described from the position of its opening and its base.
+
+## 1.1182
+
+### Meaning
+
+in it is placed glory of every form.
+
+### Explanation
+
+The glory inside the cup takes many shapes.
+
+## 1.1183
+
+### Meaning
+
+On its rim sit seven seers,
+
+### Explanation
+
+The seers sit at the edge of the vessel.
+
+## 1.1184
+
+### Meaning
+
+and speech is the eighth, in accord with Brahman.”
+
+### Explanation
+
+The feminine form of “eighth” marks the addition of speech to the seven.
+
+## 1.1185
+
+### Meaning
+
+M paragraph 5, K paragraph 3.
+
+### Explanation
+
+The Mādhyandina numbering here is 5 and the Kāṇva numbering is 3.
+
+## 1.1186
+
+### Meaning
+
+“A cup with its opening down and its base above.” That is this body.
+
+### Explanation
+
+The prose begins to identify the parts of the riddle.
+
+## 1.1187
+
+### Meaning
+
+For this is the cup with its opening down and its base above.
+
+### Explanation
+
+The upturned cup suggests the head, with the mouth below and the crown above.
+
+## 1.1188
+
+### Meaning
+
+“In it is placed glory of every form.”
+
+### Explanation
+
+The prose next quotes the description of the contents.
+
+## 1.1189
+
+### Meaning
+
+The vital powers are the glory placed there in all its forms.
+
+### Explanation
+
+The variety of the powers accounts for the variety of forms.
+
+## 1.1190
+
+### Meaning
+
+It is of the vital powers that the verse speaks.
+
+### Explanation
+
+The text makes the reference of “glory” explicit.
+
+## 1.1191
+
+### Meaning
+
+“On its rim sit seven seers.”
+
+### Explanation
+
+The next quotation concerns the occupants of the rim.
+
+## 1.1192
+
+### Meaning
+
+The vital powers are the seers.
+
+### Explanation
+
+The seers and the glory stand for the same powers.
+
+## 1.1193
+
+### Meaning
+
+It is of the vital powers that the verse speaks.
+
+### Explanation
+
+The printed ending of the word for the vital powers differs from the parallel line above.
+
+## 1.1194
+
+### Meaning
+
+and speech is the eighth, in accord with Brahman.”
+
+### Explanation
+
+The final phrase of the verse adds speech to the seven.
+
+## 1.1195
+
+### Meaning
+
+For speech, the eighth, is in accord with Brahman.
+
+### Explanation
+
+The commentary restates the final phrase with a finite verb.
+
+## 1.1196
+
+### Meaning
+
+M paragraph 6, K paragraph 4.
+
+### Explanation
+
+The Mādhyandina numbering here is 6 and the Kāṇva numbering is 4.
+
+## 1.1197
+
+### Meaning
+
+These two here are Gotama and Bharadvāja.
+
+### Explanation
+
+The demonstrative suggests the speaker points to two features of the head. The line names only the seers.
+
+## 1.1198
+
+### Meaning
+
+This one is Gotama,
+
+### Explanation
+
+The first of the pair is indicated separately.
+
+## 1.1199
+
+### Meaning
+
+this one Bharadvāja.
+
+### Explanation
+
+A second gesture distinguishes his companion.
+
+## 1.1200
+
+### Meaning
+
+These two are Viśvāmitra and Jamadagni.
+
+### Explanation
+
+Another pair of seers is assigned to a pair of faculties.
+
+## 1.1201
+
+### Meaning
+
+This one is Viśvāmitra,
+
+### Explanation
+
+The first member of the second pair is named.
+
+## 1.1202
+
+### Meaning
+
+this one Jamadagni.
+
+### Explanation
+
+Jamadagni completes the second pair.
+
+## 1.1203
+
+### Meaning
+
+These two are Vasiṣṭha and Kaśyapa.
+
+### Explanation
+
+A third pair brings the number of seers to six.
+
+## 1.1204
+
+### Meaning
+
+This one is Vasiṣṭha,
+
+### Explanation
+
+The gesture now singles out Vasiṣṭha.
+
+## 1.1205
+
+### Meaning
+
+this one Kaśyapa.
+
+### Explanation
+
+Kaśyapa is the last of the paired seers.
+
+## 1.1206
+
+### Meaning
+
+Speech itself is Atri.
+
+### Explanation
+
+The seventh seer is identified through the mouth, which also serves speech.
+
+## 1.1207
+
+### Meaning
+
+For food is eaten by means of speech.
+
+### Explanation
+
+The organ of speech is also the organ of eating.
+
+## 1.1208
+
+### Meaning
+
+What is called Atri is really Atti, “he eats”.
+
+### Explanation
+
+The teaching explains the name by the sound of the verb atti.
+
+## 1.1209
+
+### Meaning
+
+He becomes the eater of everything,
+
+### Explanation
+
+The play on the name leads to a promise about the knower’s food.
+
+## 1.1210
+
+### Meaning
+
+everything becomes his food,
+
+### Explanation
+
+The promise is restated from the side of what is eaten.
+
+## 1.1211
+
+### Meaning
+
+who knows in this way.
+
+### Explanation
+
+The riddle ends by linking knowledge of Atri with the power to eat.
+
+## 1.1212
+
+### Meaning
+
+Section 3.
+
+### Explanation
+
+The new section sets out two forms of Brahman.
+
+## 1.1213
+
+### Meaning
+
+M and K, paragraph 1.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1214
+
+### Meaning
+
+Brahman has just two forms,
+
+### Explanation
+
+The dual shows that the following pairs describe the same two forms.
+
+## 1.1215
+
+### Meaning
+
+the formed and the formless,
+
+### Explanation
+
+The first distinction concerns a definite shape.
+
+## 1.1216
+
+### Meaning
+
+the mortal and the immortal,
+
+### Explanation
+
+The second concerns what can perish.
+
+## 1.1217
+
+### Meaning
+
+the still and the moving,
+
+### Explanation
+
+Here yat is understood as a participle of the verb “to go”.
+
+## 1.1218
+
+### Meaning
+
+the present and the distant.
+
+### Explanation
+
+The contrast of sat with tyat is compressed. The latter points to what is designated as “that” beyond immediate reach.
+
+## 1.1219
+
+### Meaning
+
+M and K, paragraph 2.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1220
+
+### Meaning
+
+The formed is everything other than wind and the space between earth and heaven. This is the mortal.
+
+### Explanation
+
+The first account describes the world around us.
+
+## 1.1221
+
+### Meaning
+
+This is the still.
+
+### Explanation
+
+The text assigns the third distinction to the same class.
+
+## 1.1222
+
+### Meaning
+
+This is the present.
+
+### Explanation
+
+The first side of the fourth pair completes the description.
+
+## 1.1223
+
+### Meaning
+
+M paragraph 3, K paragraph 2.
+
+### Explanation
+
+The Mādhyandina numbering here is 3 and the Kāṇva numbering is 2.
+
+## 1.1224
+
+### Meaning
+
+The essence of this formed, mortal, still and present reality is the one who gives heat there.
+
+### Explanation
+
+The description points to the sun. The next account distinguishes the person within its disc.
+
+## 1.1225
+
+### Meaning
+
+For he is the essence of what is present.
+
+### Explanation
+
+The last term of the series stands for all four.
+
+## 1.1226
+
+### Meaning
+
+M paragraph 4, K paragraph 3.
+
+### Explanation
+
+The Mādhyandina numbering here is 4 and the Kāṇva numbering is 3.
+
+## 1.1227
+
+### Meaning
+
+Now the formless is wind and the middle air. This is the immortal.
+
+### Explanation
+
+The two things excluded from the formed constitute the formless.
+
+## 1.1228
+
+### Meaning
+
+This is the moving.
+
+### Explanation
+
+Wind supplies the clearest instance of motion.
+
+## 1.1229
+
+### Meaning
+
+This is the distant.
+
+### Explanation
+
+The second side of the fourth pair points to what lies beyond.
+
+## 1.1230
+
+### Meaning
+
+M paragraph 5, K paragraph 3.
+
+### Explanation
+
+The Mādhyandina numbering here is 5 and the Kāṇva numbering is 3.
+
+## 1.1231
+
+### Meaning
+
+Of this formless,
+
+### Explanation
+
+The phrase begins a list whose governing word is “essence”.
+
+## 1.1232
+
+### Meaning
+
+of this immortal, this moving,
+
+### Explanation
+
+Two more descriptions are added to the formless.
+
+## 1.1233
+
+### Meaning
+
+this distant reality, the essence is the person here in this disc.
+
+### Explanation
+
+The disc is the sun’s. Its inner person is the essence of the second class.
+
+## 1.1234
+
+### Meaning
+
+For he is the essence of what is distant.
+
+### Explanation
+
+This balances the earlier statement about the sun’s heat.
+
+## 1.1235
+
+### Meaning
+
+So much for the account among the gods.
+
+### Explanation
+
+The same pairs will now be traced within a person.
+
+## 1.1236
+
+### Meaning
+
+M paragraph 6, K paragraph 4.
+
+### Explanation
+
+The Mādhyandina numbering here is 6 and the Kāṇva numbering is 4.
+
+## 1.1237
+
+### Meaning
+
+Now for the account within the person.
+
+### Explanation
+
+The second account begins with the body.
+
+## 1.1238
+
+### Meaning
+
+Here the formed is everything other than breath and the space inside the self.
+
+### Explanation
+
+Breath and inner space correspond to wind and the middle air.
+
+## 1.1239
+
+### Meaning
+
+This is the mortal.
+
+### Explanation
+
+What remains after those two exclusions is mortal.
+
+## 1.1240
+
+### Meaning
+
+This is the still.
+
+### Explanation
+
+The still is now identified within the person.
+
+## 1.1241
+
+### Meaning
+
+This is the present.
+
+### Explanation
+
+The same four terms apply at both scales.
+
+## 1.1242
+
+### Meaning
+
+M paragraph 7, K paragraph 4.
+
+### Explanation
+
+The Mādhyandina numbering here is 7 and the Kāṇva numbering is 4.
+
+## 1.1243
+
+### Meaning
+
+Of this formed,
+
+### Explanation
+
+The account again asks for the essence of the first class.
+
+## 1.1244
+
+### Meaning
+
+this mortal, still and present reality, the essence is the eye.
+
+### Explanation
+
+The eye within the person corresponds to the sun above.
+
+## 1.1245
+
+### Meaning
+
+For it is the essence of what is present.
+
+### Explanation
+
+Sight has the place that the sun held in the preceding account.
+
+## 1.1246
+
+### Meaning
+
+M paragraph 8, K paragraph 5.
+
+### Explanation
+
+The Mādhyandina numbering here is 8 and the Kāṇva numbering is 5.
+
+## 1.1247
+
+### Meaning
+
+Now the formless,
+
+### Explanation
+
+The second class within the person follows.
+
+## 1.1248
+
+### Meaning
+
+breath and the space inside the self.
+
+### Explanation
+
+The two exceptions in the description of the formed are taken together.
+
+## 1.1249
+
+### Meaning
+
+This is the immortal.
+
+### Explanation
+
+The description repeats the pairing of formless and immortal.
+
+## 1.1250
+
+### Meaning
+
+This is the moving.
+
+### Explanation
+
+Here the motion is that of breath.
+
+## 1.1251
+
+### Meaning
+
+This is the distant.
+
+### Explanation
+
+The term for the distant is applied even within the body.
+
+## 1.1252
+
+### Meaning
+
+M paragraph 9, K paragraph 5.
+
+### Explanation
+
+The Mādhyandina numbering here is 9 and the Kāṇva numbering is 5.
+
+## 1.1253
+
+### Meaning
+
+Of this formless, immortal, moving,
+
+### Explanation
+
+The last series of descriptions leads back to the eye.
+
+## 1.1254
+
+### Meaning
+
+this distant reality, the essence is the person in the right eye.
+
+### Explanation
+
+The person in the right eye corresponds to the person in the sun’s disc.
+
+## 1.1255
+
+### Meaning
+
+For he is the essence of what is distant.
+
+### Explanation
+
+The last correspondence joins the two inner persons.
+
+## 1.1256
+
+### Meaning
+
+M paragraph 10, K paragraph 6.
+
+### Explanation
+
+The Mādhyandina numbering here is 10 and the Kāṇva numbering is 6.
+
+## 1.1257
+
+### Meaning
+
+This person’s appearance is like a cloth dyed deep yellow,
+
+### Explanation
+
+A succession of comparisons now gives an impression of the figure in the eye. The precise shade of the dye is uncertain.
+
+## 1.1258
+
+### Meaning
+
+like pale wool,
+
+### Explanation
+
+The second image is the colour of sheep’s wool.
+
+## 1.1259
+
+### Meaning
+
+like an indragopa beetle,
+
+### Explanation
+
+The small red insect supplies another vivid colour.
+
+## 1.1260
+
+### Meaning
+
+like a flame of fire,
+
+### Explanation
+
+The images now suggest brilliance as well as colour.
+
+## 1.1261
+
+### Meaning
+
+like a white lotus,
+
+### Explanation
+
+The lotus brings back a pale brightness.
+
+## 1.1262
+
+### Meaning
+
+like a single flash of lightning.
+
+### Explanation
+
+The series ends with a sudden light.
+
+## 1.1263
+
+### Meaning
+
+Like a sudden flash of lightning is the splendour of the man
+
+### Explanation
+
+The final comparison carries over to the knower.
+
+## 1.1264
+
+### Meaning
+
+who knows in this way.
+
+### Explanation
+
+The similes close with the promise of splendour.
+
+## 1.1265
+
+### Meaning
+
+M paragraph 11, K paragraph 6.
+
+### Explanation
+
+The Mādhyandina numbering here is 11 and the Kāṇva numbering is 6.
+
+## 1.1266
+
+### Meaning
+
+Now for the instruction.
+
+### Explanation
+
+The text turns from the series of images to a verbal formula.
+
+## 1.1267
+
+### Meaning
+
+“Not this, not this.”
+
+### Explanation
+
+The same refusal is spoken twice after the account of the two forms.
+
+## 1.1268
+
+### Meaning
+
+For there is no other designation higher than this “not this”.
+
+### Explanation
+
+The line is compact. It puts the repeated negation above the descriptions just given.
+
+## 1.1269
+
+### Meaning
+
+And its name is “the truth of truth”.
+
+### Explanation
+
+The name repeats the ending of the teaching to Gārgya.
+
+## 1.1270
+
+### Meaning
+
+The vital powers are truth.
+
+### Explanation
+
+The name is explained first through the vital powers.
+
+## 1.1271
+
+### Meaning
+
+This is their truth.
+
+### Explanation
+
+The second “truth” takes the vital powers as its point of reference.
+
+## 1.1272
+
+### Meaning
+
+Section 4.
+
+### Explanation
+
+Yājñavalkya speaks to Maitreyī about leaving home.
+
+## 1.1273
+
+### Meaning
+
+M and K, paragraph 1.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1274
+
+### Meaning
+
+“Maitreyī,” said Yājñavalkya,
+
+### Explanation
+
+The dialogue begins with his address to her by name.
+
+## 1.1275
+
+### Meaning
+
+“my dear, I am about to leave this place.
+
+### Explanation
+
+He announces his intention to depart before discussing his property.
+
+## 1.1276
+
+### Meaning
+
+Come, let me make a settlement between you and Kātyāyanī.”
+
+### Explanation
+
+The proposal to divide his possessions prompts Maitreyī’s question.
+
+## 1.1277
+
+### Meaning
+
+M and K, paragraph 2.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1278
+
+### Meaning
+
+Maitreyī said,
+
+### Explanation
+
+She tests the value of the inheritance he proposes.
+
+## 1.1279
+
+### Meaning
+
+“If I had this,
+
+### Explanation
+
+The extent of the imagined possession emerges after the address.
+
+## 1.1280
+
+### Meaning
+
+sir,
+
+### Explanation
+
+Maitreyī addresses her husband respectfully.
+
+## 1.1281
+
+### Meaning
+
+this entire earth full of wealth,
+
+### Explanation
+
+She imagines owning far more than the proposed share.
+
+## 1.1282
+
+### Meaning
+
+would that make me immortal?”
+
+### Explanation
+
+The question turns on what wealth can do about death.
+
+## 1.1283
+
+### Meaning
+
+“No,” said Yājñavalkya.
+
+### Explanation
+
+He answers before drawing the distinction between comfort and immortality.
+
+## 1.1284
+
+### Meaning
+
+“As is the life of those who have ample means,
+
+### Explanation
+
+He compares her imagined life with that of people who already possess much.
+
+## 1.1285
+
+### Meaning
+
+so would your life be.
+
+### Explanation
+
+The difference wealth makes falls within the span of a lifetime.
+
+## 1.1286
+
+### Meaning
+
+But wealth offers no hope of immortality.”
+
+### Explanation
+
+The denial concerns the very thing Maitreyī asked for.
+
+## 1.1287
+
+### Meaning
+
+M and K, paragraph 3.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1288
+
+### Meaning
+
+Maitreyī said,
+
+### Explanation
+
+She draws the consequence for her share.
+
+## 1.1289
+
+### Meaning
+
+“What will not make me immortal,
+
+### Explanation
+
+She judges the proposed gift by the test she has set.
+
+## 1.1290
+
+### Meaning
+
+what should I do with that?
+
+### Explanation
+
+The question dismisses the value of the settlement for her purpose.
+
+## 1.1291
+
+### Meaning
+
+What you yourself know, sir,
+
+### Explanation
+
+She asks for his knowledge in place of his property.
+
+## 1.1292
+
+### Meaning
+
+tell me that.”
+
+### Explanation
+
+She wants him to teach her directly.
+
+## 1.1293
+
+### Meaning
+
+M and K, paragraph 4.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1294
+
+### Meaning
+
+Yājñavalkya said,
+
+### Explanation
+
+He welcomes her change of subject.
+
+## 1.1295
+
+### Meaning
+
+“Dear indeed, my dear,
+
+### Explanation
+
+The sense continues into the next line. The middle particle appears in an unusual spelling.
+
+## 1.1296
+
+### Meaning
+
+you have been to us, and you say something dear.
+
+### Explanation
+
+He repeats the word for dear, first of Maitreyī and then of her words.
+
+## 1.1297
+
+### Meaning
+
+Come,
+
+### Explanation
+
+He invites her closer for the teaching.
+
+## 1.1298
+
+### Meaning
+
+sit down.
+
+### Explanation
+
+The invitation makes room for a sustained explanation.
+
+## 1.1299
+
+### Meaning
+
+I shall explain it to you.
+
+### Explanation
+
+He agrees to give the knowledge she requested.
+
+## 1.1300
+
+### Meaning
+
+But as I explain, reflect deeply on what I say.”
+
+### Explanation
+
+Her part is to consider the explanation as she hears it.
+
+## 1.1301
+
+### Meaning
+
+“Please speak, sir.”
+
+### Explanation
+
+Maitreyī invites him to begin.
+
+## 1.1302
+
+### Meaning
+
+K omits “speak”.
+
+### Explanation
+
+The editor marks the verb bravitu as absent from the Kāṇva version.
+
+## 1.1303
+
+### Meaning
+
+M and K, paragraph 5.
+
+### Explanation
+
+The two recensions agree on the paragraph number.
+
+## 1.1304
+
+### Meaning
+
+Yājñavalkya said,
+
+### Explanation
+
+His teaching about what makes a person dear continues at the start of the next reader book.
+
+## 1.1305
+
+### Meaning
+
+Upaniṣad. Bṛhadāraṇyaka Upaniṣad. Bṛhadāraṇyaka Upaniṣad 1, 2, 3, 4 and 5.
+
+### Explanation
+
+The source lists the five reader books here. The dialogue resumes in Book 2.
 
 ## Sources
 

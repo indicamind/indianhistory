@@ -1,9 +1,8 @@
 ---
-title: "Valmiki Ramayana — Aranya Kanda, From Dandaka to Rama’s Search for Sita"
-excerpt: "Rama pledges to defend the sages of Dandaka. Ravana carries Sita to Lanka despite Jatayu’s defence. Deer show the brothers which way she went."
+title: "Valmiki Ramayana — Aranya Kanda, the Book of the Forest"
+excerpt: "Rama defends the sages of Dandaka. When Ravana carries Sita to Lanka, Rama and Lakshmana follow her trail to Pampa. The complete Aranya Kanda in 75 sargas."
 scriptureChapterFor: valmiki-ramayana
 chapter: 3
-publishedThroughVerse: 2101
 tags: [Scriptures, Ramayana, Valmiki, Aranya Kanda]
 textSourceHash: f1bd1a7f1e65bd5b038990aae941f56afbc091d610cb8999a7a00a18ec806dc2
 ---
@@ -30,7 +29,11 @@ As Ravana carries her away, Sita calls to the trees, the river and the birds to 
 
 Jatayu smashes Ravana’s chariot and tears off ten of his arms. New arms spring up in their place. Ravana cuts down the vulture with his sword and takes to the air again. Seeing five vanaras on a mountain, Sita drops her jewels among them in a fold of yellow silk. [1]
 
-In Lanka, Sita puts a blade of grass between herself and Ravana before answering his offer to make her queen. Back in the forest Rama asks tree after tree where she has gone. Deer turn south and point to the sky. Following them, Rama recognizes the flowers he gave Sita. This translation covers Aranya Kanda 3.1.1–3.64.77, entries 3.1–3.2101 in this reader. [1]
+In Lanka, Sita puts a blade of grass between herself and Ravana before answering his offer to make her queen. Back in the forest Rama asks tree after tree where she has gone. Deer turn south and point to the sky. Following them, Rama recognizes the flowers he gave Sita. [1]
+
+Lakshmana stops Rama from destroying the worlds for the crime of one man. The dying Jatayu names the abductor and tells the brothers which way he went. Rama cremates the bird as he would a member of his own family. [1]
+
+Kabandha catches both brothers in his arms. They cut their way free and learn from him where to find an ally. On the western shore of Pampa, Shabari shows them the flowers that have never faded since the day her teachers laid them on the altar. This translation covers Aranya Kanda 3.1.1–3.75.30, entries 3.1–3.2447 in this reader. [1]
 
 ## 3.1
 
@@ -21042,6 +21045,3466 @@ Rama places his own wrath alongside four powers no creature can escape.
 
 The sarga closes with the arrow on the bow and the demand for Sita’s immediate return.
 
+## 3.2102
+
+### Meaning
+
+There was Rama, burning with anguish, worn down by Sita’s abduction, intent on destroying the worlds like the fire that consumes them at the end of time.
+
+### Explanation
+
+The new sarga opens on the moment after Rama’s threat to overturn the world.
+
+## 3.2103
+
+### Meaning
+
+He looked at his strung bow, sighing again and again, ready to burn up the whole universe like Hara at the end of an age.
+
+### Explanation
+
+Hara is Shiva in his role as destroyer of the worlds.
+
+## 3.2104
+
+### Meaning
+
+Lakshmana had never seen Rama in such a fury. His mouth going dry, he joined his palms and spoke.
+
+### Explanation
+
+The sight of his brother’s anger has a physical effect on Lakshmana.
+
+## 3.2105
+
+### Meaning
+
+“You have always been gentle and self-controlled, devoted to the welfare of all beings. Do not abandon your own nature by giving way to anger.
+
+### Explanation
+
+Lakshmana appeals first to the qualities Rama has just called a disadvantage.
+
+## 3.2106
+
+### Meaning
+
+“Beauty belongs to the moon, light to the sun, motion to the wind, patience to the earth. All this is fixed, and so is your matchless fame.
+
+### Explanation
+
+The four comparisons give Rama’s reputation the stability of a law of nature.
+
+## 3.2107
+
+### Meaning
+
+“You ought not to kill whole worlds for the offence of one. I do not yet know whose war chariot lies broken here,
+
+### Explanation
+
+He separates the evidence of a single offence from the question of who committed it.
+
+## 3.2108
+
+### Meaning
+
+weapons, equipment and all, or who broke it or why. This ground is torn by hoofs and wheel rims, spattered with drops of blood.
+
+### Explanation
+
+Lakshmana begins to read the same marks that prompted Rama’s outburst.
+
+## 3.2109
+
+### Meaning
+
+“A terrible battle has been fought on this spot, prince. Yet this is the wreckage of one, not two, best of speakers.
+
+### Explanation
+
+Only one set of wrecked equipment is visible. Rama had imagined two rakshasas fighting over Sita at 3.2066.
+
+## 3.2110
+
+### Meaning
+
+“I can see no trace of a large force having passed this way. You should not destroy the worlds on account of one man.
+
+### Explanation
+
+He uses the absence of army tracks to narrow the circle of responsibility.
+
+## 3.2111
+
+### Meaning
+
+“Kings who deal out punishment in due measure are gentle and at peace. You have always been the refuge of all beings, their last resort.
+
+### Explanation
+
+The duty of protection sets a limit to royal punishment.
+
+## 3.2112
+
+### Meaning
+
+“Who could approve of the loss of your wife, Raghava? The rivers, oceans, mountains, gods, gandharvas and danavas
+
+### Explanation
+
+Lakshmana names the very powers threatened by Rama’s anger.
+
+## 3.2113
+
+### Meaning
+
+could no more do you harm than good men could harm someone consecrated for a sacrifice. King, seek out the one who carried Sita away.
+
+### Explanation
+
+The protection accorded an initiated sacrificer is the measure of the regard he expects others to show Rama.
+
+## 3.2114
+
+### Meaning
+
+“Take your bow in hand and let me be your companion. With the great sages to help us, we shall search the sea, the mountains and the forests,
+
+### Explanation
+
+He offers to be the second man in an expedition that may range far beyond Dandaka.
+
+## 3.2115
+
+### Meaning
+
+the many terrible caves and all kinds of lotus pools. We shall search even the worlds of the gods and gandharvas with single-minded care,
+
+### Explanation
+
+The proposed search reaches beyond the human world.
+
+## 3.2116
+
+### Meaning
+
+until we find the man who stole your wife. If the lords of the gods will not return her at a peaceful request, then, king of Kosala, you can do what the time demands.
+
+### Explanation
+
+Lakshmana puts a search and a peaceful appeal before any resort to force.
+
+## 3.2117
+
+### Meaning
+
+“If good conduct, persuasion, courtesy and sound policy fail to win Sita back for you, king, then bring them down with floods of gold-feathered arrows like mighty Indra’s thunderbolt.”
+
+### Explanation
+
+The same arrows Rama has ready now are to be held for use only if these other means fail.
+
+## 3.2118
+
+### Meaning
+
+Rama was consumed by grief, lamenting like one without a friend, overwhelmed with bewilderment, exhausted and scarcely aware of himself.
+
+### Explanation
+
+The description returns to the distraught man whom Lakshmana must bring to his senses.
+
+## 3.2119
+
+### Meaning
+
+Lakshmana, Sumitra’s son, consoled him. After a little while he pressed Rama’s feet and spoke to rouse him.
+
+### Explanation
+
+The younger brother’s gesture of reverence accompanies his effort to reason with his elder.
+
+## 3.2120
+
+### Meaning
+
+“Rama, King Dasharatha won you by great austerity and a great undertaking, as the immortals won the nectar of immortality.
+
+### Explanation
+
+His father’s efforts to obtain a son are compared to the gods’ labour for amrita.
+
+## 3.2121
+
+### Meaning
+
+“Bound to you by your virtues, the king, lord of the earth, passed into the company of the gods when parted from you, as we heard from Bharata.
+
+### Explanation
+
+Bharata had brought the news of Dasharatha’s death to the brothers in exile.
+
+## 3.2122
+
+### Meaning
+
+“Kakutstha, if you cannot bear the sorrow that has befallen you, what other man, an ordinary man of little strength, could bear it?
+
+### Explanation
+
+Rama’s unusual strength gives him a responsibility to show others how to bear loss.
+
+## 3.2123
+
+### Meaning
+
+“Take heart, best of men! What living creature escapes calamities? They touch us like fire, king, and pass away in a moment.
+
+### Explanation
+
+The force of the contact and its brevity are both part of the consolation.
+
+## 3.2124
+
+### Meaning
+
+“If you in your sorrow burn up the worlds with your power, tiger among men, where will suffering creatures go for relief?
+
+### Explanation
+
+The one to whom the afflicted would turn is now threatening them.
+
+## 3.2125
+
+### Meaning
+
+“This is the very nature of the world. Yayati, Nahusha’s son, came to share Shakra’s heaven and still misfortune touched him.
+
+### Explanation
+
+Even a king who has attained heaven remains open to a reversal of fortune.
+
+## 3.2126
+
+### Meaning
+
+“The great sage Vasishtha, our father’s priest, had a hundred sons born in a single day. Just as swiftly he lost them all to slaughter.
+
+### Explanation
+
+The gain and the loss are matched in number and suddenness.
+
+## 3.2127
+
+### Meaning
+
+“Even the earth, mother of the universe, honoured by all the worlds, is seen to tremble, lord of Kosala.
+
+### Explanation
+
+The earth usually supplies the image of stability. Here even she can shake.
+
+## 3.2128
+
+### Meaning
+
+“The mighty sun and moon, the two eyes of the worlds, upholders of the order on which everything rests, both suffer eclipse.
+
+### Explanation
+
+The two lights of the world are subject to obscuration in their turn.
+
+## 3.2129
+
+### Meaning
+
+“Best of men, no embodied beings, even the very greatest beings or the gods, escape fate.
+
+### Explanation
+
+The examples lead to a rule that includes divine and human life alike.
+
+## 3.2130
+
+### Meaning
+
+“We hear of good and bad turns even among the gods, Shakra and the rest. Tiger among men, do not let yourself be shaken.
+
+### Explanation
+
+The pair *naya* and *anaya* names the favourable and unfavourable courses of events.
+
+## 3.2131
+
+### Meaning
+
+“Raghava, even if Vaidehi has been abducted or lost altogether, a hero like you should not grieve as an ordinary man would.
+
+### Explanation
+
+Lakshmana presses the distinction between Rama’s station and that of other men.
+
+## 3.2132
+
+### Meaning
+
+“Men like you who see the whole picture do not grieve for ever, Rama. Even in the worst straits they show no despair.
+
+### Explanation
+
+His concern is that the continuing grief has taken the place of action.
+
+## 3.2133
+
+### Meaning
+
+“Use your understanding, best of men. Think things through as they are. Those of great insight apply their judgment to tell good from ill.
+
+### Explanation
+
+He asks Rama to exercise the judgment for which he is already known.
+
+## 3.2134
+
+### Meaning
+
+“The merits and faults of an undertaking may be hidden, its outcome uncertain. Yet it cannot yield the fruit we want unless we act.
+
+### Explanation
+
+The uncertainty of the result gives no reason to dispense with the attempt.
+
+## 3.2135
+
+### Meaning
+
+“Hero, you yourself told me this many times before. Who could teach you, even Brihaspati himself?
+
+### Explanation
+
+The advice is Rama’s own, offered back to him by his pupil. Brihaspati is the teacher of the gods.
+
+## 3.2136
+
+### Meaning
+
+“Wise brother, even the gods can hardly follow your reasoning. I am waking the knowledge in you that grief has put to sleep.
+
+### Explanation
+
+Lakshmana presents his counsel as a reminder of what Rama already knows.
+
+## 3.2137
+
+### Meaning
+
+“Best of the Ikshvakus, consider what is divine, what is human and what your own strength can do. Apply yourself to killing your enemies.
+
+### Explanation
+
+The objects of judgment include circumstances outside his control and his own capacity to act.
+
+## 3.2138
+
+### Meaning
+
+“Best of men, what would you gain by destroying everything? Find out who that wicked enemy is and root him out, him alone.”
+
+### Explanation
+
+The single object of punishment brings Lakshmana back to the principle with which he began at 3.2107.
+
+## 3.2139
+
+### Meaning
+
+Raghava, the elder brother, knew how to grasp the heart of a matter. The instant Lakshmana spoke he accepted the great truth in those well-chosen words.
+
+### Explanation
+
+The repetition of *sāra* links sound advice with the ability to recognize its substance.
+
+## 3.2140
+
+### Meaning
+
+Mighty-armed Rama checked his mounting anger and leaned on his ornate bow. He asked Lakshmana,
+
+### Explanation
+
+The bow he had prepared to shoot now serves as a support.
+
+## 3.2141
+
+### Meaning
+
+“What shall we do, my boy? Where shall we go, Lakshmana? Think how I might find Sita here.”
+
+### Explanation
+
+He asks the brother who restrained him to propose their next move.
+
+## 3.2142
+
+### Meaning
+
+Lakshmana answered Rama in his anguish, “Begin the search here in Janasthana itself.
+
+### Explanation
+
+The wreckage has given them a reason to look more closely at this particular place.
+
+## 3.2143
+
+### Meaning
+
+“There are many rakshasas here amid all sorts of trees and creepers. There are mountain strongholds, ravines and caverns,
+
+### Explanation
+
+The terrain offers many ways of staying out of sight.
+
+## 3.2144
+
+### Meaning
+
+terrible caves of every kind alive with herds of wild beasts, dwellings of kinnaras and homes of gandharvas.
+
+### Explanation
+
+The search must include the places where other beings live.
+
+## 3.2145
+
+### Meaning
+
+“Come with me and search them thoroughly. Best of men, great souls like you, endowed with understanding,
+
+### Explanation
+
+He gives Rama a task and reminds him of the qualities needed to carry it out.
+
+## 3.2146
+
+### Meaning
+
+are no more shaken by adversity than mountains by the blasts of the wind.” At these words Rama ranged through the whole forest with Lakshmana.
+
+### Explanation
+
+The mountains he had threatened to crush become his example of steadiness.
+
+## 3.2147
+
+### Meaning
+
+Still angry, Rama fitted a terrible razor-headed arrow to his bow. Then he caught sight of a noble bird, the foremost of birds, huge as a mountain peak.
+
+### Explanation
+
+His anger now finds a single target. He has yet to recognize the figure in front of him.
+
+## 3.2148
+
+### Meaning
+
+It was Jatayu, fallen on the ground, soaked in blood. At the sight of that mountain of a bird Rama said to Lakshmana,
+
+### Explanation
+
+The narrator names Jatayu before Rama has made sense of the sight.
+
+## 3.2149
+
+### Meaning
+
+“This creature has eaten Sita of Videha. There is no doubt of it. Clearly a rakshasa is roaming the forest in vulture form.
+
+### Explanation
+
+The deception of the deer has made another animal shape suspect.
+
+## 3.2150
+
+### Meaning
+
+“He has eaten wide-eyed Sita and rests here at his ease. I shall kill him with terrible straight-flying arrows with blazing tips.”
+
+### Explanation
+
+Rama mistakes the stillness of a mortally wounded bird for the ease of a creature after a meal.
+
+## 3.2151
+
+### Meaning
+
+With that, the razor-headed shaft set on his bow, Rama rushed furiously at the vulture as if to shake the earth to its ocean bounds.
+
+### Explanation
+
+He closes the distance with his weapon ready.
+
+## 3.2152
+
+### Meaning
+
+Vomiting frothy blood, the bird addressed Rama, Dasharatha’s son, in the most pitiful voice,
+
+### Explanation
+
+The repetition of *dīna* conveys how little strength is left in the voice.
+
+## 3.2153
+
+### Meaning
+
+“Long life to you! That lady you seek through the great forest like a healing herb, and my own life, Ravana has taken both.
+
+### Explanation
+
+In one sentence Jatayu names the abductor and explains his own condition.
+
+## 3.2154
+
+### Meaning
+
+“Raghava, the lady was alone without you or Lakshmana when I saw mighty Ravana carrying her away.
+
+### Explanation
+
+Jatayu speaks as an eyewitness to the abduction.
+
+## 3.2155
+
+### Meaning
+
+“I went to Sita’s aid. I smashed Ravana’s chariot in battle and brought him down here to the ground.
+
+### Explanation
+
+The wreckage came from an attempt to save Sita.
+
+## 3.2156
+
+### Meaning
+
+“This is his broken bow. This is his shield against arrows. Here, Rama, is his war chariot, wrecked in the fight.
+
+### Explanation
+
+He identifies in turn the objects Rama asked about at 3.2067–72.
+
+## 3.2157
+
+### Meaning
+
+“There lies his charioteer, struck down by my wing. When I was exhausted, Ravana cut off both my wings with his sword,
+
+### Explanation
+
+Jatayu credits his wing with killing the driver. The account of the fight at 3.1644 describes a blow with his beak.
+
+## 3.2158
+
+### Meaning
+
+took Sita of Videha and sprang into the sky. You should not kill me. The rakshasa has already dealt me my deathblow.”
+
+### Explanation
+
+The bird must still ask Rama to spare what remains of his life.
+
+## 3.2159
+
+### Meaning
+
+When Rama understood the welcome news the bird had brought him of Sita, he cast aside his great bow and embraced the vulture king.
+
+### Explanation
+
+For the first time since the brothers returned to the hut, someone can tell them what happened to Sita.
+
+## 3.2160
+
+### Meaning
+
+Helpless, he fell to the ground and wept with Lakshmana. Resolute as he was, Rama suffered a grief now doubled.
+
+### Explanation
+
+The loss of Sita is joined by the impending loss of their father’s friend.
+
+## 3.2161
+
+### Meaning
+
+Seeing him alone in desperate straits, gasping again and again with only one way left to go, grief-stricken Rama told Sumitra’s son,
+
+### Explanation
+
+The compressed *eka ayane* suggests a plight with only one possible end.
+
+## 3.2162
+
+### Meaning
+
+“Kingdom lost, a life in the forest, Sita gone, the bird dying! My ill fortune is such that it could burn up fire itself.
+
+### Explanation
+
+Rama gives the force of his misfortune a power beyond that of the element it resembles.
+
+## 3.2163
+
+### Meaning
+
+“If I set out today to cross the great ocean at the full, surely even that lord of rivers would dry up through my ill luck.
+
+### Explanation
+
+After imagining fire consumed, he pictures the ocean drained of water.
+
+## 3.2164
+
+### Meaning
+
+“No one in this whole world of moving and still things has worse luck than I. What a great net of calamity I have fallen into!
+
+### Explanation
+
+The image of a net makes his different misfortunes parts of a single trap.
+
+## 3.2165
+
+### Meaning
+
+“Here lies the old vulture king, my father’s friend, struck down on the ground because my fortune turned against me.”
+
+### Explanation
+
+Rama counts the injury to Jatayu as a consequence of his own misfortune.
+
+## 3.2166
+
+### Meaning
+
+Again and again Raghava spoke this way. He and Lakshmana stroked Jatayu with the tenderness they would show a father.
+
+### Explanation
+
+Their touch expresses the family connection to Dasharatha’s old friend.
+
+## 3.2167
+
+### Meaning
+
+Rama clasped the vulture king, wings hacked off, drenched in blood. “Where is Maithili, as dear to me as life?” he cried, and fell to the ground.
+
+### Explanation
+
+Jatayu has told him who took Sita. He still needs to know where she has gone.
+
+## 3.2168
+
+### Meaning
+
+Rama looked at the vulture whom that fierce creature had struck to the ground and spoke to Sumitra’s son, a man rich in friends.
+
+### Explanation
+
+The echo of *mitra*, friend, in Lakshmana’s name suits a scene about a friend’s sacrifice.
+
+## 3.2169
+
+### Meaning
+
+“This bird was fighting for my interests. Struck down in battle by a rakshasa, he is giving up his life for me.
+
+### Explanation
+
+Rama names himself twice as the person for whose sake the bird fought.
+
+## 3.2170
+
+### Meaning
+
+“Lakshmana, the life left in this body is utterly spent. He has lost his voice and looks up in distress.
+
+### Explanation
+
+Rama watches for signs that Jatayu might still be able to speak.
+
+## 3.2171
+
+### Meaning
+
+“Jatayu, if you can speak once more, tell me about Sita. Blessings on you! Tell me too how you came by your deathblow.
+
+### Explanation
+
+Rama’s request concerns the fate of both the captive and her defender.
+
+## 3.2172
+
+### Meaning
+
+“Why did Ravana carry off that noble lady? What offence have I committed against him that led him to take my beloved?
+
+### Explanation
+
+Rama seeks a motive in his own previous dealings with the rakshasas.
+
+## 3.2173
+
+### Meaning
+
+“How did that lovely moonlike face look? Best of birds, what did Sita say at the time?
+
+### Explanation
+
+After asking about the abductor he wants the smallest personal detail about Sita.
+
+## 3.2174
+
+### Meaning
+
+“How strong is the rakshasa? What does he look like? What does he do? Where is his home? Tell me, father, I beg you.”
+
+### Explanation
+
+The intimate address *tāta* continues the filial tenderness of 3.2166.
+
+## 3.2175
+
+### Meaning
+
+The righteous bird looked up at Rama lamenting like a man without a friend and answered in a faltering voice,
+
+### Explanation
+
+Jatayu can still respond despite Rama’s fear that he has lost his voice.
+
+## 3.2176
+
+### Meaning
+
+“Wicked Ravana, lord of the rakshasas, carried her away. He used a mighty enchantment full of wind and storm.
+
+### Explanation
+
+The weather is part of the magic Jatayu attributes to Ravana.
+
+## 3.2177
+
+### Meaning
+
+“My child, when I was exhausted the night-roamer cut off my wings, took Sita of Videha and went south.
+
+### Explanation
+
+The bird confirms the direction indicated by the deer at 3.2042.
+
+## 3.2178
+
+### Meaning
+
+“My breath is failing. My sight reels, Raghava. I see trees of gold with crowns of vetiver grass.
+
+### Explanation
+
+The dying bird sees the golden trees Sita said Ravana must be seeing at 3.1735.
+
+## 3.2179
+
+### Meaning
+
+“The moment in which Ravana is taking Sita away is one in which lost wealth soon returns to its owner.
+
+### Explanation
+
+Even as his own sight fails, Jatayu draws hope for Rama from the timing of the abduction.
+
+## 3.2180
+
+### Meaning
+
+“That moment is called Vinda, Kakutstha, and he did not realize it. By stealing your beloved Janaki, the rakshasa king Ravana has swallowed the hook like a fish. He will soon perish.
+
+### Explanation
+
+Vinda recalls the verb for finding. The fish taking the hook repeats Jatayu’s warning to Ravana at 3.1653.
+
+## 3.2181
+
+### Meaning
+
+“Do not torment yourself over Janaka’s daughter. You will kill him in the thick of battle and soon be happy with Vaidehi again.”
+
+### Explanation
+
+The last assurance concerns a reunion as well as a victory.
+
+## 3.2182
+
+### Meaning
+
+As the dying vulture answered Rama, still clear of mind, blood mixed with flesh flowed from his mouth.
+
+### Explanation
+
+The failure of his body is set beside the clarity of his speech.
+
+## 3.2183
+
+### Meaning
+
+“Vishravas’s own son, and Vaishravana’s brother.” With those words the lord of birds let go of his precious life.
+
+### Explanation
+
+Ravana’s parentage is the last part of Rama’s questions Jatayu can answer.
+
+## 3.2184
+
+### Meaning
+
+“Tell me! Tell me!” Rama pleaded with joined palms. The vulture’s life breaths left his body and went up into the sky.
+
+### Explanation
+
+The repeated plea receives no further answer.
+
+## 3.2185
+
+### Meaning
+
+His head dropped to the ground, his feet stretched out, and his whole body jerked and fell flat on the earth.
+
+### Explanation
+
+The last movements of the body follow the departure of the life breaths.
+
+## 3.2186
+
+### Meaning
+
+Rama looked at the dead vulture, copper-eyed and huge as a mountain. Miserable under the weight of so many sorrows, he told Sumitra’s son,
+
+### Explanation
+
+The shape that had seemed so threatening when Rama first saw it now lies still.
+
+## 3.2187
+
+### Meaning
+
+“For many years this bird lived happily here in the Dandaka forest, the haunt of rakshasas. Here he lies torn apart.
+
+### Explanation
+
+The years Jatayu had survived among rakshasas make his death in this one encounter especially bitter.
+
+## 3.2188
+
+### Meaning
+
+“He lived for many years and came of age long ago. Today this very bird lies slain. It is hard indeed to escape the appointed hour.
+
+### Explanation
+
+Time has at last caught up with the long-lived bird.
+
+## 3.2189
+
+### Meaning
+
+“See, Lakshmana, what a service this vulture did me! He came to Sita’s aid and Ravana, the stronger of the two, killed him.
+
+### Explanation
+
+Jatayu took on a more powerful opponent for Sita’s sake.
+
+## 3.2190
+
+### Meaning
+
+“This lord of birds gave up the vast kingdom of the vultures that came to him from his father and grandfather. He gave his life for me.
+
+### Explanation
+
+Rama counts the loss of a royal inheritance among Jatayu’s sacrifices.
+
+## 3.2191
+
+### Meaning
+
+“Son of Sumitra, everywhere, even among those born as animals, you find good souls who follow dharma, brave defenders of those who seek refuge.
+
+### Explanation
+
+Jatayu has fulfilled a duty Rama himself owes to those who seek his protection.
+
+## 3.2192
+
+### Meaning
+
+“Dear conqueror of enemies, even the sorrow of losing Sita to her abductor has not struck me as hard as this vulture’s death on my account.
+
+### Explanation
+
+Rama singles out his own part in the loss.
+
+## 3.2193
+
+### Meaning
+
+“I owe this lord of birds the same reverence and respect I owe glorious King Dasharatha, my father of great renown.
+
+### Explanation
+
+The comparison with a father determines the rites Rama will perform. The awkward *mayā yaśāḥ* appears to stand for *mahāyaśāḥ*, ‘of great fame’.
+
+## 3.2194
+
+### Meaning
+
+“Son of Sumitra, bring wood. I will kindle fire by friction. I mean to cremate the king of vultures who met his death for my sake.
+
+### Explanation
+
+The brothers divide the work of preparing the funeral pyre.
+
+## 3.2195
+
+### Meaning
+
+“I shall lay the lord of the world of birds on the pyre. I shall burn his body, son of Sumitra, for the savage rakshasa has slain him.
+
+### Explanation
+
+Rama takes personal charge of the funeral.
+
+## 3.2196
+
+### Meaning
+
+“May you reach the goal of those who offer sacrifices faithfully, of one who has set up the sacred fire, of warriors who never turn back and of those who give away land.
+
+### Explanation
+
+Rama addresses the dead bird and names the people whose merit he wishes Jatayu to share.
+
+## 3.2197
+
+### Meaning
+
+“Mighty king of vultures, you have my leave. Go to the worlds beyond which there are none higher. Go, with your rites performed by me.”
+
+### Explanation
+
+Rama gives Jatayu leave to depart for the highest worlds.
+
+## 3.2198
+
+### Meaning
+
+With these words righteous Rama laid the lord of birds on the blazing pyre and sorrowfully burned him as he would his own kinsman.
+
+### Explanation
+
+The comparison recalls Rama’s words about Dasharatha.
+
+## 3.2199
+
+### Meaning
+
+Then valiant Rama went into the forest with Sumitra’s son. He killed large, heavy-bodied deer and spread an offering for the bird.
+
+### Explanation
+
+The animals called *rohin* provide the meat offered at the funeral. *Dvija*, ‘twice-born’, here means a bird, born first in an egg and then from it.
+
+## 3.2200
+
+### Meaning
+
+Rama of great renown cut out the venison, divided it into portions and gave it to the bird on a lovely patch of green turf.
+
+### Explanation
+
+The offering takes the form of separate pieces laid out on grass.
+
+## 3.2201
+
+### Meaning
+
+Rama at once recited the ancestral prayer for the journey to heaven that the twice-born say over a dead man.
+
+### Explanation
+
+Rama uses the same prayer for Jatayu as priests use at a human funeral.
+
+## 3.2202
+
+### Meaning
+
+The two princes then went to the river Godavari and offered water to the king of vultures.
+
+### Explanation
+
+Both sons of Dasharatha participate in the offering.
+
+## 3.2203
+
+### Meaning
+
+The two Raghavas bathed in the river and there offered water to the vulture king as the sacred texts prescribe.
+
+### Explanation
+
+The repeated account adds the ritual bath. The shortened *gṛdhāya* is understood from the following *gṛdhra-rājāya*.
+
+## 3.2204
+
+### Meaning
+
+The vulture king had done a glorious deed of surpassing difficulty and fallen in battle. With his last rites performed by one the equal of a great sage, he reached the blessed and auspicious state that was his due.
+
+### Explanation
+
+The verse links the merit of Jatayu’s deed with the worth of the man who performed his funeral.
+
+## 3.2205
+
+### Meaning
+
+After offering water and fixing their thoughts firmly on that finest of birds, the brothers turned their minds to finding Sita and entered the forest like Vishnu and Vasava, the two lords of the gods.
+
+### Explanation
+
+Remembrance of Jatayu gives way to the search he helped direct. Vasava is Indra.
+
+## 3.2206
+
+### Meaning
+
+After offering him water in this way, the two Raghavas set out. They went west, looking for Sita in the forest.
+
+### Explanation
+
+The route begins westward before the brothers turn south.
+
+## 3.2207
+
+### Meaning
+
+Turning south, the two descendants of Ikshvaku took an untrodden path, carrying arrows, bows and swords.
+
+### Explanation
+
+The brothers are armed as they leave familiar ground.
+
+## 3.2208
+
+### Meaning
+
+It wound through a forbidding wilderness, enclosed by thickets, great numbers of trees and winding creepers, blocked on every side and hard to cross.
+
+### Explanation
+
+The description of the tangled growth continues into the account of the crossing.
+
+## 3.2209
+
+### Meaning
+
+The two mighty brothers pressed swiftly through it and headed south, passing beyond that fearsome expanse of forest.
+
+### Explanation
+
+The repeated verbs of crossing stress how fast the brothers cover the ground.
+
+## 3.2210
+
+### Meaning
+
+Three kroshas beyond Janasthana the two powerful Raghavas entered the dense Krauncha forest.
+
+### Explanation
+
+The distance to the new forest is measured from Janasthana.
+
+## 3.2211
+
+### Meaning
+
+It looked like a bank of clouds of many kinds. With lovely flowers of every colour and flocks of birds and herds of animals, it seemed full of joy on every side.
+
+### Explanation
+
+The forest looks dark from a distance and bright with life within.
+
+## 3.2212
+
+### Meaning
+
+Grieving over Sita’s abduction and longing for a glimpse of Vaidehi, the two searched that forest, stopping here and there.
+
+### Explanation
+
+They repeatedly interrupt their rapid march to look for Sita.
+
+## 3.2213
+
+### Meaning
+
+The brothers then travelled three kroshas to the east. Beyond the Krauncha forest, on the way to Matanga’s hermitage,
+
+### Explanation
+
+The reference to Matanga locates the stretch of forest they are about to cross.
+
+## 3.2214
+
+### Meaning
+
+they looked over that dreadful wood, full of fearsome beasts and birds, thick with trees of every kind, its growth dense throughout.
+
+### Explanation
+
+The description prepares for what the brothers see in the mountain in the next verse.
+
+## 3.2215
+
+### Meaning
+
+There in the mountain Dasharatha’s sons saw a cave as deep as the underworld, forever shrouded in darkness.
+
+### Explanation
+
+The doubled description of seeing makes the cave stand out from the forest. The unusual *Ḍaśaratha* refers to Dasharatha.
+
+## 3.2216
+
+### Meaning
+
+As the two tigers among men approached, close to the cave they caught sight of an enormous rakshasi with a misshapen face.
+
+### Explanation
+
+The creature appears just outside the cave.
+
+## 3.2217
+
+### Meaning
+
+A terror to the fainthearted, she was repulsive and savage to look at, with a hanging belly, sharp fangs, a gaping mouth and rough skin.
+
+### Explanation
+
+The description moves from the fear she inspires to her physical features.
+
+## 3.2218
+
+### Meaning
+
+There the brothers Rama and Lakshmana saw her, monstrous in shape, hair hanging loose, devouring fearsome beasts.
+
+### Explanation
+
+Animals that others would dread are her food.
+
+## 3.2219
+
+### Meaning
+
+She came up to the two heroes, said, “Come, let us make love!” and seized Lakshmana, who was walking ahead of his brother.
+
+### Explanation
+
+Lakshmana’s position at the front brings him within her grasp.
+
+## 3.2220
+
+### Meaning
+
+Clasping Sumitra’s son to her, she told him, “My name is Ayomukhi. What luck for you! I love you.
+
+### Explanation
+
+Her name means ‘iron-faced’. She assumes he will welcome her embrace.
+
+## 3.2221
+
+### Meaning
+
+“My lord, my hero, all this long life you will enjoy yourself with me in the fastnesses of the mountains and on the sandbanks of rivers.”
+
+### Explanation
+
+Ayomukhi imagines a lifetime together in the wild.
+
+## 3.2222
+
+### Meaning
+
+At these words Lakshmana, the slayer of enemies, drew his sword in anger and cut off her ears, nose and breasts.
+
+### Explanation
+
+The mutilation goes further than the punishment Lakshmana inflicted on Shurpanakha.
+
+## 3.2223
+
+### Meaning
+
+With ears and nose cut off, the terrible-looking rakshasi gave a shrill scream and ran back the way she had come.
+
+### Explanation
+
+The account of her flight repeats two of her injuries.
+
+## 3.2224
+
+### Meaning
+
+When she had gone, the brothers Rama and Lakshmana, destroyers of enemies and their allies, strode on vigorously and reached dense forest.
+
+### Explanation
+
+The brothers set off again without pursuing Ayomukhi.
+
+## 3.2225
+
+### Meaning
+
+Radiant Lakshmana, brave, upright and pure, joined his palms and addressed his brother, whose splendour blazed.
+
+### Explanation
+
+Lakshmana speaks respectfully before warning his elder brother.
+
+## 3.2226
+
+### Meaning
+
+“My arm is twitching hard. I feel uneasy and almost all the signs I see are bad.
+
+### Explanation
+
+Lakshmana reads the movement of his own body as an omen.
+
+## 3.2227
+
+### Meaning
+
+“So be ready, my lord. Take my advice for your own good. The signs I see foretell an immediate alarm.
+
+### Explanation
+
+The warning concerns a danger close at hand.
+
+## 3.2228
+
+### Meaning
+
+“This bird called a vanjulaka, with its dreadful cry, seems to be proclaiming our victory in battle.”
+
+### Explanation
+
+The call suggests both the coming fight and its outcome.
+
+## 3.2229
+
+### Meaning
+
+As the two searched that whole forest with all their strength, a mighty noise arose that seemed to shatter the forest itself.
+
+### Explanation
+
+The danger announces itself by sound before they see its source.
+
+## 3.2230
+
+### Meaning
+
+It was as though the wind had seized the entire thicket in its coils. The sound of that forest seemed to fill the sky.
+
+### Explanation
+
+The poet calls the wind Matarishvan and imagines it wrapping itself about the trees.
+
+## 3.2231
+
+### Meaning
+
+Sword in hand, Rama looked for the source of the noise with his younger brother and saw a rakshasa of enormous size and immense chest.
+
+### Explanation
+
+The sound leads Rama directly to the creature.
+
+## 3.2232
+
+### Meaning
+
+The two came upon the rakshasa standing directly before them, a huge trunk without head or neck, its mouth in its belly.
+
+### Explanation
+
+The word *kabandha*, a headless trunk, will also be the creature’s name.
+
+## 3.2233
+
+### Meaning
+
+Bristling with stiff, sharp hairs, he towered like a great mountain. He was fierce, dark as a rain cloud, and his voice was thunder.
+
+### Explanation
+
+The text gives two readings for the hair, one suggesting stiff bristles, the other a dense covering. Both compare his height to a mountain.
+
+## 3.2234
+
+### Meaning
+
+Bright as a flame, shining on his forehead, fringed with great lashes, tawny, broad and long,
+
+### Explanation
+
+These details all describe the single eye whose strange position is revealed next.
+
+## 3.2235
+
+### Meaning
+
+a single terrible eye on his chest took in everything at a glance. They saw him licking his huge mouth, armed with enormous fangs.
+
+### Explanation
+
+His forehead and eye are at chest level on the headless body.
+
+## 3.2236
+
+### Meaning
+
+He was eating great, fearsome bears, lions, deer and elephants, stretching out two dreadful arms, each a yojana long.
+
+### Explanation
+
+Even elephants are within the range of those arms.
+
+## 3.2237
+
+### Meaning
+
+With both hands he seized bears of every sort, flocks of birds and beasts, pulling in and tossing aside many leaders of herds.
+
+### Explanation
+
+He sorts through his prey with his hands.
+
+## 3.2238
+
+### Meaning
+
+He stood blocking the path the two brothers had taken. When they had covered about a krosha, they saw him there,
+
+### Explanation
+
+The account returns to the brothers’ approach after describing the creature’s way of feeding.
+
+## 3.2239
+
+### Meaning
+
+huge, savage, terrifying Kabandha, encircled by his arms, a mere trunk in shape, a dreadful sight.
+
+### Explanation
+
+The name and the word for the shape of his body occur side by side.
+
+## 3.2240
+
+### Meaning
+
+The great-armed creature reached far out with those enormous arms, seized the Raghavas together and squeezed them hard.
+
+### Explanation
+
+His reach lets him take both brothers at once.
+
+## 3.2241
+
+### Meaning
+
+The two powerful brothers, swords at their sides and stout bows in hand, fierce in their splendour and mighty of arm, were dragged along helplessly.
+
+### Explanation
+
+The list of their weapons and strengths ends with their inability to move freely.
+
+## 3.2242
+
+### Meaning
+
+Brave Raghava kept his nerve and felt no distress. But Lakshmana, young and with no one to turn to, was deeply shaken.
+
+### Explanation
+
+Rama’s composure at the first shock contrasts with his younger brother’s fear.
+
+## 3.2243
+
+### Meaning
+
+In despair Raghava’s younger brother said to him, “Look at me, hero, helpless in the power of a rakshasa!
+
+### Explanation
+
+Lakshmana voices what it means to be in the creature’s grip.
+
+## 3.2244
+
+### Meaning
+
+“Buy your freedom with me alone, Raghava. Give me as an offering to this being and escape at your ease.
+
+### Explanation
+
+Lakshmana offers himself as the price of Rama’s release. The sense of the irregular final imperative is ‘flee’.
+
+## 3.2245
+
+### Meaning
+
+“I believe you will find Vaidehi before long. And when you win back the land of your fathers and grandfathers, Kakutstha,
+
+### Explanation
+
+Lakshmana looks beyond Sita’s recovery to Rama’s return to his kingdom.
+
+## 3.2246
+
+### Meaning
+
+“and rule there, Rama, remember me always.” At these words from Lakshmana, Rama told Sumitra’s son,
+
+### Explanation
+
+Lakshmana asks for a place in his brother’s memory after his death.
+
+## 3.2247
+
+### Meaning
+
+“Have no needless fear, hero! A man like you does not despair.” Just then the cruel creature addressed the brothers Rama and Lakshmana.
+
+### Explanation
+
+The words of encouragement are cut short by their captor.
+
+## 3.2248
+
+### Meaning
+
+Long-armed Kabandha, foremost of the Danavas, said to them, “Who are you two, with shoulders like bulls, carrying great swords and bows?
+
+### Explanation
+
+The captor’s name and Danava lineage are now explicit.
+
+## 3.2249
+
+### Meaning
+
+“Fate has brought you into this terrible country and into my sight. Tell me your business here. Why have you come?
+
+### Explanation
+
+Kabandha regards their arrival as a gift of fate.
+
+## 3.2250
+
+### Meaning
+
+“You have entered the place where I stand tormented by hunger. Equipped with arrows, bows and swords like two bulls with sharp horns,
+
+### Explanation
+
+Kabandha compares the brothers’ weapons to the horns of the animals he catches.
+
+## 3.2251
+
+### Meaning
+
+“you have hurried straight to me. You will be lucky to get away alive.” When Rama heard those words of wicked Kabandha,
+
+### Explanation
+
+The threat brings home the danger even to Rama.
+
+## 3.2252
+
+### Meaning
+
+his mouth went dry. He said to Lakshmana, “Man of proven valour, we have passed from one hardship to something still worse.
+
+### Explanation
+
+Rama had just warned Lakshmana against despair. Now his own voice betrays his fear.
+
+## 3.2253
+
+### Meaning
+
+“Before we could find my beloved, disaster came to end our lives. What tremendous power Time has over all creatures, Lakshmana!
+
+### Explanation
+
+The personified power of Time threatens to end their search.
+
+## 3.2254
+
+### Meaning
+
+“Tiger among men, see how troubles have bewildered us both! No creature is too heavy a burden for fate to bear, Lakshmana.
+
+### Explanation
+
+The image of a burden conveys the ease with which fate handles the strongest men.
+
+## 3.2255
+
+### Meaning
+
+“Even brave and strong men trained in arms on the battlefield give way like dams of sand when Time assails them.”
+
+### Explanation
+
+The comparison leaves the force that sweeps away the sand to the imagination.
+
+## 3.2256
+
+### Meaning
+
+As he spoke, glorious, formidable Dasharatha’s son, firm in truth and valour, looked at Sumitra’s son of fierce courage and steadied his own mind by an effort of will.
+
+### Explanation
+
+The sight of the brother he had just encouraged helps Rama recover his resolve.
+
+## 3.2257
+
+### Meaning
+
+Seeing the brothers Rama and Lakshmana standing there caught in the nooses of his arms, Kabandha said,
+
+### Explanation
+
+The arms that encircled the brothers now serve as snares.
+
+## 3.2258
+
+### Meaning
+
+“Why stand there, bulls among warriors, when you see me starving? Have you lost your senses? Fate has sent you for my meal!”
+
+### Explanation
+
+Kabandha takes their stillness for bewilderment.
+
+## 3.2259
+
+### Meaning
+
+Hearing this, Lakshmana, in distress but resolved to act, gave timely, useful advice.
+
+### Explanation
+
+The decision to fight follows Lakshmana’s earlier offer to sacrifice himself.
+
+## 3.2260
+
+### Meaning
+
+“Quick, before this vile rakshasa takes us both! Let us cut off his massive arms at once with our swords.
+
+### Explanation
+
+Kabandha’s arms are both the source of his strength and within reach of their swords.
+
+## 3.2261
+
+### Meaning
+
+“This frightful rakshasa has a huge body and all his strength is in his arms. He has overpowered the world and now wants to kill us here.
+
+### Explanation
+
+Lakshmana has identified the part of the body they must strike.
+
+## 3.2262
+
+### Meaning
+
+“O king, Raghava, it is a disgrace for a lord of the earth to meet death helpless, like beasts led into the midst of a sacrifice.”
+
+### Explanation
+
+Lakshmana urges Rama to fight rather than submit like a bound victim.
+
+## 3.2263
+
+### Meaning
+
+Enraged at hearing their exchange, the rakshasa opened his terrible jaws wide and began to devour them.
+
+### Explanation
+
+The opening of his mouth gives them only a moment to act.
+
+## 3.2264
+
+### Meaning
+
+The Raghavas knew where and when to strike. With a surge of joy they cut off his arms at the shoulders with their swords.
+
+### Explanation
+
+The cut at the shoulder removes the full length of each arm.
+
+## 3.2265
+
+### Meaning
+
+Deft Rama swiftly sliced through the right arm without a hitch. Brave Lakshmana cut off the left.
+
+### Explanation
+
+The neighbouring words *dakṣiṇa* and *dakṣiṇam* describe Rama’s skill and the side he strikes.
+
+## 3.2266
+
+### Meaning
+
+The mighty-armed creature fell with his arms severed, his great cry making sky, earth and all the quarters resound like a thundercloud.
+
+### Explanation
+
+The thunder they heard at his approach returns in his cry of pain.
+
+## 3.2267
+
+### Meaning
+
+The Danava looked at his severed arms. Drenched in streams of blood, he asked the two heroes piteously, “Who are you?”
+
+### Explanation
+
+Kabandha’s question is the same as before, though the threat has gone out of it.
+
+## 3.2268
+
+### Meaning
+
+At his question, mighty Lakshmana, marked with auspicious signs, told Kabandha who Kakutstha was.
+
+### Explanation
+
+Lakshmana introduces his elder brother first.
+
+## 3.2269
+
+### Meaning
+
+“This is the heir of Ikshvaku, known to the people by the name of Rama. Know me as Lakshmana, his younger brother.
+
+### Explanation
+
+Lineage, public name and kinship establish the brothers’ identities.
+
+## 3.2270
+
+### Meaning
+
+“A mother barred Rama from the throne and had him banished to the forest. He travels this great wilderness with me and his wife.
+
+### Explanation
+
+The mother who intervened in the succession was Kaikeyi, Bharata’s mother.
+
+## 3.2271
+
+### Meaning
+
+“While this man of godlike power lived in the lonely forest, a rakshasa stole his wife. We have come here looking for her.
+
+### Explanation
+
+Lakshmana’s account brings Kabandha up to the moment of their encounter.
+
+## 3.2272
+
+### Meaning
+
+“But who are you? Why do you move about the forest like a headless trunk, with broken legs and a blazing mouth in your chest?”
+
+### Explanation
+
+Lakshmana asks how Kabandha acquired this body. He places the mouth on the chest, where the earlier description put the eye.
+
+## 3.2273
+
+### Meaning
+
+At these words from Lakshmana, Kabandha remembered what Indra had said and replied with great delight,
+
+### Explanation
+
+Recognition of the brothers changes Kabandha’s misery into joy.
+
+## 3.2274
+
+### Meaning
+
+“Welcome to you both, tigers among men! How fortunate I am to see you! How fortunate that you have cut off both these arms that bound me!
+
+### Explanation
+
+The very arms with which he snared the brothers had kept Kabandha himself in bondage.
+
+## 3.2275
+
+### Meaning
+
+“Tiger among men, listen as I tell you exactly how my own misconduct brought me this misshapen body.”
+
+### Explanation
+
+Kabandha promises an account of his conduct and its consequences.
+
+## 3.2276
+
+### Meaning
+
+“Long ago, mighty-armed Rama, man of great strength and valour, my appearance was a marvel beyond imagination, famous throughout the three worlds.
+
+### Explanation
+
+Kabandha begins with a body as remarkable for beauty as his present one is for ugliness.
+
+## 3.2277
+
+### Meaning
+
+“My body was like that of the Sun, the Moon or Shakra. Yet I took on this huge shape that fills the world with terror,
+
+### Explanation
+
+His comparison places his former beauty alongside that of the gods, including Indra, here called Shakra.
+
+## 3.2278
+
+### Meaning
+
+“and went about frightening the sages who had come to the forest, Rama. Then I angered a great sage named Sthulashiras.
+
+### Explanation
+
+At first he could assume this terrifying form at will.
+
+## 3.2279
+
+### Meaning
+
+“He was gathering various kinds of forest produce when I assailed him in this shape. He looked at me and pronounced this dreadful curse,
+
+### Explanation
+
+The sage was occupied with collecting food when Kabandha confronted him.
+
+## 3.2280
+
+### Meaning
+
+“‘Keep that very form of yours, so cruel and repugnant!’ I begged the angry sage to set a term to his curse.
+
+### Explanation
+
+The punishment makes the disguise permanent unless the sage sets a condition for release.
+
+## 3.2281
+
+### Meaning
+
+“About the effect of his curse he said, ‘When Rama cuts off your arms and burns you in a lonely forest,
+
+### Explanation
+
+An end to the curse requires both the sword and the funeral fire.
+
+## 3.2282
+
+### Meaning
+
+“‘then you will recover your own magnificent, beautiful form.’ Know me, Lakshmana, as the son of Danu, once resplendent with beauty.
+
+### Explanation
+
+Kabandha turns to Lakshmana as he identifies his parentage.
+
+## 3.2283
+
+### Meaning
+
+“It was through Indra’s anger on the field of battle that I came to look like this. I had pleased the Grandsire with fierce austerities.
+
+### Explanation
+
+The story of Indra explains the bodily injuries behind the form fixed by the sage’s curse. The Grandsire is Brahma.
+
+## 3.2284
+
+### Meaning
+
+“He granted me long life. Then folly took hold of me. ‘I have won long life. What can Shakra do to me?’
+
+### Explanation
+
+He mistakes the promise of a long life for protection against injury.
+
+## 3.2285
+
+### Meaning
+
+“With that conviction I challenged Shakra in battle. The hundred-jointed thunderbolt he hurled from his arm
+
+### Explanation
+
+Indra’s weapon answers the challenge in a way that preserves Brahma’s promise.
+
+## 3.2286
+
+### Meaning
+
+“drove both my thighs and my head into my body. Though I begged him, he would not send me to the abode of Yama.
+
+### Explanation
+
+Kabandha asks Indra to end his life after the blow.
+
+## 3.2287
+
+### Meaning
+
+“‘The Grandsire’s word holds true,’ he told me. I asked, ‘How can I, without food, my thighs, head and face shattered
+
+### Explanation
+
+The first speaker is Indra. Kabandha’s reply turns the promise of longevity into a practical problem.
+
+## 3.2288
+
+### Meaning
+
+“‘by the blow of the thunderbolt, live for such a very long time?’ At this Shakra fashioned for me two arms a yojana long
+
+### Explanation
+
+The answer will explain how Kabandha can feed himself without being able to walk after his prey.
+
+## 3.2289
+
+### Meaning
+
+“and a mouth with sharp fangs in my belly. With those long arms I haul in the creatures that roam this forest,
+
+### Explanation
+
+The new mouth and arms together replace the use of his lost limbs and head.
+
+## 3.2290
+
+### Meaning
+
+“lions, leopards, deer and tigers, and eat them wherever I find them. Indra told me, ‘When Rama and Lakshmana
+
+### Explanation
+
+The account of his feeding returns to the words of Indra that Kabandha remembered on hearing Rama’s name.
+
+## 3.2291
+
+### Meaning
+
+“‘cut off your arms in battle, you will go to heaven.’ Dear prince, best of kings, here in this forest, in this body,
+
+### Explanation
+
+Indra’s promise of heaven reinforces the sage’s promise that Kabandha will regain his former form.
+
+## 3.2292
+
+### Meaning
+
+“whatever I see I am only too pleased to seize. I think, ‘Rama is bound to fall into my grasp.’
+
+### Explanation
+
+One particular quarry explains why he reaches for every passer-by.
+
+## 3.2293
+
+### Meaning
+
+“With this thought foremost I have striven to shed this body. You are that Rama. Blessings on you! No one else, Raghava,
+
+### Explanation
+
+Kabandha recognizes the fulfilment of the prophecy in the loss of his arms.
+
+## 3.2294
+
+### Meaning
+
+“can kill me. The great sage spoke the very truth. Bull among men, I will serve you with my counsel,
+
+### Explanation
+
+His first offer of help is the service of an adviser.
+
+## 3.2295
+
+### Meaning
+
+“and once I have received the rites of fire I will point you both to a friend.” When Danu spoke thus to righteous Raghava,
+
+### Explanation
+
+The narrative here calls Kabandha Danu after introducing him as Danu’s son.
+
+## 3.2296
+
+### Meaning
+
+Rama said, as Lakshmana listened, “Ravana carried off my wife, the renowned Sita,
+
+### Explanation
+
+Rama supplies the abductor’s name, which Lakshmana had left out of his account.
+
+## 3.2297
+
+### Meaning
+
+“when I had gone out at my ease from Janasthana with my brother. I know only that rakshasa’s name. I have never seen his face.
+
+### Explanation
+
+The name is what Jatayu could give Rama before his death.
+
+## 3.2298
+
+### Meaning
+
+“We know neither where he lives nor what power he has. We are helpless, tormented by grief, running about like this.
+
+### Explanation
+
+To pursue Ravana they need both a destination and some measure of his strength.
+
+## 3.2299
+
+### Meaning
+
+“It would be fitting to show us compassion. Do us this service. We will bring wood broken off by elephants and dried in the course of time,
+
+### Explanation
+
+Rama asks for information and offers to make the arrangements for the funeral.
+
+## 3.2300
+
+### Meaning
+
+“and burn you, hero, in a great pit prepared for the purpose. Tell us about Sita, who took her and where she was taken.
+
+### Explanation
+
+The pit is the place Kabandha will ask them to use for the fire.
+
+## 3.2301
+
+### Meaning
+
+“If you know the truth, do us this great kindness.” Thus addressed by Rama, Danu gave an excellent reply.
+
+### Explanation
+
+The request leaves Kabandha room to distinguish what he knows from what he has lost the power to know.
+
+## 3.2302
+
+### Meaning
+
+A skilful speaker himself, he answered the eloquent Raghava, “I have no divine knowledge. I know nothing of the princess of Mithila.
+
+### Explanation
+
+Kabandha distinguishes supernatural knowledge from the counsel he can promise.
+
+## 3.2303
+
+### Meaning
+
+“Once burned and restored to my own form I will tell you who will know about her. I will then name the one who knows that rakshasa, Rama.
+
+### Explanation
+
+Both promises point Rama towards a future informant.
+
+## 3.2304
+
+### Meaning
+
+“Until I am burned, lord, I lack the power to discover who that mighty rakshasa is who carried off your Sita.
+
+### Explanation
+
+The limitation holds while Kabandha remains in this body.
+
+## 3.2305
+
+### Meaning
+
+“Raghava, the curse has cost me great knowledge. My own conduct brought me this shape that the world despises.
+
+### Explanation
+
+Kabandha again takes responsibility for his plight.
+
+## 3.2306
+
+### Meaning
+
+“But before the Sun, whose team is weary, sinks from sight, lay me in a pit and burn me according to rule, Rama.
+
+### Explanation
+
+The tired team draws the sun’s chariot at the end of the day.
+
+## 3.2307
+
+### Meaning
+
+“Once you have burned me duly in the pit, joy of Raghu, I will name the one who will know that rakshasa, great hero.
+
+### Explanation
+
+The promised name must wait until the rites are complete.
+
+## 3.2308
+
+### Meaning
+
+“You must make friends with that upright man, Raghava. Win him over and he will help you. He is quick to act.
+
+### Explanation
+
+Personal friendship will secure the aid of this ally.
+
+## 3.2309
+
+### Meaning
+
+“There is nothing in the three worlds he does not know, Raghava. He has travelled through all the worlds before, on another errand.”
+
+### Explanation
+
+The unnamed friend’s knowledge of distant places comes from his own travels.
+
+## 3.2310
+
+### Meaning
+
+At Kabandha’s request the two heroic princes found a cleft in the mountain and kindled a fire.
+
+### Explanation
+
+The cleft serves as the hollow Kabandha asked for.
+
+## 3.2311
+
+### Meaning
+
+Lakshmana lit the pyre all round with great blazing torches. Flames sprang up on every side.
+
+### Explanation
+
+He takes the fire to more than one point on the pyre.
+
+## 3.2312
+
+### Meaning
+
+The fire slowly consumed Kabandha’s huge body, like a lump of ghee as the fat cooked.
+
+### Explanation
+
+The comparison gives the reader the texture of the body melting in the heat.
+
+## 3.2313
+
+### Meaning
+
+Shaking the pyre free, the mighty one rose like a smokeless flame, wearing two spotless garments and a heavenly garland.
+
+### Explanation
+
+A radiant figure emerges from the burning body with no stain of smoke on his clothes.
+
+## 3.2314
+
+### Meaning
+
+Then, radiant in his pure clothes, jewels on every limb, he sprang joyfully up from the pyre in one swift bound.
+
+### Explanation
+
+The leap completes the transformation promised by the sage.
+
+## 3.2315
+
+### Meaning
+
+He stood in a brilliant, glorious chariot drawn by swans, his intense radiance lighting up all ten directions.
+
+### Explanation
+
+The ten directions include the regions above and below.
+
+## 3.2316
+
+### Meaning
+
+From midair Kabandha spoke to Rama. “Listen, Raghava, as I tell you exactly how you will recover Sita.
+
+### Explanation
+
+The text has *sīmām*, ‘boundary’ or ‘limit’. The promise to find Rama’s wife and the advice that follows suggest *Sītām* here.
+
+## 3.2317
+
+### Meaning
+
+“Rama, there are six courses of action in the world by which every question is weighed. A man brought to the end of his fortunes can find support in one who shares his plight.
+
+### Explanation
+
+The wording about a change of fortune is compressed. Kabandha’s next example is an alliance between two men who have suffered a loss.
+
+## 3.2318
+
+### Meaning
+
+“You and Lakshmana have fallen on hard times, Rama. You have suffered the outrage done to your wife.
+
+### Explanation
+
+Rama’s separation from Sita is the misfortune for which Kabandha seeks a match.
+
+## 3.2319
+
+### Meaning
+
+“That is why, best of friends, you must make this man your friend. Think as I may, I can see no success for you without it.
+
+### Explanation
+
+The man Kabandha has in mind is about to be named.
+
+## 3.2320
+
+### Meaning
+
+“Listen, Rama, I will tell you. There is a vanara named Sugriva, driven out by his angry brother Vali, son of Shakra.
+
+### Explanation
+
+The name identifies the promised ally. The vanaras are the monkeys among whom Vali holds power.
+
+## 3.2321
+
+### Meaning
+
+“That self-possessed hero lives with four vanaras on the splendid mountain Rishyamuka, made beautiful by the shores of Pampa.
+
+### Explanation
+
+Kabandha gives both the name of the mountain and a nearby landmark.
+
+## 3.2322
+
+### Meaning
+
+“A lord of the vanaras, he has great prowess and boundless brilliance, full of energy, true to his word, disciplined, steadfast, wise and great.
+
+### Explanation
+
+Faithfulness to a promise is among the qualities that make Sugriva a valuable ally.
+
+## 3.2323
+
+### Meaning
+
+“He is capable, bold and radiant, with tremendous strength and courage. Hero, his mighty brother sent him into exile over the kingdom.
+
+### Explanation
+
+The struggle for a throne gives Sugriva a grievance of his own.
+
+## 3.2324
+
+### Meaning
+
+“He will be your ally and friend in the search for Sita, Rama. Let your mind dwell no more on grief.
+
+### Explanation
+
+The search calls for someone able to take part in it.
+
+## 3.2325
+
+### Meaning
+
+“No one here can change what must come to pass, tiger of the Ikshvakus. Time is hard to overcome.
+
+### Explanation
+
+Kabandha echoes the thought Rama voiced when he and Lakshmana were trapped.
+
+## 3.2326
+
+### Meaning
+
+“Go quickly from here to that mighty Sugriva, hero. Set out today, Raghava, and lose no time in making him your friend.
+
+### Explanation
+
+The repeated calls for speed leave no reason to delay the journey.
+
+## 3.2327
+
+### Meaning
+
+“Meet before a blazing fire and pledge to do each other no harm. You must never look down on Sugriva, lord of the vanaras.
+
+### Explanation
+
+The fire witnesses the pact of mutual loyalty.
+
+## 3.2328
+
+### Meaning
+
+“He remembers a kindness, changes shape at will, needs an ally and has great strength. You two are now in a position to do what he wants done.
+
+### Explanation
+
+Each side has something to offer the other.
+
+## 3.2329
+
+### Meaning
+
+“Whether he achieves his goal or fails, he will do what you need. This son of Riksharajas roams about Pampa in fear.
+
+### Explanation
+
+Kabandha vouches for Sugriva’s loyalty even if his own fortunes do not improve.
+
+## 3.2330
+
+### Meaning
+
+“He is the Sun’s own begotten son, wronged by Vali. Lay your weapon aside at once and take that monkey who lives on Rishyamuka,
+
+### Explanation
+
+The consecutive verses call Sugriva the son of Riksharajas and name the Sun as his natural father.
+
+## 3.2331
+
+### Meaning
+
+“that wanderer in the forest, for a true friend, Raghava. For that elephant among monkeys knows thoroughly every place
+
+### Explanation
+
+The elephant comparison marks Sugriva’s pre-eminence among the monkeys.
+
+## 3.2332
+
+### Meaning
+
+“in the world where the eaters of human flesh live. His skill has taught him that. Nothing in the world is unknown to him, Raghava,
+
+### Explanation
+
+The knowledge most useful to Rama is where to look for rakshasas.
+
+## 3.2333
+
+### Meaning
+
+“as far as the thousand-rayed Sun shines, subduer of foes. He will search the rivers, great mountains, mountain strongholds and caves
+
+### Explanation
+
+The catalogue includes places difficult for men to reach.
+
+## 3.2334
+
+### Meaning
+
+“with his vanaras and find your wife. Raghava, he will also send vanaras of enormous size
+
+### Explanation
+
+Sugriva can extend the search beyond the ground he covers in person.
+
+## 3.2335
+
+### Meaning
+
+“to search the quarters for Sita, who grieves at her separation from you. He will seek out the lovely princess of Mithila in Ravana’s dwelling.
+
+### Explanation
+
+The search narrows from the whole world to the home of the abductor.
+
+## 3.2336
+
+### Meaning
+
+“Even if your faultless beloved has been taken to the very peak of Meru or hidden in the depths of the underworld, the chief of the leaping monkeys will make his way in, kill the rakshasas and give her back to you.”
+
+### Explanation
+
+Meru’s summit and the floor of the underworld mark the two extremes of the promised search.
+
+## 3.2337
+
+### Meaning
+
+Having shown Rama how to proceed in his search for Sita, wise Kabandha spoke again, keeping to the matter in hand.
+
+### Explanation
+
+The irregular *praimārgane* is understood from the earlier reference to searching for Sita. Kabandha now gives directions.
+
+## 3.2338
+
+### Meaning
+
+“Here is the good road, Rama, where those lovely trees in blossom stand out against the west.
+
+### Explanation
+
+The flowering trees serve as signposts.
+
+## 3.2339
+
+### Meaning
+
+“There are jambus, priyalas, jackfruit trees, plaksha figs, banyans, tindukas, sacred figs, karnikaras, mangoes and other trees,
+
+### Explanation
+
+The list distinguishes several kinds of fig among the fruit trees.
+
+## 3.2340
+
+### Meaning
+
+“dhanvanas, naga trees, tilakas, naktamalas, blue ashokas, kadambas and oleanders in bloom,
+
+### Explanation
+
+Kabandha continues to name the trees that mark the western path.
+
+## 3.2341
+
+### Meaning
+
+“flame-faced trees, ashokas and deep red paribhadrakas. Climb the trees or use your strength to bring their fruit to the ground.
+
+### Explanation
+
+The last trees in the list stand out for their fiery colour.
+
+## 3.2342
+
+### Meaning
+
+“Eat the fruit, sweet as nectar, and go on. Kakutstha, when you pass beyond that forest of flowering trees,
+
+### Explanation
+
+The food Kabandha recommends will be available along the way.
+
+## 3.2343
+
+### Meaning
+
+“you will find another like Nandana, like the land of the Northern Kurus. The trees there give fruit all year and drip with sweetness.
+
+### Explanation
+
+He compares the abundance of the next forest to that of two lands of delight.
+
+## 3.2344
+
+### Meaning
+
+“Every season is there at once, as in the forest of Chaitraratha. Bowed under the weight of fruit, the trees with great spreading branches
+
+### Explanation
+
+Flowers and fruits of different seasons can be found together.
+
+## 3.2345
+
+### Meaning
+
+“stand splendid on every side, like clouds and mountains. Lakshmana can climb them or knock the fruit down to the ground as he pleases.
+
+### Explanation
+
+Kabandha repeats the two ways of gathering fruit for the brothers’ next stop.
+
+## 3.2346
+
+### Meaning
+
+“He will give you fruit as sweet as nectar. Crossing splendid hills, going from mountain to mountain, forest to forest,
+
+### Explanation
+
+The promise of food gives way to a longer stretch of travel.
+
+## 3.2347
+
+### Meaning
+
+“you two heroes will then reach a lotus lake called Pampa. There are no pebbles or dangerous slips, its approaches to the water are level, and there is no scum of weed.
+
+### Explanation
+
+The shores are described from the perspective of someone approaching the water on foot.
+
+## 3.2348
+
+### Meaning
+
+“It has banks of sand, Rama, and is lovely with lotuses and water lilies. There, Raghava, swans, diving birds, cranes and ospreys
+
+### Explanation
+
+The birds belong to the lake as closely as the flowers.
+
+## 3.2349
+
+### Meaning
+
+“that range over the waters of Pampa call in sweet voices. The beautiful birds know nothing of slaughter and take no alarm at the sight of men.
+
+### Explanation
+
+Their lack of experience with hunters makes them easy to approach.
+
+## 3.2350
+
+### Meaning
+
+“You will eat those plump birds, like lumps of ghee. As for the red fish, the curved-snouted fish and the reed fish, Raghava,
+
+### Explanation
+
+Kabandha describes the birds and fish of the lake as food for the brothers.
+
+## 3.2351
+
+### Meaning
+
+“those excellent fish shot with arrows there in Pampa, Rama, will be served plump, with few bones, their skin and fins removed and their flesh roasted on iron.
+
+### Explanation
+
+The text gives the description of the prepared fish twice, first joined and then in separate words. The second version says ‘not many bones’, where the first can be read ‘not a single bone’.
+
+## 3.2352
+
+### Meaning
+
+“Lakshmana will offer them to you with all his devotion. As you make a hearty meal of the fish among the heaps of flowers at Pampa,
+
+### Explanation
+
+Lakshmana’s service continues from gathering fruit to preparing the meal.
+
+## 3.2353
+
+### Meaning
+
+“he will draw wholesome water scented with lotus, pleasantly cool, free of anything harmful, clear and bright as silver or crystal.
+
+### Explanation
+
+The list describes the scent, touch and clarity of the water.
+
+## 3.2354
+
+### Meaning
+
+“Lakshmana will give you a drink from a lotus leaf. Big monkeys that sleep in mountain caves and roam the woods
+
+### Explanation
+
+A leaf from the lake serves as a cup. The account now turns to the animals that come there to drink.
+
+## 3.2355
+
+### Meaning
+
+“will come down thirsty, bellowing like bulls. Lakshmana will point them out as he walks about in the evening, Rama.
+
+### Explanation
+
+Thirst brings the forest monkeys within sight at the lakeside.
+
+## 3.2356
+
+### Meaning
+
+“Best of men, as you walk about Pampa at the close of day, Rama, you will see lovely trees draped with garlands.
+
+### Explanation
+
+The evening walk also brings Rama within sight of the garlanded trees.
+
+## 3.2357
+
+### Meaning
+
+“The sight of Pampa’s pure water will lift your grief. There you will see tilakas and naktamalas thick with blossoms,
+
+### Explanation
+
+Kabandha expects the sight of the lake itself to console Rama.
+
+## 3.2358
+
+### Meaning
+
+“water lilies and open lotuses, Raghava. No man hung those garlands there.
+
+### Explanation
+
+The garlands that seemed an ordinary feature of the flowering trees have a special origin.
+
+## 3.2359
+
+### Meaning
+
+“They never fade or fall apart, Raghava. Sages once lived there, disciples of Matanga, deeply absorbed in meditation.
+
+### Explanation
+
+The story of the unfading flowers begins with the ascetics who served Matanga.
+
+## 3.2360
+
+### Meaning
+
+“As they brought forest produce to their teacher, heated by the loads they carried, drops of sweat fell from their bodies straight to the ground.
+
+### Explanation
+
+The flowers have their beginning in the disciples’ physical labour.
+
+## 3.2361
+
+### Meaning
+
+“By the power of the sages’ austerities those drops became garlands. The flowers born of their sweat never perish, Raghava.
+
+### Explanation
+
+Their service to their teacher endures in the flowers growing there.
+
+## 3.2362
+
+### Meaning
+
+“They have gone, Kakutstha, but the woman who served them can still be seen there, a long-lived ascetic named Shabari.
+
+### Explanation
+
+Shabari is a living witness to the departed sages’ way of life.
+
+## 3.2363
+
+### Meaning
+
+“Ever faithful to dharma, she will see you, Rama, the equal of a god, honoured by all beings, and then go to heaven.
+
+### Explanation
+
+Kabandha foretells the last event of Shabari’s life.
+
+## 3.2364
+
+### Meaning
+
+“Then, Rama, follow the western shore of Pampa and you will see that hidden and incomparable hermitage, Kakutstha.
+
+### Explanation
+
+The hermitage is on the opposite side of Pampa from the mountain he is about to describe.
+
+## 3.2365
+
+### Meaning
+
+“By the decree of the sage Matanga, elephants cannot set foot in that hermitage. The wood there
+
+### Explanation
+
+The restriction applies to the hermitage itself. Elephants appear nearby in the description that follows.
+
+## 3.2366
+
+### Meaning
+
+“is famous as Matanga’s forest, joy of Raghu. In that forest, which looks like Nandana and compares with the groves of the gods,
+
+### Explanation
+
+Its name preserves the association with the sage who set it apart.
+
+## 3.2367
+
+### Meaning
+
+“filled with birds of many kinds, you will be happy and at peace, Rama. East of Pampa stands Rishyamuka, covered with trees in flower.
+
+### Explanation
+
+Kabandha turns from Matanga’s western shore to Sugriva’s mountain in the east.
+
+## 3.2368
+
+### Meaning
+
+“Exceedingly difficult to climb and guarded by young elephants, that magnificent mountain was fashioned by Brahma long ago.
+
+### Explanation
+
+The word *nāga* is understood here as an elephant in light of the animals described below.
+
+## 3.2369
+
+### Meaning
+
+“Rama, whatever wealth a man sleeping on the summit of that mountain obtains in a dream, he finds when he wakes.
+
+### Explanation
+
+A dream on the summit can have a tangible reward.
+
+## 3.2370
+
+### Meaning
+
+“But if a man of crooked conduct and evil deeds climbs it, rakshasas seize him in his sleep and strike him down on the very spot.
+
+### Explanation
+
+The promise of waking wealth has a terrible exception.
+
+## 3.2371
+
+### Meaning
+
+“From there too, Rama, you can hear the great cries of the young elephants of Matanga’s retreat as they play in Pampa.
+
+### Explanation
+
+The cries carry from the water to the mountain.
+
+## 3.2372
+
+### Meaning
+
+“Mighty elephants, swift and dark as clouds, clash together and scatter, roaming apart drenched in streams of blood.
+
+### Explanation
+
+The account moves from the play of the young to the fighting of the great elephants.
+
+## 3.2373
+
+### Meaning
+
+“There they drink the lovely, clear, sparkling water, a delight to touch and full of every fragrance.
+
+### Explanation
+
+The same water Kabandha recommended to Rama draws the elephants.
+
+## 3.2374
+
+### Meaning
+
+“Then these forest creatures turn and plunge back into the woods. You will see bears and leopards and the soft dark sheen
+
+### Explanation
+
+The animals recede into the forest as the description turns to other game.
+
+## 3.2375
+
+### Meaning
+
+“of the ruru deer, free of danger, and your grief will leave you. Rama, a great cave stands out on that mountain.
+
+### Explanation
+
+The phrase *apetā apajayān* is difficult. The reading here takes it to describe deer safe from harm.
+
+## 3.2376
+
+### Meaning
+
+“A rock covers its entrance, Kakutstha, and it is difficult to get in. At the eastern entrance to the cave is a great pool of cool water,
+
+### Explanation
+
+The rock and pool will help the brothers recognize the right cave.
+
+## 3.2377
+
+### Meaning
+
+“a lovely place rich in roots and fruit and crowded with trees of many kinds. Sugriva lives in that cave with four vanaras.
+
+### Explanation
+
+The earlier reference to Sugriva’s four companions is repeated at the end of the directions.
+
+## 3.2378
+
+### Meaning
+
+“Sometimes he stays on the summit of that mountain too.” Having thus instructed both Rama and Lakshmana, Kabandha
+
+### Explanation
+
+The summit is a second place to look if Sugriva is away from the cave.
+
+## 3.2379
+
+### Meaning
+
+shone in the sky, powerful and garlanded, bright as the sun. To that illustrious Kabandha standing in the air nearby, Rama and Lakshmana
+
+### Explanation
+
+The narrative returns to the radiant figure that rose from the fire.
+
+## 3.2380
+
+### Meaning
+
+said, “We are setting out. Go your way.” He answered them, “Go and accomplish your purpose.”
+
+### Explanation
+
+The travellers give one another leave to depart.
+
+## 3.2381
+
+### Meaning
+
+Taking leave of the two delighted brothers, Kabandha then set out.
+
+### Explanation
+
+His departure follows the exchange of blessings.
+
+## 3.2382
+
+### Meaning
+
+Kabandha, restored to his form, clothed in splendour, his whole body bright as the sun, looked down at Rama from the sky and gave him one last instruction. “Make that friendship.”
+
+### Explanation
+
+The last words of the sarga single out the alliance with Sugriva as the object of the journey.
+
+## 3.2383
+
+### Meaning
+
+Turning west, the two princes took the forest road to Pampa that Kabandha had shown them.
+
+### Explanation
+
+The brothers follow the first of Kabandha’s directions.
+
+## 3.2384
+
+### Meaning
+
+On the mountains Rama and Lakshmana saw many trees laden with fruit as sweet as honey as they travelled to meet Sugriva.
+
+### Explanation
+
+The fruit along the way confirms Kabandha’s description of the road.
+
+## 3.2385
+
+### Meaning
+
+The two joys of Raghu spent the night on a mountain ridge. Then the Raghavas reached the western shore of Pampa.
+
+### Explanation
+
+A night on high ground separates their departure from their arrival at the lake.
+
+## 3.2386
+
+### Meaning
+
+When they came to the western bank of the lotus lake Pampa, they saw Shabari’s lovely hermitage there.
+
+### Explanation
+
+The first destination on Pampa is the dwelling of the woman Kabandha had described.
+
+## 3.2387
+
+### Meaning
+
+They entered the hermitage, ringed with many trees, took in its great beauty and approached Shabari.
+
+### Explanation
+
+The trees enclose the place of their meeting.
+
+## 3.2388
+
+### Meaning
+
+At the sight of them the accomplished ascetic rose with joined palms and clasped the feet of Rama and wise Lakshmana.
+
+### Explanation
+
+Shabari greets both guests with the same gesture of reverence.
+
+## 3.2389
+
+### Meaning
+
+She gave them water for their feet, water for sipping and everything else custom required. Then Rama spoke to the ascetic, steadfast in dharma.
+
+### Explanation
+
+The water to wash with and the water for ritual sipping are separate offerings.
+
+## 3.2390
+
+### Meaning
+
+“Have you overcome the obstacles in your way? Does your ascetic power grow? Lady rich in austerities, do you keep your anger and your appetite in check?
+
+### Explanation
+
+Rama asks after the progress of her practice as he might ask another host about the welfare of a household.
+
+## 3.2391
+
+### Meaning
+
+“Do you fulfil your vows? Is your mind at ease? Sweet-spoken lady, has your service to your teachers borne fruit?”
+
+### Explanation
+
+The last question gives Shabari the opening to explain why she has awaited Rama.
+
+## 3.2392
+
+### Meaning
+
+Questioned by Rama, the aged ascetic Shabari, accomplished herself and held in honour by the perfected sages, stood before him and answered,
+
+### Explanation
+
+Her fellow ascetics already recognize the attainment about which Rama asks.
+
+## 3.2393
+
+### Meaning
+
+“Today, at the sight of you, my austerities have reached their goal. Today my birth has borne fruit and I have paid my teachers full honour.
+
+### Explanation
+
+The repeated ‘today’ marks the moment when a lifetime of service finds its purpose.
+
+## 3.2394
+
+### Meaning
+
+“Today my penance has borne fruit and heaven will be mine, for I have honoured you, Rama, best of gods and bull among men.
+
+### Explanation
+
+She addresses her guest as foremost among gods and men.
+
+## 3.2395
+
+### Meaning
+
+“Gentle lord who gives honour to others, your gentle glance has purified me. By your grace, subduer of enemies, I shall go to worlds that never perish.
+
+### Explanation
+
+The text gives the promise in joined and separated forms. The separate words clarify the reference to Rama’s grace.
+
+## 3.2396
+
+### Meaning
+
+“When you reached Chitrakuta, the sages I attended rose from here to heaven in chariots of incomparable light.
+
+### Explanation
+
+Shabari dates the departure of her teachers by an event in Rama’s exile.
+
+## 3.2397
+
+### Meaning
+
+“Those illustrious great sages, who knew dharma, told me, ‘Rama will come to this most holy hermitage of yours.
+
+### Explanation
+
+They left Shabari with news of a guest still far away.
+
+## 3.2398
+
+### Meaning
+
+“‘You must welcome him as your guest, together with Sumitra’s son. Once you have seen him, you will go to the finest worlds, which never perish.’
+
+### Explanation
+
+Her teachers gave her a final duty of hospitality and promised what would follow.
+
+## 3.2399
+
+### Meaning
+
+“That is what those great souls told me then, bull among men. Bull among men, I have gathered all sorts of forest produce
+
+### Explanation
+
+The address to Rama occurs twice as Shabari turns from the prediction to her preparations.
+
+## 3.2400
+
+### Meaning
+
+“grown on the banks of Pampa for you, tiger among men.” When Shabari said this, righteous Rama turned to her.
+
+### Explanation
+
+Shabari identifies where she gathered the food awaiting her guest.
+
+## 3.2401
+
+### Meaning
+
+Raghava said to Shabari, who had always shared in the knowledge of the sages, “From great-souled Danu I have heard a true account of your power.
+
+### Explanation
+
+Danu is Kabandha, who described the ascetics and their unfading flowers.
+
+## 3.2402
+
+### Meaning
+
+“If you think fit, I should like to see it with my own eyes.” When Shabari heard these words from Rama’s lips,
+
+### Explanation
+
+Rama asks permission to see the place whose marvels he has heard about.
+
+## 3.2403
+
+### Meaning
+
+she showed them both that great forest. “Look at it, dense as a bank of clouds, teeming with animals and birds!
+
+### Explanation
+
+Shabari takes the brothers through the forest in person.
+
+## 3.2404
+
+### Meaning
+
+“This is the famous forest of Matanga, joy of Raghu. Here, radiant prince, my teachers, men of disciplined spirit, poured offerings and made their home according to sacred formulas, consecrating it with chants.
+
+### Explanation
+
+The unusual *juhavān* is taken with the reference to offerings. *Nīḍa*, literally ‘nest’, is the teachers’ dwelling.
+
+## 3.2405
+
+### Meaning
+
+“Here on this patch of ground is the altar facing west, where my honoured teachers used to lay their offerings of flowers with hands trembling from exhaustion.
+
+### Explanation
+
+The small movement of the teachers’ hands recalls the burden of their ascetic labour.
+
+## 3.2406
+
+### Meaning
+
+“Look, finest of Raghus! Even today, through the power of their austerities, the peerless light of the altars shines in splendour in every direction.
+
+### Explanation
+
+The altars remain radiant after the teachers have gone.
+
+## 3.2407
+
+### Meaning
+
+“Look at the seven seas gathered together! When the sages were too exhausted by fasting to travel, they had only to think of the seas and the waters came to them.
+
+### Explanation
+
+The opening phrase is given twice in the source, once joined and once separated. The seas come to those unable to make the journey.
+
+## 3.2408
+
+### Meaning
+
+“After bathing, they hung their bark garments here in the trees. Even now, joy of Raghu, they have not dried in this place.
+
+### Explanation
+
+The wet bark marks the teachers’ bath as though it had just happened.
+
+## 3.2409
+
+### Meaning
+
+“These offerings of flowers and blue lilies they made in worship of the gods have never faded.
+
+### Explanation
+
+Shabari points out the enduring freshness of the offerings themselves.
+
+## 3.2410
+
+### Meaning
+
+“You have seen this whole wood and heard what you came to hear. Now I ask your leave to cast off this body.
+
+### Explanation
+
+With the visit complete, Shabari asks to fulfil the last part of the prediction.
+
+## 3.2411
+
+### Meaning
+
+“I want to go and be near those sages of disciplined spirit whose hermitage this is and whom I served.”
+
+### Explanation
+
+For Shabari the promised destination means being with her teachers again.
+
+## 3.2412
+
+### Meaning
+
+Hearing words so full of dharma, Raghava and Lakshmana felt boundless delight. “How wonderful!” Rama exclaimed.
+
+### Explanation
+
+The brothers’ response comes before Rama grants her request.
+
+## 3.2413
+
+### Meaning
+
+Then Rama said to Shabari, steadfast in her vows, “Good lady, you have honoured me. Go wherever you wish, in peace.”
+
+### Explanation
+
+Rama acknowledges the hospitality her teachers had asked her to extend.
+
+## 3.2414
+
+### Meaning
+
+At these words, with Rama’s leave, the woman with matted hair, clothed in bark and black antelope skin, offered herself in the sacrificial fire.
+
+### Explanation
+
+The fire is called the eater of offerings, and Shabari herself is the offering.
+
+## 3.2415
+
+### Meaning
+
+Bright as a blazing fire, she went straight to heaven, decked with heavenly ornaments, wearing divine garlands and fragrant ointments.
+
+### Explanation
+
+Heavenly adornments take the place of the ascetic’s coarse clothing.
+
+## 3.2416
+
+### Meaning
+
+Clothed in heavenly garments she appeared there, beautiful to see, lighting up the place like a flash of lightning.
+
+### Explanation
+
+The brilliance of her new form fills the surroundings.
+
+## 3.2417
+
+### Meaning
+
+Through the concentration of her spirit Shabari reached that holy place where those great sages of virtuous life delight in freedom.
+
+### Explanation
+
+The account ends with her arrival where her teachers dwell.
+
+## 3.2418
+
+### Meaning
+
+When Shabari had gone to heaven by her own spiritual power, Raghava reflected with his brother Lakshmana on what had happened.
+
+### Explanation
+
+The verse credits Shabari’s ascent to her own power.
+
+## 3.2419
+
+### Meaning
+
+Righteous Raghava considered the power of those great souls and spoke to Lakshmana, intent on his welfare.
+
+### Explanation
+
+Rama’s thoughts take in the teachers whose works Shabari showed them.
+
+## 3.2420
+
+### Meaning
+
+“Dear brother, I have seen the hermitage of those self-disciplined sages, a place of many wonders where deer and tigers live without fear and birds of every sort gather.
+
+### Explanation
+
+The trust of the animals extends even to the tigers.
+
+## 3.2421
+
+### Meaning
+
+“At the sacred bathing places of those seven seas, Lakshmana, I have bathed according to rule and satisfied the ancestors with offerings of water.
+
+### Explanation
+
+The waters that came to Matanga’s disciples allow Rama to perform his own ancestral rites.
+
+## 3.2422
+
+### Meaning
+
+“The evil that beset us has passed and good fortune is at hand. That is why my heart is so glad now, Lakshmana.
+
+### Explanation
+
+Rama reads his sudden joy as a sign of a turn in their fortunes.
+
+## 3.2423
+
+### Meaning
+
+“Something auspicious will surely reveal itself in my heart, tiger among men. Come, let us go to lovely Pampa,
+
+### Explanation
+
+His expectation of good sends Rama back to the undertaking Kabandha proposed.
+
+## 3.2424
+
+### Meaning
+
+“where Mount Rishyamuka stands out a little way off. On it lives righteous Sugriva, son of the radiant Sun,
+
+### Explanation
+
+Rama repeats the landmark and the divine parentage Kabandha gave him.
+
+## 3.2425
+
+### Meaning
+
+“with four vanaras, forever trembling in fear of Vali. I am eager to see that bull among vanaras, Sugriva.
+
+### Explanation
+
+Rama knows his prospective ally is himself in need of protection.
+
+## 3.2426
+
+### Meaning
+
+“My undertaking, the search for Sita, depends on him.” To the hero who spoke these words Sumitra’s son replied,
+
+### Explanation
+
+Finding Sugriva has become the immediate task in the search for Sita.
+
+## 3.2427
+
+### Meaning
+
+“Let us hurry there. My heart is impatient too.” Then the lord of his people left that hermitage.
+
+### Explanation
+
+Lakshmana shares Rama’s eagerness to meet Sugriva.
+
+## 3.2428
+
+### Meaning
+
+The prince came to Pampa with Lakshmana, looking about at the profusion of flowers and great trees on all sides.
+
+### Explanation
+
+The last words begin a description of the forest through which they walk.
+
+## 3.2429
+
+### Meaning
+
+The great forest rang with the calls of koyashtis, arjunakas, hundred-feathered birds, little parrots and many other birds.
+
+### Explanation
+
+The names of the birds form a catalogue of the voices of the forest.
+
+## 3.2430
+
+### Meaning
+
+Looking at the many kinds of trees and the many pools, Rama, burning with longing, came to the great lake.
+
+### Explanation
+
+The landscape that promised to soothe him has begun to stir his longing for Sita.
+
+## 3.2431
+
+### Meaning
+
+Coming from afar to that stretch of flowing water, Rama entered the pool called Matanga’s Lake.
+
+### Explanation
+
+The pool bears the name of the sage whose hermitage the brothers have just visited.
+
+## 3.2432
+
+### Meaning
+
+The two Raghavas went there calmly, their minds collected. Yet Rama, Dasharatha’s son, was overcome with sorrow
+
+### Explanation
+
+Their composed approach gives way to Rama’s grief as he enters the lotus lake.
+
+## 3.2433
+
+### Meaning
+
+as he entered that lovely lotus pool, covered with flowers born of the mud and bright with tilaka, ashoka, punnaga, bakula and uddala trees.
+
+### Explanation
+
+The names of the trees appear twice, in a single compound and then separated. ‘Born of the mud’ describes the lotuses.
+
+## 3.2434
+
+### Meaning
+
+Lovely groves crowded round it. Lotuses pressed together on the water, clear and abundant as crystal, and smooth sand stretched along the shore.
+
+### Explanation
+
+The eye moves from the groves to the water and its sandy edge.
+
+## 3.2435
+
+### Meaning
+
+It teemed with fish and turtles. Trees graced its banks and creepers wound round it like close companions.
+
+### Explanation
+
+The feminine image of the lake gives the encircling vines the part of women friends.
+
+## 3.2436
+
+### Meaning
+
+Kinnaras, serpents, Gandharvas, Yakshas and rakshasas frequented that lovely store of cool water, thick with trees and vines of every kind.
+
+### Explanation
+
+The source gives the visitors’ names in both joined and separate forms.
+
+## 3.2437
+
+### Meaning
+
+Copper-red with fragrant lotuses, white with circles of night lilies, blue with opening water lilies, it looked like a many-coloured carpet.
+
+### Explanation
+
+Three sets of flowers make the pattern on the surface of the lake.
+
+## 3.2438
+
+### Meaning
+
+It was full of lotuses and water lilies, thick with fragrant blooms. Groves of mangoes in flower surrounded it, and it rang with the cries of peacocks.
+
+### Explanation
+
+Sound joins the colours and fragrances of Pampa.
+
+## 3.2439
+
+### Meaning
+
+When radiant Rama, Dasharatha’s son, saw Pampa there with Sumitra’s son, he cried aloud in longing.
+
+### Explanation
+
+The lake has had the opposite effect to the relief Kabandha predicted.
+
+## 3.2440
+
+### Meaning
+
+Tilakas, citron trees, banyans, trees of shining white, oleanders in bloom and punnagas laden with blossoms,
+
+### Explanation
+
+The list of trees begins a comparison completed two verses later.
+
+## 3.2441
+
+### Meaning
+
+thickets of malati and kunda jasmine, bhandiras, nichulas, ashokas, seven-leaved trees, screw pines and atimuktaka vines,
+
+### Explanation
+
+The catalogue brings the shrubs and climbers together with the trees on the shore.
+
+## 3.2442
+
+### Meaning
+
+and many other trees adorned the lake like a young woman. “On this shore stands the mountain we heard about, bright with veins of ore,
+
+### Explanation
+
+Rama turns from the beauty of the lake to the mountain Kabandha described.
+
+## 3.2443
+
+### Meaning
+
+“known as Rishyamuka, its trees in many-coloured bloom. The son of the great-souled monkey named Riksharajas
+
+### Explanation
+
+The description passes from the name of the mountain to the family of its occupant.
+
+## 3.2444
+
+### Meaning
+
+“lives there, the mighty hero known as Sugriva. Go to Sugriva, king of the vanaras, bull among men.”
+
+### Explanation
+
+Rama directs Lakshmana towards the ally whose help they seek.
+
+## 3.2445
+
+### Meaning
+
+So he spoke, then said again to Lakshmana of proven valour, “How can I live without Sita, Lakshmana?”
+
+### Explanation
+
+The practical direction gives way to the thought occupying Rama’s mind.
+
+## 3.2446
+
+### Meaning
+
+After saying this to Lakshmana, tormented by love and unable to think of anything else, Rama entered lovely lotus-filled Pampa, giving voice to his great sorrow.
+
+### Explanation
+
+The loveliness of the lotus lake accompanies Rama’s lament to the end of the book.
+
+## 3.2447
+
+### Meaning
+
+Step by step he went on, looking about the forest. He saw Pampa with its beautiful groves, thronged with birds of many kinds. Rama entered it with Lakshmana.
+
+### Explanation
+
+The closing verse brings both brothers together at Pampa, where the search for Sugriva will begin.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Aranya Kanda, sargas 1–64. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Aranya Kanda, sargas 1–75. The English translation follows the Devanagari text in this reader.

@@ -15,7 +15,7 @@ textSourceHash: "378ed1528836cdcb5d094ae04b8f743e2437a57aff6f053bd3e97093e6bf4e9
 
 The Atharvashiras Upanishad (*Atharvaśiraupaniṣad* or *Atharvaśiras*) is one of the foundational Śaiva Upanishads of the *Atharvaveda*, revered in the *Muktika* canon and foundational to early *Pāśupata* theology. Structured in seven traditional sections, it opens with the gods ascending to heaven to ask Rudra who he is, receiving a sweeping first-person declaration of non-dual cosmic immanence and transcendence, and responding with a thirty-twofold litany of adoration.
 
-The middle and closing sections integrate Vedic cosmogony and *Śvetāśvatara* hymns with an analysis of the syllable *Om* (*Praṇava*), thirteen traditional etymologies (*nirvacana*) of divine names culminating in *Maheśvara*, the four morae of meditation, and the *Pāśupata* vow of consecrating the body with sacred ash. Each **Meaning** renders the corresponding Sanskrit entry into English (omitting residual MediaWiki markup colons and editorial cross-reference URLs from the body), and each **Explanation** traces its Vedic citations and Śaiva doctrine. [1]
+The middle and closing sections integrate Vedic cosmogony and *Śvetāśvatara* hymns with an analysis of the syllable *Om* (*Praṇava*), thirteen traditional etymologies (*nirvacana*) of divine names culminating in *Maheśvara*, the three full measures and final half measure of *Om*, and the *Pāśupata* vow of consecrating the body with sacred ash. Each **Meaning** renders the corresponding Sanskrit entry into English (omitting residual MediaWiki markup colons and editorial cross-reference URLs from the body), and each **Explanation** traces its Vedic citations and Śaiva doctrine. [1]
 
 ## 1.1
 
@@ -171,21 +171,21 @@ The eighth salutation identifies Rudra with Soma (the lunar deity and sacred Ved
 
 ### Meaning
 
-He who indeed is Rudra, the Blessed One, and who are the eight planets (*aṣṭau grahāḥ*)—to him indeed salutation, salutation!
+To Rudra, the Blessed One, who is also the eight grasping powers (*aṣṭau grahāḥ*), homage again and again!
 
 ### Explanation
 
-The ninth salutation encompasses the eight celestial planets/luminaries (*grahāḥ*), extending Rudra's identity across astral powers.
+A *graha* is something that takes hold. The word can also mean a planet. The next salutation pairs these eight with eight *pratigrahāḥ*, and the passage leaves both groups unnamed.
 
 ## 1.17
 
 ### Meaning
 
-He who indeed is Rudra, the Blessed One, and who are the eight counter-powers (*aṣṭau pratigrahāḥ*)—to him indeed salutation, salutation!
+To Rudra, the Blessed One, who is also the eight corresponding powers (*aṣṭau pratigrahāḥ*), homage again and again!
 
 ### Explanation
 
-Paired directly with *aṣṭau grahāḥ* in 1.16, *aṣṭau pratigrahāḥ* denotes the eight complementary astral/ritual receptive powers or counter-forces balancing the celestial *grahas*.
+The prefix *prati-* suggests taking in return or receiving. The two invocations give Rudra a place on both sides of that relation.
 
 ## 1.18
 
@@ -411,11 +411,13 @@ The thirty-second and final salutation closes Section 2 by identifying Rudra wit
 
 ### Meaning
 
-Earth is your beginning, the mid-region your middle, and heaven your head; you are universal-formed (*viśvarūpa*), the one Brahman; you are bound twofold and threefold; you are peace, you are nourishment; you are the offered and the unoffered, the given and the ungiven, the all and the not-all, the universe and the non-universe, the done and the undone, the higher, the lower, and the supreme refuge. We have drunk the Soma, we have become immortal, we have reached the light, we have found the gods; what now can hostility do to us, or what the malice of a mortal? Beyond Soma and Sūrya is the subtle Puruṣa; beneficial to the entire world is this imperishable, Prājāpatya, subtle, Soma-like Puruṣa. By his own radiance he devours the ungraspable with the ungraspable, existence with existence, the Soma-like with the Soma-like, the subtle with the subtle, and the wind-like with the wind-like; therefore to the Reabsorber, the Great Devourer (*upasaṃhartre mahāgrāsāya*), salutation, salutation! All the deities abide in the heart; the vital breaths are established in the heart; you who abide eternally in the heart are the three morae (*tisro mātrāḥ*), and beyond them is He. His head is to the north, his feet to the south. What is to the north is *Oṃkāra*; what is *Oṃkāra* is *Praṇava*; what is *Praṇava* is the All-Pervading (*Sarvavyāpī*); what is the All-Pervading is the Endless (*Ananta*); what is the Endless is the Deliverer (*Tāra*); what is the Deliverer is the Subtle (*Sūkṣma*); what is the Subtle is the Luminous (*Śukla*); what is the Luminous is the Lightning-like (*Vaidyuta*); what is the Lightning-like is the Supreme Brahman (*Paraṃ Brahma*); what is the Supreme Brahman is the One (*Ekaḥ*); what is the One is Rudra; what is Rudra is Īśāna; and what is Īśāna is the Lord *Maheśvara*.
+Earth is your beginning, the mid-region your middle, and heaven your head; you are universal-formed (*viśvarūpa*), the one Brahman; you are bound twofold and threefold; you are peace, you are nourishment; you are the offered and the unoffered, the given and the ungiven, the all and the not-all, the universe and the non-universe, the done and the undone, the higher, the lower, and the supreme refuge. We have drunk Soma and become immortal. We have reached the light and found the gods. What can hostility do to us now? And what can a mortal’s malice do to the immortal? Before Soma and Sūrya stands the subtle Puruṣa. Beneficial to the entire world is this imperishable, Prājāpatya, subtle, Soma-like Puruṣa. By his own radiance he devours the ungraspable with the ungraspable, existence with existence, the Soma-like with the Soma-like, the subtle with the subtle, and the wind-like with the wind-like; therefore to the Reabsorber, the Great Devourer (*upasaṃhartre mahāgrāsāya*), salutation, salutation! All the deities abide in the heart; the vital breaths are established in the heart; you who abide eternally in the heart are the three morae (*tisro mātrāḥ*), and beyond them is He. His head is to the north, his feet to the south. What is to the north is *Oṃkāra*; what is *Oṃkāra* is *Praṇava*; what is *Praṇava* is the All-Pervading (*Sarvavyāpī*); what is the All-Pervading is the Endless (*Ananta*); what is the Endless is the Deliverer (*Tāra*); what is the Deliverer is the Subtle (*Sūkṣma*); what is the Subtle is the Luminous (*Śukla*); what is the Luminous is the Lightning-like (*Vaidyuta*); what is the Lightning-like is the Supreme Brahman (*Paraṃ Brahma*); what is the Supreme Brahman is the One (*Ekaḥ*); what is the One is Rudra; what is Rudra is Īśāna; and what is Īśāna is the Lord *Maheśvara*.
 
 ### Explanation
 
-Section 3 shifts from litany to contemplative theology. Opening with a cosmic-body hymn (*Bhūḥ* as feet/origin, *Bhuvaḥ* as middle, *Svaḥ* as head) and paired paradoxes (*hutam ahutam*, *sarvam asarvam*), it quotes *Ṛgveda* 8.48.3 on Soma-immortality and hails Rudra as *Mahāgrāsa*—the supreme reabsorber who resolves every subtle cosmic principle back into himself at dissolution. Locating the deities, *prāṇas*, and the three morae of *Om* within the heart, the passage concludes with a thirteen-term chain of identities linking *Oṃkāra* step by step to *Maheśvara*, preparing the semantic explanations in Section 4.
+Earth, the middle air and heaven form the beginning, middle and head of Rudra’s body. The words about drinking Soma echo *Ṛgveda* 8.48.3. There *amṛta* addresses the immortal one directly. Here the text reads *amṛtam*, taken as the object of the question about a mortal’s malice. Its exact connection is uncertain.
+
+Rudra swallows each thing by means of its own kind, earning the name *Mahāgrāsa*, the Great Devourer. The teaching then locates the gods and the vital breaths in the heart. Starting with the three measures of *Om*, it leads through a series of divine names to *Maheśvara*.
 
 ## 1.41
 
@@ -461,11 +463,13 @@ This numerical marker (`5 ||`) marks the conclusion of the fifth section (*Kha�
 
 ### Meaning
 
-To Rudra who is in fire, who is within the waters, who has entered herbs and creeping plants, who has fashioned all these worlds—to that Rudra, to Agni, be salutation! To Rudra who is in fire, Rudra who is within the waters, Rudra who has entered herbs and creeping plants, Rudra who has fashioned all these worlds—to that Rudra be salutation, salutation! Rudra who is in the waters, Rudra who is in herbs, Rudra who is in forest trees, Rudra by whom the universe is held aloft—twofold, threefold earth, holder and held—and the serpents in the atmosphere: to that Rudra indeed be salutation, salutation! Having served his crown and also what is the heart, *Pavamāna* impelling upward from the brain above the head—that indeed is Atharvan's head, the treasury of the gods (*devakośa*), thrown open; that the vital breath (*prāṇa*) guards, the head, food, and then the mind. Neither guarded by the divine folk of heaven, nor the intermediate regions, nor these earths—that in which all this is woven warp and woof, other than which there is nothing higher; neither before it nor beyond it is there anything, neither past nor future when it existed; pervading with a thousand feet and one head, he revolves around existence. From the Imperishable (*akṣara*) Time is born; from Time the All-Pervading (*vyāpaka*) is declared. For the All-Pervading Lord Rudra, enjoying repose—when Rudra sleeps, creatures are dissolved. When he breathes out, darkness arises; from darkness water; when water is churned with a finger, what is churned becomes cool; what is churned becomes foam; from foam the cosmic egg arises; from the egg Brahmā arises; from Brahmā wind; from wind *Oṃkāra*; from *Oṃkāra* *Sāvitrī*; from *Sāvitrī* *Gāyatrī*; from *Gāyatrī* the worlds arise. They worship austerity (*tapas*) and truth; they trickle honey that is constant. This indeed is supreme austerity: water, light, essence, nectar, Brahman, *Bhūr Bhuvaḥ Svaḥ Om*, salutation!
+To Rudra who is in fire, who is within the waters, who has entered herbs and creeping plants, who has fashioned all these worlds—to that Rudra, to Agni, be salutation! To Rudra who is in fire, Rudra who is within the waters, Rudra who has entered herbs and creeping plants, Rudra who has fashioned all these worlds—to that Rudra be salutation, salutation! Rudra who is in the waters, Rudra who is in herbs, Rudra who is in forest trees, Rudra by whom the universe is held aloft—twofold, threefold earth, holder and held—and the serpents in the atmosphere: to that Rudra indeed be salutation, salutation! Having attended to his crown and his heart, Atharvan the purifying one (*Pavamāna*) directs the movement upward from the brain to a point above the head. That indeed is Atharvan’s head, the treasury of the gods (*devakośa*), thrown open. The vital breath guards it, the head, the end, and also the mind. Neither guarded by the divine folk of heaven, nor the intermediate regions, nor these earths—that in which all this is woven warp and woof, other than which there is nothing higher; neither before it nor beyond it is there anything, neither past nor future when it existed; pervading with a thousand feet and one head, he revolves around existence. From the Imperishable (*akṣara*) Time is born; from Time the All-Pervading (*vyāpaka*) is declared. Lord Rudra pervades all, his mind set on enjoyment. When Rudra sleeps, creatures are drawn back into him. When he breathes out, darkness arises; from darkness water; when water is churned with a finger, what is churned becomes cool; what is churned becomes foam; from foam the cosmic egg arises; from the egg Brahmā arises; from Brahmā wind; from wind *Oṃkāra*; from *Oṃkāra* *Sāvitrī*; from *Sāvitrī* *Gāyatrī*; from *Gāyatrī* the worlds arise. They worship austerity (*tapas*) and truth; they trickle honey that is constant. This indeed is supreme austerity. Waters, light, essence, immortality, Brahman, earth, midspace, heaven. Homage!
 
 ### Explanation
 
-Section 6 combines cosmic immanence hymns (cf. *Śvetāśvatara* 2.17) with verses from the *Atharvaveda* (*10.2.26–27*, *Kena/Puruṣa* motifs) explaining the very title *Atharvaśiras* ("the head of Atharvan" as the *devakośa*, treasury of the gods, guarded by *prāṇa* and *manas*). It concludes with an archaic cosmogonic sequence tracing cosmic dissolution to Rudra's sleep and re-creation to his exhalation, churning darkness and waters into foam, the cosmic egg, Brahmā, *Vāyu*, *Oṃkāra*, *Sāvitrī*, *Gāyatrī*, and the manifest worlds, sealed by the *Mahānārāyaṇa* austerity formula (*āpo jyotī raso 'mṛtam brahma bhūr bhuvaḥ suvar om*).
+Having praised Rudra in fire, water and plants, the singers turn to the head of Atharvan, the image behind the title *Atharvaśiras*. The lines echo *Atharvaveda* 10.2.26–27 with differences in wording. Here *saṃsevya* means “having attended to,” where the Vedic verse has *saṃsīvya*, “having sewn together.” The Upanishad reads *śiro ’ntam* (“head, end”), whose sense is uncertain. The corresponding Vedic words are *śiro annam* (“head, food”).
+
+The account of creation begins with Rudra’s breath. Darkness gives rise to water, and churning turns the water to foam. The egg that forms from the foam gives rise to Brahmā. From him the sequence runs through wind, the sound *Om*, *Sāvitrī* and *Gāyatrī* to the worlds.
 
 ## 1.46
 
@@ -481,11 +485,15 @@ This numerical marker (`6 ||`) closes the sixth section (*Khaṇḍa* 6) of the 
 
 ### Meaning
 
-Whoever, a *brāhmaṇa*, studies this *Atharvaśiras*: if unversed in Veda, he becomes a Vedic scholar (*śrotriya*); if uninitiated, he becomes initiated (*upanīta*); he becomes purified by fire, purified by wind, purified by the sun, purified by the moon, purified by truth, purified by all; he becomes known by all the gods, meditated upon by all the Vedas, bathed in all sacred fords (*tīrthas*); by him all Vedic sacrifices have been performed; sixty thousand *Gāyatrīs*, a hundred thousand *Itihāsa-Purāṇas* and *Rudras*, and ten thousand *Praṇavas* become recited by him. He purifies the row of diners in sight (*cakṣuṣaḥ paṅktim*) and purifies up to seven generations of ancestors—so spoke the Blessed *Atharvaśiras*. Having recited it once, he becomes clean, pure, and fit for ritual action; having recited it a second time, he attains lordship over the hosts (*gaṇādhipatya*); having recited it a third time, he enters straight into [Rudra] himself—Om, Truth! Om, Truth!
+A *brāhmaṇa* who studies this *Atharvaśiras* becomes versed in the Veda even if he had no Vedic learning. Even if uninitiated, he becomes initiated. Fire purifies him, wind purifies him, the sun purifies him, the moon purifies him, truth purifies him, all things purify him. All the gods know him. All the Vedas contemplate him. He has bathed at every sacred ford and performed every sacrifice.
+
+It counts for him as sixty thousand recitations of the *Gāyatrī*, a hundred thousand recitations of the *Itihāsas*, *Purāṇas* and Rudra hymns, and ten thousand utterances of *Om*. He purifies the row of diners within his sight. He purifies generations up to the seventh. So says the blessed *Atharvaśiras*.
+
+Having recited it just once, he is clean, purified and fit to perform the rites. Reciting it a second time, he gains lordship over the hosts. Reciting it a third time, he enters [Rudra] himself. Om, truth! Om, truth!
 
 ### Explanation
 
-Section 7 delivers a traditional *phalaśruti* (fruit of recitation), equating study of the *Atharvaśiras* with Vedic initiation, pilgrimage, and massive mantra accumulation, and promising progressive attainment over one, two, or three recitations—culminating in direct entry (*anupraveśa*) into Rudra.
+The closing account of the fruits of recitation (*phalaśruti*) sets the study of this Upanishad beside initiation, pilgrimage and sacrifice. The preceding *ṣaṣṭisahasrāṇi* counts sixty groups of a thousand. Following that pattern, *śatasahasrāṇi* here counts a hundred groups of a thousand. The plural could also mean “hundreds of thousands.” The text says “up to the seventh” without specifying the direction in which the generations are counted. In the final promise the object of “enters” is understood from the praise of Rudra.
 
 ## 1.48
 

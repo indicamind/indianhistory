@@ -121,11 +121,11 @@ This concise fourth *sūtra* prescribes the threefold target meditation (*antarl
 
 ### Meaning
 
-Commentary I: Through the division into internal, external, and intermediate, the target (*lakṣya*) is threefold. There he states the mark of the internal target (*antarlakṣya*) and the fruit of its practice—*deha* ("body"). When *kuṇḍalinī*, propelled by the fires of *prāṇa*, gaze, and mind, pierces the downward-facing mouth of *suṣumnā* adorning the tip of the *mūlādhāra* triangle and enters within it, then, following forgetfulness of the outer and inner phenomenal world, the ascetic's inner organ attains the state of *nirvikalpa* Brahman; the sage, through *nirvikalpa* knowledge, becomes freed from conceptual constructions (*vikalpa*)—such is the meaning. What is the means to achieve it? To that he says *phāla* ("forehead"). Explaining the means of experiencing the bliss belonging to it, he concludes the internal target—*tarjanī* ("index finger"). One attains bliss not only in the two ear-passages, but likewise in the heart (v. 5). [Text:] In the middle of the body exists the *brahmanāḍī* called *suṣumnā*, of solar form and resembling the full moon. It runs from the *mūlādhāra* right up to the *brahmarandhra*. Within it, with the splendor of ten million flashes of lightning, subtle-limbed like a lotus-fiber, is she who is renowned as *kuṇḍalinī*. Having beheld her by the mind alone, a person is liberated through the destruction of all sins. If one continually beholds [light] in the special forehead-orb above the brow through the flashing forth of luminous *Tāraka-yoga*, one becomes perfected (*siddha*). In the two ear-openings unsealed/stopped by the tips of the index fingers, a hissing sound (*phūtkāraśabda*) arises there; when the mind abides there, beholding the locus of blue light between the eyes by inward vision, one attains unsurpassed bliss. Similarly one beholds it in the heart. Thus the mark of the internal target is to be meditated upon by seekers of liberation (v. 5).
+Commentary I: Through the division into internal, external, and intermediate, the target (*lakṣya*) is threefold. There he states the mark of the internal target (*antarlakṣya*) and the fruit of its practice—*deha* ("body"). When *kuṇḍalinī*, propelled by the fires of *prāṇa*, gaze, and mind, pierces the downward-facing mouth of *suṣumnā* adorning the tip of the *mūlādhāra* triangle and enters within it, then, following forgetfulness of the outer and inner phenomenal world, the ascetic's inner organ attains the state of *nirvikalpa* Brahman; the sage, through *nirvikalpa* knowledge, becomes freed from conceptual constructions (*vikalpa*)—such is the meaning. What is the means to achieve it? To that he says *phāla* ("forehead"). Explaining the means of experiencing the bliss belonging to it, he concludes the internal target—*tarjanī* ("index finger"). One attains bliss not only in the two ear-passages, but likewise in the heart (v. 5). [Text:] In the middle of the body exists the *brahmanāḍī* called *suṣumnā*, of solar form and resembling the full moon. It runs from the *mūlādhāra* right up to the *brahmarandhra*. Within it, with the splendor of ten million flashes of lightning, subtle-limbed like a lotus-fiber, is she who is renowned as *kuṇḍalinī*. Having beheld her by the mind alone, a person is liberated through the destruction of all sins. If one continually beholds [light] in the special forehead-orb above the brow through the flashing forth of luminous *Tāraka-yoga*, one becomes perfected (*siddha*). A hissing sound (*phūtkāraśabda*) arises in the two ear passages opened by the tips of the index fingers. When the mind rests there and one sees the place of blue light between the eyes through inward vision, one attains unsurpassed bliss. Similarly one beholds it in the heart. Thus the mark of the internal target is to be meditated upon by seekers of liberation (v. 5).
 
 ### Explanation
 
-Upaniṣadbrahmayogin glosses verse 5 in terms of *kuṇḍalinī* awakening and *nirvikalpa* absorption, while the Upanishad text itself describes the *suṣumnā* channel rising from *mūlādhāra* to *brahmarandhra*, the luminous *kuṇḍalinī* subtle as a lotus-filament, internal light above the forehead, inner *nāda* (*phūtkāra*) heard when closing the ears with the forefingers (*ṣaṇmukhī*-style), and blue light seen between the brows and in the heart.
+Upaniṣadbrahmayogin reads verse 5 as an account of the awakening of *kuṇḍalinī* and absorption free of distinctions. The Upanishad compares *kuṇḍalinī* to a lotus filament within the channel called *suṣumnā*. In the passage about the hissing sound, the supplied reading *unmīlita* means “opened”. The text then describes blue light between the eyes and a similar vision in the heart.
 
 ## 1.12
 
@@ -175,7 +175,7 @@ Commentary II. Doubt regarding the physical/elemental nature of the spaces of th
 
 ### Explanation
 
-Appayaśivācārya defends the Upanishad against a classic philosophical critique: why would non-dual Brahman appear as colored lights? He argues that external physical light cannot appear inside the body, that a single inner *ātman*-light refracts into varied hues through different *nāḍīs* (just as consciousness refracts across waking, dream, and sleep), and that such visions genuinely support liberation rather than mere *siddhi*-seeking.
+Appayaśivācārya compares the different colors of one inner light to the different experiences of one Self in waking, dream and deep sleep. He attributes the variety in each case to the channels called *nāḍīs*. The wording near the end is damaged. Reading *jyotiṣām akhaṇḍatvena* and *darśanaviṣayatvābhāvāt* gives the sense that the lights are not seen as an undivided whole. The following sentences explicitly distinguish an indirect aid to liberation from a direct one.
 
 ## 1.17
 
@@ -251,7 +251,7 @@ This brief gloss introduces Upaniṣadbrahmayogin's commentary on verse 10.
 
 ### Meaning
 
-Just like discrimination of external objects, discrimination of internal objects also depends on mind and eye—thus he says *sarvatra* ("everywhere"). "From beholding the reality stationed above them" means from beholding the higher *tāraka* target shining above the middle of the eyebrows. By what is it to be seen? Here: "joined with the mind." "Brahman itself" is to be contemplated as the higher *tāraka* target; because it is so, therefore [it is established]. Even though the white radiance shining in the brow-middle and other loci is mentally projected (*manaḥkalpita*), because Brahman is all-pervading and therefore present there as well, through firmness of conviction that "this very thing is Brahman," when the mind dissolves therein and relational imagination along with the imaginer ceases, *nirvikalpa* Brahman alone remains—such is the meaning. That radiance which is mentally conceived is Brahman; because it is so, therefore [inward vision joined with mind manifests *Tāraka*] (v. 10).
+Just like discrimination of external objects, discrimination of internal objects also depends on mind and eye—thus he says *sarvatra* ("everywhere"). "From beholding the reality stationed above them" means from beholding the higher *tāraka* target shining above the middle of the eyebrows. By what is it to be seen? Here: "joined with the mind." "Brahman itself" is to be contemplated as the higher *tāraka* target; because it is so, therefore [it is established]. Even though the white radiance shining in the brow-middle and other loci is mentally projected (*manaḥkalpita*), because Brahman is all-pervading and therefore present there as well, through firmness of conviction that "this very thing is Brahman," when the mind dissolves there and the imaginings that depend on the one imagining grow faint, *nirvikalpa* Brahman alone remains—such is the meaning. That radiance which is mentally conceived is Brahman; because it is so, therefore [inward vision joined with mind manifests *Tāraka*] (v. 10).
 
 ### Explanation
 
@@ -325,7 +325,7 @@ Because of that *śruti*. He praises the yogin established in that *mudrā*—*t
 
 ### Explanation
 
-The commentator supports the Upanishad's praise of the *Śāmbhavī* sage with parallel traditional verses celebrating the sanctifying power of a *brahmavid*'s footsteps and glance.
+The two quotations describe the purifying power of the sage’s footsteps and glance. The second has the unusual reading *svecarā*. The translation takes it as *khecarāḥ*, “those who move in the sky”, paired with *bhūcarāḥ*, “those who move on earth”.
 
 ## 1.32
 
@@ -451,11 +451,11 @@ The commentator clarifies that *sarvakāmāpti* addresses seekers with worldly a
 
 ### Meaning
 
-By Upaniṣadbrahmayogin, disciple of Śrī Vāsudevendra, this commentary on the *Advaya Upaniṣad*, directed toward Īśvara, was written; this commentary-work on the *Advaya Upaniṣad* is declared to be the eightieth.
+Upaniṣadbrahmayogin, disciple of Śrī Vāsudevendra, wrote this commentary on the *Advaya Upaniṣad* with the Lord as its subject. The measure given for the commentary is eighty.
 
 ### Explanation
 
-This verse preserves Upaniṣadbrahmayogin's personal colophon naming his guru Śrī Vāsudevendra and indexing this text within his complete commentary series on the *Muktika* Upanishads.
+Upaniṣadbrahmayogin names his teacher and gives the figure *aśītiḥ*, “eighty”. Here *grantha* appears to refer to the extent of the commentary. The separate colophon in 1.46 gives the work’s place in the collection as fifty-third.
 
 ## 1.45
 
@@ -471,7 +471,7 @@ The *Śukla Yajurveda* peace invocation is recited at the conclusion of the text
 
 ### Meaning
 
-Om. Peace, peace, peace. Thus is completed the *Advayatārakopaniṣad-vivaraṇa*, filling the fifty-third place in the *Śāstravivaraṇa* on the *Īśa* and other 108 Upanishads. Thus ends the *Advayatārakopaniṣad-bhāṣya* among the works of Appayaśivācārya, disciple of Śrīmat Sundareśvaratātācārya. Om.
+Om. Peace, peace, peace. Thus is completed the *Advayatārakopaniṣad-vivaraṇa*, the fifty-third work in the *Śāstravivaraṇa* on the 108 Upanishads beginning with the *Īśa*. Thus ends the *Advayatārakopaniṣad-bhāṣya* among the works of Appayaśivācārya, disciple of Śrīmat Sundareśvaratātācārya. Om.
 
 ### Explanation
 

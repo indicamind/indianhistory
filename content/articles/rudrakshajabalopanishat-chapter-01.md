@@ -71,11 +71,11 @@ Bhuśuṇḍa structures the verse discourse around five practical questions: bo
 
 ### Meaning
 
-For a thousand divine years my eyes were opened [held unblinking]; from the eyelids drops of water fell onto the earth.
+I held my eye open for thousands of divine years. Drops of water fell from my eyelids to the earth.
 
 ### Explanation
 
-Continuing the origin narrative in verse, Kālāgnirudra describes holding his gaze fixed for a thousand divine years (*divyavarṣasahasrāṇi*), causing tears to fall from his eyelids (*akṣipuṭābhyām*) onto the earth. Note that while 1.4 describes his eyes as closed (*nimīlitākṣa*), 1.6 uses *unmīlitam* ("opened"), reflecting two complementary descriptions of intense yogic concentration preserved together in the text.
+The verse uses the plural *sahasrāṇi*, “thousands.” Here Kālāgnirudra speaks of opening his eye (*unmīlitam*). In the prose account at 1.4 he closes his eyes. Both accounts trace the beads to the drops that fell to earth.
 
 ## 1.7
 
@@ -101,21 +101,21 @@ Verses 1.8–1.10 escalate the merit (*puṇya*) from visual contact (*darśana*
 
 ### Meaning
 
-A person obtains a hundred *koṭis* [a billion] of merits from wearing it, and a hundred thousand *lakṣa-koṭis* and a hundred *lakṣa-koṭis*—
+By wearing it a person gains a hundred *koṭis* of merit. Thousands of *lakṣa-koṭis* and hundreds of *lakṣa-koṭis*—
 
 ### Explanation
 
-This hyperbolically large enumeration leads directly into the next verse, emphasizing the incalculable merit multiplied when *rudrākṣa* is combined with *japa*.
+A hundred *koṭis* amounts to a billion. For the recitation described in the next verse, the text counts in still larger units. One *lakṣa-koṭi* is a hundred thousand times ten million.
 
 ## 1.10
 
 ### Meaning
 
-From reciting *japa* while wearing *rudrākṣa* a person obtains [that immeasurable] merit. That which is the size of an *āmalaka* (*dhātrīphala*) fruit is declared the best (*śreṣṭha*).
+that is the merit a person gains by reciting mantras while wearing *rudrākṣa*. A bead the size of an Indian gooseberry (*dhātrīphala*) is declared the best.
 
 ### Explanation
 
-Having concluded the merit of *japa* with *rudrākṣa* beads, the text turns to physical grading by size (1.10–1.11). A bead matching the Indian gooseberry (*āmalaka* / *dhātrīphala*) is ranked highest.
+The opening words complete the account of the reward for *japa*, repeated recitation. The text then grades the beads by size, beginning with the largest of three fruit and seed comparisons.
 
 ## 1.11
 
@@ -135,7 +135,7 @@ Completing the three-tier size scale, jujube-sized beads are medium and small ch
 
 ### Explanation
 
-Verses 1.12–1.14 correlate natural color variations of *rudrākṣa* beads with the fourfold *varṇa* order. (In the Sanskrit text, *vṛthā jātāḥ* appears as an archival transcription variant for *vṛkṣā jātāḥ*, "trees arose.")
+The next two verses connect bead colors with the four *varṇas*. The reading here is *vṛthā*, “in vain.” The translation tentatively reads *vṛkṣāḥ*, “trees,” in view of the account of their origin in 1.7.
 
 ## 1.13
 
@@ -181,61 +181,61 @@ Completing the six disqualifications (worm-eaten, split, cracked, ridgeless, sca
 
 ### Meaning
 
-That [hole] made by human effort is medium (*madhyama*). Even, smooth, firm, and stout beads one should wear on a linen or silk thread (*kṣaumasūtra*).
+A hole made by human effort gives the bead a middle rank. One should wear even, smooth, firm, large beads on a linen thread.
 
 ### Explanation
 
-Artificially bored beads remain acceptable as secondary (*madhyama*), and *kṣaumasūtra* (woven silk or linen cord) is prescribed for stringing, avoiding ordinary impure cords.
+The term *kṣaumasūtra* names the thread used to string the beads. The ranking distinguishes a hole made by hand from the natural opening praised in 1.16.
 
 ## 1.18
 
 ### Meaning
 
-With a gentle, whole body—ordinary [good beads] the discerning one [selects]; that on which a line appears shining like a streak of gold on a touchstone (*nikaṣe hemarekhābhā*)—
+The discerning person should wear ordinary beads over the whole body, gently. A bead that leaves a mark on a touchstone like a streak of gold—
 
 ### Explanation
 
-The test of an exceptional bead uses a jeweler's touchstone (*nikaṣa*) simile: its natural clefts or lines gleam like pure gold against dark stone.
+The opening words are difficult. This reading carries the verb “wear” forward from 1.17 and takes *saumyena* to suggest gentleness. The next test concerns the mark a bead makes on a touchstone (*nikaṣa*).
 
 ## 1.19
 
 ### Meaning
 
-One should know that bead to be supreme (*uttama*), to be worn by worshipers of Śiva. One should bear a single *rudrākṣa* on the topknot (*śikhā*), and three hundred on the head.
+one should recognize that bead as the finest. Worshippers of Śiva should wear it. One should wear a single *rudrākṣa* on the topknot and three hundred on the head.
 
 ### Explanation
 
-Transitioning to placement and bead counts (1.19–1.24), the text prescribes one *rudrākṣa* in the *śikhā* and a crown or garland of three hundred on the head.
+The mark like gold described in 1.18 identifies the finest bead. The text then counts separately the beads worn in the topknot (*śikhā*) and on the head.
 
 ## 1.20
 
 ### Meaning
 
-One should wear thirty-six on the neck (*gala*), sixteen on each upper arm (*bāhu*), twelve on each wrist (*maṇibandha*), and five hundred across the shoulders and chest (*skandha*).
+One should place thirty-six beads around the neck, sixteen on each upper arm and twelve at the wrist. One should wear five hundred on the shoulder.
 
 ### Explanation
 
-These traditional numeric placements mirror sacred Śaiva numbers (such as thirty-six *tattvas* at the throat and twelve Ādityas at the wrists), turning the body into a living mandala of Rudra.
+The repeated *ṣoḍaśa ṣoḍaśa* distributes sixteen to each arm. The verse distinguishes the upper arm (*bāhu*), wrist (*maṇibandha*) and shoulder (*skandha*).
 
 ## 1.21
 
 ### Meaning
 
-One should fashion a sacred thread (*upavīta*) as a garland of one hundred and eight beads, or of two strands, three strands, or five strands—
+One should make a garland of a hundred and eight beads to serve as a sacred thread. Two strands, three strands, five strands—
 
 ### Explanation
 
-The *yajñopavīta* (sacred thread) or chest-garland uses the standard 108-bead count, or multi-strand strings of two, three, or five rows.
+The count of 108 applies to the sacred thread (*upavīta*). The series of strand counts begins here and continues into the instruction about the neck in 1.22.
 
 ## 1.22
 
 ### Meaning
 
-Or seven strands one may wear around the throat (*kaṇṭhadeśa*), and also in a diadem (*mukuṭa*), in earrings (*kuṇḍala*), or in an ear-pendant and necklace (*karṇikāhāraka*).
+or seven strands one should wear around the throat. One may also wear the beads in a crown, in earrings, or in ear pendants and a necklace.
 
 ### Explanation
 
-The Upanishad permits *rudrākṣa* to be fashioned into every major personal ornament—crown, ear-ornaments, and multi-strand necklets—so the wearer remains continuously adorned with them.
+The four choices for the neck are two, three, five or seven strands. The list then turns to other ornaments in which the beads can be set.
 
 ## 1.23
 
@@ -371,31 +371,31 @@ Continuing the praise of the six-faced bead, the text notes a second tradition a
 
 ### Meaning
 
-A seven-faced (*saptavaktra*) *rudrākṣa* has the Seven Mothers (*Saptamā* / *Saptamātṛkās*) as its presiding deity; by wearing it there arises great prosperity and supreme great health—
+The seven-faced *rudrākṣa* is under the protection of the Seven, possibly the Seven Mothers. Wearing it brings great prosperity and excellent health,
 
 ### Explanation
 
-Seven faces are linked to the Seven Mothers (*saptamādhidaivatam*), conferring well-being, abundance, and, as continued in 1.37, intellectual wealth.
+The designation *saptamādhidaivatam* is unclear. The reference to the Eight Mothers in 1.37 suggests the Seven Mothers here, though the word for mothers is missing. The list of benefits continues in the next verse.
 
 ## 1.37
 
 ### Meaning
 
-And great wealth of knowledge, and one is always pure from wearing it. An eight-faced (*aṣṭavaktra*) *rudrākṣa* has the Eight Mothers (*Aṣṭamātṛkās*) as its presiding deity—
+and a great wealth of knowledge. By wearing it one is always pure. The eight-faced *rudrākṣa* has the Eight Mothers as its presiding deities.
 
 ### Explanation
 
-Closing the seven-faced fruit and introducing the eight-faced bead, the verse associates the latter with the eight *Mātṛkās* (*aṣṭamātṛ-adhidaivatam*).
+The first line completes the benefits of the seven-faced bead. The second introduces the eight-faced bead and its association with the eight *Mātṛkās*.
 
 ## 1.38
 
 ### Meaning
 
-And is dear to the eight *Vasus*, and brings the favor of Gaṅgā; by wearing it, those speakers of truth become pleased with him.
+The bead is dear to the eight Vasus and gives pleasure to Gaṅgā. When one wears it, these speakers of truth are pleased.
 
 ### Explanation
 
-Eight faces further link to the eight *Vasus* (Vedic elemental deities) and Gaṅgā, inspiring honesty and gaining the goodwill of upright people.
+The most recent divine names are the eight Vasus and Gaṅgā. The phrase *ime satyavādinaḥ*, “these speakers of truth,” appears to refer back to those just named.
 
 ## 1.39
 
@@ -461,7 +461,7 @@ Concluding the fourteen-face catalog, the fourteen-faced bead is tied directly t
 
 ### Meaning
 
-A person should avoid alcohol, meat, garlic, onion, drumstick (*śigru*), *śleṣmātaka* fruit, and village-pig (*viḍvarāha*) as unfit to eat.
+A person should avoid alcohol, meat, garlic, onion, drumstick (*śigru*), *śleṣmātaka* fruit, and the filth-eating village pig (*viḍvarāha*) as unfit to eat.
 
 ### Explanation
 
@@ -491,11 +491,11 @@ This concluding verse locates the entire Hindu pantheon within the anatomy of a 
 
 ### Meaning
 
-Then Sanatkumāra asked Lord Kālāgnirudra: "Teach me, O Blessed One, the rule for wearing *rudrākṣa*." At that time Nidāgha, Jaḍabharata, Dattātreya, Kātyāyana, Bharadvāja, Kapila, Vasiṣṭha, Pippalāda, and others also came together around Kālāgnirudra and spoke. Then Kālāgnirudra said: "For what purpose have you come?" "All of us desire to hear the rule for wearing *rudrākṣa*," they replied. Then Kālāgnirudra spoke: "In the world *rudrākṣas* are renowned as born from Rudra's eye. Indeed Sadāśiva, having performed dissolution at the time of cosmic destruction, closes the eye of dissolution; from that eye *rudrākṣas* were born—so it is said. Therefore comes their nature as *rudrākṣa*," declared Kālāgnirudra. "When that *rudrākṣa* is made the subject of speech [uttered], one obtains the fruit obtained by gifting ten cows. This indeed is the *rudrākṣa* radiant with ash (*bhasmajyotī rudrākṣa*). Merely by touching that *rudrākṣa* with the hand and wearing it, there is the fruit of gifting two thousand cows. When that *rudrākṣa* is worn on the ears, there is the fruit of gifting eleven thousand cows, and one attains the state of the Eleven Rudras. When that *rudrākṣa* is worn on the head, there is the fruit of gifting ten million (*koṭi*) cows. The fruit of these places [especially] on the ears cannot be adequately told," he declared. "Whoever studies this *Rudrākṣajābāla Upanishad* daily—whether child or youth—becomes great; he becomes a teacher (*guru*), an instructor of all mantras. With these very beads one should perform fire-offering (*homa*), and with these very beads worship (*arcana*). Likewise, obtained from a guru, one should tie the demon-slaying, death-delivering (*mṛtyutāraka*) bead on the throat, arm, or topknot. Even the earth with its seven continents does not suffice as a teacher's fee (*dakṣiṇā*); therefore, with faith one should give whatever cow one can—that becomes the *dakṣiṇā*. A *brāhmaṇa* who studies this Upanishad in the evening destroys the sin committed during the day; studying it at midday destroys the sin committed over six births; applying it evening and morning destroys the sin committed over many births. He attains the fruit of reciting six hundred million *Gāyatrīs*. He becomes purified from the mortal sins of killing a *brāhmaṇa*, drinking liquor, stealing gold, violating a teacher's bed, and associating with such offenders. He attains the fruit of all sacred fords (*tīrthas*); he is purified from conversing with the fallen; he purifies a hundred thousand rows of diners; he attains union with Śiva (*śivasāyujya*); and he does not return again, he does not return again—thus Om, Truth, such is the Upanishad."
+Then Sanatkumāra asked the revered Kālāgnirudra, “Lord, teach me the rule for wearing *rudrākṣa*.” At that time Nidāgha, Jaḍabharata, Dattātreya, Kātyāyana, Bharadvāja, Kapila, Vasiṣṭha, Pippalāda and others also gathered around Kālāgnirudra and spoke. Kālāgnirudra asked, “What brings you here?” They answered, “We all want to hear the rule for wearing *rudrākṣa*.” Then Kālāgnirudra said, “The world knows *rudrākṣas* as born from Rudra’s eye. At the time of dissolution, once Sadāśiva has dissolved the world, he closes the eye of destruction. From that eye the *rudrākṣas* were born.” That, Kālāgnirudra explained, is how they came to be called *rudrākṣas*. He continued, “When a person speaks of a *rudrākṣa*, he enjoys the reward of giving ten cows. This is the *rudrākṣa* radiant with ash. Simply touching the bead with the hand and wearing it brings the reward of giving two thousand cows. Wearing it on the ears brings the reward of giving eleven thousand cows, and one attains the state of the eleven Rudras. Wearing it on the head brings the reward of giving ten million cows. Of these places, the reward for wearing it on the ears is beyond telling. Whoever studies this *Rudrākṣajābāla Upanishad* daily and knows it, whether a child or a young man, becomes great. He becomes a teacher who instructs others in all the mantras. With these very beads one should perform the fire offering and with them conduct worship. One should tie the bead obtained through the teacher around the throat, on the arm or in the topknot. It destroys demons and carries the wearer beyond death. Even the earth with its seven continents would fall short as a teacher’s fee. So whatever cow one gives in faith serves as that fee. A brahmin who studies this Upanishad in the evening destroys the sin committed during the day. Studying it at noon destroys the sin of six births. Reciting it evening and morning destroys the sin of many births. He gains the reward of reciting the Gāyatrī six hundred million times. He is purified of the sins of killing a brahmin, drinking liquor, stealing gold, having intercourse with his teacher’s wife and associating with those who do these things. He enjoys the reward of all the sacred fords. He is purified of the fault of speaking with a fallen person. He purifies a hundred thousand rows of diners. He attains union with Śiva and does not return again, does not return again.” Thus, Om, truth. Thus ends the Upanishad.
 
 ### Explanation
 
-This closing prose section introduces a second assembly of great Vedāntic and yogic sages—Sanatkumāra, Nidāgha, Jaḍabharata, Dattātreya, Kapila, and others—receiving the *Rudrākṣajābāla* teaching. Reinterpreting the origin myth in cosmic terms (Sadāśiva closing his eye of *saṃhāra* at dissolution), Kālāgnirudra ranks the merit of wearing *rudrākṣa* on the hand, ears, and head, prescribes its use in *homa* and *arcana* after formal reception from a guru, and closes with an expansive *phalaśruti* promising purification even from the five *mahāpātakas* (mortal sins) and final liberation as *śivasāyujya* without rebirth.
+This second gathering hears how Rudra closes his eye at the dissolution of the world. The name of the bead links Rudra to the word *akṣa*, “eye.” The term *mṛtyutāraka* means that the bead carries the wearer beyond death. In the closing account of the rewards of study, six thousand *lakṣas* of Gāyatrī recitations amount to six hundred million. The final promise is union with Śiva (*śivasāyujya*) and freedom from rebirth.
 
 ## 1.49
 

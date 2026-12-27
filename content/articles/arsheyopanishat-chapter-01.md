@@ -23,17 +23,17 @@ Each seer proposes a progressively subtler intuition of Brahman—starting with 
 
 Ārṣeya Upaniṣad.
 
-Om. The seers (*ṛṣis*) indeed held a *brahmodya* (contest on Brahman), conversing with one another. Among them Viśvāmitra, deeming himself victorious, spoke: "What lies between heaven and earth, as it were unattained yet pervading all—what thunders here and there like space, flashing with lightning and rumbling—that is Brahman." Its explanation is this: though they burn it with fires, flood it with waters, bind it with thongs, strike it with straps, pierce it with iron hammers, dig at it with needles, split it with pegs, smear it with *paḍvīśikā* paste, hew it with clay, and plow it with axes—they cannot prevail over it at all; we cannot master it, nor pass beyond it.
+Om. The seers (*ṛṣis*) indeed held a *brahmodya* (contest on Brahman), conversing with one another. Among them Viśvāmitra, thinking he could win, spoke: "What lies between heaven and earth, seemingly reaching nothing yet extending everywhere—what thunders here and there like space, flashing with lightning and rumbling—that is Brahman." Its explanation is this: though they burn it with fires, flood it with waters, stitch it with thongs, tie it with straps, strike it with iron hammers, pierce it with needles, drive stakes into it, bore into it with tools, smear it with clay, hew it with adzes and plough it with ploughshares—they cannot prevail over it at all; we cannot master it, nor pass beyond it.
 
 ### Explanation
 
-Viśvāmitra opens the *brahmodya* by identifying Brahman with the vast mid-space (*antarikṣa*) filled with thunder and lightning, emphasizing its invulnerability to every physical tool or elemental force.
+Viśvāmitra challenges the seers to imagine applying one tool after another to the space between heaven and earth. The name of the tool used for boring, printed as *paṛvīśikā*, is uncertain.
 
 ## 1.2
 
 ### Meaning
 
-That Jamadagni did not accept; he regarded that as afflicted/limited (*ārtam*), since they approach it by way of what lies between, as though it were a mere appendage between heaven and earth. He said: "This indeed is merely the mid-region (*antarikṣa*) which you have thus explained! Yet I see His greatness here—namely what is dependent upon this. Whoever knows what is dependent upon this and worships it accordingly becomes firmly grounded in it. Whoever without knowing worships what is dependent upon it breaks down and meets affliction (*ārtim*); therefore one should worship it only thus."
+That Jamadagni did not accept; he regarded that as subject to limitation (*ārtam*), since they approach it by way of what lies between, as though it were a mere appendage between heaven and earth. He said: "This indeed is merely the mid-region (*antarikṣa*) which you have thus explained! Yet I see His greatness here—namely what is dependent upon this. Whoever knows what is dependent upon this and worships it accordingly becomes firmly grounded in it. Whoever without knowing worships what is dependent upon it breaks down and meets affliction (*ārtim*); therefore one should worship it only thus."
 
 ### Explanation
 
@@ -43,7 +43,7 @@ Jamadagni critiques Viśvāmitra's identification as spatially bounded (*ārtam*
 
 ### Meaning
 
-Another asked him: "What then do you regard as unafflicted/unlimited (*anārtam*)?" He replied: "That which, having no support in heaven and earth, they neither reach, nor perceive, nor attain. Its explanation is this: here and there cosmic egg-shells (*aṇḍakośāḥ*) arise, yet it neither falls, nor dissolves, nor stumbles, nor turns around; running after it, none find it or behold it. Concerning this One, some call it the Waters, some Darkness (*tamas*), some Light (*jyotis*), some Space (*avakāśa*), some the Supreme Ether (*paramaṃ vyoma*), and some the Self (*Ātman*)."
+Another asked him: "What then do you regard as free of limitation (*anārtam*)?" He replied: "That which, having no support in heaven and earth, they neither reach, nor perceive, nor attain. Its explanation is this: here and there cosmic egg-shells (*aṇḍakośāḥ*) arise, seemingly without falling into trouble, coming apart, stumbling or turning back; running after it, none find it or behold it. Concerning this One, some call it the Waters, some Darkness (*tamas*), some Light (*jyotis*), some Space (*avakāśa*), some the Supreme Ether (*paramaṃ vyoma*), and some the Self (*Ātman*)."
 
 ### Explanation
 
@@ -65,11 +65,11 @@ Bharadvāja rejects Jamadagni's account as still conceptually tied to the dualit
 
 Another asked him: "What then do you regard as unafflicted?" He said: "The flame that blazes in this solar orb—whirling, gleaming, fiercely burning, intensely shining, licking like tongues of fire—that alone is my Brahman. Its explanation is this: verily it reaches across the farthest distances; it is wholly accomplished, measured out, and as approached they behold it as the Self itself. If anyone tries to grasp it as though approaching it—lo, it flickers, flees, leaps away, clings elusively, and they never attain it. Near yet far, nearer than near yet distant—none reaches its greatness."
 
-That Gautama did not accept, seeing that [people] as it were regard this in turns as afflicted and motionless, deluded in their understanding—just as these Puṇḍras, Suhmas, Kulumbhas, Daradas, and Barbaras do, who without true understanding rush straight toward it [as mere fire/sun]. "Yet I worship His greatness: the golden *Puruṣa* within this [solar orb], golden-hued, golden-bearded, gleaming to the very tips of his nails. Whoever worships Him thus stands above all beings, attains full lifespan, and becomes preeminent. Nor indeed does this supreme One rise too high [away]; whoever worships Him seeing Him rise overly high becomes degraded, breaks down, and meets affliction; whoever knows Him rising together with the supreme and worships accordingly attains the Supreme Light, attains full lifespan, and becomes preeminent—whoever worships Him thus."
+That Gautama did not accept, seeing that [people] as it were regard this in turns as afflicted and motionless, deluded in their understanding—just as these Puṇḍras, Suhmas, Kulumbhas, Daradas, and Barbaras do, who cannot reach it at once without understanding. "Yet I worship His greatness: the golden *Puruṣa* within this [solar orb], golden-hued, golden-bearded, gleaming to the very tips of his nails. Whoever worships Him thus stands above all beings, attains full lifespan, and becomes preeminent. He does not rise beyond the highest. Whoever contemplates him as rising beyond the highest becomes degraded, breaks down, and meets affliction; whoever knows Him rising in the wake of the highest and worships accordingly attains the Supreme Light, attains full lifespan, and becomes preeminent—whoever worships Him thus."
 
 ### Explanation
 
-Bharadvāja proposes the solar flame (echoing *Kena Upaniṣad* paradoxes of "near yet far"), which Gautama criticizes because uninstructed peoples (citing outer regions such as Puṇḍra, Suhma, Darada, and Barbara) mistake the physical sun/fire for the Ultimate; Gautama counters with the *Chāndogya* teaching of the Golden *Puruṣa* within the solar orb (*hiraṇmayaḥ puruṣaḥ*).
+The speaker distinguishes the golden person within the disc from the light that dazzles the eye. The syntax around the names of the peoples and the change of number after ‘all beings’ are uncertain. The repeated terms *ati* and *anu* distinguish going beyond from following.
 
 ## 1.6
 
@@ -87,31 +87,31 @@ Pressed further, Gautama moves from the solar *Puruṣa* to an elusive, paradoxi
 
 That Vasiṣṭha did not accept: "Since these are grasped merely as flashing and vanishing mutually, they speak of them abruptly as it were; none in truth attains the Supreme thus, as though devoid of knowledge. Those who truly know behold this within! See its greatness, understand these things! Whoever thus worships these beholding only His greatness attains that greatness, attains full lifespan, and becomes preeminent. Whoever worships these as merely passing away, not attaining the Supreme, never goes to the Supreme—he becomes degraded, breaks down, and dies. Whereas whoever worships these as culminating in the Supreme becomes the Supreme itself, attains full lifespan, and becomes preeminent."
 
-Another asked him: "What then do you regard as unafflicted?" [Vasiṣṭha replied:] "Like great insight (*mahāvijñāna*), like discernment through understanding—where one perceives 'thus, thus!'—and then 'not this, not this!' (*neti neti*) beyond 'thus, thus.' This very Self (*Ātman*) is endless, unaging, shoreless—neither outer, dear one, nor inner—all-knowing, of the nature of light, all-consuming, all-pervading, inner light (*antarjyotis*), experiencer of the universe, controller of all, ruler of all; casting everything into Himself, nothing whatsoever attains/overpowers Him."
+Another asked him: "What then do you regard as unafflicted?" [Vasiṣṭha replied:] "Like great insight (*mahāvijñāna*), like discernment through understanding—where one perceives 'thus, thus!'—and then 'not this, not this!' (*neti neti*) beyond 'thus, thus.' This very Self (*Ātman*) is endless, unaging, shoreless—neither outer, dear one, nor inner—all-knowing, of the nature of light, all-consuming, all-pervading, inner light (*antarjyotis*), experiencer of the universe, controller of all, ruler of all; casting everything into Himself, no one can reach him."
 
 ### Explanation
 
-Vasiṣṭha delivers the climax of the *brahmodya*: transcending even fleeting flashes of awareness, he invokes the *Bṛhadāraṇyaka* dialectic of *neti neti* ("not this, not this") to point to the shoreless, non-dual *Ātman*—*antarjyotis*, *sarvavid*, and *sarvasyeśānaḥ*—which nothing external can objectify or limit.
+Vasiṣṭha asks where the flashes go when they vanish. He then sets the judgments ‘thus, thus’ beside the repeated denial *neti neti*. The closing description calls the Self the light within, though it has just denied that the Self lies inside or outside. The last verb before this description ends is obscure.
 
 ## 1.8
 
 ### Meaning
 
-To be praised beyond the highest, delighting within all the worlds—whom the Kuśikas attained, Agni Vaiśvānara born of cosmic order (*ṛta*), in order to approach Him. (1)
+May I approach the one greater than the highest, worthy of praise, who delights within all worlds, Agni Vaiśvānara born of truth, whom the Kuśikas attained. (1)
 
 ### Explanation
 
-This archaic *triṣṭubh* verse invokes Agni Vaiśvānara ("universal fire"), celebrated by the Kuśika clan (Viśvāmitra's lineage), as the immanent divine presence.
+The closing *gamadhyayī* appears to express approaching. This reading takes the Kuśikas as an example to follow. Reading *na* as a negative would mean that even the Kuśikas failed to reach him.
 
 ## 1.9
 
 ### Meaning
 
-In battle after battle we invoke Him, the victorious warrior Indra, the choice one, conqueror indeed for the protection of peoples—much-invoked, worthy of praise, all-knowing. (2)
+In battle after battle we invoke Him, the victorious warrior Indra, the choice one, conqueror of all for the protection of peoples—much-invoked, worthy of praise, all-knowing. (2)
 
 ### Explanation
 
-This *Ṛgvedic*-style stanza praises Indra as protector and all-knower (*viśvavedas*) in conflict.
+The source breaks the epithet *satrāsāham*, ‘conquering all’, across three printed groups. The final *m* belongs to the epithet, and *avase* expresses the purpose of the invocation.
 
 ## 1.10
 

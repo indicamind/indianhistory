@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Ayodhya Kanda, From Ayodhya through Kosala"
-excerpt: "Rama accepts fourteen years of exile to keep his father’s pledge. Sita and Lakshmana go with him. At the Tamasa they slip away from the sleeping citizens and travel on through Kosala."
+title: "Valmiki Ramayana — Ayodhya Kanda, Rama Reaches Chitrakuta"
+excerpt: "Rama accepts fourteen years of exile to keep his father’s pledge. He crosses the Ganga and Yamuna with Sita and Lakshmana. They build a home at Chitrakuta while Sumantra takes Rama’s message back to Ayodhya."
 scriptureChapterFor: valmiki-ramayana
 chapter: 2
-publishedThroughVerse: 1937
+publishedThroughVerse: 2301
 tags: [Scriptures, Ramayana, Valmiki, Ayodhya Kanda]
 textSourceHash: 33afbc2817257d6f5ff76bd0dcd8b246ef7533d7b7c8cd5cf368bafb2310d589
 ---
@@ -22,7 +22,9 @@ Sita tells Rama that anywhere with him is heaven. Lakshmana asks to lead the way
 
 Rama asks for bark garments in place of the army his father would send with him. Sita stands with a piece of bark in her hand until Rama ties it over her silk. As they leave, Sumantra hears two commands from opposite sides. Dasharatha cries out for him to stop and Rama tells him to drive on. Back in the palace Sumitra comforts Kausalya. On the road elderly Brahmins appeal to the horses themselves to turn back. [1]
 
-Rama sees the people of Ayodhya asleep beneath the trees. To spare them another night in the open, he asks Sumantra to lay a false trail. The townspeople lose the chariot tracks and return to grieving families. Meanwhile Rama points out to Sita the country that Manu once gave to Ikshvaku. This translation covers Ayodhya Kanda 2.1.1–2.49.18, entries 2.1–2.1937 in this reader. [1]
+Rama sees the people of Ayodhya asleep beneath the trees. To spare them another night in the open, he asks Sumantra to lay a false trail. The townspeople lose the chariot tracks and return to grieving families. Meanwhile Rama points out to Sita the country that Manu once gave to Ikshvaku. [1]
+
+At the Ganga, Guha welcomes his friend Rama and brings him banyan sap to mat his hair. Rama sends Sumantra home with messages for the royal family. At Prayaga, Bharadvaja tells the travellers where to build a raft to cross the Yamuna. They reach Chitrakuta, where Lakshmana builds a hut and Rama performs the rites of entry. In Ayodhya people crowd round the returning chariot to ask Sumantra where Rama is. This translation covers Ayodhya Kanda 2.1.1–2.57.34, entries 2.1–2.2301 in this reader. [1]
 
 ## 2.1
 
@@ -19394,6 +19396,3646 @@ So the descendant of Ikshvaku went on his way, speaking gently to the charioteer
 
 The words for “voice” and the first “that” run together here. The repeated expression *taṃ tam* suggests a succession of topics.
 
+## 2.1938
+
+### Meaning
+
+After travelling through the lovely, broad lands of Kosala, Lakshmana’s wise elder brother turned towards Ayodhya, joined his palms and spoke,
+
+### Explanation
+
+Rama turns back towards the distant capital to take formal leave of it.
+
+## 2.1939
+
+### Meaning
+
+“Finest of cities, guarded by the descendants of Kakutstha, I take leave of you and of the gods who dwell in you and watch over you.
+
+### Explanation
+
+The farewell addresses the city as a living presence alongside its guardian deities.
+
+## 2.1940
+
+### Meaning
+
+“When my stay in the forest is over and I owe the king nothing more, I shall see you again, reunited with my mother and father.”
+
+### Explanation
+
+Rama treats the completion of exile as payment of a debt to his father.
+
+## 2.1941
+
+### Meaning
+
+Then, his eyes coppery red, his face wet with tears, he raised his right arm and spoke sadly to the people of the countryside,
+
+### Explanation
+
+The people he now addresses live outside the capital.
+
+## 2.1942
+
+### Meaning
+
+“You have shown me all the sympathy and kindness I could ask. The longer sorrow lasts the worse it is. Go and see to your affairs.”
+
+### Explanation
+
+Rama again advises against prolonging grief, as he did when he urged the driver on at 2.1685.
+
+## 2.1943
+
+### Meaning
+
+The people bowed to the great prince and walked round him keeping him on their right. Lamenting bitterly, they came to a halt in scattered groups.
+
+### Explanation
+
+Their final circuit of Rama is a gesture of respect before they let him go.
+
+## 2.1944
+
+### Meaning
+
+As they lamented, still not satisfied with looking at him, Rama passed out of their sight like the sun at nightfall.
+
+### Explanation
+
+The people have stopped, but their desire to keep looking at Rama remains.
+
+## 2.1945
+
+### Meaning
+
+Then came lands rich in grain and wealth, peaceful, home to generous people, lovely and secure from danger on every side, dotted with shrines and sacrificial posts,
+
+### Explanation
+
+The description of Kosala stretches over three verses, beginning with the wealth and piety of its inhabitants.
+
+## 2.1946
+
+### Meaning
+
+with gardens and mango groves, abundant pools of water, crowds of people content and well fed, and herd upon herd of cattle,
+
+### Explanation
+
+The pools, cattle and flourishing groves make the prosperity of the country visible.
+
+## 2.1947
+
+### Meaning
+
+lands worthy of a king’s notice, resounding with Vedic chants. In his chariot that tiger among men passed beyond these lands of Kosala.
+
+### Explanation
+
+The name of the country comes at the end of the long description. The word for kings is split between two forms.
+
+## 2.1948
+
+### Meaning
+
+The most steadfast of men travelled through the midst of a happy, thriving kingdom, full of delightful gardens, fit for kings to enjoy.
+
+### Explanation
+
+Rama crosses as an exile the sort of land a ruler would be glad to possess.
+
+## 2.1949
+
+### Meaning
+
+There Rama saw the holy Ganga, the celestial river of three paths, her blessed waters free of weeds, her banks frequented by seers.
+
+### Explanation
+
+The three paths of the Ganga run through heaven, earth and the world below.
+
+## 2.1950
+
+### Meaning
+
+Splendid hermitages close by adorned the blessed river. Joyful Apsaras came in their season to bathe in her deep pools.
+
+### Explanation
+
+The river receives visitors from the heavens as well as the hermitages along its banks.
+
+## 2.1951
+
+### Meaning
+
+Gods, Danavas, Gandharvas and Kinnaras graced her. The wives of Nagas and Gandharvas came constantly to the auspicious stream.
+
+### Explanation
+
+The gathering beside the Ganga includes many kinds of celestial beings.
+
+## 2.1952
+
+### Meaning
+
+Hundreds of playgrounds and hundreds of gardens of the gods lined her course. She passed through the sky for the gods’ sake, famed as their lotus pool.
+
+### Explanation
+
+The river’s heavenly course is pictured as a succession of places of divine recreation.
+
+## 2.1953
+
+### Meaning
+
+Where the waters clashed, her loud laughter was fierce. In her clear white foam she smiled. Here her waters wove themselves into braids, there she was lovely with eddies.
+
+### Explanation
+
+The poet sees a woman’s face and braided hair in the movements of the water.
+
+## 2.1954
+
+### Meaning
+
+Here she was still and deep, there in turmoil with rushing water. Here she gave out a deep rumble, there a terrifying roar.
+
+### Explanation
+
+The repeated “here” and “there” follow the river through changes of pace and sound.
+
+## 2.1955
+
+### Meaning
+
+Hosts of gods bathed in her waters, lovely with spotless water lilies. Here her sandbanks curved out wide, there the sand was clean and bright.
+
+### Explanation
+
+The view shifts from the bathing places to the shape and colour of the banks.
+
+## 2.1956
+
+### Meaning
+
+She rang with the calls of swans and cranes, the softer cries of chakravaka birds and the still louder chorus of birds in perpetual delight.
+
+### Explanation
+
+The two halves of the name *cakravāka* together designate the ruddy shelduck.
+
+## 2.1957
+
+### Meaning
+
+In places the trees growing on her banks adorned her like garlands. Elsewhere flowering water lilies covered her or she was thick with beds of lotuses.
+
+### Explanation
+
+The trees become the river’s garlands while flowers cover the water itself.
+
+## 2.1958
+
+### Meaning
+
+Here groups of white water lilies and their buds embellished her. There, dusted with pollen from many flowers, she seemed almost intoxicated.
+
+### Explanation
+
+The pollen on the stream carries forward the image of a woman dressed in flowers.
+
+## 2.1959
+
+### Meaning
+
+All traces of impurity had vanished. She looked as clear as a jewel. The elephants of the quarters, wild elephants and magnificent elephants in rut,
+
+### Explanation
+
+The list starts with the elephants that guard the directions of the world. Its verb comes in the next verse.
+
+## 2.1960
+
+### Meaning
+
+and the elephants the gods ride made the woods along her course ring again and again. She was like a young woman carefully decked in the finest jewels.
+
+### Explanation
+
+The cries of the elephants sound from the woods that form the river’s ornaments.
+
+## 2.1961
+
+### Meaning
+
+Fruits, flowers, tender shoots, shrubs and birds surrounded her. River dolphins, crocodiles and serpents frequented her waters.
+
+### Explanation
+
+The description turns from the life along the bank to the creatures of the river.
+
+## 2.1962
+
+### Meaning
+
+The divine river had fallen from Vishnu’s foot. Sinless herself, she destroyed sin. Through the power of Sagara’s descendant she had descended from the knot of Shankara’s matted hair.
+
+### Explanation
+
+The epithet *Sāgara*, a descendant of Sagara, recalls Bhagiratha’s role in bringing the Ganga down to earth.
+
+## 2.1963
+
+### Meaning
+
+Near Shringaverapura the strong-armed prince reached that Ganga, queen of the ocean, ringing with the calls of sarasa and krauncha cranes.
+
+### Explanation
+
+After the long description of the river the poem names the town where Rama reaches her.
+
+## 2.1964
+
+### Meaning
+
+Looking down at the swirls of water churned by waves, the great warrior told Sumantra the charioteer, “We shall stay right here today.
+
+### Explanation
+
+The first view of the water up close prompts Rama to choose a resting place.
+
+## 2.1965
+
+### Meaning
+
+“There is an enormous ingudi tree near the river, full of flowers and young shoots. Let us stay here under it, charioteer.
+
+### Explanation
+
+Rama chooses a tree close enough to the river to keep it in view.
+
+## 2.1966
+
+### Meaning
+
+“We shall look out upon this blessed river, finest of streams, whose waters gods, Danavas, Gandharvas, animals, people and birds alike hold in honour.”
+
+### Explanation
+
+Rama extends the reverence shown to the Ganga beyond the human and divine worlds.
+
+## 2.1967
+
+### Meaning
+
+“Certainly,” Lakshmana and Sumantra answered Rama, and the two went with the horses to the ingudi tree.
+
+### Explanation
+
+The first name is written *Lakṣaṇa* here. The party and the next verse identify Lakshmana.
+
+## 2.1968
+
+### Meaning
+
+At the lovely tree Rama, joy of Ikshvaku’s line, got down from the chariot with his wife and Lakshmana.
+
+### Explanation
+
+The poet names the three travellers together as they reach their next halt.
+
+## 2.1969
+
+### Meaning
+
+Sumantra too got down, unhitched the fine horses and stood with folded hands before Rama at the foot of the tree.
+
+### Explanation
+
+The driver first frees his team and then attends to the prince.
+
+## 2.1970
+
+### Meaning
+
+The king there was Guha, a friend as dear to Rama as his own life. A powerful man of Nishada birth, he was renowned as a chief.
+
+### Explanation
+
+The title *sthapati* here marks Guha’s authority among his people.
+
+## 2.1971
+
+### Meaning
+
+Hearing that Rama, tiger among men, had entered his territory, Guha came surrounded by elderly ministers and his kinsmen.
+
+### Explanation
+
+The welcoming party includes both officers of the realm and the king’s own family.
+
+## 2.1972
+
+### Meaning
+
+Rama saw the lord of the Nishadas standing some distance away. With Lakshmana he went to meet Guha.
+
+### Explanation
+
+Rama walks out to receive his friend instead of waiting by the tree.
+
+## 2.1973
+
+### Meaning
+
+Guha, distressed, threw his arms around Rama and said, “Rama, this place is as much yours as Ayodhya. What can I do for you?
+
+### Explanation
+
+Guha offers the dispossessed prince a home in his own country.
+
+## 2.1974
+
+### Meaning
+
+“Strong-armed friend, who could hope for such a dear guest?” He brought fine foods of many kinds, quickly offered the water of welcome and said,
+
+### Explanation
+
+The *arghya* is a ceremonial offering made to an honoured guest.
+
+## 2.1975
+
+### Meaning
+
+“Welcome, mighty-armed one! This whole land is yours. We are your servants and you are our lord. Please govern our kingdom.
+
+### Explanation
+
+Guha’s welcome goes as far as placing his authority in Rama’s hands.
+
+## 2.1976
+
+### Meaning
+
+“Here are things to chew and to eat, things to drink and to lick, the finest beds and fodder for your horses.”
+
+### Explanation
+
+The menu distinguishes preparations by the way they are taken, including those soft enough to lick.
+
+## 2.1977
+
+### Meaning
+
+Rama answered Guha as he spoke,
+
+### Explanation
+
+This short line introduces Rama’s response to the offer of hospitality.
+
+## 2.1978
+
+### Meaning
+
+“You have done us every honour and filled us with joy simply by coming on foot and showing us your affection.”
+
+### Explanation
+
+Rama counts Guha’s personal welcome as a gift in itself.
+
+## 2.1979
+
+### Meaning
+
+Pressing Guha to him with his beautifully rounded arms, he said, “How fortunate I am, Guha, to see you well, with your kinsmen.
+
+### Explanation
+
+An embrace answers the one with which Guha greeted Rama.
+
+## 2.1980
+
+### Meaning
+
+“Is all well in your kingdom, with your friends and with your treasury? Whatever you have prepared with such affection, I leave it all with you. I do not now accept gifts.
+
+### Explanation
+
+Rama first asks about the well-being of the realm and then explains the limits on what he can receive.
+
+## 2.1981
+
+### Meaning
+
+“Think of me as an ascetic roaming the woods, intent on duty, wearing kusha grass, bark and skins, living on fruit and roots.
+
+### Explanation
+
+The way Rama describes himself determines which parts of a royal welcome he can accept.
+
+## 2.1982
+
+### Meaning
+
+“All I need is fodder for the horses, nothing else. With that alone you will have honoured me well here.
+
+### Explanation
+
+He asks Guha to direct his hospitality towards the animals.
+
+## 2.1983
+
+### Meaning
+
+“These horses are dear to my father, King Dasharatha. Look after them well and you will have honoured me.”
+
+### Explanation
+
+The care of the team gives Rama a way to serve his father from afar.
+
+## 2.1984
+
+### Meaning
+
+Guha immediately ordered his men there to give the horses water and fodder without delay.
+
+### Explanation
+
+The order adds drinking water to the fodder Rama requested.
+
+## 2.1985
+
+### Meaning
+
+Wearing bark as his upper garment, Rama performed the evening prayers. For his meal he took only water, which Lakshmana himself had brought.
+
+### Explanation
+
+The second evening on the road follows the practice Rama chose on the bank of the Tamasa.
+
+## 2.1986
+
+### Meaning
+
+Rama lay on the ground with Sita. Lakshmana came to him, washed his feet and then stood leaning against the tree.
+
+### Explanation
+
+After tending to Rama’s feet, Lakshmana takes up his place for the night.
+
+## 2.1987
+
+### Meaning
+
+Bow in hand, Guha too kept vigilant watch over Rama with the charioteer, talking to Lakshmana.
+
+### Explanation
+
+The three who remain awake include the local king himself.
+
+## 2.1988
+
+### Meaning
+
+Slowly the night passed as Dasharatha’s wise and noble son lay there, a man of renown used to comfort who had never known hardship.
+
+### Explanation
+
+The last words dwell on the length of the night for one sleeping on the bare earth.
+
+## 2.1989
+
+### Meaning
+
+Guha, burning with grief, addressed Lakshmana of Raghu’s line, who was faithfully keeping watch for his brother,
+
+### Explanation
+
+The word *adambhena* stresses that there is no pretence in Lakshmana’s service.
+
+## 2.1990
+
+### Meaning
+
+“My dear prince, this comfortable bed has been prepared for you. Please lie down and rest on it to your heart’s content.
+
+### Explanation
+
+Guha now offers Lakshmana the comfort Rama declined.
+
+## 2.1991
+
+### Meaning
+
+“Our people here are all used to hardship. You are used to comfort. We shall stay awake tonight to guard Rama.
+
+### Explanation
+
+Guha offers to take over the night watch with his men.
+
+## 2.1992
+
+### Meaning
+
+“No one on earth is dearer to me than Rama. I tell you the truth. I swear it to you by truth itself.
+
+### Explanation
+
+Guha makes the strength of his personal attachment the guarantee of Rama’s safety.
+
+## 2.1993
+
+### Meaning
+
+“Through his favour I hope to win great renown in this world, abundant merit and prosperity in full measure.
+
+### Explanation
+
+Guha names the blessings he expects from his friendship with Rama.
+
+## 2.1994
+
+### Meaning
+
+“So I myself, bow in hand, shall guard my dear friend Rama as he sleeps beside Sita, my kinsmen with me on every side.
+
+### Explanation
+
+The offer joins a personal watch by Guha to the protection of his whole family.
+
+## 2.1995
+
+### Meaning
+
+“I am always ranging this forest. There is nothing here I do not know. We could hold our own even against a great army with all four divisions.”
+
+### Explanation
+
+His knowledge of the ground makes him confident against a force of infantry, cavalry, chariots and elephants.
+
+## 2.1996
+
+### Meaning
+
+Then Lakshmana told him, “Blameless Guha, with you to guard us, your eye always on what is right, none of us is afraid here.
+
+### Explanation
+
+Lakshmana accepts Guha’s assurances about safety. His reason for staying awake lies elsewhere.
+
+## 2.1997
+
+### Meaning
+
+“But while Dasharatha’s son lies on the ground beside Sita, how can I sleep, or live, or enjoy any pleasure?
+
+### Explanation
+
+He cannot take a bed while his elder brother lies on the earth.
+
+## 2.1998
+
+### Meaning
+
+“All the gods and Asuras together could never overcome him in battle. See how peacefully he lies there on the grass beside Sita.
+
+### Explanation
+
+The warrior no army can defeat is content with a bed of grass.
+
+## 2.1999
+
+### Meaning
+
+“He was won by sacred recitation, austerity and labours of many kinds. Of all Dasharatha’s sons he alone bears the marks of his father’s equal.
+
+### Explanation
+
+The claim of uniqueness concerns Rama’s qualities. Lakshmana himself is another son of the king.
+
+## 2.2000
+
+### Meaning
+
+“Now that he is in exile the king will not live long. The earth will soon be a widow.
+
+### Explanation
+
+The earth is imagined as the king’s wife about to lose her husband.
+
+## 2.2001
+
+### Meaning
+
+“After crying out so loudly the women must have stopped from exhaustion. My friend, I think the palace has fallen silent.
+
+### Explanation
+
+Lakshmana imagines the palace far away at the same hour of night.
+
+## 2.2002
+
+### Meaning
+
+“Kausalya, the king and my own mother too, I doubt they will all live through this night.
+
+### Explanation
+
+Lakshmana names the three people he fears for most at home.
+
+## 2.2003
+
+### Meaning
+
+“My mother may live for Shatrughna’s sake. The grief of it is that Kausalya, mother of a hero, will die.
+
+### Explanation
+
+Sumitra has another son to think of in Shatrughna. Kausalya has only Rama.
+
+## 2.2004
+
+### Meaning
+
+“That lovely city, full of devoted people, a delight to look at and a source of joy, will perish, caught in the king’s calamity.
+
+### Explanation
+
+The bond between subjects and king makes his misfortune theirs.
+
+## 2.2005
+
+### Meaning
+
+“How can the breath of life sustain the great king’s body when he can no longer see his beloved eldest son, so noble of heart?
+
+### Explanation
+
+The damaged ending is understood as *apaśyataḥ*, “not seeing,” in keeping with the separation.
+
+## 2.2006
+
+### Meaning
+
+“Once the king dies Kausalya will die after him. Then my mother too will come to her end.
+
+### Explanation
+
+Even the hope Lakshmana had just expressed for Sumitra gives way to fear.
+
+## 2.2007
+
+### Meaning
+
+“It is too late, too late! My father will die without attaining his heart’s desire, without placing Rama on the throne.
+
+### Explanation
+
+The repeated *atikrāntam* conveys the sense of an opportunity gone for good.
+
+## 2.2008
+
+### Meaning
+
+“Fortunate are those who, when the time comes and my father the king has died, will perform all the rites for the departed.
+
+### Explanation
+
+Lakshmana fears that absence will deprive him of a son’s last duty.
+
+## 2.2009
+
+### Meaning
+
+“With the lovely arrangement of its squares, the fine layout of its great roads, its mansions and palaces, the beauty of its finest courtesans,
+
+### Explanation
+
+The portrait of the capital begins with its streets, buildings and people.
+
+## 2.2010
+
+### Meaning
+
+crowded with chariots, horses and elephants, echoing with the sound of instruments, full of every good thing, thronged with happy, well-fed people,
+
+### Explanation
+
+The sights of the busy roads give way to the sound of music.
+
+## 2.2011
+
+### Meaning
+
+rich in parks and gardens, splendid with gatherings and festivals, my father’s capital will be theirs to walk through in happiness.
+
+### Explanation
+
+Only now does Lakshmana finish the thought of how fortunate those at home will be.
+
+## 2.2012
+
+### Meaning
+
+“If only Dasharatha might live! If only we might come home from the forest and see that noble man again, so faithful to his vows!
+
+### Explanation
+
+Hope of a reunion interrupts his fears for the king’s life.
+
+## 2.2013
+
+### Meaning
+
+“May we enter Ayodhya with Rama safe and well, his promise kept and this life in the forest over!”
+
+### Explanation
+
+The second wish adds the safe return of his brother to that of seeing his father alive.
+
+## 2.2014
+
+### Meaning
+
+As the noble prince stood there lamenting, stricken with sorrow, the night passed.
+
+### Explanation
+
+Lakshmana has spent the entire watch on his feet.
+
+## 2.2015
+
+### Meaning
+
+As the king’s son, devoted to the people’s welfare, spoke the truth with such deep affection, Guha wept. The calamity weighed on him like the pain of a fever on a sick elephant.
+
+### Explanation
+
+The comparison gives the distress of the powerful Nishada king a bodily force.
+
+## 2.2016
+
+### Meaning
+
+At the break of day Rama, broad-chested and renowned, spoke to Sumitra’s son Lakshmana, marked with auspicious signs,
+
+### Explanation
+
+Here *vṛkṣā*, “trees,” appears in a description of Rama and is tentatively read as *vakṣāḥ*, “chested.”
+
+## 2.2017
+
+### Meaning
+
+“The blessed night is gone. It is time for the sun to rise. Listen, my dear, that deep black bird, the koel, is calling.
+
+### Explanation
+
+Rama recognises the bird by both its dark plumage and its voice.
+
+## 2.2018
+
+### Meaning
+
+“You can hear the peacocks crying out in the forest too. Come, my friend, let us cross the swift Jahnavi on her way to the sea.”
+
+### Explanation
+
+Jahnavi is another name for the Ganga, linking the river to the sage Jahnu.
+
+## 2.2019
+
+### Meaning
+
+Understanding Rama’s words, Lakshmana, delight of his friends, addressed Guha and the charioteer and stood before his brother.
+
+### Explanation
+
+Rama’s companion passes word of their departure to the two men who kept vigil with him.
+
+## 2.2020
+
+### Meaning
+
+When the chief heard and accepted Rama’s request, he quickly summoned his counsellors and said,
+
+### Explanation
+
+Guha takes responsibility for the crossing in his own territory.
+
+## 2.2021
+
+### Meaning
+
+“Quickly bring him a fine sturdy boat at the landing, easy to cross in, with a crew to row it and a helmsman.”
+
+### Explanation
+
+The helmsman is literally the one who holds the steering oar. The equipment for propulsion may include the rowers.
+
+## 2.2022
+
+### Meaning
+
+Hearing that order, Guha’s large company of ministers brought a handsome boat alongside and reported to him.
+
+### Explanation
+
+The boat is in place before Guha invites the party to board.
+
+## 2.2023
+
+### Meaning
+
+Then Guha joined his palms and said to Rama, “My lord, the boat is here. What more can I do for you?
+
+### Explanation
+
+Guha renews the offer he made on first greeting his friend.
+
+## 2.2024
+
+### Meaning
+
+“You look like a son of the gods, tiger among men. Here is your boat to cross the river that runs to the sea. Step aboard, keeper of vows.”
+
+### Explanation
+
+Guha addresses his friend with the honours due a prince even as he leaves the royal chariot.
+
+## 2.2025
+
+### Meaning
+
+Radiant Rama then answered Guha, “You have fulfilled my wish. Let us get aboard quickly.”
+
+### Explanation
+
+The request to embark marks the end of Guha’s work in preparing the crossing.
+
+## 2.2026
+
+### Meaning
+
+The two bowmen fastened on their quivers and strapped on their swords. Then the brothers of Raghu’s line went with Sita towards the Ganga.
+
+### Explanation
+
+The brothers must now carry the weapons they stowed in the chariot in Ayodhya.
+
+## 2.2027
+
+### Meaning
+
+The charioteer approached Rama, who knew his duty, and respectfully asked with folded hands, “What shall I do?”
+
+### Explanation
+
+Sumantra’s next duty is unclear once the travellers must go on by boat.
+
+## 2.2028
+
+### Meaning
+
+Dasharatha’s son laid his noble right hand on Sumantra and said, “Sumantra, go back at once. Stay close by the king and be vigilant.”
+
+### Explanation
+
+His touch accompanies the order that will separate the driver from the travellers.
+
+## 2.2029
+
+### Meaning
+
+“Turn back,” he told him. “You have done all I needed. I shall leave the chariot and go on foot into the great forest.”
+
+### Explanation
+
+Rama names the change in how he will travel from this point.
+
+## 2.2030
+
+### Meaning
+
+When Sumantra realised that he had been given leave to go, the distressed charioteer addressed that tiger among men of Ikshvaku’s line,
+
+### Explanation
+
+The permission to return is painful to a man who wants to remain in service beside Rama.
+
+## 2.2031
+
+### Meaning
+
+“No man on earth has ever gone through anything like this. You must live in the forest like an ordinary man, with your brother and wife.
+
+### Explanation
+
+Sumantra measures the change in Rama’s fortune against the rank he once held.
+
+## 2.2032
+
+### Meaning
+
+“If misfortune has come even to you, I cannot believe that a life of sacred discipline, thorough study, gentleness or honesty bears any fruit.
+
+### Explanation
+
+Rama’s suffering makes Sumantra question the rewards of the practices he admires in him.
+
+## 2.2033
+
+### Meaning
+
+“Yet, hero of Raghu’s line, living in the forest with Videha’s daughter and your brother, you will attain a destiny like that of one who conquers the three worlds.
+
+### Explanation
+
+The reward Sumantra imagines for Rama in exile equals a universal conqueror’s.
+
+## 2.2034
+
+### Meaning
+
+“It is we who are ruined, Rama. Deceived by wicked Kaikeyi, we shall fall under her power and have sorrow for our share.”
+
+### Explanation
+
+The people who go back to court are the ones Sumantra now pities.
+
+## 2.2035
+
+### Meaning
+
+As he spoke, Sumantra the charioteer looked at Rama, a man as dear to him as his own life and now so far from home, and wept long in his grief.
+
+### Explanation
+
+The distance already travelled sharpens the pain of leaving Rama there.
+
+## 2.2036
+
+### Meaning
+
+When his tears subsided, the charioteer touched water and purified himself. Rama spoke gently to him again and again,
+
+### Explanation
+
+Touching water marks the change from weeping to listening to Rama’s instructions.
+
+## 2.2037
+
+### Meaning
+
+“I know no friend of Ikshvaku’s house equal to you. See to it that King Dasharatha does not grieve for me.
+
+### Explanation
+
+Rama gives Sumantra a task that calls for the loyalty of a friend of the family.
+
+## 2.2038
+
+### Meaning
+
+“The lord of the earth is old. Grief has struck at his mind and the burden of desire weighs him down. That is why I tell you this.
+
+### Explanation
+
+Rama recognises both the king’s age and the strain of his conflicting desires.
+
+## 2.2039
+
+### Meaning
+
+“Whatever that great-hearted king commands to satisfy Kaikeyi’s wishes must be done without hesitation.
+
+### Explanation
+
+Sumantra is to obey even commands that favour the queen he has openly condemned.
+
+## 2.2040
+
+### Meaning
+
+“This is the very purpose for which kings govern their realms, that nothing should thwart their will in anything they undertake.
+
+### Explanation
+
+Rama appeals to the scope of royal authority as the basis for Sumantra’s obedience.
+
+## 2.2041
+
+### Meaning
+
+“Sumantra, take whatever steps will keep the great king clear of falsehood and spare him the torment of grief.
+
+### Explanation
+
+The two concerns are the king’s pledged word and his personal suffering.
+
+## 2.2042
+
+### Meaning
+
+“Bow to the king, my noble, aged father, master of his senses, who has never known such misery. Then tell him this on my behalf,
+
+### Explanation
+
+Rama dictates the words that are to follow Sumantra’s formal greeting.
+
+## 2.2043
+
+### Meaning
+
+“‘Neither I nor Lakshmana nor the princess of Mithila grieves that we have lost Ayodhya or that we shall live in the forest.
+
+### Explanation
+
+The parenthesis in the text appears to flag how the end of “we shall live” joins the following *iti*.
+
+## 2.2044
+
+### Meaning
+
+“‘Once the fourteen years are over, you will soon see Lakshmana, Sita and me back again, and see us time and again.’
+
+### Explanation
+
+The repetition of *punaḥ*, again, promises more than one brief reunion.
+
+## 2.2045
+
+### Meaning
+
+“When you have said this to the king, Sumantra, tell my mother too, and all the other queens together. Tell Kaikeyi again and again.
+
+### Explanation
+
+Rama singles out Kaikeyi to receive the reassurance repeatedly.
+
+## 2.2046
+
+### Meaning
+
+“Give Kausalya our wishes for her health and bow at her feet in the name of Sita, myself and noble Lakshmana.
+
+### Explanation
+
+Rama sends a shared greeting to his mother from all three travellers.
+
+## 2.2047
+
+### Meaning
+
+“Tell the great king too, ‘Send for Bharata quickly. When he comes, he must be installed in the position the king has chosen.
+
+### Explanation
+
+The next words identify the position as heir apparent.
+
+## 2.2048
+
+### Meaning
+
+“‘Once you have embraced Bharata and consecrated him as heir apparent, the sorrow born of your anguish over us will no longer overpower you.’
+
+### Explanation
+
+Rama hopes the return of one son will ease the loss of the others.
+
+## 2.2049
+
+### Meaning
+
+“Bharata too must be told, ‘As you conduct yourself towards the king, so conduct yourself towards all your mothers without distinction.
+
+### Explanation
+
+The message now passes from the king to the son who will govern beside him.
+
+## 2.2050
+
+### Meaning
+
+“‘Kaikeyi and Sumitra are alike to you. Treat Queen Kausalya in the same way, with particular care for her as my mother.
+
+### Explanation
+
+Within the general rule of equal respect Rama asks for special attention to his mother’s needs while he is away.
+
+## 2.2051
+
+### Meaning
+
+“‘By seeking to please our father and attending to your duties as heir apparent, you can prosper in both worlds.’”
+
+### Explanation
+
+The two worlds are this life and the one to come. The close of the verse is compressed.
+
+## 2.2052
+
+### Meaning
+
+Sumantra, sent back by Rama and worn down by grief, heard the whole message. Out of affection he told the prince of Kakutstha’s line,
+
+### Explanation
+
+Having heard what he must say at home, the driver now speaks for himself.
+
+## 2.2053
+
+### Meaning
+
+“If affection makes me speak out boldly, without the usual ceremony, please forgive my words and remember that I am devoted to you.
+
+### Explanation
+
+The driver asks leave to speak with a freedom beyond the forms of courtly service.
+
+## 2.2054
+
+### Meaning
+
+“How can I go back without you, my dear, to a city that your absence has left distracted like a parent grieving for a son?
+
+### Explanation
+
+The bereaved parent is now an image of the whole city.
+
+## 2.2055
+
+### Meaning
+
+“Even when the people saw my chariot with Rama in it, they were already so distressed. At the sight of the chariot without Rama the very city may split apart.
+
+### Explanation
+
+The first clause breaks off after “the people.” Their distress is supplied from the scene of the departure.
+
+## 2.2056
+
+### Meaning
+
+“Seeing this chariot empty, the city will despair as at the sight of its own army with its heroes slain in battle and only the driver left alive.
+
+### Explanation
+
+The charioteer imagines his solitary return as the sign of a military disaster.
+
+## 2.2057
+
+### Meaning
+
+“Though you are living far away, they see you standing before them in their minds. Thinking of you, your people have surely gone without food today.
+
+### Explanation
+
+The image of Rama remains with the people even after his departure.
+
+## 2.2058
+
+### Meaning
+
+“Rama, you saw for yourself the turmoil among your people when you were banished, their hearts exhausted with grief for you.
+
+### Explanation
+
+Sumantra appeals to what the prince witnessed from the chariot.
+
+## 2.2059
+
+### Meaning
+
+“The cry of anguish the citizens gave at that parting will rise a hundredfold the moment they see me in the chariot.
+
+### Explanation
+
+He imagines hearing the lament of the departure again on the way home.
+
+## 2.2060
+
+### Meaning
+
+“And what shall I tell the queen? ‘I took your son to the home of his mother’s brother. Do not distress yourself’?
+
+### Explanation
+
+The journey to a maternal uncle’s house is the harmless explanation Sumantra wishes he could give Kausalya.
+
+## 2.2061
+
+### Meaning
+
+“I could never tell her a lie like that. Yet how can I tell her this bitter truth?
+
+### Explanation
+
+Both the comforting lie and the truthful account seem impossible to the driver.
+
+## 2.2062
+
+### Meaning
+
+“Even these fine horses, trained to obey me and carry your family, how will they draw the chariot without you in it?
+
+### Explanation
+
+His own unwillingness to leave extends in his imagination to the team he drives.
+
+## 2.2063
+
+### Meaning
+
+“Blameless prince, I cannot go back to Ayodhya without you. Give me leave to follow you in your forest exile.
+
+### Explanation
+
+The speech turns from imagining the return to asking for permission to stay.
+
+## 2.2064
+
+### Meaning
+
+“If you abandon me in spite of my entreaties, I shall enter the fire here with my chariot the moment you leave me.
+
+### Explanation
+
+Sumantra binds his fate to that of the vehicle he cannot bear to drive back empty.
+
+## 2.2065
+
+### Meaning
+
+“Rama, with my chariot I shall drive off whatever creatures in the forest might disturb your austerities.
+
+### Explanation
+
+The driver proposes a practical service he could perform in the forest.
+
+## 2.2066
+
+### Meaning
+
+“I have known the happiness of driving the chariot in your service. Now I hope through you to know the happiness of living in the woods.
+
+### Explanation
+
+The two phrases ending in “happiness” put service on the road and life in exile side by side.
+
+## 2.2067
+
+### Meaning
+
+“Grant me this favour. I want to be close beside you in the wilderness. I long to hear you say affectionately, ‘Stay close beside me.’
+
+### Explanation
+
+The final word is damaged. Its parallel in the first half suggests *pratyanantaraḥ*, close at hand.
+
+## 2.2068
+
+### Meaning
+
+“Hero, even these horses will reach the highest destiny if they serve you during your life in the forest.
+
+### Explanation
+
+Sumantra claims a share in the reward of service for the animals too.
+
+## 2.2069
+
+### Meaning
+
+“I shall live in the forest and serve you with bowed head. I would give up Ayodhya, even the world of the gods, altogether.
+
+### Explanation
+
+The driver values a place at Rama’s side above even the rewards of heaven.
+
+## 2.2070
+
+### Meaning
+
+“I could no more enter Ayodhya without you than a man of wicked deeds could enter the capital of great Indra.
+
+### Explanation
+
+Access to the heavenly city depends on merit. Sumantra feels equally barred from his own city.
+
+## 2.2071
+
+### Meaning
+
+“When your time in the forest is over, the wish of my heart is to drive you back to the city in this very chariot.
+
+### Explanation
+
+He can imagine a welcome return only if the prince is again his passenger.
+
+## 2.2072
+
+### Meaning
+
+“In your company the fourteen years in the forest will pass like a moment. Apart from you they will seem hundreds of times as long.
+
+### Explanation
+
+For the charioteer companionship determines how time passes.
+
+## 2.2073
+
+### Meaning
+
+“You are kind to your servants. Do not abandon me, a devoted servant faithful to my station, following the path taken by my master’s son.”
+
+### Explanation
+
+Sumantra presents following Rama as the proper conduct of a servant of Dasharatha.
+
+## 2.2074
+
+### Meaning
+
+Rama, compassionate towards his servants, replied to Sumantra as the unhappy man continued pleading in so many different ways,
+
+### Explanation
+
+The description of Rama echoes the appeal to his kindness.
+
+## 2.2075
+
+### Meaning
+
+“Loyal friend of your master, I know how deeply you are devoted to me. Listen now to my reason for sending you back to the city.
+
+### Explanation
+
+Rama acknowledges the affection behind the driver’s refusal before returning to his orders.
+
+## 2.2076
+
+### Meaning
+
+“When my younger mother Kaikeyi sees you back in the city, she will be convinced that Rama has gone to the forest.
+
+### Explanation
+
+The empty chariot will serve as proof of a departure that no message alone can establish for Kaikeyi.
+
+## 2.2077
+
+### Meaning
+
+“Once that queen is satisfied that I have gone to live in the woods, she will no longer suspect the righteous king of speaking falsely.
+
+### Explanation
+
+Rama wants even Kaikeyi to have no doubts about his father’s word.
+
+## 2.2078
+
+### Meaning
+
+“My first wish is that my younger mother should enjoy her son’s flourishing kingdom under Bharata’s protection.
+
+### Explanation
+
+Rama continues to call Kaikeyi his mother as he speaks of her hopes for Bharata.
+
+## 2.2079
+
+### Meaning
+
+“For my sake and the king’s, take the chariot back to the city. Deliver each of the messages entrusted to you exactly as I gave it.”
+
+### Explanation
+
+The divided words *yān arthān*, “the matters which,” refer to the separate messages for the family.
+
+## 2.2080
+
+### Meaning
+
+With these words Rama reassured the charioteer again and again. Then he spoke firmly to Guha, giving his reasons,
+
+### Explanation
+
+Having explained why Sumantra must return, Rama turns to what he himself must do next.
+
+## 2.2081
+
+### Meaning
+
+“Guha, it no longer suits me to stay here in a part of the forest where people live. I must live in a hermitage and follow its rule.
+
+### Explanation
+
+A wooded place near a settlement falls short of the life Rama intends to adopt.
+
+## 2.2082
+
+### Meaning
+
+“So, wishing for the good of my father, Sita and Lakshmana, I shall take up the discipline that is the ornament of ascetics,
+
+### Explanation
+
+The ornament of a forest ascetic is the rule by which he lives.
+
+## 2.2083
+
+### Meaning
+
+mat my hair and go. Bring me the milky sap of a banyan.” Guha quickly brought the prince the sap.
+
+### Explanation
+
+The sticky liquid from the tree will hold the locks together.
+
+## 2.2084
+
+### Meaning
+
+Rama used it to mat Lakshmana’s hair and his own. That long-armed tiger among men took on the appearance of a man with matted locks.
+
+### Explanation
+
+Rama himself arranges the hair of both brothers.
+
+## 2.2085
+
+### Meaning
+
+Clad in bark and wearing their matted hair in coils, the brothers Rama and Lakshmana looked splendid, like two seers.
+
+### Explanation
+
+The new arrangement of their hair completes the change of dress begun in the palace.
+
+## 2.2086
+
+### Meaning
+
+Having taken the Vaikhanasa way with Lakshmana and laid down the vow, Rama spoke to his ally Guha,
+
+### Explanation
+
+The Vaikhanasa way here is a rule of life for ascetics dwelling in the forest.
+
+## 2.2087
+
+### Meaning
+
+“Guha, keep a close watch on your army, treasury, fortress and countryside. A kingdom is reckoned one of the hardest things to guard.”
+
+### Explanation
+
+Rama’s parting counsel names four responsibilities of a ruler.
+
+## 2.2088
+
+### Meaning
+
+Then the joy of Ikshvaku’s house took leave of Guha and went on swiftly and calmly with his wife and Lakshmana.
+
+### Explanation
+
+The hurried pace leaves his composure undisturbed.
+
+## 2.2089
+
+### Meaning
+
+Seeing the boat on the riverbank, Rama, joy of Ikshvaku’s line, eager to cross the swift Ganga, told Lakshmana,
+
+### Explanation
+
+The attention of the travellers turns from their companions on shore to the boat.
+
+## 2.2090
+
+### Meaning
+
+“Tiger among men, board this boat lying here carefully, and help spirited Sita aboard at once, supporting her with your arms.”
+
+### Explanation
+
+Rama asks Lakshmana to steady Sita while helping her into the boat.
+
+## 2.2091
+
+### Meaning
+
+The self-possessed Lakshmana heard his brother’s command and obeyed in every respect. He helped the princess of Mithila aboard first and then got in himself.
+
+### Explanation
+
+The order of boarding is made explicit here, with Sita first.
+
+## 2.2092
+
+### Meaning
+
+Then Lakshmana’s radiant elder brother climbed in himself. Guha, lord of the Nishadas, gave his kinsmen their orders.
+
+### Explanation
+
+Rama joins the other two passengers while Guha directs the men of the boat.
+
+## 2.2093
+
+### Meaning
+
+Once aboard, glorious Rama murmured prayers for his welfare in the manner of Brahmins and Kshatriyas alike.
+
+### Explanation
+
+The quiet recitation draws on the practice of the priestly and warrior orders.
+
+## 2.2094
+
+### Meaning
+
+After sipping water as prescribed, he bowed joyfully to the river with Sita. Lakshmana of boundless radiance bowed too.
+
+### Explanation
+
+The ritual sip of water precedes the greeting to the sacred river.
+
+## 2.2095
+
+### Meaning
+
+Rama took leave of Sumantra and of Guha with his men. From his place aboard the boat he gave the signal to the boatmen.
+
+### Explanation
+
+The final leave-taking includes both groups staying on the bank.
+
+## 2.2096
+
+### Meaning
+
+The boat sped across the water, driven by the men, kept on course by the helmsman and struck by the forceful strokes of fine oars.
+
+### Explanation
+
+The crew provide the force while the helmsman guides the course.
+
+## 2.2097
+
+### Meaning
+
+When they reached the middle of the Bhagirathi, the blameless princess of Videha joined her palms and addressed the river,
+
+### Explanation
+
+The name Bhagirathi recalls Bhagiratha, who brought the Ganga to earth.
+
+## 2.2098
+
+### Meaning
+
+“Ganga, may this son of wise King Dasharatha fulfil his father’s command under your protection.
+
+### Explanation
+
+Sita asks first that Rama be able to carry out the purpose of the journey.
+
+## 2.2099
+
+### Meaning
+
+“When he has lived the full fourteen years in the woods he will come back again with his brother and me.
+
+### Explanation
+
+The vow envisions a return by the same three people now making the crossing.
+
+## 2.2100
+
+### Meaning
+
+“When I return safely, dear and gracious goddess Ganga, I shall joyfully make offerings to you for the fulfilment of all my wishes.
+
+### Explanation
+
+Sita promises a sacrifice on her return in exchange for the protection she seeks.
+
+## 2.2101
+
+### Meaning
+
+“Goddess, your course takes you through three worlds. You look upon the world of Brahma, and in this world you are seen as the wife of the ocean king.
+
+### Explanation
+
+The prayer brings together the heavenly course of the river and her meeting with the sea.
+
+## 2.2102
+
+### Meaning
+
+“I bow before you and praise you, lovely goddess. When that tiger among men has returned in safety and gained his kingdom,
+
+### Explanation
+
+Sita includes the restoration of Rama’s rule in her description of a successful return.
+
+## 2.2103
+
+### Meaning
+
+I shall give the Brahmins hundreds of thousands of cows, clothing and excellent food to please you.
+
+### Explanation
+
+Her gifts to the priests are part of the honour she intends for the goddess.
+
+## 2.2104
+
+### Meaning
+
+“When I am back in the city, goddess, I shall purify myself and worship you with a thousand jars of liquor and rice prepared with meat.
+
+### Explanation
+
+The vow names *surā*, an alcoholic drink, and a rice dish containing meat.
+
+## 2.2105
+
+### Meaning
+
+“All the gods who live along your banks I shall worship too, and all your sacred crossings and shrines.
+
+### Explanation
+
+Sita’s promise reaches beyond this one landing to places of worship along the river.
+
+## 2.2106
+
+### Meaning
+
+“Blameless goddess, may that blameless, mighty-armed man come home from the forest and enter Ayodhya once more with his brother and me.”
+
+### Explanation
+
+The same adjective addresses the goddess and describes the man Sita asks her to protect.
+
+## 2.2107
+
+### Meaning
+
+While blameless Sita spoke in this way to the Ganga, the gracious lady quickly reached the southern bank.
+
+### Explanation
+
+The similar words *dakṣiṇā* and *dakṣiṇam* describe Sita’s graciousness and the south bank.
+
+## 2.2108
+
+### Meaning
+
+On reaching the bank and leaving the boat, that foremost of men, scourge of his enemies, set out with his brother and the princess of Videha.
+
+### Explanation
+
+The last two forms are read together as the familiar epithet *paraṃtapa*, tormentor of foes.
+
+## 2.2109
+
+### Meaning
+
+Then mighty-armed Rama said to the son who gave Sumitra joy, “Be on guard, whether there are people around us or we are alone.
+
+### Explanation
+
+The brothers now assume the work of protection that Guha’s party shared during the night.
+
+## 2.2110
+
+### Meaning
+
+“We must be watchful in this unfamiliar, lonely forest. Go in front, Lakshmana. Let Sita follow you.
+
+### Explanation
+
+Rama gives his brother the leading place Lakshmana had asked for before leaving home.
+
+## 2.2111
+
+### Meaning
+
+“I shall go behind, guarding you and Sita. Today the princess of Videha will learn the hardships of forest life.
+
+### Explanation
+
+With one brother in front and the other behind, Sita will walk between them.
+
+## 2.2112
+
+### Meaning
+
+“Nothing we have done so far has been easy. Today the princess of Videha will learn the hardships of forest life.
+
+### Explanation
+
+The second line repeats Rama’s warning from the previous verse. The first looks back at what they have already faced.
+
+## 2.2113
+
+### Meaning
+
+“Today she will enter a forest where there are no crowds of people, no fields or gardens, only uneven ground and steep falls.”
+
+### Explanation
+
+The absence of cultivated ground signals the end of travel through settled country.
+
+## 2.2114
+
+### Meaning
+
+At Rama’s words Lakshmana set off in front. Rama, joy of Raghu’s line, went immediately behind Sita.
+
+### Explanation
+
+The order of march follows Rama’s instructions exactly.
+
+## 2.2115
+
+### Meaning
+
+Sumantra kept watching Rama, who had so quickly crossed to the far bank of the Ganga. When the growing distance turned his eyes back, the poor man wept in anguish.
+
+### Explanation
+
+The poem returns briefly to the driver left on the opposite shore.
+
+## 2.2116
+
+### Meaning
+
+The noble giver of boons, as powerful as a guardian of the world, had crossed the great river. In time he reached the prosperous, happy land of the Vatsas, garlanded with fine crops.
+
+### Explanation
+
+The verse identifies Vatsa as the country reached beyond the Ganga.
+
+## 2.2117
+
+### Meaning
+
+There the two hungry brothers killed four large animals, a boar, a rishya, a spotted deer and a great ruru deer. Quickly taking the meat fit to eat, they went to a large tree when it was time to rest.
+
+### Explanation
+
+The names *ṛśya* and *ruru* distinguish kinds of game. The word *medhya* indicates what was ritually fit for food.
+
+## 2.2118
+
+### Meaning
+
+Rama, best of those who bring delight, reached that tree, performed his evening devotions and spoke to Lakshmana,
+
+### Explanation
+
+The large tree chosen at the close of the previous sarga now shelters the travellers for the night.
+
+## 2.2119
+
+### Meaning
+
+“Tonight is our first night beyond the settlements and without Sumantra. You must not give way to longing for him.
+
+### Explanation
+
+The brothers have spent other nights away from the city. This is the first since dismissing their driver.
+
+## 2.2120
+
+### Meaning
+
+“From now on we must both keep watch at night without growing drowsy. Lakshmana, Sita’s welfare and safety lie in our hands.
+
+### Explanation
+
+Responsibility for the night watch rests with the brothers alone.
+
+## 2.2121
+
+### Meaning
+
+“Somehow, son of Sumitra, we shall get through this night. Let us spread what we have gathered ourselves and lie down on the ground.”
+
+### Explanation
+
+The brothers must make their own bedding from what is at hand.
+
+## 2.2122
+
+### Meaning
+
+Rama, accustomed to a costly bed, lay down on the earth and spoke these gracious words to Sumitra’s son,
+
+### Explanation
+
+Once lying down, Rama’s thoughts turn to the others trying to sleep that night.
+
+## 2.2123
+
+### Meaning
+
+“Lakshmana, surely the great king sleeps uneasily tonight. But Kaikeyi has her wish and must be content.
+
+### Explanation
+
+In Rama’s imagination his father and Kaikeyi pass very different nights.
+
+## 2.2124
+
+### Meaning
+
+“I hope Queen Kaikeyi will not take the great king’s life for the sake of the kingdom once she sees Bharata back home.
+
+### Explanation
+
+Rama voices a fear of what she might do after her son’s return.
+
+## 2.2125
+
+### Meaning
+
+“He is old, has no protector and no longer has me. What can he do, ruled by desire as he is and under Kaikeyi’s power?
+
+### Explanation
+
+The king whose protection others need now appears to his son as defenceless.
+
+## 2.2126
+
+### Meaning
+
+“Looking at this disaster and the king’s bewilderment, I think desire carries more weight than either material interest or duty.
+
+### Explanation
+
+The text has *ardha* where the parallel at 2.2130 supports *artha*, worldly advantage.
+
+## 2.2127
+
+### Meaning
+
+“What man, however ignorant, would cast off a son who obeys his every wish for the sake of a woman, as my father has cast me off, Lakshmana?
+
+### Explanation
+
+The damaged *canda* appears to stand for *chanda*, a person’s wish or pleasure.
+
+## 2.2128
+
+### Meaning
+
+“How fortunate Bharata, Kaikeyi’s son, will be with his wife! He alone will enjoy the happy land of Kosala like an emperor.
+
+### Explanation
+
+The same country Rama has just crossed will be Bharata’s to govern.
+
+## 2.2129
+
+### Meaning
+
+“He alone will stand at the head of the entire kingdom when our father’s years have run out and I have taken to the forest.
+
+### Explanation
+
+The end of the king’s lifetime and Rama’s exile would leave Bharata in sole command.
+
+## 2.2130
+
+### Meaning
+
+“A man who abandons his own interests and duty to follow desire soon meets the fate of King Dasharatha.
+
+### Explanation
+
+Rama now states as a general rule the lesson he has drawn from his father’s conduct.
+
+## 2.2131
+
+### Meaning
+
+“Dear brother, I think Kaikeyi came to bring about Dasharatha’s death, my exile and Bharata’s kingship.
+
+### Explanation
+
+Rama sets out three consequences of Kaikeyi’s arrival in the family as though they were its purpose.
+
+## 2.2132
+
+### Meaning
+
+“I hope Kaikeyi, intoxicated with her good fortune, will not now harass Kausalya and Sumitra on my account.
+
+### Explanation
+
+His fear for the king extends to both mothers left in Kaikeyi’s company.
+
+## 2.2133
+
+### Meaning
+
+“Queen Sumitra must never suffer on my account. Lakshmana, go straight back from here to Ayodhya when the time comes.
+
+### Explanation
+
+Rama again proposes sending Lakshmana back to look after their mothers.
+
+## 2.2134
+
+### Meaning
+
+“I shall go on alone with Sita to the Dandaka forests. You can be a protector to Kausalya who has none.
+
+### Explanation
+
+Rama would give up his brother’s protection in order to secure it for his mother.
+
+## 2.2135
+
+### Meaning
+
+“Kaikeyi is capable of mean deeds. She might do something unjust out of hatred. I would entrust my mother to Bharata, who knows his duty.
+
+### Explanation
+
+Rama’s distrust of Kaikeyi does not extend to her son. The form *paridadyā* is taken as a wish to place Kausalya in his care.
+
+## 2.2136
+
+### Meaning
+
+“Sumitra’s son, surely in some other birth my mother must have parted women from their sons. Now this very thing has come upon her.
+
+### Explanation
+
+Rama imagines a deed in a former life much as Kausalya herself did at 2.1761.
+
+## 2.2137
+
+### Meaning
+
+“Kausalya nourished me for so long and raised me with such pains. Just when she should have reaped the fruit she was parted from me. Shame on me!
+
+### Explanation
+
+The image of a harvest denied expresses the loss of a grown son’s care.
+
+## 2.2138
+
+### Meaning
+
+“May no woman ever bear a son like me, Lakshmana. I bring my mother grief without end.
+
+### Explanation
+
+The term for a woman, *sīmantinī*, refers to the parting of her hair.
+
+## 2.2139
+
+### Meaning
+
+“Lakshmana, I think even that myna shows more affection than I do. You can hear her say, ‘Parrot, bite the enemy’s foot!’
+
+### Explanation
+
+The bird can at least urge an attack on an enemy. The verse does not identify the enemy or say who taught her the phrase.
+
+## 2.2140
+
+### Meaning
+
+“What use to my poor grieving mother is a son like me, conqueror of foes? I do nothing for her. She might as well be childless.
+
+### Explanation
+
+The epithet for Lakshmana follows the bird’s cry against an enemy.
+
+## 2.2141
+
+### Meaning
+
+“How little luck my mother has! Without me Kausalya lies in terrible anguish, fallen into a sea of grief.
+
+### Explanation
+
+Rama imagines the condition in which his mother is passing the night.
+
+## 2.2142
+
+### Meaning
+
+“Lakshmana, in my anger I could master Ayodhya and the whole earth single-handed with my arrows. Strength has nothing to do with it.
+
+### Explanation
+
+Rama insists that the obstacle to taking power lies elsewhere than in his ability to fight.
+
+## 2.2143
+
+### Meaning
+
+“It is dread of wrongdoing and fear of the world to come, blameless Lakshmana, that keep me from having myself crowned today.”
+
+### Explanation
+
+Concern for dharma and its consequences restrains the power he has just claimed.
+
+## 2.2144
+
+### Meaning
+
+After these and many other pitiful laments in that lonely place, Rama sat down in the night, silent, his face wet with tears.
+
+### Explanation
+
+The long speech ends with Rama sitting in silence in the dark.
+
+## 2.2145
+
+### Meaning
+
+Lakshmana comforted Rama as he fell silent after his lament, like a fire whose flames have died or an ocean without a swell.
+
+### Explanation
+
+The two comparisons catch the sudden stillness after the outpouring of grief.
+
+## 2.2146
+
+### Meaning
+
+“Rama, best of warriors, now that you have gone Ayodhya must indeed have lost its light, like a night that has lost the moon.
+
+### Explanation
+
+Lakshmana begins by acknowledging what the city has lost.
+
+## 2.2147
+
+### Meaning
+
+“But it is no good tormenting yourself like this, Rama. You are plunging Sita and me too into despair, foremost of men.
+
+### Explanation
+
+The effect on those beside him is something Rama can still change.
+
+## 2.2148
+
+### Meaning
+
+“Neither Sita nor I could live a moment without you, Rama. We would be like two fish taken out of the water.
+
+### Explanation
+
+The dual verb joins Sita and Lakshmana in the same dependence on Rama.
+
+## 2.2149
+
+### Meaning
+
+“Without you, crusher of enemies, I would have no wish now to see our father, Shatrughna or Sumitra, or even heaven itself.”
+
+### Explanation
+
+Lakshmana answers the proposal that he go back to the women in Ayodhya.
+
+## 2.2150
+
+### Meaning
+
+Then the two lovers of duty, sitting comfortably there, saw the well-made bed nearby under the banyan and went to it.
+
+### Explanation
+
+The opening construction is irregular, but the verb for taking to the bed refers to two people.
+
+## 2.2151
+
+### Meaning
+
+Hearing Lakshmana’s fine, full-hearted words, Rama, scourge of his foes, embraced his duty and devoted himself to the long stay in the forest for the full term of years.
+
+### Explanation
+
+The narrative looks beyond this night to the whole period of exile Rama undertakes to fulfil.
+
+## 2.2152
+
+### Meaning
+
+In that solitary forest the two mighty brothers who brought honour to Raghu’s house felt neither fear nor alarm, like a pair of lions roaming the slopes of a mountain.
+
+### Explanation
+
+The forest is as natural a home for the brothers in this comparison as the mountains are for lions.
+
+## 2.2153
+
+### Meaning
+
+The three spent a peaceful night under that great tree. When the sun rose clear they left the place.
+
+### Explanation
+
+The narrative returns to all three travellers after the brothers’ conversation.
+
+## 2.2154
+
+### Meaning
+
+Plunging into a vast forest, they made for the place where the Ganga, the river of Bhagiratha, meets the Yamuna.
+
+### Explanation
+
+The confluence of the two rivers is their next destination.
+
+## 2.2155
+
+### Meaning
+
+Here and there the illustrious travellers looked out over the land, at trees of many kinds and charming places they had never seen before.
+
+### Explanation
+
+The unusual form *āgān* appears to refer to trees, which are mentioned again in the next line.
+
+## 2.2156
+
+### Meaning
+
+Rama travelled safely, observing the many different trees. Just as day ended, he said to Lakshmana,
+
+### Explanation
+
+The changing light draws attention to signs of a habitation ahead.
+
+## 2.2157
+
+### Meaning
+
+“Look towards Prayaga, son of Sumitra. See that high column of smoke, the banner of holy Fire. I think the sage must be near.
+
+### Explanation
+
+The smoke marks a ritual fire before the travellers can see its keeper.
+
+## 2.2158
+
+### Meaning
+
+“We have surely reached the meeting of the Ganga and Yamuna. Listen to that sound of water striking water.
+
+### Explanation
+
+Rama recognises the confluence by its sound.
+
+## 2.2159
+
+### Meaning
+
+“There is wood split by people who live on what the forest yields. And there you can see many kinds of trees in Bharadvaja’s hermitage.”
+
+### Explanation
+
+Cut wood confirms the presence of people where Rama had seen smoke.
+
+## 2.2160
+
+### Meaning
+
+The two archers made their way easily to the sage’s dwelling at the meeting of the Ganga and Yamuna as the sun hung low.
+
+### Explanation
+
+The time of arrival is fixed by the low sun above the rivers.
+
+## 2.2161
+
+### Meaning
+
+As Rama reached the hermitage he startled the deer and birds. A short walk farther brought him to Bharadvaja.
+
+### Explanation
+
+The animals react to an unfamiliar arrival on the hermitage grounds.
+
+## 2.2162
+
+### Meaning
+
+At the hermitage the two heroes, eager to see the sage, stopped at a respectful distance with Sita following them.
+
+### Explanation
+
+They pause before going in to greet the sage.
+
+## 2.2163
+
+### Meaning
+
+Rama entered and saw the noble seer surrounded by his disciples, strict in his vows, single-minded, gifted with vision through austerity.
+
+### Explanation
+
+The sight obtained by austerity describes the seer’s spiritual insight.
+
+## 2.2164
+
+### Meaning
+
+Seeing that the venerable sage had made his offering to the sacred fire, Rama joined his palms and greeted him with Lakshmana and Sita.
+
+### Explanation
+
+Bharadvaja has finished the Agnihotra when his visitors salute him.
+
+## 2.2165
+
+### Meaning
+
+Lakshmana’s elder brother introduced himself to the sage. “Revered sir, we two are Dasharatha’s sons, Rama and Lakshmana.
+
+### Explanation
+
+Rama introduces the party through their family relationships.
+
+## 2.2166
+
+### Meaning
+
+“This is my wife, the gracious princess of Videha, Janaka’s daughter. Blameless as she is, she has followed me to this lonely forest of ascetics.
+
+### Explanation
+
+Sita’s place in the party comes from her own decision to follow her husband.
+
+## 2.2167
+
+### Meaning
+
+“As my father sent me into exile, this dear younger brother of mine, Sumitra’s son, followed me all the way to the forest, firm in his resolve.
+
+### Explanation
+
+The exile applies to Rama, while Lakshmana’s decision brings him along.
+
+## 2.2168
+
+### Meaning
+
+“At my father’s command, holy sir, we shall enter the forest of the ascetics. There we shall live only by dharma, eating roots and fruit.”
+
+### Explanation
+
+Rama describes the rule of life the three intend to observe in the forest.
+
+## 2.2169
+
+### Meaning
+
+Having heard the wise prince’s words, the righteous sage brought a cow, a guest offering and water.
+
+### Explanation
+
+The cow is named among the honours extended to a guest.
+
+## 2.2170
+
+### Meaning
+
+The sage, practised in austerities, gave them a variety of dishes and drinks prepared from forest roots and fruits and arranged a place for them to stay.
+
+### Explanation
+
+The food suits the vow the visitors have just described.
+
+## 2.2171
+
+### Meaning
+
+Seated with deer, birds and sages all around him, the seer honoured Rama on his arrival with a greeting of welcome and addressed him.
+
+### Explanation
+
+The wild creatures that had taken fright at Rama’s approach are at ease around the sage.
+
+## 2.2172
+
+### Meaning
+
+Once Rama had accepted the honour and taken his seat, Bharadvaja spoke these words in keeping with dharma,
+
+### Explanation
+
+The visitor is seated before the sage asks him to stay.
+
+## 2.2173
+
+### Meaning
+
+“Descendant of Kakutstha, at long last I see you here. I have heard too of your banishment without cause.
+
+### Explanation
+
+The news of exile has reached the sage before Rama himself.
+
+## 2.2174
+
+### Meaning
+
+“Here at the meeting of the two great rivers is a secluded spot, holy and delightful. May your honour live here in comfort.”
+
+### Explanation
+
+The sage offers the party a home beside the confluence of the Ganga and Yamuna.
+
+## 2.2175
+
+### Meaning
+
+So addressed by Bharadvaja, Rama of Raghu’s line, devoted to the good of all, gave him this gracious answer,
+
+### Explanation
+
+His concern includes the people who might seek him out if he stayed.
+
+## 2.2176
+
+### Meaning
+
+“Holy sir, the people of the city and countryside are close by. They will see how easy it is to reach me here. I think this hermitage
+
+### Explanation
+
+The sentence continues across the verse boundary. Rama foresees visits from those he left behind.
+
+## 2.2177
+
+### Meaning
+
+will attract people who want to see the princess of Videha and me. That is why I would prefer not to stay here.
+
+### Explanation
+
+The accessible place Bharadvaja calls secluded is still too near home for Rama.
+
+## 2.2178
+
+### Meaning
+
+“Revered sir, find us an excellent place apart for a hermitage, somewhere Janaka’s daughter, the princess of Videha who deserves comfort, can be happy.”
+
+### Explanation
+
+Rama asks for solitude for the party and pleasure for Sita in particular.
+
+## 2.2179
+
+### Meaning
+
+Hearing these gracious words from Rama, the great sage Bharadvaja answered in a way that showed he understood his purpose,
+
+### Explanation
+
+The answer takes account of both the requests Rama has made.
+
+## 2.2180
+
+### Meaning
+
+“Ten kroshas from here, my child, is a mountain where you can live, a sacred place frequented by great seers and lovely to see from every side.
+
+### Explanation
+
+The distance is given in *krośas*, a traditional measure of a journey.
+
+## 2.2181
+
+### Meaning
+
+“Langurs range over it, monkeys and bears make their home there. It is known as Chitrakuta and resembles Mount Gandhamadana.
+
+### Explanation
+
+The compound *golāṅgūla*, literally cow-tailed, names a long-tailed monkey.
+
+## 2.2182
+
+### Meaning
+
+“As long as a man looks upon the peaks of Chitrakuta, he gives himself to good things and never sets his mind on evil.
+
+### Explanation
+
+Even the sight of the mountain has an effect on conduct in Bharadvaja’s account.
+
+## 2.2183
+
+### Meaning
+
+“Many sages have passed a hundred autumns there and by their austerities ascended to heaven, skull and head and all.
+
+### Explanation
+
+The unusual phrase *kapāla śirasā saha* seems to stress that the sages went up bodily. Its exact construction is unclear.
+
+## 2.2184
+
+### Meaning
+
+“I think that place would give you comfort and solitude. Or, Rama, stay here with me for your life in the forest.”
+
+### Explanation
+
+Bharadvaja leaves his first invitation open even after recommending Chitrakuta.
+
+## 2.2185
+
+### Meaning
+
+Bharadvaja, who knew the duties of a host, received his dear guest Rama with his wife and brother and gave them everything they desired.
+
+### Explanation
+
+The sage’s hospitality continues after the question of a permanent dwelling has been settled.
+
+## 2.2186
+
+### Meaning
+
+At Prayaga a blessed night came on as Rama, now in the great sage’s company, told one wonderful story after another.
+
+### Explanation
+
+The participle for telling stories agrees here with Rama, the visitor to the hermitage.
+
+## 2.2187
+
+### Meaning
+
+Weary and accustomed to comfort, the prince of Kakutstha’s house spent that night happily with his brother and Sita in Bharadvaja’s lovely hermitage.
+
+### Explanation
+
+Sita is counted as the third of the party in the opening phrase.
+
+## 2.2188
+
+### Meaning
+
+At dawn that tiger among men approached Bharadvaja and addressed the sage whose radiance blazed like fire,
+
+### Explanation
+
+Rama seeks the sage’s leave before resuming the journey.
+
+## 2.2189
+
+### Meaning
+
+“Revered sir, true in all your ways, we have spent the night here at your hermitage. Please give us leave to take up our dwelling.”
+
+### Explanation
+
+The place where they will dwell is left unnamed in the request. Bharadvaja points them to Chitrakuta in his reply.
+
+## 2.2190
+
+### Meaning
+
+With that night over, Bharadvaja replied, “Go to Chitrakuta with its wealth of honey, roots and fruit.
+
+### Explanation
+
+The resources of the mountain make it a place where the party can live on forest produce.
+
+## 2.2191
+
+### Meaning
+
+“I think it a fitting home for you, mighty Rama. With groves of many kinds of trees, frequented by Kinnaras and serpents,
+
+### Explanation
+
+The description begins with the vegetation and the beings who live among it.
+
+## 2.2192
+
+### Meaning
+
+ringing with peacock calls and visited by great bull elephants, that famous mountain Chitrakuta is where you should go.
+
+### Explanation
+
+The sage names the mountain again after describing the life heard and seen there.
+
+## 2.2193
+
+### Meaning
+
+“It is sacred and lovely, rich in roots and fruits. All around it herds of elephants and herds of deer
+
+### Explanation
+
+The scene broadens from the occasional bull elephant to herds of animals.
+
+## 2.2194
+
+### Meaning
+
+roam the fringes of the woods. You will see them, Rama, and the streams, springs and tablelands, the caves, ravines and waterfalls.
+
+### Explanation
+
+The sage follows the moving herds with a list of features of the mountain itself.
+
+## 2.2195
+
+### Meaning
+
+“Your heart will rejoice as you wander with Sita. Go to that blessed mountain resounding with the joyful calls of koyashtikas and koels, lovely with deer and many elephants in rut. Make your hermitage there.”
+
+### Explanation
+
+The promise of shared pleasure answers Rama’s concern for Sita. The first bird’s name, *koyaṣṭika*, is retained because its identification is uncertain.
+
+## 2.2196
+
+### Meaning
+
+After spending the night there the two princes, subduers of their enemies, saluted the great seer and set off towards the mountain.
+
+### Explanation
+
+The journey to Chitrakuta begins with a farewell at the hermitage.
+
+## 2.2197
+
+### Meaning
+
+The great sage performed a rite for their safe journey. Seeing them start, he followed them like a father seeing his sons on their way.
+
+### Explanation
+
+Bharadvaja goes beyond the blessing to accompany the travellers for a time.
+
+## 2.2198
+
+### Meaning
+
+Then the great sage Bharadvaja, radiant with power, began to give directions to Rama, a man of proven courage,
+
+### Explanation
+
+The directions come from one who has travelled this road himself.
+
+## 2.2199
+
+### Meaning
+
+“Best of men, when you two reach the meeting of the Ganga and Yamuna, follow the river Kalindi towards the west.
+
+### Explanation
+
+Kalindi is the Yamuna. The travellers must follow its course from the confluence.
+
+## 2.2200
+
+### Meaning
+
+“When you reach the swift-running Kalindi, descendants of Raghu, look for her old, well-used crossing.
+
+### Explanation
+
+The long-established crossing will be the place to build a raft.
+
+## 2.2201
+
+### Meaning
+
+“Make a raft there and cross the shining river. You will come to a huge banyan clothed in green leaves,
+
+### Explanation
+
+The sage’s landmarks change from the crossing to a conspicuous tree on the other bank.
+
+## 2.2202
+
+### Meaning
+
+a great spreading tree named Shyama, surrounded by many trees and visited by Siddhas. Let Sita join her hands before it and pray for blessings.
+
+### Explanation
+
+The name Shyama means dark. The presence of perfected beings marks the tree as a place for prayer.
+
+## 2.2203
+
+### Meaning
+
+“When you reach that tree, you may stop or go on past it. About one krosha farther on you will see a dark forest,
+
+### Explanation
+
+The tree provides a choice of resting place before the next stretch of forest.
+
+## 2.2204
+
+### Meaning
+
+lovely with palasha trees intermingled with jujubes and with bamboos of the Yamuna. That is the road to Chitrakuta. I have travelled it many times.
+
+### Explanation
+
+The trees by the Yamuna help distinguish the proper route.
+
+## 2.2205
+
+### Meaning
+
+“It is a pleasant road, soft underfoot and free of forest fires.” Having shown them the way, the great seer turned back.
+
+### Explanation
+
+The reassurance about the ground matters to travellers going on foot.
+
+## 2.2206
+
+### Meaning
+
+Rama bowed to him and said, “So we shall do,” and persuaded him to turn back. When the sage had gone, Rama told Lakshmana,
+
+### Explanation
+
+Rama brings the sage’s personal escort to a close with a respectful farewell.
+
+## 2.2207
+
+### Meaning
+
+“We must have earned merit, son of Sumitra, for the sage to show us such kindness.” After talking it over, the two thoughtful brothers, tigers among men,
+
+### Explanation
+
+Rama sees a reward for past good actions in the help they have received.
+
+## 2.2208
+
+### Meaning
+
+went to the river Kalindi with Sita in front. When they reached the Kalindi with its racing current,
+
+### Explanation
+
+For the approach to the river Sita takes the lead.
+
+## 2.2209
+
+### Meaning
+
+the two of them made a great raft by fastening logs together.
+
+### Explanation
+
+The brothers have to provide the means of crossing this river themselves.
+
+## 2.2210
+
+### Meaning
+
+They spread dry bamboos across it and covered it with usira grass. Then strong Lakshmana took branches of cane and jambu,
+
+### Explanation
+
+The covering separates the passengers from the rough logs. The grass name is tentatively read as *uśīra*.
+
+## 2.2211
+
+### Meaning
+
+cut them and made a comfortable seat for Sita. Then Rama, Dasharatha’s son, took his beloved, who seemed like the goddess Shri in her unimaginable beauty,
+
+### Explanation
+
+The first half completes Lakshmana’s work on the seat. Rama’s action continues in a damaged line.
+
+## 2.2212
+
+### Meaning
+
+and helped her onto the raft. There beside the princess of Videha he placed garments and what seem to have been warm coverings,
+
+### Explanation
+
+The opening is badly damaged. The raft and Sita’s boarding are clear from the next verse, but the words before *plavam* cannot be restored with confidence. The last item seems to contain *uṣṇa*, warm.
+
+## 2.2213
+
+### Meaning
+
+the basket and carrying pole, together with the weapons. Having helped Sita aboard first, the two brothers took hold of the timbers,
+
+### Explanation
+
+The compound *kaṭhina-kāja* appears to name the basket and the pole for carrying a load.
+
+## 2.2214
+
+### Meaning
+
+and then those two heroic sons of Dasharatha began to cross. When they reached midstream Sita bowed to the Kalindi,
+
+### Explanation
+
+Sita addresses the Yamuna in midstream as she did the Ganga.
+
+## 2.2215
+
+### Meaning
+
+“Goddess, may I cross you safely. May my husband fulfil his vow. I shall worship you with a thousand cows and a hundred jars of liquor
+
+### Explanation
+
+The damaged forms for the vow and the number of cows are read as *vratam* and *gosahasreṇa*.
+
+## 2.2216
+
+### Meaning
+
+when Rama returns safely to the city protected by the Ikshvakus.” As Sita prayed to the Kalindi with joined palms,
+
+### Explanation
+
+The return to Ayodhya is the condition under which she promises the offering.
+
+## 2.2217
+
+### Meaning
+
+the lovely princess reached the southern bank. On their raft they had crossed the shining stream, swift and garlanded with waves,
+
+### Explanation
+
+The account moves from Sita reaching land to the crossing by the whole party.
+
+## 2.2218
+
+### Meaning
+
+the Yamuna with its many trees growing on the banks. Once across they left the raft and set out from the woods by the Yamuna.
+
+### Explanation
+
+The name Yamuna replaces Kalindi in the account of the landing.
+
+## 2.2219
+
+### Meaning
+
+They reached the cool green-leaved banyan Shyama. Going up to the tree, the princess of Videha said,
+
+### Explanation
+
+The first landmark beyond the river matches Bharadvaja’s description.
+
+## 2.2220
+
+### Meaning
+
+“I bow to you, great tree. May my husband fulfil his vow. May I see Kausalya again and the honoured Sumitra too.”
+
+### Explanation
+
+Sita adds the hope of seeing the two mothers to her prayer for Rama.
+
+## 2.2221
+
+### Meaning
+
+With these words Sita joined her palms and walked around the tree. When Rama saw his beloved Sita, blameless and deep in prayer,
+
+### Explanation
+
+The circuit of the tree carries out the sage’s instructions to honour it.
+
+## 2.2222
+
+### Meaning
+
+he spoke to the obedient Lakshmana. “Younger brother of Bharata, take Sita and go ahead.
+
+### Explanation
+
+The feminine *dayitām*, “beloved,” is taken with Sita in the preceding verse and *vidheyam*, “obedient,” with Lakshmana.
+
+## 2.2223
+
+### Meaning
+
+“I shall come behind with my weapons, best of men. Whatever fruit or flower Janaka’s daughter asks for,
+
+### Explanation
+
+Rama takes the rear position again, leaving Lakshmana free to help Sita along the way.
+
+## 2.2224
+
+### Meaning
+
+give it to the princess of Videha, whatever takes her fancy.” As they walked Janaka’s daughter was between the two brothers,
+
+### Explanation
+
+Her place between the brothers leads into an image of three elephants.
+
+## 2.2225
+
+### Meaning
+
+lovely as a cow elephant between two bulls. At every tree, shrub or flowering creeper
+
+### Explanation
+
+The simile closes the picture of their order of march. The focus shifts to what Sita sees along the path.
+
+## 2.2226
+
+### Meaning
+
+she had never seen before, the young woman asked Rama about it. As for the many kinds of lovely trees heavy with blossom,
+
+### Explanation
+
+Sita turns to Rama for the names or nature of unfamiliar plants.
+
+## 2.2227
+
+### Meaning
+
+Lakshmana eagerly brought her what she asked for from them. The river, with the varied colours of its sand and water, rang with swans and cranes.
+
+### Explanation
+
+The text speaks of bringing the trees. Rama’s instruction to gather fruit and flowers suggests what Lakshmana actually brought.
+
+## 2.2228
+
+### Meaning
+
+King Janaka’s daughter delighted in the sight of the river. After travelling about a krosha the brothers Rama and Lakshmana
+
+### Explanation
+
+The distance matches Bharadvaja’s estimate from the tree to the next stretch of woodland.
+
+## 2.2229
+
+### Meaning
+
+killed many game animals fit for food and ranged the woods beside the Yamuna. The three wandered through the beautiful forest full of monkeys and elephants, ringing with flocks of peacocks. Bright of face, they came to a pleasant level bank of the river and made camp.
+
+### Explanation
+
+The dual verbs describing the brothers’ hunt give way to plural forms for the whole party coming to rest.
+
+## 2.2230
+
+### Meaning
+
+When the night was over, the joy of Raghu’s line gently woke Lakshmana, who lay asleep beside him.
+
+### Explanation
+
+For once the younger brother who has kept watch so often is the one to be woken.
+
+## 2.2231
+
+### Meaning
+
+“Son of Sumitra, listen to the sweet voices of the creatures of the woods calling out. Let us start, conqueror of foes. It is time to go.”
+
+### Explanation
+
+The voices of the forest serve as the travellers’ morning call.
+
+## 2.2232
+
+### Meaning
+
+Woken by his brother at the right hour, Lakshmana shook off sleep, drowsiness and the weariness that had clung to him on the road.
+
+### Explanation
+
+Waking brings a recovery of strength after the previous day’s walk.
+
+## 2.2233
+
+### Meaning
+
+Then they all rose, touched the blessed water of the river and took the road to Chitrakuta that the sage had pointed out.
+
+### Explanation
+
+Their last act at the campsite brings them to the water before they turn inland.
+
+## 2.2234
+
+### Meaning
+
+As they set out at the proper hour, Rama, with Lakshmana beside him, spoke to Sita, whose eyes were like lotus petals,
+
+### Explanation
+
+Rama invites Sita to share what catches his eye along the road.
+
+## 2.2235
+
+### Meaning
+
+“Look, princess of Videha! At the close of the cold season the kimshuka trees are in bloom all around us. Garlands of their own flowers make them look ablaze.
+
+### Explanation
+
+The fiery colour comes entirely from the blossoms covering the trees.
+
+## 2.2236
+
+### Meaning
+
+“See the bhallataka trees in bloom, untouched by people, bowing beneath their fruit and leaves. I shall surely be able to live here.
+
+### Explanation
+
+The abundance of the woodland reassures Rama about making a home there.
+
+## 2.2237
+
+### Meaning
+
+“Look, Lakshmana, at the honey hanging from tree after tree, gathered by the bees, a drona’s measure in each comb.
+
+### Explanation
+
+A *droṇa* is a measure of capacity. The honey makers are the bees.
+
+## 2.2238
+
+### Meaning
+
+“A natyuha bird is calling and a peacock answers it in this lovely stretch of forest thickly carpeted with flowers.
+
+### Explanation
+
+The reading *natyūha* is retained for the first bird, whose precise identity is uncertain.
+
+## 2.2239
+
+### Meaning
+
+“Look at Mount Chitrakuta with its towering peaks, where herds of elephants roam and flocks of birds fill the air with sound.
+
+### Explanation
+
+The travellers can now see the mountain described by Bharadvaja.
+
+## 2.2240
+
+### Meaning
+
+“My dear, we shall be happy in the sacred forest of Chitrakuta, lovely with its level ground and its cover of great numbers of trees.”
+
+### Explanation
+
+The level ground suggests a place where they may be able to build.
+
+## 2.2241
+
+### Meaning
+
+The two brothers walking with Sita then reached the beautiful mountain Chitrakuta, a delight to the heart.
+
+### Explanation
+
+The view from a distance gives way to their arrival on foot.
+
+## 2.2242
+
+### Meaning
+
+They came to that delightful mountain, home to flocks of birds of many kinds, rich in roots, fruit and water in its pools.
+
+### Explanation
+
+The features Rama was promised are present at the site itself.
+
+## 2.2243
+
+### Meaning
+
+“My friend, how lovely this hill is with all its trees and creepers! It looks a pleasant place to live, with plenty of roots and fruit to sustain us.
+
+### Explanation
+
+The word *svājīva* suggests a place where it is easy to find a livelihood.
+
+## 2.2244
+
+### Meaning
+
+“Great-hearted sages live on this mountain too. Let this be our home for now, my friend. Let us enjoy our stay here.”
+
+### Explanation
+
+The opening word appears as *manayaḥ* where *munayaḥ*, sages, fits the description.
+
+## 2.2245
+
+### Meaning
+
+Then Sita, Rama and Lakshmana went up to the hermitage and all greeted Valmiki with joined palms.
+
+### Explanation
+
+The sage named in this encounter is Valmiki himself.
+
+## 2.2246
+
+### Meaning
+
+The great seer, delighted and well versed in duty, honoured them. After welcoming them he said, “Please be seated.”
+
+### Explanation
+
+The greeting and offer of a seat begin the hospitality of the hermitage.
+
+## 2.2247
+
+### Meaning
+
+After introducing himself to the seer in the proper manner, mighty-armed Rama, Lakshmana’s elder brother and lord, said to him,
+
+### Explanation
+
+The following request is addressed to Lakshmana, whose name appears twice in the opening line.
+
+## 2.2248
+
+### Meaning
+
+“Lakshmana, bring some good strong timber. Build a dwelling, dear friend. My heart is set on living here.”
+
+### Explanation
+
+The choice of Chitrakuta now becomes a decision to build a home.
+
+## 2.2249
+
+### Meaning
+
+Hearing his words, Sumitra’s son, the subduer of foes, brought wood of various kinds and built a hut of leaves.
+
+### Explanation
+
+The name *parṇaśālā* describes a shelter made from a timber frame and foliage.
+
+## 2.2250
+
+### Meaning
+
+Rama saw the lovely hut finished, its mats bound in place. He spoke to Lakshmana, who waited on him with undivided attention,
+
+### Explanation
+
+The matting is secured before they begin the rites for entering the house.
+
+## 2.2251
+
+### Meaning
+
+“Let us bring antelope meat and make an offering for the hut. Son of Sumitra, those who wish to live long must perform the rite of pacifying the dwelling.
+
+### Explanation
+
+The rite called *vāstuśamana* is performed to secure peace in a new home.
+
+## 2.2252
+
+### Meaning
+
+“Kill a deer and bring it here quickly, fair-eyed Lakshmana. We must carry out the rite prescribed in the sacred texts. Remember your duty.”
+
+### Explanation
+
+Rama gives the authority for the rite as the written teaching on correct practice.
+
+## 2.2253
+
+### Meaning
+
+Lakshmana, slayer of enemy champions, understood his brother’s words and did as directed. Then Rama told him,
+
+### Explanation
+
+The second instruction concerns the preparation of the offering.
+
+## 2.2254
+
+### Meaning
+
+“Cook this antelope meat. We shall offer sacrifice for the hut. Hurry, my friend, for the time is right and this is a day of stability.”
+
+### Explanation
+
+The sequence after the verb for cooking is damaged. The reference to the hut follows 2.2251. The word *dhruva*, fixed, suggests a time suited to a lasting dwelling.
+
+## 2.2255
+
+### Meaning
+
+Having killed a black antelope fit for the rite, mighty Lakshmana, Sumitra’s son, put it into the blazing fire.
+
+### Explanation
+
+The name *Jātavedas* here refers to the sacrificial fire.
+
+## 2.2256
+
+### Meaning
+
+When Lakshmana knew that it was cooked, roasted through and free of blood, he spoke to Rama, tiger among men,
+
+### Explanation
+
+The condition of the meat tells Lakshmana it is ready for the rite.
+
+## 2.2257
+
+### Meaning
+
+“This black antelope is cooked in every part, as a black antelope should be. Godlike prince, make your offerings to the gods. You know how.”
+
+### Explanation
+
+Lakshmana reports on his part of the preparation and leaves the sacrifice to Rama.
+
+## 2.2258
+
+### Meaning
+
+Rama bathed and composed himself. A man of virtue skilled in recitation, he briefly recited all the mantras for the close of a sacrificial session.
+
+### Explanation
+
+The phrase *saṃgraheṇa* indicates that the concluding formulas were used in a condensed form.
+
+## 2.2259
+
+### Meaning
+
+Having worshipped all the companies of gods, Rama entered the dwelling purified. His heart filled with delight, radiant as he was.
+
+### Explanation
+
+The entry is stated here before the poem describes the individual offerings.
+
+## 2.2260
+
+### Meaning
+
+He made an offering to all the gods together and others to Rudra and Vishnu, performing auspicious rites to bring peace to the dwelling.
+
+### Explanation
+
+The collective offering is followed by two addressed to particular deities.
+
+## 2.2261
+
+### Meaning
+
+After reciting the prayers properly and bathing in the river as prescribed, Rama made an excellent offering to quiet the effects of sin.
+
+### Explanation
+
+The account specifies the place of bathing and the purpose of this offering.
+
+## 2.2262
+
+### Meaning
+
+Rama laid out the places for altars and established sacred sites and shrines suited to a hermitage.
+
+### Explanation
+
+The new home now has places set aside for regular worship.
+
+## 2.2263
+
+### Meaning
+
+With garlands from the forest, fruit, roots, cooked meats and water, with recitations prescribed in the Vedas, with darbha grass, kindling and kusha grass, all according to rule,
+
+### Explanation
+
+The list brings together the food offerings and the materials and recitations used in the rite.
+
+## 2.2264
+
+### Meaning
+
+the two brothers of Raghu’s line and Sita satisfied the spirits. Then the brothers, marked with signs of good fortune, entered the auspicious hut with her.
+
+### Explanation
+
+The reference to *bhūtāni* here is to beings receiving their share of the offerings.
+
+## 2.2265
+
+### Meaning
+
+All together they entered their lovely home, roofed with leaves, well built for the site and sheltered from the wind, like the companies of gods entering their assembly hall Sudharma.
+
+### Explanation
+
+The leaf hut becomes the counterpart of the gods’ own hall in the pleasure it gives its occupants.
+
+## 2.2266
+
+### Meaning
+
+Masters of their senses, they lived in great happiness in that fine forest, crowded with beasts and birds of every kind, its trees bright with clusters of coloured blossoms, its depths echoing with wild creatures.
+
+### Explanation
+
+The sights and calls of the forest now belong to their daily surroundings.
+
+## 2.2267
+
+### Meaning
+
+When Rama reached beautiful Chitrakuta and the Malyavati with its easy crossings, frequented by animals and birds, he rejoiced and put aside his grief at being banished from the city.
+
+### Explanation
+
+The river is named Malyavati here. The delight Rama hoped to find in the forest begins to ease his separation from Ayodhya.
+
+## 2.2268
+
+### Meaning
+
+Once Rama was on the southern bank, Guha, in deep distress, talked for a long time with Sumantra before going home.
+
+### Explanation
+
+The story returns to the bank of the Ganga and the men who watched Rama cross.
+
+## 2.2269
+
+### Meaning
+
+People stationed there observed the travellers’ visit to Bharadvaja, their sitting with him at Prayaga and their journey as far as the mountain.
+
+### Explanation
+
+The verse mentions observers without naming them. Their report covers the journey just described.
+
+## 2.2270
+
+### Meaning
+
+Sumantra, who had been given leave, harnessed his fine horses and set out for the city of Ayodhya, his heart very heavy.
+
+### Explanation
+
+Rama’s order to return now takes the charioteer back without his passengers.
+
+## 2.2271
+
+### Meaning
+
+He sped past fragrant woods, rivers and lakes, villages and towns, taking them in as he went.
+
+### Explanation
+
+The return is told in a swift list of places seen from the road.
+
+## 2.2272
+
+### Meaning
+
+Towards evening on the third day the charioteer reached Ayodhya and saw that all joy had gone out of it.
+
+### Explanation
+
+The timing of his arrival fixes the end of Sumantra’s return journey.
+
+## 2.2273
+
+### Meaning
+
+It was silent, as if deserted. At the sight Sumantra, utterly dispirited, felt a rush of grief and thought,
+
+### Explanation
+
+The silence of the streets tells the driver something of the state of the city.
+
+## 2.2274
+
+### Meaning
+
+“Can the pain of separation from Rama have consumed the city in the fire of grief, elephants, horses, people, king and all?”
+
+### Explanation
+
+The imagined destruction embraces every living presence he would expect in the streets.
+
+## 2.2275
+
+### Meaning
+
+Lost in these thoughts, the charioteer reached the city gate with his swift horses and hurried inside.
+
+### Explanation
+
+His apprehension does not slow the pace of the return.
+
+## 2.2276
+
+### Meaning
+
+As Sumantra approached, people ran to the charioteer by the hundred, then by the thousand, asking, “Where is Rama?”
+
+### Explanation
+
+The seemingly deserted city suddenly fills with people looking for the absent prince.
+
+## 2.2277
+
+### Meaning
+
+He told them, “I took leave of Rama at the Ganga. That noble and righteous man gave me permission to return, and I have come back.”
+
+### Explanation
+
+Sumantra makes clear that he returned with Rama’s consent.
+
+## 2.2278
+
+### Meaning
+
+When the people learned that the three had crossed, tears streamed down their faces. They sighed, “Oh, shame!” and cried, “Alas, Rama!”
+
+### Explanation
+
+Crossing the Ganga puts a river between Ayodhya and those the people hoped to see again.
+
+## 2.2279
+
+### Meaning
+
+He heard them standing in groups, saying, “We are ruined indeed. We can no longer see Rama here.
+
+### Explanation
+
+The driver hears the same lament from one group after another.
+
+## 2.2280
+
+### Meaning
+
+“At distributions of gifts, sacrifices, marriages and great gatherings we shall never again see righteous Rama in our midst.
+
+### Explanation
+
+They name the public occasions on which they could count on seeing him.
+
+## 2.2281
+
+### Meaning
+
+“‘What will help these people? What do they like? What will bring them happiness?’ That was how Rama cared for the city, like a father.”
+
+### Explanation
+
+The citizens recall the questions they believe guided Rama’s care of them.
+
+## 2.2282
+
+### Meaning
+
+Along the market street he heard the laments of women at their windows, burning with sorrow for Rama.
+
+### Explanation
+
+Grief reaches the driver from the houses as well as the groups in the street.
+
+## 2.2283
+
+### Meaning
+
+Covering his face, Sumantra went down the middle of the royal road straight to the house where King Dasharatha was.
+
+### Explanation
+
+The charioteer passes through the mourners with his face hidden.
+
+## 2.2284
+
+### Meaning
+
+He stepped down quickly from the chariot, entered the palace and passed through seven courts thronged with people.
+
+### Explanation
+
+Seven crowded enclosures lie between the street and the king’s quarters.
+
+## 2.2285
+
+### Meaning
+
+From mansions, lofty pavilions and palaces the women saw him arrive and cried out in anguish, worn thin with longing for a sight of Rama.
+
+### Explanation
+
+Even from high in the buildings the women recognise the returning driver.
+
+## 2.2286
+
+### Meaning
+
+In growing distress the women peered dimly at one another through a flood of tears in their wide, clear eyes.
+
+### Explanation
+
+The eyes ordinarily so clear can barely see through the tears.
+
+## 2.2287
+
+### Meaning
+
+Then from the palace buildings on every side he heard the low voices of Dasharatha’s wives, tormented by grief for Rama,
+
+### Explanation
+
+The cries give way to words the women exchange among themselves.
+
+## 2.2288
+
+### Meaning
+
+“The charioteer went away with Rama and has come back here without him. Whatever will he say to grieving Kausalya?
+
+### Explanation
+
+They ask the question Sumantra put to Rama himself by the Ganga.
+
+## 2.2289
+
+### Meaning
+
+“How hard it must be to go on living! Surely it cannot be easy for Kausalya to live when her son has been torn from her and sent away.”
+
+### Explanation
+
+The women wonder at Kausalya’s endurance in circumstances they can scarcely imagine surviving.
+
+## 2.2290
+
+### Meaning
+
+Hearing the truth in the words of the king’s wives, Sumantra suddenly entered the house, which seemed ablaze with grief.
+
+### Explanation
+
+The palace is pictured as the very seat of the fire of grief he feared on entering the city.
+
+## 2.2291
+
+### Meaning
+
+Entering the eighth court, he saw the king in a white chamber, dejected, stricken and withered by grief for his son.
+
+### Explanation
+
+After the seven crowded courts the eighth brings Sumantra to the king himself.
+
+## 2.2292
+
+### Meaning
+
+Sumantra went up to the seated king, bowed and delivered Rama’s message exactly as he had given it.
+
+### Explanation
+
+The charioteer carries out Rama’s injunction to repeat his words faithfully.
+
+## 2.2293
+
+### Meaning
+
+The king listened without a word. His senses failed and, overcome with grief for Rama, he fell unconscious to the floor.
+
+### Explanation
+
+The father is unable to answer the farewell his son sent him.
+
+## 2.2294
+
+### Meaning
+
+As the lord of the earth fainted and fell to the ground, the entire inner household in turmoil flung up their arms and cried aloud.
+
+### Explanation
+
+The collective term for the inner apartments stands for all the women in them.
+
+## 2.2295
+
+### Meaning
+
+Kausalya, helped by Sumitra, raised her fallen husband. Then she said,
+
+### Explanation
+
+The two mothers support the king together before Kausalya presses him to speak.
+
+## 2.2296
+
+### Meaning
+
+“Noble lord, here is the messenger of that son who undertakes such difficult deeds. He has come back from the forest where Rama lives. Why do you not answer him?
+
+### Explanation
+
+Kausalya sees Sumantra as the one remaining source of news from her absent son.
+
+## 2.2297
+
+### Meaning
+
+“Are you ashamed now, descendant of Raghu, after doing such a wrong? Get up. May good come to you. Grief will be no help.
+
+### Explanation
+
+Her reproach is followed at once by a blessing and an appeal to rise.
+
+## 2.2298
+
+### Meaning
+
+“My lord, Kaikeyi is not here, the one you fear so much that you will not ask the driver about Rama. Speak freely.”
+
+### Explanation
+
+Kausalya interprets the king’s silence as fear of speaking about Rama in Kaikeyi’s presence.
+
+## 2.2299
+
+### Meaning
+
+As soon as she had spoken to the great king, Kausalya, overcome with grief, her voice breaking with tears, fell to the ground.
+
+### Explanation
+
+The queen who helped lift the king now collapses beside him.
+
+## 2.2300
+
+### Meaning
+
+When the women saw Kausalya fallen to the floor lamenting like this and looked at their husband, they all wept aloud.
+
+### Explanation
+
+The sight of both Kausalya and the king sets the whole household weeping.
+
+## 2.2301
+
+### Meaning
+
+Hearing the cry rise from the inner apartments, men old and young and women everywhere broke into tears. Once more the city was in turmoil.
+
+### Explanation
+
+The sound spreads from the room where Sumantra delivered his message to the entire city.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–49. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–57. The English translation follows the Devanagari text in this reader.

@@ -30,47 +30,47 @@ This opening header introduces the *Bāṣkalamantropaniṣat*, the mantra-Upani
 
 ### Meaning
 
-Indra, assuming the form of a ram (*meṣa*) and knowing [his purpose], carried off Medhātithi Kāṇva to heaven. Another [or: the bewildered seer], questioning him keenly, questioned him; he [Indra] appointed him to the supreme abode.
+Indra knew what he was doing. Taking the form of a ram, he carried Medhātithi of Kaṇva’s line up into the sky. The other questioned him closely, and Indra set him in the highest place.
 
 ### Explanation
 
-Verse 1 sets the narrative frame based on an ancient Rigvedic myth (*cf.* *Ṛgveda* 1.51.1, 8.2.40): Indra transforms into a ram to abduct the seer Medhātithi of the Kaṇva clan skyward, sparking a philosophical interrogation that culminates in Medhātithi's initiation into the supreme truth.
+The second half is difficult. This reading takes the questioner to be Medhātithi and the one who assigns him his place to be Indra. The sense of *tamanam* is uncertain.
 
 ## 1.3
 
 ### Meaning
 
-"Who indeed are you—this companion/abductor? No such descent/separation has ever happened to me here before. Cheerfully striding along, gazing forward, nowhere thus has anyone told of such a ram."
+“Who are you, then, to come between? Here I am, with no way down. You stride along so easily, looking straight ahead. No one ever told me of a ram like this!”
 
 ### Explanation
 
-Verse 2 voices Medhātithi's astonishment as he is carried through the air by the mysterious ram, noting that no ordinary animal moves with such composure and purposeful gaze.
+The seer watches the ram’s untroubled gait. The contrast of *vyavāya* and *avāya* is obscure. The translation takes the latter as a way down.
 
 ## 1.4
 
 ### Meaning
 
-"He [the seer] has not touched [harmed] this [truth], though tossed upward: 'Who really strides over this [earth/sky]?' Seek thou Him who is the most all-knowing; may the prayer (*brahman*) not fail to reach thee, O unharmed/blissful one, or cause injury."
+Tossed up, he could no longer touch this earth. “Who is it really that strides over that sky? Tell me who you are, you who know best of all. May my prayer bring you no harm, joyful one.”
 
 ### Explanation
 
-Verse 3 begins the divine reply, encouraging the shaken seer to inquire directly after the omniscient Reality behind the strange abduction.
+The text points to ‘this’ and ‘that’ without naming either. Earth below and sky above fit the flight. The prayer that follows is difficult to construe.
 
 ## 1.5
 
 ### Meaning
 
-"Indra, beholder of men, the mighty bull, conqueror of the swift, overpowering all—behold me through austerity (*tapas*). That very God, following cosmic order (*ṛta*), of formidable deeds, [cast aside the foe] from the mighty one."
+“Indra watches over men, a bull who overcomes the swift. May that mighty one see me through the power of austerity. Would that god of fearsome deeds cast away one who follows truth, depriving him of his strength?”
 
 ### Explanation
 
-Verse 4 reveals the ram's true identity as Indra—using classic Rigvedic epithets (*nṛcakṣas*, *vṛṣabha*, *turāṣāṭ*)—and instructs Medhātithi to perceive him through *tapas*.
+The seer appears to call on Indra for help. The forms around *mā vicakṣe* and the last verb leave both the request and the force of the closing clause uncertain.
 
 ## 1.6
 
 ### Meaning
 
-"Whither shall he lead me, helpless, from here? Where is thy most wondrous foundation (*pratiṣṭhā*)? Where is that sleeping father of ours, who knows neither what is stolen nor the one who steals?"
+“Where will he take me from here, helpless as I am? Where is that most wonderful abode of yours? Where is that sleeping father of ours, who knows neither the captive nor his captor?”
 
 ### Explanation
 
@@ -80,61 +80,61 @@ Verse 5 captures Medhātithi's disorientation in mid-flight and his theological 
 
 ### Meaning
 
-"Neither backward, nor downward, nor forward, nor the other two directions [do they find me]; they have not truly approached me. Surely those do not know my paths thus who do not approach me, gazing mutually [upon each other / in duality]."
+“Behind, below, ahead, on either side, nowhere here! I have certainly not followed them. Those who look at one another but do not come to me surely know neither me nor the paths.”
 
 ### Explanation
 
-Verse 6 marks the transition into transcendent ontology: Indra declares that directional coordinates do not contain him, and those trapped in dualistic perception miss his true path.
+The directions stand without a clear verb. The long group beginning *nāham* has a first-person subject, but who speaks here and who is meant by ‘them’ remain uncertain.
 
 ## 1.8
 
 ### Meaning
 
-"Smiling from afar at the beard/point of the non-covering [or: at the sting of the powerless/ignorant one]: 'Whom indeed does he regard as his refuge?' Surely I will not abandon thee, though cursing/reviling, without leading thee to the best abode."
+From afar he smiled at the sting of the helpless man’s words. “What does he think will shelter him? Even if you curse me now, I shall not leave you like this until I have taken you to the best abode.”
 
 ### Explanation
 
-Verse 7 depicts Indra smiling gently at Medhātithi's mortal confusion and reassuring him that he will not forsake him until he leads him to *svaviṣṭha* (the highest good).
+The assurance is clear. Reading *śūkam* as the sting of the protest and *svaviṣṭhām* as the best abode is tentative.
 
 ## 1.9
 
 ### Meaning
 
-"I am the giver to the singers; I am the *āśir* (milk-mixture) [and] I have drunk/consumed this; I, beholding all worlds, am that very proximity/mouth of the gods."
+“I am the one who gives to the singers. I am the milk mixed into the offering, and I have consumed it. I look out over all the worlds. I am that help in the mouth of the gods.”
 
 ### Explanation
 
-Verse 8 begins Indra's cosmic *ahaṃ*-proclamation (reminiscent of the *Devī Sūkta* *Ṛgveda* 10.125 and *Vāmadeva*'s hymn *Ṛgveda* 4.26): he is simultaneously the bestower of gifts, the sacrificial offering, the seer of all realms, and the divine mediator.
+Indra speaks as giver, offering and recipient. The reading of *dadhagvān* and the division of the final group after *devānām* are uncertain.
 
 ## 1.10
 
 ### Meaning
 
-"The egg-shells of existence [the cosmic eggs, *āṇḍakośāḥ*] are my foundation; I discern and gather together what is radiant/manifold. I indeed, fierce, crushed the serpent [Vṛtra] resting on the mountain; I, truly desirous of aiding through my might—"
+“The shells of the eggs of existence are my dwelling. I range apart and draw together again, radiant. Fierce in my might, I confronted the serpent that lay on the mountain. I myself seek help.”
 
 ### Explanation
 
-Verse 9 identifies the entire cosmic egg (*āṇḍakośa*) as Indra's resting place and recalls his signature Rigvedic feat—slaying the serpent *Ahi* (Vṛtra) coiled upon the mountain—reframed as an act of cosmic sovereignty.
+The serpent stands in the accusative with no clear governing verb in this stanza. ‘Confronted’ supplies the connection. The meaning of *viraśpī* and the relation of *avasyuḥ* to the preceding words are uncertain.
 
 ## 1.11
 
 ### Meaning
 
-"The shatterings of the mountains, which Indra wrought with his hosts—who truly knows them, who here can proclaim them? Who can equal the foe-slaying one?"
+“I split open the channels of the mountains. Who truly knows what Indra did with his hosts? Who here can tell it? Who can match the one who struck down the hostile force?”
 
 ### Explanation
 
-Verse 10 emphasizes the incomprehensibility of Indra's cosmic deeds, echoing Rigvedic expressions of wonder at the splitting of the mountain/cloud-fortresses (*parvatāḥ*).
+The opening is taken with *abhidam*, ‘I split’. The speaker shifts from ‘I’ to the name Indra as he asks who could equal that deed.
 
 ## 1.12
 
 ### Meaning
 
-"Who has beheld my protections toward the generous worshiper, extending in all directions over all worlds? Through my creative powers (*māyābhiḥ*), I alone assume form after form by birth, shining brightly over all."
+“Who has seen how I help the giver, how my protections reach in every direction over all the worlds? At birth I take on form after form. Through my powers I alone shine forth.”
 
 ### Explanation
 
-Verse 11 adapts the famous Rigvedic line *rūpaṃ-rūpaṃ pratirūpo babhūva* (*Ṛgveda* 6.47.18, also quoted in *Bṛhadāraṇyaka* 2.5.19): the one Reality manifests as countless forms through *māyā*.
+The repetition of *rūpam* gives the succession of forms. *Ekaḥ* identifies a single speaker behind them.
 
 ## 1.13
 
@@ -150,31 +150,31 @@ Verse 12 presents Indra as the sovereign upholder of cosmic and moral order (*dh
 
 ### Meaning
 
-"I indeed [rule] this sacrificial downward-course; I know the navel of the universe. I am the friend, the father, the sun of it; extending everywhere, I bear the luminous daughters of heaven and atmosphere."
+“May I travel the downward path of sacrifice. I know the navel of the universe. I am its kinsman, its father, its begetter. Everywhere I carried the offspring of heaven and the air between.”
 
 ### Explanation
 
-Verse 13 declares Indra to be the *bhuvanasya nābhi* (navel/center of creation), friend, father, and sun (*sūr*), sustaining celestial and atmospheric powers.
+Knowing the centre of the world goes with extending through it. The reading of *sūr* as a begetter and of *tukā* as offspring is tentative.
 
 ## 1.15
 
 ### Meaning
 
-"I know the Vedas and the sacrifices, the meters and the treasures. I cook/ripen [the essence] of the supreme lake, which rises as it were in the midst of the cosmic ocean (*salila*)."
+“I have learned of the Vedas and sacrifices, of metres and riches. I ripen what comes from the highest lake, what seems to move in the midst of the waters.”
 
 ### Explanation
 
-Verse 14 claims mastery over sacred scripture (*Vedas*), ritual (*yajña*), prosody (*chandas*), and the primordial cosmic waters (*salila* / *sarira*).
+The verb *pacāmi* can describe cooking as well as ripening. The sense of the final *sarira* as moving water is uncertain.
 
 ## 1.16
 
 ### Meaning
 
-"I indeed am the supreme *Jātavedas* (Agni), whom the *adhvaryu* priest kindles to fill all worlds—whom one follows like a bird of the sky, cleaving the quarters with rays/cows from here and beyond."
+“I am the highest Jātavedas, whom the officiating priest kindled for the world, whom he invokes in recitation. Like a bird of the sky I cleave the quarters with rays from here and from beyond.”
 
 ### Explanation
 
-Verse 15 identifies Indra with *Jātavedas* (all-knowing sacrificial Fire), soaring like a heavenly bird across the cardinal directions.
+Jātavedas names the sacrificial fire. The verb printed as *pṛṇaidhīt* is obscure. Kindling is inferred from the priest’s work with fire.
 
 ## 1.17
 
@@ -190,7 +190,7 @@ Verse 16 invokes the famous Rigvedic riddle of the solar year-chariot (*cf.* *�
 
 ### Meaning
 
-"I, purifying everywhere, revolve around the world through the quarters, intermediate quarters, and sub-quarters; I placed in the womb all plants by which the generous worshiper's offspring might thrive."
+“I circle the world through the quarters, the spaces between them and the regions beyond, purifying everywhere. I placed all the plants in the womb so that through them the giver’s offspring might thrive.”
 
 ### Explanation
 
@@ -200,27 +200,27 @@ Verse 17 identifies the Speaker with the purifying Wind/Sun pervading all direct
 
 ### Meaning
 
-"I move in the midst of the universe, pervading high and low again and again. Whoever knows me hidden even in the secret cave [of the heart]—he indeed becomes thus able to rest/abide [in me]."
+“I move in the midst of the universe, reaching high and low again and again. Whoever knows me even in my secret hiding place comes in this way to find rest.”
 
 ### Explanation
 
-Verse 18 bridges Vedic cosmology and Upanishadic interiority: the same cosmic ruler who traverses high and low dwells "hidden in the cave" (*nihitaṃ guhā*, *cf.* *Kaṭha* 1.2.12, *Taittirīya* 2.1).
+The speaker who ranges everywhere also lies concealed. The last form, *āśayadhyai*, is tentatively understood as an infinitive of resting.
 
 ## 1.20
 
 ### Meaning
 
-"Fivefold, tenfold, onefold, thousandfold, and manifold have I been here. 'By me all this is pervaded'—thus one attains [truth]; it would be otherwise/unreal if they knew me as non-existent."
+“Here I have been fivefold, tenfold, one, a thousandfold and manifold. One comes to this understanding, ‘I pervade it all.’ It would be otherwise if they knew me as nonexistent.”
 
 ### Explanation
 
-Verse 19 contrasts the apparent multiplicity of forms (fivefold elements/senses, tenfold directions/organs, thousandfold cosmos) with the single unifying truth that all is pervaded by the Self.
+The sequence keeps returning to one. The last half turns on the repeated *asat*, read first as a verb and then as nonbeing.
 
 ## 1.21
 
 ### Meaning
 
-"No singer attains me, nor anyone at all; none grasps me round with these praises/cows. Neither the non-eater nor the generous giver has seized me—yet all approach me from every side."
+“No singer reaches me. No one at all can encompass me with these praises. Neither one who has gone without food nor one who has made an offering has grasped me. Yet all come to me from every side.”
 
 ### Explanation
 
@@ -230,17 +230,17 @@ Verse 20 expresses the paradox of transcendence and immanence: no ritualist or p
 
 ### Meaning
 
-"Where is the destroyer (*śarāru*)? Where is the swift mover? Where is the ram? All this I carry from thee and from thee. What these fear of me—that is my one [form]; they have eaten of me, and I in turn have eaten/consumed them."
+“Where is the destroyer? Where the swift one? Where is the ram now? I carry all this from one and from another. What they fear in me is just one thing. They have eaten of me, and I in turn have consumed them.”
 
 ### Explanation
 
-Verse 21 uses terse, enigmatic Vedic diction to dissolve fear and dualism between the seeker, the ram-form, and cosmic forces into the single all-consuming Reality (*cf.* *Kaṭha* 1.2.25 on *Brahman* as eater of both priests and warriors).
+The last line reverses the roles of eater and eaten. Both this reading of *anukṣam* and the distribution implied by *tvat tvat* are uncertain.
 
 ## 1.23
 
 ### Meaning
 
-"What thou didst suffer/practice in austerities in many ways before for me, therefore I have become the ram (*uraṇa*). Thou hast indeed entered the path of cosmic truth (*ṛta*), O seeker; come to me, who am the one Truth (*satyam*)."
+“Because of the many austerities you once undertook for me, I have now become a ram. You have entered the path of truth and are travelling it. Come to me, the one truth.”
 
 ### Explanation
 
@@ -250,17 +250,17 @@ Verse 22 resolves the opening frame: Indra explains that he assumed the ram-form
 
 ### Meaning
 
-"I am the light, I am immortality, [I am] the bonds/uniting, I am what was born, what is being born, and what will be born. I am thou, I am—I am thou indeed; thou art I. Behold without doubting, straightaway!"
+“I am light. I am truth and the bond that holds things together. I am what has been born, birth itself and what is yet to be born. I am you. I am I. You indeed are I. See it directly and do not doubt.”
 
 ### Explanation
 
-Verse 23 delivers the supreme *mahāvākya* of this Upanishad: *ahaṃ tvam, tvam aham* ("I am thou, thou art I"), stripping away hesitation (*vicikitsīḥ*) in direct recognition between the divine preceptor and the seer.
+The reading divides *ahamṛtam* as *aham ṛtam*, echoing the path of truth just named. The final *ma* is taken as a shortened prohibition.
 
 ## 1.25
 
 ### Meaning
 
-"Ruler of all, sustainer, omniform, Rudra, leader, *Tamana*, Prajāpati, the ageless ancient Swan (*Haṃsa*) free from sorrow, moving in cosmic order (*ṛta*)—I am indeed that in name."
+“Ruler of all, sustainer, taking every form, Rudra, guide, Tamana, lord of creatures, the swan free of sorrow, ageless, ancient, following truth. These are my names.”
 
 ### Explanation
 
@@ -270,7 +270,7 @@ Verse 24 synthesizes major Vedic-Upanishadic divine names—*Viśvaśāstā*, *V
 
 ### Meaning
 
-"I am the singer facing every direction, the encompassment, the Supreme Lord (*Parameṣṭhin*), beholder of men. I am everywhere, I am the impeller; I alone am whatever exists here."
+“I am the singer facing every way. I surround all things, sit on high and watch over men. I am everywhere. I set things moving. Whatever there is here, I alone am that.”
 
 ### Explanation
 

@@ -2,9 +2,9 @@
 
 Snapshot for 27 December 2026 through Atharvaveda Book 8, Valmiki Ramayana 4.389, Mahabharata 1.199.16 and Rigveda 9.843. Run `node scripts/scripture-progress.js` for the current counts and next reader IDs.
 
-Each count is in reader entries, including headings and fragments. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
+See the [list of all 179 works by collection](scripture-library.md). Each source entry is one numbered item in the reader, including verses, prose passages, headings, fragments and index lines. The word columns count entries with a complete set of individual meanings for that passage. They exclude shared dictionary matches. Entries without words do not need glosses. The last two columns give the first unfinished reader ID in each category.
 
-| Coverage | Entries | Complete | Remaining | Progress |
+| Coverage | Source entries | Complete | Remaining | Progress |
 |---|---:|---:|---:|---:|
 | English readings | 356,417 | 64,566 | 291,851 | 18.12% |
 | Passage-specific word meanings | 354,932 | 36,715 | 318,217 | 10.34% |
@@ -13,7 +13,7 @@ The two readers share 622,019 individual meanings for 510,647 written forms. A s
 
 ## English readings in progress (25)
 
-| Work | Entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
+| Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | Agni Purana | 7,982 | 0 | 7,982 | 0 | 7,981 | 1 | 1.1 | 1.1 |
 | Atharvaveda Samhita | 5,930 | 2,950 | 2,980 | 2,950 | 2,980 | 0 | 9.1 | 9.1 |
@@ -43,7 +43,7 @@ The two readers share 622,019 individual meanings for 510,647 written forms. A s
 
 ## English readings complete with word meanings in progress (93)
 
-| Work | Entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
+| Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | Aitareya Aranyaka | 120 | 120 | 0 | 0 | 78 | 42 | — | 1.1 |
 | Aitareya Brahmana | 423 | 423 | 0 | 2 | 358 | 63 | — | 1.1 |
@@ -141,7 +141,7 @@ The two readers share 622,019 individual meanings for 510,647 written forms. A s
 
 ## Both complete for the indexed passages (53)
 
-| Work | Entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
+| Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | Advayataraka Upanishad | 47 | 47 | 0 | 47 | 0 | 0 | — | — |
 | Aitareya Upanishad | 43 | 43 | 0 | 43 | 0 | 0 | — | — |
@@ -201,7 +201,7 @@ The two readers share 622,019 individual meanings for 510,647 written forms. A s
 
 These eight works contain only indexes, headings and editorial material. Their chapter texts still need to be added, translated and glossed.
 
-| Work | Entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
+| Work | Source entries | English | English left | With word meanings | Meanings left | No words | Next English | Next meanings |
 |---|---:|---:|---:|---:|---:|---:|---|---|
 | Arthashastra | 30 | 30 | 0 | 30 | 0 | 0 | — | — |
 | Bhavishya Purana | 576 | 576 | 0 | 576 | 0 | 0 | — | — |

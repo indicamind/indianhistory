@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Aranya Kanda, From Dandaka to Panchavati"
-excerpt: "Sita questions Rama about his promise to fight in Dandaka. Agastya gives him Vishnu’s bow, Jatayu offers to guard Sita and Shurpanakha comes to their hut in Panchavati."
+title: "Valmiki Ramayana — Aranya Kanda, From Dandaka to the Court of Ravana"
+excerpt: "Rama defends the sages of Dandaka. After the battle with Khara at Janasthana, two witnesses take news of Sita to Ravana in Lanka."
 scriptureChapterFor: valmiki-ramayana
 chapter: 3
-publishedThroughVerse: 672
+publishedThroughVerse: 1140
 tags: [Scriptures, Ramayana, Valmiki, Aranya Kanda]
 textSourceHash: f1bd1a7f1e65bd5b038990aae941f56afbc091d610cb8999a7a00a18ec806dc2
 ---
@@ -16,7 +16,11 @@ Sita asks Rama to think about what carrying a weapon can do to the mind. She tel
 
 Ten years pass among the hermitages. Agastya gives Rama Vishnu’s bow and shows him the way to Panchavati. On the road they meet the vulture Jatayu, an old friend of Dasharatha. Beside the Godavari, Lakshmana builds the family a hut of leaves. [1]
 
-One winter morning Shurpanakha finds Rama sitting with Sita and asks him to be her husband. The brothers joke with her until she rushes at Sita. At Rama’s command Lakshmana cuts off her ears and nose. She runs to her brother Khara, who sends fourteen rakshasas to kill all three travellers. This translation covers Aranya Kanda 3.1.1–3.21.22, entries 3.1–3.672 in this reader. [1]
+One winter morning Shurpanakha finds Rama sitting with Sita and asks him to be her husband. The brothers joke with her until she rushes at Sita. At Rama’s command Lakshmana cuts off her ears and nose. She runs to her brother Khara, who sends fourteen rakshasas to kill all three travellers. [1]
+
+Khara brings out an army of fourteen thousand. The horses stumble on a level road and a vulture settles on his standard. Rama sees the same dark signs, sends Lakshmana and Sita to a mountain cave and stands alone before the army. [1]
+
+Two accounts of the battle reach Ravana in Lanka. Akampana tells him that Rama cannot be defeated in battle but cannot live without Sita. Maricha persuades Ravana to abandon the idea of carrying her off. Then Shurpanakha challenges the king in front of his ministers, and he goes to Maricha a second time. This translation covers Aranya Kanda 3.1.1–3.35.42, entries 3.1–3.1140 in this reader. [1]
 
 ## 3.1
 
@@ -6738,6 +6742,4686 @@ lost her senses in her brother’s presence, stricken with grief. In bitter angu
 
 Her speech ends in another physical outburst before Khara.
 
+## 3.673
+
+### Meaning
+
+Provoked in this way by Shurpanakha, the warrior Khara spoke even harsher words in the midst of the rakshasas,
+
+### Explanation
+
+The comparative *kharataram*, harsher, plays on Khara’s name.
+
+## 3.674
+
+### Meaning
+
+“This boundless anger of mine at the insult to you can no more be held back than the raging salt sea.
+
+### Explanation
+
+Khara attributes his fury to the injury done to his sister.
+
+## 3.675
+
+### Meaning
+
+“With my strength I count Rama for nothing. He is a mortal whose life is spent. Struck down by his own misdeeds, he will breathe his last today.
+
+### Explanation
+
+The form *vīryān* is taken to refer to the strength on which Khara relies.
+
+## 3.676
+
+### Meaning
+
+“Hold back those tears and put away your fear. I shall take Rama and his brother to Yama’s abode.
+
+### Explanation
+
+Yama is the lord of the dead.
+
+## 3.677
+
+### Meaning
+
+“Rakshasi, today you shall drink Rama’s hot red blood as he lies on the ground struck by an axe, his breath failing.”
+
+### Explanation
+
+Khara promises his sister the drink she demanded at 3.617.
+
+## 3.678
+
+### Meaning
+
+Shurpanakha rejoiced to hear the words fall from Khara’s lips and in her folly praised her brother once more as the best of rakshasas.
+
+### Explanation
+
+The praise reverses her taunts against him moments before.
+
+## 3.679
+
+### Meaning
+
+First abused by her and now praised in turn, Khara spoke to his army commander Dushana,
+
+### Explanation
+
+The quarrel between the siblings gives way to orders for the expedition.
+
+## 3.680
+
+### Meaning
+
+“Fourteen thousand rakshasas follow my will, terrible in their charge and never turning back in battle,
+
+### Explanation
+
+The force Khara now summons is a thousand times the size of the one he first sent.
+
+## 3.681
+
+### Meaning
+
+the colour of dark rain clouds, finding sport in tormenting the world. My friend, have those fierce rakshasas make every preparation.
+
+### Explanation
+
+Their appearance and their delight in violence complete the description of the army.
+
+## 3.682
+
+### Meaning
+
+“Bring up my chariot at once, my friend, and bows, finely worked arrows, swords and sharp spears of every sort.
+
+### Explanation
+
+Khara requests both his vehicle and a range of weapons for his own use.
+
+## 3.683
+
+### Meaning
+
+“Expert in battle, I want to go out at the head of the mighty descendants of Pulastya to kill that ill-behaved Rama.”
+
+### Explanation
+
+The rakshasas are identified here by descent from the sage Pulastya.
+
+## 3.684
+
+### Meaning
+
+As Khara spoke, Dushana announced that the great sun-bright chariot was there, yoked to fine dappled horses.
+
+### Explanation
+
+The chariot is ready almost as soon as it is requested.
+
+## 3.685
+
+### Meaning
+
+It rose like the summit of Meru, adorned with refined gold, with golden wheels, ample space and a pole of beryl.
+
+### Explanation
+
+The height of the chariot is compared to a mountain peak.
+
+## 3.686
+
+### Meaning
+
+It was covered with golden images of fish, flowers, trees, mountains, moons and suns, with auspicious flocks of birds and stars.
+
+### Explanation
+
+The ornaments bring the earth and the heavens together on the vehicle.
+
+## 3.687
+
+### Meaning
+
+Furnished with a banner and swords, decked with the finest little bells and yoked to splendid horses, it was the chariot Khara now mounted in his rage.
+
+### Explanation
+
+The description ends as Khara takes his place aboard.
+
+## 3.688
+
+### Meaning
+
+Looking out over the great host of rakshasas with their chariots, shields, weapons and banners, the commander called to them all, “March out!”
+
+### Explanation
+
+The line begins with Khara and later names Dushana. It is unclear which gives the order.
+
+## 3.689
+
+### Meaning
+
+Then the rakshasa army, with its fearsome shields, weapons and banners, poured out of Janasthana at great speed with a tremendous roar.
+
+### Explanation
+
+The order sets the whole host in motion.
+
+## 3.690
+
+### Meaning
+
+In their hands flashed hammers, bladed spears, pikes, keen axes, swords and throwing discs, together with javelins,
+
+### Explanation
+
+The list includes weapons for close combat and weapons to throw.
+
+## 3.691
+
+### Meaning
+
+lances, terrible iron clubs, enormous bows, maces, swords, pestles and thunderbolts, dreadful weapons to behold.
+
+### Explanation
+
+The heavy striking weapons include pestles wielded as clubs.
+
+## 3.692
+
+### Meaning
+
+Fourteen thousand terrible rakshasas obedient to Khara’s will marched out of Janasthana.
+
+### Explanation
+
+The tally returns after the list of weapons they carry.
+
+## 3.693
+
+### Meaning
+
+As those fearsome rakshasas came rushing out, Khara’s chariot moved forward a little way behind them.
+
+### Explanation
+
+The construction shifts from seeing the host rush out to the movement of the chariot itself.
+
+## 3.694
+
+### Meaning
+
+Then the charioteer understood Khara’s wishes and urged on the dappled horses adorned with refined gold.
+
+### Explanation
+
+The driver responds to his master as the host moves ahead.
+
+## 3.695
+
+### Meaning
+
+Driven swiftly on, the chariot of Khara, slayer of foes, filled the four quarters and the spaces between with its noise.
+
+### Explanation
+
+Its sound reaches the intermediate directions as well as the cardinal points.
+
+## 3.696
+
+### Meaning
+
+His fury mounting, mighty Khara, in haste to kill his enemy like Death himself, urged the driver on again in a harsh voice, roaring like a cloud pouring down hail.
+
+### Explanation
+
+The harsh sound again echoes Khara’s name. The words for voice and enemy are joined irregularly.
+
+## 3.697
+
+### Meaning
+
+As the fearsome army marched out, a vast roaring cloud, ruddy as a donkey’s hide, poured down an ominous rain of blood upon it.
+
+### Explanation
+
+A change in the sky begins the succession of signs that attend the army.
+
+## 3.698
+
+### Meaning
+
+The swift horses harnessed to Khara’s chariot suddenly fell on a level stretch of the royal road strewn with flowers.
+
+### Explanation
+
+The road offers no visible obstacle to account for their fall.
+
+## 3.699
+
+### Meaning
+
+A dark halo edged with blood formed around the sun like a circle drawn by a whirling firebrand.
+
+### Explanation
+
+The moving brand leaves the appearance of a continuous fiery ring.
+
+## 3.700
+
+### Meaning
+
+A huge and fearsome vulture approached the high banner on its golden staff and settled on it.
+
+### Explanation
+
+A carrion bird takes a position above the advancing warriors.
+
+## 3.701
+
+### Meaning
+
+Near Janasthana harsh-voiced beasts and birds that feed on flesh gathered and gave all sorts of discordant cries.
+
+### Explanation
+
+The birds of prey are joined by scavengers on the ground.
+
+## 3.702
+
+### Meaning
+
+In the quarter that blazed with light the terrible jackals howled at full voice, a dreadful sound of ill omen for the demons.
+
+### Explanation
+
+The line plays on *śivā*, a jackal, and *aśivā*, inauspicious.
+
+## 3.703
+
+### Meaning
+
+Dreadful clouds like elephants in rut, laden with water and blood, made the sky itself disappear.
+
+### Explanation
+
+The opening compound is printed twice, once joined and once divided after *yadvā*, ‘or’. The two forms describe the same clouds.
+
+## 3.704
+
+### Meaning
+
+A terrible darkness rose, making the hair stand on end. Neither the quarters nor the directions between them could be seen clearly.
+
+### Explanation
+
+All sense of direction is obscured as the clouds close in.
+
+## 3.705
+
+### Meaning
+
+A twilight the colour of fresh, wet blood appeared out of season. Fierce beasts and birds turned towards Khara and cried out.
+
+### Explanation
+
+Twilight comes at the wrong hour and the animals face the expedition’s leader.
+
+## 3.706
+
+### Meaning
+
+Kanka birds, jackals and vultures screamed, announcing danger. Jackals, ever a bad omen in battle, terrible to see,
+
+### Explanation
+
+The animals’ cries are read as warnings of the coming defeat.
+
+## 3.707
+
+### Meaning
+
+howled straight at the army, flames pouring from their mouths. Near the sun appeared a headless trunk shaped like an iron bar.
+
+### Explanation
+
+The *kabandha* is a torso-like apparition in the sky.
+
+## 3.708
+
+### Meaning
+
+The great seizer Svarbhanu caught the sun at a time when no eclipse was due. The wind blew hard and the maker of day lost his radiance.
+
+### Explanation
+
+Svarbhanu is the power said to seize the sun in an eclipse.
+
+## 3.709
+
+### Meaning
+
+Though it was not night the stars sprang into view, bright as fireflies. Fish and birds hid in the lotus pools and the lotuses dried up.
+
+### Explanation
+
+Day takes on the appearance of night while life at the ponds retreats.
+
+## 3.710
+
+### Meaning
+
+At that very instant the trees were stripped of flowers and fruit. Though there was no wind, dust rose red as a rain cloud.
+
+### Explanation
+
+The dust rises without the wind that might explain it, even after the gust at 3.708.
+
+## 3.711
+
+### Meaning
+
+The mynas there called ‘Chi-chi, kuchi!’ and terrible meteors came crashing down.
+
+### Explanation
+
+The poet gives the actual sound of the birds’ cries.
+
+## 3.712
+
+### Meaning
+
+The earth shook with all its mountains, forests and groves. As clever Khara stood roaring in his chariot,
+
+### Explanation
+
+The disturbance is about to reach Khara’s own body.
+
+## 3.713
+
+### Meaning
+
+his left arm trembled and his voice caught in his throat. Tears filled his eyes as he looked all around.
+
+### Explanation
+
+The warrior’s strength, voice and sight are all affected.
+
+## 3.714
+
+### Meaning
+
+Pains arose in his forehead, yet in his delusion he did not turn back. Seeing those great and hair-raising portents appear,
+
+### Explanation
+
+He recognises the signs but presses on.
+
+## 3.715
+
+### Meaning
+
+Khara laughed and said to all the rakshasas, “All these great portents, terrible as they look, that have appeared before us,
+
+### Explanation
+
+Khara answers the signs with a public declaration to the army.
+
+## 3.716
+
+### Meaning
+
+I disregard in my might as a strong man disregards the weak. With keen arrows I could bring down even the stars from the sky.
+
+### Explanation
+
+He claims power over the very sky in which the signs appeared.
+
+## 3.717
+
+### Meaning
+
+“When I am angry I subject Death himself to the law of mortality. As for that Raghava, puffed up with his strength, and his brother Lakshmana,
+
+### Explanation
+
+The boast makes even the personification of death subject to dying.
+
+## 3.718
+
+### Meaning
+
+I cannot turn back without killing them with keen arrows. My sister, on whose account ruin comes to Rama and Lakshmana,
+
+### Explanation
+
+The reason for the expedition is again linked to his sister.
+
+## 3.719
+
+### Meaning
+
+shall have her wish and drink their blood. Never before have I met defeat in battle.
+
+### Explanation
+
+Khara appeals to his record of past victories.
+
+## 3.720
+
+### Meaning
+
+“You have seen that yourselves. I speak no lie. When angry I could kill even the king of the gods riding the rutting elephant Airavata,
+
+### Explanation
+
+His earlier exception for Indra at 3.605 disappears as his confidence grows.
+
+## 3.721
+
+### Meaning
+
+thunderbolt in hand, in open battle. How much more easily those two men!” Hearing his roar, the great army of rakshasas,
+
+### Explanation
+
+Khara’s comparison brings the challenge back to the human brothers.
+
+## 3.722
+
+### Meaning
+
+already caught in the noose of Death, rejoiced beyond measure. Great beings gathered, eager to see the battle,
+
+### Explanation
+
+The narrator has already declared the fate of the cheering host.
+
+## 3.723
+
+### Meaning
+
+seers, gods, Gandharvas, perfected beings and Charanas. Those holy ones gathered together and spoke to one another,
+
+### Explanation
+
+The unexpected *anyāyam* is read in light of the parallel passage at 3.750, where *anyonyam* means ‘one another’.
+
+## 3.724
+
+### Meaning
+
+“May all be well with the cows and the Brahmins and with those held in esteem by the worlds. May Raghava defeat the night-roaming descendants of Pulastya in battle,
+
+### Explanation
+
+The witnesses declare whose victory they hope to see.
+
+## 3.725
+
+### Meaning
+
+as Vishnu with the discus in his hand defeated all the foremost asuras.” As they spoke these and many other words, the great seers
+
+### Explanation
+
+The prayer recalls Vishnu’s defeat of an earlier host of adversaries.
+
+## 3.726
+
+### Meaning
+
+and the gods in their flying cars watched in growing curiosity the army of rakshasas whose span of life was over.
+
+### Explanation
+
+The spectators see the force while the narrator announces its fate.
+
+## 3.727
+
+### Meaning
+
+Khara drove his chariot swiftly out ahead of his troops. Shyenagami, Prithugriva, Yajnashatru, Vihangama,
+
+### Explanation
+
+The list that follows names the company immediately around Khara.
+
+## 3.728
+
+### Meaning
+
+Durjaya, Karaviraksha, Parusha, Kalakarmuka, Hemamali, Mahamali, Sarpasya and Rudhirashana,
+
+### Explanation
+
+The final pair of names evoke a serpent’s mouth and a drinker of blood.
+
+## 3.729
+
+### Meaning
+
+these twelve mighty warriors marched on either side of Khara. At the head of the army four more followed close behind Dushana, Mahakapala, Sthulaksha, Pramathi and Trishiras.
+
+### Explanation
+
+The two groups form the escorts of Khara and his commander.
+
+## 3.730
+
+### Meaning
+
+That grim army of rakshasa warriors, fierce in its rush and hungry for battle, descended suddenly on the two princes like a cluster of planets closing on the moon and sun.
+
+### Explanation
+
+The threatening sky of the earlier omens returns in the image of the advancing host.
+
+## 3.731
+
+### Meaning
+
+As Khara of fierce valour made for the hermitage, Rama and his brother saw those very same ominous signs.
+
+### Explanation
+
+The narration turns from the approaching army to the men at the hut.
+
+## 3.732
+
+### Meaning
+
+At the sight of those dreadful portents, seeing the harm they boded for living creatures, Rama, deeply angered, spoke to Lakshmana,
+
+### Explanation
+
+The imperfectly formed *ati amarṣaṇa* is taken to convey Rama’s indignation.
+
+## 3.733
+
+### Meaning
+
+“Look, mighty-armed one, at these great portents that can sweep away all living things. They have arisen to destroy all the rakshasas.
+
+### Explanation
+
+Rama reads in the signs a particular fate for the attacking force.
+
+## 3.734
+
+### Meaning
+
+“Look at the harsh clouds turning back across the sky, braying hoarsely, the ruddy colour of donkeys, letting loose streams of blood.
+
+### Explanation
+
+The brothers see the same bloody rain that fell on Khara’s host at 3.697.
+
+## 3.735
+
+### Meaning
+
+“My arrows are all smoking, as if delighted at the prospect of battle. My gold-backed bows stir of themselves, discerning one.
+
+### Explanation
+
+The weapons seem to anticipate the fight even in their owner’s hands.
+
+## 3.736
+
+### Meaning
+
+“From the cries of the birds that range this wood it is clear that danger lies ahead of us and life hangs in the balance.
+
+### Explanation
+
+Rama listens for the meaning of the birds’ calls.
+
+## 3.737
+
+### Meaning
+
+“There will be a great clash of arms beyond a doubt. This arm of mine, twitching again and again, foretells
+
+### Explanation
+
+Rama finds a further omen on his own body.
+
+## 3.738
+
+### Meaning
+
+victory for us when we meet and defeat for our enemy, hero. Your face too looks bright and serene.
+
+### Explanation
+
+The sign in Rama’s arm agrees with what he sees in his brother’s face.
+
+## 3.739
+
+### Meaning
+
+“Lakshmana, when men about to fight lose the light in their faces, their lives are drawing to a close.
+
+### Explanation
+
+The faces of warriors about to die give the reverse of the sign Lakshmana displays.
+
+## 3.740
+
+### Meaning
+
+“You can hear the dreadful din of the roaring rakshasas and the war drums beaten by those cruel men.
+
+### Explanation
+
+The sound of the advancing host confirms the warnings of danger.
+
+## 3.741
+
+### Meaning
+
+“A wise man who wants a good outcome and suspects danger must make provision before it arrives.
+
+### Explanation
+
+Rama now takes steps for Sita’s safety.
+
+## 3.742
+
+### Meaning
+
+“So take Vaidehi, arrows in hand and bow at the ready, and find shelter in a mountain cave hard to reach and thick with trees.
+
+### Explanation
+
+The trees will screen the entrance to a position difficult to attack.
+
+## 3.743
+
+### Meaning
+
+“I want no objection from you to what I have said. I put you on oath by my two feet. Go, my child, without delay.
+
+### Explanation
+
+Rama binds Lakshmana by the reverence in which he holds his elder brother.
+
+## 3.744
+
+### Meaning
+
+“You are brave and strong. You could kill them, no doubt of that. I wish to kill all the night-roamers myself.”
+
+### Explanation
+
+Rama makes clear why he is asking his brother to leave the field.
+
+## 3.745
+
+### Meaning
+
+At Rama’s command Lakshmana took arrows and bow and found shelter with Sita in an inaccessible cave.
+
+### Explanation
+
+He obeys at once and takes his weapons with him.
+
+## 3.746
+
+### Meaning
+
+When Lakshmana had entered the cave with Sita, Rama said, “Good, that is settled,” and put on his armour.
+
+### Explanation
+
+Rama turns to his own equipment only after the two are in shelter.
+
+## 3.747
+
+### Meaning
+
+Adorned with that fire-bright armour, Rama looked like a great blaze springing up in the darkness.
+
+### Explanation
+
+The gleam of the armour stands out against the darkened sky.
+
+## 3.748
+
+### Meaning
+
+The valiant Rama raised his great bow and took his arrows. He stood there filling the quarters with the twang of his bowstring.
+
+### Explanation
+
+The sound of one man’s preparations answers the noise of the army.
+
+## 3.749
+
+### Meaning
+
+Then the gods with the Gandharvas, the perfected beings with the Charanas and other great souls gathered in the hope of seeing the battle.
+
+### Explanation
+
+The gathering of witnesses at 3.722–723 is described again from Rama’s side.
+
+## 3.750
+
+### Meaning
+
+Great-souled seers, the foremost Brahmarshis in the world, came together too. Those men of holy deeds assembled and spoke to one another,
+
+### Explanation
+
+The Brahmarshis join the celestial spectators in a prayer for victory.
+
+## 3.751
+
+### Meaning
+
+“May all be well with the cows, the Brahmins and the worlds,” they stood praying. “May Raghava prevail in battle over the night-roaming descendants of Pulastya.
+
+### Explanation
+
+The prayer largely repeats that heard as Khara marched out at 3.724.
+
+## 3.752
+
+### Meaning
+
+“Fourteen thousand rakshasas of terrible deeds, and righteous Rama all alone! What will this battle be like?”
+
+### Explanation
+
+The spectators are struck by the disproportion between the two sides.
+
+## 3.753
+
+### Meaning
+
+With this question stirring their curiosity, royal sages, perfected beings, the best of the twice-born with their companies and the gods in their flying cars stood watching.
+
+### Explanation
+
+The witnesses include sages who were themselves kings.
+
+## 3.754
+
+### Meaning
+
+At the sight of Rama filled with fiery power at the forefront of the battle, all creatures trembled with fear.
+
+### Explanation
+
+The terror inspired by Rama extends beyond the opposing army.
+
+## 3.755
+
+### Meaning
+
+The incomparable form of Rama, who accomplished his deeds without strain, became like that of great Rudra in his wrath.
+
+### Explanation
+
+Rudra supplies the image for Rama’s power when roused.
+
+## 3.756
+
+### Meaning
+
+While the gods, Gandharvas and Charanas were speaking of him in this way, a deep-roaring host with fearsome shields, weapons and banners
+
+### Explanation
+
+The talk of the witnesses gives way to the sound of the approaching host.
+
+## 3.757
+
+### Meaning
+
+came into view on every side. The demons converged, shouting challenges to one another,
+
+### Explanation
+
+The individual battle cries can now be heard through the general din.
+
+## 3.758
+
+### Meaning
+
+twanging their bows and repeatedly stretching themselves, raising their voices and beating their kettledrums.
+
+### Explanation
+
+The warriors’ voices combine with the sounds of their weapons and drums.
+
+## 3.759
+
+### Meaning
+
+The tremendous uproar they made filled the forest. The wild beasts that ranged the woods took fright at the sound
+
+### Explanation
+
+The passage registers the noise by its effect on the forest animals.
+
+## 3.760
+
+### Meaning
+
+and fled without looking back to wherever there was silence. The army swept forward towards Rama at great speed,
+
+### Explanation
+
+Animals and warriors move in opposite directions.
+
+## 3.761
+
+### Meaning
+
+bearing many kinds of weapons, deep as the ocean. Rama, skilled in battle, swept his gaze in every direction
+
+### Explanation
+
+The word *ghṛta* at the start appears to stand for *dhṛta*, carried.
+
+## 3.762
+
+### Meaning
+
+and saw that army of Khara as he advanced to meet it in battle. Stretching his fearsome bow and drawing arrows from his quiver,
+
+### Explanation
+
+The first response to the massed host is the preparation of the bow.
+
+## 3.763
+
+### Meaning
+
+he summoned fierce anger to kill all the rakshasas. In his wrath he became hard to look upon, blazing like the fire at the end of an age.
+
+### Explanation
+
+The line comparing Rama to the fire of dissolution is given twice, with and without word divisions.
+
+## 3.764
+
+### Meaning
+
+The forest deities trembled to see him filled with such power. Angry Rama looked then like the bearer of Pinaka preparing to destroy Daksha’s sacrifice.
+
+### Explanation
+
+The bearer of the bow Pinaka is Rudra, whose anger was invoked at 3.755.
+
+## 3.765
+
+### Meaning
+
+With its bows, ornaments, chariots and armour the colour of fire, that army of flesh-eaters looked like a dark bank of clouds at sunrise.
+
+### Explanation
+
+The army’s mass is dark, with light flashing from its equipment like the first rays on a cloud.
+
+## 3.766
+
+### Meaning
+
+Khara reached the hermitage with his vanguard and saw Rama, slayer of foes, angry and braced against his bow.
+
+### Explanation
+
+The two opponents are now within sight of each other.
+
+## 3.767
+
+### Meaning
+
+Seeing him, Khara raised his strung bow with its harsh twang and urged his driver, “Drive straight at Rama!”
+
+### Explanation
+
+The harsh note of the bow recalls the sound of its owner’s name.
+
+## 3.768
+
+### Meaning
+
+At Khara’s order the charioteer urged the horses towards the place where mighty-armed Rama stood alone brandishing his bow.
+
+### Explanation
+
+The first chariot bears down on a single man on foot.
+
+## 3.769
+
+### Meaning
+
+When they saw him dash forward, all the night-roamers in his retinue raised a great cry and gathered round him.
+
+### Explanation
+
+Khara’s companions close around their advancing leader.
+
+## 3.770
+
+### Meaning
+
+In his chariot amidst those demons Khara looked like the red planet rising among the stars.
+
+### Explanation
+
+The ‘red-limbed one’ is Mars.
+
+## 3.771
+
+### Meaning
+
+Khara assailed Rama of matchless strength with a thousand arrows and roared aloud on the battlefield.
+
+### Explanation
+
+The leader himself opens the attack with a volley.
+
+## 3.772
+
+### Meaning
+
+Then all the angry night-roamers showered weapons of every kind on Rama, the formidable bowman so hard to defeat.
+
+### Explanation
+
+The company follows Khara’s first assault.
+
+## 3.773
+
+### Meaning
+
+Bent on venting their rage, the rakshasas struck Rama in battle with iron hammers, pikes, lances, swords and axes.
+
+### Explanation
+
+These are weapons they carried out of Janasthana at 3.690–691.
+
+## 3.774
+
+### Meaning
+
+Cloudlike in appearance, huge and immensely strong, they charged Kakutstha in chariots and on horses,
+
+### Explanation
+
+The army includes riders as well as the chariot force.
+
+## 3.775
+
+### Meaning
+
+and on elephants like mountain peaks, seeking to kill Rama in battle. Those companies of rakshasas poured showers of arrows on Rama
+
+### Explanation
+
+The comparison of elephants to peaks leads into a picture of mountain rain.
+
+## 3.776
+
+### Meaning
+
+as great clouds pour streams of rain on the king of mountains. Surrounded on all sides by the savage-looking rakshasas, Rama stood
+
+### Explanation
+
+The printed *mahādhanāḥ* is read as *mahāghanāḥ*, great clouds, in keeping with the rain.
+
+## 3.777
+
+### Meaning
+
+like the great god surrounded on holy days by the bands of his attendants. The weapons hurled by the demons Raghava
+
+### Explanation
+
+The resemblance to Shiva among his attendants concerns the scene of a single figure surrounded by a host.
+
+## 3.778
+
+### Meaning
+
+received with his arrows as the ocean receives the floods of rivers. Though those terrible weapons split the flesh of his limbs, he did not flinch.
+
+### Explanation
+
+Rama’s resistance is described alongside the wounds he sustains.
+
+## 3.779
+
+### Meaning
+
+Rama was like a great mountain under the blows of many blazing thunderbolts. Wounded and smeared with blood on every limb, Raghava
+
+### Explanation
+
+The mountain image returns with lightning in place of the rain.
+
+## 3.780
+
+### Meaning
+
+looked like the sun wrapped in the clouds of twilight. The gods, Gandharvas, perfected beings and great seers despaired
+
+### Explanation
+
+The red of the blood on Rama suggests the light of sunset.
+
+## 3.781
+
+### Meaning
+
+at the sight of one man surrounded by so many thousands. Then Rama in fury bent his bow into a circle
+
+### Explanation
+
+The full curve of the drawn bow introduces his answer to the attack.
+
+## 3.782
+
+### Meaning
+
+and released sharpened arrows by the hundred, then by the thousand, hard to ward off or withstand, like the noose of Death in battle.
+
+### Explanation
+
+The count climbs from hundreds to thousands in a single line.
+
+## 3.783
+
+### Meaning
+
+With ease Rama let fly his arrows feathered with kanka plumes and ornamented with gold. Those shafts, loosed so lightly by Rama into the enemy ranks,
+
+### Explanation
+
+The ornaments and feathers make the flying arrows individually visible.
+
+## 3.784
+
+### Meaning
+
+took the lives of the rakshasas like snares fashioned by Death. Having pierced the bodies of the demons, the arrows, drenched in blood,
+
+### Explanation
+
+The simile of Death’s noose at 3.782 now applies to each arrow. The text has *tām* where *tān* would agree with the plural *dehān*, bodies.
+
+## 3.785
+
+### Meaning
+
+shone in midair with the brilliance of a blazing fire. From the circle of Rama’s bow countless shafts
+
+### Explanation
+
+The arrows continue beyond the bodies they have struck.
+
+## 3.786
+
+### Meaning
+
+flew forth, exceedingly fierce, carrying away the lives of rakshasas. With them he cut through bows, the tops of standards, shields and heads,
+
+### Explanation
+
+The shafts strike the warriors and their equipment alike.
+
+## 3.787
+
+### Meaning
+
+hands with their ornaments and many thighs like elephants’ trunks. By hundreds and thousands Rama severed them in battle.
+
+### Explanation
+
+The sequence around *sahastābharaṇān* is compressed. Hands are understood together with their jewellery.
+
+## 3.788
+
+### Meaning
+
+Horses in golden armour yoked to chariots together with their drivers, elephants with their riders and charioteers with their horses,
+
+### Explanation
+
+The catalogue pairs the animals of war with those who direct them.
+
+## 3.789
+
+### Meaning
+
+all were cut down and pierced by Rama’s arrows as they left the string. He killed the foot soldiers in battle and sent them to Yama’s abode.
+
+### Explanation
+
+The foot soldiers complete the account of the forces on the field.
+
+## 3.790
+
+### Meaning
+
+Cut to pieces by sharp-pointed nalika and naracha arrows and by barbed shafts, the night-roamers raised a terrible cry of pain.
+
+### Explanation
+
+The verse names different kinds of missiles in the volley.
+
+## 3.791
+
+### Meaning
+
+That army, tormented by Rama’s keen arrows piercing vital points, found no respite, like a dry forest in the grip of fire.
+
+### Explanation
+
+The dryness of the forest conveys how quickly destruction spreads through the ranks.
+
+## 3.792
+
+### Meaning
+
+Some warriors of terrible strength among the night-roamers, enraged beyond measure, hurled lances, spears and axes at Rama.
+
+### Explanation
+
+Some of the attackers still have the strength to answer his arrows.
+
+## 3.793
+
+### Meaning
+
+The valiant, mighty-armed Rama warded off their weapons with his arrows, took their lives in battle and cut through their necks.
+
+### Explanation
+
+The compound for the neck literally means the support of the head.
+
+## 3.794
+
+### Meaning
+
+Heads cut off, shields and bows split, they fell to the ground like trees flung about by the wind of Garuda’s wings.
+
+### Explanation
+
+The beat of the great bird’s wings is powerful enough to uproot trees.
+
+## 3.795
+
+### Meaning
+
+The night-roamers who were left, dejected and wounded by arrows, ran straight to Khara for shelter.
+
+### Explanation
+
+The charge breaks as the survivors seek refuge with their leader.
+
+## 3.796
+
+### Meaning
+
+Dushana took up his bow, reassured them all and charged in a fury, like Death himself enraged and rushing at Rudra.
+
+### Explanation
+
+The name Rudra is in brackets in the text. It is taken as part of the comparison with Death.
+
+## 3.797
+
+### Meaning
+
+All turned back again, fearless under Dushana’s protection, and rushed straight at Rama armed with sal trees, palms and rocks.
+
+### Explanation
+
+The commander rallies the survivors and leads them back against Rama.
+
+## 3.798
+
+### Meaning
+
+The powerful warriors carried pikes, hammers and nooses in their hands. In the fight they sent down showers of arrows and showers of weapons,
+
+### Explanation
+
+The repeated image of rain introduces the sheer variety of things thrown at Rama.
+
+## 3.799
+
+### Meaning
+
+showers of trees and showers of stones. The battle the rakshasas fought was a sight of wonder, a hair-raising tumult,
+
+### Explanation
+
+The fighters make weapons of the forest itself.
+
+## 3.800
+
+### Meaning
+
+a new and dreadful struggle between Rama and those demons. In a rage they attacked Raghava again from every side.
+
+### Explanation
+
+Surrounded once more, Rama must address the whole encircling force.
+
+## 3.801
+
+### Meaning
+
+Enveloped in showers of arrows, Rama saw every quarter and the directions between them filled by rakshasas closing in from all around.
+
+### Explanation
+
+The repeated language of covering applies both to the attackers and to the arrows they shoot.
+
+## 3.802
+
+### Meaning
+
+With a terrible roar the mighty warrior brought the brilliantly radiant Gandharva weapon to bear on the rakshasas.
+
+### Explanation
+
+Rama now employs a named weapon against the massed forces.
+
+## 3.803
+
+### Meaning
+
+Then thousands of arrows issued from the circle of his bow. All ten directions were filled with converging shafts.
+
+### Explanation
+
+The ten directions include above and below as well as the eight points around Rama.
+
+## 3.804
+
+### Meaning
+
+Under the blows of his arrows the rakshasas could see neither his taking up the dreadful shafts, nor the drawing of the bow, nor the release of his finest arrows.
+
+### Explanation
+
+The individual actions of the archer are too rapid for his opponents to follow.
+
+## 3.805
+
+### Meaning
+
+He darkened the sky with arrows, hiding the sun as well. Rama seemed simply to stand there flinging the arrows.
+
+### Explanation
+
+The rain of missiles is visible even though the movements of the bow are hidden.
+
+## 3.806
+
+### Meaning
+
+The earth was strewn with men falling all at once, men struck hard all at once and men already fallen all at once.
+
+### Explanation
+
+The threefold repetition of *yugapat* conveys many deaths in a single instant.
+
+## 3.807
+
+### Meaning
+
+Everywhere the rakshasas could be seen by the thousand, killed, fallen, exhausted, cut through, pierced and torn apart.
+
+### Explanation
+
+The sequence records the condition of the bodies where they fell.
+
+## 3.808
+
+### Meaning
+
+There were heads still wearing turbans, arms with their armlets, severed thighs and arms, ornaments of every shape,
+
+### Explanation
+
+The Sanskrit names arms twice, first with their jewellery and then among the severed limbs.
+
+## 3.809
+
+### Meaning
+
+horses, great elephants and countless smashed chariots, yak-tail fans, parasols and banners of every kind,
+
+### Explanation
+
+The insignia carried above the warriors now lie among their vehicles.
+
+## 3.810
+
+### Meaning
+
+pikes and bladed spears struck and severed by Rama’s arrows, swords chopped to pieces, lances and axes scattered about,
+
+### Explanation
+
+The list returns to the weapons the rakshasas took up at Janasthana.
+
+## 3.811
+
+### Meaning
+
+crushed rocks and countless broken arrows of many colours. Strewn with all this, the broad ground was terrifying in battle.
+
+### Explanation
+
+The description of the battlefield completes the long list begun at 3.808.
+
+## 3.812
+
+### Meaning
+
+Seeing the slain, the rakshasas were all so distressed that they could not move against Rama, conqueror of enemy cities.
+
+### Explanation
+
+The second charge has come to a standstill.
+
+## 3.813
+
+### Meaning
+
+Seeing his own army being cut down, mighty-armed Dushana gave orders to the swift and terrible night-roamers,
+
+### Explanation
+
+The commander now calls on troops known for standing their ground.
+
+## 3.814
+
+### Meaning
+
+five thousand rakshasas who never turned back in battle. With pikes, bladed spears, swords, showers of rocks and trees,
+
+### Explanation
+
+The damaged *kadagaiḥ* and *varaṣaiḥ* are read as words for swords and showers.
+
+## 3.815
+
+### Meaning
+
+and with showers of arrows they rained blows on him from every side. That great deadly downpour of trees and rocks
+
+### Explanation
+
+The text has *vicchinnam*, broken off, where the force of the repeated showers might suggest *avicchinnam*, without a break.
+
+## 3.816
+
+### Meaning
+
+righteous Raghava met with sharp arrows. Having taken the shower like a bull closing its eyes against the rain,
+
+### Explanation
+
+The single word for a shower allows the change from weapons to actual rain in the comparison.
+
+## 3.817
+
+### Meaning
+
+Rama was filled with the fiercest anger, intent on slaying all the rakshasas. Possessed by fury, seeming to burn with his own energy,
+
+### Explanation
+
+The comparison with a bull gives way to the image of fire.
+
+## 3.818
+
+### Meaning
+
+he covered the army and Dushana on every side with arrows. Then the angry commander Dushana, destroyer of enemies,
+
+### Explanation
+
+The play on Dushana’s name carries the sense of one who brings enemies to ruin.
+
+## 3.819
+
+### Meaning
+
+checked Raghava with arrows like thunderbolts. In a rage Rama took a razor-headed shaft to Dushana’s great bow
+
+### Explanation
+
+A cutting arrow is the first of several shafts aimed at disabling the chariot warrior.
+
+## 3.820
+
+### Meaning
+
+and severed it in battle. With four keen arrows the hero killed the four horses. With a crescent-headed arrow he took the driver’s
+
+### Explanation
+
+The unusual *artha candra* is taken as *ardhacandra*, a half-moon arrowhead.
+
+## 3.821
+
+### Meaning
+
+head and with three shafts pierced the demon’s chest. With bow cut through and chariot lost, his horses and driver dead,
+
+### Explanation
+
+Dushana must find another weapon to go on fighting.
+
+## 3.822
+
+### Meaning
+
+Dushana seized an iron club like a mountain peak, a hair-raising sight, bound in bands of gold and able to crush the armies of the gods,
+
+### Explanation
+
+The size of the club is matched by the force attributed to it.
+
+## 3.823
+
+### Meaning
+
+studded with sharp iron spikes, spattered with the fat of his foes, striking like the thunderbolt and the lightning and able to break through an enemy’s gate towers.
+
+### Explanation
+
+The weapon has served against fortifications as well as men.
+
+## 3.824
+
+### Meaning
+
+Grasping that club like a great serpent, Dushana, the night-rover of cruel deeds, rushed at Rama in battle.
+
+### Explanation
+
+The full description of the weapon ends as its bearer attacks.
+
+## 3.825
+
+### Meaning
+
+As Dushana rushed upon him Raghava cut off both his arms with two arrows, hands and ornaments together.
+
+### Explanation
+
+The two shafts strike the very limbs needed to bring down the club.
+
+## 3.826
+
+### Meaning
+
+Falling from the grasp of the man whose hands were severed, the immense club came down before him on the battlefield like Indra’s standard.
+
+### Explanation
+
+The fall of the club is narrated before that of Dushana.
+
+## 3.827
+
+### Meaning
+
+Dushana fell to the earth with his arms flung apart like a proud great elephant whose two tusks have broken off.
+
+### Explanation
+
+The two lost arms are matched by the elephant’s broken tusks.
+
+## 3.828
+
+### Meaning
+
+Seeing Dushana killed in battle and fallen on the ground, all creatures acclaimed Kakutstha with cries of “Well done! Well done!”
+
+### Explanation
+
+Approval of Rama’s victory is heard beyond the circle of combatants.
+
+## 3.829
+
+### Meaning
+
+Just then three angry warriors from the head of the army rushed together at Rama, already caught in the noose of Death,
+
+### Explanation
+
+The image first applied to Khara’s entire army now singles out three of its leaders.
+
+## 3.830
+
+### Meaning
+
+Mahakapala, Sthulaksha and mighty Pramathi. The rakshasa Mahakapala raised a massive pike,
+
+### Explanation
+
+The three were named among Dushana’s four immediate followers at 3.729.
+
+## 3.831
+
+### Meaning
+
+Sthulaksha took a bladed spear and Pramathi an axe. The moment Raghava saw them charging he met them with keen arrows,
+
+### Explanation
+
+The form *tām* is taken as a reference to the three attackers, as though *tān*.
+
+## 3.832
+
+### Meaning
+
+sharp at the point, welcoming them like newly arrived guests. The delight of Raghu severed Mahakapala’s head.
+
+### Explanation
+
+The customary welcome for a visitor becomes a volley of arrows.
+
+## 3.833
+
+### Meaning
+
+He crushed Pramathi with countless streams of arrows and filled Sthulaksha’s great eyes with shafts.
+
+### Explanation
+
+The verb for crushing echoes Pramathi’s name. Sthulaksha means ‘large-eyed’.
+
+## 3.834
+
+### Meaning
+
+He fell dead on the ground like a great spreading tree. In his anger Rama in an instant struck down Dushana’s five thousand followers,
+
+### Explanation
+
+The single fall of Sthulaksha is followed by the fate of the force Dushana sent at 3.814.
+
+## 3.835
+
+### Meaning
+
+killed all five thousand and sent them to Yama’s abode. Hearing that Dushana and his followers were dead,
+
+### Explanation
+
+The number is repeated in the text as Rama dispatches the force to the realm of the dead.
+
+## 3.836
+
+### Meaning
+
+Khara in fury gave orders to his powerful army officers. “Here is Dushana slain in battle with his men.
+
+### Explanation
+
+The order now comes from Khara himself.
+
+## 3.837
+
+### Meaning
+
+“All you rakshasas, take the great army into battle and kill that wretch of a man Rama with weapons of every shape and kind!”
+
+### Explanation
+
+Khara still treats the human birth of his opponent with contempt.
+
+## 3.838
+
+### Meaning
+
+With that the angry Khara rushed straight at Rama. Shyenagami, Prithugriva, Yajnashatru, Vihangama,
+
+### Explanation
+
+The twelve who marched beside Khara are named again as they enter combat.
+
+## 3.839
+
+### Meaning
+
+Durjaya, Karaviraksha, Parusha, Kalakarmuka, Hemamali, Mahamali, Sarpasya and Rudhirashana,
+
+### Explanation
+
+The form *sarpasyo* here corresponds to Sarpasya at 3.728.
+
+## 3.840
+
+### Meaning
+
+these twelve mighty commanders rushed with their soldiers at Rama himself, letting fly their finest arrows.
+
+### Explanation
+
+At the join after ‘soldiers’ the shortened name *ramam* is read as Rama.
+
+## 3.841
+
+### Meaning
+
+Then radiant Rama struck down the rest of that army with arrows like fire, adorned with gold and diamonds.
+
+### Explanation
+
+The form *jaghana* is read as *jaghāna*, struck down.
+
+## 3.842
+
+### Meaning
+
+Those gold-tailed arrows, like fires trailing smoke, felled the demons as thunderbolts fell great trees.
+
+### Explanation
+
+The arrows combine the appearance of fire with the force of lightning.
+
+## 3.843
+
+### Meaning
+
+With a single hundred barbed arrows Rama killed a hundred rakshasas, with a thousand a thousand, on the field of battle.
+
+### Explanation
+
+Each arrow is reckoned to have killed one opponent.
+
+## 3.844
+
+### Meaning
+
+Their armour and ornaments pierced by those arrows, their bows cut and shattered, the night-roamers fell to the earth smeared with blood.
+
+### Explanation
+
+The broken weapons fall with their owners.
+
+## 3.845
+
+### Meaning
+
+The whole broad earth was strewn with the fallen, hair loose and bodies spattered with blood, like a great altar strewn with kusha grass.
+
+### Explanation
+
+The fallen warriors with streaming hair cover the field as grass covers the sacrificial ground.
+
+## 3.846
+
+### Meaning
+
+In that instant the dreadful forest, its rakshasas dead and its ground a mire of flesh and blood, became like hell.
+
+### Explanation
+
+The comparison with the sacrificial altar is followed by one with the realm of torment.
+
+## 3.847
+
+### Meaning
+
+Fourteen thousand rakshasas of dreadful deeds lay dead, killed by Rama alone, one human being fighting on foot.
+
+### Explanation
+
+The full number sent out at 3.680 is set against the single unmounted archer.
+
+## 3.848
+
+### Meaning
+
+Of that whole army only the great chariot warrior Khara and the rakshasa Trishiras remained. And there was Rama, slayer of foes.
+
+### Explanation
+
+The count of the slain leaves two named opponents still on the field with Rama.
+
+## 3.849
+
+### Meaning
+
+All the other mighty rakshasas, fierce and hard to withstand, had been killed in battle by Lakshmana’s elder brother.
+
+### Explanation
+
+The rest of the army is accounted for before the final combats.
+
+## 3.850
+
+### Meaning
+
+Seeing that terrible force destroyed by mighty Rama in the great battle, Khara bore down on him in a huge chariot like Indra with his thunderbolt raised.
+
+### Explanation
+
+Khara is compared with Indra, the very god he claimed he could kill at 3.720–721.
+
+## 3.851
+
+### Meaning
+
+As Khara advanced towards Rama, an army commander, the rakshasa named Trishiras, came up to him and said,
+
+### Explanation
+
+Trishiras was the fourth of the warriors who accompanied Dushana at 3.729.
+
+## 3.852
+
+### Meaning
+
+“Send me into action. I have the courage. Draw back from this rash venture yourself and watch mighty-armed Rama fall in battle.
+
+### Explanation
+
+Trishiras asks for the first chance to meet Rama alone.
+
+## 3.853
+
+### Meaning
+
+“I give you my solemn word and lay my hand on my weapon that I shall kill Rama, whom every rakshasa has a right to kill.
+
+### Explanation
+
+The hand laid on the weapon accompanies the oath.
+
+## 3.854
+
+### Meaning
+
+“Either I shall be his death in battle or he will be mine. Set aside your eagerness to fight for a moment and be the judge.
+
+### Explanation
+
+The proposed duel admits only two possible outcomes.
+
+## 3.855
+
+### Meaning
+
+“If Rama dies you will go back rejoicing to Janasthana. If I die you will go forward to fight Rama.”
+
+### Explanation
+
+Khara will have his own chance to fight if Trishiras fails.
+
+## 3.856
+
+### Meaning
+
+Trishiras, eager for death, won Khara over. With Khara’s permission, “Go, fight,” he went to meet Raghava.
+
+### Explanation
+
+The subject changes from Khara to Trishiras as the order is given.
+
+## 3.857
+
+### Meaning
+
+On a shining chariot drawn by horses, Trishiras charged Rama in battle like a mountain with three peaks.
+
+### Explanation
+
+The three peaks correspond to the heads of Trishiras, whose name means ‘three-headed’.
+
+## 3.858
+
+### Meaning
+
+He poured out torrents of arrows like a great rain cloud and gave a roar like a kettledrum soaked in water.
+
+### Explanation
+
+The discharge of arrows and the drumming sound evoke a storm.
+
+## 3.859
+
+### Meaning
+
+Seeing the rakshasa Trishiras coming, Raghava met him with his bow, sending keen arrows flying.
+
+### Explanation
+
+Rama takes up the challenge offered in place of Khara’s attack.
+
+## 3.860
+
+### Meaning
+
+The clash between Rama and Trishiras was then as tumultuous as the struggle of two immensely strong beasts, a lion and an elephant.
+
+### Explanation
+
+The broken spelling *kuṃ~jara* is understood as *kuñjara*, elephant.
+
+## 3.861
+
+### Meaning
+
+Then Trishiras struck Rama on the forehead with three arrows. Unable to endure the insult, Rama angrily replied,
+
+### Explanation
+
+The three blows draw a spoken answer before the counterattack.
+
+## 3.862
+
+### Meaning
+
+“What prowess! Such is the strength of this heroic rakshasa that the arrows that wounded my forehead felt like flowers!
+
+### Explanation
+
+Rama mocks the force of his opponent’s shots.
+
+## 3.863
+
+### Meaning
+
+“Now take my arrows too as they fly from the bowstring!” So saying in his fury, he took arrows like venomous snakes
+
+### Explanation
+
+The serpents of the reply answer the flowers of the taunt.
+
+## 3.864
+
+### Meaning
+
+and in anger drove fourteen of them into Trishiras’s chest. With four arrows with smoothly finished joints he struck at the horses
+
+### Explanation
+
+Rama turns from the chariot warrior to his team.
+
+## 3.865
+
+### Meaning
+
+and brought all four of his horses down. With eight shafts the radiant warrior felled the driver in the chariot seat.
+
+### Explanation
+
+The fallen team and driver leave Trishiras unable to manoeuvre.
+
+## 3.866
+
+### Meaning
+
+With another arrow Rama cut down the high banner. Then as the night-rover leapt from that wrecked chariot,
+
+### Explanation
+
+Trishiras must now leave his vehicle to continue the fight.
+
+## 3.867
+
+### Meaning
+
+Rama pierced his heart with arrows and he went numb. Then with further shafts the wrathful Rama of boundless spirit struck at the demon’s
+
+### Explanation
+
+The loss of movement leaves Trishiras exposed to the last volley.
+
+## 3.868
+
+### Meaning
+
+three heads and brought them down with three hundred swift arrows. Under the blows of Rama’s shafts the demon spouted smoke and blood,
+
+### Explanation
+
+The text has *tribhiḥ śataiḥ*, three hundred. A reading *śitaiḥ*, sharp, would instead give three keen arrows for the three heads.
+
+## 3.869
+
+### Meaning
+
+and the night-rover fell on the battlefield after his heads had already fallen. Then the survivors of the slaughter among Khara’s rakshasas broke ranks
+
+### Explanation
+
+The account again mentions survivors after the earlier reckoning at 3.848 had left only two commanders.
+
+## 3.870
+
+### Meaning
+
+and ran, refusing to stand, like deer terrified by a tiger. Seeing them flee, Khara angrily turned them back and rushed straight at Rama as Rahu rushes at the moon.
+
+### Explanation
+
+The image of Rahu seizing the moon recalls the eclipse that attended Khara’s advance.
+
+## 3.871
+
+### Meaning
+
+Seeing Dushana and Trishiras killed in battle and witnessing Rama’s prowess, even Khara felt fear.
+
+### Explanation
+
+The attack that ended the previous scene is now told with its leader’s misgivings.
+
+## 3.872
+
+### Meaning
+
+He saw that Rama alone had destroyed the mighty rakshasa army that none could withstand, and Dushana and Trishiras too.
+
+### Explanation
+
+The fall of the two commanders is set beside the loss of the army.
+
+## 3.873
+
+### Meaning
+
+Disheartened at the sight of his force all but annihilated, the rakshasa Khara came up against Rama as Namuchi once came against Vasava.
+
+### Explanation
+
+The asura Namuchi and his divine opponent Indra provide the model for the duel.
+
+## 3.874
+
+### Meaning
+
+Drawing his bow with all his strength, Khara shot blood-drinking iron arrows at Rama like angry venomous snakes.
+
+### Explanation
+
+The fangs and venom of the snakes suggest the points and deadly force of the arrows.
+
+## 3.875
+
+### Meaning
+
+Again and again he set his bowstring quivering. Displaying his training in the use of weapons, Khara on his chariot traced the different courses of battle with his arrows.
+
+### Explanation
+
+The movements of the chariot and the shooting of the archer are closely coordinated.
+
+## 3.876
+
+### Meaning
+
+The great chariot warrior filled every quarter and the spaces between with arrows. Seeing him, Rama too raised his enormous bow.
+
+### Explanation
+
+The verb for taking up the bow is understood from Rama’s answer in the next verse.
+
+## 3.877
+
+### Meaning
+
+With irresistible shafts like fires scattering sparks he left no gap in the sky, as the rain god fills it with showers.
+
+### Explanation
+
+Parjanya is the god who sends rain.
+
+## 3.878
+
+### Meaning
+
+The open sky disappeared, so thick was it on all sides with the keen arrows loosed by Khara and Rama.
+
+### Explanation
+
+The phrase ‘sky became no sky’ recalls the effect of the ominous clouds at 3.703.
+
+## 3.879
+
+### Meaning
+
+Behind that net of arrows the sun no longer shone as the two fought, each bent on killing the other.
+
+### Explanation
+
+Both archers contribute to the curtain hiding the sun.
+
+## 3.880
+
+### Meaning
+
+Then Khara struck Rama in battle with sharp-pointed nalika and naracha arrows and with barbed shafts, as one strikes a great elephant with goads.
+
+### Explanation
+
+The comparison makes Rama the massive animal under the repeated blows.
+
+## 3.881
+
+### Meaning
+
+All creatures saw the rakshasa standing ready on his chariot with bow in hand like Death with his noose.
+
+### Explanation
+
+The bow takes the place of the noose in the image of Khara.
+
+## 3.882
+
+### Meaning
+
+Khara thought that mighty Rama, who had slain his whole army and stood firm in his manhood, must now be tired out.
+
+### Explanation
+
+Khara judges the effort the solitary fighter must have spent against the host.
+
+## 3.883
+
+### Meaning
+
+Khara was bold as a lion and moved with a lion’s stride. Yet Rama was no more alarmed to see him than a lion at the sight of a little animal.
+
+### Explanation
+
+The comparison with a lion shifts from Khara to Rama in the second half.
+
+## 3.884
+
+### Meaning
+
+Then in his great sun-bright chariot Khara closed on Rama like a moth approaching a fire.
+
+### Explanation
+
+The moth’s approach foretells the danger to the attacker.
+
+## 3.885
+
+### Meaning
+
+Displaying the quickness of his hand, Khara cut through great Rama’s bow at the grip while an arrow rested on it.
+
+### Explanation
+
+He hits the narrow part of the bow held in Rama’s fist.
+
+## 3.886
+
+### Meaning
+
+Again in his anger he took seven more arrows shining like Indra’s thunderbolt and drove them into Rama’s armour.
+
+### Explanation
+
+The new blows fall on Rama’s body after the loss of his bow.
+
+## 3.887
+
+### Meaning
+
+Khara assailed Rama of matchless strength with a thousand arrows and roared aloud on the battlefield.
+
+### Explanation
+
+The words repeat the opening attack at 3.771.
+
+## 3.888
+
+### Meaning
+
+Struck by the well-jointed arrows Khara had loosed, the armour of Rama, radiant as the sun, fell to the ground.
+
+### Explanation
+
+The armour Rama put on before the battle has been knocked off.
+
+## 3.889
+
+### Meaning
+
+Arrows embedded in every limb, Raghava blazed in his anger on the field of battle like a fire burning without smoke.
+
+### Explanation
+
+Rama himself now gives off the brilliance earlier associated with his armour.
+
+## 3.890
+
+### Meaning
+
+Then Rama, destroyer of foes, strung another great bow with a deep reverberating note to make an end of his enemy.
+
+### Explanation
+
+The new bow has a distinctive sound as well as a divine history.
+
+## 3.891
+
+### Meaning
+
+It was the mighty bow of Vishnu given him by the great sage. Raising that excellent bow, he charged Khara.
+
+### Explanation
+
+The sage Agastya presented it to Rama at 3.404–409.
+
+## 3.892
+
+### Meaning
+
+Then furious Rama cut down Khara’s standard in battle with gold-tailed arrows whose joints had been smoothed.
+
+### Explanation
+
+The standard is the first part of the chariot to fall under the new bow.
+
+## 3.893
+
+### Meaning
+
+That beautiful golden standard, cut into many pieces, came down to earth like the sun descending at the command of the gods.
+
+### Explanation
+
+The golden colour of the falling banner suggests the sun itself.
+
+## 3.894
+
+### Meaning
+
+Khara, angry and skilled in finding vital points, pierced Rama in the body and chest with four arrows as one pierces an elephant with javelins.
+
+### Explanation
+
+The elephant comparison returns with a different weapon from the goads of 3.880.
+
+## 3.895
+
+### Meaning
+
+Wounded by the many arrows from Khara’s bow, his limbs drenched in blood, Rama grew exceedingly angry.
+
+### Explanation
+
+The challenge now comes from one archer at close quarters.
+
+## 3.896
+
+### Meaning
+
+That foremost of bowmen took firm hold of his bow in the great battle and let fly six carefully aimed arrows.
+
+### Explanation
+
+The next verse accounts for each of the six shots.
+
+## 3.897
+
+### Meaning
+
+He planted one arrow in Khara’s head and two in his arms. With three crescent-headed shafts he struck him in the chest.
+
+### Explanation
+
+The shape of the last three points is compared to a half-moon.
+
+## 3.898
+
+### Meaning
+
+Next, in his anger, radiant Rama attacked the rakshasa with thirteen iron arrows, sharpened on stone and bright as the sun.
+
+### Explanation
+
+This second sequence of shots targets the chariot as well as its warrior.
+
+## 3.899
+
+### Meaning
+
+One severed the yoke of the chariot, four cut down the dappled horses and with the sixth he cut off the head of Khara’s driver in battle.
+
+### Explanation
+
+The first six shots leave the chariot without a team or driver.
+
+## 3.900
+
+### Meaning
+
+With three the mighty warrior cut the triple supports, with two the axle. With the twelfth arrow he cut through Khara’s bow and the arrow on it.
+
+### Explanation
+
+The three supports are the *triveṇu* of the chariot. The twelfth shot answers the cutting of Rama’s bow at 3.885.
+
+## 3.901
+
+### Meaning
+
+After cutting it with that thunderbolt-like shaft, Raghava, Indra’s equal, seemed almost to laugh as he pierced Khara in battle with the thirteenth.
+
+### Explanation
+
+The last arrow in the counted volley reaches the warrior himself.
+
+## 3.902
+
+### Meaning
+
+His bow broken, his chariot gone, his horses and driver killed, Khara leapt down and stood on the ground with mace in hand.
+
+### Explanation
+
+Khara is left on foot as Dushana was at 3.821.
+
+## 3.903
+
+### Meaning
+
+The gods and great seers gathered at the fronts of their flying cars, joined their palms and joyfully acclaimed the feat of Rama, the great chariot warrior.
+
+### Explanation
+
+The conventional title of a great chariot fighter is given to Rama even as he fights on foot.
+
+## 3.904
+
+### Meaning
+
+To Khara, standing there deprived of his chariot with mace in hand, radiant Rama spoke gently at first and then harshly,
+
+### Explanation
+
+There is a pause in the fighting while the two men exchange challenges.
+
+## 3.905
+
+### Meaning
+
+“With a great force at your back, crowded with elephants, horses and chariots, you committed a terrible deed that the whole world condemns.
+
+### Explanation
+
+Rama calls Khara to account for the violence done while he commanded the region.
+
+## 3.906
+
+### Meaning
+
+“A pitiless evildoer who fills creatures with dread cannot endure even if he rules all three worlds.
+
+### Explanation
+
+Rank offers no protection from the consequences of cruelty.
+
+## 3.907
+
+### Meaning
+
+“Night-roamer, all men strike down a cruel man who acts against the world as they would a venomous snake coming towards them.
+
+### Explanation
+
+Rama applies the image of a dangerous snake to the aggressor.
+
+## 3.908
+
+### Meaning
+
+“A man may commit evil out of greed or lust and rejoice without understanding what he does. Then he sees the outcome, like a Brahmin woman with a water pot.
+
+### Explanation
+
+The comparison *brāhmaṇī karakāt iva* is obscure. A water pot is one possible sense of *karaka*. The words do not explain what happens to it.
+
+## 3.909
+
+### Meaning
+
+“Rakshasa, what reward can you expect for killing the noble ascetics who live in Dandaka and follow dharma?
+
+### Explanation
+
+Rama names the offence behind his judgment of Khara.
+
+## 3.910
+
+### Meaning
+
+“Cruel men of evil deeds, detested by the world, may come to power but cannot hold it for long, like trees with decayed roots.
+
+### Explanation
+
+The tree’s unseen roots determine how long it can stand.
+
+## 3.911
+
+### Meaning
+
+“When the time comes round, the doer inevitably receives the dreadful fruit of his wrongdoing, just as a tree bears its blossom in season.
+
+### Explanation
+
+Rama’s word for the result of action is literally ‘fruit’.
+
+## 3.912
+
+### Meaning
+
+“The fruit of evil deeds comes quickly in this world, night-roamer, like the effect of eating poisoned food.
+
+### Explanation
+
+A second comparison emphasises how soon the result can be felt.
+
+## 3.913
+
+### Meaning
+
+“The king has sent me, night-roamer, to take the lives of those who commit terrible crimes and wish the world harm.
+
+### Explanation
+
+Rama gives royal authority as the ground of his act of punishment.
+
+## 3.914
+
+### Meaning
+
+“Today the gold-adorned arrows I release will pierce and tear you open and fly out the other side like snakes breaking through an anthill.
+
+### Explanation
+
+The image of emerging snakes recalls the fate of Khara’s first fourteen warriors at 3.646.
+
+## 3.915
+
+### Meaning
+
+“Today, killed in battle along with your army, you will follow those followers of dharma whom you devoured in Dandaka.
+
+### Explanation
+
+Khara is to follow his victims in death.
+
+## 3.916
+
+### Meaning
+
+“Let the great seers whom you killed long ago look down today from their flying cars and see you slain by arrows and lodged in hell.
+
+### Explanation
+
+The fate Rama assigns to Khara differs from the destination of the sages he killed.
+
+## 3.917
+
+### Meaning
+
+“Strike as you please. Do your utmost, vilest of your line. Today I shall bring your head down like the fruit of a palm.”
+
+### Explanation
+
+The challenge invites Khara to use the weapon he still holds.
+
+## 3.918
+
+### Meaning
+
+At Rama’s words Khara’s eyes reddened in anger. Laughing, beside himself with rage, he answered Rama,
+
+### Explanation
+
+Khara’s laughter accompanies his fury rather than easing it.
+
+## 3.919
+
+### Meaning
+
+“Son of Dasharatha, how can you sing your own undeserved praises after killing common rakshasas in battle?
+
+### Explanation
+
+Khara belittles the quality of the troops he has lost.
+
+## 3.920
+
+### Meaning
+
+“Those bulls among men who truly have courage or strength take pride in their own might and say nothing of it.
+
+### Explanation
+
+Khara appeals to the restraint he expects of a warrior.
+
+## 3.921
+
+### Meaning
+
+“Common men without self-command, a disgrace to the Kshatriyas of the world, boast to no purpose as you do, Rama.
+
+### Explanation
+
+The insult turns Rama’s charges against his own standing as a warrior.
+
+## 3.922
+
+### Meaning
+
+“What hero who lays claim to a lineage would praise himself out of season on the battlefield when the hour of death had come?
+
+### Explanation
+
+Khara treats the imminence of death as a test of breeding.
+
+## 3.923
+
+### Meaning
+
+“At any rate your bragging has shown how little you are worth, like imitation gold heated in a fire of kusha grass.
+
+### Explanation
+
+The counterfeit gives itself away under a test of heat.
+
+## 3.924
+
+### Meaning
+
+“Can you not see me standing here with my mace, as immovable as a mountain that upholds the earth, heaped with minerals?
+
+### Explanation
+
+Khara points to his own massive presence on the field.
+
+## 3.925
+
+### Meaning
+
+“Mace in hand I am enough to take your life in battle, as Death with noose in hand can take the lives of all three worlds.
+
+### Explanation
+
+The noose of Death is the model for the power Khara claims for his mace.
+
+## 3.926
+
+### Meaning
+
+“I could say much more about you, but I shall not. The sun is setting and that could interrupt our battle.
+
+### Explanation
+
+The coming darkness gives Khara a reason to end the exchange.
+
+## 3.927
+
+### Meaning
+
+“You have killed fourteen thousand rakshasas. By destroying you today I shall wipe away their tears.”
+
+### Explanation
+
+Khara speaks of avenging his fallen army as wiping away its tears.
+
+## 3.928
+
+### Meaning
+
+With these words Khara in a towering rage hurled that mace with its splendid bands at Rama like a blazing thunderbolt.
+
+### Explanation
+
+The ornamented mace is Khara’s remaining weapon after he lost his chariot.
+
+## 3.929
+
+### Meaning
+
+Flung from Khara’s arm, the great blazing mace burned trees and bushes to ashes as it came close to Rama.
+
+### Explanation
+
+Its course through the forest can be traced by the destruction it leaves.
+
+## 3.930
+
+### Meaning
+
+As the huge mace came at him like the noose of Death, Rama cut it into many pieces with arrows in midair.
+
+### Explanation
+
+The comparison Khara had made for his own power at 3.925 returns at the instant it fails.
+
+## 3.931
+
+### Meaning
+
+Pierced and shattered by the arrows, the mace fell to the ground like a she-serpent brought down by the power of spells and herbs.
+
+### Explanation
+
+Rama’s arrows have the effect of charms and remedies against a snake.
+
+## 3.932
+
+### Meaning
+
+Having shattered the mace with his arrows, Raghava, lover of dharma, smiled and spoke these heated words to Khara,
+
+### Explanation
+
+Khara’s attempt to end the exchange has provoked another answer.
+
+## 3.933
+
+### Meaning
+
+“So you have shown me the sum of your strength, lowest of rakshasas. You are much weaker than I am. Your roaring is in vain.
+
+### Explanation
+
+Rama judges Khara’s strength by the fate of his weapon.
+
+## 3.934
+
+### Meaning
+
+“There lies your mace, split by arrows and brought to the ground, destroying the confidence of a man so bold in speech.
+
+### Explanation
+
+The fallen mace is an answer to Khara’s last boast.
+
+## 3.935
+
+### Meaning
+
+“You said, ‘I shall wipe away the tears of the dead rakshasas.’ Those words too were false.
+
+### Explanation
+
+Rama quotes the promise made just before Khara hurled his mace.
+
+## 3.936
+
+### Meaning
+
+“I shall carry off your life, you base and petty rakshasa of deceitful conduct, as Garuda carried off the nectar of immortality.
+
+### Explanation
+
+The comparison recalls the great bird’s seizure of amrita.
+
+## 3.937
+
+### Meaning
+
+“Today, when my arrows tear you open and pierce your throat, the earth will drink your blood decked with foam and bubbles.
+
+### Explanation
+
+The foaming blood Khara imagined the earth drinking at 3.607 is now to be his own.
+
+## 3.938
+
+### Meaning
+
+“Dust all over your limbs, your two arms hanging limp where they fall, you will sleep clasping the earth like a woman hard to win.
+
+### Explanation
+
+The embrace of the ground is Rama’s image for death on the field.
+
+## 3.939
+
+### Meaning
+
+“Once you lie in that long sleep, disgrace of the rakshasas, these woods of Dandaka will be a refuge for those who have none.
+
+### Explanation
+
+The safety of the forest depends on the death Rama has just pictured.
+
+## 3.940
+
+### Meaning
+
+“Once my arrows have destroyed your stronghold at Janasthana, rakshasa, sages will travel everywhere in the forest without fear.
+
+### Explanation
+
+The repeated *sthāna* links Janasthana with Khara’s position there.
+
+## 3.941
+
+### Meaning
+
+“Today the rakshasa women whose kinsmen are dead will scatter in terror, wretched, their faces wet with tears, though they once terrified others.
+
+### Explanation
+
+Those who caused fear are to experience it themselves.
+
+## 3.942
+
+### Meaning
+
+“Today those wives of families to match your own, who have a husband such as you, will know the taste of sorrow and be left bereft.
+
+### Explanation
+
+Rama turns from the women of the army to Khara’s own household.
+
+## 3.943
+
+### Meaning
+
+“Cruel by nature, petty of soul, a perpetual thorn to Brahmins, you have made the sages fearful even as they cast their offerings into the fire.”
+
+### Explanation
+
+The charge recalls the attacks at the hours of sacrifice reported by the sages at 3.267–268.
+
+## 3.944
+
+### Meaning
+
+As Raghava spoke in such anger on the field, Khara rebuked him in a voice made harsher still by rage,
+
+### Explanation
+
+The word for a harsher voice once again echoes Khara’s name.
+
+## 3.945
+
+### Meaning
+
+“You are certainly full of pride, fearless even in the face of danger. Death has you in its power. That is why you cannot tell what to say and what to leave unsaid.
+
+### Explanation
+
+Khara takes Rama’s fearlessness for a sign of impending death.
+
+## 3.946
+
+### Meaning
+
+“When men are caught in the noose of Time they lose the use of all six senses and cannot tell what to do and what to refrain from doing.”
+
+### Explanation
+
+The mind is counted with the five senses in this reckoning.
+
+## 3.947
+
+### Meaning
+
+Having said this to Rama, the night-rover knit his brows. Then he caught sight of a great sal tree nearby.
+
+### Explanation
+
+Khara looks for a replacement for the mace Rama has destroyed.
+
+## 3.948
+
+### Meaning
+
+He had been looking all around for a weapon to use in battle. Biting his lip, he tore up the tree.
+
+### Explanation
+
+The expression for lip literally means a covering of the teeth.
+
+## 3.949
+
+### Meaning
+
+Lifting it with both arms, mighty Khara roared and hurled it straight at Rama, crying, “You are dead!”
+
+### Explanation
+
+He declares the result before the tree has reached his opponent.
+
+## 3.950
+
+### Meaning
+
+Valiant Rama cut through the tree in flight with volleys of arrows and summoned fierce anger to kill Khara in battle.
+
+### Explanation
+
+Like the mace, the tree is broken up before it can strike him.
+
+## 3.951
+
+### Meaning
+
+Sweating now, the corners of his eyes red with anger, Rama pierced Khara in battle with a thousand arrows.
+
+### Explanation
+
+The signs of exertion appear as Rama releases another volley.
+
+## 3.952
+
+### Meaning
+
+Foaming blood streamed in abundance from between the arrows in his body like the outflow of streams from a mountain spring.
+
+### Explanation
+
+The streams flow between shafts still lodged in Khara.
+
+## 3.953
+
+### Meaning
+
+Disabled in battle by Rama’s arrows, Khara grew wild at the smell of blood and rushed straight at him.
+
+### Explanation
+
+Khara is driven forward by the smell of his own wounds.
+
+## 3.954
+
+### Meaning
+
+As Khara came at him in a fury, drenched in blood, Rama, trained in arms and quick of foot, drew back a little, two or three steps.
+
+### Explanation
+
+The retreat is measured in footsteps just before Rama takes his final shot.
+
+## 3.955
+
+### Meaning
+
+Then to kill Khara in battle Rama took an arrow like fire, like a second rod of Brahma.
+
+### Explanation
+
+The weapon is compared to the creator’s instrument of punishment.
+
+## 3.956
+
+### Meaning
+
+Righteous Rama fitted to the string that gift of wise Maghavan, king of the gods, and shot it at Khara.
+
+### Explanation
+
+The giver of the weapon is Indra, here named Maghavan.
+
+## 3.957
+
+### Meaning
+
+The mighty arrow, loosed as Rama drew his bow, crashed into Khara’s chest with a sound like a thunderclap.
+
+### Explanation
+
+The shaft given by Indra carries the sound of his thunder.
+
+## 3.958
+
+### Meaning
+
+Burning in the fire of the arrow, Khara fell to earth like Andhaka burnt up by Rudra in the White Forest.
+
+### Explanation
+
+The account places Khara’s fall beside the death of an asura at Rudra’s hands.
+
+## 3.959
+
+### Meaning
+
+Khara fell dead like Vritra struck by the thunderbolt, Namuchi by foam, or Bala by Indra’s lightning.
+
+### Explanation
+
+The three comparisons pair each fallen adversary with the means of his death.
+
+## 3.960
+
+### Meaning
+
+At that moment the gods, gathered with the Charanas, beat their kettledrums and from every side sent down a shower of flowers
+
+### Explanation
+
+The heavenly spectators now celebrate the outcome of the battle.
+
+## 3.961
+
+### Meaning
+
+over Rama in joy and wonder. “In a muhurta and a half, with his keen arrows, Rama
+
+### Explanation
+
+The unusual *artha adhika* is read as *ardhādhika*, increased by half, the form used for the same interval at 3.1081.
+
+## 3.962
+
+### Meaning
+
+has killed fourteen thousand shape-shifting rakshasas led by Khara and Dushana in the great battle.
+
+### Explanation
+
+The gods’ reckoning names the chiefs together with the army they commanded.
+
+## 3.963
+
+### Meaning
+
+“What a mighty deed by Rama, master of himself! What valour! What steadfastness! It looks like Vishnu’s own.”
+
+### Explanation
+
+The gods compare Rama’s strength and resolve with those of Vishnu.
+
+## 3.964
+
+### Meaning
+
+So saying, all the gods went back the way they had come. Then the assembled royal sages and all the great seers,
+
+### Explanation
+
+The gods depart and the sages remain to explain the encounter.
+
+## 3.965
+
+### Meaning
+
+Agastya among them, joyfully honoured Rama and said, “It was for this purpose that great Indra of blazing splendour, subduer of Paka,
+
+### Explanation
+
+Agastya joins in revealing the purpose of an earlier visit by Indra.
+
+## 3.966
+
+### Meaning
+
+the destroyer of strongholds, came to Sharabhanga’s holy hermitage. The great sages brought you to this place by a plan
+
+### Explanation
+
+The reference reaches back to Indra’s unexplained departure at 3.131–133.
+
+## 3.967
+
+### Meaning
+
+to kill these enemies, rakshasas of evil deeds. Son of Dasharatha, you have accomplished that task for us.
+
+### Explanation
+
+The sages identify the battle as the object of their arrangements for Rama’s journey.
+
+## 3.968
+
+### Meaning
+
+“The great seers in Dandaka will now practise their own dharma.” Meanwhile the hero Lakshmana and Sita
+
+### Explanation
+
+The seers look forward to the resumption of their interrupted observances.
+
+## 3.969
+
+### Meaning
+
+came out of the mountain refuge and happily returned to the hermitage. Then victorious Rama, honoured by the great sages,
+
+### Explanation
+
+The cave had sheltered Sita and Lakshmana throughout the fighting.
+
+## 3.970
+
+### Meaning
+
+entered the hermitage to a hero’s welcome from Lakshmana. At the sight of the slayer of enemies who had brought the great seers peace,
+
+### Explanation
+
+The welcome passes from the witnesses of the battle to Rama’s family.
+
+## 3.971
+
+### Meaning
+
+Vaidehi rejoiced and embraced her husband. Overcome with joy at seeing the companies of demons slain and Rama still safe, Janaka’s daughter was content.
+
+### Explanation
+
+Sita sees Rama alive after the battle in which his armour was cut away.
+
+## 3.972
+
+### Meaning
+
+Then Janaka’s daughter embraced him again, her face radiant with delight. She rejoiced as the happy, noble sages honoured the destroyer of the rakshasa host.
+
+### Explanation
+
+The return to Sita’s embrace closes the account of the battle.
+
+## 3.973
+
+### Meaning
+
+Then Akampana hurried away from Janasthana, entered Lanka at speed and spoke to Ravana,
+
+### Explanation
+
+The account follows a messenger who has escaped the defeat of Khara’s army.
+
+## 3.974
+
+### Meaning
+
+“King, many rakshasas stationed at Janasthana are dead. Khara too has fallen in battle. Somehow I made it here.”
+
+### Explanation
+
+Akampana’s survival qualifies the earlier sweeping account of the destruction of the host.
+
+## 3.975
+
+### Meaning
+
+At this news the ten-necked one grew angry, his eyes bloodshot. His splendour seemed to scorch Akampana as he said,
+
+### Explanation
+
+The ten-necked king of Lanka is Ravana.
+
+## 3.976
+
+### Meaning
+
+“What man, as good as dead, has destroyed my formidable Janasthana? Who is it that will find no refuge in all the worlds?
+
+### Explanation
+
+Ravana treats the offender’s death as already settled.
+
+## 3.977
+
+### Meaning
+
+“Neither Maghavan nor Vaishravana nor Yama nor Vishnu could hope to live at ease after doing me an injury.
+
+### Explanation
+
+The irregular *kṛtā* is understood as *kṛtvā*, having done. Ravana names even the great gods as subject to his anger.
+
+## 3.978
+
+### Meaning
+
+“I am the end of Time itself. I could burn fire and subject Death to the law of mortality.
+
+### Explanation
+
+The phrase about Death repeats Khara’s boast at 3.717. The shortened *kalo* is read as *kālo*.
+
+## 3.979
+
+### Meaning
+
+“By force I could stop the rush of the wind. In my anger I could burn up both sun and fire with my splendour.”
+
+### Explanation
+
+Ravana measures his power against wind and the two great sources of heat.
+
+## 3.980
+
+### Meaning
+
+With joined hands and a voice that faltered in fear, Akampana begged the angry ten-necked Ravana for a guarantee of safety.
+
+### Explanation
+
+The messenger fears the effect of identifying the victor.
+
+## 3.981
+
+### Meaning
+
+The ten-necked lord of rakshasas granted him protection. Reassured, Akampana now spoke without hesitation,
+
+### Explanation
+
+The certainty of his speech answers the earlier trembling in his voice.
+
+## 3.982
+
+### Meaning
+
+“Dasharatha has a young son named Rama, built like a lion, with massive shoulders and great round arms of generous length,
+
+### Explanation
+
+The opening words are irregular. The relationship is understood from Rama’s own account of his father at 3.558.
+
+## 3.983
+
+### Meaning
+
+dark, widely renowned and radiant, unmatched in strength and valour. At Janasthana he killed Khara and Dushana.”
+
+### Explanation
+
+Akampana names one man as responsible for the fall of the two commanders.
+
+## 3.984
+
+### Meaning
+
+Hearing Akampana’s words, Ravana, lord of the rakshasas, drew a deep breath like a lordly elephant and said,
+
+### Explanation
+
+The king stops to establish what help Rama had in the fight.
+
+## 3.985
+
+### Meaning
+
+“Tell me, Akampana, did Rama march on Janasthana allied with the king of the gods and accompanied by all the immortals?”
+
+### Explanation
+
+Ravana suspects the loss of so large a force required divine intervention.
+
+## 3.986
+
+### Meaning
+
+Hearing this further question from Ravana, Akampana described the strength and prowess of that great soul,
+
+### Explanation
+
+Akampana’s answer will distinguish the powers of the brothers from the help of the gods.
+
+## 3.987
+
+### Meaning
+
+“The man called Rama is radiant, best of all bowmen, endowed with mastery of celestial weapons and observing the highest dharma in battle.
+
+### Explanation
+
+The joined *paramdharma* is read as the highest law of conduct in war.
+
+## 3.988
+
+### Meaning
+
+“His younger brother Lakshmana is his match, strong, with red eyes, a voice like a kettledrum and a face like the moon on the night of its fullness.
+
+### Explanation
+
+The younger brother is described to the king even though he took no part in the battle itself.
+
+## 3.989
+
+### Meaning
+
+“Rama is united with him as wind is with fire. That glorious prince, the foremost of kings, brought down Janasthana.
+
+### Explanation
+
+The two brothers are as closely allied as a flame and the wind that fans it.
+
+## 3.990
+
+### Meaning
+
+“There were no great gods in it. There is no question of that. The flying arrows with golden tails that Rama let loose
+
+### Explanation
+
+The denial concerns the participation of the gods as fighters. They had watched from above.
+
+## 3.991
+
+### Meaning
+
+became five-headed serpents and ate the rakshasas. Wherever the rakshasas went, worn down by fear,
+
+### Explanation
+
+Akampana describes the arrows as actually changing into serpents.
+
+## 3.992
+
+### Meaning
+
+there they saw Rama himself standing in front of them. That is how he destroyed your Janasthana, blameless one.”
+
+### Explanation
+
+In the messenger’s account there was no direction in which an escape seemed possible.
+
+## 3.993
+
+### Meaning
+
+Hearing Akampana’s words, Ravana said, “I shall go to Janasthana to kill Rama and Lakshmana.”
+
+### Explanation
+
+The broken *acaḥ* after Akampana’s name is taken as *vacaḥ*, words.
+
+## 3.994
+
+### Meaning
+
+At this declaration Akampana replied, “Listen, king, to what has been seen of Rama’s strength and courage.
+
+### Explanation
+
+The messenger responds to Ravana’s decision with a further account of Rama’s power.
+
+## 3.995
+
+### Meaning
+
+“When the renowned Rama is angry no force can overcome him. With his arrows he could turn aside the current of a river in full flood.
+
+### Explanation
+
+The divided *āpa gāyāḥ* is read as *āpagāyāḥ*, of a river.
+
+## 3.996
+
+### Meaning
+
+“He could bring the sky down with all its stars, planets and constellations. If the earth were sinking, glorious Rama could lift it up.
+
+### Explanation
+
+The two images reverse the movements of sky and earth.
+
+## 3.997
+
+### Meaning
+
+“That mighty man could breach the bounds of the sea and flood the worlds, or disperse the rush of the ocean or the wind with his arrows.
+
+### Explanation
+
+The power to release the waters is paired with the power to check them.
+
+## 3.998
+
+### Meaning
+
+“Or, having destroyed the worlds through his prowess, that most illustrious of men could create living beings all over again.
+
+### Explanation
+
+Akampana attributes to Rama both the destruction and the renewal of creation.
+
+## 3.999
+
+### Meaning
+
+“Ten-necked one, you cannot conquer Rama in battle, nor can the whole race of rakshasas, any more than sinners can win heaven.
+
+### Explanation
+
+The comparison is with a goal beyond the reach of those who pursue it.
+
+## 3.1000
+
+### Meaning
+
+“I do not think even all the gods and asuras together could kill him. Yet here is a way to bring about his death. Listen closely.
+
+### Explanation
+
+The proposed means avoids confronting Rama’s strength in battle.
+
+## 3.1001
+
+### Meaning
+
+“His wife, named Sita, is the finest woman in the world. Slender-waisted, dark and perfectly proportioned, she is a jewel among women, adorned with jewels.
+
+### Explanation
+
+The two uses of ‘jewel’ distinguish the woman herself from the ornaments she wears.
+
+## 3.1002
+
+### Meaning
+
+“No goddess, Gandharva woman, Apsaras or serpent maiden can match her. What human woman could equal her?
+
+### Explanation
+
+The list of celestial women precedes the question about mortal beauty.
+
+## 3.1003
+
+### Meaning
+
+“Overpower him in the great forest and carry off his wife. Without Sita, Rama will not survive.”
+
+### Explanation
+
+Akampana relies on the effects of separation to achieve what he considers impossible in combat.
+
+## 3.1004
+
+### Meaning
+
+The proposal pleased Ravana, lord of the rakshasas. After considering it the mighty-armed king said to Akampana,
+
+### Explanation
+
+The messenger has diverted Ravana from his original intention to attack the brothers directly.
+
+## 3.1005
+
+### Meaning
+
+“Very well. Tomorrow I shall go alone with my charioteer and gladly bring Vaidehi to this great city.”
+
+### Explanation
+
+Ravana plans to bring Sita from the forest to Lanka.
+
+## 3.1006
+
+### Meaning
+
+So saying, Ravana set out in a sun-bright chariot drawn by asses, lighting up every quarter.
+
+### Explanation
+
+The word *khara* here names the animals drawing the chariot.
+
+## 3.1007
+
+### Meaning
+
+The great chariot of the rakshasa king travelled the path of the stars and gleamed as it moved like the moon in a cloud.
+
+### Explanation
+
+His route is through the sky.
+
+## 3.1008
+
+### Meaning
+
+The king reached the distant hermitage of Tataka’s son. Maricha received him with delicacies and meals beyond the fare of men.
+
+### Explanation
+
+Maricha is Tataka’s son. The endings around *tāṭakeyam upāgatam* are irregular, but the next verse confirms the roles of guest and host.
+
+## 3.1009
+
+### Meaning
+
+Maricha personally honoured him with a seat and water, then addressed him in carefully chosen words,
+
+### Explanation
+
+The courtesies of the hermitage precede a question about the unexpected visit.
+
+## 3.1010
+
+### Meaning
+
+“King, lord of the rakshasas, is all quite well with your people? I am uneasy. I do not know why you have come in such haste.”
+
+### Explanation
+
+The wording of the second line is disjointed. Maricha’s concern is prompted by the haste of the journey.
+
+## 3.1011
+
+### Meaning
+
+At Maricha’s question Ravana, a man of great power skilled in speech, answered,
+
+### Explanation
+
+The king gives the disaster at Janasthana as his reason for coming.
+
+## 3.1012
+
+### Meaning
+
+“My friend, Rama, who acts without effort, has killed my guard. All of Janasthana, which could never be taken, has fallen in battle.
+
+### Explanation
+
+The singular ‘guard’ stands for the force posted to defend Janasthana.
+
+## 3.1013
+
+### Meaning
+
+“Help me carry off his wife.” Hearing the words of the rakshasa king, Maricha replied,
+
+### Explanation
+
+The assistance Ravana asks for concerns the abduction of Sita.
+
+## 3.1014
+
+### Meaning
+
+“What enemy disguised as a friend told you about Sita? Tiger among rakshasas, who is it that you have pleased who takes no pleasure in your good fortune?
+
+### Explanation
+
+The repeated forms of the verb for rejoicing question the loyalty of the adviser.
+
+## 3.1015
+
+### Meaning
+
+“Who says, ‘Bring Sita here’? Tell me. Who wants to cut off the horn of the entire race of rakshasas?
+
+### Explanation
+
+The horn suggests the strength and pride of the whole people.
+
+## 3.1016
+
+### Meaning
+
+“Whoever urges you on is certainly your enemy. He wants you to pull a fang out of the mouth of a venomous snake.
+
+### Explanation
+
+The proposed action puts Ravana himself within reach of a fatal bite.
+
+## 3.1017
+
+### Meaning
+
+“Who has led you down this bad road with such a deed? King, who struck you on the head as you slept in comfort?
+
+### Explanation
+
+The suggestion has disturbed a king who could have remained safe in Lanka.
+
+## 3.1018
+
+### Meaning
+
+“Ravana, you should not even look upon that great scented elephant Raghava in battle. His pure and noble birth is his trunk, his fiery strength the flow of rut and his firm arms his tusks.
+
+### Explanation
+
+The text breaks off with question marks after *dor*, arm. The comparison with the elephant’s tusks is recoverable from *viṣāṇaḥ*.
+
+## 3.1019
+
+### Meaning
+
+“That lion among men kills the rakshasas like animals. His stance in battle is his tail, arrows cover his limbs and his sharp sword is his fang. He sleeps. You should not wake him.
+
+### Explanation
+
+The long compounds describing the tail and the prey are uncertain. The warning turns from a rutting elephant to a sleeping lion.
+
+## 3.1020
+
+### Meaning
+
+“King of the rakshasas, do not plunge into the terrible abyss that is Rama’s mouth. In that vast flood of battle his bow sweeps you away, the rush of his arms is the mire and his arrows rise in waves.
+
+### Explanation
+
+The line runs *paṅke* and *śara* together. The image is of a dangerous current drawing the swimmer down into the depths.
+
+## 3.1021
+
+### Meaning
+
+“Be gracious, lord of Lanka. Calm yourself, king of the rakshasas, and go back to Lanka. Take pleasure always in your own wives. Let Rama be happy with his wife in the woods.”
+
+### Explanation
+
+Maricha asks Ravana to leave both households undisturbed.
+
+## 3.1022
+
+### Meaning
+
+At these words of Maricha, the ten-necked Ravana turned back to the city of Lanka and entered his splendid home.
+
+### Explanation
+
+This first consultation ends with Ravana going home. The narrative will return to Maricha after Shurpanakha speaks before the court.
+
+## 3.1023
+
+### Meaning
+
+Now Shurpanakha had seen the fourteen thousand rakshasas of dreadful deeds killed by Rama alone.
+
+### Explanation
+
+After following Akampana to Lanka the narrative returns to another witness of the destruction at Janasthana.
+
+## 3.1024
+
+### Meaning
+
+At the sight of Dushana, Khara and Trishiras slain in battle, she raised another great cry like a thundercloud.
+
+### Explanation
+
+Her cry recalls the thunderous sounds of her flight from the hermitage.
+
+## 3.1025
+
+### Meaning
+
+Deeply disturbed at seeing Rama do what others could scarcely accomplish, she went to Lanka, ruled by Ravana.
+
+### Explanation
+
+Shurpanakha takes her grievance to another brother.
+
+## 3.1026
+
+### Meaning
+
+There at the top of his lofty palace she saw Ravana blazing with splendour, his counsellors seated round him like the Maruts round Vasava.
+
+### Explanation
+
+The court of the rakshasa king resembles Indra’s assembly with the storm gods.
+
+## 3.1027
+
+### Meaning
+
+He sat on a magnificent golden throne as bright as the sun, like a mighty fire blazing on a golden altar.
+
+### Explanation
+
+The gold of the seat is repeated in the image of the altar.
+
+## 3.1028
+
+### Meaning
+
+Gods, Gandharvas, spirits and great-souled seers could not conquer him in battle. He was dreadful as Death with mouth agape.
+
+### Explanation
+
+The description begins with the classes of beings unable to defeat Ravana.
+
+## 3.1029
+
+### Meaning
+
+He bore wounds from thunderbolt and lightning in the struggles of gods and asuras. The tips of Airavata’s tusks had ploughed deep scars in his chest.
+
+### Explanation
+
+The marks on his body recall encounters with Indra and Indra’s elephant.
+
+## 3.1030
+
+### Meaning
+
+Twenty arms, ten necks, splendid trappings and a broad chest marked the hero, who bore the signs of kingship.
+
+### Explanation
+
+The account of his appearance gives the numbers behind the title ‘ten-necked’.
+
+## 3.1031
+
+### Meaning
+
+He looked like beryl in its setting. His earrings were of refined gold. His arms were handsome, his teeth white, his mouth vast and his stature like a mountain.
+
+### Explanation
+
+The comparison with a mounted jewel draws together Ravana’s colour and his golden ornaments.
+
+## 3.1032
+
+### Meaning
+
+In great wars against the gods he had been struck hundreds of times by Vishnu’s discus and by blows from other weapons.
+
+### Explanation
+
+The account returns from the king’s appearance to the history of the wounds it reveals.
+
+## 3.1033
+
+### Meaning
+
+Every weapon of the gods had struck his limbs. Swift to act, he could churn the unshakable oceans,
+
+### Explanation
+
+His own endurance is followed by his power to disturb even the oceans.
+
+## 3.1034
+
+### Meaning
+
+hurl mountain peaks, crush the gods and uproot the laws of dharma. He laid hands on other men’s wives.
+
+### Explanation
+
+The catalogue passes from feats of strength to violations of the order he is powerful enough to defy.
+
+## 3.1035
+
+### Meaning
+
+He could wield every celestial weapon and constantly disrupted sacrifices. He went to the city of Bhogavati and overcame Vasuki,
+
+### Explanation
+
+The city of the nagas is the setting for one of the abductions credited to Ravana.
+
+## 3.1036
+
+### Meaning
+
+then overpowered and carried off Takshaka’s beloved wife. He went to Mount Kailasa and defeated the god borne by men,
+
+### Explanation
+
+The god borne by men is Kubera, whose vehicle Ravana took.
+
+## 3.1037
+
+### Meaning
+
+and stole his flying car Pushpaka, which goes wherever its owner wills. The celestial Chaitraratha wood, the lotus pool and the Nandana grove,
+
+### Explanation
+
+The description moves from Kubera’s vehicle to the pleasure grounds of the gods.
+
+## 3.1038
+
+### Meaning
+
+the gardens of the gods, he laid waste in his wrath. When the glorious moon and sun rose in their splendour to scorch their foes,
+
+### Explanation
+
+Ravana’s reach extends beyond the gardens of heaven to the lights in the sky.
+
+## 3.1039
+
+### Meaning
+
+he, towering like a mountain peak, could check them with his two arms. For ten thousand years he practised penance in a great forest,
+
+### Explanation
+
+The account now traces his power back to the austerity with which he sought a boon.
+
+## 3.1040
+
+### Meaning
+
+and long ago that resolute warrior offered his heads to the Self-born. From gods, Danavas, Gandharvas, pishachas, birds and serpents
+
+### Explanation
+
+The Self-born is Brahma. The list that follows names the beings covered by the boon.
+
+## 3.1041
+
+### Meaning
+
+he had no fear of death in battle. A human being was the exception. The sacred Soma praised with mantras by the twice-born at sacrifices,
+
+### Explanation
+
+The exception leaves room for a human opponent to kill Ravana. The sentence then returns to the disruption of ritual.
+
+## 3.1042
+
+### Meaning
+
+kept where the offerings lay, he would destroy in his might. He seized sacrifices when they came his way, an evildoer, a killer of Brahmins, a man of cruel deeds,
+
+### Explanation
+
+The *havirdhāna* is the place where offerings are kept. The reading of *prāpta yajña haram* as taking sacrifices he encountered is tentative.
+
+## 3.1043
+
+### Meaning
+
+harsh and pitiless, delighting in the harm of his subjects, making all creatures cry out, bringing terror to every world.
+
+### Explanation
+
+The word *rāvaṇa* can mean one who makes others cry out. It also gives the king’s name.
+
+## 3.1044
+
+### Meaning
+
+Such was the cruel and powerful brother the rakshasi saw, arrayed in heavenly garments and ornaments and resplendent with heavenly garlands.
+
+### Explanation
+
+The long sequence of descriptions returns to Shurpanakha’s view of her brother on the throne.
+
+## 3.1045
+
+### Meaning
+
+Firmly seated on his throne, like Death ready when the hour has come, was the illustrious lord of rakshasas, delight of the line of Pulastya.
+
+### Explanation
+
+The image of Death poised to act closes the portrait of the seated king.
+
+## 3.1046
+
+### Meaning
+
+Trembling with fear the rakshasi went up to Ravana, slayer of his enemies, surrounded by his ministers, and addressed him.
+
+### Explanation
+
+She speaks in front of the king’s counsellors.
+
+## 3.1047
+
+### Meaning
+
+Shurpanakha, once fearless, now bewildered by fear and desire, showed him how the great warrior had disfigured her and spoke harshly to the king with the wide, blazing eyes.
+
+### Explanation
+
+The instrumental *mahātmanā* is taken with her disfigurement. The sight of her wounds precedes the rebuke.
+
+## 3.1048
+
+### Meaning
+
+Then, in the midst of the ministers, the wretched Shurpanakha spoke harshly in her fury to Ravana, who made the world cry out,
+
+### Explanation
+
+The verse explicitly pairs Ravana’s name with the cries he causes.
+
+## 3.1049
+
+### Meaning
+
+“Careless, lost in sensual pleasures, living as you please with nothing to check you, you fail to grasp the terrible danger that has arisen, though you ought to know it.
+
+### Explanation
+
+Shurpanakha opens with a charge of neglect against the king.
+
+## 3.1050
+
+### Meaning
+
+“Subjects have little respect for a greedy king attached to vulgar pleasures and ruled by desire. They regard him as they would a fire on a cremation ground.
+
+### Explanation
+
+The fire of the funeral ground supplies an image of something people keep at a distance.
+
+## 3.1051
+
+### Meaning
+
+“A king who does not attend to affairs himself at the proper time perishes along with his kingdom and the business he neglected.
+
+### Explanation
+
+She holds the ruler personally responsible for acting in time.
+
+## 3.1052
+
+### Meaning
+
+“Men steer clear of a ruler who fails to employ spies, is hard to approach and lacks independence, as elephants keep far from the mud of a river.
+
+### Explanation
+
+The use of informants is the first practical safeguard she finds wanting.
+
+## 3.1053
+
+### Meaning
+
+“Kings who are not their own masters and fail to protect their dominions never shine in prosperity. They are like mountains under the sea.
+
+### Explanation
+
+Even a great mountain is hidden when the sea covers it.
+
+## 3.1054
+
+### Meaning
+
+“You have made enemies of self-possessed gods, Gandharvas and Danavas. Fickle and without spies, how will you remain king?
+
+### Explanation
+
+The charge against Ravana now names the powers he has challenged.
+
+## 3.1055
+
+### Meaning
+
+“Rakshasa, you have a child’s nature and no sense. You do not know what you must know. How will you remain king?
+
+### Explanation
+
+The repeated question challenges his capacity to rule.
+
+## 3.1056
+
+### Meaning
+
+“Best of conquerors, kings who cannot command their own spies, treasury and policy are no different from ordinary people.
+
+### Explanation
+
+She identifies three matters that belong under the ruler’s personal control.
+
+## 3.1057
+
+### Meaning
+
+“Kings see everything that happens far away through their spies. That is why they are called far-sighted.
+
+### Explanation
+
+The title is explained as the reach of a network of eyes and ears.
+
+## 3.1058
+
+### Meaning
+
+“I think you have no spies at work and are surrounded by common men for counsellors. You do not know that your own people and Janasthana have been destroyed.
+
+### Explanation
+
+Her accusation here presumes ignorance of the disaster, although Akampana has already reported it in the account at 3.974.
+
+## 3.1059
+
+### Meaning
+
+“Rama alone has killed fourteen thousand rakshasas of terrible deeds, and Khara along with Dushana.
+
+### Explanation
+
+She gives the full count to the court.
+
+## 3.1060
+
+### Meaning
+
+“He has given the seers freedom from fear and made Dandaka safe. Rama, whose deeds cost him no effort, has overrun Janasthana.
+
+### Explanation
+
+The safety of the sages appears here as a loss of royal territory.
+
+## 3.1061
+
+### Meaning
+
+“Yet you, Ravana, greedy, heedless and dependent on others, have failed to see the danger that has arisen in your own dominions.
+
+### Explanation
+
+Her example of distant rule concerns an attack on Ravana’s own land.
+
+## 3.1062
+
+### Meaning
+
+“No one runs to help a king in trouble if he is harsh, gives little, neglects his duties, is arrogant and deals falsely.
+
+### Explanation
+
+The habits of a ruler determine whether he will find support in a crisis.
+
+## 3.1063
+
+### Meaning
+
+“When a king is overbearing, inaccessible, conceited and quick to anger, even his own people kill him in his hour of need.
+
+### Explanation
+
+The warning goes beyond the withdrawal of support to an attack by the ruler’s own followers.
+
+## 3.1064
+
+### Meaning
+
+“If he neglects his duties and feels no fear in the face of danger he soon loses his kingdom and is as worthless here as a straw.
+
+### Explanation
+
+Lack of fear is a fault in a ruler who ought to recognise a threat.
+
+## 3.1065
+
+### Meaning
+
+“Dry sticks can be useful. Even clods and dust have a use. But what can be done with kings who have lost their place?
+
+### Explanation
+
+She sets the value of a deposed king below that of the commonest materials.
+
+## 3.1066
+
+### Meaning
+
+“Like a worn-out garment or crushed garlands, a man fallen from kingship is useless however capable he may be.
+
+### Explanation
+
+The honour attached to these objects ends when their first use is over.
+
+## 3.1067
+
+### Meaning
+
+“But a king who is alert, knows all that goes on, masters his senses, remembers services and makes dharma his habit rules for a long time.
+
+### Explanation
+
+Her list of qualities for a lasting reign answers the faults she has named.
+
+## 3.1068
+
+### Meaning
+
+“Though his two eyes sleep, he keeps watch with the eye of policy. A king whose anger and favour are plain to see is honoured by his people.
+
+### Explanation
+
+The figurative third eye is the ruler’s continuing attention to affairs of state.
+
+## 3.1069
+
+### Meaning
+
+“But you, Ravana, are foolish and lack these qualities. Your spies have left you ignorant of this great slaughter of rakshasas.
+
+### Explanation
+
+She brings the account of good rule back to her first accusation.
+
+## 3.1070
+
+### Meaning
+
+“A man who despises others, clings to sensual pleasures, fails to distinguish the demands of time and place and cannot judge merit and fault will soon perish with his kingdom lost.”
+
+### Explanation
+
+The conclusion applies the warning about kings in general to Ravana’s immediate position.
+
+## 3.1071
+
+### Meaning
+
+The lord of the night-roamers weighed the faults she had recited to him. Possessed of wealth, pride and strength, Ravana pondered for a long time.
+
+### Explanation
+
+The king hears a catalogue of faults despite the resources at his command.
+
+## 3.1072
+
+### Meaning
+
+Then, seeing Shurpanakha speak so harshly in the midst of his ministers, Ravana angrily questioned her,
+
+### Explanation
+
+The disturbed spelling *saṃkṛuddhaḥ* is taken as *saṃkruddhaḥ*, enraged.
+
+## 3.1073
+
+### Meaning
+
+“Who is Rama? What is his strength, what does he look like and what can he do in battle? Why did he enter Dandaka forest, so hard to cross?
+
+### Explanation
+
+Ravana asks for an account of the man, his abilities and his purpose in the forest.
+
+## 3.1074
+
+### Meaning
+
+“What weapon did Rama use to kill those rakshasas and strike down Khara in battle, and Dushana and Trishiras too?
+
+### Explanation
+
+The inquiry turns to the means by which one man defeated so many.
+
+## 3.1075
+
+### Meaning
+
+“Tell me all this, fair-limbed one, and who disfigured you.” At these words of the king of the rakshasas, his sister, beside herself with rage,
+
+### Explanation
+
+The address ‘fair-limbed’ accompanies the question about Shurpanakha’s mutilation.
+
+## 3.1076
+
+### Meaning
+
+began to describe Rama point by point. “Long-armed, wide-eyed, dressed in bark cloth and black antelope skin,
+
+### Explanation
+
+Shurpanakha first describes the man she saw at the hermitage.
+
+## 3.1077
+
+### Meaning
+
+Rama the son of Dasharatha rivals the god of love in beauty. Drawing a bow banded with gold and shaped like Indra’s bow,
+
+### Explanation
+
+Indra’s bow is the rainbow. The gold bands are taken here as ornaments of Rama’s bow.
+
+## 3.1078
+
+### Meaning
+
+he shoots blazing iron arrows like deadly venomous snakes. I cannot see the mighty man pick up those fearful arrows or let them fly,
+
+### Explanation
+
+The wonder of Rama’s speed is now reported by an eyewitness.
+
+## 3.1079
+
+### Meaning
+
+nor see Rama draw his bow in battle. What I can see is the army being slaughtered by showers of arrows,
+
+### Explanation
+
+Her account agrees with the description of the unseen movements of the bowman at 3.804.
+
+## 3.1080
+
+### Meaning
+
+like a fine crop battered by Indra’s showers of hail. Fourteen thousand rakshasas of terrifying strength
+
+### Explanation
+
+The many falling warriors are likened to stalks beaten down in a hailstorm.
+
+## 3.1081
+
+### Meaning
+
+he killed single-handed on foot with his sharp arrows in a muhurta and a half, and Khara and Dushana with them.
+
+### Explanation
+
+The time and number echo the acclamation of the gods at 3.961–962.
+
+## 3.1082
+
+### Meaning
+
+“He has given the seers freedom from fear and made Dandaka safe.
+
+### Explanation
+
+This short entry repeats the first half of her report at 3.1060.
+
+## 3.1083
+
+### Meaning
+
+“I alone somehow escaped. Noble Rama, master of himself, had me humiliated but hesitated to kill a woman and let me go.
+
+### Explanation
+
+Shurpanakha gives her own reason for surviving. Akampana too had reported his escape at 3.974.
+
+## 3.1084
+
+### Meaning
+
+“He has a splendid brother named Lakshmana, a warrior his equal in virtues and valour, bound to him by love and devotion.
+
+### Explanation
+
+She presents Lakshmana’s strength as inseparable from his loyalty to Rama.
+
+## 3.1085
+
+### Meaning
+
+“Intolerant of insult, hard to conquer, victorious, bold, intelligent and strong, he is always Rama’s right arm, his very life walking outside his body.
+
+### Explanation
+
+The second image carries the idea of the inseparable brothers beyond the familiar comparison to a right arm.
+
+## 3.1086
+
+### Meaning
+
+“Rama’s beloved lawful wife has wide eyes and a face like the full moon. She is ever intent on her husband’s pleasure and welfare.
+
+### Explanation
+
+Shurpanakha turns to the woman she wants Ravana to pursue.
+
+## 3.1087
+
+### Meaning
+
+“Lovely of hair, nose and thighs, beautiful and renowned, she shines beside him in the forest like a goddess, a second Shri.
+
+### Explanation
+
+The words for residence in the forest and for shining are awkwardly divided. Shri is the goddess of good fortune.
+
+## 3.1088
+
+### Meaning
+
+“Her colour glows like refined gold. Her nails are rosy and raised. This beautiful princess of Videha, with shapely hips and slender waist, is named Sita.
+
+### Explanation
+
+The description culminates in the name Ravana had heard from Akampana.
+
+## 3.1089
+
+### Meaning
+
+“Never on earth have I seen a woman of such beauty, no goddess, Gandharva woman, yakshi or kinnari.
+
+### Explanation
+
+Shurpanakha ranges through several orders of heavenly women in looking for a comparison.
+
+## 3.1090
+
+### Meaning
+
+“The man who had Sita for his wife and whom she embraced with joy would live better than Indra himself in all the worlds.
+
+### Explanation
+
+The boast depends on Sita herself being glad to embrace the man.
+
+## 3.1091
+
+### Meaning
+
+“She is good by nature, admirable in figure and unequalled on earth for beauty. She is a fitting wife for you and you the very best husband for her.
+
+### Explanation
+
+Shurpanakha’s praise of Sita here reverses the abuse she directed at her in the forest.
+
+## 3.1092
+
+### Meaning
+
+“It was to bring you that lovely-faced woman with broad hips and full, high breasts as your wife that I made my attempt.
+
+### Explanation
+
+She now claims to have acted for Ravana, though at 3.588 she threatened to eat Sita and keep Rama for herself.
+
+## 3.1093
+
+### Meaning
+
+As the wielder of the discus in battle did to all the foremost asuras. Having spoken thus and looked at one another, they spoke again.
+
+### Explanation
+
+This fragment interrupts Shurpanakha’s speech in the supplied text. The first words echo the comparison with Vishnu at 3.725. No plural speakers have been identified here.
+
+## 3.1094
+
+### Meaning
+
+“Once you see Vaidehi today, her face like the full moon,
+
+### Explanation
+
+The address to Ravana resumes with the description of Sita.
+
+## 3.1095
+
+### Meaning
+
+you too will come under the sway of the arrows of love. If you feel the desire to have her for a wife, lift your right foot here at once and set out for victory.
+
+### Explanation
+
+Putting the right foot forward marks the auspicious beginning of the undertaking she proposes.
+
+## 3.1096
+
+### Meaning
+
+“Lord of the rakshasas, if this advice of mine pleases you, Ravana, act on it without hesitation.
+
+### Explanation
+
+She urges him to move as soon as he accepts her recommendation.
+
+## 3.1097
+
+### Meaning
+
+“Recognise your own strength, mighty king of the rakshasas, and make the faultlessly formed Sita your wife.
+
+### Explanation
+
+Shurpanakha appeals to the powers she had questioned in her rebuke.
+
+## 3.1098
+
+### Meaning
+
+“You have heard how Rama’s straight-flying arrows killed the night-roamers stationed at Janasthana. Consider Khara and Dushana dead. Today you must decide what is to be done.”
+
+### Explanation
+
+She ends her proposal by recalling the deaths of the commanders and the force they led.
+
+## 3.1099
+
+### Meaning
+
+Hearing Shurpanakha’s hair-raising words, Ravana dismissed his ministers, understood what was to be done and went out.
+
+### Explanation
+
+Ravana moves from public audience to private deliberation.
+
+## 3.1100
+
+### Meaning
+
+He turned the matter over in his mind, considered it carefully and weighed the relative strength of the disadvantages and the advantages.
+
+### Explanation
+
+The decision follows an examination of both sides of the proposed course.
+
+## 3.1101
+
+### Meaning
+
+“This is what I must do,” he decided. With his mind made up he went to the beautiful carriage house.
+
+### Explanation
+
+His actions will disclose the decision he has reached.
+
+## 3.1102
+
+### Meaning
+
+At the carriage house the lord of the rakshasas gave his driver a secret order. “Have the chariot harnessed.”
+
+### Explanation
+
+The journey begins without a new announcement to the court.
+
+## 3.1103
+
+### Meaning
+
+At the order the quick-moving charioteer harnessed the king’s favourite and finest chariot in an instant.
+
+### Explanation
+
+The vehicle is ready for a second journey to Maricha.
+
+## 3.1104
+
+### Meaning
+
+Ravana mounted the golden chariot, adorned with jewels and able to go at will, drawn by asses with the faces of pishachas and ornaments of gold.
+
+### Explanation
+
+The faces of the animals recall the ghoulish beings called pishachas.
+
+## 3.1105
+
+### Meaning
+
+In that chariot, sounding like thunder, the glorious ruler of the rakshasas, younger brother of the giver of wealth, went to the lord of streams and rivers.
+
+### Explanation
+
+The giver of wealth is Kubera and the destination is the ocean.
+
+## 3.1106
+
+### Meaning
+
+The ten-faced king had white fly whisks and a white parasol. His body gleamed like polished beryl and he wore ornaments of refined gold.
+
+### Explanation
+
+The colours of the king and his trappings prepare for the image of a cloud streaked with lightning.
+
+## 3.1107
+
+### Meaning
+
+Ten-necked and twenty-armed, splendidly equipped, the enemy of the gods and killer of great sages was like a king of mountains with ten peaks.
+
+### Explanation
+
+The peaks correspond to the ten heads rising above Ravana’s body.
+
+## 3.1108
+
+### Meaning
+
+Mounted in the chariot that went at will, the rakshasa king shone like a cloud in the sky ringed with lightning and attended by cranes.
+
+### Explanation
+
+The white parasol and whisks find their counterpart in the white birds.
+
+## 3.1109
+
+### Meaning
+
+The powerful king looked down on the mountainous seacoast strewn with thousands of trees bearing many kinds of flowers and fruit,
+
+### Explanation
+
+The flight gives an extended view of the coastal country.
+
+## 3.1110
+
+### Meaning
+
+adorned on every side with lotus pools of cool, wholesome water and spacious hermitage grounds with altars,
+
+### Explanation
+
+The presence of sacrificial altars distinguishes the broad clearings as hermitages.
+
+## 3.1111
+
+### Meaning
+
+lovely with groves of plantains and coconut palms, with sal, palmyra, tamala and trees in full flower.
+
+### Explanation
+
+The coastal groves include both fruit and timber trees.
+
+## 3.1112
+
+### Meaning
+
+Great sages who kept a very strict rule of diet graced it, with nagas, great eagle-like birds, Gandharvas and kinnaras in their thousands,
+
+### Explanation
+
+The inhabitants include ascetics and many orders of celestial beings.
+
+## 3.1113
+
+### Meaning
+
+with perfected beings and Charanas who had conquered desire, with Ajas, Vaikhanasas, Mashas, Valakhilyas and drinkers of the sun’s rays.
+
+### Explanation
+
+Several ascetic orders named here will appear in the story of the great banyan.
+
+## 3.1114
+
+### Meaning
+
+Thousands of Apsaras thronged the coast, heavenly in form, wearing celestial jewels and garlands and skilled in the arts of play and love.
+
+### Explanation
+
+Their pleasures share the landscape with the disciplines of the sages.
+
+## 3.1115
+
+### Meaning
+
+The glorious wives of the gods frequented it and companies of gods and Danavas who feed on nectar moved about there.
+
+### Explanation
+
+The description brings together groups often opposed in the accounts of heavenly battles.
+
+## 3.1116
+
+### Meaning
+
+Swans, curlews and diving birds thronged it and cranes made it ring. Its smooth expanse of beryl was rich with the radiance of the sea.
+
+### Explanation
+
+The shore takes on the colour and brilliance of the water beside it.
+
+## 3.1117
+
+### Meaning
+
+All around were vast pale flying cars hung with heavenly garlands and filled with the sound of instruments and singing.
+
+### Explanation
+
+The sky above the shore has its own company of travellers.
+
+## 3.1118
+
+### Meaning
+
+As he flew by, Kubera’s younger brother saw the cars of those who had won worlds by penance, and Gandharvas and Apsaras travelling wherever they wished.
+
+### Explanation
+
+The word *kāmagān*, ‘going at will’, is taken with the celestial travellers. The word for the vehicles themselves is neuter.
+
+## 3.1119
+
+### Meaning
+
+He looked down on pleasant groves of sandalwood trees in their thousands, rich in resin and sap at the roots, a delight to the sense of smell,
+
+### Explanation
+
+The account turns from the brilliance of the shore to the fragrance of its woods.
+
+## 3.1120
+
+### Meaning
+
+woods and gardens of the finest aloeswood, of choice takkola trees and sweet-smelling fruits,
+
+### Explanation
+
+The fragrant plants include the aromatic fruit called takkola.
+
+## 3.1121
+
+### Meaning
+
+tamala blossoms and pepper bushes and heaps of pearls drying on the shore,
+
+### Explanation
+
+The list moves from produce of the forest to the harvest of the sea.
+
+## 3.1122
+
+### Meaning
+
+rocks and fine masses of coral and peaks of gold and silver,
+
+### Explanation
+
+The colours of the minerals add to those of the pearls and coral.
+
+## 3.1123
+
+### Meaning
+
+wonderful clear springs that delighted the eye, and places rich in wealth and grain, thronged with the fairest of women,
+
+### Explanation
+
+The description of abundance continues into the cities on the coast.
+
+## 3.1124
+
+### Meaning
+
+cities crowded with elephants, horses and chariots. As he looked about him he saw that level country, lush everywhere, with breezes gentle to the touch,
+
+### Explanation
+
+The view widens again after the cities and their crowded streets.
+
+## 3.1125
+
+### Meaning
+
+there on the shore of the king of rivers, a place like heaven. There he saw a banyan like a cloud, surrounded by sages.
+
+### Explanation
+
+The great tree stands out even in this landscape of marvels.
+
+## 3.1126
+
+### Meaning
+
+Its branches stretched a hundred yojanas on every side. Once, carrying an elephant and an enormous tortoise,
+
+### Explanation
+
+The description of the tree opens into the account of Garuda’s meal.
+
+## 3.1127
+
+### Meaning
+
+mighty Garuda came to one of its branches to eat. Suddenly the best of birds, by his weight,
+
+### Explanation
+
+Garuda wants a perch on which to eat the two creatures he has caught.
+
+## 3.1128
+
+### Meaning
+
+broke that leafy branch, powerful Suparna that he was. On it were Vaikhanasas, Mashas, Valakhilyas, drinkers of rays,
+
+### Explanation
+
+Suparna is another name for Garuda. The weight of his landing puts the ascetics in danger.
+
+## 3.1129
+
+### Meaning
+
+Ajas and Dhumras, great sages gathered together. Out of pity for them Garuda caught up that hundred-yojana branch,
+
+### Explanation
+
+The list identifies the men whose lives are at risk as the branch breaks.
+
+## 3.1130
+
+### Meaning
+
+broken as it was, and swiftly took hold of both elephant and tortoise with one foot. Righteous Garuda ate the meat,
+
+### Explanation
+
+The syntax is compressed. The single foot is taken with the two animals, leaving Garuda free to save the branch.
+
+## 3.1131
+
+### Meaning
+
+struck down the country of the Nishadas with the branch and felt incomparable joy at having saved the great sages.
+
+### Explanation
+
+The account credits the best of birds with saving the sages and explicitly names the people whose land he struck.
+
+## 3.1132
+
+### Meaning
+
+His strength doubled by that joy, the wise bird made up his mind to fetch the nectar of immortality.
+
+### Explanation
+
+The episode at the tree leads into Garuda’s seizure of amrita.
+
+## 3.1133
+
+### Meaning
+
+Tearing through the iron nets and breaking into the splendid treasure house, he carried the guarded nectar away from mighty Indra’s palace.
+
+### Explanation
+
+The theft is the one Rama recalled in challenging Khara at 3.936.
+
+## 3.1134
+
+### Meaning
+
+It was that banyan, named Subhadra, frequented by companies of great seers and marked by Garuda’s deed, that Kubera’s younger brother saw.
+
+### Explanation
+
+The narrative returns to Ravana’s flight after identifying the tree by its history.
+
+## 3.1135
+
+### Meaning
+
+Going on to the far shore of the ocean, lord of rivers, he saw a secluded hermitage amid lovely, holy woodland.
+
+### Explanation
+
+The long survey of the coast ends at the dwelling Ravana has come to visit.
+
+## 3.1136
+
+### Meaning
+
+There he saw the rakshasa named Maricha wearing a black antelope skin, matted locks and bark clothing, observing strict restraint in his diet.
+
+### Explanation
+
+The rakshasa is living with the dress and discipline of a forest ascetic.
+
+## 3.1137
+
+### Meaning
+
+When King Ravana arrived, the rakshasa Maricha duly honoured him with everything he could desire, beyond what mortals enjoy.
+
+### Explanation
+
+The second reception recalls the extraordinary hospitality at 3.1008.
+
+## 3.1138
+
+### Meaning
+
+Maricha himself welcomed his guest with food and water, then spoke to him in well-considered words,
+
+### Explanation
+
+The host waits until he has served his guest before asking about his errand.
+
+## 3.1139
+
+### Meaning
+
+“King, lord of the rakshasas, is all well with you in Lanka? What business has brought you here again in such haste?”
+
+### Explanation
+
+The word ‘again’ connects the question to Ravana’s earlier journey to Maricha.
+
+## 3.1140
+
+### Meaning
+
+At Maricha’s question Ravana, a man of great power skilled in speech, answered,
+
+### Explanation
+
+The same introduction preceded Ravana’s answer on the first visit at 3.1011. His reply follows in the next sarga.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Aranya Kanda, sargas 1–21. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Aranya Kanda, sargas 1–35. The English translation follows the Devanagari text in this reader.

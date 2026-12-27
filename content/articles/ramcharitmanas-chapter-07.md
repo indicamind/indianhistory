@@ -22,7 +22,7 @@ Each **Meaning** provides a direct English translation of the Sanskrit invocatio
 
 ### Meaning
 
-Dark-blue as the peacock’s throat, adorned with the brilliant footmark of the great Brāhmaṇa (Bhṛgu), rich in splendor, clad in yellow robes, lotus-eyed, ever serene, holding arrow and bow in hand, accompanied by the monkey host and served by His younger brother—I praise ever-adorable Rāma, lord of Jānakī, best of the Raghus, mounted upon the Puṣpaka chariot. (1)
+Dark-blue as the peacock’s throat, foremost among the gods, bearing the shining mark of a Brahmin’s lotus foot, rich in splendor, clad in yellow robes, lotus-eyed, ever serene, holding arrow and bow in hand, accompanied by the monkey host and served by His younger brother—I unceasingly praise Rāma, worthy of worship, lord of Jānakī, best of the Raghus, mounted upon the Puṣpaka chariot. (1)
 
 I adore the lovely, tender lotus feet of the Lord of Kosala, worshipped by Brahmā and Maheśa, caressed by the lotus hands of Jānakī, companions to the bee of the contemplative devotee’s mind. (2)
 
@@ -68,7 +68,7 @@ Sent ahead by Rāma, Hanumān arrives at Nandigrāma disguised as a Brāhmaṇa 
 
 ### Meaning
 
-Beholding him, Hanumān rejoiced exceedingly; his body thrilled and his eyes rained tears. Experiencing manifold bliss at heart, he spoke words like nectar to the ears: “He in separation from whom you grieve day and night and ceaselessly recite the rows of His virtues—that ornament of Raghu’s race, giver of joy to the virtuous, savior of gods and sages, has arrived safely! Having conquered the enemy in battle while gods sing His fair renown, the Lord is coming together with Sītā and His younger brother!” Hearing those words, all sorrows vanished, as when a parched man receives nectar. “Who are you, dear one, and where have you come from, bringing me these supremely cherished words?” “I am the monkey Hanumān, son of the Wind; know my name, Treasure-house of Compassion, servant of Raghupati, friend of the afflicted.” Hearing this, Bharata rose respectfully and embraced him! As they met, love could not be contained in his heart; tears streamed from his eyes and his body thrilled: “Monkey, at your sight all sorrows have passed—today my beloved Rāma Himself has met me!” Again and again he asked of their welfare: “Listen, brother, what can I give you? Reflecting carefully, I see nothing in the world equal to this message! I cannot discharge my debt to you, dear one; now tell me the Lord’s exploits!” Then Hanumān bowed his head at his feet and recounted the entire chronicle of Raghupati’s virtues. “Tell me, monkey, does the merciful Master ever remember me as His servant?”
+Beholding him, Hanumān rejoiced exceedingly; his body thrilled and his eyes rained tears. Experiencing manifold bliss at heart, he spoke words like nectar to the ears: “He in separation from whom you grieve day and night and ceaselessly recite the rows of His virtues—that ornament of Raghu’s race, giver of joy to the virtuous, savior of gods and sages, has arrived safely! Having conquered the enemy in battle while gods sing His fair renown, the Lord is coming together with Sītā and His younger brother!” Hearing those words, all sorrows vanished, as when a parched man receives nectar. “Who are you, dear one, and where have you come from, bringing me these supremely cherished words?” “Listen, treasure of compassion. I am the Wind’s son, a monkey named Hanumān. I serve Rāma, friend of the afflicted.” Hearing this, Bharata rose respectfully and embraced him! As they met, love could not be contained in his heart; tears streamed from his eyes and his body thrilled: “Monkey, at your sight all sorrows have passed—today my beloved Rāma Himself has met me!” Again and again he asked of their welfare: “Listen, brother, what can I give you? Reflecting carefully, I see nothing in the world equal to this message! I cannot discharge my debt to you, dear one; now tell me the Lord’s exploits!” Then Hanumān bowed his head at his feet and recounted the entire chronicle of Raghupati’s virtues. “Tell me, monkey, does the merciful Master ever remember me as His servant?”
 
 ### Explanation
 
@@ -100,7 +100,7 @@ Hanumān assures Bharata of Rāma’s deep love and flies back to signal the fin
 
 ### Meaning
 
-Joyfully Bharata came to Kosalapura and told all the news to the Guru (Vasiṣṭha); then he sent word inside the palace: “Raghurāya is coming safely to the city!” Hearing this, all the mothers rose and ran out, and Bharata comforted them by declaring the Lord’s welfare. The citizens received the news, and men and women all rushed out in joy! Curds, *dūrvā* grass, yellow pigment (*gorocana*), fruits, flowers, and fresh *tulasī* leaves—the root of auspiciousness—filling golden platters, lovely women with elephant-like gait walked singing in waves! Each ran out just as they were, without even bringing children or elders along; one asked another: “Brother, have you seen compassionate Raghurāya?” Knowing the Lord’s arrival in Avadhapurī, it became a mine of all splendor; a pleasant threefold breeze blew, and the Sarayū’s waters ran crystal-clear.
+Joyfully Bharata came to Kosalapura and told all the news to the Guru (Vasiṣṭha); then he sent word inside the palace: “Raghurāya is coming safely to the city!” Hearing this, all the mothers rose and ran out, and Bharata comforted them by declaring the Lord’s welfare. The citizens received the news, and men and women all rushed out in joy! Curds, *dūrvā* grass, yellow pigment (*gorocana*), fruits, flowers, and fresh *tulasī* leaves—the root of auspiciousness—filling golden platters, lovely women with elephant-like gait walked singing in waves! Each ran out just as they were, without even bringing children or elders along; one asked another: “Brother, have you seen compassionate Raghurāya?” When Ayodhyā learned that the Lord was coming, the city became a treasury of splendour; a pleasant threefold breeze blew, and the Sarayū’s waters ran crystal-clear.
 
 ### Explanation
 
@@ -146,7 +146,7 @@ Puṣpaka lands outside Ayodhyā and returns to its original owner Kubera at Rā
 
 ### Meaning
 
-With Bharata came all the people, their bodies emaciated by separation from Śrī Raghubīra. Seeing Vāmadeva, Vasiṣṭha, and the chief sages, the Lord laid His bow and arrows upon the ground, ran and clasped the Guru’s lotus feet along with His younger brother, every hair thrilling with joy! Embracing them, the king of sages asked of their welfare: “Our welfare lies solely in your grace!” Meeting all the Brāhmaṇas, the champion of righteousness, Lord of Raghu’s line, bowed His head. Then Bharata clasped the Lord’s lotus feet—to which gods, sages, Śaṅkara, and Brahmā bow; falling to the earth, he would not rise though lifted, until the Ocean of Compassion raised him by force and clasped him to His breast! Upon His dark-blue frame hairs stood erect, and tears swelled in His fresh lotus eyes.
+With Bharata came all the people, their bodies emaciated by separation from Śrī Raghubīra. Seeing Vāmadeva, Vasiṣṭha, and the chief sages, the Lord laid His bow and arrows upon the ground, ran and clasped the Guru’s lotus feet along with His younger brother, every hair thrilling with joy! Embracing them, the king of sages asked how they fared. Rāma replied, “All is well with us through your grace alone.” Meeting all the Brāhmaṇas, the champion of righteousness, Lord of Raghu’s line, bowed His head. Then Bharata clasped the Lord’s lotus feet—to which gods, sages, Śaṅkara, and Brahmā bow; falling to the earth, he would not rise though lifted, until the Ocean of Compassion raised him by force and clasped him to His breast! Upon His dark-blue frame hairs stood erect, and tears swelled in His fresh lotus eyes.
 
 ### Explanation
 
@@ -156,7 +156,7 @@ Rāma first greets Vasiṣṭha, Vāmadeva, and the Brāhmaṇas, then forcibly 
 
 ### Meaning
 
-From His lotus eyes streamed tears, and upon His body formed lovely rows of thrilled hairs; with supreme love clasping His younger brother to His heart, the Lord of the three worlds met him! The beauty of the Lord meeting His younger brother cannot be conveyed by any simile of mine—it seemed as though Love (*prema*) and Beauty (*śṛṅgāra*) had taken bodily form and embraced, attaining supreme splendor! (1) Asking Bharata of his welfare, words came not quickly to the Treasure-house of Compassion; listen, Śivā, that bliss lies beyond speech and mind—he alone knows it who obtains it! “Now all is well, Lord of Kosala, since knowing your servant’s distress you have granted sight of yourself; as I was drowning in the ocean of separation, Treasure-house of Compassion, you caught me by the hand!” (2)
+From His lotus eyes streamed tears, and upon His body formed lovely rows of thrilled hairs; with supreme love clasping His younger brother to His heart, the Lord of the three worlds met him! The beauty of the Lord meeting His younger brother cannot be conveyed by any simile of mine—it seemed as though Love (*prema*) and Beauty (*śṛṅgāra*) had taken bodily form and embraced, attaining supreme splendor! (1) The merciful Lord asked how Bharata fared. It took Bharata a while to find his voice; listen, Śivā, that bliss lies beyond speech and mind—he alone knows it who obtains it! “Now all is well, Lord of Kosala, since knowing your servant’s distress you have granted sight of yourself; as I was drowning in the ocean of separation, Treasure-house of Compassion, you caught me by the hand!” (2)
 
 ### Explanation
 
@@ -250,7 +250,7 @@ Kausalyā adopts the allies as her own sons as the triumphal procession enters t
 
 ### Meaning
 
-Everyone decorated wondrous golden pitchers and set them at their doors; all hung festoons, banners, and flags for auspiciousness. All streets were sprinkled with perfumes, and auspicious floor-patterns (*cauk*) were traced with elephant-pearls; manifold auspicious preparations were arrayed, and many city drums sounded joyfully. Everywhere women offered wave-gifts (*nichāvara*), gave blessings, and filled their hearts with joy; holding diverse *āratī* lamps on golden platters, young women sang auspicious songs—performing *āratī* to the Remover of distress, the Sun to the lotus-grove of Raghu’s line! The city’s beauty, prosperity, and blessedness were described by the Vedas, Śeṣa, and Śāradā—yet even they stood spellbound at seeing this spectacle; Umā, how then could mortals describe its virtues?
+Everyone decorated wondrous golden pitchers and set them at their doors; all hung festoons, banners, and flags for auspiciousness. All streets were sprinkled with perfumes, and auspicious floor-patterns (*cauk*) were traced with elephant-pearls; manifold auspicious preparations were arrayed, and many city drums sounded joyfully. Everywhere women waved gifts in blessing and gave them away (*nichāvara*), gave blessings, and filled their hearts with joy; holding diverse *āratī* lamps on golden platters, young women sang auspicious songs—performing *āratī* to the Remover of distress, the Sun to the lotus-grove of Raghu’s line! The city’s beauty, prosperity, and blessedness were described by the Vedas, Śeṣa, and Śāradā—yet even they stood spellbound at seeing this spectacle; Umā, how then could mortals describe its virtues?
 
 ### Explanation
 
@@ -262,7 +262,7 @@ Ayodhyā celebrates Rāma’s entry with festive pitchers, pearl-inlaid *cauk* d
 
 The women were like night-lilies in the lake of Avadha, and separation from Raghupati like the hot sun; when that sun set, they blossomed forth at beholding the full moon Rāma! (9a)
 
-Diverse auspicious omens occurred and kettledrums sounded in the sky; having comforted all the men and women of the city, the Lord proceeded to the palace. (9b)
+Diverse auspicious omens occurred and kettledrums sounded in the sky; having taken all the men and women of the city under his protection, the Lord proceeded to the palace. (9b)
 
 ### Explanation
 
@@ -272,7 +272,7 @@ Tulsīdās uses the classic lily-and-moon trope (*kumudinī* opening at moonrise
 
 ### Meaning
 
-Knowing Kaikeyī felt ashamed, the Lord went first to her apartments, Bhavānī, consoled her, and gave her great joy; then Hari proceeded to His own palace. When the Ocean of Compassion entered the palace, all men and women of the city became happy. Guru Vasiṣṭha summoned the Brāhmaṇas: “Today all auspicious hours and lucky planetary conjunctions have met! All you Brāhmaṇas joyfully give command that Rāmacandra ascend the throne!” Hearing Sage Vasiṣṭha’s pleasing words, all the Brāhmaṇas were deeply delighted; many Brāhmaṇas spoke gentle words: “Delightful to the world is Rāma’s consecration! Now, best of sages, make no delay—let the Great King receive the royal *tilaka*!”
+Knowing Kaikeyī felt ashamed, the Lord went first to her apartments, Bhavānī, consoled her, and gave her great joy; then Hari proceeded to His own palace. When the Ocean of Compassion entered the palace, all men and women of the city became happy. Guru Vasiṣṭha summoned the Brāhmaṇas: “Today a good hour and a good day coincide. All you Brāhmaṇas joyfully give command that Rāmacandra ascend the throne!” Hearing Sage Vasiṣṭha’s pleasing words, all the Brāhmaṇas were deeply delighted; many Brāhmaṇas spoke gentle words: “Delightful to the world is Rāma’s consecration! Now, best of sages, make no delay—let the Great King receive the royal *tilaka*!”
 
 ### Explanation
 
@@ -294,7 +294,7 @@ Sumantra oversees the material preparations for the royal *abhiṣeka*.
 
 ### Meaning
 
-Avadhapurī was richly adorned, and the gods poured steady showers of blossoms. Summoning attendants, Rāma said: “First go bathe my friends!” Hearing His command, servants ran hither and thither and quickly bathed Sugrīva and the rest. Then the Treasure-house of Compassion called Bharata, and with His own hands Rāma untangled his matted locks! The Merciful Raghurāya, lover of devotees, bathed all three brothers—Bharata’s good fortune and the Lord’s tenderness a billion Śeṣas could not sing! Next Rāma untangled His own matted locks and, asking the Guru’s permission, bathed; having bathed, the Lord put on royal ornaments, at the sight of whose limbs a hundred Cupids felt ashamed!
+Avadhapurī was richly adorned, and the gods poured steady showers of blossoms. Summoning attendants, Rāma said: “First go bathe my friends!” Hearing His command, servants ran hither and thither and quickly bathed Sugrīva and the rest. Then the Treasure-house of Compassion called Bharata, and with His own hands Rāma untangled his matted locks! The Merciful Raghurāya, lover of devotees, bathed all three brothers—Bharata’s good fortune and the Lord’s tenderness a billion Śeṣas could not sing! Next Rāma untangled His own matted locks and, asking the Guru’s permission, bathed; having bathed, the Lord put on his ornaments. A hundred gods of love would blush at the sight of him.
 
 ### Explanation
 
@@ -318,7 +318,7 @@ Sītā takes her royal place beside Rāma as gods and sages gather overhead.
 
 ### Meaning
 
-Beholding the Lord, love welled in the sage’s mind; immediately he called for a celestial throne, radiant as the sun beyond description, and bowing His head to the Brāhmaṇas, Rāma sat upon it. Beholding Raghurāya together with Janaka’s daughter, the assembly of sages rejoiced exceedingly. Then the Brāhmaṇas chanted Vedic mantras, while in the sky gods and sages cried: “Victory! Victory!” First Sage Vasiṣṭha applied the royal *tilaka*, and then bade all the Brāhmaṇas do the same. Beholding their son, the mothers rejoiced and waved *āratī* again and again; manifold gifts were bestowed upon the Brāhmaṇas, turning all beggars into non-beggars! Seeing the Lord of the three worlds enthroned, the gods beat kettledrums.
+Beholding the Lord, love welled in the sage’s mind; immediately he called for a celestial throne, radiant as the sun beyond description, and bowing His head to the Brāhmaṇas, Rāma sat upon it. Beholding Raghurāya together with Janaka’s daughter, the assembly of sages rejoiced exceedingly. Then the Brāhmaṇas chanted Vedic mantras, while in the sky gods and sages cried: “Victory! Victory!” First Sage Vasiṣṭha applied the royal *tilaka*, and then bade all the Brāhmaṇas do the same. Beholding their son, the mothers rejoiced and waved *āratī* again and again. The Brahmins received gifts of every kind. All who came asking were given enough never to have to beg again. Seeing the Lord of the three worlds enthroned, the gods beat kettledrums.
 
 ### Explanation
 
@@ -352,7 +352,7 @@ After the gods depart, the four Vedas themselves arrive disguised as court paneg
 
 ### Meaning
 
-“Victory to You of both embodied (*saguṇa*) and attributeless (*nirguṇa*) form, matchless beauty, crest-jewel of kings! By arm-might You slew fierce, mighty, wicked night-roamers like Ten-necked Rāvaṇa; incarnating as a man, You shattered the earth’s burden and burned away dire sorrows! Victory to the protector of suppliants, compassionate Lord—together with Your Śakti (Sītā), we bow to You! (1) Under Your formidable Māyā, gods, demons, nāgas, humans, and all moving and unmoving creatures, Hari, wander endlessly along the path of worldly existence, day and night, caught by Time, Karma, and the three *guṇas*. Those upon whom You cast a glance of compassion, Lord, pass safely beyond the threefold afflictions! Skilled in cutting away the distress of worldly existence—protect us, Rāma, we bow to You! (2) Those who, intoxicated with pride of knowledge, honor not Your existence-destroying devotion, fall even after attaining realms hard for gods to reach—we see it with our eyes, Hari! Those who put trust in You, abandon all other hopes, and remain Your servants—repeating Your Name, they cross worldly existence without effort; Lord, we remember You! (3) Those feet whose dust is worshipped by Śiva and Brahmā, touching which the sage’s wife (Ahalyā) was saved, from whose nails issued the celestial river (Gaṅgā) worshipped by sages and purifier of the three worlds, marked with banner, thunderbolt, goad, and lotus—were they not pierced by thorns while roaming the forest? Both lotus feet of Mukunda, Rāma, Lord of Ramā, we worship eternally! (4) The beginningless tree of creation whose root is the Unmanifest, whose four barks are the Vedas and Āgamas, six trunks (*śāstras*/senses), twenty-five branches (*tattvas*), countless leaves and blossoms, and twofold fruits—bitter and sweet—supported by a single creeper (Māyā), sprouting and flowering ever fresh: we bow to You, the cosmic Tree of existence (*saṃsāra-viṭapa*)! (5) Let others meditate on the unborn, non-dual Brahman attainable through direct experience and beyond mind; we say and know, Lord, that we ever sing Your embodied (*saguṇa*) glories! Abode of compassion, Lord, mine of noble virtues, Sovereign, we ask this boon: casting off impurities of thought, word, and deed, may we remain devoted to Your feet!” (6)
+“Victory to You of both embodied (*saguṇa*) and attributeless (*nirguṇa*) form, matchless beauty, crest-jewel of kings! By the strength of Your arms You slew fierce, mighty, wicked night-roamers like Ten-necked Rāvaṇa; incarnating as a man, You shattered the earth’s burden and burned away dire sorrows! Victory to the protector of suppliants, compassionate Lord—together with Your Śakti (Sītā), we bow to You! (1) Under Your formidable Māyā, gods, demons, nāgas, humans, and all moving and unmoving creatures, Hari, wander endlessly along the path of worldly existence, day and night, caught by Time, Karma, and the three *guṇas*. Those upon whom You cast a glance of compassion, Lord, pass safely beyond the threefold afflictions! Skilled in cutting away the distress of worldly existence—protect us, Rāma, we bow to You! (2) Those who, intoxicated with pride of knowledge, disdain the devotion to You that frees one from rebirth, fall even after attaining realms hard for gods to reach—we see it with our eyes, Hari! Those who put trust in You, abandon all other hopes, and remain Your servants—repeating Your Name, they cross worldly existence without effort; Lord, we remember You! (3) Those feet whose dust is worshipped by Śiva and Brahmā, touching which the sage’s wife (Ahalyā) was saved, from whose nails issued the celestial river (Gaṅgā) worshipped by sages and purifier of the three worlds, marked with banner, thunderbolt, goad, and lotus—those feet bear the marks of thorns from wandering in the forest. Both lotus feet of Mukunda, Rāma, Lord of Ramā, we worship eternally! (4) The Vedas and Āgamas tell of a beginningless tree rooted in the unmanifest, with four layers of bark, six trunks, twenty-five branches, countless leaves and masses of flowers. Its fruits are of two kinds, bitter and sweet. A single creeper clings to it. We bow to You, the tree of the world, forever putting out fresh shoots and blossoms. (5) Let those who meditate on the unborn, nondual Brahman beyond the mind’s reach, known through direct experience, speak of it and know it. Lord, we sing forever of Your glory in manifest form. Abode of compassion, Lord, mine of noble virtues, Sovereign, we ask this boon: casting off impurities of thought, word, and deed, may we remain devoted to Your feet!” (6)
 
 ### Explanation
 
@@ -374,7 +374,7 @@ Fulfilling His promise from *Laṅkā-kāṇḍa* (`6.263`), Śiva arrives at th
 
 ### Meaning
 
-“Victory to Rāma, delighter of Ramā, destroyer of sorrow! Save this servant, terrified by the fever of worldly existence! Lord of Avadha, Lord of gods, Lord of Ramā, all-pervading Master—this suppliant begs, protect me, Lord! (1) Destroyer of Ten-heads and twenty arms, who removed the great, heavy malady of the earth! The hosts of night-roamers were like moths, burned by the fierce splendor of the fire of Your arrows! (2) Supremely lovely ornament of the earth-circle, bearing fine arrows, bow, and quiver! Against the dense night of pride, delusion, and great possessiveness, You are the sun with its array of radiant rays! (3) The hunter Lust (*manajāta*) has shot down deer-like people in the heart with arrows of base sensual enjoyment; slay that hunter, Lord, and protect the helpless, Hari—these wretches have lost their way in the forest of sense-objects! (4) Struck down by many diseases and separations—these are the fruits of disregarding Your feet! Those mortals fell into the unfathomable ocean of existence who did not love Your lotus feet! (5) Exceedingly wretched, foul, and ever sorrowful are they who lack love for Your lotus feet; whereas those whose support is Your story ever hold infinite saints dear! (6) Neither attachment, greed, pride, nor arrogance—to them prosperity and adversity are alike! Therefore sages become Your servants joyfully, ever abandoning reliance on mere yoga! (7) Practicing love and steadfast discipline, serving Your lotus feet with pure heart, holding honor and dishonor equal, all saints roam the earth in bliss! (8) Worshipped like a bee at the lotus of sages’ hearts, Raghubīra, supremely steadfast in war, unconquered! I chant Your Name and bow to You, Hari, sovereign remedy for the disease of existence, destroyer of pride! (9) Supreme abode of virtue, noble character, and grace, I bow ceaselessly to the consort of Śrī! Joy of Raghu’s line, cleave the dense cloud of dualities; Protector of the earth, look upon this humble servant!” (10)
+“Victory to Rāma, delighter of Ramā, destroyer of sorrow! Save this servant, terrified by the fever of worldly existence! Lord of Avadha, Lord of gods, Lord of Ramā, all-pervading Master—this suppliant begs, protect me, Lord! (1) Destroyer of Ten-heads and twenty arms, who removed the great, heavy malady of the earth! The hosts of night-roamers were like moths, burned by the fierce splendor of the fire of Your arrows! (2) Supremely lovely ornament of the earth-circle, bearing fine arrows, bow, and quiver! Against the dense night of pride, delusion, and great possessiveness, You are the sun with its array of radiant rays! (3) The hunter Lust (*manajāta*) has shot down deer-like people in the heart with arrows of base sensual enjoyment; slay that hunter, Lord, and protect the helpless, Hari—these wretches have lost their way in the forest of sense-objects! (4) Struck down by many diseases and separations—these are the fruits of disregarding Your feet! Those mortals fell into the unfathomable ocean of existence who did not love Your lotus feet! (5) Exceedingly wretched, foul, and ever sorrowful are they who lack love for Your lotus feet; those who rely on Your story always hold the saints dear, O Infinite One! (6) Neither attachment, greed, pride, nor arrogance—to them prosperity and adversity are alike! Therefore sages become Your servants joyfully, ever abandoning reliance on mere yoga! (7) Practicing love and steadfast discipline, serving Your lotus feet with pure heart, holding honor and dishonor equal, all saints roam the earth in bliss! (8) I worship You, Raghubīra, the bee at the lotus of the sages’ minds, steadfast in great battles, unborn! I chant Your Name and bow to You, Hari, sovereign remedy for the disease of existence, destroyer of pride! (9) Supreme abode of virtue, noble character, and grace, I bow ceaselessly to the consort of Śrī! Joy of Raghu’s line, cleave the dense cloud of dualities; Protector of the earth, look upon this humble servant!” (10)
 
 ### Explanation
 
@@ -396,7 +396,7 @@ Having sung Rāma’s virtues, Umā’s Lord joyfully returned to Kailāsa; then
 
 ### Meaning
 
-Listen, King of birds: this story is supremely purifying, consuming the threefold afflictions and worldly fear! By hearing the Great King’s auspicious coronation, mortals obtain detachment (*virati*) and discrimination (*viveka*). Those with worldly desires who hear or sing it gain happiness and wealth of many kinds; enjoying pleasures in this world hard even for gods to attain, at the end they depart to Raghupati’s abode! Liberated souls, ascetics, and worldly people who hear it gain devotion, salvation, and ever-new spiritual wealth. King of birds, I have narrated Rāma’s story as my mind prompted—remover of terror and grief, builder of firm detachment, discrimination, and devotion, and a fine boat across the river of delusion! Ever-new auspiciousness reigned in Kosalapurī, and all people lived joyfully; day by day grew new love in everyone for Rāma’s lotus feet, to which Śiva, sages, and Brahmā bow. Bards were dressed in varied robes, and Brāhmaṇas received gifts of many kinds.
+Listen, King of birds: this story is supremely purifying, consuming the threefold afflictions and worldly fear! By hearing the Great King’s auspicious coronation, mortals obtain detachment (*virati*) and discrimination (*viveka*). Those with worldly desires who hear or sing it gain happiness and wealth of many kinds; enjoying pleasures in this world hard even for gods to attain, at the end they depart to Raghupati’s abode! Liberated souls, ascetics, and worldly people who hear it gain devotion, salvation, and ever-new spiritual wealth. King of birds, I have narrated Rāma’s story as my mind prompted—remover of terror and grief, builder of firm detachment, discrimination, and devotion, and a fine boat across the river of delusion! Ever-new auspiciousness reigned in Kosalapurī, and all people lived joyfully; day by day grew new love in everyone for Rāma’s lotus feet, to which Śiva, sages, and Brahmā bow. Mendicants were dressed in varied robes, and Brāhmaṇas received gifts of many kinds.
 
 ### Explanation
 
@@ -480,7 +480,7 @@ Moved to tears, Rāma bestows His own necklace (*ura-māla*) upon Aṅgada and c
 
 ### Meaning
 
-Bharata, his younger brother (Śatrughna), and Sumitrā’s son went to escort them out, mindful of the devotees’ feelings. In Aṅgada’s heart was no small love; turning back again and again, he looked toward Rāma! Again and again he prostrated full-length, hoping in his mind: “Perhaps Rāma will tell me to stay!” Remembering Rāma’s gaze, speech, walk, and smiling welcome, he walked on brooding; reading the Lord’s wish, he uttered many humble prayers and went on, keeping His lotus feet in his heart. Respectfully escorting all the monkeys on their way, Bharata returned with his brothers. Then Sugrīva clasped Hanumān’s feet and entreated him in various ways: “After serving Raghupati’s feet for ten days, I shall see your feet again, godlike friend!” “You are a mass of merit, son of the Wind—go serve the Abode of Grace!” Saying this, all the monkeys departed swiftly, while Aṅgada said: “Listen, Hanumān!”
+Bharata, his younger brother (Śatrughna), and Sumitrā’s son went to escort them out, mindful of the devotees’ feelings. In Aṅgada’s heart was no small love; turning back again and again, he looked toward Rāma! Again and again he prostrated full-length, hoping in his mind: “Perhaps Rāma will tell me to stay!” Remembering Rāma’s gaze, speech, walk, and smiling welcome, he walked on brooding; reading the Lord’s wish, he uttered many humble prayers and went on, keeping His lotus feet in his heart. Respectfully escorting all the monkeys on their way, Bharata returned with his brothers. Then Hanumān clasped Sugrīva’s feet and pleaded with him in many ways. “Lord, let me serve at Rāma’s feet for ten days. Then I shall come back to your feet.” Sugrīva replied, “Son of the Wind, you are the very embodiment of merit. Go and serve the abode of grace.” Saying this, all the monkeys departed swiftly, while Aṅgada said: “Listen, Hanumān!”
 
 ### Explanation
 
@@ -492,7 +492,7 @@ Aṅgada lingers over every step back; Sugrīva graciously leaves Hanumān behin
 
 “Convey my full prostration to the Lord—I ask you with joined palms, remind Raghunāyaka of me again and again!” (19a)
 
-Saying this, Vāli’s son departed, and Hanumān returned; telling the Lord of his love, the Lord was deeply moved! (19b)
+Saying this, Vāli’s son departed, and Hanumān returned; when he told Rāma of Aṅgada’s love, the Lord was deeply moved. (19b)
 
 Harder than a thunderbolt and softer than a flower—tell me, King of birds, who can fathom the heart of Rāma? (19c)
 
@@ -504,7 +504,7 @@ Tulsīdās closes the farewells with a reflection on Rāma’s paradox: unyieldi
 
 ### Meaning
 
-Then the Merciful One summoned the Niṣāda chief (Guha) and gave him ornaments and robes as gracious gifts: “Go home, remember me, and follow *dharma* in thought, word, and deed! You are my friend, a brother equal to Bharata; keep visiting the city constantly!” Hearing these words, intense joy arose in him; he fell at His feet, eyes brimming with tears. Holding His lotus feet in his heart, he went home and told his household of the Lord’s disposition. Seeing Raghupati’s conduct, the citizens said again and again: “Blessed is the Heap of Bliss!” When Rāma ascended the throne, all three worlds grew joyful and all sorrows vanished; none bore enmity toward anyone—by Rāma’s majesty all inequality/discord melted away!
+Then the Merciful One summoned the Niṣāda chief (Guha) and gave him ornaments and robes as gracious gifts: “Go home, remember me, and follow *dharma* in thought, word, and deed! You are my friend, a brother equal to Bharata; keep visiting the city constantly!” Hearing these words, intense joy arose in him; he fell at His feet, eyes brimming with tears. Holding His lotus feet in his heart, he went home and told his household of the Lord’s disposition. Seeing Raghupati’s conduct, the citizens said again and again: “Blessed is the Heap of Bliss!” When Rāma ascended the throne, all three worlds grew joyful and all sorrows vanished; none bore enmity toward anyone—through Rāma’s power all inequality vanished.
 
 ### Explanation
 
@@ -524,7 +524,7 @@ Tulsīdās summarizes the social and spiritual foundation of *Rāma-rājya* as a
 
 ### Meaning
 
-Bodily (*daihika*), providential/natural (*daivika*), and material/elemental (*bhautika*) afflictions touched no one in Rāma’s reign! All people loved one another and walked devoted to their own *dharma* and Vedic *nīti*. Dharma with all four feet stood full throughout the world; not even in dreams did sin exist! Men and women alike were devoted to Rāma-bhakti, all fit heirs to the supreme state. There was no premature death and no pain whatsoever; all had handsome and disease-free bodies. None was poor, sorrowful, or wretched; none was ignorant or lacking auspicious marks. All were free from hypocrisy, devoted to righteousness and pure; men and women alike were wise and virtuous. All were appreciators of merit, learned and wise; all were grateful, with no deceitful cunning.
+In Rāma’s reign no one suffered afflictions arising from the body, divine forces or other beings. All people loved one another and walked devoted to their own *dharma* and Vedic *nīti*. Dharma with all four feet stood full throughout the world; not even in dreams did sin exist! Men and women alike were devoted to Rāma-bhakti, all fit heirs to the supreme state. There was no premature death and no pain whatsoever; all had handsome and disease-free bodies. None was poor, sorrowful, or wretched; none was ignorant or lacking auspicious marks. All were free from hypocrisy, devoted to righteousness and pure; men and women alike were wise and virtuous. All were appreciators of merit, learned and wise; all were grateful, with no deceitful cunning.
 
 ### Explanation
 
@@ -554,17 +554,17 @@ Kāka Bhuśuṇḍi notes that earthly kingship is tiny compared to Rāma’s co
 
 ### Meaning
 
-“Rod (*daṇḍa*)” belonged only to ascetics (their staff), and “division (*bheda*)” only to the company of dancers (musical rhythm); “Conquer!” was heard only of conquering the mind—such was the reign of Rāmacandra! (22)
+In Rāmacandra’s reign, the rod was seen only in the hands of ascetics, distinctions only among the figures of a dance. The only cry of conquest was “Conquer your mind!” (22)
 
 ### Explanation
 
-A classic punning *dohā* (*śleṣa*): political coercion (*daṇḍa*), political schism (*bheda*), and military conquest (*jīta*) exist only as punned terms in asceticism, music, and self-mastery.
+*Daṇḍa* can mean punishment or an ascetic’s staff, and *bheda* can mean sowing dissension or distinguishing one dance figure from another. Under Rāma, the only conquest left is mastery of one’s own mind.
 
 ## 7.51
 
 ### Meaning
 
-Forest trees always bloomed and bore fruit; elephant and lion dwelt side by side! Birds and beasts forgot innate enmity, and all increased mutual affection! Varied flocks of birds and deer warbled and grazed fearlessly in the woods, rejoicing. Cool, fragrant breezes blew softly, and bees hummed carrying nectar. Creepers and trees dripped honey for the asking, and cows yielded abundant milk at will! The earth stayed ever rich with crops; in the Tretā age appeared the conduct of the Kṛta (Satya) age! Diverse jewel-mines manifested in the mountains, recognizing the Soul of the universe as king! All rivers flowed with fine water—cool, pure, sweet, and delightful; the oceans stayed within their bounds and cast pearls upon the shores for people to gather; every pond teemed with lotuses, and all ten quarters shone serene!
+Forest trees always bloomed and bore fruit; elephant and lion dwelt side by side! Birds and beasts forgot innate enmity, and all increased mutual affection! Birds sang. Herds of every kind grazed fearlessly in the forest, taking their delight there. Cool, fragrant breezes blew softly, and bees hummed carrying nectar. Creepers and trees dripped honey for the asking, and cows yielded abundant milk at will! The earth stayed ever rich with crops; in the Tretā age appeared the conduct of the Kṛta (Satya) age! Diverse jewel-mines manifested in the mountains, recognizing the Soul of the universe as king! All rivers flowed with fine water—cool, pure, sweet, and delightful; the oceans stayed within their bounds and cast jewels upon the shores for people to gather; every pond teemed with lotuses, and all ten quarters shone serene!
 
 ### Explanation
 
@@ -584,7 +584,7 @@ Even celestial luminaries and weather serve human welfare harmoniously.
 
 ### Meaning
 
-The Lord performed tens of millions of horse-sacrifices (*aśvamedha*) and bestowed manifold gifts upon Brāhmaṇas—upholder of the Vedic path, champion of righteousness, beyond the *guṇas*, yet equal to Indra in royal enjoyment. Sītā remained ever compliant to her husband—mine of beauty, virtuous, and humble; knowing the Ocean of Compassion’s majesty, she served His lotus feet with whole mind. Although numerous trained attendants, male and female, stood ever ready in the palace, she performed household service with her own hands and followed Rāmacandra’s wishes; whatever pleased the Ocean of Compassion, that Śrī did, knowing every art of service. Within the palace she served Kausalyā and all her mothers-in-law without pride or arrogance—she who is Umā and Ramā, worshipped by Brahmā and the gods, Mother of the universe, ever blameless!
+The Lord performed tens of millions of horse-sacrifices (*aśvamedha*) and bestowed manifold gifts upon Brāhmaṇas—upholder of the Vedic path, champion of righteousness, beyond the *guṇas*, yet equal to Indra in royal enjoyment. Sītā remained ever compliant to her husband—mine of beauty, virtuous, and humble; knowing the Ocean of Compassion’s majesty, she served His lotus feet with whole mind. Although numerous trained attendants, male and female, stood ever ready in the palace, she performed household service with her own hands and followed Rāmacandra’s wishes; whatever pleased the Ocean of Compassion, that Śrī did, knowing every art of service. Within the palace she served Kausalyā and all her mothers-in-law without pride or arrogance—Umā, she is Ramā, worshipped by Brahmā and the gods, Mother of the universe, ever blameless!
 
 ### Explanation
 
@@ -604,7 +604,7 @@ This *dohā* emphasizes Sītā’s total devotion to Rāma despite being Śrī h
 
 ### Meaning
 
-All the brothers served Him affectionately with exceedingly intense love for Rāma’s feet; they kept gazing at the Lord’s lotus face, waiting lest the Merciful One say something to them! Rāma loved His brothers and taught them *nīti* in many ways. The city people lived joyfully, enjoying pleasures hard even for gods to obtain; day and night they prayed to Providence asking solely for love of Śrī Raghubīra’s feet. Lovely Sītā gave birth to two sons, Lava and Kuśa, sung in Vedas and Purāṇas—both victorious, modest, temples of virtue, like exceedingly handsome reflections of Hari! Each of the brothers also had two sons, abundant in beauty, virtue, and noble character.
+All the brothers served Him affectionately with exceedingly intense love for Rāma’s feet; they kept gazing at the Lord’s lotus face, hoping the merciful Lord might speak to them! Rāma loved His brothers and taught them *nīti* in many ways. The city people lived joyfully, enjoying pleasures hard even for gods to obtain; day and night they prayed to Providence asking solely for love of Śrī Raghubīra’s feet. Lovely Sītā gave birth to two sons, Lava and Kuśa, sung in Vedas and Purāṇas—both victorious, modest, temples of virtue, like exceedingly handsome reflections of Hari! Each of the brothers also had two sons, abundant in beauty, virtue, and noble character.
 
 ### Explanation
 
@@ -614,7 +614,7 @@ Fraternal harmony continues in peace; Tulsīdās briefly notes the births of Lav
 
 ### Meaning
 
-Beyond knowledge, speech, and senses, unborn, beyond Māyā, mind, and *guṇas*—that very dense Being-Consciousness-Bliss (*Saccidānanda-ghana*) enacts magnanimous human deeds! (25)
+Beyond knowledge, speech, and senses, unborn, beyond Māyā, mind, and *guṇas*—that very embodiment of being, consciousness and bliss (*Saccidānanda-ghana*) enacts magnanimous human deeds! (25)
 
 ### Explanation
 
@@ -634,7 +634,7 @@ Daily royal routine blends Vedic study, shared family meals, and Hanuman’s dev
 
 ### Meaning
 
-The happiness, prosperity, and society of Avadhapurī’s residents—even a thousand Śeṣas could not describe where King Rāma reigns! (26)
+Even a thousand Śeṣas could never describe the abundance of joy and wealth enjoyed by the people of Ayodhyā, where Rāma reigns as king. (26)
 
 ### Explanation
 
@@ -644,7 +644,7 @@ Tulsīdās turns from daily routine to an architectural tour of Ayodhyā’s gol
 
 ### Meaning
 
-Nārada, Sanaka, and all the great sages came daily to Avadha for sight (*darśana*) of the Lord of Kosala—and seeing the city, forgot their ascetic detachment! Upper chambers were wrought of gold and gems, with lovely colorful inlaid floors; around the city ran a supremely handsome wall topped with battlements of varied colors, looking as though the host of nine planets had marched up in battle array to besiege Amarāvatī! Floors were laid in multi-colored crystal mosaic, seeing which the minds of great sages danced with joy; whitewashed mansions soared kissing the sky, their finials seeming to put sun and moon’s luster to shame; jewel-inlaid lattice windows gleamed, and in every house shone jewel-lamps!
+Nārada, Sanaka, and all the great sages came daily to Avadha for sight (*darśana*) of the Lord of Kosala—and seeing the city, forgot their ascetic detachment! Upper chambers were wrought of gold and gems, with lovely colorful inlaid floors; around the city ran a supremely handsome wall topped with battlements of varied colors, looking as though the host of nine planets had marched up in battle array to besiege Amarāvatī! Floors were laid with coloured glass set into plaster, seeing which the minds of great sages danced with joy; whitewashed mansions soared kissing the sky, their finials seeming to put sun and moon’s luster to shame; jewel-inlaid lattice windows gleamed, and in every house shone jewel-lamps!
 
 ### Explanation
 
@@ -654,7 +654,7 @@ Ayodhyā’s architecture dazzles even detached sages like Nārada and the Kumā
 
 ### Meaning
 
-Jewel-lamps gleamed and mansions glittered with thresholds fashioned of coral; jeweled pillars and walls seemed built by Brahmā himself, inlaid with gold, gems, and emeralds! Lovely, charming inner courts of the temples were paved with handsome crystal, and upon every single doorway stood golden leaf-doors studded with countless diamonds!
+Jewel-lamps gleamed and mansions glittered with thresholds fashioned of coral; jeweled pillars and walls seemed built by Brahmā himself, inlaid with gold, gems, and emeralds! The spacious, beautiful houses had lovely courtyards paved with crystal, and upon every single doorway stood golden leaf-doors studded with countless diamonds!
 
 ### Explanation
 
@@ -704,7 +704,7 @@ The description shifts to the orderly riverbank along the Sarayū.
 
 ### Meaning
 
-Far apart stood a handsome separate *ghāṭ* where herds of horses and elephants drank water; there were many supremely charming women’s bathing *ghāṭs* (*panighaṭa*) where men did not bathe; the royal *ghāṭ* (*rājaghāṭa*) was fair and excellent in every way, where men of all four *varṇas* bathed! Along the banks stood temples of the gods surrounded on all four sides by lovely groves; here and there along the riverbank dwelt detached sages and renunciates devoted to knowledge; along the banks sages had planted countless clusters of lovely *tulasī* shrubs. The beauty of the city defies description, and outside the town too was supreme loveliness—merely beholding the city, all sins fled away, with its woods, groves, stepwells, and ponds!
+Far apart stood a handsome separate *ghāṭ* where herds of horses and elephants drank water; there were many supremely charming places to draw water (*panighaṭa*) where men did not bathe; the royal *ghāṭ* (*rājaghāṭa*) was fair and excellent in every way, where men of all four *varṇas* bathed! Along the banks stood temples of the gods surrounded on all four sides by lovely groves; here and there along the riverbank dwelt detached sages and renunciates devoted to knowledge; along the banks sages had planted countless clusters of lovely *tulasī* shrubs. The beauty of the city defies description, and outside the town too was supreme loveliness—merely beholding the city, all sins fled away, with its woods, groves, stepwells, and ponds!
 
 ### Explanation
 
@@ -754,7 +754,7 @@ Civic life itself becomes collective *kīrtana*.
 
 ### Meaning
 
-Ever since the exceedingly mighty Sun of Rāma’s majesty rose, King of birds, filling all three worlds with radiance—to many it brought joy, and to many hearts sorrow! Who felt sorrow, I will tell in detail: first, the night of ignorance (*avidyā*) perished! Owls of sin hid themselves here and there; night-lilies of lust and anger shrank shut; varied karmas, *guṇas*, Time, and innate nature—these *cakora*-birds never found comfort! Envy, pride, delusion, and arrogance—thieves whose craft worked in no quarter! Meanwhile, the ponds of *dharma* and lotuses of knowledge and wisdom bloomed in manifold ways; happiness, contentment, detachment, and discrimination—these countless *cakrā* (*koka*) birds were freed from grief!
+Ever since the exceedingly mighty Sun of Rāma’s majesty rose, King of birds, filling all three worlds with radiance—to many it brought joy, and to many hearts sorrow! Who felt sorrow, I will tell in detail: first, the night of ignorance (*avidyā*) perished! Owls of sin hid themselves here and there; night-lilies of lust and anger shrank shut; varied karmas, *guṇas*, Time, and innate nature—these *cakora*-birds never found comfort! Envy, pride, delusion, and arrogance—thieves whose craft worked in no quarter! Meanwhile, in the lake of *dharma* the lotuses of knowledge and realisation bloomed in manifold ways; happiness, contentment, detachment, and discrimination—these countless ruddy shelducks (*koka*) were freed from grief!
 
 ### Explanation
 
@@ -774,7 +774,7 @@ The sunrise allegory applies inwardly to every devotee’s heart as well as outw
 
 ### Meaning
 
-Once, Rāma went with His brothers and His supremely beloved Hanumān to view a lovely pleasure-grove, where all trees bloomed with fresh shoots. Knowing the moment, Sanaka and his three brothers arrived—masses of radiance, adorned with noble virtues and character, ever absorbed in the bliss of Brahman, eternal youths in appearance, like the four Vedas taking bodily form, equable sages free from any sense of distinction! Sky-clad (*digambara*), their sole passion was this: wherever Raghupati’s story was told, they went to listen! There too, Bhavānī, stayed Sanakādika where wise Agastya the jar-born sage dwelt, who narrated Rāma’s story at length—the source of spiritual knowledge, like kindling-sticks (*araṇi*) producing fire!
+Once, Rāma went with His brothers and His supremely beloved Hanumān to view a lovely pleasure-grove, where all trees bloomed with fresh shoots. Knowing the moment, Sanaka and his three brothers arrived—masses of radiance, adorned with noble virtues and character, ever absorbed in the bliss of Brahman, ancient in years though they looked like children, like the four Vedas taking bodily form, equable sages free from any sense of distinction! Sky-clad (*digambara*), their sole passion was this: wherever Raghupati’s story was told, they went to listen! Bhavānī, Sanaka and his brothers had been staying with the wise jar-born sage Agastya. He told Rāma’s story at length—the source of spiritual knowledge, like kindling-sticks (*araṇi*) producing fire!
 
 ### Explanation
 
@@ -834,7 +834,7 @@ Like Śiva, the Kumāras ask specifically for enduring *prema-bhakti*.
 
 ### Meaning
 
-“Grant, Raghupati, supremely purifying devotion that destroys the threefold afflictions and the fever of worldly existence! Wish-cow and wish-tree to suppliants’ desires—be pleased, Lord, and grant this boon! Agastya to the ocean of existence, Raghunāyaka, easy to serve, bestower of all bliss! Rend the terrible sorrows born of the mind; Friend of the afflicted, spread equanimity! Dispeller of craving, fear, envy, and the rest, expander of humility, discrimination, and detachment! Jewel upon the crowns of kings, ornament of earth, grant devotion—the boat across the river of rebirth! Swan ever sporting in the Mānasa lake of sages’ hearts, whose lotus feet are worshipped by Brahmā and Śaṅkara! Banner of Raghu’s line, protector of the bridge of Scripture, devourer of Time, Karma, innate nature, and *guṇas*! Savior, deliverer, remover of all faults—Lord of Tulsīdās, ornament of the three worlds!”
+“Grant, Raghupati, supremely purifying devotion that destroys the threefold afflictions and the fever of worldly existence! Wish-cow and wish-tree to suppliants’ desires—be pleased, Lord, and grant this boon! Agastya to the ocean of existence, Raghunāyaka, easily reached through service, bestower of all bliss! Rend the terrible sorrows born of the mind; Friend of the afflicted, spread equanimity! Dispeller of craving, fear, envy, and the rest, expander of humility, discrimination, and detachment! Jewel among kings, ornament of the mind and of the earth, grant devotion—the boat across the river of rebirth! Swan ever sporting in the Mānasa lake of sages’ hearts, whose lotus feet are worshipped by Brahmā and Śaṅkara! Banner of Raghu’s line, protector of the bridge of Scripture, devourer of Time, Karma, innate nature, and *guṇas*! Savior, deliverer, remover of all faults—Lord of Tulsīdās, ornament of the three worlds!”
 
 ### Explanation
 
@@ -914,17 +914,17 @@ Equanimity under praise or censure completes the profile of the saint.
 
 ### Meaning
 
-“Now listen to the nature of the wicked (*asanta*)—never keep their company even by mistake! Their company is always painful, just as a stray cow (*harahāī*) ruins a fine herd of cows! In the hearts of wicked men burns intense envy—they always scorch at seeing others’ prosperity! Wherever they hear slander of others, they rejoice as though they had found treasure lying in the road! Devoted to lust, anger, pride, and greed; merciless, deceitful, crooked, mines of filth! Causelessly hostile toward everyone—returning harm even to him who does them good! False in taking, false in giving, false in eating, false even in chewing parched grain! They speak sweet words like a peacock, while eating great poison with an exceedingly hard heart!”
+“Now listen to the nature of the wicked (*asanta*)—never keep their company even by mistake! Their company is always painful, just as a stray cow (*harahāī*) ruins a fine herd of cows! In the hearts of wicked men burns intense envy—they always scorch at seeing others’ prosperity! Wherever they hear slander of others, they rejoice as though they had found treasure lying in the road! Devoted to lust, anger, pride, and greed; merciless, deceitful, crooked, mines of filth! Causelessly hostile toward everyone—returning harm even to him who does them good! False in taking, false in giving, false in eating, false even in chewing parched grain! Their words are as sweet as the peacock’s call, yet their hearts are as hard as the bird’s when it eats a snake.”
 
 ### Explanation
 
-Rāma warns against *kusaṅga* using vivid folk similes—a stray unruly cow corrupting a herd, and a peacock’s sweet call paired with snake-eating cruelty.
+Rāma compares bad company to a stray cow that leads the herd astray. The last line reads *khāi mahā*. The object of “eats” is unclear. “Snake” assumes a reading like *ahi* in the comparison with the peacock.
 
 ## 7.87
 
 ### Meaning
 
-“Hostile to others, lusting after others’ wives, coveting others’ wealth, and delighting in others’ slander—such wretched, sinful men are demons in human bodies!” (39)
+“Hostile to others, lusting after others’ wives, coveting others’ wealth, and delighting in others’ slander—such wretched, sinful men are man-eaters in human form!” (39)
 
 ### Explanation
 
@@ -964,7 +964,7 @@ Rāma condenses all Vedic and Purāṇic ethics into a single golden rule—*par
 
 ### Meaning
 
-“Listen, dear one: countless virtues and faults have been fashioned by Māyā; true virtue lies in seeing neither (getting entangled in dualities), while seeing them as independent realities is lack of discrimination!” (41)
+“Listen, dear one. Māyā produces countless virtues and faults. Virtue consists in seeing neither. To see them is to lack discernment.” (41)
 
 ### Explanation
 
@@ -974,7 +974,7 @@ Rāma closes the ethical teaching on a higher Advaitic note: transcending dualis
 
 ### Meaning
 
-Hearing the words from His blessed mouth, all the brothers rejoiced, love unable to fit within their hearts! Again and again they offered humble homage, while boundless joy filled Hanumān’s heart. Then Raghupati returned to His palace, performing ever-new deeds day by day in this manner. Again and again the sage Nārada came and sang Rāma’s sacred exploits; daily beholding ever-new sports, the sage returned to Brahmaloka and told the whole story there. Hearing it, Brahmā felt supreme delight: “Dear son, sing His virtues again and again!” Even Sanaka and his brothers praised Nārada—and though those sages were absorbed in Brahman, on hearing the song of Rāma’s virtues they forgot *samādhi* and listened respectfully, being supremely qualified!
+Hearing the words from His blessed mouth, all the brothers rejoiced, love unable to fit within their hearts! Again and again they offered humble homage, while boundless joy filled Hanumān’s heart. Then Raghupati returned to His palace, performing ever-new deeds day by day in this manner. Again and again the sage Nārada came and sang Rāma’s sacred exploits; each day the sage saw Rāma’s feet anew, then went to Brahmā’s world and told the whole story there. Hearing it, Brahmā felt supreme delight: “Dear son, sing His virtues again and again!” Even Sanaka and his brothers praised Nārada—and though those sages were absorbed in Brahman, on hearing the song of Rāma’s virtues they forgot *samādhi* and listened respectfully, being supremely qualified!
 
 ### Explanation
 
@@ -1004,7 +1004,7 @@ In a remarkable civic address (*prajā-upadeśa*), Rāma invites citizens to che
 
 ### Meaning
 
-“—suffers sorrow in the world beyond, beating his head in remorse and falsely blaming Time, Karma, and God!” (43)
+“—suffers sorrow in the world beyond, beating his head again and again in remorse and falsely blaming Time, Karma, and God!” (43)
 
 ### Explanation
 
@@ -1014,7 +1014,7 @@ Rāma warns against squandering human life and then blaming destiny or God for t
 
 ### Meaning
 
-“The fruit of this body is not sensual enjoyment, brothers! Even heaven is brief and painful in the end! Those fools who obtain a human body yet give their minds to sense-pleasures exchange nectar for poison! No one ever calls him wise who throws away the philosopher’s stone (*pārasamaṇi*) and grabs a red *guñjā* berry! Through four kinds of birth and eighty-four hundred thousand species this imperishable soul (*jīva*) wanders—spinning round constantly, driven by Māyā, hemmed in by Time, Karma, innate nature, and *guṇas*! Once in a while, out of compassion, God—the causelessly loving friend—gives it a human body! This human body is a boat across the ocean of existence, my grace the favorable wind, and the true guru the helmsman of that sturdy ship—thus one obtains rare equipment made easy to hand!”
+“The fruit of this body is not sensual enjoyment, brothers! Even heaven is brief and painful in the end! Those fools who obtain a human body yet give their minds to sense-pleasures exchange nectar for poison! No one ever calls him wise who throws away the philosopher’s stone (*pārasamaṇi*) and grabs a red *guñjā* berry! Through four kinds of birth and 8,400,000 forms of life this imperishable soul (*jīva*) wanders—spinning round constantly, driven by Māyā, hemmed in by Time, Karma, innate nature, and *guṇas*! Once in a while, out of compassion, God—the causelessly loving friend—gives it a human body! This human body is a boat across the ocean of existence, my grace the favorable wind, and the true guru the helmsman of that sturdy ship—thus one obtains rare equipment made easy to hand!”
 
 ### Explanation
 
@@ -1034,7 +1034,7 @@ Failing to use human birth for liberation is termed spiritual suicide (*ātmahan
 
 ### Meaning
 
-“If you desire happiness both hereafter and here, listen to my words and hold them firmly in your heart: easy and delightful is this path, brothers—devotion to me (*bhakti*), sung by Purāṇas and Vedas! The path of knowledge (*jñāna*) is inaccessible and full of countless obstacles; its discipline is hard and offers no steady support for the mind. Only someone achieves it after much suffering—and even he, if devoid of devotion, is not dear to me! Devotion is independent and the mine of all bliss, yet without the company of saints (*satsaṅga*) creatures cannot obtain it. Without a store of merit saints are not met, and saintly company is the end of *saṃsāra*. There is no single merit in the world equal to worshipping Brāhmaṇas’ feet in thought, word, and deed; sages and gods are favorable toward him who serves the twice-born without guile!”
+“If you desire happiness both hereafter and here, listen to my words and hold them firmly in your heart: easy and delightful is this path, brothers—devotion to me (*bhakti*), sung by Purāṇas and Vedas! The path of knowledge (*jñāna*) is inaccessible and full of countless obstacles; its discipline is hard and offers no steady support for the mind. Only a rare person achieves it after much hardship—and even he, if devoid of devotion, is not dear to me! Devotion is independent and the mine of all bliss, yet without the company of saints (*satsaṅga*) creatures cannot obtain it. Without a store of merit saints are not met, and saintly company is the end of *saṃsāra*. There is no single merit in the world equal to worshipping Brāhmaṇas’ feet in thought, word, and deed; sages and gods are favorable toward him who serves the twice-born without guile!”
 
 ### Explanation
 
@@ -1054,7 +1054,7 @@ Rāma repeats the *Rāmacaritamānasa*’s signature doctrinal harmony: devotion
 
 ### Meaning
 
-“Tell me, what hardship is there in the path of devotion? Neither yoga, nor sacrifice, nor *japa*, austerity, or fasting! Only a straightforward nature, no crookedness of mind, and constant contentment with whatever is gained! If one calls oneself my servant yet depends on hopes from humans, tell me—what trust is that? Why spin out the tale? Brothers, I am won over by such conduct: no enmity, no quarrel, no worldly craving, no fear—for such a devotee all quarters are ever filled with joy! Undertaking no self-willed schemes, homeless (unattached), prideless, sinless, free from anger, capable, and wise! Ever loving the company of the virtuous, regarding sense-objects, heaven, and even liberation as straw! Steadfast on the side of devotion, yet without stubbornness or stupidity, sweeping all wicked arguments far away!”
+“Tell me, what hardship is there in the path of devotion? Neither yoga, nor sacrifice, nor *japa*, austerity, or fasting! Only a straightforward nature, no crookedness of mind, and constant contentment with whatever is gained! If people call themselves my servants yet pin their hopes on others, tell me—what trust is that? Why spin out the tale? Brothers, I am won over by such conduct: no enmity, no quarrel, no worldly craving, no fear—for such a devotee all quarters are ever filled with joy! Undertaking no self-willed schemes, homeless (unattached), prideless, sinless, free from anger, capable, and wise! Ever loving the company of the virtuous, regarding sense-objects, heaven, and even liberation as straw! Resolute in devotion and free of guile, sweeping all wicked arguments far away!”
 
 ### Explanation
 
@@ -1074,7 +1074,7 @@ Rāma concludes His sermon to Ayodhyā’s citizens with the experiential reward
 
 ### Meaning
 
-Hearing Rāma’s nectar-like words, all clasped the feet of the Abode of Grace: “You are our mother, father, guru, and brother, Treasure-house of Compassion, dearer than life! Body, wealth, and home, Rāma, you are our true well-wisher, in every way remover of suppliants’ distress! None other than you gives such instruction; even mother and father are absorbed in self-interest! In the world there are two causeless benefactors—yourself and your servant, O Enemy of demons! All friends in the world are self-interested; never, Lord, even in a dream do they seek spiritual truth!” Hearing everyone’s words steeped in the nectar of love, Raghunātha rejoiced at heart; receiving permission, they returned to their respective homes, recounting the Lord’s charming discourse.
+Hearing Rāma’s nectar-like words, all clasped the feet of the Abode of Grace: “You are our mother, father, guru, and brother, Treasure-house of Compassion, dearer than life! Rāma, you are our very life, our wealth and our home. You seek our good in every way and relieve the pain of those who turn to you. None other than you gives such instruction; even mother and father are absorbed in self-interest! In the world there are two causeless benefactors—yourself and your servant, O Enemy of demons! All friends in the world are self-interested; even in a dream, Lord, they never act selflessly!” Hearing everyone’s words steeped in the nectar of love, Raghunātha rejoiced at heart; receiving permission, they returned to their respective homes, recounting the Lord’s charming discourse.
 
 ### Explanation
 
@@ -1084,7 +1084,7 @@ Ayodhyā’s citizens affirm Rāma and His saints as the only truly selfless fri
 
 ### Meaning
 
-Umā, blessed and fulfilled are the women and men living in Avadha, where Brahman, dense Being-Consciousness-Bliss, Raghunāyaka Himself is king! (47)
+Umā, blessed and fulfilled are the women and men living in Avadha, where Brahman, the embodiment of being, consciousness and bliss, Raghunāyaka Himself is king! (47)
 
 ### Explanation
 
@@ -1134,7 +1134,7 @@ Like Śiva and the Kumāras, the family guru asks only for enduring *bhakti* acr
 
 ### Meaning
 
-Speaking thus, Sage Vasiṣṭha went home, greatly pleasing the Ocean of Compassion’s heart. Taking Hanumān, Bharata, and his brothers along—the giver of joy to servants—the Merciful One then went outside the city and sent for elephants, chariots, and horses; looking graciously upon all, He praised them and bestowed suitable gifts upon whoever desired them. To dispel everyone’s fatigue, the Lord—feigning weariness—went to a cool mango grove; spreading out his own garment, Bharata seated Him, and all the brothers served Him. Then the Wind’s son fanned Him, body thrilled and eyes brimming with tears! None is as fortunate as Hanumān, none such a lover of Rāma’s feet—whose love and service, Girijā, the Lord Himself sang again and again with His own mouth!
+Speaking thus, Sage Vasiṣṭha went home, greatly pleasing the Ocean of Compassion’s heart. Taking Hanumān, Bharata, and his brothers along—the giver of joy to servants—the Merciful One then went outside the city and sent for elephants, chariots, and horses; looking graciously upon all, He praised them and bestowed suitable gifts upon whoever desired them. Feeling weary, the Lord who takes away all weariness went to a cool mango grove; spreading out his own garment, Bharata seated Him, and all the brothers served Him. Then the Wind’s son fanned Him, body thrilled and eyes brimming with tears! None is as fortunate as Hanumān, none such a lover of Rāma’s feet—whose love and service, Girijā, the Lord Himself sang again and again with His own mouth!
 
 ### Explanation
 
@@ -1154,7 +1154,7 @@ Nārada enters the mango-grove gathering to sing an impromptu Sanskrit-inflected
 
 ### Meaning
 
-“Look upon me, Lotus-eyed One, whose gracious glance frees from grief! Dark as a blue lotus, enemy of Kāma, Hari—a bee sipping nectar in the lotus of devotees’ hearts! Shatterer of the demon hosts’ might, delighter of sages and the virtuous, destroyer of sins! Moon to Brāhmaṇas, cluster of fresh rain-clouds, refuge of the shelterless, receiver of humble folk! Crusher of earth’s burden by mighty arm-prowess, expert slayer of Khara, Dūṣaṇa, and Virādha! Enemy of Rāvaṇa, embodiment of bliss, best of kings—victory to the moon gladdening the night-lilies of Daśaratha’s line! Your fair fame is known through Purāṇas, Vedas, and Āgamas, sung in assemblies of gods, sages, and saints! Compassionate shatterer of falsehood and pride, skilled in every way, ornament of Kosala! Churner of Kali-age impurities, whose Name destroys possessiveness—Lord of Tulsīdās, protect this suppliant!”
+“Look upon me, Lotus-eyed One, whose gracious glance frees from grief! Dark as a blue lotus, Hari, you are the bee that drinks nectar from the lotus heart of Śiva, the enemy of Kāma! Shatterer of the demon hosts’ might, delighter of sages and the virtuous, destroyer of sins! Moon to Brāhmaṇas, cluster of fresh rain-clouds, refuge of the shelterless, receiver of humble folk! Crusher of earth’s burden by mighty arm-prowess, expert slayer of Khara, Dūṣaṇa, and Virādha! Enemy of Rāvaṇa, embodiment of bliss, best of kings—victory to the moon gladdening the night-lilies of Daśaratha’s line! Your fair fame is known through Purāṇas, Vedas, and Āgamas, sung in assemblies of gods, sages, and saints! Compassionate shatterer of falsehood and pride, skilled in every way, ornament of Kosala! Churner of Kali-age impurities, whose Name destroys possessiveness—Lord of Tulsīdās, protect this suppliant!”
 
 ### Explanation
 
@@ -1186,7 +1186,7 @@ Girijā, listen to this luminous story—I have told it all according to my unde
 
 “By your grace, Abode of compassion, I am now fulfilled and free of delusion; I have come to know the majesty of Rāma, Lord, mass of consciousness and bliss! (52a)
 
-Master, from your moon-face streams the nectar of Raghubīra’s story; drinking it with the cups of ears and mind, a steadfast soul can never be satiated!” (52b)
+Master, from your moon-face streams the nectar of Raghubīra’s story; O steadfast one, my mind drinks it from the cups of my ears and never has enough!” (52b)
 
 ### Explanation
 
@@ -1236,7 +1236,7 @@ She asks how such a sage ended up in avian form.
 
 ### Meaning
 
-“Where did the crow obtain this sacred, charming story of the Lord? Tell me, Compassionate One! And in what manner did you hear it, Foe of Cupid? Tell me—I feel intense curiosity! Garuḍa is supremely wise, a storehouse of virtues, servant of Hari, and His closest resident; for what reason did he leave hosts of sages behind and go hear the story from a crow? Tell me how the dialogue took place between those two Hari-devotees, the crow and the devourer of serpents!” Hearing Gaurī’s simple, charming words, Śiva was pleased and spoke respectfully: “Blessed, Satī, is your pure mind; no small is your love for Raghupati’s feet! Hear this supremely sacred history, hearing which all worldly delusion perishes, faith arises at Rāma’s feet, and mortals cross the ocean of existence without toil!”
+“Where did the crow obtain this sacred, charming story of the Lord? Tell me, Compassionate One! And in what manner did you hear it, Foe of Cupid? Tell me—I feel intense curiosity! Garuḍa is supremely wise, a storehouse of virtues, a servant who lives close to Hari; for what reason did he leave hosts of sages behind and go hear the story from a crow? Tell me how the dialogue took place between those two Hari-devotees, the crow and the devourer of serpents!” Hearing Gaurī’s simple, charming words, Śiva was pleased and spoke respectfully: “Blessed, Satī, is your pure mind; great is your love for Raghupati’s feet! Hear this supremely sacred history, hearing which all worldly delusion perishes, faith arises at Rāma’s feet, and mortals cross the ocean of existence without toil!”
 
 ### Explanation
 
@@ -1256,7 +1256,7 @@ Pārvatī poses four clear questions—why a crow has *bhakti*, why he has a cro
 
 ### Meaning
 
-“Hear the occasion when I myself heard the existence-freeing story, fair-faced, fair-eyed one! In your first incarnation in Dakṣa’s house—when your name was Satī—at Dakṣa’s sacrifice came insult, and in intense wrath you gave up your life; my attendants wrecked the sacrifice, as you know the whole episode. Then great grief arose in my mind; saddened by separation from you, beloved, I wandered detached viewing lovely forests, mountains, rivers, and lakes. Far to the north of Mount Sumeru stands a charming, vast Blue Mountain (*Nīla-śaila*); its four lovely golden peaks pleased my mind, and upon each stood a huge tree—banyan, *pīpala*, *pākaṛī*, and juicy mango! Atop the mountain shone a lovely lake whose jeweled steps enchanted the mind—”
+“Listen to how I myself came to hear the story that frees us from rebirth, fair-faced, fair-eyed one! In your first incarnation in Dakṣa’s house—when your name was Satī—at Dakṣa’s sacrifice came insult, and in intense wrath you gave up your life; my attendants wrecked the sacrifice, as you know the whole episode. Then great grief arose in my mind; saddened by separation from you, beloved, I wandered detached viewing lovely forests, mountains, rivers, and lakes. Far to the north of Mount Sumeru stands a charming, vast Blue Mountain (*Nīla-śaila*); its four lovely golden peaks pleased my mind, and upon each stood a huge tree—banyan, *pīpala*, *pākaṛī*, and juicy mango! Atop the mountain shone a lovely lake whose jeweled steps enchanted the mind—”
 
 ### Explanation
 
@@ -1296,7 +1296,7 @@ This *dohā* completes the idyllic setting of Bhuśuṇḍi’s hermitage.
 
 ### Meaning
 
-“Girijā, I have told the whole story of when I went to the bird! Now hear the tale of why Garuḍa, banner of the avian race, went to the crow! When Raghunātha enacted His battle-sport—remembering that exploit fills me with awe—He let Himself be bound by Indrajit! Then Sage Nārada sent Garuḍa; having severed the bonds, the serpent-eater went away, yet terrible despondency arose in his heart! Reflecting again and again on the Lord’s bondage, the enemy of serpents thought thus: ‘All-pervading Brahman, stainless, Lord of speech, beyond Māyā and delusion, Supreme Master—I heard of such an incarnation in the world, yet I saw none of that majesty!’”
+“Girijā, I have told the whole story of when I went to the bird! Now hear the tale of why Garuḍa, foremost of birds, went to the crow! When Raghunātha enacted His battle-sport—I feel ashamed even to recall it—He let Himself be bound by Indrajit! Then Sage Nārada sent Garuḍa; having severed the bonds, the serpent-eater went away, yet terrible despondency arose in his heart! Reflecting again and again on the Lord’s bondage, the enemy of serpents thought thus: ‘All-pervading Brahman, stainless, Lord of speech, beyond Māyā and delusion, Supreme Master—I heard of such an incarnation in the world, yet I saw none of that majesty!’”
 
 ### Explanation
 
@@ -1310,7 +1310,7 @@ This *dohā* completes the idyllic setting of Bhuśuṇḍi’s hermitage.
 
 ### Explanation
 
-Garuḍa’s crisis of faith turns on the apparent contradiction between Rāma’s liberating Name and His helplessness in the *nāgapāśa*.
+Garuḍa wonders how Rāma, whose name frees people from bondage, could himself be tied with serpents. This edition has *kharca* before “demon”, a difficult reading. “Petty” assumes *kharva*.
 
 ## 7.126
 
@@ -1336,7 +1336,7 @@ Nārada leaves praising the very Māyā that humbled Garuḍa.
 
 ### Meaning
 
-Then the King of birds went to Brahmā and reported his doubt. Hearing it, Brahmā bowed his head to Rāma, and realizing His majesty, intense love filled him! The Creator pondered in his heart: ‘Poets, sages, and knowers are all under Māyā’s sway! Boundless is the power of Hari’s Māyā, who has made even me dance many times! When the moving and unmoving universe I created is subject to her, it is no wonder, King of birds, that delusion touched you!’ Then Brahmā spoke pleasing words: ‘Maheśa knows Rāma’s greatness! Son of Vinatā, go to Śaṅkara—dear one, do not ask anyone else! There your doubt will be destroyed.’ Hearing Brahmā’s words, the bird flew off!
+Then the King of birds went to Brahmā and reported his doubt. Hearing it, Brahmā bowed his head to Rāma, and realizing His majesty, intense love filled him! The Creator pondered in his heart: ‘Poets, sages, and knowers are all under Māyā’s sway! Boundless is the power of Hari’s Māyā, who has made even me dance many times! When the moving and unmoving universe I created is subject to her, it is no wonder that the king of birds is bewildered!’ Then Brahmā spoke pleasing words: ‘Maheśa knows Rāma’s greatness! Son of Vinatā, go to Śaṅkara—dear one, do not ask anyone else! There your doubt will be destroyed.’ Hearing Brahmā’s words, the bird flew off!
 
 ### Explanation
 
@@ -1356,7 +1356,7 @@ Exceedingly agitated, the King of birds then came to me; I was on my way to Kube
 
 ### Meaning
 
-“Respectfully he bowed his head at my feet and then poured out his doubt. Hearing his gentle, humble entreaty, Bhavānī, I spoke affectionately: ‘Garuḍa, you met me on the road—how can I explain it fully to you in passing? All doubt is shattered only when one keeps the company of saints (*satsaṅga*) for a long time, and hears there Hari’s charming story sung in diverse ways by sages—wherein, from beginning to middle to end, the Lord to be established is Śrī Rāma! Where Hari’s story goes on daily, brother, I send you there—go and listen! On hearing it, all doubt will vanish and intense love will arise for Rāma’s feet!’”
+“Respectfully he bowed his head at my feet and then poured out his doubt. Hearing his gentle, humble entreaty, Bhavānī, I spoke affectionately: ‘Garuḍa, you met me on the road—how can I explain it fully to you in passing? All doubt is shattered only when one keeps the company of saints (*satsaṅga*) for a long time, and hears there Hari’s charming story sung in diverse ways by sages—whose subject from beginning through middle to end is Lord Rāma! Where Hari’s story goes on daily, brother, I send you there—go and listen! On hearing it, all doubt will vanish and intense love will arise for Rāma’s feet!’”
 
 ### Explanation
 
@@ -1376,7 +1376,7 @@ Rather than giving a quick roadside lecture, Śiva diagnoses Garuḍa’s need f
 
 ### Meaning
 
-“‘Raghupati is not attained without love, even though one performs yoga, austerity, knowledge, and detachment! To the north stands the lovely Blue Mountain; there dwells virtuous Kāka Bhuśuṇḍi, supremely skilled in the path of Rāma-bhakti, wise, abode of virtues, and immensely ancient! Ceaselessly he narrates Rāma’s story, and varied noble birds listen respectfully. Go there and hear Hari’s manifold virtues—your sorrow born of delusion will vanish!’ When I explained everything to him, he bowed his head at my feet and departed joyfully. That is why, Umā, I did not explain it myself—by Raghupati’s grace I knew the secret: Garuḍa must have felt pride at some time, which the Treasure-house of Compassion wishes to erase! Moreover, I did not keep him for another reason—a bird understands a bird’s language best! Bhavānī, the Lord’s Māyā is mighty—who is such a knower that she does not delude?’”
+“‘Raghupati is not attained without love, even though one performs yoga, austerity, knowledge, and detachment! To the north stands the lovely Blue Mountain; there dwells virtuous Kāka Bhuśuṇḍi, supremely skilled in the path of Rāma-bhakti, wise, abode of virtues, and immensely ancient! Ceaselessly he narrates Rāma’s story, and varied noble birds listen respectfully. Go there and hear Hari’s manifold virtues—your sorrow born of delusion will vanish!’ When I explained everything to him, he bowed his head at my feet and departed joyfully. That is why, Umā, I did not explain it myself—by Raghupati’s grace I knew the secret: Garuḍa must have felt pride at some time, which the Treasure-house of Compassion wishes to erase! Moreover, I did not keep him for another reason—a bird understands a bird’s language best! Bhavānī, the Lord’s Māyā is mighty—who is such a knower that she does not delude?”
 
 ### Explanation
 
@@ -1440,7 +1440,7 @@ Bhuśuṇḍi’s summary covers *Bāla-kāṇḍa*’s conclusion.
 
 ### Meaning
 
-Next the episode of Rāma’s coronation, then the king’s pledge breaking the festive joy, the citizens’ sorrow of separation, and the dialogue of Rāma and Lakṣmaṇa; the forest departure, the boatman’s love, crossing the celestial river (Gaṅgā), and staying at Prayāga; he described the Lord’s meeting with Vālmīki and how the Lord dwelt at Citrakūṭa; the minister’s return, the king’s death in the city, and Bharata’s arrival with abundant love; performing the king’s funeral rites with the citizens, Bharata going where the Heap of Bliss was; then Raghupati consoling him in many ways, and Bharata returning to Avadhapura with the sandals; Bharata’s ascetic life, the deed of Indra’s son (Jayanta), and then he described the meeting of the Lord and Atri.
+Next he told of the preparations for Rāma’s coronation, then the king’s pledge breaking the festive joy, the citizens’ sorrow of separation, and the dialogue of Rāma and Lakṣmaṇa; the forest departure, the boatman’s love, crossing the celestial river (Gaṅgā), and staying at Prayāga; he described the Lord’s meeting with Vālmīki and how the Lord dwelt at Citrakūṭa; the minister’s return, the king’s death in the city, and Bharata’s arrival with abundant love; performing the king’s funeral rites with the citizens, Bharata going where the Heap of Bliss was; then Raghupati consoling him in many ways, and Bharata returning to Avadhapura with the sandals; Bharata’s ascetic life, the deed of Indra’s son (Jayanta), and then he described the meeting of the Lord and Atri.
 
 ### Explanation
 
@@ -1460,7 +1460,7 @@ He covers Rāma’s forest visits in *Araṇya-kāṇḍa*.
 
 ### Meaning
 
-Telling of the Daṇḍaka forest’s sanctification, he next sang of friendship with the vulture (Jaṭāyu); then the Lord dwelling at Pañcavaṭī and destroying all the sages’ terror; then Lakṣmaṇa’s matchless instruction, and how Śūrpaṇakhā was disfigured; next he recounted the slaying of Khara and Dūṣaṇa, and how Ten-faced Rāvaṇa learned the whole secret; he told all of how the conversation between Ten-necked Rāvaṇa and Mārīca occurred; then the abduction of the illusory Sītā (*māyā-Sītā*), and described something of Śrī Raghubīra’s grief of separation; then how the Lord performed the vulture’s funeral rites, slew Kabandha, and granted liberation to Śabarī; and next, describing Raghubīra’s lament in separation, how He came to the shore of Lake Pampā!
+Telling of the Daṇḍaka forest’s sanctification, he next sang of friendship with the vulture (Jaṭāyu); then the Lord dwelling at Pañcavaṭī and destroying all the sages’ terror; then the matchless teaching Rāma gave Lakṣmaṇa, and how Śūrpaṇakhā was disfigured; next he recounted the slaying of Khara and Dūṣaṇa, and how Ten-faced Rāvaṇa learned the whole secret; he told all of how the conversation between Ten-necked Rāvaṇa and Mārīca occurred; then the abduction of the illusory Sītā (*māyā-Sītā*), and described something of Śrī Raghubīra’s grief of separation; then how the Lord performed the vulture’s funeral rites, slew Kabandha, and granted liberation to Śabarī; and next, describing Raghubīra’s lament in separation, how He came to the shore of Lake Pampā!
 
 ### Explanation
 
@@ -1494,7 +1494,7 @@ Bhuśuṇḍi summarizes *Sundara-kāṇḍa*.
 
 Bridging the ocean, how the monkey army crossed to the far shore, and how the great hero, Vāli’s son, went on embassy; (67a)
 
-he described the demon-monkey war in diverse ways, and the mighty, valorous destruction of Kumbhakarṇa and Meghanāda! (67b)
+he described the demon-monkey war in diverse ways, and the strength, courage and deaths of Kumbhakarṇa and Meghanāda! (67b)
 
 ### Explanation
 
@@ -1516,7 +1516,7 @@ Completing the summary through *Uttara-kāṇḍa*, Śiva brings the timeline ba
 
 “My doubt has vanished! I have heard all the exploits of Raghupati, and love for Rāma’s feet has arisen by your grace, ornament of the crow race! (68a)
 
-Terrible delusion seized me upon beholding the Lord’s bondage in battle: for what reason was Rāma, dense Consciousness-Bliss, distressed?” (68b)
+Terrible delusion seized me upon beholding the Lord’s bondage in battle: for what reason was Rāma, the embodiment of consciousness and bliss, distressed?” (68b)
 
 ### Explanation
 
@@ -1548,7 +1548,7 @@ Umā, upon finding a wise, virtuous, pure listener who relishes the story and se
 
 ### Meaning
 
-Then Kāka Bhuśuṇḍi spoke with no small affection for the lord of sky-flyers: “In every way, Lord, you are worthy of my worship, a vessel of Raghunāyaka’s grace! You have neither doubt, delusion, nor Māyā—Lord, you have merely shown mercy upon me! By sending you under the pretext of delusion, King of birds, Raghupati has conferred honor upon me! What you mentioned of your delusion, Master of birds, is no cause for wonder, Lord: Nārada, Śiva, Brahmā, Sanaka and his brothers—even the chief sages who expound the Self (*ātmavādī*)—whom has delusion not blinded, and whom in the world has lust (*kāma*) not made to dance? Whom has craving (*tṛṣṇā*) not driven mad, and whose heart has anger (*krodha*) not burned?”
+Then Kāka Bhuśuṇḍi spoke with no small affection for the king of birds: “In every way, Lord, you are worthy of my worship, a vessel of Raghunāyaka’s grace! You have neither doubt, delusion, nor Māyā—Lord, you have merely shown mercy upon me! By sending you under the pretext of delusion, King of birds, Raghupati has conferred honor upon me! What you mentioned of your delusion, Master of birds, is no cause for wonder, Lord: Nārada, Śiva, Brahmā, Sanaka and his brothers—even the chief sages who expound the Self (*ātmavādī*)—whom has delusion not blinded, and whom in the world has lust (*kāma*) not made to dance? Whom has craving (*tṛṣṇā*) not driven mad, and whose heart has anger (*krodha*) not burned?”
 
 ### Explanation
 
@@ -1570,7 +1570,7 @@ Two *dohās* list the universal psychological traps of greed, wealth, power, and
 
 ### Meaning
 
-“Who does not suffer delirium from virtues (pride in talent), and who has remained free of pride in honor? Whom has the fever of youth not inflamed, and whose fame has possessiveness (*mamatā*) not ruined? Whom has envy (*matsara*) not stained, and whom has the wind of grief not shaken? Whom has the she-serpent Anxiety (*cintā*) not bitten—who is there in the world whom Māyā has not pervaded? Whose wooden body has escaped the woodworm of worldly desires? Who is so steadfast? The three cravings (*eṣaṇā*)—for son, wealth, and worldly renown—whose intellect have they not sullied? All this is Māyā’s household, mighty and boundless—who can describe it? Even Śiva and Brahmā dread her; of what account are other creatures?”
+“Who does not suffer the feverish confusion caused by the three *guṇas*, and who has remained free of pride in honor? Whom has the fever of youth not inflamed, and whose fame has possessiveness (*mamatā*) not ruined? Whom has envy (*matsara*) not stained, and whom has the wind of grief not shaken? Whom has the she-serpent Anxiety (*cintā*) not bitten—who is there in the world whom Māyā has not pervaded? Whose wooden body has escaped the woodworm of worldly desires? Who is so steadfast? The three cravings (*eṣaṇā*)—for son, wealth, and worldly renown—whose intellect have they not sullied? All this is Māyā’s household, mighty and boundless—who can describe it? Even Śiva and Brahmā dread her; of what account are other creatures?”
 
 ### Explanation
 
@@ -1580,7 +1580,7 @@ Bhuśuṇḍi extends the catalog of Māyā’s army—envy, anxiety, desires (*
 
 ### Meaning
 
-“Across the world spreads the fierce army of Māyā—its generals are warriors like lust, and its forces hypocrisy, deceit, and heresy! (71a)
+“Across the world spreads the fierce army of Māyā—lust and its companions are the generals. Hypocrisy, deceit and false piety are the soldiers! (71a)
 
 Yet she is Raghubīra’s handmaid—though recognized as illusory, Lord, I declare with planted foot: none escapes her without Rāma’s grace!” (71b)
 
@@ -1592,7 +1592,7 @@ Bhuśuṇḍi resolves the philosophical paradox: though Māyā is ontologically
 
 ### Meaning
 
-“That Māyā who makes the whole world dance and whose ways none can fathom—even she, King of birds, dances like a dancing-girl with her troupe at the play of the Lord’s eyebrows! That Rāma is dense Being-Consciousness-Bliss, unborn, wisdom incarnate, abode of strength, all-pervading yet pervading all as subject and object, indivisible, infinite, complete, of unfailing power, the Supreme Lord, without attributes, immeasurable, beyond speech and senses, all-seeing, blameless, unconquered, free from possessiveness, formless, free from delusion, eternal, stainless, heap of bliss, beyond Prakṛti, Lord dwelling in all hearts, desireless, pure, imperishable Brahman! In Him there is no cause for delusion—can darkness ever approach before the sun?”
+“That Māyā who makes the whole world dance and whose ways none can fathom—even she, King of birds, dances like a dancing-girl with her troupe at the play of the Lord’s eyebrows! That Rāma is the embodiment of being, consciousness and bliss, unborn, wisdom incarnate, abode of strength, both that which pervades and that which is pervaded, indivisible, infinite, complete, of unfailing power, the Supreme Lord, without attributes, immeasurable, beyond speech and senses, all-seeing, blameless, unconquered, free from possessiveness, formless, free from delusion, eternal, stainless, heap of bliss, beyond Prakṛti, Lord dwelling in all hearts, desireless, pure, imperishable Brahman! In Him there is no cause for delusion—can darkness ever approach before the sun?”
 
 ### Explanation
 
@@ -1614,7 +1614,7 @@ Bhuśuṇḍi explains *nara-līlā* through the dramatic actor simile: Rāma pl
 
 ### Meaning
 
-“Such is Raghupati’s sport, O foe of serpents—deluding demons and bringing joy to devotees! Those of polluted minds, slaves to sense-objects and lustful, attribute delusion to the Lord thus, Master: one with diseased eyes calls the moon yellow; one dizzy in a given direction, King of birds, says the sun rose in the west! Seated in a boat, one sees the world moving and out of delusion thinks oneself stationary! Children spin round and think the house spins—not the adults! So delusion regarding Hari, bird, does not exist even in a dream; that is mere talk of ignorance! Those dull-witted, luckless fools under Māyā’s sway, across whose hearts many curtains hang—those obstinate fools doubt and project their own ignorance onto Rāma!”
+“Such is Raghupati’s sport, O foe of serpents—deluding demons and bringing joy to devotees! Those of polluted minds, slaves to sense-objects and lustful, attribute delusion to the Lord thus, Master: one with diseased eyes calls the moon yellow; one dizzy in a given direction, King of birds, says the sun rose in the west! Seated in a boat, one sees the world moving and out of delusion thinks oneself stationary! Children spin round while the houses stand still, and they call one another liars. Such, O bird, is our confusion about Hari. Ignorance has no place in him even in a dream. Those dull-witted, luckless fools under Māyā’s sway, across whose hearts many curtains hang—those obstinate fools doubt and project their own ignorance onto Rāma!”
 
 ### Explanation
 
@@ -1626,7 +1626,7 @@ Using four vivid optical analogies—jaundiced eyes, vertigo, a moving boat, and
 
 “Devoted to lust, anger, pride, and greed, attached to home and steeped in sorrow—how can those fools, fallen into the dark well of ignorance, know Raghupati? (73a)
 
-The attributeless (*nirguṇa*) form is exceedingly easy to grasp conceptually, while none truly knows the embodied (*saguṇa*) form; hearing His varied easy-and-inaccessible exploits, even sages’ minds fall into bewilderment! (73b)”
+The attributeless (*nirguṇa*) form is exceedingly easy to grasp conceptually, while none truly knows the embodied (*saguṇa*) form; hearing of His many deeds, some easy to grasp and others beyond comprehension, even sages’ minds fall into bewilderment! (73b)”
 
 ### Explanation
 
@@ -1658,7 +1658,7 @@ Bhuśuṇḍi (with Tulsīdās’s closing exclamation) completes the surgical m
 
 ### Meaning
 
-“Hear attentively, King of birds, of Rāma’s grace and my own dullness! Whenever Rāma assumes a human body and performs many sports for devotees’ sake, every time I go to Avadhapurī and rejoice beholding His childhood exploits! I go to see the birth festival and stay there five years, captivated! My chosen deity (*iṣṭadeva*) is the child Rāma, whose bodily beauty rivals a billion Cupids! Gazing again and again upon my Lord’s face, I make my eyes fruitful, O foe of serpents! Taking a tiny crow’s body alongside Hari, I watch His multi-colored childhood plays!”
+“Hear attentively, King of birds, of Rāma’s grace and my own dullness! Whenever Rāma assumes a human body and performs many sports for devotees’ sake, every time I go to Avadhapurī and rejoice beholding His childhood exploits! I go to see the birth festival and stay there five years, captivated! My chosen deity (*iṣṭadeva*) is the child Rāma, whose bodily beauty rivals a billion Cupids! Gazing again and again upon my Lord’s face, I make my eyes fruitful, O foe of serpents! I take the form of a tiny crow, stay close to Hari and watch all the games he plays as a child.”
 
 ### Explanation
 
@@ -1700,7 +1700,7 @@ The *blazon* of infant Rāma continues down to His chest and waist.
 
 ### Meaning
 
-“Reddish palms and charming fingernails, long arms with lovely ornaments, shoulders like a lion cub, conch-like neck, lovely chin, and a face at the boundary of beauty! Lisping sweet prattle, crimson lips, two lovely bright milk-teeth above and below, charming cheeks, enchanting nose, and a smile like moonbeams bringing bliss to all! Blue-lotus eyes freeing from worldly fear, yellow *gorocana* *tilaka* shining on His brow, curved eyebrows, shapely balanced ears, and dark curly locks overspreading with beauty! A sheer yellow toddler’s smock (*jhagulī*) graced His body, and His giggles and sidelong glances delighted me! That heap of beauty playing in the king’s courtyard danced while gazing at His own reflection! He played various games with me—I feel great bashfulness telling of it! When He ran giggling to catch me and I flew off, He would hold out a sweet cake (*pūpa*) to coax me!”
+“Reddish palms and charming fingernails, long arms with lovely ornaments, shoulders like a lion cub, conch-like neck, lovely chin, and a face of unsurpassed beauty! Lisping sweet prattle, crimson lips, two lovely bright milk-teeth above and below, charming cheeks, enchanting nose, and a smile like moonbeams bringing bliss to all! Blue-lotus eyes freeing from worldly fear, yellow *gorocana* *tilaka* shining on His brow, curved eyebrows, shapely balanced ears, and dark curly locks overspreading with beauty! A sheer yellow toddler’s smock (*jhagulī*) graced His body, and His giggles and sidelong glances delighted me! That heap of beauty playing in the king’s courtyard danced while gazing at His own reflection! He played various games with me—I feel great bashfulness telling of it! When He ran giggling to catch me and I flew off, He would hold out a sweet cake (*pūpa*) to coax me!”
 
 ### Explanation
 
@@ -1712,7 +1712,7 @@ Bhuśuṇḍi remembers playing tag with toddler Rāma, who tried to bribe the c
 
 “When I came near, the Lord laughed; when I flew away, He cried! When I approached to touch His feet, He looked back again and again and ran off! (77a)
 
-Seeing Him play like an ordinary human child, delusion seized me: ‘What kind of deeds is the Lord, dense Consciousness-Bliss, doing?!’ (77b)”
+Seeing Him play like an ordinary human child, delusion seized me: ‘What is the Lord doing, he who is consciousness and bliss itself?’ (77b)”
 
 ### Explanation
 
@@ -1722,7 +1722,7 @@ The sheer naturalness of Rāma’s toddler play triggers Bhuśuṇḍi’s sudde
 
 ### Meaning
 
-“No sooner did this thought cross my mind, King of birds, than Rāma’s Māyā, impelled by Raghupati, overspread me! Yet that Māyā was not painful to me, nor like other souls bound in *saṃsāra*; Lord, there was a different reason here—listen attentively, mount of Hari! The Lord of Sītā alone is indivisible knowledge (*jñāna*), while all moving and unmoving creatures are subject to Māyā. If everyone possessed uniform knowledge, tell me what difference would remain between God and the individual soul (*īśvara* and *jīva*)? The ego-bound soul is subject to Māyā, while Māyā, mine of *guṇas*, is subject to God! Dependent is the soul, self-sovereign is the Lord; souls are many, Śrīkānta (Viṣṇu-Rāma) is one! Although the distinction wrought by Māyā is false, without Hari it departs not through ten million efforts!”
+“No sooner did this thought cross my mind, King of birds, than Rāma’s Māyā, impelled by Raghupati, overspread me! Yet that Māyā caused me no pain. It did not bind me to *saṃsāra* as it does other souls; Lord, there was a different reason here—listen attentively, mount of Hari! The Lord of Sītā alone is indivisible knowledge (*jñāna*), while all moving and unmoving creatures are subject to Māyā. If everyone possessed uniform knowledge, tell me what difference would remain between God and the individual soul (*īśvara* and *jīva*)? The ego-bound soul is subject to Māyā, while Māyā, mine of *guṇas*, is subject to God! Dependent is the soul, self-sovereign is the Lord; souls are many, Śrīkānta (Viṣṇu-Rāma) is one! Although the distinction wrought by Māyā is false, without Hari it departs not through ten million efforts!”
 
 ### Explanation
 
@@ -1734,7 +1734,7 @@ Bhuśuṇḍi carefully distinguishes *Īśvara* (who controls Māyā) from *jī
 
 “He who desires the state of *nirvāṇa* without worshipping Rāmacandra—even though learned, that man is a beast without tail or horns! (78a)
 
-Even if a sixteen-phase full moon and all hosts of stars rise, and all mountains are set ablaze, without the sun night does not depart! (78b)”
+Even if sixteen full moons rise with all the stars, and all mountains are set ablaze, without the sun night does not depart! (78b)”
 
 ### Explanation
 
@@ -1744,7 +1744,7 @@ Bhuśuṇḍi insists through vivid similes that without Rāma-bhajan, scholarsh
 
 ### Meaning
 
-“In this very way, King of birds, without worshipping Hari the distress of living beings ends not! Yet ignorance (*avidyā*) does not touch Hari’s servant—at the Lord’s prompting, illuminating wisdom (*vidyā*) acts upon him! Therefore the servant is never destroyed, and loving devotion with distinction (*bheda-bhagati*) increases, best of birds! Seeing me startled by error, Rāma smiled—hear that extraordinary feat! No one knew the secret of that marvel—neither younger brothers nor mother nor father! On hands and knees He ran to catch me—dark-blue body, reddish hands and feet! Then I flew off in flight, O foe of serpents, and Rāma stretched out His arm to catch me! However far into the sky I flew, right beside myself I saw Hari’s arm!”
+“In this very way, King of birds, without worshipping Hari the distress of living beings ends not! Yet ignorance (*avidyā*) does not touch Hari’s servant—at the Lord’s prompting, illuminating wisdom (*vidyā*) acts upon him! Therefore the servant is never destroyed, and loving devotion with distinction (*bheda-bhagati*) increases, best of birds! Seeing me startled by error, Rāma smiled—hear that extraordinary feat! No one knew the secret of that marvel—neither younger brothers nor mother nor father! On hands and knees He ran to catch me—dark-blue body, reddish hands and feet! Then I flew away, O foe of serpents, and Rāma stretched out His arm to catch me! However far into the sky I flew, I saw Hari’s arm right beside me!”
 
 ### Explanation
 
@@ -1798,7 +1798,7 @@ Inside each distinct cosmos, Bhuśuṇḍi sees parallel Ayodhyās, parallel Da�
 
 ### Meaning
 
-“I saw everything distinct and exceedingly wondrous, O mount of Hari—yet though I wandered countless worlds, Lord, I never saw another Rāma! (81a)
+“I saw everything distinct and exceedingly wondrous, O mount of Hari—yet though I wandered countless worlds, Lord, in all of them I saw the very same Rāma! (81a)
 
 That same childhood, that same beauty, that same compassionate Raghubīra! From world to world I wandered viewing, driven by the wind of delusion!” (81b)
 
@@ -1864,7 +1864,7 @@ Bhuśuṇḍi shrewdly notices Rāma listed *siddhis*, *jñāna*, and *mokṣa* 
 
 ### Meaning
 
-“‘Unbroken, pure devotion to you, sung by Vedas and Purāṇas, which yogī-lords and sages seek yet only someone attains by the Lord’s grace—(84a)
+“‘Unbroken, pure devotion to you, sung by Vedas and Purāṇas, which the foremost yogis and sages seek and only a rare person attains by the Lord’s grace—(84a)
 
 wish-tree of devotees, friend of suppliants, ocean of grace, abode of bliss: out of mercy grant me, Lord Rāma, that very devotion of yours!’” (84b)
 
@@ -1876,7 +1876,7 @@ Bhuśuṇḍi asks explicitly for *avirala bhakti*—unbroken devotion—as his 
 
 ### Meaning
 
-“Saying ‘So be it!’, the Lord of Raghu’s line spoke supremely blissful words: ‘Listen, crow—you are naturally wise; why would you not ask such a boon?! You have asked devotion, the mine of all happiness; there is no one in the world as fortunate as you—which sages attain not through ten million efforts, though burning their bodies in the fire of *japa* and yoga! I am delighted at seeing your cleverness; you asked for devotion, which pleases me exceedingly! Listen, bird: now by my grace all auspicious virtues shall dwell in your heart—devotion, knowledge, wisdom, detachment, and the secret divisions of yoga’s practice! You shall know the secret of all of them, and by my grace without the toil of discipline!’”
+“Saying ‘So be it!’, the Lord of Raghu’s line spoke supremely blissful words: ‘Listen, crow—you are naturally wise; why would you not ask such a boon?! You have asked for devotion, the source of all joy. No one in the world is as fortunate as you. Even with ten million efforts, sages who burn their bodies in the fire of recitation and yoga fail to attain it. I am delighted at seeing your cleverness; you asked for devotion, which pleases me exceedingly! Listen, bird: now by my grace all auspicious virtues shall dwell in your heart—devotion, knowledge, wisdom, detachment, and the secret divisions of yoga’s practice! You shall know the secret of all of them, and by my grace without the toil of discipline!’”
 
 ### Explanation
 
@@ -1918,7 +1918,7 @@ Rāma reinforces the universality of a faithful servant’s worth.
 
 ### Meaning
 
-“‘A single father has many sons, distinct in virtues, character, and conduct: one is a scholar, one an ascetic or knower, one wealthy, a warrior, or charitable; one is all-knowing, one devoted to *dharma*—toward all of them the father feels equal affection. Yet one son is devoted to his father in word, mind, and deed, knowing no other duty even in a dream—that son is dear to the father as his own life, even though he be ignorant in every way! In this manner, as many moving and unmoving beings as exist—including animals, birds, gods, humans, and demons—this entire universe is my creation, and I hold equal compassion for all; yet among them, whoever casts aside pride and illusion and worships me in mind, word, and body—’”
+“‘A single father has many sons, distinct in virtues, character, and conduct: one is a scholar, one an ascetic or knower, one wealthy, a warrior, or charitable; one is all-knowing, one devoted to *dharma*—toward all of them the father feels equal affection. Yet one son is devoted to his father in word, mind, and deed, knowing no other duty even in a dream—that son is dear to the father as his own life, even though he be ignorant in every way! In this manner, as many moving and unmoving beings as exist—in the three worlds, including gods, humans and demons—this entire universe is my creation, and I hold equal compassion for all; yet among them, whoever casts aside pride and illusion and worships me in mind, word, and body—’”
 
 ### Explanation
 
@@ -1950,7 +1950,7 @@ Granting Bhuśuṇḍi immunity from Time (*Kāla*), infant Rāma seamlessly ret
 
 ### Meaning
 
-“That bliss for whose sake Tripurāri (Śiva) took inauspicious garb—in that very bliss the men and women of Avadhapurī remain ever immersed! (88a)
+“That bliss for whose sake Śiva, the auspicious giver of joy and destroyer of the three cities, took on an inauspicious appearance—in that very bliss the men and women of Avadhapurī remain ever immersed! (88a)
 
 Those virtuous, wise saints who have attained even a drop of that bliss once in a dream, King of birds, count the bliss of impersonal Brahman as nothing! (88b)”
 
@@ -1984,7 +1984,7 @@ A pair of *soraṭhās* anchors spiritual attainment in a chain of prerequisites
 
 ### Meaning
 
-“Without contentment desires perish not, and while desires remain there is no happiness even in dreams! Can desires vanish without Rāma-bhajan? Does a tree ever sprout without soil? Without spiritual wisdom (*vijñāna*) can equanimity come? Can anything find space without the sky? Without faith (*śraddhā*) there is no *dharma*—can anyone find fragrance without earth? Without austerity (*tapas*) can splendor expand? Is there any sap/taste in the world without water? Can noble character be gained without serving the wise—just as there is no visible form without light, Lord? Without inner bliss (*nija sukha*) can the mind grow still—just as there is no touch without air? Is there any perfection (*siddhi*) without trust (*viśvāsa*), or destruction of worldly fear without Hari-bhajan?”
+“Without contentment desires perish not, and while desires remain there is no happiness even in dreams! Can desires vanish without Rāma-bhajan? Does a tree ever sprout without soil? Without spiritual wisdom (*vijñāna*) can equanimity come? Can anything find space without the sky? Without faith (*śraddhā*) there is no *dharma*—can anyone find fragrance without earth? Without austerity (*tapas*) can splendor expand? Can there be taste in the world without water? Can noble character be gained without serving the wise—just as there is no visible form without light, Lord? Without inner bliss (*nija sukha*) can the mind grow still—just as there is no touch without air? Is there any perfection (*siddhi*) without trust (*viśvāsa*), or destruction of worldly fear without Hari-bhajan?”
 
 ### Explanation
 
@@ -2006,19 +2006,19 @@ Bhuśuṇḍi concludes this homily by urging Garuḍa to abandon idle skepticis
 
 ### Meaning
 
-“According to my understanding, Lord, I have sung the Lord’s majesty and glory, King of birds! I have said nothing by contrived cleverness—all this I saw with my own eyes! Boundless are Raghunātha’s greatness, Name, form, virtues, and tales—all infinite! According to their own understanding sages sing Hari’s virtues, yet Vedas, Śeṣa, and Śiva reach not their end! Just as birds from you down to a mosquito fly in the sky yet never reach its end, so, dear friend, can anyone ever fathom the bottom of Raghupati’s unfathomable greatness? Rāma is handsome as a billion Cupids, crusher of foes like countless Durgās, splendid in sport as a hundred million Indras, and vast in expanse as a billion skies!”
+“According to my understanding, Lord, I have sung the Lord’s majesty and glory, King of birds! I have said nothing by contrived cleverness—all this I saw with my own eyes! Boundless are Raghunātha’s greatness, Name, form, virtues, and tales—all infinite! According to their own understanding sages sing Hari’s virtues, yet Vedas, Śeṣa, and Śiva reach not their end! Just as birds from you down to a mosquito fly in the sky yet never reach its end, so, dear friend, can anyone ever fathom the bottom of Raghupati’s unfathomable greatness? Rāma is handsome as a billion Cupids, crusher of foes like countless Durgās, splendid in sport as a billion Indras, and vast in expanse as a billion skies!”
 
 ### Explanation
 
-To illustrate Rāma’s infinitude, Bhuśuṇḍi uses the memorable image of Garuḍa and a mosquito both flying in the same sky without ever reaching its limit, before beginning a “hundred-million-fold” (*śata-koṭi*) litany.
+To illustrate Rāma’s infinitude, Bhuśuṇḍi uses the memorable image of Garuḍa and a mosquito both flying in the same sky without ever reaching its limit, before comparing Rāma’s powers to those of a billion (*śata-koṭi*) beings. A *koṭi* is ten million.
 
 ## 7.191
 
 ### Meaning
 
-“Vast in strength as a hundred million winds, radiant as a hundred million suns, cool as a hundred million moons, allaying all worldly terror! (91a)
+“Vast in strength as a billion winds, radiant as a billion suns, cool as a billion moons, allaying all worldly terror! (91a)
 
-Exceedingly hard to cross, impassable, and fathomless as a hundred million Ages (*Kālas*); unassailable is the Lord like a hundred million comets (*Dhūmaketus*)! (91b)”
+Exceedingly hard to cross, impassable, and fathomless as a billion forms of Death (*Kāla*); unassailable is the Lord like a billion comets (*Dhūmaketus*)! (91b)”
 
 ### Explanation
 
@@ -2028,7 +2028,7 @@ The cosmic litany continues across wind, sun, moon, time, and comets.
 
 ### Meaning
 
-“The Lord is unfathomable as a hundred million netherworlds, dread as a hundred million Yamas, purifying as countless crores of pilgrimage sites—His Name destroys the whole heap of sins! Unshakable as ten million Himālayas, profound as a hundred million oceans, wish-fulfilling as a hundred million Kāmadhenus—the Lord grants every desire! Boundless in skill as ten million Śāradās, expert in creation as a hundred million Brahmās, preserver like ten million Viṣṇus, destroyer like a hundred million Rudras, wealthy as a hundred million Kuberas, treasure-house of cosmic expanse like ten million Māyās, supporter of burdens like a hundred million Śeṣas—boundless and peerless is the Lord of the universe!”
+“The Lord is unfathomable as a billion netherworlds, dread as a billion Yamas, purifying as countless crores of pilgrimage sites—His Name destroys the whole heap of sins! Unshakable as ten million Himālayas, profound as a billion oceans, wish-fulfilling as a billion Kāmadhenus—the Lord grants every desire! Boundless in skill as ten million Śāradās, expert in creation as a billion Brahmās, preserver like ten million Viṣṇus, destroyer like a billion Rudras, wealthy as a billion Kuberas, treasure-house of cosmic expanse like ten million Māyās, supporter of burdens like a billion Śeṣas—boundless and peerless is the Lord of the universe!”
 
 ### Explanation
 
@@ -2038,7 +2038,7 @@ Bhuśuṇḍi completes the *koṭi*-comparisons across sacred geography, cosmic
 
 ### Meaning
 
-“Matchless—there is no other simile: Scripture declares Rāma is equal only to Rāma! Just as calling the sun equal to a hundred million fireflies belittles the sun! In this manner, according to their own intellects, great sages expound Hari—while the supremely compassionate Lord, appreciator of heartfelt emotion (*bhāva-grāhī*), listens lovingly and feels pleased!”
+“Matchless—there is no other simile: Scripture declares Rāma is equal only to Rāma! Just as calling the sun equal to a billion fireflies belittles the sun! In this manner, according to their own intellects, great sages expound Hari—while the supremely compassionate Lord, appreciator of heartfelt emotion (*bhāva-grāhī*), listens lovingly and feels pleased!”
 
 ### Explanation
 
@@ -2060,7 +2060,7 @@ Bhuśuṇḍi sums up his entire testimony as *bhāva-vaśya Bhagavān*—God co
 
 ### Meaning
 
-Hearing Bhuśuṇḍi’s pleasing words, the joyful King of birds ruffled his feathers; tears of bliss filled his eyes and his mind rejoiced exceedingly as he enshrined Śrī Raghupati’s majesty in his heart! Remembering his earlier delusion he repented for taking beginningless Brahman as a mere man, and bowed his head again and again at the crow’s feet, cherishing love as though toward Rāma himself: “Without a guru none crosses the ocean of existence, even though he be equal to Brahmā or Śaṅkara! The serpent of doubt bit me, dear friend, with painful convulsions and hosts of perverse reasonings; like a snake-charmer (*gāruḍī*), Raghunāyaka, giver of joy to devotees, revived me in your form! By your grace my delusion has perished, and I have come to know the matchless mystery of Rāma!”
+Hearing Bhuśuṇḍi’s pleasing words, the joyful King of birds ruffled his feathers; tears of bliss filled his eyes and his mind rejoiced exceedingly as he enshrined Śrī Raghupati’s majesty in his heart! Remembering his earlier delusion he repented for taking beginningless Brahman as a mere man, and bowed his head again and again at the crow’s feet, cherishing love as though toward Rāma himself: “Without a guru none crosses the ocean of existence, even though he be equal to Brahmā or Śaṅkara! The serpent of doubt seized me, dear friend. False arguments came in painful waves; like a snake-charmer (*gāruḍī*), Raghunāyaka, giver of joy to devotees, revived me in your form! By your grace my delusion has perished, and I have come to know the matchless mystery of Rāma!”
 
 ### Explanation
 
@@ -2082,7 +2082,7 @@ Having resolved his primary doubt, Garuḍa respectfully asks Bhuśuṇḍi for 
 
 ### Meaning
 
-“You are all-knowing, beyond the darkness of ignorance, wise, virtuous, and simple in conduct; abode of knowledge, detachment, and wisdom, and dear servant of Raghunāyaka! For what reason did you receive this body (of a crow)? Dear friend, explain everything to me! And where did you obtain this lovely Lake of Rāma’s Exploits, master? Tell me, sky-ranger! I heard from Śiva’s lips that you perish not even in the great cosmic dissolution (*mahā-pralaya*); the Lord speaks no false word, yet this too raises curiosity in my mind: moving and unmoving creatures, nāgas, humans, and gods—Lord, the entire universe is Time’s morsel, and Time destroys countless cosmic shells, ever irresistibly mighty!”
+“You are all-knowing, beyond the darkness of ignorance, wise, virtuous, and simple in conduct; abode of knowledge, detachment, and wisdom, and dear servant of Raghunāyaka! For what reason did you receive this body (of a crow)? Dear friend, explain everything to me! And where did you obtain this lovely Lake of Rāma’s Exploits, master? Tell me, sky-ranger! I heard from Śiva’s lips that you perish not even in the great cosmic dissolution (*mahā-pralaya*); the Lord speaks no false word, yet I have a doubt about this too: moving and unmoving creatures, nāgas, humans, and gods—Lord, the entire universe is Time’s morsel, and Time destroys countless cosmic shells, ever irresistibly mighty!”
 
 ### Explanation
 
@@ -2126,7 +2126,7 @@ Just as people prize silkworms for producing fine silk, Bhuśuṇḍi prizes his
 
 ### Meaning
 
-“The true self-interest of a living soul is this: love for Rāma’s feet in thought, word, and deed! That body alone is pure and handsome in which, having obtained it, one worships Raghubīra! Poets and sages praise not him who, though obtaining a body like Brahmā’s, remains averse to Rāma! In this body Rāma-bhakti sprouted in my heart—therefore, master, it is supremely dear to me! I do not abandon this body, having the boon of dying at will (*icchā-maraṇa*), because the Vedas declare no worship is possible without a body! At first delusion ruined me sorely; averse to Rāma, I never slept in peace! Many births and many deeds I performed—yoga, *japa*, austerity, sacrifice, and charity! In what womb was I not born, King of birds, wandering round and round in the world! I tried every religious act, Lord, yet I never became happy as I am now! Master, I remember many births—by Śiva’s grace delusion has not clouded my mind!”
+“The true self-interest of a living soul is this: love for Rāma’s feet in thought, word, and deed! That body alone is pure and handsome in which, having obtained it, one worships Raghubīra! Poets and sages praise not him who, though obtaining a body like Brahmā’s, remains averse to Rāma! In this body Rāma-bhakti sprouted in my heart—therefore, master, it is supremely dear to me! I do not abandon this body, having the boon of dying at will (*icchā-maraṇa*), because the Vedas declare no worship is possible without a body! At first delusion ruined me sorely; averse to Rāma, I never slept in peace! Over many births I practised many disciplines—yoga, *japa*, austerity, sacrifice, and charity! In what womb was I not born, King of birds, wandering round and round in the world! I tried every religious act, Lord, yet I never became happy as I am now! Master, I remember many births—by Śiva’s grace delusion has not clouded my mind!”
 
 ### Explanation
 
@@ -2170,7 +2170,7 @@ Bhuśuṇḍi introduces an extended traditional critique of the Kali age (*kali
 
 ### Meaning
 
-“No *varṇa-dharma* and no four *āśramas*—all men and women devoted to opposing the Vedas! Brāhmaṇas sellers of the Vedas, kings devourers of their subjects—no one obeyed Vedic ordinance! Whatever pleased anyone became the right path; whoever rattled his cheeks became a scholar! Whoever practiced deceitful ventures and hypocrisy—everyone called him a saint! Clever was he who stole others’ wealth; whoever put on sanctimony was deemed a great observer of right conduct! Whoever told lies and excelled in mocking jests was praised in Kaliyuga as virtuous! Whoever lacked proper conduct and abandoned the Vedic path—in Kaliyuga he was accounted a knower and ascetic! Whoever grew huge fingernails and matted hair—he was famed as a great ascetic in the Kali age!”
+“No *varṇa-dharma* and no four *āśramas*—all men and women devoted to opposing the Vedas! Brāhmaṇas sellers of the Vedas, kings devourers of their subjects—no one obeyed Vedic ordinance! Whatever pleased anyone became the right path; anyone who boasted loudly passed for a scholar! Whoever practiced deceitful ventures and hypocrisy—everyone called him a saint! Clever was he who stole others’ wealth; whoever put on sanctimony was deemed a great observer of right conduct! Whoever told lies and excelled in mocking jests was praised in Kaliyuga as virtuous! Whoever lacked proper conduct and abandoned the Vedic path—in Kaliyuga he was accounted a knower and ascetic! Whoever grew huge fingernails and matted hair—he was famed as a great ascetic in the Kali age!”
 
 ### Explanation
 
@@ -2202,7 +2202,7 @@ Tulsīdās lists severe disruptions of traditional *varṇāśrama* and househol
 
 ### Meaning
 
-“Without babbling of ‘Brahmā-knowledge,’ women and men speak of nothing else—yet out of greed, for a mere cowrie shell, they slay Brāhmaṇas and gurus! (99a)
+“Women and men speak of nothing but knowledge of Brahman—yet out of greed, for a mere cowrie shell, they slay Brāhmaṇas and gurus! (99a)
 
 Śūdras wrangle with Brāhmaṇas: ‘Are we any inferior to you?! Whoever knows Brahman is the true Brāhmaṇa!’—and scold them with glaring eyes! (99b)”
 
@@ -2214,7 +2214,7 @@ Bhuśuṇḍi depicts widespread populist Vedāntic slogans divorced from moral 
 
 ### Meaning
 
-“Lechers after others’ wives, clever at deceit, tangled in delusion, malice, and possessiveness—those very men pass as non-dualist (*abhedavādī*) knowers! Such was the Kaliyuga spectacle I saw! Ruined themselves, they also ruin whoever anywhere upholds the true path! For *kalpa* after *kalpa* they fall one by one into hell who find fault with the Vedas through sophistic argument! Men of lower castes—oil-pressers, potters, dog-eaters, Kirātas, Kols, and distillers—when their wife dies and household wealth is lost, shave their heads and turn *saṃnyāsīs*! They make Brāhmaṇas worship them, ruining both worlds with their own hands! Meanwhile Brāhmaṇas are illiterate, greedy, lustful, devoid of right conduct, fools, husbands of low women! Śūdras perform varied *japa*, austerities, and vows, and seated on high seats expound Purāṇas! All men invent self-made customs; the boundless unrighteousness defies description!”
+“Lechers after others’ wives, clever at deceit, tangled in delusion, malice, and possessiveness—those very men pass as non-dualist (*abhedavādī*) knowers! Such was the Kaliyuga spectacle I saw! Ruined themselves, they also ruin whoever anywhere upholds the true path! Those who use sophistry to attack the Vedas spend an entire *kalpa* in each successive hell. Men of lower castes—oil-pressers, potters, dog-eaters, Kirātas, Kols, and distillers—when their wife dies and household wealth is lost, shave their heads and turn *saṃnyāsīs*! They make Brāhmaṇas worship them, ruining both worlds with their own hands! Meanwhile Brāhmaṇas are illiterate, greedy, lustful, devoid of right conduct, fools, husbands of Śūdra women! Śūdras perform varied *japa*, austerities, and vows, and seated on high seats expound Purāṇas! All men invent self-made customs; the boundless unrighteousness defies description!”
 
 ### Explanation
 
@@ -2236,7 +2236,7 @@ Bhuśuṇḍi attributes Kaliyuga’s suffering to abandoning scriptural *bhakti
 
 ### Meaning
 
-“Ascetics (*yatīs*) adorn mansions at great expense; sense-objects stole their minds and no detachment remained! Hermits grew wealthy while householders grew destitute—dear friend, the oddities of Kali cannot be told! Men drive virtuous, well-born wives from home and bring in slave-girls (*cerī*), losing all moral bounds! Sons obey mother and father only until they behold a woman’s face; from the moment his in-laws’ house grows dear, his own family becomes like enemies! Kings are devoted to sin, devoid of righteousness, constantly tormenting subjects with fines and taxes! Only the rich are counted noble-born; wearing only the sacred thread marks a Brāhmaṇa, and nakedness marks an ascetic! Whoever honors neither Purāṇa nor Veda is truly accounted a saint and servant of Hari in Kali! Hosts of poets, yet no patron has been heard of in the world; crowds of faultfinders, and not one virtuous connoisseur! In Kali famine strikes again and again; without grain, all distressed people perish!”
+“Ascetics (*yatīs*) adorn mansions at great expense; sense-objects stole their minds and no detachment remained! Hermits grew wealthy while householders grew destitute—dear friend, the oddities of Kali cannot be told! Men drive virtuous, well-born wives from home and bring in slave-girls (*cerī*), losing all moral bounds! Sons obey mother and father only until they behold a woman’s face; as soon as they grow fond of their wives’ families, they see their own kin as enemies! Kings are devoted to sin, devoid of righteousness, constantly tormenting subjects with fines and taxes! Even the corrupt are counted noble if they are rich; wearing only the sacred thread marks a Brāhmaṇa, and nakedness marks an ascetic! Whoever honors neither Purāṇa nor Veda is truly accounted a saint and servant of Hari in Kali! Hosts of poets, yet no patron has been heard of in the world; crowds of faultfinders, and not one virtuous connoisseur! In Kali famine strikes again and again; without grain, all distressed people perish!”
 
 ### Explanation
 
@@ -2258,11 +2258,11 @@ Even outward religious acts become *tāmasika* (driven by ego or harm), producin
 
 ### Meaning
 
-“Women have no ornament save their hair, and suffer intense hunger; penniless, sorrowful, yet full of manifold possessiveness! Fools crave happiness without devotion to *dharma*, shallow-minded, harsh, devoid of tenderness! (1) Men are tormented by disease with no enjoyment anywhere, full of causeless pride and hostility! Brief is life—a span of fifteen or ten years—yet their expectation of pride imagines they will not perish even at the *kalpa*’s end! (2) The Kali age has reduced humans to wretchedness; none respects sister or daughter! Neither contentment, discernment, nor coolness of heart—high and low alike have all become beggars! (3) Envy, harsh speech, and greed brim full, and equanimity has vanished; all people have grown grief-stricken and parted, and *varṇāśrama* duties and conduct have perished! (4) Neither self-control, charity, compassion, nor intelligence—dullness and cheating of others abound exceedingly! All men and women live merely to pamper the body, and slanderers of others fill the earth!” (5)
+“Women have no ornament save their hair, and suffer intense hunger; penniless, sorrowful, yet full of manifold possessiveness! Fools crave happiness without devotion to *dharma*, shallow-minded, harsh, devoid of tenderness! (1) Men are tormented by disease with no enjoyment anywhere, full of causeless pride and hostility! Life lasts only ten or fifteen years, yet their pride and hopes outlast even the end of the aeon. (2) The Kali age has reduced humans to wretchedness; none respects sister or daughter! Neither contentment, discernment, nor coolness of heart—high and low alike have all become beggars! (3) Envy, harsh speech, and greed brim full, and equanimity has vanished; people feel no grief even at parting, and *varṇāśrama* duties and conduct have perished! (4) Neither self-control, charity, compassion, nor intelligence—dullness and cheating of others abound exceedingly! All men and women live merely to pamper the body, and slanderers of others fill the earth!” (5)
 
 ### Explanation
 
-These five *tomara* stanzas complete the bleak portrait of Kaliyuga poverty, shortened lifespan, moral coarseness, and universal begging.
+Bhuśuṇḍi describes the poverty and hardness of heart he saw in the Kali age. The phrase *biyoga bisoka* is read here as indifference to separation. The two numbers in *pañca dasā* can also be read together as fifteen.
 
 ## 7.214
 
@@ -2280,7 +2280,7 @@ Bhuśuṇḍi pivots sharply from despair to Kaliyuga’s supreme redeeming grac
 
 ### Meaning
 
-“In Kṛtayuga all were yogīs and knowers who crossed worldly existence by meditating on Hari; in Tretā men performed varied sacrifices, dedicated actions to the Lord, and crossed existence; in Dvāpara men worshipped Raghupati’s feet and crossed existence—no other means existed! In Kaliyuga, Hari’s multitude of virtues alone—by singing them, mortals reach the bottom/far shore of existence! In Kaliyuga neither yoga, nor sacrifice, nor knowledge—the sole support is singing Rāma’s virtues! Casting aside all other reliances, whoever worships Rāma and lovingly sings His virtues crosses worldly existence without any doubt—manifest is the glory of the Name in Kali! And Kali has one more sacred wonder: mental good deeds bear fruit, while mental sins do not!”
+“In Kṛtayuga all were yogīs and knowers who crossed worldly existence by meditating on Hari; in Tretā men performed varied sacrifices, dedicated actions to the Lord, and crossed existence; in Dvāpara men worshipped Raghupati’s feet and crossed existence—no other means existed! In Kaliyuga, Hari’s multitude of virtues alone—by singing them, mortals fathom the ocean of existence! In Kaliyuga neither yoga, nor sacrifice, nor knowledge—the sole support is singing Rāma’s virtues! Casting aside all other reliances, whoever worships Rāma and lovingly sings His virtues crosses worldly existence without any doubt—manifest is the glory of the Name in Kali! And Kali has one more sacred wonder: mental good deeds bear fruit, while mental sins do not!”
 
 ### Explanation
 
@@ -2324,7 +2324,7 @@ Resuming his autobiography, Bhuśuṇḍi explains that a Kaliyuga famine drove 
 
 ### Meaning
 
-“I went to Ujjain, listen, foe of serpents—wretched, impure, impoverished, and distressed! After a time I gained some wealth, and there again I practiced service of Śambhu. There lived a Brāhmaṇa who constantly worshipped Vedic Śiva—he had no other occupation; a supreme saint, knower of supreme truth, worshipper of Śambhu, yet not a reviler of Hari! I served him while harboring deceit; that Brāhmaṇa was compassionate, an abode of utmost *nīti*. Seeing my outward humility, lord, the Brāhmaṇa taught me like a son! That excellent Brāhmaṇa gave me Śiva’s mantra and imparted wholesome instruction in many ways. Going to Śiva’s temple I repeated the mantra, while arrogance and ego swelled in my heart!”
+“I went to Ujjain, listen, foe of serpents—wretched, impure, impoverished, and distressed! After a time I gained some wealth, and there again I practiced service of Śambhu. There lived a Brahmin versed in the Vedas who constantly worshipped Śiva—he had no other occupation; a supreme saint, knower of supreme truth, worshipper of Śambhu, yet not a reviler of Hari! I served him while harboring deceit; that Brāhmaṇa was compassionate, an abode of utmost *nīti*. Seeing my outward humility, lord, the Brāhmaṇa taught me like a son! That excellent Brāhmaṇa gave me Śiva’s mantra and imparted wholesome instruction in many ways. Going to Śiva’s temple I repeated the mantra, while arrogance and ego swelled in my heart!”
 
 ### Explanation
 
@@ -2334,7 +2334,7 @@ Moving to Ujjain, Bhuśuṇḍi gains a saintly Śaiva-Brāhmaṇa guru who wors
 
 ### Meaning
 
-“Wicked, choked with filth, dull-witted, and deluded by low birth, I burned with envy at seeing Hari’s devotees and Brāhmaṇas, and bore malice toward Viṣṇu! (105a)
+“Wicked, my mind full of impurity, low in caste and under the sway of delusion, I burned with envy at seeing Hari’s devotees and Brāhmaṇas, and bore malice toward Viṣṇu! (105a)
 
 My guru instructed me daily, pained at seeing my conduct—yet extreme anger flared in me; can sound counsel ever please a hypocrite?” (105b)
 
@@ -2368,7 +2368,7 @@ The saintly guru forgives the slight immediately, but Śiva Himself intervenes t
 
 ### Meaning
 
-“Inside the temple a celestial voice spoke: ‘Hey, luckless, ignorant, arrogant wretch! Although your guru feels no anger—supremely compassionate, with true wisdom in heart—still, fool, I shall pronounce a curse upon you: opposition to righteous bounds (*nīti*) pleases me not! If I do not punish you, villain, my Vedic path will be corrupted! Those fools who bear malice toward their guru fall into Raurava hell for ten million *yugas*, and then take bodies in animal wombs, suffering pain for ten thousand births! You sat there like a python, sinner—become a serpent, you wretch whose mind is clouded with filth! Go dwell inside the hollow of a great tree, vilest of the vile, having met this base downfall!’”
+“Inside the temple a celestial voice spoke: ‘Hey, luckless, ignorant, arrogant wretch! Although your guru feels no anger—supremely compassionate, with true wisdom in heart—still, fool, I shall pronounce a curse upon you: opposition to righteous bounds (*nīti*) pleases me not! If I do not punish you, villain, my Vedic path will be corrupted! Those fools who bear malice toward their guru fall into Raurava hell for ten million *yugas*, and then take birth throughout the three worlds, suffering pain for ten thousand births! You sat there like a python, sinner—become a serpent, you wretch whose mind is clouded with filth! Go dwell inside the hollow of a great tree, vilest of the vile, having met this base downfall!’”
 
 ### Explanation
 
@@ -2390,7 +2390,7 @@ Far from feeling vindicated, the compassionate guru collapses in grief for his c
 
 ### Meaning
 
-“I bow to the Sovereign, Lord of all, embodiment of *nirvāṇa*, all-pervading Brahman, embodiment of the Veda—abiding in His own nature, attributeless, free from mental constructs, desireless, sky of pure consciousness clad in space, Him I worship! Formless, root of *Oṃkāra*, the Fourth state (*turīya*), beyond speech, knowledge, and senses, Lord, Mountain-king—terrifying, Time of great Time, compassionate, mine of virtues, beyond *saṃsāra*, to Him I bow! Fair as a snowy mountain, profound, body radiant with the splendor of ten million Cupids, lovely Gaṅgā rippling atop His shimmering crown, crescent moon shining on His brow and serpents at His neck; swinging earrings, lovely brows and large eyes, smiling countenance, blue-throated, compassionate, clad in lion’s skin, garlanded with skulls—beloved Śaṅkara, Lord of all, I worship! Fierce, supreme, fearless, Supreme Lord, indivisible, unborn, shining like ten million suns, uprooter of the threefold misery (*trayaḥ-śūla*) holding trident in hand—Lord of Bhavānī, attainable through love, I worship! Beyond phases, auspicious, destroyer at the *kalpa*’s end, ever giver of bliss to the virtuous, Foe of Tripura, dense Consciousness-Bliss, remover of delusion—be gracious, be gracious, Lord, enemy of Cupid! So long as men worship not the lotus feet of Umā’s Lord in this world or the next, there is no happiness, peace, or destruction of torment; be gracious, Lord, abode of all beings! I know neither yoga, *japa*, nor ritual worship—ever and always I bow to You, Śambhu! Tormented by the flood of old age, birth, and sorrows, Lord, protect this distressed suppliant—I bow to You, Sovereign Śambhu!”
+“I bow to the Sovereign, Lord of all, embodiment of *nirvāṇa*, all-pervading Brahman, embodiment of the Veda—abiding in His own nature, attributeless, free from mental constructs, desireless, sky of pure consciousness clad in space, Him I worship! Formless, root of *Oṃkāra*, the Fourth state (*turīya*), beyond speech, knowledge, and senses, Lord, Mountain-king—terrifying, Time of great Time, compassionate, mine of virtues, beyond *saṃsāra*, to Him I bow! Fair as a snowy mountain, profound, body radiant with the splendor of ten million Cupids, lovely Gaṅgā rippling atop His shimmering crown, crescent moon shining on His brow and serpents at His neck; swinging earrings, lovely brows and large eyes, smiling countenance, blue-throated, compassionate, clad in lion’s skin, garlanded with skulls—beloved Śaṅkara, Lord of all, I worship! Fierce, supreme, fearless, Supreme Lord, indivisible, unborn, shining like ten million suns, uprooter of the threefold misery (*trayaḥ-śūla*) holding trident in hand—Lord of Bhavānī, attainable through love, I worship! Beyond phases, auspicious, destroyer at the *kalpa*’s end, ever giver of bliss to the virtuous, Foe of Tripura, embodiment of consciousness and bliss, remover of delusion—be gracious, be gracious, Lord, enemy of Cupid! So long as men worship not the lotus feet of Umā’s Lord in this world or the next, there is no happiness, peace, or destruction of torment; be gracious, Lord, abode of all beings! I know neither yoga, *japa*, nor ritual worship—ever and always I bow to You, Śambhu! I burn in the flood of suffering that comes with old age and birth. Lord Śambhu, protect me in my distress!”
 
 ### Explanation
 
@@ -2426,7 +2426,7 @@ Asked to choose a boon, the guru asks for devotion first and then begs Śiva to 
 
 ### Meaning
 
-“‘Do that whereby his supreme welfare may come about, O Treasure-house of Compassion!’ Hearing the Brāhmaṇa’s speech steeped in concern for another’s good, a celestial voice sounded: ‘So be it! Although he committed a terrible sin and I cursed him in wrath, still, seeing your saintliness, I shall bestow special grace upon him! Forgiving Brāhmaṇas who work for others’ welfare are as dear to me as the Slayer of Khara! My curse, Brāhmaṇa, shall not go in vain: he must certainly pass through a thousand births—yet the unbearable agony of birth and death shall not touch him even slightly! In no birth shall his knowledge vanish—hear my authoritative word, Śūdra: your next birth shall be in Raghupati’s city (Avadha), and you shall set your mind on serving me; by the power of that city and my grace, Rāma-bhakti will sprout in your heart! Listen now to my true words, brother: the vow of serving Brāhmaṇas pleases Hari! Never again insult a Brāhmaṇa; know saints to be equal to Ananta (the Infinite Lord)! Neither Indra’s thunderbolt, my huge trident, Yama’s rod, nor Hari’s dread discus can slay one—yet the fire of hostility toward Brāhmaṇas burns him to ashes! Keep this discrimination in mind, and nothing in the world will be hard for you to attain. And one more blessing of mine: your movement everywhere shall be unobstructed (*apratihata gati*)!’”
+“‘Do that whereby his supreme welfare may come about, O Treasure-house of Compassion!’ Hearing the Brāhmaṇa’s speech steeped in concern for another’s good, a celestial voice sounded: ‘So be it! Although he committed a terrible sin and I cursed him in wrath, still, seeing your saintliness, I shall bestow special grace upon him! Forgiving Brāhmaṇas who work for others’ welfare are as dear to me as the Slayer of Khara! My curse, Brāhmaṇa, shall not go in vain: he must certainly pass through a thousand births—yet the unbearable agony of birth and death shall not touch him even slightly! In no birth shall his knowledge vanish—hear my authoritative word, Śūdra: you were born in Rāma’s city and then set your heart on serving me; by the power of that city and my grace, Rāma-bhakti will sprout in your heart! Listen now to my true words, brother: the vow of serving Brāhmaṇas pleases Hari! Never again insult a Brāhmaṇa; know saints to be equal to Ananta (the Infinite Lord)! Even one who survives the blows of Indra’s thunderbolt, my great trident, the rod of Death and Hari’s terrible discus burns in the fire of hostility to Brahmins. Keep this discrimination in mind, and nothing in the world will be hard for you to attain. And one more blessing of mine: your movement everywhere shall be unobstructed (*apratihata gati*)!’”
 
 ### Explanation
 
@@ -2456,7 +2456,7 @@ Like changing clothes (echoing *Bhagavad-gītā* 2.22), Bhuśuṇḍi glides pai
 
 ### Explanation
 
-In his final human birth as a Brāhmaṇa, Bhuśuṇḍi becomes an ascetic wanderer seeking *saguṇa* vision of Rāma, dissatisfied with every sage’s purely *nirguṇa* Advaita teaching.
+Bhuśuṇḍi remembers his teacher’s gentleness with pain because he insulted him. His last human birth is as a Brahmin. The first word here, *trijaga*, literally suggests the three worlds. In this list alongside gods and men, “animal” assumes *tiryag*. The same difficulty occurs in the curse at 7.223.
 
 ## 7.231
 
@@ -2510,9 +2510,9 @@ Annoyed by Bhuśuṇḍi’s stubbornness and skepticism, Lomaśa curses him to 
 
 ### Meaning
 
-“Immediately I became a crow, then bowed my head at the sage’s feet, and remembering Rāma, jewel of Raghu’s line, joyfully flew off! (112a)
+“Immediately I became a crow, then bowed my head at the sage’s feet, and remembering Rāma, jewel of Raghu’s line, joyfully flew off!” (112a)
 
-Umā, those devoted to Rāma’s feet, free from lust, pride, and anger, behold the whole world as full of their own Lord—with whom could they quarrel?” (112b)
+Śiva said, “Umā, those devoted to Rāma’s feet, free from lust, pride, and anger, behold the whole world as full of their own Lord—with whom could they quarrel?” (112b)
 
 ### Explanation
 
@@ -2522,7 +2522,7 @@ Because Bhuśuṇḍi bears no resentment, Śiva notes how true devotees see Rā
 
 ### Meaning
 
-“Listen, King of birds: the seer had no fault—the Ornament of Raghu’s race prompts every heart! Turning the sage’s mind simple, the Treasure-house of Compassion tested my love! Seeing me to be His own servant in thought, word, and deed, the Lord turned the sage’s mind back! Seeing my great forbearance and extraordinary faith in Rāma’s feet, in extreme wonder repenting again and again, the sage respectfully called me back! He consoled me in many ways and joyfully imparted the Rāma-mantra! The compassionate sage taught me meditation upon the child-form of Rāma—lovely and blissful, which pleased me exceedingly, as I told you first! The sage kept me there for some time and then recited the *Rāmacaritamānasa*! Respectfully he told me this story and then spoke charming words: ‘This lovely, hidden Lake of Rāma’s Exploits, dear one, I obtained by Śambhu’s grace! Knowing you to be Rāma’s true devotee, I have expounded it all to you! Never tell it, dear one, to those in whose hearts Rāma-bhakti dwells not!’ The sage instructed me in many ways, and I lovingly bowed my head at his feet. Touching my head with his lotus hand, the great sage joyfully gave his blessing: ‘Now by my grace unbroken Rāma-bhakti shall abide forever in your heart!’”
+“Listen, King of birds: the seer had no fault—the Ornament of Raghu’s race prompts every heart! Clouding the sage’s understanding, the Treasure-house of Compassion tested my love! Seeing me to be His own servant in thought, word, and deed, the Lord turned the sage’s mind back! Seeing my great forbearance and extraordinary faith in Rāma’s feet, in extreme wonder repenting again and again, the sage respectfully called me back! He consoled me in many ways and joyfully imparted the Rāma-mantra! The compassionate sage taught me meditation upon the child-form of Rāma—lovely and blissful, which pleased me exceedingly, as I told you first! The sage kept me there for some time and then recited the *Rāmacaritamānasa*! Respectfully he told me this story and then spoke charming words: ‘This lovely, hidden Lake of Rāma’s Exploits, dear one, I obtained by Śambhu’s grace! Knowing you to be Rāma’s true devotee, I have expounded it all to you! Never tell it, dear one, to those in whose hearts Rāma-bhakti dwells not!’ The sage instructed me in many ways, and I lovingly bowed my head at his feet. Touching my head with his lotus hand, the great sage joyfully gave his blessing: ‘Now by my grace unbroken Rāma-bhakti shall abide forever in your heart!’”
 
 ### Explanation
 
@@ -2544,7 +2544,7 @@ Lomaśa’s blessings explain both Bhuśuṇḍi’s survival across *kalpas* an
 
 ### Meaning
 
-“‘Time, Karma, *guṇas*, defects, and innate nature—no sorrow whatsoever shall ever touch you! All the diverse lovely mysteries of Rāma, hidden and manifest, histories and Purāṇas, you shall know without toil, and may ever-new love grow for Rāma’s feet! Whatever wish you form in mind, by Hari’s grace nothing shall be hard to obtain!’ Upon hearing the sage’s blessing, listen, steadfast-minded one, a deep voice of Brahmā sounded from the sky: ‘True are your words, wise sage—this is my devotee in deed, mind, and speech!’ Hearing the heavenly voice, joy filled me; drowned in love, all doubt vanished! Offering homage and taking leave of the sage, bowing again and again at his lotus feet, joyfully I came to this hermitage and by the Lord’s grace received that rare boon! Listen, Sovereign of birds: while I have dwelt here, twenty-seven *kalpas* have passed! Ceaselessly I sing Raghupati’s virtues, and wise birds listen respectfully. Whenever in Avadhapurī Raghubīra assumes a human body for devotees’ sake, every time I go and dwell in Rāma’s city, behold His childhood sports, and gain bliss; then keeping Rāma’s child-form in my heart, I return to my own hermitage, King of birds! Thus I have told you the entire story of why I received a crow’s body; I have answered all your questions, dear friend—immense indeed is the glory of Rāma-bhakti!’”
+“‘Time, Karma, *guṇas*, defects, and innate nature—no sorrow whatsoever shall ever touch you! All the diverse lovely mysteries of Rāma, hidden and manifest, histories and Purāṇas, you shall know without toil, and may ever-new love grow for Rāma’s feet! Whatever wish you form in mind, by Hari’s grace nothing shall be hard to obtain!’ Upon hearing the sage’s blessing, listen, steadfast-minded one, a deep divine voice sounded from the sky. ‘May your words come true, wise sage—this is my devotee in deed, mind, and speech!’ Hearing the heavenly voice, joy filled me; drowned in love, all doubt vanished! Offering homage and taking leave of the sage, bowing again and again at his lotus feet, joyfully I came to this hermitage and by the Lord’s grace received that rare boon! Listen, Sovereign of birds: while I have dwelt here, twenty-seven *kalpas* have passed! Ceaselessly I sing Raghupati’s virtues, and wise birds listen respectfully. Whenever in Avadhapurī Raghubīra assumes a human body for devotees’ sake, every time I go and dwell in Rāma’s city, behold His childhood sports, and gain bliss; then keeping Rāma’s child-form in my heart, I return to my own hermitage, King of birds! Thus I have told you the entire story of why I received a crow’s body; I have answered all your questions, dear friend—immense indeed is the glory of Rāma-bhakti!”
 
 ### Explanation
 
@@ -2610,7 +2610,7 @@ Bhuśuṇḍi now transitions from the *nārī-varga* allegory to the supreme ph
 
 ### Meaning
 
-“Listen, dear friend, to this ineffable story—it can be understood, yet cannot be fully told! The living soul (*jīva*) is an imperishable portion (*aṃśa*) of God—conscious, stainless, naturally a heap of bliss. Yet it fell under Māyā’s sway, master, tied up like a parrot or a monkey! A knot (*granthi*) has formed between inert matter (*jaḍa*) and consciousness (*cetana*)—though false, it is exceedingly hard to untie! From then on the soul became a transmigrating creature; the knot comes not untied, nor does it become happy. Vedas and Purāṇas have stated many means, yet it unties not—rather, it tangles tighter and tighter! Inside the soul’s heart lies dense darkness of delusion—how to untie the knot cannot even be seen! Only when God brings about a rare conjunction does it sometimes get untangled: if by Hari’s grace lovely *sāttvika* faith (*śraddhā*) like a cow comes to dwell in the heart; boundless *japa*, austerity, vows, restraints, and observances—whatever auspicious righteous practices Scripture teaches—when that cow grazes on those green grasses, and finding the young calf of loving feeling (*bhāva*) lets down her milk! With the hobble-rope of withdrawal (*nivṛtti*), the pail of trust (*viśvāsa*), and the pure mind as her own servant-milkman, brother, one milks the milk of supreme *dharma* and simmers it over the fire of desirelessness (*akāma*)! Then one cools it with the breeze of contentment, sets it with the yogurt-starter of patience (*dhṛti*) and tranquility (*śama*), churns it in joy (*muditā*) with the churning-stick of discernment (*vicāra*), the post of self-control (*dama*), and the rope of true, good speech—and thus churning, one extracts the fresh butter of spotless, charming, supremely pure detachment (*virāga*)!”
+“Listen, dear friend, to this ineffable story—it can be understood, yet cannot be fully told! The living soul (*jīva*) is an imperishable portion (*aṃśa*) of God—conscious, stainless, naturally a heap of bliss. Yet it fell under Māyā’s sway, master, tied up like a parrot or a monkey! A knot (*granthi*) has formed between inert matter (*jaḍa*) and consciousness (*cetana*)—though false, it is exceedingly hard to untie! From then on the soul became a transmigrating creature; the knot comes not untied, nor does it become happy. Vedas and Purāṇas have stated many means, yet it unties not—rather, it tangles tighter and tighter! Inside the soul’s heart lies dense darkness of delusion—how to untie the knot cannot even be seen! Only when God brings about a rare conjunction does it sometimes get untangled: if by Hari’s grace lovely *sāttvika* faith (*śraddhā*) like a cow comes to dwell in the heart; boundless *japa*, austerity, vows, restraints, and observances—whatever auspicious righteous practices Scripture teaches—when that cow grazes on those green grasses, and finding the young calf of loving feeling (*bhāva*) lets down her milk! With the hobble-rope of withdrawal (*nivṛtti*), the pail of trust (*viśvāsa*), and the pure mind as the cowherd in one’s service, brother, one milks the milk of supreme *dharma* and simmers it over the fire of desirelessness (*akāma*)! Then one cools it with the breeze of contentment and the coolness of forbearance, sets it with the yogurt-starter of patience (*dhṛti*) and tranquility (*śama*), churns it in joy (*muditā*) with the churning-stick of discernment (*vicāra*), the post of self-control (*dama*), and the rope of true, good speech—and thus churning, one extracts the fresh butter of spotless, charming, supremely pure detachment (*virāga*)!”
 
 ### Explanation
 
@@ -2620,7 +2620,7 @@ In the first stage of the *Jñāna-dīpa* allegory, Bhuśuṇḍi traces the spi
 
 ### Meaning
 
-“Then kindling the fire of yoga and placing good and bad karmas as fuel upon it, one clarifies the butter; when the foam of possessiveness (*mamatā*) burns away, the intellect receives pure clarified butter (*jñāna-ghṛta*)! (117a)
+“Then kindling the fire of yoga and placing good and bad karmas as fuel upon it, one clarifies the butter; as the impurity of possessiveness burns away, the intellect cools the clarified butter of knowledge (*jñāna-ghṛta*)! (117a)
 
 Obtaining that pure ghee of spiritual wisdom, the intellect (*vijñāna-rūpiṇī buddhi*) fills the lamp of consciousness (*citta*) and sets it firmly upon the lampstand of equanimity (*samatā*)! (117b)
 
@@ -2636,7 +2636,7 @@ The butter of detachment is clarified in yoga’s fire into the *ghee* of *jñā
 
 ### Meaning
 
-“The unbroken thought-wave (*vṛtti*) ‘I am He’ (*so’ham asmi*) is that supremely radiant flame of the lamp! Brightly shines the bliss of Self-realization (*ātma-anubhava*), and then error and duality—the root of worldly existence—perish! The mighty household of ignorance (*avidyā*), boundless darkness of delusion and the rest, vanishes! Then that intellect, receiving the light, sits within the chamber of the heart and unties the knot (*granthi*)! If it succeeds in untying that knot, then this soul becomes fulfilled! Yet the moment she sees the knot being untied, King of birds, Māyā creates countless obstacles: she dispatches many powers and prosperities (*ṛddhi-siddhi*), brothers, who come and display greed to the intellect! With art, force, and guile they draw near and try to blow out the lamp with the breeze of their garment’s hem! If the intellect is supremely wise, she glances not at them, knowing them harmful. Even if those obstacles hinder not the intellect, then the sense-deities (*suras*) create trouble! In the many doors and lattice-windows of the senses sit those deities keeping their posts; the moment they see the wind of sense-objects (*viṣaya-bayārī*) blowing, they stubbornly fling open the shutters! As soon as that gale enters the chamber of the heart, it blows out the lamp of realized wisdom! The knot remained untied, the light vanished, and the intellect grew agitated under the gust of sense-pleasures! The sense-deities like not knowledge—their love is always for sensual enjoyment! Once the wind of sense-objects has bewildered the intellect, who can light that lamp a second time in the same way?”
+“The unbroken thought-wave (*vṛtti*) ‘I am He’ (*so’ham asmi*) is that supremely radiant flame of the lamp! Brightly shines the bliss of Self-realization (*ātma-anubhava*), and then error and duality—the root of worldly existence—perish! The mighty household of ignorance (*avidyā*), boundless darkness of delusion and the rest, vanishes! Then that intellect, receiving the light, sits within the chamber of the heart and unties the knot (*granthi*)! If it succeeds in untying that knot, then this soul becomes fulfilled! Yet the moment she sees the knot being untied, King of birds, Māyā creates countless obstacles: she dispatches many powers and prosperities (*ṛddhi-siddhi*), brother, to tempt the intellect! With art, force, and guile they draw near and try to blow out the lamp with the breeze of their garment’s hem! If the intellect is supremely wise, she glances not at them, knowing them harmful. Even if those obstacles hinder not the intellect, then the sense-deities (*suras*) create trouble! In the many doors and lattice-windows of the senses sit those deities keeping their posts; the moment they see the wind of sense-objects (*viṣaya-bayārī*) blowing, they stubbornly fling open the shutters! As soon as that gale enters the chamber of the heart, it blows out the lamp of realized wisdom! The knot is still tied, the light is gone, and the intellect grows agitated under the gust of sense-pleasures! The sense-deities like not knowledge—their love is always for sensual enjoyment! Once the wind of sense-objects has bewildered the intellect, who can light that lamp a second time in the same way?”
 
 ### Explanation
 
@@ -2658,7 +2658,7 @@ Bhuśuṇḍi summarizes why unaided *jñāna* is precarious—calling its succe
 
 ### Meaning
 
-“The path of knowledge is like the edge of a razor—no delay in falling, King of birds! Whoever traverses the path without obstacle attains the supreme state of *kaivalya*. Supremely hard to reach is that highest state of *kaivalya*, as saints, Purāṇas, Vedas, and Āgamas declare; yet by worshipping Rāma, master, that very liberation comes unasked, by force! Just as water cannot remain without land, try as one might in ten million ways, so the bliss of liberation (*mokṣa-sukha*), listen, King of birds, cannot abide if it forsakes Hari-bhakti! Reflecting thus, wise devotees of Hari disregard mere *mokṣa* and remain captivated by *bhakti*! By practicing devotion, without toil or effort, ignorance—the root of *saṃsāra*—perishes! One eats food for the sake of satisfaction, and the digestive fire digests it of itself! So easy and joyful is this Hari-bhakti—who is so foolish that it pleases him not?”
+“The path of knowledge is like the edge of a sword—no delay in falling, King of birds! Whoever traverses the path without obstacle attains the supreme state of *kaivalya*. Supremely hard to reach is that highest state of *kaivalya*, as saints, Purāṇas, Vedas, and Āgamas declare; yet by worshipping Rāma, master, that very liberation comes unasked, by force! Just as water cannot remain without land, try as one might in ten million ways, so the bliss of liberation (*mokṣa-sukha*), listen, King of birds, cannot abide if it forsakes Hari-bhakti! Reflecting thus, wise devotees of Hari disregard mere *mokṣa* and remain captivated by *bhakti*! By practicing devotion, without toil or effort, ignorance—the root of *saṃsāra*—perishes! One eats food for the sake of satisfaction, and the digestive fire digests it of itself! So easy and joyful is this Hari-bhakti—who is so foolish that it pleases him not?”
 
 ### Explanation
 
@@ -2680,7 +2680,7 @@ Bhuśuṇḍi affirms dual-relational *sevaka-sevya bhakti* as the indispensable
 
 ### Meaning
 
-“I have expounded the doctrine of knowledge; now hear the majesty of the jewel of devotion (*bhakti-maṇi*)! In whose heart, Garuḍa, dwells the lovely wish-gem (*cintāmaṇi*) of Rāma-bhakti, day and night shines supreme light—needing neither lamp, ghee, nor wick! The poverty of delusion comes not near, nor can the wind of greed extinguish it! The mighty darkness of ignorance vanishes, and all hosts of moths are defeated! Wicked lust and the rest approach not him in whose heart devotion abides! Poison turns to nectar and enemies into friends—none finds happiness without that jewel! Nor do the grave diseases of the mind (*mānasa-roga*) afflict him, under whose sway all beings suffer! In whose heart dwells the jewel of Rāma-bhakti, not a trace of sorrow touches him even in a dream! They are the crest-jewels of the wise in the world who make noble effort for this jewel. Though that jewel is manifest in the world, none obtains it without Rāma’s grace! Easy are the means to find it, yet luckless men throw stones in the dark (*bhaṭamere*)! The Vedas and Purāṇas are sacred mountains, and Rāma’s varied tales are lovely mines; discerning good people are the sharp pickaxes, and knowledge and detachment the two eyes, foe of serpents! Whoever searches with loving feeling (*bhāva*) finds the jewel of devotion, mine of all bliss! In my mind, Lord, this conviction stands: Rāma’s servant is greater than Rāma! Rāma is the ocean, while good, steadfast saints are rain-clouds; Hari is the sandalwood tree, and saints the breeze! The fruit of all endeavor is lovely Hari-bhakti—none ever found it without a saint! Reflecting thus, whoever keeps the company of saints finds Rāma-bhakti easy to attain, O bird!”
+“I have expounded the doctrine of knowledge; now hear the majesty of the jewel of devotion (*bhakti-maṇi*)! In whose heart, Garuḍa, dwells the lovely wish-gem (*cintāmaṇi*) of Rāma-bhakti, day and night shines supreme light—needing neither lamp, ghee, nor wick! The poverty of delusion comes not near, nor can the wind of greed extinguish it! The mighty darkness of ignorance vanishes, and all hosts of moths are defeated! Wicked lust and the rest approach not him in whose heart devotion abides! Poison turns to nectar and enemies into friends—none finds happiness without that jewel! Nor do the grave diseases of the mind (*mānasa-roga*) afflict him, under whose sway all beings suffer! In whose heart dwells the jewel of Rāma-bhakti, not a trace of sorrow touches him even in a dream! They are the crest-jewels of the wise in the world who make noble effort for this jewel. Though that jewel is manifest in the world, none obtains it without Rāma’s grace! Easy are the means to find it, yet luckless men throw stones in the dark (*bhaṭamere*)! The Vedas and Purāṇas are sacred mountains, and Rāma’s varied tales are lovely mines; good people know where to dig, sound judgement is the pickaxe, and knowledge and detachment the two eyes, foe of serpents! Whoever searches with loving feeling (*bhāva*) finds the jewel of devotion, mine of all bliss! In my mind, Lord, this conviction stands: Rāma’s servant is greater than Rāma! Rāma is the ocean, while good, steadfast saints are rain-clouds; Hari is the sandalwood tree, and saints the breeze! The fruit of all endeavor is lovely Hari-bhakti—none ever found it without a saint! Reflecting thus, whoever keeps the company of saints finds Rāma-bhakti easy to attain, O bird!”
 
 ### Explanation
 
@@ -2702,11 +2702,11 @@ Bhuśuṇḍi harmonizes *jñāna* and *bhakti*: knowledge and detachment serve 
 
 ### Meaning
 
-Again the King of birds spoke affectionately: “If, Merciful One, you hold favor toward me, Lord, knowing me as your servant, explain seven questions in detail! First tell me, steadfast-minded Lord: which body is rarest of all? What is the greatest sorrow, and what the supreme joy? Ponder and state that briefly too! You know the secret of saints and the wicked—describe their innate natures! Which merit is famed in Scripture as greatest, and tell me which sin is supremely dreadful! And explain the diseases of the mind (*mānasa-roga*), for you are all-knowing and overflowing with grace!” “Listen, dear friend, respectfully and with great love; I shall state these principles briefly: there is no body equal to the human body (*nara-tanu*)—all moving and unmoving beings beg for it! It is the ladder to hell, heaven, and liberation, bestower of auspicious knowledge, detachment, and devotion. Those men who obtain this body yet worship not Hari, becoming enslaved to sense-objects, are the dullest of dullards—throwing away the philosopher’s stone from their hands to take shards of glass in exchange! There is no sorrow in the world equal to poverty, and no joy in the world equal to meeting saints! Benefiting others in word, mind, and body is the innate nature of saints, King of birds; saints endure suffering for others’ welfare, while luckless wicked men exist to cause others pain! Like the birch tree (*bhūrja*), compassionate saints ever endure grave distress in policy to serve others; while the wicked, like hemp (*sana*), bind others—even stripping off their own bark/skin and dying in agony! The wicked harm others without self-interest, like serpents and rats, listen, foe of serpents! They perish while destroying others’ prosperity, just as hailstones dissolve after ruining crops! The rise of wicked men brings distress to the world, like the notoriously base planet Ketu; while the rise of saints brings perpetual joy, bringing bliss to the universe like the moon and the sun! The supreme *dharma* known in Scripture is non-violence (*ahiṃsā*), and there is no sin so heavy as slandering others! Slanderers of Hara and guru become frogs, holding that body for a thousand births! Slanderers of Brāhmaṇas, after suffering many hells, are born in the world in a crow’s body! Arrogant revilers of gods and Vedas fall into Raurava hell! Those addicted to slandering saints become owls, loving the night of delusion, gone from the sun of wisdom! And those fools who slander everyone incarnate as bats! Now listen, dear friend, to the diseases of the mind, from which all people suffer pain: delusion (*moha*) is the root of all ailments, and from it arise numerous sharp colics! Lust is wind (*vāta*), greed is boundless phlegm (*kapha*), and anger is bile (*pitta*) constantly scorching the chest! If these three brothers join in league, agonizing delirium (*sannipāta*) arises! Countless unattainable cravings for sense-objects are all sharp pains—who knows all their names? Possessiveness (*mamatā*) is ringworm, envy (*īrṣyā*) is itch, and elation and dejection are enlarged thyroid glands (*garaha*)! Burning at seeing others’ happiness is consumption (*kṣaya*); wickedness and mental crookedness are leprosy (*kuṣṭha*); egoism (*ahaṅkāra*) is excruciating *ḍamaruā* (glandular pain); hypocrisy, deceit, pride, and arrogance are guinea-worm (*neharuā*)! Craving (*tṛṣṇā*) is colossal dropsy (*udarabṛddhi*), and the three desires (son, wealth, fame) are fierce tertian ague (*tijārī*)! The two kinds of fever are jealousy (*matsara*) and lack of discrimination (*aviveka*)—how far can I enumerate the countless foul diseases?”
+Again the King of birds spoke affectionately: “If, Merciful One, you hold favor toward me, Lord, knowing me as your servant, explain seven questions in detail! First tell me, steadfast-minded Lord: which body is rarest of all? What is the greatest sorrow, and what the supreme joy? Ponder and state that briefly too! You know the secret of saints and the wicked—describe their innate natures! Which merit is famed in Scripture as greatest, and tell me which sin is supremely dreadful! And explain the diseases of the mind (*mānasa-roga*), for you are all-knowing and overflowing with grace!” “Listen, dear friend, respectfully and with great love; I shall state these principles briefly: there is no body equal to the human body (*nara-tanu*)—all moving and unmoving beings beg for it! It is the ladder to hell, heaven, and liberation, bestower of auspicious knowledge, detachment, and devotion. Those men who obtain this body yet worship not Hari, becoming enslaved to sense-objects, are the dullest of dullards—throwing away the philosopher’s stone from their hands to take shards of glass in exchange! There is no sorrow in the world equal to poverty, and no joy in the world equal to meeting saints! Benefiting others in word, mind, and body is the innate nature of saints, King of birds; saints endure suffering for others’ welfare, while luckless wicked men exist to cause others pain! Like the birch tree (*bhūrja*), compassionate saints continually suffer great hardships for the sake of others; while the wicked, like hemp (*sana*), bind others—even at the cost of being stripped of their own skin and dying in agony! The wicked harm others without self-interest, like serpents and rats, listen, foe of serpents! They perish while destroying others’ prosperity, just as hailstones dissolve after ruining crops! The rise of wicked men brings distress to the world, like the notoriously base planet Ketu; while the rise of saints brings perpetual joy, bringing bliss to the universe like the moon and the sun! The supreme *dharma* known in Scripture is non-violence (*ahiṃsā*), and there is no sin so heavy as slandering others! Slanderers of Hara and guru become frogs, holding that body for a thousand births! Slanderers of Brāhmaṇas, after suffering many hells, are born in the world in a crow’s body! Arrogant revilers of gods and Vedas fall into Raurava hell! Those addicted to slandering saints become owls, loving the night of delusion, gone from the sun of wisdom! And those fools who slander everyone incarnate as bats! Now listen, dear friend, to the diseases of the mind, from which all people suffer pain: delusion (*moha*) is the root of all ailments, and from it arise numerous sharp colics! Lust is wind (*vāta*), greed is boundless phlegm (*kapha*), and anger is bile (*pitta*) constantly scorching the chest! If the three combine, brother, agonizing delirium (*sannipāta*) arises! Countless unattainable cravings for sense-objects are all sharp pains—who knows all their names? Possessiveness (*mamatā*) is ringworm, envy (*īrṣyā*) is itch, and elation and dejection are a multitude of swellings (*garaha*)! Burning at seeing others’ happiness is consumption (*kṣaya*); wickedness and mental crookedness are leprosy (*kuṣṭha*); egoism (*ahaṅkāra*) is excruciating *ḍamaruā* (glandular pain); hypocrisy, deceit, pride, and arrogance are guinea-worm (*neharuā*)! Craving (*tṛṣṇā*) is a greatly swollen belly (*udarabṛddhi*), and the three desires (son, wealth, fame) are fierce tertian ague (*tijārī*)! The two kinds of fever are jealousy (*matsara*) and lack of discrimination (*aviveka*)—how far can I enumerate the countless foul diseases?”
 
 ### Explanation
 
-In a grand didactic exchange, Garuḍa poses seven summary questions (rarest body, worst sorrow, highest joy, saint vs wicked nature, highest *dharma*, worst sin, and mental diseases); Bhuśuṇḍi answers crisply—praising *ahiṃsā* as highest *dharma*, *parapīḍā*/*parnindā* as worst sin—and concludes with an astonishing Ayurvedic pathology mapping psychological vices onto *tridoṣa* humors (*vāta*, *kapha*, *pitta*) and physical illnesses.
+Garuḍa asks seven questions about the rarest body, the greatest sorrow and joy, the conduct of saints and the wicked, the highest duty, the worst sin and the illnesses of the mind. Bhuśuṇḍi names nonviolence as the highest duty and slander as the worst sin. He compares desire, greed and anger to wind, phlegm and bile. Some names for bodily ailments in the comparison are uncertain. In the image of hail destroying crops, “crops” reads *sasi* as *sasya*.
 
 ## 7.253
 
@@ -2724,7 +2724,7 @@ Bhuśuṇḍi stresses that external remedies cannot cure these inner Ayurvedic 
 
 ### Meaning
 
-“In this way every creature in the world is diseased—afflicted by grief, joy, fear, attachment, and separation. I have sung just a few of the mental maladies; everyone has them, though rare are those who recognize them! Simply by being recognized, the sinners diminish a little, yet they are not destroyed, tormentors of people! Getting the unwholesome diet of sense-objects, they sprout even in sages’ hearts—what of poor ordinary mortals? By Rāma’s grace all diseases perish if such a therapeutic regimen (*saṃyoga*) comes together: faith in the words of the true guru-physician, this strict diet—having no hope of sense-enjoyment—Rāma-bhakti as the life-restoring *sañjīvanī* root, and a mind full of faith (*śraddhā*) as the medicinal vehicle (*anupāna*)! By this regimen those diseases surely perish; otherwise they depart not through ten million efforts! Know the mind to be cured, master, when the strength of detachment swells within the heart, appetite for noble wisdom increases ever fresh, and the weakness of craving for sense-objects departs! When he bathes in the pure water of knowledge, then Rāma-bhakti fills and abides in the heart! Śiva, Brahmā, Śuka, Sanaka and his brothers, and Nārada—all sages skilled in contemplating Brahman—all hold this single opinion, sovereign of birds: cherish love for Rāma’s lotus feet! Vedas, Purāṇas, and all scriptures declare there is no happiness without Raghupati-bhakti! Sooner might hair grow on a tortoise’s shell, or a barren woman’s son slay someone, or flowers of many kinds bloom in the sky, than a creature find happiness opposed to Hari! Sooner might thirst be quenched by drinking a mirage, or horns sprout on a hare’s head, or darkness destroy the sun, than a creature averse to Rāma find happiness! Sooner might fire issue from snow than anyone averse to Rāma find happiness!”
+“In this way every creature in the world is diseased—afflicted by grief, joy, fear, attachment, and separation. I have sung just a few of the mental maladies; everyone has them, though rare are those who recognize them! Recognising these evils weakens them a little. They survive and continue to torment people. Getting the unwholesome diet of sense-objects, they sprout even in sages’ hearts—what of poor ordinary mortals? By Rāma’s grace all diseases perish if such a therapeutic regimen (*saṃyoga*) comes together: faith in the words of the true guru-physician, this strict diet—having no hope of sense-enjoyment—Rāma-bhakti as the life-restoring *sañjīvanī* root, and a mind full of faith (*śraddhā*) as the medicinal vehicle (*anupāna*)! By this regimen those diseases surely perish; otherwise they depart not through ten million efforts! Know the mind to be cured, master, when the strength of detachment swells within the heart, appetite for noble wisdom increases ever fresh, and the weakness of craving for sense-objects departs! When he bathes in the pure water of knowledge, then Rāma-bhakti fills and abides in the heart! Śiva, Brahmā, Śuka, Sanaka and his brothers, and Nārada—all sages skilled in contemplating Brahman—all hold this single opinion, sovereign of birds: cherish love for Rāma’s lotus feet! Vedas, Purāṇas, and all scriptures declare there is no happiness without Raghupati-bhakti! Sooner might hair grow on a tortoise’s shell, or a barren woman’s son slay someone, or flowers of many kinds bloom in the sky, than a creature find happiness opposed to Hari! Sooner might thirst be quenched by drinking a mirage, or horns sprout on a hare’s head, or darkness destroy the sun, than a creature averse to Rāma find happiness! Sooner might fire issue from snow than anyone averse to Rāma find happiness!”
 
 ### Explanation
 
@@ -2810,7 +2810,7 @@ Garuḍa delivers a celebrated improvement on a poetic cliché: saints’ hearts
 
 ### Meaning
 
-Bowing his head at his feet with love, steadfast-minded Garuḍa then departed for Vaikuṇṭha, holding Raghubīra in his heart. (125a)
+Bowing his head lovingly at Bhuśuṇḍi’s feet, steadfast-minded Garuḍa then departed for Vaikuṇṭha, holding Raghubīra in his heart. (125a)
 
 Girijā, there is no gain equal to the company of saints—and without Hari’s grace it comes not, as Vedas and Purāṇas sing! (125b)
 
@@ -2822,7 +2822,7 @@ With Garuḍa’s return to Vaikuṇṭha, Śiva closes the inner frame and addr
 
 ### Meaning
 
-“I have narrated this supremely purifying history, hearing which with the ears worldly bonds fall away! Like a wish-tree to suppliants is this heap of compassion, from which springs love for Rāma’s lotus feet! Sins born of mind, deed, and speech vanish for those who listen to this story with attentive ears and mind. Pilgrimages and hosts of spiritual disciplines, skill in yoga, detachment, and knowledge, varied actions, *dharma*, vows, charity, restraint, self-control, *japa*, austerity, and manifold sacrifices, compassion toward beings, service to Brāhmaṇas and guru, learning, humility, discrimination, and greatness—as far as disciplines are expounded in the Vedas, the fruit of all is Hari-bhakti, Bhavānī! That Raghunātha-bhakti sung by Scripture someone attains by Rāma’s grace!”
+“I have narrated this supremely purifying history, hearing which with the ears worldly bonds fall away! Love springs up for the lotus feet of Rāma, a wish-granting tree for those who seek his protection and the very embodiment of compassion. Sins born of mind, deed, and speech vanish for those who listen to this story with attentive ears and mind. Pilgrimages and hosts of spiritual disciplines, skill in yoga, detachment, and knowledge, varied actions, *dharma*, vows, charity, restraint, self-control, *japa*, austerity, and manifold sacrifices, compassion toward beings, service to Brāhmaṇas and guru, learning, humility, discrimination, and greatness—as far as disciplines are expounded in the Vedas, the fruit of all is Hari-bhakti, Bhavānī! Only a rare person gains, through Rāma’s grace, that devotion to him which the Vedas praise.”
 
 ### Explanation
 
@@ -2862,7 +2862,7 @@ One Rāma-devotee sanctifies an entire family line.
 
 ### Meaning
 
-“I have narrated the story according to my understanding, though at first I kept it hidden; seeing supreme love in your mind, I told you Raghupati’s story. Yet this should not be told to a stubborn fool who listens not attentively to Hari’s sports; tell it not to the greedy, the wrathful, or the lustful, who worship not the Lord of moving and unmoving creation; never recite it to a hater of Brāhmaṇas, even if he be a king equal to Indra! They alone are qualified for Rāma’s story to whom the company of saints is exceedingly dear; those who love the guru’s feet and delight in *nīti*, and servers of Brāhmaṇas, are fit hearers! And to him it is especially blissful to whom Śrī Raghurāya is dear as life!”
+“I have narrated the story according to my understanding, though at first I kept it hidden; seeing supreme love in your mind, I told you Raghupati’s story. Yet this should not be told to a stubborn fool who listens not attentively to Hari’s sports; tell it not to the greedy, the wrathful, or the lustful, who worship not the Lord of moving and unmoving creation; never recite it to a hater of Brāhmaṇas, even if he be a king equal to Indra! They alone are qualified for Rāma’s story to whom the company of saints is exceedingly dear; those who love their teacher’s feet, delight in right conduct and serve Brahmins are fit to hear it! And to him it is especially blissful to whom Śrī Raghurāya is dear as life!”
 
 ### Explanation
 
@@ -2882,7 +2882,7 @@ Both *bhaktas* and seekers of *nirvāṇa* are invited to drink in the *Mānasa*
 
 ### Meaning
 
-“Girijā, I have described Rāma’s story, pacifier of Kali’s impurities and remover of mental defilement! Rāma’s story is the life-restoring *sañjīvanī* herb for the disease of *saṃsāra*, as the wise in Scripture sing! In it are seven lovely steps (cantos)—the pathways to Raghupati’s devotion! Only he upon whom Hari’s supreme grace rests sets foot upon this road! A mortal attains the fulfillment of heart’s desires who sings this story casting off deceit; those who tell, listen, or approve it cross the ocean of existence like a cow’s hoofprint!” Hearing the whole story, deeply pleased at heart, Girijā spoke charming words: “Lord, by your grace my doubts are gone, and fresh love has arisen for Rāma’s feet!”
+“Girijā, I have described Rāma’s story, pacifier of Kali’s impurities and remover of mental defilement! Rāma’s story is the life-restoring *sañjīvanī* herb for the disease of *saṃsāra*, as the wise in Scripture sing! In it are seven lovely steps (cantos)—the pathways to Raghupati’s devotion! Only he upon whom Hari’s supreme grace rests sets foot upon this road! A mortal attains the fulfillment of heart’s desires who sings this story casting off deceit; those who tell, listen, or approve it cross the ocean of existence as easily as they would step over a cow’s hoofprint!” Hearing the whole story, deeply pleased at heart, Girijā spoke charming words: “Lord, by your grace my doubts are gone, and fresh love has arisen for Rāma’s feet!”
 
 ### Explanation
 

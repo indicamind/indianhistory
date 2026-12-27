@@ -1,9 +1,8 @@
 ---
-title: "Valmiki Ramayana — Ayodhya Kanda, Bharata Takes Rama’s Sandals"
-excerpt: "Rama keeps his father’s pledge of fourteen years in exile. At Chitrakuta, Bharata begs him to accept the throne and finally asks for his sandals."
+title: "Valmiki Ramayana — Ayodhya Kanda, the Book of Ayodhya"
+excerpt: "Rama goes into exile to keep his father’s pledge. Bharata refuses the throne and takes Rama’s sandals back to govern in his name. The complete Ayodhya Kanda in 119 sargas."
 scriptureChapterFor: valmiki-ramayana
 chapter: 2
-publishedThroughVerse: 4096
 tags: [Scriptures, Ramayana, Valmiki, Ayodhya Kanda]
 textSourceHash: 33afbc2817257d6f5ff76bd0dcd8b246ef7533d7b7c8cd5cf368bafb2310d589
 ---
@@ -32,7 +31,9 @@ After seven nights on the road Bharata reaches a strangely silent Ayodhya. Kaike
 
 Guha shows Bharata the grass where Rama and Sita slept. At Prayaga, Bharadvaja calls on the gods to provide a feast for the whole army. As the troops approach Chitrakuta, Rama shows Sita the mountain and the Mandakini River. From the top of a sal tree Lakshmana spots Bharata’s banner and prepares for battle. When Bharata finally catches sight of Rama, he can barely speak. [1]
 
-Rama asks Bharata how he governs. Bharata tells him that Dasharatha is dead. At the Mandakini, Rama offers his father water and the same simple food he eats in the forest. Bharata, Jabali and Vasishtha each argue that Rama should come home. At last Bharata asks Rama to step into a pair of sandals adorned with gold. He vows to entrust the kingdom to them. This translation covers Ayodhya Kanda 2.1.1–2.112.31, entries 2.1–2.4096 in this reader. [1]
+Rama asks Bharata how he governs. Bharata tells him that Dasharatha is dead. At the Mandakini, Rama offers his father water and the same simple food he eats in the forest. Bharata, Jabali and Vasishtha each argue that Rama should come home. At last Bharata asks Rama to step into a pair of sandals adorned with gold. He vows to entrust the kingdom to them. [1]
+
+Bharata sets the sandals under the royal parasol at Nandigrama. Back at Chitrakuta, the sages fear attacks by Khara and leave their homes. Rama, Sita and Lakshmana move on to the hermitage of Atri. There Sita tells Anasuya how Janaka found her in a field and how Rama won her hand. The next morning the travellers take the sages’ path into the forest. This translation covers Ayodhya Kanda 2.1.1–2.119.21, entries 2.1–2.4307 in this reader. [1]
 
 ## 2.1
 
@@ -40994,6 +40995,2116 @@ His mothers, their throats choked with tears, could not bring themselves to bid 
 
 The last farewell is a silent one on the mothers’ side.
 
+## 2.4097
+
+### Meaning
+
+Then, setting the sandals on his head, Bharata climbed gladly into his chariot with Shatrughna beside him.
+
+### Explanation
+
+The sandals that touched Rama’s feet are carried at the highest point of honour.
+
+## 2.4098
+
+### Meaning
+
+Vasishtha, Vamadeva, Jabali of the firm vows and all the ministers honoured for their counsel went ahead.
+
+### Explanation
+
+The advisers who accompanied Bharata lead the return journey.
+
+## 2.4099
+
+### Meaning
+
+Facing east, they went towards the lovely river Mandakini, circling the great mountain Chitrakuta with it on their right.
+
+### Explanation
+
+Keeping the mountain on the right marks their reverent farewell.
+
+## 2.4100
+
+### Meaning
+
+Bharata travelled along the mountainside with his army, looking at the thousands of beautiful minerals of every kind.
+
+### Explanation
+
+The coloured slopes that Rama showed Sita are now in Bharata’s view.
+
+## 2.4101
+
+### Meaning
+
+Not far from Chitrakuta, Bharata saw the hermitage where the sage Bharadvaja had made his home.
+
+### Explanation
+
+The army is retracing the route by which it reached Rama.
+
+## 2.4102
+
+### Meaning
+
+Reaching Bharadvaja’s hermitage, wise Bharata descended from the chariot and bowed at the sage’s feet.
+
+### Explanation
+
+Bharata stops to report the outcome to the man who directed him to Chitrakuta.
+
+## 2.4103
+
+### Meaning
+
+Delighted, Bharadvaja said to Bharata, “Did you accomplish your purpose, my child? Did you meet Rama?”
+
+### Explanation
+
+The sage asks two questions that will turn out to have different answers.
+
+## 2.4104
+
+### Meaning
+
+When wise Bharadvaja had questioned him, Bharata, who loved his brother dearly, answered the sage,
+
+### Explanation
+
+Bharata gives his account of what was settled in the forest.
+
+## 2.4105
+
+### Meaning
+
+“Our teacher and I both entreated Raghava. That prince of steadfast valour, deeply pleased, said to Vasishtha,
+
+### Explanation
+
+Bharata begins with Rama’s response to their request.
+
+## 2.4106
+
+### Meaning
+
+“‘I shall keep that very promise of Father’s to the letter. Fourteen years, that is the promise my father made.’
+
+### Explanation
+
+Rama insists on the exact term of his exile.
+
+## 2.4107
+
+### Meaning
+
+“When he heard this, the wise Vasishtha, a judge of words, made this weighty reply to Raghava, himself a skilful speaker.
+
+### Explanation
+
+Bharata credits their teacher with the proposal that follows.
+
+## 2.4108
+
+### Meaning
+
+“‘Give these gold-adorned sandals of yours gladly, wise prince. They will secure and preserve the welfare of Ayodhya.’
+
+### Explanation
+
+In Bharata’s retelling Vasishtha asks for the sandals. In entry 2.4086 Bharata himself makes the request.
+
+## 2.4109
+
+### Meaning
+
+“At Vasishtha’s words Raghava stood facing east, stepped into these sandals and gave them to me to govern the kingdom.
+
+### Explanation
+
+The sandals will stand in the place of the absent ruler.
+
+## 2.4110
+
+### Meaning
+
+“With great-hearted Rama’s leave I have turned back. I am on my way to Ayodhya now with the blessed sandals.”
+
+### Explanation
+
+Bharata has obtained a sign of Rama’s authority in place of his presence.
+
+## 2.4111
+
+### Meaning
+
+On hearing the good news from noble Bharata, the sage Bharadvaja spoke words still more auspicious to him.
+
+### Explanation
+
+The sage answers Bharata’s report with praise of his character.
+
+## 2.4112
+
+### Meaning
+
+“Tiger among men, foremost among those of good character and conduct, it is no wonder that nobility finds a home in you as water poured out settles in low ground.
+
+### Explanation
+
+Goodness comes as naturally to Bharata as the downward flow of water.
+
+## 2.4113
+
+### Meaning
+
+“Your mighty-armed father Dasharatha lives on. He has a son like you, who knows his duty and loves it.”
+
+### Explanation
+
+Bharadvaja sees the dead king’s life continuing in his son.
+
+## 2.4114
+
+### Meaning
+
+When the great sage had spoken, Bharata joined his palms, clasped the sage’s feet and began to take his leave.
+
+### Explanation
+
+The irregular verb here is read as *āmantrayitum*, ‘to bid farewell’.
+
+## 2.4115
+
+### Meaning
+
+After walking round Bharadvaja again and again with the sage on his right, noble Bharata set out for Ayodhya with his ministers.
+
+### Explanation
+
+The rightward circuit honours their host and guide.
+
+## 2.4116
+
+### Meaning
+
+The vast army turned back too, following Bharata with its carriages and wagons, horses and elephants.
+
+### Explanation
+
+The whole train of vehicles and animals returns with the prince.
+
+## 2.4117
+
+### Meaning
+
+They crossed the heavenly river Yamuna, garlanded with waves, and all saw once more the Ganga with its pure waters.
+
+### Explanation
+
+The two rivers mark their progress on the way home.
+
+## 2.4118
+
+### Meaning
+
+Bharata crossed the river full of lovely water with his kinsmen and entered beautiful Shringaverapura with his troops.
+
+### Explanation
+
+The army is back at Guha’s city by the Ganga.
+
+## 2.4119
+
+### Meaning
+
+On his way from Shringaverapura he came in sight of Ayodhya once more.
+
+### Explanation
+
+The brief verse carries the party from the river crossing to a view of the capital.
+
+## 2.4120
+
+### Meaning
+
+When Bharata saw Ayodhya bereft of his father and his brother, his grief burned within him. He said to his charioteer,
+
+### Explanation
+
+The two absences change what the sight of home means to him.
+
+## 2.4121
+
+### Meaning
+
+“Look, charioteer. Ayodhya lies in ruins. She has lost her lustre, her very looks, her joy. Poor city, even her voice is stilled.”
+
+### Explanation
+
+Bharata speaks of the city as a woman whose grief has changed her face and silenced her.
+
+## 2.4122
+
+### Meaning
+
+Approaching in a chariot whose wheels made a deep, mellow rumble, the renowned prince Bharata quickly entered Ayodhya.
+
+### Explanation
+
+The next nineteen verses unfold a succession of images of the changed city.
+
+## 2.4123
+
+### Meaning
+
+Cats and owls roamed about her. Men and elephants had withdrawn from view. She was like a black night struck blind by darkness, without a light.
+
+### Explanation
+
+The creatures of the night have the streets to themselves.
+
+## 2.4124
+
+### Meaning
+
+She was like Rohini, the dear wife of the moon, Rahu’s foe, radiant in her splendour but alone and afflicted by a planet rising against her.
+
+### Explanation
+
+Rohini is a star and a wife of the moon. The reading joins the divided words as *abhyutthitena ekām*.
+
+## 2.4125
+
+### Meaning
+
+She was like a dwindling mountain stream with a little warm, troubled water, its birds scorched by the heat, its fish, great fish and crocodiles in hiding.
+
+### Explanation
+
+The heat surrounding the birds is read as *gharma* where the text has *dharma*.
+
+## 2.4126
+
+### Meaning
+
+She was like a smokeless golden flame that rose from a sacrificial fire when the offering was sprinkled on it, only to die away.
+
+### Explanation
+
+A moment of brightness gives way to extinction.
+
+## 2.4127
+
+### Meaning
+
+She was like an army in desperate straits in a great battle, armour shattered, elephants, horses, chariots and standards broken, its finest warriors dead.
+
+### Explanation
+
+The damaged sequence of troop names is read as *gaja*, elephant, followed by *vāji*, horse.
+
+## 2.4128
+
+### Meaning
+
+She was like an ocean wave that reared up with foam and noise, then fell silent as the gust of wind died away.
+
+### Explanation
+
+The noise of the breaking wave gives a sense of the silence that follows.
+
+## 2.4129
+
+### Meaning
+
+She was like an altar fallen silent at the end of the Soma pressing, deserted by all the fine officiating priests, with every instrument of sacrifice removed.
+
+### Explanation
+
+The assembly has dispersed and the place of celebration lies empty.
+
+## 2.4130
+
+### Meaning
+
+She was like a herd of cows left by the bull, standing forlorn in the middle of the pen, too distressed to graze on fresh grass.
+
+### Explanation
+
+The cows’ loss of their bull recalls the city’s loss of her king.
+
+## 2.4131
+
+### Meaning
+
+She was like a new string of pearls stripped of its finest natural jewels, the Prabhakara and others, so lustrous they seemed to blaze.
+
+### Explanation
+
+The word *prabhākara*, light-maker, is taken here as the name of a gem.
+
+## 2.4132
+
+### Meaning
+
+She was like a star suddenly displaced and fallen from heaven to earth when its merit ran out, all the reach of its light drawn in.
+
+### Explanation
+
+The star loses its place in heaven with the exhaustion of the merit that held it there.
+
+## 2.4133
+
+### Meaning
+
+She was like a forest creeper hung with flowers at spring’s end, humming with intoxicated bees, now drooping, scorched by a swift forest fire.
+
+### Explanation
+
+The creeper still bears the signs of spring when the fire passes over it.
+
+## 2.4134
+
+### Meaning
+
+Her merchants were bewildered, her streets motionless, her markets and shops diminished. She was like a sky covered with clouds, moon and stars hidden.
+
+### Explanation
+
+The city’s places of trade have gone dark like the lights in the sky.
+
+## 2.4135
+
+### Meaning
+
+She was like an untended drinking place in the open air, its drinkers gone, strewn with broken cups drained of their finest liquor.
+
+### Explanation
+
+The broken vessels are all that remain of the gathering.
+
+## 2.4136
+
+### Meaning
+
+She was like a ruined watering station, its floor torn up and sunken, its vessels broken and scattered all around, its water used up, the shelter collapsed.
+
+### Explanation
+
+The familiar roadside refuge has nothing left to give a traveller.
+
+## 2.4137
+
+### Meaning
+
+She was like a great bowstring of mighty warriors, stretched taut with its loops fastened, cut through by arrows and fallen from the bow to the ground.
+
+### Explanation
+
+The severed string can no longer hold the tension of the bow.
+
+## 2.4138
+
+### Meaning
+
+She was like a young mare driven hard without warning by a rider eager for battle, exhausted, her harness thrown down, abandoned.
+
+### Explanation
+
+The spent mare has been stripped even of her gear.
+
+## 2.4139
+
+### Meaning
+
+She was like a broad tank with its banks broken, its water dried up and its lotuses gone, full of great fish and many tortoises.
+
+### Explanation
+
+The creatures remain stranded where the water once was.
+
+## 2.4140
+
+### Meaning
+
+She was like the slender frame of a joyless man, burning with sorrow, denied the use of fragrant ointments and stripped of ornaments.
+
+### Explanation
+
+The lack of adornment gives the city the appearance of a mourner.
+
+## 2.4141
+
+### Meaning
+
+She was like the light of the sun deep in a bank of clouds at the height of the rains, hidden by dark thunderheads.
+
+### Explanation
+
+The series closes with daylight obscured, as it began with a night without light.
+
+## 2.4142
+
+### Meaning
+
+Standing in his chariot, illustrious Bharata, Dasharatha’s son, spoke to the charioteer driving that excellent car,
+
+### Explanation
+
+After the long description we hear Bharata himself speak of the city.
+
+## 2.4143
+
+### Meaning
+
+“Why is it that today we no longer hear in Ayodhya, as we used to, that deep swelling sound of voices singing and instruments playing together?
+
+### Explanation
+
+Bharata notices the music missing from ordinary city life.
+
+## 2.4144
+
+### Meaning
+
+“No heady scent of liquor wafts about us on every side, mingled with the perfume of garlands and the fragrance of burning aloeswood.
+
+### Explanation
+
+The familiar mixture of smells has disappeared with the music.
+
+## 2.4145
+
+### Meaning
+
+“Now Rama is banished, there is no sound here in the city of fine carriages, no gentle neighing of horses, no trumpeting of elephants in must, no great rumble of chariots.
+
+### Explanation
+
+The silence extends from private festivities to the traffic in the streets.
+
+## 2.4146
+
+### Meaning
+
+“Since Rama left, our young men have been too sad to enjoy the scents of sandalwood and aloeswood or costly fresh garlands.
+
+### Explanation
+
+The young have given up the things that perfumed the city.
+
+## 2.4147
+
+### Meaning
+
+“Men no longer go out on excursions wearing colourful garlands. No festivals take place in this city stricken with grief for Rama.
+
+### Explanation
+
+The city’s shared celebrations have ceased.
+
+## 2.4148
+
+### Meaning
+
+“Surely the splendour of this city went away with my brother. Ayodhya has no lustre, like a moonlit night swept by showers.
+
+### Explanation
+
+The light is still there behind the rain, as the city remains behind its grief.
+
+## 2.4149
+
+### Meaning
+
+“When will my brother come in person like a great festival and give Ayodhya joy as a rain cloud does in summer?
+
+### Explanation
+
+Here the rain longed for in the heat becomes an image of Rama’s return.
+
+## 2.4150
+
+### Meaning
+
+“The broad roads of Ayodhya have lost the splendour of the handsomely dressed young men who used to throng them, walking with heads held high.”
+
+### Explanation
+
+Bharata misses the confidence of the young as much as their ornaments.
+
+## 2.4151
+
+### Meaning
+
+Talking in this way of one thing and another, he entered his father’s house. Without the king it was like a cave without its lion.
+
+### Explanation
+
+The final comparison takes the prince inside the royal residence.
+
+## 2.4152
+
+### Meaning
+
+Bharata saw the inner palace empty and bereft of its light, like a sunless day abandoned by the gods. Master of himself though he was, he wept in his anguish.
+
+### Explanation
+
+The sight of the empty rooms finally breaks Bharata’s composure.
+
+## 2.4153
+
+### Meaning
+
+After settling his mothers in Ayodhya, Bharata, firm in his vow but tormented by grief, spoke to his elders,
+
+### Explanation
+
+The others can live in the capital even as Bharata keeps his promise to stay outside.
+
+## 2.4154
+
+### Meaning
+
+“I shall go to Nandigrama. Today I take leave of you all. There I shall endure all this grief at being parted from Raghava.
+
+### Explanation
+
+Bharata chooses his place of residence for the years of Rama’s exile.
+
+## 2.4155
+
+### Meaning
+
+“The king has gone to heaven and my elder lives in the forest. I await Rama to take the throne. He, the renowned one, is king.”
+
+### Explanation
+
+Bharata explicitly recognises Rama as king during his absence.
+
+## 2.4156
+
+### Meaning
+
+Hearing the noble Bharata’s auspicious words, all the ministers and Vasishtha, the household priest, replied,
+
+### Explanation
+
+Both the king’s advisers and the priest approve Bharata’s plan.
+
+## 2.4157
+
+### Meaning
+
+“What you have said out of love for your brother deserves the highest praise, Bharata. It is just what we should expect of you.
+
+### Explanation
+
+The ministers recognise a pattern in Bharata’s conduct since he returned from Kekaya.
+
+## 2.4158
+
+### Meaning
+
+“Who could withhold approval from one who loves his kindred, stands firm in brotherly affection and has taken the path of the noble?”
+
+### Explanation
+
+Bharata wins agreement on how to serve his absent brother.
+
+## 2.4159
+
+### Meaning
+
+The ministers’ welcome reply was just what he had hoped for. Hearing it he told his charioteer, “Have my chariot harnessed.”
+
+### Explanation
+
+Bharata acts as soon as his elders consent.
+
+## 2.4160
+
+### Meaning
+
+With a joyful face he paid his respects to all his mothers, then the illustrious prince mounted his chariot accompanied by Shatrughna.
+
+### Explanation
+
+The departure from the palace is made with the family’s knowledge.
+
+## 2.4161
+
+### Meaning
+
+Shatrughna and Bharata quickly got into the chariot and set off delighted, surrounded by ministers and priests.
+
+### Explanation
+
+The two brothers leave together as Rama had directed.
+
+## 2.4162
+
+### Meaning
+
+All the elders, Brahmins headed by Vasishtha, went ahead facing east, in the direction of Nandigrama.
+
+### Explanation
+
+The route puts Nandigrama east of the capital.
+
+## 2.4163
+
+### Meaning
+
+When Bharata left, the whole army, thronged with elephants, horses and chariots, followed unbidden, and so did all the townspeople.
+
+### Explanation
+
+Bharata took leave of the court, yet the capital follows him out.
+
+## 2.4164
+
+### Meaning
+
+Standing in his chariot with the sandals on his head, righteous Bharata, devoted to his brother, made all speed for Nandigrama.
+
+### Explanation
+
+The sandals travel in the same position of honour as when he left Rama.
+
+## 2.4165
+
+### Meaning
+
+Bharata quickly entered Nandigrama, hurried down from his chariot and said to his elders,
+
+### Explanation
+
+He explains the terms on which he will conduct the government.
+
+## 2.4166
+
+### Meaning
+
+“My brother himself gave me this kingdom to hold in trust. Here are the gold-adorned sandals that bring us security and prosperity.”
+
+### Explanation
+
+The word *saṃnyāsa* here means something handed over for safekeeping.
+
+## 2.4167
+
+### Meaning
+
+Then Bharata placed his trust, the sandals, on his head. Burning with sorrow he addressed the assembled representatives of the kingdom,
+
+### Explanation
+
+What was entrusted to Bharata is visible to the whole assembly.
+
+## 2.4168
+
+### Meaning
+
+“Raise the parasol at once! These two are to be regarded as my elder’s feet. Through these sandals of my elder, duty stands firm in the kingdom.
+
+### Explanation
+
+The royal parasol will be held above the sandals in place of the king.
+
+## 2.4169
+
+### Meaning
+
+“My brother left this charge with me out of affection. I shall guard it until Raghava comes back.
+
+### Explanation
+
+Bharata states the limit of the authority he has accepted.
+
+## 2.4170
+
+### Meaning
+
+“Soon I shall fit them on again myself and see those two feet of Raghava, Rama himself, wearing the sandals.
+
+### Explanation
+
+Bharata looks forward to reversing the act by which Rama handed them over.
+
+## 2.4171
+
+### Meaning
+
+“Then, reunited with Raghava, my burden laid down, I shall hand the kingdom over to my elder and take up my place in his service.
+
+### Explanation
+
+The service Bharata desires is personal attendance on his elder brother.
+
+## 2.4172
+
+### Meaning
+
+“When I give Raghava back what he entrusted to me, these fine sandals, this kingdom and Ayodhya, I shall be cleansed of sin.
+
+### Explanation
+
+The wording around *dattvā ime*, ‘having given these two’, is divided irregularly in the text.
+
+## 2.4173
+
+### Meaning
+
+“When Kakutstha is consecrated and the people are full of joy, my delight and my honour will be four times what kingship could give me.”
+
+### Explanation
+
+Bharata measures the reward of returning the kingdom against the reward of keeping it.
+
+## 2.4174
+
+### Meaning
+
+Lamenting in this way, the illustrious Bharata, miserable and grieving, governed with his ministers at Nandigrama.
+
+### Explanation
+
+The government now operates from outside Ayodhya.
+
+## 2.4175
+
+### Meaning
+
+In bark and matted hair, dressed like a sage, the valiant lord Bharata lived there at Nandigrama with his army.
+
+### Explanation
+
+Bharata combines an ascetic’s dress with a ruler’s responsibilities.
+
+## 2.4176
+
+### Meaning
+
+Bharata waited for Rama to come, a loving brother who carried out his brother’s bidding and would see his own pledge through to the end.
+
+### Explanation
+
+His promise to wait gives shape to the years ahead.
+
+## 2.4177
+
+### Meaning
+
+Having consecrated the sandals he settled at Nandigrama. Bharata submitted every order of government to the sandals.
+
+### Explanation
+
+The sandals receive the ceremony Bharata had intended for Rama.
+
+## 2.4178
+
+### Meaning
+
+After the consecration of his elder’s sandals, the illustrious Bharata always governed under their authority.
+
+### Explanation
+
+The reminder of the consecration establishes who holds sovereignty throughout Bharata’s administration.
+
+## 2.4179
+
+### Meaning
+
+Whatever business arose, whatever costly gift was presented, Bharata first laid it before the sandals. Only then did he deal with it in due form.
+
+### Explanation
+
+Both affairs of state and gifts to the ruler pass first before the sign of Rama’s authority.
+
+## 2.4180
+
+### Meaning
+
+After Bharata had gone back, Rama, living in the grove of austerities, began to notice a restless anxiety among the ascetics.
+
+### Explanation
+
+The narrative returns to Chitrakuta and the people who share Rama’s retreat.
+
+## 2.4181
+
+### Meaning
+
+He saw that the men who had lived contentedly under his protection in the hermitage before Chitrakuta were now uneasy.
+
+### Explanation
+
+The change affects the very men who looked to Rama for shelter.
+
+## 2.4182
+
+### Meaning
+
+Casting apprehensive glances at Rama, pointing him out with their eyes and brows, they whispered to one another and talked quietly among themselves.
+
+### Explanation
+
+The gestures make Rama wonder whether he has given offence.
+
+## 2.4183
+
+### Meaning
+
+Rama observed their uneasiness and suspected himself. Joining his palms he spoke to the sage who headed the community,
+
+### Explanation
+
+The *kulapati* speaks on behalf of the households in the hermitage.
+
+## 2.4184
+
+### Meaning
+
+“Revered sir, have you seen any change in my former conduct that might account for this change in the ascetics?
+
+### Explanation
+
+Rama begins by asking what he might have done himself.
+
+## 2.4185
+
+### Meaning
+
+“Or have the sages seen my younger brother Lakshmana do something through carelessness that hardly befits him?
+
+### Explanation
+
+He next asks after the conduct of Lakshmana.
+
+## 2.4186
+
+### Meaning
+
+“Or has Sita, intent on serving me while she attends to you, failed through some oversight to behave as she should?”
+
+### Explanation
+
+The text marks a variant within the word beginning *pra*. This rendering takes *pramāda* in the sense of inadvertence. The next reply clears Sita of any lapse.
+
+## 2.4187
+
+### Meaning
+
+Then the sage, old in years and aged by his austerities as well, spoke almost trembling to Rama, who cared so deeply for living beings.
+
+### Explanation
+
+The trembling of the aged sage introduces his account of the danger to the community.
+
+## 2.4188
+
+### Meaning
+
+“How could the princess of Videha, good by nature and devoted to doing good, ever stray, my child, especially in her dealings with ascetics?
+
+### Explanation
+
+The sage answers Rama’s last question first.
+
+## 2.4189
+
+### Meaning
+
+“What is happening to the ascetics is indeed on your account. The rakshasas have alarmed them. That is why they talk among themselves.
+
+### Explanation
+
+Rama’s presence has drawn a threat from outside the hermitage.
+
+## 2.4190
+
+### Meaning
+
+“There is a rakshasa here named Khara, a younger brother of Ravana. He has uprooted all the ascetics who made their homes in Janasthana.
+
+### Explanation
+
+The experience of another settlement tells the sages what they may face.
+
+## 2.4191
+
+### Meaning
+
+“Bold, boastful of victory, cruel, a man-eater, arrogant and wicked, he cannot bear you, my child.
+
+### Explanation
+
+The quarrel Khara has with Rama threatens those around him.
+
+## 2.4192
+
+### Meaning
+
+“Ever since you came to live in this hermitage, my child, the rakshasas have been tormenting the ascetics.
+
+### Explanation
+
+The sage dates the attacks to Rama’s arrival.
+
+## 2.4193
+
+### Meaning
+
+“They show themselves in all sorts of forms, repulsive, savage, terrifying, misshapen and monstrous to see.
+
+### Explanation
+
+The attacks begin with apparitions meant to cause fear.
+
+## 2.4194
+
+### Meaning
+
+“Those vile creatures bring the ascetics into contact with foul, unclean things. Others they confront and strike down in an instant.
+
+### Explanation
+
+The attack on ritual purity goes hand in hand with physical threats.
+
+## 2.4195
+
+### Meaning
+
+“They slip into one hermitage after another and hide unseen. Those small-minded creatures delight in destroying the ascetics there.
+
+### Explanation
+
+The last word appears to stand for *alpacetasaḥ*, ‘small-minded’.
+
+## 2.4196
+
+### Meaning
+
+“Just when the fire offering is to begin they throw away the ladles and vessels, douse the fires with water and smash the jars.
+
+### Explanation
+
+The timing of the raid prevents the sacrifice from going ahead.
+
+## 2.4197
+
+### Meaning
+
+“The sages want to abandon the hermitages those evil beings have polluted. Today they are urging me to set out for another place.
+
+### Explanation
+
+The discussion that worried Rama was about leaving the settlement.
+
+## 2.4198
+
+### Meaning
+
+“So, Rama, before those wicked creatures inflict bodily injury on the ascetics, we shall leave this hermitage.
+
+### Explanation
+
+The elder fears that the violence will grow worse if they stay.
+
+## 2.4199
+
+### Meaning
+
+“With my people I shall return to our old hermitage in a lovely wood nearby, rich in roots and fruits.
+
+### Explanation
+
+An earlier home can still provide food for the community.
+
+## 2.4200
+
+### Meaning
+
+“Before Khara turns against you too, my child, leave this place with us if you are so inclined.
+
+### Explanation
+
+The elder extends the invitation to Rama himself.
+
+## 2.4201
+
+### Meaning
+
+“You have your wife with you, Raghava, and that puts you at risk. Strong as you are, constantly on your guard, you will find it painful to live here now.”
+
+### Explanation
+
+The danger is to Sita as well as to Rama.
+
+## 2.4202
+
+### Meaning
+
+The ascetic had made his decision. Eager though he was, Prince Rama could find no reply that would persuade him to stay.
+
+### Explanation
+
+Rama’s effort to keep the community at Chitrakuta fails.
+
+## 2.4203
+
+### Meaning
+
+The head of the community greeted Raghava, took leave of him and reassured him. Then he left the hermitage with the families.
+
+### Explanation
+
+The leader of the households goes with those who have asked him to move.
+
+## 2.4204
+
+### Meaning
+
+Rama escorted the company of sages some way from the place and bowed to the sage who led them. Well pleased with him, they gave him advice and leave to return to his own holy dwelling.
+
+### Explanation
+
+Walking part of the way with departing guests is Rama’s final courtesy to them.
+
+## 2.4205
+
+### Meaning
+
+Lord Raghava did not leave the hermitage empty of sages even for a moment. Ascetics who had taken to heart the virtues of the seers followed Rama constantly.
+
+### Explanation
+
+The verse distinguishes the departure of this company from the continuing presence of ascetics around Rama.
+
+## 2.4206
+
+### Meaning
+
+Once the ascetics had gone, Raghava thought the matter over. For several reasons he no longer wished to live there.
+
+### Explanation
+
+The sage’s warning is followed by Rama’s own reasons for leaving Chitrakuta.
+
+## 2.4207
+
+### Meaning
+
+“It was here I saw Bharata and my mothers with the people of the city. That memory follows me and I grieve for them constantly.
+
+### Explanation
+
+Rama can no longer look at the place without recalling his family.
+
+## 2.4208
+
+### Meaning
+
+“The great prince’s army camped here, and the place has suffered badly from the encampment and the dung of horses and elephants.
+
+### Explanation
+
+The visit has also left physical traces across the hillside.
+
+## 2.4209
+
+### Meaning
+
+“So let us go elsewhere.” With this decision Raghava set out in the company of Vaidehi and Lakshmana.
+
+### Explanation
+
+Rama leaves with the two companions who came with him from Ayodhya.
+
+## 2.4210
+
+### Meaning
+
+On reaching Atri’s hermitage the renowned prince bowed to him. The venerable Atri received him like a son.
+
+### Explanation
+
+The sage welcomes the traveller into his household.
+
+## 2.4211
+
+### Meaning
+
+Atri himself ordered that Rama be shown every honour due a guest and welcomed Sumitra’s son and the noble Sita with kind words.
+
+### Explanation
+
+The welcome extends to all three travellers.
+
+## 2.4212
+
+### Meaning
+
+The sage, who knew duty and delighted in the welfare of all beings, called to his honoured, elderly wife when she came near and spoke gently to her.
+
+### Explanation
+
+Atri brings his wife into the reception of their guests.
+
+## 2.4213
+
+### Meaning
+
+“Welcome the princess of Videha,” the foremost of sages told the blessed Anasuya, an ascetic devoted to duty. He then told Rama about this righteous woman,
+
+### Explanation
+
+Atri introduces his wife by recounting the powers she gained through austerity.
+
+## 2.4214
+
+### Meaning
+
+“When ten years of unbroken drought scorched the world, she created roots and fruits and made the Ganga flow.
+
+### Explanation
+
+The name Jahnavi identifies the river as the Ganga.
+
+## 2.4215
+
+### Meaning
+
+“Powerful in severe austerity and adorned with religious observances, she practised great austerities for ten thousand years.
+
+### Explanation
+
+Atri measures the severity of Anasuya’s practice in millennia.
+
+## 2.4216
+
+### Meaning
+
+“Anasuya has bathed in vows and driven away obstacles. In her eagerness to serve the gods she made one night last ten nights. Blameless one, she is like a mother to you.
+
+### Explanation
+
+The image of bathing in vows expresses the purity won by fulfilling them.
+
+## 2.4217
+
+### Meaning
+
+“Let Vaidehi go to this renowned elder, always free of anger, worthy of reverence from all beings, whose deeds made her known in the world as Anasuya.”
+
+### Explanation
+
+The name Anasuya suggests freedom from envy or fault-finding.
+
+## 2.4218
+
+### Meaning
+
+“So be it,” Raghava answered the sage. Then he spoke these gracious words to Sita, who knew her duty,
+
+### Explanation
+
+Rama passes on Atri’s invitation.
+
+## 2.4219
+
+### Meaning
+
+“Princess, you heard what the sage said. For your own good go quickly to the ascetic.”
+
+### Explanation
+
+Rama regards the meeting between the women as a blessing for Sita.
+
+## 2.4220
+
+### Meaning
+
+Hearing this from Rama, who wished her well, Sita of Mithila went to Atri’s wife, a woman versed in duty.
+
+### Explanation
+
+The two women have both been described as knowing duty.
+
+## 2.4221
+
+### Meaning
+
+She was frail, wrinkled and old, her hair white with age, her limbs trembling all the time like a plantain tree in the wind.
+
+### Explanation
+
+The old woman’s body gives little hint of the powers Atri described.
+
+## 2.4222
+
+### Meaning
+
+Quite composed, Sita saluted the blessed Anasuya, devoted to her husband, and pronounced her own name.
+
+### Explanation
+
+Sita identifies herself as part of her formal greeting.
+
+## 2.4223
+
+### Meaning
+
+Having paid her respects to that blameless ascetic, Vaidehi joyfully cupped her joined palms and asked about her health.
+
+### Explanation
+
+The inquiry after Anasuya’s welfare follows the introduction.
+
+## 2.4224
+
+### Meaning
+
+Looking at the noble Sita, so faithful to duty, Anasuya spoke to her with warmth and delight. “How fortunate that you keep duty in view!
+
+### Explanation
+
+Anasuya takes Sita’s presence in the forest as evidence of her conduct.
+
+## 2.4225
+
+### Meaning
+
+“You have left your kinsfolk, your rank and your wealth, radiant Sita. How fortunate that you follow Rama, confined to the forest!
+
+### Explanation
+
+Anasuya names the losses that Sita freely accepted.
+
+## 2.4226
+
+### Meaning
+
+“Whether a husband lives in town or forest, whether he is wicked or good, women to whom he is dear win worlds of great prosperity.
+
+### Explanation
+
+Anasuya places the reward for a wife’s affection beyond the circumstances or conduct of her husband.
+
+## 2.4227
+
+### Meaning
+
+“Even if he is ill-behaved, follows his desires or has no wealth, the husband is the highest god of women of noble nature.
+
+### Explanation
+
+Anasuya states her teaching in its strongest form, including a husband of bad character.
+
+## 2.4228
+
+### Meaning
+
+“I have reflected on it, Vaidehi, and see no better friend than he, a help everywhere like the enduring merit of austerity.
+
+### Explanation
+
+The comparison is with the unfailing benefit of a religious practice.
+
+## 2.4229
+
+### Meaning
+
+“Wicked women, their hearts ruled by desire, fail to understand this distinction between merit and fault as they go their way, though they have husbands as their lords.
+
+### Explanation
+
+The last phrase takes *bhartṛnāthāḥ* as ‘having a husband for a lord’. The word division before the verb is irregular.
+
+## 2.4230
+
+### Meaning
+
+“Women of that kind, Mithila’s daughter, fall under the sway of what should never be done. They reap disgrace and fall away from duty.
+
+### Explanation
+
+Anasuya identifies a loss of both standing and merit.
+
+## 2.4231
+
+### Meaning
+
+“But women like you, rich in virtues, who have seen the world’s high and low, will go to heaven just as the doers of righteous deeds do.
+
+### Explanation
+
+The word printed as *svaga* appears to stand for *svarga*, heaven.
+
+## 2.4232
+
+### Meaning
+
+“So stay devoted to him. Keep the rule of women faithful to their husbands and be your husband’s partner in the practice of duty. Then you will win both honour and merit.”
+
+### Explanation
+
+Anasuya calls Sita a *sahadharmacāriṇī*, one who walks with her husband in the fulfilment of duty.
+
+## 2.4233
+
+### Meaning
+
+Vaidehi, herself free from envy, received Anasuya’s words with respect and began to speak softly in reply.
+
+### Explanation
+
+The adjective *anasūyā* describes Sita as well as naming her teacher.
+
+## 2.4234
+
+### Meaning
+
+“It is no wonder that you, a noble lady, should speak to me like this. I too know that a woman’s husband is her teacher.
+
+### Explanation
+
+Sita accepts Anasuya’s account of marital duty.
+
+## 2.4235
+
+### Meaning
+
+“Even if my husband lacked good conduct, noble lady, I should still have to serve him single-mindedly.
+
+### Explanation
+
+Sita states her obligation even in a case quite unlike her own.
+
+## 2.4236
+
+### Meaning
+
+“How much more so with one whose virtue deserves praise, who is compassionate, master of his senses, constant in love, righteous and dear to me as mother and father!
+
+### Explanation
+
+The reasons Sita loves Rama are distinct from the obligation she has just described.
+
+## 2.4237
+
+### Meaning
+
+“Mighty Rama treats the other wives of the king exactly as he treats Kausalya.
+
+### Explanation
+
+Sita begins her examples of Rama’s virtue with his treatment of all his mothers.
+
+## 2.4238
+
+### Meaning
+
+“Even women the king has seen just once he treats as mothers. He loves the king, knows his duty and puts his own pride aside, hero that he is.
+
+### Explanation
+
+Sita extends Rama’s respect to women with only a slight connection to his father.
+
+## 2.4239
+
+### Meaning
+
+“When I was leaving for this lonely and terrifying forest my mother-in-law gave me weighty counsel. I have kept it in my heart.
+
+### Explanation
+
+Sita remembers Kausalya’s words at the departure from Ayodhya.
+
+## 2.4240
+
+### Meaning
+
+“And I remember too what my mother taught me long ago in the presence of the fire when my hand was given in marriage.
+
+### Explanation
+
+The advice of her own mother goes back to the wedding.
+
+## 2.4241
+
+### Meaning
+
+“Your words have brought all that back to me, woman of righteous ways. No austerity is prescribed for a woman other than service to her husband.
+
+### Explanation
+
+Anasuya’s teaching renews the earlier lessons of both mothers.
+
+## 2.4242
+
+### Meaning
+
+“Savitri is honoured in heaven for serving her husband. You too, following the same course, have reached heaven through service to your husband.
+
+### Explanation
+
+Sita places Anasuya beside Savitri as an example of a wife’s devotion.
+
+## 2.4243
+
+### Meaning
+
+“And there in the sky is Rohini, a goddess foremost among women. Never for an instant is she seen apart from the moon.
+
+### Explanation
+
+Sita looks to the star Rohini and her husband the moon for another example.
+
+## 2.4244
+
+### Meaning
+
+“Such excellent women, firm in their vows to their husbands, are honoured among the gods for the holy deeds they themselves have done.”
+
+### Explanation
+
+Sita credits the women’s own actions for their standing in heaven.
+
+## 2.4245
+
+### Meaning
+
+Delighted by Sita’s words, Anasuya breathed in the scent of her head and spoke to gladden the princess of Mithila,
+
+### Explanation
+
+The affectionate greeting recalls that of a mother to a daughter.
+
+## 2.4246
+
+### Meaning
+
+“Through many observances I have acquired great power of austerity. Drawing on that strength, Sita of the bright smile, I offer you a choice.
+
+### Explanation
+
+Anasuya can use the power gained by her vows to grant a wish.
+
+## 2.4247
+
+### Meaning
+
+“What you say is both fitting and delightful, princess of Mithila. You have pleased me. Tell me, what would be a fitting thing for me to do for you?”
+
+### Explanation
+
+The elder invites Sita to name a gift herself.
+
+## 2.4248
+
+### Meaning
+
+Sita heard her in wonder, though she showed little surprise. To the woman rich in the power of austerity she said, “You have already done enough.”
+
+### Explanation
+
+Sita’s one word, *kṛtam*, acknowledges what she has already received.
+
+## 2.4249
+
+### Meaning
+
+This answer pleased the wise Anasuya still more. “Come, Sita, let me give you a share in the fruits of my delight.
+
+### Explanation
+
+Anasuya chooses the gifts herself when Sita asks for nothing.
+
+## 2.4250
+
+### Meaning
+
+“Here are a choice garland from heaven, a garment and jewels, fragrant paste for your body, Vaidehi, and a precious ointment.
+
+### Explanation
+
+The gifts include both what Sita can put on and what she can apply to her skin.
+
+## 2.4251
+
+### Meaning
+
+“May my gift adorn your limbs, Sita. It will always suit you and never lose its freshness.
+
+### Explanation
+
+The gift will endure through Sita’s years in the forest.
+
+## 2.4252
+
+### Meaning
+
+“With your limbs anointed in heavenly perfume, Janaka’s daughter, you will add lustre to your husband as Shri does to imperishable Vishnu.”
+
+### Explanation
+
+Shri, the goddess of fortune, is Vishnu’s consort.
+
+## 2.4253
+
+### Meaning
+
+The princess of Mithila accepted the garment, fragrant paste, ornaments and garlands, a matchless gift of affection.
+
+### Explanation
+
+Sita accepts the gift Anasuya has chosen for her.
+
+## 2.4254
+
+### Meaning
+
+Having taken the gift of love, the renowned Sita sat beside the woman whose wealth was austerity, her palms pressed together.
+
+### Explanation
+
+The joined hands show Sita remains ready to listen.
+
+## 2.4255
+
+### Meaning
+
+With Sita seated so close by, Anasuya, firm in her vows, began to question her about a story dear to her.
+
+### Explanation
+
+The first line is read as *sītām upāsīnām*, ‘Sita sitting near’.
+
+## 2.4256
+
+### Meaning
+
+“I have heard a story, Sita, that this illustrious Raghava won you at a svayamvara.
+
+### Explanation
+
+A svayamvara is an assembly for a princess’s choice of husband. Sita will explain how her father set the terms.
+
+## 2.4257
+
+### Meaning
+
+“I want to hear the story in detail, princess of Mithila. Tell me the whole of it as you experienced it yourself.”
+
+### Explanation
+
+Anasuya asks the bride herself for an account of the marriage.
+
+## 2.4258
+
+### Meaning
+
+At this request Sita said to that righteous woman, “Listen,” and told her the story.
+
+### Explanation
+
+The narrative passes to Sita’s own recollections.
+
+## 2.4259
+
+### Meaning
+
+“The valiant lord of Mithila, Janaka by name, knows duty. Devoted to a warrior’s calling, he rules the land with justice.
+
+### Explanation
+
+Sita begins with her father’s character as a ruler.
+
+## 2.4260
+
+### Meaning
+
+“As he ploughed a field with the plough in his hand, so I am told, I broke through the earth and rose up, the king’s daughter.
+
+### Explanation
+
+Sita marks the account of her own appearance as something she has heard.
+
+## 2.4261
+
+### Meaning
+
+“King Janaka, intent on scattering handfuls of seed, saw me covered all over with dust and was astonished.
+
+### Explanation
+
+The phrase ‘casting a handful’ is taken here as sowing seed.
+
+## 2.4262
+
+### Meaning
+
+“He had no child. In his tenderness he took me onto his own lap. ‘This is my daughter,’ he said, and lavished his love on me.
+
+### Explanation
+
+Sita remembers Janaka’s acknowledgement of her as his child.
+
+## 2.4263
+
+### Meaning
+
+“And a voice more than human, they say, spoke of me from the air. ‘It is so, king. She is your daughter by right.’
+
+### Explanation
+
+The voice confirms what Janaka has already declared.
+
+## 2.4264
+
+### Meaning
+
+“Then my righteous father, lord of Mithila, was filled with joy. In gaining me the king gained great prosperity.
+
+### Explanation
+
+The two forms of the verb ‘to gain’ identify the child as a treasure.
+
+## 2.4265
+
+### Meaning
+
+“That man of holy deeds gave me, a cherished gift, to his chief queen. That tender woman cherished me with a mother’s affection.
+
+### Explanation
+
+Sita describes the love that made Janaka’s queen her mother.
+
+## 2.4266
+
+### Meaning
+
+“But when Father saw I had reached an age to marry, anxiety overtook him. He was as downcast as a poor man who has lost his money.
+
+### Explanation
+
+The joy of gaining a daughter gives way to worry over finding her a husband.
+
+## 2.4267
+
+### Meaning
+
+“In this world a girl’s father may suffer humiliation from his equals and even his inferiors, though he be the equal of Indra on earth.
+
+### Explanation
+
+Sita describes the vulnerability of a father arranging his daughter’s marriage.
+
+## 2.4268
+
+### Meaning
+
+“Seeing that humiliation close at hand for himself, the king sank into an ocean of worry. Like a man without a raft he could not reach the farther shore.
+
+### Explanation
+
+The problem seems to have no means of escape.
+
+## 2.4269
+
+### Meaning
+
+“Knowing I had been born of no womb, the king could think of no husband equal to me and suited to me, however long he pondered.
+
+### Explanation
+
+Sita’s unusual birth complicates the search for an equal match.
+
+## 2.4270
+
+### Meaning
+
+“As my wise father thought about it constantly, this idea came to him. ‘I shall hold a svayamvara for my daughter.’
+
+### Explanation
+
+The choice of a husband will depend on a public test.
+
+## 2.4271
+
+### Meaning
+
+“At a great sacrifice the noble Varuna had affectionately given him a splendid bow and two quivers whose arrows never ran out.
+
+### Explanation
+
+In Sita’s account Varuna is the giver of the bow and the quivers.
+
+## 2.4272
+
+### Meaning
+
+“It was so heavy that men could not move it even with great effort. The kings could not bend it even in their dreams.
+
+### Explanation
+
+Before anyone could string the bow he first had to lift it.
+
+## 2.4273
+
+### Meaning
+
+“Having received the bow, my truthful father first summoned the rulers of the earth, then made this declaration to the assembly of kings,
+
+### Explanation
+
+The public declaration binds Janaka to the outcome of the contest.
+
+## 2.4274
+
+### Meaning
+
+“‘The man who lifts this bow and strings it will have my daughter for his wife. There is no doubt of it.’
+
+### Explanation
+
+Janaka names two tasks, raising the weapon and fitting the string.
+
+## 2.4275
+
+### Meaning
+
+“The kings saw the great bow, heavy as a mountain. Unable to lift it, they bowed in farewell and left.
+
+### Explanation
+
+The first part of Janaka’s test defeats the assembled kings.
+
+## 2.4276
+
+### Meaning
+
+“After a very long time this radiant Raghava, Rama of proven valour, came with Vishvamitra and his brother Lakshmana to see the sacrifice.
+
+### Explanation
+
+Rama arrives as a visitor to the sacrifice long after the first contenders.
+
+## 2.4277
+
+### Meaning
+
+“My father received righteous Vishvamitra with every honour. There the sage told him, ‘The brothers Rama and Lakshmana,
+
+### Explanation
+
+Vishvamitra makes the request on behalf of the two young princes.
+
+## 2.4278
+
+### Meaning
+
+these two sons of Dasharatha, wish to see the bow. Show that heavenly bow to Prince Rama.’
+
+### Explanation
+
+The wish to see the bow leads to the test Janaka had set.
+
+## 2.4279
+
+### Meaning
+
+“At the Brahmin’s request Father had the bow brought. In the space of a blink the mighty Rama bent it,
+
+### Explanation
+
+The subject changes from the king presenting the bow to Rama handling it.
+
+## 2.4280
+
+### Meaning
+
+fitted the string in a flash and drew it to the full with all his strength.
+
+### Explanation
+
+A single short line gives the speed of Rama’s action.
+
+## 2.4281
+
+### Meaning
+
+“As he drew, the force of the pull broke the bow in two at the centre. The sound was terrible, like a thunderbolt striking the ground.
+
+### Explanation
+
+The bow breaks in the act of fulfilling the test.
+
+## 2.4282
+
+### Meaning
+
+“Then my father, true to his word, raised a fine vessel of water and resolved to give me to Rama then and there.
+
+### Explanation
+
+Water poured from the vessel would solemnise the gift of the bride.
+
+## 2.4283
+
+### Meaning
+
+“Yet though I was offered to him, Raghava would not accept me until he knew the wishes of his father, the lord and ruler of Ayodhya.
+
+### Explanation
+
+Rama waits for his father’s consent even after meeting Janaka’s terms.
+
+## 2.4284
+
+### Meaning
+
+“So my father summoned my father-in-law, the aged King Dasharatha, and gave me to Rama, who knew himself.
+
+### Explanation
+
+Sita calls Dasharatha by the relationship that the wedding established.
+
+## 2.4285
+
+### Meaning
+
+“My father himself also gave my good and lovely younger sister Urmila to Lakshmana as his wife.
+
+### Explanation
+
+The brothers marry the two sisters.
+
+## 2.4286
+
+### Meaning
+
+“That is how I was given to Rama at that svayamvara. I love my husband, foremost among men of valour, as duty bids me.”
+
+### Explanation
+
+Sita brings the story of her marriage back to the question of devotion to a husband.
+
+## 2.4287
+
+### Meaning
+
+After listening to that great story, Anasuya, wise in duty, put her arms round the princess of Mithila and breathed in the scent of her head.
+
+### Explanation
+
+The affectionate gesture frames Sita’s account of her marriage.
+
+## 2.4288
+
+### Meaning
+
+“How sweetly and vividly you spoke, every syllable and word clear! I have heard all that happened at your svayamvara. Your story gives me great delight, sweet speaker.
+
+### Explanation
+
+Anasuya praises the way Sita tells her story as much as the story itself.
+
+## 2.4289
+
+### Meaning
+
+“The glorious sun has set, bringing on the blessed night. Hear the birds that scattered in search of food during the day settling down to sleep at dusk.
+
+### Explanation
+
+The call of birds returning to roost tells how long the women have talked.
+
+## 2.4290
+
+### Meaning
+
+“Here come the sages together, still wet from their bath, holding up their jars, the bark they wear soaked with water.
+
+### Explanation
+
+The men return from the water carrying what they need for the evening rites.
+
+## 2.4291
+
+### Meaning
+
+“The seers have duly made the evening offerings to the fire. See the wind lift the smoke, ruddy as a pigeon’s plumage.
+
+### Explanation
+
+The smoke rises after the daily fire offering, the Agnihotra.
+
+## 2.4292
+
+### Meaning
+
+“Even the sparsely leaved trees look dense on every side. In this remote place you can no longer tell one quarter from another.
+
+### Explanation
+
+The darkening outlines of the trees have closed off the view.
+
+## 2.4293
+
+### Meaning
+
+“Creatures of the night are abroad everywhere. The deer of the hermitage grove lie down by the altars and bathing places.
+
+### Explanation
+
+The nightly movement outside contrasts with the quiet of the sacred precincts.
+
+## 2.4294
+
+### Meaning
+
+“Night has deepened, Sita, all adorned with stars. The moon has risen in the sky, wrapped in a mantle of its own light.
+
+### Explanation
+
+The night sky supplies its own ornaments before Sita puts on hers.
+
+## 2.4295
+
+### Meaning
+
+“Go now, you have my leave. Go and be at Rama’s side. You have pleased me greatly with your sweet tale.
+
+### Explanation
+
+Anasuya releases her guest to rejoin her husband.
+
+## 2.4296
+
+### Meaning
+
+“But first, princess of Mithila, put on the ornaments here before my eyes. Give me the joy, my child, of seeing you radiant in your heavenly jewels.”
+
+### Explanation
+
+The giver wants to see the gifts worn before the women part.
+
+## 2.4297
+
+### Meaning
+
+Sita adorned herself as asked and looked like a daughter of the gods. Bowing her head to Anasuya, she went towards Rama.
+
+### Explanation
+
+Sita returns wearing what Anasuya gave her.
+
+## 2.4298
+
+### Meaning
+
+Raghava, the best of speakers, saw Sita so adorned and rejoiced at the ascetic woman’s gift of affection.
+
+### Explanation
+
+Rama sees how warmly his host’s wife has received Sita.
+
+## 2.4299
+
+### Meaning
+
+Sita of Mithila showed Rama all that the ascetic had given her in love, the garment, ornaments and garland.
+
+### Explanation
+
+Sita names the gifts one by one for Rama.
+
+## 2.4300
+
+### Meaning
+
+Rama and the great chariot warrior Lakshmana were delighted to see the honour paid to the princess of Mithila, so rare among mortals.
+
+### Explanation
+
+Both brothers share Sita’s pleasure in her welcome.
+
+## 2.4301
+
+### Meaning
+
+Honoured by the perfected ascetics, the moon-faced joy of Raghu’s house spent that blessed night in happiness.
+
+### Explanation
+
+The night at Atri’s marks the close of one stage of Rama’s forest life.
+
+## 2.4302
+
+### Meaning
+
+When the night had passed, the two tigers among men bathed and took leave of the forest ascetics, who had made their fire offerings.
+
+### Explanation
+
+The brothers depart after the morning observances.
+
+## 2.4303
+
+### Meaning
+
+The righteous ascetics who ranged the forest told the brothers how the paths through that wood were overrun by rakshasas.
+
+### Explanation
+
+The farewell includes a warning about the road ahead.
+
+## 2.4304
+
+### Meaning
+
+“Raghava, man-eating rakshasas of many shapes live in this great forest, and wild beasts that feed on blood.
+
+### Explanation
+
+Danger comes from both the rakshasas and the animals of the wood.
+
+## 2.4305
+
+### Meaning
+
+“In this great forest they devour even a righteous ascetic if he has not cleansed himself after a meal or lets his guard down. Hold them off, Raghava!
+
+### Explanation
+
+The term *ucchiṣṭa* can describe someone who still bears the impurity of food left after eating.
+
+## 2.4306
+
+### Meaning
+
+“This is the path the great sages take to gather fruit in the forest. You can follow it into the heart of the difficult forest, Raghava.”
+
+### Explanation
+
+A path made by those who go for food becomes the travellers’ way in.
+
+## 2.4307
+
+### Meaning
+
+With the blessings of those twice-born ascetics, their palms joined, Raghava, scourge of his foes, entered the forest with his wife and Lakshmana as the sun enters a bank of clouds.
+
+### Explanation
+
+The separated words *paraṃ tapaḥ* are read as Rama’s epithet *parantapa*. The form *sūryam* is unexpected here. The comparison takes Rama as the sun disappearing into cloud.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–112. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Ayodhya Kanda, sargas 1–119. The English translation follows the Devanagari text in this reader.

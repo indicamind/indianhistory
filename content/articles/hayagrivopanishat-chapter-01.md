@@ -34,7 +34,7 @@ May that Lord Hayāsya [Hayagrīva], by whose grace even a self-knower obtains s
 
 ### Explanation
 
-This introductory benedictory stanza (*maṅgalācaraṇa*) uses the epithet *Hayāsya* ("Horse-faced"). The phrase *svajño 'pi* ("even one who knows oneself" or, in variant traditions, "even an ignorant one" if read as *ajño 'pi*) underscores that intuitive knowledge (*jñāna*) and its liberating fruition depend on the illuminating grace (*prasāda*) of Hayagrīva abiding in the heart.
+This introductory benedictory stanza (*maṅgalācaraṇa*) uses the epithet *Hayāsya* ("Horse-faced"). The phrase *svajño 'pi* ("even one who knows oneself") underscores that intuitive knowledge (*jñāna*) and its liberating fruition depend on the illuminating grace (*prasāda*) of Hayagrīva abiding in the heart.
 
 ## 1.3
 
@@ -70,11 +70,11 @@ The threefold repetition of *śāntiḥ* seals the opening *Śāntipāṭha*, tr
 
 ### Meaning
 
-Hariḥ Om. Nārada approached Brahmā and said: "Teach me, Venerable Lord, the foremost knowledge of Brahman (*brahmavidyā*), by which, swiftly dispelling all sin and attaining knowledge of Brahman, one becomes endowed with supreme lordship." Brahmā replied: "Whoever knows the mantras whose deity is Hayagrīva knows the Śruti, Smṛti, Itihāsa, and Purāṇas, and becomes endowed with all lordship. Those mantras are as follows: 'To you whose own nature transcends the universe, whose form is consciousness and bliss, O Hayagrīva, king of knowledge, salutation—svāhā, svāhā, namaḥ!'" (1)
+Hariḥ Om. Nārada approached Brahmā and said: "Teach me, Venerable Lord, the foremost knowledge of Brahman (*brahmavidyā*), by which one may in time cast off all sin, gain knowledge of Brahman and attain lordship." Brahmā replied: "Whoever knows the mantras whose deity is Hayagrīva knows the Śruti, Smṛti, Itihāsa, and Purāṇas, and becomes endowed with all lordship. Those mantras are as follows: 'To you whose own nature transcends the universe, whose form is consciousness and bliss, O Hayagrīva, king of knowledge, salutation—svāhā, svāhā, namaḥ!'" (1)
 
 ### Explanation
 
-The Upanishadic dialogue opens in classic style with Nārada seeking *brahmavidyā* from Brahmā. Here, liberating knowledge is immediately linked to mastery of the Hayagrīva mantras, which are said to unlock the entire scriptural corpus (*śruti*, *smṛti*, *itihāsa*, *purāṇa*). The first mantra addresses Hayagrīva as *vidyārāja* ("king of knowledge"), simultaneously transcendent (*viśvottīrṇa*) and constituted of consciousness-bliss (*cinmayānanda*).
+Nārada asks Brahmā for *brahmavidyā*. The separate word *cirāt* here means ‘after a long time’. A division as *yayā acirāt* would instead give ‘by which one soon’. Here, liberating knowledge is immediately linked to mastery of the Hayagrīva mantras, which are said to unlock the entire scriptural corpus (*śruti*, *smṛti*, *itihāsa*, *purāṇa*). The first mantra addresses Hayagrīva as *vidyārāja* ("king of knowledge"), simultaneously transcendent (*viśvottīrṇa*) and constituted of consciousness-bliss (*cinmayānanda*).
 
 ## 1.7
 
@@ -90,7 +90,7 @@ This second mantra evokes the Puranic motif of *vedāharaṇa*—Viṣṇu assum
 
 ### Meaning
 
-"O Udgītha, O Praṇavodgītha, O Lord of all lords of speech, inconceivable embodiment of all the Vedas—awaken all, awaken all, svāhā, svāhā, namaḥ!" (3)
+"O Udgītha, O Praṇavodgītha, O Lord of all lords of speech, inconceivable embodiment of all the Vedas, make me understand everything, make me understand! Svāhā, svāhā, namaḥ!" (3)
 
 ### Explanation
 
@@ -104,7 +104,7 @@ Brahmā, Atri, Ravi, Savitṛ, and Bhārgava are the seers (*ṛṣis*); Gāyatr
 
 ### Explanation
 
-This section supplies the standard Tantric *pañcāṅga* (fivefold ritual apparatus) required to practice the mantra: *ṛṣi*, *chandas* (meter), *devatā*, *bīja* (*lhaum*), *śakti* (*so 'ham*), *kīlaka* (*lhūm*), and *viniyoga*. The *aṅganyāsa* assigns the three phonetic constituents of *Om* (*akāra*, *ukāra*, *makāra*) to the practitioner's body, followed by an iconographic *dhyāna* stanza depicting Hayagrīva holding Vaiṣṇava emblems (conch and discus) alongside emblems of learning (the *mahāmudrā* or *jñānamudrā* and a manuscript/book), luminous as the full moon (*saṃpūrṇacandrasaṃkāśa*).
+The text gives the ritual particulars of the mantras, including *ṛṣi*, *chandas* (meter), *devatā*, *bīja* (*lhaum*), *śakti* (*so 'ham*), *kīlaka* (*lhūm*), and *viniyoga*. The *aṅganyāsa* assigns the three phonetic constituents of *Om* (*akāra*, *ukāra*, *makāra*) to the practitioner's body, followed by an iconographic *dhyāna* stanza depicting Hayagrīva holding Vaiṣṇava emblems (conch and discus) alongside emblems of learning (the *mahāmudrā* or *jñānamudrā* and a manuscript/book), luminous as the full moon (*saṃpūrṇacandrasaṃkāśa*).
 
 ## 1.10
 
@@ -124,23 +124,23 @@ Rather than writing the mantra out continuously, the text encodes its twenty-nin
 
 ### Explanation
 
-The fifth mantra (*manu*) expands the preceding twenty-nine-syllable formula by inserting a garland of classical *bīja* syllables associated with Sarasvatī, Kāma/attraction, Parā, and Māyā (*aim*, *klīm*, *sauḥ*, *hrīm*), again enumerated strictly by syllable count to preserve oral and ritual accuracy.
+The fifth mantra (*manu*) also has twenty-nine syllables. The eight syllables of *hayagrīvāya viṣṇave* drop out. Eight seed syllables, three *aim*, two *klīm*, two *sauḥ* and one *hrīm*, come after *lhaum*.
 
 ## 1.12
 
 ### Meaning
 
-With the single-syllable mantra of Hayagrīva I shall declare the knowledge of Brahman (*brahmavidyā*). Brahmā imparted it to Maheśvara, Maheśvara to Saṃkarṣaṇa, Saṃkarṣaṇa to Nārada, Nārada to Vyāsa, and Vyāsa to the worlds. The letter *ha*, the letter *sa*, and the letter *ma* together become one unified form; *lhau* [with anusvāra, *lhaum*] becomes the seed-syllable (*bījākṣara*). Through the seed-syllable in the form of *lhaum*, prosperity and the grace of Sarasvatī [eloquence and learning] accrue to its reciters, and bodiless liberation (*vaidehī mukti*) accrues to those who know its true nature. One becomes lord over the guardians of the quarters, kings, nāgas, and kinnaras. At the command of one devoted to the repetition of the single-syllable Hayagrīva mantra, the sun and other luminaries proceed spontaneously in their respective duties. Among all seed-syllables, the single-syllable Hayagrīva seed is unsurpassed, constituting the king of mantras. *Lhaum* is the very form of Hayagrīva; "make it nectar, make it nectar, svāhā." To its reciters accrue mastery of speech (*vāksiddhi*), mastery of prosperity (*śrīsiddhi*), and mastery of eight-limbed yoga (*aṣṭāṅgayogasiddhi*). One is purified from illicit intercourse, purified from conversing with the fallen, and freed from great sins such as the slaying of a Brahmin. Just as a householder enters his own home, the embodied soul at the end of the body enters the Supreme Self. These mantras expound the very truth expounded by the great sayings (*mahāvākyas*): "Consciousness and bliss is Brahman," "That thou art," "This Self is Brahman," and "I am Brahman." These are twofold according to the distinction of vowels and consonants. Next one recites the supplementary mantras (*anumantras*): "When Vāk [Speech], speaking unintelligible things, sat down as the joyous queen of the gods, she milked four streams of nourishment and waters; whither has her highest part gone?" (1)
+With the single-syllable mantra of Hayagrīva I shall declare the knowledge of Brahman (*brahmavidyā*). Brahmā imparted it to Maheśvara, Maheśvara to Saṃkarṣaṇa, Saṃkarṣaṇa to Nārada, Nārada to Vyāsa, and Vyāsa to the worlds. The letter *ha*, the letter *sa*, and the letter *ma* together become one unified form; *lhau* [with anusvāra, *lhaum*] becomes the seed-syllable (*bījākṣara*). Through the seed-syllable in the form of *lhaum*, prosperity and the grace of Sarasvatī [eloquence and learning] accrue to its reciters, and bodiless liberation (*vaidehī mukti*) accrues to those who know its true nature. One becomes lord over the guardians of the quarters, kings, nāgas, and kinnaras. At the command of one devoted to the repetition of the single-syllable Hayagrīva mantra, the sun and other luminaries proceed spontaneously in their respective duties. Among all seed-syllables, the single-syllable Hayagrīva seed is unsurpassed, constituting the king of mantras. *Lhaum* is the very form of Hayagrīva; "make it nectar, make it nectar, svāhā." To its reciters accrue mastery of speech (*vāksiddhi*), mastery of prosperity (*śrīsiddhi*), and mastery of eight-limbed yoga (*aṣṭāṅgayogasiddhi*). One is purified from illicit intercourse, purified from conversing with the fallen, and freed from great sins such as the slaying of a Brahmin. Just as a householder enters his own home, the embodied soul at the end of the body enters the Supreme Self. These mantras expound the very truth expounded by the great sayings (*mahāvākyas*): "Consciousness and bliss is Brahman," "That thou art," "This Self is Brahman," and "I am Brahman." These are twofold according to the distinction of vowels and consonants. Next one recites the supplementary mantras (*anumantras*): "When Vāk [Speech], speaking unintelligible things, sat down as the joyous queen of the gods, she drew nourishment from the four streams of milk. Where has her highest part gone?" (1)
 
 ### Explanation
 
-This central prose passage bridges mantra-śāstra and Advaita Vedānta. It traces the lineage (*paramparā*) of the *ekākṣara* ("single-syllable") *bīja* *lhaum*, links its phonetic components to cosmic sovereignty and purification, and explicitly equates the meaning of the Hayagrīva mantras with the four canonical *mahāvākyas* of the four Vedas (*prajñānam ānandaṃ brahma*, *tat tvam asi*, *ayam ātmā brahma*, and *ahaṃ brahmāsmi*). It then introduces four *anumantras* drawn from Vedic hymns to *Vāk* (sacred Speech), beginning with *Rigveda* 8.100.10, which portrays *Vāk* as the queen of the gods whose highest aspect remains hidden beyond ordinary utterance.
+The passage joins mantra practice to the teaching of the Self. The spelling of the three letter names is irregular. They appear to give *ha*, *sa* and *ma*. The text then gives *lhau* and *lhauṃ* without spelling out the transition. It traces the lineage (*paramparā*) of the *ekākṣara* ("single-syllable") *bīja* *lhaum*, links its phonetic components to cosmic sovereignty and purification, and explicitly equates the meaning of the Hayagrīva mantras with the four canonical *mahāvākyas* of the four Vedas (*prajñānam ānandaṃ brahma*, *tat tvam asi*, *ayam ātmā brahma*, and *ahaṃ brahmāsmi*). It then introduces four *anumantras* drawn from Vedic hymns to *Vāk* (sacred Speech), beginning with *Rigveda* 8.100.10, which portrays *Vāk* as the queen of the gods whose highest aspect remains hidden beyond ordinary utterance.
 
 ## 1.13
 
 ### Meaning
 
-"Gaurī [Speech] measured out the waters, fashioning them—one-footed, two-footed, four-footed, eight-footed, nine-footed, having become thousand-syllabled in the highest heaven." (2)
+"Gaurī, the bright cow, lowed as she fashioned the waters. She became one-footed, two-footed, four-footed, eight-footed, nine-footed, a thousand syllables in the highest heaven." (2)
 
 ### Explanation
 
@@ -150,7 +150,7 @@ Quoted from the *Asya Vāmīya* hymn (*Rigveda* 1.164.41), this verse depicts *G
 
 ### Meaning
 
-"Enclosed by the lips, like a mongoose, surrounded by teeth like a sharp rim—mistress of all speech, may she cause me to speak sweetly here"—such is the essence of speech (*vāgrasa*). (3)
+"Little she-mongoose hidden by the lips, sharp edge ringed by teeth, mistress of all speech, make me speak sweetly here"—such is the essence of speech (*vāgrasa*). (3)
 
 ### Explanation
 
@@ -160,11 +160,11 @@ This archaic physiological riddle-verse compares the tongue to a mongoose (*naku
 
 ### Meaning
 
-"Sasarparī, dispelling dullness of mind, roared mightily, given by Jamadagni; she has extended across the sun's realms undying, unaging renown among the gods." (4)
+"Sasarparī, Jamadagni’s gift, drove away dullness of mind and cried out mightily. The daughter of the Sun spread undying, unaging renown among the gods." (4)
 
 ### Explanation
 
-Drawn from *Rigveda* 3.53.15, this verse invokes *Sasarparī*—the swift, all-gliding power of Vedic speech bestowed by the seer Jamadagni (or Viśvāmitra in Rigvedic tradition)—which banishes mental sluggishness (*amati*) and confers imperishable fame (*śravas*) and poetic power.
+The second line here has *duritā tanāna*, which gives no clear construction. The translation follows the corresponding *duhitā tatāna* in *Rigveda* 3.53.15, ‘the daughter spread’. The verse calls Sasarparī both the gift of Jamadagni and the daughter of the Sun.
 
 ## 1.16
 

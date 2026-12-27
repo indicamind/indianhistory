@@ -1,9 +1,9 @@
 ---
-title: "Valmiki Ramayana — Kishkindha Kanda, Rama’s Pact with Sugriva and the Fall of Vali"
-excerpt: "Rama promises Sugriva he will kill Vali. In his last moments Vali entrusts his son to his brother. Tara mourns and the vanaras prepare the funeral."
+title: "Valmiki Ramayana — Kishkindha Kanda, Sugriva’s Alliance with Rama and the Coming of the Rains"
+excerpt: "Rama helps Sugriva regain his kingdom. As Sugriva returns to Kishkindha, the rains come and Rama waits in a mountain cave for the search for Sita to begin."
 scriptureChapterFor: valmiki-ramayana
 chapter: 4
-publishedThroughVerse: 1031
+publishedThroughVerse: 1187
 tags: [Scriptures, Ramayana, Valmiki, Kishkindha Kanda]
 textSourceHash: cbdcb3269109b4e11660dddce70c1adc5348056fe6f823e93629f2a9f5313c9f
 ---
@@ -18,7 +18,9 @@ At their first fight Rama cannot tell Vali and Sugriva apart. Lakshmana gives Su
 
 As the vanaras flee, Tara takes Angada out to the battlefield. They find Vali on the ground. Hanuman urges Tara to look to her son’s future. [1]
 
-Vali calls Sugriva to his side. He gives his brother the golden necklace and asks him to look after Angada. Tara mourns, Sugriva regrets the price of victory, and the vanaras carry their king to the river for his funeral. This translation covers Kishkindha Kanda 4.1.1–4.25.54, entries 4.1–4.1031 in this reader. [1]
+Vali calls Sugriva to his side. He gives his brother the golden necklace and asks him to look after Angada. Tara mourns, Sugriva regrets the price of victory, and the vanaras carry their king to the river for his funeral. [1]
+
+Sugriva is crowned in Kishkindha and names Angada his heir. Rama and Lakshmana shelter in a mountain cave. As the rains fill the streams and the cries of peacocks sound over the hills, Rama wonders how Sita is enduring the season alone. This translation covers Kishkindha Kanda 4.1.1–4.28.66, entries 4.1–4.1187 in this reader. [1]
 
 ## 4.1
 
@@ -10330,6 +10332,1566 @@ Then, having set the fire for Vali, that illustrious king of matchless courage a
 
 The closing verse recalls the brilliance of the dead king before bringing Sugriva back to the two brothers.
 
+## 4.1032
+
+### Meaning
+
+Then the high officers of the tree-dwelling vanaras gathered round Sugriva and stood in attendance. His clothes were still wet and grief burned within him.
+
+### Explanation
+
+Sugriva has just come from the water offerings for his brother.
+
+## 4.1033
+
+### Meaning
+
+They approached mighty-armed Rama, who accomplished his tasks without strain, and all stood with palms joined like seers before the Grandsire.
+
+### Explanation
+
+The vanara officers pay Rama the homage the seers give Brahma.
+
+## 4.1034
+
+### Meaning
+
+Then Hanuman, son of the Wind, spoke with his palms joined. He shone like a mountain of gold and his face was like the rising sun.
+
+### Explanation
+
+The comparison moves from the great mass of Hanuman’s body to the light on his face.
+
+## 4.1035
+
+### Meaning
+
+“Kakutstha, by your favour the great kingdom handed down by father and grandfather, the kingdom of the vanaras with their fine fangs and their vast resources of strength,
+
+### Explanation
+
+Hanuman begins by describing the people Sugriva will rule. His sentence continues in the next verse.
+
+## 4.1036
+
+### Meaning
+
+those great-hearted vanaras, has been won, lord, hard as it is to win. With your permission Sugriva will enter the fair city
+
+### Explanation
+
+Hanuman asks for Rama’s assent before Sugriva takes charge in Kishkindha.
+
+## 4.1037
+
+### Meaning
+
+and see to all that needs to be done, together with his circle of friends. Once he has bathed according to rule with various perfumes and herbs,
+
+### Explanation
+
+The bath with fragrant substances forms part of the king’s consecration.
+
+## 4.1038
+
+### Meaning
+
+he will pay you special honour with garlands and jewels. Please come to this delightful mountain cavern.
+
+### Explanation
+
+Hanuman invites Rama into the cavern that houses the city.
+
+## 4.1039
+
+### Meaning
+
+“Enter into the bond of lordship with us and fill the vanaras with joy.” When Hanuman said this, Raghava, slayer of enemy heroes,
+
+### Explanation
+
+Hanuman offers the vanaras’ allegiance to Rama. Rama’s response follows.
+
+## 4.1040
+
+### Meaning
+
+wise and skilled in speech, answered Hanuman. “For fourteen years, dear friend, whether it be a village or a city,
+
+### Explanation
+
+Rama measures what he can accept against the full term of his exile.
+
+## 4.1041
+
+### Meaning
+
+I shall not enter it, Hanuman. I keep my father’s command. Let Sugriva, foremost of the vanaras, enter that splendid cavern with all its riches
+
+### Explanation
+
+Rama can give his assent to the installation while remaining outside Kishkindha.
+
+## 4.1042
+
+### Meaning
+
+and let the hero be consecrated king at once with the proper rites.” Having spoken to Hanuman, Rama turned to Sugriva
+
+### Explanation
+
+The order for Sugriva’s own installation precedes a second one about the succession.
+
+## 4.1043
+
+### Meaning
+
+and, knowing right conduct himself, told that man of good conduct, great strength and courage, “Consecrate the hero Angada here as heir apparent too.
+
+### Explanation
+
+Rama appeals to Sugriva’s sense of duty to Vali’s son.
+
+## 4.1044
+
+### Meaning
+
+“He is your elder brother’s eldest son and his equal in valour. This high-spirited Angada deserves the office of heir apparent.
+
+### Explanation
+
+Birth and courage both support Angada’s claim.
+
+## 4.1045
+
+### Meaning
+
+“This is Shravana, the first month of the rains, when the waters come. My friend, the four months called the rainy season have begun.
+
+### Explanation
+
+Rama marks the beginning of a four-month pause in the campaign.
+
+## 4.1046
+
+### Meaning
+
+“This is no time to set out. Go into your fair city. I shall stay on this mountain with Lakshmana, my friend.
+
+### Explanation
+
+The brothers will wait out the rains within reach of Sugriva’s city.
+
+## 4.1047
+
+### Meaning
+
+“Here is a delightful mountain cave, spacious and airy, my friend, with plenty of water and an abundance of lotuses and water lilies.
+
+### Explanation
+
+Rama can meet his needs for shelter and water on the hillside.
+
+## 4.1048
+
+### Meaning
+
+“When Karttika comes, turn your efforts to killing Ravana. That is our agreement, my friend. Go home.
+
+### Explanation
+
+Rama sets a definite month for Sugriva to take up his part of their alliance.
+
+## 4.1049
+
+### Meaning
+
+“Have yourself consecrated king and bring joy to your friends.” With Rama’s leave, Sugriva, foremost of the vanaras,
+
+### Explanation
+
+The farewell sends Sugriva back to the friends who will install him.
+
+## 4.1050
+
+### Meaning
+
+entered the lovely city of Kishkindha that Vali had ruled. As the lord of the vanaras entered, thousands of vanaras
+
+### Explanation
+
+Sugriva enters his brother’s former capital as its new ruler.
+
+## 4.1051
+
+### Meaning
+
+joyfully thronged about him, the lord of the leapers, on every side. Then all his subjects saw the lord of the vanara hosts
+
+### Explanation
+
+The crowd closes around Sugriva before paying him homage.
+
+## 4.1052
+
+### Meaning
+
+and bowed their heads, falling to the ground in solemn attention. Brave Sugriva spoke to all his subjects and raised them to their feet.
+
+### Explanation
+
+The king acknowledges their greeting in person.
+
+## 4.1053
+
+### Meaning
+
+Then the mighty king entered his brother’s pleasant inner apartments. Once Sugriva, foremost of the vanaras and terrible in battle, was inside,
+
+### Explanation
+
+The scene moves from the public welcome to the interior of the royal palace.
+
+## 4.1054
+
+### Meaning
+
+his friends consecrated him as the immortals did the thousand-eyed god. For him they brought a white parasol trimmed with gold,
+
+### Explanation
+
+The comparison with Indra introduces the account of the royal insignia and the rite.
+
+## 4.1055
+
+### Meaning
+
+two white yak-tail fans with golden handles, emblems of glory, all kinds of jewels, seeds and herbs of every sort,
+
+### Explanation
+
+The pair of ceremonial fans accompanies the king’s parasol.
+
+## 4.1056
+
+### Meaning
+
+young shoots from trees with milky sap, flowers, white garments and white ointment,
+
+### Explanation
+
+The word for milk here describes the sap that flows from the trees.
+
+## 4.1057
+
+### Meaning
+
+fragrant garlands of flowers that grow on land and in water, fine sandalwood and a wealth of different perfumes,
+
+### Explanation
+
+Both land and water supply blossoms for the garlands.
+
+## 4.1058
+
+### Meaning
+
+unbroken rice, gold, priyangu grain, honey, clarified butter, curds, a tiger skin and a pair of very fine sandals.
+
+### Explanation
+
+The list ranges from foods used in the rite to articles for the king’s own use.
+
+## 4.1059
+
+### Meaning
+
+Sixteen beautiful maidens came there joyfully, bringing unguent, yellow gorochana pigment and red realgar.
+
+### Explanation
+
+Gorochana and realgar supply the contrasting yellow and red colours.
+
+## 4.1060
+
+### Meaning
+
+Then, to consecrate the foremost vanara according to rule, they first satisfied the best of the twice-born with jewels, clothing and food.
+
+### Explanation
+
+Gifts to the officiants precede the offering into the fire.
+
+## 4.1061
+
+### Meaning
+
+Those versed in the sacred formulas made an offering sanctified by those formulas into the blazing fire, with kusha grass spread around it.
+
+### Explanation
+
+The fire bears the name Jatavedas. The offering is consecrated by recitation.
+
+## 4.1062
+
+### Meaning
+
+Then on the lovely palace roof with its gold platform, covered in fine spreads and adorned with garlands of many colours,
+
+### Explanation
+
+The palace terrace serves as the setting for the anointing.
+
+## 4.1063
+
+### Meaning
+
+they seated him facing east on a splendid throne with the prescribed formulas. From rivers and great streams and from sacred fords on every side they gathered water.
+
+### Explanation
+
+The water comes from many places while the king sits facing one direction.
+
+## 4.1064
+
+### Meaning
+
+The leading vanaras brought water from all the seas as well and poured the clear water into golden jars.
+
+### Explanation
+
+Water from the seas joins the fresh water gathered inland.
+
+## 4.1065
+
+### Meaning
+
+With auspicious bulls’ horns and golden pitchers, following the rite set out in the sacred texts and ordained by the great seers,
+
+### Explanation
+
+Horns and pitchers serve as vessels for pouring the water. The chiefs who pour it are named next.
+
+## 4.1066
+
+### Meaning
+
+Gaja, Gavaksha, Gavaya, Sharabha, Gandhamadana, Mainda, Dvivida, Hanuman and Jambavan
+
+### Explanation
+
+Nine chiefs share the honour of anointing Sugriva.
+
+## 4.1067
+
+### Meaning
+
+anointed Sugriva with clear, fragrant water as the Vasus anointed the thousand-eyed Vasava.
+
+### Explanation
+
+Vasava is Indra. The chiefs take the part of the Vasus in the divine coronation.
+
+## 4.1068
+
+### Meaning
+
+When Sugriva had been consecrated, the great-hearted leaders of the vanaras all shouted for joy in their hundreds of thousands.
+
+### Explanation
+
+The acclamation comes as soon as the water has been poured.
+
+## 4.1069
+
+### Meaning
+
+Carrying out Rama’s instruction, Sugriva, foremost of the vanaras, clasped Angada to his breast and consecrated him heir apparent.
+
+### Explanation
+
+An embrace precedes the formal recognition of his brother’s son.
+
+## 4.1070
+
+### Meaning
+
+When Angada too had been consecrated, the compassionate, great-hearted leapers acclaimed Sugriva with cries of “Well done! Well done!”
+
+### Explanation
+
+The vanaras praise the new king for his treatment of the bereaved prince.
+
+## 4.1071
+
+### Meaning
+
+Delighted at this turn of events, all of them also praised noble Rama and Lakshmana again and again.
+
+### Explanation
+
+The brothers receive their share of the praise though they have stayed outside the city.
+
+## 4.1072
+
+### Meaning
+
+Lovely Kishkindha in the hollow of the mountain was thronged with happy, well-fed people and bright with banners and flags.
+
+### Explanation
+
+The people’s well-being gives the city as much lustre as its festive decorations.
+
+## 4.1073
+
+### Meaning
+
+The valiant commander of the vanara army told noble Rama of the great consecration. With his wife Ruma restored to him, he took possession of his kingdom like the lord of the gods.
+
+### Explanation
+
+Sugriva recovers both the wife and the kingship he had lost to Vali.
+
+## 4.1074
+
+### Meaning
+
+When the vanara Sugriva had entered the cavern and been consecrated, Rama came with his brother to Mount Prasravana.
+
+### Explanation
+
+The story returns to the brothers seeking shelter for the rains.
+
+## 4.1075
+
+### Meaning
+
+It rang with the cries of tigers and deer. Lions roared terribly all about it. Bushes and creepers of every kind hid its slopes and trees grew thick upon it.
+
+### Explanation
+
+The animals make themselves heard through the dense cover of the mountain.
+
+## 4.1076
+
+### Meaning
+
+Bears, vanaras, long-tailed monkeys and wildcats frequented that mountain, auspicious and ever purifying, which looked like a mass of clouds.
+
+### Explanation
+
+The long-tailed monkeys take their name from the resemblance of their tails to a cow’s.
+
+## 4.1077
+
+### Meaning
+
+On the summit Rama chose a great, deep cave to live in with Sumitra’s son.
+
+### Explanation
+
+The brothers can spend the whole rainy season in this spacious shelter.
+
+## 4.1078
+
+### Meaning
+
+Having made his agreement with Sugriva, blameless Rama, joy of Raghu’s line, spoke weighty words suited to the season
+
+### Explanation
+
+The agreement has fixed the length of the brothers’ stay.
+
+## 4.1079
+
+### Meaning
+
+to his dutiful brother Lakshmana, who brought prosperity to their house. “This mountain cave is delightful, spacious and well aired.
+
+### Explanation
+
+Rama repeats to his brother the advantages he mentioned to Sugriva.
+
+## 4.1080
+
+### Meaning
+
+“Son of Sumitra, subduer of foes, we shall spend the rainy season here. This lovely mountain peak, prince, stands high above the rest.
+
+### Explanation
+
+Rama speaks of the two of them sharing the cave throughout the rains.
+
+## 4.1081
+
+### Meaning
+
+“White, black and copper-coloured rocks adorn it. Minerals of many kinds lie scattered over it. There are streams and frogs.
+
+### Explanation
+
+The colours of the exposed rock vary with the minerals of the mountain.
+
+## 4.1082
+
+### Meaning
+
+“It has many different groves of trees and lovely, variegated creepers. It echoes with the calls of birds of every kind and the cries of splendid peacocks.
+
+### Explanation
+
+The peacocks stand out among the birds the brothers can hear.
+
+## 4.1083
+
+### Meaning
+
+“Flowering clumps of malati and kunda jasmine, sinduvara and shirisha, kadamba, arjuna and sarja trees lend it beauty.
+
+### Explanation
+
+The flowers extend from the jasmine bushes to the crowns of the trees.
+
+## 4.1084
+
+### Meaning
+
+“And this lovely pool, decked with open lotuses, will be quite close to our cave, son of the king.
+
+### Explanation
+
+Rama points out a nearby source of water.
+
+## 4.1085
+
+### Meaning
+
+“The cave will suit us well on ground that slopes down to the northeast. High at the back, my friend, it will shelter us from the wind.
+
+### Explanation
+
+The rising ground behind the cave makes it a good place to stay during storms.
+
+## 4.1086
+
+### Meaning
+
+“At the mouth of the cave, son of Sumitra, lies a fine long slab of stone, level on top and black as a heap of crushed eye pigment.
+
+### Explanation
+
+The comparison takes its colour from the dark powder used to line the eyes.
+
+## 4.1087
+
+### Meaning
+
+“Look to the north, dear brother, at that fine mountain peak, shaped like a heap of crushed black pigment, rising like a rain cloud.
+
+### Explanation
+
+The peak on the northern side matches the dark slab at the brothers’ feet.
+
+## 4.1088
+
+### Meaning
+
+“To the south stands another, like a sheet of white cloth, the very image of the peak of Kailasa, gleaming with many minerals.
+
+### Explanation
+
+The southern peak presents a white counterpart to the black one in the north.
+
+## 4.1089
+
+### Meaning
+
+“Beyond the cave look at the eastward-flowing river, quite free of mud, like the Ganga on Mount Trikuta.
+
+### Explanation
+
+Jahnavi is the name Rama uses here for the Ganga.
+
+## 4.1090
+
+### Meaning
+
+“Sandalwood, tilaka, sal and tamala, atimukta vines, padmaka, sarala pine and ashoka adorn it,
+
+### Explanation
+
+Rama begins to trace the vegetation along the river’s banks.
+
+## 4.1091
+
+### Meaning
+
+as do vanira and timida, bakula and screw pine, hintala palms, tinisha and nipa trees, canes and golden showers.
+
+### Explanation
+
+The long list continues with palms and canes. *Timida* is retained as the plant name given here.
+
+## 4.1092
+
+### Meaning
+
+“Graced here and there by these plants of many shapes growing along her banks, she shines like a young woman richly dressed and decked in jewels.
+
+### Explanation
+
+The river takes on a woman’s form and the plants become her clothes and ornaments.
+
+## 4.1093
+
+### Meaning
+
+“Hundreds of flocks of birds fill her with a great variety of calls. Ruddy sheldrakes, each devoted to its mate, adorn her.
+
+### Explanation
+
+Rama singles out the birds that go in pairs.
+
+## 4.1094
+
+### Meaning
+
+“With her lovely sandbanks, visited by geese and sarus cranes, she looks like a woman laughing, her jewels sparkling.
+
+### Explanation
+
+The pale sandbanks give the river the look of a smile.
+
+## 4.1095
+
+### Meaning
+
+“Here she shines under a cover of blue water lilies, there of red ones, elsewhere with the exquisite white buds of the night lilies.
+
+### Explanation
+
+Different stretches of water take their colours from different flowers.
+
+## 4.1096
+
+### Meaning
+
+“Hundreds of waterbirds frequent her and she echoes with the cries of peacocks and cranes. How lovely the river is, my friend, a haunt of companies of sages.
+
+### Explanation
+
+The passage names the birds on the water as *pariplava*. Their exact species is uncertain.
+
+## 4.1097
+
+### Meaning
+
+“Look at the beautiful rows of sandal trees and kakubhas. They seem to have sprung up all at once at a single thought.
+
+### Explanation
+
+Their even growth makes the trees look as though the same wish called them all into being.
+
+## 4.1098
+
+### Meaning
+
+“How lovely this place is, destroyer of enemies! We shall be very happy here, son of Sumitra. Let us make our home here in comfort.
+
+### Explanation
+
+Rama expects the beauty of the mountain to give both brothers pleasure.
+
+## 4.1099
+
+### Meaning
+
+“Kishkindha, Sugriva’s lovely city with its many-coloured groves, can be no great distance from here, prince.
+
+### Explanation
+
+Rama turns from the landscape to the signs of life in the nearby capital.
+
+## 4.1100
+
+### Meaning
+
+“Best of conquerors, we can hear the sound of singing and music and the shouts of the vanaras, mingled with the beat of mridangas and great drums.
+
+### Explanation
+
+The sounds of celebration carry from Kishkindha to the cave.
+
+## 4.1101
+
+### Meaning
+
+“Surely Sugriva, best of vanaras, rejoices in his great good fortune, his wife restored to him, his kingdom regained, his friends all around him.”
+
+### Explanation
+
+The reunion Rama imagines for Sugriva throws his own separation from Sita into relief.
+
+## 4.1102
+
+### Meaning
+
+With these words Raghava settled with Lakshmana on Mount Prasravana among the many sights of its caves and bowers.
+
+### Explanation
+
+The mountain Rama has been describing now becomes his dwelling.
+
+## 4.1103
+
+### Meaning
+
+Yet for all the comforts and resources of that mountain, Rama found no pleasure at all in living there.
+
+### Explanation
+
+The narrator answers Rama’s hope that he will enjoy the place.
+
+## 4.1104
+
+### Meaning
+
+He kept thinking of his abducted wife, dearer to him than life itself, especially when he saw the moon rise over the eastern mountain.
+
+### Explanation
+
+The rising moon brings Sita particularly close to mind.
+
+## 4.1105
+
+### Meaning
+
+At night when he lay down, sleep would not come. The sorrow born of that memory clouded his mind with tears.
+
+### Explanation
+
+Even in the shelter of the cave Rama gets no rest.
+
+## 4.1106
+
+### Meaning
+
+His brother Lakshmana, who shared his pain, spoke words of comfort to Kakutstha as he mourned, forever given over to grief.
+
+### Explanation
+
+Lakshmana speaks from his own experience of their loss.
+
+## 4.1107
+
+### Meaning
+
+“Enough of giving way to pain, hero. You must not grieve. You know that all a grieving man’s purposes come to nothing.
+
+### Explanation
+
+Lakshmana directs Rama’s attention to the work still before him.
+
+## 4.1108
+
+### Meaning
+
+“You are a man of action in this world, devoted to the gods, a man of faith, upright in conduct and resolute, Raghava.
+
+### Explanation
+
+Lakshmana calls on qualities he has already seen in his brother.
+
+## 4.1109
+
+### Meaning
+
+“Without resolve you cannot kill an enemy by feats of arms in battle, least of all that rakshasa who deals in deceit.
+
+### Explanation
+
+Against Ravana’s trickery Rama will need a steady purpose as well as prowess.
+
+## 4.1110
+
+### Meaning
+
+“Tear out your grief by the roots. Make your resolve firm. Then you can kill that rakshasa and all his retinue.
+
+### Explanation
+
+Lakshmana sets two commands side by side, one to uproot and the other to establish.
+
+## 4.1111
+
+### Meaning
+
+“Kakutstha, you can overturn the very earth with all its seas, forests and mountains. How much easier to overthrow Ravana!
+
+### Explanation
+
+Lakshmana measures the strength of a single enemy against the weight of the whole earth.
+
+## 4.1112
+
+### Meaning
+
+“Wait for autumn. The rainy season is here. After it you will destroy Ravana together with his realm and his hordes.
+
+### Explanation
+
+The timetable Rama set for Sugriva applies to his own efforts too.
+
+## 4.1113
+
+### Meaning
+
+“I am only rousing your sleeping valour as one rekindles a fire buried under ashes with bright offerings at the appointed hour.”
+
+### Explanation
+
+The heat survives beneath the ashes just as Rama’s strength survives his sorrow.
+
+## 4.1114
+
+### Meaning
+
+Raghava welcomed these good and wholesome words of Lakshmana and said to his affectionate friend,
+
+### Explanation
+
+Calling Lakshmana a friend underlines the trust with which Rama receives his advice.
+
+## 4.1115
+
+### Meaning
+
+“Lakshmana, you have said just what a loyal, affectionate friend with my welfare at heart, a man of genuine courage, ought to say.
+
+### Explanation
+
+Rama accepts the rebuke as an act of affection.
+
+## 4.1116
+
+### Meaning
+
+“I have put away this grief that ruins every undertaking. I am stirring up the energy that nothing can withstand when I take action.
+
+### Explanation
+
+Rama takes up Lakshmana’s image of awakening a dormant power.
+
+## 4.1117
+
+### Meaning
+
+“I shall wait for autumn. I stand by your advice, awaiting Sugriva’s goodwill and the clearing of the rivers.
+
+### Explanation
+
+The same word, *prasada*, conveys a friend’s favour and the clarity of water once the floods subside.
+
+## 4.1118
+
+### Meaning
+
+“A hero who receives a kindness owes a kindness in return. An ingrate who makes no return wounds the hearts of good men.”
+
+### Explanation
+
+Rama expects Sugriva to remember what the brothers have done for him.
+
+## 4.1119
+
+### Meaning
+
+Taking those words to heart and applauding their good sense, Lakshmana joined his palms and offered Rama, so pleasing to behold, his own hopeful view.
+
+### Explanation
+
+The repeated word *darshana* moves from Rama’s appearance to Lakshmana’s way of seeing the matter.
+
+## 4.1120
+
+### Meaning
+
+“The vanara will soon do all you desire just as you said, king of men. Set on subduing your foe, wait for autumn and bear with this downpour.
+
+### Explanation
+
+Lakshmana gives Rama his assurance that Sugriva will act.
+
+## 4.1121
+
+### Meaning
+
+“Restrain your anger and wait for autumn. Pass these four months patiently with me. Stay on this mountain where the lions roam, gathering your strength, able as you are to kill the enemy.”
+
+### Explanation
+
+Lakshmana asks Rama to conserve his strength through the four wet months. The object of *samvartayan*, taken here of drawing strength together, is unstated.
+
+## 4.1122
+
+### Meaning
+
+Having killed Vali and installed Sugriva, Rama was living on the ridge of Malyavat when he said to Lakshmana,
+
+### Explanation
+
+The poem calls the ridge Malyavat here. The preceding sarga named the mountain where the brothers settled Prasravana.
+
+## 4.1123
+
+### Meaning
+
+“That time has come. Today is the coming of the waters. Look at the sky wrapped in clouds like mountains.
+
+### Explanation
+
+Rama watches the season that will keep him from setting out.
+
+## 4.1124
+
+### Meaning
+
+“The sky drank up the essence of the oceans through the rays of the sun. Now she gives birth to the life-giving waters, the child she has carried for nine months.
+
+### Explanation
+
+The nine months of pregnancy are the interval in which the sun draws up the sea’s moisture.
+
+## 4.1125
+
+### Meaning
+
+“One could climb into the sky up these flights of cloud steps and deck the sun with garlands of kutaja and arjuna flowers.
+
+### Explanation
+
+The banks of cloud look close enough to offer a way up to the sun.
+
+## 4.1126
+
+### Meaning
+
+“With strips of soft cloud, coppery from the flush of dusk and paler at the edges, the sky looks as though its wounds were bandaged.
+
+### Explanation
+
+Red light in the middle of the strips suggests blood showing through a dressing.
+
+## 4.1127
+
+### Meaning
+
+“With a gentle breeze for its sigh, smeared with the sandal paste of evening, the sky with its pale clouds seems sick with love.
+
+### Explanation
+
+The breeze becomes the lover’s breath and the pale clouds his pallor.
+
+## 4.1128
+
+### Meaning
+
+“This earth tormented by summer heat and drenched in fresh rain lets out steam like Sita shedding tears in the heat of grief.
+
+### Explanation
+
+*Bashpa* means both the vapour rising from the ground and the tears Rama imagines Sita shedding.
+
+## 4.1129
+
+### Meaning
+
+“The winds that escape from the bellies of the clouds are cool as flakes of camphor and fragrant with screw pine. One could cup one’s hands and drink them.
+
+### Explanation
+
+Coolness and fragrance give the air the appeal of a drink.
+
+## 4.1130
+
+### Meaning
+
+“This mountain, its arjuna trees in bloom, scented with screw pine, receives the streams of rain at its consecration like Sugriva now his foe is laid to rest.
+
+### Explanation
+
+The rain pouring over the peak recalls the water poured over the new king.
+
+## 4.1131
+
+### Meaning
+
+“Wearing the black deerskins of clouds with streams of water for sacred threads, the mountains seem to have begun their recitation as the wind fills their caves.
+
+### Explanation
+
+The dress and voice of Vedic students appear together in the dark clouds, slanting streams and resonant caves.
+
+## 4.1132
+
+### Meaning
+
+“Struck by lightning as if by golden whips, the sky seems to be in pain, the roar of thunder coming from deep inside it.
+
+### Explanation
+
+The thunder sounds like a groan following the lash.
+
+## 4.1133
+
+### Meaning
+
+“The lightning quivering against a dark cloud looks to me like poor Vaidehi struggling in Ravana’s lap.
+
+### Explanation
+
+Forms of the same verb describe the flash of lightning and Sita’s movement in her captor’s hold.
+
+## 4.1134
+
+### Meaning
+
+“The quarters of the sky so dear to lovers are shut off, as if plastered over with clouds. The planets and moon have vanished.
+
+### Explanation
+
+The clouds hide the lights by which lovers would see one another.
+
+## 4.1135
+
+### Meaning
+
+“Look at the kutajas on the mountain slopes, son of Sumitra, veiled here and there in mist, eager for the rains. They stand in bloom, kindling desire in me though grief overwhelms me.
+
+### Explanation
+
+The flowers flourish at the very time they intensify the pain of separation. The reading *pushtitan* is taken here of flowering.
+
+## 4.1136
+
+### Meaning
+
+“The dust has settled. There is a chill in the wind today. The spreading miseries of summer have subsided. Kings have halted their marches. Men abroad are going home.
+
+### Explanation
+
+The rains put an end to travel for war and send travellers back to their own people.
+
+## 4.1137
+
+### Meaning
+
+“The ruddy sheldrakes, eager to live at Lake Manasa, have now set out with their mates. Vehicles cannot travel on roads torn up by the water of incessant rain.
+
+### Explanation
+
+The birds can travel together even as the roads below become impassable.
+
+## 4.1138
+
+### Meaning
+
+“Here bright, there dark, the sky with its scattered clouds looks like the surface of a calm ocean broken here and there by mountains.
+
+### Explanation
+
+The comparison turns clouds into islands of high land in an expanse of open water.
+
+## 4.1139
+
+### Meaning
+
+“The mountain rivers rush along with fresh water mingled with sarja and kadamba flowers, copper-red from mountain minerals, the cries of peacocks following its course.
+
+### Explanation
+
+Flowers ride the current while the minerals colour the water itself.
+
+## 4.1140
+
+### Meaning
+
+“One can feast to one’s heart’s content on jambu fruit full of juice and dark as a bee. Ripe mangoes of many colours drop to the ground shaken loose by the wind.
+
+### Explanation
+
+The dark jambu fruit and the many-coloured mangoes ripen together.
+
+## 4.1141
+
+### Meaning
+
+“Lightning for flags, lines of white birds for garlands, the clouds loom like the peaks of the king of mountains. They roar aloud like great bull elephants in rut drawn up for battle.
+
+### Explanation
+
+The flags, garlands and deep calls give the clouds the trappings and voice of war elephants.
+
+## 4.1142
+
+### Meaning
+
+“Look how the woods shine all the more in the afternoon once the clouds have rained on them, the grass freshened by rainwater and the peacocks’ festival of dance begun.
+
+### Explanation
+
+The clearing of the sky after a shower gives the brothers a view of the dancers.
+
+## 4.1143
+
+### Meaning
+
+“Thundering clouds accompanied by white birds bear so heavy a load of water that they stop to rest again and again on high mountain peaks before moving on.
+
+### Explanation
+
+Rama sees travellers taking a break wherever the clouds linger on a peak.
+
+## 4.1144
+
+### Meaning
+
+“A joyful line of white birds flies about in longing for the clouds. It looks like a fine garland of white lotuses swaying in the wind, hanging from the lovely sky.
+
+### Explanation
+
+The birds in flight form a white curve against the clouds.
+
+## 4.1145
+
+### Meaning
+
+“The earth in her new grass, speckled here and there with young red indragopa insects, shines like a woman wrapped close in a parrot-green blanket spattered with lac dye.
+
+### Explanation
+
+The bright insects on the green grass supply the red flecks of dye. The name appears here in the unusual form *indragopta*.
+
+## 4.1146
+
+### Meaning
+
+“Sleep steals slowly up to Keshava. The river hastens to the sea. The joyful white bird approaches the cloud. The eager lover goes to her beloved.
+
+### Explanation
+
+The verse repeats the same verb of approach four times, beginning with Vishnu’s seasonal sleep.
+
+## 4.1147
+
+### Meaning
+
+“The woods have become a scene of peacocks dancing their best. The kadamba trees have branches laden with clusters. Bulls and cows now share the same desire. The earth is lovely with crops and woods.
+
+### Explanation
+
+The four clauses begin with forms of the verb ‘to become’. *Kadamba* recurs in the sense of a cluster beside the name of the tree.
+
+## 4.1148
+
+### Meaning
+
+“The rivers flow, the clouds rain, the excited elephants trumpet, the woods shine, men parted from their loves brood, peacocks dance and frogs revive.
+
+### Explanation
+
+The verse gives all seven actions first and then names the seven performers in order.
+
+## 4.1149
+
+### Meaning
+
+“Great elephants in rut, delighted by the smell of screw-pine blossoms and excited by the roar of falls in the forest streams, trumpet in their frenzy along with the peacocks.
+
+### Explanation
+
+Scent and sound both draw a response from the elephants.
+
+## 4.1150
+
+### Meaning
+
+“Buffeted by falling sheets of rain as they cling to the branches of the kadamba, the bees slowly lose the heady delight they gained in an instant by plunging into the nectar of flowers.
+
+### Explanation
+
+The bees’ delight comes quickly and ebbs slowly.
+
+## 4.1151
+
+### Meaning
+
+“The branches of the jambu trees glow with abundant, juicy fruit the colour of heaps of powdered charcoal. Swarms of bees seem to be drinking the branches dry.
+
+### Explanation
+
+Dark fruit and dark bees cover the branches together.
+
+## 4.1152
+
+### Meaning
+
+“Decked with flags of lightning, raising great deep roars, the clouds show the very forms of elephants eager for battle.
+
+### Explanation
+
+The roar of thunder makes the resemblance to war elephants still more vivid.
+
+## 4.1153
+
+### Meaning
+
+“A great elephant in rut sets off along a trail through the mountain woods. Hearing the roar of a cloud and taking it for an answering challenge, he wheels about, spoiling for a fight.
+
+### Explanation
+
+A real elephant now mistakes the sound of thunder for the voice of a rival.
+
+## 4.1154
+
+### Meaning
+
+“With so many creatures sheltering there, the woods seem to sing in one place with swarms of bees, to dance in another with blue-necked peacocks, to be drunk elsewhere with great elephants.
+
+### Explanation
+
+The forest itself takes on the changing moods of its inhabitants. The peacocks’ activity is understood as dancing.
+
+## 4.1155
+
+### Meaning
+
+“The woodland floor abounds in kadamba, sarja, arjuna and kandala. Full of honey and water, with excited peacocks setting up their cries, it looks like a drinking ground.
+
+### Explanation
+
+The nectar and water provide the drink and the peacocks the noisy company.
+
+## 4.1156
+
+### Meaning
+
+“Happy, thirsty birds of many-coloured plumage drink the water sent by the lord of the gods. Clear as can be, it falls like pearls and catches in the cups of leaves.
+
+### Explanation
+
+The leaves hold the drops of rain for the birds to drink.
+
+## 4.1157
+
+### Meaning
+
+“It is as if music has struck up in the woods. The bees are sweet-voiced strings, the frogs beat time with their throats and the clouds bring it all out with the sound of drums.
+
+### Explanation
+
+The humming, croaking and thunder supply melody, rhythm and drumbeats.
+
+## 4.1158
+
+### Meaning
+
+“Here the peacocks dance, there they call aloud, elsewhere they perch in the treetops, their long trains hanging like ornaments. It is as if a performance has begun in the woods.
+
+### Explanation
+
+The peacocks add dancers and singers to the forest concert.
+
+## 4.1159
+
+### Meaning
+
+“Awakened by the sound of clouds, the frogs shake off the sleep that held them fast so long. Of many shapes, sizes, colours and voices, they call out as the fresh rain strikes them.
+
+### Explanation
+
+The sleepers spring back to life under the first showers.
+
+## 4.1160
+
+### Meaning
+
+“The swollen rivers bear ruddy sheldrakes along and sweep away their crumbling banks. Proud, their winding bodies laden with fresh gifts, they hurry to meet their husband.
+
+### Explanation
+
+The rivers carry their gifts to the sea. Their swelling curves suggest the bodies of women going to their husband.
+
+## 4.1161
+
+### Meaning
+
+“Dark clouds full of fresh rain cling to other dark clouds. They look like mountains scorched by forest fires rooted on other mountains scorched by fire.
+
+### Explanation
+
+Cloud rises upon cloud in tiers like blackened ranges of hills.
+
+## 4.1162
+
+### Meaning
+
+“Elephants wander through lovely forest glades fragrant with nipa and arjuna. Peacocks cry out wildly there and the turf teems with scarlet insects.
+
+### Explanation
+
+The insects named for Shakra are the bright indragopas of the green blanket image.
+
+## 4.1163
+
+### Meaning
+
+“The bees hurry away from lotuses whose stamens the new rain has battered and drink joyfully from fresh kadamba flowers with their stamens intact.
+
+### Explanation
+
+The first heavy shower sends the bees from the water to the trees.
+
+## 4.1164
+
+### Meaning
+
+“Great elephants are in rut, great bulls are glad, lions in the woods are bolder than ever. Great mountains are lovely, kings of men are still and the king of the gods plays among the clouds.
+
+### Explanation
+
+The repeated word *indra*, chief or king, links six lords from the animal world to heaven.
+
+## 4.1165
+
+### Meaning
+
+“The clouds hanging from the sky raise a roar like the ocean. With great floods of water they wash over rivers, ponds, lakes, wells and the whole earth.
+
+### Explanation
+
+The deluge overwhelms even the places that normally hold water.
+
+## 4.1166
+
+### Meaning
+
+“Great torrents of rain fall. The winds blow with gathering force. With their banks lost, the rivers carry the water swiftly along unfamiliar courses.
+
+### Explanation
+
+Water breaks out of the channels that usually guide it.
+
+## 4.1167
+
+### Meaning
+
+“Like kings consecrated by their people, the lords of mountains reveal their own splendid beauty as the king of the gods sends cloud jars full of water and the wind brings them near to pour it over them.
+
+### Explanation
+
+The rain clouds serve as the vessels for another royal anointing.
+
+## 4.1168
+
+### Meaning
+
+“The sky is in the embrace of clouds. Neither the stars nor the sun come into view. The earth has drunk her fill of the new floods. Darkness smears the quarters and they give no light.
+
+### Explanation
+
+Above the saturated earth the sky has lost every source of light.
+
+## 4.1169
+
+### Meaning
+
+“The great mountain peaks washed by the rain gleam all the brighter with enormous waterfalls spreading out like hanging ropes of pearls.
+
+### Explanation
+
+Waterfalls become ornaments on the newly consecrated mountains.
+
+## 4.1170
+
+### Meaning
+
+“On the highest mountains the great falls break their headlong rush against the rocks. In caves ringing with the calls of peacocks they look like necklaces scattering their beads.
+
+### Explanation
+
+The impact against the rocks breaks the water into drops.
+
+## 4.1171
+
+### Meaning
+
+“Broad and swift, the falls scour the slopes below the summits. They tumble like ropes of pearls into the laps of vast mountain caves, which catch and hold them.
+
+### Explanation
+
+The spray and streams of water collect on the ledges below the peaks.
+
+## 4.1172
+
+### Meaning
+
+“Streams of water past compare fall on every side like pearls from the necklaces of heavenly women, broken in the rough play of lovemaking.
+
+### Explanation
+
+The shattered necklaces now belong to lovers in heaven. The divided opening is read as *suratamarda*, the pressure of lovemaking.
+
+## 4.1173
+
+### Meaning
+
+“By the birds going to roost, the lotuses closing and the malati jasmine opening, one knows the sun has set.
+
+### Explanation
+
+The flowers and birds tell the time when clouds conceal the sun.
+
+## 4.1174
+
+### Meaning
+
+“The kings’ campaigning is over. The army stays where it is on the road. The water has levelled feuds and roads alike.
+
+### Explanation
+
+The rain that washes out the roads has also brought hostilities to a standstill.
+
+## 4.1175
+
+### Meaning
+
+“In the month of Praushthapada the time for study is at hand for the Brahmins who sing the Saman chants and wish to recite the sacred text.
+
+### Explanation
+
+The rains mark a date in the calendar of Vedic study as well as a pause in campaigning.
+
+## 4.1176
+
+### Meaning
+
+“Surely Bharata, ruler of Kosala, has laid aside the work of the season, filled his stores and observed the full moon of Ashadha.
+
+### Explanation
+
+Rama thinks of preparations for the rains at home. The compressed reference to work ending is unclear about which duties cease.
+
+## 4.1177
+
+### Meaning
+
+“Surely the rush of the rising Sarayu grows louder, as the roar of Ayodhya would grow at the sight of me coming home.
+
+### Explanation
+
+The sound of water becomes the welcome Rama imagines from his city. The verb is read as *vardhate*, ‘grows’.
+
+## 4.1178
+
+### Meaning
+
+“Sugriva enjoys these rains with all their delights. He has conquered his enemy, has his wife beside him and is firmly seated in a great kingdom.
+
+### Explanation
+
+Rama returns to the vanara king whose rejoicing he could hear from the mountain.
+
+## 4.1179
+
+### Meaning
+
+“As for me, my wife has been stolen and I have fallen from a great kingdom. Lakshmana, I am sinking like a riverbank sodden with rain.
+
+### Explanation
+
+The collapse of flooded banks that Rama observed earlier now describes his own despair.
+
+## 4.1180
+
+### Meaning
+
+“My grief spreads so far, the rains are so hard to get through and Ravana is so great an enemy. I can see no farther shore.
+
+### Explanation
+
+The three obstacles merge into the image of a flood too wide to cross.
+
+## 4.1181
+
+### Meaning
+
+“Seeing how impossible it is to march now and how hard the roads are to travel, I said nothing even when Sugriva bowed before me.
+
+### Explanation
+
+Rama explains why he refrained from pressing the new king to act at once.
+
+## 4.1182
+
+### Meaning
+
+“Besides, the vanara has suffered terribly and has only just rejoined his wife after so long. I do not want to press him simply because my own business weighs so heavily on me.
+
+### Explanation
+
+Rama weighs the urgency of his need against Sugriva’s recent suffering.
+
+## 4.1183
+
+### Meaning
+
+“Once he has rested and knows the time has come, Sugriva will himself remember the service I did him. I have no doubt of it.
+
+### Explanation
+
+Rama still trusts Sugriva to act without a reminder.
+
+## 4.1184
+
+### Meaning
+
+“So here I stand awaiting the season, brother of auspicious marks, longing for Sugriva’s favour and the clearing of the rivers.
+
+### Explanation
+
+As at 4.1117, *prasada* links Sugriva’s goodwill with clear water after the floods.
+
+## 4.1185
+
+### Meaning
+
+“A hero who receives a kindness owes a kindness in return. An ingrate who makes no return wounds the hearts of good men.”
+
+### Explanation
+
+Rama ends with the same rule of gratitude he invoked at 4.1118.
+
+## 4.1186
+
+### Meaning
+
+Addressed in this way, Lakshmana reflected and joined his palms. Welcoming those words, he offered Rama, so pleasing to behold, his own hopeful view.
+
+### Explanation
+
+Lakshmana’s reply also echoes the close of the preceding sarga.
+
+## 4.1187
+
+### Meaning
+
+“The lord of the vanaras will soon do all you have said you desire, king of men. Set on subduing your foe, wait for autumn and bear with this downpour.”
+
+### Explanation
+
+Lakshmana again asks Rama to hold to his purpose through the rains.
+
 ## Sources
 
-1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–25. The English translation follows the Devanagari text in this reader.
+1. [Valmiki Ramayana, Sanskrit text, DharmicData Archive](https://github.com/bhavykhatri/DharmicData/tree/main/ValmikiRamayana). Kishkindha Kanda, sargas 1–28. The English translation follows the Devanagari text in this reader.

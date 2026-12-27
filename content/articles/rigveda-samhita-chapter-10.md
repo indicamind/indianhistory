@@ -4,14 +4,14 @@ excerpt: >-
   Agni rises before the dawns. The poets ask him to carry their offerings, call on the waters to heal them and give voice to the dispute between the twins Yama and Yamī.
 scriptureChapterFor: rigveda-samhita
 chapter: 10
-publishedThroughVerse: 194
+publishedThroughVerse: 309
 tags:
   - Scriptures
   - Rigveda Samhita
 textSourceHash: "e444b940e25e13f3b9398951be17a609cb929b3309974ad720f08a2e468e3095"
 ---
 
-The tenth maṇḍala opens with Agni rising before the dawns. The English follows the Sanskrit through hymn 10.20. In the first hymns the fire is a child born in wood, a guest at the hearth and a priest who knows the ways of the gods. The ninth hymn asks the waters for nourishment and healing. In the tenth, the twins Yama and Yamī argue about desire, kinship and the limits of what the gods permit. In the funeral hymns Yama knows the way to the fathers. Agni carries the dead to them, and those who remain turn back towards life.
+The tenth maṇḍala opens with Agni rising before the dawns. The English follows the Sanskrit through hymn 10.30. In the first hymns the fire is a child born in wood, a guest at the hearth and a priest who knows the ways of the gods. The ninth hymn asks the waters for nourishment and healing. In the tenth, the twins Yama and Yamī argue about desire, kinship and the limits of what the gods permit. In the funeral hymns Yama knows the way to the fathers. Agni carries the dead to them, and those who remain turn back towards life. Later hymns give Indra a voice in the debate over who deserves his help. Hymn 10.30 follows the priests as they draw water and carry it back for the pressing of Soma.
 
 The last three numbers printed in each Sanskrit entry give the book, hymn and verse. The reader numbers the entries consecutively within the book.
 
@@ -1954,6 +1954,1156 @@ So Vimada, in accord with the immortals, has brought you his thought and his son
 ### Explanation
 
 The poet gives his name as he offers his thought. The last line gathers the goods of a household into the light of Agni.
+
+## 10.195
+
+### Meaning
+
+With our own songs we choose you as we choose Agni, a swift priest of purifying flame for the sacrifice with its grass spread out. In your exhilaration you grow mighty.
+
+### Explanation
+
+The singers address the fire as the priest who will offer on their behalf. The refrain shifts from a plural “your” to a single “you.”
+
+## 10.196
+
+### Meaning
+
+Those who prosper by their own strength and give horses as gifts adorn you. The libation poured upon you comes straight to you, Agni. In your exhilaration you grow mighty.
+
+### Explanation
+
+The men who give horses also dress the altar fire with a liquid offering.
+
+## 10.197
+
+### Meaning
+
+The ordinances have their seat in you, like women pouring from ladles. You put on forms of black and white and every kind of splendour. In your exhilaration you grow mighty.
+
+### Explanation
+
+Dark smoke and bright flame give a visible form to the pair of colours.
+
+## 10.198
+
+### Meaning
+
+Agni, mighty immortal, bring us at our sacrifices the splendid wealth you have in mind, so that we may win the prize. In your exhilaration you grow mighty.
+
+### Explanation
+
+The singers leave the choice of the treasure to the god and tell him what they hope to do with it.
+
+## 10.199
+
+### Meaning
+
+Born through Atharvan, Agni discovered all the arts of seers. He became Vivasvat’s messenger, dear and welcome to Yama. In your exhilaration you grow mighty.
+
+### Explanation
+
+The verse links the fire kindled by Atharvan with Yama through Yama’s father Vivasvat.
+
+## 10.200
+
+### Meaning
+
+They praise you at sacrifices, Agni, as the rite proceeds. You bestow all desirable goods on the giver. In your exhilaration you grow mighty.
+
+### Explanation
+
+The same man who gives at the altar receives goods from the fire.
+
+## 10.201
+
+### Meaning
+
+At the sacrifices they seated you as their welcome priest, Agni, with a face of ghee, bright and most conspicuous to the eyes of men. In your exhilaration you grow mighty.
+
+### Explanation
+
+The ghee poured on the fire gives the priest a glistening face. His seat is the place where they kindle him.
+
+## 10.202
+
+### Meaning
+
+Agni, with your bright flame you spread out far and wide. You roar like a bull and plant the embryo in your sisters. In your exhilaration you grow mighty.
+
+### Explanation
+
+The bull’s bellow and the roar of fire become one sound. The sisters may be the kindred pieces of wood in which a new fire is born.
+
+## 10.203
+
+### Meaning
+
+Where is Indra heard of? Among which people today is he heard like a friend? Whether in the dwelling of the seers or in hiding, a song draws you again and again.
+
+### Explanation
+
+The question about Indra turns into words addressed to him. The song itself is meant to bring him into earshot.
+
+## 10.204
+
+### Meaning
+
+Here Indra is heard of. Here among us today the thunderbolt bearer, worthy of the best song, receives praise. Like a friend he has made his fame among the peoples through deeds beyond compare.
+
+### Explanation
+
+“Here” answers the question that opened the hymn. The unusual epithet *ṛcīṣama* appears to connect Indra with songs of praise.
+
+## 10.205
+
+### Meaning
+
+He is master of great, unequalled force, the impeller of great manly strength. He carries the daring bolt as a father carries a beloved son.
+
+### Explanation
+
+The weapon is as close to its bearer as the child in the father’s arms.
+
+## 10.206
+
+### Meaning
+
+A god, you harness the two restless horses of the god Wind, bearer of the bolt. You let them race along a path bright with gold and sing the praises of the road.
+
+### Explanation
+
+The path shines like gold ornaments. The reading of *stoṣi* as “you praise” leaves the traveller himself singing of his journey.
+
+## 10.207
+
+### Meaning
+
+You yourself came for those very two straight-running horses of Wind to carry you. No one knows a driver for them, god or mortal.
+
+### Explanation
+
+The horses take a straight course though no other driver can be found for them.
+
+## 10.208
+
+### Meaning
+
+Then as you two arrive, Uśanā asks you, “What brings you to our house? Why have you come from the far reaches of heaven and earth to a mortal?”
+
+### Explanation
+
+The seer questions a pair. The two horses have just been named, though the verse does not identify the visitors again.
+
+## 10.209
+
+### Meaning
+
+You come to ask us, Indra. Our prayer is raised. We ask you for the help you gave when you struck down the inhuman Śuṣṇa.
+
+### Explanation
+
+The poet answers a question with a request. The help wanted now is measured by an earlier victory.
+
+## 10.210
+
+### Meaning
+
+The Dasyu comes against us, performing no rites, without understanding, following other observances, inhuman. Slayer of foes, break the weapon of that Dāsa.
+
+### Explanation
+
+The singer calls his enemy both Dasyu and Dāsa and marks him out by the practices he follows.
+
+## 10.211
+
+### Meaning
+
+You are with us, Indra the hero, with heroes, and we have your aid in strength. Far and wide your gifts resound like the voices of the peoples.
+
+### Explanation
+
+The first line leaves its verb unstated. In the second the report of the gifts has the sound of whole populations speaking.
+
+## 10.212
+
+### Meaning
+
+When Vṛtra was slain you spurred those men on in their distress, hero armed with the bolt, when the seers’ clans, strong as the stars, were in hiding.
+
+### Explanation
+
+The second half has no clear finite verb. The relation of the seers to the clans and the sense of *kārpāṇa* as distress remain uncertain.
+
+## 10.213
+
+### Meaning
+
+How swift those deeds of yours in the struggle, Indra, rich in gifts, hero with the bolt, when with your companions you crushed the whole brood of Śuṣṇa!
+
+### Explanation
+
+The difficult *ākṣāṇa* is taken here as a struggle. The singer remembers both the speed of the attack and the others who rode with Indra.
+
+## 10.214
+
+### Meaning
+
+May your good aids come our way, never elsewhere, heroic Indra. May we, each one of us, enjoy their favour, bearer of the bolt.
+
+### Explanation
+
+The repetition of “we” makes room for each singer in the request. The first words about direction are compressed and uncertain.
+
+## 10.215
+
+### Meaning
+
+May those aids of yours be real for us, Indra, touching us without hurt. May we know the benefits they bring as we know the bounty of milk cows, bearer of the bolt.
+
+### Explanation
+
+The word for a touch brings the help within reach, like the milk that sustains a household.
+
+## 10.216
+
+### Meaning
+
+When Earth, without hands or feet, grew by the powers of those worthy of notice, you struck Śuṣṇa down for Viśvāyu, circling to the right.
+
+### Explanation
+
+The growth of the earth and the defeat of Śuṣṇa coincide. *Viśvāyu* may be a name or a designation for all living people.
+
+## 10.217
+
+### Meaning
+
+Drink, drink the Soma, Indra the hero. Do no harm, possessor of goods, for you are good. Protect the generous men who praise you and make us rich in great wealth.
+
+### Explanation
+
+The double command to drink is followed by a play on *vasu*, the good thing given and the goodness of the giver.
+
+## 10.218
+
+### Meaning
+
+We worship Indra, bolt in his right hand, charioteer of the bays that pull in different directions. He tossed his beard and rose straight up, dealing out shares among the armies and distributing his bounty.
+
+### Explanation
+
+The tossing of the beard signals the moment when Indra rises to act. The verb for sharing does duty twice at the end.
+
+## 10.219
+
+### Meaning
+
+Now his two bays are there for winning, for finding wealth. Through gifts Indra became the generous one, the slayer of Vṛtra. Ṛbhu, Vāja, Ṛbhukṣan holds sway over strength. I grind away even the name of the Dāsa.
+
+### Explanation
+
+The three names associated with the divine craftsmen lead into a singular verb. They may here be titles of the one god. The speaker of the last boast is unnamed.
+
+## 10.220
+
+### Meaning
+
+When he takes up the golden bolt, then the generous Indra, renowned from of old, mounts his chariot. His bays draw it among the patrons. He is lord of the prize that brings lasting fame.
+
+### Explanation
+
+The opening supplies the weapon before the verse gives the action of mounting. *Dīrghaśravas* could also be a personal name.
+
+## 10.221
+
+### Meaning
+
+Is this a shower among his own herd? Indra wets the tawny hairs of his beard. He comes down to a good dwelling when Soma is pressed and shakes up the sweet draught as wind shakes the forest.
+
+### Explanation
+
+The first question is difficult. The sound of falling drops links the shower with the drink on Indra’s beard.
+
+## 10.222
+
+### Meaning
+
+With his voice he struck down many thousands who shouted against him, men of hostile speech and evil intent. We sing of each deed of manhood of the one who, like a father, increased might and strength.
+
+### Explanation
+
+Speech answers speech. The singer sets Indra’s single voice against the voices of thousands.
+
+## 10.223
+
+### Meaning
+
+Indra, the Vimadas have made you a song unlike any before, most abundant, for you the generous giver. We know the bounty of this lord when we bring it close as a herdsman brings in an animal.
+
+### Explanation
+
+The family of singers names itself. The last comparison gives a familiar shape to bringing the god’s bounty home.
+
+## 10.224
+
+### Meaning
+
+May no one sever these bonds of friendship between us, Indra, yours and the seer Vimada’s. We know your care, god, as we know a kinsman’s. May your friendships bring us good.
+
+### Explanation
+
+The relationship that the Vimadas claimed as a family is expressed here in the name of one seer.
+
+## 10.225
+
+### Meaning
+
+Drink this sweet Soma pressed in the bowl, Indra. Keep wealth by the thousand among us, lord of many goods. In your exhilaration you grow mighty.
+
+### Explanation
+
+The drink is ready in the vessel. The refrain heard in the earlier hymn to Agni now accompanies an invitation to Indra.
+
+## 10.226
+
+### Meaning
+
+We come to you with sacrifices, chants and offerings. Lord of powers, grant us the choicest boon your powers can give. In your exhilaration you grow mighty.
+
+### Explanation
+
+The singers line up three ways of approaching Indra before asking him to choose one gift from his many powers.
+
+## 10.227
+
+### Meaning
+
+You are master of desirable things, the one who spurs the weary on. Indra, protector of singers, guard us from hatred and distress. In your exhilaration you grow mighty.
+
+### Explanation
+
+The singers claim the protection that belongs to those who praise Indra. The refrain ends here as the hymn turns to the twin gods.
+
+## 10.228
+
+### Meaning
+
+You two mighty masters of wondrous skill churned out the pair facing one another. When Vimada praised you, Nāsatyas, you churned them out.
+
+### Explanation
+
+The Nāsatyas are the Aśvins. The feminine pair they produce is not named. The next verse describes the pair flying away.
+
+## 10.229
+
+### Meaning
+
+All the gods lamented as the two who faced each other flew out. The gods said to the Nāsatyas, “Bring them back.”
+
+### Explanation
+
+The departing pair and the two asked to fetch them are distinguished by the feminine and masculine endings. The sense of *akṛpanta* is uncertain.
+
+## 10.230
+
+### Meaning
+
+Sweet is my going out, sweet my coming back. You two gods, with your divine power make us sweet as well.
+
+### Explanation
+
+The singer takes up the outward and homeward movements of the previous verse and makes them his own.
+
+## 10.231
+
+### Meaning
+
+Breathe into us a kindly mind, discernment and purpose. Then in friendship with you, the Soma drink, may they rejoice like cows in pasture. In your exhilaration you grow mighty.
+
+### Explanation
+
+The short appeal at the start of hymn twenty returns with two more faculties of mind. All three are imagined turning out to graze.
+
+## 10.232
+
+### Meaning
+
+In all your stations, Soma, dwell powers that touch the heart. Then these desires of mine take their several places, eager for good things. In your exhilaration you grow mighty.
+
+### Explanation
+
+What touches the heart is left unnamed. The many seats of Soma find a counterpart in the many desires of the singer.
+
+## 10.233
+
+### Meaning
+
+Even when in my immaturity I break your rules, Soma, be merciful to us as a father to his son, even in the face of a deadly blow. In your exhilaration you grow mighty.
+
+### Explanation
+
+The speaker pleads the inexperience of a child and asks Soma to answer with a father’s mercy.
+
+## 10.234
+
+### Meaning
+
+Our thoughts go forth together like streams released from wells. Hold our resolve firm for life, Soma, as one holds the drinking cups. In your exhilaration you grow mighty.
+
+### Explanation
+
+Water runs out in streams while the hand steadies a vessel. The singer asks for both the flow of thoughts and steadiness of purpose.
+
+## 10.235
+
+### Meaning
+
+By your powers, Soma, those eager, wise men opened the pen full of cows and horses belonging to the mighty, skilful one. In your exhilaration you grow mighty.
+
+### Explanation
+
+The genitives may describe Soma himself. The identity of the wise men who gain access to the herds is left open.
+
+## 10.236
+
+### Meaning
+
+Soma, you guard our livestock, moving about and scattered far and wide. Watching all the worlds at once, you gather it together for us to live. In your exhilaration you grow mighty.
+
+### Explanation
+
+The god who can see all the worlds can keep track of animals grazing in many places.
+
+## 10.237
+
+### Meaning
+
+Be our herdsman on every side, Soma, beyond the reach of harm. Drive dangers away, king. Let no slanderer rule over us. In your exhilaration you grow mighty.
+
+### Explanation
+
+The herd under Soma’s care now includes the people who asked him to guard their animals.
+
+## 10.238
+
+### Meaning
+
+Soma, wise in counsel, stay awake to give us strength. You know the ground better than a man. Keep us safe from treachery and distress. In your exhilaration you grow mighty.
+
+### Explanation
+
+Knowing the ground is the skill of a watchful guide. The comparison gives a reason to trust Soma on dangerous ground.
+
+## 10.239
+
+### Meaning
+
+Soma drop, greatest slayer of Vṛtra, you are our kindly friend and Indra’s when men call out in the clash of arms as they fight to win offspring. In your exhilaration you grow mighty.
+
+### Explanation
+
+The name *Indu* presents Soma as a drop of juice. He shares the title usually given to the warrior who drinks him.
+
+## 10.240
+
+### Meaning
+
+Here the swift exhilaration dear to Indra grew strong. This Soma heightened the thought of the great inspired poet Kakṣīvat. In your exhilaration you grow mighty.
+
+### Explanation
+
+Soma strengthens both a warrior god’s delight and a poet’s power of thought. The poet is named here.
+
+## 10.241
+
+### Meaning
+
+This one sends prizes rich in cattle to the poet who gives. He brings the seven their choice gift. May he carry the blind man and the lame man safely across. In your exhilaration you grow mighty.
+
+### Explanation
+
+The repeated “this one” points to Soma. The seven beneficiaries are counted but left unnamed.
+
+## 10.242
+
+### Meaning
+
+For the lovely teams go forward to meet the poet’s thought. May Pūṣan, whose chariot has its team, speed the wondrous works of the mighty.
+
+### Explanation
+
+The thought that goes out to Pūṣan is met by a team drawing his chariot. The relation of *dasrā* to the final word is uncertain.
+
+## 10.243
+
+### Meaning
+
+May this people, inspired, win by their thoughts that greatness of his, his kinship with Wind. He takes notice of fine praises.
+
+### Explanation
+
+The rare *vātāpya* suggests a connection with Wind, whose teams also draw a divine chariot.
+
+## 10.244
+
+### Meaning
+
+Pūṣan the bull, like Soma, knows good praises. He showers drops upon the thriving ones. He showers them into our cattle pen.
+
+### Explanation
+
+The comparison with the Soma drop prepares for the shower in the second line. The beings called *psuraḥ* are difficult to identify.
+
+## 10.245
+
+### Meaning
+
+May we think of you, god Pūṣan, as the one who fulfils our thoughts and urges our poets on.
+
+### Explanation
+
+The closing noun *ādhava* may mean an impulse or a summons. The singers ask Pūṣan to bring their thoughts to fulfilment.
+
+## 10.246
+
+### Meaning
+
+He answers to the sacrifices and speeds the horses of chariots. He is a seer, a Manu set in place, a friend who wards off danger for the poet.
+
+### Explanation
+
+The epithet *yāvayatsakha* suggests a friend able to keep something away. The verse leaves the threat unnamed.
+
+## 10.247
+
+### Meaning
+
+Master of the woman deep in thought, of the shining woman and the shining man, weaver of garments, he smooths out the fleeces of the sheep.
+
+### Explanation
+
+The first three descriptions are obscure. In the second line the sheep already wear the cloth that Pūṣan weaves.
+
+## 10.248
+
+### Meaning
+
+Powerful master of prizes, powerful friend of thriving herds, the desirable one shakes his beard freely. No one can harm him.
+
+### Explanation
+
+Pūṣan tosses his beard as Indra did in hymn twenty-three. Here the gesture belongs to a friend of growing flocks.
+
+## 10.249
+
+### Meaning
+
+Pūṣan, may the goats turn to the yoke of your chariot. You are the friend of everyone who seeks something, born of old and never shaken loose.
+
+### Explanation
+
+At last the team is named. Goats go under the yoke of Pūṣan’s chariot.
+
+## 10.250
+
+### Meaning
+
+May Pūṣan help our chariot with the strength of the mighty. May he increase our prizes and hear this call of ours.
+
+### Explanation
+
+The prayer comes back to the chariot. The singers now ask help for their own vehicle.
+
+## 10.251
+
+### Meaning
+
+Let that surge of mine be strong, singer, when I give to the sacrificer who presses Soma. I strike down the man who gives no admixture, the powerful deceiver of truth who plots crookedness.
+
+### Explanation
+
+Indra speaks to his singer. His first charge against his enemy may concern the milk mixed with Soma, called *āśir*.
+
+## 10.252
+
+### Meaning
+
+When I bring together for battle those who do not seek the gods and swell with bodily pride, let me cook you a mighty bull at home and pour down a strong pressed drink in fifteen parts.
+
+### Explanation
+
+The voice addressing the god promises the meat and drink of a feast. How the count of fifteen applies to the drink is uncertain.
+
+## 10.253
+
+### Meaning
+
+I know no one who can say that after killing the godless in battle. When he has looked down on the bloody fight, then indeed the bulls speak out for me.
+
+### Explanation
+
+The answer takes up the claim to fight in the preceding verse. The bulls promised for the feast now have a voice of their own.
+
+## 10.254
+
+### Meaning
+
+When I was among unfamiliar settlements, all the generous men there were mine. I can dispossess even a mighty man living at ease. Grabbing him by the foot, I would finish him on the mountain.
+
+### Explanation
+
+Indra claims the allegiance of the generous even where he is a stranger. A secure dwelling offers his adversary no protection.
+
+## 10.255
+
+### Meaning
+
+No one holds me back in the settlement when I set my mind on a thing. Even mountains cannot. At my roar the short-eared one will fear, and the scattered dust will quake day after day.
+
+### Explanation
+
+The boast ends with two unusual images. The short-eared creature is unnamed and the word *kiraṇa* can also suggest a ray of light.
+
+## 10.256
+
+### Meaning
+
+Now let them see the drinkers of cooked milk who have no Indra, wasting their arms, falling prey to the arrow. And those who reviled their bold friend, may the sharp rims roll over them!
+
+### Explanation
+
+The drinkers are identified by what they drink and the god they reject. The sense of the epithet about their arms is uncertain.
+
+## 10.257
+
+### Meaning
+
+You came into being and grew. Life reached far and wide. May the earlier one see, may the later one see. Have your two sharp edges not closed about the one who went beyond this expanse?
+
+### Explanation
+
+The verse moves between earlier and later, here and beyond. The two edges may recall the rims in the previous threat, though the construction is obscure.
+
+## 10.258
+
+### Meaning
+
+The cows turned out to graze ate the owner’s barley. I saw them roaming with their herdsman. The owner’s shouts came together from all sides. How much will the master himself be pleased to take from them?
+
+### Explanation
+
+The question may concern the owner’s claim for the grain eaten by the herd. The sense of the last verb is uncertain.
+
+## 10.259
+
+### Meaning
+
+When we who eat the people’s grass come together, I who eat barley among them in the broad field, then the yoked one will seek someone to unharness him. The victor will yoke the one still free.
+
+### Explanation
+
+The voice now calls itself a barley eater. The last line contrasts the request for release with a new act of harnessing.
+
+## 10.260
+
+### Meaning
+
+Then you will believe what I said, when I bring the two-footed and the four-footed together. If a man fights the bull here with women, I will divide his property without fighting.
+
+### Explanation
+
+The contrast between fighting and apportioning wealth is clear. How the proposed encounter relates to the mixed company is left as a riddle.
+
+## 10.261
+
+### Meaning
+
+There was once a man whose daughter had no eyes. Who, knowing her to be blind, would want her? Which of the two brings the curse down on him, the one who takes her home or the one who asks for her hand?
+
+### Explanation
+
+The question distinguishes the man asking for the bride from the one who leads her away. The target of the curse is not identified clearly.
+
+## 10.262
+
+### Meaning
+
+How much must the young man seeking a bride pay in fine goods to win a woman? A bride is fortunate when she is beautiful. She wins a companion for herself even among strangers.
+
+### Explanation
+
+The first line asks about the gift paid for a bride. The second gives the woman herself the power of choosing a companion.
+
+## 10.263
+
+### Meaning
+
+He woke at the feet and eats the one who faces him. Head against head he set a shield. Sitting, he wears away the upright one in his lap. Bent low, he follows the earth stretched out beneath him.
+
+### Explanation
+
+The opening *jagāra* can also suggest swallowing something feet first. The same form recurs when the hare swallows a razor in the next hymn.
+
+## 10.264
+
+### Meaning
+
+Tall, casting no shadow, leafless, the horse stood still. The mother eats, the child is loose. She lowed as she licked another’s calf. Where on earth did the cow lay down her udder?
+
+### Explanation
+
+A horse is described in the terms of a tree, then the mother and calf take over the riddle. The division of the clauses around “child” is uncertain.
+
+## 10.265
+
+### Meaning
+
+Seven heroes came up from below. Eight from above joined them. Nine with stout limbs came from the west. Ten extend the ridge of the rock eastwards.
+
+### Explanation
+
+The count rises at each step from seven to ten. “Below” and “above” can also point south and north, giving the four groups four directions.
+
+## 10.266
+
+### Meaning
+
+One tawny one belongs equally to the ten. They urge him on for the task that lies beyond. The mother carries the child well lodged in her flanks and soothes him as he shows no desire.
+
+### Explanation
+
+Ten working together may suggest fingers. The verse leaves the object of their work unnamed, turning from a shared task to a mother carrying a child.
+
+## 10.267
+
+### Meaning
+
+The heroes cooked a fat ram. The dice were cast and play was under way. Two with strainers move along a great bow within the waters, purifying as they go.
+
+### Explanation
+
+A meal and a game are easy to recognise. The bow traced by the two purifiers in the waters is harder to identify.
+
+## 10.268
+
+### Meaning
+
+Shouting, they went off in different directions. One half will cook and the other half will not. The god Savitṛ told me this. The eater of wood, the eater of ghee, will win.
+
+### Explanation
+
+The double description points to fire, fed with wood and clarified butter. The verse does not say who makes up the two halves.
+
+## 10.269
+
+### Meaning
+
+I saw a moving host from afar, turning by its own power without wheels. The lord follows the generations of men, ever younger, destroying their penises in an instant.
+
+### Explanation
+
+The startling final image sets the youth of the pursuing power against the loss of human generative power. The identity of the lord remains open.
+
+## 10.270
+
+### Meaning
+
+Here are my two oxen yoked for the work of destruction. Do not drive them away. Gladden me again and again. Even the waters reach his goal, and the sun has become the lower of the two in the struggle.
+
+### Explanation
+
+The name or noun *pramara* and the closing comparison involving the sun are both uncertain. The pair of oxen recalls the earlier exchange about harnessing.
+
+## 10.271
+
+### Meaning
+
+Here is the bolt turned many ways below the great sun’s store of moisture. Beyond this there is yet another fame. Those who do not flinch pass beyond the rigours of age.
+
+### Explanation
+
+The line about crossing beyond old age is grammatically difficult. The image of the bolt places the scene beneath the sun.
+
+## 10.272
+
+### Meaning
+
+Tied to tree after tree the cow will low. From there man-eating birds will fly out. Then this whole world will be afraid. It will press Soma for Indra and give to the seer.
+
+### Explanation
+
+The frightening vision ends with two familiar obligations, pressing Soma for the god and rewarding the singer.
+
+## 10.273
+
+### Meaning
+
+The first stood at the gods’ measure. Those below rose out of the cut made by them. Three heat the earth in succession. Two carry the swelling store of water.
+
+### Explanation
+
+The cutting place and the word *bṛbūka* are obscure. The groups of three and two continue the numerical riddles of this hymn.
+
+## 10.274
+
+### Meaning
+
+She is your means of life. Know this too. A man like you must not hide her in the contest. He reveals the sunlight and conceals the chaff. The foot of this one is never freed from its covering.
+
+### Explanation
+
+The hymn closes with one more puzzle. The contrasts of light and concealment, grain and chaff, suggest threshing, but the sense of the final words is uncertain.
+
+## 10.275
+
+### Meaning
+
+Every other guest has come, but my own father-in-law has not come. He could eat the parched grains and drink the Soma, then go back home well fed.
+
+### Explanation
+
+A member of the household speaks of Indra as a relative expected at the meal. The invitation specifies both food and drink.
+
+## 10.276
+
+### Meaning
+
+That sharp-horned bull roared and stood at full height on the broad earth. I protect in every settlement the man who presses Soma and fills both sides of my belly.
+
+### Explanation
+
+After the description of the bull, the guest speaks in his own voice and promises to guard the host who feeds him.
+
+## 10.277
+
+### Meaning
+
+Indra, with the stone they press you quick-acting, exhilarating draughts of Soma and you drink of them. They cook bulls for you and you eat of them, generous one, when summoned with food.
+
+### Explanation
+
+The parallel verbs tell what the hosts prepare and what the god consumes.
+
+## 10.278
+
+### Meaning
+
+Singer, understand this well from me. Rivers carry a curse upstream. A fox will eat a lion coming straight at it. A jackal has driven a boar out of the thicket.
+
+### Explanation
+
+Indra challenges his singer with a world running backwards. The reading of *śāpa* as a curse is uncertain.
+
+## 10.279
+
+### Meaning
+
+How am I, a novice, to understand this thought of yours, so skilful and strong? You know. Tell us in due order, generous one, on which side your yoke rests secure.
+
+### Explanation
+
+The singer admits that the riddle exceeds his understanding. The god takes up the image of the yoke in his reply.
+
+## 10.280
+
+### Meaning
+
+That is how they strengthen me, strong as I am. My yoke is higher than great heaven itself. I grind down many thousands at once, for my father begot me without a rival.
+
+### Explanation
+
+The singer asked on which side the yoke rested. Indra puts it above the sky.
+
+## 10.281
+
+### Meaning
+
+So the gods knew me, strong and fierce, a bull in deed after deed, Indra. In my exhilaration I killed Vṛtra with the bolt. By my power I threw the cattle pen open for the giver.
+
+### Explanation
+
+The address “Indra” sits unexpectedly in the middle of a first-person account of Indra’s deeds. The verse does not mark the change of voice.
+
+## 10.282
+
+### Meaning
+
+The gods came bearing axes. Cutting the forests, they advanced with their clans, laying good timber in the hollows. Where they find the brushwood they burn it up.
+
+### Explanation
+
+The scene moves from cutting trees to burning what lies beneath them. The word *kṛpīṭa* for the material burnt is obscure.
+
+## 10.283
+
+### Meaning
+
+A hare swallowed a razor edge first. From afar I split a rock with a clod of earth. I will make even the great submit to the growing one. The thriving calf will overtake the bull.
+
+### Explanation
+
+The smaller overcomes the greater in three pictures. The verb for what the calf does to the bull is uncertain.
+
+## 10.284
+
+### Meaning
+
+The great bird has thus caught its claw, held fast like a lion in a snare. Even the thirsty buffalo is trapped. The lizard will drag this the wrong way for him.
+
+### Explanation
+
+Claw, snare and thirst follow in quick succession. The meaning of the last action becomes a question again in the next verse.
+
+## 10.285
+
+### Meaning
+
+The lizard will drag this the wrong way for those who defy the sacred word with their food. They eat all the bulls let loose, breaking down the strength of their own bodies.
+
+### Explanation
+
+The lizard’s act is repeated, this time with human recipients. The meat they eat weakens the very bodies they feed.
+
+## 10.286
+
+### Meaning
+
+Those who urged their bodies on with chants at the Soma rite became skilled through their labours. Speaking like a man, bring us great prizes. You have set your fame and name in heaven, hero.
+
+### Explanation
+
+The singers who strengthen themselves with chants answer the picture of men weakening themselves with food. The close turns directly to Indra.
+
+## 10.287
+
+### Meaning
+
+The bright praise laid down like fire in wood, eager to be heard, has awakened you two restless ones. Indra is its priest through many days, manly among men, the foremost man, master of nights.
+
+### Explanation
+
+The song hidden in wood suggests a fire waiting to be kindled. The opening addresses two hearers, though only Indra is named.
+
+## 10.288
+
+### Meaning
+
+At this dawn and at the next may we be in the lead in your dance, foremost of men. Triśoka brought a hundred men behind him. May the chariot that goes with Kutsa win.
+
+### Explanation
+
+The noun *nṛtu* suggests a dance. The relation of Triśoka and his followers to Kutsa’s chariot is uncertain.
+
+## 10.289
+
+### Meaning
+
+What exhilaration pleased you, Indra? Mighty one, rush through the doors of song. When will the thought that carries you come down to me? May I win you and the nearest bounty with food.
+
+### Explanation
+
+The doors opened by song and the thought that bears the god bring him close to the singer. The wording of the last question is difficult.
+
+## 10.290
+
+### Meaning
+
+When will the glory of one like you reach our men, Indra? By what thought will you act? When will you come to us like a faithful friend, far-ranging one, to sustain us, when all have their minds on food?
+
+### Explanation
+
+The questions move from the god’s glory to the food everyone seeks. The final clause is compressed and allows other constructions.
+
+## 10.291
+
+### Meaning
+
+Send them forward like the sun to the far limit of his path, those who have attained his desire like men seeking a bride, and those who, mighty from birth, answer your many songs with food, Indra.
+
+### Explanation
+
+The last line brings the response to song into the world of gifts. The comparison with men arranging a marriage is uncertain.
+
+## 10.292
+
+### Meaning
+
+Your two ancient measures are well set, Indra, heaven by its might and earth by its wisdom. For your choosing and drinking may the pressed draughts rich in ghee be sweet drinks on your tongue.
+
+### Explanation
+
+Heaven and earth form a pair of measures for the god. The singers then invite him to judge the sweetness of the Soma.
+
+## 10.293
+
+### Meaning
+
+They poured him a vessel full of sweetness, Indra whose gifts are sure. He grew across the breadth of earth, the manly one, by his resolve and his deeds of valour.
+
+### Explanation
+
+The singers first measure the drink by a vessel and then the drinker by the whole breadth of the earth.
+
+## 10.294
+
+### Meaning
+
+By his own strength Indra reached across the armies. Many strive for friendship with him. In battle mount the chariot you urge on with kindly favour.
+
+### Explanation
+
+Praise of the god turns into a request to take his place on a particular chariot when battle comes.
+
+## 10.295
+
+### Meaning
+
+Let a path open among the gods for our prayer, out towards the waters like the impulse of thought. I have made ready a fine song for the one who ranges far, a great sustenance for Mitra and Varuṇa.
+
+### Explanation
+
+The prayer goes ahead of the men who will go out to fetch the water. The wide-ranging recipient of the song is not named here.
+
+## 10.296
+
+### Meaning
+
+Adhvaryu priests, be ready with offerings. Go eagerly to the eager waters. You with skilled hands, draw out today the wave on which the ruddy bird looks down.
+
+### Explanation
+
+The bird above the waters suggests the sun. The priest’s task is presented as taking a wave in his hands.
+
+## 10.297
+
+### Meaning
+
+Adhvaryus, go to the waters, to the sea. Worship the Child of the Waters with an offering. He will give you a wave well purified today. Press sweet Soma for him.
+
+### Explanation
+
+Before the priests take water, they make an offering to Apāṃ Napāt, the child who dwells in it.
+
+## 10.298
+
+### Meaning
+
+You who shone without fuel within the waters, whom the inspired poets praise at sacrifices, Child of the Waters, give the sweet waters by which Indra grew strong for heroic action.
+
+### Explanation
+
+The light in the water has no kindling. The singers ask its bearer for the very water that gave Indra strength.
+
+## 10.299
+
+### Meaning
+
+Adhvaryu, go to those waters in which Soma delights and thrills like a young man among lovely young women. When you pour them in, purify with plants.
+
+### Explanation
+
+The mixture of water and Soma is imagined as a meeting of lovers. The last words return to the materials in the priest’s hands.
+
+## 10.300
+
+### Meaning
+
+Just so the young women bend towards a youth when he approaches, desiring them as they desire him. The Adhvaryus, the pressing bowl and the divine waters agree in mind and recognise one another.
+
+### Explanation
+
+The pressing vessel, here called *dhiṣaṇā*, shares in the recognition between the waters and the men who approach them.
+
+## 10.301
+
+### Meaning
+
+Waters, he made room for you when you were pent up. He freed you from a great curse. Send that Indra a sweet wave that will gladden the gods.
+
+### Explanation
+
+Indra’s release of the waters is the reason given for asking them to flow towards him now.
+
+## 10.302
+
+### Meaning
+
+Rivers, send him the sweet wave that is your child, a spring of sweetness, its back gleaming with ghee, worthy of praise at sacrifices. Bountiful waters, hear my call.
+
+### Explanation
+
+The wave is born of the rivers and is itself a spring. The shine on its surface recalls an offering of ghee.
+
+## 10.303
+
+### Meaning
+
+Rivers, send out that exhilarating wave for Indra to drink, the wave that sets both worlds moving. It drips delight, full of longing, born of cloud, a spring that courses round the triple thread.
+
+### Explanation
+
+The triple thread may belong to the pressing or filtering of Soma. The word *auśāna* is taken here to suggest desire, though a connection with the seer Uśanā is possible.
+
+## 10.304
+
+### Meaning
+
+Seer, honour the waters as they turn back now in two streams, moving in line like men fighting for cattle. They are mothers and mistresses of the world, growing together, born of one womb.
+
+### Explanation
+
+The comparison to a cattle raid conveys the movement of the returning waters. The precise formation meant by *niyava* is uncertain.
+
+## 10.305
+
+### Meaning
+
+Speed our rite of worshipping the gods. Speed the prayer that wins wealth. As the sacred order is set to work, let your udder loose. Waters, be ready to hear us.
+
+### Explanation
+
+The streams flow as milk when the udder is released. The priests ask that the waters respond at the right moment in the rite.
+
+## 10.306
+
+### Meaning
+
+Bountiful waters, you rule over goods. You carry good counsel and immortality. You are mistresses of riches and fine children. May Sarasvatī give that strength to the singer.
+
+### Explanation
+
+The plural address to the waters comes to rest on one river goddess, Sarasvatī.
+
+## 10.307
+
+### Meaning
+
+Look how the waters have come into view, carrying ghee, milk and sweet drinks. Of one mind with the Adhvaryus, they bring well-pressed Soma for Indra.
+
+### Explanation
+
+The singers can see the procession coming towards them. The waters are described as carrying the offerings themselves.
+
+## 10.308
+
+### Meaning
+
+Here they come, rich in goods, bringing wealth to living beings. Adhvaryus, friends, seat them. You who are worthy of Soma, in accord with the Child of the Waters, lay them down on the sacred grass.
+
+### Explanation
+
+The priests receive the waters as honoured guests. Their seat is the grass laid out at the sacrifice.
+
+## 10.309
+
+### Meaning
+
+The eager waters have come to this sacred grass. Seeking the gods, they have sat down at the rite. Adhvaryus, press Soma for Indra. Worshipping the gods has now become easy for you.
+
+### Explanation
+
+The water drawn at the start of the hymn is in place. The final command gives the priests the signal to press.
 
 ## Sources
 

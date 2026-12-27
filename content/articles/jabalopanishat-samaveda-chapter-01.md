@@ -1,9 +1,7 @@
 ---
 title: "Jabala Upanishad (Samaveda) — Chapter 1"
 excerpt: >-
-  An original English meaning and philosophical explanation of every verse in the
-  Jabala Upanishad (Samaveda recension), detailing Avimukta as the inner sacred center,
-  the Śatarudriya as the path to immortality, and the rules of saṃnyāsa and paramahaṃsa renunciation.
+  Yājñavalkya answers questions about where to find Avimukta, what brings immortality, and when a person may give up home and possessions.
 scriptureChapterFor: jabalopanishat-samaveda
 chapter: 1
 tags:
@@ -12,9 +10,9 @@ tags:
 textSourceHash: "d2a750526d67f25bb9d0f979b85a962af996909208de75fb23d79d759703b82b"
 ---
 
-The Jabala Upanishad (*Jābālopaniṣat*, cataloged here in its Sāmaveda-titled Wikisource recension, while its colophon cites Atharvavedic affiliation and the *Muktika* canon links the *Jābāla* tradition to the *Śukla Yajurveda*) is one of the foundational *Saṃnyāsa* Upanishads. Structured as a sequence of dialogues involving Yājñavalkya, Bṛhaspati, Atri, Vedic students (*brahmacārins*), and King Janaka of Videha, it interiorizes sacred geography by locating *Avimukta* (Vārāṇasī) between the eyebrows and nose, prescribes the *Śatarudriya* litany for immortality, and sets forth the classic code of renunciation—including the famous rule permitting renunciation the very day dispassion arises (*yadahareva virajet tadahareva pravrajet*) and the radical freedom of the *paramahaṃsa* sages.
+Atri asks where Avimukta lies. Yājñavalkya first gives him two names to mark its boundaries. Then he finds both names in the work of the senses and shows Atri a meeting place on his own face.
 
-Each **Meaning** translates the corresponding entry in the Sanskrit source directly into English, preserving the title line, *Muktika* invocation, *Śukla Yajurveda* peace chants, all six numbered *khaṇḍas* (sections), and colophon in exact order. Each **Explanation** clarifies the Upanishadic geography, Vedic ritual transitions, and *saṃnyāsa* jurisprudence without softening or anachronism. [1]
+This text, titled Jābāla Upanishad (Samaveda), opens with a verse on renunciation before the prayer for peace. Its closing words name the Atharvaveda. The Jābāla Upanishad titled Yajurveda gives a shorter opening and a longer closing prayer. [1]
 
 ## 1.1
 
@@ -30,11 +28,11 @@ This opening header states the title of the text (*Jābālopaniṣat*).
 
 ### Meaning
 
-Known in the *Jābālopaniṣat* and lying within the sphere of the knowledge of renunciation, in reality the threefold-footed *Brahman* remains as one's own Self alone.
+The threefold Brahman celebrated in the Jābāla Upanishad comes within reach through the knowledge of renunciation. In truth only the Self remains.
 
 ### Explanation
 
-This opening *Muktika* *maṅgalācaraṇa* stanza summarizes the Upanishad's central theme: *saṃnyāsa* leads to the recognition that *Brahman*—described as *traipada* (three-footed, echoing *Puruṣa Sūkta* and *Gāyatrī* imagery)—is none other than one's own Self (*svamātram*).
+The opening calls Brahman *traipada*, literally “having three feet”. The verse leaves the three parts unnamed.
 
 ## 1.3
 
@@ -90,11 +88,11 @@ Section 2 shifts to the sage Atri, who asks how an abstract, unmanifest (*avyakt
 
 ### Meaning
 
-Yājñavalkya replied: "That *Avimukta* is to be worshipped; this infinite, unmanifest Self is established in *Avimukta*."
+Yājñavalkya answered, “One should contemplate him in Avimukta. This infinite, unmanifest Self is established in Avimukta.”
 
 ### Explanation
 
-Yājñavalkya provides a concrete locus for meditating on the formless Self: *Avimukta* serves as its seat (*pratiṣṭhā*).
+The first mention of Avimukta can name either the object of contemplation or the place. The second clearly names the place. Atri’s next question is where to find it.
 
 ## 1.9
 
@@ -130,11 +128,13 @@ Likewise, *Nāśī* is derived from *naś-* ("to destroy"), symbolizing the erad
 
 ### Meaning
 
-"And what is its seat [in the body]?" "The juncture (*sandhi*) of the eyebrows and the nose—that is the juncture of the celestial world and the supreme world beyond. This very juncture the knowers of *Brahman* worship as *sandhyā* (twilight/union). That *Avimukta* is to be worshipped; it teaches the knowledge of *Avimukta*—one who knows thus [knows the truth]."
+“Where does it lie?”
+
+“Where the eyebrows and the nose meet. That is the meeting of heaven and the world beyond. Those who know Brahman contemplate this meeting point as twilight. There in Avimukta one should contemplate the Self. Whoever knows this in this way expounds the knowledge of Avimukta.”
 
 ### Explanation
 
-Section 2 completes the interiorization of pilgrimage: the true *Avimukta* between *Varaṇā* and *Nāśī* is the *bhrūmadhya* / *ājñā* junction between the eyebrows and nose-bridge, where earthly awareness meets the transcendent realm.
+The word for twilight, *sandhyā*, recalls the *sandhi* or meeting of the nose and brows. The last sentence begins with the teacher and ends by identifying him as the one who knows.
 
 ## 1.13
 
@@ -160,11 +160,11 @@ Yājñavalkya prescribes the *Śatarudriya* hymn (the celebrated *Rudrādhyāya*
 
 ### Meaning
 
-"By these indeed one becomes immortal." "Just so indeed it is, Yājñavalkya."
+“By these names one does indeed become immortal.” So says Yājñavalkya.
 
 ### Explanation
 
-Section 3 closes with the confirmation of the *Śatarudriya*'s liberating efficacy.
+The closing words give the teacher’s name in the nominative. They appear here after the reply to the students. The corresponding passage in the Yajurveda text ends with “becomes immortal”.
 
 ## 1.16
 
@@ -180,11 +180,11 @@ Section 4 begins the famous dialogue with King Janaka on *saṃnyāsa*. First st
 
 ### Meaning
 
-"Furthermore, whether observing vows or not observing vows, whether a graduated student (*snātaka*) or not a *snātaka*, whether one whose sacred fires have gone out (*utsannāgnika*) [or one maintaining them]—on the very day one feels dispassion (*virajet*), on that very day one should go forth (*pravrajet*). On this point some perform only the *Prājāpatyā* sacrifice; one should not do so, but should perform only the *Āgneyī* sacrifice."
+“Whether he is under vows or free of them, whether he has taken the bath that ends his studies or has yet to take it, even if his sacred fire has died, the very day he loses his attachments he should go forth. Some make an offering to Prajāpati alone. He should give up that practice and make an offering to Agni alone.”
 
 ### Explanation
 
-This passage contains one of the most cited injunctions in Hindu renunciate literature: *yadahareva virajet tadahareva pravrajet* ("on the very day dispassion arises, on that very day one should renounce"). Yājñavalkya also rejects the *Prājāpatyā iṣṭi* (dedicated to Prajāpati) in favor of the *Āgneyī iṣṭi* (dedicated to Agni) as the parting rite before entering homelessness.
+Yājñavalkya gives the same starting day to men in different ritual circumstances. The form for a lapsed fire is contracted here. A detached consonant follows the word for the offering, *iṣṭi*.
 
 ## 1.18
 
@@ -200,21 +200,21 @@ Yājñavalkya explains why the *Āgneyī* rite is preferred: fire symbolizes *pr
 
 ### Meaning
 
-"One should perform only the *Traidhātavīya* [offering]; by this alone are the three constituents (*dhātus*)—namely *sattva*, *rajas*, and *tamas*—[offered/transcended]."
+“He should make the threefold offering alone. Its three constituents are *sattva*, *rajas* and *tamas*.”
 
 ### Explanation
 
-Alternatively or alongside the *Āgneyī*, the *Traidhātavīya* offering (normally offered to Indra and Viṣṇu using three layered cakes) is given a Sāṃkhya-Vedāntic sense: it represents offering up the three *guṇas* (*sattva*, *rajas*, and *tamas*).
+These three names refer to clarity, activity and darkness. The parallel in the Yajurveda text, 1.9, has an additional difficult word before the name of the offering.
 
 ## 1.20
 
 ### Meaning
 
-"'This is your womb, O *ṛtvij* [or: in due season], from which you were born; you shone forth from *prāṇa*. Knowing that *prāṇa*, O Agni, ascend [into me], and thereupon increase our spiritual wealth'—with this mantra one should inhale the scent of the fire."
+“‘This is your womb, the priest’s, from which you were born. From the breath you shone. Knowing that breath, Agni, mount it and increase our wealth.’ With this mantra he should draw in the scent of the fire.”
 
 ### Explanation
 
-This ritual gesture (*agnyāghrāṇa*, "smelling the fire") formally withdraws the domestic sacrificial fire into the practitioner's *prāṇa* before leaving settled life behind.
+The form *ṛtvijo* may refer to the officiating priest, though its connection to “womb” is uncertain. Twice the formula names the breath explicitly. Compare the shorter words addressed to Agni in the Yajurveda text at 1.9.
 
 ## 1.21
 
@@ -240,11 +240,13 @@ Even if one has no domestic fire of one's own (like an *utsannāgnika* or *brahm
 
 ### Meaning
 
-"If one cannot find fire, one should pour an oblation into water, saying: 'Water indeed is all the deities; to all the deities I offer *svāhā*.' Having offered and lifted out [a portion], one should eat the healthy oblation mixed with ghee—the mantra of liberation; thus the threefold Veda declares. This is *Brahman*; this is to be meditated upon." "Just so indeed it is, Venerable Sir," said Yājñavalkya.
+“If he finds no fire, he should make the offering in water. ‘The waters are all the gods. To all the gods I offer. Svāhā!’ Having made the offering and taken out a portion, he should eat the wholesome oblation with ghee. He should say the formula of release in this way through the threefold Veda. This is Brahman. This is what one should contemplate.”
+
+“So it is, venerable sir.” Such is the teaching of Yājñavalkya.
 
 ### Explanation
 
-Section 4 concludes with an emergency substitute (*pratinidhi*) when physical fire is unavailable: water (*āpaḥ*), regarded in the Vedas as containing all deities, receives the *svāhā* oblation, and the remaining ghee-mixed *havis* is eaten as a liberating sacrament.
+The construction of the words about the formula and the threefold Veda is uncertain. Here the verb is *vadet*, “he should say”. In the Yajurveda text, 1.10, it is *vindet*, “he should obtain”.
 
 ## 1.24
 
@@ -260,31 +262,35 @@ Section 5 addresses the central Dharmic objection: if a *saṃnyāsin* discards 
 
 ### Meaning
 
-There, among the *paramahaṃsas*—such as Saṃvartaka, Āruṇi, Śvetaketu, Durvāsas, Ṛbhu, Nidāgha, Jaḍabharata, Dattātreya, Raivataka, and the like—having no visible insignia (*avyaktaliṅgāḥ*), of unmanifest conduct, though sane behaving like madmen, casting the triple staff, water-pot (*kamaṇḍalu*), sling, begging-bowl, water-strainer, hair-tuft, and sacred thread into the water with the formula "Bhūḥ Svāhā," one should seek the Self alone.
+Among them are the *paramahaṃsas*, men such as Saṃvartaka, Āruṇi, Śvetaketu, Durvāsas, Ṛbhu, Nidāgha, Jaḍabharata, Dattātreya and Raivataka. They have no marks or habits by which one can recognise them. In their right minds, they behave as if mad.
+
+One should cast the triple staff, water pot, carrying sling, bowl, water strainer, topknot and sacred thread into water with the words “Bhūḥ, svāhā!” and seek the Self.
 
 ### Explanation
 
-Section 6 introduces the highest class of renunciates, the *paramahaṃsas*, listing legendary archetypes from Upanishadic and Purāṇic lore (including Śvetaketu, Jaḍabharata, and Dattātreya). Unlike lower renunciates who retain ochre robes and a staff, the *paramahaṃsa* abandons even ascetic insignia in water and appears outwardly unconventional (*unmattavad ācarantaḥ*).
+The opening runs the name of the group into the first name on the list. The clearer separation in the Yajurveda text at 1.13 helps identify Saṃvartaka. A line break divides the name Jaḍabharata.
 
 ## 1.26
 
 ### Meaning
 
-Wearing the form in which he was born [naked / unadorned], free of knots and possessions, thoroughly accomplished on that path of *Brahman*, pure-minded, wandering for alms at the proper time solely to sustain life using his belly as his bowl, equal in gain and loss—dwelling in empty houses, temples, haystacks, anthills, at the roots of trees, potters' sheds, *agnihotra* halls, riverbanks, mountain caves, ravines, tree-hollows, waterfalls, or bare ground, striving to have no fixed abode, free of "mine," devoted to pure meditation (*śukladhyāna*), established in the Self, intent on uprooting unwholesome *karma*, he casts off the body through renunciation—he indeed is called a *Paramahaṃsa*, he indeed is called a *Paramahaṃsa*.
+He wears what he wore at birth. Free of bonds and possessions, accomplished on each such path to Brahman, his mind is pure. Free, he seeks alms at the appointed time only to keep himself alive. His belly is his bowl. Whether he gets anything or goes without is all the same to him.
+
+An empty house, a temple, a haystack, an anthill, the foot of a tree, a potter’s shed, a fire offering hall, a sandy riverbank, a hollow in a mountain, a cave, a hollow tree, a waterfall or bare ground may shelter him. He makes his home in none of them. He makes no effort to acquire anything and calls nothing his own. Given to pure meditation, grounded in the Self, intent on rooting out evil deeds, he casts off the body through renunciation. He is called a *paramahaṃsa*. He is called a *paramahaṃsa*.
 
 ### Explanation
 
-This celebrated concluding passage of Section 6 paints the classic portrait of the *paramahaṃsa* ascetic: complete homelessness (*aniketa*), total equanimity toward gain and loss, begging only to keep the body alive (*udarapātra*, using the hands/stomach rather than storing food), and final bodily departure in pure meditation (*śukladhyāna*).
+The long list of shelters includes a potter’s workshop and a house for the Agnihotra fire. A line break divides the name of the fire offering. The wanderer can stay in any of them without claiming any of them as his home.
 
 ## 1.27
 
 ### Meaning
 
-Om. "That is Full..."—thus the peace chant.
+Om. “That is whole…” Thus the prayer. Peace.
 
 ### Explanation
 
-This abbreviated cue directs the reciter to repeat the full *Śukla Yajurveda* *Śāntipāṭha* given in `1.3`.
+Only the first words of the prayer in 1.3 are given here. The final *śātiḥ* appears to stand for *śāntiḥ*, “peace”.
 
 ## 1.28
 

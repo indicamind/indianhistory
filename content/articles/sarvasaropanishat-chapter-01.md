@@ -101,21 +101,21 @@ Adapting the *Taittirīya Upaniṣad*'s five-sheath (*pañcakośa*) model, the t
 
 ### Meaning
 
-When, through thoughts of pleasure and pain, one acts within [for the sake of] what is preferable—where cognition of a desired object is pleasure-cognition and cognition of an undesired object is pain-cognition—sound, touch, form, taste, and smell are the causes of pleasure and pain. Following virtuous and sinful actions (*puṇyapāpakarma*), when [the Self] appears to bring about conjunction with a body already obtained as though with one not yet obtained, it is called the conditioned individual soul (*upahita-jīva*). (6)
+When one judges within what is preferable by the thought of pleasure and pain, one is the doer. Awareness of a desired object is awareness of pleasure. Awareness of an unwanted object is awareness of pain. Sound, touch, form, taste and smell are the causes of pleasure and pain. Following virtuous and sinful actions (*puṇyapāpakarma*), when [the Self] appears to bring about conjunction with a body already obtained as though with one not yet obtained, it is called the conditioned individual soul (*upahita-jīva*). (6)
 
 ### Explanation
 
-This entry answers the questions regarding *kartā* (agent) and *jīva*. Agency arises when consciousness engages in desire-driven evaluation of sensory objects (*śabda*, *sparśa*, *rūpa*, *rasa*, *gandha*), and the *jīva* is consciousness conditioned by *karma*-driven embodiment.
+The opening *śreyo ’ntaḥ* is compressed. It is taken here to mean that an inward judgment of what is preferable makes one an agent (*kartā*). Agency arises when consciousness engages in desire-driven evaluation of sensory objects (*śabda*, *sparśa*, *rūpa*, *rasa*, *gandha*), and the *jīva* is consciousness conditioned by *karma*-driven embodiment.
 
 ## 1.10
 
 ### Meaning
 
-The group beginning with mind, the group beginning with vital breath, the group beginning with desire, the group beginning with *sattva*, and the group beginning with merit—this conditioning adjunct (*ātmopādhi*) of the Self, consisting in the properties of these fivefold groups (*pañcavarga*), which does not perish apart from Self-knowledge and appears as eternal in the proximity of the Self, is called the subtle body (*liṅgaśarīra*) and the knot of the heart (*hṛdgranthi*). (7)
+The five groups begin respectively with mind, vital breath, desire, *sattva* and merit. The limiting adjunct of the Self that bears these five groups of attributes seems eternal in the presence of the Self. It perishes only through knowledge of the Self. It is called the subtle body (*liṅgaśarīra*) and the knot of the heart (*hṛdgranthi*). (7)
 
 ### Explanation
 
-The *pañcavarga* denotes five fivefold sets constituting the subtle psychic-karmic apparatus (instruments of cognition/action, the five *prāṇas*, desire-structures, *guṇas*, and *karmic* tendencies). Because it borrows apparent permanence from the nearby Self (*ātmasannidhi*), this subtle complex forms the "knot of the heart" (*hṛdgranthi*, cf. *Muṇḍaka Upaniṣad* 2.2.8) that only Self-knowledge cuts.
+The passage identifies the five groups by naming the first member of each. It leaves the number and names of the other members open. Because it borrows apparent permanence from the nearby Self (*ātmasannidhi*), this subtle complex forms the "knot of the heart" (*hṛdgranthi*, cf. *Muṇḍaka Upaniṣad* 2.2.8) that only Self-knowledge cuts.
 
 ## 1.11
 
@@ -161,7 +161,7 @@ Drawing on *Bṛhadāraṇyaka Upaniṣad* 3.7 and *Bhagavadgītā* 7.7 (*sūtre
 
 ### Meaning
 
-When the Self—whose nature is truth, knowledge, infinity, and bliss, freed from all limiting adjuncts, of the nature of pure awareness-consciousness like a solid mass of gold free from the limiting adjuncts of bracelet, crown, and the like—shines forth, then the meaning of the word "thou" (*tvam-padārtha*) is called the inner Self (*pratyagātmā*). "Brahman is truth, knowledge, infinite." "Truth" means imperishable; "imperishable" means that which does not perish when place, time, and material causes perish. "Knowledge" means unbroken consciousness devoid of origination and destruction. "Infinite" means full, all-pervading consciousness in the evolved universe beginning with the unmanifest—like clay in clay modifications, gold in gold modifications, and thread in thread modifications. "Bliss" means that whose nature is happiness-consciousness, an ocean of boundless bliss, and the residual nature of happiness. (12)
+When the Self—whose nature is truth, knowledge, infinity, and bliss, freed from all limiting adjuncts, of the nature of pure awareness-consciousness like a solid mass of gold free from the limiting adjuncts of bracelet, crown, and the like—shines forth, then the meaning of the word "thou" (*tvam-padārtha*) is called the inner Self (*pratyagātmā*). "Brahman is truth, knowledge, infinite." "Truth" means imperishable; "imperishable" means that which does not perish when place, time, things and causes perish. "Knowledge" means unbroken consciousness devoid of origination and destruction. "Infinite" means full, all-pervading consciousness in the evolved universe beginning with the unmanifest—like clay in clay modifications, gold in gold modifications, and thread in thread modifications. "Bliss" means that whose nature is happiness-consciousness, an ocean of boundless bliss, and the very nature of the happiness that remains. (12)
 
 ### Explanation
 
@@ -171,7 +171,7 @@ This key section glosses the *Taittirīya Upaniṣad* definition *satyaṃ jñā
 
 ### Meaning
 
-That whose defining mark is this fourfold reality [truth, knowledge, infinity, and bliss], unfailing across place, time, and material causes—the meaning of the word "That" (*tat-padārtha*)—is called the Supreme Self (*paramātmā*). (13)
+That whose defining mark is this fourfold reality [truth, knowledge, infinity, and bliss], unfailing across place, time, things and causes—the meaning of the word "That" (*tat-padārtha*)—is called the Supreme Self (*paramātmā*). (13)
 
 ### Explanation
 
@@ -181,7 +181,7 @@ Whereas `1.15` extracted the implied essence of *tvam* (the individual inner Sel
 
 ### Meaning
 
-Distinct from the conditioned distinction of the word-meaning "thou" and the conditioned distinction of the word-meaning "That," subtle like space, having pure being alone as its nature—that is called Supreme Brahman (*paraṃ brahma*). (14)
+What lies beyond the conditioned meanings of “you” and “that” and the distinction between them due to their limiting conditions is called supreme Brahman (*paraṃ brahma*). It is subtle as space, one alone, of the nature of sheer being. (14)
 
 ### Explanation
 
@@ -191,21 +191,21 @@ Following classical Advaita semantics (*bhāgatyāga-lakṣaṇā*), when the mu
 
 ### Meaning
 
-What is called *māyā* is beginningless yet has an end, common to valid means of knowledge and invalid means of knowledge, neither existent nor non-existent nor both existent-and-non-existent, itself superfluous, devoid of real modification, and when investigated, devoid of any characteristic other than existence—that is called *māyā*. Ignorance (*ajñāna*), though insignificant and non-existent in all three times, is [taken as] real by the unlearned; and the notion of its reality held by worldly people cannot be articulated as "it is this" or "it is thus," being indescribable (*anirvacanīya*). (15)
+What is called *māyā* is beginningless yet has an end, common to valid means of knowledge and invalid means of knowledge, neither existent nor non-existent nor both existent-and-non-existent, itself something added, free from change, and when investigated, devoid of any characteristic other than existence—that is called *māyā*. Ignorance (*ajñāna*), though insignificant and non-existent in all three times, is [taken as] real by the unlearned; and the notion of its reality held by worldly people cannot be articulated as "it is this" or "it is thus," being indescribable (*anirvacanīya*). (15)
 
 ### Explanation
 
-This is one of the most precise classical summaries of Advaita's *anirvacanīya-khyāti* doctrine of *māyā* and *ajñāna*: neither wholly real (*sat*, since it is sublated by knowledge—hence "having an end" *antavatī*), nor wholly unreal (*asat*, like a hare's horn, since it produces empirical experience), nor a contradictory mixture of both (*sadasat*).
+The text gives *māyā* an end yet denies it a beginning. The phrases *svayam adhikā* and *satītaralakṣaṇaśūnyā* are difficult. This reading takes the first to suggest something added and the second to deny that examination reveals a distinguishing mark apart from being. The closing sentence contrasts the everyday conviction that ignorance is real with the difficulty of saying exactly what it is.
 
 ## 1.19
 
 ### Meaning
 
-I am not this [world], nor am I a deity, nor indeed the ten senses, nor the intellect, nor ever the mind, and likewise not the ego-sense (*ahaṅkāra*). (16)
+I do not come into being. I am the shining one. I am none of the ten faculties, neither the intellect nor the mind, nor ever the sense of “I” (*ahaṅkāra*). (16)
 
 ### Explanation
 
-Shifting from prose exposition to first-person contemplative verse, the Upanishad begins a *neti neti* negation of all cosmic, sensory, and psychological identities.
+The opening is unusual. The reading here divides *nāhaṃ bhavāmy ahaṃ devo* into *nāhaṃ bhavāmi*, “I do not come into being,” and *ahaṃ devaḥ*, “I am the shining one.” The denials that follow distinguish this speaker from the faculties of perception and action and the mind.
 
 ## 1.20
 
@@ -221,7 +221,7 @@ Echoing *Muṇḍaka Upaniṣad* 2.1.2 (*aprāṇo hyamanāḥ śubhraḥ*), thi
 
 ### Meaning
 
-Neither am I the doer nor the enjoyer; I am of the nature of the witness of *prakṛti*. By my mere proximity, the body and the rest act as though they were non-insentient. (18)
+Neither am I the doer nor the enjoyer; I am of the nature of the witness of *prakṛti*. By my mere proximity, the body and the rest act as though they were sentient. (18)
 
 ### Explanation
 

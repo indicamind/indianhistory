@@ -1,10 +1,7 @@
 ---
 title: "Jabala Upanishad (Yajurveda) — Chapter 1"
 excerpt: >-
-  English translation and philosophical explanation of all 18 entries of the
-  Jabala Upanishad (Yajurveda), a principal Saṃnyāsa Upaniṣad recording
-  Yājñavalkya's teachings to Bṛhaspati, Atri, Vedic students, and King Janaka
-  on Avimukta (Kāśī), the Śatarudrīya, and complete renunciation.
+  Atri asks how a Brahmin can go without his sacred thread. Yājñavalkya answers with a teaching about the Self, then describes a wanderer who has given up even his begging bowl.
 scriptureChapterFor: "jabalopanishat"
 chapter: 1
 tags:
@@ -13,9 +10,9 @@ tags:
 textSourceHash: "402fa073d02c33d9d6f36ae96bc611f5218f6f95ff60f4562e8f381b6f7bd2ea"
 ---
 
-The Jabala Upanishad (*Jābālopaniṣat*), belonging to the *Śukla Yajurveda* tradition (and also transmitted in *Atharvaveda* recensions as indicated by the Wikisource colophon) and numbered thirteenth in the 108-text *Muktika* canon, is one of the oldest and most authoritative *Saṃnyāsa* Upaniṣads. Structured as dialogues between the sage Yājñavalkya and Bṛhaspati, Atri, inquisitive *brahmacārins*, and King Janaka of Videha, it moves from the sacred topography of Avimukta—identified both with Kāśī between the Varaṇā and Nāśī rivers and with the subtle junction between the eyebrows and nose—to the immortality conferred by reciting the *Śatarudrīya*, the legitimacy of immediate renunciation upon the dawn of dispassion, the internalizing of the sacrificial fires, and the radical ideal of the *paramahaṃsa*.
+Where can someone find the sacred ground of the gods? Yājñavalkya tells Atri to look where his eyebrows and nose meet. When Janaka asks when a man can leave home, the answer is just as close at hand. He can leave the very day his attachments fall away.
 
-In this Sanskrit Wikisource edition, Chapter 1 comprises eighteen sections (`1.1` through `1.18`), covering the title, opening *Pūrṇamadaḥ* peace invocation, the twelve prose teachings (`1.4`–`1.15`), and the closing peace invocation and colophon. Each **Meaning** renders its entry directly into English in exact order, and each **Explanation** outlines its ritual, Yogic, and Dharmaśāstric context. [1]
+The title of this text associates it with the Yajurveda. Its closing line names the Atharvaveda. The companion text titled Jābāla Upanishad (Samaveda) shares that closing line but divides the dialogue into more passages. [1]
 
 ## 1.1
 
@@ -61,21 +58,33 @@ Yājñavalkya equates the ancient sacrificial heartland Kurukṣetra with *Avimu
 
 ### Meaning
 
-Then Atri asked Yājñavalkya: "This infinite, unmanifest Self (*ātmā*)—how am I to know Him?" Yājñavalkya said: "That Avimukta is to be worshipped; this infinite, unmanifest Self is established in Avimukta." (2)
+Then Atri asked Yājñavalkya, “How am I to know this infinite Self that does not show itself?”
+
+Yājñavalkya replied, “One should contemplate him in Avimukta. This infinite, unmanifest Self is established in Avimukta.” (2)
 
 ### Explanation
 
-Atri shifts the inquiry from sacred geography to direct Self-knowledge, and Yājñavalkya anchors meditation upon the unmanifest *Ātman* within *Avimukta*—preparing the inward anatomical reinterpretation in `1.6`.
+The first *avimukta* is taken here as a place of contemplation, like the explicit *avimukte* that follows. It can also be read as the name of the one to be contemplated.
 
 ## 1.6
 
 ### Meaning
 
-"In what is that Avimukta established?" "It is established between the Varaṇā and the Nāśī." "What indeed is the Varaṇā, and what is the Nāśī?" "Because it wards off (*vārayati*) all faults committed by the senses, therefore it is Varaṇā; because it destroys (*nāśayati*) all sins committed by the senses, therefore it is Nāśī." "And what is its seat?" "The junction (*sandhi*) of the eyebrows and the nose—that is the junction of heaven and the world beyond. Knowers of Brahman worship this junction as *sandhyā*. That Avimukta is to be worshipped; that teaches the knowledge of Avimukta—whoever knows this thus." (3)
+“Where is Avimukta established?”
+
+“Between Varaṇā and Nāśī.”
+
+“What is Varaṇā, and what is Nāśī?”
+
+“It wards off all the faults committed through the senses. That makes it Varaṇā. It destroys all the sins committed through the senses. That makes it Nāśī.”
+
+“Where does it lie?”
+
+“Where the eyebrows and the nose meet. That is the meeting of heaven and the world beyond. Those who know Brahman contemplate this meeting point as twilight. There in Avimukta one should contemplate the Self. Whoever knows this in this way expounds the knowledge of Avimukta.” (3)
 
 ### Explanation
 
-The text performs a celebrated interiorization (*ādhyātmika* etymology): the two rivers framing Vārāṇasī—Varaṇā and Asī/Nāśī—are interpreted as the subtle spiritual center between the eyebrows (*bhrū-madhya* / *ājñā-cakra*), where the upper and lower worlds meet and true *sandhyā* contemplation takes place.
+Yājñavalkya hears *vārayati*, “wards off”, in Varaṇā and *nāśayati*, “destroys”, in Nāśī. Then he connects *sandhi*, the place where two things meet, with *sandhyā*, the time when day and night meet. The one who knows is also the one who teaches in the last sentence.
 
 ## 1.7
 
@@ -101,21 +110,25 @@ This is one of the most famous rulings in Indian Dharmaśāstra and Vedānta (*y
 
 ### Meaning
 
-Regarding this, some perform the *Prājāpatyā* sacrifice; one should not do so, but should perform the *Āgneyī* sacrifice alone. Fire indeed is *prāṇa*; thus one makes *prāṇa* itself [the offering]. One should perform only the *Traidhātavīyā* offering consisting of five [oblations]; by this very [rite] the three *dhātus* are indeed *sattva*, *rajas*, and *tamas*. "This is your womb, O *ṛtvij*, from which being born you shone; knowing it, O Agni, ascend, and increase our wealth"—with this mantra one should inhale the smoke of the fire. "This indeed is the womb of Agni, namely *prāṇa*; go to *prāṇa*, *svāhā*"—thus indeed one declares. (6)
+“Some make the offering to Prajāpati alone. One should forgo that practice and make the offering to Agni alone. Agni is breath. In this way one makes it breath itself. The text speaks of five and prescribes the offering of three constituents. The three are *sattva*, *rajas* and *tamas*.
+
+“‘This is your womb, the priest’s, from which you were born and shone. Knowing it, Agni, mount it and increase our wealth.’ With this mantra he should draw in the scent of the fire. Then he says, ‘This is Agni’s womb, the breath. Go to the breath. Svāhā!’” (6)
 
 ### Explanation
 
-At the formal entry into *saṃnyāsa*, the renunciant withdraws the external ritual fires into the inner vital breath (*prāṇa*). Rejecting the *Prājāpatyā iṣṭi* in favor of the *Āgneyī* and *Traidhātavīyā* rites, the initiate inhales the fire (*agnim ājighret*) with the Vedic verse (*Ṛgveda* 3.29.10 / *Taittirīya Saṃhitā* 1.5.5), internalizing the sacrifice into *prāṇa*.
+The opening of *pañcāntraidhātavīyām* leaves what is being counted unclear. The Sāmaveda text in 1.19 has only the threefold offering. The unusual *ṛtvijo* may refer to the officiating priest. In the same mantra the other text names the breath twice where this one leaves the reference implicit.
 
 ## 1.10
 
 ### Meaning
 
-Having brought fire from a village, one should inhale the fire as before. If one does not find fire, one should offer into water: "Water indeed is all the deities; to all the deities I offer, *svāhā*." Having offered, drawing it up, one should eat the oblation mixed with ghee—the wholesome mantra of liberation. Thus one attains the threefold [Veda]; that is Brahman, that is to be worshipped. "So indeed it is, O Lord," said Yājñavalkya. (7)
+He should bring fire from the village and have its scent inhaled as before. “If he finds no fire, he should make the offering in water. ‘The waters are all the gods. To all the gods I offer. Svāhā!’ Having made the offering and taken out a portion, he should eat the wholesome oblation with ghee. In this way he should obtain the formula of release through the threefold Veda. That is Brahman. That is what one should contemplate.”
+
+“So it is, venerable sir.” Such is the teaching of Yājñavalkya. (7)
 
 ### Explanation
 
-If external fire is unavailable, water—which in Vedic ritual represents all deities (*āpo vai sarvā devatāḥ*)—serves as the sacrificial altar for the *virajā-homa* before abandoning external ritual completely.
+The word “wholesome” qualifies the food. The passage then turns to the mantra of liberation. The connection of *trayyā*, “by the threefold Veda”, with *vindet*, “one should obtain”, is tentative. The other text has *vadet*, “one should say”.
 
 ## 1.11
 
@@ -135,7 +148,7 @@ Either on the hero's path, or by fasting unto death (*anāśaka*), or by enterin
 
 ### Explanation
 
-This passage enumerates the five traditional extreme renunciatory modes of ending life permitted to an advanced ascetic (including *anāśaka* and *mahāprasthāna*), alongside the daily external code of the *parivrājaka* and mental/verbal renunciation (*ātura-saṃnyāsa*) when physically incapacitated.
+The list at the beginning has no verb. The translation supplies the idea of departure. The passage then describes what the wanderer wears, how he treats other people and what remains possible for a man too ill to travel.
 
 ## 1.13
 
@@ -161,11 +174,13 @@ While lower orders of renunciants carry the *tridaṇḍa* and ascetic implement
 
 ### Meaning
 
-Maintaining the state as at birth (*jātarūpadhara*, naked/unadorned), free from dualities, devoid of possessions, thoroughly perfected in the path of Brahman-truth, pure-minded, wandering for alms at the prescribed time solely to sustain life using the belly as his bowl, equal in gain and loss, dwelling homeless in empty houses, temples, haystacks, anthills, beneath trees, potter's sheds, *agnihotra* halls, riverbanks, mountain caves, hollows, caverns, waterfalls, and bare ground, effortlessly steady, free from "mine-ness," devoted to pure meditation (*śukladhyāna*), established in the Self, intent on uprooting impure karma, casting off the body through renunciation—he is called a *Paramahaṃsa*, he is called a *Paramahaṃsa*. (12)
+He wears what he wore at birth. Free of opposites and possessions, accomplished on the path of Brahman, the reality itself, his mind is pure. Free, he seeks alms at the appointed time only to keep himself alive. His belly is his bowl. Whether he gets anything or goes without is all the same to him.
+
+An empty house, a temple, a haystack, an anthill, the foot of a tree, a potter’s shed, a fire offering hall, a sandy riverbank, a hollow in a mountain, a cave, a hollow tree, a waterfall or bare ground may shelter him. He makes his home in none of them. He makes no effort to acquire anything and calls nothing his own. Given to pure meditation, grounded in the Self, intent on rooting out evil deeds, he casts off the body through renunciation. He is called a *paramahaṃsa*. He is called a *paramahaṃsa*. (12)
 
 ### Explanation
 
-This closing portrait defines the *paramahaṃsa* ideal: *jātarūpadhara* (completely unclad or unadorned), *udarapātra* (using hands/stomach rather than even a begging bowl), *aniketa* (homeless), and resting in *śukladhyāna* until the final dissolution of the body (*videhamukti*).
+The bowl was among the things the wanderer threw away. Now his own stomach limits what he collects. This text describes him as free of the pairs of opposites. The other Jābāla text calls him free of bonds.
 
 ## 1.16
 
